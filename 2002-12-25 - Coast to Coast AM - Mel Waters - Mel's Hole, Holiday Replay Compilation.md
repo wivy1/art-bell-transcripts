@@ -131,7 +131,7 @@ All right. All right. Then let us proceed. All right. So you threw TV picture tu
 Yeah, some people threw dead cattle out there. I had a little Mexican fellow that used to throw, literally, truckloads of tires down there.
 
 [00:06:37] Art Bell:  
-And there was enough. The hole was big enough so that you could throw something down, and you wouldn't hear it cascading off the sides.
+And there was enough. The hole was big enough so that you could throw something down, and you wouldn't hear it cascading off the sides as it went down.
 
 [00:06:45] Mel Waters:  
 It was nine feet across and it had a retaining wall around the top of it and the stone went down a bit but as far as I can tell as far as I could see
@@ -296,7 +296,7 @@ It was. It was there on the same places where he had gone to.
 Now you believe so strongly in the powers of this hole. I know that as one condition. Well, I'm getting ahead of myself. The government came and took your hole as well.
 
 [00:13:06] Mel Waters:  
-Well, look, there was quite a period of time there where after the program, all hell had broken loose, and yeah, I was going back to the hole. I actually wasn't living when I had talked to you originally. I was not living on the property. We had just had a really major snowstorm, like two feet of snow in 24 hours, and most of my trailer buildings and stuff were all caved in on the property, so it was a real, real mess out there. Anyway, I'd taken an apartment in town, and so you know, it was the next day or whatever. I go back there, and you know, I'm driving up to my property, and even before I get anywhere near the property, I'm met by basically uniformed people who are telling me that there was a plane crash on my property that they have to investigate clarity accidents, and that I'm you know not to you know they will let me know when I can come back.
+Well, look, there was quite a period of time there where after the program, all hell had broken loose, and yeah, I was going back to the hole. I actually wasn't living when I had talked to you originally. I was not living on the property. We had just had a really major snowstorm, like two feet of snow in 24 hours, and most of my trailer buildings and stuff were all caved in on the property, so it was a real, real mess out there. Anyway, I'd taken an apartment in town, and so you know, it was the next day or whatever. I go back there, and you know, I'm driving up to my property, and even before I get anywhere near the property, I'm met by basically uniformed people who are telling me that there was a plane crash on my property that they have to investigate and clear the accident, and that I'm you know not to you know they will let me know when I can come back.
 
 [00:14:04] Art Bell:  
 Now, this bear in mind, everybody. This was immediately after our broadcast.
@@ -3113,7 +3113,7 @@ I, I, I. All right. Hold on. Hold it right where you are, Mel. We're going to br
 Call Art Bell in the Kingdom, 775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:22:07] Art Bell:  
-It is, and I've got Mel Waters here. We're getting the continuing saga, or at least closure to this point of the Mel's Hole stories. That's plural. We'll get back to Mel in a moment. Once again, Mel Waters, Mel Maryland in Tulsa, Oklahoma asks: Was there any sign of radioactivity? An obvious question.
+It is, and I've got Mel Waters here. We're getting the continuing saga, or at least closure to this point of the Mel's Hole stories. That's plural. We'll get back to Mel in a moment. Once again, Mel Waters. Mel, Marilyn in Tulsa, Oklahoma asks: Was there any sign of radioactivity? An obvious question.
 
 [02:22:30] Mel Waters:  
 I don't think these guys are capable of doing, you know, determining if that none of the people have been around the hole in your state, or the hole in Washington, or this other site where the stove had gone into the ground, had experienced any sickness or anything that I guess would, you know,
@@ -3488,7 +3488,7 @@ Now I told you some time ago that there was a whale bone, and it's stuck in a tr
 You know, I remember that.
 
 [02:38:55] Mel Waters:  
-And I've been told by the Basque that they left that there. That they were bathed in the area of the Washington Hole, and they left that whalebone there kind of as a marker. That's all I want to say about that. That's what I've been told.
+And I've been told by the Basque that they left that there. That they were Basque in the area of the Washington Hole, and they left that whalebone there kind of as a marker. That's all I want to say about that. That's what I've been told.
 
 [02:39:10] Art Bell:  
 Do you think that somehow those beneath ground understood something about what we needed, or what they thought we needed?
