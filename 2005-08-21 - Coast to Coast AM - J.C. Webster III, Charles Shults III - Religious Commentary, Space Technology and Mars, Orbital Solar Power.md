@@ -363,7 +363,7 @@ No, it doesn't.
 The lie that you and your friends in the media love to perpetrate.
 
 [00:19:36] Art Bell:  
-The Soviet Union crumbled, J.C.. You know that. I know you know it.
+The Soviet Union crumbled, J.C. You know that. I know you know it.
 
 [00:19:39] J.C. Webster III:  
 That is a lie, Mister Bell. It is deception from the devil. The devil's deception.
@@ -381,7 +381,7 @@ You know what I think? I think you're consumed by the devil.
 I am not consumed by the devil, and I am insulted that you would even insinuate such things. You disrespect me continually.
 
 [00:19:57] Art Bell:  
-You know, a lot of people are curious, J.C.. What part of the country are you from? Where do you originate from?
+You know, a lot of people are curious, J.C. What part of the country are you from? Where do you originate from?
 
 [00:20:01] J.C. Webster III:  
 I am not going to disclose my secret location. Just God will reveal to those who are faithful to come calling to our new ground.
