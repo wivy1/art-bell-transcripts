@@ -770,7 +770,7 @@ While you were correct that five billion people are not waiting for Christ to re
 
 All right. Let's take one more quick break here, John. Stand by a sec. You're listening to John Lear on the CBC and BRN radio network, and again I say, if this is all going to disturb you, then turn it off. Don't keep listening to see how disturbed you can really get. Just go ahead and turn it off because we're going to get into some pretty sensitive areas.
 
-We'd like to talk to you all for a moment about, once again, the watch that you've really got to have. It is the Art Bell and Ross Perot watch, and it's only $24.95 plus four dollars shipping. It's so cheap. I, when we first started advertising these things, I thought, you know, it cannot be. Ross Perot must be subsidizing these. But I've subsequently found out it certainly is not true. It still would be curious to know how the Robert Sanders Company can do it. They produce the original presidential series of wristwatches, and they're continuing to do it. And I don't know what it says that they are producing a Ross Perot '96 watch. Perhaps they rather think that he'll be back, as do I. Then they decided to produce an Art Bell watch, and coincidentally and fortunately, they're both available for Christmas. So if you want to put your hands on one, here comes the phone number. All you've got to do is $24.95, four dollars shipping and handling. Gold plated, really very very nice. In the case of my watch, it's got a dark background against the gold. It's very pretty. Number to call: 1-800-257-3825, 1-800-257-3825.
+We'd like to talk to you all for a moment about, once again, the watch that you've really got to have. It is the Art Bell and Ross Perot watch, and it's only $24.95 plus $4 shipping. It's so cheap. I, when we first started advertising these things, I thought, you know, it cannot be. Ross Perot must be subsidizing these. But I've subsequently found out it certainly is not true. It still would be curious to know how the Robert Sanders Company can do it. They produce the original presidential series of wristwatches, and they're continuing to do it. And I don't know what it says that they are producing a Ross Perot '96 watch. Perhaps they rather think that he'll be back, as do I. Then they decided to produce an Art Bell watch, and coincidentally and fortunately, they're both available for Christmas. So if you want to put your hands on one, here comes the phone number. All you've got to do is $24.95, $4 shipping and handling. Gold plated, really very very nice. In the case of my watch, it's got a dark background against the gold. It's very pretty. Number to call: 1-800-257-3825, 1-800-257-3825.
 
 Back now with you, John.
 
@@ -1748,7 +1748,7 @@ Listen, Art. Before we do, can I just tell the folks how to get a hold of this t
 Yeah,
 
 [02:31:43] John Lear:  
-really think it's important that if you do want to know about this technology and what Bob saw up at the test site, he does have a videotape available, and you can write to TriDot Corporation. That's T-R-I-D-O-T. TriDot Corporation, 1324 South Eastern, and that's in Las Vegas, and it's Las Vegas 89104, and the price is $29.95, plus three dollars shipping and handling. And if you want to know about this stuff, you just can't make a better investment. I know Bob doesn't advertise this very much, but I think it's really important.
+really think it's important that if you do want to know about this technology and what Bob saw up at the test site, he does have a videotape available, and you can write to TriDot Corporation. That's T-R-I-D-O-T. TriDot Corporation, 1324 South Eastern, and that's in Las Vegas, and it's Las Vegas 89104, and the price is $29.95, plus $3 shipping and handling. And if you want to know about this stuff, you just can't make a better investment. I know Bob doesn't advertise this very much, but I think it's really important.
 
 [02:32:22] Art Bell:  
 Yeah, and there's going to be another one too, isn't there, Bob?
@@ -1917,7 +1917,7 @@ Yeah. I wanted to know before I'm picking you up off of KDWN, so you're about re
 All right. They. I'm sure that'll please them. John, why don't you go ahead and give out the address with it.
 
 [02:47:21] John Lear:  
-TriDot Corporation. T-R-I-D-O-T Corporation. And it's 1324. That's 1324 South Eastern. And it's Las Vegas, Nevada. Eight nine one zero four. Eight nine one zero four. And it's $29.95 plus three dollars shipping and handling, and you'll really enjoy it.
+TriDot Corporation. T-R-I-D-O-T Corporation. And it's 1324. That's 1324 South Eastern. And it's Las Vegas, Nevada. Eight nine one zero four. Eight nine one zero four. And it's $29.95 plus $3 shipping and handling, and you'll really enjoy it.
 
 [02:47:49] Art Bell:  
 All right, Bob. A question for you: Has anybody who's heard these stories, or any of the publications, or any official government agency, subjected you to any sort of truth-telling trauma, injections, machines hooked up to you, anything to try and verify what you've said?
@@ -3210,7 +3210,7 @@ Good morning, everybody. Once again from Las Vegas, the high desert. Hasn't this
 And now back to John Lear. John, are you there? Ah. All right. We don't have a whole lot of time left, and so to be sure that I get it in, John, that tape that explains everything. Why not take one more crack at giving out the address?
 
 [04:03:39] John Lear:  
-It's TriDot Corporation. That's T-R-I-D-O-T Corporation, 1324. That's 1324 South Eastern, and that's in Las Vegas, Nevada, 89104, and it's $29.95 plus three dollars shipping and handling.
+It's TriDot Corporation. That's T-R-I-D-O-T Corporation, 1324. That's 1324 South Eastern, and that's in Las Vegas, Nevada, 89104, and it's $29.95 plus $3 shipping and handling.
 
 [04:04:02] Art Bell:  
 All right. Let's take a couple of lingering questions. People have been waiting so long. You're on the air, Coast to Coast AM with Art Bell and John Lear. Where are you coming from, please?
