@@ -763,13 +763,7 @@ Yeah, this could end up being a very fruitful collaboration, I'm
 Sure.
 
 [00:49:24] Caller 11 (Mitch):  
-Well, thanks for
-
-[00:49:25] Art Bell:  
-The
-
-[00:49:25] Caller 11 (Mitch):  
-Show.
+Well, thanks for the show.
 
 [00:49:25] Art Bell:  
 Right, thank you, sir, for the call. West of the Rockies, you're on the air. Hi.
