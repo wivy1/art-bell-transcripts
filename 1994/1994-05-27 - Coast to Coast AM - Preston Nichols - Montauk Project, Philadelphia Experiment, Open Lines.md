@@ -1478,58 +1478,58 @@ If you can create interference from one particle to another particle,
 [01:11:49] Art Bell:  
 I've got you. All right, I've got a caller on the wild card line. You're on the air with Preston Nichols. Hello.
 
-[01:11:50] Caller 9 (Bob):  
+Caller 9 (Bob):  
 I'm calling for Art Bell.
 
-[01:11:50] Art Bell:  
+Art Bell:  
 Yes, that's me.
 
-[01:11:50] Caller 9 (Bob):  
+Caller 9 (Bob):  
 Art?
 
-[01:11:50] Art Bell:  
+Art Bell:  
 Yes.
 
-[01:11:50] Caller 9 (Bob):  
+Caller 9 (Bob):  
 This is Bob, down here in Santa Maria, California, KSMA, 1240?
 
-[01:11:50] Art Bell:  
+Art Bell:  
 Yes, sir.
 
-[01:11:50] Caller 9 (Bob):  
+Caller 9 (Bob):  
 Good morning, sir. I've been trying to call you. I'm a long-time listener, first-time caller.
 
-[01:11:50] Art Bell:  
+Art Bell:  
 Okay.
 
-[01:11:51] Caller 9 (Bob):  
+Caller 9 (Bob):  
 You got a copy on me, sir?
 
-[01:11:51] Art Bell:  
+Art Bell:  
 I hear you fine.
 
-[01:11:51] Caller 9 (Bob):  
+Caller 9 (Bob):  
 Okay, okay. I had a complaint, but now I don't think I want to complain. I'd just like to talk to you and share a little of my situation with you, if I might.
 
-[01:11:52] Art Bell:  
+Art Bell:  
 Well, I have a guest, sir. Are you calling for my guest?
 
-[01:11:52] Caller 9 (Bob):  
+Caller 9 (Bob):  
 No, I was just calling.
 
-[01:11:52] Art Bell:  
+Art Bell:  
 All right. Well, thank you very much, but please call back at another time. And on the toll free line, you're on the air with Preston Nichols. Good evening.
 
-[01:11:53] Caller 10:  
+Caller 10:  
 Yes. Hello?
 
-[01:11:53] Art Bell:  
+Art Bell:  
 Hello.
 
-[01:11:53] Caller 10:  
+Caller 10:  
 Yeah, I just wondered if you can tell me, he advertised the shortwave radio the other night, and I didn't get the telephone number.
 
-[01:11:53] Art Bell:  
+Art Bell:  
 All right, I'll give it to you. 1-800-522-8863. 1-800-522-8863. On the wild card line, you're on the air with Preston Nichols. Hello.
 
 [01:11:54] Caller 11 (Lance):  
