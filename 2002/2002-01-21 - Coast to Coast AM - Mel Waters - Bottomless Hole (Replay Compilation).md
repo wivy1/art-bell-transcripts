@@ -3429,10 +3429,10 @@ Yeah.
 With a parcel of money.
 
 [02:32:44] Mel Waters:  
-They, I'll tell you, they basically gave me a quarter of a million dollars a month for the property.
+They, I'll tell you, they basically gave me $250,000 a month for the property.
 
 [02:32:49] Art Bell:  
-A quarter of a million dollars a month, my God! And so you were, and I know you were in Australia because you sent me
+$250,000 a month, my God! And so you were, and I know you were in Australia because you sent me
 
 [02:32:56] Mel Waters:  
 Absolutely
