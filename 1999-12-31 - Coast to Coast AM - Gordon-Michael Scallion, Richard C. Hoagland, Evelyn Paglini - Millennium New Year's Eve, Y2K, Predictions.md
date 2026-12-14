@@ -2928,37 +2928,82 @@ Highway. But you got out of there before that occurred.
 Yeah, I moved out of town, and I just have a bad feeling now
 
 [04:12:57] Art Bell:  
-About the Bay Area. Well, everybody's always nervous about the Bay Area. Everybody's always nervous, and they have reason to be because there's a big fault line there, and every now and then it hiccups. To make this commercial. Okay, very good. We have got to get our little sound on there, and and then we'll be back underway. Little sound, where are you? That's more like it. All right, west of the Rockies, you are on the air. Hi, hi, Eric. Hello. This is Doug in Burlington, Wyoming. Hi, Doug. How you doing? Oh, pretty good. I would like to make a prediction. It will be number fifty-seven. Okay. We're
+About the Bay Area. Well, everybody's always nervous about the Bay Area. Everybody's always nervous, and they have reason to be because there's a big fault line there, and every now and then it hiccups. To make this commercial. Okay, very good. We have got to get our little sound on there, and and then we'll be back underway. Little sound, where are you? That's more like it. All right, west of the Rockies, you are on the air. Hi,
 
-[04:13:55] Caller 24:  
-Listening to you on three different stations,
+[04:13:39] Caller 24 (Doug):  
+hi, Eric.
 
-[04:13:59] Caller 24:  
-By the way. That's that's past stereo. Well, my wife's in one end of the house. My buddy of mine's in the other end of the house, and I've got the radio on in the living room, and I'm here in the back. I see. All right. Gordon Michael Scallion hasn't missed over about ninety-four percent, if I remember right, he's got a
+[04:13:40] Art Bell:  
+Hello.
 
-[04:14:17] Art Bell:  
-Very high rate of hit.
+[04:13:41] Caller 24 (Doug):  
+This is Doug in Burlington, Wyoming.
 
-[04:14:19] Caller 24:  
-Well, I would say he's going to make about ninety six to ninety eight to next year. In
+[04:13:44] Art Bell:  
+Hi, Doug. How you doing?
+
+[04:13:47] Caller 24 (Doug):  
+Oh, pretty good. I would like to make a prediction.
+
+[04:13:51] Art Bell:  
+It will be number fifty-seven.
+
+[04:13:54] Caller 24 (Doug):  
+Okay. We're Listening to you on three different stations, By the way.
+
+[04:14:00] Art Bell:  
+That's that's past stereo.
+
+[04:14:02] Caller 24 (Doug):  
+Well, my wife's in one end of the house. My buddy of mine's in the other end of the house, and I've got the radio on in the living room, and I'm here in the back.
+
+[04:14:11] Art Bell:  
+I see. All right.
+
+[04:14:12] Caller 24 (Doug):  
+Gordon Michael Scallion hasn't missed over about ninety-four percent, if I remember right,
+
+[04:14:16] Art Bell:  
+he's got a Very high rate of hit.
+
+[04:14:19] Caller 24 (Doug):  
+Well, I would say he's going to make about ninety six to ninety eight to next year.
 
 [04:14:23] Art Bell:  
-Other words, you agree with what you
+In Other words, you agree with what you Heard?
 
-[04:14:26] Caller 24:  
-Heard? Yes, sir. We've been listening to you since the the minute you came on. We do. My wife and I listen to you every night. This is going to
+[04:14:26] Caller 24 (Doug):  
+Yes, sir. We've been listening to you since the the minute you came on. We do. My wife and I listen to you every night.
 
-[04:14:33] Art Bell:  
-Be my first eight hour programs. I used to do six hour programs as a matter of course for about ten years. Yes, sir. But this will be my
+[04:14:32] Art Bell:  
+This is going to Be my first eight hour programs. I used to do six hour programs as a matter of course for about ten years.
 
-[04:14:42] Caller 24:  
-First eight hour job. We wish the good Lord above that you you do eight hours every night.
+[04:14:39] Caller 24 (Doug):  
+Yes, sir.
+
+[04:14:40] Art Bell:  
+But this will be my First eight hour job.
+
+[04:14:44] Caller 24 (Doug):  
+We wish the good Lord above that you you do eight hours every night.
 
 [04:14:51] Art Bell:  
-You must be you must be a wickend.
+You must be you must be a wickend. No, I'm just kidding.
 
-[04:14:54] Caller 24:  
-No, I'm just kidding. We're I work night I work nights. I'm a heavy equipment operator. I work nights, and my wife listens to you whether I'm home or not. And we've listened to you for-I've listened to you for years. Well, thank her for me, please. Well, she's listening on the other radio, on the other end of the house. She's just dead. What's her first name? Benny.
+[04:14:55] Caller 24 (Doug):  
+We're I work night I work nights. I'm a heavy equipment operator. I work nights, and my wife listens to you whether I'm home or not. And we've listened to you for-I've listened to you for years.
+
+[04:15:05] Art Bell:  
+Well, thank her for me, please.
+
+[04:15:07] Caller 24 (Doug):  
+Well, she's listening on the other radio, on the other end of the house. She's just dead.
+
+[04:15:12] Art Bell:  
+What's her first name?
+
+[04:15:13] Caller 24 (Doug):  
+Benny.
 
 [04:15:14] Art Bell:  
 Benny. All right. Well, you just said hi to her. Okay. Thank you. Thank you, sir. And a happy New Year to you. Well, now Hawaii and our Alaskan friends await. I understand that finally, it is so cold in some parts of Alaska with ice fog that they're not going to be able to fire off the fireworks. Is that true? Remember, on our international line, if you would like to reach us from somewhere else in the world, simply get hold of the AT and T operator, and have her call eight hundred eight nine three zero nine zero three. And on the first time caller line, you're on the air.
@@ -4791,22 +4836,100 @@ Yes.
 Yeah, I was wondering if you ever got around to playing those back to back.
 
 [05:24:20] Art Bell:  
-Well, sure, probably I will. Okay, Art. Listen, you're gonna want to have a good new year and best of luck. Thank you so much. Same to you. West of the Rockies, you're on the air. Hello.
+Well, sure, probably I will.
+
+[05:24:21] Caller 45 (Tom):  
+Okay, Art. Listen, you're gonna want to have a good new year and best of luck.
+
+[05:24:23] Art Bell:  
+Thank you so much. Same to you. West of the Rockies, you're on the air. Hello.
 
 [05:24:27] Caller 46 (Bob):  
 Hi there. I want to try the oldies challenge.
 
 [05:24:30] Art Bell:  
-You do, huh? Yeah, I sure do. We're coming up with the deadline. You got eight minutes, and then, so I'm going to take you through the the rest of this CD. Let me let me start you. Yeah, I know. Let me start you right by Jimmy Jones. Oh man, you're a dangerous one. I can tell right away. All right. And then he kissed me. Oh my God, you may be the one.
+You do, huh?
 
-[05:25:09] Caller 46 (Bob):  
-I can tell. I can tell. I got you. Can you play the beginning of it? Because you faded that in a little bit.
+[05:24:31] Caller 46 (Bob):  
+Yeah, I sure do.
+
+[05:24:32] Art Bell:  
+We're coming up with the deadline. You got eight minutes, and then, so I'm going to take you through the the rest of this CD. Let me let me start you. Yeah, I know. Let me start you right
+
+[05:24:52] Caller 46 (Bob):  
+by Jimmy Jones.
+
+[05:24:54] Art Bell:  
+Oh man, you're a dangerous one. I can tell right away. All right.
+
+[05:25:00] Caller 46 (Bob):  
+And then he kissed me.
+
+[05:25:01] Art Bell:  
+Oh my God, you may be the one.
+
+[05:25:09] Art Bell:  
+I can tell. I can tell. I got you.
+
+[05:25:16] Caller 46 (Bob):  
+Can you play the beginning of it? Because you faded that in a little bit.
 
 [05:25:19] Art Bell:  
-Yeah, yeah, yeah. I'll give it to you. All right. Here we go. I'm Diana. Oh man, you got it. I shouldn't have given you a second chance on that.
+Yeah, yeah, yeah. I'll give it to you. All right. Here we go.
+
+[05:25:24] Caller 46 (Bob):  
+I'm Diana.
+
+[05:25:26] Art Bell:  
+Oh man, you got it. I shouldn't have given you a second chance on that.
 
 [05:25:30] Caller 46 (Bob):  
-Yeah, I know. All right, well... Baby, it's you. Oh, man. You're gonna do me, and... Along comes Mary. Oh, man, I should lose my hundred. Wedding bell blues. Oh, brother. The shoot-shoot song, over here, it's in his kit. Oh, you're just too good. After the rising sun. Oh man. California girls. Oh brother. For your love. You're a dangerous
+Yeah, I know.
+
+[05:25:30] Art Bell:  
+All right, well...
+
+[05:25:33] Caller 46 (Bob):  
+Baby, it's you.
+
+[05:25:34] Art Bell:  
+Oh, man. You're gonna do me, and...
+
+[05:25:40] Caller 46 (Bob):  
+Along comes Mary.
+
+[05:25:43] Art Bell:  
+Oh, man, I should lose my hundred.
+
+[05:25:46] Caller 46 (Bob):  
+Wedding bell blues.
+
+[05:25:47] Art Bell:  
+Oh, brother.
+
+[05:25:50] Caller 46 (Bob):  
+The shoot-shoot song, over here, it's in his kit.
+
+[05:25:53] Art Bell:  
+Oh, you're just too good.
+
+[05:25:56] Caller 46 (Bob):  
+After the rising sun.
+
+[05:25:58] Art Bell:  
+Oh man.
+
+[05:26:00] Caller 46 (Bob):  
+California girls.
+
+[05:26:01] Art Bell:  
+Oh brother.
+
+[05:26:04] Caller 46 (Bob):  
+For your love.
+
+[05:26:06] Art Bell:  
+You're a dangerous
 
 [05:26:07] Art Bell:  
 Person. Thank you. There ain't no. Let's hang thank God!
