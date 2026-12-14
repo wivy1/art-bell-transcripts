@@ -1311,7 +1311,7 @@ Well, that's the point that a lot of my people say should have been the line in 
 Alaska. Knows we we certainly need the oil until we get something else, and that brings me from the politicians, which I'm sure we'll come back to, to you. why can't why can't one of you guys, you scientists, come up with something that'll save our butts here? I mean, some great inhaler of unfriendly gases, or you know, draining something that's going to hurt us otherwise, or do something with science that'll help us out of all of this a little bit.
 
 [01:33:38] Peter Ward:  
-Well, the the best statistic I heard was sort of an incredible number where I read that GM was making a ten thousand dollars profit per SUV. This was the single largest bit of money that came into their inventory. It's a bottom line thing. An SUV is like so marvelous, and once you've got that sort of economic driver, why worry about oil prices? People are still buying.
+Well, the the best statistic I heard was sort of an incredible number where I read that GM was making a $10,000 profit per SUV. This was the single largest bit of money that came into their inventory. It's a bottom line thing. An SUV is like so marvelous, and once you've got that sort of economic driver, why worry about oil prices? People are still buying.
 
 [01:34:04] Art Bell:  
 No, what I'm asking is not that, but why can't you, as scientists, come up with something that will modify the environment, something that will affect in some positive way the environment? Why not look to science for some great solution?
@@ -1401,7 +1401,7 @@ That. Yeah, that's another big gotcha.
 We can't even get past the next quarter, much less think about ten thousand. We haven't done anything for ten thousand years.
 
 [01:38:09] Peter Ward:  
-Art, I think you have to be a little optimistic. I just suspect that in this particular case, if we really put our minds to it, but but the point about putting minds to it, it takes a lot of dollars to put minds to things. And you were mentioning the Manhattan Project. Where where in this political world, with we're about to switch over Social Security, that will cost two trillion bucks if we do this new system. Now that's a lot of change. Two trillion dollars, if it were thrown at the energy problems, would certainly, I think, put us in a much better position than we're going to be.
+Art, I think you have to be a little optimistic. I just suspect that in this particular case, if we really put our minds to it, but but the point about putting minds to it, it takes a lot of dollars to put minds to things. And you were mentioning the Manhattan Project. Where where in this political world, with we're about to switch over Social Security, that will cost two trillion bucks if we do this new system. Now that's a lot of change. $2 trillion, if it were thrown at the energy problems, would certainly, I think, put us in a much better position than we're going to be.
 
 [01:38:41] Art Bell:  
 Okay, well that's what I was asking. In other words, with enough money and enough will, and a let's go to the moon kind of attitude about it, could we come up? Could science pull pull something out for us?
@@ -1476,7 +1476,7 @@ Right, if we agree that oil is shaping our foreign policy, which is not then nec
 There's somewhere on the line some bottom line company is making a profit for us not to do that. All that foreign oil is going through companies which make a whole lot of money selling foreign oil, selling giant SUVs makes General Motors and a lot of other companies a hell of a lot of money. Shareholders demand that the stock market keep going up a few percent every year. We all say, " Well, that's how we're going to make our money." The stock market. How do you think that happens? It's called profits. So that's you know I'm sounding like an old communist here, and I'm way out of my field, but it sure makes common sense to me that were there an economic motive, it would change quickly.
 
 [01:44:39] Art Bell:  
-Huh. Again, what sort of event do you think would have to occur to change all the minds, including the the politicians, virtually everybody, screaming at once? Because right now, as long as it's here, it seems as though Americans, as long as they can get their gas, I mean, they're cool. So, so, how big a crisis does it have to be? Three dollars a gallon, five dollars a gallon, ten dollars a gallon. Where does it all break apart, Peter?
+Huh. Again, what sort of event do you think would have to occur to change all the minds, including the the politicians, virtually everybody, screaming at once? Because right now, as long as it's here, it seems as though Americans, as long as they can get their gas, I mean, they're cool. So, so, how big a crisis does it have to be? $3 a gallon, $5 a gallon, $10 a gallon. Where does it all break apart, Peter?
 
 [01:45:17] Peter Ward:  
 Well, my sense is the event. Yeah, we keep talking about an event, and and let's go back to.
@@ -2232,7 +2232,7 @@ Are you okay with this so far, Peter?
 No, I'm going to disagree gently, but go ahead. Let's finish up.
 
 [02:26:57] Caller 14 (Paul):  
-Okay. The second point is about three or four months ago, I read letters by two scientists to the industrial physicist, where they said that in the geologic record, it shows that carbon dioxide lags global warming rather than leads global warming. And the third point I had to make is, back in 1954, I was paying between 25 and 30 cents a gallon for my gasoline. At the time, I was making a dollar an hour. That same job pays at least twenty dollars an hour now, so it's twenty times as much. And yet, the price of gasoline is only eight times as much, which means it's probably a much better bargain.
+Okay. The second point is about three or four months ago, I read letters by two scientists to the industrial physicist, where they said that in the geologic record, it shows that carbon dioxide lags global warming rather than leads global warming. And the third point I had to make is, back in 1954, I was paying between 25 and 30 cents a gallon for my gasoline. At the time, I was making $1 an hour. That same job pays at least $20 an hour now, so it's twenty times as much. And yet, the price of gasoline is only eight times as much, which means it's probably a much better bargain.
 
 [02:27:42] Art Bell:  
 Do you work for Exxon?
@@ -2532,7 +2532,7 @@ No, I've had a lot of debates with him.
 Do you think Jill would debate you again?
 
 [02:49:00] Peter Ward:  
-She might. I mean, there was a really funny moment. I was with Paul Allen when when she was trying to talk Paul out of the twelve million dollars, and I handed him a copy of my book Rare Earth, which had just come out. And it was kind of like the scene in The Exorcist. It was like, "It burns! It burns! Get away from him! He's the devil!"
+She might. I mean, there was a really funny moment. I was with Paul Allen when when she was trying to talk Paul out of the $12 million, and I handed him a copy of my book Rare Earth, which had just come out. And it was kind of like the scene in The Exorcist. It was like, "It burns! It burns! Get away from him! He's the devil!"
 
 [02:49:19] Art Bell:  
 Yes. Well, I can see how they would think of you that way. All right, East of the Rockies. You're on the air with Peter Ward. Good morning. Hello there. East of the Rockies. going once, going twice. Are you there?
