@@ -407,7 +407,19 @@ Okay, you're looking over Palos Verdes. What directions are you heading right no
 Let's see. I'm east of Palos Verdes. I'm more west - I'm more or less just kind of, right now, I'm just immobile. I'm kind of stabilized right here.
 
 [00:28:36] Ground crew (recording):  
-You're moving? You're just in one spot. You're right. You're over us. We can see you. So you got to be. You have to be kind of north. You're a little north of our house right here. Over. You're over house 30s. North of our house. Can you see anything besides just houses? Only the north. No. Has the airport been notified? Over. No, they still are. They need a lot of questions. Hey, just keep throwing up your directions and you're moving. After you're turned, or every time you change. Well, do over. We can see you now. We see you right over north of us. We can see the whole craft. You are - you look like you're moving south, down towards San Pedro.
+You're moving? You're just in one spot. You're right. You're over us. We can see you. So you got to be. You have to be kind of north. You're a little north of our house right here. Over. You're over house 30s. North of our house. Can you see anything besides just houses? Only the north. No.
+
+[00:28:54] Larry Walters:  
+Has the airport been notified? Over.
+
+[00:28:57] Ground crew (recording):  
+No, they still are. They need a lot of questions. Hey, just keep throwing up your directions and you're moving. After you're turned, or every time you change.
+
+[00:29:07] Larry Walters:  
+Will do, over.
+
+[00:29:08] Ground crew (recording):  
+We can see you now. We see you right over north of us. We can see the whole craft. You are - you look like you're moving south, down towards San Pedro.
 
 [00:29:19] Larry Walters:  
 If I wanted to come down, it'd be very hazardous, even if I wanted to. There are houses, there are open fields. Over.
@@ -521,7 +533,13 @@ What airport did you depart from?
 The closest airport would be... [unclear] Torrance would be the closest. Torrance Airport would be closest from my departure.
 
 [00:34:39] Mark Barry:  
-Mr. Bell. Yes, I'm going to stop it right there, and I'll let listeners listen to the rest of it. I'm afraid it's getting hard to listen because he's going out of range there with the CB. But if they want to listen to it, they're welcome to go to my website. There's about three or four more minutes there as he's talking with those agencies, but it's getting out of range.
+Mr. Bell.
+
+[00:34:41] Art Bell:  
+Yes.
+
+[00:34:41] Mark Barry:  
+I'm going to stop it right there, and I'll let listeners listen to the rest of it. I'm afraid it's getting hard to listen because he's going out of range there with the CB. But if they want to listen to it, they're welcome to go to my website. There's about three or four more minutes there as he's talking with those agencies, but it's getting out of range.
 
 [00:34:59] Art Bell:  
 Yeah, they just couldn't get it through their heads, could they? No, that he didn't take off from any airport, and he's sitting up there in his lounge chair trying to figure out the closest airport he could name that would make them happy.
