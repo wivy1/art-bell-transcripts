@@ -1154,13 +1154,13 @@ It's just write to me at IF, Box 30233, New York, New York 10011.
 [01:31:46] Art Bell:  
 All right, very good. Let's keep moving, Budd. Boy, I'll tell you, these are busy phones. Line three, you're on the air with Budd Hopkins in Las Vegas.
 
-[01:31:54] Caller 8:  
+[01:31:54] Caller 8 (Texas Bob):  
 Yeah, our Texas Bob. San Jose, California.
 
 [01:31:56] Art Bell:  
 San Jose. How you doing?
 
-[01:31:58] Caller 8:  
+[01:31:58] Caller 8 (Texas Bob):  
 Fine. Just a real quick comment. McDonald's paper, McDaniel's paper, referred to by Drasin, defines a very pragmatic methodology with which to prove or disprove Hoagland's Mars structures hypothesis, and it's kind of pertinent here. McDaniel's also, in the same paper, compares NASA's ignorance to the Catholic Church's condemnation of Copernicus's astronomy and mathematics, and it kind of goes hand in hand with some of the things that people are. Mr. Hopkins certainly is having experiences with that are being denied by the government.
 
 Now, I have two questions for you, Mr. Hopkins, and then I'll take them off the air. Yeah, with reference to your paper, ethical implications of UFO abduction, and Lear's public statements of alien farming human and animal body parts for sustenance. How do you see his story? And my second question is: Why would someone of your stature bother to acknowledge someone as inconsequential as Philip Klass? And I'll take my answers off the air. All right.
