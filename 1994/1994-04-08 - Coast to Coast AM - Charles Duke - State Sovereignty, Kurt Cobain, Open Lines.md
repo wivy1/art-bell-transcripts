@@ -25,7 +25,7 @@ Prayer in school. Mississippi has now become the fourth state to find a way arou
 
 Kurt Cobain, and I guess this shows how out of touch I'm beginning to get with rock and roll. Kurt Cobain was one of the nation's top rock and roll singers. I never heard of Kurt Cobain. He was the lead singer for a group called Nirvana, and I guess yesterday he committed suicide. Born in 1967, died in 1994. Shotgun blast, self-administered, up in the Seattle area. He originated a music and fashion style called grunge. Do any of you happen to know what grunge is? I'm embarrassed. Not only did I not know who Kurt Cobain was, but I've not heard of grunge either. I have heard just of Nirvana.
 
-It is the same old story: drugs, alcohol problems. But he sold fifteen. Kurt and the group sold fifteen million albums. And you've always got to wonder why all of these artists have to go so early. You could run through a whole list of them, and and I won't do it. I won't bore you with that. But you know the number of rock stars that have one way or the other left this world by their own hand, and you have to wonder why there's so much of it. Why do they do it? Is it the pressure? Is it the drugs? Is it the alcohol? What is it? Do they just want to be remembered as a young, pretty corpse, as the old saying goes. Or, what is the story here? Is the pressure just too much for them? I I don't know. Just open to speculation.
+It is the same old story: drugs, alcohol problems. But he sold fifteen. Kurt and the group sold fifteen million albums. And you've always got to wonder why all of these artists have to go so early. You could run through a whole list of them, and I won't do it. I won't bore you with that. But you know the number of rock stars that have one way or the other left this world by their own hand, and you have to wonder why there's so much of it. Why do they do it? Is it the pressure? Is it the drugs? Is it the alcohol? What is it? Do they just want to be remembered as a young, pretty corpse, as the old saying goes. Or, what is the story here? Is the pressure just too much for them? I don't know. Just open to speculation.
 
 I got this fax from Danny Castillo in Albuquerque. Hello, Art. Thank you for your fair response and reading my fax over the air. It felt good to get that out. I love your programs. Find myself absolutely hooked on your many intriguing topics. As for the flogging of Michael, I'm in absolute agreement in the punishment to be administered. I'm sure this young man was in full agreement to any and all hospitable benefit provided by the Singapore government and its people, therefore, he should accept the punishment, in concurrence of their laws, with the same grace.
 
@@ -319,16 +319,16 @@ I started paying attention about that time, wondering how he was going to deal w
 Yes.
 
 [00:33:33] Caller 4:  
-And that's when I started to follow it. I pretty much agreed with what he was doing at that time. I thought I didn't agree with everything that he'd done, but I I was pretty much for a lot of things that he was doing. And then when when Bush was re was elected, I was pretty happy about that. I didn't want Dukakis in, and I was very thoroughly unhappy when President Clinton got into office.
+And that's when I started to follow it. I pretty much agreed with what he was doing at that time. I thought I didn't agree with everything that he'd done, but I was pretty much for a lot of things that he was doing. And then when when Bush was re was elected, I was pretty happy about that. I didn't want Dukakis in, and I was very thoroughly unhappy when President Clinton got into office.
 
 [00:33:58] Art Bell:  
-Well, that pretty well matches my. I wasn't very happy with George Bush in the when, would just toward the end of his term, and I I feel in a way I may have contributed to the election of Bill Clinton. I don't know, but I I just was not happy with George Bush, and I I don't retract that now.
+Well, that pretty well matches my. I wasn't very happy with George Bush in the when, would just toward the end of his term, and I feel in a way I may have contributed to the election of Bill Clinton. I don't know, but I just was not happy with George Bush, and I don't retract that now.
 
 [00:34:16] Caller 4:  
 What depresses me is now I'm later in life. I'm 35 years old, but I'm not that old. But what depresses me is I in this presidency, I've tried to get involved. Like during the tax hike, I called my senators. I called my congressmen. I urged them to vote against the tax hike, and they said, "What are you? Are you rich? Is this going to affect you?" I said, "No, I make about $25,000 to $30,000 a year. I'm not rich." They said, "Well, it won't affect you that bad." I said, "Well, the people that pay me, it's going to affect them."
 
 [00:34:47] Art Bell:  
-Well, I think it is. Yeah, it is. If you really think about it, an indictment of them that they would say to you, "Look, it's not going to affect you. What do you care? Get out of my face." That's an indictment of them because it it it it presumes that they think you would only act on self-interest.
+Well, I think it is. Yeah, it is. If you really think about it, an indictment of them that they would say to you, "Look, it's not going to affect you. What do you care? Get out of my face." That's an indictment of them because it presumes that they think you would only act on self-interest.
 
 [00:35:06] Caller 4:  
 That's right. I told them. I said, "I'm not a rich person, but the person that pays me is, and they need incentive to do business." And I'm a truck driver. I travel all across 48 states, and they've crunched the truck driving industry something terrible, just like the air of the other people.
@@ -400,10 +400,10 @@ No, no, no. That's a misconception about the postal service. The there is a lot 
 There is really.
 
 [00:37:56] Caller 5:  
-I'm not kidding. People get hired by the fact that they have relatives that work in the service. It happens all the time. Let me tell you, Art. It's a living nightmare, and and you wonder why you know fellow employees are shooting each other. It's no accident. I mean,
+I'm not kidding. People get hired by the fact that they have relatives that work in the service. It happens all the time. Let me tell you, Art. It's a living nightmare, and you wonder why you know fellow employees are shooting each other. It's no accident. I mean,
 
 [00:38:13] Art Bell:  
-Yeah. Well, what I've heard, and this is what I would like to ask you about, there's a very great deal of pressure. In other words, the the little guy, the sorter, those type people, they are under intense, continuous pressure, and that causes some of them to break. Is that about right?
+Yeah. Well, what I've heard, and this is what I would like to ask you about, there's a very great deal of pressure. In other words, the little guy, the sorter, those type people, they are under intense, continuous pressure, and that causes some of them to break. Is that about right?
 
 [00:38:31] Caller 5:  
 Some. It depends on who you are. Some, yes. Some are held to productivity standards which are rigidly enforced, while others aren't because you know they happen to be in a clique or have you know related to somebody. It's really a terrible situation. There's a lot of stress in there, a lot of anger, a lot of hatred.
@@ -412,7 +412,7 @@ Some. It depends on who you are. Some, yes. Some are held to productivity standa
 So, in other words, I should not be surprised when some of my mail gets ripped up or doesn't get to me.
 
 [00:39:00] Caller 5:  
-No, it's really from what I see and observe, it's pretty commonplace. You know, as a matter of fact, you know, you hear the stories all the time. Also, until it got caught, you know, and and got you know booted out the door. And let me tell you one story before I go. I actually observed somebody coming in our postal facility wearing a flak jacket, and he was he he was a temporary casual worker. He came in, he was intoxicated, wearing a flak jacket, armed with a thirty eight special.
+No, it's really from what I see and observe, it's pretty commonplace. You know, as a matter of fact, you know, you hear the stories all the time. Also, until it got caught, you know, and got you know booted out the door. And let me tell you one story before I go. I actually observed somebody coming in our postal facility wearing a flak jacket, and he was he he was a temporary casual worker. He came in, he was intoxicated, wearing a flak jacket, armed with a thirty eight special.
 
 [00:39:30] Art Bell:  
 Oh well, that's good.
@@ -424,13 +424,13 @@ I went.
 That's nice.
 
 [00:39:32] Caller 5:  
-I went to the management and and notified them, and they got security, and and the security got him. They arrested him.
+I went to the management and notified them, and they got security, and the security got him. They arrested him.
 
 [00:39:38] Art Bell:  
 Well, why did you have to tell the management about this? I mean, that'd be a pretty obvious thing for anybody.
 
 [00:39:43] Caller 5:  
-No, it's not. Not in. Not in a main postal facility where there's. And and you know what, Art? The goal of it all is that fellow workers called me a snitch.
+No, it's not. Not in. Not in a main postal facility where there's. And you know what, Art? The goal of it all is that fellow workers called me a snitch.
 
 [00:39:54] Art Bell:  
 Called you a snitch. All right, I've got to go. Thank you very much for the call. Good lord. Comes in in a flak jacket with a thirty-eight strapped to his side. Could that really be? Could it really be? On the toll-free line, you're on the air. Good morning.
@@ -540,7 +540,7 @@ The efforts going on there, and I won't repeat those. But all over the West, I'm
 Yes, I know.
 
 [00:51:47] Charles Duke:  
-And I'm trying to find peaceful ways to. I think if we could redistribute more of what this country was intended to be, more what our Constitution guarantees that it should be, then we have a chance of holding the country together and going another 200 years into the future. If we cannot, then you know something like Los Angeles is going to happen again, or a Waco, or something like that is going to happen, and and I'm not sure what direction the country will go after that.
+And I'm trying to find peaceful ways to. I think if we could redistribute more of what this country was intended to be, more what our Constitution guarantees that it should be, then we have a chance of holding the country together and going another 200 years into the future. If we cannot, then you know something like Los Angeles is going to happen again, or a Waco, or something like that is going to happen, and I'm not sure what direction the country will go after that.
 
 [00:52:17] Art Bell:  
 Yeah, I'm worried about exactly the same thing, Representative. What's the politics of what you've done? How have you managed to do it? Why hasn't there been more more more in the way of a federal attempt to influence this away and strangle it in its cradle. How have you done this?
@@ -574,7 +574,7 @@ And what I tried to do is put together a resolution that was sort of the state's
 So it really restates for the state the Tenth, the federal Tenth Amendment.
 
 [00:55:05] Charles Duke:  
-That's exactly right. But it is a claim of sovereignty not only to the federal government, the United States government, but to the rest of the world. We are in effect a sovereign state in a in a League of Nations, if you will, or or a League of States known as the United States. And it was always intended that we have sovereignty over certain powers, and it was intended that we yield certain powers to the federal government. That's what the Constitution was.
+That's exactly right. But it is a claim of sovereignty not only to the federal government, the United States government, but to the rest of the world. We are in effect a sovereign state in a in a League of Nations, if you will, or a League of States known as the United States. And it was always intended that we have sovereignty over certain powers, and it was intended that we yield certain powers to the federal government. That's what the Constitution was.
 
 But the Constitution, as we know it today, would never have been adopted had that disclaimer, if you will, not been in there. And fortunately, our founders had enough support that they said, you know, if you don't put this in there that says, in case we forgot anything, everything else belongs to the states.
 
@@ -612,7 +612,7 @@ At the point where the federal government says, "Well, okay, we just won't send 
 Well,
 
 [00:59:00] Charles Duke:  
-I think by doing that, the dispute would be settled. I don't think the federal government wants to challenge this anywhere along the way, and and so in my
+I think by doing that, the dispute would be settled. I don't think the federal government wants to challenge this anywhere along the way, and so in my
 
 [00:59:10] Art Bell:  
 All representative, I don't know what choice they're going to have if they don't stop it with you where it is beginning, then is it not likely to, as you've already pointed out with all the inquiries, spread like wildfire? And then where are those bureaucrats going to be?
@@ -630,7 +630,7 @@ All right. What
 We'll see if it'll pass.
 
 [01:00:04] Art Bell:  
-What legal views have you had, official legal views, if this eventually does end up in in court, at some level of court or another, will it all hold up?
+What legal views have you had, official legal views, if this eventually does end up in court, at some level of court or another, will it all hold up?
 
 [01:00:15] Charles Duke:  
 Well, I believe it will. One particular case that we have going for us is the case of New York versus the United States. And in the case of New York versus the United States, the federal government was attempting to require New York to accept radioactive waste, and New York claimed exemption under the Tenth Amendment to the United States Constitution.
@@ -639,7 +639,7 @@ That went all the way to the Supreme Court, and here's the good news for America
 
 And the court further ruled that the United States government may not commandeer the resources of the state of New York; that they may only urge New York to comply. They may not require New York to comply. That's a very powerful ruling. It did reaffirm the Tenth Amendment.
 
-It is my belief, and the belief of of the legal consultants that I've talked to, that they would affirm the Tenth Amendment. That's why, in very many cases, you'll find that if a lawsuit begins, The government bureaucratic agent will settle. They do not want any of these cases getting to the Supreme Court because they feel confident. I'm sure the same as we do that the Supreme Court would affirm the Tenth Amendment immunity for states.
+It is my belief, and the belief of the legal consultants that I've talked to, that they would affirm the Tenth Amendment. That's why, in very many cases, you'll find that if a lawsuit begins, The government bureaucratic agent will settle. They do not want any of these cases getting to the Supreme Court because they feel confident. I'm sure the same as we do that the Supreme Court would affirm the Tenth Amendment immunity for states.
 
 [01:01:47] Art Bell:  
 In a way, what you're attempting is a bloodless revolution. I'm going to ask you if you would please.
@@ -659,9 +659,9 @@ All right, stand by. We're interviewing Representative Charles Duke, and you wil
 Yeah, I know. Pretty strong word, but you know I want to agree with you in what you said earlier. I do talk radio five hours a night, sir, and I'm I listen to the people on these lines, and I'm telling you right now, they are frustrated and they're angry to the degree that I'm beginning to get concerned. So I have been pleading with them and pleading with them to do something just about like what you're doing right now. That our Constitution ultimately is a wonderful document, and that it all can hold up, and we really can change things in the system, and that's what you're doing. And so maybe there's hope.
 
 [01:02:49] Charles Duke:  
-I I believe there is hope. You know, when I started this, we were reacting to this emissions program that the EPA is attempting to foist on the country right now, and it's just a horrible program. It really has nothing to do with clean air. It has to do with a power struggle between bureaucrats in Washington and state legislatures around the country. And there might be some. There's even some indication that in at least one case there might be some fraud involved and and some other things. So you know, they're really, in my opinion, I'm sort of an environmentalist myself, and and I'm afraid that if this kind of ugliness continues, then they're going to set back environmentalism a long, long way if they continue.
+I believe there is hope. You know, when I started this, we were reacting to this emissions program that the EPA is attempting to foist on the country right now, and it's just a horrible program. It really has nothing to do with clean air. It has to do with a power struggle between bureaucrats in Washington and state legislatures around the country. And there might be some. There's even some indication that in at least one case there might be some fraud involved and some other things. So you know, they're really, in my opinion, I'm sort of an environmentalist myself, and I'm afraid that if this kind of ugliness continues, then they're going to set back environmentalism a long, long way if they continue.
 
-And so you know, I I was really frustrated with that, and I was saying, what can we do in order to protect. Do we have rights that we have not yet asserted?
+And so you know, I was really frustrated with that, and I was saying, what can we do in order to protect. Do we have rights that we have not yet asserted?
 
 And I've done an awful lot of reading. I was looking at the ultimatum resolution at one point. You're probably familiar with that.
 
@@ -697,12 +697,12 @@ And we own the night. I'm interviewing Representative Charles Duke from Colorado
 Yes, I am.
 
 [01:07:13] Art Bell:  
-All right. There are many things proposed in state senates across the country that are wild and you know really never have a chance of passage. This thing though is going to pass, isn't it? What is the process? It's now through the House. It's going to go to the Senate. You expect passage there, and and I understand that your governor doesn't have to sign it. Is that right?
+All right. There are many things proposed in state senates across the country that are wild and you know really never have a chance of passage. This thing though is going to pass, isn't it? What is the process? It's now through the House. It's going to go to the Senate. You expect passage there, and I understand that your governor doesn't have to sign it. Is that right?
 
 [01:07:35] Charles Duke:  
-That's exactly correct. We our initial assessment is that there are very few governors that would be supportive of this kind of redistribution of power, which is ironic in a way because the governors would be in effect bigger fish on a smaller pond. But I suspect many governors may be trying to arrange some sort of a Washington appointment for themselves. That's certainly true here in Colorado, and and so they don't want to see the power redistributed. They expect to be the wielders of that power someday. I see. I don't think so. It's nice that it's isolated from the governor.
+That's exactly correct. We our initial assessment is that there are very few governors that would be supportive of this kind of redistribution of power, which is ironic in a way because the governors would be in effect bigger fish on a smaller pond. But I suspect many governors may be trying to arrange some sort of a Washington appointment for themselves. That's certainly true here in Colorado, and so they don't want to see the power redistributed. They expect to be the wielders of that power someday. I see. I don't think so. It's nice that it's isolated from the governor.
 
-But in any case, it the process is it first goes to committee in the house and it passed that committee eight to one, and then we were having trouble getting it scheduled on the floor. That's under the control of leadership, of course. And you know, when you're in this business, Art, you know this as well as I do. You're you're not sure who your friends are, and so we imagined all sorts of weird and paranoid things, and finally we're able to get it scheduled in the house, and and it did pass 51 to 13 in the house. Of course, I'd been working the delegation up until that time, and I knew we had the votes to get it out of the house, and then in the Senate, when it does pass the House, then it goes to the Senate for a similar process.
+But in any case, it the process is it first goes to committee in the house and it passed that committee eight to one, and then we were having trouble getting it scheduled on the floor. That's under the control of leadership, of course. And you know, when you're in this business, Art, you know this as well as I do. You're you're not sure who your friends are, and so we imagined all sorts of weird and paranoid things, and finally we're able to get it scheduled in the house, and it did pass 51 to 13 in the house. Of course, I'd been working the delegation up until that time, and I knew we had the votes to get it out of the house, and then in the Senate, when it does pass the House, then it goes to the Senate for a similar process.
 
 In the Senate, we have eight sponsors going in, and all of those sponsors are in leadership. So we expect fairly smooth sailing in the Senate. In fact, even smoother there than in the House, and we should it should have been introduced today. I didn't go over to check in the Senate to see if it was, but hopefully they'll hear it in committee next week, and then by the week following at the latest, hear it on the full Senate.
 
@@ -710,7 +710,7 @@ In the Senate, we have eight sponsors going in, and all of those sponsors are in
 What kind of behind-the-scenes pressure have you been getting from the governor or from the federal government? Has there been any at all?
 
 [01:09:46] Charles Duke:  
-None at all. The governor knows that he's not in this loop. We are the Colorado legislature expressing the will of our people through their representatives. It's sort of representative government at its at its most primal level, and I can tell you the feelings that I've had in this thing are very primal feelings. It's hard to describe, and I I hope that some of your listeners share that feeling. But I haven't seen any resistance, whatever. I I think there's an advantage in that many of the bureaucrats they they think it's sort of a flea, and they just don't think it's worthy of their time.
+None at all. The governor knows that he's not in this loop. We are the Colorado legislature expressing the will of our people through their representatives. It's sort of representative government at its at its most primal level, and I can tell you the feelings that I've had in this thing are very primal feelings. It's hard to describe, and I hope that some of your listeners share that feeling. But I haven't seen any resistance, whatever. I think there's an advantage in that many of the bureaucrats they they think it's sort of a flea, and they just don't think it's worthy of their time.
 
 [01:10:27] Art Bell:  
 A flea, but
@@ -718,7 +718,7 @@ A flea, but
 [01:10:28] Charles Duke:  
 I can yeah, but I can tell you that the state of California told me today that they expect to introduce the same resolution next week.
 
-I was told that it was introduced in Texas last week. I'm still trying to confirm that. I'm getting calls from Massachusetts and New York and Minnesota and New Jersey and other states around the union that are intending to take serious efforts trying to get it passed in in their states.
+I was told that it was introduced in Texas last week. I'm still trying to confirm that. I'm getting calls from Massachusetts and New York and Minnesota and New Jersey and other states around the union that are intending to take serious efforts trying to get it passed in their states.
 
 I think when when other states join with us, then I don't think the feds have a choice. They must deal with it.
 
