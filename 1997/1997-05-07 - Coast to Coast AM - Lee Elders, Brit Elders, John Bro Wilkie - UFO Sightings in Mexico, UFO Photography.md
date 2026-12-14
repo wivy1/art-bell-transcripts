@@ -263,7 +263,7 @@ All right, let's go back even further. You folks investigated heavily the Billy 
 Yeah.
 
 [00:28:35] Art Bell:  
-All right. I've got a fax here from Brian, wherever Brian is, and it says, " Hi, Art. In Kal Korff's latest book, he proved Billy Meyer to be a hoaxer beyond any doubt. Would you please ask the Elders if they still believe Billy Meyer is genuine, and if they have an opinion of Kal Korff? Thanks, Brian."
+All right. I've got a fax here from Brian, wherever Brian is, and it says, " Hi, Art. In Kal Korff's latest book, he proved Billy Meier to be a hoaxer beyond any doubt. Would you please ask the Elders if they still believe Billy Meier is genuine, and if they have an opinion of Kal Korff? Thanks, Brian."
 
 [00:28:57] Brit Elders:  
 Okay. I believe personally and as an investigator that something was going on with Meyer between the years 1975, 76, and 1981, 82. I don't know what's going on there now. We finished our investigation into that case in 1982.
@@ -329,7 +329,7 @@ I'm not saying that. I'm saying if they're not genuine.
 Right. Now they were analyzed at JPL, and Robert Post, who was with JPL, said that he couldn't detect any manner in which they had been hoaxed. They were analyzed in so many different places that to say that they're hoaxed with the technology that was available in 1976 is really pretty phenomenal. As for Mr. Corf's book, I'm not familiar with it, so I don't really know. I haven't seen it. I don't know what he's saying.
 
 [00:33:42] Art Bell:  
-Well, there have been a number of people who have tried to who have said the Billy Meyer thing is a hoax? I am not necessarily one of those people. I thought you might be familiar with the book, but apparently not. So, as far as your investigation is concerned, when you ended it, the Meier business was genuine.
+Well, there have been a number of people who have tried to who have said the Billy Meier thing is a hoax? I am not necessarily one of those people. I thought you might be familiar with the book, but apparently not. So, as far as your investigation is concerned, when you ended it, the Meier business was genuine.
 
 [00:34:04] Lee Elders:  
 It was genuine up to a point. In 1982, that's when we terminated the investigation because that was the end of it. There was no more hard evidence coming in.
