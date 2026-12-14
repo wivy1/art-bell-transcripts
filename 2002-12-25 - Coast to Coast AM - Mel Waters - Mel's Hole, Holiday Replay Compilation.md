@@ -74,7 +74,7 @@ Yeah, so we're you know we're heading back and we're near Portland. Then he turn
 Yeah, I got a lot of hey, I'm dangling here. What's the story on Mel's hole now? Let's bring everybody just very quickly the one and one. You found you had a piece of property in Washington.
 
 [00:04:29] Mel Waters:  
-Yeah, out near Ellensburg, Washington, the center of Washington State, near the Manastash Ridge, which is sort of like the mountain range that runs long. Ellensburg is in the Kittitas Valley, and so you got a valley, you've got mountain ranges and ridges and so forth, and that's basically where the property is located out there.
+Yeah, out near Ellensburg, Washington, the center of Washington State, near the Manastash Ridge, which is sort of like the mountain range that runs along. Ellensburg is in the Kittitas Valley, and so you got a valley, you've got mountain ranges and ridges and so forth, and that's basically where the property is located out there.
 
 [00:04:51] Art Bell:  
 Tell them what happened. Go ahead, tell them. Well, what happened with the property?
@@ -140,7 +140,7 @@ It was nine feet across and it had a retaining wall around the top of it and the
 No splash, no crash, no bang, nothing.
 
 [00:06:56] Mel Waters:  
-And it seemed to be it didn't look like it tapered it looked you know from everything the eye could see
+And it seemed to be it didn't look like it tapered it looked you know from everything that I could see
 
 [00:07:02] Art Bell:  
 It looked as wide as far as you could-
@@ -3026,7 +3026,7 @@ Out in the boondocks, he's got a shack that you know, if it burned down, he woul
 Gotcha.
 
 [02:15:33] Mel Waters:  
-But he decides, okay, well, there's no way to really trace me, you know, two years, so I'm not going to get any trouble. So we say, okay, we you know, get back with this guy here. This is exactly where to find it, you know, tell him how to get there, and so at that point, there's a team dispatched to the site of the former camp.
+But he decides, okay, well, there's no way to really trace me, you know, two years, so I'm not going to get any trouble. So we say, okay, we you know, get back with this guy here. This is exactly where to find it, you know, tell him how to get there, and so at that point, there's a team dispatched to the site of the former cabin.
 
 [02:15:52] Art Bell:  
 A team, a
