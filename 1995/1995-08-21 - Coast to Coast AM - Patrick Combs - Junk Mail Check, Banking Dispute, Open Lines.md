@@ -39,9 +39,9 @@ Interesting fact about the Citadel in South Carolina: 40 of all the CEOs, heads 
 
 Now to the story of Patrick Combs. This was reported by NBC last night, and I was so amazed that I called Patrick Combs on the phone, got his machine, and you never know. We may hear from Patrick tonight or tomorrow. But here is Patrick's story. You know the junk mail. If you've been living in a place long enough, you begin to get a lot of junk mail. I get it. Most of us get it, you know the kind where you see a check with your name. Usually it shows through a little clear spot in the envelope, and you can just see a check in there, and you go yes. But it's one of those offers, you know, and inside the check says, this could be yours. This could be your check, only in little tiny print somewhere it says non negotiable. It's a big come on. You've all seen them. Well, Patrick Combs of San Francisco thought what the hell, so he took the check just for the fun of it. He says like depositing Monopoly money, he says, and deposited the check in his checking account. Now, bear in mind, he did not sign it. He did not endorse it. He just put it in the deposit envelope, and put it in the First Interstate ATM there in San Francisco. Well, guess what? They honored the check.
 
-He was sure some teller would look at this and laugh. The teller looked at it and put $95,093.35 in his account. He freaked out. He called the bank, but the bank, over a period of several days, apparently insisted that it was in his account, his money. So, in frustration, he drew the money out of the bank And got a cashier's check for ninety five thousand dollars in change, and put it in a safety deposit box. Then a couple of days later, the bank realized what they had done and went, " Oops!" And they came to him and demanded it back. Well, he's he has not given it back yet. Now he says he might give it back. All he wants is the bank president to call him up and say, " Let's go to go to lunch." Not a big demand, I suppose. Thus far, no comment from First Interstate. Now, I'm not an attorney, but I wonder what an attorney would say. Now, he didn't sign the check. It's the bank's mistake. I suppose legally he's got to give it back. The more I think about it, no way he could keep it, is there? Or could he? Is it the bank's error legally? I I I would I would tend to say he's probably got to give it back, and I would also tend to say that he deserves having lunch with the president of the bank up there at First Interstate. They're a good bank. They're my bank. I wonder how many other people now will try this. I wonder what happened to the teller who put ninety-some odd thousand dollars in somebody's account without looking at the check very carefully, without seeing an endorsement on the back. Why? What a mess, huh?
+He was sure some teller would look at this and laugh. The teller looked at it and put $95,093.35 in his account. He freaked out. He called the bank, but the bank, over a period of several days, apparently insisted that it was in his account, his money. So, in frustration, he drew the money out of the bank And got a cashier's check for $95,000 in change, and put it in a safety deposit box. Then a couple of days later, the bank realized what they had done and went, " Oops!" And they came to him and demanded it back. Well, he's he has not given it back yet. Now he says he might give it back. All he wants is the bank president to call him up and say, " Let's go to go to lunch." Not a big demand, I suppose. Thus far, no comment from First Interstate. Now, I'm not an attorney, but I wonder what an attorney would say. Now, he didn't sign the check. It's the bank's mistake. I suppose legally he's got to give it back. The more I think about it, no way he could keep it, is there? Or could he? Is it the bank's error legally? I I I would I would tend to say he's probably got to give it back, and I would also tend to say that he deserves having lunch with the president of the bank up there at First Interstate. They're a good bank. They're my bank. I wonder how many other people now will try this. I wonder what happened to the teller who put ninety-some odd thousand dollars in somebody's account without looking at the check very carefully, without seeing an endorsement on the back. Why? What a mess, huh?
 
-Anybody catch the Tyson McNeely fight? Not me. 89 seconds it lasted, shorter than the national anthem that preceded it. McNeely gets five hundred thousand dollars, Tyson twenty-five million. The people seem to be very angry. I wonder if this kind of thing will end boxing altogether. All right. Well, there you are. I've got a call in to Patrick Combs, the guy who put the check in the bank, and if we hear from him, we will put him on the air. That would be, I think, fun. In the meantime, here we go. West of the Rockies, you're number one on the air. Hi.
+Anybody catch the Tyson McNeely fight? Not me. 89 seconds it lasted, shorter than the national anthem that preceded it. McNeely gets $500,000, Tyson twenty-five million. The people seem to be very angry. I wonder if this kind of thing will end boxing altogether. All right. Well, there you are. I've got a call in to Patrick Combs, the guy who put the check in the bank, and if we hear from him, we will put him on the air. That would be, I think, fun. In the meantime, here we go. West of the Rockies, you're number one on the air. Hi.
 
 [00:29:23] Caller 1 (Earl):  
 Hi, Mr. Bell. This is Earl from Seattle.
@@ -155,7 +155,7 @@ I
 Just saw on our eleven o'clock news broadcast that story, and they said that it was 33 days after he drew the money out is when the bank tried to get the money back.
 
 [00:38:03] Art Bell:  
-I would say pretty pathetic on First Interstate's part, wouldn't you? Yes. I mean, forget for. I mean, what happened to the teller who deposited this check? I'll tell you. I put my own valid checks in for deposit, but forgot to sign them, and they catch it every time. And wouldn't you think you'd look hard if you're a teller? I mean, how many how many days does a teller see a ninety five thousand dollar check in an ATM period?
+I would say pretty pathetic on First Interstate's part, wouldn't you? Yes. I mean, forget for. I mean, what happened to the teller who deposited this check? I'll tell you. I put my own valid checks in for deposit, but forgot to sign them, and they catch it every time. And wouldn't you think you'd look hard if you're a teller? I mean, how many how many days does a teller see a $95,000 check in an ATM period?
 
 [00:38:31] Caller 4 (John):  
 I would imagine not too often. Yeah. The other thing is, they also said that the law is on his side because the bank waited too long; they didn't catch the the mistake in time.
@@ -256,7 +256,7 @@ I do. You're absolutely correct. But the question was, do I believe in it? Kind 
 [00:44:36] Art Bell:  
 I'm Art Bell. This is live overnight talk radio, and as so many times is the case, because we are live, we can deal with things as they come along. This is a most amazing story. Junk mail. NBC covered this story last night. Junk mail. Everybody gets it. As a matter of fact, sometimes you get these these letters with a sort of a little clear window in them, and you can see what looks like a check, and you think, oh great, some kind of refund or I've won or something or another. Anyway, a check with your name on it. Usually, though, when you look a little closer, you notice says non negotiable, very small lettering usually non negotiable. But it says it could be yours if only you fill this out, you're the lucky winner, whatever you know how it goes. Patrick Combs of San Francisco apparently thought what the hell, so he took this check. Now this is the way NBC covered it: to put the check in the bank in his account without signing it.
 
-Didn't sign it. Now it's very important, I think. went to a First Interstate ATM. There, my I like First Interstate. Have always been good to me, and I use their ATM here in town. That is our bank, in fact. Well, guess what? First Interstate took the check, $95,093.35, and put it in Patrick's account. Now Patrick said it was like putting Monopoly money in the bank. He thought it'd be funny. I guess he called them though after he figured out the money was in his account and insisted that it be removed. I think. Anyway, they left it in the account. They insisted it was his. It was good. Finally, in frustration, He withdrew the money out, took the money out of the account, and got a cashier's check for ninety-five thousand dollars, and put it in a safe deposit box. I wonder if it was at the same bank. Well, we're about to find out.
+Didn't sign it. Now it's very important, I think. went to a First Interstate ATM. There, my I like First Interstate. Have always been good to me, and I use their ATM here in town. That is our bank, in fact. Well, guess what? First Interstate took the check, $95,093.35, and put it in Patrick's account. Now Patrick said it was like putting Monopoly money in the bank. He thought it'd be funny. I guess he called them though after he figured out the money was in his account and insisted that it be removed. I think. Anyway, they left it in the account. They insisted it was his. It was good. Finally, in frustration, He withdrew the money out, took the money out of the account, and got a cashier's check for $95,000, and put it in a safe deposit box. I wonder if it was at the same bank. Well, we're about to find out.
 
 Anyway, finally, some days later, the bank went, " Oops," and went to get the money back from from Patrick. As of yet, I don't think he's given it back. As a matter of fact, Patrick is out of town. We found him in Kansas City, Missouri. We've got him on the phone. What does Patrick want? Well, the NBC story said he'd just like to have, say, lunch with the bank president. So far, no comment from First Interstate Bank. And I was asking, should the bank get get their money back? I'm not altogether sure. Let's see what Patrick thinks. From Kansas City, here is Patrick Combs. I think Patrick, are you there?
 
@@ -453,7 +453,7 @@ Yeah, I was having fun. You know, my my problem is I do things to make myself la
 Really?
 
 [00:54:56] Patrick Combs:  
-So, you know, it makes me laugh. It's a funny thing to me. To me, it was, it was, it wasn't so much funny. It was fun. Have you ever filled out a deposit slip for ninety five thousand dollars?
+So, you know, it makes me laugh. It's a funny thing to me. To me, it was, it was, it wasn't so much funny. It was fun. Have you ever filled out a deposit slip for $95,000?
 
 [00:55:06] Art Bell:  
 Never.
@@ -519,7 +519,7 @@ So they can see the check for themselves, and the correspondence from the banks,
 Yes.
 
 [00:57:44] Patrick Combs:  
-And their response is, " I have no idea because, because usually because what tellers talk about in their day, what's exciting to them is if they handle a big check, if they handle an item over five thousand dollars, it's office talk."
+And their response is, " I have no idea because, because usually because what tellers talk about in their day, what's exciting to them is if they handle a big check, if they handle an item over $5,000, it's office talk."
 
 [00:58:00] Art Bell:  
 Really?
@@ -645,7 +645,7 @@ Yeah.
 Okay. Well, so you could take two attitudes now. One is, it's not my money, and I've had enough fun, and I'm going to give it back. The other is, the law is on my side. Let's see what we can do here.
 
 [01:03:16] Patrick Combs:  
-Under no circumstances have I been trying to have fun with this. It is fun to have ninety-five thousand dollars sitting in your account, even if you believe it's going to go away or it's not rightfully yours. But I am in no way trying to have fun with this. Does that make sense? Well, not
+Under no circumstances have I been trying to have fun with this. It is fun to have $95,000 sitting in your account, even if you believe it's going to go away or it's not rightfully yours. But I am in no way trying to have fun with this. Does that make sense? Well, not
 
 [01:03:32] Art Bell:  
 Not exactly because it began as fun, right?
@@ -657,7 +657,7 @@ Right, but when it but when it went to the media, it's not something I'm trying 
 Okay, what do you want? Let's let's try that.
 
 [01:03:51] Patrick Combs:  
-I have, Art. I have always wanted to give the money back, and I'll tell you why, because my life is far bigger than ninety five thousand dollars. I feel very fortunate because early on, somewhere along the line of my life, I learned principles of success that make any person feel far more valuable than a hundred thousand dollars. I'm sure you know this yourself, right? You would not leave the country for a hundred thousand.
+I have, Art. I have always wanted to give the money back, and I'll tell you why, because my life is far bigger than $95,000. I feel very fortunate because early on, somewhere along the line of my life, I learned principles of success that make any person feel far more valuable than $100,000. I'm sure you know this yourself, right? You would not leave the country for a hundred thousand.
 
 [01:04:15] Art Bell:  
 No, I wouldn't. I would not. Exactly. But but what if legally the the hundred thousand could be yours?
@@ -720,7 +720,7 @@ I would love a brand new color PowerBook, you know, or a brand new Mustang. Exac
 Yeah, you don't happen to know who the teller was, do you? I don't want to name, but I mean, have you had any discussions with the bank about the fate of the teller?
 
 [01:09:41] Patrick Combs:  
-Let me let me tell you this. I worry that a teller will lose their job over this because because the bank made a mistake and people realize that. But but everybody think about this. The tellers get paid five dollars an hour and they're part time trained. You know if they make if they make mistakes, it's because they're not being trained the right way. But but I view it differently when a VP makes a makes a customer service mistake because VPs are paid a lot of money and they're supposed to be they're supposed to have excellent social skills and customer service skills. If I wouldn't want anybody lose their job over it, but if someone had to reevaluate the way they were treating their customers or doing their banking business, I would hope that it would be somebody high up in the company.
+Let me let me tell you this. I worry that a teller will lose their job over this because because the bank made a mistake and people realize that. But but everybody think about this. The tellers get paid $5 an hour and they're part time trained. You know if they make if they make mistakes, it's because they're not being trained the right way. But but I view it differently when a VP makes a makes a customer service mistake because VPs are paid a lot of money and they're supposed to be they're supposed to have excellent social skills and customer service skills. If I wouldn't want anybody lose their job over it, but if someone had to reevaluate the way they were treating their customers or doing their banking business, I would hope that it would be somebody high up in the company.
 
 [01:10:31] Art Bell:  
 Sure. All right. Mike in Portland says the fraud occurred when he punched the numbers into the machine with his card and pin number, and then manually entered the check amount into the machine. How do you respond to that?
@@ -834,7 +834,7 @@ You would think of it as a legal gift.
 No, I
 
 [01:16:32] Patrick Combs:  
-Would. Yeah, I would think that. I would think that the universe gave me a gift because, because I wasn't trying to get that money. It just, you know, it would have just ended up. I was ninety-five thousand dollars richer.
+Would. Yeah, I would think that. I would think that the universe gave me a gift because, because I wasn't trying to get that money. It just, you know, it would have just ended up. I was $95,000 richer.
 
 [01:16:42] Art Bell:  
 You'd give it all to charity.
@@ -843,7 +843,7 @@ You'd give it all to charity.
 Yes, I would.
 
 [01:16:45] Art Bell:  
-You are a remarkable person. You really are. I mean, a lot of people would either just plain give it back to avoid the hassle, and not get into a fight because it might end up costing you ninety-five thousand dollars. How about legal help? Would you be your own attorney? Sounds like you could be.
+You are a remarkable person. You really are. I mean, a lot of people would either just plain give it back to avoid the hassle, and not get into a fight because it might end up costing you $95,000. How about legal help? Would you be your own attorney? Sounds like you could be.
 
 [01:17:02] Patrick Combs:  
 No, I wouldn't. I think that that would be that could be naive on my part. I would get. I would get a.
@@ -864,7 +864,7 @@ Good morning.
 Yes, sir.
 
 [01:17:23] Caller 9:  
-Well, I think we're missing the whole point here. That money's not just not his. I mean, I don't care if it's legal or not legal. The money is not his. And and I mean, I can give you a perfect example how this you know works. I went to an ATM machine in First Interstate. I asked for a hundred dollars, and it gave me back. I think it was a hundred and twenty. Okay, so it's twenty dollars more than I had in there. I wrote a check, sent it back to the bank, sent him a you know a brief note, and. got this terrific letter back from you know a bank vice president pointing out that that money is not my money, it's someone else's money. And and he also said that if at any time I want a loan at the bank, to come in at any time because I had demonstrated my you know faith and integrity,
+Well, I think we're missing the whole point here. That money's not just not his. I mean, I don't care if it's legal or not legal. The money is not his. And and I mean, I can give you a perfect example how this you know works. I went to an ATM machine in First Interstate. I asked for $100, and it gave me back. I think it was $120. Okay, so it's $20 more than I had in there. I wrote a check, sent it back to the bank, sent him a you know a brief note, and. got this terrific letter back from you know a bank vice president pointing out that that money is not my money, it's someone else's money. And and he also said that if at any time I want a loan at the bank, to come in at any time because I had demonstrated my you know faith and integrity,
 
 [01:18:18] Art Bell:  
 Your honesty.
@@ -987,7 +987,7 @@ That's pretty easy for ninety five thousand.
 That's right. So what did they say? They said okay.
 
 [01:22:36] Patrick Combs:  
-He said that he would get me a letter, and he said that he would try to get me ATM cards. And granted, that wasn't in his control; that was another department's control. I've never heard from them again. I did. I got a letter from you know that was July the sixth, and then on July the twenty fifth, I got a letter from my bank, and I opened it. Yeah. You know, anxious, nervous, wondering if it was going to be the one that put me in court. It said, " Dear Patrick, we appreciate you being a longtime customer in the bank. You know, we we respect your business. We're glad. We hope you're happy. We're happy with having you, and we want to offer you as a thank you a thousand dollars worth of accidental dismemberment and death insurance.
+He said that he would get me a letter, and he said that he would try to get me ATM cards. And granted, that wasn't in his control; that was another department's control. I've never heard from them again. I did. I got a letter from you know that was July the sixth, and then on July the twenty fifth, I got a letter from my bank, and I opened it. Yeah. You know, anxious, nervous, wondering if it was going to be the one that put me in court. It said, " Dear Patrick, we appreciate you being a longtime customer in the bank. You know, we we respect your business. We're glad. We hope you're happy. We're happy with having you, and we want to offer you as a thank you $1,000 worth of accidental dismemberment and death insurance.
 
 [01:23:14] Art Bell:  
 I
@@ -996,7 +996,7 @@ I
 I see. Why will I need it?
 
 [01:23:18] Art Bell:  
-You may need ninety five thousand dollars worth.
+You may need $95,000 worth.
 
 [01:23:21] Patrick Combs:  
 Exactly. I haven't heard anything from my bank now. I have no idea why. I've heard nothing from them.
@@ -1115,7 +1115,7 @@ Yeah.
 [01:28:17] Art Bell:  
 A lot of new stations joining at this hour, so a brief recap. We all get junk mail. You've seen them. NBC covered this last night. You know, the envelope arrives and you look at it, and through the little window you can see what looks like a check made out to you, right? So you rip open the envelope, thinking it's a refund or something, and it's some incredible amount of money offered to you. This could be yours. It will say, " If only you are the grand prize winner." And the check, of course, always says non-negotiable on it. As did this check. The check in question. Patrick Combs of San Francisco got one of these in the amount of $95,093.35, according to NBC. We'll check that out with him in a moment. Because yes, he's our guest.
 
-And so what he did is he took the check without signing it, and put it in a deposit envelope, put it into the ATM, entered the amount, walked away. Few days later, lo and behold, it showed up in his account. The money was there. Anyway, finally, after enough time passed, he drew the money out of the account, wisely or not, and got a cashier's check for the ninety-five thousand dollars in change, and put it into a safety deposit box. Same first Interstate Bank. You know how they work. The bank keeps a key, and you've got a key, right? Well, after that, the bank all of a sudden went, " Oops, what have we done?" Actually, it took, as I understand it, the Federal Reserve Bank to determine that this was not a proper check, and the bank came back to him.
+And so what he did is he took the check without signing it, and put it in a deposit envelope, put it into the ATM, entered the amount, walked away. Few days later, lo and behold, it showed up in his account. The money was there. Anyway, finally, after enough time passed, he drew the money out of the account, wisely or not, and got a cashier's check for the $95,000 in change, and put it into a safety deposit box. Same first Interstate Bank. You know how they work. The bank keeps a key, and you've got a key, right? Well, after that, the bank all of a sudden went, " Oops, what have we done?" Actually, it took, as I understand it, the Federal Reserve Bank to determine that this was not a proper check, and the bank came back to him.
 
 Now NBC said, " What does he want?" Patrick says he just wants lunch with a bank VP, and that would do it. He'd give the money back. But see, we've got Patrick on the telephone right now. We found him in Kansas City. He's he's exiled in Kansas City, and so we're talking to him about whether he ought to give the money back or what he. And actually, he makes a case. The money is his, and if you would again, legally, in other words, the money is yours. If not morally, Patrick, legally, in in the best legalities you can muster, give us the best case once again for the new audience that this money legally may be yours.
 
@@ -1354,7 +1354,7 @@ Morally is precedes everything else. Otherwise, you're into situational ethics.
 Then, then you get.
 
 [01:45:19] Caller 12 (Greg):  
-And if the tide was turned, and it was, and it was off your back, and you were losing ninety-five thousand dollars.
+And if the tide was turned, and it was, and it was off your back, and you were losing $95,000.
 
 [01:45:24] Unknown Speaker 6:  
 Then, sir, do you get do you get upset about the fact that the law does not conform to your morals? Because I do.
@@ -1423,7 +1423,7 @@ No.
 Why do you think that? Well, I'll tell you what. Yep. Hold on to that answer. We're here at the bottom of the hour, so hold on to that answer. It's a good hook, and we'll be right back. In other words, why wouldn't a big bank be human enough to send some nice guy out? And I mean, that is all that Patrick is asking-that that somebody show a little human kindness from a bank.
 
 [01:50:07] Art Bell:  
-It is the case of Patrick Combs that we talk. Patrick, young man in San Francisco, holder at the moment of about ninety five thousand dollars or so of first interstates money. Guess it's their money. Might be Patrick's money. I don't know. That's what we're talking about. A couple of faxes of support, Hi Art. I'm tired of the banks charging us more and more fees with less service. ATMs cost banks less than tellers, but fees keep going up and we keep losing tellers. Banks are really giving it to us. You know what I mean. And I'm glad they are getting a little of their own medicine back. Signed, Ray.
+It is the case of Patrick Combs that we talk. Patrick, young man in San Francisco, holder at the moment of about $95,000 or so of first interstates money. Guess it's their money. Might be Patrick's money. I don't know. That's what we're talking about. A couple of faxes of support, Hi Art. I'm tired of the banks charging us more and more fees with less service. ATMs cost banks less than tellers, but fees keep going up and we keep losing tellers. Banks are really giving it to us. You know what I mean. And I'm glad they are getting a little of their own medicine back. Signed, Ray.
 
 In this, dear Art. Ordinarily, I would frown on Patrick for trying to beat the system. However, that is not what he did. he used the system to his advantage, and due to the attention, in or inattention rather, or ineptness of several people, he got the money. Possession is nine tenths of the law. His requests are reasonable. I say more, more power to him. As far as employment goes, I think his actions prove he is intelligent, resourceful, creative, and so far lucky. He would be an asset to any company from DJ in Phoenix.
 
@@ -1870,13 +1870,13 @@ Hey, I'm calling about Mr. Combs and his check.
 Yes.
 
 [02:18:29] Caller 22 (Carl):  
-And you know, there's a couple of considerations that need to be taken into consideration. And one is the tax liability. It would seem that as soon as that money went into his account, anything over ten thousand dollars is going to be reported to the IRS.
+And you know, there's a couple of considerations that need to be taken into consideration. And one is the tax liability. It would seem that as soon as that money went into his account, anything over $10,000 is going to be reported to the IRS.
 
 [02:18:41] Art Bell:  
 I'm sure that's correct. So
 
 [02:18:43] Caller 22 (Carl):  
-Even if he gets to keep the money, he's going to have a big tax liability on it, ninety-five thousand dollars.
+Even if he gets to keep the money, he's going to have a big tax liability on it, $95,000.
 
 [02:18:48] Art Bell:  
 Well, sure, you know, but you run out, you buy some Myers, and you do what you can. But you're right. But that would not occur, I think, until legally it was determined that it was his money.
@@ -2254,7 +2254,7 @@ That would be funny.
 Yeah. You could have, boy, you could have a lot of fun with something like that.
 
 [02:31:23] Caller 25:  
-I know, and it's only thirty-four dollars. I could sit here and like bother my neighbors for thirty-four dollars.
+I know, and it's only $34. I could sit here and like bother my neighbors for $34.
 
 [02:31:28] Art Bell:  
 Well, you mean determine what station they're listening to and zoom in on it,
@@ -2491,13 +2491,13 @@ First time, Marian from Reno.
 Yes.
 
 [02:41:52] Caller 28 (Marian):  
-And I was in total agreement the minute I heard it. I was going, " That's great," because several years ago, they messed up first Interstate messed up my account and deducted two hundred dollars from it that I hadn't spent. So I stayed up all night, got all my records in order and everything, took it down to their bank.
+And I was in total agreement the minute I heard it. I was going, " That's great," because several years ago, they messed up first Interstate messed up my account and deducted $200 from it that I hadn't spent. So I stayed up all night, got all my records in order and everything, took it down to their bank.
 
 [02:42:13] Art Bell:  
 Right.
 
 [02:42:14] Caller 28 (Marian):  
-And the teller said, " Well, I can't look at it. If you want to have this fixed, you have to hire an accountant for thirty-five dollars an hour." Really? Wouldn't even listen to me. Wouldn't even talk about it. And I ended up two hundred dollars that I couldn't afford. So I'm just glad that you know that he's drawing attention. So to you,
+And the teller said, " Well, I can't look at it. If you want to have this fixed, you have to hire an accountant for $35 an hour." Really? Wouldn't even listen to me. Wouldn't even talk about it. And I ended up $200 that I couldn't afford. So I'm just glad that you know that he's drawing attention. So to you,
 
 [02:42:36] Art Bell:  
 It is it is poetic justice, eh?
@@ -2509,7 +2509,7 @@ Yeah, it is. I you know I don't think he's going to keep the money by the way he
 I've really, I, I, in a way, I agree with you. I mean, that's that's awful. If you if you have all the records to prove your case, then somebody, some human being at the bank, should be willing to sit down with you and go through it, just as a as as service to a customer.
 
 [02:43:01] Caller 28 (Marian):  
-Right, and especially what I really appreciated. I mean, I you know, two hundred dollars to them is not that big of a deal. But to you, but to me, it was a whole week's wages. You know, and and no, I
+Right, and especially what I really appreciated. I mean, I you know, $200 to them is not that big of a deal. But to you, but to me, it was a whole week's wages. You know, and and no, I
 
 [02:43:15] Art Bell:  
 Hear you. I hear you, and and thank you. I agree with that lady. That's awful. No, I hear you. You know, and it's not just first interstate, but it's all of the banks. Things are changing, and banks are becoming more technical. Everything's being handled now by computer, and there is less chance of human interaction. There was a day in America where you knew your teller. You know, you knew her by or that him by name, and you know things like this didn't get in the way. If there was a mistake, you sat down with them, and you worked it out. A bank was like a partner, and I'm sure from a sure from a PR point of view, they wanted to appear that way today. And in fact, it should be that way. But it is. It sadly, it is changing, and all of us are becoming numb. West of the Rockies, you're on the air. Hello.
@@ -2581,13 +2581,13 @@ Can you, man? All right, are you a teller?
 No, I'm not. I'm in the operations center.
 
 [02:46:44] Art Bell:  
-Is it possible to understand how a teller? I mean, ninety-five thousand dollars-that's big check.
+Is it possible to understand how a teller? I mean, $95,000-that's big check.
 
 [02:46:49] Caller 29 (Milton):  
 That is.
 
 [02:46:50] Art Bell:  
-And how could a teller look at a check for ninety-five thousand dollars and not check to see that there was an endorsement?
+And how could a teller look at a check for $95,000 and not check to see that there was an endorsement?
 
 [02:46:59] Caller 29 (Milton):  
 Well, I think that's a mistake that teller make. And if I was like the manager of that branch, I wouldn't have that teller there.
@@ -2755,7 +2755,7 @@ Oh boy!
 And now I've never forgot that my whole life. I said, I don't know how they can make these machines that they don't give you change.
 
 [02:53:28] Art Bell:  
-Well, look, it's even. Thank you. It's even worse than that. Look, I I went to a car wash not long ago, and the car wash swallowed five dollars of my money. This is one of those things where you put bills in, right? And it swallowed five dollars, and so I left a big note there, you know, hoping that whoever managed the car wash, I left my name and phone number and address and stuff, and I thought whoever managed the car wash would make it right, but they didn't. So I realize that this is, I suppose, an example of maybe even the quickening. But I consider me and machines to be about even, machines and me. Anyway, in our relationship, they have, in my opinion, taken more from me than than I have taken from them. So I know that sounds like rationalization, and it may be, but it's life in the modern world.
+Well, look, it's even. Thank you. It's even worse than that. Look, I I went to a car wash not long ago, and the car wash swallowed $5 of my money. This is one of those things where you put bills in, right? And it swallowed $5, and so I left a big note there, you know, hoping that whoever managed the car wash, I left my name and phone number and address and stuff, and I thought whoever managed the car wash would make it right, but they didn't. So I realize that this is, I suppose, an example of maybe even the quickening. But I consider me and machines to be about even, machines and me. Anyway, in our relationship, they have, in my opinion, taken more from me than than I have taken from them. So I know that sounds like rationalization, and it may be, but it's life in the modern world.
 
 Maybe we'll talk about this some tomorrow, sort of ethics, situational ethics 101, if you will, for modern America.
 
