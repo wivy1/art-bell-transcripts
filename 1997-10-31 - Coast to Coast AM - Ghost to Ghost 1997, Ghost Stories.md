@@ -339,157 +339,157 @@ Well, maybe.
 [00:45:00] Art Bell:  
 Just having fun with you, but that is not good. You do not, particularly in a situation of a circle of safety, protection, a pentagram, three other guys, ask for a sign from the devil, and then obviously get one, and not be somewhat concerned about your ultimate destination, and it won't be on an L-1011. West of the Rockies, you're on the air. Hello.
 
-[00:45:34] Caller 5:  
+[00:45:34] Caller 5 (Lady of Knik):  
 Well, hello, Art. How are you?
 
 [00:45:35] Art Bell:  
 I'm fine.
 
-[00:45:36] Caller 5:  
+[00:45:36] Caller 5 (Lady of Knik):  
 I'm really glad you took this call. I want to tell you something that happened to me about 23 years ago.
 
 [00:45:42] Art Bell:  
 Where are you now?
 
-[00:45:43] Caller 5:  
+[00:45:43] Caller 5 (Lady of Knik):  
 Okay, this is Lady of Knik. I'm in Knik, Alaska.
 
 [00:45:47] Art Bell:  
 Oh, no kidding! Oh, wonderful. Okay.
 
-[00:45:48] Caller 5:  
+[00:45:48] Caller 5 (Lady of Knik):  
 And this happened back when I wasn't living right, and.
 
 [00:45:53] Art Bell:  
 You mean you were?
 
-[00:45:55] Caller 5:  
+[00:45:55] Caller 5 (Lady of Knik):  
 I was not living right.
 
 [00:45:57] Art Bell:  
 Living a little on the wild side, fast lane, that kind of thing.
 
-[00:45:59] Caller 5:  
+[00:45:59] Caller 5 (Lady of Knik):  
 Yeah, it was worse than that. Anyway, it was down in Fort Lauderdale, down from the Broward General Hospital. There was this house, and they went and they turned it into a haunted house, and it had like all these exhibits and booths and everything.
 
 [00:46:18] Art Bell:  
 It could be like a commercial haunted house.
 
-[00:46:19] Caller 5:  
+[00:46:19] Caller 5 (Lady of Knik):  
 Yeah, it was a commercial one.
 
 [00:46:21] Art Bell:  
 Right.
 
-[00:46:21] Caller 5:  
+[00:46:21] Caller 5 (Lady of Knik):  
 Well, what had happened is my father was killed on Thanksgiving Day before I was born, and I wasn't born until three days after Christmas, so I never-
 
 [00:46:32] Art Bell:  
 Killed as in murdered? Do you mean?
 
-[00:46:33] Caller 5:  
+[00:46:33] Caller 5 (Lady of Knik):  
 No, he went in an airplane crash.
 
 [00:46:35] Art Bell:  
 Okay.
 
-[00:46:36] Caller 5:  
+[00:46:36] Caller 5 (Lady of Knik):  
 And they didn't find his body till I was like six months old. Right. And my auntie, who's was very psychic, it's on my mother's side of the bloodline. That's their problem. And there was this pair of wooden shoes that he had brought back from when he was in the military, and he gave them to my auntie, and she had them in this like a china closet where my uncle had gone all over the world and collected all these things, and I always wanted them wooden shoes. And she passed over, and the shoes came to me, and I had them. I lived in this apartment, and there was a television set that had not worked in years. And I went and had a bedspread put over it, and I had this big mirror to where you kind of see yourself laying on the bed. Like I said, I wasn't living right back in them days.
 
 [00:47:29] Art Bell:  
 There's nothing wrong with.
 
-[00:47:30] Caller 5:  
+[00:47:30] Caller 5 (Lady of Knik):  
 I know, I know. Anyway,
 
 [00:47:32] Art Bell:  
 Yes.
 
-[00:47:33] Caller 5:  
+[00:47:33] Caller 5 (Lady of Knik):  
 Anyway, what had happened is I went to this haunted house exhibit, and the very last exhibit before you go out the door, there was this plaster of Paris skull, and it looked really, really real. And I reached over and I grabbed it, and I put it in this big handbag I had, and I booked out with it. And I had had this thing for a couple of months. I moved to this apartment. I took the skull and I had it on top of this old TV, which had not been used in years. There was no plugs on the wall. I just had it like a table. I guess you could call it an altar.
 
 [00:48:09] Art Bell:  
 My mama told me to be careful about chicks who carry skulls.
 
-[00:48:12] Caller 5:  
+[00:48:12] Caller 5 (Lady of Knik):  
 Oh man, it gets worse.
 
 [00:48:14] Art Bell:  
 Okay.
 
-[00:48:15] Caller 5:  
+[00:48:15] Caller 5 (Lady of Knik):  
 And I had this skull sitting on top of this TV, and I had a wooden shoe on each side of it, and the mirror was behind it, and I had this crocheted green thing like hanging up wispy over the mirror. And I went to sleep, and at this time my son was just a little itty bitty, just a couple of months old. And I went into the sleep, and I kept hearing this voice, and it told me to wake up. And it's like I had a really hard time waking up, and when I woke up, this is gospel. Just like on them biker shirts, where you see the skull with the flames shooting out of the side. Yeah. There was no ashtrays. There was no cigarettes. Yes. From the side of this skull, there was these flames that were just absolutely shooting out, like there was a blowtorch turned on.
 
 [00:49:04] Art Bell:  
 Really.
 
-[00:49:05] Caller 5:  
+[00:49:05] Caller 5 (Lady of Knik):  
 And inside of the shoes, like where it would go inside your feet, was just absolutely charred. So I got up. I took my son. I set him outside the apartment on the grass. I went into the to the bathroom because all I had was a shower, and I dumped the diaper bucket, and I got a bucket of water, and I went ahead and poured it over this skull and everything.
 
 [00:49:27] Art Bell:  
 You put this. You have to put the skull out.
 
-[00:49:30] Caller 5:  
+[00:49:30] Caller 5 (Lady of Knik):  
 You bet you. Let me tell you something. This is going to blow your mind. When I walked outside and let the smoke come out of the apartment.
 
 [00:49:37] Art Bell:  
 Yes.
 
-[00:49:37] Caller 5:  
+[00:49:37] Caller 5 (Lady of Knik):  
 These two little girls that I knew that were teenagers. They worked at Burger King off the Sunrise Boulevard. This was like 23 years ago. They came back to visit me, and they asked me like, " Wow, what's going on?" I said, " Walk inside the apartment and tell me if you see anything." And they walked in, and they came out, and they were as white as sheets. I said, " What did you see, Art?" There in the mirror was the most perfect picture of me, asleep on the bed, done in smoke. And I want you to know, you talk about getting up and moving out that day. I was-
 
 [00:50:16] Art Bell:  
 Is that when you changed your life?
 
-[00:50:19] Caller 5:  
+[00:50:19] Caller 5 (Lady of Knik):  
 No, I didn't get baptized till 1988. Uh-huh. Yeah, that's why I really wanted to talk to Harlot the other night.
 
 [00:50:26] Art Bell:  
 We're going to replay the show with Harlot tomorrow night, serving fair notice to my affiliates. That was one freaky show.
 
-[00:50:36] Caller 5:  
+[00:50:36] Caller 5 (Lady of Knik):  
 Do you think she's listening right now, or do you think she's busy?
 
 [00:50:39] Art Bell:  
 If I had to guess, I'd say yes.
 
-[00:50:43] Caller 5:  
+[00:50:43] Caller 5 (Lady of Knik):  
 May I say one thing to her?
 
 [00:50:45] Art Bell:  
 You may.
 
-[00:50:46] Caller 5:  
+[00:50:46] Caller 5 (Lady of Knik):  
 Harlot, if you're listening, I want you to know that when you went and summoned Lucifer, who's actually in the lower heavens right now, to talk to God about having your son to be in the satanic religion,
 
 [00:51:00] Art Bell:  
 She didn't talk to God about having. She talked
 
-[00:51:02] Caller 5:  
+[00:51:02] Caller 5 (Lady of Knik):  
 To Satan.
 
 [00:51:03] Art Bell:  
 She talked to Satan and delivered her son. To deliver
 
-[00:51:06] Caller 5:  
+[00:51:06] Caller 5 (Lady of Knik):  
 Her son to where he would be into the craft to be a priest for Satan.
 
 [00:51:11] Art Bell:  
 Yes.
 
-[00:51:12] Caller 5:  
+[00:51:12] Caller 5 (Lady of Knik):  
 Well, that baby's home safe with Jesus.
 
 [00:51:15] Art Bell:  
 Well.
 
-[00:51:16] Caller 5:  
+[00:51:16] Caller 5 (Lady of Knik):  
 So I guess the Lord is a merciful God to spare that child that kind of life.
 
 [00:51:19] Art Bell:  
 But how do you know that?
 
-[00:51:21] Caller 5:  
+[00:51:21] Caller 5 (Lady of Knik):  
 Because it's a little edgy TV little baby, and she talked to Satan about having him to become in the faith and to be dedicated to Satan to grow up to be a priest, and the baby ain't here.
 
 [00:51:33] Art Bell:  

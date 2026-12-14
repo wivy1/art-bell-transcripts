@@ -852,7 +852,7 @@ Yeah. The other thing on French nuclear testing, there is an 800 number that I'd
 [01:15:57] Art Bell:  
 Can't take numbers off the air. If you can fax it to me, fine. But I'm the only one here, so when I leave you, I go to another call.
 
-[01:16:03] Unknown Speaker 7:  
+[01:16:03] Caller 15:  
 Oh, well, I'll fax it to you then. It's a number that you can call to sign an electronic petition and learn what French products to boycott, and it's essentially trying to shut down France and all the products made there.
 
 [01:16:15] Art Bell:  
@@ -864,13 +864,13 @@ I'm sorry.
 [01:16:17] Art Bell:  
 Because of the nuclear testing.
 
-[01:16:19] Unknown Speaker 7:  
+[01:16:19] Caller 15:  
 Exactly. Get them to stop by turning the economic screws.
 
 [01:16:22] Art Bell:  
 No.
 
-[01:16:22] Unknown Speaker 7:  
+[01:16:22] Caller 15:  
 Yeah.
 
 [01:16:23] Art Bell:  
@@ -918,85 +918,85 @@ The
 [01:18:29] Art Bell:  
 Radio. Coming up, coming up this Sunday. Yes. Thank you very much. He is a former astronaut, though he did not make it into space. He was scheduled to go on the Mars mission, the one we canceled. We'll be right back. West of the Rockies, you're on the air.
 
-[01:18:50] Caller 15:  
+[01:18:50] Caller 17:  
 Hey, Art, baby, what's happening?
 
 [01:18:52] Art Bell:  
 You.
 
-[01:18:52] Caller 15:  
+[01:18:52] Caller 17:  
 Well, you know, you got something in common with Bill Clinton because I was listening last night and that that truck driver was talking about drafting.
 
 [01:19:00] Art Bell:  
 Drafting? Oh, oh yes, yes.
 
-[01:19:02] Caller 15:  
+[01:19:02] Caller 17:  
 And you didn't want to really tell him how you did it, you know? Because so you were kind of dodging the draft question.
 
 [01:19:08] Art Bell:  
 Thank you. You're welcome, sir. You must have probably thought about that one all night and then tried for about two hours to get through to say that. Dodging the draft question. I didn't want people to try it out there, you know. It's really obviously extremely dangerous and stupid, and it's something you do when you're young and don't know any better. West of the Rockies, you're on the air. Hello.
 
-[01:19:31] Caller 16:  
+[01:19:31] Caller 18:  
 Hello. Hello.
 
 [01:19:32] Art Bell:  
 Hello.
 
-[01:19:34] Caller 16:  
+[01:19:34] Caller 18:  
 Hello.
 
-[01:19:36] Caller 17:  
+[01:19:36] Caller 18:  
 Okay.
 
 [01:19:37] Art Bell:  
 All righty.
 
-[01:19:37] Caller 17:  
+[01:19:37] Caller 18:  
 Talk to Art Bell.
 
 [01:19:39] Art Bell:  
 That's me.
 
-[01:19:40] Caller 17:  
+[01:19:40] Caller 18:  
 All right. I can't believe
 
-[01:19:43] Caller 17:  
+[01:19:43] Caller 18:  
 This.
 
 [01:19:43] Art Bell:  
 Come on, let's rock. Time is money.
 
-[01:19:45] Caller 17:  
+[01:19:45] Caller 18:  
 Oh, all right. All right. I want to talk about your theme music, Cusco.
 
 [01:19:52] Art Bell:  
 Yes.
 
-[01:19:53] Caller 17:  
+[01:19:53] Caller 18:  
 You didn't play it tonight.
 
 [01:19:57] Art Bell:  
 Well, I can play it anytime I
 
-[01:19:59] Caller 17:  
+[01:19:59] Caller 18:  
 Want. Well, Cusco is Cusco. I. You know that's one of the main reasons I listen to Art Bell.
 
 [01:20:08] Art Bell:  
 For the music.
 
-[01:20:09] Unknown Speaker 8:  
+[01:20:09] Caller 18:  
 Yes.
 
 [01:20:10] Art Bell:  
 Really.
 
-[01:20:11] Caller 17:  
+[01:20:11] Caller 18:  
 Your theme song. Yeah.
 
 [01:20:18] Art Bell:  
 You like that?
 
-[01:20:19] Caller 17:  
+[01:20:19] Caller 18:  
 Oh yes. Art Bell is Cusco.
 
 [01:20:22] Art Bell:  
@@ -1005,139 +1005,139 @@ Cusco is Art Bell. Art Bell is Cusco. We could chant that. Well, okay, everybody
 [01:22:10] Art Bell:  
 Live talk radio in the nighttime, because this radio station cares enough to have it on for you. While the competition repeats, regurgitates, recycles relentlessly, again and again and again. I'm Art Bell. Good to be with you. The president has vetoed the Republicans' budget. Says he'll come up with his own. Cut in different places. Still do it in seven years. We'll see. Be interesting to see. That should be, he says, submitted today. Sent all the way down to the Lyndon Baines Johnson Memorial Library to get the pen, the very pen used by Lyndon to do the veto. Then when he pulled it out, by the way, it wouldn't write. Couldn't get any ink to come out of it. And I'll leave that there. They're going after Newt Gingrich. Ten to nothing vote in the ethics committee to go after Gingrich. It'll be a narrow inquiry, special counsel type deal. The Democrats are going after Gingrich big time, vilifying him. His approval rating down, disapproval rating way up. It is payback time. Jim Wright was the one pretty much done in by Newt Gingrich, and this is political payback. There's no doubt about it. Newt's not taking it real well. He said yesterday he's just about had it. Newt has come to that point before, and almost sounding like he's going to quit, you know, walk away. But he didn't do it, and my guess is he will not this time. First time I actually thought he might. He was really discouraged. The big news, such as it is, I'm sorry to say, comes from Gordon Michael Scallion, and there are a lot of radio stations joining at this hour. So I am going to read to you exactly what Gordon sent me earlier today. Okay. Dear Art, as you are aware, Japan's Kuril Islands were hit with a magnitude 8.0 earthquake this week. This is the first of four events I have predicted for the time frame beginning in December of 1995. See Earth Changes report published in March of 95. It signals the beginning of my third four quake scenario for 1995. will now progress quickly. On Friday, December 8th, I will be releasing a press and media update to this prophecy, including potential events I see occurring in the U.S. as part of this scenario. I promise to keep you informed on any updates, and I will send you the latest release on Friday the 8th at 9 a.m. Eastern Time. He goes on. I regret my health is such I cannot appear on your program due to its late airtime. Five years of visions has taken its toll. I can, if you wish, discuss this update with you for up to an hour via phone at 10 a.m. or 2 p.m. Eastern on the 8th, which is Friday, and I have taken him up on the 2 p.m. Eastern time, 11 o'clock here. So I will record that should it occur and play it back Friday night, Saturday morning, which he suggests I could do. He goes on. I do not wish to alarm anyone, but I now sense we're very close to major geologic events occurring in the U.S. and elsewhere. Since both of my earlier, this is an important line, since both of my earlier four quake scenarios have occurred in sequence and on time, I can only assume the potential now exists. The complete four quake scenario, which has just begun, may now occur. Even if the percentage of such an event occurring is low, I would still feel that everyone in high risk areas ought to be prepared, no differently than should a hurricane warning be posted. I pray the visions I'm seeing are wrong, and if it should turn out to be so, those who prepared will be better prepared for when it does occur. The scientific community and myself are no longer so far apart in our predictions. The only difference between us is the time frame and extent of damage. Sincerely, Gordon Michael. So there you've got it. I've been the lucky guy who's been chewing on this fax all day long, trying to decide what to do with it. Now, it's only prophecy. It doesn't mean it's going to come true. However, I've been watching and monitoring very carefully the prophecy of Gordon Michael Scallion, and I must tell you it has been terribly accurate. In that time I have been watching, and I could name the Caribbean volcanic action. I could name Mount Vesuvius and Etna. I could name the cycles of quakes he has predicted accurately thus far. He predicted the final cycle would begin should it occur in December of ' 95. He predicted all this back in March. It's documented. Now, your attitude about prophecy is your attitude, and you may consider it pure bunk. I'm not sitting here saying it's going to happen, but I do not consider it pure bunk. Okay. And I say that based on his accuracy record, insofar as I've been able to watch it. number one. Number two, I have a pretty good sense of people. You know, even though I let people come on here and say what they want to say, I generally know when I'm hearing bunk. I leave that up to you to decide when you're hearing bunk. In my private conversations with Gordon Michael, as well as my public ones, there's not a lot of difference, frankly. He is as passionate and devoted and believing in what he says privately as he is publicly. So it is all up to you, and you can dismiss it. But I will do this on Friday, and I will play it back Friday night, Saturday morning for you, and we will ask the appropriate questions. Several other faxes. Art, Susie here, Orange County, Southern California. I'm the gal. I said I feel like a long-tailed cat in a room full of rocking chairs. Couldn't get more nervous than that. Well, I've not been able to listen to you since early last week, but for three days I've been having those headaches and that feeling. Told my husband two days ago, I'm going to the store. I'm going to stock up on cases of canned goods and get more water. Something is going to happen. Can only presume that all of us who have had those feelings are in tune, so to speak. Will you do an interview with Scallion and upload it to us Friday night? Thank you. Yes, assuming it comes off, I certainly will. This from Fairbanks, Alaska. Bob, Linda, and Alex sent it. Aren't the last few days in Fairbanks have been rather cold, ranging from lows of minus 60 degrees Fahrenheit in the low-lying areas to highs in the minus 30 degree Fahrenheit area. Too cold, in fact, to turn the satellite dish to listen to the first two hours of Coast Live. Tonight it's up to 23 below. The temperatures are not unusual, but the shallow snowpack definitely is. If we don't get a lot more snow, the frost, according to the experts, could reach twelve feet into the ground, and that will raise hell with water lines and septic systems. You've got to remember, snow acts as a blanket. As to the latest Clinton approval poll, and it is fifty-one percent now. Don't you think the question asked when something like this-do you want to see peace in Bosnia? It could have. Somebody faxed me and said I was nothing but a dinosaur, referring to what's coming. Art, with respect to the comments about the dinosaurs, sixty-five million years ago. Let's go back to the beginning, shall we? Two to four billion years ago, so the story goes, there was nothing but water and chemicals from dissolved rocks. Did the rocks care? How do you get personality from rocks? In other words, then it don't matter. You might just as well accept the pointlessness of life. I'm glad I have more than this, Bob W. The pointlessness of life. I don't feel that at all. How many of you feel that way? That life is really quite a pointless thing. It is not. There are many validations and reasons for life, and one is consciousness, and one is love, and there are many, many things you could cite as reasons for living, for life. This is interesting, Jim in Custer, Washington. Jim and Don say, " Hey, Art, my reliable sources, plural, say that Texas just declared their sovereignty." Well, I wonder what he means by that. They passed a Tenth Amendment provision, or they-they're leaving the Union, or what exactly, Jim and Don? Do you mean? I hadn't heard about that. First-time caller line, you're on the air.
 
-[01:32:57] Caller 17:  
+[01:32:57] Caller 19:  
 Yes. Good morning, Art.
 
 [01:32:59] Art Bell:  
 Good morning.
 
-[01:32:59] Caller 17:  
+[01:32:59] Caller 19:  
 I've listened to you for a couple of years, and I have two questions to ask you. I'm genuinely amazed that every time you tie into President Clinton's one of his harebrained policies, that shortly thereafter, Doc Democrat gets a hold of you. Could it be that Doc Democrat is actually Slick Willie in disguise? And does he have a private phone line to you?
 
 [01:33:24] Art Bell:  
 No,
 
-[01:33:26] Caller 17:  
+[01:33:26] Caller 19:  
 He doesn't.
 
 [01:33:26] Art Bell:  
 Nobody has a private phone line to me. Well, actually, that's untrue. There is one hotline here, but I use that to talk to the network, and it cannot be put on the air. Okay, I would. No, you want to know? I'm telling you, so everybody knows. I have five airlines, not airlines, lines I can put on the air. One, two, three, four, five. All those numbers are public.
 
-[01:33:48] Caller 17:  
+[01:33:48] Caller 19:  
 Yes, sir. I understand.
 
 [01:33:49] Art Bell:  
 Are you a first-time caller?
 
-[01:33:51] Caller 17:  
+[01:33:51] Caller 19:  
 Yes, I am.
 
 [01:33:52] Art Bell:  
 Okay, that's
 
-[01:33:53] Caller 17:  
+[01:33:53] Caller 19:  
 From Reno.
 
 [01:33:53] Art Bell:  
 That's the line you're on.
 
-[01:33:55] Caller 17:  
+[01:33:55] Caller 19:  
 Okay. All right. Thank you very much, Art, and I enjoy your show very much.
 
 [01:33:59] Art Bell:  
 Oh, thank you. What Doc does is, and he's told me, he goes to a line of phone booths, and he just keeps dialing quarter after quarter after quarter. He keeps dialing on many phones until he gets through. All of my lines, every single one of them, is an air line. In other words, it can only go on the air. The numbers I give out are the only lines I've got. I've got no secret line, and I don't want one. These are all public lines. Period. West of the Rockies, you're on the air. Hi.
 
-[01:34:37] Caller 17:  
+[01:34:37] Caller 20:  
 Yeah,
 
-[01:34:38] Caller 17:  
+[01:34:38] Caller 20:  
 Art.
 
 [01:34:38] Art Bell:  
 Yeah, sir. Turn your radio off, please. Okay.
 
-[01:34:43] Caller 17:  
+[01:34:43] Caller 20:  
 Yeah, talk about Bosnia.
 
 [01:34:45] Art Bell:  
 Yes.
 
-[01:34:46] Caller 17:  
+[01:34:46] Caller 20:  
 Yeah, I think Bill Clinton should pull us out right away.
 
 [01:34:50] Art Bell:  
 Well, we're hardly even in there yet.
 
-[01:34:52] Caller 17:  
+[01:34:52] Caller 20:  
 Well, we're heading there. We shouldn't even go.
 
 [01:34:55] Art Bell:  
 Well, it's a little late for that. I mean, they're already arriving.
 
-[01:34:59] Caller 17:  
+[01:34:59] Caller 20:  
 Well, hope there's nothing like Vietnam or like they think it's going to be Kuwait. Our boys over
 
-[01:35:05] Caller 17:  
+[01:35:05] Caller 20:  
 There is what they're thinking. They think they're coming out of the holes with white flags.
 
-[01:35:10] Caller 17:  
+[01:35:10] Caller 20:  
 Not going to happen.
 
 [01:35:11] Art Bell:  
 No, it's not. We're walking into an entirely different situation in Bosnia. No, it's not at all. It's going to be cold. Entirely, it's going to be cold. There's dense cover. It's mountainous. It's going to be cold. And it's not going to be good duty. Cover. It's not going to be easy duty. It's going to be rough. It's going to be cold. It's going to be miserable. It's going to be hard to tell who your enemy is. And there's likely going to be terrorism. And there are six million mines buried in the ground. No, it's not. It's not going to be good at all. Wildcard line, you're on the air. Hi.
 
-[01:35:59] Caller 18 (Charlie):  
+[01:35:59] Caller 21 (Charlie):  
 Hey, this is Charlie, liberal in California.
 
 [01:36:01] Art Bell:  
 Of course.
 
-[01:36:02] Caller 18 (Charlie):  
+[01:36:02] Caller 21 (Charlie):  
 First of all, that two points. Quick thing, laugh. Let me say. Let me say. First of all, that. Oh, Newt's really getting it, isn't he? Yes. This is what the. This is what the extremists deserve. They deserve what's happening to Newt Gingrich. They're the ones that put him there, and this is what's happening to him.
 
 [01:36:21] Art Bell:  
 Did you think Jim Wright deserved everything that occurred to him?
 
-[01:36:24] Caller 18 (Charlie):  
+[01:36:24] Caller 21 (Charlie):  
 Well, the thing about Newt Jim Wright is that he wasn't an extremist. He was a moderate Democrat.
 
 [01:36:29] Art Bell:  
 Well,
 
-[01:36:30] Caller 18 (Charlie):  
+[01:36:30] Caller 21 (Charlie):  
 You have.
 
 [01:36:31] Art Bell:  
 Yeah, and
 
-[01:36:31] Caller 18 (Charlie):  
+[01:36:31] Caller 21 (Charlie):  
 The Republicans.
 
 [01:36:32] Art Bell:  
 Yeah, Charlie, but that's like saying one person's patriot is another person's terrorist. Come on.
 
-[01:36:36] Caller 18 (Charlie):  
+[01:36:36] Caller 21 (Charlie):  
 I don't
 
-[01:36:36] Caller 18 (Charlie):  
+[01:36:36] Caller 21 (Charlie):  
 Care. I don't care. You know what? I I think the Democrats are wrong. I think they're wrong to attack Newt Gingrich. Newt Gingrich can keep his position. Let him stay the heck where he is. And as far as I'm concerned, it's like it's like the Democrats having Jesse Jackson as Speaker of the House. I mean, that's.
 
 [01:36:53] Art Bell:  
 In other words, you you you would feel a real loss if they should actually get Gingrich.
 
-[01:36:57] Caller 18 (Charlie):  
+[01:36:57] Caller 21 (Charlie):  
 Exactly. You know what's going to happen in 1996?
 
 [01:37:01] Art Bell:  
 What
 
-[01:37:01] Caller 18 (Charlie):  
+[01:37:01] Caller 21 (Charlie):  
 The Republicans will be framed as being extremists. That's what the Democrats are doing right now.
 
 [01:37:06] Art Bell:  
 Keyword is framed. You're you may be exactly right. I mean, the president is in the process of doing that, Charlie, and with some degree of success. As far as I
 
-[01:37:17] Caller 18 (Charlie):  
+[01:37:17] Caller 21 (Charlie):  
 Want. And why do you think he's having this success? I think I think because every single political attack sometimes has a tinge of truth to it.
 
 [01:37:27] Art Bell:  
@@ -1149,106 +1149,106 @@ Certainly. Look, Charles.
 [01:37:29] Art Bell:  
 Look, Charles. He just vetoed the budget. I think the president is having success because the American people say they want a balanced budget. They say they want to pay down the debt, but when it really comes down to it, they really don't. And Clinton serves up that kind of. No. Oh yes.
 
-[01:37:45] Caller 18 (Charlie):  
+[01:37:45] Caller 21 (Charlie):  
 Well,
 
-[01:37:46] Caller 18 (Charlie):  
+[01:37:46] Caller 21 (Charlie):  
 I think it's because the American the American people understand that they want a balanced budget, but they care about their environment. They care about the elderly people. Whereas the Republicans obviously don't. The difference.
 
-[01:37:57] Caller 18 (Charlie):  
+[01:37:57] Caller 21 (Charlie):  
 Let
 
-[01:37:57] Caller 18 (Charlie):  
+[01:37:57] Caller 21 (Charlie):  
 Me say. Let me say. Lastly, on the quickening thing,
 
-[01:38:01] Caller 18 (Charlie):  
+[01:38:01] Caller 21 (Charlie):  
 You
 
-[01:38:01] Caller 18 (Charlie):  
+[01:38:01] Caller 21 (Charlie):  
 Know, something. I had one of my friend. One of my friends was listening to your show, and he became. He he was very upset with what you had to say about the quickening. He seems to he tends to think that you believe that the that. correct me if I'm wrong, but you believe that the world or the United States is headed towards some irresistible, perilous doom that they that they cannot stop. Is that correct? Am
 
 [01:38:31] Art Bell:  
 I? I think there is going to be a change. Do not translate that mean to mean I think it's going to be the end of the world. I haven't said that. So you
 
-[01:38:39] Caller 18 (Charlie):  
+[01:38:39] Caller 21 (Charlie):  
 Think it's going? You think
 
-[01:38:40] Caller 18 (Charlie):  
+[01:38:40] Caller 21 (Charlie):  
 It's
 
 [01:38:40] Art Bell:  
 Going to be some calamity? Yeah, there's going to be a big change. There's a
 
-[01:38:43] Caller 18 (Charlie):  
+[01:38:43] Caller 21 (Charlie):  
 Coming calamity.
 
 [01:38:44] Art Bell:  
 I believe that we cannot
 
-[01:38:45] Caller 18 (Charlie):  
+[01:38:45] Caller 21 (Charlie):  
 Avoid.
 
 [01:38:45] Art Bell:  
 I believe that.
 
-[01:38:46] Caller 18 (Charlie):  
+[01:38:46] Caller 21 (Charlie):  
 See, that's where I.
 
 [01:38:47] Art Bell:  
 Yes, yes. To answer your question, I believe that.
 
-[01:38:50] Caller 18 (Charlie):  
+[01:38:50] Caller 21 (Charlie):  
 I think. I, look, we're going into the next century. You're absolutely. You know something? You have some good points. You're absolutely correct. We face problems that are unparalleled, or any other. stuff, you know. You look at, there's going to be three million people in prison in in the next 20 years, and certainly there's untold social problems in this country. But I don't know. I don't necessarily think that that that means that we're headed towards some calamity that we cannot be avoided. It's there, but it can be avoided. All right. So I think I think you're a doomsayer.
 
 [01:39:18] Art Bell:  
 Okay. Thank you. So be it. I'm not saying it's the end of the world. I think that we're headed towards something. Yes, I do. I don't deny that. How could you? I mean, why did you even really have to ask the question? Doom? I don't think it's doom. To me, that means the end of the world. A change? Oh yes. Yes, indeed, and I believe that we are accelerating toward it. I do believe that. Wildcard line, you're on the air. Hi.
 
-[01:39:54] Caller 19:  
+[01:39:54] Caller 22:  
 Well, hi, Art. How are you doing?
 
 [01:39:56] Art Bell:  
 I'm okay.
 
-[01:39:57] Caller 19:  
+[01:39:57] Caller 22:  
 Now, I was reviewing a tape by Stan
 
-[01:40:03] Caller 19:  
+[01:40:03] Caller 22:  
 Dale.
 
 [01:40:04] Art Bell:  
 Dale. Yes, sir.
 
-[01:40:06] Caller 19:  
+[01:40:06] Caller 22:  
 The first time you talked to him.
 
 [01:40:08] Art Bell:  
 Yes.
 
-[01:40:08] Caller 19:  
+[01:40:08] Caller 22:  
 And at the end of his tape, he said that there was going to be a disaster from the west coast to the Rocky Mountains.
 
 [01:40:16] Art Bell:  
 Yes.
 
-[01:40:17] Caller 19:  
+[01:40:17] Caller 22:  
 And it seems to be coming true. And Park City here in Utah, which is just up in the mountain area, had two earthquakes yesterday.
 
 [01:40:28] Art Bell:  
 I'm very well aware of them, and you know something very interesting.
 
-[01:40:33] Caller 19:  
+[01:40:33] Caller 22:  
 What?
 
 [01:40:33] Art Bell:  
 If you check the latitude of those earthquakes, and you check the latitude of the earthquakes in north of Tokyo, you will find similar, exactly similar latitudes.
 
-[01:40:48] Caller 19:  
+[01:40:48] Caller 22:  
 That is very interesting. I hadn't thought of that. I thought maybe it was just a couple of old mine shafts
 
-[01:40:53] Caller 19:  
+[01:40:53] Caller 22:  
 Caved
 
-[01:40:53] Caller 19:  
+[01:40:53] Caller 22:  
 In.
 
 [01:40:54] Art Bell:  
@@ -1257,79 +1257,79 @@ I'll tell you. You get a globe and you plot those earthquakes, and then you look
 [01:43:16] Art Bell:  
 Good morning, everybody. Good to be here. For the lady who wanted the Cusco, you're hearing it now. This is Cusco. It's all over my show. And this is from a Permac, a Permac One, as a matter of fact, and yes, the lady was right. That is me. I fell in love with that music. Absolutely fell in love with it. It's wonderful. Back to the phones again. Wildcard line, you're on the air. Good morning.
 
-[01:43:46] Caller 20:  
+[01:43:46] Caller 23:  
 Hello.
 
 [01:43:46] Art Bell:  
 Hello.
 
-[01:43:47] Caller 20:  
+[01:43:47] Caller 23:  
 Yes, I have a question. Is like I saw something on one of my email things on that there was an earthquake in Timor. somewhere around December five, and they have one saying like a six point four earthquake or whatever, and that Timor is in the in Indonesia Malaysia area.
 
 [01:44:10] Art Bell:  
 You are correct. There was a six point four in Indonesia. That would not. Yeah,
 
-[01:44:15] Caller 20:  
+[01:44:15] Caller 23:  
 But is that the only one that there was, or was there another
 
 [01:44:18] Art Bell:  
 One? Well, there was no, there was not another one with it so far in terms of the eight quake, you know, the large quake scenario. Only the one north of Tokyo has thus far occurred.
 
-[01:44:30] Caller 20:  
+[01:44:30] Caller 23:  
 When did that one occur? All because all
 
 [01:44:32] Art Bell:  
 I heard. Right at the very beginning of December. I'm sorry, I don't. Somewhere here, I'm sure I've got the data, but. That's
 
-[01:44:38] Caller 20:  
+[01:44:38] Caller 23:  
 Okay.
 
 [01:44:39] Art Bell:  
 Like the second or something.
 
-[01:44:41] Caller 20:  
+[01:44:41] Caller 23:  
 I was surprised at getting it. I just dialed. I
 
 [01:44:44] Art Bell:  
 See.
 
-[01:44:44] Caller 20:  
+[01:44:44] Caller 23:  
 Pamela, I'm listening to you on KGO, even though I get you on KABC
 
 [01:44:50] Art Bell:  
 Also. Okay, well, I'm glad you've got us.
 
-[01:44:52] Caller 20:  
+[01:44:52] Caller 23:  
 Thank you very much.
 
 [01:44:53] Art Bell:  
 Thank you. Hi, Art, from the night shift at Rome and Haas, Texas Inc. Chemical Plant in Houston, Texas. We listen every night on 740 KDRH. Your nightly discussion and topics set the tone for our nightly discussion as we pass the time here at work. Well, I wonder what they're talking about this morning. Love Dreamland, he says. Don't forget, we've got a a former astronaut coming on this weekend. Even though he did not fly, he was due to go on the Mars mission, man Mars mission that we now only dream about. He would have been in. Those of you that saw Apollo 13 know, and he would have heard a lot of astronaut talk. You can be sure, this coming Sunday on Dreamland, we will ask him about it. You can be sure. West of the Rockies, you're on the air. Hi.
 
-[01:45:55] Caller 21:  
+[01:45:55] Caller 24 (Doctor Democrat):  
 Doctor Democrat.
 
 [01:45:56] Art Bell:  
 Well, well, well. The night is now complete.
 
-[01:45:59] Caller 21:  
+[01:45:59] Caller 24 (Doctor Democrat):  
 Hey, if the Republicans were smart, they would ask Newt Gingrich to resign.
 
 [01:46:05] Art Bell:  
 Nah. I'm
 
-[01:46:06] Caller 21:  
+[01:46:06] Caller 24 (Doctor Democrat):  
 Serious because you know it and I know it. He's going to bring the Republican Party down next year.
 
 [01:46:12] Art Bell:  
 No,
 
-[01:46:12] Caller 21:  
+[01:46:12] Caller 24 (Doctor Democrat):  
 I. District by district.
 
 [01:46:13] Art Bell:  
 I don't know that at all. You may know it. You may think you know it.
 
-[01:46:16] Caller 21:  
+[01:46:16] Caller 24 (Doctor Democrat):  
 They found him guilty on three charges already.
 
 [01:46:19] Art Bell:  
@@ -1338,73 +1338,73 @@ That's
 [01:46:20] Art Bell:  
 Enough,
 
-[01:46:20] Caller 21:  
+[01:46:20] Caller 24 (Doctor Democrat):  
 As you know, Art.
 
 [01:46:21] Art Bell:  
 Oh, wait a minute. No, no, nobody found him guilty on anything.
 
-[01:46:24] Caller 21:  
+[01:46:24] Caller 24 (Doctor Democrat):  
 Yes, they did. The committee. They found him
 
 [01:46:26] Art Bell:  
 Three charges. No, no, no, no. No, the ethics committee is investigating Doc.
 
-[01:46:31] Caller 21:  
+[01:46:31] Caller 24 (Doctor Democrat):  
 No, Art. I beg to pardon with you. Or you found him guilty. No, no. They found him guilty for soliciting on the floor for self-interest, self-gain. Read, read the papers tomorrow. I'm right. They found him guilty.
 
-[01:46:44] Caller 21:  
+[01:46:44] Caller 24 (Doctor Democrat):  
 All
 
-[01:46:44] Caller 21:  
+[01:46:44] Caller 24 (Doctor Democrat):  
 Right. The other charge.
 
 [01:46:46] Art Bell:  
 And what is the? And what is what is the punishment that they are leveling for this?
 
-[01:46:50] Caller 21:  
+[01:46:50] Caller 24 (Doctor Democrat):  
 Well, the case is not over. All because they're going to have a special.
 
 [01:46:54] Art Bell:  
 But wait a minute. I thought. I thought you said they found him guilty. That sounds like a. That's
 
-[01:46:58] Caller 21:  
+[01:46:58] Caller 24 (Doctor Democrat):  
 So far. Yes, they did. But that's so far.
 
 [01:47:01] Art Bell:  
 Then.
 
-[01:47:02] Caller 21:  
+[01:47:02] Caller 24 (Doctor Democrat):  
 My point is this, Art. Perception is 99 of politics.
 
 [01:47:05] Art Bell:  
 Anyhow. In your in Doc's world, it is.
 
-[01:47:09] Caller 21:  
+[01:47:09] Caller 24 (Doctor Democrat):  
 Yeah. Well, it just is when the people see this sleazy stuff, they don't like it.
 
 [01:47:14] Art Bell:  
 Resurrecting the word sleazy from the old Jim Wright days, are you, Doc?
 
-[01:47:20] Caller 21:  
+[01:47:20] Caller 24 (Doctor Democrat):  
 Well, certainly, and he had to go, so that's why, in in the name of fairness, Newt Gingrich has to go.
 
 [01:47:26] Art Bell:  
 Yeah.
 
-[01:47:26] Caller 21:  
+[01:47:26] Caller 24 (Doctor Democrat):  
 But no, he's going to bring the Republicans down because every time he opens his mouth about the budget or anything else, he's already been discredited.
 
 [01:47:34] Art Bell:  
 Doc, I thought you said that leadership, as applied to President Clinton, meant that doing things, yeah, do things that were unpopular with the people. Isn't that what you said, Doc?
 
-[01:47:44] Caller 21:  
+[01:47:44] Caller 24 (Doctor Democrat):  
 Sometimes you do.
 
 [01:47:45] Art Bell:  
 Well, then why wouldn't that be true for New Gingrich?
 
-[01:47:48] Caller 21:  
+[01:47:48] Caller 24 (Doctor Democrat):  
 Because it's not. It's a different game.
 
 [01:47:51] Art Bell:  
@@ -1413,7 +1413,7 @@ You of course, Doc. Every game is
 [01:47:52] Art Bell:  
 Different, just like our
 
-[01:47:53] Caller 21:  
+[01:47:53] Caller 24 (Doctor Democrat):  
 Courts.
 
 Let me
@@ -1421,28 +1421,28 @@ Let me
 [01:47:54] Art Bell:  
 Tell you something. And what what day of the month do you get your check from the White House?
 
-[01:47:58] Caller 21:  
+[01:47:58] Caller 24 (Doctor Democrat):  
 Well, that's a secret because I don't pay any taxes. I have a feeling. What I want to say is, Clinton has already won the priority on on the budget. He has won priority spending. The priorities on tax cuts. He's already won that. There's no question about it.
 
 [01:48:18] Art Bell:  
 Well, he didn't win anything yet. He vetoed something, Doc. The final shape of things to come, whether or not there's going to be a seven-year budget, that's all to be bargained.
 
-[01:48:27] Caller 21:  
+[01:48:27] Caller 24 (Doctor Democrat):  
 Right, but Clinton's going to propose deeper welfare cuts. That's going to sell with American
 
-[01:48:32] Caller 21:  
+[01:48:32] Caller 24 (Doctor Democrat):  
 People.
 
 [01:48:32] Art Bell:  
 Well, proposing and disposing are two different things.
 
-[01:48:35] Caller 21:  
+[01:48:35] Caller 24 (Doctor Democrat):  
 Yeah, but he's also going to have a safety mechanism that the tax cuts won't kick in until we have a balanced budget. That's going to sell with American people. He's going to have 140. billion less Medicare cuts. That's going to sell. He's going to readjust the priorities, so he's definitely going to win that. No question about
 
 [01:48:53] Art Bell:  
 It. One little problem.
 
-[01:48:55] Caller 21:  
+[01:48:55] Caller 24 (Doctor Democrat):  
 What's
 
 [01:48:55] Art Bell:  
@@ -1454,58 +1454,58 @@ That's
 [01:49:02] Art Bell:  
 Right. And wait a minute now. And when our president has to tell the country the way the Republicans already had the guts to do, where he's going to get the money, then there's going to be a problem.
 
-[01:49:11] Caller 21:  
+[01:49:11] Caller 24 (Doctor Democrat):  
 Well, no, no, there isn't. Oh yes, there is. For instance, the Republicans propose 270 billion in Medicare cuts. He's proposing 124. The way he's going to pay for that is less tax cuts.
 
 [01:49:22] Art Bell:  
 Uh huh. All right. All right.
 
-[01:49:23] Caller 21:  
+[01:49:23] Caller 24 (Doctor Democrat):  
 He's listened to focus groups, Art.
 
 [01:49:25] Art Bell:  
 All right, Doc. Thanks. Look, I know how Clinton does business. you're right. He listens to focus groups, he reads polls, and and he acts based on that. It's called the old wet finger to the wind way of doing politics, and that's our president. All right. First time caller line, you're on the air. Hello.
 
-[01:49:52] Caller 22:  
+[01:49:52] Caller 25:  
 Hello. Yes, sir. This Art Bell.
 
 [01:49:53] Art Bell:  
 It is. Turn
 
-[01:49:55] Caller 22:  
+[01:49:55] Caller 25:  
 Your
 
 [01:49:56] Art Bell:  
 Turn your radio off, please.
 
-[01:49:58] Caller 22:  
+[01:49:58] Caller 25:  
 Okay. I was just wondering if you had ever heard of a book called Angels Don't Play This Harp,
 
 [01:50:06] Art Bell:  
 Authored by Doctor Nick Begich.
 
-[01:50:09] Caller 22:  
+[01:50:09] Caller 25:  
 Yes.
 
 [01:50:09] Art Bell:  
 I interviewed him a few days ago. Where were you?
 
-[01:50:13] Caller 22:  
+[01:50:13] Caller 25:  
 I wasn't able to get to the radio, and
 
 [01:50:18] Art Bell:  
 Well, that's too bad because we did a four-hour interview with him, and you missed it.
 
-[01:50:23] Caller 22:  
+[01:50:23] Caller 25:  
 Yeah, well, I got his
 
-[01:50:23] Caller 23:  
+[01:50:23] Caller 25:  
 Book here anyway. I've been reading it; is fascinating.
 
 [01:50:26] Art Bell:  
 Yes, it is.
 
-[01:50:28] Caller 22:  
+[01:50:28] Caller 25:  
 So, I just wondered if you had ever heard of it.
 
 [01:50:30] Art Bell:  
@@ -1514,7 +1514,7 @@ Ah,
 [01:50:31] Art Bell:  
 Yes, sir, I have heard of it.
 
-[01:50:33] Caller 22:  
+[01:50:33] Caller 25:  
 Great.
 
 So,
@@ -1522,229 +1522,229 @@ So,
 [01:50:34] Art Bell:  
 Okay, thank you very much for the call. Sure, I've heard of it. As I say, and I now repeat, we did a four-hour interview with Doctor Nick Begich on harp. We'll be right back. East of the Rockies, you're on the air.
 
-[01:50:54] Caller 24:  
+[01:50:54] Caller 26:  
 Yes. Good morning, Mister Bell.
 
 [01:50:55] Art Bell:  
 Hello.
 
-[01:50:56] Caller 24:  
+[01:50:56] Caller 26:  
 Today, I'm calling from Minneapolis.
 
 [01:50:58] Art Bell:  
 Yes, ma'am.
 
-[01:50:59] Caller 24:  
+[01:50:59] Caller 26:  
 Today is Pearl Harbor Day, isn't it?
 
 [01:51:01] Art Bell:  
 Well, December seventh is today. December seventh,
 
-[01:51:03] Caller 24:  
+[01:51:03] Caller 26:  
 Right? Nineteen forty-one.
 
 [01:51:05] Art Bell:  
 No, today is the sixth, dear.
 
-[01:51:07] Caller 24:  
+[01:51:07] Caller 26:  
 Oh, today is the sixth.
 
 [01:51:08] Art Bell:  
 Yep.
 
-[01:51:09] Caller 24:  
+[01:51:09] Caller 26:  
 Oh, tomorrow's Pearl Harbor Day.
 
 [01:51:10] Art Bell:  
 Yes.
 
-[01:51:11] Caller 24:  
+[01:51:11] Caller 26:  
 The seventh. Okay. Now, what I was going to say was that when that happened, December the seventh, nineteen forty-one, the war really started in Europe in nineteen thirty-nine. I think it was September first officially, when Germany invaded Poland, and of course Germany had Czechoslovakia ready. Yes. But that was the day, September the first, nineteen thirty-nine, that England and France declared war on Germany. Now, in nineteen forty, the Germans invaded Denmark.
 
 [01:51:40] Art Bell:  
 Try and give me a sense of why we're reviewing all this history.
 
-[01:51:43] Caller 24:  
+[01:51:43] Caller 26:  
 Well, just one thing: when they invaded Denmark and Norway, Belgium, Holland, and France, 1940, France was out of it, and England was fighting alone. And when we got into the war, December the seventh, 1941, because they they have the nerve to criticize Mr. Roosevelt, the Japanese already had the whole east coast of China, they had all of Southeast Asia practically, and the Germans were occupying at least 15 countries on the European continent.
 
 [01:52:11] Art Bell:  
 Okay,
 
-[01:52:11] Caller 24:  
+[01:52:11] Caller 26:  
 And so where?
 
 [01:52:12] Art Bell:  
 Okay, now, now, now, now, hold, stop.
 
-[01:52:14] Caller 24:  
+[01:52:14] Caller 26:  
 Yeah.
 
 [01:52:15] Art Bell:  
 That's a wonderful lesson. Where are you going with this?
 
-[01:52:19] Caller 24:  
+[01:52:19] Caller 26:  
 Well, that how on earth can anyone criticize Mr. Roosevelt? They say he he should have went in before the war, and then he they say he should have never gotten involved. Suppose, but but if that that was a just war. There any was any war on the face of the earth? If we didn't get involved,
 
 [01:52:34] Art Bell:  
 Ma'am. All right, thank you. Look, I don't know why you're trying to set up a debate about that. We've got a debate going on right now. I mean, we're dispatching American men and women by the tens of thousands, by the tens of thousands, to Bosnia. So we don't need to review and rehash, except as history serves us to remember all the wars of the past and whether or not Roosevelt knew the Japanese were coming and all the rest of all that baloney that people still talk about. We've got real flesh and blood headed over to Bosnia right now. Sorry to say, God, we're making such a mistake. This is really a mistake. You better believe I support our troops, but the policy-it's a big mistake. And to go over there and say we're going to spend one year and we're not going to arm the Bosnians, then we're going to leave. I don't know where this guy is coming from. Wildcard line, you're on the air. Hi.
 
-[01:53:43] Caller 23:  
+[01:53:43] Caller 27:  
 Ah, good morning, RKEX. Great to get through. Kind of comment on Bosnia.
 
 [01:53:49] Art Bell:  
 Sure.
 
-[01:53:49] Caller 23:  
+[01:53:49] Caller 27:  
 But before that, I got a quick one-liner I just heard on CB radio-a lawyer line, a lawyer jab. What do you get when you cross a crooked lawyer with a crooked politician, Chelsea. I'm sorry. Anyway, that's terrible. All right, on this Bosnia thing, Monday night here in Portland on the ABC affiliate, they showed the troop dispersal, and I haven't heard you talk about it. Here's what they showed, and they they showed the graphics: twenty thousand to these are Americans, twenty thousand to Bosnia,
 
 [01:54:27] Art Bell:  
 Yes,
 
-[01:54:28] Caller 23:  
+[01:54:28] Caller 27:  
 Five thousand to Croatia, and three thousand to Hungary. I thought that was significant because it's the first time in thirty or forty years that American, you know, NATO forces have been allowed in the former communist country. It's true, and I was startled, and then so that that equals twenty eight thousand, and then yesterday.
 
 [01:54:47] Art Bell:  
 Oh, include the carriers off the coast.
 
-[01:54:50] Caller 23:  
+[01:54:50] Caller 27:  
 Well, yesterday they said twenty thousand and eighteen thousand in support of the twenty thousand for a total. So now we're up to thirty eight.
 
 [01:54:57] Art Bell:  
 I know we're approaching forty thousand. I agree.
 
-[01:55:00] Caller 23:  
+[01:55:00] Caller 27:  
 But but Art, what concerns me is what if North Korea, Iraq, some of these characters decide to drop the hammer? What are we going to do? We we don't have that many active divisions anymore.
 
 [01:55:12] Art Bell:  
 Our military is now one third smaller than it was after Desert Storm.
 
-[01:55:17] Caller 23:  
+[01:55:17] Caller 27:  
 Well, I still say this is a disaster, but I still say that thank God for the talk radio format where we can discuss it because we're just not.
 
 [01:55:26] Art Bell:  
 Well, we can talk about it, but I'm beginning to feel a little powerless about doing anything about it, you know. I kind of thought, well, Bob Dole, who would, you know, carry the banner, and he could have, but he didn't. No. Gingrich could have, but he hasn't. No. There will be a as soon as Bob Dole can twist enough arms, an expression of support from the Senate for this madness.
 
-[01:55:53] Caller 23:  
+[01:55:53] Caller 27:  
 Well, I'm going to support the troops, but I am not going to, I'll never support this policy. So we'll just see what happens.
 
 [01:55:59] Art Bell:  
 It's crazy, huh?
 
-[01:56:00] Caller 23:  
+[01:56:00] Caller 27:  
 It sure is, Art, and I sure appreciate your show.
 
 [01:56:03] Art Bell:  
 Thank you. Thank you. Take care. As I said, we live in an age, obviously, where insanity can be accomplished without the need for justification, where we can just dispatch people without a national security reason to possibly their death, and there's nothing we can do about it. Crazy, huh? Absolutely crazy. East of the Rockies, you're on the air.
 
-[01:56:37] Caller 25:  
+[01:56:37] Caller 28 (Beastly Bob):  
 Yes, this is Beastly Bob from Columbia, Missouri, listening to you on KFRU.
 
 [01:56:43] Art Bell:  
 Beastly Bob?
 
-[01:56:45] Caller 25:  
+[01:56:45] Caller 28 (Beastly Bob):  
 Yes, from Columbia, Missouri.
 
 [01:56:47] Art Bell:  
 Yes, sir.
 
-[01:56:48] Caller 25:  
+[01:56:48] Caller 28 (Beastly Bob):  
 Yes, I was wanting to call and tell you or answer a couple of your questions that you've been talking about lately.
 
 [01:56:55] Art Bell:  
 All right.
 
-[01:56:56] Caller 25:  
+[01:56:56] Caller 28 (Beastly Bob):  
 And that starts with Bosnia.
 
 [01:56:58] Art Bell:  
 Yes.
 
-[01:56:59] Caller 25:  
+[01:56:59] Caller 28 (Beastly Bob):  
 I think we have a. I have a nice way of sabotaging them over there, and solving a little peace over there.
 
 [01:57:07] Art Bell:  
 What would you do?
 
-[01:57:08] Caller 25:  
+[01:57:08] Caller 28 (Beastly Bob):  
 Send them marijuana. They
 
 [01:57:11] Art Bell:  
 Won't
 
-[01:57:11] Caller 25:  
+[01:57:11] Caller 28 (Beastly Bob):  
 Send
 
 [01:57:11] Art Bell:  
 Them marijuana.
 
-[01:57:12] Caller 25:  
+[01:57:12] Caller 28 (Beastly Bob):  
 Yes, they'll be stoned, and they'll.
 
 [01:57:14] Art Bell:  
 Are you aware that the name of the operation is Operation Joint Venture
 
-[01:57:20] Caller 25:  
+[01:57:20] Caller 28 (Beastly Bob):  
 For a cause? Do
 
 [01:57:21] Art Bell:  
 You know
 
-[01:57:22] Caller 25:  
+[01:57:22] Caller 28 (Beastly Bob):  
 That?
 
 [01:57:23] Art Bell:  
 Yep. Yep. So. And maybe maybe great minds or stoned minds think think alike.
 
-[01:57:31] Caller 25:  
+[01:57:31] Caller 28 (Beastly Bob):  
 Yeah. And I also believe that. I firmly believe that won't be world peace until until marijuana is legalized.
 
 [01:57:43] Art Bell:  
 You mean to legalize marijuana would bring world peace.
 
-[01:57:46] Caller 25:  
+[01:57:46] Caller 28 (Beastly Bob):  
 If it was, we'll see. Also, I want to quote someone for you, Bill Hicks. Not only should marijuana be legalized, but it should be mandatory. Mandatory. Everyone.
 
 [01:57:59] Art Bell:  
 A joint for each basket.
 
-[01:58:01] Caller 25:  
+[01:58:01] Caller 28 (Beastly Bob):  
 Yes.
 
 [01:58:02] Art Bell:  
 That be the slogan.
 
-[01:58:03] Caller 25:  
+[01:58:03] Caller 28 (Beastly Bob):  
 Exactly.
 
 [01:58:04] Art Bell:  
 All right, sir. Thank you very much. World peace through pot. You will smoke your joint. You will do it now. We will monitor you. You will be stoned or you're out of here. Ah, it's a big full moon out there. Have you seen the moon out there? Go take a look. I love. I. I would rather do a full moon show than any other kind of show in the world. West of the Rockies, you're on the air. And there is a further demonstration of the lunar cycle. A wild card line, you're on the air.
 
-[01:58:44] Caller 26:  
+[01:58:44] Caller 29 (Anti-Extremist):  
 Ah yes, I'm calling from K E N I country.
 
 [01:58:47] Art Bell:  
 Up in Anchorage.
 
-[01:58:48] Caller 26:  
+[01:58:48] Caller 29 (Anti-Extremist):  
 Yes.
 
 [01:58:49] Art Bell:  
 The nearly snowless but cold Anchorage.
 
-[01:58:53] Caller 26:  
+[01:58:53] Caller 29 (Anti-Extremist):  
 Yes, the fourth least snowiest winter we've had on record.
 
 [01:58:55] Art Bell:  
 How how cold is it right now?
 
-[01:58:59] Caller 26:  
+[01:58:59] Caller 29 (Anti-Extremist):  
 Oh, I don't know exactly. Probably about I don't know, probably at least ten below or so. I'm
 
 [01:59:04] Art Bell:  
 Not sure. Ten below zero, twenty below something like that.
 
-[01:59:06] Caller 26:  
+[01:59:06] Caller 29 (Anti-Extremist):  
 Maybe twenty below. Yeah.
 
 [01:59:07] Art Bell:  
@@ -1756,73 +1756,73 @@ Oh
 [01:59:14] Art Bell:  
 Yeah. Oh yeah.
 
-[01:59:14] Caller 25:  
+[01:59:14] Caller 29 (Anti-Extremist):  
 Well.
 
-[01:59:15] Caller 25:  
+[01:59:15] Caller 29 (Anti-Extremist):  
 Just
 
-[01:59:18] Caller 25:  
+[01:59:18] Caller 29 (Anti-Extremist):  
 Call me the anti-extremist.
 
 [01:59:21] Art Bell:  
 You're an anti-extremist. No,
 
-[01:59:22] Caller 25:  
+[01:59:22] Caller 29 (Anti-Extremist):  
 I am
 
-[01:59:22] Caller 26:  
+[01:59:22] Caller 29 (Anti-Extremist):  
 The
 
-[01:59:22] Caller 25:  
+[01:59:22] Caller 29 (Anti-Extremist):  
 anti-extremist. The
 
 [01:59:24] Art Bell:  
 Anti, as like in the the anti-christ. As
 
-[01:59:28] Caller 25:  
+[01:59:28] Caller 29 (Anti-Extremist):  
 Opposed to
 
-[01:59:30] Caller 26:  
+[01:59:30] Caller 29 (Anti-Extremist):  
 What's
 
-[01:59:31] Caller 25:  
+[01:59:31] Caller 29 (Anti-Extremist):  
 His
 
-[01:59:31] Caller 26:  
+[01:59:31] Caller 29 (Anti-Extremist):  
 Name, Doctor Democrat, and what's his name, Liberal, whatever the heck.
 
 [01:59:38] Art Bell:  
 Charlie.
 
-[01:59:39] Caller 26:  
+[01:59:39] Caller 29 (Anti-Extremist):  
 Charlie, liberal, yeah.
 
 [01:59:40] Art Bell:  
 This is
 
-[01:59:40] Caller 26:  
+[01:59:40] Caller 29 (Anti-Extremist):  
 The anti-extremist because they are the extremists. And I do want to say something about the stealth aircraft, but first I want to respond to those Democrats that have called. They've been in power so long, and they do not like losing power.
 
 [01:59:59] Art Bell:  
 No.
 
-[02:00:00] Caller 26:  
+[02:00:00] Caller 29 (Anti-Extremist):  
 And as far as I'm concerned, the Democrats' agenda is against the poor, against the middle class, and against the elderly and against the children. If you look at any of their policies, they're all self-centered. All they want to do is get reelected back in to to pass laws that are against the populace. And I don't want to get it too far into that, but I do want to say something. You've been talking about our U.S. talks in the past about stealth aircraft, and you you had mentioned that that there's some studies that say that the stealth aircraft don't even really work. Do you recall saying anything like that?
 
 [02:00:43] Art Bell:  
 Well, I know the F-117 works very well, thank you. The the B two doesn't work very well.
 
-[02:00:50] Caller 26:  
+[02:00:50] Caller 29 (Anti-Extremist):  
 Stealth bombers, I believe. Yeah. I just want to mention first, with a stealth aircraft, you have a stealth mode and a non-stealth mode.
 
 [02:01:00] Art Bell:  
 Yeah.
 
-[02:01:00] Caller 26:  
+[02:01:00] Caller 29 (Anti-Extremist):  
 Okay, and also once you have
 
-[02:01:02] Caller 26:  
+[02:01:02] Caller 29 (Anti-Extremist):  
 Technology,
 
 [02:01:03] Art Bell:  
@@ -2023,79 +2023,79 @@ Thanks, Art.
 [02:17:47] Art Bell:  
 Bye-bye. Take care. Down under, that's Stan Deyo in Perth, Australia, and oh boy, we'll be right back. West of the Rockies, you're on the air.
 
-[02:18:03] Caller 27 (Kathy):  
+[02:18:03] Caller 30 (Kathy):  
 Hi, this is-
 
 [02:18:04] Art Bell:  
 Hi.
 
-[02:18:05] Caller 27 (Kathy):  
+[02:18:05] Caller 30 (Kathy):  
 Kathy in Landers, California.
 
 [02:18:07] Art Bell:  
 Hi, Kathy.
 
-[02:18:07] Caller 27 (Kathy):  
+[02:18:07] Caller 30 (Kathy):  
 I have been wanting to call you for a long time and tried several times.
 
 [02:18:10] Art Bell:  
 Okay, well you've got me now.
 
-[02:18:12] Caller 27 (Kathy):  
+[02:18:12] Caller 30 (Kathy):  
 Well, I like to tell you, I've lived out here for about 18 years now, and went through the Big Landers earthquake out here, and ever since then, including the day that it happened, for about a month after that, we got straight, solid, white haze in our desert, all around us for about
 
 [02:18:33] Art Bell:  
 A month. White haze.
 
-[02:18:35] Caller 27 (Kathy):  
+[02:18:35] Caller 30 (Kathy):  
 White haze. It looked like looked like clouds coming up out of the ground.
 
 [02:18:39] Art Bell:  
 Well, I suppose it was dust, literally kicking up out of the ground.
 
-[02:18:43] Caller 27 (Kathy):  
+[02:18:43] Caller 30 (Kathy):  
 I don't think so for a month.
 
 [02:18:45] Art Bell:  
 What do you think it was?
 
-[02:18:47] Caller 27 (Kathy):  
+[02:18:47] Caller 30 (Kathy):  
 I think it was heat. Heat. Yeah, steam, vapor.
 
 [02:18:54] Art Bell:  
 Well, they should have been able to determine what it was.
 
-[02:18:57] Caller 27 (Kathy):  
+[02:18:57] Caller 30 (Kathy):  
 Well, apparently, I talked to a geophysicist that had come up here to the area.
 
 [02:19:02] Art Bell:  
 Right.
 
-[02:19:03] Caller 27 (Kathy):  
+[02:19:03] Caller 30 (Kathy):  
 And I told him that I was, you know, really shaken up by the earthquake and how I felt about it. And I told him that I thought there was volcanic activity.
 
-[02:19:14] Caller 27 (Kathy):  
+[02:19:14] Caller 30 (Kathy):  
 You said, " Well,
 
-[02:19:15] Caller 27 (Kathy):  
+[02:19:15] Caller 30 (Kathy):  
 What does your paper say?" And I said, " Nothing." And I said, " They won't tell us anything." Well, there's, you know, volcanic rock all around out here.
 
 [02:19:24] Art Bell:  
 Yes.
 
-[02:19:25] Caller 27 (Kathy):  
+[02:19:25] Caller 30 (Kathy):  
 You know, like five miles from my house. The crack, the forty-three mile crack, runs like a half a block from behind me. We're in two and a half acre parcels. This crack you can couldn't see the bottom when you looked down.
 
 [02:19:42] Art Bell:  
 Right
 
-[02:19:43] Caller 27 (Kathy):  
+[02:19:43] Caller 30 (Kathy):  
 Areas that are so deep that you can't see the bottom, and it's starting to get white again out here.
 
 [02:19:49] Art Bell:  
 That's always been one of my biggest fears, Kathy. The earth opening up and falling in. I don't I don't like that.
 
-[02:19:56] Caller 27 (Kathy):  
+[02:19:56] Caller 30 (Kathy):  
 As a kid, I always thought it was you know fantasy when they talked about that. You know, in the dinosaur movies and
 
 [02:20:03] Art Bell:  
@@ -2104,88 +2104,88 @@ Stuff.
 [02:20:04] Art Bell:  
 Sure.
 
-[02:20:04] Caller 27 (Kathy):  
+[02:20:04] Caller 30 (Kathy):  
 I tell you what, it's true. It's real.
 
 [02:20:07] Art Bell:  
 You feel like some future fossil fuel, Kathy?
 
-[02:20:10] Caller 27 (Kathy):  
+[02:20:10] Caller 30 (Kathy):  
 Yeah, I do. You know, ever since then, I slept out in the tent on on the front lawn for well, until I got too cold to sleep out there.
 
 [02:20:19] Art Bell:  
 People who have not been through earthquakes don't understand it. I've been through many, and I understand what you're saying. It is so frightening.
 
-[02:20:28] Caller 27 (Kathy):  
+[02:20:28] Caller 30 (Kathy):  
 I was born and raised in California and never have been afraid of earthquakes, never. But this was worse than anything that I've ever experienced or would want to experience again.
 
 [02:20:38] Art Bell:  
 Right. No, Kathy. Thank you. I understand. I have been through large earthquakes. It is debilitating to the spirit because there's nothing you can do. There's nowhere to run. The whole earth, everything below you, moves. things fall off the wall. You cannot imagine the fear generated by a large earthquake. The lasting fear. There is an immediate fear. There's a kind of a, you know. Eventually, of course, your mind begins to protect itself, and you begin to forget, and it fades as it should for your own protection into the background. You don't want to live with that kind of fear, and so your mind begins to blanket a bit, as it should. East of the Rockies, you're on the air. Hello.
 
-[02:21:32] Caller 28:  
+[02:21:32] Caller 31:  
 Hello, Art. Hi. I was wondering on the militias. If we had any more information on that.
 
 [02:21:38] Art Bell:  
 On what
 
-[02:21:39] Caller 28:  
+[02:21:39] Caller 31:  
 Specific? The militias on in Mexico.
 
 [02:21:42] Art Bell:  
 Well, Supreme Commander Compton, I think, still plans to go down. I don't know how many plan to follow. I doubt a quarter million.
 
-[02:21:49] Caller 28:  
+[02:21:49] Caller 31:  
 Oh, okay. Well, I haven't heard no more. And the thing about the quickening, pretty amazing. I think a lot of people have a lot of feeling about, you know, what's going to happen and stuff.
 
 [02:22:03] Art Bell:  
 Well, I think that's because we are instinctual. We're animals, Steve. Some of us more than others, and we feel things. Thank you. Just like a dog or a cat, and they're domesticated. Probably have fewer instincts than animals live outside. We're animals. We're biological, electro magnetic beings, and we're made up mostly of water. and so if we pay attention, there are signals all around us. All we have to do is listen. Wildcard line, you're on the air.
 
-[02:22:39] Caller 29:  
+[02:22:39] Caller 32:  
 Hello, Art. This is 790
 
 [02:22:42] Art Bell:  
 Los Angeles. Yes, of course, KABC.
 
-[02:22:44] Caller 29:  
+[02:22:44] Caller 32:  
 They
 
-[02:22:45] Caller 29:  
+[02:22:45] Caller 32:  
 Got a good article in Scientific American this month on Pacific Northwest and the tectonics and earthquakes. They also have an article on hill bopping there too for your.
 
 [02:22:55] Art Bell:  
 It is true that a lot of a lot of regular science is beginning to talk about earth movement.
 
-[02:23:03] Caller 29:  
+[02:23:03] Caller 32:  
 Yeah. Well, in relation to the size of the earthquakes that they have in what they call Cascadia, the Cascade Range.
 
-[02:23:10] Caller 29:  
+[02:23:10] Caller 32:  
 One
 
-[02:23:11] Caller 29:  
+[02:23:11] Caller 32:  
 Thing I was going to say, not on that subject, but you know, I was really suspicious when Clinton wanted to send in the first division-you know, the the big red one,
 
-[02:23:22] Caller 29:  
+[02:23:22] Caller 32:  
 Heavily
 
-[02:23:23] Caller 29:  
+[02:23:23] Caller 32:  
 Armored mechanized division-into Bosnia.
 
 [02:23:26] Art Bell:  
 Yes.
 
-[02:23:27] Caller 29:  
+[02:23:27] Caller 32:  
 And I got a feeling we are not going to be there for a year. It's going to be extended tour duty. And another thing, from the semantics, the way things they're talking about this agreement, I don't think we're going to arm the Bosnian Muslims.
 
 [02:23:40] Art Bell:  
 Well, Clinton doesn't want to.
 
-[02:23:42] Caller 29:  
+[02:23:42] Caller 32:  
 Yeah, but I bet it's the type of thing that they're going to use that criteria, and otherwise they'd be defenseless if we're not there. So it's going to be an extended tour for the United States there. What a surprise! Well, well, yeah, but you know, I mean, that's the thing. The first he sells it from saying that we're not going to be there for more than a year, but immediately, you know, within this last two weeks, it's going to be something where it's going to be like Cyprus. We're going to be there indefinitely.
 
 [02:24:08] Art Bell:  
 Look, how much money do you put on what the president says? I mean, have you not learned? Have we all not learned?
 
-[02:24:17] Caller 29:  
+[02:24:17] Caller 32:  
 Well, yeah, I take with a with a large grain of salt anything he says.
 
 [02:24:22] Art Bell:  
@@ -2194,367 +2194,367 @@ Oh man, you ought to take it with a whole salt mine. Thanks very much. Oh come o
 [02:26:06] Art Bell:  
 Morning from the High Desert. Hi, everybody. I am Art Bell. Good to be here. It's the only place to be, I guess, huh? How you doing? You say you're a little concerned, Pookie. Yeah, me too. But life goes on, and you can't put up your hand and stop this kind of stuff if it's going to happen. So, case raw, I guess. West of the Rockies, you're on the air. Hello.
 
-[02:26:41] Caller 30:  
+[02:26:41] Caller 33:  
 Well, how do you do there, sir?
 
 [02:26:42] Art Bell:  
 I do reasonably well.
 
-[02:26:44] Caller 30:  
+[02:26:44] Caller 33:  
 Good. I'd like to speak to Dark Bell, if I may. I haven't heard anybody mention, you know, when the United States and the Russian they joined in space.
 
 [02:26:56] Art Bell:  
 Yes.
 
-[02:26:56] Caller 30:  
+[02:26:56] Caller 33:  
 And then they separated.
 
 [02:26:57] Art Bell:  
 They mated. Yes.
 
-[02:26:59] Caller 30:  
+[02:26:59] Caller 33:  
 Yes. Well, did you happen to see the two of them go over when they separated?
 
 [02:27:04] Art Bell:  
 Well, yes.
 
-[02:27:06] Caller 30:  
+[02:27:06] Caller 33:  
 Oh, you did.
 
 [02:27:07] Art Bell:  
 Yes.
 
-[02:27:08] Caller 30:  
+[02:27:08] Caller 33:  
 Well, it was about six forty here in the morning, and my husband, son, and myself went out, and it took about five to ten minutes out there, I guess.
 
 [02:27:17] Art Bell:  
 Oh, you mean did I? Oh, you mean did I go outside and see? No, no, I did not. Here
 
-[02:27:21] Caller 30:  
+[02:27:21] Caller 33:  
 Came both of them. It
 
 [02:27:22] Art Bell:  
 Was no, but what I what I did see is the shuttle reentry, and it was absolutely awesome. Well,
 
-[02:27:27] Caller 30:  
+[02:27:27] Caller 33:  
 I just was going to say it was the most awesome wonder you can imagine, and they were in view, plain view, for probably forty five seconds.
 
 [02:27:37] Art Bell:  
 Oh, no question about it. And following
 
-[02:27:40] Caller 30:  
+[02:27:40] Caller 33:  
 Each other, it was the most marvelous thing.
 
 [02:27:42] Art Bell:  
 I know. I well, all right. Thank you very much. Yes, I oh yes, I saw it. I saw the reentry, and it was the gosh darnedest thing I ever saw. It was a purple. I I didn't see the two of them. I saw the reentry of the shuttle, and it was a an orange streak that went I would guess oh twenty degrees, ten or twenty degrees, fifteen or twenty, I'll say, above the horizon, which came west to east, and it was awesome. That thing just was trucking. It began as a bright star in the in in the west, and then began to streak across the horizon. I didn't hear the sonic boom, but it was clear as can be here in the high desert, as it so frequently is, and it was beautiful. West of the Rockies, you're on the air. Hello.
 
-[02:28:35] Caller 31:  
+[02:28:35] Caller 34 (John):  
 Yes, Mr. Bell.
 
 [02:28:37] Art Bell:  
 I can barely hear you there, sir.
 
-[02:28:39] Caller 31:  
+[02:28:39] Caller 34 (John):  
 John here from Culver City, California.
 
 [02:28:42] Art Bell:  
 Okay, I've got you now. Hi, John.
 
-[02:28:44] Caller 31:  
+[02:28:44] Caller 34 (John):  
 Yes. I was listening to you talk about Michael New.
 
 [02:28:51] Art Bell:  
 Yes.
 
-[02:28:53] Caller 31:  
+[02:28:53] Caller 34 (John):  
 And I have to agree with you a hundred percent. I'm 38, and I've never been in the service myself, but I still agree with you completely. I think anybody who joins the service should fill out their obligation, no matter what it is.
 
 [02:29:11] Art Bell:  
 Well, they should follow legal orders. Now there are circumstances under which you can be given an order that is not legal. Then it is your obligation to disobey.
 
-[02:29:22] Caller 31:  
+[02:29:22] Caller 34 (John):  
 That is true.
 
 [02:29:23] Art Bell:  
 You don't. If you're told to burn a village full of children, you don't do it.
 
-[02:29:30] Caller 31:  
+[02:29:30] Caller 34 (John):  
 That would be considered illegal, of course.
 
 [02:29:32] Art Bell:  
 That's there. You are all right. So otherwise, if you get a legal order, you do what you are ordered to do. And we can take it Joe's way and discuss whether Michael knew is some sort of hero. To me, he is not. If you wish to change the obligation the UN has through treaty to other UN member nations, then you do that by changing the treaties. You don't do it by joining the U.S. military, holding up your hand, promising to uphold the U.S. Constitution. And if you'll check out the U.S. Constitution, you will find that treaties, when they are made, become the supreme law of the land. And then disobey it. That isn't the way you do it. You run for Congress, you petition your Congress people, your Senate people, even the president, whoever you want to petition, to see to it that that treaty is abrogated. That's the way you do it. You don't go into the military and then refuse to take an order. And when you do, you get court-martialed. Now, you may consider Michael New a hero. I don't. I don't. I consider him somebody who has disobeyed a lawful order, and properly faces a court martial. Wildcard line, you're on the air.
 
-[02:30:53] Caller 32:  
+[02:30:53] Caller 35:  
 Well, there, calling from San Diego.
 
 [02:30:54] Art Bell:  
 Yes, sir.
 
-[02:30:55] Unknown Speaker 16:  
+[02:30:55] Caller 35:  
 A little while ago, I guess it was a couple hours ago, you were talking about the the new coastline according to Scallion's predictions.
 
 [02:31:03] Art Bell:  
 Well, there he has something called a future map.
 
-[02:31:06] Unknown Speaker 16:  
+[02:31:06] Caller 35:  
 Right, I'm looking at that right now. When he was on, he advertised that, and I went ahead and ordered that. But according to the the first quake, you're you're pretty near the Nevada border, aren't you, with California?
 
 [02:31:20] Art Bell:  
 About eight miles from the California border.
 
-[02:31:22] Unknown Speaker 16:  
+[02:31:22] Caller 35:  
 So you'd be probably two, three hundred miles from the new coastline from the from the major, the first major quake.
 
 [02:31:28] Art Bell:  
 Well, there would not. It's my understanding there would not be a new new coastline created by the first major quake. The new, the actual geographic changes of that kind would come in the second round.
 
-[02:31:41] Unknown Speaker 16:  
+[02:31:41] Caller 35:  
 Okay. Yeah. Okay. That's right. Then it says the ten to fifteen magnitude that would cause the the new coastline to begin there.
 
 [02:31:48] Art Bell:  
 That would be in a second great round of quakes.
 
-[02:31:51] Unknown Speaker 16:  
+[02:31:51] Caller 35:  
 Right, and then and then after that they would could go back to Nebraska or something. Yeah. The coastline go back there. Yep. Nothing but mountains in California after that. Then. You know the the islands sticking up out of the. Pretty major stuff.
 
 [02:32:07] Art Bell:  
 Pretty major.
 
-[02:32:08] Unknown Speaker 16:  
+[02:32:08] Caller 35:  
 All right. Just wanted to you know pass it along.
 
 [02:32:10] Art Bell:  
 Thank you. I appreciate that little bit of cheer in the morning. Thank you. East of the Rockies, you're on the air.
 
-[02:32:16] Caller 33:  
+[02:32:16] Caller 36:  
 Hi, Art. You know the Michael News thing. The New American December issue has got an article called " More More Soldiers Saying No," and there is a treaty. It's called the United Nations Participation Act of 1945. So Korea and the Persian Gulf and Vietnam, they were under this, and it empowers the president to make troops available for peacekeeping and peace enforcement missions.
 
 [02:32:44] Art Bell:  
 Yes, I know.
 
-[02:32:45] Caller 33:  
+[02:32:45] Caller 36:  
 And the North Atlantic Treaty, NATO treaty, specifies that the alliance exists to serve the purposes and principles of the United Nations, and recognizes the primary responsibility of the
 
 [02:33:03] Art Bell:  
 Point here is that if you wish to change this, you don't do it as a GI refusing a lawful order.
 
-[02:33:09] Caller 33:  
+[02:33:09] Caller 36:  
 No, he has no right. I always thought he had a right, but he. The thing is, I think our military people aware of this particular United Nations. Well,
 
 [02:33:18] Art Bell:  
 There's a lot. Okay, there's a lot of people that are not aware. Thank you of a lot of things, and they are. It is a very populist thing right now to say, " Yeah, good for Michael Newb and yeah, refuse that order." Well, to me, he is not a hero. He is simply somebody who's going to be court-martialed and probably go to the brig. To some people, I guess he's a hero, not to me. And I still say that those who think he is a hero don't get it, and they don't get it because they've never, never have been in the military and don't understand the military. Wildcard line, you're on the air. Hi.
 
-[02:33:58] Caller 34:  
+[02:33:58] Caller 37:  
 Hi, Art. How's it going?
 
 [02:33:59] Art Bell:  
 Okay.
 
-[02:34:00] Caller 34:  
+[02:34:00] Caller 37:  
 Koh up in Reno.
 
 [02:34:01] Art Bell:  
 Reno, yes, sir.
 
-[02:34:02] Caller 34:  
+[02:34:02] Caller 37:  
 I was down in Japan the last week or so, and into China. And on the way back, it's amazing how far radio carries. I got to go up to the cockpit of the Jetta with him, and had a radio. And about an hour out of Japan, was able to pick up Koh radio.
 
 [02:34:21] Art Bell:  
 In from from Reno.
 
-[02:34:23] Caller 34:  
+[02:34:23] Caller 37:  
 Well, from Reno.
 
 [02:34:24] Art Bell:  
 Cool.
 
-[02:34:24] Caller 34:  
+[02:34:24] Caller 37:  
 Way out there, I heard Ross Mitchell about 5:15 in the morning talking about Barbara Vucinovich not running for re-election. Got him for about a half an hour, kind of scratchy, but it was definitely Reno.
 
 [02:34:35] Art Bell:  
 Yep.
 
-[02:34:36] Caller 34:  
+[02:34:36] Caller 37:  
 But I watched on the television the Japanese version of the earthquake in Kobe eleven months later.
 
 [02:34:43] Art Bell:  
 Yes, sir.
 
-[02:34:44] Caller 34:  
+[02:34:44] Caller 37:  
 I never realized the amount of damage it was done.
 
 [02:34:47] Art Bell:  
 It was unbelievable.
 
-[02:34:48] Caller 34:  
+[02:34:48] Caller 37:  
 Fifty-five thousand buildings destroyed.
 
 [02:34:51] Art Bell:  
 Yes. And the thing that people need to understand when we're talking about the impact of a eight point quake is that was I'm trying to recall it was seven point two or
 
-[02:35:01] Caller 34:  
+[02:35:01] Caller 37:  
 Eight.
 
 [02:35:01] Art Bell:  
 Seven point yeah, somewhere in there. Seven point
 
-[02:35:03] Caller 34:  
+[02:35:03] Caller 37:  
 Four.
 
 [02:35:04] Art Bell:  
 Right, seven point four, I believe. And the Japanese thought they really had it down in terms of construction for earthquake-resistant buildings, and they all came down like a house of cards.
 
-[02:35:15] Caller 34:  
+[02:35:15] Caller 37:  
 There were looked like square patches, like maybe a mile square at a time. They were totally leveled, and they pulled it all off the ocean and dumped it.
 
 [02:35:23] Art Bell:  
 That's right.
 
-[02:35:24] Caller 34:  
+[02:35:24] Caller 37:  
 And the thing that surprised me, kind of caused me to think of why a lot of the fire equipment and the water trucks and the food trucks and that were not used. And the reason was they couldn't go anyplace; they were stopped in place.
 
 [02:35:37] Art Bell:  
 Yeah.
 
-[02:35:38] Caller 34:  
+[02:35:38] Caller 37:  
 And it's not like after a war we can go in resupply something down a country road. So I had to redo my thinking up here in Reno for for what's happening. But I thought I'd let you know. I was able to pick up Koh clear out there in the Pacific.
 
 [02:35:51] Art Bell:  
 Did you hear Stan Dale from Australia?
 
-[02:35:54] Caller 34:  
+[02:35:54] Caller 37:  
 Oh yeah, I caught part of that the last time I was back here in Reno.
 
 [02:35:58] Art Bell:  
 No, no, This last hour.
 
-[02:36:01] Caller 34:  
+[02:36:01] Caller 37:  
 Oh no, I didn't, sir.
 
 [02:36:02] Art Bell:  
 I
 
-[02:36:02] Caller 34:  
+[02:36:02] Caller 37:  
 Just got in and I just came through the door.
 
 [02:36:04] Art Bell:  
 I see. All right. Thank you very much for the call. And it is certainly true. You know, if you can wangle your way up into a cockpit and get to the radio, the moment you're up in the air and leaving Japan, particularly just prior to dawn, you would be able to hear West Coast signals. No doubt about it. Radio is really cool. If you get a good radio, like an eight one eight CS or something like that, and get a good antenna out there, you can hear radio from all over the world. East of the Rockies, you're on the air.
 
-[02:36:50] Caller 35:  
+[02:36:50] Caller 38:  
 Yes, I have your answer for the for the quickening there.
 
 [02:36:59] Art Bell:  
 Oh, you do?
 
-[02:37:00] Caller 35:  
+[02:37:00] Caller 38:  
 Yes, I do. You're
 
 [02:37:01] Art Bell:  
 The quickening answer man, huh?
 
-[02:37:03] Caller 35:  
+[02:37:03] Caller 38:  
 That's me.
 
 [02:37:03] Art Bell:  
 All right, and what what do you have to say?
 
-[02:37:06] Caller 35:  
+[02:37:06] Caller 38:  
 It's this. Actually, what I really think it is, it's this band here in Columbia, the Flying Scully MacAttack. They're just rocking so hard. They're blasting everyone all over the world with their sound.
 
 [02:37:18] Art Bell:  
 All right, sir. Thank you. That was a sneaky little plug. Wildcard line, you're on the air.
 
-[02:37:23] Caller 38:  
+[02:37:23] Caller 39:  
 Radio Free America.
 
 [02:37:24] Art Bell:  
 Hey, hey.
 
-[02:37:25] Caller 38:  
+[02:37:25] Caller 39:  
 Fifty-one percent approve of Clem's handling, huh?
 
 [02:37:28] Art Bell:  
 That's what it says.
 
-[02:37:30] Caller 38:  
+[02:37:30] Caller 39:  
 Boy, the majority-he can fool the majority of the people all the time.
 
 [02:37:35] Art Bell:  
 Well, or at least most of the time.
 
-[02:37:37] Caller 38:  
+[02:37:37] Caller 39:  
 You know, Art, and dumb as rocks. But anyway, you know the Gingrich deal.
 
 [02:37:42] Art Bell:  
 Yeah.
 
-[02:37:42] Caller 38:  
+[02:37:42] Caller 39:  
 You know, he might have done something wrong, but I mean, they're nitpicking, and we got a guy, a president, who's been charged with drug dealing, money laundering, and what looks to me-I hesitate to use a word, but looks to me like murder in Foster's case.
 
 [02:38:03] Art Bell:  
 Well, that puts you way out in an extreme limb.
 
-[02:38:08] Caller 38:  
+[02:38:08] Caller 39:  
 Well, you know, me being the extremist that I am,
 
 [02:38:11] Art Bell:  
 I
 
-[02:38:12] Caller 38:  
+[02:38:12] Caller 39:  
 Of course have to say that.
 
 [02:38:13] Art Bell:  
 Well, nobody has officially charged him with murder. Nobody has officially charged him with drug dealing, as far as I know. And if you know that, that is, you know, when you make an allegation like that, allegations.
 
-[02:38:26] Caller 38:  
+[02:38:26] Caller 39:  
 Wall Street Journal's made those allegations.
 
 [02:38:28] Art Bell:  
 Yeah, but see, the word allegation and the word charged with are different. Charged with is like indicted by a grand jury, or charged with by the police or the FBI, arrested for, charged with.
 
-[02:38:43] Caller 38:  
+[02:38:43] Caller 39:  
 Okay. Okay.
 
 [02:38:44] Art Bell:  
 As opposed to allegation.
 
-[02:38:45] Caller 38:  
+[02:38:45] Caller 39:  
 Okay, they've been alleged, but they really haven't been pursued or investigated.
 
 [02:38:50] Art Bell:  
 Thank you.
 
-[02:38:51] Caller 38:  
+[02:38:51] Caller 39:  
 Now, you know, and I think that that's a heck of a lot more troubling to me than than Benedict Gingrich, who I'm no fan of, as you know, of his college Corsa dilly dally.
 
 [02:39:03] Art Bell:  
 That's simple political revenge.
 
-[02:39:06] Caller 38:  
+[02:39:06] Caller 39:  
 Do you think that Starr is ever going to come out with anything? I mean, what has he been doing?
 
 [02:39:11] Art Bell:  
 Well, I'm not privy to what he's doing, but the rumors are-I can tell you this: the rumors are there's some pretty heavy-duty whitewater-related stuff about to come up, bubbling up.
 
-[02:39:25] Caller 38:  
+[02:39:25] Caller 39:  
 You know, you said payback-you know-for for Wright, but wasn't Hillary Clinton? Wasn't she an attorney against Nixon too?
 
 [02:39:34] Art Bell:  
 I believe she was, yes.
 
-[02:39:36] Caller 38:  
+[02:39:36] Caller 39:  
 Would that be considered payback also?
 
 [02:39:39] Art Bell:  
 Well, I do know that what's happening to Gingrich is pure political payback. Yeah.
 
-[02:39:44] Caller 38:  
+[02:39:44] Caller 39:  
 I'll talk to you later.
 
 [02:39:45] Art Bell:  
 Yeah, I'll see you later. There's no question about it. Pure political payback, and that one's been in the hopper for a long time. Gingrich, however, lately has been making it easier for them, and I do wish he'd quit doing that. You know, he's been making a pretty easy, simple target, good target. Shouldn't do that. Said he was going to lay low for a while. That is very unGingrich like. First time caller line, you're on the air. Hi.
 
-[02:40:17] Caller 36:  
+[02:40:17] Caller 40:  
 What an honor. Let me get my radio.
 
 [02:40:18] Art Bell:  
@@ -2563,25 +2563,25 @@ All
 [02:40:19] Art Bell:  
 Right. Get that radio.
 
-[02:40:21] Caller 36:  
+[02:40:21] Caller 40:  
 Thank you. Been with you about a year. Listen to you every night. I really enjoy it.
 
 [02:40:25] Art Bell:  
 Great. Where are you?
 
-[02:40:25] Caller 36:  
+[02:40:25] Caller 40:  
 I'm in beautiful Kent, Washington. Kent. All right. Yes, sir. Art, I'm going to be going to work on a factory trawler up in the Bering Sea here about towards the end of January.
 
 [02:40:36] Art Bell:  
 Yes, sir.
 
-[02:40:37] Caller 36:  
+[02:40:37] Caller 40:  
 How am I going to be able to pick you
 
 [02:40:39] Art Bell:  
 Up? Oh, you'll be able to hear us.
 
-[02:40:42] Caller 36:  
+[02:40:42] Caller 40:  
 Kenai.
 
 K E N
@@ -2589,265 +2589,265 @@ K E N
 [02:40:43] Art Bell:  
 I in Anchorage, KFAR in Fairbanks, K I N Y in Juneau. Bottom
 
-[02:40:52] Caller 36:  
+[02:40:52] Caller 40:  
 Of
 
 [02:40:53] Art Bell:  
 A steel boat
 
-[02:40:53] Caller 36:  
+[02:40:53] Caller 40:  
 With a lot of steel.
 
 [02:40:54] Art Bell:  
 K K K E X in Portland. K P N W in Eugene. K O M O in Seattle. Excellent. K G A in Spokane. Want to
 
-[02:41:08] Caller 36:  
+[02:41:08] Caller 40:  
 Make sure they all went up that far.
 
 [02:41:10] Art Bell:  
 You tune around, huh?
 
-[02:41:11] Caller 36:  
+[02:41:11] Caller 40:  
 Okay, but what about the steel boat? Though is that going to be a problem?
 
 [02:41:14] Art Bell:  
 Well, steel, but you know, get yourself a little bit of coax and put an antenna outside.
 
-[02:41:19] Caller 36:  
+[02:41:19] Caller 40:  
 Okay, good deal. Another quick question.
 
 [02:41:22] Art Bell:  
 Water is a great conductor.
 
-[02:41:24] Caller 36:  
+[02:41:24] Caller 40:  
 Okay, thank you. What if the big one hits up there in the Aleutians, or maybe in the North, or even the Bering Sea, the eight point or eight point five?
 
 [02:41:32] Art Bell:  
 Well, then I believe the nautical phrase would be batten down the hatches.
 
-[02:41:35] Caller 36:  
+[02:41:35] Caller 40:  
 I guess the water's not a good place to be, or is?
 
 [02:41:41] Art Bell:  
 I don't know. It depends on your point of view. If you're previously, if you were previously on land and you're in water, that's not good.
 
-[02:41:47] Caller 36:  
+[02:41:47] Caller 40:  
 Okay, buddy.
 
-[02:41:50] Caller 36:  
+[02:41:50] Caller 40:  
 Thank you. See
 
 [02:41:50] Art Bell:  
 You later. You got to maintain a sense of humor. West of the Rockies, you're on the air.
 
-[02:41:59] Dan:  
+[02:41:59] Caller 41 (Dan):  
 Good morning.
 
 [02:41:59] Art Bell:  
 Good morning.
 
-[02:42:00] Dan:  
+[02:42:00] Caller 41 (Dan):  
 Good morning. This is Dan from Fairbanks.
 
 [02:42:01] Art Bell:  
 Hello, Dan.
 
-[02:42:02] Dan:  
+[02:42:02] Caller 41 (Dan):  
 Hi. Well, I took some of your advice and I ordered an eight-one-eight Monday.
 
 [02:42:08] Art Bell:  
 Good for you.
 
-[02:42:09] Dan:  
+[02:42:09] Caller 41 (Dan):  
 And I'm hoping it'll get here tomorrow.
 
 [02:42:10] Art Bell:  
 Well, maybe it will. You're going to love it.
 
-[02:42:12] Dan:  
+[02:42:12] Caller 41 (Dan):  
 Well,
 
-[02:42:13] Dan:  
+[02:42:13] Caller 41 (Dan):  
 I hope so. I'm really getting excited about getting it.
 
 [02:42:16] Art Bell:  
 Well, for good reason.
 
-[02:42:19] Dan:  
+[02:42:19] Caller 41 (Dan):  
 Well, it's about twenty-three below here and no
 
-[02:42:23] Dan:  
+[02:42:23] Caller 41 (Dan):  
 Snow.
 
 [02:42:23] Art Bell:  
 That's weird.
 
-[02:42:25] Dan:  
+[02:42:25] Caller 41 (Dan):  
 And I think that guy just called. That's headed out to Bristol Bay in January on that factory trawler. Got a lot more to worry about than earthquakes. You get forty and fifty foot seas in January out in Bristol Bay, and they've been known to take down a few trawlers from time to time.
 
 [02:42:42] Art Bell:  
 Really?
 
-[02:42:44] Dan:  
+[02:42:44] Caller 41 (Dan):  
 There is.
 
 [02:42:44] Art Bell:  
 That's not my idea of a fun cruise.
 
-[02:42:47] Dan:  
+[02:42:47] Caller 41 (Dan):  
 No, me neither. There've been over the course of the last few years probably three or four hundred, two hundred foot vessels that have sunk out there.
 
 [02:42:55] Art Bell:  
 No, no, I wouldn't like that. And even if I didn't sink, I would be sicker than a dog. When I go on a ship, I like these great big ships with giant stabilizers on them. Cost them a lot of money and fuel, but you know they keep the ship nice and stable, and you don't get seasick.
 
-[02:43:13] Dan:  
+[02:43:13] Caller 41 (Dan):  
 Yep. I think oh, Willie, we Willie Weasel kind of made a mistake by sending these troops to Bosnia.
 
 [02:43:21] Art Bell:  
 Well, I'll go along with you there.
 
-[02:43:22] Dan:  
+[02:43:22] Caller 41 (Dan):  
 I think it's going to last a lot more longer than a year, and I think we're going to wind up with seventy-five or a hundred thousand troops over there before it's over with.
 
 [02:43:32] Art Bell:  
 Well, we should pray that doesn't occur. That's the worst case scenario.
 
-[02:43:37] Dan:  
+[02:43:37] Caller 41 (Dan):  
 Well, I hope it doesn't. But I hope the people, when election comes, starts listening to all of his excuses as why the the troops aren't coming out of there, and realize that he's just talking out the other side of his face.
 
 [02:43:50] Art Bell:  
 I agree with you. Well, I'll tell you, you'll know. You always know when to worry. When you see Peter Arnett in Bosnia, maybe up on one of those platforms, then you got to worry. You watch for Peter Arnett. He's like a harbinger. When you see Peter Arnett, you know action's coming. Wildcard line, you're on the air.
 
-[02:44:11] Caller 37 (Steve):  
+[02:44:11] Caller 42 (Steve):  
 Hi, this is Steve in
 
 [02:44:13] Art Bell:  
 Ah,
 
-[02:44:14] Caller 37 (Steve):  
+[02:44:14] Caller 42 (Steve):  
 the Willamette Valley Sea Trench, also known as Portland.
 
 [02:44:20] Art Bell:  
 Yes, sir. Sounds like you're actually in a barrel. Are you on some sort of? Well,
 
-[02:44:25] Caller 37 (Steve):  
+[02:44:25] Caller 42 (Steve):  
 Actually, I'm in a giant cafeteria here, all alone by myself.
 
 [02:44:29] Art Bell:  
 Sounds like it.
 
-[02:44:31] Caller 37 (Steve):  
+[02:44:31] Caller 42 (Steve):  
 Anyway, remember? Oh, quite a while ago when people were talking about something going on in the Grand Canyon.
 
 [02:44:38] Art Bell:  
 Yes.
 
-[02:44:39] Caller 37 (Steve):  
+[02:44:39] Caller 42 (Steve):  
 Where they were like roping off an area, and everybody thought they were building, oh, you know, UN concentration camp or something.
 
 [02:44:48] Art Bell:  
 Well, I didn't think that.
 
-[02:44:49] Caller 37 (Steve):  
+[02:44:49] Caller 42 (Steve):  
 Well, I know, but my thought was, what about all those refugees coming from California?
 
 [02:44:57] Art Bell:  
 What about them?
 
-[02:44:58] Caller 37 (Steve):  
+[02:44:58] Caller 42 (Steve):  
 Well, wouldn't they be preparing somewhere to put them?
 
 [02:45:02] Art Bell:  
 So you think?
 
-[02:45:03] Caller 37 (Steve):  
+[02:45:03] Caller 42 (Steve):  
 If they knew.
 
 [02:45:04] Art Bell:  
 You think there's going to be a mass extinction of Californians?
 
-[02:45:08] Caller 37 (Steve):  
+[02:45:08] Caller 42 (Steve):  
 No, no, no, no.
 
 [02:45:09] Art Bell:  
 Like
 
-[02:45:09] Caller 37 (Steve):  
+[02:45:09] Caller 42 (Steve):  
 A, you know,
 
 [02:45:10] Art Bell:  
 Toss them into the Grand Canyon, maybe. Yeah,
 
-[02:45:12] Caller 37 (Steve):  
+[02:45:12] Caller 42 (Steve):  
 Like a tent city.
 
 [02:45:14] Art Bell:  
 Tent city
 
-[02:45:14] Caller 37 (Steve):  
+[02:45:14] Caller 42 (Steve):  
 People.
 
 [02:45:15] Art Bell:  
 I see. Not
 
-[02:45:16] Caller 37 (Steve):  
+[02:45:16] Caller 42 (Steve):  
 An extinction, you know. Well,
 
 [02:45:19] Art Bell:  
 I mean, it's a big hole in the ground.
 
-[02:45:21] Caller 37 (Steve):  
+[02:45:21] Caller 42 (Steve):  
 Yeah, really. Well, you know, they were preparing something. Also, CBC, get you a satellite truck yet, so you can go trucking around the country and reporting, you know, when everything's going down.
 
 [02:45:33] Art Bell:  
 Wouldn't that be cool?
 
-[02:45:34] Caller 37 (Steve):  
+[02:45:34] Caller 42 (Steve):  
 That would. I
 
 [02:45:35] Art Bell:  
 Think
 
-[02:45:35] Caller 37 (Steve):  
+[02:45:35] Caller 42 (Steve):  
 I like that idea.
 
 [02:45:38] Art Bell:  
 Well, you would.
 
-[02:45:39] Caller 37 (Steve):  
+[02:45:39] Caller 42 (Steve):  
 I want them to.
 
 [02:45:41] Art Bell:  
 You
 
-[02:45:41] Caller 37 (Steve):  
+[02:45:41] Caller 42 (Steve):  
 Do?
 
-[02:45:42] Caller 37 (Steve):  
+[02:45:42] Caller 42 (Steve):  
 Yeah, sure. That
 
 [02:45:42] Art Bell:  
 Way, special little truck, so I can.
 
-[02:45:44] Caller 37 (Steve):  
+[02:45:44] Caller 42 (Steve):  
 A little truck with a big dish on top.
 
 [02:45:46] Art Bell:  
 Art Bell on the road. Art
 
-[02:45:48] Caller 37 (Steve):  
+[02:45:48] Caller 42 (Steve):  
 Bell on the road, coast
 
 [02:45:50] Art Bell:  
 To coast. Oh God!
 
-[02:45:51] Caller 37 (Steve):  
+[02:45:51] Caller 42 (Steve):  
 Of course, the coast are a little smaller, but
 
 [02:45:54] Art Bell:  
 Goodbye, sir.
 
-[02:45:55] Caller 37 (Steve):  
+[02:45:55] Caller 42 (Steve):  
 Goodbye.
 
 [02:46:00] Art Bell:  

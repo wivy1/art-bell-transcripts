@@ -609,37 +609,37 @@ It's obvious we need a law to do something about that.
 [01:35:41] Art Bell:  
 Wildcard line, you're on the air with Harry Browne. Hi.
 
-[01:35:44] Caller 2:  
+[01:35:44] Caller 2 (Mr. White):  
 Good morning, Art.
 
 [01:35:44] Art Bell:  
 Good morning. Where are you, sir?
 
-[01:35:46] Caller 2:  
+[01:35:46] Caller 2 (Mr. White):  
 I'm in K. I'm in Phoenix, KFYI.
 
 [01:35:48] Art Bell:  
 Yes, sir.
 
-[01:35:49] Caller 2:  
+[01:35:49] Caller 2 (Mr. White):  
 Yeah, and this is Mr. White here, and Mr. Browne.
 
 [01:35:53] Harry Browne:  
 Yes.
 
-[01:35:53] Caller 2:  
+[01:35:53] Caller 2 (Mr. White):  
 Yeah, I was wondering if have you talked to Mr. Hamblin?
 
 [01:35:58] Harry Browne:  
 Ken Hamblin. Yes, sir. Yes, I was on his show once for just about 20 minutes.
 
-[01:36:03] Caller 2:  
+[01:36:03] Caller 2 (Mr. White):  
 I think you should get on his show again. I think that'll do you great justice.
 
 [01:36:07] Harry Browne:  
 I do too. He's he seems to be a fine man, and I've read some of the things he's written over the years, and he makes a lot of sense.
 
-[01:36:14] Caller 2:  
+[01:36:14] Caller 2 (Mr. White):  
 Okay, just wondering. Thank you. Right.
 
 [01:36:16] Art Bell:  

@@ -3429,67 +3429,67 @@ Thank you. Have a good weekend.
 [02:41:34] Art Bell:  
 Yep, you too. And my internet address is Art Bell at aol dot com. No spaces in there, folks. Art A R T B E L L at aol dot com. Wildcard line, you're on the air. Well, you would have been, but you have a bad phone. First time caller line. You're on the air.
 
-[02:42:03] Caller 33:  
+[02:42:03] Caller 33 (Don):  
 Hi, is this the immortal line?
 
 [02:42:04] Art Bell:  
 Oh, I'm sorry. Yes, yes, of course. Bad me, immortal. Yes, you're an immortal.
 
-[02:42:10] Caller 33:  
+[02:42:10] Caller 33 (Don):  
 Yes, I am, as a matter of fact.
 
 [02:42:11] Art Bell:  
 And for how long have you been with us?
 
-[02:42:13] Caller 33:  
+[02:42:13] Caller 33 (Don):  
 I've only been around for about 35 years.
 
 [02:42:16] Art Bell:  
 Well, then you're like the other guy. How do you know you're immortal?
 
-[02:42:19] Caller 33:  
+[02:42:19] Caller 33 (Don):  
 Well, I'll tell you, Art. I when I was two or three years old, there's a couple of reasons actually that I know.
 
 [02:42:26] Art Bell:  
 What is it?
 
-[02:42:27] Caller 33:  
+[02:42:27] Caller 33 (Don):  
 Come across a few people who've been able to see, the auras around people.
 
 [02:42:32] Art Bell:  
 Yes.
 
-[02:42:33] Caller 33:  
+[02:42:33] Caller 33 (Don):  
 And what they look like.
 
 [02:42:34] Art Bell:  
 Yes.
 
-[02:42:35] Caller 33:  
+[02:42:35] Caller 33 (Don):  
 And when I was about two or three years old, I saw a very, very old gentleman who called me over to him. I was at a park with my mom.
 
 [02:42:43] Art Bell:  
 Yeah.
 
-[02:42:44] Caller 33:  
+[02:42:44] Caller 33 (Don):  
 And he told me that I was immortal, and I asked my mom what that meant, and she told me that well, it means you're not going to die. And I said, well, she said, well, why? What did? Where did you hear that? And I pointed to the guy, and I said, well, he told me that I was. So she went over and talked to him, and you know, that's that that I don't know exactly what she said to him or anything, but I'm sure he's long gone. And there was there was another time I was walking around in a mall, and there was a girl there that obviously had the same condition that could she could see auras. Yes. And out of the blue, she just blurted out, " Hey, that guy's immortal," and she was pointing right at me, and I didn't even know who this was.
 
 [02:43:27] Art Bell:  
 A mall immortal.
 
-[02:43:29] Caller 33:  
+[02:43:29] Caller 33 (Don):  
 Well. that's just where that happened, Art.
 
 [02:43:36] Art Bell:  
 Well, have you ceased aging?
 
-[02:43:39] Caller 33:  
+[02:43:39] Caller 33 (Don):  
 Well, actually, I've asked people in the past few years how old I look when they ask how old I am, and they say, " Well, you look about twenty-eight, twenty-nine."
 
 [02:43:45] Art Bell:  
 Yeah, but how can you be sure that you won't get to be like forty and speed rot?
 
-[02:43:51] Caller 33:  
+[02:43:51] Caller 33 (Don):  
 I expect to be around a long time.
 
 [02:43:52] Art Bell:  
@@ -3498,37 +3498,37 @@ The old picture of Dorian Gray, you know.
 [02:43:54] Unknown Speaker 30:  
 No,
 
-[02:43:54] Caller 33:  
+[02:43:54] Caller 33 (Don):  
 No, no. I, I, I believe I have a mission, and I believe I know what it is.
 
 [02:43:58] Art Bell:  
 And.
 
-[02:43:59] Caller 33:  
+[02:43:59] Caller 33 (Don):  
 And I can't tell you what it is.
 
 [02:44:00] Art Bell:  
 Oh, oh!
 
-[02:44:02] Caller 33:  
+[02:44:02] Caller 33 (Don):  
 But I can tell you this. Remember this phone call, because in a few years my mission will begin, and everyone will know who I am.
 
 [02:44:12] Art Bell:  
 Ah, oh, that will be ominous sounding to the the religious people out there. We will remember your your call, though, sir.
 
-[02:44:21] Caller 33:  
+[02:44:21] Caller 33 (Don):  
 I will say my name is Don. That's not my name.
 
 [02:44:24] Art Bell:  
 That's not the
 
-[02:44:24] Caller 33:  
+[02:44:24] Caller 33 (Don):  
 Name I'll use.
 
 [02:44:28] Art Bell:  
 All right. but all right. Well, listen, we gotta go.
 
-[02:44:30] Caller 33:  
+[02:44:30] Caller 33 (Don):  
 Already.
 
 [02:44:31] Art Bell:  

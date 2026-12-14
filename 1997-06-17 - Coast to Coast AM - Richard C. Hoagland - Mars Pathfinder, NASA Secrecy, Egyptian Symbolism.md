@@ -11,7 +11,7 @@ A few of us at the network just wanted to dedicate this little song to you on th
 Arthur, this is Steve Burgess from Affiliate Relations, and from me and all the rest of the staff here, we want to wish you a very happy birthday.
 
 [00:00:57] Chancellor Broadcasting Staff:  
-Brian Saylor, Holly Marple, Arthur, Tim Austin, Happy birthday to you, big guy! John Newman, Lisa Lyon, Alex Joy, Karen Edding, Bob Joss, and Fredenberg, Thomas West, Donna Customer Service, Mike Stafford, Stephanie Smith, Vicki Eastwood, Jose Corona, Omar Corona, Marcelo Corota, Miley Reed, and here's one you haven't heard: Verlin Beard, Kathy Parr, Jennifer Bates, Jim Oaks, Yutta Stensgaard, Julian Hudson, Summer Thompson, Roger Daniels, Valerie Knight, Marvin Pangburn, Douglas Sims Gardner, David Shortreed, Alan Masters, Delaney Conrad.
+Brian Saylor, Holly Marple, Arthur, Tim Austin, Happy birthday to you, big guy! John Newman, Lisa Lyon, Alex Joy, Karen Edding, Bob Just, and Fredenberg, Thomas West, Donna Customer Service, Mike Stafford, Stephanie Smith, Vicki Eastwood, Jose Corona, Omar Corona, Marcelo Corota, Miley Reed, and here's one you haven't heard: Verlin Beard, Kathy Parr, Jennifer Bates, Jim Oaks, Yutta Stensgaard, Julian Hudson, Summer Thompson, Roger Daniels, Valerie Knight, Marvin Pangburn, Douglas Sims Gardner, David Shortreed, Alan Masters, Delaney Conrad.
 
 [00:01:38] Alan Corbeth:  
 Hey Art, happy birthday to you! Just to show you how sophomoric this staff can be, this is what they actually wanted me to recite to you: a poem. Excuse me. Roses are red, violets are blue. Some folks are young, but you're 52. Diligently worked on by the staff of your network here. Never mind, you and I share that esteemed age, and it's a real good one. Arthur, from me, Alan Corbeth, president of Chancellor Broadcasting and Talk Radio Network. Happy birthday to you, and many, many, many more. All the best, buddy.
@@ -67,8 +67,8 @@ Hey, Art Bell. This is Nancy Zintak calling you from Planet Radio WGST in Atlant
 [00:06:50] Jack Swanson:  
 Happy birthday from the great city by the bay, home of the Golden Gate Bridge, Fisherman's Wharf, and more unusual people than reside on most planets in this universe. This is Jack Swanson, program director at KSFO San Francisco. All of us at KSFO and all of us in Northern California wish you Art a happy birthday and many many more.
 
-[00:07:12] Sherry Sawyer:  
-Art, this is Sherry Sawyer at one of your new affiliates, WREC Radio in Memphis, and we're wishing you a very very happy birthday.
+[00:07:12] Sherri Sawyer:  
+Art, this is Sherri Sawyer at one of your new affiliates, WREC Radio in Memphis, and we're wishing you a very very happy birthday.
 
 [00:07:19] Tony Miner:  
 This is Tony Miner, program director of Hot Talk 570 KVI in Seattle. Art, you are nighttime radio period in the Seattle area and in the whole Puget Sound region, on behalf of the whole KVI staff, let me wish you a very happy birthday and a great broadcast year.
@@ -1019,8 +1019,8 @@ Hey, Art Bell. This is Nancy Zintak calling you from Planet Radio WGST in Atlant
 [01:27:27] Jack Swanson:  
 Happy birthday from the great city by the bay, home of the Golden Gate Bridge, Fisherman's Wharf, and more unusual people than reside on most planets in this universe. This is Jack Swanson, program director at KSFO, San Francisco. All of us at KSFO, and all of us in Northern California, wish you Art a happy birthday and many, many more.
 
-[01:27:49] Sherry Sawyer:  
-Art, this is Sherry Sawyer at one of your new affiliates, WREC Radio in Memphis, and we're wishing you a very, very happy birthday.
+[01:27:49] Sherri Sawyer:  
+Art, this is Sherri Sawyer at one of your new affiliates, WREC Radio in Memphis, and we're wishing you a very, very happy birthday.
 
 [01:27:56] Tony Miner:  
 This is Tony Miner, program director of Hot Talk 570 KVI in Seattle. Art, you are nighttime radio, period, in the Seattle area and in the whole Puget Sound region. On behalf of the whole KVI staff, let me wish you a very happy birthday and a great broadcast year.

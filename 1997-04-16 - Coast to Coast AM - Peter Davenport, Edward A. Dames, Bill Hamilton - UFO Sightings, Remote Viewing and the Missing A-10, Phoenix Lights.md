@@ -676,25 +676,25 @@ That's my assessment too, and I think had they been worried about that A-10, the
 [01:04:58] Art Bell:  
 Eastern of the Rockies, you are on the air with Peter Davenport and Art Bell. Where are you calling from, please?
 
-[01:05:04] Caller 8:  
+[01:05:04] Caller 8 (Bryan Smeathers):  
 WMTA in Central City.
 
 [01:05:06] Art Bell:  
 Yes, sir.
 
-[01:05:07] Caller 8:  
+[01:05:07] Caller 8 (Bryan Smeathers):  
 Okay, Art. We have a mutual friend that lives in Colorado. I just got an email from him. You know, Bill Setmeyer with NSN Network Services,
 
 [01:05:16] Art Bell:  
 I know Bill Santamara very well indeed. And before we go any further, why don't you go ahead? And I don't allow this normally, but please identify who you are.
 
-[01:05:26] Caller 8:  
-Hi, this is Brad Smithers, General Manager
+[01:05:26] Caller 8 (Bryan Smeathers):  
+Hi, this is Bryan Smeathers, General Manager
 
 [01:05:29] Art Bell:  
 WMTA, our affiliate there.
 
-[01:05:30] Caller 8:  
+[01:05:30] Caller 8 (Bryan Smeathers):  
 And Bill and I have been on the internet tonight. He just sent me an email concerning the Cheyenne Mountain and Peterson Air Force Base, which is a Space Command. The theory out there is, and I'll forward the email to you. All
 
 [01:05:48] Unknown Speaker 3:  
@@ -703,19 +703,19 @@ Right,
 [01:05:49] Art Bell:  
 All right, please. But
 
-[01:05:49] Caller 8:  
+[01:05:49] Caller 8 (Bryan Smeathers):  
 For brevity here, the the theory is right now that the security increase, which now prohibits all civilian and military tours and visits to Cheyenne Mountain and Peterson Air Force Base, Space Command, requires 100% photo ID personal verification to staff identity before entry. May be due to recognition that Button, referring to the pilot of the A10, might have dropped his bombs to lighten the A10 and extend its range into southern Wyoming or eastern Utah, where he had some quote prearranged and quote landing spot set up. This from today's Denver Post, and that's from Bill Settlemyer over via
 
 [01:06:39] Art Bell:  
 Bill Settlemyer is at NSN, which is the company that uplinks My Signal. by the way, folks. So, he's a credible source. Boy, I really want to thank you, and I'll look forward to that email being forwarded.
 
-[01:06:53] Caller 8:  
+[01:06:53] Caller 8 (Bryan Smeathers):  
 Okay, Art, it'll it'll be there shortly.
 
 [01:06:55] Art Bell:  
 Thank you, my friend. Take care. All right, bye
 
-[01:06:56] Caller 8:  
+[01:06:56] Caller 8 (Bryan Smeathers):  
 Bye.
 
 [01:06:57] Art Bell:  

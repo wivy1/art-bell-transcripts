@@ -38,7 +38,13 @@ All right, that was important, Linda.
 Yes, one other thing to show how what a hard science in a way this is. Ingo Swann, one of the pioneers and stars of the government's program, remote viewed the planet Jupiter approximately six years before we had the Voyager pass by. Out of that actual scientific experimentation, they did learn something that Ingo Swann had in his notebooks, in which I've seen with my own eyes, that there was a small ring of debris around the planet Jupiter, and that there were various things. He commented about the electromagnetic fields of Jupiter and other things in the clouds that they did discover six years later. And it is those, it is that kind of combination of being able to verify after remote viewing, which continues to put it into the area of a harder science rather than something that is speculative.
 
 [00:04:54] Art Bell:  
-How are we ever going to get our hands on any hard data? I assume we will not, not from the government anyway. I would doubt so. Yeah, is there any private research going on? Can either one of you answer that might yield documentation?
+How are we ever going to get our hands on any hard data? I assume we will not, not from the government anyway.
+
+[00:05:00] Jim Marrs:  
+I would doubt so.
+
+[00:05:01] Art Bell:  
+Yeah, is there any private research going on? Can either one of you answer that might yield documentation?
 
 [00:05:10] Jim Marrs:  
 Unfortunately, there's none that I know of, and this is something that definitely needs to be done. This is a very labor-intensive type operation. To make it work and to increase the accuracy of the remote viewing, you need to target maybe a dozen remote viewers against one target, and then you synthesize the information, find the threads of commonality, and your the accuracy of what they're seeing increases and pushes upwards close to the hundred percent accuracy. But to do this requires trained people using methodology with lots of time, a concerted program, and and and that requires money. Money. The military and the CIA, of course, keep their experiments to themselves, and the government and most standard traditional science scientists would say, " Oh, well, this doesn't work anyway," and so the money's not there to do it. All

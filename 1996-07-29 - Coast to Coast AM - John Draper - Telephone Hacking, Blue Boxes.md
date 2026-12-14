@@ -3087,7 +3087,7 @@ That Captain Crunch moved a communication satellite.
 [02:11:19] Art Bell:  
 Oh, I'm afraid not. You didn't do that. They really would have hated that, Captain.
 
-[02:11:24] Caller 18:  
+[02:11:24] John Draper:  
 Oh, I'm sure they would, and I would never have done that even if I knew how.
 
 [02:11:28] Art Bell:  
@@ -3099,7 +3099,7 @@ The
 [02:11:32] Art Bell:  
 Incredible temptation of being able to move something in space wouldn't tempt you.
 
-[02:11:37] Caller 18:  
+[02:11:37] John Draper:  
 Not if it would disrupt a lot of things. Of course not.
 
 [02:11:41] Art Bell:  
@@ -3135,13 +3135,13 @@ Hey. great. just thought might could I could
 [02:12:13] Art Bell:  
 I sir, could I go in and ask why you would send the captain a car window?
 
-[02:12:18] Caller 19 (Van):  
+[02:12:18] John Draper:  
 Because he had access to a car, a window that that was very hard to get, and in Kansas City, you could get car parts there.
 
 [02:12:30] Caller 19 (Van):  
 Oh.
 
-[02:12:31] Caller 20:  
+[02:12:31] John Draper:  
 That
 
 [02:12:31] John Draper:  
@@ -3156,7 +3156,7 @@ Sorry. I wanted to know. Go ahead, sir. And
 [02:12:35] Caller 19 (Van):  
 Somebody busted out the the captain's window, and he couldn't get one there. anyway, I thought our audience might be very interested in the toilet paper crisis story.
 
-[02:12:47] Caller 20:  
+[02:12:47] John Draper:  
 Oh yeah, well that's from
 
 [02:12:50] Caller 19 (Van):  
@@ -3659,10 +3659,10 @@ Yeah. I thank you for the call. There is. Are you, Captain? Are you aware there 
 [02:32:08] John Draper:  
 I haven't really heard of this.
 
-[02:32:10] Caller 25:  
+[02:32:10] John Draper:  
 I wouldn't
 
-[02:32:11] Caller 26 (Mike):  
+[02:32:11] John Draper:  
 Be surprised.
 
 [02:32:12] Art Bell:  
@@ -3716,7 +3716,7 @@ You know
 [02:33:38] Art Bell:  
 I've heard of this. Have you, Captain?
 
-[02:33:41] Caller 26 (Mike):  
+[02:33:41] John Draper:  
 Ah, it wouldn't surprise me.
 
 [02:33:43] Art Bell:  
@@ -3728,20 +3728,23 @@ Well, he described it as being a box.
 [02:33:47] Art Bell:  
 Yeah.
 
-[02:33:47] Unknown Speaker 11:  
+[02:33:47] John Draper:  
 Oh, he put a cheese box on his line.
 
 [02:33:51] Art Bell:  
 A what?
 
-[02:33:52] Caller 26 (Mike):  
+[02:33:52] John Draper:  
 And I call it a cheese box.
 
 [02:33:54] Art Bell:  
 Cheese box.
 
-[02:33:55] Caller 26 (Mike):  
-Yeah, just it just ties two lines together. Well, we got nailed. Sorry.
+[02:33:55] John Draper:  
+Yeah, just it just ties two lines together.
+
+[02:33:59] Caller 26 (Mike):  
+Well, we got nailed. Sorry.
 
 [02:34:02] Art Bell:  
 Did the phone company make make good? I mean, or did they?

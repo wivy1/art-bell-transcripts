@@ -1087,13 +1087,13 @@ Yes.
 [01:13:20] Art Bell:  
 And now, Zecharia Sitchin thinks that Hale Bop may be a harbinger of more to come.
 
-[01:13:30] Caller 6:  
+[01:13:30] Jerry Pournelle:  
 Well, he's got to know more about it than I do. I what I know about comets, I largely get from Jane Shoemaker.
 
 [01:13:39] Art Bell:  
 When
 
-[01:13:40] Caller 6:  
+[01:13:40] Jerry Pournelle:  
 I was, I was, you know, as I said, I've been on the board of directors of the Lowell Observatory, where where Shoemaker is, and so I can call people out there, and they will talk to me. And that's basically, I know far less about this sort of thing than they do. If you if you really want to know a lot about comets, get Shoemaker on the on the phone. He's a nice guy, and you know, you'd have to make an arrangement with there, but but they're on the same time as Los Angeles because they're in Arizona, and that's Mountain Time, but they don't believe in daylight saving, so
 
 [01:14:15] Art Bell:  
@@ -1105,7 +1105,7 @@ I know that their time scheme is the same as ours.
 [01:14:18] Art Bell:  
 All right. Well, that sounds like it.
 
-[01:14:20] Caller 6:  
+[01:14:20] Jerry Pournelle:  
 And Gene Schumaker is the right guy to ask about comets and and that sort of events. He knows more about them than the next three people I know have put together.
 
 [01:14:27] Art Bell:  
@@ -2668,25 +2668,25 @@ Okay.
 [02:31:21] Art Bell:  
 Okay. All right. Thank you. Now I'm not sure. Now does Cheyenne call my Easter Wester? Cheyenne call both lines, 1-800-618-8255, or if you can't get that one from Cheyenne, call 1-800-825-5033. Not exactly sure which line is active in Cheyenne, one of the two. East of the Rockies, you're on the air. Hello.
 
-[02:31:46] Caller 43:  
+[02:31:46] Caller 43 (Louis):  
 Yeah, this Louis from Louisiana.
 
 [02:31:48] Art Bell:  
 Yes, sir.
 
-[02:31:49] Caller 43:  
+[02:31:49] Caller 43 (Louis):  
 I was wondering, Gordon Michael Scallion had had some thermal image maps, and I was wondering what website that was. He got them.
 
 [02:31:57] Art Bell:  
 They're on no website, sir. He has produced those commercially. They're gigantic maps. His most recent of the world, future map of the world. It's on no website. That's copyrighted material.
 
-[02:32:08] Caller 44:  
+[02:32:08] Caller 43 (Louis):  
 Oh, okay. But I did find a thermal map tonight. That I did find, and I think he's on to something that we didn't count on. And I saw something kind of. I had to walk away from the keyboard for a minute, come back and look again to make sure I was seeing it
 
 [02:32:25] Art Bell:  
 Right. I think you're actually talking about Standeau's thermal maps.
 
-[02:32:28] Caller 43:  
+[02:32:28] Caller 43 (Louis):  
 Yeah, that's the one.
 
 [02:32:29] Art Bell:  
@@ -2704,7 +2704,7 @@ Hello.
 [02:33:19] Art Bell:  
 Yes, sir. Turn your radio off, please.
 
-[02:33:20] Caller 47:  
+[02:33:20] Caller 46:  
 Yeah, I got it.
 
 [02:33:21] Art Bell:  
@@ -2764,7 +2764,7 @@ Okay, next thing I want to talk about is the crater on the moon.
 [02:34:17] Art Bell:  
 What crater? There's many.
 
-[02:34:18] Caller 47:  
+[02:34:18] Caller 46:  
 It's got the what? A dome or a glass dome or whatever.
 
 [02:34:24] Art Bell:  
@@ -2782,7 +2782,7 @@ My uncle was a was probably was a big shot with NASA, and I was a kid in high sc
 [02:35:03] Art Bell:  
 And
 
-[02:35:03] Caller 47:  
+[02:35:03] Caller 46:  
 Got a picture, and you can see there's something down here in this crater. But I, you know, if you knew what the, I don't know if this is maybe I'm just you know,
 
 [02:35:13] Art Bell:  
@@ -3010,10 +3010,10 @@ In other words, you're asking my age.
 [02:44:49] Caller 49:  
 Well, well, you can tell me what. Like, was it like in ' 69? I
 
-[02:44:52] Art Bell:  
+[02:44:52] Caller 49:  
 Was
 
-[02:44:53] Caller 50:  
+[02:44:53] Caller 49:  
 Stationed there.
 
 [02:44:53] Art Bell:  
@@ -3025,7 +3025,7 @@ Oh goodness gracious! All right, that's one. Secondly, regarding the the water s
 [02:45:12] Art Bell:  
 Well, they suspect, yes.
 
-[02:45:14] Unknown Speaker 24:  
+[02:45:14] Caller 49:  
 Came
 
 [02:45:15] Caller 49:  
@@ -3307,7 +3307,7 @@ Sort of somebody who would spend money on anything just to enlarge the size of g
 [02:56:22] Caller 52:  
 I don't know if their thinking is even that sophisticated. It seems like a goody two shoes is
 
-[02:56:27] Caller 49:  
+[02:56:27] Caller 52:  
 Kind of somebody that's putting on airs and
 
 [02:56:30] Art Bell:  
@@ -3373,46 +3373,58 @@ Does it really?
 [03:00:09] Art Bell:  
 Yes, it does. I I've been trying to get a ruling from the FCC on whether I could put amateur radio on, you know, on on the commercial broadcast band. I've got my ham set right here, and I could actually wire it in, and I could bring it in, and I could do it. I could do it. Talk about a pileup! Oh man, we'd have a blast, but I you know I just can't get the FCC to say whether it's okay or not.
 
-[03:00:33] Caller 49:  
+[03:00:33] Unknown Speaker 29:  
 I don't think anyone's ever asked them that.
 
 [03:00:35] Art Bell:  
 Well, that's right, and they they just don't want to answer that, so I'm afraid to try it.
 
-[03:00:41] Caller 49:  
+[03:00:41] Unknown Speaker 29:  
 Absolutely. The other thing that I wanted to leave you with is don't believe polls. You have polls. You can have a poll say anything you wanted to say if you fund it just right. The polls that are saying that Clinton is popular, he is or he's not, or whatever. Polls is debunked. I wouldn't.
 
 [03:00:55] Art Bell:  
 Well, it's going to be a whole lot closer right now. They're saying Clinton's 31 points ahead. Now, that's ridiculous. Or maybe it's true now, but it will not be true at election time. It'll be a close election, but I'm afraid Clinton's going to win.
 
-[03:01:10] Caller 49:  
+[03:01:10] Unknown Speaker 29:  
 And also, have you ever thought of having anybody on from what is it? Dog on it. It's like one of these militia. They're on shortwave, and I can't think of the name of the the group off the top of my head right now because I'm a little bit nervous, and I shouldn't be. I've been on the air before, but shucks, Radio Free America.
 
 [03:01:26] Art Bell:  
 Listen, I've got a question for you.
 
-[03:01:28] Caller 49:  
+[03:01:28] Unknown Speaker 29:  
 Yes, sir.
 
 [03:01:28] Art Bell:  
-If I were to have some listener, not as a co-host, but just let him, like for an hour, run the show or something. Who would you have? Me. Well, that's selfish. I mean, somebody. It was my idea. Well, I know it was your idea, but if it had to be somebody other than yourself, who would you pick?
+If I were to have some listener, not as a co-host, but just let him, like for an hour, run the show or something. Who would you have?
 
-[03:01:47] Caller 49:  
+[03:01:36] Unknown Speaker 29:  
+Me.
+
+[03:01:37] Art Bell:  
+Well, that's selfish. I mean, somebody.
+
+[03:01:40] Unknown Speaker 29:  
+It was my idea.
+
+[03:01:41] Art Bell:  
+Well, I know it was your idea, but if it had to be somebody other than yourself, who would you pick?
+
+[03:01:47] Unknown Speaker 29:  
 Oh, I think it'd be fun to have one of the liberal callers do it for a little bit.
 
 [03:01:51] Art Bell:  
 Charlie, maybe.
 
-[03:01:53] Caller 49:  
+[03:01:53] Unknown Speaker 29:  
 Mm-hmm.
 
-[03:01:54] Caller 49:  
+[03:01:54] Unknown Speaker 29:  
 Is his last name Manson?
 
 [03:01:55] Art Bell:  
 Ah, yeah. Yeah.
 
-[03:01:58] Caller 49:  
+[03:01:58] Unknown Speaker 29:  
 Anyway, let me let you let me let somebody else get a turn in here. All right. Really cool. Really enjoy it.
 
 [03:02:02] Art Bell:  

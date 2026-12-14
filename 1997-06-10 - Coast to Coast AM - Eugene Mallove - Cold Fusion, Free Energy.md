@@ -2096,7 +2096,7 @@ Isn't that interesting? Art, I'm glad we both lived this long.
 [02:59:37] Art Bell:  
 Ah, me too.
 
-[02:59:37] Caller 23:  
+[02:59:37] Caller 24 (Anthony):  
 And I loved your book.
 
 [02:59:38] Art Bell:  
