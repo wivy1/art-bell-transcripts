@@ -397,7 +397,7 @@ Voice in the Mirror: The Final Apocalypse."
 Voice in the Mirror: The Final Apocalypse. Wow. All right. How much is it?
 
 [00:24:40] Lee Shargel:  
-If they order it through the publisher, it's twenty dollars. It's a hardcover book. If they wait for it to be in the bookstores March first, it'll be twenty four dollars. And I'll be embarking on a coast to coast book tour and lecture tour starting in the end of February, March. But I will be a guest speaker at the UFO Congress in Laughlin, Nevada, on January twenty second.
+If they order it through the publisher, it's $20. It's a hardcover book. If they wait for it to be in the bookstores March first, it'll be $24. And I'll be embarking on a coast to coast book tour and lecture tour starting in the end of February, March. But I will be a guest speaker at the UFO Congress in Laughlin, Nevada, on January twenty second.
 
 [00:25:06] Art Bell:  
 All right,
