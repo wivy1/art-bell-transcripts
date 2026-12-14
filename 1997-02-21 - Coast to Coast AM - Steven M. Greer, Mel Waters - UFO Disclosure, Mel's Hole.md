@@ -2754,7 +2754,7 @@ As far as I know, there's no newspaper accounts of it. You know, not in the Dail
 Well, there will be There will be now.
 
 [02:35:16] Caller 34 (Barry):  
-Well, as usual, you've heard it here first, folks, on Art Bell, before I get serious, I just wanted to kind of lighten things up here and ask if you'd consider making a contract with the refuse collection department from Yakima County to try make a killing on that.
+Well, as usual, you've heard it here first, folks, on Art Bell, before I get serious, I just wanted to kind of lighten things up here and ask if you'd consider making a contract with the refuse collection department from Yakima County. You could probably make a killing on that.
 
 [02:35:33] Mel Waters:  
 You know, I read an article in the paper how they wanted to close down our local dump out here, and I almost seriously suggested.
