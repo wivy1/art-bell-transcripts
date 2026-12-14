@@ -914,7 +914,7 @@ I know it's almost over. And then b c r i s s e y.
 [01:02:55] Art Bell:  
 Oh, that's horrible, Krsanna. I would suggest that you get hold of the people who run my page and have a link put in, if you want a lot of people to be on there. My my internet address is a www a dot artbell dot com. That's it. Www. Www. Artbell. Okay. Dot com.
 
-[01:03:23] Unknown Speaker 4:  
+[01:03:23] Unknown Speaker 3:  
 Okay.
 
 [01:03:23] Krsanna Duran:  
@@ -1031,7 +1031,7 @@ And I just wanted to ask you, you know, other most people who don't meditate or 
 [01:07:50] Krsanna Duran:  
 Absolutely, exactly. And we and and we were just talking about the magnetic microparticles in the brain.
 
-[01:07:56] Unknown Speaker 5:  
+[01:07:56] Unknown Speaker 4:  
 Mhm.
 
 [01:07:58] Krsanna Duran:  
@@ -1456,7 +1456,7 @@ He sure has.
 [01:28:35] Jane Bell:  
 I don't think I'm in that category. Category.
 
-[01:28:38] Unknown Speaker 7:  
+[01:28:38] Unknown Speaker 5:  
 Well,
 
 [01:28:39] Caller 9 (Tim):  
@@ -1717,7 +1717,7 @@ Blame you. I do. Yes. And so, is this is this winter substantially worse than ot
 [01:35:22] Jane Bell:  
 I think I think what you talk about the Quickening is here. I mean I think the weather is weird all over the country. It's the floods, the the fires, the the snows, the blizzards. We went through a blizzard just recently.
 
-[01:35:38] Unknown Speaker 8:  
+[01:35:38] Unknown Speaker 6:  
 Earthquakes,
 
 [01:35:38] Art Bell:  
@@ -1916,13 +1916,13 @@ How are you? Hi.
 [01:41:35] Caller 19:  
 I'm calling from Springfield, Illinois, home of a balmy negative 22 degrees.
 
-[01:41:38] Unknown Speaker 11:  
+[01:41:38] Unknown Speaker 7:  
 Oh my goodness.
 
 [01:41:40] Caller 19:  
 I'm going to put on shorts and a tank top. Two questions for you if I could.
 
-[01:41:46] Unknown Speaker 12:  
+[01:41:46] Unknown Speaker 8:  
 Sure.
 
 [01:41:47] Caller 19:  
@@ -2045,7 +2045,7 @@ Hi, Charlie.
 [01:45:43] Caller 21 (Charlie the Terrible):  
 Yeah, well, your son's a moron. But here's the thing: I don't. Here's the thing: I don't understand. What kind of an egomaniac, knuckle-dragger would bring his mother on a radio talk show? I mean, but anyway, let me ask. Let me ask you a question here.
 
-[01:46:02] Unknown Speaker 14:  
+[01:46:02] Unknown Speaker 9:  
 Sure.
 
 [01:46:03] Caller 21 (Charlie the Terrible):  
@@ -2078,7 +2078,7 @@ Like
 [01:46:45] Art Bell:  
 That.
 
-[01:46:46] Unknown Speaker 16:  
+[01:46:46] Unknown Speaker 10:  
 Right.
 
 [01:46:46] Jane Bell:  
@@ -2348,7 +2348,7 @@ She's a wonderful cook. I mean, really.
 [01:55:12] Caller 28 (Ken):  
 I know it's a it's a question that's pretty far out, but it's one of those things where you know how it is though. Mother's always important, no matter what, right? Oh,
 
-[01:55:24] Unknown Speaker 19:  
+[01:55:24] Unknown Speaker 11:  
 Well,
 
 [01:55:25] Caller 28 (Ken):  
@@ -2365,7 +2365,7 @@ Oh well, you sure said it, and you can you can you can take that one to the bank
 
 Okay, I'm Art Bell, and I'm with my mom. It's first time I've ever done this, and just as we go back to her, this is the Bigfoot sound, mom, that I wanted you to hear.
 
-[01:55:54] Unknown Speaker 20:  
+[01:55:54] Unknown Speaker 12:  
 Listen.
 
 [01:56:05] Art Bell:  
@@ -2380,7 +2380,7 @@ Yeah, we know all the tricks here. East, east to the Rockies. You're on the air 
 [01:56:21] Caller 29 (Jeff):  
 Good morning, Mrs. Bell.
 
-[01:56:22] Unknown Speaker 21:  
+[01:56:22] Unknown Speaker 13:  
 Art.
 
 [01:56:22] Art Bell:  
@@ -2487,7 +2487,7 @@ True. And another question is, you said Art was pretty tall. How tall is Art?
 [01:57:50] Jane Bell:  
 Well, I think he's about six two or.
 
-[01:57:53] Unknown Speaker 23:  
+[01:57:53] Unknown Speaker 14:  
 No,
 
 [01:57:53] Art Bell:  
@@ -2756,7 +2756,7 @@ And Ma Bell, I want to tell you hello.
 [02:05:42] Jane Bell:  
 Thank you.
 
-[02:05:43] Unknown Speaker 24:  
+[02:05:43] Unknown Speaker 15:  
 Hello.
 
 [02:05:43] Caller 18:  
@@ -2921,7 +2921,7 @@ Yeah, I kind of notice that.
 [02:09:35] Art Bell:  
 Yeah, it it really is true. Actually, they are they are seasoning. Sometimes they're like some of the red peppers that I grew out here. You bite. Thank you very much for the call.
 
-[02:09:50] Unknown Speaker 25:  
+[02:09:50] Unknown Speaker 16:  
 Yeah.
 
 [02:09:51] Art Bell:  
@@ -3578,7 +3578,7 @@ Thank you.
 [02:29:27] Caller 46 (Sky):  
 And Art, once again, Charlie Liberal reaches a new low.
 
-[02:29:31] Unknown Speaker 33:  
+[02:29:31] Unknown Speaker 17:  
 Yeah,
 
 [02:29:32] Art Bell:  
@@ -3608,7 +3608,7 @@ If you're having trouble hearing me, I'm on a car phone, and I'm in my big rig b
 [02:30:18] Art Bell:  
 All right. No, I hear you just fine. Go ahead.
 
-[02:30:21] Unknown Speaker 34:  
+[02:30:21] Unknown Speaker 18:  
 Okay.
 
 [02:30:21] Caller 47:  
@@ -3635,7 +3635,7 @@ Okay. One other thing I'd like to comment on while I have you on here was your g
 [02:31:46] Art Bell:  
 Should have asked her. What was that?
 
-[02:31:47] Unknown Speaker 35:  
+[02:31:47] Unknown Speaker 19:  
 How
 
 [02:31:47] Caller 47:  
@@ -3863,7 +3863,7 @@ By the way, if you want to send my mom a fax before she leaves, she'll be here t
 [02:38:55] Jane Bell:  
 I certainly am taking them home. And the first one I got said, "Welcome, Ma Bell." That one I'm going to frame and put up in the den in Long Island.
 
-[02:39:04] Unknown Speaker 36:  
+[02:39:04] Unknown Speaker 20:  
 All
 
 [02:39:04] Art Bell:  
@@ -3980,7 +3980,7 @@ I think that's a woman.
 [02:41:22] Art Bell:  
 Listen, that radio's got to go off or we're. Oh, turn it off.
 
-[02:41:28] Unknown Speaker 39:  
+[02:41:28] Unknown Speaker 21:  
 Okay. Well.
 
 [02:41:31] Caller 54 (Gloria):  

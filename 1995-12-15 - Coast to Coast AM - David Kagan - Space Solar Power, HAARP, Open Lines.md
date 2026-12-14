@@ -1033,7 +1033,7 @@ Exactly.
 [01:20:47] David Kagan:  
 Right. They're planning on launching at least a hundred of them all at once over a test area where the ozone has been depleted. Now, Doomwatch, which is based on this project, the area that they choose release the gases is near Edwards Air Force Base, which is by Boron, California, where there is unfortunately a deterioration of the ozone layer above that region.
 
-[01:21:11] Unknown Speaker 4:  
+[01:21:11] Unknown Speaker 2:  
 Now
 
 [01:21:11] David Kagan:  
@@ -1213,7 +1213,7 @@ See now, now, now, there's a difference. I can see, for example, that they could
 [01:38:04] David Kagan:  
 Yes.
 
-[01:38:05] Unknown Speaker 5:  
+[01:38:05] Unknown Speaker 3:  
 Yes.
 
 [01:38:05] Art Bell:  
@@ -1279,7 +1279,7 @@ Sure. Besides atmospheric reentries of satellites and of certain spacecraft comp
 [01:43:02] Art Bell:  
 Oh, that's that's great to hear, David. Stand by, David Kagan, author of Sunstroke, and soon Doom Watch is my guest, and he will return.
 
-[01:43:29] Unknown Speaker 6:  
+[01:43:29] Unknown Speaker 4:  
 Kagan.
 
 [01:45:05] Art Bell:  
@@ -1666,7 +1666,7 @@ Well, you know, another one said, if if nominated, I won't run. If elected, I wo
 [02:15:46] Art Bell:  
 That's
 
-[02:15:47] Unknown Speaker 9:  
+[02:15:47] Unknown Speaker 5:  
 Right.
 
 [02:15:47] Caller 9:  

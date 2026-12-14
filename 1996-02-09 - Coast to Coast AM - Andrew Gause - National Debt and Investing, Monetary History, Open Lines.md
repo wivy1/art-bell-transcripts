@@ -229,7 +229,7 @@ Analogy. Yeah, sure. In other words, our purchasing power is being eroded to sup
 [00:16:59] Andrew Gause:  
 That's right, and I'll tell you who is pitting the husbands against the wives. You know, it's like every week my wife said had got her hand out for a few more dollars, brings home the same amount of groceries, and it's you know if I didn't know better, I'd be mad at her. Well, you
 
-[00:17:12] Unknown Speaker 3:  
+[00:17:12] Unknown Speaker 2:  
 Know,
 
 [00:17:13] Andrew Gause:  
@@ -591,7 +591,7 @@ It amazes me.
 [00:46:31] Andrew Gause:  
 That's a good point. They force the insurers here in New Jersey. You're right. No pre-existing conditions. So if somebody has cancer, they have to insure them. I agree. But I was I witnessed a snowstorm here a few weeks ago that was of epic proportions.
 
-[00:46:44] Unknown Speaker 4:  
+[00:46:44] Unknown Speaker 3:  
 Yes.
 
 [00:46:45] Andrew Gause:  
@@ -765,7 +765,7 @@ Yeah, that's right. First time caller line, you're on the air with Andrew Gause.
 [00:55:45] Caller 5:  
 Okay. Hello.
 
-[00:55:46] Unknown Speaker 5:  
+[00:55:46] Unknown Speaker 4:  
 Hello.
 
 [00:55:47] Caller 5:  
@@ -846,7 +846,7 @@ Well, the innovation of financial financial instruments instruments is not. I me
 [00:59:30] Art Bell:  
 Churning, I believe they call it. Well, as
 
-[00:59:32] Unknown Speaker 6:  
+[00:59:32] Unknown Speaker 5:  
 A
 
 [00:59:33] Andrew Gause:  
@@ -1044,7 +1044,7 @@ Hi there. I wanted to ask Andrew what the situation will be with money market fu
 [01:13:06] Art Bell:  
 All right. Well, we sort of just went through that.
 
-[01:13:08] Unknown Speaker 7:  
+[01:13:08] Unknown Speaker 6:  
 Just went
 
 [01:13:08] Andrew Gause:  
@@ -1302,7 +1302,7 @@ Technology's certainly there. I can't argue with that, but I just say to people 
 [01:30:52] Art Bell:  
 Well, my my mom always told me that God helps those who help themselves.
 
-[01:30:56] Unknown Speaker 9:  
+[01:30:56] Unknown Speaker 7:  
 Indeed.
 
 [01:30:57] Art Bell:  
@@ -1323,7 +1323,7 @@ That's that's your primary risk on Krugerrands, Maple Leafs. Your primary risk t
 [01:32:14] Caller 13:  
 Can I ask another question, Andrew?
 
-[01:32:15] Unknown Speaker 10:  
+[01:32:15] Unknown Speaker 8:  
 Yeah.
 
 [01:32:17] Caller 13:  
@@ -1544,7 +1544,7 @@ And that would would would they let that happen? Could they be so irresponsible 
 [01:47:28] Andrew Gause:  
 Well, yes. I mean,
 
-[01:47:30] Unknown Speaker 11:  
+[01:47:30] Unknown Speaker 9:  
 Because
 
 [01:47:31] Art Bell:  
@@ -1844,7 +1844,7 @@ Take care. That's Andrew Gause, and I'll tell you something, so that you know, w
 [01:59:31] Art Bell:  
 I'm Art Bell. Good, good morning, everybody. It is, it's good to be here.
 
-[01:59:40] Unknown Speaker 12:  
+[01:59:40] Unknown Speaker 10:  
 Isn't it?
 
 [01:59:41] Art Bell:  
@@ -1955,7 +1955,7 @@ Yeah, we've got that tape. Okay. You can order the Al Bielek. Yeah. How
 [02:05:11] Caller 23 (Steve):  
 Do you spell his name? By by by right by the way. you know.
 
-[02:05:16] Unknown Speaker 13:  
+[02:05:16] Unknown Speaker 11:  
 No,
 
 [02:05:17] Art Bell:  
@@ -2147,7 +2147,7 @@ And you are so right, my friend. You brought joy and sunshine to a very sweet la
 [02:15:33] Art Bell:  
 Well, we check out our advertisers. It is it is a good deal.
 
-[02:15:36] Unknown Speaker 14:  
+[02:15:36] Unknown Speaker 12:  
 Yeah. It
 
 [02:15:37] Caller 26 (Tom):  
@@ -2519,7 +2519,7 @@ All right.
 [02:29:47] Caller 32:  
 One is the bumper music, and it goes something like Romeo and Juliet. I'm just wondering who sings that.
 
-[02:29:54] Unknown Speaker 15:  
+[02:29:54] Unknown Speaker 13:  
 You're
 
 [02:29:54] Art Bell:  
@@ -2588,7 +2588,7 @@ Yes, I just had a quick question. If you had your choice, I think you might have
 [02:31:37] Art Bell:  
 What would you? All right, fine. Suppose God was there.
 
-[02:31:41] Unknown Speaker 17:  
+[02:31:41] Unknown Speaker 14:  
 Huh.
 
 [02:31:41] Art Bell:  
@@ -2687,7 +2687,7 @@ Well, sometimes power problems happen all on their own.
 [02:33:45] Caller 34 (Debbie):  
 Yeah, that's true. Okay. Also, since everybody's asking you questions here,
 
-[02:33:50] Unknown Speaker 18:  
+[02:33:50] Unknown Speaker 15:  
 If
 
 [02:33:50] Art Bell:  
@@ -2726,7 +2726,7 @@ Oh, it was.
 [02:34:36] Caller 34 (Debbie):  
 It was like that. What
 
-[02:34:37] Unknown Speaker 19:  
+[02:34:37] Unknown Speaker 16:  
 Was
 
 [02:34:37] Art Bell:  
@@ -2753,7 +2753,7 @@ Wasn't it really? I thought it was one of the best science fiction works done on
 [02:35:13] Caller 34 (Debbie):  
 Yep, I was just glued to my screen the whole time. That
 
-[02:35:16] Unknown Speaker 20:  
+[02:35:16] Unknown Speaker 17:  
 Was
 
 [02:35:16] Art Bell:  

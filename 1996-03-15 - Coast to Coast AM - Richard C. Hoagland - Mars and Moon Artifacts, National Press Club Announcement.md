@@ -581,7 +581,7 @@ What's going on at the end of the antenna that's not going along anywhere along 
 [00:51:38] Art Bell:  
 Well, at any at the end of any long wire, there's a a very high voltage, current point.
 
-[00:51:44] Unknown Speaker 3:  
+[00:51:44] Unknown Speaker 1:  
 Oh,
 
 [00:51:44] Richard C. Hoagland:  
@@ -656,7 +656,7 @@ Should I expect somebody with national security claims to be shutting down my we
 [00:55:41] Richard C. Hoagland:  
 Well, the problem is that this data is public domain through NASA through the Space Act. I had a couple of reporters this afternoon ask me a very cogent question. They they got to the essence of it. All right, they said, Hoagland, if you're right, then there has to be a presidential finding allowing NASA to classify this.
 
-[00:56:00] Unknown Speaker 5:  
+[00:56:00] Unknown Speaker 2:  
 Correct.
 
 [00:56:01] Richard C. Hoagland:  
@@ -1241,7 +1241,7 @@ Right.
 [01:33:59] Richard C. Hoagland:  
 If anything were to happen, if anybody were to try to shut this down, if anybody really starts making noises that these people, you know, are not who they claim to be and are not telling the truth, then a lot of people in Washington and the press corps who are kind of ho hum, bored, bored, bored, oh, cynical, cynical, cynical.
 
-[01:34:15] Unknown Speaker 8:  
+[01:34:15] Unknown Speaker 3:  
 Yeah.
 
 [01:34:16] Richard C. Hoagland:  
@@ -1696,7 +1696,7 @@ Well, you may be overrating it by some, Richard. I mean, the people listening to
 [02:08:47] Richard C. Hoagland:  
 No, but culture is always advanced by the most interesting, the most serious, the most entrepreneurial.
 
-[02:08:54] Unknown Speaker 9:  
+[02:08:54] Unknown Speaker 4:  
 No,
 
 [02:08:54] Art Bell:  
@@ -1948,7 +1948,7 @@ All right.
 [02:19:07] Richard C. Hoagland:  
 The whole idea of code names is to keep it secret.
 
-[02:19:10] Unknown Speaker 11:  
+[02:19:10] Unknown Speaker 5:  
 Naturally.
 
 [02:19:10] Richard C. Hoagland:  

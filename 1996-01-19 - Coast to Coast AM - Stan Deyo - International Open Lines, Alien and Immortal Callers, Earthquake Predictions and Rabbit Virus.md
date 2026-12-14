@@ -1885,7 +1885,7 @@ I have no idea. I think I was. He told me number two, but I I kind of doubt that
 [01:50:00] Art Bell:  
 She may.
 
-[01:50:01] Unknown Speaker 6:  
+[01:50:01] Unknown Speaker 5:  
 She
 
 [01:50:01] Caller 16:  
@@ -1957,7 +1957,7 @@ Yes, we've raided your planet for hundreds of years.
 [01:52:11] Art Bell:  
 Mean you're from the devil? Is that what you're saying?
 
-[01:52:16] Unknown Speaker 8:  
+[01:52:16] Unknown Speaker 6:  
 Crap.
 
 [01:52:18] Art Bell:  
@@ -2012,7 +2012,7 @@ Right, thank you. I, I detect that if you were to continue with that, your voice
 [01:53:28] Caller 18 (John):  
 Oh, oh, Hello. Hello. Hi, Art. Hello.
 
-[01:53:33] Unknown Speaker 10:  
+[01:53:33] Unknown Speaker 7:  
 Sorry to bother you.
 
 [01:53:36] Art Bell:  
@@ -2422,7 +2422,7 @@ You wanted to, but you never did.
 [02:07:28] Art Bell:  
 I never did.
 
-[02:07:28] Unknown Speaker 13:  
+[02:07:28] Unknown Speaker 8:  
 Okay,
 
 [02:07:29] Caller 23 (Tim):  
@@ -2452,7 +2452,7 @@ Yes, sir. You're on the air. Turn your radio off.
 [02:08:44] Caller 24:  
 Is off now.
 
-[02:08:45] Unknown Speaker 14:  
+[02:08:45] Unknown Speaker 9:  
 That's
 
 [02:08:46] Art Bell:  
@@ -2491,7 +2491,7 @@ So then, as a 99th degree Mason, I could I could safely become president.
 [02:09:39] Caller 24:  
 Right.
 
-[02:09:40] Unknown Speaker 15:  
+[02:09:40] Unknown Speaker 10:  
 Okay.
 
 [02:09:40] Art Bell:  
@@ -2895,19 +2895,19 @@ I have plenty of money, actually. I'll tell you all about that, also.
 [02:23:30] Art Bell:  
 Oh, cool. All right. Well, then you can definitely hold on. Stay right there. We'll be right back.
 
-[02:23:45] Unknown Speaker 16:  
+[02:23:45] Unknown Speaker 11:  
 Shadows
 
 [02:23:46] Unknown Speaker 2:  
 Painting our faces, traces of romance in our hair. Heaven holding a half
 
-[02:23:57] Unknown Speaker 17:  
+[02:23:57] Unknown Speaker 12:  
 Moon,
 
 [02:24:54] Art Bell:  
 Well, you know she's got all the time in the world. And probably as much money as a Fed. So I take the opportunity to indulge myself a little bit. These, of course, are the Pointer Sisters, and I love them.
 
-[02:25:21] Unknown Speaker 18:  
+[02:25:21] Unknown Speaker 13:  
 I don't like this radio program.
 
 [02:25:29] Art Bell:  
@@ -2934,7 +2934,7 @@ Double sugar.
 [02:26:32] Caller 29 (Gabriella):  
 Yes, and both have obviously died.
 
-[02:26:35] Unknown Speaker 19:  
+[02:26:35] Unknown Speaker 14:  
 Pat
 
 [02:26:36] Art Bell:  
@@ -3072,7 +3072,7 @@ Well, I'm sure you'll have plenty of 22 year olds. Yeah, so that's regardless. Y
 [02:31:04] Caller 29 (Gabriella):  
 Yep, that's true. You may I may be there, but see the ones whoever these beings are, the one destroys others like us are. Can we can see each other? There's just something about the way we look to each other, or I when I see these people or whatever they are, I know instantly. I know that I have to get away, and they know that they have to come after me. So I I don't know if I'll do that now, but.
 
-[02:31:30] Unknown Speaker 20:  
+[02:31:30] Unknown Speaker 15:  
 Right.
 
 [02:31:31] Art Bell:  
@@ -3099,7 +3099,7 @@ Thank you, my dear.
 [02:31:54] Caller 29 (Gabriella):  
 All right.
 
-[02:31:54] Unknown Speaker 21:  
+[02:31:54] Unknown Speaker 16:  
 Bye bye. Bye.
 
 [02:31:57] Art Bell:  
@@ -3219,7 +3219,7 @@ Asking. No, no, no,
 [02:36:32] Caller 31 (Mike):  
 No,
 
-[02:36:32] Unknown Speaker 23:  
+[02:36:32] Unknown Speaker 17:  
 No,
 
 [02:36:32] Art Bell:  
@@ -3249,157 +3249,157 @@ Let it go.
 [02:36:47] Art Bell:  
 All right. Well, I appreciate the call, and all I guess I can say is, aren't we all glad he's not sitting there? And on that note, to our alien line, I think we've got an alien here. Hello. Hello. Yes, you are an alien, eh?
 
-[02:37:09] Unknown Speaker 24:  
+[02:37:09] Unknown Speaker 18:  
 Yes, I am. I am from Star System Zero Nine Point Zero Two, Universe Ninety Eight, Galaxy Seven. I'm Commander. I
 
 [02:37:16] Art Bell:  
 Know where that is, and you're a commander.
 
-[02:37:19] Unknown Speaker 24:  
+[02:37:19] Unknown Speaker 18:  
 Yes, of Exhibition Three, Operation
 
 [02:37:20] Art Bell:  
 Lightsaber. oh. sounds a little like Apocalypse Now. If we don't do something, eh? Well,
 
-[02:37:28] Unknown Speaker 25:  
+[02:37:28] Unknown Speaker 19:  
 When we first arrived here, we got hit by lightning and we crashed in a place called Roswell.
 
 [02:37:35] Art Bell:  
 Ah, well, there's a big debate, and maybe you can settle that. If some say Roswell, some say Socorro, and you're telling us, in fact, it was Roswell.
 
-[02:37:45] Unknown Speaker 24:  
+[02:37:45] Unknown Speaker 18:  
 Well, our ship crashed in Roswell. The other one crashed in Socorro.
 
 [02:37:50] Art Bell:  
 And then the story goes on that you had these little boxes. Now, do you have six fingers and six toes?
 
-[02:37:57] Unknown Speaker 24:  
+[02:37:57] Unknown Speaker 18:  
 Yes, I do.
 
 [02:37:58] Art Bell:  
 You do? Yep. How do you manage? I mean, don't people notice that?
 
-[02:38:02] Unknown Speaker 24:  
+[02:38:02] Unknown Speaker 18:  
 No, I can tuck one under, in like in my gloves.
 
 [02:38:05] Art Bell:  
 Oh, I see.
 
-[02:38:06] Unknown Speaker 24:  
+[02:38:06] Unknown Speaker 18:  
 Have to wear gloves wherever I go.
 
 [02:38:08] Art Bell:  
 That would work. and of course, your shoes might have to be a little larger, wider, that is.
 
-[02:38:15] Unknown Speaker 24:  
+[02:38:15] Unknown Speaker 18:  
 Yeah, they have to special order my shoes.
 
 [02:38:16] Art Bell:  
 I see, and so you sound young. I mean, the crash, of course, was back in the forties. So
 
-[02:38:25] Unknown Speaker 24:  
+[02:38:25] Unknown Speaker 18:  
 Well, I had to alter my voice to sound more like
 
-[02:38:29] Unknown Speaker 25:  
+[02:38:29] Unknown Speaker 19:  
 Human. That would make sense. Well, okay, so you you implied that something is coming up for Earth that we've got to try to avoid, or you're going to help us avoid?
 
-[02:38:41] Unknown Speaker 24:  
+[02:38:41] Unknown Speaker 18:  
 No, negative.
 
 [02:38:43] Art Bell:  
 You're not going to help us.
 
-[02:38:44] Unknown Speaker 24:  
+[02:38:44] Unknown Speaker 18:  
 No, it's kind of grim.
 
 [02:38:46] Art Bell:  
 Grim.
 
-[02:38:46] Unknown Speaker 24:  
+[02:38:46] Unknown Speaker 18:  
 We're here to extract blood plasma
 
 [02:38:49] Art Bell:  
 Because
 
-[02:38:49] Unknown Speaker 24:  
+[02:38:49] Unknown Speaker 18:  
 We use that by we need to take that back to our home planet and we pump it into our the turbines which pump out steam into our atmosphere.
 
 [02:38:59] Art Bell:  
 You use blood for energy?
 
-[02:39:01] Unknown Speaker 24:  
+[02:39:01] Unknown Speaker 18:  
 Well, that's what we survive on by inhaling the blood plasma.
 
 [02:39:05] Art Bell:  
 Oh, that sucks.
 
-[02:39:07] Unknown Speaker 24:  
+[02:39:07] Unknown Speaker 18:  
 And so we need that because we don't have a diet. We don't eat. We simply survive by inhaling the blood plasma that's in our atmosphere that has slowly depleted over the years, much like your ozone layer.
 
 [02:39:18] Art Bell:  
 So, in other words, we're nothing but a bunch of atmospheric refreshers to you.
 
-[02:39:26] Unknown Speaker 24:  
+[02:39:26] Unknown Speaker 18:  
 Yes, that's
 
 [02:39:28] Art Bell:  
 That's that's disgusting. That's really disgusting. You know, can you imagine that we think would think of that as disgusting?
 
-[02:39:38] Unknown Speaker 24:  
+[02:39:38] Unknown Speaker 18:  
 Yes, but for us, it's rather, it's a
 
 [02:39:41] Art Bell:  
 Life and death.
 
-[02:39:41] Unknown Speaker 24:  
+[02:39:41] Unknown Speaker 18:  
 Wonderful scent.
 
 [02:39:44] Art Bell:  
 Blood? Well, does it have to be human, or will animal blood?
 
-[02:39:49] Unknown Speaker 24:  
+[02:39:49] Unknown Speaker 18:  
 Only cattle. Only cattle, because the blood plasma is very similar to human.
 
 [02:39:54] Art Bell:  
 So, in other words, that answers the mutilation question.
 
-[02:40:00] Unknown Speaker 24:  
+[02:40:00] Unknown Speaker 18:  
 Oh well, I guess it would. I never thought of that.
 
 [02:40:04] Art Bell:  
 What do you mean you never thought of it?
 
-[02:40:05] Unknown Speaker 24:  
+[02:40:05] Unknown Speaker 18:  
 Well, I never thought of it that way.
 
 [02:40:07] Art Bell:  
 Well, aren't you part of the people that are doing it?
 
-[02:40:10] Unknown Speaker 24:  
+[02:40:10] Unknown Speaker 18:  
 Yes, but there are other species also that need that too. We're not the only. We're not the only ones that we're at war right now, also with other other species.
 
 [02:40:20] Art Bell:  
 This is really the worst yet.
 
-[02:40:21] Unknown Speaker 24:  
+[02:40:21] Unknown Speaker 18:  
 And one time, you guys, it was even caught on a video of a space shuttle, one of our missiles.
 
 [02:40:28] Art Bell:  
 Ah, you're referring to STS 48.
 
-[02:40:31] Unknown Speaker 24:  
+[02:40:31] Unknown Speaker 18:  
 Yes.
 
 [02:40:32] Art Bell:  
 That was one of yours.
 
-[02:40:34] Unknown Speaker 24:  
+[02:40:34] Unknown Speaker 18:  
 Yes. But we missed.
 
 [02:40:40] Art Bell:  
 Well, it's. We're
 
-[02:40:42] Unknown Speaker 24:  
+[02:40:42] Unknown Speaker 18:  
 Doing the best we can.
 
 [02:40:44] Art Bell:  
@@ -3495,7 +3495,7 @@ I expect to be around a long time.
 [02:43:52] Art Bell:  
 The old picture of Dorian Gray, you know.
 
-[02:43:54] Unknown Speaker 30:  
+[02:43:54] Unknown Speaker 20:  
 No,
 
 [02:43:54] Caller 33 (Don):  

@@ -70,49 +70,49 @@ And the mayor called me. He says Eddie, I need to see you because they I have a 
 [00:13:59] Linda Moulton Howe:  
 On the side of the cow's neck.
 
-[00:14:00] Unknown Speaker 5:  
+[00:14:00] Unknown Speaker 1:  
 That is correct.
 
 [00:14:00] Linda Moulton Howe:  
 Were there any other parts of the tissue, the ears, the eyes, jaw, tongue?
 
-[00:14:05] Unknown Speaker 5:  
+[00:14:05] Unknown Speaker 1:  
 They were not attacked, no way. Nothing. There was no other way. The the only thing that we had on the cow that she was in pain. She was actually crying out that in pain, and we I looked, I opened up her eyes. Her eyes were completely, almost vanished. They were completely black.
 
 [00:14:29] Linda Moulton Howe:  
 What did the senator who owned this cow? What did he say?
 
-[00:14:30] Unknown Speaker 5:  
+[00:14:30] Unknown Speaker 1:  
 He didn't really actually wanted to to us to you know investigate more with details. But what happened is that the mayor of that of that town of Aguas Buenas, he actually wanted to and make a big investigation. He wanted the senate to start putting pressure that the government should start investigating more details of all these kinds of animals that been attacked.
 
 [00:14:58] Linda Moulton Howe:  
 If I understand correctly, it has cattle, horses, chickens. Is the the mark these two puncture holes in the side of the neck? Has that been reported in every case?
 
-[00:15:14] Unknown Speaker 5:  
+[00:15:14] Unknown Speaker 1:  
 Everything that has been reported to the police, it's been exactly the same way. Everybody's been attacked the same way. I mean, and that they've been attacked by sort of an animal that nobody knows. That's the only thing that we have up to now.
 
 [00:15:28] Linda Moulton Howe:  
 Is that some people are reporting this strange creature with the spines running from the head down the back and with these large red eyes?
 
-[00:15:36] Unknown Speaker 5:  
+[00:15:36] Unknown Speaker 1:  
 Okay, you know, looking at a a bullfrog, the way the the the back of a bullfrog with the with the stuff like that. Right. This is the kind of creature we're talking about that people have seen. They describe this kind of material that this animal is sort of made out of. Reminds them of a frog. It could be a a giant frog,
 
 [00:16:03] Linda Moulton Howe:  
 A
 
-[00:16:04] Unknown Speaker 5:  
+[00:16:04] Unknown Speaker 1:  
 Flying giant frog with with sort of mixed with with maybe a monkey or something. It's gonna be something that was created. It could be in an laboratory or something. It's something that very strange. And everybody describes the same kind of lumpy type, big claws, big eyes. We had just three weeks ago, two weeks ago, we had a whole henhouse that lost 79 chickens and one and one shot deal one night. They lost the whole 79 chickens.
 
 [00:16:38] Linda Moulton Howe:  
 Did the chickens have the same holes?
 
-[00:16:40] Unknown Speaker 5:  
+[00:16:40] Unknown Speaker 1:  
 Yes, they did have it. They did have them in between their wings. They had the they had them in between their wings. The thing is that we can't understand that it's it could be it's very strange that this animal attacks different kinds of animals by bunch by bunch and just all at one time. They they they collapse 80 or maybe oh they collapse the 79 chickens all at one time. They attacked it. They they they sucked their blood out and they killed them. And nobody knows how that you know. Of course, to catch one chicken, it's very hard. To kill one, and it's very hard. You know, to kill five or six at the same time, it's very hard. But you know, seventy-nine chickens at one time, it's very difficult. And this is why we are still investigating where all these kinds of different people, different part of the island, are calling us and letting us know that they last night they killed their cow, they killed their horse, they killed the four rabbits the other night. Last night they had a out in Carolina. Somebody killed two rabbits. They the other night they killed they killed four chickens.
 
 [00:17:56] Linda Moulton Howe:  
 And they all have...
 
-[00:17:58] Unknown Speaker 5:  
+[00:17:58] Unknown Speaker 1:  
 These puncture holes. Yes, they did. And they and they were in in in their cages. They were not out in the street or nothing like that. Some of them out on the street, but they had, there were, cycle fence maybe around it. It was very strange how could somebody just jump over the fence without touching the fence, just jump over, killed all these animals, and different part of the island. And
 
 [00:18:26] Linda Moulton Howe:  
@@ -241,7 +241,7 @@ Little
 [00:30:23] Moira Timms:  
 Boy and Fat Man.
 
-[00:30:23] Unknown Speaker 6:  
+[00:30:23] Unknown Speaker 2:  
 Mm-hmm.
 
 [00:30:25] Moira Timms:  
@@ -499,7 +499,7 @@ No, I mean like the things we're talking about, like the fulfillment of prophecy
 [00:54:12] Art Bell:  
 Well, yes, but according to all prophecy, time is short. So, I believe the year that most point to is 2012, depending on the calendar.
 
-[00:54:23] Unknown Speaker 9:  
+[00:54:23] Unknown Speaker 3:  
 Yeah.
 
 [00:54:24] Moira Timms:  
@@ -691,7 +691,7 @@ I do,
 [01:10:00] Art Bell:  
 Yes. Okay, caller.
 
-[01:10:02] Unknown Speaker 13:  
+[01:10:02] Unknown Speaker 4:  
 Lord
 
 [01:10:02] Moira Timms:  
@@ -718,7 +718,7 @@ I would like to say that the way I view prophecy is it's a gift. It's giving us 
 [01:12:59] Art Bell:  
 Okay, Moira, do you remember? I've said this to a lot of my guests lately, and really, we're so close to the top of the hour that I'll hold it and we'll do it after the top of the hour. I don't want to get into it because there will not be time for you to respond. Okay. But we'll come back after the top of the hour and we'll explore our differences. Stay right there. Moira Timms is my guest. Her book is Beyond Prophecies and Predictions, and it explores prophecy, prediction, the Bible, kind of meshes it all together, and you'll get more of her take on that, and a bit of what I've got to say after the news coming up next.
 
-[01:13:38] Unknown Speaker 14:  
+[01:13:38] Unknown Speaker 5:  
 You're listening to the CBC Radio Network from an area near Dreamland, in the High Desert. This is Dreamland. The G. Gordon Liddy Show, only on Talk 102. The bust is especially embarrassing for Mrs. Gore, a mental health expert who promoted family values, including a crusade to rate obscene rock lyrics, and she's written a book about raising R-rated children in an X-rated society. But here is the tip-off as to what happened, ladies and
 
 [01:14:14] Art Bell:  
@@ -853,7 +853,7 @@ Oh no! I was just wondering if you would ask Gordon Michael or Edgar Cayce, were
 [01:24:57] Moira Timms:  
 Well, because the point on the planet that is exactly opposite turns out to be the Fiji Basin in the Southwest Pacific.
 
-[01:25:06] Unknown Speaker 16:  
+[01:25:06] Unknown Speaker 6:  
 You see, oh yeah, I do.
 
 [01:25:09] Moira Timms:  

@@ -771,7 +771,7 @@ But wait a minute now, wait a minute. Bob Dole can hardly stay within 10 points 
 [00:50:56] Caller 7 (Charlie):  
 Well, I think well, Steve Forbes threw, you know, 10 million dollars. Ten million dollars at the guy of negative commercial.
 
-[00:51:03] Unknown Speaker 4:  
+[00:51:03] Unknown Speaker 1:  
 Yeah.
 
 [00:51:03] Caller 7 (Charlie):  
@@ -915,7 +915,7 @@ Yep. Anything. Who knows? It just the monthly charts don't don't look like that,
 [00:57:25] Art Bell:  
 I I appreciate the call. All right.
 
-[00:57:27] Unknown Speaker 5:  
+[00:57:27] Unknown Speaker 2:  
 We'll be right back.
 
 [00:57:58] Art Bell:  
@@ -924,7 +924,7 @@ Interesting facts, Art-you may not have heard, but yesterday in San Diego, the U
 [00:59:07] Caller 9:  
 Hi.
 
-[00:59:08] Unknown Speaker 6:  
+[00:59:08] Unknown Speaker 3:  
 Hi.
 
 [00:59:08] Art Bell:  
@@ -1378,7 +1378,7 @@ Yes.
 [01:25:44] Art Bell:  
 Hello.
 
-[01:25:44] Unknown Speaker 7:  
+[01:25:44] Unknown Speaker 4:  
 Hello.
 
 [01:25:44] Caller 14 (Marie):  
@@ -1562,7 +1562,7 @@ Yeah.
 [01:30:48] Caller 16 (Tony):  
 Bob Dole does. He just does not have the passion. I think a lot of the American people want the Republican Party to have. You know, Newt Gingrich has that passion very well, but he doesn't, of course, want to want to take the run.
 
-[01:31:01] Unknown Speaker 8:  
+[01:31:01] Unknown Speaker 5:  
 You're
 
 [01:31:02] Caller 16 (Tony):  
@@ -2658,7 +2658,7 @@ Percent. No, it doesn't.
 [02:08:22] Caller 28:  
 Well, since we're running a deficit already, even if we lost the foreign trade, you're looking at seven hundred billion right there, according to the U. S. You know what's what's been published, in the in the seven hundred billion range. Okay, even if you lost that, since we're running a deficit, you would, you know, you're still gonna. I mean, the U.S. consumer is is is such that there is a fair amount of people out there would be willing to pay the thirty percent. So you wouldn't really lose all that. I mean, you would only lose probably about twenty five percent of it.
 
-[02:08:57] Unknown Speaker 10:  
+[02:08:57] Unknown Speaker 6:  
 No,
 
 [02:08:58] Caller 28:  
@@ -2745,7 +2745,7 @@ Right,
 [02:16:15] Caller 30 (Ernie):  
 And exactly what this character call your show does.
 
-[02:16:18] Unknown Speaker 11:  
+[02:16:18] Unknown Speaker 7:  
 Yeah.
 
 [02:16:19] Caller 30 (Ernie):  
@@ -2787,10 +2787,10 @@ For it.
 [02:17:39] Art Bell:  
 No, no, no, no, no, no, no, no. I do not think that preventing. Turn your radio off, please. How many
 
-[02:17:46] Unknown Speaker 12:  
+[02:17:46] Unknown Speaker 8:  
 Other radio on the other room?
 
-[02:17:47] Unknown Speaker 13:  
+[02:17:47] Unknown Speaker 9:  
 Yeah,
 
 [02:17:48] Art Bell:  
@@ -2939,7 +2939,7 @@ Well, my feeling is is that right now, the technology isn't sufficient, and it's
 
 Some problems are very difficult to solve. Internet Relay Chat, as I started to mention, is a real-time service. And how do you censor something in real time without losing that spontaneity that's there? You know, I mean, on a radio show like you have here, you have a tape delay. So if somebody says a bad word, you can hit a button.
 
-[02:24:21] Unknown Speaker 15:  
+[02:24:21] Unknown Speaker 10:  
 That's right.
 
 [02:24:22] Art Bell:  
@@ -3129,7 +3129,7 @@ Well, I I know I heard you talking about that the other day. It's true. The thin
 [02:34:05] Art Bell:  
 Wiretaps
 
-[02:34:06] Unknown Speaker 16:  
+[02:34:06] Unknown Speaker 11:  
 Yes
 
 [02:34:06] Caller 32 (Mark):  
@@ -3200,5 +3200,5 @@ Good night, America.
 [02:40:19] Art Bell:  
 So well trained this audience is. Thank you all very much from the now drier high desert. Good night, America.
 
-[02:40:31] Unknown Speaker 17:  
+[02:40:31] Unknown Speaker 12:  
 Gonna make you mine.

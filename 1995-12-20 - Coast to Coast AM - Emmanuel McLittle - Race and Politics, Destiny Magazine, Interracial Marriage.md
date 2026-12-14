@@ -127,13 +127,13 @@ Yes, there was. There was prior to my having got to Mercy College. Mercy College
 [00:15:16] Art Bell:  
 And I remember them on cars and women. Hold on, just one moment, Emmanuel. We'll be right back to you.
 
-[00:16:33] Unknown Speaker 2:  
+[00:16:33] Unknown Speaker 1:  
 I get asked at so many places, " Do you really believe that we're being visited?" It's amazing how many people wonder about that.
 
 [00:16:42] Art Bell:  
 The visitations have been happening since the beginning of time, haven't they?
 
-[00:16:46] Unknown Speaker 3:  
+[00:16:46] Unknown Speaker 2:  
 It is a very bizarre thing that is taking place. Well, if we're having alien creatures visit this planet, our government knows about it. They're telling us nothing about it. That is a very serious situation.
 
 [00:17:20] Art Bell:  
@@ -220,7 +220,7 @@ I'll bet there's some blacks out there who would say to you, " Now here he is. I
 [00:29:22] Emmanuel McLittle:  
 Yes, not wanted to do live on a small Ponderosa.
 
-[00:29:29] Unknown Speaker 4:  
+[00:29:29] Unknown Speaker 3:  
 I have experience.
 
 [00:29:29] Art Bell:  
@@ -394,10 +394,10 @@ Years. Emmanuel, Emmanuel, I've got to interrupt. We're at the top of the hour. 
 [00:44:38] Art Bell:  
 Well, I'll tell you what, it's going to be an interesting one this morning. My guest is Emmanuel McLittle. He is the founder, publisher, editor-in-chief of Destiny Magazine. He grew up in Detroit's inner city, young, angry black kid. Suddenly, the somehow the light bulb went on. He went and got an education. Went out west and now publishes a magazine with some very interesting points of view. And we'll be right back to him.
 
-[00:45:22] Unknown Speaker 2:  
+[00:45:22] Unknown Speaker 1:  
 Let's talk a little bit about the shadow government. Do you believe it's there?
 
-[00:45:26] Unknown Speaker 5:  
+[00:45:26] Unknown Speaker 4:  
 Yeah, we've heard that term, you know, for so many years, and I thought it was this group in the Netherlands that sit behind smoked windows and make decisions like you know giant players of chess. But it isn't. We don't have the government anymore. What we have is a loose coalition of bureaucracies, but we have no representation in that government. So when I look at the Constitution, I see it as a really inspired and eternal document that has been sidestepped in almost every legal way possible. So the process itself has been intentionally manipulated to facilitate a certain style of government, and it's taken a while to set up. But I think it's set up now, and it's working just the way they like it. We need a systemic change in order to let the republic be representative of the people again.
 
 [00:46:39] Art Bell:  
@@ -660,16 +660,16 @@ All right, listen, you two, hold it, hold it, hold it, hold it. We're out of tim
 [01:06:23] Art Bell:  
 It's going to be an interesting ride this morning. Emmanuel McLittle is my guest, founder, publisher, editor in chief of Destiny Magazine, and that kind of says it. He came from Center Detroit, lives in Oregon now, and has many views that are very controversial, and so it's going to be very interesting. I am holding open my East of the Rockies line, for people in inner city Detroit, it should provide, I think, an interesting contrast. I am not looking for enemies at all, despite what Emmanuel may think of his. I am simply looking for people who would comment from that area which he came.
 
-[01:07:12] Unknown Speaker 6:  
+[01:07:12] Unknown Speaker 5:  
 Take Coast to Coast AM with you anywhere on your mobile phone. Coast to Coast AM dot com can be conveniently accessed on your iPhone and most Android platforms, which means that you are never without your Coast to Coast AM fix. If you're a Coast to Coast Insider subscriber, you can listen to the show live in the middle of the night or previous shows, twenty four seven. Plus, you can browse all the great photos, videos, and news stories. Keeping up with Coast to Coast AM has never been easier with our Coast Insider service. Looking for the truth, you'll find it on Coast to Coast AM.
 
-[01:07:47] Unknown Speaker 2:  
+[01:07:47] Unknown Speaker 1:  
 I get asked at so many places, " Do you really believe that we're being visited?" It's amazing how many people wonder about that. The visitations have been happening since the beginning of time. It
 
-[01:08:00] Unknown Speaker 3:  
+[01:08:00] Unknown Speaker 2:  
 Is a very bizarre thing that is taking place. But we're having alien creatures visit this planet. Our government knows about it. They're telling us nothing about it. That is a very serious situation.
 
-[01:08:13] Unknown Speaker 6:  
+[01:08:13] Unknown Speaker 5:  
 Now we take you back past on Art Bell, Somewhere in Time.
 
 [01:08:31] Art Bell:  
@@ -696,7 +696,7 @@ Okay. Let's go to our West of the Rockies line. You're on the air with Emmanuel 
 [01:11:15] Caller 2:  
 How are you doing?
 
-[01:11:16] Unknown Speaker 7:  
+[01:11:16] Unknown Speaker 6:  
 Hi,
 
 [01:11:16] Art Bell:  
@@ -957,7 +957,7 @@ The East is full of people.
 [01:19:22] Art Bell:  
 You you see though, I'm running the show.
 
-[01:19:24] Unknown Speaker 13:  
+[01:19:24] Unknown Speaker 7:  
 You're
 
 [01:19:25] Emmanuel McLittle:  
@@ -1047,7 +1047,7 @@ Yes,
 [01:23:24] Art Bell:  
 I am. Okay. I think it's dishonest. In other words, you were getting down to where you were saying.
 
-[01:23:28] Unknown Speaker 19:  
+[01:23:28] Unknown Speaker 8:  
 It's
 
 [01:23:29] Emmanuel McLittle:  
@@ -1074,7 +1074,7 @@ Yes,
 [01:24:07] Caller 4:  
 And you know, marriage in at its best is is work, and I think that's true regardless of of races involved. What what I would like to say is that our marriage has brought a tremendous amount of diversity into my life and to my husband's life, and it has genuinely strengthened our marriage. The work we've had to do around people's personal opinions and you know how we've how we've dealt with that on a on an individual and together, you know, you know, our marriage has worked for going on 13 years now, and and it's strengthened it. And the diversity that he's brought into my life, I am very very thankful for.
 
-[01:25:02] Unknown Speaker 20:  
+[01:25:02] Unknown Speaker 9:  
 Yeah.
 
 [01:25:02] Caller 4:  
@@ -1137,7 +1137,7 @@ True.
 [01:31:27] Emmanuel McLittle:  
 And this is not happening to a few.
 
-[01:31:29] Unknown Speaker 20:  
+[01:31:29] Unknown Speaker 9:  
 Both.
 
 [01:31:29] Emmanuel McLittle:  
@@ -1215,7 +1215,7 @@ We have been living in the time of wise men, wise men would have told us in the 
 [01:35:41] Art Bell:  
 Okay, then the direction,
 
-[01:35:43] Unknown Speaker 21:  
+[01:35:43] Unknown Speaker 10:  
 Okay,
 
 [01:35:44] Emmanuel McLittle:  
@@ -1272,7 +1272,7 @@ Yeah.
 [01:38:50] Caller 5:  
 The issue that really is important here, Art, I think, is how blacks who don't view liberal ideas and racism as the primary determinant of the outcome of their life. Can't overcome that.
 
-[01:39:07] Unknown Speaker 22:  
+[01:39:07] Unknown Speaker 11:  
 Mm-hmm.
 
 [01:39:08] Art Bell:  
@@ -1428,7 +1428,7 @@ Welcome.
 [01:51:59] Caller 7:  
 Thank you. Good evening, Mr. McLittle. I have read your magazine and enjoyed it. Two issues you've brought up, I feel very strongly about. One I agree, and the other, I disagree with you. Okay. First of all, when it comes to liberals, you couldn't be more right. I feel that conservatives use their power and resources to empower big government and big business to continue exploiting people.
 
-[01:52:24] Unknown Speaker 20:  
+[01:52:24] Unknown Speaker 9:  
 Yes.
 
 [01:52:24] Caller 7:  
@@ -1614,7 +1614,7 @@ I see.
 [01:57:58] Caller 9 (Pete):  
 And he, as a labor union leader, is is obviously a socialist. He's the one who tutored me at the age of three and four in algebra and mathematics and phonetics because I was reading the Dick, Jane and Spot stuff. Yeah. Because I was having trouble in school. Yeah. He's the one who told me that American education was woefully inadequate compared with European education. He grew up in Germany.
 
-[01:58:23] Unknown Speaker 23:  
+[01:58:23] Unknown Speaker 12:  
 Yeah.
 
 [01:58:25] Caller 9 (Pete):  
@@ -1782,10 +1782,10 @@ Well, in that case, stay tuned. There is more fun ahead. My guest, my guest is E
 [02:12:07] Art Bell:  
 And this is not the home of your normal talk radio.
 
-[02:12:57] Unknown Speaker 2:  
+[02:12:57] Unknown Speaker 1:  
 Let's talk a little bit about the shadow government. Do you believe it's there?
 
-[02:13:00] Unknown Speaker 24:  
+[02:13:00] Unknown Speaker 13:  
 Yeah, we've heard that term, you know, for so many years, and I thought it was this group in the Netherlands that sit behind smoked windows and make decisions like you know, giant players of chess. But it isn't. We don't have the government anymore. What we have is a loose coalition of bureaucracies, but we have no representation in that government. So when I look at the Constitution, I see it as a really inspired and eternal document that has been sidestepped in almost every legal way possible, so the process itself has been intentionally manipulated to facilitate a certain style of government, and it's taken a while to set up, but I think it's set up now, and it's working just the way they like it. We need a systemic change in order to let the republic be representative of the people again.
 
 [02:14:13] Art Bell:  
@@ -1878,7 +1878,7 @@ All right, we'll hold it there. He called you. Are you an extremist, Emmanuel?
 [02:19:35] Emmanuel McLittle:  
 I don't think so. Common sense owns what I think.
 
-[02:19:40] Unknown Speaker 26:  
+[02:19:40] Unknown Speaker 14:  
 Truth.
 
 [02:19:42] Art Bell:  
@@ -2468,7 +2468,7 @@ Right. Right.
 [02:50:37] Emmanuel McLittle:  
 Distraction because it's painful in there.
 
-[02:50:41] Unknown Speaker 20:  
+[02:50:41] Unknown Speaker 9:  
 Mm-hmm.
 
 [02:50:42] Emmanuel McLittle:  

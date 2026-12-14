@@ -253,7 +253,7 @@ Well, the people to ask would be in Alaska, and I asked them last night, and I g
 [00:38:43] Art Bell:  
 What do I think? I think the weather is kind of screwed up.
 
-[00:38:47] Unknown Speaker 2:  
+[00:38:47] Unknown Speaker 1:  
 Yeah.
 
 [00:38:47] Art Bell:  
@@ -813,7 +813,7 @@ Now wait a minute. Now you're talking about Bosnia.
 [01:13:55] Caller 14:  
 Yes, but essentially NATO is going in there. France is coming out. It's not NATO, all right. Okay, Great Britain and Germany and the United States are very much NATO, and
 
-[01:14:05] Unknown Speaker 5:  
+[01:14:05] Unknown Speaker 2:  
 Yeah.
 
 [01:14:06] Caller 14:  
@@ -1743,7 +1743,7 @@ Maybe twenty below. Yeah.
 [01:59:07] Art Bell:  
 You know, but a lot of people in Anchorage, the way I remember it, there's a lot of parties that start going on.
 
-[01:59:13] Unknown Speaker 14:  
+[01:59:13] Unknown Speaker 3:  
 Oh
 
 [01:59:14] Art Bell:  
@@ -1986,7 +1986,7 @@ Right.
 [02:17:02] Art Bell:  
 I really, really appreciate you taking a few minutes out. And
 
-[02:17:05] Unknown Speaker 15:  
+[02:17:05] Unknown Speaker 4:  
 Well,
 
 [02:17:05] Stan Deyo:  

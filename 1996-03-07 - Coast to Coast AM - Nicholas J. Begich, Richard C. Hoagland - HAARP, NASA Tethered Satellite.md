@@ -51,7 +51,7 @@ It's the same way they've characterized this program: purely research, scientifi
 [00:07:39] Richard C. Hoagland:  
 Well, I want to give proper credit to Gusta Palma, who, when I sent him some of the NASA paperwork and he started doing the calculations, he realized that you know, if you want to generate power with a 13 mile long piece of wire, this is a very inefficient way to do it. But that it would make one bang good low frequency antenna. In fact, it would be a very low frequency ELF, extreme low frequency antenna, dangling, you know, 200 miles up, more or less, aimed straight down as a dipole, always toward the center of the Earth. And the more I look into the the the HAARP literature and what Bruce had come up with in terms of his his speculations, the more I realized that this thing really seems to have a double duty. And in fact, the power generation aspect almost was window dresseded PR. And I will give you an example of how kind of silly the the so-called power generation excuse that has been presented to us seems to be. We have an 1,100 pound satellite. The satellite itself, built by by the Italian space agency, it's crammed with all kinds of things. Which you know, I don't know how four experiments can weigh 1,100 pounds? You know we sent probes to Jupiter and Saturn, where the instrumentation weighs 10 pounds, 15 pounds, 5 pounds. What kind of scientific gear would they have crammed into this thing to weigh 1,100 pounds, gentlemen? That's the first question. The next question is: If you're going to be using a satellite deployed from the shuttle to generate electric power, then why have we been hearing for the last week that the batteries were dead? Wouldn't it make sense if you were going to perform an experiment to generate power that you would put a circuit on board the satellite so the power you generated could be used to recharge the batteries?
 
-[00:09:40] Unknown Speaker 2:  
+[00:09:40] Unknown Speaker 1:  
 Of course.
 
 [00:09:41] Richard C. Hoagland:  
@@ -78,7 +78,7 @@ Which is roughly 13 to 14 kilohertz, all right, that's the primary frequency. Th
 [00:11:19] Art Bell:  
 Is that about right, Doctor?
 
-[00:11:20] Unknown Speaker 2:  
+[00:11:20] Unknown Speaker 1:  
 Yes.
 
 [00:11:21] Richard C. Hoagland:  
@@ -429,7 +429,7 @@ All right, do the two of you agree on what HAARP is?
 [01:03:45] Richard C. Hoagland:  
 Oh wait a minute. Let me let me let me get. I got three more sentences here.
 
-[01:03:48] Unknown Speaker 2:  
+[01:03:48] Unknown Speaker 1:  
 No, sorry. Go ahead.
 
 [01:03:49] Richard C. Hoagland:  
@@ -648,7 +648,7 @@ I understand. All right. So we're looking for a volunteer. Whoever it is, two ze
 [01:36:48] Richard C. Hoagland:  
 So let me let me let me continue on the kind of listing here. five five five. Getting into this through the tether business and understanding that HAARP, Nick, is probably because we both could imagine even a few years ago. Sure. For one thing, let me let me let me you know put the stake in the heart of the military thing. If this is a military weapon, if the security agencies, the CIA and the DoD and all that are using this as some kind of cover for a military weapon, for God's sake, why we included Russians in on it? Go back to your document and read the list of Russians participating in the steering committee. Absolutely. This is a shared project between us and the other superpower on the planet for stakes that are bigger than the Cold War, which never really was real in the first place. All right. So what big stakes are there? There are only two. One is alien contact, and the other is survival. And I think that it is looking for the for the evidence, the hard evidence that in fact we are not the first. And the way you hide information these days is you do it under multiple levels of military security. You talk about national security, and everybody's eyes graze over, and senators don't ask questions, and you can do anything you damn well please. Now there's another data point because remember in in Graham's scenario and in Rand Flem-Ath, the the Canadian researchers who've been looking into this, and from which Graham, you know, borrowed much material, and even Charles Hapgood, who was probably one of the first. By the way, did you know that Charles Hapgood was was CIA? No.
 
-[01:38:22] Unknown Speaker 2:  
+[01:38:22] Unknown Speaker 1:  
 Really?
 
 [01:38:22] Richard C. Hoagland:  

@@ -288,7 +288,7 @@ Oh, we help the local folks around here, the local law enforcement folks. It sou
 [00:13:43] Art Bell:  
 You may be. Listen. Both of you, hold on for a moment. We'll be right back. Actually, this theme music goes very well with the topic we're right in the middle of tonight with
 
-[00:13:51] Unknown Speaker 6:  
+[00:13:51] Unknown Speaker 1:  
 Ken.
 
 [00:13:54] Art Bell:  
@@ -889,7 +889,7 @@ Do
 [00:41:31] Art Bell:  
 We do?"
 
-[00:41:31] Unknown Speaker 12:  
+[00:41:31] Unknown Speaker 2:  
 No,
 
 [00:41:32] Ken Goddard:  
@@ -928,7 +928,7 @@ Indeed, indeed. Except we're talking. You know, this is emotional and psychologi
 [00:43:08] Art Bell:  
 Well. Yeah, but the difference is, you sort of told me that in the case of a virus, you wouldn't make it public. You know, in other words, sure, sure. Do you panic people? Yeah, and that's exactly what we're talking about. Well, okay. So then, how is evidence of of alien presence unlike a virus in that in? Well, you know, the off answer is it's not. Yeah, thing. See, so if I stop to think about it,
 
-[00:43:34] Unknown Speaker 13:  
+[00:43:34] Unknown Speaker 3:  
 Yeah,
 
 [00:43:35] Ken Goddard:  
@@ -943,7 +943,7 @@ Huh. Maybe I... Actually, it might make it difficult on you. Pull you into that 
 [00:43:54] Art Bell:  
 All right, west of the Rockies, you're on the air with Ken Goddard. Hi.
 
-[00:43:59] Unknown Speaker 14:  
+[00:43:59] Unknown Speaker 4:  
 Hello there.
 
 [00:44:00] Art Bell:  

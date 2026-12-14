@@ -427,7 +427,7 @@ Listen
 [00:51:42] Dannion Brinkley:  
 To me now.
 
-[00:51:43] Unknown Speaker 5:  
+[00:51:43] Unknown Speaker 2:  
 No,
 
 [00:51:43] Art Bell:  
@@ -525,34 +525,34 @@ Dannion, bottom of the hour, rest. We'll be right back to you. My guest is Danni
 [01:04:07] Ross Mitchell:  
 Talk on the FM? You bet. We're Talk 102, WTAZ.
 
-[01:05:19] Unknown Speaker 8:  
+[01:05:19] Unknown Speaker 3:  
 Twinkle, twinkle little star. I wonder what you are. Up above the world so high. Like a diamond in the sky.
 
-[01:05:37] Unknown Speaker 9:  
+[01:05:37] Unknown Speaker 4:  
 I'm Sean Kim. Life is no lullaby for children growing up in poverty. And children are the largest group of Americans living in poverty. But this is a problem we can solve. Programs that provide kids with proper medical care, balanced meals, and counseling are truly making a difference. Become part of the solution. Volunteer now. You don't need any special skills. Just a desire to help children. For more information, call one eight hundred six children. Change the world of a child, and you change the world. A public service announcement coming in.
 
-[01:06:18] Unknown Speaker 25:  
+[01:06:18] Unknown Speaker 5:  
 I want to talk to you, parents, because I'm a smoker. I'm 16, and I've been smoking now for five years, and I'm trying to quit. It's hard. It's really hard to quit. I mean, I feel like I need it all the time. So why did I start? I guess I thought it was like the thing to do. I wanted people to think that I was cool. I guess I believed all those cigarette ads. Now it's not cool to smoke. I'm being spent. All my money is going to some guy making cigarettes, and he's made a lot of money off me. You think he cares if I die? Don't let your kids smoke. Don't let them be stupid. More people die each year from cigarette related diseases than from illegal drugs, murders, suicide, car accidents, and AIDS combined. It's time to do something about it.
 
-[01:07:16] Unknown Speaker 11:  
+[01:07:16] Unknown Speaker 6:  
 A message from this station and the American Cancer Society. If you keep up with the country's leading financial publications, you've probably noticed these headlines: Term life insurance rates are ready to rise. Say farewell to level insurance premiums. Grab a good deal on term insurance while you can. In 1996, prices for level premium term policies could increase dramatically because of pending new regulations. The financial experts are urging everyone to act now to lock in the lowest possible rates. Fortunately, there's an organization called Best Quote that continually compares premiums from over 150 of the country's highest rated life insurance companies to determine the best values in term policies for the least amount of money. When you call their 24 hour toll free number, they'll mail you a free comparison of the five policies that represent their best value for you. Best Quote can save you up to 70 on your premiums. So get a jump on all the rate increases by calling Best Quote for your free comparison right now. Call one eight hundred three four one six six nine nine. That's one eight hundred three four one six six nine nine. Coverage is available in most states.
 
-[01:08:21] Unknown Speaker 13:  
+[01:08:21] Unknown Speaker 7:  
 This is Danielle Lynn, host of A Word on Health. On my program, I interview the leading health authorities in America and offer free sample products each and every week. Listen for A Word on Health Saturday and Sundays right here on many of these PRN radio affiliates.
 
-[01:08:37] Unknown Speaker 11:  
+[01:08:37] Unknown Speaker 6:  
 Every Saturday and Sunday morning at ten Pacific time, Danielle Lynn will educate you on a variety of health topics. Listen in on Talk Radio Network.
 
-[01:09:00] Unknown Speaker 26:  
+[01:09:00] Unknown Speaker 8:  
 We all know it's fun to rock and roll and party, but if you're going to drink, please don't drive. Plan ahead and choose a designated driver. Music lives, and so should you. Don't drink and drive. Have somebody else do the driving.
 
-[01:09:17] Unknown Speaker 14:  
+[01:09:17] Unknown Speaker 9:  
 Brought to you by this station and the National Association of Broadcasters.
 
-[01:09:23] Unknown Speaker 11:  
+[01:09:23] Unknown Speaker 6:  
 You're listening to Coast to Coast AM here on Talk 102.
 
-[01:09:27] Unknown Speaker 15:  
+[01:09:27] Unknown Speaker 10:  
 This hour of Art Bell was recorded for rebroadcast at this time. Please do not call.
 
 [01:09:44] Ross Mitchell:  
@@ -570,7 +570,7 @@ Arizona, yes.
 [01:14:09] Dannion Brinkley:  
 Thank you from the bottom of my heart. I appreciate what you're saying. Second, you still have terrific sponsors. Third year, I have this. I have absolutely no question. Just came back from Egypt. See, I got to a place in my life where no matter what it takes for me to go and see and to watch these things happen, I'm going to figure out how to do it. I went to Egypt, earthquake, and then as I was going over there, I'm talking to people and who are going on a trip. Visions tour was the tour that I went on, and there were ARA tour was there. People just going to Egypt. I knew that from seeing the visions and looking in, Saved by the Light, which has all of them in there. You know, Saved by the Light and Peace in the Light have the visions and detailed and the ones that have come true, and you know just what's happened in the last year and a half, the things that I talked about and said that there was no way I could possibly know that's come true, and I knew that there would be an earthquake, and as this earthquake would come about, in the new ruins that are now going on there, the new ruins, and what's going on is they're excavating the Sphinx and they're looking at it.
 
-[01:15:23] Unknown Speaker 11:  
+[01:15:23] Unknown Speaker 6:  
 I know.
 
 [01:15:24] Dannion Brinkley:  
@@ -582,7 +582,7 @@ Believe it. I believe it.
 [01:16:02] Art Bell:  
 Now here's the here's the sixty-four-thousand-dollar question. With inflation, it's much more these days. And that is if, and you're not the only one saying it. So many are. Such a revelation is found. wouldn't it be wonderful? Well,
 
-[01:16:19] Unknown Speaker 11:  
+[01:16:19] Unknown Speaker 6:  
 Yeah, but the question is, would those
 
 [01:16:30] Art Bell:  
@@ -919,7 +919,7 @@ In Boulder, Colorado.
 [01:48:22] Unknown Speaker 1:  
 All right.
 
-[01:48:22] Unknown Speaker 21:  
+[01:48:22] Unknown Speaker 11:  
 Hi,
 
 [01:48:23] Dannion Brinkley:  
@@ -993,7 +993,7 @@ Hello, Dannion. I really enjoyed watching your movie on TV.
 [01:55:41] Dannion Brinkley:  
 Thank you very very much. I thought Eric did a good job.
 
-[01:55:45] Unknown Speaker 22:  
+[01:55:45] Unknown Speaker 12:  
 Yeah.
 
 [01:55:46] Dannion Brinkley:  
