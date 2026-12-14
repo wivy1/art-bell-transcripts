@@ -637,7 +637,7 @@ Yeah.
 Well, he's not turning his radio off, so we're moving on. West of the Rockies, you're on the air with Stan Deyo. Hello.
 
 [01:11:29] Caller 4:  
-This is Askanio Kogo.
+This is Escondido, KOGO.
 
 [01:11:31] Art Bell:  
 Yes, sir.
