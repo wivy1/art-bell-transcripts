@@ -485,7 +485,7 @@ Churchgoing choirboy, right? Yeah. Never told a lie in his life, and that's a ve
 Right,
 
 [00:30:14] Mike Rogers:  
-And he's the first one we talked to, and then after talking to him for a while, and and I don't think that Chuck Ellison believed it at all, just like I suspected. But after a while, hour later, after Chuck Ellison had notified the county seat, the actual sheriff, who was Sheriff Marlin Gillespie, came down with another man, an under sheriff, Ken Ken Copeland, with him.
+And he's the first one we talked to, and then after talking to him for a while, and and I don't think that Chuck Ellison believed it at all, just like I suspected. But after a while, hour later, after Chuck Ellison had notified the county seat, the actual sheriff, who was Sheriff Marlin Gillespie, came down with another man, an under sheriff, Ken Ken Coplan, with him.
 
 [00:30:38] Art Bell:  
 So there was nobody named Blake Davis.
@@ -707,7 +707,7 @@ All right, you two, hold on just a moment. We'll be right back. Travis Walton, M
 All over the world, this is Coast to Coast AM on the Premiere Radio Networks.
 
 [00:43:46] Art Bell:  
-Back now to Mike Rogers and Travis Walton. Hi there, you two. We're back on. All right. Now here we are in town. They're beginning to suspect you strongly, and the other guys of murder. Maybe Dallas. Maybe all of you. They don't know, and they keep asking questions. At some point, according to the movie, they wanted you to take a lie detector test, is that right?
+Back now to Mike Rogers and Travis Walton. Hi there, you two. We're back on. All right. Now here we are in town. They're beginning to suspect you strongly, and the other guys of murder. Maybe Dalis. Maybe all of you. They don't know, and they keep asking questions. At some point, according to the movie, they wanted you to take a lie detector test, is that right?
 
 [00:44:17] Mike Rogers:  
 That's right.
@@ -764,7 +764,7 @@ Right. He-he was really on the spot, and he was concerned about being in that po
 Oh boy.
 
 [00:48:25] Mike Rogers:  
-So you know you really get grilled, and so you don't you don't just go through the thing one time. What happened is Alan had gone through like two run-throughs of this thing, and somewhere along the line, and more or less in the middle of the testing series, something happened between him and the examiner where Alan got mad, thought that indeed this guy bought off by the government for some reason, and and that in combination, that feeling because of something that the examiner had said to him, and so he gets up and he pulls himself loose from the machine and he stomps out of the the room and and came back and I think I think he was like the second one tested. There was one before him and he he had drawn the straw for second, and I'd drawn straws for like fifth or something like that. So at that point, I volunteered to go in ahead of my my scheduled fifth place in line and went next after Alan, because I figured that somebody needed to to cool a situation down. I knew that we we couldn't just all get up and walk out, but but because of Alan's anger, because I know in Alan's personality, I figured that his reaction there was was more his personality than anything, and we we didn't want to have this thing end that way. So I I went in next, and the examiner kind of explained a little bit of what happened with Alan, but he wouldn't tell me a whole lot. He just he just said, well, you know, he thought I was the next one in, and only those guys knew who was in order because we'd drawn stars among us to go you know in order. But once in there, he went ahead and and convinced me by talking to me that that he was on the up and up, that there was nothing, you know, going on here. He hadn't been bought off. He was just doing his job, and
+So you know you really get grilled, and so you don't you don't just go through the thing one time. What happened is Allen had gone through like two run-throughs of this thing, and somewhere along the line, and more or less in the middle of the testing series, something happened between him and the examiner where Allen got mad, thought that indeed this guy bought off by the government for some reason, and and that in combination, that feeling because of something that the examiner had said to him, and so he gets up and he pulls himself loose from the machine and he stomps out of the the room and and came back and I think I think he was like the second one tested. There was one before him and he he had drawn the straw for second, and I'd drawn straws for like fifth or something like that. So at that point, I volunteered to go in ahead of my my scheduled fifth place in line and went next after Allen, because I figured that somebody needed to to cool a situation down. I knew that we we couldn't just all get up and walk out, but but because of Allen's anger, because I know in Allen's personality, I figured that his reaction there was was more his personality than anything, and we we didn't want to have this thing end that way. So I I went in next, and the examiner kind of explained a little bit of what happened with Allen, but he wouldn't tell me a whole lot. He just he just said, well, you know, he thought I was the next one in, and only those guys knew who was in order because we'd drawn stars among us to go you know in order. But once in there, he went ahead and and convinced me by talking to me that that he was on the up and up, that there was nothing, you know, going on here. He hadn't been bought off. He was just doing his job, and
 
 [00:50:18] Art Bell:  
 He was going to give you an honest test.
@@ -779,7 +779,7 @@ Ooh, that's a big process.
 Yeah, the examiner really went through a day there.
 
 [00:50:40] Art Bell:  
-And then they kind of at the at the end of that day they said, well, everybody seemed to be telling the truth, and there was one inconclusive. Would you say is Dallas? I want to clear something up about Dallas. Before go on, Travis, Dallas had a cut on his hand.
+And then they kind of at the at the end of that day they said, well, everybody seemed to be telling the truth, and there was one inconclusive. Would you say is Dalis? I want to clear something up about Dalis. Before go on, Travis, Dalis had a cut on his hand.
 
 [00:50:54] Travis Walton:  
 No,
@@ -797,7 +797,7 @@ So that was movie stuff.
 Yeah,
 
 [00:51:02] Art Bell:  
-They were trying to imply that there had been some fight between you and Dallas where he might have gotten that cut.
+They were trying to imply that there had been some fight between you and Dalis where he might have gotten that cut.
 
 [00:51:09] Travis Walton:  
 Yeah, there were there were theories, you know, about chainsaw murder and that sort of thing, and you know the the movie went out of their way to sort of add suspicion or questionable circumstances that weren't really there.
@@ -818,7 +818,7 @@ Yeah, well, you know that was that was the reason they threw that in there was t
 Yeah, but that one would have made me angry. Would have made me angry because it it cast doubt on all of your characters.
 
 [00:52:07] Mike Rogers:  
-Well, there is one thing Travis passed over there between him and Alan. Alan did nearly hit him with a tree that day.
+Well, there is one thing Travis passed over there between him and Allen. Allen did nearly hit him with a tree that day.
 
 [00:52:14] Travis Walton:  
 Yeah.
@@ -1251,13 +1251,13 @@ Even even though you know I'm still there to a certain extent, I do you know fee
 All right. right at the end of the movie, Mike, this is for you. They they rolled something that said, and I think this audience ought to know, that another lie detector test was administered, and every single one of you passed.
 
 [01:15:16] Mike Rogers:  
-Well, there were only three of us that took this new series of tests. What happened was there was a fellow by the name of Jerry Black who caught wind of the movie being made, just just as the movie was beginning to be filmed, yeah, back in the summer of 1992. And Jerry Black approached the screenwriter Tracy Torment on the phone at first, and he was trying to get Tracy to cease the the movie, to chop it off, because he said that you know this this whole thing is a hoax. Jerry Black was a personal friend of some major skeptics, although he himself is a believer in the UFO phenomena, and that was his first initial approach to this thing. And then after launching eventually a whole new investigation into the thing, because Jerry Black, the UFO investigator, he came to the point where he thought, well, what we need now is is some new tests because the first tests everybody took them, everybody passed. Even Allen Dalis, of course, according to the police report that was finally came through after all these years, showed that Alan passed the part of the test that he took, but what Jerry Black wanted for his own personal conclusion to his investigation was a new lie detector test for me and Travis and Allen Dalis, who he considered to be the the lead characters of the thing. Alan, because Alan was not only lead character but the one who had an inconclusive test in 1975. So in February, first week of February 1993, just a month and a half before the movie came out, we all submitted to a new lie detector test, and Jerry Black chose the same state police polygraph examiner examiner Cyrus Gilson, who then had you know 20 years experience, something like that. He he had been in it all these years since then, and he was a very experienced examiner at the time in 1975. And by this time, Cyrus Gilson had worked to develop equipment and machinery that is unbeatable and is computer assisted in analysis. And Jerry Black was very convinced that that the last niche in this investigation was these new polygraph tests. It would you know just polish it off. So we we finally, reluctantly, but finally agreed to the to these tests and took them, and Travis, as a matter of fact, took two. He was in there all day long.
+Well, there were only three of us that took this new series of tests. What happened was there was a fellow by the name of Jerry Black who caught wind of the movie being made, just just as the movie was beginning to be filmed, yeah, back in the summer of 1992. And Jerry Black approached the screenwriter Tracy Tormé on the phone at first, and he was trying to get Tracy to cease the the movie, to chop it off, because he said that you know this this whole thing is a hoax. Jerry Black was a personal friend of some major skeptics, although he himself is a believer in the UFO phenomena, and that was his first initial approach to this thing. And then after launching eventually a whole new investigation into the thing, because Jerry Black, the UFO investigator, he came to the point where he thought, well, what we need now is is some new tests because the first tests everybody took them, everybody passed. Even Allen Dalis, of course, according to the police report that was finally came through after all these years, showed that Allen passed the part of the test that he took, but what Jerry Black wanted for his own personal conclusion to his investigation was a new lie detector test for me and Travis and Allen Dalis, who he considered to be the the lead characters of the thing. Allen, because Allen was not only lead character but the one who had an inconclusive test in 1975. So in February, first week of February 1993, just a month and a half before the movie came out, we all submitted to a new lie detector test, and Jerry Black chose the same state police polygraph examiner examiner Cyrus Gilson, who then had you know 20 years experience, something like that. He he had been in it all these years since then, and he was a very experienced examiner at the time in 1975. And by this time, Cyrus Gilson had worked to develop equipment and machinery that is unbeatable and is computer assisted in analysis. And Jerry Black was very convinced that that the last niche in this investigation was these new polygraph tests. It would you know just polish it off. So we we finally, reluctantly, but finally agreed to the to these tests and took them, and Travis, as a matter of fact, took two. He was in there all day long.
 
 [01:18:05] Art Bell:  
 Wow!
 
 [01:18:06] Mike Rogers:  
-By detector tests, two separate tests with two separate lines of evidence.
+Taking a lie detector test, passed two separate tests with two separate lines of evidence.
 
 [01:18:09] Art Bell:  
 I was about to ask that Travis took one himself.
@@ -1739,7 +1739,7 @@ Do you do you remember offhand who saw it first?
 Well, you know it's hard to determine because we were all looking in the same direction and and thing and I you know everybody was kind of like talking and really you know a lot of animated conversation right after work and one by one everybody kind of fell silent before anybody really said anything.
 
 [01:48:21] Mike Rogers:  
-I think Al and Dallas was the first one that mentioned something and brought our attention to it. Several of the guys were seeing it. He was the first one that spoke, I believe.
+I think Allen Dalis was the first one that mentioned something and brought our attention to it. Several of the guys were seeing it. He was the first one that spoke, I believe.
 
 [01:48:30] Art Bell:  
 Typically, what the blank is that?
@@ -2026,7 +2026,7 @@ Yeah, it was about a half an hour search there, and we we got ahead and jumped b
 Who was that? Was that the sheriff?
 
 [02:08:24] Mike Rogers:  
-No, it was a fellow there. I can't remember his name. Just one of the local authorities. And he, he in turn called the sheriff right after we talked to him. And the sheriff and another deputy came on down there to Heber, and they brought a four-wheel drive and a and another car, and and they had a big truck there with a lot of lights on and whatnot. And the three of them and three of us, me, Alan, Dallas, and Ken, went back up the hill that very night to search for Travis again right away. The other three that didn't want to go back, they were too afraid to to go back, and I let him take my truck and take it on into town and notify girlfriends and wives and whatnot. And we, we with the three, the sheriff and the other two deputy sheriffs, undershirts whatever they were, we went back up the hill and conducted another search. That search was more intense, and and that one of the guys there, I think his name was Tim Copeland, he claimed to be an expert tracker, and they had the lights and all the gear and everything for it, the four wheel drive, and they searched all the roads. Search lasted two hours or maybe three hours in the middle of the night, and they couldn't find a hair of him either.
+No, it was a fellow there. I can't remember his name. Just one of the local authorities. And he, he in turn called the sheriff right after we talked to him. And the sheriff and another deputy came on down there to Heber, and they brought a four-wheel drive and a and another car, and and they had a big truck there with a lot of lights on and whatnot. And the three of them and three of us, me, Allen Dalis, and Ken, went back up the hill that very night to search for Travis again right away. The other three that didn't want to go back, they were too afraid to to go back, and I let him take my truck and take it on into town and notify girlfriends and wives and whatnot. And we, we with the three, the sheriff and the other two deputy sheriffs, undershirts whatever they were, we went back up the hill and conducted another search. That search was more intense, and and that one of the guys there, I think his name was Ken Coplan, he claimed to be an expert tracker, and they had the lights and all the gear and everything for it, the four wheel drive, and they searched all the roads. Search lasted two hours or maybe three hours in the middle of the night, and they couldn't find a hair of him either.
 
 [02:09:37] Art Bell:  
 By now, since you had been back up there previously, I I assume that you had more or less obscured the singular path of Travis, the footprints, by searching for him.
@@ -2062,7 +2062,7 @@ Well, I can imagine. Now, there there might have been some reason for it. In oth
 Well, well, there had been a number of incidents over the previous months. You know, we weren't all close buddies. We were just coworkers.
 
 [02:12:25] Mike Rogers:  
-Right. And Allen Dalis was very much like they showed him in the movie. In fact, they got all the characters in the movie pretty accurate. But Allen Dalis was definitely a bad boy. He had a chip on his shoulder. He was against the authorities. He was he was against everybody. And he at one time or another. In fact, I'd even had a fist fight with him earlier that year, over some over a problem. but you know, the the concept of us killing Travis was was understandable. I mean, I can understand. I mean, my head was in that frame of mind before this happened. If if I would have been one of the sheriffs or or anybody else looking on at this thing from the outside, not knowing what I knew at the time, I would have treated it pretty much the same way. And so I understood that from these people, but it was still it was still hard, and and we didn't know what to make of it. I mean, Travis is gone. We don't we can't prove where he went. We only know what we what we think happened, but we had no way of proving it. And so by the time this search, which lasted four days, was concluded, the concept of lie detector tests had already come up, and every time it did, we were, you know, more than willing. You know, yeah, we'll take lie detector tests, sodium pentothal, whatever you want. You know, we'll we'll do it. And the following Monday, the after the fourth day of searching was concluded. That was on a Sunday, and then the following Monday, they had already set it up, and they had a guy come up from Phoenix, Cy Gilsen, who was the Department Department of Public Safety State Police polygraph expert, and he was right there. And we all came, and we weren't late, like in the movie showed us. We were late. We weren't late. We were we were early, and unlike the film, also where they make it look as though the lie detector tests weren't conclusive, there was a problem with them. There was no problem with them. Allen Dalis was was labeled his test was labeled inconclusive only because he didn't complete his full testing series because of the type of guy he was and he walked out.
+Right. And Allen Dalis was very much like they showed him in the movie. In fact, they got all the characters in the movie pretty accurate. But Allen Dalis was definitely a bad boy. He had a chip on his shoulder. He was against the authorities. He was he was against everybody. And he at one time or another. In fact, I'd even had a fist fight with him earlier that year, over some over a problem. but you know, the the concept of us killing Travis was was understandable. I mean, I can understand. I mean, my head was in that frame of mind before this happened. If if I would have been one of the sheriffs or or anybody else looking on at this thing from the outside, not knowing what I knew at the time, I would have treated it pretty much the same way. And so I understood that from these people, but it was still it was still hard, and and we didn't know what to make of it. I mean, Travis is gone. We don't we can't prove where he went. We only know what we what we think happened, but we had no way of proving it. And so by the time this search, which lasted four days, was concluded, the concept of lie detector tests had already come up, and every time it did, we were, you know, more than willing. You know, yeah, we'll take lie detector tests, sodium pentothal, whatever you want. You know, we'll we'll do it. And the following Monday, the after the fourth day of searching was concluded. That was on a Sunday, and then the following Monday, they had already set it up, and they had a guy come up from Phoenix, Cy Gilson, who was the Department Department of Public Safety State Police polygraph expert, and he was right there. And we all came, and we weren't late, like in the movie showed us. We were late. We weren't late. We were we were early, and unlike the film, also where they make it look as though the lie detector tests weren't conclusive, there was a problem with them. There was no problem with them. Allen Dalis was was labeled his test was labeled inconclusive only because he didn't complete his full testing series because of the type of guy he was and he walked out.
 
 [02:14:22] Art Bell:  
 Well, also they said what they did get was so full of spikes that you couldn't tell whether he was he would would not register the truth or a lie. It was just all over the place, so they they couldn't figure out.
@@ -2471,7 +2471,7 @@ Well, you must have received word that Travis is back. We're off the hook, even 
 Right. Well, even though I didn't hear for almost a day after he'd actually been returned, when I did hear about it, yes, there was there was great relief for many reasons.
 
 [02:41:04] Art Bell:  
-You too have been the vocal ones about this whole incident, but there were several several other guys involved. They took a lie detector test. Except for Dallas, they passed. What have they had to say publicly in all these years?
+You too have been the vocal ones about this whole incident, but there were several several other guys involved. They took a lie detector test. Except for Dalis, they passed. What have they had to say publicly in all these years?
 
 [02:41:21] Mike Rogers:  
 Well, they exactly the same thing they've always said. Yeah, it's not like like they don't have anything to say whenever they're given the opportunity. They they speak freely, but it's just that you know whenever they do these TV things or a radio thing, they don't they only have so much room. Travis and I still live in the same area, and the other guys are all scattered out.
@@ -2501,7 +2501,7 @@ Yeah, he certainly was, and that's the way he approached the makers of the film.
 So the well, this is very interesting. so he decided apparently that he wanted to talk you guys into doing another lie detector test. Is that right?
 
 [02:43:51] Mike Rogers:  
-That's right. He did talk us into it. He talked. He talked me into getting Allen Dalis to to do it first. Allen Dalis had never actually passed a test, even though he had failed one. And so I got a hold of Alan, and Alan said, " Sure, I'll do that." And so they they got that going. And then he then he wanted me to take one, and I and I I gave in fairly easily. I put up a little bit of fight. My my main concern was that wouldn't the new tests sort of say that the old tests weren't weren't valid somehow? You know,
+That's right. He did talk us into it. He talked. He talked me into getting Allen Dalis to to do it first. Allen Dalis had never actually passed a test, even though he had failed one. And so I got a hold of Allen, and Allen said, " Sure, I'll do that." And so they they got that going. And then he then he wanted me to take one, and I and I I gave in fairly easily. I put up a little bit of fight. My my main concern was that wouldn't the new tests sort of say that the old tests weren't weren't valid somehow? You know,
 
 [02:44:20] Art Bell:  
 And and and actually, as you put it in the book, you had everything to lose and in effect nothing to gain. Exactly. The movie was about to come out.
@@ -2561,7 +2561,7 @@ Phoenix, Arizona.
 Phoenix.
 
 [02:50:50] Travis Walton:  
-Alan and Mike each took a new test, and I took two separate question series.
+Allen and Mike each took a new test, and I took two separate question series.
 
 [02:50:57] Art Bell:  
 All right. So the audience knows, I believe. there's a plus minus scale in the results of a lie detector test, and I think I read in your book that a plus six is considered to be truthful.
@@ -2581,7 +2581,7 @@ And and and a point scale. You know, one was the computer and one was the examin
 Put it more in perspective, there's actually a 200 point spread, especially on the computer analysis readout. It goes 100 points in the positive and 100 points in the negative, and all three of us passed these tests at 90 something plus to.
 
 [02:51:45] Travis Walton:  
-Mine was .964 and .961. Mike's was .99, and Alan's was .993. You know, these are up near the absolute theoretical maximums that you can have.
+Mine was .964 and .961. Mike's was .99, and Allen's was .993. You know, these are up near the absolute theoretical maximums that you can have.
 
 [02:51:58] Art Bell:  
 So he then wrote a letter saying, " Look, these guys are telling the truth."
@@ -2593,7 +2593,7 @@ Yes, he appeared on television saying that.
 All right, what were the key questions asked of each of you? That would be important to know.
 
 [02:52:12] Travis Walton:  
-Well, Alan was asked, " Did you see this object? You know, did you see the UFO?
+Well, Allen was asked, " Did you see this object? You know, did you see the UFO?
 
 [02:52:20] Art Bell:  
 Did you?
@@ -2802,7 +2802,7 @@ They did.
 They did. Yeah, and they found some, and it was kind of funny the way they just kind of swept it under the rug.
 
 [03:03:57] Mike Rogers:  
-Yeah, there's there's quite a bit of physical evidence connected with this thing, which a lot of people just don't realize. And there were also abnormal magnetic readings there. Tralas, I'm sure, remembers off the top of his head what those were.
+Yeah, there's there's quite a bit of physical evidence connected with this thing, which a lot of people just don't realize. And there were also abnormal magnetic readings there. Travis, I'm sure, remembers off the top of his head what those were.
 
 [03:04:11] Travis Walton:  
 Yeah, well, they just they just went, you know, they were like eight, ten, and up to twelve gauss, I believe it was, above background, above the surrounding area. This whole thing was gridded off, and measurements were taken.
