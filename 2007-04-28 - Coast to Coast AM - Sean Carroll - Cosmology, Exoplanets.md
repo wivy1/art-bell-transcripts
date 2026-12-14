@@ -299,7 +299,7 @@ That might have been that. That might have been, sir, a regional thing, but cert
 You said the world.
 
 [00:32:26] Art Bell:  
-27 states now affected here in the U.S..
+27 states now affected here in the U.S.
 
 [00:32:30] Caller 5 (Corey):  
 You said the world honeybees, and you even grabbed a piece of paper. You should go back and check it out. It was.
