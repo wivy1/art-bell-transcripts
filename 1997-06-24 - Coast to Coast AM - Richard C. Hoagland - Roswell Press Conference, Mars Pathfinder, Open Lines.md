@@ -2630,7 +2630,7 @@ It's going to be interesting.
 Maybe a little scary. You want scary? Go on up into Red China, and that's scary. That's where everything is already in place. My guess is that when the Chinese take over Hong Kong, in the very beginning, in the first weeks, months, even years, there's not going to be a lot of difference. It's going to be rather slow. Creeping totalitarianism is what it's going to be, and it will change. And you will see people arrested. There will be demonstrations. But the people in Hong Kong are a strange group. They really don't get excited. In other words, most of them originally came from mainland China, and they remember the way it was, and they know what they cannot do, and what they cannot do is protest the inevitable. And if they do, I think the Chinese saying about the nail that sticks up is the one that gets pounded down. So you, they may not, you may not see a lot of protest. East of the Rockies, you're on the air.
 
 [02:50:41] Caller 40 (Richard):  
-Hi, Art. How you doing tonight? This is Richard Houston.
+Hi, Art. How you doing tonight? This is Richard in Houston.
 
 [02:50:44] Art Bell:  
 Yes, sir. Hi.

@@ -563,7 +563,7 @@ Hi, Art.
 Welcome to the show.
 
 [01:07:11] Caller 9 (Robert):  
-How you doing? This is Robert Never. Robert Washington,
+How you doing? This is Robert in Everett. Robert Washington,
 
 [01:07:14] Art Bell:  
 KBI. Yes.

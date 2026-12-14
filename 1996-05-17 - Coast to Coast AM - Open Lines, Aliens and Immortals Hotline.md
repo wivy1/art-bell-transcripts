@@ -1775,43 +1775,43 @@ West
 [01:38:31] Art Bell:  
 Of the Rockies, you're on the air. Hello. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
 
-[01:38:38] Caller 26:  
-Oh, hey, Ark. Yeah, this is Ward Answer four nine two out here in Portland, Oregon, not Oregon.
+[01:38:38] Caller 26 (War Dancer 492):  
+Oh, hey, Ark. Yeah, this is War Dancer four nine two out here in Portland, Oregon, not Oregon.
 
 [01:38:44] Art Bell:  
 I have got you.
 
-[01:38:45] Caller 26:  
+[01:38:45] Caller 26 (War Dancer 492):  
 Well, that's for you. You pronounce it correctly. This is for all you other people out there. But hey, I got a Chupatina sighting.
 
 [01:38:52] Art Bell:  
 Call toll free 1-800-618-8255. Yeah. Well, you you know I won't air that kind of thing, so why do you bother?
 
-[01:39:02] Caller 26:  
+[01:39:02] Caller 26 (War Dancer 492):  
 Oh no, I mean just just take be a psychophant.
 
 [01:39:05] Art Bell:  
 I see.
 
-[01:39:06] Caller 26:  
+[01:39:06] Caller 26 (War Dancer 492):  
 So, but so well, keep up the good work out there. Oh yeah, hey, get somebody on there that can give me some specifications for making a 150 mile per hour carburetor.
 
 [01:39:18] Art Bell:  
 150 mile per gallon
 
-[01:39:20] Caller 26:  
+[01:39:20] Caller 26 (War Dancer 492):  
 Carburet. Correct, you got me
 
 [01:39:22] Art Bell:  
 There. those guys have been frozen cryogenically, and they're being kept at a special site at an oil company.
 
-[01:39:29] Caller 26:  
+[01:39:29] Caller 26 (War Dancer 492):  
 Are you sure it's not Area 51? Yeah, the quickening. Have you you ever watched Highlander the series?
 
 [01:39:36] Art Bell:  
 You know I really have not. I'm of course aware of it.
 
-[01:39:40] Caller 26:  
+[01:39:40] Caller 26 (War Dancer 492):  
 Oh, okay. So they they have a quickening in there. Plus they said quickening also on interviews vampire.
 
 [01:39:45] Art Bell:  

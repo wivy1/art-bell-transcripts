@@ -96,52 +96,52 @@ No.
 [00:17:57] Art Bell:  
 No. No. I appreciate. appreciate the advice, but I'm telling you right now, Abby has actually. So does Comet. Comet is really gentle. Comet has long, sharp back claws, but Comet intentionally does not use them. Abby, on the other hand, who is now a middle-aged cat with long claws, knows darn well how to launch himself off your lap using full claw power and leaving an indentation identical to all of his claws digging in at once. He knows exactly what he's doing, exactly what he's doing. Wildcard line, you're on the air.
 
-[00:18:49] Caller 3:  
-Hey, Mister Bill, this is Wardance right here, Port, Oregon, surviving the flood.
+[00:18:49] Caller 3 (War Dancer):  
+Hey, Mister Bill, this is War Dancer right here, Port, Oregon, surviving the flood.
 
 [00:18:53] Art Bell:  
 How's it going?
 
-[00:18:54] Caller 3:  
+[00:18:54] Caller 3 (War Dancer):  
 It's you know, it's going out here. I feel sorry for all the people who've lived here all their lives, and now all the dumb Californians decided to come up here and denude our soil and whatnot and change our ecology.
 
-[00:19:05] Caller 3:  
+[00:19:05] Caller 3 (War Dancer):  
 Oh. So that's what it is.
 
 [00:19:07] Art Bell:  
 So you're blaming it on the Californians?
 
-[00:19:10] Caller 3:  
+[00:19:10] Caller 3 (War Dancer):  
 The out-of-staters.
 
 [00:19:11] Art Bell:  
 Those who have bought houses, chopped down the trees that normally would have absorbed all of this.
 
-[00:19:17] Caller 3:  
+[00:19:17] Caller 3 (War Dancer):  
 Exactly. Ecology one-on-one. Very simple. And next year, what's going to happen when Hale-Bopp's residue flies through?
 
 [00:19:26] Art Bell:  
 Hailbop's residue. Now it's first one I've heard about that Hale-Bopp's residue.
 
-[00:19:32] Caller 3:  
+[00:19:32] Caller 3 (War Dancer):  
 Well, the chondritic material it'll be. Well, if Halley's comet left our meteor shower that we catch in August, the Perseids, I guess, what Hale-Bopp going to leave
 
 [00:19:44] Art Bell:  
 It? If I knew, I wouldn't be able to say.
 
-[00:19:47] Caller 3:  
+[00:19:47] Caller 3 (War Dancer):  
 Okay, well maybe we'll get a astronomer out there knows the answer.
 
 [00:19:51] Art Bell:  
 You will maybe.
 
-[00:19:53] Caller 3:  
+[00:19:53] Caller 3 (War Dancer):  
 Hey, and keep it up, Art, and everybody that calls behind me. Stick to scary stuff.
 
 [00:19:57] Art Bell:  
 See you later, sir.
 
-[00:19:58] Caller 3:  
+[00:19:58] Caller 3 (War Dancer):  
 Goodbye.
 
 [00:19:59] Art Bell:  

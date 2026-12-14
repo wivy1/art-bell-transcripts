@@ -325,7 +325,7 @@ I want to meet her. She is so funny. Except she looked like a space alien.
 She does. Well, don't do her any other favors here. She looks like a space alien. All right. Well, thank you. No, there is no chance. What's going to have to happen? In I was in Communist China, and I can tell you a lot about it. I can tell you that economically they are changing, and that one day they will change politically. But anybody who thinks the present regime is going to bow down to public pressure, or any pressure at all, and particularly pressure from the West, is out of their tree. But I have faithfully, nevertheless, recorded your prediction as number 58. It's a scary place up there, believe me. It's a very scary place. West of the Rockies, you're on the air. Hi.
 
 [00:27:23] Caller 5 (Robert):  
-Hi, this is Robert Nevert.
+Hi, this is Robert in Everett.
 
 [00:27:25] Art Bell:  
 Hello, Robert. How you doing?

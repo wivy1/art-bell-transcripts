@@ -2505,7 +2505,7 @@ You're welcome.
 Bye. Ah, Bill, in his rose-colored glasses. I don't think he can keep it up very much longer. I'm afraid that push is just about coming to shove. On the toll-free line, you're on the air. Good morning.
 
 [02:03:16] Caller 27 (Robert):  
-Hi, Art. This is Robert Everett.
+Hi, Art. This is Robert in Everett.
 
 [02:03:18] Art Bell:  
 Hi, Robert.
