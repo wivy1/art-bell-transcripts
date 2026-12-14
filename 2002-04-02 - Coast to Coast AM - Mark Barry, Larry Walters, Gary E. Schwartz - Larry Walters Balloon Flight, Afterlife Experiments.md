@@ -231,7 +231,7 @@ What happened to Larry? So, in other words, his plan did work. Then he was desce
 Yeah, he landed safely and he was surrounded by kids and the kids took the lawn chair from him and he said to this day he regrets it because he said the Smithsonian wanted the lawn chair. So.
 
 [00:16:31] Art Bell:  
-There is any audio of this. I had no idea such a thing existed. You know, and that'll be most of the country as well. They'll be all hearing this for the very first time. Apparently, it's not out much elsewhere, is it?
+I'm astounded that there is any audio of this. I had no idea such a thing existed. You know, and that'll be most of the country as well. They'll be all hearing this for the very first time. Apparently, it's not out much elsewhere, is it?
 
 [00:16:47] Mark Barry:  
 Well, no, it is not anywhere. In fact, I've been given exclusive rights to post this on my personal website, and nobody has done it before. And I'm the only one who's been allowed to do that because I've done it. I've done a lot of research. I've done it all in good taste for Larry's memory and his family. And there are some big fans of Larry Walters who are quite familiar with this audio tape, but there are many people who don't even know the story.
@@ -317,7 +317,7 @@ No, you're heading for the ocean. You do not want to go over the ocean, so you'r
 I'm coming over the fog. Over.
 
 [00:25:04] Ground crew (recording):  
-Once you get over the fog, and if you're heading towards the ocean, are you going to go or are you going to land?
+I don't want you to get over the fog. And if you're heading towards the ocean, are you going to go or are you going to land?
 
 [00:25:08] Larry Walters:  
 I'll land. Don't worry.
@@ -629,7 +629,7 @@ Could you please repeat?
 What information do you wish me to tell them at this time as to your location and your difficulty?
 
 [00:37:28] Larry Walters:  
-Well, the difficulty is, this is an unauthorized balloon launch, and I know I'm interfering with federal airspace, and I'm sure my ground crew has [unclear: alerted] the proper authority, but just to call them and tell them that I'm okay.
+Well, the difficulty is, this is an unauthorized balloon launch, and I know I'm interfering with federal airspace, and I'm sure my ground crew has alerted the proper authority, but just to call them and tell them that I'm okay.
 
 [00:37:47] Radio operator (recording):  
 Roger, that's affirmative. Stand by this frequency.
