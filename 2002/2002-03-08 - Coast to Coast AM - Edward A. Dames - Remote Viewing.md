@@ -498,7 +498,7 @@ It's systematic clairvoyance.
 Systematic clairvoyance.
 
 [00:43:56] Edward A. Dames:  
-And it is. It was 20 million dollars of tax money that went into developing the model for this systematic clairvoyance, and had the model had to be such that it was a trainable tool. It's the difference between natural psychics and remote viewers. A natural psychic can't train someone else to do what she or he can do, remote viewer can be trained because this is an innate ability. So we systematize this innate ability in such a way that a newly trained remote viewer can be eighty to ninety percent accurate describing a remote target. Remote target being a person, a place, a thing, or an event. That's the business that I'm in.
+And it is. It was $20 million of tax money that went into developing the model for this systematic clairvoyance, and had the model had to be such that it was a trainable tool. It's the difference between natural psychics and remote viewers. A natural psychic can't train someone else to do what she or he can do, remote viewer can be trained because this is an innate ability. So we systematize this innate ability in such a way that a newly trained remote viewer can be eighty to ninety percent accurate describing a remote target. Remote target being a person, a place, a thing, or an event. That's the business that I'm in.
 
 [00:44:36] Art Bell:  
 Well, in the business I'm in, you know, doing talk shows, I deal with many, many topics. Remote viewing is one of those topics that I've closed in on as being dead flat real. No question about it. I passed that mark a long time ago. You know, I wondered like a lot of people do about this kind of thing in the beginning, but I've interviewed you so many times, so many. In fact, almost I think every remote viewer involved in the program. So the threshold of belief for me was passed a long time ago. I absolutely know this is this is real.
@@ -1258,7 +1258,7 @@ Well, this is the one that they're going after, and I think from a tactician's p
 I hope so.
 
 [01:44:13] Edward A. Dames:  
-These public service projects, I just want to let you know that these are public service projects that Matrix Intelligence Agency does, and they cost money. I pay my viewers two hundred to three hundred dollars a session. That's one hour to one and a half hours worth of work. We have a project right now to to dig up the body of a murdered child to prove that that she was murdered.
+These public service projects, I just want to let you know that these are public service projects that Matrix Intelligence Agency does, and they cost money. I pay my viewers $200 to $300 a session. That's one hour to one and a half hours worth of work. We have a project right now to to dig up the body of a murdered child to prove that that she was murdered.
 
 [01:44:38] Unknown Speaker 5:  
 Yeah,
@@ -1267,7 +1267,7 @@ Yeah,
 I know that's been ongoing for a while. What when are we likely to see that?
 
 [01:44:44] Edward A. Dames:  
-In about anywhere from two to four months, I've got another thirty remote viewing sessions to confirm, and that's about oh nominally six thousand dollars worth of work. So you know these this but you you have to pay your employees. I just want to let you know we're done gratis.
+In about anywhere from two to four months, I've got another thirty remote viewing sessions to confirm, and that's about oh nominally $6,000 worth of work. So you know these this but you you have to pay your employees. I just want to let you know we're done gratis.
 
 [01:45:01] Art Bell:  
 All right, so the money that your organization makes come from sales of things like Mindazzle kit, Mindazzle, and that sort of thing, and as well as whatever you're commissioned to do. And and you get commissions what from private industry and
