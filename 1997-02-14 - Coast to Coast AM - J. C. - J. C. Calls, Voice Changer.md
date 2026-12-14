@@ -221,7 +221,7 @@ Doesn't matter.
 He can't try to say I was ignorant of the law. Either you obey the law or not. If you murder and then you say, Oh, I did not know the law. That's not my standards. I'm not going to adhere to the law because I feel murder is something I can be wild and free and and give my love and hate freely and that I can just go and do whatever I want. And since I am not applying to those standards, well, Lord, well, Lord, that you have your standards, I have my standards, and and I'm going to do what I want. So it's okay for me to murder. It's okay for me to kill people and rape and pillage and do drugs and rock and roll and and whatever else you want to do. And so it's okay because I have a different standard. Well, let me tell you something. You don't have enough respect in your voice to be a Christian. And the fact that you come on here and claim to be a Christian is the fact that why we have so many people who are in the new age who are claiming Christianity and diverting Christians into the evil new age.
 
 [00:07:24] Art Bell:  
-Let her speak. Give me that, J. C.. Let her speak.
+Let her speak. Give me that, J. C. Let her speak.
 
 [00:07:27] Caller 1 (Cynthia):  
 All right,
