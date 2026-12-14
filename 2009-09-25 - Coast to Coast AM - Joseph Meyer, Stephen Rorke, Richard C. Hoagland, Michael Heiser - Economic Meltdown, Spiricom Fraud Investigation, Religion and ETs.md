@@ -789,7 +789,7 @@ Well, I didn't.
 You didn't.
 
 [01:36:50] Richard C. Hoagland:  
-No, and I retaliated back.
+No, and I was invited back.
 
 [01:36:51] Art Bell:  
 You hit him right in the nose with, "Look, everything you believe may be incorrect,
@@ -1449,7 +1449,7 @@ Yeah, but Earth is an ill-defined term.
 And Genesis says that God created everything in the heavenly host. I mean, you have to realize that again. This is not a road that theology has not been down. The laity doesn't realize that because the laity, quite frankly, is complacent. And the negative way of saying that is they're smug. They're theologically smug. And I just think that if this is reality, and again, I'm not omniscient. I don't know if Richard's right. I look at his what he's doing as a credible attempt to try to establish this. You know, I'm not going to compare him. You the people I don't think are credible that you know I've dealt with before, but this is not a road that theology has not been down. And if he's right, this is part of general revelation. It's part of the creation. It's part of what God did, and we need to understand it.
 
 [02:17:30] Richard C. Hoagland:  
-You want to hear something really freaky, gentlemen? When Mike and I planned this, you know, and discussed it, and he finally got the go ahead from the university, I had no idea that the lead story in Atlantic Monthly, which is a main mainstream publication,
+You want to hear something really freaky, gentlemen? When Mike and I planned this, you know, and discussed it, and he finally got the go ahead from the university, I had no idea that the lead story in this month's Atlantic Monthly, which is a main mainstream publication,
 
 [02:17:46] Art Bell:  
 Indeed,

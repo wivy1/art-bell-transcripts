@@ -2032,7 +2032,7 @@ Yes, yes, sir.
 Well, I feel, and Mike and I put this together because it's time to again test the model.
 
 [01:59:35] Art Bell:  
-Well, Mike ought to know something about this. The way people are when they write something, they put their careers on the line. Scientists do that. They write papers, publish papers, right? They write papers saying it's this way, and if it's some other way, they're in deep doo doo, right?
+Well, Mike ought to know something about this. The way people are when they write something, they put their careers on the line. Scientists do that. They write papers, publish or perish, right? They write papers saying it's this way, and if it's some other way, they're in deep doo doo, right?
 
 [01:59:52] Richard C. Hoagland:  
 Given that we've got a scientifically defensible data set, the stuff from NASA, this extraordinary stuff on Mars that screams for answers, and given that the centerpiece of it looks hauntingly like us, and by both the religious perspective and the scientific perspective in the 21st century, it shouldn't be there. We thought it would be a heck of a thing to get a discussion going around, and this is going to be a test model. If nobody shows up, we'll know.
