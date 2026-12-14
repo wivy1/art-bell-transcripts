@@ -259,11 +259,8 @@ Normally, you see. Normally, I would beg you for photographs, of course. But you
 [00:12:59] Stephanie:  
 I was surprised I even got through to you today. You know, I was praying that I'd get through here because if someone else is going to think I'm crazy here, but I know. You know, I've listened to you for the past almost three years.
 
-[00:13:10] Art Bell:  
-You
-
 [00:13:11] Stephanie:  
-Know, so I know you're programmed there. You know, I'm.
+You know, so I know your program there. You know, I'm.
 
 [00:13:15] Art Bell:  
 You know, it sounds like something has a. There's only two possibilities I can think of. One is something has attached itself to you, and it's still there, and you're going to have to do something about
@@ -325,14 +322,11 @@ You know, to see if there's something in this house, because there's a lot of st
 [00:15:02] Art Bell:  
 How frequent is all this going on? How frequently?
 
-[00:15:05] Stephanie:  
-An
-
-[00:15:07] Art Bell:  
-Investigator
+[00:15:05] Art Bell:  
+An investigator would ask.
 
 [00:15:07] Stephanie:  
-With us. It's a lot in the summer months, you know. My my daughter, I had gotten her two Teletubbies. Was it last summer from a yard sale?
+It's a lot in the summer months, you know. My my daughter, I had gotten her two Teletubbies. Was it last summer from a yard sale?
 
 [00:15:16] Art Bell:  
 Yes.
@@ -532,7 +526,7 @@ Hello, Mr. Bell. I have to relate the story to you very quick because there's de
 Right.
 
 [00:27:37] Caller 3:  
-So as I bring up, I never read the article, but there was an article about Father's Day and this gentleman that founded the Edison Mall. It's acquired a large mall in Fort Myers, and I started reading the article, which I never do. And I go to the second page, and as I go all the way down to the last picture, there were pictures in of this gentleman that founded the Edison Mall. The last picture shows me my son, who died 24 years ago, standing in that mall, walking in that mall, right in front, and and behind it is a bunch of scaffolding.
+So as I bring up, I never read the article, but there was an article about Father's Day and this gentleman that founded the Edison Mall. It's quite a large mall in Fort Myers. And I started reading the article, which I never do. And I go to the second page, and as I go all the way down to the last picture, there were pictures in of this gentleman that founded the Edison Mall. The last picture shows me my son, who died 24 years ago, standing in that mall, walking in that mall, right in front, and and behind it is a bunch of scaffolding.
 
 [00:28:12] Art Bell:  
 How can you know for sure?
