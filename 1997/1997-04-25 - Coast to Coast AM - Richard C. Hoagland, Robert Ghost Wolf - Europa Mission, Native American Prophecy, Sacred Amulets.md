@@ -729,7 +729,7 @@ And basically, in the book, I have some prophecies that are given by them, in wh
 We're talking about is this a generally held belief throughout the various tribes? Yes, landings, prior landings, that sort of thing.
 
 [01:14:54] Robert Ghost Wolf:  
-Absolutely, you can take the prophecies of the Inca, Maya, the Iroquois, the Hopi, and they all seem to start to weave a tapestry. And as you weave the tapestry, it's almost like each one has a certain part of the story. And then as you start to weave the tapestry of all these different prophecies together, you you come out to see this magnificent picture, which not only reflects the prophecies of Edgar Casey, but they also reflect the prophecies of Nostradamus and many of the present Christian philosophies that talk about these times being the end times.
+Absolutely, you can take the prophecies of the Inca, Maya, the Iroquois, the Hopi, and they all seem to start to weave a tapestry. And as you weave the tapestry, it's almost like each one has a certain part of the story. And then as you start to weave the tapestry of all these different prophecies together, you you come out to see this magnificent picture, which not only reflects the prophecies of Edgar Cayce, but they also reflect the prophecies of Nostradamus and many of the present Christian philosophies that talk about these times being the end times.
 
 [01:15:36] Art Bell:  
 Yes.
