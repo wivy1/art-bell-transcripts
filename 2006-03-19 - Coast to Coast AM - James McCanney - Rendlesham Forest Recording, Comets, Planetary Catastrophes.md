@@ -1679,19 +1679,19 @@ Oh, absolutely! I've signed many, many, many, many of them. Just that when when 
 [01:55:44] Art Bell:  
 Got it. All right, here they come. International line, you're on the air with James McCanney. Where are you, please?
 
-[01:55:50] Caller 9:  
-Hi, my name is Meckham in Winnipeg.
+[01:55:50] Caller 9 (Mick):  
+Hi, my name is Mick. I'm in Winnipeg.
 
 [01:55:52] Art Bell:  
 All right, welcome.
 
-[01:55:53] Caller 9:  
+[01:55:53] Caller 9 (Mick):  
 Thanks for having me out. My question is for your guest, James.
 
 [01:55:56] James McCanney:  
 Hello.
 
-[01:55:57] Caller 9:  
+[01:55:57] Caller 9 (Mick):  
 Hi, James. Earlier in the show, you were talking about the or NASA importing a massive drill bit to supposedly drill out a bunker to protect them in case a comet hit.
 
 [01:56:08] Art Bell:  
@@ -1700,13 +1700,13 @@ Who's talking about the drill bit?
 [01:56:10] James McCanney:  
 The drill bit for tunnel drilling, and they they put a big rotary machine behind this, and they just tunneled through the ground, so they make long tunnels, and this one was an extra large one.
 
-[01:56:21] Caller 9:  
+[01:56:21] Caller 9 (Mick):  
 Okay, I understand that, and that reminded me of a movie I saw called Armageddon. Oh
 
 [01:56:27] James McCanney:  
 Yes,
 
-[01:56:28] Caller 9:  
+[01:56:28] Caller 9 (Mick):  
 Where a comet was coming, and and they had this idea of sending these guys out to drill big holes in in the meteor, and then like put some nukes in there and blow it up. And I was just wondering, is that even possible? Like if they had a big enough spaceship to get that bit out there.
 
 [01:56:44] Art Bell:  
