@@ -1174,7 +1174,7 @@ I know, but we were you were talking about dreams the other night, and I just co
 [01:56:34] Caller 12 (Danielle):  
 Well, you're number one on my phone, honey.
 
-[01:56:36] Unknown Speaker 6:  
+[01:56:36] Unknown Speaker 2:  
 Yes.
 
 [01:56:36] Caller 12 (Danielle):  
@@ -1258,7 +1258,7 @@ I gotta go. You can't mess with that girl, can you? I thought I could put her in
 [01:58:05] Caller 13 (Sam):  
 Yes.
 
-[01:58:06] Unknown Speaker 8:  
+[01:58:06] Unknown Speaker 3:  
 Hi.
 
 [01:58:07] Caller 13 (Sam):  
@@ -1866,7 +1866,7 @@ Well, it was Dr. Horowitz. He was referring to Dr. Horowitz, who was a guest.
 [02:34:59] Art Bell:  
 Huh. But I think the news on the CDC was later than that book, so he was referring to something he had heard.
 
-[02:35:05] Unknown Speaker 12:  
+[02:35:05] Unknown Speaker 4:  
 Huh.
 
 [02:35:06] Art Bell:  
@@ -2007,7 +2007,7 @@ Who is Mr. Watson?
 [02:39:59] Caller 26 (Ethan):  
 Well, that was the author. Supernature was the name of the book that came out like 20 years or so ago. I had I lost track of it. It mentions all sorts of things like Kirlian photography and all that.
 
-[02:40:10] Unknown Speaker 13:  
+[02:40:10] Unknown Speaker 5:  
 Uh huh.
 
 [02:40:10] Caller 26 (Ethan):  

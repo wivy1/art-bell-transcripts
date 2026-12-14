@@ -2005,7 +2005,7 @@ Ah, you know, it's exciting to me. I just love that that punctuation in history 
 [02:05:15] Art Bell:  
 They warned me. East of the Rockies, you're on the air with George Carlin. Good morning.
 
-[02:05:19] Unknown Speaker 7:  
+[02:05:19] Unknown Speaker 6:  
 Hello. Hello.
 
 [02:05:21] George Carlin:  
@@ -2038,7 +2038,7 @@ Just picked him off.
 [02:05:33] Art Bell:  
 That's right. West of the Rockies, you're on the air with George Carlin and Art Bell.
 
-[02:05:37] Unknown Speaker 8:  
+[02:05:37] Unknown Speaker 7:  
 Oh yeah.
 
 [02:05:37] Caller 9 (Mac):  
@@ -2062,7 +2062,7 @@ Right. That's right. Yes, that is right.
 [02:06:23] George Carlin:  
 Well, the thing about words is that they're arbitrary designations, and they freeze meaning. They don't allow for nuance or any sort of spectrum, and that's one of the difficulties and limitations of language. And then when you add religious superstition and fear, guilt, and shame of the human body, this is what religion has done to us in this area of obscenity. It has taken the human body, its functions concerning sex, and and as it happens, excretory procedures, and and assigned to it an evil, a bad attitude. I'm sorry, I'm not being too articulate about it.
 
-[02:06:59] Unknown Speaker 9:  
+[02:06:59] Unknown Speaker 8:  
 Yes,
 
 [02:06:59] Art Bell:  
@@ -2134,7 +2134,7 @@ Well, there is erosion. I mean, Newsweek would not have even put that much in th
 [02:09:43] Art Bell:  
 Well, you're very good at behaving yourself, aren't you? In other words, you can either be George, the HBO George, or the record album George, or you can be the George under control. Even doing stuff for kids, you do some stuff.
 
-[02:09:57] Unknown Speaker 10:  
+[02:09:57] Unknown Speaker 9:  
 No,
 
 [02:09:57] George Carlin:  
@@ -2431,7 +2431,7 @@ Think so?
 [02:29:42] Caller 11:  
 Oh yeah.
 
-[02:29:42] Unknown Speaker 11:  
+[02:29:42] Unknown Speaker 10:  
 What
 
 [02:29:43] Art Bell:  

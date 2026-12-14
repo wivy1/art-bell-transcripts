@@ -1521,16 +1521,16 @@ We don’t do numbers.
 [01:42:32] Art Bell:  
 No, no. All right. Thank you very much. No, we're not doing any personal readings, sir.
 
-[01:42:37] Unknown Speaker 36:  
+[01:42:37] Unknown Speaker 33:  
 Thank you though.
 
 [01:42:39] Art Bell:  
 There are are there lucky numbers though? Generally,
 
-[01:42:41] Unknown Speaker 37:  
+[01:42:41] Unknown Speaker 34:  
 Well,
 
-[01:42:41] Unknown Speaker 33:  
+[01:42:41] Unknown Speaker 35:  
 We don't deal with numbers. We kind of feel like it's. our psychic gift is a gift that's used more for spiritual reasons and prophecy. And if you use it for gambling purposes, then we feel you could lose the gift. It's kind of a misuse of the of the power.
 
 [01:43:00] Art Bell:  
@@ -1542,13 +1542,13 @@ Is Daniel Pesel. Daniel, quick questions. First is, what are you? You're practic
 [01:43:24] Art Bell:  
 All right, the practicing of the craft.
 
-[01:43:27] Unknown Speaker 38:  
+[01:43:27] Unknown Speaker 36:  
 You're talking about Wicca or witchcraft?
 
 [01:43:28] Art Bell:  
 Yes, that's what he's talking about.
 
-[01:43:30] Unknown Speaker 38:  
+[01:43:30] Unknown Speaker 36:  
 Well, I I don't know much about witchcraft. I personally have nothing against white magic. It doesn't interfere necessarily with the Buddhist practice. We we feel that there's no way that you can create harm through practicing Buddhism at all. So I don't see that practicing witchcraft is harmful unless it's black magic or something.
 
 [01:43:57] Art Bell:  
@@ -1563,13 +1563,13 @@ Hi, Keith.
 [01:44:05] Caller 16 (Keith):  
 Hi. I was wondering if they knew who brought down TWA Flight 800, and if we'll have alien contact in the future.
 
-[01:44:11] Unknown Speaker 39:  
+[01:44:11] Unknown Speaker 37:  
 Oh, that's a great question.
 
 [01:44:13] Art Bell:  
 Actually, yeah. Okay. First of all, TWA eight hundred. Any thoughts on that
 
-[01:44:20] Unknown Speaker 40:  
+[01:44:20] Unknown Speaker 38:  
 One? Well, we had a client on that flight, and and actually, we felt that there was a bomb very distinctly involved in that flight. And we, you know, for some reason, they're keeping it a secret. But but it's they have to know.
 
 They have to know. And and it's interesting because I say we had a client on the flight, and she communicated to us after it crashed because we're mediums. So she told us what happened.
@@ -1577,13 +1577,13 @@ They have to know. And and it's interesting because I say we had a client on the
 [01:44:50] Art Bell:  
 And you know, it's funny because TWA eight hundred aside, I've done a lot of programs on that. This latest crash seems to be thrust reverser problems. It really does look that way. TWA now. TWA, I'm wrong. CNN actually is now reporting that one of the flight crew reported one of the trouble with one of the thrust reversers in Los Angeles,
 
-[01:45:21] Unknown Speaker 41:  
+[01:45:21] Unknown Speaker 39:  
 Right?
 
 [01:45:21] Art Bell:  
 Which is pretty suspect, frankly. But I have another source that's telling me that it was a bomb.
 
-[01:45:29] Unknown Speaker 42:  
+[01:45:29] Unknown Speaker 40:  
 Huh.
 
 [01:45:31] Art Bell:  
@@ -1604,16 +1604,16 @@ All right. Actually, that question winds into the other question the person aske
 [01:46:12] Art Bell:  
 So really, they are sort of one and the same. What do you all have to say about ET contact? Will it be made?
 
-[01:46:19] Unknown Speaker 43:  
+[01:46:19] Unknown Speaker 41:  
 Oh yes. Oh definitely. There will be a great deal of ET contact in the year 2012. We're feeling a great deal of communication at that point. We. I also feel that the Roswell issue will be made more plain around that time, around the same time, 2012, 2013. Right. Not sooner. I'm not seeing the government coming forth and being honest before that time.
 
 [01:46:48] Art Bell:  
 Huh. All right. Ladies, hold on for just one second. I think that I've got a, I've got something or another that I've got to accomplish here, or do I? Let me see. Did I do this? I don't know. It's a good question. I think not. So I think I better do it right now. We'll be right back.
 
-[01:47:19] Unknown Speaker 44:  
+[01:47:19] Unknown Speaker 42:  
 John, I've been thinking.
 
-[01:47:21] Unknown Speaker 45:  
+[01:47:21] Unknown Speaker 43:  
 Really? Well, don't hurt yourself, Tulip.
 
 [01:47:49] Art Bell:  
@@ -1637,37 +1637,37 @@ Missouri?
 [01:48:16] Caller 18 (Tyrone):  
 Yeah, they. Well, it's predicted a while back, and then now there's started talk again.
 
-[01:48:22] Unknown Speaker 47:  
+[01:48:22] Unknown Speaker 44:  
 I don't see it. I don't see it.
 
 [01:48:24] Caller 18 (Tyrone):  
 All right. I was just wondering. They started talking about it again, so.
 
-[01:48:28] Unknown Speaker 48:  
+[01:48:28] Unknown Speaker 45:  
 Who are you listening to?
 
-[01:48:30] Unknown Speaker 49:  
+[01:48:30] Unknown Speaker 46:  
 Huh?
 
-[01:48:30] Unknown Speaker 48:  
+[01:48:30] Unknown Speaker 45:  
 Who's talking about it?
 
 [01:48:31] Caller 18 (Tyrone):  
 Actually, the news around here started it again. Really?
 
-[01:48:34] Unknown Speaker 47:  
+[01:48:34] Unknown Speaker 44:  
 Yeah. Yeah, I don't believe it.
 
 [01:48:36] Caller 18 (Tyrone):  
 Yeah, they started saying, " Well, there's minor tremors and all of this," and talking like there's going to be a major earthquake again. Are they really? Yeah, one, not again, but you know, one coming.
 
-[01:48:49] Unknown Speaker 47:  
+[01:48:49] Unknown Speaker 44:  
 I don't. I don't even think there's a major fault there, is there?
 
 [01:48:52] Caller 18 (Tyrone):  
 Actually, we have one just south of us. I can't remember the name of it.
 
-[01:48:57] Unknown Speaker 47:  
+[01:48:57] Unknown Speaker 44:  
 Uh huh.
 
 [01:48:58] Caller 18 (Tyrone):  
@@ -1691,13 +1691,13 @@ So that's probably why I was kind of concerned when they started talking about i
 [01:49:21] Art Bell:  
 Of course. All right, sir. Thank you. Hey, you have a good day. Take care, and I guess you can rest easily. The Jamison twins are here. psychic twins. Does that surprise you? It does not me. We're talking about what's coming soon and in the near term. I'm Art Bell, and we're doing what this song talks about. We're running in the night.
 
-[01:50:01] Unknown Speaker 50:  
+[01:50:01] Unknown Speaker 47:  
 From the neons turned the dark today, we're too hot to sleep. get out before the magic got away. We were lost in the night, hiding in the shadows. Touch you and I. I realize the best part of love is the thinnest lies. Then it don't count for much, but I'm not letting go. I believe there's too much to believe in. So lift your eyes if you feel you can. Reach for a star and I'll show you a plan. I figured it out. What I needed was someone to show me.
 
-[01:51:21] Unknown Speaker 51:  
+[01:51:21] Unknown Speaker 48:  
 You know you can't fool me. I've been loving you too long. It started
 
-[01:51:25] Unknown Speaker 50:  
+[01:51:25] Unknown Speaker 47:  
 So easy. You want to carry on. Lost
 
 [01:52:25] Art Bell:  
@@ -1706,7 +1706,7 @@ You're getting a nice little peek into the future. The Jamison twins Linda Jamis
 [01:54:03] Art Bell:  
 All right, going into a final segment now with the psychic twins, the Jamison sisters, Terry and Linda, and here they are once again. Ladies, are you ready?
 
-[01:54:14] Unknown Speaker 47:  
+[01:54:14] Unknown Speaker 44:  
 Yes, yes, we are.
 
 [01:54:15] Art Bell:  
@@ -1727,19 +1727,19 @@ Hi Jane.
 [01:54:25] Caller 19 (Jane):  
 Hi Art. Hi twins.
 
-[01:54:26] Unknown Speaker 52:  
+[01:54:26] Unknown Speaker 49:  
 Hi Jane.
 
 [01:54:26] Caller 19 (Jane):  
 I have a question concerning the West Nile-like virus. If you know what it is and what will happen with it,
 
-[01:54:37] Unknown Speaker 53:  
+[01:54:37] Unknown Speaker 50:  
 The one in New York.
 
 [01:54:38] Caller 19 (Jane):  
 Yes.
 
-[01:54:39] Unknown Speaker 53:  
+[01:54:39] Unknown Speaker 50:  
 Okay. What's your question? What's going to happen with it?
 
 [01:54:42] Caller 19 (Jane):  
@@ -1748,25 +1748,25 @@ Well, what? No one quite knows where it came from and what it is. They're callin
 [01:54:52] Art Bell:  
 Apparently it's modified in some way from the original West Nile virus, and they're all wondering what, where it's from, and where it's going. I guess.
 
-[01:55:00] Unknown Speaker 54:  
+[01:55:00] Unknown Speaker 51:  
 Mhm.
 
 [01:55:01] Art Bell:  
 Okay, ladies.
 
-[01:55:02] Unknown Speaker 53:  
+[01:55:02] Unknown Speaker 50:  
 Wow. Let me ask.
 
 [01:55:04] Art Bell:  
 We're getting a lot of those kinds of things-new diseases popping up, things in the environment that we've never seen before, and we don't much like seeing. What do you see on this?
 
-[01:55:15] Unknown Speaker 53:  
+[01:55:15] Unknown Speaker 50:  
 Yeah, we're seeing a lot more mutations in terms of viruses going on in the next couple decades, especially. I feel like this one will be under
 
-[01:55:24] Unknown Speaker 55:  
+[01:55:24] Unknown Speaker 52:  
 Control in about six, seven months.
 
-[01:55:26] Unknown Speaker 53:  
+[01:55:26] Unknown Speaker 50:  
 Yeah. Even sooner, I see, and I really don't think there are any new illnesses. I think that everything has been around forever, and it just kind of keeps popping up in different forms. But I don't think it's going to get out of hand, and I don't see germ warfare involved with this particular one.
 
 [01:55:46] Art Bell:  
@@ -1775,7 +1775,7 @@ All right, good. That's good to hear. Wildcard line, you're on the air with the 
 [01:55:52] Caller 20 (Mike):  
 Good morning, Art, Linda, and Terry.
 
-[01:55:54] Unknown Speaker 56:  
+[01:55:54] Unknown Speaker 53:  
 Morning, morning.
 
 [01:55:55] Caller 20 (Mike):  
@@ -1814,10 +1814,10 @@ I would definitely put meditation, some kind of meditation, first on your list. 
 [01:57:49] Jamison twin 2:  
 Yes. Daily meditation and prayer for groundedness and protection, psychic protection.
 
-[01:57:55] Unknown Speaker 58:  
+[01:57:55] Unknown Speaker 54:  
 And really ask your guides to help you stay centered. This is a young soul country, by the way. It's a young soul planet, actually.
 
-[01:58:04] Unknown Speaker 57:  
+[01:58:04] Unknown Speaker 55:  
 Very few old souls actually reside on our planet.
 
 [01:58:09] Art Bell:  
@@ -1852,43 +1852,43 @@ Okay, now much better.
 [01:58:30] Caller 22 (Nadine):  
 Okay, well I practice Buddhism too. I'm an SGI member as well. Yay! Up here, yeah.
 
-[01:58:35] Unknown Speaker 59:  
+[01:58:35] Unknown Speaker 56:  
 Great.
 
 [01:58:35] Caller 22 (Nadine):  
 And I wanted to ask you. About ten years ago, I used to go to a psychic in Colorado Springs, and she kept talking about world teachers, and one in particular that she would mention was Maitreya, saying that he would return. And she didn't really delve into it that much, but I just heard something on the radio today. I've been hearing things a little bit now, coming out talking about this Maitreya returning, being one, just one of the world teachers, one of many teachers. Oh,
 
-[01:59:01] Unknown Speaker 60:  
+[01:59:01] Unknown Speaker 57:  
 Huh.
 
 [01:59:02] Caller 22 (Nadine):  
 Do you know anything on that?
 
-[01:59:03] Unknown Speaker 60:  
+[01:59:03] Unknown Speaker 57:  
 I have not heard a thing about that. I psychically am feeling that that he won't, but that's just what I'm getting right now. Okay. There's a lot of talk about the second coming of Christ and the Antichrist and all this, and we feel that the Antichrist and the Antichrist will actually take form of six in six different bodies.
 
 [01:59:25] Caller 22 (Nadine):  
 Oh, really?
 
-[01:59:26] Unknown Speaker 60:  
+[01:59:26] Unknown Speaker 57:  
 Six different human beings. Huh? Yeah, within the next say eighty, eighty-five years.
 
 [01:59:31] Caller 22 (Nadine):  
 Wow.
 
-[01:59:32] Unknown Speaker 60:  
+[01:59:32] Unknown Speaker 57:  
 We'll see evidence of that, but it will not be a single individual as such. Somebody we would recognize as a Jesus
 
 [01:59:39] Caller 22 (Nadine):  
 Entity. Yeah.
 
-[01:59:39] Unknown Speaker 60:  
+[01:59:39] Unknown Speaker 57:  
 But the Maitreya thing-curious about that. I've never heard that of you, Art. Art.
 
 [01:59:47] Art Bell:  
 Yeah.
 
-[01:59:47] Unknown Speaker 60:  
+[01:59:47] Unknown Speaker 57:  
 Oh, have you heard of the Maitreya thing?
 
 [01:59:49] Art Bell:  
@@ -1897,7 +1897,7 @@ Yes, I've heard of it, of course, but I don't know.
 [01:59:55] Caller 22 (Nadine):  
 Yeah, I was just curious if you had heard anything about that at all.
 
-[01:59:59] Unknown Speaker 60:  
+[01:59:59] Unknown Speaker 57:  
 Yeah, no, I I don't really see that as being a prominent occurrence in this coming millennium.
 
 [02:00:05] Art Bell:  
@@ -1914,7 +1914,7 @@ Is. He just woke up.
 [02:00:10] Art Bell:  
 All Right, thank you very much.
 
-[02:00:11] Unknown Speaker 61:  
+[02:00:11] Unknown Speaker 58:  
 Very noisy.
 
 [02:00:14] Art Bell:  
@@ -1929,28 +1929,28 @@ Hi, Doug.
 [02:00:20] Caller 23 (Doug):  
 Yeah, I was wondering if there'd be a disarmament of America.
 
-[02:00:23] Unknown Speaker 62:  
+[02:00:23] Unknown Speaker 59:  
 Anytime.
 
-[02:00:23] Unknown Speaker 63:  
+[02:00:23] Unknown Speaker 60:  
 What's the question?
 
 [02:00:24] Art Bell:  
 He's wondering whether America is going to disarm.
 
-[02:00:32] Unknown Speaker 64:  
+[02:00:32] Unknown Speaker 61:  
 Yes, but not for many many decades. Maybe five decades.
 
 [02:00:39] Art Bell:  
 Five decades.
 
-[02:00:40] Unknown Speaker 64:  
+[02:00:40] Unknown Speaker 61:  
 Six decades exactly.
 
 [02:00:41] Art Bell:  
 So most of us will not see it in our lifetime.
 
-[02:00:44] Unknown Speaker 64:  
+[02:00:44] Unknown Speaker 61:  
 That's right.
 
 [02:00:46] Art Bell:  
@@ -1968,19 +1968,19 @@ First of all, the default down by St. Louis is called the New Madrid Fault. You 
 [02:00:59] Art Bell:  
 People say New Madrid.
 
-[02:01:00] Unknown Speaker 65:  
+[02:01:00] Unknown Speaker 62:  
 Yeah.
 
 [02:01:01] Caller 24 (Mike):  
 And next, secondly, what I was concerned with is any tips on how to how to get into an astral travel state and to talk to my guides and higher ups.
 
-[02:01:13] Unknown Speaker 66:  
+[02:01:13] Unknown Speaker 63:  
 I'm not an astral travel person, but I know that there are books written on that. And yeah, I don't specifically.
 
 [02:01:21] Caller 24 (Mike):  
 Or any other tips for accessing your guides?
 
-[02:01:26] Unknown Speaker 66:  
+[02:01:26] Unknown Speaker 63:  
 Hello, connecting with guides. Did you say?
 
 [02:01:29] Art Bell:  
@@ -1998,13 +1998,13 @@ Your guides.
 [02:01:36] Art Bell:  
 Yes.
 
-[02:01:36] Unknown Speaker 66:  
+[02:01:36] Unknown Speaker 63:  
 The best way that I know is to just practice going into a very quiet meditative state and and just dialoguing and make get in the habit of asking questions and eventually you'll start sensing answers or hearing them as thoughts. And that's the best way-just practicing.
 
-[02:01:57] Unknown Speaker 67:  
+[02:01:57] Unknown Speaker 64:  
 Ask for clarity on your mission, Mike, and ask for specifics as
 
-[02:02:02] Unknown Speaker 66:  
+[02:02:02] Unknown Speaker 63:  
 To the direction you should be on or be taking in the near future, and specifics as to where you should be placed. And you will receive help. It's inevitable.
 
 [02:02:12] Art Bell:  
@@ -2019,7 +2019,7 @@ Okay.
 [02:02:26] Caller 25 (Jim):  
 I have a question, but I have something about the Miami Circle. Would they have any information about that? But let me say first, Art. I don't know if you know that just about 12, 14 hours ago, the state scientists have authenticated it to be 2,000 years old.
 
-[02:02:42] Unknown Speaker 68:  
+[02:02:42] Unknown Speaker 65:  
 Well,
 
 [02:02:42] Art Bell:  
@@ -2031,13 +2031,13 @@ Right. Well, and then they say that by today it will go beyond that even.
 [02:02:53] Art Bell:  
 Yep, that's right. No, I'm well aware of that. Thank you. And that's a new report out today, but it's sort of a reaffirmation of an old report. Do you gals know what the Miami Circle is?
 
-[02:03:02] Unknown Speaker 69:  
+[02:03:02] Unknown Speaker 66:  
 No, no, I'm sorry.
 
 [02:03:03] Art Bell:  
 It's an ancient artifact that was found on land that was destined to be developed into some modern something or another, and they've stopped construction on it. So it's something that you might take a look at when you get a chance.
 
-[02:03:20] Unknown Speaker 69:  
+[02:03:20] Unknown Speaker 66:  
 Okay.
 
 [02:03:21] Art Bell:  
@@ -2055,40 +2055,40 @@ Okay. I just wanted to say I'd like them to generalize a little more on the upco
 [02:03:45] Art Bell:  
 That, and you'd like to check it twice. All right, the upcoming disasters that you've chronicled.
 
-[02:03:52] Unknown Speaker 70:  
+[02:03:52] Unknown Speaker 67:  
 Okay, just briefly. Talking, are you talking about natural disasters?
 
 [02:03:58] Art Bell:  
 Well, natural and unnatural.
 
-[02:04:00] Unknown Speaker 70:  
+[02:04:00] Unknown Speaker 67:  
 And unnatural. Okay, yeah, we're seeing a lot of natural disasters in terms of earthquakes and hurricanes, blizzards and earthquakes coming up, especially within the next ten to twelve years. A lot of activity like that because of the global warming. We are seeing various terrorist attacks on federal government, excuse me, federal buildings. Yeah, particularly South Carolina or Georgia,
 
 [02:04:30] Art Bell:  
 Really,
 
-[02:04:30] Unknown Speaker 70:  
+[02:04:30] Unknown Speaker 67:  
 By July 2002, and also the New York Trade Center, the World Trade Center, in 2002,
 
 [02:04:38] Art Bell:  
 Really,
 
-[02:04:39] Unknown Speaker 70:  
+[02:04:39] Unknown Speaker 67:  
 With something with a terrorist attack, and yeah, so that we've seen school shootings, December 99 in Washington, Detroit in May 2001, Texas in about six months, where six will die. Yeah. Also Houston, school shootings in Houston, Tennessee, Alabama, in 2002, Alabama, Boston, and Omaha. We're also seeing Nebraska, Nebraska in seven years. Sorry.
 
 [02:05:11] Art Bell:  
 So you're seeing a lot of that, I'm afraid.
 
-[02:05:12] Unknown Speaker 71:  
+[02:05:12] Unknown Speaker 68:  
 Yes,
 
-[02:05:13] Unknown Speaker 70:  
+[02:05:13] Unknown Speaker 67:  
 Yeah, yeah. Tremendous amount of activity with the school shootings, school violence. There's an assassination attempt in 2004 or six, and again 2017 or 18. A very high likelihood of endangerment to the president, but I don't feel it'll be successful.
 
 [02:05:36] Art Bell:  
 Okay. You know, many times after something like this is said, I get a visit from the Secret Service, and I have to always go back and say, " Look, we were dealing with prophecy, somebody who had visions or whatever," and they go and they check it out and they say, " Thank you very much," but inevitably get them get a visit.
 
-[02:05:56] Unknown Speaker 70:  
+[02:05:56] Unknown Speaker 67:  
 So they can get you in trouble.
 
 [02:05:58] Art Bell:  
@@ -2139,13 +2139,13 @@ That'll get it to me.
 [02:06:46] Caller 27 (Marty):  
 Yeah, it's really interesting.
 
-[02:06:47] Unknown Speaker 72:  
+[02:06:47] Unknown Speaker 69:  
 Okay.
 
 [02:06:48] Caller 27 (Marty):  
 And also for the twins, what do you foresee happening May third of two thousand when seven planets line up in the sign of of Taurus?
 
-[02:06:58] Unknown Speaker 73:  
+[02:06:58] Unknown Speaker 70:  
 Okay, good question. Around
 
 [02:07:00] Caller 27 (Marty):  
@@ -2157,13 +2157,13 @@ Huh.
 [02:07:09] Caller 27 (Marty):  
 May third is a powerful day,
 
-[02:07:12] Unknown Speaker 73:  
+[02:07:12] Unknown Speaker 70:  
 Astrologically. I understand, and that is going to create tumult on this planet.
 
 [02:07:17] Art Bell:  
 Well, I thought it was May fifth actually. I think it's May fifth of two thousand when all the planets align.
 
-[02:07:24] Unknown Speaker 73:  
+[02:07:24] Unknown Speaker 70:  
 Marty. Oh well.
 
 [02:07:26] Art Bell:  
@@ -2187,94 +2187,94 @@ KOGO, yes.
 [02:07:45] Caller 28:  
 KOGO Radio. I'm really enjoying the program. I just wanted to see how the ladies felt about a couple of issues. I'll just give them all three out.
 
-[02:07:55] Unknown Speaker 74:  
+[02:07:55] Unknown Speaker 71:  
 Just a tiny bit louder, please.
 
 [02:07:57] Caller 28:  
 Yeah. Sure. I can just go ahead. I just wanted to get your opinion on a few things, and one was if you, what your feelings were about the John Bonnet murder.
 
-[02:08:08] Unknown Speaker 75:  
+[02:08:08] Unknown Speaker 72:  
 I was waiting for that question.
 
 [02:08:10] Caller 28:  
 And the next one. Well, hold it. Okay. One at a time.
 
-[02:08:15] Unknown Speaker 75:  
+[02:08:15] Unknown Speaker 72:  
 Yeah, one at a time. Well, we definitely saw the parents being involved. Yes. From the very beginning.
 
 [02:08:23] Caller 28:  
 Wow. Okay. And the next.
 
-[02:08:24] Unknown Speaker 75:  
+[02:08:24] Unknown Speaker 72:  
 We don't feel they'll be convicted, however.
 
 [02:08:27] Caller 28:  
 Yeah, that's kind of what I think too. The next one was, what? What do you think about the Egyptian pyramids and what they actually meant?
 
-[02:08:36] Unknown Speaker 75:  
+[02:08:36] Unknown Speaker 72:  
 Oh wow, that's pretty deep.
 
 [02:08:38] Art Bell:  
 Yes, it is.
 
-[02:08:41] Unknown Speaker 75:  
+[02:08:41] Unknown Speaker 72:  
 They were supposedly built by aliens, I believe, extraterrestrial energy in part. I mean, guided it.
 
 [02:08:50] Art Bell:  
 Oh. Well, that that may be. We know the Egyptians certainly had a hand in building it because.
 
-[02:08:56] Unknown Speaker 75:  
+[02:08:56] Unknown Speaker 72:  
 Oh yes.
 
 [02:08:56] Art Bell:  
 I've been to the graves of those who built it.
 
-[02:08:59] Unknown Speaker 75:  
+[02:08:59] Unknown Speaker 72:  
 Oh yes, Egyptians actually did, but there was ET guidance.
 
 [02:09:02] Art Bell:  
 Well, there was some kind of guidance because they could not have raised those stones. There's no way. Even the Egyptologists, the most conservative of them, say they don't have the slightest idea of how that was done. So you're saying there was intervention?
 
-[02:09:18] Unknown Speaker 75:  
+[02:09:18] Unknown Speaker 72:  
 Oh yes, yes, absolutely, absolutely.
 
 [02:09:20] Art Bell:  
 All right. Listen, ladies, it has been wonderful.
 
-[02:09:23] Unknown Speaker 75:  
+[02:09:23] Unknown Speaker 72:  
 Been a joy.
 
 [02:09:23] Art Bell:  
 I want to give your number out, and it's good until what? Ten o'clock Pacific time.
 
-[02:09:28] Unknown Speaker 75:  
+[02:09:28] Unknown Speaker 72:  
 10 p.m. Oh yeah.
 
 [02:09:29] Art Bell:  
 All right. Is area code three two three five one two five four two four? That's three two three five one two five four two four. Do you ladies have any plans to get on the internet?
 
-[02:09:44] Unknown Speaker 75:  
+[02:09:44] Unknown Speaker 72:  
 We we've been on and off a couple times. We just we're still getting the website to get back on. When we have the web number, we will give it to you. The web
 
 [02:09:54] Art Bell:  
 Address.
 
-[02:09:55] Unknown Speaker 75:  
+[02:09:55] Unknown Speaker 72:  
 Address. Yes. We will give it to you, Art.
 
 [02:09:57] Art Bell:  
 So it is coming back then.
 
-[02:09:58] Unknown Speaker 75:  
+[02:09:58] Unknown Speaker 72:  
 Yes. In about a week.
 
 [02:10:00] Art Bell:  
 All right. Listen, if you suddenly pick up anything that is really going to happen in the very near term, right? I, you've got my number, and I sure would appreciate a call.
 
-[02:10:10] Unknown Speaker 75:  
+[02:10:10] Unknown Speaker 72:  
 Okay, we'll call you.
 
-[02:10:11] Unknown Speaker 76:  
+[02:10:11] Unknown Speaker 73:  
 You'll be the first one.
 
 [02:10:12] Art Bell:  
@@ -2396,7 +2396,7 @@ No, they're not.
 
 They're not remote viewers.
 
-[02:20:29] Unknown Speaker 54:  
+[02:20:29] Unknown Speaker 51:  
 Not remote viewers.
 
 [02:20:30] Art Bell:  
@@ -2417,7 +2417,7 @@ Do you call cold?
 [02:20:49] Caller 31 (Steve):  
 Well, it's down below sixty degrees.
 
-[02:20:52] Unknown Speaker 77:  
+[02:20:52] Unknown Speaker 74:  
 Okay.
 
 [02:20:53] Art Bell:  
@@ -2528,7 +2528,7 @@ Mm-hmm.
 [02:24:33] Caller 33 (Joe):  
 Anyways, and it just these things. Cause these groups kind of disguise themselves as just self-help seminar kind of things.
 
-[02:24:38] Unknown Speaker 78:  
+[02:24:38] Unknown Speaker 75:  
 Mm-hmm.
 
 [02:24:39] Caller 33 (Joe):  
@@ -2558,7 +2558,7 @@ I would say it more accurately belongs in Current Affairs.
 [02:25:10] Caller 33 (Joe):  
 Yeah, and you know what? After the next time I checked, about three of the copies were gone.
 
-[02:25:15] Unknown Speaker 78:  
+[02:25:15] Unknown Speaker 75:  
 Huh.
 
 [02:25:15] Caller 33 (Joe):  
@@ -2588,7 +2588,7 @@ Really?
 [02:26:43] Caller 34 (Ben):  
 Yeah. It used to be a lot higher, and also along with that, we you now that that this initiative passed, you can't the state can't raise taxes or increase taxes or come up with new taxes without a popular vote.
 
-[02:27:00] Unknown Speaker 79:  
+[02:27:00] Unknown Speaker 76:  
 Gotcha.
 
 [02:27:01] Caller 34 (Ben):  

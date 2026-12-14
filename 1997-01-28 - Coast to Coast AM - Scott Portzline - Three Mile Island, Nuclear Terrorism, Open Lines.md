@@ -1482,7 +1482,7 @@ Chupacabra? Oh, you mean the, the scream or whatever it was? Ah, no, that isn't 
 [02:13:01] Caller 27:  
 Hi, this is Chicken over here, the beach Delaware. Yes, sir. I used to live in Wilmington, Delaware, which is not too far from the artificial island plan, which sticks pretty much out into the Delaware River. Right. I always thought it would be so easy for somebody to just go up the Delaware River with, say, a small rocket and blow up Artificial Island. Yeah. Wipe out everything from Philly to, say, Cape May. I know.
 
-[02:13:31] Unknown Speaker 11:  
+[02:13:31] Unknown Speaker 9:  
 Because it wouldn't just be the wind that took the radiation with the water. The
 
 [02:13:35] Caller 27:  
@@ -1557,7 +1557,7 @@ Yeah, they really are.
 [02:17:14] Caller 30:  
 Well, listen. When you log onto a chat room, how do people not troll you?
 
-[02:17:19] Unknown Speaker 12:  
+[02:17:19] Unknown Speaker 10:  
 Well,
 
 [02:17:20] Art Bell:  
@@ -1581,7 +1581,7 @@ Well, because they can't make money that way.
 [02:17:47] Caller 30:  
 Make up what they can make money.
 
-[02:17:49] Unknown Speaker 13:  
+[02:17:49] Unknown Speaker 11:  
 There,
 
 [02:17:50] Art Bell:  
@@ -1665,7 +1665,7 @@ Yes, and on that show they showed an actual photograph that was taken at the mom
 [02:20:48] Art Bell:  
 Upward from the body. They also referenced, I believe, the report that I've got up on the web page. Yes, they did. They they mentioned that extensively and use that right and use that as the basis of what they did. I would very much like to see that, and somebody out there somewhere has it. There's one gentleman who had it in Super VHS or whatever it is, which is not compatible with normal VHS, unfortunately. But I'm sure we'll get a copy.
 
-[02:21:17] Unknown Speaker 14:  
+[02:21:17] Unknown Speaker 12:  
 You're
 
 [02:21:19] Art Bell:  
@@ -1788,7 +1788,7 @@ We got a bad
 [02:30:15] Art Bell:  
 Wire.
 
-[02:30:16] Unknown Speaker 17:  
+[02:30:16] Unknown Speaker 13:  
 All right, that's better. Go
 
 [02:30:16] Caller 9 (Jim):  
@@ -1797,7 +1797,7 @@ Ahead. Yeah, you were talking about toxic waste being released into the atmosphe
 [02:30:50] Art Bell:  
 Price. I'll go, sir. I'll go further than that with you. Listen on the air. In a lot of areas of the country, what we have always known as the mafia, organized crime, has moved from the traditional areas that organized crime was in to the waste and toxic waste disposal business. A lot of you listening know that I'm right. And what do you suppose people in organized crime would do with toxic waste. You think they would dispose of it in a proper manner?
 
-[02:31:45] Unknown Speaker 18:  
+[02:31:45] Unknown Speaker 14:  
 Right.
 
 [02:31:46] Art Bell:  

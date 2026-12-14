@@ -300,28 +300,28 @@ This is CBC.
 [00:53:48] Heather Fraley:  
 USA Radio Network News. This is Heather Fraley. Since 1993, Israel has handed over much of the Gaza Strip and parts of the West Bank to Yasser Arafat's Palestinian Authority. Now Israel says it will re-enter those areas if necessary to seize terrorists. The crackdown is in response to Wednesday's double suicide bombings that killed 13 innocent people. The death toll was the highest in an attack since Prime Minister Benjamin Netanyahu won election last year. An aide to Netanyahu says the prime minister is hoping to save the peace process by a 180 degree change. The House plans to debate and vote on a tax cutting plan Thursday. They gave the balanced budget deal overwhelming approval on Wednesday. Budget Committee Chairman John Kasich of Ohio proudly called the package a triumph of cooperation.
 
-[00:54:33] Unknown Speaker 3:  
+[00:54:33] Unknown Speaker 2:  
 The message here today is that people working together with a great goal in mind, they can be successful, and that this House works.
 
-[00:54:45] Unknown Speaker 2:  
+[00:54:45] Unknown Speaker 3:  
 Is trying to wrap up work on the plan to balance the budget and cut taxes before they begin a month-long vacation Friday. Evacuations continue through the eastern plains of Colorado Wednesday after storms brought flooding in Sterling. Police Corporal Jim Coody says they're starting to tell people to move to higher ground.
 
 [00:55:01] Unknown Speaker 4:  
 We're advising everybody that's in danger to move west. Some people are willing to go. Most are. Some aren't.
 
-[00:55:11] Unknown Speaker 2:  
+[00:55:11] Unknown Speaker 3:  
 You're listening to USA Radio News.
 
-[00:56:14] Unknown Speaker 2:  
+[00:56:14] Unknown Speaker 3:  
 Prosecutors have charged Columbia HCA officials with cheating Medicare in an indictment unsealed Wednesday. USA's John Becker reports.
 
 [00:56:23] Unknown Speaker 5:  
 Two regional Columbia officials and one headquarters executive each face charges of conspiracy and making false statements. The fraud indictment marks phase one of the government's sweeping investigation of Medicare and Medicaid overbilling. The first criminal defendants were named within two weeks of a dramatic seven-state raid of 35 Columbia and affiliated sites on July 16th. According to the indictment, Robert Whiteside, J. Jarrell, and Michael Neve conspired to overbill Medicare by requesting reimbursement for capital expenses. John Becker, USA Radio News, Washington.
 
-[00:56:56] Unknown Speaker 2:  
+[00:56:56] Unknown Speaker 3:  
 Senator Fred Thompson says he won't cooperate with the White House on campaign fundraising, the White House revealed Wednesday that an Asian tycoon who gave the DNC hundreds of thousands of laundered dollars visited the White House at least ten times from 1994 to 1996. This is U.S. A. Radio News.
 
-[00:57:46] Unknown Speaker 2:  
+[00:57:46] Unknown Speaker 3:  
 Of a strike by New Jersey state prison guards is over after Governor Christie Whitman agreed to buy them protective vests. The officers had threatened a walkout when one of their colleagues was stabbed to death by a prisoner with a homemade knife. This guard at Northern State Prison in Newark is unhappy that it took a death to get the state to act.
 
 [00:58:04] Unknown Speaker 6:  
@@ -623,25 +623,25 @@ USA Radio Network News. This is Heather Fraley. Middle East peace talks have bee
 [01:54:03] Unknown Speaker 8:  
 I condemn completely this terrorist activity.
 
-[01:54:08] Unknown Speaker 2:  
+[01:54:08] Unknown Speaker 3:  
 The U.S. is pointing the finger of blame towards Arafat. House Speaker Newt Gingrich says it's time to recognize that terror is being used as a political and propaganda weapon against Israel.
 
 [01:54:19] Unknown Speaker 9:  
 Every American needs to look at this two-sided game that is being played. First, we see in the media that the Palestinian Liberation Organization has suffered some diplomatic slights, and we're told that Israel should make more concessions. Then Israelis died, but no one is responsible.
 
-[01:54:37] Unknown Speaker 2:  
+[01:54:37] Unknown Speaker 3:  
 The militant Muslim Hamas group is claiming responsibility and has given Israel until 2 p.m. on Sunday to release all Palestinian prisoners. A federal express plane crashed early Thursday morning at Newark Airport in New Jersey. Officials say no one was injured or killed, but the airport is closed and is causing many delays around the country. Authorities are still investigating the cause of the crash. Defense Secretary William Cohen reportedly will punish the commander of U.S. operations in Saudi Arabia for failure to tighten security at the Khobar Towers barracks, where a bomb killed 19 U.S. airmen last year. U.S. A. News.
 
-[01:56:16] Unknown Speaker 2:  
+[01:56:16] Unknown Speaker 3:  
 Landslide at a popular Australian ski resort demolished two lodges, but rescue workers are unable to search for survivors because the area is so unstable. Senior Constable John Perry says police and fire rescue squads are standing by to go in as soon as experts figure out how to keep the mountain slide from continuing to slide.
 
 [01:56:35] Unknown Speaker 10:  
 It caused two stop ski lodges, one called Carinya and one called Bimbadeen, ski lodges to collapse on each other, and as a result, there are a number of people trapped. We think about 20 people.
 
-[01:56:49] Unknown Speaker 2:  
+[01:56:49] Unknown Speaker 3:  
 Eyewitnesses said they initially heard voices from beneath the rubble, but police said no contact had been made. Saudi bombing suspect Hani Al Sayyur has pulled out of a plea deal with U.S. prosecutors, under which he would have helped the investigation into last year's bombing at a U.S. military base in Saudi Arabia, the suspect instead pleaded innocent to charges of plotting an earlier attack, which was never carried out. This is USA News.
 
-[01:57:44] Unknown Speaker 2:  
+[01:57:44] Unknown Speaker 3:  
 USA's Dale Cordier reports: One of the more outspoken proponents of California's new medicinal marijuana law is behind bars.
 
 [01:57:53] Unknown Speaker 11:  
@@ -1016,25 +1016,25 @@ USA Radio Network News. This is Heather Fraley. Newark International Airport was
 [02:53:59] Unknown Speaker 13:  
 About 200 feet away from Terminal B, Delta Airlines. Okay, thanks. So it's I mean right by the main terminal here.
 
-[02:54:09] Unknown Speaker 2:  
+[02:54:09] Unknown Speaker 3:  
 Authorities say none of the seven people on board was hurt. The airport is remaining closed indefinitely, causing delays around the country. Officials say they're still investigating the cause of the crash. After passing the balanced budget deal in one day, the House plans to debate and vote on a tax-cutting plan Thursday. Representative Mark Neumann of Wisconsin, a leading deficit hawk, celebrated the balanced budget plan.
 
 [02:54:31] Unknown Speaker 14:  
 We will pass the first tax reduction in 16 years, 16 long years, and for the first time, that tax burden on American families, on American workers, it's about to come down.
 
-[02:54:41] Unknown Speaker 2:  
+[02:54:41] Unknown Speaker 3:  
 The Senate began debating the spending bill Wednesday, and a vote is expected Thursday. Congress is trying to pass the deal by Friday, when they begin a month-long vacation. Police say about 20 people were inside two popular Australian ski lodges when a landslide hit on Wednesday. Eyewitnesses reported hearing voices from the rubble shortly after the landslide, but police using fiber optic cameras in their search said they had seen no sign of life in the past 15 hours. Police say more landslides are virtually inevitable. This is USA Radio News.
 
-[02:56:14] Unknown Speaker 2:  
+[02:56:14] Unknown Speaker 3:  
 Officials from Russia's intelligence service have come to America to spy on U.S. military installations. U.S.A.'s Alastair Rankin has more from Moscow.
 
 [02:56:24] Unknown Speaker 15:  
 There are a group of politicians and officers from Russia's secret intelligence service, and they'll be photographing some of America's highest security installations. It's a symbol of goodwill before both sides sign an open skies agreement, in which NATO and former communist countries will be able to fly over each other's land and check that neither side is preparing for war. Today, the Russians are at the Wright Patterson Air Force Base. Later, they'll fly over the Robins Air Force Base in Georgia and in Florida. Alastair Rankin, U.S.A. Radio News, Moscow.
 
-[02:56:58] Unknown Speaker 2:  
+[02:56:58] Unknown Speaker 3:  
 Israel vowed on Thursday to re-enter areas it handed over to the Palestinians in order to seize terrorists. If Palestinian President Yasser Arafat's forces fail to do the job, the decision comes a day after two bombings killed 13 people. This is USA News.
 
-[02:57:45] Unknown Speaker 2:  
+[02:57:45] Unknown Speaker 3:  
 Researchers say treating prostate cancer with a hormone blocker along with radiation treatment could help slow down the spread of the disease. A study indicates that the majority of patients treated with the combination showed significant signs of improvement. But Dr. Paul Lang, chair of the urology department at the University of Washington, says more questions remain.
 
 [02:58:05] Unknown Speaker 16:  
@@ -1519,19 +1519,19 @@ USA Radio Network News. This is Heather Fraley. A federal express airplane crash
 [03:54:27] Unknown Speaker 18:  
 Let it be very clear: for at least seven months, Yasser Arafat and the Palestinian Liberation Authority have consistently failed to pursue and lock up terrorists. They have released convicted terrorists. They have put back on the street people guilty of murder.
 
-[03:54:45] Unknown Speaker 2:  
+[03:54:45] Unknown Speaker 3:  
 Minister Benjamin Netanyahu says he's prepared to send troops into Palestinian areas to seize terrorists if Yasser Arafat doesn't do his job. A car bomb killed eight people and wounded 25 in the Algerian capital late Wednesday, bringing the death toll over the past week to 170 civilians. Muslim rebels went on killing raids over the weekend, attacking families and even bombing homes that wouldn't let them in the door. This is USA Radio News.
 
-[03:56:15] Unknown Speaker 2:  
+[03:56:15] Unknown Speaker 3:  
 Ambassador Richard Holbrooke, who brokered the agreement that ended the Bosnian Civil War, will return to the Balkans next week to stress the need for all parties to stick to the accord. USA's John Decker has more.
 
 [03:56:27] Unknown Speaker 19:  
 A State Department announcement said that Richard Holbrooke will be part of an interagency mission led by Robert Gelbard, the administration's point man for the Balkans. The mission will visit Bosnia, Serbia, and Croatia. Holbrooke left government service in February of ' 96, but the administration has become increasingly anxious about the slow progress of implementing the Dayton Peace Agreement since it was signed in December of ' 95 in Paris. John Decker, USA Radio News, Washington.
 
-[03:56:54] Unknown Speaker 2:  
+[03:56:54] Unknown Speaker 3:  
 The White House disclosed yesterday that an Asian tycoon who gave the Democratic Party hundreds of thousands of laundered dollars visited the White House at least ten times from 1994 to 96. Senator Fred Thompson has responded by suspending his policy of cooperating with the White House concerning campaign fundraising. USA News.
 
-[03:57:45] Unknown Speaker 2:  
+[03:57:45] Unknown Speaker 3:  
 NASA says astronaut Wendy Lawrence will not replace Michael Foale aboard the Russian Mir space station in September. NASA's John Lawrence, who is no relation, says she's too small for the suit to be used in the spacewalk to fix one of Mir's modules.
 
 [03:57:59] Unknown Speaker 20:  

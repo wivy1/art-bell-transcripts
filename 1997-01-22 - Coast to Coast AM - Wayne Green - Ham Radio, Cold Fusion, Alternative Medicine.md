@@ -2049,7 +2049,7 @@ News.
 [02:12:41] Wayne Green:  
 It is not going to help you either get sun or get ultraviolet, and for goodness' sakes, read the Doctor Douglass book on it. Wonderful book on it.
 
-[02:12:51] Unknown Speaker 8:  
+[02:12:51] Unknown Speaker 6:  
 Sorry,
 
 [02:12:52] Art Bell:  
@@ -2070,7 +2070,7 @@ CB. Just say it, sir. CB, right?
 [02:13:23] Caller 10:  
 Yeah, CB.
 
-[02:13:23] Unknown Speaker 9:  
+[02:13:23] Unknown Speaker 7:  
 Yep,
 
 [02:13:24] Art Bell:  
@@ -2337,7 +2337,7 @@ All right. All right. The second the second question is real quick. The ARRL, we
 [02:28:44] Wayne Green:  
 Never mind that
 
-[02:28:47] Unknown Speaker 14:  
+[02:28:47] Unknown Speaker 8:  
 Is that way. Is there
 
 [02:28:50] Caller 14:  
@@ -2824,7 +2824,7 @@ Try listening to the two meter band down in L.A.
 [02:50:27] Wayne Green:  
 Well, that's always been bad, Art. That has been a cesspool for forty years.
 
-[02:50:36] Unknown Speaker 16:  
+[02:50:36] Unknown Speaker 9:  
 Yeah.
 
 [02:50:37] Art Bell:  
@@ -2878,7 +2878,7 @@ I'm thinking,
 [02:52:19] Wayne Green:  
 And he's grown a whole new head of hair. He's 60s.
 
-[02:52:23] Unknown Speaker 6:  
+[02:52:23] Unknown Speaker 10:  
 Wow!
 
 [02:52:24] Wayne Green:  
@@ -2890,7 +2890,7 @@ Could that? I mean, is that painful?
 [02:53:00] Wayne Green:  
 No, you don't feel a thing. You don't feel it. I've been doing it to myself here, and I haven't felt a thing. No, your own hair. So I haven't grown any hair yet.
 
-[02:53:11] Unknown Speaker 17:  
+[02:53:11] Unknown Speaker 11:  
 Okay.
 
 [02:53:12] Wayne Green:  
@@ -3022,7 +3022,7 @@ A good morning.
 [02:57:20] Art Bell:  
 First time callers, area 702-727-1222. No, no,
 
-[02:57:26] Unknown Speaker 18:  
+[02:57:26] Unknown Speaker 12:  
 No, and no last name. Oh, excuse me. No last name, sir.
 
 [02:57:30] Caller 25:  
@@ -3049,7 +3049,7 @@ Really.
 [02:58:15] Wayne Green:  
 And it's well, and it's very simple. All you do is measure your pulse and find out what your resting pulse is, and then either sniff or taste, you know, some food that you might be allergic to, and see what happens to your pulse in fifteen minutes and thirty minutes later. If it's up, then you're allergic to it.
 
-[02:58:35] Unknown Speaker 18:  
+[02:58:35] Unknown Speaker 12:  
 What?
 
 [02:58:36] Wayne Green:  
@@ -3136,7 +3136,7 @@ Okay, and it works great for me. Second of all, I want to ask Wayne what he thin
 [03:01:12] Art Bell:  
 Oh yeah.
 
-[03:01:13] Unknown Speaker 17:  
+[03:01:13] Unknown Speaker 11:  
 Yeah,
 
 [03:01:13] Caller 26:  
@@ -3535,7 +3535,7 @@ Well, we need to know more about it. I'm I do not trust much that I've read abou
 [03:18:54] Caller 33:  
 Well, I have plans for it. It's not hard to make.
 
-[03:18:59] Unknown Speaker 20:  
+[03:18:59] Unknown Speaker 13:  
 Yeah.
 
 [03:19:01] Wayne Green:  

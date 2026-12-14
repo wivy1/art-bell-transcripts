@@ -622,7 +622,7 @@ Absolutely.
 [01:02:27] Peter Davenport:  
 It's one of those very easy to remember websites. It's simply www. Ufocenter. One word: ufocenter. Dot com, and people will find our data posted there.
 
-[01:02:41] Unknown Speaker 2:  
+[01:02:41] Unknown Speaker 1:  
 All
 
 [01:02:41] Art Bell:  
@@ -697,7 +697,7 @@ WMTA, our affiliate there.
 [01:05:30] Caller 8 (Bryan Smeathers):  
 And Bill and I have been on the internet tonight. He just sent me an email concerning the Cheyenne Mountain and Peterson Air Force Base, which is a Space Command. The theory out there is, and I'll forward the email to you. All
 
-[01:05:48] Unknown Speaker 3:  
+[01:05:48] Unknown Speaker 2:  
 Right,
 
 [01:05:49] Art Bell:  
@@ -721,7 +721,7 @@ Bye.
 [01:06:57] Art Bell:  
 All right, stranger and stranger, huh?
 
-[01:07:01] Unknown Speaker 4:  
+[01:07:01] Unknown Speaker 3:  
 Yeah,
 
 [01:07:02] Art Bell:  
@@ -775,10 +775,10 @@ Coming in and parking.
 [01:09:55] Art Bell:  
 I've got you. All right. Thank you. Thank you very much. First time caller line, you're on the air with Peter Davenport and Art Bell.
 
-[01:10:04] Unknown Speaker 5:  
+[01:10:04] Unknown Speaker 4:  
 Hey.
 
-[01:10:05] Unknown Speaker 6:  
+[01:10:05] Unknown Speaker 5:  
 Hello.
 
 [01:10:06] Caller 10:  
@@ -865,7 +865,7 @@ I do not want to divulge that information, but I'm heading out west within the h
 [01:12:23] Art Bell:  
 Can you tell us what kind of alert status?
 
-[01:12:26] Unknown Speaker 7:  
+[01:12:26] Unknown Speaker 6:  
 We're
 
 [01:12:28] Caller 10:  
@@ -1048,7 +1048,7 @@ Right.
 [01:18:37] Caller 15 (William):  
 Yeah, and well, just this
 
-[01:18:40] Unknown Speaker 8:  
+[01:18:40] Unknown Speaker 7:  
 Morning, a lot of air activity has been going going on here.
 
 [01:18:44] Peter Davenport:  
@@ -1057,7 +1057,7 @@ Really.
 [01:18:45] Caller 15 (William):  
 Lot of fueler, you know the DC3s. Yes. Yeah, a lot of fueler planes have been going out. DC3s or
 
-[01:18:52] Unknown Speaker 8:  
+[01:18:52] Unknown Speaker 7:  
 DC10s. DC DC10s, DC10s. Excuse me.
 
 [01:18:57] Caller 15 (William):  
@@ -1066,13 +1066,13 @@ Yeah, they were all going out this morning, and then a few Apaches were lifting 
 [01:19:03] Peter Davenport:  
 Is that unusual activity? Would you say? Are you familiar with the post there?
 
-[01:19:07] Unknown Speaker 8:  
+[01:19:07] Unknown Speaker 7:  
 Yeah, a few times there's DC3 DC10s that come in and you know do rounds and things like that. But I mean, at least ten took off this morning.
 
 [01:19:17] Peter Davenport:  
 Oh, really?
 
-[01:19:17] Unknown Speaker 8:  
+[01:19:17] Unknown Speaker 7:  
 Yes.
 
 [01:19:18] Art Bell:  
@@ -1120,7 +1120,7 @@ Been delightful. Thank you.
 [01:21:07] Art Bell:  
 Take care.
 
-[01:21:15] Unknown Speaker 9:  
+[01:21:15] Unknown Speaker 8:  
 Now
 
 [01:21:48] Art Bell:  
@@ -1234,7 +1234,7 @@ Yes, certainly. They are about three and a half weeks behind schedule because of
 [01:33:31] Art Bell:  
 All right. So the answer is they're going out about three and one half weeks from now, or you're just three.
 
-[01:33:36] Unknown Speaker 10:  
+[01:33:36] Unknown Speaker 9:  
 One,
 
 [01:33:37] Edward A. Dames:  
@@ -1333,7 +1333,7 @@ I think so.
 [01:39:32] Art Bell:  
 All right, Ed. Thank you very much for coming on the show this week.
 
-[01:39:35] Unknown Speaker 11:  
+[01:39:35] Unknown Speaker 10:  
 Okay,
 
 [01:39:35] Edward A. Dames:  
@@ -1519,7 +1519,7 @@ That contradicts what what eyewitnesses say they are seeing.
 [01:55:59] Art Bell:  
 It also makes me a little angry. You mean if there was an invasion of of our airspace in Arizona by an unknown object, they wouldn't send up an interceptor because it was nighttime?
 
-[01:56:11] Unknown Speaker 12:  
+[01:56:11] Unknown Speaker 11:  
 Well,
 
 [01:56:13] Bill Hamilton:  
@@ -1564,7 +1564,7 @@ Okay.
 [01:58:29] Art Bell:  
 Take care. That's Bill Hamilton, folks, and Bill is the Assistant Mufon Director for the State of Arizona. So I guess the next feat is going to be asking you, and we're going to go to open lines here shortly. What the hell you think? I mean, with all that's going on, speculation is going to be rampant, and that's really all we can do. That's all I can do. I have no idea how to correlate all of this information. It's kind of like my book, the Quickening. This book I've written pulls together all kinds of information and condenses it into proof positive that what I say is in fact going on, and what you're hearing tonight is sure as hell part of it. Events are accelerating toward something, and this is part of it. It's a very important book. It's going to cause a lot of trouble when it gets out there. It is. I was informed earlier today by my publisher we're now three quarters of the way. I may have said half earlier if I did. I'm sorry, three quarters of the way through our first print run. Whoosh! They're gone.
 
-[01:59:52] Unknown Speaker 13:  
+[01:59:52] Unknown Speaker 12:  
 We'll be right back with open lines.
 
 [02:00:28] Art Bell:  
@@ -1600,7 +1600,7 @@ Mary.
 [02:05:01] Art Bell:  
 Oh, it's not. It's not.
 
-[02:05:04] Unknown Speaker 14:  
+[02:05:04] Unknown Speaker 13:  
 Oh,
 
 [02:05:04] Caller 16 (Mary):  
@@ -1690,7 +1690,7 @@ We're getting those results right now.
 [02:07:37] Caller 17:  
 That's a good possibility.
 
-[02:07:38] Unknown Speaker 15:  
+[02:07:38] Unknown Speaker 14:  
 Well,
 
 [02:07:39] Art Bell:  
@@ -1813,7 +1813,7 @@ Yes, I am.
 [02:17:48] Caller 21 (Susan):  
 Hi, this is Susan calling from KGMI's 790, Bellingham, Washington.
 
-[02:17:52] Unknown Speaker 16:  
+[02:17:52] Unknown Speaker 15:  
 Now
 
 [02:17:52] Art Bell:  
@@ -2053,10 +2053,10 @@ Number two, on the opposite side, I think we need our horn, Art. After tonight, 
 [02:28:54] Art Bell:  
 Well, something is totally wrong with everything we heard tonight. Oh, it's askew. Yeah. That's the only thing I can think of to describe it. Is it, you know, askew? Well, that's another cute way of saying the quickening. Yeah, I think it works. I don't see how anybody could listen to this program, or for that matter, any other that gets into this kind of material without realizing, or even the mainstream news, without realizing that things are, as you put it, askew. And you know the most interesting thing is it's not one guest, it's everybody across the nation tonight.
 
-[02:29:36] Unknown Speaker 17:  
+[02:29:36] Unknown Speaker 16:  
 I know.
 
-[02:29:37] Unknown Speaker 18:  
+[02:29:37] Unknown Speaker 17:  
 That's what's really scary.
 
 [02:29:39] Art Bell:  
@@ -2251,7 +2251,7 @@ West. west of San Francisco, yes.
 [02:38:02] Caller 28:  
 San Francisco. Okay. Do you think that could have been the detonated ICBM?
 
-[02:38:09] Unknown Speaker 19:  
+[02:38:09] Unknown Speaker 18:  
 I, sir.
 
 [02:38:10] Art Bell:  

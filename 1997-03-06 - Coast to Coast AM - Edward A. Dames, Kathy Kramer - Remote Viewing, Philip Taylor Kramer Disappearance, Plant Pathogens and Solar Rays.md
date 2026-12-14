@@ -718,10 +718,10 @@ I wouldn't hold your breath on that one. All right. And by the way, we will inde
 [01:18:44] Ross Mitchell:  
 Why don't
 
-[01:18:59] Unknown Speaker 2:  
+[01:18:59] Unknown Speaker 1:  
 You ask me what's going wrong? Why don't you ask me? Don't say that
 
-[01:19:29] Unknown Speaker 3:  
+[01:19:29] Unknown Speaker 2:  
 Just.
 
 [01:20:49] Art Bell:  
