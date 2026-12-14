@@ -1662,7 +1662,7 @@ Well, I don't know. So far, he's agreeing with you. So.
 Yeah. Well. Hey. Imagine
 
 [02:17:07] Art Bell:  
-That. Indeed, imagine that. All right. Thank you very much. All right. Look. I've just checked on `Amazon.com`. The God part of the brain, on `Amazon.com`. You know they're selling your book for eleven dollars and ninety-five cents.
+That. Indeed, imagine that. All right. Thank you very much. All right. Look. I've just checked on `Amazon.com`. The God part of the brain, on `Amazon.com`. You know they're selling your book for $11.95.
 
 [02:17:20] Matthew Alper:  
 Mm-hmm.
