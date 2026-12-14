@@ -50,16 +50,16 @@ Well, every time you introduce me, the one thing that you neglect to mention is 
 Well, that's a pretty big mouthful, along with the Angstrom Science Award and the rest of it.
 
 [00:08:52] Richard C. Hoagland:  
-But Enterprise, the Enterprise mission, absolutely has to has to be given credit because there's a lot of other people who are now helping and assisting, assisting, and one of them in particular, Susan Carabine, is not here tonight. She is where I should be. Remember, I was headed for New Mexico tonight when a funny thing happened, and I had to create this piece, which is going to be uploaded to the website in the next, you know, hour or two
+But Enterprise, the Enterprise mission, absolutely has to has to be given credit because there's a lot of other people who are now helping and assisting, assisting, and one of them in particular, Susan Carabine, is not here tonight. She is where I should be. Remember, I was headed for New Mexico tonight when a funny thing happened, and I had to create this piece, which is going to be uploaded to the website in the next, you know, hour or two by Keith.
 
 [00:09:16] Art Bell:  
-By Keith. Okay, so it's not actually there. It's not there
+Okay, so it's not actually there.
 
 [00:09:19] Richard C. Hoagland:  
-Yet. It will be later in the morning, and I'm. Why don't we wait until it's there before we kind of get into the nitty
+It's not there yet. It will be later in the morning, and I'm. Why don't we wait until it's there before we kind of get into the nitty-gritty.
 
 [00:09:26] Art Bell:  
-Gritty? All right, all right, all right. Very good. let's for a second talk about NORAD and Cheyenne Mountain. in all of my adult life, I have never seen what's going on, what went on yesterday, and to some degree is still going on right now. And I'm not clear. As a matter matter of fact, I called our now mutual friend Sarah McLendon and asked her, "Sarah, what the hell went on out at Dorad?"
+All right, all right, all right. Very good. let's for a second talk about NORAD and Cheyenne Mountain. in all of my adult life, I have never seen what's going on, what went on yesterday, and to some degree is still going on right now. And I'm not clear. As a matter matter of fact, I called our now mutual friend Sarah McLendon and asked her, "Sarah, what the hell went on out at NORAD?"
 
 [00:09:52] Unknown Speaker 1:  
 Good
