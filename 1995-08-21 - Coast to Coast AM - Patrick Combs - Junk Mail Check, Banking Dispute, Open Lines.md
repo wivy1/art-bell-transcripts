@@ -164,13 +164,13 @@ I would imagine not too often. Yeah. The other thing is, they also said that the
 Well, I can't stand it. Let me tell you a little secret. We just got a call from Patrick Combs, and we're going to bring him on the air here at the top of the hour. Okay. How's that? That's great. We'll find out exactly what the deal is with Patrick, I thought it was a cool story, absolutely an excellent story, and I'm not even I'm not really sure about the legal ramifications of all of this. You know, it seems like it might be his money in a way, and it seems, but it really, of course, is not his money. But but then again, I bet there's going to be a lot of people that are going to run out here and duplicate this now and try and duplicate it. On the West of the Rockies line, you're on the air.
 
 [00:39:35] Caller 5 (Janae):  
-Hi, Art. I'm Janae KSRO.
+Hi, Art. I'm Janae, KSRO.
 
 [00:39:37] Art Bell:  
 Okay, you're going to have to speak up good and loud, dear. You're kind of weak.
 
 [00:39:40] Caller 5 (Janae):  
-Okay, Janae KSRO.
+Okay, Janae, KSRO.
 
 [00:39:42] Art Bell:  
 Right.

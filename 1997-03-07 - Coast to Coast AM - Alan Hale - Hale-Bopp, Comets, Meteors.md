@@ -3749,8 +3749,8 @@ Can you kind of give me a little bit of a highlight?
 [03:17:28] Art Bell:  
 No way with this much time. What I can do is tell you to get a copy of the program with Ed Dames, or the program with Joyce Riley, or the program with Dr. Alan Hale. Any of those. Call one eight hundred nine one seven four two seven eight. Now you can do that twenty four hours a day, including right now. That's one eight hundred nine one seven four two seven eight. West of the Rockies, you're on the air, but the show's over, and so you've only got time to do the honors.
 
-[03:18:04] Caller 40:  
-This is the magic Christian art. Good night, America, and good night, Mrs. Calabash.
+[03:18:04] Caller 40 (Magic Christian):  
+This is the Magic Christian, Art. Good night, America, and good night, Mrs. Calabash.
 
 [03:18:09] Art Bell:  
 Wherever you are. All right, that's it. And from the high desert where the comet streaks across the night sky and dark, cold space. Good night, cosmos.

@@ -232,11 +232,11 @@ There's that. Well, six in the truck, yeah.
 [00:11:21] Art Bell:  
 Six in the truck, and Travis
 
-[00:11:23] Travis Walton:  
-Face seven out
+[00:11:23] Mike Rogers:  
+[unclear: Made] seven.
 
 [00:11:24] Art Bell:  
-There under the craft. So there's Travis under the craft. How much time went by, Travis, before before your memory either ends or that bolt of light hit you?
+Out there under the craft. So there's Travis under the craft. How much time went by, Travis, before before your memory either ends or that bolt of light hit you?
 
 [00:11:38] Travis Walton:  
 It was just seconds because as soon as it started to to move, you know, I jumped for cover. And resolved, I made up my mind to get out of there and get back to the truck like they were saying.

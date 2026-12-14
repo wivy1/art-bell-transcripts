@@ -1443,25 +1443,25 @@ How's it going, Ed? Fooling being done of we the people by some of your guests a
 [02:59:48] Art Bell:  
 Well, I don't know what that's supposed to mean, Will. Tish Tish, we're not making any sense. West of the Rockies, you're on the air with Sean David Morton.
 
-[02:59:55] Caller 10:  
+[02:59:55] Caller 10 (Magic Christian):  
 Hello, King Arthur.
 
 [02:59:56] Art Bell:  
 Yes.
 
-[02:59:56] Caller 10:  
+[02:59:56] Caller 10 (Magic Christian):  
 Tish, the Magic Christian.
 
 [02:59:58] Art Bell:  
 How you doing?
 
-[02:59:58] Caller 10:  
+[02:59:58] Caller 10 (Magic Christian):  
 Calling you from beautiful Ventura by the Sea, California. Yes. Hey, how's it going up there? We're neighbors. Hey, Sean. Hey, listen, man. I got a little problem with Omaha being the the ruling center of the world as far as a capital.
 
 [03:00:10] Sean David Morton:  
 Why?
 
-[03:00:11] Caller 10:  
+[03:00:11] Caller 10 (Magic Christian):  
 Believe me, I don't think it's the fun capital of the world either.
 
 [03:00:13] Sean David Morton:  
@@ -1476,25 +1476,25 @@ Well, I, I think the people in Omaha are nice, but it just it has it has to do w
 [03:00:39] Art Bell:  
 Caller, what's your problem with Omaha? Well,
 
-[03:00:41] Caller 10:  
+[03:00:41] Caller 10 (Magic Christian):  
 What about all those prophecies in my King James Bible that say that His is going to rule and reign for a thousand years from Jerusalem.
 
 [03:00:48] Sean David Morton:  
 Well, what if I told you that the United States is the new Jerusalem? And what if I also told you that Omaha was the center of a of four or five states that are actually called New Jerusalem?
 
-[03:00:57] Caller 10:  
+[03:00:57] Caller 10 (Magic Christian):  
 Well, then I'd have to think about that. Well,
 
 [03:01:00] Sean David Morton:  
 Take advantage, because that's because that's what I see. I see two holy lands. I see the old holy land, but there was a second holy land that was actually promised in the wilderness, and the second holy land would be bordered to the south by a great river, to the east and west by shining seas, and its northern border would be the top of the world. Well,
 
-[03:01:16] Caller 10:  
+[03:01:16] Caller 10 (Magic Christian):  
 Does this have to do also with the fulfillment of the fifteen hundred mile square new new city of Jerusalem?
 
 [03:01:23] Sean David Morton:  
 That actually, if you actually read Revelations, the actual descending of the foursquare city of Jerusalem doesn't really until after the thousand years of the millennium.
 
-[03:01:32] Caller 10:  
+[03:01:32] Caller 10 (Magic Christian):  
 I also believe that that's a pyramidal structure because it doesn't say it's cubic.
 
 [03:01:36] Sean David Morton:  

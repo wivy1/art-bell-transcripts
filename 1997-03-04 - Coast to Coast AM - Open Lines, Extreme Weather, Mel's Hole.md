@@ -3306,61 +3306,61 @@ Okay. I appreciate it. Take care.
 [02:31:14] Art Bell:  
 Take care. See ya later, West of the Rockies. You're on the air.
 
-[02:31:19] Caller 50:  
+[02:31:19] Caller 50 (Magic Christian):  
 King Arthur.
 
 [02:31:20] Art Bell:  
 Nah, not a king.
 
-[02:31:22] Caller 50:  
+[02:31:22] Caller 50 (Magic Christian):  
 The Magic Christian. Saw you from Saint Guinevere Tudor. The good trip.
 
 [02:31:26] Art Bell:  
 Ah, yes, sir.
 
-[02:31:27] Caller 50:  
+[02:31:27] Caller 50 (Magic Christian):  
 Been here by the sea. First of all, I want correct a mistake that I made when I talked to you last night.
 
 [02:31:32] Art Bell:  
 You made a mistake.
 
-[02:31:33] Caller 50:  
+[02:31:33] Caller 50 (Magic Christian):  
 Oh, I don't know what came over me. I got the call letters of your local affiliate here in town, KVEDN, where your friend Jerry works, right? But I gave the the wrong dial location.
 
 [02:31:45] Art Bell:  
 Well, that's that is unforgivable.
 
-[02:31:47] Caller 50:  
+[02:31:47] Caller 50 (Magic Christian):  
 I said 1520, which is incorrect. You guys listening over there?
 
 [02:31:50] Art Bell:  
 Couldn't be 1520. You know why? Couldn't be 1520 because K O M A in Oklahoma City is on 1520. Okay,
 
-[02:31:56] Caller 50:  
+[02:31:56] Caller 50 (Magic Christian):  
 I'll accept that.
 
 [02:31:57] Art Bell:  
 And so, what are they on?
 
-[02:31:59] Caller 50:  
+[02:31:59] Caller 50 (Magic Christian):  
 1450\.
 
 [02:32:00] Art Bell:  
 1450\.
 
-[02:32:02] Caller 50:  
+[02:32:02] Caller 50 (Magic Christian):  
 Right.
 
 [02:32:02] Art Bell:  
 Okay.
 
-[02:32:02] Caller 50:  
+[02:32:02] Caller 50 (Magic Christian):  
 You got a pencil handy, Art?
 
 [02:32:08] Art Bell:  
 How could I do a show without having a pencil handy? Of course.
 
-[02:32:10] Caller 50:  
+[02:32:10] Caller 50 (Magic Christian):  
 Okay, I just wanted to give you a little tidbit for yourself and those listeners that might want to check this. What? A Bible verse, Jeremiah, thirty-two, twenty.
 
 [02:32:21] Art Bell:  

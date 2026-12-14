@@ -766,10 +766,10 @@ Hey, this is Mike in Central Texas.
 Yes, Mike.
 
 [01:05:06] Caller 15 (Mike):  
-Listen, I really enjoyed. I loved the the Purnell interview that you did on Friday or a couple Fridays ago.
+Listen, I really enjoyed. I loved the the Pournelle interview that you did on Friday or a couple Fridays ago.
 
 [01:05:13] Art Bell:  
-Doctor Purnell,
+Doctor Pournelle,
 
 [01:05:13] Caller 15 (Mike):  
 Yeah.

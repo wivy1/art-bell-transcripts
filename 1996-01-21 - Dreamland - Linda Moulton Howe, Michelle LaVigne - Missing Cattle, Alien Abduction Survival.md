@@ -1543,7 +1543,7 @@ It's one eight hundred three six six zero two six four.
 [01:33:26] Art Bell:  
 Okay, back to the phones. West of the Rockies, you're on the air with Michelle LaVigne. Hi.
 
-[01:33:31] Caller 11 (Vince, the Magic Christian):  
+[01:33:31] Caller 11 (Mitch, the Magic Christian):  
 Good evening, Arthur.
 
 [01:33:32] Art Bell:  
@@ -1552,13 +1552,13 @@ Good evening to you. Where are you,
 [01:33:33] Unknown Speaker 19:  
 Michelle?
 
-[01:33:35] Caller 11 (Vince, the Magic Christian):  
-Hello. This is Vince, the Magic Christian in Ventura, California.
+[01:33:35] Caller 11 (Mitch, the Magic Christian):  
+Hello. This is Mitch, the Magic Christian in Ventura, California.
 
 [01:33:36] Art Bell:  
 Uh huh.
 
-[01:33:37] Caller 11 (Vince, the Magic Christian):  
+[01:33:37] Caller 11 (Mitch, the Magic Christian):  
 I have a couple of questions, and I'll take my answer on the air.
 
 All right.
@@ -1571,7 +1571,7 @@ All right, Hall number one. All right, that's then Hall. There, have you? Has an
 [01:33:55] Michelle LaVigne:  
 No, not that I know of. I mean, I have some friends who are very conspiracy-minded, and wonder if some of the friends I have maybe military plans. But to my understanding, to my knowledge, no one from the government has contacted me.
 
-[01:34:07] Caller 11 (Vince, the Magic Christian):  
+[01:34:07] Caller 11 (Mitch, the Magic Christian):  
 All right, that's surprising. Number two, in your conversations with the your fellow abductees in what you call the ET environment, have you ever found any what you might have perceived to be as holy spirit-filled, Bible-believing children of the King? You know, Jesus Christ.
 
 [01:34:25] Art Bell:  
