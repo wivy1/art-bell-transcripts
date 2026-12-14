@@ -3119,7 +3119,7 @@ It is, and I've got Mel Waters here. We're getting the continuing saga, or at le
 I don't think these guys are capable of doing, you know, determining if that none of the people have been around the hole in your state, or the hole in Washington, or this other site where the stove had gone into the ground, had experienced any sickness or anything that I guess would, you know,
 
 [02:22:56] Art Bell:  
-Be indicative of radio.
+Be indicative of radiation.
 
 [02:22:57] Mel Waters:  
 And any, you know, anything that made them like truly sick.

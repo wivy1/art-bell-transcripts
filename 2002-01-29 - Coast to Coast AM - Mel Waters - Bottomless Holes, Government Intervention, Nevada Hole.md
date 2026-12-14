@@ -2060,7 +2060,7 @@ Well, the majority of land here in Nevada is BLM.
 Well, exactly.
 
 [01:40:46] Art Bell:  
-You're land management, so it's not.
+Bureau of Land Management, so it's not.
 
 [01:40:49] Mel Waters:  
 They don't own it. They use the land. You know, they graze sheep, blah blah blah, that sort of thing.
@@ -3875,7 +3875,7 @@ Ah, yeah, yeah. All right, hold on, hold it right where you are. We're going to 
 From west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:08:39] Art Bell:  
-It is, and I've got Mel Waters here. We're getting the continuing saga, or at least closure to this point of the Mel's Hole stories. That's plural. We'll get back to Mel in a moment. Once again, Mel Waters, Mel Maryland and Tulsa, Oklahoma asks: Was there any sign of radioactivity? An obvious question.
+It is, and I've got Mel Waters here. We're getting the continuing saga, or at least closure to this point of the Mel's Hole stories. That's plural. We'll get back to Mel in a moment. Once again, Mel Waters, Mel, Marilyn in Tulsa, Oklahoma asks: Was there any sign of radioactivity? An obvious question.
 
 [03:09:01] Mel Waters:  
 I don't think these guys are capable of doing, you know, determining if that. None of the people have been around the hole in your state, or the hole in Washington, this other site where the stove had gone into the ground had experienced any sickness or anything that I guess would you know be
