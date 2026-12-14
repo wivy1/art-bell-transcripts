@@ -432,19 +432,19 @@ Oh, I would love that because it's one of the most. I mean, I've done a Google o
 [00:30:07] Art Bell:  
 Oh, I I couldn't agree more. Thank you very very much for your call. I I couldn't agree more. There is something about birds, and I I don't they're harbingers. I believe they're harbingers, and not just of the negative necessarily, although that has been my experience thus far. But they're definitely harbingers. I've seen them depicted. Remember Captain Trips? They used birds in that way. A lot of movies have used birds in that way, right? International line, you're on the air. Good morning. Well, if I push the button, you are. Now you're on the air. Hi.
 
-[00:30:45] Caller 8:  
+[00:30:45] Caller 8 (Jeff):  
 Good morning, Art.
 
 [00:30:46] Art Bell:  
 Good morning.
 
-[00:30:46] Caller 8:  
+[00:30:46] Caller 8 (Jeff):  
 It's Jeff calling. I live about 80 miles north of Toronto. Welcome. I haven't spoken with you for about a year now, but oh, by the way, I live with seven felines, so I completely concur with your feeling with regards to them. Pinball is my favorite. He just loves to sleep in the. I
 
 [00:31:04] Art Bell:  
 Wouldn't have done this, sir, except I don't know. I'm just a soft touch.
 
-[00:31:10] Caller 8:  
+[00:31:10] Caller 8 (Jeff):  
 Oh, I know, Art. The reason why I wanted to call tonight, I wanted to share with you a rather extraordinary, mysterious murder that took place either two weeks ago tonight or tomorrow morning in in Mexico, in the Yucatan Peninsula. There was a couple who had gone down to a resort from a small town north of Toronto for to celebrate their daughter's upcoming wedding, which was going to be taking place on the twenty second of February, and on the Monday morning they were everybody had congregated for breakfast. The parents weren't there. The staff went up and found the two people had had their throats slit. Wow. Yes. Why are you? Well, it has now turned into a rather international incident. I would imagine. Because what has happened is that immediately, the damnedest thing is is that nobody was questioned. The first thing that happened, the blood stains and everything that were on the in the hallways, coming from the room, were cleaned up. And the the federals immediately said that there is no way that it was done by any locals. That it must have been a professional hit. People who had been down in at this resort for a a previous wedding a couple of days earlier, they had they left and flew back here to Canada. And now we've got these two single moms from a place called Thunder Bay who are now being fingered as the as the most likely perpetrators of this hit.
 
 [00:32:56] Art Bell:  
@@ -2205,25 +2205,25 @@ Righty, thank you.
 [02:15:22] Art Bell:  
 All right, thank you. West of the Rockies, you're on the air with Father Coomaraswamy.
 
-[02:15:27] Caller 26:  
+[02:15:27] Caller 26 (Brian):  
 Good evening, Art. Thanks for taking my call. It's Brian in Bakersfield.
 
 [02:15:31] Art Bell:  
 Yes, sir.
 
-[02:15:31] Caller 26:  
+[02:15:31] Caller 26 (Brian):  
 And good evening, Father Coomaraswamy.
 
 [02:15:33] Rama P. Coomaraswamy:  
 Good evening.
 
-[02:15:34] Caller 26:  
+[02:15:34] Caller 26 (Brian):  
 I confess, I haven't heard the entirety of the conversation tonight, so I hope you don't mind my possibly retracing a little bit of ground. I thought maybe my question might be answered by the preceding caller, but it was not, in in as the case happened to be, because I thought perhaps that you may be a sedevacantist, as they're called. So I wanted to ask that I am
 
 [02:16:10] Rama P. Coomaraswamy:  
 A sedevacantist.
 
-[02:16:12] Caller 26:  
+[02:16:12] Caller 26 (Brian):  
 Okay, and because you made a comment concerning the Novus Ordo Missae, and commented to one of the callers that you didn't blame her for not attending that mass in the absence of a Roman Rite Tridentine mass, and it occurs to me that that really may be doing a disservice to to fellow Catholics, and
 
 [02:16:42] Art Bell:  
@@ -2235,7 +2235,7 @@ Well, the Mass of John the Twenty Third, which is the mass that they use, is if 
 [02:18:03] Art Bell:  
 All right, caller.
 
-[02:18:04] Caller 26:  
+[02:18:04] Caller 26 (Brian):  
 Well, I'm not myself a member of the society, but the basic question remains: Who, in fact, has the authority to declare that a given pope is not, in fact, the pope? That's the ten million dollar question, and I
 
 [02:18:23] Rama P. Coomaraswamy:  

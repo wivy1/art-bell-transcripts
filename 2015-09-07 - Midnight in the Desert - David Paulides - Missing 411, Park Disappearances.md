@@ -1000,13 +1000,13 @@ No! Law enforcement people and search and rescue people don't need help. And I t
 [01:45:02] Art Bell:  
 Okay. Whoever is next, it's your turn on the phone with David. Hi.
 
-[01:45:08] Caller 7:  
+[01:45:08] Caller 7 (Scott):  
 Good morning, Art. Good morning, David. It's Scott in San Diego. I am somewhat mystified at the notion that first there are no comprehensive lists of these disappearances, and then all of a sudden, for tens of thousands of dollars, you can get your hot little hands on these lists. I mean, one of the other callers touched on this-the idea of getting in touch with your U.S. senators or congressional representative. Another step, which I found to be effective when you get a roadblock by an agency, is to research the Congresspersons or Senators who have oversight capacity in the over these agencies and contacting them because see it's easy to say no to a regular human being or even a reporter okay these agencies but they are very reluctant to say no to a congressman or a senator especially one who's on an oversight committee.
 
 [01:46:10] Art Bell:  
 There is that.
 
-[01:46:13] Caller 7:  
+[01:46:13] Caller 7 (Scott):  
 So has he tried this or thought of trying this because that that seems to be a good end run.
 
 [01:46:20] Art Bell:  

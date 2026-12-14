@@ -12,55 +12,55 @@ You're listening to Art Bell somewhere in time on Premiere Radio Networks. Tonig
 [00:21:40] Art Bell:  
 Good news for me: a new Gallup poll out says 49% of all Americans, that's half, are having trouble sleeping. That's as of 1995, and up from 36 percent in 1991. They attribute it to job and stress, job stress-related sort of stuff. So half the American people are having trouble sleeping, and I bet a bunch of them listen to this program. So I guess that's good for me, bad for you. I don't know. All right, I have some quickening news. This is from Reuters a few moments ago. A growing dome of lava in Montserrat's rumbling volcano threatens to send rock slides and lava flows down the mountain's eastern flank, according to the governor of the Caribbean island Tuesday. About 4,000 residents of the tiny British colony remained out of their homes on the south end as a result of the second major evacuation since seismic activity began to erupt in the Chances Peak volcano in July. The governor there, in a phone conversation from Masora, told Reuters that scientists reported an increase in volcanic activity overnight, and two lava domes appeared to be merging, heightening the threat that the crater would begin to crumble. The Chances peak is full of cracks now. Savage said bits of rock will start to fall off the dome, which will produce rock slides or flows. A lot of the existing structure is going to come down. Also, this one just in: there has been a six-point. Let me get it straight. Four earthquake in Indonesia, six point four magnitude in Indonesia, and while it is not of the eight-point variety, it does follow in the pattern that we are now becoming so familiar with. I thought you might be interested in this from Australia, down in Standeo Country. First, this, by the way, is their new service from Sydney. First, the horses lost their appetite. Then they began to twitch. That turned into convulsions. The animals flailing in their stalls. Within two weeks, their lungs hemorrhaged, and they drowned in their own blood, which gushed from their mouths and nostrils. Then the disease, a new one apparently, struck the horses' handlers, eating holes in their lungs until they choked to death. So we may have. We're waiting to see yet another new weird hemorrhagic type of virus on our hands. They're trying to find out. This from Dan in Pacifica, Art. Today, California had three quakes, all just around the three magnitude range. One off the coast of Eureka, the other in Sonoma County, and the other in Palm Springs. If you draw a line beginning in the north and terminating in the south, it matches Gordon Skallion's predicted earthquake line for multiple large quakes. Just thought I'd drop that in. Well, okay, I've got a lot more here, but I will hold it. That ought to be sufficient. I thought a kind of a profile on the president at this point, during those years when he faced the possibility of having to do what he is now going to order men and women in America to do, I thought it was appropriate. Doc Barry hated it and said, " Gee, can't you come up with anything that's new?" And so I know that I must have hit the nail right on the head when Doc Barry scratches off a fax, fast, angry fax. I know that it hit the nail right on the head. I use Doc just like a barometer. Thanks, Doc. So we begin under a full moon. Are you ready? We don't screen calls. We don't know what you want to talk. I have no idea what you want to talk about. As a matter of fact, it is up to you. First-time callers to the program, virgins. Should I say virgins and first-time callers? Area code 702-727-1222. The wildcard direct dial lines are area code 702-727-1295. The toll-free West of the Rockies line is 1-800-618-8255. One eight hundred six one eight eighty two fifty five. Anywhere east of the Rockies, way out east, it's 1-800-825-5033 1-800-825-5033, and the magic begins. East of the Rockies, you're on the air. Good morning.
 
-[00:27:15] Caller 1:  
+[00:27:15] Caller 1 (Anthony):  
 Hi, Art. It's Anthony from St. Louis. Long time no talk.
 
 [00:27:18] Art Bell:  
 Well, it has been a long time. How you doing?
 
-[00:27:20] Caller 1:  
+[00:27:20] Caller 1 (Anthony):  
 Pretty good. Hey, listen, a lot of things have come up on the past couple months. I got your book. Got today it was autographed. Excellent job, Art.
 
 [00:27:28] Art Bell:  
 Oh, thank you. It is. It really is a good book.
 
-[00:27:30] Caller 1:  
+[00:27:30] Caller 1 (Anthony):  
 I got a ham radio license too.
 
 [00:27:32] Art Bell:  
 Oh my gosh, did you really?
 
-[00:27:33] Caller 1:  
+[00:27:33] Caller 1 (Anthony):  
 Yeah, I'm only a technician, but.
 
 [00:27:36] Art Bell:  
 Oh, congratulations, Anthony.
 
-[00:27:38] Caller 1:  
+[00:27:38] Caller 1 (Anthony):  
 Thanks. Thanks a lot. I'm moving on up, and I'm off to college too. This, which means I have internet access. I've emailed you a couple times, but I'm waiting for a response. But you talking with me tonight is enough. And I pulled a whole bunch of pictures of you off the internet and printed up and put in my board in my room. And my roommate says it's like a shrine to you. And I'm not fooling you. You can ask Roger.
 
 [00:28:00] Art Bell:  
 No, don't make shrines to me, Anthony.
 
-[00:28:03] Caller 1:  
+[00:28:03] Caller 1 (Anthony):  
 Really? Why shouldn't I? Well,
 
 [00:28:06] Art Bell:  
 Actually, I guess you could. You need to develop a chant, though. Art! Art! Art! Art!
 
-[00:28:12] Caller 1:  
+[00:28:12] Caller 1 (Anthony):  
 That'll be nice. Oh, there's just one little substantial thing that I wanted to talk to you about tonight.
 
 [00:28:17] Art Bell:  
 One little thing? Huh?
 
-[00:28:19] Caller 1:  
+[00:28:19] Caller 1 (Anthony):  
 Yeah, it was about. Is about Michael New. I mean, everybody's up there talking about Michael New. I think you're wrong in the fact that Michael New is a great national hero. But I think you did raise a good point about treaty power and the fact that we did ratify the UN treaty and that diluted our constitution. In fact, there was a debate with Anthony. Anthony,
 
 [00:28:40] Art Bell:  
 What we did-we don't actually have a treaty with the UN. What we have is a treaty with member nations of the UN, Anthony. And what I have said for so long and will continue saying, again and again and again, is that Michael New has disobeyed a lawful, legal order. And the way to protest that, if you don't want any involvement in the UN, is to put pressure on our politicians to withdraw either from the UN or from the treaties that we have signed, not to join the military, hold your hand up, and swear to obey lawful, lawfully given orders, and then not do so. No, no, no, no.
 
-[00:29:26] Caller 1:  
+[00:29:26] Caller 1 (Anthony):  
 Maybe you have that right, but I'm going to let you go, and I just want to say hi to Karamaya.
 
 [00:29:31] Art Bell:  

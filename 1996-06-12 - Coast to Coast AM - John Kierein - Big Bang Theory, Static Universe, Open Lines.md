@@ -940,13 +940,13 @@ That movie, the previews itself, it scared the life out of me.
 [01:36:14] Art Bell:  
 Yes, well, I think that's exactly what it's intended to do. Wow. Okay. Thank you very much, and I'm going to have to. All right, this was it. I'm sorry, I had it right the first time. The San Diego Union Tribune: Shots kill driver and Spring Valley passenger heard as car crashes. And so you might want to look that up, sir. It's Friday, June 7th, 1996, San Diego Union Tribune. Wells to the Rockies, you're on the air.
 
-[01:36:44] Caller 16:  
+[01:36:44] Caller 16 (Russell):  
 Yeah, Art.
 
 [01:36:45] Art Bell:  
 Yes.
 
-[01:36:45] Caller 16:  
+[01:36:45] Caller 16 (Russell):  
 Yeah,
 
 It's Russell in Los Angeles.
@@ -957,13 +957,13 @@ Hi,
 [01:36:47] Art Bell:  
 Russell.
 
-[01:36:48] Caller 16:  
+[01:36:48] Caller 16 (Russell):  
 Hi. First, I was wondering if you got that tape on that NBC bang I talked to you about a while back.
 
 [01:36:54] Art Bell:  
 I'm sorry, I don't immediately recall what you're talking about.
 
-[01:36:57] Caller 16:  
+[01:36:57] Caller 16 (Russell):  
 Remember, it was a truth or trash, and it was my friend, and it was the Panama invasion, and he was basically.
 
 [01:37:03] Unknown Speaker 11:  
@@ -972,25 +972,25 @@ Oh
 [01:37:04] Art Bell:  
 Yes, yes, yes, yes. That that story is apparently absolutely true.
 
-[01:37:10] Caller 16:  
+[01:37:10] Caller 16 (Russell):  
 Yeah. Did you get a chance to look at the tape?
 
 [01:37:14] Art Bell:  
 Yes, I did.
 
-[01:37:15] Caller 16:  
+[01:37:15] Caller 16 (Russell):  
 How'd you like it?
 
 [01:37:16] Art Bell:  
 Very hot. Extremely interesting. Yeah. Yeah.
 
-[01:37:19] Caller 16:  
+[01:37:19] Caller 16 (Russell):  
 Anyway, what I wanted to talk about was the black churches, and this whole thing about Christianity and white separatism, and it's yeah, it just doesn't line up at all. In fact, if you look at a little bit of church history, especially in this country, probably the greatest spiritual movement of the 20th century was something called the Azusa Street Revival in Los Angeles, and it was started by a black man and a couple other people, and it was it was pretty tremendous, and the whole modern Pentecostal movement came out of that.
 
 [01:37:54] Art Bell:  
 Well, if you look at
 
-[01:37:56] Caller 16:  
+[01:37:56] Caller 16 (Russell):  
 Yeah,
 
 [01:37:57] Art Bell:  
