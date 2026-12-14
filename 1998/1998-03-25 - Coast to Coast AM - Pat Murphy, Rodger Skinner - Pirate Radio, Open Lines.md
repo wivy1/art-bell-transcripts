@@ -124,7 +124,7 @@ He was a character.
 [00:05:55] Art Bell:  
 Yes, he. A character is putting it mildly. Thank you. Yeah, sure. Yeah, Wolf. Well, I did a. I was honored to do a show with Wolfman many years ago up in Anchorage. He he did a short little stint where he was going into syndication, and KENI was going to pick up his syndicated show. So he flew up to Alaska, and we did a show together. Together, it was a it was a riot, absolutely a riot. Wolfman, I did have something about as thick as a big city, New York City phone book or LA phone book, and it had all his favorite expressions in it. And so when he'd enter the studio, he'd come in with this mass of stuff and these phone book sized renditions of his favorite sayings, and sit down and God, the guy was a blast.
 
-All right, back now to to Rodger. Are you there, Rodger?
+All right, back now to Rodger. Are you there, Rodger?
 
 [00:06:51] Rodger Skinner:  
 Still here and enjoying this evening immensely.
@@ -510,7 +510,7 @@ When I began with ham radio, I built my own equipment. I built Heath kits. I bui
 
 Two is the internet. The internet now allows you to go around the world, talk to anybody in any country, and not even talk more than talk to them, see them. You can have video conference calling going all over the world. I do it all the time. It is a competitor to ham radio now.
 
-Where ham radio is going, I don't know. It may be that one day it will change, or the FCC will finally give auction the frequencies off to somebody else or something. Some of that's already occurred, frankly. I hope not. There still should be a technical entry amateur level to encourage people to learn more and become technically proficient. And if not ham radio, then what? Now I may be biased because I've been a ham all my life, but I hope that it doesn't happen. And and even though I've got access to the internet and I can go roaming around the world and talk and even see people that I'm talking to, it doesn't stop me from getting on the ham rig. But you know, maybe I'm old broken bones. We'll see.
+Where ham radio is going, I don't know. It may be that one day it will change, or the FCC will finally give auction the frequencies off to somebody else or something. Some of that's already occurred, frankly. I hope not. There still should be a technical entry amateur level to encourage people to learn more and become technically proficient. And if not ham radio, then what? Now I may be biased because I've been a ham all my life, but I hope that it doesn't happen. And even though I've got access to the internet and I can go roaming around the world and talk and even see people that I'm talking to, it doesn't stop me from getting on the ham rig. But you know, maybe I'm old broken bones. We'll see.
 
 Wildcard line, you're on the air. Good morning.
 
@@ -1165,7 +1165,7 @@ Pretty good, pretty good. Last time I talked to you, you were up here in KENI la
 That's right.
 
 [00:56:41] Caller 11 (Super Dave):  
-I got a few things I want to say. I myself have have dabbled a little in micro, you know, tiny those little FM transmitters that are so tiny they run on a nine volt battery.
+I got a few things I want to say. I myself have dabbled a little in micro, you know, tiny those little FM transmitters that are so tiny they run on a nine volt battery.
 
 [00:56:51] Art Bell:  
 Yes.
@@ -1239,7 +1239,7 @@ And I think they started at one and eventually bumped it up to three.
 Right.
 
 [00:59:39] Caller 11 (Super Dave):  
-Well, I don't know what happened, but somehow the FCC decided to come in and shut them down. Now the funny thing is, is just recently these guys have have really closed their offices down and like scaled it down to like just this really small monitoring station right here in Anchorage. So I really find it really hard to believe why they would just all of a sudden crack the whip on a little, you know, town.
+Well, I don't know what happened, but somehow the FCC decided to come in and shut them down. Now the funny thing is, is just recently these guys have really closed their offices down and like scaled it down to like just this really small monitoring station right here in Anchorage. So I really find it really hard to believe why they would just all of a sudden crack the whip on a little, you know, town.
 
 [01:00:01] Art Bell:  
 Well, it's
@@ -1781,7 +1781,7 @@ Yes, it was. Yeah, see, most of these guys getting busted are doing twenty four 
 I know,
 
 [01:25:10] Pat Murphy:  
-And that's the end of any creativity. So I think they are filling a gap in that respect. But I'm wondering because I know that Bill Kennard of the FCC is is interested in this. He's opened the door for the Mass Media Bureau to accept petitions. There's at least four petitions in front of the FCC now to open up some form of low power broadcasting, but I do wonder that if they do legitimize this, how many of these people that are pirates now will in fact get a license?
+And that's the end of any creativity. So I think they are filling a gap in that respect. But I'm wondering because I know that Bill Kennard of the FCC is interested in this. He's opened the door for the Mass Media Bureau to accept petitions. There's at least four petitions in front of the FCC now to open up some form of low power broadcasting, but I do wonder that if they do legitimize this, how many of these people that are pirates now will in fact get a license?
 
 [01:25:43] Art Bell:  
 It's a good question. The very nature of piracy suggests they are not interested in the traditional path to a license, or you might suggest that they would get a license if it was economically feasible. In other words, one of the reasons that some people are doing this is because right now to get a commercial broadcast license, well, you could probably tell me how much do you have to spend.
@@ -1843,7 +1843,7 @@ That's right.
 All right. If somebody came along with a big signal, not twenty thousand watts, but big enough to be clobbering some of your coverage area with some sort of blasphemous pirate station, you'd, you, you'd, you'd really be ticked.
 
 [01:30:24] Pat Murphy:  
-Well, but I think that that the proper means of dealing with that would be what deal with it is a property right and go through a local court to actually counter that. I don't know that that the FCC is is serving the function that it was ever intended to do. I mean, they're getting into culture control, and I'm not a big Howard Stern fan. I do find him humorous at times.
+Well, but I think that that the proper means of dealing with that would be what deal with it is a property right and go through a local court to actually counter that. I don't know that that the FCC is serving the function that it was ever intended to do. I mean, they're getting into culture control, and I'm not a big Howard Stern fan. I do find him humorous at times.
 
 [01:30:50] Art Bell:  
 Ah, Howard's funny,
@@ -2135,7 +2135,7 @@ No, not no. I would disagree with that. I'd have to have it up at least a hundre
 Okay, I think though that you're being unrealistic when you talk about commercial opportunities for these low power stations. I that's where it's going to get unrealistic, and I guarantee you, when you start talking about that, the commercial broadcasters, the group for example that's going to gather here in Las Vegas shortly, would have a heart attack, absolute heart attack.
 
 [01:44:05] Pat Murphy:  
-Oh sure, sure, but it's it's going to take revenue that they aren't getting now, and so it's not really going to be in competition with
+Oh sure, sure, but it's going to take revenue that they aren't getting now, and so it's not really going to be in competition with
 
 [01:44:14] Art Bell:  
 The competition would occur two levels. One level would be in the ratings, and I will now briefly tell my story because that's how I got shut down. When I was young and foolish and in the Air Force, I started a little pirate station in my barracks. You know, just play for people in the barracks, and it was listened to in the barracks. We were playing oldies. Love oldies, still love oldies. And the we got hauled in front of the captain. Our captain, first sergeant, said, "Captain Wasseeb, we went up saw captain, and he said, ' Look, we really can't have the noise and can't have this going on in the barracks. But what you're doing is such a wonderful thing that I have I called Captain So and So. I won't use a name over at the MARS station, military amateur radio station, and he has agreed to provide you with two rooms in MARS station to run your little station. And this was at Amarillo Air Force Base, big Air Force Base back then. It's now been it's no longer there.
@@ -2163,7 +2163,7 @@ Well, certainly if you sold commercials, you would have drawn attention to yours
 But if whatever proposal is made to the FCC is something the broadcasters can live with, then I think it's got a chance. I am a big proponent of low power of broadcasting. I really, really think it's a good idea. I really like the idea, but it's going to have to. I'm realistic. It's going to have to be something the commercial broadcasters can live with, or it doesn't stand a chance. Because you and I both know, money rules.
 
 [01:48:08] Pat Murphy:  
-Oh, sure. And and I don't believe that no matter what they come up with, it's going to do away with the pirates. Because there's a little company up in New York called Ramsey, and they make this delightful little kit that you can make your own little FM stereo station, which is 100 milliwatts.
+Oh, sure. And I don't believe that no matter what they come up with, it's going to do away with the pirates. Because there's a little company up in New York called Ramsey, and they make this delightful little kit that you can make your own little FM stereo station, which is 100 milliwatts.
 
 [01:48:25] Art Bell:  
 I know.
@@ -2235,7 +2235,7 @@ So see, there already the.
 But that was authorized.
 
 [01:50:54] Pat Murphy:  
-But the point is, is that it it would be. I just don't see commercial broadcasters going for fifty to three kilowatts. That truly would be a threat.
+But the point is, is that it would be. I just don't see commercial broadcasters going for fifty to three kilowatts. That truly would be a threat.
 
 [01:51:04] Art Bell:  
 Next issue. Suppose. Well, look. First of all, I think you've gone too far. If you get something a hundred watts at a hundred feet, that's going to cover the average city, isn't it?
