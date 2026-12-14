@@ -521,16 +521,16 @@ Koreans. The North Koreans. is there any update on what's going on with North Ko
 No, not from PsiTech. Not from PsiTech. North Korea is lining up missiles. I mean, they're putting them on on transporter erector launchers, and there's at least six out there right now. Six of them? Mm-hmm. With nuclear devices? No, no, no. So six of them,
 
 [01:09:06] Art Bell:  
-With nuclear devices. No,
+With nuclear devices.
 
 [01:09:08] Edward A. Dames:  
-No, no.
+No, no, no.
 
 [01:09:08] Art Bell:  
-Capable of carrying nuclear. That's
+Capable of carrying nuclear.
 
 [01:09:12] Edward A. Dames:  
-Correct.
+That's correct.
 
 [01:09:12] Art Bell:  
 Russia is in turmoil right now. Ed, Boris Yeltsin again ill, and the Chechen thing flaring up once again. Anything on
