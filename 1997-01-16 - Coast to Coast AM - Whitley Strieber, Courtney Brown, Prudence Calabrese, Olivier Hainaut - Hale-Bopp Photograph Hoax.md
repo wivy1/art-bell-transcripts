@@ -152,7 +152,7 @@ It is just not possible. This object is is too large. If you look at the photogr
 Yes.
 
 [00:16:19] Prudence Calabrese:  
-And those are all accounted for. If you look at any star catalog, star chart, star chart program, computer program, those bright stars would show up, but where this large object is, there just is no star of any magnitude that would even approach showing that the large luminous object.
+And those are all accounted for. If you look at any star catalog, star chart, star chart program, computer program, those bright stars would show up, but where this large object is, there just is no star of any magnitude that would even approach showing such a large luminous object.
 
 [00:16:40] Art Bell:  
 All right, and so the audience understands it is not a single photograph. This man has taken how many over over many many hours in this particular series?
