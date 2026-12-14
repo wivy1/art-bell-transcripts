@@ -1098,8 +1098,11 @@ How are you doing, Dave?
 [01:58:19] Caller 10 (Downtown Dave):  
 Good. Good. Nick, I'm the guy that laid your carpet and introduced you to the Art Bell
 
-[01:58:22] Unknown Speaker 1:  
-Show. Oh, great. Yeah, yeah, I do remember you. How are you doing?
+[01:58:22] Caller 10 (Downtown Dave):  
+Show.
+
+[01:58:23] Nicholas J. Begich:  
+Oh, great. Yeah, yeah, I do remember you. How are you doing?
 
 [01:58:25] Caller 10 (Downtown Dave):  
 Good.
@@ -1274,7 +1277,7 @@ All right, trying to squeeze squeeze squeeze in as much as we can here, Doctor. 
 [02:26:24] Caller 15:  
 Thanks to you, Art, for getting this out on the air. Like getting the lottery to get through.
 
-[02:26:29] Unknown Speaker 2:  
+[02:26:29] Unknown Speaker 1:  
 Yeah.
 
 [02:26:30] Caller 15:  
