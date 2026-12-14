@@ -627,19 +627,19 @@ I don't know. Listen, the point was that when people tell me their story, they c
 [01:24:58] Art Bell:  
 People are that way. All right, we got to do this, so let's do it. Somebody with the cute name of Starry Messenger, you're on the air.
 
-[01:25:06] Caller 1:  
+[01:25:06] Caller 1 (Starry Messenger):  
 Roswells, Art!
 
 [01:25:08] Art Bell:  
 Thank you.
 
-[01:25:08] Caller 1:  
+[01:25:08] Caller 1 (Starry Messenger):  
 Mr. Jacobs, and all the hubrids out there.
 
 [01:25:10] Art Bell:  
 That's Doctor or Professor Jacobs.
 
-[01:25:13] Caller 1:  
+[01:25:13] Caller 1 (Starry Messenger):  
 Oh, sorry about that. Well, hey, my question is: you hear about these abduction stories or encounters that are somewhat sexual in nature? How is this happening exactly? And could this also be suggesting a telepathic link, a virgin birth of sorts scenario? And might this be a reason why we never see aliens with recognizable genitalia?
 
 [01:25:36] Art Bell:  
@@ -663,13 +663,13 @@ It seems to me that that would make sense. But the ears and even the nose a litt
 [01:27:59] Art Bell:  
 Okay, caller, are you still there?
 
-[01:28:00] Caller 1:  
+[01:28:00] Caller 1 (Starry Messenger):  
 Ah, yeah.
 
 [01:28:01] Art Bell:  
 Okay, so you were referring to the distinct lack of sexual identification by physical attribute of the grays, right?
 
-[01:28:12] Caller 1:  
+[01:28:12] Caller 1 (Starry Messenger):  
 Ah, yeah. You know, I always hear the stories and stuff, but you know, we never hear about that feature of it. And I'm just wondering, how is this happening, and how are the people, or how is the women getting pregnant and stuff like that?
 
 [01:28:25] Art Bell:  

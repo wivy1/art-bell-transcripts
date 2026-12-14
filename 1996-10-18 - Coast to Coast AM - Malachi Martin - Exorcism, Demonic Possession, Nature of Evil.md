@@ -1824,34 +1824,58 @@ Okay. All
 [03:12:31] Art Bell:  
 Right. Have have a good morning and stay safe. East East of the Rockies, you're on the air with Dr. Malachi Martin.
 
-[03:12:37] Caller 6:  
+[03:12:37] Caller 6 (Bill):  
 Hi.
 
-[03:12:38] Caller 6:  
-Hi. Good morning to both of you. Mark, like I said, I'm sorry I hadn't been listening this morning, but I am taping it for later listening. Where are you, sir? Yeah, I'm sorry. Where are you? I'm in Fayetteville, North Carolina. Evening, name is Bill. Hi, Bill. Art, I got a question for you, and I also one for Doctor Martin. If I remember correctly, if you want to jog my memory here, you said that you had a story about a Ouija board which you would not dare tell. That's right. Okay, that's that's all I wanted to know about that. But...
+[03:12:38] Caller 6 (Bill):  
+Hi. Good morning to both of you. Mark, like I said, I'm sorry I hadn't been listening this morning, but I am taping it for later listening.
+
+[03:12:45] Art Bell:  
+Where are you, sir?
+
+[03:12:46] Caller 6 (Bill):  
+Yeah, I'm sorry.
+
+[03:12:47] Art Bell:  
+Where are you?
+
+[03:12:48] Caller 6 (Bill):  
+I'm in Fayetteville, North Carolina. Evening, name is Bill.
+
+[03:12:51] Art Bell:  
+Hi, Bill.
+
+[03:12:52] Caller 6 (Bill):  
+Art, I got a question for you, and I also one for Doctor Martin. If I remember correctly, if you want to jog my memory here, you said that you had a story about a Ouija board which you would not dare tell.
+
+[03:13:00] Art Bell:  
+That's right.
+
+[03:13:01] Caller 6 (Bill):  
+Okay, that's that's all I wanted to know about that. But...
 
 [03:13:03] Art Bell:  
 That's all I'm willing to say.
 
-[03:13:04] Caller 6:  
+[03:13:04] Caller 6 (Bill):  
 Yeah. Hey, Doctor Martin. Yeah, it's a pleasure and honor to speak with you, sir. Thanks very
 
 [03:13:09] Malachi Martin:  
 Much.
 
-[03:13:10] Caller 6:  
+[03:13:10] Caller 6 (Bill):  
 Yeah, thank you. I was listening to Art's show earlier, and I believe Sunday night you had a Dreamland thing where you had a séance. Is that correct, Art?
 
 [03:13:19] Art Bell:  
 I have a yeah, I have a recording. I didn't have a séance. I wouldn't. Yeah, yeah, I wouldn't do that. Yeah. but I had somebody on who had conducted a séance, and in the course of that, there was the sound of babies crying, and I played that on the air. Yes, yes, indeed. Yeah,
 
-[03:13:38] Caller 6:  
+[03:13:38] Caller 6 (Bill):  
 I recall. I believe a woman called in and said she heard a female voice in the background as well.
 
 [03:13:42] Art Bell:  
 Yes,
 
-[03:13:43] Caller 6:  
+[03:13:43] Caller 6 (Bill):  
 But nonetheless, Doctor Martin, my question for you is just very simply: what is the the role of a séance in the in the act of demonic possession? And
 
 [03:13:52] Malachi Martin:  
