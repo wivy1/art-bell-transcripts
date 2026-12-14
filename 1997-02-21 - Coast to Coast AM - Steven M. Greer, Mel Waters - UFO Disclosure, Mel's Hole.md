@@ -2811,7 +2811,7 @@ You mean in terms of some sort of spiritual involvement or
 No suicide, Mel?
 
 [02:38:05] Mel Waters:  
-No, no, oh no, no. The the the. I mean i keep I keep the lid on it there because it's an attractive nuisance. You know, when one local kids there climbing on the wall and falling in.
+No, no, oh no, no. The the the. I mean i keep I keep the lid on it there because it's an attractive nuisance. You don't want local kids there climbing on the wall and falling in.
 
 [02:38:17] Art Bell:  
 There's actually no way of knowing whether people have gone in.
