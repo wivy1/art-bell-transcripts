@@ -32,13 +32,13 @@ Rather than a brief history, I think I'll start out with sort of a definition.
 All right.
 
 [00:08:54] Ed Dames:  
-In essence, this was a technique that was used as a military intelligence tool, and it was funded with your tax dollars and my tax dollars. A breakthrough technique that allows any individual to be trained to psychically acquire knowledge of things and events distant in time and space. In essence, we are trained psychics, and we're trained to the degree that someone who graduates from, say, Psi Tech training program, is better than the most gifted natural psychic in history. More consistent and and better at what they do. The breakthrough technique developed in 1983 in the laboratory essentially is the syntax and the grammar, if you will, or the way that the unconscious mind communicates information to conscious awareness. It's if you compare languages, I have so often done. If we're all born with an innate ability, the faculty to speak, but unless we're taught a language, that faculty remains just grunts and and is garbled. So this was the breakthrough discovery: the way in which the grammar and the syntax for the communication of unconscious data to conscious awareness, very accurately, without imagination getting in the way, we're taught how to recognize our imagination from the target: a person, a place, a thing, or an event, and we learn how to suppress and manage analysis, our own personal biases of the incoming data, and keep that out of the way. So what we're left with is very, very accurate data or information about a target. A target being again a person, a place, a thing, or an event anywhere in space or time.
+In essence, this was a technique that was used as a military intelligence tool, and it was funded with your tax dollars and my tax dollars. A breakthrough technique that allows any individual to be trained to psychically acquire knowledge of things and events distant in time and space. In essence, we are trained psychics, and we're trained to the degree that someone who graduates from, say, Psi Tech training program, is better than the most gifted natural psychic in history. More consistent and better at what they do. The breakthrough technique developed in 1983 in the laboratory essentially is the syntax and the grammar, if you will, or the way that the unconscious mind communicates information to conscious awareness. It's if you compare languages, I have so often done. If we're all born with an innate ability, the faculty to speak, but unless we're taught a language, that faculty remains just grunts and is garbled. So this was the breakthrough discovery: the way in which the grammar and the syntax for the communication of unconscious data to conscious awareness, very accurately, without imagination getting in the way, we're taught how to recognize our imagination from the target: a person, a place, a thing, or an event, and we learn how to suppress and manage analysis, our own personal biases of the incoming data, and keep that out of the way. So what we're left with is very, very accurate data or information about a target. A target being again a person, a place, a thing, or an event anywhere in space or time.
 
 [00:10:51] Art Bell:  
 And is it with equal difficulty that you view a target in the present, or go into the future or the past? Is it with equal difficulty, or is one tougher than the other?
 
 [00:11:04] Ed Dames:  
-It's for a trained and experienced technical remote viewer. It is not a difficult process. It's just pretty much cut and dried, like any other vocation, And the application of that technology against the present and past targets, and the present and past are of equal value. Sometimes we run into technical problems in analysis in dealing with future targets, and there the problem is not again with the remote viewing itself, with the perceptual part of the process. It's with analysis. Unless you're a very experienced analyst, you are not going to be able to successfully interpret the data of these of the future targets. Let me give you an example. About a week before the Super Bowl, as a training target in my class, we remote viewed the winner of the Super Bowl, and the the psyche, the the unconscious is really in charge of the stratagem, the way in which it it it delivers up the information about the task to the remote viewer. And in this case, across the board, the remote viewers were sketching the colors on the helmets of the winning team.
+It's for a trained and experienced technical remote viewer. It is not a difficult process. It's just pretty much cut and dried, like any other vocation, And the application of that technology against the present and past targets, and the present and past are of equal value. Sometimes we run into technical problems in analysis in dealing with future targets, and there the problem is not again with the remote viewing itself, with the perceptual part of the process. It's with analysis. Unless you're a very experienced analyst, you are not going to be able to successfully interpret the data of these of the future targets. Let me give you an example. About a week before the Super Bowl, as a training target in my class, we remote viewed the winner of the Super Bowl, and the psyche, the unconscious is really in charge of the stratagem, the way in which it delivers up the information about the task to the remote viewer. And in this case, across the board, the remote viewers were sketching the colors on the helmets of the winning team.
 
 [00:12:16] Art Bell:  
 Really,
@@ -47,7 +47,7 @@ Really,
 But for some targets, if they're too far out, we and the likelihood, hypothetically, if the likelihood of an event does not reach a hundred percent, then we are we get information that's not consistent. So let's say using the Super Bowl again as an example, that the that two weeks prior to the game, it was not it had not been adjudicated at some other level, the winner of the team. Then we would get a mishmash of information and conflicting information and different colors from the opposing teams, and an experienced analyst would know that it has not yet been worked out at another level yet. It has not reached 100% likelihood.
 
 [00:13:02] Art Bell:  
-At the beginning of the season, the NFL season, I I predicted Green Bay to go to the all the way. How did I do that?
+At the beginning of the season, the NFL season, I predicted Green Bay to go to the all the way. How did I do that?
 
 [00:13:12] Ed Dames:  
 I think it was just good guess.
@@ -71,7 +71,7 @@ It's brand new. It's `www.psi-tech.com`, and we have some chat rooms in there. M
 All right. Well, here's a layman type question. Describe for us a typical remote viewing session at Psi Tech. Let's say you want to sit down and try and view Flight 800, and I saw the videotape of the television coverage of your company's work on 800, the actual workings. In other words, you've got how many remote viewers separated from each other, typically?
 
 [00:15:09] Ed Dames:  
-We have six to eight in a team. Any, we don't need more than six to eight on a team. In fact, the the data becomes more difficult to to manage if your teams get too big. And we can satisfy a client or answer a question. Technically, we have a lot of in-house projects too with six to eight viewers, and we run controls. So, for instance, we'll we'll run a problem as an advanced training target in class in the intensive training course that we teach, and we'll divvy up the same target. We'll send a set of random coordinates. People who go through the course are trained only; their unconscious is trained.
+We have six to eight in a team. Any, we don't need more than six to eight on a team. In fact, the data becomes more difficult to manage if your teams get too big. And we can satisfy a client or answer a question. Technically, we have a lot of in-house projects too with six to eight viewers, and we run controls. So, for instance, we'll we'll run a problem as an advanced training target in class in the intensive training course that we teach, and we'll divvy up the same target. We'll send a set of random coordinates. People who go through the course are trained only; their unconscious is trained.
 
 [00:15:53] Art Bell:  
 Yeah, let me let me stop you right there. Random coordinates. What do you mean by that?
@@ -95,7 +95,7 @@ I do, or anyone else that runs. If you are a training remote viewer, you simply 
 So, in other words, I take. I want everybody to understand this. I take as the control a random number. That random number means flight 800 or whatever the target is.
 
 [00:16:31] Ed Dames:  
-That that's correct, and we have to qualify, of course, what we mean by flight 800. You write down the name of the target. You're taught to to remote view specific problems, and that's what this process is. It's a problem-solving tool. Unconscious is our best friend, and it's a master problem solver. So it knows at the collective level and the personal unconscious level what the target is. That we used to say in the intelligence business, it's okay to fool the enemy. It's not okay to fool the enemy, or it's okay to fool the enemy, but it's not okay to fool yourself. You you're really at the unconscious level. It's already at the target. It's already in, since we, our individual unconsciousness, is immersed in the collective. you're all you're doing is turning your unconscious attention to the target in the collective.
+That that's correct, and we have to qualify, of course, what we mean by flight 800. You write down the name of the target. You're taught to remote view specific problems, and that's what this process is. It's a problem-solving tool. Unconscious is our best friend, and it's a master problem solver. So it knows at the collective level and the personal unconscious level what the target is. That we used to say in the intelligence business, it's okay to fool the enemy. It's not okay to fool the enemy, or it's okay to fool the enemy, but it's not okay to fool yourself. You you're really at the unconscious level. It's already at the target. It's already in, since we, our individual unconsciousness, is immersed in the collective. you're all you're doing is turning your unconscious attention to the target in the collective.
 
 [00:17:21] Art Bell:  
 But that assignment of the target-that's the one part I've never quite understood. In other words, Ed Dames assigns a random number, which means a certain target.
@@ -119,7 +119,7 @@ Hi. Let me. I've been informed in no uncertain terms that I read our website add
 And for those who find that too complicated, you can go to the Art Bell website and jump right across. No problem.
 
 [00:21:07] Ed Dames:  
-Let's get back to target reference numbers, formerly called coordinates, formerly about 15 years ago when we first used them. They're irrelevant to the task. They're used for administrative purposes only. If I wanted to turn my attention, as a remote viewer, to the perpetrators of the event down in San Diego, the the persons or person who planted the pipe bomb.
+Let's get back to target reference numbers, formerly called coordinates, formerly about 15 years ago when we first used them. They're irrelevant to the task. They're used for administrative purposes only. If I wanted to turn my attention, as a remote viewer, to the perpetrators of the event down in San Diego, the persons or person who planted the pipe bomb.
 
 [00:21:31] Art Bell:  
 Right.
@@ -143,13 +143,13 @@ The mutually corroborating data is what my company guarantees, and we do not nee
 Still, though, when you've got six, as you get three or four that agree, or five, your confidence level must obviously go up.
 
 [00:23:41] Ed Dames:  
-It goes up, but you know what happens? An interesting thing happens. There, there are levels of unconscious that are interesting. When, when you employ a team, there is, there is at an unconscious level, there's a division of labor. We found, and you'll have, we need lots of data to solve a problem. You can always get meaning immediately. For instance, one could always find where a hostage is or a terrorist is immediately as a trained technical remote viewer. But you still have to determine the geographical location, and that's the context I'm talking about. And so we need sessions that are are rich in other data, and it's not good enough for all six or eight viewers to describe only the room and the health state the hostage is associated with.
+It goes up, but you know what happens? An interesting thing happens. There, there are levels of unconscious that are interesting. When, when you employ a team, there is, there is at an unconscious level, there's a division of labor. We found, and you'll have, we need lots of data to solve a problem. You can always get meaning immediately. For instance, one could always find where a hostage is or a terrorist is immediately as a trained technical remote viewer. But you still have to determine the geographical location, and that's the context I'm talking about. And so we need sessions that are rich in other data, and it's not good enough for all six or eight viewers to describe only the room and the health state the hostage is associated with.
 
 [00:24:30] Art Bell:  
 You've got to know where. How do you do that? How do you find out where?
 
 [00:24:33] Ed Dames:  
-We we there again. There is actually a division of labor that's agreed upon at the unconscious level. Two remote viewers will produce information. Let's go back to the hostage example. on the outside of a building. Two remote viewers will describe the interior of the building. Two others might go, and this is done spontaneously. Will describe the geographical terrain, or I can simply retask, refocus the targeting, and use wherever the viewer's original technical remote viewing probe took off from. I can use that as a leverage point and say, " What's over here? What's over here?" Using very specific movement exercises. I know this is complicated, but it's a complex tool. It can be very simple, as simple as learning how to how to do a multiplication problem, or it can be advanced to solving a very advanced differential equation. It's all mathematics, but it starts simple and it can become very complex. But those the the tools that we have at our disposal as technical remote viewers, as experienced remote viewers, can indeed solve very complex problems. Some are easy. For instance, this metal sphere that was found in Texas the other day.
+We we there again. There is actually a division of labor that's agreed upon at the unconscious level. Two remote viewers will produce information. Let's go back to the hostage example. on the outside of a building. Two remote viewers will describe the interior of the building. Two others might go, and this is done spontaneously. Will describe the geographical terrain, or I can simply retask, refocus the targeting, and use wherever the viewer's original technical remote viewing probe took off from. I can use that as a leverage point and say, " What's over here? What's over here?" Using very specific movement exercises. I know this is complicated, but it's a complex tool. It can be very simple, as simple as learning how to how to do a multiplication problem, or it can be advanced to solving a very advanced differential equation. It's all mathematics, but it starts simple and it can become very complex. But those the tools that we have at our disposal as technical remote viewers, as experienced remote viewers, can indeed solve very complex problems. Some are easy. For instance, this metal sphere that was found in Texas the other day.
 
 [00:25:51] Art Bell:  
 Yes.
@@ -176,13 +176,13 @@ Another story. Well,
 Well, fine. Let's hear it. Everybody wants to know. Telstar 401, a major geosynchronous communication satellite, multi-million dollar, multi-million dollar, just suddenly gone.
 
 [00:26:17] Ed Dames:  
-Well, it didn't break, and it didn't get hit by a meteoroid. It was decommissioned. It was not decommissioned by anybody that we know. And so when we when we find things like that, very enigmatic and extremely interesting. In this case, I hate to use the word. I'm loath to use it, but it was a UFO that decommissioned Telstar 401. And what my company does for living is to put together all of the science, engineering, and technical data that allowed that to happen. And so we recreate the event, the way, and we we establish how the satellite was decommissioned, exactly what happened, and what the perpetrators in this case
+Well, it didn't break, and it didn't get hit by a meteoroid. It was decommissioned. It was not decommissioned by anybody that we know. And so when we when we find things like that, very enigmatic and extremely interesting. In this case, I hate to use the word. I'm loath to use it, but it was a UFO that decommissioned Telstar 401. And what my company does for living is to put together all of the science, engineering, and technical data that allowed that to happen. And so we recreate the event, the way, and we establish how the satellite was decommissioned, exactly what happened, and what the perpetrators in this case
 
 [00:27:14] Art Bell:  
 Were. They were they angry at the Fox programming carried on it? I
 
 [00:27:18] Ed Dames:  
-Don't know. We actually did not look. We were so surprised that there was a an ovoid vehicle or ovoid object that was associated with decommissioning. It was an artificial object that was actually alien. We were so surprised that we we just stopped and we'll pick it up another
+Don't know. We actually did not look. We were so surprised that there was a an ovoid vehicle or ovoid object that was associated with decommissioning. It was an artificial object that was actually alien. We were so surprised that we just stopped and we'll pick it up another
 
 [00:27:35] Art Bell:  
 Day. Decommissioned. When you say decommissioned,
@@ -233,10 +233,10 @@ Can locate the body.
 Yes, and if the person is alive, then we'll locate the present position of the person. Now, are are we are we going to ruffle the feathers of I don't know this man? Are we going? Does he want to disappear? Are we doing something that we shouldn't be doing here?
 
 [00:30:33] Art Bell:  
-I I don't have that answer.
+I don't have that answer.
 
 [00:30:34] Ed Dames:  
-If this were if he were I mean if you were he or if you wanted to to drop off the face of the earth, I'm not sure you want you would want former psychic spies hunting you down and locating you, so I'm not sure about the the ethicalness of of this. We're going to do it, but I'm a little bit questioning.
+If this were if he were I mean if you were he or if you wanted to drop off the face of the earth, I'm not sure you want you would want former psychic spies hunting you down and locating you, so I'm not sure about the the ethicalness of of this. We're going to do it, but I'm a little bit questioning.
 
 [00:30:53] Art Bell:  
 How frequently are ethics an issue in remote viewing? In other words, how many time, what percentage of the time when people or companies, individuals come to you and they want you to do a job, how many times does it appear to be an ethical problem to you?

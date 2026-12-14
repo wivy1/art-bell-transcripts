@@ -29,7 +29,7 @@ All right, excellent. Glad to have you both with us. René, you're not going to 
 Well, not tonight. Have to watch the show for that.
 
 [00:00:34] Art Bell:  
-Uh huh. I I could guess at a few. I could guess at Roswell. I could guess at Bentwaters in England. And after that, start having a hard time. There was maybe one at Socorro, and all time. That's about all I can think of offhand. When you're talking about actual crashes, I mean that is correct. Is is it crashes or incidents?
+Uh huh. I could guess at a few. I could guess at Roswell. I could guess at Bentwaters in England. And after that, start having a hard time. There was maybe one at Socorro, and all time. That's about all I can think of offhand. When you're talking about actual crashes, I mean that is correct. Is it crashes or incidents?
 
 [00:01:02] René Barnett:  
 Incidents.
@@ -56,10 +56,10 @@ Ah, I would say that's a very good possibility.
 A very good possibility. All right. So then I know I probably have four. Kevin, you've written the history of UFO crashes. How many crashes? Now crashes, boy, that's serious. That's not like lights. That's like crashes. How many have there been?
 
 [00:01:44] Kevin Randle:  
-If you go back into the 19th century, and I think the one of the the first one chronicled in the book is actually 1886. We can document reports of about 125. Of those, I think maybe four are good solid cases. The rest of them are hoaxes, misidentifications, wild guesses, single witness reports that have no additional corroborative information for them. So we take a look at all of that kind of information and try to put together a good, solid chronology of this from the 19th century up until I think 1989 is the last one figured in the book.
+If you go back into the 19th century, and I think the one of the first one chronicled in the book is actually 1886. We can document reports of about 125. Of those, I think maybe four are good solid cases. The rest of them are hoaxes, misidentifications, wild guesses, single witness reports that have no additional corroborative information for them. So we take a look at all of that kind of information and try to put together a good, solid chronology of this from the 19th century up until I think 1989 is the last one figured in the book.
 
 [00:02:26] Art Bell:  
-All right, Kevin, I I think you ought to tell the audience a little bit about yourself. Why are you into the UFO subject material? How'd you get into it? That kind of thing.
+All right, Kevin, I think you ought to tell the audience a little bit about yourself. Why are you into the UFO subject material? How'd you get into it? That kind of thing.
 
 [00:02:35] Kevin Randle:  
 Well, I always blamed my mother.
@@ -80,7 +80,7 @@ That's what she said. And so it wasn't it wasn't a large leap in into into the U
 Usually, when people are at that sensitive point that you just described, A.B.D., they are loath to talk about things like UFOs.
 
 [00:03:33] Kevin Randle:  
-Well, interestingly enough, I've conferred with with the my advisor, and I'm probably going to end up doing a dissertation that relates to the abduction phenomenon.
+Well, interestingly enough, I've conferred with the my advisor, and I'm probably going to end up doing a dissertation that relates to the abduction phenomenon.
 
 [00:03:44] Art Bell:  
 My my, how the world changes!
@@ -92,28 +92,28 @@ Absolutely.
 So, in other words, that that could either it's going to be part of it.
 
 [00:03:49] Kevin Randle:  
-Yes. What what I think my my point of view has been, and and I think is what we need to do in the UFO phenomena is elevate us from the the amateur, if you will, as science in other realms have done. Move move ourselves up to the next level where we're looking at it with a more logical mind, looking at it more seriously than we have in the past. It's great to have the people out there chasing the lights in the sky, but after you've found a hundred thousand cases or two hundred thousand cases, there's not much more that we can add to our knowledge. And I think we need from that realm to the next level, where we're doing conscious research and and and performing experimentation, if you will, looking for the the hard physical evidence that the phenomenon actually exists. I mean, you know it exists. I know it exists. We've got to convince the journalistic community and the scientific community that this is something that deserves a good scientific look. And I don't think there's been a good scientific investigation of the UFO phenomenon since it began.
+Yes. What what I think my my point of view has been, and I think is what we need to do in the UFO phenomena is elevate us from the amateur, if you will, as science in other realms have done. Move move ourselves up to the next level where we're looking at it with a more logical mind, looking at it more seriously than we have in the past. It's great to have the people out there chasing the lights in the sky, but after you've found a hundred thousand cases or two hundred thousand cases, there's not much more that we can add to our knowledge. And I think we need from that realm to the next level, where we're doing conscious research and performing experimentation, if you will, looking for the hard physical evidence that the phenomenon actually exists. I mean, you know it exists. I know it exists. We've got to convince the journalistic community and the scientific community that this is something that deserves a good scientific look. And I don't think there's been a good scientific investigation of the UFO phenomenon since it began.
 
 [00:05:00] Art Bell:  
 Well, later we will talk of Dr. Steven Greer and his efforts and what you think of that and so forth. Let me turn for a second to René. René, you've got a segment coming up on the top ten UFO incidents, I guess, of all time.
 
 [00:05:14] René Barnett:  
-Well, yes. In in recent history, I guess actually the phenomenon kind of kicked off, and I'll give away another of our top ten with the Kenneth Arnold sighting, which was in 1947, as well as the Roswell incident. So it's celebrating its 50th anniversary in the month of June.
+Well, yes. In recent history, I guess actually the phenomenon kind of kicked off, and I'll give away another of our top ten with the Kenneth Arnold sighting, which was in 1947, as well as the Roswell incident. So it's celebrating its 50th anniversary in the month of June.
 
 [00:05:34] Art Bell:  
 Remind me and the audience, Kenneth Arnold.
 
 [00:05:37] René Barnett:  
-Yes, and you know Kevin is actually the expert, but I can tell you that I believe it was. Correct me if I'm wrong, Kevin. June 24th, 1947, Kenneth Arnold was a pilot, and he saw a flying, or what he saw looked like a a saucer, and that was actually when the term flying saucer was was coined, which is another important thing about that event.
+Yes, and you know Kevin is actually the expert, but I can tell you that I believe it was. Correct me if I'm wrong, Kevin. June 24th, 1947, Kenneth Arnold was a pilot, and he saw a flying, or what he saw looked like a saucer, and that was actually when the term flying saucer was coined, which is another important thing about that event.
 
 [00:06:06] Kevin Randle:  
-If I might, sure. What Kenneth Arnold saw, excuse me, near Mount near Washington on June 24th, you were right, was nine objects moving with this motion that he described like saucers skipping across the pond. So he really wasn't describing the shape of the objects as saucer, but their motion like saucers, and he said they were crescent shaped objects. And and what is important about the Arnold sighting, of course, is it began the whole UFO phenomena, the modern phenomena, alerted the media to it. But as Arnold's sighting ended, there was a fellow named Fred Johnson who saw the same but Johnson reported that his compass began to spin wildly as these objects neard him. So we have the first of the electromagnetic effects, and the Air Force, and and you really can't blame them in 1947. The Air Force decided that the action of the compass was not related to the appearance of the UFOs. We now know about the electromagnetic effects, but at that point there didn't seem to be any causal relationship between the appearance of the objects and and the spinning of his compass.
+If I might, sure. What Kenneth Arnold saw, excuse me, near Mount near Washington on June 24th, you were right, was nine objects moving with this motion that he described like saucers skipping across the pond. So he really wasn't describing the shape of the objects as saucer, but their motion like saucers, and he said they were crescent shaped objects. And what is important about the Arnold sighting, of course, is it began the whole UFO phenomena, the modern phenomena, alerted the media to it. But as Arnold's sighting ended, there was a fellow named Fred Johnson who saw the same but Johnson reported that his compass began to spin wildly as these objects neard him. So we have the first of the electromagnetic effects, and the Air Force, and you really can't blame them in 1947. The Air Force decided that the action of the compass was not related to the appearance of the UFOs. We now know about the electromagnetic effects, but at that point there didn't seem to be any causal relationship between the appearance of the objects and the spinning of his compass.
 
 [00:07:14] Art Bell:  
 I probably should know about the Arnold, more about the Arnold incident. Has it been, in effect, buried a little bit by Roswell occurring in the same year?
 
 [00:07:25] Kevin Randle:  
-It has taken taken a back seat to the to the Roswell case because of the the number of witnesses involved and the importance of the of the Roswell case, but Kenneth Arnold, citing he's always blamed as the man who started the whole UFO phenomenon with his sighting near Mount Rainier, so he's given given credit for that. But what is what has become important is that the Arnold sighting is not stand alone. It's not a single witness sighting as we had thought when it was first reported. The Arnold seeing the object from his airplane. We've now got a witness on the ground that corroborates what he says. So now it's become multiple witness. So it's a much more powerful sighting than it than it was when when when it was first reported.
+It has taken taken a back seat to the to the Roswell case because of the number of witnesses involved and the importance of the of the Roswell case, but Kenneth Arnold, citing he's always blamed as the man who started the whole UFO phenomenon with his sighting near Mount Rainier, so he's given given credit for that. But what is what has become important is that the Arnold sighting is not stand alone. It's not a single witness sighting as we had thought when it was first reported. The Arnold seeing the object from his airplane. We've now got a witness on the ground that corroborates what he says. So now it's become multiple witness. So it's a much more powerful sighting than it than it was when when when it was first reported.
 
 [00:08:05] Art Bell:  
 Well, a pilot sighting is interesting stuff. Anyway, I guess at that point there would not have been a lot of fear. part of a pilot to report something like this that occurred after that time. Would that be correct, Kevin?
