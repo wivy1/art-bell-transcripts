@@ -1472,7 +1472,7 @@ Oh, I don't think they're going to do anything to me, you know. I'm just a littl
 All right, very good. I'm sure they are. And on the toll-free line, you're on the air with Representative Duke in Colorado. Hello.
 
 [01:59:03] Caller 20:  
-Art, just oh, I'm calling from Seattle, KBI.
+Art, just oh, I'm calling from Seattle, KVI.
 
 [01:59:06] Art Bell:  
 Yes, sir.

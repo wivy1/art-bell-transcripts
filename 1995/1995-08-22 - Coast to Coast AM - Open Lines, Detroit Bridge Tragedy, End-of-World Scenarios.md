@@ -2150,7 +2150,7 @@ Ha ha!
 They're coming to take me away. Ha ha! Remember that one? Got to be old enough for that one too. Wild card line, you're on the air.
 
 [02:23:09] Caller 32:  
-Yes, good morning, calling from KX Portland.
+Yes, good morning, calling from KEX Portland.
 
 [02:23:11] Art Bell:  
 Yes, sir.

@@ -848,7 +848,7 @@ No, no, and this is now going by a veterinarian's examination of several animals
 All right, west of the Rockies, you're on the air with Linda Moulton Howe. Hello,
 
 [01:32:41] Caller 4:  
-Art. Hi, I'm West 1190 KX in Oregon.
+Art. Hi, I'm West 1190 KEX in Oregon.
 
 [01:32:44] Art Bell:  
 Yes,

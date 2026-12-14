@@ -128,7 +128,7 @@ Good morning, Art. Hi. How you doing?
 Ah, very well. Thank you.
 
 [00:23:54] Caller 2:  
-I've been listening to your show, and I got the guys at work here in in Washington here, KBI, listening, and yeah, you're excellent.
+I've been listening to your show, and I got the guys at work here in in Washington here, KVI, listening, and yeah, you're excellent.
 
 [00:24:03] Caller 2:  
 I I wanted to bring up that I haven't heard you talk too much about the power surge that we had.

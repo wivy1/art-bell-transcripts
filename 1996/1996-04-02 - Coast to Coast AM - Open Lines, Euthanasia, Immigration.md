@@ -1150,7 +1150,7 @@ How are you today?
 Fine.
 
 [01:18:33] Caller 15 (Andreas):  
-This is Andreas, the American avatar from KOMO or KBI.
+This is Andreas, the American avatar from KOMO or KVI.
 
 [01:18:37] Art Bell:  
 Yes, sir.

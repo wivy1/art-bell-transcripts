@@ -1469,7 +1469,7 @@ There goes your garage. And if things go as usual, you probably just bought a br
 How many of you know that this coming Sunday is Grandparents Day? Actually, I didn't know that. It is. It's Grandparents Day. Be a good time to think about your grandparents, wouldn't Back to the phones west of the Rockies, you're on the air.
 
 [01:42:10] Caller 31 (Pete):  
-Hi, Art. This is Pete in Portland. Hello, Pete on KX. Yes. Hey, do you remember a couple of years ago, or last year, the U.S. Navy and the Turkish Navy were having a military exercise in the Mediterranean or the Bosporus, and one of our Sea Sparrow anti-aircraft missile launchers locked onto a Turkish ship, launched, and killed the captain and some of his crew.
+Hi, Art. This is Pete in Portland. Hello, Pete on KEX. Yes. Hey, do you remember a couple of years ago, or last year, the U.S. Navy and the Turkish Navy were having a military exercise in the Mediterranean or the Bosporus, and one of our Sea Sparrow anti-aircraft missile launchers locked onto a Turkish ship, launched, and killed the captain and some of his crew.
 
 [01:42:36] Art Bell:  
 I do recall the incident. Yes, Pete.

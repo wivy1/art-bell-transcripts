@@ -1671,7 +1671,7 @@ You have to understand the reason. You must get this guy on the air, Art.
 Well, obviously, obviously, wildcard line. You're on the air with William Thomas. Hello.
 
 [02:41:16] Caller 12 (Aaron):  
-Hello, this is the Curioser, Aaron. I'm calling to you, calling you from KBI five seventy Country, and a longtime listener, first time caller, and I had a question about the law. It's been on your show before. How it applies to chemtrails and these experiments? It's the law against government experiment on the public and on people.
+Hello, this is the Curioser, Aaron. I'm calling to you, calling you from KVI five seventy Country, and a longtime listener, first time caller, and I had a question about the law. It's been on your show before. How it applies to chemtrails and these experiments? It's the law against government experiment on the public and on people.
 
 [02:41:35] Art Bell:  
 Oh yes, okay, William. Where is this now? There was this incredible law we talked about some time ago that allowed for experimentation with the permission of local authorities, if memory serves me, or something like that.
