@@ -12,7 +12,7 @@ And here's a little note from Seattle, Washington, that I thought was appropriat
 
 Also, down in Phoenix, Doc Berry, longtime caller, talk radio pro, I guess you'd call him, Doc Berry, quite liberal, but we've always had a lot of fun sparring back and forth. And I know we can hear me down in Phoenix now on KFYI. Sent me a little box with two rolls of fax paper included, which I thought was very nice of Doc Berry to do. Thank you, Doc. And it says, " Hope the enclosed fax paper fits your machine." Yes, Doc, it does. P.S. If not, please donate to the NRA. Doc, it fits, so I won't do that. But thanks for the paper.
 
-Now, the news of the day. Denny's, Denny's. It was supposed to be in America's past, but here it is now. Thirty years ago, they wrote the Civil Rights Law, and in it, they provided great big penalties, financial ones, for companies that discriminate. At any rate, Denny's will pay millions-forty-six of them-that's a big, big suit to victims of racial discrimination. It will be distributed to black customers of Denny's. It is the largest settlement in history, so that's not a trivial matter. The biggest settlement in history, the government says it sends a message, and it does. Six black Secret Service agents in Maryland, on their way to provide security for the president, stopped in at Denny's, and had to sit there, and sit there, and sit there while others were served. They will each individually receive thirty-five thousand dollars from the settlement. One thousand others apparently have filed complaints that range from having to pay for food in advance, which is certainly an insult, or having to wait for a table, or having to pay some kind of cover charge to get in in the first place. Well, I'll tell you, Denny's will take many corrective steps. They're going to provide all kinds of sensitivity training and such for their employees. And you have to wonder whether racial prejudice ever really is going to end in America. Indeed, the world. It is obviously still there, and it's pretty ugly stuff.
+Now, the news of the day. Denny's, Denny's. It was supposed to be in America's past, but here it is now. Thirty years ago, they wrote the Civil Rights Law, and in it, they provided great big penalties, financial ones, for companies that discriminate. At any rate, Denny's will pay millions-forty-six of them-that's a big, big suit to victims of racial discrimination. It will be distributed to black customers of Denny's. It is the largest settlement in history, so that's not a trivial matter. The biggest settlement in history, the government says it sends a message, and it does. Six black Secret Service agents in Maryland, on their way to provide security for the president, stopped in at Denny's, and had to sit there, and sit there, and sit there while others were served. They will each individually receive $35,000 from the settlement. One thousand others apparently have filed complaints that range from having to pay for food in advance, which is certainly an insult, or having to wait for a table, or having to pay some kind of cover charge to get in in the first place. Well, I'll tell you, Denny's will take many corrective steps. They're going to provide all kinds of sensitivity training and such for their employees. And you have to wonder whether racial prejudice ever really is going to end in America. Indeed, the world. It is obviously still there, and it's pretty ugly stuff.
 
 The Trade Center. The four defendants in the bombing of the Trade Center in New York were sentenced yesterday, and they will never see the light of day again. Six Islamic fundamentalist terrorists got forever. Plus, they each got 240 years. It is the life expectancy of the six that were killed, 1,000 injured. Their goal apparently had been, get this, folks, to topple the North Tower into the South Tower. Now, can you imagine? Had that actually occurred, can you even imagine how many people would have been killed? It would have been thousands. At any rate, do you think this tough sentence? Well, what do you think it'll do? Will it slow down terrorism? Do you suppose? Well, I don't know about that one. You might assume that it will. It's a tough sentence. Or do you think there's going to be now a lot more terrorism in the United States?
 
@@ -26,7 +26,7 @@ NBC did a two-hour special last night. On a subject that I found riveting, fasci
 
 One woman, I tell you, my spine began the old familiar tingle at the story of one particular woman who was about to go into a building, and she said, " I felt a hand on my shoulder, trying to stop me, and I kept going." And she got up near the steps of the building, and she said, " And the hand came back to my shoulder and held it hard, and held me back, and said, ' I wouldn't go in there right now, or just at this moment.'" Well, she didn't. Instead, she went across the street to a church, and once again, was spoken to by this angel. When she walked back outside, there were ambulances and police cars all over the place. And across the street, in the building to which she was going to go, there had just been a murder. A woman had been killed in an elevator. So, there you've got it. I thought we would talk a little bit about angels. If any of you happen to catch that, do you conclude after watching that program that angels are real, real, or are they some sort of hallucination brought on by stressful times? Certainly, when you're close to dying, it would be called a very stressful time, wouldn't it?
 
-So, Doctor Koop and President Carter want to raise the price of cigarettes by two dollars per pack, huh? Just what I wanted to hear this morning.
+So, Doctor Koop and President Carter want to raise the price of cigarettes by $2 per pack, huh? Just what I wanted to hear this morning.
 
 And then this I read to you yesterday, and I want to touch on it again because we should have pulled a lot more from this story than we did. The Clinton administration is working on creating an identification card that every American is going to need to interact with any federal government agency. The card initiative came into the forefront at last month's Card Tech Secure Tech conference in Crystal City, Virginia, as federal agencies, including U.S. Postal Service and the IRS, began detailing their various proposals.
 
@@ -411,7 +411,7 @@ Yes,
 But that is not a reason to start risking the rights of Americans. As Abraham Lincoln said, " Those who trade rights for security, neither ask nor deserve either of them."
 
 [00:35:01] Art Bell:  
-Right, exactly right. All right, sir. Well, I take your comment and I thank you. And it is yet another comment dimension to the card business. I don't know. There's a lot of ills that would be controllable with such a card. A lot of crime would be eliminated. A lot of welfare cheating would be eliminated. A lot of cheating the government period would be eliminated. Illegal immigration could be taken care of. At least we'd have the right to ask who's an American citizen and who is not. But there would be a trade-off, wouldn't there? There might be more comfort. There might be more security for the average citizen, even economic security. I mean, you look at California, and they're spending about three billion dollars a year on illegal immigrants. That amounts to about a tenth of the total state budget. They're going broke. They are going broke. They cannot continue to do it. So something's got to be done. Here is a proposal to do it. What do you think about it? So far, kind of a mixed reaction. On the toll-free line, you're on the air. Good morning.
+Right, exactly right. All right, sir. Well, I take your comment and I thank you. And it is yet another comment dimension to the card business. I don't know. There's a lot of ills that would be controllable with such a card. A lot of crime would be eliminated. A lot of welfare cheating would be eliminated. A lot of cheating the government period would be eliminated. Illegal immigration could be taken care of. At least we'd have the right to ask who's an American citizen and who is not. But there would be a trade-off, wouldn't there? There might be more comfort. There might be more security for the average citizen, even economic security. I mean, you look at California, and they're spending about $3 billion a year on illegal immigrants. That amounts to about a tenth of the total state budget. They're going broke. They are going broke. They cannot continue to do it. So something's got to be done. Here is a proposal to do it. What do you think about it? So far, kind of a mixed reaction. On the toll-free line, you're on the air. Good morning.
 
 [00:36:15] Caller 5:  
 Good morning.
@@ -504,7 +504,7 @@ Welcome into the best talk radio in the nighttime, growing like crazy, new affil
 
 And I've got a fax here from Doc Berry that I want to read. He sent me several on this subject, and he's referencing my comments on the cutback of the military. And he says, " You did it again, telling a caller that we have cut back on the military drastically. The defense budget has been cut by less than seven percent. You keep repeating a lie that drastic and huge cuts in defense have happened. You lie to your audience, and you keep doing it, Doc Barry, Phoenix. No, Doc, I have a very different take on it, and I do think that the military has been cut back on drastically. And I have a lot of reasons to believe that, Doc. I think the figure is more like twenty-five percent than seven in terms of budget cutback. In terms of actual cutback in the military, believe me, Doc, we have cut way back. Look at the base closures. Look at the early retirements. Look at the people that are just being discharged for the good of the service, or at the convenience of the service. No, Doc, I think we have cut back drastically, and I firmly, firmly believe that. And I think we're going to find out. I hope we don't find out, but I have a deep fear, and I'm telling you the truth now that if we get involved in Korea, which I'm afraid is ultimately inevitable. I don't. This administration is going to put it off for as long as they can, raising the price ultimately, in my opinion. But when we finally get involved in Korea, somebody's going to open up a second front. Somebody like Saddam Hussein or the Colonel or somebody or another is going to do it. Then we'll find out.
 
-There's news this morning that Dr. Koop, the bearded one, and President Carter, are getting together to urge the president to pressure the president. Who knows? Maybe they'll even go on a hunger strike to raise the price of cigarettes two dollars a pack, two dollars a pack, on top of what they already cost. And I got this little letter that I thought was so appropriate from somebody in Seattle. Just a note, Art. I hear you on KVI, Hot Talk Seattle. Love it. Call, but can't get through. Thought they can have my cigarettes when they pry them from my cold, dead lips. Keep it up, Mike number eleven.
+There's news this morning that Dr. Koop, the bearded one, and President Carter, are getting together to urge the president to pressure the president. Who knows? Maybe they'll even go on a hunger strike to raise the price of cigarettes $2 a pack, $2 a pack, on top of what they already cost. And I got this little letter that I thought was so appropriate from somebody in Seattle. Just a note, Art. I hear you on KVI, Hot Talk Seattle. Love it. Call, but can't get through. Thought they can have my cigarettes when they pry them from my cold, dead lips. Keep it up, Mike number eleven.
 
 By the way, does anybody have any more news? I went off the air yesterday, trying to find out about that disease in England that so many of you were telling me about, and I can't find it on CNN. I can't find it on the wire services. I just can't find out anything about it. So, but that's not unusual for this kind of a story, is it?
 
@@ -790,7 +790,7 @@ Okay, well, instead of not paying your taxes, right? If people like thinking abo
 Right.
 
 [00:58:59] Caller 9:  
-Right. A hundred and sixty dollars worth of food stamps for twenty five dollars.
+Right. $160 worth of food stamps for $25.
 
 [00:59:03] Art Bell:  
 I see.
@@ -811,7 +811,7 @@ Who had? Yeah, but who had first offered you food stamps and and proven that she
 Well, maybe I did, but see, I just I feel sorry for people, and I I've learned my lesson not to help.
 
 [00:59:47] Art Bell:  
-You know what? You know what? Let me tell you. Same thing happened to me. I was at a little Seven Eleven in Las Vegas. This lady came to me with this terrible story with a child. Said she needed to get back to California. Please, please, would you help me? Give me some money. I'll send it back to you. I said okay. I think I gave her thirty-five dollars, and I expected she was with her child on the way to California. Next night, went back to the same place. There she was, hustling somebody with the exact same story.
+You know what? You know what? Let me tell you. Same thing happened to me. I was at a little Seven Eleven in Las Vegas. This lady came to me with this terrible story with a child. Said she needed to get back to California. Please, please, would you help me? Give me some money. I'll send it back to you. I said okay. I think I gave her $35, and I expected she was with her child on the way to California. Next night, went back to the same place. There she was, hustling somebody with the exact same story.
 
 [01:00:14] Caller 9:  
 Feel real bad inside, honest.
@@ -917,7 +917,7 @@ And I understand the Presidio at San Francisco that Gorbachev has an office ther
 That is correct. He has an office in the Presidio. Yes.
 
 [01:05:49] Caller 10 (Marie):  
-Going Norton Air Force Base, and now they're spending about three million dollars renovating a base in Michigan that is scheduled for closure.
+Going Norton Air Force Base, and now they're spending about $3 million renovating a base in Michigan that is scheduled for closure.
 
 [01:06:01] Art Bell:  
 Well, Doc Barry insists that's his name. That it's only a seven percent cutback, and I don't believe that at all. He thinks that I'm intentionally misleading the audience. Thank you very much for the call. That I am lying to you all when I'm suggesting these are severe cutbacks. Well, I believe they are, and I believe that it's easily documented. And the budget has certainly been cut back more than seven percent. And if you look at the plan, I think it's in the next five years, is it? It was planned to be cut back by twenty-five percent, and those are the words of Dick Cheney, who was warning against continuing the process.
@@ -1176,7 +1176,7 @@ Yes, I have.
 Yeah, that is some seriously scary stuff.
 
 [01:19:55] Art Bell:  
-I know it, and so is where our economy is headed. Can you imagine having to shell out 400 billion dollars? In other words, all of our tax money for for the debt.
+I know it, and so is where our economy is headed. Can you imagine having to shell out $400 billion? In other words, all of our tax money for for the debt.
 
 [01:20:07] Caller 15:  
 Yeah, I'm going to pick up that Figgie deal. I urge all your listeners to do the same. Something's going to happen soon.
@@ -1203,7 +1203,7 @@ Also I was going to tell you Art I really do disagree with you about what happen
 Well he may yet get his day in court
 
 [01:21:20] Caller 15:  
-I know and I'm hoping big time I'm praying for the guy I mean this you know the Seventh Amendment guarantees everyone in this country the right on a civil suit of over twenty dollars the right to a jury trial and he was never given that
+I know and I'm hoping big time I'm praying for the guy I mean this you know the Seventh Amendment guarantees everyone in this country the right on a civil suit of over $20 the right to a jury trial and he was never given that
 
 [01:21:34] Art Bell:  
 Oh I certainly agree with that aspect
@@ -1223,7 +1223,7 @@ All right, sir. Thank you. Well, a lot of it will hang on whether he really ille
 [01:22:53] Art Bell:  
 Good morning, everybody. Welcome into the best talk radio in the nighttime. Period. We're right here, wherever that is on your dial, up and down the dial, kind of like the old WKRP song. Well, there's a lot going on. I guess there's been some sort of encounter near Haiti. Shots fired over the bow, that sort of thing. A lot of news we're tracking, and let me just mention a little bit of it.
 
-Dr. Koop and President Carter are getting together, trying to urge old President A to raise the price of cigarettes by two dollars a pack. They think that's just a spiffy idea. So, looks like we're going to have that argument again.
+Dr. Koop and President Carter are getting together, trying to urge old President A to raise the price of cigarettes by $2 a pack. They think that's just a spiffy idea. So, looks like we're going to have that argument again.
 
 There is a story about a disease in England that I'm trying desperately to get hold of. Somebody just sent me some instructions on how to resurrect it from America Online, and I'm going to try to do that.
 
@@ -1243,7 +1243,7 @@ That's very different than simply going door to door randomly, sort of a knock, 
 
 What about you? We're also talking about the postal service distributing a national identification card, because that has now been proposed, and I wonder how you feel about it. If it would cut down on illegal immigration, which it would; if it would cut down on government fraud, which it would; would you accept such a card, or would you basically regard it as the mark of the beastie.
 
-Then there's Denny's, a 46 million dollar settlement for alleged, or now admitted. Actually, they're paying the 46 million dollars without admitting it. But it was in settlement for alleged discrimination. Wonder how you feel about that.
+Then there's Denny's, a 46 million dollar settlement for alleged, or now admitted. Actually, they're paying the $46 million without admitting it. But it was in settlement for alleged discrimination. Wonder how you feel about that.
 
 The Trade Center Group, four of them, going away for ever and ever.
 
@@ -1801,7 +1801,7 @@ I didn't expect to get a direct shot in.
 Well, then why did you call? Oh, I see. We don't screen calls. We just, you know, we just put you on the air.
 
 [01:52:33] Caller 23:  
-Okay. Well, great. I just received a fax from a friend of mine on the Hawaiian legislature has voted, or I think the legislative committee has said that if the national debt gets to six trillion dollars, or if the president of the Congress does something to subvert the Congress,
+Okay. Well, great. I just received a fax from a friend of mine on the Hawaiian legislature has voted, or I think the legislative committee has said that if the national debt gets to $6 trillion, or if the president of the Congress does something to subvert the Congress,
 
 [01:52:54] Art Bell:  
 Yes, it is called the ultimatum resolution.
@@ -2269,7 +2269,7 @@ I guess that's a pickup from. I'm so used to hearing Howard Stern referred to as
 Well, he is.
 
 [02:11:54] Caller 27:  
-At any rate, the local gentleman who was really investigating a lot of the background regarding Linda Thompson, I had a guest on just before he was let go, and I cannot remember the name of the guest. But he published a thing that he called white papers, and I guess they were very voluminous, very scholarly pieces. Like, and if you sent away from one, you paid twenty-five dollars for it.
+At any rate, the local gentleman who was really investigating a lot of the background regarding Linda Thompson, I had a guest on just before he was let go, and I cannot remember the name of the guest. But he published a thing that he called white papers, and I guess they were very voluminous, very scholarly pieces. Like, and if you sent away from one, you paid $25 for it.
 
 [02:12:22] Art Bell:  
 Yes.
