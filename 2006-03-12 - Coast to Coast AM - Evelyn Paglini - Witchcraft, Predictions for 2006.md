@@ -2183,10 +2183,10 @@ Yes, and other times there are family members or loved ones who insist upon bein
 Wildcard line, you're on the air with Dr. Evelyn Paglini. Good morning.
 
 [02:03:16] Caller 18:  
-Good morning. Is this me,
+Good morning. Is this me, Art?
 
 [02:03:19] Art Bell:  
-Art? Sounds like you.
+Sounds like you.
 
 [02:03:20] Caller 18:  
 Oh, okay. Yeah, I was wondering. I was going to ask Miss Paglini why it wouldn't be possible to use mass consciousness to ask the Virgin Mary to show back up, like Fatima, or even ask God to show up. What harm would be in that?

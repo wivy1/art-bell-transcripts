@@ -2683,10 +2683,10 @@ Nine eight seven two.
 Nine eight seven two. Now everybody's going to be driving me crazy to have a way to contact you.
 
 [02:50:50] Malachi Martin:  
-Well, just let them write to the following address,
+Well, just let them write to the following address, Art.
 
 [02:50:52] Art Bell:  
-Art. All right.
+All right.
 
 [02:50:53] Malachi Martin:  
 Two one seven East Sixty Sixth Street, New York, New York one zero zero two one.

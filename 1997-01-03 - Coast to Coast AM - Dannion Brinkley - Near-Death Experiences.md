@@ -805,10 +805,10 @@ That's what it is. My guest is Dannion Brinkley, and he'll be right back. And we
 Hi, Art.
 
 [01:38:12] Art Bell:  
-Hi. Art,
+Hi.
 
 [01:38:13] Dannion Brinkley:  
-Do you mean that no one wanted to talk to us tonight so far?
+Art, do you mean that no one wanted to talk to us tonight so far?
 
 [01:38:17] Art Bell:  
 Oh no, the line's been full since we went on the air, Dannion.

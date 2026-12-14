@@ -1502,10 +1502,10 @@ Hello.
 Hello.
 
 [02:14:43] Caller 17 (Alan):  
-How are you today,
+How are you today, Art?
 
 [02:14:44] Art Bell:  
-Art? Okay, sir.
+Okay, sir.
 
 [02:14:46] Caller 17 (Alan):  
 I'm calling from Phoenix. My name's Alan.

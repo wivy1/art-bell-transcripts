@@ -1357,10 +1357,10 @@ Oh, I didn't. I thought I sent Dave material. I I'm sorry. He said I hadn't sent
 There is so much on the subject.
 
 [01:33:41] Brad Steiger:  
-Yeah, yeah, and I think I indicated that. and gee, Dave, I know you're still listening. So email me, and and you know we'll keep in touch on it because as Art just said, the veil is getting thinner with the hooded beings, right,
+Yeah, yeah, and I think I indicated that. and gee, Dave, I know you're still listening. So email me, and and you know we'll keep in touch on it because as Art just said, the veil is getting thinner with the hooded beings, right, Art?
 
 [01:33:59] Art Bell:  
-Art? Yes, yes, it makes my job actually much easier because it's like I have too much to report on every night. East of the Rockies, you're on there with Brad Steiger. Good morning.
+Yes, yes, it makes my job actually much easier because it's like I have too much to report on every night. East of the Rockies, you're on there with Brad Steiger. Good morning.
 
 [01:34:09] Caller 2 (Lee):  
 Hi, this is this is Lee.

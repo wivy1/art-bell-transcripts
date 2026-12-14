@@ -1256,10 +1256,10 @@ That's true.
 Right. Okay. Thank you. I liked our our dictator a little while ago. You know, the fellow form a band, be the general, sweep across the U.S. and knock over everything in his in his wake until he finally got his way. First time caller line, you're on the air. Hello. Hello. Wildcard line, actually.
 
 [01:28:09] Caller 20 (Trevor):  
-Hey. Hi,
+Hey. Hi, Art.
 
 [01:28:10] Art Bell:  
-Art. Hi.
+Hi.
 
 [01:28:11] Caller 20 (Trevor):  
 It's Trevor from Trevor from the Haunted Hotel in Saskatoon.

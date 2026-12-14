@@ -589,10 +589,10 @@ My question is: Do either of you know whether Dr. Courtney Brown has used his sc
 All right. All right.
 
 [00:36:37] Whitley Strieber:  
-So go ahead,
+So go ahead, Art.
 
 [00:36:39] Art Bell:  
-Art. Well, first of all, they don't need to use scientific remote viewing. They're in telephone contact with the astronomer. Secondly, the astronomer continues to say he is coming forward. He just needs time to correlate the latest data and get his act and his ducks in a row before he releases the information.
+Well, first of all, they don't need to use scientific remote viewing. They're in telephone contact with the astronomer. Secondly, the astronomer continues to say he is coming forward. He just needs time to correlate the latest data and get his act and his ducks in a row before he releases the information.
 
 [00:36:56] Whitley Strieber:  
 Yeah.

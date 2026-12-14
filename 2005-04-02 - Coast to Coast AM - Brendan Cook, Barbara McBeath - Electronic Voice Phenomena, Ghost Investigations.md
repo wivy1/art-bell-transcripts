@@ -2626,7 +2626,7 @@ All right. Good night.
 Good night.
 
 [02:54:30] Brendan Cook:  
-Take care,
+Take care, Art.
 
 [02:54:30] Art Bell:  
-Art. Take care. That's it, folks. We are out of time. Be back tomorrow night. We'll be talking about nanotechnology. Until then, from the high desert, here's Crystal with exactly the right words. Good night.
+Take care. That's it, folks. We are out of time. Be back tomorrow night. We'll be talking about nanotechnology. Until then, from the high desert, here's Crystal with exactly the right words. Good night.
