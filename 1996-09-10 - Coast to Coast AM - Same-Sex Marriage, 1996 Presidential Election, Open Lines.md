@@ -540,25 +540,25 @@ I'd be interested how many of your listeners would agree with that. What they th
 [00:51:30] Art Bell:  
 I think most people agree with it. A lot of people agree with a lot of what Harry Browne says, and it's a shame he's not going to be in the debates. But he-he certainly will be here. Thank you very much for the call, and I really wish I could give you a better answer. I'm trying to be as honest as I can about this gay marriage thing, and I'm going to have to do some thinking about it because there are there are arguments on both sides. Wildcard line, you're on the air. Hi.
 
-[00:52:09] Caller 8:  
+[00:52:09] Caller 8 (Dave):  
 Hi, Art. This is Dave KSMa.
 
 [00:52:11] Art Bell:  
 Yes, sir.
 
-[00:52:13] Caller 8:  
+[00:52:13] Caller 8 (Dave):  
 I don't think there's anything wrong with interracial relationships. My children are are interracial. They're beautiful, but as far as the issue about the same sex thing, I don't know. You know, they're not for me. You know, everybody has their own thing.
 
 [00:52:29] Art Bell:  
 I know, but their argument is, we don't care whether it's for you. We don't. It's not a matter of it being for you. It's a matter of this is America, land of the free, home of the brave, blah blah blah, and it's for me. So who who are you to say that it shouldn't be for me? In other words, why are you legislating my life?
 
-[00:52:54] Caller 8:  
+[00:52:54] Caller 8 (Dave):  
 That's because.
 
 [00:52:56] Art Bell:  
 Yes.
 
-[00:52:57] Caller 8:  
+[00:52:57] Caller 8 (Dave):  
 I tore open revelation seals. The crucifixion was a was a birth. If you look at it closely, and the key is three fifteen fifty nine throughout the whole scriptures.
 
 [00:53:09] Art Bell:  
