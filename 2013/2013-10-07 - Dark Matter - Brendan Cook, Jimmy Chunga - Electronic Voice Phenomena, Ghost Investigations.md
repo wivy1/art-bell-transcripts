@@ -128,7 +128,7 @@ Never. I mean, we've never done this for money. We still haven't written a book.
 Remember, guys, we're on Sirius XM, twenty-seven million subscribers. A lot of new listeners are listening right now, so I've got to cover a lot of the basics with you, and this is very important that you're not, you know, gleaning in the bucks from this, shoveling in the money.
 
 [00:28:39] Jimmy Chunga:  
-No, now you know, you know, in the interest of fairness, though, Art, we do have to tell you that that sometimes lectures or paranormal events that we're a part of take place where people do pay to go. They do, you know, they do buy a ticket. But when you take a look at renting a facility, or sometimes you have to pay to have access to a location, and then sometimes those locations aren't in a safe part of town, for example. You have to hire security to secure the parking lot and so on and so forth. So sometimes you do incur expenses, and those expenses, obviously, you know, we we can't front everything, so some of that cost is passed on from time to time, but there is no one in the GIS that is. And this is one of those things that just infuriates me. It drives Barbara crazy. It drives Brendan crazy. Is when people teach classes and then offer up some sort of a diploma system or a certification system. There is, you know, if you're out there and you're listening now, I want to ball up my fist and I want to punch you right in the butt cheek for for trying to do such a thing because to me there is nothing more fraudulent than trying to sell a certification in paranormal investigation for money.
+No, now you know, you know, in the interest of fairness, though, Art, we do have to tell you that that sometimes lectures or paranormal events that we're a part of take place where people do pay to go. They do, you know, they do buy a ticket. But when you take a look at renting a facility, or sometimes you have to pay to have access to a location, and then sometimes those locations aren't in a safe part of town, for example. You have to hire security to secure the parking lot and so on and so forth. So sometimes you do incur expenses, and those expenses, obviously, you know, we can't front everything, so some of that cost is passed on from time to time, but there is no one in the GIS that is. And this is one of those things that just infuriates me. It drives Barbara crazy. It drives Brendan crazy. Is when people teach classes and then offer up some sort of a diploma system or a certification system. There is, you know, if you're out there and you're listening now, I want to ball up my fist and I want to punch you right in the butt cheek for trying to do such a thing because to me there is nothing more fraudulent than trying to sell a certification in paranormal investigation for money.
 
 [00:29:50] Art Bell:  
 Well, it's kind of laughable anyway. I mean, if you had a certificate that said you were a certified paranormal investigator, I don't know what it means.
@@ -194,7 +194,7 @@ We don't know.
 Right, I...
 
 [00:31:50] Jimmy Chunga:  
-You know, that's one of the hardest things as a paranormal investigator, and I'm sure, Art, you know, doing the show as long as you've done this, it seems to me that the more answers you you find, the more questions you have. And yeah, sure, we found that digital technology works well. You can actually record EVPs on your cell phone, your smartphone. Why? We don't know. I've got video of light anomalies flying into recording devices, floating into recording devices at the same time, you capture an EVP.
+You know, that's one of the hardest things as a paranormal investigator, and I'm sure, Art, you know, doing the show as long as you've done this, it seems to me that the more answers you find, the more questions you have. And yeah, sure, we found that digital technology works well. You can actually record EVPs on your cell phone, your smartphone. Why? We don't know. I've got video of light anomalies flying into recording devices, floating into recording devices at the same time, you capture an EVP.
 
 [00:32:22] Art Bell:  
 You do?
@@ -224,7 +224,7 @@ Absolutely. I have. Well, we have the GIS have video, visual evidence, data of l
 What is a spirit box, please?
 
 [00:33:40] Jimmy Chunga:  
-Oh, the spirit. The SB7 spirit box is the next generation in EVP technology, and there are probably a lot of people that are listening now that are very and justifiably so very skeptical of the data that they get out of the S. It's called an SB7 Spirit Box, and what it is, it's kind of a two-stage thing. It does a couple of things. It it pumps EM energy out into the atmosphere, and it's a radio scanner. So you will scan radio frequencies at one radio frequency for every fourth of a second. So one second in the amount of time it takes you, you know, one Mississippi, you have scanned four radio frequencies, and you can actually speed it up and slow it down. And what has happened is, is it's generating EM energy and generating white noise. Spirits have found a way to communicate through the spirit box. Okay,
+Oh, the spirit. The SB7 spirit box is the next generation in EVP technology, and there are probably a lot of people that are listening now that are very and justifiably so very skeptical of the data that they get out of the S. It's called an SB7 Spirit Box, and what it is, it's kind of a two-stage thing. It does a couple of things. It pumps EM energy out into the atmosphere, and it's a radio scanner. So you will scan radio frequencies at one radio frequency for every fourth of a second. So one second in the amount of time it takes you, you know, one Mississippi, you have scanned four radio frequencies, and you can actually speed it up and slow it down. And what has happened is, is it's generating EM energy and generating white noise. Spirits have found a way to communicate through the spirit box. Okay,
 
 [00:34:33] Art Bell:  
 To slow down, I want to ask you a question. Sure. The you said it emanates electromagnetic energy.
@@ -308,7 +308,7 @@ Yeah, you can do it on AM or FM bandwidth.
 Okay, fine. And how are you recording voices?
 
 [00:37:47] Jimmy Chunga:  
-Well, you're you're not recording on the actual unit, so you you have to use it in concert with a video camera or a digital recorder. And it works very much like a typical session in which you would take your digital recorder and ask questions and then play your digital recorder back later. The difference is is there's a lot more noise involved. Some people don't like it because it's pretty noisy. A lot of people attach external speakers to it, and then they ask a question, and the response, if there's any paranormal activity in the area, is immediate. You don't have to play your tape back. You don't have to spend hours hunched over a computer listening. You can hear the voices back immediately, and the nice thing, the cool thing about this is, is that if you were getting audio from one sweep, you would know it. You can get full sentences. You can get names. You can get intelligent responses from the other side, and you can hear the radio frequencies sweeping underneath the voices.
+Well, you're you're not recording on the actual unit, so you have to use it in concert with a video camera or a digital recorder. And it works very much like a typical session in which you would take your digital recorder and ask questions and then play your digital recorder back later. The difference is is there's a lot more noise involved. Some people don't like it because it's pretty noisy. A lot of people attach external speakers to it, and then they ask a question, and the response, if there's any paranormal activity in the area, is immediate. You don't have to play your tape back. You don't have to spend hours hunched over a computer listening. You can hear the voices back immediately, and the nice thing, the cool thing about this is, is that if you were getting audio from one sweep, you would know it. You can get full sentences. You can get names. You can get intelligent responses from the other side, and you can hear the radio frequencies sweeping underneath the voices.
 
 [00:38:53] Brendan Cook:  
 Yeah. Well, I mean, to be like perfect example, our we did an investigation at the mausoleum that we always used to talk about,
@@ -365,13 +365,13 @@ That's why I'm skeptical.
 Yeah, and I'm skeptical as well. It's just when it's in context like that, and it happens over and over, is where it's.
 
 [00:40:47] Jimmy Chunga:  
-The last time Brendan and I were together in the mausoleum, we were talking to a husband and wife couple, and we were standing next to their, to their vaults in the mausoleum, and we were getting intelligent responses. They were telling us their names. They were telling us the year and date that they did. You know, the exact date and year that they died. At one point, they had a couple. They had a picture of the couple on their vault as they they were buried.
+The last time Brendan and I were together in the mausoleum, we were talking to a husband and wife couple, and we were standing next to their, to their vaults in the mausoleum, and we were getting intelligent responses. They were telling us their names. They were telling us the year and date that they did. You know, the exact date and year that they died. At one point, they had a couple. They had a picture of the couple on their vault as they were buried.
 
 [00:41:15] Brendan Cook:  
 Yeah, where the vault is.
 
 [00:41:17] Jimmy Chunga:  
-And you remember Brendan? I said, I said, Jake, you and your wife are a beautiful couple. And you know, the voice of an old man came through the radio that said, " Yes, I know." Very intelligent responses. And if again, the thing that you want to listen for so carefully with these spirit box sessions is is are the voices coming through as the radio is sweeping underneath? Does the voice change? Does it change? Does it go male to female, for example? Does it change in age from young to old? Now it's been our finding, and Brendan is is a bit of a convert to this because he's seen it in action, and it has it's blown us all away because the voices are consistent, as the radio is sweeping underneath.
+And you remember Brendan? I said, I said, Jake, you and your wife are a beautiful couple. And you know, the voice of an old man came through the radio that said, " Yes, I know." Very intelligent responses. And if again, the thing that you want to listen for so carefully with these spirit box sessions is is are the voices coming through as the radio is sweeping underneath? Does the voice change? Does it change? Does it go male to female, for example? Does it change in age from young to old? Now it's been our finding, and Brendan is a bit of a convert to this because he's seen it in action, and it has it's blown us all away because the voices are consistent, as the radio is sweeping underneath.
 
 [00:42:02] Art Bell:  
 Yes, all right. A quick question for you, and you may not be able to answer. But typically, what frequencies do you scan?
@@ -506,7 +506,7 @@ No.
 What do you think they are?
 
 [00:50:29] Jimmy Chunga:  
-Well, you know, in order to believe, you know, in order to believe that you are getting a voice from from the other side, you kind of have to believe in in a higher power, correct? I mean, that's you know, in order to believe in the relevance of that, then you would have to believe in God or some sort of higher deity. Okay. Well, it's hard for me to come to grips or get my arms around the fact that if you've got some all-knowing, all-loving, omnipresent, benevolent entity that that entity would then that that God that deity whatever you want to call it would then allow an innocent harmless child to wander lost as a spirit on Earth.
+Well, you know, in order to believe, you know, in order to believe that you are getting a voice from the other side, you kind of have to believe in a higher power, correct? I mean, that's you know, in order to believe in the relevance of that, then you would have to believe in God or some sort of higher deity. Okay. Well, it's hard for me to come to grips or get my arms around the fact that if you've got some all-knowing, all-loving, omnipresent, benevolent entity that that entity would then that that God that deity whatever you want to call it would then allow an innocent harmless child to wander lost as a spirit on Earth.
 
 [00:51:14] Art Bell:  
 I am so with you.
@@ -569,7 +569,7 @@ Demons. I don't know. You know, it may sound kind of schmaltzy or kind of corny.
 I'll tell you, Barbara never would have said that.
 
 [00:54:57] Jimmy Chunga:  
-You know, there were many times where Barbara had a stick at the ready, you know, to punish me for for even suggesting something like that. But the truth is, is that yeah,
+You know, there were many times where Barbara had a stick at the ready, you know, to punish me for even suggesting something like that. But the truth is, is that yeah,
 
 [00:55:08] Art Bell:  
 I ran into that with her too. By the way,
@@ -599,7 +599,7 @@ Right,
 They're going to be hearing it very clearly. So tell me about number one, and then we'll take off here and do it.
 
 [00:57:05] Brendan Cook:  
-All right. So in this one, this you remember years ago the mausoleum that we always talked about. That I mean, we we have done this mausoleum investigation, I would say over 150 times, and we just barely went back. What was it? Two weeks ago.
+All right. So in this one, this you remember years ago the mausoleum that we always talked about. That I mean, we have done this mausoleum investigation, I would say over 150 times, and we just barely went back. What was it? Two weeks ago.
 
 [00:57:29] Jimmy Chunga:  
 About two weeks ago.
@@ -650,10 +650,10 @@ All right, here it is one more time. Everybody, listen carefully. The part that 
 That poor girl's gonna be terrified.
 
 [01:00:49] Art Bell:  
-Boy, it is pretty weird to imagine that's a voice from the other side, and it was pretty loud too. And also, it had a a kind of a hollow sound, like you would imagine an audio audio would have in a mausoleum.
+Boy, it is pretty weird to imagine that's a voice from the other side, and it was pretty loud too. And also, it had a kind of a hollow sound, like you would imagine an audio audio would have in a mausoleum.
 
 [01:01:29] Brendan Cook:  
-It does. There's a bit of an echo. Here's the other thing. You know, we we talked about the spirit box and all that earlier.
+It does. There's a bit of an echo. Here's the other thing. You know, we talked about the spirit box and all that earlier.
 
 [01:01:36] Art Bell:  
 Right.
@@ -668,7 +668,7 @@ I know, but the hollow sound that we heard would suggest that it was actual audi
 Exactly. And I, you know, I wasn't so much referring to the spirit box as I was to a lot of people's complaints with EVP. Is that these are radio transmissions that you're picking up? You are not. No,
 
 [01:02:10] Art Bell:  
-I don't. I I don't see that. That that's why I'm much more interested in the recorders that have absolutely nothing on them, and then have this on them than I am in in the spirit box. It's something I'd like to investigate, but higher doubts than what we're doing here. This is awesome.
+I don't. I don't see that. That that's why I'm much more interested in the recorders that have absolutely nothing on them, and then have this on them than I am in the spirit box. It's something I'd like to investigate, but higher doubts than what we're doing here. This is awesome.
 
 [01:02:32] Brendan Cook:  
 Right.
@@ -692,7 +692,7 @@ What's really
 I'm going to the spirit box right now. I'm doubtful of the spirit box. I'm skeptical.
 
 [01:04:53] Jimmy Chunga:  
-It's one thing when you think you may be getting a a radio frequency, but when you have you know the last investigation Brendan and I were on, we were with a reporter from a TV station here that wanted to cover this, and we turned the spirit box on, and the two first words that came out of the spirit box was the C word and the B word and the reporter's name, and you know, you know, there's nobody on the radio that is going to be using profanity and using, you know, especially really hard profanity
+It's one thing when you think you may be getting a radio frequency, but when you have you know the last investigation Brendan and I were on, we were with a reporter from a TV station here that wanted to cover this, and we turned the spirit box on, and the two first words that came out of the spirit box was the C word and the B word and the reporter's name, and you know, you know, there's nobody on the radio that is going to be using profanity and using, you know, especially really hard profanity
 
 [01:05:27] Art Bell:  
 On the radio. You don't listen to XM much, huh?
@@ -874,7 +874,7 @@ So, can you describe what it's like where you're at? And then this child says, "
 I saw something move. Something move.
 
 [01:16:00] Art Bell:  
-What did you? What did you? Okay, the the first part where the child says, " I saw something move," that's kind of hard to hear.
+What did you? What did you? Okay, the first part where the child says, " I saw something move," that's kind of hard to hear.
 
 [01:16:07] Brendan Cook:  
 Yeah, it's a little tough. That part is. I mean, that's again. This goes back to what we said. It's a consensus between everybody that listens to this, you know, a hundred times and says, " Okay, that's what it says." But the last part
@@ -967,7 +967,7 @@ For our own our own benefit, and then we show people, and they can believe what 
 Do it yourself. Yeah, that's right.
 
 [01:22:33] Jimmy Chunga:  
-And it's one of those things that's so frustrating to me about people that want to have, you know, they they want to offer up, you know, certification or diplomas because anyone can anyone can grab an analog cassette tape recorder and go out and try this. You know, we at the GIS we don't recommend you do it in your own home. That's something we recommend you stay far away from. However, it does not require.
+And it's one of those things that's so frustrating to me about people that want to have, you know, they want to offer up, you know, certification or diplomas because anyone can anyone can grab an analog cassette tape recorder and go out and try this. You know, we at the GIS we don't recommend you do it in your own home. That's something we recommend you stay far away from. However, it does not require.
 
 [01:22:56] Art Bell:  
 Why?
@@ -982,7 +982,7 @@ Well, it's one of those things where, and again, we talked about this before. Wh
 Very good point. Very good point. All right, number four, please. Where
 
 [01:23:40] Jimmy Chunga:  
-Number four? We we have spent years investigating a location which Brendan and Barbara have mentioned to you before, Art, called the Exchange Building. Now we have the Exchange Building here in town. It's a stock exchange, stock as in animals, cattle, pigs.
+Number four? We have spent years investigating a location which Brendan and Barbara have mentioned to you before, Art, called the Exchange Building. Now we have the Exchange Building here in town. It's a stock exchange, stock as in animals, cattle, pigs.
 
 [01:24:00] Unknown Speaker 12:  
 Oh,
@@ -1009,7 +1009,7 @@ Yeah,
 It was.
 
 [01:24:17] Jimmy Chunga:  
-It's very, very old, and the building has been a variety of things in its history. It's been, it's been a an institution for the mentally ill. I'm trying to be as politically correct as I can. It was a it was an insane asylum at one point. It's also been a drug rehab center, and it's been a hospital, and it's been you know a variety of things. We we capture this EVP sometimes when we do investigations, particularly the exchange building. We will just set up condenser microphones or digital tape recorders or you know digital recorders of various types, and then we'll leave the building. So there's no contamination. Not even our footsteps can be heard. And in this in this track, you're going to hear a woman with. She sounds like she's got an accent. It's possibly a Hispanic accent. Just out of nowhere. Again, there's no context to this, Art. There's nobody talking. No one is asking a question. It's just you know a lot of silence, and then all of a sudden you'll hear a female voice say, " Put that thing in his eyes." Which is kind of ominous sounding. Yeah, let's take a listen.
+It's very, very old, and the building has been a variety of things in its history. It's been, it's been a an institution for the mentally ill. I'm trying to be as politically correct as I can. It was a it was an insane asylum at one point. It's also been a drug rehab center, and it's been a hospital, and it's been you know a variety of things. We capture this EVP sometimes when we do investigations, particularly the exchange building. We will just set up condenser microphones or digital tape recorders or you know digital recorders of various types, and then we'll leave the building. So there's no contamination. Not even our footsteps can be heard. And in this in this track, you're going to hear a woman with. She sounds like she's got an accent. It's possibly a Hispanic accent. Just out of nowhere. Again, there's no context to this, Art. There's nobody talking. No one is asking a question. It's just you know a lot of silence, and then all of a sudden you'll hear a female voice say, " Put that thing in his eyes." Which is kind of ominous sounding. Yeah, let's take a listen.
 
 [01:25:27] Art Bell:  
 Yeah. All right. Here we go. Number four. Wow. Oh wow, that is
@@ -1044,7 +1044,7 @@ Yeah,
 I'll give you that. I'll give you that. Sure.
 
 [01:26:41] Jimmy Chunga:  
-But but what you know the context of it, we have no clue. We don't know.
+But what you know the context of it, we have no clue. We don't know.
 
 [01:26:47] Art Bell:  
 Also, you would have to. Well, you don't know, but you would you would have to wonder. With that thing in his eyes, on the other side. Well, we don't know what's on the other side. We don't know if we have eyes, do we?
@@ -1056,7 +1056,7 @@ Yeah, well, that's the again more questions. That's one of the voices that we ha
 I didn't even know that. Is that standard practice?
 
 [01:27:53] Jimmy Chunga:  
-Yeah, apparently. Yeah, we didn't know. Yeah, but after embalming, so that when you go to the viewing, so that the the body retains its you know natural appearance.
+Yeah, apparently. Yeah, we didn't know. Yeah, but after embalming, so that when you go to the viewing, so that the body retains its you know natural appearance.
 
 [01:28:05] Brendan Cook:  
 Yeah,
@@ -1086,7 +1086,7 @@ Oh yeah, they did.
 They didn't even invite us. They begged.
 
 [01:29:23] Jimmy Chunga:  
-They begged. And we kept telling them no, and they they wouldn't let up because you know typically you know what we tell people is that when you're dealing with something that's demonic in nature or or what is potentially demonic in nature that's never been human and all it wants to do is hurt you know the the fun times of ghost investigating are over. This is not something you mess with. You run, and that's all you do. You don't mess with.
+They begged. And we kept telling them no, and they wouldn't let up because you know typically you know what we tell people is that when you're dealing with something that's demonic in nature or or what is potentially demonic in nature that's never been human and all it wants to do is hurt you know the the fun times of ghost investigating are over. This is not something you mess with. You run, and that's all you do. You don't mess with.
 
 [01:29:47] Art Bell:  
 You're telling me this family has moved ten times?
@@ -1146,7 +1146,7 @@ You listen to hours of tape, and then you might get one word, and that's it.
 Right.
 
 [01:31:53] Brendan Cook:  
-So when we were in this house, I mean, I I can count on two fingers how many times I've heard an actual audible voice. And we're sitting in this house. We're conducting interviews. Jimmy had taken one of the was it the daughter outside to do an interview. I had one of I think it was the mother in the living room doing an interview with her, and I'm doing the interview, and all of a sudden I just hear " non serviam," which you know I grew up Catholic, so I know what that means.
+So when we were in this house, I mean, I can count on two fingers how many times I've heard an actual audible voice. And we're sitting in this house. We're conducting interviews. Jimmy had taken one of the was it the daughter outside to do an interview. I had one of I think it was the mother in the living room doing an interview with her, and I'm doing the interview, and all of a sudden I just hear " non serviam," which you know I grew up Catholic, so I know what that means.
 
 [01:32:29] Jimmy Chunga:  
 That's Latin
@@ -1155,7 +1155,7 @@ That's Latin
 For " I will not serve," which that absolutely you know I the
 
 [01:32:38] Jimmy Chunga:  
-You talk about you talk about hearing EVP in different languages. We become really terrified when you start hearing EVP in Latin, which is you know a dead language. People don't know it, especially in the United States, and you know unless you're a devout Catholic, you don't really know much of it at all, and you know when we've got this skeptic in our group that comes running to me and says, " Hey, we got to get the hell out of here," because you know. And Brendan, the the term for people who don't know, " I will not serve," was said by was said by what? I will not serve in Latin was said. Who our angel? I'm. Well, it was said. It was said by Satan.
+You talk about you talk about hearing EVP in different languages. We become really terrified when you start hearing EVP in Latin, which is you know a dead language. People don't know it, especially in the United States, and you know unless you're a devout Catholic, you don't really know much of it at all, and you know when we've got this skeptic in our group that comes running to me and says, " Hey, we got to get the hell out of here," because you know. And Brendan, the term for people who don't know, " I will not serve," was said by was said by what? I will not serve in Latin was said. Who our angel? I'm. Well, it was said. It was said by Satan.
 
 [01:33:25] Brendan Cook:  
 Well, yeah. Oh, yeah. I'm sorry.
@@ -1212,7 +1212,7 @@ Yeah, I'm hearing a little breakup on your phones. That may be coming from who k
 That's probably me moving around. Sorry.
 
 [01:35:06] Art Bell:  
-Really? Please stay close to the the base units if you're on a portable.
+Really? Please stay close to the base units if you're on a portable.
 
 [01:35:11] Jimmy Chunga:  
 Absolutely, I apologize.
@@ -1320,7 +1320,7 @@ I just saw something move on the screen.
 No words, Emily. I brought you sleep. I just saw something move on the screen.
 
 [01:44:58] Art Bell:  
-Oh, you know what's interesting about that is, if that had been faked, the the little boy would not have been speaking over the EVP.
+Oh, you know what's interesting about that is, if that had been faked, the little boy would not have been speaking over the EVP.
 
 [01:45:07] Jimmy Chunga:  
 Very true. Right. Very true.
@@ -1419,7 +1419,7 @@ Yeah. Oh, it gets worse.
 I'm sure it does. All right, this next one should be, I think, pretty interesting. There's there's nothing said before. This is it. Just what it says is, I haven't heard these. It says baby laughing.
 
 [01:48:18] Jimmy Chunga:  
-Yeah. This was again. It's also in a cemetery. You'll hear wind blowing. This was the. This is one of those situations that we were referencing earlier, where occasionally we'll put a a digital recorder down somewhere and then leave the scene. And what we did was we set a digital recorder down on a on a the grave of a baby. It's a baby grave. There's a little you know marble lamb kind of carved on top of the grave. Yeah, yeah, yeah. You you get the idea. Yeah. So we we set the digital recorder down and walked away. You'll hear wind blowing. Now there was some arguing within the GIS, Barbara, Brendan, myself, because some of us say that the baby is laughing, others of us say the baby is crying. It is it's really subjective, and you know I'm interested to see what you think about this.
+Yeah. This was again. It's also in a cemetery. You'll hear wind blowing. This was the. This is one of those situations that we were referencing earlier, where occasionally we'll put a digital recorder down somewhere and then leave the scene. And what we did was we set a digital recorder down on a on a the grave of a baby. It's a baby grave. There's a little you know marble lamb kind of carved on top of the grave. Yeah, yeah, yeah. You get the idea. Yeah. So we set the digital recorder down and walked away. You'll hear wind blowing. Now there was some arguing within the GIS, Barbara, Brendan, myself, because some of us say that the baby is laughing, others of us say the baby is crying. It is it's really subjective, and you know I'm interested to see what you think about this.
 
 [01:49:07] Art Bell:  
 Well, there's a lot of mothers out there. They should know. Here it comes. Holy moly!
@@ -1503,7 +1503,7 @@ Exactly. I mean, and that and it's cliched. I mean, it's completely cliched to s
 Got it.
 
 [01:53:23] Art Bell:  
-All right, we we have a lot of territory to cover. So number nine.
+All right, we have a lot of territory to cover. So number nine.
 
 [01:53:28] Brendan Cook:  
 Okay, so this is another one that was sent to us. If you're ever aware of a book, I can't remember the guy's name who wrote it. It was called " Phone Calls from the Dead," and it was documenting phenomena where relatives would call their, you know, their family after they passed on.
@@ -1539,7 +1539,7 @@ Oh God! Yeah, it's pretty clear.
 Yeah, it sounds evil, but I guess it wasn't.
 
 [01:55:31] Brendan Cook:  
-Yeah, they they actually said in their email that this was comforting, and to hear that voice and the sound, I don't know how you could think that. But
+Yeah, they actually said in their email that this was comforting, and to hear that voice and the sound, I don't know how you could think that. But
 
 [01:55:41] Art Bell:  
 That wouldn't comfort me.
