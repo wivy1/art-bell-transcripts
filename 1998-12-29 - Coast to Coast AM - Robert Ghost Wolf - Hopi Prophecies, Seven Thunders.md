@@ -599,7 +599,7 @@ I just wanted to surmise that you were mentioning last night quite a few times a
 Yes.
 
 [00:40:03] Caller 10 (Alan):  
-And my suggestion is that this is part of his overall M.O.. Where if anything does go wrong, he shouldn't be looked at for blame, because after all, he said it was all taken care of, or so the Social Security Department says so. But that doesn't tell us about all the other incidentals.
+And my suggestion is that this is part of his overall M.O. Where if anything does go wrong, he shouldn't be looked at for blame, because after all, he said it was all taken care of, or so the Social Security Department says so. But that doesn't tell us about all the other incidentals.
 
 [00:40:28] Art Bell:  
 Actually, it does in a way. The fact that he would come out and specifically single out Social Security and say, "Guess what? It's wonderful. We've got it fixed." makes you wonder about everything else.
