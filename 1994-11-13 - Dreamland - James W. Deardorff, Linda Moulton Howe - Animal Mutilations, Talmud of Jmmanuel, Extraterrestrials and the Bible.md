@@ -820,10 +820,10 @@ Maybe a psychic could.
 On the wild card line, you're on the air with Professor Deardorff. Hi.
 
 [01:01:57] Caller 3:  
-Good evening, Art. Good evening, Professor. Good
+Good evening, Art. Good evening, Professor.
 
 [01:01:59] James W. Deardorff:  
-Evening.
+Good evening.
 
 [01:01:59] Caller 3:  
 I find some of your your explanations for Christ interesting. It would, as a matter of fact, explain Immaculate Conception, Resurrection, and most of the miracles that he performed in front of people, and I was wondering if you had any ideas on, on- you said that he lived his life out in India.

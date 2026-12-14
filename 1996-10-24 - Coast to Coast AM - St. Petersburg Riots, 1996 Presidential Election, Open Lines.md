@@ -909,23 +909,14 @@ Yeah. Well, the magnetic radiate, the magnetic field could affect, you know, the
 [00:53:06] Art Bell:  
 Well, it would certainly do us quickly, wouldn't it? The dinosaurs, we think, went very quickly. And without the ability to procreate, should something suddenly affect that? Think about it. We would be gone in one generation-a cosmic blink of the eye. That's how fast we'd be gone. If we couldn't, if we suddenly could, for any reason, not procreate ever, that'd be it. In one generation, there would be nobody left. Empty planet. Where'd they go? East of the Rockies. You're on the air. Hey. Hey. Desert. It is.
 
-[00:53:57] Caller 13 (Tom):  
-Oh, weird. I guess it's at
-
-[00:53:58] Caller 14:  
-A
-
-[00:53:58] Caller 13 (Tom):  
-Different time than mine.
+[00:53:57] Caller 14:  
+Oh, weird. I guess it's at a different time than mine.
 
 [00:54:00] Art Bell:  
 It's not. There's just a little bit of delay. Turn your radio off.
 
 [00:54:03] Caller 14:  
-Oh, it's
-
-[00:54:03] Caller 13 (Tom):  
-Off now.
+Oh, it's off now.
 
 [00:54:04] Art Bell:  
 That's good. Where Where are you?

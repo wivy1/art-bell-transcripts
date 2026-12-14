@@ -1225,7 +1225,13 @@ We don't have absolute despotism. Where'd you get that?
 Well, that's where.
 
 [00:56:32] Art Bell:  
-All right, document that. What is? Well, this is out of the. What is the absolute despotism you're talking about?
+All right, document that. What is?
+
+[00:56:34] Caller 17:  
+Well, this is out of the.
+
+[00:56:35] Art Bell:  
+What is the absolute despotism you're talking about?
 
 [00:56:37] Caller 17:  
 This is out of the Declaration.

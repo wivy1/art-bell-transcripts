@@ -1621,10 +1621,10 @@ Not certainly, I will say no until I have more understanding of what this is inv
 All right, on the wild card line, you're on the air with Doctor Turner. Good evening.
 
 [01:52:57] Caller 17 (Jim):  
-Hi, Art. This is Jim and Chico from the Cape. Hi
+Hi, Art. This is Jim in Chico listening to KPAY.
 
 [01:52:59] Art Bell:  
-There.
+Hi there.
 
 [01:53:00] Caller 17 (Jim):  
 I had an off the wall question. Has the guest ever looked into whether the abductions are with people that are like healthy genetically, like have no health problems in their family and so forth, or does it matter?

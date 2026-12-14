@@ -1768,7 +1768,7 @@ Hi, Art Bell. How's it going?
 It's going.
 
 [02:49:11] Caller 25 (Steve):  
-This is Stephen Duluth.
+This is Steve in Duluth.
 
 [02:49:12] Art Bell:  
 Hi, Steve.
