@@ -956,13 +956,7 @@ Right. Well, they can't unload it on us all at one time and and just say, " Well
 Yes,
 
 [01:38:32] Dr. Rod Lewis:  
-One was on The Simpsons, one was on Dr. Quinn Medicine Woman, one was on Ancient Prophecies, one was on Sliders, and I think there was something on Nova. So there's been quite a bit of information given. Of course, they don't come out and say this
-
-[01:38:47] Art Bell:  
-Is
-
-[01:38:48] Dr. Rod Lewis:  
-The way it's going to happen, but they certainly are desensitizing us to the idea of some sort of a catastrophe that may be looming in the near future. So, and that's only one possibility. You know, we've seen movies. We've seen a movie outbreak. They talk about a massive plague being released of some type.
+One was on The Simpsons, one was on Dr. Quinn Medicine Woman, one was on Ancient Prophecies, one was on Sliders, and I think there was something on Nova. So there's been quite a bit of information given. Of course, they don't come out and say this is the way it's going to happen, but they certainly are desensitizing us to the idea of some sort of a catastrophe that may be looming in the near future. So, and that's only one possibility. You know, we've seen movies. We've seen a movie outbreak. They talk about a massive plague being released of some type.
 
 [01:39:09] Art Bell:  
 As a matter of fact, it is interesting you would bring that up. I'm hearing stories about a new disease in Nicaragua.
