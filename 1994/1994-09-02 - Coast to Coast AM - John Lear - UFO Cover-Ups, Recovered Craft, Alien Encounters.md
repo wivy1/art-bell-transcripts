@@ -31,7 +31,7 @@ Yeah, yeah, we've come a long way, baby. Well, anyway, John, you've done a lot y
 Yeah, a little bit here and there.
 
 [00:06:15] Art Bell:  
-It's been awfully busy. I mean, this is quite a résumé you've got, and, and that's a lot to do in a life. And then all of a sudden, at some point, you decided to mix into all of this, which is enough for about two people normally. And you got involved in UFOs.
+It's been awfully busy. I mean, this is quite a résumé you've got, and that's a lot to do in a life. And then all of a sudden, at some point, you decided to mix into all of this, which is enough for about two people normally. And you got involved in UFOs.
 
 [00:06:31] John Lear:  
 Yes, involuntarily, I might add.
@@ -40,7 +40,7 @@ Yes, involuntarily, I might add.
 Involuntarily. Well, look, we'll get to that. You've done something kind of interesting. You've given me this timeline, and I do appreciate it. I would like to go back over the history a little bit with you, John, and pick your brain about what you know about the incidents that you have listed for me. Did modern UFO ufology really begin about 1947?
 
 [00:06:58] John Lear:  
-Yeah, it really did with the the Ken Arnold sighting. But now there's been a lot that happened before that. There was a a recovery, I think, in 1941. I think in Arizona, and there was a lot of activity during World War II. But but really, modern ufology started in 1947 with the recovery. Well, first with Ken Arnold's sighting up in Seattle, I think it was, and then and then the recovery of the of the craft in Roswell, New Mexico.
+Yeah, it really did with the Ken Arnold sighting. But now there's been a lot that happened before that. There was a recovery, I think, in 1941. I think in Arizona, and there was a lot of activity during World War II. But really, modern ufology started in 1947 with the recovery. Well, first with Ken Arnold's sighting up in Seattle, I think it was, and then and then the recovery of the of the craft in Roswell, New Mexico.
 
 [00:07:31] Art Bell:  
 Well, I'm not familiar with the Arnold sighting.
@@ -58,7 +58,7 @@ And this happened like in late June of 1947, and coincidentally, just, you know,
 Well, I say modern ufology. Really, there have been sightings, I suppose, for as long as man has been around to record them, haven't there?
 
 [00:08:16] John Lear:  
-Yeah, at least there's just hundreds of references in the Bible and and before that, Chinese and and Indian records record saucers, you know, up to four, five thousand years ago.
+Yeah, at least there's just hundreds of references in the Bible and before that, Chinese and Indian records record saucers, you know, up to four, five thousand years ago.
 
 [00:08:30] Art Bell:  
 Okay, now to Roswell very quickly. I interviewed the author of the book The Truth About the UFO Crash at Roswell the other day, and he did a pretty good job of documenting what I guess is. Would you say it is the best documentation of something that has happened?
@@ -76,9 +76,9 @@ Well, at that time, 1985, when I first got into this, I think there was- then th
 What actually supposedly happened was. What is the best guess? Was there a collision? Did it blow up? Does anybody speculate about what happened to this craft?
 
 [00:09:39] John Lear:  
-There's theories, and and I don't think it's so much so important as what happened. The fact that it did happen. Now, some people say there was two craft and one landed and one crashed on the Magdalena Flats, about a hundred miles east of Roswell, and then there was a craft or portions of a craft that landed on the Brazel Ranch there near Corona. But whatever did happen, they certainly collected a large amount of debris, and there was a lot of people involved in the effort.
+There's theories, and I don't think it's so much so important as what happened. The fact that it did happen. Now, some people say there was two craft and one landed and one crashed on the Magdalena Flats, about a hundred miles east of Roswell, and then there was a craft or portions of a craft that landed on the Brazel Ranch there near Corona. But whatever did happen, they certainly collected a large amount of debris, and there was a lot of people involved in the effort.
 
-But what was so interesting is the preparedness of the military to deal with this. There was no confusion. They knew exactly what to do. They they knew exactly what they had, and that it must be kept a secret. And they were very well prepared for this.
+But what was so interesting is the preparedness of the military to deal with this. There was no confusion. They knew exactly what to do. They knew exactly what they had, and that it must be kept a secret. And they were very well prepared for this.
 
 [00:10:26] Art Bell:  
 So that would indicate to you, I guess, that they had some knowledge of what was going on, or some interaction prior to that.
@@ -96,7 +96,7 @@ The information is legitimate, not necessarily the documents. President Truman c
 What what was the job of MJ-12? Did it have- it had a charter, right? What was it supposed to do?
 
 [00:11:28] John Lear:  
-The the charter of MJ-12 was basically to research the craft, determine what it was made of, whether there was a threat to this country, and determine what should be done to tell, if at all, the public about what was going on.
+The charter of MJ-12 was basically to research the craft, determine what it was made of, whether there was a threat to this country, and determine what should be done to tell, if at all, the public about what was going on.
 
 [00:11:47] Art Bell:  
 Mm-hmm. So they kind of were the overseers of all this.
@@ -108,7 +108,7 @@ Yeah, they were and they are the overseers. The original twelve that were appoin
 Well, since that time, there must have been many members. In other words, people die, people retire, people get sick, all kinds of things. So, if it's- are you, are you saying it's still in place today?
 
 [00:12:26] John Lear:  
-Yes, MJ-12 certainly is in place, and they have- you know, they would have had to replace the the original 12. I don't think it would be more than 30 were probably ever involved.
+Yes, MJ-12 certainly is in place, and they have- you know, they would have had to replace the original 12. I don't think it would be more than 30 were probably ever involved.
 
 [00:12:40] Art Bell:  
 People, people talk, John, about this current administration, the Clinton administration, and how open they've been with the nuclear, you know, the tests that were done, the awful things that were done, and they have hopes that they will also be open about UFOs and maybe tell us what's going on. What do you think?
@@ -116,7 +116,7 @@ People, people talk, John, about this current administration, the Clinton admini
 [00:12:59] John Lear:  
 Never. When I first got into what they call ufology, and I think it's a dumb name, but when I first got interested in this and realized the overwhelming impact of what was going on and the cover-up that had been in place for so many years, I got up on my soapbox and did lectures and said, "Hey, you got to listen to me. There's there's something going on here that we should all be aware of."
 
-And then that was like 1985, and now in September of 1994, I believe that the government was correct to cover it up. And as short as three or four years ago, I still thought they were planning to gradually release the information so that the public would, you know, not panic but accept this. And now I don't think they ever had any intention of doing that, and I don't think they have today. And as odd as it may sound, I I I kind of go along with it. I believe that the- really, the public does not have a need to know. They don't- certainly don't have a right to know. There's so many aspects to this thing that would that would really disrupt public life, as we know it, that that I don't think they had any intention of doing it.
+And then that was like 1985, and now in September of 1994, I believe that the government was correct to cover it up. And as short as three or four years ago, I still thought they were planning to gradually release the information so that the public would, you know, not panic but accept this. And now I don't think they ever had any intention of doing that, and I don't think they have today. And as odd as it may sound, I kind of go along with it. I believe that the- really, the public does not have a need to know. They don't- certainly don't have a right to know. There's so many aspects to this thing that would that would really disrupt public life, as we know it, that that I don't think they had any intention of doing it.
 
 The only reason that they would maybe be forced to do it is if there was a crash or a landing that absolutely could possibly not be denied, and they have facilities and teams in place to to prevent things like that ever happening. There have been saucers that have crashed very, very near to cities, and it's been completely covered up. They have teams that that go out, and it's their business to be sure that the that the public never finds out. And if this includes relocating personnel or even terminating personnel that have seen this unauthorized, either accidental or or on purpose, they go to that extent.
 
@@ -132,7 +132,7 @@ And there have been crashes out here, and it's true. The public would never know
 [00:15:30] John Lear:  
 Exactly. I heard one of one that that landed, didn't crash, but landed just maybe a few miles outside of downtown Albuquerque.
 
-And these teams are located all over the United States. They're in underground facilities. They have helicopters. They have people who are technicians and heavy equipment operators who have passes and authority to go to any civilian or military base and and drive right off with this heavy equipment. And their job is to go and and keep us from being seen. And one of the first things they do is they have these portable walls that are put in place, and then they secure the area. If it's like near a freeway, what they can do is have a heavy truck purposely have a wreck right there to block the freeway several miles from the crash...
+And these teams are located all over the United States. They're in underground facilities. They have helicopters. They have people who are technicians and heavy equipment operators who have passes and authority to go to any civilian or military base and drive right off with this heavy equipment. And their job is to go and keep us from being seen. And one of the first things they do is they have these portable walls that are put in place, and then they secure the area. If it's like near a freeway, what they can do is have a heavy truck purposely have a wreck right there to block the freeway several miles from the crash...
 
 [00:16:27] Art Bell:  
 Wow.
@@ -152,13 +152,13 @@ And nobody got out. There was no communication, and it just left.
 All right, you know we're very efficient in this country at doing this kind of thing, and I don't doubt that for a second. I've seen it myself. But John, they come down all over the world, or at least you would think they come down all over the world. So what about other countries less prepared to make it all a big secret?
 
 [00:17:10] John Lear:  
-We go in, and with money, we say, you know, we, we need to have this craft and here's so many millions of dollars. Be sure that nobody ever finds out about it. We had a recovery in Bolivia, one in Argentina, one in South Africa, just a very few years ago, all over the world except for Russia. We didn't have any control over those, and I don't know how that happened. I I mean I don't know what happened in Russia. If there's any crashes there, if there's any recoveries there, so
+We go in, and with money, we say, you know, we need to have this craft and here's so many millions of dollars. Be sure that nobody ever finds out about it. We had a recovery in Bolivia, one in Argentina, one in South Africa, just a very few years ago, all over the world except for Russia. We didn't have any control over those, and I don't know how that happened. I mean I don't know what happened in Russia. If there's any crashes there, if there's any recoveries there, so
 
 [00:17:42] Art Bell:  
 What? In 1948, the Aztec recovery, possible EBE one. What what does all that mean? The Mantell incident.
 
 [00:17:51] John Lear:  
-As Aztec recovery was the thunder crash in in Aztec, New Mexico, and they recovered a few bodies from that one. It's not sure where they got their first live alien, but they were called, they were named EBEs, Extraterrestrial Biological Entities, by Dr. Detlev Bronk, who was one of the first members of MJ-12. At some point in that '47, '48, '49, they recovered their first live alien.
+As Aztec recovery was the thunder crash in Aztec, New Mexico, and they recovered a few bodies from that one. It's not sure where they got their first live alien, but they were called, they were named EBEs, Extraterrestrial Biological Entities, by Dr. Detlev Bronk, who was one of the first members of MJ-12. At some point in that '47, '48, '49, they recovered their first live alien.
 
 The Mantell incident is separate from that. That was the P-51 crash, piloted by Thomas Mantell, over. Trying to think, it was in Kentucky, and he got up to about thirty thousand feet. He was on clear communication, and he said, "I have it in sight. It's enormous. The thing is tremendous size," and then the next thing they knew, this P-51 crashed in the field. It was completely disintegrated. There are stories that Mantell's body was not in the crash, but I don't know for sure. But that was the Mantell incident, and that occurred in the same year as the Aztec recovery.
 
@@ -168,13 +168,13 @@ How many bodies totally do you think they've recovered?
 [00:19:05] John Lear:  
 From between fifty to a hundred, representing at least five different civilizations. They're all on in cryogenic storage.
 
-One of the interesting things here is in 1972, the only civilian that I know that ever got to see the bodies was Jackie Gleason, and he was a very big supporter of Nixon's, and they were out playing golf down there in Miami in 1972, and Jackie Gleason, as not many people know, was one of the- He had a tremendous interest in flying saucers, and he had one of the the biggest civilian collections of books and memorabilia and pictures and stuff like that.
+One of the interesting things here is in 1972, the only civilian that I know that ever got to see the bodies was Jackie Gleason, and he was a very big supporter of Nixon's, and they were out playing golf down there in Miami in 1972, and Jackie Gleason, as not many people know, was one of the- He had a tremendous interest in flying saucers, and he had one of the biggest civilian collections of books and memorabilia and pictures and stuff like that.
 
 [00:19:49] Art Bell:  
 No, I didn't. I didn't know that.
 
 [00:19:51] John Lear:  
-In upstate New York, his house was built in the shape in the shape of a saucer, and he called it the mothership. Anyway, a conversation with Nixon. He said, "You know, was any chance of getting to see the bodies?" And Nixon said, "Yeah, sure." They they finished their golf game. They went over and got in the presidential helicopter, and they went to Homestead Air Force Base, which was right near the where they were playing and golf and he was shown the bodies.
+In upstate New York, his house was built in the shape in the shape of a saucer, and he called it the mothership. Anyway, a conversation with Nixon. He said, "You know, was any chance of getting to see the bodies?" And Nixon said, "Yeah, sure." They finished their golf game. They went over and got in the presidential helicopter, and they went to Homestead Air Force Base, which was right near the where they were playing and golf and he was shown the bodies.
 
 [00:20:20] John Lear:  
 The reason we know this story is
@@ -220,7 +220,7 @@ John, you were talking about Jackie Gleason and said that Richard Nixon took him
 Right at Homestead Air Force Base, and the reason we know this is his second wife wrote a book describing the incident, how he came home that night, and he was all pale. And she said, "My God, what's the matter?" And he says, "Well, get me a drink, and I'll tell you." So she got him a drink, and he sat down. He said, "The- you know, the most interesting thing happened to me today," and went on to relate the incident about how he had seen the bodies. And this book was never published, but in the manuscript, this is how it was.
 
 [00:23:38] Art Bell:  
-Wow! And so he actually got to see the the bodies at Homestead,
+Wow! And so he actually got to see the bodies at Homestead,
 
 [00:23:42] John Lear:  
 Homestead Air Force Base, right?
@@ -250,7 +250,7 @@ And no idea where they might be.
 No.
 
 [00:24:12] Art Bell:  
-I I I have heard some rumors lately, John, that there might be some bodies here in Nevada somewhere. Not, you know, Area 51-ish, but somewhere else here in Nevada. Have you heard that?
+I have heard some rumors lately, John, that there might be some bodies here in Nevada somewhere. Not, you know, Area 51-ish, but somewhere else here in Nevada. Have you heard that?
 
 [00:24:22] John Lear:  
 Could very well be. There's a lot of things here in Nevada, and there's a lot of secret places. Not only the Nevada Test Site, but there's a lot of other places right close here at Nellis Air Force Base.
@@ -267,7 +267,7 @@ Right, crashed about 30 miles across the border, and we went over and actually d
 Wow. Then, and I've heard about this before, John. In Washington, D.C., it is true then that for a couple of weekends in a row back in 1952, they actually had flying saucers over Washington, D.C. They were photographed by the press.
 
 [00:25:42] John Lear:  
-Yeah, they were photographed and they saw them both on F.A. radar and Air Force radars. Matter of fact, you can go down to the library and pull out those weekend editions, I think, of the Washington Post, and there's stories all over it. And then I think the third weekend, the Air Force released a story, and I think it was the largest press conference of the decade. And they said that it had been a a temperature inversion which caused this.
+Yeah, they were photographed and they saw them both on F.A. radar and Air Force radars. Matter of fact, you can go down to the library and pull out those weekend editions, I think, of the Washington Post, and there's stories all over it. And then I think the third weekend, the Air Force released a story, and I think it was the largest press conference of the decade. And they said that it had been a temperature inversion which caused this.
 
 [00:26:13] Art Bell:  
 Oh.
@@ -305,7 +305,7 @@ All right, and then the first official meeting in 1954, supposedly between Eisen
 [00:27:33] John Lear:  
 Yeah, and as ridiculous as this may sound, there's there's very good evidence that that did occur, and Muroc was the original name of Edwards Air Force Base. It was later named after Edwards, who I think crashed in a flying wing there, but it was called Muroc. And Eisenhower was vacationing at the time at Palm Springs, and he was called to Edwards by the military. And the press was given the story that he had to attend a an emergency session with a dentist as the cover, but in fact this is when the meeting occurred, and Eisenhower essentially told these people that the world was not ready to see them or be aware of them, and that's where that's where it stood until the Holloman encounter of 1964.
 
-But later the the dentist was interviewed and said no, he he didn't have an appointment with me. So the cover story was started to unravel.
+But later the dentist was interviewed and said no, he didn't have an appointment with me. So the cover story was started to unravel.
 
 [00:28:37] Art Bell:  
 All right, by 1956, with more recoveries having having been done, the first human mutilation occurred. Is that correct?
@@ -319,7 +319,7 @@ The captain, who was petrified, ran, got back in his jeep and went back to the b
 No. In 1957, John, you say there was the prohibition of the word "space" in the media
 
 [00:30:08] John Lear:  
-For about ten months. The media was not allowed to use the word "space" in any of their in any of their stories. Why? And that was they were just where they didn't want the the the public to be thinking or be aware about anything in space. This was before Sputnik had gone up, and they were- You have to understand at that time the government was just petrified about this whole thing with human mutilations and saucers crashing all over the place, and they they didn't want the public thinking about the possibility of anything other than terrestrial stuff,
+For about ten months. The media was not allowed to use the word "space" in any of their in any of their stories. Why? And that was they were just where they didn't want the public to be thinking or be aware about anything in space. This was before Sputnik had gone up, and they were- You have to understand at that time the government was just petrified about this whole thing with human mutilations and saucers crashing all over the place, and they didn't want the public thinking about the possibility of anything other than terrestrial stuff,
 
 [00:30:47] Art Bell:  
 John. While we're on the subject of mutilations, Linda Moulton Howe, who does this show with me on Sunday called Dreamland, concentrates a lot on animal mutilations.
@@ -327,7 +327,7 @@ John. While we're on the subject of mutilations, Linda Moulton Howe, who does th
 And I just got an article from somebody. In it, it came in the Associated Press article, and with a local kind of angle to it. In the Albuquerque Journal, dated Sunday, August 14th, so it's brand new. There are cattle mutilations going on like crazy right now in northern New Mexico, and they really are odd, John. High heat used, genitals and tongues and so forth and so on removed, all that sort of thing going on, and it's going on massively now in northern New Mexico. Are the cattle mutilations related in any way to the human mutilations?
 
 [00:31:37] John Lear:  
-I don't know, but they they do the same thing. They they core out the rectum. They they take the genitals. They carve the eyes out. They they follow the same pattern.
+I don't know, but they do the same thing. They core out the rectum. They take the genitals. They carve the eyes out. They follow the same pattern.
 
 We had a very interesting incident happen here in Nevada. If you'll remember, in 1990 there was a big story about 128 sheep that were found dead in central Nevada.
 
@@ -347,7 +347,7 @@ And this reporter received the Pulitzer Prize for his reporting.
 Huh. If you had to hazard a guess with regard to all these cattle mutilations, what do you think's being done?
 
 [00:32:51] John Lear:  
-I, I don't know. It has- it's- it has to do with genetic experimentation. Those particular parts of the body, I think they use it, hormones, secretions, that kind of thing, for whatever their experiments are.
+I don't know. It has- it's- it has to do with genetic experimentation. Those particular parts of the body, I think they use it, hormones, secretions, that kind of thing, for whatever their experiments are.
 
 [00:33:07] Art Bell:  
 Well, there are people who suggest that it's our own government. You know that our government is somehow doing it, but it wouldn't make sense to me that our government would feel a need or would even have a need to raid anybody's a cattle farm.
@@ -359,13 +359,13 @@ Well, certainly, if it was our own government, they would do it a little bit mor
 Well, you'd think the government could get cattle if they need cattle.
 
 [00:33:38] John Lear:  
-Certainly, they could have a farm, and they wouldn't leave the the bodies lying around just to invite speculation.
+Certainly, they could have a farm, and they wouldn't leave the bodies lying around just to invite speculation.
 
 [00:33:46] Art Bell:  
 All right. The explosion over Nevada that you talked about, then a recovery of a craft in New Mexico, 1962.
 
 [00:33:54] John Lear:  
-Yeah, I was just trying to find a copy of that of the of the Las Vegas Sun had a front page story of this explosion and it occurred. Well, it was seen all over Nevada, but apparently a part of it crashed in, in Mesquite, and apparently that was one of the first test flights that our government made in in a recovered extraterrestrial craft. And because of the disastrous outcome of it, there was no more testing until 1972. But apparently that was us trying to fly one of the extraterrestrial craft.
+Yeah, I was just trying to find a copy of that of the of the Las Vegas Sun had a front page story of this explosion and it occurred. Well, it was seen all over Nevada, but apparently a part of it crashed in Mesquite, and apparently that was one of the first test flights that our government made in a recovered extraterrestrial craft. And because of the disastrous outcome of it, there was no more testing until 1972. But apparently that was us trying to fly one of the extraterrestrial craft.
 
 [00:34:32] Art Bell:  
 Okay, is that one of them that had crashed, or was one turned over to us in some way, or-
@@ -377,7 +377,7 @@ All I can tell you is it was acquired. Now, whether it crashed and it was good e
 Ah, boy, it's so hard to fill in the blanks sometimes. Incident in 1964, an agreement in the late '60s, the building of Dulce, recovery near Fort Riley, Kansas. That was a busy year.
 
 [00:35:26] John Lear:  
-Yeah, that was- the Holloman incident was documented by Sandler Productions, the film that came was released in 1973, and that was actually supposedly the first attempt by the government to release information to the public. And they approached Sandler Films, who was a CIA front in Los Angeles, to write a documentary outlining the history of UFOs and to end it with the actual film- the actual landing at Holloman, and that was going to be the the the final part of the film.
+Yeah, that was- the Holloman incident was documented by Sandler Productions, the film that came was released in 1973, and that was actually supposedly the first attempt by the government to release information to the public. And they approached Sandler Films, who was a CIA front in Los Angeles, to write a documentary outlining the history of UFOs and to end it with the actual film- the actual landing at Holloman, and that was going to be the final part of the film.
 
 Well, they got all everything done. Emenegger himself, Robert Emenegger, who was the close friend, actually had 800 feet of this film in his house. He did not view the film, but he was given it to by Paul Shartle, who was head of the audiovisual department at Norton Air Force Base. And Shartle watched the film in its entirety, and he says there's no question that it was a real film, and that it showed these three saucers coming down, one landing, the other two going away, and then three people coming out. They were humanoid, but slightly different than us. They had a weapon, and this this film was supposed to be shown at the last part of the- the actual documentary was called UFOs: Past, Present, Future. At the last minute, the Pentagon withdrew the film and said, "We want you to not use this film, but depict the end in terms of it may have happened."
 
@@ -422,7 +422,7 @@ Yeah, a friend of mine, in fact, Tabitha was, I think, one of the students there
 And along with that, there was a landing at Nellis Air Force Base where a saucer landed, and people got out, and a colonel who was there drew his weapon, and the colonel was paralyzed in place, and the and the weapon rendered inoperative, and a few minutes later they took off.
 
 [00:41:13] Art Bell:  
-Well, John, we're about out of hour here, out of this hour. But I, I want to ask you. You have flown and flown and flown and flown. You've been in our skies, looked more into the skies than probably most of us. In all those zillions of hours, how many air hours do you have now, John? Do you know? 17,000. 17,000 hours.
+Well, John, we're about out of hour here, out of this hour. But I want to ask you. You have flown and flown and flown and flown. You've been in our skies, looked more into the skies than probably most of us. In all those zillions of hours, how many air hours do you have now, John? Do you know? 17,000. 17,000 hours.
 
 [00:41:35] John Lear:  
 Yeah.
@@ -494,7 +494,7 @@ Wow, you know, as I go through the history, it is interesting in one respect. Al
 It's great. They can keep a secret if they if they want to.
 
 [00:47:01] Art Bell:  
-Well, you know that's really true. And if anything, the revelations about the the nuclear testing, I think, prove that. You know how I can't imagine how our government could have kept secret the fact that they were feeding radiation to children, that kind of thing.
+Well, you know that's really true. And if anything, the revelations about the nuclear testing, I think, prove that. You know how I can't imagine how our government could have kept secret the fact that they were feeding radiation to children, that kind of thing.
 
 [00:47:19] John Lear:  
 Yeah.
@@ -522,7 +522,7 @@ Well, I think this though goes to a pretty awful area. I mean, you have not rule
 No, but it's kind of far out. I did make that statement once in a in an interview, and I've regretted it ever since because it sounds so outrageous. I'm not sure that.
 
 [00:49:14] Art Bell:  
-Listen, let me stop you, John. It really did sound outrageous then. But you know something? I've been interviewing a lot of ufologists, scientists, scholars, people who have said things that, when they say them, John, they suddenly hearken back to some of the early interviews that I did with you, and I'll say, and I'll say to myself, sometimes out loud, "I'll be damned." You know, I remember John said that, and a lot of people guffawed, and and here here we are. I mean, a lot of that stuff that you told me, John, has been coming back recently.
+Listen, let me stop you, John. It really did sound outrageous then. But you know something? I've been interviewing a lot of ufologists, scientists, scholars, people who have said things that, when they say them, John, they suddenly hearken back to some of the early interviews that I did with you, and I'll say, and I'll say to myself, sometimes out loud, "I'll be damned." You know, I remember John said that, and a lot of people guffawed, and here we are. I mean, a lot of that stuff that you told me, John, has been coming back recently.
 
 [00:49:51] John Lear:  
 Yeah.
@@ -537,7 +537,7 @@ Yeah.
 At any rate, the Dulce incident.
 
 [00:50:22] John Lear:  
-Okay, now the Dulce incident. I first heard about in 1986 or 1987 when I was invited to be part of a group of researchers who met at Crestone, Colorado, and we just traded information. And I was handed a letter by one of the guys who knew who had gotten this letter from a person who lived in Las Vegas, and said, "Why don't you research this?" And it talked about this underground base, and it was founded so far out. But I met with this person, and and she had known one of the officers who had worked inside this this base and originally told about the the massacre at Dulce.
+Okay, now the Dulce incident. I first heard about in 1986 or 1987 when I was invited to be part of a group of researchers who met at Crestone, Colorado, and we just traded information. And I was handed a letter by one of the guys who knew who had gotten this letter from a person who lived in Las Vegas, and said, "Why don't you research this?" And it talked about this underground base, and it was founded so far out. But I met with this person, and she had known one of the officers who had worked inside this base and originally told about the massacre at Dulce.
 
 I further heard a story by a guy named Paul Bennewitz who lived in Albuquerque who was involved in this, and he told me about it also. And the story went that in 1979 we had 44 scientists who were being instructed by the aliens in some subject. I don't know what it was, but they were being instructed at Dulce, and for some reason it was agreed that that that our security forces, our Delta Force, would not carry conventional weapons at any time in this classroom or around this area. And for some reason one of the officers walked in with a conventional sidearm, and the alien killed him outright. Now, how that was done, I don't know, but on the on the video on the monitor, his compatriots or the Delta Force saw that he was killed, and they went down en masse to to exact revenge. And it ended up that all 44 scientists and about 66 of the Delta Force were killed. It was just a complete massacre.
 
@@ -571,7 +571,7 @@ Yeah.
 Yeah, I understand. Then I think it was an incident that had a lot of influence on you, didn't it? Bentwaters in 1980.
 
 [00:53:56] John Lear:  
-Yeah, Bentwaters occurred during three days in the end of December, we have a United States Air Force base about 70 miles northeast of London called Bentwaters. At that time, I think it still is an A-10 base, the Warthog tank killer, and very strange things happened during those three days, culminating with the- It wasn't a landing; it was an appearance of a very weird aircraft, witnessed by General Gordon Williams, who was the base commander, Major Ted Conrad, Colonel Chuck Hall, Larry Warren, and a few others. But at any rate, the the incident did occur, but it was just a story as far as I was concerned.
+Yeah, Bentwaters occurred during three days in the end of December, we have a United States Air Force base about 70 miles northeast of London called Bentwaters. At that time, I think it still is an A-10 base, the Warthog tank killer, and very strange things happened during those three days, culminating with the- It wasn't a landing; it was an appearance of a very weird aircraft, witnessed by General Gordon Williams, who was the base commander, Major Ted Conrad, Colonel Chuck Hall, Larry Warren, and a few others. But at any rate, the incident did occur, but it was just a story as far as I was concerned.
 
 Many pilots had heard it, and in 1985, I ran into a friend here in Las Vegas, an Air Force friend that I knew in Laos, and he was transferring from the regular Air Force to the Guard, and he came over to the house, and we started talking about stuff. And I mentioned, you know, I asked where he'd been based. He mentioned Bentwaters, and I said, "Oh, that's supposedly where that saucer landed in 1980." He said, "No, John, not supposedly. It did." He said, "I didn't see it because I was confined to quarters. But I know the guys who did," and he, and he said, "I'll give you their names." And I said, Wait a minute, you're telling me this stuff is real that there are flying saucers? Because at this time, I had no no real interest in this stuff. My interest was in spy planes, SR-71s, U-2s. I
 
@@ -579,9 +579,9 @@ Many pilots had heard it, and in 1985, I ran into a friend here in Las Vegas, an
 Understand. What about your dad, John? I know your dad had great abiding interest in all of this. Didn't any of that rub off on you, or did did was it self-ignited?
 
 [00:55:37] John Lear:  
-No, because there was just there was no proof. He was certain that they existed, and now that I look back, it's because of who his friends were. He was friends with General Vandenberg, who was first head of the CIA and original member of MJ-12. He was very very close friends with Jimmy Doolittle, who was up to his eyeballs in in this alien stuff.
+No, because there was just there was no proof. He was certain that they existed, and now that I look back, it's because of who his friends were. He was friends with General Vandenberg, who was first head of the CIA and original member of MJ-12. He was very very close friends with Jimmy Doolittle, who was up to his eyeballs in this alien stuff.
 
-But you know, he never let on to me, and and it was just not a part of my interest. Sure, you know everybody's interested in flying saucers, but you know unless you see one or have hard evidence, it's just not a part of your life.
+But you know, he never let on to me, and it was just not a part of my interest. Sure, you know everybody's interested in flying saucers, but you know unless you see one or have hard evidence, it's just not a part of your life.
 
 But in 1985, it became a part when Greg said, yeah, it's true. It's going on, and that's what, involuntarily, I might add, launched me into this research.
 
@@ -589,7 +589,7 @@ But in 1985, it became a part when Greg said, yeah, it's true. It's going on, an
 Okay, so that was then really the beginning of your interest, right?
 
 [00:56:29] Art Bell:  
-All right. In 1983, you you have written second attempt at public disclosure, Linda Howe, MJ-12, and something about HBO. What does all that mean?
+All right. In 1983, you have written second attempt at public disclosure, Linda Howe, MJ-12, and something about HBO. What does all that mean?
 
 [00:56:43] John Lear:  
 This was when Linda Howe was contacted by MJ-12 in order to do a documentary, and they said that they would make available to her many many thousands of feet of saucers and whatnot, and they wanted her to write a documentary that would be presented on HBO, and she contacted HBO, and HBO said, "We'll do it, but before we air it, we want we want filmed interview with the president, his chief of staff, and his National Security Council saying that this is true."
@@ -620,7 +620,7 @@ Right, I believe so.
 [00:58:40] John Lear:  
 And then her and I, after the Crestone meeting, drove down to see- drove down to Roswell, and oddly enough, here we are driving out in the middle of the desert, just about fifteen miles north of where the first UFO crashed, and we're on this little teeny road, as a dirt road, about a million miles from nowhere, and we're- I'm driving along in this truck, and we saw a dead cow, and I thought, "Well, here I am with the world's leading authority on cattle mutilations, and we see a dead cow."
 
-So we get out there, and there was none of the classic cookie, cookie-cutter incisions, but we started looking around and we saw three others, and then we saw two others, and then I stood up on the the bed of the truck, and I think we counted 34 cows.
+So we get out there, and there was none of the classic cookie, cookie-cutter incisions, but we started looking around and we saw three others, and then we saw two others, and then I stood up on the bed of the truck, and I think we counted 34 cows.
 
 [00:59:27] Art Bell:  
 Wow.
@@ -666,7 +666,7 @@ Told you the story about Bentwaters. Yeah. Okay. I see. Then 1986, and I remembe
 [01:01:30] John Lear:  
 It was an enormous, enormous craft, and it followed him for an hour. He was on his way from Keflavik, Iceland, to Anchorage, fuel stop in Anchorage, and then on to Japan.
 
-And about an hour out of Anchorage at 33,000 feet, this night, this thing appears in front of the aircraft, and it was not a passenger flight; it was cargo, and so there was only three guys in the cockpit. But they all thought radar had it. They turned to be sure it wasn't some gigantic reflection of some sort. They, they went down to 29,000 feet to see if it would follow them, and it did. And then after about an hour, it just left, and they landed, gave their FAA report, and other than a few comical news stories ignored by the press, specifically by Aviation Week & Space Technology, who is our premier aviation magazine, doesn't give it one word, not even a sentence.
+And about an hour out of Anchorage at 33,000 feet, this night, this thing appears in front of the aircraft, and it was not a passenger flight; it was cargo, and so there was only three guys in the cockpit. But they all thought radar had it. They turned to be sure it wasn't some gigantic reflection of some sort. They went down to 29,000 feet to see if it would follow them, and it did. And then after about an hour, it just left, and they landed, gave their FAA report, and other than a few comical news stories ignored by the press, specifically by Aviation Week & Space Technology, who is our premier aviation magazine, doesn't give it one word, not even a sentence.
 
 [01:02:29] Art Bell:  
 Well, for all your flying, John, and the one incident you have had that may have been something like that, you must talk to all kinds of other captains, lots of friends in the industry. Do they talk about this, John?
@@ -706,7 +706,7 @@ Would. I would be too if I had undergone what he did. I mean, he just took. It w
 Wasn't there something about somebody who supposedly found a model in a in a house that Walters had rented or something or another? I, I can't-
 
 [01:06:31] John Lear:  
-He sold his house, and the people who moved in found in the attic a a model of what he had videotaped, made out of- I think he's a designer, an architect- out of some architectural drawings that he made. Unfortunately, the people who tried to hoax this used architectural drawings that were dated after, substantially after, this incident.
+He sold his house, and the people who moved in found in the attic a model of what he had videotaped, made out of- I think he's a designer, an architect- out of some architectural drawings that he made. Unfortunately, the people who tried to hoax this used architectural drawings that were dated after, substantially after, this incident.
 
 [01:06:58] Art Bell:  
 Ah.
@@ -721,7 +721,7 @@ Oh well, and yet that and the guys who tromped around the field in England and a
 Yeah.
 
 [01:07:19] Art Bell:  
-Fifty people can look up in the sky and see a saucer or see a craft, and and one stupid story comes along and it blows away all that good. How come? Why is that?
+Fifty people can look up in the sky and see a saucer or see a craft, and one stupid story comes along and it blows away all that good. How come? Why is that?
 
 [01:07:30] John Lear:  
 Because the disinformation is so firmly in place after forty-six years that there's just no way. It's- they've done a fantastic job with of disinformation.
@@ -750,7 +750,7 @@ San was it San Dieg?
 [01:09:19] John Lear:  
 No, not San Dieg. I don't know how I could forget that name. But he worked there as a scientist, and he just didn't believe in UFOs at all. I mean, it just it was it was a joke to him.
 
-And we watched some tapes, and I loaned him some tapes, and over a period of a few months, he became more and more suspicious, not so much of the evidence of the existence of UFOs, but of the the strange ways in which the government tried to cover up or suppress some of the information.
+And we watched some tapes, and I loaned him some tapes, and over a period of a few months, he became more and more suspicious, not so much of the evidence of the existence of UFOs, but of the strange ways in which the government tried to cover up or suppress some of the information.
 
 At any rate, there came a point where he had not been in the scientific community for working with it for several years, and he decided that he'd try and get in and see if he could, you know, find out if it was really true. So he made application to- first of all, he called Dr. Teller, who he had known from New Mexico,
 
@@ -770,7 +770,7 @@ Right?
 And
 
 [01:10:27] John Lear:  
-And and the father of the, the H-bomb. Through Teller, he was given interview at EG&G, and over process of I think it was a couple of months, he was invited to go to work up at the test site. Now the first now I knew that he was getting interviewed, but I didn't know when he was going.
+And the father of the H-bomb. Through Teller, he was given interview at EG&G, and over process of I think it was a couple of months, he was invited to go to work up at the test site. Now the first now I knew that he was getting interviewed, but I didn't know when he was going.
 
 And then in December of 1988, he came up to my house, and I'm writing out some checks, and he's sitting in front of my desk, and I said, "What's going on, Bob?" And he said- it was like about 7:30 or 8:00 in the evening. He said, "I saw a disc today."
 
@@ -780,7 +780,7 @@ Yeah.
 [01:11:08] John Lear:  
 I thought I didn't hear him clear. I said, "What?" And he said, "I saw a disc today." And I said, "Theirs or ours?" And he said, "Theirs." And I said, "Oh my God, did you go to the test site?" And he said, "Yeah, I just got back." And I said, "Well then, what are you doing here?" I said, "Obviously, they followed you, and you're not supposed to be talking. Why don't you work up there for a while and then tell us what's going on?" He said, "No." He said, "You've taken such a lot of flak over this that I think you deserve to know." 
 
-And then he launched into what he had seen during the time he was up there, which included a disc and some of the technology and a lot of the briefing reports. And we talked for about three hours. As a matter of fact, it was three hours and seventeen minutes because when he got home, there was a knock on his door and there was two security guys there who asked him to come along. That they had some questions. They took him downtown to an office there, and they said, "What were you doing at John Lear's house for three hours and 17 minutes?" And we had already cooked up a story where I was filling out a log page for his wife, who was a pilot, and and it went from there. Anyway, he worked up there for about four or five months, and would occasionally come by and and say what he'd seen.
+And then he launched into what he had seen during the time he was up there, which included a disc and some of the technology and a lot of the briefing reports. And we talked for about three hours. As a matter of fact, it was three hours and seventeen minutes because when he got home, there was a knock on his door and there was two security guys there who asked him to come along. That they had some questions. They took him downtown to an office there, and they said, "What were you doing at John Lear's house for three hours and 17 minutes?" And we had already cooked up a story where I was filling out a log page for his wife, who was a pilot, and it went from there. Anyway, he worked up there for about four or five months, and would occasionally come by and say what he'd seen.
 
 [01:12:26] Art Bell:  
 What was Bob's job?
@@ -831,10 +831,10 @@ Have you been involved in it at all?
 No,
 
 [01:15:34] Art Bell:  
-Not at all. Not at all. So, through all these years of doing the interviews with you, John, as as you've investigated and I've done radio, I have yet to see you be involved in in any profit aspect of this, and you just haven't gone after it. And I'm sure you could have. I mean, your name is everywhere in UFO journals, and you're have been at the very center of it. So you could have capitalized on it at any point.
+Not at all. Not at all. So, through all these years of doing the interviews with you, John, as as you've investigated and I've done radio, I have yet to see you be involved in any profit aspect of this, and you just haven't gone after it. And I'm sure you could have. I mean, your name is everywhere in UFO journals, and you're have been at the very center of it. So you could have capitalized on it at any point.
 
 [01:15:59] John Lear:  
-No, I just wanted to find out what the truth is, if if that was possible, just for my own interest. You know, I I love flying, and that's my business, and I do it. You know, 18 days a month, and I have 10, 12 days off, and I go out and on my days off and take care of my lawn and and the rest of the things I have to do. I'm not, you know, totally absorbed as it's very easy to get in this field, and your whole life is consumed with chasing down every little lead. You know, I think I got to pretty much as much as we're ever going to find out, and that was enough for me.
+No, I just wanted to find out what the truth is, if if that was possible, just for my own interest. You know, I love flying, and that's my business, and I do it. You know, 18 days a month, and I have 10, 12 days off, and I go out and on my days off and take care of my lawn and the rest of the things I have to do. I'm not, you know, totally absorbed as it's very easy to get in this field, and your whole life is consumed with chasing down every little lead. You know, I think I got to pretty much as much as we're ever going to find out, and that was enough for me.
 
 [01:16:34] Art Bell:  
 All right, you were working flying then, of course, as you always do,
@@ -846,7 +846,7 @@ Right?
 And this whole thing got you fired, didn't it?
 
 [01:16:44] John Lear:  
-Yeah, I was the senior captain with a very large charter company called American Trans Air. I was a senior captain on the Lockheed L-1011. I had been there for six years. I was a check airman, and July 7, they called me to Indianapolis, and I I really didn't know what it was about, and I walked into this room, and there was the vice president of operations, the chief pilot, an attorney, and a guy from human resources, and they held up an article that had been written about me, and they said, "John, is it true that you believe in flying saucers?" And I said, "Yes." And they said, "Why?" And I gave them, you know, about a ten-minute summary, and they said, "John, there's just no possible way that anybody who believes in flying saucers could be a captain for American Trans Air. You're fired."
+Yeah, I was the senior captain with a very large charter company called American Trans Air. I was a senior captain on the Lockheed L-1011. I had been there for six years. I was a check airman, and July 7, they called me to Indianapolis, and I really didn't know what it was about, and I walked into this room, and there was the vice president of operations, the chief pilot, an attorney, and a guy from human resources, and they held up an article that had been written about me, and they said, "John, is it true that you believe in flying saucers?" And I said, "Yes." And they said, "Why?" And I gave them, you know, about a ten-minute summary, and they said, "John, there's just no possible way that anybody who believes in flying saucers could be a captain for American Trans Air. You're fired."
 
 [01:17:35] Art Bell:  
 You're fired, just like that.
@@ -870,10 +870,10 @@ I lost another job that I really would have liked to have had that involved the 
 So there's been plenty of effect, then.
 
 [01:18:49] John Lear:  
-Yeah, I don't I don't give lectures anymore. I never wrote a book. I don't intend to. This is really the only only thing that I ever do is whenever you call because you've been really fair with me and over the years and it's just kind of nice to come on and and chat once in a while.
+Yeah, I don't I don't give lectures anymore. I never wrote a book. I don't intend to. This is really the only only thing that I ever do is whenever you call because you've been really fair with me and over the years and it's just kind of nice to come on and chat once in a while.
 
 [01:19:08] Art Bell:  
-Yeah, it has been a lot of years now. All right, so that's a pretty complete history of your involvement and of UFOs in general. I've got a fax here, and anybody else who wants to fax us with a question, by the way, you're welcome to do it at area code 702-727-8499, and I'll get I'll give that number again, but but here's a question for you, John. It's a classic.
+Yeah, it has been a lot of years now. All right, so that's a pretty complete history of your involvement and of UFOs in general. I've got a fax here, and anybody else who wants to fax us with a question, by the way, you're welcome to do it at area code 702-727-8499, and I'll get I'll give that number again, but here's a question for you, John. It's a classic.
 
 Art, a lot of people speculate the reason UFOs are kept secret is that it would conflict with religion. Personally, I think UFOs and religion can cohabitate in reality with no conflict. I'd be interested in what John has to say on the subject.
 
