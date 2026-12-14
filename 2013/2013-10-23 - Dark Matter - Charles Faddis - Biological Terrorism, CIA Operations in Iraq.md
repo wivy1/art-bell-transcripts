@@ -665,7 +665,7 @@ Well, look, I, you know, obviously the discussion that has resulted, I think, is
 I'm with you all the way. Stay right where you are. We're going to break. Relax for a moment. Pretty heady stuff from the high desert, the great American Southwest. I'm Art Bell.
 
 [02:04:52] Ross Mitchell:  
-Thoughts to Art for his guest by pointing your browsing device to artbell.Com and jump into the wormhole if you
+Thoughts to Art for his guest by pointing your browsing device to artbell.com and jump into the wormhole if you
 
 [02:05:00] Art Bell:  
 Dare. That's a way to get us a message. Charles Faddis is my guest. He's retired CIA and he's really been working in a rough field. Last assignment prior to retirement, May of ' 08. Head of CIA's terrorist weapons mass destruction unit. So he knows of what he speaks. So, so Charles, if I'm sure Snowden would say that. Look, yeah, I crossed a line, but the United States crossed a big line, our Fourth Amendment line. He would say that. Now, if he had not gone to communist China, if he had not gone to Russia, if he had simply stayed here and taken what was going to come, would your attitude be different?

@@ -1587,7 +1587,7 @@ The Prime Directive is an example of how mature we're trying to become.
 But we have, well, whether we talk it, we fine, we talk about it, and we have it on Star Trek, but we don't do it in real life. Every remote society that we've touched and found and infiltrated, we've more or less ruined, screwed up totally. So we don't follow the Prime Directive.
 
 [01:35:59] David Brin:  
-The prime directive is very primitive. It says don't touch, and the aliens certainly aren't living by that. Otherwise, we wouldn't know about them. There, on my website, people can click over to a very interesting thing that a guy named Allen Tough has done at the University of Toronto. He looked at the at the outline of possibilities, and among the things that I've written some stories people can download from davidbrin.Com dealing with the notion that that aliens might not come in person because the space between the stars is so huge that biological life forms aren't really suited for it. But they.
+The prime directive is very primitive. It says don't touch, and the aliens certainly aren't living by that. Otherwise, we wouldn't know about them. There, on my website, people can click over to a very interesting thing that a guy named Allen Tough has done at the University of Toronto. He looked at the at the outline of possibilities, and among the things that I've written some stories people can download from davidbrin.com dealing with the notion that that aliens might not come in person because the space between the stars is so huge that biological life forms aren't really suited for it. But they.
 
 [01:36:38] Art Bell:  
 All right. All right. Listen, we're at the bottom there. Hold court right there, and we'll pick up on that point when we get back. Be right back.
@@ -2538,7 +2538,7 @@ There you go. Because we hunger for the alien.
 Listen, you know what? We're out of time. Oh. I mean, like the show's over. So what a pleasure it has been to interview you. You're a lot of fun, David, and I would like to have you back sometime.
 
 [02:40:59] David Brin:  
-Art, you're a treasure, and people can look up any of these things that they want at davidbrin.Com.
+Art, you're a treasure, and people can look up any of these things that they want at davidbrin.com.
 
 [02:41:04] Art Bell:  
 Thank you, my friend.
