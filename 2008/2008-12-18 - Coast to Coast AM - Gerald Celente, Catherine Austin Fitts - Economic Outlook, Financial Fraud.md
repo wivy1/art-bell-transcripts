@@ -81,7 +81,7 @@ Do any of these guys really understand what's going on here? I know that's an im
 It's out of control. The we call it the Bernanke two-step. This is the only thing, and if anyone, you know, your listeners, anybody out there could say anything different, we'd like to hear it. The only two solutions they keep coming up with from Washington and Wall Street and the Federal Reserve is to adjust interest rates, and now they've adjusted them down, as we've seen, to zero,
 
 [00:14:38] Art Bell:  
-Zero, zero to a quarter percent adjustable,
+Zero, 0% to 0.25% adjustable,
 
 [00:14:41] Gerald Celente:  
 Or print more money.
@@ -477,7 +477,7 @@ And finally, and most importantly, we have a rule in our society called "Know Th
 How come he wasn't noticed?
 
 [01:04:48] Catherine Austin Fitts:  
-I'm sure he was. I it's inconceivable to me because one thing that the people and I worked on Wall Street for 11 years, and you've got unbelievably curious, high energy people, thousands of them who will you know investigate for a dollar, let alone 50 billion. So there's no way this guy went unnoticed.
+I'm sure he was. I it's inconceivable to me because one thing that the people and I worked on Wall Street for 11 years, and you've got unbelievably curious, high energy people, thousands of them who will you know investigate for a dollar, let alone $50 billion. So there's no way this guy went unnoticed.
 
 [01:05:11] Art Bell:  
 Well, I've heard though that there's sort of in other words, Madoff was thought to have, I don't know what you want to call it, a black box. You know, he had discovered something that others didn't know about. Now, on the one hand, of course, everybody would want to know what it is he knows that other people don't know. But that would be, if it were real, and one would imagine on occasion people do come up with things that earn them for long periods of time good profits. And of course they will protect their secret. They will wish to protect their secret. And there's nothing that says they have to reveal their secret. Why do I make profits when others don't? Why do I? They can. They don't have to really reveal that process. Do they?
@@ -541,11 +541,11 @@ Used to have a pastor in Washington who said, "If we can face it, God can fix it
 Will we face that and will we begin to change? And is the promise of the Obama administration? I mean, is that the promise of the Obama administration? Do you think?
 
 [01:13:33] Catherine Austin Fitts:  
-Well, I think that's the promise that the Obama administration has tapped into. You know, the hope of that in every person. The reality is that the Obama administration is going to be is going to walk into office on January 20th and walk smack into what I call the red button problem. And the red button problem is as follows: In the summer of 2000, I was speaking to a wonderful group of people called the Spiritual Frontiers Foundation International. They have a conference once a year to talk about how they can evolve our society spiritually. So these are people very committed to the highest evolution spiritually of the human race, and I was in the middle of a presentation. I'd been asked to speak about the economics of organized crime, and I was describing the fact that the U.S. economy washes at the time, according to the Department of Justice, $500 billion to a trillion dollars of all illegal monies, and now with the growth of financial fraud, I'm sure it's more.
+Well, I think that's the promise that the Obama administration has tapped into. You know, the hope of that in every person. The reality is that the Obama administration is going to be is going to walk into office on January 20th and walk smack into what I call the red button problem. And the red button problem is as follows: In the summer of 2000, I was speaking to a wonderful group of people called the Spiritual Frontiers Foundation International. They have a conference once a year to talk about how they can evolve our society spiritually. So these are people very committed to the highest evolution spiritually of the human race, and I was in the middle of a presentation. I'd been asked to speak about the economics of organized crime, and I was describing the fact that the U.S. economy washes at the time, according to the Department of Justice, $500 billion to $1 trillion of all illegal monies, and now with the growth of financial fraud, I'm sure it's more.
 
 And so I said to this wonderful group of spiritually evolved people, "What would happen if we stopped being the global leader in money laundering?" And they said, "We know the stock market would go down, and we'd have trouble financing the government deficit because [unclear: we defend] the people that now you know control goo-gobs of capital now that they've been laundering all this money for many decades, and you know our government checks might stop, or taxes might go up."
 
-And I said, "Well, let's pretend there's a big red button up here on the lectern, and if you push that by whatever dint of your imagination, you can stop all hard narcotics trafficking in your community, county, country tomorrow, thus offending the people who control $500 billion to a trillion dollars of all dirty monies every year, and God knows how much accumulated capital. Who here will push the button? And out of 100 people dedicated to evolving our society spiritually, only one would push the button.
+And I said, "Well, let's pretend there's a big red button up here on the lectern, and if you push that by whatever dint of your imagination, you can stop all hard narcotics trafficking in your community, county, country tomorrow, thus offending the people who control $500 billion to $1 trillion of all dirty monies every year, and God knows how much accumulated capital. Who here will push the button? And out of 100 people dedicated to evolving our society spiritually, only one would push the button.
 
 So I said to the other 99, "Why would you not push the button?" And they said, "We don't want our mutual funds to go down, and we don't want our taxes to go up, and we don't want our government checks to stop." Now that's what I call the red button problem, and if you look at what it's going to take to
 
@@ -1225,7 +1225,7 @@ And last but not least, ultimately, what we need a real solution. So, I come bac
 Catherine, you mentioned the metals. Why has although it has begun to move, I don't know, the last couple of weeks along with the printing presses cranking up, but gold hasn't made the kind of moves that a lot of people would have expected in this kind of atmosphere. Why?
 
 [02:27:53] Catherine Austin Fitts:  
-Well, because you can't recapitalize the banks if the price of gold goes to the moon. And it wouldn't surprise me, Art, if one of the reasons the Fed does not want to disclose what it's doing with the trillion dollars of loans is because it's financing the extraordinary losses on the derivative positions that are necessary to keep the dollar up and gold down. So we've seen massive intervention in these markets. I'm a member of the Gold Anti-Trust Action Committee, and we've done a great deal to document the manipulation of the gold market. So I think gold has been suppressed, and what that means is, if anything, it's a buying opportunity.
+Well, because you can't recapitalize the banks if the price of gold goes to the moon. And it wouldn't surprise me, Art, if one of the reasons the Fed does not want to disclose what it's doing with the $1 trillion of loans is because it's financing the extraordinary losses on the derivative positions that are necessary to keep the dollar up and gold down. So we've seen massive intervention in these markets. I'm a member of the Gold Anti-Trust Action Committee, and we've done a great deal to document the manipulation of the gold market. So I think gold has been suppressed, and what that means is, if anything, it's a buying opportunity.
 
 [02:28:33] Art Bell:  
 Okay. So, all right, let's go to Al in Vancouver. Not a lot of time, Al. With Catherine, you're on the air.
