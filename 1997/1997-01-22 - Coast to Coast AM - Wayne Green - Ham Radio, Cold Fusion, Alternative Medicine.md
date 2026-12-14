@@ -243,13 +243,13 @@ I see a bleak future right now because the ARRL, our only national organization,
 Yes,
 
 [00:17:52] Wayne Green:  
-Amateur radio was growing at eleven percent per year,
+Amateur radio was growing at 11% per year,
 
 [00:17:56] Art Bell:  
 Right,
 
 [00:17:57] Wayne Green:  
-And eighty percent of all newcomers were teenagers, and we had a network of thousands of radio clubs and schools that were attracting youngsters and getting them into the hobby. And eighty percent of those youngsters went on to high tech careers. So amateur radio was the major source for engineers, scientists, and technicians in this country.
+And 80% of all newcomers were teenagers, and we had a network of thousands of radio clubs and schools that were attracting youngsters and getting them into the hobby. And 80% of those youngsters went on to high tech careers. So amateur radio was the major source for engineers, scientists, and technicians in this country.
 
 [00:18:23] Art Bell:  
 Well, I have it to thank for my present career.
@@ -261,7 +261,7 @@ Me too.
 And so many of us, and it is, and or at least was, and still to some degree is a fraternity. Jobs are offered and found through ham radio. Social contacts, very important, old old boy networking.
 
 [00:18:44] Wayne Green:  
-That's a thing, true ham radio. Absolutely true. We stopped all that in 1965, 1964, when with one stroke, the ARRL stopped the growth of ham radio, went into a negative growth for several years, wiped out roughly 90 percent of the school radio clubs, wiped out 85 percent of all of the ham radio stores in the country, wiped out 95 percent of the manufacturers, all in two years.
+That's a thing, true ham radio. Absolutely true. We stopped all that in 1965, 1964, when with one stroke, the ARRL stopped the growth of ham radio, went into a negative growth for several years, wiped out roughly 90% of the school radio clubs, wiped out 85% of all of the ham radio stores in the country, wiped out 95% of the manufacturers, all in two years.
 
 [00:19:18] Art Bell:  
 That's quite a stroke.
@@ -495,7 +495,7 @@ Good deal.
 So there you go.
 
 [00:32:52] Wayne Green:  
-So it is so simple to put out a newsletter these days. A used computer, and of course, I prefer Macintosh. used PowerBook, you know, is what three or four hundred dollars these days.
+So it is so simple to put out a newsletter these days. A used computer, and of course, I prefer Macintosh. used PowerBook, you know, is what $300 or $400 these days.
 
 [00:33:05] Art Bell:  
 I wouldn't know.
@@ -1431,7 +1431,7 @@ Hi. This is Will, WTDY, Madison, Wisconsin. I have a question on ham radio, but 
 All right. Well, that's a whole lot of questions. Let's begin with if you want to get into ham radio on the cheap today, what's it going to cost you?
 
 [01:39:32] Wayne Green:  
-Well, I would say I would figure on about a thousand dollars to have a good station. That is with a small tower, a good beam, a used transceiver, and a used amplifier for it. Twenty meters is your best amateur radio long-distance band these days, and it will be for quite some time to come. As the sunspots increase, we will have more activity on the higher frequencies. But right now, we're in a particularly low sunspot cycle. Part of the cycle.
+Well, I would say I would figure on about $1,000 to have a good station. That is with a small tower, a good beam, a used transceiver, and a used amplifier for it. 20 meters is your best amateur radio long-distance band these days, and it will be for quite some time to come. As the sunspots increase, we will have more activity on the higher frequencies. But right now, we're in a particularly low sunspot cycle. Part of the cycle.
 
 [01:40:06] Art Bell:  
 We are, and that's the next part of the question. It runs in eleven-year cycles, and we, I think, Wayne. Maybe you can correct me or help me. We have just passed the lowest part. I've heard that there's been a detected polarity shift in the spot.
@@ -1580,7 +1580,7 @@ And that would be getting kids interested in amateur radio as a way to get them 
 I was going to say that's the old reason.
 
 [01:46:23] Wayne Green:  
-That's right. Well, that worked, and then we stopped that, and the other reasons that we had for having amateur radio were number one was to provide trained people in time of war, and that was just fine for World War II, where eighty percent of the licensed amateurs went into the military,
+That's right. Well, that worked, and then we stopped that, and the other reasons that we had for having amateur radio were number one was to provide trained people in time of war, and that was just fine for World War II, where 80% of the licensed amateurs went into the military,
 
 [01:46:44] Caller 3:  
 Right,
@@ -1811,7 +1811,7 @@ I have started 25 different publications that have been successful, so I I know 
 All right.
 
 [01:59:13] Wayne Green:  
-To start a magazine, it takes about a half a million dollars up front to get it started, and up to enough readers so that it will support the advertising that you need. For a newsletter, yes, you can sell ads, but again, as Art points out, you have to have the readers to attract the advertisers. Also, you want to be in a fairly narrow niche and provide a way to reach the readers that those advertisers cannot reach in any other way. So, we're not talking about General Mills here. We're talking about specialized products, and there you have a good advantage on that. So it makes sense. So,
+To start a magazine, it takes about $500,000 up front to get it started, and up to enough readers so that it will support the advertising that you need. For a newsletter, yes, you can sell ads, but again, as Art points out, you have to have the readers to attract the advertisers. Also, you want to be in a fairly narrow niche and provide a way to reach the readers that those advertisers cannot reach in any other way. So, we're not talking about General Mills here. We're talking about specialized products, and there you have a good advantage on that. So it makes sense. So,
 
 [01:59:58] Art Bell:  
 In other words, pick a topic that is relatively narrow, one you are personally interested in.
@@ -3191,7 +3191,7 @@ I I went to Tokyo at the airport, and I forget. I think we got a couple of beers
 Yeah.
 
 [03:05:09] Wayne Green:  
-Americans. Well, useful. For many years, it was three hundred and sixty yen to the dollar.
+Americans. Well, useful. For many years, it was 360 yen to the dollar.
 
 [03:05:14] Art Bell:  
 Yeah, I remember those days. I lived there during those days.
