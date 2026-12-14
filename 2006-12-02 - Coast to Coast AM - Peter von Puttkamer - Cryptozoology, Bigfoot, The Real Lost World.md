@@ -16,52 +16,52 @@ Castro did not show up at his 80th birthday celebration. They had actually put t
 
 By the way, one more thing about Dolly. An amazing thing, as far as I'm concerned. Dolly would appear to be probably about five months old, four to five months old, and that's the vet's guess. And when we brought her back, we had installed. We have sort of a maid's quarters out there. Not that we have a maid, but we have a maid's quarters. You know, with a CR-that's comfort room. Americans say bathroom. We say comfort room over here. And we had a little swinging door installed and put the the cat box out there in the maid's quarters, minus the maid, of course. She's not here. And of course, Abby and Yeti, who are very used to using it, immediately determined how to use the door and went in and have never made any mistake. But Dolly, I thought, oh, we're going to have a problem here because she's been an outside cat, used to doing it anywhere. Well, we brought her in the house, and so concerned about that, I I taught her about the door. I kind of pushed her through the little door, you know, and amazingly, she loved it. She liked the door idea, I guess, because she went back and forth, in and out, had to have gone ten times in and out of that door, teaching herself how to push the little door until she went through. So she actually taught herself to use the little door. Now she has not made one mistake. Every single one of the little catoudous has gone exactly where it belongs in the box. So she's obviously a pretty bright little cat to have learned the door and learned the box all in one fell swoop without one mistake yet. And if there hasn't been, there probably will not be. So that is the story to date of Dolly the cat, who absolutely thinks that I am her mother, and she treats me that way. I woke up in the middle of the night tonight as she was licking and chewing on my eyelashes. That's an experience. And then I had a dream that that the sharks were eating my feet, and I'm convinced he had something to do with that as well. All right, here we go. Let's go to the first-time caller line. How about that, Spencer in Fairfield, California?
 
-[00:25:00] Caller 1:  
+[00:25:00] Caller 1 (Spencer):  
 Art, baby, what's going on?
 
 [00:25:02] Art Bell:  
 Well, lot.
 
-[00:25:04] Caller 1:  
+[00:25:04] Caller 1 (Spencer):  
 I bet. How you enjoying that island weather out there?
 
 [00:25:07] Art Bell:  
 Well, the normal weather here is hot and humid. Hey, it's a lot like Florida, actually.
 
-[00:25:18] Caller 1:  
+[00:25:18] Caller 1 (Spencer):  
 I bet. I bet. Hey, longtime listener, first-time caller. I wanted to relate a story that I about an experience I had cruising back on the 580 corridor heading into San Francisco.
 
-[00:25:36] Caller 1:  
+[00:25:36] Caller 1 (Spencer):  
 I live out in the East Bay of California, and you know we have the Concord's weapon station out here. We have Lawrence Livermore Labs.
 
 [00:25:46] Art Bell:  
 Sure.
 
-[00:25:46] Caller 1:  
+[00:25:46] Caller 1 (Spencer):  
 Well, about two years ago, I was heading out 580, and I decided to cut across some farm roads through the Diablo Mountain Range out by Vasco Road and whatnot. And it must have been just my luck, and you know, one of those you know divine intervention things. But as I was cruising along, you know, and this is like 10:30 at night, I'm looking up at the stars, and all of a sudden, the stars black out. And honest to God, Art, I saw one of those black triangles that people have been talking about.
 
 [00:26:23] Art Bell:  
 Yes, there's been. I guess there was some recent guest on Coast or something described the black triangle as a blimp or something akin to some high tech blimp. I don't think so. I really don't think so. Rolling over a million times as I have, what I observed with Ramona back when we saw it, that was no blimp. There's no way that was a blimp.
 
-[00:26:50] Caller 1:  
+[00:26:50] Caller 1 (Spencer):  
 Oh, this thing was not a blimp either, Art. This thing, where I was along the road, there were some eucalyptus trees, some fairly tall eucalyptus trees, and this thing was just above them. And I mean, it had to have been no bigger than a really, really good size RV in length. But there were no bright lights on it. The only light that I saw were maybe these small little red pinhole running lights.
 
 [00:27:20] Art Bell:  
 Was it completely silent?
 
-[00:27:24] Caller 1:  
+[00:27:24] Caller 1 (Spencer):  
 Completely silent. In fact,
 
 [00:27:26] Art Bell:  
 Would you describe it as would you describe it as floating and/or defying gravity, but not flying, not having speed to aerodynamically navigate the sky?
 
-[00:27:39] Caller 1:  
+[00:27:39] Caller 1 (Spencer):  
 No. Well, this thing seemed pretty intent on where it was going. No.
 
 [00:27:44] Art Bell:  
 What I what I mean is what I mean is was it going so slowly that it wasn't flying? I mean, traditionally planes have to go fast enough to have lift.
 
-[00:27:52] Caller 1:  
+[00:27:52] Caller 1 (Spencer):  
 Oh yes, yes. No, this thing was was cruising rather slow, rather slow, and it wasn't a a blimp either. It was just so low, and the the moonlight at that night. It was in October. Was was really well, and again, this is off from the highway in the hills, going into like the San Ramon area of California, and you know, there's a lot of canyons out there. But this thing was flying real low. It crosses over from my right to my left over these trees, and after it crosses over this road, there's just some, you know, some cattle farms right out there, just a bunch of grazing land and some small foothills. But this thing comes over and it's just just kissing over these these foothills, Art, and it looks like it's doing like a like a platter effect. It doesn't like it's not rising vertically at once, but like almost like kind of fishtailing over these little hills. And I tried to keep up with it, but it was going a little faster than say seventy miles an hour.
 
 [00:29:03] Art Bell:  
@@ -157,37 +157,37 @@ I just never heard anything more about it. And you know, he was quite interestin
 [00:34:14] Art Bell:  
 Oh, he absolutely was. And again, I, I'm sorry, I've heard nothing further, which obviously means that that he did not launch himself, because had he done so, even in partial success or spectacular failure, either way, we would have heard about it. So probably somebody talked him out of it. Well, I, you know, as far as cats are concerned, I'm. It's just I'm hopeless, and Airyn is also hopeless. We're just both hopeless, and Ramona was hopeless in that category too. And and that just it's one of those things. And so here I began with two cats here in the Philippines. By the way, their passage for them to come from America to the Philippines cost more than my ticket. A lot more, in fact, almost double. Ridiculous. At any rate, now there are three, and you'll be able to see Dolly. I'll leave Dolly up over the weekend, but she's a total sweetheart. And there's we've just got to do more for animals in this world. I've said this before, and I'll say it again. I don't see a great difference between animals and humans, except we can talk. Otherwise, though, they have all the emotions we have. Oh Lord, they have every single emotion: jealousy, anger, joy, happiness, just everything that human expresses, and we do it vocally. They also have. If you look at them, you cannot not know that. So the way we treat animals in this world has got to be rethought, substantially rethought, in my opinion. We've got to rethink it. That's all there is to it. Let's go to the second wild card line. J C. Calling himself J C. in Florida, not the J C. Oh, okay.
 
-[00:36:10] Caller 4:  
+[00:36:10] Caller 4 (J. C.):  
 Hey, Art. How are you?
 
 [00:36:12] Art Bell:  
 Oh, quite well.
 
-[00:36:13] Caller 4:  
+[00:36:13] Caller 4 (J. C.):  
 Wonderful. Congratulations on Dolly. That's that's very passionate of you. But it's amazing how an animal can come into your life, a creature, living creature, and expand the compassion.
 
 [00:36:28] Art Bell:  
 I mean, there are there are limits. I mean, you walk every night, and every night this little thing runs up to you like, " Oh, my savior! Oh, mommy! Oh, daddy! Take me! Take me! Take me!" You can't take that night after night. You just can't.
 
-[00:36:43] Caller 4:  
+[00:36:43] Caller 4 (J. C.):  
 Well, I'm glad you survived the hurricane. And I don't get to listen as often as I'd like to, but I'm traveling right now. And I was listening in the beginning of your show, and there was a little news brief you were discussing about something about in New York, the the fellow that was shot, I guess, murdered essentially by on his wedding day, and and then this angry mob of not angry mob. No,
 
 [00:37:11] Art Bell:  
 It was an angry mob. That's a fair. That's a fair comment.
 
-[00:37:13] Caller 4:  
+[00:37:13] Caller 4 (J. C.):  
 I hate to say that because it seems it seems that this it's becoming more of a you know police state, and and you know we as you know as the people and New Yorkers are great examples of of when we the people are really fed up and starting in,
 
 [00:37:33] Art Bell:  
 Maybe you can help me out with something. I am not clear the original incident where the fifty bullets were fired. I know there was a collision, maybe a couple of collisions with police vehicles, but I'm still not clear on why they opened fire. Are you?
 
-[00:37:50] Caller 4:  
+[00:37:50] Caller 4 (J. C.):  
 No, this was the first I've heard of it, and I know that that stories like this do not get mentioned in in cities like Dallas where I live. It's you know it's very Viacom and or what is that other Clear Channel and you know pretty much has monopoly on on all the news in in Dallas, and so we don't we don't normally hear this. and
 
 [00:38:15] Art Bell:  
 Well, it's not Clear Channel keeping the news from you. I haven't heard it either. I mean, I read every news service there is. I'm looking for information. Did they suspect it was an attempt at vehicular homicide? Is that why they opened fire? I haven't heard anything like that. So, I I just don't understand why.
 
-[00:38:31] Caller 4:  
+[00:38:31] Caller 4 (J. C.):  
 I well, the aggressive nature of of this of the police these days are it's just out of control, and I don't I don't know either what what happened. I'm not really sure the details, but I am a first time caller, and normally I don't like to get into subjects like this, but but I was just kind of wondering what was going on with with the situation because you know, as far as New Yorkers all standing together,
 
 [00:38:59] Art Bell:  
@@ -1005,7 +1005,7 @@ And so the good news was and actually what makes this even more amazing is that 
 [02:11:12] Art Bell:  
 The scientists are going to just go crazy trying to figure out what what nutritional value can. That one just has me lost, and I'm sure everybody else too. Let's go to Wildcard Line, Houston. Ivan, you're on the air.
 
-[02:11:29] Caller 6:  
+[02:11:29] Caller 6 (Ivan):  
 Hi, I'm I'm 17 years old. I've been Ecuador for five years, and I want to ask Peter a question. Has he ever heard of a cave in Ecuador that leads to China?
 
 [02:11:45] Art Bell:  
@@ -1017,13 +1017,13 @@ I haven't heard of a cave in Ecuador that leads to China. Being a big fan of Jul
 [02:12:14] Art Bell:  
 Really, let let us reverse the question, Ivan. Have you heard of such a cave?
 
-[02:12:20] Caller 6:  
+[02:12:20] Caller 6 (Ivan):  
 Yeah, actually, yes, I have.
 
 [02:12:22] Art Bell:  
 What do you know about it?
 
-[02:12:24] Caller 6:  
+[02:12:24] Caller 6 (Ivan):  
 I don't know much. I was told a story about six, seven years ago, but yeah, like it's a cave. It's top secret, and supposedly some of the government the government knows.
 
 [02:12:38] Art Bell:  
@@ -1035,13 +1035,13 @@ Right. They can write me at Gryphon Productions at `hotmail.com`. That's G-R-Y-P
 [02:13:20] Art Bell:  
 Okay. All right. You never know. I mean, there may be somebody with knowledge of a cave or something unusual that that nobody knows a thing about except one or two people out there, and you never know what just might drop in your lap. Karen in Spokane, Washington, you're on the air with Peter.
 
-[02:13:37] Caller 7:  
+[02:13:37] Caller 7 (Karen):  
 Hi, Art and Peter. I was out in the woods north of Spokane about oh ten years ago, and I heard Bigfoot. I was with five other people. One of them was a Native American guide for us, and it was unlike anything I have ever heard in my life. And I heard it seven times.
 
 [02:13:59] Art Bell:  
 Oh well, all right. You heard it. How how do you know that it was Bigfoot you were hearing?
 
-[02:14:04] Caller 7:  
+[02:14:04] Caller 7 (Karen):  
 He told me that his grandmother used to take them out in the woods, and he swears that he has seen Bigfoot, and that he said that was what he sounded like. And it was. I've never heard anything sound like that.
 
 [02:14:17] Art Bell:  
@@ -1050,10 +1050,10 @@ Well, as do many people, so many people have heard. Go ahead, Peter.
 [02:14:21] Peter von Puttkamer:  
 What what what did it sound like?
 
-[02:14:23] Caller 7:  
+[02:14:23] Caller 7 (Karen):  
 The closest thing I could come to, and it doesn't even sound like it, would be a cougar. But I've heard cougar. It's like kind of between a woman's high screech and a cougar. I-it's just-it was just awesome.
 
-[02:14:39] Caller 7:  
+[02:14:39] Caller 7 (Karen):  
 That's the closest, but it wasn't really like that. But that's the closest I could even think about relating.
 
 [02:14:46] Peter von Puttkamer:  
@@ -1062,16 +1062,16 @@ Well, I've heard different accounts of what Bigfoot is supposed to sound like, a
 [02:15:39] Art Bell:  
 Well, I had a recording that was allegedly a Bigfoot, and it'll stand the hair right up on the back of your neck. It's a it's a high pitched screeching, inhuman scream is the only way I can put it. Wildcard line one, Chuck in Kentucky. You're on the air with Peter von Puttkamer.
 
-[02:16:05] Caller 8:  
+[02:16:05] Caller 8 (Chuck):  
 Hello, Art. Peter, hi. Hi. I was fascinated when you were speaking earlier on the Jersey Devil. I grew up in South Jersey, right on the outskirts of Lebanon State Forest, and I remember hearing those stories from the time I was about first grade on. And I mean, contrary to the the one thing you had said about it killing the parents, I hadn't heard that part of the story.
 
-[02:16:29] Caller 8:  
+[02:16:29] Caller 8 (Chuck):  
 Heard everybody was appalled at the look of this thing, and it went screaming into the night. But it didn't hurt anybody.
 
 [02:16:38] Peter von Puttkamer:  
 What?
 
-[02:16:38] Caller 8:  
+[02:16:38] Caller 8 (Chuck):  
 And go ahead.
 
 [02:16:40] Peter von Puttkamer:  
@@ -1088,13 +1088,13 @@ All right, hold it right there, Peter. Peter von Puttkamer is my guest. He's an 
 
 By the way, folks, a bit of a promo. I've got a three-day weekend coming up. Three days, that is to say, of work. George gets a well-deserved day of vacation coming this Friday night, Saturday morning, and I will be here doing open lines, always open for suggestions. By the way, on what we talk about, Peter. Here we go again. First-time caller line, Jeremy in Pennsylvania. You're on the air with Peter.
 
-[02:21:38] Caller 9:  
+[02:21:38] Caller 9 (Jeremy):  
 Hi, Art. How you doing?
 
 [02:21:40] Art Bell:  
 Okay.
 
-[02:21:41] Caller 9:  
+[02:21:41] Caller 9 (Jeremy):  
 Basically, I'm a big fan of Chuck Fleck, he's a fiction writer, but I think he stumbled across the answer for Bigfoot. He basically stated the reason we aren't finding any bodies is because Bigfoot is related to werewolves, and when, of course, a werewolf would die, it would turn back into a human. I was wondering what you thought, or if you even heard this theory before.
 
 [02:22:09] Art Bell:  
@@ -1154,25 +1154,25 @@ Yes, yeah, well, absolutely. I mean, we're actually putting together a series on
 [02:27:29] Art Bell:  
 All right, let's go to a wild card line, Bill in Salt Lake City. You're on the air with Peter.
 
-[02:27:34] Caller 10:  
+[02:27:34] Caller 10 (Bill):  
 Hey, right on, Art. First of all, wanted to say you're my hero, buddy.
 
 [02:27:41] Art Bell:  
 Thank you.
 
-[02:27:42] Caller 10:  
+[02:27:42] Caller 10 (Bill):  
 Nailed it right on the head when you said that people need to get out of the country to see see what it's really like out there. I have a philosophy that it might be a little extreme, but you know we should at least do a couple years. You know, coming out of high school and the military to get away from the United States to really get to appreciate what we have here.
 
 [02:28:02] Art Bell:  
 I couldn't agree more. At one time it was done by draft, and now of course people don't have to go, so they don't, and they don't get a larger sense of the world, caller. So yeah, you're right.
 
-[02:28:13] Caller 10:  
+[02:28:13] Caller 10 (Bill):  
 Okay. Hey. Art. Did you know? I don't know if it's still today, but I was in the Philippines in the early '90s in the Navy, and they're saying that there's some islands there that I guess are cannibal, and the government won't even go there or something like that.
 
 [02:28:30] Art Bell:  
 I suspect that's true. Do you have a question for my guest?
 
-[02:28:33] Caller 10:  
+[02:28:33] Caller 10 (Bill):  
 Sure, do. I was wondering if you've come across any traces of prehistoric stuff, or maybe seen stuff there in the lost world that would relate to prehistoric things, as far as animals.
 
 [02:28:51] Peter von Puttkamer:  
@@ -1181,7 +1181,7 @@ Right. Well, I mean, we didn't. Other than you know, some of the largest crocodi
 [02:30:10] Art Bell:  
 I'm telling you, Peter, the aswang here in the Philippines, half human, half animal of some sort, winged, also goes after children, and it's more than just a legend here. I I laughed it off, and I don't laugh any longer. It's believed by everybody here. All right, let's go to yet another Bill on another wild card line. Bill in Las Vegas, close to home. You're on the air.
 
-[02:30:40] Caller 11:  
+[02:30:40] Caller 11 (Bill):  
 Yes, hi, Art and Peter. It's pleasure always to speak to you, Art. You had done a couple of programs on Mel's Hole and the Sounds from Hell, and I wanted to know if Peter could address anything about that, or if he knows anything.
 
 [02:30:55] Art Bell:  
