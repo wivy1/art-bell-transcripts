@@ -647,7 +647,7 @@ And what year she died, and she said it was 1905. A couple other questions, noth
 Well, maybe that's like cussing at you.
 
 [00:44:30] Caller 8 (Maple):  
-Exactly, and I didn't think anything of it. Well, Sierra, the girl that was with us, my cousin's friend, she was writing it all down. So after we saw it, we were all a little freaked out. We stopped after and we went over the numbers and letters that it was saying, and at the end it spelled out the word onion. And so we were like, oh, that's kind of weird. Now, on your guest last night, I believe he was talking about the deep web. Now, I guess the instead of .Com, those sites are called .Onion. So I'd never been on the deep web before, but we decided to go on a Tor Browser, and we typed in this gibberish that she gave us, and then dot onion, and it went to a child torture porn site. No word of a lie.
+Exactly, and I didn't think anything of it. Well, Sierra, the girl that was with us, my cousin's friend, she was writing it all down. So after we saw it, we were all a little freaked out. We stopped after and we went over the numbers and letters that it was saying, and at the end it spelled out the word onion. And so we were like, oh, that's kind of weird. Now, on your guest last night, I believe he was talking about the deep web. Now, I guess the instead of .com, those sites are called .onion. So I'd never been on the deep web before, but we decided to go on a Tor Browser, and we typed in this gibberish that she gave us, and then dot onion, and it went to a child torture porn site. No word of a lie.
 
 [00:45:12] Art Bell:  
 You really are living on the edge, aren't you?

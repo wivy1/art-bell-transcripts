@@ -116,7 +116,7 @@ These days, I have no name to give you to send you to get get that devil taken o
 All right, cool.
 
 [00:11:43] Art Bell:  
-All right, Joseph. Anybody else wanting to get in touch with me may do so. I'm Art Bell at mindspring.Com or Art Bell at aol.Com. Man, can you imagine being 12 years old and thinking you're possessed, or in fact being possessed? Either way, rough stuff. Wildcard line, you are on the air. Hello.
+All right, Joseph. Anybody else wanting to get in touch with me may do so. I'm Art Bell at mindspring.com or Art Bell at aol.com. Man, can you imagine being 12 years old and thinking you're possessed, or in fact being possessed? Either way, rough stuff. Wildcard line, you are on the air. Hello.
 
 [00:12:04] Caller 2 (Russ):  
 Yeah, hi, Art. Hi. Hi, this is Russ. I'm from Long Island, New York.

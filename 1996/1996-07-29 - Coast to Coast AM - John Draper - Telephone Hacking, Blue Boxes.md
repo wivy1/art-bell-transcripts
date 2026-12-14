@@ -4992,10 +4992,10 @@ www.well.com forward slash user forward slash crunch. And
 Your email address?
 
 [03:17:10] John Draper:  
-Crunch at well.Com.
+Crunch at well.com.
 
 [03:17:12] Art Bell:  
-Crunch at well.Com. All right. are certainly your your web address is a little long. As soon as we'll leave up that link for some number of days, if not weeks. So www.artbell.com, and you can jump right over to the captain's location.
+Crunch at well.com. All right. are certainly your your web address is a little long. As soon as we'll leave up that link for some number of days, if not weeks. So www.artbell.com, and you can jump right over to the captain's location.
 
 [03:17:29] John Draper:  
 Yeah, I'm in all the databases. Yahoo knows about me too. Just type in Captain Crunch in your favorite search engine. You'll find me.
