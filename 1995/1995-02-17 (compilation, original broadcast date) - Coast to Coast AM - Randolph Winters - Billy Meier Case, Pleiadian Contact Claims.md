@@ -125,7 +125,7 @@ Actually, not all of them.
 Well, there are many of them. Enough of them.
 
 [00:10:40] Randolph Winters:  
-Yeah. Yeah. During that time period, Stevens and some other people from Genesis Publishing, they went over there, investigated the case, spent about a year there, went over the photos with all the technology that was available at the time, and literally gave them a clean bill of health. Not only did they, you know, give up on trying to prove they were a hoax, they actually discovered that the craft that they were looking at in the photos, that the energy coming off of the craft was detectable in certain ranges of ultraviolet light. And so these days we we know that now. So if you want to fake a UFO photo, you're going to have to be very careful that your model, or whatever you're doing, puts off a gravitational field because we know how to detect it these days.
+Yeah. Yeah. During that time period, Stevens and some other people from Genesis Publishing, they went over there, investigated the case, spent about a year there, went over the photos with all the technology that was available at the time, and literally gave them a clean bill of health. Not only did they, you know, give up on trying to prove they were a hoax, they actually discovered that the craft that they were looking at in the photos, that the energy coming off of the craft was detectable in certain ranges of ultraviolet light. And so these days we know that now. So if you want to fake a UFO photo, you're going to have to be very careful that your model, or whatever you're doing, puts off a gravitational field because we know how to detect it these days.
 
 So, in effect, a lot of work was done and thousands of dollars were put into all sorts of thermograms, edge enhancement scans. You know, they did everything they could with the knowledge that they had, and the photos came out real. And plus, we also have to remember that they're all shot by a one-armed man and a farm in Switzerland who can barely run a camera,
 
@@ -176,7 +176,7 @@ And I think I carried the pictures around and told everybody I could about it fo
 And then ultimately, about 1986, I decided I got to go see for myself, and started writing letters to Switzerland saying I'd like to come over for a visit. And as it turned out, letters were sent back saying that Billy doesn't see visitors any longer. That he's had it with the public. He's not interested in having anybody else come over and ask him a lot of questions and investigate the case. Thank you very much.
 
 [00:14:11] Art Bell:  
-You know, that's an interesting attitude. Based on the the mission that they gave him, which was to publicize all of this to get the photographs out.
+You know, that's an interesting attitude. Based on the mission that they gave him, which was to publicize all of this to get the photographs out.
 
 [00:14:20] Randolph Winters:  
 Well, he did for a while, then he literally just got overwhelmed. He couldn't take all of it emotionally. People challenging him, threatening him, and to Billy, who had had so many amazing experiences all of his lifetime and was posed and ready to you know like share all of his wonderful knowledge and education, found himself instead besieged with reporters and media people that, of course, you know were trying to get at the bottom of things and took the angle like reporters will, to "Prove it to me" angle. "Let's, you know, let's see what's here."
@@ -219,7 +219,7 @@ Some some might even say cult.
 [00:16:41] Randolph Winters:  
 Well, a cult is usually when a commune becomes a little fanatical and gets closed-minded, and that did happen over there, and that you know made the situation quite difficult.
 
-And why people here in America really have not heard very much about it, you know, the the group over there started to control the information and dish it out to you know who they wanted to and start charging for it, etc., etc. You know, so it kind of tightened up.
+And why people here in America really have not heard very much about it, you know, the group over there started to control the information and dish it out to you know who they wanted to and start charging for it, etc., etc. You know, so it kind of tightened up.
 
 [00:17:04] Art Bell:  
 Right.
@@ -245,7 +245,7 @@ All right. So he laid a couple thousand pages on you.
 [00:18:16] Randolph Winters:  
 He did. I started reading those, and inside of these pages, I started feeling like I had had the contacts myself. That here was word for word they transmitted to him the actual conversations on all of his contacts every time they'd picked him up and had a contact with him. Most of the contacts, it turns out, had lasted for two or three hours. They'd picked him up, taken him in the craft with him somewhere. They would sit somewhere in a quiet place and answer questions, questions questions that he had from himself, friends had given him. They would then spend time educating about him about things that they felt were important, and all of it was in these pages.
 
-So I'm reading them, and I tell you, I was fascinated. I I was so totally preoccupied with that stuff I couldn't do anything else, and I was up all night reading, you know. And so I stayed there for three weeks, and I had to come back because I was job problems, and I couldn't stay any longer.
+So I'm reading them, and I tell you, I was fascinated. I was so totally preoccupied with that stuff I couldn't do anything else, and I was up all night reading, you know. And so I stayed there for three weeks, and I had to come back because I was job problems, and I couldn't stay any longer.
 
 [00:19:10] Art Bell:  
 Sure.
@@ -263,7 +263,7 @@ No, he hadn't even talked to me yet.
 I see.
 
 [00:19:28] Randolph Winters:  
-So I came home, and I'd only been home about a week, and the the phone rang, and it was the some people from the farm, and Billy was on the other end, and he wanted to thank me for coming over, and and said, "You're welcome to come back anytime now," and I thought, "Well, that's nice", so I I couldn't come back right away because I had you know work, but a few months later I decided I would go back, and I did, and when I went back I stayed for about four months that time at the house, and Billy was real friendly, came to pick me up at the train station, and we just kind of became buddies and hung out together all day long, and so then I got to know him real well, and then we just we spent five six hours every day just sitting on the front porch or in the kitchen talking, and I had him all to myself for a whole summer.
+So I came home, and I'd only been home about a week, and the phone rang, and it was the some people from the farm, and Billy was on the other end, and he wanted to thank me for coming over, and said, "You're welcome to come back anytime now," and I thought, "Well, that's nice", so I couldn't come back right away because I had you know work, but a few months later I decided I would go back, and I did, and when I went back I stayed for about four months that time at the house, and Billy was real friendly, came to pick me up at the train station, and we just kind of became buddies and hung out together all day long, and so then I got to know him real well, and then we just we spent five six hours every day just sitting on the front porch or in the kitchen talking, and I had him all to myself for a whole summer.
 
 [00:20:11] Art Bell:  
 Well then it's a good time to ask you, what what was Billy Meier all about? I mean, what kind of personality? What kind of person was this man? That's important to know.
@@ -375,7 +375,7 @@ They do, however, manipulate our spirits. They do.
 [00:29:51] Randolph Winters:  
 They can manipulate our spirit, and from time to time, depending on who they are and what their agenda might be, some of these gods may rule over a planet like they have Earth- have in the past on Earth, and demanded worship and you know and so forth for people to follow them, but they wanted to make it clear that Earth is no longer- at the moment is not ruled by a god, that we are free at this point to become responsible for ourselves. It's kind of our time as a civilization to grow up, shake off the bonds of godship, I guess you might say, and realize our own potential and our connection to creation.
 
-Creation, they say, is a a spiritual source of energy that as near as they can tell created the universe and causes the evolution of the universe. Actually, they have a fascinating way of letting people understanding what creation is. And Billy was asking pretty much the same questions and it is a very difficult thing to understand since because of our limited knowledge of how things work.
+Creation, they say, is a spiritual source of energy that as near as they can tell created the universe and causes the evolution of the universe. Actually, they have a fascinating way of letting people understanding what creation is. And Billy was asking pretty much the same questions and it is a very difficult thing to understand since because of our limited knowledge of how things work.
 
 They took Billy with them on one of their large craft and when they were having this discussion on the ship about what is the creation, they said the best way to understand it is to experience it yourself. Quite frequently on the craft, they take children up in the ships and they have they allow them to experience creation in a rather fascinating way. Earlier we talked about how the crafts can leave the three-dimensional reality, Art, and change and convert themselves into fine matter.
 
@@ -447,7 +447,7 @@ I think- well, we might get an answer in that they said they thought it would be
 How disappointing!
 
 [00:38:04] Randolph Winters:  
-It is for us right now, but then on on another hand, that's pretty quick, really. We're accelerating tremendously fast right now. You know, look where we've come in a hundred years, and we're right on the verge now of joining up with the family of man throughout the universe and finding our place and things. So, you know, for the next hundred years here on Earth are going to be tremendous. You know, the the history books that report this time period are going to look back a hundred years and we won't believe what life will be like on this planet. You know, down the road just a hundred years.
+It is for us right now, but then on on another hand, that's pretty quick, really. We're accelerating tremendously fast right now. You know, look where we've come in a hundred years, and we're right on the verge now of joining up with the family of man throughout the universe and finding our place and things. So, you know, for the next hundred years here on Earth are going to be tremendous. You know, the history books that report this time period are going to look back a hundred years and we won't believe what life will be like on this planet. You know, down the road just a hundred years.
 
 [00:38:34] Art Bell:  
 Okay, Randolph. What about the crop circles, the UFO sightings, the abduction cases, all of modern current ufology? What is it that we are experiencing? Is it something or is it nothing?
@@ -497,7 +497,7 @@ Yes.
 [00:42:46] Randolph Winters:  
 And for your audience tonight, anybody who'd like to have a collection of those before we get the tape out, if people want to get these photos, then I'm going to take the ten photos that we've got and a short article about four or five pages about the contacts and how they were taken and make them available to people.
 
-If they want to get a collection of them, they can call my 800 number and for twenty dollars, I'll send them a set of photos and an article about them, and that they can get a set of their own photos before we get the tape out.
+If they want to get a collection of them, they can call my 800 number and for $20, I'll send them a set of photos and an article about them, and that they can get a set of their own photos before we get the tape out.
 
 [00:43:12] Art Bell:  
 All right, but you'll also allow us to publish these in our newsletter, which comes out in a few months.
@@ -575,7 +575,7 @@ Beam ships. Then they're very exciting, as you can see, because it's the first t
 All right. How much can you tell us about the people who are taking these photographs? And this is someone who has been in contact with these people, these aliens, for 26 years. Is that correct?
 
 [00:50:48] Randolph Winters:  
-About 29 years, actually. It just happened to me before Christmas. I had, you know, as you know, I've got a book, The Pleiadian Mission, on the market, and I've been out doing some promotions and talks, and I was in Florida giving a talk about the book, and a man came up to me afterwards after the talk. Very nice fellow. Had been sitting there throughout the the talk, and he proceeded to tell me that he'd been having contacts, and he had a surprise for me. And I says, "What's that?" And he says, "Do you remember about six years ago when you were visiting, that's me, over to Billy Meier in Switzerland?" And I says, "Yeah, I was over there." And he says, "You were receiving some unusual dreams and visions, weren't you, when you were sleeping?" And I said, "Yes, I was. There was a few occasions where things were happening that I didn't quite understand, and I seemed to be hearing voices in my head directing me to learn what I can and keep on going."
+About 29 years, actually. It just happened to me before Christmas. I had, you know, as you know, I've got a book, The Pleiadian Mission, on the market, and I've been out doing some promotions and talks, and I was in Florida giving a talk about the book, and a man came up to me afterwards after the talk. Very nice fellow. Had been sitting there throughout the talk, and he proceeded to tell me that he'd been having contacts, and he had a surprise for me. And I says, "What's that?" And he says, "Do you remember about six years ago when you were visiting, that's me, over to Billy Meier in Switzerland?" And I says, "Yeah, I was over there." And he says, "You were receiving some unusual dreams and visions, weren't you, when you were sleeping?" And I said, "Yes, I was. There was a few occasions where things were happening that I didn't quite understand, and I seemed to be hearing voices in my head directing me to learn what I can and keep on going."
 
 [00:51:39] Art Bell:  
 Yes.
@@ -995,7 +995,7 @@ Yes, there are. The Pleiadians have commented that there are good and bad all ov
 Are they in effect our protectors now?
 
 [01:20:57] Randolph Winters:  
-Yeah, a little bit. They say they have sensing devices all over the place around the planet. When any crafts come in, the the crafts are warned that they and their technology are here and to leave us alone. And that helps in most cases, but they say not everybody pays attention, and occasionally some crafts do get in. And there are some very barbaric types out there.
+Yeah, a little bit. They say they have sensing devices all over the place around the planet. When any crafts come in, the crafts are warned that they and their technology are here and to leave us alone. And that helps in most cases, but they say not everybody pays attention, and occasionally some crafts do get in. And there are some very barbaric types out there.
 
 As far as the ones that we know about, I can tell you this: that White Sands, New Mexico, forgot the year. I think it's '51 or '52. A man I know was setting, working his job at CIA headquarters in Washington, D.C. His job was to receive emergency phone calls from Air Force bases. Picks up the phone one night and he's getting a call from a base in New Mexico that there is a disc on the ground. It has not exploded. It's intact. It's sitting on the ground at somewhere out in New Mexico. What should they do? He turns to the general at the Pentagon, who gives him his, you know, commands. And the general tells him the commands to give back to this field crew out in New Mexico. He's the liaison between Washington and this crew. He's then told by his general to get on a plane and get out there and see what's going on.
 
@@ -1040,7 +1040,7 @@ An appointment.
 Yeah, I asked to see them, and he arranged it, and says, Oh, I see. They're at ten minutes after twelve. They're coming over the house.
 
 [01:27:19] Unknown Speaker 1:  
-Yeah, that doesn't happen too often. Yeah, he got a phone call, and and how does he communicate? Telepathically? Does he?
+Yeah, that doesn't happen too often. Yeah, he got a phone call, and how does he communicate? Telepathically? Does he?
 
 [01:27:25] Randolph Winters:  
 Yeah, he says it's telepathic. That when he was a small boy, he had his first contacts, and they took him on board the craft, and he said they did something to his mind. That some sort of device was attached to his head, and it changed the way that he thought. And after that, he could telepathically hear them quite well, and he can understand them. Previous to that, he said he had heard them in his head, but didn't know what the heck it was, and it kind of, you know, scared him and confused him. But after he had a contact, they did something and opened up something in his spiritual self, and he can understand them.
@@ -1055,7 +1055,7 @@ Pleiadian Mission. He says that they come from a small cluster of stars that we 
 Has this changed your life? I mean, obviously, if you have written a book about it, you're getting publicity. You have a business. You say of software for banks. Has this hurt you in any way?
 
 [01:28:45] Randolph Winters:  
-No, actually not. I went there out of personal interest, and I'd say it's changed my life a lot. I mean, it's it certainly increased the size of the world that I live in. It changes your thinking. And then after I spent a lot of time with him and started, you know, reading and listening to all the things that he had learned about history and science and other things. And yeah, it really broadens your horizons and changes the way that you think. But I think more than anything else, the biggest - just sharing it with other people and what it does to you know to to learn so much and to talk to many people. I after I got to know him and like I mentioned it was just my own personal quest to begin with. I wasn't an investigator and I wasn't you know out to tell the world all of that or anything. I went there out of my own curiosity.
+No, actually not. I went there out of personal interest, and I'd say it's changed my life a lot. I mean, it's it certainly increased the size of the world that I live in. It changes your thinking. And then after I spent a lot of time with him and started, you know, reading and listening to all the things that he had learned about history and science and other things. And yeah, it really broadens your horizons and changes the way that you think. But I think more than anything else, the biggest - just sharing it with other people and what it does to you know to learn so much and to talk to many people. I after I got to know him and like I mentioned it was just my own personal quest to begin with. I wasn't an investigator and I wasn't you know out to tell the world all of that or anything. I went there out of my own curiosity.
 
 So when I got home, when I live in the L.A. area, when I got back, a lot of my friends wanted to hear about what happened and see some of the photos, you know, the curiosity. So I said, well, sure, come on over Sunday and you know bring anybody who's interested and I'll show you the photos and tell you what I've learned so far.
 
@@ -1073,10 +1073,10 @@ twenty-six. It's
 thirty-four degrees. Our next news coming up in less than twenty minutes. The first, more of the Batten experience on Talk One
 
 [01:31:40] Unknown Speaker 1:  
-And Two. See, I like the - I like this kind of music, and I like to hear that the the aliens that have visited Mr. Meier over there in Switzerland that he that he's a calm human being. I would hate to think that they would cause us to be like all jumpy, freaking out. He's at peace with himself. Randy Winters written a book about this guy, Pleiadian Mission, right?
+And Two. See, I like the - I like this kind of music, and I like to hear that the aliens that have visited Mr. Meier over there in Switzerland that he that he's a calm human being. I would hate to think that they would cause us to be like all jumpy, freaking out. He's at peace with himself. Randy Winters written a book about this guy, Pleiadian Mission, right?
 
 [01:32:07] Randolph Winters:  
-Yeah, The Pleiadian Mission. The book concerns itself really with these beings, who they are, and why they came here. It, I think the book is kind of a spiritual experience because it it definitely changes your consciousness even to read it and to experience what's in there.
+Yeah, The Pleiadian Mission. The book concerns itself really with these beings, who they are, and why they came here. It, I think the book is kind of a spiritual experience because it definitely changes your consciousness even to read it and to experience what's in there.
 
 [01:32:22] Unknown Speaker 1:  
 So why are they here? Why are they visiting us? According to Billy and you and, and all your research?
@@ -1099,7 +1099,7 @@ Well, when he got out there, the military there was you know they had surrounded
 But we've had some contact with this race. Some people call them draconians. Some people call them dracos. We don't know the exact name that the military is given to them. But these beings do come here occasionally and are apparently quite harmful to us.
 
 [01:36:34] Unknown Speaker 1:  
-Okay, so my question is, why doesn't - if enough of this information is is out there to to to detail it in that much detail, So why doesn't the government or the military just come out and say, "All right, yeah, okay, we have had encounters. Here's the situation. There's nothing to panic about, or maybe there is something to panic about.
+Okay, so my question is, why doesn't - if enough of this information is out there to detail it in that much detail, So why doesn't the government or the military just come out and say, "All right, yeah, okay, we have had encounters. Here's the situation. There's nothing to panic about, or maybe there is something to panic about.
 
 [01:36:56] Randolph Winters:  
 Well, there is something to panic about.
@@ -1113,7 +1113,7 @@ Well, we don't know for sure, but you know, you must remember that this has star
 And then over the years, it's kind of got out of hand, and now the military is aware that most of the major governments on earth have had some sort of contact with ETs at different levels. And there's kind of a scramble going on the past few years of trying to learn and develop technology from the ETs, not only to defend ourselves, but to defend ourselves from different countries here, even on Earth. So there's a real race going on, a technical race, at trying to learn and develop weapons from the extraterrestrial information.
 
 [01:38:32] Unknown Speaker 1:  
-Man, the people just - I got to ask you this question, Randy. Did anybody go up to you and say, “Randy, this, this is just goofy, and I absolutely don't believe you, and I think you ought to seek some help”? No, I mean, you're a very reasonable man. You you have a software company. You you haven't been doing this for very long. I mean, this is not some possession. You know, some people get into a subject and that's all they ever think about. Mm-hmm. You you don't impress me as being that kind of a person.
+Man, the people just - I got to ask you this question, Randy. Did anybody go up to you and say, “Randy, this, this is just goofy, and I absolutely don't believe you, and I think you ought to seek some help”? No, I mean, you're a very reasonable man. You have a software company. You haven't been doing this for very long. I mean, this is not some possession. You know, some people get into a subject and that's all they ever think about. Mm-hmm. You don't impress me as being that kind of a person.
 
 [01:38:59] Randolph Winters:  
 No, and you have to keep kind of an open mind because, you know, you - as you get more into this, you know, I've gone to conferences and you meet people and I've had the military at my house and I've gone to the FBI and given talks. So one thing kind of leads to another, and you're, you know, you get a - you get exposed to a lot of things which seem incredible. And you know I would only say to people out there, just you know go slow, listen carefully and keep an open mind. But, you know, don't, don't believe everything that you hear.
