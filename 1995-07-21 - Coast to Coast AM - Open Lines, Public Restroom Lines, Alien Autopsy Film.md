@@ -698,37 +698,37 @@ Just wait till you see the processed, more detailed versions that I've got, whic
 
 All right, back to the phones we go. Wildcard line, you're on the air. Hello.
 
-[01:13:43] Caller 12:  
+[01:13:43] Caller 12 (Midiana):  
 Wow, Plan B worked.
 
 [01:13:45] Art Bell:  
 Plan B worked. Yes, indeed.
 
-[01:13:46] Caller 12:  
+[01:13:46] Caller 12 (Midiana):  
 Hi, this is Midiana in Portland. I usually call you on West of the Rockies, but I thought, what the heck?
 
 [01:13:50] Art Bell:  
 That's true.
 
-[01:13:52] Caller 12:  
+[01:13:52] Caller 12 (Midiana):  
 I've got a comment about just about everything that you've brought up, but I'll, but I'll synthesize it.
 
 [01:13:57] Art Bell:  
 All right.
 
-[01:13:57] Caller 12:  
+[01:13:57] Caller 12 (Midiana):  
 I was wondering if you were possibly open to opening up the alien line tonight.
 
 [01:14:03] Art Bell:  
 The alien line.
 
-[01:14:04] Caller 12:  
+[01:14:04] Caller 12 (Midiana):  
 Alien line, yeah. You do that on Fridays sometimes.
 
 [01:14:06] Art Bell:  
 Sometimes I'll mull it over.
 
-[01:14:09] Caller 12:  
+[01:14:09] Caller 12 (Midiana):  
 Well, for two reasons. After that gentleman, fact that Serbian gentleman faxed you, I was thinking, and I remembered yesterday. I remembered some prophecy that I had read about a month ago, and it was from actually, it's a Serbian shepherd at the turn of the century, and it's quite, I guess, quite well known in Serbia. Each household has one. He predicted they would ultimately lose, but it would take a while. But and he also predicted World War III, being largely an air war, and that after whoever survived, it would be a period of peace where, how did he put it? People would no, no, no, no longer remember their birthday. You know, that people would live that long, and that kind of rang a bell with, you know, with what some of the other people had said. And also, I kind of just, for humanity's sake, I want to know if any, you know, if if there's old Croatian proverb that you can't sit in God's eyes, God's eye, please me too often, so I just want to know if anybody in the cosmos noticed the, you know, courageous people study everyone if it mattered to anyone.
 
 And on another topic, I wanted to plug Dr. Goldberg. I don't know if you remember having him on, but
@@ -736,7 +736,7 @@ And on another topic, I wanted to plug Dr. Goldberg. I don't know if you remembe
 [01:15:12] Art Bell:  
 Of course I've had Dr. Bruce Goldberg on many times.
 
-[01:15:15] Caller 12:  
+[01:15:15] Caller 12 (Midiana):  
 Yeah, well, I ordered some of his tapes that you know that I was interested in, and you know, people may not be interested in the subject, but one of them happened to be blank, the one I was interested in, and I called him the next day and left a message, and he was really sweet. He called me right back, and he sent me a replacement, and even sent me something extra. So just in these days of people not doing anything for anyone, right? I just I thought he's a great guy, and it's a great subject.
 
 [01:15:39] Art Bell:  

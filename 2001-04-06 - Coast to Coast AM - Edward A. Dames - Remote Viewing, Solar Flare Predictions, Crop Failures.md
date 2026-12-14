@@ -851,7 +851,7 @@ Yep. All right, hold it right there. By the way, 9393 that produced that is behi
 It is indeed. Good morning. Well, how could it have been anything else when you really think about it? This was the biggest shot the sun has ever taken. In all the recording, all the history we've got, if it's X22 or better, and that's what they're saying, would be the biggest shot the sun has ever taken. It missed Earth by just a little bit. Actually, it caused some effects here on Earth. If that's not a shot across the bow, then I don't know what is. It qualifies in every way. By the way, everybody, remember Maggie. You know Maggie, right?
 
 [01:04:26] Maggie:  
-Hello, everybody. From the center of the sea, this is Maggie. You want to take a ride?
+Hello, everybody. From the desert of the sea, this is Maggie. You want to take a ride?
 
 [01:04:33] Art Bell:  
 Ah, that's our Maggie. And we've got a new photograph of Maggie up on the website. That's another reason we've got the cemetery ghost. We've got a new picture of Maggie holding up Daddy's tower. Daddy put up a new tower, and there is Maggie in the middle of the desert holding the tower up, so it would seem. And then below that, we have a demonstration of why my new alien, the one that Rush sent me, was called Carvel. We have absolute evidence of why it was called Carvel. So you now have several reasons. Make it up to my website quickly. `www.artbell.com`. Take a look. All right, back to the rough stuff and Major Ed Dames. All right, Ed. I know we've got a lot we've got to cover tonight. You told me once that you weren't going to do any more murders. You weren't going to do any more of that stuff because it was just too depressing. Remember?

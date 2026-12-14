@@ -1799,8 +1799,8 @@ I think it's a bunch of crap.
 [01:19:42] Art Bell:  
 Bunch of. West of the Rockies, you're on the air. John's horrible. Whoops, would have been. Wildcard line, you're on the air. oh, oh, my machine has gone kafui on me. Oh no, what do I do now? Oh no, oh no, oh no. Now see, I've got him on one, so I can't use the other. I've got a problem here. Let me see if I can get this sucker to work. Now, see, I'm not going to be able to get it to work. All right, well, we're never going to get a panel rendering because I'm going to have to reset this little monster. Well, this is radio. What the hell? I'll just go down and reset it right now. What do I care? We'll push stuff aside here and we'll pull this off, and it will reset, and then it will work. So let's put it back on. And I've really got to get-I've got to get a rendering on this. All right, let's try it. West of the Rockies, John's story: truth or trash?
 
-[01:20:35] Caller 48:  
-Yeah, it's Nan Gardena. I think it's true because it's so weird.
+[01:20:35] Caller 48 (Nan):  
+Yeah, it's Nan, Gardena. I think it's true because it's so weird.
 
 [01:20:38] Art Bell:  
 It is about the weirdest thing I've ever heard. Also, the most disgusting. East of the Rockies, you're on the air. John's horrible toothbrush story: truth or trash?
