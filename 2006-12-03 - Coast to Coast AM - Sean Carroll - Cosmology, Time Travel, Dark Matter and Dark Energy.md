@@ -14,103 +14,103 @@ Because eventually something is going to come along, some big several mile in di
 
 Well, Ray, actually, yes, there is. The world's weather is pretty much tied up together, and that the East Coast has had a light year for hurricanes, and the Pacific a very heavy year for typhoons, would indicate to me that the following year things will reverse, and it will be the East Coast of the U.S. that has a tough time with the big Category Five plus hurricanes. That's just the way I feel, Ray. And then, as far as all the fish dying, helping the sea level rise situation, I I don't think, Ray, that all the fish dying is going to be a positive thing for us, even if it causes the sea level to rise not quite so high, Ray? I don't quite follow your your rationalization, but if it makes you feel better, Ray, that's fine. By the way, the one very annoying thing here in the condo in Manila has been these little. We have these little tiny fruit flies, and they're simply impossible to get rid of. Or I thought they were, and the building has tried all kinds of pest control companies. In fact, companies that do the biggest, best luxury hotels in the world. You know that we've had them in. Nothing works. Well, the other day I happened to be in a Japanese restaurant, and I noticed they had this bug zapper. Now it it had two long bulbs in it, kind of ultraviolet, purplish colored bulbs. And then behind, or just in front of the bulbs, there's this little grid, this electrical grid that is then protected in the front, so nothing else can touch it. And every now and then you hear, and so I thought, that's the solution. Went straight to Ace Hardware. Yes, we have Ace Hardware here, and bought one. Brought it home, put it up on top of the refrigerator, and voilà! I haven't seen one of those little bugs in a week-not in a week-and they were driving me nuts. Just these little teeny weeny things. And now I'll be sitting in the living room, and every now and then I'll hear, and I'll smile. Another bug bites the dust, and so that has cured the entire problem. All right, let's go to the lines and see what awaits. First time caller line would be Jamie in Calgary. You're on the air. Hi.
 
-[00:25:11] Caller 1:  
+[00:25:11] Caller 1 (Jamie):  
 Hello, Art. How are you?
 
 [00:25:13] Art Bell:  
 I'm quite well, sir.
 
-[00:25:14] Caller 1:  
+[00:25:14] Caller 1 (Jamie):  
 That's good. I've been listening to you for a long time, and I'm really happy to talk to you. I was just kind of had some statements, questions. I've been looking into this. Kind of hit me last month. I was just surfing the internet. Ended up coming across this, what you'd call a documentary on nine eleven, and was about. Well, it was called Loose Change. I don't know if you've heard of it, but
 
 [00:25:44] Art Bell:  
 I'm not. Well, actually, I have heard the title somewhere. But go ahead.
 
-[00:25:47] Caller 1:  
+[00:25:47] Caller 1 (Jamie):  
 Okay. Well, it was really compelling to me that I I just never really looked at this before, but I mean, there was some crazy things in there that just made me think, and think about what.
 
 [00:26:01] Art Bell:  
 Well, what did you think about?
 
-[00:26:03] Caller 1:  
+[00:26:03] Caller 1 (Jamie):  
 I I just think that those towers were somebody. They had explosives in the building.
 
 [00:26:11] Art Bell:  
 Really?
 
-[00:26:12] Caller 1:  
+[00:26:12] Caller 1 (Jamie):  
 If you,
 
 [00:26:13] Art Bell:  
 I I I could swear I saw those airplanes plow right into the building with my own eyes.
 
-[00:26:18] Caller 1:  
+[00:26:18] Caller 1 (Jamie):  
 Well, the airplanes did plow into the building. Now that's another story. I don't know exactly how those came to be. You know, they say it was the terrorists in the planes that did it. That that's another issue. However, the planes going into the building-if you look at the actual World Trade Center towers, they're 110 stories. They were built like they had 47 steel columns running down the middle part of the building, and the outside kind of held the floors together with the others, those parts of steel. But anyway, what the planes did was they came in. The government said that the jet fuel was melted the steel that held the floors up, so they collapsed in a pancake fashion, right?
 
 [00:27:05] Art Bell:  
 That's right. Yes.
 
-[00:27:06] Caller 1:  
+[00:27:06] Caller 1 (Jamie):  
 So that's what they said, but if you actually take it, you know, you you can't. They don't even account for the middle forty-seven steel columns that were in some parts of the building four inches thick steel. You know, you can't. Steel doesn't like jet fuel can't melt steel.
 
 [00:27:23] Art Bell:  
 Oh yes,
 
-[00:27:24] Caller 1:  
+[00:27:24] Caller 1 (Jamie):  
 It's not hot enough.
 
 [00:27:25] Art Bell:  
 No, yes, it it it certainly is. Actually, you watched a documentary trying to prove a trying to prove you know a point that something else was at work here. I don't buy into it. I've never bought into it. We've had any number of experts on who have said that indeed the jet fuel did get hot enough to to do the job, and I'm simply not one of those people who believes, and nor nor will I ever believe unless I'm confronted with evidence that truly is compelling, and I have not yet. And believe me, I've looked into this and all the other documentaries. I'm sorry, I don't buy into it. Sometimes what appears to have happened is exactly what happened. Those were very large jetliners. They crashed into those buildings. There are some questions about Building Seven. However, what happened there was a large geologic event when those buildings came down. It is entirely possible that it weakened seven enough so it came down as well. Seven is much more of a question in my mind than the the two World Trade Center buildings. What happened to those? I think is absolutely obvious. I think the temperatures were more than sufficient to do what was done. And once you have the pancaking, collapsing weight of the building down upon itself, well, down she comes. So no, I don't buy it. I'm not one of those conspiratorial folks who thinks that our own government brought these buildings down, crashed an airplane into the Pentagon, and all the rest of it. I don't, for one second, think that. I think is exactly what it appears to be. It was horrible, and I don't think we have to reach out for other explanations beyond the obvious, that doesn't mean that I'm blind to looking at possibilities. I'm not. I've looked very carefully. First time caller line, you're on the air. Hi. No, make that wild card line, Russ.
 
-[00:29:27] Caller 2:  
+[00:29:27] Caller 2 (Russ):  
 Hi, Art. How you doing?
 
 [00:29:29] Art Bell:  
 I'm okay.
 
-[00:29:30] Caller 2:  
+[00:29:30] Caller 2 (Russ):  
 I know you're doing fine. Everybody asked you that. I heard a couple of weeks ago that you said you were trying to stop smoking.
 
 [00:29:39] Art Bell:  
 Yes.
 
-[00:29:40] Caller 2:  
+[00:29:40] Caller 2 (Russ):  
 Okay. Well, when I had the flu, I realized that I went from two packs of cigarettes a day to nothing. And I'm laying in bed, and I'm going, " Why am I not craving a cigarette?" And I'm thinking there must be some type of a chemical reaction going on in my body, so I said to myself, over and over, " I want you to remember the chemical reaction that's going on in my body right now." Well, Art, it's been eight years now, and I haven't smoked.
 
 [00:30:18] Art Bell:  
 Congratulations.
 
-[00:30:19] Caller 2:  
+[00:30:19] Caller 2 (Russ):  
 Yeah. Now I realized that.
 
 [00:30:21] Art Bell:  
 That didn't. I had the flu too, buddy. When I when I came over here, you can't take an international plane flight like this without coming. And I had a bad case of the flu, and then several colds. And I I still crave cigarettes, so I I'm sorry it didn't work for me. I'm glad it worked for you.
 
-[00:30:36] Caller 2:  
+[00:30:36] Caller 2 (Russ):  
 Well, did you did you have the flu though? I mean, I know you said you were.
 
 [00:30:38] Art Bell:  
 Oh, I had the flu. Full blown. Oh, yeah. I I had a temperature for days and days. Yes, I had the flu.
 
-[00:30:44] Caller 2:  
+[00:30:44] Caller 2 (Russ):  
 Wow.
 
 [00:30:45] Art Bell:  
 So it you know it different things. We're all physiologically different people, and different things work for different people. And if that worked for you, God bless you. I I'm down to, for example, yesterday during the program I only smoked four cigarettes. Normally during the course of a four hour program I would consume a pack of cigarettes. So I'm doing very well, and actually that accounted for over half of the totality of the cigarettes I even smoked yesterday. So I smoked about six cigarettes yesterday, and normally smoke about four. So I'm way I'm doing very well. I am I'm on the edge of running out of nicotine gum, and I don't know what will happen when I run out of gum, but but I'm doing very well.
 
-[00:31:34] Caller 2:  
+[00:31:34] Caller 2 (Russ):  
 Well, that's good. I'm glad to hear. I was hoping that this would help you out.
 
 [00:31:38] Art Bell:  
 This is well. I'm not sure. Getting no, I still I still smoked when I had the flu. How's that for awful, huh?
 
-[00:31:47] Caller 2:  
+[00:31:47] Caller 2 (Russ):  
 That's terrible. Yeah, I
 
 [00:31:48] Art Bell:  
 Don't see
 
-[00:31:48] Caller 2:  
+[00:31:48] Caller 2 (Russ):  
 How you could even crave it because I like I said, I was totally shocked. I wasn't craving at all.
 
 [00:31:53] Art Bell:  
