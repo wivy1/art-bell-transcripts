@@ -62,7 +62,7 @@ Do you think- I know you are. But do you think it? One of these discoveries, let
 Right.
 
 [00:10:24] Art Bell:  
-Is is that accurate?
+Is that accurate?
 
 [00:10:27] Gregg Braden:  
 Subtext that suggests that the there are many halls of records, and that particular one under the Sphinx may contain a continuous record of human history for the last fifty thousand years or so, prior to its closing around the ice age about ten thousand five hundred years ago. So, if and that's a perfect example, if that were done in front of live public scrutiny, you know, covered by CNN and the Fox networks, which are proposing to do just that.
@@ -191,7 +191,7 @@ To society as we know it today.
 Yes, sir.
 
 [00:18:09] Gregg Braden:  
-So a key portion, and this is where I believe so much of the discussion about this time in history is is being overlooked. A key portion of these texts was regarding what today we might call an inner technology. It's the technology to literally, it's the technology to intentionally change body chemistry, to intentionally change genetic ordering, intentionally shift immunity within our bodies.
+So a key portion, and this is where I believe so much of the discussion about this time in history is being overlooked. A key portion of these texts was regarding what today we might call an inner technology. It's the technology to literally, it's the technology to intentionally change body chemistry, to intentionally change genetic ordering, intentionally shift immunity within our bodies.
 
 [00:18:43] Art Bell:  
 Oh, all of these things. Yes, I know, but these imply a very technologically advanced ancient civilization.
@@ -305,7 +305,7 @@ It was not accurate. We were just there. We came home in December, and to the be
 I am answering as Zahi would. I didn't say that was necessarily what I believed. Zahi would say no, and then I asked him another question. I've got it on videotape when I was there. I said, Doctor Hawass, what evidence is there that at one time this may have been Atlantis? And his answer, in good, strong Egyptian-accented voice, was, " Art, never one drop of sand has ever indicated Atlantis was anywhere near here."
 
 [00:26:28] Gregg Braden:  
-You know, Art, this ties back to the first question you asked me when we came on almost an hour ago. If we were to confirm this face on Mars, which by some estimates is being dated at over fifty thousand years old, which incidentally is is the same age that the Hall of Records, the continuous record of human history, over fifty thousand years. Or if,
+You know, Art, this ties back to the first question you asked me when we came on almost an hour ago. If we were to confirm this face on Mars, which by some estimates is being dated at over fifty thousand years old, which incidentally is the same age that the Hall of Records, the continuous record of human history, over fifty thousand years. Or if,
 
 [00:26:53] Art Bell:  
 By the way, how do we know that? How do we know it's that old?
@@ -335,7 +335,7 @@ No, I'm not familiar with his work.
 He thinks that we are six thousand years old, not a year older. Six thousand years.
 
 [00:29:27] Gregg Braden:  
-You know, this is a synchronicity again, Art. I was just going to say those exact words because you add the implications. There are some belief systems that believe Earth is is exactly six thousand years old. And then we look at the Aboriginal oral traditions that go back many thousands of years. We look at their DNA that goes back thirty five thousand years. We look at the implications in our own history, and we believe that we're pretty liberal here in the West in some respects. And we look at what happened with John West and Robert Schoch trying to date the Sphinx at only eight thousand years old, and we're talking about now dating that pre ice age. The implications. I believe this is the generation where all this changes. That this is the generation where we are living the past paradigm, and we're developing a new one. And what's happening in the presence of one another in this generation, next generation, it'll be a little easier because the new ideas now have been offered. This is the generation. I think history will look back at this generation, Art, and they're going to say this is where the choices were made to embrace the inner technology rather than giving our power away to the machines that we've built. This is the generation that chose to really embrace the history and the heritage that that we have behind us and carry it forward.
+You know, this is a synchronicity again, Art. I was just going to say those exact words because you add the implications. There are some belief systems that believe Earth is exactly six thousand years old. And then we look at the Aboriginal oral traditions that go back many thousands of years. We look at their DNA that goes back thirty five thousand years. We look at the implications in our own history, and we believe that we're pretty liberal here in the West in some respects. And we look at what happened with John West and Robert Schoch trying to date the Sphinx at only eight thousand years old, and we're talking about now dating that pre ice age. The implications. I believe this is the generation where all this changes. That this is the generation where we are living the past paradigm, and we're developing a new one. And what's happening in the presence of one another in this generation, next generation, it'll be a little easier because the new ideas now have been offered. This is the generation. I think history will look back at this generation, Art, and they're going to say this is where the choices were made to embrace the inner technology rather than giving our power away to the machines that we've built. This is the generation that chose to really embrace the history and the heritage that that we have behind us and carry it forward.
 
 [00:30:54] Art Bell:  
 Gregg, what social signs could you point to for me to substantiate that that this generation is going to be the one?
@@ -1033,7 +1033,7 @@ Right.
 It's because of needle transfer. It's because so why would that be?
 
 [01:14:48] Gregg Braden:  
-Okay, Art. Now this is where the controversy comes in, and this is where the science comes in, because the key in it appears, and I'll get into the research if not before, after the top of the hour, so people come back. The key, and whether or not these dormant codes are enabled, whether or not, what's the switch that turns off and turns on these key genetic sequences? It appears to be a lost technology, a lost science that we call emotion married with logic. In other words, our belief systems, how we feel, how we respond, our outlook, our view of life, and now carried into the cancers and other debilitating conditions, these are being proven out. Now, just before we go to the top of the hour, I want to share one of the studies that was done, and I don't know why these studies don't make Time Magazine. I really don't. This was Stanford University, 1996. A gentleman named William Tiller, who is is really well known in his field of researching the relationship between emotion and the immune system. What he the way he laid this out in this particular study was that he looked at the human body as a series of biological oscillators and equated them with electronic oscillators that we're used to dealing with in our laboratories.
+Okay, Art. Now this is where the controversy comes in, and this is where the science comes in, because the key in it appears, and I'll get into the research if not before, after the top of the hour, so people come back. The key, and whether or not these dormant codes are enabled, whether or not, what's the switch that turns off and turns on these key genetic sequences? It appears to be a lost technology, a lost science that we call emotion married with logic. In other words, our belief systems, how we feel, how we respond, our outlook, our view of life, and now carried into the cancers and other debilitating conditions, these are being proven out. Now, just before we go to the top of the hour, I want to share one of the studies that was done, and I don't know why these studies don't make Time Magazine. I really don't. This was Stanford University, 1996. A gentleman named William Tiller, who is really well known in his field of researching the relationship between emotion and the immune system. What he the way he laid this out in this particular study was that he looked at the human body as a series of biological oscillators and equated them with electronic oscillators that we're used to dealing with in our laboratories.
 
 [01:16:20] Art Bell:  
 Right.
@@ -1678,7 +1678,7 @@ Well, it's part of the program we do. I'll be doing this in Denver, Colorado. I 
 Very straightforward answer.
 
 [02:04:58] Gregg Braden:  
-Well, I just laid out a vast array of possibilities, and I'll tell you the images over thirty thousand were taken in a five year study, and I've got sixty five of those with me now, and they are pretty awesome and open up a vast array of possibilities, and what I'd like to say, Art, is is I believe that this transcends. This isn't about religion. It transcends religion, science, miracles, and carries it all to a greater height of human possibility and what we have this mystery that lives within us.
+Well, I just laid out a vast array of possibilities, and I'll tell you the images over thirty thousand were taken in a five year study, and I've got sixty five of those with me now, and they are pretty awesome and open up a vast array of possibilities, and what I'd like to say, Art, is I believe that this transcends. This isn't about religion. It transcends religion, science, miracles, and carries it all to a greater height of human possibility and what we have this mystery that lives within us.
 
 [02:05:34] Art Bell:  
 All right, back to the phones we go. A wild card line. You're on the air with Gregg Braden. Hi.
@@ -1822,7 +1822,7 @@ Certainly, the 1,700 years ago, and again, I'm tying back into that for listener
 Thank you.
 
 [02:11:24] Gregg Braden:  
-These key elements were taken out of our traditions. One of those elements was the understanding of the uniqueness of this time in history. History points to now as being very unique, and everyone seems to know that except us in the Western world. The second one is the relationship between us and our world that we have direct access to our world through a highly sophisticated vibratory technology that we call thought, feeling, and emotion-based in prayer, which is very different than the prayer that's taught today. The relation number three, the relationship between how we view ourselves and the forces of this world-if we see them as good or bad, light and dark-and we just barely touched on that a little earlier. And number four is a very ancient science of thought, feeling, and emotion that we call compassion. And it's interesting that compassion is is receiving so much focus within these last months because it is a quality of thought, feeling, and emotion that triggers these codes in our bodies. So Art, we were talking. We had some callers earlier. Nancy that called earlier, for example, and said, " What about people that that don't want to accept this in their lives? We can go back to these models of thought, feeling, and emotion. And if they're angry about these new ideas, then we all know what that anger is doing to their immune system, what it's doing to cellular functions. It's been very well documented, and that's a choice they're making in their lives. Until it no longer works, and then they'll fall back on something else. And we simply are asked to support our loved ones, you know, as they make those choices in life.
+These key elements were taken out of our traditions. One of those elements was the understanding of the uniqueness of this time in history. History points to now as being very unique, and everyone seems to know that except us in the Western world. The second one is the relationship between us and our world that we have direct access to our world through a highly sophisticated vibratory technology that we call thought, feeling, and emotion-based in prayer, which is very different than the prayer that's taught today. The relation number three, the relationship between how we view ourselves and the forces of this world-if we see them as good or bad, light and dark-and we just barely touched on that a little earlier. And number four is a very ancient science of thought, feeling, and emotion that we call compassion. And it's interesting that compassion is receiving so much focus within these last months because it is a quality of thought, feeling, and emotion that triggers these codes in our bodies. So Art, we were talking. We had some callers earlier. Nancy that called earlier, for example, and said, " What about people that that don't want to accept this in their lives? We can go back to these models of thought, feeling, and emotion. And if they're angry about these new ideas, then we all know what that anger is doing to their immune system, what it's doing to cellular functions. It's been very well documented, and that's a choice they're making in their lives. Until it no longer works, and then they'll fall back on something else. And we simply are asked to support our loved ones, you know, as they make those choices in life.
 
 [02:13:16] Art Bell:  
 I really sorry. He finished as they make those choices in life. He said-
@@ -2014,7 +2014,7 @@ Okay. Now, my question for Gregg is: It's concerning. I have a relative who's in
 Sure.
 
 [02:25:24] Caller 9 (Denise):  
-And the one connection that I've read a lot about is is the connection of emotion with the in the hippocampus.
+And the one connection that I've read a lot about is the connection of emotion with the in the hippocampus.
 
 [02:25:30] Gregg Braden:  
 Yes.
