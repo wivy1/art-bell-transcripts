@@ -784,7 +784,7 @@ Yeah.
 Usually.
 
 [00:36:43] Caller 7:  
-Expert Nate.
+That's pretty neat.
 
 [00:36:44] Art Bell:  
 There are there are some things that you should not try at home, that are dangerous. But when one comes along that you can try and verify yourself by all means, Canada's number two privately owned national television network, according to Sammy from Ottawa, said in its six thirty newscast, the weather is Canada's number one story today. According to Canada's Canadian Broadcasting Corporation, the weather is only number six in the news. But this one, the privately owned one, is where it's listed. He says I can't blame them because in Ottawa we've already had listen to this folks three times the normal level of rainfall. Farmers near Montreal would have had more success growing rice in water paddies than the more traditional crops up here. Now, water that might well be in Colorado right now is instead to the north, where it ought not be, in Ottawa. Three times the normal rainfall in Ottawa, up in Canada. Now, isn't that exactly what we said would occur? That weather conditions would begin moving north. That appears to be a process well underway right now. West of the Rockies, you're on the air. Hello.
