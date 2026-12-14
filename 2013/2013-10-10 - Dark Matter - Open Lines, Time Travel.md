@@ -966,7 +966,7 @@ But no, no, nope. I'll, I'll, I'll do a lot of things, but I won't sell mine or 
 That's right. Look, a lot of people would say, you know, I I really don't believe in all of that anyway. Sure, I'll sign here. You go.
 
 [01:09:58] Art Bell:  
-How many of you would do that for twenty five thousand dollars? It's a guy with horns, and he's glowing a little reddish color. And yeah, his eyes are kind of glowing red. But he's got twenty five grand in cold hard cash. All you got to do is put your signature on that line. You don't believe in all that stuff, right? Sign here. Dark matter. You're on the air.
+How many of you would do that for $25,000? It's a guy with horns, and he's glowing a little reddish color. And yeah, his eyes are kind of glowing red. But he's got twenty five grand in cold hard cash. All you got to do is put your signature on that line. You don't believe in all that stuff, right? Sign here. Dark matter. You're on the air.
 
 [01:10:29] Caller 20 (Bill):  
 Art Bell, this is Bill. Twenty years. Hey, friendly truck drivers, calling you in. Welcome back, buddy. Haven't heard you for a long time.
