@@ -1774,121 +1774,121 @@ And the father managed to get him. Now that's where I got in, so I'm unclear of 
 [01:57:45] Art Bell:  
 Well, listen. We'll throw it out for the audience and see what they have to say. The whole idea, though, of giant birds swooping down and picking up ten-year-olds- we're talking pterodactyls here. Something gigantic, prehistoric. Wildcard line, you're on the air. Hello.
 
-[01:58:08] Caller 18:  
+[01:58:08] Caller 18 (Bronx Brother):  
 Yes, baboom. Art Bell, how are you?
 
 [01:58:11] Art Bell:  
 Well, reasonably all right. Who's this?
 
-[01:58:14] Caller 18:  
+[01:58:14] Caller 18 (Bronx Brother):  
 This is the Bronx brother.
 
 [01:58:15] Art Bell:  
 All right. Welcome to the show.
 
-[01:58:17] Caller 18:  
+[01:58:17] Caller 18 (Bronx Brother):  
 Welcome. Have you been?
 
 [01:58:18] Art Bell:  
 I have been very well indeed.
 
-[01:58:21] Caller 18:  
+[01:58:21] Caller 18 (Bronx Brother):  
 Very good. I'm very happy to hear that you're number one in New York.
 
 [01:58:24] Art Bell:  
 Pretty cool, huh?
 
-[01:58:25] Caller 18:  
+[01:58:25] Caller 18 (Bronx Brother):  
 Very cool.
 
 [01:58:26] Art Bell:  
 Yesterday, Kathy from New Jersey, in the first hour of the program, called up and played this really cool promo. The WABC is playing.
 
-[01:58:35] Caller 18:  
+[01:58:35] Caller 18 (Bronx Brother):  
 Oh yeah, yes, it's very enjoyable.
 
 [01:58:37] Art Bell:  
 First time I ever.
 
-[01:58:38] Caller 18:  
+[01:58:38] Caller 18 (Bronx Brother):  
 Turn your radio off, please.
 
 [01:58:39] Art Bell:  
 That's right. Yes, I know. I'm gonna have that engraved on something and wear it.
 
-[01:58:46] Caller 18:  
+[01:58:46] Caller 18 (Bronx Brother):  
 Too much.
 
 [01:58:47] Art Bell:  
 Anyway, what's up?
 
-[01:58:49] Caller 18:  
+[01:58:49] Caller 18 (Bronx Brother):  
 Ah, same old, same old. But I haven't talked. I haven't spoke with you for quite a while.
 
 [01:58:53] Art Bell:  
 It's true.
 
-[01:58:54] Caller 18:  
+[01:58:54] Caller 18 (Bronx Brother):  
 Yeah, but see, but since I like you so much, I won't tell your listeners what you happen to say about New York people when we used to speak.
 
 [01:59:03] Art Bell:  
 I deny it.
 
-[01:59:04] Caller 18:  
+[01:59:04] Caller 18 (Bronx Brother):  
 You of course you would.
 
 [01:59:06] Art Bell:  
 I deny it.
 
-[01:59:06] Caller 18:  
+[01:59:06] Caller 18 (Bronx Brother):  
 I can't. I won't put you through that.
 
 [01:59:14] Art Bell:  
 You've got to admit though, and even New Yorkers probably have to admit, that New Yorkers are a bit of a different breed.
 
-[01:59:22] Caller 18:  
+[01:59:22] Caller 18 (Bronx Brother):  
 Yes, this is true. Very cosmopolitan to a certain degree.
 
 [01:59:27] Art Bell:  
 Cosmopolitan would be a word. Yes. I would say. I would say, if you're coming to New York City for the first time from Kansas.
 
-[01:59:41] Caller 18:  
+[01:59:41] Caller 18 (Bronx Brother):  
 Mm-hmm. You ain't Kansas no more, though.
 
 [01:59:48] Art Bell:  
 New York is a very unusual place, and you are very unusual people.
 
-[01:59:52] Caller 18:  
+[01:59:52] Caller 18 (Bronx Brother):  
 Yes, well, you know, it's really changed since Disney took over Times Square. They pushed all the girls uptown a little bit.
 
 [02:00:00] Art Bell:  
 Yeah, well, I kind of like the way they did the promo. They said Art Bell couldn't work in New York or something or another.
 
-[02:00:06] Caller 18:  
+[02:00:06] Caller 18 (Bronx Brother):  
 Oh yeah, no, you'll go anywhere, man.
 
 [02:00:09] Art Bell:  
 Well, I don't know about that, but certainly we are in New York.
 
-[02:00:13] Caller 18:  
+[02:00:13] Caller 18 (Bronx Brother):  
 No, I was wondering about the international line.
 
 [02:00:17] Art Bell:  
 Oh, what about it?
 
-[02:00:18] Caller 18:  
+[02:00:18] Caller 18 (Bronx Brother):  
 Why don't you ever get any calls from like Senegal?
 
 [02:00:21] Art Bell:  
 Senegal? Well, you know what? It requires that people have the internet, and I don't know the last time you were in Senegal how easy or hard it was to get the internet. I would imagine nearly impossible.
 
-[02:00:33] Caller 18:  
+[02:00:33] Caller 18 (Bronx Brother):  
 Oh yeah, yeah. Well, you know.
 
 [02:00:35] Art Bell:  
 So generally, the calls, the international calls, come from areas where people can, at some reasonable cost, get the internet, and in the third world right now, it is either totally unavailable or so expensive that you can't get it.
 
-[02:00:50] Caller 18:  
+[02:00:50] Caller 18 (Bronx Brother):  
 So, do you think if
 
 [02:00:52] Art Bell:  
