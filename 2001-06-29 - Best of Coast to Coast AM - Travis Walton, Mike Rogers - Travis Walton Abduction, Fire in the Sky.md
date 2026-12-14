@@ -756,7 +756,7 @@ Well, he had us-he had us intimidated. He definitely did.
 All right. Well, so you all took it, and you know, the impression I got from the movie was that one of them was inconclusive, but that the others had all passed.
 
 [00:47:33] Mike Rogers:  
-Yeah, and the inconclusive one, of course, was the Allen Dalis, but not because he wasn't telling the truth. Him being the person he was at the time and involved in two more things than than anybody actually knew at the time, you know.
+Yeah, and the inconclusive one, of course, was the Allen Dalis, but not because he wasn't telling the truth. Him being the person he was at the time and involved in a few more things than than anybody actually knew at the time, you know.
 
 [00:47:48] Art Bell:  
 He might have been afraid they were going to ask him something he didn't want to answer.
