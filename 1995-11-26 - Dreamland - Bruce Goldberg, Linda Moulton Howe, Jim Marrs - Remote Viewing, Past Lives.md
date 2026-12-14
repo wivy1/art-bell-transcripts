@@ -1399,7 +1399,13 @@ Biology, neurology
 Here.
 
 [01:48:42] Art Bell:  
-I know. I know. It'll probably get me. West of the Rockies, you're on the air with Dr. Goldberg. Hi. Hi. Where are you calling from? San Diego. San Diego. All right.
+I know. I know. It'll probably get me. West of the Rockies, you're on the air with Dr. Goldberg. Hi. Hi. Where are you calling from?
+
+[01:48:48] Caller 13:  
+San Diego.
+
+[01:48:49] Art Bell:  
+San Diego. All right.
 
 [01:48:50] Caller 13:  
 Yes. Through your studies, what is the most unusual dreams that you have encountered, and what made you get into the field of dreams? All right.
