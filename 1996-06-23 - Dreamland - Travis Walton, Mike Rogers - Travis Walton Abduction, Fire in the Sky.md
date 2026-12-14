@@ -815,7 +815,7 @@ Yeah, he certainly was, and that's the way he approached the makers of the film.
 Ah, so well, this is very interesting. So he decided apparently that he wanted to talk you guys into doing another lie detector test. Is that right?
 
 [00:58:22] Mike Rogers:  
-That's right. He did talk us into it. He talked he talked me into getting Allen Dalis to to do it first. Allen Dalis had never actually passed a test, even though I hadn't failed one. And so I got a hold of Alan, and Alan said, " Sure, I'll do that." And so they they got that going, and then he then he wanted me to take one, and I and I I gave in fairly easily. I put up a little bit of fight. My my main concern was that wouldn't the new tests sort of say that the old tests weren't weren't valid somehow, you know?
+That's right. He did talk us into it. He talked he talked me into getting Allen Dalis to to do it first. Allen Dalis had never actually passed a test, even though I hadn't failed one. And so I got a hold of Allen, and Allen said, " Sure, I'll do that." And so they they got that going, and then he then he wanted me to take one, and I and I I gave in fairly easily. I put up a little bit of fight. My my main concern was that wouldn't the new tests sort of say that the old tests weren't weren't valid somehow, you know?
 
 [00:58:52] Art Bell:  
 And and and actually, as you put it in the book, you had everything to lose and in effect nothing to gain. Exactly. The movie was about to come out.
@@ -869,7 +869,7 @@ Phoenix, Arizona.
 Phoenix.
 
 [01:03:04] Travis Walton:  
-Alan and Mike each took a new test, and I took two separate question series.
+Allen and Mike each took a new test, and I took two separate question series.
 
 [01:03:11] Art Bell:  
 All right. So the audience knows. I believe there's a plus minus scale in the results of a lie detector test, and I think I read in your book that a plus six is considered to be truthful. Isn't that correct?
@@ -887,7 +887,7 @@ And and and a point scale. You know, one was the computer, and one was the exami
 Put it more in perspective, there's actually a 200 point spread, especially on the computer analysis readout, it goes 100 points in the positive and 100 points in the negative, and all three of us passed these tests at 90-something plus 96 to.
 
 [01:03:58] Travis Walton:  
-Mine was .964 and .961. Mike's was .99, and Alan's was .993. You know, these are up near the absolute theoretical maximums that you can have.
+Mine was .964 and .961. Mike's was .99, and Allen's was .993. You know, these are up near the absolute theoretical maximums that you can have.
 
 [01:04:11] Art Bell:  
 So he then wrote a letter saying, " Look, these guys are telling the truth."
@@ -899,7 +899,7 @@ Yes, he appeared on television saying that.
 All right, what were the key questions asked of each of you that would be important to know?
 
 [01:04:26] Travis Walton:  
-Well, Alan was asked, " Did you see this object? You know, did you see the UFO?
+Well, Allen was asked, " Did you see this object? You know, did you see the UFO?
 
 [01:04:33] Art Bell:  
 Did you?

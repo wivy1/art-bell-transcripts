@@ -95,7 +95,7 @@ All right. Scene-
 Yeah.
 
 [00:03:02] Art Bell:  
-Scene shifts, and you guys are on the way up to the mountains to do the contract. And on the way up, Travis, you got into kind of a thing, a bit of a friction with, with Allan Dallis.
+Scene shifts, and you guys are on the way up to the mountains to do the contract. And on the way up, Travis, you got into kind of a thing, a bit of a friction with, with Allen Dalis.
 
 [00:03:13] Travis Walton:  
 Yeah, well, you know, he was kind of a wild guy, and he'd had a little friction with probably several of the guys on the crew at various times.
@@ -751,7 +751,7 @@ Not every single hour of it, but almost.
 [00:36:59] Art Bell:  
 All right.
 
-Meanwhile, back in town at this point, how many people started thinking that you had- you or the wild one, they called him, I think, Allan Dallis-
+Meanwhile, back in town at this point, how many people started thinking that you had- you or the wild one, they called him, I think, Allen Dalis-
 
 [00:37:10] Mike Rogers:  
 Right.
@@ -793,7 +793,7 @@ What-
 And that's what made for a real wild situation in the town there for several days. In fact, ever since, really.
 
 [00:39:16] Art Bell:  
-Well, the the fellow they called Allan Dallis, the bad apple, or the bad seed, or the drifter, was he as hot-headed as they depicted him to be in the movie?
+Well, the the fellow they called Allen Dalis, the bad apple, or the bad seed, or the drifter, was he as hot-headed as they depicted him to be in the movie?
 
 [00:39:29] Mike Rogers:  
 Yeah.
@@ -811,7 +811,7 @@ So then there was some reason that you know, particularly since Travis, did you 
 Well, we nearly come to blows. Yeah. You know, it'd be kind of a situation that, that cropped up with not just me but some other guys in the crew. Mike actually got in a fistfight with him, and you know he.
 
 [00:39:56] Art Bell:  
-So then, if you're so then if you're a cop, if you're a lieutenant or the sheriff or whoever, and and you're getting told this story, you're going to figure this Allan Dallis character might have done in Travis?
+So then, if you're so then if you're a cop, if you're a lieutenant or the sheriff or whoever, and and you're getting told this story, you're going to figure this Allen Dalis character might have done in Travis?
 
 [00:40:06] Mike Rogers:  
 Right. You know. Of course, he had an attitude about police too. Of course.
@@ -843,7 +843,7 @@ It was full-blown. Yeah.
 [00:41:04] Art Bell:  
 All right, you two, hold on just a moment. We'll be right back.
 
-Back now to Mike Rogers and Travis Walton. Hi there, you two. We're back on. All right. Now here we are in town. They're beginning to suspect you strongly, and the other guys of murder. Maybe Dallis. Maybe all of you. They don't know, and they keep asking questions. At some point, according to the movie, they wanted you to take a lie detector test. Is that right?
+Back now to Mike Rogers and Travis Walton. Hi there, you two. We're back on. All right. Now here we are in town. They're beginning to suspect you strongly, and the other guys of murder. Maybe Dalis. Maybe all of you. They don't know, and they keep asking questions. At some point, according to the movie, they wanted you to take a lie detector test. Is that right?
 
 [00:41:38] Mike Rogers:  
 That's right.

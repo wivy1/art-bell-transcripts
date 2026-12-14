@@ -5,7 +5,7 @@
 **Topics:** Travis Walton Abduction, Fire in the Sky  
 
 [00:00:31] Art Bell:  
-From the high desert in the Great American Southwest, I bid you all good evening and/or good morning wherever you may be across this great land of ours. From Guam out across the state line, all the way east to the Caribbean and the U.S. Virgin Islands, where I'm going to go visit one day. South into South America, north all the way to the pole. This is Coast to Coast AM worldwide, of course, on the internet. All right, now to that portion of the show promised. He does not do frequent interviews; barely ever does them. As a matter of fact, that really goes for both of these gentlemen. I now would like to bring on Mike Rogers and Travis Walton. So let's do it one at a time and be sure we can get them planted properly. First, let's go to Mike Rogers. Mike, are you there?
+From the high desert in the Great American Southwest, I bid you all good evening and/or good morning wherever you may be across this great land of ours. From Guam out across the date line, all the way east to the Caribbean and the U.S. Virgin Islands, where I'm going to go visit one day. South into South America, north all the way to the pole. This is Coast to Coast AM worldwide, of course, on the internet. All right, now to that portion of the show promised. He does not do frequent interviews; barely ever does them. As a matter of fact, that really goes for both of these gentlemen. I now would like to bring on Mike Rogers and Travis Walton. So let's do it one at a time and be sure we can get them planted properly. First, let's go to Mike Rogers. Mike, are you there?
 
 [00:01:20] Mike Rogers:  
 Yes, I'm here.
@@ -25,8 +25,12 @@ Yeah, I'm here.
 [00:01:30] Art Bell:  
 Oh, excellent. We've got you both just fine. All right.
 
-I don't know where to start. I sat down and watched Fire in the Sky again and took notes this time, and so I guess I'll kind of move through it the way they did, except I would like to not do it the way they did with the flashback in the beginning and then the story taking up. Mike, you had a government contract of some kind with the Forest Service, right?
+I don't know where to start. I sat down and watched Fire in the Sky again and took notes this time, and so I guess I'll kind of move through it the way they did, except I would like to not do it the way they did with the flashback in the beginning and then the story taking up. Mike, you had a government contract of some kind with the Forest Service?
 
+[00:01:55] Mike Rogers:  
+Right.
+
+[00:01:56] Art Bell:  
 What was that to do?
 
 [00:01:58] Mike Rogers:  
@@ -1629,7 +1633,7 @@ What do What do you both think now, Mike? Do you think your family completely bu
 I don't know one that doesn't.
 
 [01:38:55] Art Bell:  
-Traviot, you think your family buys the story?
+Travis, you think your family buys the story?
 
 [01:38:57] Travis Walton:  
 Yeah. Were you know, and and a lot of people here in the town, you know, over the years, it's grown more and more in favor of it because, as one theory after another just sort of fades away, I mean, the the evidence against it comes forward, you know, people are faced forced to face the facts, and and you know, belief has grown.
@@ -1709,7 +1713,7 @@ Yeah, I'm here.
 Are? Excellent. We've got good connections with you both. I think the best way to do this, since you've got to realize a lot of people will never have heard the other program, is to let you, Mike, begin the story. If you could both give us sort of the short version of Fire in the Sky. In other words, what happened? When did it happen? How did it come about?
 
 [01:46:14] Mike Rogers:  
-Well, it came about in November of 1975. I had a crew of men working up there on the high rim, the Mogollon Rim, running directly through Arizona. And what we were doing was PSI contracting from the Forest Service timber stand improvement work that followed up the logging contracts, and I had six guys working for me that day. Travis Walton was one of them. We worked almost until dark. We actually worked until after sunset.
+Well, it came about in November of 1975. I had a crew of men working up there on the high rim, the Mogollon Rim, running directly through Arizona. And what we were doing was TSI contracting from the Forest Service timber stand improvement work that followed up the logging contracts, and I had six guys working for me that day. Travis Walton was one of them. We worked almost until dark. We actually worked until after sunset.
 
 [01:46:46] Art Bell:  
 And
@@ -1718,7 +1722,10 @@ And
 I had a crew cab truck, which we all rode to work in. And four of the guys who smoked, of course, jumped in the back and lit up, and because they couldn't smoke during the day. And Travis was in the front seat on the passenger side. Kid named Ken Peterson was in the middle, and I was driving the truck. And we headed out of there. And we hadn't gone too very far.
 
 [01:47:12] Art Bell:  
-What Kind of altitude were you at? Seven thousand five hundred feet, almost exactly.
+What kind of altitude were you at?
+
+[01:47:15] Mike Rogers:  
+Seven thousand five hundred feet, almost exactly.
 
 [01:47:17] Art Bell:  
 Okay.
@@ -2020,7 +2027,7 @@ All right, you would have seen the footprints. You two hold on. We're at the top
 Listening to an oldie but goodie from 1996, here on the best of Coast to Coast AM with Art Bell. Once again, here I am, Mike Rogers and Travis Walton, the the main pair from Fire in the Sky, are my guests, and we're sort of retelling the Fire in the Sky story their way, not necessarily the way you saw it in the HBO movie. We're telling you the real story, and we'll get back to it in a moment. Travis Walton and Mike Rogers once again, and the point of the story that we have come to is the crew, the entire crew in the truck, returning to the point where they saw the disc, the saucer, whatever you want to call it. They saw the beam hit Travis. They saw Travis jump like a rag doll, and they took off running, and got about a quarter mile away, turned around, went back, searched for Travis. Travis was nowhere to be found. No fingerprints leading in any direction, and so I take it after about what thirty minutes, Mike. You decided he's not here. We might as well go.
 
 [02:07:34] Mike Rogers:  
-Yeah, it was about a half an hour search there, and we we got ahead and jumped back in the truck and and decided we needed to go into town. And on the way back into town, it was my idea that we should go get some people to help us search for Travis. But I didn't have it in mind that we should notify the authorities because, 20 years ago in that area, that that wasn't the thing to do. Kim Peterson, on the other hand, being the good little Mormon boy that he was, he argued against that. Felt that we should tell everything right up front. And unlike the movie where I'm shown calling the authorities, it wasn't I. It was Kim Peterson. And when the guy came over and met with us there in a parking lot in Heber, Arizona. Ken proceeded to tell him the whole thing, and of course he went ahead and jumped in. And
+Yeah, it was about a half an hour search there, and we we got ahead and jumped back in the truck and and decided we needed to go into town. And on the way back into town, it was my idea that we should go get some people to help us search for Travis. But I didn't have it in mind that we should notify the authorities because, 20 years ago in that area, that that wasn't the thing to do. Ken Peterson, on the other hand, being the good little Mormon boy that he was, he argued against that. Felt that we should tell everything right up front. And unlike the movie where I'm shown calling the authorities, it wasn't I. It was Ken Peterson. And when the guy came over and met with us there in a parking lot in Heber, Arizona. Ken proceeded to tell him the whole thing, and of course he went ahead and jumped in. And
 
 [02:08:22] Art Bell:  
 Who was that? Was that the sheriff?
