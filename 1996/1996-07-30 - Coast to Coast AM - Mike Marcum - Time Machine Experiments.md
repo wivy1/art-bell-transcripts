@@ -967,7 +967,7 @@ Yeah.
 [00:32:32] Art Bell:  
 Believe me, lots of Sony Corporation began in a rented garage. Did you know that?
 
-For five hundred dollars, they began a Sony in a rented garage. Anyway, so you now have a dedicated building for your experiment.
+For $500, they began a Sony in a rented garage. Anyway, so you now have a dedicated building for your experiment.
 
 [00:32:48] Mike Marcum:  
 Yeah. Well, basically, I got roommates here, and they're scared to death of my experiments. So
@@ -2452,7 +2452,7 @@ That's where I get my all my parts from.
 Really?
 
 [01:27:56] Mike Marcum:  
-Yeah, I go there all the time. That's probably their number one customer because heck, I just I got done buying a bunch of parts for a Cascade multiplier, and heck, heck. Okay, well. They're always happy to see me because every time I go there, I spend a couple. Heck, last time I was there, I spent fifteen hundred dollars.
+Yeah, I go there all the time. That's probably their number one customer because heck, I just I got done buying a bunch of parts for a Cascade multiplier, and heck, heck. Okay, well. They're always happy to see me because every time I go there, I spend a couple. Heck, last time I was there, I spent $1,500.
 
 [01:28:13] Art Bell:  
 Oh man. All right, well this is Dave in Houston, and I guess maybe you've got a little pull now because this is relative, all right?
@@ -2485,7 +2485,7 @@ Yeah, he. As a matter of fact, he did, and it's a very good point. What do you m
 Exactly.
 
 [01:30:11] Art Bell:  
-It's a good point, and we'll have to address that in a second. But here, here's another suggestion, Madman. Art tell him before he goes, he should put ten thousand dollars in a reinvesting CD and take his bankbook with him when he arrives. If he arrives, he'll be a rich man, Barry, in Arizona. That's worth your consideration. But what about this caller's question, the moral question, that you might instead go back in time, disrupt something, and cause havoc?
+It's a good point, and we'll have to address that in a second. But here, here's another suggestion, Madman. Art tell him before he goes, he should put $10,000 in a reinvesting CD and take his bankbook with him when he arrives. If he arrives, he'll be a rich man, Barry, in Arizona. That's worth your consideration. But what about this caller's question, the moral question, that you might instead go back in time, disrupt something, and cause havoc?
 
 [01:30:45] Mike Marcum:  
 Well, that's assuming it. Actually, I would if, if, like I like, showed up in the same universe. I left, but I've been talking with lots of quantum physicists, and they think well, that's they think it's virtually impossible to stay in the same universe. And if that's the case, then whatever I do, it won't affect this one. So
