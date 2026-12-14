@@ -187,7 +187,19 @@ Art, wow! Twice in the last two or three minutes, that was your errant west of t
 You mean you called a few minutes ago?
 
 [00:32:09] Caller 4:  
-Yeah, and I right as I you're not allowed to call twice, sir. No, I know I didn't get through. Oh, I see. But right as I hung up, I heard you actually pick him up, and then I heard you get to the air. Oh,
+Yeah, and I right as I
+
+[00:32:10] Art Bell:  
+You're not allowed to call twice, sir.
+
+[00:32:12] Caller 4:  
+No, I know I didn't get through.
+
+[00:32:13] Art Bell:  
+Oh, I see.
+
+[00:32:14] Caller 4:  
+But right as I hung up, I heard you actually pick him up, and then I heard you get to the air. Oh,
 
 [00:32:18] Art Bell:  
 That's
@@ -217,10 +229,10 @@ No, we've already got a shadow. So then it would become Moon. That would be repe
 Hello there. Hello, Art Bill.
 
 [00:33:09] Art Bell:  
-That's
+That's me.
 
 [00:33:10] Caller 5 (Brian):  
-Me. Hey, this is Brian up here in Fedewa.
+Hey, this is Brian up here in Fedewa.
 
 [00:33:12] Art Bell:  
 Yes, sir.
