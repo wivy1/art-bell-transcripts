@@ -1028,7 +1028,7 @@ Interesting
 Research. Yeah, there are. I mean, if you could look in my book, it refers to a Nature article, a scientific, prestigious journal out of out of Britain, when it was first published about this. I cannot refer you to any information in terms of the state officials in North Carolina. There are a couple of environmental groups, foundations that are clearinghouses for information. Perhaps if you wanted to call Art's producer back, Art back at later time, I could give him those numbers. You could call them.
 
 [01:32:04] Art Bell:  
-All right. In the meantime, we've got a related article now on our website, caller. So if you have a computer, it's www. Artbell. Com. All right, Rodney, sit tight. We'll be back to you in a moment. His book and the waters turned to blood. This is a a very strange organism we are discussing, that unfortunately, well, is now affecting the fish, but also is beginning to affect human beings. Now you might want to stick around and listen. I'm Art Bell, and this is CBC.
+All right. In the meantime, we've got a related article now on our website, caller. So if you have a computer, it's www.Artbell.Com. All right, Rodney, sit tight. We'll be back to you in a moment. His book and the waters turned to blood. This is a a very strange organism we are discussing, that unfortunately, well, is now affecting the fish, but also is beginning to affect human beings. Now you might want to stick around and listen. I'm Art Bell, and this is CBC.
 
 [01:32:48] Art Bell:  
 Evolution more than I am this horrible little bug.

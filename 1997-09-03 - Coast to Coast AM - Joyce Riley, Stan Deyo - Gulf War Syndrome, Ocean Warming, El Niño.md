@@ -695,7 +695,7 @@ Okay.
 And we'll proceed from there. I would like to do that if you're willing.
 
 [01:15:24] Joyce Riley:  
-Absolutely. I would welcome it. I mean, the Gulf War veterans would be thrilled all over this country to get the truth out. Is the issue going to be chemical? No, I don't think so. But it's just further proof, though, that we have been lied to, and it's time that the world know the truth. And our website is www. GulfWarVets. Com, and I will get you the full report of 103-900, the 500-page report, also because those pages I think are equally as significant. That probably need to go on the website also.
+Absolutely. I would welcome it. I mean, the Gulf War veterans would be thrilled all over this country to get the truth out. Is the issue going to be chemical? No, I don't think so. But it's just further proof, though, that we have been lied to, and it's time that the world know the truth. And our website is www.GulfWarVets.Com, and I will get you the full report of 103-900, the 500-page report, also because those pages I think are equally as significant. That probably need to go on the website also.
 
 [01:15:55] Art Bell:  
 Okay. Another thing I can do is get a link from my website up to yours. That's easy. If it's not already done, I can check very quickly. I would imagine Keith is working on that. When did you get this website up?

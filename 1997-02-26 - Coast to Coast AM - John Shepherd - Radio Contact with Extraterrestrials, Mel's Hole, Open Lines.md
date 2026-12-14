@@ -429,7 +429,7 @@ I mean, surely people would come over and ask your grandparents whether you had 
 Oh yeah, that's probably in a abstract sense. I suppose that's where the aspect of art, or where this idea of it being an art form came in, kind of. And totally coincidental to the fact that I've always had a creative spirit to build things and work with my hands. Well, when people see this stuff, now here's a good example. Not too long ago, just after this edition was put on, there was a couple that had a car problem out front.
 
 [00:40:19] Art Bell:  
-All right, John, we're going to hold on to this until we get back from the top of the hour. All right, sure. Everybody, you've got to see this. Trust me when I tell you. Go to my web page and look at what's there. Project S.T.R.A.T. at www. artbell. com.
+All right, John, we're going to hold on to this until we get back from the top of the hour. All right, sure. Everybody, you've got to see this. Trust me when I tell you. Go to my web page and look at what's there. Project S.T.R.A.T. at www.artbell.com.
 
 [00:40:38] Ross Mitchell:  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code seven zero two seven twenty seven one two two two, and the wild card line is area code seven zero two seven twenty seven one two nine five. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
@@ -948,7 +948,7 @@ All right, John Shepherd. His life devoted to Project S.T.R.A.T.. John, thank yo
 You bet, Art. Thank you.
 
 [01:24:13] Art Bell:  
-Take care, my friend. That is John Shepherd. And if you want to see Project S.T.R.A.T., which is candy for the eyes, take a look at my website www. artbell. com. Coming up, open lines.
+Take care, my friend. That is John Shepherd. And if you want to see Project S.T.R.A.T., which is candy for the eyes, take a look at my website www.artbell.com. Coming up, open lines.
 
 [01:24:41] Ross Mitchell:  
 You're listening to Coast to Coast AM with Art Bell. west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code seven zero two seven twenty seven one two two two, and the wild card line is area code seven zero two seven twenty seven one two nine five. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.

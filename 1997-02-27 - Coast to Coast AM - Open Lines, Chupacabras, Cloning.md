@@ -2889,7 +2889,7 @@ If you close your eyes, you can see the scaly back on it. You can see it beginni
 Okay, thanks.
 
 [02:40:34] Art Bell:  
-Thank you very much for the call. By the way, I'm in my own. I'm on my own website right now, and I'm in one of. I'm in something called the Sneaker Chat Room. Anybody wants to come in? The Sneaker Chat Room. It's on my website. www. Artbell. Com. First time I've ever been in this particular chat room, the Sneaker Chat Room. First time caller line, you're on the air.
+Thank you very much for the call. By the way, I'm in my own. I'm on my own website right now, and I'm in one of. I'm in something called the Sneaker Chat Room. Anybody wants to come in? The Sneaker Chat Room. It's on my website. www.Artbell.Com. First time I've ever been in this particular chat room, the Sneaker Chat Room. First time caller line, you're on the air.
 
 [02:41:06] Caller 65 (Craig):  
 Hi. Hello, Art.
@@ -3129,7 +3129,7 @@ It's true, and it's got to stop.
 And I would give Art Bell a raise.
 
 [02:48:08] Art Bell:  
-All right, all right. Well, we'll make you a dictator. That that was all you needed to say right there. Now there's a pretty good project for somebody out there to come up with a marriage test. You'd probably have to have one for men and one for women, and depending on your score, you'd be allowed to get married or not. Boy, there's a lot of people in the sneaker room all of a sudden. Really, something else. So you know, if you're if you're out there and on the net right now, pop over to my website www. artbell. com and come into the sneaker room, and you will find me in there. Not saying a lot because I'm on the air, but I'm watching what people are saying. Okay, to my international line, you're on the air. Good morning.
+All right, all right. Well, we'll make you a dictator. That that was all you needed to say right there. Now there's a pretty good project for somebody out there to come up with a marriage test. You'd probably have to have one for men and one for women, and depending on your score, you'd be allowed to get married or not. Boy, there's a lot of people in the sneaker room all of a sudden. Really, something else. So you know, if you're if you're out there and on the net right now, pop over to my website www.artbell.com and come into the sneaker room, and you will find me in there. Not saying a lot because I'm on the air, but I'm watching what people are saying. Okay, to my international line, you're on the air. Good morning.
 
 [02:49:06] Caller 69:  
 Good morning. I'm calling from Fritid Fuggy Edmonton, Edmonton, Alberta, Canada.

@@ -1068,7 +1068,7 @@ It's remained the same. The some of the of the of the windows of things happenin
 Right, and the people. She's right. You mentioned they look a bit different. Any further clarification on that?
 
 [02:12:08] Gordon-Michael Scallion:  
-Yes. Let me go back to the map for a second. In my book, I do describe the kind of changes that'll be going on. So there's a there's a dialogue in there that you can see it, and if you go to my website, you can there's a map there that you can click on by by continent, and it'll give you a general idea of what the changes are like. And that website is matrixinstitute. Com.
+Yes. Let me go back to the map for a second. In my book, I do describe the kind of changes that'll be going on. So there's a there's a dialogue in there that you can see it, and if you go to my website, you can there's a map there that you can click on by by continent, and it'll give you a general idea of what the changes are like. And that website is matrixinstitute.Com.
 
 [02:12:35] Unknown Speaker 15:  
 Okay.

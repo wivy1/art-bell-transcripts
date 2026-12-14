@@ -243,7 +243,7 @@ Nibiru. Yeah, Nibiru. Yeah.
 Yeah, it it's the the whole thing's been freaking me out for a couple weeks.
 
 [00:33:14] Art Bell:  
-Well, you know, people say, God, what trash, what baloney, what tabloid stuff. But you know what? ABCNews. Com has a big story about it. There is something apparently. There was a story about it in an Australian newspaper.
+Well, you know, people say, God, what trash, what baloney, what tabloid stuff. But you know what? ABCNews.Com has a big story about it. There is something apparently. There was a story about it in an Australian newspaper.
 
 Yeah. So why did I bring it up? I bring I bring it up because I'm very very interested in it. There is something out there, and if it backs up an ancient story about you know big time Earth changes and why they occur on a certain schedule, then it bears investigation, doesn't it?
 

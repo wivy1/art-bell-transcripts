@@ -56,7 +56,7 @@ Yes.
 And it's very nice, and I'm very honored to talk to you too. Also.
 
 [00:08:55] Art Bell:  
-All right. Thank you very much for the call. That's why I had land back. Obviously, what he's got is very anomalous, and he's being very careful in how he's dealing with this. And putting the AVI file up, I think, is a very generous, credible thing to do. So, to get to his site, you can go to my site www. Artbell. Com, and in the guest section, even in the new section, you will see a link to the Windchaser website. On my international line, you are on the air. Good morning.
+All right. Thank you very much for the call. That's why I had land back. Obviously, what he's got is very anomalous, and he's being very careful in how he's dealing with this. And putting the AVI file up, I think, is a very generous, credible thing to do. So, to get to his site, you can go to my site www.Artbell.Com, and in the guest section, even in the new section, you will see a link to the Windchaser website. On my international line, you are on the air. Good morning.
 
 [00:09:39] Caller 2 (Catherine):  
 Hello, Art. It's Catherine calling from Vancouver.
