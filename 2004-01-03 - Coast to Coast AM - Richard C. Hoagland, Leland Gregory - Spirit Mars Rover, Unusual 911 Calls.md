@@ -3445,11 +3445,11 @@ Yeah, he's really gagged and he's trying to call 911. And it's it shouldn't be f
 [02:17:48] Unknown Speaker 22:  
 911\.
 
-[02:17:57] Caller 24:  
-Excuse me, course, I need you for a week.
+[02:17:50] Caller 24:  
+I am a victim of a robbery. I am bound and gagged and tied up with extension cords. I need the police.
 
 [02:18:01] Unknown Speaker 22:  
-Sure, I can't understand you.
+Sir, I can't understand you.
 
 [02:18:02] Unknown Speaker 23:  
 Okay, he said that he's a victim of a robbery. He's been tied up and gagged.
