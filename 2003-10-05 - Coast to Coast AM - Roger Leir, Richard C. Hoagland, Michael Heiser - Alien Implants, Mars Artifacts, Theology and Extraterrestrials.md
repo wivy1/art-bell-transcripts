@@ -1601,7 +1601,7 @@ But we're not talking about how well you wish they were educated. We have to tal
 Right? And that's point B, and that's why I do think that that Brookings does paint a realistic scenario. You bet. And what it's going to take is it's going to take, you know, the whole, the real crux of the issue for many people, and I'm going to put Christian, Muslim, Jew here into one category, and educated and non-educated into one category. The real crux of the issue is this issue of human origins. Now that question is actually separable from the question of is there intelligent extraterrestrial life. I mean, we tend to connect them, but there's no necessary logical connection.
 
 [01:35:59] Richard C. Hoagland:  
-Well, me interrupt.
+Well, let me interrupt.
 
 [01:36:00] Art Bell:  
 Yeah, go ahead, Richard. Your time.

@@ -53,7 +53,7 @@ Do you do you remember offhand who saw it first?
 Well, you know, it's hard to determine because we were all looking in the same direction and and thing, and I, you know, everybody was kind of like talking and really, you know, a lot of animated conversation right after work, and one by one, everybody kind of fell silent before anybody really said anything.
 
 [00:02:56] Mike Rogers:  
-I think Allen Dalis was the first one that mentioned something and our attention to it. Several of the guys were seeing it. He was the first one that spoke, I believe.
+I think Allen Dalis was the first one that mentioned something and brought our attention to it. Several of the guys were seeing it. He was the first one that spoke, I believe.
 
 [00:03:04] Art Bell:  
 Typically, what the blank is that?
@@ -338,7 +338,7 @@ Yeah, it was about a half an hour search there, and we we got ahead and jumped b
 Who was that? Was that the sheriff?
 
 [00:22:54] Mike Rogers:  
-No, it was a fellow there. I can't remember his name. Just one of the local authorities. And and he he in turn called the sheriff right after we'd talked to him. And the sheriff and another deputy came on down there to Heber, and they brought a four-wheel drive and a and another car, and and they had a big truck there with a lot of lights on and whatnot, and the three of them and three of us, me, Allen Dalis, and Ken, went back up the hill that very night to search for Travis again right away. The other three that didn't want to go back, they were too afraid afraid to go back, and I let them take my truck and and take it on into town and notify girlfriends and wives and whatnot. And we we with the three, the sheriff and the other two deputy sheriffs, under sheriffs whatever they were, we went back up the hill and conducted another search. That search was more intense, and and that one of the guys there, I think his name was Ken Coplan, he claimed to be an expert tracker, and they had the lights and all the gear and everything for it, four wheel drive, and they searched all the roads. Search lasted hours or maybe three hours in the middle of the night, and they couldn't find hide nor hair of him either.
+No, it was a fellow there. I can't remember his name. Just one of the local authorities. And and he he in turn called the sheriff right after we'd talked to him. And the sheriff and another deputy came on down there to Heber, and they brought a four-wheel drive and a and another car, and and they had a big truck there with a lot of lights on and whatnot, and the three of them and three of us, me, Allen Dalis, and Ken, went back up the hill that very night to search for Travis again right away. The other three that didn't want to go back, they were too afraid afraid to go back, and I let them take my truck and and take it on into town and notify girlfriends and wives and whatnot. And we we with the three, the sheriff and the other two deputy sheriffs, under sheriffs whatever they were, we went back up the hill and conducted another search. That search was more intense, and and that one of the guys there, I think his name was Ken Coplan, he claimed to be an expert tracker, and they had the lights and all the gear and everything for it, four wheel drive, and they searched all the roads. Search lasted two hours or maybe three hours in the middle of the night, and they couldn't find hide nor hair of him either.
 
 [00:24:07] Art Bell:  
 By now, since you had been back up there previously, I assume that you had more or less obscured the singular path of Travis, the footprints, by searching for him.
@@ -1124,7 +1124,7 @@ They did. Yeah, and they found some, and it was kind of funny the way they just 
 Yeah, there's there's quite a bit of physical evidence connected with this thing, which a lot of people just don't realize. And there were also abnormal magnetic readings there. Travis, I'm sure, remembers off the top of his head what those were.
 
 [01:16:25] Travis Walton:  
-Yeah. Well, they just they just went. You know, they were like eight, ten, and up to believe it was, above background, above the surrounding area. This whole thing was gridded off, and measurements were taken.
+Yeah. Well, they just they just went. You know, they were like eight, ten, and up to twelve gauss, I believe it was, above background, above the surrounding area. This whole thing was gridded off, and measurements were taken.
 
 [01:16:37] Art Bell:  
 Okay, not all of us understand what what is average, and so how far above average that represents.

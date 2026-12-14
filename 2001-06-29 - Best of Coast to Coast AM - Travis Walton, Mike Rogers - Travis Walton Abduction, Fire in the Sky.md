@@ -851,7 +851,7 @@ No, they just-you know-as a matter of fact, the script that I was given didn't h
 I understand, Travis. What do you remember?
 
 [00:53:38] Travis Walton:  
-Well, you know, there were certain things that occurred in the movie that, you know, sort of symbolized things that I underwent, left you with the same kinds of emotions. But as far as the actual events were concerned, none of it was really there, you know, except in symbolic form. There was no cocoons. There was no. The the ship itself looked very clean and hospital like. It was not all trashy and.
+Well, you know, there were certain things that occurred in the movie that, you know, sort of symbolized things that I underwent, left you with the same kinds of emotions. But as far as the actual events were concerned, none of it was really there, you know, except in symbolic form. There was no cocoons. There was no. The the ship itself looked very clean and hospital like. It was not all trashy and organic-looking.
 
 [00:54:12] Art Bell:  
 Oh my! That's yeah. That's very different. Very very different. So you know you lost consciousness obviously when the light hit you.
@@ -1257,7 +1257,7 @@ Well, there were only three of us that took this new series of tests. What happe
 Wow!
 
 [01:18:06] Mike Rogers:  
-By detector tests, two separate tests with two separate lines of.
+By detector tests, two separate tests with two separate lines of evidence.
 
 [01:18:09] Art Bell:  
 I was about to ask that Travis took one himself.

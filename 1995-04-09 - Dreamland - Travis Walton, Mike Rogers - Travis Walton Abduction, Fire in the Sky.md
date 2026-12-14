@@ -868,7 +868,7 @@ And there was a-a little conference that went on before they started early in th
 Oh!
 
 [00:43:25] Mike Rogers:  
-That- but, you know, it turned out that that just wasn't true. It just- it was just simply a- that we had, that maybe this guy had been bought off, and he, you know, we were all going to fail these tests even though we were telling the truth.
+That- but, you know, it turned out that that just wasn't true. It just- it was just simply a- you know, a feeling that we had, that maybe this guy had been bought off, and he, you know, we were all going to fail these tests even though we were telling the truth.
 
 [00:43:37] Art Bell:  
 Well, that's what I-that's what I would have been worried about. That, you know, I-I would feel intimidated, probably like Kato Kaelin in front of Marcia Clark or something, and my pulse would start racing, and the machine would say I'm lying.

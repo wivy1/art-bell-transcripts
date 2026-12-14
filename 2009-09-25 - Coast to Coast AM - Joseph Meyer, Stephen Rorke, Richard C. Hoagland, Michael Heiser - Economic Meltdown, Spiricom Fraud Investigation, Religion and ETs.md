@@ -519,7 +519,7 @@ Well, there's one. I think Hugh Ross is technically a clergyman right now, but h
 Well, he'll do. He'll fit. Believe me, he'll fit. He'll be your guy.
 
 [01:21:37] Michael Heiser:  
-Well, you have to realize we have we actually have quite a mix here. It's kind of an interesting you know, this all started actually by this was initiated by a listener of yours.
+Well, you have to realize we have we actually have quite a mix here. It's kind of an interesting setup. You know, this all started actually by this was initiated by a listener of yours.
 
 [01:21:51] Art Bell:  
 Oh, yeah,
@@ -1089,7 +1089,7 @@ It says, "The fundamentalist and anti-science sects are growing apace around the
 Yeah,
 
 [01:54:31] Richard C. Hoagland:  
-And as missionary enterprises may have schools and a good deal of literature attached to them, one of the important things is that where they are active, they appeal to the illiterate and including as missions the preachers as well as the congregation, and can pile up a very influential following in terms of numbers. See where they're coming from.
+And as missionary enterprises may have schools and a good deal of literature attached to them, one of the important things is that where they are active, they appeal to the illiterate and semi-illiterate, including as missions the preachers as well as the congregation, and can pile up a very influential following in terms of numbers. See where they're coming from.
 
 [01:54:57] Art Bell:  
 I know that if someone actually said that on this program, they'd get a lot of really nasty email.
@@ -1560,7 +1560,7 @@ Okay.
 Yeah, I bet I have it somewhere.
 
 [02:22:58] Richard C. Hoagland:  
-If you could quickly find it, because that would tell Art a lot about how the straws are blowing in the.
+If you could quickly find it, because that would tell Art a lot about how the straws are blowing in the wind.
 
 [02:23:03] Michael Heiser:  
 Well, I'd like to invite Art to the next one, AOD 2004. I know Art doesn't.
