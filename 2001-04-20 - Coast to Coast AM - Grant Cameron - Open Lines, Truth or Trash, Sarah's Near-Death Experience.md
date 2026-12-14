@@ -806,7 +806,7 @@ So you had enough sense about you to be to have the hell scared out of you.
 Oh, I was utterly. Yeah, I was. I was frozen in fear.
 
 [00:54:27] Art Bell:  
-I mean, this sounds like something out of the movie Alien. You know that horrid little creature?
+I mean, this sounds like something out of the movie Alien. You know that horrid little creature, big creature, actually.
 
 [00:54:31] Caller 6 (Sarah):  
 Yeah, but it was except it was big, and yeah, and it was flaming too. It wasn't just slobbering. It just and it was looking at me. Do you know what I mean? It had intent that was on me.
@@ -1046,7 +1046,7 @@ As far as I know, yes. You know, because there was basically I had the extended 
 I've never really heard a story like yours before. This is well,
 
 [01:01:48] Tricia McGill:  
-It's not over, Archie.
+It's not over, Art.
 
 [01:01:50] Art Bell:  
 I fully oh, I fully understand that. This is really something new to me. And this isn't unusual. It's not unusual, doctor.
@@ -1058,7 +1058,7 @@ I believe it's unusual, but I do not believe that my experience is unique. Obvio
 Obviously, since that time, and so when did you begin talking about this?
 
 [01:02:13] Caller 6 (Sarah):  
-Well, I spoke about it when I first came out and back to my body. I actually wasn't able to speak because of that and respirator in my face. But I started writing about it, and probably all the people in the hospital that I spoke to about it told me that I was just having intense hallucinations because of the fact that I was so incredibly injured.
+Well, I spoke about it when I first came out and back to my body. I actually wasn't able to speak because I had a respirator in my face. But I started writing about it, and probably all the people in the hospital that I spoke to about it told me that I was just having intense hallucinations because of the fact that I was so incredibly injured.
 
 [01:02:33] Art Bell:  
 Uh-huh.
@@ -1355,7 +1355,7 @@ Right, tunnel of clouds and doors.
 Okay.
 
 [01:23:24] Caller 6 (Sarah):  
-So I decided I was going to keep going up the tunnel, and so the next world that I looked into, which was I don't remember who exactly, the one right next to the hell, but the next door that I looked in that I have a conscious memory of, was also a kind of hell. It was a kind of a completely yellow landscape that was flat, and there were people and they were just walking, and they had their heads down, and they were totally depressed and totally self absorbed in this utter miserable state of mind, and they walked past each other and they walked next to each other, and they were totally oblivious that anybody else was there, and that was all that was happening. Except there was a sun in the sky that would cast incredibly long shadows of these people across the landscape. And again, there was this sense here, again, of another kind of misery. It wasn't as graphic,
+So I decided I was going to keep going up the tunnel, and so the next world that I looked into, which was I don't remember if it was exactly the one right next to the hell, but the next door that I looked in that I have a conscious memory of, was also a kind of hell. It was a kind of a completely yellow landscape that was flat, and there were people and they were just walking, and they had their heads down, and they were totally depressed and totally self absorbed in this utter miserable state of mind, and they walked past each other and they walked next to each other, and they were totally oblivious that anybody else was there, and that was all that was happening. Except there was a sun in the sky that would cast incredibly long shadows of these people across the landscape. And again, there was this sense here, again, of another kind of misery. It wasn't as graphic,
 
 [01:24:19] Art Bell:  
 Not as torturous.
