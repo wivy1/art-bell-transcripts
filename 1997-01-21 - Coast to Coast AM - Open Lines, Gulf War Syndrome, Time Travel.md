@@ -1469,7 +1469,7 @@ Right. Well, this is the kind of you're not sure because it doesn't fit into you
 [00:56:48] Art Bell:  
 No, you see, that's that's where I differ, and I don't understand what what occurred with Courtney Brown. The remote viewing aspect of it totally aside, there's a great deal of physical evidence. There's a fraudulent picture, and there's a refusal on his part to examine or to allow any physical evidence that he now still claims to have to be examined. Well, that there's nothing hard to understand about that for me. Not any of it. I'm Art Bell, and this is CBC.
 
-[00:57:27] Unknown Speaker 2:  
+[00:57:27] Unknown Speaker 1:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [00:57:37] Art Bell:  
@@ -1850,7 +1850,7 @@ That's much better. Thank you.
 [01:12:53] Caller 26:  
 Okay. Anyway, I was working at a nursing home at that time.
 
-[01:12:57] Unknown Speaker 5:  
+[01:12:57] Unknown Speaker 2:  
 Huh.
 
 [01:12:58] Caller 26:  
@@ -1991,7 +1991,7 @@ Right. As you go so so many billions of light years away, relative to you, those
 [01:18:33] Art Bell:  
 You know, that doesn't make any sense. What you just said to me anyway makes no sense. That doesn't mean it isn't right. I just absolutely positively do not understand it. If they are moving away at the speed of light, or excuse me, sublight, then they are moving at sublight. Relative to me or to Earth, they are still moving away at sublight. So somewhere, either you didn't explain it or I didn't get it. One of the two. All right, we're going to break here at the top of the hour. Open line. Anything you guys want to talk about? Fair game. Tomorrow night, Wayne Green is going to be here, and Wayne Green, believe me, is something to behold. I'm Art Bell, and this is CBC.
 
-[01:19:29] Unknown Speaker 6:  
+[01:19:29] Unknown Speaker 3:  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code seven zero two seven twenty seven one two two two, and the wildcard line is area code seven zero two seven twenty seven one two nine five. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:20:54] Ross Mitchell:  
@@ -2426,7 +2426,7 @@ You too. Bye bye.
 [01:39:54] Art Bell:  
 See you later. That that was that was the big retort. It's nice down here. Yeah, well, it it may be nice down there, but you people are all going to fall into the ocean. And though we be cold up here, we'll laugh when it happens to you. That is when the sun is out. It's supposed to rain here in the desert tomorrow, so it's been pretty weird here too. The definite there's a definite change in the weather. No question about it. It is becoming more severe in every way. From the high desert, I'm Art Bell, and this is the American CBC Radio Network.
 
-[01:40:40] Unknown Speaker 7:  
+[01:40:40] Unknown Speaker 4:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:41:12] Ross Mitchell:  
@@ -3761,7 +3761,7 @@ And how I said that I feel that they are going to align themselves up with the s
 [02:38:46] Art Bell:  
 Well, the Pope. Well, the Pope's, sir. Thank you, has already made a statement saying that evolution is more than just a theory. Now, what does that imply to you? Evolution is more than a theory. It it gives weight to the argument for evolution. A lot of Catholics went.
 
-[02:39:06] Unknown Speaker 9:  
+[02:39:06] Unknown Speaker 5:  
 Oh.
 
 [02:39:07] Art Bell:  
@@ -3847,7 +3847,7 @@ Okay, I'll keep trying.
 [02:41:02] Art Bell:  
 All right. Thanks. See you later.
 
-[02:41:06] Unknown Speaker 10:  
+[02:41:06] Unknown Speaker 6:  
 Art Bell.
 
 [02:41:11] Art Bell:  

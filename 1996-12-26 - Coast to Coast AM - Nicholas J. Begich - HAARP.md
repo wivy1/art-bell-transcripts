@@ -988,7 +988,7 @@ It's an excellent question. The power to achieve a hundred billion watts, Doctor
 [02:31:29] Nicholas J. Begich:  
 What what they're talking about after factoring an antenna gain is is using a number of magnetohydrodynamic generators, which are gas fired electrical generators for creating pretty pretty large amounts of power. But when you factor that into antenna gain, is where they would eventually get that. That's what's always been spoken about from the very base patents all the way through is to utilize these kinds of power sources. What's interesting about that is across the North Slope of Alaska are the old DEW Line sites, which was their early defense warning system sites, which include base installations, small installations, as well as for many of them magnetohydrodynamic generators as their fuel source. Now whether you use one large array or perhaps even a series of smaller array across that old DEW Line infrastructure. That's probably the more likely scenario. I think what we'll see with HAARP where it sits today is to develop the technology, develop the idea, and then transfer that idea out to these remote sites where it can be
 
-[02:32:28] Unknown Speaker 5:  
+[02:32:28] Unknown Speaker 4:  
 More.
 
 [02:32:29] Art Bell:  

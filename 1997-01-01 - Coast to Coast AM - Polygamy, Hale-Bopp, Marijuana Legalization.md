@@ -2421,7 +2421,7 @@ Her? Oh yes.
 [01:49:11] Caller 35 (David):  
 And oh, she sounds great.
 
-[01:49:13] Unknown Speaker 11:  
+[01:49:13] Unknown Speaker 10:  
 Huh.
 
 [01:49:14] Caller 35 (David):  
@@ -2460,7 +2460,7 @@ Yes, I'm calling about a. Last night, I was. I heard you from talking to Madman 
 [01:50:18] Art Bell:  
 Madman Marcum, yes.
 
-[01:50:20] Unknown Speaker 12:  
+[01:50:20] Unknown Speaker 11:  
 Yes,
 
 [01:50:20] Caller 36:  
@@ -2475,7 +2475,7 @@ Okay.
 [01:50:45] Art Bell:  
 All right. Okay. And then call me back.
 
-[01:50:48] Unknown Speaker 13:  
+[01:50:48] Unknown Speaker 12:  
 Okay.
 
 [01:50:48] Art Bell:  
@@ -2681,7 +2681,7 @@ Why is that?
 [01:53:32] Art Bell:  
 Hell, I don't know. Oh. Guess people getting sick of California. I guess I don't know.
 
-[01:53:36] Unknown Speaker 14:  
+[01:53:36] Unknown Speaker 13:  
 Yeah,
 
 [01:53:37] Caller 38 (Wayne):  
@@ -2861,7 +2861,7 @@ Well, best of luck to you. We hope you do it. All
 [01:56:35] Art Bell:  
 Right, my friend.
 
-[01:56:36] Unknown Speaker 15:  
+[01:56:36] Unknown Speaker 14:  
 Okay,
 
 [01:56:36] Caller 39 (Tim):  
@@ -2927,7 +2927,7 @@ Now. And that's what? What do you think? You know, I I've thought this to be one
 [01:58:27] Caller 40 (John):  
 Well, I was thinking, What they ought to do, if the vote is no confidence, the state of Arizona should, like, enact a law, I guess, to say that any law enforcement authority at the federal level that they would not recognize that individual's authority to arrest or detain citizens of Arizona.
 
-[01:58:52] Unknown Speaker 16:  
+[01:58:52] Unknown Speaker 15:  
 Huh.
 
 [01:58:53] Caller 40 (John):  
@@ -3067,7 +3067,7 @@ No,
 [02:03:15] Art Bell:  
 No,
 
-[02:03:16] Unknown Speaker 17:  
+[02:03:16] Unknown Speaker 16:  
 No, no, no.
 
 [02:03:16] Caller 33 (Robert):  
@@ -3346,7 +3346,7 @@ Thank you, Art.
 [02:13:44] Art Bell:  
 Take care. Well, looks like we may have crashed this room. It says error 444. Network connection closed. Disconnected. Network connection closed.
 
-[02:13:55] Unknown Speaker 18:  
+[02:13:55] Unknown Speaker 17:  
 Ha ha ha ha ha ha ha ha.
 
 [02:14:00] Art Bell:  
@@ -3748,7 +3748,7 @@ You've heard it before.
 [02:23:05] Caller 46:  
 Yes. It was a couple years ago. A friend of mine and I were driving around, and we heard it all of a sudden broadcast on the air, and we were we were freaked out by it, and it's you know it counts down.
 
-[02:23:19] Unknown Speaker 19:  
+[02:23:19] Unknown Speaker 18:  
 Yep.
 
 [02:23:20] Caller 46:  
@@ -3925,7 +3925,7 @@ Hi, Chris.
 [02:31:52] Caller 49 (Chris):  
 And there was the guy who called earlier about the dreams.
 
-[02:31:56] Unknown Speaker 20:  
+[02:31:56] Unknown Speaker 19:  
 Yes.
 
 [02:31:57] Caller 49 (Chris):  
@@ -4006,7 +4006,7 @@ Right.
 [02:34:11] Caller 50 (John):  
 And she was supposed to come in July fourth, and I was kind of paranoid about it.
 
-[02:34:16] Unknown Speaker 21:  
+[02:34:16] Unknown Speaker 20:  
 Ah.
 
 [02:34:17] Caller 50 (John):  
@@ -4036,13 +4036,13 @@ You know what? Now I'm beginning to remember. I yes, I remember the seismologist
 [02:35:54] Caller 51:  
 Hey, Art. Three quick points, if I may, with more ultraviolet and X-rays reaching the upper atmosphere due to the thinning ozone layer.
 
-[02:36:04] Unknown Speaker 22:  
+[02:36:04] Unknown Speaker 21:  
 Yes.
 
 [02:36:05] Caller 51:  
 I think we can expect more meteor meteorological commotions as the ocean water heats up and and the air rises and more cold air comes in, bringing rain and snow, as we're getting here in the winter. But the approach of not only rogue comets and asteroids, of which it's estimated there are over 30 trillion throughout the Milky Way,
 
-[02:36:28] Unknown Speaker 23:  
+[02:36:28] Unknown Speaker 22:  
 Yep,
 
 [02:36:28] Caller 51:  

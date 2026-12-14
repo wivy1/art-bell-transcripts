@@ -1674,7 +1674,7 @@ Sure.
 [01:30:46] Caller 25 (Terry):  
 It's kind of a roundabout way of a solution, but it's just something that occurred to me today. Whatever you think about the little crazy Texan down there, Ross Perot.
 
-[01:30:58] Unknown Speaker 16:  
+[01:30:58] Unknown Speaker 15:  
 Ross
 
 [01:30:58] Art Bell:  
@@ -1743,7 +1743,7 @@ And there's a lot of there's a lot of evidence of people saying, " Gee, it worke
 [01:34:07] Caller 26 (Chris):  
 But you know, it's very hard to do this without spending millions of dollars, and there is very little incentive to do that, considering the fact that Bob Beck has essentially given the plans on how to build those two units, literally at home, if you're so inclined.
 
-[01:34:23] Unknown Speaker 17:  
+[01:34:23] Unknown Speaker 16:  
 Yep.
 
 [01:34:24] Art Bell:  
@@ -1833,7 +1833,7 @@ Jennifer,
 [01:37:18] Caller 27 (Jennifer):  
 I'm
 
-[01:37:19] Unknown Speaker 18:  
+[01:37:19] Unknown Speaker 17:  
 Sorry.
 
 [01:37:19] Art Bell:  
@@ -2136,7 +2136,7 @@ All right.
 [01:53:15] Caller 32 (John):  
 I first I wanted to commend you on the show with the bishop or whatever the Catholic guy doing the exorcism.
 
-[01:53:23] Unknown Speaker 19:  
+[01:53:23] Unknown Speaker 18:  
 Catholic
 
 [01:53:24] Art Bell:  
@@ -2145,7 +2145,7 @@ Priest, yes.
 [01:53:25] Caller 32 (John):  
 Yeah, that was a great show. I thought any guest you've had on in the about the year that I've been listening, he was the most on the money for the questions that you asked them. But anyways, my question was, I called before one time and I got the Gabriel's horn on me before I got to finish.
 
-[01:53:43] Unknown Speaker 20:  
+[01:53:43] Unknown Speaker 19:  
 But
 
 [01:53:43] Art Bell:  
@@ -2154,7 +2154,7 @@ Oh yes.
 [01:53:44] Caller 32 (John):  
 And what it was is I was wondering if sometime you'd have somebody on to talk about Bible prophecy, and the person I would recommend is Irving Baxter.
 
-[01:53:56] Unknown Speaker 21:  
+[01:53:56] Unknown Speaker 20:  
 Who
 
 [01:53:59] Art Bell:  
@@ -2304,7 +2304,7 @@ Yes. The
 [01:57:32] Art Bell:  
 Last caller said it was by accident, and for you, it was the grapevine,
 
-[01:57:35] Unknown Speaker 22:  
+[01:57:35] Unknown Speaker 21:  
 Huh?
 
 [01:57:36] Caller 34 (Tracy):  
@@ -2441,7 +2441,7 @@ Pass that along, if you wouldn't mind.
 [02:01:28] Art Bell:  
 All right.
 
-[02:01:30] Unknown Speaker 23:  
+[02:01:30] Unknown Speaker 22:  
 Else?
 
 [02:01:32] Caller 34 (Tracy):  
@@ -2777,7 +2777,7 @@ I bet Mama pulled a good one on him.
 [02:10:25] Art Bell:  
 I bet. I'll see you.
 
-[02:10:26] Unknown Speaker 24:  
+[02:10:26] Unknown Speaker 23:  
 Paper
 
 [02:10:26] Caller 38:  
@@ -2893,7 +2893,7 @@ Okay.
 [02:22:53] Caller 41 (Jack):  
 Bye
 
-[02:22:53] Unknown Speaker 25:  
+[02:22:53] Unknown Speaker 24:  
 Bye.
 
 [02:22:53] Art Bell:  
@@ -3016,7 +3016,7 @@ I have no questions, no complaints. I have a short poem. It's called " Ode to Mr
 [02:26:02] Art Bell:  
 Oh no.
 
-[02:26:02] Unknown Speaker 26:  
+[02:26:02] Unknown Speaker 25:  
 It's
 
 [02:26:03] Caller 43 (Mary):  
@@ -3127,7 +3127,7 @@ Hi, this is Rob in St. Paul. Hi. Two
 [02:29:41] Art Bell:  
 Things.
 
-[02:29:42] Unknown Speaker 27:  
+[02:29:42] Unknown Speaker 26:  
 Okay.
 
 [02:29:43] Caller 45 (Rob):  
@@ -3199,7 +3199,7 @@ All right, not a lot of time. Well, as a matter of fact, I would do somebody a t
 [02:33:39] Art Bell:  
 Morning, everybody, and welcome back. Anybody out there?
 
-[02:33:47] Unknown Speaker 28:  
+[02:33:47] Unknown Speaker 27:  
 Any
 
 [02:33:47] Art Bell:  
@@ -3310,7 +3310,7 @@ Oh, really?
 [02:38:36] Art Bell:  
 Oh yeah.
 
-[02:38:37] Unknown Speaker 29:  
+[02:38:37] Unknown Speaker 28:  
 Okay.
 
 [02:38:38] Caller 48:  
@@ -3397,7 +3397,7 @@ Me, I can barely hear you. I have to
 [02:40:43] Art Bell:  
 Turn my radio down. Can you pause for a moment?
 
-[02:40:45] Unknown Speaker 30:  
+[02:40:45] Unknown Speaker 29:  
 I'd
 
 [02:40:45] Caller 49:  
@@ -3457,7 +3457,7 @@ Could you pause again for a second, please. Sure. All right. If you look at more
 [02:42:12] Caller 49:  
 Okay, I heard you say that, and I was wondering what what the basis of these
 
-[02:42:23] Unknown Speaker 31:  
+[02:42:23] Unknown Speaker 30:  
 Scientists are, because it's easy
 
 [02:42:23] Caller 49:  
@@ -3490,7 +3490,7 @@ What's your gut feeling about this?
 [02:43:19] Art Bell:  
 Well, I'm. I don't really have one, but I would say it may even be a combination of things. It may be chemicals. It may be lowered ozone, higher radiation levels. I don't know. What's yours?
 
-[02:43:32] Unknown Speaker 32:  
+[02:43:32] Unknown Speaker 31:  
 I'm
 
 [02:43:33] Caller 49:  
@@ -3502,7 +3502,7 @@ Oh, most things are knowable given enough time and good science.
 [02:43:44] Caller 49:  
 Really? Like religion?
 
-[02:43:50] Unknown Speaker 33:  
+[02:43:50] Unknown Speaker 32:  
 Well, when I leave for
 
 [02:43:53] Caller 49:  
@@ -3586,7 +3586,7 @@ I think that since these frogs are dying and are mutated, and we've got similar 
 [02:46:20] Caller 49:  
 Oh, that would be the ultimate good idea. Yes. But I I would
 
-[02:46:26] Unknown Speaker 34:  
+[02:46:26] Unknown Speaker 33:  
 Caution everybody to what do you think this green meteor has
 
 [02:46:32] Caller 49:  
@@ -3661,13 +3661,13 @@ You were talking
 [02:47:56] Art Bell:  
 About. How do you think? How do you think drugs get here? Across the borders.
 
-[02:47:59] Unknown Speaker 35:  
+[02:47:59] Unknown Speaker 34:  
 How do you think drugs,
 
 [02:47:59] Caller 50:  
 For the most part, get across the borders? Because there's demand.
 
-[02:48:03] Unknown Speaker 36:  
+[02:48:03] Unknown Speaker 35:  
 Oh,
 
 [02:48:04] Art Bell:  
@@ -3691,7 +3691,7 @@ They'd pay a
 [02:48:27] Art Bell:  
 Thousand dollars a gram. I I told you what I would do. Now, what would you do? Hello.
 
-[02:48:32] Unknown Speaker 37:  
+[02:48:32] Unknown Speaker 36:  
 Yes.
 
 [02:48:33] Art Bell:  
@@ -3747,7 +3747,7 @@ How about Jimir? This is just basically ribbit backwards.
 [02:49:44] Art Bell:  
 Jimir. If I hear frogs sounding like that, I'm gone.
 
-[02:49:49] Unknown Speaker 38:  
+[02:49:49] Unknown Speaker 37:  
 Okay.
 
 [02:49:53] Art Bell:  
@@ -3936,7 +3936,7 @@ Yes. And what did you see?
 [02:53:10] Caller 53 (Rick):  
 He had it showing on a room, and there were some people moving around in there and talking. I'm not sure who they were.
 
-[02:53:17] Unknown Speaker 39:  
+[02:53:17] Unknown Speaker 38:  
 Oh,
 
 [02:53:18] Art Bell:  

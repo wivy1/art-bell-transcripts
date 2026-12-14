@@ -1712,7 +1712,7 @@ If you were forced to lean toward one of the above, which would you lean towards
 [01:32:46] Caroline Davies:  
 Okay, I would lean toward Zecharia Sitchin's idea of the Anunnaki, of the you know combinations of beings and the genetic work that was going on at that time.
 
-[01:33:02] Unknown Speaker 9:  
+[01:33:02] Unknown Speaker 6:  
 It's
 
 [01:33:03] Art Bell:  
@@ -1757,7 +1757,7 @@ And
 [01:36:58] Caroline Davies:  
 That I would do that. So basically, I stayed with the Sphinx Project for just about three years, and I left the team in post production. And once I moved on from that, although John and I still, you know, we're still doing photographic work and when we can help each other, we do. I, while I was in Egypt, I decided that I was, I felt that there was a connection in with Britain as well with the ancient stones. I mean, that's one example of changing my life. I think on a spiritual level, that it was a grounding platform for me. I think that very often with people who have a spiritual bent or ilk, well, often talk about going to Egypt and having what they call ascending initiations.
 
-[01:37:41] Unknown Speaker 10:  
+[01:37:41] Unknown Speaker 7:  
 Yes.
 
 [01:37:41] Caroline Davies:  
@@ -1793,7 +1793,7 @@ That's fascinating. I, I have, you know, I don't discount this at all. I have ta
 [01:39:42] Caroline Davies:  
 I must say, it was a very kind experience for me. and numerous other people I've seen have had visions, have had out-of-body experiences. I have seen, in very short periods of time, actually the toughest of the toughest people that you could possibly imagine go in there and come out in tears.
 
-[01:40:02] Unknown Speaker 11:  
+[01:40:02] Unknown Speaker 8:  
 That's
 
 [01:40:03] Caroline Davies:  
@@ -1874,7 +1874,7 @@ Yes, it
 [01:46:54] Art Bell:  
 Is on the mechanical kind of side of things. There is another side to these. You know, what are they, Caroline? Are these monuments? Are these? I mean, the old idea was that the the pyramids were burial places for pharaohs and kings and such. I
 
-[01:47:13] Unknown Speaker 12:  
+[01:47:13] Unknown Speaker 9:  
 Don't
 
 [01:47:13] Caroline Davies:  
@@ -2120,10 +2120,10 @@ I was a sailor, I was born upon the tide. the sea, I did a bite. I sailed a scho
 [02:03:25] Music:  
 I
 
-[02:03:29] Unknown Speaker 16:  
+[02:03:29] Unknown Speaker 10:  
 Was a dam builder across a river deep and wide, where steel and water did collide. A place called Boulder on the wild Colorado. This is CBC. They've buried me in that gray tomb that knows no sound, but I'm still around.
 
-[02:04:01] Unknown Speaker 18:  
+[02:04:01] Unknown Speaker 11:  
 Hello.
 
 [02:04:02] Ross Mitchell:  
@@ -2399,7 +2399,7 @@ Yeah.
 [02:21:38] Art Bell:  
 About the way they are proceeding to be shortly opening all of this. Do you share that?
 
-[02:21:45] Unknown Speaker 22:  
+[02:21:45] Unknown Speaker 12:  
 Not,
 
 [02:21:45] Caroline Davies:  
@@ -2486,7 +2486,7 @@ Yes.
 [02:26:56] Caroline Davies:  
 Oh, yeah. And we had him restructure the face from what is left now, and it's certainly not the same face that has been attributed to the building of this thing, which is the Pharaoh Chephren.
 
-[02:27:09] Unknown Speaker 25:  
+[02:27:09] Unknown Speaker 13:  
 Right.
 
 [02:27:10] Caroline Davies:  
@@ -2603,7 +2603,7 @@ Right.
 [02:31:42] Caller 37:  
 What was that?
 
-[02:31:43] Unknown Speaker 27:  
+[02:31:43] Unknown Speaker 14:  
 Tells
 
 [02:31:44] Caller 37:  
@@ -3023,7 +3023,7 @@ I do. I do. Really? Of course I do.
 [02:50:38] Art Bell:  
 Really?
 
-[02:50:39] Unknown Speaker 33:  
+[02:50:39] Unknown Speaker 15:  
 You know. So.
 
 [02:50:40] Art Bell:  
@@ -3053,7 +3053,7 @@ I promise that I will use common sense and I will not lie to the American public
 [02:51:27] Art Bell:  
 Well, that's a hell of a promise.
 
-[02:51:29] Unknown Speaker 33:  
+[02:51:29] Unknown Speaker 15:  
 Yeah, isn't it, Dole?
 
 [02:51:30] Art Bell:  
@@ -3188,7 +3188,7 @@ It seems like your show would have more on reincarnation.
 [02:55:39] Art Bell:  
 Do
 
-[02:55:39] Unknown Speaker 38:  
+[02:55:39] Unknown Speaker 16:  
 You ever
 
 [02:55:40] Caller 47 (John):  
@@ -3263,7 +3263,7 @@ Mm-hmm. That's what it sounds like to me.
 [02:59:18] Art Bell:  
 Well, at this point, though, it's a simple disciplinary thing. I mean, the school has a policy. A six-year-old kissed kissed a six-year-old on the cheek, and sexual harassment.
 
-[02:59:31] Unknown Speaker 43:  
+[02:59:31] Unknown Speaker 17:  
 God,
 
 [02:59:33] Caller 48 (Keith):  
@@ -3290,7 +3290,7 @@ Mm.
 [02:59:58] Art Bell:  
 I mean, there are certain changes that look. We're talking about six years old here. We're not talking about ten or eleven or twelve or thirteen, where you might even expect prematurely some of these changes to begin to occur. But a six-year-old, and I think any reasonable person would understand that there is not the slightest, not even the slightest sexual connotation in a little peck on a cheek of one six-year-old to another. I'm telling you, this is a very, very serious deterioration socially. And if we've come to this, then trust me, we are near the end of the line. mean the end of the line.
 
-[03:01:30] Unknown Speaker 10:  
+[03:01:30] Unknown Speaker 7:  
 Art Bell is taking calls
 
 [03:01:46] Ross Mitchell:  
@@ -3299,7 +3299,7 @@ On the Wildcard Line at 702-727-1295. That's 702-727-1295. First time callers ca
 [03:02:09] Art Bell:  
 Olds.
 
-[03:02:10] Unknown Speaker 10:  
+[03:02:10] Unknown Speaker 7:  
 Good
 
 [03:02:13] Art Bell:  
@@ -3317,7 +3317,7 @@ Yeah.
 [03:03:24] Caller 49:  
 How's this going to affect the nursery rhymes in the future? How about something like this? Oh no. Georgie Porgie, pudding pie, kissed the girls and made them seek legal representation in a class-action sexual harassment lawsuit.
 
-[03:03:40] Unknown Speaker 45:  
+[03:03:40] Unknown Speaker 18:  
 Oh my God.
 
 [03:03:44] Art Bell:  
@@ -3362,7 +3362,7 @@ Hey,
 [03:05:32] Caller 50:  
 ABC ninety six.
 
-[03:05:34] Unknown Speaker 46:  
+[03:05:34] Unknown Speaker 19:  
 Anybody
 
 [03:05:35] Art Bell:  
@@ -3383,7 +3383,7 @@ Oh, yes, he is.
 [03:05:50] Caller 50:  
 No, Ccri is going to bring out.
 
-[03:05:53] Unknown Speaker 48:  
+[03:05:53] Unknown Speaker 20:  
 How
 
 [03:05:53] Art Bell:  

@@ -161,7 +161,7 @@ Yes.
 [00:26:33] Caller 3 (Sharon):  
 I moved here to Tucson almost four years ago from Omaha, Nebraska.
 
-[00:26:38] Unknown Speaker 6:  
+[00:26:38] Unknown Speaker 3:  
 Mm-hmm.
 
 [00:26:39] Caller 3 (Sharon):  
@@ -305,7 +305,7 @@ Yeah. So as the legend goes, he wakes up in a bathtub full of ice with a badly s
 [00:38:47] Caller 5:  
 No. Or a note. What I heard was there was a note saying, " Call nine one one."
 
-[00:38:51] Unknown Speaker 9:  
+[00:38:51] Unknown Speaker 4:  
 Yeah.
 
 [00:38:52] Caller 5:  
@@ -323,13 +323,13 @@ I've got to go, sir. Urban legend.
 [00:39:02] Caller 5:  
 Oh, thank you very much.
 
-[00:39:03] Unknown Speaker 11:  
+[00:39:03] Unknown Speaker 5:  
 Uh huh.
 
 [00:39:04] Art Bell:  
 Yep. Have A good morning.
 
-[00:39:23] Unknown Speaker 12:  
+[00:39:23] Unknown Speaker 6:  
 Bring
 
 [00:39:35] Art Bell:  
@@ -458,7 +458,7 @@ Yes.
 [00:56:33] Caller 8:  
 And this one comes from the the New England Journal of Medicine.
 
-[00:56:36] Unknown Speaker 15:  
+[00:56:36] Unknown Speaker 7:  
 Mm-hmm.
 
 [00:56:38] Caller 8:  
@@ -467,7 +467,7 @@ And generally speaking, they say that for each intruder into your home who is ki
 [00:56:59] Art Bell:  
 Mm-hmm. right. Well, I appreciate that. I was aware of those stats. This is just a question I'm going to drop on you, and I want your answer. If you went to bed tonight and you woke up, let's say at about five o'clock in the morning to get ready for work, this is a what if. It's five o'clock in the morning, and so you hit the shower, grabbed a cup of coffee, sat there in a semi-daze as you normally do, I do anyway, for a while before I begin to come awake, kind of daze, and you look outside, and it's now five thirty, quarter to six, and it should be, you know, kind of gray out there. The first rays of the sun should be coming in, or actually not coming in, but certainly lightening the sky. And then, and then you don't think much about it. But it's kind of dark. You think, well, it's probably a cloudy day. You don't note it. You go outside a little later, get in your car and head to work, and you notice it's totally dark. At this point, you begin to say, " Huh, what's going on?" Seven, eight o'clock in the morning. Come, still it's totally dark. In other words, folks, the sun does not come up. What would you think? What would you conclude if that occurred? the day the sun didn't come up.
 
-[00:58:32] Unknown Speaker 16:  
+[00:58:32] Unknown Speaker 8:  
 What
 
 [00:58:32] Art Bell:  
@@ -659,7 +659,7 @@ I did know it was going to happen. I mean, I've been saying it right along.
 [01:03:44] Caller 10 (Radio Free America):  
 This is ridiculous. You know, he's the one to blame for that bill, and these people are getting serious. You well know that, and this this one party scam. If they're working in unison, and you know the guns are exactly like.
 
-[01:03:59] Unknown Speaker 18:  
+[01:03:59] Unknown Speaker 9:  
 Excuse me.
 
 [01:04:00] Art Bell:  
@@ -871,7 +871,7 @@ Yeah, but the one thing that about six six months ago, they were talking about t
 [01:13:06] Art Bell:  
 The latest on the ozone layer, sir. Yes. Is that it is record sized the ozone hole rather? It's about twice the size of Europe.
 
-[01:13:16] Unknown Speaker 19:  
+[01:13:16] Unknown Speaker 10:  
 Well,
 
 [01:13:17] Art Bell:  
@@ -1053,7 +1053,7 @@ Well, he got matching funds.
 [01:21:43] Caller 15:  
 Ah, well, then we should have at least heard him. Then I guess.
 
-[01:21:46] Unknown Speaker 21:  
+[01:21:46] Unknown Speaker 11:  
 See,
 
 [01:21:46] Art Bell:  
@@ -1200,55 +1200,55 @@ In
 [01:29:51] Art Bell:  
 Other words, it is only my show, my program. Okay. TRN is an offshoot. Came after CBC and carries the rest of the twenty-four hours a day of programming.
 
-[01:30:04] Unknown Speaker 28:  
+[01:30:04] Unknown Speaker 12:  
 Okay, so you you are the only program that CBC carries.
 
 [01:30:08] Art Bell:  
 That's correct. Okay. All right. Thank you very much for the call. And again, Madman Markham may have done it, folks. I've got a newspaper article here from St. Joe, Missouri. Says Madman sent a cat through, and the cat went a block away. Turned up a block away. Friends say they haven't seen Madman in two weeks. This could be it. Where or when is Madman now? East of the Rockies. You're on the
 
-[01:30:45] Unknown Speaker 28:  
+[01:30:45] Unknown Speaker 12:  
 Yeah. Art, good morning.
 
 [01:30:46] Art Bell:  
 Good morning, sir.
 
-[01:30:47] Unknown Speaker 28:  
+[01:30:47] Unknown Speaker 12:  
 Yeah, I got a question for you. This is Randy at KFH Country.
 
 [01:30:51] Art Bell:  
 Yes, sir. Wichita.
 
-[01:30:53] Unknown Speaker 28:  
+[01:30:53] Unknown Speaker 12:  
 Yeah. Okay. Got a question for you about have Have you had any idea about when you're going to be able to get Gordon Michael Scallion back on?
 
 [01:31:05] Art Bell:  
 It's a very good question, and the answer is going to be I'm going to call him soon and try to get him back on soon.
 
-[01:31:11] Unknown Speaker 28:  
+[01:31:11] Unknown Speaker 12:  
 Yeah, because I'd love to hear what he's got to say about some of his late latest shake.
 
 [01:31:15] Art Bell:  
 Oh, it sure has been rocking and rolling,
 
-[01:31:17] Unknown Speaker 28:  
+[01:31:17] Unknown Speaker 12:  
 Hasn't it? And another thing, I really caught an interesting program with you one night with Judy Pope.
 
 [01:31:23] Art Bell:  
 Oh, yes.
 
-[01:31:24] Unknown Speaker 28:  
+[01:31:24] Unknown Speaker 12:  
 And I guess she's married to Ghost Wolf.
 
 [01:31:26] Art Bell:  
 Yes.
 
-[01:31:27] Unknown Speaker 28:  
+[01:31:27] Unknown Speaker 12:  
 I've been trying to find out her phone number, because I would desperately like to get old some of her books. I was wondering, sometime on the air, if you could announce that number.
 
 [01:31:36] Art Bell:  
 I will see what I can do.
 
-[01:31:38] Unknown Speaker 28:  
+[01:31:38] Unknown Speaker 12:  
 Okay, I really appreciate it.
 
 [01:31:40] Art Bell:  
@@ -1380,7 +1380,7 @@ All right.
 [01:38:01] Caller 19:  
 What if you taped your little cat comment meowing, played it backwards, and heard the following: Art, help! I'm in trouble. I'm in trouble. It's Madman. Help, Art! Help! What would you do?
 
-[01:38:13] Unknown Speaker 30:  
+[01:38:13] Unknown Speaker 13:  
 Well,
 
 [01:38:13] Art Bell:  
@@ -1470,19 +1470,19 @@ Yeah. Well, there you go. What do you think?
 [01:40:36] Caller 19:  
 I'm wondering if it has something to do with black budget stuff. I'm wondering if it has something to do with this human genome thing and testing things and animals and who's messing with this and why.
 
-[01:40:48] Unknown Speaker 32:  
+[01:40:48] Unknown Speaker 14:  
 So
 
 [01:40:48] Art Bell:  
 You think
 
-[01:40:48] Unknown Speaker 32:  
+[01:40:48] Unknown Speaker 14:  
 The government's?
 
 [01:40:49] Caller 19:  
 I'm beginning to think there aren't that we do have one party.
 
-[01:40:51] Unknown Speaker 32:  
+[01:40:51] Unknown Speaker 14:  
 Oh
 
 [01:40:51] Caller 19:  
@@ -1524,7 +1524,7 @@ But how come you're so quick to say? Well, you know, the Republicans are going t
 [01:41:58] Art Bell:  
 I'll tell you something. I may lay down further than that. I may not even vote for the first time in my life.
 
-[01:42:02] Unknown Speaker 34:  
+[01:42:02] Unknown Speaker 15:  
 I've
 
 [01:42:03] Caller 19:  
@@ -1707,7 +1707,7 @@ Hey, I was I was thinking that maybe these these frogs are evolving into the chu
 [01:53:03] Art Bell:  
 Well, you know what you say has actually some value. They're not evolving into chupacabras, but if there are deformed frogs, then why should we not believe there are chupas?
 
-[01:53:17] Unknown Speaker 37:  
+[01:53:17] Unknown Speaker 16:  
 That's right.
 
 [01:53:18] Art Bell:  
@@ -1725,7 +1725,7 @@ Yeah, Art.
 [01:53:30] Art Bell:  
 Hello.
 
-[01:53:30] Unknown Speaker 39:  
+[01:53:30] Unknown Speaker 17:  
 Oh
 
 [01:53:31] Caller 23:  
@@ -1734,7 +1734,7 @@ God, scared me. Yeah, I'm in Houston, Texas here, and we have a problem here tha
 [01:53:46] Art Bell:  
 Yes, sir.
 
-[01:53:47] Unknown Speaker 40:  
+[01:53:47] Unknown Speaker 18:  
 Now.
 
 [01:53:47] Caller 23:  
@@ -1857,7 +1857,7 @@ Think So.
 [01:59:10] Art Bell:  
 My guest who was on had one, and I think he said it sold for around fifty bucks or Something. That's a lot different, isn't it? Fifty dollars.
 
-[01:59:20] Unknown Speaker 46:  
+[01:59:20] Unknown Speaker 19:  
 Oh
 
 [01:59:20] Caller 24:  
@@ -2082,19 +2082,19 @@ Well, I I agree with you. Thank you. I think that I think that Mr. Clinton is go
 [02:09:51] Caller 27:  
 Yeah, I've been listening to you for a while, and I'm surprised how rude you are to your callers and and your speech and how you talk to them. Just
 
-[02:10:00] Unknown Speaker 50:  
+[02:10:00] Unknown Speaker 20:  
 Goes to show what kind of a smoker face you really are.
 
 [02:10:03] Art Bell:  
 Who was I rude to? I guess he hung up. Cowardly. I don't think I was rude to anybody. I try not to be rude to people, and I don't know in what way I was rude. And you apparently were too cowardly to stick around and and and say how I was rude to people. You don't like me, so who cares? There's a lot of people that don't like me. You can't say what you feel and say what you really feel without having people dislike you. I also became comfortable with that years ago. So, hate me, sir. It's okay. I know you got to listen, though. You got to keep listening, don't you, to find out how much you really hate me, how much you really can't stand me, what my new level of rudeness in your way of thinking can be, what new low point can Art hit tonight. So you keep listening, don't you? You've got to listen. You're drawn to me like like iron filings to a magnet, aren't you? See, I've got you down. He's red faced now and kicking his radio. West of the Rockies, you're on the
 
-[02:11:13] Unknown Speaker 50:  
+[02:11:13] Unknown Speaker 20:  
 Air. Hey, Art, the Tyne's Italian. Well, that guy was totally wrong. I think you're the coolest person at this time slot and the best.
 
 [02:11:23] Art Bell:  
 Well, I try not to be
 
-[02:11:24] Unknown Speaker 50:  
+[02:11:24] Unknown Speaker 20:  
 Rude.
 
 Radio show on the whole world right now at this time, and I saw that debate tonight, and I just, you know, like you, I've been pretty much, you know, dissatisfied from last year when they were talking about putting Dolan there. I think, you know, so much for Dan Quayle. I thought Dan Quayle would, you know, he had problems in the past, but I think he would have done a lot better with Powell in there, him and Powell. But
@@ -2102,40 +2102,40 @@ Radio show on the whole world right now at this time, and I saw that debate toni
 [02:11:52] Art Bell:  
 Dan Quayle has matured a great deal.
 
-[02:11:55] Unknown Speaker 50:  
+[02:11:55] Unknown Speaker 20:  
 Yeah, I think he would have done really good, and not only that, Americans shouldn't be surprised that economy's doing really good and everything like that. That's
 
-[02:12:03] Unknown Speaker 51:  
+[02:12:03] Unknown Speaker 21:  
 Right.
 
-[02:12:03] Unknown Speaker 50:  
+[02:12:03] Unknown Speaker 20:  
 And usually you don't switch horses in the middle of a stream.
 
-[02:12:06] Unknown Speaker 51:  
+[02:12:06] Unknown Speaker 21:  
 No,
 
 [02:12:06] Art Bell:  
 You don't.
 
-[02:12:07] Unknown Speaker 50:  
+[02:12:07] Unknown Speaker 20:  
 But anyway, I got one prediction.
 
-[02:12:09] Unknown Speaker 51:  
+[02:12:09] Unknown Speaker 21:  
 All right.
 
-[02:12:10] Unknown Speaker 50:  
+[02:12:10] Unknown Speaker 20:  
 In the nineteen ninety, or when President does get in office, I believe we're going to have a bad war. I just feel there's a war around the corner in the next four years. So that's my prediction.
 
 [02:12:22] Art Bell:  
 Well, I hope you're wrong, but you
 
-[02:12:24] Unknown Speaker 50:  
+[02:12:24] Unknown Speaker 20:  
 Know, yeah, I hope so too.
 
 [02:12:25] Art Bell:  
 But you know, normally in America, you you can predict a war in the next four years and be pretty much right on.
 
-[02:12:30] Unknown Speaker 50:  
+[02:12:30] Unknown Speaker 20:  
 Yeah. All right. All right. You have a good night and do the good jobs. All
 
 [02:12:34] Art Bell:  
@@ -2192,7 +2192,7 @@ Right.
 [02:16:02] Caller 29 (the Shadow):  
 And so, to me, when I heard that, this only gave more proof to my own belief in creationism.
 
-[02:16:08] Unknown Speaker 54:  
+[02:16:08] Unknown Speaker 22:  
 Well,
 
 [02:16:08] Art Bell:  
@@ -2276,7 +2276,7 @@ Yeah, I've got. Stupid son. I got a Kenwood four fifty at home, and then a ICOM 
 [02:17:57] Art Bell:  
 Well, I say we all go out and chant at the sun.
 
-[02:18:01] Unknown Speaker 57:  
+[02:18:01] Unknown Speaker 23:  
 Oh,
 
 [02:18:03] Caller 30 (Dwight):  
@@ -2351,7 +2351,7 @@ Well, okay, I guess this says it pretty well, dear art. The national elections a
 [02:22:07] Caller 31 (Mike):  
 Hello,
 
-[02:22:07] Unknown Speaker 59:  
+[02:22:07] Unknown Speaker 24:  
 David. Hello, Art.
 
 [02:22:07] Art Bell:  
@@ -2471,7 +2471,7 @@ Sorry. Number one, always number one.
 [02:26:43] Caller 32:  
 And then I remembered something that my dad had told me about. Now they live back in Northern Indiana, and if there's ever an expert on fishing, it's my dad.
 
-[02:26:52] Unknown Speaker 61:  
+[02:26:52] Unknown Speaker 25:  
 Mm-hmm.
 
 [02:26:54] Caller 32:  
@@ -2714,7 +2714,7 @@ But when, yeah, later, when I finally got through again. But that's all I wanted
 [02:36:09] Art Bell:  
 Okay, well then, thanks for calling.
 
-[02:36:11] Unknown Speaker 66:  
+[02:36:11] Unknown Speaker 26:  
 Okay,
 
 [02:36:12] Caller 35 (Jeff):  
@@ -2798,7 +2798,7 @@ It's the revenge of the frogs.
 [02:39:35] Caller 37:  
 No, not the revenge of frogs. No, no, no,
 
-[02:39:38] Unknown Speaker 69:  
+[02:39:38] Unknown Speaker 27:  
 No, no.
 
 [02:39:38] Art Bell:  

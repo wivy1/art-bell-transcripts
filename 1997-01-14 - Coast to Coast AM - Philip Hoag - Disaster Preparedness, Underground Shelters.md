@@ -801,7 +801,7 @@ Okay.
 [01:16:12] Art Bell:  
 All right. Philip Hoag is my guest, and by now you ought to know what we're talking about: shelters from whatever nuclear devastation, chemical, biological, civil disturbance. Think any of that could happen? Impossible, you say? Well, have you got a spare tire? Would you come knocking at his door? We'll be right back.
 
-[01:16:42] Unknown Speaker 5:  
+[01:16:42] Unknown Speaker 4:  
 President Clinton announced a plan Tuesday for the federal takeover of much of the District of Columbia. U.S. News Conilon reports Washington D.C. has relinquished its dream of home rule. President Clinton has proposed a partial federal takeover of the District of Columbia, and Mayor Marion Barry says it's an acceptable plan. Under the 3.9-billion-dollar five-year plan, the U.S. government would take over a variety of services. They include care of the prisons, courts, and roads. The city would have to relinquish some of the home rule it gained from the Congress 20 years ago. Tommy Lohn, USA Radio News, Washington.
 
 [01:17:24] Art Bell:  
@@ -1440,7 +1440,7 @@ Thanks. Nice talking with you, Art.
 [01:56:23] Art Bell:  
 Philip Hoag. Thank you from Montana. There you go, folks. Do you feel sheltered? I'm Art Bell, and this is the American CBC Radio Network.
 
-[01:56:36] Unknown Speaker 6:  
+[01:56:36] Unknown Speaker 5:  
 The Food and Drug Administration approved 139 new drugs and biological products in 1996. That's a record increase of 63 percent over the year before. And FDA spokesman Donald McLearn attributes that increase to the hiring of more reviewers and not lower standards.
 
 [01:57:06] Donald McLearn:  
@@ -2351,13 +2351,13 @@ I was working in a restaurant that made hamburgers, and you could see all the ch
 [02:33:40] Art Bell:  
 Oh my God! All right, thank you very much for the call. Anybody who would fire somebody because a customer complained about the cook's skin deserves the biggest, fattest federal lawsuit that anybody can muster up. Unbelievable! This country is going to be torn apart by stupid, stupid, stupid prejudices. I'm Art Bell, and this is the American CBC Network.
 
-[02:34:11] Unknown Speaker 6:  
+[02:34:11] Unknown Speaker 5:  
 Groups of doctors and patients are suing Clinton administration officials for threatening a federal crackdown against doctors who recommend marijuana. At a conference Tuesday in Los Angeles, Dr. Marcus Conant says the government should not interfere with the doctor-patient.
 
 [02:34:25] Dr. Marcus Conant:  
 When a patient comes to a physician and you close that door and you start talking about things that are important to that patient. There is no place for the intrusion of government.
 
-[02:34:39] Unknown Speaker 6:  
+[02:34:39] Unknown Speaker 5:  
 The Clinton administration announced last month the doctors who prescribe or recommend marijuana will face loss of their federal authority to prescribe any drugs.
 
 [02:34:47] Unknown Speaker 2:  

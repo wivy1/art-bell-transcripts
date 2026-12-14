@@ -237,7 +237,7 @@ Tachyons. Okay. Uh, pardon my ignorance. What's a tachyon?
 [00:13:00] Steven Gibbs:  
 It's a it's a time particle. Is what it is. It's a particle that basically has multidimensional properties, which allows it to move through time.
 
-[00:13:16] Unknown Speaker 5:  
+[00:13:16] Unknown Speaker 4:  
 All right.
 
 [00:13:16] Steven Gibbs:  
@@ -288,7 +288,7 @@ It steps it up through the diode circuit, which is built inside of the circuit, 
 [00:16:06] Art Bell:  
 All right, again, I'm going to stop you. I'm going to stop you because I I really really really want to understand this. We're at the half hour break. Just just relax. When I come back, I'm going to ask you what frequency our souls operate at. You know, Kenneth. Hey, Kenneth, what is the frequency? I think that's the first thing we've got to know. Steven Gibbs is my guest. We're going to talk tonight about a time machine. We'll be right back.
 
-[00:16:35] Unknown Speaker 6:  
+[00:16:35] Unknown Speaker 5:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell. Now here again, Art Bell.
 
 [00:16:44] Art Bell:  
@@ -706,7 +706,7 @@ All right. Well, all right. Look, we will get to that. We're at the top of the h
 [00:35:48] Art Bell:  
 His name is Steven Gibbs. I'm Art Bell, and this is CBC.
 
-[00:35:56] Unknown Speaker 7:  
+[00:35:56] Unknown Speaker 6:  
 This is the CBC Radio Network.
 
 [00:35:59] Art Bell:  
@@ -1020,7 +1020,7 @@ Probably not, because I know right there that the guy probably wouldn't get resu
 [00:51:29] Art Bell:  
 All right, hold it right there. We'll be right back to you. Steve Gibbs is my guest. Stay right there.
 
-[00:51:45] Unknown Speaker 6:  
+[00:51:45] Unknown Speaker 5:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [00:51:52] Art Bell:  
@@ -1059,7 +1059,7 @@ That's for you. I I couldn't answer it, Steve. Why are you still here?
 [00:54:43] Steven Gibbs:  
 Well, that's because. not in any position to travel to any faraway period as yet, and not only that, it's not as simple as one might think in locating the right type of grid point. Well,
 
-[00:55:06] Unknown Speaker 9:  
+[00:55:06] Unknown Speaker 7:  
 Oh,
 
 [00:55:07] Art Bell:  
@@ -1448,16 +1448,16 @@ In case I get a lot of orders.
 [01:12:37] Art Bell:  
 Yeah. Oh, I understand. Well, you know, if you've only got three in stock now. on, Steven. Hold on, and just get get your address in mind. We'll do that when we come back and take phone calls. This is the American CBC network.
 
-[01:13:02] Unknown Speaker 10:  
+[01:13:02] Unknown Speaker 8:  
 The senior Democrat on the House Ethics Committee has turned over a tape of a controversial phone call made by House Speaker Newt Gingrich. A Florida couple says they made the tape and passed it on to Representative Jim McDermott. He's declined to comment on the matter, but Republicans aren't being so bashful.
 
 [01:13:19] Bill Paxon:  
 This is a crime. Forty million Americans rely on the cellular phone every day for business or personal affairs. We just can't have citizens or members of our government abusing that that
 
-[01:13:30] Unknown Speaker 10:  
+[01:13:30] Unknown Speaker 8:  
 New York Republican Bill Paxon. Others are calling for McDermott's resignation.
 
-[01:13:33] Unknown Speaker 7:  
+[01:13:33] Unknown Speaker 6:  
 This is the CBC Radio Network.
 
 [01:13:39] Art Bell:  
@@ -2025,7 +2025,7 @@ Given an opportunity, caller, would you travel, and if so, where?
 [01:38:43] Caller 6 (Dave):  
 Ah, you know, I I would like to travel. I believe that everything. I've done some theological studies, and and I do believe that the Earth is changing. I believe that if you did go to the future where they where no even the remote viewers haven't been able to see anything.
 
-[01:39:01] Unknown Speaker 12:  
+[01:39:01] Unknown Speaker 9:  
 Yep.
 
 [01:39:02] Caller 6 (Dave):  
@@ -2244,7 +2244,7 @@ Sure. Sounds great.
 [01:48:38] Art Bell:  
 All right, Steven Gibbs. Thank you, and good night. This is CBC.
 
-[01:48:44] Unknown Speaker 7:  
+[01:48:44] Unknown Speaker 6:  
 The CBC Radio Network.
 
 [01:48:47] Art Bell:  
@@ -2689,13 +2689,13 @@ Yeah, but I think he's a fascinating guy, and I hope you agree.
 [02:27:42] Art Bell:  
 All right. Well, you know me. I'll hey, I'll interview anybody who's interested, one way or the other. Anybody. I mean, why limit our universe, huh? It's strange out there, and strange is fun, and that's me. I'm Art Bell, and this is the American CBC Network.
 
-[02:28:05] Unknown Speaker 13:  
+[02:28:05] Unknown Speaker 10:  
 The Food and Drug Administration wants to take the popular allergy medicine Seldane off the market because of its potentially deadly side effects. Seldane can cause problems with liver disease or cause problems with patients taking certain antifungal agents or antibiotics. FDA spokesman Dr. Robert Temple says a new drug called Allegra provides all of the benefits of Seldane but without any of the risk when mixed with other medications.
 
 [02:28:30] Dr. Robert Temple:  
 The question no longer became should Seldane be available along with Claritin and along with the others. It should you continue to market Seldane when you can get 100 of the benefit from taking its active metabolite and reduce the risk to zero.
 
-[02:28:48] Unknown Speaker 7:  
+[02:28:48] Unknown Speaker 6:  
 This is the CBC Radio Network.
 
 [02:28:51] Art Bell:  
@@ -3233,7 +3233,7 @@ But
 [02:46:49] Art Bell:  
 I think I've proved my point. Well, I'll be right back. This is the American CBC Radio Network. Dave Butts.
 
-[02:46:58] Unknown Speaker 16:  
+[02:46:58] Unknown Speaker 11:  
 Now,
 
 [02:46:59] Art Bell:  
@@ -3425,7 +3425,7 @@ What does it do?
 [02:52:55] Caller 30:  
 It makes me want to go get three hundred and sixty dollars, jump in the car, and drive to Nebraska tomorrow.
 
-[02:53:00] Unknown Speaker 6:  
+[02:53:00] Unknown Speaker 5:  
 Ah.
 
 [02:53:00] Caller 30:  
