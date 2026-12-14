@@ -537,22 +537,22 @@ I want to talk to you, parents, because I'm a smoker. I'm 16, and I've been smok
 [01:07:16] Unknown Speaker 6:  
 A message from this station and the American Cancer Society. If you keep up with the country's leading financial publications, you've probably noticed these headlines: Term life insurance rates are ready to rise. Say farewell to level insurance premiums. Grab a good deal on term insurance while you can. In 1996, prices for level premium term policies could increase dramatically because of pending new regulations. The financial experts are urging everyone to act now to lock in the lowest possible rates. Fortunately, there's an organization called Best Quote that continually compares premiums from over 150 of the country's highest rated life insurance companies to determine the best values in term policies for the least amount of money. When you call their 24 hour toll free number, they'll mail you a free comparison of the five policies that represent their best value for you. Best Quote can save you up to 70 on your premiums. So get a jump on all the rate increases by calling Best Quote for your free comparison right now. Call one eight hundred three four one six six nine nine. That's one eight hundred three four one six six nine nine. Coverage is available in most states.
 
-[01:08:21] Unknown Speaker 7:  
-This is Danielle Lynn, host of A Word on Health. On my program, I interview the leading health authorities in America and offer free sample products each and every week. Listen for A Word on Health Saturday and Sundays right here on many of these PRN radio affiliates.
+[01:08:21] Danielle Lin:  
+This is Danielle Lin, host of A Word on Health. On my program, I interview the leading health authorities in America and offer free sample products each and every week. Listen for A Word on Health Saturday and Sundays right here on many of these PRN radio affiliates.
 
 [01:08:37] Unknown Speaker 6:  
-Every Saturday and Sunday morning at ten Pacific time, Danielle Lynn will educate you on a variety of health topics. Listen in on Talk Radio Network.
+Every Saturday and Sunday morning at ten Pacific time, Danielle Lin will educate you on a variety of health topics. Listen in on Talk Radio Network.
 
-[01:09:00] Unknown Speaker 8:  
+[01:09:00] Unknown Speaker 7:  
 We all know it's fun to rock and roll and party, but if you're going to drink, please don't drive. Plan ahead and choose a designated driver. Music lives, and so should you. Don't drink and drive. Have somebody else do the driving.
 
-[01:09:17] Unknown Speaker 9:  
+[01:09:17] Unknown Speaker 8:  
 Brought to you by this station and the National Association of Broadcasters.
 
 [01:09:23] Unknown Speaker 6:  
 You're listening to Coast to Coast AM here on Talk 102.
 
-[01:09:27] Unknown Speaker 10:  
+[01:09:27] Unknown Speaker 9:  
 This hour of Art Bell was recorded for rebroadcast at this time. Please do not call.
 
 [01:09:44] Ross Mitchell:  
@@ -946,7 +946,7 @@ In Boulder, Colorado.
 [01:48:22] Unknown Speaker 1:  
 All right.
 
-[01:48:22] Unknown Speaker 11:  
+[01:48:22] Unknown Speaker 10:  
 Hi,
 
 [01:48:23] Dannion Brinkley:  
@@ -1020,7 +1020,7 @@ Hello, Dannion. I really enjoyed watching your movie on TV.
 [01:55:41] Dannion Brinkley:  
 Thank you very very much. I thought Eric did a good job.
 
-[01:55:45] Unknown Speaker 12:  
+[01:55:45] Unknown Speaker 11:  
 Yeah.
 
 [01:55:46] Dannion Brinkley:  
