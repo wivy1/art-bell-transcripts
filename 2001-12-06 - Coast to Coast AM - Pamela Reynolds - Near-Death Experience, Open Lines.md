@@ -2885,7 +2885,7 @@ I'm sitting here trying to decide how to knock holes in it, but you know, she wa
 Did you, Pam? Did you discuss any of this soul business, or what you actually were when you were out of the body, with your doctor?
 
 [02:21:50] Pamela Reynolds:  
-Not greatly. I was, to tell you the truth, I treated it with a great deal of humor, assuming that everyone did that, and of course he knew all about it.
+Not at great length. I was, to tell you the truth, I treated it with a great deal of humor, assuming that everyone did that, and of course he knew all about it.
 
 [02:22:01] Caller 14 (Kathy):  
 Oh, he did.
