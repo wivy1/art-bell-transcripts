@@ -3397,7 +3397,7 @@ Wow.
 Okay.
 
 [03:20:08] Art Bell:  
-All right, thank you, Anne. At Mach 15.
+All right, thank you. And at Mach 15.
 
 [03:20:11] John Lear:  
 Yeah. People say Mach 7 or 8, but it's not. It's Mach-

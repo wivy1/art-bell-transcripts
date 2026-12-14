@@ -2052,25 +2052,25 @@ Oh, I don't. I but I believe in free trade, and I believe that this country was 
 [01:46:11] Art Bell:  
 Well, you are faithfully relaying Harry's ideology and the libertarian ideology, and I appreciate that, but I just do not agree with it in those two areas. Were it not for those two areas, I would be voting for Harry Brown. How's that? Those two areas, but they're real gotchas. I mean, they are non-trivial things. One, it is my feeling that freely available cheap drugs would ruin this nation, ruin it. I know what crack does. I know what heroin does. Freely available, it would be a nightmare. Completely open borders, a total nightmare. You've really got to do a little travel. Go to Mexico. Go to some Central American, South American countries, and look at the economic deprivation that is there. To completely throw our borders open with the economic disparity would be an absolute disaster. So in those two areas, I just cannot agree. West of the Rockies, you're on the air.
 
-[01:47:22] Caller 31:  
+[01:47:22] Caller 31 (Charlie):  
 Yeah, Charlie, mad as hell, liberal.
 
 [01:47:26] Art Bell:  
 Are you angry, Charlie? What are you angry about?
 
-[01:47:28] Caller 31:  
+[01:47:28] Caller 31 (Charlie):  
 About this garbage that the Republicans are putting out about Martin Luther King, probably one of the greatest liberals who ever exist. And let me say that word again. No, what
 
 [01:47:37] Art Bell:  
 Have they said about Martin Luther King, Charlie?
 
-[01:47:39] Caller 31:  
+[01:47:39] Caller 31 (Charlie):  
 Liberal. The word is liberal. You got this jerk, Rush Limbaugh, saying that Martin Luther King wouldn't have voted for Bill Clinton had he been alive today. That's a bunch of crap, and and he knows it. Now, and the thing about it, you know, it would be they're commercial. That that thank God that these TV shows are and these TV stations are not showing in the state of California, that that basically put down protecting individuals of black people's rights. But I think the whole thing thing of it is this: let's say that the Democrats had put out a commercial using Ronald Reagan, who unfortunately is out of it right now. But let's say they put out a commercial where Ronald Reagan made the statement that he believes in protecting individuals' rights and that people ought to be judged as human beings, and they used it. They say in a commercial that defended gays in the military and said, " Well, this, you know, Ronald Reagan was for gays in the military. They'd be up in arms about that."
 
 [01:48:42] Art Bell:  
 Charlie, we're out of break. You want to hold on?
 
-[01:48:44] Caller 31:  
+[01:48:44] Caller 31 (Charlie):  
 Yeah, I'll hold hold on.
 
 [01:48:45] Art Bell:  
@@ -2079,37 +2079,37 @@ All right, it's Charlie hanging, twisting slowly in the breeze, and he will be b
 [01:50:22] Art Bell:  
 And now, rising somewhat less than gracefully from the green, slimy political cesspool, here's Charlie.
 
-[01:50:33] Caller 31:  
+[01:50:33] Caller 31 (Charlie):  
 Well, you know, unfortunately, Proposition 209, which people who don't live in California is an attack on affirmative action, will probably pass in this state. But all I can say is, you know, they should not use Martin Luther King in these commercials. Where the hell were these conservatives in 1968 when Martin Luther King were alive? Yeah, jerks like like Robert Dirksen who were saying that oh, just a guy who owns a hotel, he should be, you know, if he doesn't want to let black people into his hotel, well, he's got a right. You know, there's nothing the government can do about it. That's where the conservatives were then. Charlie,
 
 [01:51:06] Art Bell:  
 Yeah, I've not yet seen this commercial, and you say there is a commercial running suggesting that that if Martin Luther King were alive today, he would not vote for Bill Clinton. Is that correct?
 
-[01:51:19] Caller 31:  
+[01:51:19] Caller 31 (Charlie):  
 The commercial, it's his. Well, it's his " I Have a Dream" speech.
 
 [01:51:22] Art Bell:  
 Yeah,
 
-[01:51:23] Caller 31:  
+[01:51:23] Caller 31 (Charlie):  
 And what is that? I have a dream speech, and then they make the conclusion that well, therefore, you know, you shouldn't use affirmative action because that's racist against white people, which which it's not. But you know, it goes to show you how low and despicable and disgusting the conservative extremists get with their stupid commercials, you know.
 
 [01:51:46] Art Bell:  
 But but aren't aren't quotas equally on the other side as disgusting and disruptive socially?
 
-[01:51:52] Caller 31:  
+[01:51:52] Caller 31 (Charlie):  
 Well, I think the thing. But unfortunately, the thing is.
 
 [01:51:55] Art Bell:  
 Well, now answer that, Charlie. I mean, answer that.
 
-[01:51:58] Caller 31:  
+[01:51:58] Caller 31 (Charlie):  
 No, they're not because unfortunately we still live in a racist society. And either society is racist or it's not. And ours is still racist, not as racist as it was, obviously, in 1965.
 
 [01:52:09] Art Bell:  
 Well, that might be debatable. I don't look at Saint Petersburg this morning.
 
-[01:52:13] Caller 31:  
+[01:52:13] Caller 31 (Charlie):  
 But certain certainly, and there's there's a black lady out with a book where she could, and she owned a one of those office supply companies, and she had to actually get a white guy to go around to different companies to to get her to get to get them to loan her money. It goes to show you that that element is still there.
 
 [01:52:33] Art Bell:  
