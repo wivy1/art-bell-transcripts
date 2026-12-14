@@ -3837,13 +3837,13 @@ Oh yes.
 That is a beautiful place to be.
 
 [03:03:53] Art Bell:  
-But I am not. That doesn't qualify me. I believe me. I'm Holly.
+But I am not. That doesn't qualify me. I believe me. I'm haole.
 
 [03:03:56] Caller 51:  
 Oh.
 
 [03:03:56] Art Bell:  
-I'm Holly.
+I'm haole.
 
 [03:03:57] Caller 51:  
 Why did you bring your wife to the desert? She's got allergies or asthma, doesn't she?

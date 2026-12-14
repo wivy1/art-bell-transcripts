@@ -772,7 +772,7 @@ Well, I appreciate you're doing that, and you haven't heard about this Walmart r
 Well, I've been hearing a little,
 
 [01:03:12] Art Bell:  
-A little, yeah. Okay, well then there you are. It's getting around. All right, thank you very, very much for the call, and please call again. I am now informed by the evil Roland that I said it wrong. That KABC will indeed be playing us all day long, but actually this is better because you know who the heck gets up at six a.m. on Thanksgiving anyway? It'll be from nine a.m. to nine p.m. on Thanksgiving, and then of course we'll have a repeat beginning at then, so actually it's longer than that, right? If it's nine in the morning till nine at night, well, there might be an hour in between. Then there'll be another show. Anyway, that's what it says: nine in the morning till nine at night. Michael, hello. I'm Skype. Hello,
+A little, yeah. Okay, well then there you are. It's getting around. All right, thank you very, very much for the call, and please call again. I am now informed by the evil Roland that I said it wrong. That KABC will indeed be playing us all day long, but actually this is better because you know who the heck gets up at six a.m. on Thanksgiving anyway? It'll be from nine a.m. to nine p.m. on Thanksgiving, and then of course we'll have a repeat beginning at then, so actually it's longer than that, right? If it's nine in the morning till nine at night, well, there might be an hour in between. Then there'll be another show. Anyway, that's what it says: nine in the morning till nine at night. Michael, hello. On Skype. Hello,
 
 [01:04:11] Caller 11 (Michael):  
 Art.

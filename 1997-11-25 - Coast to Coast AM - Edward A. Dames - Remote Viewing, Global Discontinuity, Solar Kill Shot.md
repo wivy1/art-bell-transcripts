@@ -398,7 +398,7 @@ And one more thing about the Pfiesteria, it's in the Northern Sea now.
 Yeah, that's right. They have detected Pfiesteria in the North Sea. Want something to worry about? Worry about that. On the international line, you're on the air. Good morning.
 
 [00:35:04] Caller 7 (Roman):  
-Yes, I'm Roman Franzankler, British Columbia.
+Yes, I'm Roman from Vancouver, British Columbia.
 
 [00:35:07] Art Bell:  
 Hello there.

@@ -653,7 +653,7 @@ It's already named. I forget forget the name of it. It starts with an A somethin
 Oh darn! All right, a missed opportunity, no doubt. All right, thank you very much. Wildcard line, you're on the air with John Hogue. Hi.
 
 [01:14:11] Caller 8 (Terry):  
-Yeah, it's Terry Carriere. Just curious, Earlier, your guest mentioning some of the modern day prophets.
+Yeah, it's Terry from Calgary. Just curious, Earlier, your guest mentioning some of the modern day prophets.
 
 [01:14:18] Art Bell:  
 Yes, you're Calgary, Alberta.
