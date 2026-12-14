@@ -465,10 +465,9 @@ Goodbye, Crystal. Bye-bye. Anybody else know the girl I'm talking about in that 
 [01:06:30] Art Bell:  
 You know, here is the fax that I would have read. Actually, it's pretty good fax. It's from Jack of California, but Jack made a big mistake. He wrote at the end of the fax, " You can't deny this truth, and don't dare read this on the air." Jack. I don't rise to that bait anymore. You know what I do with faxes that say you won't dare read this on the air.
 
-[01:06:54] Unknown Speaker 3:  
+[01:06:54] Art Bell:  
 That's
 
-[01:06:54] Art Bell:  
 What I do with them. I don't rise to that bait anymore. So those of you who want me to read a fax on the air, don't write down in the end. You won't dare read this on the air because you're right. I won't. Has nothing to do with a dare. It has to do with no longer rising to the bait. Art, good taste. You, me, and a friend were discussing how much we would switch. How we would switch to MCI in a heartbeat. That's it. MCI. That's got the girl. If they just had her call us personally. Smiles. Shidoshia from Omaha, Nebraska.
 
 And Art Bell, I agree that no one in the Republican Party has caught fire. Consider that such is the case with most of talk radio being conservative, with day-to-day bashing of Clinton. Yeah, I know. Yet at this time, he is enjoying very strong popularity. Does this mean that talk radio has no influence, or does it mean the voters are more liberal than conservative? I don't believe Clinton can beat the polls in ' 96. As a matter of fact, by ' 96, I believe the Republicans will be voted out of office in great numbers. I do believe the Christian Right will have moved into a third party. Perhaps it will be United We Stand. I agree with you on China. They will walk through Japan and have a great impact on the Western world by the year 2000. From Ramon, it is true. They will. Nothing is going to stop it. The world might be able to slow it down a little bit by not dealing with China, but in the end, China is going to do what China is going to do. And you know, if you doubt that, go take a visit, go take a look, and it'll it'll it'll be a revelation for you. Believe me.
@@ -478,10 +477,10 @@ Dear Art, with the revelation of the Fuhrman tapes, the Simpson trial will fail.
 [01:12:53] Art Bell:  
 First time caller line, you're on the air.
 
-[01:12:55] Unknown Speaker 4:  
+[01:12:55] Unknown Speaker 3:  
 Hi.
 
-[01:12:57] Unknown Speaker 5:  
+[01:12:57] Unknown Speaker 4:  
 Hi.
 
 [01:12:57] Art Bell:  
@@ -2255,7 +2254,7 @@ Of course.
 [02:30:08] Caller 33:  
 Okay, they're running a trip over here to Roswell on the ninth of September.
 
-[02:30:15] Unknown Speaker 6:  
+[02:30:15] Unknown Speaker 5:  
 To Roswell.
 
 [02:30:17] Art Bell:  
@@ -2624,7 +2623,7 @@ Exactly.
 [02:46:52] Art Bell:  
 Yeah.
 
-[02:46:53] Unknown Speaker 7:  
+[02:46:53] Unknown Speaker 6:  
 All
 
 [02:46:54] Art Bell:  
