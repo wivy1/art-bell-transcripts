@@ -1266,22 +1266,13 @@ Hey, just wanted to comment on the fires in California.
 Yes.
 
 [00:56:39] Caller 17 (Sean):  
-I think it's a pretty bad thing that's going on. I
-
-[00:56:45] Art Bell:  
-Used to
-
-[00:56:45] Caller 17 (Sean):  
-Live out there. It's horrible. I live in Oklahoma and just wondered how my buddies up in Fallbrook are doing. We say call in and let me know. And got a couple friends out there in San Marcos too.
+I think it's a pretty bad thing that's going on. I used to live out there. It's horrible. I live in Oklahoma and just wondered how my buddies up in Fallbrook are doing. We say call in and let me know. And got a couple friends out there in San Marcos too.
 
 [00:56:56] Art Bell:  
 Is that where you are now?
 
-[00:56:57] Unknown Speaker 4:  
-No,
-
 [00:56:57] Caller 17 (Sean):  
-I'm out here in Oklahoma. Oh, Sean, they'll know who know who I am. I'll just want to say that and have him call in.
+No, I'm out here in Oklahoma. Oh, Sean, they'll know who know who I am. I'll just want to say that and have him call in.
 
 [00:57:04] Art Bell:  
 Okay, Sean. Thank you. San Marcos is in pretty rough shape, actually, and the fires continue. Last I've heard, about ten percent containment. It's all going to depend on the wind, and thankfully, it has let up some. West of the Rockies, you're on the air.
@@ -1466,7 +1457,7 @@ Yes, he has.
 [01:03:28] Caller 20 (Ed):  
 And, you know, I mean, what else can you say? What what what what else does a president make?
 
-[01:03:36] Unknown Speaker 5:  
+[01:03:36] Unknown Speaker 4:  
 Okay.
 
 [01:03:37] Art Bell:  
@@ -1652,7 +1643,7 @@ That is our best hope.
 [01:10:51] Caller 23 (Brett):  
 Right, right. Another thing I wanted to cover with you real quick is Robert Morning's guy. He he now has a program on shortwave, and I thought maybe some of your listeners would be interested in knowing about it.
 
-[01:11:05] Unknown Speaker 6:  
+[01:11:05] Unknown Speaker 5:  
 Sure.
 
 [01:11:06] Caller 23 (Brett):  
@@ -1697,7 +1688,7 @@ I wonder why your buddy Ross Perot didn't come on the air with you like you aske
 [01:13:00] Art Bell:  
 Well, I issued in the last election, sir, an invitation to Ross Perot.
 
-[01:13:06] Unknown Speaker 7:  
+[01:13:06] Unknown Speaker 6:  
 Uh huh.
 
 [01:13:06] Art Bell:  
@@ -1907,13 +1898,13 @@ Will.
 [01:20:37] Art Bell:  
 All right. Take care. Thank you. Pacifier.
 
-[01:20:39] Unknown Speaker 8:  
+[01:20:39] Unknown Speaker 7:  
 All
 
 [01:20:40] Art Bell:  
 Right. We'll be right back.
 
-[01:20:59] Unknown Speaker 9:  
+[01:20:59] Unknown Speaker 8:  
 You're
 
 [01:21:30] Art Bell:  
@@ -2108,7 +2099,7 @@ Yes, sir. I
 [01:31:26] Caller 29 (Kevin):  
 Understand that you've been looking for a witch to interview.
 
-[01:31:29] Unknown Speaker 10:  
+[01:31:29] Unknown Speaker 9:  
 Oh
 
 [01:31:29] Art Bell:  
@@ -2291,25 +2282,25 @@ And you know where Point Conception
 [01:35:38] Art Bell:  
 Is? Sure.
 
-[01:35:39] Unknown Speaker 11:  
+[01:35:39] Caller 31 (Alan):  
 Okay, Point Conception is is called the Western Gate. It's the departing place for souls.
 
 [01:35:46] Art Bell:  
 It is.
 
-[01:35:47] Unknown Speaker 11:  
+[01:35:47] Caller 31 (Alan):  
 Mhm.
 
 [01:35:48] Art Bell:  
 Wow.
 
-[01:35:48] Unknown Speaker 11:  
+[01:35:48] Caller 31 (Alan):  
 And when I heard about that crop circle, I just said, " Oh, geez, I wonder what it looks like." And then you guys described it a little bit, and I said, " Ah, sounds like the cave paintings." Yep. And I I just, yeah, it's getting close. Another thing I thought about was with the crop circles. You know, what's going to happen when when I live in an Oregon now? You know, we got all these trees up here. What happens when you get a crop circle made out of trees?
 
 [01:36:16] Art Bell:  
 You know. you would. I guess you'd be able to see that from the aircraft. I
 
-[01:36:19] Unknown Speaker 11:  
+[01:36:19] Unknown Speaker 10:  
 Think that might catch somebody's attention. Yeah.
 
 [01:36:21] Art Bell:  
@@ -2459,7 +2450,7 @@ No wonder comments bouncing off the walls. I'll
 [01:40:27] Art Bell:  
 Talk to you later. All right. Bye. Take care. I will count the clocks this time, and I'll let you know. There's clocks and everything. See, I like electronic gizmos, and they are all over my house. And each one has a clock. Believe me, each one has a clock. Radios everywhere. They all have clocks. Ham radios, they have clocks. VCRs have clocks. Televisions have clocks.
 
-[01:40:49] Unknown Speaker 12:  
+[01:40:49] Unknown Speaker 11:  
 Clocks,
 
 [01:40:50] Art Bell:  
@@ -2603,7 +2594,7 @@ Malachi Martin.
 [01:46:25] Caller 34:  
 Yeah, that was very, very chilling and very fascinating. I think he was right on about a lot of stuff. When you asked him about the Antichrist and all that, that was really my radio started fading really bad in and out when he started answering that question, started banging on my radio and everything.
 
-[01:46:43] Unknown Speaker 13:  
+[01:46:43] Unknown Speaker 12:  
 Really?
 
 [01:46:43] Caller 34:  
@@ -2674,7 +2665,7 @@ Charlie, liberal in California.
 [01:49:10] Art Bell:  
 Well,
 
-[01:49:11] Unknown Speaker 14:  
+[01:49:11] Unknown Speaker 13:  
 Well, well. Well,
 
 [01:49:12] Caller 36:  
@@ -2716,7 +2707,7 @@ He is. He is ruthless. You're right. He's
 [01:51:21] Caller 36:  
 Absolutely ruthless.
 
-[01:51:22] Unknown Speaker 15:  
+[01:51:22] Unknown Speaker 14:  
 Yes,
 
 [01:51:23] Art Bell:  
@@ -2797,7 +2788,7 @@ I don't know. That's why I would like. Now, when you first came on this radio st
 [01:56:55] Art Bell:  
 Haven't changed my mind at all. I had Roy several times, as you know.
 
-[01:56:59] Unknown Speaker 16:  
+[01:56:59] Unknown Speaker 15:  
 Oh,
 
 [01:56:59] Caller 37:  
@@ -2941,7 +2932,7 @@ And then to have somebody of the the church on who I just it stopped me cold, an
 [02:00:28] Caller 38 (Mike):  
 Well, I tell you what, Art. Hey, I've turned fifty years old August first, and I don't know whether this comes with getting older or what, but I know that something has changed in my life just in the last four or five years. I think when you get older, you get more spiritual.
 
-[02:00:41] Unknown Speaker 17:  
+[02:00:41] Unknown Speaker 16:  
 Mm-hmm.
 
 [02:00:42] Caller 38 (Mike):  
@@ -3175,7 +3166,7 @@ Oh no kidding! Yeah, it was just unbelievable. Do you remember the airplane that
 [02:10:13] Art Bell:  
 I'm sorry, I don't know.
 
-[02:10:14] Unknown Speaker 18:  
+[02:10:14] Unknown Speaker 17:  
 You don't?
 
 [02:10:15] Caller 40:  
@@ -3529,7 +3520,7 @@ Yes, I got a comment about that smoky thing in Maryland.
 [02:25:00] Art Bell:  
 Yes.
 
-[02:25:02] Unknown Speaker 19:  
+[02:25:02] Unknown Speaker 18:  
 What
 
 [02:25:03] Caller 46:  

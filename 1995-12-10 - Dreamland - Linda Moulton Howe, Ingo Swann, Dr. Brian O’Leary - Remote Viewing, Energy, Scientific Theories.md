@@ -19,8 +19,17 @@ Just that remote viewing is only 15% reliable. I see only plus media this past w
 [00:01:59] Ingo Swann:  
 Nobody knows the real story of remote viewing. The media has no idea what remote viewing is. The American public certainly has no idea, and so they're all getting off on this. Haha! Look at the government spending, wasting money on psychic research. Well, it wasn't psychic research. It was threat analysis of this kind of stuff by the Soviet Union. And if it was imperative at the time, then that threat analysis would be undertaken. Everybody improved it from Congress. sixty-five percent accuracy. Oh yeah. We wouldn't have been a business without. Yes, we had to become competitive or compatible, at least, with these other conventional forms of intelligence gathering, or we wouldn't have had a penny more.
 
-[00:03:05] Unknown Speaker 1:  
-And if you could be that reliable, then why would there be at this point in the fall of 1995 the kind of release from the Central Intelligence Agency that has just come out that questions this and says it's only 15% reliable? I don't know. I don't know. I can't, you know, nobody understands the work of the CIA. Do you? No. No, I don't think anybody does. And I think that the CIA might not understand their workings a lot of the time, too. I don't know. But I was completely stunned when I was sent a copy of that release. And I think every other person that was involved with the project, you know, there were easily over 500 to 1,000 people. That's totally flippant, too. So I don't know. I mean, I've never been able to answer all the questions, and I certainly can't answer that. But I think that the real reason will surface here one of these days. But in this case, some of the documents from 73, 74, and 75 have been declassified. And these are some of the eight martini things that Norm personally referred to on the Nightline program.
+[00:03:05] Linda Moulton Howe:  
+And if you could be that reliable, then why would there be at this point in the fall of 1995 the kind of release from the Central Intelligence Agency that has just come out that questions this and says it's only 15% reliable?
+
+[00:03:22] Ingo Swann:  
+I don't know. I don't know. I can't, you know, nobody understands the work of the CIA. Do you?
+
+[00:03:31] Linda Moulton Howe:  
+No.
+
+[00:03:32] Ingo Swann:  
+No, I don't think anybody does. And I think that the CIA might not understand their workings a lot of the time, too. I don't know. But I was completely stunned when I was sent a copy of that release. And I think every other person that was involved with the project, you know, there were easily over 500 to 1,000 people. That's totally flippant, too. So I don't know. I mean, I've never been able to answer all the questions, and I certainly can't answer that. But I think that the real reason will surface here one of these days. But in this case, some of the documents from 73, 74, and 75 have been declassified. And these are some of the eight martini things that Norm personally referred to on the Nightline program.
 
 [00:04:25] Linda Moulton Howe:  
 Well, could you explain for our Dreamland audience what the eight martini is?
@@ -57,7 +66,7 @@ I don't know how they protested. The phone call, the fish board was lighting up.
 [00:07:27] Ingo Swann:  
 Well, I mean, you know, if you look at it, you can say 65% very easily, and more, actually. And this is before our project got classified even. That's been popping up in the public domain. So that was the first one that really blew us away, not only because of the remote viewing and the quality of it, but because of the repercussions and the impact it caused. That you were that accurate that two foreign nations would actually respond to Washington. That was a spontaneous thing. You can call that spontaneous RV. It was definitely 65% or more efficient. And do you know what the result was? What? We got offered more money.
 
-[00:08:15] Unknown Speaker 2:  
+[00:08:15] Unknown Speaker 1:  
 Right. Right. Okay, that's the bottom line, right? And it kept going on like that for at least 20 years. And it kept going on like that for, well, for 18 years that I know of, actually. Well, isn't there a point where you were remote viewing at least one Soviet submarine and saw something that was like a disk behind it? Yes. That was so top secret that one. And Howard Blum put it in his book out there. Right. And I think out of all of it, it just blew me away. Because I know what the tickets were on that one, you know. Yeah.
 
 [00:08:55] Linda Moulton Howe:  
@@ -66,13 +75,13 @@ Well, did you personally, I mean, do you feel at this day it was a UFO behind a 
 [00:08:59] Ingo Swann:  
 Well, if you read Howard Blum's book, you'll see the whole thing. He got it all right, except that the table was round and not square. And there was all sorts of brass sitting there, and Puthoff was on my left, and this military sergeant general was on my right, and I was hunching away. They gave me the cordon, and I was hunching away. This was one of these big test things that went on, you know, with witnesses. And the room was filled. And so I was doing my remote viewing, you know, through the booth.
 
-[00:09:32] Unknown Speaker 3:  
+[00:09:32] Unknown Speaker 2:  
 Right.
 
 [00:09:32] Ingo Swann:  
 And on the... Taylor passed something and I stopped it in my tracks, and I looked at that, and oh my God! So I whispered over in Hal's ear, and I said, Hal, I don't know what to do. I think this submarine shot down a UFO, or a UFO fired on him. What shall I do? And poor Puthoff went as pale as an egg, you know. And he looked at me, and he said, whispered back, he said, Oh Christ, Ingo, it's your show. You do what you think you should do. So I just simply sketched out this picture of the UFO, and there's this guy sitting on my right, and he grabbed that from me and he said, what's that written for? And I said, sir, I think it's rather obvious what that is. And he took that paper and he stood up and when he stood up, everybody else stood up except me and Puthoff. And they walked out of the room, all of them. So Puthoff and I went back to the hotel and I said, "Oh Christ, we've blown the program." So we went out and got drunk on margaritas and stuff like that, but back there, it's all right. So two days later, Puthoff got a call. The call said, okay, how much money do you want?
 
-[00:10:42] Unknown Speaker 3:  
+[00:10:42] Unknown Speaker 2:  
 Wow.
 
 [00:10:43] Linda Moulton Howe:  
@@ -87,7 +96,7 @@ And you encountered the disks and and into this issue of a non-human intelligenc
 [00:11:07] Ingo Swann:  
 Well, this complicates this particular issue. I'll only say that I know we are not alone.
 
-[00:11:14] Unknown Speaker 3:  
+[00:11:14] Unknown Speaker 2:  
 Right.
 
 [00:11:15] Linda Moulton Howe:  
@@ -204,40 +213,7 @@ So at that time, given my worldview at the time, my perspectives, I well, at fir
 Are you at all privy, by the way, to any of the results you obtained in that area? I've always been very interested in psychokinesis.
 
 [00:20:02] Dr. Brian O'Leary:  
-Oh
-
-[00:20:03] Dr. Brian O'Leary:  
-Yes, yes, and in fact, you know, that's another thing in your introduction. I want to elaborate on
-
-[00:20:08] Art Bell:  
-A
-
-[00:20:08] Dr. Brian O'Leary:  
-Little bit
-
-[00:20:09] Art Bell:  
-Is
-
-[00:20:09] Dr. Brian O'Leary:  
-Is that I've done
-
-[00:20:10] Art Bell:  
-A
-
-[00:20:10] Dr. Brian O'Leary:  
-Trilogy of books, and I call
-
-[00:20:12] Art Bell:  
-It
-
-[00:20:12] Dr. Brian O'Leary:  
-My New Science trilogy. And
-
-[00:20:14] Art Bell:  
-The
-
-[00:20:14] Dr. Brian O'Leary:  
-Middle book is called The Second Coming of Science, and I devote a whole chapter to the landmark research of Robert John and that's L J H N. Robert John and and Brenda Dunn and their colleagues at Princeton University, and their work basically, well, it started as building up a database on people's influences on random event generators. And these are electronic boxes that spit out binary numbers, zeros and ones, and and and they're designed to run randomly. The zeros and ones are generated like about a hundred per second randomly, and then an operator goes into the laboratory and attempts to influence the results one way or the other. And these are a number of different controlled trials where they would get results, and what they found was that virtually everybody that went into the laboratory, you don't have to be an Ingo Swann to do it. It's you and me and anybody else can actually
+Oh yes, yes, and in fact, you know, that's another thing in your introduction. I want to elaborate on a little bit is is that I've done a trilogy of books, and I call it my New Science trilogy. And the middle book is called The Second Coming of Science, and I devote a whole chapter to the landmark research of Robert John and that's L J H N. Robert John and and Brenda Dunn and their colleagues at Princeton University, and their work basically, well, it started as building up a database on people's influences on random event generators. And these are electronic boxes that spit out binary numbers, zeros and ones, and and and they're designed to run randomly. The zeros and ones are generated like about a hundred per second randomly, and then an operator goes into the laboratory and attempts to influence the results one way or the other. And these are a number of different controlled trials where they would get results, and what they found was that virtually everybody that went into the laboratory, you don't have to be an Ingo Swann to do it. It's you and me and anybody else can actually
 
 [00:21:09] Art Bell:  
 Influence the
@@ -464,7 +440,7 @@ Right. Well, then let's let us skip then quickly to the moon. He has said has ph
 [00:40:28] Dr. Brian O'Leary:  
 Photographs. They're very controversial. There are some folks that definitely defend that point of view, and there are some others that don't. And so I think the jury is still out on that, just like the alien autopsy footage. Allegations like that, I think, take years of in-depth work. And fortunately, in the case of Mars, that has already been done, thanks to Stan McDaniel and also Dick Hoagland and Mark Carlato and a number of other investigators. All of us worked together for a number of years to come up with the findings we did come up with, and they're all reported in my books, by the way, as well.
 
-[00:41:02] Unknown Speaker 4:  
+[00:41:02] Unknown Speaker 3:  
 So.
 
 [00:41:03] Art Bell:  
@@ -671,16 +647,16 @@ Yeah, it's a regulation under a limited set of circumstances. It's a limiting ca
 [01:05:09] Art Bell:  
 There's a good parallel. That's a very good parallel. Doctors, stand by. We're at the top of the hour. Relax. You've got about seven minutes. My guest is Doctor Brian O'Leary from an area near Greenland. This is Greenland.
 
-[01:05:25] Unknown Speaker 5:  
+[01:05:25] Unknown Speaker 4:  
 Any numbers for so I can learn more about the capabilities? I'm sorry, I didn't catch your
 
-[01:05:33] Unknown Speaker 6:  
+[01:05:33] Unknown Speaker 5:  
 Question.
 
 [01:05:33] Art Bell:  
 I think he's asking about remote viewing. Is that correct?
 
-[01:05:37] Unknown Speaker 5:  
+[01:05:37] Unknown Speaker 4:  
 Yeah.
 
 [01:05:38] Art Bell:  
@@ -689,25 +665,25 @@ Yeah, he's wondering if you've got any information or contact numbers.
 [01:05:41] Dr. Brian O'Leary:  
 Off the cuff, no. My books do go into it, and I do have a bibliography and a set of references in all of my books, my trilogy of books, and I do talk about remote viewing in there. Besides that, I think that I would check in with people like Ingo Swann.
 
-[01:05:58] Unknown Speaker 5:  
+[01:05:58] Unknown Speaker 4:  
 Okay.
 
 [01:05:59] Art Bell:  
 All right. Your
 
-[01:06:00] Unknown Speaker 5:  
+[01:06:00] Unknown Speaker 4:  
 Second. One more question, if it's okay.
 
 [01:06:03] Art Bell:  
 Yeah, go ahead. Okay. And
 
-[01:06:03] Unknown Speaker 5:  
+[01:06:03] Unknown Speaker 4:  
 I listen to your program a lot. First of all, you got excellent taste in music. And a couple years ago, maybe about ten years ago, I I wrote a letter to NASA telling them that I have discovered a solar system, and between the Milky Way and Andromeda, and I told them what was there, how many planets were in that solar system, and five years later, that they write to me and tell me that they have found them.
 
 [01:06:39] Art Bell:  
 Huh.
 
-[01:06:40] Unknown Speaker 5:  
+[01:06:40] Unknown Speaker 4:  
 But my thing, what I got from my school was they were pretty upset with me because I went without their permission to write these letters. All
 
 [01:06:52] Art Bell:  
@@ -809,7 +785,7 @@ And of course, the the whole Eastern Bloc of UFO researchers went over there to 
 [01:14:50] Dr. Brian O'Leary:  
 Yeah, that's that's a very good point, and I noticed that in the news clipping. And indeed, yes, the the Eastern Bloc countries have have been doing research on these kinds of things for a lot longer. On the other hand, there's so much leapfrogging going on in research in general in the areas of consciousness, not not only remote viewing, but but things like oh, the the power of prayer or of being able to being able to amplify mind over matter effects such as the Bob John discovered at Princeton to be much larger. There was a group called Bendrift that came up with some results that were very great. Let me in other words, the ultimate technology from all of this is being able to create our own material reality. Now, Doctor,
 
-[01:15:37] Unknown Speaker 7:  
+[01:15:37] Unknown Speaker 6:  
 Right?
 
 [01:15:37] Art Bell:  
@@ -896,7 +872,7 @@ Boy!
 [01:20:20] Art Bell:  
 Oh, is that ever a good idea? We're at the bottom of the hour, so hang tight. We'll come back and talk about exactly that. My guest is Dr. Brian O'Leary, astronaut scientist. He'll be back with this. At least you mentioned Buzz Aldrin. You got to speak to some astronauts. You were at least within the program. There must have been a time when you guys went out and had a few martinis, if not eight. And was there ever a time that one of them, who had been there, told you anything about seeing things that they would not otherwise talk about? are you there? Oh, the doctor seems not to be there. Well, it's an interesting point to have lost him, isn't it? Doctor, are you there? Well, as usual, it looks like we've lost the doctor. So we're going to have to try to get him back on the line. Be patient, everybody. This is a fairly normal occurrence. Every now and then, the phone company simply dumps us, and I don't know what causes that. I have no way of knowing what causes that, but we'll try to get him back. Usually, it's when we're ready to talk about something very critical like this. Makes one
 
-[01:21:44] Unknown Speaker 8:  
+[01:21:44] Unknown Speaker 7:  
 A
 
 [01:21:44] Art Bell:  
@@ -908,7 +884,7 @@ Yes, I am. All right. I'm glad to be back.
 [01:22:14] Art Bell:  
 Yeah, I'm glad to. All right. I listen. Before we get back into where you were headed, you were in the Apollo program, so there had to have been times when you and Buzz Aldrin, or you and any other astronaut who did make it into space. Got sit down and have a few martinis or ten together. Did they ever?
 
-[01:22:36] Unknown Speaker 9:  
+[01:22:36] Unknown Speaker 8:  
 Well,
 
 [01:22:37] Dr. Brian O'Leary:  
@@ -938,7 +914,7 @@ Can you
 [01:24:34] Dr. Brian O'Leary:  
 Actually have some actual devices
 
-[01:24:36] Unknown Speaker 3:  
+[01:24:36] Unknown Speaker 2:  
 Demonstrated
 
 [01:24:37] Dr. Brian O'Leary:  
