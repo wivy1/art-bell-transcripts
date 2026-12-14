@@ -659,7 +659,7 @@ Well, I did this because these barriers play with people's minds. And when you p
 Okay, we'll play with my mind.
 
 [01:10:02] David Livingston:  
-So, for one thing, NASA would make a com. Goldin would make a speech about financing reusable launch vehicles and new space vehicle technology, and he would base it on the problems that Lockheed was having with the X-33 and the VentureStar. So, this was a vehicle that probably was destined never to fly to begin with. They almost a billion dollars put into it. They could never make anything work. Lockheed's chairman in 1999, Peter Teets, made statements that Lockheed was through putting their own money into the project. If NASA wanted it, they were going to have to put their money into it. And Goldin made statements, and if you want, I can find the quote and read it to you. But essentially, he said Wall Street won't finance these vehicles. They won't finance new technology. They won't do any of this stuff. Wall Street only wants to make money, and we're not there yet. And this was really applicable to X-33 and VentureStar. But what it did is that absolutely killed the financial hope for the entrepreneurial reusable launch vehicle company. Gary Hudson, who at the time had Roton, and this was a reusable launch vehicle that actually flew in demonstration flights and got off the ground could not raise money, and part of the reason he could not raise money was the kinds of statements that NASA, Mr. Goldin, put out. And when and what happens is Wall Street and the banking community and all of this, they look to NASA as the Bible, just as I used to do. They look to the aerospace industry as absolutely the Bible and God. And if NASA can't do it, and if Lockheed can't do it, how in the hell does a little entrepreneurial company think that they can do it? So when Mr. Goldin or when Chairman of Lockheed Peter Teets makes the statement that says that you can't finance these vehicles and you can't make them work, these people don't know that they're talking about an X-33, or a VentureStar, they don't know that it's particular to that engineering design. They think it means everything, and the guy that has the entrepreneurial design or the better way of building the mousetrap, he's included in that process, and he's dead. He's dead in the water, because Goldin said so, and so this is why it's insidious. They're telling people that this can't be done, but the real truth is they're only talking about their particular model. So people who know about X-33 or VentureStar know what they're talking about. Wall Street doesn't. For my dissertation, I did three different surveys of the entire venture capital industry of the United States to test their attitudes and understanding of space commerce, and it's dismal. I mean, they don't even know the difference between the various types of a commercial space project, from launching a satellite to putting a hotel in space.
+So, for one thing, NASA would make a com. Goldin would make a speech about financing reusable launch vehicles and new space vehicle technology, and he would base it on the problems that Lockheed was having with the X-33 and the VentureStar. So, this was a vehicle that probably was destined never to fly to begin with. They almost $1 billion put into it. They could never make anything work. Lockheed's chairman in 1999, Peter Teets, made statements that Lockheed was through putting their own money into the project. If NASA wanted it, they were going to have to put their money into it. And Goldin made statements, and if you want, I can find the quote and read it to you. But essentially, he said Wall Street won't finance these vehicles. They won't finance new technology. They won't do any of this stuff. Wall Street only wants to make money, and we're not there yet. And this was really applicable to X-33 and VentureStar. But what it did is that absolutely killed the financial hope for the entrepreneurial reusable launch vehicle company. Gary Hudson, who at the time had Roton, and this was a reusable launch vehicle that actually flew in demonstration flights and got off the ground could not raise money, and part of the reason he could not raise money was the kinds of statements that NASA, Mr. Goldin, put out. And when and what happens is Wall Street and the banking community and all of this, they look to NASA as the Bible, just as I used to do. They look to the aerospace industry as absolutely the Bible and God. And if NASA can't do it, and if Lockheed can't do it, how in the hell does a little entrepreneurial company think that they can do it? So when Mr. Goldin or when Chairman of Lockheed Peter Teets makes the statement that says that you can't finance these vehicles and you can't make them work, these people don't know that they're talking about an X-33, or a VentureStar, they don't know that it's particular to that engineering design. They think it means everything, and the guy that has the entrepreneurial design or the better way of building the mousetrap, he's included in that process, and he's dead. He's dead in the water, because Goldin said so, and so this is why it's insidious. They're telling people that this can't be done, but the real truth is they're only talking about their particular model. So people who know about X-33 or VentureStar know what they're talking about. Wall Street doesn't. For my dissertation, I did three different surveys of the entire venture capital industry of the United States to test their attitudes and understanding of space commerce, and it's dismal. I mean, they don't even know the difference between the various types of a commercial space project, from launching a satellite to putting a hotel in space.
 
 [01:13:02] Art Bell:  
 Well, that's how it all stays within the club.
@@ -1025,7 +1025,7 @@ Absurd. And Goldin admitted in front of the House hearing or the Senate hearing 
 I hate embracing conspiracy theories, but Richard, you make it so easy. You really do. I mean, following the data. No, it's true. I mean, why would they essentially during Tito's day be doing nothing?
 
 [01:42:56] Richard C. Hoagland:  
-Now think about this: we're paying these people eighty-two, sixty-five, somewhere around there per year, and every moment they're in space, it's taken them at ten thousand dollars a pound. How much does it cost to send an astronaut into orbit? All right, if they weigh two hundred pounds,
+Now think about this: we're paying these people eighty-two, sixty-five, somewhere around there per year, and every moment they're in space, it's taken them at $10,000 a pound. How much does it cost to send an astronaut into orbit? All right, if they weigh two hundred pounds,
 
 [01:43:12] Art Bell:  
 Right?
@@ -1232,7 +1232,7 @@ Well, and there's even more that would pony up the kind of money that they spend
 Right. Sure.
 
 [01:57:31] David Livingston:  
-And the getting to a hundred dollars a pound is going to be an evolutionary process in materials design and in launch characteristics and you know everything that goes into making a rocket and it really depends on the kind of technology that we're going to use, which is really something that we should talk about, and it's the subject of a paper. I'm trying to get up enough nerve to give because, you know, I find blowing firecrackers off to get people into orbit is a total absurdity.
+And the getting to $100 a pound is going to be an evolutionary process in materials design and in launch characteristics and you know everything that goes into making a rocket and it really depends on the kind of technology that we're going to use, which is really something that we should talk about, and it's the subject of a paper. I'm trying to get up enough nerve to give because, you know, I find blowing firecrackers off to get people into orbit is a total absurdity.
 
 [01:58:00] Art Bell:  
 All right. Yes. Okay. Good. On that note, we'll break here at the top of the hour and be right back. I'm Art Bell. Who said that he had the best sleep he's ever had in his entire life, he felt decades younger. Remember that? All of that for a man who really wasn't trained at all to be in space, and yet somehow, amazingly, he didn't come down with this terrible space sickness or anything else. And every time you saw a picture of him, courtesy I might add of the Russians, he had a great big broad smile on his face and had more light, more fun than he's had in his whole life. Kind of sounds like we might be able to go, don't you think? Once again, back to Doctor David M. Livingston and Richard C. Hoagland. And you know, gentlemen, there's something that we were going to get into earlier that we really need to finish up on. We were talking about the politics, the political hurdles, and how Mr. Tito actually got up there. And I really do want to cover that.
@@ -1271,10 +1271,10 @@ Really.
 So in the interim, what we did in the United States, NASA was they made a deal with the Russians. Remember, the Russians have this really cheap rocket called the Proton, and they have this really cheap spacecraft called the Soyuz, which was comparable in performance. Again, David, correct me if I'm wrong, to our old Apollo space capsules. Remember those?
 
 [02:01:41] David Livingston:  
-Yeah, it's a three-man capsule, but it also can ride on the Soyuz rocket. And I mean, it costs like maybe eighty million dollars to launch a Soyuz to the shuttle to the space station, whereas our shuttle costs close to seven hundred and fifty million.
+Yeah, it's a three-man capsule, but it also can ride on the Soyuz rocket. And I mean, it costs like maybe $80 million to launch a Soyuz to the shuttle to the space station, whereas our shuttle costs close to $750 million.
 
 [02:01:56] Richard C. Hoagland:  
-Think about that: eighty million versus seven hundred and fifty million.
+Think about that: $80 million versus $750 million.
 
 [02:02:00] David Livingston:  
 That's incredible.
@@ -1355,7 +1355,7 @@ Now in the hearing, Barbara Mikulski, good old Senator Mikulski,
 Yes,
 
 [02:04:09] Richard C. Hoagland:  
-Absolutely hit the fan because what Goldin has done in a desperate effort now to economize. Again, I liked how David started this discussion because he talked about the superficial reasons versus the real reasons. The superficial reason for Goldin making the following decision is to quote save money, in terms of overruns, the cost overruns for the space station, which is what about eight billion dollars over cost now, David was four billion on this budget go around, and
+Absolutely hit the fan because what Goldin has done in a desperate effort now to economize. Again, I liked how David started this discussion because he talked about the superficial reasons versus the real reasons. The superficial reason for Goldin making the following decision is to quote save money, in terms of overruns, the cost overruns for the space station, which is what about $8 billion over cost now, David was $4 billion on this budget go around, and
 
 [02:04:38] David Livingston:  
 It's still not finished.
@@ -1451,7 +1451,7 @@ Let me introduce another idea here. Back in the '60s and '70s, when the shuttle 
 Yes.
 
 [02:09:27] Richard C. Hoagland:  
-And they were envisioning a hundred dollars a pound. There were lots of very bright, smart people at places like Lockheed and the Skunk Works and McDonnell Douglas and Boeing and you know who were competing for designs. And the design which basically won favor with the Congress was idea that you would build your shuttle in two parts. One was basically a big airplane, which would be your booster. It was called the flyback booster, because on top of it you would have your space plane. You would launch from a runway, or you could also launch vertically. The space booster would go up part way, and then it would launch the thing that would go into orbit, the space plane from its back, and then it would return and land on a runway like the shuttle does now.
+And they were envisioning $100 a pound. There were lots of very bright, smart people at places like Lockheed and the Skunk Works and McDonnell Douglas and Boeing and you know who were competing for designs. And the design which basically won favor with the Congress was idea that you would build your shuttle in two parts. One was basically a big airplane, which would be your booster. It was called the flyback booster, because on top of it you would have your space plane. You would launch from a runway, or you could also launch vertically. The space booster would go up part way, and then it would launch the thing that would go into orbit, the space plane from its back, and then it would return and land on a runway like the shuttle does now.
 
 [02:10:15] Art Bell:  
 Sure.
@@ -1706,10 +1706,10 @@ Good and close to the phone, dude.
 62 miles above the Earth, which is 100 and they have to make two consecutive turnaround flights within two weeks. Those are the criteria. And right now, there are 20 contestants in the contest from around the world, and there are actually two or three reusable launch vehicle designs that are based upon this concept that Richard is talking about, which was the earlier shuttle design. One of them by Kelly actually uses a towed vehicle to get the RLV into orbit, and the others use a vehicle that goes up in on regular aviation fuel, and then when it gets to 40,000 feet, it's refueled in orbit in at about 40,000 feet with rocket fuel, and it goes on rocket engines on into orbit. So they're similar concepts, and they're much more cost effective.
 
 [02:30:48] Art Bell:  
-All right, how much more cost effective? If it's ten thousand dollars a pound now, what would that bring it down to?
+All right, how much more cost effective? If it's $10,000 a pound now, what would that bring it down to?
 
 [02:30:55] David Livingston:  
-Probably, realistically, I think in the maybe in the neighborhood of fifteen hundred to two thousand dollars a pound initially.
+Probably, realistically, I think in the maybe in the neighborhood of $1,500 to $2,000 a pound initially.
 
 [02:31:02] Richard C. Hoagland:  
 What? And that's amateurs, Art. When I say amateurs, it's not NASA.
@@ -1721,7 +1721,7 @@ Yeah,
 These are prizes. This is not Boeing and Lockheed and the big guys. These are smaller entrepreneurial companies, like back at the you know level of Lindbergh, who are basically going after the prize to get the money to do it more, more often and more cheaply.
 
 [02:31:23] David Livingston:  
-Yeah, and the ten million dollars is a drop in the bucket because it's not going to pay for the research and development of these projects and but this is really a viable contest and a viable prize. There are other.
+Yeah, and the $10 million is a drop in the bucket because it's not going to pay for the research and development of these projects and but this is really a viable contest and a viable prize. There are other.
 
 [02:31:35] Richard C. Hoagland:  
 Let me stop you there, David, because that is at the moment, Art, with no market. In other words, there's no huge carrot out there. If the NASA study on the enormous economic potential per year of tourism were made public, if NASA would put its imprimatur out in front of the Wall Street Journal and the financial crowd in Wall Street, you know that there was money to be made in them thar hills.

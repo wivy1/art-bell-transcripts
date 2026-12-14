@@ -88,7 +88,7 @@ I had to show him how to do it. Obviously. First, I went on the intercom, told h
 Proceed. He took out what?
 
 [00:26:17] Caller 1 (Teresa):  
-Okay. He took out his wallet. All right. To pay for his gas. In his wallet was a whole bunch of old 1857 money, bills, coins, Canadian old 1857 money. And I said to him, " Where did you get all this money?" He says, " I, I, I earn it. This is what I, what I, I earn my money." And I says to him, " Okay, well, it's not this this time and date." I says, " But you have to pay me twenty dollars in your gas up to date." So he did that. No big deal. He gave me a twenty dollar bill. Paid for his gas.
+Okay. He took out his wallet. All right. To pay for his gas. In his wallet was a whole bunch of old 1857 money, bills, coins, Canadian old 1857 money. And I said to him, " Where did you get all this money?" He says, " I, I, I earn it. This is what I, what I, I earn my money." And I says to him, " Okay, well, it's not this this time and date." I says, " But you have to pay me $20 in your gas up to date." So he did that. No big deal. He gave me a $20 bill. Paid for his gas.
 
 [00:26:48] Art Bell:  
 How was he dressed?
@@ -524,7 +524,7 @@ Yeah, on my website.
 How much is the Big Kahuna?
 
 [00:53:42] Ky Michaelson:  
-Nine hundred bucks.
+900 bucks.
 
 [00:53:43] Art Bell:  
 Oh, sold. I mean, I mean, could the Big Kahuna sit majestically on my front lawn without licensing?
@@ -620,7 +620,7 @@ You know he has not dealt with FAA nor the Space Transportation Department.
 Oh, he claims that he might not.
 
 [00:56:25] Ky Michaelson:  
-Well, well, if he doesn't, let me tell you something. It's a hundred thousand dollar fine.
+Well, well, if he doesn't, let me tell you something. It's a $100,000 fine.
 
 [00:56:29] Art Bell:  
 Well, he well, you know, he's wealthy.
@@ -982,7 +982,7 @@ Right. That he should be worried. I wish him luck. I, you know, I they were talk
 I heard a story that you saw apparently some junked rocket being trucked out of Edwards Air Force Base, and did you really like stop the driver and pay him off and take it home? Or
 
 [01:14:30] Ky Michaelson:  
-That's the one I had on my roof of my house. And what the interesting part of that is, I always thought it was a Phoenix missile, and actually it was off of the SR-71, which is the fastest plane that we built, and it was capable of going over well over three thousand miles an hour. They also had another plane that was just like it. It was made to carry this this rocket, and that rocket is the one that was coming out of Edwards Air Force Base. I tracked the guy down. I chased him down. I reached my pocket. I pulled two hundred and seventy-five bucks, three hundred dollars, whatever. We covered it up, brought it down a dirt road, covered up with cardboard, a bunch of tumbleweed. I went back to Los Angeles, picked up my race car trailer, and brought it back. I wrapped it up in cardboard and sent it home on Western Airlines. Well, can you imagine what happened if I did that?
+That's the one I had on my roof of my house. And what the interesting part of that is, I always thought it was a Phoenix missile, and actually it was off of the SR-71, which is the fastest plane that we built, and it was capable of going over well over three thousand miles an hour. They also had another plane that was just like it. It was made to carry this this rocket, and that rocket is the one that was coming out of Edwards Air Force Base. I tracked the guy down. I chased him down. I reached my pocket. I pulled 275 bucks, $300, whatever. We covered it up, brought it down a dirt road, covered up with cardboard, a bunch of tumbleweed. I went back to Los Angeles, picked up my race car trailer, and brought it back. I wrapped it up in cardboard and sent it home on Western Airlines. Well, can you imagine what happened if I did that?
 
 [01:15:16] Art Bell:  
 Oh, yeah, yeah, sure. No, wait a minute. What was this trucker going to do with the rocket?
@@ -1146,13 +1146,13 @@ No, it was used in an ABC special. Why the world's most spectacular
 What's something like that worth to the jumper?
 
 [01:24:06] Ky Michaelson:  
-We got a quarter million dollars for that stuff.
+We got $250,000 for that stuff.
 
 [01:24:07] Art Bell:  
 That's a lot of money.
 
 [01:24:09] Ky Michaelson:  
-That's a lot of money. You know, yeah. I, you know, the people will say to me, " Well, why do you risk your life?" You know, money. How far? What do you have to do to make sixty thousand dollars? You know, a man that makes sixty thousand dollars in a year and he goes to work. You know, all those times, he's going to be at more risk than we are to stick our neck out for thirty seconds and make sixty thousand dollars. And some of the bigger, larger high falls that we did, like in in *Stick* and *Sharky's Machine*, those were what the payoffs.
+That's a lot of money. You know, yeah. I, you know, the people will say to me, " Well, why do you risk your life?" You know, money. How far? What do you have to do to make $60,000? You know, a man that makes $60,000 in a year and he goes to work. You know, all those times, he's going to be at more risk than we are to stick our neck out for thirty seconds and make $60,000. And some of the bigger, larger high falls that we did, like in in *Stick* and *Sharky's Machine*, those were what the payoffs.
 
 [01:24:35] Art Bell:  
 And you're claiming that the reason is because it's all tested so well beforehand. You know, or you think you know exactly what's going to happen. What percentage of those high risk jumps go wrong?
@@ -1197,7 +1197,7 @@ High heels. Ky Michaelson, hold it right there. All right, we're going to take a
 Guilty
 
 [01:29:20] Art Bell:  
-Well, I found it, the Big Kahuna. Here it is. Let's see, it weighs 55 pounds. Its diameter is 11 feet 41 inches. It's it's 19 feet 7 inches tall. That's perfect. It's got three fins. And you can read all about it as Big Kahuna, and that just go oh so well in my front yard. It's according to his website, 875 dollars. That that one's going right out front, baby, right out front. I'm Art Bell. My guest is Ky Michaelson. He'll be right back.
+Well, I found it, the Big Kahuna. Here it is. Let's see, it weighs 55 pounds. Its diameter is 11 feet 41 inches. It's it's 19 feet 7 inches tall. That's perfect. It's got three fins. And you can read all about it as Big Kahuna, and that just go oh so well in my front yard. It's according to his website, $875. That that one's going right out front, baby, right out front. I'm Art Bell. My guest is Ky Michaelson. He'll be right back.
 
 [01:32:19] Art Bell:  
 Once again, here is Ky Michaelson. Ky, welcome back. How you doing there? I'm doing just fine. And now, listen. I'm told that you are getting ready to or preparing to launch a rocket actually out of the atmosphere, actually into space. Can you tell us about that?
@@ -1263,7 +1263,7 @@ Yeah, it sure did. Yeah, you know, probably the most dangerous part of of making
 Now, how do you get permission to launch something of this magnitude?
 
 [01:36:08] Ky Michaelson:  
-Well, we approached the Space Transportation Department in Washington D.C. Approximately three years ago. Excuse me. There was a group of people called the Katz Prize that was out there. I don't know if you heard about that or not. And they put up a quarter million dollars for the first civilians to put a rocket in outer space. And they flew out to Washington D.C. and they met with the Space Transportation Department, the FAA, and NASA, and a number of other groups. And they sat down and said, "Well, we wanted we want to give this prize, but before we give it, we want to make sure that they are not breaking any laws at all. So this is kind of this is kind of how the bureaucrats work. So the space transportation department says, "Well, nobody's flying rockets over twenty thousand, twenty-five thousand feet." And he says, "What do you mean?" FAA says, "What do you mean? We gave this guy of Minneapolis a waiver to fly a hundred thousand feet." And he says, "What?" And it opened up a huge can of worms because all of a sudden they didn't. The space transportation department did not know what the FAA was doing.
+Well, we approached the Space Transportation Department in Washington D.C. Approximately three years ago. Excuse me. There was a group of people called the Katz Prize that was out there. I don't know if you heard about that or not. And they put up $250,000 for the first civilians to put a rocket in outer space. And they flew out to Washington D.C. and they met with the Space Transportation Department, the FAA, and NASA, and a number of other groups. And they sat down and said, "Well, we wanted we want to give this prize, but before we give it, we want to make sure that they are not breaking any laws at all. So this is kind of this is kind of how the bureaucrats work. So the space transportation department says, "Well, nobody's flying rockets over twenty thousand, twenty-five thousand feet." And he says, "What do you mean?" FAA says, "What do you mean? We gave this guy of Minneapolis a waiver to fly a hundred thousand feet." And he says, "What?" And it opened up a huge can of worms because all of a sudden they didn't. The space transportation department did not know what the FAA was doing.
 
 [01:37:17] Art Bell:  
 Oh,
@@ -1317,7 +1317,7 @@ Well, of course they do. And now, and they normally we would call down to Reno a
 Wow.
 
 [01:39:40] Ky Michaelson:  
-And the last one that we called, they didn't answer the telephone. I mean, it was almost like a catch twenty-two, and I'm going, "What do you mean they don't answer the telephone?" It took me four days before I reached Fallon Naval Base, and they said, "Why do you have to call here?" I said, "Because it's on our list. It's something we have to do. If we don't, it's a hundred thousand dollar fine." And he says, "This is-this is a quote from him." He says, "I don't know, but somebody in Washington D.C. must be smoking some bad weed." I asked him his name. Couldn't even tell me. Yeah. But I mean, it was the the stuff that they have made us go through to get through these hoops. I doubt in this day and age the Wright brothers would ever fly if they had to go through these agencies and get all wound up in all this red tape.
+And the last one that we called, they didn't answer the telephone. I mean, it was almost like a catch twenty-two, and I'm going, "What do you mean they don't answer the telephone?" It took me four days before I reached Fallon Naval Base, and they said, "Why do you have to call here?" I said, "Because it's on our list. It's something we have to do. If we don't, it's a $100,000 fine." And he says, "This is-this is a quote from him." He says, "I don't know, but somebody in Washington D.C. must be smoking some bad weed." I asked him his name. Couldn't even tell me. Yeah. But I mean, it was the the stuff that they have made us go through to get through these hoops. I doubt in this day and age the Wright brothers would ever fly if they had to go through these agencies and get all wound up in all this red tape.
 
 [01:40:29] Art Bell:  
 It all, I mean, pushing through the red tape and all the rest of this to get-I mean, why in the world do you actually want to be the first private citizen to put a rocket into space? Why? Well, you
@@ -1335,7 +1335,7 @@ Right? And they didn't know that back in the 50s, they didn't know what it was, 
 Well, somebody with that background, and obviously that was a big disadvantage. I mean, even if the teachers thought if you flunked first grade, nobody flunks first grade. You flunked first grade. So how did somebody like that get from there to rockets?
 
 [01:41:39] Ky Michaelson:  
-Well, you know, I pretty much have educated myself. To this day, my mind-you know, my mind itself will not allow me to divide. I mean, there's a lot of things that I can't do, but if I can't do it, somebody else surely can do it. Or that's what you got computers for, you know. But I now I love history. You know, I love to learn every day. I, you know, I watch the Learning Channel or Discovery or History, and I mean, I'm just totally in that. I try to keep packing stuff into my brain, and you know, I mean, I just love this. And I've done a lot of research in this rocket program. We got it's not something we just jumped into, and we also have. I mean, when we first started this program out, it was my wife and I, and then Jerry Larson came into it, and then Eric Knight came into it, and now there's approximately 30 amateurs that are involved in some of the universities and schools that built some of the electronic packages for us and the avionics and stuff like that. So it's a true amateur project, and lo and behold, we have a lot of people that I keep coming into. But it costs a lot of money to do this, and you know, I'm retired now. I made a fair living in my life, but you know, we're doing a little thing on calling cards. You like to put a calling card in there. You know, we charge fifty dollars for that calling card, but it will go into space and we'll sign it and authenticate it. You know, and eventually down the road, you know, that's a piece of history, and that calling card be worth a lot of money, of
+Well, you know, I pretty much have educated myself. To this day, my mind-you know, my mind itself will not allow me to divide. I mean, there's a lot of things that I can't do, but if I can't do it, somebody else surely can do it. Or that's what you got computers for, you know. But I now I love history. You know, I love to learn every day. I, you know, I watch the Learning Channel or Discovery or History, and I mean, I'm just totally in that. I try to keep packing stuff into my brain, and you know, I mean, I just love this. And I've done a lot of research in this rocket program. We got it's not something we just jumped into, and we also have. I mean, when we first started this program out, it was my wife and I, and then Jerry Larson came into it, and then Eric Knight came into it, and now there's approximately 30 amateurs that are involved in some of the universities and schools that built some of the electronic packages for us and the avionics and stuff like that. So it's a true amateur project, and lo and behold, we have a lot of people that I keep coming into. But it costs a lot of money to do this, and you know, I'm retired now. I made a fair living in my life, but you know, we're doing a little thing on calling cards. You like to put a calling card in there. You know, we charge $50 for that calling card, but it will go into space and we'll sign it and authenticate it. You know, and eventually down the road, you know, that's a piece of history, and that calling card be worth a lot of money, of
 
 [01:43:03] Art Bell:  
 Course. Listen, I want to ask you about something pretty far out there. You're obviously interested in propulsion systems of all sorts, right?
@@ -1419,7 +1419,7 @@ Yep. Yep. And we got caught with our pants down. You know, the government should
 Well, NASA is not the world. As proud as I am of what NASA has done, mostly past history, to to put all our eggs in in one basket, NASA's just seems not like it's not American. I mean, in America, you know, we're individualistic, we're rugged. We, right? We're supposed to be able to do what we want to do. Have we made a terrible mistake by wrapping everything around NASA?
 
 [01:47:29] Ky Michaelson:  
-Yes, you know, the way I look at it, I mean, they, you know, they developed a tremendous amount of technology and all. There's no doubt about it. But I look at it as this: there's a bunch of guys in NASA that they will not let us play with their toys. They got the toys. They won't let us play with the toys. You know, we pay for the toys, but you know, to them, it's not our toys. You know, that's the way that I look at it. And if I, you know, if a bunch of amateurs can build a rocket, put it in the space, recover it for under under two hundred thousand dollars,
+Yes, you know, the way I look at it, I mean, they, you know, they developed a tremendous amount of technology and all. There's no doubt about it. But I look at it as this: there's a bunch of guys in NASA that they will not let us play with their toys. They got the toys. They won't let us play with the toys. You know, we pay for the toys, but you know, to them, it's not our toys. You know, that's the way that I look at it. And if I, you know, if a bunch of amateurs can build a rocket, put it in the space, recover it for under under $200,000,
 
 [01:48:00] Art Bell:  
 Maybe they don't want
@@ -1833,7 +1833,7 @@ Well, yeah,
 Would you be tempted to go out and do it anyway?
 
 [02:09:35] Ky Michaelson:  
-Well, yeah. Well, no, not now because I have too much to lose. I have a home, I have a family, and I would lose all of that. And you know, if it was a misdemeanor, no problem. But you lose all that. And then when they have a hundred thousand dollar fine in a in a jail cell, you know, I'm not a, I'm no, I'm not a radical by no means, and I, you know, so I have to, you know, use my head a little bit.
+Well, yeah. Well, no, not now because I have too much to lose. I have a home, I have a family, and I would lose all of that. And you know, if it was a misdemeanor, no problem. But you lose all that. And then when they have a $100,000 fine in a in a jail cell, you know, I'm not a, I'm no, I'm not a radical by no means, and I, you know, so I have to, you know, use my head a little bit.
 
 [02:09:56] Art Bell:  
 Your young wife would hate that. My wife has what she calls veto power, you know, and I occasionally want to do things that hang gliding. I'm big on hang gliding, and oh well, yeah, I know, but she she extends this veto power, and I'm wondering if your wife is. Oh
@@ -2106,7 +2106,7 @@ See. It's going to be it's going to happen, and believe me, the civilians are go
 Going to do it. If our government lets us, I mean, that's a pretty big if. I consider that a big if. I, you know, there's a reason I told you earlier about you know going to the moon, not going back, stopping the manned space program, except for LEO. So I, I'm not beyond thinking. that maybe we've been warned that we ought not be traversing large amounts of space. I mean, we want to go around the planet for certain reasons. Fine, but it's almost like we've been warned. I I don't know if I certainly believe that, but I I kind of halfway believe it. I I can't explain why we've quit the way we have.
 
 [02:27:20] Ky Michaelson:  
-I can't either. But you know, from another, you know, I mean, you look at I've gone to you know the space seminars and stuff like that. But the one of the interesting things is, you know, I've seen people they're actually selling tickets for five thousand dollars to go in space in one year, and I've seen people that are gullible enough to hand that kind of money up, and just it's not. And I'm just going, what are they doing? And you know, I've seen you know women you know that weigh two hundred and fifty pounds. I want to leave this place you know, but you stop and think about it before anybody should ever do it. Sure, going in the space and coming back would be just great. You know, just a heck of a good time. But to live in the space and be in outer space, I think I think you should go to jail for one year and sit in a cell and say, "Is this what I want to do for the rest of my life?" You know, because that's basically what it is. Yeah, I mean, you're not going to be playing no tennis up out there. I mean, you know, who knows? Maybe in a thousand years from now, but when we're someplace else. But you have to you have to look at that. But from a tourist aspect, I mean, it's a very doable thing, and a lot of people who are listening to the show are going to be able to do that in in in the near
+I can't either. But you know, from another, you know, I mean, you look at I've gone to you know the space seminars and stuff like that. But the one of the interesting things is, you know, I've seen people they're actually selling tickets for $5,000 to go in space in one year, and I've seen people that are gullible enough to hand that kind of money up, and just it's not. And I'm just going, what are they doing? And you know, I've seen you know women you know that weigh two hundred and fifty pounds. I want to leave this place you know, but you stop and think about it before anybody should ever do it. Sure, going in the space and coming back would be just great. You know, just a heck of a good time. But to live in the space and be in outer space, I think I think you should go to jail for one year and sit in a cell and say, "Is this what I want to do for the rest of my life?" You know, because that's basically what it is. Yeah, I mean, you're not going to be playing no tennis up out there. I mean, you know, who knows? Maybe in a thousand years from now, but when we're someplace else. But you have to you have to look at that. But from a tourist aspect, I mean, it's a very doable thing, and a lot of people who are listening to the show are going to be able to do that in in in the near
 
 [02:28:26] Art Bell:  
 Future. I have some pretty powerful friends who have a whole lot of money, and in fact, they are working on this whole tourist angle right now. I I I don't really know how much I can say. I know more than I can say, but there are facilities, let us say, that are being constructed by individuals for the purpose of making craft that will take tourists into space. You're aware of that,
