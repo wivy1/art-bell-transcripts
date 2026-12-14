@@ -827,7 +827,7 @@ September
 Everybody, almost who listens to my show will recall that those are the ones where NASA said we had ice crystals.
 
 [01:30:39] Richard C. Hoagland:  
-That's right. But although extensive analyses by myself, Dr. Mark Carlato, and Dr. Jack Kasher, independently, Kasher in particular, because he has the computer program to really do an extremely thorough detail analysis, have unequivocally demonstrated to any physicist who really wants to look that what you see in that shuttle video footage that was downlinked by satellite live that night in September 1991 is not ice crystals. Jim Oberg, notwithstanding.
+That's right. But although extensive analyses by myself, Dr. Mark Carlotto, and Dr. Jack Kasher, independently, Kasher in particular, because he has the computer program to really do an extremely thorough detail analysis, have unequivocally demonstrated to any physicist who really wants to look that what you see in that shuttle video footage that was downlinked by satellite live that night in September 1991 is not ice crystals. Jim Oberg, notwithstanding.
 
 [01:31:10] Art Bell:  
 Right.
