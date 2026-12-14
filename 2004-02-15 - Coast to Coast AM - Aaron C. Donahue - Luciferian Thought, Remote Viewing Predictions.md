@@ -17,49 +17,49 @@ Sometimes the shortest, simplest comments really are the the most intriguing tha
 
 And then this also this article from `unknowncountry.com`. This is extremely interesting. This will blow you away. So listen carefully. Suspicious fires break out in Italy. Fires have broken out in part of a Sicilian village, and no one can figure out what's causing them. It cannot be electricity because the power has been cut off. Now, despite this, check this out: washing machines, dishwashers, refrigerators, electric meters with cables have been spontaneously bursting into flame. A fire even started in a water pipe. There's no evidence of arson. Besides, how the hell do you light up a water pipe? In the Guardian, John Hooper quotes somebody's name that I can't even pronounce of the Italian Center for Electrotechnical Experimentation as saying he watched as an electrical wire lying on the floor that was not plugged into the mains inexplicably caught fire. The civil defense chief there says the fires and blast seem to come from a dispersion of electrical energy, but the origin of the presumed dispersion has yet to be determined. So, in other words, things are bursting into spontaneous flame. Good Lord, we really do live in a strange, unusual, and fascinating world, don't we? West of the Rockies, you're on the air. Hello.
 
-[00:18:40] Caller 1:  
+[00:18:40] Caller 1 (Seamus):  
 Hello, Art. How are you?
 
 [00:18:41] Art Bell:  
 Fine, just spiffy. Thank you.
 
-[00:18:43] Caller 1:  
-Yeah, this is CMS up in Rohnert Park, about an hour north of San Francisco.
+[00:18:43] Caller 1 (Seamus):  
+Yeah, this is Seamus up in Rohnert Park, about an hour north of San Francisco.
 
 [00:18:47] Art Bell:  
 Yes, sir.
 
-[00:18:48] Caller 1:  
+[00:18:48] Caller 1 (Seamus):  
 And from time to time, I've called up with unusual updates on shadow beings.
 
 [00:18:52] Art Bell:  
 And do you have one now?
 
-[00:18:54] Caller 1:  
+[00:18:54] Caller 1 (Seamus):  
 Oh boy, do I!
 
 [00:18:56] Art Bell:  
 Let her rip.
 
-[00:18:57] Caller 1:  
+[00:18:57] Caller 1 (Seamus):  
 A friend of mine, who I will simply call Miss Katie, works at a local Starbucks over here. And by the way, she loves Coast to Coast.
 
 [00:19:07] Art Bell:  
 Like a modern sort of a takes me back to Matt Matt Dillon or Matt. Something like that. Not quite Miss Katie Starbucks, you know. Yes. So anyway.
 
-[00:19:19] Caller 1:  
+[00:19:19] Caller 1 (Seamus):  
 Anyway, where she works, they have a drive-through window that has a motion sensor that, when somebody drives up, it will open up the window. And she was closing up the store, and she saw what appeared to be a shadow being leaning up against a window.
 
 [00:19:39] Art Bell:  
 Yes.
 
-[00:19:40] Caller 1:  
+[00:19:40] Caller 1 (Seamus):  
 Now, normally it takes a lot of activity, a lot of waving around, or a car driving up, you know, to to open up that window.
 
 [00:19:49] Art Bell:  
 Now you see, but you see a shadow being. You wouldn't think would lean on anything.
 
-[00:19:54] Caller 1:  
+[00:19:54] Caller 1 (Seamus):  
 You wouldn't think so.
 
 [00:19:55] Art Bell:  
@@ -67,25 +67,25 @@ You also wouldn't think that it would open up the window.
 
 Absolutely not.
 
-[00:20:00] Caller 1:  
+[00:20:00] Caller 1 (Seamus):  
 It did open up the window and then disappeared.
 
 [00:20:06] Art Bell:  
 Well, I don't know what to say about that. It doesn't seem like shadow being behavior to me.
 
-[00:20:10] Caller 1:  
+[00:20:10] Caller 1 (Seamus):  
 It doesn't either. But we've seen some really strange things up in this area.
 
 [00:20:16] Art Bell:  
 Thought last night's program was very interesting. The concept that these shadow beings and ghosts and the dead and everything that ever was and ever is and ever will be is actually all around us at a different vibrational level.
 
-[00:20:32] Caller 1:  
+[00:20:32] Caller 1 (Seamus):  
 Well, from what little I know about quantum physics, that holds true.
 
 [00:20:36] Art Bell:  
 It it may indeed, and what a surprise that would be for the scientists. But then again, they're always getting surprised. All right, brother. Thanks for the update. I appreciate it.
 
-[00:20:44] Caller 1:  
+[00:20:44] Caller 1 (Seamus):  
 Thank you, Art.
 
 [00:20:45] Art Bell:  

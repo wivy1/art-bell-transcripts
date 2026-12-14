@@ -502,49 +502,49 @@ I have a concern about people are talking about the resonance between the Britis
 [00:27:31] Art Bell:  
 No, well, I have been, but I really can't. I did speak about it as much as I'm going to, really. Yes, it could be true that we are simply being lied to on a massive scale. That is not what I tend to believe. I, I just I, I guess I'm stuck in the past in that regard, and I tend to trust what my government tells me. I'm not quite over the cynical line completely. How about you, West of the Rockies? You're on the air. Hello.
 
-[00:28:09] Caller 4 (Jamison):  
-Hello, Art. This is Jamison Rohnert Park, north of San Francisco.
+[00:28:09] Caller 4 (Seamus):  
+Hello, Art. This is Seamus in Rohnert Park, north of San Francisco.
 
 [00:28:13] Art Bell:  
 Welcome.
 
-[00:28:14] Caller 4 (Jamison):  
+[00:28:14] Caller 4 (Seamus):  
 Haven't talked to you in a long time. It's good to be on the air with you again.
 
 [00:28:18] Art Bell:  
 Good to have you. What's up?
 
-[00:28:19] Caller 4 (Jamison):  
+[00:28:19] Caller 4 (Seamus):  
 Well, you know I I I always love it when you have Richard C. Hoagland on.
 
 [00:28:24] Art Bell:  
 On
 
-[00:28:24] Caller 4 (Jamison):  
+[00:28:24] Caller 4 (Seamus):  
 This guy is so wonderful. You know to be able to come out and present the materials that he does, and one thing I was noticing, and I just read recently in the paper, were you know Earth is slowly losing its magnetic field.
 
 [00:28:42] Art Bell:  
 That would seem to be the case, yes.
 
-[00:28:44] Caller 4 (Jamison):  
+[00:28:44] Caller 4 (Seamus):  
 And I also recently read in regards to Mars that it had once a magnetic field, and it has lost it, and that its atmospheric depletion was a result of you know the solar wind hitting the atmosphere because it didn't have that magnetic field to protect it.
 
 [00:29:08] Art Bell:  
 Well, that's one possibility.
 
-[00:29:09] Caller 4 (Jamison):  
+[00:29:09] Caller 4 (Seamus):  
 And one thing that just kind of bears to mind in Richard's findings, which again I applaud them. You know, we're trying to find a connection between us and Mars, and I think there is possibly a very direct connection. And I really believe that if we really study what happened to Mars and find our link to Mars, that we can see what's happening here on Earth and hopefully avoid what happened to Mars.
 
 [00:29:39] Art Bell:  
 Well, I think that's what they're thinking. That if we can figure out what happened to Mars, we can perhaps forecast or begin to understand what's what might happen to us. Sure.
 
-[00:29:51] Caller 4 (Jamison):  
+[00:29:51] Caller 4 (Seamus):  
 Oh yeah.
 
 [00:29:51] Art Bell:  
 Yeah, that's the idea. All right, sir.
 
-[00:29:53] Caller 4 (Jamison):  
+[00:29:53] Caller 4 (Seamus):  
 Keep up the good work.
 
 [00:29:54] Art Bell:  
