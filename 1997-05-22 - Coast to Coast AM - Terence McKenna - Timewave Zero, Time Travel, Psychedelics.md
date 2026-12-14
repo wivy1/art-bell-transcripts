@@ -1303,7 +1303,13 @@ Yes, well, that's what we're going through.
 East of the Rockies, you're on the air with Terence McKenna. Hello. Hello there.
 
 [02:13:39] Caller 10 (Alex):  
-Hi. Hi. Hi. I just want to start by saying thanks, and I wanted to say it's an honor to speak to Terence. I'm a big admirer.
+Hi.
+
+[02:13:39] Art Bell:  
+Hi.
+
+[02:13:40] Caller 10 (Alex):  
+Hi. I just want to start by saying thanks, and I wanted to say it's an honor to speak to Terence. I'm a big admirer.
 
 [02:13:46] Art Bell:  
 Where are you, sir?

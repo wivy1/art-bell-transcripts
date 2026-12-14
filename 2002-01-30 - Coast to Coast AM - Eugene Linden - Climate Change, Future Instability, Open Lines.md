@@ -1514,7 +1514,13 @@ My guest is Eugene Linden, and if you have questions about the first part of the
 Glad to do it.
 
 [02:19:47] Art Bell:  
-All right, let's rock. First-time caller line. You're on the air with Eugene Linden. Hello. Hello there.
+All right, let's rock. First-time caller line. You're on the air with Eugene Linden.
+
+[02:19:51] Caller 9 (Vern):  
+Hello.
+
+[02:19:53] Art Bell:  
+Hello there.
 
 [02:19:54] Caller 9 (Vern):  
 Yeah.
