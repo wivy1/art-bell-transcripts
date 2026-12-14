@@ -3343,50 +3343,50 @@ All right, track eleven. Here we go. Time to rock. Classic, by the way, I might 
 [02:13:56] Unknown Speaker 21:  
 This is the ambulance emergency line. Do you have an emergency?
 
-[02:14:00] Caller 23:  
+[02:14:00] Caller 23 (Joe):  
 I need a ambulance.
 
 [02:14:03] Unknown Speaker 21:  
 Who is it?
 
-[02:14:04] Caller 23:  
+[02:14:04] Caller 23 (Joe):  
 Joe.
 
 [02:14:04] Unknown Speaker 21:  
 Okay. Oh, where do you need us?
 
-[02:14:06] Caller 23:  
+[02:14:06] Caller 23 (Joe):  
 I'm in my phone booth.
 
 [02:14:07] Unknown Speaker 21:  
 Okay. What's the address there?
 
-[02:14:12] Caller 23:  
+[02:14:12] Caller 23 (Joe):  
 Hold on.
 
 [02:14:12] Unknown Speaker 21:  
 Okay, Joe. I need a location. What street are you on?
 
-[02:14:15] Caller 23:  
+[02:14:15] Caller 23 (Joe):  
 I'm in the motherf\*\*ing phone booth at the stop and go. Yeah, I'm in the. That's it. I'm in the motherf\*\*ing stop and go. On on Wayman. How's my motherf\*\*ing? How's my car in in something? At the motherf\*\*ing stop and go. Yo.
 
 [02:14:35] Unknown Speaker 21:  
 Uh huh. Hello.
 
-[02:14:37] Caller 23:  
+[02:14:37] Caller 23 (Joe):  
 Let me see. I'm in the motherf\*\*ing phone booth. Let me tell you what. I'm in. I'm going down the motherf\*\*ing road, driving my car, minding my own damn business, and a motherf\*\*ing deer jumped out and hit my car.
 
 [02:14:54] Unknown Speaker 21:  
 Okay, sir, are you injured?
 
-[02:14:56] Caller 23:  
-Now, let me tell you. I get out and pick the motherf**ing deer up. I thought he was dead. I put the motherfucker deer in my back seat, and I'm driving down the motherfucking road, and minding my own business. The motherfucker walked up and bit me in the back of my dumb neck. He bit me and then kicked the out of my car. I'm in the motherfucking phone booth. The deer bit me in the neck. A big motherfucking dog came up and bit me in the leg. I hit him with the motherfucking tire iron, and I stabbed him. I stabbed him with my knife. So I got a hurt leg, and the motherfucking deer bit me in the neck. And the deer and the dog won't let me out of my phone booth because he wants the deer. Now against the deer, me or the dog?
+[02:14:56] Caller 23 (Joe):  
+Now, let me tell you. I get out and pick the motherf**ing deer up. I thought he was dead. I put the motherfucker deer in my back seat, and I'm driving down the motherfucking road, and minding my own business. The motherfucker woke up and bit me in the back of my damn neck. He bit me and then kicked the out of my car. I'm in the motherfucking phone booth. The deer bit me in the neck. A big motherfucking dog came up and bit me in the leg. I hit him with the motherfucking tire iron, and I stabbed him. I stabbed him with my knife. So I got a hurt leg, and the motherfucking deer bit me in the neck. And the deer and the dog won't let me out of my phone booth because he wants the deer. Now who gets the deer? Me or the dog?
 
 [02:15:40] Unknown Speaker 21:  
 Okay, sir, are you injured?
 
-[02:15:42] Caller 23:  
-Yeah, my motherfucker deer bit me in the Hold on. The mo fucking dog is biting me. Hold on. Get out of here, mo. Hold on. The mo fucking dog is
+[02:15:42] Caller 23 (Joe):  
+Yeah, my motherfucker deer bit me in the neck. Hold on. The mo fucking dog is biting me. Hold on. Get out of here, mo. Hold on. The mo fucking dog is
 
 [02:15:57] Art Bell:  
 Biting him. Incredible.
