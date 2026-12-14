@@ -2472,13 +2472,7 @@ And well, it's not the majority art, but I believe that these are the people tha
 Dannion, when I said the majority, I meant the middle class is the majority.
 
 [03:21:56] Dannion Brinkley:  
-No, baby boomers is
-
-[03:21:57] Art Bell:  
-The
-
-[03:21:57] Dannion Brinkley:  
-Majority.
+No, baby boomers is the majority.
 
 [03:21:58] Art Bell:  
 Well, there are a lot of
