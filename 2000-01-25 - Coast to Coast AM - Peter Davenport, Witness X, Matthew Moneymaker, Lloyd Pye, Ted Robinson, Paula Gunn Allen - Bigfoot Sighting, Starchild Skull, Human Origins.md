@@ -2034,8 +2034,11 @@ Stopped all of that when I took on the Starchild, and I've you know tried to do 
 [02:42:45] Art Bell:  
 All right, that's a straight enough answer. First-time caller line, you're on the air with Lloyd Pye. Hello.
 
-[02:42:51] Art Bell:  
-Hi, this is John in Encino, California. Hi, John.
+[02:42:51] Caller 2 (John):  
+Hi, this is John in Encino, California.
+
+[02:42:53] Art Bell:  
+Hi, John.
 
 [02:42:54] Caller 2 (John):  
 How are you?
