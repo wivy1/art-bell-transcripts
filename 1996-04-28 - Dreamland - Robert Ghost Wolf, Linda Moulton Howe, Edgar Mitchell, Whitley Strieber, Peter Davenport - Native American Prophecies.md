@@ -1300,8 +1300,14 @@ Everything's a truth, Art. Everything's a truth. I just wish that they hadn't el
 [01:49:55] Art Bell:  
 Maybe time for one more first time caller line. You're on the air with Robert Ghost Wolf. Hello, hello,
 
+[01:50:00] Caller 17:  
+Hello.
+
+[01:50:02] Robert Ghost Wolf:  
+Hi.
+
 [01:50:04] Caller 17:  
-Hello. Hi. is this the Art Bell show?
+Is this the Art Bell show?
 
 [01:50:05] Art Bell:  
 Yes. Where are you?
