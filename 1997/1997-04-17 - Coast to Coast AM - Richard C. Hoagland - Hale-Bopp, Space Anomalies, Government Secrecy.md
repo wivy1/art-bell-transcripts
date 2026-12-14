@@ -47,7 +47,7 @@ Well, let us begin there, so that everybody has an opportunity to begin heading 
 Well, every time you introduce me, the one thing that you neglect to mention is that I am head of a multidisciplinary investigation, a team of people who are literally laboring around the country tonight on various projects designed to move us forward, to to bring that frontier a little closer to where ordinary folks who don't have the resources to pursue these studies can make a determination whether we're dealing with fact or fantasy.
 
 [00:08:46] Art Bell:  
-Well, that's a pretty big mouthful, along with the Engstrom Science Award and the rest of it.
+Well, that's a pretty big mouthful, along with the Angstrom Science Award and the rest of it.
 
 [00:08:52] Richard C. Hoagland:  
 But Enterprise, the Enterprise mission, absolutely has to has to be given credit because there's a lot of other people who are now helping and assisting, assisting, and one of them in particular, Susan Carabine, is not here tonight. She is where I should be. Remember, I was headed for New Mexico tonight when a funny thing happened, and I had to create this piece, which is going to be uploaded to the website in the next, you know, hour or two
@@ -1232,7 +1232,7 @@ Right now. We'll be right
 Of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio
 
 [01:55:11] Art Bell:  
-Network. It is good morning. My guest is Richard C. Hoagland, Instrum Science Award winner, one-time advisor to NASA and Walter Cronkite, and much more. What'll I have to do? If you're over five two two eight eight six three, the Sea Sea Crane Company. Now, back to Richard C. Hoagland. And Richard, I want to give you an opportunity before we proceed. You indeed have your own book. In fact, you have. How many publications
+Network. It is good morning. My guest is Richard C. Hoagland, Angstrom Science Award winner, one-time advisor to NASA and Walter Cronkite, and much more. What'll I have to do? If you're over five two two eight eight six three, the C. Crane Company. Now, back to Richard C. Hoagland. And Richard, I want to give you an opportunity before we proceed. You indeed have your own book. In fact, you have. How many publications
 
 [01:55:44] Richard C. Hoagland:  
 Do you have, Richard? I've lost track. We have been publishing on this for the last fifteen years, and it includes, you know, the books and the monographs and the various videos at NASA and the UN and Ohio State and other places. And we've assembled them all in our own website ship stores,
