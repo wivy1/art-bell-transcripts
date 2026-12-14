@@ -37,7 +37,7 @@ One question, or the answer to your question is gas price.
 The question was at what pump price? Yeah, pump price. Would your life, as you know, as you have it now, be unsustainable? Maybe you wouldn't be able to get back and forth, afford to get back and forth to work, whatever.
 
 [00:25:43] Caller 1 (James):  
-I would say roughly around four dollars.
+I would say roughly around $4.
 
 [00:25:46] Art Bell:  
 About four bucks, huh?
@@ -58,7 +58,7 @@ Meaning, you think that there's enough oil in the ground to go round?
 For some time. I mean, I obviously I don't know what's down there, but
 
 [00:26:37] Art Bell:  
-Well, as the price at the pump goes from four dollars, say, to five dollars,
+Well, as the price at the pump goes from $4, say, to $5,
 
 [00:26:41] Caller 1 (James):  
 Yeah,
@@ -280,13 +280,13 @@ Yes, per gallon.
 All right. Where would it have to go before it began truly negatively impacting your life, or is it already?
 
 [00:37:26] Caller 5:  
-It actually is. I mean, that's a lot of money, and when you drive, you know, every day to work, and some of us here in our community have to drive more than half an hour. So, you know, it's not putting twenty dollars in the tank every week.
+It actually is. I mean, that's a lot of money, and when you drive, you know, every day to work, and some of us here in our community have to drive more than half an hour. So, you know, it's not putting $20 in the tank every week.
 
 [00:37:43] Art Bell:  
 Yeah.
 
 [00:37:44] Caller 5:  
-It's now going up to forty dollars a week.
+It's now going up to $40 a week.
 
 [00:37:46] Art Bell:  
 That's right.
@@ -1051,10 +1051,10 @@ I I do too. And you know, I guess Canada, you know, they have a tremendous amoun
 Still, and although shale is like a secondary oil resource, that's in the category of that oil, which is harder and more expensive to get to. So, let's just say, for example, that we had to depend on shale right now as our only source of oil. What do you imagine the price per gallon at the gas station would be? Just a guess.
 
 [01:18:24] Caller 14:  
-Probably around eight or nine dollars a gallon.
+Probably around $8 or $9 a gallon.
 
 [01:18:29] Art Bell:  
-And if gas costs eight or nine dollars a gallon, what do you think the economic condition of the United States would be?
+And if gas costs $8 or $9 a gallon, what do you think the economic condition of the United States would be?
 
 [01:18:35] Caller 14:  
 Oh, not good.
@@ -1180,7 +1180,7 @@ Well, you know, we were kind of talking about this little bit earlier. Domestic 
 No, that sounds good to me.
 
 [01:22:53] Art Bell:  
-Yeah, seems wise. It seems wise. I had heard, for example, that long before we would hit 55 dollars per barrel, that you know the pumping in California and all around the nation would be going full tilt boogie, but it's not yet. Really, isn't? I mean, we're already at 55 dollars a barrel, and they're not crank. You don't see them cranking up yet, so maybe that's the wrong price. Maybe it's going to be $75 a barrel, $100 a barrel before it becomes interesting and productive to start our own wells up again to get what's left. I don't know. First-time caller line, you're on the air.
+Yeah, seems wise. It seems wise. I had heard, for example, that long before we would hit $55 per barrel, that you know the pumping in California and all around the nation would be going full tilt boogie, but it's not yet. Really, isn't? I mean, we're already at $55 a barrel, and they're not crank. You don't see them cranking up yet, so maybe that's the wrong price. Maybe it's going to be $75 a barrel, $100 a barrel before it becomes interesting and productive to start our own wells up again to get what's left. I don't know. First-time caller line, you're on the air.
 
 [01:23:35] Caller 16 (Stephanie):  
 This is Stephanie from Del Mar, California. Hello. Hello. I'm also an organic farmer.
@@ -1764,7 +1764,7 @@ I would say no.
 At what pump price?
 
 [01:58:59] Caller 21 (Nick):  
-Four dollars a gallon.
+$4 a gallon.
 
 [01:59:00] Art Bell:  
 And things begin to go south for you.
@@ -2192,7 +2192,7 @@ And we just need to be a lot smarter. We we need to, you know, in World War II, 
 In a lot of ways, we've forgotten those kind of hard times a long time ago. At what pump price would your current lifestyle be turned to dog poop?
 
 [02:18:01] Caller 24 (Joe):  
-Wow! Wow! I think five dollars. I have four cars in my household now. It with insurance and just keeping them running. But yeah, five dollars a gallon. We're going to start riding bikes or something.
+Wow! Wow! I think $5. I have four cars in my household now. It with insurance and just keeping them running. But yeah, $5 a gallon. We're going to start riding bikes or something.
 
 [02:18:16] Art Bell:  
 If it came down to a Mad Max kind of deal, would you be prepared to steal or even kill?
@@ -2374,7 +2374,7 @@ It's. I think it's there now. You know, you've got. I'm the towns that are in th
 I'm sure.
 
 [02:26:31] Caller 26 (Ron):  
-Okay, and it would just it'll bring things to a halt, I would think, pretty quick when we get into well above three dollars a gallon, and it's two two twenty around here now.
+Okay, and it would just it'll bring things to a halt, I would think, pretty quick when we get into well above $3 a gallon, and it's two two twenty around here now.
 
 [02:26:45] Art Bell:  
 I know.
@@ -2867,7 +2867,7 @@ Yes, Brian. Not a lot of time here.
 Okay. My biggest point is that had we spent the three hundred billion that we spent on the war in Iraq, had we spent that on developing alternative fuels, we would have solved our problem.
 
 [02:52:29] Art Bell:  
-I wonder if that's true. I mean, I wonder if just throwing money at something, even three hundred billion dollars, whether it can make it happen. You think?
+I wonder if that's true. I mean, I wonder if just throwing money at something, even $300 billion, whether it can make it happen. You think?
 
 [02:52:40] Caller 36 (Brian):  
 I think it can. And the question that you're asking, " Would we kill for oil?" is a rhetorical question because that's exactly what we're doing in Iraq. Yes. There's no way that we would be there if the oil were not there.
