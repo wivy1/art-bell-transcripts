@@ -97,7 +97,7 @@ No.
 No. No. I appreciate. appreciate the advice, but I'm telling you right now, Abby has actually. So does Comet. Comet is really gentle. Comet has long, sharp back claws, but Comet intentionally does not use them. Abby, on the other hand, who is now a middle-aged cat with long claws, knows darn well how to launch himself off your lap using full claw power and leaving an indentation identical to all of his claws digging in at once. He knows exactly what he's doing, exactly what he's doing. Wildcard line, you're on the air.
 
 [00:18:49] Caller 3 (War Dancer):  
-Hey, Mister Bill, this is War Dancer right here, Port, Oregon, surviving the flood.
+Hey, Mister Bill, this is War Dancer right here, Portland, Oregon, surviving the flood.
 
 [00:18:53] Art Bell:  
 How's it going?
