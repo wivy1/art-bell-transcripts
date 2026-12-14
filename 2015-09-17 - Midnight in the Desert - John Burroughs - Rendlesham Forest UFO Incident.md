@@ -1040,19 +1040,19 @@ Maybe that's a book for me to write to track down all these folks. But thank you
 [01:34:56] Art Bell:  
 It's certainly a book for somebody to write. Thank you, and to get it all straightened out. I guess straightened out is a pretty good word for it. Let's go here to the phone lines and say hi. You're on the air.
 
-[01:35:12] Caller 3:  
+[01:35:12] Caller 3 (Plasmon Polariton):  
 Hello. First time in Richmond, Virginia. Listening on WTWW shortwave, 5085 kilohertz.
 
 [01:35:18] Art Bell:  
 Yes.
 
-[01:35:19] Caller 3:  
+[01:35:19] Caller 3 (Plasmon Polariton):  
 John, I really want to thank you for doing the show. I think you and I-I wanted to thank you both for your service to the Air Force, but John, you in particular, I think, deserve a Purple Heart for the injuries that you received in service to your country, and I hope that you properly awarded that. If not, I think there'd be a lot of people pushing for that to happen. Now, I have taken the moniker you can see on Midnight Fans, which is one of Art Bell's fan sites, of Plasmon Polariton for a very good reason. Plasmon polariton is the kind of physics that's activated by these terahertz waves that can produce the kind of energy that you need to do a warp drive. And what a plasmon polariton is is it's a photon of, in this case, it would be terahertz light photons that are crawling along a dielectric plane with the electromagnetic field, the electric field pinned to the dielectric, and magnetic field free to move perpendicular to that. This is the kind of physics that's going to allow all kinds of new technologies, warp drives, very fast transfer of spaceships to Mars and nearby planets.
 
 [01:36:30] Art Bell:  
 Well, he certainly said that was exactly what's involved, right?
 
-[01:36:36] Caller 3:  
+[01:36:36] Caller 3 (Plasmon Polariton):  
 Yeah, and I think that I have written some stuff over at the Midnight Fan site that you might want to look at, John. That talks about this just a few days ago.
 
 [01:36:46] Art Bell:  

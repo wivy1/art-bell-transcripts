@@ -1643,73 +1643,73 @@ She's the transvestite hostess or host on VH1. that way, Bubba can have it both 
 [01:54:49] Art Bell:  
 Goodbye, sir. Oh my, it's getting to be late. East of the Rockies, you're on the air. Hello.
 
-[01:54:58] Caller 21:  
-Hey, Eric. This is Clinton Stevens Point, Wisconsin.
+[01:54:58] Caller 21 (Clint):  
+Hey, Eric. This is Clint in Stevens Point, Wisconsin.
 
 [01:55:00] Art Bell:  
 Yes, sir. How Stevens Point, Wisconsin, this morning?
 
-[01:55:03] Caller 21:  
+[01:55:03] Caller 21 (Clint):  
 Oh, it's beautiful this morning. Sun's just coming up. It's great. a couple of things. this is just you know nothing real heavy, but I have a theory on the West power outage.
 
 [01:55:16] Art Bell:  
 Oh yes.
 
-[01:55:16] Caller 21:  
+[01:55:16] Caller 21 (Clint):  
 Yeah. Remember your your caller? He called in a couple days ago. He said the aliens abducted him once a month.
 
 [01:55:22] Art Bell:  
 I recall. Yes.
 
-[01:55:23] Caller 21:  
+[01:55:23] Caller 21 (Clint):  
 And he developed a microwave weapon. Why? I think they just shut off all the power out west so they could get to him.
 
 [01:55:28] Art Bell:  
 You think so?
 
-[01:55:29] Caller 21:  
+[01:55:29] Caller 21 (Clint):  
 Yeah.
 
 [01:55:30] Art Bell:  
 Well, I, you know what I think about that power outage? Seriously, for a second, something is really, really fishy, and it relates to both outages. I've heard now three, or is it four, different explanations about what happened.
 
-[01:55:48] Caller 21:  
+[01:55:48] Caller 21 (Clint):  
 Mm-hmm.
 
 [01:55:48] Art Bell:  
 And I think the truth is, even though there's been a second failure up in the Idaho area, I don't think they know what the hell caused it.
 
-[01:55:55] Caller 21:  
+[01:55:55] Caller 21 (Clint):  
 Probably not. Yeah.
 
 [01:55:57] Art Bell:  
 And I think it's going to happen again, and I think that any system that that automatically will take down a third of the nation when there's a problem is a crazy system.
 
-[01:56:11] Caller 21:  
+[01:56:11] Caller 21 (Clint):  
 Yeah, not too efficient.
 
 [01:56:12] Art Bell:  
 Not very efficient. No.
 
-[01:56:13] Caller 21:  
+[01:56:13] Caller 21 (Clint):  
 Can I?
 
 [01:56:14] Art Bell:  
 The whole idea of a grid is to stop it, you know, stop the dominoes. It's like the dominoes are falling, and you reach out and put your hand in front of a falling domino and stop the rest from going down. That's my idea of how a grid ought to work. It seems to work just the other way around.
 
-[01:56:30] Caller 21:  
+[01:56:30] Caller 21 (Clint):  
 Yeah. I was wondering if I could get your fax number. My monitor's fried out, and I can't go online.
 
 [01:56:36] Art Bell:  
 You may indeed. It is area code seven zero two.
 
-[01:56:41] Caller 21:  
+[01:56:41] Caller 21 (Clint):  
 Okay.
 
 [01:56:42] Art Bell:  
 Seven two seven eight four nine nine.
 
-[01:56:46] Caller 21:  
+[01:56:46] Caller 21 (Clint):  
 Eight four nine nine.
 
 [01:56:47] Art Bell:  

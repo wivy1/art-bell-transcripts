@@ -809,19 +809,19 @@ Yeah, they have an absolute rare gift for putting the worst face on everything.
 [01:08:32] Art Bell:  
 They truly do. They truly do, my friend. Thank you. And so, in a weird kind of way, it has gone so far that it now has helped them. It's kind of like what we were talking. I think I brought it up on Dreamland last night. The Kennedy assassination. I have long said nobody is ever going to know the real story behind the Kennedy assassination. Are they? If somebody were to have the absolute unmitigated God-given truth about the Kennedy assassination-they'd go in front of a podium, call a bunch of reporters, and say, " Here it is-the latest and the real thing on the Kennedy assassination." Well, people would take it in, talk about it a little while, and pile it on top of the gigantic pile of theories about conspiracies regarding the Kennedy assassination. So it's-it's so convoluted by now, we would not know the truth if it bit us in the butt. A wild card line. You're on the air. Hi.
 
-[01:09:32] Caller 14:  
+[01:09:32] Caller 14 (Chris):  
 Oh, hi. I just felt I had to respond to what everyone will probably be seeing by now, and possibly in the future, is very poor image for the militia, and I'm not a militia member. Of course, we we know the some of us know the law means includes certain age brackets in Title Ten of the U.S. Code. But the reason I'm calling is because the media has participated in the attempted vilification of the two Georgia militia members and making.
 
 [01:10:10] Art Bell:  
 You're talking about the guys that were burying bombs.
 
-[01:10:13] Caller 14:  
-Actually, the Macon, as the Macon Telegraph reported in the on their May 7th issue that BATF special agent Stephen Gillis admitted many different things that the BATF planted the bomb-making materials, the alleged illegal materials on the property, and even after ten days, it was not tested to see what it was. And he also admitted that they were legally obtainable. And by the way, I have a videotape. If you're interested, of Nancy Lord, who is representing them, she came through Largo recently. And by the way, this is Kristen Seminole. I called last night also, and she said that they also that they went directly to. This is another admission, according to the Macon Telegraph. They went directly to the bomb-making material buried on Bob Starr's property, and they didn't check anywhere else on his property afterwards. Yeah,
+[01:10:13] Caller 14 (Chris):  
+Actually, the Macon, as the Macon Telegraph reported in the on their May 7th issue that BATF special agent Stephen Gillis admitted many different things that the BATF planted the bomb-making materials, the alleged illegal materials on the property, and even after ten days, it was not tested to see what it was. And he also admitted that they were legally obtainable. And by the way, I have a videotape. If you're interested, of Nancy Lord, who is representing them, she came through Largo recently. And by the way, this is Chris in Seminole. I called last night also, and she said that they also that they went directly to. This is another admission, according to the Macon Telegraph. They went directly to the bomb-making material buried on Bob Starr's property, and they didn't check anywhere else on his property afterwards. Yeah,
 
 [01:11:11] Art Bell:  
 It was probably a sting operation.
 
-[01:11:13] Caller 14:  
+[01:11:13] Caller 14 (Chris):  
 Well, he had bomb making classes. Actually, it's my understanding, but he did not have any materials with him. He only covered information.
 
 And Jimmy McCranie is another one who I know less about. The Macon Telegraph doesn't cover much about. And also, I just felt I should call in also about bills that are introduced, and one that is a very overthread is one that was introduced on April twenty fourth, Senate Bill seventeen hundred. It outlaws the use of body armor in the commission of a federal crime. And this is from Section nine. It says it shall be unlawful.
@@ -829,13 +829,13 @@ And Jimmy McCranie is another one who I know less about. The Macon Telegraph doe
 [01:11:51] Art Bell:  
 Wait a minute now! It outlaws the use of body armor in commission of a federal crime. Is that what I heard you say?
 
-[01:11:58] Caller 14:  
+[01:11:58] Caller 14 (Chris):  
 Yes, and it gets worse.
 
 [01:12:00] Art Bell:  
 Well, wait a minute. Wait a minute. Wait a minute. Isn't there already a law against, say, using a gun in commission of a federal crime, or any crime?
 
-[01:12:08] Caller 14:  
+[01:12:08] Caller 14 (Chris):  
 Oh, I'm sure.
 
 [01:12:09] Art Bell:  

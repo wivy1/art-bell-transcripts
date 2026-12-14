@@ -1229,7 +1229,7 @@ It was so funny, and
 Well, there are a couple things though about what we did. Thank you, that are not so funny. One is, as you point out, the first time we did this. I mean, everybody says it, everybody, that these creatures, if they exist, communicate telepathically. So I thought, what the heck? Have millions of people telepathically try and contact whoever they are and have them show themselves. The first time we did it, within two weeks. Phoenix. The second time we did it, within a few days, Las Vegas. So dare I do it again? Dare we do it again? I don't know. I'm not saying that we caused those massive sightings, but there is a lot of coincidence there. So I may pick a third time. I mean, the third time they say is the charm, right? First time caller line, you're on the air.
 
 [01:48:23] Caller 12 (Patricia):  
-Hi. Hi. This is Patricia Missoula, Montana.
+Hi. Hi. This is Patricia, Missoula, Montana.
 
 [01:48:28] Art Bell:  
 Hi there.

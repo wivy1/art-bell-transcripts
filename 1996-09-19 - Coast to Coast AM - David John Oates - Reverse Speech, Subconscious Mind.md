@@ -2935,37 +2935,37 @@ All I had this morning, and it was a really good show. Maybe you could have him 
 [02:52:08] Art Bell:  
 Ah, no doubt. Yeah, Pollywanna cracker really means dumb, stupid human. I'm hungry. East of the Rockies, you're on the air.
 
-[02:52:17] Caller 20:  
-Hi, this is Kristen Seminole, and I want to say that I'm out and about quite often, but usually I don't, I don't recognize it until I'm already out there. But I've found that it it helps quite a lot to move your neck if you if you feel the need to want to move much more quickly. But
+[02:52:17] Caller 20 (Chris):  
+Hi, this is Chris in Seminole, and I want to say that I'm out and about quite often, but usually I don't, I don't recognize it until I'm already out there. But I've found that it it helps quite a lot to move your neck if you if you feel the need to want to move much more quickly. But
 
 [02:52:37] Art Bell:  
 Well, a lot of people can't move at all.
 
-[02:52:40] Caller 20:  
+[02:52:40] Caller 20 (Chris):  
 Well, this has helped, but I've I found that moving my neck doesn't much faster. And the the it said that the energy comes in through your medulla oblongata at the the base of your your spine or the base your neck. I mean. And what did you
 
 [02:52:55] Art Bell:  
 Well, sir? What what did you think of the man who talked about the motor part of your brain and sleepwalking versus the intellectual part of your brain and sleep paralysis?
 
-[02:53:07] Caller 20:  
+[02:53:07] Caller 20 (Chris):  
 I don't know, but I believe your astral body resynchronizes with your physical body, and you just need to give it time.
 
 [02:53:14] Art Bell:  
 Well, right now my physical body has got to end the program.
 
-[02:53:18] Caller 20:  
+[02:53:18] Caller 20 (Chris):  
 Oh, thank you.
 
 [02:53:18] Art Bell:  
 Because that's it. So you you know what the honors are?
 
-[02:53:22] Caller 20:  
+[02:53:22] Caller 20 (Chris):  
 I believe so.
 
 [02:53:24] Art Bell:  
 Well, it’s been a while. All right. Well, let's hear your best shot.
 
-[02:53:27] Caller 20:  
+[02:53:27] Caller 20 (Chris):  
 Oh, good night, America.
 
 [02:53:30] Art Bell:  

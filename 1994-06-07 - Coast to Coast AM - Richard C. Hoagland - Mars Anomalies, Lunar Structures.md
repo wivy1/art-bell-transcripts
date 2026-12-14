@@ -3784,7 +3784,7 @@ Hi there. How you doing?
 Okay, sir. Where are you?
 
 [03:02:24] Caller 13 (Brian):  
-Oh, this is Brian Sacramento, KSTE.
+Oh, this is Brian, Sacramento, KSTE.
 
 [03:02:27] Art Bell:  
 Indeed. Welcome to the show. Go ahead.

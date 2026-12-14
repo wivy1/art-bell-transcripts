@@ -1373,7 +1373,7 @@ They probably still do.
 Well, not no, not so much anymore, Lori. Too many hours of similar prophecy have been on these airwaves and others, and people are beginning to collectively sort of wake up that something definitely is coming. So they don't. They people now tend not to disregard with a big chuckle the kinds of things you're saying so much anymore at all. East of the Rockies, you're on the air with Lori Toye.
 
 [02:00:14] Caller 8 (Albert):  
-Hello, Art. Hello, Lori. This is Albert Austin.
+Hello, Art. Hello, Lori. This is Albert, Austin.
 
 [02:00:17] Art Bell:  
 Austin, Texas. Yes, sir.

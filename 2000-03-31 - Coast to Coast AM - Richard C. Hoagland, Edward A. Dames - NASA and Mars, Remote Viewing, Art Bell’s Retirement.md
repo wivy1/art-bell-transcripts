@@ -1279,7 +1279,7 @@ It's a two part answer. They're naturals. People have natural ability if they le
 All right, wildcard line, you're on the air with Major Ed Dames. Good morning.
 
 [02:30:37] Caller 13 (Tim):  
-Hey, good morning. It's Missing Air Jet Tim from Cold Lake, Alberta. How you doing?
+Hey, good morning. It's Missing Learjet Tim from Cold Lake, Alberta. How you doing?
 
 [02:30:41] Art Bell:  
 Just fine, sir.
@@ -1320,13 +1320,13 @@ These are not U- These are not global governments that are doing it.
 [02:32:21] Art Bell:  
 Gotcha. Anybody else? All right. West of the Rockies. You're on the air with Major Ed Dames. Good morning. Hello. Oh no! Wait a minute. I didn't push button. Now you're on the air. Hello.
 
-[02:32:30] Caller 14 (David):  
-Hello, Art. It's Smoker David Mesa again. Yes. I got two questions for you and Ed Dames.
+[02:32:30] Caller 14 (Smoker Dave):  
+Hello, Art. It's Smoker Dave in Mesa again. Yes. I got two questions for you and Ed Dames.
 
 [02:32:38] Art Bell:  
 Yes. What are they?
 
-[02:32:38] Caller 14 (David):  
+[02:32:38] Caller 14 (Smoker Dave):  
 First, for Ed Dames, I wonder what he envisions in the future for the Phoenix, Arizona area. And the second question is, Art, when you get your legal troubles and everything settled?
 
 [02:32:52] Art Bell:  
