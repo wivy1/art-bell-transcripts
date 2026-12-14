@@ -532,10 +532,10 @@ Right?
 And and basically he said we're going to wait it out. He said we're going to be. He said we've been in the woods our whole lives. We'll just when you want anything, you just have to wait it out.
 
 [00:16:53] Art Bell:  
-Yeah, that's true. And we
+Yeah, that's true.
 
 [00:16:54] Dan Doty:  
-Basically took turns. I got close to it a few times, but I never could get any chance to take pictures of it. I could always tell when they're around.
+And we basically took turns. I got close to it a few times, but I never could get any chance to take pictures of it. I could always tell when they're around.
 
 [00:17:02] Art Bell:  
 Did you guys go out there with guns and cameras, or just cameras?
