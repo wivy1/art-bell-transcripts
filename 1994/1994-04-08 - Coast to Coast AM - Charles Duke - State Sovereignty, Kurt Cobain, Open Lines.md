@@ -325,7 +325,7 @@ And that's when I started to follow it. I pretty much agreed with what he was do
 Well, that pretty well matches my. I wasn't very happy with George Bush in the when, would just toward the end of his term, and I I feel in a way I may have contributed to the election of Bill Clinton. I don't know, but I I just was not happy with George Bush, and I I don't retract that now.
 
 [00:34:16] Caller 4:  
-What depresses me is now I'm later in life. I'm 35 years old, but I'm not that old. But what depresses me is I in this presidency, I've tried to get involved. Like during the tax hike, I called my senators. I called my congressmen. I urged them to vote against the tax hike, and they said, "What are you? Are you rich? Is this going to affect you?" I said, "No, I make about twenty-five to thirty thousand dollars a year. I'm not rich." They said, "Well, it won't affect you that bad." I said, "Well, the people that pay me, it's going to affect them."
+What depresses me is now I'm later in life. I'm 35 years old, but I'm not that old. But what depresses me is I in this presidency, I've tried to get involved. Like during the tax hike, I called my senators. I called my congressmen. I urged them to vote against the tax hike, and they said, "What are you? Are you rich? Is this going to affect you?" I said, "No, I make about $25,000 to $30,000 a year. I'm not rich." They said, "Well, it won't affect you that bad." I said, "Well, the people that pay me, it's going to affect them."
 
 [00:34:47] Art Bell:  
 Well, I think it is. Yeah, it is. If you really think about it, an indictment of them that they would say to you, "Look, it's not going to affect you. What do you care? Get out of my face." That's an indictment of them because it it it it presumes that they think you would only act on self-interest.
@@ -478,7 +478,7 @@ But forcing an employer to insure their people-that that's just not the American
 Well, you're also forced to be part of the social security system, aren't you?
 
 [00:42:34] Caller 6 (Chuck):  
-Yes, yes. The other thing, you take like some hospital charges. If you turn in a claim to your insurance company for a hospital charge, they they cheat on them things left and right. Now myself, years ago, I was working in a machine shop, and I had I pulled a muscle, and I went to the hospital on my own time, and I you know went there. I thought maybe I was having a heart attack or something because it was a chest muscle, and it showed up later on. You know, after I was working, but after I was off work, I mean. But anyway, they they assured me that everything was okay. But when I got the bill to turn into the insurance company, they had on their sutures, they had the six dollars for an aspirin that I was supposed to have had, and several other charges.
+Yes, yes. The other thing, you take like some hospital charges. If you turn in a claim to your insurance company for a hospital charge, they they cheat on them things left and right. Now myself, years ago, I was working in a machine shop, and I had I pulled a muscle, and I went to the hospital on my own time, and I you know went there. I thought maybe I was having a heart attack or something because it was a chest muscle, and it showed up later on. You know, after I was working, but after I was off work, I mean. But anyway, they they assured me that everything was okay. But when I got the bill to turn into the insurance company, they had on their sutures, they had the $6 for an aspirin that I was supposed to have had, and several other charges.
 
 [00:43:23] Art Bell:  
 All right, my friend, I'm going to have to hold it there. Listen on the air from Illinois, and that's one of the reasons we're getting this stupid socialized health care foisted off on us, it's because of a lot of people who are greedy out there, and to a large degree they have brought it on themselves. I've said that for a long time, and I still believe that now. We'll be back.
@@ -514,7 +514,7 @@ Out here in the West, we also have problems with relatively clean air compared w
 
 But you know, even with all of those mandates, It's what is on the horizon that is the most scary of all, and that is measures like H.R. 6, which is currently in the Congress. I'm sure most of your listening audience knows what H.R. 6 is, but it will allow the dissolution of school boards, school districts, reforming of school districts, firing of administrations, all by a bunch of bureaucrats from Washington. That's just one of the things.
 
-The reauthorization of OSHA is going to include state and local governments. In the past, it has not, but now in the reauthorization, state and local governments are included. We're a small state. Colorado is. We only have three and a quarter million people, but it's probably going to cost us five hundred million dollars to comply with that act. And of course, the federal government is exempt, in their inevitable fashion.
+The reauthorization of OSHA is going to include state and local governments. In the past, it has not, but now in the reauthorization, state and local governments are included. We're a small state. Colorado is. We only have three and a quarter million people, but it's probably going to cost us $500 million to comply with that act. And of course, the federal government is exempt, in their inevitable fashion.
 
 [00:49:45] Art Bell:  
 What about illegal aliens and mandates in that area with regard to welfare and education and all the rest of it? Would it have any effect there?
@@ -1734,9 +1734,9 @@ Okay, Dean. Welcome to the program.
 [02:14:57] Caller 25 (Dean):  
 I would like to discuss a few things with you, which I think could create a reversal program in our country. I don't necessarily like the leadership of President Clinton, and I feel like we're going into a pivotal downward effect, which we could possibly hit economic chaos. I consider President Clinton having a psychological profile of incompetency, supported by a lame duck Congress that is not giving us representation, which goes along with your previous guest, Representative Duke.
 
-And I am proposing that we go with a reversal program Where we start taking care of our own in the United States, and part of that is raising the standard minimum wage to ten dollars an hour with no exceptions and no loopholes, and having a straight ten percent payment of the gross income.
+And I am proposing that we go with a reversal program Where we start taking care of our own in the United States, and part of that is raising the standard minimum wage to $10 an hour with no exceptions and no loopholes, and having a straight ten percent payment of the gross income.
 
-With the incentive of raising the ten dollars an hour minimum wage, and of course we have senators standing in the shadows of their famous brothers doing nothing, which is part of the lame duck syndrome of Congress. They are not helping this country to economize, and there are no concrete plans coming from the current administration.
+With the incentive of raising the $10-an-hour minimum wage, and of course we have senators standing in the shadows of their famous brothers doing nothing, which is part of the lame duck syndrome of Congress. They are not helping this country to economize, and there are no concrete plans coming from the current administration.
 
 [02:16:29] Art Bell:  
 All right. Let's stop you there and ask you how this would occur. And I didn't understand what you meant by the ten percent. Are you talking about taxation?
@@ -1751,7 +1751,7 @@ So you'd want a ten percent flat tax, and you want a ten dollar basic minimum wa
 Yes.
 
 [02:16:44] Art Bell:  
-All right. And what about all of the business across America that would immediately either fire people or let them go rather than pay them the ten dollars an hour?
+All right. And what about all of the business across America that would immediately either fire people or let them go rather than pay them the $10 an hour?
 
 [02:16:54] Caller 25 (Dean):  
 It wouldn't work because incorporated in the ten and ten plan, and obviously I have aspirations for political office. I'm also saying that business is business, and incorporated in that would be a taxation on all business aspects of organized church churches. Now, if you stop to think about it, I don't have to defend the plan because with ten and ten plan, you can see that the federal deficit starts phasing itself out.
@@ -1759,7 +1759,7 @@ It wouldn't work because incorporated in the ten and ten plan, and obviously I h
 The only negative aspect would be rent control, and in my plans, going along with similar with Representative Duke, would be a delegation of authority of the presidency down through the house, down through the senate to our congressmen and state legislatures, and through that delegating that authority, that is giving our states more responsibility to come up with their own incentives, and also this whole healthcare plan that Clinton is proposing could be simplified and reduced to just simply you and I paying for our own healthcare.
 
 [02:18:14] Art Bell:  
-All right, sir. Thank you very much for the call. A lot of that sounds idyllic to me, and it seems to me that when you mandate, mandate again, you're doing what Representative Duke doesn't want. You're mandating things, and you're mandating something particularly stressful for a small business, because how do you mandate that a small business that only makes a certain percentage of profit would have to start paying this ten dollars per hour for jobs that are only arguably worth five dollars or four dollars or whatever the minimum wage currently is, and really aren't. Some of them arguably are are just barely worth that. So, I don't understand. You'd be mandating a lot of business to either lay people off and kill jobs, or go out of business altogether. And I don't, I don't know what you would achieve by that. On the first time caller line, you're on the air. Hello.
+All right, sir. Thank you very much for the call. A lot of that sounds idyllic to me, and it seems to me that when you mandate, mandate again, you're doing what Representative Duke doesn't want. You're mandating things, and you're mandating something particularly stressful for a small business, because how do you mandate that a small business that only makes a certain percentage of profit would have to start paying this $10 per hour for jobs that are only arguably worth $5 or $4 or whatever the minimum wage currently is, and really aren't. Some of them arguably are are just barely worth that. So, I don't understand. You'd be mandating a lot of business to either lay people off and kill jobs, or go out of business altogether. And I don't, I don't know what you would achieve by that. On the first time caller line, you're on the air. Hello.
 
 [02:19:12] Caller 26:  
 This is Denver, KNUS.
@@ -2108,7 +2108,7 @@ So. the impact of this comet is going to be on the opposite side of the planet.
 But we will then see the effects a few hours later. The NBC piece I saw said it will cause ripples that will actually be visible at or shortly after the moment of impact.
 
 [02:31:02] Caller 29:  
-Okay. Now the deal on that is, and like I said, I just read this in my last month's Astronomy magazine. They said that the ripples may be observable with a large telescope, which would probably be about a 20-inch telescope, which most people wouldn't even have access to one of those because they cost twenty or thirty thousand dollars.
+Okay. Now the deal on that is, and like I said, I just read this in my last month's Astronomy magazine. They said that the ripples may be observable with a large telescope, which would probably be about a 20-inch telescope, which most people wouldn't even have access to one of those because they cost $20,000 or $30,000.
 
 I can tell you, the one I have is an eight-inch Celestron, and that one there cost me about two thousand. So.
 
@@ -3111,7 +3111,7 @@ You know, I want to thank you on behalf of musicians all over the world for spen
 Well, I hope so. His his product is wonderful. He is a particular genius, and I think he's headed for Carnegie Hall. So I'm just trying to help out.
 
 [03:13:46] Caller 47 (Texas Bob):  
-Yeah. Well, he's he's been seen around, and you know, and and a lot of people have passed on him, who now will not because he's beginning to produce some money, which brings us to Kurt Cobain. You know, his problem is no different than every other musician who, in within a period of time, usually probably less than six or eight months, goes from making no money or owing a lot of money to making millions and millions and millions of dollars. He made twenty million dollars last year personally himself.
+Yeah. Well, he's he's been seen around, and you know, and and a lot of people have passed on him, who now will not because he's beginning to produce some money, which brings us to Kurt Cobain. You know, his problem is no different than every other musician who, in within a period of time, usually probably less than six or eight months, goes from making no money or owing a lot of money to making millions and millions and millions of dollars. He made $20 million last year personally himself.
 
 [03:14:17] Art Bell:  
 Wow!
