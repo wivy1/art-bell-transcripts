@@ -972,11 +972,8 @@ Okay.
 [01:16:44] Caller 13:  
 Now, the only thing I have a question of is we have not been successful in operating it because the EMF emissions are just horrible. Who exactly?
 
-[01:16:59] Unknown Speaker 11:  
-Excuse
-
-[01:17:01] Art Bell:  
-Me. Excuse me for a second. Who is we?
+[01:16:59] Art Bell:  
+Excuse me. Excuse me for a second. Who is we?
 
 [01:17:03] Caller 13:  
 Just an agency that I work for. And we cannot. The reason the ship had four generators. Number one, you have to create a large enough field in order to turn the wave into itself. Okay. Okay. Now, the another another question I have too is.
@@ -1125,25 +1122,25 @@ That's Marshall Barnes on a quest believes the Philadelphia experiment absolutel
 [01:23:27] Art Bell:  
 Once again, our 243 affiliate is KARN in Little Rock, Arkansas. Good to have you all with us. Now I'll review just a little bit of the. Well, I'll tell you what I'll do first. Actually, somebody sent me something today that I can't identify the person that sent it, but it's somebody up in Microsoft, that big company of bills up there. And as you know, I have been for some time a little reluctant to go to Windows 95, I'm a big computer buff, big computer fan. I've got a couple of Pentiums. I've got now a laptop and so forth and so on. So I'm thoroughly sunk. I'm thoroughly bitten by computers, and love them. But I've been hesitant to go to Windows 95, afraid of it. I've actually gone right up to the point where my finger hovered above. You know, I put in the CD and my finger hovered above the button, ready to go, make the change to Windows 95, and I just can't do it. I've heard so many stories. I've had so many faxes, people saying this and that about it. So I got kind of a kick out of it when somebody sent me this earlier today, from the inner circle, the very inner circle of Microsoft, comes the following production. Employees with too much time on their hands up there, I think.
 
-[01:24:55] Unknown Speaker 12:  
+[01:24:55] Unknown Speaker 11:  
 The producers of Airport 75 comes another epic tale of man versus machine. Charlton Heston stars in Windows 95.
 
-[01:25:05] Unknown Speaker 13:  
+[01:25:05] Unknown Speaker 12:  
 Product
 
-[01:25:06] Unknown Speaker 14:  
+[01:25:06] Unknown Speaker 13:  
 Support, how may I help you? Please, I can't save my document. I need your help. Damn, I'll have to duck you down. You see the save icon? You have to click it once. I I
 
-[01:25:18] Unknown Speaker 15:  
+[01:25:18] Unknown Speaker 14:  
 Can't, I'm scared. Every woman just gotta try. Okay, okay,
 
-[01:25:21] Unknown Speaker 14:  
+[01:25:21] Unknown Speaker 13:  
 I'll click it twice. I mean once. Let me know. No, we're
 
-[01:25:23] Unknown Speaker 16:  
+[01:25:23] Unknown Speaker 15:  
 Rebooting. We're gonna crash.
 
-[01:25:32] Unknown Speaker 12:  
+[01:25:32] Unknown Speaker 11:  
 And George Kennedy as billionaire Bill Gates. Windows 95, upgrading soon near you.
 
 [01:25:43] Art Bell:  
@@ -1788,22 +1785,22 @@ All right, stay on hold. I want to find out for one thing how that's not true. A
 [02:02:27] Art Bell:  
 Morning, everybody. This is Coast to Coast AM. Unscreened, uncharted talk radio, all night long, right here. Now, one more time, from the far north country, actually, Komal country.
 
-[02:02:49] Unknown Speaker 17:  
+[02:02:49] Unknown Speaker 16:  
 The producers of Airport 75 comes another epic tale of man versus machine. Charlton Heston stars in Windows 95.
 
-[02:02:58] Unknown Speaker 18:  
+[02:02:58] Unknown Speaker 17:  
 Product support. How may I help you?
 
-[02:03:02] Unknown Speaker 14:  
+[02:03:02] Unknown Speaker 13:  
 Please, I can't save my document. I need your help.
 
-[02:03:05] Unknown Speaker 19:  
+[02:03:05] Unknown Speaker 18:  
 Damn, I'll have to duck you down. You see the save icon? You have to click it once.
 
-[02:03:12] Unknown Speaker 14:  
+[02:03:12] Unknown Speaker 13:  
 I can't. I'm scared.
 
-[02:03:14] Unknown Speaker 17:  
+[02:03:14] Unknown Speaker 16:  
 Damn it, woman! You've got to try. Okay, okay, I'll click it twice. I mean once. I mean
 
 [02:03:37] Art Bell:  
@@ -1836,7 +1833,7 @@ Yes.
 [02:03:53] Caller 26 (Paul):  
 Yes. First of all, have you heard of a movie called The Horn Blows at Midnight?
 
-[02:03:58] Unknown Speaker 20:  
+[02:03:58] Unknown Speaker 19:  
 No.
 
 [02:03:59] Caller 26 (Paul):  
@@ -1872,7 +1869,7 @@ By the way, I've got to tell you, this is not easy. I our network has a sound li
 [02:04:55] Caller 26 (Paul):  
 I think I could get you two. There, there, there. Two films that I recall have very good horn sounds by themselves, clear, ringing, exactly the kind of thing you're looking for. One of the films is Planet of the Apes. Really, the hunting sequences in Planet of the Apes, where the gorillas are hunting the human beings, they have these hunting horns that they blow, and it's a very chilling kind of sound.
 
-[02:05:16] Unknown Speaker 21:  
+[02:05:16] Unknown Speaker 20:  
 That's
 
 [02:05:18] Caller 26 (Paul):  
@@ -2262,13 +2259,13 @@ Probably not is the answer. I would agree with that. Probably not. However, when
 [02:20:47] Art Bell:  
 Point of interest, and they are so exciting. You gotta see them sometime. And they do. Morning, everybody. This is Coast to Coast AM, whatever that is.
 
-[02:21:06] Unknown Speaker 14:  
+[02:21:06] Unknown Speaker 13:  
 Oh,
 
 [02:21:09] Art Bell:  
 There's a little piece of piano in the middle of this. It drives me absolutely nuts. Art, I'm not sure if all dogs go to heaven, but I'm pretty sure all cats go to hell. Signed, a cat hater in Bellingham, Washington. How could anybody hate cats? How could they? God, I love this
 
-[02:21:38] Unknown Speaker 22:  
+[02:21:38] Unknown Speaker 21:  
 Song.
 
 [02:21:44] Art Bell:  
@@ -2376,7 +2373,7 @@ Well.
 [02:25:54] Art Bell:  
 Anyway, Margot Kidder was abducted by aliens.
 
-[02:25:56] Unknown Speaker 23:  
+[02:25:56] Unknown Speaker 22:  
 Right.
 
 [02:25:57] Caller 36 (Jill):  
@@ -2682,7 +2679,7 @@ Anchorage, Alaska.
 [02:32:14] Caller 39:  
 Yeah.
 
-[02:32:15] Unknown Speaker 24:  
+[02:32:15] Unknown Speaker 23:  
 This
 
 [02:32:18] Caller 39:  

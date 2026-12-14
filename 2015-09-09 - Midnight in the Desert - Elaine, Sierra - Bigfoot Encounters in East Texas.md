@@ -1369,11 +1369,8 @@ He can sense it, and I've said I've been here for nine years, and I've had camer
 [01:49:54] Art Bell:  
 Yeah, I'm actually a whole bunch of
 
-[01:49:56] Unknown Speaker 11:  
-Audio
-
 [01:49:56] Caller 13 (Abby):  
-Recording. Though he doesn't sense the audio, just the video.
+Audio recording. Though he doesn't sense the audio, just the video.
 
 [01:50:00] Art Bell:  
 Actually, caller, a whole bunch of the other callers have verified that these things know how to evade cameras.
@@ -1426,16 +1423,16 @@ So more people than not appeared be believing you, Elaine, and and I do too. Not
 [01:53:14] Unknown Speaker 3:  
 Oh, Sierra, something's out here. I know.
 
-[01:53:29] Unknown Speaker 12:  
+[01:53:29] Unknown Speaker 11:  
 Oh
 
 [01:53:35] Unknown Speaker 8:  
 God. Get the camera. I got it. John, something's alive. Oh
 
-[01:53:37] Unknown Speaker 13:  
+[01:53:37] Unknown Speaker 12:  
 God. Listen. It's
 
-[01:53:37] Unknown Speaker 12:  
+[01:53:37] Unknown Speaker 11:  
 A bigfoot out in my front yard. Ah. Oh my God. Oh, oh my
 
 [01:54:03] Art Bell:  
@@ -1531,7 +1528,7 @@ I think since he has this new child that's come on and is growing, that he's cha
 [01:58:48] Art Bell:  
 Gotcha. All right. Well, I wouldn't like that. My guest is Elaine. No further ID than that. And Sierra, her son. They're in East Texas.
 
-[01:59:59] Unknown Speaker 14:  
+[01:59:59] Unknown Speaker 13:  
 In
 
 [02:00:40] Ross Mitchell:  
@@ -1636,7 +1633,7 @@ Well, again, Elaine is my guest. Her son Sierra is here as well, if needed, and 
 [02:09:50] Elaine:  
 Yes, I'm here.
 
-[02:09:50] Unknown Speaker 15:  
+[02:09:50] Unknown Speaker 14:  
 Okay,
 
 [02:09:51] Art Bell:  
@@ -1810,7 +1807,7 @@ Hi.
 [02:21:51] Caller 23:  
 Hi. I'm sorry. I have not been on the radio before either. I actually was told to call in, or actually listen to your show for the first time by a gentleman named David Ellis. He's part of the Olympic Project, and he thought I would be very interested in this story because I have the same thing happening here at my place.
 
-[02:22:07] Unknown Speaker 16:  
+[02:22:07] Unknown Speaker 15:  
 Really?
 
 [02:22:08] Caller 23:  

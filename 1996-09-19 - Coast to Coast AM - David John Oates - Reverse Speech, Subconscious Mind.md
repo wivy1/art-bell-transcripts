@@ -898,11 +898,8 @@ Because
 [00:56:20] David John Oates:  
 We can now have a way to trace the cognitive processes of children as they grow up. I do a lot of work with kids, and I've had a couple of kids being brought to me who have been a fairly traumatic experiences. And one of the problems facing child psychologists is what is this kid thinking? I mean, what is really going on inside this child's mind?
 
-[00:56:45] Unknown Speaker 2:  
-Reverse
-
-[00:56:46] David John Oates:  
-Speech goes straight to it. I mean, you know exactly what they're thinking and exactly what they're feeling.
+[00:56:45] David John Oates:  
+Reverse speech goes straight to it. I mean, you know exactly what they're thinking and exactly what they're feeling.
 
 [00:56:51] Art Bell:  
 All right, what have you got in good celebrities?

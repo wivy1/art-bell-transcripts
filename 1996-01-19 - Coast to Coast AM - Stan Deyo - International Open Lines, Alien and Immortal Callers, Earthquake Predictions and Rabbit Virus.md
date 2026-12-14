@@ -1714,11 +1714,8 @@ Okay. It has to do with HAARP.
 [01:46:16] Art Bell:  
 The Project HAARP. Yes.
 
-[01:46:18] Unknown Speaker 4:  
-Project
-
 [01:46:18] Caller 15:  
-HAARP. Yes, sir. Allow me. When I say this, these two things, I'm going to get off the line very quickly.
+Project HAARP. Yes, sir. Allow me. When I say this, these two things, I'm going to get off the line very quickly.
 
 [01:46:25] Art Bell:  
 That's fine. Say it.
@@ -1885,7 +1882,7 @@ I have no idea. I think I was. He told me number two, but I I kind of doubt that
 [01:50:00] Art Bell:  
 She may.
 
-[01:50:01] Unknown Speaker 5:  
+[01:50:01] Unknown Speaker 4:  
 She
 
 [01:50:01] Caller 16:  
@@ -1957,7 +1954,7 @@ Yes, we've raided your planet for hundreds of years.
 [01:52:11] Art Bell:  
 Mean you're from the devil? Is that what you're saying?
 
-[01:52:16] Unknown Speaker 6:  
+[01:52:16] Unknown Speaker 5:  
 Crap.
 
 [01:52:18] Art Bell:  
@@ -2012,7 +2009,7 @@ Right, thank you. I, I detect that if you were to continue with that, your voice
 [01:53:28] Caller 18 (John):  
 Oh, oh, Hello. Hello. Hi, Art. Hello.
 
-[01:53:33] Unknown Speaker 7:  
+[01:53:33] Unknown Speaker 6:  
 Sorry to bother you.
 
 [01:53:36] Art Bell:  
@@ -2422,7 +2419,7 @@ You wanted to, but you never did.
 [02:07:28] Art Bell:  
 I never did.
 
-[02:07:28] Unknown Speaker 8:  
+[02:07:28] Unknown Speaker 7:  
 Okay,
 
 [02:07:29] Caller 23 (Tim):  
@@ -2452,7 +2449,7 @@ Yes, sir. You're on the air. Turn your radio off.
 [02:08:44] Caller 24:  
 Is off now.
 
-[02:08:45] Unknown Speaker 9:  
+[02:08:45] Unknown Speaker 8:  
 That's
 
 [02:08:46] Art Bell:  
@@ -2491,7 +2488,7 @@ So then, as a 99th degree Mason, I could I could safely become president.
 [02:09:39] Caller 24:  
 Right.
 
-[02:09:40] Unknown Speaker 10:  
+[02:09:40] Unknown Speaker 9:  
 Okay.
 
 [02:09:40] Art Bell:  
@@ -2895,19 +2892,19 @@ I have plenty of money, actually. I'll tell you all about that, also.
 [02:23:30] Art Bell:  
 Oh, cool. All right. Well, then you can definitely hold on. Stay right there. We'll be right back.
 
-[02:23:45] Unknown Speaker 11:  
+[02:23:45] Unknown Speaker 10:  
 Shadows
 
 [02:23:46] Unknown Speaker 2:  
 Painting our faces, traces of romance in our hair. Heaven holding a half
 
-[02:23:57] Unknown Speaker 12:  
+[02:23:57] Unknown Speaker 11:  
 Moon,
 
 [02:24:54] Art Bell:  
 Well, you know she's got all the time in the world. And probably as much money as a Fed. So I take the opportunity to indulge myself a little bit. These, of course, are the Pointer Sisters, and I love them.
 
-[02:25:21] Unknown Speaker 13:  
+[02:25:21] Unknown Speaker 12:  
 I don't like this radio program.
 
 [02:25:29] Art Bell:  
@@ -2934,7 +2931,7 @@ Double sugar.
 [02:26:32] Caller 29 (Gabriella):  
 Yes, and both have obviously died.
 
-[02:26:35] Unknown Speaker 14:  
+[02:26:35] Unknown Speaker 13:  
 Pat
 
 [02:26:36] Art Bell:  
@@ -3072,7 +3069,7 @@ Well, I'm sure you'll have plenty of 22 year olds. Yeah, so that's regardless. Y
 [02:31:04] Caller 29 (Gabriella):  
 Yep, that's true. You may I may be there, but see the ones whoever these beings are, the one destroys others like us are. Can we can see each other? There's just something about the way we look to each other, or I when I see these people or whatever they are, I know instantly. I know that I have to get away, and they know that they have to come after me. So I I don't know if I'll do that now, but.
 
-[02:31:30] Unknown Speaker 15:  
+[02:31:30] Unknown Speaker 14:  
 Right.
 
 [02:31:31] Art Bell:  
@@ -3099,7 +3096,7 @@ Thank you, my dear.
 [02:31:54] Caller 29 (Gabriella):  
 All right.
 
-[02:31:54] Unknown Speaker 16:  
+[02:31:54] Unknown Speaker 15:  
 Bye bye. Bye.
 
 [02:31:57] Art Bell:  
@@ -3219,7 +3216,7 @@ Asking. No, no, no,
 [02:36:32] Caller 31 (Mike):  
 No,
 
-[02:36:32] Unknown Speaker 17:  
+[02:36:32] Unknown Speaker 16:  
 No,
 
 [02:36:32] Art Bell:  
@@ -3506,7 +3503,7 @@ I expect to be around a long time.
 [02:43:52] Art Bell:  
 The old picture of Dorian Gray, you know.
 
-[02:43:54] Unknown Speaker 18:  
+[02:43:54] Unknown Speaker 17:  
 No,
 
 [02:43:54] Caller 34 (Don):  

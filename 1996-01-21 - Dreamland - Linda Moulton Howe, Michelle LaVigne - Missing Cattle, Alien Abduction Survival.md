@@ -1621,14 +1621,8 @@ Yes, sir.
 [01:35:29] Caller 12 (Mark):  
 Yes, Michelle. I have two quick questions. Sure. you mentioned that that you asked these aliens some big questions. Could you elaborate on that? I believe was about our past, our religion, or whatever.
 
-[01:35:44] Unknown Speaker 20:  
-Excuse
-
-[01:35:44] Art Bell:  
-Me. I didn't
-
-[01:35:45] Michelle LaVigne:  
-Hear the question.
+[01:35:44] Michelle LaVigne:  
+Excuse me. I didn't hear the question.
 
 [01:35:45] Art Bell:  
 Okay. He said you asked some big questions about our past, our future, or religion. Some big questions. He asked, would you elaborate?
@@ -1642,7 +1636,7 @@ I would say I'm not even sure you should believe it based on some of the rest of
 [01:36:37] Caller 12 (Mark):  
 And yes, one more. And have you ever sensed any real sensitivity during these alien encounters, or do they come across like typical physicians. Yeah,
 
-[01:36:46] Unknown Speaker 21:  
+[01:36:46] Unknown Speaker 20:  
 That's
 
 [01:36:47] Art Bell:  
@@ -1708,5 +1702,5 @@ Thank you, Art.
 [01:39:54] Art Bell:  
 Bye, bye. Take care. That's it, folks. We are out of time. Again, my special edition book, one eight hundred eight six four seven nine nine one, from an area near Dreamland in the Pacific Southwest. I'm Art Bell. Actually, the High Desert. Good night. This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. mapped yet. Things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for
 
-[01:40:38] Unknown Speaker 22:  
+[01:40:38] Unknown Speaker 21:  
 Dreamland.
