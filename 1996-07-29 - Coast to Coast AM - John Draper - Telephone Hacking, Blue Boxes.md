@@ -2501,22 +2501,25 @@ Yes, sir.
 [01:55:23] Caller 11:  
 I've heard about a box. I don't know what they call them-blue, red, or purple-but a friend of mine told me there's actually boxes out that can turn
 
-[01:55:30] Unknown Speaker 5:  
-The phones into a home into microphones without having to bug the home. Yeah,
+[01:55:30] Caller 11:  
+The phones into a home into microphones without having to bug the home.
 
-[01:55:35] Caller 11:  
+[01:55:34] Unknown Speaker 5:  
+Yeah,
+
+[01:55:35] John Draper:  
 Let's call it an infinity bug. It requires some wiring on the phone in order to work.
 
 [01:55:39] Art Bell:  
 Oh, so they can't just do that from the office then?
 
-[01:55:43] Caller 11:  
+[01:55:43] John Draper:  
 No, but they'd have to actually like like modify the phone to some extent to have that work.
 
 [01:55:53] Art Bell:  
 In other words, somebody would have to, in effect, almost break into your apartment and.
 
-[01:55:58] Caller 11:  
+[01:55:58] John Draper:  
 Yeah, and replace the handset with another handset so that maybe have a live microphone in
 
 [01:56:03] Art Bell:  
