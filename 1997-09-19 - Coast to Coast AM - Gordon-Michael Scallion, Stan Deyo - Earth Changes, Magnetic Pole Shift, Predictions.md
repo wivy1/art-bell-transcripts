@@ -1523,7 +1523,7 @@ Actually, in a separate field but related, within the Nevada state, we have seve
 Yep.
 
 [02:53:21] Caller 15:  
-We're up and green lighted to go ahead and maintain, make sure that people's money is safe and all the transactions okay. You know, are in good hands.
+We're often green lighted to go ahead and maintain, make sure that people's money is safe and all the transactions okay. You know, are in good hands.
 
 [02:53:32] Art Bell:  
 If there's a national emergency, the one thing we have to preserve is our financial structure, huh?
