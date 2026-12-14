@@ -805,7 +805,7 @@ Yeah, but what?
 [01:22:27] Edgar Mitchell:  
 What?
 
-[01:22:28] Unknown Speaker 7:  
+[01:22:28] Unknown Speaker 2:  
 What?
 
 [01:22:28] Richard C. Hoagland:  

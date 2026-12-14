@@ -1017,7 +1017,7 @@ Focus, and
 [00:58:10] Art Bell:  
 That's right. Change
 
-[00:58:11] Unknown Speaker 6:  
+[00:58:11] Unknown Speaker 4:  
 My
 
 [00:58:11] Caller 7 (the Reverend):  
@@ -1044,13 +1044,13 @@ Take care.
 [00:58:17] Art Bell:  
 Have a nice day. All right. That is my advice. That's what I've done. Follow your own. You know, it sounds like something out of the Wizard of Oz or something, but follow your original founding principles. Television, radio, really with any endeavor, it doesn't have to be in the broadcast field. With any endeavor, if you form a company dedicated to quality, then no matter how you grow, you've got to find a way to continue that dedication to quality. And if you do, you will succeed. It is as simple as that. And generally, when people tell you that you can't do what you're doing, if you know they're wrong, then don't listen to them. One of the biggest mistakes you can make is begin to begin to listen to people who think they, now that you you've achieved some level of success, they are sure they know what you should do. Well, they don't. You know what you should do. You've always known. So keep doing it. That is my advice. And we'll be right back.
 
-[00:59:59] Unknown Speaker 7:  
+[00:59:59] Unknown Speaker 5:  
 Only
 
 [01:01:08] Art Bell:  
 Associated Press article headline: Huge quake rattles Aleutians, no damage. It was a huge earthquake, and there have been many, many aftershocks. The Aleutians are really shaken.
 
-[01:01:22] Unknown Speaker 8:  
+[01:01:22] Unknown Speaker 6:  
 Whew!
 
 [01:01:24] Art Bell:  
@@ -1465,7 +1465,7 @@ Never been in one.
 [01:23:52] Art Bell:  
 Charles is.
 
-[01:23:53] Unknown Speaker 10:  
+[01:23:53] Unknown Speaker 7:  
 Charles
 
 [01:23:53] Caller 12:  
@@ -1474,7 +1474,7 @@ Was laying in bed when that one hit St. Louis in ' 88, but it just kind of shook
 [01:23:56] Art Bell:  
 Little bit. Charles is a very unusual person.
 
-[01:23:59] Unknown Speaker 11:  
+[01:23:59] Unknown Speaker 8:  
 Oh,
 
 [01:23:59] Caller 12:  
@@ -2287,7 +2287,7 @@ Right. But at least they'll be able to do that to deduct the thing from charity.
 [02:03:20] Art Bell:  
 Well, I doubt they're going to get around to taxing churches at all, frankly, despite what you may have heard. Although, I think there is some constitutional basis for that argument. I don't want it to happen, but I consider it certainly possible. What a mess that would be.
 
-[02:04:29] Unknown Speaker 12:  
+[02:04:29] Unknown Speaker 9:  
 Up.
 
 [02:05:25] Art Bell:  
@@ -2665,7 +2665,7 @@ Yes,
 [02:19:43] Caller 32 (Scott):  
 And that was centered directly under underneath Coalinga, downtown Coalinga, and it was not something comparable in by any sense. I mean, no.
 
-[02:19:55] Unknown Speaker 13:  
+[02:19:55] Unknown Speaker 10:  
 Well,
 
 [02:19:56] Art Bell:  
@@ -2741,7 +2741,7 @@ But as a general rule, I believe that it is our life, your life, my life, and I 
 
 I've got more on this in a moment.
 
-[02:26:07] Unknown Speaker 14:  
+[02:26:07] Unknown Speaker 11:  
 Watson.
 
 [02:26:29] Art Bell:  
@@ -2822,7 +2822,7 @@ That's what he claims. Yes.
 [02:34:55] Caller 35 (Gary):  
 So would that make you a farmer or rancher?
 
-[02:34:57] Unknown Speaker 15:  
+[02:34:57] Unknown Speaker 12:  
 Ha ha.
 
 [02:34:58] Art Bell:  
@@ -2938,7 +2938,7 @@ Well, because
 [02:39:42] Caller 36:  
 We're afraid of the beef.
 
-[02:39:43] Unknown Speaker 16:  
+[02:39:43] Unknown Speaker 13:  
 Thank
 
 [02:39:45] Art Bell:  

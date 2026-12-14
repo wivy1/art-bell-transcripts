@@ -1030,7 +1030,7 @@ Other people must have had pieces as well, especially from the Corona site where
 [01:47:22] Art Bell:  
 All right. So it is reasonable to assume that people could have slipped them into pockets. People could have in
 
-[01:47:29] Unknown Speaker 9:  
+[01:47:29] Unknown Speaker 8:  
 Their
 
 [01:47:29] Stanton Friedman:  
@@ -1054,7 +1054,7 @@ Exactly.
 [01:50:15] Stanton Friedman:  
 And so it takes a lot of digging to come up with something. And also, there's a complication. I worked on classified nuclear programs. We often used exotic materials, things like lithium hydride, boron carbide, beryllium oxide, a tungsten, rhenium. I mean, weird stuff. Now, it may well be that there are special alloys created, special structures for various military programs that the average good scientist in the lab knows nothing about. And so you have to be very careful before you say this is odd. Therefore, extraterrestrial. You got to get somebody who can say, well, no, we didn't use that in our latest laser weapons device,
 
-[01:51:01] Unknown Speaker 10:  
+[01:51:01] Unknown Speaker 9:  
 Stuff
 
 [01:51:03] Stanton Friedman:  
@@ -1153,7 +1153,7 @@ Yeah.
 [01:58:03] Art Bell:  
 But that that he's
 
-[01:58:05] Unknown Speaker 11:  
+[01:58:05] Unknown Speaker 10:  
 Donating
 
 [01:58:06] Stanton Friedman:  
@@ -1180,7 +1180,7 @@ Well, there is something else, but I hope the guy who sent the stuff in is liste
 [02:00:40] Unknown Speaker 4:  
 All
 
-[02:00:41] Unknown Speaker 12:  
+[02:00:41] Unknown Speaker 11:  
 Right
 
 [02:00:41] Stanton Friedman:  
@@ -1276,7 +1276,7 @@ John Mack was also down there, wasn't he?
 [02:08:03] Stanton Friedman:  
 Well, that's what I was going to add, and we found out that John Mack had been down there, met with some of the witnesses.
 
-[02:08:09] Unknown Speaker 14:  
+[02:08:09] Unknown Speaker 12:  
 Wow.
 
 [02:08:10] Stanton Friedman:  
@@ -1318,7 +1318,7 @@ There
 [02:10:46] Stanton Friedman:  
 Are three bumps on the head as well,
 
-[02:10:48] Unknown Speaker 15:  
+[02:10:48] Unknown Speaker 13:  
 Incidentally,
 
 [02:10:49] Art Bell:  
@@ -1500,7 +1500,7 @@ Yeah. Hi. My name is Olaf from Los Angeles, and I had a statement regarding you 
 [02:24:28] Stanton Friedman:  
 Such rumors have been swirling around for more than a decade right there in Las Vegas or Dulce or other places Area 51 Groom Lake you name it I've heard these stories I've heard the claims at best it's in my gray basket I won't discount them. I won't say it can't be. It isn't, et cetera. But I have yet to see any convincing evidence that it is. And I recognize people are going to say, " Well, how about Bob Lazar?" And I hate to say it. I've done a lot of checking on Mr. Lazar. He is not a scientist. No degrees from anywhere. He didn't go to MIT or Caltech. He was not a scientist for Los Alamos. It's kind of a sad tale, and his UFO propulsion scheme won't work either. And I bring this up because I was on a Larry King show out of the desert. There.
 
-[02:25:18] Unknown Speaker 16:  
+[02:25:18] Unknown Speaker 14:  
 Oh,
 
 [02:25:19] Art Bell:  

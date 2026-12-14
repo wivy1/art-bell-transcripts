@@ -944,7 +944,7 @@ There is a broken chain of custody in tracking one's personality essence, if you
 [01:41:03] Art Bell:  
 It is. Major, hold on, we're at the bottom of the hour. Stay right there. PSI TECH, Major Ed Dames.
 
-[01:41:18] Unknown Speaker 4:  
+[01:41:18] Unknown Speaker 3:  
 Yo, hey yo.
 
 [01:41:58] Art Bell:  
@@ -1547,13 +1547,13 @@ Bill Clinton can beat Bill Clinton.
 [02:18:02] Caller 3 (Charlie):  
 Let me ask you a question. If you don't think Bob Dole can beat Bill Clinton, then why the heck do you want to damage this president, knowing that you got to live with him for another four years? This
 
-[02:18:11] Unknown Speaker 5:  
+[02:18:11] Unknown Speaker 4:  
 President,
 
 [02:18:13] Art Bell:  
 Look, I could not possibly do so well as what Mr. Clinton is doing himself right now. This is, this is, self-inflicted.
 
-[02:18:22] Unknown Speaker 6:  
+[02:18:22] Unknown Speaker 5:  
 Yeah.
 
 [02:18:23] Caller 3 (Charlie):  
@@ -2063,7 +2063,7 @@ Michael Reagan. Maybe maybe there's some cosmic justice.
 [02:38:42] Caller 12:  
 Well, you know, it's kind of a character for that station. I'm not going to mention which one, but I was really surprised because some guy was talking to I think George Putnam and mentioned you know he said that so and so he didn't use a polite term. He said on that other station.
 
-[02:38:59] Unknown Speaker 7:  
+[02:38:59] Unknown Speaker 6:  
 Yeah. it
 
 [02:39:00] Caller 12:  

@@ -6,7 +6,7 @@
 [00:00:18] Art Bell:  
 From the High Desert and the Great American Southwest. I bid you all good evening. It's a Friday night, Saturday morning program, or maybe it's Monday night, Sunday night, Monday morning. I don't know. Anyway, welcome to the best in live overnight talk radio. That's right, live, unscreened calls. It gets pretty wild in here, so buckle in for the ride. From the Tahitian and Hawaiian Islands all the way out across Flyover Country to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to Santa Country in the Pole. This is coast to coast AF, and I'm Art Bell. It's good to be here. We will do many strange and unusual things during the night tonight. It's going to be open lines. We may play a little truth or trash. I do that once every week or two, whether I need it or not. I'd like to welcome a new affiliate. Two hundred and seventy-one affiliates now. It is KAZM in check it out, folks, Sedona, Arizona. chanting country. We'll we'll ask them if how they feel about that. Seven eighty on the dial, same as K O H up in Reno, and covers Sedona like a blanket. They will be with us for the entire program, and it will take them a while to figure out what we do here. It's a different kind of talk radio, that's for sure. Anyway, welcome to the network in Sedona, and I want to take a second out to congratulate the man who runs my web page, Keith Roland. I got a fax. Actually, I got a ton of them. Email earlier today. This one, Robin from Houston, Texas, just wanted to take a second to congratulate all involved in the Art Bell web page. It appears that all the hard work going into the site is paying off. Guess what? You are now members of an elite class of websites that make up the top five percent of all sites on the internet. This is not an easy task. I've been developing web pages for a long time, and still have not been able to break into the top five percent. Keep up the good work and effort, Robin from Houston. Thank you, Robin. And Keith Rowland is the guy who does the magic up there. I supply some photographs and information as it comes in, but Keith Rowland is the magic behind that, and it is an honor to be named top five percent. It's kind of like going to the head of the class or something. There is a wealth of information on that page. Everything we talk about and photographs of just about all the anomalous things we talk about and strange things and you name it, it's up there. Real talk, real audio, so you can listen to the program worldwide on the internet. Three different sites for that, and it just keeps you right up with everything that's going on. So, you want to visit the award-winning web page? It is `www.artbell.com`. `www.artbell.com`, and I suggest you go take a look. Boy, is there a lot up there! Now, the news, such as it is: the Navy's top officer, Admiral Jeremy Boorda, as you know, a suicide, said to be. And it is over apparently honor. Honor. This is the man. This is the man. The first man ever to come from enlisted ranks to the top job in the Navy. His friends, his associates are shocked and grieving, and there is a great debate underway. He received a burial with full military honors at Andrews Air Force Base. One of the notes that he left, he left two notes, and we know partially of the contents of one. He left to the enlisted ranks in the Navy, and he said he would end his life rather than allow controversy over his medals and any harm to come to the Navy. It involved two V medals that he wore, indicating combat in Vietnam. To wear the medals required a specific citation, and the part of this that I don't quite understand is that of the higher-level Navy people that NBC interviewed last night about all of this, they said, " You know, he has a right to wear those medals. He had every right to wear them." There was an investigation underway by media publication. I think it was Newsweek, and he decided to end his life. That's really something to think about, isn't it? But honor in the military is honor, and I don't know. In a strange kind of way, it's kind of nice to know there is still honor out there. Not nice to hear about a death, and frankly, not. I don't fully understand it because they inter the people they interviewed, perhaps not wanting to speak ill of the dead. I don't know, but they said he had won the right to wear those. So you're tempted to say, " Boy, there's got to be more." Did he really kill himself over just this? Anyway, there it is. The value jet crash continuing in the news. Flight 592. By now, you know all about it. They're trying to put the pieces back together. So far, not many, and what they have is small-four percent of the airplane recovered. We may never know what happened. ValueJet has cut their schedule in half, causing havoc. The FAA says they are safe, and you can continue to fly. The military is not, and now half their flights are canceled. It looks like there was an explosion and possibly fire-maybe not-shortly after takeoff. Most of that airplane is buried very deeply in the swamp as she went nosing into that swamp and probably dug a hole. They may never get it. Another day of talks scheduled between the free men and the FBI, with a Colorado senator acting as middleman. His comments after a couple of days of talks, much like, not quite as dramatic as Bo Grites, but he says they're a long way apart. And I'm getting a lot of correspondence about the Free Men. Here's typical: the Free Men should have been overrun within the first few hours. Delay gives them control of the situation. If the Justice Department gives in to one demand, they'll not be satisfied. There will be more. There are no more. They're no more reliable than Hitler was regarding his promises. Well, I don't know about that. There was one time you recall they promised to come out when the state of Montana said they'd drop charges. They did within 24 hours, and they initially said, " Oh yes, celebrated." I think they thought that meant all charges would be dropped. Well, the answer to that is no, and I don't. I just I hope that this does not end poorly, and I am willing to interview anybody who can get to me from the freemen, and give them a fair shake here on the air. You know my general view about it. It is not favorable to the freemen. With what I know, and I've I've looked into this as carefully as I can. They are lawbreakers, and I believe they are lawbreakers using the shield of the patriot movement to hide behind. Frankly, that's my view. However, I'm more than willing to be fair and to give them an even shot as I would any guest I'd have on the program. And my guess would be they don't much like my tail end, but that's all right. They need not like me. They need only to understand that I give my guests a fair break, and that this is the largest live overnight talk show in the country and beyond in the world. And if they want a fair shake, I promise them that my attitude does not bear on my sense of professional conduct. And you know what that is with regard to guests. I like them to be able to say what they want to say, no matter where it goes, and no matter what eggs get broken along the way. I'll let them have their say, and I would do that. You can be sure with the Freeman. And I have had numerous debates on the topic. Okay, other news is something I want to talk to you about that we talked about yesterday morning, and I'm really serious about this. I am a gun advocate, a gun owner. I've owned guns all my life. I've trained with them. I've been to courses. I qualified and carried a concealed weapon for six years, and I wouldn't be without guns. But there's something I want to say. Lately, I've noticed a trend among callers, and that is that they have begun to regard the gun first, And the gun as the only protectorate of our freedoms. Well, it ain't so. The gun is our final protector of freedoms. A gun is our final resort in America. And toward that end, I thought it might be important, and we began to do it yesterday. And it occurred to me that it would make a very productive conversation to ask you what it is that makes us what we are. We are America. Who was it? Ronald Reagan said. You know, you can go to Japan or you can go to Germany, but you can never be a German, and you can never be a Japanese. You can be there, but you can't be that. In America, you can come and you can be an American. So the gun is not the only guardian of our freedom. What we are and what we believe about our country, the liberty we have, the aggressiveness, our aggressive nature. Was it? It was Patton. They were showing last night on NBC saying Americans love to fight. Any good red-blooded American loves to have a go to war to have a fight. That's aggressiveness. We traditionally have been a very independent group of people, rebellious. yes, we're rebellious. Yes, we're fighters. Yes, we're violent. The rest of the world looks at America and thinks of it as the Wild West. And compared to the rest of the world, it is. But it is part of what we are. We're inventive. We're entrepreneurs. We're not like the Japanese. Much as I like the Japanese, they're worker bees. They're almost a central consciousness. They are so homogenous. We are not. We're divergent. We're fighters. We get on here on the radio and we tear into each other six ways from Sunday. So you know we're a lot of things. Americans are a lot of things, and those things are not just protected by a gun. The gun is the last resort. What we are is protected by who we are, and if we lose our way, we'll lose our country. And I'll tell you something: if we lose who we are, we're not going to be able to get it back with guns. Are you following me here? The guns are a protection ultimately against the government gone wild, a suddenly oppressive government that would take our freedoms and our liberties-truly take them-some sort of police state. Then, yes, to hell with them. At that point, you grab a gun and you change it. That is not arguably what we have now, despite Freeman's claims and other things. That is not what we have now. We have freedom of travel. First Amendment is alive and well. Even the right to privacy, though infringed to some degree by the various wars we have underway, drugs, and the rest of them, still basically intact. Trial by jury, still, still available. If you need it, boy, if you need it, you really need it. So, I've noticed a trend of people beginning to suggest that the gun is the only avenue to freedom. Well, it's not. It's the final avenue, and what really, in my opinion, makes America sovereign and free-it's us, us-and if we change beyond deserving this, then we're going to lose it. I hope that I'm making some sense to you,
 
-[00:16:50] Unknown Speaker 2:  
+[00:16:50] Unknown Speaker 1:  
 Is it too late to establish the new version?
 
 [00:17:14] Art Bell:  
@@ -15,7 +15,7 @@ Listen, Coming up Sunday, this coming Sunday, on Dreamland, Brad Steiger and She
 [00:21:05] Art Bell:  
 Morning, all. It's good to be here. It'll be open lines, and we'll do whatever it is that that you guys want to do. How's that, dear Art? CBS News at the top of the hour is quoting Bo Grites as saying four leaders of the Freemen are forcing people. Did you hear me? Forcing people to stay at the compound against their will, including women and children. Other militias should think twice about people. People they are considering going to war for. These men sound like thugs to me. Think people, Debbie in Baton Rouge, Louisiana. Well, I cannot confirm that story, but if it is true, it sure as hell puts a different light on things, doesn't it? So CBS News reporting that many of those inside are virtual hostages. I would imagine that would, if true, certainly affect many of you, you and your thinking as well. It does put a different light on it, doesn't it?
 
-[00:22:18] Unknown Speaker 4:  
+[00:22:18] Unknown Speaker 2:  
 Coast to coast AM sure sounds great in the middle of the night, but you know you don't have to be nocturnal to enjoy this amazing show.
 
 [00:22:33] Art Bell:  
@@ -570,7 +570,7 @@ Later.
 [00:43:05] Art Bell:  
 You take care. That's right. About ooh thirteen. Anyway, thirteen years ago, I would say. Kind
 
-[00:43:15] Unknown Speaker 18:  
+[00:43:15] Unknown Speaker 3:  
 Of a long time, huh?
 
 [00:43:16] Art Bell:  
@@ -1736,7 +1736,7 @@ Okay, well, you got to put the decimal in there, or we don't know what you're ta
 [01:35:42] Caller 25:  
 Every single night they're out there playing music and noise and really computer game noises, and it's just sickening. And I've I've written to the FCC, but they don't seem
 
-[01:35:56] Unknown Speaker 30:  
+[01:35:56] Unknown Speaker 4:  
 To care. A friend of mine says they've been out there for
 
 [01:35:59] Caller 25:  
@@ -1745,7 +1745,7 @@ Years on that frequency.
 [01:36:00] Art Bell:  
 Yeah. Well, the FCC has reduced its monitoring, as you know. Yeah. And so I, I don't know. I think the best thing to do is to sort of just shame them into good behavior. Well,
 
-[01:36:15] Unknown Speaker 31:  
+[01:36:15] Unknown Speaker 5:  
 This is a good way to do it.
 
 [01:36:15] Art Bell:  
@@ -1766,13 +1766,13 @@ All right. All right, sir. Go and take a look. Yeah, I will. Thank you for the c
 [01:37:10] Ross Mitchell:  
 The new version of the Coast to Coast AM app is here now, available for Android as well as iPhone. For coast insiders, it offers the ability to download the most recent shows, so you can listen to them at your leisure. The new app also has listen live and streaming features, plus recaps, contacts, and upcoming show info. Coast insiders with Android System 4.0 and above, or iPhone, check out our new app at the Google Play or iTunes stores, or link from the Coast website. Looking for the truth, you'll find it on Coast to Coast AM.
 
-[01:37:45] Unknown Speaker 33:  
+[01:37:45] Unknown Speaker 6:  
 You and I have talked about the possibility of some nation getting very close to the United States with portable missile launchers, and then you know you launch a nuke into the atmosphere, it detonates, and it's history for us technologically, isn't it?
 
-[01:38:00] Unknown Speaker 35:  
+[01:38:00] Unknown Speaker 7:  
 Absolutely. Anybody that's involved in this issue asks, why have we not been thinking about this? I hope we straighten it out before we have to pay a terrible price.
 
-[01:38:08] Unknown Speaker 36:  
+[01:38:08] Unknown Speaker 8:  
 Well, I hope so too.
 
 [01:38:18] Art Bell:  
@@ -2207,7 +2207,7 @@ They do. They do
 [01:58:30] Art Bell:  
 Not.
 
-[01:58:30] Unknown Speaker 38:  
+[01:58:30] Unknown Speaker 9:  
 It's
 
 [01:58:30] Caller 33:  
@@ -2840,7 +2840,7 @@ Okay, how's that?
 [02:39:06] Art Bell:  
 That's better.
 
-[02:39:07] Unknown Speaker 48:  
+[02:39:07] Unknown Speaker 10:  
 That's
 
 [02:39:08] Art Bell:  

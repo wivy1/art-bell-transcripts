@@ -503,7 +503,7 @@ That's right. That's right. They cannot stand rebellion. We know that.
 [00:50:02] Art Bell:  
 Well, I don't think that you can let an example of we've got guns and so you can't touch us. They can't really let that stand.
 
-[00:50:09] Unknown Speaker 3:  
+[00:50:09] Unknown Speaker 1:  
 No.
 
 [00:50:10] Caller 10 (Kate):  
@@ -1271,7 +1271,7 @@ Not? That's
 [01:28:06] Caller 21:  
 The
 
-[01:28:06] Unknown Speaker 9:  
+[01:28:06] Unknown Speaker 2:  
 Strongly thought.
 
 [01:28:06] Art Bell:  
@@ -1436,7 +1436,7 @@ Right.
 [01:35:44] Caller 25:  
 And what was going on with the people down
 
-[01:35:46] Unknown Speaker 10:  
+[01:35:46] Unknown Speaker 3:  
 There? Mm-hmm.
 
 [01:35:47] Caller 25:  
@@ -2681,7 +2681,7 @@ Chupa Cabra.
 [02:34:49] Art Bell:  
 Chupa Cabra. If I can do anything, I'm going to get people to pronounce it correctly.
 
-[02:34:53] Unknown Speaker 17:  
+[02:34:53] Unknown Speaker 4:  
 Okay.
 
 [02:34:53] Caller 45 (James):  
@@ -2771,7 +2771,7 @@ Really?
 [02:37:01] Caller 46:  
 Sure it is.
 
-[02:37:02] Unknown Speaker 18:  
+[02:37:02] Unknown Speaker 5:  
 Huh.
 
 [02:37:02] Caller 46:  
@@ -2954,7 +2954,7 @@ They they set up their own bank. Oh. And then they.
 [02:44:01] Art Bell:  
 Well, in other words, in other words, look. If I set up my own bank, all right, and I I wrote a lien against some state senator, a senator I didn't like, or something like that. And you and wait a minute, let me finish. And and you came over to my house, and you did a bunch of work for me, and I paid you with this check, and you took it to your bank, and they laughed at you and said, " There's no money to pay you out of this." Now, would you feel that I did something wrong to you?
 
-[02:44:28] Unknown Speaker 21:  
+[02:44:28] Unknown Speaker 6:  
 Yeah,
 
 [02:44:28] Caller 50:  

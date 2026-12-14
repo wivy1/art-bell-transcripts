@@ -1745,7 +1745,7 @@ Yeah. Well, have a good trip.
 [01:39:27] Art Bell:  
 Oh, I plan on it. Thank you very much. I've thought about this six ways from Sunday. And why do I want to see it? Why do I want to see Russia, particularly Moscow, particularly dangerous as it is right now? And I'm not sure what my answer is. I just know I want to experience it. I want to see it for myself. And I have no good answer beyond that. I know it's dangerous. I know it's wild. And I know this is a particularly difficult political time in Russia. So why do I want to go into the middle of that? I don't know. I just do because, as they said about the mountain, it is there.
 
-[01:40:58] Unknown Speaker 8:  
+[01:40:58] Unknown Speaker 6:  
 Hillary, Hillary is at you. You will do as I say. You will take over the entire field of medicine. You will make it your own. You will socialize America.
 
 [01:41:13] Art Bell:  
@@ -1995,10 +1995,10 @@ I'm fully prepared to admit that the drug war is and has been an abject failure.
 
 West of the Rockies, you're on the air. Hello.
 
-[01:49:20] Unknown Speaker 9:  
+[01:49:20] Unknown Speaker 7:  
 Hello.
 
-[01:49:21] Unknown Speaker 10:  
+[01:49:21] Unknown Speaker 8:  
 Hello.
 
 [01:49:22] Art Bell:  
@@ -2159,7 +2159,7 @@ Yes.
 [01:56:18] Caller 37:  
 Okay. And something else that I was that I was wondering too. if if you look at all the major events that we had, like the earthquakes we had in Hong Kong a couple years back, here and stuff like that. every time, for some reason, every time something like that happens, there's always been sightings in the sky of a cluster of approximately ten lights. They keep showing up.
 
-[01:56:39] Unknown Speaker 11:  
+[01:56:39] Unknown Speaker 9:  
 Yeah. And
 
 [01:56:40] Caller 37:  
@@ -2347,7 +2347,7 @@ Okay, thank you. I appreciate the call. Yeah, I don't know. It was something sup
 
 Plotting the pyramids in Pasadena. So glad to hear it went well. First time callers call area 702-727-1222. No,
 
-[02:04:26] Unknown Speaker 12:  
+[02:04:26] Unknown Speaker 10:  
 No.
 
 [02:04:27] Art Bell:  
@@ -2750,7 +2750,7 @@ Wrong garage.
 [02:17:25] Caller 50:  
 Probably. Anyways, I'd like to say that marijuana it is addictive, because I used to be addicted to it psychologically.
 
-[02:17:34] Unknown Speaker 13:  
+[02:17:34] Unknown Speaker 11:  
 Huh.
 
 [02:17:34] Caller 50:  
@@ -2870,7 +2870,7 @@ Is that it?
 [02:20:13] Caller 51:  
 That's it.
 
-[02:20:14] Unknown Speaker 14:  
+[02:20:14] Unknown Speaker 12:  
 And
 
 [02:20:14] Art Bell:  
@@ -3486,7 +3486,7 @@ Hello, Eddie.
 [02:40:33] Caller 62 (Eddie):  
 Hi. I just wanted to say thank you for all the informative stuff that I get to listen to. Get a little nervous there, but I just wanted to mention that and hope everything gets to be okay. With the more information you turn out to give to us,
 
-[02:40:55] Unknown Speaker 16:  
+[02:40:55] Unknown Speaker 13:  
 So
 
 [02:40:55] Art Bell:  

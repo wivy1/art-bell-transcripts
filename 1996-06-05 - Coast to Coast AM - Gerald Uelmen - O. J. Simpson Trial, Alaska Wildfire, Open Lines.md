@@ -2075,7 +2075,7 @@ Well, I thought that maybe that caller who called from the
 [02:31:12] Art Bell:  
 IRS.
 
-[02:31:12] Unknown Speaker 12:  
+[02:31:12] Unknown Speaker 10:  
 Yes.
 
 [02:31:12] Caller 31:  
@@ -2183,7 +2183,7 @@ I think that he feels that us Alaskans and Hawaiians aren't really part of the U
 [02:36:35] Art Bell:  
 That's that's right. That's right. And because Alaska is generally a conservative place, I think that affects his. Oh yes,
 
-[02:36:44] Unknown Speaker 13:  
+[02:36:44] Unknown Speaker 11:  
 He
 
 [02:36:44] Caller 32 (Rachel):  
@@ -2204,7 +2204,7 @@ So I think that the worst part would be waiting.
 [02:37:03] Art Bell:  
 Well, that's bad, but being in its path is worse. Yeah,
 
-[02:37:07] Unknown Speaker 14:  
+[02:37:07] Unknown Speaker 12:  
 Is
 
 [02:37:07] Caller 32 (Rachel):  
@@ -2558,7 +2558,7 @@ Oh my God.
 [02:52:25] Caller 39 (Carl):  
 They had firefighters just arriving at the scene, and I then heard on the radio that the highway was closed. This was 30 seconds after I drove through. Is
 
-[02:52:40] Unknown Speaker 15:  
+[02:52:40] Unknown Speaker 13:  
 So
 
 [02:52:40] Caller 39 (Carl):  

@@ -318,7 +318,7 @@ Okay, I know my people. We're pretty we believe too much sometimes in these kind
 [00:36:51] Art Bell:  
 And slowly coming up through holes and getting people, huh? Mr. Bell, I first heard of the chupacabra about two weeks ago. I'm a truck driver. I had returned home when my wife said that some goats had been attacked a couple of miles from our home. This was televised locally in San Antonio. At first, I thought the animal chupacabra was a wolf. An animal was surprised to find out otherwise, mainly because I had seen something that may have been this animal. I was leaving Wichita Falls, Texas, headed south on U.S. 287. It was night. I'd barely left the city when I saw something descending into the light above the streetlights. I was scared at first because I thought it was a crop duster making a crash landing. Then I thought it was a hang glider. When it had descended into the light, I could see it was a bird. Let me tell you, it was huge, fifteen to twenty foot wingspan. Looked kind of like an owl to me, but because I was trying to dodge the thing, I can't tell you for sure what the thing was. You might see if they had any goat sucking in that area in the last couple of months. That's from Harold. Harold, who saw a chupacabra, he believes. The reports continue to come in. Over the weekend, front page in the L.A. Times. East of the Rockies, you're on the air.
 
-[00:38:23] Unknown Speaker 8:  
+[00:38:23] Unknown Speaker 2:  
 All right,
 
 [00:38:23] Caller 7 (John):  
@@ -875,7 +875,7 @@ Well, but you said that the Yeltsin is trailing Zaganas pretty badly. But as far
 [01:09:14] Art Bell:  
 That is not true.
 
-[01:09:15] Unknown Speaker 20:  
+[01:09:15] Unknown Speaker 3:  
 That
 
 [01:09:16] Art Bell:  
@@ -1355,7 +1355,7 @@ Yeah, no, it is fair that he asked that question. I think it's a reasonable plac
 [01:30:41] Caller 23 (Douglas):  
 Oh, but it's a change in the issue. If you say I'll change the issue, then we'll go on to a different no,
 
-[01:30:45] Unknown Speaker 37:  
+[01:30:45] Unknown Speaker 4:  
 No.
 
 [01:30:45] Art Bell:  
@@ -1577,7 +1577,7 @@ Paul. All right. The subject is the Turner Diaries, gentlemen, or at least the s
 [01:41:55] Caller 25 (Jim):  
 Well, let me start out by saying First of all, I have to say that I believe in God, and I have to say that I think God loves all people, whether they're white or black, equally.
 
-[01:42:09] Unknown Speaker 44:  
+[01:42:09] Unknown Speaker 5:  
 Uh huh.
 
 [01:42:10] Caller 25 (Jim):  
@@ -1652,7 +1652,7 @@ No, I'm
 [01:44:39] Caller 25 (Jim):  
 Not. Opinions? No,
 
-[01:44:40] Unknown Speaker 45:  
+[01:44:40] Unknown Speaker 6:  
 He's
 
 [01:44:40] Art Bell:  
@@ -1670,7 +1670,7 @@ That's what I watched it.
 [01:44:47] Art Bell:  
 Yeah, so did I.
 
-[01:44:48] Unknown Speaker 45:  
+[01:44:48] Unknown Speaker 6:  
 Well,
 
 [01:44:48] Caller 25 (Jim):  
@@ -2126,7 +2126,7 @@ I don't think that people should be strung up, though.
 [02:08:39] Art Bell:  
 You
 
-[02:08:39] Unknown Speaker 60:  
+[02:08:39] Unknown Speaker 7:  
 Don't,
 
 [02:08:39] Caller 32 (Beverly):  

@@ -611,7 +611,7 @@ There's a lot of there's a lot of people out there who would say this is just so
 [01:18:02] Edward A. Dames:  
 I would like. I mean, it's very attractive for all of us to to think that, and I'm not here trying to fuel any paranoia. But it's more than millennial madness. I kind of I think that maybe the Bible pinned it down, and that's we're it called it right years ago.
 
-[01:18:27] Unknown Speaker 2:  
+[01:18:27] Unknown Speaker 1:  
 I've called it.
 
 [01:18:28] Art Bell:  
