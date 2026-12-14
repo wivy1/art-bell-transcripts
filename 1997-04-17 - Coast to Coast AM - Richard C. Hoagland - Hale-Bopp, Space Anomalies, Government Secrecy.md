@@ -2309,47 +2309,43 @@ No, no, walking. They're walking, and I couldn't see. See, I only got in here be
 Well, there you go, Richard.
 
 [03:11:55] Richard C. Hoagland:  
-Let's just keep asking questions. It
+Let's just keep asking questions.
 
 [03:11:58] Art Bell:  
-Is the strangest, something
+It is the strangest, something most unusual story. We might have time for one more. Wildcard line, you're on the air with Richard Hoagland. Hi.
 
-[03:12:00] Art Bell:  
-Most unusual story. We might have time for one more. Wild Guard Line, you're on the air with Richard Hover. Hi.
-
-[03:12:10] Caller 6 (Dan):  
+[03:12:06] Caller 6 (Dan):  
 Good morning, General. This is Dan from Gardena, California.
 
-[03:12:15] Art Bell:  
+[03:12:10] Art Bell:  
 Yes, Dan.
 
-[03:12:16] Caller 6 (Dan):  
-Yes, sir. Richard. that
+[03:12:11] Caller 6 (Dan):  
+Yes, sir. Richard.
 
-[03:12:20] Caller 6 (Dan):  
-Another researcher is looking into, named Jose Escamilla.
+[03:12:12] Richard C. Hoagland:  
+Yes, sir.
 
-[03:12:33] Richard C. Hoagland:  
-No, I
+[03:12:13] Caller 6 (Dan):  
+I was wondering if you could please explain what rods are. I've heard about them, but I'm not really quite sure.
+
+[03:12:30] Art Bell:  
+It's something that another researcher is looking into, named Jose Escamilla.
 
 [03:12:35] Richard C. Hoagland:  
-Don't.
+No, I don't.
 
-[03:12:35] Art Bell:  
-All
-
-Right, east of the Rockies, you're on the air with Richard C. Hoagland.
+[03:12:36] Art Bell:  
+All right, east of the Rockies, you're on the air with Richard C. Hoagland.
 
 [03:12:39] Caller 7 (Rich):  
-Hello. Yeah, this is Rich calling from South Carolina. A-10 plane. Is it possible that might be different kind of bombs than than what they're telling us? Would
+Hello. Yeah, this is Rich calling from South Carolina. A-10 plane. Is it possible that might be different kind of bombs than than what they're telling us?
 
 [03:12:53] Art Bell:  
-Be on that airplane, not 500 pound bombs, but something more dire, Richard.
+Would be on that airplane, not 500 pound bombs, but something more dire, Richard.
 
 [03:13:00] Richard C. Hoagland:  
-Well, I mean, you can
-
-Pack a tactical nuke in in anything.
+Well, I mean, you can pack a tactical nuke in in anything.
 
 [03:13:03] Art Bell:  
 Sure.
