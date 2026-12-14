@@ -62,7 +62,7 @@ Yep. All of the energy costs, all of the fertilizers, and all of those things to
 Okay.
 
 [00:11:15] Joe Jobe:  
-Department of Energy did did that analysis, and what they determined was that there is an eighty percent reduction in carbon dioxide compared to to regular diesel fuel.
+Department of Energy did did that analysis, and what they determined was that there is an 80% reduction in carbon dioxide compared to to regular diesel fuel.
 
 [00:11:27] Art Bell:  
 Holy mackerel!
@@ -71,16 +71,16 @@ Holy mackerel!
 And
 
 [00:11:29] Art Bell:  
-Eighty percent.
+80%.
 
 [00:11:30] Joe Jobe:  
 And carbon dioxide, of course, is the primary greenhouse.
 
 [00:11:32] Art Bell:  
-Yeah, that's right. So eighty percent less.
+Yeah, that's right. So 80% less.
 
 [00:11:35] Joe Jobe:  
-Eighty percent. Seventy nine, seventy eight point nine percent.
+80%. 79%, 78.9%.
 
 [00:11:40] Art Bell:  
 That's that's very serious indeed. So it's environmentally friendly compared to what we have now. Is the true answer?
@@ -104,7 +104,7 @@ Exactly.
 So, how would this be different?
 
 [00:12:23] Joe Jobe:  
-Well, the primary there there are a couple of primary differences. First of all, that diesel fuel that's in that school bus has sulfur in it, and biodiesel essentially has no sulfur. And the second thing is biodiesel is it contains oxygen. It's about eleven percent oxygen by weight, whereas diesel fuel is just a straight hydrocarbon. It has no has no oxygen, and that the presence of oxygen causes it to burn more completely and combust more fully. And so the result, when you burn biodiesel in a diesel engine, is that it creates less of those particulates. That's what you see in that black smoke.
+Well, the primary there there are a couple of primary differences. First of all, that diesel fuel that's in that school bus has sulfur in it, and biodiesel essentially has no sulfur. And the second thing is biodiesel is it contains oxygen. It's about 11% oxygen by weight, whereas diesel fuel is just a straight hydrocarbon. It has no has no oxygen, and that the presence of oxygen causes it to burn more completely and combust more fully. And so the result, when you burn biodiesel in a diesel engine, is that it creates less of those particulates. That's what you see in that black smoke.
 
 [00:13:06] Art Bell:  
 What about horsepower? What about efficiency for the engine? Are the engines going to be every bit as powerful as they are now?
@@ -116,7 +116,7 @@ Yeah, well, pure biodiesel is is very comparable to to number two diesel fuel. I
 Would I notice the difference if I put a tank of bio in my RV diesel RV? Would I notice?
 
 [00:13:38] Joe Jobe:  
-You would most likely not notice the difference. You might you might notice a difference in fuel economy, perhaps up to seven percent seven percent difference in fuel economy.
+You would most likely not notice the difference. You might you might notice a difference in fuel economy, perhaps up to 7% 7% difference in fuel economy.
 
 [00:13:49] Art Bell:  
 Meaning more or less?
@@ -125,10 +125,10 @@ Meaning more or less?
 Less.
 
 [00:13:51] Art Bell:  
-Less. Oh, seven percent less. Oh,
+Less. Oh, 7% less. Oh,
 
 [00:13:53] Joe Jobe:  
-That's if you're using pure pure biodiesel. But most biodiesel currently is is being used in blends, and the most common blend is a twenty percent blend of biodiesel with eighty percent petroleum. And the reason for that there's a couple of reasons. First of all, the the twenty percent blend because biodiesel is an alternative fuel, it is more expensive currently than conventional petroleum-based fossil fuels because you know if
+That's if you're using pure pure biodiesel. But most biodiesel currently is is being used in blends, and the most common blend is a 20% blend of biodiesel with 80% petroleum. And the reason for that there's a couple of reasons. First of all, the the 20% blend because biodiesel is an alternative fuel, it is more expensive currently than conventional petroleum-based fossil fuels because you know if
 
 [00:14:21] Art Bell:  
 You tell me maybe you know why, but diesel used to be much less than even regular gas, and then it surpassed regular gas. And damn, if its price isn't headed toward you know the more expensive gas. So what's up with that?
@@ -158,7 +158,7 @@ It's supply and demand, but typically diesel fuel is has been less expensive. Bu
 I don't either, but we all suspect the worst. That is in terms of I don't know, dirty, rotten dealings on the part of the oil companies that are raping us. So, at what price level is diesel profitable? I mean, is there a price point as as the price of gas and number two diesel goes up? Is there a price point where biodiesel becomes even more attractive?
 
 [00:16:18] Joe Jobe:  
-Yes. The first of all, back in terms of the comparison to diesel and gasoline, one thing you know, most Americans don't really have a very good. The general public, the U.S. general consuming public, doesn't have a really good concept about diesel technology. Most people think in terms of gasoline because their personal vehicle is a gasoline vehicle. Only about two percent of Americans drive a diesel vehicle, which is is
+Yes. The first of all, back in terms of the comparison to diesel and gasoline, one thing you know, most Americans don't really have a very good. The general public, the U.S. general consuming public, doesn't have a really good concept about diesel technology. Most people think in terms of gasoline because their personal vehicle is a gasoline vehicle. Only about 2% of Americans drive a diesel vehicle, which is is
 
 [00:16:50] Art Bell:  
 That right?
@@ -167,13 +167,13 @@ That right?
 Which is unique because
 
 [00:16:52] Art Bell:  
-Did you say two percent?
+Did you say 2%?
 
 [00:16:54] Joe Jobe:  
-Two percent.
+2%.
 
 [00:16:55] Art Bell:  
-Two percent of Americans drive diesel. That's incredible. All right, look. Again, I've got this RV that's a diesel pusher, and I can tell you there's no difference between diesel and and gasoline in terms of of the way a vehicle performs. Period. Except the diesel gets better mileage than the the gas engine.
+2% of Americans drive diesel. That's incredible. All right, look. Again, I've got this RV that's a diesel pusher, and I can tell you there's no difference between diesel and and gasoline in terms of of the way a vehicle performs. Period. Except the diesel gets better mileage than the the gas engine.
 
 [00:17:13] Joe Jobe:  
 Right. And it's unique in to America because Europe, for example, about well, it's different country by country, but on average, more than half of the cars on the road are diesel.
@@ -194,7 +194,7 @@ So, so
 People, you're telling me people switch because it is better mileage, and they've got such high prices they can't afford not to do it.
 
 [00:17:58] Joe Jobe:  
-Exactly, fuel efficiency is much more important there, and a diesel engine is thirty to fifty percent more fuel efficient.
+Exactly, fuel efficiency is much more important there, and a diesel engine is 30% to 50% more fuel efficient.
 
 [00:18:06] Art Bell:  
 I know, it's astounding. Well, why have we not followed suit in in America? Just because our prices haven't been that high, or they've been artificially low, or what?
@@ -221,7 +221,7 @@ Oh sure.
 And and there's a stigma on performance because the the diesels were very slow and doggy and they were just awful and but but diesel technology has dramatically improved.
 
 [00:19:40] Art Bell:  
-Well, if it's so, you know, it's not so bad. Obviously, I mean, the whole thing's a a stupid myth. All of our truckers drive diesel or almost. I what the high ninety percentile drive one hundred percent. One hundred percent. Okay, there you go. They all drive diesel trucks, so that's what moves our goods across America. How's how's it get better than that?
+Well, if it's so, you know, it's not so bad. Obviously, I mean, the whole thing's a a stupid myth. All of our truckers drive diesel or almost. I what the high ninety percentile drive 100%. 100%. Okay, there you go. They all drive diesel trucks, so that's what moves our goods across America. How's how's it get better than that?
 
 [00:20:04] Joe Jobe:  
 Yeah, well, that's true. But the passenger cars right now, well, before this year, if you wanted to buy an American-made diesel vehicle, you had to you had to buy a three-quarter ton pickup, which is what I drove for the last five years. is a is an F three fifty pickup with a Power Stroke seven point three liter engine. Just absolutely loved it. But they do have Mercedes has been offering diesels diesel cars since the well since the late sixties, but in a in a very high performance vehicle since the eighties. I have one now, an eighty seven Mercedes Benz, a little four cylinder, and gets thirty seven miles to the gallon. It's wonderful.
@@ -239,13 +239,13 @@ Love. Heya, heyo. Heya, heya, heyo. Heya, heya, heyo. Heya, heya, heyo. Heya, he
 Talk with Art Bell, call the Wild Card line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. To talk with Art Bell from east of the Rockies, call toll free at eight hundred eight two five five zero three three. From west of the Rockies, call eight hundred six one eight eight two five five. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free eight hundred eight nine three zero nine zero three. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:58] Art Bell:  
-As you know, I'm a night owl, and as a good friend of mine says, that evil, God-forsaken sunshine. You have to be a night person to understand that point of view. But he's a pretty, pretty funny guy. Jim is his name, and he he works, loves the same shift that I love, and that's the all-night shift. I heard him talking one night about he he has to get asleep before the sun actually starts to come up, before that first little evil sliver of sun slips through the the slats and defiles his room. He sounds like Dracula or something, doesn't he? Anyway, he's funny to listen talk talk about it. I drive at night. I'm a night driver. I stay up at night, and so if I drive all night long and ride before the first evil sliver of sunshine, that's just great with me. And being out on the roads, the highways, the the major interstates, forty ten, you know those kind. I would say ninety percent of the traffic easily is eighteen wheelers. I mean, there's just good zillions of them out there transporting everything that you walk into a store and buy. Everything goes by road. These guys are out there, and believe me, they're out there in force at night. Thousands, millions, and millions and millions of gallons of diesel is required. So whether or not the American people have grasped the significance of having a vehicle that has a diesel engine, doesn't matter. The truck industry grasped it long ago. So there's plenty of market. Plenty of market for diesel. Trust me on that. We've got an expert on it, Joe Jobe, with the National Biodiesel Board, with us, and he'll be right back. Stay right where you are. When the
+As you know, I'm a night owl, and as a good friend of mine says, that evil, God-forsaken sunshine. You have to be a night person to understand that point of view. But he's a pretty, pretty funny guy. Jim is his name, and he he works, loves the same shift that I love, and that's the all-night shift. I heard him talking one night about he he has to get asleep before the sun actually starts to come up, before that first little evil sliver of sun slips through the the slats and defiles his room. He sounds like Dracula or something, doesn't he? Anyway, he's funny to listen talk talk about it. I drive at night. I'm a night driver. I stay up at night, and so if I drive all night long and ride before the first evil sliver of sunshine, that's just great with me. And being out on the roads, the highways, the the major interstates, forty ten, you know those kind. I would say 90% of the traffic easily is eighteen wheelers. I mean, there's just good zillions of them out there transporting everything that you walk into a store and buy. Everything goes by road. These guys are out there, and believe me, they're out there in force at night. Thousands, millions, and millions and millions of gallons of diesel is required. So whether or not the American people have grasped the significance of having a vehicle that has a diesel engine, doesn't matter. The truck industry grasped it long ago. So there's plenty of market. Plenty of market for diesel. Trust me on that. We've got an expert on it, Joe Jobe, with the National Biodiesel Board, with us, and he'll be right back. Stay right where you are. When the
 
 [00:26:05] Ross Mitchell:  
 World.
 
 [00:26:17] Art Bell:  
-Remember, everybody, we're not talking about some future science fiction dream. We're talking about right now. You go to a station that has biodiesel. You can you can fill up your truck and use it just as you would have used the regular diesel. Every bit is good. Eighty percent less harmful to the environment, much less harmful to human beings. Smells a whole lot better, and there's simply no reason not to do it. Or is there, Joe? In other words, the heck, forget the four wheelers for a minute. The big trucks are all using diesel by the millions and millions of gallons. So the market is ready now.
+Remember, everybody, we're not talking about some future science fiction dream. We're talking about right now. You go to a station that has biodiesel. You can you can fill up your truck and use it just as you would have used the regular diesel. Every bit is good. 80% less harmful to the environment, much less harmful to human beings. Smells a whole lot better, and there's simply no reason not to do it. Or is there, Joe? In other words, the heck, forget the four wheelers for a minute. The big trucks are all using diesel by the millions and millions of gallons. So the market is ready now.
 
 [00:26:58] Joe Jobe:  
 The biggest reason not to use it, Art, is it costs more and the other thing is
@@ -260,7 +260,7 @@ Well it differs differs by you know volume purchased and and region and what the
 Give me some kind of average some idea
 
 [00:27:28] Joe Jobe:  
-Yeah it's really tough to say but I'll take a swing at it well okay there are a couple of state incentives that are going on this summer for example the state of Minnesota has passed legislation that by this summer, two percent of all the diesel fuel sold in the state of Minnesota will be biodiesel. So it won't be any more expensive in Minnesota. In Illinois, truckers are using it because they are giving a state sales tax exemption on biodiesel blends.
+Yeah it's really tough to say but I'll take a swing at it well okay there are a couple of state incentives that are going on this summer for example the state of Minnesota has passed legislation that by this summer, 2% of all the diesel fuel sold in the state of Minnesota will be biodiesel. So it won't be any more expensive in Minnesota. In Illinois, truckers are using it because they are giving a state sales tax exemption on biodiesel blends.
 
 [00:28:03] Art Bell:  
 Really?
@@ -312,7 +312,7 @@ And so, bio diesel is getting less expensive, and it's closing that gap.
 The other thing is Joe, and the reason I'm so anxious, and I know the reason Willie Nelson is so anxious. You know, he's he's been a friend of the farmer for a long time, Joe, the American farmer, and the American farmer is on kind of hard times. But on the other side of the coin, the American farmer is the most efficient farmer, probably, or one of the most efficient in the world. We have a wonderful farming industry, and a fuel like this that comes from the ground would be one hell of a boost for America's farmers, right?
 
 [00:30:56] Joe Jobe:  
-America's farmers, absolutely, definitely, but America's food consumers and Americans in general, because it's going to help the economy. When you crush a soybean, you get eighty percent protein meal and twenty percent oil.
+America's farmers, absolutely, definitely, but America's food consumers and Americans in general, because it's going to help the economy. When you crush a soybean, you get 80% protein meal and 20% oil.
 
 The protein meal is used for food and feed, and the oil is used for cooking oil and salad dressings.
 
@@ -362,7 +362,7 @@ It it will, and soybeans are already facing, and the soybean market and soybean 
 All right. How much does the the cost, the current cost of biodiesel, have to do with its limited production. In other words, if production were to crank up on the national level to the area where I think we all would hope it would, wouldn't that also bring the price tend to bring the price down?
 
 [00:36:13] Joe Jobe:  
-Yes, it absolutely would. What we're moving to, what we're likely to move to in the in the coming years, beginning next year, diesel fuel, on road diesel fuel, and all the all your listeners out there that are truckers already know about this because truckers are. I have in my experience, truckers are very well informed and they know their business. Oh yes, your trucker audience out there knows that beginning next year there's going to be a ninety seven percent reduction in sulfur in diesel fuel in on on-road diesel fuel,
+Yes, it absolutely would. What we're moving to, what we're likely to move to in the in the coming years, beginning next year, diesel fuel, on road diesel fuel, and all the all your listeners out there that are truckers already know about this because truckers are. I have in my experience, truckers are very well informed and they know their business. Oh yes, your trucker audience out there knows that beginning next year there's going to be a 97% reduction in sulfur in diesel fuel in on on-road diesel fuel,
 
 [00:36:46] Art Bell:  
 Right?
@@ -374,13 +374,13 @@ And that is a that's going to create tremendous opportunity for biodiesel becaus
 Right?
 
 [00:37:10] Joe Jobe:  
-Well, because that that removal of sulfur also removes lubricity. There's most of the diesel fuel is going to have to have a lubricity additive added back to it. Biodiesel is highly effective as a lubricity additive. One percent biodiesel can improve lubricity by as much as sixty-five percent.
+Well, because that that removal of sulfur also removes lubricity. There's most of the diesel fuel is going to have to have a lubricity additive added back to it. Biodiesel is highly effective as a lubricity additive. 1% biodiesel can improve lubricity by as much as 65%.
 
 [00:37:27] Art Bell:  
 Wow!
 
 [00:37:28] Joe Jobe:  
-So it is. Wow! It is very likely that what will happen is, as we move forward into the into the implementation of ultra low sulfur diesel fuel, biodiesel offers an opportunity to to blend at the 157 refineries that we have right here in the United States. Put it in at two to five percent blend levels. Move it throughout the pipeline system, the distribution system. It's completely seamless, and we we have the opportunity to, in the very near term, to immediately displace up to five percent of our of our imported petroleum for diesel fuel use. There's really no other alternative. That's really serious. That is that is positioned that well to do that.
+So it is. Wow! It is very likely that what will happen is, as we move forward into the into the implementation of ultra low sulfur diesel fuel, biodiesel offers an opportunity to to blend at the 157 refineries that we have right here in the United States. Put it in at 2% to 5% blend levels. Move it throughout the pipeline system, the distribution system. It's completely seamless, and we we have the opportunity to, in the very near term, to immediately displace up to 5% of our of our imported petroleum for diesel fuel use. There's really no other alternative. That's really serious. That is that is positioned that well to do that.
 
 [00:38:13] Art Bell:  
 Got it. All right, listen, Joe. Question: You were a fraud investigator for the Missouri Attorney General's office, so you you look at the. You I'm sure your mind still tends to look for the holes, for the catches, for the, you know, fraud's a strong word, but I mean, you know, if there's something wrong with an idea like biodiesel, seems to me you would have sniffed it out and found it by now.
