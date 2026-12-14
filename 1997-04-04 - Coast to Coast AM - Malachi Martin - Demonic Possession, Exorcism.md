@@ -2039,25 +2039,10 @@ The church organization, yes. I always make that distinction out because there's
 West of the Rockies, you're on the air with Father Malachi Martin. Hello.
 
 [02:43:37] Caller 7 (Jack):  
-Hi, this
+Hi, this is Jack in Seattle.
 
-[02:43:38] Art Bell:  
-Is
-
-[02:43:38] Caller 7 (Jack):  
-Jack in Seattle.
-
-[02:43:39] Art Bell:  
-It's
-
-[02:43:40] Caller 7 (Jack):  
-Good
-
-[02:43:40] Art Bell:  
-To
-
-[02:43:40] Caller 7 (Jack):  
-Talk to you, Father Martin. Thank you. I happen to be a member of a different faith, but I've always been fascinated when you've been on the show. My question is, I'm 40 years old, and there's been so much talk, even in my own faith, of this being the last days and the second coming being just around the corner.
+[02:43:39] Caller 7 (Jack):  
+It's good to talk to you, Father Martin. Thank you. I happen to be a member of a different faith, but I've always been fascinated when you've been on the show. My question is, I'm 40 years old, and there's been so much talk, even in my own faith, of this being the last days and the second coming being just around the corner.
 
 [02:43:57] Unknown Speaker 18:  
 Yeah.
