@@ -211,10 +211,10 @@ Yes, I did. Thank you.
 There you are.
 
 [00:32:03] Caller 4:  
-I wanted to find out if there's any relevance in Arco Advanced Power Technologies with their involvement, or they had been involved early on in the HARP project, that the the purpose of their being involved more than anything else was to sell oil to the HARP project because it would involve only having to sell oil directly right there in Alaska rather than having to transport it any further away than absolutely necessary to reduce their cost to make maximum
+I wanted to find out if there's any relevance in Arco Advanced Power Technologies with their involvement, or they had been involved early on in the HAARP project, that the the purpose of their being involved more than anything else was to sell oil to the HAARP project because it would involve only having to sell oil directly right there in Alaska rather than having to transport it any further away than absolutely necessary to reduce their cost to make maximum
 
 [00:32:37] Art Bell:  
-Profit. The last word I heard on HARP was that it had been at least temporarily shut down. Right. I'm not sure that's accurate, but that's what I heard.
+Profit. The last word I heard on HAARP was that it had been at least temporarily shut down. Right. I'm not sure that's accurate, but that's what I heard.
 
 [00:32:47] Caller 4:  
 Yeah, the last that I had heard is that funding had been froze, but they had still gone ahead with testing in that. So where the money or funds came from, or whether they had funds left over in reserve from what had been approved and given to them in prior time is the only thing I could figure, or whether private interest behind it is actually funding it to accelerate their program.
