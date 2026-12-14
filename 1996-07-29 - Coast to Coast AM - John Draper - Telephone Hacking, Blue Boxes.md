@@ -1010,13 +1010,7 @@ Well,
 Or something like that,
 
 [00:56:45] John Draper:  
-Or something like that. As far as I could tell, what happened next, the the phone company basically contacted the Justice Department and
-
-[00:56:58] Art Bell:  
-The
-
-[00:56:58] John Draper:  
-FBI. to set up grand jury investigations in about ten different cities all over the country.
+Or something like that. As far as I could tell, what happened next, the the phone company basically contacted the Justice Department and the FBI. to set up grand jury investigations in about ten different cities all over the country.
 
 [00:57:08] John Draper:  
 The purpose of the grand jury investigation was to subpoena these young kids, who they they were able to trace back to quite a few people's phone lines that were on the two one one one conference. They then subpoenaed these people to testify before a grand jury.
@@ -2767,13 +2761,7 @@ Oh geez, here we go.
 Former blue boxer. Former, of course. Former, of course. After small problem. You too, huh? No. Well, I didn't get any, but the question is here. are you? Let me get this straight here. You're Captain. You were the one that had a little fun with the whistle that hit the proper tone.
 
 [02:02:48] Art Bell:  
-Yep. Then a little fun with
-
-[02:02:49] Caller 15 (Lakitus):  
-The
-
-[02:02:50] Art Bell:  
-Blue box, and
+Yep. Then a little fun with the blue box, and
 
 [02:02:50] Caller 15 (Lakitus):  
 Yeah,
