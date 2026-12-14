@@ -29,22 +29,22 @@ All right, if there is a vision, that vision thing that Bob Dole has so much tro
 Well, our vision was simply to, you know, when my my co-creator on Dark Skies is Brent Friedman, and I met Brent, and I think it was late 1994, and we started kicking around UFO ideas. He had some pretty interesting true stories to tell me, and and I'd done a lot of reading, and we started, you know, talking about what we knew, and the paradigm shift that we call that goes with Dark Skies was simply that instead of doing a science fiction show that might take place in the present or the future, near or far future, we would set it in the past. And once we made the decision to go back to the 60s to start our series. I think that was, you know, really what the vision was all about. And then we kind of expanded from there to say, let's try to do a TV series that's all about the the unification theory of of UFO. You can call it mythology or theology or actuality, whatever you want. But try to make sense of crop circles and animal mutilations and sky sightings and abductions, and try to to come up with one theory that would tie it all together.
 
 [00:07:10] Art Bell:  
-So it is going to deal with all of those things. Well, it's already really dealt with with crop circles.
+So it is going to deal with all of those things. Well, it's already really dealt with crop circles.
 
 [00:07:16] Bryce Zabel:  
-Well, we, you know, I mean, I think we planted a lot of seeds in our pilot and our first episode, and and you know, hopefully that we'll have a a very long run on NBC. In which case, we'll have time to to harvest a lot of those concepts. Obviously, with crop circles, we probably raised more questions about what the crop circle was really about than we answered. But on the other hand, it sure made for a very-I don't think I've seen a crop circle in a-I don't think I've seen a crop circle on a television series, and maybe not even in a film yet.
+Well, we, you know, I mean, I think we planted a lot of seeds in our pilot and our first episode, and you know, hopefully that we'll have a very long run on NBC. In which case, we'll have time to harvest a lot of those concepts. Obviously, with crop circles, we probably raised more questions about what the crop circle was really about than we answered. But on the other hand, it sure made for a very-I don't think I've seen a crop circle in a-I don't think I've seen a crop circle on a television series, and maybe not even in a film yet.
 
 [00:07:44] Art Bell:  
 Actually, I think you're right, Bryce. Hold on one second. I want to remind the audience of something. We're going to get into a lot of interesting areas, obviously here. And what I would like to do is tell you all that right now on America Online, in the Periscope area, it's called Periscope. My wife is presently sort of hosting a little get-together of people with regard to questions on Dark Skies. And if you have questions, that is one more avenue where you can broach them. So to get into that chat room, simply go onto America Online, enter keyword Art Bell, and it'll take you to the Periscope area. Or enter a keyword Periscope. That'll take you there. When you get there, go into the Grassy Knoll chat room, and if you have a question for Bryce or something about Dark Skies, pose it there, and she will take the best or the cream of the crop and bring them in here. All right. Back, Bryce. Research. Sure. There must have been a lot of research. No matter what you ended up doing, dramatically or with dramatic license, you had to start out with a base of what you thought reality was.
 
 [00:08:59] Bryce Zabel:  
-Sure. although I am sure that a lot of your listeners tonight are going to call in and want to discuss what they see as inconsistencies or you know incorrect takes on things, and and you know I welcome that. I mean it's a it's like any TV series. That's the the the thing that differentiates a TV series, I guess, from a film is that just because you put an episode on doesn't mean it's not a work in progress. So we'll be able to you know learn and continue to learn. But in answer to your question about what kind of research went into it, you know I've been reading on this subject for a number of years, like I'm sure most of your your viewers, your listeners have have been doing, and and Brent has certainly been interested in it as well. So we started with a base. I've got a fairly large library of UFO materials and so forth, and then of course we kind of dipped our toe in some of the stuff that we're finding on the internet, and and I have to admit, you know, the more you read, the the more you realize you might as well just take your own crack at what you think might work, because there's so many theories and counter theories out there that you know almost anything you do is mutually inconsistent with some other theory.
+Sure. although I am sure that a lot of your listeners tonight are going to call in and want to discuss what they see as inconsistencies or you know incorrect takes on things, and you know I welcome that. I mean it's a it's like any TV series. That's the thing that differentiates a TV series, I guess, from a film is that just because you put an episode on doesn't mean it's not a work in progress. So we'll be able to you know learn and continue to learn. But in answer to your question about what kind of research went into it, you know I've been reading on this subject for a number of years, like I'm sure most of your your viewers, your listeners have have been doing, and Brent has certainly been interested in it as well. So we started with a base. I've got a fairly large library of UFO materials and so forth, and then of course we kind of dipped our toe in some of the stuff that we're finding on the internet, and I have to admit, you know, the more you read, the more you realize you might as well just take your own crack at what you think might work, because there's so many theories and counter theories out there that you know almost anything you do is mutually inconsistent with some other theory.
 
 [00:10:05] Art Bell:  
 Was it was it an avocation for you before vocation?
 
 [00:10:09] Bryce Zabel:  
-Well, it was an interest, and and and I just happen to think it's a very dramatic, you know, area to work in. Also for myself, I I happen to believe in the the reality of the UFO phenomenon, which not a lot of people that I've run into necessarily share my beliefs. Certainly among a lot of the people that we've had to take the series out to and discuss it with, a lot of them see it simply as a dramatic creation with, you know, no bearing in reality. So, you know, Brent and I keep our own opinions, you know, closely held and try to make an entertaining show, and everybody seems to be happy.
+Well, it was an interest, and I just happen to think it's a very dramatic, you know, area to work in. Also for myself, I I happen to believe in the reality of the UFO phenomenon, which not a lot of people that I've run into necessarily share my beliefs. Certainly among a lot of the people that we've had to take the series out to and discuss it with, a lot of them see it simply as a dramatic creation with, you know, no bearing in reality. So, you know, Brent and I keep our own opinions, you know, closely held and try to make an entertaining show, and everybody seems to be happy.
 
 [00:10:45] Art Bell:  
 What's your background?
@@ -56,7 +56,7 @@ Well, you know, I started in radio in Eugene, Oregon, about 20 years ago.
 Oh my!
 
 [00:10:51] Bryce Zabel:  
-And and I kind of got into that TV journalism thing, did local news in Oregon and Arizona, and I came to Los Angeles back in 1980 as the first CNN correspondent.
+And I kind of got into that TV journalism thing, did local news in Oregon and Arizona, and I came to Los Angeles back in 1980 as the first CNN correspondent.
 
 [00:11:02] Art Bell:  
 No kidding.
@@ -68,19 +68,19 @@ Yeah, that was kind of a kind of a kick because at the time I gave up an anchor 
 That's right.
 
 [00:11:19] Bryce Zabel:  
-And and, but all of us who started it, CNN, believed in the concept. We thought that if television could really be that global force, that maybe we could, you know, help make make things better. And I think that in retrospect, it looks like CNN's turned out to be a pretty good bet.
+And, but all of us who started it, CNN, believed in the concept. We thought that if television could really be that global force, that maybe we could, you know, help make make things better. And I think that in retrospect, it looks like CNN's turned out to be a pretty good bet.
 
 [00:11:34] Art Bell:  
 Oh, it certainly has.
 
 [00:11:35] Bryce Zabel:  
-Yeah. So you know, the journalism was my my, you know, first foray into having to write, you know, for television, writing words and pictures together to to match. About ten years ago, my wife suggested I give screenwriting a try, and I'd never even seen a screenplay at the time. And got a couple of them and and said, this looks okay. You don't have to know that many adjectives and adverbs to to write a screenplay. So I gave it a shot, and the first two scripts I wrote became TV series, which is incredibly fortuitous and lucky. But
+Yeah. So you know, the journalism was my my, you know, first foray into having to write, you know, for television, writing words and pictures together to match. About ten years ago, my wife suggested I give screenwriting a try, and I'd never even seen a screenplay at the time. And got a couple of them and said, this looks okay. You don't have to know that many adjectives and adverbs to write a screenplay. So I gave it a shot, and the first two scripts I wrote became TV series, which is incredibly fortuitous and lucky. But
 
 [00:12:07] Art Bell:  
 So you're going to encourage a million people to give it all up and go to Hollywood, and that just doesn't happen, does it? No, it
 
 [00:12:13] Bryce Zabel:  
-It really doesn't, and and you know I I think it's very unusual, and I certainly have had a hard time. I thought at the time, well, this is pretty cool. You just write a a script and they make a TV series out of it, and they send you residual checks. But I was disabused of that over the years. So I'm, for example, getting Dark Skies on in the the in you know at the quality level that it's at right now is really a dream for me.
+It really doesn't, and you know I I think it's very unusual, and I certainly have had a hard time. I thought at the time, well, this is pretty cool. You just write a script and they make a TV series out of it, and they send you residual checks. But I was disabused of that over the years. So I'm, for example, getting Dark Skies on in the the in you know at the quality level that it's at right now is really a dream for me.
 
 [00:12:37] Art Bell:  
 When you guys walked in the door at NBC and they said, okay, what have you got? And you said, well, we've got this thing on UFOs.
@@ -92,7 +92,7 @@ Sure.
 What kind of reception did you get? Well,
 
 [00:12:47] Bryce Zabel:  
-I got to tell you, we-that's kind of normally how you might sell a TV series. But everything about getting Dark Skies on the air has been a little different than what normally is the the procedure. For example, when Brent and I decided to do this, one of my greatest concerns was that if we just simply went in and pitched kind of a cool UFO story, somebody could dismiss it by saying, " Well, that's really a terrific story, but you can never come up with five years worth of stories for it." So Brent and I decided to work very hard to answer that objection. So we literally arced out five seasons worth of stories, wrote a timeline that went from seventy-five million BC to the year two thousand and eight, and packaged it all up in this ultra classified briefing book. So by the time we actually and and and of course we sent that around to well actually Jeff Sagansky at Sony picked up on it right away and by the time we got to the the various networks we knew we had a pretty hot property.
+I got to tell you, we-that's kind of normally how you might sell a TV series. But everything about getting Dark Skies on the air has been a little different than what normally is the procedure. For example, when Brent and I decided to do this, one of my greatest concerns was that if we just simply went in and pitched kind of a cool UFO story, somebody could dismiss it by saying, " Well, that's really a terrific story, but you can never come up with five years worth of stories for it." So Brent and I decided to work very hard to answer that objection. So we literally arced out five seasons worth of stories, wrote a timeline that went from seventy-five million BC to the year two thousand and eight, and packaged it all up in this ultra classified briefing book. So by the time we actually and of course we sent that around to well actually Jeff Sagansky at Sony picked up on it right away and by the time we got to the the various networks we knew we had a pretty hot property.
 
 [00:13:45] Art Bell:  
 Wait a minute, five five seasons in one book?

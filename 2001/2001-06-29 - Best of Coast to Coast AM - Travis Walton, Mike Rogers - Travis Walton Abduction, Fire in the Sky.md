@@ -63,7 +63,7 @@ Okay. I guess at the time also the movie went into the thing that you had some f
 Ah, the movie took a few liberties. I wasn't really having financial troubles. I was having troubles trying to live the American dream and have quite as much as I wanted. I guess.
 
 [00:02:58] Art Bell:  
-Mm-hmm. And and then it covered a little piece where Travis drove up on a motorcycle and wanted to start a motorcycle shop there. Is that right, Travis?
+Mm-hmm. And then it covered a little piece where Travis drove up on a motorcycle and wanted to start a motorcycle shop there. Is that right, Travis?
 
 [00:03:08] Travis Walton:  
 Yeah.
@@ -81,7 +81,7 @@ So the movie, the movie at least was pretty true in that area.
 Yeah, I was kind of into motorcycles at the time.
 
 [00:03:29] Art Bell:  
-All right, scene. I guess. Yeah. Scene shifts, and you guys are on the way up to the mountains to do the contract, and on the way up, Travis, you got into kind of a thing, a bit of a friction with with Allen Dalis.
+All right, scene. I guess. Yeah. Scene shifts, and you guys are on the way up to the mountains to do the contract, and on the way up, Travis, you got into kind of a thing, a bit of a friction with Allen Dalis.
 
 [00:03:42] Travis Walton:  
 Yeah, well, you know he was kind of a wild guy, and he'd had a little friction with probably several of the guys on the crew at various times.
@@ -99,7 +99,7 @@ Okay. Then you, on the way down, I guess, you both saw something, some sort of g
 Well, we could see it through the trees, and you know, first we didn't know really what it was. We thought it might be a forest fire, but it was more of a golden color rather than a red color.
 
 [00:04:39] Art Bell:  
-And and then it apparently moved.
+And then it apparently moved.
 
 [00:04:43] Travis Walton:  
 Well,
@@ -159,7 +159,7 @@ Yeah, yeah, I guess it was me. as soon as we got around this this group of trees
 Okay, in the movie, and again, it's you know, I'll tell you what the movie did, or I'm sure you know what the movie did. They showed it to be a craft, but then at other times they showed it to be sort of a living light almost. Did they get that right, or how would you describe what you saw?
 
 [00:07:43] Travis Walton:  
-What what we saw was very distinct as as a mechanical object with you know hard angular edges. It didn't have the shape that they gave it in in the movie. Now the guys described it as looking to be the color of molten metal coming out of a blast furnace, but you know they're talking about white hot, golden hot, you know.
+What what we saw was very distinct as as a mechanical object with you know hard angular edges. It didn't have the shape that they gave it in the movie. Now the guys described it as looking to be the color of molten metal coming out of a blast furnace, but you know they're talking about white hot, golden hot, you know.
 
 [00:08:06] Art Bell:  
 Sure.
@@ -243,7 +243,7 @@ Six in the truck, and Travis
 Out there under the craft. So there's Travis under the craft. How much time went by, Travis, before before your memory either ends or that bolt of light hit you?
 
 [00:11:38] Travis Walton:  
-It was just seconds because as soon as it started to to move, you know, I jumped for cover. And resolved, I made up my mind to get out of there and get back to the truck like they were saying.
+It was just seconds because as soon as it started to move, you know, I jumped for cover. And resolved, I made up my mind to get out of there and get back to the truck like they were saying.
 
 [00:11:51] Art Bell:  
 Mm-hmm.
@@ -285,7 +285,7 @@ Well, he looked dead flying through the air, and he sure looked dead when he hit
 Okay,
 
 [00:13:58] Mike Rogers:  
-So I was rolled up around him, and and we were we were headed down the road.
+So I was rolled up around him, and we were we were headed down the road.
 
 [00:14:03] Art Bell:  
 I can imagine you were, and you say it was almost immediate. You didn't want to end up like you thought he was.
@@ -327,7 +327,7 @@ And you know, crashed down on its shocks real hard, and. All right, yeah, it was
 How far down the road going? I guess, still going down the mountain, right? How far down the mountain did you get? How much further away from the scene did you get before you started talking about stopping and going back?
 
 [00:15:10] Mike Rogers:  
-Ah, not probably not even a quarter of a mile. You know, we, me and Ken Peterson, who was sitting right next to me, the one sitting between Travis and I on the front seat of the truck, he was the next oldest to myself. He was only two years younger than me. He was 26. I was 28. And he was like the the next oldest. Travis was actually four years younger than that. But Ken and I both seemed to realize about the same time that you know here we are flying down the road like this, but it was like as soon as I could see that it wasn't following us. As soon as you could tell from looking in the rearview mirror and the other guys looking back, and it's not following us. Whatever it is, it's still way back there. We've got a quarter mile distance between us. In fact, in the trees, we've lost sight of it. And then, then it's not quite so panic-y. It's like you know, what do we do? We we left Travis back there.
+Ah, not probably not even a quarter of a mile. You know, we, me and Ken Peterson, who was sitting right next to me, the one sitting between Travis and I on the front seat of the truck, he was the next oldest to myself. He was only two years younger than me. He was 26. I was 28. And he was like the next oldest. Travis was actually four years younger than that. But Ken and I both seemed to realize about the same time that you know here we are flying down the road like this, but it was like as soon as I could see that it wasn't following us. As soon as you could tell from looking in the rearview mirror and the other guys looking back, and it's not following us. Whatever it is, it's still way back there. We've got a quarter mile distance between us. In fact, in the trees, we've lost sight of it. And then, then it's not quite so panic-y. It's like you know, what do we do? We we left Travis back there.
 
 [00:16:10] Art Bell:  
 Yeah, in a way, you're like Travis. Common sense returned about a quarter mile down the road.
@@ -351,19 +351,19 @@ Well, Ken and I looked at each other, and nobody said anything for a moment.
 No.
 
 [00:16:58] Mike Rogers:  
-And I, I said, you know, finally we, you know, we're going to have to go back. You know, and somebody in the back, Allen, I think, yells out, "What?" You know, we we left Travis back there, and you know he he certainly looked hurt. We need to go back, and of course, you know, a quarter of a mile down the road, it didn't take very long to get there at the speed I was traveling. And and this is not something that took well. We start arguing about this, and after a couple of minutes, we got out of the truck, all of us but one, I think, and we stood out there on the other side of the truck, side of the truck away from this thing because I'd made a left-hand turn, and now this thing was looking back to the north and across through the forest there, and I really couldn't see any any light or anything at all. We put enough distance between us and the forest was thick enough through the quarter of mile of foliage there that we couldn't see a thing.
+And I, I said, you know, finally we, you know, we're going to have to go back. You know, and somebody in the back, Allen, I think, yells out, "What?" You know, we we left Travis back there, and you know he he certainly looked hurt. We need to go back, and of course, you know, a quarter of a mile down the road, it didn't take very long to get there at the speed I was traveling. And this is not something that took well. We start arguing about this, and after a couple of minutes, we got out of the truck, all of us but one, I think, and we stood out there on the other side of the truck, side of the truck away from this thing because I'd made a left-hand turn, and now this thing was looking back to the north and across through the forest there, and I really couldn't see any any light or anything at all. We put enough distance between us and the forest was thick enough through the quarter of mile of foliage there that we couldn't see a thing.
 
 [00:18:03] Art Bell:  
 Yeah, dark again.
 
 [00:18:04] Mike Rogers:  
-Right, and we're yeah we're standing there in the dark, and it was even the moonless light. There was a sliver of a moon just about to go down on the horizon, just a sliver, and it was really getting quite dark there. And so after a little bit of a hectic discussion, a wild and crazy attempt to explain what had happened to each other, just there was no sense going on there at all really. The only sensible thing was that Travis is still back there, and we don't know what happened to him. We don't know what's happening to him. We need to go back. It wasn't very brave of us to leave, and we need to go back. And and finally, we just made the decision. At least Ken Peterson and I made the decision that we had to go back. Unlike the movie, where in the movie, They had the guys stand there by the road. That's one difference there. In reality, everybody elected to get back in the truck and go back rather than stand there in the dark.
+Right, and we're yeah we're standing there in the dark, and it was even the moonless light. There was a sliver of a moon just about to go down on the horizon, just a sliver, and it was really getting quite dark there. And so after a little bit of a hectic discussion, a wild and crazy attempt to explain what had happened to each other, just there was no sense going on there at all really. The only sensible thing was that Travis is still back there, and we don't know what happened to him. We don't know what's happening to him. We need to go back. It wasn't very brave of us to leave, and we need to go back. And finally, we just made the decision. At least Ken Peterson and I made the decision that we had to go back. Unlike the movie, where in the movie, They had the guys stand there by the road. That's one difference there. In reality, everybody elected to get back in the truck and go back rather than stand there in the dark.
 
 [00:19:03] Art Bell:  
 Oh, that's a pretty big difference. Yeah. And as a matter of fact, I would think the other guys would resent the way the movie portrayed them.
 
 [00:19:12] Mike Rogers:  
-Well, yeah, there has been little of that. Well, for all of us, I guess there's been the good and the bad as far as the way we looked at the movie. But this was one particular difference that made a lot of difference to me because it made it look like I was the only one that went back at all and had any, you know, know, look, see, when in reality everybody went back, and one thing that made it easier for us, I think, was kind of the reason why we just went ahead and went back, is because as I was rounding the truck to get back in my door on the other side of the truck, and the other guys are getting in, we looked back over in the direction that this thing had been, and and a light. This thing never really got above the treetops. It just you could see the light. I mean, it lifted up and streaked away to the the northeast.
+Well, yeah, there has been little of that. Well, for all of us, I guess there's been the good and the bad as far as the way we looked at the movie. But this was one particular difference that made a lot of difference to me because it made it look like I was the only one that went back at all and had any, you know, know, look, see, when in reality everybody went back, and one thing that made it easier for us, I think, was kind of the reason why we just went ahead and went back, is because as I was rounding the truck to get back in my door on the other side of the truck, and the other guys are getting in, we looked back over in the direction that this thing had been, and a light. This thing never really got above the treetops. It just you could see the light. I mean, it lifted up and streaked away to the northeast.
 
 [00:20:04] Art Bell:  
 Oh my! Well, now see, they missed that one in the movie too, really.
@@ -381,7 +381,7 @@ Quarter of a mile away.
 Quarter a mile away, and you saw it lift up and streak away. At this point,
 
 [00:20:16] Mike Rogers:  
-Right? It was it was so fast, and you know you couldn't see it clearly because you're looking through the trees. Remember these these trees right next to us are are reaching to the sky, and there wasn't any way that that you can see anything clearly. But you can you can see through the foliage. You can see this this light a quarter of a mile away raise up and and streak away.
+Right? It was it was so fast, and you know you couldn't see it clearly because you're looking through the trees. Remember these these trees right next to us are are reaching to the sky, and there wasn't any way that that you can see anything clearly. But you can you can see through the foliage. You can see this this light a quarter of a mile away raise up and streak away.
 
 [00:20:36] Art Bell:  
 Wow.
@@ -402,10 +402,10 @@ All right, gentlemen, here's where you get to take a rest. We'll be right back w
 This is an encore presentation of Coast to Coast AM with Art Bell. You're listening to Art's 1995 interview with Travis Walton and Mike Rogers. And now, back to the very best of Coast to Coast AM with Art Bell.
 
 [00:22:02] Art Bell:  
-Stay planted, everybody. I've got guests, Mike Rogers, who was the crew chief, along with Travis Walton. Travis is also here, and we're talking about an incident that occurred, an abduction, the abduction of Travis Walton, as depicted in Fire in the Sky, and sometimes not as depicted in Fire in the Sky. In other words, we're getting the real story. Travis had already encountered the the vehicle, the craft, whatever it is you want to call it, and it had thrown a light on him, zapped him backwards, literally almost blowing him up. Mike and the rest of the guys had taken off down the hill. They were down the hill, as a matter of fact, about a quarter of a mile away. Finally decided to turn around and go go back and get Travis as soon as they calmed down after that truck careened down the hill, and they're just about to start back up, and we'll get to them in just a moment. Let me take care of the commercial continuity right now. Back now with Mike Rogers and Travis Walton, welcome back, both of you. Yeah. Okay, Mike. So here you are, I guess, headed back up the hill with everybody in the truck. You're going to find Travis, and I take it you go up a little slower than you came down.
+Stay planted, everybody. I've got guests, Mike Rogers, who was the crew chief, along with Travis Walton. Travis is also here, and we're talking about an incident that occurred, an abduction, the abduction of Travis Walton, as depicted in Fire in the Sky, and sometimes not as depicted in Fire in the Sky. In other words, we're getting the real story. Travis had already encountered the vehicle, the craft, whatever it is you want to call it, and it had thrown a light on him, zapped him backwards, literally almost blowing him up. Mike and the rest of the guys had taken off down the hill. They were down the hill, as a matter of fact, about a quarter of a mile away. Finally decided to turn around and go go back and get Travis as soon as they calmed down after that truck careened down the hill, and they're just about to start back up, and we'll get to them in just a moment. Let me take care of the commercial continuity right now. Back now with Mike Rogers and Travis Walton, welcome back, both of you. Yeah. Okay, Mike. So here you are, I guess, headed back up the hill with everybody in the truck. You're going to find Travis, and I take it you go up a little slower than you came down.
 
 [00:23:29] Mike Rogers:  
-A lot slower. Yeah, we we headed back up there and very very slowly, very cautiously. We were still in a mild state of panic. I mean, it wouldn't have taken much to cause us to turn around and run, but we were headed that way, and and we did get back to the site where where this had happened. Upon doing so, since the thing was gone and and there was no trace of it, it took a little bit of time to actually make certain that we had the the right clearing, but once we had done that and were certain we had the the right place, and we're sure that we were in the right spot, we took a flashlight out of the glove box and shone it around there while we were still in the truck. Not seeing anything, shone the flashlight into the clearing where Travis had fallen, and he wasn't there either.
+A lot slower. Yeah, we we headed back up there and very very slowly, very cautiously. We were still in a mild state of panic. I mean, it wouldn't have taken much to cause us to turn around and run, but we were headed that way, and we did get back to the site where where this had happened. Upon doing so, since the thing was gone and there was no trace of it, it took a little bit of time to actually make certain that we had the right clearing, but once we had done that and were certain we had the right place, and we're sure that we were in the right spot, we took a flashlight out of the glove box and shone it around there while we were still in the truck. Not seeing anything, shone the flashlight into the clearing where Travis had fallen, and he wasn't there either.
 
 [00:24:27] Art Bell:  
 No depression in the ground like in the cartoons, you know, a Travis Walton depression in the ground.
@@ -423,7 +423,7 @@ This was 90 to 100 feet away where he fell, 90 to 100 feet from the road.
 Right.
 
 [00:24:39] Mike Rogers:  
-And so you know you couldn't have seen a depression from that distance, but we you know we was a slash pile, a pile of logging debris, there in the middle of this clearing, which Travis had been standing next to when when he'd gotten hit, and so we used that as kind of a a locating device, and he wasn't anywhere in that clearing that we could see. Brother. So we just shone the light around for a while, still being very cautious, very timid, frightened, completely mentally overwrought. Just you know, emotions were at a high point.
+And so you know you couldn't have seen a depression from that distance, but we you know we was a slash pile, a pile of logging debris, there in the middle of this clearing, which Travis had been standing next to when when he'd gotten hit, and so we used that as kind of a locating device, and he wasn't anywhere in that clearing that we could see. Brother. So we just shone the light around for a while, still being very cautious, very timid, frightened, completely mentally overwrought. Just you know, emotions were at a high point.
 
 [00:25:24] Art Bell:  
 You were probably in a state of shock.
@@ -447,7 +447,7 @@ And we had the one flashlight, but we walked up and down the ridge. We looked fo
 So he had to be taken.
 
 [00:27:14] Mike Rogers:  
-Yeah, well, everything put together, all this put together, made that very strong. And by the time we left there to head back down the hill to to notify the authorities, we felt that he he was taken. I mean, it was it was a real strong feeling. We had no other explanation. We know that he didn't walk out of there. We know that we didn't feel he was hurt in the first place. You know, he looked dead when he hit the ground, and and we were certain that he had been abducted.
+Yeah, well, everything put together, all this put together, made that very strong. And by the time we left there to head back down the hill to notify the authorities, we felt that he he was taken. I mean, it was it was a real strong feeling. We had no other explanation. We know that he didn't walk out of there. We know that we didn't feel he was hurt in the first place. You know, he looked dead when he hit the ground, and we were certain that he had been abducted.
 
 [00:27:47] Art Bell:  
 All right, so you guys drove back to town, probably half in a state of shock the whole way, and reached this cafe gas station that they showed in the movie. Is that accurate?

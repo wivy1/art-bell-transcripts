@@ -35,7 +35,7 @@ But Undersecretary of State Thomas Pickering warns we should remain mindful that
 Sounds like a lot of folks want to keep their feet firmly on the ground this holiday weekend. Northwest Airlines has joined other major carriers in canceling some scheduled flights. Why? Not enough demand and a shortage of flight crews that want to work. They rocked in the new year in Rio de Janeiro, with fireworks, millions of people dressed in white danced under an exploding sky. Revelers sent flowers and floating candles into the Atlantic Ocean as offerings to a goddess of the sea, who's honored across Brazil on New Year's Eve. Police in the Kansas City suburb of Olathe say two women walked into a bank and have taken as many as six people hostage.
 
 [00:02:33] Unknown Speaker 3:  
-We believe the the hostage takers are two females, possibly in their 20s, and right now at least one of them is armed, that we know of.
+We believe the hostage takers are two females, possibly in their 20s, and right now at least one of them is armed, that we know of.
 
 [00:02:42] Sam Litzinger:  
 The FBI's Jeff Longza says the suspects aren't going to get away, but they're both young and maybe they don't know that. No reports anyone's been hurt. Russia's acting president says democracy is still alive and well in his country despite the surprise resignation of President Boris Yeltsin. Vladimir Putin says he'll protect freedom of speech, religion, and the press. On Wall Street, the Dow Jones Industrials closed up just over forty-four points in a short trading day. This is CBS News.
@@ -68,7 +68,7 @@ Did.
 So we've got no doubt a lot to talk about. Here it is, almost two thousand. It really is. It's got a feel about it. You know, it feels like something's coming, and of course, something always is coming, and that's why we have you here tonight to tell us what might be coming. And I don't know where you want to begin. I know that you know a lot of stuff about Egypt. and some discoveries that may be made there here shortly. Is that is that right?
 
 [00:16:39] Gordon-Michael Scallion:  
-Egypt is probably the the one area that I have the most information on. That and and lost civilization.
+Egypt is probably the one area that I have the most information on. That and lost civilization.
 
 [00:16:50] Art Bell:  
 Did you know they were going to bring a helicopter in and drop a new gold capstone on the Great Pyramid? And at the last minute, virtually they ruled against it, saying, " Well, it might harm the pyramid or something or another." But they they would not let Doctor Hawas fly in the helicopter with the gold capstone, so that did not get done. I
@@ -80,13 +80,13 @@ Understood two or three ago, one of my connections in Egypt informed me that the
 Are you referring to discoveries? You say there have been, in other words, discoveries that we we know about.
 
 [00:17:52] Gordon-Michael Scallion:  
-Yeah, we know about some of the discoveries. There was a Fox had a a show on this year,
+Yeah, we know about some of the discoveries. There was a Fox had a show on this year,
 
 [00:17:59] Art Bell:  
 Right?
 
 [00:17:59] Gordon-Michael Scallion:  
-They showed a few scenes of it, a few clips of it. That's only the that's only the beginning of it. In in my book, I describe that somewhere around ninety five, they would they would find some hidden chambers beneath the Sphinx, right, and then that would lead to further discoveries, and eventually those discoveries would come to light, probably in the year two thousand or two thousand and one. and so we're now in that in that window, that cycle where these discoveries are going to come out, and it's going to change the world. I guess the only way I can describe it would be like, you know, when when they released the the stealth fighter, the one seventeen, and they rolled it out and let the let the film crews take pictures of it. Everybody was amazed. They said, you know, is this wonderful? I
+They showed a few scenes of it, a few clips of it. That's only the that's only the beginning of it. In my book, I describe that somewhere around ninety five, they would they would find some hidden chambers beneath the Sphinx, right, and then that would lead to further discoveries, and eventually those discoveries would come to light, probably in the year two thousand or two thousand and one. and so we're now in that in that window, that cycle where these discoveries are going to come out, and it's going to change the world. I guess the only way I can describe it would be like, you know, when when they released the stealth fighter, the one seventeen, and they rolled it out and let the let the film crews take pictures of it. Everybody was amazed. They said, you know, is this wonderful? I
 
 [00:19:09] Art Bell:  
 Remember.
@@ -101,19 +101,19 @@ Much later,
 Yeah.
 
 [00:19:22] Gordon-Michael Scallion:  
-Now there's other things that are flying. I did a paper on on the craft that I believe is flying now, the Aurora. and so you know when that finally becomes knowledge, it'll be something else. It's the same thing with archaeology. Lots of times when discoveries are made, there's a time period before it's released because there's there's two major factors in releasing information. One is does it does it violate any kind of political agenda, and two does it violate or conflict with any kind of religious structure, and both of these are at play in Egypt
+Now there's other things that are flying. I did a paper on the craft that I believe is flying now, the Aurora. and so you know when that finally becomes knowledge, it'll be something else. It's the same thing with archaeology. Lots of times when discoveries are made, there's a time period before it's released because there's there's two major factors in releasing information. One is does it does it violate any kind of political agenda, and two does it violate or conflict with any kind of religious structure, and both of these are at play in Egypt
 
 [00:20:09] Art Bell:  
 Or even archaeological paradigm. You're absolutely right, and to punctuate what you just said, I asked Dr. Hawass when I was at Giza if he made a really major discovery. Would we know about it? Oh, yes, he said. Right away? Oh, no, he said. He admitted that straight out. Yeah.
 
 [00:20:31] Gordon-Michael Scallion:  
-Let me tell you what I believe they've discovered, and and more importantly, why. I think we have to back up just a little bit. You know, devoted significant portion of my book to it, so I'll try to just encapsulate it so that we can do it quickly here.
+Let me tell you what I believe they've discovered, and more importantly, why. I think we have to back up just a little bit. You know, devoted significant portion of my book to it, so I'll try to just encapsulate it so that we can do it quickly here.
 
 [00:20:50] Art Bell:  
 Okay.
 
 [00:20:52] Gordon-Michael Scallion:  
-The pyramid itself is believed to be, you know, some some four thousand years old. others such as Edgar Casey and the late Paul Solomon, we've all kind of targeted within a few years of each other as a date, and that date puts it back twelve thousand five hundred years ago. So, right off the bat, we're in conflict with with just about everything that we know as far as the as age of people. You know, at that time, supposedly we were still in loin cloths. We we didn't have any organized systems. We didn't have language, but now we're finding as we're making more and more discoveries because of technology, we're finding that there was ten thousand years ago societies, and we're finding a lot of them in Africa, in the Aegean region, here in the United States. We've got archaeological sites that I have been to that have been dated to four, five, and six, and seven thousand years.
+The pyramid itself is believed to be, you know, some some four thousand years old. others such as Edgar Casey and the late Paul Solomon, we've all kind of targeted within a few years of each other as a date, and that date puts it back twelve thousand five hundred years ago. So, right off the bat, we're in conflict with just about everything that we know as far as the as age of people. You know, at that time, supposedly we were still in loin cloths. We we didn't have any organized systems. We didn't have language, but now we're finding as we're making more and more discoveries because of technology, we're finding that there was ten thousand years ago societies, and we're finding a lot of them in Africa, in the Aegean region, here in the United States. We've got archaeological sites that I have been to that have been dated to four, five, and six, and seven thousand years.
 
 [00:22:04] Art Bell:  
 You are so right.
@@ -128,7 +128,7 @@ That's right.
 And something most people don't know because they never pan the camera around there.
 
 [00:22:43] Gordon-Michael Scallion:  
-Yeah. And I I went down and and I wanted to get a ticket to go in. You know, like like normal people would go in. And this this gentleman comes over to me. Definitely an Egyptian, and looks at me, and hands me this ticket. I think he is looking for a donation because everybody's looking for money in that country. Oh
+Yeah. And I I went down and I wanted to get a ticket to go in. You know, like like normal people would go in. And this this gentleman comes over to me. Definitely an Egyptian, and looks at me, and hands me this ticket. I think he is looking for a donation because everybody's looking for money in that country. Oh
 
 [00:23:08] Art Bell:  
 Yes. Did you ride a camel?
@@ -146,7 +146,7 @@ Anyways, he said to me, " Do you want to go in?" He says, " You want to go insid
 Service. Thought the meter was running. And
 
 [00:24:11] Gordon-Michael Scallion:  
-And and then the strangest thing happened. You know, he put his hand on my shoulder, and he said, he says, he says, I remember you when we built this.
+And then the strangest thing happened. You know, he put his hand on my shoulder, and he said, he says, he says, I remember you when we built this.
 
 [00:24:20] Art Bell:  
 Oh. And
@@ -176,7 +176,7 @@ So I called I called my travel agent. I said, " Is your flight so and so?" He sa
 Well, Doctor El Was rules the that area with an iron hand, and for somebody to do what they did for you would be just incredible.
 
 [00:25:35] Gordon-Michael Scallion:  
-I don't know. There were lines when I came back down the descending passageway. There were lines there waiting to get to get in. I mean, they didn't close the pyramid for me by any means. They just just whatever room I was into, he simply allowed me to be in that room. Uh huh. But while I was in there, you know, all the imagery of the purpose of that structure. Now they were, you know, current Egyptology says that they are tombs, and and as you know, it's anything that's other than a certain date that they have placed on it, and and who who who tomb it was. There's no room. I mean, there's no room for any form of mysticism or occultism at all with Egyptian authorities. But in my particular case, when I was there, it was really clear what it was, and the and the structure was built as a giant observatory.
+I don't know. There were lines when I came back down the descending passageway. There were lines there waiting to get to get in. I mean, they didn't close the pyramid for me by any means. They just just whatever room I was into, he simply allowed me to be in that room. Uh huh. But while I was in there, you know, all the imagery of the purpose of that structure. Now they were, you know, current Egyptology says that they are tombs, and as you know, it's anything that's other than a certain date that they have placed on it, and who who who tomb it was. There's no room. I mean, there's no room for any form of mysticism or occultism at all with Egyptian authorities. But in my particular case, when I was there, it was really clear what it was, and the and the structure was built as a giant observatory.
 
 [00:26:31] Art Bell:  
 Observatory. All right, hold it right there, Gordon. As a giant observatory. Now, where have I heard that before? Echoes of guest past. A giant observatory. Something with which to observe the stars. Something to launch spirits. Not a burial ground, indeed. I'm Art Bell. My guest is Gordon Michael Scallion, and we're here early on New Year's Eve as the new year races toward the Atlantic coast. AMA
@@ -197,7 +197,7 @@ All night marathon, actually, beginning now through three a.m. Pacific time. It'
 Hampshire and Gordon Michael Scallion. Gordon, you said an observatory.
 
 [00:30:00] Gordon-Michael Scallion:  
-Was it was constructed for multiple purposes, but its primary function was that it was to be a a method of combining engineering and technology and spirituality, seeing it all as one. So that in its shape, its measurements, its hallways, every element of it reflected a scientific principle or a measurement, right down to to a time capsule of of prophecies for the future, religious prophecies for the future in the history of man, and it carried itself from the time it was constructed. all the way through to the year nineteen and ninety-eight, and that's where the timeline of the prophecies that are contained in here
+Was it was constructed for multiple purposes, but its primary function was that it was to be a method of combining engineering and technology and spirituality, seeing it all as one. So that in its shape, its measurements, its hallways, every element of it reflected a scientific principle or a measurement, right down to a time capsule of prophecies for the future, religious prophecies for the future in the history of man, and it carried itself from the time it was constructed. all the way through to the year nineteen and ninety-eight, and that's where the timeline of the prophecies that are contained in here
 
 [00:30:55] Art Bell:  
 Stop.
@@ -227,19 +227,19 @@ If we had gone, let's say, one of the technologies that Nikola Tesla had had our
 Bending time,
 
 [00:33:48] Gordon-Michael Scallion:  
-So as to provide a process for initiation. However, the manner in which this was accomplished provided other benefits for its people. These varied from increased crop yield, weather control, form of electrical power, and a learning institute for the study of the heavens, astronomy, astrology, and cosmic forces, mathematics, chemistry, inner world dimensions, and the seven levels of initiation. All of these were part of its design. So, it would be kind of like Polymar, in one sense. And in doing that, these people were, if we were to look at them with our today, they would they would almost seem to be blinking off and on. In my visions, when I've looked back at that time period, they're not as dense physically in matter. They're somewhat lighter. They're, you know, the the Atlanteans that I see on that site look very similar to Native American Indians. The only way I can describe them: a little taller, perhaps, and lighter colored hair, kind of a blue gray eyes, and and a little taller, but but very similar feature wise to Native Americans. What
+So as to provide a process for initiation. However, the manner in which this was accomplished provided other benefits for its people. These varied from increased crop yield, weather control, form of electrical power, and a learning institute for the study of the heavens, astronomy, astrology, and cosmic forces, mathematics, chemistry, inner world dimensions, and the seven levels of initiation. All of these were part of its design. So, it would be kind of like Polymar, in one sense. And in doing that, these people were, if we were to look at them with our today, they would they would almost seem to be blinking off and on. In my visions, when I've looked back at that time period, they're not as dense physically in matter. They're somewhat lighter. They're, you know, the Atlanteans that I see on that site look very similar to Native American Indians. The only way I can describe them: a little taller, perhaps, and lighter colored hair, kind of a blue gray eyes, and a little taller, but but very similar feature wise to Native Americans. What
 
 [00:35:09] Art Bell:  
 Destroyed Atlantis? All right, you said Earth changes. I mean, did it virtually sink beneath the sea? What happened?
 
 [00:35:17] Gordon-Michael Scallion:  
-Several levels of changes. The time period that of the of its sinking is from from my dream voyages and my inner work closely resembles what Plato says in his his book The Critias, where he talks about the sinking of Atlantis in a day. What I did, I did a lot of work in trying to figure out exactly where it was. Originally, it was a very large landmass that kind of straddled the Americas on the west, Africa on the east, extending you know Easter Island not Easter Island but the Canaries, and then moving all the way up into where the Med would be.
+Several levels of changes. The time period that of the of its sinking is from my dream voyages and my inner work closely resembles what Plato says in his his book The Critias, where he talks about the sinking of Atlantis in a day. What I did, I did a lot of work in trying to figure out exactly where it was. Originally, it was a very large landmass that kind of straddled the Americas on the west, Africa on the east, extending you know Easter Island not Easter Island but the Canaries, and then moving all the way up into where the Med would be.
 
 [00:36:04] Art Bell:  
 That's a lot of land.
 
 [00:36:05] Gordon-Michael Scallion:  
-Yeah, so it was a very large landmass. In fact, at one time, the lowlands of Atlantis were parts of the Florida Straits, parts of New England, parts of Virginia. So, and then the Mississippi kind of divided the United States. There was a large inland sea there at one time. Then Atlantis went through several destructions. The first two destructions were caused by the technology they were using. This was some thirty thousand years ago, when they literally used the tech. they had developed in such a way as it released or it ignited large gas pockets underneath the plate that supported the the whole little continent, and that blew it apart.
+Yeah, so it was a very large landmass. In fact, at one time, the lowlands of Atlantis were parts of the Florida Straits, parts of New England, parts of Virginia. So, and then the Mississippi kind of divided the United States. There was a large inland sea there at one time. Then Atlantis went through several destructions. The first two destructions were caused by the technology they were using. This was some thirty thousand years ago, when they literally used the tech. they had developed in such a way as it released or it ignited large gas pockets underneath the plate that supported the whole little continent, and that blew it apart.
 
 [00:36:59] Art Bell:  
 You know, you know, Gordon. There are stories that Tesla himself actually caused earthquakes. It was able to cause earthquakes. Now, you never. It's hard to separate myth from fact when you research Tesla, but it is said, and there were witnesses to the fact that he did that. And that's the same energy you're talking about, isn't it?

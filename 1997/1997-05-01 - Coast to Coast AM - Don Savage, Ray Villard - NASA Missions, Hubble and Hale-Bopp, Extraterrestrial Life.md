@@ -41,7 +41,7 @@ Okay, excellent. Gentlemen, first of all, welcome to the program. Glad to have y
 Well, let me start
 
 [00:06:52] Don Savage:  
-First. Thanks for having us on this morning. I'm Don Savage, and I am an employee of NASA and NASA headquarters in Washington. My job as a public affairs officer is to to talk to members of the press and members of the public primarily about what NASA does. And I'll let Ray answer the question from its perspective.
+First. Thanks for having us on this morning. I'm Don Savage, and I am an employee of NASA and NASA headquarters in Washington. My job as a public affairs officer is to talk to members of the press and members of the public primarily about what NASA does. And I'll let Ray answer the question from its perspective.
 
 [00:07:14] Art Bell:  
 Okay, Ray.
@@ -71,7 +71,7 @@ Out, decided by
 Astronomy peer review committees.
 
 [00:08:55] Art Bell:  
-All right. In the letter, it suggested the major contribution of Hubble estimate the the size of the nucleus. Would it be true or not that in 1995, Mr. Weaver himself, Dr. Weaver, would it be? Yes. I would presume Dr. Weaver said our current best preliminary estimate is 40 kilometers or 25 miles. In other words, that was way back in 1995, and since that time, we had expected to get much photographs with much better resolution, which seemingly never came. In other words, there is a suggestion that there has been a deliberate. sure what the right word would be. A degrading of the the sharpness of the photographs since the 1995 photographs.
+All right. In the letter, it suggested the major contribution of Hubble estimate the size of the nucleus. Would it be true or not that in 1995, Mr. Weaver himself, Dr. Weaver, would it be? Yes. I would presume Dr. Weaver said our current best preliminary estimate is 40 kilometers or 25 miles. In other words, that was way back in 1995, and since that time, we had expected to get much photographs with much better resolution, which seemingly never came. In other words, there is a suggestion that there has been a deliberate. sure what the right word would be. A degrading of the sharpness of the photographs since the 1995 photographs.
 
 [00:09:57] Ray Villard:  
 Want to address that? Oh wow. Well, Hubble has very sharp vision, but again, if you think of Hale-Bopp, a nucleus 25 miles across that's millions of miles away. If you do a little geometry, you figure out that that's way below even Hubble's resolution limits, and Hubble never truly resolved the nucleus. Estimates were based on the brightness of the nucleus and
@@ -110,7 +110,7 @@ For the nucleus. Again, talk of it as sort of a flying rubble pile.
 Yes.
 
 [00:11:23] Ray Villard:  
-Even there, your pieces would be within a certain radius, and still not resolvable by Hubble. Let me mention, Art, that a year ago when Comet Hyakutake came by, in fact, we could see big pieces breaking off, which was interesting. We had we published a picture of what we called the sister particle following Hyakutake, which would again would attest that comets are very fragile. The comet that hit Jupiter broke into you know a year before the impact broke into to more than twenty pieces just based on the the tug of all of this would attest that these things are very fragile, and if they're not already in pieces,
+Even there, your pieces would be within a certain radius, and still not resolvable by Hubble. Let me mention, Art, that a year ago when Comet Hyakutake came by, in fact, we could see big pieces breaking off, which was interesting. We had we published a picture of what we called the sister particle following Hyakutake, which would again would attest that comets are very fragile. The comet that hit Jupiter broke into you know a year before the impact broke into to more than twenty pieces just based on the tug of all of this would attest that these things are very fragile, and if they're not already in pieces,
 
 [00:12:07] Art Bell:  
 They're easily broken up into pieces. Okay, but there's there's nothing that would that you've observed so far that would rule out the Van Flandern model.
@@ -122,10 +122,10 @@ No, again, that would not be even if they were little pieces. Hubble
 Cannot resolve that.
 
 [00:12:20] Art Bell:  
-All right, one of the one of the questions that Mr. Van Flandern has had, Doctor Van Flandern, is with respect to Hale-Bopp's now leaving, and there is this apparent five minute window when Earth's shadow would allow some photography of of Comet Hale-Bopp, and he felt might be able to resolve this question once and for all. Of course, very important to him, it's his model. Now, is it absolutely true that there would be no way to get the Hubble Telescope oriented and taking pictures, and then safely back out of the way as we as the shadow
+All right, one of the one of the questions that Mr. Van Flandern has had, Doctor Van Flandern, is with respect to Hale-Bopp's now leaving, and there is this apparent five minute window when Earth's shadow would allow some photography of Comet Hale-Bopp, and he felt might be able to resolve this question once and for all. Of course, very important to him, it's his model. Now, is it absolutely true that there would be no way to get the Hubble Telescope oriented and taking pictures, and then safely back out of the way as we as the shadow
 
 [00:13:06] Ray Villard:  
-Leaves? As you had read from the letter, that is a very tricky observation, and it does put the entire observatory at risk. And nobody wants to be charged with turning a 1.5 billion dollar telescope into a 1.5 billion dollar solar collector. I think the ceiling among the astronomers had to make the decision was that the risk was not worth the reward. we did this only once before as an experiment. We looked at Venus, which of course is very close to the sun, and it just wasn't deemed that important. And also, as as had been alluded to, initially we were in the middle of of checkout from the last Hubble servicing mission. I don't think people are convinced that by risking Hubble like that, you're going to learn much more than what you are already learning from ground-based telescopes. Certainly, this issue of resolving a flying rubble pile, I'm I'm 99 sure just is not feasible.
+Leaves? As you had read from the letter, that is a very tricky observation, and it does put the entire observatory at risk. And nobody wants to be charged with turning a 1.5 billion dollar telescope into a 1.5 billion dollar solar collector. I think the ceiling among the astronomers had to make the decision was that the risk was not worth the reward. we did this only once before as an experiment. We looked at Venus, which of course is very close to the sun, and it just wasn't deemed that important. And also, as as had been alluded to, initially we were in the middle of checkout from the last Hubble servicing mission. I don't think people are convinced that by risking Hubble like that, you're going to learn much more than what you are already learning from ground-based telescopes. Certainly, this issue of resolving a flying rubble pile, I'm I'm 99 sure just is not feasible.
 
 [00:14:04] Art Bell:  
 All right. Again, I know this is a very direct, accusatory question, but I'll ask it. That images taken since 1995. for example, one released in October, I believe October 17th of 1996, about seven months ago. If you look very closely, would appear to be deliberately degraded to about the same spatial scale as the first taken in 1995. You you would deny that? These are pictures of
@@ -158,7 +158,7 @@ Okay. Would it, in your opinion, be true or not that we, meaning I guess you and
 Well,
 
 [00:15:42] Don Savage:  
-No, it's not. That's not even an. an operable document right now. It's basically an historical document. It was written for NASA, as the title implies, by the Brookings Institute back in 1960, or that's when it was published. The at the time NASA was being formed during you know from 1958, from pieced together from other agencies and and given a charter to go explore space, kind of a you know somewhat vague charter. The Brookings Institute was asked to put together a team of very eminent scientists, thinkers, and philosophers, decide, you know, what it is, what should be the goals of an agency that would explore
+No, it's not. That's not even an. an operable document right now. It's basically an historical document. It was written for NASA, as the title implies, by the Brookings Institute back in 1960, or that's when it was published. The at the time NASA was being formed during you know from 1958, from pieced together from other agencies and given a charter to go explore space, kind of a you know somewhat vague charter. The Brookings Institute was asked to put together a team of very eminent scientists, thinkers, and philosophers, decide, you know, what it is, what should be the goals of an agency that would explore
 
 [00:16:38] Art Bell:  
 Space,
@@ -176,7 +176,7 @@ Well, the report, in fact, said a number of things about the possible discovery 
 Yes,
 
 [00:18:00] Don Savage:  
-And they covered a wide range of things. You know, saying that they're in some places. It depends on the the cultures that you're talking about, but they would handle that kind of news in different ways.
+And they covered a wide range of things. You know, saying that they're in some places. It depends on the cultures that you're talking about, but they would handle that kind of news in different ways.
 
 [00:18:13] Art Bell:  
 Sure,
@@ -203,13 +203,13 @@ It was and is. Do you do you know of any other? You just said you you don't real
 Findings.
 
 [00:18:52] Don Savage:  
-No, other than I think that if you look at the the the intervening years, we've had a number of opportunities to study people, I guess, in a in a kind of a general way. And if you look back in popular culture, you know, in the 1950s, extraterrestrials were viewed at kind of with fear. They were going to come to the Earth and you know take over and burn and destroy and so forth. And that was that was a very big fear expressed in you know sci-fi movies and so
+No, other than I think that if you look at the intervening years, we've had a number of opportunities to study people, I guess, in a in a kind of a general way. And if you look back in popular culture, you know, in the 1950s, extraterrestrials were viewed at kind of with fear. They were going to come to the Earth and you know take over and burn and destroy and so forth. And that was that was a very big fear expressed in you know sci-fi movies and so
 
 [00:19:33] Art Bell:  
 Forth, sure. For
 
 [00:19:33] Don Savage:  
-The most part, and that that has changed over the years to to where we are now. I guess with ET and and I mean you know there was
+The most part, and that that has changed over the years to where we are now. I guess with ET and I mean you know there was
 
 [00:19:44] Art Bell:  
 Independence Day too. Well, I
@@ -248,19 +248,19 @@ Morning. Good morning again. All right. Back for a second to the Brookings repor
 Anymore?
 
 [00:23:25] Don Savage:  
-Well, again, I don't call them findings exactly. Conclusions. They were, I guess, suggestions of the kinds of reactions that might occur, and they they ran the gamut from you know disruptions and certainly in some societies and cultures would would would react more strongly than than others, and and then at the other end of the scale, it could possibly you know bring the world together in a new unity. So it just was all over the place in terms of what they said are possibilities, and we need to study it more. And that was really their bottom line: was this this really needs to be studied by sociologists before we really understand.
+Well, again, I don't call them findings exactly. Conclusions. They were, I guess, suggestions of the kinds of reactions that might occur, and they they ran the gamut from you know disruptions and certainly in some societies and cultures would would would react more strongly than than others, and then at the other end of the scale, it could possibly you know bring the world together in a new unity. So it just was all over the place in terms of what they said are possibilities, and we need to study it more. And that was really their bottom line: was this this really needs to be studied by sociologists before we really understand.
 
 [00:24:08] Art Bell:  
 So,
 
 [00:24:08] Don Savage:  
-I think that if I can interject one thing that I think came to to light after the announcement last August that there was possible life, microbial life, even a number of of news media interviewed theologians and philosophers about this very topic, and most of them were very, very comfortable with the notion of not only of possible microbial life, but of the bigger picture that maybe there's intelligent life out there. And in fact, in that regard, I think scientists, astronomers, particular would agree. They think, although we have no proof of of this at all, the certainly if you do the math, the probability is very high, almost 100 that there is life out there, and and a very good chance that there's intelligent life somewhere out there.
+I think that if I can interject one thing that I think came to light after the announcement last August that there was possible life, microbial life, even a number of news media interviewed theologians and philosophers about this very topic, and most of them were very, very comfortable with the notion of not only of possible microbial life, but of the bigger picture that maybe there's intelligent life out there. And in fact, in that regard, I think scientists, astronomers, particular would agree. They think, although we have no proof of this at all, the certainly if you do the math, the probability is very high, almost 100 that there is life out there, and a very good chance that there's intelligent life somewhere out there.
 
 [00:25:04] Art Bell:  
 That's quite a statement to make. Is it? Just taking a side course, based on what you just said, almost 100 that there is life out there. Do you consider it unusual that we have no evidence of that yet? In other words, our society, for example, right now radiates all kinds of RF energy all across the spectrum known to us, would think that other societies would at least pass through a period of evolution in their evolution, where they would do the very same thing. So is that a very short time? Are you not surprised that we have not received signals that would indicate intelligent life yet? Yeah,
 
 [00:25:44] Don Savage:  
-That's a really interesting thing that's being researched now. A number of of eminent scientists and and people for for many years have postulated that that at least at some point in some advanced civilization they go through a phase of using radio as we are now. We've been doing it for you know roughly eighty ninety years. We've been radiating stuff into space. So there's a a bubble of of this kind of radio going from Earth out to about 90 or so light years away. So stars that are within that, and if they have the capability, could possibly pick up some some signals from back early in our radio days. Signals would be extremely weak, but it's possible. And in fact, we we have been listening on and off through the last 30 years or so for these kinds of signals, both in NASA with the so-called SETI program, Search for Extraterrestrial Intelligence. And when that program was disestablished in 1993, it was picked up by a private institution out in California using most of the same equipment and getting new equipment and private funding, and they're continuing with that research. Yeah, and it is disappointing, I guess, but the search goes on. They haven't detected any, I guess, clear signals or indications that that they found some kind of intelligent
+That's a really interesting thing that's being researched now. A number of eminent scientists and people for many years have postulated that that at least at some point in some advanced civilization they go through a phase of using radio as we are now. We've been doing it for you know roughly eighty ninety years. We've been radiating stuff into space. So there's a bubble of of this kind of radio going from Earth out to about 90 or so light years away. So stars that are within that, and if they have the capability, could possibly pick up some some signals from back early in our radio days. Signals would be extremely weak, but it's possible. And in fact, we we have been listening on and off through the last 30 years or so for these kinds of signals, both in NASA with the so-called SETI program, Search for Extraterrestrial Intelligence. And when that program was disestablished in 1993, it was picked up by a private institution out in California using most of the same equipment and getting new equipment and private funding, and they're continuing with that research. Yeah, and it is disappointing, I guess, but the search goes on. They haven't detected any, I guess, clear signals or indications that that they found some kind of intelligent
 
 [00:27:20] Art Bell:  
 Signals coming from outer space. I have heard rumors. Maybe you can confirm or deny them that there are a number of signals that they have considered to be significant, not not ones that they declared, not the " oh my god, here it is" signal, but signals that were very very interesting in terms of possibly Indicating something of irregularity that would indicate life. Have you heard that?
