@@ -9,271 +9,271 @@ From the high desert and the great American Southwest, I bid you all good evenin
 
 Dear Mister Bell, we have films of an extraterrestrial and its craft, taken with a video and 35-millimeter camera as well. The films and the story that go with them are like no other anyone has seen or heard to date. Doctor Jonathan Reed, the person that had this experience, desires to make this information known exclusively on your program first, if you are interested. Soon to be published, it is an emotional, incredibly compelling truth that's backed up with unmistakable test- testworthy visual evidence. The films and the accompanying story make the Alien Autopsy and Victor's film look sparse in comparison. Hearing the story, and I'm understanding when I say it's shocking. Seeing the videos is an experience anyone interested in ufology would give nearly anything to see and hear. We feel honored and hopeful in offering you and your audience this exclusive opportunity to experience an incredible journey that continues to this day. I hope you might see this letter tonight. We have given our phone numbers below, and we will be available tonight if you'd like to call. We believe the timing of your return and Doctor Reed's decision to tell his story now is no accident. Wanna take a ride? Signed, Robert, and I won't give Robert's last name unless he wants to give it. You want to give your last name, Robert?
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 Absolutely.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 What is your last name?
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 Raith.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 Raith. Robert Raith, author of "Link: An Extraterrestrial Odyssey," soon to be published. A lot of publishing going on here. All right. Now, the "Wanna Take a Ride" offer - I take it that is sort of metaphorical.
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 Absolutely.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 Mm-hmm. So the ride would be a ride to see the crispy 35-millimeter photographs and the films to go with. Is that correct?
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 Absolutely. The ride would be that and the incredible story that it surrounds.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 Mm-hmm. How - describe to me what's on film and what's on video and how clear it is.
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 Well, first off, the video and the pictures are incredibly clear. It's not black and white. It's not all foggy and confused. They are very clear.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 Very clear.
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 Very, very clear.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 As clear as, for example, the Billy Meier photographs?
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 As clear.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 As clear.
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 You can't mistake what you're looking at for anything other than it is.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 All right, I'll take your word on that. How? Let's see. Where to begin? A million questions. Where did this experience occur?
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 This experience occurred in Washington, state of Washington.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 State of Washington. Mm-hmm.
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 In the forest. A gentleman, Doctor Reed, was hiking through the woods.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 Doctor Jonathan Reed. What kind of doctor is he?
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 He's a psychologist.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 Psychologist. All right.
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 He was hiking through the woods with his dog when he lost track of his dog, and what happened was he began to hear that she was in some kind of fight or conflict.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 Right.
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 So he moved to find out where she was. Well, when he found her, she was attacking this creature, and this creature was an alien.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 Can you give us some sketchy idea of what this creature looked like?
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 The creature is childlike in dimensions, but it has a large head. It has large dark eyes. I guess it -
 
-Art Bell:  
+[00:01:29] Art Bell:  
 Hmm.
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 It doesn't look like the classical gray. For one thing, it has very distinct features. It looks very old. It has long thin arms and long thin legs.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 Okay, I think I get the picture. And the craft?
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 The craft looks like a marquise diamond. It's a large black thing we call the obelisk.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 The obelisk.
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 And what we have are photographs of it hovering. Very clear.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 You have photographs of it hovering?
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 And we have video.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 And video.
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 Mm-hmm.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 All right. Here's what we should do. You should get as much photographic evidence to me by next day mail as you can get. Is that a possibility?
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 Absolutely.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 It is, huh? Is Jon- Doctor Reed willing to come on the air?
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 Yes, he is.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 He is.
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 He's not with me tonight.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 Mm-hmm.
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 He's not with me right now. But yes.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 Why? How did you get involved?
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 I was doing some investigative work involving other things when I received a call from Doctor Reed. At first, I wasn't sure if this guy was just nuts or what the story was.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 Mm-hmm.
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 But I was intrigued. So I met with him, and we talked for quite some time, long into the night. When he showed me the photographic evidence and some other evidence, some documentation as well, that's when I said, "I want to be involved." Absolutely.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 Uh-huh. So you were - in other words, there is no question when you look at this material that you're looking at the real McCoy, huh?
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 Absolutely, no question whatsoever.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 Well, I must say this is pretty exciting. Is Doctor Reed a resident of Washington as well?
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 He's been pretty much on the move since this incident happened to him.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 On the move.
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 Yes.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 As in frightened, scared? What?
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 Yes. He lost his credentials. A few people involved in the situation. One has disappeared. One is dead.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 Whoa.
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 So it's been very difficult for him, and of course he lost his dog as well. What happened was the dog had - or the alien had killed the dog. Doctor Reed had killed the alien and then took it home.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 Oh my God!
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 Yeah.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 So the alien killed his dog. He was angry and killed the alien. Now, did he have a gun with him? How did he dispatch?
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 He used a large wooden stick, which he found.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 He beat it to death with a stick?
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 He had clubbed it over the head with a stick, yeah.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 With a stick.
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 Mm-hmm.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 So he's got the body.
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 He had the body.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 Had the body.
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 Until individuals cleaned out his house.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 MIBs.
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 Basically, yes.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 Holy Jehoshaphats, Robert.
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 We have. We also have audio of the creature screaming.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 You do?
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 Yes, we do.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 You don't happen to have that handy, do you?
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 I don't have it handy, no.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 Oh, too bad.
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 But we'll get it to you. We'll get it to you.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 And I suppose that the good doctor, if I were to get him, would be from an undisclosed location.
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 Yes, he would be.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 Mm-hmm. And he's told you he's willing to come on the air and present this story exclusively on my program.
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 Yes, absolutely. What happened was we were actually ready to go forward just after you announced -
 
-Art Bell:  
+[00:01:29] Art Bell:  
 That I was leaving the air.
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 That you were leaving the air.
 
-Art Bell:  
+[00:01:29] Art Bell:  
 Ah.
 
-Robert Raith:  
+[00:01:29] Robert Raith:  
 And we waited, hoping and praying that A, you are all right, and B, that you would come back on, because we really wanted to give this story to you. We both feel that you're a pioneer, and we respect you, and that's why we wanted to go with you.
 
 [00:01:30] Art Bell:  

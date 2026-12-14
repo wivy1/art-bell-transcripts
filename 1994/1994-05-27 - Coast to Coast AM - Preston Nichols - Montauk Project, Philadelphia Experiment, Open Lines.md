@@ -305,16 +305,16 @@ God, that's incredible.
 [00:18:20] Preston Nichols:  
 You know, wanted to program somebody to be an assassin.
 
-Art Bell:  
+[00:18:20] Art Bell:  
 Yeah, I was just about to say, the latest incident occurred yesterday, and I'm not saying that the two are tied together. I'm not going to say that, but there was an incident in Florida, just like so many that we've had, a long chain of them, Preston, in which individuals, for almost unknowable reasons, get a gun and start shooting people.
 
-Preston Nichols:  
+[00:18:21] Preston Nichols:  
 Yeah, I know. We've been seeing this quite often. I've wondered myself if this is some sort of programming that's being activated. I'm not going to say it is. I really don't know.
 
-Art Bell:  
+[00:18:22] Art Bell:  
 Well, it's a possibility. It's something to wonder about.
 
-Preston Nichols:  
+[00:18:22] Preston Nichols:  
 Yes, that I would agree with.
 
 [00:18:22] Art Bell:  
@@ -956,22 +956,22 @@ Yeah.
 [00:50:58] Art Bell:  
 All right, you're on the air with Preston Nichols. Go ahead.
 
-Caller 1:  
+[00:50:59] Caller 1:  
 Okay, sure. Hello, Preston?
 
-Preston Nichols:  
+[00:50:59] Preston Nichols:  
 Yes. Excuse me.
 
-Caller 1:  
+[00:50:59] Caller 1:  
 You got the same cold problem I got.
 
-Preston Nichols:  
+[00:51:00] Preston Nichols:  
 Yeah, I know. It's just the late nighttime and the early spring atmosphere.
 
-Caller 1:  
+[00:51:00] Caller 1:  
 Okay. Terrible, isn't it?
 
-Preston Nichols:  
+[00:51:01] Preston Nichols:  
 Yes, it is. Pollen is terrible.
 
 [00:51:01] Caller 1:  
@@ -1478,58 +1478,58 @@ If you can create interference from one particle to another particle,
 [01:11:49] Art Bell:  
 I've got you. All right, I've got a caller on the wild card line. You're on the air with Preston Nichols. Hello.
 
-Caller 9 (Bob):  
+[01:11:50] Caller 9 (Bob):  
 I'm calling for Art Bell.
 
-Art Bell:  
+[01:11:50] Art Bell:  
 Yes, that's me.
 
-Caller 9 (Bob):  
+[01:11:50] Caller 9 (Bob):  
 Art?
 
-Art Bell:  
+[01:11:50] Art Bell:  
 Yes.
 
-Caller 9 (Bob):  
+[01:11:50] Caller 9 (Bob):  
 This is Bob, down here in Santa Maria, California, KSMA, 1240?
 
-Art Bell:  
+[01:11:50] Art Bell:  
 Yes, sir.
 
-Caller 9 (Bob):  
+[01:11:50] Caller 9 (Bob):  
 Good morning, sir. I've been trying to call you. I'm a long-time listener, first-time caller.
 
-Art Bell:  
+[01:11:50] Art Bell:  
 Okay.
 
-Caller 9 (Bob):  
+[01:11:51] Caller 9 (Bob):  
 You got a copy on me, sir?
 
-Art Bell:  
+[01:11:51] Art Bell:  
 I hear you fine.
 
-Caller 9 (Bob):  
+[01:11:51] Caller 9 (Bob):  
 Okay, okay. I had a complaint, but now I don't think I want to complain. I'd just like to talk to you and share a little of my situation with you, if I might.
 
-Art Bell:  
+[01:11:52] Art Bell:  
 Well, I have a guest, sir. Are you calling for my guest?
 
-Caller 9 (Bob):  
+[01:11:52] Caller 9 (Bob):  
 No, I was just calling.
 
-Art Bell:  
+[01:11:52] Art Bell:  
 All right. Well, thank you very much, but please call back at another time. And on the toll free line, you're on the air with Preston Nichols. Good evening.
 
-Caller 10:  
+[01:11:53] Caller 10:  
 Yes. Hello?
 
-Art Bell:  
+[01:11:53] Art Bell:  
 Hello.
 
-Caller 10:  
+[01:11:53] Caller 10:  
 Yeah, I just wondered if you can tell me, he advertised the shortwave radio the other night, and I didn't get the telephone number.
 
-Art Bell:  
+[01:11:53] Art Bell:  
 All right, I'll give it to you. 1-800-522-8863. 1-800-522-8863. On the wild card line, you're on the air with Preston Nichols. Hello.
 
 [01:11:54] Caller 11 (Lance):  
@@ -1645,10 +1645,10 @@ It's actually a virtual state signal.
 [01:15:20] Art Bell:  
 It's what?
 
-Preston Nichols:  
+[01:15:20] Preston Nichols:  
 It's what we call a quantum wave. It does not fully exist in our reality. It exists in the reality that the imaginary solutions in our mathematics, you know, the sine functions, represent.
 
-Art Bell:  
+[01:15:23] Art Bell:  
 You're starting to lose me, Preston. I don't reduce that so I can understand it.
 
 [01:15:24] Preston Nichols:  
