@@ -729,18 +729,40 @@ Right line and all that there. Yes, you're on.
 Well, I've been listening. The agent said that he's a practical guy in that. I don't know. He was in the E. If his mind or his consciousness or spirit had been related in any scientific or material insight into the physical universe, he mentions things about the universe, and I was wondering if that came up at all in his insights or anything. Apparently, with
 
 [01:29:01] Dannion Brinkley:  
-The nature army. Yeah. See, listen to this. In the early days of this, I wrote in notebooks. I have notebooks of things that I scribbled down, but I still don't know what it means because I would sit and day after day like this went on. You know, This went on for almost two years where I was learning to walk and to pass it out. There were so many things that happened that I myself still can't comprehend what it means and how it relates because I, I have no sister. Sure, but there was there was a time, Paul, on the other side when I was moving towards the Crystal City. It was as though I could conceive of all things, that I literally could take take a drop of water and break it down from hydrogen into oxygen, you know, H2O, and then break down the molecular bonds and look at how many electrons was around each cell, and I could take and drop that drop of water into the ocean, and like this was knowledge, I could conceive of the entire ocean or in one drop at a time and everything that was in that ocean, and I could do it that fast. Can you conceive of that kind of awareness? Yeah, go ahead.
+The nature army. Yeah. See, listen to this. In the early days of this, I wrote in notebooks. I have notebooks of things that I scribbled down, but I still don't know what it means because I would sit and day after day like this went on. You know, This went on for almost two years where I was learning to walk and to pass it out. There were so many things that happened that I myself still can't comprehend what it means and how it relates because I, I have no sister. Sure, but there was there was a time, Paul, on the other side when I was moving towards the Crystal City. It was as though I could conceive of all things, that I literally could take take a drop of water and break it down from hydrogen into oxygen, you know, H2O, and then break down the molecular bonds and look at how many electrons was around each cell, and I could take and drop that drop of water into the ocean, and like this was knowledge, I could conceive of the entire ocean or in one drop at a time and everything that was in that ocean, and I could do it that fast.
+
+[01:30:02] Art Bell:  
+Can you conceive of that kind of awareness? Yeah, go ahead.
 
 [01:30:06] Caller 2 (Paul):  
-That is mind-expander here, but history has talked about antimatter, and possibly was detected in England. They thought they had a little bit of it. They have, in fact, created antimatter for a very more than forty meters per second in Switzerland.
+That is mind-expander here, but history has talked about antimatter, and possibly was detected in England. They thought they had a little bit of it.
 
+[01:30:15] Art Bell:  
+They have, in fact, created antimatter for a very more than forty meters per second in Switzerland.
+
+[01:30:22] Caller 2 (Paul):  
 Thank you. This has always been a science bug, and I was wondering if you know when you talk about cosmology and astrophysics and they always slip in particle physics. Yes, some strange things are going on there. I was wondering, but they're always
 
-[01:30:40] Dannion Brinkley:  
-Slipping in this one simple phrase: parallel universes, antimatter to exist, Paul. You must be defining a parallel universe. All right. Well, there are always what you go from quantum physics to dynamics to atomic physics to now atomic with nuclear physics, which is which is what's unlocking all the keys. The nuclear physics or and biological physics are what's unlocking the keys. When you look at them, it's talking about a paralleling universe, positive and negative, alternating things because the yin and yang. Well, the fact that there is this side and then there is the spiritual side, and how we deal with both sides as the intellectual side makes it positive. You have a proton, electron, and a neutron, and our middle place is the neutron. A positive is the is the spiritual, our negative is the earth nature. Then when you look at yourself as that, you really get a grip on the dynamics of how how very specific and defined that this integrated universe operates. All right, here's a really good one for you. Then,
+[01:30:40] Caller 2 (Paul):  
+Slipping in this one simple phrase: parallel universes,
+
+[01:30:44] Dannion Brinkley:  
+antimatter to exist, Paul. You must be defining a parallel universe. All right. Well, there are always what you go from quantum physics to dynamics to atomic physics to now atomic with nuclear physics, which is which is what's unlocking all the keys. The nuclear physics or and biological physics are what's unlocking the keys. When you look at them, it's talking about a paralleling universe, positive and negative, alternating things because the yin and yang. Well, the fact that there is this side and then there is the spiritual side, and how we deal with both sides as the intellectual side makes it positive. You have a proton, electron, and a neutron, and our middle place is the neutron. A positive is the is the spiritual, our negative is the earth nature. Then when you look at yourself as that, you really get a grip on the dynamics of how how very specific and defined that this integrated universe operates.
+
+[01:31:38] Art Bell:  
+All right, here's a really good one for you. Then,
 
 [01:31:40] Art Bell:  
-Do you think do you think possible, Dannion, that science will ever hard science? Now, I'm talking about just might, and wouldn't it be strange breach scientifically that that barrier that can only now be reached by I guess dying and going to another universe or going to wherever we're going? Could science suddenly make that breakthrough? And well, when you look at sciences in the nature of alternative therapies and compatible therapies, and then doing follow-up programs, you can watch things like meditation and guided imagery and aromatherapy. It's a lot of the things that are written about in the book that we're going to. Suddenly make that breakthrough, and when we look at sciences and the nature of alternative therapies and compatible therapies, and then doing follow-up programs, you can watch things like meditation and guided imagery and aromatherapy. It's a lot of the things that are written about in the book that I saw on the other side. The things that we didn't get to cover. You think you'll have me back sometime?
+Do you think do you think possible, Dannion, that science will ever hard science? Now, I'm talking about just might, and wouldn't it be strange breach scientifically that that barrier that can only now be reached by I guess dying and going to another universe or going to wherever we're going? Could science suddenly make that breakthrough?
+
+[01:32:09] Dannion Brinkley:  
+And well, when you look at sciences in the nature of alternative therapies and compatible therapies, and then doing follow-up programs, you can watch things like meditation and guided imagery and aromatherapy. It's a lot of the things that are written about in the book that we're going to.
+
+[01:32:26] Art Bell:  
+Suddenly make that breakthrough,
+
+[01:32:29] Dannion Brinkley:  
+and when we look at sciences and the nature of alternative therapies and compatible therapies, and then doing follow-up programs, you can watch things like meditation and guided imagery and aromatherapy. It's a lot of the things that are written about in the book that I saw on the other side. The things that we didn't get to cover. You think you'll have me back sometime?
 
 [01:32:50] Art Bell:  
 Oh, of course I will. In fact, I was trying to. You don't want to do another hour, do you, Dan?
@@ -751,23 +773,28 @@ Yeah, I'll do another hour.
 [01:32:58] Art Bell:  
 You do another half hour. All right, well, you know, if you are going to do a half hour, you might as well do an hour. You shouldn't do just half hours. You can do another hour standing on your head.
 
-[01:33:08] Unknown Speaker 1:  
+[01:33:08] Dannion Brinkley:  
 Okay,
 
-[01:33:08] Dannion Brinkley:  
 Let's go.
 
-[01:33:09] Unknown Speaker 1:  
+[01:33:09] Art Bell:  
 You know you can.
 
 [01:33:10] Dannion Brinkley:  
 But what I mean is, but we're going to get to talk to people. People are going to ask questions.
 
 [01:33:15] Unknown Speaker 1:  
-That's right. That's right. Okay, could it happen that you apparently heartbells suck someday?
+That's right.
+
+[01:33:16] Art Bell:  
+That's right. Okay, could it happen that you apparently heartbells suck someday?
 
 [01:33:20] Dannion Brinkley:  
-Oh, it's there now. Look at remote viewing. Look at what's happening with remote. We're remote healing. Look at the work that Raymond Moody's doing in studies of psychomanteums and the ancient Greek oracles. Look at the work that that regression therapy as a as a therapeutic modality is into place, and and the results of that in dealing with chronic psychological problems. The fact that you had a past life that's possibly affecting this. The work that Brian Weiss is doing. Look at what James and Sally Redfield are doing. I mean, these are like good friends of mine. Look at Larry Dossey putting prayer and medicine back in the earth. Oh, it's true. I mean, a lot of people think that
+Oh, it's there now. Look at remote viewing. Look at what's happening with remote. We're remote healing. Look at the work that Raymond Moody's doing in studies of psychomanteums and the ancient Greek oracles. Look at the work that that regression therapy as a as a therapeutic modality is into place, and and the results of that in dealing with chronic psychological problems. The fact that you had a past life that's possibly affecting this. The work that Brian Weiss is doing. Look at what James and Sally Redfield are doing. I mean, these are like good friends of mine. Look at Larry Dossey putting prayer and medicine back in the earth. Oh, it's true.
+
+[01:33:59] Art Bell:  
+I mean, a lot of people think that
 
 [01:34:01] Art Bell:  
 There are many people with this knowledge, Dannion, that are through programs like Nightline and all the rest of them that are breaking now, are preparing us to receive this information.

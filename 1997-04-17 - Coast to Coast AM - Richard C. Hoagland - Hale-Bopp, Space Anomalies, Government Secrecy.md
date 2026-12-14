@@ -2185,7 +2185,13 @@ Well, a bunch of UFO activities in Moscow. And it was widespread in Europe.
 Well, I would be very interested in that video, so if you would send it to me, I would, I'd be glad to take a look. How's that?
 
 [03:06:28] Caller 3 (Boris):  
-Well, the sound is great, but I want to tell you one story. You probably heard about Real TV. I'm sorry. Real TV, right?
+Well, the sound is great, but I want to tell you one story. You probably heard about Real TV.
+
+[03:06:33] Art Bell:  
+I'm sorry.
+
+[03:06:34] Caller 3 (Boris):  
+Real TV, right?
 
 [03:06:36] Art Bell:  
 Real TV, yes. Right.
@@ -2239,10 +2245,9 @@ Hoagland. Hi.
 [03:07:47] Caller 5:  
 Hello. Hello. Hey. Is this? Who is this?
 
-[03:07:50] Unknown Speaker 36:  
+[03:07:50] Art Bell:  
 Well,
 
-[03:07:50] Art Bell:  
 Who who are you calling?
 
 [03:07:51] Caller 5:  
@@ -2260,7 +2265,7 @@ Yes.
 [03:08:08] Caller 5:  
 Okay. There's a super mall here. That has the Navy store here.
 
-[03:08:18] Unknown Speaker 37:  
+[03:08:18] Unknown Speaker 36:  
 Okay. Okay.
 
 [03:08:21] Caller 5:  
@@ -2284,7 +2289,7 @@ Exactly.
 [03:09:37] Caller 5:  
 You know what I'm talking about? Yeah. You know, and so it was just weird because I went in. She never looked up at me once, not even once. No eye contact. But I, I just decided to leave. But I, I said, well, can you tell me where the nearest bathroom is? Because I'm four months along, pregnant, you know, first I had to go to the bathroom at the wrong time. But she goes, yes. She goes, the closest one is right outside the doorway, down the hall, and to the right. So before, which is stupid, what I did is I did exactly what she said. But I went down this hallway in the mall, thinking you know it's just a hallway in the mall, never looking up to see what the hallway sign said above where I was going, right? I went down this hallway. I swear to you, this is a hundred percent true story. I have no reason to lie. I went down this hallway, which had cameras, you know, like cameras when you see in the malls, in the hallways. But then I took a left because then it did say down there that there was a bathroom, and I saw two huge rooms with cast iron like steel doors, and they said that there was there showers, shower rooms which I don't know why they have in the mall, but I'm just trying to everything I saw down there. Then I saw someone opening a door. I was a man dressed like she was, but it was a man. I mean he had this head set on too.
 
-[03:10:52] Unknown Speaker 37:  
+[03:10:52] Unknown Speaker 36:  
 Mm-hmm.
 
 [03:10:53] Caller 5:  

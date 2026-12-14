@@ -1568,7 +1568,25 @@ This is Gordon in St. Louis.
 Hi, Gordon.
 
 [01:50:55] Caller 5 (Gordon):  
-How well? I guess I know how you're doing. You're on the air, so. Yeah, that's right. Wow, nationwide, we can talk about anything, anything, anything. Okay, well, first of all, I wanted to say best wishes to Terence McKenna. Yes, of course, and he's just cool. And then I'd like to-I don't know-I kind of miss Father Martin.
+How well? I guess I know how you're doing. You're on the air, so.
+
+[01:50:58] Art Bell:  
+Yeah, that's right.
+
+[01:50:59] Caller 5 (Gordon):  
+Wow, nationwide, we can talk about anything,
+
+[01:51:01] Art Bell:  
+anything,
+
+[01:51:02] Caller 5 (Gordon):  
+anything. Okay, well, first of all, I wanted to say best wishes to Terence McKenna.
+
+[01:51:08] Art Bell:  
+Yes, of course,
+
+[01:51:09] Caller 5 (Gordon):  
+and he's just cool. And then I'd like to-I don't know-I kind of miss Father Martin.
 
 [01:51:17] Art Bell:  
 We all do. You know, let me tell you how abysmal some self-proclaimed God-fearing people are. I get these emails saying Terence McKenna is being punished by God for what he did-the drugs he took. That's what they're saying.
@@ -1610,13 +1628,28 @@ Great, thank you. I was on hold trying to catch a previous guest and interventio
 Mostly in the hand of God.
 
 [01:53:19] Caller 6:  
-Apparently, anyone who doesn't believe in evolution obviously hasn't been listening to your show and watched it evolve over the last several years into the wonderful creation. You think it has evolved? That's true. I've heard it. I was I had a couple of really quick holes to poke in the standard creationist argument, but first I wanted to confront Mr. Grohman on his alleged dinosaur that he apparently takes with him in his motorhome. Well, four of them actually, and on top
+Apparently, anyone who doesn't believe in evolution obviously hasn't been listening to your show and watched it evolve over the last several years into the wonderful creation.
+
+[01:53:29] Art Bell:  
+You think it has evolved?
+
+[01:53:31] Caller 6:  
+That's true. I've heard it. I was I had a couple of really quick holes to poke in the standard creationist argument, but first I wanted to confront Mr. Grohman on his alleged dinosaur that he apparently takes with him in his motorhome.
+
+[01:53:45] Art Bell:  
+Well, four of them actually, and on top
 
 [01:53:47] Art Bell:  
 Of that, you can go look on the website and see the dinos.
 
 [01:53:50] Caller 6:  
-What that is, you have friends contacts in Australia. In Australia, that's known as a Jesus lizard. It flares its neck flaps out, which out, which help it in cooling and makes it look bigger to its enemies. Rears up on its hind legs, runs a little ways across water like a dinosaur. It's yeah, it looks like the little dinosaurs in Jurassic Park, but it's just a lizard with big flaps for cooling, like an elephant's ear, as the blood.
+What that is, you have friends contacts in Australia. In Australia, that's known as a Jesus lizard. It flares its neck flaps out, which out, which help it in cooling and makes it look bigger to its enemies. Rears up on its hind legs, runs a little ways across water
+
+[01:54:07] Art Bell:  
+like a dinosaur.
+
+[01:54:08] Caller 6:  
+It's yeah, it looks like the little dinosaurs in Jurassic Park, but it's just a lizard with big flaps for cooling, like an elephant's ear, as the blood.
 
 [01:54:14] Art Bell:  
 How long has it been around?
@@ -1634,7 +1667,13 @@ Well, that's entirely possible. But it's still a reptile, and they're perfectly 
 I understand. I thought his argument, though, was fairly interesting. Given enough time, as the Bible said we once had, they would have grown because they continue to grow.
 
 [01:54:43] Caller 6:  
-Well, there were dinosaurs back. Well, okay. Well, another thing I was going to bring up is we're watching evolution take place with us right now. The average height of Romans was, I think, about five two to five four. Were they that short? I think so. Wow. Five six would have been a really tall man, even up into the eighteen hundreds.
+Well, there were dinosaurs back. Well, okay. Well, another thing I was going to bring up is we're watching evolution take place with us right now. The average height of Romans was, I think, about five two to five four.
+
+[01:54:55] Art Bell:  
+Were they that short?
+
+[01:54:56] Caller 6:  
+I think so. Wow. Five six would have been a really tall man, even up into the eighteen hundreds.
 
 [01:55:02] Art Bell:  
 Well, they were pretty. They were pretty pushy for people that short.
