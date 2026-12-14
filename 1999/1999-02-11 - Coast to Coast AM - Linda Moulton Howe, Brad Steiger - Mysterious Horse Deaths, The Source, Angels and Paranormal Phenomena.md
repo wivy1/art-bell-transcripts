@@ -63,7 +63,7 @@ The lab could not determine a diagnosis, and tests on the hay feed and water for
 On the 27th, I noticed that my mare, her name's D-O-G. I noticed that D-O-G had a sore throat because she was not drinking, she was not eating, and when she did try to drink, she could not swallow. So I gave her a whole bunch of throat lozenges, you know, because they like candy, and to see what would happen. That whole day she was very lethargic. You know, just lipping at food.
 
 [00:09:48] Linda Moulton Howe:  
-Has anybody in the veterinarian community or other said to you, " This is what we think has killed the horses"?
+Has anybody in the veterinarian community or other said to you, "This is what we think has killed the horses"?
 
 [00:09:56] Heidi Baker:  
 The state vet told me straight up. He said that we cannot- He looked me straight in the face. He said we are not able to rule out botulism, but we really do not believe it to be botulism. We believe it to be a toxin. Those were his words to me.
@@ -299,13 +299,13 @@ I think you know. Without the difficult, I suppose
 Is giving it away,
 
 [00:45:51] Brad Steiger:  
-Right? In discussing a book like this, is giving it away. But I think, in all fairness, because you know, I know neither one of us wants to be coy about it. In all fairness, what we've done, in our opinion, is to say, as we have so often, people who have been listening to us in the past, is we've come at this from so many directions over the years, and we always kind of end up kind of chuckling and saying, " Yes, but couldn't an alien, couldn't that also be an angel?"
+Right? In discussing a book like this, is giving it away. But I think, in all fairness, because you know, I know neither one of us wants to be coy about it. In all fairness, what we've done, in our opinion, is to say, as we have so often, people who have been listening to us in the past, is we've come at this from so many directions over the years, and we always kind of end up kind of chuckling and saying, "Yes, but couldn't an alien, couldn't that also be an angel?"
 
 [00:46:26] Art Bell:  
 Sure.
 
 [00:46:26] Brad Steiger:  
-Couldn't this and couldn't? And we come back to saying, " Well, couldn't it all be a single source that manifests itself in a way that the percipient, the witness of that manifestation, would best understand it and perhaps receive the most awareness and the most enlightenment from the experience?" So we're dealing a lot with the individual mystical experience, and we're tying that together in saying there is a source, a force that's been shaping our entire species since our very beginning, our origins, and probably a little bit before.
+Couldn't this and couldn't? And we come back to saying, "Well, couldn't it all be a single source that manifests itself in a way that the percipient, the witness of that manifestation, would best understand it and perhaps receive the most awareness and the most enlightenment from the experience?" So we're dealing a lot with the individual mystical experience, and we're tying that together in saying there is a source, a force that's been shaping our entire species since our very beginning, our origins, and probably a little bit before.
 
 [00:47:16] Art Bell:  
 It is of course on `Amazon.com`, and I really really chuckled when I read some of the reviews on `Amazon.com`. Now, some of the people that wrote reviews are obviously from my news group, this news group where they hate me, and hate everybody that I talk to, whether it be Ed Dames or yourself or whoever. Anyway, nobody's read the book, but we got anywhere from one star with crushing criticism. Of course, they haven't read the book, but crushing criticism nevertheless. To four stars, and also
@@ -389,7 +389,7 @@ About Heaven's Gate, you-I don't even know if-if you know this, but you called m
 Yes.
 
 [00:52:10] Brad Steiger:  
-And just as I was about to go on, the phone rang, and you know that they were just putting the microphone. And I said, " Well, you know, it's my friend Art Bell, and you said that." And I thought, talk about synchronicity. And of course, here again, I hadn't made the slightest connection because I know you. You are a journalist. You do an interview.
+And just as I was about to go on, the phone rang, and you know that they were just putting the microphone. And I said, "Well, you know, it's my friend Art Bell, and you said that." And I thought, talk about synchronicity. And of course, here again, I hadn't made the slightest connection because I know you. You are a journalist. You do an interview.
 
 [00:52:31] Art Bell:  
 No, Brad, stop. I'm not a journalist. I'm not. A journalist is a news reporter.
@@ -546,16 +546,16 @@ I'm on all networks.
 That's right.
 
 [01:05:27] Brad Steiger:  
-Everything with this. I went to the post office after all this flurry, and the postmistress said, " Okay, you're famous, but we're going to treat you just exactly the way we did before."
+Everything with this. I went to the post office after all this flurry, and the postmistress said, "Okay, you're famous, but we're going to treat you just exactly the way we did before."
 
 [01:05:41] Art Bell:  
 That's good.
 
 [01:05:42] Brad Steiger:  
-And I said, " I wouldn't have it any other way."
+And I said, "I wouldn't have it any other way."
 
 [01:05:48] Art Bell:  
-I'm so shy about it all. I'm really shy. It's just I don't know. It's I haven't figured out exactly how to handle it yet. I suppose maybe I maybe someday I will. I wrote a little article for the newsletter, for my own newsletter that's entitled " Be Careful What You Wish For." And a lot, a lot of people think that it's really cool to be well known or famous, and they just think about the cool side of it. They never think about the down side of it.
+I'm so shy about it all. I'm really shy. It's just I don't know. It's I haven't figured out exactly how to handle it yet. I suppose maybe I maybe someday I will. I wrote a little article for the newsletter, for my own newsletter that's entitled "Be Careful What You Wish For." And a lot, a lot of people think that it's really cool to be well known or famous, and they just think about the cool side of it. They never think about the down side of it.
 
 [01:06:19] Brad Steiger:  
 Oh, that's true.
@@ -579,13 +579,13 @@ No, no, you haven't seen. I didn't even tell you about it. I will tell you about
 Right.
 
 [01:07:21] Art Bell:  
-This one is billed as a guardian angel, and for those of you I know, a lot of you who don't have computers, I'll rely on Brad to back me up on this, I'll read you what I got with the picture. It says, " Dear Art, this is the ghostly guardian angel picture. From what we were able to find out, the vehicle in the picture was traveling across a bridge in Pawling, New York, where a deer ran in its path, causing the driver to attempt to avoid to hit it. The driver lost control of the vehicle, and the resulting damage is incredible. However, no one was injured or died in the crash." Now, the photograph is of a car off, barely off the center part of its lane toward the shoulder, and near as I can see, this car, is complete toast. I mean, it is totaled. There is nobody or nothing that should have walked away from this wreck.
+This one is billed as a guardian angel, and for those of you I know, a lot of you who don't have computers, I'll rely on Brad to back me up on this, I'll read you what I got with the picture. It says, "Dear Art, this is the ghostly guardian angel picture. From what we were able to find out, the vehicle in the picture was traveling across a bridge in Pawling, New York, where a deer ran in its path, causing the driver to attempt to avoid to hit it. The driver lost control of the vehicle, and the resulting damage is incredible. However, no one was injured or died in the crash." Now, the photograph is of a car off, barely off the center part of its lane toward the shoulder, and near as I can see, this car, is complete toast. I mean, it is totaled. There is nobody or nothing that should have walked away from this wreck.
 
 [01:08:31] Brad Steiger:  
 You wouldn't think a jackrabbit could get out of that.
 
 [01:08:33] Art Bell:  
-Not a chance, and yet the occupants were neither injured nor killed. Now, in the foreground, or what appears to be the foreground, of that, there is clearly what appears to be an angelic presence. And boy, we could talk a lot about this. It was handed to me about four days ago by my wife. She said, " Wow, look at this!" You know, Ramona said, " Wow, look at this," and I looked at it and, you know, I am sent a lot of photographs, Brad, by different people.
+Not a chance, and yet the occupants were neither injured nor killed. Now, in the foreground, or what appears to be the foreground, of that, there is clearly what appears to be an angelic presence. And boy, we could talk a lot about this. It was handed to me about four days ago by my wife. She said, "Wow, look at this!" You know, Ramona said, "Wow, look at this," and I looked at it and, you know, I am sent a lot of photographs, Brad, by different people.
 
 [01:09:10] Brad Steiger:  
 As am I.
@@ -639,7 +639,7 @@ And this photograph was rescued by Tara, the daughter of Kathy, from Highland, N
 Mm-hmm.
 
 [01:11:13] Art Bell:  
-And it was rescued in the sense that a professional photographer took this. You know, somebody who would run from a newspaper, local newspaper, take a photograph, and then was going to be discarded. And she picked it up and said, " Wow, look at this!" and kept it for herself, and then sent it to me.
+And it was rescued in the sense that a professional photographer took this. You know, somebody who would run from a newspaper, local newspaper, take a photograph, and then was going to be discarded. And she picked it up and said, "Wow, look at this!" and kept it for herself, and then sent it to me.
 
 [01:11:33] Brad Steiger:  
 Well, one thing we know for certain, Art, if the people in that accident got out literally unscathed, then we know for certain angels were on duty.
@@ -774,7 +774,7 @@ I think people will be very pleased, you know, at how eclectic we are. We tie it
 Well, I think anybody who has even the smallest open aperture in their mind, yeah, would want to take this in. Really, it is that good. Here we are blowing our own horns. Anyway, listen, this now applies to all of you. There is a photograph up there that is just going to blow your mind. Actually, it's right next to the other one of the car. Take a look. It's awesome. And you know me, I am not exactly Mister Religion. I serve up what is sent to me, and I thank, by the way, the Dennis family for sending this to me. Aloha to you, Dennis. There it is. This is Coast to Coast AM.
 
 [01:20:06] Art Bell:  
-Anybody not getting prepared for what may be coming is, I can't get over these newspaper quotes. These people who are sort of don't worry, be happy, or it's solved, or what's Y2K? What are you going to say? All right, back in a second to Brad Steiger, who perhaps by now has seen the photograph, the astounding photograph that I just put up on the website. It is astounding. I mean, it's a mind blower. I was talking to my board op in Oregon, and I had him go up and take a look, and he went, " Oh my God, I've got to print this out." Perhaps an appropriate phrase, I don't know. The Source is a brand new book by Art Bell and Brad Steiger. It's listed that way. It ought to say Brad Steiger and Art Bell. I'm the baby author here, not Brad. Brad is the seasoned pro. He's got a hundred and I don't know how many books. Hundred and how many books do you have now, Brad?
+Anybody not getting prepared for what may be coming is, I can't get over these newspaper quotes. These people who are sort of don't worry, be happy, or it's solved, or what's Y2K? What are you going to say? All right, back in a second to Brad Steiger, who perhaps by now has seen the photograph, the astounding photograph that I just put up on the website. It is astounding. I mean, it's a mind blower. I was talking to my board op in Oregon, and I had him go up and take a look, and he went, "Oh my God, I've got to print this out." Perhaps an appropriate phrase, I don't know. The Source is a brand new book by Art Bell and Brad Steiger. It's listed that way. It ought to say Brad Steiger and Art Bell. I'm the baby author here, not Brad. Brad is the seasoned pro. He's got a hundred and I don't know how many books. Hundred and how many books do you have now, Brad?
 
 [01:21:29] Brad Steiger:  
 This is 144.
@@ -879,7 +879,7 @@ The pictures that are sent to me, again, people are not looking for any financia
 That's right.
 
 [01:25:04] Brad Steiger:  
-They say things like, " This was our personal proof of survival," because here's a picture of, in one case, someone's sister who died when she was five years old. No pictures were taken, and because this was an old tintype, and the picture showed up. I mean, I get pictures like that. Pictures, I got the outstretched hand. I managed. Oh, a very circuitous route. A policeman friend, whose wife was a telephone operator, heard on the party line about this ghost picture that was taken. I managed to get a copy. I told the people I'd protect their identity, but it was the most incredible helping hand-a hand that they had been. Literally, they'd seen it floating around in their house. They managed finally to get a picture of it through really accidental. I won't go into that now. But what I did with that picture, Art, I blew it up so it was life size, and I sent it to a palmist in California who I really respected her ability to read palms. I didn't say. I mean, I made it sound like it was an ordinary situation. I didn't say it was the hand of a ghost or the hand of whatever. And she could read the lines because it was that clear.
+They say things like, "This was our personal proof of survival," because here's a picture of, in one case, someone's sister who died when she was five years old. No pictures were taken, and because this was an old tintype, and the picture showed up. I mean, I get pictures like that. Pictures, I got the outstretched hand. I managed. Oh, a very circuitous route. A policeman friend, whose wife was a telephone operator, heard on the party line about this ghost picture that was taken. I managed to get a copy. I told the people I'd protect their identity, but it was the most incredible helping hand-a hand that they had been. Literally, they'd seen it floating around in their house. They managed finally to get a picture of it through really accidental. I won't go into that now. But what I did with that picture, Art, I blew it up so it was life size, and I sent it to a palmist in California who I really respected her ability to read palms. I didn't say. I mean, I made it sound like it was an ordinary situation. I didn't say it was the hand of a ghost or the hand of whatever. And she could read the lines because it was that clear.
 
 [01:26:31] Art Bell:  
 Wow.
@@ -927,7 +927,7 @@ Yes. Yes.
 First time for me too.
 
 [01:27:45] Brad Steiger:  
-I was very improper for interrupting you, saying, " Oh, I had seen that." Forgive me, but I thought you were going to describe one that I had seen. That was that family's personal proof of angels or a sign of the divine in their life.
+I was very improper for interrupting you, saying, "Oh, I had seen that." Forgive me, but I thought you were going to describe one that I had seen. That was that family's personal proof of angels or a sign of the divine in their life.
 
 [01:28:08] Art Bell:  
 Well, if this is just a cloud formation, this is easily the most synchronistic cloud formation I've ever seen in my whole life.
@@ -1143,7 +1143,7 @@ I think I told maybe I didn't. I'll just tell it quickly because I don't like to
 Right.
 
 [01:42:47] Brad Steiger:  
-So again, I spoke in a great kind of exorcist kind of voice and tried to. And they said, " Oh, oh, you've dissipated the energy." And I'm feeling very satisfied with myself. And I had no more than hung up the phone, and books started flying off my shelves, and my office wall cracked like someone had taken a sledgehammer. And there was actually a large crack. I mean, it made that. The whatever this energy is, it followed the phone line to my office over 1,500 miles away.
+So again, I spoke in a great kind of exorcist kind of voice and tried to. And they said, "Oh, oh, you've dissipated the energy." And I'm feeling very satisfied with myself. And I had no more than hung up the phone, and books started flying off my shelves, and my office wall cracked like someone had taken a sledgehammer. And there was actually a large crack. I mean, it made that. The whatever this energy is, it followed the phone line to my office over 1,500 miles away.
 
 [01:43:27] Art Bell:  
 I think that it is a mere consideration, a honest, legitimate intellectual consideration of these things, that allows them in. I swear, Brad, I do. If you look at, for example, the Ouija board, to me, the Ouija board is A, pretty scary, but B, just a conduit. Is like sort of like opening a door. It's a conduit, and when you start using a Ouija board, you, not the board, are in a state of mind that allows whatever it is, good, bad, indifferent, to come through.
@@ -1440,7 +1440,7 @@ Is it a destination or a state of mind, you, Brad?
 To me, heaven is a dimension that's all around us, ever present, ever near, and if you want to get there, you better have a very positive state of mind.
 
 [02:00:55] Art Bell:  
-To me, heaven is very much as you describe. I think that the movie " What Dreams May Come" may say it quite well. For me, I think that we are our own judges in the end, and I think we end up where we put ourselves. That's best I can do, caller. Anything else?
+To me, heaven is very much as you describe. I think that the movie "What Dreams May Come" may say it quite well. For me, I think that we are our own judges in the end, and I think we end up where we put ourselves. That's best I can do, caller. Anything else?
 
 [02:01:17] Caller 1:  
 I have the same philosophy, Art. Yes. Okay. And something you said earlier-you were quoting comments by young people about the year 2000 problem.
@@ -1754,7 +1754,7 @@ So do I.
 I think we've got some very provocative ideas and concepts, and we go into great lengths. We begin the book with it.
 
 [02:19:45] Caller 4:  
-Okay, good. Yeah, a while back I watched a National Geographic. They have a video called " The Mysteries of Mankind," and that definitely is provocative. I imagine that would put a lot of Christians' faith to the test. You know, it's very real to me. The Bible theory is quite - is too sensational for me to believe. To tell you the truth.
+Okay, good. Yeah, a while back I watched a National Geographic. They have a video called "The Mysteries of Mankind," and that definitely is provocative. I imagine that would put a lot of Christians' faith to the test. You know, it's very real to me. The Bible theory is quite - is too sensational for me to believe. To tell you the truth.
 
 [02:20:11] Brad Steiger:  
 Well, I've you know my perspective. I never see the conflict. You know, I can't see these things are not threatening to me. They're liberating, and that's always been my position. It has never been a question of faith or attacking faith. These are realities. These are things we need to face. I want to know who we really are, and I think that only enriches us. That only for the people who feel threatened, their God is threatened. I think it makes God that much bigger. You know, I that's me. But I cannot see that these things can be anything other than liberating and enriching for us.
@@ -1826,7 +1826,7 @@ All right, all right. Well, I appreciate that.
 That sounds good.
 
 [02:26:11] Art Bell:  
-But again, coming back to my Fresno newspaper, Now I'll say a little more. It was a whole page of the paper, and you know they put pictures of four people up, and they asked them, " Are you concerned about the Y2K computer problem?" Asked at Canyon Plaza Shopping Center, Kings Canyon Road and Chestnut Avenue in Fresno. First gal, who's an assistant manager, said, " Quote, I don't know about it. I'm too busy working. I don't have time to read the paper." End quote. Now we've got a guy.
+But again, coming back to my Fresno newspaper, Now I'll say a little more. It was a whole page of the paper, and you know they put pictures of four people up, and they asked them, "Are you concerned about the Y2K computer problem?" Asked at Canyon Plaza Shopping Center, Kings Canyon Road and Chestnut Avenue in Fresno. First gal, who's an assistant manager, said, "Quote, I don't know about it. I'm too busy working. I don't have time to read the paper." End quote. Now we've got a guy.
 
 [02:26:45] Caller 5:  
 This reminds you of Chicken Little at all?
@@ -1838,7 +1838,7 @@ This is a student.
 The sky is falling.
 
 [02:26:50] Art Bell:  
-He says, " I found out they already solved that problem. Y2K, meaning Y2K. I heard they're going to start over, back to zero zero. I'm not concerned about it." Next guy, a student. "My family is concerned about it. They think like we're going to starve, but I think they're idiots." And by the way, he has hair that looks like he took 2,000 volts in the last hour or so. And then finally, a young lady who says this country is way too commercial. I think if we crash, it's cool. Now this is the generation, Brad, that's coming along to do I know not what.
+He says, "I found out they already solved that problem. Y2K, meaning Y2K. I heard they're going to start over, back to zero zero. I'm not concerned about it." Next guy, a student. "My family is concerned about it. They think like we're going to starve, but I think they're idiots." And by the way, he has hair that looks like he took 2,000 volts in the last hour or so. And then finally, a young lady who says this country is way too commercial. I think if we crash, it's cool. Now this is the generation, Brad, that's coming along to do I know not what.
 
 [02:27:33] Brad Steiger:  
 Well, remember we had that 19-year-old call in and say that he wasn't that way, and to give us hope that there are many many others like it.
@@ -1874,13 +1874,13 @@ Okay.
 You're a superb interviewer, Art.
 
 [02:28:05] Art Bell:  
-And besides that, I didn't screen you at all. All I said was, " Do you have a question for Brad Steiger?"
+And besides that, I didn't screen you at all. All I said was, "Do you have a question for Brad Steiger?"
 
 [02:28:12] Caller 6:  
 Well, thank you. I'm glad to get on.
 
 [02:28:14] Art Bell:  
-I didn't. I didn't ask you what was it. I said, " Do you have a question for Brad Steiger?" Isn't that what I said?
+I didn't. I didn't ask you what was it. I said, "Do you have a question for Brad Steiger?" Isn't that what I said?
 
 [02:28:19] Caller 6:  
 Yes.
