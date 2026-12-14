@@ -520,7 +520,7 @@ And well, this other friend, basically a relative of a friend of mine, basically
 [00:30:43] Michael Marcum:  
 Thing is, though, when he was doing that, he wasn't thinking of what was behind the birds, and he ended up shooting a couple holes across and neighbor's sliding glass door across the street.
 
-[00:30:54] Unknown Speaker 3:  
+[00:30:54] Unknown Speaker 2:  
 Oh yes.
 
 [00:30:54] Michael Marcum:  
@@ -637,7 +637,7 @@ Yeah, yeah.
 [00:43:34] Art Bell:  
 And good. I mean, it was good and bad.
 
-[00:43:36] Unknown Speaker 5:  
+[00:43:36] Unknown Speaker 3:  
 Turns
 
 [00:43:37] Michael Marcum:  
@@ -1279,7 +1279,7 @@ No, I mean basically, I mean it's weird. Basically, it erased. I mean, I could s
 [01:16:30] Art Bell:  
 Ah, so weird. All right, hold tight. My short break. Mike Madman Marcum is my guest. This man has traveled in time.
 
-[01:19:29] Unknown Speaker 3:  
+[01:19:29] Unknown Speaker 2:  
 Got to be is be happy. All it's got to take is some warmth to make it blow away, blow.
 
 [01:20:18] Ross Mitchell:  
@@ -1544,7 +1544,7 @@ Well, that's the advantage of. I mean, everybody. It's already been scientifical
 [01:44:51] Art Bell:  
 Right.
 
-[01:44:51] Unknown Speaker 3:  
+[01:44:51] Unknown Speaker 2:  
 Right.
 
 [01:44:52] Michael Marcum:  
@@ -1853,10 +1853,10 @@ No, no, no. The Earth.
 [01:59:14] Art Bell:  
 I'm with you. I'm with you. So, in other words, why didn't he materialize in space? We're at a break, and I have to break. So, Mike, that is kind of a cool question, and one worth considering during the break. I'm Art Bell.
 
-[02:01:51] Unknown Speaker 16:  
+[02:01:51] Unknown Speaker 4:  
 Let me say, let me say,
 
-[02:02:11] Unknown Speaker 3:  
+[02:02:11] Unknown Speaker 2:  
 Let me pour in all my love. Let me
 
 [02:02:36] Ross Mitchell:  
@@ -2144,7 +2144,7 @@ Actually, this is a remarkable interview taking place eighteen to twenty years r
 [02:21:06] Michael Marcum:  
 No, unfortunately. I mean, drawings, but basically those are redrawn from memory.
 
-[02:21:13] Unknown Speaker 20:  
+[02:21:13] Unknown Speaker 5:  
 Right.
 
 [02:21:14] Art Bell:  
@@ -2225,7 +2225,7 @@ Really?
 [02:24:58] Michael Marcum:  
 Yeah, but the thing is, though, as far as you know, actually that question was asked before we went to break.
 
-[02:25:04] Unknown Speaker 3:  
+[02:25:04] Unknown Speaker 2:  
 Right.
 
 [02:25:05] Michael Marcum:  
@@ -2567,7 +2567,7 @@ Yes,
 [02:48:26] Caller 17:  
 Has some level of sentience after it.
 
-[02:48:29] Unknown Speaker 23:  
+[02:48:29] Unknown Speaker 6:  
 Huh.
 
 [02:48:29] Caller 17:  
@@ -2681,7 +2681,7 @@ Yeah,
 [02:52:13] Caller 19:  
 Yeah. Well, that was just a theory on my part. No, so
 
-[02:52:15] Unknown Speaker 24:  
+[02:52:15] Unknown Speaker 7:  
 Oh,
 
 [02:52:16] Art Bell:  
