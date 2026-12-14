@@ -2833,7 +2833,7 @@ That's my recollection.
 Okay.
 
 [02:26:32] Art Bell:  
-All right, and she. That her name will occur to me in a minute. A million people are going to send it to me right away. But that was a big show, and she, of course, was a close confidante of Father Malachy Martin's, and in a lot of ways, tracks right along with Father Martin, and we'll have her on again. She was a rare find. That all being said, I've still forgotten her name. West of the Rockies, you're on the air.
+All right, and she. That her name will occur to me in a minute. A million people are going to send it to me right away. But that was a big show, and she, of course, was a close confidante of Father Malachi Martin's, and in a lot of ways, tracks right along with Father Martin, and we'll have her on again. She was a rare find. That all being said, I've still forgotten her name. West of the Rockies, you're on the air.
 
 [02:27:01] Art Bell:  
 Hi.

@@ -2122,127 +2122,127 @@ That does help.
 [02:15:08] Art Bell:  
 Let's consider that. Pass on then. I think sage wisdom is a good idea too, and the wisdom might be to get the hell out. It is really easy advice to dispense, as you know. We dispassionately, to some degree at least, sit here and we're not in his shoes, in his house, on his land. And so it's easy to say, and for him, understandably, I mean, after all, his mother left, his fiance left, and he's lost a lot of the people, friends that he knew, who will not come round anymore. So I don't know. People make their choices, I guess. You know, wild card line. You're on the air. Hi.
 
-[02:15:51] Caller 2 (Larry):  
-Hey, Art. It’s I'm Mr. Larry Jetten from Cold Lake, Alberta, Canada.
+[02:15:51] Caller 2 (Tim):  
+Hey, Art. It’s I'm Missing Learjet Tim from Cold Lake, Alberta, Canada.
 
 [02:15:54] Art Bell:  
 Yes, sir. I'm fine.
 
-[02:15:56] Caller 2 (Larry):  
+[02:15:56] Caller 2 (Tim):  
 You know, I should give you an update on the astronauts, but maybe I'll do that another time. Is there's an interesting story that happened up here in the second group? But
 
 [02:16:06] Art Bell:  
 Second group. What do you mean?
 
-[02:16:08] Caller 2 (Larry):  
+[02:16:08] Caller 2 (Tim):  
 Second, there. We've had two groups of astronauts up here training for cold.
 
 [02:16:11] Art Bell:  
 Oh, that's right. Up in Canada, training. Yes.
 
-[02:16:14] Caller 2 (Larry):  
+[02:16:14] Caller 2 (Tim):  
 Yeah. Up here on the just off of our base.
 
 [02:16:16] Art Bell:  
 Right. Right.
 
-[02:16:17] Caller 2 (Larry):  
+[02:16:17] Caller 2 (Tim):  
 First group had a had a very easy goal. It was plus just below zero during the day. But second group, it was minus up to 37 at night.
 
 [02:16:29] Art Bell:  
 Well, they got more severe training.
 
-[02:16:31] Caller 2 (Larry):  
+[02:16:31] Caller 2 (Tim):  
 Yeah, yeah. This third group comes in in March, and by then it should be maybe the grass will be growing. Who knows? But you know, your favorite movie, one of one of your best movies, is the Seventh Sign with Demi Moore.
 
 [02:16:42] Art Bell:  
 That's right.
 
-[02:16:43] Caller 2 (Larry):  
+[02:16:43] Caller 2 (Tim):  
 And I was just thinking about something earlier tonight. Remember when the signs is when all the fish started dying and showing up on the shores? And you know what happened in Europe? The Danube, the rivers leading into it.
 
 [02:16:57] Art Bell:  
 I sure do. The
 
-[02:16:58] Caller 2 (Larry):  
+[02:16:58] Caller 2 (Tim):  
 Fish destruction.
 
 [02:16:59] Art Bell:  
 I know. Did
 
-[02:16:59] Caller 2 (Larry):  
+[02:16:59] Caller 2 (Tim):  
 Anybody mention this or even thought of
 
 [02:17:02] Art Bell:  
 That? You know what? It's far beyond that. It's cyanide, but now it's heavy metal, and they say the heavy metal released is actually in the long run far more dangerous. The rivers could have been brought back. The cyanide would have eventually dissipated, but the metals will keep it dead, down to the microbial level, for actually years and years and years. They have no idea, perhaps even permanently, from our point of view as mortals. Can you imagine killing that?
 
-[02:17:33] Caller 2 (Larry):  
+[02:17:33] Caller 2 (Tim):  
 That's that's never happened before. I don't think to that level, anyways.
 
 [02:17:38] Art Bell:  
 Well, there was Chernobyl. That was a pretty permanent disaster.
 
-[02:17:42] Caller 2 (Larry):  
+[02:17:42] Caller 2 (Tim):  
 Yeah, and they're reaping the benefits of that in Europe still because of that.
 
 [02:17:45] Art Bell:  
 I know.
 
-[02:17:46] Caller 2 (Larry):  
+[02:17:46] Caller 2 (Tim):  
 You know, from Chernobyl.
 
 [02:17:47] Art Bell:  
 And then the sarcophagus they built over that is crumbling, and there are there thoughts that it is not not safe, and there could be an explosion at Chernobyl. They don't know what's going to happen, so we're making some really big, bad, permanent mistakes, and permanent at least from our mortal point of view. In the long run, cosmically everything will be all right.
 
-[02:18:11] Caller 2 (Larry):  
+[02:18:11] Caller 2 (Tim):  
 Hey, funny story. Funny story. The astronauts. You want to hear this one, Art?
 
 [02:18:15] Art Bell:  
 Yeah, sure.
 
-[02:18:16] Caller 2 (Larry):  
+[02:18:16] Caller 2 (Tim):  
 Okay, this is kind of inside information. So if the NASA people are listening, just sit back and relax, okay? But the first group of people that came in, they were payload specialists and whatnot, like nuclear scientists, the whole nine yards.
 
 [02:18:31] Art Bell:  
 Yeah.
 
-[02:18:31] Caller 2 (Larry):  
+[02:18:31] Caller 2 (Tim):  
 Anyways, it was a beautiful summer's day in the middle of the winter, and they had an easy goal. And the guy in charge of the camp decided that it was time to move the camp because it's all about working together and doing what you're told.
 
 [02:18:47] Unknown Speaker 11:  
 Yeah.
 
-[02:18:48] Caller 2 (Larry):  
+[02:18:48] Caller 2 (Tim):  
 So, anyways, he said it was two o'clock in the afternoon. He said, " Beautiful day. It was just above zero. Okay, we're moving the camp." Yeah. And I guess the rest of the people didn't want to do it, and they got together and they came back to the guy in charge, who was a sergeant major retired from the Canadian Forces, the old British sergeant major. Yeah. And they said, " Well, this is the way it works. Not speaking for NASA, but as a group, we're on the shuttle. If we want to do something, we get together, we have a discussion, and if we decide that we're not going to do it as a group, we make the decision, and that's the way it works. So we're not moving camp. So he just let it ride, and he waited till two o'clock that morning.
 
 [02:19:26] Art Bell:  
 Yes.
 
-[02:19:27] Caller 2 (Larry):  
+[02:19:27] Caller 2 (Tim):  
 And he did a complete bug out. You're ex Air Force. You know what a bug out
 
 [02:19:30] Art Bell:  
 Oh yeah.
 
-[02:19:30] Caller 2 (Larry):  
+[02:19:30] Caller 2 (Tim):  
 Yeah, they did a bugout.
 
 [02:19:32] Art Bell:  
 Not only that, but I'm an ex Air Force medic, so I really know what it is.
 
-[02:19:35] Caller 2 (Larry):  
+[02:19:35] Caller 2 (Tim):  
 Yeah, that's right, big time. So two o'clock in the morning at minus twenty five to move the camp. So the repercussions of that hit hit big time. Hit Texas, and the head of NASA training for the astronauts flew up the next day.
 
 [02:19:50] Art Bell:  
 Yeah.
 
-[02:19:50] Caller 2 (Larry):  
+[02:19:50] Caller 2 (Tim):  
 Read the Ride Act, the guys, and said, " Listen, if you're told to do something, you will do it."
 
 [02:19:55] Art Bell:  
 Yeah.
 
-[02:19:56] Caller 2 (Larry):  
+[02:19:56] Caller 2 (Tim):  
 And since that, things are really on track now, and they've got another course coming down.
 
 [02:20:01] Art Bell:  

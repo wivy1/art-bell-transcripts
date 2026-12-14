@@ -409,7 +409,10 @@ Well, that is a true statement, but your first statement was not necessarily tru
 Well, of course they're
 
 [00:45:00] Caller 11 (Walter):  
-Going to say that on the polls, right? I mean, they want this guy in the office. And people, if they didn't see through his rhetoric tonight, I'm just amazed that people can fall for this two times. You know, it's still the one, you know, shame on you. I know. I know. Well, oh yes, of course. But the answer is, sir, that he is doing it again. He is going to be reelected. He is a great speech giver, and he is a great politician. I give him all of that, and those qualities will get him reelected. And you can call it what you will. Image over substance. It is. And it works. And the American people will once again swallow it, hook, line, and sinker. West of the Rockies, you're on the air. Hi. Hello.
+Going to say that on the polls, right? I mean, they want this guy in the office. And people, if they didn't see through his rhetoric tonight, I'm just amazed that people can fall for this two times. You know, it's still the one, you know, shame on you. I know. I know. Well, oh yes, of course.
+
+[00:45:27] Art Bell:  
+But the answer is, sir, that he is doing it again. He is going to be reelected. He is a great speech giver, and he is a great politician. I give him all of that, and those qualities will get him reelected. And you can call it what you will. Image over substance. It is. And it works. And the American people will once again swallow it, hook, line, and sinker. West of the Rockies, you're on the air. Hi. Hello.
 
 [00:46:04] Art Bell:  
 Hi.

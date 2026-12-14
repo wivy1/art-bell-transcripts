@@ -67,7 +67,10 @@ Yeah, and I'm here in Marysville, California, and according to Gordon Michael Sc
 Well, you know, remember those concrete boats people used to build in their front lawns?
 
 [00:11:29] Caller 2:  
-No, I'm not that old. Get off my! All right, thank you. Yeah, they used to build concrete boats, figuring there's going to be a great flood or taking them out. And I've always wondered-I saw them when I was a child, and people-it was a fad, I guess. Do they float? I never really heard of anybody trying one. Generally, people would build them, and they would stay on their front lawns, annoying their neighbors. Just sit there, this gigantic concrete boat. Well, maybe they'll be the ones laughing when the rest of us are swimming for our lives, huh? Wildcard line, you're on the air. Hello.
+No, I'm not that old. Get off my!
+
+[00:11:33] Art Bell:  
+All right, thank you. Yeah, they used to build concrete boats, figuring there's going to be a great flood or taking them out. And I've always wondered-I saw them when I was a child, and people-it was a fad, I guess. Do they float? I never really heard of anybody trying one. Generally, people would build them, and they would stay on their front lawns, annoying their neighbors. Just sit there, this gigantic concrete boat. Well, maybe they'll be the ones laughing when the rest of us are swimming for our lives, huh? Wildcard line, you're on the air. Hello.
 
 [00:12:18] Caller 3 (Gary):  
 Hi, Art.
@@ -1366,7 +1369,10 @@ No, I think I've heard enough. I would probably have to say truth, believe it or
 You are. You are. You're the first one to render. I bet she'll probably get
 
 [01:17:11] Caller 27:  
-Mostly trash. Will be the winner, but I think it's true. Well, I don't know. She told it pretty well. All right, sir, I appreciate the call. Thank you. And I thought it was-I thought it was well told. Wildcard line, you're on the air. Velma's impossible to read French book, truth or trash? No judgment. Wildcard line, what do you think, truth or trash?
+Mostly trash. Will be the winner, but I think it's true. Well, I don't know. She told it pretty well.
+
+[01:17:17] Art Bell:  
+All right, sir, I appreciate the call. Thank you. And I thought it was-I thought it was well told. Wildcard line, you're on the air. Velma's impossible to read French book, truth or trash? No judgment. Wildcard line, what do you think, truth or trash?
 
 [01:17:32] Caller 28:  
 Hefty, hefty cinch sack.
@@ -2662,7 +2668,10 @@ Yeah, you know, I really didn't hear it. I had the radio turned off.
 All right. Well, thanks for the call. Then, West of the Rockies, you're on the air. What do you think of Milo's story, Truth or Trash?
 
 [02:04:05] Caller 66:  
-I'm sorry, I I missed that right story. All right. Well, thanks for the call then. And we'll go to the Wildcard line. You're on the air. Milo's story, Truth or Trash?
+I'm sorry, I I missed that right story.
+
+[02:04:07] Art Bell:  
+All right. Well, thanks for the call then. And we'll go to the Wildcard line. You're on the air. Milo's story, Truth or Trash?
 
 [02:04:15] Caller 67:  
 Fascinating. obviously the man is is full of trash.

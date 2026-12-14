@@ -531,7 +531,7 @@ You'd have been. That's right. The target of a lot of stuff. Listen, let me ask 
 Right.
 
 [00:42:00] Art Bell:  
-All right. I interviewed, and we'll interview again soon. Father Malachy Martin. Father Martin does and has done for the Catholic Church for thirty years exorcisms, and it leads me to the question of possession. Is there such a thing as possession, in your opinion?
+All right. I interviewed, and we'll interview again soon. Father Malachi Martin. Father Martin does and has done for the Catholic Church for thirty years exorcisms, and it leads me to the question of possession. Is there such a thing as possession, in your opinion?
 
 [00:42:19] Bruce Goldberg:  
 Yes, as a matter of fact, there is. And let me just tell you why this wasn't. The reason why the parents, you have to understand, these were very Pentecostal type of people from the Midwest who were not very well educated, and assumed that a child who's speaking with the vocabulary of an adult

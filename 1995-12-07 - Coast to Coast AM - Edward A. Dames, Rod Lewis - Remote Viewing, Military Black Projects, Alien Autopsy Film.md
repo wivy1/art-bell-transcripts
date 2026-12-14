@@ -756,25 +756,13 @@ Uh huh. Regarding actual physical Earth changes, geographic major Earth changes,
 Ah, they are.
 
 [01:20:54] Art Bell:  
+That was a yes?
+
+[01:20:54] Edward A. Dames:  
 That was a yes.
 
-[01:20:54] Unknown Speaker 17:  
-That
-
-[01:20:55] Unknown Speaker 14:  
-Was
-
-[01:20:55] Unknown Speaker 17:  
-A
-
-[01:20:55] Unknown Speaker 14:  
-Yes.
-
-[01:20:56] Unknown Speaker 18:  
-Look, you've
-
-[01:20:58] Art Bell:  
-been. Look, you've been really kind to come on the air with me this morning. You did it on very short notice. I want to give you an opportunity to plug your company. You want to plug it in some way?
+[01:21:00] Art Bell:  
+Uh, look, you've been really kind to come on the air with me this morning. You did it on very short notice. I want to give you an opportunity to plug your company. You want to plug it in some way?
 
 [01:21:11] Edward A. Dames:  
 Oh, I think our I think that our success on the Unabomber project will probably do that for us. Although I thank you for the opportunity, we're. I have a training program where I the very few select people a year are accepted into our Beverly Hills training office for nine days, an intensive one on one. There's only one student per course, and we teach these skills to those students. if there are any of your listeners who think that they might want to do that, they can communicate with me, and

@@ -1170,7 +1170,7 @@ Very optimistic.
 I am. I am fairly optimistic. I. I think that we're going to experience, we're going to experience more pressure, in the next fifty years than we ever have, in our history, because of the effect that we are having on our environment and because of all, kinds of other, factors. And we are going to respond to that, with an outburst of incredible creativity, because, as a species, I think on balance we want to live. And I mean, you. Right now, the the death wish of mankind is centered in, the continually the need to have an economy that is in continuous expansion, and we're changing that. We will not be in this kind of economy in fifty years. It will it will be different. There's no question in my mind about it.
 
 [01:51:15] Art Bell:  
-All right, Whitley Wildcard Line, you're on the air with optimistic Whitley Strieber. Semi optimistic.
+All right, Whitley. Wildcard Line, you're on the air with optimistic Whitley Strieber. Semi optimistic.
 
 [01:51:21] Caller 6:  
 Hi, I heard an optimistic Whitley. It's a pleasure to talk to you. I have a two part question. Number one, Whitley, could you further elucidate on what you said earlier regarding your encounters, as far as you didn't know whether they were good or evil, or they were sometimes both, and would this, if I am by no means a fundamentalist, but if you take the postulate of the Bible, which is this war going on between these group, this this these sets of beings out there, would this have anything to do, perhaps, with? Might they have an interest in trying to change our consciousness or to stop that from happening? And does this make any sense with what you have observed from your own encounters?

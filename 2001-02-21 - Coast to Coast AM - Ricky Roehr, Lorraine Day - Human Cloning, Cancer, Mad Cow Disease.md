@@ -2226,7 +2226,7 @@ Well, that's one reason you feel as well as you do.
 Wildcard line, you're on the air with Dr. Lorraine Day. Hello.
 
 [02:34:25] Caller 15 (Tim):  
-Yeah. Good evening. It's missing ear jet Tim from Cold Lake, Alberta, Canada.
+Yeah. Good evening. It's Missing Learjet Tim from Cold Lake, Alberta, Canada.
 
 [02:34:29] Art Bell:  
 Yes. Yes. Welcome.

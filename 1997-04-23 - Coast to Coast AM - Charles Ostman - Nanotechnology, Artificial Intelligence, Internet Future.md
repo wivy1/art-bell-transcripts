@@ -1886,7 +1886,7 @@ I-I'm not suggesting. Well, if we want to hear the really sort of sleazy bottom 
 All right, Wildcard Line, you're on the air with Charles Ostman. Hi.
 
 [02:22:05] Caller 13:  
-Good evening, Art. This is by far one of the best guests, Father Malachy Martin.
+Good evening, Art. This is by far one of the best guests, Father Malachi Martin.
 
 [02:22:10] Art Bell:  
 Well, glad you're enjoying.

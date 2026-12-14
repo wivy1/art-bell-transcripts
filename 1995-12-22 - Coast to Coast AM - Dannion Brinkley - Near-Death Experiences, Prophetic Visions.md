@@ -952,7 +952,7 @@ All right, a personal hard question for you, Daniel. And then this is: Have you 
 [01:51:58] Dannion Brinkley:  
 Oh, I would say that all of it's for me. That's not the reason, but it's just as selfish as you can possibly be. I honestly admit, and I write in the book that I miss the other side so much. But the closest when I first started doing hospice work, after the first one or two people, which were friends of my father, I started hospice work. With my father asked me to go see somebody that was a friend of his that was in his eighties, and that I had watched through the years the friendship between my father and this person, and because I had helped a bunch of people, you know, deal with this. Sure, he said, " Would you go and talk to the friends of his?" And I went, and that's how I started hospice. But I got, as I got into it, I realized that I missed that place so much. But that's why I did it. I like to be around that place because I can experience a lot of what I experienced. Must be a great comfort for a lot of people.
 
-[01:52:53] Unknown Speaker 1:  
+[01:52:53] Art Bell:  
 Bottom of the hour clock. I have attention to it. Dannion Brinkley is my guest. He'll be right
 
 [01:52:57] Art Bell:  
