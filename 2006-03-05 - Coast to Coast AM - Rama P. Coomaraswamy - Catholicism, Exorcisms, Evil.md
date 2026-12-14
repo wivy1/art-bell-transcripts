@@ -247,7 +247,7 @@ Yes, sir.
 [00:20:29] Caller 4 (Nick):  
 Hey, I wanted to let you know that you came up with something a couple months ago, and I wanted to call and tell you that you were right on. But you said that basically the reason that you know we didn't hear anything about UFOs or flying saucers, or even the term flying saucer, didn't come out until 1947. And you said, " Well, did the nuclear bomb have anything to do with it?"
 
-[00:20:46] Unknown Speaker 2:  
+[00:20:46] Unknown Speaker 1:  
 Well,
 
 [00:20:46] Caller 4 (Nick):  
@@ -756,7 +756,7 @@ Well, the reason why the church requires a bishop's permission is simply because
 [00:50:31] Art Bell:  
 Yes.
 
-[00:50:32] Unknown Speaker 4:  
+[00:50:32] Unknown Speaker 2:  
 Yes.
 
 [00:50:32] Rama P. Coomaraswamy:  
@@ -1731,7 +1731,7 @@ I would rather doubt it.
 [01:54:03] Art Bell:  
 Okay, we all know that the the Catholic Church maintains extensive archives below the Vatican. Is that true?
 
-[01:54:14] Unknown Speaker 6:  
+[01:54:14] Unknown Speaker 3:  
 Mm-hmm.
 
 [01:54:15] Art Bell:  
@@ -1907,7 +1907,7 @@ It up. Don't try. Don't try. Just rock him.
 [02:01:44] Caller 20:  
 Oh, well, I'll call him Father. Father. Okay. The the question I have to ask is concerning the the term Father, and I'm sure that he's probably addressed this question before, when the Scripture talks about how when Jesus said, " Call no man upon this earth Father, for you have but one Father, and that is God," and " Call no man upon this earth Rabbi, for that means teacher, for you have but one teacher, and that's Jesus Christ. Okay, you follow me so far?
 
-[02:02:19] Unknown Speaker 8:  
+[02:02:19] Unknown Speaker 4:  
 Yes.
 
 [02:02:19] Caller 20:  

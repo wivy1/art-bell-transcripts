@@ -2523,7 +2523,7 @@ It takes you by surprise when you hear them, doesn't it?
 [02:20:00] Caller 16:  
 It used to, but I mean, it now it just really it's just I mean they're not they're not have anything to do with me, so I'm really just ignore them, you know. You
 
-[02:20:12] Unknown Speaker 18:  
+[02:20:12] Unknown Speaker 17:  
 Should try
 
 [02:20:12] Art Bell:  
@@ -2559,7 +2559,7 @@ Hey, I was wondering if anybody has ever heard of like, they look if a little li
 [02:21:12] Art Bell:  
 All right. Well, all right. I see what he's saying.
 
-[02:21:16] Unknown Speaker 19:  
+[02:21:16] Unknown Speaker 18:  
 I couldn't understand.
 
 [02:21:17] Art Bell:  
@@ -2649,13 +2649,13 @@ Right. No, I just wanted to know if maybe I could pick it up better, or it's pro
 [02:24:49] Art Bell:  
 Recorded over. You would have to imagine because it's been recorded so many times that it is exactly that. You guys would agree, I'm sure, right?
 
-[02:24:57] Unknown Speaker 20:  
+[02:24:57] Unknown Speaker 19:  
 Oh yes,
 
 [02:24:57] Brendan Cook:  
 Yes, definitely.
 
-[02:24:58] Unknown Speaker 20:  
+[02:24:58] Unknown Speaker 19:  
 Because it can bleed through.
 
 [02:25:00] Art Bell:  
@@ -2694,7 +2694,7 @@ Yeah, definitely. Well, yeah, I do. I think so, and I think that a lot of that a
 [02:26:42] Art Bell:  
 Well, it's still. I'm sorry. Thank you very much for the call. I'm sorry we're out of show. It's still very troubling to hear the voices of young children, particularly young children in distress. I mean, that one you had was just over the top, guys. Really, over the top. Those those get to me like no other. Listen, as always, what a pleasure to have you on. Thank you.
 
-[02:27:03] Unknown Speaker 21:  
+[02:27:03] Unknown Speaker 20:  
 Well, thank you for inviting us.
 
 [02:27:04] Art Bell:  
@@ -2706,7 +2706,7 @@ That's correct.
 [02:27:29] Art Bell:  
 Okay, folks. Again, it's been an honor to have you on the program. I really buy into all this, and you have a good night.
 
-[02:27:36] Unknown Speaker 21:  
+[02:27:36] Unknown Speaker 20:  
 Thank you. Thank you.
 
 [02:27:37] Art Bell:  

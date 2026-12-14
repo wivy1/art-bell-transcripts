@@ -992,7 +992,7 @@ Sure.
 [02:09:56] Raymond Moody:  
 So she was really got on my case. She said, " Oh, you know, I went to the psychic, and he told me absolutely these things. There's no way he could have known it, and blah blah blah, and so on." And so I said, " Well, I just came out here, and I put my my hands over my face, and I sort of, you know, leaned down, and I, I said, I I just don't understand this. I just don't understand this. But I'm sitting in your office or in the place you work, and I'm pulling out your middle desk drawer, and I'm looking down here in the right hand corner, and it looks to me like there's some little packages of McDonald's or Burger King mustard or ketchup or something like that. And that woman, I mean Art, it was just like she bowed, like her head bobbed, and she sort of bowed. And I know from as a psychiatrist,
 
-[02:10:53] Unknown Speaker 8:  
+[02:10:53] Unknown Speaker 6:  
 I tell
 
 [02:10:54] Art Bell:  
@@ -1010,7 +1010,7 @@ Right there.
 [02:11:04] Art Bell:  
 All right, Doctor Moody. Doctor Moody, hold that. We'll be right back from the High Desert. Doctor Raymond Moody is my guest. How about you? A few little ketchups down there.
 
-[02:11:13] Unknown Speaker 9:  
+[02:11:13] Unknown Speaker 7:  
 Some
 
 [02:11:14] Unknown Speaker 2:  
@@ -1205,7 +1205,7 @@ To talk with Art Bell, call the Wildcard Line at area code seven seven five seve
 [02:35:31] Art Bell:  
 Another very interesting thing that I note, just with the few people that I talk to, who say they've had NDEs, more than not, they've had several, not just one, but several. I wonder if that's common. We'll ask.
 
-[02:35:51] Unknown Speaker 10:  
+[02:35:51] Unknown Speaker 8:  
 You're done.
 
 [02:36:02] Art Bell:  
@@ -1512,5 +1512,5 @@ You too.
 [02:54:33] Art Bell:  
 Take care. That's Doctor Raymond Moody. See you all next weekend from the high desert. I'm Art Bell. Good night.
 
-[02:54:41] Unknown Speaker 11:  
+[02:54:41] Unknown Speaker 9:  
 This is Crystal.

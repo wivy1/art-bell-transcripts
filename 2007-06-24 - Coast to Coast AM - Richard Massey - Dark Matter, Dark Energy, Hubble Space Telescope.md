@@ -1303,7 +1303,7 @@ Bob in Pennsylvania, you're on with Professor Massey. Hello.
 [02:08:39] Caller 10 (Bob):  
 Yeah, it's an honor, Art, to be on your show. I have one question, Professor. Do you believe in multiple universes?
 
-[02:08:47] Unknown Speaker 3:  
+[02:08:47] Unknown Speaker 1:  
 Huh.
 
 [02:08:48] Richard Massey:  

@@ -64,7 +64,7 @@ No, no, no. He told his daughter that.
 [00:17:53] Richard C. Hoagland:  
 Oh, that's nuts.
 
-[00:17:54] Unknown Speaker 2:  
+[00:17:54] Unknown Speaker 1:  
 Anyway,
 
 [00:17:55] Art Bell:  
@@ -511,7 +511,7 @@ But it'll be a useful discussion. Maybe sometime you can have him be on together
 [00:43:49] Art Bell:  
 All right, Richard, hold it right there. Hold it. We've got to take a break. And so take a break, we shall. Richard C. Hoagland this hour, and then Whitley Strieber coming right up.
 
-[00:44:59] Unknown Speaker 3:  
+[00:44:59] Unknown Speaker 2:  
 Know
 
 [00:45:45] Ross Mitchell:  
@@ -1133,10 +1133,10 @@ Oh absolutely.
 [01:58:53] Art Bell:  
 Okay, we've got a break here, and and looking and finding something familiar, and then presenting you with that so that you you don't lose your mind on the spot. You're listening to Dark Matter. I'm Art Bell.
 
-[01:59:13] Unknown Speaker 3:  
+[01:59:13] Unknown Speaker 2:  
 Doing
 
-[01:59:14] Unknown Speaker 1:  
+[01:59:14] Unknown Speaker 3:  
 Off me.
 
 [02:01:46] Ross Mitchell:  
@@ -1616,7 +1616,7 @@ Also very disturbing from my point of view. You're on the air with Whitley Strie
 [02:48:47] Caller 5:  
 Hello.
 
-[02:48:47] Unknown Speaker 7:  
+[02:48:47] Unknown Speaker 4:  
 Hello.
 
 [02:48:48] Art Bell:  
@@ -1730,10 +1730,10 @@ And I keep going toward it, and Art, the answer to that question is very hard fo
 [02:57:02] Art Bell:  
 I hope you're right, Len. I hope I. I really hope you're right. All right, hold tight. We'll take a break here. It's hard to even understand why somebody would be compelled to continue to seek this out after everything he described. Beyond my ability to digest, this is Dark Matter.
 
-[02:57:44] Unknown Speaker 1:  
+[02:57:44] Unknown Speaker 3:  
 Thrown.
 
-[02:58:10] Unknown Speaker 10:  
+[02:58:10] Unknown Speaker 5:  
 One
 
 [02:59:25] Ross Mitchell:  

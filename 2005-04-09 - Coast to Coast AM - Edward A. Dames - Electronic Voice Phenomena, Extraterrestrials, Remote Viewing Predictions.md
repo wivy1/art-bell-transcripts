@@ -285,7 +285,7 @@ Tell you what it makes: HIV, Mad Cow disease, Alzheimer's, Parkinson's, MS, fibr
 [00:42:37] Art Bell:  
 Well, I'd be the last to deny the possibility. Thank you very much. There are many who believe that cancer may be virus based. actually, may turn out to. You know, we don't know what causes cancer. We don't know what causes cells suddenly become dividing, start dividing in a in a very accelerated, unnatural way. We have no idea what does that. We did. We we'd have it cured. There are some who think it is virus based, and it may turn out to be. Who knows? Anyway, that's what they're going to talk about on Dreamland. I thought it was timely in in view of that mention. Alzheimer's could it actually be mad cow disease? All right, coming up in a few moments, the most loved, loved and hated guest that ever appears on Coast to Coast AM, Major Ed Dames. From the high desert, I'm Art Bell. This is Coast to Coast AM.
 
-[00:43:59] Unknown Speaker 9:  
+[00:43:59] Unknown Speaker 1:  
 Be it sight, sound, smell, or touch, the something inside that we need so much. The sight of a touch, or the scent of a sound, or the strength of an oak with roots deep in the ground. The wonder of flowers to be covered and then to burst up through tarmac to the sun again, or to fly to the sun without burning a wing, to lie in a meadow and hear the grass sing, to have all these things in our memories [unclear: hoard] and to use them to help us to fly. Fly, fly, my sweet soul. Take this place on this trip just for me. Fly.
 
 [00:45:07] Ross Mitchell:  
@@ -642,7 +642,7 @@ Well, I mean, he's he's not home anymore. So what the heck?
 [01:04:38] Art Bell:  
 Yeah. All right, Ed, hold on. Major Dames, Doctor Doom, his affectionate title, is my guest. Let's see who who would the government most like to talk to? Somebody who has died. That's worth a little thought, isn't it? And were they officially interested? According to Ed, yes. Oh, this program is so interesting, isn't it? EVP is a subject we're about to be talking about: electronic voice phenomena, the subject of last week's show that stirred so much controversy in the nighttime. I'm Art Bell.
 
-[01:05:59] Unknown Speaker 11:  
+[01:05:59] Unknown Speaker 2:  
 Feels
 
 [01:07:10] Ross Mitchell:  
@@ -651,7 +651,7 @@ Talk with Art Bell, call the Wildcard Line at area code seven seven five seven t
 [01:07:52] Art Bell:  
 It is, and you got to really wonder in the private world of Major Ed Dames when he predicts an earthquake is going to occur, a big one, and then when that earthquake does occur, as happened just what now just weeks ago, when when it really does occur, what do you think in private, Major Ed Dames does does he go? Oh my God! All those people did die, or does he go? Yes. We may never know the answer to that one.
 
-[01:08:33] Unknown Speaker 22:  
+[01:08:33] Unknown Speaker 3:  
 It's time.
 
 [01:08:44] Art Bell:  
@@ -759,7 +759,7 @@ A memory. I think a memory is the closest that we've come to in order to establi
 [01:16:27] Art Bell:  
 All right, might as well do it. What?
 
-[01:16:29] Unknown Speaker 25:  
+[01:16:29] Unknown Speaker 4:  
 Yeah.
 
 [01:16:29] Art Bell:  
@@ -879,7 +879,7 @@ Yes.
 [01:24:08] Edward A. Dames:  
 What was it? It's more the magnetic field in sync with the mind than it is the electronic vector. It's more the the magnetic vector than the electrical vector in the electromagnetic wave that's being affected, and it's also gravity. So there, when I say gravity, in terms of its linkage with the magnetic field, it's the gravity part that actually causes things to move or lift or slow down, as in the case of your clock, so mine is definitely somehow. It isn't that there is definitely an electromagnetic factor component, or it's the field itself that's being influenced and/or influencing. But this doesn't explain the faster than light speed at which remote viewing works. So it's something behind the idea of the electromagnetic field, and we haven't gotten to the point where we understand what it is yet. We
 
-[01:25:18] Unknown Speaker 23:  
+[01:25:18] Unknown Speaker 5:  
 Well, it has to be something.
 
 [01:25:19] Edward A. Dames:  
@@ -918,7 +918,7 @@ With Art Bell, call the Wildcard Line at area code seven seven five seven two se
 [01:29:34] Art Bell:  
 I wonder how many of you out there have wondered about what comes next. In other words, is it an eternal blankness? You would just never know you had been or have any awareness of anything ever again, dead and gone. Or is there something really on the other side? Is there some sort of ghostly existence? Is there an afterlife? Well, I suppose all of these really are quite good questions for Major Ed Dames. He's looked at EVP, and that sure is directly connected. I think it's directly connected to the answer to that question.
 
-[01:30:17] Unknown Speaker 28:  
+[01:30:17] Unknown Speaker 6:  
 Good news.
 
 [01:30:29] Art Bell:  
@@ -999,7 +999,7 @@ Yes, sir.
 [01:36:27] Edward A. Dames:  
 I, I, even though it was an interactive communication, I felt the same way about the child's voice.
 
-[01:36:32] Unknown Speaker 30:  
+[01:36:32] Unknown Speaker 7:  
 Sorry.
 
 [01:36:33] Art Bell:  
@@ -1080,7 +1080,7 @@ What do you expect to befall the the area where you now live?
 [01:41:39] Edward A. Dames:  
 I haven't checked it out. All I've done is use my own skills and techniques to look at where I should go.
 
-[01:41:44] Unknown Speaker 33:  
+[01:41:44] Unknown Speaker 8:  
 Okay.
 
 [01:41:45] Art Bell:  
@@ -1416,7 +1416,7 @@ Your partner? Your highly prized partner, huh? And you'll be watching at a safe 
 [02:05:14] Edward A. Dames:  
 Well, you know,
 
-[02:05:15] Unknown Speaker 37:  
+[02:05:15] Unknown Speaker 9:  
 Of these coops. There he
 
 [02:05:16] Art Bell:  
@@ -1871,7 +1871,7 @@ Got it. Oh, got it. A wild card line. You're on the air with Major Ed Dames. Goo
 [02:38:56] Caller 19:  
 Hi, hello, y'all. I just have a comment that might be insightful to what you said about the EVP thing.
 
-[02:39:04] Unknown Speaker 42:  
+[02:39:04] Unknown Speaker 10:  
 Sure,
 
 [02:39:04] Caller 19:  
@@ -1901,7 +1901,7 @@ Welcome. Take care. East of the Rockies, you're on the air with Major Ed Dames.
 [02:40:35] Caller 20:  
 Yes. Hi. I have two things to ask you. But first of all, let me say this first. First of all, I think we'd be pretty shallow to even consider that we're the only life form in space. For example, you take the ancient pyramids. I forgot how many thousand years ago, carvings on the side of a man operating some kind of a craft with hand controls and flames coming out the back.
 
-[02:40:57] Unknown Speaker 43:  
+[02:40:57] Unknown Speaker 11:  
 Oh
 
 [02:40:57] Art Bell:  
@@ -2099,7 +2099,7 @@ Why do you think that Joe has that? It's ego.
 [02:51:50] Edward A. Dames:  
 It's all ego. I have one. He has one. But the problem is, Joe is a natural psychic. He does not know how to train people to do what he does, and therefore he cannot. So he knows nothing about training, and he would not let me teach him because of ego.
 
-[02:52:05] Unknown Speaker 47:  
+[02:52:05] Unknown Speaker 12:  
 Huh?
 
 [02:52:06] Edward A. Dames:  
