@@ -3044,7 +3044,7 @@ Mm-hmm.
 You're going to write a book. You're writing a book.
 
 [02:30:41] Pamela Reynolds:  
-Yes, I am. My book will be available for presentation 2002, January, February.
+Yes, I am. My book will be available for presentation early in 2002, January, February.
 
 [02:30:48] Art Bell:  
 What are you going to call it?
