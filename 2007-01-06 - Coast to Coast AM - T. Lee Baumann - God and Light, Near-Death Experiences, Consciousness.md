@@ -328,7 +328,13 @@ Here's what I'd say to you: If you think it's crazy now, you just wait.
 Oh yeah, yeah. I'm afraid we're in for a ride.
 
 [00:38:28] Art Bell:  
-Yeah, we're in for a ride. All right. Thank you very, very much for the call from Snowflake. That's pretty small place. That's how I figured he'd certainly know about the case. Movie was Fire in the Sky. Remember, first time caller line, Henderson, Nevada, just over the hill here, Chris. Hey, Art. Only got a few seconds, Chris. Say something profound.
+Yeah, we're in for a ride. All right. Thank you very, very much for the call from Snowflake. That's pretty small place. That's how I figured he'd certainly know about the case. Movie was Fire in the Sky. Remember, first time caller line, Henderson, Nevada, just over the hill here, Chris.
+
+[00:38:45] Caller 9 (Chris):  
+Hey, Art.
+
+[00:38:46] Art Bell:  
+Only got a few seconds, Chris. Say something profound.
 
 [00:38:50] Caller 9 (Chris):  
 The Pahrump, immigration. Now that you're back, do you see a change? The new immigration reform.
@@ -339,11 +345,8 @@ What do you mean?
 [00:38:58] Caller 9 (Chris):  
 Do Do you think that it has changed quite profoundly as far as since you've left the?
 
-[00:39:05] Caller 9 (Chris):  
-Oh, you
-
 [00:39:05] Art Bell:  
-Mean Pahrump has Pahrump changed? Uh-huh. No, there's there's some new stuff here, and Pahrump has grown a little bit. It's very it's very fast growing community, but the basic nature and the character of Pahrump is always is now and what it's always been, and that's kind of the old west. It's the individual, it's the open free space. It's America. I'm Art Bell. This should be very very interesting tonight, Doctor Lee Baumann, author of " God at the Speed of Light," the melding of science and spirituality, " Window to God," a physician's spiritual pilgrimage, and the Akashic Light, religion's common thread. Beginning his journey as a religious skeptic in the 1970s, Dr. Baumann now writes books defending spirituality based on the incredible link between worldwide descriptions of God and the proven scientific nature of physical light. It's going to be interesting. His first book was considered one of the inspirations for past CBS television series " Joan of Arcadia." Remember that Lee has also been featured in the TV document. Well, actually, a couple of TV documentaries: " The Evidence for Heaven" and " The Search for Heaven," both Grizzly Adams productions. Doctor Baumann, welcome to Coast to Coast AM.
+Oh, you mean Pahrump has Pahrump changed? Uh-huh. No, there's there's some new stuff here, and Pahrump has grown a little bit. It's very it's very fast growing community, but the basic nature and the character of Pahrump is always is now and what it's always been, and that's kind of the old west. It's the individual, it's the open free space. It's America. I'm Art Bell. This should be very very interesting tonight, Doctor Lee Baumann, author of " God at the Speed of Light," the melding of science and spirituality, " Window to God," a physician's spiritual pilgrimage, and the Akashic Light, religion's common thread. Beginning his journey as a religious skeptic in the 1970s, Dr. Baumann now writes books defending spirituality based on the incredible link between worldwide descriptions of God and the proven scientific nature of physical light. It's going to be interesting. His first book was considered one of the inspirations for past CBS television series " Joan of Arcadia." Remember that Lee has also been featured in the TV document. Well, actually, a couple of TV documentaries: " The Evidence for Heaven" and " The Search for Heaven," both Grizzly Adams productions. Doctor Baumann, welcome to Coast to Coast AM.
 
 [00:40:46] T. Lee Baumann:  
 Well, Art, thank you. It is a pleasure to be on Coast to Coast.

@@ -244,10 +244,16 @@ Hey.
 Hey.
 
 [00:30:47] Caller 6:  
-Can I be the mama cat for the kitties until he decides to come back to America? I'll kidnap them and keep them. You'll
+Can I be the mama cat for the kitties until he decides to come back to America? I'll kidnap them and keep them.
 
 [00:30:58] Art Bell:  
-Keep them, huh? Hey, where are you calling from with an accent like that? Arkansas. Arkansas. Well, Arkansas might be a little difficult in terms of trying to care for the the kitties. I I certainly appreciate the offer, and I like your accent.
+You'll keep them, huh? Hey, where are you calling from with an accent like that?
+
+[00:31:04] Caller 6:  
+Arkansas.
+
+[00:31:05] Art Bell:  
+Arkansas. Well, Arkansas might be a little difficult in terms of trying to care for the the kitties. I I certainly appreciate the offer, and I like your accent.
 
 [00:31:15] Caller 6:  
 I've been to the Philippines. I know where you. I know where you are, and I know what you're going through. And the southern part is a. It's a it's a difficult area for America.

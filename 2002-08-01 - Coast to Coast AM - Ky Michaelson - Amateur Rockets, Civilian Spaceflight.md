@@ -2439,10 +2439,10 @@ Yeah.
 I I had an unusual opportunity to go between Las Vegas. Yes. And Paris. In a supersonic plane. Oh,
 
 [02:44:27] Ky Michaelson:  
-I've always wanted to do that. I
+I've always wanted to do that.
 
 [02:44:29] Art Bell:  
-Did that, and oh, we got up to sixty-five thousand feet and at a little better than Mach two, and it was unblinking, believable. I mean, you know, as you just pointed out, you could see the curvature of the Earth below you.
+I did that, and oh, we got up to sixty-five thousand feet and at a little better than Mach two, and it was unblinking, believable. I mean, you know, as you just pointed out, you could see the curvature of the Earth below you.
 
 [02:44:45] Ky Michaelson:  
 Yep.
@@ -2460,10 +2460,10 @@ And that was cool beyond belief. What wasn't cool was the airplane. it was real 
 Yeah, the thing stretches and shrinks, you know,
 
 [02:45:12] Art Bell:  
-Just from the heat. You know, that that's right. Actually, they built the floor of the plane, the Concorde, so that it would expand. It would expand several inches, and in flight, it was really odd. I got a lot of video and a lot. I got actually up in the cockpit. Boy, you
+Just from the heat. You know, that that's right. Actually, they built the floor of the plane, the Concorde, so that it would expand. It would expand several inches, and in flight, it was really odd. I got a lot of video and a lot. I got actually up in the cockpit.
 
 [02:45:31] Ky Michaelson:  
-Were lucky. I'll tell you,
+Boy, you were lucky. I'll tell you,
 
 [02:45:32] Art Bell:  
 You can't do that kind of stuff anymore. I got into the cockpit doing Mach two.
@@ -2595,16 +2595,19 @@ Yeah, well, that's that's good,
 Great. Because what else is there to do with it? East of the Rockies, you're on there with Ky Michaelson. Hello.
 
 [02:49:19] Caller 18 (David):  
-Hello, Ky. Thank you for having me. You get flying liquid or solid fuel? No, it's a
+Hello, Ky. Thank you for having me. You get flying liquid or solid fuel?
 
 [02:49:25] Ky Michaelson:  
-Solid propellant. What we're doing, very similar to what the boosters of the of the shuttle are.
+No, it's a solid propellant. What we're doing, very similar to what the boosters of the of the shuttle are.
 
 [02:49:30] Caller 18 (David):  
 One more question: Have you ever heard of a pulse detonation engine? And if you haven't, or if you have,
 
 [02:49:36] Art Bell:  
-Who? I'm sorry, I didn't hear the name. Who? This is David.
+Who? I'm sorry, I didn't hear the name. Who?
+
+[02:49:39] Caller 18 (David):  
+This is David.
 
 [02:49:40] Ky Michaelson:  
 Pulse jet? No, no, no. No. Is that pulse jet? Pulse detonation
@@ -2685,7 +2688,13 @@ And I'll be recording it for you all. East of the Rockies, you're on the air wit
 Hi, my name is Bobby.
 
 [02:52:32] Art Bell:  
-Yeah. And where are where are you, Bobby? I'm in Oklahoma. Okay, not a lot of time. So go ahead. Okay,
+Yeah. And where are where are you, Bobby?
+
+[02:52:34] Caller 21 (Bobby):  
+I'm in Oklahoma.
+
+[02:52:35] Art Bell:  
+Okay, not a lot of time. So go ahead. Okay,
 
 [02:52:38] Caller 21 (Bobby):  
 Yeah. me and my fiance would just like to say if there is any Indian land that he would like to use, then we have about six acres of land out here in Oklahoma that he could use, and it's Indian land.

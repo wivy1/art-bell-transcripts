@@ -2094,10 +2094,10 @@ That's you.
 Okay. I never can hear the East of the Rockies.
 
 [02:16:09] Art Bell:  
-Where Where are you? I
+Where Where are you?
 
 [02:16:11] Caller 16 (Paula):  
-Am calling you from Canton, Ohio. My name is Paula.
+I am calling you from Canton, Ohio. My name is Paula.
 
 [02:16:14] Art Bell:  
 Okay, Paula.
