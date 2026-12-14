@@ -1046,61 +1046,61 @@ You don't want to. Okay, I respect that. Hey, I want to say thank you for all th
 [00:52:10] Art Bell:  
 Oh, you're very welcome. Good night. Thank you for calling, and take care. No. What What happened with the Ouija board was not good. You know, I'll go that far. I'll I'll just say not good. Okay. And I'm going to leave it at that now, and probably forever. Hello on Skype, Art. It just says disconnected seventy six.
 
-[00:52:37] Caller 15:  
+[00:52:37] Caller 15 (Disconnected Seventy Six):  
 Right,
 
 [00:52:38] Art Bell:  
 Right. Are you disconnected?
 
-[00:52:40] Caller 15:  
+[00:52:40] Caller 15 (Disconnected Seventy Six):  
 It feels that way sometimes.
 
 [00:52:42] Art Bell:  
 I understand. All right. So what's up?
 
-[00:52:44] Caller 15:  
+[00:52:44] Caller 15 (Disconnected Seventy Six):  
 Well, since it's open lines, I first of all just wanted to, of course, you know, like everybody else, welcome back to the radio.
 
 [00:52:50] Art Bell:  
 Thank you.
 
-[00:52:51] Caller 15:  
+[00:52:51] Caller 15 (Disconnected Seventy Six):  
 And but what I was really wondering is, you know, over the years we hear, we've heard so many stories on your show about alien encounters, and you know, of course, your seeing the object above you.
 
 [00:53:09] Art Bell:  
 Yes.
 
-[00:53:10] Caller 15:  
+[00:53:10] Caller 15 (Disconnected Seventy Six):  
 I was curious that have you ever been shown anything or been told a story that that you felt that you could say was one hundred percent? There has to be this story is true.
 
 [00:53:26] Art Bell:  
 Yeah, the one I told you about the craft I saw. I mean, honestly, how? What else? You know, otherwise, it's stories on the phone, right? Whether it's from guests or callers or it's any secondhand knowledge is exactly that secondhand or thirdhand knowledge. When you see something and experience it yourself, then hundred percent.
 
-[00:53:52] Caller 15:  
+[00:53:52] Caller 15 (Disconnected Seventy Six):  
 Well, you know, I can I can relate to that a bit because we, my wife and I, recently moved up into we're we're in Minneapolis and we moved up into a high rise apartment.
 
 [00:54:03] Art Bell:  
 Okay.
 
-[00:54:04] Caller 15:  
+[00:54:04] Caller 15 (Disconnected Seventy Six):  
 So we can see you know miles and miles out at this point.
 
 [00:54:08] Art Bell:  
 Like, like the song I play.
 
-[00:54:10] Caller 15:  
+[00:54:10] Caller 15 (Disconnected Seventy Six):  
 And there you go.
 
 [00:54:11] Art Bell:  
 But you don't have a manhole cover up that high, do you?
 
-[00:54:14] Caller 15:  
+[00:54:14] Caller 15 (Disconnected Seventy Six):  
 No, I don't. But but I have a garbage chute. I guess that would probably be just to save a second. And you know, it occurs to me that I think that there could be a lot more of of these sightings if people would just look up.
 
 [00:54:33] Art Bell:  
 It's true. I've said that for years and years that if people would go outside and actually look up. I mean, you miss so much by not looking up. So occasionally, at least, folks look up at the stars. Spend a moment looking at stuff. You'll see a lot.
 
-[00:54:49] Caller 15:  
+[00:54:49] Caller 15 (Disconnected Seventy Six):  
 Yeah, we we'll sit out in the balcony here, and I can't say that it's a nightly occurrence by any or anything like that. But I have multiple pictures and videos of just odd, strange things going on in the sky. That, and the only reason that I'm seeing it is because we are just basically just sitting here scanning the sky at night. You know, when we're out smoking a cigarette on the on the patio.
 
 [00:55:17] Art Bell:  

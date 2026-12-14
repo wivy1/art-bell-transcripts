@@ -1912,7 +1912,7 @@ Well, based on the laws of physics that we know today, of course, a hundred year
 Well, I'll say not. I mean, I'll say it again. I think that history, somewhere down the line, a few hundred years, will look back at say 1900 and say there must have been an obelisk somewhere there. Someone went and touched something because that hundred years was just out of control. Either that, or it'll just keep going like it is now. West of the Rockies, you're on the air with Peter Davenport. Not a lot of time. Hello.
 
 [02:44:44] Caller 9 (Danielle):  
-Well, hey, Art, save dessert for last. Long time. This is Danielle, Lady of Connect.
+Well, hey, Art, save dessert for last. Long time. This is Danielle, Lady of Knik.
 
 [02:44:51] Art Bell:  
 Yes.

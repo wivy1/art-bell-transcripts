@@ -889,61 +889,61 @@ Well, next time I'll try and get you one.
 [00:57:03] Art Bell:  
 All right, thank you, Michelle. That's Michelle in Tokyo, actually. And here's somebody who calls himself Vidiot. Seriously,
 
-[00:57:15] Caller 10:  
+[00:57:15] Caller 10 (Vidiot):  
 Yeah. Can you hear me?
 
 [00:57:16] Art Bell:  
 Now I hear you.
 
-[00:57:18] Caller 10:  
+[00:57:18] Caller 10 (Vidiot):  
 Oh, great! It's good to be talking to you. I've been a listener for a long time.
 
 [00:57:23] Art Bell:  
 Well. Well. Good. I guess. Even though we've only we've been here since well July this incarnation.
 
-[00:57:30] Caller 10:  
+[00:57:30] Caller 10 (Vidiot):  
 Yeah, I'm talking about the old show.
 
 [00:57:32] Art Bell:  
 Ah, the old show.
 
-[00:57:34] Caller 10:  
+[00:57:34] Caller 10 (Vidiot):  
 Yeah.
 
 [00:57:35] Art Bell:  
 Right. I think we're beginning to get their attention over there.
 
-[00:57:39] Caller 10:  
+[00:57:39] Caller 10 (Vidiot):  
 I wanted to talk about 30 years in the future.
 
 [00:57:42] Art Bell:  
 Okay. Good forward thinking.
 
-[00:57:44] Caller 10:  
+[00:57:44] Caller 10 (Vidiot):  
 Yeah, I that last caller that talked about corporate feudalism. I never heard that term, and that kind of rang with me. I think that's where we're headed: is that the future is about more corporations than government, and the power that we have in our society is shifting. And you know, I don't see a good future for the United States. I think that
 
 [00:58:08] Art Bell:  
 So maybe in 30 years the Rose Garden will be outside Apple.
 
-[00:58:13] Caller 10:  
+[00:58:13] Caller 10 (Vidiot):  
 Well, you know, that's another thing. Tech companies-they think they're going to solve all our problems, and they're not. We're going to solve all our problems, and that's how I think the rest of us need to view it: is if we want to change the outcome in 30 years from what it is now, we need to pull together and start to unify, and not fractionalize like we are. So, you know, we have a chance to change the future right now, and make 30 years from now a lot better than it is right now.
 
 [00:58:41] Art Bell:  
 That's good, clear thinking. Any idea of the tech changes you can imagine in thirty?
 
-[00:58:48] Caller 10:  
+[00:58:48] Caller 10 (Vidiot):  
 Well, I'm actually a computer programmer. I'm actually I code at night. Listen to you, so I'm writing a video game right now.
 
 [00:58:56] Art Bell:  
 You are?
 
-[00:58:57] Caller 10:  
+[00:58:57] Caller 10 (Vidiot):  
 I see technology is just a tool like a shovel or a pair of gloves that you know when you apply it can be very effective and change our lives.
 
 [00:59:08] Art Bell:  
 All right,
 
-[00:59:08] Caller 10:  
+[00:59:08] Caller 10 (Vidiot):  
 But not in the way you think. You know, most of what we do in the technical world is just about information. It's not about, you know, making cars or building houses or taking care of the sick or the elderly. It's just about information or about entertainment. And so, technology has its place, but it's not the God that's going to save us all.
 
 [00:59:34] Art Bell:  

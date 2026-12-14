@@ -3455,16 +3455,16 @@ Incredibly, a five-year-old girl has been caught at JFK Airport with more than a
 [04:26:32] Art Bell:  
 Anomalous line, I guess we'll call it. Possessed or timeline, whatever. You're on the air.
 
-[04:26:36] Caller 28:  
+[04:26:36] Caller 28 (Elvis Presley):  
 Hello, this is this is this is
 
-[04:26:37] Caller 28:  
+[04:26:37] Caller 28 (Elvis Presley):  
 Elvis Presley.
 
 [04:26:40] Art Bell:  
 This is Elvis Presley.
 
-[04:26:41] Caller 28:  
+[04:26:41] Caller 28 (Elvis Presley):  
 That's right. This is Elvis Presley. I don't want you to get the wrong idea because a lot of people say I'm still alive. I'm not alive. I've been just hanging out on the sidelines.
 
 [04:26:48] Programme announcer:  

@@ -1565,19 +1565,19 @@ Well, I mean, if not, they'll swallow the Earth at nearly the speed of light, an
 [01:45:25] Art Bell:  
 Yeah, it'll be over. Oh, just like that. All right, on on Skype, you are on the air with Madman. Hi. I think it's somebody named Torch. You're on the air. Hello.
 
-[01:45:37] Caller 1:  
+[01:45:37] Caller 1 (Torch):  
 Hey, how's it going, Art? Welcome back.
 
 [01:45:39] Art Bell:  
 Thank you.
 
-[01:45:40] Caller 1:  
+[01:45:40] Caller 1 (Torch):  
 I wanted to ask the key thing that you really need the most is funding, right?
 
 [01:45:46] Michael Marcum:  
 Funding or equipment. So...
 
-[01:45:49] Caller 1:  
+[01:45:49] Caller 1 (Torch):  
 Okay. Well, if you could travel into the future, or even if you can travel into the past, wouldn't the number one thing would be to find out what the numbers are going to be for tomorrow and come back and play those numbers, and and you'd be able to fund yourself with millions of dollars.
 
 [01:46:08] Michael Marcum:  
@@ -1589,13 +1589,13 @@ Right.
 [01:46:20] Michael Marcum:  
 When I actually told him I was going, oh, I'm going to go into the future, get the lottery numbers, and then come back and give them to myself. I mean, I actually when I told him that I was actually laughing when I said it. It was a joke. I mean, I didn't think they would take it seriously. They hung on every word I said. So
 
-[01:46:36] Caller 1:  
+[01:46:36] Caller 1 (Torch):  
 That would be the key to do, though. Though you think?
 
 [01:46:38] Michael Marcum:  
 Well, that's the problem stopping the thing stopping me from doing that. Though is I don't know how to go in reverse. I mean, the time. I mean, like I said, I can't go back before I turn this thing on. The best I could do is turn it. Like if I turn it on today, I can come back, go to tomorrow, and then come back to today. But I have to keep the thing on the whole time.
 
-[01:46:56] Caller 1:  
+[01:46:56] Caller 1 (Torch):  
 Is there any way you can send like information?
 
 [01:46:58] Michael Marcum:  

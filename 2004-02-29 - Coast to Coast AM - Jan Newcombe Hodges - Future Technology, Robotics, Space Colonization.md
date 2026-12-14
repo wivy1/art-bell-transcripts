@@ -3208,19 +3208,19 @@ Oh yeah.
 [02:50:36] Art Bell:  
 West of the Rockies, you're on the air with Jan Hodges, and not a lot of time. Hello.
 
-[02:50:40] Caller 25:  
-Hey, Art. You guys are freaking me out. This is Lady of Connect.
+[02:50:40] Caller 25 (Lady of Knik):  
+Hey, Art. You guys are freaking me out. This is Lady of Knik.
 
 [02:50:43] Art Bell:  
 Yeah. Well, hey.
 
-[02:50:44] Caller 25:  
+[02:50:44] Caller 25 (Lady of Knik):  
 You know, we're already in the time where people are eating and drinking and marrying, trying to give in marriage.
 
 [02:50:49] Art Bell:  
 Oh yeah.
 
-[02:50:49] Caller 25:  
+[02:50:49] Caller 25 (Lady of Knik):  
 And now this guy's making it to where there's nowhere to hide from the beast.
 
 [02:50:52] Art Bell:  
@@ -3235,13 +3235,13 @@ You do.
 [02:51:02] Jan Newcombe Hodges:  
 Yep.
 
-[02:51:02] Caller 25:  
+[02:51:02] Caller 25 (Lady of Knik):  
 Well, everybody's fulfilling prophecy. You know, go for it. Yep.
 
 [02:51:06] Art Bell:  
 Yep.
 
-[02:51:07] Caller 25:  
+[02:51:07] Caller 25 (Lady of Knik):  
 I'm looking up. Thank you.
 
 [02:51:08] Art Bell:  
