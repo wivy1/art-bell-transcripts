@@ -389,7 +389,7 @@ Every time you chomp down on a quarter pounder, you're doing it with my initials
 [00:28:29] Ross Mitchell:  
 Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033.
 
-First time callers may reach Art at area code 777-27-1222, or call the wild card line at 775-727-1295 to talk with Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903.
+First time callers may reach Art at area code 775-727-1222, or call the wild card line at 775-727-1295 to talk with Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903.
 
 This is Coast to Coast AM with Art Bell.
 
@@ -724,7 +724,7 @@ Another losing day on Wall Street Tuesday. The Dow was off 47 points. Active tra
 Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get fourteen issues for the price of twelve. That's two free, free. The number again 1-888-727-5505 or subscribe online at ArtBell.com. Just hit the yellow library link on the left menu, the secure server where you can order the one and only After Dark newsletter. Call right now toll free 1-888-727-55
 
 [01:00:44] Ross Mitchell:  
-1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-27-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:01:44] Art Bell:  
 In your wildest dreams, indeed. We're about to talk to a monster hunter. How's that for a job description, huh? Somebody who actually hunts monsters. Peter von Puttkamer, film director, joined the monster hunters on their quest to prove the existence of creatures science says aren't there, don't exist. He's been traveling through dark jungles and mountain caves around the world to document their journey. Two years in the making, segments shot in England, Puerto Rico, Tasmania, Southern Australia, New Jersey-that's right, New Jersey-and British Columbia. There is a Jersey Devil, you know. His documentary delves into the bizarre world of cryptozoology and the obsessed people who inhabit it. Obsessed.
