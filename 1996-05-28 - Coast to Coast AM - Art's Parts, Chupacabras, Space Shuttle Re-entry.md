@@ -1223,76 +1223,76 @@ And a friend of mine had an article that he had written in the some Aryan newsle
 [01:20:47] Art Bell:  
 Well, because a letter appeared from Pat Buchanan, sir, does not mean that he specifically wrote it for that publication. Now they can take things and reprint them, and lots of things can occur. I think Pat Buchanan is a lot of things, but I don't think he is what they have accused him of being. They did a job on Buchanan. Let's face it, they did a job on Buchanan. And frankly, to review a little bit, he did not help himself out. He went down to Arizona at the very moment that he could have clinched the nomination, literally clinched the nomination, and put on a black cowboy suit. And of course, the media played it up. And I'm not saying that it was all wrong, but it was a bad move, and the media played it up, and they made him look extreme, a tag they were trying to put on him anyway. So why in the world would Pat go down to Arizona and put on a cowboy uniform with a gun? It played right into their hands, even though it was basically innocent. It played right into their hands, and they beat him to death, political death, with it. So. That's my view on Pat Buchanan. He is not going to be president, and he may, however, hold, Bob Dole's future in his, hand, if he takes away the far right. Bob Dole does not have a chance. East of the Rockies, you're on the air.
 
-[01:22:27] Caller 22:  
+[01:22:27] Caller 22 (Kansas Corn Conservative):  
 Good evening, Art Bell.
 
 [01:22:29] Art Bell:  
 Hello.
 
-[01:22:30] Caller 22:  
+[01:22:30] Caller 22 (Kansas Corn Conservative):  
 Ain't got the Kansas Corn Conservative here.
 
-[01:22:32] Caller 22:  
+[01:22:32] Caller 22 (Kansas Corn Conservative):  
 We can barely get 3WE. It's awfully scratchy.
 
 [01:22:37] Art Bell:  
 Well, it's going to depend on the night.
 
-[01:22:39] Caller 22:  
+[01:22:39] Caller 22 (Kansas Corn Conservative):  
 I'm sure that.
 
 [01:22:39] Art Bell:  
 Yeah.
 
-[01:22:40] Caller 22:  
+[01:22:40] Caller 22 (Kansas Corn Conservative):  
 I've got my homemade Select-A-Tenna. That helps a little bit. I was wondering why that gentleman in Nebraska called a while ago. Didn't listen to KFAB in Omaha.
 
 [01:22:48] Art Bell:  
 Well, I assume normally he does. He probably went down and just tuned in because I said it was there, and so he can hear it.
 
-[01:22:55] Caller 22:  
+[01:22:55] Caller 22 (Kansas Corn Conservative):  
 That's about what I did. I just want to tell you that chupacabras are real. I know. I've been married to two of them.
 
 [01:23:02] Art Bell:  
 Have you?
 
-[01:23:03] Caller 22:  
+[01:23:03] Caller 22 (Kansas Corn Conservative):  
 I think so. One of them,
 
 [01:23:07] Art Bell:  
 Sir. Actually, have you seen the photograph, the alleged photograph of the chupacabra that I have?
 
-[01:23:13] Caller 22:  
+[01:23:13] Caller 22 (Kansas Corn Conservative):  
 Yeah, I thought it was Bob Dole at first, but and this is
 
 [01:23:18] Art Bell:  
 You know I was going to say if either one of your wives actually looked like that, there would not be enough liquor in the whole world.
 
-[01:23:27] Caller 22:  
+[01:23:27] Caller 22 (Kansas Corn Conservative):  
 It wasn't that much; they just tended to act that way. One of them, I think, was due to night work.
 
 [01:23:32] Art Bell:  
 I see.
 
-[01:23:32] Caller 22:  
+[01:23:32] Caller 22 (Kansas Corn Conservative):  
 She became a nurse, and she still is, and she worked from seven in the evening till seven in the morning. And she was the sweetest, most loving person I ever knew until her days off, and then she would try to go back to normal human status.
 
 [01:23:47] Art Bell:  
 Right.
 
-[01:23:48] Caller 22:  
+[01:23:48] Caller 22 (Kansas Corn Conservative):  
 And after a few months of that, she became a raging bitch, and that's the sweetest thing I can say about her. So it it just doesn't work out. Hey, one thing I want to hit on real quick: when you had Dr. Mitchell the other night, yes, and you were talking about Bucky Fuller,
 
 [01:24:02] Art Bell:  
 Yes.
 
-[01:24:03] Caller 22:  
+[01:24:03] Caller 22 (Kansas Corn Conservative):  
 He kept referring to Bucky's most famous invention as a geodesic dome. Well, I was a friend of Bucky Fuller. Bucky had a lot of friends here in Kansas, and I've talked to Bucky a lot, and he always called it a geodesic dome.
 
 [01:24:18] Art Bell:  
 Well,
 
-[01:24:19] Caller 22:  
+[01:24:19] Caller 22 (Kansas Corn Conservative):  
 So since he Bucky invented it, I'd go with geodesic.
 
 All right, even though Dr. Mitchell's been to the moon and I haven't, and he's got a Ph.D. and I don't. I was a friend of Bucky's.

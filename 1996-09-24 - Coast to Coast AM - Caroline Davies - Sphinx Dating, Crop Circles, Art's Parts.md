@@ -3323,97 +3323,91 @@ Oh my God.
 [03:03:44] Art Bell:  
 Get lost, sir. Okay. Goodbye. He's right, though, isn't he? Somebody said this to me earlier. Going back to the subject of cats for a moment. Art, after wetting my cat's tail with water, I discovered that an applied voltage of only nine volts caused the feline to rise to over forty centimeters. I believe a voltage far less than a million volts would enable the cat to actually reach sufficient acceleration to achieve escape velocity from Earth. That's Tim in Saint Paul, Minnesota. Ah, Tim, we're going to have to set the the bureau after you. Wildcard line, you're on the air. Hello.
 
-[03:04:31] Caller 50:  
+[03:04:31] Caller 50 (Gerhardt):  
 Good morning, sir.
 
 [03:04:32] Art Bell:  
 Good morning.
 
-[03:04:32] Caller 50:  
+[03:04:32] Caller 50 (Gerhardt):  
 I believe I owe you an apology.
 
 [03:04:35] Art Bell:  
 Oh, this is Gerhardt.
 
-[03:04:37] Caller 50:  
+[03:04:37] Caller 50 (Gerhardt):  
 I have, in the past, come on your program, and used a word which I thought, even though I masked it in a foreign language, would would get past you in in referring to one of your little critters as you talk about from time to time, something or other, cobra.
 
 [03:04:59] Art Bell:  
 Yes, yes, yes.
 
-[03:05:00] Caller 50:  
+[03:05:00] Caller 50 (Gerhardt):  
 And that really was not. It really didn't exhibit class on my part.
 
 [03:05:06] Art Bell:  
 All right, apology. Apology accepted.
 
-[03:05:09] Caller 50:  
+[03:05:09] Caller 50 (Gerhardt):  
 Okay. I, I really, you know, how how could anybody think of doing something like that to a poor little cat? The battery, wet the tail.
 
 [03:05:25] Art Bell:  
 Wet tail, nine volts, forty centimeters rise. Yes,
 
-[03:05:29] Caller 50:  
+[03:05:29] Caller 50 (Gerhardt):  
 That's awful. But
 
 [03:05:32] Art Bell:  
 Hey,
 
-[03:05:32] Caller 50:  
+[03:05:32] Caller 50 (Gerhardt):  
 ABC ninety six.
 
-[03:05:34] Unknown Speaker 19:  
-Anybody
+[03:05:34] Art Bell:  
+Anybody but Clinton.
 
-[03:05:35] Art Bell:  
-But Clinton.
-
-[03:05:36] Caller 50:  
+[03:05:36] Caller 50 (Gerhardt):  
 Anybody but Clinton
 
 [03:05:38] Art Bell:  
 Ain't going to happen. Forty states, he leads in forty states. Bob Dole leads in eight states, and traditional Texas is a tie. Ain't going to happen.
 
-[03:05:47] Caller 50:  
+[03:05:47] Caller 50 (Gerhardt):  
 Well, he's not going to get California.
 
 [03:05:49] Art Bell:  
 Oh, yes, he is.
 
-[03:05:50] Caller 50:  
+[03:05:50] Caller 50 (Gerhardt):  
 No, Ccri is going to bring out.
 
-[03:05:53] Unknown Speaker 20:  
-How
-
 [03:05:53] Art Bell:  
-Much you want to bet?
+How much you want to bet?
 
-[03:05:55] Caller 50:  
+[03:05:55] Caller 50 (Gerhardt):  
 Oh, I'm sorry.
 
 [03:05:56] Art Bell:  
 That's the. I'm a betting person. How much do you want to bet? Clinton will carry California.
 
-[03:06:02] Caller 50:  
+[03:06:02] Caller 50 (Gerhardt):  
 I have to think about that. A silver dollar.
 
 [03:06:05] Art Bell:  
 A silver dollar.
 
-[03:06:06] Caller 50:  
+[03:06:06] Caller 50 (Gerhardt):  
 Yes.
 
 [03:06:06] Art Bell:  
 Done.
 
-[03:06:07] Caller 50:  
+[03:06:07] Caller 50 (Gerhardt):  
 Okay.
 
 [03:06:08] Art Bell:  
 All right.
 
-[03:06:08] Caller 50:  
+[03:06:08] Caller 50 (Gerhardt):  
 A silver dollar.
 
 [03:06:09] Art Bell:  

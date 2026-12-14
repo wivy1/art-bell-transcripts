@@ -3556,7 +3556,7 @@ Something I want to be able to
 [02:28:57] Art Bell:  
 Hopefully. Yeah, but we do have a lot of these little bastards running around, as he said, thinking that it's cool to blow things up and kill people. And you know, this is going to bring everybody on the net and everybody I'm sure in circles you run in, Captain, is scared to death of the government coming in and slamming down the big hammer of oppression, but you know if things continue the way they are,
 
-[02:29:22] Caller 23:  
+[02:29:22] John Draper:  
 Yeah, I'm afraid it's going to turn into that.
 
 [02:29:24] Art Bell:  

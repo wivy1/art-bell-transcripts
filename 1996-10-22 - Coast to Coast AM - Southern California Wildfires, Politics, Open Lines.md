@@ -1253,25 +1253,25 @@ I I forget which line it was. I forget which it was right now. But it's an egreg
 [00:55:00] Art Bell:  
 All right. Thank you. Well, I think he will be. I don't think you can call him a crook until he is convicted of a crime, which he has not been, except in your mind. I believe he is going to be reelected, so I predict that. I predict the House will hold a Republican majority barely, and I'm not as sure of that one. The Senate will remain Republican, in my opinion, and within a year after the re-election of Bill Clinton, he will begin to face serious, very serious legal problems, and what the caller just said about Bob Dornan or others eventually may come true. It is nothing to wish for. An impeachment, the impeachment of a U.S. president, is a horrible, horrible thing to occur to a nation. Horrible, and it is possible down line. It certainly is possible. I was, I was alive and following the Watergate business, and of course, had President Nixon not resigned, there would have been the process of impeachment. It had already begun, if you think we're in a mess now politically, those of you who can remember accurately and memories fade, this nation was right on the edge. Right on the edge. And impeachment is a horrible thing. East of the Rockies, you're on the air. Hello.
 
-[00:56:31] Caller 17:  
+[00:56:31] Caller 17 (Sean):  
 Hey Art, what's going on, man?
 
 [00:56:33] Art Bell:  
 You.
 
-[00:56:33] Caller 17:  
+[00:56:33] Caller 17 (Sean):  
 Hey, just wanted to comment on the fires in California.
 
 [00:56:38] Art Bell:  
 Yes.
 
-[00:56:39] Caller 17:  
+[00:56:39] Caller 17 (Sean):  
 I think it's a pretty bad thing that's going on. I
 
 [00:56:45] Art Bell:  
 Used to
 
-[00:56:45] Caller 17:  
+[00:56:45] Caller 17 (Sean):  
 Live out there. It's horrible. I live in Oklahoma and just wondered how my buddies up in Fallbrook are doing. We say call in and let me know. And got a couple friends out there in San Marcos too.
 
 [00:56:56] Art Bell:  
@@ -1280,7 +1280,7 @@ Is that where you are now?
 [00:56:57] Unknown Speaker 4:  
 No,
 
-[00:56:57] Caller 17:  
+[00:56:57] Caller 17 (Sean):  
 I'm out here in Oklahoma. Oh, Sean, they'll know who know who I am. I'll just want to say that and have him call in.
 
 [00:57:04] Art Bell:  

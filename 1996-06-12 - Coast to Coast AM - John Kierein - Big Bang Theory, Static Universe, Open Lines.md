@@ -2145,19 +2145,19 @@ Thank you. Take care. That's right. Challenge the other guy's paradigm. The guy 
 [02:24:23] Art Bell:  
 It is true. All toes may be stepped on, except for those which lay beneath these knees. West of the Rockies, you're on the air. Hello.
 
-[02:24:32] Caller 32:  
+[02:24:32] Caller 32 (Gerhardt):  
 Oh, great, Hype Meister Gerhardt, conservative in California. I'm not bored with politics, Art.
 
 [02:24:39] Art Bell:  
 Of course you aren't, Hype Meister.
 
-[02:24:41] Caller 32:  
+[02:24:41] Caller 32 (Gerhardt):  
 I'm bored with I'm bored with chupacabra hypes, you know. Right,
 
 [02:24:48] Art Bell:  
 Gengelmeister, correct.
 
-[02:24:49] Caller 32:  
+[02:24:49] Caller 32 (Gerhardt):  
 There's, there's, there's, there's, you know, bigger, bigger fish to fry. Like, like one is named Clinton, you know. U.S. out of Bosnia, U.S. out of Haiti.
 
 [02:25:00] Unknown Speaker 21:  
@@ -2166,13 +2166,13 @@ Wait
 [02:25:00] Art Bell:  
 A minute! Wait a minute! Wait a minute! Bob Dole the other day said that, as a matter of fact, as far as he's concerned, the the presence in Bosnia, the U.S. presence in Bosnia, should be extended.
 
-[02:25:12] Caller 32:  
+[02:25:12] Caller 32 (Gerhardt):  
 Isn't that a shame?
 
 [02:25:14] Art Bell:  
 Now that's disgusting. Now there, there, Mister Confusing Meister, is a real thing to think about. There's a real difference for you, huh?
 
-[02:25:21] Caller 32:  
+[02:25:21] Caller 32 (Gerhardt):  
 Well, that's why Rittmeister here voted for Pat Buchanan
 
 [02:25:25] Art Bell:  
@@ -2181,37 +2181,37 @@ Because no, no, you, you, you have, you're not going to be able to vote for Pat 
 [02:25:29] Unknown Speaker 22:  
 Be
 
-[02:25:30] Caller 32:  
+[02:25:30] Caller 32 (Gerhardt):  
 But at least I'm going to be able to pounce on the incumbent. Now, is that not correct?
 
 [02:25:36] Art Bell:  
 You're going to be able to pounce on the incumbent.
 
-[02:25:39] Caller 32:  
+[02:25:39] Caller 32 (Gerhardt):  
 Is that not correct? How are you going to do that? Going to vote him out of office.
 
 [02:25:43] Art Bell:  
 By voting for.
 
-[02:25:44] Caller 32:  
+[02:25:44] Caller 32 (Gerhardt):  
 By voting for whoever is in ABC.
 
 [02:25:48] Art Bell:  
 Bob Dole, you mean?
 
-[02:25:49] Caller 32:  
+[02:25:49] Caller 32 (Gerhardt):  
 ABC.
 
 [02:25:50] Art Bell:  
 Anybody but Clinton.
 
-[02:25:51] Caller 32:  
+[02:25:51] Caller 32 (Gerhardt):  
 Anybody but Clinton. I don't care if it's you know whoever whoever you would want to get.
 
 [02:25:57] Art Bell:  
 But fine. But you don't like Clinton so much. But where's the alternative, Mister Meister?
 
-[02:26:04] Caller 32:  
+[02:26:04] Caller 32 (Gerhardt):  
 Well, we're just going to have to turn up the heat on whoever takes his place. But you know, like the crook that you do know is worse than the crook that has not yet a chance to be the crook, you know. I mean, Clinton has to go.
 
 [02:26:19] Art Bell:  
