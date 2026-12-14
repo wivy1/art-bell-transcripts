@@ -2137,7 +2137,7 @@ Have you ever talked to any of these people about that?
 Well, I've yeah, yes, I have, Mitch. Thank you. I've heard all points of view, and I've heard it said or asked if time travel is possible, then where are the time travelers? And it is a good question, isn't it? If time travel is possible, then where are the time travelers? To only go forward, sure could be. And maybe nobody has yet truly discovered time travel. Or maybe they have, and the time travelers are here, and simply they're simply unable to physically manifest themselves. Kind of caught in a hell. West of the Rockies, you're on the air. Hi. Hello. Goodbye. East of the Rockies, you're on the air. Good morning.
 
 [02:18:05] Caller 24 (Kate):  
-Hi, Art. This is Kate and Alice.
+Hi, Art. This is Kate in Dallas.
 
 [02:18:06] Art Bell:  
 Hello.
