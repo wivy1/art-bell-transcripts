@@ -1322,7 +1322,7 @@ Yep, 1987. Yeah, he's there as part of a joint NASA engineer National Geographic
 Wow.
 
 [01:32:47] Richard C. Hoagland:  
-And you know his interest in the Giza Plateau is demonstrable. He's also written extensively about the Sphinx. He claims it's a wind eroded yardang. He is diametrically and categorically opposed to John West and Bob Shock's contention that it in fact is much older and was sculpted thousands of years before the contemporary Egyptologists would have us believe Egyptian civilization began.
+And you know his interest in the Giza Plateau is demonstrable. He's also written extensively about the Sphinx. He claims it's a wind eroded yardang. He is diametrically and categorically opposed to John West and Bob Schoch's contention that it in fact is much older and was sculpted thousands of years before the contemporary Egyptologists would have us believe Egyptian civilization began.
 
 [01:33:11] Art Bell:  
 Yes.
