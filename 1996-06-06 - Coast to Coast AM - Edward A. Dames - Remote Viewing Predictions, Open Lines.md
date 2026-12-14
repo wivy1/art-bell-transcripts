@@ -536,13 +536,13 @@ The crop shortages and the price of food is going. They're both going to become 
 Major, when did you begin coming to these conclusions? When did this data begin to harden for you?
 
 [00:52:30] Edward A. Dames:  
-We actually the military remote viewing team. I was the operations officer, and one of the remote viewers for that team began to pick up the dying babies about ten years ago.
+We actually the military remote viewing team. I was the operations officer, and one, and one of the remote viewers for that team began to pick up the dying babies about ten years ago.
 
 [00:52:43] Art Bell:  
 Ten years ago.
 
 [00:52:44] Edward A. Dames:  
-About ten years ago, and of course that kind of work had nothing to do with national defense issues. So we didn't spend a lot of time with it. We were looking at the Russians and the Chinese and other potential adversaries.
+About ten years ago, and of course that kind of, that kind of work had nothing to do with national defense issues. So we didn't spend a lot of time with it. We were looking at the Russians and the Chinese and other potential adversaries.
 
 [00:52:58] Art Bell:  
 So it was really then when you moved into the civilian sector that you began to concentrate on this.
