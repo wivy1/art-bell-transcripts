@@ -2046,7 +2046,7 @@ All right, Josh. Thank you very much for the call, but you should be able to get
 
 And while I'm on the subject, and before I forget, God, what have I done with it? My network sent me a memo, and you guys have got to get going here. You cannot. I'll. I'll just read the memo. It's entitled "Newsletter Cutoff." Art, we are so swamped with newsletter orders that we need to cut off the September issue very soon in order to get it out early on time, I know you've been warning about this. So the final cutoff for Visa Mastercard orders will be 6 a.m. West Coast time on Wednesday morning, when your tape replays go off the air. That's it. When you go off the air around the country Wednesday, the deadline is passed for getting the next issue. So you can't mail anymore. You must quickly call. Be sure that you do this before Wednesday, or you're going to miss a very important issue.
 
-Newsletters, twenty-nine dollars and ninety-five cents a year. The number to order it right now, or twenty four hours a day, and keep calling, damn it, till you get through. One eight hundred nine one seven four two seven eight. One eight hundred nine one seven four two seven eight. Don't let it go.
+Newsletters, $29.95 a year. The number to order it right now, or twenty four hours a day, and keep calling, damn it, till you get through. One eight hundred nine one seven four two seven eight. One eight hundred nine one seven four two seven eight. Don't let it go.
 
 West of the Rockies, you're on the air.
 
