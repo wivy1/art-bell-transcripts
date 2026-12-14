@@ -769,7 +769,7 @@ I think the thing about Bob Dole, Bob Dole can stay within 10 percent of Bill Cl
 But wait a minute now, wait a minute. Bob Dole can hardly stay within 10 points of Steve Forbes.
 
 [00:50:56] Caller 7 (Charlie):  
-Well, I think well, Steve Forbes threw, you know, 10 million dollars. Ten million dollars at the guy of negative commercial.
+Well, I think well, Steve Forbes threw, you know, $10 million. $10 million at the guy of negative commercial.
 
 [00:51:03] Unknown Speaker 1:  
 Yeah.
@@ -844,7 +844,7 @@ Look, I'll tell you, Charlie, I'll be plain with you. I'm in the 38 percent brac
 Huh. 17 percent looks pretty damn good to me.
 
 [00:53:56] Caller 7 (Charlie):  
-Yeah, it looks pretty damn good to you. Unfortunately, there aren't a lot of people in the thirty-eight percent bracket. There's a whole lot of people in the who make around forty thousand dollars a year who are going to be paying more taxes under this guy. I mean, no,
+Yeah, it looks pretty damn good to you. Unfortunately, there aren't a lot of people in the 38% bracket. There's a whole lot of people in the who make around $40,000 a year who are going to be paying more taxes under this guy. I mean, no,
 
 [00:54:10] Art Bell:  
 No, that's not true, Charlie. The average family making around forty grand would pay less, not more.
@@ -880,7 +880,7 @@ I think the only one I read a couple books about Bill Clinton, and I tell you th
 He he has a way of rebounding. I mean, he gets down in the dumps. It looks like it's the end, and that's why they call him the comeback kid.
 
 [00:55:49] Caller 8:  
-Yep, I think people vote for him. They think he's strong, a leader. He's young, and they think that he's that he's like another Kennedy. And Kennedy got a lot of votes because he was good looking, and you know the wife and all that. And and another thing, Art, in the after markets, gold is up six dollars.
+Yep, I think people vote for him. They think he's strong, a leader. He's young, and they think that he's that he's like another Kennedy. And Kennedy got a lot of votes because he was good looking, and you know the wife and all that. And and another thing, Art, in the after markets, gold is up $6.
 
 [00:56:07] Art Bell:  
 What is the current price? Do you know?
@@ -892,10 +892,10 @@ Ah, four nineteen eighty in April contract.
 Oh my God! Four is it up to four nineteen?
 
 [00:56:13] Caller 8:  
-Well, this is in the after markets, you know. Wow, silver is up. I'm sorry, right now, silver is up eight cents.
+Well, this is in the after markets, you know. Wow, silver is up. I'm sorry, right now, silver is up 8¢.
 
 [00:56:23] Art Bell:  
-Eight cents, huh?
+8¢, huh?
 
 [00:56:23] Caller 8:  
 From the New York close, right?
@@ -1350,7 +1350,7 @@ You know I don't know why, but I like this. Kind of country, but kind of good.
 [01:18:34] Art Bell:  
 Statler Brothers. Ah, good morning, everybody. I've got a, I've got a fax here, very anti-flat tax, and I will read it and challenge you to answer.
 
-“Dear Art, under the Forbes flat tax, I would lose nineteen hundred dollars. Millions of Americans in low-income brackets will be very big losers. Under the Forbes plan, all deductions are eliminated. So are all credits. I am totally disabled. My wife of 20 plus years lost her job last year due to plant cutbacks, and I've got three children at home. Now wait a minute. The loss I refer to is the loss of the Earned Income Credit. Ah, for low-income families. I agree, it's not fair to other taxpayers to give someone more money back in the form of a refund than they actually paid into the federal government in taxes. But the fact remains that many will lose this credit. This will translate into a real tax loss for those that need it. David.”
+“Dear Art, under the Forbes flat tax, I would lose $1,900. Millions of Americans in low-income brackets will be very big losers. Under the Forbes plan, all deductions are eliminated. So are all credits. I am totally disabled. My wife of 20 plus years lost her job last year due to plant cutbacks, and I've got three children at home. Now wait a minute. The loss I refer to is the loss of the Earned Income Credit. Ah, for low-income families. I agree, it's not fair to other taxpayers to give someone more money back in the form of a refund than they actually paid into the federal government in taxes. But the fact remains that many will lose this credit. This will translate into a real tax loss for those that need it. David.”
 
 Well, on the face of it, that's probably true. Let's see, you're married and you have three children and almost no income, so you pay no tax. Under the Forbes plan, you would pay no tax. But you're probably right. Under the Forbes plan, all deductions. Well, wait a minute. That's not a deduction, though, is it? So I'm look. I'm not a an accountant, and I cannot answer this. Maybe somebody else can. Can anybody tell me what would happen to this man under the Forbes plan? He pays no tax now. He would pay no tax under the Forbes plan, but under the Forbes plan, with all deductions and credits gone, he would lose the credit he has for being disabled. Low income.
 
@@ -1607,7 +1607,7 @@ You know, and so he he has an idea of what's going on, just you know, beside mon
 [01:32:27] Art Bell:  
 But there is there is it. Yes, wait, wait, wait, wait, wait, wait, wait, wait, wait. There is a valid question to be asked, and I'm dealing with it myself, trying to.
 
-He has spent thus far seventeen million dollars. He's outspending his opponents on television by about three to one. Big money, really big money. Now it is. Yeah, it's his money. That's right. It's a free country, and he's allowed to do it. But I wonder if he ought to be. In other words, that kind of money potentially distorts the democratic process. Okay, but
+He has spent thus far $17 million. He's outspending his opponents on television by about three to one. Big money, really big money. Now it is. Yeah, it's his money. That's right. It's a free country, and he's allowed to do it. But I wonder if he ought to be. In other words, that kind of money potentially distorts the democratic process. Okay, but
 
 [01:33:05] Caller 16 (Tony):  
 On the other side of the coin, you got the ACLU pumping thirty-five million.
@@ -2013,7 +2013,7 @@ No, thirteen as a deduction.
 Oh, I see. All right.
 
 [01:45:56] Caller 21 (Jim):  
-And as I think you suggested, and five thousand dollars per child.
+And as I think you suggested, and $5,000 per child.
 
 [01:46:00] Art Bell:  
 Right.
@@ -2057,13 +2057,13 @@ From an unmarried woman with one child.
 Okay.
 
 [01:47:28] Caller 21 (Jim):  
-AGI, adjusted gross income, fourteen thousand five hundred dollars.
+AGI, adjusted gross income, $14,500.
 
 [01:47:35] Art Bell:  
 Yes.
 
 [01:47:37] Caller 21 (Jim):  
-To a retired attorney with a currently adjusted gross income of about ninety-five thousand dollars.
+To a retired attorney with a currently adjusted gross income of about $95,000.
 
 [01:47:45] Art Bell:  
 Okay.
@@ -2117,7 +2117,7 @@ Pardon?
 I said bore me a little. Come on, sir, get to it. Give me the numbers.
 
 [01:48:13] Caller 21 (Jim):  
-Okay. I used thirteen thousand dollars as a deduction against adjusted gross income. That is how it's currently calculated.
+Okay. I used $13,000 as a deduction against adjusted gross income. That is how it's currently calculated.
 
 [01:48:23] Art Bell:  
 Yes.
@@ -2141,7 +2141,7 @@ Child.
 Yes.
 
 [01:48:33] Caller 21 (Jim):  
-And if they were single, I just used five thousand dollars. You know, for a single person, I just they got a five thousand deduction. How? I
+And if they were single, I just used $5,000. You know, for a single person, I just they got a five thousand deduction. How? I
 
 [01:48:42] Art Bell:  
 Thought they would get a thirteen thousand dollar.
@@ -2409,7 +2409,7 @@ Good morning, Art. Gary from Santa Rosa.
 Hi, Gary.
 
 [01:55:06] Caller 24 (Gary):  
-I can't explain the earned income tax credit. It's a credit that you get back from the government, but only if you work. All right, and the more you work, up to a certain point, the more you get back. It is it. Remember, poor people do pay tax. It's called Social Security tax, excise tax, gasoline tax. This is this is an attempted part to hold them unharmed for all the other federal taxes they pay by giving them this credit, which as I said, single people can get it, married people can get it, a family of four earning twenty nine thousand dollars a year can't receive it. It like peaks off somewhere around twenty two,
+I can't explain the earned income tax credit. It's a credit that you get back from the government, but only if you work. All right, and the more you work, up to a certain point, the more you get back. It is it. Remember, poor people do pay tax. It's called Social Security tax, excise tax, gasoline tax. This is this is an attempted part to hold them unharmed for all the other federal taxes they pay by giving them this credit, which as I said, single people can get it, married people can get it, a family of four earning $29,000 a year can't receive it. It like peaks off somewhere around twenty two,
 
 [01:55:43] Art Bell:  
 Right?
@@ -2587,7 +2587,7 @@ Ah yes. Good morning, Art.
 Good morning.
 
 [02:04:43] Caller 27:  
-Ah, on the Forbes a couple of nights ago, I was listening to one of the talk shows on television, and they were talking with him, and he said that there's a ten thousand dollar deduction for each parent, and then a five thousand dollar deduction for each child. So a husband and wife with two children would have a thirty thousand dollar deduction before there was any tax, and then above the thirty thousand, it would be seventeen percent.
+Ah, on the Forbes a couple of nights ago, I was listening to one of the talk shows on television, and they were talking with him, and he said that there's a $10,000 deduction for each parent, and then a $5,000 deduction for each child. So a husband and wife with two children would have a $30,000 deduction before there was any tax, and then above the $30,000, it would be 17%.
 
 [02:05:09] Art Bell:  
 See
@@ -2611,10 +2611,10 @@ Yes, yes.
 So I don't know whether that's true or not. But when you buy gold, be careful. Make sure you got a good assay on it.
 
 [02:05:48] Art Bell:  
-Well, that's why I like gold coins. Twenty-dollar U.S. gold pieces are a safe buy. You know, they're a good, solid ounce of verifiable real gold.
+Well, that's why I like gold coins. $20 U.S. gold pieces are a safe buy. You know, they're a good, solid ounce of verifiable real gold.
 
 [02:06:02] Caller 27:  
-Well, what I would like-I've got a few silver dollars, not not the old ones that are worth a lot of money or anything, but the newly minted ones that were minted in 1984. And I think that if things really got tough and you had to spend this as money, they would be a lot easier to handle than would gold because gold would skyrocket so much. And if all you wanted to buy was some chicken and some bread or something, you'd have a hard time with a sixteen-hundred-dollar ounce of gold. So I would think that you need to have a little bit of silver that's a little less expensive and a little bit easier to spend.
+Well, what I would like-I've got a few silver dollars, not not the old ones that are worth a lot of money or anything, but the newly minted ones that were minted in 1984. And I think that if things really got tough and you had to spend this as money, they would be a lot easier to handle than would gold because gold would skyrocket so much. And if all you wanted to buy was some chicken and some bread or something, you'd have a hard time with a $1,600 ounce of gold. So I would think that you need to have a little bit of silver that's a little less expensive and a little bit easier to spend.
 
 [02:06:36] Art Bell:  
 I guess it couldn't hurt, but people seem to run to gold. And if you look at the price rise right now in silver compared to gold, it's barely moved.
@@ -3145,7 +3145,7 @@ Yeah, yeah, agree, and I don't disagree with your your premise on pornography sp
 That covers it. Give me give me a specific objection.
 
 [02:35:12] Caller 32 (Mark):  
-Well, one of the things is is that they're has made in this deal has made a deal with the telecommunications companies to give them a billion dollars of taxpayers' money to be able to go back through their systems because all telephony now is really computerized.
+Well, one of the things is is that they're has made in this deal has made a deal with the telecommunications companies to give them $1 billion of taxpayers' money to be able to go back through their systems because all telephony now is really computerized.
 
 [02:35:34] Art Bell:  
 Yes.
