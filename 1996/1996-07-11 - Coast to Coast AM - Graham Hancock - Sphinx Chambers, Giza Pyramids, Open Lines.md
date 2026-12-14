@@ -29,19 +29,19 @@ Recovering from a 13-hour flight from Tokyo, Japan, as you rightly as you rightl
 Yeah,
 
 [00:04:38] Graham Hancock:  
-And I must say, these these these long flights really are. It does make you. It does. It does make you begin to realize that we that we really do live on a planet and that it revolves as you fly into and out of darkness.
+And I must say, these long flights really are. It does make you. It does. It does make you begin to realize that we that we really do live on a planet and that it revolves as you fly into and out of darkness.
 
 [00:04:51] Art Bell:  
 That's that's right.
 
 [00:04:52] Graham Hancock:  
-You see the the curvature of the earth beneath you and how small and how precious it all is, and how how we are affected incredibly by the by the rhythms of of life on this planet.
+You see the curvature of the earth beneath you and how small and how precious it all is, and how how we are affected incredibly by the by the rhythms of life on this planet.
 
 [00:05:06] Art Bell:  
 How How are your rhythms? Are you well?
 
 [00:05:08] Graham Hancock:  
-I'm not quite not quite sure when I when I am or where I am, but but I feel pretty good.
+I'm not quite not quite sure when I when I am or where I am, but I feel pretty good.
 
 [00:05:14] Art Bell:  
 Well, you're your your U.S. book tour was a smashing success, wasn't it?
@@ -53,19 +53,19 @@ Yeah, it went it went very very well, and in fact, I was in Japan for the same r
 Oh my gosh!
 
 [00:05:41] Graham Hancock:  
-It's just gone gone completely crazy in Japan, and there I I was very excited by the visit. They're very to my surprise, a very open-minded and and and and welcoming people, and I had a great time there.
+It's just gone gone completely crazy in Japan, and there I was very excited by the visit. They're very to my surprise, a very open-minded and welcoming people, and I had a great time there.
 
 [00:05:55] Art Bell:  
 Graham, that's a good general question. Why do you think that this whole genre of investigation, this whole area, has gone so absolutely crazy. I mean, it just is exploding all over the world, not just here in the U.S.
 
 [00:06:11] Graham Hancock:  
-That's right. It's a it's a universal phenomenon. It's happening everywhere, and I think that I think that what it is is that people are waking up everywhere to the big questions, getting less focused on on trivial day by day issues and and asking themselves very very large questions about who we are and why we are here and what is and and and you know it sounds like the ultimate cliche, but what is the meaning of life? What is it all for? People are people are asking themselves these questions all around the world, and and what the answer that they're coming to first and foremost is that what we've been spoon-fed for the last century by our governments and by orthodox religion and by our economists and and by social leaders of all kinds is just not satisfactory at all. And and and people are looking in a much bigger framework these days and asking very large questions and looking for information that is that just has not been made generally available. So people are on a quest. They're searching. They're looking. And and this is leading.
+That's right. It's a it's a universal phenomenon. It's happening everywhere, and I think that I think that what it is is that people are waking up everywhere to the big questions, getting less focused on on trivial day by day issues and asking themselves very very large questions about who we are and why we are here and what is and you know it sounds like the ultimate cliche, but what is the meaning of life? What is it all for? People are people are asking themselves these questions all around the world, and what the answer that they're coming to first and foremost is that what we've been spoon-fed for the last century by our governments and by orthodox religion and by our economists and by social leaders of all kinds is just not satisfactory at all. And people are looking in a much bigger framework these days and asking very large questions and looking for information that is that just has not been made generally available. So people are on a quest. They're searching. They're looking. And this is leading.
 
 [00:07:16] Art Bell:  
 All right. If I ask you that question, Graham, how do you answer? What you know, that's the biggie. What is the meaning of life? What does Graham Hancock think it is?
 
 [00:07:24] Graham Hancock:  
-Well, I'll tell you what I think it is. I to the best that to the best that I can say, I think it's a I think it's a mystery. I think I think life is a spiritual mystery. I didn't think this 10 or 15 years ago. I really did think that we were just just a kind of chemical accident, a fairly unfortunate chemical accident at that. I've completely changed my my view on all of these issues, and I think that I think that we're involved in a in a very very mysterious process that that has to do with with perfecting and equipping ourselves, preparing ourselves for something bigger and something beyond. I've come to regard life as as an extraordinary opportunity to learn and to grow and to develop, and I don't think that anything that we learn any experience that we encounter, any challenge that we overcome is wasted. I think it's, I think it's all part of something that we add to ourselves as we go along. And I think that every time we take we take refuge in in illusions of safety and security, and fail to take the opportunities that life throws at us to to transcend ourselves, I think that we're I think we're letting ourselves down very very badly. I've come to to believe passionately that consciousness can and does survive death. And since I do believe that, I think that every moment I spend on this planet is precious and must not be wasted. And and that's a view I I honestly and genuinely try to communicate to everybody I talk to.
+Well, I'll tell you what I think it is. I to the best that to the best that I can say, I think it's a I think it's a mystery. I think I think life is a spiritual mystery. I didn't think this 10 or 15 years ago. I really did think that we were just just a kind of chemical accident, a fairly unfortunate chemical accident at that. I've completely changed my my view on all of these issues, and I think that I think that we're involved in a in a very very mysterious process that that has to do with perfecting and equipping ourselves, preparing ourselves for something bigger and something beyond. I've come to regard life as as an extraordinary opportunity to learn and to grow and to develop, and I don't think that anything that we learn any experience that we encounter, any challenge that we overcome is wasted. I think it's, I think it's all part of something that we add to ourselves as we go along. And I think that every time we take we take refuge in illusions of safety and security, and fail to take the opportunities that life throws at us to transcend ourselves, I think that we're I think we're letting ourselves down very very badly. I've come to believe passionately that consciousness can and does survive death. And since I do believe that, I think that every moment I spend on this planet is precious and must not be wasted. And and that's a view I I honestly and genuinely try to communicate to everybody I talk to.
 
 [00:09:04] Art Bell:  
 So perhaps the meaning is not designed to be discerned. Maybe the meaning is the quest itself.

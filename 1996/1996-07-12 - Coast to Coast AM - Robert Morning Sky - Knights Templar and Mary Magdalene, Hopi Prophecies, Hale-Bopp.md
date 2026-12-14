@@ -38,7 +38,7 @@ Yes, I was. He came up from behind me.
 Did he have his lights on? No. No lights. No. Obviously, had he struck you head on, I don't know. I'll ask. But I would assume that had he struck you head on, and actually run over you in the classic way we imagine it, you wouldn't be here talking with me at all. So was it a glancing blow, or how were you hit?
 
 [00:05:46] Robert Morning Sky:  
-Well, I was running actually on the side of the road, and I don't want to sound like I'm tooting my own horn, but I am a dancer, and I have performed in many powwows. I'm very much aware of that. Yes. My presentation, so like to think that I'm healthy and stay in shape. And actually, what happened was when I heard, perhaps even felt, the car behind me. And I don't know. I don't know why I didn't hear it. I don't think I was caught up in in any thoughts, but I turned enough to see it coming, and I literally just leaped as as hard as I could to the side of the road. And I was very fortunate in that that I can't say that actually recall the the the collision. But I actually, when I hit the grass, I was kind of near a ditch, and I rolled down into the ditch. And I stayed there for just a few moments, just to see if I could hear or see anything. I didn't, and as I said, it was only just a couple of blocks from home, and I managed to make my way back home.
+Well, I was running actually on the side of the road, and I don't want to sound like I'm tooting my own horn, but I am a dancer, and I have performed in many powwows. I'm very much aware of that. Yes. My presentation, so like to think that I'm healthy and stay in shape. And actually, what happened was when I heard, perhaps even felt, the car behind me. And I don't know. I don't know why I didn't hear it. I don't think I was caught up in any thoughts, but I turned enough to see it coming, and I literally just leaped as as hard as I could to the side of the road. And I was very fortunate in that that I can't say that actually recall the collision. But I actually, when I hit the grass, I was kind of near a ditch, and I rolled down into the ditch. And I stayed there for just a few moments, just to see if I could hear or see anything. I didn't, and as I said, it was only just a couple of blocks from home, and I managed to make my way back home.
 
 [00:06:56] Art Bell:  
 So I take it this car didn't slow, didn't stop.
@@ -47,7 +47,7 @@ So I take it this car didn't slow, didn't stop.
 Oh no, didn't say no, no, no.
 
 [00:07:02] Robert Morning Sky:  
-There was no horn. There was no. There were no lights. There was again. I don't know how it got behind me. It it just was there, and the next thing you know, I was was a combination of my just I guess out of sheer panic or reaction, I jumped to the side. Yeah, sure.
+There was no horn. There was no. There were no lights. There was again. I don't know how it got behind me. It just was there, and the next thing you know, I was a combination of my just I guess out of sheer panic or reaction, I jumped to the side. Yeah, sure.
 
 [00:07:21] Art Bell:  
 What time of night was this?
@@ -56,16 +56,16 @@ What time of night was this?
 Would have been about somewhere between eleven and eleven thirty, in the evening.
 
 [00:07:29] Art Bell:  
-So somebody tried to murder you. I mean, at eleven thirty at night, Robert, dead, dead dark, no headlights, not stopping after the accident. Somebody tried to murder you. I I don't see how else anybody could add that one up.
+So somebody tried to murder you. I mean, at eleven thirty at night, Robert, dead, dead dark, no headlights, not stopping after the accident. Somebody tried to murder you. I don't see how else anybody could add that one up.
 
 [00:07:50] Robert Morning Sky:  
-I I'd like to you know to say that it it was I think because we haven't had a chance to talk about I think it had to do with the newest research I think it had to do with some papers that we sent to Europe. Yeah. I think I don't know. I I I want to just maybe describe it as a warning, as opposed to a deliberate attempt, I, you know, I'm very familiar. If I'm sure many many of your listeners are, when when there is a professional who is out there who is trying to do something, they seldom miss. I mean, they
+I I'd like to you know to say that it was I think because we haven't had a chance to talk about I think it had to do with the newest research I think it had to do with some papers that we sent to Europe. Yeah. I think I don't know. I want to just maybe describe it as a warning, as opposed to a deliberate attempt, I, you know, I'm very familiar. If I'm sure many many of your listeners are, when when there is a professional who is out there who is trying to do something, they seldom miss. I mean, they
 
 [00:08:28] Art Bell:  
 Just do it. That's true. That's true. But you, that jump may have saved your life, and you really can't afford to take a chance that that that your assessment is right. That if they really wanted to kill you, they would have killed you. Obviously, you can't afford to take that chance. So, what? Let's take this in steps. What injuries did you suffer?
 
 [00:08:50] Robert Morning Sky:  
-I suffered a cracked thumb, two cracked ribs, and a torn ligament in my right leg. It was my my right leg that took, I believe, that took the brunt of the the collision. Okay. And I tore ligament.
+I suffered a cracked thumb, two cracked ribs, and a torn ligament in my right leg. It was my my right leg that took, I believe, that took the brunt of the collision. Okay. And I tore ligament.
 
 [00:09:05] Art Bell:  
 And you tore ligament. So so you've been for some time. How long ago was this, Robert?
@@ -89,7 +89,7 @@ And I thought, well, that's interesting. You know, it's going to be. Let's see w
 Got a lot of calls about six six six on that day. So you're right. For you, anyway, it certainly was a very momentous day. And so after this occurred, or immediately afterward, you couldn't have known. I mean, you must have assumed the at least the possibility that somebody was trying to kill you. So, what did you do? Did you gather your family and get the hell out of Dodge? Did you go to the hospital? Did you lay low for a while? What's the deal?
 
 [00:10:13] Robert Morning Sky:  
-I did exactly, you know, as you started out. I got my family and I said, okay, well, you know, we just can't take a chance here. So, where I used to live, where I used to reside, I'm no longer there. And we called a private physician, someone that I've known for years, and I said, " Look, I'm pretty sure I can get through the night." We moved the family essentially to safety, and and I went to go see him in the morning. He encouraged me, of course, to to file a police report, but it's like, you know, what what's the point? What am I going to do here? I was much more concerned with staying out of the pictures, keeping my family together, and if in fact, you know, it happened as I think it happened, that it was a deliberate warning. I'd like to look at it that way, as opposed to a deliberate attempt to take me out. I'd let's just look at it as a warning, and we need to think about what we're going to do next. And
+I did exactly, you know, as you started out. I got my family and I said, okay, well, you know, we just can't take a chance here. So, where I used to live, where I used to reside, I'm no longer there. And we called a private physician, someone that I've known for years, and I said, " Look, I'm pretty sure I can get through the night." We moved the family essentially to safety, and I went to go see him in the morning. He encouraged me, of course, to file a police report, but it's like, you know, what what's the point? What am I going to do here? I was much more concerned with staying out of the pictures, keeping my family together, and if in fact, you know, it happened as I think it happened, that it was a deliberate warning. I'd like to look at it that way, as opposed to a deliberate attempt to take me out. I'd let's just look at it as a warning, and we need to think about what we're going to do next. And
 
 [00:11:12] Art Bell:  
 So, would you interpret the warning to be Okay, this is a warning. This is serious. You continue down the path you're going, and next time, we won't miss.
@@ -107,7 +107,7 @@ Right.
 So even at this moment, while you say you're not exactly in hiding, you're not exactly announcing where you are. Oh, absolutely.
 
 [00:11:34] Robert Morning Sky:  
-That's correct. That's correct. Yeah. We have an office number that people can reach us and pass on information, but I'm keeping my whereabouts just essentially quiet. I just would, you know, like the time to to consider what I want to do in the future. As a matter of fact, I got to tell you that I only answered started answering phone calls today, and you were the first one we took. So I got to say your timing is is quite miraculous.
+That's correct. That's correct. Yeah. We have an office number that people can reach us and pass on information, but I'm keeping my whereabouts just essentially quiet. I just would, you know, like the time to consider what I want to do in the future. As a matter of fact, I got to tell you that I only answered started answering phone calls today, and you were the first one we took. So I got to say your timing is quite miraculous.
 
 [00:12:01] Art Bell:  
 They say timing is everything.
@@ -125,13 +125,13 @@ Yeah.
 Tell us, if you would, what were what was the information that that you were in possession of that you think led to this warning?
 
 [00:12:28] Robert Morning Sky:  
-Okay. Not too long ago, at the end of May, I received a package in the mail from an individual in Europe who publishes a magazine and said, " Listen, Robert, would you please take a look at this material? My my passion in in the research that we have been doing has always been linguistics, and he said, " Would you please take a look at the linguistics? Look at this new information, this new data." And I I will go so far as to say that it was from France. The information was, and it was in regards to the Templar Knights, and I have always been intrigued with the Templar Knights.
+Okay. Not too long ago, at the end of May, I received a package in the mail from an individual in Europe who publishes a magazine and said, " Listen, Robert, would you please take a look at this material? My my passion in the research that we have been doing has always been linguistics, and he said, " Would you please take a look at the linguistics? Look at this new information, this new data." And I will go so far as to say that it was from France. The information was, and it was in regards to the Templar Knights, and I have always been intrigued with the Templar Knights.
 
 [00:13:10] Art Bell:  
-I I don't know what they are. What what are the Templar?
+I don't know what they are. What what are the Templar?
 
 [00:13:12] Robert Morning Sky:  
-Well, the the Templar Knights were a group that were essentially formed in roughly 1200 A.D. and created to protect pilgrims in the Holy Land. These were heroic knights, warrior monk knights, is how they identify themselves. They were put together in order to protect the pilgrims from bandits and robbers, et cetera, when they were on their pilgrimage to Jerusalem to the Holy Land. They were very, very well received because, in fact, they did just that. They protected the pilgrims. They were an order that dedicated themselves to the Holy Mother Mary, and in in less than ten years, the entirety of Europe welcomed them with open arms, gave them land, castles, monies, and gifts, and they became a very, very powerful force. After a short time, they left the Holy Land and began to establish themselves in France, where they suddenly seem to have turned on the very oath that they had taken. For example, in in pledging themselves to the Holy Mother Mary, suddenly they're accused of doing things like spitting on the cross and trampling on it, denying the validity of of the authority of the Church. Essentially, it seems as if they were contradicting the the very very basic premise that they had. They
+Well, the Templar Knights were a group that were essentially formed in roughly 1200 A.D. and created to protect pilgrims in the Holy Land. These were heroic knights, warrior monk knights, is how they identify themselves. They were put together in order to protect the pilgrims from bandits and robbers, et cetera, when they were on their pilgrimage to Jerusalem to the Holy Land. They were very, very well received because, in fact, they did just that. They protected the pilgrims. They were an order that dedicated themselves to the Holy Mother Mary, and in in less than ten years, the entirety of Europe welcomed them with open arms, gave them land, castles, monies, and gifts, and they became a very, very powerful force. After a short time, they left the Holy Land and began to establish themselves in France, where they suddenly seem to have turned on the very oath that they had taken. For example, in in pledging themselves to the Holy Mother Mary, suddenly they're accused of doing things like spitting on the cross and trampling on it, denying the validity of of the authority of the Church. Essentially, it seems as if they were contradicting the the very very basic premise that they had. They
 
 [00:14:56] Art Bell:  
 Were seen as rebellious to the Church and religion, and blasphemous, no doubt.
