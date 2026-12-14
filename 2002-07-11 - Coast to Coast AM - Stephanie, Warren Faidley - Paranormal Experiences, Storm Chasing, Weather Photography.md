@@ -194,7 +194,7 @@ Well, it also happened to me. That was one of my other stories from when I moved
 What? How much shaking are we talking about here?
 
 [00:08:42] Stephanie:  
-This is like, well, what happened to me? It would shake. I think it was part of a dream. You know, the bed would be shaking.
+This is like, well, when it happens to me, it would shake. I think it was part of a dream. You know, the bed would be shaking.
 
 [00:08:47] Art Bell:  
 Yes.
@@ -776,7 +776,7 @@ Only certain of the you know physical therapy sports injury offices have it. But
 Appreciate the information, sir.
 
 [00:30:39] Caller 7:  
-Yeah, the other issue is that I wanted to ask if you could ever get those four army intel. AWOL from Germany was it eight to ten years ago?
+Yeah, the other issue is that I wanted to ask if you could ever get those four army intel guys that went AWOL from Germany. Was it eight to ten years ago?
 
 [00:30:51] Art Bell:  
 Yeah, I interviewed them.
