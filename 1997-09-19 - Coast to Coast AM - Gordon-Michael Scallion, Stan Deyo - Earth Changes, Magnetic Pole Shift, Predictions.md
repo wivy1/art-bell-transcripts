@@ -2069,7 +2069,7 @@ You remember that thunder and lightning?
 Yeah.
 
 [03:15:29] Caller 21 (Lady of Kenai):  
-Well, I sitting across Cook Inlet when I was thinking about you when you was coming in. And what's really really strange is how many people think you got listening out there across the world.
+Well, I was sitting across Cook Inlet when I was thinking about you when you was coming in. And what's really really strange is how many people think you got listening out there across the world.
 
 [03:15:40] Art Bell:  
 Millions.
@@ -2123,7 +2123,7 @@ Yeah, he's at the door.
 All right.
 
 [03:16:35] Caller 21 (Lady of Kenai):  
-You know what, Art? If Teacher Malachi was on the air, there's one thing I would ask him about you. I'd say, you know, you got all these people and stuff, and he'd say, are you hot or are you cold? Because if you're warm, he's going to spew you.
+You know what, Art? If Father Malachi was on the air, there's one thing I would ask him about you. I'd say, you know, you got all these people and stuff, and he'd say, are you hot or are you cold? Because if you're warm, he's going to spew you.
 
 [03:16:49] Art Bell:  
 All right, thanks. I had to get Malachi back on the air again. I'm feeling the need. East of the Rockies, you're on the air. Hi.
