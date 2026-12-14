@@ -1901,7 +1901,7 @@ All right, you're the guy. You flipped a coin to see who would go in, odd man ou
 Yeah, I never was very lucky.
 
 [01:39:15] Art Bell:  
-So in you go with a . 44 Magnum.
+So in you go with a .44 Magnum.
 
 [01:39:17] Caller 15 (Bugs):  
 Right.
@@ -1928,7 +1928,7 @@ Nothing like. It's more of a scream.
 A scream.
 
 [01:39:48] Caller 15 (Bugs):  
-I mean, a woman can't scream the screaling sound, the way this thing screamed, and it just-I mean-it just put chills down your spine. But I seen it move. I seen it coming toward me, and it was on all fours coming toward me, and I fired, and the . 44-I'm shooting a 240 grain hollow point with an overcharge-literally knocked that thing back about three or four feet. It got up and come after me again, and I fired again. It did three times that way, and the fourth time, it stood completely up. And when it did, Bird Dog and my other buddy cut loose on it, and they went through the head.
+I mean, a woman can't scream the screaling sound, the way this thing screamed, and it just-I mean-it just put chills down your spine. But I seen it move. I seen it coming toward me, and it was on all fours coming toward me, and I fired, and the .44-I'm shooting a 240 grain hollow point with an overcharge-literally knocked that thing back about three or four feet. It got up and come after me again, and I fired again. It did three times that way, and the fourth time, it stood completely up. And when it did, Bird Dog and my other buddy cut loose on it, and they went through the head.
 
 [01:40:38] Art Bell:  
 All right, I take it the thicket was low enough so that when this creature stood up all the way, it was standing high enough so they could get a shot at it.

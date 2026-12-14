@@ -2581,7 +2581,7 @@ And and and a point scale. You know, one was the computer and one was the examin
 Put it more in perspective, there's actually a 200 point spread, especially on the computer analysis readout. It goes 100 points in the positive and 100 points in the negative, and all three of us passed these tests at 90 something plus to.
 
 [02:51:45] Travis Walton:  
-Mine was . 964 and . 961. Mike's was . 99, and Alan's was . 993. You know, these are up near the absolute theoretical maximums that you can have.
+Mine was .964 and .961. Mike's was .99, and Alan's was .993. You know, these are up near the absolute theoretical maximums that you can have.
 
 [02:51:58] Art Bell:  
 So he then wrote a letter saying, " Look, these guys are telling the truth."

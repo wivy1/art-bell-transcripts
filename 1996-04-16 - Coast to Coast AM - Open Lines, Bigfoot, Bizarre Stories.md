@@ -1519,7 +1519,7 @@ Hi, Art. This is the Italian stallion. Boy, is it raining down there?
 No, it's the wind is screaming though.
 
 [01:32:07] Caller 22 (Italian Stallion):  
-Boy, I just had to say you're just so wet tonight on this story, and these people are so naive. I mean, you're talking to a person that has a dream to have an expedition and go hunt Bigfoot and write books and stuff. And right now, I don't have the funds, but I can tell you this much: okay, the guy knew a lot about guns and stuff. I reload myself and I know and steady ballistics and stuff. Okay, so what? Yeah, he shot at it with the . 243 and the . 300 Weatherby. I mean, I wouldn't shoot anything that was like a beast with the . 240. Well, that's what
+Boy, I just had to say you're just so wet tonight on this story, and these people are so naive. I mean, you're talking to a person that has a dream to have an expedition and go hunt Bigfoot and write books and stuff. And right now, I don't have the funds, but I can tell you this much: okay, the guy knew a lot about guns and stuff. I reload myself and I know and steady ballistics and stuff. Okay, so what? Yeah, he shot at it with the .243 and the .300 Weatherby. I mean, I wouldn't shoot anything that was like a beast with the .240. Well, that's what
 
 [01:32:46] Art Bell:  
 They had there, I guess. I mean, they were hunting. They were hunting various game, if you heard his explanation for for profit. And so that happened to be what they had on hand. I don't find that. I don't find it unusual that there would be different caliber weapons on hand. Frankly, wild card line, you're on the air. Good morning.

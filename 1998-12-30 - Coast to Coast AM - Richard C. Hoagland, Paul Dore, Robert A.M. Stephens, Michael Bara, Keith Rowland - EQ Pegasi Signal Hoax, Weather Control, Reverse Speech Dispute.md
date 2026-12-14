@@ -221,7 +221,7 @@ Yeah, it's actually reference from your website. I made the posting saying I can
 So, in other words, you forged the return address to you're saying try to flush out the hoaxer.
 
 [00:13:18] Paul Dore:  
-Yes, exactly. And it's evidently coming from my email address because you can trace it in the header. Now all the original ones trace to shell.`p3.net`, as stated on my website. That particular one traces to my fixed IP address, and you know damn well that that is true because underneath someone did the same thing to you, I believe.
+Yes, exactly. And it's evidently coming from my email address because you can trace it in the header. Now all the original ones trace to `shell.p3.net`, as stated on my website. That particular one traces to my fixed IP address, and you know damn well that that is true because underneath someone did the same thing to you, I believe.
 
 [00:13:47] Art Bell:  
 Oh yes, listen on the internet, anybody can be anybody.

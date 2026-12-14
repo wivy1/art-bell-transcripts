@@ -404,7 +404,7 @@ Could be a blast. The thinner sound. Here, you got to take it. My fingers, buddy
 Along the whole area
 
 [00:25:06] Rendlesham patrol recording:  
-Now. Seven tenths, or seven, seven units. It's called on the . 5 scale. Okay, why don't we do this? Why don't we make a sweep? Here, I got the gloves on now. Let's make a sweep out around the whole area, about ten foot out. Make a perimeter run around it, starting right back here at the corner, back at the first corner where we came in. It's go right back here. Don't let depend on you counting the clicks. Right. Okay, let's. I'm positive it's getting out of. Then I put the light on it and sweep around it. It was
+Now. Seven tenths, or seven, seven units. It's called on the .5 scale. Okay, why don't we do this? Why don't we make a sweep? Here, I got the gloves on now. Let's make a sweep out around the whole area, about ten foot out. Make a perimeter run around it, starting right back here at the corner, back at the first corner where we came in. It's go right back here. Don't let depend on you counting the clicks. Right. Okay, let's. I'm positive it's getting out of. Then I put the light on it and sweep around it. It was
 
 [00:25:44] Rendlesham patrol recording:  
 Flying. Put it on the ground every once in a while. This looks like an abrasion on it.

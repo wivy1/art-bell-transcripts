@@ -60,7 +60,7 @@ Caused a lot of traffic on this individual's website, a guy named Mike Cook. So 
 Yes.
 
 [00:11:08] Richard C. Hoagland:  
-Time to investigate. Question two: Do you have any thoughts on who the impostor might be? Here's where things get really cute, Art. Dore responds, the real Dore. Either some prankster (believe he is posting from shell.`p3.net` in the USA), Richard Hoagland-backed.
+Time to investigate. Question two: Do you have any thoughts on who the impostor might be? Here's where things get really cute, Art. Dore responds, the real Dore. Either some prankster (believe he is posting from `shell.p3.net` in the USA), Richard Hoagland-backed.
 
 [00:11:27] Art Bell:  
 Backed?

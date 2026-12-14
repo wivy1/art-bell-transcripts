@@ -1109,7 +1109,7 @@ Something that'll go thump.
 Something that goes in, into the body, goes through an arm and into the body for self-defense purposes. Not something that's going to break up like these real fast bullets. You don't want fast bullets. You don't want the fastest bullet. They're counterproductive.
 
 [01:38:28] Art Bell:  
-What about the difference between a handgun, say a . 38, and a 12 gauge shotgun?
+What about the difference between a handgun, say a .38, and a 12 gauge shotgun?
 
 [01:38:33] Alexander Jason:  
 Oh well, there's a whole different story there.
@@ -1590,12 +1590,10 @@ Be impractical. So there are vests and there are vests. Now, the vests that stop
 Being a big game hunter, I you know a lot of people say you you need the big bullet, but you know my magnum in that little bullet, you know I kill elk regular, and I have no problem. Sure. My other comment is with handguns and the shotgun. I think Art is kind of partial to the shotgun, and I am as well. I have no use for handguns, and that probably upsets a lot of people. I think they hurt people. I mean, myself for my home security, I'll take my 10 gauge double barrel. We'll call it short barrel, and not sawed off because sawed off is not legal. Four and a quarter inch buckshot. I mean, you don't have to aim it. All you have to do is point. Shoots through walls.
 
 [02:13:33] Alexander Jason:  
-Well, that could be a hazard too, Kenneth. If you're shooting through walls, and could be somebody, good person on the other side, one of your family members or something. I'm not against what you're saying. I'm fine. But if you like that gun, that's that's a hell of a gun. But I hope you don't deny me the right to have a . 22 if that's what I wanted.
+Well, that could be a hazard too, Kenneth. If you're shooting through walls, and could be somebody, good person on the other side, one of your family members or something. I'm not against what you're saying. I'm fine. But if you like that gun, that's that's a hell of a gun. But I hope you don't deny me the right to have a .22 if that's what I wanted.
 
 [02:13:50] Caller 11 (John):  
-You know, .
-
-22
+You know, .22
 
 [02:13:51] Alexander Jason:  
 Handgun.
@@ -1604,7 +1602,7 @@ Handgun.
 You know.
 
 [02:13:53] Art Bell:  
-So the fact of the matter is, I believe the . 22 is the weapon of choice for professional assassins. Is that true or a myth?
+So the fact of the matter is, I believe the .22 is the weapon of choice for professional assassins. Is that true or a myth?
 
 [02:14:03] Alexander Jason:  
 It's generally a myth in that there are very few professional assassins, so it's really hard to say what they're what what what they get trained on in school, whatever their their equipment load, because there's so few. The 22 was effective, and for that sort of thing, because you could make it subsonic. Yes, silencer is not really effective on a weapon unless it's a subsonic round. That the bullet itself goes less, a velocity's less than the speed of sound. Otherwise, it makes a sonic crack. So for that reason, you could take a 22, and 22 could also be very small. And for assassin, you could get right close to somebody. So you don't really need a big bullet if you're going to have proper placement right in the head. So it can work, but it's not. It's not really like anybody shot in the head with a 22 has to have been assassinated.
@@ -1989,7 +1987,7 @@ There's one one thing that Alex hasn't mentioned.
 All right.
 
 [02:38:19] Caller 18:  
-And this I feel is fundamental. He's, by the way, he's been excellent all night, Art. You've got a great guest on tonight. But here's the one thing he hasn't mentioned. As he has stated, the one thing in self defense that you don't want to have to do is shoot anyone. And the best way to avoid that is to use guns with a large hole. In other words, if you're using a pistol to defend yourself, use a . 45. Because when someone sees that big hole, they know that you mean what you're going to say. And when you're using, above all else, a shotgun, any time a woman points a 12 gauge shotgun at someone, he's going to jump out the window down the stairs.
+And this I feel is fundamental. He's, by the way, he's been excellent all night, Art. You've got a great guest on tonight. But here's the one thing he hasn't mentioned. As he has stated, the one thing in self defense that you don't want to have to do is shoot anyone. And the best way to avoid that is to use guns with a large hole. In other words, if you're using a pistol to defend yourself, use a .45. Because when someone sees that big hole, they know that you mean what you're going to say. And when you're using, above all else, a shotgun, any time a woman points a 12 gauge shotgun at someone, he's going to jump out the window down the stairs.
 
 [02:38:59] Art Bell:  
 Oh yeah.

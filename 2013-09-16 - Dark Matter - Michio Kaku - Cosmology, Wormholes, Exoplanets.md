@@ -392,7 +392,7 @@ It's true. We're a solid notch above that.
 Yeah, and so people are now taking their own destiny in their own hands, and so I think that's a real positive statement. And you know, like I said, you know, once governments become democratic, people worry about sewer systems and taxations and how to educate their kids, they don't want to glorify the king. They don't want to sacrifice their kids to some for some unnamed war in some unnamed continent, right? They want a good life for their kids,
 
 [01:06:10] Art Bell:  
-Right? But I still would like to meet more . 08 type people.
+Right? But I still would like to meet more .08 type people.
 
 [01:06:15] Michio Kaku:  
 Yes,
