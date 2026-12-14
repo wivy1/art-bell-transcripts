@@ -1862,7 +1862,7 @@ And
 Yeah, well, we heard the 90s in Minnesota. So, in other words, all of that heat is about to meet up with something.
 
 [02:34:08] Warren Faidley:  
-Absolutely, the moisture up there and the heat and those the winds are going to come together tomorrow. And if you live up in that portion of the country, you'll want to really watch the weather tomorrow. The forecasting again, that's very rare. They issue these, and I saw the red come up on the screen. Or, matter of fact, if you go to my, we were talking about the `StormChaser.com` on the left hand side. There's actually a little graphic there from the and you can click on there; it'll give you all the
+Absolutely, the moisture up there and the heat and those the winds are going to come together tomorrow. And if you live up in that portion of the country, you'll want to really watch the weather tomorrow. The forecasting again, that's very rare. They issue these, and I saw the red come up on the screen. Or, matter of fact, if you go to my, we were talking about the `StormChaser.com` on the left hand side. There's actually a little graphic there from the SPC, and you can click on there; it'll give you all the
 
 [02:34:32] Art Bell:  
 All the dates. Where is it? I'm on your page.
