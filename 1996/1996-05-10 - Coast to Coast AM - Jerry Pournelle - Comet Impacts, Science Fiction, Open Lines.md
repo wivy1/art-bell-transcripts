@@ -65,10 +65,10 @@ That's the first half of the book: is that it's coming. The second half is what 
 Well, you know, it was strangely prophetic in a lot of ways. We have had a lot of very recent close calls in the last few years. I remember. I remember. I think it was ' 89, wasn't it? That they announced sort of the day after. Gee, a big one almost hit.
 
 [00:23:13] Jerry Pournelle:  
-Well, that was a big meteor, which in fact I guess came closer than the moon's orbit, which is that would have made a mess-not quite as big a mess as Lucifer's hammer. With Lucifer's hammer, I mean, we we actually had some storyteller's art in there. We instead of having one great big thing that fried a a whole lot of the Earth or maybe all of it at once, we broke it into chunks so that there was enough left that you could have a story afterwards.
+Well, that was a big meteor, which in fact I guess came closer than the moon's orbit, which is that would have made a mess-not quite as big a mess as Lucifer's hammer. With Lucifer's hammer, I mean, we actually had some storyteller's art in there. We instead of having one great big thing that fried a whole lot of the Earth or maybe all of it at once, we broke it into chunks so that there was enough left that you could have a story afterwards.
 
 [00:23:47] Art Bell:  
-Right, which may not be the case in in real life. Well, you never
+Right, which may not be the case in real life. Well, you never
 
 [00:23:51] Jerry Pournelle:  
 Know. I mean, we now know that about every well, it's not generally known. The Earth is hit by about twenty megatons worth of energy every year of foreign objects. That's a lot-twenty megatons.
@@ -173,7 +173,7 @@ Would have been just about like Lucifer's hammer. The result would have ended up
 All right. Well, what I've heard, Doctor, is that we will not see the one in all likelihood that would hit us because it would be coming directly at us, and that would prevent astronomers from getting a good look at it. Is there anything to
 
 [00:28:28] Jerry Pournelle:  
-That? Well, that's again not necessarily the case. You need to look from space. Yeah. What you really need, if if you know, every ten million years approximately, something really big hits. I'll give you give you a number that'll surprise you. Your chances of being killed by a a large object from space are approximately the same as your chances of being killed on in an airplane crash.
+That? Well, that's again not necessarily the case. You need to look from space. Yeah. What you really need, if if you know, every ten million years approximately, something really big hits. I'll give you give you a number that'll surprise you. Your chances of being killed by a large object from space are approximately the same as your chances of being killed on in an airplane crash.
 
 [00:28:58] Art Bell:  
 Well,
@@ -233,13 +233,13 @@ It appears to be the case.
 Yeah,
 
 [00:31:09] Jerry Pournelle:  
-And again, that-that you know, you got me on the exact numbers, but we we orbit the center of the galaxy with a period in the millions of years, and some parts of where we go appear to be richer with with with debris out there and so forth and others,
+And again, that-that you know, you got me on the exact numbers, but we orbit the center of the galaxy with a period in the millions of years, and some parts of where we go appear to be richer with with with debris out there and so forth and others,
 
 [00:31:32] Art Bell:  
 The premise of your book that an amateur astronomer discovered Lucifer's Hammer. That is, in fact, it seems like the way comets are
 
 [00:31:43] Jerry Pournelle:  
-Discovered. Yeah, because professional astronomers spend most of their time looking with great big telescopes at very far away objects. There are a few observatories like the Lowell that that spend a lot of time looking for for smaller objects and solar system stuff. But most professional astronomers aren't interested in anything that's under a billion light years away nowadays.
+Discovered. Yeah, because professional astronomers spend most of their time looking with great big telescopes at very far away objects. There are a few observatories like the Lowell that that spend a lot of time looking for smaller objects and solar system stuff. But most professional astronomers aren't interested in anything that's under a billion light years away nowadays.
 
 [00:32:04] Art Bell:  
 Great, great, and and how much do you think our military is actually doing in terms of having some sort of radar that could see? Not
@@ -275,13 +275,13 @@ Hearings, and you know the the the yeah. Well, yeah. By the way, I'm supposed to
 Oh, I want you to push
 
 [00:33:29] Jerry Pournelle:  
-Book now. Higher education by Charles Sheffield and Jerry Pournelle, which is a Jupiter's books book series from Tor Books, the imprint Jupiter belongs to to to Charlie Sheffield and me.
+Book now. Higher education by Charles Sheffield and Jerry Pournelle, which is a Jupiter's books book series from Tor Books, the imprint Jupiter belongs to Charlie Sheffield and me.
 
 [00:33:43] Art Bell:  
 Higher education.
 
 [00:33:44] Jerry Pournelle:  
-Higher education. It's a a young adult book, and it got tremendously good review in booklist just this week. So we're we're quite proud of that.
+Higher education. It's a young adult book, and it got tremendously good review in booklist just this week. So we're we're quite proud of that.
 
 [00:33:54] Art Bell:  
 So they can get it in major bookstores.
@@ -407,7 +407,7 @@ One night, the question was this: If you assume that the galaxy consists of a hu
 So where are they? Yes.
 
 [00:37:25] Jerry Pournelle:  
-Why have the aliens not got here? And the the problem is that on any set of rational assumptions, if there is extraterrestrial life out there, they should have been here already.
+Why have the aliens not got here? And the problem is that on any set of rational assumptions, if there is extraterrestrial life out there, they should have been here already.
 
 [00:37:40] Art Bell:  
 Perhaps they have been.
@@ -428,7 +428,7 @@ Yeah, that and that's kind of Bob Basard's argument. That's one problem. Another
 Right.
 
 [00:38:42] Jerry Pournelle:  
-So why haven't they? So if they got here and they haven't walked up, you know, landed on the the White House lawn or in the UN Plaza, then it's because they don't want us to know it, and so there's no reason why you would ever see them. And I got thinking about that and realized that Isaac was at Boston University and not there for very long. Was mostly a writer. He never been around, let let's say, out in Pasadena on the night after final exams at Caltech, has he?
+So why haven't they? So if they got here and they haven't walked up, you know, landed on the White House lawn or in the UN Plaza, then it's because they don't want us to know it, and so there's no reason why you would ever see them. And I got thinking about that and realized that Isaac was at Boston University and not there for very long. Was mostly a writer. He never been around, let let's say, out in Pasadena on the night after final exams at Caltech, has he?
 
 [00:39:13] Jerry Pournelle:  
 So I got to thinking. Suppose that the reason that they don't want us to know about him is because they're a bunch of professors of anthropology and they're, you know, they're examining us, right?
