@@ -3371,7 +3371,7 @@ I'm not at all. No, I think normal is a huge variable because all of it. We're n
 Yes.
 
 [02:44:57] Pamela Reynolds:  
-And it's our responsibility to fill that thing that we were here for, and it's not God didn't take a cookie cutter we made us, and there's got to be a reason for that. There has to be.
+And it's our responsibility to fill that thing that we were here for, and it's not God didn't take a cookie cutter when he made us, and there's got to be a reason for that. There has to be.
 
 [02:45:10] Art Bell:  
 That's pretty comforting. This whole thing, this entire program, has been really comforting to do it with you, Pam. And I have a feeling a lot of other people will feel the same way when your book comes out. You know, most people won't come on the air with this sort of thing until they actually are in the business of promoting their book. So when your book does come out, you be really sure and call me, get hold of me, and I will have you back on the air. Would you do that?
