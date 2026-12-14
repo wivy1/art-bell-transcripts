@@ -2795,10 +2795,10 @@ Hi, Art.
 Yes.
 
 [02:45:35] Caller 18:  
-I can't believe I'm talking
+I can't believe I'm talking to you.
 
 [02:45:36] Art Bell:  
-To you. Well, you are. Where are you?
+Well, you are. Where are you?
 
 [02:45:38] Caller 18:  
 In San Diego.
@@ -2807,10 +2807,10 @@ In San Diego.
 Okay.
 
 [02:45:39] Caller 18:  
-First time caller line. K F M
+First time caller line.
 
-[02:45:41] Art Bell:  
-B.
+[02:45:40] Art Bell:  
+K F M B.
 
 [02:45:42] Caller 18:  
 Yes. Yes. About the sleep paralysis.
