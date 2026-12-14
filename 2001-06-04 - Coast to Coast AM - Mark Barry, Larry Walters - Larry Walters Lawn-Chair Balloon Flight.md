@@ -348,7 +348,13 @@ Yeah.
 Are you in clear sky?
 
 [00:21:30] Larry Walters:  
-I'm in clear blue skies. You can see perfectly. Everything's clear. Okay, everything's clear, over.
+I'm in clear blue skies.
+
+[00:21:33] Carol:  
+You can see perfectly. Everything's clear. Okay,
+
+[00:21:36] Larry Walters:  
+Everything's clear, over.
 
 [00:21:37] Carol:  
 Are you heading towards the ocean still, or I have a guy you having any better wind?
