@@ -1473,7 +1473,7 @@ I believe this is the only warfare that this country has to be alarmed of today.
 [02:11:57] Art Bell:  
 I appreciate your call, sir. Thank you, and that's why I thought this was a very important program. First-time caller line, you're on the air. Hello. No, I think we just missed somebody. Sorry about that. East of the Rockies, you're on the air.
 
-[02:12:14] Caller 26:  
+[02:12:14] Caller 26 (Ed):  
 Hi. Hi, how's it going? Fine. I have a question for you. Sure. Actually, a couple quick ones. This is Ed from Rocky again. Yes. I'm wondering, how you like that Super Bowl? I loved it. Packers really took care of business, didn't they? Yes. Okay. yeah, I was wondering if you do that Chupacabra voice.
 
 [02:12:36] Art Bell:  
