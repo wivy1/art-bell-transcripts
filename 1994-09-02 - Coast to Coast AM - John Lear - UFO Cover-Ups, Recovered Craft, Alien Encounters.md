@@ -2456,7 +2456,7 @@ Everett, all right, John.
 When I get my time machine, I'll come and pick you up.
 
 [02:36:56] Art Bell:  
-Do you think, John, in your life that you will do that?
+I'll take a ride. Do you think, John, in your life that you will do that?
 
 [02:37:00] John Lear:  
 No.
@@ -2566,10 +2566,16 @@ No, I don't think you can go faster than the speed of light in a linear directio
 All right. On the toll-free line, you're on the air with John Lear. Good morning.
 
 [02:43:16] Caller 32 (Susan):  
-Oh, good morning. All right. Good morning, John. You know, listening to you today, I'm Susan from Moscow Mills, and
+Oh, good morning, Art. Good morning, John. You know, listening to you today, I'm Susan from Moscow Mills, and
 
 [02:43:22] Art Bell:  
-Moscow Mills, where I don't Missouri. All right.
+Moscow Mills, where? Idaho.
+
+[02:43:24] Caller 32 (Susan):  
+Missouri.
+
+[02:43:25] Art Bell:  
+Missouri. All right.
 
 [02:43:26] Caller 32 (Susan):  
 KSD.
