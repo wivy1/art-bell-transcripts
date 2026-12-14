@@ -968,10 +968,10 @@ All right.
 [01:18:00] Caller 1:  
 Yeah, it's about symmetrical objects, and he's seen.
 
-[01:18:04] Unknown Speaker 3:  
+[01:18:04] Unknown Speaker 2:  
 Mm-hmm.
 
-[01:18:05] Unknown Speaker 4:  
+[01:18:05] Unknown Speaker 3:  
 Mm-hmm.
 
 [01:18:05] Caller 1:  
@@ -1340,7 +1340,7 @@ That is correct.
 [01:42:08] Caller 6:  
 Who believes that a cycle of civilization is coming to a close.
 
-[01:42:13] Unknown Speaker 5:  
+[01:42:13] Unknown Speaker 4:  
 Mm-hmm.
 
 [01:42:14] Caller 6:  
@@ -1408,7 +1408,7 @@ Yes.
 [01:44:25] Caller 7 (Jack):  
 I have. I'm wondering if your familiarity with an author by the name of Brant B R A N D T Kyle from Berkeley, California, published The War in Heaven, 1989, Stone Press called SR Press. He, like yourself, has a - an attention toward - addresses the importance of attention and manifestation and how it empowers the manifestation.
 
-[01:44:47] Unknown Speaker 6:  
+[01:44:47] Unknown Speaker 5:  
 Mm-hmm.
 
 [01:44:48] Caller 7 (Jack):  

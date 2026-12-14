@@ -994,7 +994,7 @@ What DNA does is encodes for certain proteins that have specific biological effe
 [01:52:09] Jim Metzner:  
 Professor Robbins's technique would raise the level of these proteins in arthritic joints by inserting DNA that continuously produces the proteins, thus eliminating the need for drug therapy. Pulse of the Planet is presented by DuPont to recognize the role of research and technology in our daily lives,
 
-[01:52:35] Unknown Speaker 5:  
+[01:52:35] Unknown Speaker 4:  
 Mike and Diane were living the American dream, enjoying family life until unexpectedly Diane died. Since she had paid Social Security, her children now get monthly benefits. While nothing can replace their mother, Social Security can help replace her income. To find out more about how Social Security is helping three million kids pursue their dreams, call one eight hundred seven seven two one two one three. Ask for the booklet Basic Facts about Social Security for the times that count. Count on Social Security.
 
 [01:53:09] Robert Morning Sky:  
@@ -1159,7 +1159,7 @@ And perhaps at some point, the only way that we can understand peace or wisdom o
 [02:04:30] Art Bell:  
 Well, the taste is certainly strong in my mouth. Hold on, just one moment, Robert Morning Sky. We are honored to have him as a guest, a Native American of the Hopi Nation. We'll take more calls in a moment. Many…
 
-[02:04:46] Unknown Speaker 6:  
+[02:04:46] Unknown Speaker 5:  
 Here's the Talk 102 forecast for Central Illinois. Partly…
 
 [02:04:50] Art Bell:  

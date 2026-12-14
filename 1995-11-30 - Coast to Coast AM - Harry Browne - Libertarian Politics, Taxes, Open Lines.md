@@ -484,7 +484,7 @@ Fortunately, it occurred right at a break point. We're at the bottom of the hour
 [01:00:50] Ross Mitchell:  
 You're listening to Art Bell somewhere in time on Premiere Radio Networks. Tonight, an encore presentation of Coast to Coast AM from November 30th,
 
-[01:01:48] Unknown Speaker 8:  
+[01:01:48] Unknown Speaker 1:  
 Oh.
 
 [01:02:22] Ross Mitchell:  
@@ -901,7 +901,7 @@ All right, Harry, hold it right there. You are listening to the Libertarian Way,
 [01:41:53] Ross Mitchell:  
 You're listening to Art Bell, somewhere in time on Premier Radio Networks tonight, an encore presentation of Coast to Coast AM from November 30th,
 
-[01:42:21] Unknown Speaker 20:  
+[01:42:21] Unknown Speaker 2:  
 Don't you think, Romeo? Banged up hard in the big city. It takes a long way home. Takes a long way home. You're the ghost of the neighborhood. Why should you care if I'm being good? It takes
 
 [01:43:23] Art Bell:  
@@ -1168,7 +1168,7 @@ Good night.
 [02:03:31] Ross Mitchell:  
 You're listening to Art Bell somewhere in time tonight, featuring a replay of Coast to Coast AM from November 30th,
 
-[02:04:13] Unknown Speaker 7:  
+[02:04:13] Unknown Speaker 3:  
 Oh.
 
 [02:04:58] Ross Mitchell:  
@@ -1494,7 +1494,7 @@ The scam of evolutionism.
 [02:25:07] Art Bell:  
 The scam of evolutionism. All right, sir. You see, my view is there is not necessarily a conflict between those who believe in evolution and those who believe in creation. And why is it so hard to imagine the hand of God began the process and continues the process of creation?
 
-[02:26:10] Unknown Speaker 32:  
+[02:26:10] Unknown Speaker 4:  
 Midnight at the Oasis.
 
 [02:27:11] Art Bell:  

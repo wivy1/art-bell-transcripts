@@ -838,7 +838,7 @@ Field strength readings and
 [01:00:58] Art Bell:  
 Oh
 
-[01:00:58] Unknown Speaker 2:  
+[01:00:58] Unknown Speaker 1:  
 Yeah,
 
 [01:00:59] Caller 10:  
@@ -1470,7 +1470,7 @@ Okay, well it's simple. They, they are seeking permission, congressionally, to b
 [01:42:23] Caller 16 (Mark):  
 Are you sure this isn't the KGB? We're, we're moving so close to such a socialist society. It's pathetic.
 
-[01:42:32] Unknown Speaker 4:  
+[01:42:32] Unknown Speaker 2:  
 Huh.
 
 [01:42:33] Caller 16 (Mark):  
@@ -1845,7 +1845,7 @@ KCMO.
 [01:57:03] Caller 20:  
 Yes.
 
-[01:57:04] Unknown Speaker 6:  
+[01:57:04] Unknown Speaker 3:  
 Huh.
 
 [01:57:05] Caller 20:  
@@ -1884,7 +1884,7 @@ No, I'm not.
 [01:57:44] Art Bell:  
 Well, in that case, you need to call the phone company and, and tell them you have hum.
 
-[01:57:51] Unknown Speaker 7:  
+[01:57:51] Unknown Speaker 4:  
 Hum.
 
 [01:57:52] Art Bell:  
@@ -2079,7 +2079,7 @@ The matsut... excuse me?
 [02:04:41] Caller 23:  
 Matsutake. It is mainly consumed by the Japanese, and I'm just so glad I got a hold of you to put this forum out there because a lot of people don't understand this. It's a multi-million-dollar business, and it's all virtually underground.
 
-[02:05:00] Unknown Speaker 8:  
+[02:05:00] Unknown Speaker 5:  
 Yep.
 
 [02:05:01] Caller 23:  
@@ -2100,7 +2100,7 @@ It's discouraging, and it's just... it doesn't need to be. But the federal gover
 [02:06:02] Art Bell:  
 Well, that might be a little unfair. I, I doubt that they would condone the shooting of anybody.
 
-[02:06:08] Unknown Speaker 9:  
+[02:06:08] Unknown Speaker 6:  
 Absolutely,
 
 [02:06:09] Caller 23:  

@@ -736,7 +736,7 @@ Sure.
 [00:55:38] Steven Schiff:  
 And is it possible that that either all these vehicles coming at the building at one time, or the ensuing panic? I'm trying to I'm trying to picture what it must have been like inside the building, even if some members inside fired shots at the first vehicle. I think that's a possibility. It doesn't mean everybody inside was was armed and ready to start shooting.
 
-[00:56:01] Unknown Speaker 2:  
+[00:56:01] Unknown Speaker 1:  
 Right.
 
 [00:56:02] Steven Schiff:  
@@ -1243,7 +1243,7 @@ Yes, I'm calling to say that your your format is getting too plain. In my region
 [01:55:10] Art Bell:  
 Well, it's a different thing every night, sir. And
 
-[01:55:13] Unknown Speaker 6:  
+[01:55:13] Unknown Speaker 2:  
 Well,
 
 [01:55:13] Caller 7:  
@@ -1383,7 +1383,7 @@ Yes, ma'am.
 [01:59:17] Caller 9 (Susan):  
 Oh, want to talk about The Celestine Prophecy? Talking about things and coincidental things. That's a little more than a gut feeling. Just, just real quick here too. How, how is your cat doing? Is, is he adjusting any better?
 
-[01:59:30] Unknown Speaker 8:  
+[01:59:30] Unknown Speaker 3:  
 Oh.
 
 [01:59:31] Caller 9 (Susan):  
@@ -1705,7 +1705,7 @@ It is.
 [02:16:29] Caller 13 (Doc Democrat):  
 So-
 
-[02:16:29] Unknown Speaker 11:  
+[02:16:29] Unknown Speaker 4:  
 To you people.
 
 [02:16:30] Caller 14 (Peter):  
@@ -2867,7 +2867,7 @@ This is Mike. I'm calling from St. Louis.
 [03:23:11] Art Bell:  
 Yes, Mike.
 
-[03:23:11] Unknown Speaker 12:  
+[03:23:11] Unknown Speaker 5:  
 Huh.
 
 [03:23:12] Caller 35 (Mike):  

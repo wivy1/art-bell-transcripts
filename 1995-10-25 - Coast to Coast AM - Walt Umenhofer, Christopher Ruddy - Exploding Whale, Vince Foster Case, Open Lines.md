@@ -756,10 +756,10 @@ Take care, partner.
 [00:43:14] Walt Umenhofer:  
 See you later.
 
-[00:43:15] Unknown Speaker 4:  
+[00:43:15] Unknown Speaker 1:  
 What
 
-[00:43:47] Unknown Speaker 5:  
+[00:43:47] Unknown Speaker 2:  
 Kind
 
 [00:44:29] Art Bell:  
@@ -1523,7 +1523,7 @@ Yeah.
 [02:02:47] Caller 16 (Diane):  
 It seems to me, and you know, you mentioned Watergate as the beginning of the graft and corruption, but I think it goes back to Chappaquiddick. Money and power seem to be able to buy a man out of any, or a woman out of any kind of horrific act they want to perform. I heard another one coming back from my second home in Oregon today. I was driving back to California, and I never listened to Tom Leykis, but it came on and it was an interesting topic.
 
-[02:03:16] Unknown Speaker 10:  
+[02:03:16] Unknown Speaker 3:  
 Mm-hmm.
 
 [02:03:17] Caller 16 (Diane):  
@@ -1951,7 +1951,7 @@ Yes.
 [02:28:26] Caller 22 (Kiwi):  
 I just find it very very difficult to believe that if God were delivering a message, whether Peter, Dan Rather, or or Moses, or whoever it may be, that He wouldn't deliver it unto like all the people, because cap or even Catholics or Christians say that you need to be saved. All
 
-[02:28:44] Unknown Speaker 18:  
+[02:28:44] Unknown Speaker 4:  
 Right,
 
 [02:28:44] Art Bell:  
@@ -2011,7 +2011,7 @@ Then you will get one.
 [02:30:26] Caller 23 (Elwood):  
 And so we haven't received anything quite. We haven't received.
 
-[02:30:29] Unknown Speaker 19:  
+[02:30:29] Unknown Speaker 5:  
 Okay,
 
 [02:30:30] Art Bell:  
@@ -2167,7 +2167,7 @@ Well, I don't know yet because I don't know enough about Powell.
 [02:50:58] Caller 25 (Bob):  
 Well, Powell came out of New York University before he went to the point.
 
-[02:51:02] Unknown Speaker 23:  
+[02:51:02] Unknown Speaker 6:  
 All
 
 [02:51:03] Art Bell:  

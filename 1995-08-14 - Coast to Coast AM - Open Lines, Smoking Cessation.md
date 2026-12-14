@@ -441,7 +441,7 @@ It went into- it went into this other guy's called the light of day or day
 [00:39:29] Art Bell:  
 Light. Light of day, daylight, you know, whatever it is. Yeah.
 
-[00:39:32] Unknown Speaker 2:  
+[00:39:32] Unknown Speaker 1:  
 Unfortunately.
 
 [00:39:34] Art Bell:  
@@ -1944,7 +1944,7 @@ I bet you are.
 [01:54:31] Caller 30 (Chuck):  
 Oh man, I'll tell you, it's ridiculous. You know, we've got this judge here, the federal judge, that has just bent over backwards for her team of ACLU feminist lawyers.
 
-[01:54:41] Unknown Speaker 5:  
+[01:54:41] Unknown Speaker 2:  
 Okay.
 
 [01:54:41] Caller 30 (Chuck):  
@@ -2463,7 +2463,7 @@ You're talking about American natives?
 [02:18:01] Caller 36:  
 Yes.
 
-[02:18:01] Unknown Speaker 7:  
+[02:18:01] Unknown Speaker 3:  
 Huh.
 
 [02:18:02] Caller 36:  
@@ -2676,7 +2676,7 @@ Figured you wanted to hear that one.
 [02:26:06] Art Bell:  
 Yeah, I'm glad you told it. Thank you.
 
-[02:26:09] Unknown Speaker 8:  
+[02:26:09] Unknown Speaker 4:  
 Oh,
 
 [02:26:12] Art Bell:  
@@ -2757,7 +2757,7 @@ Okay.
 [02:28:22] Art Bell:  
 Take care. I'll never forget that. That- that literally is how they did it.
 
-[02:28:26] Unknown Speaker 9:  
+[02:28:26] Unknown Speaker 5:  
 Maybe
 
 [02:28:29] Art Bell:  
@@ -2775,7 +2775,7 @@ I was going to call you on Dreamland.
 [02:28:56] Caller 40 (Bill):  
 Huh. And there is something big that moves across the sky from east to west. Mm hmm. And at first, I thought, well, maybe it's a meteorite or something.
 
-[02:29:10] Unknown Speaker 10:  
+[02:29:10] Unknown Speaker 6:  
 Oh.
 
 [02:29:11] Caller 40 (Bill):  
@@ -2790,7 +2790,7 @@ Yeah.
 [02:29:28] Art Bell:  
 All right, good. Because I've got a fax here that will interest you from Tacoma, David in Tacoma, about UFOs. Tell you all about it in a moment.
 
-[02:29:59] Unknown Speaker 11:  
+[02:29:59] Unknown Speaker 7:  
 Ah.
 
 [02:31:01] Art Bell:  

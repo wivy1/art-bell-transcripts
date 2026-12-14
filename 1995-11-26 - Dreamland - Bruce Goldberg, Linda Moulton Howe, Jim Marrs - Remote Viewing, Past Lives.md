@@ -947,7 +947,7 @@ Yes, just
 [01:13:44] Art Bell:  
 As electronics, it just as physics and just as a medicine. Yes, but I was relating the possibility false memory syndrome into it or the injection. We're going to have to hold this until we get back. It's very interesting path to follow, as a matter of fact. Doctor Bruce Goldberg is my guest, and I presume most of you, except the ladies, call attention. You don't like him. We'll be back in a moment with Dreamland. I'm Art Bell. Stay right there.
 
-[01:14:05] Unknown Speaker 10:  
+[01:14:05] Unknown Speaker 9:  
 Radio that
 
 [01:14:09] Ross Mitchell:  
@@ -1180,7 +1180,7 @@ I've heard a great deal about it. All right, thank you very much. Yes, I have he
 [01:34:15] Unknown Speaker 3:  
 The coast a with our step
 
-[01:34:17] Unknown Speaker 11:  
+[01:34:17] Unknown Speaker 10:  
 And our bed. Okay, here
 
 [01:34:19] Art Bell:  
@@ -1311,16 +1311,16 @@ Well. Also, don't forget, social sciences as in behavioral sciences are really n
 [01:46:33] Art Bell:  
 All right, doctor. Hold on, we'll be right back to you. Doctor Bruce Goldberg is my guest.
 
-[01:46:38] Unknown Speaker 13:  
+[01:46:38] Unknown Speaker 11:  
 We
 
-[01:46:38] Unknown Speaker 14:  
+[01:46:38] Unknown Speaker 12:  
 Are. And
 
 [01:46:38] Art Bell:  
 Another number for you is Doctor Goldberg's. His tapes, his information, all the rest of it. One eight hundred Karma for you. That's an easy number to remember, right, doctor? One eight hundred.
 
-[01:46:48] Unknown Speaker 15:  
+[01:46:48] Unknown Speaker 13:  
 He
 
 [01:46:48] Bruce Goldberg:  

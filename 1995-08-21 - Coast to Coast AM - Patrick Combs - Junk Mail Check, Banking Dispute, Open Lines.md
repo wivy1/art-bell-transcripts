@@ -1106,10 +1106,10 @@ Yes.
 [01:26:35] Art Bell:  
 Good. Stay right there. We've got a newscast to do. Relax, and we'll come back to you after that. A tenth of a millionaire, maybe.
 
-[01:26:59] Unknown Speaker 7:  
+[01:26:59] Unknown Speaker 4:  
 And I think I like it. Oh
 
-[01:27:43] Unknown Speaker 8:  
+[01:27:43] Unknown Speaker 5:  
 Yeah.
 
 [01:28:17] Art Bell:  
@@ -1344,19 +1344,19 @@ Well, but wait, he asked for a letter. That seems reasonable. And he asked to ge
 [01:45:00] Caller 12 (Greg):  
 I understand, but the reasonability of it is not the issue. The issue is who really legally-I'm, you know, what I'm saying-morally. No, you're confused yourself
 
-[01:45:10] Unknown Speaker 9:  
+[01:45:10] Unknown Speaker 6:  
 Over whether you're asking yourself a legal question or a moral question.
 
 [01:45:13] Caller 12 (Greg):  
 Morally is precedes everything else. Otherwise, you're into situational ethics.
 
-[01:45:18] Unknown Speaker 9:  
+[01:45:18] Unknown Speaker 6:  
 Then, then you get.
 
 [01:45:19] Caller 12 (Greg):  
 And if the tide was turned, and it was, and it was off your back, and you were losing ninety-five thousand dollars.
 
-[01:45:24] Unknown Speaker 9:  
+[01:45:24] Unknown Speaker 6:  
 Then, sir, do you get do you get upset about the fact that the law does not conform to your morals? Because I do.
 
 [01:45:31] Caller 12 (Greg):  
@@ -1603,7 +1603,7 @@ Yes.
 [01:57:38] Caller 16 (Lori):  
 I have a problem with legally and morally. Morally, that money's not his, and and even if he's trying to teach him a lesson, it's not his money to get to teach him that lesson. I think that that's what's wrong with society now. We're going downhill because legally is a lot lower than morally.
 
-[01:57:59] Unknown Speaker 12:  
+[01:57:59] Unknown Speaker 7:  
 Agreed.
 
 [01:58:00] Caller 16 (Lori):  
@@ -1684,7 +1684,7 @@ Do you think a teller actually processed this, or do you think it may have been 
 [02:02:48] Patrick Combs:  
 I have no idea. That's an interesting question.
 
-[02:02:52] Unknown Speaker 15:  
+[02:02:52] Unknown Speaker 8:  
 And if it is, I bet they're looking real hard at the software now. Mm-hmm.
 
 [02:02:58] Art Bell:  
@@ -1768,7 +1768,7 @@ By a lawyer or two. All very interesting. You're just one of those people who ha
 [02:08:03] Patrick Combs:  
 Art, my book is called Major in Success. It it's about being successful in your career and in your life. And the highest compliment that I that I keep receiving since it's been published is people write to me every week about my book, and what they say is, I read the whole thing cover to cover without putting it down. It's the first book I've ever done that on. And you know, when I published that book, I fully expected that it might fall into the category that all books do, which 90% of books aren't read.
 
-[02:08:30] Unknown Speaker 17:  
+[02:08:30] Unknown Speaker 9:  
 Right.
 
 [02:08:31] Patrick Combs:  
@@ -1801,7 +1801,7 @@ I, Art, I absolutely would.
 [02:10:27] Art Bell:  
 All right. Thank you so much. Take care of my friend, and say hi to Mr. Markham if you should happen to run into him now or in another life. We'll be back.
 
-[02:11:26] Unknown Speaker 18:  
+[02:11:26] Unknown Speaker 10:  
 You're
 
 [02:12:10] Art Bell:  
@@ -2301,7 +2301,7 @@ So, like, could I boost its power in any way?
 [02:32:35] Art Bell:  
 Now, see, depend depend on you to ask a question that I can't deal with. All right, so I don't want to answer.
 
-[02:32:40] Unknown Speaker 21:  
+[02:32:40] Unknown Speaker 11:  
 Oh,
 
 [02:32:41] Caller 25:  
@@ -2559,7 +2559,7 @@ Art Bell at aol dot com. That's my email address.
 [02:46:10] Caller 29 (Milton):  
 Okay, but like I was saying, you know, if the machine reads all the MICR line down at the bottom, does any check you'll be able to see it.
 
-[02:46:20] Unknown Speaker 25:  
+[02:46:20] Unknown Speaker 12:  
 Well,
 
 [02:46:21] Art Bell:  
@@ -2652,7 +2652,7 @@ East of the Rockies, you're on the air. Good morning. Hello there. Goodbye. On t
 [02:49:59] Caller 31:  
 Hi, Art. I'm calling from Fairbanks, where we get your first two hours last.
 
-[02:50:04] Unknown Speaker 26:  
+[02:50:04] Unknown Speaker 13:  
 Nice.
 
 [02:50:04] Caller 31:  

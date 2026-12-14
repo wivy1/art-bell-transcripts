@@ -906,7 +906,7 @@ This is Porter in
 [01:36:11] Art Bell:  
 Wyoming.
 
-[01:36:12] Unknown Speaker 3:  
+[01:36:12] Unknown Speaker 1:  
 Wyoming.
 
 [01:36:13] Caller 17 (Porter):  
@@ -1283,7 +1283,7 @@ Yeah, exciting.
 [02:05:38] Art Bell:  
 That's right. You never know what you're going to get.
 
-[02:05:41] Unknown Speaker 4:  
+[02:05:41] Unknown Speaker 2:  
 Yeah.
 
 [02:05:41] Caller 23:  
@@ -1936,7 +1936,7 @@ Yeah, well, look, I'm with you. I'm staying with 3.11 in until I get a lot of ca
 [02:31:52] Caller 34:  
 For multitasking, it would make sense from a user's point. But you know, if you're offering something to somebody, then you know, you I don't know. Like you said, if it's not broken, why mess with it? Like if the car engine's dirty, why clean it?
 
-[02:32:06] Unknown Speaker 5:  
+[02:32:06] Unknown Speaker 3:  
 Yeah,
 
 [02:32:07] Art Bell:  
@@ -1966,7 +1966,7 @@ Thanks for talking there.
 [02:32:40] Art Bell:  
 You bet. I feel we feel exactly the same way, sir. We're both chicken. I'll be right back.
 
-[02:33:14] Unknown Speaker 6:  
+[02:33:14] Unknown Speaker 4:  
 So you think you-
 
 [02:34:32] Art Bell:  
@@ -2299,7 +2299,7 @@ Yes.
 [02:45:49] Caller 39 (Douglas):  
 Yes, that's going to go bye-bye because of the fact that we use a different file system now with the long file names, which those softwares aren't aware of. There's that growing pain for everyone.
 
-[02:45:59] Unknown Speaker 9:  
+[02:45:59] Unknown Speaker 5:  
 There.
 
 [02:45:59] Art Bell:  
@@ -2362,7 +2362,7 @@ Ah, I just wanted to make a note on your. You had talked about the brain, people
 [02:49:18] Art Bell:  
 Yes.
 
-[02:49:19] Unknown Speaker 10:  
+[02:49:19] Unknown Speaker 6:  
 Yes.
 
 [02:49:19] Caller 40 (Chris):  
@@ -2488,7 +2488,7 @@ Right. All right. All I want to tell you about.
 [02:53:40] Art Bell:  
 Well, listen. How's New Orleans?
 
-[02:53:42] Unknown Speaker 11:  
+[02:53:42] Unknown Speaker 7:  
 How
 
 [02:53:42] Caller 42 (Robert):  
@@ -2515,5 +2515,5 @@ Well, good night and God bless America.
 [02:54:12] Art Bell:  
 That was nice. God bless America. Certainly can use his help. Well, listen, another great night of talk radio. Tomorrow we'll learn more about Windows 95. As for me, I've got this CD. What should I do with it? See you tomorrow. Good night.
 
-[02:54:45] Unknown Speaker 12:  
+[02:54:45] Unknown Speaker 8:  
 USGS.
