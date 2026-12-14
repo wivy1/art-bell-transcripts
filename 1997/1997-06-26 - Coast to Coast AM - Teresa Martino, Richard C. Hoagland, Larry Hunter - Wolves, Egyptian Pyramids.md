@@ -1655,7 +1655,7 @@ Taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First t
 Once again, here I am, and we're going to get right down to it in a moment, folks. I promise. If I have to ring next, we're going to get down to it because I realize we've got just about a half hour here, and that's it. Before some of you will lose us,  All right, now back to Richard C. Hoagland and Larry Hunter. Larry's in L.A. Richard is in or near Manhattan. And gentlemen, we have got to get to it. That's it. We got to get to it now.
 
 [02:19:54] Richard C. Hoagland:  
-Okay. As you know, I have been involved in deep discussions with the Schor Expedition for the last couple of years. I know. The Schor Expedition connected ARE, given permission by Hawass to do some things, not do other things, and there have been several trips by shore and company geophysicists and filmmakers and a lot of other people who've gone over and who have done something, and the rest of us have been sitting here kind of cooling our heels, wondering when we would ever see what they got to do. Right. The tomb on several million dollars.
+Okay. As you know, I have been involved in deep discussions with the Schor Expedition for the last couple of years. I know. The Schor Expedition connected ARE, given permission by Hawass to do some things, not do other things, and there have been several trips by Schor and company geophysicists and filmmakers and a lot of other people who've gone over and who have done something, and the rest of us have been sitting here kind of cooling our heels, wondering when we would ever see what they got to do. Right. The tomb on several million dollars.
 
 [02:20:24] Art Bell:  
 Yeah, Schor has put a lot of money in.
@@ -1673,7 +1673,7 @@ That's right. Well, nothing seems to be making progress, and this has gone on fo
 So it's another case of Zahi doing what Zahi has done for years.
 
 [02:21:09] Richard C. Hoagland:  
-Yep. All right. Well, what happened in the last couple of months, Art, as you well know, because I included you in on the conversation from the beginning, is that a member of the Schor Expedition came to me, called me up, and said, and I'm going to use paraphrasing now. I basically am willing to turn state's evidence. I am so fed up with this insanity that Hawass is pulling, with the strangeness that's going on in Egypt, in the Antiquities Council, and at various other levels, and the stall tactic that I am willing to provide under certain conditions. All of the material and data and film and video from the shore expedition, provided you will arrange for a proper venue where all of the independent investigators get a chance to use this to advance the cause of openness and to break the wall of secrecy which Hawass has been masterminding for a long time.
+Yep. All right. Well, what happened in the last couple of months, Art, as you well know, because I included you in on the conversation from the beginning, is that a member of the Schor Expedition came to me, called me up, and said, and I'm going to use paraphrasing now. I basically am willing to turn state's evidence. I am so fed up with this insanity that Hawass is pulling, with the strangeness that's going on in Egypt, in the Antiquities Council, and at various other levels, and the stall tactic that I am willing to provide under certain conditions. All of the material and data and film and video from the Schor expedition, provided you will arrange for a proper venue where all of the independent investigators get a chance to use this to advance the cause of openness and to break the wall of secrecy which Hawass has been masterminding for a long time.
 
 [02:22:06] Art Bell:  
 All right. And what did we suspect was going on?
@@ -1694,7 +1694,7 @@ Very good. They put bars up over the entry into the secret room of which has bee
 All right, but we had information. I'm going to do this. If you're not Richard,
 
 [02:22:57] Richard C. Hoagland:  
-Well, one one of the pieces of information was there was video, and in tracking through with this source, when the video was shot, what the video was shot of, it became apparent to me that the shore people themselves had filmed and not realized they in the late fall of 1996 of a shaft or a tunnel attempting to reach this so-called ISIS chamber from above.
+Well, one one of the pieces of information was there was video, and in tracking through with this source, when the video was shot, what the video was shot of, it became apparent to me that the Schor people themselves had filmed and not realized they in the late fall of 1996 of a shaft or a tunnel attempting to reach this so-called ISIS chamber from above.
 
 [02:23:29] Art Bell:  
 In other words, coming from digging a tunnel from the king's chamber.
@@ -1724,7 +1724,7 @@ They were up there in April of ' 96 with film cameras as part of Schor's expedit
 That when Richard's doing his, I have mine, and when Richard's feeding me information, I'm seeing things that that I haven't revealed by the modern workers as to what he's really up to.
 
 [02:25:13] Richard C. Hoagland:  
-Okay, so the sequence is important because remember, according to Larry's guard, his source in December of ' 96, El Baz and company went in on October 20th, and the shore people reported that the digging didn't start until November, a few days later. So that's what got me very excited, and I've been attempting to get more of this video to verify it. I've now got some of it. I've actually been provided some of the shore video, and yes, there is something going on this existing video. There were
+Okay, so the sequence is important because remember, according to Larry's guard, his source in December of ' 96, El Baz and company went in on October 20th, and the Schor people reported that the digging didn't start until November, a few days later. So that's what got me very excited, and I've been attempting to get more of this video to verify it. I've now got some of it. I've actually been provided some of the Schor video, and yes, there is something going on this existing video. There were
 
 [02:25:52] Larry Hunter:  
 About the power cables running up.
@@ -1736,7 +1736,7 @@ Yeah, well, I'm about to.
 Well, please go ahead, Richard.
 
 [02:25:57] Richard C. Hoagland:  
-In February, when the shore people were there again, my source reported that a new wrinkle had been added. You can only get to this chamber above the King's chamber by a very rickety ladder, very long ladder that had been built. Two parts. You climb up at the end of there is a tunnel up there that was dug in what the 1600s, Larry, by Davison himself. That's why it's called the Davison Chamber. It's a hole. What our shore source reported was that there was a very thick power cable that had been added, running from the Grand Gallery up into this tunnel and disappearing in the direction over the King's Chamber, and it was hot to the touch.
+In February, when the Schor people were there again, my source reported that a new wrinkle had been added. You can only get to this chamber above the King's chamber by a very rickety ladder, very long ladder that had been built. Two parts. You climb up at the end of there is a tunnel up there that was dug in what the 1600s, Larry, by Davison himself. That's why it's called the Davison Chamber. It's a hole. What our Schor source reported was that there was a very thick power cable that had been added, running from the Grand Gallery up into this tunnel and disappearing in the direction over the King's Chamber, and it was hot to the touch.
 
 [02:26:41] Art Bell:  
 So they were using high current devices. They were digging. They were digging.
@@ -2000,7 +2000,7 @@ No, no, it's just demonstrating that we're not going to stop till we get it, and
 Oh look, anyway, you will send me. We've arranged. I gave you my personal address, and you're going to FedEx the pictures. In fact, even sending me a rock, and I'm going to scan those photographs and get them up. Will also receive them. So if we don't have the photographs, the proof up within hours, we'll have it up within a day.
 
 [02:45:08] Richard C. Hoagland:  
-Yep. Now let's fill in some of the interstitial glue here. This is a circumstantial case. It is built on independent observers, both from the shore expedition and our own representative in Larry and his really magnificent efforts. One of the things that Larry was able to do, in addition to the photographs of the rocks, of the power cable, of the ladder, of the signatures, of the surveillance TV camera turned to the wall, which of course is a big no no.
+Yep. Now let's fill in some of the interstitial glue here. This is a circumstantial case. It is built on independent observers, both from the Schor expedition and our own representative in Larry and his really magnificent efforts. One of the things that Larry was able to do, in addition to the photographs of the rocks, of the power cable, of the ladder, of the signatures, of the surveillance TV camera turned to the wall, which of course is a big no no.
 
 [02:45:36] Art Bell:  
 Of course.
