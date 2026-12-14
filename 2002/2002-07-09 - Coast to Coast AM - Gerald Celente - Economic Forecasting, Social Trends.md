@@ -751,7 +751,7 @@ Oh no, no. It was when when globalization really started to take hold. You see, 
 Please.
 
 [00:54:18] Gerald Celente:  
-We call it the five O's. The first one is overproduction. Worldwide, there's overproduction. I could get anything you could get made anyplace else, and then the second one is overcapacity. They've done it. I go now into a store, a Marshalls. I'll buy a Donna Karan shirt that has a fifty-eight dollar retail value that was made in Kazakhstan, and now it's selling for twelve dollars with that little red tag on it. Here's the difference. In the old days, when I was a kid, I used to hear no one has the skilled workforce of the American worker. Well, guess what? That's not true anymore. Number two is when I was a kid and coming from a large family of seven children. When you bought something inexpensive in the stores, it was cheap. It was made cheap. It looked cheap. Now you can buy good at a low price. The third O is overpopulation. If you start from whenever zero was and go to 1920, there were two billion people. Now we have six billion people. What that means with overpopulation is you have a nearly infinite supply of cheap labor, according to the World Bank, widely.
+We call it the five O's. The first one is overproduction. Worldwide, there's overproduction. I could get anything you could get made anyplace else, and then the second one is overcapacity. They've done it. I go now into a store, a Marshalls. I'll buy a Donna Karan shirt that has a $58 retail value that was made in Kazakhstan, and now it's selling for $12 with that little red tag on it. Here's the difference. In the old days, when I was a kid, I used to hear no one has the skilled workforce of the American worker. Well, guess what? That's not true anymore. Number two is when I was a kid and coming from a large family of seven children. When you bought something inexpensive in the stores, it was cheap. It was made cheap. It looked cheap. Now you can buy good at a low price. The third O is overpopulation. If you start from whenever zero was and go to 1920, there were two billion people. Now we have six billion people. What that means with overpopulation is you have a nearly infinite supply of cheap labor, according to the World Bank, widely.
 
 [00:55:27] Art Bell:  
 But you know, you know what you're saying. sounds kind of good in a way. I mean, if if we can continue to be the masters of information technology, and we can sort of continue to-I don't know how else to put it-rule the world more or less, then you know, goods are cheap and plenty, and that's a good thing, isn't it?
@@ -775,7 +775,7 @@ Well, in the sense that in the old days, when we had all of these high-paying bl
 Yeah.
 
 [00:56:49] Gerald Celente:  
-So then we stay with overpopulation. We have half the world, according to the World Bank, which is hardly a left-wing institution, earning living on two dollars a day.
+So then we stay with overpopulation. We have half the world, according to the World Bank, which is hardly a left-wing institution, earning living on $2 a day.
 
 [00:56:59] Art Bell:  
 Yeah.
@@ -1139,7 +1139,7 @@ There may well be, and we think that's where it's going to happen because I ment
 Yes,
 
 [01:29:31] Gerald Celente:  
-This is not a democracy that we're living in. We're living in a plutocracy. A plutocracy, by definition, is a government controlled by the wealthy, and that's not a radical statement. That's a fact. Right here in New York, we have Mayor Bloomberg. What did it cost him? Seventy-seven million dollars to run for mayor. We can't run for office of any national stature unless we're very rich or suck up to those who run us as their as their front man or woman, you know, kind of like the old days with the you know the cattle rancher putting up the mayor of the town.
+This is not a democracy that we're living in. We're living in a plutocracy. A plutocracy, by definition, is a government controlled by the wealthy, and that's not a radical statement. That's a fact. Right here in New York, we have Mayor Bloomberg. What did it cost him? $77 million to run for mayor. We can't run for office of any national stature unless we're very rich or suck up to those who run us as their as their front man or woman, you know, kind of like the old days with the you know the cattle rancher putting up the mayor of the town.
 
 [01:30:11] Art Bell:  
 So they're going to fight to get the country back,
@@ -1169,10 +1169,10 @@ I disagree with it because there was a time in this country when there was a siz
 That's true.
 
 [01:33:23] Gerald Celente:  
-And also, you know, in my my new book, in in What Zizi Gave Honeyboy, I point out that when I got married in nineteen seventy three, seventy yeah seventy three, my ex wife was earning ten thousand dollars a day. I had just gotten my master's. I didn't have a job. There was a recession that was starting. We lived in a beautiful three-room apartment on the Hudson River, we paid a hundred and fifteen dollars a month rent, and we saved money. And that's not ancient history.
+And also, you know, in my my new book, in in What Zizi Gave Honeyboy, I point out that when I got married in nineteen seventy three, seventy yeah seventy three, my ex wife was earning $10,000 a day. I had just gotten my master's. I didn't have a job. There was a recession that was starting. We lived in a beautiful three-room apartment on the Hudson River, we paid $115 a month rent, and we saved money. And that's not ancient history.
 
 [01:33:56] Art Bell:  
-Your ex-wife was making ten thousand dollars a day.
+Your ex-wife was making $10,000 a day.
 
 [01:33:59] Gerald Celente:  
 A year, I'm sorry, a year.
@@ -1189,10 +1189,10 @@ Yes, there's going to be. We think if it spins out of control, it could be a rei
 Oh my God!
 
 [01:34:49] Gerald Celente:  
-Yeah, because what you have are are basically noblemen, but they're now kings and queens and princes of commerce. It's the same thing. It's just different in the type of way they're making money and and the throne that they're sitting on. As I said, who makes a hundred million dollars, three hundred million dollars? You only make this money if you're robbing it and you have insider information. Give me a break. These people are not geniuses.
+Yeah, because what you have are are basically noblemen, but they're now kings and queens and princes of commerce. It's the same thing. It's just different in the type of way they're making money and and the throne that they're sitting on. As I said, who makes $100 million, $300 million? You only make this money if you're robbing it and you have insider information. Give me a break. These people are not geniuses.
 
 [01:35:19] Art Bell:  
-Well, yeah, you make a hundred million dollars if you have a whole lot of stock and you sell it just before the stock tanks.
+Well, yeah, you make $100 million if you have a whole lot of stock and you sell it just before the stock tanks.
 
 [01:35:25] Gerald Celente:  
 As I said, inside information.
@@ -1375,7 +1375,7 @@ Well, again, you know, this is old news to us. In Trends Two Thousand, we did a 
 So that will continue as the economy tanks, crime will get worse.
 
 [01:54:01] Gerald Celente:  
-Crime will get worse. The United States is spending. Back then, it was spending thirty-one billion dollars on prisons in ' 92. I mean, you know, so this is we call it, you know, the the prison industrial complex.
+Crime will get worse. The United States is spending. Back then, it was spending $31 billion on prisons in ' 92. I mean, you know, so this is we call it, you know, the the prison industrial complex.
 
 [01:54:15] Art Bell:  
 What about the war on drugs?
@@ -1399,7 +1399,7 @@ And but the point that I'm making, Art, is I started looking at the numbers on w
 Yes.
 
 [01:55:06] Gerald Celente:  
-And I think it's like three hundred four hundred fifty thousand people a year. They say it's costing us like three hundred billion dollars in medical costs.
+And I think it's like three hundred four hundred fifty thousand people a year. They say it's costing us like $300 billion in medical costs.
 
 [01:55:15] Art Bell:  
 Yeah.
@@ -1411,7 +1411,7 @@ Yet the prisons are filled with you know people selling marijuana, and you know 
 I do. I do. I do. The the power structure in America regards drugs with with some reason as anti productive, anti capitalistic, anti productive. In other words, get high, get lazy, don't go out, get a job, sit back, contemplate the nature of the world or your navel or whatever. But that's that's not productive. Ultimately, that's not good for America. That's not good for the way our economy works if people get high and lazy. And that's why we have laws against it. What do you think? Is that true?
 
 [01:56:11] Gerald Celente:  
-Look, it may well be. You know, it may well be, but you know, we're talking about you know prisons, and we're talking about what's going on in society, and what we have is then you could throw in on alcohol on top of that one. You have that's killing 150,000 people a year, and it's costing an estimated 150 billion dollars annually.
+Look, it may well be. You know, it may well be, but you know, we're talking about you know prisons, and we're talking about what's going on in society, and what we have is then you could throw in on alcohol on top of that one. You have that's killing 150,000 people a year, and it's costing an estimated $150 billion annually.
 
 [01:56:34] Art Bell:  
 Well, I just think generally drugs are viewed as anti-capitalistic.
@@ -2125,7 +2125,7 @@ I know. I have too.
 So those are the first people, the first casualties, and you're talking about you're really talking about the great middle class here.
 
 [02:47:35] Gerald Celente:  
-That's right. Do you know what they call the? Do you know what they call the poverty level in this country for a family of three? I think it's like fifteen thousand three hundred dollars. Who came up with that number?
+That's right. Do you know what they call the? Do you know what they call the poverty level in this country for a family of three? I think it's like $15,300. Who came up with that number?
 
 [02:47:44] Art Bell:  
 I don't know.
