@@ -913,7 +913,7 @@ Charleston, South Carolina.
 Okay, go ahead.
 
 [01:15:05] Caller 7 (Jack):  
-And I want to ask Mr. Winters about something I saw on the Sightings television program a while ago. It was videotapes taken, I think, in the late ' 80s at an air show in Mexico City, and it was different angles of one craft taking for like different distances from Mexico City during an air show. And I was wondering if those could be Pleiadian beings, if you're familiar with that.
+And I want to ask Mr. Winters about something I saw on the Sightings television program a while ago. It was videotapes taken, I think, in the late '80s at an air show in Mexico City, and it was different angles of one craft taking for like different distances from Mexico City during an air show. And I was wondering if those could be Pleiadian beings, if you're familiar with that.
 
 [01:15:33] Art Bell:  
 All right, that is a very good question. There have been a lot of Mexico sightings, Randolph. Many, many, many, many. And I presume you've seen some of the photos. Are they Pleiadian craft?

@@ -297,7 +297,7 @@ And the last report came January 21 when a resident of the Rock Creek area calle
 
 This is absolutely another example of exactly the same kind of phenomenon happening in a concentrated period of time: green fireballs, black helicopters, animal mutilations in the San Luis Valley, law enforcement going out after things that aren't there. That happened also in 1967, and the green fireballs were what Lincoln LaPaz, a scientist in the '40s to the '50s, was assigned to study in a project that has now come out in public as being called Project Green.
 
-So, whether something now in '94 is reoccurring that happened in the ' 40s, we don't know yet. But the same kind of phenomena is now being reported, and I, I will try to keep up on this story because I think it's really quite significant.
+So, whether something now in '94 is reoccurring that happened in the '40s, we don't know yet. But the same kind of phenomena is now being reported, and I, I will try to keep up on this story because I think it's really quite significant.
 
 [00:26:25] Art Bell:  
 It is,
@@ -455,7 +455,7 @@ That's a really neat question, and I wish I knew the answer.
 Would you like to see an experiment of that sort?
 
 [00:37:47] Michael Lindemann:  
-Well, I think an experiment like that could be extremely valuable. My sense is that some studies, some covert studies, have been done. I have heard of studies, for example, that were done by the Battelle Memorial Institute back in the mid ' 50s, and they wanted to assess a number of different things. They wanted to assess, first of all, the reliability of UFO witnesses, and they were quite stunned to discover that UFO witnesses tend to be extremely reliable. If anything, they found out that was an alarm for them because they realized then that if there was a huge proliferation of UFO reports, the likelier it was there was a high degree of reliability there.
+Well, I think an experiment like that could be extremely valuable. My sense is that some studies, some covert studies, have been done. I have heard of studies, for example, that were done by the Battelle Memorial Institute back in the mid '50s, and they wanted to assess a number of different things. They wanted to assess, first of all, the reliability of UFO witnesses, and they were quite stunned to discover that UFO witnesses tend to be extremely reliable. If anything, they found out that was an alarm for them because they realized then that if there was a huge proliferation of UFO reports, the likelier it was there was a high degree of reliability there.
 
 But Battelle was also commissioned to do a number of more covert studies to assess how the society would react to some of these issues. And because those studies have been sequestered ever since, I don't know anyone who can authoritatively say what what was in them. But the assumption has been that that they were not at all pleased by the way people would react.
 

@@ -1058,7 +1058,7 @@ No, that was in Saint George.
 All right, and now you've got a story about Pahrump.
 
 [01:25:13] Caller 19 (Don):  
-Yeah, I used to play football out there in Pahrump. I graduated in ' 82. I think I was a junior at the time.
+Yeah, I used to play football out there in Pahrump. I graduated in '82. I think I was a junior at the time.
 
 [01:25:20] Art Bell:  
 All right, listen. Hold on. I'm going to put you on hold. I'm going to do a newscast, and I'm going to come right back to you.
@@ -1263,7 +1263,7 @@ To me.
 All right.
 
 [01:37:48] Caller 22 (Chris):  
-And I have no doubt that it's true. He doesn't engage in lying. But my brother was taking a nap. First of all, my father passed away in June of ' 91, and he had a very sudden heart attack. I mean, I had dinner with him an hour before, and he was perfectly fine. We were joking, and
+And I have no doubt that it's true. He doesn't engage in lying. But my brother was taking a nap. First of all, my father passed away in June of '91, and he had a very sudden heart attack. I mean, I had dinner with him an hour before, and he was perfectly fine. We were joking, and
 
 [01:38:07] Art Bell:  
 People always say that he was fine.

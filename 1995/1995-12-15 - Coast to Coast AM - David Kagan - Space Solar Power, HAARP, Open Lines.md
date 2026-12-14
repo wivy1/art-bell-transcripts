@@ -863,7 +863,7 @@ Yes, they are.
 Right. So on a cloudy day, this beam coming down through the clouds would do what?
 
 [01:10:10] David Kagan:  
-The beam will dissipate the molecules of the clouds, and that gets along gets back to what we're talking about earlier about cloud dynamics, modifying cloud dynamics. It will dissipate the cloud. It the intensity we're talking about will dissipate the water molecules within the cloud, and however you will see in the daylight hours. If it is an overcast day, you will see a breakup of the clouds by the microwave beam. Now, this is established fact. This did occur just the during that Aristable radio telescope facility test, ionosphere test that was conducted in ' 83, and it probably occurred in Alaska with the HAARP. With the
+The beam will dissipate the molecules of the clouds, and that gets along gets back to what we're talking about earlier about cloud dynamics, modifying cloud dynamics. It will dissipate the cloud. It the intensity we're talking about will dissipate the water molecules within the cloud, and however you will see in the daylight hours. If it is an overcast day, you will see a breakup of the clouds by the microwave beam. Now, this is established fact. This did occur just the during that Aristable radio telescope facility test, ionosphere test that was conducted in '83, and it probably occurred in Alaska with the HAARP. With the
 
 [01:10:55] Art Bell:  
 HAARP project, if
@@ -1244,7 +1244,7 @@ Yeah, my name is Jim, calling from Fayetteville, Arkansas.
 Fayetteville, Arkansas. Hi, Jim. You're going to have to speak up good and loud for us.
 
 [01:39:31] Caller 3 (Jim):  
-Okay. I had something that I saw personally back in the mid ' 80s. I lived near an Air Force Base, Scott in Scott Air Force Base in Illinois. Like a ball of light coming, it wasn't a meteor or anything. It was just a ball of light that came down and landed in, you know, somewhere in the town. And I would like to have him comment on that.
+Okay. I had something that I saw personally back in the mid '80s. I lived near an Air Force Base, Scott in Scott Air Force Base in Illinois. Like a ball of light coming, it wasn't a meteor or anything. It was just a ball of light that came down and landed in, you know, somewhere in the town. And I would like to have him comment on that.
 
 [01:39:55] Art Bell:  
 All right. Well, you can comment on it if you want. I don't know how you're going to comment on that. It doesn't sound like it applies to what you're talking about, does it, David?

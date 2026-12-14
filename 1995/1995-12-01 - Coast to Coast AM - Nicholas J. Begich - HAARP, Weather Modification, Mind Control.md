@@ -685,7 +685,7 @@ Nope. It's right there in the document. And I mean, when you look at that and yo
 Absolutely.
 
 [01:25:02] Nicholas J. Begich:  
-And here's a guy who embraces these what they call non-lethal weapon systems, Star Wars weapon system, as far back as 1986 when he wrote the foreword for this document. And this document is available; people can get it and look at it themselves. And when they look at those sections on creating artificial EMP and using radio frequency weapon systems for debilitating human beings, the military doesn't announce this stuff in advance until the technologies are far enough along to know they can apply them. And this is ' 86. This is 10 years ago. In this last decade, they have now got the most incredible delivery system ever anticipated by anyone, and that is the HAARP technologies. What they're testing right now in the very early stages. All
+And here's a guy who embraces these what they call non-lethal weapon systems, Star Wars weapon system, as far back as 1986 when he wrote the foreword for this document. And this document is available; people can get it and look at it themselves. And when they look at those sections on creating artificial EMP and using radio frequency weapon systems for debilitating human beings, the military doesn't announce this stuff in advance until the technologies are far enough along to know they can apply them. And this is '86. This is 10 years ago. In this last decade, they have now got the most incredible delivery system ever anticipated by anyone, and that is the HAARP technologies. What they're testing right now in the very early stages. All
 
 [01:25:49] Art Bell:  
 Right, doctor. Look, we've laid it out pretty well. I promise phone lines. We didn't get to them this half hour. We're going to get to them next half hour. Stay right where you are. My guest is Dr. Nick Begich. You've had it laid out for you. If you have questions, I'm really going to get to them in this coming half hour. I promise. Fascinating stuff. Angels Don't Play This HAARP is the name of the book. And it's really appropriate. We'll be right back.
@@ -943,7 +943,7 @@ And let's talk about that. In 1960, early 1960s, Edward Teller, who was like the
 Absolutely,
 
 [01:45:02] Nicholas J. Begich:  
-And yet here they were. And the only people that stopped that project in the early ' 60s was the biological team that happened to be assigned to that project, who was able to raise enough of an international complaint, if you will, that they actually shut it down and didn't do it. Instead, they they made the experiments actually, unfortunately, art in your neighborhood in Nevada. Yeah. But but they didn't do it here, and it was stopped by biological scientists. And Edward Teller came to Alaska just at the beginning of the HAARP project, announcing this wonderful new weapons system that they could operate on the North Slope of Alaska.
+And yet here they were. And the only people that stopped that project in the early '60s was the biological team that happened to be assigned to that project, who was able to raise enough of an international complaint, if you will, that they actually shut it down and didn't do it. Instead, they they made the experiments actually, unfortunately, art in your neighborhood in Nevada. Yeah. But but they didn't do it here, and it was stopped by biological scientists. And Edward Teller came to Alaska just at the beginning of the HAARP project, announcing this wonderful new weapons system that they could operate on the North Slope of Alaska.
 
 [01:45:42] Art Bell:  
 Yeah.
@@ -1182,7 +1182,7 @@ A quick question: In the future, if I call an 800 number, am I west or east?
 You're west.
 
 [02:01:50] Caller 12:  
-Okay. I remember about a year ago, this last summer, in the summer of ' 84, ' 94 rather.
+Okay. I remember about a year ago, this last summer, in the summer of '84, '94 rather.
 
 [02:01:57] Art Bell:  
 Yes, sir.

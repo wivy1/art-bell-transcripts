@@ -1190,9 +1190,9 @@ All right, I would think, and maybe you can help me out here, but I would think 
 [01:28:36] Al Bielek:  
 Very true, and that wasn't his idea. He, of course, abandoned the battleship, and the battleship resumed return to service. I don't recall now what happened to it, but it wasn't there after a certain day. And we were all part of it at that point.
 
-So von Neumann, along about in June of ' 42, decides he wants a ship which is designed from the ground up for this project. So in July he went to the shipbuilding federal shipbuilding yards at Newark, New Jersey, and picks a number off the drawing board, DE-173, which later was known as the Eldridge, and said, " I want this, this, and this change." Basically, what he wanted was of the four gun turrets. Number two was to be left unfinished. They said you have a dummy wooden turret for it for tests at sea, but they wanted that hole, as it were, left unfinished without the ammo racks below. Part of the interior of the ship was to be gutted so they could drop the heavy equipment in through that hole and slide it on rails to the central point midships.
+So von Neumann, along about in June of '42, decides he wants a ship which is designed from the ground up for this project. So in July he went to the shipbuilding federal shipbuilding yards at Newark, New Jersey, and picks a number off the drawing board, DE-173, which later was known as the Eldridge, and said, " I want this, this, and this change." Basically, what he wanted was of the four gun turrets. Number two was to be left unfinished. They said you have a dummy wooden turret for it for tests at sea, but they wanted that hole, as it were, left unfinished without the ammo racks below. Part of the interior of the ship was to be gutted so they could drop the heavy equipment in through that hole and slide it on rails to the central point midships.
 
-So the ship was built with those specifications. It came down the ways in September of ' 42, went into dry dock for outfitting the heavy equipment. The heavy equipment included the two 75 kVA generators, which were designed for this project, along with a very large electric motor with two right angle gear drives. Electric motor was a 750 horse monster.
+So the ship was built with those specifications. It came down the ways in September of '42, went into dry dock for outfitting the heavy equipment. The heavy equipment included the two 75 kVA generators, which were designed for this project, along with a very large electric motor with two right angle gear drives. Electric motor was a 750 horse monster.
 
 [01:30:00] Art Bell:  
 Wow.
@@ -1204,7 +1204,7 @@ The entire equipment was run on its own separate power system from ship's power.
 That's a big generator.
 
 [01:30:12] Al Bielek:  
-That's a big generator, but that's one of the reasons they had to have the interior of the hull gutted. All of that equipment was moved in in dry dock, and then about September of ' 42, of course, the ship was taken under its own power. It was not totally gutted by any means. To the Philadelphia Navy Yard and put in a secure area in the rear. There was a front section for ordinary shipping, and there was a rear section with access controlled by a drawbridge for classified projects. So in December the ship was sent there, and then in January on the special electronics equipment was moved aboard. It wasn't that large.
+That's a big generator, but that's one of the reasons they had to have the interior of the hull gutted. All of that equipment was moved in in dry dock, and then about September of '42, of course, the ship was taken under its own power. It was not totally gutted by any means. To the Philadelphia Navy Yard and put in a secure area in the rear. There was a front section for ordinary shipping, and there was a rear section with access controlled by a drawbridge for classified projects. So in December the ship was sent there, and then in January on the special electronics equipment was moved aboard. It wasn't that large.
 
 Also, during that summer, von Neumann decided, and the Navy concurred, they wanted a special crew for these tests, namely an all-volunteer crew. So they went throughout the Navy, acquired after a period of time some 33 enlisted men, about seven officers who volunteered for this project and essentially signed their lives away, and went through a special training school in the Coast Guard Academy at Groton, Connecticut, if I remember correctly, for three months from September to December of 1942. And who was the schoolmaster, if you will? We still have a picture of this crew. The headmaster was none other than my father in his Coast Guard uniform.
 
@@ -1220,7 +1220,7 @@ Boy, just intertwined. Your father intertwined all the way through this, didn't 
 [01:31:36] Al Bielek:  
 That is correct. He intertwined a lot later. I'll go into that later. In any case, he was involved. We know this now. And this crew, when it was finished with its training, was assigned to the Philadelphia Navy Yard. The electronics went on board the Eldridge, as it came to be known later. During that period, in January to March.
 
-Now we came back, in there, as I said, the beginning of ' 42, and we were in for that whole period. And we then said to von Neumann repeatedly, " You're likely to have a problem." Tesla said so. He was not very pleased about the mentioning of the name Tesla. I have to point something out. All of the personnel at the institute had PhDs, but the sole exception is Nikola Tesla, who was not on staff. He was there as a consultant, you might say.
+Now we came back, in there, as I said, the beginning of '42, and we were in for that whole period. And we then said to von Neumann repeatedly, " You're likely to have a problem." Tesla said so. He was not very pleased about the mentioning of the name Tesla. I have to point something out. All of the personnel at the institute had PhDs, but the sole exception is Nikola Tesla, who was not on staff. He was there as a consultant, you might say.
 
 [01:32:25] Art Bell:  
 Were the two of them competitive, Al?
@@ -1261,7 +1261,7 @@ Wow.
 [01:33:47] Al Bielek:  
 He made no change in the generator system other than with the pulse technique. He had to put special damper coils on the top of these conical magnetic field generators, if you will, on the deck of the ship, which stood a little over six feet high, by the way. And he started to become concerned about the problems of power and related to the human mind and the neurological system. So he decided to try to do something to compensate for this.
 
-He added a third generator to the system after ordering it from Westinghouse. Never worked properly. It couldn't synchronize that with the other two. And eventually, one day in May of ' 43, it went out of control. And one of the other technicians assigned to us was zapped badly with a arc of engine of almost lightning high voltage that came off of that generator. Was was out of sync.
+He added a third generator to the system after ordering it from Westinghouse. Never worked properly. It couldn't synchronize that with the other two. And eventually, one day in May of '43, it went out of control. And one of the other technicians assigned to us was zapped badly with a arc of engine of almost lightning high voltage that came off of that generator. Was was out of sync.
 
 [01:34:41] Art Bell:  
 Right.
@@ -1269,7 +1269,7 @@ Right.
 [01:34:41] Al Bielek:  
 Wound up in the hospital in a coma for four months. Eventually recovered and was given a medical discharge. So it was back to square one. He scrapped the third generator and decided to continue along with his normal approach.
 
-Now in June the ship had sea trials which were very successful because the intent was if all the tests were successful the Eldridge would immediately go to sea, and they had all kinds of backup systems already built. In any case, the test date after a lot of testing in the navy yard of the various systems subsystem testing really, decided to go for the full board test in July of ' 43 in the harbor, and outside of Philadelphia.
+Now in June the ship had sea trials which were very successful because the intent was if all the tests were successful the Eldridge would immediately go to sea, and they had all kinds of backup systems already built. In any case, the test date after a lot of testing in the navy yard of the various systems subsystem testing really, decided to go for the full board test in July of '43 in the harbor, and outside of Philadelphia.
 
 [01:35:20] Art Bell:  
 All right, that's a good place to hold it. Then we're now at the bottom of the hour, and when we come back, we'll pick up with the full scale test. All right, stay right there, Al Bielek, and he is our guest from Atlanta, Georgia. You're listening to the CBC Radio Network from the High Desert and the Great American Southwest. I'm Art Bell. Stay right there.
@@ -1425,7 +1425,7 @@ So at that point, with everything getting worse in the control, we decided to ge
 I can understand that,
 
 [01:48:27] Al Bielek:  
-But we never hit the water. We fell and fell and fell like we were falling through a tunnel for what subjectively seemed like about a minute, and then we found ourselves landing on dry ground at night in what was obviously a military base of some kind, because there's a chain-link fence of a military design directly to our rear. Suddenly, there was a bright light overhead-a searchlight beaming down. As we found out later from a helicopter, but in ' 43, who knew much about helicopters? They were experimental at that point.
+But we never hit the water. We fell and fell and fell like we were falling through a tunnel for what subjectively seemed like about a minute, and then we found ourselves landing on dry ground at night in what was obviously a military base of some kind, because there's a chain-link fence of a military design directly to our rear. Suddenly, there was a bright light overhead-a searchlight beaming down. As we found out later from a helicopter, but in '43, who knew much about helicopters? They were experimental at that point.
 
 And suddenly, out of nowhere, comes a number of MPs. They grab us and they take us to a building on this base. We go inside and we go in an elevator. We go down several levels, and the door opens. And we see a lot of military personnel running around, and then an elderly civilian with white hair approaches us. And says, " Gentlemen, I've been waiting for you. I'm Dr. John von Neumann."
 
@@ -1443,11 +1443,11 @@ Yeah,
 [01:50:11] Al Bielek:  
 And look at shots of the freeway traffic and freeways and man on the moon references and the Cold War. We suddenly realized something was terribly wrong, or maybe the man is right.
 
-We were there about twelve hours, and von Neumann sprung it on us and told us what had happened. He said, " This project in 1983, the Phoenix Project, has locked up through time with the experiment with the Eldridge in ' 43." And I said, " The ship disappeared. It's in hyperspace. We can't control that ship from here, but the generators have to be shut off." He says, " We have created a bubble in hyperspace which is growing, and we don't know how big it'll grow or what will happen if it isn't stopped." Well, we spent about twelve hours there at Montauk, and von Neumann springs this one on us about the ship being in a hyperspace bubble. The power is fed to keep that bubble going and growing from the ship itself. He says we cannot control the equipment on the Eldridge from here. We have to send you back to shut off the equipment, as we had told them we couldn't. I said you will have to shut it off any way you can, smash it, destroy it, whatever. So we looked at him and says, " No, just how are we going to get back there?" He says, " That is no problem for us." He says, " Here in this project, we have solved the problems of space and time. We can send you anywhere as we want at any time we want, and we will send you back to the decks of the Eldridge. And it's up to you from that point on."
+We were there about twelve hours, and von Neumann sprung it on us and told us what had happened. He said, " This project in 1983, the Phoenix Project, has locked up through time with the experiment with the Eldridge in '43." And I said, " The ship disappeared. It's in hyperspace. We can't control that ship from here, but the generators have to be shut off." He says, " We have created a bubble in hyperspace which is growing, and we don't know how big it'll grow or what will happen if it isn't stopped." Well, we spent about twelve hours there at Montauk, and von Neumann springs this one on us about the ship being in a hyperspace bubble. The power is fed to keep that bubble going and growing from the ship itself. He says we cannot control the equipment on the Eldridge from here. We have to send you back to shut off the equipment, as we had told them we couldn't. I said you will have to shut it off any way you can, smash it, destroy it, whatever. So we looked at him and says, " No, just how are we going to get back there?" He says, " That is no problem for us." He says, " Here in this project, we have solved the problems of space and time. We can send you anywhere as we want at any time we want, and we will send you back to the decks of the Eldridge. And it's up to you from that point on."
 
 Well, I'll make a long story short. We did send us back. The equipment sent us back, and we took up axes and smashed the equipment. When enough was smashed, of course, the generator started to wind down, and we knew it was over. So we went out on deck at that point, having accomplished our task. And that's when we saw the sailors buried in the steel. It was still a haze, and it took about two minutes, approximately, from the fields to collapse. The ship did return to the harbor at the same point.
 
-Before it did, however, the episode I referred to earlier, Duncan looking at me and like, " Aren't I going to go with him?" He jumped overboard and he disappeared. As we found out much later, he returned to that project in Simon, late ' 82 or early ' 83. We don't know exactly when. And eventually, he died there.
+Before it did, however, the episode I referred to earlier, Duncan looking at me and like, " Aren't I going to go with him?" He jumped overboard and he disappeared. As we found out much later, he returned to that project in Simon, late '82 or early '83. We don't know exactly when. And eventually, he died there.
 
 [01:52:24] Art Bell:  
 Al, I'm curious. What do you think would have occurred, or what's the best guess about what have occurred had you not been able to get back on board and smash that equipment?
@@ -1512,7 +1512,7 @@ Yeah. The reason I say that is because that's what occurred to you. So one could
 [01:55:09] Al Bielek:  
 That is very possible. Is definitely an unknown, but as almost anything can be assumed possible.
 
-Any case, we had a four-day board of inquiry. What went wrong? I gave my report, which included the trip to the future. Nobody believed me, including Dr. von Neumann. And after all of this, the Navy said, " Well, let's try one more test. We have a lot of spares and equipment. Rip out the damaged equipment and have the ship ready for another test." And this was done in the harbor, the outer harbor, Philadelphia, in October of ' 43. And they decided to do the 1940 routine: put the ship on station and remove all personnel and control the equipment by remote cable for a thousand feet of it.
+Any case, we had a four-day board of inquiry. What went wrong? I gave my report, which included the trip to the future. Nobody believed me, including Dr. von Neumann. And after all of this, the Navy said, " Well, let's try one more test. We have a lot of spares and equipment. Rip out the damaged equipment and have the ship ready for another test." And this was done in the harbor, the outer harbor, Philadelphia, in October of '43. And they decided to do the 1940 routine: put the ship on station and remove all personnel and control the equipment by remote cable for a thousand feet of it.
 
 [01:55:53] Art Bell:  
 Ah, all right, hold that, hold it right there. We're at the top of the hour. You've got five minutes to rest, and we'll come back and get the final experiment.
@@ -1734,7 +1734,7 @@ Well, before the convention broke up, Preston had invited me to visit him at his
 Right.
 
 [02:14:01] Al Bielek:  
-We did not know, including Preston, that we had all been involved previously in this project, which crashed on the night of 12 August 1983. Remember the date, 12 August. Eventually, in ' 86, with another visit back there, and Preston and Duncan with many visits, and me in the meantime, visiting the site of the crime, so to speak, does tend to re-stimulate buried subconscious memories.
+We did not know, including Preston, that we had all been involved previously in this project, which crashed on the night of 12 August 1983. Remember the date, 12 August. Eventually, in '86, with another visit back there, and Preston and Duncan with many visits, and me in the meantime, visiting the site of the crime, so to speak, does tend to re-stimulate buried subconscious memories.
 
 [02:14:25] Art Bell:  
 Absolutely.
@@ -1746,7 +1746,7 @@ And they came back with the memories that they had been involved, and Duncan kep
 Wow, odd.
 
 [02:14:38] Al Bielek:  
-So in May of ' 86, I went back out there with a crew from Phoenix, who I talked about this project to, to make a major investigation of the possibility of money's being subverted by private industry into a special government project, and they wanted proof of it, and they went through Montauk. Well, they didn't find what they wanted, but nevertheless, in the process of that visit, my memory started to come back. One afternoon, that I had been involved in this project. Detailed memories, and they kept expanding from that point on. But this was prior to the recall of the Philadelphia Experiment involvement.
+So in May of '86, I went back out there with a crew from Phoenix, who I talked about this project to, to make a major investigation of the possibility of money's being subverted by private industry into a special government project, and they wanted proof of it, and they went through Montauk. Well, they didn't find what they wanted, but nevertheless, in the process of that visit, my memory started to come back. One afternoon, that I had been involved in this project. Detailed memories, and they kept expanding from that point on. But this was prior to the recall of the Philadelphia Experiment involvement.
 
 As Al Bielek, I was involved in this project very heavily for many years. I don't know how many, but there was leakage of information from a retired, or shall I say, resigned CIA agent to Preston that I was involved from 1953 to 83 because they kept me undercover for 30 years.
 
@@ -2100,9 +2100,9 @@ All right. Basically, that is probably true because you have a different field e
 All right, and now, why did they leave you alive, Al?
 
 [02:37:57] Al Bielek:  
-Okay, they had to leave me alive, as well as Duncan. They had to resurrect him, so to speak, for a simple reason. We had gone through the entire time loop, and one of the gentlemen who worked on this project, Dr. Norman Levinson, who has four or five books out as mathematics, he was a professor of math at MIT, died in ' 76, if I remember correctly.
+Okay, they had to leave me alive, as well as Duncan. They had to resurrect him, so to speak, for a simple reason. We had gone through the entire time loop, and one of the gentlemen who worked on this project, Dr. Norman Levinson, who has four or five books out as mathematics, he was a professor of math at MIT, died in '76, if I remember correctly.
 
-He showed in the classified work he did, which was the time equations and the time matrix, that when you rip a hole in space-time, which is what occurred when they locked up the two experiments from ' 43 to ' 83, on the 12th of August, the 12th of August is significant. I'll get into that in a minute. But when you do that, you tear a hole in space-time and the fabric of space-time. You create a problem.
+He showed in the classified work he did, which was the time equations and the time matrix, that when you rip a hole in space-time, which is what occurred when they locked up the two experiments from '43 to '83, on the 12th of August, the 12th of August is significant. I'll get into that in a minute. But when you do that, you tear a hole in space-time and the fabric of space-time. You create a problem.
 
 If those who are familiar with electrical theory and know about transmission of RF energy down a transmission line, you must terminate that line in its proper impedance at the end where you are attempting to ship power.
 
@@ -2698,7 +2698,7 @@ But we found that the and the scientists found this eventually in the mid to lat
 Uh huh.
 
 [03:06:37] Al Bielek:  
-And this provided the synchronization for the two experiments to lock up. See, the Eldridge ran a test on the 22nd of July, there was no lockup and there was no problem. Montauk was operating during that period. I don't know if they were on that specific day or not in ' 83, but nevertheless, Montauk had been operating for years. There was no lockup with any prior test until the 12th of August. Had they conducted that test on the 14th or on the 10th? I'm sure would have been no lockup, producing the movement into hyperspace.
+And this provided the synchronization for the two experiments to lock up. See, the Eldridge ran a test on the 22nd of July, there was no lockup and there was no problem. Montauk was operating during that period. I don't know if they were on that specific day or not in '83, but nevertheless, Montauk had been operating for years. There was no lockup with any prior test until the 12th of August. Had they conducted that test on the 14th or on the 10th? I'm sure would have been no lockup, producing the movement into hyperspace.
 
 [03:07:10] Art Bell:  
 Was that just good fortune at that point, Al, or did they know what they were doing?

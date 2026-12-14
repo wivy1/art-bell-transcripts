@@ -774,7 +774,7 @@ Yeah, this is Fritz from Phoenix.
 Hi, Fritz.
 
 [01:14:10] Caller 5 (Fritz):  
-Doctor, do you recall back in September ' 89 there was a tremendous UFO landing in Voronezh, in Russia, back there in September, on a playground where the children saw the UFO land, and the evidence came out. Yeah,
+Doctor, do you recall back in September '89 there was a tremendous UFO landing in Voronezh, in Russia, back there in September, on a playground where the children saw the UFO land, and the evidence came out. Yeah,
 
 [01:14:24] Dr. Brian O'Leary:  
 I read the news reports. I haven't done any detailed investigation of that incident.

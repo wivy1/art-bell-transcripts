@@ -313,7 +313,7 @@ No.
 Many years. I saw when I was a child, and it was about an airplane. You go midway across the Pacific. Well, at that point, at that about halfway across the Pacific, the halfway point, a little red light came on. Point of no return. Now that means if something goes wrong, you go forward. You're certainly not going back to where you took off from. And I've been saying on the air, I think mankind's little red light came on not very long ago.
 
 [00:33:20] Whitley Strieber:  
-Sometime in the late ' 80s. I think. I think it did too. I think you're absolutely right. We're going.
+Sometime in the late '80s. I think. I think it did too. I think you're absolutely right. We're going.
 
 [00:33:27] Art Bell:  
 We're going to whatever is next.

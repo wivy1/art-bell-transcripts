@@ -1345,7 +1345,7 @@ That's it. But no, no, no fighting there. I would never compare it in a million 
 How do you feel about Mr. Dole going along with the president on what we're about doing Bosnia?
 
 [02:18:45] Caller 13:  
-Well, he's compromising. He's he's a lot of the Republicans you see are very liberal. They they pretend to be conservative, but they hit out always at the Democrat conservatives. But way back, like even in the ' 60s, you had very powerful liberal Republicans like Mr. Rockefeller and Jacob Javits, and look at Earl Warren
+Well, he's compromising. He's he's a lot of the Republicans you see are very liberal. They they pretend to be conservative, but they hit out always at the Democrat conservatives. But way back, like even in the '60s, you had very powerful liberal Republicans like Mr. Rockefeller and Jacob Javits, and look at Earl Warren
 
 [02:19:08] Art Bell:  
 As a

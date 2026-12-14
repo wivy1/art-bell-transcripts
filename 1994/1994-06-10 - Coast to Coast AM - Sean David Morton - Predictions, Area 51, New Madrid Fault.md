@@ -264,7 +264,7 @@ And the requests were for them to turn off their radar on Wednesday nights betwe
 Right,
 
 [00:26:45] Sean David Morton:  
-They were flying right over our heads, and we were videotaping them. And the first time I'd ever seen a UFO in my life was when I was out there in February of ' 91, and one of these things swooped my car, and I chased after it with a friend of mine, and and we got our faces nice and sunburned, and we're very very ill for about three days after that, with very very high fevers, and that's you know, and then I was sold. I was just hooked. I wanted to get out there as much as I could and take as much video as I could and tell all my friends about it.
+They were flying right over our heads, and we were videotaping them. And the first time I'd ever seen a UFO in my life was when I was out there in February of '91, and one of these things swooped my car, and I chased after it with a friend of mine, and and we got our faces nice and sunburned, and we're very very ill for about three days after that, with very very high fevers, and that's you know, and then I was sold. I was just hooked. I wanted to get out there as much as I could and take as much video as I could and tell all my friends about it.
 
 [00:27:10] Art Bell:  
 How how good is your videotape?
@@ -296,7 +296,7 @@ Do you think this is alien technology that we have acquired from them through so
 [00:28:34] Sean David Morton:  
 Well, it's certainly it's certainly possible. I, I, you know, I hate to comment on it because I don't know. I can tell you that the sources that I've had from guys that were guards, from guys that had actually been people at the facility, have said that they have seen alien beings at the facility.
 
-It is it is kind of well, it's kind of weird because I mean I won't mention him by name, but one very famous scientist who came out of the facility. It's sort of unusual to see how his story has kind of changed from the beginning because my documentary team interviewed him in February of ' 90, where Joe Randazzo and Richard Koshansky interviewed him.
+It is it is kind of well, it's kind of weird because I mean I won't mention him by name, but one very famous scientist who came out of the facility. It's sort of unusual to see how his story has kind of changed from the beginning because my documentary team interviewed him in February of '90, where Joe Randazzo and Richard Koshansky interviewed him.
 
 [00:29:14] Art Bell:  
 Go ahead and name them.
@@ -523,7 +523,7 @@ And then I was I was in the business world for a long time, and I ran very popul
 And interesting, Ted Ted Ted Turner, Ted Turner, who owns CNN and a lot more, said once, " Success is actually kind of an empty bag."
 
 [00:53:46] Sean David Morton:  
-Oh yeah, yeah it is, it is. So in 1986, I had a lot of money. Actually, actually was in it was in ' 85, and I'd used a lot of my psychic abilities to make tens of thousands of dollars off the stock market, and I turned about five thousand bucks into almost one hundred and fifty thousand dollars in about three years in the stock market.
+Oh yeah, yeah it is, it is. So in 1986, I had a lot of money. Actually, actually was in it was in '85, and I'd used a lot of my psychic abilities to make tens of thousands of dollars off the stock market, and I turned about five thousand bucks into almost one hundred and fifty thousand dollars in about three years in the stock market.
 
 [00:54:04] Sean David Morton:  
 So I managed to basically I just rented my house and sold a lot of stuff that I had, and I just started traveling around the world.
@@ -996,7 +996,7 @@ Nostradamus had a whole string of these prophecies, and when you see the photogr
 
 One of these prophecies, specifically, and we felt very, we felt strongly enough about this to actually send letters to the White House, and we have had actual conversations with the Secret Service, where we were called up into the offices. And at first, they thought I was well. Actually, Bob Egan went down in San Diego, and then I went and saw the guys up here in Westwood, where at first they said, " Okay, well," and it was concerning President Clinton.
 
-And I want to state now and for the record that I wish the man no harm. I don't want anybody doing anything to him. You know, I don't plan on doing anything to him myself, but I was having a very specific vision of him in my book, The Millennium Factor, printed in ' 92. I predicted his election. I predicted the exact percentage he would win by. I predicted that his presidency would be riddled with scandal, and that he would be, in my opinion, as a visionary, assassinated.
+And I want to state now and for the record that I wish the man no harm. I don't want anybody doing anything to him. You know, I don't plan on doing anything to him myself, but I was having a very specific vision of him in my book, The Millennium Factor, printed in '92. I predicted his election. I predicted the exact percentage he would win by. I predicted that his presidency would be riddled with scandal, and that he would be, in my opinion, as a visionary, assassinated.
 
 [01:37:40] Art Bell:  
 When?
@@ -1110,7 +1110,7 @@ Everything's good, thanks. In the beginning of the program, of course, I was joy
 [01:43:06] Sean David Morton:  
 Well, we're right now in the process of trying to put the movie together. We've written the script, and we're talking to some very high level people about getting it done. The last I heard of the case, well, his son Methusalem and I are pretty good friends, and Methusalem came out and stayed with me here last year.
 
-The contacts with Semjase stopped in ' 86, Semjase suffered an accident. She was talking to Billy, and someone tried to break into the room where Billy was speaking to her. She got up out of a chair and tripped and stumbled and and cracked her head on a fireplace awning, and apparently suffered some very very severe brain damage. She was kind of put back together, but is has to now recuperate, and so she's gone back to wherever her planet is to recuperate.
+The contacts with Semjase stopped in '86, Semjase suffered an accident. She was talking to Billy, and someone tried to break into the room where Billy was speaking to her. She got up out of a chair and tripped and stumbled and and cracked her head on a fireplace awning, and apparently suffered some very very severe brain damage. She was kind of put back together, but is has to now recuperate, and so she's gone back to wherever her planet is to recuperate.
 
 The contact, excuse me, the contact that Billy was having began again in the early part of 1992 with Semjase's father, a being named Ptaah. Yes, and.
 
@@ -1675,7 +1675,7 @@ Okay, good. Let me once again to any of the listeners that want to get my book, 
 Sean, there are a lot of people worried about about this country and about where it's going and about civil unrest and all the rest of it. Somebody faxes the following: Do you think there will be martial law in America this summer?
 
 [02:10:47] Sean David Morton:  
-Not this summer, but I think you will see. It is my prediction that you will see martial law in seven major cities by the by late 1995. And I think that this will be because of a combination of natural catastrophes, steps taken by the government, some and basically economic upheaval. Primarily, I, as many other people think, and I don't think it takes psychic powers to predict this. I think that the federal government is actually going to go bankrupt by late ' 95 to mid early 1996. Well, there are a lot of economists would agree with you. And but I don't think they take it a step further. I think what you're going to see is that in Los Angeles, Chicago, Detroit, Philadelphia, Miami, Washington D.C., and New York, in those seven major cities, you're going to see the Constitution suspended for a period of time, 90 to maybe 120 days.
+Not this summer, but I think you will see. It is my prediction that you will see martial law in seven major cities by the by late 1995. And I think that this will be because of a combination of natural catastrophes, steps taken by the government, some and basically economic upheaval. Primarily, I, as many other people think, and I don't think it takes psychic powers to predict this. I think that the federal government is actually going to go bankrupt by late '95 to mid early 1996. Well, there are a lot of economists would agree with you. And but I don't think they take it a step further. I think what you're going to see is that in Los Angeles, Chicago, Detroit, Philadelphia, Miami, Washington D.C., and New York, in those seven major cities, you're going to see the Constitution suspended for a period of time, 90 to maybe 120 days.
 
 You're going to see sweeps for guns throughout most of the most of the cities. You're going to see gangs actually working in concert with as shock troops, I guess you might say, working with. Well, I can't even call them federal authorities because I think that a lot of them will actually be like like Hessians, like foreign mercenaries. But it's just going to be in the major cities, and a lot of this is going is going to have to do with my with the breakup of the federal union.
 
@@ -2088,7 +2088,7 @@ Get the radio turned off here. I was curious, Sean. Since you're in the LA area,
 I've I've seen him on the TV a couple of times, but I haven't listened to him. I his TV show went off the air a couple of years ago. I've heard him, and I used to listen to him a while back, and then he just got kind of boring. So he you know he just sat there and smoked his cigar for hours on the TV. So.
 
 [02:44:35] Caller 17 (Carson):  
-Yeah, I know, but I when I used to listen to him in the early ' 80s myself, and he did a lot of interesting studies about the Great Pyramid and about the Pyramid Inch and the spiritual significance of that.
+Yeah, I know, but I when I used to listen to him in the early '80s myself, and he did a lot of interesting studies about the Great Pyramid and about the Pyramid Inch and the spiritual significance of that.
 
 [02:44:49] Sean David Morton:  
 Yes.
@@ -2794,7 +2794,7 @@ And that was what I. And that was what we did as citizens and and basically peop
 All right. Toll free line, you're on the air with Sean Morton.
 
 [03:20:54] Caller 30:  
-Yeah. A couple of quick questions. Your your opinion of the ' 96 elections and what's your opinion of Al Bielek's story?
+Yeah. A couple of quick questions. Your your opinion of the '96 elections and what's your opinion of Al Bielek's story?
 
 [03:20:59] Art Bell:  
 All right.

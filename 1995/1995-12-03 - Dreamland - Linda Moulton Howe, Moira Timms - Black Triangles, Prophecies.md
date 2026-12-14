@@ -392,7 +392,7 @@ He's a prize-winning journalist. He's written a 600-page book. He took five year
 That's true.
 
 [00:46:55] Moira Timms:  
-So things like that are very compelling. And I'll tell you now what Gordon Michael told me. He said, " Watch Egypt in ' 96." He said, " The stuff that will be discovered in ' 96." I think I'm quoting here. He said, " Will leave people gasping." Gossiping. Gasping. Gasping.
+So things like that are very compelling. And I'll tell you now what Gordon Michael told me. He said, " Watch Egypt in '96." He said, " The stuff that will be discovered in '96." I think I'm quoting here. He said, " Will leave people gasping." Gossiping. Gasping. Gasping.
 
 [00:47:14] Art Bell:  
 Oh, gasping!
@@ -983,7 +983,7 @@ December, sometime in December. Well, you had had art a interview with Richard H
 By about six years, I think.
 
 [01:36:31] Caller 6:  
-Yeah, spring of ' 97, I believe. Right. Which is right around the time when Hale-Bopp is supposed to come around. Right again, April 1st. Yeah. Now, your guest had mentioned Your guest had mentioned that. Where was I going with this? I'm sorry. No, that's right.
+Yeah, spring of '97, I believe. Right. Which is right around the time when Hale-Bopp is supposed to come around. Right again, April 1st. Yeah. Now, your guest had mentioned Your guest had mentioned that. Where was I going with this? I'm sorry. No, that's right.
 
 [01:36:52] Moira Timms:  
 Just that the idea of 2012 was a consistent idea to all the civilizations of the ancient world. They did not have the Gregorian calendar, and so Mayan shamans that are very active right now give the year 2012 as the date. It was a consistent date for many of the ancient cultures. They all agreed on that. So I don't think it's for a Western student to to invalidate that. You know. So there's something going on. It will be a culmination of the whole thing, and the way the prophecy goes is everything will be complete around the year 2000. And the way the Maya tell it is the additional years until 2012. They call that the beak of time. It's a sorting out period.

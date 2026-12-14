@@ -1843,7 +1843,7 @@ Eastern Turkey, right?
 And they have to get permission to.
 
 [02:17:07] Art Bell:  
-Well, apparently that's done, and as I said, this archaeologist is beginning in the summer of ' 95. that is now the dig. So,
+Well, apparently that's done, and as I said, this archaeologist is beginning in the summer of '95. that is now the dig. So,
 
 [02:17:18] Caller 21 (Arthur):  
 Good.
@@ -2236,7 +2236,7 @@ I think it'd be really neat. I could have my own radio station.
 That's right.
 
 [02:31:01] Caller 25:  
-You know, to be in in the ' 90s, you have to have a conspiracy theory.
+You know, to be in in the '90s, you have to have a conspiracy theory.
 
 [02:31:04] Art Bell:  
 Yeah. Oh, yeah.
