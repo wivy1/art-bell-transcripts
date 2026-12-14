@@ -992,13 +992,7 @@ Everybody's joining in this. This is this is democracy. This is what it's all ab
 All right.
 
 [01:12:09] Richard C. Hoagland:  
-That landing date, July twentieth, sixty nine, has bothered me for
-
-[01:12:13] Art Bell:  
-A
-
-[01:12:13] Richard C. Hoagland:  
-Long time.
+That landing date, July twentieth, sixty nine, has bothered me for a long time.
 
 [01:12:14] Art Bell:  
 Why?
@@ -1196,19 +1190,7 @@ Sure. This connection with Egypt is so incredibly fascinating and should not exi
 Right?
 
 [01:25:26] Richard C. Hoagland:  
-Which is connected to Egypt. We land on the moon at Tranquility, on the date which is constrained by that helical rising of Isis and Osiris, not Apollo. What else is there to be mined in this in this fertile field? So we have some computer programs now which are extremely good and extremely democratizable. They are astronomy software programs. Redshift is one commercial name that we're using, which was given to me, by the way, by Omni Magazine, and I'm very grateful to them because without them I probably wouldn't have tripped over this for quite a while. And you're able
-
-[01:26:05] Art Bell:  
-To,
-
-[01:26:05] Richard C. Hoagland:  
-In the computer, either at
-
-[01:26:06] Art Bell:  
-A
-
-[01:26:07] Richard C. Hoagland:  
-PC or with a laptop or whatever, a Mac, to literally put yourself on the surface of any other planet in the solar system. That's
+Which is connected to Egypt. We land on the moon at Tranquility, on the date which is constrained by that helical rising of Isis and Osiris, not Apollo. What else is there to be mined in this in this fertile field? So we have some computer programs now which are extremely good and extremely democratizable. They are astronomy software programs. Redshift is one commercial name that we're using, which was given to me, by the way, by Omni Magazine, and I'm very grateful to them because without them I probably wouldn't have tripped over this for quite a while. And you're able to, in the computer, either at a PC or with a laptop or whatever, a Mac, to literally put yourself on the surface of any other planet in the solar system. That's
 
 [01:26:14] Art Bell:  
 Right.
