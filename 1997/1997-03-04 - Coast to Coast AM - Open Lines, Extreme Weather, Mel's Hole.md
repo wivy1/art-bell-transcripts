@@ -3013,7 +3013,7 @@ But here's a future ad. Years 2002, the Art Bell, the Art Bell show. Absolutely 
 That's
 
 [02:19:53] Caller 45:  
-Right. For only $ 100,000 plus shipping to the hospital of your choice.
+Right. For only $100,000 plus shipping to the hospital of your choice.
 
 [02:19:57] Art Bell:  
 Next day.

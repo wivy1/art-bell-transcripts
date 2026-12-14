@@ -481,7 +481,7 @@ Ah, yeah, Art. This is Adam from San Juan Islands, Washington.
 Yes, sir.
 
 [00:31:26] Caller 7 (Adam):  
-Speaking of facilities, I didn't know how much you knew about the Southwest Regional Spaceport they're putting down in Upham, New Mexico. This is a project sort of gone through Richard Branson, Sir Richard Branson, who also has gotten together with the state of New Mexico and the X Prize Foundation to build this facility, kind of through Virgin Galactic. I'm not sure exactly how all the groups have put this together, but state of New Mexico signed off an agreement for $ 250 million in December, and they're going to do space tourism down there, including rocket races and other things.
+Speaking of facilities, I didn't know how much you knew about the Southwest Regional Spaceport they're putting down in Upham, New Mexico. This is a project sort of gone through Richard Branson, Sir Richard Branson, who also has gotten together with the state of New Mexico and the X Prize Foundation to build this facility, kind of through Virgin Galactic. I'm not sure exactly how all the groups have put this together, but state of New Mexico signed off an agreement for $250 million in December, and they're going to do space tourism down there, including rocket races and other things.
 
 [00:32:04] Art Bell:  
 Well, I'm jealous. I wish they'd done it here in Nevada.

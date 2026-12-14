@@ -1347,7 +1347,7 @@ I just haven't had room to print them yet.
 Oh, okay.
 
 [01:25:52] Wayne Green:  
-I'm 32 pages ahead, and I only run four pages a month. I have a book on solutions, proposed solutions to all of our major social problems, called " Declare War," and that's $ 13 postpaid. And I have Wayne Green's or Uncle Wayne's adventures in world submarine adventures in World War II. The inside story of what it's like to be on a submarine on five war patrols, and almost get killed a few times. And that's seven and a half dollars for sixty-page book.
+I'm 32 pages ahead, and I only run four pages a month. I have a book on solutions, proposed solutions to all of our major social problems, called " Declare War," and that's $13 postpaid. And I have Wayne Green's or Uncle Wayne's adventures in world submarine adventures in World War II. The inside story of what it's like to be on a submarine on five war patrols, and almost get killed a few times. And that's seven and a half dollars for sixty-page book.
 
 [01:26:29] Art Bell:  
 Okay. And

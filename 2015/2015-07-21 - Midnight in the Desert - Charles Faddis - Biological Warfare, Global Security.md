@@ -724,7 +724,7 @@ A national park ranger told 30 year investigator and author David Paulides a tro
 Out the truth. Just find me a bone. Just find me something for actual proof.
 
 [01:24:18] Leo Ashcraft:  
-He has invested thousands of his own dollars to begin filming. The story is so compelling that experts in search and rescue, investigative reporting, and a multiple Emmy-winning videographer have dedicated months of their time and talent without pay. The Missing 411 Kickstarter campaign has begun and now reaching more than 50% of their $ 100,000 goal. The theories of the missing vary widely, from Bigfoot, serial killers, cults, alien abductions to government conspiracy. Whatever is happening in the national parks, David Paulides intends to find out and expose it. For Dark Matter News, I'm Leo Ashcraft.
+He has invested thousands of his own dollars to begin filming. The story is so compelling that experts in search and rescue, investigative reporting, and a multiple Emmy-winning videographer have dedicated months of their time and talent without pay. The Missing 411 Kickstarter campaign has begun and now reaching more than 50% of their $100,000 goal. The theories of the missing vary widely, from Bigfoot, serial killers, cults, alien abductions to government conspiracy. Whatever is happening in the national parks, David Paulides intends to find out and expose it. For Dark Matter News, I'm Leo Ashcraft.
 
 [01:25:56] Ross Mitchell:  
 Walk on the wild side of midnight. From the kingdom of Nye, this is midnight in the desert with Art Bell. Please call the show at one nine five two two two five fifty two seventy eight. That's one nine five two. Call Art.

@@ -1263,13 +1263,13 @@ Okay, great. Please call Representative Shays's of Connecticut. I don't have his
 Why in the world won't they let you testify? That's insane.
 
 [02:07:45] Joyce Riley:  
-I don't know. I've sent them my evidence. I've sent them my material. I have testified before the Presidential Advisory Commission, which, by the way, I told them all the truth about the Gulf War illness that we know they did not include it in their interim report. And thus far, they've spent $ 82 million. Clinton has spent, I'm sorry, $ 89 million proving there is no Gulf War illness.
+I don't know. I've sent them my evidence. I've sent them my material. I have testified before the Presidential Advisory Commission, which, by the way, I told them all the truth about the Gulf War illness that we know they did not include it in their interim report. And thus far, they've spent $82 million. Clinton has spent, I'm sorry, $89 million proving there is no Gulf War illness.
 
 [02:08:06] Art Bell:  
 That's a lot of money. That'd be a lot of treatment, wouldn't it?
 
 [02:08:09] Joyce Riley:  
-Art, I could have done. I could have proven it for $ 36.40 in copying charges.
+Art, I could have done. I could have proven it for $36.40 in copying charges.
 
 [02:08:14] Art Bell:  
 I guess you just conclude they don't want to hear the truth.

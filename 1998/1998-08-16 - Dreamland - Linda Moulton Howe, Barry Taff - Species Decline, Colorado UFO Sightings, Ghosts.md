@@ -473,7 +473,7 @@ USA Radio Network News. This is Heather Scott. Secretary of State Madeleine Albr
 He publicly rails against Saddam Hussein when he gets up and he speaks, and then his people down below him, like his top Secretary of State Department person, goes and does another thing and gives Saddam Hussein the green light.
 
 [00:54:54] Heather Scott:  
-In other news, 11 southern and southwestern states hardest hit by the heat wave are getting $ 50 million in aid. President Clinton has asked Congress not to kill the Low Income Home Energy Assistance Program that helps poor people beat the heat.
+In other news, 11 southern and southwestern states hardest hit by the heat wave are getting $50 million in aid. President Clinton has asked Congress not to kill the Low Income Home Energy Assistance Program that helps poor people beat the heat.
 
 [00:55:07] Bill Clinton:  
 We'll do what we can, but I hate to put anything else on your legislative plate. But I need you to help me get this LIHEAP program continued. It looks like extreme weather will intensify, not abate, and America needs to be there to help our most vulnerable citizens.
@@ -491,7 +491,7 @@ Nearly 3,500 Union maintenance workers for Conrail are on strike. The employees 
 The team had asked Steve to climb to 28,000 feet to once again, for the third time, to test the higher altitude winds and see if he could get that shift to the right, which would take him east. He did that a little frightening because on the way up he went through several altitude levels where he was actually tracking the wrong way towards the northwest.
 
 [00:58:46] Heather Scott:  
-Blount says the flight is now back on track. The Immigration and Naturalization Service is offering a $ 5,000 reward for information about the person they believe led eight aliens across the border and abandoned without food or water. The aliens were found dead. Heather Scott with News on the USA Radio Network.
+Blount says the flight is now back on track. The Immigration and Naturalization Service is offering a $5,000 reward for information about the person they believe led eight aliens across the border and abandoned without food or water. The aliens were found dead. Heather Scott with News on the USA Radio Network.
 
 [00:59:29] Art Bell:  
 Those of you who are wanting to call, I anticipate oh at the bottom of the hour or a little past that we'll begin taking calls. So good afternoon, everybody on `broadcast.com`. I'm Art Bell.
