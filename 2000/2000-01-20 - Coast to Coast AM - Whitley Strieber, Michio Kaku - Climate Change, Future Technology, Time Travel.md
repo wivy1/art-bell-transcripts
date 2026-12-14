@@ -9,20 +9,20 @@ From the high desert and the great American Southwest, I bid you all good evenin
 
 Now, because there is a lot of news to talk about that relates coincidentally to what we have written, as you all know, the networks blasted it all yesterday about climate change. We'll get to that, and then in the second hour, one of the actually, perhaps one of the greatest minds in America today, that of Professor Michio Kaku. He's just an amazing, remarkable man who, with whom we can discuss all kinds of things that otherwise sound like science fiction. And I caught him on a financial channel in a discussion the other day that was really awesome. I mean, he had them reeling on their heels. So there'd be a lot of interesting talk in the next hour. This one as well. That's kind of a brief outline of what's going to happen now. 
 
-The the the moon tonight, as you know, is in total. Has gone through total eclipse. It's going through it, and you know, I live here in the desert where I swear to you, we must have, on average, 345 days at least, if not more, of pure sunshine, clear skies in the desert, because that's what you get, except when you have a celestial event of this magnitude, and then the high clouds come in, and screw up picture taking totally. So I have taken a fairly pathetic picture of the moon as it looks here. About twenty minutes ago, just as the moon was starting to come back, barely you could see a little bit at the bottom, and it is a pathetic picture because I was doing it through the clouds. So, if any of you out there, and I presume that some of you out there have done good things and have really good pictures. I would like to invite you now to send them to my webmaster, who is alert and ready, and all set to receive your pictures and put up the really good ones. So, who out there got a really, really good picture of what was, in fact, a blood-red moon in eclipse? Send your pictures right now at the speed of light to webmaster at `artbell.com`. That's the address, and we will share them with the world as the moon does its thing. Kind of an eerie thing too, isn't it, to see the moon disappear that way? Anyway, send your best candidates right now to webmaster at artbell dot com, and we'll get them up for you. Coming up in a moment, my co-author of a soon to be announced New York Times best-selling book called " The Coming Global Superstorm," and we're going to cover sort of a multitude of things here. Should be rather interesting.
+The moon tonight, as you know, is in total. Has gone through total eclipse. It's going through it, and you know, I live here in the desert where I swear to you, we must have, on average, 345 days at least, if not more, of pure sunshine, clear skies in the desert, because that's what you get, except when you have a celestial event of this magnitude, and then the high clouds come in, and screw up picture taking totally. So I have taken a fairly pathetic picture of the moon as it looks here. About twenty minutes ago, just as the moon was starting to come back, barely you could see a little bit at the bottom, and it is a pathetic picture because I was doing it through the clouds. So, if any of you out there, and I presume that some of you out there have done good things and have really good pictures. I would like to invite you now to send them to my webmaster, who is alert and ready, and all set to receive your pictures and put up the really good ones. So, who out there got a really, really good picture of what was, in fact, a blood-red moon in eclipse? Send your pictures right now at the speed of light to webmaster at `artbell.com`. That's the address, and we will share them with the world as the moon does its thing. Kind of an eerie thing too, isn't it, to see the moon disappear that way? Anyway, send your best candidates right now to webmaster at artbell dot com, and we'll get them up for you. Coming up in a moment, my co-author of a soon to be announced New York Times best-selling book called " The Coming Global Superstorm," and we're going to cover sort of a multitude of things here. Should be rather interesting.
 
 [00:05:26] Ross Mitchell:  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First-time callers may reach Art at one seven seven five seven two seven twelve twenty two. The wild card line is open at one seven seven five seven two seven twelve ninety five. And to reach Art on the toll-free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is coast to coast AM with Art Bell on the Premiere Radio Network
 
 [00:06:02] Art Bell:  
-On a night when we're having a full eclipse of the moon, and I took a totally shameful, pathetic photograph of a partially clouded, enshrouded moon over the desert, and I am ashamed of it. So I, I've now erased it. It was on my webcam, and I went to my own website and looked at Doctor Sky's photograph of the blood red moon, and I hung my head in shame. It is a beautiful, astoundingly beautiful photograph of the fully eclipsed blood red moon. You should see it. It's on my website. Just dial up Doctor Sky on the front page there. Boy, was mine pathetic! 
+On a night when we're having a full eclipse of the moon, and I took a totally shameful, pathetic photograph of a partially clouded, enshrouded moon over the desert, and I am ashamed of it. So I've now erased it. It was on my webcam, and I went to my own website and looked at Doctor Sky's photograph of the blood red moon, and I hung my head in shame. It is a beautiful, astoundingly beautiful photograph of the fully eclipsed blood red moon. You should see it. It's on my website. Just dial up Doctor Sky on the front page there. Boy, was mine pathetic! 
 
 You are about to meet one of the greatest minds in America today. You may know him already because he has been a frequent guest over the past, oh, I don't know, two, three years, whatever. He is Professor Michio Kaku, and he is a professor of theoretical physics at the City College of New York. He is an amazing man, and we've got lots to talk about. So that's directly ahead. 
 
-All right, once again, Professor Michio Kaku. So you know who you're dealing with. He is a professor of theoretical physics at City College of New York. He is co-founder of the string field theory. That's right, co-founder of the string theory. He is the author of the critically acclaimed and bestselling Hyperspace, as well as Beyond Einstein, Quantum Field Theory: A Modern Introduction, and Introduction to Superstrings. Now, you would imagine somebody of that stature would speak a language completely incompatible with the normal human being. But quite to the contrary, he is able to address in a way that others cannot, and before him only Carl Sagan was able to do. address these these cosmic issues in a way that you can understand and I can understand, and that's why he's here. Brilliant mind indeed. Here is Professor Michio Kaku. And Professor, I I was watching a financial news show on one of the financial news channels the other day. I know you know this, and there you were, and I sat and my wife and I watched you and went, wow. And the two anchor people who were there asking you questions were into something that real. You could see them getting more and more excited as you were talking about what's coming with the new millennium to the degree where when it was time for you to go, they were ready to blow off the next program to keep you around. It was great.
+All right, once again, Professor Michio Kaku. So you know who you're dealing with. He is a professor of theoretical physics at City College of New York. He is co-founder of the string field theory. That's right, co-founder of the string theory. He is the author of the critically acclaimed and bestselling Hyperspace, as well as Beyond Einstein, Quantum Field Theory: A Modern Introduction, and Introduction to Superstrings. Now, you would imagine somebody of that stature would speak a language completely incompatible with the normal human being. But quite to the contrary, he is able to address in a way that others cannot, and before him only Carl Sagan was able to do. address these cosmic issues in a way that you can understand and I can understand, and that's why he's here. Brilliant mind indeed. Here is Professor Michio Kaku. And Professor, I was watching a financial news show on one of the financial news channels the other day. I know you know this, and there you were, and I sat and my wife and I watched you and went, wow. And the two anchor people who were there asking you questions were into something that real. You could see them getting more and more excited as you were talking about what's coming with the new millennium to the degree where when it was time for you to go, they were ready to blow off the next program to keep you around. It was great.
 
 [00:09:02] Michio Kaku:  
-That's right. You know, I was talking about my latest book, Visions, about how science will revolutionize the 21st century. And with the AOL Time Warner merger, it caught everyone off guard. Except we physicists were the ones who predicted that it would be this way. And the book's been a bestseller. In fact, I just got back from Paris last month, and it's been a bestseller in England, Germany. The The London Times serialized the book. In fact, so the London Times actually devoted several issues to the book. In Paris, the main weekly in Paris devoted two full pages, a full centerfold, to the book.
+That's right. You know, I was talking about my latest book, Visions, about how science will revolutionize the 21st century. And with the AOL Time Warner merger, it caught everyone off guard. Except we physicists were the ones who predicted that it would be this way. And the book's been a bestseller. In fact, I just got back from Paris last month, and it's been a bestseller in England, Germany. The London Times serialized the book. In fact, so the London Times actually devoted several issues to the book. In Paris, the main weekly in Paris devoted two full pages, a full centerfold, to the book.
 
 [00:09:42] Art Bell:  
 Wow.
@@ -46,7 +46,7 @@ Okay, a hundred to one,
 Fighting for time.
 
 [00:10:38] Michio Kaku:  
-That's right. And stage two took place in the the 80s when we had the PC. We had one person, one computer, and then Microsoft and Intel dominate stage two. But we're now entering stage three, and Microsoft is fighting for its life. In fact, and in stage three, we're going to have one human, one million computer chips distributed throughout the environment. By 2020, computer chips will cost one penny. That's the cost of bubble gum wrappers. That's the cost of scrap paper. A penny for each computer chip, which means we'll have them in our clothes, our glasses. We'll have them in the walls. We'll have wall screens. Next time you want to download a movie, you'll simply talk to your glasses and download Casablanca in your glasses.
+That's right. And stage two took place in the 80s when we had the PC. We had one person, one computer, and then Microsoft and Intel dominate stage two. But we're now entering stage three, and Microsoft is fighting for its life. In fact, and in stage three, we're going to have one human, one million computer chips distributed throughout the environment. By 2020, computer chips will cost one penny. That's the cost of bubble gum wrappers. That's the cost of scrap paper. A penny for each computer chip, which means we'll have them in our clothes, our glasses. We'll have them in the walls. We'll have wall screens. Next time you want to download a movie, you'll simply talk to your glasses and download Casablanca in your glasses.
 
 [00:11:25] Art Bell:  
 It. They actually have prototypes now, don't they?
@@ -55,7 +55,7 @@ It. They actually have prototypes now, don't they?
 That's right.
 
 [00:11:28] Art Bell:  
-So you know, a lot of people look back in history, like the the old World's Fair, where they predicted the way things would be now, and and it it didn't come true. However, it seems like the predictions you're talking about now are already on the burner.
+So you know, a lot of people look back in history, like the old World's Fair, where they predicted the way things would be now, and it didn't come true. However, it seems like the predictions you're talking about now are already on the burner.
 
 [00:11:43] Michio Kaku:  
 That's right, because we have what is called Moore's Law, that every 18 months, computer power doubles, and by taking a calculator, you can calculate that by 2020, computer chips will cost a penny, which means that when you want to access the internet, you'll talk to your watch. your watch will be the portal to the internet, and your glasses will teleconference with your home office, even if you're at the beach. Okay, you're at the beach, and your glasses ring, so you pick up your glasses and say hello, and your boss says we have a mandatory meeting at the home office, and you say no problem, just download the conference in my glasses, and I will participate at the meeting.
@@ -82,7 +82,7 @@ That's right. A little radar inside his glasses, warning him.
 What a future!
 
 [00:13:05] Michio Kaku:  
-Also, your your clothes will be intelligent too. You know, and when you go to the bathroom, your toilet will be intelligent and will monitor all your bodily fluids and tell you that you eat too much, you have too much salt and too much sugar in your diet. Your own toilet will tell you this. Now, isn't isn't the future great?
+Also, your clothes will be intelligent too. You know, and when you go to the bathroom, your toilet will be intelligent and will monitor all your bodily fluids and tell you that you eat too much, you have too much salt and too much sugar in your diet. Your own toilet will tell you this. Now, isn't the future great?
 
 [00:13:22] Art Bell:  
 No, not necessarily. I get lectured every time I go to the doctor, and I'm not sure I want to be lectured every time go to take a poop,
@@ -124,13 +124,13 @@ That's right.
 So
 
 [00:14:26] Michio Kaku:  
-You see what the AOL-Time Warner deal is all about. The architecture of the 21st century is not in place yet. It's obvious Microsoft does not dominate stage three. Okay. When Bill Gates wrote that book, The Road Ahead, which was a bestseller, yes, the book was wrong. He had to repudiate large portions of the book, and he came out with a second edition because the first edition neglected to to talk about stage three, where Microsoft is basically largely invisible. That's why Microsoft has been fighting for its life, and that's why AOL made this big deal with Time Warner because AOL does not have access to cable boxes, and that's going to be the future of internet access: DSL and cable boxes.
+You see what the AOL-Time Warner deal is all about. The architecture of the 21st century is not in place yet. It's obvious Microsoft does not dominate stage three. Okay. When Bill Gates wrote that book, The Road Ahead, which was a bestseller, yes, the book was wrong. He had to repudiate large portions of the book, and he came out with a second edition because the first edition neglected to talk about stage three, where Microsoft is basically largely invisible. That's why Microsoft has been fighting for its life, and that's why AOL made this big deal with Time Warner because AOL does not have access to cable boxes, and that's going to be the future of internet access: DSL and cable boxes.
 
 [00:15:07] Art Bell:  
 Well, here's a few things that I don't understand. When we all get DSL or better, and there's that kind of bandwidth spread around, right? What happens to television? What happens to radio? What happens to? I mean, we could just go on and on and on and on. But my industry will begin without television and radio. It doesn't need to go through the air anymore. Not not the way it did anyway. Any more? Is yet?
 
 [00:15:34] Michio Kaku:  
-It can go through the internet, and well, people will be able to access any form of media through their watch, through their glasses, through the the wall screen in their house, and they'll be able to pick and choose what they want. And of course, on one hand, it means a democratic proliferation of channels. Instead of 500 channels, we'll have 5 billion channels. Every human will have a channel. You'll be able to bore millions of people with your baby pictures on the internet, and everyone will have their own channel in the future. But it also means, of course, you'll have big companies like AOL Time Warner,
+It can go through the internet, and well, people will be able to access any form of media through their watch, through their glasses, through the wall screen in their house, and they'll be able to pick and choose what they want. And of course, on one hand, it means a democratic proliferation of channels. Instead of 500 channels, we'll have 5 billion channels. Every human will have a channel. You'll be able to bore millions of people with your baby pictures on the internet, and everyone will have their own channel in the future. But it also means, of course, you'll have big companies like AOL Time Warner,
 
 [00:16:08] Art Bell:  
 And
@@ -142,7 +142,7 @@ They will have shows that are produced with high quality production values. And 
 Just like everybody can have a web page now.
 
 [00:16:26] Michio Kaku:  
-That's right. But now, in the future, you'll have motion picture video of your your your baby pictures on your channel, and you'll be able to be a one man broadcasting network.
+That's right. But now, in the future, you'll have motion picture video of your baby pictures on your channel, and you'll be able to be a one man broadcasting network.
 
 [00:16:37] Art Bell:  
 You are in some ways describing a kind of a hell too, though.
@@ -177,13 +177,13 @@ And
 So that it'll
 
 [00:18:20] Art Bell:  
-Be must buys. You you have to buy something like that.
+Be must buys. You have to buy something like that.
 
 [00:18:23] Michio Kaku:  
-That's right, and that's coming. Okay, but right now there's no demand for it. The the average consumer does not realize how easy it is to get all their credit cards, all their credit buying information. They simply don't know that. Once they figure that out, there's going to be a tremendous demand for privacy, and that's coming.
+That's right, and that's coming. Okay, but right now there's no demand for it. The average consumer does not realize how easy it is to get all their credit cards, all their credit buying information. They simply don't know that. Once they figure that out, there's going to be a tremendous demand for privacy, and that's coming.
 
 [00:18:39] Art Bell:  
-Look, MSNBC the other day had quite a demonstration, and they they pulled up on a supposed secure server, private passwords, financial information on everybody who had bought something or another. Oh, it was horrible.
+Look, MSNBC the other day had quite a demonstration, and they pulled up on a supposed secure server, private passwords, financial information on everybody who had bought something or another. Oh, it was horrible.
 
 [00:18:53] Michio Kaku:  
 Yeah, you see, we physicists and mathematicians created the internet, right? This is our creation. In fact, a physicist wrote the World Wide Web program. You know, the World Wide Web was created exclusively for theoretical physicists in Geneva, Switzerland. So that you all
@@ -225,7 +225,7 @@ Yeah, in fact, I got an email from the War College last year. They read my book 
 Could a cyberwar, in its own way, be as serious as a nuclear war? I mean, what can you imagine?
 
 [00:21:17] Michio Kaku:  
-In some sense, yeah. If if you were able to seize control of an enemy's computer system, you could then turn their munitions against them. Right? You could blind them. You could send spurious signals to them. During the Balkans War, that was the first major war where the United States deliberately messed up banking records, messed up communication protocols, and basically paralyzed the the Yugoslav electronic infrastructure. It's sort of like in a fight, throwing sand in the enemy's eyes.
+In some sense, yeah. If if you were able to seize control of an enemy's computer system, you could then turn their munitions against them. Right? You could blind them. You could send spurious signals to them. During the Balkans War, that was the first major war where the United States deliberately messed up banking records, messed up communication protocols, and basically paralyzed the Yugoslav electronic infrastructure. It's sort of like in a fight, throwing sand in the enemy's eyes.
 
 [00:21:51] Michio Kaku:  
 If you throw sand in the enemy's eyes for a few brief minutes, he's paralyzed, right? He's defenseless. It'll take time for him to get his bearings again, right?
@@ -237,13 +237,13 @@ So you could you could kill a lot of people with a computer.
 That's right, and that's why in the future, okay, the opening shots of a war will be fought with computers first to soften up the enemy, to blind them,
 
 [00:22:17] Art Bell:  
-Basically. And and in fact, Desert Storm was the very brief introduction to that.
+Basically. And in fact, Desert Storm was the very brief introduction to that.
 
 [00:22:22] Michio Kaku:  
 That's right.
 
 [00:22:24] Art Bell:  
-That's some world to imagine. I I remember. I think it was. I think it was a Star Trek, in which a planet was visited where they had wars by computer, and if you were the loser, you had to send so much of your population to be killed immediately. It was sort of a civilized, they thought, way to have a war, you know. And so these people would just march off to the death chambers when the computer determined they had lost. It was really weird. Doctor, hold on. We'll be right back after the bottom of the hour. Doctor Michio Kaku is here, and he's really something.
+That's some world to imagine. I remember. I think it was. I think it was a Star Trek, in which a planet was visited where they had wars by computer, and if you were the loser, you had to send so much of your population to be killed immediately. It was sort of a civilized, they thought, way to have a war, you know. And so these people would just march off to the death chambers when the computer determined they had lost. It was really weird. Doctor, hold on. We'll be right back after the bottom of the hour. Doctor Michio Kaku is here, and he's really something.
 
 [00:24:04] Art Bell:  
 So I wonder if it would be fair to generalize, Professor Kaku, that in the future a war might be won by those with the fastest processor and the most storage.
@@ -258,7 +258,7 @@ Oh, the Nasdaq is absolutely-it's towering up there, based on investments. Do yo
 Well, I think the market is way too high. However, what we are creating is the architecture of the 21st century. That's true. Think of the automobile market. The automobile industry in the 1920s had a had a shakeout, and out of that shakeout came Ford and General Motors. By the 1940s, we're still in that early era. The basic players of cyberspace are not in place yet. People don't realize how infant, what kind of infant technology we're facing right now, and so the basic players, the infrastructure, the lay of the land, is not in place yet.
 
 [00:25:29] Art Bell:  
-Boy, it sure yeah, but it sure is. I heard that a stocker stocks on the Nasdaq were worth more than all of our you know GM and Ford and Chrysler and all of that thrown together. The the worth that they had collected toward the building of this thing that's ahead of us.
+Boy, it sure yeah, but it sure is. I heard that a stocker stocks on the Nasdaq were worth more than all of our you know GM and Ford and Chrysler and all of that thrown together. The worth that they had collected toward the building of this thing that's ahead of us.
 
 [00:25:46] Michio Kaku:  
 Right. Well, I think there's going to be a shakeout, and I think certain people will be burned. However, I think other people will be investing in the future General Motors of cyberspace, and so I think we're going to see the turmoil that also happened in the automobile industry.
@@ -273,7 +273,7 @@ No, I don't think so. Because I think with cyberspace creates wealth, and I thin
 Yes.
 
 [00:26:19] Michio Kaku:  
-And the Chinese government, for example, realizes that they hate the internet. I know the internet is democratic; information flows through. And in the future, you'll be able to download the internet from your watch. But they they realize they don't want to be poor. If they ban the internet, they're going to be poor in the 21st century.
+And the Chinese government, for example, realizes that they hate the internet. I know the internet is democratic; information flows through. And in the future, you'll be able to download the internet from your watch. But they realize they don't want to be poor. If they ban the internet, they're going to be poor in the 21st century.
 
 [00:26:36] Art Bell:  
 Well, they tried.
@@ -288,7 +288,7 @@ For a while, the traffic from China got pretty sparse. But I mean, they're every
 They did not succeed. And same thing in France, by the way. You know, my book hit hit hit Paris just a few months ago, and the French wanted to keep the internet out of France because there were too many English webpages around.
 
 [00:26:56] Michio Kaku:  
-But then they realized that they're going to be poor in the 21st century without the internet. Now they say that let us create French web pages to to compete with English web pages, right?
+But then they realized that they're going to be poor in the 21st century without the internet. Now they say that let us create French web pages to compete with English web pages, right?
 
 [00:27:07] Art Bell:  
 Yeah,
@@ -311,7 +311,7 @@ Right, but you see, prosperity in the future is going to be linked to the intern
 And that's why prosperity, wealth, industrial activity, all that is going to be tied to e-commerce, and that's why nations are going to have to allow the internet in, or else be poor in the 21st century.
 
 [00:27:39] Art Bell:  
-And there will be many that will be poor; those that don't have, in other words, in in some ways, the gap between the haves and have-nots is going to be very sharp, isn't it?
+And there will be many that will be poor; those that don't have, in other words, in some ways, the gap between the haves and have-nots is going to be very sharp, isn't it?
 
 [00:27:50] Michio Kaku:  
 Well, yes and no. You see, I talked to the economists at MIT. They told me that capitalism itself is beginning to change. Adam Smith thought that wealth was based on natural resources, so if you had coffee beans and tin and copper, well, it was
@@ -338,7 +338,7 @@ I was very careful not to spit.
 Good. Somehow, I don't picture you as spitting on the streets of New York either. So
 
 [00:29:06] Michio Kaku:  
-I know I wouldn't do that. So the point here is that this cyberspace revolution is more than just internet stocks. It's actually the the change in the nature of wealth. Wealth creation is going to be more and more hooked to intellectual capital.
+I know I wouldn't do that. So the point here is that this cyberspace revolution is more than just internet stocks. It's actually the change in the nature of wealth. Wealth creation is going to be more and more hooked to intellectual capital.
 
 [00:29:22] Art Bell:  
 Well, look who the wealthiest person in the world is.
@@ -347,7 +347,7 @@ Well, look who the wealthiest person in the world is.
 Yeah, that's right, and he's fighting for his life. Like I said, Microsoft is no longer the giant that it used to be with AOL, Time Warner coming along, and there's going to be more. By the way, you know, it's like a dance card at a dance. You have to fill your dance card with partners.
 
 [00:29:40] Art Bell:  
-Have you seen the the commercial that's running on TV? The guy who's riding home with a computer next to him in the car, and he's got a P5 computer. It says on the box. And he he looks and he's so proud. You know, he's got the latest, the best, the greatest. And as he's looking, he he see he sees a commercial on a billboard for the P5 computer, and a big smile comes on his face and there's these two guys pasting over, P six computer, and you see him, you frowning. Here he is on the way home and his computer is already out of date.
+Have you seen the commercial that's running on TV? The guy who's riding home with a computer next to him in the car, and he's got a P5 computer. It says on the box. And he looks and he's so proud. You know, he's got the latest, the best, the greatest. And as he's looking, he sees a commercial on a billboard for the P5 computer, and a big smile comes on his face and there's these two guys pasting over, P six computer, and you see him, you frowning. Here he is on the way home and his computer is already out of date.
 
 [00:30:10] Michio Kaku:  
 That's right.
@@ -394,7 +394,7 @@ In Asia there's the expression " the nail that sticks out gets hammered down."
 That's right.
 
 [00:32:26] Michio Kaku:  
-Which are opposites, and that's the problem with with the East. So again, when I was touring Singapore, Hong Kong, and Beijing, constantly people were saying that they had to change their educational system because Bill Gates would flunk in Asia. You know, he flunked out of Harvard, right?
+Which are opposites, and that's the problem with the East. So again, when I was touring Singapore, Hong Kong, and Beijing, constantly people were saying that they had to change their educational system because Bill Gates would flunk in Asia. You know, he flunked out of Harvard, right?
 
 [00:32:43] Art Bell:  
 Right.
@@ -408,7 +408,7 @@ So that's why I think the United States will continue the lead in computer power
 We are importing a lot of brain power, aren't we?
 
 [00:33:19] Michio Kaku:  
-Silicon Valley, believe it or not, is 50 foreign born. 50 of the engineers are from Taiwan, India, and places around there, and they they flock to Silicon Valley because this is where the riches are, and they're highly educated. You know, India and Taiwan have highly educated elites, but they leave. They leave because of this brain drain.
+Silicon Valley, believe it or not, is 50 foreign born. 50 of the engineers are from Taiwan, India, and places around there, and they flock to Silicon Valley because this is where the riches are, and they're highly educated. You know, India and Taiwan have highly educated elites, but they leave. They leave because of this brain drain.
 
 [00:33:41] Art Bell:  
 Do you think in this future that you describe, there will be more happy people or more unhappy people?
@@ -426,7 +426,7 @@ Very useful. So the future's going to be a lot of fun, I think.
 Well, it sounds like it. I guess it's a double-edged sword all the way, and it does seem to be coming on very rapidly. One thing that did not come on rapidly, and everybody's still waiting for, is this promised revolution. By now, we were supposed to have robots that would tend to our needs and take care of us and run around and do all the nasty things we didn't want to do. What happened to them?
 
 [00:35:13] Michio Kaku:  
-Okay. Well, first of all, some mathematicians keep claiming every twenty years that in twenty more years we're going to be zoo animals, robot creations that throw peanuts at us and make us dance, just like we make animals dance in zoos. That's not going to happen for many a decade. People in computer science do not understand two big problems. The first is common sense, and the second is vision. Robots can can listen; they don't understand what they hear. They can see; they don't understand what they are looking at. Our most advanced robot, one of them is on Mars. It's the Mars Rover. The Mars Rover has the intelligence of a retarded cockroach. You know, if you see a cockroach on your table and you raise your hand.
+Okay. Well, first of all, some mathematicians keep claiming every twenty years that in twenty more years we're going to be zoo animals, robot creations that throw peanuts at us and make us dance, just like we make animals dance in zoos. That's not going to happen for many a decade. People in computer science do not understand two big problems. The first is common sense, and the second is vision. Robots can listen; they don't understand what they hear. They can see; they don't understand what they are looking at. Our most advanced robot, one of them is on Mars. It's the Mars Rover. The Mars Rover has the intelligence of a retarded cockroach. You know, if you see a cockroach on your table and you raise your hand.
 
 [00:36:00] Art Bell:  
 Actually, it's a retarded, dead cockroach now.
@@ -465,7 +465,7 @@ But when you're talking about the development of molecular, of molecular compute
 That's what it will take.
 
 [00:37:38] Art Bell:  
-Then, then will you? Is do you believe it will be possible one day to have? And I, I don't. Is this the right way to ask it? A self-aware computer.
+Then, then will you? Is do you believe it will be possible one day to have? And I don't. Is this the right way to ask it? A self-aware computer.
 
 [00:37:48] Michio Kaku:  
 I think that eventually we will have silicon consciousness, and this is of course on a timescale now, maybe seventy to one hundred years.
@@ -553,13 +553,13 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 It's more than a brave new world we're talking about, isn't it, Doctor Michio Kaku, Professor Kaku? he is my guest tonight. One of the best minds, really, in the country right now. A man who can break it down so you can understand it. We're talking about longevity. We'll get back to that moment. Once again, Professor Kaku and Professor, if this really does occur, if we can, for example, double or triple our lifespan, or even stop it and reverse it, is that a good thing?
 
 [00:44:42] Michio Kaku:  
-Well, I think it's a good thing because I think the human potential can be fully realized. You realize that the population of Europe is collapsing right now. People just aren't having kids in in Europe anymore. It takes 2.1 children to be have a constant population, and the birth rate in large parts of Europe are down to about 1.7, 1.5. But I think if people live longer, okay, they can have fewer children, live longer, and still have a have a stable population.
+Well, I think it's a good thing because I think the human potential can be fully realized. You realize that the population of Europe is collapsing right now. People just aren't having kids in Europe anymore. It takes 2.1 children to be have a constant population, and the birth rate in large parts of Europe are down to about 1.7, 1.5. But I think if people live longer, okay, they can have fewer children, live longer, and still have a have a stable population.
 
 [00:45:13] Art Bell:  
 Well, that brings up what I what I what touched on here at the top of the hour. I was thinking during the break, we have people without partners now. With this cyber revolution, the complete experience, without getting too graphic here, it seems to me could be embraced by a user. And would the need for a man and the need for a woman to have a man more or less fade into the woodwork?
 
 [00:45:46] Michio Kaku:  
-I don't think so. I think cybersex is going to revolutionize relations between men and women. Of course, but I think initially it's going to increase our interaction between the sexes. Within twenty years, for example, you'll simply talk to the wall screen on Friday night and say, " Mirror, mirror on the wall, who's available on Friday night?" And your wall screen will contact all the other wall screens of people who are also talking to their wall screens, wondering who's available on Friday night, and will match all your characteristics, your choices, income level, looks, all that kind of stuff. And and boom, you'll see all the faces and profiles of people who are able and willing to go out with you on Friday night.
+I don't think so. I think cybersex is going to revolutionize relations between men and women. Of course, but I think initially it's going to increase our interaction between the sexes. Within twenty years, for example, you'll simply talk to the wall screen on Friday night and say, " Mirror, mirror on the wall, who's available on Friday night?" And your wall screen will contact all the other wall screens of people who are also talking to their wall screens, wondering who's available on Friday night, and will match all your characteristics, your choices, income level, looks, all that kind of stuff. And boom, you'll see all the faces and profiles of people who are able and willing to go out with you on Friday night.
 
 [00:46:26] Art Bell:  
 I see, but it would still be a physical, a real physical union. In other words, you wouldn't meet in cyberspace somewhere having a collective experience.
@@ -606,7 +606,7 @@ That's true, isn't it? Right,
 And so the point is that we crave human companionship, and we'll have toys just like we've always had toys. But we're social animals. We'll be able to meet other social animals much better on the internet.
 
 [00:48:25] Art Bell:  
-Well, that was really a good answer because Hugh Hefner could have gone on forever having heaven knows twenty-one year olds all he wanted, and and yet he chose to have a human companion. So you have a good point there. All right, let's turn from this for a second because there have been some really, really, really interesting stories breaking in the news lately, and that's the first thing that caused me to think I wanted to bring you back on. They're talking now about the discovery of lone drifter black holes. That's right. And and the concept is incredible. Black holes that don't stay in the same place, but they sort of waltz around. They move around. And how can that be? How can that be?
+Well, that was really a good answer because Hugh Hefner could have gone on forever having heaven knows twenty-one year olds all he wanted, and yet he chose to have a human companion. So you have a good point there. All right, let's turn from this for a second because there have been some really, really, really interesting stories breaking in the news lately, and that's the first thing that caused me to think I wanted to bring you back on. They're talking now about the discovery of lone drifter black holes. That's right. And the concept is incredible. Black holes that don't stay in the same place, but they sort of waltz around. They move around. And how can that be? How can that be?
 
 [00:49:09] Michio Kaku:  
 That's right. This sent shock waves in Atlanta last week at the 195th meeting of the American Astronomical Society. There were several blockbuster announcements made at that conference. 
@@ -659,7 +659,7 @@ That's what these black holes do. These black holes are like lenses, like think 
 Sure.
 
 [00:52:02] Michio Kaku:  
-And that's how the Hubble Space Telescope detected and confirmed the presence of this black hole, six times the mass of our sun, just drifting, just drifting outside the galactic plane. And so it means that one black holes are more plentiful than we originally thought. They don't have to be in double stars. They don't have to be galactic, and they they can be quite close to the Earth. The closest one, by the way, was also announced at that meeting. The closest black hole is only 1,600 light years away.
+And that's how the Hubble Space Telescope detected and confirmed the presence of this black hole, six times the mass of our sun, just drifting, just drifting outside the galactic plane. And so it means that one black holes are more plentiful than we originally thought. They don't have to be in double stars. They don't have to be galactic, and they can be quite close to the Earth. The closest one, by the way, was also announced at that meeting. The closest black hole is only 1,600 light years away.
 
 [00:52:30] Art Bell:  
 That they know. That's not very far, is it?
@@ -733,16 +733,16 @@ Well, you know, in Physical Review Letters, which is the magazine that we publis
 Warp drive, like in Star Trek.
 
 [00:56:58] Michio Kaku:  
-That's right. Transporters, I think, are out of out of question. But warp drive, we have a theory of warp drive. The problem is you have to have the gasoline, the energy, the the source of energy that drives the the warp drive.
+That's right. Transporters, I think, are out of out of question. But warp drive, we have a theory of warp drive. The problem is you have to have the gasoline, the energy, the source of energy that drives the warp drive.
 
 [00:57:13] Art Bell:  
 And if you have that, you could bend space.
 
 [00:57:15] Michio Kaku:  
-That's right. You could stretch space, bend space, and make it curl back on itself. And then, yeah, then you're talking about a type two or a type three civilization that would use wormholes, and things like this to to go between distances. And again, this is not for us. We're type zero. We're barely we're barely out of the cradle.
+That's right. You could stretch space, bend space, and make it curl back on itself. And then, yeah, then you're talking about a type two or a type three civilization that would use wormholes, and things like this to go between distances. And again, this is not for us. We're type zero. We're barely we're barely out of the cradle.
 
 [00:57:35] Art Bell:  
-But but the presumption would be there are type twos and type threes out there, right?
+But the presumption would be there are type twos and type threes out there, right?
 
 [00:57:40] Michio Kaku:  
 That's right.
@@ -806,7 +806,7 @@ So, is it then odd or not a surprise that so far SETI and all the programs that 
 That's right. The galaxy could be teeming, teeming with radio messages and signals and communications and sitcoms and what have you, and we're simply too primitive to decode it, again, if you're sitting, if you're an ant hill sitting next to a six-lane superhighway, the ants wouldn't even know there was a six-lane superhighway next to them.
 
 [01:02:23] Art Bell:  
-I've got you. All right, hold on, doctor. We're at the bottom of another hour. Doctor Michio, Professor Michio Kaku is here, and we're talking about all kinds of stuff. And now, you know, they've got this person who's going to make a black hole in in his basement. I'll tell you more about that in a moment.
+I've got you. All right, hold on, doctor. We're at the bottom of another hour. Doctor Michio, Professor Michio Kaku is here, and we're talking about all kinds of stuff. And now, you know, they've got this person who's going to make a black hole in his basement. I'll tell you more about that in a moment.
 
 [01:03:58] Ross Mitchell:  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two, or use the wildcard line at one seven seven five seven two seven twelve ninety five. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -819,7 +819,7 @@ Let me read this from the BBC: A physicist has suggested that a peculiar type of
 However, the creation of a black hole on Earth was not thought to be feasible until now. Theoretical calculations carried out by King Saud University in Saudi Arabia, of all places, suggest it would be rather easy to make a black hole in the laboratory, but it would not be a black hole as we have imagined them. It would be a black hole for electrons only. All other particles and light, get this, would be able to pass in and out of the black hole. But once an electron, an electron went inside. It would be forever trapped. Doctor, is all of that possible?
 
 [01:06:49] Michio Kaku:  
-Well, when you take a look at basement black holes, you have to realize that if I take the sun, the sun, and squeeze it to about a mile, one mile, then it would collapse into a black hole. That's how much black holes weigh. They're incredible devices. I mean, objects weighing basically larger than the sun to be compressed down to a mile. Now, when we physicists do these calculations on basement black holes, these calculations, of course, assume that we have access to unlimited amounts of energy and we can squeeze them to incredible distances to create a black hole that weighs as much as the Earth. You would have to squeeze the Earth down to a thimble, okay, and then it would start to implode. However, my friend Alan Guth, MIT physicist and author of the inflationary universe idea, he did a calculation of what it would take to create a universe in your your basement.
+Well, when you take a look at basement black holes, you have to realize that if I take the sun, the sun, and squeeze it to about a mile, one mile, then it would collapse into a black hole. That's how much black holes weigh. They're incredible devices. I mean, objects weighing basically larger than the sun to be compressed down to a mile. Now, when we physicists do these calculations on basement black holes, these calculations, of course, assume that we have access to unlimited amounts of energy and we can squeeze them to incredible distances to create a black hole that weighs as much as the Earth. You would have to squeeze the Earth down to a thimble, okay, and then it would start to implode. However, my friend Alan Guth, MIT physicist and author of the inflationary universe idea, he did a calculation of what it would take to create a universe in your basement.
 
 [01:07:46] Art Bell:  
 A universe.
@@ -843,7 +843,7 @@ And he said, well, yeah. He calculated would be equivalent to about maybe a few 
 Well, there are, but there are people in your line of work who are contemplating this sort of thing.
 
 [01:08:39] Michio Kaku:  
-Yes, but again, the energy output is is is that of a Type II civilization. You would have to be at least Type II before you can even conceive of playing with the energy output of a star. Okay, and a hundred trillion trillion degrees, of course, is is a trillion times the the temperature of a supernova.
+Yes, but again, the energy output is that of a Type II civilization. You would have to be at least Type II before you can even conceive of playing with the energy output of a star. Okay, and a hundred trillion trillion degrees, of course, is a trillion times the temperature of a supernova.
 
 [01:08:59] Art Bell:  
 Right,
@@ -861,7 +861,7 @@ Well, that leap was an energy leap of 100 million from chemical explosions to th
 Yes, 100 million.
 
 [01:09:36] Michio Kaku:  
-The ratio is about 100 million. That was the leap to to hydrogen bombs, and now we're talking about another leap, even bigger than that, to a black hole. Okay. Again, if you take the sun, compress it to about a mile across, that is a Schwarzschild radius or the event horizon of the sun. Then the sun would implode and become a black hole. Now the sun cannot do that. Gravity is not powerful enough to squeeze the sun to about a mile. Therefore, our sun will not become a black hole. Our sun will, when the sun dies, the sun will die basically as a white dwarf. It will not become a black hole. But larger stars, you know, 10 to 50 times larger than our sun, will in fact become black holes.
+The ratio is about 100 million. That was the leap to hydrogen bombs, and now we're talking about another leap, even bigger than that, to a black hole. Okay. Again, if you take the sun, compress it to about a mile across, that is a Schwarzschild radius or the event horizon of the sun. Then the sun would implode and become a black hole. Now the sun cannot do that. Gravity is not powerful enough to squeeze the sun to about a mile. Therefore, our sun will not become a black hole. Our sun will, when the sun dies, the sun will die basically as a white dwarf. It will not become a black hole. But larger stars, you know, 10 to 50 times larger than our sun, will in fact become black holes.
 
 [01:10:18] Art Bell:  
 You would need that much more mass.
@@ -897,7 +897,7 @@ And so it wouldn't even notice Bruce Willis throwing a hydrogen bomb at it, like
 They wouldn't even notice us as as it came by and destroyed us.
 
 [01:11:52] Michio Kaku:  
-That's right. As it sort of came barreling by, and it would basically just swallow up the sun. It would swallow up the sun and the the solar system with it, okay. So that's going to be a potential problem that we're going to have to worry about, you know, maybe millions of years into the future. But it's something to think about that there are a lot of things out there now in the universe.
+That's right. As it sort of came barreling by, and it would basically just swallow up the sun. It would swallow up the sun and the solar system with it, okay. So that's going to be a potential problem that we're going to have to worry about, you know, maybe millions of years into the future. But it's something to think about that there are a lot of things out there now in the universe.
 
 [01:12:13] Art Bell:  
 How do you know it's going to be millions of years in the future?
@@ -924,7 +924,7 @@ Yes.
 Because Mars was tropical when the Earth was steaming hot.
 
 [01:12:57] Art Bell:  
-Exactly. So, see, you you said no planet killers, but that's why I brought up Mars. It seems like Mars kind of died.
+Exactly. So, see, you said no planet killers, but that's why I brought up Mars. It seems like Mars kind of died.
 
 [01:13:03] Michio Kaku:  
 Yeah, Mars kind of died. It's a frozen desert. Most of its surface is below the freezing point of water, and so and it's the gravity is too weak, so that most of the water pretty much drifted into outer space or froze into the ice caps and the permafrost. So Mars is a potential future of the Earth unless we unless we be careful. However, there are some people at NASA who've set up a web page to look at terraforming Mars? So that's a possibility because at some point we're going to have to leave the Earth. We really have no choice. I was on the Discovery Channel a few months ago talking about this. It was called Exodus Earth.
@@ -975,7 +975,7 @@ It was shocking. When I read that, I almost fell off my chair.
 Same here.
 
 [01:15:33] Michio Kaku:  
-That's right. They didn't tell us this because it was the height of the Cold War. But periodic visits to the Arctic with the Nautilus and many other nuclear-powered submarines were able to calculate the thickness of the ice, and the ice cover of the Arctic is is about half the way it was at the beginning of the Cold War.
+That's right. They didn't tell us this because it was the height of the Cold War. But periodic visits to the Arctic with the Nautilus and many other nuclear-powered submarines were able to calculate the thickness of the ice, and the ice cover of the Arctic is about half the way it was at the beginning of the Cold War.
 
 [01:15:53] Art Bell:  
 Yeah.
@@ -1007,7 +1007,7 @@ For example, I live in Manhattan, and the subway system could be very easily eng
 Well, that'll be it for Curtis Sliwa.
 
 [01:17:09] Michio Kaku:  
-That's right. And and even even without having sea level rise engulf Wall Street. You could have paralysis of major cities simply because of storms that will then fling water into the cities. New Orleans has to worry about this because parts of New Orleans are actually below sea level. Holland has to worry about this because of the dikes and coastal cities. And most humans live on the coast are going to have to worry about this. So if I were you, I would not think about buying beachfront property too soon.
+That's right. And even even without having sea level rise engulf Wall Street. You could have paralysis of major cities simply because of storms that will then fling water into the cities. New Orleans has to worry about this because parts of New Orleans are actually below sea level. Holland has to worry about this because of the dikes and coastal cities. And most humans live on the coast are going to have to worry about this. So if I were you, I would not think about buying beachfront property too soon.
 
 [01:17:42] Art Bell:  
 I hear you. There have been examples recently of monster storms. One, for example, actually no two, that hit France and knocked down a third of the trees in France.
@@ -1019,7 +1019,7 @@ That's right. And the Palace of Versailles lost a few thousand trees. That's rig
 And just two days ago, every single network, like somebody threw a switch, did a great big story on whoa climate change. Mm-hmm. It's like everybody woke up at once. I don't know. The media works that way somehow. And suddenly, it was climate change. This big horseshoe thing they've now found in the Pacific, La Niña and El Niño. They don't explain what's going on anymore. So now they have this horseshoe thing they're talking about. Mm-hmm. And they're talking about a generation of climate change.
 
 [01:18:48] Michio Kaku:  
-That's right, and the Europeans are definitely worried about this. You know, the Alps may melt. The the ice caps could very well melt within fifty years. And also, if you probably look at a map of the Earth, you realize that England is actually quite north, has a northerly latitude.
+That's right, and the Europeans are definitely worried about this. You know, the Alps may melt. The ice caps could very well melt within fifty years. And also, if you probably look at a map of the Earth, you realize that England is actually quite north, has a northerly latitude.
 
 [01:19:05] Art Bell:  
 That's right.
@@ -1037,7 +1037,7 @@ Is because of the water, the warm water of the Gulf Stream.
 Thank you. The currents, right? The North
 
 [01:19:20] Michio Kaku:  
-Atlantic current, up up Canada, up to Greenland, and into England. And if that if that ocean current is disrupted, because of the of the changes in in the weather of the Earth, that means you could freeze a large parts of Europe and create a mini ice age.
+Atlantic current, up up Canada, up to Greenland, and into England. And if that if that ocean current is disrupted, because of the of the changes in the weather of the Earth, that means you could freeze a large parts of Europe and create a mini ice age.
 
 [01:19:38] Art Bell:  
 Exactly. In other words, if you took, for example, all of the ice at the Arctic and began to add this cold fresh water to the salt water, why there's no telling what might happen.
@@ -1046,10 +1046,10 @@ Exactly. In other words, if you took, for example, all of the ice at the Arctic 
 That's right. In other words, if the ice shelves were to gradually break up and huge chunks the size of Delaware have already broken up, by the way, broken off the Antarctic, the immediate danger would not necessarily be sea level rise. The immediate danger would be a disruption of the ocean currents. And if these ocean currents are disrupted, that means warm water will not wind up where it should go, like to England, and a disruption of that belt of warm water to England could freeze large parts of Europe. And it's happened in the past, by the way. You know, 10,000 years ago, we now realize there was a very major shift in sea level rise about 10,000 years ago, and it happened within about just a few years. Just a few years, this gigantic rise in sea level took place.
 
 [01:20:37] Art Bell:  
-Well, they they found these woolly mammoths, you know, with all the green things in their bellies undigested. Where the green things come from, and how could they have been so quickly frozen?
+Well, they found these woolly mammoths, you know, with all the green things in their bellies undigested. Where the green things come from, and how could they have been so quickly frozen?
 
 [01:20:46] Michio Kaku:  
-In fact, you're going to see a lot of prehistoric men and women and mammoths thawing out because the ice cover is thawing out universally over the planet Earth. Every piece of ice on the planet Earth is gradually receding, and it's leaving behind frozen carcasses that have been frozen for thousands of years, and they've been stable for thousands of years, stable. And all of a sudden we see them, okay? And you're going to have more and more science specials on on frozen humans and frozen mammoths that are discovered as the glaciers recede, which is a warning. The past is is warning the present that we're monkeying with cosmic forces by heating up the the temperature of the Earth.
+In fact, you're going to see a lot of prehistoric men and women and mammoths thawing out because the ice cover is thawing out universally over the planet Earth. Every piece of ice on the planet Earth is gradually receding, and it's leaving behind frozen carcasses that have been frozen for thousands of years, and they've been stable for thousands of years, stable. And all of a sudden we see them, okay? And you're going to have more and more science specials on frozen humans and frozen mammoths that are discovered as the glaciers recede, which is a warning. The past is warning the present that we're monkeying with cosmic forces by heating up the temperature of the Earth.
 
 [01:21:29] Art Bell:  
 Well, I think the argument has pretty much ceased about the fact that it is changing. The argument continues to rage about whether man's hand is playing a big part in it or not much of a part in it. You know, it's a natural cycle that's occurring.
@@ -1084,7 +1084,7 @@ And plus, the orbit of that satellite was decaying with time. As a consequence, 
 Oh, you mean the people who run our space program could get numbers wrong?
 
 [01:22:23] Michio Kaku:  
-That's right. They got the numbers wrong, and that's why the spurious results were were being published showing that the Earth was cooling rather than heating up because the satellite itself was miscalibrated.
+That's right. They got the numbers wrong, and that's why the spurious results were being published showing that the Earth was cooling rather than heating up because the satellite itself was miscalibrated.
 
 [01:22:36] Art Bell:  
 It makes mistakes like
@@ -1182,7 +1182,7 @@ All right, thank you. I don't frequently read an entire fax, doctor, but I want 
 Was that what made the teams special, or was it the intangibles? All those teams had things you couldn't measure, like heart, guts, grittiness, unity. The closer we as humans become to computers, the better our statistics will be. Less error, less anger, less sadness. However, there will also be less triumph, less heart, and less soul. Y'all will look good on paper. No longer will we be able to dig down deep and perform those last-minute comebacks, those memorable moments. That's what they're made of. I'll miss those intangibles. That's what human imperfection has to offer. That's from Tom in Boise. Does that make sense?
 
 [01:32:31] Michio Kaku:  
-I think that makes a lot of sense. Some people look at computers as being cold and unemotional, and they're right. They're adding machines. We keep forgetting the fact that computers are glorified adding machines, and as a consequence, the spiritual dimension is not going to be fulfilled in cyberspace. Some people go into cyberspace thinking they're going to find spirituality, meaning, an attachment to things larger than their sense of self. That's not going to happen. You don't find fulfillment in cyberspace. We create our own meaning. We create our own destiny. We create our own sense of of oneness with the universe. And so, cyberspace will give us opportunities. And that's my point. We'll have options that our parents never had. We'll have options that our grandparents could only dream of in the future. And in the future, we will gradually have the power of a god.
+I think that makes a lot of sense. Some people look at computers as being cold and unemotional, and they're right. They're adding machines. We keep forgetting the fact that computers are glorified adding machines, and as a consequence, the spiritual dimension is not going to be fulfilled in cyberspace. Some people go into cyberspace thinking they're going to find spirituality, meaning, an attachment to things larger than their sense of self. That's not going to happen. You don't find fulfillment in cyberspace. We create our own meaning. We create our own destiny. We create our own sense of oneness with the universe. And so, cyberspace will give us opportunities. And that's my point. We'll have options that our parents never had. We'll have options that our grandparents could only dream of in the future. And in the future, we will gradually have the power of a god.
 
 [01:33:24] Art Bell:  
 Well, I was going to say, Doctor, though we might not do that in cyberspace, meet our spiritual selves. What about as we move to a type two or a type three? If we make it, odds are fairly small. But if we make it, will we eventually either meet God or realize we are God.
@@ -1196,7 +1196,7 @@ The question is, do we have the wisdom of Solomon to go with this tremendous pow
 To them, we would be gods.
 
 [01:34:40] Michio Kaku:  
-That's right, and that's happening fairly soon. Already, we can create designer animals. Within 20 years, it'll be possible to create designer children. And when we can create children in our own image, is this could create havoc because every parent will want a monkey with the genes of their children, and that's why we have to be able to democratically decide which way the human race wants to go with this technology. We'll be able to create designer children and eliminate disease, which I'm all for. But somebody is going to want to tinker with their kids to make them prettier, to have them enhanced with enhanced musical ability and and and and different kinds of abilities to to do well on in college, and I think that could create a very bad skewing of the human race as every parent begins to mess with the characteristics of their children.
+That's right, and that's happening fairly soon. Already, we can create designer animals. Within 20 years, it'll be possible to create designer children. And when we can create children in our own image, is this could create havoc because every parent will want a monkey with the genes of their children, and that's why we have to be able to democratically decide which way the human race wants to go with this technology. We'll be able to create designer children and eliminate disease, which I'm all for. But somebody is going to want to tinker with their kids to make them prettier, to have them enhanced with enhanced musical ability and different kinds of abilities to do well on in college, and I think that could create a very bad skewing of the human race as every parent begins to mess with the characteristics of their children.
 
 [01:35:31] Art Bell:  
 So you do have some reservations.
@@ -1216,10 +1216,10 @@ And this means that we'll have access to more democratic input. So 1984 is not g
 The internet is unstoppable, and that's why 1984, this nightmarish vision of Big Brother, is not going to happen. Like I said, the real problem is Little Brother.
 
 [01:36:34] Art Bell:  
-Yeah, well, I I would worry more about ultimately not so much our the fact that we cannot stop the internet, but perhaps that eventually the internet will be in charge of us, in a kind of a sense.
+Yeah, well, I would worry more about ultimately not so much our the fact that we cannot stop the internet, but perhaps that eventually the internet will be in charge of us, in a kind of a sense.
 
 [01:36:50] Michio Kaku:  
-No, I don't think so. Think of the highway. You know, the interstate highway system that really helped to to make America leap into the into the the twentieth century with the development of interstate highway system. And now we're gradually going to be putting intelligence on the United Highway System with chips in the roads and what have you. But that doesn't mean that the highway system seizes control of America. The internet has no intelligence. A cockroach has more intelligence than the internet.
+No, I don't think so. Think of the highway. You know, the interstate highway system that really helped to make America leap into the into the twentieth century with the development of interstate highway system. And now we're gradually going to be putting intelligence on the United Highway System with chips in the roads and what have you. But that doesn't mean that the highway system seizes control of America. The internet has no intelligence. A cockroach has more intelligence than the internet.
 
 [01:37:16] Art Bell:  
 The present internet,
@@ -1255,7 +1255,7 @@ Hi, my name is Dobbin from East Greenwich, New York.
 Yes, sir.
 
 [01:39:21] Caller 2 (Dobbin):  
-Really fascinating show. I'm really enjoying it a lot. There's so many questions I could ask, but the one thing that's really sort of scary to me is the the thought of these roving black holes. And something that just popped in my mind-it's a real curiosity-is what what should happen if one of these wandering black holes should run into a stationary black hole?
+Really fascinating show. I'm really enjoying it a lot. There's so many questions I could ask, but the one thing that's really sort of scary to me is the thought of these roving black holes. And something that just popped in my mind-it's a real curiosity-is what what should happen if one of these wandering black holes should run into a stationary black hole?
 
 [01:39:45] Michio Kaku:  
 Oh, we have computer simulations of this. We have supercomputers now that can shoot two black holes into each other.
@@ -1278,7 +1278,7 @@ That would not be good.
 [01:40:58] Michio Kaku:  
 That would not be good. 
 
-However, these wandering black holes are kind of scary because you would have no warning. It's like again the the invisible predator in the movie Predator. They're invisible, and you would not have much warning if one of these things got very close to you. The only warning you would really have is the distortion of starlight and the fact that planets are beginning to wobble in their orbits around the sun. That Pluto would be missing, basically.
+However, these wandering black holes are kind of scary because you would have no warning. It's like again the invisible predator in the movie Predator. They're invisible, and you would not have much warning if one of these things got very close to you. The only warning you would really have is the distortion of starlight and the fact that planets are beginning to wobble in their orbits around the sun. That Pluto would be missing, basically.
 
 [01:41:22] Art Bell:  
 So in other words, some astronomer would be looking at the output of Hubble. Everything would begin to get real blurry and shifting.
@@ -1335,7 +1335,7 @@ I tried to tell you that last night. My fingers were hurting trying to get throu
 Well, thank you.
 
 [01:42:51] Caller 3 (Gino):  
-And also, as far as Michio, with your visions, you did the special here on BAI, and I, I, I, everything I was hearing you say with the scientists, you know, there is a man who has somehow not been noticed too much, and I think he gives a lot, a lot of inspiration, a lot of hope for dealing with all these questions of power and so on down the road, and is a man named Edgar Cayce, and everything I've heard you say about clones and and mixing, you know, people being able to do things with animals, where pig will fly in six more years, he talked all about these things many years ago before this got really big. I mean, he died in 45. But you think of World War One, World War Two, the Dead Sea Scrolls. What they'll say? He had Nikola Tesla going to him, Thomas Edison. But most importantly, he said for dealing with these coming times, where power and wisdom very really go together, as Einstein said. Individually, for everybody listening, he he did recommend highly that everybody has a place inside them that'll help them to navigate these waters. If they would take care of their body, which he saw as a temple.
+And also, as far as Michio, with your visions, you did the special here on BAI, and I, I, I, everything I was hearing you say with the scientists, you know, there is a man who has somehow not been noticed too much, and I think he gives a lot, a lot of inspiration, a lot of hope for dealing with all these questions of power and so on down the road, and is a man named Edgar Cayce, and everything I've heard you say about clones and mixing, you know, people being able to do things with animals, where pig will fly in six more years, he talked all about these things many years ago before this got really big. I mean, he died in 45. But you think of World War One, World War Two, the Dead Sea Scrolls. What they'll say? He had Nikola Tesla going to him, Thomas Edison. But most importantly, he said for dealing with these coming times, where power and wisdom very really go together, as Einstein said. Individually, for everybody listening, he did recommend highly that everybody has a place inside them that'll help them to navigate these waters. If they would take care of their body, which he saw as a temple.
 
 [01:43:59] Art Bell:  
 All right, caller, hold on. We'll come back to you after the break, which is where we are right now. Coming up right now, we'll be right back. Don't touch that dial. I'm Art Bell, and this is Coast to Coast AM, raging through the nighttime like a freight train. We'll be right back.
@@ -1390,10 +1390,10 @@ Right. So that that was that was not a very flattering portrayal of scientists i
 Movie. All right. Here's something that should concern us today. We all talk about the weather, apparent climate change that's underway right now. Obviously, there would be thinking about efforts to remediate the change or even control the weather. Do you suppose that's going on right now, or will be shortly?
 
 [01:50:05] Michio Kaku:  
-Well, a Type One civilization, by definition, could control or manipulate the weather because they control planetary forces. But we are maybe a hundred years away from attaining Type One status. You can you can just do the math on a sheet on a sheet of paper. We don't have the energy output to do that, which means that we're going to be at the mercy we're going to be at the mercy of a lot of climate change into the next decade without the ability to to change it.
+Well, a Type One civilization, by definition, could control or manipulate the weather because they control planetary forces. But we are maybe a hundred years away from attaining Type One status. You can you can just do the math on a sheet on a sheet of paper. We don't have the energy output to do that, which means that we're going to be at the mercy we're going to be at the mercy of a lot of climate change into the next decade without the ability to change it.
 
 [01:50:34] Art Bell:  
-There's an interesting Air Force website where they they actually claim we will own the weather.
+There's an interesting Air Force website where they actually claim we will own the weather.
 
 [01:50:40] Michio Kaku:  
 Well, I read that website. They only claim that they can tweak the weather. For example, the CIA tried to seed the clouds over Vietnam during the Vietnam War to enhance the monsoon season,
@@ -1435,7 +1435,7 @@ That's what I'm saying. Commercially viable.
 Right. And that means that within 20, 30 years, we're going to see a dramatic increase in the price of oil as the price to reclaim oil starts to skyrocket. At that point, there's going to be a massive disruption of industry. That's why I say that we should gradually begin to wean ourselves away from the internal combustion engine now, so that 20, 30 years down the line, we don't have this massive disruption as we have fuel prices beginning to soar through the roof. And that's why I think that we have to gradually make the transition to the fuel cell car, the electric car, wind power, solar power, for self-interest, because we are going to have a disruption as we gradually run out of oil.
 
 [01:53:01] Art Bell:  
-I I absolutely agree with that. But the the problem is we have these massive mega corporations that are retrieving, distributing the oil, and you know they have the gold, and those people have the gold rule.
+I absolutely agree with that. But the problem is we have these massive mega corporations that are retrieving, distributing the oil, and you know they have the gold, and those people have the gold rule.
 
 [01:53:19] Michio Kaku:  
 That's right. Which means that we will probably face a catastrophic planetary crisis before the governments of the world wake up and say to themselves, " Oh my God, I didn't realize it was that bad." So we're going to play it very close to the edge. Humanity has always lived very close to the edge. Humanity as a whole never moves unless they see crisis staring at them in the face, and that's what's going to happen. 
@@ -1531,7 +1531,7 @@ We had that epiphany, looking at the universe and realizing that the Earth was n
 Yes,
 
 [01:58:56] Michio Kaku:  
-It's more convenient to talk that way. It's much easier for me to talk in equations. When I talk to another physicist, we we talk in blocks of equations. We use certain words to represent blocks of mathematical structures. It's very convenient to talk that way, and so when an outsider listens in to us physicists talking about superstring theory in the tenth dimension, they think that we're nuts, absolutely nuts, because we're using English words that have no meaning put together when we talk about hyperspace, and so we've lost that sense of wonder. We lost that sense of childlike attachment to that first moment of epiphany, that when we looked at the sky and realized that we're part of a bigger universe, which is kind of a shame, you know. 
+It's more convenient to talk that way. It's much easier for me to talk in equations. When I talk to another physicist, we talk in blocks of equations. We use certain words to represent blocks of mathematical structures. It's very convenient to talk that way, and so when an outsider listens in to us physicists talking about superstring theory in the tenth dimension, they think that we're nuts, absolutely nuts, because we're using English words that have no meaning put together when we talk about hyperspace, and so we've lost that sense of wonder. We lost that sense of childlike attachment to that first moment of epiphany, that when we looked at the sky and realized that we're part of a bigger universe, which is kind of a shame, you know. 
 
 But now, you know, now that the Cold War is over, we scientists have to sing for our supper, because Congress has been cutting our budget,
 
