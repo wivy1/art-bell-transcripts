@@ -956,7 +956,7 @@ Well, it should be done. There's no question in my mind; it should be done. And 
 Probably.
 
 [01:23:52] Charles Till:  
-But I, in my- Look,, my argument is an extremely simple one. Unless you can develop a form of electrical power that has essentially infinite fuel. Nuclear is a very difficult technology, and it probably isn't worthwhile unless it can take a very large portion of the nation and the world's energy needs. Service those needs.
+But I, in my- Look, my argument is an extremely simple one. Unless you can develop a form of electrical power that has essentially infinite fuel. Nuclear is a very difficult technology, and it probably isn't worthwhile unless it can take a very large portion of the nation and the world's energy needs. Service those needs.
 
 [01:24:26] Art Bell:  
 Is that- You know, I feel as I listen to you that you do feel that it is possible. I mean,

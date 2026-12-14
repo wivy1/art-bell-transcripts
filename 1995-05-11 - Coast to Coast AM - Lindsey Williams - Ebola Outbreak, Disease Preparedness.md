@@ -1006,7 +1006,7 @@ No. Well, yeah, but I know a little bit. I know a little bit. The last few pages
 Yeah.
 
 [01:48:28] Caller 3 (Pete):  
-And since the first case of, let's say, Marburg, which is the elder sister of all these viruses, of these Ebola viruses,, first appeared in like 1967, this is going on 30 years that this has been happening.
+And since the first case of, let's say, Marburg, which is the elder sister of all these viruses, of these Ebola viruses, first appeared in like 1967, this is going on 30 years that this has been happening.
 
 [01:48:41] Art Bell:  
 All right, caller. We sure, sure appreciate the call. I don't know. There wasn't really a question there. That was just a real worried customer. And Lindsey, I guess you would say he's justified in being worried.

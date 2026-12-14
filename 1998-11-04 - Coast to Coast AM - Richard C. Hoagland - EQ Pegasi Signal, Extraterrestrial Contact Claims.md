@@ -622,7 +622,7 @@ To cover up the fact that there really is a signal?
 That's right. And you know it's that old joke: if you build it, they will come. What the GeoCities site did was to basically put out the story based around, in part, the BBC Doctor Whitehouse, the BBC science editor,
 
 [00:44:34] Art Bell:  
-Which is really where all this took off. Without the BBC, folks,, I think that this never would have blown up. The BBC ran the story, and then of course everybody took off.
+Which is really where all this took off. Without the BBC, folks, I think that this never would have blown up. The BBC ran the story, and then of course everybody took off.
 
 [00:44:42] Richard C. Hoagland:  
 So of course that raises the question: Does Doctor Whitehouse, as an alum of Jodrell Bank, know something that we don't know, and was hoping that there'd be other confirmations? In other words, what we're really getting into is a very philosophical area. It's kind of like why the Australians got a signal but claim they haven't got one. I don't think it's conspiracy. I think it's educational dysfunction. It's the Wright brothers thing. It's the 1903 story of flying heavier-than-air craft in a psychological environment, a political environment where that is known to be impossible. And as you said, they flew for two years, and the American press never wrote a story because, of course, it had to be a hoax. I think the SETI people are in the same vein, and we know this because of our very sad and long experience with the Cydonia problem. Remember, the main problem that Cydonia presents is that aliens don't stay safely at home, picking up you know telephones and calling you know across interstellar space.

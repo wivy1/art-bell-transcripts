@@ -593,7 +593,7 @@ Are there any new souls? I mean, it's the age-old question. If there is reincarn
 [00:56:20] Chet Snow:  
 Two things. Ed Cayce said that basically the souls that are here on the earth plane and going through the human experience all were formed together. There are new souls being created for other systems in this universe and other parts of this physical creation. The reason that we have more now, or seems to have more now, is two. One is that souls choose to come back at varying intervals, and the intervals are growing shorter. And they have been growing shorter and shorter in the last several hundred years as we're coming up to the end of certain number of cycles, and you might call it a graduation or a harvest, is what I call it. What I was given in my book about this, and the second thing is, and this is a concept that is out there, and it does seem to be true. I've had some experience with this myself. Is that we have at certain times as we go through our evolution the ability to incarnate in more than one body, and especially when more bodies become available, as when population goes up due to medicine, due to science, due to all the positive things about our civilization.
 
-And, you know,, I don't think it's all negative. I think we have to applaud humanity for some of the things that we have done here on this earth. And so I'm not a Luddite.
+And, you know, I don't think it's all negative. I think we have to applaud humanity for some of the things that we have done here on this earth. And so I'm not a Luddite.
 
 [00:57:35] Art Bell:  
 Or you're right. It's not all bad.
@@ -930,7 +930,7 @@ Sure,
 And I'm telling you, I see a steep downward curve in terms of social behavior and dysfunctional behavior,
 
 [01:21:02] Chet Snow:  
-And, of course,, being a therapist and someone who works with people who have taken a step, obviously, toward self-healing, I see people coming toward greater and greater integration in themselves and in their lives, and so it's a very different perspective. One thing I might say though is that the darkness of the shadow in part depends on the brilliance of the light.
+And, of course, being a therapist and someone who works with people who have taken a step, obviously, toward self-healing, I see people coming toward greater and greater integration in themselves and in their lives, and so it's a very different perspective. One thing I might say though is that the darkness of the shadow in part depends on the brilliance of the light.
 
 [01:21:28] Art Bell:  
 Fair enough. All right. Let's go back to the phones. West of the Rockies, you're on the air with Dr. Snow. Hi.
@@ -1236,7 +1236,7 @@ And we shove them off into retirement centers.
 We are disconnected,
 
 [01:44:40] Chet Snow:  
-And so that disconnection process is it's inevitable. Almost that it's going to bring out in some people these dark sides, and, in effect,, both things are happening at once. We're being subjected to tremendous amounts of violence that aren't real because they're just on a television screen. They're not real. They're not. We don't. How many people see real blood?
+And so that disconnection process is it's inevitable. Almost that it's going to bring out in some people these dark sides, and, in effect, both things are happening at once. We're being subjected to tremendous amounts of violence that aren't real because they're just on a television screen. They're not real. They're not. We don't. How many people see real blood?
 
 It's not a pleasant sight when you're really in it. I agree entirely with that.
 
@@ -1322,7 +1322,7 @@ Well, okay, and for the end times, you know, if people would look at the Bible, 
 All right, we don't Bible quote, but
 
 [01:48:28] Chet Snow:  
-Well, I, you know,, I'm not perhaps of his political or you know, religious persuasion entirely. But yes, I have studied all of that. It is in my book, Mass Dreams of the Future. Most of that, I do feel, has some basis in fact. And in fact, I think that the one of the most positive and wonderful aspects of these changes are that they will lead us into a world in which there will be a return of something we can - you can call the Christ force if you wish. Other people may call it the Buddha force or whatever, but there will be the return of some spiritual consciousness of God to the earth and to a very changed world. And so I think that that's a positive part.
+Well, I, you know, I'm not perhaps of his political or you know, religious persuasion entirely. But yes, I have studied all of that. It is in my book, Mass Dreams of the Future. Most of that, I do feel, has some basis in fact. And in fact, I think that the one of the most positive and wonderful aspects of these changes are that they will lead us into a world in which there will be a return of something we can - you can call the Christ force if you wish. Other people may call it the Buddha force or whatever, but there will be the return of some spiritual consciousness of God to the earth and to a very changed world. And so I think that that's a positive part.
 
 [01:49:08] Art Bell:  
 Well, there are positives, and for as negative as I've been all the way through this program, there are positives, and one of them was that photograph or the set of photographs I saw the other day. Doctor Snow, we are out of time.

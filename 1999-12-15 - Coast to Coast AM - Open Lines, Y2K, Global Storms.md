@@ -163,7 +163,7 @@ Because in the 50s, 60s, early 70s, they actually had tunes. They actually had m
 Oh yeah.
 
 [00:38:57] Art Bell:  
-And if they were to play something like, you know,, you hear on the radio today.
+And if they were to play something like, you know, you hear on the radio today.
 
 [00:39:02] Caller 3 (Barry):  
 Wouldn't go.

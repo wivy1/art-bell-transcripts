@@ -148,7 +148,7 @@ Oh, definitely, definitely. We supplied them with enough nutrients and water to 
 Huh. I suppose something like that could ultimately get out of control, and you could have reproducing bugs that would infest the spacecraft entirely.
 
 [00:17:50] Robert Bigelow:  
-Well, they're in a closed environment. They are- The spacecraft's avionic systems and other kinds of hardware, of course,, protected from anything that could cause a contamination. So all those little critters are in sealed containers, and they have their own little environment there. And-
+Well, they're in a closed environment. They are- The spacecraft's avionic systems and other kinds of hardware, of course, protected from anything that could cause a contamination. So all those little critters are in sealed containers, and they have their own little environment there. And-
 
 [00:18:16] Art Bell:  
 All right, with respect again to the bugs, if they did not survive, what stage of the mission probably would have done them in?

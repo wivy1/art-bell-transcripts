@@ -1844,7 +1844,7 @@ Well, yeah, I guess I would. Yeah, I guess I'd be. Yeah, I Carl Sagan and I kind
 Well, there are some very legitimate scientists that have suggested that the evidence of UFOs, while shaky in its bulk, at some point, at some small percentage, justifies a very scientific inquiry, perhaps even demands one.
 
 [02:53:24] Lawrence M. Krauss:  
-Well, I think scientific inquiry into anything is a good thing. I think what I understand of the situation is that people say there are some things that, I mean,, many things can be easily explained away. Other things cannot be so easily explained away.
+Well, I think scientific inquiry into anything is a good thing. I think what I understand of the situation is that people say there are some things that, I mean, many things can be easily explained away. Other things cannot be so easily explained away.
 
 [02:53:39] Art Bell:  
 Yes,

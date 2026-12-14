@@ -1964,7 +1964,7 @@ Oh, definitely. You can meet some really unique people out there. I mean, this o
 It's amazing. How does this phone number of this phone booth get passed around the world? I suppose the internet, huh?
 
 [02:04:44] Chad Martin:  
-Well, I think it's on the internet now. But before it was passed, I guess it got picked up on the AP service. LA Times reported this little small article on it, and it spread from there. Like one day, I hung up the phone, Art,, and I got about twenty-five calls in a row from Scotland. I'm starting asking these people, " Where are you getting this number?"
+Well, I think it's on the internet now. But before it was passed, I guess it got picked up on the AP service. LA Times reported this little small article on it, and it spread from there. Like one day, I hung up the phone, Art, and I got about twenty-five calls in a row from Scotland. I'm starting asking these people, " Where are you getting this number?"
 
 [02:05:00] Art Bell:  
 Right, right.

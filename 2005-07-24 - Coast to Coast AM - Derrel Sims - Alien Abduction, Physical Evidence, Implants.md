@@ -1664,7 +1664,7 @@ My point in being here is to
 Are you alerting people?
 
 [01:47:41] Derrel Sims:  
-Show, in fact,, there is in fact credible evidence that people can review if they choose to. If they
+Show, in fact, there is in fact credible evidence that people can review if they choose to. If they
 
 [01:47:49] Art Bell:  
 What I mean, Derrel, is are you? Do you feel like you're warning people, informing, just informing people? You want them to know that what that they are here, that they are doing something, but we don't know what.

@@ -676,7 +676,7 @@ He he said he was going to be in Washington few days and would like to meet me, 
 Wow!
 
 [00:43:54] Wayne Green:  
-As I went from he had a driver, the fellow who had been teaching all of these people, drive me from one end of the country to the other, and I went to every major city in Jordan and met the amateur radio clubs, and they were just at that time about to start putting in their first electronic manufacturing plant, and I visited there again about ten years later. And Prince Raad, JY2RZ,, who is the head of the Royal Jordanian Amateur Radio Society, held a special meeting and had several hundred amateurs there and introduced me as the person having more of an effect on the country of Jordan than anyone other than the king himself.
+As I went from he had a driver, the fellow who had been teaching all of these people, drive me from one end of the country to the other, and I went to every major city in Jordan and met the amateur radio clubs, and they were just at that time about to start putting in their first electronic manufacturing plant, and I visited there again about ten years later. And Prince Raad, JY2RZ, who is the head of the Royal Jordanian Amateur Radio Society, held a special meeting and had several hundred amateurs there and introduced me as the person having more of an effect on the country of Jordan than anyone other than the king himself.
 
 [00:44:37] Art Bell:  
 Wow!
