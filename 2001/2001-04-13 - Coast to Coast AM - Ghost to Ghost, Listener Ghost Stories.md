@@ -73,7 +73,7 @@ Hi, sir. How are you?
 What can I do for you? Do you have a ghost story?
 
 [00:11:56] Caller 2:  
-Yes, I do. I guess it was back in ' 93. I was in a 7-Eleven. There was just three people in the 7-Eleven store. Me and two people. Two people came in front of me and they were going through the, you know, with the milk and that sort of pop side.
+Yes, I do. I guess it was back in '93. I was in a 7-Eleven. There was just three people in the 7-Eleven store. Me and two people. Two people came in front of me and they were going through the, you know, with the milk and that sort of pop side.
 
 [00:12:20] Art Bell:  
 Yeah.

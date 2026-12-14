@@ -2551,7 +2551,7 @@ I'd like to commend Dannion for his work with palliative patients. You know, the
 Well, it's about it's. They're really going to be living, but I thank you. I'm trying to create that buffer. What What can I help you with?
 
 [03:07:39] Caller 17 (Rod):  
-Well, my dad died of cancer in May of ' 97, and my mom had a stroke a year ago, and you know, I kind of looked after my dad when he was going through the dying process and everything through palliative care. The way you're supposed to do it.
+Well, my dad died of cancer in May of '97, and my mom had a stroke a year ago, and you know, I kind of looked after my dad when he was going through the dying process and everything through palliative care. The way you're supposed to do it.
 
 And you know, I've been looking after my mom since she had her stroke. You know, with the the health services and stuff nowadays, you don't really get everything that you would hope for.
 

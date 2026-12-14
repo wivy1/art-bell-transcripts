@@ -622,7 +622,7 @@ Including all those nineteen point fives I've been telling you about, that we ca
 Some more damn pictures, for heaven's sake!
 
 [00:36:43] Richard C. Hoagland:  
-Absolutely, because when you compare the quality of what was taken a year ago in ' 98 in April, and the quality of what he's been taking Mal Malin taking all over now,
+Absolutely, because when you compare the quality of what was taken a year ago in '98 in April, and the quality of what he's been taking Mal Malin taking all over now,
 
 [00:36:54] Art Bell:  
 What we could do now, right? There's no comparison.
@@ -790,7 +790,7 @@ Well, my antennae are pretty, you know, they're pretty finely tuned at this poin
 What got you interested in urban legends anyway? Was it just the fact that you had to deal with so many reports, or what got you going?
 
 [00:50:09] Richard Roeper:  
-Yeah, and also I just think it's a real fascinating study in human nature. And when I first started writing about these, I mean, I was like you. I came real close to reporting one as fact. And when I first started writing about these in the ' 80s, and that was the story about. It's kind of similar to the kidney theft one. It's another one where somebody wakes up, and this in this case, it's a it's a guy who has a one night stand, and he wakes up the next morning, and written in lipstick on the mirror in his bathroom is the message: " Welcome to the world of AIDS."
+Yeah, and also I just think it's a real fascinating study in human nature. And when I first started writing about these, I mean, I was like you. I came real close to reporting one as fact. And when I first started writing about these in the '80s, and that was the story about. It's kind of similar to the kidney theft one. It's another one where somebody wakes up, and this in this case, it's a it's a guy who has a one night stand, and he wakes up the next morning, and written in lipstick on the mirror in his bathroom is the message: " Welcome to the world of AIDS."
 
 [00:50:36] Art Bell:  
 Oh my God!
@@ -799,7 +799,7 @@ Oh my God!
 In other words, he had been seduced by a woman who had carried the deadly virus and was exacting her revenge on the men of the world by spreading it as often as possible.
 
 [00:50:46] Art Bell:  
-Yeah, but you know what? There again, there were early on in the ' 80s some people who allegedly, in fact, did spread the AIDS virus intentionally. I can think of a dentist that was alleged to have done that.
+Yeah, but you know what? There again, there were early on in the '80s some people who allegedly, in fact, did spread the AIDS virus intentionally. I can think of a dentist that was alleged to have done that.
 
 [00:51:03] Richard Roeper:  
 Yep,
@@ -826,7 +826,7 @@ No evidence that it ever happened. In fact, I was told that it happened at the U
 All right, so there must be a group of people out there. In other words, I could understand how the first one gets started, but it's not repeated faithfully. So that must mean that somebody, for example, gets an email and then changes the story to suit their own needs and reissues the story. I mean, this has got to be intentional disinformation.
 
 [00:52:16] Richard Roeper:  
-I think in some cases it definitely is, and I think in the cases of some of the stories we've been talking about, people have a certain agenda. There's almost a moral behind these stories. In other words, if you're a businessman and you're on at a convention in Las Vegas. If you don't go out and pick up some woman, you won't have this terrible thing happen to you where your kidney gets stolen. And if you're a college student and you don't participate in indiscriminate sex with strangers, you won't wake up and get this message. So they're cautionary tales, just as the urban legends in the ' 50s about you know the the killer with the hook on his hand or the babysitter being terrorized by a prank caller. You know they're always sort of moral tales saying, well, if you don't participate in these activities, these bad things won't happen.
+I think in some cases it definitely is, and I think in the cases of some of the stories we've been talking about, people have a certain agenda. There's almost a moral behind these stories. In other words, if you're a businessman and you're on at a convention in Las Vegas. If you don't go out and pick up some woman, you won't have this terrible thing happen to you where your kidney gets stolen. And if you're a college student and you don't participate in indiscriminate sex with strangers, you won't wake up and get this message. So they're cautionary tales, just as the urban legends in the '50s about you know the the killer with the hook on his hand or the babysitter being terrorized by a prank caller. You know they're always sort of moral tales saying, well, if you don't participate in these activities, these bad things won't happen.
 
 [00:52:59] Art Bell:  
 Well, then might we not suspect even groups? Let's just go really out on a ledge and say, how about the religious right? Could they be the source of some of this stuff?
@@ -1615,7 +1615,7 @@ Now I believe you actually have hit on one that Richard wrote about.
 Yeah, really.
 
 [01:47:30] Richard Roeper:  
-Yeah, that's a good one. The Love Rollercoaster Death Scream, which actually is also mentioned in the movie Urban Legend. One of the characters is telling a girl this story, and the the funky hit from the ' 70s, Love Rollercoaster, does have this very eerie, high pitched scream at one point on it. And the rumor, you know, these things get so detailed. It was supposedly the woman who actually appears on the cover of the album, dripping in honey, and she supposedly had suffered some burns from from the modeling session, and she was so mad that she showed up enraged and showed up at the studio, wielding a knife, and then was disarmed and stabbed to death herself by the manager of the group. And they they loved the sound of her death so much they supposedly put it on the song. And of course, none of this is true.
+Yeah, that's a good one. The Love Rollercoaster Death Scream, which actually is also mentioned in the movie Urban Legend. One of the characters is telling a girl this story, and the the funky hit from the '70s, Love Rollercoaster, does have this very eerie, high pitched scream at one point on it. And the rumor, you know, these things get so detailed. It was supposedly the woman who actually appears on the cover of the album, dripping in honey, and she supposedly had suffered some burns from from the modeling session, and she was so mad that she showed up enraged and showed up at the studio, wielding a knife, and then was disarmed and stabbed to death herself by the manager of the group. And they they loved the sound of her death so much they supposedly put it on the song. And of course, none of this is true.
 
 [01:48:14] Caller 5 (Charles):  
 Oh, it's not true.
@@ -1865,7 +1865,7 @@ To the right, there's a there's three different ways to get up there. I believe 
 Why would anybody put a phone booth in a place where you'd need a four-wheel-drive vehicle to get to it?
 
 [02:00:04] Chad Martin:  
-Well, I tell you, Art, there used to be a mine up there in the ' 60s, and the phone company put that phone in there so the miners would be able to call home to their families. Oh. And I believe it was 1968 that the mine closed, and the phone company never bothered to went up there and take the phone out.
+Well, I tell you, Art, there used to be a mine up there in the '60s, and the phone company put that phone in there so the miners would be able to call home to their families. Oh. And I believe it was 1968 that the mine closed, and the phone company never bothered to went up there and take the phone out.
 
 [02:00:19] Art Bell:  
 You're kidding? So that phone booth, to this very day, remains there.

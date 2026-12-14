@@ -29,7 +29,7 @@ About fifty-five.
 Okay. When did you begin your experiments with Tesla technology? I mean, how did you get involved in that in the first place?
 
 [00:03:32] John Hutchison:  
-Well, I was always fascinated by Tesla technology, especially in the ' 60s. In that,
+Well, I was always fascinated by Tesla technology, especially in the '60s. In that,
 
 [00:03:39] Art Bell:  
 Yes.
@@ -433,7 +433,7 @@ In Kent, in Vancouver?
 Yes, something about
 
 [00:23:37] John Hutchison:  
-A UFO. Oh, back in ' 65. Yes, I was sending up hydrogen balloons coated with tin foil.
+A UFO. Oh, back in '65. Yes, I was sending up hydrogen balloons coated with tin foil.
 
 [00:23:43] Art Bell:  
 Uh-oh.
@@ -490,7 +490,7 @@ Basically, yeah. I didn't have any, you know, a bit of an oddball then, and didn
 Very scary for you.
 
 [00:26:33] John Hutchison:  
-Ah, yeah. I guess the first adventure was ' 78 to ' 79. The end of almost the end of ' 79. That was in regards to I was picked out as somebody to be harassed by the government at that time under gun control registration. I had a large collection of old weapons and stuff, and
+Ah, yeah. I guess the first adventure was '78 to '79. The end of almost the end of '79. That was in regards to I was picked out as somebody to be harassed by the government at that time under gun control registration. I had a large collection of old weapons and stuff, and
 
 [00:26:55] Art Bell:  
 Yes.
@@ -897,7 +897,7 @@ But they got the permission. We did our show and it aired on on the national new
 Well, let me ask you. This combination of technology that you used to produce this effect. What do you believe the Hutchison effect is, John. What do you what do you think you're doing?
 
 [00:49:32] John Hutchison:  
-What do I think I'm doing? I think I'm basically manipulating with great familiarity RF fields, Tesla fields, static, electrostatic fields, magnetic, focusing them in a geometric fashion, much like certain electronics. If you get VLF electronics, the physics of it is quite different than HF or to super-HF structures of these, let's say transceivers for a better analogy here. So I feel like what I'm doing, and there's been papers written on this by René-Louis Vallée of France and Andreas Zacharov. I think he's passed on on what could be happening? And it was accepted by the U.S. government in this document, which I still have, of course, to keep everything. There's some kind of an interdimensional effect happening that influences gravity and time. Now, this paper was given to the U.S. government guys in ' 83 and was accepted. And it shows that, of course, your Tesla coil or a static generator or an RF generation system can't cause these kind of effects, but in combination, somehow they cause some type of second type of distortion.
+What do I think I'm doing? I think I'm basically manipulating with great familiarity RF fields, Tesla fields, static, electrostatic fields, magnetic, focusing them in a geometric fashion, much like certain electronics. If you get VLF electronics, the physics of it is quite different than HF or to super-HF structures of these, let's say transceivers for a better analogy here. So I feel like what I'm doing, and there's been papers written on this by René-Louis Vallée of France and Andreas Zacharov. I think he's passed on on what could be happening? And it was accepted by the U.S. government in this document, which I still have, of course, to keep everything. There's some kind of an interdimensional effect happening that influences gravity and time. Now, this paper was given to the U.S. government guys in '83 and was accepted. And it shows that, of course, your Tesla coil or a static generator or an RF generation system can't cause these kind of effects, but in combination, somehow they cause some type of second type of distortion.
 
 [00:51:00] Art Bell:  
 In in

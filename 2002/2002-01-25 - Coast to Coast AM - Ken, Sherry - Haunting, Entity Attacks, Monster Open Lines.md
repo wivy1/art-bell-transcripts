@@ -1849,7 +1849,7 @@ This is Cat from near
 San Francisco. Yes, sir.
 
 [01:38:39] Caller 6 (Cat):  
-Back in the late ' 60s, got out of the military, went to work for one of the big companies in the San Francisco area, and I had a bunch of women working for me. Nineteen of
+Back in the late '60s, got out of the military, went to work for one of the big companies in the San Francisco area, and I had a bunch of women working for me. Nineteen of
 
 [01:38:53] Art Bell:  
 Them. Nineteen women.
@@ -2137,7 +2137,7 @@ Listening to you on a WTM.
 What happened to you?
 
 [01:51:37] Caller 8 (Jay):  
-Well, this happened about I don't know. I think ' 99, summer ' 99. I was driving home from Pittsburgh, Pennsylvania.
+Well, this happened about I don't know. I think '99, summer '99. I was driving home from Pittsburgh, Pennsylvania.
 
 [01:51:44] Art Bell:  
 Right.

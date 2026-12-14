@@ -92,7 +92,7 @@ The original date,
 87\. So I've been
 
 [00:06:49] Richard C. Hoagland:  
-At this since ' 83.
+At this since '83.
 
 [00:06:50] Art Bell:  
 So it's more than let's see, 87. That's 13 years ago.
@@ -197,7 +197,7 @@ First time.
 But Richard, all in all, you should be very, very happy, even overjoyed, that this movie is coming out. And I think you know, to be fair, it's probably going to be a really good movie. That's what I've been hearing.
 
 [00:14:07] Richard C. Hoagland:  
-Oh, the special effects are dynamite. Now let me tell you the unsung backstory on this and the reason why it really is incredibly ironic that no one picked up the phone for about ten years. Brian De Palma, who is the director, the extraordinarily gifted director of this film, never done science fiction before. This is his first sci-fi effort. Brian De Palma had a brother that no one knows about except those of us that worked with him. His name was Doctor Bruce De Palma. You and I talked with Bruce on your show back in ' 96, just before he died. It was Bruce De Palma's experiments in extraordinary physics, starting at MIT and then going on to other institutions, eventually to his own lab, that we then married together with my hyperdimensional physics theory when we finally met, which was in ' 89, that led to some extraordinarily successful advances and predictions on the model based on Cydonia for what we could do with physics and engineering to benefit the people here on Earth. The special effects in this film are, which are a tour de force. Most of the 120 million has gone into those special effects. They are hyperdimensional physics special effects. So I have a lot of reasons tonight to feel pretty pretty proud.
+Oh, the special effects are dynamite. Now let me tell you the unsung backstory on this and the reason why it really is incredibly ironic that no one picked up the phone for about ten years. Brian De Palma, who is the director, the extraordinarily gifted director of this film, never done science fiction before. This is his first sci-fi effort. Brian De Palma had a brother that no one knows about except those of us that worked with him. His name was Doctor Bruce De Palma. You and I talked with Bruce on your show back in '96, just before he died. It was Bruce De Palma's experiments in extraordinary physics, starting at MIT and then going on to other institutions, eventually to his own lab, that we then married together with my hyperdimensional physics theory when we finally met, which was in '89, that led to some extraordinarily successful advances and predictions on the model based on Cydonia for what we could do with physics and engineering to benefit the people here on Earth. The special effects in this film are, which are a tour de force. Most of the 120 million has gone into those special effects. They are hyperdimensional physics special effects. So I have a lot of reasons tonight to feel pretty pretty proud.
 
 [00:15:26] Art Bell:  
 Sure.

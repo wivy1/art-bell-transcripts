@@ -97,7 +97,7 @@ Either
 That, or they don't tell the right age.
 
 [00:06:06] Beverly Jaegers:  
-Isn't that you were? I was conditioned by the ' 60s. Don't talk to anybody over thirty. Yeah,
+Isn't that you were? I was conditioned by the '60s. Don't talk to anybody over thirty. Yeah,
 
 [00:06:11] Art Bell:  
 I remember
@@ -154,13 +154,13 @@ Been written much, so I set out to do some research on that, and I found out the
 Yeah, let's. Yeah, okay. Let's talk about what these skills are. What are we talking about here? Are we talking about the ability to read minds? Are we talking about the ability to do remote viewing? I'm familiar with most of you know what's going on out there. What is it you're talking about?
 
 [00:07:43] Beverly Jaegers:  
-Yes, all of those. They were working very hard on all of those things, and in fact, it was apparently in reaction to what they thought we were doing in this country that it heated up so much in the ' 60s and ended up in the press.
+Yes, all of those. They were working very hard on all of those things, and in fact, it was apparently in reaction to what they thought we were doing in this country that it heated up so much in the '60s and ended up in the press.
 
 [00:07:58] Art Bell:  
 Well, we always reacted to each other. You know, if we thought they were doing it, then we had to do do it and do it better.
 
 [00:08:04] Beverly Jaegers:  
-Of course, and so I had to start with what was in the science press at the time, ' 61, ' 62, and then I had to eventually develop a tap in where I could get some stuff direct from the source.
+Of course, and so I had to start with what was in the science press at the time, '61, '62, and then I had to eventually develop a tap in where I could get some stuff direct from the source.
 
 [00:08:17] Art Bell:  
 What do you mean, the source? It
@@ -199,7 +199,7 @@ No.
 All right, so that wasn't it. So then, what was it? In other words, what we're talking about the Cold War. I mean, not a lot of information came out of Russia about this kind of thing or anything else, for that matter.
 
 [00:09:13] Beverly Jaegers:  
-Well, I tell you, the the iron curtain slammed down in ' 64 when they were able to stop the heart of a frog. Until that time, they were open, and suddenly everything went away.
+Well, I tell you, the the iron curtain slammed down in '64 when they were able to stop the heart of a frog. Until that time, they were open, and suddenly everything went away.
 
 [00:09:25] Art Bell:  
 Wait a minute. You said stop the heart of a frog.

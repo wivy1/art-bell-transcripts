@@ -80,7 +80,7 @@ But
 The cosmic unity is all that's involved here. Is to unite.
 
 [00:26:38] Art Bell:  
-I remember San Francisco, you know, in the ' 60s, and well, even today, actually.
+I remember San Francisco, you know, in the '60s, and well, even today, actually.
 
 [00:26:42] Caller 1 (Ricardo):  
 Understand. In my case, I'm not drug oriented. I don't drink alcohol. I follow a path that is.

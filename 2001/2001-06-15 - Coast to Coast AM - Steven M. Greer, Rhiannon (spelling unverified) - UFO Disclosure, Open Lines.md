@@ -206,7 +206,7 @@ Absolutely, it certainly is, and I think one of the sad things is as some of the
 I couldn't agree more, but I understand the solemn nature of an oath and how people feel about them, and these are generally people who were in a very, you know, a disciplined life. They were in the service, and in the service, I was there. You take, you know, you take orders. I mean, that's the way it works.
 
 [00:33:53] Steven M. Greer:  
-Oh yeah, my dad fought in World War II and the Pacific, and people's lives hung on following that chain of command. But when they realize that the chain of command has been totally made a fraud out of it, it's another thing. One of the men that's come forward, for example, a man, a lieutenant colonel, a Duane Arnison. Read about him in this book. His testimony is incredible. He was in a command center in the early ' 60s where he saw a crypto transmission come across that a UFO had crashed on Spitsbergen Island, Norway.
+Oh yeah, my dad fought in World War II and the Pacific, and people's lives hung on following that chain of command. But when they realize that the chain of command has been totally made a fraud out of it, it's another thing. One of the men that's come forward, for example, a man, a lieutenant colonel, a Duane Arnison. Read about him in this book. His testimony is incredible. He was in a command center in the early '60s where he saw a crypto transmission come across that a UFO had crashed on Spitsbergen Island, Norway.
 
 [00:34:27] Art Bell:  
 Really?

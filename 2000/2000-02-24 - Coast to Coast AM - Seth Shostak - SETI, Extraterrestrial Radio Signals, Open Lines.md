@@ -1886,7 +1886,7 @@ You
 Know,
 
 [02:10:18] Seth Shostak:  
-Not not meet Abba of course, but collect our Nobel Prize. But that's not the way it happens. That's not the way it happens. In 1997, there was a signal that we picked up, not with this telescope in, I guess yeah it was ' 97. We were using the telescope in a telescope in Green Bank, West Virginia, much smaller one than this one actually. But in any case, there was a signal there that was looking pretty darn good. And part of the reason it was looking so darn good is that part of the the confirmation telescope we normally use was was broken. But that's a technical point. Never mind why it was looking good. It was looking good.
+Not not meet Abba of course, but collect our Nobel Prize. But that's not the way it happens. That's not the way it happens. In 1997, there was a signal that we picked up, not with this telescope in, I guess yeah it was '97. We were using the telescope in a telescope in Green Bank, West Virginia, much smaller one than this one actually. But in any case, there was a signal there that was looking pretty darn good. And part of the reason it was looking so darn good is that part of the the confirmation telescope we normally use was was broken. But that's a technical point. Never mind why it was looking good. It was looking good.
 
 [02:10:57] Art Bell:  
 You really you really thought you had something, or potentially had something.

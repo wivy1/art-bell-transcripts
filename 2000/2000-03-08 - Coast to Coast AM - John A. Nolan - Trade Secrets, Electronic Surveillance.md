@@ -2018,7 +2018,7 @@ Well, I'm not from Texas.
 Well, then try to talk like Texas. All right.
 
 [01:57:18] Caller 11:  
-Yeah, I had a question for your guest. All this monitoring of phones, email, it really reminds me of a book written in ' 48. I'm sure you're familiar with it by George Orwell.
+Yeah, I had a question for your guest. All this monitoring of phones, email, it really reminds me of a book written in '48. I'm sure you're familiar with it by George Orwell.
 
 [01:57:33] John A. Nolan:  
 1984\.

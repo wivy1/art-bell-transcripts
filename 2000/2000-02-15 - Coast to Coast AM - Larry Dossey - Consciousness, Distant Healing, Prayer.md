@@ -8,7 +8,7 @@
 Ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two. The wild card line is open at one seven seven five seven two seven twelve ninety five. And to reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is coast to coast AM with Art Bell on the Premiere Radio Network.
 
 [00:01:34] Art Bell:  
-Heartaches, teardrops. That was my day yesterday. Today will be better. Coming up shortly is Doctor Larry Dossey. I'll tell you all about him. Doctor Dossey is a physician of internal medicine, very standard, right? Formerly with the Dallas Diagnostic Association and former chief of staff of Medical City Dallas Hospital. So very mainstream. After graduating with high honors from the University of Texas in Austin, he received his M.D. degree from Southwestern Medical School in Dallas in 1967. Following internship, he served as a battalion surgeon in Vietnam, later completing his residency in internal medicine at the Veterans Administration Hospital and Parkland Hospital in Dallas, remember Parkland. Dossey is a past president of the Isthmus Institute of Dallas, an organization dedicated to exploring the possible convergences of science and religious thought. He lectures widely in the U.S. and abroad. In ' 88, he delivered the annual Mahatma Gandhi Memorial Lecture in New Delhi, India, the only physician ever invited to do that. He's published again and again, as you must do in that position, I guess.
+Heartaches, teardrops. That was my day yesterday. Today will be better. Coming up shortly is Doctor Larry Dossey. I'll tell you all about him. Doctor Dossey is a physician of internal medicine, very standard, right? Formerly with the Dallas Diagnostic Association and former chief of staff of Medical City Dallas Hospital. So very mainstream. After graduating with high honors from the University of Texas in Austin, he received his M.D. degree from Southwestern Medical School in Dallas in 1967. Following internship, he served as a battalion surgeon in Vietnam, later completing his residency in internal medicine at the Veterans Administration Hospital and Parkland Hospital in Dallas, remember Parkland. Dossey is a past president of the Isthmus Institute of Dallas, an organization dedicated to exploring the possible convergences of science and religious thought. He lectures widely in the U.S. and abroad. In '88, he delivered the annual Mahatma Gandhi Memorial Lecture in New Delhi, India, the only physician ever invited to do that. He's published again and again, as you must do in that position, I guess.
 
 Author of seven books, actually very prolific, including Time, a… Space, Time, and Medicine, Beyond Illness, Recovering the Soul: A Scientific and Spiritual Search, Meaning and Medicine, Healing Words, Prayer Is Good Medicine. Be Careful What You Pray For; You Just Might Get It. And his most recent, Reinventing Medicine.
 
@@ -565,7 +565,7 @@ You know, quackery is alive and well in this field as it is in every other area 
 Well, if you can get the kind of results in double-blind tests that you have with prayer, for example, how is that morally withheld? How is that information morally withheld from being introduced into conventional medicine right away?
 
 [01:04:04] Larry Dossey:  
-I think that there are real moral issues in withholding it. As a matter of fact, this is a point I got to in my own professional and personal life. Art when I stumbled into the double-blind studies on prayer back in the ' 80s, which I didn't know existed, it became clear to me in a flash that if this was valid science and I wasn't using it, then I had a real problem.
+I think that there are real moral issues in withholding it. As a matter of fact, this is a point I got to in my own professional and personal life. Art when I stumbled into the double-blind studies on prayer back in the '80s, which I didn't know existed, it became clear to me in a flash that if this was valid science and I wasn't using it, then I had a real problem.
 
 [01:04:26] Art Bell:  
 Yeah.
@@ -573,7 +573,7 @@ Yeah.
 [01:04:26] Larry Dossey:  
 Because this would be like withholding, for example, an appendectomy from somebody who had appendicitis. I mean, it might save their life. So I went on a search, which I thought was going to be a quick one, but which lasted many years, trying to identify all of the studies in this area I could get my hands on. And many years later, and 131 studies later, I came away thinking there really was something here that had to be applied in medicine. So withholding it, I think, involves us in some real questionable ethics. And I think the medical schools are beginning to agree.
 
-Back when I first wrote a book about this in ' 93, a book called " Healing Words," there were only three medical schools out of 125 in the country that would have anything to do with this, but as we speak, there are 60 of the 125 schools that have developed formal coursework looking at the kind of data we've been talking about. So we really are making tremendous progress, Art, in bringing this forward in academic medicine at the highest level. And you and I mentioned a moment ago that one of these high-profile studies is going on at Duke Medical School, and I can assure you that if this sort of stuff has been embraced by a modern medical center as outstanding as Duke, then this speaks volumes about how legitimate this research is.
+Back when I first wrote a book about this in '93, a book called " Healing Words," there were only three medical schools out of 125 in the country that would have anything to do with this, but as we speak, there are 60 of the 125 schools that have developed formal coursework looking at the kind of data we've been talking about. So we really are making tremendous progress, Art, in bringing this forward in academic medicine at the highest level. And you and I mentioned a moment ago that one of these high-profile studies is going on at Duke Medical School, and I can assure you that if this sort of stuff has been embraced by a modern medical center as outstanding as Duke, then this speaks volumes about how legitimate this research is.
 
 [01:05:53] Art Bell:  
 Well, since I've been small, I've heard stories that a lot of times when somebody's partner dies, they die very shortly thereafter. That would seem to imply, if you gathered enough statistical evidence to prove that, that people can kill themselves virtually, psychologically, or with their own consciousness, they can will themselves to die, causing some failure of the body, or conversely, heal themselves. I've heard so many stories about that as well. So, can we heal ourselves and kill ourselves?
@@ -1105,7 +1105,7 @@ Yes, it's published by Harper San Francisco, major publisher, and it's available
 All right. Everybody always likes their latest book best, I suppose. But you've got an awful lot of other books here. What would be the next recommendation?
 
 [01:47:06] Larry Dossey:  
-If I had to pick a second choice, it would be Healing Words: The Power of Prayer and the Practice of Medicine. Healing Words was published in ' 93. It wound up on the New York Times list because it really, for the very first time, came forward with a whole bunch of evidence showing that prayer actually works when put to the test in medicine, and that was a new idea and it created quite a sensation. So that would be my second choice.
+If I had to pick a second choice, it would be Healing Words: The Power of Prayer and the Practice of Medicine. Healing Words was published in '93. It wound up on the New York Times list because it really, for the very first time, came forward with a whole bunch of evidence showing that prayer actually works when put to the test in medicine, and that was a new idea and it created quite a sensation. So that would be my second choice.
 
 [01:47:35] Art Bell:  
 Tomorrow night I'm going to have a theologian on, Dr. Hugh Ross, and he has an institute called Reasons to Believe, very serious theologian, and he would say, of course, that yes, prayer works. Of course, prayer works, but I wonder how he would. In fact, I guess I'll find out tomorrow night because I'll ask him why prayer would work for Hindus? Why prayer would work for various religious groups other than Christians? How do you think he would answer that?
@@ -2181,13 +2181,13 @@ Well, okay. Do I have time to relate to your listeners what what my experience h
 If you can do it quickly,
 
 [02:37:02] Caller 24 (Terry):  
-Okay. I had a motorcycle accident in ' 81, and I fractured my L3 vertebrae, and they put hardware in, and they took them out two years later. And sometimes in the ' 90s, the vertebrae broke down, refractured.
+Okay. I had a motorcycle accident in '81, and I fractured my L3 vertebrae, and they put hardware in, and they took them out two years later. And sometimes in the '90s, the vertebrae broke down, refractured.
 
 [02:37:22] Art Bell:  
 Right.
 
 [02:37:23] Caller 24 (Terry):  
-And December twentieth of ' 99, just before Christmas, I decided to have surgery. The doctor opened me up and said I was refractured, and he took a bone autograft and he put it back together.
+And December twentieth of '99, just before Christmas, I decided to have surgery. The doctor opened me up and said I was refractured, and he took a bone autograft and he put it back together.
 
 [02:37:44] Art Bell:  
 Yeah.

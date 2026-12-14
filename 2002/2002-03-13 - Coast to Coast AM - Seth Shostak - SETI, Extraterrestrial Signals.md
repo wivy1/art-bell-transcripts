@@ -1469,7 +1469,7 @@ That's right.
 And I don't think so, Gene. I really don't see how it could happen because.
 
 [02:02:23] Art Bell:  
-Well, what he says about the Brookings report, I mean, really is it's relevant. The Brookings report is what it is. There's no debate about that. I mean, there might be debate about what happened in Roswell in ' 47, but the Brookings report we can all read, right?
+Well, what he says about the Brookings report, I mean, really is it's relevant. The Brookings report is what it is. There's no debate about that. I mean, there might be debate about what happened in Roswell in '47, but the Brookings report we can all read, right?
 
 [02:02:40] Seth Shostak:  
 Yep.

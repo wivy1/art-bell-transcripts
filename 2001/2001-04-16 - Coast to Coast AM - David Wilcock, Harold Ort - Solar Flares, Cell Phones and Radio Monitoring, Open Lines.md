@@ -191,7 +191,7 @@ Right.
 And you compare that, especially prior to 1960, if you compare sunspot cycle peaks to economics, there is a direct correlation between the degree to which the sun is emitting energy and the degree to which the economy goes down, and the proof is happening right now. It's the same thing all over again.
 
 [00:18:12] Art Bell:  
-Well, the economy is certainly down. Sunspots are up, no question about that. And you can say you can correlate that statistically, going back from the ' 60s. You say we can get a lot more audacious than just making that correlation. No, we can talk about all kinds of human behavior. If we can talk about the market, then we can talk about war. We can talk about social movements. We can talk about crime and the number of people in jails and all kinds of things.
+Well, the economy is certainly down. Sunspots are up, no question about that. And you can say you can correlate that statistically, going back from the '60s. You say we can get a lot more audacious than just making that correlation. No, we can talk about all kinds of human behavior. If we can talk about the market, then we can talk about war. We can talk about social movements. We can talk about crime and the number of people in jails and all kinds of things.
 
 [00:18:42] David Wilcock:  
 Yeah, I mean that is one of the central cornerstones to this whole hypothesis is the idea, which actually comes from the study of economics, for people who are trying to make money, of how cosmic influences modulate human behavior.

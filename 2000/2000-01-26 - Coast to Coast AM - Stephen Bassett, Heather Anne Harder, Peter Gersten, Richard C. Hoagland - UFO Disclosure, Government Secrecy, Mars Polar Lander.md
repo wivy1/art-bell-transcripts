@@ -74,9 +74,9 @@ Nevertheless, we didn't get disclosure.
 [00:14:30] Stephen Bassett:  
 Nope. Eight days after, eight or nine days after that show, the Monica Lewinsky scandal broke, and this country took a vacation. It was a tough year, and we slog through it. Probably most people don't even want to be reminded of it.
 
-Then in early ' 99, we had a second disclosure show. In this case, the featured individual, though there were other guests, was Joe Firmage. This was his first appearance on national radio, and it's his first appearance on your program, and talked about a number of things, and certainly about what he was bringing to the table and the good things that were coming from his entrance into the field, a lot of media attention, and he's been investing money in the field. All very good, very strong.
+Then in early '99, we had a second disclosure show. In this case, the featured individual, though there were other guests, was Joe Firmage. This was his first appearance on national radio, and it's his first appearance on your program, and talked about a number of things, and certainly about what he was bringing to the table and the good things that were coming from his entrance into the field, a lot of media attention, and he's been investing money in the field. All very good, very strong.
 
-This is now disclosure three, and we didn't get disclosure in 1999. And I think that it's worth responding to that. As you know, prior to the ' 98 show, several times on your program, I was projecting that disclosure would take place about a year before the primary season. It didn't happen.
+This is now disclosure three, and we didn't get disclosure in 1999. And I think that it's worth responding to that. As you know, prior to the '98 show, several times on your program, I was projecting that disclosure would take place about a year before the primary season. It didn't happen.
 
 [00:15:28] Art Bell:  
 All we've had is ice chunks falling from the sky.
@@ -972,7 +972,7 @@ Well, let me give you one example, specifically on NASA and this film. You you t
 Can you do that, Peter?
 
 [01:46:11] Peter Gersten:  
-I don't see why not. I think we used to submit requests under the Freedom of Information Act to NASA in the ' 80s, and they responded. And I think isn't NASA established by congressional directive by legislation?
+I don't see why not. I think we used to submit requests under the Freedom of Information Act to NASA in the '80s, and they responded. And I think isn't NASA established by congressional directive by legislation?
 
 [01:46:26] Richard C. Hoagland:  
 Absolutely. Thank you.

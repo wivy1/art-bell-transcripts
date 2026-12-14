@@ -2628,7 +2628,7 @@ I know you can. But all right. So anyway, I just wanted to get that out of the w
 Oh no, no, this is not that.
 
 [01:57:23] Art Bell:  
-All right. Well, back in ' 97, I forget. Did I get a? Did I get like a fax from you?
+All right. Well, back in '97, I forget. Did I get a? Did I get like a fax from you?
 
 [01:57:29] Mel Waters:  
 I sent you a fax way back then.

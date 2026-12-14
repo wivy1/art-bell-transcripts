@@ -352,7 +352,7 @@ Because they will keep hammering on the on the man mission question, that's the 
 Well, I can imagine the president would want to be the one to announce that.
 
 [00:22:38] Richard C. Hoagland:  
-You know, as Kennedy was the one to announce the moon thing. Let me let me let me give you a parallel. You remember a couple three years ago? It was actually ' 96 when NASA held the press conference to announce the rock, the Martian meteorite that contained the little wiggly worms and fossilized
+You know, as Kennedy was the one to announce the moon thing. Let me let me let me give you a parallel. You remember a couple three years ago? It was actually '96 when NASA held the press conference to announce the rock, the Martian meteorite that contained the little wiggly worms and fossilized
 
 [00:22:54] Art Bell:  
 Forms. Yes, yes.
@@ -643,7 +643,7 @@ So you've got a a catch twenty two, and the only
 Way yeah, but you do have the mainstream British press on the story, Richard. There's no question about it.
 
 [00:34:19] Richard C. Hoagland:  
-Well, David Whitehouse apparently is a lot more independent. And remember, I talked to him back during the ' 98 flap over. Remember the weird SETI signal, the fake signal coming from the engineer Paul. What was his name?
+Well, David Whitehouse apparently is a lot more independent. And remember, I talked to him back during the '98 flap over. Remember the weird SETI signal, the fake signal coming from the engineer Paul. What was his name?
 
 [00:34:33] Art Bell:  
 Dore.
@@ -916,7 +916,7 @@ Well, they've got several hundred square miles of of area around Chernobyl that 
 Long how long is it going to remain a dead zone?
 
 [00:51:34] Harvey Wasserman:  
-Well, hundreds of years until people forget. You know, somehow we'll lose track of it, and people will wander back in. But the reality is that it's too dangerous, too hot for people to live in. The water, the soil, the plant life. You know, they had a fire there a couple of years ago in ' 96, ten years after the accident. Yes. The fire burned lots of you know scrub and trees that had come back and sent lots more radiation into the atmosphere because they had that stuff had been taken up by the plants. And you know, how long was it before people go back into Hiroshima and Nagasaki? The bombs there did not hit the ground, by the way.
+Well, hundreds of years until people forget. You know, somehow we'll lose track of it, and people will wander back in. But the reality is that it's too dangerous, too hot for people to live in. The water, the soil, the plant life. You know, they had a fire there a couple of years ago in '96, ten years after the accident. Yes. The fire burned lots of you know scrub and trees that had come back and sent lots more radiation into the atmosphere because they had that stuff had been taken up by the plants. And you know, how long was it before people go back into Hiroshima and Nagasaki? The bombs there did not hit the ground, by the way.
 
 [00:52:13] Art Bell:  
 Oh right, airburst. I know. So then, so then, if you look at what could potentially happen between India and Pakistan on on a scale of looking at Nagasaki, Hiroshima, and or Chernobyl, where is this on the scale?
@@ -1447,7 +1447,7 @@ Created. Number two is it's got to stay where it is. You cannot move this stuff.
 Right.
 
 [01:29:44] Harvey Wasserman:  
-And the ability to hit them is very. What you really have to do at the nuclear sites, the 70 reactor sites, after you shut the reactors, is put hardened containments over the spent fuel pools. You got to remove the fuel from the reactors and let the stuff sit and make sure it's protected until we can figure out what to do with it. But you got to remember, look, this technology is not new. This, the first commercial reactor went online in the ' 50s, and you know, at that time they said there was going to be, you know, we would certainly have a solution to this problem in the near future. It's 50 years later, a half a century,
+And the ability to hit them is very. What you really have to do at the nuclear sites, the 70 reactor sites, after you shut the reactors, is put hardened containments over the spent fuel pools. You got to remove the fuel from the reactors and let the stuff sit and make sure it's protected until we can figure out what to do with it. But you got to remember, look, this technology is not new. This, the first commercial reactor went online in the '50s, and you know, at that time they said there was going to be, you know, we would certainly have a solution to this problem in the near future. It's 50 years later, a half a century,
 
 [01:30:17] Art Bell:  
 And we're
@@ -2245,7 +2245,7 @@ You know, tell him that tax paper makes good rolling paper.
 Caller, you're on the line with Harvey. Hello.
 
 [02:21:15] Caller 3:  
-Hello. Yes, Mister Wasserman. I was wondering if you could tell me. I'm sure you remember since when TMI leaked in ' 79.
+Hello. Yes, Mister Wasserman. I was wondering if you could tell me. I'm sure you remember since when TMI leaked in '79.
 
 [02:21:25] Unknown Speaker 7:  
 Right.
@@ -2430,7 +2430,7 @@ Well, who's going to do it? I mean, this again is is not my realm. But who is go
 Well, they've already said it, Harvey. They've already said it that if we find, for example, that a biological weapon has been put in the hands of terrorists who use it in this country, and it came from say, Baghdad. Then, in my estimation, Baghdad would soon cease to exist, and that is reality. I think.
 
 [02:33:08] Caller 6:  
-Well, Harvey, you know, all I can say is if you value your children, stick them in a bunker somewhere because that's what it's coming to, and all your efforts are not going to work. The genie is out of the bottle, and the last chance this planet had to probably save itself was back in the ' 60s, and we missed. And so now,
+Well, Harvey, you know, all I can say is if you value your children, stick them in a bunker somewhere because that's what it's coming to, and all your efforts are not going to work. The genie is out of the bottle, and the last chance this planet had to probably save itself was back in the '60s, and we missed. And so now,
 
 [02:33:24] Harvey Wasserman:  
 All. Well, I'm not quite so pessimistic, and that's why I argue for renewables and for removing the genie. The genie may be out of the bottle, but we can we can make sure there aren't so many out there that are about to be attacked.
@@ -2483,7 +2483,7 @@ Yes, sir.
 And I'm wondering what I can do, like in terms of like legislature and stuff like that. I saw an article in the paper that said like six percent of our power is used by wind. Is that correct?
 
 [02:35:10] Harvey Wasserman:  
-Well, it's getting up there. You know, we had a big fight in Minnesota in ' 94, and prior to that, trying although it's ongoing to shut the Prairie Island nuclear plants, 35 miles south of Minnesota, Minneapolis, and the Monticello one that's north there, and as a compromise was worked out, and Northern States Power, which is now Exelon, I think, and somebody's got to tell me why all these utilities have unacquainted names. I mean, it has something to do with that, but nonetheless, we we had a battle, and they were forced to build 400 megawatts of wind power, and now the Minnesota Public Utilities Commission has said that they got to build 400 more because it's the least cost alternative, and so what you can do is continue to push the legislature and the PUC to to keep on building these wind power machines because Minnesota is actually the best state in the country right now for wind because it has tax subsidies both from the federal and the state government, and it also has a great wind mapping program. You know, Art, the biggest barrier to building windmills in this country is that we don't have the wind maps. We don't we don't know exactly where the best wind is. I think what we ought to do is take all the cell towers and put anemometers on them for a year. We could. It would be very easy. Actually, it's actually a very practical suggestion. You know, wind measuring devices, and we will because I've been working with some farmers trying to figure out where to put windmills, and the number one stumbling block is you have to have verifiable, tested wind capacity. And once we get that data, which Minnesota has taken the lead in doing, we we know where to build windmills, and they can be built very rapidly. And what we
+Well, it's getting up there. You know, we had a big fight in Minnesota in '94, and prior to that, trying although it's ongoing to shut the Prairie Island nuclear plants, 35 miles south of Minnesota, Minneapolis, and the Monticello one that's north there, and as a compromise was worked out, and Northern States Power, which is now Exelon, I think, and somebody's got to tell me why all these utilities have unacquainted names. I mean, it has something to do with that, but nonetheless, we we had a battle, and they were forced to build 400 megawatts of wind power, and now the Minnesota Public Utilities Commission has said that they got to build 400 more because it's the least cost alternative, and so what you can do is continue to push the legislature and the PUC to to keep on building these wind power machines because Minnesota is actually the best state in the country right now for wind because it has tax subsidies both from the federal and the state government, and it also has a great wind mapping program. You know, Art, the biggest barrier to building windmills in this country is that we don't have the wind maps. We don't we don't know exactly where the best wind is. I think what we ought to do is take all the cell towers and put anemometers on them for a year. We could. It would be very easy. Actually, it's actually a very practical suggestion. You know, wind measuring devices, and we will because I've been working with some farmers trying to figure out where to put windmills, and the number one stumbling block is you have to have verifiable, tested wind capacity. And once we get that data, which Minnesota has taken the lead in doing, we we know where to build windmills, and they can be built very rapidly. And what we
 
 [02:36:44] Art Bell:  
 Don't really need, do we? Thank you, caller from Minnesota. We don't really need to put any measuring devices on cell towers. We know where the wind is.

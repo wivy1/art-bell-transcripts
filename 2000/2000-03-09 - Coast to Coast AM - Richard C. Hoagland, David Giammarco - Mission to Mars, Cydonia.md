@@ -260,7 +260,7 @@ So you think NASA feels like they've just been knifed in the back? I, or do you 
 My best guess is they haven't evaluated the situation yet, and they're reserving any kind of comment. Because as I said, the official at NASA wasn't even aware of these trailers running and seemed a little shocked.
 
 [00:14:14] Richard C. Hoagland:  
-Now, see, this is interesting because if we can flash back to some reality, back in ' 98, when finally, after enormous efforts from this audience, from the Bell audience, thousands of faxes, tens of thousands, were dumped on Dan Goldin's floor to get the face on Mars in Cydonia re-imaged by Mars Surveyor.
+Now, see, this is interesting because if we can flash back to some reality, back in '98, when finally, after enormous efforts from this audience, from the Bell audience, thousands of faxes, tens of thousands, were dumped on Dan Goldin's floor to get the face on Mars in Cydonia re-imaged by Mars Surveyor.
 
 [00:14:31] Art Bell:  
 Right, and we got the chat box.

@@ -198,7 +198,7 @@ I can't believe that I got through. My name is Greg. I'm calling from Riverside.
 Yes, sir.
 
 [00:29:04] Caller 3 (Greg):  
-You know, I had a Gordon Michael Scallion show from February of ' 99 on tape, and I finally got around to listening to it yesterday.
+You know, I had a Gordon Michael Scallion show from February of '99 on tape, and I finally got around to listening to it yesterday.
 
 [00:29:11] Art Bell:  
 Right.
