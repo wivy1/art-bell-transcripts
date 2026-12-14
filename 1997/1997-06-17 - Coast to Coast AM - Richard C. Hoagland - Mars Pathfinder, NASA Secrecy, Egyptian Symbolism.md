@@ -350,7 +350,7 @@ Universally, good God, why didn't we see this?
 I my jaw hit my chest. I could not believe my eyes. It is one of the most exciting things I have ever seen in my life. And is there any way, Richard, they're going to try and explain this away as ice crystals?
 
 [00:33:14] Richard C. Hoagland:  
-Well, what's interesting is that the vocal NASA critics, like Jim Oberg, who have tried to poo-poo the STS-48 video, despite you know my analysis and Mark Carlato's and Matt Casher's, many others, yes, has been quite silent about STS-80. You know, Jim's no dummy. He looks at this and he knows that he can't explain. For one thing, ice crystals. I've never seen an ice crystal in zero jet gravity that could slow down and stop, and then hang in a parking orbit off the port bow for several minutes, and then decide to warp out at a leisurely velocity opposite to the original flight path direction.
+Well, what's interesting is that the vocal NASA critics, like Jim Oberg, who have tried to poo-poo the STS-48 video, despite you know my analysis and Mark Carlotto's and Matt Casher's, many others, yes, has been quite silent about STS-80. You know, Jim's no dummy. He looks at this and he knows that he can't explain. For one thing, ice crystals. I've never seen an ice crystal in zero jet gravity that could slow down and stop, and then hang in a parking orbit off the port bow for several minutes, and then decide to warp out at a leisurely velocity opposite to the original flight path direction.
 
 [00:33:56] Art Bell:  
 Right.
@@ -668,7 +668,7 @@ That put a number of people and cameras and documentarians and geologists and al
 Yes,
 
 [00:54:46] Richard C. Hoagland:  
-And Graham Hancock and Robert Buvall had made accusations regarding undue influence of ARE with the Shore Expedition to Egypt and with the Egyptian Antiquities Council and decisions being made on the plateau and all that.
+And Graham Hancock and Robert Bauval had made accusations regarding undue influence of ARE with the Shore Expedition to Egypt and with the Egyptian Antiquities Council and decisions being made on the plateau and all that.
 
 [00:55:01] Art Bell:  
 And let us be clear, all right? This civilized nation, which has as the head of the antiquities department, Mr. Zahi Hawass. Actually,
@@ -683,7 +683,7 @@ All right, running Giza.
 He is head of the Giza Plateau.
 
 [00:55:23] Art Bell:  
-Running Giza. Running Giza. All right. That's right. In response to what was said by Buvall and Hancock, Colonel
+Running Giza. Running Giza. All right. That's right. In response to what was said by Bauval and Hancock, Colonel
 
 [00:55:29] Richard C. Hoagland:  
 Dean is the head of the Antiquities Council.
