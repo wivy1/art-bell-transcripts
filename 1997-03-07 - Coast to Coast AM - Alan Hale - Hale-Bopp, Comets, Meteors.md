@@ -3233,55 +3233,55 @@ All right. Well, thanks a lot.
 [02:59:42] Art Bell:  
 All right, and if you have anything, in other words, find it with your naked eye first. No problem. And then apply some magnification to it. The monocular that Bob Crane sells is ideal. It really is ideal for this. You don't need a big telescope. I've got the big mead in the other room. You don't need it. You need something smaller, as Dr. Hale described earlier, that will take in the entire thing. Otherwise, a telescope will let you look at the at the comet very close up. But at that point, it looks more like a star. You know, a pinpoint of light, and you really want to catch the entire effect of the tail and the whole business. And and for that, you need less magnification. And we've tested a lot of things. That monocular is perfect. Bob Crane has one, and I would, you know, he's going to be sold out of them real soon. So, word to the wise, call him. Okay, east of the Rockies, you're on the air. Hi.
 
-[03:00:46] Caller 29:  
+[03:00:46] Caller 29 (JJ):  
 Hi, Art. This is JJ from Austin.
 
 [03:00:48] Art Bell:  
 How you doing, JJ?
 
-[03:00:49] Caller 29:  
+[03:00:49] Caller 29 (JJ):  
 Not bad. I was curious. I sent you a fax yesterday, I think, and I sent it in pencil, and I was wondering if that would fax or not.
 
 [03:01:02] Art Bell:  
 What did it say?
 
-[03:01:04] Caller 29:  
+[03:01:04] Caller 29 (JJ):  
 It was in regards to my personal following of the chupacabra story in San Antonio.
 
 [03:01:13] Art Bell:  
 You know what? I don't remember it, JJ, and I should have remembered it. It, yeah, you know, something in in pencil should fax, but it's not the greatest way to do it.
 
-[03:01:22] Caller 29:  
+[03:01:22] Caller 29 (JJ):  
 Really? Okay.
 
 [03:01:22] Art Bell:  
 Well, I might refax it to you. Get a get a thin, you know, like magic marker type thing. Uh huh. That'll stand out much better if you've got to do it that way.
 
-[03:01:32] Caller 29:  
+[03:01:32] Caller 29 (JJ):  
 Okay. I have. I've got what I basically faxed right here, but I. I would much rather send it to you, and if you find it interesting enough, go to go ahead and read on the air. But I've got one other. One other thing.
 
 [03:01:44] Art Bell:  
 All right.
 
-[03:01:49] Caller 29:  
+[03:01:49] Caller 29 (JJ):  
 Have you heard anything about Soul Hybrid? Have you ever dealt with anything like that on your show? Soul Hybrid. Yeah, or Hybrid Souls.
 
 [03:01:57] Art Bell:  
 Hybrid Souls.
 
-[03:01:58] Caller 29:  
+[03:01:58] Caller 29 (JJ):  
 Yeah. No.
 
 [03:02:05] Art Bell:  
 I don't think so.
 
-[03:02:06] Caller 29:  
+[03:02:06] Caller 29 (JJ):  
 Well, I've got a. I've just created a new Art Bell fan that was wanting me to ask you something about it, and apparently he knows something about this, but it sounds sounds kind of interesting.
 
 [03:02:19] Art Bell:  
 Well, have him call me.
 
-[03:02:22] Caller 29:  
+[03:02:22] Caller 29 (JJ):  
 He's right here if you would like him to explain what he knows about it.
 
 [03:02:25] Art Bell:  

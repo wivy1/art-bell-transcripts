@@ -2171,31 +2171,31 @@ I have crossed the transdimensional line.
 [01:57:20] Art Bell:  
 All right, we'll leave that one alone, right there. I know there are machines that can do that voice. This was done to me about two years ago, and the first time someone did that to me, it scared the hell out of me. But now I've learned there are machines that can do that. That doesn't rule out the fact that it could have been real, but that was very well done, I must say. I want one of those machines. I said that then, and I still don't have one. I want one of those machines that can do that to your voice. Doesn't that give you the heebie-jeebies to hear it? East of the Rockies, you're on the air.
 
-[01:58:00] Caller 33:  
+[01:58:00] Caller 33 (TJ):  
 Well, hello, Art Bell. How are you?
 
 [01:58:01] Art Bell:  
 I'm all right.
 
-[01:58:03] Caller 33:  
+[01:58:03] Caller 33 (TJ):  
 This is TJ from Minneapolis.
 
 [01:58:04] Art Bell:  
 Yes, sir.
 
-[01:58:05] Caller 33:  
+[01:58:05] Caller 33 (TJ):  
 Time I tried, and I've always wondered. I was always going to call and ask if you've tried it yourself. I'm not talking at your house and talking in a restaurant. Have you ever had cat? No.
 
 [01:58:16] Art Bell:  
 I would never have cat.
 
-[01:58:19] Caller 33:  
+[01:58:19] Caller 33 (TJ):  
 Not even to try it. No. I'm not talking. That's disgusting. You mean? No, it's not disgusting. Yes, it is too. No, it's they serve it in restaurants.
 
 [01:58:28] Art Bell:  
 They do not.
 
-[01:58:29] Caller 33:  
+[01:58:29] Caller 33 (TJ):  
 They do. They do
 
 [01:58:30] Art Bell:  
@@ -2204,55 +2204,55 @@ Not.
 [01:58:30] Unknown Speaker 9:  
 It's
 
-[01:58:30] Caller 33:  
+[01:58:30] Caller 33 (TJ):  
 Sauteed in a cream sauce. It's very good.
 
 [01:58:33] Art Bell:  
 No, they don't. Yes,
 
-[01:58:35] Caller 33:  
+[01:58:35] Caller 33 (TJ):  
 It
 
 [01:58:35] Art Bell:  
 Comes to
 
-[01:58:35] Caller 33:  
+[01:58:35] Caller 33 (TJ):  
 Minneapolis.
 
 [01:58:36] Art Bell:  
 No, oh, come on.
 
-[01:58:38] Caller 33:  
+[01:58:38] Caller 33 (TJ):  
 Come to Minneapolis. You can get it in restaurants.
 
 [01:58:39] Art Bell:  
 Minneapolis cat. What? What do you have? A little menu choice? Tabby or no Persian? No.
 
-[01:58:47] Caller 33:  
+[01:58:47] Caller 33 (TJ):  
 No. No. No. It's under a French name. I don't speak French, but
 
 [01:58:51] Art Bell:  
 Le Cat.
 
-[01:58:53] Caller 33:  
+[01:58:53] Caller 33 (TJ):  
 I don't know. Don't speak French.
 
 [01:58:55] Art Bell:  
 I think that's disgusting.
 
-[01:58:57] Caller 33:  
+[01:58:57] Caller 33 (TJ):  
 But it's that's what it's. It's very good.
 
 [01:59:00] Art Bell:  
 You actually ate a cat.
 
-[01:59:02] Caller 33:  
+[01:59:02] Caller 33 (TJ):  
 I actually ate cat twice. It's very good.
 
 [01:59:07] Art Bell:  
 Well, you know, I love cats, and so I think that's absolutely disgusting.
 
-[01:59:12] Caller 33:  
+[01:59:12] Caller 33 (TJ):  
 Well, you'd love them even more if you ate them.
 
 [01:59:14] Art Bell:  
