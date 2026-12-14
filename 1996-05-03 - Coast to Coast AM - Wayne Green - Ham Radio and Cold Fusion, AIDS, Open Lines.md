@@ -3303,31 +3303,31 @@ Thank You.
 [02:33:40] Art Bell:  
 Take care. Call the Wild Card Lines area 702-727-1295. Thank you. East of the Rocky, call toll free 1-800-618-8255. First time caller line, you're on the air with Wayne Green. Hello. Good
 
-[02:34:00] Caller 23:  
+[02:34:00] Caller 23 (Steve):  
 Morning, Art. Good morning, Wayne.
 
 [02:34:01] Art Bell:  
 Yes, good morning. Where are you?
 
-[02:34:02] Caller 23:  
+[02:34:02] Caller 23 (Steve):  
 I'm in Baker, California, right now. I'm Steve from California. I actually live in Victorville. Okay. Truck driver.
 
 [02:34:08] Art Bell:  
 All
 
-[02:34:08] Caller 23:  
+[02:34:08] Caller 23 (Steve):  
 Right. My question, first of all, is for Art. Art, I'm about to head up through one twenty seven into Pahrump, and I'm having problems with the radio signal. What is the station to listen to it through there?
 
 [02:34:18] Art Bell:  
 Try eight forty KVEG in Las Vegas, or eight ninety from Utah. Okay. Either one of those, or one thousand from Seattle. Okay.
 
-[02:34:28] Caller 23:  
+[02:34:28] Caller 23 (Steve):  
 All right. Thank you very much.
 
 [02:34:29] Art Bell:  
 Is that it?
 
-[02:34:30] Caller 23:  
+[02:34:30] Caller 23 (Steve):  
 My question for you, Mister Green, is about the moon thing and everything. I mean, you you explain a little bit here and there, but basically, you keep coming back to, " Well, why don't you read the book?" Right. I'm sorry, sir. I'm listening to a radio, and I I drive a truck for a living. I okay. You know, I would like to hear more about things. I would just like to hear you explain more because I think you're a very intelligent person. But I would, I I too am inquisitive, but I don't seem to be hearing much from you other than read the book. All right.
 
 [02:35:01] Wayne Green:  
@@ -3798,67 +3798,67 @@ Oh yeah, real fast.
 [02:56:03] Art Bell:  
 I'm sure. All right, thank you very much. Another Bigfoot story. I that's what I do. Turn around, go the other way. Particularly if I saw no footprints, would be enough. I'd be out of there east of the Rockies. You're on the air. Hi.
 
-[02:56:19] Caller 31:  
+[02:56:19] Caller 31 (Val):  
 Yes, good morning, Art.
 
 [02:56:19] Art Bell:  
 Good morning to you.
 
-[02:56:21] Caller 31:  
+[02:56:21] Caller 31 (Val):  
 Good morning. I'm calling from Winnipeg, Manitoba.
 
 [02:56:23] Art Bell:  
 Yes, sir.
 
-[02:56:24] Caller 31:  
+[02:56:24] Caller 31 (Val):  
 And my name is Val.
 
 [02:56:25] Art Bell:  
 All right, Val.
 
-[02:56:26] Caller 31:  
+[02:56:26] Caller 31 (Val):  
 And that's short for Valentine. How are you?
 
 [02:56:29] Art Bell:  
 I'm fine.
 
-[02:56:29] Caller 31:  
+[02:56:29] Caller 31 (Val):  
 Good. Now I have some quickies here. Now four things, inquiries. Now number one, you're talking about the short possibility of being on short wave.
 
 [02:56:39] Art Bell:  
 Yes.
 
-[02:56:40] Caller 31:  
+[02:56:40] Caller 31 (Val):  
 Has there been any progress in the
 
 [02:56:42] Art Bell:  
 Yes
 
-[02:56:43] Caller 31:  
+[02:56:43] Caller 31 (Val):  
 Area of that venture?
 
 [02:56:45] Art Bell:  
 Yes.
 
-[02:56:47] Caller 31:  
+[02:56:47] Caller 31 (Val):  
 Okay. And will there be? Will there be a a target date, or have you set down a target date of when?
 
 [02:56:53] Art Bell:  
 No.
 
-[02:56:53] Caller 31:  
+[02:56:53] Caller 31 (Val):  
 You might. Okay.
 
 [02:56:54] Art Bell:  
 No, we'll let you know. We're working on it. We're we're not doing it the slow, slow, painful way, or maybe we are. We're going to do it the right way, and when we come up, it will be with millions of watts.
 
-[02:57:07] Caller 31:  
+[02:57:07] Caller 31 (Val):  
 Okay, thank you. Now, number two, there was a pill that you mentioned the other night. I believe it was on the Monday night program, or it could have been on Sunday's repeat about a pill for obese people
 
 [02:57:22] Art Bell:  
 That
 
-[02:57:22] Caller 31:  
+[02:57:22] Caller 31 (Val):  
 Tricks the brain. Now, is that has that that that has been approved by FDA? That's
 
 [02:57:28] Unknown Speaker 27:  
@@ -3867,25 +3867,25 @@ Right.
 [02:57:28] Art Bell:  
 I believe FDA has or is in the process of approving it right now. Yes.
 
-[02:57:34] Caller 31:  
+[02:57:34] Caller 31 (Val):  
 Huh. So it will be out within a matter of months.
 
 [02:57:37] Art Bell:  
 Yes.
 
-[02:57:37] Caller 31:  
+[02:57:37] Caller 31 (Val):  
 Four years. Okay. Now that what is the
 
 [02:57:40] Art Bell:  
 Not not necessarily up there in Manitoba, though the FDA does not approve or disapprove things for for Canada?
 
-[02:57:48] Caller 31:  
+[02:57:48] Caller 31 (Val):  
 Yes. Well, it'll be it'll be here. And what what is the name of that bill, please?
 
 [02:57:52] Art Bell:  
 I'm sorry, I have no idea.
 
-[02:57:54] Caller 31:  
+[02:57:54] Caller 31 (Val):  
 Okay, number three. Talking about automatic cars with automatic transmissions. I was thinking about this the other day. Now I'm visually impaired. I'm totally blind, and therefore I cannot drive. Now, what happens is that when I'm in a car with somebody, what they do usually when they stop at a red light or at an intersection, what happens is that they, when the car comes to a complete stop, they put the car into neutral so that the motor will not pull when that will not lug. They do this manually. I was thinking, Art, that is, was there ever a car, or has there been anything made to the effect that there would be a sensing device on the the brake, or as you as the car comes to a complete stop, the a sensing device could be put on where in which it would disengage the transmission into neutral, and then it will engage as soon as you take your foot off the brake.
 
 [02:59:00] Art Bell:  
@@ -4056,61 +4056,61 @@ And and I don't know if people in other areas do that, but it's particularly hot
 [03:06:34] Art Bell:  
 Yes, all right, thank you. I yeah, I don't know a lot about that, but I know it depends. I remember I used to drive some automatics. I I don't like automatics. Every, as a matter of fact, every car I ever owned that had an automatic transmission had trouble. And I can remember bands slipping. You remember that, folks? Bands slipping-it's awful. And inevitably, they get into trouble. I like a standard. Just give me a good old standard transmission. Besides, I like I like shifting gears. I like that. I don't know why. I just I do. I like shifting gears. It gives me more of a feeling of the road and of what I'm doing. I like it. West of the Rockies, you're on the air. Whoops, would have been. Instead, wildcard line, you're on the air. Good morning.
 
-[03:07:22] Caller 35:  
+[03:07:22] Caller 35 (Charlie):  
 Hello, this is Charlie from California.
 
 [03:07:25] Art Bell:  
 Now the weekend is complete.
 
-[03:07:26] Caller 35:  
+[03:07:26] Caller 35 (Charlie):  
 Yeah, let me just say one thing real fast. You had some idiot. There was some idiot on another radio talk show that was saying that Ronald Reagan was the greatest president of all time. Let me tell you something. If Bill Clinton is reelected in a landslide, which, to be perfectly honest with you, is something that I think is going to happen.
 
 [03:07:46] Art Bell:  
 Well, I do think it looks that way right now.
 
-[03:07:47] Caller 35:  
+[03:07:47] Caller 35 (Charlie):  
 Yes. If that happens in the second half of his presidency, to say we don't have any major foreign problems and the economy is solid, Bill Clinton should be rated as the third greatest president this century, behind Franklin Roosevelt and Theodore Roosevelt. And I don't see any question about that.
 
 [03:08:04] Art Bell:  
 Oh, I do.
 
-[03:08:05] Caller 35:  
+[03:08:05] Caller 35 (Charlie):  
 Oh, come on. He didn't. He he shrugged the deficit. Ronald Reagan increased it. He had no major, you know, foreign policy problems. The man is a great president.
 
 [03:08:18] Art Bell:  
 Well, I I'll give you this, Charlie. He has not yet had any serious problems. What he has endeavored to do in the foreign policy arena has pretty much worked. The economy right now is going pretty well. Unemployment's down. Gas taxes are going to be repealed. That one will go for the Republicans. And minimum wage may go up. All of that's good. And generally, when the economy is good, presidents get reelected.
 
-[03:08:41] Caller 35:  
+[03:08:41] Caller 35 (Charlie):  
 Yeah, but here's the bottom line. On every single thing that you rate a great president on, whether it's the ability to deal with Congress, whether it's his communication skills with the American people, whether it's political skills, Bill Clinton scores high on every single one of those. That's not true, as Ronald Reagan. Ronald Reagan had good communication skills. He had a little bit of problems with Congress, but basically the man made some mistakes in there, which Bill Clinton hasn't made yet. Bill Clinton. Well,
 
 [03:09:09] Art Bell:  
 There was a look, Charlie. Be fair. There was a lot of spending that went on in the Reagan administration, and it was at least half of it was due to Congress.
 
-[03:09:16] Caller 35:  
+[03:09:16] Caller 35 (Charlie):  
 It was under his watch, and the bottom line is this: Bill Clinton, by historians, if he gets reelected, by historians, he will. I guarantee you, he will be rated as being a better president than Ronald Reagan.
 
 [03:09:29] Art Bell:  
 Well, historians are like economists, Charlie. You can find one to say about anything.
 
-[03:09:34] Caller 35:  
+[03:09:34] Caller 35 (Charlie):  
 Well, well, you know, I think the bottom line is this: you know, a lot of you conservatives do not want to give Bill Clinton the credit, and I think right now he's beyond being good. He's getting into the president that a hundred years from now, when people think of the twentieth century, they're going to think of maybe four presidents, and that's going to be Kennedy and both Roosevelt and probably Clinton, and not Reagan, which I think is fair. Ronald Reagan was-he wasn't as terrible as people thought he would be, but he wasn't. I do not consider Ronald Reagan to be a great president. I think personally, he was-he was okay. He was okay. You know,
 
 [03:10:08] Art Bell:  
 You were here not more than about a month ago, praising Reagan.
 
-[03:10:14] Caller 35:  
+[03:10:14] Caller 35 (Charlie):  
 You're kidding.
 
 [03:10:15] Art Bell:  
 No, I wouldn't kid you.
 
-[03:10:16] Caller 35:  
+[03:10:16] Caller 35 (Charlie):  
 What did I say?
 
 [03:10:18] Art Bell:  
 I-I don't-I forget now. But you had words of praise for Reagan. Well,
 
-[03:10:22] Caller 35:  
+[03:10:22] Caller 35 (Charlie):  
 You know, the thing about Ronald Reagan is Ronald Reagan was a solid politician, and Ronald Reagan made people feel good about themselves, and he made people feel good about the country again. And I give him, you know, I give him credit for that.
 
 [03:10:34] Art Bell:  

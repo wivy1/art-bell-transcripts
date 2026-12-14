@@ -236,7 +236,7 @@ The interesting thing was that after the event, after the three days, there was 
 Okay.
 
 [00:24:42] John Burroughs:  
-But the third piece of this puzzle that's kind of mind-blowing to me is that the CIA declassified some documents in 2000, but within these documents there was a remote view done by Lynn Buchanan, and this remote view was done in 1986, prior to Jim and I going public, and very little has been said about the incident, and the part of it, some of it's missing. But
+But the third piece of this puzzle that's kind of mind-blowing to me is that the CIA declassified some documents in 2000, but within these documents there was a remote view done by Lyn Buchanan, and this remote view was done in 1986, prior to Jim and I going public, and very little has been said about the incident, and the part of it, some of it's missing. But
 
 [00:25:12] Art Bell:  
 John, hold that thought.

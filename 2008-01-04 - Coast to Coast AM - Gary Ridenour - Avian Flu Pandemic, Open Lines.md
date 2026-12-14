@@ -1643,7 +1643,7 @@ Hey, dear Lord Dart, how you?
 Just great, sir. Thank you.
 
 [02:19:05] Caller 23 (Tony):  
-And Dr. Ridenhour, how are you? How you doing? Good. Thank you for bringing this program to us.
+And Dr. Ridenour, how are you? How you doing? Good. Thank you for bringing this program to us.
 
 [02:19:14] Art Bell:  
 You're very welcome. Do you have a question?

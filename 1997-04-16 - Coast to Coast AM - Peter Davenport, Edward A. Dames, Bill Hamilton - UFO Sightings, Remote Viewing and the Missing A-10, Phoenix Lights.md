@@ -1804,13 +1804,13 @@ Because on the 23rd of March, I heard these words when I was waking up. I heard 
 [02:15:55] Art Bell:  
 Well, I have a young man, thank you, that predicts earthquakes by the the amount of radon coming from a well, and we're dead center in the middle of that prediction right now, and he's calling for a central California earthquake in mid six range. So we'll monitor that. These are strange times. They really are totally abnormal. And and I know that you can feel it. And yes, yes, we're building toward something. I don't know that it will be this weekend, or next, or next month, or next year. But I know that soon something is going to change, and again and again and again. That's why I wrote that book. It's very important to me that you get an opportunity to read this book called The Quickening. It is proof. It is documented. It is painstakingly documented to show you that in every single area of human activity, things are speeding up. It's not an artifact of the media. It's not simply because we have mass communication, but things are changing at a very radical pace, and that process is going to continue until an event occurs-spiritual, geophysical. I don't know. That's the part I can't call. I'm not not a prophet, but something's going to happen. Mark my words. First time caller line, you are on the air. Good morning.
 
-[02:17:45] Caller 21:  
+[02:17:45] Caller 21 (Susan):  
 Well, you're home, Art.
 
 [02:17:47] Art Bell:  
 Yes, I am.
 
-[02:17:48] Caller 21:  
+[02:17:48] Caller 21 (Susan):  
 Hi, this is Susan calling from KGMI's 790, Bellingham, Washington.
 
 [02:17:52] Unknown Speaker 16:  
@@ -1819,91 +1819,91 @@ Now
 [02:17:52] Art Bell:  
 That's the way to do a promo. Well,
 
-[02:17:53] Caller 21:  
+[02:17:53] Caller 21 (Susan):  
 You bet. I'd like to also corroborate the woman's call from the Seattle area that I heard on the news too, that the military was fairly certain that they've located the wreckage. Then the last break, the ABC News said that the Air Force was virtually certain that the A10 crashed into the Colorado Mountains, and they also detected seismic activity in that region that would help pinpoint the exact time of the wreck. But
 
 [02:18:26] Art Bell:  
 Well, let me let me drop an idea on you. All right, let us, for the sake of pure conversation, say that you wanted to steal an A10, actually steal it.
 
-[02:18:37] Caller 21:  
+[02:18:37] Caller 21 (Susan):  
 Okay.
 
 [02:18:37] Art Bell:  
 And you flew out of formation and you headed north into the Colorado Mountains, and you had a place where you were going to land your airplane.
 
-[02:18:46] Caller 21:  
+[02:18:46] Caller 21 (Susan):  
 Okay.
 
 [02:18:46] Art Bell:  
 Before you landed your airplane, you'd probably take one of those four hundred pound, five hundred pound bombs, and drop it.
 
-[02:18:56] Caller 21:  
+[02:18:56] Caller 21 (Susan):  
 Okay.
 
 [02:18:57] Art Bell:  
 Now that would produce seismic activity.
 
-[02:18:59] Caller 21:  
+[02:18:59] Caller 21 (Susan):  
 Mm-hmm.
 
 [02:19:01] Art Bell:  
 And then you'd go and land.
 
-[02:19:02] Caller 21:  
+[02:19:02] Caller 21 (Susan):  
 Right.
 
 [02:19:03] Art Bell:  
 Now I'm not certainly not saying that's what occurred. I'm just suggesting it as a possibility to explain seismic activity.
 
-[02:19:10] Caller 21:  
+[02:19:10] Caller 21 (Susan):  
 Right.
 
 [02:19:11] Art Bell:  
 But they do sound like they're beginning to narrow down where they think the airplane is. Mm-hmm. I'll be a lot happier when they find
 
-[02:19:18] Caller 21:  
+[02:19:18] Caller 21 (Susan):  
 It. Oh, I know. I just can't believe what's happening. And again, with you know, with NORAD saying that they overestimated a threat of attack, so they're just going to let all of us American
 
 [02:19:28] Art Bell:  
 Threat threat of attack from who?
 
-[02:19:30] Caller 21:  
+[02:19:30] Caller 21 (Susan):  
 I know it's like they're just going to let us. You know, I would really like to be with my children. And another thing, I had a theory that one of the reasons why I don't think that the government would warn us is because maybe they feel that it would be a merciful act not to. No, I'm not. I'm not condoning.
 
 [02:19:50] Art Bell:  
 And under certain conditions, they might be absolutely right.
 
-[02:19:53] Caller 21:  
+[02:19:53] Caller 21 (Susan):  
 Right.
 
 [02:19:53] Art Bell:  
 I, you know, I wouldn't argue with that. It's just that I have concluded over the years that if something like that did come along, for whatever reasons they would have, they would not warn us.
 
-[02:20:06] Caller 21:  
+[02:20:06] Caller 21 (Susan):  
 Right.
 
 [02:20:07] Art Bell:  
 They would not warn us. So it would be up to us to figure it out. And even if we did, what good would that do?
 
-[02:20:11] Caller 21:  
+[02:20:11] Caller 21 (Susan):  
 Absolutely. And Art, one last thing.
 
 [02:20:13] Art Bell:  
 Yes, ma'am.
 
-[02:20:13] Caller 21:  
+[02:20:13] Caller 21 (Susan):  
 Love your show. I'm a college student and a single mom, and I stay up every night until four o'clock and listen to your show. And I'm still an honors student.
 
 [02:20:22] Art Bell:  
 Well, that's great.
 
-[02:20:22] Caller 21:  
+[02:20:22] Caller 21 (Susan):  
 And I've had two UFO sightings.
 
 [02:20:24] Art Bell:  
 Well, do me a favor and call your affiliate and thank them for carrying the program.
 
-[02:20:28] Caller 21:  
+[02:20:28] Caller 21 (Susan):  
 All right, thank you so much, Art.
 
 [02:20:30] Art Bell:  

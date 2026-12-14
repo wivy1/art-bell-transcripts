@@ -1698,25 +1698,25 @@ Well, may far be far up and far in the north along the northern horizon, but you
 [01:53:54] Art Bell:  
 All right. Well, if we have the time, we would attract some calls from Fairbanks. that's way up north. I presume they would be able to see it all the night long. All right, west of the Rockies, you're on the air with Dr. Alan Hale. Good morning.
 
-[01:54:08] Caller 6:  
+[01:54:08] Caller 6 (Jack):  
 Yeah, good good morning. Ah, this is Jack from the Oregon coast. I'm in Folsom, unfortunately. Yeah. And good evening, or good morning, I guess, is Dr. Hale.
 
 [01:54:17] Alan Hale:  
 Good morning.
 
-[01:54:17] Caller 6:  
+[01:54:17] Caller 6 (Jack):  
 Yeah, are you are you related in any way to Hale's observatory?
 
 [01:54:23] Alan Hale:  
 I don't know.
 
-[01:54:25] Caller 6:  
+[01:54:25] Caller 6 (Jack):  
 Okay.
 
 [01:54:25] Alan Hale:  
 That's that's a good question. Okay. I've never really investigated it.
 
-[01:54:28] Caller 6:  
+[01:54:28] Caller 6 (Jack):  
 Okay. Well, the one thing I did want to ask you, though, is only had one question for you. My mother, she's she's long dead now, but she was when she was a little girl, I guess it was back in oh, I know somewhere between 1908 and 1915, she remembers seeing Halley's Comet. Mm-hmm. I guess I'm about right on the dates because she was hearsay for me, and she said it was phenomenal back then. Would you agree with that, or would you say that is anything like this Hale-Bopp comet?
 
 [01:54:56] Art Bell:  

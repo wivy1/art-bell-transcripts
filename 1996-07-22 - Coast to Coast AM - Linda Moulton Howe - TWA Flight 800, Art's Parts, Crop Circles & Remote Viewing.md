@@ -1843,31 +1843,31 @@ Hey, keep in touch.
 [01:42:49] Art Bell:  
 You take care. Bye bye, Finland. I never can remember to give that number out. If you would like to reach us from any overseas place, you can do it like that man. Here's how you do it. It it's simple. It really is. All you do is call the AT and T operator for the country you're in, and get the AT and T USA direct number. There is a USA direct code, country code, or if you can't do that, call the AT and T operator, and then call our international toll free number, which is eight hundred eight nine three zero nine zero three. Let me give that again. Eight hundred eight nine three zero nine zero three. And for you, it will be toll-free from anywhere in the whole world, as far as I know. We're the only ones who have a true toll-free international line. Again, that number: eight hundred eight nine three zero nine zero three. Wildcard line, you're on the air. Hi.
 
-[01:44:06] Caller 25:  
+[01:44:06] Caller 25 (Michael):  
 Hi, I'm Michael KEX.
 
 [01:44:07] Art Bell:  
 Yes, sir.
 
-[01:44:08] Caller 25:  
+[01:44:08] Caller 25 (Michael):  
 Ah, late last night I heard a news release, and I don't know if it was an FAA official or FBI, they said they didn't want the information of this being a terrorist attack because if it was, that would give the perpetrators time to destroy evidence and things like that.
 
 [01:44:27] Art Bell:  
 Ah, probably true.
 
-[01:44:29] Caller 25:  
+[01:44:29] Caller 25 (Michael):  
 Yes. So that's probably.
 
 [01:44:30] Art Bell:  
 But I would imagine if there are perpetrators, they're busily destroying whatever they can anyway.
 
-[01:44:36] Caller 25:  
+[01:44:36] Caller 25 (Michael):  
 Well, I'm sure of it. Yeah.
 
 [01:44:37] Art Bell:  
 So.
 
-[01:44:38] Caller 25:  
+[01:44:38] Caller 25 (Michael):  
 Okay. Well, thank you.
 
 [01:44:39] Art Bell:  

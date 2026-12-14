@@ -881,7 +881,7 @@ Okay, get these other bases, the empty ones, and put barbed wire on them. Get so
 Well, yeah, but sir, remember, you might be the first to hear the whirling blades. We'll be right back.
 
 [01:28:56] Art Bell:  
-Gee, from one of my board ops, Vincent, Mr. Bell. Good, good morning, sir. I have been your board operator at WDUNAM fifty-five in Gainesville, Georgia, ever since we became an affiliate. I'd like to know who do I have to get in touch with to become part of your team.
+Gee, from one of my board ops, Vincent, Mr. Bell. Good, good morning, sir. I have been your board operator at WDUN AM fifty-five in Gainesville, Georgia, ever since we became an affiliate. I'd like to know who do I have to get in touch with to become part of your team.
 
 Well, actually, I don't have a team. Well, I have my wife. That's it. Now there is, of course, the network, and you are welcome to contact the network. Alan Corbath loves talking to aspiring talk show hosts. Alan Corbath is boss guy there.
 

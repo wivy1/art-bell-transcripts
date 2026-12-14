@@ -481,79 +481,79 @@ Yeah. Just this is one great big jackalope out here.
 [00:52:12] Art Bell:  
 I have I have herds of rabbits. I appreciate your call, sir. But here in where I am in Brum, and I don't want to really say where I am in the valley, but I have I have herds of rabbits. I don't have a rabbit. I don't have two rabbits or five or ten or fifty or even a hundred. I have herds of rabbits. I mean, so many rabbits that you know that rabbit-killing virus down in Australia. I'd have to think real hard. I mean, if I had a vial of that in my hand, I I don't suppose I would do it because I would really wouldn't want to commit rabbit genocide. But I'll tell you this: I I would I would think really hard. I mean, I would hold that little vial of purple goop in my hand. I would say, I probably I I you know somebody sent me a fax and I guess I agree. I wouldn't do it. I really wouldn't do it. But I would think about it. We'll be right back. East of the Rockies, you're on the air. Hello.
 
-[00:53:24] Caller 9:  
+[00:53:24] Caller 9 (Rob):  
 Yes, my name is Rob. I'm calling you from Charlotte, North Carolina.
 
 [00:53:28] Art Bell:  
 Ah, yes, sir. How you doing?
 
-[00:53:29] Caller 9:  
+[00:53:29] Caller 9 (Rob):  
 Ah, pretty good. I'm picking up on WJR out of Detroit.
 
 [00:53:33] Art Bell:  
 Boy, I'll tell you, that's a big signal. And
 
-[00:53:34] Caller 9:  
+[00:53:34] Caller 9 (Rob):  
 I'm in my car on my cellular phone.
 
 [00:53:36] Art Bell:  
 I can tell.
 
-[00:53:37] Caller 9:  
+[00:53:37] Caller 9 (Rob):  
 I thought I'd throw that in. I was just talking about. Okay, there was a remark I heard you make last night about a guy called in was talking about Michael News.
 
 [00:53:46] Art Bell:  
 That's right.
 
-[00:53:47] Caller 9:  
+[00:53:47] Caller 9 (Rob):  
 Talking about how you know he was. You know, you didn't agree with that because he was not following a lawful order.
 
 [00:53:53] Art Bell:  
 That's correct.
 
-[00:53:54] Caller 9:  
+[00:53:54] Caller 9 (Rob):  
 And down, I mean, I can see that. You know, my my father was in the military. I never was, but you know, I grew up around that mentality. I can see where you're coming from there, but there's one thing I have to say about that. One
 
 [00:54:06] Art Bell:  
 Other thing,
 
-[00:54:06] Caller 9:  
+[00:54:06] Caller 9 (Rob):  
 Sir. One other
 
 [00:54:07] Art Bell:  
 Thing. One other thing, sir. Michael New did not get drafted. He joined.
 
-[00:54:13] Caller 9:  
+[00:54:13] Caller 9 (Rob):  
 Yeah, but see, also, but I feel like that's irrelevant because it comes to a point that when I feel like our government goes too far, somebody has got to stand up and say no. Just like I don't remember the lady's name, but the one black lady.
 
 [00:54:27] Art Bell:  
 But sir, but sir, sir, you are confusing, sir. You're confusing the way you say no. You don't do it as a member of the military service. You get out of the military service. You run for office. You call your congressman. You get the U.S. out of the treaty that you don't like. You don't join the military where you where you swear to obey lawful orders.
 
-[00:54:49] Caller 9:  
+[00:54:49] Caller 9 (Rob):  
 Yeah, but you don't get the same people that put us in the mess we're in to get us out of it. The the people that the people that fired at the British soldiers in Lexington were breaking the law, but they got our country, they got the people, the colonists out from under the king's rule.
 
 [00:55:04] Art Bell:  
 Look, if Michael knew wants to do it the way he's doing it, that's fine. He can do it, and he will get exactly what you get when you disobey orders in the military: a court martial. So he will get his day in court.
 
-[00:55:18] Caller 9:  
+[00:55:18] Caller 9 (Rob):  
 Yeah. Well, I didn't mean to call him. Give you a hard time. I love your show.
 
 [00:55:21] Art Bell:  
 Well, I appreciate
 
-[00:55:22] Caller 9:  
+[00:55:22] Caller 9 (Rob):  
 That. I just happened to go across it one night, and I listen. I get off work at 2 a.m. here Eastern Time, and that's when it comes on, and I love it.
 
 [00:55:29] Art Bell:  
 Look, if I didn't have if I didn't have people giving me a hard time, I wouldn't have a show.
 
-[00:55:33] Caller 9:  
+[00:55:33] Caller 9 (Rob):  
 Well, that's right. Well, that's what I like about the show: no call screeners. There's some local shows here that have call screeners, and half the time they won't let me through. So, all right.
 
 [00:55:41] Art Bell:  
 Well, I appreciate your call.
 
-[00:55:42] Caller 9:  
+[00:55:42] Caller 9 (Rob):  
 I love your show, and you have a good evening.
 
 [00:55:44] Art Bell:  
@@ -2718,136 +2718,136 @@ Well, I hope it doesn't. But I hope the people, when election comes, starts list
 [02:43:50] Art Bell:  
 I agree with you. Well, I'll tell you, you'll know. You always know when to worry. When you see Peter Arnett in Bosnia, maybe up on one of those platforms, then you got to worry. You watch for Peter Arnett. He's like a harbinger. When you see Peter Arnett, you know action's coming. Wildcard line, you're on the air.
 
-[02:44:11] Caller 37:  
+[02:44:11] Caller 37 (Steve):  
 Hi, this is Steve in
 
 [02:44:13] Art Bell:  
 Ah,
 
-[02:44:14] Caller 37:  
+[02:44:14] Caller 37 (Steve):  
 the Willamette Valley Sea Trench, also known as Portland.
 
 [02:44:20] Art Bell:  
 Yes, sir. Sounds like you're actually in a barrel. Are you on some sort of? Well,
 
-[02:44:25] Caller 37:  
+[02:44:25] Caller 37 (Steve):  
 Actually, I'm in a giant cafeteria here, all alone by myself.
 
 [02:44:29] Art Bell:  
 Sounds like it.
 
-[02:44:31] Caller 37:  
+[02:44:31] Caller 37 (Steve):  
 Anyway, remember? Oh, quite a while ago when people were talking about something going on in the Grand Canyon.
 
 [02:44:38] Art Bell:  
 Yes.
 
-[02:44:39] Caller 37:  
+[02:44:39] Caller 37 (Steve):  
 Where they were like roping off an area, and everybody thought they were building, oh, you know, UN concentration camp or something.
 
 [02:44:48] Art Bell:  
 Well, I didn't think that.
 
-[02:44:49] Caller 37:  
+[02:44:49] Caller 37 (Steve):  
 Well, I know, but my thought was, what about all those refugees coming from California?
 
 [02:44:57] Art Bell:  
 What about them?
 
-[02:44:58] Caller 37:  
+[02:44:58] Caller 37 (Steve):  
 Well, wouldn't they be preparing somewhere to put them?
 
 [02:45:02] Art Bell:  
 So you think?
 
-[02:45:03] Caller 37:  
+[02:45:03] Caller 37 (Steve):  
 If they knew.
 
 [02:45:04] Art Bell:  
 You think there's going to be a mass extinction of Californians?
 
-[02:45:08] Caller 37:  
+[02:45:08] Caller 37 (Steve):  
 No, no, no, no.
 
 [02:45:09] Art Bell:  
 Like
 
-[02:45:09] Caller 37:  
+[02:45:09] Caller 37 (Steve):  
 A, you know,
 
 [02:45:10] Art Bell:  
 Toss them into the Grand Canyon, maybe. Yeah,
 
-[02:45:12] Caller 37:  
+[02:45:12] Caller 37 (Steve):  
 Like a tent city.
 
 [02:45:14] Art Bell:  
 Tent city
 
-[02:45:14] Caller 37:  
+[02:45:14] Caller 37 (Steve):  
 People.
 
 [02:45:15] Art Bell:  
 I see. Not
 
-[02:45:16] Caller 37:  
+[02:45:16] Caller 37 (Steve):  
 An extinction, you know. Well,
 
 [02:45:19] Art Bell:  
 I mean, it's a big hole in the ground.
 
-[02:45:21] Caller 37:  
+[02:45:21] Caller 37 (Steve):  
 Yeah, really. Well, you know, they were preparing something. Also, CBC, get you a satellite truck yet, so you can go trucking around the country and reporting, you know, when everything's going down.
 
 [02:45:33] Art Bell:  
 Wouldn't that be cool?
 
-[02:45:34] Caller 37:  
+[02:45:34] Caller 37 (Steve):  
 That would. I
 
 [02:45:35] Art Bell:  
 Think
 
-[02:45:35] Caller 37:  
+[02:45:35] Caller 37 (Steve):  
 I like that idea.
 
 [02:45:38] Art Bell:  
 Well, you would.
 
-[02:45:39] Caller 37:  
+[02:45:39] Caller 37 (Steve):  
 I want them to.
 
 [02:45:41] Art Bell:  
 You
 
-[02:45:41] Caller 37:  
+[02:45:41] Caller 37 (Steve):  
 Do?
 
-[02:45:42] Caller 37:  
+[02:45:42] Caller 37 (Steve):  
 Yeah, sure. That
 
 [02:45:42] Art Bell:  
 Way, special little truck, so I can.
 
-[02:45:44] Caller 37:  
+[02:45:44] Caller 37 (Steve):  
 A little truck with a big dish on top.
 
 [02:45:46] Art Bell:  
 Art Bell on the road. Art
 
-[02:45:48] Caller 37:  
+[02:45:48] Caller 37 (Steve):  
 Bell on the road, coast
 
 [02:45:50] Art Bell:  
 To coast. Oh God!
 
-[02:45:51] Caller 37:  
+[02:45:51] Caller 37 (Steve):  
 Of course, the coast are a little smaller, but
 
 [02:45:54] Art Bell:  
 Goodbye, sir.
 
-[02:45:55] Caller 37:  
+[02:45:55] Caller 37 (Steve):  
 Goodbye.
 
 [02:46:00] Art Bell:  

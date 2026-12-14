@@ -677,37 +677,37 @@ Wanted to tell you when after a thousand years, all the accumulated forces of th
 [00:56:44] Art Bell:  
 I've got you. All right, thank you. I see what he's saying now. He's saying that rockets launching themselves from the Earth's surface on a consistent basis, attaining escape velocity, will act sort of like retro rockets for the Earth, slowing the Earth itself. Finally, I grasped what he was trying to tell me there. I, I'm, I'm unsure exactly, frankly, how to respond. That. Interesting. Very interesting. I suppose it could be. Anything could be, right? We'll be back in just one. Yeah, I don't know whether we're slowing up the Earth or not. That sort of-will you know, Art? If man had been meant to go out into space, God would have strapped rockets to his butt, or something. So I don't know. They've measured any slowing of the Earth as a result of all the rockets we fired. Be interesting to know. West of the Rockies, you're on the air. Hi.
 
-[00:58:05] Caller 11:  
+[00:58:05] Caller 11 (Andy):  
 Hey, Art.
 
 [00:58:06] Art Bell:  
 Hey, sir. I'm okay.
 
-[00:58:08] Caller 11:  
+[00:58:08] Caller 11 (Andy):  
 Boy, you kind of took me off guard there.
 
 [00:58:10] Art Bell:  
 Well, you were calling, so you should always expect the possibility you might get on the air.
 
-[00:58:14] Caller 11:  
+[00:58:14] Caller 11 (Andy):  
 Yeah, that's right. Well, this is Andy from Salt Lake City.
 
 [00:58:17] Art Bell:  
 Oh, all right, KZNR.
 
-[00:58:18] Caller 11:  
+[00:58:18] Caller 11 (Andy):  
 That's right. I'm a police officer. I got to tell you, I've been working graveyards now for a couple years.
 
 [00:58:26] Art Bell:  
 Oh. And
 
-[00:58:26] Caller 11:  
+[00:58:26] Caller 11 (Andy):  
 I got most of the guys on my shift now hooked on your show.
 
 [00:58:31] Art Bell:  
 Well, it makes it go faster, huh?
 
-[00:58:34] Caller 11:  
+[00:58:34] Caller 11 (Andy):  
 It does. It certainly does.
 
 [00:58:37] Art Bell:  
@@ -716,25 +716,25 @@ I hope it just doesn't absorb your attention so much that you miss something.
 [00:58:41] Unknown Speaker 17:  
 Well,
 
-[00:58:41] Caller 11:  
+[00:58:41] Caller 11 (Andy):  
 No, unfortunately, there are times I miss most of your show, but you know, some nights you get it and get some pretty good chunks of it. So you patrol? Yes, huh?
 
 [00:58:54] Art Bell:  
 It's kind of I'm curious because the one time I visited Salt Lake, it was such a quiet, peaceful, simple place without obviously very much activity after dark, so there couldn't have been much crime. And I understand it has changed a very great deal, and your perspective as a police person would be interesting.
 
-[00:59:15] Caller 11:  
+[00:59:15] Caller 11 (Andy):  
 Yeah. Well, how long ago was that, Art?
 
 [00:59:17] Art Bell:  
 That was when I was very young, sir, after I got out of the military, so a long time ago.
 
-[00:59:21] Caller 11:  
+[00:59:21] Caller 11 (Andy):  
 So a couple years ago,
 
 [00:59:22] Art Bell:  
 Huh? Yeah, a couple years.
 
-[00:59:24] Caller 11:  
+[00:59:24] Caller 11 (Andy):  
 Oh, it's yeah. I think if you came back through here, you'd be surprised. It's grown a lot. There's you know, I'm right in the Salt Lake County area, and there's about a million people pretty close to it.
 
 [00:59:38] Art Bell:  
@@ -746,13 +746,13 @@ Mm-hmm.
 [00:59:47] Art Bell:  
 And late at night, shortly after dark, you could you could kind of walk down the street, and it was almost like the world was closed. I mean, it was the doggoneest thing I ever saw. Shut
 
-[00:59:59] Caller 11:  
+[00:59:59] Caller 11 (Andy):  
 Down at 10 p.m., Huh?
 
 [01:00:00] Art Bell:  
 I mean, truly shut down. A major city shut down. It's not that way anymore, I guess.
 
-[01:00:04] Caller 11:  
+[01:00:04] Caller 11 (Andy):  
 No, no, it's not. It's hopping all night long now, and it keeps it pretty busy. But yeah, we sure appreciate your show and enjoy it quite a bit. Enjoy the variety of topics.
 
 [01:00:19] Art Bell:  
@@ -761,7 +761,7 @@ Well, that that's it. It is very eclectic, isn't
 [01:00:22] Art Bell:  
 It?
 
-[01:00:22] Caller 11:  
+[01:00:22] Caller 11 (Andy):  
 Oh yeah, yeah. You never know what you're going to get, do you? It's kind of like police work.
 
 [01:00:27] Art Bell:  
@@ -773,52 +773,52 @@ Mm
 [01:00:35] Art Bell:  
 And I did a lot of ride-alongs. I used to really enjoy it. Oh
 
-[01:00:40] Caller 11:  
+[01:00:40] Caller 11 (Andy):  
 Yeah, yeah. It's pretty exciting work.
 
 [01:00:43] Art Bell:  
 I know the work you guys do.
 
-[01:00:45] Caller 11:  
+[01:00:45] Caller 11 (Andy):  
 As I'm sure sitting in that chair
 
 [01:00:46] Art Bell:  
 Tell me something. Tell me.
 
-[01:00:47] Caller 11:  
+[01:00:47] Caller 11 (Andy):  
 is for you.
 
 [01:00:48] Art Bell:  
 Tell me something. I, I'll, I'll tell you something that they did in Monterey Cou- Actually, all over the place. Do you guys at night ever play games? Well,
 
-[01:00:58] Caller 11:  
+[01:00:58] Caller 11 (Andy):  
 I better be careful. Some of the guys are probably listening to this. You know what I mean? Oh yeah, yeah. Oh, sometimes you you have to keep things interesting, I should
 
 [01:01:11] Art Bell:  
 Say. Yeah, boy, we used to have a blast, I'll tell you.
 
-[01:01:14] Caller 11:  
+[01:01:14] Caller 11 (Andy):  
 Oh yeah.
 
-[01:01:16] Caller 11:  
+[01:01:16] Caller 11 (Andy):  
 Yeah, it's a pretty good crew I work with. And
 
 [01:01:18] Art Bell:  
 All right, well, I wouldn't want you to say anything. I can read. I can read between the chuckles.
 
-[01:01:24] Caller 11:  
+[01:01:24] Caller 11 (Andy):  
 Yeah, I wouldn't. I wouldn't mind, but sergeant's probably listening too. So.
 
 [01:01:28] Art Bell:  
 Hey, sergeant. Just kidding.
 
-[01:01:30] Caller 11:  
+[01:01:30] Caller 11 (Andy):  
 That's right.
 
 [01:01:31] Art Bell:  
 All right, sir. I appreciate your call. Hey, I
 
-[01:01:33] Caller 11:  
+[01:01:33] Caller 11 (Andy):  
 Appreciate it, Art.
 
 [01:01:33] Art Bell:  
@@ -1361,79 +1361,79 @@ Have a good night, Art.
 [01:40:13] Art Bell:  
 Right. Take care. And the new ghost photograph is cool. I mean, cool. I don't put them up there unless you know. There's really good cause, and this one is cool. So if you're interested in this sort of thing, I've got to remember to mention that again tomorrow night. Ooh, it's cool. East of the Rockies, you're on the air. Hello.
 
-[01:40:36] Caller 21:  
+[01:40:36] Caller 21 (Chris):  
 Yeah, this is Chris from Kansas City.
 
 [01:40:37] Art Bell:  
 How you doing?
 
-[01:40:38] Caller 21:  
+[01:40:38] Caller 21 (Chris):  
 Great. What's going on?
 
 [01:40:39] Art Bell:  
 Well, first of all, what's going on is your radio, and it needs to be going off.
 
-[01:40:45] Caller 21:  
+[01:40:45] Caller 21 (Chris):  
 Okay, turn the radio off.
 
 [01:40:46] Art Bell:  
 Yeah.
 
-[01:40:47] Caller 21:  
+[01:40:47] Caller 21 (Chris):  
 Oh, okay. I wanted to ask you when you're going to do the Madman interview.
 
 [01:40:52] Art Bell:  
 Well, Madman called me and affirmed that he was still in this dimension and was supposed to call me back, and has not done it. His life is in sort of a flux right now.
 
-[01:41:04] Caller 21:  
+[01:41:04] Caller 21 (Chris):  
 It is.
 
 [01:41:05] Art Bell:  
 Yes, not exactly a magnetic flux, but in flux, and so he will call.
 
-[01:41:10] Caller 21:  
+[01:41:10] Caller 21 (Chris):  
 Oh, he will.
 
 [01:41:11] Art Bell:  
 When he calls, we'll do the show.
 
-[01:41:12] Caller 21:  
+[01:41:12] Caller 21 (Chris):  
 Okay. Another thing I want to ask you, tell you about. Did you hear that Tom Likas is coming in Kansas City?
 
 [01:41:18] Art Bell:  
 Yes, I I I heard that he's going to do a show there in Kansas City, and then Tom Likas is going to come to Las Vegas as well. I think sometime in January.
 
-[01:41:32] Caller 21:  
+[01:41:32] Caller 21 (Chris):  
 I just wanted to know if you wanted me to ask him any questions for you.
 
 [01:41:39] Art Bell:  
 No, I I I'd just soon take the high road here.
 
-[01:41:43] Caller 21:  
+[01:41:43] Caller 21 (Chris):  
 Just take the high road, huh?
 
 [01:41:44] Art Bell:  
 Yeah.
 
-[01:41:46] Caller 21:  
+[01:41:46] Caller 21 (Chris):  
 Well, it should be interesting, huh?
 
 [01:41:47] Art Bell:  
 You ask him what. What do you want to ask him?
 
-[01:41:50] Caller 21:  
+[01:41:50] Caller 21 (Chris):  
 I don't know. I just kind of ask him how his ratings are doing.
 
 [01:41:56] Art Bell:  
 I'll see what he says. How
 
-[01:41:58] Caller 21:  
+[01:41:58] Caller 21 (Chris):  
 Many ratings? How many affiliates you got now?
 
 [01:42:00] Art Bell:  
 Two hundred two hundred and forty one.
 
-[01:42:02] Caller 21:  
+[01:42:02] Caller 21 (Chris):  
 Two hundred and forty one. Okay.
 
 [01:42:03] Unknown Speaker 30:  
@@ -1442,16 +1442,16 @@ What
 [01:42:03] Art Bell:  
 Do
 
-[01:42:03] Caller 21:  
+[01:42:03] Caller 21 (Chris):  
 You think of the Chiefs?
 
-[01:42:07] Caller 21:  
+[01:42:07] Caller 21 (Chris):  
 You think of the one who against Miami?
 
 [01:42:10] Art Bell:  
 I think they've got a good chance. Yes.
 
-[01:42:12] Caller 21:  
+[01:42:12] Caller 21 (Chris):  
 I think so, too. Well, it was great talking to you.
 
 [01:42:14] Art Bell:  
@@ -1787,85 +1787,85 @@ Thank you.
 [01:54:50] Art Bell:  
 Take care. The KFH in Wichita, Kansas. Now, as I just told that lady, if the radio station you are listening to goes to a morning show, you know their morning show after our show, then there's probably not very much hope of getting the hours extended. But if they've got something else plugged in there, then it would certainly be worth your giving them a call and saying, " Hey, how about giving us another hour of Coast?" And I always like to remind everybody, when you do that, do it politely. You've got to really get to the program director or the manager of the radio station. And the worst thing that you can do is say, you know, call up and say, " Hi, you know that program you've got on after coast to coast? It's really a piece of crap. Why do you run such baloney on your radio station?" This is the wrong approach, and it tends to cause the hair on the back of their neck to go straight out, and they get defensive, and they say to themselves immediately, " What a jerk!" Because see, they're probably the person who decided to put that there in the first place. So when you say that it's junk, you're telling them that they're a jerk. That's very bad. Don't do that. Be instead positive, and simply say what you would like, or what you would enjoy them doing. Not so much a commentary on what you don't like as what you do like, and you're a lot more likely to have success. East of the Rockies, you're on the air.
 
-[01:56:32] Caller 26:  
+[01:56:32] Caller 26 (John):  
 Thank God I got through. I'm this is John in Midwest City, Oklahoma, and I'm upset tonight.
 
 [01:56:36] Art Bell:  
 Why?
 
-[01:56:37] Caller 26:  
+[01:56:37] Caller 26 (John):  
 Would you know any reason why WKY 930 would pull you off the air?
 
 [01:56:42] Art Bell:  
 No, except things happen.
 
-[01:56:45] Caller 26:  
+[01:56:45] Caller 26 (John):  
 You're not on the air tonight. Well, that happens. I'm trying to pull you in on what is that? WJR.
 
 [01:56:52] Art Bell:  
 Ah, Detroit.
 
-[01:56:53] Caller 26:  
+[01:56:53] Caller 26 (John):  
 Yeah, I kind of get a faint. I can hear you a little bit up there. It kind of fades in and out. But
 
 [01:56:58] Art Bell:  
 I would think WOI A I down in San Antonio be blasting in there. It
 
-[01:57:02] Caller 26:  
+[01:57:02] Caller 26 (John):  
 Page just as much.
 
 [01:57:03] Art Bell:  
 Does it?
 
-[01:57:04] Caller 26:  
+[01:57:04] Caller 26 (John):  
 Yeah.
 
 [01:57:05] Art Bell:  
 That's amazing. Well, you can get it from both ways. No, you know things happen night to night.
 
-[01:57:09] Caller 26:  
+[01:57:09] Caller 26 (John):  
 Well, it's a rebroadcast of some daytime talk show from back during the bombing.
 
 [01:57:16] Art Bell:  
 Yeah. Oh, really? Well, you know what happens is they they have satellite troubles on some nights, and so they have to do something.
 
-[01:57:24] Caller 26:  
+[01:57:24] Caller 26 (John):  
 I hope this this ain't nothing permanent, though, is it?
 
 [01:57:26] Art Bell:  
 I don't think this ain't nothing permanent.
 
-[01:57:28] Caller 26:  
+[01:57:28] Caller 26 (John):  
 That's good. Hey, I got a a question for you. Yes. You've made your point that you're not going to write another book, and that you don't have much worth for the television media.
 
 [01:57:40] Art Bell:  
 No, I don't.
 
-[01:57:41] Caller 26:  
+[01:57:41] Caller 26 (John):  
 But I got I got a
 
 [01:57:43] Art Bell:  
 Scenario for you. No, no, no, no, no, no. Wait, I I want to qualify that. Okay. I watch TV, so I don't say I don't. The television doesn't have worth. I say that I don't like TV for me.
 
-[01:57:54] Caller 26:  
+[01:57:54] Caller 26 (John):  
 Mm-hmm.
 
 [01:57:54] Art Bell:  
 Okay. I just flat don't like it.
 
-[01:57:57] Caller 26:  
+[01:57:57] Caller 26 (John):  
 Okay. Here's your scenario. Okay. Someone from one of the three major networks get a hold of your book and they read it and they go, " You know what, Fred? This might not make a bad movie of the week."
 
 [01:58:11] Art Bell:  
 No.
 
-[01:58:12] Caller 26:  
+[01:58:12] Caller 26 (John):  
 Would you wouldn't be interested in something like that?
 
 [01:58:14] Art Bell:  
 No.
 
-[01:58:15] Caller 26:  
+[01:58:15] Caller 26 (John):  
 Seeing your face play on the big screen?
 
 [01:58:17] Art Bell:  
@@ -1874,97 +1874,97 @@ No.
 [01:58:18] Unknown Speaker 39:  
 No.
 
-[01:58:18] Caller 26:  
+[01:58:18] Caller 26 (John):  
 Yeah, it'd be a way for people to get to know you. The book's better though.
 
 [01:58:24] Art Bell:  
 See, books are always better. Yeah. Everybody who reads a book and then sees the movie, they're always disappointed anyway.
 
-[01:58:29] Caller 26:  
+[01:58:29] Caller 26 (John):  
 Yeah, but then you can always get some some sexy movie star to play your part. Well,
 
 [01:58:37] Art Bell:  
 The only person could really do it be Danielle Ortega, and he's involved in other things.
 
-[01:58:41] Caller 26:  
+[01:58:41] Caller 26 (John):  
 Yeah. Well, anyway, I hope I hope they get you back on the air.
 
 [01:58:45] Art Bell:  
 Well, I'm
 
-[01:58:45] Caller 26:  
+[01:58:45] Caller 26 (John):  
 About to lose you here.
 
 [01:58:47] Art Bell:  
 Well, all right, you give them a call.
 
-[01:58:48] Caller 26:  
+[01:58:48] Caller 26 (John):  
 I'm about to lose you in about ten minutes because they WAI and I think WJR both go off the air. Take you off the air four o'clock, I think.
 
 [01:58:57] Art Bell:  
 Well, WJR is on East Coast time. You see, so it's five o'clock almost back there, and yes, that's when they begin their morning show.
 
-[01:59:05] Caller 26:  
+[01:59:05] Caller 26 (John):  
 Yeah, it's it. They're an hour ahead of me,
 
 [01:59:07] Art Bell:  
 And and I don't know what it is OAI does it for you know good morning somebody or another something. So yeah, give give them a call. I'm sure they've got satellite trouble.
 
-[01:59:16] Caller 26:  
+[01:59:16] Caller 26 (John):  
 Yeah, I'm just I I just got a little paranoid. I like your show. I've been listening to you now for a couple years, and I'd hate to. I don't know what I'd do without you on at late night.
 
 [01:59:26] Art Bell:  
 Thank you. Well, as the bumper sticker says, stuff happens. Thanks for the call, sir. All
 
-[01:59:32] Caller 26:  
+[01:59:32] Caller 26 (John):  
 Right.
 
 [01:59:32] Art Bell:  
 Bye bye. Bye bye. With 241 affiliates, there are. Do you realize what it takes to get a program from point A to point B, which in this case is from my little radio room here to all these radio stations all over the country? If I were to explain it, your eyes would glaze over, or you would be amazed, or you wouldn't believe it. All the satellite hops and technology and digital transmission and all the rest of it-it is nothing short of amazing. But it does work. And again, you know, you hear Rush say all the time, " It doesn't matter where here is." You know, as long as I'm here on the radio, right? So you've got to wonder if that's really true. Then why is he in Manhattan? Wildcard line, you're on the air.
 
-[02:00:37] Caller 27:  
+[02:00:37] Caller 27 (Mike):  
 Yeah, let me turn my radio down here.
 
 [02:00:39] Art Bell:  
 Turn it off all the way, actually.
 
-[02:00:42] Caller 27:  
+[02:00:42] Caller 27 (Mike):  
 Okay.
 
 [02:00:42] Art Bell:  
 That's good.
 
-[02:00:43] Caller 27:  
+[02:00:43] Caller 27 (Mike):  
 Yeah, this is Mike from Portland. I talked to you last night. You said I couldn't call twice.
 
 [02:00:46] Art Bell:  
 That's right. You. I'm
 
-[02:00:48] Caller 27:  
+[02:00:48] Caller 27 (Mike):  
 Calling this time. It's a different show.
 
 [02:00:49] Art Bell:  
 That's right, and that's fine.
 
-[02:00:51] Caller 27:  
+[02:00:51] Caller 27 (Mike):  
 Okay. Well, I've got some information for you that I checked up.
 
 [02:00:55] Art Bell:  
 Okay.
 
-[02:00:56] Caller 27:  
+[02:00:56] Caller 27 (Mike):  
 About the distance of breaking speed.
 
 [02:00:58] Art Bell:  
 That wait, wait, breaking speed for? Yeah, you
 
-[02:01:01] Caller 27:  
+[02:01:01] Caller 27 (Mike):  
 Asked me how far it takes if you're going seventy-five miles an hour to slow a truck down.
 
 [02:01:05] Art Bell:  
 Yeah, that's right.
 
-[02:01:06] Caller 27:  
+[02:01:06] Caller 27 (Mike):  
 Okay, that would depend on the weight of the truck, Mike. The maximum weight you can be is eighty thousand pounds.
 
 [02:01:09] Unknown Speaker 40:  
@@ -1973,85 +1973,85 @@ All
 [02:01:09] Art Bell:  
 Right. Let's say it's eighty thousand pounds.
 
-[02:01:11] Caller 27:  
+[02:01:11] Caller 27 (Mike):  
 Okay, eighty thousand pounds. If you have at least a half inch of brake pad, which is by law you have to have at least a half inch of brake pad, it takes thirteen hundred, or excuse me, twelve hundred thirty-five feet to stop on dry pavement.
 
 [02:01:24] Art Bell:  
 Mmm. That that'd run over a whole bunch of Volkswagens.
 
-[02:01:30] Caller 27:  
+[02:01:30] Caller 27 (Mike):  
 Yeah, sure would. And another thing about drafting-you said you drafted behind a truck. That's called drafting. What you're talking about.
 
 [02:01:38] Art Bell:  
 Is that what it's called?
 
-[02:01:39] Caller 27:  
+[02:01:39] Caller 27 (Mike):  
 It's called drafting. Now, there's no feasible way that a truck could pull you if you're on a downhill slope, and you get in his draft pattern, you could you could stay with him. His truck will pull you a little ways, but it won't pull you very far. If you're on level ground.
 
 [02:01:54] Art Bell:  
 I did this on level ground in the Midwest.
 
-[02:01:57] Caller 27:  
+[02:01:57] Caller 27 (Mike):  
 How far? How far did he supposedly pull you?
 
 [02:02:01] Art Bell:  
 I did it for about six or seven minutes. And what I did is, and I, you know, I really don't want to air this because some idiot out there is going to try it and get killed. No, I
 
-[02:02:14] Caller 27:  
+[02:02:14] Caller 27 (Mike):  
 Understand it. You know, there's there aren't a lot of idiots out there.
 
 [02:02:17] Art Bell:  
 And and you know, it was at a high rate of speed too, and so I I really I don't want to talk about it anymore, but I I did it. I'm telling you, I did it. Disbelieve it if you want. I don't care.
 
-[02:02:29] Caller 27:  
+[02:02:29] Caller 27 (Mike):  
 No, I'm not disbelieving. I just want to know the distance of that that you actually did it for.
 
 [02:02:34] Art Bell:  
 Five or six five or six minutes at about seventy five miles an hour.
 
-[02:02:42] Caller 27:  
+[02:02:42] Caller 27 (Mike):  
 Okay, well, you know what?
 
 [02:02:44] Art Bell:  
 And I just I got right up behind the truck and threw it into neutral and turned the engine off.
 
-[02:02:51] Caller 27:  
+[02:02:51] Caller 27 (Mike):  
 Were you lucky to hit the DOT bar in the back of the trailer?
 
 [02:02:53] Art Bell:  
 Yeah, yeah, yeah. I knew. Don't try that. One
 
-[02:02:57] Caller 27:  
+[02:02:57] Caller 27 (Mike):  
 Other thing, though.
 
 [02:02:57] Art Bell:  
 Yes.
 
-[02:02:58] Caller 27:  
+[02:02:58] Caller 27 (Mike):  
 Now, you're you were talking about Bigfoot. Now, I've been-I'm really from Great Falls, Montana.
 
 [02:03:05] Art Bell:  
 Yeah.
 
-[02:03:06] Caller 27:  
+[02:03:06] Caller 27 (Mike):  
 And I've been in the woods numerous times when I was in the Boy Scouts. We went out all over.
 
 [02:03:13] Art Bell:  
 I was out in the woods too. I was a boy. And I've
 
-[02:03:15] Caller 27:  
+[02:03:15] Caller 27 (Mike):  
 Yet to see any footprints, hear any screams about Bigfoot.
 
 [02:03:19] Art Bell:  
 Doesn't mean it's not there.
 
-[02:03:20] Caller 27:  
+[02:03:20] Caller 27 (Mike):  
 Oh. Well, if you've been in the woods as extensively as I have.
 
 [02:03:25] Art Bell:  
 Yeah, I know, but how can you even know? For example, how many Boy Scouts have been gobbled by Bigfoot?
 
-[02:03:30] Caller 27:  
+[02:03:30] Caller 27 (Mike):  
 None that I know of.
 
 [02:03:31] Art Bell:  
@@ -2288,31 +2288,31 @@ Art, this is James in Oklahoma City. Have you heard about the discovery of the d
 [02:17:17] Art Bell:  
 Red sun. Ah, yes, sir. I have. I haven't photographed of it actually. Do you think it has any connection with Hale Bopp or the asteroid belt between? No, that's no, sir, no, sir. That's about eighteen light years out. But don't they all intertwine? You know, like no, they don't weave. Well, I accept as the universe is. They would be too far away. In other words, way, way far away. Yes. Okay. Thank you, Art. You are, sir, in Oklahoma City. Yeah. I don't. I don't believe there is any connection. Except some of the discoveries we're making are incredible. Those photographs of the birth of stars, ooh, those are incredible. Incredible, those photographs are in our next newsletter. Now, in the newsletter following that, it will be the quickening. In the newsletter following that, there will be a big story and photographs of nanotechnology. Just some of the few things that we're doing right now. On the first-time caller line, you're on the air.
 
-[02:18:41] Caller 32:  
+[02:18:41] Caller 32 (Judy):  
 This is a miracle. It truly is. Hi, kid. What's going on?
 
 [02:18:45] Art Bell:  
 Well, on me at the moment, I'm and
 
-[02:18:48] Caller 32:  
+[02:18:48] Caller 32 (Judy):  
 On. Well, I'm really, I'm really glad that you put on the air the earthquake and volcanic activities because I always get a really panicky feeling, and and I've never figured out what it was. But when I, since I started listening to your show about a year ago, I started correlating my feelings with
 
 [02:19:08] Art Bell:  
 What's going on.
 
-[02:19:09] Caller 32:  
+[02:19:09] Caller 32 (Judy):  
 Yeah, that's great. And I don't know, since I I don't get you past five o'clock.
 
 [02:19:15] Art Bell:  
 Where are you? Where? Where? When?
 
-[02:19:16] Caller 32:  
+[02:19:16] Caller 32 (Judy):  
 Oh, I'm sorry. I'm Judy from Oklahoma.
 
 [02:19:18] Art Bell:  
 Oh, okay. What what station are you listening to?
 
-[02:19:21] Caller 32:  
+[02:19:21] Caller 32 (Judy):  
 WKY.
 
 [02:19:22] Art Bell:  
@@ -2321,67 +2321,67 @@ So then.
 [02:19:23] Unknown Speaker 55:  
 Nine
 
-[02:19:23] Caller 32:  
+[02:19:23] Caller 32 (Judy):  
 Thirty.
 
 [02:19:24] Art Bell:  
 Some fella called earlier and said we weren't on. So they.
 
-[02:19:26] Caller 32:  
+[02:19:26] Caller 32 (Judy):  
 I know. You know. I'm really sorry. Oklahomans really aren't all that smart sometimes.
 
 [02:19:33] Art Bell:  
 You mean his name
 
-[02:19:34] Caller 32:  
+[02:19:34] Caller 32 (Judy):  
 Really Steve?
 
 [02:19:35] Art Bell:  
 Did he ever say that? Do you mean he was just flat wrong?
 
-[02:19:38] Caller 32:  
+[02:19:38] Caller 32 (Judy):  
 Yeah, I'm sorry.
 
 [02:19:40] Art Bell:  
 I think he just got the wrong station.
 
-[02:19:42] Caller 32:  
+[02:19:42] Caller 32 (Judy):  
 Maybe I don't know. I catch you from from San Antonio until three o'clock, and then I go to WKY.
 
 [02:19:49] Art Bell:  
 I see.
 
-[02:19:50] Caller 32:  
+[02:19:50] Caller 32 (Judy):  
 Has anyone ever correlated the happenings in Australia with the horses you were talking about?
 
 [02:19:57] Art Bell:  
 They ought to because what's going on down there is really weird.
 
-[02:20:02] Caller 32:  
+[02:20:02] Caller 32 (Judy):  
 Well, did anyone think that maybe it's the killer rabbit virus that isn't supposed to touch anyone else but rabbits?
 
 [02:20:09] Art Bell:  
 Already mutated, eh?
 
-[02:20:11] Caller 32:  
+[02:20:11] Caller 32 (Judy):  
 Exactly. I mean, who would ever say?
 
 [02:20:13] Art Bell:  
 Yeah, I I really do think the killer rabbit virus. Much as I dislike rabbits, I think that it's a bad idea. And I think one of these times, one of these things is going to turn around and bite humanity in the butt. You don't mess around with Mother Nature.
 
-[02:20:27] Caller 32:  
+[02:20:27] Caller 32 (Judy):  
 Well, yeah. I mean, who's to say that the AIDS virus and the Ebola virus isn't the same way? I mean, look at killer bees. They started in as an experiment.
 
 [02:20:38] Art Bell:  
 You've got them in Oklahoma now, don't you?
 
-[02:20:40] Caller 32:  
+[02:20:40] Caller 32 (Judy):  
 Yes, in southern Oklahoma. I live more in the northwest
 
 [02:20:44] Art Bell:  
 Section.
 
-[02:20:44] Caller 32:  
+[02:20:44] Caller 32 (Judy):  
 I see. I love your show, Dreamland. It is so great. I have read so many of the books of the people you have interviewed.
 
 [02:20:50] Art Bell:  
@@ -2390,13 +2390,13 @@ They're good, aren't they?
 [02:20:51] Unknown Speaker 61:  
 Oh
 
-[02:20:51] Caller 32:  
+[02:20:51] Caller 32 (Judy):  
 Yes, Doctor Strange. Of course, I've read At Witting Tomorrow and his book, Strangers in the Pentagon.
 
 [02:20:58] Art Bell:  
 Right.
 
-[02:20:58] Caller 32:  
+[02:20:58] Caller 32 (Judy):  
 They were both very exciting to me.
 
 [02:21:00] Art Bell:  
@@ -2405,25 +2405,25 @@ Oh yes.
 [02:21:00] Unknown Speaker 62:  
 Gosh,
 
-[02:21:00] Caller 32:  
+[02:21:00] Caller 32 (Judy):  
 So many things are happening, and I'm like you. You know, I there we I have let me start over. I go to a meeting once a month. There's a lot of people in our area who are sensitive. I hate the word psychic. I don't believe in it. I'm not a new ageer.
 
 [02:21:21] Art Bell:  
 Sensitive,
 
-[02:21:22] Caller 32:  
+[02:21:22] Caller 32 (Judy):  
 Yeah, okay. Yeah, okay. And one of the girls, there was a lecture, and one of the girls said, " No, I forgot what I was talking about. I hate it when I do that."
 
 [02:21:35] Art Bell:  
 It's a brain lock.
 
-[02:21:37] Caller 32:  
+[02:21:37] Caller 32 (Judy):  
 It really is, yeah. And I'm sure it's the HAARP project. I'll blame it on that. That sounds that sounds good.
 
 [02:21:42] Art Bell:  
 Yeah, someone threw a switch up there and all stopped in mid-sentence. All right, dear. Not really. I'm
 
-[02:21:47] Caller 32:  
+[02:21:47] Caller 32 (Judy):  
 Almost forty. I think that's why.
 
 [02:21:50] Art Bell:  
@@ -2432,19 +2432,19 @@ Oh boy. Well, I'm fifty, so.
 [02:21:53] Unknown Speaker 64:  
 Well,
 
-[02:21:54] Caller 32:  
+[02:21:54] Caller 32 (Judy):  
 You don't sound like it.
 
 [02:21:56] Art Bell:  
 Really? Does
 
-[02:21:56] Caller 32:  
+[02:21:56] Caller 32 (Judy):  
 That help?
 
 [02:21:57] Art Bell:  
 Is there a way that you sound when you get to be fifty?
 
-[02:22:00] Caller 32:  
+[02:22:00] Caller 32 (Judy):  
 Oh, I think
 
 [02:22:01] Art Bell:  
@@ -2453,7 +2453,7 @@ So.
 [02:22:01] Unknown Speaker 65:  
 Yeah.
 
-[02:22:01] Caller 32:  
+[02:22:01] Caller 32 (Judy):  
 Yeah, I really do. Oh, anyway, I was going to say, you know, with the the glass half empty and half full.
 
 [02:22:07] Art Bell:  

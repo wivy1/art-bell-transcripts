@@ -402,25 +402,25 @@ Yeah, I don't know about him at all. There was a guy that sounds awfully suspici
 [00:44:13] Art Bell:  
 Him. All right. Good. Let's take a couple of questions from the audience and see how you feel. Those east of the Rockies, you're on the air with Marshall Barnes. Hello.
 
-[00:44:20] Caller 1:  
+[00:44:20] Caller 1 (Mike):  
 Hello, this is Mike from Detroit.
 
 [00:44:22] Art Bell:  
 Hi, Mike.
 
-[00:44:24] Caller 1:  
+[00:44:24] Caller 1 (Mike):  
 I got a question for your guest.
 
 [00:44:26] Art Bell:  
 All right.
 
-[00:44:27] Caller 1:  
+[00:44:27] Caller 1 (Mike):  
 How does magnetics work in space? There's no
 
 [00:44:31] Art Bell:  
 Magnetics
 
-[00:44:31] Caller 1:  
+[00:44:31] Caller 1 (Mike):  
 Without that.
 
 [00:44:33] Art Bell:  
@@ -429,13 +429,13 @@ How do magnetics work in space?
 [00:44:35] Marshall Barnes:  
 Yeah. Yeah, there's nothing to do with the Philadelphia experiment, so
 
-[00:44:38] Caller 1:  
+[00:44:38] Caller 1 (Mike):  
 No, but I was wondering if you knew anything about that.
 
 [00:44:41] Art Bell:  
 Well, I would imagine they work just fine.
 
-[00:44:43] Caller 1:  
+[00:44:43] Caller 1 (Mike):  
 No, I mean, did you possibly tap into another planet's magnetic field and travel at the speed?
 
 [00:44:51] Marshall Barnes:  
@@ -723,19 +723,19 @@ Right, you know.
 [01:05:18] Art Bell:  
 All right, east of the Rockies. You're on the air with Marshall Barnes. Hello.
 
-[01:05:21] Caller 9:  
+[01:05:21] Caller 9 (Robert):  
 Yeah, this is Robert from Missouri.
 
 [01:05:23] Art Bell:  
 Yes, Robert.
 
-[01:05:24] Caller 9:  
+[01:05:24] Caller 9 (Robert):  
 Let me turn down my.
 
 [01:05:26] Art Bell:  
 Turn it off.
 
-[01:05:26] Caller 9:  
+[01:05:26] Caller 9 (Robert):  
 Yeah, there we go. I'm with Army Intelligence currently. I was involved in the SR-71 program back in the ' 70s, and anyway, I got to review a lot of the material on the Philadelphia experiment when it was declassified. When it
 
 [01:05:42] Marshall Barnes:  
@@ -744,13 +744,13 @@ Was declassified.
 [01:05:43] Art Bell:  
 When was it declassified?
 
-[01:05:45] Caller 9:  
+[01:05:45] Caller 9 (Robert):  
 In the ' 70s. It's in the Library of Congress right now.
 
 [01:05:48] Marshall Barnes:  
 Okay.
 
-[01:05:48] Caller 9:  
+[01:05:48] Caller 9 (Robert):  
 As far as I know, at least that's what I was told when I reviewed the material. That that's where it was going. So. But I saw a lot of the photographs, reports. Let's Let's see all the medical information on the survivors of the experiment, and so it was pretty interesting reading. One of the things that they mentioned in there that was created by this electromagnetic field that they generated, excuse me, was that the atomic frequency was changed in the ship and the personnel on the ship, and that when they started to shut everything down, when they kind of fades back in or whatever you want to call it, that that's what when you know some of the crew members actually meshed with the metal of the ship.
 
 [01:06:40] Art Bell:  
@@ -891,13 +891,13 @@ Yeah. the The main thing I'm going to have to try to do is see what records I ca
 [01:14:41] Art Bell:  
 Well, I think the course of investigation you've taken is a good one. It's approached it from a different angle, as you say, instead of trying to go after the government, get them to admit what they're not going to admit. Take a different tact, and I think that's a good idea. East of the Rockies, you're on the air with Marshall Barnes. Hi.
 
-[01:14:57] Caller 12:  
+[01:14:57] Caller 12 (Jack):  
 Hi, this is Jack in Charleston, South Carolina.
 
 [01:14:59] Art Bell:  
 Yes, Jack.
 
-[01:15:00] Caller 12:  
+[01:15:00] Caller 12 (Jack):  
 I was wondering what became of the ship, the Eldridge, after World War II.
 
 [01:15:04] Art Bell:  
@@ -1368,37 +1368,37 @@ They did. They used a paint. If you want to see proof of it, look in the MIT rad
 [01:38:45] Art Bell:  
 I'm not. Look, I'm not necessarily. Thank you, sir. I'm not necessarily doubting you. I'm not necessarily doubting you at all. Maybe they did. I just wonder why it is that you think the Germans achieved this way back in the Second World War, and yet you doubt that our very own government, particularly with the groundwork that Marshall laid, you doubt that our very own government would dabble in the very same areas. Well, I don't doubt that. I think that it's logical, based on what he said, that they absolutely would have. In fact, I think he laid out enough of a foundation that it's got to literally be screaming at you. So, do I think a Philadelphia experiment occurred? Oh yes, I do. I certainly do. It's a logical next step from what he laid out. Now, as I said to you a moment ago, they didn't call it the Philadelphia success. It was the Philadelphia experiment. West of the Rockies, you're on the air. Hello.
 
-[01:39:46] Caller 16:  
+[01:39:46] Caller 16 (Ed):  
 Oh, hi, Art. Don't have too much time, I guess, but this is Ed in Sunland, California.
 
 [01:39:51] Art Bell:  
 Hi,
 
-[01:39:52] Caller 16:  
+[01:39:52] Caller 16 (Ed):  
 Ed. Yeah, I was very interested in the Philadelphia experiment, and I didn't hear all of it, but you mentioned something about Tesla giving a warning about.
 
 [01:40:02] Art Bell:  
 Well, the story goes, the one Al Bielek tells and others, that Tesla participated in the early stages of the Philadelphia experiment, and then at some point he began to realize the biological hazards to the people involved and began to warn them, " No, don't do it."
 
-[01:40:19] Caller 16:  
+[01:40:19] Caller 16 (Ed):  
 By the way, how could we contact Marshall Barnes? His name?
 
 [01:40:25] Art Bell:  
 Well, he didn't. I didn't ask. I should have asked.
 
-[01:40:28] Caller 16:  
+[01:40:28] Caller 16 (Ed):  
 Well, I suppose we could contact you, and then it would get to him. That's
 
 [01:40:32] Art Bell:  
 True. Yes.
 
-[01:40:32] Caller 16:  
+[01:40:32] Caller 16 (Ed):  
 Yeah, and one thing that has nothing to do with the topic of the Philadelphia Experiment, but you were mentioning about the goat sucker. Yes. Yeah, a while back I this is thirty years ago, so I read a book something called the Mothmen.
 
 [01:40:48] Art Bell:  
 The Mothmen.
 
-[01:40:49] Caller 16:  
+[01:40:49] Caller 16 (Ed):  
 And yeah, about these creatures in Maryland that were seen around abandoned explosive bunkers that were used during the Second World War, and it sounded just the same as this goat sucker thing in the book was by Mr. John Keel.
 
 [01:41:06] Art Bell:  
@@ -1989,49 +1989,49 @@ Yeah, thanks.
 [02:09:33] Art Bell:  
 Take care. No, that's what it was, and it was really a weird night. That was the night we were talking about remote viewing. My memory is very good about this, and we decided to try that experiment. We let the audience remotely view, and two people hit it dead on the head. Now that's impossible. Of all the things that could have been to nail down a marble image, there's a company in L.A. that produces it. By the way, it's wonderful. But to nail that down and the metal frame that held it, it was kind of a weird little frame that held it, was impossible, absolutely impossible. And yet two people did it. One did it with a fax. Just absolutely impossible. It was eerie. Gave me the heebie-jeebies. First time caller line. You're on the air.
 
-[02:10:25] Caller 27:  
+[02:10:25] Caller 27 (Kay):  
 I can't believe it.
 
 [02:10:27] Art Bell:  
 Well, you can believe it.
 
-[02:10:28] Caller 27:  
+[02:10:28] Caller 27 (Kay):  
 Is this Art Bell?
 
 [02:10:29] Art Bell:  
 Yes.
 
-[02:10:30] Caller 27:  
+[02:10:30] Caller 27 (Kay):  
 Okay, my name is Kay, I'm from Phoenix, Arizona.
 
 [02:10:33] Art Bell:  
 Hi, Kay.
 
-[02:10:33] Caller 27:  
+[02:10:33] Caller 27 (Kay):  
 I have called about seven times tonight. Got the sound.
 
 [02:10:38] Art Bell:  
 Kay, turn your radio off.
 
-[02:10:40] Caller 27:  
+[02:10:40] Caller 27 (Kay):  
 Okay. That's
 
 [02:10:41] Art Bell:  
 Number one.
 
-[02:10:42] Caller 27:  
+[02:10:42] Caller 27 (Kay):  
 A few days ago, I sent you a picture of a circle around four corners. I don't know if you got it. I faxed it to you. I'm going to fax you another one today because the circle around four corners shows a zodiac on the earth, and you are Pahrump, Nevada, is right on the circle, and also Alamogordo, New Mexico, and Roswell, and the place in the desert in Arizona where we had a very important ritual this weekend to activate or stabilize the zodiac is on it.
 
 [02:11:24] Art Bell:  
 What do you think all that means?
 
-[02:11:26] Caller 27:  
+[02:11:26] Caller 27 (Kay):  
 I think it means that entry lines exist, power entry lines for space vehicles, and one of them, I think, on the entry line, got dropped off in Roswell, New Mexico.
 
 [02:11:45] Art Bell:  
 Well, it may also mean that Pahrump, Nevada, is going to be the one world headquarters.
 
-[02:11:51] Caller 27:  
+[02:11:51] Caller 27 (Kay):  
 I can believe that, but the important thing. I went to sleep tonight, and when I woke up, it was where the man was talking about the turning yourself inside out or turning something inside out.
 
 [02:12:05] Art Bell:  

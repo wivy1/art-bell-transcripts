@@ -894,7 +894,7 @@ She came right back at him moments later and ended followed him back and ended u
 Yes.
 
 [01:52:34] Courtney Brown:  
-And Joe McMoneagle, who was one of the military remote viewers, again he was a natural, not not one of the trained remote viewers. He was one of the natural remote viewers. He was sent to the same target in laboratory, in the laboratory at Stanford Research Institute, and started to describe the exact same target. And then near the end of the session, he said, " But there's one thing that's odd. Over my shoulder, behind me, Ingo Swan is standing there." So what actually happened was, you see, when you remote view, it's not an out of body experience, but some aspect of yourself sort of materializes or becomes part of the scene, and another remote viewer can perceive it, so that once you remote view something, you actually become part of the history of that spot. And for example,
+And Joe McMoneagle, who was one of the military remote viewers, again he was a natural, not not one of the trained remote viewers. He was one of the natural remote viewers. He was sent to the same target in laboratory, in the laboratory at Stanford Research Institute, and started to describe the exact same target. And then near the end of the session, he said, " But there's one thing that's odd. Over my shoulder, behind me, Ingo Swann is standing there." So what actually happened was, you see, when you remote view, it's not an out of body experience, but some aspect of yourself sort of materializes or becomes part of the scene, and another remote viewer can perceive it, so that once you remote view something, you actually become part of the history of that spot. And for example,
 
 [01:53:21] Art Bell:  
 Something of you in effect remains there.

@@ -251,7 +251,7 @@ Good morning. This is Glen calling from Denver, Colorado.
 Denver. Yes,
 
 [00:44:28] Caller 1 (Glen):  
-I'm listening to you on 6:30 a.m. here.
+I'm listening to you on 630 AM here.
 
 [00:44:30] Art Bell:  
 Yes, sir. Okay. How? You have a question for Graham? Go ahead.

@@ -297,7 +297,7 @@ All right. I want my audience to hear something. This is too synchronistic not t
 [00:51:24] Unknown Speaker 1:  
 This is CBC.
 
-[00:53:48] Unknown Speaker 2:  
+[00:53:48] Heather Fraley:  
 USA Radio Network News. This is Heather Fraley. Since 1993, Israel has handed over much of the Gaza Strip and parts of the West Bank to Yasser Arafat's Palestinian Authority. Now Israel says it will re-enter those areas if necessary to seize terrorists. The crackdown is in response to Wednesday's double suicide bombings that killed 13 innocent people. The death toll was the highest in an attack since Prime Minister Benjamin Netanyahu won election last year. An aide to Netanyahu says the prime minister is hoping to save the peace process by a 180 degree change. The House plans to debate and vote on a tax cutting plan Thursday. They gave the balanced budget deal overwhelming approval on Wednesday. Budget Committee Chairman John Kasich of Ohio proudly called the package a triumph of cooperation.
 
 [00:54:33] Unknown Speaker 3:  
@@ -327,7 +327,7 @@ Of a strike by New Jersey state prison guards is over after Governor Christie Wh
 [00:58:04] Unknown Speaker 6:  
 I was devastated, being the fact that I'm an officer and it's something that could have happened to me. It just came down on me as devastation.
 
-[00:58:13] Unknown Speaker 2:  
+[00:58:13] Heather Fraley:  
 Union officials have been pressing for body armor to be supplied to their members since February. 15 Mexican prison guards needed hospital treatment Wednesday after inmates who cooked their meals spiked the food with drugs in a failed escape plan. None of the inmates at the prison managed to escape. Most of the guards were treated and released, but one remains in the hospital. It's a tradition for inmates to prepare the meals for the guards, but this was the first escape attempt of its kind. Heather Fraley, USA Radio Network.
 
 [00:58:46] Unknown Speaker 7:  
@@ -617,7 +617,7 @@ It'll work. If it's natural, it will last. If it's part of the consciousness of 
 [01:49:31] Art Bell:  
 Don't know, but I'm going to ride the story out and see what happens. But in answer to your question, honestly, I really don't know. All right, Robert, hold tight. We're going to go to the phones shortly after we come back. I want to talk to you about the World Wide Web. By the way, there is something called the Rogue Market now. It's very interesting. They're trading stocks in talk show hosts. Somebody sent me a fact about it earlier. Howard Stern, Rush Limbaugh, myself, and others-they're trading stocks. And so you can actually go up to the web and go to this stock trading point and buy stock in me, or buy stock in somebody else. It's really cool. There's a link I think on our page now. Go take a look. It's really cool. You've got to sign up. It's all free. It's called the Rogue Market, I think. It's on the web, as I am on the web, and as you ought to be on the web. We're coming up on four million hits on the web. Look, there's Web TV now. Web TV is a box. It goes on your TV. It plugs into the TV, and you plug the phone line into it, and you're on the web. No computer needed. It really is a way to go. You know what they're doing right now? For a very short time, they're including. We've already got the lowest price in the world on Web TV, and now they're including this wireless keyboard, which is so cool. You could sit on your couch with a keyboard, wireless, no wires connected, and do everything you want to do, and you've got the web on your TV set. The price is two forty nine ninety five. You get two months of free internet access. Look, you find any of this anywhere any cheaper, and they won't just match it. They will. They'll do better than that, folks. They'll give you five percent less. I'll give you the number when we get back. This is CBC.
 
-[01:53:29] Unknown Speaker 2:  
+[01:53:29] Heather Fraley:  
 USA Radio Network News. This is Heather Fraley. Middle East peace talks have been called off by Israel following two suicide bombings in West Jerusalem that left fifteen people dead. Speaking in the West Bank town of Jericho, Palestinian President Yasser Arafat condemned the bombings.
 
 [01:54:03] Unknown Speaker 8:  
@@ -647,7 +647,7 @@ USA's Dale Cordier reports: One of the more outspoken proponents of California's
 [01:57:53] Unknown Speaker 11:  
 Police raided a five-story, multi-million-dollar mansion in exclusive Bel Air, where they found at least five thousand pot plants being cultivated by Todd McCormick, a supporter of the state's Prop 215 that allows for the growing and use of medicinal marijuana. McCormick told reporters he thought what he was doing was legal under the new state law and was growing the pot to treat his cancer. He now faces federal charges with bail set at one hundred thousand dollars. Dale Cordier, USA Radio News, Los Angeles.
 
-[01:58:23] Unknown Speaker 2:  
+[01:58:23] Heather Fraley:  
 A new study says women may be able to reduce their risk of breast cancer by adopting a Japanese-style diet rich in fish oils, vegetables, and soy products, researchers say that women were able to change the composition of their breast tissue and plasma after three months on the altered diet. This is Heather Fraley on the USA Network.
 
 [01:58:53] Unknown Speaker 7:  
@@ -1010,7 +1010,7 @@ News reports.
 [02:50:52] Art Bell:  
 Yeah, they're exactly right. The news reports. Stay where you are, Robert. We'll be right back. I'm Art Bell, and this, of course, is CBC. And by the way, my book, The Quickening, I don't have to. It's so nice; I don't have to give out numbers anymore. You can get it in bookstores all throughout the nation. It's called The Quickening by Art Bell. Go go to a bookstore and ask for it.
 
-[02:53:44] Unknown Speaker 2:  
+[02:53:44] Heather Fraley:  
 USA Radio Network News. This is Heather Fraley. Newark International Airport was closed early Thursday after a Federal Express cargo plane crashed on approach. This worker named Mike describes the location of the crash.
 
 [02:53:59] Unknown Speaker 13:  
@@ -1040,7 +1040,7 @@ Researchers say treating prostate cancer with a hormone blocker along with radia
 [02:58:05] Unknown Speaker 16:  
 There's no question that the blocking agent plus the radiation is better than the radiation alone. Whether the blocking agent alone would have given the same result is unknown.
 
-[02:58:18] Unknown Speaker 2:  
+[02:58:18] Heather Fraley:  
 Dr. Lang co-authored an editorial accompanying the study, which appears in the latest edition of the New England Journal of Medicine. A Florida judge ruled Wednesday that tobacco companies cannot use public knowledge of the dangers of smoking as a defense. The decision comes two days before the trial of Florida's billion-dollar Medicaid lawsuit. Lawyers for the tobacco industry are now stripped of their key defense. This is Heather Fraley, USA Network.
 
 [02:58:52] Unknown Speaker 7:  
@@ -1513,7 +1513,7 @@ Yeah, we go all the way, Lord.
 [03:48:51] Art Bell:  
 Ah, so we shall then. Absolutely fresh flowers. Here's a flower farm in Southern California. The only thing they do is grow miniature carnations. They ship them out by FedEx, so they arrive next day at their intended destination. No doubt, your dancing queen. Inside, a note from you with your message of love. That is what we've been talking about this night, you know, love, really. Your message of love and your name at the bottom. Try it. Believe me, it works. The number is one. Oh, it's $42.95, tax in California, no tax anywhere else. $42.95. Absolutely fresh flowers. The number is 1-800-562-6438. That's 1-800-562-6438. I'm Art Bell. Robert Ghost Wolf is my guest, and this is Ghost-
 
-[03:53:31] Unknown Speaker 2:  
+[03:53:31] Heather Fraley:  
 USA Radio Network News. This is Heather Fraley. A federal express airplane crashed on landing at Newark International Airport around 1:30 this morning. All seven on board did get out alive. Two pilots and five other people suffered unspecified injuries and were taken to local hospitals. The airport was closed immediately as rescue crews raced to the crash site. Cause of the crash has not yet been determined. Israel has called a halt to peace talks with Palestinians following a double suicide bombing which killed 15 people. World leaders are calling for the work to continue. On the House floor, Speaker Newt Gingrich pointed the finger at Palestinian President Yasser Arafat for failing to rein in terrorists.
 
 [03:54:27] Unknown Speaker 18:  
@@ -1537,7 +1537,7 @@ NASA says astronaut Wendy Lawrence will not replace Michael Foale aboard the Rus
 [03:57:59] Unknown Speaker 20:  
 It's very handy, very prudent to have a crew member on board who can act as a backup. So we want to have a backup in the subsequent mission when those two astronauts go outside the spacecraft. Wendy Lawrence is too small to fit into the Russian spacesuit.
 
-[03:58:14] Unknown Speaker 2:  
+[03:58:14] Heather Fraley:  
 NASA says Lawrence will still fly on this U.S. shuttle mission to pick up Michael Foale, but Dr. David Wolf will remain aboard Mir for the extended stay. The Justice Department says three Columbia HCA healthcare executives have been charged with fraud in a federal probe into an alleged billing scam, a federal grand jury in Florida indicted the executives on five counts of alleged conspiracy to submit false cost reports under U.S. healthcare programs, Medicare fraud, and making false statements. Heather Fraley, USA Network.
 
 [03:58:43] Unknown Speaker 7:  

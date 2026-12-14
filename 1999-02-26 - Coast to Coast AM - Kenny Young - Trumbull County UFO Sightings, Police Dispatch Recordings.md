@@ -1237,7 +1237,7 @@ All right.
 [01:02:05] Unknown Speaker 11:  
 Youngstown Air Traffic Control Tower.
 
-[01:02:07] Unknown Speaker 1:  
+[01:02:07] Royanne:  
 Yes, sir. This is Royanne from Liberty Township Police Department. Youngstown, Ohio. We have reported some flying object in our jurisdiction in our area above the Sampson Drive to Fifth Avenue extension area. I could not give you any kind of traffic, you know, direction that would help you know that area. Do you know of anything that should be in our airspace this time, close to the ground? This is not a prank call. I swear, you can call me back and verify.
 
 [01:02:33] Unknown Speaker 11:  
@@ -2224,7 +2224,7 @@ All right. I need a break. He's gonna take me to see it. I don't believe this. W
 [01:35:00] Unknown Speaker 11:  
 Youngstown Air Traffic Control Tower.
 
-[01:35:02] Unknown Speaker 1:  
+[01:35:02] Royanne:  
 Yes, sir. This is Royanne again from the center here in the 911 center. I called you about Liberty Township. The darn thing is in Howland Township now, and it's hovering over a site. You show anything at all on your radar screen in the Warren area?
 
 [01:35:16] Unknown Speaker 11:  

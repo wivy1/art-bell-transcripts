@@ -5,7 +5,7 @@
 **Topics:** Comet Impacts, Science Fiction, Open Lines  
 
 [00:00:24] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good morning. From cactus country to the Hawaiian and Tahitian island chains, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet, this is coast to coast AM, and I'm Art Bell. Hello. Well, I've got a lot to tell you about something you're going to run and want to get your calendar for, I'm sure. And I would not have believed it was possible, but I did give it a try, and I am amazed. Coming up this next Wednesday, May fifteenth, at one o'clock in the morning Pacific time, Richard C. Hoagland in debate with Apollo 14 astronaut Dr. Edgar Mitchell. Kind of going to be the radio event of the century, And I make no predictions about its outcome, none. But you wanted it, you got it. Richard C. Hoagland wanted it, he got it. And I will tell you a little bit about the genesis of this. Richard C. Hoagland, as you know, has been on my show many, many times, and now Dr. Edgar Mitchell with a recent appearance. And Richard C. Hoagland has done a lot of work to try and prove to show that there are large glass structures on the moon. We've had him on the show many times, and then we had Dr. Edgar Mitchell, Apollo 14 astronaut, on. and he basically said green cheese and bologna in response to Richard's work. And so earlier in the day today, I called Dr. Mitchell and offered him a debate with Richard Hogland. And his initial comments withheld. He said no. I said okay, fine. That's kind of what I expected. And then he said, now wait a minute. Maybe I've been a little hasty. Let's do it. So I said fine. Let's do it. So I suggest you mark that one down on your calendar. Richard Hogland, an Apollo 14 astronaut, the guy who stood there, Doctor Edgar Mitchell, together. For at least some period of time, May fifteenth at one in the morning, and I want to thank both of them for accepting the opportunity. And I need not tell you how interesting it's going to be. Now this evening at when about twenty minutes, we're going to have a brief guest on the program. As you know, I'm a science fiction aficionado. I love it. One of the first science fiction books I ever read was one of my favorites remains one of my favorites to this day, and it's called Lucifer's Hammer. Well, guess what? We've got the co-author of Lucifer's Hammer, Dr. Jerry Pournelle, as a guest coming up in about 20 minutes here, and I'm really looking forward to that. I I read Lucifer's Hammer. I don't know how many times. It is one of my favorite topics. For those of you who have not read it, it is a book about an asteroid and the Earth, and we'll talk more about that. And I know Dr. Pournelle is working on a new book right now. We'll talk to him about that as well, if he's willing to talk about it. We'll see. So there is a little bit of what's coming up on on the show, both next Wednesday and this this evening. Otherwise, we will have open lines during the night tonight. You all know by now about Operation Purple Star, the biggest, actually the biggest war game that has been played most recently with tragic results. Fifty thousand U.S. and British people involved, biggest actually in a decade. Two helicopters collided, and there are fourteen dead. Fourteen dead Marines. As a result, that was at Camp Lejeune, which is where I was born, Camp Lejeune, North Carolina. And it's pretty awful. A CH-46C night helicopter transport collided with an AH-1 Cobra attack helicopter. Both great big monsters. There was at the time darkness. Night vision goggles were in use. I'm sure many of you have seen some of the coverage of some of the faults thought to be contained when using night vision goggles. The misperceptions that may or may not be part of it. We don't know yet. Today's helicopter crash brought back painful memories for me. Eighty-one, I was a naval corpsman attached to the Marine Air Wing in Tustin, California. One evening while I stood watch in the sick bay, the crash phone sounded. It's like the one today. Two choppers had collided, gone down. Seven Marines died in this one. One survived. I'll never forget the sights, sounds, especially the smells, that terrible night. So there's going to be a lot of investigation. They're going to try and determine whether military planes and aircraft, helicopters, are kept in the same kind of condition as civilian. There's some indication that the military craft Ron Brown was flying was not safety-wise anywhere near ready for civilian standards. Awful tragedy at my birthplace. The House has passed adoption benefits. You adopt a child, you get a five thousand dollar tax credit. For families earning up to seventy five thousand, somewhat less for those to one fifteen hundred and fifteen thousand. Colby's autopsy results are back. No foul play indicated. The State Department says the Clinton administration has decided against imposing sanctions on China, for the alleged export of nuclear Weapons-related technology to Pakistan. Ooh, isn't that something? State Department spokesman Nicholas Burns says no sanctions are needed because China has now agreed to make no such sales in the future. How many of you think we can trust the Chinese? Raise your hands. A newly declassified U.S. intelligence document says that Nazi leaders plotted in the waning days of World War II. Get this: a post-war returned power in Germany. Document refers to meetings in 1944 between Nazi leaders and top German industrialists to plan a secret post-war international network to restore the Nazis to power. Can you believe that? That sounds just like something out of a science fiction novel. You know, the Nazis are back, but they almost were. So it seems what man can imagine, more times than not, occurs. Tonight, an hour ago, Reuters. Is it a bat? Is it a witch? Is it from Mars? We only know this much: it is furry, has big bulbous eyes, and sucks the blood of goats and other creatures. The mysterious vampire-like creature known as chupacabras has gripped the fevered imaginations of many Mexicans. How people here, while government officials appeal for calm, enterprising trinket sellers have jumped on the bandwagon with chupacabra T-shirts, keyrings, and so forth. In Tijuana, they're offering tours of sites allegedly linked to the creature. This is Reuters. I'm reading you about an hour ago. Some say it is extraterrestrial. Others say drought in Mexico's northern states has driven bats, wolves, and coyotes to carry out the attacks. Witnesses say it sucks their blood until they die, leaving telltale puncture marks on the neck and other mutilations. A one man so far has been attacked in Mexico. Two bite marks. And so the mystery of the chupacabra continues, and certainly, folks begins to deepen. This art last night. No, check that, Art. I thought you might like to know the goat sucker, is now in Arizona. Last night on the news channel three, they reported that the chupacabra, was seen in Tucson, Arizona last week. A boy woke up to see it in his room. After he screamed, the creature jumped through the window, breaking it as he did. Really? Can you imagine that nightmare? I mean, when you're little, you jump under the covers frequently enough to avoid imaginary monsters. How'd you like to have old Chupacabra show up in your room? Good Lord. Then this-aren't they at a teaser for the 10 p.m. news here in Los Angeles on Fox Channel 11? One of the stories they talked about was about what in the world is killing small animals. They showed about half a dozen dead rabbits with big holes in their necks. Is Chupacabra here in L.A.? Yeah, and all we have is rumor. The fact that some Mexican cowboy may have killed one, it is claimed. A powerful concoction of illicit drugs, dubbed homicide. Dubbed homicide on the street, sent 116 of the drug abusers into Philadelphia hospitals. Philadelphia, I said. An official with the Philadelphia Department of Health said most of those admitted Thursday night had been released, but several people remained in the hospital. he said the drug killed five people in Philadelphia in February. Lewis said the drug was analyzed as a concoction of heroin, cocaine, scopolamine. I guess it is, which is used as a sedative or hypnotic, vitamins, and a cough suppressant. Health department officials said that for about seven hours Thursday, drug users with overdose symptoms were being rushed to Philadelphia hospitals. It gives me the heebie-jeebies, folks, to talk about something and then have it come true before my eyes. You know what we talked about the last few days, and then all of a sudden, boom! Here we go. Ah, so there you've got it. And again, I want to remind you because it will be the event of the century. Ah, it's going to be interesting. Look, I, this next Wednesday at one o'clock, we're going to have Richard Hogland and Doctor Edgar Mitchell here. And it should be it should be something indeed. I've got another newspaper article here, this time from the Oregonian, yesterday. Entitled " Militias Draw Up Plans for War." And so it is a confirmation of the story that I've been giving you for the last couple of days about what lies directly ahead with regard to the militias, and I'll try and get to that this morning as well. I'll hold this militia thing until after Doctor Pournelle. Howdy, Art. Have you heard about the creation cannibal? Rodney Hines, a California resident, was recently arrested on charges of stealing and eating the remains of four people. Hines explained to police that he believed doing so would enable him to live forever. Unlike Jeff Dahmer, Hines did not kill the people he ate. In fact, what he had stolen was cremated ashes. Hines ingested the ashes by sprinkling them on regular food, seasoning, I guess, and by snorting them. After hearing Hines bragging about his immortality scheme, an acquaintance tipped off the local police. The authorities in Chico, California, had been investigating the disappearance of several urns from a local cemetery, and they made the connection. Gives a whole new meaning to the idea of having a friend for dinner. The full story is in our Enigma section in Periscope. See you in cyberspace. Indeed, cyberspace. If you would like to join us in a chat, you may do so. Be a lot of fun. what you do is go on America Online right now. click on keyword, no keyword, and enter the word Periscope. That's P-A-R-A-S-C-O-P-E. Periscope. Then, when you get to Periscope, you go to the grassy knoll. Don't you like that name for a chat room, the Grassy Knoll, where I guess you can all lurk, and I'll probably be in there in a bit. So AOL Periscope area, then the Grassy Knoll chat room, and it's a big gathering every night now, and you'll enjoy some people that listen to this program, and the comments are ongoing about it in there. Let me give you the appropriate telephone numbers to call when we get to that. The first time caller line for those that never have ventured forth is area code seven o two, seven two seven one two, two two seven o two, seven two seven twelve twenty two, the wild card direct dial lines area code seven o two, seven two seven, one two nine five twelve ninety five, west of the Rockies it's one, eight hundred six one eight eight two five five, one eight hundred six one eight eighty two fifty five, east of the Rockies one eight hundred, eight two five five zero three three one eight hundred, eight two five five zero three three. If you're outside the good old U.S. of A., get hold of your AT&T USA Direct operator, or get the USA Direct number for your country, and then dial eight hundred eight nine three zero nine zero three. Eight hundred eight nine three zero nine zero three. Well, okay. When I was a youngster, I say youngster, I was really on the island of Okinawa at the time. I read Lucifer's Hammer. It was a book About a collision with Earth of an asteroid, it's one of the better science fiction books that I have ever written. It was co-authored by Larry Niven and Dr. Jerry Pournelle, and we're going to have Dr. Pournelle here in a few minutes. And it captivated me; it originally sparked much of my interest in space and topics of this kind. It simply riveted me. And I'm kind of curious what what book Dr. Pournelle is working on now, and what he thinks about all the rather recent close visitations of comets and asteroids and meteorites and all the rest of it. I mean, there really has been a lot. The modern version of that might have been " Without Warning," which also was, I thought, one of the better television shows I had ever seen. It was a modern version. " Without Warning" was the modern version of Lucifer's Hammer. So we're going to explore all of that here in a moment and talk with Dr. Pournelle. I think you'll find it absolutely fascinating, and I recommend you stay right where you are. Pass the word, folks. It'll be Dr. Edgar Mitchell, the man who stood on the moon in Apollo 14, and Richard C. Hoagland. Wednesday at 1 a.m. Pacific time. You don't want to miss it. We'll be right back.
+From the high desert and the great American Southwest, I bid you all good morning. From cactus country to the Hawaiian and Tahitian island chains, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet, this is coast to coast AM, and I'm Art Bell. Hello. Well, I've got a lot to tell you about something you're going to run and want to get your calendar for, I'm sure. And I would not have believed it was possible, but I did give it a try, and I am amazed. Coming up this next Wednesday, May fifteenth, at one o'clock in the morning Pacific time, Richard C. Hoagland in debate with Apollo 14 astronaut Dr. Edgar Mitchell. Kind of going to be the radio event of the century, And I make no predictions about its outcome, none. But you wanted it, you got it. Richard C. Hoagland wanted it, he got it. And I will tell you a little bit about the genesis of this. Richard C. Hoagland, as you know, has been on my show many, many times, and now Dr. Edgar Mitchell with a recent appearance. And Richard C. Hoagland has done a lot of work to try and prove to show that there are large glass structures on the moon. We've had him on the show many times, and then we had Dr. Edgar Mitchell, Apollo 14 astronaut, on. and he basically said green cheese and bologna in response to Richard's work. And so earlier in the day today, I called Dr. Mitchell and offered him a debate with Richard Hoagland. And his initial comments withheld. He said no. I said okay, fine. That's kind of what I expected. And then he said, now wait a minute. Maybe I've been a little hasty. Let's do it. So I said fine. Let's do it. So I suggest you mark that one down on your calendar. Richard Hoagland, an Apollo 14 astronaut, the guy who stood there, Doctor Edgar Mitchell, together. For at least some period of time, May fifteenth at one in the morning, and I want to thank both of them for accepting the opportunity. And I need not tell you how interesting it's going to be. Now this evening at when about twenty minutes, we're going to have a brief guest on the program. As you know, I'm a science fiction aficionado. I love it. One of the first science fiction books I ever read was one of my favorites remains one of my favorites to this day, and it's called Lucifer's Hammer. Well, guess what? We've got the co-author of Lucifer's Hammer, Dr. Jerry Pournelle, as a guest coming up in about 20 minutes here, and I'm really looking forward to that. I I read Lucifer's Hammer. I don't know how many times. It is one of my favorite topics. For those of you who have not read it, it is a book about an asteroid and the Earth, and we'll talk more about that. And I know Dr. Pournelle is working on a new book right now. We'll talk to him about that as well, if he's willing to talk about it. We'll see. So there is a little bit of what's coming up on on the show, both next Wednesday and this this evening. Otherwise, we will have open lines during the night tonight. You all know by now about Operation Purple Star, the biggest, actually the biggest war game that has been played most recently with tragic results. Fifty thousand U.S. and British people involved, biggest actually in a decade. Two helicopters collided, and there are fourteen dead. Fourteen dead Marines. As a result, that was at Camp Lejeune, which is where I was born, Camp Lejeune, North Carolina. And it's pretty awful. A CH-46C night helicopter transport collided with an AH-1 Cobra attack helicopter. Both great big monsters. There was at the time darkness. Night vision goggles were in use. I'm sure many of you have seen some of the coverage of some of the faults thought to be contained when using night vision goggles. The misperceptions that may or may not be part of it. We don't know yet. Today's helicopter crash brought back painful memories for me. Eighty-one, I was a naval corpsman attached to the Marine Air Wing in Tustin, California. One evening while I stood watch in the sick bay, the crash phone sounded. It's like the one today. Two choppers had collided, gone down. Seven Marines died in this one. One survived. I'll never forget the sights, sounds, especially the smells, that terrible night. So there's going to be a lot of investigation. They're going to try and determine whether military planes and aircraft, helicopters, are kept in the same kind of condition as civilian. There's some indication that the military craft Ron Brown was flying was not safety-wise anywhere near ready for civilian standards. Awful tragedy at my birthplace. The House has passed adoption benefits. You adopt a child, you get a five thousand dollar tax credit. For families earning up to seventy five thousand, somewhat less for those to one fifteen hundred and fifteen thousand. Colby's autopsy results are back. No foul play indicated. The State Department says the Clinton administration has decided against imposing sanctions on China, for the alleged export of nuclear Weapons-related technology to Pakistan. Ooh, isn't that something? State Department spokesman Nicholas Burns says no sanctions are needed because China has now agreed to make no such sales in the future. How many of you think we can trust the Chinese? Raise your hands. A newly declassified U.S. intelligence document says that Nazi leaders plotted in the waning days of World War II. Get this: a post-war returned power in Germany. Document refers to meetings in 1944 between Nazi leaders and top German industrialists to plan a secret post-war international network to restore the Nazis to power. Can you believe that? That sounds just like something out of a science fiction novel. You know, the Nazis are back, but they almost were. So it seems what man can imagine, more times than not, occurs. Tonight, an hour ago, Reuters. Is it a bat? Is it a witch? Is it from Mars? We only know this much: it is furry, has big bulbous eyes, and sucks the blood of goats and other creatures. The mysterious vampire-like creature known as chupacabras has gripped the fevered imaginations of many Mexicans. How people here, while government officials appeal for calm, enterprising trinket sellers have jumped on the bandwagon with chupacabra T-shirts, keyrings, and so forth. In Tijuana, they're offering tours of sites allegedly linked to the creature. This is Reuters. I'm reading you about an hour ago. Some say it is extraterrestrial. Others say drought in Mexico's northern states has driven bats, wolves, and coyotes to carry out the attacks. Witnesses say it sucks their blood until they die, leaving telltale puncture marks on the neck and other mutilations. A one man so far has been attacked in Mexico. Two bite marks. And so the mystery of the chupacabra continues, and certainly, folks begins to deepen. This art last night. No, check that, Art. I thought you might like to know the goat sucker, is now in Arizona. Last night on the news channel three, they reported that the chupacabra, was seen in Tucson, Arizona last week. A boy woke up to see it in his room. After he screamed, the creature jumped through the window, breaking it as he did. Really? Can you imagine that nightmare? I mean, when you're little, you jump under the covers frequently enough to avoid imaginary monsters. How'd you like to have old Chupacabra show up in your room? Good Lord. Then this-aren't they at a teaser for the 10 p.m. news here in Los Angeles on Fox Channel 11? One of the stories they talked about was about what in the world is killing small animals. They showed about half a dozen dead rabbits with big holes in their necks. Is Chupacabra here in L.A.? Yeah, and all we have is rumor. The fact that some Mexican cowboy may have killed one, it is claimed. A powerful concoction of illicit drugs, dubbed homicide. Dubbed homicide on the street, sent 116 of the drug abusers into Philadelphia hospitals. Philadelphia, I said. An official with the Philadelphia Department of Health said most of those admitted Thursday night had been released, but several people remained in the hospital. he said the drug killed five people in Philadelphia in February. Lewis said the drug was analyzed as a concoction of heroin, cocaine, scopolamine. I guess it is, which is used as a sedative or hypnotic, vitamins, and a cough suppressant. Health department officials said that for about seven hours Thursday, drug users with overdose symptoms were being rushed to Philadelphia hospitals. It gives me the heebie-jeebies, folks, to talk about something and then have it come true before my eyes. You know what we talked about the last few days, and then all of a sudden, boom! Here we go. Ah, so there you've got it. And again, I want to remind you because it will be the event of the century. Ah, it's going to be interesting. Look, I, this next Wednesday at one o'clock, we're going to have Richard Hoagland and Doctor Edgar Mitchell here. And it should be it should be something indeed. I've got another newspaper article here, this time from the Oregonian, yesterday. Entitled " Militias Draw Up Plans for War." And so it is a confirmation of the story that I've been giving you for the last couple of days about what lies directly ahead with regard to the militias, and I'll try and get to that this morning as well. I'll hold this militia thing until after Doctor Pournelle. Howdy, Art. Have you heard about the creation cannibal? Rodney Hines, a California resident, was recently arrested on charges of stealing and eating the remains of four people. Hines explained to police that he believed doing so would enable him to live forever. Unlike Jeff Dahmer, Hines did not kill the people he ate. In fact, what he had stolen was cremated ashes. Hines ingested the ashes by sprinkling them on regular food, seasoning, I guess, and by snorting them. After hearing Hines bragging about his immortality scheme, an acquaintance tipped off the local police. The authorities in Chico, California, had been investigating the disappearance of several urns from a local cemetery, and they made the connection. Gives a whole new meaning to the idea of having a friend for dinner. The full story is in our Enigma section in Periscope. See you in cyberspace. Indeed, cyberspace. If you would like to join us in a chat, you may do so. Be a lot of fun. what you do is go on America Online right now. click on keyword, no keyword, and enter the word Periscope. That's P-A-R-A-S-C-O-P-E. Periscope. Then, when you get to Periscope, you go to the grassy knoll. Don't you like that name for a chat room, the Grassy Knoll, where I guess you can all lurk, and I'll probably be in there in a bit. So AOL Periscope area, then the Grassy Knoll chat room, and it's a big gathering every night now, and you'll enjoy some people that listen to this program, and the comments are ongoing about it in there. Let me give you the appropriate telephone numbers to call when we get to that. The first time caller line for those that never have ventured forth is area code seven o two, seven two seven one two, two two seven o two, seven two seven twelve twenty two, the wild card direct dial lines area code seven o two, seven two seven, one two nine five twelve ninety five, west of the Rockies it's one, eight hundred six one eight eight two five five, one eight hundred six one eight eighty two fifty five, east of the Rockies one eight hundred, eight two five five zero three three one eight hundred, eight two five five zero three three. If you're outside the good old U.S. of A., get hold of your AT&T USA Direct operator, or get the USA Direct number for your country, and then dial eight hundred eight nine three zero nine zero three. Eight hundred eight nine three zero nine zero three. Well, okay. When I was a youngster, I say youngster, I was really on the island of Okinawa at the time. I read Lucifer's Hammer. It was a book About a collision with Earth of an asteroid, it's one of the better science fiction books that I have ever written. It was co-authored by Larry Niven and Dr. Jerry Pournelle, and we're going to have Dr. Pournelle here in a few minutes. And it captivated me; it originally sparked much of my interest in space and topics of this kind. It simply riveted me. And I'm kind of curious what what book Dr. Pournelle is working on now, and what he thinks about all the rather recent close visitations of comets and asteroids and meteorites and all the rest of it. I mean, there really has been a lot. The modern version of that might have been " Without Warning," which also was, I thought, one of the better television shows I had ever seen. It was a modern version. " Without Warning" was the modern version of Lucifer's Hammer. So we're going to explore all of that here in a moment and talk with Dr. Pournelle. I think you'll find it absolutely fascinating, and I recommend you stay right where you are. Pass the word, folks. It'll be Dr. Edgar Mitchell, the man who stood on the moon in Apollo 14, and Richard C. Hoagland. Wednesday at 1 a.m. Pacific time. You don't want to miss it. We'll be right back.
 
 [00:19:45] Unknown Speaker 1:  
 Call.
@@ -1172,22 +1172,22 @@ Doctor, if the money was available, would you like to head a private effort to p
 Yeah, sure. I am the chairman of a thing called the Lunar Society, which is a nonprofit corporation, and we actually are. We have bid to NASA to to do a ship, something like that. It's even weirder. We have there is a competition for for a thing called the X thirty four, and some of my people put together a proposal for it. Now I don't believe we'll win it. You understand? Because we would have to contract everything out. I don't have an aerospace company, but I think we could we could in fact demonstrate some fairly interesting stuff, and I think that would be to the national interest to do it. I think that that the control of space in the next century is going to be as important as the control of the sea was in the last.
 
 [01:17:26] Art Bell:  
-I'm sure you're correct, Doctor. I've had on the show many times a fellow named Richard Hogland.
+I'm sure you're correct, Doctor. I've had on the show many times a fellow named Richard Hoagland.
 
 [01:17:33] Jerry Pournelle:  
-Hogland, yeah.
+Hoagland, yeah.
 
 [01:17:34] Art Bell:  
 Well,
 
 [01:17:34] Jerry Pournelle:  
-Yeah. Dick Hogland used to be science advisor to Walter Cronkite. That's right. Knows how many years ago.
+Yeah. Dick Hoagland used to be science advisor to Walter Cronkite. That's right. Knows how many years ago.
 
 [01:17:41] Art Bell:  
 That's right.
 
 [01:17:42] Jerry Pournelle:  
-Let us say that I am more skeptical about some things than than than Dick Hogland is.
+Let us say that I am more skeptical about some things than than than Dick Hoagland is.
 
 [01:17:49] Art Bell:  
 Well, you know, he talks
@@ -1678,61 +1678,61 @@ Okay,
 [01:45:23] Art Bell:  
 Very good. That's that's from our affiliate WSTA in St. Thomas, which covers all of the U.S. Virgin Islands. All right, that opens the line then for everybody once again on the first-time caller line at 702-727-1222. I wanted to get that report. It's well. Then there was indeed an earthquake, but if it wasn't felt, then certainly there wasn't damage, was there? West of the Rockies, you're on the air. Hi.
 
-[01:45:48] Caller 15:  
+[01:45:48] Caller 15 (Ed):  
 Hello, Art.
 
 [01:45:49] Art Bell:  
 Hello.
 
-[01:45:50] Caller 15:  
+[01:45:50] Caller 15 (Ed):  
 Hey, this is Ed from Portland.
 
 [01:45:51] Art Bell:  
 Yes, sir.
 
-[01:45:52] Caller 15:  
+[01:45:52] Caller 15 (Ed):  
 I want to see if you'd heard anything about that tacit blue stealth aircraft the Air Force is releasing now.
 
 [01:45:58] Art Bell:  
 Ah, yeah, I've seen photographs of it.
 
-[01:46:00] Caller 15:  
+[01:46:00] Caller 15 (Ed):  
 Kind of looks like a flying bus.
 
 [01:46:02] Art Bell:  
 It does, doesn't it? It's weird.
 
-[01:46:04] Caller 15:  
+[01:46:04] Caller 15 (Ed):  
 Or if you cover off half of it, looks like one of those old UFO drawings.
 
 [01:46:08] Art Bell:  
 Yes. Well, it seems like whatever man can imagine, man has either done or is about to do.
 
-[01:46:16] Caller 15:  
+[01:46:16] Caller 15 (Ed):  
 Ah, very true. Well, also, you were in the Air Force.
 
 [01:46:20] Art Bell:  
 I was.
 
-[01:46:21] Caller 15:  
+[01:46:21] Caller 15 (Ed):  
 You were a medic.
 
 [01:46:22] Art Bell:  
 I was.
 
-[01:46:24] Caller 15:  
+[01:46:24] Caller 15 (Ed):  
 Ah. Sir, was that down at Lackland?
 
 [01:46:27] Art Bell:  
 I was at Lackland. Thank you for eight torturous weeks, then I was. Then I went to tech school, Greenville, Mississippi, and Gunner Air Force Base in Alabama. Then over to Amarillo Air Force Base in Texas, and then they kicked me out of the country altogether. I went to the Far East.
 
-[01:46:46] Caller 15:  
+[01:46:46] Caller 15 (Ed):  
 Oh, you never went over to Europe at all?
 
 [01:46:47] Art Bell:  
 No, not Europe. I'm going to Europe this summer.
 
-[01:46:49] Caller 15:  
+[01:46:49] Caller 15 (Ed):  
 A nice place over there.
 
 [01:46:51] Art Bell:  
@@ -1751,10 +1751,10 @@ How are you doing?
 Fine.
 
 [01:47:20] Caller 17 (Steve):  
-I really enjoyed talking to Mister Hoglund the other night. Thank you for lending me on.
+I really enjoyed talking to Mister Hoagland the other night. Thank you for lending me on.
 
 [01:47:24] Art Bell:  
-Well, try and imagine the dynamics of Richard Hoglund and Apollo 14 astronaut Edgar Mitchell together.
+Well, try and imagine the dynamics of Richard Hoagland and Apollo 14 astronaut Edgar Mitchell together.
 
 [01:47:32] Caller 17 (Steve):  
 That's going
@@ -2263,37 +2263,37 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 [02:03:35] Art Bell:  
 Oh, I'll tell you, the faxes are boiling in from Mexico, from Rosarita, B.C., Mexico. Dear Art, what Enrique from Tijuana failed to mention is that the chupacabra has been attacking sheep and goats in Rosarito and Ensenada, as close as 20 miles south of the U.S. border. It is true the chupacabra is daily news here. Many believe they are related to the numerous UFOs that also are being cited here. That's from Diane. Thank you, Diane. East of the Rockies, you're on the air.
 
-[02:04:11] Caller 28:  
+[02:04:11] Caller 28 (Shane):  
 Yes, this is Shane from Texas.
 
 [02:04:13] Art Bell:  
 Hi, Shane.
 
-[02:04:14] Caller 28:  
+[02:04:14] Caller 28 (Shane):  
 Yeah, I talked to you last night, and I just wanted to say that you know, it was the first time I'd been on the radio, and I was a little kind of shook up.
 
 [02:04:22] Art Bell:  
 Everybody is Shane when they first get on.
 
-[02:04:24] Caller 28:  
+[02:04:24] Caller 28 (Shane):  
 Well, Art, I'd like to bring up that here's two names for you that you can ask about the Chupacabra, Dr. Jacques Vallée did a book called Confrontations in 1990, where he went down for a few years to Brazil to study a thing called the Chupas. And Chupas have been accused of killings.
 
 [02:04:46] Art Bell:  
 Okay.
 
-[02:04:48] Caller 28:  
+[02:04:48] Caller 28 (Shane):  
 And there's an American reporter, Bob Pratt from Florida, who also wrote another book, but I don't know the name of it. But he wrote it in 93, and these guys are pretty good in the field. Dr. Jacques Vallée is a good UFO researcher.
 
 [02:05:05] Art Bell:  
 I know exactly who he is, yes.
 
-[02:05:06] Caller 28:  
+[02:05:06] Caller 28 (Shane):  
 Right now I was surprised to see that he wrote a book. Now I'm doing a study on this, and I thought I'd keep you informed. And his book is called Confrontation, and it was published in 1990.
 
 [02:05:15] Art Bell:  
 All right. Well, we'll we'll look into it.
 
-[02:05:17] Caller 28:  
+[02:05:17] Caller 28 (Shane):  
 And it it was on the Chupa.
 
 [02:05:19] Art Bell:  
@@ -2359,55 +2359,55 @@ Watch out for those big drumsticks, Art.
 [02:06:51] Art Bell:  
 All right, thank you. A five-foot egg. I I don't know if I believe this. Now I've had two reports. They say they've got it. They say they've detected signs of life inside. How many of you believe that? Hold up your hands. It's getting weird out there. Really getting weird out there. Wildcard line, you're on the air.
 
-[02:07:15] Caller 34:  
+[02:07:15] Caller 34 (Eric):  
 Hey, Art, this is Eric in Pullman.
 
 [02:07:17] Art Bell:  
 Hi, Eric.
 
-[02:07:18] Caller 34:  
+[02:07:18] Caller 34 (Eric):  
 A couple quick comments. One that your cat noise
 
 [02:07:22] Art Bell:  
 It works
 
-[02:07:22] Caller 34:  
+[02:07:22] Caller 34 (Eric):  
 On dogs too.
 
 [02:07:23] Art Bell:  
 Well, dogs, I am told, enjoy it.
 
-[02:07:26] Caller 34:  
+[02:07:26] Caller 34 (Eric):  
 Yeah.
 
 [02:07:26] Art Bell:  
 You know, it is apparently the sound of a cat getting its tail stepped on, and it seems to entertain dogs greatly.
 
-[02:07:32] Caller 34:  
+[02:07:32] Caller 34 (Eric):  
 Uh huh. A second point was on.
 
 [02:07:35] Art Bell:  
 No, no, no, no. You're you're fading out on us.
 
-[02:07:38] Caller 34:  
+[02:07:38] Caller 34 (Eric):  
 Hold on a second. Is that better?
 
 [02:07:43] Art Bell:  
 Oh, you've got a portable phone, don't you?
 
-[02:07:45] Caller 34:  
+[02:07:45] Caller 34 (Eric):  
 Yeah.
 
 [02:07:46] Art Bell:  
 Now this is the sound, ladies and gentlemen, of what happens when you get interfered with on a portable phone.
 
-[02:07:51] Caller 34:  
+[02:07:51] Caller 34 (Eric):  
 Yes. The the second comment was on NASA.
 
 [02:07:55] Art Bell:  
 Yes.
 
-[02:07:55] Caller 34:  
+[02:07:55] Caller 34 (Eric):  
 And they found that rats that the were reproducing in our space, the babies developed quicker.
 
 [02:08:04] Art Bell:  
@@ -2581,40 +2581,40 @@ Got a little supposed news release here. I don't believe it, but you never know.
 [02:25:20] Art Bell:  
 Would be exciting, wouldn't it? Can you imagine? See, I was waiting to get to this piano. Don't you love piano? I mean, listen, listen to how this guy's hit those keys. Ah man, that's my kind of piano. All right, back back to the phones. West of the Rockies, you're on the air.
 
-[02:25:50] Caller 40:  
+[02:25:50] Caller 40 (Dan):  
 Hi. Hi, this is Dan from Garden Grove, California. How are you doing?
 
 [02:25:52] Art Bell:  
 Fine, Dan.
 
-[02:25:53] Caller 40:  
+[02:25:53] Caller 40 (Dan):  
 I got a couple of statements and a couple of questions. All right, that's all right. Statements first. Okay, yeah, that's what I was going to say. Number one, Charlie is a moron. Number two, if Robin Williams pops out of that five foot egg, I'm going to be very upset. Also, I am going on a trip to Houston, I was wondering if I could get the station out there.
 
 [02:26:18] Art Bell:  
 Of course, you can. We're number one in Houston. Did you know? KTRH in Houston. Okay.
 
-[02:26:26] Caller 40:  
+[02:26:26] Caller 40 (Dan):  
 What's the numbers for that?
 
 [02:26:27] Art Bell:  
 Oh, the numbers for that. Let's see. Houston, Houston. Seven forty on the dial.
 
-[02:26:33] Caller 40:  
+[02:26:33] Caller 40 (Dan):  
 Okay, great. Yeah, because I told my friend I'd turn them on to you.
 
-[02:26:36] Caller 40:  
+[02:26:36] Caller 40 (Dan):  
 Huh. Also, I was wondering if you had any information on Hale-Bopp for me.
 
 [02:26:41] Art Bell:  
 Nothing
 
-[02:26:42] Caller 40:  
+[02:26:42] Caller 40 (Dan):  
 You want to know. Oh, right. Because I was kind of wondering how big it was going to be in the sky and stuff like that.
 
 [02:26:48] Art Bell:  
 Well, actually, by about this time next year, it should be taking up about twenty percent of the sky.
 
-[02:26:56] Caller 40:  
+[02:26:56] Caller 40 (Dan):  
 Okay, yeah, because my dad's like a major astronomer, and Unfortunately, he's got the telescope. I wish I had. And since we got to the desert, we're going to check it out up there, anyways. All right, alrighty. We have a good evening or morning. I'm sorry.
 
 [02:27:10] Art Bell:  
@@ -2768,13 +2768,13 @@ What crater? There's many.
 It's got the what? A dome or a glass dome or whatever.
 
 [02:34:24] Art Bell:  
-Oh, the Richard Hogland stuff. Yes.
+Oh, the Richard Hoagland stuff. Yes.
 
 [02:34:27] Caller 46:  
 Do you have the number of this crater? international astronomical union crater number.
 
 [02:34:34] Art Bell:  
-No, Richard Hogland does though.
+No, Richard Hoagland does though.
 
 [02:34:37] Caller 46:  
 My uncle was a was probably was a big shot with NASA, and I was a kid in high school, and I was really into it. And he sent me just I got piles and piles of pictures, but I've only got one picture of the dark side of the dark side of the moon from an Apollo mission number ten. And you know, my brother doesn't. My brother doesn't believe any of this stuff. But I've been looking at this thing now since I've heard about this.
@@ -2798,7 +2798,7 @@ Crater creature.
 It's kind of no, it's there's something there. It's some kind of a. It's not a big rock or anything, but anyway, I got the I got the picture, you know.
 
 [02:35:25] Art Bell:  
-Well, hold on to it or send it to Richard Hogland, and don't miss the Hogland Mitchell debate coming up Wednesday. I wonder how that's going to turn out. I really, really, really wonder how that's going to turn out. That's going to be quite something. No doubt about it. Again, the magic of radio takes us to Cheyenne, Wyoming, and our affiliate there, KRAE. You're in Cheyenne, sir.
+Well, hold on to it or send it to Richard Hoagland, and don't miss the Hoagland Mitchell debate coming up Wednesday. I wonder how that's going to turn out. I really, really, really wonder how that's going to turn out. That's going to be quite something. No doubt about it. Again, the magic of radio takes us to Cheyenne, Wyoming, and our affiliate there, KRAE. You're in Cheyenne, sir.
 
 [02:35:53] Jimmy:  
 Yes, hi, Art.
@@ -3458,16 +3458,16 @@ Great.
 And I hope you don't file him away too deep. Hope he comes back.
 
 [03:02:58] Art Bell:  
-Well, hey, I don't do that. Listen, what do you think about? What do you think? Let me ask you. Uh huh. What you think the outcome of Doctor Mitchell and Hoglund together will be?
+Well, hey, I don't do that. Listen, what do you think about? What do you think? Let me ask you. Uh huh. What you think the outcome of Doctor Mitchell and Hoagland together will be?
 
 [03:03:13] Sampson:  
-Well, to be honest with you, Art, I'm not quite the Hoglund fan that you are, but
+Well, to be honest with you, Art, I'm not quite the Hoagland fan that you are, but
 
 [03:03:18] Art Bell:  
 That doesn't matter. I'm asking you what the outcome will will be.
 
 [03:03:22] Sampson:  
-Well, personally, I I really I really personally think that Hoglund is going to lose any side of any credible argument.
+Well, personally, I I really I really personally think that Hoagland is going to lose any side of any credible argument.
 
 [03:03:30] Art Bell:  
 It is going to be hard for him.
@@ -3488,7 +3488,7 @@ Yeah, I know. So do I.
 Yeah.
 
 [03:03:39] Art Bell:  
-So do I. And and let me tell you, Hoglund is sending the photographs to Doctor Mitchell, so we're all going to be on the same page, and Hoglin can say, " Now take a look at that. What's that? You know." Yeah. So.
+So do I. And and let me tell you, Hoagland is sending the photographs to Doctor Mitchell, so we're all going to be on the same page, and Hoglin can say, " Now take a look at that. What's that? You know." Yeah. So.
 
 [03:03:52] Sampson:  
 Yeah, that's. Believe me, I'll be. I'll be listening. What day is that going to be on, anyway?

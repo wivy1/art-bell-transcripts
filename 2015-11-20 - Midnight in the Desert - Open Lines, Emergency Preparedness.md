@@ -199,7 +199,7 @@ Wonderful. Ryan in Washington State, by the way. I'm getting your signal good up
 Yes,
 
 [00:23:43] Caller 3 (Ryan):  
-You had an interesting show with Dr. Roger Lear, and I wanted to see if you can comment about. Well, first of
+You had an interesting show with Dr. Roger Leir, and I wanted to see if you can comment about. Well, first of
 
 [00:23:50] Art Bell:  
 All, I tell you what, sir. I tell you what, we're at a break. I'm going to ask you to hold over, and I'll bring you right back. Okay.
@@ -241,7 +241,7 @@ Right.
 Yes, he's passed away. You know.
 
 [00:27:26] Caller 3 (Ryan):  
-Yeah, I know. Okay. And, but at the time there wasn't. There it was pretty hectic when you was when you were over there and didn't have much time for follow up. And I was just wondering if you could talk a little bit about Roger Lear and some of the things that he discussed on that show that were some of the things that he discussed on that show included a really incredible UFO sighting that he had shortly before he passed and
+Yeah, I know. Okay. And, but at the time there wasn't. There it was pretty hectic when you was when you were over there and didn't have much time for follow up. And I was just wondering if you could talk a little bit about Roger Leir and some of the things that he discussed on that show that were some of the things that he discussed on that show included a really incredible UFO sighting that he had shortly before he passed and
 
 [00:27:58] Art Bell:  
 Well rather than me trying to reconstruct that show you know those were copied by the pirates every single one of them went up there so you can find that and listen to it yourself
@@ -250,7 +250,7 @@ Well rather than me trying to reconstruct that show you know those were copied b
 Right right but the I talked to him shortly before he passed and there was quite a few UFOs seen when he was over there but I just wanted to see if you could you know it's sort of sad to see somebody like that gone because
 
 [00:28:31] Art Bell:  
-He's very sad, and I don't know of anybody on the horizon to replace him. He, you know, he removed things from people, and I don't know of any other doctor doing that right now. I'm not saying there isn't somebody, but if there's an implant and you want it out, I'm not, you know, I don't know who to send you to now. So he's right about that. Doctor Lear is a tremendous loss. Who else is out there removing implants and treating them the right way? In other words, if it's really an implant, let's think about this. The average doctor is going to throw it in, you know, in the trash, bio trash, and nobody's ever going to look at it. Let's go to our prepper line. Dip our hand in, see what we get. Hello.
+He's very sad, and I don't know of anybody on the horizon to replace him. He, you know, he removed things from people, and I don't know of any other doctor doing that right now. I'm not saying there isn't somebody, but if there's an implant and you want it out, I'm not, you know, I don't know who to send you to now. So he's right about that. Doctor Leir is a tremendous loss. Who else is out there removing implants and treating them the right way? In other words, if it's really an implant, let's think about this. The average doctor is going to throw it in, you know, in the trash, bio trash, and nobody's ever going to look at it. Let's go to our prepper line. Dip our hand in, see what we get. Hello.
 
 [00:29:25] Caller 4:  
 Hi. I guess you could say I've been kind of inadvertently a prepper since I was a little kid, but I've gotten it more focused recently. But really quickly, if I can make a quick comment before I go into that,

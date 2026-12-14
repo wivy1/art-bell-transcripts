@@ -2230,19 +2230,19 @@ On occasion, but yeah, yeah, but usually the the reasons are for personal philos
 [02:29:28] Art Bell:  
 Right. No, you're absolutely right. All right, let's see what we can do with the phones here. Wildcard line, you're on the air with Professor Shostak. Hello.
 
-[02:29:36] Caller 7:  
+[02:29:36] Caller 7 (Lyra):  
 Yes, this is Lyra from Texas.
 
 [02:29:38] Art Bell:  
 From Texas. Okay, you're going to have to real yell at us, honey.
 
-[02:29:40] Caller 7:  
+[02:29:40] Caller 7 (Lyra):  
 Okay. Can you hear me a little better now?
 
 [02:29:42] Art Bell:  
 Yes, I can hear you.
 
-[02:29:43] Caller 7:  
+[02:29:43] Caller 7 (Lyra):  
 Okay, great. Well, I'm right in the middle of a thunderstorm here, so before I have a Dannion Brinkley experience here, and I'll just say to the gentleman, unless you have ever seen one of those large, black, very quiet, huge things beside you or above you, You will be a believer. You won't know where it's from, but you will definitely believe that it's there, and it's very real.
 
 [02:30:05] Art Bell:  

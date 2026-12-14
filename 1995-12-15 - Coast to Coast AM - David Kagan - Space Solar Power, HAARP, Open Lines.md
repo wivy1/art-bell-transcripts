@@ -1913,55 +1913,55 @@ I've got you. All right. Well, let me tell you something about news coverage. On
 [02:25:30] Art Bell:  
 Oh man, this better be a lie. That's all I can say. You should see the facts I've got in my hand. It better be a lie, but it looks like the real thing. I'm gonna. I guess I'm gonna have to find out. I'm gonna read you this facts. It's from Mike Miller, who says he's my KABC board up down in Los Angeles. Reference the KABC KMPC Christmas party. Down in Los Angeles. Reference the KABC KMPC Christmas party. Now, he says all the brass was here. Great Hollywood party. Blah blah blah. All the higher ups in programming wished you were here. Stop. It's like a telegram, huh? But then he goes on to say Shannon Dowdery was distraught over your absence. This had better not be true. Then he goes on to say Shannon Dowdery was distraught at my not being there. I am destroyed at not being there. So all I can say is this had better be some kind of board op, kind of joke. That would kill me. That would kill me. That's so. That would do me in. An opportunity to have gone, let's see, to a Hollywood party, mixed it up with the execs at KMPC and KBC, and but more importantly, to have met Shannon Dowdery in person. I mean, person could be suicidal over something like that. Aren't the quickening? We'll continue to gather momentum as humankind continues to break the laws of nature. Humans are the only living things that allow their weak to survive. Boy, you know that's true. Human beings are the only things that live that allow their weak to survive. But you can turn that around and suggest we are the only ones with the power and the intellect to decide to allow our week to survive. The other point may be more powerful, but it's hard to contemplate. It's very interesting. That's from Paul listening to KFAB in Omaha. But but this first one, this K I I I won't be able to take it. It's going to ruin the rest of my weekend if this is a true story. So I intend I I have to find out. Would the board op at KABC, wherever if it is if it is who I think it is, please call my network and leave a hot number, a hotline number, so I can call you up on the air and find out and and and grind you down and find out if this is really true. This better not be true, especially the part about Shannon Dowerty. How could you send me something like this, especially after the fact? Wildcard line, you're on the air. Hello.
 
-[02:28:55] Caller 12:  
+[02:28:55] Caller 12 (Dave):  
 Yeah,
 
 [02:28:57] Art Bell:  
 Hi. How you
 
-[02:28:57] Caller 12:  
+[02:28:57] Caller 12 (Dave):  
 Doing this morning?
 
 [02:28:57] Art Bell:  
 Oh well, I was all right until this arrived.
 
-[02:29:00] Caller 12:  
+[02:29:00] Caller 12 (Dave):  
 Oh, yeah, that was kind of interesting. Anyway, this is Dave from Kansas City. I think the facts last night at the beginning of the show about the immunologist at our school pharmacy.
 
 [02:29:11] Art Bell:  
 Yes.
 
-[02:29:12] Caller 12:  
+[02:29:12] Caller 12 (Dave):  
 And yeah, he did. He did say very specifically that there could be viral genetic mutation.
 
 [02:29:20] Art Bell:  
 Yeah.
 
-[02:29:20] Caller 12:  
+[02:29:20] Caller 12 (Dave):  
 Yeah. And that was his main concern.
 
 [02:29:24] Art Bell:  
 Oh, mind you, after I heard it, and I would just like to be asked about this sort of thing, and I have a feeling that between last night's program and this morning's program, David Kagan, that they are doing all kinds of things in the medical and scientific community that are beginning to border on earth-changing or mankind-changing, slate-wiping kind of events or possibilities, without asking us whether or not we think it's a good idea.
 
-[02:29:57] Caller 12:  
+[02:29:57] Caller 12 (Dave):  
 Tonight was another good example of that. yeah. But you know, for six months we debated this. Once a month we have what we call a medical ethics and the nursing school, the the school of medicine. Everyone's available to come and ask questions. We have guest speaker, and we debated this for six months. The FDA approved this six months ago.
 
 [02:30:20] Art Bell:  
 Huh.
 
-[02:30:21] Caller 12:  
+[02:30:21] Caller 12 (Dave):  
 And but at that time we thought there is, and and I don't know the probability, but there is a chance that there is a violent strain that could come from this that we don't know of yet. That's
 
 [02:30:34] Art Bell:  
 Right.
 
-[02:30:35] Caller 12:  
+[02:30:35] Caller 12 (Dave):  
 To the general public, and and that was the debate: is should the general public be in on this debate, not just the medical community?
 
 [02:30:42] Art Bell:  
 Apparently, the answer was no.
 
-[02:30:44] Caller 12:  
+[02:30:44] Caller 12 (Dave):  
 Yeah, because there was a lot of money involved.
 
 [02:30:46] Art Bell:  

@@ -5599,40 +5599,40 @@ I know to go, but I just haven't had time to go up there and take the darn test.
 [06:10:21] Art Bell:  
 A lot of older hams are going to really raise hell about that. Yeah, I know. You know what? They're wrong. They're wrong, and I appreciate your calls, sir. What the commission has done is to reduce the code requirement for all classes of license, including the the highest, to five words per minute, which is very very slow and very easy to obtain. And I'm glad they've done it. It will increase the number of hams, and I don't think the fear of the quality of the people obtaining licenses will be justified. I think that you'll find that we'll still get a good a good group of people, and the technical test is still there, so they've got to know what they're doing. Once to the Rockies, you're on the air, huh?
 
-[06:11:19] Caller 58:  
+[06:11:19] Caller 58 (Olan):  
 Hi there, this is Olan in Culver City.
 
 [06:11:20] Art Bell:  
 Yes, sir.
 
-[06:11:21] Caller 58:  
+[06:11:21] Caller 58 (Olan):  
 I think that Boris Yeltsin stepped down to let a younger, more energetic leader for winning the war in Chechnya and building the new world order. So I predict that Russia will conquer the Chechen oil fields next year.
 
 [06:11:38] Art Bell:  
 Well, I'd say you're probably right about that. This is a guy pursuing a victory in Chechnya, and I'm sure now he will really have his way, and there's going to be who knows what's going to occur over there.
 
-[06:11:52] Caller 58:  
+[06:11:52] Caller 58 (Olan):  
 Well, that's right. I understand that he's a military leader, so that could be bad. Do
 
 [06:11:59] Art Bell:  
 You find it? As a matter of fact, he's a former KGB spy. Do you do you find it strange that there has been no U.S. reaction yet to the fact that Yeltsin just? I don't even think they knew in Washington that it was going to happen.
 
-[06:12:18] Caller 58:  
+[06:12:18] Caller 58 (Olan):  
 Well, a lot of these things are done when there's something else taking up all the news headlines, like Y2K and New Year's Eve. So whatever did happen got buried in the Y2K New Year's Eve celebration.
 
 [06:12:33] Art Bell:  
 Well, it did. You're right, but in a way, it also it scared the hell out of me. I mean, here I was the night before, and the millennium was just breaking when Yeltsin went on TV and resigned, and do you think he resigned or was resigned? Well, I think that
 
-[06:12:53] Caller 58:  
+[06:12:53] Caller 58 (Olan):  
 He
 
-[06:12:54] Caller 58:  
+[06:12:54] Caller 58 (Olan):  
 Was resigned because they need to win that war in Chechnya and get those oil fields. And if if we're going to have a new world order next year, we need a younger, more energetic leader of the Soviet Union. I mean, we're not going to have a new world order.
 
 [06:13:11] Art Bell:  
 Well, I hope not. I think you're right about Chechnya, but I don't think you're right about the new world order. Well, thank you very much for. Nevertheless, your your prediction is registered number seventy-eight.
 
-[06:13:25] Caller 58:  
+[06:13:25] Caller 58 (Olan):  
 Oh, good.
 
 [06:13:26] Art Bell:  

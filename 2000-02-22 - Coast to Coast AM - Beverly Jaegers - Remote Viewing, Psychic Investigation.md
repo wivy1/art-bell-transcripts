@@ -1300,7 +1300,7 @@ Why not?
 Name who you consider to be the real heavyweights.
 
 [01:15:48] Beverly Jaegers:  
-Well, of those I know, and I don't know them all. I would say Lynn and Paul and Joe McMoneagle are about pretty heavy guys.
+Well, of those I know, and I don't know them all. I would say Lyn and Paul and Joe McMoneagle are about pretty heavy guys.
 
 [01:15:58] Art Bell:  
 Yep.

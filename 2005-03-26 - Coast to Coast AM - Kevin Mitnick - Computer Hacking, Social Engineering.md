@@ -1876,10 +1876,10 @@ That's right in life, and you know, playing you know playing games is not one of
 [02:15:34] Art Bell:  
 All righty, then. Here comes the general public, first time caller line. You're on the air with Kevin Mitnick. Good morning,
 
-[02:15:41] Caller 7:  
+[02:15:41] Caller 7 (TJ):  
 Mr. Mitnick. It's a honor to speak with both of you.
 
-[02:15:44] Caller 8 (TJ):  
+[02:15:44] Caller 7 (TJ):  
 This is TJ in City.
 
 [02:15:45] Art Bell:  
@@ -1888,7 +1888,7 @@ Hey,
 [02:15:45] Kevin Mitnick:  
 Hi TJ.
 
-[02:15:47] Caller 7:  
+[02:15:47] Caller 7 (TJ):  
 I had a question about Internet Explorer. I've been using I've been using Firefox for about six months now, and it's such a it's such a great browser. It just blows Explorer out of the water. I have two part question. My first part was: Is it possible that Microsoft might have made Explorer vulnerable deliberately? And secondly, well,
 
 [02:16:10] Art Bell:  
@@ -1900,37 +1900,37 @@ Okay, I don't think so. I don't think they would have deliberately made Explorer
 [02:16:20] Art Bell:  
 Plus, Explorer is a very derogatory term, sir. Your second question.
 
-[02:16:26] Caller 7:  
+[02:16:26] Caller 7 (TJ):  
 And my second question was: I use System Suite five 5.0, and they have a pretty good firewall. Do you know anything about that? System, you're
 
 [02:16:35] Kevin Mitnick:  
 Talking about Norton.
 
-[02:16:36] Caller 7:  
+[02:16:36] Caller 7 (TJ):  
 No, it's called System Suite.
 
 [02:16:38] Kevin Mitnick:  
 System Suite. Okay, because I know Norton has something that, like Norton Security Suite. So I'm not familiar with that. No, I'm not. I'm only familiar with maybe five or six personal firewalls. That's not one of them. All
 
-[02:16:53] Caller 7:  
+[02:16:53] Caller 7 (TJ):  
 Right. Thanks, gentlemen.
 
 [02:16:55] Art Bell:  
 You're very welcome. Have a good morning, Wildcard Line. You're on the air with Kevin Mitnick. Good morning.
 
-[02:17:00] Caller 9:  
+[02:17:00] Caller 8:  
 Hey, how's it going?
 
 [02:17:01] Art Bell:  
 It's going. Just all right.
 
-[02:17:03] Caller 9:  
+[02:17:03] Caller 8:  
 I got two questions. One for Mr. Mitnick, and one for you.
 
 [02:17:06] Art Bell:  
 Okay.
 
-[02:17:07] Caller 9:  
+[02:17:07] Caller 8:  
 Mr. Like I was saying, my wife and I drive trucks, and obviously, you know, we use a computer for for balancing checkbooks and whatever, and so we're running the the broadband card, wireless card. How vulnerable is that? Like when we're out in the middle of nowhere, checking our bank account.
 
 [02:17:29] Kevin Mitnick:  
@@ -1969,55 +1969,55 @@ That information cannot be captured that easily. There's another attack called t
 [02:19:27] Art Bell:  
 Okay. Caller?
 
-[02:19:28] Caller 9:  
+[02:19:28] Caller 8:  
 Yeah, I probably wouldn't understand it anyway.
 
 [02:19:30] Kevin Mitnick:  
 So, if you're doing anything sensitive over wireless, I'd make sure that you're using something like SSL. Or if you're using like, if you're to do anything, like a lot of those Yahoo and Hotmail accounts, I think they use SSL to log in. But once you're logged in, all your email is sent over the wireless network in the clear.
 
-[02:19:51] Caller 9:  
+[02:19:51] Caller 8:  
 All right. And then a second question was for you, Art, about the weather, because I live on the other side of the pass from you, and I remember I think it was last summer the lake was down like seventy-five feet or something.
 
 [02:20:05] Art Bell:  
 Yes.
 
-[02:20:05] Caller 9:  
+[02:20:05] Caller 8:  
 And I was wondering if all this rain has helped that out at all.
 
 [02:20:08] Art Bell:  
 You know, we're all wondering that, sir. I appreciate the call, and and the answer to that is I wonder too. I saw a website recently that showed the reservoirs in Arizona a couple of years ago versus right now, and they're in the high nineties. So I think all the water that we've received has, I guess, done good. And that-that was his question. That's as much as I know. So the Southwest has had amazing rain this year. East of the Rockies, you're on the air with Kevin Mitnick. Hi. Hello.
 
-[02:20:41] Caller 10:  
+[02:20:41] Caller 9:  
 Okay. Hello.
 
 [02:20:42] Art Bell:  
 Yes.
 
-[02:20:42] Caller 10:  
+[02:20:42] Caller 9:  
 First off, I wanted to say hi to you, Art, and shout out to the Fantastic Forum.
 
 [02:20:46] Art Bell:  
 Hey.
 
-[02:20:46] Caller 10:  
+[02:20:46] Caller 9:  
 And I'm listening on Streamlink on my computer. I'm not listening on the radio.
 
 [02:20:50] Art Bell:  
 Got it.
 
-[02:20:50] Caller 10:  
+[02:20:50] Caller 9:  
 And I got it muted.
 
 [02:20:51] Art Bell:  
 All right.
 
-[02:20:51] Caller 10:  
+[02:20:51] Caller 9:  
 And I am paying for it.
 
 [02:20:52] Unknown Speaker 8:  
 No.
 
-[02:20:53] Caller 10:  
+[02:20:53] Caller 9:  
 Okay. And Kevin, I'd like for you to explain the difference between white hat hackers and black hat hackers, and I'll wait off the air. All right. But But Art, check out thebroken dot org. That'll explain what a lot of what Kevin was talking about.
 
 [02:21:04] Art Bell:  
@@ -2059,43 +2059,43 @@ There, exactly, exactly. Just like if you make an interstate phone call in the f
 [02:23:47] Art Bell:  
 Yes, got it. West of the Rockies, you're on the air with Kevin Mitnick. Hi.
 
-[02:23:51] Caller 11:  
+[02:23:51] Caller 10:  
 Hello. Hello. Good morning, Art Bell. How you doing?
 
 [02:23:54] Art Bell:  
 All right, sir.
 
-[02:23:54] Caller 11:  
+[02:23:54] Caller 10:  
 That's good. I'm calling from KGL. Yes,
 
 [02:23:57] Art Bell:  
 Six
 
-[02:23:57] Caller 11:  
+[02:23:57] Caller 10:  
 Hundred.
 
 [02:23:57] Art Bell:  
 Yes, sir.
 
-[02:23:58] Caller 11:  
+[02:23:58] Caller 10:  
 Okay. Good morning, Kevin.
 
 [02:24:00] Kevin Mitnick:  
 Hey, good good afternoon or good evening, I guess.
 
-[02:24:02] Caller 11:  
+[02:24:02] Caller 10:  
 Oh, okay.
 
 [02:24:03] Kevin Mitnick:  
 Or morning, yeah, that's right. It's one twenty.
 
-[02:24:05] Caller 11:  
+[02:24:05] Caller 10:  
 Yeah, it's twenty ten. My question to you: What I mean, I have hobbies, and one of my hobbies when I was a kid, about your age, was listen to like scanners and learn about different frequencies on the scanners and stuff like that.
 
 [02:24:17] Kevin Mitnick:  
 Yeah, I used to do the same thing.
 
-[02:24:18] Caller 11:  
+[02:24:18] Caller 10:  
 Okay, so my question to you is: What got you? I mean, what what kind of got you curious into the hacking? I mean, what what inspired you? What what gave you the motivation?
 
 [02:24:29] Art Bell:  
@@ -2104,31 +2104,31 @@ The same thing that had you listening to a scanner, brother, and you know it.
 [02:24:33] Kevin Mitnick:  
 It was it was my interest in technology, especially with telephones, especially with what they called phone phreaking and manipulating telephone systems.
 
-[02:24:42] Caller 11:  
+[02:24:42] Caller 10:  
 Okay.
 
 [02:24:42] Kevin Mitnick:  
 And then from there, that's where I got involved in hacking.
 
-[02:24:45] Caller 11:  
+[02:24:45] Caller 10:  
 Right? So how? I mean, I don't know if you're allowed to do this over the airwaves or not. But how do you hack?
 
 [02:24:50] Kevin Mitnick:  
 That'd be
 
-[02:24:51] Caller 11:  
+[02:24:51] Caller 10:  
 A
 
 [02:24:51] Kevin Mitnick:  
 Longer conversation.
 
-[02:24:53] Caller 11:  
+[02:24:53] Caller 10:  
 Okay.
 
 [02:24:53] Kevin Mitnick:  
 I mean, basically,
 
-[02:24:55] Caller 11:  
+[02:24:55] Caller 10:  
 I mean, it's just not something where you go www. Say Coronado Public Library.
 
 [02:24:58] Kevin Mitnick:  
@@ -2140,25 +2140,25 @@ It's
 [02:24:59] Unknown Speaker 41:  
 Basically analyzing the target system, analyzing the company, analyzing the people, analyzing the technology they use.
 
-[02:25:07] Caller 11:  
+[02:25:07] Caller 10:  
 Okay.
 
 [02:25:08] Art Bell:  
 Well, that's why they call it fraud because it is. It's grifting. It's fraud. I mean, speaking plain, that's what it is.
 
-[02:25:15] Caller 11:  
+[02:25:15] Caller 10:  
 Okay. And I don't know how long, but so for me, how do I mean? Because I have like a, I've got a credit card out there. So would I be vulnerable for this? If
 
 [02:25:24] Kevin Mitnick:  
 You use your credit card, like over the internet?
 
-[02:25:25] Caller 11:  
+[02:25:25] Caller 10:  
 No, no, no. I have an account with a credit card company.
 
 [02:25:28] Kevin Mitnick:  
 Right.
 
-[02:25:29] Caller 11:  
+[02:25:29] Caller 10:  
 And people are always scaring me. Oh, don't get a credit card because then you're vulnerable into somebody's system. It's called a paper trail.
 
 [02:25:36] Kevin Mitnick:  
@@ -2233,37 +2233,37 @@ My lawyer to do it instead because you know it's just like pages and pages full 
 [02:29:09] Art Bell:  
 I hear you. All right, international line, you're on the air with Kevin Mitnick. Hi.
 
-[02:29:13] Caller 12:  
+[02:29:13] Caller 11:  
 Hi there, gentlemen. Happy Easter to you both.
 
 [02:29:16] Art Bell:  
 Thank you.
 
-[02:29:16] Caller 12:  
+[02:29:16] Caller 11:  
 I have a couple of computer questions, but I just wanted to tell you first of all that I'm possessed by demons, and if they start talking, I'm sorry.
 
 [02:29:24] Art Bell:  
 All right, now we can't hang on for demons, dear. Sorry, that's a different show, different time. First time caller line, you're on the air.
 
-[02:29:31] Caller 13:  
+[02:29:31] Caller 12:  
 Hello.
 
 [02:29:32] Art Bell:  
 Hello.
 
-[02:29:33] Caller 13:  
+[02:29:33] Caller 12:  
 Yes, sir. I'm calling from Charleston, South Carolina.
 
 [02:29:35] Art Bell:  
 Yes.
 
-[02:29:36] Caller 13:  
+[02:29:36] Caller 12:  
 First time.
 
 [02:29:36] Art Bell:  
 Yes.
 
-[02:29:38] Caller 13:  
+[02:29:38] Caller 12:  
 I work for a sheriff's office, and sometimes I take my work home and work on it on my laptop. And I have a wireless network, and I was listening to you earlier saying that at the minimum have a WEP system set up.
 
 [02:29:51] Art Bell:  
@@ -2272,7 +2272,7 @@ That's what he said. Yes.
 [02:29:52] Kevin Mitnick:  
 You enable WEP. It's, it, on a, on an eight oh, on, on, on eight oh two dot eleven wireless access points. You can you can enable WEP. It's it uses a security key, and then you basically on your laptop when you if you're using Windows for example and you connect, you basically type in the same security key you set on the access point, and that and that's how and that's how you set that you set it up.
 
-[02:30:20] Caller 13:  
+[02:30:20] Caller 12:  
 Okay. Is there anything more secure than WEP that I could do?
 
 [02:30:24] Kevin Mitnick:  
@@ -2332,7 +2332,7 @@ To talk with Art Bell, call the Wildcard Line at area code seven seven five seve
 [02:34:50] Art Bell:  
 Worldwide on the internet, indeed. The the internet a subject all by itself, really, in a lot of ways. Kevin Mitnick is my guest. Kevin is a reformed, as I mentioned earlier, very nearly angelic figure who now helps out corporations and poor people protect themselves against the evil black hatted doers of wrong. We'll be right back. We will be back to Kevin Mitnick in just one moment tomorrow night. I'm going to do something a little bit different, even though it's going to be an open line session, which means you can really talk about anything you want to. I am going to begin the show by sort of laying out the situation with regard to energy, America, and energy in the world, and energy and where we are right now, and what I think is about to happen. And so, give it a little bit of thought yourself tonight. In fact, if you have anything specific to offer in this area, I'm available by email. Two email addresses to get to me: artbell at aol dot com or artbell at mindspring dot com. Either one of those two will reach me. So, if you have something specific with regard to this energy emergency time that I think we're about to enter, you're welcome to email me, twix now and then. And if you want to include a phone number, perhaps I'll get you on the air. It will be an open line night, but believe me, that's going to be one subject I'm going to open up right at the beginning. Kevin, you're back on the air again with a first time caller line. Hi.
 
-[02:36:39] Caller 14:  
+[02:36:39] Caller 13:  
 Hello. Hello. Yeah, I was calling actually about a topic that is sort of unique to the internet called massive multiplayer games. I don't know if he's heard of this or not, but what they are is there's multiple millions of people that actually play these games all around the world. They actually subscribe to them. It's almost like a virtual reality type of thing where people actually become addicted. And matter of fact, I got a friend that's been playing for six years and he's lost his job over the over the game.
 
 [02:37:08] Art Bell:  
@@ -2341,25 +2341,25 @@ Wow.
 [02:37:10] Kevin Mitnick:  
 Yeah, I know
 
-[02:37:10] Caller 14:  
+[02:37:10] Caller 13:  
 A
 
 [02:37:10] Kevin Mitnick:  
 Guy whose brother in Amsterdam was addicted to the online Sims game and actually went bankrupt because he couldn't stop playing the game. Yeah.
 
-[02:37:20] Caller 14:  
+[02:37:20] Caller 13:  
 What's fascinating is there are people that actually pay their real money online to buy in-game virtual reality items that are rare in the game.
 
 [02:37:30] Art Bell:  
 Wow.
 
-[02:37:30] Caller 14:  
+[02:37:30] Caller 13:  
 Yep. So I don't know if you'd ever heard of the topic yourself, Art. But
 
 [02:37:34] Art Bell:  
 That's kind of like an addiction to the internet, right? Or some part of the internet-the fact of the games.
 
-[02:37:41] Caller 14:  
+[02:37:41] Caller 13:  
 It's worse because I mean I've played myself various different games online for years. Right now, I'm playing one called World of Warcraft, and you'd have to look it up sometime, and you'd be surprised that almost you know you actually pay 15 bucks a month to play the thing, but they update and add items and content daily. So
 
 [02:37:58] Art Bell:  
@@ -2371,19 +2371,19 @@ Oh, absolutely, and even even games that you can play on the Xbox or Sony PlaySt
 [02:38:37] Art Bell:  
 Well, the new world, huh? Wildcard line, you're on the air with Kevin Mitnick. Good morning.
 
-[02:38:43] Caller 15:  
+[02:38:43] Caller 14:  
 Hi, morning.
 
 [02:38:44] Art Bell:  
 Morning, sir. Where are you?
 
-[02:38:45] Caller 15:  
+[02:38:45] Caller 14:  
 I'm in Southwest New Mexico area, and just to echo the sentiments of the first caller, I know that a lot of those games. It's amazing how people will play that. I actually had played one of the games, like that kind of a fantasy game, and was able to sell something that I had gotten on eBay for 500 bucks as a no postage, just a download. It was crazy. But my question was, living in the Southwest, specifically the New Mexico area, there's just an enormous amount of DOD and DOE stuff.
 
 [02:39:22] Kevin Mitnick:  
 Los Alamos,
 
-[02:39:24] Caller 15:  
+[02:39:24] Caller 14:  
 Yeah, and Sandia and White White Sands, and I have had friends that are in the computer industry. I am too, but that's I'm not working there now. That I've been sort of shocked that you know the earliest level clearance is just credit check, and a lot of those guys get in there, and I'm surprised of what what's going on with some of the servers. I was curious if you had followed that whole scandal that had happened. I guess at one point with scientists walking out with a hard drive and from the hacker.
 
 [02:39:59] Art Bell:  
@@ -2401,13 +2401,13 @@ Yeah, I remember a couple news stories where they actually lost the drives, and 
 [02:40:26] Art Bell:  
 East of the Rockies, you're on the air with Kevin Mitnick. Hi. Hello. Hello. Do you have a question? How you
 
-[02:40:32] Caller 16:  
+[02:40:32] Caller 15:  
 Doing, Art?
 
 [02:40:33] Art Bell:  
 I'm
 
-[02:40:33] Caller 16:  
+[02:40:33] Caller 15:  
 Fine. And hello, Kevin. Hey. Good. Good morning. Yeah, I recently had a problem with my computer because the AOL security firewall disabled my Windows firewall, and when I tried to install Service Pack Two, it crashed my operating system. Now I got to do a remote clean install.
 
 [02:40:57] Art Bell:  
@@ -2440,31 +2440,31 @@ Yeah, but for the reason is, imagine you find a vulnerability in Windows, then i
 [02:43:17] Art Bell:  
 Exactly. All right, let's go west of the Rockies. You're on the air with Kevin Mitnick. Good morning.
 
-[02:43:23] Caller 17:  
+[02:43:23] Caller 16:  
 Morning, Art. Looking for from LA.
 
 [02:43:24] Art Bell:  
 Yes, sir.
 
-[02:43:26] Caller 17:  
+[02:43:26] Caller 16:  
 Hi, hi, Kevin. How are you? Hi. How are you? Hi, thank you. I got a question. I'm a a Mac user, and my question is: you know, I have my security updated. I have 10.3.8 and everything.
 
 [02:43:41] Art Bell:  
 I can't hear you
 
-[02:43:42] Caller 17:  
+[02:43:42] Caller 16:  
 Too
 
 [02:43:42] Art Bell:  
 Well. Yeah, I can't hear you too well either. You've got. I'm sorry. You're a Mac user, and you've got your security updated.
 
-[02:43:47] Caller 17:  
+[02:43:47] Caller 16:  
 Yep, and my operating system's updated and everything, and everything coming in is fine. But if when I use my credit card, is it secure, or is there a way that I could make sure that you know when I hit the return key that my information is still secure from my? I
 
 [02:44:05] Kevin Mitnick:  
 Mean, are you are you talking about using your credit card over a browser? Yeah,
 
-[02:44:08] Caller 17:  
+[02:44:08] Caller 16:  
 That's right.
 
 [02:44:09] Art Bell:  
@@ -2578,25 +2578,25 @@ It's late. Understand, but anyway, they jump on the bandwagon and and and maybe 
 [02:50:56] Art Bell:  
 Maybe first time caller line, you're on the air with Kevin Mitnick. hi,
 
-[02:51:00] Caller 18:  
+[02:51:00] Caller 17:  
 Hi, Kevin. This is USO in San Diego. Hey, how are you? Hey, good. Hey, Kevin. I work in computers and go to people's homes. And the biggest problem I find is that people have Morpheus and Kazaa and LimeWire.
 
 [02:51:15] Kevin Mitnick:  
 Oh yeah,
 
-[02:51:15] Caller 18:  
+[02:51:15] Caller 17:  
 The peer-to-peer networks. Oh, it's awful. They just get infected incredibly. I cleaned 212 trojans off a computer the other day with the AVG a few months ago. Actually, Adelphia Cable shut down a guy's computer because he had a spam bot on there.
 
 [02:51:30] Art Bell:  
 Yeah.
 
-[02:51:30] Caller 18:  
+[02:51:30] Caller 17:  
 So just wanted your comment on that. Just wanted to implore people that I know the lure of free music is wonderful, but you know when you pay me 100, 150 bucks to come clean it up, it just doesn't pencil. And a lot of times I can't even salvage them. There's times I just format the thing because it's that far gone. Yeah, I
 
 [02:51:50] Kevin Mitnick:  
 Mean there's no what
 
-[02:51:50] Caller 18:  
+[02:51:50] Caller 17:  
 Happens.
 
 [02:51:51] Kevin Mitnick:  

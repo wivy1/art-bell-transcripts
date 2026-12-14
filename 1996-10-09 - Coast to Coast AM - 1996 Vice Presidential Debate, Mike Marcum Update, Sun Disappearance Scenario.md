@@ -1108,7 +1108,7 @@ All right, sir. A rocket to get some sun. I'm asking that question just as a gen
 That would be bad. You get down there and it's all locked up, and you look around hoping nobody else sees you. When you suddenly realize it is Saturday, oh lordy! West of the Rockies, you're on the air. Hi.
 
 [01:26:14] Caller 16 (Michael):  
-Hello there. This is Michael calling from Denver, listening to Real Talk 6:30 KHOW. Well,
+Hello there. This is Michael calling from Denver, listening to Real Talk 630 KHOW. Well,
 
 [01:26:20] Art Bell:  
 That's a way to promo your station.

@@ -1874,7 +1874,7 @@ I would very much enjoy that. Fire one off. All right. Let us continue. Our call
 Yes.
 
 [02:32:58] Art Bell:  
-You point out, or you say that Lynn Buchanan said there is no planet X. I personally can't attest to his having said that because I don't remember it. But if he did, let's just take it as if he did, Ed. And you say, well, you know, these are opinions. But I'm with the caller in a way. In other words, if remote viewing is repeatable science, then the remote viewers should, for the most part, agree.
+You point out, or you say that Lyn Buchanan said there is no planet X. I personally can't attest to his having said that because I don't remember it. But if he did, let's just take it as if he did, Ed. And you say, well, you know, these are opinions. But I'm with the caller in a way. In other words, if remote viewing is repeatable science, then the remote viewers should, for the most part, agree.
 
 [02:33:27] Edward A. Dames:  
 They have to be professionals. Lyn Buchanan was one of the three. I was the training officer. Lyn Buchanan was one of three military members of that unit who did not complete my course. They were dismissed by me because they could not adhere to the rigor of the training protocols.

@@ -1097,7 +1097,7 @@ All right. Well, if you or anybody else would like to submit a list of questions
 I can do that. I can do that.
 
 [01:43:31] Art Bell:  
-It is an unusual opportunity. I would really prefer have preferred to have Richard Hoglund or yourself or somebody of your stature here to ask them questions. They don't want to do that. I have to. I have to respect that.
+It is an unusual opportunity. I would really prefer have preferred to have Richard Hoagland or yourself or somebody of your stature here to ask them questions. They don't want to do that. I have to. I have to respect that.
 
 [01:43:45] Kevin Randle:  
 Well, I can kind of understand where they're coming from too, because you do offer us an opportunity to kind of go at them without them having a chance to respond. That's right. And so program, so it's only fair that they get a program to themselves.

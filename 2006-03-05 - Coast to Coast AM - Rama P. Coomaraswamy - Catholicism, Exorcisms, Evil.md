@@ -1708,13 +1708,13 @@ Following Aristotle, would certainly hold that the soul is within the whole body
 [01:52:49] Art Bell:  
 I wouldn't have thought so. Having, as I said, thought thought about it during the break. All right, fine. Let's keep going then. First time caller line. You're on the air with Father Coomaraswamy.
 
-[01:53:01] Caller 20:  
+[01:53:01] Caller 20 (Rick):  
 Hello, my name is Rick. I'm from Wilmington, Delaware.
 
 [01:53:03] Art Bell:  
 Yes, sir.
 
-[01:53:04] Caller 20:  
+[01:53:04] Caller 20 (Rick):  
 I want to ask you: Do you feel that a few select people know the answer to when the end times are going to be?
 
 [01:53:12] Art Bell:  
@@ -2352,25 +2352,25 @@ I would, I would be inclined to answer no. Nevertheless, I think there are There
 [02:24:54] Art Bell:  
 Well, Father, there was a Supreme Court justice commenting on on obscenity, and well, maybe it wasn't obscenity. I guess pornography, and he said something like he cannot define it legally, but he knows it when he sees it. I think that's an excellent answer to the question. West of the Rockies, you're on the air with Father Coomaraswamy.
 
-[02:25:20] Caller 36:  
+[02:25:20] Caller 36 (Jeff):  
 Hi, this is Jeff from Marysville, Yuba City, California.
 
 [02:25:22] Art Bell:  
 Hey, you're going to have to yell at me, Jeff.
 
-[02:25:24] Caller 36:  
+[02:25:24] Caller 36 (Jeff):  
 Jeff from Yuba City, Marysville, California.
 
 [02:25:26] Art Bell:  
 Yes,
 
-[02:25:27] Caller 36:  
+[02:25:27] Caller 36 (Jeff):  
 And thank you for letting us for remembering Harry Browne, he was. I'm a 25 year old. That's the first man I voted for president for. So thank you for sharing that art. And on to the topic, I wanted to share that I used to be a Christian. I went to church. I was married to a beautiful young woman, and the truth that was revealed to me is that it is okay to be gay. That God loves me, and I, I do believe there is evil, but I flat out reject evil. And I'm sorry that. My conclusion is that it is okay to be gay. That God loves you, and it's the thing I'm concerned about is religiously, it's just going hand in hand with politics anymore, and I'm nervous. So forgive me, but anyway,
 
 [02:26:11] Art Bell:  
 Just slow down. Do you have a question, for example, in what you just said? you said that you said it's okay to be gay, and that God loves you.
 
-[02:26:19] Caller 36:  
+[02:26:19] Caller 36 (Jeff):  
 That's just my belief. I can't.
 
 [02:26:21] Art Bell:  
@@ -2382,25 +2382,25 @@ Well, I certainly think that God loves him. I would have some question as to whe
 [02:26:38] Art Bell:  
 Half, half full there, caller. And I
 
-[02:26:42] Caller 36:  
+[02:26:42] Caller 36 (Jeff):  
 Wouldn't. You know, why would I choose to to be? I used to be married to a beautiful young woman. Why would I? And I gave it to God. And the thing is, I feel like you know, no matter who I would tell as a Christian, you know, that I gave to God this. You know, of course I want to go to heaven and be in the goodness and be with God and not separated from that merely to you know for sexual reasons, but it's not just a sexual reason. I believe that I am whole, complete, being honest with myself, and accepted by God to be gay. And I just and I reject evil, and I believe there is evil, and I know that I'm not evil, and that I reject evil, and that it's okay to be gay. And well,
 
 [02:27:20] Rama P. Coomaraswamy:  
 All I can say is that God told us in Scripture, He said, " If you love me, you will obey my commandments." And He has rejected homosexual activity as acceptable.
 
-[02:27:41] Caller 36:  
+[02:27:41] Caller 36 (Jeff):  
 Hello.
 
 [02:27:42] Art Bell:  
 Perhaps you shouldn't press the point.
 
-[02:27:44] Caller 36:  
+[02:27:44] Caller 36 (Jeff):  
 Can you hear me?
 
 [02:27:45] Art Bell:  
 Oh yeah.
 
-[02:27:46] Caller 36:  
+[02:27:46] Caller 36 (Jeff):  
 Oh yeah. Yeah. Well, that's that's my point. And then, you know, again, I'm concerned religiously because politically, I mean, this day and age, we have the church is being used to advocate. You know, our religion says this, so go out and vote this way. And then, as gays, we sort of. And I know this. We're not talking politics too much, but it does go hand in hand.
 
 [02:28:04] Art Bell:  

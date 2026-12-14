@@ -898,25 +898,25 @@ I do, yes. I think it's extremely interesting that it's showing up right now, an
 [01:29:36] Art Bell:  
 One point five AU, according to the astronomers. Of course, that's all we know right now. Wildcard line, you're on the air with Moira Timms.
 
-[01:29:43] Caller 4:  
+[01:29:43] Caller 4 (Julia):  
 Hi. Hi. I'm really pleased to get through, and
 
 [01:29:47] Art Bell:  
 Where are you?
 
-[01:29:48] Caller 4:  
+[01:29:48] Caller 4 (Julia):  
 I'm in Columbia, Missouri. My name's Julia.
 
 [01:29:51] Art Bell:  
 Hi, Julia.
 
-[01:29:51] Caller 4:  
+[01:29:51] Caller 4 (Julia):  
 To speak to the host of my favorite radio show and the author of my favorite prophecy book, and I really enjoyed this book because it's so coherent. When I read your book, you really you put things in a really good framework. And I even have like some notes from your book here, a timeline that I made because I've read many prophecy books in the last few years. And you really do go beyond just the sort of hit-and-miss approach many of them have. And it is you did make things very coherent, and I appreciate that.
 
 [01:30:27] Moira Timms:  
 Thank you, Julia. I appreciate you letting me know.
 
-[01:30:29] Caller 4:  
+[01:30:29] Caller 4 (Julia):  
 Oh, good. And I was wondering, I had written down for the year 1995. You had written that we're in the beginning of a six-year process transforming our relationship to the sun and magnetism. And I was just curious, you know, Art's gotten a lot of calls lately from people about changes in the magnetic field-the the feeling that it has changed-and I know that in Columbia, Missouri, as silly as it sounds, several people have noticed lately that we're at a different place on the compass than than we used to be. And I was just wondering if you could talk a little bit about that. What what you meant about transforming our relationship to the sun and and the relationship to magnetism? If you could elaborate. All
 
 [01:31:16] Art Bell:  
@@ -1000,49 +1000,49 @@ Yes, this is possible. I think I think it's still the outcome is still uncertain
 [01:38:37] Art Bell:  
 All right. East of the Rockies, you're on the air with Moira Timms. Hi.
 
-[01:38:41] Caller 7:  
+[01:38:41] Caller 7 (Mark):  
 Yes, this is Mark from Collinsville, Illinois.
 
 [01:38:43] Art Bell:  
 All right.
 
-[01:38:44] Caller 7:  
+[01:38:44] Caller 7 (Mark):  
 Hello, Art. Hi, Moira. Earlier, earlier, you mentioned the shaking of the heavens, and I believe you said that the Greek translation of heaven was the planet Uranus.
 
 [01:38:56] Moira Timms:  
 No, I said the word is Uranus.
 
-[01:38:57] Caller 7:  
+[01:38:57] Caller 7 (Mark):  
 Uranus. And so
 
 [01:38:59] Moira Timms:  
 That is, you know, the root for words that have to do with that. That
 
-[01:39:02] Caller 7:  
+[01:39:02] Caller 7 (Mark):  
 Sounds close. Have you ever considered the Sumerian translation of heaven as being the firmament, the hammered bracelet, or what we call today the asteroid belt, which lies between the orbits of Jupiter and Mars?
 
 [01:39:20] Moira Timms:  
 No, I wasn't aware of that. You
 
-[01:39:22] Caller 7:  
+[01:39:22] Caller 7 (Mark):  
 Need to read some of Sitchin's books.
 
 [01:39:25] Moira Timms:  
 Some of the
 
-[01:39:25] Caller 7:  
+[01:39:25] Caller 7 (Mark):  
 And they and with this Hale Bop, it's supposed to be coming between Jupiter and Mars, and so did Neburu.
 
 [01:39:34] Art Bell:  
 No, it is now presently out beyond the orbit of Jupiter.
 
-[01:39:38] Caller 7:  
+[01:39:38] Caller 7 (Mark):  
 Yes, but it's supposed to come between Jupiter and Mars.
 
 [01:39:40] Art Bell:  
 Quite correct.
 
-[01:39:41] Caller 7:  
+[01:39:41] Caller 7 (Mark):  
 On retrograde.
 
 [01:39:41] Art Bell:  

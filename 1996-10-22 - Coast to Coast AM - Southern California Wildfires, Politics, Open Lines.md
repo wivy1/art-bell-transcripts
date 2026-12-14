@@ -91,19 +91,19 @@ Correct.
 Okay. So no theories are blown out the window. As far as I know, all theories are still alive.
 
 [00:16:12] Caller 1:  
-But the the friendly missile theory, which was Dr. Hogland's original idea, I believe.
+But the the friendly missile theory, which was Dr. Hoagland's original idea, I believe.
 
 [00:16:19] Art Bell:  
 It's not a doctor, just Richard
 
 [00:16:20] Caller 1:  
-Hogland.
+Hoagland.
 
 [00:16:21] Art Bell:  
 Yes.
 
 [00:16:23] Caller 1:  
-Didn't you didn't you refer to him as Dr. Hogland?
+Didn't you didn't you refer to him as Dr. Hoagland?
 
 [00:16:25] Art Bell:  
 No, sir.
@@ -631,7 +631,7 @@ He is not a doctor. That is correct."
 Well, as if there's something wrong with the guy. You could simply the idea there was that you were so rude to him. As far as the rest of the conversation,
 
 [00:33:00] Art Bell:  
-Corrected him. I said he is not a doctor. Richard Hoglund indeed is not a doctor, medical or otherwise, has no doctorate, and so the title is inappropriate.
+Corrected him. I said he is not a doctor. Richard Hoagland indeed is not a doctor, medical or otherwise, has no doctorate, and so the title is inappropriate.
 
 [00:33:09] Caller 8:  
 Well, yeah, I can understand that, but

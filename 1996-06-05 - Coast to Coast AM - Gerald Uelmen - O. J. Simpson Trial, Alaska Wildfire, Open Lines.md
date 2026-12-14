@@ -2466,7 +2466,7 @@ Well, I guess not this one, but the next.
 Okay.
 
 [02:48:37] Art Bell:  
-This one we are going to have a full rendition of the best quality photographs from Richard Hogland.
+This one we are going to have a full rendition of the best quality photographs from Richard Hoagland.
 
 [02:48:44] Caller 37:  
 Oh, wonderful!
@@ -2478,7 +2478,7 @@ In color,
 Yeah, that's great.
 
 [02:48:48] Art Bell:  
-So there you are. Those, thank you for calling. By the way, those of you that have been wanting to see the Hogland pictures have not had access to the internet. Guess what? They're going in our newsletter, and that ought to be shipping out to all of you here shortly. If you want to order the newsletter, I keep telling everybody, it's called Art Bell After Dark. Everything we talk about, everything out on the leading edge, some of the strange and unusual, it's in the newsletter. So you should be convinced by now. We've been doing this one for well over a year now, I guess, haven't we? To order the Art Bell After Dark newsletter and get started. Simply call 1-800-917-4278. 1-800-917-4278. Somewhere I've got a kind of a promo of what's coming up in this newsletter. Ah, yes. Here we go. In the June edition of After Dark, expect the following: a comprehensive eight-page spread on Richard C. Hoagland, including an article by Hoagland himself, accompanied by 20 key moon photos, key moon photos, both black and white and color, the Brookings report, and much more. My commentary on where the presidential race is headed. Ha ha ha ha. A photo of my mom with my wife Ramona, along with an excerpt of my interview with my mom, I did that one night. Three color photos of art possible Roswell artifacts, accompanied by an extensive explanatory article, an article on the Unabomber, and much more. First time caller line, you're on the air.
+So there you are. Those, thank you for calling. By the way, those of you that have been wanting to see the Hoagland pictures have not had access to the internet. Guess what? They're going in our newsletter, and that ought to be shipping out to all of you here shortly. If you want to order the newsletter, I keep telling everybody, it's called Art Bell After Dark. Everything we talk about, everything out on the leading edge, some of the strange and unusual, it's in the newsletter. So you should be convinced by now. We've been doing this one for well over a year now, I guess, haven't we? To order the Art Bell After Dark newsletter and get started. Simply call 1-800-917-4278. 1-800-917-4278. Somewhere I've got a kind of a promo of what's coming up in this newsletter. Ah, yes. Here we go. In the June edition of After Dark, expect the following: a comprehensive eight-page spread on Richard C. Hoagland, including an article by Hoagland himself, accompanied by 20 key moon photos, key moon photos, both black and white and color, the Brookings report, and much more. My commentary on where the presidential race is headed. Ha ha ha ha. A photo of my mom with my wife Ramona, along with an excerpt of my interview with my mom, I did that one night. Three color photos of art possible Roswell artifacts, accompanied by an extensive explanatory article, an article on the Unabomber, and much more. First time caller line, you're on the air.
 
 [02:50:34] Caller 38 (Tim):  
 Good morning, Art. Hi, Tim in Denver, Kau Country.

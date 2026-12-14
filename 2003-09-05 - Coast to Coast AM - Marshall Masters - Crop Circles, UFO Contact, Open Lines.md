@@ -1965,7 +1965,7 @@ This is Teresa. Also calling from Milwaukee, Wisconsin.
 Really? Okay.
 
 [02:02:55] Caller 23 (Teresa):  
-Yeah, listening to you on 11:30. Excellent. And first, I want to say it's a pleasure to talk to you, and I'm glad you're on last night tonight because you're actually my birthday present. Yesterday was my birthday.
+Yeah, listening to you on 1130. Excellent. And first, I want to say it's a pleasure to talk to you, and I'm glad you're on last night tonight because you're actually my birthday present. Yesterday was my birthday.
 
 [02:03:05] Art Bell:  
 Happy birthday.

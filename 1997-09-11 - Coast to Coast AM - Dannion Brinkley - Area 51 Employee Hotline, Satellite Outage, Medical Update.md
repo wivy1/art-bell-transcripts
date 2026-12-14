@@ -17,7 +17,7 @@ Oh, hi, Dannion. How are you doing? I'm so glad to hear from you. I thought, gee
 You're a great man.
 
 [00:05:34] Art Bell:  
-Thank you. Tell every tell if you are up to it, Danyon. Tell everybody what happened, you when it happened, and what's happened since. What happened to you?
+Thank you. Tell every tell if you are up to it, Dannion. Tell everybody what happened, you when it happened, and what's happened since. What happened to you?
 
 [00:05:44] Dannion Brinkley:  
 Well, I was dealing with a hospice patient, Art, and I was. I'm a person who has to have. I don't like to tell my whole medical life, but I have to take anticoagulants because I have a heart valve, and I have to take tests for staph infections, and I have to watch out for all these things that could kill me. And by the regulation, since the medicine I take is the anticoagulant, it's like Coumadin, which is the same basic ingredient of d-CON,
@@ -320,7 +320,7 @@ Well, Dannion, you've got to be right, Dannion, because if you're,
 I'm lying in this damned hospital bed, Art, with my brain stop bleeding. I'm going to get up. I'm waiting for the blood clots to pass my heart, so I don't slur my speech or make me stumble around. I have to get back up and start again in life, but with a deeper sense of commitment, a more devoted brotherhood to the people that listen to me, that listen that I've helped in their lives, and that they return that love to me, and that it is changing me. And you and millions of people, there were hundreds of thousands of responses from everywhere. Aren't it didn't ten people? They were packing in everywhere.
 
 [00:35:03] Art Bell:  
-One more thing: when you get back up, it'll be with a slower schedule, Danyon.
+One more thing: when you get back up, it'll be with a slower schedule, Dannion.
 
 [00:35:10] Dannion Brinkley:  
 Yes, Master.

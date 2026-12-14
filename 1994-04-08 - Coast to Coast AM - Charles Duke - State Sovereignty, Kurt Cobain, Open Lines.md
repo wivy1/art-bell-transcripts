@@ -61,7 +61,7 @@ And then April seventeenth, it'll be Mark McCandlish on UFO technologies. April 
 
 Oh, incidentally, this coming Sunday we'll add yet another Dreamland affiliate. That would be KSUB in Cedar City, Utah.
 
-And for that matter, this morning we will also add yet another new affiliate to this program, and that will be, in the fourth hour, a station in Springfield, Ohio. Springfield, Ohio, WBLYAM in Springfield, and that'll be in the fourth of five hours to please one of my many callers out there.
+And for that matter, this morning we will also add yet another new affiliate to this program, and that will be, in the fourth hour, a station in Springfield, Ohio. Springfield, Ohio, WBLY AM in Springfield, and that'll be in the fourth of five hours to please one of my many callers out there.
 
 All right, to the telephone lines. It is the weekend, and here we go. On the toll-free line, you're on the air. Top of the morning. Where are you calling from, please?
 

@@ -1769,7 +1769,7 @@ My real name is Nancy.
 Nancy. That's a good name. All right. All right. What's on your mind, Nancy?
 
 [01:37:51] Caller 29:  
-Well, I have an implant, and I wanted to stress the importance of to your guest on the previous show, Witley.
+Well, I have an implant, and I wanted to stress the importance of to your guest on the previous show, Whitley.
 
 [01:38:01] Art Bell:  
 Whitley Strieber.
@@ -2170,73 +2170,73 @@ Thank you.
 [01:52:10] Art Bell:  
 All right, thank you, sir, for the call. Have a good morning. How about the rest of you? Brush your teeth. Look down a little bit. You're brushing your teeth and. What is that? This little looks like a. What is it? Partridge hair. Three sixes. There they are. What would you do? East of the Rockies, you're on the air. Good morning.
 
-[01:52:35] Caller 34:  
+[01:52:35] Caller 34 (Ben):  
 Good morning, Art. Is 707 a new area code?
 
 [01:52:39] Art Bell:  
 Mmm, no, I don't think so. It's been around for a little while.
 
-[01:52:43] Caller 34:  
+[01:52:43] Caller 34 (Ben):  
 Okay, it won't let me dial that one. Anyway, I'm Ben from Arizona, but I'm calling from Ohio. Another truck driver.
 
 [01:52:49] Art Bell:  
 Well, I call area code 707 all the time. that's where the C. Crane Company is in Fortuna, California.
 
-[01:52:55] Caller 34:  
+[01:52:55] Caller 34 (Ben):  
 Okay, well, it won't work for me.
 
 [01:52:56] Art Bell:  
 Well, that well, how can that be?
 
-[01:52:58] Caller 34:  
+[01:52:58] Caller 34 (Ben):  
 I don't know.
 
 [01:52:59] Art Bell:  
 Are you dialing a one first?
 
-[01:53:00] Caller 34:  
+[01:53:00] Caller 34 (Ben):  
 Yes, I yes, sir. well, that's not what I called about. may I have your fax number?
 
 [01:53:09] Art Bell:  
 Sure. It's area code 707. Uh-oh. Go
 
-[01:53:14] Caller 34:  
+[01:53:14] Caller 34 (Ben):  
 Ahead.
 
 [01:53:15] Art Bell:  
 I'm just kidding. Area code seven seven o two, seven two seven, eight four nine nine.
 
-[01:53:24] Caller 34:  
+[01:53:24] Caller 34 (Ben):  
 And
 
 [01:53:25] Art Bell:  
 Do not do not send more than three pages, or they will not print out, and I'll never see them.
 
-[01:53:30] Caller 34:  
+[01:53:30] Caller 34 (Ben):  
 Okay.
 
 [01:53:30] Art Bell:  
 All right.
 
-[01:53:31] Caller 34:  
+[01:53:31] Caller 34 (Ben):  
 Okay. I have seen some crazy stuff out there, and and had weird feelings, but not like that other driver talked about. In my whole life, I've seen two UFOs. One was in San Diego, and and the other, many of them, was in New Mexico. And but what I called about is the cloning business. Yeah. That cloning has been around for a while. A friend of mine is in jail over over his clone. He he made a clone. He did. Yes, of
 
 [01:54:00] Art Bell:  
 Himself.
 
-[01:54:01] Caller 34:  
+[01:54:01] Caller 34 (Ben):  
 Of himself, but the personality of the clone took his bad side, and and the language was just terrible. Personal, the time
 
 [01:54:10] Art Bell:  
 Of this is working up to a very very old joke about pushing a clone down the steps. An obscene clone. Don't tell me that joke, and don't anybody send it to me anymore. I've got a thousand copies of it.
 
-[01:54:22] Caller 34:  
+[01:54:22] Caller 34 (Ben):  
 Okay, Art. I'm sorry about that. I enjoy your show, and I'm going to send you some info. I ran into an organization over 25 years ago.
 
 [01:54:32] Art Bell:  
 Yes.
 
-[01:54:33] Caller 34:  
+[01:54:33] Caller 34 (Ben):  
 I thought they were full of baloney. They said that their leader came from a spaceship, and I really I joined and found that out about six months later. What got me was the telepathy and mind reading and all of this stuff is what got me involved in the organization. But when they came out with that thing about him coming from some other planet, I sort of left them. But nowadays it may be true, and I'll send you some information on that.
 
 [01:55:05] Art Bell:  

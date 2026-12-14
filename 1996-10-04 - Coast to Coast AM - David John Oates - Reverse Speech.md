@@ -2089,19 +2089,19 @@ Oh, totally. It doesn't fit into any field currently known. It's a whole new ind
 [01:42:47] Art Bell:  
 Right, west of the Rockies, you're on the air with David John Oates. Hi.
 
-[01:42:51] Caller 1:  
+[01:42:51] Caller 1 (Kevin):  
 Yes, I'm. This is I'm Kevin from Phoenix. Hi, Kevin.
 
 [01:42:54] David John Oates:  
 Hi.
 
-[01:42:55] Caller 1:  
+[01:42:55] Caller 1 (Kevin):  
 And I've got a couple questions for you, Mr. Oates.
 
 [01:42:58] David John Oates:  
 Yes.
 
-[01:42:59] Caller 1:  
+[01:42:59] Caller 1 (Kevin):  
 And first, I was wondering how. Oh wait, how did this technology come about? And also, do you think that like someday you'll find them on radios, like you would like CD players and all?
 
 [01:43:11] David John Oates:  

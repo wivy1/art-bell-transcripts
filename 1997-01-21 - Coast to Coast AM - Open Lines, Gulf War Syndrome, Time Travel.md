@@ -2096,43 +2096,43 @@ Yeah, it was. I thought it was pretty good myself. But yeah, finally he's gonna 
 [01:24:58] Art Bell:  
 All right, thank you very much. I have seen a few very good movies lately that I will tell you about. A couple that I want you to see. First-time caller line, you're on the air.
 
-[01:25:09] Caller 31:  
+[01:25:09] Caller 31 (Doug):  
 Hi. Hey, how you doing this morning?
 
 [01:25:12] Art Bell:  
 Hey, I'm all right.
 
-[01:25:13] Caller 31:  
+[01:25:13] Caller 31 (Doug):  
 Ah, this is Doug, the earthquake man in Central Idaho.
 
 [01:25:16] Art Bell:  
 Yes, sir.
 
-[01:25:17] Caller 31:  
+[01:25:17] Caller 31 (Doug):  
 You wanted to know about two quakes in California?
 
 [01:25:19] Art Bell:  
 Yes.
 
-[01:25:20] Caller 31:  
+[01:25:20] Caller 31 (Doug):  
 The first one occurred at 11:17 Pacific Standard Time. It measured at 4.8. It was one mile northwest of Punta Gorda. The depth was 14.3 miles. The second event occurred at 12 a.m. Pacific Standard Time. It was a magnitude 4.3, located 16 miles west-northwest of Punta Gorda, with a depth of approximately 14.2 miles.
 
 [01:25:49] Art Bell:  
 So what do you think? A warm-up for something bigger, or just a little shake?
 
-[01:25:53] Caller 31:  
+[01:25:53] Caller 31 (Doug):  
 I don't know. In last week's earthquake that did on the radio, I thought that there might be some increased activity.
 
 [01:26:01] Art Bell:  
 And so there is. Do you predict more?
 
-[01:26:05] Caller 31:  
+[01:26:05] Caller 31 (Doug):  
 Excuse me?
 
 [01:26:05] Art Bell:  
 Do you predict more?
 
-[01:26:07] Caller 31:  
+[01:26:07] Caller 31 (Doug):  
 Oh, I don't make any predictions. I just report on them.
 
 [01:26:09] Art Bell:  

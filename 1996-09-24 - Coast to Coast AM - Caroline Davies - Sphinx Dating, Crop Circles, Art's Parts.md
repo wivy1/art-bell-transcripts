@@ -1172,7 +1172,7 @@ Well, there could be a lot of reasons that we don't understand. There are so man
 Yeah.
 
 [01:12:21] Art Bell:  
-Ahla Hogland, or you know, you could believe a lot of different things.
+Ahla Hoagland, or you know, you could believe a lot of different things.
 
 [01:12:25] Caller 19 (Kit):  
 Yeah, that's true. And
@@ -1645,7 +1645,7 @@ Well, if I may start, perhaps by when you earlier introduced me, I know we've on
 Okay.
 
 [01:27:15] Caroline Davies:  
-And but what did take me to Egypt before that was being part of a team of documentarians and scientists who who were redating the age of the Sphinx through geology. I was working with John West at that time, and we finally made a documentary and aired on NBC. Richard Hogland is someone else that you know we cross paths with, and I know you speak to him quite frequently.
+And but what did take me to Egypt before that was being part of a team of documentarians and scientists who who were redating the age of the Sphinx through geology. I was working with John West at that time, and we finally made a documentary and aired on NBC. Richard Hoagland is someone else that you know we cross paths with, and I know you speak to him quite frequently.
 
 [01:27:40] Art Bell:  
 When when did that documentary run on NBC?

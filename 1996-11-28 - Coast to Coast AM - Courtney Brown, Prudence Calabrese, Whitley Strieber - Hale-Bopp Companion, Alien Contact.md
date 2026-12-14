@@ -1795,7 +1795,7 @@ And you also have an email address.
 Yeah, Whitley at
 
 [02:48:34] Art Bell:  
-`streiber.com`. Whitley at `streiber.com`.
+`strieber.com`. Whitley at `strieber.com`.
 
 [02:48:37] Whitley Strieber:  
 Yeah.

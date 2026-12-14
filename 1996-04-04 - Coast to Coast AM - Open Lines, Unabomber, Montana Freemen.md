@@ -935,7 +935,7 @@ Sure, I think it's evolutionary. You know, we must evolve to adapt to keep up wi
 Okay, try this one out. Are are we evolving intellectually as quickly as science and technology is advancing? In other words, are we keeping up with science?
 
 [01:22:26] Caller 14 (Brett):  
-Some of us are. Sadly to say, probably the majority of us aren't. So I'm thinking, well, you know, the education system and things, public schools and things like that, aren't preparing our young folks for keeping up with how fast we are evolving. And I think there's some of us. I'm not saying me or you or you or anybody, but there are a few people that aren't keeping up with it. I think maybe some of the things that Hoglund and some of the other people NASA got going on, they need to keeping up with it. I downloaded your pictures from the internet about.
+Some of us are. Sadly to say, probably the majority of us aren't. So I'm thinking, well, you know, the education system and things, public schools and things like that, aren't preparing our young folks for keeping up with how fast we are evolving. And I think there's some of us. I'm not saying me or you or you or anybody, but there are a few people that aren't keeping up with it. I think maybe some of the things that Hoagland and some of the other people NASA got going on, they need to keeping up with it. I downloaded your pictures from the internet about.
 
 [01:23:02] Art Bell:  
 They are something, aren't they?

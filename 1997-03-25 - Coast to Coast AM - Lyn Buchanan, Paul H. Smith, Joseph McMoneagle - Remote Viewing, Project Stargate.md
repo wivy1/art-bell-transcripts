@@ -53,7 +53,7 @@ So practice. All right.
 Sure. Just
 
 [00:13:34] Joseph McMoneagle:  
-Practice. One of the things. This is Joe. I I wanted to add something, so that there's no confusion in the the listener's mind. When we were discussing, or when Paul and Lynn and I were explaining what it is we do, ERV, CRV, or whatever whatever you want to call it. Those are the the methodologies that each one of us uses to process the information, which may may be different. The thing I want to underscore is the fact that for any of those methodologies to be considered valid for remote viewing, they have to be done within the specified protocol, which is is different from the methodologies that are used.
+Practice. One of the things. This is Joe. I I wanted to add something, so that there's no confusion in the the listener's mind. When we were discussing, or when Paul and Lyn and I were explaining what it is we do, ERV, CRV, or whatever whatever you want to call it. Those are the the methodologies that each one of us uses to process the information, which may may be different. The thing I want to underscore is the fact that for any of those methodologies to be considered valid for remote viewing, they have to be done within the specified protocol, which is is different from the methodologies that are used.
 
 [00:14:12] Paul H. Smith:  
 Right. In fact, this is Paul again. You almost might make the analogy with different email programs. You can use Eudora, you can use Pegasus to download your email. They're just different ways of organizing the data, so to speak. But the email is the same, no matter you know the content is the same, no matter which particular program you use to sort it out with.

@@ -3563,7 +3563,7 @@ That wasn't my show.
 Yeah, I know. And you're going to have Terence's brother on. That's amazing.
 
 [03:22:22] Art Bell:  
-Yes, it is. And actually, Dennis McKenna, while Terence was more or less the let's eat this and see what happens. Side of drugs, his brother, Dennis McKenna, who is more into the science of drugs, and he was down in the Amazon with Terrence, and so he's got a lot he can tell us.
+Yes, it is. And actually, Dennis McKenna, while Terence was more or less the let's eat this and see what happens. Side of drugs, his brother, Dennis McKenna, who is more into the science of drugs, and he was down in the Amazon with Terence, and so he's got a lot he can tell us.
 
 [03:22:46] Caller 29:  
 Wow. Well, it's kind of like a left foot and a right foot there. Then

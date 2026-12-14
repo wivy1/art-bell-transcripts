@@ -1402,7 +1402,7 @@ Kay, bud, you take care. You sound good. Right,
 Take care. Yep. Terence, at last report, is holding his own. The treatments appear to have worked. Now, there's
 
 [02:10:59] Art Bell:  
-A big caution here with that kind of brain problem, with that kind of tumor, and that is that they frequently do grow back. But Terence is taking every step he can, and Terrence knows if he wants airtime, he can call me and get it at will. International line, you're on the air. Hi.
+A big caution here with that kind of brain problem, with that kind of tumor, and that is that they frequently do grow back. But Terence is taking every step he can, and Terence knows if he wants airtime, he can call me and get it at will. International line, you're on the air. Hi.
 
 [02:11:19] Caller 13 (Sammy):  
 Hi, Art. It's Sammy calling from Canada’s capital, Ottawa. Listening to you in 580 CFRA.

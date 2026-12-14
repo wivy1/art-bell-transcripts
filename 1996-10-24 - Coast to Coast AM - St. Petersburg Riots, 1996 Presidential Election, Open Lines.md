@@ -792,19 +792,19 @@ Right, he really won't tell me. I I pressed him pretty hard too, and I guess he 
 [00:44:09] Art Bell:  
 Hey, hey, hey! Open lines tonight. Tomorrow night, Richard C. Hoagland with a mystery. He won't tell me what he's going to talk about. We'll find out together tomorrow night. Well, all right. I'm still not clear about St. Petersburg. I've heard the news, but a lot of things are unclear to me. It is unclear to me why an officer would go in front of a car during a traffic stop. Shouldn't do that. Normally would not do that until the driver is out of the car. So I'm just not clear. Hi, Art. Really enjoy your show. I live in Clearwater, ten miles north of St. Pete. And from watching the local news, it would appear that during the traffic stop, the driver did something to make the policeman concerned for his safety. This occurrence is coming on the heels of a Tampa policeman being run over and critically injured during a traffic stop of a suspected two times murderer about a week and a half ago. Well, that would certainly account for higher tensions, but would not in any way affect the way this particular traffic stop or situation is looked at. It will be looked at on its own merit or not. However, I do have questions about why a cop would be in front of a stopped vehicle. I just-that's the part I don't get. Maybe that will become clear. East of the Rockies, you're on the air. Hello.
 
-[00:45:38] Caller 11:  
+[00:45:38] Caller 11 (Jeff):  
 Good morning, Art.
 
 [00:45:39] Art Bell:  
 Good morning.
 
-[00:45:40] Caller 11:  
+[00:45:40] Caller 11 (Jeff):  
 Say, I'm Jeff from Rochester, New York. Yes, I really enjoyed your monologue this morning.
 
 [00:45:49] Art Bell:  
 Thank you.
 
-[00:45:51] Caller 11:  
+[00:45:51] Caller 11 (Jeff):  
 One of my biggest fears that I have regarding St. Petersburg, the city of Rochester, and this is a northern city, is comprised of 78 percent. I could be off by a couple digits of minority. Okay. My wife and I are stuck with this house that we have here in a really nice part of the city. And if something like that was to happen here in Rochester, you know, I I I don't know what we would do. You know.
 
 [00:46:25] Unknown Speaker 9:  
@@ -813,7 +813,7 @@ Well,
 [00:46:26] Art Bell:  
 The same thing other people have done, sir. I was in Las Vegas when the riots occurred there in Los Angeles over Rodney King, and then they occurred very much so in Las Vegas as well. And what you do is try to put the community back together again, and look for calmer, calmer heads.
 
-[00:46:47] Caller 11:  
+[00:46:47] Caller 11 (Jeff):  
 Well, I have never seen race relations so low in my life since the mid and latter sixties than there are going on right now, and I see neither candidate addressing that issue.
 
 [00:47:02] Art Bell:  
@@ -2500,7 +2500,7 @@ Not too religious, so I wasn't sure what that was. I didn't think you kind
 Malachi Martin is a spokesman for the Vatican. Way inside the Vatican has advised several popes, and you should have listened to it, dear, because he said just about exactly what Ed Dames said.
 
 [02:04:01] Caller 35 (Sandy):  
-Wow. Now, is Hoglund? Is he the other remote viewer?
+Wow. Now, is Hoagland? Is he the other remote viewer?
 
 [02:04:07] Art Bell:  
 No. No, Richard Hoagland was an advisor to NASA. Worked for Walter Cronkite as his science advisor, and will be here tomorrow night.

@@ -29,7 +29,7 @@ Well, I'm in Ventura, KVEN.
 You know, I have been hearing this neat story about Ventura and KVEN.
 
 [00:13:37] Caller 1:  
-I'm the guy that put it out. I called your network, KOPEFM.
+I'm the guy that put it out. I called your network, KOPE FM.
 
 [00:13:40] Art Bell:  
 Really? Yeah. So they do a little miniature talk show in between during the breaks in my talk show. Is that right?
