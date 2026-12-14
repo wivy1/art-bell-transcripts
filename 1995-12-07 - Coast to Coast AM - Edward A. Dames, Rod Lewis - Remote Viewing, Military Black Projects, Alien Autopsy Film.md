@@ -1130,21 +1130,23 @@ And
 He explains the Tunguska event. And I, I, I have to tend to agree with his assessment that it was an impactor, an asteroid, or something comet.
 
 [01:50:31] Art Bell:  
-All right, let's let's try. All right, good. Let's try the phones and see where we go. East of the Rockies, you're on the air with Dr. Rod Lewis. Hello. No, you're not. First time caller line. You're on the air with Dr. First time callers. Area 702-727-1222. Would you please turn your radio off, number one? Okay, good. Tim, only your first name, and where are you calling from? I'm
+All right, let's let's try. All right, good. Let's try the phones and see where we go. East of the Rockies, you're on the air with Dr. Rod Lewis. Hello. No, you're not. First time caller line. You're on the air with Dr. First time callers. Area 702-727-1222. Would you please turn your radio off, number one? Okay, good. Tim, only your first name, and where are you calling from?
 
-[01:50:56] Caller 7:  
+[01:50:56] Caller 7 (Tim):  
+I'm
+
 Calling from Phoenix, Arizona.
 
 [01:50:58] Art Bell:  
 Phoenix. All right.
 
-[01:50:59] Caller 7:  
+[01:50:59] Caller 7 (Tim):  
 Yeah, I just wanted to talk to the doctor.
 
 [01:51:01] Art Bell:  
 Go ahead.
 
-[01:51:01] Caller 7:  
+[01:51:01] Caller 7 (Tim):  
 Yes, I just wanted to know what some of his qualifications were.
 
 [01:51:07] Art Bell:  

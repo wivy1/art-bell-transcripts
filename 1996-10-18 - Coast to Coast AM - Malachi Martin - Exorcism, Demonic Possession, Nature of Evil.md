@@ -1762,7 +1762,13 @@ The
 Bad one. But that's the price you pay, and art-you know-we're only here for a short time.
 
 [03:11:31] Art Bell:  
-It is true. It is true. All right, let's go back to the phones west of the Rockies. You're on the air with Doctor Malachi Martin. Hi, where are you, please? I'm in Fairbanks, Alaska. Fairbanks, Alaska. Yes, sir.
+It is true. It is true. All right, let's go back to the phones west of the Rockies. You're on the air with Doctor Malachi Martin. Hi, where are you, please?
+
+[03:11:38] Caller 5:  
+I'm in Fairbanks, Alaska.
+
+[03:11:40] Art Bell:  
+Fairbanks, Alaska. Yes, sir.
 
 [03:11:42] Caller 5:  
 What's on your

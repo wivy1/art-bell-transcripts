@@ -2488,9 +2488,11 @@ Galveston, all right.
 Sir, I wonder if the captain, if his life has ever been threatened.
 
 [01:54:59] Art Bell:  
-Oh, that's a good question. John, has your life ever been on the line? I mean, has anybody ever threatened to? No. No. No. I mean, hacking is dangerous, but it shouldn't be life-threatening. I agree. Yeah, all right. Wildcard Line, you're on the air with Captain Crunch. Where are you, please? Oh, yeah, I'm
+Oh, that's a good question. John, has your life ever been on the line? I mean, has anybody ever threatened to? No. No. No. I mean, hacking is dangerous, but it shouldn't be life-threatening. I agree. Yeah, all right. Wildcard Line, you're on the air with Captain Crunch. Where are you, please?
 
 [01:55:20] Caller 11:  
+Oh, yeah, I'm
+
 In San Francisco.
 
 [01:55:21] Art Bell:  
@@ -4245,15 +4247,17 @@ Yes, I agree, Captain. You see, the broadcast industry extensively uses ISDN and
 Different standard connection jacks and protocols and this and that. I know. I know. You got to come up with a standard, man.
 
 [02:49:37] Art Bell:  
-I think that they're doing it on purpose. It's you know, so you got to keep buying all this different peripheral crap that they sell. Yeah, I'm convinced of it. Wildcard line, you're on the air with Captain Crunch. Hello. Hey. Good morning. My name is
+I think that they're doing it on purpose. It's you know, so you got to keep buying all this different peripheral crap that they sell. Yeah, I'm convinced of it. Wildcard line, you're on the air with Captain Crunch. Hello. Hey. Good morning.
 
-[02:49:50] Caller 33:  
+[02:49:50] Caller 33 (Jerry):  
+My name is
+
 Jerry, and I'm in
 
-[02:49:51] Art Bell:  
+[02:49:51] Caller 33 (Jerry):  
 Colorado here, and I had a
 
-[02:49:52] Caller 33:  
+[02:49:52] Caller 33 (Jerry):  
 Couple of weird questions. There was a point in time when there used to be a bunch of rumors going around that you could transmit like codes and viruses and stuff to other people by talking on the phone. Now I'm I follow rumors a bunch of. Oh, I know it's not true. Right. but my curiosity is, what? How do rumors like that get national?
 
 [02:50:24] Art Bell:  
@@ -4278,7 +4282,10 @@ You know, I went to the gas station the other day, and from the time it took me 
 Hear
 
 [02:51:19] Caller 34:  
-You. I mean, yeah. Well, that's why I went to the Rainbow Gathering.
+You. I mean, yeah.
+
+[02:51:21] John Draper:  
+Well, that's why I went to the Rainbow Gathering.
 
 [02:51:24] Art Bell:  
 What? What? what was the Rainbow Gathering? And and caller, don't go away. Hold on.

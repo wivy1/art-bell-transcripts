@@ -1070,9 +1070,11 @@ Wayne Green?
 Yes, I know of him, and and we exchange our magazines, and I respect or not magazine, my books for his magazine and and his books, and and I respect his work a lot. I I think that we're all like pioneers, sometimes lonely, attempting to bring in a new paradigm. Because boy, do we ever need it. We need it for the earth, and as I said before, I you know I think Wayne's ideas are truly revolutionary, and a number of other people. The government, such as it is now, is not really helping us move into this new era. It needs vision and needs leadership, and we, at the very least, in terms of science and technology, need a free energy research and development laboratory.
 
 [01:30:46] Art Bell:  
-Well, we are truly rudderless in the in in the. What was it they had with Bush, President Bush, the vision thing? We we don't do the wild thing. It's 702-727-1295. Okay, first time caller line. You're on the air with Doctor O'Leary. Hello. How you doing? I'm doing fine. All right. Where are you? I'm calling
+Well, we are truly rudderless in the in in the. What was it they had with Bush, President Bush, the vision thing? We we don't do the wild thing. It's 702-727-1295. Okay, first time caller line. You're on the air with Doctor O'Leary. Hello. How you doing? I'm doing fine. All right. Where are you?
 
 [01:31:10] Caller 11:  
+I'm calling
+
 From Minneapolis. Okay. I talked to you a couple weeks back when we did those compass readings.
 
 [01:31:14] Art Bell:  
@@ -1094,9 +1096,11 @@ Could that, rather than being a space creature, be a genetically altered creatur
 That's a possibility. I certainly wouldn't eliminate that by any means. You know, we're really dealing with a very exotic phenomenon here, and obviously, if you start to get into the data, the the abduction data and so forth, you you come up with a very strong thread, common thread of genetic engineering that we as a species may have been genetically engineered. Now, this seems to violate our scientific, materialistic, and and religious worldviews, but it seems to make sense, and it could be consistent with our spiritual and scientific tradition if we just hypothesize that we have a soul, and that that soul is what's really important, and that we embody in these bodies, which are physically, just basically,
 
 [01:33:06] Art Bell:  
-Genetically engineered. West of the Rockies, you're on the air with Doctor O'Leary. Hello. Yes, I'd like
+Genetically engineered. West of the Rockies, you're on the air with Doctor O'Leary. Hello.
 
 [01:33:13] Caller 12:  
+Yes, I'd like
+
 To ask Doctor O'Leary if there's any connection with free energy and molecular nanotechnology. How are the two connected?
 
 [01:33:24] Art Bell:  
