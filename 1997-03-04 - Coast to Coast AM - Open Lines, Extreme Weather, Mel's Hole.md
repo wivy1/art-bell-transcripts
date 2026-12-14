@@ -1360,19 +1360,19 @@ That's the way life is, isn't it?
 [01:16:59] Art Bell:  
 Yes, it is. Thank you. In other words, it's just not a matter of changing those few little switches, you know, to create an opposite sex version of yourself, which is kind of disgusting anyway to think about. West of the Rockies, you're on the air.
 
-[01:17:15] Caller 22:  
+[01:17:15] Caller 22 (Tim):  
 Hi. Hi, Art. Hello, Tim in Denver. Hi, Tim. I've got an amusing little story for you.
 
 [01:17:20] Art Bell:  
 Amuse me.
 
-[01:17:22] Caller 22:  
+[01:17:22] Caller 22 (Tim):  
 Saturday night at our meeting, while we were gathering just before the meeting, we had about a probably a five to one mix of club members to actual patrons of the bookstore, and someone in the club kind of said loudly to some of the other members, " Does anyone have any information on Mel's Hole?" And about ten people turned and looked at him like he was out of his mind. Who had no idea what he was talking about. I see. So anyway, I wanted to call and salute you on your decision to have Mr. Alan Hale on your show. Yep. I think that's going to be great. Looking forward to it, sir.
 
 [01:18:01] Art Bell:  
 Well, we had quite a conversation, Tim. And look, this comet is too big and too important to let petty differences get in the way of an important discussion about it. I mean, this is going to be the most amazing sight that most most people in the world have seen in their lifetimes.
 
-[01:18:26] Caller 22:  
+[01:18:26] Caller 22 (Tim):  
 Well, we we're putting together a party to go out on an early morning here in the next couple weeks and view it. So I agree with you. I think it's very important.
 
 [01:18:35] Art Bell:  

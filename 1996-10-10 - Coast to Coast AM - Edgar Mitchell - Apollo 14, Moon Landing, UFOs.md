@@ -1148,10 +1148,10 @@ KCMO, Kansas, Missouri.
 Yes, sir.
 
 [01:32:53] Caller 3:  
-Yes, I need the spelling. I was diving for my pen. I couldn't find it. I finally found it. Cut Putoff or Putoff?
+Yes, I need the spelling. I was diving for my pen. I couldn't find it. I finally found it. Cut Puthoff or Puthoff?
 
 [01:33:02] Edgar Mitchell:  
-Putoff, oh, Doctor Putoff, P-U-T-H-O-W-F. Okay, all right. And
+Puthoff, oh, Doctor Puthoff, P-U-T-H-O-W-F. Okay, all right. And
 
 [01:33:09] Caller 3:  
 Also want to know, are you familiar with a man's paper back in ' 78? It was in a rag, a UFO rag called UFOs Are Real, I think was the name of the magazine, and he wrote a book called Magnetic Starrise.

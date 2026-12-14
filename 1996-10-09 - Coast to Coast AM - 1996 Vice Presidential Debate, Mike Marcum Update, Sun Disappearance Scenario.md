@@ -591,73 +591,73 @@ Well, I would have thought that the world is going to end
 [01:01:23] Art Bell:  
 Now. All right, so there you go. That's what I wanted. Thank you. There's the first rendering from LA, that the world was going to end, or was in the process of ending. Of course, everybody would turn on the radio, and I guess at that time of the morning I wouldn't be here. Well, East Coast at night, and I'd be saying, " Well, folks, the sun has not come up at this hour. We don't know why. We don't know what has happened. We're checking with the other side of the world to see if they have any sun, and I'd be trying to take international calls from the other side of the world. I suppose they would certainly report no sun either. I don't know where that would leave us. I'm just kind of wondering, you know, what people would conclude if it occurred. Wildcard line, you're on the air.
 
-[01:02:11] Caller 10:  
+[01:02:11] Caller 10 (Radio Free America):  
 Radio Free America.
 
 [01:02:13] Art Bell:  
 Well, hello there.
 
-[01:02:14] Caller 10:  
+[01:02:14] Caller 10 (Radio Free America):  
 Well, I've been.
 
 [01:02:15] Art Bell:  
 I've got a. I've got a request of you. If you have criticisms of me, I don't mind at all. But I would. I would rather that you bring them to me than airing them on other talk shows. All right. I listen to other talk shows, and I and I hear you, and and you know I do. Sure. And I consider that kind of, frankly, a cheap shot.
 
-[01:02:44] Caller 10:  
+[01:02:44] Caller 10 (Radio Free America):  
 You've taken your cheap shots too.
 
 [01:02:46] Art Bell:  
 But I take them to your face.
 
-[01:02:48] Caller 10:  
+[01:02:48] Caller 10 (Radio Free America):  
 No, you don't.
 
 [01:02:49] Art Bell:  
 Yes, I do.
 
-[01:02:50] Caller 10:  
+[01:02:50] Caller 10 (Radio Free America):  
 Let me go off, and then you take them for another. Look, you want to—
 
 [01:02:54] Art Bell:  
 You want to come after me, brother? Come after me. Don't come on here and give me kissy face when you're on here, and then go on some other talk show on another radio station.
 
-[01:03:02] Caller 10:  
+[01:03:02] Caller 10 (Radio Free America):  
 I don't somewhere kiss
 
 [01:03:03] Art Bell:  
 Your
 
-[01:03:03] Caller 10:  
+[01:03:03] Caller 10 (Radio Free America):  
 Face
 
 [01:03:04] Art Bell:  
 Or
 
-[01:03:05] Caller 10:  
+[01:03:05] Caller 10 (Radio Free America):  
 Something else. Well, yes you
 
 [01:03:06] Art Bell:  
 Do.
 
-[01:03:07] Caller 10:  
+[01:03:07] Caller 10 (Radio Free America):  
 No, I don't.
 
 [01:03:07] Art Bell:  
 You you don't say anything like you said on that other talk show about me to my face. So do you get my do you get
 
-[01:03:15] Caller 10:  
+[01:03:15] Caller 10 (Radio Free America):  
 My request? Like frankly, you you've taken a number of shots throughout the years at me, Art. You know when we've gotten off our conversation.
 
 [01:03:23] Art Bell:  
 The only time I talk about you is when you're here, or maybe immediately after a call. But it's with your presence, and I'm only asking you give me the same courtesy.
 
-[01:03:33] Caller 10:  
+[01:03:33] Caller 10 (Radio Free America):  
 Deal. Benedict Gingrich sold us out again. We should have known this was going to happen after the assault weapon ban, Art.
 
 [01:03:41] Art Bell:  
 I did know it was going to happen. I mean, I've been saying it right along.
 
-[01:03:44] Caller 10:  
+[01:03:44] Caller 10 (Radio Free America):  
 This is ridiculous. You know, he's the one to blame for that bill, and these people are getting serious. You well know that, and this this one party scam. If they're working in unison, and you know the guns are exactly like.
 
 [01:03:59] Unknown Speaker 18:  
@@ -666,52 +666,52 @@ Excuse me.
 [01:04:00] Art Bell:  
 Is there is there is there an echo in here? These are the things I said for the last hour and a half, and said last night, and I've been saying right along, and you've been seeing the differences. Not me. I'm the one who's seen the the parallels right along.
 
-[01:04:12] Caller 10:  
+[01:04:12] Caller 10 (Radio Free America):  
 Well, I saw what Dole would do. He's intentionally blowing the election.
 
 [01:04:17] Art Bell:  
 Oh.
 
-[01:04:17] Caller 10:  
+[01:04:17] Caller 10 (Radio Free America):  
 I mean,
 
 [01:04:18] Art Bell:  
 Come on, now now now now again. I'm hearing echoes.
 
-[01:04:22] Caller 10:  
+[01:04:22] Caller 10 (Radio Free America):  
 Well, you had said he's doing it intentional.
 
 [01:04:25] Art Bell:  
 I said one could make that accusation.
 
-[01:04:28] Caller 10:  
+[01:04:28] Caller 10 (Radio Free America):  
 Well, I'm saying he is. I mean, he's got more ammo to go after Clinton on, and he's not using any of his artillery. I mean, my God! I mean, at least Pat would have gone after him.
 
 [01:04:39] Art Bell:  
 Pat wasn't nominated.
 
-[01:04:40] Caller 10:  
+[01:04:40] Caller 10 (Radio Free America):  
 I know. You know, this is it's. We've got the top epsilon of the Republican Party in bed with the Democratic Party, and we are going to get filleted.
 
 [01:04:51] Art Bell:  
 Well, I'm sorry to have to repeat this, but I'm
 
-[01:04:55] Caller 10:  
+[01:04:55] Caller 10 (Radio Free America):  
 I've
 
 [01:04:56] Art Bell:  
 Been saying that right along, sir. Right along.
 
-[01:05:00] Caller 10:  
+[01:05:00] Caller 10 (Radio Free America):  
 Are you going to vote Libertarian or what?
 
 [01:05:03] Art Bell:  
 I'll be damned if I know. I'm right now politically. I'm out in the cold, adrift, and I frankly have been that way for quite a while. And if you've listened to me, you know that's true. So I've seen what's coming. I knew how it was going to end up, and I've been getting fried by people like you for a long time. And now you're on here singing the same song that I've been singing.
 
-[01:05:27] Caller 10:  
+[01:05:27] Caller 10 (Radio Free America):  
 So I'll
 
-[01:05:27] Caller 10:  
+[01:05:27] Caller 10 (Radio Free America):  
 Keep true to my word.
 
 [01:05:29] Art Bell:  

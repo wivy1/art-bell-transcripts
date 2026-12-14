@@ -862,13 +862,13 @@ Exactly.
 [01:29:51] Art Bell:  
 Pretty weird, pretty weird stuff. Nathan, you're on the air with David. Hi, Nathan on Skype. Going once, going twice, gone. Michael, Michael on Skype. We'll give you a try.
 
-[01:30:05] Caller 3:  
+[01:30:05] Caller 3 (Michael):  
 Roswell, Art. It's Michael from Virginia.
 
 [01:30:07] Art Bell:  
 Hi there,
 
-[01:30:09] Caller 3:  
+[01:30:09] Caller 3 (Michael):  
 David. You mentioned earlier in the show the difficulty you've had dealing with the U.S. Park Service and FOIA request. Have you contacted either your congressman or the Department of Interior's Inspector General for help in getting your FOIA request approved? Also, David, what's your personal theory for these disappearances? Thanks, Art, and hello to Belga.
 
 [01:30:29] Art Bell:  

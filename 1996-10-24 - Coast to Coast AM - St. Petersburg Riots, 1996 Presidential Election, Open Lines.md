@@ -60,37 +60,37 @@ All right then. Thanks a lot.
 [00:18:38] Art Bell:  
 All right. Thank you. Shortly soon. Shortly soon. Maybe next week, depending on political events, we'll see. Backward speech. You see, it is of the person, of their particular thoughts, and therefore, substituting somebody else who would read somebody else's words just wouldn't get it. West of the Rockies, you're on the air.
 
-[00:19:04] Caller 2:  
+[00:19:04] Caller 2 (Tim):  
 Good morning, Art. Hello. Tim in Denver, Cow Country. Hi,
 
 [00:19:07] Art Bell:  
 Tim.
 
-[00:19:07] Caller 2:  
+[00:19:07] Caller 2 (Tim):  
 I just wanted to mention in today's edition of the Rocky Mountain News, the newspaper, page fifty-two, E. There's a little write-up that mentions you. I'd like to fax it to you, but I've forgotten your fax number. I don't have it with me.
 
 [00:19:20] Art Bell:  
 Well, okay.
 
-[00:19:22] Caller 2:  
+[00:19:22] Caller 2 (Tim):  
 Okay.
 
 [00:19:22] Art Bell:  
 Do you want it? It's area code seven zero two.
 
-[00:19:26] Caller 2:  
+[00:19:26] Caller 2 (Tim):  
 Got that part?
 
 [00:19:28] Art Bell:  
 Oh, good. Seven two seven. eight four, nine nine. Great. And what pray tell does it say?
 
-[00:19:37] Caller 2:  
+[00:19:37] Caller 2 (Tim):  
 Well, I'll just send it to you, and you can read it. How's that?
 
 [00:19:41] Art Bell:  
 Is it unkind?
 
-[00:19:42] Caller 2:  
+[00:19:42] Caller 2 (Tim):  
 No, huh?
 
 [00:19:43] Unknown Speaker 2:  
@@ -99,67 +99,67 @@ Well,
 [00:19:44] Art Bell:  
 Tell me what it says then.
 
-[00:19:45] Caller 2:  
+[00:19:45] Caller 2 (Tim):  
 Well, I'll let you read it for yourself. All
 
 [00:19:48] Art Bell:  
 Right. If you have if you have a choice on your fax machine, make sure you put it on light, because newspaper stories a lot of times don't come out too well.
 
-[00:19:56] Caller 2:  
+[00:19:56] Caller 2 (Tim):  
 Right. I usually darken it up before I send it out.
 
 [00:19:59] Art Bell:  
 I see.
 
-[00:20:00] Caller 2:  
+[00:20:00] Caller 2 (Tim):  
 So I was going to do that for you, but curiosity's up over tomorrow night's show. All
 
 [00:20:06] Art Bell:  
 Right. Tell me about it. I don't even know. I mean, can you imagine Richard's comment to me? I ask him what it's about, and he kind of hems and haws, and really doesn't want to tell me, and and and so I said, " Come on, Richard, I got to know what it's about." He said, " Well, then you'll ask good questions."
 
-[00:20:21] Caller 2:  
+[00:20:21] Caller 2 (Tim):  
 But aren't you always asking good questions? That's one of the reasons we like to listen to you.
 
 [00:20:25] Art Bell:  
 You're always
 
-[00:20:26] Caller 2:  
+[00:20:26] Caller 2 (Tim):  
 Asking the questions that we're thinking that we would
 
 [00:20:28] Art Bell:  
 Like to
 
-[00:20:29] Caller 2:  
+[00:20:29] Caller 2 (Tim):  
 Ask ourselves.
 
 [00:20:30] Art Bell:  
 I hope so.
 
-[00:20:31] Caller 2:  
+[00:20:31] Caller 2 (Tim):  
 Okay, have a good
 
 [00:20:32] Art Bell:  
 Night. Hey, wait! One last thing, Tim. Sure. The Pope getting next to evolution here. What do you think about it's kind of surprising, isn't
 
-[00:20:41] Caller 2:  
+[00:20:41] Caller 2 (Tim):  
 It? It is very surprising. I wish it would have happened before Malachi Martin was on. That would have been a great. You're
 
 [00:20:49] Art Bell:  
 Absolutely right, and I would love to ask Malachi.
 
-[00:20:52] Caller 2:  
+[00:20:52] Caller 2 (Tim):  
 But it is it is something that would take an ordinary individual right back. That well,
 
 [00:20:57] Art Bell:  
 You know what? I didn't even bring it up with Malachi. I mean, here he is, a Catholic priest, and you would think normally you could-I guess you could ask a question like that-but you would certainly presume the answer would be, " Oh, Art, how can you ask somebody like me a question like that?" But maybe the answer's changed officially now. That's incredible. All
 
-[00:21:18] Caller 2:  
+[00:21:18] Caller 2 (Tim):  
 Right, thanks,
 
 [00:21:18] Art Bell:  
 Thanks, my friend.
 
-[00:21:19] Caller 2:  
+[00:21:19] Caller 2 (Tim):  
 I'll look forward to it. Okay,
 
 [00:21:20] Art Bell:  
@@ -2832,67 +2832,67 @@ Yeah. about this riot in St. Pete, I'm not a racist or anything like that. I liv
 [02:20:04] Art Bell:  
 All right, sir. I I appreciate your call. Thank you. We'll hold it there. I think right now, based on what I've read, I see both sides of this. and I'll tell you something. There is racism; it's real. And if I had been there and I had seen this, maybe I would have rioted. To the casual observer, if this came down the way it reads, it looked like this man who had his hands in the air was assassinated. I'm sure it looked that way. In fact, I also understand why the cop shot. What the only part of this I don't understand is what the cop was doing in front of the car. When you do a traffic stop, there's a certain protocol you follow, and as far as I know, it does not include going into the front of the car before the person is out. So I'm reserving judgment on all of this. On the other hand, for whatever reason, if the cop was in front of the car and he thought that guy was trying to run him over, that is attempted murder, and he is justified in drawing his gun and shooting, using fatal force against fatal force. So I see both sides of this. Frankly, it never justifies the wider rioting. That is to say, the let's go join the crowd and get a free color TV or whatever. But so far as I read this situation, I understand both sides. Wildcard line, you're on the air.
 
-[02:21:51] Caller 41:  
+[02:21:51] Caller 41 (Jack):  
 Good evening, Art.
 
 [02:21:52] Art Bell:  
 Hi,
 
-[02:21:53] Caller 41:  
+[02:21:53] Caller 41 (Jack):  
 Jack here. Another libertarian who's not going to let you off the hook.
 
 [02:21:56] Art Bell:  
 Well, sir, my my life is not dependent on whether or not you let me off the hook. I'm
 
-[02:22:02] Caller 41:  
+[02:22:02] Art Bell:  
 Going to
 
 [02:22:02] Art Bell:  
 Do what my conscience dictates, as I'm sure you are.
 
-[02:22:06] Caller 41:  
+[02:22:06] Caller 41 (Jack):  
 Well, I'll tell you what. I don't believe that white collar criminals should get off the hook and should be without jail. And I oh me either. Okay, and I don't believe in everything that the Libertarian Party dictates. But get over your hang up on drugs. Get over your hang up on on immigrants.
 
 [02:22:26] Art Bell:  
 Ah, sir. it's gonna. Don't tell me what to do.
 
-[02:22:30] Caller 41:  
+[02:22:30] Caller 41 (Jack):  
 I'm not trying to.
 
 [02:22:31] Art Bell:  
 Well, yes, you are.
 
-[02:22:32] Caller 41:  
+[02:22:32] Caller 41 (Jack):  
 All right.
 
 [02:22:33] Art Bell:  
 The
 
-[02:22:34] Caller 41:  
+[02:22:34] Caller 41 (Jack):  
 Libertarian Party stands for freedom. It stands for liberty.
 
 [02:22:38] Art Bell:  
 Okay.
 
-[02:22:39] Caller 41:  
+[02:22:39] Caller 41 (Jack):  
 Well, in
 
 [02:22:40] Art Bell:  
 That case, you can be proud and happy when you go and vote
 
-[02:22:43] Caller 41:  
+[02:22:43] Caller 41 (Jack):  
 For it. Oh, Walter Brown for president, dude!
 
 [02:22:50] Art Bell:  
 Thanks for the call.
 
-[02:22:50] Caller 41:  
+[02:22:50] Caller 41 (Jack):  
 We're the wave of the future.
 
 [02:22:52] Art Bell:  
 Okay.
 
-[02:22:53] Caller 41:  
+[02:22:53] Caller 41 (Jack):  
 Bye
 
 [02:22:53] Unknown Speaker 25:  

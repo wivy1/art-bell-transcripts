@@ -3782,11 +3782,17 @@ Where are you?
 [02:34:55] Caller 27 (Dave):  
 I'm in the Royal Kong Valley. My
 
-[02:34:57] Art Bell:  
+[02:34:57] Caller 27 (Dave):  
 Name's
 
 [02:34:58] Caller 27 (Dave):  
-Dave. Hi, Dave. Yeah, I've been trying to to get on Herb Bell's web page from American Online.
+Dave.
+
+[02:34:59] Art Bell:  
+Hi, Dave.
+
+[02:35:00] Caller 27 (Dave):  
+Yeah, I've been trying to to get on Herb Bell's web page from American Online.
 
 [02:35:06] Art Bell:  
 Yes.

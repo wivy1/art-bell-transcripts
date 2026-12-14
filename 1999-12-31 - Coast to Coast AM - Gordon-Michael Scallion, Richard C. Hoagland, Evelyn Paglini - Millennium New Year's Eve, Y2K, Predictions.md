@@ -3925,37 +3925,37 @@ You know what I wanted to ask him was what he thought would happen if they actua
 [04:42:47] Art Bell:  
 Trying the machine would turn on.
 
-[04:42:48] Unknown Speaker 29:  
+[04:42:48] Caller 35:  
 Yeah. What was it that Danyan said? Something about changing the Earth's magnetic field.
 
 [04:42:54] Art Bell:  
 You mean Gordon?
 
-[04:42:56] Unknown Speaker 70:  
+[04:42:56] Caller 35:  
 No,
 
-[04:42:56] Unknown Speaker 29:  
+[04:42:56] Caller 35:  
 You remember Danyan? Last time he was on, he
 
-[04:42:58] Gordon-Michael Scallion:  
+[04:42:58] Caller 35:  
 Talked about that.
 
 [04:42:59] Art Bell:  
 Yes. Well, a lot of people are talking about that. Oh, yes. That there is a magnetic shift imminent. There's one that's going to occur. And by the way, what Gordon had to say earlier tonight resonated with what Ed Dames has been saying now for about a year and a half with regard to the sun. It was really close.
 
-[04:43:19] Unknown Speaker 29:  
+[04:43:19] Caller 35:  
 We know they're all. Everybody sounded alike. That's what's starting to get scary. Oh,
 
 [04:43:22] Art Bell:  
 You know what scared me more than anything else?
 
-[04:43:24] Unknown Speaker 29:  
+[04:43:24] Caller 35:  
 What?
 
 [04:43:25] Art Bell:  
 You getting all those songs right?
 
-[04:43:26] Unknown Speaker 29:  
+[04:43:26] Caller 35:  
 Well, I'm 43, and you shouldn't have got me on that one. I should have known the Herman version. Hey, you have a happy New Year,
 
 [04:43:33] Art Bell:  
@@ -5305,7 +5305,7 @@ Well, this absolutely marks my longest show. It's going to be an eight-hour show
 [05:59:03] Unknown Speaker 87:  
 I know your daddies are so petty.
 
-[05:59:05] Unknown Speaker 88:  
+[05:59:05] Art Bell:  
 I know that. And I'm going to take a
 
 [05:59:07] Art Bell:  

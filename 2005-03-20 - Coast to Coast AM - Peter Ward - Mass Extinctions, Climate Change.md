@@ -205,370 +205,370 @@ Hi, is this Art?
 [00:29:54] Art Bell:  
 It is Art, and you are on the air.
 
-[00:29:57] Caller 6:  
+[00:29:57] Caller 5:  
 Thank you, sir. Pleasure to be speaking with you. I'm a first-time caller, recent listener as well.
 
 [00:30:02] Art Bell:  
 Yes, sir.
 
-[00:30:02] Caller 6:  
+[00:30:02] Caller 5:  
 And I wanted to comment on the the Schiavo case.
 
 [00:30:06] Art Bell:  
 Yes, sir.
 
-[00:30:07] Caller 6:  
+[00:30:07] Caller 5:  
 I agree with your last caller. I believe that the the government, as well as members of Congress, have no say in our in our right to
 
 [00:30:19] Art Bell:  
 Live. Okay, let's back up just a little bit. With respect to the decisions made by multiple courts in Florida, do you agree with those decisions?
 
-[00:30:30] Caller 6:  
+[00:30:30] Caller 5:  
 As far as
 
 [00:30:33] Art Bell:  
 Taking the the feeding tube away, you agree with that?
 
-[00:30:36] Caller 6:  
+[00:30:36] Caller 5:  
 Yes, I don't believe it's punishment. I believe that the you know it's already gone to the the courts down there in Florida, and I believe that they web.
 
 [00:30:47] Art Bell:  
 Yeah, I know, but that isn't what I was asking. I was asking if you agreed with the court's decision that the feeding tube should come out. Why? Why do you feel that?
 
-[00:30:56] Caller 6:  
+[00:30:56] Caller 5:  
 Well, because I mean, it is their decision. It is up to you know the members of the family, which there is a dispute there, as we all know, is reason the the courts have decided to take it over.
 
 [00:31:09] Art Bell:  
 Yeah, but why? Why? Why not just make it simple and say either we have a signed document from Terri for what to do in a case like this, or if we don't have a signed document, then why should you take anybody else's word for it? Ever
 
-[00:31:25] Caller 6:  
+[00:31:25] Caller 5:  
 Exactly the the problem with that is no no one no one plans their life unless you have a will, and you are you know financially well off. So that's
 
 [00:31:36] Art Bell:  
 Not true. No, no, no, no, not true, sir. I'm talking about what to do. Let's say that you get into an automobile wreck tomorrow, and you're a vegetable. Okay,
 
-[00:31:47] Caller 6:  
+[00:31:47] Caller 5:  
 I would not
 
 [00:31:48] Art Bell:  
 Want to. If you you could have very easily left a little document saying, like I did a few minutes ago, if I become a vegetable, sayonara, and then there there will be no fight in the courts. So you could leave that document. You don't have to be a moneyed person to do that.
 
-[00:32:04] Caller 6:  
+[00:32:04] Caller 5:  
 Right. That that is true. But as far as you know, I don't think people plan ahead that that far. But that's not the point. My my my point basically was that the we need to stand up to our government because this is it is it is turning to all of our rights are being taken as we as you know about the the gun control well.
 
 [00:32:24] Art Bell:  
 Well, look, and then here's one more thing, sir. Whether you like it or not, Congress does have a right to pass a law, a specific law aimed at even just one person, like it is in this case. I mean, they they do have that right.
 
-[00:32:41] Caller 6:  
+[00:32:41] Caller 5:  
 Right.
 
 [00:32:42] Art Bell:  
 So you know, everything's proceeding legally. I think, don't you?
 
-[00:32:47] Caller 6:  
+[00:32:47] Caller 5:  
 Yeah, exactly. I think it's gone too far, really. I think it it it should be you know my my sympathy is with the family members going through this because I know that they
 
 [00:32:58] Art Bell:  
 Well that would depend on which family member you're talking about, right? Whether you're talking about mom and dad, or you're talking about the ex-husband.
 
-[00:33:06] Caller 6:  
+[00:33:06] Caller 5:  
 The husband is
 
 [00:33:07] Art Bell:  
 The
 
-[00:33:07] Caller 6:  
+[00:33:07] Caller 5:  
 Husband.
 
 [00:33:08] Art Bell:  
 Yeah, I mean, which family member are you talking about?
 
-[00:33:11] Caller 6:  
+[00:33:11] Caller 5:  
 I'm, the closest. Her, her, her parents, but as well as her, her husband.
 
 [00:33:17] Art Bell:  
 Well, her parents want to keep her alive, sir.
 
-[00:33:18] Caller 6:  
+[00:33:18] Caller 5:  
 Exactly, I know that.
 
 [00:33:20] Art Bell:  
 Oh, you missed that. Oh, yes. Well, then get it now. Her parents want her kept alive. I guess your argument would have been, well, the husband is is closer legally. West of the Rockies, you're on the air. Hi.
 
-[00:33:34] Caller 7 (Paul):  
+[00:33:34] Caller 6 (Paul):  
 Are you talking to me, Paul?
 
 [00:33:36] Art Bell:  
 Paul. Yes, I am
 
-[00:33:37] Caller 7 (Paul):  
+[00:33:37] Caller 6 (Paul):  
 Talking. Okay. Yeah, I was listening to the the news earlier this evening, and they played a clip of. Mike Schiavo, I always think his name is.
 
 [00:33:47] Art Bell:  
 Yes,
 
-[00:33:48] Caller 7 (Paul):  
+[00:33:48] Caller 6 (Paul):  
 And he said, " I don't think my wife would want to live this way."
 
 [00:33:53] Art Bell:  
 I
 
-[00:33:53] Caller 7 (Paul):  
+[00:33:53] Caller 6 (Paul):  
 Don't. He didn't say she told me she didn't want to live this way. He said, " I don't think," and because of the because of that, he's just disqualified himself from making that judgment for her.
 
 [00:34:04] Art Bell:  
 In my opinion, I'm not sure he ought to be qualified in either case. I mean, that means we have to take his word for it, right?
 
-[00:34:11] Caller 7 (Paul):  
+[00:34:11] Caller 6 (Paul):  
 Right.
 
 [00:34:12] Art Bell:  
 And he might be telling the absolute honest God's truth, but then again, he might not. And so...
 
-[00:34:19] Caller 7 (Paul):  
+[00:34:19] Caller 6 (Paul):  
 Well...
 
 [00:34:19] Art Bell:  
 I want a signed document. See, this is life we're talking about. So...
 
-[00:34:22] Caller 7 (Paul):  
+[00:34:22] Caller 6 (Paul):  
 Right. Well, the thing is, if he came forward and had said she told me that she didn't want to live under these circumstances, I'd have a lot easier time with that.
 
 [00:34:31] Art Bell:  
 I I wouldn't.
 
-[00:34:32] Caller 7 (Paul):  
+[00:34:32] Caller 6 (Paul):  
 But under the circumstances where he's just saying, I don't think she would want to live like this. Then I don't really believe that he necessarily has her best interest at heart.
 
 [00:34:42] Art Bell:  
 All right. Well, that that may or may not be. I don't know. I think we should simplify the whole matter, and people leave statements. They leave. You do it. You ought to do it now. I mean, what's to stop you? You just type out a little document, get it witnessed, whatever. Go to a lawyer, I suppose. Do what you have to do, so you know it's legal, and then there'll be no such dispute should you get into that condition, right? Wild card line. You're on the okay, Jeff. We're only allowed to put last names on the air, first names on the air. So I excised your last name. If you would start again, Jeff.
 
-[00:35:23] Caller 8 (Jeff):  
+[00:35:23] Caller 7 (Jeff):  
 Yeah, I'm out of Joplin, Missouri, and I'm going to take us off a different way, Art. Have you heard anything about Robert Cook? Has he got any progress on that thrust motor?
 
 [00:35:38] Art Bell:  
 No news to report.
 
-[00:35:41] Caller 8 (Jeff):  
+[00:35:41] Caller 7 (Jeff):  
 Oh, well, I was thinking about building a toy and sending it your way.
 
 [00:35:47] Art Bell:  
 Building a not just any toy, but an overunity toy, right?
 
-[00:35:53] Caller 8 (Jeff):  
+[00:35:53] Caller 7 (Jeff):  
 The one, yeah.
 
 [00:35:54] Art Bell:  
 I hope I hope it comes wobbling into my door.
 
-[00:35:59] Caller 8 (Jeff):  
+[00:35:59] Caller 7 (Jeff):  
 It's a very simple thing to build. It's a most people could do it. After you see it, you're going to be kind of surprised.
 
 [00:36:06] Art Bell:  
 All right. Well, I'm easy. Send it my way. I'll I'll get to the rooftops. Use the mic. Shout to the world. Hallelujah, world! It's here. Free energy. So get me that toy.
 
-[00:36:17] Caller 8 (Jeff):  
+[00:36:17] Caller 7 (Jeff):  
 I know we could do the electricity part on it. That's for sure.
 
 [00:36:20] Art Bell:  
 All right. Well, I'll look for it to arrive. Talk is cheap. Toys through the door. Not. That's been my challenge to the overunity people forever, and it remains so. Get me that toy. Demonstrate overunity to me, and I'll get behind you, and I'll shout from the rooftops. East of the Rockies, you are on the air. Hello.
 
-[00:36:41] Caller 9 (Joe):  
+[00:36:41] Caller 8 (Joe):  
 Hello. How are you?
 
 [00:36:42] Art Bell:  
 Pretty well, sir.
 
-[00:36:43] Caller 9 (Joe):  
+[00:36:43] Caller 8 (Joe):  
 Good. I'm from Boston,
 
-[00:36:44] Caller 10:  
+[00:36:44] Caller 8 (Joe):  
 And
 
-[00:36:45] Caller 9 (Joe):  
+[00:36:45] Caller 8 (Joe):  
 My name is Joe.
 
 [00:36:46] Art Bell:  
 Okay, Joe, extinguish your radio totally.
 
-[00:36:48] Caller 10:  
+[00:36:48] Caller 8 (Joe):  
 Got
 
-[00:36:48] Caller 9 (Joe):  
+[00:36:48] Caller 8 (Joe):  
 It out.
 
 [00:36:49] Art Bell:  
 And proceed. Let
 
-[00:36:50] Caller 9 (Joe):  
+[00:36:50] Caller 8 (Joe):  
 Me get the other one out. I got two
 
 [00:36:52] Art Bell:  
 On. Oh, jeez.
 
-[00:36:53] Caller 9 (Joe):  
+[00:36:53] Caller 8 (Joe):  
 That's ' cause one
 
-[00:36:54] Caller 10:  
+[00:36:54] Caller 8 (Joe):  
 Is
 
-[00:36:54] Caller 9 (Joe):  
+[00:36:54] Caller 8 (Joe):  
 The pilot.
 
 [00:36:55] Art Bell:  
 All right.
 
-[00:36:56] Caller 9 (Joe):  
+[00:36:56] Caller 8 (Joe):  
 This is gonna die now.
 
 [00:36:57] Art Bell:  
 Okay. Off, off, Joe. There we go. Off. Okay, go ahead. All right. Okay, go.
 
-[00:37:05] Caller 9 (Joe):  
+[00:37:05] Caller 8 (Joe):  
 Hello.
 
 [00:37:06] Art Bell:  
 Yes, go.
 
-[00:37:07] Caller 9 (Joe):  
+[00:37:07] Caller 8 (Joe):  
 Hello.
 
 [00:37:08] Art Bell:  
 There's no screener, buddy. You're on the air. I'm on the air. Yes. Yes.
 
-[00:37:12] Caller 9 (Joe):  
+[00:37:12] Caller 8 (Joe):  
 Okay. Ah, how are you?
 
 [00:37:13] Art Bell:  
 Quite well. Thank you.
 
-[00:37:13] Caller 9 (Joe):  
+[00:37:13] Caller 8 (Joe):  
 Good. I first time I've spoken to you. Just very quickly, I love your program.
 
 [00:37:19] Art Bell:  
 Thank you.
 
-[00:37:20] Caller 9 (Joe):  
+[00:37:20] Caller 8 (Joe):  
 And what I like most is not just your knowledge, but your insatiable curiosity, which panders night owls like me. Having said that on the case with Terri.
 
 [00:37:30] Art Bell:  
 Yes,
 
-[00:37:31] Caller 9 (Joe):  
+[00:37:31] Caller 8 (Joe):  
 I was rather perplexed by it, but I guess I would allow the feeding tube to remain. The second thing, for sure, I'm 60, and I got one of those forms for the living will.
 
 [00:37:46] Art Bell:  
 Yes,
 
-[00:37:46] Caller 9 (Joe):  
+[00:37:46] Caller 8 (Joe):  
 You're going to see a lot of people running out doing their living will.
 
 [00:37:49] Art Bell:  
 Well, then this will have done a very good thing.
 
-[00:37:51] Caller 9 (Joe):  
+[00:37:51] Caller 8 (Joe):  
 Well, there's some members of my family that I don't want to touch me.
 
 [00:37:55] Art Bell:  
 I understand that.
 
-[00:37:57] Caller 9 (Joe):  
+[00:37:57] Caller 8 (Joe):  
 Yeah. And the third aspect, of course, is that I don't think you know I'm not necessarily opposed to Congress intervening as they do have, but I don't believe under another political climate, without the religious right influencing the political conservatives, it probably would have been brought up. That's the only sort of critique. Otherwise,
 
 [00:38:18] Art Bell:  
 Well, you're absolutely right. But I mean, it's right that they get behind it. They they preach it. It's time they practiced it.
 
-[00:38:25] Caller 9 (Joe):  
+[00:38:25] Caller 8 (Joe):  
 Yeah, and they got to enlarge on this thing and really take a hard look. You know, I mean, this is just one case, and you know, there's subtle distinctions in different cases. Somebody beyond the bioethicists and a few judges, maybe we all have to take a very hard look and see what we can formulate and how we can help each other when we're about to die as well as live.
 
 [00:38:46] Art Bell:  
 That's right. All right, sir. Thank you very much. And with regard to my earlier declaration, those who insist that I'm already vegetative don't count. West of the Rockies, you're on the air. Hello.
 
-[00:39:00] Caller 11:  
+[00:39:00] Caller 9:  
 Hi.
 
 [00:39:01] Art Bell:  
 Hi.
 
-[00:39:03] Caller 11:  
+[00:39:03] Caller 9:  
 I wanted to talk about the Terri Schiavo case.
 
 [00:39:05] Art Bell:  
 Rock, let's rock. Okay.
 
-[00:39:07] Caller 11:  
+[00:39:07] Caller 9:  
 You know what I'm concerned about is the fact that people like Terri, even if they get to sign that living will that says I don't want to be kept alive,
 
 [00:39:19] Art Bell:  
 Yes,
 
-[00:39:20] Caller 11:  
+[00:39:20] Caller 9:  
 They have no control over how they're killed. And I was thinking, even if she had signed something, and they were just going to take away her feeding tube and not give her any water,
 
 [00:39:33] Art Bell:  
 Mm-hmm.
 
-[00:39:34] Caller 11:  
+[00:39:34] Caller 9:  
 That is a very terrible way to die.
 
 [00:39:36] Art Bell:  
 No, it's not.
 
-[00:39:38] Caller 11:  
+[00:39:38] Caller 9:  
 I went on a fast for 18 days.
 
 [00:39:41] Art Bell:  
 It may be a terrible way for a conscious person to die...
 
-[00:39:42] Caller 11:  
+[00:39:42] Caller 9:  
 And it was... It was...
 
 [00:39:44] Art Bell:  
 But...
 
-[00:39:45] Caller 11:  
+[00:39:45] Caller 9:  
 I had water to drink, but no food, and the the water aspect. When I ever I failed to drink water, there was great suffering that started to happen. Lots of physical pain,
 
 [00:39:58] Art Bell:  
 Yeah,
 
-[00:39:59] Caller 11:  
+[00:39:59] Caller 9:  
 Headache, and it's a terrible, terrible way. And
 
 [00:40:03] Art Bell:  
 I've heard doctors say otherwise.
 
-[00:40:06] Caller 11:  
+[00:40:06] Caller 9:  
 Yeah, if people have the right to say I want to be allowed to die, they should have the also have the right to say how I want to die.
 
 [00:40:15] Art Bell:  
 Okay, I I agree with you. I agree.
 
-[00:40:17] Caller 11:  
+[00:40:17] Caller 9:  
 Yeah, we should have the right to be euthanized in a
 
 [00:40:21] Art Bell:  
 I agree.
 
-[00:40:21] Caller 11:  
+[00:40:21] Caller 9:  
 Humanistic way, the way we do with small animals.
 
 [00:40:25] Art Bell:  
 Right, big syringe full of morphine. Good night. Whatever you know, sure. I think I agree with that. We have the right to dictate how it goes. There's way too much suffering that goes on. I think I disagree with the young lady in terms of, you know, doctors have said that slow that starvation like that is not as bad as it sounds. Perhaps for a fully conscious person it would be horrible, but for somebody already essentially out, they do say she's in a vegetative state. I, you know, that's arguable, I guess, but I don't think it's that horrible. But personally, I agree with the young lady. I mean, why not dictate the way you're going to go? If if you're going to dictate that you don't want to stay in that condition, then one quick shot, whatever. Maybe that's a better way. This way, I don't know. It's easier for everybody, right? If they simply remove the feeding tube, then nobody has to take a positive action. Nobody has to fill a syringe with something and actually step forward and do it. So maybe it makes it easier. Instead of giving something, you simply take something a little extra away, and that ends life. Some world. First time caller line. You're on the air. Hi. Hello. Going once. Going twice. Go on. Wild card line. You're on the air. Hi.
 
-[00:41:50] Caller 12:  
+[00:41:50] Caller 10:  
 Hi, Art. Let's go to Mars.
 
 [00:41:51] Art Bell:  
 Yeah, I'm all for that.
 
-[00:41:53] Caller 12:  
+[00:41:53] Caller 10:  
 Yeah. National Public Radio reported on the Spirit Rover resurrection, and they quoted a quote from Steve Squyres, the Cornell graduate who's supposed to be an explorer. This is the exact quote. Frankly, it doesn't matter to me. Our vehicle's been to the car wash and it's clean now. Whatever, what it was that did it is inconsequential compared to the fact that we now have a clean rover. How about that?
 
 [00:42:16] Art Bell:  
 How about that?
 
-[00:42:17] Caller 12:  
+[00:42:17] Caller 10:  
 Yeah, that was on National Public Radio. Oh, I ran into Bob Dean at the Laughlin UFO Congress a couple weeks ago. He'd love to debate Richard C. Hoagland on past and present life on Mars. Wouldn't that be fun making Richard Hoagland a conservative?
 
 [00:42:33] Art Bell:  
@@ -1993,37 +1993,37 @@ Yeah, oil sand takes a lot of energy to get it out. That's the problem. Is it be
 [02:15:07] Art Bell:  
 Hmm. All right, let's go to the phones and see what love awaits us there. First time caller line, you're on the air with Peter Ward. Good morning.
 
-[02:15:14] Caller 13 (Alan):  
+[02:15:14] Caller 11 (Alan):  
 Hello, am I on?
 
 [02:15:15] Art Bell:  
 Oh, you are? Yes.
 
-[02:15:16] Caller 13 (Alan):  
+[02:15:16] Caller 11 (Alan):  
 This is Alan. I'm calling from Dallas. Yes, Alif.
 
 [02:15:19] Art Bell:  
 Oh, Cliff, of course.
 
-[02:15:21] Caller 13 (Alan):  
+[02:15:21] Caller 11 (Alan):  
 Yes, I was wondering if you guys know what the profits were for ExxonMobil in 2004. Have you heard about that?
 
 [02:15:28] Art Bell:  
 I'd like to hear it.
 
-[02:15:29] Caller 13 (Alan):  
+[02:15:29] Caller 11 (Alan):  
 348 billion.
 
 [02:15:31] Art Bell:  
 Wow.
 
-[02:15:32] Caller 13 (Alan):  
+[02:15:32] Caller 11 (Alan):  
 I mean, now with such outrageous profits, don't you guys smell a rat somewhere?
 
 [02:15:38] Art Bell:  
 No, I smell a lot of profit.
 
-[02:15:39] Caller 13 (Alan):  
+[02:15:39] Caller 11 (Alan):  
 Don't you think something... Don't you think there's something wrong somewhere? I mean, is this is there really a shortage? Have they given us reasonable explanation of why it's gone skyrocketing prices?
 
 [02:15:50] Art Bell:  
@@ -2047,13 +2047,13 @@ That's pretty self evident."
 [02:16:49] Art Bell:  
 Okay, Wildcard Line, you're on the air with Peter Ward. Hello.
 
-[02:16:52] Caller 14 (Erica):  
+[02:16:52] Caller 12 (Erica):  
 Hello. Hi. Hi. This is Erica from Colorado, and I was wondering. I I heard a long time ago that on May 5th, the year 2005, all the poles on all the planets in our solar system are going to be aligned, and I was wondering if I'm not sure if he's the right person to ask, but I was wondering if he's ever heard anything like that? Oh,
 
 [02:17:15] Art Bell:  
 He's absolutely the right person to ask. Yes, oh yes, Peter. It's true. What the fifth of May? In what year, dear? This
 
-[02:17:25] Caller 14 (Erica):  
+[02:17:25] Caller 12 (Erica):  
 This year.
 
 [02:17:25] Art Bell:  
@@ -2083,19 +2083,19 @@ I don't think it'd be an interesting point, and what what a cool coincidence! Bu
 [02:18:20] Art Bell:  
 Yeah, yeah. Most most scientists I've asked about that have said exactly that. That we should expect absolutely nothing. Okay, let's see. East of the Rockies, you're on the air with Peter Ward. Hi.
 
-[02:18:32] Caller 15 (Lena):  
+[02:18:32] Caller 13 (Lena):  
 Hi there. Thank you for taking my call.
 
 [02:18:35] Art Bell:  
 Most welcome. What is your first name?
 
-[02:18:36] Caller 15 (Lena):  
+[02:18:36] Caller 13 (Lena):  
 This is Lena, and I'm just northeast of the city of Winnipeg in Manitoba, Canada.
 
 [02:18:42] Art Bell:  
 Okay.
 
-[02:18:42] Caller 15 (Lena):  
+[02:18:42] Caller 13 (Lena):  
 And I have a question. There is this beautiful big sand gravel quarry pit across the road from my farm yard here, where I went away for 16 years and came back. And the sand and gravel quarry pit, which was absolutely pristine, they had had artesian spring wells, lots of birds and wildflowers and berries, and they filled this entire quarry pit with garbage, tons and tons of garbage over the years. It's like approximately three city block lengths long and about a block length wide. They exhumed about a third of it and piled it up on the surface of the other garbage. And it's I'm wanting to know from your guest if it's a concern about this methane that, like this garbage they dug up is the garbage that was buried fifty, sixty years ago.
 
 [02:19:32] Art Bell:  
@@ -2116,7 +2116,7 @@ So they should pipe it into the atmosphere.
 [02:20:13] Peter Ward:  
 Yeah, well, you got it's the best way to concentrate it out. Let the wind blow it away, because otherwise it
 
-[02:20:18] Caller 15 (Lena):  
+[02:20:18] Caller 13 (Lena):  
 Concentrates. Yeah, you can smell. I could smell it. They started last July, and they were digging throughout the fall, and it's really quite awful. And like I say, I'm quite concerned because there was no publicity on this. There was no nothing was. It was kind of hushed up.
 
 [02:20:35] Art Bell:  
@@ -2206,25 +2206,25 @@ And that will be the fate of the Earth, of course. Is that our our own fate is g
 [02:25:58] Art Bell:  
 All right, West of the Rockies, you're on the air with Peter Ward. Good morning.
 
-[02:26:02] Caller 16 (Paul):  
+[02:26:02] Caller 14 (Paul):  
 Hello.
 
 [02:26:03] Art Bell:  
 Hello,
 
-[02:26:03] Caller 16 (Paul):  
+[02:26:03] Caller 14 (Paul):  
 Art and Peter.
 
 [02:26:05] Art Bell:  
 Where are-
 
-[02:26:05] Caller 16 (Paul):  
+[02:26:05] Caller 14 (Paul):  
 How are you? This is Paul from Big Ditch, California. That's in Spanish. That's Arroyo Grande.
 
 [02:26:11] Unknown Speaker 41:  
 Okay.
 
-[02:26:12] Caller 16 (Paul):  
+[02:26:12] Caller 14 (Paul):  
 I have three comments. First off, the the cycle of global warming and global cooling is about fifty thousand years, and since we were in the depths of the last ice age about twelve thousand years ago, I would think that if it's if the cycle is more or less sinusoidal, that we're probably right now about at the zero crossover, which at which point you have the greatest rate of change of heating. So we still aren't at at the highest point of the global heating that follows the global cooling. My second...
 
 [02:26:51] Art Bell:  
@@ -2233,31 +2233,31 @@ Are you okay with this so far, Peter?
 [02:26:53] Peter Ward:  
 No, I'm going to disagree gently, but go ahead. Let's finish up.
 
-[02:26:57] Caller 16 (Paul):  
+[02:26:57] Caller 14 (Paul):  
 Okay. The second point is about three or four months ago, I read letters by two scientists to the industrial physicist, where they said that in the geologic record, it shows that carbon dioxide lags global warming rather than leads global warming. And the third point I had to make is, back in 1954, I was paying between 25 and 30 cents a gallon for my gasoline. At the time, I was making a dollar an hour. That same job pays at least twenty dollars an hour now, so it's twenty times as much. And yet, the price of gasoline is only eight times as much, which means it's probably a much better bargain.
 
 [02:27:42] Art Bell:  
 Do you work for Exxon?
 
-[02:27:43] Caller 16 (Paul):  
+[02:27:43] Caller 14 (Paul):  
 And one final thing I might throw in: the
 
 [02:27:46] Art Bell:  
 Alignment of the planets. Whoa, whoa, whoa, hold on! That was a question. Okay. Do you work for Exxon?
 
-[02:27:51] Caller 16 (Paul):  
+[02:27:51] Caller 14 (Paul):  
 Do I?
 
 [02:27:51] Art Bell:  
 Yeah.
 
-[02:27:52] Caller 16 (Paul):  
+[02:27:52] Caller 14 (Paul):  
 No, I'm retired. I design propellers for racing planes and electronic ignition for aircraft.
 
 [02:27:58] Art Bell:  
 I had to ask. That's right. Go ahead with point four.
 
-[02:28:01] Caller 16 (Paul):  
+[02:28:01] Caller 14 (Paul):  
 Oh, in the alignment of the planets, I would expect that the mass center would be somewhat off center from the sun, and that might cause some kind of tidal effect.
 
 [02:28:12] Art Bell:  
@@ -2329,13 +2329,13 @@ Well, have me back in November, and I'll give you a show that I think will just 
 [02:36:48] Art Bell:  
 Depend on it, then. All right, first-time caller line, you're on the air with Peter Ward. Good morning.
 
-[02:36:54] Caller 17:  
+[02:36:54] Caller 15:  
 Good morning. Hi, hi, Peter.
 
 [02:36:55] Art Bell:  
 Hi. You're going to have to yell at us a little. You're not too loud.
 
-[02:36:58] Caller 17:  
+[02:36:58] Caller 15:  
 Okay. I just had a quick question about meteorites. You said they're like a 50 meter meteorite. If it was to hit a city, would destroy the whole city. I was just wondering if it was possible for one to maybe blow up like a nuclear bomb and then have double the effect of just a meteorite hitting the city. And I'll hang up and let you answer that. Thanks.
 
 [02:37:21] Art Bell:  
@@ -2359,13 +2359,13 @@ And the nuclear weapons people were there with us. So I was just one of the scie
 [02:38:19] Art Bell:  
 Yes. Wildcard line, you're on the air with Peter Ward. Good morning.
 
-[02:38:23] Caller 18 (Jessica):  
+[02:38:23] Caller 16 (Jessica):  
 Good morning. My name is Jessica, and I'm calling from Western North Carolina.
 
 [02:38:28] Art Bell:  
 Hi, Jessica.
 
-[02:38:29] Caller 18 (Jessica):  
+[02:38:29] Caller 16 (Jessica):  
 I have a comment about the methane produced by landfills. Here in an adjoining county, there is a business incubator project in conjunction with a local technical college that teaches fine craft, and they've actually set up a building on top of an old landfill using the methane to fire kilns for ceramic work, and also glass, fine art glass kilns. The artists are given a two-year period to use this facility to develop a following for the art that they're creating, and then they are expected to move on and establish their own studios. And then new artists will be allowed to use this facility. But instead of just burning off the methane into the atmosphere, they're actually tapping it. And I can't see where this kind of philosophy can't be applied in other areas, not just you know for craft.
 
 [02:39:42] Art Bell:  
@@ -2401,13 +2401,13 @@ Yeah, well, at least there's some recognition that there's a problem about this.
 [02:41:53] Art Bell:  
 All right, east of the Rockies, you're on the air with Peter Ward and Art Bell. Good morning.
 
-[02:41:58] Caller 19 (Mike):  
+[02:41:58] Caller 17 (Mike):  
 Hi, Art. Thanks for taking my call.
 
 [02:41:59] Art Bell:  
 Sure.
 
-[02:42:02] Caller 19 (Mike):  
+[02:42:02] Caller 17 (Mike):  
 This is Mike from Nashville. You know, when we was going to the moon, it was a competitive thing. It was a race to the moon. And on our energy, I'm thinking more in terms of of the the automobile industry and and the trucking industry and all that that certainly put a lot of stuff into the atmosphere. And it has a great deal to do on our economy. And it looks to me like we're going to have to look for for other things other than fossil fuels. But there's nobody else. There's there's not no race in this arena. And and there's there's no reward for whether it be politically or or whatever, and until somebody else, maybe China, we're selling them a lot of Buicks now. Saw them on 60 Minutes the other night. If they start doing that, Willie Nelson it was is been heading up a a thing with with burning soybean oil, and you know we can grow that, and it helps the farmer, and it helps the economy, and it also helps you know getting get away from from fossil fuel.
 
 [02:43:14] Art Bell:  
@@ -2437,19 +2437,19 @@ Well, there you go then.
 [02:44:57] Art Bell:  
 And and so even if it's an even bet on the emission side, or it's a little bit better bet considering the source, and what we'd be offsetting. It seems worth doing no matter what. So, so there you are. There you go. West of the Rockies, you're on the air with Peter Ward. Good morning.
 
-[02:45:14] Caller 20 (Patrick):  
+[02:45:14] Caller 18 (Patrick):  
 Morning, Art and Peter.
 
 [02:45:16] Art Bell:  
 Hi.
 
-[02:45:16] Caller 20 (Patrick):  
+[02:45:16] Caller 18 (Patrick):  
 This is Patrick from Fort Collins, Colorado.
 
 [02:45:19] Art Bell:  
 All right, Patrick, are you on a phone or a speaker phone?
 
-[02:45:22] Caller 20 (Patrick):  
+[02:45:22] Caller 18 (Patrick):  
 A phone.
 
 [02:45:23] Art Bell:  
@@ -2458,13 +2458,13 @@ A phone. You're going to have to yell at us because you're not very loud.
 [02:45:26] Unknown Speaker 45:  
 Okay.
 
-[02:45:27] Caller 20 (Patrick):  
+[02:45:27] Caller 18 (Patrick):  
 My question is, what if what are the odds of a meteor coming down and coming to the Earth's atmosphere and becoming a new moon?
 
 [02:45:43] Peter Ward:  
 Ah, becoming a new moon.
 
-[02:45:45] Caller 20 (Patrick):  
+[02:45:45] Caller 18 (Patrick):  
 Yeah,
 
 [02:45:45] Peter Ward:  
@@ -2539,25 +2539,25 @@ She might. I mean, there was a really funny moment. I was with Paul Allen when w
 [02:49:19] Art Bell:  
 Yes. Well, I can see how they would think of you that way. All right, East of the Rockies. You're on the air with Peter Ward. Good morning. Hello there. East of the Rockies. going once, going twice. Are you there?
 
-[02:49:33] Caller 21:  
+[02:49:33] Caller 19:  
 Is this west or east?
 
 [02:49:34] Art Bell:  
 East. That's you.
 
-[02:49:36] Caller 21:  
+[02:49:36] Caller 19:  
 Oh, okay. I had a question for Peter.
 
 [02:49:39] Art Bell:  
 Yes.
 
-[02:49:40] Caller 21:  
+[02:49:40] Caller 19:  
 It's portrayed in the movie " Day After Tomorrow."
 
 [02:49:44] Art Bell:  
 Yes.
 
-[02:49:45] Caller 21:  
+[02:49:45] Caller 19:  
 With the things that's happening now, do you believe that we would hit anything like that storm that would throw us into that?
 
 [02:49:55] Art Bell:  
@@ -2581,37 +2581,37 @@ The storm was an impossibility.
 [02:50:27] Art Bell:  
 There you have it. First-time caller line. You're on the air with Peter Ward. Hello.
 
-[02:50:31] Caller 22:  
+[02:50:31] Caller 20:  
 Hello.
 
 [02:50:32] Art Bell:  
 Hi.
 
-[02:50:33] Caller 22:  
+[02:50:33] Caller 20:  
 Hi. Good morning. I have two-part question. Okay. I love your show.
 
 [02:50:37] Art Bell:  
 Thank you.
 
-[02:50:38] Caller 22:  
+[02:50:38] Caller 20:  
 From from Connecticut.
 
 [02:50:40] Art Bell:  
 Oh.
 
-[02:50:41] Caller 22:  
+[02:50:41] Caller 20:  
 And the first question is that: Is it possible from yesterday's show that I could get a copy or something like that?
 
 [02:50:52] Art Bell:  
 Yes, that doesn't relate to today. No, I know. But you can always contact the network. You can go on and Streamlink and listen, or you can get a copy. Yes, the answer is yes. Called
 
-[02:50:59] Caller 22:  
+[02:50:59] Caller 20:  
 Streamlink.
 
 [02:51:00] Art Bell:  
 Yes.
 
-[02:51:02] Caller 22:  
+[02:51:02] Caller 20:  
 Okay, and the second question is for Peter Ward. If based upon yesterday talking to John Lash, or that you know after he spoke, what is he? Is he have any comment or aware of what John Lash talked about in terms of the archons versus you know what he might discover?
 
 [02:51:21] Art Bell:  
@@ -2629,19 +2629,19 @@ I don't quite know what you're referring to.
 [02:51:29] Art Bell:  
 It was about Gnostic knowledge, ancient knowledge, and and totally unfair to voice that off. That's not me. Sorry. Yeah, I understand. West of the Rockies, you're on the air with Peter Ward. Good morning.
 
-[02:51:39] Caller 23 (Jason):  
+[02:51:39] Caller 21 (Jason):  
 Good morning, Art. This is Jason in Portland, listening on 1190 KEX.
 
 [02:51:44] Art Bell:  
 That's way to promo. Yes, sir.
 
-[02:51:45] Caller 23 (Jason):  
+[02:51:45] Caller 21 (Jason):  
 I was just wondering. I heard the, like, you know, the reason that we have the moon and is to sustain life, and like, the reason Jupiter is there is to keep out the rocks from hitting us.
 
 [02:51:58] Art Bell:  
 Mm-hmm.
 
-[02:51:59] Caller 23 (Jason):  
+[02:51:59] Caller 21 (Jason):  
 But maybe it wasn't. Maybe it wasn't just all by accident, but maybe that it was constructed to be that way. And a part about the changing of the center of mass from the sun and the planets.
 
 [02:52:16] Art Bell:  
@@ -2656,7 +2656,7 @@ Designed that way, created that way. Yeah, so unique.
 [02:52:26] Peter Ward:  
 I'm not a I'm not a fan of intelligent design. In science, we have something called parsimony, which tries to get the simplest possible explanation.
 
-[02:52:35] Caller 23 (Jason):  
+[02:52:35] Caller 21 (Jason):  
 Like Occam's razor, right?
 
 [02:52:35] Peter Ward:  
@@ -2665,13 +2665,13 @@ It's a lot... Well, yeah, it's a lot simpler to invoke physical laws than to inv
 [02:52:49] Art Bell:  
 But you're saying it's rare, you know, rare earth. But but it's not so rare that it causes you to embrace the possibility of intelligent design,
 
-[02:53:00] Caller 23 (Jason):  
+[02:53:00] Caller 21 (Jason):  
 Right? And Art, I have a question. I'm sorry, Art. You you on that point, you brought up something a couple weeks ago, like related to the movie Contact.
 
 [02:53:13] Art Bell:  
 Yes.
 
-[02:53:13] Caller 23 (Jason):  
+[02:53:13] Caller 21 (Jason):  
 Like how you study ants, like how how do you think that is any different that we would be able to communicate with alien beings in the same way that
 
 [02:53:25] Art Bell:  

@@ -1057,7 +1057,7 @@ Ah. Okay. I'll have a quick look at it. I usually, when I see something like tha
 Well, that may be, but but at least take a look.
 
 [01:15:39] Caller 20 (Patrick):  
-Yeah. All right. Yeah, just briefly here. Really enjoyed the. debate between Hogeland and Edgar Mitchell.
+Yeah. All right. Yeah, just briefly here. Really enjoyed the. debate between Hoagland and Edgar Mitchell.
 
 [01:15:48] Art Bell:  
 Yes.

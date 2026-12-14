@@ -426,115 +426,115 @@ And yeah, it's real strange music. Just check it out. Dead can dance.
 [00:25:51] Art Bell:  
 Dead can dance. Sounds like my kind of music. All right, sir. Thank you. Dead can dance. Flammable drinking water. Now that's a new one. Has anybody else out there seen a story on flammable drinking water? Well, you know, I haven't tried putting a match to mine. Y'all might try it out there. I mean, do it safely, of course. Get a little tin and put some water in, and see if it torches up, bad bad sign. If your water burns, that's a that's certainly a bad sign. First time caller line, you're on the air. Hello.
 
-[00:26:24] Caller 6:  
+[00:26:24] Caller 6 (Rusty):  
 Art Bell.
 
 [00:26:24] Art Bell:  
 That's me. All right.
 
-[00:26:26] Caller 6:  
+[00:26:26] Caller 6 (Rusty):  
 Hey. Hey. Rusty in Kansas City.
 
 [00:26:28] Art Bell:  
 Yes, sir.
 
-[00:26:29] Caller 6:  
+[00:26:29] Caller 6 (Rusty):  
 You're blacked out here tonight.
 
 [00:26:30] Art Bell:  
 Oh no.
 
-[00:26:31] Caller 6:  
+[00:26:31] Caller 6 (Rusty):  
 Yeah, we got a snowstorm, man, and we cannot get you here.
 
 [00:26:34] Art Bell:  
 Well, I heard that there had been a massive snowstorm in Kansas City. How much snow is on the ground?
 
-[00:26:41] Caller 6:  
+[00:26:41] Caller 6 (Rusty):  
 We got about six inches, six to eight inches, depending on where you're at.
 
 [00:26:44] Art Bell:  
 Well, that's a lot of snow in Kansas City. So what's KCMO doing?
 
-[00:26:48] Caller 6:  
+[00:26:48] Caller 6 (Rusty):  
 Well, they're running one of your Dreamland that you had just before you went on your last vacation here.
 
 [00:26:53] Art Bell:  
 Well, you know what happens? The satellite dishes fill up with snow, and when they do, they are no longer a dish shaped any longer electrically. In other words, the snow acts as a reflector, and they don't work.
 
-[00:27:11] Caller 6:  
+[00:27:11] Caller 6 (Rusty):  
 Well, I was trying to catch you here on another one, and I'm catching you out of San Antonio.
 
 [00:27:15] Art Bell:  
 WAI.
 
-[00:27:16] Caller 6:  
+[00:27:16] Caller 6 (Rusty):  
 Okay, but it does not seem that I'm hearing the same program as I just clicked in, and you were still talking. I just flipped my
 
 [00:27:23] Art Bell:  
 Radio. Well, we have a delay system, sir.
 
-[00:27:25] Caller 6:  
+[00:27:25] Caller 6 (Rusty):  
 Oh, okay. So you were just talking to a gentleman about a dead a group that sings the dead. Yeah. Oh, good. Okay. I had a couple quick things I wanted to throw out at you. One, I called you about a year or so ago on one of your fast tracks.
 
 [00:27:40] Art Bell:  
 Yes.
 
-[00:27:40] Caller 6:  
+[00:27:40] Caller 6 (Rusty):  
 And said that the quickening was the Earth's reaction to the blemishes of man.
 
 [00:27:47] Art Bell:  
 That's pretty much right on.
 
-[00:27:48] Caller 6:  
+[00:27:48] Caller 6 (Rusty):  
 I believe. Two things that I wanted to ask you, or one thing I wanted to ask you about, and the other one is I wanted to comment on. One was is Miss Linda Howell that you have on Sunday nights. I don't get to hear Dreamland each Sunday. I'm trying to get me a real talk,
 
 [00:28:02] Art Bell:  
 Right?
 
-[00:28:04] Caller 6:  
+[00:28:04] Caller 6 (Rusty):  
 She talks about the cattle mutilations.
 
 [00:28:06] Art Bell:  
 Yes.
 
-[00:28:06] Caller 6:  
+[00:28:06] Caller 6 (Rusty):  
 And you talked about some of those cattle mutilations. I wanted to know, or if you could ask her, has she ever correlated or done any study on the cattle mutilations along with the texts that are back in Leviticus and Exodus that were sacrifices mandated by the Lord?
 
 [00:28:24] Art Bell:  
 All right. Well, I will ask her that.
 
-[00:28:25] Caller 6:  
+[00:28:25] Caller 6 (Rusty):  
 Okay.
 
 [00:28:26] Art Bell:  
 All right. And
 
-[00:28:26] Caller 6:  
+[00:28:26] Caller 6 (Rusty):  
 The other one was is dark skies.
 
 [00:28:30] Art Bell:  
 Yes.
 
-[00:28:31] Caller 6:  
+[00:28:31] Caller 6 (Rusty):  
 Very interesting.
 
 [00:28:32] Art Bell:  
 Oh, it was on again this last Saturday because the World Series got washed out.
 
-[00:28:36] Caller 6:  
+[00:28:36] Caller 6 (Rusty):  
 Right. Did did you also? I wanted to throw a little something at you about that and ask your audience about this. Did you the thing that I'm getting from this is is that the grays are sort of infesting humans to cause dismay among the planet to where it might be easier for them to come and take over since they may not have such a military force.
 
 [00:29:02] Art Bell:  
 Well, I'm not sure that you can conclude exactly that yet, but it does look as though it's going that way, doesn't it?
 
-[00:29:09] Caller 6:  
+[00:29:09] Caller 6 (Rusty):  
 Right. I want. I wanted. This was just this is a little off the edge here.
 
 [00:29:13] Art Bell:  
 All right. Last item.
 
-[00:29:14] Caller 6:  
+[00:29:14] Caller 6 (Rusty):  
 I wanted to ask you about this that concerns that dark sky. Did you see Lewis Farricón on Ted Koppel?
 
 [00:29:21] Art Bell:  
