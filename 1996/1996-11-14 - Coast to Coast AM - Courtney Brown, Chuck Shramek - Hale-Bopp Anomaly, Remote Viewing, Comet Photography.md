@@ -1942,7 +1942,7 @@ El Nora.
 Oh, El Nora. All right. I'm sorry. Go right ahead.
 
 [03:07:34] Caller 7 (El Nora):  
-Okay. I've been listening to you for quite a while. I I listen to Art Bill quite, you know, a lot at night. Uh huh. And I never know what station I'm on or that because I just switch around in the dark. Uh huh. And I had this on shortwave about oh it might be four months ago or even six.
+Okay. I've been listening to you for quite a while. I I listen to Art Bell quite, you know, a lot at night. Uh huh. And I never know what station I'm on or that because I just switch around in the dark. Uh huh. And I had this on shortwave about oh it might be four months ago or even six.
 
 [03:07:52] Unknown Speaker 8:  
 Huh.

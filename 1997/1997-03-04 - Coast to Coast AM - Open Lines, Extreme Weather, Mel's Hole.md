@@ -4396,7 +4396,7 @@ I know. I love you, Art.
 Thanks. Bye. I'll see you later. We do grow artichokes, Angie. They grow like crazy. West of the Rockies, you're on the air. Hi.
 
 [03:00:40] Caller 64:  
-Hello, Art Bill.
+Hello, Art Bell.
 
 [03:00:41] Art Bell:  
 Hello.

@@ -2168,7 +2168,7 @@ Sir, they they have they have not been convicted of any crime. If I remember rig
 Well, you're leaving out. You're leaving out.
 
 [02:00:56] Caller 15 (Jay):  
-I'm not talking to you. I'm talking to Mr. Hartbell.
+I'm not talking to you. I'm talking to Mr. Art Bell.
 
 [02:00:58] Art Bell:  
 Right. All right. I I will allow Charlie to respond. We'll try to keep it civil, Charlie. Try not to call names and just okay.

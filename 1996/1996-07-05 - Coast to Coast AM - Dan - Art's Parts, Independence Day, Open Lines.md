@@ -1308,7 +1308,7 @@ All right, thank you for the call, and have a good morning. That's one test. I'm
 Well, everybody, are you having a nice weekend, a holiday, a good long holiday weekend? We're here live, in case any of you are wondering. This is not a repeat. We're here live, and we will, by the way, be here live Sunday with Dreamland as well. Coming this Sunday should be interesting. Curt Sutherly, author of *Strange Encounters: UFOs, Aliens and Monsters Among Us*. Ah, that'll be fun. I like monsters. I really like monsters. Anyway, here is a fax typical of that which I've received regarding the second hour interview this morning. It's really typical from Dick in Hawaii. Who do you consider the best actor of our time? Robert De Niro, Sean Penn, Nicolas Cage-they're all great. I doubt any of them could call you as an act and have the same underlying quiver of fear that I heard in your caller Dan tonight. Dan came across as totally legit. The guy was scared to death, and I don't know any any actor who can fake that tone of absolute fear. That was not some guy calling Art Bell to put over a hoax. I believe the guy, and I wish him luck. Typical. Thank you. That's that's Dick in Hawaii. Anyway, back to the lines. First-time caller line, you're on the air. Good morning. Hello. Hello.
 
 [01:43:04] Caller 14 (David):  
-Is Art Bill?
+Is Art Bell?
 
 [01:43:05] Art Bell:  
 Yes, it is.

@@ -226,7 +226,7 @@ Well, it's just okay. One quick thing on your cat. How about the name Moon Shado
 No, we've already got a shadow. So then it would become Moon. That would be repetitive. Yeah. Good night. All right. Good night. I don't know. It takes a little thought. Cats don't name easily. On the first time caller line, you're on the air.
 
 [00:33:07] Caller 5 (Brian):  
-Hello there. Hello, Art Bill.
+Hello there. Hello, Art Bell.
 
 [00:33:09] Art Bell:  
 That's me.

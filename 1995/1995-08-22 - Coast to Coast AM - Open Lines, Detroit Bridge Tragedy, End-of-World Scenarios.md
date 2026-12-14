@@ -1504,7 +1504,7 @@ No, no, no! Who can? Who? How did this happen? The Space Needle is the symbol of
 [01:55:20] Caller 22 (Joseph):  
 Hello.
 
-Yeah, I'm calling Heartbell.
+Yeah, I'm calling Art Bell.
 
 [01:55:22] Art Bell:  
 First time callers, area 702-727-1222. Oh no, Joseph, Joseph, you're not allowed to give your last name on the air. Oh. So give us only your first name, Joseph, right?
