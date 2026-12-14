@@ -1417,10 +1417,10 @@ Yes.
 I'm glad you enjoy it.
 
 [02:08:20] Caller 20 (Brian):  
-And the Beijing.
+And the BayGen.
 
 [02:08:21] Art Bell:  
-On Beijing Radio, yes.
+On BayGen radio, yes.
 
 [02:08:23] Caller 20 (Brian):  
 I just got it. I'll tell you what they say: seven days ground. I had it three days.
