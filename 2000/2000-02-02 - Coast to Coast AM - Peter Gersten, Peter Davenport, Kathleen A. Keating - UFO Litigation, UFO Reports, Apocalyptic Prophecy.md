@@ -2173,10 +2173,10 @@ Is coast to coast AM with Art Bell from the Kingdom of Nye.
 The movie, of course, was The Rapture with Mimi Rogers, and I would recommend this movie to anyone. It has a very shocking beginning, and for that matter, a shocking ending, and a lot of people never get past the beginning, but I urge you to do so. The first minutes of the movie are liable to turn those off who ought not be turned off. It's not a movie for children, but go rent it. It's called The Rapture, and it's by with Mimi Rogers. And again, in the first minutes of the movie, there is some adult objectionable material. Get past that because that's not what it's about. Believe me. Maybe in a way it is. My guest is Kathleen Keating, and she'll be right back. Kathleen Keating's book is called The Final Warning. It's not out yet. When it is, it'll probably be priced about twenty five dollars or something like that. It's not available yet, but it will be available ultimately at `Amazon.com` and your bookstore and all that. But right now, because she's on the air with me, they've got a special deal going. You can get in a pre-order, I guess. You can order it for how much?
 
 [02:11:32] Kathleen A. Keating:  
-Ten ninety-five.
+$10.95.
 
 [02:11:33] Art Bell:  
-Ten dollars and ninety-five cents. That's better discount than `Amazon.com`.
+$10.95. That's better discount than `Amazon.com`.
 
 [02:11:38] Kathleen A. Keating:  
 They love you, Art.
