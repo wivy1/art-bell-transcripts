@@ -4193,7 +4193,7 @@ If it's fake, the timing was unbelievable.
 Yes, and I'm successfully made nervous by it, and you know I wish you well, and I love your show as usual, and that was pretty creepy.
 
 [03:11:34] Art Bell:  
-Pretty creepy. Yes, sir. Thank you very much. Thanks a lot. Take care. It's Paul and Photo here. First time caller. Oh no, I'm not even answering that line. Wildcard line. You're on the air. Hello.
+Pretty creepy. Yes, sir. Thank you very much. Thanks a lot. Take care. It's Paul in Philly, out of here. First time caller. Oh no, I'm not even answering that line. Wildcard line. You're on the air. Hello.
 
 [03:11:45] Caller 39 (John):  
 Yeah, this is John in Sacramento.
