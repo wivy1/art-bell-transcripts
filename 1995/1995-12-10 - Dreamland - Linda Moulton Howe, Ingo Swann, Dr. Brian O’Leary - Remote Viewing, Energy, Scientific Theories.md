@@ -408,7 +408,7 @@ And there's also, of course, the McDaniel report. So what I want to do is kind o
 Yes.
 
 [00:36:22] Dr. Brian O'Leary:  
-And so Dr. Mark Carlato and I and others, using state-of-the-art image processing equipment, published in the peer-reviewed literature, places like Applied Optics and Journal of the British Interplanetary Society, some very provocative papers that suggest that these features, especially the face, could be artificial. And there are a number of reasons for that. One is that the three-dimensional structure of the face is very face-like, and so this this caused a very interesting controversy. Some of us banded together and wanted to influence NASA's decision-making in the Mars Observer mission, which was launched three years ago, which would have provided much higher-resolution pictures of the face to have them target the face as a high priority.
+And so Dr. Mark Carlotto and I and others, using state-of-the-art image processing equipment, published in the peer-reviewed literature, places like Applied Optics and Journal of the British Interplanetary Society, some very provocative papers that suggest that these features, especially the face, could be artificial. And there are a number of reasons for that. One is that the three-dimensional structure of the face is very face-like, and so this this caused a very interesting controversy. Some of us banded together and wanted to influence NASA's decision-making in the Mars Observer mission, which was launched three years ago, which would have provided much higher-resolution pictures of the face to have them target the face as a high priority.
 
 [00:37:09] Art Bell:  
 Right,
@@ -438,7 +438,7 @@ Haven't, to be honest with you. You know, each of these subjects could take a sc
 Right. Well, then let's let us skip then quickly to the moon. He has said has photographs that he claims show shards and what he claims may even be old buildings or cities on the moon.
 
 [00:40:28] Dr. Brian O'Leary:  
-Photographs. They're very controversial. There are some folks that definitely defend that point of view, and there are some others that don't. And so I think the jury is still out on that, just like the alien autopsy footage. Allegations like that, I think, take years of in-depth work. And fortunately, in the case of Mars, that has already been done, thanks to Stan McDaniel and also Dick Hoagland and Mark Carlato and a number of other investigators. All of us worked together for a number of years to come up with the findings we did come up with, and they're all reported in my books, by the way, as well.
+Photographs. They're very controversial. There are some folks that definitely defend that point of view, and there are some others that don't. And so I think the jury is still out on that, just like the alien autopsy footage. Allegations like that, I think, take years of in-depth work. And fortunately, in the case of Mars, that has already been done, thanks to Stan McDaniel and also Dick Hoagland and Mark Carlotto and a number of other investigators. All of us worked together for a number of years to come up with the findings we did come up with, and they're all reported in my books, by the way, as well.
 
 [00:41:02] Unknown Speaker 3:  
 So.
