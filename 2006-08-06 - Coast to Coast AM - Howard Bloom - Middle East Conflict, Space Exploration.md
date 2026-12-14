@@ -547,7 +547,7 @@ No, it just seems to me. I mean, your calls are just packed full of this.
 Excuse me.
 
 [00:38:52] Art Bell:  
-I said your calls are just absolutely packed full of this. You know, you protesteth a little much, J.C..
+I said your calls are just absolutely packed full of this. You know, you protesteth a little much, J.C.
 
 [00:38:59] Caller 8 (J.C. Webster III):  
 Let me tell you something, Mister Bell. I am trying to save America here. Listen, the boiling pits of sewage. Pretty soon, those volcanoes-the boiling sewage-is going to come up out of volcanoes. Didn't I predict floods and fires and fantastic famines and everything? I called it, didn't I? My predictions always come true, Mister Bell. And you know that that God is talking directly to me, and I'm bringing the new revelation. And when I told God, I said, God, listen, I know you said you aren't going to write another book. This is what people try to attack me with every time.
