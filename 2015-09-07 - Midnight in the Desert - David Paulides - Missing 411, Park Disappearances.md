@@ -910,13 +910,13 @@ Yes, hello. This is Dean. First off, I want to start off. There's so many intere
 [01:36:43] Art Bell:  
 Yeah, I I can't imagine not doing that, and that indeed is your advice, David. Take a take a gun with you if you have to. I guess better to break the law if you have to than end up just another one of David's stories. Ah, so let's go to Bryson on Skype. Bryson, hello. Hello, Bryson. Yes, hello.
 
-[01:37:13] Caller 5:  
+[01:37:13] Caller 5 (Bryson):  
 Yes, sir. Can you hear me?
 
 [01:37:15] Art Bell:  
 I do.
 
-[01:37:16] Caller 5:  
+[01:37:16] Caller 5 (Bryson):  
 Okay, I was going to say that right when Derek Lueking and Michael Cocciini disappeared, I was actually hiking up to Elkmont, and then there was a third person who disappeared at that time. and it was real weird. We'd hiked to Elkmont, my friend Chelsea and me, and then we hiked on up to higher up in the mountains. And one of the like restaurant employees was interviewing someone, and I thought we were eavesdropping on an interview for a job. Because they asked, " Well, do you have any medical conditions that would hinder?" And this and that. And it turns out a third person disappeared during that weird time. And I know that the it's in the Smoky Mountains National Park that that Lueking guy was never found, and Michael Cuccini. They just recently think that they have found his remains, maybe.
 
 [01:38:19] Art Bell:  

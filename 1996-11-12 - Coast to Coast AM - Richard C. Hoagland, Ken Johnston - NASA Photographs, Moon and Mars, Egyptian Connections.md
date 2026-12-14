@@ -1167,40 +1167,40 @@ All right.
 
 Well, that that is reference to a program we're going to be doing on Thursday night, Friday morning, sir, with Dr. Courtney Brown. East of the Rockies. You're on the air with Richard C. Hoagland. Hi.
 
-[01:56:34] Caller 9:  
+[01:56:34] Caller 9 (Scott):  
 Hi, doing, Art. All right. Long time no see. Scott from Kansas City.
 
 [01:56:37] Art Bell:  
 Yes, sir.
 
-[01:56:38] Caller 9:  
+[01:56:38] Caller 9 (Scott):  
 It's been a couple years. I was going to try and get hold of you last week. Congratulations for 300.
 
 [01:56:42] Art Bell:  
 Thank you.
 
-[01:56:42] Caller 9:  
+[01:56:42] Caller 9 (Scott):  
 I've been here with you since you was in the
 
-[01:56:45] Ken Johnston:  
+[01:56:45] Caller 9 (Scott):  
 Double digits.
 
 [01:56:45] Art Bell:  
 Oh yes, that's a long time.
 
-[01:56:47] Ken Johnston:  
+[01:56:47] Caller 9 (Scott):  
 Oh yeah. Yeah, I was just
 
-[01:56:48] Caller 9:  
+[01:56:48] Caller 9 (Scott):  
 Going to say I agree with
 
-[01:56:51] Unknown Speaker 9:  
+[01:56:51] Caller 9 (Scott):  
 Mr. Hoagland, Eric, and because I had an uncle who was a mason before he long before he died here a couple years ago,
 
-[01:57:00] Ken Johnston:  
+[01:57:00] Caller 9 (Scott):  
 And he didn't go along with all the stuff they do did, and it's a lot of secrecy involved in it. And I agree with Mr. Hoagland on
 
-[01:57:09] Unknown Speaker 9:  
+[01:57:09] Caller 9 (Scott):  
 Everything he's saying. Plus, I have been to the pyramid and the Sphinx and all that back in ' 85, and I got to go inside the chambers himself.
 
 [01:57:20] Art Bell:  
@@ -1230,7 +1230,7 @@ Hi, Art. Richard, Steve from South Dakota.
 [01:59:31] Art Bell:  
 Yes, hi, Steve. How are you doing?
 
-[01:59:32] Unknown Speaker 10:  
+[01:59:32] Unknown Speaker 9:  
 I love your cartoon.
 
 [01:59:34] Richard C. Hoagland:  
@@ -1248,7 +1248,7 @@ All right. Okay. Thank you. I'm sure you feel fine tonight, Richard, but I'd lik
 [02:01:17] Art Bell:  
 Yes there is. Yes there is. And one generally generates the other. Thank you, my friend Richard. Hold tight. We'll be right back. You're listening to the CDC Radio Network. I'm Art Bell. And then we'll go into the stretch run here in just
 
-[02:01:47] Unknown Speaker 11:  
+[02:01:47] Unknown Speaker 10:  
 Is a friend
 
 [02:01:48] Richard C. Hoagland:  
@@ -1263,7 +1263,7 @@ In fact got a pretty good head on her shoulders, and she understands that there 
 [02:03:22] Art Bell:  
 Time. All right, caller.
 
-[02:03:25] Unknown Speaker 12:  
+[02:03:25] Unknown Speaker 11:  
 Well, okay, I understand. But NASA's agenda is to conceal this world leader that is about to come on the world.
 
 [02:03:33] Richard C. Hoagland:  
@@ -1329,7 +1329,7 @@ Okay, but you're basically looking in the right direction. Okay. Right. Oh, and 
 [02:08:45] Richard C. Hoagland:  
 Your Bible. Yeah, I
 
-[02:08:46] Unknown Speaker 13:  
+[02:08:46] Unknown Speaker 12:  
 Know.
 
 [02:08:46] Richard C. Hoagland:  
@@ -1347,7 +1347,7 @@ Well, that's what I'm saying. I'm saying that all you said tonight goes right al
 [02:09:01] Richard C. Hoagland:  
 See, in fact, I think the Bible is a lot more astonishing and amazing than most people believe because they've been listening to ministers as opposed to really, really getting into what the words are saying. And that's a very good point. Also, one of the other things I have for you on your video about the moon and the structure that was found on one of the moon photographs that led you to discover that there might have been hexagonal structures on the moon. Yes. Have you done any more research on that, and have you found out any more information? Bob Peartech, one of the architects, has, and in this new video series, we're going to probably produce two or three videos from the filming we've been doing in the last couple of three months, starting with the press conference back in March. All that will be laid out with 3D computer graphics. There's some astonishing things to show you. because I was using the tetrahedral geometry, and I'm thinking about getting the Wallace patent for an anti-gravity device. And if I get it working, or I'll send you one. All right. And you can hook it up to your geo.
 
-[02:09:54] Unknown Speaker 9:  
+[02:09:54] Unknown Speaker 13:  
 I'll look forward to that. It'll be a beta test for
 
 [02:09:57] Art Bell:  

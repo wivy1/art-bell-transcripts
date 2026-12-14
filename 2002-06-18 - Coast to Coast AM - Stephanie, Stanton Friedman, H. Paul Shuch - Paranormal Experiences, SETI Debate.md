@@ -2090,9 +2090,11 @@ I I didn't say they did, but George Bush may feel that way about it. In other wo
 Well, it wouldn't be the first time that opportunists have taken advantage of an outside event to to line their own pockets. And I think Steven Greer is is right to the extent that we have the capacity for staging whatever event we wish. Now, whether he has inside information or not is another matter altogether. I think again, it falls into the area of of interesting speculation.
 
 [02:21:58] Stanton Friedman:  
-Yeah, I agree. Interesting speculation. I am not with Steve when it comes to the notion that the government's got free energy technology and a whole bunch of other things that they're covering up. You don't
+Yeah, I agree. Interesting speculation. I am not with Steve when it comes to the notion that the government's got free energy technology and a whole bunch of other things that they're covering up.
 
 [02:22:09] Art Bell:  
+You don't
+
 Think so?
 
 [02:22:10] Stanton Friedman:  
@@ -2113,20 +2115,19 @@ Well, we got that from people like Stan. Hey, hey, hey!
 [02:22:51] Stanton Friedman:  
 How did
 
-[02:22:52] Art Bell:  
+[02:22:52] Stanton Friedman:  
 I get
 
-[02:22:52] Stanton Friedman:  
 On
 
-[02:22:52] Art Bell:  
 The
 
-[02:22:52] Stanton Friedman:  
 High
 
+Seas?
+
 [02:22:52] Art Bell:  
-Seas? Hey, you too. Hold on, all right. We're at the bottom of the hour and we'll be right back. Stanton Friedman, Dr. Paul Shuch, my guest. I'm Art Bell. This is Coast to Coast AM.
+Hey, you too. Hold on, all right. We're at the bottom of the hour and we'll be right back. Stanton Friedman, Dr. Paul Shuch, my guest. I'm Art Bell. This is Coast to Coast AM.
 
 [02:24:36] Ross Mitchell:  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. first-time callers may reach Art at one seven seven five seven two seven twelve twenty-two, and the wildcard line is open at one seven seven five seven two seven twelve ninety-five. To reach Art on the toll-free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.

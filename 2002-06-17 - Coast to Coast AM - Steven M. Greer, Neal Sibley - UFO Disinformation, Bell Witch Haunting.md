@@ -1927,9 +1927,11 @@ All right, all right, hold on, Neal. We got to wrap this up in the next segment.
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two, and the wildcard line is open at one seven seven five seven two seven twelve ninety five. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three.
 
 [02:25:41] Art Bell:  
-Tonight you're hearing the story of the Bell Witch. Now, I'm not sure that the night on which my birthday occurs was the right time for me to do this, or maybe it was the only time for me to do it, and I don't want to really think that either. My guest is Neal Sibley, and we're going to tie up some loose ends for you coming up. If you'll just stay exactly where you are. Back now to Neal Sibley, and all right, Neal, We are drawing short on time, so let's finish. I
+Tonight you're hearing the story of the Bell Witch. Now, I'm not sure that the night on which my birthday occurs was the right time for me to do this, or maybe it was the only time for me to do it, and I don't want to really think that either. My guest is Neal Sibley, and we're going to tie up some loose ends for you coming up. If you'll just stay exactly where you are. Back now to Neal Sibley, and all right, Neal, We are drawing short on time, so let's finish.
 
 [02:26:18] Neal Sibley:  
+I
+
 Will sum this up. We'll get back to this spirit, the Bell Witch, and how that it sort of a all the pieces fit together in the biblical lesson that we're going to learn from this. This is your nightly Bible lesson.
 
 [02:26:32] Art Bell:  
@@ -1947,14 +1949,14 @@ No, no, no, no.
 [02:26:44] Art Bell:  
 It.
 
-[02:26:44] Neal Sibley:  
 You
 
-[02:26:44] Art Bell:  
 Seem
 
+To indicate.
+
 [02:26:44] Neal Sibley:  
-To indicate. Well, at that point, what I did was I basically issued an ultimatum. You know, I don't know if you're supposed to do this or not, but I said, Lord, I think I've got the hang of it. I've seen enough. Let's don't. I don't want to see any more of this stuff because I'll take this stuff and throw it in the trash, and you'll have to get somebody else crazy enough to do this. So, but at the same time, I was each one of these disturbing events was sort of a training lesson for me. I was being sort of a, I guess, trained the hard way. As far as how to information that I needed to sort of help convey this, you know, this difficult story.
+Well, at that point, what I did was I basically issued an ultimatum. You know, I don't know if you're supposed to do this or not, but I said, Lord, I think I've got the hang of it. I've seen enough. Let's don't. I don't want to see any more of this stuff because I'll take this stuff and throw it in the trash, and you'll have to get somebody else crazy enough to do this. So, but at the same time, I was each one of these disturbing events was sort of a training lesson for me. I was being sort of a, I guess, trained the hard way. As far as how to information that I needed to sort of help convey this, you know, this difficult story.
 
 [02:27:31] Art Bell:  
 Well, it don't come easy, like the song says.

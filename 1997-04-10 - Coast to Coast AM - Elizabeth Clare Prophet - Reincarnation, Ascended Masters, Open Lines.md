@@ -1495,25 +1495,25 @@ Which is it's often misunderstood. But thank you anyway.
 [02:01:28] Art Bell:  
 I think we get the spirit of it. Wildcard line, you're on the air. Hi.
 
-[02:01:32] Caller 15:  
+[02:01:32] Caller 15 (Tony):  
 How you doing there, Art? Okay. Tony in Las Vegas.
 
 [02:01:35] Art Bell:  
 Yes, sir.
 
-[02:01:35] Caller 15:  
+[02:01:35] Caller 15 (Tony):  
 Hi, Elizabeth. I don't know. I just want to ask Elizabeth what.
 
 [02:01:41] Art Bell:  
 She's not here now.
 
-[02:01:42] Caller 15:  
+[02:01:42] Caller 15 (Tony):  
 What that?
 
 [02:01:42] Art Bell:  
 You must not have been listening, Tony.
 
-[02:01:44] Caller 15:  
+[02:01:44] Caller 15 (Tony):  
 What that? She's
 
 [02:01:45] Art Bell:  
@@ -1522,13 +1522,13 @@ Not here now.
 [02:01:45] Unknown Speaker 5:  
 Oh,
 
-[02:01:47] Caller 15:  
+[02:01:47] Caller 15 (Tony):  
 Okay. Oh, I'm sorry. Well, how are you then tonight, Art?
 
 [02:01:49] Art Bell:  
 I'm fine.
 
-[02:01:49] Caller 15:  
+[02:01:49] Caller 15 (Tony):  
 Hey, I just want to know: Does she think we're going to have a nuclear war? Because I tuned in late.
 
 [02:01:56] Art Bell:  
