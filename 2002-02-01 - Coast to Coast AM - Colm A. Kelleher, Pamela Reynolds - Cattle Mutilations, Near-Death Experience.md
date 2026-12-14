@@ -944,7 +944,7 @@ That would be good, yes.
 And imagine the nerve, the sheer nerve it would take to put a body through that process. Every time he does it, he lays himself on the line 100%.
 
 [01:01:48] Art Bell:  
-I spoke. I bet you had to sign a lot of releases, huh?
+I suppose I bet you had to sign a lot of releases, huh?
 
 [01:01:51] Pamela Reynolds:  
 Pretty good many, yes.
@@ -1106,7 +1106,7 @@ I see.
 So.
 
 [01:10:26] Art Bell:  
-So then, so in you go, and it looks pretty good, and I guess they're saying we're about to give you a little bit of this or that and count backwards for us or the trish, you know, whatever.
+So then, so in you go, and it looks pretty good, and I guess they're saying we're about to give you a little bit of this or that and count backwards for us or the traditional, you know, whatever.
 
 [01:10:38] Pamela Reynolds:  
 Right.
@@ -1313,7 +1313,7 @@ Exactly.
 But you were detached from your body, so when you say belly button, what do you mean?
 
 [01:17:35] Pamela Reynolds:  
-I mean that there were properties to the soul that had well physical properties. They were very different from the physical properties of the body.
+I mean that there were properties to the soul that had well physical properties. They weren't the same. They were very different from the physical properties of the body.
 
 [01:17:46] Art Bell:  
 Well, could you? Was there anything of yourself? Did you look at your detached self? Were there hands and legs and feet?
@@ -3143,7 +3143,7 @@ So it's more of a hope and more of a positive type of attitude towards your chil
 Absolutely.
 
 [02:50:05] Caller 8:  
-Leaving them on the other side. Okay.
+Living on the other side. Okay.
 
 [02:50:06] Pamela Reynolds:  
 Absolutely.
