@@ -3389,22 +3389,25 @@ Have.
 They?
 
 [02:40:31] Art Bell:  
-Not to my knowledge. Well, I just began, sir. Hello, sir. Hi, hello, sir. Hello, sir. Sir. Hello, hello. Can you pause for a sec? Excuse
+Not to my knowledge. Well, I just began, sir. Hello, sir. Hi, hello, sir. Hello, sir. Sir. Hello, hello. Can you pause for a sec?
 
 [02:40:41] Caller 49:  
-Me, I can barely hear you. I have to
+Excuse me, I can barely hear you. I have to turn my radio down.
 
 [02:40:43] Art Bell:  
-Turn my radio down. Can you pause for a moment?
-
-[02:40:45] Unknown Speaker 29:  
-I'd
+Can you pause for a moment?
 
 [02:40:45] Caller 49:  
-Be happy
+I'd be happy to.
 
 [02:40:46] Art Bell:  
-To. Okay, I began getting the mutated frog stories about about two or three weeks ago. Really? Yes.
+Okay, I began getting the mutated frog stories about about two or three weeks ago.
+
+[02:40:54] Caller 49:  
+Really?
+
+[02:40:54] Art Bell:  
+Yes.
 
 [02:40:55] Caller 49:  
 Well, I've been hearing stories about amphibians dying off for unexplained reasons for at least a year or two.
@@ -3457,10 +3460,9 @@ Could you pause again for a second, please. Sure. All right. If you look at more
 [02:42:12] Caller 49:  
 Okay, I heard you say that, and I was wondering what what the basis of these
 
-[02:42:23] Unknown Speaker 30:  
+[02:42:23] Caller 49:  
 Scientists are, because it's easy
 
-[02:42:23] Caller 49:  
 To say, well, scientists speculate that. And I mean, I have an open mind on this, but.
 
 [02:42:26] Art Bell:  
@@ -3490,7 +3492,7 @@ What's your gut feeling about this?
 [02:43:19] Art Bell:  
 Well, I'm. I don't really have one, but I would say it may even be a combination of things. It may be chemicals. It may be lowered ozone, higher radiation levels. I don't know. What's yours?
 
-[02:43:32] Unknown Speaker 31:  
+[02:43:32] Caller 49:  
 I'm
 
 [02:43:33] Caller 49:  
@@ -3502,7 +3504,7 @@ Oh, most things are knowable given enough time and good science.
 [02:43:44] Caller 49:  
 Really? Like religion?
 
-[02:43:50] Unknown Speaker 32:  
+[02:43:50] Caller 49:  
 Well, when I leave for
 
 [02:43:53] Caller 49:  
@@ -3560,13 +3562,7 @@ Physical metaphors.
 Yeah, you may not be God.
 
 [02:45:46] Caller 49:  
-Well, some things are
-
-[02:45:46] Art Bell:  
-Not
-
-[02:45:47] Caller 49:  
-Knowable.
+Well, some things are not knowable.
 
 [02:45:48] Art Bell:  
 Yeah. Well, some things are, and if and I'll tell you something. Is it possible for us to know anything?
@@ -3586,7 +3582,7 @@ I think that since these frogs are dying and are mutated, and we've got similar 
 [02:46:20] Caller 49:  
 Oh, that would be the ultimate good idea. Yes. But I I would
 
-[02:46:26] Unknown Speaker 33:  
+[02:46:26] Caller 49:  
 Caution everybody to what do you think this green meteor has
 
 [02:46:32] Caller 49:  
@@ -3595,127 +3591,124 @@ Anything to do with the frogs losing legs? I hear some of these these callers, a
 [02:46:39] Art Bell:  
 Well, see, that's the difference on my program as opposed to yours. I don't know when you're on the air.
 
-[02:46:43] Caller 50:  
+[02:46:43] Caller 49:  
 Well, you're very tolerant.
 
 [02:46:45] Art Bell:  
 I allow.
 
-[02:46:46] Caller 50:  
+[02:46:46] Caller 49:  
 I just play records.
 
 [02:46:47] Art Bell:  
 I allow people. You play records. I allow people to say what they want to say.
 
-[02:46:51] Caller 50:  
+[02:46:51] Caller 49:  
 I I respect that, and I interview. Why? I could do that. I have one other question.
 
 [02:46:56] Art Bell:  
 Instead of playing records, you mean?
 
-[02:46:57] Caller 50:  
+[02:46:57] Caller 49:  
 Well, they're two different things.
 
 [02:47:01] Art Bell:  
 Well, yes, they are.
 
-[02:47:02] Caller 50:  
+[02:47:02] Caller 49:  
 I got one other thing though.
 
 [02:47:04] Art Bell:  
 Go.
 
-[02:47:05] Caller 50:  
+[02:47:05] Caller 49:  
 Forget the frogs. Forget Jesus. Forget the prostate gland serum that you sell. do
 
 [02:47:21] Art Bell:  
 About America's drug?
 
-[02:47:22] Caller 50:  
+[02:47:22] Caller 49:  
 It was up to you. What would you do? I've been listening to people talk to you, and you'd say, " Well, I agree with the libertarians, except you know, for the drugs' sake."
 
 [02:47:31] Art Bell:  
 And the open borders.
 
-[02:47:33] Caller 50:  
-And the open
+[02:47:33] Caller 49:  
+And the open borders.
 
 [02:47:34] Art Bell:  
-Borders. That's correct. So, what would I do? I guess I would begin by enforcing our borders, if necessary, putting the military on our borders, so we can know exactly who is coming and going. What would you do?
+That's correct. So, what would I do? I guess I would begin by enforcing our borders, if necessary, putting the military on our borders, so we can know exactly who is coming and going. What would you do?
 
-[02:47:47] Caller 50:  
-Well, before I answer that, you haven't answered my
+[02:47:47] Caller 49:  
+Well, before I answer that, you haven't answered my question.
 
 [02:47:52] Art Bell:  
-Question. Yes, I did.
+Yes, I did.
 
-[02:47:53] Caller 50:  
+[02:47:53] Caller 49:  
 I was talking about drugs.
 
 [02:47:54] Art Bell:  
 And so was I.
 
-[02:47:55] Caller 50:  
+[02:47:55] Caller 49:  
 You were talking
 
 [02:47:56] Art Bell:  
 About. How do you think? How do you think drugs get here? Across the borders.
 
-[02:47:59] Unknown Speaker 34:  
+[02:47:59] Unknown Speaker 29:  
 How do you think drugs,
 
-[02:47:59] Caller 50:  
+[02:47:59] Caller 49:  
 For the most part, get across the borders? Because there's demand.
 
-[02:48:03] Unknown Speaker 35:  
+[02:48:03] Unknown Speaker 30:  
 Oh,
 
 [02:48:04] Art Bell:  
 That's right. And anything you do, anything I do, won't stop it, huh?
 
-[02:48:10] Caller 50:  
+[02:48:10] Caller 49:  
 It won't stop the demand.
 
 [02:48:12] Art Bell:  
 Uh huh. Well, I sure as hell could cut it down. I could cut down the supply.
 
-[02:48:16] Caller 50:  
+[02:48:16] Caller 49:  
 Well, you you can cut down the demand, and there are people that instead
 
 [02:48:22] Art Bell:  
 Of paying, well, you asked me what I would do, and I and I told you
 
-[02:48:25] Caller 50:  
+[02:48:25] Caller 49:  
 They'd pay a
 
 [02:48:27] Art Bell:  
 Thousand dollars a gram. I I told you what I would do. Now, what would you do? Hello.
 
-[02:48:32] Unknown Speaker 36:  
+[02:48:32] Unknown Speaker 31:  
 Yes.
 
 [02:48:33] Art Bell:  
-Yes. What would you do? I'm
+Yes. What would you do?
 
-[02:48:33] Caller 50:  
-Thinking.
+[02:48:33] Caller 49:  
+I'm thinking.
 
-[02:48:34] Art Bell:  
-I
-
-[02:48:35] Caller 50:  
-Don't know.
+[02:48:34] Caller 49:  
+I don't know.
 
 [02:48:36] Art Bell:  
 Okay. Thanks. This
 
-[02:48:37] Caller 50:  
+[02:48:37] Caller 49:  
 Is this one is unknowable.
 
 [02:48:39] Art Bell:  
 All right. Well, unknowable. Well, your your answer to a lot of things you don't know is that it is unknowable, and with that course, no doubt something is going to shortly crash into our planet because it was unknowable that it was headed toward us. Oh my! West of the Rockies, you're on the air.
 
-[02:49:00] Caller 51 (Raleigh):  
+[02:49:00] Caller 50 (Raleigh):  
 Yeah, hi, Art. Raleigh calling from near Windsor.
 
 [02:49:04] Art Bell:  
@@ -3723,274 +3716,274 @@ Yes, sir.
 
 And that would be Windsor, Ontario.
 
-[02:49:08] Caller 51 (Raleigh):  
+[02:49:08] Caller 50 (Raleigh):  
 No, California, just near Santa Rosa, KSRO country.
 
 [02:49:12] Art Bell:  
 Oh, okay.
 
-[02:49:13] Caller 51 (Raleigh):  
+[02:49:13] Caller 50 (Raleigh):  
 Ah, anyway, on the frogs. Yes. One thing that dawns on me is that those mutations. Those, what is the gestation period of a frog? How long are they in an egg and tadpole stage? This would have to be something that happened back then.
 
 [02:49:29] Art Bell:  
 Answer is I don't know.
 
-[02:49:32] Caller 51 (Raleigh):  
+[02:49:32] Caller 50 (Raleigh):  
 Okay. Also, you were talking about how would a mutated frog sound?
 
 [02:49:38] Art Bell:  
 Yes.
 
-[02:49:39] Caller 51 (Raleigh):  
+[02:49:39] Caller 50 (Raleigh):  
 How about Jimir? This is just basically ribbit backwards.
 
 [02:49:44] Art Bell:  
 Jimir. If I hear frogs sounding like that, I'm gone.
 
-[02:49:49] Unknown Speaker 37:  
+[02:49:49] Unknown Speaker 32:  
 Okay.
 
 [02:49:53] Art Bell:  
 Thank you very much.
 
-[02:49:54] Caller 51 (Raleigh):  
+[02:49:54] Caller 50 (Raleigh):  
 Have a good one.
 
 [02:49:55] Art Bell:  
 Yeah, take care. Anybody else want to give us a mutated frog sound? Wildcard line, you're on the air. Hello.
 
-[02:50:01] Caller 52:  
+[02:50:01] Caller 51:  
 You're on.
 
 [02:50:02] Art Bell:  
 Oh yes.
 
-[02:50:03] Caller 52:  
+[02:50:03] Caller 51:  
 Geez, when I turn on the radio.
 
 [02:50:04] Art Bell:  
 Yes, do that.
 
-[02:50:06] Caller 52:  
+[02:50:06] Caller 51:  
 Can you summarize what's up with Mad Bad Mark? I haven't. I thought you were going to go see his new device.
 
 [02:50:13] Art Bell:  
 You mean you didn't hear?
 
-[02:50:14] Caller 52:  
+[02:50:14] Caller 51:  
 I didn't.
 
 [02:50:15] Art Bell:  
 Gone like a French fry.
 
-[02:50:16] Caller 52:  
+[02:50:16] Caller 51:  
 What?
 
 [02:50:17] Art Bell:  
 Oh yeah.
 
-[02:50:18] Caller 52:  
+[02:50:18] Caller 51:  
 What happened?
 
 [02:50:18] Art Bell:  
 Dust. Dust to dust.
 
-[02:50:20] Caller 52:  
+[02:50:20] Caller 51:  
 What? A device or
 
 [02:50:23] Art Bell:  
 Madman Markham? Madman Markham.
 
-[02:50:24] Caller 52:  
+[02:50:24] Caller 51:  
 What do you mean?
 
 [02:50:29] Art Bell:  
 I mean, doesn't that have meaning to you?
 
-[02:50:32] Caller 52:  
+[02:50:32] Caller 51:  
 That means he's dead.
 
 [02:50:36] Art Bell:  
 Well, not necessarily. He has moved on to the next dimension.
 
-[02:50:43] Caller 52:  
+[02:50:43] Caller 51:  
 Okay. Are you serious?
 
 [02:50:45] Art Bell:  
 Yeah, it's nothing but a pile of dust on the floor.
 
-[02:50:48] Caller 52:  
+[02:50:48] Caller 51:  
 No.
 
 [02:50:49] Art Bell:  
 Yeah.
 
-[02:50:50] Caller 52:  
+[02:50:50] Caller 51:  
 We
 
 [02:50:50] Art Bell:  
 We scooped it up, put it in a coffee can, and we're going to have a service. No, he hasn't done it yet. I I don't know. I haven't heard from him. I've been trying to contact him. I can't find him.
 
-[02:51:02] Caller 52:  
+[02:51:02] Caller 51:  
 On a totally different subject.
 
 [02:51:04] Art Bell:  
 Yeah, sure. Try something else.
 
-[02:51:06] Caller 52:  
+[02:51:06] Caller 51:  
 Let's hear that. Yeah, I was asking my girl, my my psycho ex girlfriend, why
 
 [02:51:13] Art Bell:  
 Your psycho
 
-[02:51:14] Caller 52:  
+[02:51:14] Caller 51:  
 Ex girlfriend number two,
 
 [02:51:16] Art Bell:  
 Yeah,
 
-[02:51:16] Caller 52:  
+[02:51:16] Caller 51:  
 Why, why people or women her age weren't supporting Dole, and her answer was abortion. His stand on abortion.
 
 [02:51:29] Art Bell:  
 Really?
 
-[02:51:29] Caller 52:  
+[02:51:29] Caller 51:  
 Yeah. Well,
 
 [02:51:30] Art Bell:  
 Well, you know, then you've got to wonder then why so many women supported Ronald Reagan, who had a very similar stand on abortion.
 
-[02:51:40] Caller 52:  
+[02:51:40] Caller 51:  
 Yeah, it's well, I don't know if it's just an excuse. but there's some. There, I mean, there's a there's a difference there. I mean, there's a huge difference in a in the support, male or female, for Dole versus Clinton.
 
 [02:52:00] Art Bell:  
 They call it the gender gap.
 
-[02:52:02] Caller 52:  
+[02:52:02] Caller 51:  
 Yeah.
 
 [02:52:03] Art Bell:  
 And they they they talk about abortion, but the real truth may be they just don't like Bob Dole's face. I don't
 
-[02:52:12] Caller 52:  
+[02:52:12] Caller 51:  
 Know. I don't know. I I think that'd be a really you know.
 
 [02:52:16] Art Bell:  
 So ask. I'll tell you what. Go back and ask your psychologically challenged girlfriend to elucidate further and get to the real truth.
 
-[02:52:25] Caller 52:  
+[02:52:25] Caller 51:  
 Yeah. Yeah. Good idea.
 
 [02:52:28] Art Bell:  
 All right, sir.
 
-[02:52:29] Caller 52:  
+[02:52:29] Caller 51:  
 All right.
 
 [02:52:29] Art Bell:  
 I appreciate the call. Have a good one. Wait a minute. Do you wish to make a mutated frog sound?
 
-[02:52:34] Caller 52:  
+[02:52:34] Caller 51:  
 No, I sure don't.
 
 [02:52:37] Art Bell:  
 Well, I can't say I blame you. Thank you very much. First time caller line, you're on the air.
 
-[02:52:43] Caller 53 (Rick):  
+[02:52:43] Caller 52 (Rick):  
 All right. Hi. Hi. Rick. KPNW. Eleven twenty. That
 
 [02:52:48] Art Bell:  
 Was Rick, right? Not a mutated frog sound.
 
-[02:52:50] Caller 53 (Rick):  
+[02:52:50] Caller 52 (Rick):  
 Not a mutated. No. Sorry about that.
 
 [02:52:52] Art Bell:  
 All right, Rick.
 
-[02:52:53] Caller 53 (Rick):  
+[02:52:53] Caller 52 (Rick):  
 Thrilled to get through. I can't believe it.
 
 [02:52:55] Art Bell:  
 I'm thrilled.
 
-[02:52:57] Caller 53 (Rick):  
+[02:52:57] Caller 52 (Rick):  
 Vidian. I wanted to ask you about Vidian.
 
 [02:52:59] Art Bell:  
 Yes.
 
-[02:53:00] Caller 53 (Rick):  
+[02:53:00] Caller 52 (Rick):  
 I finally downloaded that on the computer.
 
 [02:53:03] Art Bell:  
 You
 
-[02:53:04] Caller 53 (Rick):  
+[02:53:04] Caller 52 (Rick):  
 Did. Does that still work? Oh yes. I got through to Bob Crane.
 
 [02:53:09] Art Bell:  
 Yes. And what did you see?
 
-[02:53:10] Caller 53 (Rick):  
+[02:53:10] Caller 52 (Rick):  
 He had it showing on a room, and there were some people moving around in there and talking. I'm not sure who they were.
 
-[02:53:17] Unknown Speaker 38:  
+[02:53:17] Unknown Speaker 33:  
 Oh,
 
 [02:53:18] Art Bell:  
 That's good. They are alive.
 
-[02:53:19] Caller 53 (Rick):  
+[02:53:19] Caller 52 (Rick):  
 They are alive. It really is cool. The web page has been the subject at work for the last couple of days.
 
 [02:53:26] Art Bell:  
 Really?
 
-[02:53:26] Caller 53 (Rick):  
+[02:53:26] Caller 52 (Rick):  
 Yes.
 
 [02:53:27] Art Bell:  
 What are they saying?
 
-[02:53:28] Caller 53 (Rick):  
+[02:53:28] Caller 52 (Rick):  
 And we were talking about the Levitron. One of the guys from work is going to buy one and bring it to work.
 
 [02:53:32] Art Bell:  
 Well, you all will have fun with it. When I first tried my Levitron, I felt like throwing it through a window, and I couldn't get it to work. And that's true. And I urge you, when you get it, don't just think you can do it without watching the video. Watch the video.
 
-[02:53:50] Caller 53 (Rick):  
+[02:53:50] Caller 52 (Rick):  
 Okay.
 
 [02:53:50] Art Bell:  
 Trust me. Okay. Okay. So you'll love the Levitron. It really does what it says it does, and coming out soon will be the perpetuator. It's not out yet, but that will keep the Levitron going indefinitely by pulsing it with magnetics. Pretty cool, huh?
 
-[02:54:09] Caller 53 (Rick):  
+[02:54:09] Caller 52 (Rick):  
 Sounds cool.
 
 [02:54:10] Art Bell:  
 Yeah. Well, listen. I'm afraid my program is over. How would you like the honors?
 
-[02:54:16] Caller 53 (Rick):  
+[02:54:16] Caller 52 (Rick):  
 I would be.
 
 [02:54:17] Art Bell:  
 I'd
 
-[02:54:18] Caller 53 (Rick):  
+[02:54:18] Caller 52 (Rick):  
 Be honored.
 
 [02:54:18] Art Bell:  
 You'd be honored. All right. Let's let's hear your best shot.
 
-[02:54:23] Caller 53 (Rick):  
+[02:54:23] Caller 52 (Rick):  
 Good night, America and Canada.
 
 [02:54:25] Art Bell:  
 You know what you're doing. All right, my friend. Thank you.
 
-[02:54:28] Caller 53 (Rick):  
+[02:54:28] Caller 52 (Rick):  
 Thank you.
 
 [02:54:28] Art Bell:  
