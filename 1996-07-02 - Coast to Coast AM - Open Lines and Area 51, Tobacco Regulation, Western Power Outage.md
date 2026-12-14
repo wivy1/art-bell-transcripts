@@ -1169,7 +1169,7 @@ Not all that interested in even talking about it. But you know, this this interv
 [01:28:45] Caller 22 (Ketzel):  
 Well, hello, Art. This is
 
-[01:28:46] Unknown Speaker 2:  
+[01:28:46] Unknown Speaker 1:  
 Fortunate.
 
 [01:28:47] Art Bell:  

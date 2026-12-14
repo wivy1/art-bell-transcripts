@@ -895,7 +895,7 @@ All right. Well, let me be more specific in this area. On a previous show, the m
 [01:23:19] Edward A. Dames:  
 Well, Area 51 are no ETs. I've talked about what's there and at great length. It's some very sexy technology, and it belongs to the U.S. government. The Air Force loves it, by the way.
 
-[01:23:32] Unknown Speaker 4:  
+[01:23:32] Unknown Speaker 3:  
 ETs,
 
 [01:23:33] Edward A. Dames:  
@@ -973,7 +973,7 @@ I'm sure.
 [01:27:32] Edward A. Dames:  
 And again, the area the the in in common parlance, in present day parlance, the buzzword is continuity of consciousness.
 
-[01:27:41] Unknown Speaker 5:  
+[01:27:41] Unknown Speaker 4:  
 Yes.
 
 [01:27:41] Edward A. Dames:  
@@ -1060,7 +1060,7 @@ Well, you know what we're talking about, then, Major. I had not heard that story
 [01:35:17] Edward A. Dames:  
 Something that that is that esoteric in nature. We we can pin it down. We'll take some work, but a report like this, that this is an actual event, would would be a very attractive thing for my company to do. This is the kind of enigma and the kind of serious event that we would turn our attention to. I would drop our our ongoing Chupacabra work if this were a real event that police agencies could not solve.
 
-[01:35:54] Unknown Speaker 6:  
+[01:35:54] Unknown Speaker 5:  
 Wow.
 
 [01:35:59] Art Bell:  
@@ -1150,7 +1150,7 @@ Wow. One last comment, too. You were talking earlier about the event beyond whic
 [01:44:27] Art Bell:  
 That was a little more serious than that. It
 
-[01:44:28] Unknown Speaker 7:  
+[01:44:28] Unknown Speaker 6:  
 Seems
 
 [01:44:28] Edward A. Dames:  
@@ -1174,7 +1174,7 @@ I ran across now. I don't know the validity of this, mean yay or nay, but there 
 [01:45:51] Art Bell:  
 Entity.
 
-[01:45:51] Unknown Speaker 8:  
+[01:45:51] Unknown Speaker 7:  
 Mm-hmm. And
 
 [01:45:52] Caller 13 (Ron):  
@@ -1585,7 +1585,7 @@ Yes.
 [02:17:36] Edward A. Dames:  
 No, except for dyslexia. We've had several dyslexics go through, and we can accommodate that. There's there's a couple of things we have to do to to correct the effects, particularly in sketching. Sometimes, for instance, in cardinal directions, when we get into higher stages, and we have to locate things, the dyslexic will often cardinal directions out of phase by ninety degrees. They'll rotate north to east or something like that. The
 
-[02:18:06] Unknown Speaker 9:  
+[02:18:06] Unknown Speaker 8:  
 The
 
 [02:18:06] Art Bell:  
@@ -1642,7 +1642,7 @@ Hollow Earth theory. Oh yes, Hollow Earth theory-the theory that there is more b
 [02:19:24] Edward A. Dames:  
 None of either my military team members or my commercial team members have ever perceived anything like that.
 
-[02:19:32] Unknown Speaker 10:  
+[02:19:32] Unknown Speaker 9:  
 Okay.
 
 [02:19:34] Edward A. Dames:  
@@ -1714,7 +1714,7 @@ I just don't want to comment.
 [02:24:35] Art Bell:  
 No, that's a good general, good general comment. HAARP, this auroral heater. Atmospheric
 
-[02:24:42] Unknown Speaker 13:  
+[02:24:42] Unknown Speaker 10:  
 Heater,
 
 [02:24:43] Art Bell:  
@@ -1735,7 +1735,7 @@ You can relate to that as having been in the armed forces. When you're there, yo
 [02:25:53] Art Bell:  
 You think
 
-[02:25:53] Unknown Speaker 14:  
+[02:25:53] Unknown Speaker 11:  
 About
 
 [02:25:54] Edward A. Dames:  

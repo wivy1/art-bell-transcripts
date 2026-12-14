@@ -4001,7 +4001,7 @@ Can do it, Captain.
 [02:39:50] Art Bell:  
 Stay right there.
 
-[02:40:02] Unknown Speaker 12:  
+[02:40:02] Unknown Speaker 10:  
 To purchase all five hours of tonight's interview with Hacker Captain Crunch, all without commercial interruptions, dial one eight hundred nine one seven four two seven eight and ask for tape number nine seven zero two zero six cost is thirty three dollars and fifty cents. That number is one eight hundred nine one seven four two seven eight. And now back to the best of Art Bell.
 
 [02:40:42] Art Bell:  
@@ -4205,7 +4205,7 @@ Yeah. I also I also was wondering about the DSS satellite chips that they're hac
 [02:47:47] Art Bell:  
 No, I don't. I don't want to get into that. That'll get us in trouble. I I know about that, but I don't want to talk about it. It's satellite service and the various encryption modes. Oh,
 
-[02:47:58] Unknown Speaker 13:  
+[02:47:58] Unknown Speaker 11:  
 Oh,
 
 [02:47:59] Caller 31:  
@@ -4439,7 +4439,7 @@ To the book, anyway. Mitnick was
 [02:56:45] John Draper:  
 Actually able to contact contact the phone company's switching office and actually actually got a tap removed from his line and actually put on the FBI line.
 
-[02:56:55] Unknown Speaker 15:  
+[02:56:55] Unknown Speaker 12:  
 Ha
 
 [02:56:56] Art Bell:  
@@ -4694,7 +4694,7 @@ He was just clicking on her line. Yeah.
 [03:08:20] Art Bell:  
 Why? Now that is one.
 
-[03:08:22] Unknown Speaker 16:  
+[03:08:22] Unknown Speaker 13:  
 Type
 
 [03:08:22] John Draper:  

@@ -435,7 +435,7 @@ Thanks. I really want to ask you to reconsider your position on same gender marr
 [00:45:21] Caller 6 (Marianne):  
 Well, I know this is a big issue, and I've written to you, emailed you about gay issues before, you know, but in my mind, there's no difference between. I remember a couple months ago, God called you, called you up, and and just really was abusive about the fact that you have an interracial marriage.
 
-[00:45:43] Unknown Speaker 4:  
+[00:45:43] Unknown Speaker 3:  
 Mm-hmm.
 
 [00:45:44] Caller 6 (Marianne):  
@@ -996,7 +996,7 @@ Okay.
 [01:18:04] Caller 15:  
 Hysterical.
 
-[01:18:05] Unknown Speaker 5:  
+[01:18:05] Unknown Speaker 4:  
 All right.
 
 [01:18:05] Caller 15:  
@@ -1203,7 +1203,7 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 [01:40:57] Art Bell:  
 Now I want you to listen to the words here. This was said yesterday to be anti-family values. My wife pointed out earlier. If you listen to what she says, she says boyfriend, not husband. I repeat again. This is from my wife. She says boyfriend, not husband.
 
-[01:41:20] Unknown Speaker 6:  
+[01:41:20] Unknown Speaker 5:  
 I don't care about my boyfriend, the boy whose name is Victorino. I don't want him, can't stand him. He was no good, so I. Now come on. What was I supposed to do? He was out of town, and his two friends were so fine.
 
 [01:41:38] Art Bell:  
@@ -1239,7 +1239,7 @@ Yes.
 [01:46:32] Art Bell:  
 All right. New York City and Houston, Texas. Interesting mix. All right. The subject is gay marriage. Let's see what you two can do.
 
-[01:46:39] Unknown Speaker 7:  
+[01:46:39] Unknown Speaker 6:  
 Well,
 
 [01:46:41] Caller 18 (Max):  
@@ -2517,7 +2517,7 @@ That could be cured.
 [03:09:06] Art Bell:  
 Well, look, you know, I can change you drastically by giving you a lobotomy too. You know,
 
-[03:09:13] Unknown Speaker 8:  
+[03:09:13] Unknown Speaker 7:  
 Yeah.
 
 [03:09:14] Art Bell:  

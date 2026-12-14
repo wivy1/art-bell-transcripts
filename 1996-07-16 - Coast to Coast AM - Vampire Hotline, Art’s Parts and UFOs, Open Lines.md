@@ -78,7 +78,7 @@ Yeah, but it's the freshman Republicans
 [00:31:23] Art Bell:  
 Who are restricting the monetarist policy, just like
 
-[00:31:26] Unknown Speaker 4:  
+[00:31:26] Unknown Speaker 2:  
 Herbert
 
 [00:31:26] Caller 1 (Dave):  
@@ -465,7 +465,7 @@ Yeah, and I was just going to say tonight on local news that they were showing t
 [00:58:05] Art Bell:  
 That's the Chupacabra. Chupacabra. It is my mission in life to teach people how to pronounce that. So let's do it. Say Chupa, Chupa, Cabra, Cabra. Now say it all at once. Chupacabra.
 
-[00:58:18] Unknown Speaker 5:  
+[00:58:18] Unknown Speaker 3:  
 Chupacabra.
 
 [00:58:19] Art Bell:  
@@ -537,7 +537,7 @@ I just wanted to call and tell you I think your program is one of the greatest. 
 [01:00:25] Art Bell:  
 Well, if if anything will keep a security guard awake all night long, it'd be something like this. Oh, it's
 
-[01:00:31] Unknown Speaker 6:  
+[01:00:31] Unknown Speaker 4:  
 It's funny.
 
 [01:00:32] Caller 10 (Ray):  
@@ -801,7 +801,7 @@ And you'd have said yes, sure.
 [01:15:25] Caller 13 (Robert):  
 And there's not even four floors to the place. It's a little small place on a corner.
 
-[01:15:30] Unknown Speaker 7:  
+[01:15:30] Unknown Speaker 5:  
 Huh.
 
 [01:15:31] Caller 13 (Robert):  
@@ -1215,49 +1215,49 @@ After after listening to you, I feel in great danger. Listen, I've got to go. Th
 [01:28:38] Art Bell:  
 The stock market yesterday very nearly sucking the vital juices from many investors. The day before, definitely doing so. Volatile. Boris Yeltsin, looking like his vital juices are not exactly at a high point. Vice President says they are, but you've got to wonder about his vital juices altogether. Everybody else, the reporters who saw Yeltsin, think that he looks kind of pale, perhaps drained. Actually, heart trouble. Otherwise, there is not a lot in the news. Bob Dole, I guess. Everybody's wondering about his vital juices. Otherwise, believe it or not, we have for the last couple of hours been talking vampires. I was asked yesterday to reread a fax I had received from somebody who was on the internet-a vampire fax-which I did. Then somebody faxed me and said, " Open a vampire line," and you know me. So I opened a vampire line. I just finished talking to a nurse who admitted she was a vampire for five years. She drank blood, and and she had a ready supply of blood, and she also took it from people who volunteered to give it. So we've been talking about the nature of vampires a little bit. It's been actually very interesting. Right now, my wife is entertaining those with the guts to go up into America Online's chat room. She's up using my name. That's how you'll know it's Ramona because she's using my logon, Art Bell. And if you want to go in and say hello, you may do so. Simply go on America Online, hit keyword up there, and type in Art Bell, and you'll go to this little area where you'll see my photograph, and then check on the grassy knoll. Just check or click on Grassy Knoll, and you'll be in that chat room, and there she will be. So I've got two things. Oh yes, in the Nashville story, I want to find out about that. Doggone it! Where's my Nashville story? Darn it! There is a a story that apparently ran on the Nashville News tonight about a man, a man who swears he was attacked by an alien. It actually ripped up part of his porch and bit his dog. And so, would somebody from Nashville please give me a call and tell me if this is true or baloney? He says it's really true and swears he will take a lie detector test. So an attack in Nashville, maybe. so. How about it, Nashville? Only Nashville, please. East of the Rockies. If anybody knows anything about this story, please call now. 1-800-825-5033. Everybody else, hold off. Hold off. Nashville only at 1-800-825-5033. Reminding you, we return your radio to normal talk tomorrow night. Harry Brown, the Libertarian candidate, will be here. And by the way, thank you for all the faxes regarding vampirism, as it as it relates in your opinion to politicians and attorneys and ex-wives. But I choose not to read them. One politician, Harry Brown, will be here tomorrow night, and we will interview him. He is Libertarian Party's candidate for the presidency. Then on Friday, Courtney Brown, a professor from Emory University, doing a lot of work with remote viewing, is going to be here. His target: Mars. He'll tell you about Mars and more. Now to my vampire line. You are on the air.
 
-[01:32:42] Unknown Speaker 8:  
+[01:32:42] Unknown Speaker 6:  
 Good morning, Mr. Bell.
 
 [01:32:43] Art Bell:  
 Good morning.
 
-[01:32:44] Unknown Speaker 8:  
+[01:32:44] Unknown Speaker 6:  
 Before we start, I'd like to say one thing. After 15 years of coast to coast, it's about time you got around to us.
 
 [01:32:50] Art Bell:  
 Well, I know it is one of those things that I and I don't know how I've overlooked you suckers, but apparently, I have, and that is now over. As you can see, this morning we're doing vampires, and so tell us about it. You claim you are a vampire, right?
 
-[01:33:07] Unknown Speaker 8:  
+[01:33:07] Unknown Speaker 6:  
 Yes, I am.
 
 [01:33:07] Art Bell:  
 Okay, let's hear your story, Van.
 
-[01:33:11] Unknown Speaker 8:  
+[01:33:11] Unknown Speaker 6:  
 Well, I became a vampire on June eighth, nineteen sixty six. I was approximately twenty five years old at the time.
 
 [01:33:17] Art Bell:  
 June
 
-[01:33:19] Unknown Speaker 8:  
+[01:33:19] Unknown Speaker 6:  
 Eighth. I was seduced by a female, and ever since then, I have had to survive off of feeding off of other people.
 
 [01:33:27] Art Bell:  
 All right. Without giving me the the no doubt titillating details of the seduction, would it be fair to say that she traded herself to you for your soul? Yeah,
 
-[01:33:44] Unknown Speaker 8:  
+[01:33:44] Unknown Speaker 6:  
 That would be a fair estimate.
 
 [01:33:48] Art Bell:  
 I mean, was there actually were you bitten? I don't even know if biting is the right word. I don't even know if if that physical act occurs. Now you heard the nurse before this hour. She said she drank blood.
 
-[01:34:02] Unknown Speaker 8:  
+[01:34:02] Unknown Speaker 6:  
 Yes, the drinking blood part is optional. It depends on how you get your nourishment. You can feed off of blood, souls, or emotions.
 
 [01:34:13] Art Bell:  
 Blood, souls, or emotions. So you can take literally take the essence then of another person.
 
-[01:34:21] Unknown Speaker 8:  
+[01:34:21] Unknown Speaker 6:  
 Yes.
 
 [01:34:23] Art Bell:  
@@ -1266,25 +1266,25 @@ And what does that do for you? It nourishes you. It makes you stronger. It makes
 [01:34:30] Unassigned speaker:  
 It...
 
-[01:34:30] Unknown Speaker 8:  
+[01:34:30] Unknown Speaker 6:  
 It does all that. It gives you your nourishment, and it's addictive. You cannot get by without it.
 
 [01:34:40] Art Bell:  
 I've heard that. There have been strange, obscure stories in the news. There was a story, for example, about a wife who I think, I think, was killed by her husband who had seen a movie about vampirism and actually took all drank his wife's blood.
 
-[01:34:59] Unknown Speaker 8:  
+[01:34:59] Unknown Speaker 6:  
 That's entirely possible. Some people get into it just because of a mental state or implanted thought. Others have no choice.
 
 [01:35:10] Art Bell:  
 Don't you think that what you're doing? Do you regard what you're doing? as evil.
 
-[01:35:18] Unknown Speaker 8:  
+[01:35:18] Unknown Speaker 6:  
 I suppose that all depends on which part of it you take. If you actually take a life, or if you deprive somebody of their soul, yes, I
 
 [01:35:29] Art Bell:  
 Consider it evil. The and if you feed on their emotions, if you feed on their being, that is not evil.
 
-[01:35:38] Unknown Speaker 8:  
+[01:35:38] Unknown Speaker 6:  
 I suppose it could be considered evil, but you leave them you leave them whole,
 
 [01:35:44] Art Bell:  
@@ -1293,19 +1293,19 @@ Also. All right. Back on June eighth, nineteen six and six, did this woman tell 
 [01:35:51] Unassigned speaker:  
 In a...
 
-[01:35:51] Unknown Speaker 8:  
+[01:35:51] Unknown Speaker 6:  
 Roundabout way, yes. She did not come right out and say it.
 
 [01:35:58] Art Bell:  
 Then how do you know it happened?
 
-[01:35:59] Unknown Speaker 8:  
+[01:35:59] Unknown Speaker 6:  
 Afterwards, it was brought brought to my attention rather abruptly. You
 
 [01:36:10] Art Bell:  
 Are you then compelled?
 
-[01:36:12] Unknown Speaker 8:  
+[01:36:12] Unknown Speaker 6:  
 Yes, you are. You, like I said, you have no choice. You become addicted, and you have to feed it.
 
 [01:36:19] Art Bell:  
@@ -1803,13 +1803,13 @@ The chupacabra.
 [01:55:17] Art Bell:  
 I well, obviously, we all were thinking that two marks on the dogs on the dog, right? Yes. What he said. So it could have been. Boy, I wonder if the chupa's in Nashville. It could be. moving further north and east. And east, yeah. We will stand by for more reports from Nashville, but it doesn't sound good. Yeah. Alrighty. All right. You take care. Thank you. Yeah. Pretty weird. There is a story about a man again whose porch was scratched or damaged in some manner. His dog was bitten. He saw an alien. He saw some kind of craft. He's willing to take a lie detector test, and this apparently is in the Nashville press. And the first I heard of it was a fax I got, and then several successive calls confirming the story. Very odd. Wildcard line, you're on the on the air. Hello. Hello. Hello. Yes, it is. Turn your radio off, please.
 
-[01:56:23] Unknown Speaker 9:  
+[01:56:23] Unknown Speaker 7:  
 Okay, sure. You know this immortality thing. I wrote you a letter or sent you a fax. You were asking about time travel and immortality.
 
 [01:56:38] Art Bell:  
 Yes.
 
-[01:56:38] Unknown Speaker 9:  
+[01:56:38] Unknown Speaker 7:  
 And I don't know if you remember, I told you about a man in San Jose who was using a machine or something that was invented by Nikola Tesla.
 
 [01:56:49] Art Bell:  
@@ -1818,25 +1818,25 @@ I recall very well, ma'am, and I got your letter.
 [01:56:52] Art Bell:  
 Huh. But but in your letter, then you seemed to back away from what you had told me on the phone.
 
-[01:56:58] Unknown Speaker 9:  
+[01:56:58] Unknown Speaker 7:  
 Well, now this talk that you just had from this from these people, you know, vampires. Actually, vampireism is necessary for time travel, but a different sort. We all are composed of essence, and the experience I had with this machine.
 
 [01:57:16] Art Bell:  
 Yes, but but what I'm what I'm saying to you here on the air, right to your face, is that what you told me on the phone, and then what you told me in the letter were two very different things. You you went all the way away from the machine angle of it into another area, and I was sort of disappointed in that.
 
-[01:57:34] Unknown Speaker 9:  
+[01:57:34] Unknown Speaker 7:  
 Well, I've got to apologize. I tend to wander a little. Please forgive me. Anyway, this idea of taking life force that has come across to us tonight from these people.
 
 [01:57:48] Art Bell:  
 Do you
 
-[01:57:48] Unknown Speaker 9:  
+[01:57:48] Unknown Speaker 7:  
 Believe it? Actually, this machine attracts essence.
 
 [01:57:52] Art Bell:  
 Essence. Do you do you believe what you've been hearing tonight?
 
-[01:57:57] Unknown Speaker 9:  
+[01:57:57] Unknown Speaker 7:  
 I would be a fool to disbelieve it. I mean, you can't believe or disbelieve it on the evidence we have right now. But essence, life essence, can be attracted by a multi-phase oscillator.
 
 [01:58:12] Art Bell:  
@@ -2289,7 +2289,7 @@ Okay. Well, great. And lastly, I was-he was telling me to mention this. I was ta
 [02:21:09] Art Bell:  
 All right.
 
-[02:21:10] Unknown Speaker 11:  
+[02:21:10] Unknown Speaker 8:  
 So.
 
 [02:21:10] Caller 27 (Adam):  
@@ -2634,7 +2634,7 @@ Hey, you know, speaking of Linda Muldaur, I had her husband, Geoff Muldaur.
 [02:37:54] Art Bell:  
 That's Maria Muldaur.
 
-[02:37:55] Unknown Speaker 12:  
+[02:37:55] Unknown Speaker 9:  
 Or
 
 [02:37:55] Caller 34:  
@@ -2790,7 +2790,7 @@ Fox, friend.
 [02:44:58] Art Bell:  
 Tell me how to be successful. Wait a minute! Wait a minute! Wait a minute! Twentieth Century Fox. I don't want a thing to do with them. I hate TV. I don't want the movies. I don't want anything like that. I like radio. I don't. I don't want to go to the next level. Well, depending on the offer, my friend. Anyway, as a matter of fact, did you know that Rush Limbaugh's TV shows? I don't. I don't care about Rush
 
-[02:45:16] Unknown Speaker 13:  
+[02:45:16] Unknown Speaker 10:  
 Limbaugh.
 
 [02:45:17] Caller 37:  
@@ -2799,10 +2799,10 @@ By the way, that's one. One. One thing you should do is concentrate on the topic
 [02:45:24] Art Bell:  
 I have.
 
-[02:45:24] Unknown Speaker 13:  
+[02:45:24] Unknown Speaker 10:  
 And
 
-[02:45:25] Unknown Speaker 14:  
+[02:45:25] Unknown Speaker 11:  
 And
 
 [02:45:25] Art Bell:  

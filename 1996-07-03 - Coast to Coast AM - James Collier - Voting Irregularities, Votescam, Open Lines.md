@@ -2077,7 +2077,7 @@ And in our county, the way they did it was our voting place, our our polling pla
 [01:46:48] James Collier:  
 Right,
 
-[01:46:48] Unknown Speaker 3:  
+[01:46:48] Unknown Speaker 2:  
 Mail
 
 [01:46:49] James Collier:  
@@ -2164,7 +2164,7 @@ Owns AIS.
 [01:49:12] Art Bell:  
 You mean he owns
 
-[01:49:13] Unknown Speaker 4:  
+[01:49:13] Unknown Speaker 3:  
 The
 
 [01:49:13] Caller 19:  
@@ -3664,7 +3664,7 @@ In his own way. I just thought I'd call to see if you recall that event. And
 [03:02:36] Art Bell:  
 Well, I'm glad you remembered it to
 
-[03:02:37] Unknown Speaker 5:  
+[03:02:37] Unknown Speaker 4:  
 Tell
 
 [03:02:38] Caller 41:  
@@ -4138,7 +4138,7 @@ The little kitty electric chair.
 [03:16:06] Caller 47:  
 No.
 
-[03:16:08] Unknown Speaker 6:  
+[03:16:08] Unknown Speaker 5:  
 No,
 
 [03:16:09] Art Bell:  

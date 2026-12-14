@@ -516,13 +516,13 @@ Well, what I would suggest to be done was number one, get him out of office.
 [00:47:31] Art Bell:  
 How's that going to change the nuclear construction in Cuba?
 
-[00:47:35] Unknown Speaker 3:  
+[00:47:35] Unknown Speaker 2:  
 Okay.
 
 [00:47:35] Caller 12 (Larry):  
 Well, like Kennedy, and I was in that thing during Cuba, the Cuban crisis. We need a president with some coolions. I'm Italian, so I hope you would understand what coolions are. To say no, you're not going to do this. Well,
 
-[00:47:53] Unknown Speaker 4:  
+[00:47:53] Unknown Speaker 3:  
 No,
 
 [00:47:53] Art Bell:  
@@ -645,7 +645,7 @@ Are you?
 [00:54:27] Art Bell:  
 Of course, are you really? Yeah, of course. I mean, if you know, I work for a network, and if along the line in the network somebody screws up, and all of a sudden we go off the air, of course I'm subject to the.
 
-[00:54:43] Unknown Speaker 5:  
+[00:54:43] Unknown Speaker 4:  
 No,
 
 [00:54:43] Caller 14:  
@@ -726,7 +726,7 @@ Well, it's about you know it may only be it's about a hundred yards long, but it
 [00:59:09] Art Bell:  
 Huh. Well, I mean, still enough explosive, and you just close that little puppy off, and that'll be, you know, they'll have to come up somewhere else if they're down there. As I said, if they've got to come up and steal sheep and farm animals, then it couldn't be too cool down there. But of course, we know it's not too cool down there, don't we?
 
-[00:59:59] Unknown Speaker 6:  
+[00:59:59] Unknown Speaker 5:  
 Heya, heyo, heya, heyo. Now
 
 [01:00:24] Art Bell:  
@@ -1351,7 +1351,7 @@ Right. I don't. I don't know. I'm kind of up in here about that.
 [01:32:49] Caller 28 (Jason):  
 I I would say the quickening is less apparent where we live here in Peru.
 
-[01:32:54] Unknown Speaker 8:  
+[01:32:54] Unknown Speaker 6:  
 Mm-hmm.
 
 [01:32:55] Caller 28 (Jason):  
@@ -1984,7 +1984,7 @@ You
 [02:12:49] Caller 41:  
 Know, it was cool to be on drugs. You know that sort of thing. Yep. And I'm just wondering if if that's influencing our kids today too.
 
-[02:12:58] Unknown Speaker 9:  
+[02:12:58] Unknown Speaker 7:  
 So.
 
 [02:13:00] Caller 41:  
@@ -2095,7 +2095,7 @@ The only thing that you can't know, though, is as articulate as you are now. May
 [02:17:18] Caller 42:  
 Well, I understand, and that's a that's a different end of the argument. I think you know our personal responsibility. I think that's the basic problem that we have in this country is that we're not taught personal responsibility, and that's something that I suppose our big brother government has to take some credit for. But I think everything we see in society is a manifestation of some part of human nature that would exist regardless of who's in the White House, and you know even regardless of our basic system of government. And I think that the more that we teach personal responsibility and tell the truth all the way across the board, the fewer problems that we'll have. I mean, you know, there's a fairly long list of people who have been quote substance abusers of some sort or another who've Achieved remarkable success, you know, in their own field of endeavor. But as I say, when something is is made illegal, it's a crime to partake, you know, simply because of the fact that it's illegal. But and that drives underground a whole lot of people who who otherwise, well, who are the people next door, you know, and are the people that you respect, you know, because of the secret that they keep.
 
-[02:18:23] Unknown Speaker 10:  
+[02:18:23] Unknown Speaker 8:  
 Well,
 
 [02:18:23] Art Bell:  
@@ -2304,7 +2304,7 @@ Yes, sir.
 [02:27:00] Caller 45:  
 The icon of nighttime talk radio.
 
-[02:27:02] Unknown Speaker 12:  
+[02:27:02] Unknown Speaker 9:  
 Icon.
 
 [02:27:03] Caller 45:  
@@ -2469,7 +2469,7 @@ Yes,
 [02:33:15] Caller 47 (Milton):  
 I know where he can get it for eight bucks.
 
-[02:33:17] Unknown Speaker 13:  
+[02:33:17] Unknown Speaker 10:  
 Well,
 
 [02:33:18] Art Bell:  
@@ -2571,7 +2571,7 @@ He works, sir, for the U.S. Customs Service, and he's awake at this hour because
 [02:37:10] Caller 49 (Keith):  
 Fraud. Then we need to trace that and get this fool busted.
 
-[02:37:14] Unknown Speaker 14:  
+[02:37:14] Unknown Speaker 11:  
 He's breaking the law.
 
 [02:37:17] Art Bell:  

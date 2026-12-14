@@ -1527,7 +1527,7 @@ Not not entirely with respect to drugs. We went downhill Then you are correct, b
 [02:02:30] Caller 22 (Russell):  
 Had a spiritual leader in the White House by the name of Ronald Reagan, who is a very, is a. I don't know if most people knows he's a very religious, very God-fearing man.
 
-[02:02:40] Unknown Speaker 6:  
+[02:02:40] Unknown Speaker 1:  
 Yes,
 
 [02:02:40] Caller 22 (Russell):  
@@ -1710,7 +1710,7 @@ They have put them on controlled substance list, and eventually, sir, that's goi
 [02:17:58] Caller 25:  
 What are you going to Obviously.
 
-[02:18:02] Unknown Speaker 9:  
+[02:18:02] Unknown Speaker 2:  
 Obviously,
 
 [02:18:03] Art Bell:  

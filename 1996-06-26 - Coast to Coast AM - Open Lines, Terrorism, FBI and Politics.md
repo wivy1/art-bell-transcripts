@@ -1578,7 +1578,7 @@ You know, but I think it's time to let Gabriel's horn fly and see what happens.
 [01:51:03] Art Bell:  
 I have it here. Matter of fact, I have it here. Somebody was worried that if I were to play a good representative Gabriel's horn, maybe I could set the whole thing actually in motion. You know, being heard on so many zillions of radio stations, with all of this radiation going heavenly, that somebody would hear it, and the whole thing would start rolling by mistake, kind of like a mistaken nuclear war.
 
-[01:51:34] Unknown Speaker 4:  
+[01:51:34] Unknown Speaker 2:  
 Yeah.
 
 [01:51:39] Art Bell:  

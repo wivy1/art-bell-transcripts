@@ -346,7 +346,7 @@ That's one small step for man, one giant leap for mankind.
 [00:24:44] David John Oates:  
 And now coming backwards, a man will spacewalk at three speed.
 
-[00:24:49] Unknown Speaker 3:  
+[00:24:49] Unknown Speaker 1:  
 Man will spacewalk. Man will spacewalk. Man will spacewalk. Yeah.
 
 [00:24:59] David John Oates:  
@@ -361,7 +361,7 @@ Right.
 [00:25:39] Art Bell:  
 And I have noticed that there are many times that in my mind, I'm always a little bit ahead of what my mouth is doing.
 
-[00:25:48] Unknown Speaker 4:  
+[00:25:48] Unknown Speaker 2:  
 Right.
 
 [00:25:48] Art Bell:  
@@ -370,7 +370,7 @@ And I'm considering my next sentence or whatever. And there are many times when 
 [00:25:59] David John Oates:  
 Absolutely, it happens all the time. How many times have you know you've been you've been talking to someone, for example, and you're thinking something, you are just about to say that, and then the other person in the room says it before you say it.
 
-[00:26:13] Unknown Speaker 3:  
+[00:26:13] Unknown Speaker 1:  
 Oh
 
 [00:26:13] Art Bell:  
@@ -394,7 +394,7 @@ I have some stunning reversals on O.J. Simpson. O.J. Simpson is-I love doing his
 [00:28:24] David John Oates:  
 Listen very carefully to what O.J. is saying forwards.
 
-[00:28:27] Unknown Speaker 4:  
+[00:28:27] Unknown Speaker 2:  
 All right.
 
 [00:28:28] David John Oates:  
@@ -403,7 +403,7 @@ In this next example.
 [00:28:29] Art Bell:  
 Okay, here we go.
 
-[00:28:30] Unknown Speaker 7:  
+[00:28:30] Unknown Speaker 3:  
 The worst thing you can have that you can ever have is have your argument tape. I I would say anybody out there that's married or in a relationship, just turn a tape recorder on the next time you have an argument and play it back. You will
 
 [00:28:43] Art Bell:  
@@ -415,31 +415,31 @@ Yeah, right. I'll just play that one more section forwards again because that's 
 [00:28:55] Art Bell:  
 You. All right.
 
-[00:28:57] Unknown Speaker 7:  
+[00:28:57] Unknown Speaker 3:  
 Turn a tape recorder on the next time you have an argument and play it back. You will not believe that was you.
 
 [00:29:02] David John Oates:  
 And backwards he says, I skinned them all.
 
-[00:29:07] Unknown Speaker 7:  
+[00:29:07] Unknown Speaker 3:  
 I skinned them all. I skinned them all. I skinned them all.
 
 [00:29:12] David John Oates:  
 And what I and what I want to do now is just play it forwards and backwards, forwards and backwards at at the precise point where the reversal occurs. In essence, all we just turn a tape recorder on next time, and that is the exact word that caused that speech reversal to occur. So here it is: forwards, backwards, forwards, backwards.
 
-[00:29:33] Unknown Speaker 7:  
+[00:29:33] Unknown Speaker 3:  
 Just turn the tape recorder on the next time. Now it's getting tomorrow. Just turn the tape recorder on the next time. Now it's getting tomorrow.
 
 [00:29:42] David John Oates:  
 And there's
 
-[00:29:42] Unknown Speaker 7:  
+[00:29:42] Unknown Speaker 3:  
 OJ
 
 [00:29:43] David John Oates:  
 Simpson.
 
-[00:29:43] Unknown Speaker 8:  
+[00:29:43] Unknown Speaker 4:  
 Quite
 
 [00:29:45] David John Oates:  
@@ -481,7 +481,7 @@ Wait a minute. Wait a minute. Say that again. Never see lovers.
 [00:31:15] Art Bell:  
 No, no. I'm sorry. Never see lovers.
 
-[00:31:18] Unknown Speaker 9:  
+[00:31:18] Unknown Speaker 5:  
 Never see lovers.
 
 [00:31:23] Art Bell:  
@@ -499,7 +499,7 @@ Damn, damn your lust. Never see lovers.
 [00:31:37] Art Bell:  
 All right. Now give me the give me the reverse playback of that again.
 
-[00:31:42] Unknown Speaker 7:  
+[00:31:42] Unknown Speaker 3:  
 Okay.
 
 [00:31:53] Art Bell:  
@@ -511,7 +511,7 @@ Damn your lust. Never see lovers. That's right. Now let's do another one on the 
 [00:32:12] Art Bell:  
 Okay. One because
 
-[00:32:15] Unknown Speaker 7:  
+[00:32:15] Unknown Speaker 3:  
 Because at one point I couldn't speak. I wanted to speak on NBC, and that is the only aborted interview.
 
 [00:32:21] David John Oates:  
@@ -523,7 +523,7 @@ Okay, now so damn it! You...
 [00:32:36] David John Oates:  
 Saying, Damn it! You see men. I give snow. Is snow a street name for cocaine? Damn it! You see men.
 
-[00:32:45] Unknown Speaker 7:  
+[00:32:45] Unknown Speaker 3:  
 I give snow.
 
 [00:32:48] Art Bell:  
@@ -538,7 +538,7 @@ Okay, I heard that. Not as clearly, perhaps, as some of the others, but it was i
 [00:33:05] David John Oates:  
 Yeah. Okay. Okay. So let's look at some more on O.J. Simpson. Reverse speech has a fairly peculiar complementarity. What you're saying forwards will generally relate to what's being saying in reverse. So, in light of that, here he is talking about the American institution block block blocking him from making his from making some money. So here it is forward.
 
-[00:33:33] Unknown Speaker 7:  
+[00:33:33] Unknown Speaker 3:  
 I've been a good American. I'm just as innocent as any of them. I should have the right to support my family and earn a living, and they have been blocking me or attempting to block me in
 
 [00:33:44] David John Oates:  
@@ -553,7 +553,7 @@ And backwards he says he cowed when you missed your aim. He cowed my bay bayonet
 [00:34:08] Art Bell:  
 All right.
 
-[00:34:09] Unknown Speaker 7:  
+[00:34:09] Unknown Speaker 3:  
 In Harlem, it's destroying me. Harlem, my baby. In Harlem, it's destroying me. Harlem, my baby. In Harlem, it's destroying me. Harlem, my
 
 [00:34:21] Art Bell:  
@@ -592,7 +592,7 @@ All right. Now have you studied yourself? You're an interesting case because you
 [00:35:41] David John Oates:  
 Well, surprisingly enough, when I have a when I have my speech stutter, which is my speech impediment, I have very few reversals on my actual speech impediment. But when I speak normally, you know, and I have the normal stutters and pauses that everyone does. That is where you'll find the reversals.
 
-[00:36:02] Unknown Speaker 4:  
+[00:36:02] Unknown Speaker 2:  
 Absolutely.
 
 [00:36:03] David John Oates:  
@@ -622,10 +622,10 @@ All right.
 [00:36:54] David John Oates:  
 All right. So let's look at. We'll just look at a couple. First of all, let's look at the live commentary of the President Kennedy assassination in Dallas, Texas. This is a fascinating example because, like the Neil Armstrong, it's live and on the spot. So this is actually catching his actual thoughts as the shooting was occurring. All right. See here we have it forwards
 
-[00:37:18] Unknown Speaker 11:  
+[00:37:18] Unknown Speaker 6:  
 First. Boston Hospital. There has been a shooting. Boston Hospital has been advised to stand by for a severe gunshot wound. The
 
-[00:37:25] Unknown Speaker 3:  
+[00:37:25] Unknown Speaker 1:  
 President's car is now going past me.
 
 [00:37:28] David John Oates:  
@@ -640,10 +640,10 @@ Look out.
 [00:37:41] Art Bell:  
 Well, it sure does.
 
-[00:37:42] Unknown Speaker 3:  
+[00:37:42] Unknown Speaker 1:  
 He shot bad.
 
-[00:37:45] Unknown Speaker 12:  
+[00:37:45] Unknown Speaker 7:  
 Hold it. Look
 
 [00:37:50] David John Oates:  
@@ -682,16 +682,16 @@ Not? It was it was as clear as the forward. Right.
 [00:39:47] David John Oates:  
 Okay. Let's try one more on him, and if this doesn't work, we'll move on to someone else. We've actually done quite an extensive study on the Kennedy assassination reversals on most of the key players. So, here he is being interviewed just after the assassination.
 
-[00:40:06] Unknown Speaker 3:  
+[00:40:06] Unknown Speaker 1:  
 Right. These people have given me a hearing without legal representation or anything. I didn't shoot anybody, not you.
 
 [00:40:14] David John Oates:  
 Right. Okay. We'll try this backwards. He says the killer was careful.
 
-[00:40:19] Unknown Speaker 3:  
+[00:40:19] Unknown Speaker 1:  
 Yes. Yes. Yes. Yes. Yes.
 
-[00:40:25] Unknown Speaker 14:  
+[00:40:25] Unknown Speaker 8:  
 Yes.
 
 [00:40:26] David John Oates:  
@@ -703,7 +703,7 @@ No. I no, I I couldn't verify that that's what I heard.
 [00:40:33] David John Oates:  
 Yeah, okay, no, that's fine. It's it it it it's a radio interview way back then. So, okay, well look, let's move on to kids. Okay,
 
-[00:40:42] Unknown Speaker 3:  
+[00:40:42] Unknown Speaker 1:  
 All right.
 
 [00:40:43] David John Oates:  
@@ -796,7 +796,7 @@ Yeah.
 [00:49:46] Art Bell:  
 All right, and again, the contention is, if somebody, for example, is lying,
 
-[00:49:50] Unknown Speaker 15:  
+[00:49:50] Unknown Speaker 9:  
 Yeah,
 
 [00:49:50] Art Bell:  
@@ -808,7 +808,7 @@ Don't say that too loud, please.
 [00:49:58] David John Oates:  
 I have a little bit of fear about when this thing launches. Well, I'm launching now. You know, I decided six months ago that it was time to finally get this thing out. I've been sitting on it for so long, you know.
 
-[00:50:10] Unknown Speaker 17:  
+[00:50:10] Unknown Speaker 10:  
 Well,
 
 [00:50:10] Art Bell:  
@@ -823,7 +823,7 @@ It's true. All right, let's try another example. And again, I'm depending on you
 [00:51:32] David John Oates:  
 That's fine. Well, let's look at a couple more kids, okay? Because that, because kids, because kids are so clear. You know. All right.
 
-[00:51:37] Unknown Speaker 18:  
+[00:51:37] Unknown Speaker 11:  
 All right.
 
 [00:51:37] Art Bell:  
@@ -838,7 +838,7 @@ Right. And
 [00:51:51] David John Oates:  
 Listen, this one's so clear. I think you're better hear this with, with, without me telling you.
 
-[00:51:56] Unknown Speaker 4:  
+[00:51:56] Unknown Speaker 2:  
 All
 
 [00:51:57] David John Oates:  
@@ -847,7 +847,7 @@ Right. Run it backwards at three speeds. Listen to very carefully and tell me wh
 [00:52:01] Art Bell:  
 All right.
 
-[00:52:06] Unknown Speaker 19:  
+[00:52:06] Unknown Speaker 12:  
 Daddy
 
 [00:52:13] David John Oates:  
@@ -886,7 +886,7 @@ But anyway, here's another one of kids. This is this is at I think it's 14 month
 [00:55:45] Art Bell:  
 Oh, Jesus! Oh, yeah, it's quite clear.
 
-[00:55:55] Unknown Speaker 22:  
+[00:55:55] Unknown Speaker 13:  
 Yeah,
 
 [00:55:56] David John Oates:  
@@ -898,7 +898,7 @@ Because
 [00:56:20] David John Oates:  
 We can now have a way to trace the cognitive processes of children as they grow up. I do a lot of work with kids, and I've had a couple of kids being brought to me who have been a fairly traumatic experiences. And one of the problems facing child psychologists is what is this kid thinking? I mean, what is really going on inside this child's mind?
 
-[00:56:45] Unknown Speaker 4:  
+[00:56:45] Unknown Speaker 2:  
 Reverse
 
 [00:56:46] David John Oates:  
@@ -919,7 +919,7 @@ And this is a fairly long one, but you should be able to pick it out now. She sa
 [00:57:52] Art Bell:  
 Right, let's see.
 
-[00:57:53] Unknown Speaker 23:  
+[00:57:53] Unknown Speaker 14:  
 She
 
 [00:57:53] David John Oates:  
@@ -928,25 +928,25 @@ Wants the wealth, but
 [00:57:56] Art Bell:  
 I
 
-[00:57:56] Unknown Speaker 24:  
+[00:57:56] Unknown Speaker 15:  
 Got as much money.
 
-[00:58:00] Unknown Speaker 4:  
+[00:58:00] Unknown Speaker 2:  
 She wants
 
-[00:58:00] Unknown Speaker 25:  
+[00:58:00] Unknown Speaker 16:  
 The
 
-[00:58:01] Unknown Speaker 24:  
+[00:58:01] Unknown Speaker 15:  
 Wealth,
 
-[00:58:07] Unknown Speaker 4:  
+[00:58:07] Unknown Speaker 2:  
 But I got as much money. She wants the wealth, but I got as much money. And
 
 [00:58:09] David John Oates:  
 That one should have been fairly clear. Yeah, and that anyone who knows Will Be Goldberg is going to know that's a fairly typical of the. And I have just lost my sound program, and here it comes after. All
 
-[00:58:18] Unknown Speaker 4:  
+[00:58:18] Unknown Speaker 2:  
 Right.
 
 [00:58:20] David John Oates:  
@@ -964,7 +964,7 @@ Can you name which wire service that is?
 [00:58:54] David John Oates:  
 Gee whiz, I don't know offhand. I know my pub, my pub, my publisher's listening to this in to you tonight. He might like to call in and let you know. I'm not too sure. My book's coming out in six weeks' time. In point of fact, I'm I've got four. I'm releasing four books. So for the next year, that release all my findings, and we've already contacted the wire services. They have, they have agreed to to carry the story.
 
-[00:59:24] Unknown Speaker 3:  
+[00:59:24] Unknown Speaker 1:  
 Maybe
 
 [00:59:25] David John Oates:  
@@ -1057,7 +1057,7 @@ My speech. That's that's fine. Go ahead.
 [01:03:31] David John Oates:  
 Yeah.
 
-[01:03:33] Unknown Speaker 3:  
+[01:03:33] Unknown Speaker 1:  
 How old? How old are you? Since I was 17. And you're. Ah, older. I'm 47. And
 
 [01:03:39] David John Oates:  
@@ -1144,7 +1144,7 @@ Okay, let me find let me find some stuff on Vincent
 [01:11:41] Art Bell:  
 Foster. Oh yes, oh please, by all means, oh by all means.
 
-[01:11:44] Unknown Speaker 29:  
+[01:11:44] Unknown Speaker 17:  
 Okay,
 
 [01:11:44] David John Oates:  
@@ -1156,7 +1156,7 @@ All right.
 [01:12:20] Bill Clinton:  
 When we were little bitty kids, he was a remarkable man, and
 
-[01:12:24] Unknown Speaker 30:  
+[01:12:24] Unknown Speaker 18:  
 I'm listening. The special counsel says he's going to look into that too. Is that fair game?
 
 [01:12:30] Bill Clinton:  
@@ -1168,7 +1168,7 @@ Business, counsel. Okay, and backwards he says. Now this is fairly long, so I'll
 [01:13:03] Art Bell:  
 Alright.
 
-[01:13:05] Unknown Speaker 7:  
+[01:13:05] Unknown Speaker 3:  
 Silly hit nerves are worn. They killed to stay, get out of it. Silly hit nerves are worn. They killed to stay, get out of it. Okay,
 
 [01:13:21] Art Bell:  
@@ -1177,7 +1177,7 @@ Now that one was not as clear to me.
 [01:13:23] David John Oates:  
 Right. Let me. Okay. Yeah, it's fairly long. That's the trouble. Let me. Let me just turn the treble up. We'll do it one more time and see when we get when we get into the long ones. It gets a bit tough. Let's try again.
 
-[01:13:37] Unknown Speaker 7:  
+[01:13:37] Unknown Speaker 3:  
 Silly hit.
 
 [01:13:42] David John Oates:  
@@ -1192,13 +1192,13 @@ Right.
 [01:13:46] Art Bell:  
 Silly hit. That was very clear and deteriorated. Then
 
-[01:13:49] Unknown Speaker 31:  
+[01:13:49] Unknown Speaker 19:  
 I
 
 [01:13:50] David John Oates:  
 Couldn't. Right. Okay. Essentially, what I'm getting,
 
-[01:13:52] Unknown Speaker 32:  
+[01:13:52] Unknown Speaker 20:  
 Well,
 
 [01:13:53] Art Bell:  
@@ -1228,7 +1228,7 @@ That's quite clear.
 [01:15:55] David John Oates:  
 Yes, that one's quite clear. Now, okay. Now listen to what the reporter says. This is now the reporter hears that and then responds forward.
 
-[01:16:03] Unknown Speaker 33:  
+[01:16:03] Unknown Speaker 21:  
 If a Republican Congress sent you legislation cracking down on abortion, would you sign
 
 [01:16:08] David John Oates:  
@@ -1237,16 +1237,16 @@ It? And backwards he says, I now see you will show them. So what he so what happ
 [01:16:31] Art Bell:  
 I've got
 
-[01:16:33] Unknown Speaker 7:  
+[01:16:33] Unknown Speaker 3:  
 You. And I'll see doing the showman.
 
 [01:16:34] Art Bell:  
 And
 
-[01:16:36] Unknown Speaker 7:  
+[01:16:36] Unknown Speaker 3:  
 I'll see doing the showman. And I'll
 
-[01:16:39] Unknown Speaker 34:  
+[01:16:39] Unknown Speaker 22:  
 See doing the showman. I
 
 [01:16:41] Art Bell:  
@@ -1258,7 +1258,7 @@ Correct. Correct. It does hold together. One of the reasons why I do it in three
 [01:17:07] Art Bell:  
 I've
 
-[01:17:08] Unknown Speaker 35:  
+[01:17:08] Unknown Speaker 23:  
 Got
 
 [01:17:08] David John Oates:  
@@ -1270,7 +1270,7 @@ All right, David, we've got about 12 more minutes, so hit us with some of your b
 [01:17:41] David John Oates:  
 Let's. Ah, look, this is a classic one. This one got me into a lot of trouble in Australia. This is I'm just going down my computer screen now and just pulling out some simple sound.
 
-[01:17:51] Unknown Speaker 36:  
+[01:17:51] Unknown Speaker 24:  
 Sure. Sure.
 
 [01:17:52] David John Oates:  
@@ -1285,13 +1285,13 @@ Alcohol.
 [01:18:14] David John Oates:  
 So he wins the election, and a reporter very sarcastically says to him, " Well, how do you plan to celebrate?" And he replies, " Forward several cups of tea."
 
-[01:18:24] Unknown Speaker 38:  
+[01:18:24] Unknown Speaker 25:  
 Yeah,
 
 [01:18:24] David John Oates:  
 Here we are.
 
-[01:18:26] Unknown Speaker 3:  
+[01:18:26] Unknown Speaker 1:  
 What's your celebration
 
 [01:18:35] David John Oates:  
@@ -1333,7 +1333,7 @@ But on the on the other hand, don't don't don't really hold back either. I mean,
 [01:19:41] David John Oates:  
 Okay, listen, listen, look, here's a man. How many times have you has people out there gone into business with someone and they've been completely ripped off? Okay, wouldn't you love to know what your potential partner is thinking? Okay, now here's a man I was going to go into business with in Australia, and so here's here's here's a small section of our business discussion. Right.
 
-[01:20:09] Unknown Speaker 3:  
+[01:20:09] Unknown Speaker 1:  
 Yes, I agree with you. I agree. That way, if we can take sole rights you going to be publishing the book?
 
 [01:20:19] Art Bell:  
@@ -1543,7 +1543,7 @@ Hi, Marty.
 [01:42:04] Caller 1 (Marty):  
 Hi. I wanted to ask a question. You know, you had Richard C. Hoagland on last Friday night, and he was talking about the superconductivity.
 
-[01:42:15] Unknown Speaker 45:  
+[01:42:15] Unknown Speaker 26:  
 Mm-hmm.
 
 [01:42:16] Caller 1 (Marty):  
@@ -1669,7 +1669,7 @@ So that you could determine what sort of man he is. But you only got two minutes
 [01:49:05] Art Bell:  
 Let's take the word kook. Yeah, that's what that caller said. Sometimes you have kooks on. A lot of times, the the use of the word kook, when you examine it carefully, comes from somebody who simply is suddenly being exposed to a new idea that they don't understand. So to them, it is kooky. That doesn't make it kooky, it just makes it kooky from your perspective or your lack of understanding. So that's what we do here. Sometimes we have kooky people on, but sometimes they're really not so kooky. After you, after you, you know, you've had an opportunity to sit down and think about it a little bit. You start to you're provoked and you begin to think about it. Then all of a sudden, it doesn't seem quite so kooky. I love that kind of stuff, you know I do. Art thought you might find this interesting. I normally listen to Dreamland, but due to increased business, I don't normally listen during the week anymore. I just can't get getting old, I guess. Anyway, There was a news bulletin handed to Rush this afternoon, and it's not verbatim, but it basically says the following: The President, Bill Clinton, announced today a new space policy that will benefit all of the people of the world. He announced a policy to put robot space vehicles on Mars by the year 2000, thereby expanding the space program and opening up Earth to quote free and fair trade with anyone or anything occupying other worlds. End quote.
 
-[01:50:49] Unknown Speaker 46:  
+[01:50:49] Unknown Speaker 27:  
 Amazing.
 
 [01:50:51] Art Bell:  
@@ -1723,7 +1723,7 @@ Yes, that
 [01:53:14] Art Bell:  
 Is affirmed in reverse speech. If you lie, okay. That is contradicted in reverse speech.
 
-[01:53:19] Unknown Speaker 47:  
+[01:53:19] Unknown Speaker 28:  
 Aha!
 
 [01:53:19] Caller 3 (Bennett):  
@@ -1813,7 +1813,7 @@ You poor thing, you.
 [01:56:24] Caller 5 (Alan):  
 Oh, it's great. In Honolulu.
 
-[01:56:25] Unknown Speaker 51:  
+[01:56:25] Unknown Speaker 29:  
 What is?
 
 [01:56:26] Art Bell:  
@@ -1918,7 +1918,7 @@ Sing it to me. It
 [01:58:50] Caller 6 (Les):  
 It it has the, it kind of sounds like water dripping.
 
-[01:58:53] Unknown Speaker 55:  
+[01:58:53] Unknown Speaker 30:  
 Do do do do do do.
 
 [01:58:54] Art Bell:  
@@ -1981,7 +1981,7 @@ Let me tell you. Yeah, I was kicking back for a while. Let me tell you about the
 [02:00:06] Art Bell:  
 Yeah,
 
-[02:00:07] Unknown Speaker 57:  
+[02:00:07] Unknown Speaker 31:  
 I
 
 [02:00:07] Caller 7 (Charlie):  
@@ -1990,7 +1990,7 @@ Know, and helped himself to the Northeast. I know, and you got these idiots in U
 [02:00:21] Art Bell:  
 Well, you're not demonstrating how brilliantly environmentalist he is. You're demonstrating how brilliantly political he is. In other words, he
 
-[02:00:31] Unknown Speaker 58:  
+[02:00:31] Unknown Speaker 32:  
 Doesn't give he doesn't give
 
 [02:00:31] Art Bell:  
@@ -2440,7 +2440,7 @@ Yes.
 [02:23:18] Caller 12:  
 Usually the crickets there are deafening. Nothing. Nothing. No. And the air was a vacuum. And I looked down into this little pool of water and I saw this little tiny baby, maybe nine months old, with a little white dress on, laying in the bottom of the water. Now she wasn't there when we sat down there. You know, just talking and looking into the water.
 
-[02:23:42] Unknown Speaker 67:  
+[02:23:42] Unknown Speaker 33:  
 Huh.
 
 [02:23:42] Caller 12:  
@@ -2611,7 +2611,7 @@ Oh, yes, it was. I
 [02:35:06] Caller 15 (Matt):  
 Was kind of got into listening a little bit of you know back when the big rock music scare and all the satanic stuff.
 
-[02:35:12] Unknown Speaker 70:  
+[02:35:12] Unknown Speaker 34:  
 The
 
 [02:35:12] Art Bell:  
@@ -2896,7 +2896,7 @@ You're you you are paralyzed. She said because if you didn't, you would get up a
 [02:51:23] Art Bell:  
 I I don't think so.
 
-[02:51:26] Unknown Speaker 75:  
+[02:51:26] Unknown Speaker 35:  
 I've
 
 [02:51:27] Caller 19 (Jane):  
@@ -2911,7 +2911,7 @@ That was that was
 [02:51:38] Art Bell:  
 Interesting.
 
-[02:51:39] Unknown Speaker 76:  
+[02:51:39] Unknown Speaker 36:  
 Interesting.
 
 [02:51:39] Caller 19 (Jane):  
@@ -2923,7 +2923,7 @@ Yes, he did. Well, sometimes it is in metaphors. Sometimes it's quite clear, and
 [02:52:02] Caller 19 (Jane):  
 Yeah, that'd be fun.
 
-[02:52:03] Unknown Speaker 78:  
+[02:52:03] Unknown Speaker 37:  
 Okay,
 
 [02:52:04] Art Bell:  

@@ -1701,7 +1701,7 @@ Great, thank you.
 [01:52:26] Caller 10:  
 I want to tell you that I've got a question ask, but first of all, I want to tell you about animals.
 
-[01:52:33] Unknown Speaker 12:  
+[01:52:33] Unknown Speaker 11:  
 Yes.
 
 [01:52:34] Caller 10:  
@@ -1713,13 +1713,13 @@ Tonight.
 [01:52:44] Caller 10:  
 Today, well, actually, the last few days.
 
-[01:52:47] Unknown Speaker 13:  
+[01:52:47] Unknown Speaker 12:  
 Huh.
 
 [01:52:48] Caller 10:  
 Follows me from room to room. She's never done that before. Creeping from the living room into the bedroom to sleep at night. She comes in in little stages, like little sneaking in, you know.
 
-[01:52:58] Unknown Speaker 14:  
+[01:52:58] Unknown Speaker 13:  
 Uh huh.
 
 [01:52:59] Caller 10:  
@@ -2038,7 +2038,7 @@ True.
 [02:07:12] Caller 14 (James):  
 Okay.
 
-[02:07:12] Unknown Speaker 15:  
+[02:07:12] Unknown Speaker 14:  
 What
 
 [02:07:13] Jim Berkland:  
@@ -2107,7 +2107,7 @@ A matter of fact, I've got a call into Richard. I think he's back from Europe, o
 [02:08:44] Jim Berkland:  
 Yeah, he talked me into going back to Wyoming to the Cody Conference a couple years ago, and I gave a paper on the face on Mars, wondering why my other geologic colleagues weren't saying, " Hey, this thing doesn't look natural."
 
-[02:08:53] Unknown Speaker 16:  
+[02:08:53] Unknown Speaker 15:  
 Huh.
 
 [02:08:54] Jim Berkland:  
@@ -2242,7 +2242,7 @@ Helmut Tributsch, and he actually he lectured here at Stanford for a semester, a
 [02:14:34] Caller 16:  
 Would
 
-[02:14:35] Unknown Speaker 17:  
+[02:14:35] Unknown Speaker 16:  
 Yeah.
 
 [02:14:36] Caller 16:  
@@ -2260,13 +2260,13 @@ S C H Tributsch.
 [02:14:48] Caller 16:  
 S
 
-[02:14:48] Unknown Speaker 18:  
+[02:14:48] Unknown Speaker 17:  
 C
 
 [02:14:48] Jim Berkland:  
 H Oh. While you're at it, let me talk to the author Thurston Clarke. Thurston Clarke C L A R K E, who got a Guggenheim And got a National Geographic award for previous books. He's recently come out with a book called California Fault, and he starts at the north end of the San Andreas and works his way clear down to about the Mexican border, talking to people such as myself. I've got a large part of the chapter in there, and he interviews predictors and cultists and historians. It's really an excellent sociological study. And if you want to get to the right to the trace, it's chapter twenty-eight: Lost Cats and Smashed Pigeons.
 
-[02:15:34] Unknown Speaker 19:  
+[02:15:34] Unknown Speaker 18:  
 Chapter twenty-eight.
 
 [02:15:36] Jim Berkland:  
@@ -2585,7 +2585,7 @@ Houston. Houston.
 [02:32:56] Caller 19 (Melissa):  
 Hi, Melissa. Another fascinating, a very interesting guest, Art. Thank you. As always, I wanted to ask both of you if you are aware that beginning this month, the entire West Coast from Mexico to Seattle will be having a multi-jurisdictional task force exercise. Exercise 140, I think they call it.
 
-[02:33:18] Unknown Speaker 20:  
+[02:33:18] Unknown Speaker 19:  
 Really?
 
 [02:33:19] Caller 19 (Melissa):  
@@ -2723,7 +2723,7 @@ Yes.
 [02:38:57] Caller 20 (Smokin’ Joe):  
 And they have a Fortean Times. I really love that website. It's my favorite.
 
-[02:39:02] Unknown Speaker 21:  
+[02:39:02] Unknown Speaker 20:  
 Huh.
 
 [02:39:05] Caller 20 (Smokin’ Joe):  
@@ -2833,7 +2833,7 @@ Well, keep them small.
 [02:42:14] Art Bell:  
 This program, the one we're doing right now, is going to repeat Sunday night, Monday morning.
 
-[02:42:21] Unknown Speaker 22:  
+[02:42:21] Unknown Speaker 21:  
 Oh. Oh,
 
 [02:42:22] Art Bell:  

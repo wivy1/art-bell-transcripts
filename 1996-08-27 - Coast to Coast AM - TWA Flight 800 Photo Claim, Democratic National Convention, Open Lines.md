@@ -785,7 +785,7 @@ It just so happens that Bill Clinton is a little bit better at it than anybody e
 [01:18:06] Caller 18:  
 But just look at the economic theory. It's a complete non sequitur of this Republican renegade Congress. They're going to cut taxes and stimulate people to work harder, right? That's what they say. And yet, at the same time, they say
 
-[01:18:19] Unknown Speaker 5:  
+[01:18:19] Unknown Speaker 4:  
 They'll
 
 [01:18:19] Art Bell:  
@@ -854,7 +854,7 @@ Well, yes. On that one point, we can agree, and I do agree. Of course, they're d
 [01:22:28] Art Bell:  
 Good an occupation as that, unless you're kissing rats.
 
-[01:22:37] Unknown Speaker 6:  
+[01:22:37] Unknown Speaker 5:  
 It's good.
 
 [01:22:38] Art Bell:  
@@ -1109,10 +1109,10 @@ Him? Well, because it's fashionable to do that now. That's why I I thought my ra
 [01:43:17] Art Bell:  
 Top of the morning.
 
-[01:43:27] Unknown Speaker 7:  
+[01:43:27] Unknown Speaker 6:  
 Oh
 
-[01:43:28] Unknown Speaker 8:  
+[01:43:28] Unknown Speaker 7:  
 Shit!
 
 [01:43:28] Art Bell:  
@@ -1526,7 +1526,7 @@ Oh yeah, the tiger.
 [02:05:39] Art Bell:  
 Mm-hmm. And and and their pets, and I'm sure they're very friendly animals, but I wouldn't know that if I were to encounter one, you know, like in a hotel there in Las Vegas.
 
-[02:05:50] Unknown Speaker 9:  
+[02:05:50] Unknown Speaker 8:  
 Uh-huh. And
 
 [02:05:51] Art Bell:  
@@ -1598,7 +1598,7 @@ Uh huh.
 [02:07:37] Art Bell:  
 It was arranged for then.
 
-[02:07:39] Unknown Speaker 10:  
+[02:07:39] Unknown Speaker 9:  
 Huh.
 
 [02:07:40] Art Bell:  
@@ -1826,7 +1826,7 @@ I sent you a fax a few weeks ago. I think caught your attention about flowers on
 [02:15:05] Art Bell:  
 Oh, that's right. Yeah.
 
-[02:15:06] Unknown Speaker 13:  
+[02:15:06] Unknown Speaker 10:  
 Oh,
 
 [02:15:07] Caller 34 (Greg):  
@@ -2111,7 +2111,7 @@ Well, well, okay, but again, you're enforcing on a reservation, right? In downto
 [02:29:49] Caller 36 (Don):  
 No,
 
-[02:29:50] Unknown Speaker 14:  
+[02:29:50] Unknown Speaker 11:  
 No,
 
 [02:29:52] Art Bell:  
@@ -2216,7 +2216,7 @@ Yeah. Well, we're look. We're lucky we didn't see the bug you talked about crawl
 [02:35:43] Caller 39 (Sean):  
 Hi. Hi, Art Bell.
 
-[02:35:44] Unknown Speaker 15:  
+[02:35:44] Unknown Speaker 12:  
 Hello.
 
 [02:35:45] Caller 39 (Sean):  
@@ -2246,7 +2246,7 @@ Yes.
 [02:36:00] Caller 39 (Sean):  
 Well, I happen to to work for the Seattle Police Department.
 
-[02:36:04] Unknown Speaker 16:  
+[02:36:04] Unknown Speaker 13:  
 Huh.
 
 [02:36:04] Caller 39 (Sean):  
