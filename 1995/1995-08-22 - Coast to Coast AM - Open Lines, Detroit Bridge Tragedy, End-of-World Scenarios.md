@@ -1042,7 +1042,7 @@ Yeah, I get criticized all the time, you know, because it's because I allow anyb
 The board operator at KCMO in Kansas City. This is reference call we had a lot earlier. Somehow, at the beginning of the program, KCMO got a switch in the wrong place or something, and there was rock and roll music on there for about ten minutes, and then they got my show back on again. He called up and said, "Sorry, new at the job, threw the wrong switch." See, that kind of thing happens. So there you are. I will be on KCMO, Kansas City, during their morning show. I think around nine thirty, somewhere in there. So if you're in Kansas City and you stay up that late, I'll be on the air. Probably a lot of people who listen to KCMO at nine thirty don't even know who I am. Night creature that I be. All right, to the telephones west of the Rockies. You're on the air. Hello.
 
 [01:27:27] Caller 15:  
-Hello, Art. This is Kogo and also LA. Yes, sir. In LA. That situation in Detroit, I don't think is an indictment of society. It's an indictment of this growing urban criminal subculture in every large city. And the story kind of reminds me of a man who was killed during the LA riots here in 1992. His name was Mr. Epstein, and he was actually lynched by a mob.
+Hello, Art. This is KOGO and also LA. Yes, sir. In LA. That situation in Detroit, I don't think is an indictment of society. It's an indictment of this growing urban criminal subculture in every large city. And the story kind of reminds me of a man who was killed during the LA riots here in 1992. His name was Mr. Epstein, and he was actually lynched by a mob.
 
 [01:27:51] Art Bell:  
 Reminds me of the story in New York where the woman was stabbed while everybody watched.

@@ -3416,7 +3416,7 @@ Phone. Oh. Oh well, of course I can't hear it because I'm doing it. So. Right. Y
 Reno.
 
 [02:22:26] Art Bell:  
-Reno. how far from Koh's towers are you?
+Reno. how far from KOH's towers are you?
 
 [02:22:30] Caller 44 (Scott):  
 Well, I'm in Northwest Reno. I'm not quite sure where they're located.

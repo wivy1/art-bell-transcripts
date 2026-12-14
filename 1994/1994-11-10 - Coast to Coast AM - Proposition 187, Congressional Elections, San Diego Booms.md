@@ -555,7 +555,7 @@ All right. Thank you very much. It might be because once again, the hope of a ne
 On the toll-free line, you are on the air. Good morning. Hello there. No, you're not. On the wild card line, you are on the air. Top of the morning.
 
 [00:50:59] Caller 9:  
-Hi, Art Koh, up in Reno.
+Hi, Art. KOH, up in Reno.
 
 [00:51:01] Art Bell:  
 Yes, sir.

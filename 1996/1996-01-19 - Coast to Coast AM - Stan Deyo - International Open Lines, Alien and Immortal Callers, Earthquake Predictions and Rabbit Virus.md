@@ -3181,7 +3181,7 @@ Yes, Mike,
 And I'm listening to you on a station in Reno. I think it's 780 or
 
 [02:34:40] Art Bell:  
-KKH Reno. Yeah, yes.
+KKOH Reno. Yeah, yes.
 
 [02:34:42] Caller 31 (Mike):  
 I just wanted to say I think the only way that mankind is going to be able to control its population is by introducing a lethal disease. I think that's the only answer for controlling this just explosion of people all over the world. I mean,

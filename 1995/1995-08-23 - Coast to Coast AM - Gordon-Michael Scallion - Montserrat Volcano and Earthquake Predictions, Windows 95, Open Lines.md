@@ -557,7 +557,7 @@ And that is the only mention of the United States during the last days, which is
 Well, I appreciate your call, sir. I I don't want it to be so, and I don't want to see the demise of this country. And I imagine most of you don't either. The signs probably are not really good. The destination is not absolute, but the signs along the way here, along the road, are not not very good presently. I would say that. On our first time caller line, you're on the air. Good morning,
 
 [01:09:34] Caller 10:  
-Art Baker, San Diego, listening on Kogo Country on the road here. I'll make it quick.
+Art Baker, San Diego, listening on KOGO Country on the road here. I'll make it quick.
 
 [01:09:38] Art Bell:  
 Okay.

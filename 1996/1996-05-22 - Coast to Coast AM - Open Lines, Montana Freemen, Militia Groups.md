@@ -1642,7 +1642,7 @@ Bay Pardon.
 Where are you?
 
 [01:52:49] Caller 22:  
-I'm calling from South Bay Area on Kogo. I mean KABC.
+I'm calling from South Bay Area on KOGO. I mean KABC.
 
 [01:52:54] Art Bell:  
 KABC. All right, L.A. Yes, sir.

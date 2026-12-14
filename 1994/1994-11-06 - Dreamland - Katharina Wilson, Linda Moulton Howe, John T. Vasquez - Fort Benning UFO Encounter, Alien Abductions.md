@@ -1482,7 +1482,7 @@ Thank you. Where, where are you calling from, sir?
 I'm calling from San Diego, California.
 
 [01:51:47] Art Bell:  
-All right, Kogo, go ahead.
+All right, KOGO, go ahead.
 
 [01:51:49] Caller 10:  
 Yeah, I was just wondering. I'm not wanting to blaspheme or nothing like that, but I was considering a lot of different references in the Bible to alien presences and stuff like that.

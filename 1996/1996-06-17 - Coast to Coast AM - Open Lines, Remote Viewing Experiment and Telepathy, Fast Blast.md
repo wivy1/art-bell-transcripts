@@ -1644,7 +1644,7 @@ Hi Art, it's Nathan in Los Angeles.
 Hello Nathan.
 
 [01:23:30] Caller 24 (Nathan):  
-First of all, like I usually do, I want to berate KABC for not bringing on Dreamland because sometimes you can't pick up Kogo early, your first hour of the show, and I never hear what Linda Moulton Howe has to say.
+First of all, like I usually do, I want to berate KABC for not bringing on Dreamland because sometimes you can't pick up KOGO early, your first hour of the show, and I never hear what Linda Moulton Howe has to say.
 
 [01:23:41] Art Bell:  
 Well, that of course will change come winter time, but I'll bet you before winter KABC will pick up Dreamland.

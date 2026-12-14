@@ -2341,13 +2341,13 @@ Hi, Art. How's it going?
 Okay.
 
 [02:34:00] Caller 37:  
-Koh up in Reno.
+KOH up in Reno.
 
 [02:34:01] Art Bell:  
 Reno, yes, sir.
 
 [02:34:02] Caller 37:  
-I was down in Japan the last week or so, and into China. And on the way back, it's amazing how far radio carries. I got to go up to the cockpit of the Jetta with him, and had a radio. And about an hour out of Japan, was able to pick up Koh radio.
+I was down in Japan the last week or so, and into China. And on the way back, it's amazing how far radio carries. I got to go up to the cockpit of the Jetta with him, and had a radio. And about an hour out of Japan, was able to pick up KOH radio.
 
 [02:34:21] Art Bell:  
 In from from Reno.
@@ -2407,7 +2407,7 @@ And the thing that surprised me, kind of caused me to think of why a lot of the 
 Yeah.
 
 [02:35:38] Caller 37:  
-And it's not like after a war we can go in resupply something down a country road. So I had to redo my thinking up here in Reno for for what's happening. But I thought I'd let you know. I was able to pick up Koh clear out there in the Pacific.
+And it's not like after a war we can go in resupply something down a country road. So I had to redo my thinking up here in Reno for for what's happening. But I thought I'd let you know. I was able to pick up KOH clear out there in the Pacific.
 
 [02:35:51] Art Bell:  
 Did you hear Stan Dale from Australia?

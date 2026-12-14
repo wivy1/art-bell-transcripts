@@ -2851,7 +2851,7 @@ as far as the grays and the and the reptilians. Actually, I don't think we have 
 It certainly is. Wildcard line, you're on the air with Sean Morton. Hi.
 
 [03:23:52] Caller 32:  
-Hi, Sean. Koh up here in Reno. I believe on the southern border of North Korea, they have built a huge dam.
+Hi, Sean. KOH up here in Reno. I believe on the southern border of North Korea, they have built a huge dam.
 
 [03:24:01] Sean David Morton:  
 Yes.

@@ -2114,7 +2114,7 @@ No one is conducting in public any preparation of anyone, which is my single big
 All right. First time caller line, you're on the air with Richard C. Hoagland. Hello.
 
 [03:13:53] Caller 18 (Hayden):  
-Yeah. Hi, Art. This is Hayden in Mendocino County, listening to you on Koh.
+Yeah. Hi, Art. This is Hayden in Mendocino County, listening to you on KOH.
 
 [03:13:58] Art Bell:  
 Yes, sir.

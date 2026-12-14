@@ -3371,7 +3371,7 @@ West of the Rockies, you're on the air.
 [02:25:08] Caller 45 (Dick):  
 Yeah. Good morning, Mr. Bell. Hello.
 
-This is Dick calling from Kogo Country.
+This is Dick calling from KOGO Country.
 
 [02:25:11] Art Bell:  
 Yes, Dick.

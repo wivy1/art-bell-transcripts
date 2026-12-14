@@ -1258,7 +1258,7 @@ All right, we'll be right back.
 All right, east of the Rockies, you're on the air with Lindsey Williams. Hello. Hello there. No, you're not west of the Rockies. You're on the air with Lindsey Williams. Hello.
 
 [02:14:21] Caller 6 (Michael):  
-Hello, Michael from Kogo Land.
+Hello, Michael from KOGO Land.
 
 [02:14:22] Art Bell:  
 Hello, Michael.
