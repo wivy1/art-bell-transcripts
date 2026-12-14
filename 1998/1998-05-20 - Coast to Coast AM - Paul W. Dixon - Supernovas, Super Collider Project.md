@@ -1724,7 +1724,7 @@ Bill Meier. Yes. At the university I went to, we had class in seismics. I don't 
 And what?
 
 [02:26:50] Caller 21:  
-Well, the teacher sort of disproved that Billy Meyer is telling the truth at all about anything.
+Well, the teacher sort of disproved that Billy Meier is telling the truth at all about anything.
 
 [02:26:58] Art Bell:  
 How did he do that?
