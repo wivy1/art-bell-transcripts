@@ -1271,7 +1271,7 @@ Hi this is Chris and Susan
 Hi, Chris.
 
 [02:17:52] Caller 19 (Chris):  
-Hi I was just captured my imagination was just captured by by a your your last guest and I wanted to ask you. I wanted to ask him, but have you ever heard of Jose Arguello?
+Hi I was just captured my imagination was just captured by by a your your last guest and I wanted to ask you. I wanted to ask him, but have you ever heard of José Argüelles?
 
 [02:18:07] Art Bell:  
 Yes.
@@ -1295,7 +1295,7 @@ Yeah, right.
 And so, but he's back in New York. It's what twenty after five now, and so I had to let him go. Next time he comes back, we will ask.
 
 [02:18:42] Caller 19 (Chris):  
-Okay, and he'd be a great guest, Jose Arguello. If you can get him.
+Okay, and he'd be a great guest, José Argüelles. If you can get him.
 
 [02:18:45] Art Bell:  
 All right.
