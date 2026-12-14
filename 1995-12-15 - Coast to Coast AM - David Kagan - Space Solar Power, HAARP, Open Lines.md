@@ -2021,25 +2021,25 @@ Hey, Art.
 [02:34:28] Art Bell:  
 Hello.
 
-[02:34:29] Caller 14:  
+[02:34:29] Caller 14 (Tom):  
 This is Tom in Eugene, Oregon.
 
 [02:34:31] Art Bell:  
 Hi, Tom.
 
-[02:34:32] Caller 14:  
+[02:34:32] Caller 14 (Tom):  
 Yeah, I just kind of had a question I wanted you to ponder for a minute.
 
 [02:34:36] Art Bell:  
 Okay.
 
-[02:34:38] Caller 14:  
+[02:34:38] Caller 14 (Tom):  
 Why do you have so many liberals that call your show? I mean, you've got Charlie in San Diego, and then you've got the socialist, dark Democrat, and several others.
 
 [02:34:48] Art Bell:  
 I don't know. Magnetic anomaly.
 
-[02:34:52] Caller 14:  
+[02:34:52] Art Bell:  
 What
 
 [02:34:53] Art Bell:  
@@ -2048,103 +2048,103 @@ Do I know? It's open line talk radio, sir. I don't control who calls the show. I
 [02:35:10] Art Bell:  
 Are you a liberal?
 
-[02:35:11] Caller 14:  
+[02:35:11] Caller 14 (Tom):  
 No.
 
 [02:35:11] Art Bell:  
 You're not.
 
-[02:35:12] Caller 14:  
+[02:35:12] Caller 14 (Tom):  
 No.
 
 [02:35:12] Art Bell:  
 Are you a conservative?
 
-[02:35:14] Caller 14:  
+[02:35:14] Caller 14 (Tom):  
 You're getting real warm.
 
 [02:35:17] Art Bell:  
 Warm?
 
-[02:35:18] Caller 14:  
+[02:35:18] Caller 14 (Tom):  
 Yeah, I'm a libertarian.
 
 [02:35:20] Art Bell:  
 You're libertarian. Well, why do I have so many libertarians to call?
 
-[02:35:26] Caller 14:  
+[02:35:26] Caller 14 (Tom):  
 I have no answer for that.
 
 [02:35:28] Art Bell:  
 Well, I have no answer for your question. I I don't know. Everybody calls. It's an open, it's unscreened, it's whatever it is. Any given night, who knows?
 
-[02:35:38] Caller 14:  
+[02:35:38] Caller 14 (Tom):  
 Okay, one last question.
 
 [02:35:40] Art Bell:  
 Yes.
 
-[02:35:40] Caller 14:  
+[02:35:40] Caller 14 (Tom):  
 I'm probably one of three people in your audience who didn't see the alien autopsy. And what I was wondering was this.
 
 [02:35:49] Art Bell:  
 Yes.
 
-[02:35:50] Caller 14:  
+[02:35:50] Caller 14 (Tom):  
 Somebody mentioned to me that in the showing of it, when they removed organs.
 
 [02:35:55] Art Bell:  
 Yes.
 
-[02:35:56] Caller 14:  
+[02:35:56] Caller 14 (Tom):  
 That there wasn't really any of the snipping away of. tissue.
 
 [02:36:02] Art Bell:  
 No, I would describe it more as, you know, when you make when when you pop open a can of real thick soup.
 
-[02:36:12] Caller 14:  
+[02:36:12] Caller 14 (Tom):  
 Yeah.
 
 [02:36:13] Art Bell:  
 And you cook it up right; it's real thick, and you kind of got to scoop it out with a spoon.
 
-[02:36:17] Caller 14:  
+[02:36:17] Caller 14 (Tom):  
 Mm-hmm.
 
 [02:36:18] Art Bell:  
 It's like that.
 
-[02:36:19] Caller 14:  
+[02:36:19] Caller 14 (Tom):  
 Well, wouldn't you think if you were dealing with a live body, you would have
 
 [02:36:23] Art Bell:  
 Little chunks, and you know.
 
-[02:36:25] Caller 14:  
+[02:36:25] Caller 14 (Tom):  
 Yeah, I mean tissue that you would have to meaty
 
 [02:36:27] Art Bell:  
 Pieces
 
-[02:36:28] Caller 14:  
+[02:36:28] Caller 14 (Tom):  
 And
 
 [02:36:29] Art Bell:  
 Noodles.
 
-[02:36:31] Caller 14:  
+[02:36:31] Caller 14 (Tom):  
 Yeah, but that that's my point. Wouldn't you? Wouldn't you think if you were?
 
 [02:36:34] Art Bell:  
 I don't know, sir. Look, we're we're possibly dealing with a manufactured biological entity, or an alien, or something that is supposedly from someplace else. So, you know, if let's say that the alien autopsy, and I've seen it, had they'd opened it up, and there had been lungs and kidneys and livers, and then what would people said? They just said, " Oh come on, it's human. Can't you see the organs?"
 
-[02:37:08] Caller 14:  
+[02:37:08] Caller 14 (Tom):  
 Yeah, but I was. Yeah. I mean, I didn't see it because I was more of a critic of it. Because
 
 [02:37:15] Art Bell:  
 Well, how can you be a good critic of it without seeing it?
 
-[02:37:17] Caller 14:  
+[02:37:17] Caller 14 (Tom):  
 I guess you can't. But
 
 [02:37:20] Art Bell:  

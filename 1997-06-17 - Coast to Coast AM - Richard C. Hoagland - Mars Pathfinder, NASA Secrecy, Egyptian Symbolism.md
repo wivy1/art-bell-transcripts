@@ -52,7 +52,7 @@ Hi, Art Bell. This is Sherry Hansen Steiger, wishing you a very, very blessed an
 [00:05:11] David Masters:  
 Happy birthday, Art. This is David Masters, and it's amazing that you've lived as long as you have, staying up all night the way you do. But I guess that's why Coast to Coast AM is the hottest overnight radio show in America.
 
-[00:05:24] Unknown Speaker 2:  
+[00:05:24] Art Bell's father:  
 Hi Trey, your listeners may not know you by this name, but this is Dad. And here it is again, another birthday. And may you have had, and may you have, whichever the case may be, the happiest and happiest of all. And from Ricky too.
 
 [00:05:42] Caller 4 (Priceless):  
@@ -1004,13 +1004,13 @@ Hi, Art Bell. This is Sherry Hansen Steiger, wishing you a very, very blessed an
 [01:25:48] David Masters:  
 Happy birthday, Art. This is David Masters, and it's amazing that you've lived as long as you have, staying up all night the way you do. But I guess that's why Coast to Coast AM is the hottest overnight radio show in America.
 
-[01:26:01] Unknown Speaker 2:  
+[01:26:01] Art Bell's father:  
 Hi, Trey. Your listeners may not know you by this name, but this is Dad, and here it is again, another birthday, and may you have had and may you have, whichever the case may be, the happiest and happiest of all, and from Ricky too.
 
 [01:26:18] Caller 4 (Priceless):  
 Hey, Art, it's Priceless. Hey, listen, since Majestic Twelve forced NBC to cancel Dark Skies, had to go underground. I mean, I'm sure you know what I mean. After all, you're out there hiding in the desert, right? Anyway, I'm calling from a payphone right now, so I can't stay on long. The traces are so good these days. You got less than thirty seconds, and then they're on you like a cheap black suit chase. So here's the message: Happy birthday, Art. I mean, enjoy it while you can, man, because when they come after you got no time for cake or blowing out candles. Party on, Art. I gotta go.
 
-[01:26:52] Andy Ludlam:  
+[01:26:52] Andy Ludlum:  
 Art, it's Andy Ludlum from KABC in Los Angeles. Happy birthday from all of us here in LA. You already got your present last month. That's when you got your best ratings ever, and continued with the number one overnight show in Los Angeles. Happy birthday, and continued success, Art.
 
 [01:27:09] Nancy Zintak:  

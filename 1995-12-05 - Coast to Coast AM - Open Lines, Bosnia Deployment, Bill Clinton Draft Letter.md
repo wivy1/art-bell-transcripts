@@ -962,31 +962,31 @@ Oh, it's amazing.
 [01:10:12] Art Bell:  
 Well, that-that is a word. All right, dear. Thank you. I-I don't know if that does it justice. Amazing. Well, that-that is a word. Amazing. No. It's more than amazing. Amazing is when something happens that surprises you. I was sent an article. Now I have no way of knowing if this is true, but it named the man, and it named you know he told the whole story. It may have been, I'm not sure of the publication, but it was about a man who took off in a hang glider in Baja California, and they do a lot a lot of hang gliding in Baja California. And I had to go out and get the damn thing, and he caught a thermal, and he went up like a rocket ship. Now that can certainly occur, but what happened is he then caught the trade wind, some sort of some sort of wind, and he was carried over a period of days. I said days from Baja California, and landed in Australia. He said sometimes his hang glider was so high that the ocean was nothing but a blur. You know how high that means he was thousands of feet up. At other times, he was barely above the waves. There were many times he thought he would not make it. He did see see some islands, but he was unable to get the kite down at those times, and he ended up in Australia. That is an amazing story. Coming back to life after over three and a quarter hours is more than amazing. Maybe there is another word in between amazing and miracle, but I don't know what it would be. To me, it is a miracle. It is a reanimation of life. It is impossible. Impossible. So it is therefore miraculous in my mind. East of the Rockies, you're on the air. Carl. Yes, turn your radio off, please. That is number one.
 
-[01:12:44] Caller 14:  
+[01:12:44] Caller 14 (John):  
 Listen, I just wanted to call you. This is John from Lexington. I just wanted to call you and tell you that Lee, that recently, about two people ago, called who had relatives in Bosnia.
 
 [01:12:56] Art Bell:  
 Oh yes, yes.
 
-[01:12:57] Caller 14:  
+[01:12:57] Caller 14 (John):  
 You kind of cut her off, and I think that those are the kind of people that we ought to be hearing from. Well, she may have had some insight into what was going on and to the ethnic differences and so forth, and you sort of cut her off.
 
 [01:13:13] Art Bell:  
 Well, I sort of cut off a lot of people, sir. We we we only have so much time on the air.
 
-[01:13:17] Caller 14:  
+[01:13:17] Caller 14 (John):  
 Yeah, but she wasn't on that long.
 
 [01:13:19] Art Bell:  
 If you were sitting here, then you could have left left her on. I I know about the deep, and so do most people in America now. The deep ethnic differences, and what I pointed out after of all, was that we are, if anything, going over there, and we're saying we're making it one country, and we're not. We're standing in between the warring parties, and the Serbs are going to have to leave Sarajevo, and other people are going to have to leave, and it's all going to be divided off neatly into the respective ethnic areas.
 
-[01:13:51] Caller 14:  
+[01:13:51] Caller 14 (John):  
 Well, I realize that, but the point is that that you seem to spend more time talking to people who do not have an intimate knowledge of what's going on over there. That call up about their sort of Americanized views of what's going on, with very little knowledge. I just thought it might have been interesting to hear a little bit more from her, who is more intimately involved? Well,
 
 [01:14:16] Art Bell:  
 This show has a policy, sir, that allows you to call every day, so she'll be able to call back.
 
-[01:14:22] Caller 14:  
+[01:14:22] Caller 14 (John):  
 Okay, Art. Thank you.
 
 [01:14:23] Art Bell:  

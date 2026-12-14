@@ -2646,19 +2646,19 @@ Good morning.
 [02:41:59] Art Bell:  
 Good morning.
 
-[02:42:00] Unknown Speaker 20:  
+[02:42:00] Dan:  
 Good morning. This is Dan from Fairbanks.
 
 [02:42:01] Art Bell:  
 Hello, Dan.
 
-[02:42:02] Unknown Speaker 20:  
+[02:42:02] Dan:  
 Hi. Well, I took some of your advice and I ordered an eight-one-eight Monday.
 
 [02:42:08] Art Bell:  
 Good for you.
 
-[02:42:09] Unknown Speaker 20:  
+[02:42:09] Dan:  
 And I'm hoping it'll get here tomorrow.
 
 [02:42:10] Art Bell:  
@@ -2667,13 +2667,13 @@ Well, maybe it will. You're going to love it.
 [02:42:12] Dan:  
 Well,
 
-[02:42:13] Unknown Speaker 20:  
+[02:42:13] Dan:  
 I hope so. I'm really getting excited about getting it.
 
 [02:42:16] Art Bell:  
 Well, for good reason.
 
-[02:42:19] Unknown Speaker 20:  
+[02:42:19] Dan:  
 Well, it's about twenty-three below here and no
 
 [02:42:23] Dan:  
@@ -2682,7 +2682,7 @@ Snow.
 [02:42:23] Art Bell:  
 That's weird.
 
-[02:42:25] Unknown Speaker 20:  
+[02:42:25] Dan:  
 And I think that guy just called. That's headed out to Bristol Bay in January on that factory trawler. Got a lot more to worry about than earthquakes. You get forty and fifty foot seas in January out in Bristol Bay, and they've been known to take down a few trawlers from time to time.
 
 [02:42:42] Art Bell:  
@@ -2694,25 +2694,25 @@ There is.
 [02:42:44] Art Bell:  
 That's not my idea of a fun cruise.
 
-[02:42:47] Unknown Speaker 20:  
+[02:42:47] Dan:  
 No, me neither. There've been over the course of the last few years probably three or four hundred, two hundred foot vessels that have sunk out there.
 
 [02:42:55] Art Bell:  
 No, no, I wouldn't like that. And even if I didn't sink, I would be sicker than a dog. When I go on a ship, I like these great big ships with giant stabilizers on them. Cost them a lot of money and fuel, but you know they keep the ship nice and stable, and you don't get seasick.
 
-[02:43:13] Unknown Speaker 20:  
+[02:43:13] Dan:  
 Yep. I think oh, Willie, we Willie Weasel kind of made a mistake by sending these troops to Bosnia.
 
 [02:43:21] Art Bell:  
 Well, I'll go along with you there.
 
-[02:43:22] Unknown Speaker 20:  
+[02:43:22] Dan:  
 I think it's going to last a lot more longer than a year, and I think we're going to wind up with seventy-five or a hundred thousand troops over there before it's over with.
 
 [02:43:32] Art Bell:  
 Well, we should pray that doesn't occur. That's the worst case scenario.
 
-[02:43:37] Unknown Speaker 20:  
+[02:43:37] Dan:  
 Well, I hope it doesn't. But I hope the people, when election comes, starts listening to all of his excuses as why the the troops aren't coming out of there, and realize that he's just talking out the other side of his face.
 
 [02:43:50] Art Bell:  
