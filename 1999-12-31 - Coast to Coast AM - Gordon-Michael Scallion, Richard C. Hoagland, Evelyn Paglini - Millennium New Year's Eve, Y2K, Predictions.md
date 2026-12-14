@@ -1574,17 +1574,8 @@ Is. And and then and then I really loved the New York ball going down and hittin
 [03:02:00] Richard C. Hoagland:  
 Oh, don't get me started on the New York ball.
 
-[03:02:03] Art Bell:  
-If you go to
-
 [03:02:03] Richard C. Hoagland:  
-Our
-
-[03:02:03] Art Bell:  
-Website,
-
-[03:02:04] Richard C. Hoagland:  
-Enterprise Mission, or you go through Arts, you know, to me tonight as a guest, you will see a close-up set of images of the Waterford Crystal New York Times Square, two thousand gala ball, all six feet of it. It was composed of nothing but redundant tetrahedrons, and there were five hundred and four of those little rotating suckers on the surface.
+If you go to our website, Enterprise Mission, or you go through Arts, you know, to me tonight as a guest, you will see a close-up set of images of the Waterford Crystal New York Times Square, two thousand gala ball, all six feet of it. It was composed of nothing but redundant tetrahedrons, and there were five hundred and four of those little rotating suckers on the surface.
 
 [03:02:32] Art Bell:  
 It was really awesome.
@@ -4087,13 +4078,7 @@ Bet.
 Yeah, for you,
 
 [04:47:18] Caller 37:  
-Art. I want you
-
-[04:47:19] Art Bell:  
-To
-
-[04:47:19] Caller 37:  
-Have a very merry New Year.
+Art. I want you to have a very merry New Year.
 
 [04:47:20] Art Bell:  
 You too, sir.
