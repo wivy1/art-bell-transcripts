@@ -461,7 +461,7 @@ Thank you.
 Have a good night. All right, there you have it. Somebody who thinks that's it. Messages are over, done with. Now we're on our own for whatever's coming. And September 6th will be an interesting day to watch and monitor. Anyway, I'm Art Bell, and we'll be right back.
 
 [00:42:55] Ross Mitchell:  
-Premier Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.
+Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.
 
 [00:43:04] Art Bell:  
 This hour, we're going to, as I said, toss open the unscreened dimensional portals and see what hops through. It'll be fun. Anything goes. You know the telephone numbers, or you should anyway. They are a little different when I am here, filling in for for George, who I hope is having a couple of very restful days off along with the weekend. It's wonderful to be here. Quickly in the news before we do jump in, our president will address the nation Sunday night, tomorrow night about Iraq amid growing U.S. casualties and criticism about his handling the war against terrorism. Last time he made such a speech was back on May 1st when he landed on the deck of the USS Abraham Lincoln. You recall that and declared that major combat operations in Iraq have ended. Since then, more have died than during the war. 

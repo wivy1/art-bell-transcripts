@@ -1019,7 +1019,7 @@ We'll let everyone know what we find out. But see, this raises a lot of other im
 All right, I'll hold it right there. You're absolutely correct. I mean, the only way you're going to get the American people to pony up the billions of dollars, however many hundreds of billions it would be to go to Mars, the only way you're going to get them to do that is to convince them that we have a real reason to go. And what would that be? Well, a living thing would do
 
 [00:58:22] Ross Mitchell:  
-Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premier Radio Networks.
+Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:58:56] Art Bell:  
 Ah, now that would be a ride, wouldn't it? How about that? Do you want to go to Mars in our lifetimes? Hasn't seemed possible until recently, has it? But maybe with the new discoveries and some of the things being said, well, maybe just maybe we're going to get to take that ride. Back now to the mountains of New Mexico in the dark of night, Richard C. Hoagland. Richard, here we are once again.
