@@ -2090,10 +2090,10 @@ I can certainly understand why it would be referred to as that.
 A heightened intuitiveness. How about that?
 
 [01:39:38] Pamela Reynolds:  
-Yeah, but it's a little more than that. I paid very close attention to how it works in me, and I notice that it's not purely telepathic. I've noticed that a lot of it, at least half of it, is Sherlock Holmes syndrome. Again, physical law: if you do this, this will happen. Cause and effect. I have a heightened perception of what's going on. If a person is telling me a story and swearing it's true while he's shaking his head backwards and forwards, I'm pretty sure they're lying. And that, to me, is not necessarily psychic phenomenon, as I understand it. And yet, when I think it's combination of things, I think that this is the thing that everyone has, and we've allowed our intellects to override it. I really believe that it's as primitive as animal
+Yeah, but it's a little more than that. I paid very close attention to how it works in me, and I notice that it's not purely telepathic. I've noticed that a lot of it, at least half of it, is Sherlock Holmes syndrome. Again, physical law: if you do this, this will happen. Cause and effect. I have a heightened perception of what's going on. If a person is telling me a story and swearing it's true while he's shaking his head backwards and forwards, I'm pretty sure they're lying. And that, to me, is not necessarily psychic phenomenon, as I understand it. And yet, when I think it's combination of things, I think that this is the thing that everyone has, and we've allowed our intellects to override it. I really believe that it's as primitive as animal instinct.
 
 [01:40:30] Art Bell:  
-Soon after coming out of this did that begin? Did you notice immediately?
+How soon after coming out of this did that begin? Did you notice?
 
 [01:40:36] Pamela Reynolds:  
 Immediately. Immediately, I could hear. You see, the method of communication there was so much different than it is here.
