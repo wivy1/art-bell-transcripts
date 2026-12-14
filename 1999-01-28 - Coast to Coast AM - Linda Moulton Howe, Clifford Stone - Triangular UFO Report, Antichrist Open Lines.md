@@ -1735,7 +1735,7 @@ I don't want to disclose my location.
 That's perfectly all right. I can tell already. You're from somewhere in the mid south.
 
 [01:43:59] Caller 14:  
-I will put it this way: I'm the third circuit parallel the Middle East, but I am in the U.S.. That is my destination,
+I will put it this way: I'm the third circuit parallel the Middle East, but I am in the U.S. That is my destination,
 
 [01:44:08] Art Bell:  
 And your mission, no doubt.
