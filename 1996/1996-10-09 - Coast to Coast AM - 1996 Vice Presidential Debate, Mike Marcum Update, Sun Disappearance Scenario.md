@@ -2668,7 +2668,7 @@ Well, I heard Pat show up many times with Chuck Harder.
 Yeah. Well, I think that would be part of his downfall, actually.
 
 [02:34:12] Art Bell:  
-Well, I never quite bought into this fear-based business about trade. I was never a real part of that movement, and and I'm still not. But he is an interesting, informed, articulate individual. Thank you very much for the call. even if I don't happen to agree with them. East to the Rockies, you're on the air. Hello.
+Well, I never quite bought into this fear-based business about trade. I was never a real part of that movement, and and I'm still not. But he is an interesting, informed, articulate individual. Thank you very much for the call. even if I don't happen to agree with them. East of the Rockies, you're on the air. Hello.
 
 [02:34:34] Caller 37 (Jeff):  
 Yes, Art. Jeff from Smyrna, Tennessee.

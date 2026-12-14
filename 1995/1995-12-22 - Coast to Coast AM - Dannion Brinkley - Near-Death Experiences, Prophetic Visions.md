@@ -994,7 +994,7 @@ Interesting years, aren't they?
 These are the most mag. The next ten or twelve years aren't are they going to be the most wondrous, ever evolving, erupting, changing, chaotic, horrendous, marvellous, terrific times that's been? I mean, I don't think that's ever come since the since the
 
 [01:55:14] Art Bell:  
-I know. I've not had your experiences, but I I certainly can feel that. That's true. East to the Rockies, back home, Dannion. Discipline, discipline, discipline. Yeah, east to the Rockies. You're on the air with Dannion Brinkley. Hello.
+I know. I've not had your experiences, but I I certainly can feel that. That's true. East of the Rockies, back home, Dannion. Discipline, discipline, discipline. Yeah, east of the Rockies. You're on the air with Dannion Brinkley. Hello.
 
 [01:55:28] Caller 5:  
 Hello, Art.

@@ -2987,7 +2987,7 @@ You know, we we really haven't gone into that yet. We're going to do that one of
 Okay, well, hey, I enjoy your show, and thank you for being on for me. You've caused me severe insomnia by now, but
 
 [02:34:15] Art Bell:  
-All right, thank you. I'll tell you what we have done. This is a secret for those of you that are going on going to Russia and Scandinavia with me. I shouldn't say this because it should be a surprise, but we have made up a special six color memorial T-shirt for the ' 96 tour of Russia and Scandinavia. It is beautiful, absolutely beautiful, and I could describe it, but that part I will keep secret. How's that? East to the Rockies, you're on the air. Hello.
+All right, thank you. I'll tell you what we have done. This is a secret for those of you that are going on going to Russia and Scandinavia with me. I shouldn't say this because it should be a surprise, but we have made up a special six color memorial T-shirt for the ' 96 tour of Russia and Scandinavia. It is beautiful, absolutely beautiful, and I could describe it, but that part I will keep secret. How's that? East of the Rockies, you're on the air. Hello.
 
 [02:34:51] Caller 42 (Marcia):  
 Oh, all right. Yes, this is Marcia in Tennessee.

@@ -928,7 +928,7 @@ The, the very function of a politician seems to be to compromise. How could you 
 Well, there may have to be compromises on steps, but the difference will be that when I become involved in a compromise, that it will mean that I only got half of what I tried to get. Meaning we will only reduce the government half as much this year as I intended to reduce it. The way all the others compromise is that we wind up with half as much more government than somebody else was asking for. The problem with the Republicans was they began giving away the store the day that they were inaugurated into Congress in January of 1995. They didn't submit a budget that would make the government smaller. Let the Democrats scream and holler, and then compromise by reducing the government only five percent instead of ten percent. They immediately submitted a budget that made the government four percent larger, and then the Democrats started screaming that it ought to be five percent and that the Republicans were mean spirited. Well, if the Republicans are going to be accused of being mean spirited, why don't they even do something in the process to earn the epithet instead of just saying no, no, we're not mean spirited. We're for big government just as much as the Democrats are. We just don't think it should grow as fast. What I want is, if there are going to be any compromises, they're going to be compromises that mean we don't get as much as we want, not that we gave away more than we wanted.
 
 [02:06:52] Art Bell:  
-All right, East to the Rockies. You're on the air with Harry Browne. Hi.
+All right, East of the Rockies. You're on the air with Harry Browne. Hi.
 
 [02:06:56] Caller 9 (Tim):  
 Hi. This is Tim in Minneapolis.

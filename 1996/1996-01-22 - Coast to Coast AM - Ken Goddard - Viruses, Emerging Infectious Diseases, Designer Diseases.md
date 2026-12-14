@@ -1276,7 +1276,7 @@ Oh, this is Matt from Eugene, Oregon. All right. Oh, okay. Okay, Ken. How much t
 Oh, okay. The we have 220 special agents out there throughout the United States. I would guess between duck, duck, waterfowl hunting and deer, that's probably two thirds to three quarters of the work. Not counting the state fishing game people, we support all those folks.
 
 [01:11:09] Art Bell:  
-All right, that's that's a big percentage. East to the Rockies, you're on the air with Ken Goddard. Where are you, please?
+All right, that's that's a big percentage. East of the Rockies, you're on the air with Ken Goddard. Where are you, please?
 
 [01:11:16] Caller 15:  
 I'm in Minnesota. All right. I was wondering if Mr. Goddard could tell me anything about whirling disease, and also with the fish, with the yeah, with the trout, and also what are the chances of it making it over here to Minnesota? I can't hang out too long. I got to go, so I'll just all right.

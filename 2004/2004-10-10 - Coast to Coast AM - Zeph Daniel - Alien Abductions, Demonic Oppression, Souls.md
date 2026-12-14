@@ -169,7 +169,7 @@ You know, that may well be that, sir. That was back during the time when early i
 Just wondering about that.
 
 [00:31:29] Art Bell:  
-All right, Taker. I'm sorry that should have, of course, stuck out in my mind. But I do get a lot of things, you know, like that, and I would not necessarily have said, " My God, we better save this skyscraper." Tens of the hundreds of thousands of faxes. Finally, the computer came along and email. Thank God. And speaking of that, if you would like to get hold of me, there are two ways to do it. I am Art Bell. A R T B E L at `mindspring.com`. Art Bell at `mindspring.com` or Art Bell at `aol.com`. Ah, what's to the Rockies? You're on the air. Hi.
+All right, take care. I'm sorry that should have, of course, stuck out in my mind. But I do get a lot of things, you know, like that, and I would not necessarily have said, " My God, we better save this skyscraper." Tens of the hundreds of thousands of faxes. Finally, the computer came along and email. Thank God. And speaking of that, if you would like to get hold of me, there are two ways to do it. I am Art Bell. A R T B E L at `mindspring.com`. Art Bell at `mindspring.com` or Art Bell at `aol.com`. Ah, west of the Rockies, you're on the air. Hi.
 
 [00:32:11] Caller 6:  
 Hey, Mr. Bell. Yes. Yeah, it's coming about that feminization of the genes and hormones.

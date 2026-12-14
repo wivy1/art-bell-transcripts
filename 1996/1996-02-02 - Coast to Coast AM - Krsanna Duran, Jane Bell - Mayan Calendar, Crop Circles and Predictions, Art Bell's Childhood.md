@@ -1241,7 +1241,7 @@ All right, well that's fine, sir. We appreciate it. Without your comment, though
 Steve Biltman, and look, that's
 
 [01:16:24] Art Bell:  
-Not. I don't know what that is. West of the Rockies, you're on the air with Krsanna Duran. Hello. Hello there, going once, going twice, going three times, east to the Rockies. You're on the air with Krsanna Duran.
+Not. I don't know what that is. West of the Rockies, you're on the air with Krsanna Duran. Hello. Hello there, going once, going twice, going three times, east of the Rockies. You're on the air with Krsanna Duran.
 
 [01:16:37] Caller 6 (Jeff):  
 Ah yes, it's Jeff from Arkansas.
