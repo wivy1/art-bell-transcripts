@@ -1015,7 +1015,7 @@ One cost of doing business and you base everything on that and when somebody com
 
 I'm glad you called. Thanks for the story. We'll take a quick break and be back with more after this. You're listening to the EIB Network.
 
-[01:38:47] Unknown Speaker 8:  
+[01:38:47] Unknown Speaker 7:  
 This is Talk 102.
 
 [01:40:21] Art Bell:  

@@ -1505,7 +1505,7 @@ I heard stats the other day that there have been that they know of, like two or 
 [02:21:24] Art Bell:  
 Okay, here we go. This should be interesting. I'm going to lift the- Here we go. Hello, buddy. Hi, Kitty. Now I don't know whether you can hear this guy or not. I have no idea whether it's coming over the coming over the air.
 
-[02:21:39] Unknown Speaker 3:  
+[02:21:39] Unknown Speaker 2:  
 Hi.
 
 [02:21:40] Art Bell:  
@@ -2067,7 +2067,7 @@ Yeah, well,
 [03:13:54] Caller 28:  
 A long, slow, lingering death of starvation.
 
-[03:13:57] Unknown Speaker 5:  
+[03:13:57] Unknown Speaker 3:  
 Nothing,
 
 [03:13:57] Caller 28:  
@@ -2493,7 +2493,7 @@ Yeah, that was that was strange. I heard you interview, for example, the news di
 [03:40:29] Art Bell:  
 No, No, no, you didn't. Well, yes, you did.
 
-[03:40:31] Unknown Speaker 6:  
+[03:40:31] Unknown Speaker 4:  
 Yeah,
 
 [03:40:32] Art Bell:  
@@ -2616,7 +2616,7 @@ Cat's name is Spirit. Trust me.
 [03:43:13] Art Bell:  
 You know, I was going to read your fax because it's so demanding. I mean, it's like it's like you know I'm wrong. I do. You have you been through what I've been through? huh. And this cat's name is Spirit. I know it as well. Oh, I. Well, you you have a cat named Spirit. No, no,
 
-[03:43:32] Unknown Speaker 7:  
+[03:43:32] Unknown Speaker 5:  
 No.
 
 [03:43:33] Art Bell:  
@@ -2646,7 +2646,7 @@ You could try your spirit.
 [03:44:10] Art Bell:  
 I'll tell you what. We'll we'll do it in spirit.
 
-[03:44:13] Unknown Speaker 8:  
+[03:44:13] Unknown Speaker 6:  
 Got
 
 [03:44:15] Art Bell:  

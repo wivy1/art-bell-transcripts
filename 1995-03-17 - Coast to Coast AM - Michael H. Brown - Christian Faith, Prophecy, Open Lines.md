@@ -1372,7 +1372,7 @@ Utah, yes, sir. KCNR, it's Salt Lake City.
 [02:09:45] Caller 14:  
 Yeah.
 
-[02:09:46] Unknown Speaker 3:  
+[02:09:46] Unknown Speaker 2:  
 Huh.
 
 [02:09:46] Caller 14:  
@@ -1629,7 +1629,7 @@ Wash up?
 [02:16:45] Caller 18:  
 Wash up. I'm not- I'll try to send you the articles if I can find them. They still had the umbilical cords attached.
 
-[02:16:51] Unknown Speaker 4:  
+[02:16:51] Unknown Speaker 3:  
 I mean,
 
 [02:16:52] Caller 18:  
@@ -1641,7 +1641,7 @@ Well, I guess I understand preaching against abortion. You know, that just makes
 [02:17:16] Caller 18:  
 And also, too, and I think it was the city of Orange. They found a newborn infant in a cardboard box. I mean, the, the woman, she gave birth, just put the baby in a box, put a blanket over it. This guy thought it was like trash, and he went to pick it up. It was so heavy, he picked the- you know, pulled the blanket back, and there was newborn infant dead.
 
-[02:17:35] Unknown Speaker 5:  
+[02:17:35] Unknown Speaker 4:  
 God.
 
 [02:17:36] Caller 18:  
@@ -2002,7 +2002,7 @@ Welcome.
 [02:37:58] Caller 26:  
 Yeah. Hi.
 
-[02:37:58] Unknown Speaker 6:  
+[02:37:58] Unknown Speaker 5:  
 Good morning.
 
 [02:37:59] Art Bell:  

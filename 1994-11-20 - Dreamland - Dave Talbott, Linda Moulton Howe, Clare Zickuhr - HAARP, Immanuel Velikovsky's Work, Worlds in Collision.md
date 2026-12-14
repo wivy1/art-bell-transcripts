@@ -1241,7 +1241,7 @@ I didn't get it all. I got P.O. Box 538, Huntingdon, and I just need the rest.
 [01:52:51] Art Bell:  
 I think it's Huntingdon. Let me see. Pennsylvania.
 
-[01:52:56] Unknown Speaker 3:  
+[01:52:56] Unknown Speaker 2:  
 Pennsylvania.
 
 [01:52:57] Art Bell:  

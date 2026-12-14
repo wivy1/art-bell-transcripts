@@ -903,7 +903,7 @@ It's been a while, Mr. McGinnis. In in the area of energy and production of ener
 [01:11:59] J.W. McGinnis:  
 Well, I have been in that particular subject. covers a lot of area. goes right into HAARP. But basically, what the what they're talking about here, when you're seeing those northern lights, this is all cosmic energy that is coming into the Earth. You see what happens when the sun is radiating all of this energy. Much of it is being obfuscated by the magnetic field of the Earth itself. But when we get to those areas where the poles are, that's where this cosmic energy can then enter into, which it does, and then it is swept up. Now, what these are are electrons with no nucleus, so they're very free flowing. And when you look at those aurora boreal, pardon the word-
 
-[01:12:42] Unknown Speaker 2:  
+[01:12:42] Unknown Speaker 1:  
 Aurora
 
 [01:12:43] Art Bell:  
@@ -1466,7 +1466,7 @@ St. Louis. All right. Go ahead.
 [01:45:24] Caller 8:  
 Am I talking to him now?
 
-[01:45:27] Unknown Speaker 4:  
+[01:45:27] Unknown Speaker 2:  
 Yes. Yes.
 
 [01:45:27] Caller 8:  

@@ -1368,7 +1368,7 @@ All right, dear Art, please ask your guest to comment on the swine flu vaccinati
 [01:53:54] Lindsey Williams:  
 Well, swine flu vaccine, I think, could possibly be answered by the doctors. Talk on my video about vaccinations. I should maybe I should go to well. If I let me dig through something here, I have a statement that is to be signed by a company in Utah, and they were urging all of their employees to get the flu shot last year,
 
-[01:54:21] Unknown Speaker 3:  
+[01:54:21] Unknown Speaker 2:  
 Right?
 
 [01:54:21] Lindsey Williams:  
@@ -1557,5 +1557,5 @@ Yeah, real quick.
 [02:02:54] Art Bell:  
 All right, I've got it. We've got to go, Lindsey. We'll be back right after the news. This is -
 
-[02:03:05] Unknown Speaker 4:  
+[02:03:05] Unknown Speaker 3:  
 Oh, oh. Oh, oh, oh.

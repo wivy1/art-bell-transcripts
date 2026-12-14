@@ -1612,7 +1612,7 @@ Who fired the first shots? Oh, I think it was David Koresh when they came in, wa
 [01:30:01] Caller 24 (Keith):  
 Yes, it was. All right, let's talk equality for a second. Want to put Timothy McVeigh and the same characteristics, David Koresh,
 
-[01:30:10] Unknown Speaker 2:  
+[01:30:10] Unknown Speaker 1:  
 Okay?
 
 [01:30:11] Caller 24 (Keith):  

@@ -2293,7 +2293,7 @@ From this: "Art, thanks for wasting the entire night on a government attempt to 
 
 You can't get to me, Ichabod. Not this morning. Not even from Seattle. Because I'm determined to feel good. And anyway, so he thinks that I'm- I am, Ichabod. I'm- I'm CIA. Didn't you know that?
 
-[02:34:20] Unknown Speaker 9:  
+[02:34:20] Unknown Speaker 8:  
 I know your dad is a dumb pig.
 
 [02:34:22] Art Bell:  

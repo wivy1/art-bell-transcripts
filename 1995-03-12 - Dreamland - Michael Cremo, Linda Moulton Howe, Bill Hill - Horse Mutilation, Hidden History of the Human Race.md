@@ -1020,7 +1020,7 @@ Well, it's very interesting. What happened was, is that a couple of years later,
 [01:17:31] Art Bell:  
 All right. On that note, we've got a break right here. It is the top of the hour. Relax for a few moments, Michael, and we'll come back to you. Michael Cremo is my guest. His book, The Hidden History of the Human Race. And there's a lot. We'll be back. This is CBC.
 
-[01:17:55] Unknown Speaker 2:  
+[01:17:55] Unknown Speaker 1:  
 Hot Talk.
 
 [01:18:12] Ross Mitchell:  
@@ -1535,5 +1535,5 @@ Thank you, my friend. That's Michael Cremo and his version of the hidden history
 
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
 
-[01:56:14] Unknown Speaker 4:  
+[01:56:14] Unknown Speaker 2:  
 Linda Moulton Howe; Michael Cremo.

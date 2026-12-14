@@ -649,7 +649,7 @@ We find that out of every hundred, between anywhere between seventy-nine and eig
 [00:58:31] Art Bell:  
 All right, that's exactly where we're going to stop, and that will set up what you're about to hear. Good morning, Gordon-Michael Scallion is here. This
 
-[00:58:46] Unknown Speaker 3:  
+[00:58:46] Unknown Speaker 2:  
 Is CBC.
 
 [00:59:01] Ross Mitchell:  
@@ -1141,7 +1141,7 @@ Yeah, that that that occurs before the year 2012. I think the inauguration of th
 [01:49:15] Art Bell:  
 Underwater.
 
-[01:49:15] Unknown Speaker 4:  
+[01:49:15] Unknown Speaker 3:  
 Underwater.
 
 [01:49:16] Gordon-Michael Scallion:  
@@ -1228,7 +1228,7 @@ The southeast portion of the United States is excellent, some of the best portio
 [01:57:37] Art Bell:  
 Gordon, you can almost close your eyes, and as you picture the fracture you talk about in the big one in the center of the United States, you can easily see why what you're saying would occur to the coasts would occur. I can picture that in my mind. Gordon, stay right where you are. Gordon-Michael Scallion is my guest. It's a rough message. If you want more, there'll be more in a moment.
 
-[01:58:09] Unknown Speaker 5:  
+[01:58:09] Unknown Speaker 4:  
 A.M. with Art Bell, live on the CBC Radio Network. To call the show toll free from across the nation, dial 1-800-618-8255. That's 1-800-618-8255. The Wildcard Direct Lines are area code 702-727-1295. That's 702-727-1295. And if you've never called the show, try the first-time caller line at 702-727-1222. Anybody east of the Rocky Mountains can use the first-time caller line at 702-727-1222.
 
 When your call is answered, please turn your radio down. Each caller will be allowed up to three minutes, giving more listeners a chance to join in. And now, enjoy Coast to Coast AM with Art Bell.
@@ -1463,7 +1463,7 @@ Do you? Can you? Can excuse me. Can you tell us where?
 [02:18:44] Gordon-Michael Scallion:  
 I don't know. The only thing I saw in the vision is that I was on the other side of the Rockies. In fact, I was at the foothills of the Rockies, looking east. So the only thing that I that I knew from the vision was that it was somewhere east of the Rockies.
 
-[02:18:57] Unknown Speaker 7:  
+[02:18:57] Unknown Speaker 5:  
 Okay.
 
 [02:18:59] Gordon-Michael Scallion:  
@@ -1702,5 +1702,5 @@ Good night.
 [02:36:35] Art Bell:  
 Gordon-Michael Scallion. Well, if that wasn't a classic four hours, there is no such thing.
 
-[02:39:16] Unknown Speaker 10:  
+[02:39:16] Unknown Speaker 6:  
 Oh.

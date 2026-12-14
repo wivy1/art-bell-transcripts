@@ -1293,7 +1293,7 @@ So whether they're, well, the idea that they're hybridizing us so as to have off
 [01:33:21] Art Bell:  
 And so the theory then would be that they are modifying us genetically in order that there be some survival or continuation of the species.
 
-[01:33:46] Unknown Speaker 3:  
+[01:33:46] Unknown Speaker 2:  
 Yes.
 
 [01:33:46] Caller 12:  

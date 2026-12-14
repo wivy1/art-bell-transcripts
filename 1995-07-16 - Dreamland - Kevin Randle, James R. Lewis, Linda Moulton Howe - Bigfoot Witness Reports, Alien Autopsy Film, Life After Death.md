@@ -950,7 +950,7 @@ You and Doctor Lewis, Len.
 [01:09:29] Art Bell:  
 Yes.
 
-[01:09:29] Unknown Speaker 5:  
+[01:09:29] Unknown Speaker 4:  
 Okay.
 
 [01:09:30] Caller 2 (Len):  
@@ -1019,7 +1019,7 @@ Well, do you know? Now this is this is something that's very interesting. Well, 
 [01:13:53] Art Bell:  
 Oh, oh, oh, oh, oh, oh! That's a great hook. We're at the bottom of the hour. Stay right there. Doctor Lewis is my guest, and every twentieth frame had what? We'll find out
 
-[01:14:14] Unknown Speaker 6:  
+[01:14:14] Unknown Speaker 5:  
 Oh two.
 
 [01:16:50] Rich:  
@@ -1058,13 +1058,13 @@ No, it's for this winter. Didn't you pay attention to what I just said?
 [01:17:31] Jack Craig:  
 Huh? Boy, you talking to me?
 
-[01:17:32] Unknown Speaker 7:  
+[01:17:32] Unknown Speaker 6:  
 This Monday is Coats for Kids Night as the Chiefs host Burlington. Join Talk 102, the Salvation Army, Children's Hospital of Illinois, and the Peoria Chiefs in supporting this outstanding program. Remember, bring a child's coat, new or used, to the game. Coats for Kids, proudly supported by Talk 102.
 
-[01:17:48] Unknown Speaker 8:  
+[01:17:48] Unknown Speaker 7:  
 Good evening, and here's the Talk 102 forecast for Central Illinois tonight. A 30 percent chance of showers and thunderstorms. We'll have an overnight low of 72 degrees. Tomorrow, a 40 percent chance of storms. The high on Monday is expected to be around 90, and on Tuesday, partly sunny, hot and humid with a high near 95 degrees. At 8:33, it is 80 degrees. Keep listening. More of Dreamland is coming up here on Talk 102.
 
-[01:18:24] Unknown Speaker 9:  
+[01:18:24] Unknown Speaker 8:  
 This is Talk 102. Think of us as food for the mind.
 
 [01:18:45] Ross Mitchell:  
@@ -1342,7 +1342,7 @@ Of course you would.
 [01:36:27] Caller 9 (Joanne):  
 I don't think in terms of white or black.
 
-[01:36:29] Unknown Speaker 10:  
+[01:36:29] Unknown Speaker 9:  
 Mm.
 
 [01:36:30] Caller 9 (Joanne):  
@@ -1354,7 +1354,7 @@ You're quite welcome.
 [01:36:43] Caller 9 (Joanne):  
 And I've heard about the reincarnation, and that's a big part of witchcraft, also.
 
-[01:36:52] Unknown Speaker 11:  
+[01:36:52] Unknown Speaker 10:  
 Uh-huh.
 
 [01:36:53] Caller 9 (Joanne):  
