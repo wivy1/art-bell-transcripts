@@ -682,13 +682,7 @@ On Sunday, preceding two days before that, at roughly 10:30 at night, the phone 
 In other words, your house would be burned down.
 
 [00:39:52] Guy Kirkwood:  
-That was the implication of
-
-[00:39:54] Art Bell:  
-The
-
-[00:39:54] Guy Kirkwood:  
-Threat.
+That was the implication of the threat.
 
 [00:39:54] Art Bell:  
 Oh my God. I don't know how much you can talk about on the air, guy, but I know that at some level the Federal Bureau of Investigation is involved.
@@ -919,13 +913,7 @@ But that's now that was one part of the thing. The other part of it is at the sa
 Yeah, it would have burned. It would have accelerated and burned very
 
 [00:56:01] Whitley Strieber:  
-Very fast. And the other thing was that that even if the alarm system had not been tampered with, is obviously whoever was coming in could get right past it. and the system had set out an alarm. It would be about twenty or twenty-five minutes before the police could get there, too much time. So whatever was happening back in those days, it was quite clear. One thing was very clear: someone wanted us out of that cabin. Who was powerful enough, I think, to affect the activities of that bank? Because any of the attorneys involved will will attest to
-
-[00:56:41] Art Bell:  
-The
-
-[00:56:41] Whitley Strieber:  
-Fact that their actions made no sense in terms of getting their loan paid.
+Very fast. And the other thing was that that even if the alarm system had not been tampered with, is obviously whoever was coming in could get right past it. and the system had set out an alarm. It would be about twenty or twenty-five minutes before the police could get there, too much time. So whatever was happening back in those days, it was quite clear. One thing was very clear: someone wanted us out of that cabin. Who was powerful enough, I think, to affect the activities of that bank? Because any of the attorneys involved will will attest to the fact that their actions made no sense in terms of getting their loan paid.
 
 [00:56:45] Art Bell:  
 Well, that would seem to argue, though, with your earlier assessment of their their capabilities. In other words, on the one hand, they ought to be able to get crisscross directories. They ought to have no problem finding their way to David Oates' house or anybody else's house, if they want to. Yes. But on the other hand, they can influence a bank to accelerate a loan to ruin somebody.
@@ -1108,22 +1096,10 @@ And
 Along the top of the head there is a faint shadow, like a ridge, a slight ridge of some kind.
 
 [01:08:11] Art Bell:  
-I can actually see that in
+I can actually see that in the still.
 
 [01:08:12] Whitley Strieber:  
-The
-
-[01:08:12] Art Bell:  
-Still.
-
-[01:08:12] Whitley Strieber:  
-Yes. Well, that has been described to me from time to time by my readers, who have people who have had very close looks at visitors once in a great while, and used to be one of the things that I used for verification, because it's not something that's been described anywhere in the UFO literature,
-
-[01:08:35] Art Bell:  
-To
-
-[01:08:35] Whitley Strieber:  
-My knowledge, or if it has been, it's been in very obscure places.
+Yes. Well, that has been described to me from time to time by my readers, who have people who have had very close looks at visitors once in a great while, and used to be one of the things that I used for verification, because it's not something that's been described anywhere in the UFO literature, to my knowledge, or if it has been, it's been in very obscure places.
 
 [01:08:39] Art Bell:  
 Listen, my friend, we're coming to the top of the hour. As you know, I've got a brand new book out called The Quickening. The Quickening. I shouldn't mess with the title. And you reviewed it for me. Yes, I did. And I really, really want to thank you for that review with Whitley, a video that is going to be shown on Strange Universe Monday. They're going to devote the entire program to it. It is supposed to be. It is alleged to be an interrogation of a alien being, an EBE. I'm not sure what you would call it, a being from elsewhere. And we're talking to Whitley about that. So Whitley, let's let's get back to it. You said the overwhelming sense you had or feeling was one of sadness. Yes, the way it was being treated.
@@ -1189,19 +1165,7 @@ It may be that the the government itself is is is under some kind of a restraint
 And
 
 [01:13:26] Whitley Strieber:  
-That gets to the to the possibility
-
-[01:13:28] Art Bell:  
-That
-
-[01:13:28] Whitley Strieber:  
-The film may be
-
-[01:13:29] Art Bell:  
-A
-
-[01:13:29] Whitley Strieber:  
-Hoax.
+That gets to the to the possibility that the film may be a hoax.
 
 [01:13:30] Art Bell:  
 All right, and what what points did you see that would lead you to believe it might be a hoax?
