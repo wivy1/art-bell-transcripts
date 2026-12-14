@@ -753,7 +753,7 @@ Caddy.
 Hello,
 
 [01:16:46] Caller 13 (Bill):  
-Art. This is Bill and Reddy.
+Art. This is Bill in Redding.
 
 [01:16:49] Art Bell:  
 Yes, sir.

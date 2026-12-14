@@ -719,7 +719,7 @@ Glad to hear you say it. Thank you very much for the call. That's Phoenix yet ag
 It really is the topic that again we talked about with my guest Friday night, Saturday morning. That was a very good program with the Time correspondent. I thought he was very, very good. When what was it? When the Almond Tree Blossoms, I think, is the name of his book. On the wild card line, you're on the air.
 
 [00:35:20] Caller 11 (Marie):  
-Yeah, this is Marie and Mary's bill.
+Yeah, this is Marie in Marysville.
 
 [00:35:22] Art Bell:  
 Hello, Marie.
