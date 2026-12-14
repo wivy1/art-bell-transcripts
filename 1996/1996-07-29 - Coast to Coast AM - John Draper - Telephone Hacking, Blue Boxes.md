@@ -4983,10 +4983,10 @@ KSFO in San Francisco.
 Oh, yeah. Okay, five sixty.
 
 [03:16:45] Art Bell:  
-Yeah, five sixty in San Francisco. Sure. listen, give out. now anybody going to my website whenever it can be accessed again, and it can really now all except AOL, I guess. that mine is www.Artbell.Com, and the captain's is give it to him, Captain.
+Yeah, five sixty in San Francisco. Sure. listen, give out. now anybody going to my website whenever it can be accessed again, and it can really now all except AOL, I guess. that mine is www.artbell.com, and the captain's is give it to him, Captain.
 
 [03:17:03] John Draper:  
-Www.Well.Com forward slash user forward slash crunch. And
+www.well.com forward slash user forward slash crunch. And
 
 [03:17:08] Art Bell:  
 Your email address?

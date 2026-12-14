@@ -215,7 +215,7 @@ That's true. From this object. That's true. Now, Prudence will be, you know, she
 Sure, go right ahead.
 
 [00:28:47] Courtney Brown:  
-Our internet site is www. Farsight. F a r s i g h t. Dot org. O r g. And the point is that when you click on it with your web browser, www.Farsight.Org, you will find the results for Hale-Bopp for our Hale-Bopp studies. And what we did is, after we got our Hale-Bopp studies, we then went and searched out astronomers who would give us confirmation. In fact, we got that, and that's what this whole show was about.
+Our internet site is www. Farsight. F a r s i g h t. Dot org. O r g. And the point is that when you click on it with your web browser, www.farsight.org, you will find the results for Hale-Bopp for our Hale-Bopp studies. And what we did is, after we got our Hale-Bopp studies, we then went and searched out astronomers who would give us confirmation. In fact, we got that, and that's what this whole show was about.
 
 [00:29:16] Art Bell:  
 That's what the whole show is about. Yes, the world is about to cave in on you, doctor, since you are the holder of the information. For now, in other words, you know the university professor's name. I don't, by the way. So don't anybody come after me. I don't know his name, and don't want to know right now. But he will come forward, in all probability, next week. You spoke with him at some length, did you not?

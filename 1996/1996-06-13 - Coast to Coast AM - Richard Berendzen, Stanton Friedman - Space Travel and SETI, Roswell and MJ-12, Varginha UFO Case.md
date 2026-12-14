@@ -1226,7 +1226,7 @@ So we've got the most interesting lead at the moment.
 Right.
 
 [02:02:35] Art Bell:  
-All right, Stan, stay where you are. We'll be right back to you. My guest is Stanton Friedman, a nuclear physicist in New Brunswick. And by the way, if you want to see the report on those materials, my web page is www.Artbell.Com. Take a look, it's fascinating. We'll be right back.
+All right, Stan, stay where you are. We'll be right back to you. My guest is Stanton Friedman, a nuclear physicist in New Brunswick. And by the way, if you want to see the report on those materials, my web page is www.artbell.com. Take a look, it's fascinating. We'll be right back.
 
 [02:03:43] Art Bell:  
 I'm Art Bell, and my guest is nuclear physicist Stanton Friedman. He'll be back in a moment. The Roswell crash was 1947. That was then. This is now. I began to hear rumors about it on the internet not long ago. Something about a crash in Brazil. Now, when I first saw them, I dismissed them pending further information. Guess who just came back from Brazil? Stan Friedman. That's right. And he knows a lot about what may have just happened in Brazil. Coming up next. All right, back now to Fredericton, New Brunswick, in Canada, and Stanton Friedman. Stanton, when you get some things over the internet, you go, yeah, right. And with a lot of things that flow over the internet, you should go, yeah, right. But these stories began to come to me. I don't know; it was a couple of weeks ago, a week ago, about something that may have happened down in Brazil, and I sort of put them aside. Something may have come down, something to this world from elsewhere in Brazil, and I thought, yeah, right. But you were in Brazil, weren't you?

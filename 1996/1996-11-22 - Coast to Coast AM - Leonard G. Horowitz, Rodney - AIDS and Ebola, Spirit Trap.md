@@ -734,7 +734,7 @@ Great. just our kind of guy, I guess, huh?
 Yep, and we'll take it from there when we get back.
 
 [00:54:50] Art Bell:  
-All right, fine. Stay right there, Doctor Len Horowitz. Emerging viruses, AIDS, and Ebola-his latest book. And again, we will we'll instruct you on how to get it. I do want to notify you already. We have a link to his site, so if you want to go up to our worldwide website, there is a link there to Doctor Horowitz's site. If you can handle the information, it's available through www.Artbell.Com. We'll be right back. All right, let's try an interesting approach, Doctor. how important is population control?
+All right, fine. Stay right there, Doctor Len Horowitz. Emerging viruses, AIDS, and Ebola-his latest book. And again, we will we'll instruct you on how to get it. I do want to notify you already. We have a link to his site, so if you want to go up to our worldwide website, there is a link there to Doctor Horowitz's site. If you can handle the information, it's available through www.artbell.com. We'll be right back. All right, let's try an interesting approach, Doctor. how important is population control?
 
 [00:55:33] Leonard G. Horowitz:  
 Well, population control is actually it's being debated as whether that is a major issue. Depends on who you speak with. If you speak to Henry Kissinger, George Bush, Nelson Rockefeller, all the presidents since virtually George Bush was in 1968 in front of Congress heralding the need for drastic reductions in the third world populations, you find all the you know there's a tremendous amount of belief that we need to reduce the populations. Let me go back, with your permission, and talk about Kissinger's connection then to Erich Traub,
