@@ -341,10 +341,10 @@ I'm sure. My God, that's a frightening scenario. It certainly is. So they would 
 That's right.
 
 [00:26:41] Art Bell:  
-And they would have the power.
+And they would have the power to tax us.
 
 [00:26:44] Andrew Gause:  
-The taxes. That's right. The taxing power. You know, that's a. It's a good excuse to put like a buck a. You know, of course it would small. It would start very small. You know, well, we they're going to bail us out, and it's over 20 years, and we only have to pay a dollar a week or something, you know, something small.
+That's right. The taxing power. You know, that's a. It's a good excuse to put like a buck a. You know, of course it would small. It would start very small. You know, well, we they're going to bail us out, and it's over 20 years, and we only have to pay a dollar a week or something, you know, something small.
 
 [00:27:02] Art Bell:  
 Well, all right. On the day of the default, or if everybody saw it coming as inevitable,
@@ -1276,7 +1276,7 @@ Yes, it makes perfect sense because many people don't have money to invest outsi
 [01:28:22] Art Bell:  
 All right, thank you very much, caller.
 
-Dear Art, your guest says inflation precedes collapse. What happened in 1929? The market was hitting daily new highs. Inflation low. Confidence at the time was high. I predict the haves will become the have-nots within 12 months. The power sailing, beautiful people will meet reality head-on. That's a crack at me. I want power sailing, so I guess I'm a beautiful prisoner. So, how do you react to that? In other words,
+Dear Art, your guest says inflation precedes collapse. What happened in 1929? The market was hitting daily new highs. Inflation low. Confidence at the time was high. I predict the haves will become the have-nots within 12 months. The parasailing beautiful people will meet reality head-on. That's a crack at me. I went parasailing, so I guess I'm a beautiful prisoner. So, how do you react to that? In other words,
 
 [01:28:51] Andrew Gause:  
 That's a pretty accurate assessment. The Roaring Twenties were named that because of all of the hot money that was created to finance World War One, and as it filtered back into the economy throughout the twenties, the similar situation to what we're looking at now. Although the reason was different, it was a war. The reason is different from the current reason, but the effect is the same. You had a lot of money going into the stock market, pushing prices ever higher, pushing real estate prices ever higher, and ultimately, that inflation was followed by a collapse, which we're all familiar with-the Great Depression. So, I think the caller is essentially right, and his timetable pretty much agrees with mine. Within the next twelve months, there will be some drastic shifts in the monetary values in the United States. Then he's right. The people that have money are the ones that will suffer the most. The average wage earner and the debtor-he's probably going to make out the best because he's going to be repaying his loan with dollars that are worth less than the ones he borrowed.
