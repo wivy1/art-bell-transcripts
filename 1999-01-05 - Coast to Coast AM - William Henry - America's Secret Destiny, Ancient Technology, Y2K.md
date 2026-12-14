@@ -570,7 +570,7 @@ William, what do you think? Should I get a black cape and put a big M on it so t
 I love it. You know, we need to feed the media to somebody. I mean, it's not just the American media. I caught a story out of the London Observer the other day that was just hammering this material. I mean, they talked about the King of Terror, and the word cult was spread throughout it. And this problem goes seems to me back at least to that Heaven's Gate fiasco when you had people at Newsweek magazine writing in kind of a yuck style that those people said, "Oh, they're going to a star called Sirius. Can you believe it?" It's like they've never ever heard of Sirius and the role that it's played in religions throughout the world. And you just gotta wonder what's going on with these people.
 
 [00:46:48] Art Bell:  
-Indeed, on my website right now, CSETI, which is Dr. Greer's organization, is lambasted as being a cult, a millennium cult. I guess I could be either Mister Millennium or Master Millennium, but either way that'd be M.M.. That wouldn't be good.
+Indeed, on my website right now, CSETI, which is Dr. Greer's organization, is lambasted as being a cult, a millennium cult. I guess I could be either Mister Millennium or Master Millennium, but either way that'd be M.M. That wouldn't be good.
 
 [00:47:05] William Henry:  
 That works. And as a theme song, might I propose Roy Orbison's " Running Scared"?
