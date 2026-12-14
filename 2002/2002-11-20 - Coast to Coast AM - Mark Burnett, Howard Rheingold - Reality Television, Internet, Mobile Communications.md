@@ -101,10 +101,10 @@ It tests personality and truthfulness, sticking to it, logic, and integrity. And
 But Mark, in some cases, for example, don't you want? I don't know, insincere people, even liars, manipulators, people to really light sparks.
 
 [00:11:45] Mark Burnett:  
-No, because everybody you know will do that stuff under the right pressure. If you cast someone who is insincere and manipulating to begin with, it would almost become a caricature and be unbelievable. Instead, we just merely need to cast 16 people who are very A type, who are all leaders in their own right. Put them in a situation without enough food and put stress and a million dollars at stake. All 16 of them will melt down at one point and make great TV. It's more believable taking sincere, logical people than it would be casting crazy people.
+No, because everybody you know will do that stuff under the right pressure. If you cast someone who is insincere and manipulating to begin with, it would almost become a caricature and be unbelievable. Instead, we just merely need to cast 16 people who are very A type, who are all leaders in their own right. Put them in a situation without enough food and put stress and $1 million at stake. All 16 of them will melt down at one point and make great TV. It's more believable taking sincere, logical people than it would be casting crazy people.
 
 [00:12:26] Art Bell:  
-Yeah, take away food, add the million dollar carrot, and then just sort of see what happens. While you're slowly starving these people, that's a serious television show, and it's a Lord of the Flies. You guys joke about it a lot behind the scenes, I suppose.
+Yeah, take away food, add the $1 million carrot, and then just sort of see what happens. While you're slowly starving these people, that's a serious television show, and it's a Lord of the Flies. You guys joke about it a lot behind the scenes, I suppose.
 
 [00:12:45] Mark Burnett:  
 Yeah, kind of. I mean, we, you know, we're all students of human psychology and social psychology. Almost, really, survival is almost social Darwinism.
@@ -535,7 +535,7 @@ That's a pretty significant chunk of the world's population in a pretty short pe
 It's the most of. It's probably the single biggest thing that's happened to the planet in some ways since I've been alive. Maybe long before that. I mean, just in the formation of the internet is staggering, isn't it, in its implication and size?
 
 [00:50:58] Howard Rheingold:  
-Well, if you think about it was not too many years ago. Let's say ten years ago, this was really just a few enthusiasts. A few, meaning maybe a hundred thousand. Now we've got what about ten percent of the human race are potentially all connected to each other.
+Well, if you think about it was not too many years ago. Let's say ten years ago, this was really just a few enthusiasts. A few, meaning maybe a hundred thousand. Now we've got what about 10% of the human race are potentially all connected to each other.
 
 [00:51:18] Art Bell:  
 Yes, and a lot of them actually have become addicted to it.
@@ -729,7 +729,7 @@ Yes. Yes. And you know what's important in terms of collective action is that pe
 A giant musical jukebox. I know. But sure. Let me ask you about this. This is a big deal. I mean, here we have people on the internet. You can go to these services and you get any damn song you want to. You don't have to go to the store and buy it. You can download it in beautiful 128 bit stereo. What the hell is going to happen to the music industry? I mean, they're maybe they shut down Napster, but they're not going to shut them all down. They're never going to shut them all down. Howard, is it the end of the music industry?
 
 [01:13:37] Howard Rheingold:  
-You know, it's not the end of the music industry. It's the end of the business model of the recording industry as we know it. The Recording Industry Association is trying to protect not hundreds of thousands of musicians out there, but Britney. They've got four or five megastars that that they put all their money into. Less than one percent of the professional musicians in the U.S. make more than $600 in royalties.
+You know, it's not the end of the music industry. It's the end of the business model of the recording industry as we know it. The Recording Industry Association is trying to protect not hundreds of thousands of musicians out there, but Britney. They've got four or five megastars that that they put all their money into. Less than 1% of the professional musicians in the U.S. make more than $600 in royalties.
 
 [01:14:09] Art Bell:  
 I bet that's right.
@@ -753,7 +753,7 @@ I think so.
 But you know, in other words, folks, so many people are sharing these files. You can get any song you want on the internet for free. Why go buy it in a record store? And it's a big fight I know they're having. And like they got Napster, but they're not going to get them all, Howard. So that does mean it's got to change or else, right?
 
 [01:14:47] Howard Rheingold:  
-Yes, and you know, I think that most people, if there's an easy way and a decent price, they will pay for music. You click a button and you can pay a nickel to hear it once, and a quarter to hear it twice, and you can buy it for a dollar. People will do it, and I think that's really.
+Yes, and you know, I think that most people, if there's an easy way and a decent price, they will pay for music. You click a button and you can pay 5¢ to hear it once, and 25¢ to hear it twice, and you can buy it for $1. People will do it, and I think that's really.
 
 [01:15:08] Art Bell:  
 You think they'll do it even though they can get it for free?
@@ -789,7 +789,7 @@ I remember
 Well, wasn't he right? Wasn't he right in a way?
 
 [01:16:20] Howard Rheingold:  
-Well, more than fifty percent of Hollywood's revenues come from video cassettes now. He was wrong in a way.
+Well, more than 50% of Hollywood's revenues come from video cassettes now. He was wrong in a way.
 
 [01:16:27] Art Bell:  
 In a way,
@@ -867,7 +867,7 @@ Very important for cancer research, for immune system research. Medical research
 Yes,
 
 [01:20:20] Howard Rheingold:  
-We may also stop that kind of research. Now, I believe that we have a technology with micro payments, in which it's possible for any musician to put out their music on the internet and say, I want to get a nickel for this, or I'm a name brand, I need to get a dollar for this, and you can download it and make that payment at the same time. It's a technology that would enable peer-to-peer to happen. And yes, a lot of people will steal things. A lot of people still steal things, but I think more people, most people, are fundamentally honest. If it's easy and it's inexpensive enough, they will pay. But the point is, people are able to put their computers together through the internet and do things that individuals could never do before, or even entire governments could never do before. What's going to happen when the telephones we carry, or even wear? I mean, it's not going to be too long before we're going to have wearable computers. What's going to happen when we've got billions of these things communicating at speeds far beyond what the internet does now?
+We may also stop that kind of research. Now, I believe that we have a technology with micro payments, in which it's possible for any musician to put out their music on the internet and say, I want to get 5¢ for this, or I'm a name brand, I need to get $1 for this, and you can download it and make that payment at the same time. It's a technology that would enable peer-to-peer to happen. And yes, a lot of people will steal things. A lot of people still steal things, but I think more people, most people, are fundamentally honest. If it's easy and it's inexpensive enough, they will pay. But the point is, people are able to put their computers together through the internet and do things that individuals could never do before, or even entire governments could never do before. What's going to happen when the telephones we carry, or even wear? I mean, it's not going to be too long before we're going to have wearable computers. What's going to happen when we've got billions of these things communicating at speeds far beyond what the internet does now?
 
 [01:21:31] Art Bell:  
 Is the internet, Howard, an enemy of our government, or is our government? No, let me rephrase that. Is our government an enemy of the internet?
@@ -1335,7 +1335,7 @@ Yeah, you know, it used to be a village could pretty much supply itself with wha
 It's not true anymore, is it?
 
 [02:04:37] Howard Rheingold:  
-No, you're connected. You need to have a billion-dollar chip manufacturing plant somewhere in the world connected to you in order to keep going. In order to get that electricity from the nuclear power plant.
+No, you're connected. You need to have a $1 billion chip manufacturing plant somewhere in the world connected to you in order to keep going. In order to get that electricity from the nuclear power plant.
 
 [02:04:49] Art Bell:  
 Well, I see that normally you are probably a pretty optimistic guy. I've been watching very listening to you very carefully during this interview, trying to leap every opportunity of the optimistic side of things. But it sounds like I may have turned you a little bit here. There are some problems inherent in all of very large problems in the direction we're moving right now. Great benefits, great dangers, right?
