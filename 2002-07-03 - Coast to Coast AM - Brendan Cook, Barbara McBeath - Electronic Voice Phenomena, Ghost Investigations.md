@@ -742,7 +742,7 @@ Can we go [unclear: look for that grave]?
 [00:59:59] Unknown Speaker 5:  
 Yeah.
 
-[01:00:02] Unknown Speaker 26:  
+[01:00:02] Unknown Speaker 6:  
 [unclear] [unclear] [unclear]
 
 [01:00:07] Art Bell:  
@@ -754,7 +754,7 @@ Can we go [unclear: look for that grave]?
 [01:00:20] Unknown Speaker 5:  
 Yeah.
 
-[01:00:22] Unknown Speaker 26:  
+[01:00:22] Unknown Speaker 6:  
 [unclear] [unclear] [unclear]
 
 [01:00:27] Art Bell:  
@@ -820,7 +820,7 @@ Oh, that's interesting. Side note: referring to a mosquito that flew into an ear
 [01:02:44] Jenny:  
 Says, " Let me live in there. It's warm in there."
 
-[01:02:47] Unknown Speaker 6:  
+[01:02:47] Unknown Speaker 7:  
 This is my life. This is my life. This is my life.
 
 [01:02:54] Art Bell:  
@@ -829,7 +829,7 @@ Oh, without question, " End of my life" is what I'm hearing. Oh, that's weird. L
 [01:03:01] Jenny:  
 Let me live in there. It's warm in there.
 
-[01:03:03] Unknown Speaker 6:  
+[01:03:03] Unknown Speaker 7:  
 This is my life. This is my life. This is my life.
 
 [01:03:10] Art Bell:  
@@ -886,7 +886,7 @@ Did you just pull down the blanket?
 [01:05:36] Barbara McBeath:  
 No,
 
-[01:05:36] Unknown Speaker 7:  
+[01:05:36] Unknown Speaker 8:  
 I did.
 
 [01:05:39] Jenny:  
@@ -895,7 +895,7 @@ Did you feel like a tug?
 [01:05:40] Barbara McBeath:  
 No.
 
-[01:05:45] Unknown Speaker 7:  
+[01:05:45] Unknown Speaker 8:  
 I did. I did.
 
 [01:05:56] Art Bell:  
@@ -907,7 +907,7 @@ Did you just pull down the blanket?
 [01:06:07] Barbara McBeath:  
 No.
 
-[01:06:08] Unknown Speaker 7:  
+[01:06:08] Unknown Speaker 8:  
 I did.
 
 [01:06:09] Jenny:  
@@ -916,7 +916,7 @@ Did you feel like a tug?
 [01:06:13] Barbara McBeath:  
 No.
 
-[01:06:15] Unknown Speaker 7:  
+[01:06:15] Unknown Speaker 8:  
 I did. I did.
 
 [01:06:20] Art Bell:  
@@ -1966,7 +1966,7 @@ Now, what would really quench this for me is if you went to a foreign country li
 [01:58:40] Brendan Cook:  
 Now that's it's really interesting that you bring that up. I was just sent an article today by a man named Joseph Buhlman about a researcher in Italy that has been doing some wonderful EVP research, and all of his voices are in Italian. And as we've mentioned, we've been to cemeteries where there's quite a mixed population from people or of people from other countries, and have recorded German and Spanish and things like that.
 
-[01:59:11] Unknown Speaker 16:  
+[01:59:11] Unknown Speaker 15:  
 And some are not sure what the language is, but we know it's not English.
 
 [01:59:15] Caller 11 (Eric):  
@@ -1981,25 +1981,25 @@ I'll listen off the end now. Thank you.
 [01:59:42] Art Bell:  
 Well, all right. He's listening off air. Anything else you do want to add, or?
 
-[01:59:47] Unknown Speaker 16:  
+[01:59:47] Unknown Speaker 15:  
 Well, we don't know anybody right offhand that knows how to speak another language that would be willing to go out with us.
 
 [01:59:55] Art Bell:  
 So when you get there, you'll try it.
 
-[01:59:57] Unknown Speaker 16:  
+[01:59:57] Unknown Speaker 15:  
 Yes.
 
 [01:59:58] Art Bell:  
 All right.
 
-[01:59:58] Unknown Speaker 16:  
+[01:59:58] Unknown Speaker 15:  
 It'd be interesting to see what they would. A
 
 [02:00:01] Art Bell:  
 Lot of people, a lot of people, fast blasting me. Want to know why the sing-songy voice so many times? Do you have any thoughts on that?
 
-[02:00:10] Unknown Speaker 16:  
+[02:00:10] Unknown Speaker 15:  
 No, other than just maybe the attitude of of that entity at the time, whatever mood they're in.
 
 [02:00:19] Brendan Cook:  
@@ -2017,7 +2017,7 @@ Fairbanks, Alaska, way up north. Yes.
 [02:00:42] Caller 12 (Anthony):  
 And I've got two questions. The first one: Has any member of the GIS team ever gone to a pet cemetery and recorded animal sounds?
 
-[02:00:52] Unknown Speaker 18:  
+[02:00:52] Unknown Speaker 16:  
 Ah. We've gone to a pet cemetery, but we have not recorded animal sounds there. We have recorded animal sounds at other locations, but not at the pet cemetery.
 
 [02:01:06] Caller 12 (Anthony):  
@@ -2035,7 +2035,7 @@ Uh huh.
 [02:01:30] Brendan Cook:  
 I kind of wondered if that was them contemplating that question before it had been asked.
 
-[02:01:37] Unknown Speaker 18:  
+[02:01:37] Unknown Speaker 16:  
 We've we've had occurrences where it seems like they've answered a question. Sometimes there have been on occasions where they have have said something and then one of the members will repeat almost word for word what the EVP said.
 
 [02:01:55] Art Bell:  
@@ -2071,7 +2071,7 @@ The reason it's just so clear and loud. Okay. But then again, that goes back to 
 [02:02:43] Art Bell:  
 Yeah. Let's all listen again, number sixteen. And actually, number sixteen, they think, and I thought too, was very clear, and I thought it said out by the south side. Listen.
 
-[02:02:53] Unknown Speaker 19:  
+[02:02:53] Unknown Speaker 17:  
 Out by the south side. Out by the south side. Out by the south side.
 
 [02:02:59] Art Bell:  
@@ -2080,7 +2080,7 @@ And you still hear the same thing, caller?
 [02:03:01] Caller 13:  
 I still hear the same thing. My friend is still outside.
 
-[02:03:04] Unknown Speaker 20:  
+[02:03:04] Unknown Speaker 18:  
 I'm now. I'm hearing out by the south side.
 
 [02:03:06] Caller 13:  
@@ -2110,7 +2110,7 @@ It's extremely easy. As I've mentioned, I started out as a skeptic. I didn't. I 
 [02:03:51] Caller 13:  
 It
 
-[02:03:52] Unknown Speaker 20:  
+[02:03:52] Unknown Speaker 18:  
 Really doesn't matter whether it's an expensive recorder or a cheap one. Oh, okay. You can record EVP on any tape recorder.
 
 [02:04:02] Caller 13:  
@@ -2137,13 +2137,13 @@ Yeah, I was I was wondering, have they ever decided to go into like a place wher
 [02:04:31] Art Bell:  
 Yeah, battlefields, battlefields. That's question you two. Have you ever gone to like Gettysburg, whatever?
 
-[02:04:38] Unknown Speaker 21:  
+[02:04:38] Unknown Speaker 19:  
 We haven't gone to Gettysburg. We've gone up to areas where there have been
 
 [02:04:44] Brendan Cook:  
 Massacres,
 
-[02:04:44] Unknown Speaker 22:  
+[02:04:44] Unknown Speaker 20:  
 Massacres, and things like that in in the old west days.
 
 [02:04:51] Art Bell:  
@@ -2233,7 +2233,7 @@ Is your is your name Randy?
 [02:07:47] Caller 15 (Randy):  
 Yes, it is.
 
-[02:07:49] Unknown Speaker 24:  
+[02:07:49] Unknown Speaker 21:  
 That's one thing that I've noticed when we've when we have audibly heard them. It sounds like it comes from nowhere. I mean, you can't pinpoint where this where it's coming from. It sounds like it's all around you.
 
 [02:08:01] Caller 15 (Randy):  
@@ -2248,7 +2248,7 @@ Oh, it, it, THX and all has nothing on it. It was amazing.
 [02:08:18] Art Bell:  
 Well,
 
-[02:08:19] Unknown Speaker 23:  
+[02:08:19] Unknown Speaker 22:  
 Your recorder and go out into your garage again.
 
 [02:08:21] Brendan Cook:  
@@ -2269,7 +2269,7 @@ I am interested. Thank you.
 [02:08:54] Art Bell:  
 Good night, you two.
 
-[02:08:56] Unknown Speaker 25:  
+[02:08:56] Unknown Speaker 23:  
 Good night.
 
 [02:08:57] Art Bell:  

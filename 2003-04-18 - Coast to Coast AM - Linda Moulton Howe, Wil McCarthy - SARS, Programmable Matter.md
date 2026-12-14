@@ -23,7 +23,7 @@ From coast to coast and worldwide on the internet, this is Coast to Coast AM wit
 [00:23:36] Art Bell:  
 Never thought I'd be a special guest host.
 
-[00:23:39] Unknown Speaker 2:  
+[00:23:39] Unknown Speaker 1:  
 Ha!
 
 [00:23:40] Art Bell:  
@@ -128,7 +128,7 @@ We don't have a test yet, folks.
 [00:30:54] Linda Moulton Howe:  
 Not a blood test, but the latest criteria for diagnosis are X-rays that show evidence of pneumonia or respiratory distress in the lungs, especially at the alveoli air sac level.
 
-[00:31:07] Unknown Speaker 3:  
+[00:31:07] Unknown Speaker 2:  
 No,
 
 [00:31:07] Art Bell:  
@@ -176,19 +176,19 @@ The patient's sister, who works as a chemical and medical lab technician, hoped 
 [00:35:00] Art Bell:  
 Got it. All right, go ahead. Here it comes, folks.
 
-[00:35:04] Unknown Speaker 4:  
+[00:35:04] Unknown Speaker 3:  
 It was after stopping to get X-rays and seeing the doctor that he finally told them that she, in fact, did have SARS and they knew it all along, but they would not tell the family or her or her husband or anyone else that that was the case. And he told her it was because the hospital didn't appreciate that kind of publicity.
 
 [00:35:35] Linda Moulton Howe:  
 And what was your and your family's reaction that the doctor and the hospital would be concerned about publicity in the face of something as serious as SARS?
 
-[00:35:48] Unknown Speaker 4:  
+[00:35:48] Unknown Speaker 3:  
 We were very upset that they withheld it from us. The first that we actually saw my sister was ten minutes to midnight on a Wednesday, and by Monday, my mother was so sick. She was shaking violently. She was having chills, body aches, and it was just the way that SARS started. And when she got home to her home state and saw her doctor, he immediately started her on antibiotics and did a chest X-ray, and she did have pneumonia.
 
 [00:36:23] Linda Moulton Howe:  
 And you and your mother were not required to put on gowns and masks when you went to see her.
 
-[00:36:31] Unknown Speaker 4:  
+[00:36:31] Unknown Speaker 3:  
 No, and no one around had gowns and masks on. No one was required to do anything but wash your hands upon entering and leaving the room. There was no barrier of any type to protect us from any airborne virus particles.
 
 [00:36:53] Linda Moulton Howe:  
@@ -485,7 +485,7 @@ But here we're talking about science, not so easily controlled. Somebody in a la
 [01:00:51] Wil McCarthy:  
 Well, right now it's sort of beyond our reach. Right now, somebody in Weehawken couldn't produce a molecular scale machine that was capable of reproducing itself.
 
-[01:01:03] Unknown Speaker 1:  
+[01:01:03] Unknown Speaker 4:  
 Yeah.
 
 [01:01:04] Wil McCarthy:  
@@ -848,7 +848,7 @@ Yes.
 [01:32:38] Wil McCarthy:  
 Change fairly dramatically when you're able to make a house out of programmable substances rather than out of the plaster and wood and brick that we use today. And the window is a perfect example because right now we have a lot of energy management issues in a house. We have light. We have heat.
 
-[01:32:58] Unknown Speaker 1:  
+[01:32:58] Unknown Speaker 4:  
 That's right.
 
 [01:32:58] Wil McCarthy:  
@@ -1157,7 +1157,7 @@ He suggests that we are kind of a zero type planet right now, and then he envisi
 [01:51:53] Wil McCarthy:  
 I don't, I don't see that. Truthfully, we talked a little bit before about measure and countermeasure, about every threat having a response.
 
-[01:52:03] Unknown Speaker 1:  
+[01:52:03] Unknown Speaker 4:  
 Yes.
 
 [01:52:03] Wil McCarthy:  
@@ -1717,7 +1717,7 @@ And like metal. At the same time, though, certainly you could do that. But at th
 [02:28:44] Art Bell:  
 Oh God, those poor airlines. They got it bad enough right now, and here we are imagining that. My, my. Wil McCarthy, hold on. Poor airlines. *Hacking Matter* is his book. I'm Art Bell. Don't feel it coming
 
-[02:29:03] Unknown Speaker 9:  
+[02:29:03] Unknown Speaker 8:  
 Day by day. People getting ready.
 
 [02:29:59] Ross Mitchell:  
@@ -1822,7 +1822,7 @@ The Vomit Comet's about as close as you get.
 [02:37:58] Wil McCarthy:  
 Right. In the Vomit Comet, in an aircraft that's following a parabolic trajectory, you can simulate weightlessness simply by falling. You're falling inside the airplane, and the airplane's falling at the same speed. So, with regard to the airplane, you're weightless.
 
-[02:38:12] Unknown Speaker 10:  
+[02:38:12] Unknown Speaker 9:  
 Sure.
 
 [02:38:12] Wil McCarthy:  
@@ -2032,5 +2032,5 @@ Take care, and for all the rest of you, I want to thank you all. It has been an 
 [02:49:56] Art Bell:  
 This is Crystal Gayle. Nine
 
-[02:50:07] Unknown Speaker 11:  
+[02:50:07] Unknown Speaker 10:  
 Nine.

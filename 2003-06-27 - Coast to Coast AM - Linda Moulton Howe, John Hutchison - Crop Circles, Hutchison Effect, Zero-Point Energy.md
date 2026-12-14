@@ -1025,7 +1025,7 @@ Twenty thousand volts.
 [01:21:16] John Hutchison:  
 Well, yeah, direct current.
 
-[01:21:18] Unknown Speaker 4:  
+[01:21:18] Unknown Speaker 2:  
 Huh.
 
 [01:21:19] John Hutchison:  
@@ -2057,10 +2057,10 @@ Good.
 [02:07:59] Art Bell:  
 Stay right where you are. So, you've got the numbers. If you'd like to question John about anything at all, you're welcome to. In the middle of the night, this is Coast to Coast AM. It is
 
-[02:08:54] Unknown Speaker 9:  
+[02:08:54] Unknown Speaker 3:  
 Always get by. I heat
 
-[02:08:57] Unknown Speaker 10:  
+[02:08:57] Unknown Speaker 4:  
 Up, heat up, From coast to
 
 [02:09:21] Ross Mitchell:  

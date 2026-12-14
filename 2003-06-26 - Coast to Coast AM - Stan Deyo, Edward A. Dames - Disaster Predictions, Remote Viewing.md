@@ -717,7 +717,7 @@ Yes, I am simple. But what I'm saying is, put the bad taste in people's mouths w
 [01:18:58] Edward A. Dames:  
 Those I can't. There weren't that many. There were a couple, though. But one of them really, really made me angry, very, very angry, as a personally, because we was at the height of the military unit's success rate, when morale was high, everything was going right, and CIA came to us and tasked us with finding a mole within their ranks.
 
-[01:19:23] Unknown Speaker 2:  
+[01:19:23] Unknown Speaker 1:  
 Huh.
 
 [01:19:24] Edward A. Dames:  
@@ -1389,7 +1389,7 @@ Well, we're not talking planet wide now because we don't know the zones of inund
 [02:07:49] Art Bell:  
 Well, that's another topic and one we should cover here in a moment. Those who will rape, plunder, and pillage. Major Dames is here. Good morning. I'm Art Bell.
 
-[02:08:59] Unknown Speaker 2:  
+[02:08:59] Unknown Speaker 1:  
 Stick in the grass. What
 
 [02:09:49] Ross Mitchell:  
@@ -1707,7 +1707,7 @@ Hey, they they. Hey, I I resemble that.
 [02:26:20] Art Bell:  
 So I understand that somewhere it somewhere down the timeline, it's all going to be great, and we're going to be walking around holding hands, and there will be no nations and borders, and no sickness and death and disease and taxes and whatever.
 
-[02:26:32] Unknown Speaker 5:  
+[02:26:32] Unknown Speaker 2:  
 Right,
 
 [02:26:32] Edward A. Dames:  
@@ -1722,7 +1722,7 @@ Oh well, yeah, hot time in the old times.
 [02:26:43] Art Bell:  
 Maybe literally.
 
-[02:26:44] Unknown Speaker 6:  
+[02:26:44] Unknown Speaker 3:  
 Yeah,
 
 [02:26:45] Edward A. Dames:  

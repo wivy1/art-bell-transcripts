@@ -742,7 +742,7 @@ Is that not
 [01:18:52] Craig Winn:  
 Necessarily if they if they knew them and applied them?
 
-[01:18:55] Unknown Speaker 6:  
+[01:18:55] Unknown Speaker 5:  
 Yes.
 
 [01:18:56] Craig Winn:  
@@ -1072,7 +1072,7 @@ Right.
 [01:50:03] Craig Winn:  
 Second is defense. If the Japanese attack us in Pearl Harbor,
 
-[01:50:08] Unknown Speaker 8:  
+[01:50:08] Unknown Speaker 6:  
 Well,
 
 [01:50:08] Art Bell:  
@@ -1114,7 +1114,7 @@ That collectively. I mean, you do that as a world.
 [01:52:56] Art Bell:  
 Yeah, yeah, that's right.
 
-[01:52:57] Unknown Speaker 9:  
+[01:52:57] Unknown Speaker 7:  
 You can't do.
 
 [01:52:57] Craig Winn:  
@@ -1489,7 +1489,7 @@ All right, all right. I'm going to hold it right there. All right, let me instea
 [02:15:47] Craig Winn:  
 That's utter nonsense. I mean, the fact of the matter is that that if there was such a secret, it could not be held. Now, I you are right. You brought this up, and the fact is that America has routinely manufactured its own enemies. Our State Department runs on Sun Tzu's philosophy of the enemy of my enemy is my friend.
 
-[02:16:05] Unknown Speaker 12:  
+[02:16:05] Unknown Speaker 8:  
 Yes,
 
 [02:16:05] Craig Winn:  
@@ -1921,7 +1921,7 @@ No, they have Christ. He's first, they alamize him. They Christ is destroyed in 
 [02:41:10] Caller 14:  
 Oh, interesting. Yeah, but I do find the Quran very hypocritical because they they they they say that they follow Christ's teachings, but
 
-[02:41:18] Unknown Speaker 16:  
+[02:41:18] Unknown Speaker 9:  
 Yes,
 
 [02:41:18] Craig Winn:  

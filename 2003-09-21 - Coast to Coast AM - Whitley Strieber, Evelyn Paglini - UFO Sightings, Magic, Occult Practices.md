@@ -769,10 +769,10 @@ I mean, they can't believe it, but once they first evoke and conjure and create 
 [01:03:01] Art Bell:  
 Well, when we get back in a moment, we're at we're at a break point here. When we get back, we'll continue talking about. We're not going to exclusively now, mind you, talk about the wicked sides of magic, but we are going to cover an awful lot of it. I had no idea it was out out there on the highways and the interstates across our nation. Fascinating. My guest is Evelyn Paglini.
 
-[01:03:44] Unknown Speaker 2:  
+[01:03:44] Unknown Speaker 1:  
 Now.
 
-[01:04:29] Unknown Speaker 3:  
+[01:04:29] Unknown Speaker 2:  
 About anything.
 
 [01:04:51] Ross Mitchell:  
@@ -925,7 +925,7 @@ In what in what way would you find out that some person or group is using magic?
 [01:17:05] Evelyn Paglini:  
 Well, first of all, once you have the target, what you're going to do is you are going to send an astral projection. like a shadow person. Hear the wording?
 
-[01:17:19] Unknown Speaker 4:  
+[01:17:19] Unknown Speaker 3:  
 Yeah.
 
 [01:17:19] Art Bell:  
@@ -1087,7 +1087,7 @@ And that was the question, and we were in the middle of explaining how to do tha
 [01:28:38] Evelyn Paglini:  
 Before I do that, I have to preface something.
 
-[01:28:41] Unknown Speaker 5:  
+[01:28:41] Unknown Speaker 4:  
 Huh.
 
 [01:28:41] Evelyn Paglini:  
@@ -1434,13 +1434,13 @@ Now there can be because, like I said, I shut down that aspect. Sometime we'll t
 [01:46:15] Art Bell:  
 Oh, by all means, let's do that. Creatures of the night, indeed. That's what we are. From the high desert, this is Coast to Coast AM.
 
-[01:46:53] Unknown Speaker 2:  
+[01:46:53] Unknown Speaker 1:  
 You're
 
-[01:46:54] Unknown Speaker 6:  
+[01:46:54] Unknown Speaker 5:  
 Walking
 
-[01:46:55] Unknown Speaker 2:  
+[01:46:55] Unknown Speaker 1:  
 Down the street, how does the moon? You take yourself, you take
 
 [01:48:21] Ross Mitchell:  
@@ -2604,7 +2604,7 @@ Depends on the person's agenda. That's going after them. What is their reason fo
 [02:47:33] Art Bell:  
 In other words, aren't they so much more exposed than the average person that they would need additional protection?
 
-[02:47:39] Unknown Speaker 7:  
+[02:47:39] Unknown Speaker 6:  
 Absolutely.
 
 [02:47:40] Art Bell:  

@@ -250,7 +250,7 @@ And if it dies, we want to know why.
 [00:18:27] Richard C. Hoagland:  
 And and and to maintain attitude control through January 2004.
 
-[00:18:30] Unknown Speaker 3:  
+[00:18:30] Unknown Speaker 1:  
 Right.
 
 [00:18:31] Richard C. Hoagland:  
@@ -334,7 +334,7 @@ Right. It's still the top of your list. Cydonia
 [00:25:04] Richard C. Hoagland:  
 Top of our list.
 
-[00:25:04] Unknown Speaker 4:  
+[00:25:04] Unknown Speaker 2:  
 Okay,
 
 [00:25:05] Art Bell:  
@@ -376,7 +376,7 @@ No kidding.
 [00:26:28] Richard C. Hoagland:  
 So I, he's the head science guy for Mars Exploration at headquarters. So I gently refreshed his memory and specified it was Dr. Roger Gibbs, project manager at JPL of Odyssey, who that night in open forum said they had been taken. I gave him the date, the event, the time, the person who asked the question, and he then promised, with Peter as my witness, to immediately send Christensen, who is the principal investigator of the THEMIS camera,
 
-[00:26:56] Unknown Speaker 5:  
+[00:26:56] Unknown Speaker 3:  
 Right,
 
 [00:26:56] Richard C. Hoagland:  
@@ -400,13 +400,13 @@ Right?
 [00:27:59] Richard C. Hoagland:  
 Which is carrying an incredible multiple-use German framing camera. The difference between the cameras that are on these spacecraft and the framing camera.
 
-[00:28:09] Unknown Speaker 6:  
+[00:28:09] Unknown Speaker 4:  
 Right.
 
 [00:28:09] Richard C. Hoagland:  
 Framing camera takes one picture, snap. The whole thing is there.
 
-[00:28:13] Unknown Speaker 7:  
+[00:28:13] Unknown Speaker 5:  
 Right.
 
 [00:28:13] Richard C. Hoagland:  
@@ -448,7 +448,7 @@ Yeah,
 [00:30:08] Richard C. Hoagland:  
 I have some reason to be cautiously optimistic. Now we built into this dialogue points where both of us have to come across with with things on the table, real stuff, action items.
 
-[00:30:21] Unknown Speaker 5:  
+[00:30:21] Unknown Speaker 3:  
 Yes.
 
 [00:30:21] Richard C. Hoagland:  
@@ -727,7 +727,7 @@ It it actually went off scale
 [00:51:44] Ramon E. Lopez:  
 Yeah.
 
-[00:51:45] Unknown Speaker 8:  
+[00:51:45] Unknown Speaker 6:  
 Huh.
 
 [00:51:46] Ramon E. Lopez:  
@@ -892,7 +892,7 @@ There are observations of stars that are not too dissimilar from our sun that th
 [01:01:50] Art Bell:  
 Does it? In other words, other other mass, major mass. That's
 
-[01:01:54] Unknown Speaker 10:  
+[01:01:54] Unknown Speaker 7:  
 Right.
 
 [01:01:54] Ramon E. Lopez:  
@@ -1126,7 +1126,7 @@ Yes.
 [01:23:34] Art Bell:  
 That would have been some big bang. All right.
 
-[01:23:36] Unknown Speaker 12:  
+[01:23:36] Unknown Speaker 8:  
 Yes.
 
 [01:23:37] Art Bell:  
@@ -1246,7 +1246,7 @@ Yes and no. I mean, it's just the Martian seasons. The Martian seasons are more 
 [01:34:40] Art Bell:  
 That's what the story seemed to attribute it to, and and I thought, gee whiz, if there you know that much change is going to occur on Mars, what's going to happen here? They didn't mention that in the story. So
 
-[01:34:48] Unknown Speaker 13:  
+[01:34:48] Unknown Speaker 9:  
 Yeah,
 
 [01:34:49] Ramon E. Lopez:  
@@ -1441,7 +1441,7 @@ I suspect that that's true, but it's probably very much psychological and condit
 [01:52:21] Art Bell:  
 Hey, listen, I lived in Anchorage, Alaska, for three years, and trust me when I tell you, Alaska parties all winter long. I mean, the booze flows. There's nothing but parties all winter long.
 
-[01:52:31] Unknown Speaker 15:  
+[01:52:31] Unknown Speaker 10:  
 Yeah,
 
 [01:52:31] Ramon E. Lopez:  
@@ -1612,7 +1612,7 @@ Yes,
 [02:04:10] Ramon E. Lopez:  
 And and they've flown a couple of spacecraft with with that, including satellites that use electric propulsion rather than chemical propulsion.
 
-[02:04:20] Unknown Speaker 19:  
+[02:04:20] Unknown Speaker 11:  
 Wow,
 
 [02:04:20] Ramon E. Lopez:  
@@ -1804,7 +1804,7 @@ Well, again, though that that that would depend on whether you're under one of t
 [02:21:45] Ramon E. Lopez:  
 Well, you will get an increased amount of ultraviolet radiation, yeah, and that translates directly into increased skin skin cancer rates.
 
-[02:21:53] Unknown Speaker 20:  
+[02:21:53] Unknown Speaker 12:  
 Which
 
 [02:21:54] Art Bell:  
@@ -1966,7 +1966,7 @@ Eight minutes. Well, the thing goes off in the sun, and we don't know that it's 
 [02:32:26] Art Bell:  
 Ah, okay, very interesting. So a day or two. Well, what we've noticed is that Hams, that is, that from you know you see that event as it occurs on the Sun, and and you can actually then watch the chart on the internet start up. That's that's really interesting. But then two three days later, the ionosphere begins to absorb, and all of a sudden, signals aren't going anywhere anymore in the short wave spectrum.
 
-[02:32:53] Unknown Speaker 22:  
+[02:32:53] Unknown Speaker 13:  
 Mm-hmm.
 
 [02:32:54] Art Bell:  
@@ -1975,7 +1975,7 @@ Ah, very interesting. In fact, as you're listening, it can just suddenly go dead
 [02:33:49] Ramon E. Lopez:  
 Mm-hmm. Yeah, yeah, that that makes perfect sense because the ionosphere does get disturbed by by these magnetic storms, and then it doesn't can't be used as you described it as a nice mirror type of surface to bounce radio signals off and to increase your range. And it's not only just the bouncing of radio signals; it's any radio signal that's got to go through the ionosphere can be distorted. So, for example, if you depend on GPS, you may have some trouble getting a GPS lock during one of these periods of ionospheric disturbance because the the scintillation of the radio signals through the ionosphere are making it difficult to get a good fix.
 
-[02:34:31] Unknown Speaker 23:  
+[02:34:31] Unknown Speaker 14:  
 Well,
 
 [02:34:31] Art Bell:  
@@ -2011,7 +2011,7 @@ So oil companies also pay attention to space weather forecasts, and they are mon
 [02:36:11] Art Bell:  
 Oh, isn't that interesting? You know, I'd heard about all the rest of it, but never oil pipelines. But that, you know, on reflection, that makes absolute sense. Of course. Yeah.
 
-[02:36:19] Unknown Speaker 25:  
+[02:36:19] Unknown Speaker 15:  
 Wow.
 
 [02:36:20] Ramon E. Lopez:  
@@ -2167,7 +2167,7 @@ Okay. West of the Rockies, you're on the air with Dr. Lopez. Hello.
 [02:44:56] Caller 6 (Dave):  
 Well, good evening.
 
-[02:44:57] Unknown Speaker 27:  
+[02:44:57] Unknown Speaker 16:  
 Good
 
 [02:44:58] Caller 6 (Dave):  

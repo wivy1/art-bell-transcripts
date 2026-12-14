@@ -1153,7 +1153,7 @@ It wasn't a nucleus a half a mile across made of ice causing this.
 [01:45:52] Art Bell:  
 But all right, listen, we're at a break point. So hold it right there for a second. I've got a lot of very important things I want to ask you about. Not about another half hour. Do that, then we'll dig into the telephone lines with James McCanney, a physicist who believes that our weather is driven by something very different than most physicists, and he could well be correct.
 
-[01:46:29] Unknown Speaker 9:  
+[01:46:29] Unknown Speaker 5:  
 All
 
 [01:47:26] Ross Mitchell:  
@@ -1414,7 +1414,7 @@ No, mine is very much. It's very open. In fact, I've just described what it is, 
 [02:06:52] Art Bell:  
 All right, hold it right there. We'll break here at the top of the hour. Incredible stuff, James McCanney making some pretty incredible claims right from the very beginning of the program. Actually, what went on in Canada, yeah, yeah, yeah, yeah, yeah, in the northeast blackout, to what he can do. I'm Art Bell.
 
-[02:07:29] Unknown Speaker 9:  
+[02:07:29] Unknown Speaker 5:  
 Made
 
 [02:08:46] Ross Mitchell:  

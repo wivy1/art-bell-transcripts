@@ -100,7 +100,7 @@ You think we just we just got the header.
 [00:07:51] Marshall Masters:  
 Yes, I'm seeing the header.
 
-[00:07:53] Unknown Speaker 4:  
+[00:07:53] Unknown Speaker 2:  
 Okay.
 
 [00:07:54] Marshall Masters:  
@@ -1185,7 +1185,7 @@ Yeah.
 [01:20:57] Caller 11 (Jeff):  
 My second question. I'll listen off the air.
 
-[01:20:59] Unknown Speaker 8:  
+[01:20:59] Unknown Speaker 3:  
 Huh.
 
 [01:20:59] Caller 11 (Jeff):  
@@ -1674,7 +1674,7 @@ Believe in the energy that was sent by the comet. It increased the energy of the
 [01:43:55] Art Bell:  
 Well, there are many, the Hopi, and obviously you, and many others who give comets a great deal of credence. The Hopi, of course, believe that the that comets are the harbinger of very large change. That they will announce change, and then they will bring change. And in fact, science would pretty much back that up with regard to comets. Comets certainly have brought change. In fact, others would even argue that comets have brought life. That the ice particles, or rather the what's contained within the ice particles, is what distributes life, kind of like a cosmic Johnny Appleseed. That comets go blazing through empty space, space occasionally coming upon a planet suitable for life, and that as they re-enter that planet, that planet's atmosphere, they distribute the seeds of life. so there are many many people who attach a great deal of significance to comets, perhaps not without reason, either. All right, well we're talking about some pretty interesting things. Sounds like contact night. Anyway, you're welcome to join us. You know the numbers. I'm Art Bell in for George Noory on this early Saturday morning.
 
-[01:46:26] Unknown Speaker 5:  
+[01:46:26] Unknown Speaker 4:  
 Understood.
 
 [01:47:08] Ross Mitchell:  
@@ -1833,7 +1833,7 @@ Los Angeles area.
 [01:57:25] Art Bell:  
 L.A.
 
-[01:57:26] Unknown Speaker 10:  
+[01:57:26] Unknown Speaker 5:  
 Okay.
 
 [01:57:26] Caller 21:  
@@ -1872,61 +1872,61 @@ All right, go.
 [01:58:05] Caller 21:  
 Okay.
 
-[01:58:06] Unknown Speaker 11:  
+[01:58:06] Unknown Speaker 6:  
 I pray the blood of Jesus over the door to his soul. The place, the blood of the lamb, the burnt ram, the burnt ram, the blood of Jesus, the blood of Jesus. Now, Jim, you are with me. You fire in the name of Jesus Christ. If there's anything left in there, I ask that he come up now and be forced to get out of there In the name of Jesus Christ. The Son of God was manifested to destroy the works of the devil. Come up, Spirit. Put your name and line up to the Holy Ghost. In the name of Jesus Christ, the Son of the Most High God, I command you to speak on what's spoken to. What is your name? What's your name?
 
-[01:58:50] Unknown Speaker 12:  
+[01:58:50] Unknown Speaker 7:  
 I'm not dancing to you.
 
-[01:58:52] Unknown Speaker 11:  
+[01:58:52] Unknown Speaker 6:  
 God asked for Michael Harkin to take his sword right now and put to this devil's throat in the name of Jesus Christ.
 
-[01:59:00] Unknown Speaker 12:  
+[01:59:00] Unknown Speaker 7:  
 Oh, please don't blow the rest of Jesus' name.
 
-[01:59:03] Unknown Speaker 11:  
+[01:59:03] Unknown Speaker 6:  
 Jesus, Jesus, Jesus, Jesus.
 
-[01:59:05] Unknown Speaker 12:  
+[01:59:05] Unknown Speaker 7:  
 Oh, I hate that name.
 
-[01:59:08] Unknown Speaker 11:  
+[01:59:08] Unknown Speaker 6:  
 What is your name? What's your name?
 
-[01:59:11] Unknown Speaker 12:  
+[01:59:11] Unknown Speaker 7:  
 Lust.
 
-[01:59:12] Unknown Speaker 11:  
+[01:59:12] Unknown Speaker 6:  
 Lust. Are you the only one left?
 
-[01:59:14] Unknown Speaker 12:  
+[01:59:14] Unknown Speaker 7:  
 Yes. I'm the only one left.
 
-[01:59:18] Unknown Speaker 11:  
+[01:59:18] Unknown Speaker 6:  
 Jesus, did God forgive him of his sin of lust?
 
-[01:59:21] Unknown Speaker 12:  
+[01:59:21] Unknown Speaker 7:  
 Yes, he did. I hated God.
 
-[01:59:23] Unknown Speaker 11:  
+[01:59:23] Unknown Speaker 6:  
 Do you have any legal right in him?
 
-[01:59:25] Unknown Speaker 12:  
+[01:59:25] Unknown Speaker 7:  
 No, I don't.
 
-[01:59:27] Unknown Speaker 11:  
+[01:59:27] Unknown Speaker 6:  
 I command you to speak on what's spoken to him and say what I tell you to say. Do you understand me?
 
-[01:59:31] Unknown Speaker 12:  
+[01:59:31] Unknown Speaker 7:  
 Yes, sir.
 
-[01:59:34] Unknown Speaker 11:  
+[01:59:34] Unknown Speaker 6:  
 You're the only one left?
 
-[01:59:35] Unknown Speaker 12:  
+[01:59:35] Unknown Speaker 7:  
 Yes.
 
-[01:59:36] Unknown Speaker 11:  
+[01:59:36] Unknown Speaker 6:  
 I'll take that answer and I'll hold it up to the Holy Ghost right now. If he's right to me, Father, I used to be smitten and thrown into torment. Come up, lust. Come up, lust. Come up, lust. I command you to go in the pit. You're not ready till I tell you. I command the spirit of lust to come up. Come up, come up, come up, lust. Jim, yes, you're free, buddy. Amen. That's the last one. God is good.
 
 [02:00:17] Art Bell:  
@@ -1985,7 +1985,7 @@ Sure.
 [02:03:58] Caller 23 (Teresa):  
 They looked at us like we were crazy and said there had only been one to begin with. There was never two of them, but yet we have them on pictures. We we both saw them. You know, this was every day, two or three times a day, going to town to get food.
 
-[02:04:13] Unknown Speaker 5:  
+[02:04:13] Unknown Speaker 4:  
 Well,
 
 [02:04:14] Caller 23 (Teresa):  
@@ -1994,7 +1994,7 @@ You know, we don't know what happened to what you know as far as a nuclear react
 [02:04:22] Art Bell:  
 That really is weird.
 
-[02:04:25] Unknown Speaker 13:  
+[02:04:25] Unknown Speaker 8:  
 Yeah.
 
 [02:04:27] Art Bell:  
@@ -2237,7 +2237,7 @@ The cat. You mean? That poor cat. It's that second one that gets me.
 [02:20:13] Caller 27 (Mark):  
 I know,
 
-[02:20:14] Unknown Speaker 15:  
+[02:20:14] Unknown Speaker 9:  
 Huh?
 
 [02:20:14] Art Bell:  
@@ -2421,7 +2421,7 @@ All of that might be. But I mean, if you're coming at this from the direction, I
 [02:25:55] Caller 29 (Tony):  
 Well, I also think it's
 
-[02:25:56] Unknown Speaker 17:  
+[02:25:56] Unknown Speaker 10:  
 Right.
 
 [02:25:57] Caller 29 (Tony):  
@@ -2576,7 +2576,7 @@ Here it goes, people. Here it goes.
 [02:33:12] Art Bell:  
 Supposed to be hell. It's from a rock band, which. I hear the flame.
 
-[02:33:20] Unknown Speaker 18:  
+[02:33:20] Unknown Speaker 11:  
 Yeah.
 
 [02:33:22] Art Bell:  
@@ -2648,7 +2648,7 @@ Uh huh.
 [02:36:27] Caller 32 (Frank):  
 Those are true.
 
-[02:36:28] Unknown Speaker 19:  
+[02:36:28] Unknown Speaker 12:  
 Huh.
 
 [02:36:29] Caller 32 (Frank):  

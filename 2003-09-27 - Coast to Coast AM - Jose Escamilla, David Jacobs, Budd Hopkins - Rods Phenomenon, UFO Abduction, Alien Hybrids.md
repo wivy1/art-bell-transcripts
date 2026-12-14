@@ -634,7 +634,7 @@ Well, sticking with David's theory of how things might be, though, they also mig
 [01:16:17] Unknown Speaker 4:  
 I've never put it that way.
 
-[01:16:17] Unknown Speaker 9:  
+[01:16:17] Unknown Speaker 5:  
 Anything is possible.
 
 [01:16:21] Art Bell:  
@@ -700,7 +700,7 @@ Are are sometimes scenes of devastation and destruction. Sometimes scenes of arm
 [01:22:11] Budd Hopkins:  
 I one of the interesting cases. I was a man who was after he was examined and the physical procedures take place. He was allowed to walk in the craft independently, which is very very rare, but does happen. And he was in some area which was quite dark, and he looked down at the floor. He saw something on the floor, and there was a apparently dead or dying alien on the floor. And he looked down at it. He could see its face, and he felt this wave of sympathy for it, as a human might for any kind of a dying fellow creature of any sort.
 
-[01:22:47] Unknown Speaker 5:  
+[01:22:47] Unknown Speaker 6:  
 Yes,
 
 [01:22:48] Budd Hopkins:  
@@ -760,7 +760,7 @@ It's all in the family, right? It's intergenerational, and and that's the one th
 [01:28:39] Art Bell:  
 That may well be.
 
-[01:28:39] Unknown Speaker 6:  
+[01:28:39] Unknown Speaker 7:  
 Yeah,
 
 [01:28:40] Art Bell:  
@@ -949,7 +949,7 @@ Sure.
 [01:44:35] David Jacobs:  
 And that is that first of all, aliens have no genitals, so having sex with them is is it's a tough one.
 
-[01:44:42] Unknown Speaker 7:  
+[01:44:42] Unknown Speaker 8:  
 Yeah.
 
 [01:44:42] David Jacobs:  
@@ -1372,7 +1372,7 @@ I'll try.
 [02:29:00] Art Bell:  
 Take care, Doctor David Jacobs.
 
-[02:29:59] Unknown Speaker 8:  
+[02:29:59] Unknown Speaker 9:  
 Should
 
 [02:30:55] Ross Mitchell:  

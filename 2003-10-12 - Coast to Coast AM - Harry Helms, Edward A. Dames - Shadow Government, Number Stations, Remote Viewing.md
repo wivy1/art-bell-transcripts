@@ -1202,7 +1202,7 @@ Right.
 [01:33:09] Edward A. Dames:  
 We do have other programs that are very secret, and you will live and die and and not know about them.
 
-[01:33:15] Unknown Speaker 2:  
+[01:33:15] Unknown Speaker 1:  
 I.
 
 [01:33:15] Edward A. Dames:  
@@ -1462,7 +1462,7 @@ Our CIA guys, who you know, were hired guns. They're not allowed to have any ide
 [01:46:35] Art Bell:  
 Gotcha, Ed. All right, stand by. We've got a lot of territory to cover. To be sure. Can you imagine letting a weapon of that nature go? No matter who it was who let it go, and suddenly all the wheat everywhere simply began to die, and pretty quickly at that. From the high desert in the middle of the night. This is coast to coast AM.
 
-[01:47:14] Unknown Speaker 3:  
+[01:47:14] Unknown Speaker 2:  
 Gone.
 
 [01:48:29] Ross Mitchell:  
@@ -1691,7 +1691,7 @@ One of the reasons, yes.
 [02:08:03] Art Bell:  
 Okay, hold on. We will come back, and we've got one more hour of sheer terror ahead. My guest is Major Ed Dames, otherwise known as Doctor Doom for reasons that, if you've been listening, are already apparent. I don't know if I like the idea of being able to look into the future and maybe even my future. At any rate, we'll continue to probe from the high desert. This is coast to coast AM.
 
-[02:08:59] Unknown Speaker 3:  
+[02:08:59] Unknown Speaker 2:  
 You,
 
 [02:09:39] Ross Mitchell:  
