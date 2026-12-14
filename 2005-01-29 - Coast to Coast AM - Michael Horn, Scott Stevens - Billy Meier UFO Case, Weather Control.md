@@ -881,7 +881,7 @@ That was about where I was going to go. In other words, do you imagine this to b
 I think all are a possibility. I think we have to consider all of those options. HAARP is, from my understanding, it's one antenna, and what we're looking at in the sky is a resonance or the interference patterns of many. I mean, ultimately, many, many happening simultaneously. So I believe it's far more advanced than just simply HAARP. That's a wonderful toy, and I'm sure they're having fun playing with it. But
 
 [01:13:49] Art Bell:  
-Then possibly satellite?, the Russians brag they can control weather, perhaps the path of a cyclone, or even the creation of a cyclone by satellite.
+Then possibly satellite? The Russians brag they can control weather, perhaps the path of a cyclone, or even the creation of a cyclone by satellite.
 
 [01:13:58] Scott Stevens:  
 Let's take them at the word and say they can. Let's take them at their word, because you look at the storms, and as these hurricanes tend to spin up and approach a certain velocity, almost to the limit of what the atmosphere can handle, because it looks like they're being spun up again towards Category Five and beyond, or very close to that limit, they're revealing bars, solid lines crossing the eyewalls in an exceptionally high shear environment.
