@@ -1243,7 +1243,7 @@ There's a happy medium. And one one more thing before I hang up, just a thought 
 [02:29:01] Art Bell:  
 Yeah, it sure does seem that way. Thank you very much. I'm very very concerned about what's going on right now, and whether or not it turns into World War III, or is it the first stages of World War III, as Newt Gingrich seemed to suggest? it's bad, and it seems to get worse every day. I'm waiting for it to turn the corner and get a little bit better. Wildcard line, you're on the air. Hello.
 
-[02:29:24] Unknown Speaker 6:  
+[02:29:24] Caller 25 (Garrett):  
 Hello. Yes, hello. Mr. Bell.
 
 [02:29:28] Art Bell:  

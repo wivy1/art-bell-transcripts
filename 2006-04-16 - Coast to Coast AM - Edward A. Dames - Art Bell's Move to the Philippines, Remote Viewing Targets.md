@@ -1127,10 +1127,10 @@ I hope you're right. I hope you're correct.
 And if they are Ferengi, then I'm going to trade them. I plan on trading them some Earth women, probably American women, for some of their advanced technology. And Lex Luthor ain't got nothing
 
 [01:25:51] Art Bell:  
-On you. Okay, well, there's always ways to make money out of whatever it is that happens, even if it's the Ferengi. I guess. all right. You asked
+On you. Okay, well, there's always ways to make money out of whatever it is that happens, even if it's the Ferengi. I guess. all right.
 
 [01:26:05] Edward A. Dames:  
-About the Grays, Art.
+You asked about the Grays, Art.
 
 [01:26:06] Art Bell:  
 I certainly did. The Grays, everything you can tell us about their motives, about what they really are, about those who drive them, what they look like, whatever.
@@ -1145,7 +1145,13 @@ Yes, it is
 That case when when when we put ourselves where he went, and he and was a physical event. He wasn't lying; he really was beamed up into something somewhere. That somewhere had five Grays. Five. entities that exactly, almost exactly match the description that people have given them.
 
 [01:27:05] Art Bell:  
-Oh, I completely believe Travis. I've interviewed him several times. Oh, he's been on your show. There's no. Oh, yeah, several times. No question about it. That was a real McCoy.
+Oh, I completely believe Travis. I've interviewed him several times.
+
+[01:27:08] Edward A. Dames:  
+Oh, he's been on your show.
+
+[01:27:10] Art Bell:  
+There's no. Oh, yeah, several times. No question about it. That was a real McCoy.
 
 [01:27:14] Edward A. Dames:  
 That well,

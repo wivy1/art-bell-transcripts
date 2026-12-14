@@ -2180,8 +2180,11 @@ Well, you obviously haven't heard the whole show, have you?
 [02:30:22] Caller 12:  
 No, not yet. It's not over yet.
 
-[02:30:24] Art Bell:  
-Well, I'm calling about. I don't know how to tell you this, but I did it early on.
+[02:30:24] Caller 12:  
+Well, I'm calling about.
+
+[02:30:25] Art Bell:  
+I don't know how to tell you this, but I did it early on.
 
 [02:30:28] Caller 12:  
 And I must have blinked. I'm sorry. Listen, I'm calling about the payload. So you're sending up a transmitter that's going to go beep beep beep. Could I suggest that if you're going to be sending a transmitter up there, that maybe you send more of a substantial message that maybe people could tune into on short wave or something like that's that's probably all that's the Don and Mike Show, maybe.

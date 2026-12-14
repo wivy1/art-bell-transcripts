@@ -352,7 +352,7 @@ That's got to be it for tonight. We're out of time, but there's one avenue to fo
 [00:42:56] Linda Moulton Howe:  
 Well, from Hong Kong.
 
-[00:42:58] Art Bell:  
+[00:42:58] Linda Moulton Howe:  
 We'll talk on your show
 
 [00:43:00] Linda Moulton Howe:  
