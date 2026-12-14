@@ -182,10 +182,10 @@ Right. And it's unique in to America because Europe, for example, about well, it
 In Europe.
 
 [00:17:30] Joe Jobe:  
-In Europe, and the reason for that is because they that the fuel cost is higher. It's significantly higher at the pump. It is you know in some cases well, it's euros per liter, but it translated into into dollars per gallon. It's sometimes five dollars a gallon.
+In Europe, and the reason for that is because they that the fuel cost is higher. It's significantly higher at the pump. It is you know in some cases well, it's euros per liter, but it translated into into dollars per gallon. It's sometimes $5 a gallon.
 
 [00:17:50] Art Bell:  
-Five dollars a gallon.
+$5 a gallon.
 
 [00:17:51] Joe Jobe:  
 So, so
@@ -276,7 +276,7 @@ You said more expensive.
 How much more expensive by the gallon?
 
 [00:28:16] Joe Jobe:  
-Most of the time, biodiesel is going to be a little bit more. With probably, gosh, it ranges so much. But I'd say B20 might cost might cost anywhere from less expensive to you know let's say ten to fifteen cents per gallon more expensive.
+Most of the time, biodiesel is going to be a little bit more. With probably, gosh, it ranges so much. But I'd say B20 might cost might cost anywhere from less expensive to you know let's say 10¢ to 15¢ per gallon more expensive.
 
 [00:28:40] Art Bell:  
 Well, that's still significant.
@@ -288,7 +288,7 @@ Yes.
 Now, now let's track along here. If the price of regular diesel and gasoline continues to rise, which it's going to, I wrote down before I started the show my own question: At what price level does biodiesel become profitable, become competitive, competitive and profitable?
 
 [00:29:05] Joe Jobe:  
-Yes. Well, biodiesel is becoming as diesel fuel prices rise. Biodiesel is becoming more and more head to head cost competitive. You know, when I started with the National Biodiesel Board eight years ago, I was, you know, we were doing testing and demonstration. We tested biodiesel in in every diesel engine type and every diesel engine application. More than fifty million successful road miles, and so we were buying it to do testing with. And I was paying routinely six dollars a gallon. And at that time, diesel fuel bulk wholesale diesel fuel was about forty cents a gallon. This bulk wholesale diesel.
+Yes. Well, biodiesel is becoming as diesel fuel prices rise. Biodiesel is becoming more and more head to head cost competitive. You know, when I started with the National Biodiesel Board eight years ago, I was, you know, we were doing testing and demonstration. We tested biodiesel in in every diesel engine type and every diesel engine application. More than fifty million successful road miles, and so we were buying it to do testing with. And I was paying routinely $6 a gallon. And at that time, diesel fuel bulk wholesale diesel fuel was about 40¢ a gallon. This bulk wholesale diesel.
 
 [00:29:47] Art Bell:  
 This is back during an early testing phase.
@@ -818,7 +818,7 @@ Well, it's really difficult to say how much resources has been thrown in has bee
 And you also have to wonder if as many resources have been thrown at the problem as have been thrown at perhaps engineering a bigger problem.
 
 [01:21:09] Ronald Klatz:  
-Well, we we know that that's not the case. I mean, the the the budget for biological warfare research is you know is is is is what it's in the billions. Who knows? But you know, I think that the the online reports were saying that the World Health Organization was seeking three and a half million dollars to help control the outbreak of this illness. So I wonder if like billions for war and pennies
+Well, we we know that that's not the case. I mean, the the the budget for biological warfare research is you know is is is is what it's in the billions. Who knows? But you know, I think that the the online reports were saying that the World Health Organization was seeking $3.5 million to help control the outbreak of this illness. So I wonder if like billions for war and pennies
 
 [01:21:44] Art Bell:  
 Yes
@@ -1950,7 +1950,7 @@ Right. There's a there's a tremendous amount of information out there because it
 Doctor, is this all for financial motive? In your opinion, in other words, you make things available only through prescription, and then you get a lot more doctor visits. Is that is that the motive behind this, or is there more?
 
 [02:44:24] Ronald Klatz:  
-I think it's a it's a it's an issue of global control. I think it's an issue of finance and global control. Alternative healthcare, and I don't I don't really like the term alternative healthcare, but you know, people using nutritional therapies and managing themselves their own healthcare is, in the opinion of certain factions in the pharmaceutical industry, is not a good thing. And for every dollar that's spent on on nutritional therapies, it could be construed as costing the pharmaceutical industry ten to twenty dollars. in those countries where Codex is the law of the land, Germany and the Netherlands. A bottle of of zinc supplements that would cost four dollars here is now selling for fifty six dollars.
+I think it's a it's a it's an issue of global control. I think it's an issue of finance and global control. Alternative healthcare, and I don't I don't really like the term alternative healthcare, but you know, people using nutritional therapies and managing themselves their own healthcare is, in the opinion of certain factions in the pharmaceutical industry, is not a good thing. And for every dollar that's spent on on nutritional therapies, it could be construed as costing the pharmaceutical industry $10 to $20. in those countries where Codex is the law of the land, Germany and the Netherlands. A bottle of of zinc supplements that would cost $4 here is now selling for $56.
 
 [02:45:16] Art Bell:  
 Well, all right. I get the idea. West of the Rockies, you're on the air with Dr. Klatz. Good morning.
