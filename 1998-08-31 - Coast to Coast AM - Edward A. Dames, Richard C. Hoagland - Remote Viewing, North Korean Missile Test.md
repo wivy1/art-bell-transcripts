@@ -869,7 +869,7 @@ Good morning.
 Good morning.
 
 [01:01:28] Caller 2 (Mike):  
-Yeah, this is Mike La.
+Yeah, this is Mike, L.A.
 
 [01:01:28] Art Bell:  
 Hi, Mike.

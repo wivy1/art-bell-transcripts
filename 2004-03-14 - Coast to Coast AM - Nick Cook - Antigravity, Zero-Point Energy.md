@@ -122,7 +122,7 @@ Art, oh great one.
 How you doing?
 
 [00:26:51] Caller 3 (Matt):  
-I'm good. This is Matt Stem in Tampa, listening to you on 970 WFLA.
+I'm good. This is Matt. I'm in Tampa, listening to you on 970 WFLA.
 
 [00:26:55] Art Bell:  
 Yes, sir.

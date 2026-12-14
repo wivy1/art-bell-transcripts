@@ -44,7 +44,7 @@ Are the particles small enough that they could be ingested?
 Oh, quite. I mean, obviously, if it's in rainwater, of course you could ingest them. In areas without municipal water supplies, they're thriving with fluoride. I don't know. I mean, the rain would fall. The rain would fall into the municipal water supplies, right? Yes, it would. But perhaps they're spraying in areas more that don't have municipal water supplies. Ah, actually, sir, if you listen carefully last night, they're spraying in all areas. I don't think we know of any area where they have not seen chemtrails. What I thought really was different last night, and which I'm willing to consider, is that we know we're in trouble with the weather. I'm looking at the CNN story, right last night. We know we're in trouble, so that our government would be doing something about it or trying to do something about it, I think, is rather logical. I mean, here we have a president who is not going to control emissions, decided to bring his prompts on that, and yet he knows that we've got to do something about the weather, not publicly, perhaps, because then there'd be a demand to stop the use of fossil fuels, and he doesn't want to do that. He's an oil guy. I understand that. So, we were talking about this last night, kind of throwing it around. If the president had one choice of a billion-dollar program to try and modify the weather, take it down a couple of degrees, and hundreds billions of dollars of economic damage on the other, what would he likely do? Wildcard line, you're on the air. Hello.
 
 [00:17:37] Caller 2 (John):  
-Yeah. Good evening, Art. It's John Scostill. How are you?
+Yeah. Good evening, Art. It's John, Scottsdale. How are you?
 
 [00:17:40] Art Bell:  
 I'm fine, John.
