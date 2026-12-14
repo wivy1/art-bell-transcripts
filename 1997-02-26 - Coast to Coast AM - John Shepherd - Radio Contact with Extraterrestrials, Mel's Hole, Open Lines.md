@@ -942,7 +942,7 @@ All right, we'll watch for that. And in the meantime, your stuff is up on my web
 There's an email there and a fax number that people can reach me at here if that is all right to give out.
 
 [01:24:07] Art Bell:  
-All right, John Shepherd. His life devoted to Project S.T.R.A.T.. John, thank you.
+All right, John Shepherd. His life devoted to Project S.T.R.A.T. John, thank you.
 
 [01:24:11] John Shepherd:  
 You bet, Art. Thank you.
