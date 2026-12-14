@@ -2311,31 +2311,31 @@ Oh, it's awesome, especially when they're dancing around, you know, in the sky. 
 [02:40:46] Art Bell:  
 I am glad to be alive in this time. Thank you very much for the call. Take care. Take care. And listen, I want to remind everybody that we're going on two cruises, and there are possibilities for you to still come along on both. One in we're going to Alaska, August 23rd. That's Alaska, August 23rd, and then October 1st we're going to Egypt, Israel, the Greek Isles, Rome, we'll just be all over the place. West of the Rockies, you're on the air. Hello,
 
-[02:41:21] Caller 30:  
+[02:41:21] Caller 30 (Talking Rock):  
 Art Bell. This is the Talking Rock from Abilmore Heights near San Diego. How
 
 [02:41:24] Art Bell:  
 You doing? The Talking Rock.
 
-[02:41:27] Caller 30:  
+[02:41:27] Caller 30 (Talking Rock):  
 You remember that caller? Yeah, I do. Boy, I've only tried to call you a couple times. I'm lucky I got through. Hey, I wanted to know what happened with Tailbot splitting into six pieces.
 
 [02:41:38] Art Bell:  
 Well, there are still many people. As a matter of fact, if you listen tomorrow night, Richard Hoagland has an announcement about that.
 
-[02:41:47] Caller 30:  
+[02:41:47] Caller 30 (Talking Rock):  
 Oh, great!
 
 [02:41:47] Art Bell:  
 So that's what's coming up tomorrow night, and that'll have to do for tonight because we're out of time. So you get the honors.
 
-[02:41:54] Caller 30:  
+[02:41:54] Caller 30 (Talking Rock):  
 I get the honors only after my second time of calling.
 
 [02:41:56] Art Bell:  
 Do it. Do it. Do it.
 
-[02:41:58] Caller 30:  
+[02:41:58] Caller 30 (Talking Rock):  
 Do it. Good night, Cosmos. Good night, world. Good night, America. Good night, everyone.
 
 [02:42:03] Art Bell:  

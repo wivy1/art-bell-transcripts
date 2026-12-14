@@ -2251,67 +2251,67 @@ Okay, if you search, I searched on AltaVista. I searched for nuclear near bomb n
 [02:21:08] Art Bell:  
 Okay, very good. Nuclear bomb and range in AltaVista. We'll get you there. I don't give out unknown web addresses because usually it's some horrible little pornographic site somewhere. I shouldn't say usually. Sometimes, and so I just don't do it. Wildcard line, you're on the air. Hello.
 
-[02:21:27] Caller 31:  
+[02:21:27] Caller 31 (Bob):  
 Hi, is this Bob from KABC Land?
 
 [02:21:30] Art Bell:  
 Yes, sir.
 
-[02:21:31] Caller 31:  
+[02:21:31] Caller 31 (Bob):  
 Can I ask a question? Before you went on vacation,
 
 [02:21:34] Art Bell:  
 Yes.
 
-[02:21:35] Caller 31:  
+[02:21:35] Caller 31 (Bob):  
 You mentioned that you were going to have Story Musgrave on.
 
 [02:21:38] Art Bell:  
 I am going to.
 
-[02:21:39] Caller 31:  
+[02:21:39] Caller 31 (Bob):  
 Okay, I just wanted to make sure that was still on.
 
 [02:21:42] Art Bell:  
 Yes, Story called me and said that it would be about a month. He had a lot of things going on in his life, and it'd be about a month before he could be on. But he would call me as soon as he's ready.
 
-[02:21:51] Caller 31:  
+[02:21:51] Caller 31 (Bob):  
 Okay. And one more quick thing, I sent you a fax. I know you don't remember, but I'll say it. I sent it. It was a Friday, August eighth, and it was three faxes because I know that's your limit. And it had to do with a dog, Ginny, and three hundred cats.
 
 [02:22:10] Art Bell:  
 You know what? I don't remember it. I would have remembered three hundred cats.
 
-[02:22:14] Caller 31:  
+[02:22:14] Caller 31 (Bob):  
 Yeah.
 
 [02:22:15] Art Bell:  
 What about three hundred cats?
 
-[02:22:16] Caller 31:  
+[02:22:16] Caller 31 (Bob):  
 Well, this man and this dog find cats. You know, I got a confirmation on it, and it was only three pages.
 
 [02:22:26] Art Bell:  
 You mean his dog chases and gets cats for the guy?
 
-[02:22:29] Caller 31:  
+[02:22:29] Caller 31 (Bob):  
 Yeah.
 
 [02:22:30] Art Bell:  
 And what does he do with the cats?
 
-[02:22:32] Caller 31:  
+[02:22:32] Caller 31 (Bob):  
 Some he keeps, some he spays and neuters, and then you know tags them, you know, and sends them out, you know. But I sent a fax.
 
 [02:22:44] Art Bell:  
 Why does he do that?
 
-[02:22:45] Caller 31:  
+[02:22:45] Caller 31 (Bob):  
 Well, you have it's like three pages because the dog senses these cats, and they're he goes chases them, and they're just not they're special cats like blind or they have brain tumors and stuff. And this man was kind of hurt with like at in his garage, he was injured, and like Jimmy the dog, picked up on it, and it was in a magazine, you know, March, and they. Weird. Yeah, and he's been getting money. He the local vet helps him. He's in New York, and he got from the magazine subscribers six thousand dollars, including one check for fifteen hundred dollars from Cher.
 
 [02:23:38] Art Bell:  
 Wow.
 
-[02:23:39] Caller 31:  
+[02:23:39] Caller 31 (Bob):  
 Yeah.
 
 [02:23:39] Art Bell:  

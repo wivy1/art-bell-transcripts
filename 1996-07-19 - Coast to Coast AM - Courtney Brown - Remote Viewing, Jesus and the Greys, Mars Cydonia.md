@@ -1281,7 +1281,7 @@ Actually, you know, to to to locate it geographically is is something you can't 
 [02:40:41] Art Bell:  
 I am beginning to understand the difference. East of the Rockies, you're on the air with Professor Brown. Hello.
 
-[02:40:48] Caller 3:  
+[02:40:48] Caller 3 (Bill):  
 Ah yes, Bill in Minnesota. Yes. Ah yes, Professor Brown. I'm wondering, how do your administrative supervisors at Emory University, how much do they know about your work, and how do they feel about it?
 
 [02:41:01] Art Bell:  
@@ -1290,7 +1290,7 @@ Good
 [02:41:01] Courtney Brown:  
 Question. Oh, they know they know all about what I do, but I do I do different things at Emory than I do at the Farsight Institute. I've clearly separated them out, and also they have a very great respect for academic freedom here at Emory. So at the Farsight Institute, which is a private institute, we teach the remote viewing and we talk about these things. And at Emory University, I teach my courses in in nonlinear mathematical applications to social scientific phenomena and other things like that. I keep those things basically separated, and and Emory has a very very strong tradition of intellectual freedom. It's one of the most prestigious universities in the country. But I must say that it started out as a as a Methodist university long long ago. So it was founded on the basic idea that there is something real to the unseen.
 
-[02:41:47] Caller 3:  
+[02:41:47] Caller 3 (Bill):  
 I mean, are they generally supportive? They don't consider you sort of an oddball or something like that.
 
 [02:41:53] Courtney Brown:  

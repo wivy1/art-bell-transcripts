@@ -2709,31 +2709,37 @@ Thank you.
 [02:40:45] Art Bell:  
 See you later. And it was great fun telling you absolutely nothing. West of the Rockies, you're on the air. Going once, going twice, gone. First time caller line, you're on the air.
 
-[02:40:57] Caller 36:  
-Hello, Art. This Mike in Spokane. Hi, Mike. these last couple of nights, boy, between the temple knights and vampires and everything, I'm really not sure where things are going to go anymore. I'm not sure how many more subjects you have left to discover.
+[02:40:57] Caller 36 (Mike):  
+Hello, Art. This Mike in Spokane.
+
+[02:41:00] Art Bell:  
+Hi, Mike.
+
+[02:41:01] Caller 36 (Mike):  
+These last couple of nights, boy, between the temple knights and vampires and everything, I'm really not sure where things are going to go anymore. I'm not sure how many more subjects you have left to discover.
 
 [02:41:14] Art Bell:  
 What fun would it be if we talked about the same crap every night? That's true. I mean, you want to spend five hours talking about Bob Dole not winning against Bill Clinton?
 
-[02:41:23] Caller 36:  
+[02:41:23] Caller 36 (Mike):  
 No, no, no. But there is one thing I wanted to mention to you about Dole and Clinton.
 
 [02:41:27] Art Bell:  
 Yeah.
 
-[02:41:28] Caller 36:  
+[02:41:28] Caller 36 (Mike):  
 I haven't heard anybody mention. I wonder if we should be so much looking at those two as we should the vice presidents in this next race.
 
 [02:41:34] Art Bell:  
 Why? What difference? What difference? Look, other than the vice president declaring a pale, sick-looking Yeltsin to be healthy, what have you seen our vice president do lately?
 
-[02:41:47] Caller 36:  
+[02:41:47] Caller 36 (Mike):  
 Exactly, and that's what I'm looking at. Well, so what?
 
 [02:41:51] Art Bell:  
 So then, what possible difference does it make who he picks?
 
-[02:41:56] Caller 36:  
+[02:41:56] Caller 36 (Mike):  
 Well, that's true. Yeah, but I just kind of thought that might be something people might look at with the age of Gore, and I don't think Clinton will be around that long after if he does win.
 
 [02:42:06] Art Bell:  

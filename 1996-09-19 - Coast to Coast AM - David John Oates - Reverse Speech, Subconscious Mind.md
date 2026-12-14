@@ -2734,55 +2734,55 @@ All right. Well, I'll tell you what we'll do. Thank you. That video, I talked to
 [02:42:54] Art Bell:  
 West of the Rockies, you're on the air.
 
-[02:42:56] Caller 17:  
+[02:42:56] Caller 17 (Nonpartisan Tim):  
 Hi, Art. This is nonpartisan Tim in San Diego.
 
 [02:42:59] Art Bell:  
 How you doing? A
 
-[02:43:00] Caller 17:  
+[02:43:00] Caller 17 (Nonpartisan Tim):  
 Long time no talk.
 
 [02:43:01] Art Bell:  
 It has been a while. I
 
-[02:43:03] Caller 17:  
+[02:43:03] Caller 17 (Nonpartisan Tim):  
 Wanted to discuss the whole thing about marriage, same sex and otherwise.
 
 [02:43:08] Art Bell:  
 All right.
 
-[02:43:08] Caller 17:  
+[02:43:08] Caller 17 (Nonpartisan Tim):  
 I think one of the problems, the main problem that we're running into, is the non-separation of church and state again. And we've got a marriage that's defined by religious definition.
 
 [02:43:23] Art Bell:  
 Holy matrimony.
 
-[02:43:25] Caller 17:  
+[02:43:25] Caller 17 (Nonpartisan Tim):  
 That's right. And I think you said that you felt the courts would have ultimately decide that same-sex marriage should be legal.
 
 [02:43:36] Art Bell:  
 I believe they will. Yes.
 
-[02:43:37] Caller 17:  
+[02:43:37] Caller 17 (Nonpartisan Tim):  
 I think you're probably right. If you look at, if you remember Rod Hudson, who turned out to be gay, and after he died, his partner, you know, was awarded by the courts the same type of settlement that a heterosexual couple would have been awarded.
 
 [02:43:58] Art Bell:  
 Yes.
 
-[02:43:58] Caller 17:  
+[02:43:58] Caller 17 (Nonpartisan Tim):  
 So I don't see how the courts can.
 
 [02:44:00] Art Bell:  
 I well, I think it's obvious. I mean, if you look at what the inability of the court in Hawaii to come up with any reason why it should not be, and their challenge back to the state to either come up with a reason why it should not be, or in effect saying it will be, then I think you're going to see the U.S. Supreme Court with the exact same problem.
 
-[02:44:21] Caller 17:  
+[02:44:21] Caller 17 (Nonpartisan Tim):  
 That's right. That's right. Like it or not, I think ultimately the courts are going to decide that that homosexuals have the same right to yes.
 
 [02:44:30] Art Bell:  
 But but for me, the answer will remain not. I will not like it.
 
-[02:44:35] Caller 17:  
+[02:44:35] Caller 17 (Nonpartisan Tim):  
 No, I won't like it either. I personally don't like the whole idea of of any couple being able to reap all kinds of special benefits because they decide to get married.
 
 [02:44:46] Art Bell:  
