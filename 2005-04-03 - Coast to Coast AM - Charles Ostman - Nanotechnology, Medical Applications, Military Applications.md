@@ -248,7 +248,7 @@ No. Hallelujah.
 [00:25:00] Caller 5 (Alan):  
 Yeah.
 
-[00:25:00] Unknown Speaker 3:  
+[00:25:00] Unknown Speaker 2:  
 All
 
 [00:25:01] Art Bell:  
@@ -263,7 +263,7 @@ He's done like thirty or forty of them now. You know, the funny thing is, you kn
 [00:25:24] Caller 5 (Alan):  
 Right. Oh, and one more quick thing with George last week towards the end of the week, everybody's making a big deal about this weird guy that called in named Oscar, with this silly little voice, you know. And I don't understand why they're giving that guy attention. You know, he's he's obviously just got some problems. He's calling and trying to get attention.
 
-[00:25:45] Unknown Speaker 4:  
+[00:25:45] Unknown Speaker 3:  
 What
 
 [00:25:46] Art Bell:  
@@ -551,7 +551,7 @@ I'm okay.
 [00:40:59] Caller 13:  
 Great show. This is in regard to the article that you read last week out of out of Rolling Stone. There was a book that was written by. It's called Hubbert's Peak. M. K. Hubbert predicted the oil shortage of the ' seventies and the fifties. He was an oil boy that was born, I think, in Oklahoma and worked with the petrochemical in Texas. He also said, and this book was several years old. Yes. That we're going to be peaking with oil production between 2004 and 2010. He said the U.S. Geological Survey and other people have smudged the records to their advantage. That I don't know, but that's what was in the book. And the man, I think his name is Deffeyes or something like that, is a professor at Princeton. So they're no slouches that wrote this book. But when I heard that, it really got my attention last week when you read that article.
 
-[00:41:50] Unknown Speaker 10:  
+[00:41:50] Unknown Speaker 4:  
 Got
 
 [00:41:51] Art Bell:  
@@ -725,7 +725,7 @@ Yes, they are. And in fact, not to plug my event too much, but we're actually sp
 [00:58:38] Art Bell:  
 And and for how long then are you protected with regard to the use of that specific technology?
 
-[00:58:44] Unknown Speaker 12:  
+[00:58:44] Unknown Speaker 5:  
 Well,
 
 [00:58:45] Charles Ostman:  
@@ -1220,7 +1220,7 @@ Okay, the two areas that I'm most focused on.
 [01:33:03] Art Bell:  
 Yes.
 
-[01:33:04] Unknown Speaker 20:  
+[01:33:04] Unknown Speaker 6:  
 Proteomic
 
 [01:33:06] Charles Ostman:  
@@ -1565,7 +1565,7 @@ A really big blast. I mean, this would this would make a hydrogen bomb look smal
 [01:55:14] Art Bell:  
 Without making it unusable for countless years.
 
-[01:55:18] Unknown Speaker 31:  
+[01:55:18] Unknown Speaker 7:  
 Correct. That's right.
 
 [01:55:18] Charles Ostman:  
@@ -1706,7 +1706,7 @@ Chemomechanical-that's a good, good way to put it, I suppose. But so in countrie
 [02:03:17] Charles Ostman:  
 And Taiwan is a good example as
 
-[02:03:18] Unknown Speaker 39:  
+[02:03:18] Unknown Speaker 8:  
 Well.
 
 [02:03:18] Art Bell:  
@@ -1742,7 +1742,7 @@ Good morning, Art. Good morning to your guest and good morning to the to the lis
 [02:04:26] Art Bell:  
 I'm not going to allow you to put it on the air, but okay.
 
-[02:04:29] Unknown Speaker 42:  
+[02:04:29] Unknown Speaker 9:  
 Okay,
 
 [02:04:29] Caller 15:  
@@ -1787,7 +1787,7 @@ Where? essentially, to be honest with you, AIDS was discussed. They didn't call 
 [02:06:10] Charles Ostman:  
 Yes, they wanted to be able to, in a control way, suppress the immune system. Yeah. And should they have found the virus available in a monkey with a little bit of modification to see if it could be spread to the human population, it's certainly a possibility. I won't deny that's not possible. I don't have any specific evidence, but I wouldn't rule it out. I couldn't, in good conscience, rule it out.
 
-[02:06:30] Unknown Speaker 13:  
+[02:06:30] Unknown Speaker 10:  
 God.
 
 [02:06:31] Charles Ostman:  
@@ -1897,7 +1897,7 @@ In, as in the film Firefox. You're right on the right path. In fact, Wright-Patt
 [02:10:26] Art Bell:  
 You're telling me? All right, hold on, Charles. We're at the top of the hour. Why not? Huh? A pilot sitting with well, what does he even need a heads-up display for? That's just in front of his brain. And he goes Fox One. Before you can even, or just as quickly as you can think it, or as quickly as he can think it, and it's all over. I'm
 
-[02:11:07] Unknown Speaker 47:  
+[02:11:07] Unknown Speaker 11:  
 Art Bell.
 
 [02:12:08] Ross Mitchell:  
@@ -1969,7 +1969,7 @@ Either that, or you don't put a pilot in there at all.
 [02:19:41] Charles Ostman:  
 Thank you. Well, that's where. Thank you. That's kind of where we're going with this.
 
-[02:19:43] Unknown Speaker 55:  
+[02:19:43] Unknown Speaker 12:  
 Yeah,
 
 [02:19:43] Art Bell:  
@@ -2131,7 +2131,7 @@ Well, one of her questions, if I heard it correctly, was could we use, for examp
 [02:29:12] Charles Ostman:  
 Well, in a sense, yes, because even though the amount of current involved is very tiny, if you're working at the nano scale, the amount of current required is also very tiny.
 
-[02:29:19] Unknown Speaker 56:  
+[02:29:19] Unknown Speaker 13:  
 Very tiny.
 
 [02:29:20] Charles Ostman:  
@@ -2158,7 +2158,7 @@ Good morning.
 [02:29:33] Art Bell:  
 Hi.
 
-[02:29:34] Unknown Speaker 58:  
+[02:29:34] Unknown Speaker 14:  
 Oh,
 
 [02:29:34] Caller 21:  
@@ -2227,7 +2227,7 @@ We'll be back in a moment.
 [02:32:13] Art Bell:  
 In the middle of the night, in the darkness. This is Coast to Coast AM. Charles Ostman is here, and we're talking about nanotechnology.
 
-[02:33:13] Unknown Speaker 13:  
+[02:33:13] Unknown Speaker 10:  
 Talk
 
 [02:34:15] Ross Mitchell:  
@@ -2466,7 +2466,7 @@ This is relevant. While we're at it, why don't you give out a way for people to 
 [02:45:58] Charles Ostman:  
 I'll give out my email. I know I'll get the trash, but that's okay. I don't mind at all.
 
-[02:46:01] Unknown Speaker 61:  
+[02:46:01] Unknown Speaker 15:  
 All
 
 [02:46:02] Art Bell:  
@@ -2499,7 +2499,7 @@ I'm talking to you.
 [02:46:27] Caller 17:  
 Okay. I was the one. I I didn't I was wasn't allowed to put my brother's name out there. I brought up the Nikola Tesla thing.
 
-[02:46:37] Unknown Speaker 62:  
+[02:46:37] Unknown Speaker 16:  
 Huh.
 
 [02:46:37] Caller 17:  

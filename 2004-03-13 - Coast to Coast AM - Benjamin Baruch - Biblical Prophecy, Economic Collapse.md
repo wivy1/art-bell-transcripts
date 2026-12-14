@@ -2084,7 +2084,7 @@ No, they're not.
 [02:08:50] Art Bell:  
 All right. When we come back, we're going to the phones, and we're going to see what people think about all this. You're a complex individual, to be sure, Benjamin. Stay right there. Very complex. On the one hand, he really knows his way around the economy, ours and the international economy, and has a pretty firm grasp on everything. On the other, he speaks to God, and God speaks back to Benjamin. When we come back, we're going to go to the phones and see what you think about all of this. In the dark, in the night, this is Coast to Coast AM, and I'm Art Bell.
 
-[02:09:35] Unknown Speaker 6:  
+[02:09:35] Unknown Speaker 5:  
 Tidal waves, volcanoes, reincarnation.
 
 [02:10:49] Ross Mitchell:  
@@ -2168,7 +2168,7 @@ My favorite movie is Contact. Frequency is down a little bit, but right up there
 [02:15:10] Caller 12:  
 Okay, okay.
 
-[02:15:12] Unknown Speaker 7:  
+[02:15:12] Unknown Speaker 6:  
 Okay.
 
 [02:15:12] Caller 12:  
@@ -2489,7 +2489,7 @@ That we're the one that the U.S. is being targeted.
 [02:30:35] Art Bell:  
 Yeah, I.
 
-[02:30:36] Unknown Speaker 8:  
+[02:30:36] Unknown Speaker 7:  
 I've
 
 [02:30:36] Caller 18:  

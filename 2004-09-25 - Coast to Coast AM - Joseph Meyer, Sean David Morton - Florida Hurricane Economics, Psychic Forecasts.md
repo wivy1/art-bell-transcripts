@@ -905,7 +905,7 @@ Well, when they printed it in most of the major newspapers, it was just one of t
 [01:01:51] Art Bell:  
 Right.
 
-[01:01:51] Unknown Speaker 2:  
+[01:01:51] Unknown Speaker 1:  
 Right.
 
 [01:01:51] Sean David Morton:  
@@ -1206,7 +1206,7 @@ To talk with Art Bell, call the Wildcard Line at area code seven seven five seve
 [01:28:59] Art Bell:  
 Music has great power, and I use it to set the mood. Actually, for myself, my guest is a very controversial psychic. You know him well, Sean David Morton, controversial psychic. I think that's probably a good name. If a psychic is right a lot of times, or even most of the times. They get to be very controversial, and they sure get enemies. But that's the nature of that job. You don't do that job without getting a lot of enemies, and Sean has them. However, on the other side of the coin, from my mouth, you hear this. He's had a lot of things that he's flat hit dead on. So there's that side of it too, and that's I guess what makes him so controversial. He'll be right back.
 
-[01:29:48] Unknown Speaker 3:  
+[01:29:48] Unknown Speaker 2:  
 Hey.
 
 [01:30:07] Art Bell:  
@@ -1917,7 +1917,7 @@ And now you've got seventy years, which puts us up to about two thousand eightee
 [02:45:54] Art Bell:  
 All right, a lot of people want to talk to you. First time caller line on the air with Sean David Morton. Hello.
 
-[02:45:59] Unknown Speaker 5:  
+[02:45:59] Unknown Speaker 3:  
 Hi,
 
 [02:46:00] Caller 19:  
@@ -1935,7 +1935,7 @@ Sean, anything on that?
 [02:46:24] Sean David Morton:  
 Absolutely, and a couple things too. If you're in Michigan, I'm actually going to be in Farmington, Michigan, for the Farmington Funny Film Festival up there, my movie that I wrote and directed, my comedy Joe Killionaire, is going to be showing there, and also in Erie, Pennsylvania, on October eighth, and then Farmington, the Farmington Film Festival on the ninth. So I'm actually going to be in that area,
 
-[02:46:44] Unknown Speaker 6:  
+[02:46:44] Unknown Speaker 4:  
 Right?
 
 [02:46:45] Sean David Morton:  

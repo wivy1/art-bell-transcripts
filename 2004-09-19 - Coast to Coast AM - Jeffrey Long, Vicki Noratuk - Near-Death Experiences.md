@@ -2101,7 +2101,7 @@ Right.
 [02:39:46] Caller 14 (Sharon):  
 And in the recovery room, I was out of my body, up in the corner, watching them work on my body.
 
-[02:39:58] Unknown Speaker 5:  
+[02:39:58] Unknown Speaker 4:  
 Wow!
 
 [02:39:59] Caller 14 (Sharon):  

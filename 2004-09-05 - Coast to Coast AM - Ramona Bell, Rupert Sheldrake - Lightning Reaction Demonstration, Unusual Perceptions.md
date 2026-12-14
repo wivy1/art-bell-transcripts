@@ -324,7 +324,7 @@ And you're in a vehicle or something, right?
 [00:40:30] Caller 8 (Richard):  
 I'm in a cell phone. I got a little bit industrial noise in the background right now, and I want to use the company phone at work.
 
-[00:40:37] Unknown Speaker 5:  
+[00:40:37] Unknown Speaker 1:  
 Huh.
 
 [00:40:38] Caller 8 (Richard):  
@@ -390,7 +390,7 @@ And I'm getting a better connection with you all the way in London, Rupert, than
 [00:47:48] Rupert Sheldrake:  
 Well, the book actually is about that and a range of other phenomena of the extended mind. And I think what's important about the sense of being stared at is, first of all, that it's very common. Secondly, it happens in animals as well. I think it's a basic biological thing. Thirdly, I think it has an evolutionary background. I think it's to do with predator-prey relationships.
 
-[00:48:12] Unknown Speaker 3:  
+[00:48:12] Unknown Speaker 2:  
 Yeah.
 
 [00:48:12] Rupert Sheldrake:  
@@ -603,7 +603,7 @@ Yes, well, Professor, on American television, and I can't remember the name of t
 [01:10:35] Rupert Sheldrake:  
 They are. Yes. Yes, I've done a lot of work with animals, and one reason I've worked with animals a lot is because I think, in terms of things like telepathy, they're much better than people. They're more sensitive. They haven't been educated to believe it doesn't happen, and also you get quite repeatable results. When it comes to things like telepathy, a lot of the human research has been with rather boring tasks. The classic ones were guessing meaningless cards that someone else was looking at, and people get bored with those, and the scores fall off. But when it's a question of a dog knowing when its owner's coming home, luckily dogs never get bored with their owners coming home, so they go on anticipating it over and over again. So you can do really repeatable experiments that give extremely clear-cut,
 
-[01:11:22] Unknown Speaker 6:  
+[01:11:22] Unknown Speaker 3:  
 Yeah,
 
 [01:11:23] Rupert Sheldrake:  
@@ -639,7 +639,7 @@ Yes.
 [01:12:42] Rupert Sheldrake:  
 We film them so that we know exactly when the dog starts waiting. On about eighty-five percent of the occasions, the dog goes and waits. Doesn't just start any old time; it starts when the owner decides to come home. So it's responding to her intention even before she's got in the car or taxi.
 
-[01:13:01] Unknown Speaker 7:  
+[01:13:01] Unknown Speaker 4:  
 Wow!
 
 [01:13:02] Rupert Sheldrake:  
@@ -891,7 +891,7 @@ Yes,
 [01:45:07] Rupert Sheldrake:  
 In the business world where you have to make decisions with incomplete information, you know you have to hire people, fire them, you have to guess with the way the markets are going to go, you have to have a feeling of whether something's going to work out or not.
 
-[01:45:21] Unknown Speaker 1:  
+[01:45:21] Unknown Speaker 5:  
 Right.
 
 [01:45:21] Rupert Sheldrake:  
@@ -1017,7 +1017,7 @@ Well,
 [02:00:32] Rupert Sheldrake:  
 There were twenty different words, and we did seventy-two trials with in which the parrot said one of these key words. The success rate was about thirty-five percent. I mean, it was way, way above chance. Oh yes, hugely significant. So, we well, we had all the videotapes independently transcribed. We had a professor of statistics independently do the statistics. It's hugely significant. This was published recently in the Journal of Scientific Exploration. So, it's also described in my book, The Sense of Being Stared At. So, these experiments worked in the sense they gave dramatically good evidence for telepathy. This parrot was much better than most human subjects in telepathy tests. And you know, the whole thing's on film, so we've got the entire experiment objectively recorded. So, I think that the evidence for this parrot being telepathic is overwhelmingly strong, and it's probably the most remarkable case of animal telepathy I've ever come across.
 
-[02:01:37] Unknown Speaker 8:  
+[02:01:37] Unknown Speaker 6:  
 Whew!
 
 [02:01:37] Art Bell:  
@@ -1143,7 +1143,7 @@ All right. I wish now to allow the audience to ask a couple of questions. So I'm
 [02:21:54] Caller 9:  
 Hello.
 
-[02:21:55] Unknown Speaker 9:  
+[02:21:55] Unknown Speaker 7:  
 Hi.
 
 [02:21:55] Caller 9:  
@@ -1329,7 +1329,7 @@ That is strange, but I've heard of it, even experienced it. Yes.
 [02:39:37] Caller 11:  
 Yeah. Well, I've even found like an earring in a silverware drawer and strange stuff like.
 
-[02:39:41] Unknown Speaker 11:  
+[02:39:41] Unknown Speaker 8:  
 Okay.
 
 [02:39:43] Caller 11:  
@@ -1461,7 +1461,7 @@ No. All right, west of the Rockies, you're on the air with Professor Sheldrake. 
 [02:46:25] Caller 13:  
 Hi. The intuitions and all are a constant part of my life. I've had them forever, and also I deal a lot with animals, where I've dealt with rescued animals and special needs animals for years, and I also run a lost and found and counseling line here in Arizona, and we see the normal spikes where animals will get lost because, of course, fireworks or storms, that sort of thing. But I had never really done anything checking, you know, events that had happened, and I wouldn't be surprised if animals sometimes even pick up on the earthquakes over in California. But I have noticed we've taken in special needs animals where someone was dying or something, and all of a sudden I'll see the animal moping around some and realize that something's going on, and I'll confirm that the owner is in the process of or has just passed away.
 
-[02:47:21] Unknown Speaker 3:  
+[02:47:21] Unknown Speaker 2:  
 Yeah,
 
 [02:47:22] Caller 13:  

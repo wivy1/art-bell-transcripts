@@ -420,7 +420,7 @@ We love you.
 [00:42:59] Art Bell:  
 Yeah, take care. Bad Moon Rising. At least. So, if you have a comment, here we are.
 
-[00:43:29] Unknown Speaker 5:  
+[00:43:29] Unknown Speaker 1:  
 Jet
 
 [00:44:32] Ross Mitchell:  
@@ -741,7 +741,7 @@ Well, that you know, these I did in the ' 70s, and again, I was 16, 15, 15, livi
 [00:59:31] Art Bell:  
 Well, it was artificial, though. I mean, we were cut off, and so yeah, it was a crisis. But it was because we were cut off, not because it didn't exist.
 
-[00:59:38] Unknown Speaker 19:  
+[00:59:38] Unknown Speaker 2:  
 Yeah.
 
 [00:59:39] Art Bell:  
@@ -834,7 +834,7 @@ Yes, sir.
 [01:07:45] Caller 11 (Scott):  
 And anyway, you were reading the Rolling Stone article, and he was talking about alternative energies. And for some reason, whenever I hear people talk about alternative energies, they always talk about solar and all that stuff. But I never hear anyone say how we could vastly increase-and I mean vastly increase-the hydropower of the United States. There's two great books out: " Cadillac Desert" and " Water Wars." Everyone ought to read them. They're mainly concerned. Maybe you've read them. I don't know, but they're concerned mainly about water usage and things like that in the Southwest. But they also talk about hydropower and how it can be increased. And you know, and real quickly, first off, the capacities of all of our existing. Now I'm only I'm 60 miles right now from one of the biggest hydro dams in the entire world, the Hoover Dam.
 
-[01:08:36] Unknown Speaker 20:  
+[01:08:36] Unknown Speaker 3:  
 That's
 
 [01:08:36] Art Bell:  
@@ -867,7 +867,7 @@ If necessary, and it came down to it, would you steal or even kill to feed your 
 [01:09:48] Caller 11 (Scott):  
 I wouldn't want to, but you know what, Art? The important thing isn't what I would do; it's what the guy next door would probably do. See, see, I I might be a peaceful guy, but he's going to kill me, so I'd have to kill him to protect myself.
 
-[01:10:00] Unknown Speaker 21:  
+[01:10:00] Unknown Speaker 4:  
 Yeah.
 
 [01:10:00] Caller 11 (Scott):  
@@ -975,7 +975,7 @@ Anyway, the Department of Energy has. I know you have these guests on your show 
 [01:14:49] Art Bell:  
 There's no proof of this, though.
 
-[01:14:51] Unknown Speaker 24:  
+[01:14:51] Unknown Speaker 5:  
 Well,
 
 [01:14:51] Caller 13 (Sla):  
@@ -1257,7 +1257,7 @@ Correct. Holy mackerel!
 [01:32:49] Caller 16 (Stephanie):  
 Well, when you consider how NAFTA and our globalization has brought down barriers for importing food into the United States, if a merchandiser can buy, for example, corn at much cheaper coming out of Mexico, where we do not even have the same regulations in terms of the chemicals that can be applied to it.
 
-[01:33:10] Unknown Speaker 29:  
+[01:33:10] Unknown Speaker 6:  
 Right.
 
 [01:33:10] Caller 16 (Stephanie):  
@@ -1613,13 +1613,13 @@ Can do that.
 [01:48:13] Art Bell:  
 All right, good. Hold on. Yeah, baby. From the high desert, this is coast to coast AM. Don't you give up, baby?
 
-[01:48:28] Unknown Speaker 33:  
+[01:48:28] Unknown Speaker 7:  
 Don't
 
-[01:48:44] Unknown Speaker 34:  
+[01:48:44] Unknown Speaker 8:  
 True,
 
-[01:49:24] Unknown Speaker 35:  
+[01:49:24] Unknown Speaker 9:  
 Always
 
 [01:49:53] Ross Mitchell:  
@@ -1682,7 +1682,7 @@ No I'm well I'm not intending to, otherwise I wouldn't have phoned.
 [01:52:59] Art Bell:  
 But I mean that is what you're saying in a more
 
-[01:53:00] Unknown Speaker 36:  
+[01:53:00] Unknown Speaker 10:  
 Well
 
 [01:53:01] Caller 20:  
@@ -2328,7 +2328,7 @@ Right on a farm. a farm. I can't say that I am a day-to-day farmer myself. I'm n
 [02:24:13] Art Bell:  
 Season.
 
-[02:24:14] Unknown Speaker 53:  
+[02:24:14] Unknown Speaker 11:  
 Sure.
 
 [02:24:14] Caller 26 (Ron):  
@@ -2388,7 +2388,7 @@ Maybe so. Do you think that a president today could go on television and say, " 
 [02:27:38] Caller 26 (Ron):  
 I think, yes, I think we could take it. But more of the problem is we don't want to take it.
 
-[02:27:46] Unknown Speaker 55:  
+[02:27:46] Unknown Speaker 12:  
 Yeah.
 
 [02:27:47] Caller 26 (Ron):  
@@ -2560,7 +2560,7 @@ It's incredible. I agree with you, but look again. All of this said, we're runni
 [02:38:15] Caller 30:  
 I interrupt you for one moment? Yes, it's important. If I may, I understand you have a lot of listeners. We and I'm speaking generally in Europe. We have very specific R and D going into number one, minimizing the use of gas in terms of consumption. It hasn't, as you know, the lifestyle in Europe is on par with America, at least. We we we basically are going into alternative energy research and development. We're doing biodiesel. We're doing a mix of electrical. In fact, I just did a photo shoot this weekend for EDF, which is Electricity of France, is very interesting. All of their service vehicles are electric. Now, I'm not saying that that's the solution. In fact, we're drawing obviously. Where do we draw our power?
 
-[02:39:10] Unknown Speaker 61:  
+[02:39:10] Unknown Speaker 13:  
 Energy.
 
 [02:39:10] Caller 30:  
@@ -2572,7 +2572,7 @@ Yes.
 [02:39:14] Caller 30:  
 And as you know that, and of course the nuclear refine. In fact, we're building more and more. But we are looking into, and this is going to cause a major controversy on the air. We are looking at zero point energy possibilities.
 
-[02:39:28] Unknown Speaker 62:  
+[02:39:28] Unknown Speaker 14:  
 Oh
 
 [02:39:28] Caller 30:  
@@ -2614,7 +2614,7 @@ Sure, it is. It's obvious.
 [02:41:29] Caller 31:  
 Yeah, and I think people's attitudes have to change.
 
-[02:41:36] Unknown Speaker 64:  
+[02:41:36] Unknown Speaker 15:  
 How
 
 [02:41:37] Art Bell:  
@@ -2758,7 +2758,7 @@ So are you? You are you ready to saddle up?
 [02:47:37] Caller 33:  
 Saddle up.
 
-[02:47:38] Unknown Speaker 67:  
+[02:47:38] Unknown Speaker 16:  
 Yes,
 
 [02:47:38] Art Bell:  

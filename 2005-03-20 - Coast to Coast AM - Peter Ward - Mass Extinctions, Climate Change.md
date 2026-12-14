@@ -572,22 +572,22 @@ Yeah, that was on National Public Radio. Oh, I ran into Bob Dean at the Laughlin
 [00:42:33] Art Bell:  
 I don't know. Sounds like it might be a fun debate, though. That's for sure. And I'm all for going to Mars. In fact, I consider it suspicious. How's that for a word? Actually, I consider it suspicious that we have not been back to the moon. What do you think? Isn't it a little suspicious? Look how long it's been. We haven't been back to the moon with a man. We haven't gone to Mars. We haven't done a damn thing since we got to Mars. It's almost suspicious. I mean, what did we find that we don't want to go back and have to deal with? How's that for a possible conspiracy theory? That we saw something or another up there that scared the the lunar ambition right out of us. This is Coast to Coast AM. I'm Art Bell.
 
-[00:43:30] Unknown Speaker 9:  
+[00:43:30] Unknown Speaker 2:  
 Foolish people. I never dreamed that I'd meet somebody like you. And I never
 
-[00:43:46] Unknown Speaker 10:  
+[00:43:46] Unknown Speaker 3:  
 Dreamed that I. Be it
 
-[00:43:57] Unknown Speaker 11:  
+[00:43:57] Unknown Speaker 4:  
 Sight, sound, smell, or touch, the something inside that we need so much. The sight of a touch, or the scent of the sand, or the strength of an oak that roots deep in the ground. The wonder of flowers to be covered and then to burst up through tarmac to the sun again, or to fly to the sun without burning a wing, to lie in a meadow and hear the grass sing, to have all these things in our memories, hold
 
-[00:44:33] Unknown Speaker 12:  
+[00:44:33] Unknown Speaker 5:  
 And they use them to
 
-[00:44:48] Unknown Speaker 9:  
+[00:44:48] Unknown Speaker 2:  
 Help us to find.
 
-[00:44:56] Unknown Speaker 13:  
+[00:44:56] Unknown Speaker 6:  
 Life, life as you saw. Take this place on this trip. Just call me. Park. Take a.
 
 [00:45:06] Ross Mitchell:  
@@ -905,7 +905,7 @@ All right, is there so there's some reason to believe this could happen again? A
 [01:00:35] Peter Ward:  
 Well, sort of the just even the global warming aspects of it would be so catastrophic, you know. Art, we we hang by our fingernails in crop production on this planet. We absolutely depend on every single farm region producing enormous bumper crops every year. That's what keeps us going.
 
-[01:00:51] Unknown Speaker 9:  
+[01:00:51] Unknown Speaker 2:  
 Right.
 
 [01:00:51] Peter Ward:  
@@ -974,16 +974,16 @@ So we have all this natural CO2 coming from the volcanoes. So it's not as if we'
 [01:04:54] Art Bell:  
 So are are we are we a factor? Yes or no? Yeah. Oh yes, you said totally, huh? All right, hold it right there. We're at the bottom of the hour. My guest is Peter Ward. He's a scientist. Make no mistake about that. And I'll refresh your your knowledge of his knowledge as we move through the show, but he's a very serious scientist talking about possibility of. Well, I was going to say alien life, but maybe what we're talking about right now is the possibility of our lives, perhaps being suspect. I'm Art Bell.
 
-[01:06:27] Unknown Speaker 9:  
+[01:06:27] Unknown Speaker 2:  
 Just can't win, yeah. Please guide me, oh why? Can I
 
-[01:06:35] Unknown Speaker 20:  
+[01:06:35] Unknown Speaker 7:  
 Get healed? I got a
 
-[01:06:39] Unknown Speaker 9:  
+[01:06:39] Unknown Speaker 2:  
 Lot of those heartaches. I
 
-[01:06:45] Unknown Speaker 21:  
+[01:06:45] Unknown Speaker 8:  
 Got a lot of those tear
 
 [01:06:56] Ross Mitchell:  
@@ -1175,7 +1175,7 @@ Yeah, it's probably not realistic. I too probably do wish that we could do that,
 [01:21:46] Peter Ward:  
 Probably nothing then. Well,
 
-[01:21:48] Unknown Speaker 22:  
+[01:21:48] Unknown Speaker 9:  
 Yeah,
 
 [01:21:48] Art Bell:  
@@ -1538,7 +1538,7 @@ Far more related, I think, to just really crappy. Well, you know what we did is 
 [01:48:01] Art Bell:  
 Well, I just certainly learned something. I seem to recall in the Dust Bowl the people wishing, praying, dancing for rain, as though there had not been rain in a very in a very great amount of time. I mean, it's certainly portrayed in the media as a climate event of some sort that there just was no rain. Peter, hold it right there. I mean, I'm learning something this night. How about the rest of you? Did you know that the the Great Dust Bowl event was not a climate thing? I certainly didn't. I always thought that was exactly what it was-not poor mom and pop farming. This is the first time I've ever heard anything like that. But then again, that's what this program is for-learning things you didn't know. Peter Ward is my guest. I'm Art Bell. Oh yeah.
 
-[01:50:04] Unknown Speaker 29:  
+[01:50:04] Unknown Speaker 10:  
 Talk
 
 [01:50:28] Ross Mitchell:  
@@ -1721,7 +1721,7 @@ Totally. And so the next morning, Tehran's gone, and somebody says, " George, I'
 [01:59:09] Art Bell:  
 Well, look, if it was Tehran that was vaporized, I absolutely guarantee you that George Bush would be blamed, and it would not matter if it was a rock from space.
 
-[01:59:19] Unknown Speaker 32:  
+[01:59:19] Unknown Speaker 11:  
 Yep,
 
 [01:59:20] Art Bell:  
@@ -2219,7 +2219,7 @@ Where are-
 [02:26:05] Caller 14 (Paul):  
 How are you? This is Paul from Big Ditch, California. That's in Spanish. That's Arroyo Grande.
 
-[02:26:11] Unknown Speaker 41:  
+[02:26:11] Unknown Speaker 12:  
 Okay.
 
 [02:26:12] Caller 14 (Paul):  
@@ -2276,7 +2276,7 @@ Hmm.
 [02:28:47] Peter Ward:  
 And we've just come through the ten thousand. Well, actually, I'm sorry, wrong. Ninety thousand years of cold and ten thousand warm. We've just had ten thousand warm since the last glaciation, so we should expect to dip now into a new glaciation that should last about ninety thousand years.
 
-[02:29:01] Unknown Speaker 43:  
+[02:29:01] Unknown Speaker 13:  
 That's
 
 [02:29:02] Peter Ward:  
@@ -2303,7 +2303,7 @@ They do, but volcanoes again-the heat flow from the Earth is pretty constant ove
 [02:30:23] Art Bell:  
 All right, hold it right there. Peter Ward is my guest. Fascinating stuff. I'm sure you have questions, judging from the way the phones are ringing. You obviously do. From the High Desert, in the nighttime where we do all our business, this is Coast to Coast AM. I'm Art Bell.
 
-[02:31:04] Unknown Speaker 41:  
+[02:31:04] Unknown Speaker 12:  
 Well,
 
 [02:32:49] Art Bell:  
@@ -2453,7 +2453,7 @@ A phone.
 [02:45:23] Art Bell:  
 A phone. You're going to have to yell at us because you're not very loud.
 
-[02:45:26] Unknown Speaker 45:  
+[02:45:26] Unknown Speaker 14:  
 Okay.
 
 [02:45:27] Caller 18 (Patrick):  
@@ -2507,7 +2507,7 @@ Oh yes, and the reason we're not being hit is because of Jupiter. And one of the
 [02:48:02] Art Bell:  
 People may remember the how many objects hit Jupiter just not very long ago. It was what thirteen or something.
 
-[02:48:12] Unknown Speaker 46:  
+[02:48:12] Unknown Speaker 15:  
 Yeah,
 
 [02:48:12] Art Bell:  
