@@ -82,7 +82,7 @@ Yeah, it's amazing, and he mentions you all the time.
 Does he?
 
 [00:23:55] Caller 1 (Brian):  
-He says, " Tune in to you know," and he got it wrong because he he said Tomo.
+He says, "Tune in to you know," and he got it wrong because he he said Tomo.
 
 [00:24:01] Art Bell:  
 Well, I'm on KOMO.
@@ -139,7 +139,7 @@ Think we thank you.
 Each other, so the Earth treats us. Yes, so God judges us.
 
 [00:24:55] Art Bell:  
-Yes, I don't. I don't rule that out. Thank you. The snakes within us. Arguably, there are more snakes within us now than there were, and I don't dismiss totally the concept that our behavior is affecting our environment. That's really a pretty good bet, isn't it? I don't know that I fully go for Earth is Mother. Earth is alive. Earth is an entity, and so forth and so on. But I think there is a force to nature that tends to be corrective, and if there is an irritant, something that is tossing things utterly out of balance, eventually nature concocts a way to return balance. Now it may be more cerebral than that; it may be more into the paranormal than that. But I don't go farther than that myself. I just think there is a natural balance to things, and when they get out of balance, eventually nature, in some manner, acts to correct that balance. I don't think that's an outrageous view at all. It doesn't quite embrace the " Mother Earth is alive" folks, but it does not rule out. A force of nature, and I believe that clearly exists. West of the Rockies, you're on the air. Hello.
+Yes, I don't. I don't rule that out. Thank you. The snakes within us. Arguably, there are more snakes within us now than there were, and I don't dismiss totally the concept that our behavior is affecting our environment. That's really a pretty good bet, isn't it? I don't know that I fully go for Earth is Mother. Earth is alive. Earth is an entity, and so forth and so on. But I think there is a force to nature that tends to be corrective, and if there is an irritant, something that is tossing things utterly out of balance, eventually nature concocts a way to return balance. Now it may be more cerebral than that; it may be more into the paranormal than that. But I don't go farther than that myself. I just think there is a natural balance to things, and when they get out of balance, eventually nature, in some manner, acts to correct that balance. I don't think that's an outrageous view at all. It doesn't quite embrace the "Mother Earth is alive" folks, but it does not rule out. A force of nature, and I believe that clearly exists. West of the Rockies, you're on the air. Hello.
 
 [00:26:23] Caller 2:  
 Yes, I got a question for you, Art.
@@ -169,7 +169,7 @@ Attitude about talk radio is the more the merrier. Exactly. I really feel that w
 Yeah, yours is more like a mellow kind of thing.
 
 [00:27:15] Art Bell:  
-Well, I don't know. Sometimes it's not so mellow. Sometimes there are big fights. But what I mean is, they spend the people you named, excepting Howard, perhaps, spend a lot of time on politics. Yeah. And I'll do politics when it's hot, but when it's not, there's other stuff you know to do. Yeah. Hey Michael. Hey Michael. I guess. Listen, I promised. Check this out. Doc Berry, liberal Doc Berry down in Phoenix, sent me a fax today that says the following. Check this out, dear Art. This morning's Arizona Republic, that's the big paper down there, had banner front page headlines in fully a one inch type that said " Chupacabra Mania Sweeps Mexico." Included in the feature story was a four color map of Mexico. So the chupacabra was the headline banner headline in the Arizona Republic. All of a sudden, now what do you think about that? It's beginning to hit the mainstream press east of the Rockies. You're on the air.
+Well, I don't know. Sometimes it's not so mellow. Sometimes there are big fights. But what I mean is, they spend the people you named, excepting Howard, perhaps, spend a lot of time on politics. Yeah. And I'll do politics when it's hot, but when it's not, there's other stuff you know to do. Yeah. Hey Michael. Hey Michael. I guess. Listen, I promised. Check this out. Doc Berry, liberal Doc Berry down in Phoenix, sent me a fax today that says the following. Check this out, dear Art. This morning's Arizona Republic, that's the big paper down there, had banner front page headlines in fully a one inch type that said "Chupacabra Mania Sweeps Mexico." Included in the feature story was a four color map of Mexico. So the chupacabra was the headline banner headline in the Arizona Republic. All of a sudden, now what do you think about that? It's beginning to hit the mainstream press east of the Rockies. You're on the air.
 
 [00:28:36] Caller 3 (John):  
 Oh, hey, Art. This is John from... John from Milwaukee. Let me turn off my radio.
@@ -292,7 +292,7 @@ Yeah, I get a kick these days out of how some of the comedy shows portray Bob Do
 Yeah, the poor guy.
 
 [00:33:27] Caller 5:  
-And it's something about where he speaks of himself a lot. He'll say something to the effect of, " Bob Dole is either going to go to the White House or go home or something."
+And it's something about where he speaks of himself a lot. He'll say something to the effect of, "Bob Dole is either going to go to the White House or go home or something."
 
 [00:33:36] Art Bell:  
 That's right. It's always third person.
@@ -1069,10 +1069,10 @@ Yeah, yeah. You're you're absolutely correct. That it varies widely, state to st
 Uh-huh.
 
 [01:01:23] Art Bell:  
-Automatically, both parties are under arrest and taken to jail, and then it is worked out later. In other places, the police do a sort of a wink and a nod and say, " Hey, you guys, stop that and leave." So there's that much difference in the way it is handled.
+Automatically, both parties are under arrest and taken to jail, and then it is worked out later. In other places, the police do a sort of a wink and a nod and say, "Hey, you guys, stop that and leave." So there's that much difference in the way it is handled.
 
 [01:01:41] Caller 15 (Laurie):  
-I mean, it's almost like an invitation to say, " Hey, come move to my county."
+I mean, it's almost like an invitation to say, "Hey, come move to my county."
 
 [01:01:44] Art Bell:  
 Yeah.
@@ -1255,7 +1255,7 @@ Comet,
 Yes,
 
 [01:08:36] Caller 18 (Laura):  
-And you were describing this and that and the other. I thought about a name for him. I said, " Oh God, Wham Bam."
+And you were describing this and that and the other. I thought about a name for him. I said, "Oh God, Wham Bam."
 
 [01:08:44] Art Bell:  
 Now, Comet, believe me, ma'am, Comet fits. Now everybody's asking me about Comet. Comet is a wild, and I mean wild, cat that was living under my house, and I trapped him, And we now he went to the vets and got all his shots and tests for feline leukemia and all that stuff. And he is now home. Well, you have never seen a cat this wild, ever. Have you seen a cat this wild? When we brought him home, he was still under anesthetic from having been at the vets. And we were sitting there. You know, we care a lot, and we had him in a little bed. And we were sitting there watching him, and we we saw him. He he opened his eyes. He blinked his eyes three times and jumped five and a half feet straight up into the air. It was the damnedest thing you ever saw. This cat, I have seen this cat jump over six feet vertically. Anyway, five and a half feet up, straight up he went, and it's a long story. But he had never seen nor come near a human being before, obviously, and he is now beginning to slowly, slowly venture forth, and he'll come near me. but that's that's about all. And we make a little progress every day; gets a little less wild. For the first day, he spent the day outside. He lives in our chest of drawers. That's the little nest he made for himself. Ah, but he's outgrown it. You see, we fooled him. We started feeding him science diet, and day by day, he's become fatter and fatter and fatter. And for the first time today, he could no longer crawl up into the chest of drawers. Must have been very disappointing for him. He was-he actually yesterday, he was throwing clothes out, trying to make more room for himself. It was funny. Here comes all these underwear and socks flying out, and he's trying to clear a place. Now he can't get behind the chest of drawers anymore, so he's now living behind the bed about half the time. And when he sees us, and we-he sees that we're watching him, he runs. He bit me, you know. He did a job on my hand, but he's-he's become much better. The worst, the most he does now is his at me. If I get too close, it's like, hey, back off, sucker. I'll come to you when I'm ready, but he was truly a wild animal, and he's slowly, slowly, slowly taming out. First time caller line, you're on the air.
@@ -1351,7 +1351,7 @@ Times. The Wall Street Journal a couple of years ago ran an article saying that 
 That's a lot of money. I think I think that we deserve that tax dollars, and I don't think that the police deserve to be able to take people's homes in lieu of it, and then no, our cities fighting.
 
 [01:14:49] Art Bell:  
-No, our look, sir. Look, look. There's no question about it. Our laws with regard to marijuana are disproportionate and harmful, even Because it is a lie, and when you lie to children once, then you're leading them down the path. In other words, they try marijuana; their brain doesn't fry. They live through the experience; it's fairly mild compared to what they thought it was. Then they think, " Well, oh, cool." Then, sure, let me try some of this coke.
+No, our look, sir. Look, look. There's no question about it. Our laws with regard to marijuana are disproportionate and harmful, even Because it is a lie, and when you lie to children once, then you're leading them down the path. In other words, they try marijuana; their brain doesn't fry. They live through the experience; it's fairly mild compared to what they thought it was. Then they think, "Well, oh, cool." Then, sure, let me try some of this coke.
 
 [01:15:20] Caller 20:  
 Yeah.
@@ -1360,7 +1360,7 @@ Yeah.
 Only it's not mild. It's not a lie. It's really bad. It really ruins lives. But they they go ahead and they try it because lied to once, probably lied to twice in their opinion.
 
 [01:15:31] Caller 20:  
-You know how the drug the outgoing drug czar made the comments about Adidas putting out a shoe called the Hemp, and he was saying, " Oh, it's sending the wrong message to the children of America." I guess he forgot about Coca Cola and opium perfume, and all of those products. You know, I really think that as a drug, it's probably one of the safest drugs known to man. And there's more medicines that can be made out of it.
+You know how the drug the outgoing drug czar made the comments about Adidas putting out a shoe called the Hemp, and he was saying, "Oh, it's sending the wrong message to the children of America." I guess he forgot about Coca Cola and opium perfume, and all of those products. You know, I really think that as a drug, it's probably one of the safest drugs known to man. And there's more medicines that can be made out of it.
 
 [01:15:57] Art Bell:  
 Well,
@@ -1435,7 +1435,7 @@ Yes,
 He said. See, we haven't been getting this news in Portland.
 
 [01:19:33] Caller 21 (Kathy):  
-They don't talk about it on the TV stations. They play it down really low. My girlfriend in Kentucky said, " Oh yeah, they're telling us Mount Rainier is going to go."
+They don't talk about it on the TV stations. They play it down really low. My girlfriend in Kentucky said, "Oh yeah, they're telling us Mount Rainier is going to go."
 
 [01:19:42] Art Bell:  
 Yeah.
@@ -1483,13 +1483,13 @@ Yeah, well, up there a little bit, anyways.
 It's not a little bit. That's a lot.
 
 [01:21:54] Caller 22 (Chris):  
-Yeah, I guess so. Anyways, about a week or two, I talked to you, and you asked me the question, " What would would you like Americans to know about Canadians?"
+Yeah, I guess so. Anyways, about a week or two, I talked to you, and you asked me the question, "What would would you like Americans to know about Canadians?"
 
 [01:22:10] Art Bell:  
 Yes.
 
 [01:22:10] Caller 22 (Chris):  
-And my answer was the government, and your response was, " I don't think the Americans know about their government," and I'm sure that's very true because the Canadians probably don't really know a lot about our government either. And I thought about it, and I think what my response should have been, and I was talking to someone else, is that we're a very modern country. A lot of Americans seem to think that we live in igloos. That we're some barren land, and and that we have gravel roads. Or
+And my answer was the government, and your response was, "I don't think the Americans know about their government," and I'm sure that's very true because the Canadians probably don't really know a lot about our government either. And I thought about it, and I think what my response should have been, and I was talking to someone else, is that we're a very modern country. A lot of Americans seem to think that we live in igloos. That we're some barren land, and and that we have gravel roads. Or
 
 [01:22:53] Art Bell:  
 Well, well, well, some degree you do. I've got some gravel roads here. Now Dawson Creek is, after all, a fairly fairly rural part of your country.
@@ -1540,7 +1540,7 @@ I'm afraid that I'm beginning to believe that it is going to occur.
 I'm really scared about it.
 
 [01:24:04] Art Bell:  
-Well, most of the Canadians-a call from the Western provinces that I talked to-you know-they're pretty fed up, and their attitude is, " Well, Quebec, if you want to leave, then don't let the door hit you in the tail end as you go." You know, they're getting fed up with it.
+Well, most of the Canadians-a call from the Western provinces that I talked to-you know-they're pretty fed up, and their attitude is, "Well, Quebec, if you want to leave, then don't let the door hit you in the tail end as you go." You know, they're getting fed up with it.
 
 [01:24:19] Caller 22 (Chris):  
 Yeah, well, that's really not my attitude, because it would really split up our country. Would
@@ -1962,7 +1962,7 @@ Yeah, I think I understand now. I I just wasn't sure about you know why they I I
 Well, that's it. Thank you very much. And that controversy aside, you know, even if they're right technically, and they technically are correct, one wrong does not justify another. It's as simple as that. It never does. Never, never, never. We'll be back.
 
 [01:47:56] Art Bell:  
-Normally that would be true, but I am reserving what would normally be my first-time caller line for aliens and immortals? Now, let us qualify what we mean by aliens: people not of Earth. People not of Earth. And with regard to immortals, I don't want to hear from anybody who says, " Oh well, I've been back several times. I'm immortal. My soul goes from person to person. I'm reincarnated." Now, we're talking
+Normally that would be true, but I am reserving what would normally be my first-time caller line for aliens and immortals? Now, let us qualify what we mean by aliens: people not of Earth. People not of Earth. And with regard to immortals, I don't want to hear from anybody who says, "Oh well, I've been back several times. I'm immortal. My soul goes from person to person. I'm reincarnated." Now, we're talking
 
 [01:48:25] Art Bell:  
 Really mortals here. People have lived 150, 200, 500, a thousand years. There are many out there who claim this. So, aliens and/or immortals only at area code 702-727-1222. And I'm qualifying people on that line, so don't think you can call and just sort of wiggle your way in. East of the Rockies, you're on the air. Hello.
@@ -2013,7 +2013,7 @@ Mm-hmm. Maybe her attitude is that the chupacabra is of the devil.
 Oh no, she had a reason. Because she told me that I had to stay after class because I'd said this. So after class I went to her and she said that if you live in Mexico and you cheat on your wife, you're considered a goat. So if you're a goat sucker, it's like, well, it's kind of
 
 [01:49:57] Art Bell:  
-Disgusting. Well, that is not, in fact, what's going on in Mexico. So she had it wrong. period. It is not those who cheat who end up with the two little holes in their neck. What's going on in Mexico is real. And though there are a lot of jokes going around about it, the fact of the matter is there is a creature out there killing sheep, goats, chickens, and now, unfortunately of late, people. And it is attacking them. And there has been all kinds of veterinary evidence to indicate that these animals have all the blood taken from them. A lot of people said, " Well, it's just a bat." Well, without getting too gory, bats bite next and then effectively lap what blood comes out up. That's what that's how a bat does it. Vampire bat, and there are vampire bats. This is a whole new problem. This involves a creature's having all of the blood removed from their bodies by whatever this damn thing is. Imagination, no. I have seen and have videotape of literally hundreds of animals that they have examined. Some not. Some they've just shaved and looked for the marks and found the two marks. Typically, there are two marks on the outside of the neck and inside four marks. Now figure that one out if you will. On my alien immortal line, you're on the air. Hello. Well, you would have been. Too bad. A wild card line. You're on the air. Good morning.
+Disgusting. Well, that is not, in fact, what's going on in Mexico. So she had it wrong. period. It is not those who cheat who end up with the two little holes in their neck. What's going on in Mexico is real. And though there are a lot of jokes going around about it, the fact of the matter is there is a creature out there killing sheep, goats, chickens, and now, unfortunately of late, people. And it is attacking them. And there has been all kinds of veterinary evidence to indicate that these animals have all the blood taken from them. A lot of people said, "Well, it's just a bat." Well, without getting too gory, bats bite next and then effectively lap what blood comes out up. That's what that's how a bat does it. Vampire bat, and there are vampire bats. This is a whole new problem. This involves a creature's having all of the blood removed from their bodies by whatever this damn thing is. Imagination, no. I have seen and have videotape of literally hundreds of animals that they have examined. Some not. Some they've just shaved and looked for the marks and found the two marks. Typically, there are two marks on the outside of the neck and inside four marks. Now figure that one out if you will. On my alien immortal line, you're on the air. Hello. Well, you would have been. Too bad. A wild card line. You're on the air. Good morning.
 
 [01:51:45] Caller 30 (Wendy):  
 Yes. Hi. This is Wendy in California.
