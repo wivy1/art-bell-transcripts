@@ -770,13 +770,13 @@ New
 Phase of human evolution. But it isn't arrived at without this sorting out period, without this purification, and that's the nature of the suffering. So, in the big plan, God has provided a way for us to get it right, ultimately.
 
 [01:20:27] Art Bell:  
-All right, let's go back to the phone and see what they say. East of the Rockies, you're on the air with Moira Timms. Hi. Hello there. Now, somehow they're not hearing me. West of the Rockies, you're on the air with Moira Timms. Hi. Hello, Art, and
+All right, let's go back to the phone and see what they say. East of the Rockies, you're on the air with Moira Timms. Hi. Hello there. Now, somehow they're not hearing me. West of the Rockies, you're on the air with Moira Timms. Hi.
 
-[01:20:41] Caller 2:  
-Greetings to your guests. Listen, I'm going to ask you just a generic question. If you were to be an alien force coming here, would you look at man as a mistake? I know I've asked it before, but I kind of want you to expand on it with your current
+[01:20:40] Caller 2:  
+Hello, Art, and greetings to your guests. Listen, I'm going to ask you just a generic question. If you were to be an alien force coming here, would you look at man as a mistake? I know I've asked it before, but I kind of want you to expand on it with your current guest.
 
-[01:20:52] Art Bell:  
-Guest. All right, sure. Good night, Art. Good night. you want to answer that, Moira?
+[01:20:53] Art Bell:  
+All right, sure. Good night, Art. Good night. you want to answer that, Moira?
 
 [01:20:58] Moira Timms:  
 Would I be a would I be a grey, or would I be one of the others?
