@@ -202,7 +202,7 @@ Absolutely. You know, I think it's adrenaline rush, and it's that sense of whate
 Yep.
 
 [00:15:06] Dannion Brinkley:  
-And I was sitting talking on the telephone one evening in 1975, and I was hit in the head by a bolt of light. I mean, talking on the telephone.
+And I was sitting talking on the telephone one evening in 1975, and I was hit in the head by a bolt of lightning. I mean, talking on the telephone.
 
 [00:15:17] Art Bell:  
 Hit straight on the head.
@@ -706,7 +706,7 @@ Sure.
 It began to pull me, and as it began to pull me, it pulled me down this tunnel, and it didn't matter where I wanted to go or not. It was I was now a part of this process of going down this tunnel, but I was comfortable with it. I was not. I mean, I want everybody to know because this is what's going to happen to them.
 
 [00:50:50] Art Bell:  
-It's pretty interesting because you know, based on a lot of a lot of people's beliefs, if they were, you know, they perceived that they might be and they were getting pulled down a dark tunnel. They might not think that they were necessarily headed in the right direction, but obviously you were calm and comfortable with what was happening to you. Listen, we're at the top of the hour here already, so hold on, Dan.
+It's pretty interesting because you know, based on a lot of a lot of people's beliefs, if they were, you know, they perceived that they might be dead and they were getting pulled down a dark tunnel. They might not think that they were necessarily headed in the right direction, but obviously you were calm and comfortable with what was happening to you. Listen, we're at the top of the hour here already, so hold on, Dan.
 
 [00:51:18] Dannion Brinkley:  
 I'm here.
@@ -2848,10 +2848,10 @@ Okay.
 It comes from Canada and they want to know in Canada. You know, there's a terrible amount of strife. Other than what's going on in Quebec right now, there is a terrible division in Canada. Many people want Canada to separate and break up, and some even want in the West the provinces to join the U.S. Do you see anything like that occurring?
 
 [03:18:21] Dannion Brinkley:  
-We had better be very careful about Quebec. I believe that Canada will hold together, but there is an opportunity in the next two years. You know, it was only one vote that kept Quebec. That's
+We had better be very careful about Quebec. I believe that Canada will hold together, but there is an opportunity in the next two years. You know, it was only one vote that kept Quebec from seceding.
 
 [03:18:33] Art Bell:  
-What I said. It's going to be by the skin of its teeth.
+That's what I said. It's going to be by the skin of its teeth.
 
 [03:18:35] Dannion Brinkley:  
 But what we better pay attention to is Canada is the true melting pot of the of the northern hemisphere, and these divisions are very very possible to come into existence, but I believe because Canada is the melting pot and it's showing its growth from the Chinese influx into B.C. to the the Quebec, the way Quebec sees itself as a monetary power, even into the eastern in Toronto in that area. These are three complete different sections. There's English and American, I mean English and European in the eastern part. There's Asian in the western part, and in the center is Quebec. This is the real place where you can watch what's going to happen in the world by watching how we integrate Chinese, how the French and the European of the Quebec and of the.
