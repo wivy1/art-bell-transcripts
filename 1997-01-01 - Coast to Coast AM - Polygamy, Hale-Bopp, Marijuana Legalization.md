@@ -790,14 +790,16 @@ Okay, I'm.
 [00:55:56] Art Bell:  
 It's got to
 
-[00:55:57] Caller 14:  
+[00:55:57] Art Bell:  
 Be
 
-[00:55:57] Art Bell:  
 Me.
 
 [00:55:57] Caller 14:  
-I'm calling in regards to the. Turn your radio off,
+I'm calling in regards to the.
+
+[00:55:59] Art Bell:  
+Turn your radio off,
 
 [00:56:01] Art Bell:  
 Please. That's number one.
@@ -808,8 +810,11 @@ Calling in regards to so many people, so many people having more than one wife.
 [00:56:08] Art Bell:  
 Yes.
 
-[00:56:09] Art Bell:  
-The reason for that is it was going back as far as the bankers. What happened was there was a lot of people, a lot of men had a whole bunch of wives and everything else, and they were going out and they were buying their houses individually and everything else, and they could afford. What happened was they went out and they sent their wife out, and their wife brought the money back and everything else, and they bought number one house. They sent another wife out, and they had several different families and everything else, and all the houses were completely paid for. Well, the bankers did not like that, so the bankers put a stop to it, and they said you can only have one wife because they. So you're
+[00:56:09] Caller 14:  
+The reason for that is it was going back as far as the bankers. What happened was there was a lot of people, a lot of men had a whole bunch of wives and everything else, and they were going out and they were buying their houses individually and everything else, and they could afford. What happened was they went out and they sent their wife out, and their wife brought the money back and everything else, and they bought number one house. They sent another wife out, and they had several different families and everything else, and all the houses were completely paid for. Well, the bankers did not like that, so the bankers put a stop to it, and they said you can only have one wife because they.
+
+[00:56:47] Art Bell:  
+So you're
 
 [00:56:48] Art Bell:  
 Trying

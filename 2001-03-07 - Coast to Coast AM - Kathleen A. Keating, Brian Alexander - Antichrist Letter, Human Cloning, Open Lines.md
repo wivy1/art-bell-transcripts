@@ -1667,7 +1667,13 @@ Let me turn my radio down.
 Oh, right away. Do that right away. Everybody, have your radios next to you so you can turn them down right away. I'm doing fine.
 
 [01:39:40] Caller 18:  
-Yeah, I'm. I'm called to explain. Turn your radio off. I'll try to get it all up.
+Yeah, I'm. I'm called to explain.
+
+[01:39:44] Art Bell:  
+Turn your radio off.
+
+[01:39:46] Caller 18:  
+I'll try to get it all up.
 
 [01:39:50] Art Bell:  
 Why is this so? You know, it's just one knob on. Here we go. All right.

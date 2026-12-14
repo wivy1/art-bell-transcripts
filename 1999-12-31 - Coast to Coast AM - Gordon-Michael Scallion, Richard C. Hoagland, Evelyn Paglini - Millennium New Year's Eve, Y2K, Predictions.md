@@ -2739,8 +2739,12 @@ I mean, there's, you know, just like there's a few bad truck drivers.
 Bad truck drivers are the truck drivers that, when there's only two lanes, there's two trucks and they they go side by side. Those are bad truck drivers. With about a million cars behind them, and I know that they're talking on the CB, going. You've never done that, have you? Ah. Yeah. I can't really tell you if I have or not. Yeah. Right. All right. Well. Good luck with your strike. All right. Thank you very much for the call. Sure. Yeah. Take care. You ever run into that on the road? East of the Rockies, you're on the air.
 
 [04:00:41] Caller 22:  
-Hello, Art. Yes. Turn your radio off.
+Hello, Art.
 
+[04:00:42] Art Bell:  
+Yes. Turn your radio off.
+
+[04:00:43] Caller 22:  
 I did.
 
 [04:00:44] Art Bell:  

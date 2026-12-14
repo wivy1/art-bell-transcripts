@@ -227,7 +227,13 @@ Hello. How are you?
 I'm reasonably all right.
 
 [00:36:46] Caller 4:  
-You guys changed your format. There's a. Turn your radio off. Okay,
+You guys changed your format. There's a.
+
+[00:36:49] Art Bell:  
+Turn your radio off.
+
+[00:36:50] Caller 4:  
+Okay,
 
 [00:36:51] Art Bell:  
 Nothing new about that. I've been saying it for years. It's going to be inscribed on my gravestone. Turn off your radio.
