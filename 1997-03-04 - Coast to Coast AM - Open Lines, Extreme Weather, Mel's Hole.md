@@ -3024,7 +3024,7 @@ Part of
 [02:19:59] Art Bell:  
 The
 
-[02:19:59] Caller 46 (Tim):  
+[02:19:59] Caller 45:  
 Day. Yes, Federal Express.
 
 [02:20:01] Art Bell:  
@@ -3046,10 +3046,10 @@ Yes, sir.
 The one thing I want to talk to you about, Art, is I just wanted to let you know that you're extremely popular out here in the western part of Canada.
 
 [02:20:33] Art Bell:  
-Well,
+Well, thanks.
 
-[02:20:33] Caller 46 (Tim):  
-Thanks. And that I think when it comes to negotiation times, as you can get a QR77 out here in Calgary to get them to carry the full five hours.
+[02:20:34] Caller 46 (Tim):  
+And that I think when it comes to negotiation times, as you can get a QR77 out here in Calgary to get them to carry the full five hours.
 
 [02:20:42] Art Bell:  
 QR77.

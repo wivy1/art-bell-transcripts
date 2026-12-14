@@ -1282,271 +1282,271 @@ Nothing like that. Nothing. It was just.
 [01:18:45] Art Bell:  
 Well, who knows? When the blue flash occurs, it may mean that some sort of opening or change has occurred. It's just that simple. Let's see what we've got here on my animal talking line, talking animal line, whatever. You're on the air.
 
-[01:19:03] Caller 23 (Tim):  
+[01:19:03] Caller 24:  
 I'm sorry, I got the wrong line.
 
 [01:19:05] Art Bell:  
 All right, bye bye. Wildcard line, you're on the air.
 
-[01:19:08] Caller 24 (Johnny):  
+[01:19:08] Caller 25 (Johnny):  
 Yeah, my name is Johnny.
 
 [01:19:10] Art Bell:  
 Johnny, you must be talking into a tin can. I can't hear you.
 
-[01:19:13] Caller 24 (Johnny):  
+[01:19:13] Caller 25 (Johnny):  
 Oh, okay. Well, let me change to a real phone.
 
 [01:19:16] Art Bell:  
 How about changing to a real phone?
 
-[01:19:18] Caller 24 (Johnny):  
+[01:19:18] Caller 25 (Johnny):  
 Hear me?
 
 [01:19:20] Art Bell:  
 A little.
 
-[01:19:21] Caller 24 (Johnny):  
+[01:19:21] Caller 25 (Johnny):  
 Okay, I'm calling from St. Louis, Missouri.
 
 [01:19:24] Art Bell:  
 Yes, sir.
 
-[01:19:26] Caller 24 (Johnny):  
+[01:19:26] Caller 25 (Johnny):  
 They don't carry your show out here very often. I have to pick it up out of San Antonio, Texas, Alpha, some kind of skip that rolls.
 
 [01:19:32] Art Bell:  
 Well, that's one way to get it.
 
-[01:19:33] Caller 24 (Johnny):  
+[01:19:33] Caller 25 (Johnny):  
 Yeah. Do you all have any? Are you broadcast on any shortwave frequencies?
 
 [01:19:39] Art Bell:  
 Well, the first thing I would suggest that you do is check 1260 WIBV there in St. Louis. That'd be the first option, and then move on from there in case you can't copy them. First time caller line, you're on the air. Hello.
 
-[01:19:55] Caller 25:  
+[01:19:55] Caller 26:  
 Hi. This is talking animal line, right?
 
 [01:19:58] Art Bell:  
 It is. Yes. Okay.
 
-[01:19:59] Caller 25:  
+[01:19:59] Caller 26:  
 Well.
 
 [01:20:01] Art Bell:  
 What have you got?
 
-[01:20:02] Caller 25:  
+[01:20:02] Caller 26:  
 Well, I got a cat here.
 
 [01:20:03] Art Bell:  
 Yeah.
 
-[01:20:04] Caller 25:  
+[01:20:04] Caller 26:  
 That can say just about anything.
 
 [01:20:06] Art Bell:  
 Already, I'm beginning to doubt. You ready? I'm listening. Okay. Ready?
 
-[01:20:13] Caller 25:  
+[01:20:13] Caller 26:  
 Okay. Okay. Say hi, Art Bell. Say it. Hang on, one second, okay.
 
 [01:20:21] Art Bell:  
 I know. Okay. It's not. It's never easy.
 
-[01:20:26] Caller 25:  
+[01:20:26] Caller 26:  
 Say it. Say it. What? Say it. She's not going to say it.
 
 [01:20:35] Art Bell:  
 No.
 
-[01:20:36] Caller 25:  
+[01:20:36] Caller 26:  
 Sorry, Art. She took off. I had. I had the. The phone was ringing before, and.
 
 [01:20:41] Art Bell:  
 And she was uttering all. She was saying Art Bell. But the moment you connected. She was. She was talking.
 
-[01:20:48] Caller 25:  
+[01:20:48] Caller 26:  
 I heard you before, but then.
 
 [01:20:49] Art Bell:  
 Stage fright. Get through, so.
 
-[01:20:50] Caller 25:  
+[01:20:50] Caller 26:  
 Yeah, I'll try again. Thanks.
 
 [01:20:51] Art Bell:  
 All right, goodbye. I don't know if I believe that or not. Wildcard line, you're on the air. Hello.
 
-[01:20:55] Caller 26 (Ricky):  
+[01:20:55] Caller 27 (Ricky):  
 Hey, Art. Tell me when you guys were talking about. This is Ricky from New Nutroit, Michigan. By the way.
 
 [01:21:01] Art Bell:  
 Oh yes.
 
-[01:21:01] Caller 26 (Ricky):  
+[01:21:01] Caller 27 (Ricky):  
 When you guys were talking about the magnesium bismuth parts.
 
 [01:21:06] Art Bell:  
 Yes.
 
-[01:21:06] Caller 26 (Ricky):  
+[01:21:06] Caller 27 (Ricky):  
 Can you tell me what shape those things were in?
 
 [01:21:11] Art Bell:  
 What shape?
 
-[01:21:14] Caller 26 (Ricky):  
+[01:21:14] Caller 27 (Ricky):  
 These are different from Art's parts. Art's parts were aluminum.
 
 [01:21:17] Art Bell:  
 No. No, no, no. The bizmag was the second shipment, sir. These are Art's parts.
 
-[01:21:22] Caller 26 (Ricky):  
+[01:21:22] Caller 27 (Ricky):  
 And have you tried to electrically?
 
 [01:21:25] Art Bell:  
 We've done all kinds of experiments. If you'll check my website, you'll see the a scanning electron microscope cross sections of them. You'll see full pictures of the parts.
 
-[01:21:35] Caller 26 (Ricky):  
+[01:21:35] Caller 27 (Ricky):  
 The one particular test: have you tried to pass electricity from the magnesium to the bismuth?
 
 [01:21:40] Art Bell:  
 Yes, we have.
 
-[01:21:41] Caller 26 (Ricky):  
+[01:21:41] Caller 27 (Ricky):  
 And was there any electrical conductivity or an absence of that?
 
 [01:21:45] Art Bell:  
 There was what they did is half million volt electrostatic charge tests.
 
-[01:21:52] Caller 26 (Ricky):  
+[01:21:52] Caller 27 (Ricky):  
 I was thinking maybe that.
 
 [01:21:53] Art Bell:  
 And we actually have moving video, or we did. I don't know if it's still up on the website of this part taking off in the air.
 
-[01:22:02] Caller 26 (Ricky):  
+[01:22:02] Caller 27 (Ricky):  
 I'd like to say something about James Van Praagh. You're familiar with him?
 
 [01:22:06] Art Bell:  
 I've heard of him.
 
-[01:22:07] Caller 26 (Ricky):  
+[01:22:07] Caller 27 (Ricky):  
 You've not seen his little act that he does?
 
 [01:22:09] Art Bell:  
 No.
 
-[01:22:11] Caller 26 (Ricky):  
+[01:22:11] Caller 27 (Ricky):  
 Well, it's He. For the 18 million people out there who might have heard of him or seen his little act, he communicates with ghosts. He acts. He asks information from the spirits.
 
 [01:22:25] Art Bell:  
 Yeah, but how does he receive it back? So we all can hear it, or does it come through him?
 
-[01:22:29] Caller 26 (Ricky):  
+[01:22:29] Caller 27 (Ricky):  
 It's just through him. Yeah,
 
 [01:22:31] Art Bell:  
 See, I, yeah, I know, but I have such a problem with that.
 
-[01:22:34] Caller 26 (Ricky):  
+[01:22:34] Caller 27 (Ricky):  
 It's an incredible act how he does. But here's one flaw in his little game. He says that he can receive information from the ghost. As I said, he can make requests of the ghost for information. But he also says the ghost can affect electrical devices. He'll talk to one person and he'll say, " You've been having trouble with your phone last night." Yes, I was off and on. He goes, " Yes." Well, that's your dead grandmother. They can affect electrical devices, so my question is, but
 
 [01:22:59] Art Bell:  
 Why would somebody's dead grandmother screw with your phone?
 
-[01:23:02] Caller 26 (Ricky):  
+[01:23:02] Caller 27 (Ricky):  
 Wait, wait, wait, wait. That's not my point. He says that my point is if he can make requests of ghosts and that these ghosts can affect electrical devices, then could he request of a ghost to affect an electrical device under controlled scientific tests under conditions? And I wrote him this letter. I have his address, and I asked him this question, and I got back a an order form for his tapes and videos and things. Huh. I'd like to say something else in addition, if I could, about the Bermuda Triangle.
 
 [01:23:35] Art Bell:  
 Yes.
 
-[01:23:36] Caller 26 (Ricky):  
+[01:23:36] Caller 27 (Ricky):  
 There. I called it before, and I guess you didn't think it was too interesting. But here it is again. All the eels of the world go to either the Devil Sea or the Bermuda Triangle in order to reproduce. When they get there, they swim down to incredible depths, and they're never seen again, living or dead. So there are now.
 
 [01:23:57] Art Bell:  
 How do you know this?
 
-[01:23:58] Caller 26 (Ricky):  
+[01:23:58] Caller 27 (Ricky):  
 Oh, it's in all the eel books. If you read about eels, it's a scientific fact. They never actually say Bermuda Triangle or the Devil's Sea, but they give you the locations on a map. And if you check the maps against the Devil's Sea slash Bermuda Triangle, well,
 
 [01:24:12] Art Bell:  
 Eels are electric many times. Why don't you have James Van whoever see what he can do with one of those?
 
-[01:24:17] Caller 26 (Ricky):  
+[01:24:17] Caller 27 (Ricky):  
 Eels are not electric. Electric eel is not an eel at all. It's a fish. Oh, it's related to catfish.
 
 [01:24:22] Art Bell:  
 Well, it's an electrical device, right?
 
-[01:24:26] Caller 26 (Ricky):  
+[01:24:26] Caller 27 (Ricky):  
 Well, as are all atoms. So anything comprised of atoms is an electrical device. Yes.
 
 [01:24:31] Art Bell:  
 All right. Well, I now remember why I didn't think too much of the theory before because I don't now either. But I appreciate your call. East of the Rockies, you're on the air.
 
-[01:24:39] Caller 27:  
+[01:24:39] Caller 28:  
 Hello, Art.
 
 [01:24:40] Art Bell:  
 Hello.
 
-[01:24:40] Caller 27:  
+[01:24:40] Caller 28:  
 Just calling to let you know I've got a singing dog. If you want him.
 
 [01:24:43] Art Bell:  
 Oh, you do.
 
-[01:24:44] Caller 27:  
+[01:24:44] Caller 28:  
 Yeah.
 
 [01:24:45] Art Bell:  
 Let me hear him.
 
-[01:24:46] Caller 27:  
+[01:24:46] Caller 28:  
 His name is Bart. He belongs to a friend of mine named Clancy. Here he is. Might take you out to the end of the hour.
 
 [01:24:54] Art Bell:  
 All right.
 
-[01:24:55] Caller 27:  
+[01:24:55] Caller 28:  
 It takes him a little while to get warm up. Can you hear that? Okay.
 
 [01:24:59] Art Bell:  
 Well, yeah, I hear it sort of. I don't hear any dog. You're listening to the Pozo Truckers Network. Hear not a dog. Oh, hell is that? I didn't hear any dog.
 
-[01:25:56] Caller 27:  
+[01:25:56] Caller 28:  
 Oh, you didn't? No. Well, he's on there
 
 [01:25:58] Art Bell:  
 Doing what?
 
-[01:25:59] Caller 27:  
+[01:25:59] Caller 28:  
 You know how hard it is to tune a slide Doberman. Well, look,
 
 [01:26:03] Art Bell:  
 Roseanne did better with the national anthem.
 
-[01:26:08] Caller 27:  
+[01:26:08] Caller 28:  
 Oh yeah, you know, and I can see why.
 
 [01:26:11] Art Bell:  
 I mean that that was terrible.
 
-[01:26:13] Caller 27:  
+[01:26:13] Caller 28:  
 Well,
 
 [01:26:13] Art Bell:  
 That was absolutely. That was the most. It offended. That was actually offensive. It was so out of tune.
 
-[01:26:22] Caller 27:  
+[01:26:22] Caller 28:  
 Well,
 
 [01:26:22] Art Bell:  
 And discordant.
 
-[01:26:24] Caller 27:  
+[01:26:24] Caller 28:  
 Hard to tune a five Doberman.
 
 [01:26:26] Art Bell:  
@@ -2026,97 +2026,97 @@ Right. I love Mason Williams, by the way.
 [02:06:39] Art Bell:  
 Oh well, that's good. So do I. Thanks. Thanks very much, Jim. Thanks again. Okay. Bye. Have a good night. All right. So there you have it, Jim Dilettoso down in Arizona, who apparently got a visit. Gee, how synchronistic! We just did a whole show on the Men in Black. What would you have done? No, they were not flares. West of the Rockies, you're on the air. Hello.
 
-[02:07:07] Caller 28 (Mike):  
+[02:07:07] Caller 29 (Mike):  
 Ah, yes, Art Bell.
 
 [02:07:09] Art Bell:  
 Yes.
 
-[02:07:10] Caller 28 (Mike):  
+[02:07:10] Caller 29 (Mike):  
 This is Mike in Fresno. I called last week about the you know the identifying with the brimstone situation.
 
 [02:07:19] Art Bell:  
 I remember that. Yes.
 
-[02:07:20] Caller 28 (Mike):  
+[02:07:20] Caller 29 (Mike):  
 Yeah, and you know this man that was just on interviewing. It's funny because you know he talked about a studio in which a lot of musicians came out of, and I'd like to talk about like some beginnings and endings that took place in 1995 that are yet the beginning of the Rock and Roll Hall of Fame, which by the way, that's a pyramid, okay? You had the end of the Cleveland Browns in that same town. You also had the Cleveland Indians that were in the World Series with Ted Turner, team playing, you know, and they call themselves the Tribes.
 
 [02:07:57] Art Bell:  
 All right, okay.
 
-[02:07:58] Caller 28 (Mike):  
+[02:07:58] Caller 29 (Mike):  
 There was a radio station in St. Louis.
 
 [02:08:01] Art Bell:  
 You've got to try to connect all this for me, right now.
 
-[02:08:03] Caller 28 (Mike):  
+[02:08:03] Caller 29 (Mike):  
 Okay, there was a radio station in St. Louis. This is where I'm getting down to right now.
 
 [02:08:07] Art Bell:  
 Okay,
 
-[02:08:07] Caller 28 (Mike):  
+[02:08:07] Caller 29 (Mike):  
 That was inducted or cited for their years of servicing up in the Rock and Roll Hall of Fame when they unveiled it in 1995, and their format is real rock radio.
 
 [02:08:19] Art Bell:  
 Yeah,
 
-[02:08:20] Caller 28 (Mike):  
+[02:08:20] Caller 29 (Mike):  
 It's KSHE. They're owned by Emmis Broadcasting now. They were started by Shelley Grafman in 1961.
 
 [02:08:26] Art Bell:  
 Okay, but I don't understand your point yet.
 
-[02:08:28] Caller 28 (Mike):  
+[02:08:28] Caller 29 (Mike):  
 Okay, well the idea is like when you take St. Louis and you take say St. St. Louis and you take that is and you put it in front of real, that's Israel. All the tribes of the children of Israel. What I'm coming across with is with like with Richard Hoagland who had all these.
 
 [02:08:45] Art Bell:  
 You sound like Richard Hoagland,
 
-[02:08:46] Caller 28 (Mike):  
+[02:08:46] Caller 29 (Mike):  
 Huh?
 
 [02:08:46] Art Bell:  
 I said you sound like Richard Hoagland. Oh, for goodness' sake!
 
-[02:08:50] Caller 28 (Mike):  
+[02:08:50] Caller 29 (Mike):  
 With all those connections, everybody's saying, " Well, what's the big thing? What's the big event?" I go, " Hey, just putting all those connections together is a big event to me." You know, that's a phenomenal combination of things that he put together there,
 
 [02:09:03] Art Bell:  
 And you have a radio on, don't you?
 
-[02:09:07] Caller 28 (Mike):  
+[02:09:07] Caller 29 (Mike):  
 I sure do.
 
 [02:09:08] Art Bell:  
 That's very confusing.
 
-[02:09:10] Caller 28 (Mike):  
+[02:09:10] Caller 29 (Mike):  
 But I just think you know, like I say, I also sent you a fax too last week. I don't know if you saw it or not, and it had to deal with. You know, St. Louis.
 
 [02:09:26] Art Bell:  
 I've really got to tell you that I have no idea what you're talking about.
 
-[02:09:29] Caller 28 (Mike):  
+[02:09:29] Caller 29 (Mike):  
 Well, it basically.
 
 [02:09:32] Art Bell:  
 I mean, anybody can play with words and say, " Oh, I can understand it." Lou is Israel. I mean, we could do that until the cows come home, but how can you prove that it has any meaning?
 
-[02:09:43] Caller 28 (Mike):  
+[02:09:43] Caller 29 (Mike):  
 Exactly. Well, well, for me, it certainly does. I mean, there was events that took place in Cleveland that marked beginnings and endings.
 
 [02:09:51] Art Bell:  
 Right, but for all this to have meaning for anybody else, you've got to be able to impart to them why it means something. Why you're not just grasping words and putting them together to have meanings that mean something to you and nobody else.
 
-[02:10:03] Caller 28 (Mike):  
+[02:10:03] Caller 29 (Mike):  
 Right. Well, all I'm saying is there was events that took place that measure beginnings and endings in Cleveland, Ohio, which is kind of a biblical type or theological type. Cleveland
 
 [02:10:16] Art Bell:  
 Is a biblical place.
 
-[02:10:18] Caller 28 (Mike):  
+[02:10:18] Caller 29 (Mike):  
 No, I mean I'm talking about events that you know, like I say, they say beginnings and endings.
 
 [02:10:23] Art Bell:  
@@ -2290,61 +2290,61 @@ Okay, I'll do it.
 [02:25:50] Art Bell:  
 Thank you very much. Take care. Well, there you are. You heard it from a reporter. And hey, these guys-they're real. Not really subtle. You will hear more about the STS-80 video. I've got it here, and I've contemplated many things. I think that there are copies of it available at locations on the internet, AVI files and so forth. I've contemplated putting something up myself or hunting something down. It is the most remarkable, jaw-dropping video that you've ever seen in your whole life. East of the Rockies, you're on the air. Hi.
 
-[02:26:37] Caller 29 (Justin):  
+[02:26:37] Caller 30 (Justin):  
 Hello, Art.
 
 [02:26:38] Art Bell:  
 Hi.
 
-[02:26:38] Caller 29 (Justin):  
+[02:26:38] Caller 30 (Justin):  
 I, sorry, I'm a bit nervous. You know.
 
 [02:26:41] Art Bell:  
 Sorry. Where are you?
 
-[02:26:43] Caller 29 (Justin):  
+[02:26:43] Caller 30 (Justin):  
 Oh, I'm Justin. I'm in Joplin, Missouri.
 
 [02:26:45] Art Bell:  
 Yes, sir.
 
-[02:26:45] Caller 29 (Justin):  
+[02:26:45] Caller 30 (Justin):  
 I see we don't pick you up on any local stations here anymore. So I'm listening to you out of WLS in Chicago.
 
 [02:26:52] Art Bell:  
 Good old WLS.
 
-[02:26:54] Caller 29 (Justin):  
+[02:26:54] Caller 30 (Justin):  
 But anyways, I was calling regarding the robots. You were talking earlier about in Japan the humanoid formed robot.
 
 [02:27:02] Art Bell:  
 Yes.
 
-[02:27:03] Caller 29 (Justin):  
+[02:27:03] Caller 30 (Justin):  
 Okay. Well, I was wondering, have you ever read any of Isaac Asimov's robot stories before?
 
 [02:27:09] Art Bell:  
 Of course, I have.
 
-[02:27:11] Caller 29 (Justin):  
+[02:27:11] Caller 30 (Justin):  
 Okay. Well, you were mentioning, you know, that you know the intelligent computer or whatever, and I was figuring, well, if this technology is becoming more apparent, then I figure that maybe people should, you know, take another look at, you know, like for instance, Asimov's like three laws of robotics, or something like that, you know, in the future because. Sorry, I'm kind of losing my words here. Well, you understand what I'm getting at, do you?
 
 [02:27:39] Art Bell:  
 Yes.
 
-[02:27:40] Caller 29 (Justin):  
+[02:27:40] Caller 30 (Justin):  
 Okay, but because you were mentioning the if you were trying to switch it off and it says no. I figure
 
 [02:27:46] Art Bell:  
 Grabbed your arm and said no.
 
-[02:27:48] Caller 29 (Justin):  
+[02:27:48] Caller 30 (Justin):  
 Yeah, I figure that they should really start planning this out again, you know, because like you said with the cloning, if the technology is there, they're going to go ahead and do it. And as soon as the technology is available for them to make a sentient robot that can act on its own, somebody's going to do that too.
 
 [02:28:03] Art Bell:  
 Depend on it. And I think we are on the horizon of that right now, sir.
 
-[02:28:07] Caller 29 (Justin):  
+[02:28:07] Caller 30 (Justin):  
 Oh, of course.
 
 [02:28:09] Art Bell:  
@@ -2360,451 +2360,451 @@ Try and imagine for a moment. They don't come down with slitted eyes. They don't
 [02:36:24] Art Bell:  
 Darrell from LA writes, of course you know there is a massive difference between Richard Hoagland and this brimstone caller. Richard Hoagland is rational and logical. Between you and me, this caller, if allowed to continue, would have demonstrated a psychotic thought process disorder. Well, he was a guy talking about Cleveland and rock and roll and St. Louis and Israel and as with Richard Hoagland, if I had had about another or hour or two or three or four, we may have finally put it all together. But I didn't have that long, and so with the length of the phone call that he had, which under the circumstances was rather lengthy, in my professional opinion, I didn't understand one word of it. And he's you are quite right, Daryl. In the case of Richard Hoagland, given enough time, it all does come together. Many listeners don't listen carefully to Richard, and they don't listen long enough to get to the punchline. But when it gets there, it's generally thought to be worth the wait. So that's true. But I had no idea, no earthly idea, where that call was going. West of the Rockies, you're on the air. Hello. Hello. Going once, going twice. Hello,
 
-[02:37:50] Caller 30:  
+[02:37:50] Caller 31:  
 I had a question for you. If you had any information on United States Project HAARP.
 
 [02:37:58] Art Bell:  
 Yes, I know all about it.
 
-[02:38:00] Caller 30:  
+[02:38:00] Caller 31:  
 Yeah, I just wonder if you could just describe and tell me what the actual function of it is. I've heard.
 
 [02:38:07] Art Bell:  
 What do you think it is?
 
-[02:38:08] Caller 30:  
+[02:38:08] Caller 31:  
 Well, I heard that it's a device that was created in the early part of the century by a physicist that alters electric magnetic fields, and supposedly they're suggesting that it's for defensive reasons. But who knows what it's for?
 
 [02:38:29] Art Bell:  
 Well, Dr. Nick Begich knows what it's for. HAARP is not as you described. HAARP is an antenna array in Alaska. We've got photographs of it. As a matter of fact, on my website, if you ever want to go look, just enter HAARP, and I'm sure it'll take you to where there's a photograph of the HAARP antenna arrays. It is an ionospheric heater. That's what it's called. Stated goals of HAARP are testing of communication and mapping of underground tunnels and bunkers. Now that, of course, means there would be a very, very great deal of radiation that would start out as a wide signal from Earth, but would focus at the ionosphere a very incredibly large amount of RF energy at certain frequencies, literally heating, if not punching a hole through the ionosphere. There are people concerned that this will cause Weather modification, possibly bio effects on human beings who will experience the returned radiation from the ionosphere. And I have interviewed some number of times Dr. Nick Begich, who wrote a book called Angels Don't Play This Harp. And maybe it's time we did that again, since many of you apparently are unsure of what HAARP is and what it isn't. And we don't know for sure whether it will have the effects described as possible by Dr. Begich. But the project is indeed going forward, so we shall see. First time caller line, you're on the air. Hello.
 
-[02:40:31] Caller 31 (Elvis Presley):  
+[02:40:31] Caller 32 (Elvis Presley):  
 Yeah, I've been trying to get through for quite a long time there.
 
 [02:40:34] Art Bell:  
 Well, now you're through. Where are you calling from?
 
-[02:40:36] Caller 31 (Elvis Presley):  
+[02:40:36] Caller 32 (Elvis Presley):  
 I can't believe it. What was the discussion on radio today?
 
 [02:40:41] Art Bell:  
 Well, you've been trying desperately to call in, and you don't know what we're talking about.
 
-[02:40:45] Caller 31 (Elvis Presley):  
+[02:40:45] Caller 32 (Elvis Presley):  
 No, I wasn't listening to what was on the radio.
 
 [02:40:47] Art Bell:  
 Then why were you calling?
 
-[02:40:48] Caller 31 (Elvis Presley):  
+[02:40:48] Caller 32 (Elvis Presley):  
 Well, I was trying to get through, anyways.
 
 [02:40:51] Art Bell:  
 Why?
 
-[02:40:52] Caller 31 (Elvis Presley):  
+[02:40:52] Caller 32 (Elvis Presley):  
 That's the main thing.
 
 [02:40:53] Art Bell:  
 I mean, why?
 
-[02:40:54] Caller 31 (Elvis Presley):  
+[02:40:54] Caller 32 (Elvis Presley):  
 Ah, well, one thing is very hard to get through.
 
 [02:40:59] Art Bell:  
 Why? No, but what I'm saying is, generally when people, I realize it, when people get through, though, they usually have something on their mind they want to talk about.
 
-[02:41:09] Caller 31 (Elvis Presley):  
+[02:41:09] Caller 32 (Elvis Presley):  
 Oh, definitely, I do. Definitely, I do, sir.
 
 [02:41:11] Art Bell:  
 Okay.
 
-[02:41:11] Caller 31 (Elvis Presley):  
+[02:41:11] Caller 32 (Elvis Presley):  
 Ah, well, first of all, I do go by the name of Elvis Presley. Same identical spelling as that. It is. You go by the name of Elvis Presley. Yeah, I'm from here, from Edmonton, Alberta, Canada.
 
 [02:41:24] Art Bell:  
 So you're a Canadian version of Elvis Presley.
 
-[02:41:27] Caller 31 (Elvis Presley):  
+[02:41:27] Caller 32 (Elvis Presley):  
 Yeah, in fact, you know that the 20th anniversary is coming up.
 
 [02:41:30] Art Bell:  
 Uh huh.
 
-[02:41:33] Caller 31 (Elvis Presley):  
+[02:41:33] Caller 32 (Elvis Presley):  
 And we're going to be celebrating here in the city.
 
 [02:41:35] Art Bell:  
 Do you dress up as Elvis? I mean, are you an Elvis? Elvi, one of the Elvi.
 
-[02:41:40] Caller 31 (Elvis Presley):  
+[02:41:40] Caller 32 (Elvis Presley):  
 Same identical spelling as it is. Great diamond. Great diamond too, Mr. C L V I S W R O N T O R I S H
 
 [02:41:52] Art Bell:  
 E Y. Why do you do that? Just do you do that to just honor him or?
 
-[02:41:55] Caller 31 (Elvis Presley):  
+[02:41:55] Caller 32 (Elvis Presley):  
 No, it's all on my birth certificates and everything.
 
 [02:41:58] Art Bell:  
 Oh, I see. This is your actual legal name.
 
-[02:42:00] Caller 31 (Elvis Presley):  
+[02:42:00] Caller 32 (Elvis Presley):  
 That's correct.
 
 [02:42:03] Art Bell:  
 Huh. You don't claim, of course, to be the Elvis Presley.
 
-[02:42:07] Caller 31 (Elvis Presley):  
+[02:42:07] Caller 32 (Elvis Presley):  
 No, no, I don't. I don't admit that.
 
 [02:42:09] Art Bell:  
 You are just a Elvis Presley. Do you sing?
 
-[02:42:14] Caller 31 (Elvis Presley):  
+[02:42:14] Caller 32 (Elvis Presley):  
 I've had radio stations say back 1982 here in the city that that actually put me on hold for a few minutes and actually put them on tape. You know, because they wanted to hear the voice and everything.
 
 [02:42:28] Art Bell:  
 Well, so far though, you don't sound like the Elvis Presley.
 
-[02:42:33] Caller 31 (Elvis Presley):  
+[02:42:33] Caller 32 (Elvis Presley):  
 For me. Let me hear your Elvis. Let me hear my. Oh, this is terrible on telephone.
 
 [02:42:42] Art Bell:  
 Well, try it.
 
-[02:42:42] Caller 31 (Elvis Presley):  
+[02:42:42] Caller 32 (Elvis Presley):  
 Sometimes I can get it. Sometimes I can.
 
 [02:42:44] Art Bell:  
 Well, we'll take a chance.
 
-[02:42:47] Caller 31 (Elvis Presley):  
+[02:42:47] Caller 32 (Elvis Presley):  
 Pretty funny. Without one, definitely.
 
 [02:42:51] Art Bell:  
 I've never heard a Canadian do Elvis. So go ahead, sir, do it.
 
-[02:42:54] Caller 31 (Elvis Presley):  
+[02:42:54] Caller 32 (Elvis Presley):  
 Never.
 
 [02:42:56] Art Bell:  
 Never.
 
-[02:42:57] Caller 31 (Elvis Presley):  
+[02:42:57] Caller 32 (Elvis Presley):  
 Well, there are other guys around the world that that you know.
 
 [02:43:01] Art Bell:  
 I'm sure there are. But in the interest, in the interest of speed and time, here we've got to get to it. Put me. Do your Elvis.
 
-[02:43:18] Caller 31 (Elvis Presley):  
+[02:43:18] Caller 32 (Elvis Presley):  
 Kind of shy, definitely.
 
 [02:43:19] Art Bell:  
 All right. Well,
 
-[02:43:21] Caller 31 (Elvis Presley):  
+[02:43:21] Caller 32 (Elvis Presley):  
 I usually do it when I when I'm on stage.
 
 [02:43:23] Art Bell:  
 I see.
 
-[02:43:23] Caller 31 (Elvis Presley):  
+[02:43:23] Caller 32 (Elvis Presley):  
 I usually do it when I'm on stage.
 
 [02:43:25] Art Bell:  
 I see. What am I doing? I'll tell you what. Then I'm about out of time.
 
-[02:43:31] Caller 31 (Elvis Presley):  
+[02:43:31] Caller 32 (Elvis Presley):  
 How?
 
 [02:43:32] Art Bell:  
 Out of time. Thank you very much for the call. Eastern, yeah. Hello.
 
-[02:43:42] Caller 32:  
+[02:43:42] Caller 33:  
 Hello, Art. Hello. How are you? Earlier in the show, we had somebody come on, and they were talking about the Ark of the Covenant.
 
 [02:43:48] Art Bell:  
 That's right.
 
-[02:43:49] Caller 32:  
+[02:43:49] Caller 33:  
 And how it would be nice to get somebody, a guest, to talk about it.
 
 [02:43:52] Art Bell:  
 An expert, yes. Graham Hancock. The, I guess he'd be the one. Graham, of course, you've got to catch him when he's here in the country.
 
-[02:44:00] Caller 32:  
+[02:44:00] Caller 33:  
 Ah, that's the problem.
 
 [02:44:02] Art Bell:  
 It is because, did you? You're from Canada, aren't you?
 
-[02:44:06] Caller 32:  
+[02:44:06] Caller 33:  
 Yeah.
 
 [02:44:07] Art Bell:  
 Uh huh. Did you hear that last Canadian?
 
-[02:44:10] Caller 32:  
+[02:44:10] Caller 33:  
 I wasn't paying much attention to him.
 
 [02:44:13] Art Bell:  
 Good for you.
 
-[02:44:13] Caller 32:  
+[02:44:13] Caller 33:  
 I was wondering if I was going to get through to you, I heard the dial tone, so I sort of turned the radio down.
 
 [02:44:17] Art Bell:  
 All right. Anyway, he was an Elvis impersonator, but well, lost interest right away. An Elvis wannabe impersonator who got too nervous to even do his Elvis for us.
 
-[02:44:27] Caller 32:  
+[02:44:27] Caller 33:  
 Ah. But anyway, Graham has written a book about the Ark of the Covenant. It's called " The Sign and the Seal."
 
 [02:44:34] Art Bell:  
 Right.
 
-[02:44:35] Caller 32:  
+[02:44:35] Caller 33:  
 And if he can't do an interview, he'd probably know somebody who could.
 
 [02:44:39] Art Bell:  
 Right. Well, maybe we'll. I knew that he had done that, and the problem is I can call Graham in Great Britain, but the delay and the phone connections are so stinky that it makes an interview of substance very difficult. I mean, I don't mind calling Great Britain to do an interview, but in the for some reason calling England, I mean, it's easier to call China.
 
-[02:45:02] Caller 32:  
+[02:45:02] Caller 33:  
 That's funny. And I call England every now and then, and I get perfect.
 
 [02:45:05] Art Bell:  
 Do you really?
 
-[02:45:06] Caller 32:  
+[02:45:06] Caller 33:  
 Yeah. So it must be part of the country, I guess. Different sections of the country.
 
 [02:45:10] Art Bell:  
 Maybe that's right. I don't know. Anyway, thank you for the suggestion. He's exactly right. The Sign and the Seal by Graham Hancock would be one avenue, one expert to talk to. And we generally get to talk to Graham when he gets in country west of the Rockies. You're on the air. Hi.
 
-[02:45:27] Caller 33 (Rand):  
+[02:45:27] Caller 34 (Rand):  
 Hi. It's Rand. Moved from Henderson to Boulder City now. So.
 
 [02:45:32] Art Bell:  
 Yes, sir.
 
-[02:45:32] Caller 33 (Rand):  
+[02:45:32] Caller 34 (Rand):  
 Did you know that there was a tornado in Kingman yesterday afternoon?
 
 [02:45:36] Art Bell:  
 Arizona.
 
-[02:45:37] Caller 33 (Rand):  
+[02:45:37] Caller 34 (Rand):  
 Yeah.
 
 [02:45:37] Art Bell:  
 Kingman, Arizona, a tornado. Yes, sir. Well, I'm not. I'm not surprised because I'm. I'm sure you heard me talking about the vicious storms that we've had here over the Pahrump Valley.
 
-[02:45:47] Caller 33 (Rand):  
+[02:45:47] Caller 34 (Rand):  
 Yeah,
 
 [02:45:48] Art Bell:  
 Last few days.
 
-[02:45:48] Caller 33 (Rand):  
+[02:45:48] Caller 34 (Rand):  
 We had some big storms here in Boulder City, and then so I, from here I can pick up Kingman Radio, and they had the tornado watch, and then as the storm was moving toward Nevada, had two more funnel clouds which did not touch down, and they also had a lightning strike at Davis Dam that knocked out half the power for about six hours in northern Arizona.
 
 [02:46:08] Art Bell:  
 I knew it. I knew something like that was going on. My wife and I were standing outside yesterday morning, looking at the cloud formation, looking at this terrible dark thing with a big roll cloud, and I said, " Hun, watch the formations carefully. Look for a funnel cloud because this is exactly the kind of formation that will produce them."
 
-[02:46:28] Caller 33 (Rand):  
+[02:46:28] Caller 34 (Rand):  
 Yep.
 
 [02:46:28] Art Bell:  
 And so we're some pretty stern weather conditions at the moment. I have a feeling it'll be going on all week.
 
-[02:46:35] Caller 33 (Rand):  
+[02:46:35] Caller 34 (Rand):  
 I think so too, because I listened to what was WXNO at 166.55 or whatever it is, Las Vegas.
 
 [02:46:42] Art Bell:  
 Right.
 
-[02:46:43] Caller 33 (Rand):  
+[02:46:43] Caller 34 (Rand):  
 And they were talking about up at least until Wednesday.
 
 [02:46:47] Art Bell:  
 I think it's 162.550.
 
-[02:46:50] Caller 33 (Rand):  
+[02:46:50] Caller 34 (Rand):  
 That's correct. Yeah, 162.55.
 
 [02:46:52] Art Bell:  
 Up through Wednesday, huh?
 
-[02:46:54] Caller 33 (Rand):  
+[02:46:54] Caller 34 (Rand):  
 Yeah.
 
 [02:46:55] Art Bell:  
 All right, my friend. Thank you. Cross your fingers for me. I already had one lightning strike, and I am not looking forward to any more. East of the Rockies. You're on the air.
 
-[02:47:04] Caller 34 (John):  
+[02:47:04] Caller 35 (John):  
 Hello, Art. This is John from out in Milwaukee.
 
 [02:47:06] Art Bell:  
 Hi, John.
 
-[02:47:07] Caller 34 (John):  
+[02:47:07] Caller 35 (John):  
 Hi. I was. I'm a ham radio operator out here.
 
 [02:47:10] Art Bell:  
 All right for you.
 
-[02:47:11] Caller 34 (John):  
+[02:47:11] Caller 35 (John):  
 And I was wondering, do you listen to these guys out on 75 meters on 3894.5,
 
 [02:47:16] Art Bell:  
 3894.5. Oh, there's a bunch of them down there. 3894.5.
 
-[02:47:24] Caller 34 (John):  
+[02:47:24] Caller 35 (John):  
 Yeah.
 
 [02:47:26] Art Bell:  
 No.
 
-[02:47:27] Caller 34 (John):  
+[02:47:27] Caller 35 (John):  
 Take a listen down there sometime. I don't know if you'll hear them out there. They're around North Carolina and Tennessee and stuff. I'm about three o'clock in the morning.
 
 [02:47:34] Art Bell:  
 I bet I could hear them. Why? Why are they?
 
-[02:47:37] Caller 34 (John):  
+[02:47:37] Caller 35 (John):  
 Oh, just listen to these guys. They're worse than CBers.
 
 [02:47:41] Art Bell:  
 Oh yeah. If that's possible. Well, why would I want to listen to that?
 
-[02:47:45] Caller 34 (John):  
+[02:47:45] Caller 35 (John):  
 Well,
 
 [02:47:46] Art Bell:  
 I don't like that kind of stuff going on the ham bands anyway. So I wouldn't listen to that.
 
-[02:47:52] Caller 34 (John):  
+[02:47:52] Caller 35 (John):  
 I would. I would just think it'd be nice to get these guys off the air. It's just horrible to even listen to these people.
 
 [02:48:00] Art Bell:  
 Well, all right, thank you. I'm not interested in listening to that. There's too much of that going on, and the ham bands should be. There's no reason why you can't have a lot of fun on the ham bands, but there is a certain protocol with regard to ham radio that is sadly missing in a lot of the communications going on these days, and I don't really care to spotlight it. If anything, I would hope that it would let up. West of the Rockies, you're on the air. Good morning.
 
-[02:48:38] Caller 35:  
+[02:48:38] Caller 36:  
 Yes, sir. My voice have a partially paralyzed throat. In the 1800s, there was a spaceship that crashed in Texas. I used to have the article, and nobody ever investigates that.
 
 [02:49:03] Art Bell:  
 Where in Texas?
 
-[02:49:05] Caller 35:  
+[02:49:05] Caller 36:  
 Oh, I read this so many years ago, and they even had a funeral. They had a burial plot for them. That I'm sure. I wish I could find out. I know somebody. Somebody must have the article.
 
 [02:49:27] Art Bell:  
 Well, when you get it, be sure and send it along to me. I'm not aware of anything. Surely, if there was a major incident rivaling or surpassing that of Roswell, 1800s or not, there should be some information about it. So, if you get it, pass it on. I'll certainly give it to everybody. East of the Rockies. You're on the air. Hi.
 
-[02:49:46] Caller 36:  
+[02:49:46] Caller 37:  
 Good morning, Art. The president was to make his announcement. The only way for it to be truly effective is if he stood beside Tom Brokaw and had Tom Brokaw make it for him. Just that's a little suggestion this morning for you, Art.
 
 [02:49:59] Art Bell:  
 All right. Thank you. You too. Wildcard line. You're on the air. Good morning.
 
-[02:50:03] Caller 37:  
+[02:50:03] Caller 38:  
 Good morning, Art. And enjoy the program very much. I wanted to just put out a general inquiry as well as to put it in the form of a question to yourself. If anybody out there has ever had a similar sighting to what myself and the family had on a vacation in North Lake Tahoe about 22 years ago, we were all out on the porch of a cabin that my parents had rented, and since there aren't a lot of lights in that North Tahoe, there was not a lot of glare, and you could see a blank, nice blanket of stars, very clear view.
 
 [02:50:39] Art Bell:  
 Sure. Sure.
 
-[02:50:40] Caller 37:  
+[02:50:40] Caller 38:  
 And there was doing what would be a dot to dot course between the various stars, just in a very in a methodical way that indicated intelligence.
 
 [02:50:54] Art Bell:  
 You mean like something was flitting between the stars, like they were connecting the dots?
 
-[02:50:58] Caller 37:  
+[02:50:58] Caller 38:  
 Exactly, from one star to the next. But this, we're talking about what had to have been enormous distances, and the whole family saw it. This was not one person that saw it.
 
 [02:51:08] Art Bell:  
 Well, but you see, you would have no real way of referencing where that object was with respect to the stars. It could have been very close, traveling very short distances. But if you imagine that it was traveling from star to star, it would appear obviously to be traveling very vast distances. So you would have to know how far away the object was from you.
 
-[02:51:34] Caller 37:  
+[02:51:34] Caller 38:  
 Well, right. When you're talking about millions of light years, then depth perception could be a problem. But I don't see how anyone, since we were relatively anonymous group on the back porch of this cabin, how anyone would have been able to pull off some sort of a stunt where they're just having an object that's in some sort of a lower elevation.
 
 [02:51:57] Art Bell:  
 I've got you. Well, they wouldn't. I mean, such flight would be impossible for any conventional craft, obviously.
 
-[02:52:06] Caller 37:  
+[02:52:06] Caller 38:  
 Right, and I'm just wondering: have you yourself heard of any sort of a sighting like this, or if anybody out there has?
 
 [02:52:13] Art Bell:  
 All right. Well, we'll throw it to the audience. I certainly haven't, and if I did, I would certainly imagine that I had seen something not of this earth. East of the Rockies, you're on the air. Hi.
 
-[02:52:24] Caller 38:  
+[02:52:24] Caller 39:  
 Hi.
 
 [02:52:25] Art Bell:  
 Extinguish your radio, please.
 
-[02:52:27] Caller 38:  
+[02:52:27] Caller 39:  
 It is extinguished.
 
 [02:52:28] Art Bell:  
 All right.
 
-[02:52:29] Caller 38:  
+[02:52:29] Caller 39:  
 Okay, Art. I'm calling to see if I can get some help from a cat expert in interpreting what my cat is is up to.
 
 [02:52:41] Art Bell:  
 I will try.
 
-[02:52:42] Caller 38:  
+[02:52:42] Caller 39:  
 Okay. What he does is he grabs this furry toy mouse that I got him, and he runs through the place and he makes this sound like the world is is is coming to an end.
 
 [02:53:00] Art Bell:  
 Mm-hmm.
 
-[02:53:00] Caller 38:  
+[02:53:00] Caller 39:  
 Completely alarming, but at the same time, kind of hey, I've got something.
 
 [02:53:06] Art Bell:  
 Does he sometimes throw it into the air?
 
-[02:53:11] Caller 38:  
+[02:53:11] Caller 39:  
 He jumps into bed with the mouse where I'm trying to go to sleep,
 
 [02:53:16] Art Bell:  
 Yes,
 
-[02:53:17] Caller 38:  
+[02:53:17] Caller 39:  
 And he's making these really loud noises from his belly.
 
 [02:53:21] Art Bell:  
 Mm-hmm. And this is a cat enjoyment. Do not stop your cat from enjoying this, even though these are deep, guttural, strange sounds that may worry you. Do not stop your cat from doing it. This is pure cat enjoyment.
 
-[02:53:39] Caller 38:  
+[02:53:39] Caller 39:  
 Oh, it's just play. There's nothing to interpret.
 
 [02:53:41] Art Bell:  
 Right. This cat is enjoying himself. He is imagining in his little cat brain that he has a mouse. It is his mouse, and he's thinking all kinds of things about it. He's imagining that it's wiggling, and all that sort of thing. So don't worry about your cat. Your cat is totally normal.
 
-[02:54:01] Caller 38:  
+[02:54:01] Caller 39:  
 Oh, I was just worried about. I couldn't understand what he's trying to tell me.
 
 [02:54:04] Art Bell:  
 He's not trying to. Well, he's really not trying to tell you anything. Now, of course, he brings it to you because your cat loves you, and he's trying to share his joy at having this wiggling mouse in his grasp. He's trying to share that with you.
 
-[02:54:21] Caller 38:  
+[02:54:21] Caller 39:  
 Okay.
 
 [02:54:22] Art Bell:  
 So these guttural noises that your cat makes-they're just a pure cat joy. Listen, the program is over, and so you, dear lady, are going to get the honors. You know.
 
-[02:54:35] Caller 38:  
+[02:54:35] Caller 39:  
 Okay.
 
 [02:54:36] Art Bell:  
 So. Do it.
 
-[02:54:38] Caller 38:  
+[02:54:38] Caller 39:  
 All through the universe, from east to west, from north to south. Good night, y'all.
 
 [02:54:44] Art Bell:  

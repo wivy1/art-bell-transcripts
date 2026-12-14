@@ -1324,7 +1324,7 @@ Yes, and he mentioned that he couldn't set off his antimatter, whatever, to get 
 [02:07:28] Art Bell:  
 That's correct. In other words, some sort of hyperdrive, whatever you want to call it.
 
-[02:07:33] Caller 12:  
+[02:07:33] Caller 11:  
 Yeah, whatever. So I was wondering if perhaps the meteor crater that we have is in fact a blastoff site. See, aren't I imaginative?
 
 [02:07:45] Art Bell:  
