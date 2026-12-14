@@ -4273,10 +4273,10 @@ Are you serious?
 Yeah.
 
 [02:58:11] Caller 63 (Chris):  
-I'm
+I'm so sad.
 
-[02:58:11] Art Bell:  
-So sad. I love quarter pounders. I have been hooked on quarter pounders for years. Without cheese.
+[02:58:12] Art Bell:  
+I love quarter pounders. I have been hooked on quarter pounders for years. Without cheese.
 
 [02:58:18] Caller 63 (Chris):  
 Well, I'm sad for you.
@@ -4314,11 +4314,14 @@ Well, I just think that that people are getting depressed because they're not ge
 [02:59:09] Art Bell:  
 Well, what should they be getting that they're not?
 
-[02:59:12] Art Bell:  
-Well, in the old days, people used to garden and they used to get outside and get their hands in the soil. We have a garden here. And we have our own garden. We grow our own veggies here. Good
+[02:59:12] Caller 63 (Chris):  
+Well, in the old days, people used to garden and they used to get outside and get their hands in the soil.
+
+[02:59:18] Art Bell:  
+We have a garden here. And we have our own garden. We grow our own veggies here.
 
 [02:59:24] Caller 63 (Chris):  
-For you. Are you depressed?
+Good for you. Are you depressed?
 
 [02:59:26] Art Bell:  
 I beg your pardon.
@@ -4332,17 +4335,14 @@ Some days.
 [02:59:29] Caller 63 (Chris):  
 I'm talking about people who are really depressed and they're turning towards drugs to find the answer.
 
-[02:59:37] Art Bell:  
-You
-
-[02:59:38] Caller 63 (Chris):  
-Know, because there there's so much missing from their lives. We
+[02:59:37] Caller 63 (Chris):  
+You know, because there there's so much missing from their lives.
 
 [02:59:42] Art Bell:  
-Grow mostly artichokes here. I love artichokes. Oh, I
+We grow mostly artichokes here. I love artichokes.
 
 [02:59:45] Caller 63 (Chris):  
-Love artichokes.
+Oh, I love artichokes.
 
 [02:59:46] Art Bell:  
 Grow artichokes.

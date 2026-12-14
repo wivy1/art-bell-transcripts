@@ -3252,10 +3252,10 @@ It was in regards to my personal following of the chupacabra story in San Antoni
 You know what? I don't remember it, JJ, and I should have remembered it. It, yeah, you know, something in in pencil should fax, but it's not the greatest way to do it.
 
 [03:01:22] Caller 29 (JJ):  
-Really? Okay.
+Really? Okay. Well, I might refax it to you.
 
-[03:01:22] Art Bell:  
-Well, I might refax it to you. Get a get a thin, you know, like magic marker type thing. Uh huh. That'll stand out much better if you've got to do it that way.
+[03:01:24] Art Bell:  
+Get a get a thin, you know, like magic marker type thing. Uh huh. That'll stand out much better if you've got to do it that way.
 
 [03:01:32] Caller 29 (JJ):  
 Okay. I have. I've got what I basically faxed right here, but I. I would much rather send it to you, and if you find it interesting enough, go to go ahead and read on the air. But I've got one other. One other thing.

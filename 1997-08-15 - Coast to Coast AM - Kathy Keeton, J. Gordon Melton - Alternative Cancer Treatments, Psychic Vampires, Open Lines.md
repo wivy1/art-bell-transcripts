@@ -2303,7 +2303,7 @@ Just don't know. But I will ask the next vampire I get.
 All right. Thank you, Mister Bell.
 
 [01:50:26] Art Bell:  
-Thank you, and safe vampirism to you if that is the road you decide to travel. East of the Rockies,. You're on the air.
+Thank you, and safe vampirism to you if that is the road you decide to travel. East of the Rockies. You're on the air.
 
 [01:50:35] Caller 16:  
 Hi. Yes. Calling from New Orleans.
