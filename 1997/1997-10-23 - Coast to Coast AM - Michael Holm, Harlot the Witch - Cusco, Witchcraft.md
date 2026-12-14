@@ -242,7 +242,7 @@ Okay. Michael, one of the things that every time I hear your music, it's almost 
 Oh, that's interesting. Have you done any work with television, Michael, providing backgrounds for things like children shows and that sort of thing?
 
 [00:32:22] Michael Holm:  
-Not so far for children shows, but for a big natural series in Germany. It was called Seemann 2000. It was 13 episodes, 45 minutes long, about nature, changing of nature to worse or to better, and that was a very exciting project. Never, never up to now, anybody offered me a children's project, but I could imagine that it's a lot of fun to work for children, to write music for children, along with a cartoon or a children's movie.
+Not so far for children shows, but for a big natural series in Germany. It was called Sielmann 2000. It was 13 episodes, 45 minutes long, about nature, changing of nature to worse or to better, and that was a very exciting project. Never, never up to now, anybody offered me a children's project, but I could imagine that it's a lot of fun to work for children, to write music for children, along with a cartoon or a children's movie.
 
 [00:33:06] Art Bell:  
 She also asked if you're the kind of person who gets up and watches the sunrise in the morning.
