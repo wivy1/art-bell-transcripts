@@ -702,7 +702,7 @@ Sure. So you can really see that this is distorted, and what what what's remarka
 [00:57:52] Art Bell:  
 All right, hold it right there, Richard. We'll be right back to you, my guest, of course, Richard C. Hoagland, and he'll be right back, and so will I.
 
-[00:58:08] Unknown Speaker 2:  
+[00:58:08] Unknown Speaker 1:  
 This is CBC.
 
 [00:58:42] Ross Mitchell:  
@@ -764,7 +764,7 @@ All right, my friend.
 [01:01:35] Richard C. Hoagland:  
 I believe in giving people what they what they pay for.
 
-[01:01:38] Unknown Speaker 3:  
+[01:01:38] Unknown Speaker 2:  
 Yes.
 
 [01:01:39] Art Bell:  
@@ -779,7 +779,7 @@ And so the gene pool is purified.
 [01:02:35] Richard C. Hoagland:  
 That's right. Now, what happens in school is that instead of continuing this abstraction process where we learn to generalize about the world, where we learn to realize that parallel vertical structures don't normally occur on alien landscapes without trees. All right,
 
-[01:02:53] Unknown Speaker 4:  
+[01:02:53] Unknown Speaker 3:  
 Right.
 
 [01:02:53] Richard C. Hoagland:  
@@ -1647,7 +1647,7 @@ That's what the conventional NASA explanation was that there was venting, but he
 [01:49:03] Art Bell:  
 Yeah, I would say that that would be quite a supposition that there would be anything left at all to be
 
-[01:49:09] Unknown Speaker 5:  
+[01:49:09] Unknown Speaker 4:  
 Right.
 
 [01:49:10] Richard C. Hoagland:  
@@ -2027,7 +2027,7 @@ Well, the odds of a random group being able to fire ballistic missiles is small.
 [02:13:53] Art Bell:  
 Ah,
 
-[02:13:54] Unknown Speaker 6:  
+[02:13:54] Unknown Speaker 5:  
 Ah. All
 
 [02:13:55] Richard C. Hoagland:  
@@ -2145,7 +2145,7 @@ Okay, just just just just just bear with me, just very quickly. Very quickly. Ot
 [02:25:00] Art Bell:  
 Ahead,
 
-[02:25:00] Unknown Speaker 8:  
+[02:25:00] Unknown Speaker 6:  
 Go
 
 [02:25:00] Richard C. Hoagland:  
@@ -2339,7 +2339,7 @@ Okay.
 [02:34:15] Art Bell:  
 We'll take the sun up a little further on the east coast. Stay right where you are. You're listening to the CBC Radio Network, the American CBC Radio Network. We'll be right back.
 
-[02:35:04] Unknown Speaker 9:  
+[02:35:04] Unknown Speaker 7:  
 Come on, wake up out there! Don't touch that dial. Art Bell is taking
 
 [02:35:15] Ross Mitchell:  
@@ -2492,7 +2492,7 @@ No, no kidding.
 [02:41:36] Caller 8 (Paul):  
 No, and I guest starred in the title role of a Ray Bradbury theater episode entitled, appropriately enough, The Martian.
 
-[02:41:43] Unknown Speaker 10:  
+[02:41:43] Unknown Speaker 8:  
 Marvelous.
 
 [02:41:44] Caller 8 (Paul):  

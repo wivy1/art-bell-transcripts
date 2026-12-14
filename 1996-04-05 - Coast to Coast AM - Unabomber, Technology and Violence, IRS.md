@@ -519,7 +519,7 @@ Oh yeah.
 [00:49:28] Caller 9:  
 Any time you move a cat from one strange location to another,
 
-[00:49:33] Unknown Speaker 2:  
+[00:49:33] Unknown Speaker 1:  
 Huh?
 
 [00:49:36] Caller 9:  
@@ -918,13 +918,13 @@ Well, no. I
 [01:10:24] Art Bell:  
 Mean. All baloney.
 
-[01:10:25] Unknown Speaker 4:  
+[01:10:25] Unknown Speaker 2:  
 Well,
 
 [01:10:25] Art Bell:  
 Wait a minute. You've got free will. Come on. Oh no,
 
-[01:10:28] Unknown Speaker 5:  
+[01:10:28] Unknown Speaker 3:  
 No,
 
 [01:10:28] Caller 15 (Todd):  
@@ -1079,7 +1079,7 @@ How you doing?
 [01:17:19] Art Bell:  
 I'm doing.
 
-[01:17:20] Unknown Speaker 6:  
+[01:17:20] Unknown Speaker 4:  
 Oh,
 
 [01:17:20] Caller 19 (Ann):  
@@ -1294,7 +1294,7 @@ Yeah, but it still doesn't make it right. No, he was under investigation for a l
 [01:32:49] Art Bell:  
 No, it's true. I know,
 
-[01:32:50] Unknown Speaker 7:  
+[01:32:50] Unknown Speaker 5:  
 So
 
 [01:32:51] Caller 22 (Russ):  
@@ -1633,7 +1633,7 @@ Hi, Art. Tim from Ewa Beach.
 [01:53:52] Art Bell:  
 Hi, Jim Ewa Beach, Hawaii. Yes, sir.
 
-[01:53:55] Unknown Speaker 8:  
+[01:53:55] Unknown Speaker 6:  
 Yeah,
 
 [01:53:55] Caller 28 (Tim):  
@@ -1842,7 +1842,7 @@ Oh yeah.
 [01:58:56] Art Bell:  
 However, maybe a month from now we will all begin smiling at each other and wearing flowers in our hair. Then we'll know.
 
-[01:59:04] Unknown Speaker 9:  
+[01:59:04] Unknown Speaker 7:  
 Okay. Oh,
 
 [01:59:05] Caller 30 (Mario):  
@@ -1920,7 +1920,7 @@ Okay.
 [02:02:00] Caller 31:  
 And I wanted to say one more thing to my friends in the background listening. Why don't you say hello to Phil and
 
-[02:02:12] Unknown Speaker 11:  
+[02:02:12] Unknown Speaker 8:  
 Phil and? Hello. That's
 
 [02:02:13] Art Bell:  
@@ -2004,7 +2004,7 @@ Yes.
 [02:10:32] Caller 33:  
 Now I was going to say, if if you could specifically isolate the gene for violence, I mean, what would be so wrong with that? I mean, human society not having violence-what would be so bad about that? I mean, what's so wrong with?
 
-[02:10:44] Unknown Speaker 13:  
+[02:10:44] Unknown Speaker 9:  
 Well,
 
 [02:10:45] Art Bell:  
@@ -2187,7 +2187,7 @@ No, I. Well, the only thing I've seen was some special, and I bought a video cal
 [02:21:09] Art Bell:  
 Oh well, that's this. No, that's a totally separate affair.
 
-[02:21:13] Unknown Speaker 14:  
+[02:21:13] Unknown Speaker 10:  
 Oh
 
 [02:21:14] Art Bell:  
@@ -2451,7 +2451,7 @@ Really?
 [02:35:00] Art Bell:  
 Oh yeah, I have a linear amplifier here with a pair of three five. What is it? Three five hundred s. I think.
 
-[02:35:09] Unknown Speaker 15:  
+[02:35:09] Unknown Speaker 11:  
 Right,
 
 [02:35:09] Caller 43 (Brian):  
@@ -2577,7 +2577,7 @@ I do. Yes.
 [02:40:07] Caller 44:  
 Yes, you have invited to your show an enemy of the white people, Louis Farrakhan. You are willing to invite a communist, an anti-white scum, Morris Dees. You espouse the philosophy of racial egalitarianism. You are for race mixing
 
-[02:40:22] Unknown Speaker 16:  
+[02:40:22] Unknown Speaker 12:  
 And.
 
 [02:40:22] Art Bell:  
@@ -2673,7 +2673,7 @@ Well, hello. Hi. This must be Art.
 [02:42:22] Art Bell:  
 It must be.
 
-[02:42:24] Unknown Speaker 17:  
+[02:42:24] Unknown Speaker 13:  
 Ah,
 
 [02:42:25] Caller 45 (Marilyn):  
@@ -2706,7 +2706,7 @@ We already have that ability.
 [02:42:44] Art Bell:  
 Pulling them like a bad tooth.
 
-[02:42:46] Unknown Speaker 18:  
+[02:42:46] Unknown Speaker 14:  
 Well,
 
 [02:42:48] Caller 45 (Marilyn):  

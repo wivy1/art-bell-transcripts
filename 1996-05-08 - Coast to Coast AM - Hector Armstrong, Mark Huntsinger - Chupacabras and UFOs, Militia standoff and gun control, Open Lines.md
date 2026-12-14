@@ -862,7 +862,7 @@ Say I am. Yes.
 [01:09:57] Shadow:  
 Yeah. Have you heard of Ray Charles Ferrell?
 
-[01:09:59] Unknown Speaker 9:  
+[01:09:59] Unknown Speaker 2:  
 Yeah,
 
 [01:10:00] Art Bell:  
@@ -1249,7 +1249,7 @@ Listen, dear, I've got a break coming up. Can you hold?
 [01:23:43] Caller 8:  
 Sure.
 
-[01:23:43] Unknown Speaker 13:  
+[01:23:43] Unknown Speaker 3:  
 Yeah.
 
 [01:23:44] Art Bell:  
@@ -1486,7 +1486,7 @@ I'm telling you, this is dangerous.
 [01:40:04] DJ:  
 This is very dangerous, Art. It scares me. It really does. But I have to take a position, you know, myself that says I'm not going to get too excited about anything until they come to my front door, kick it down, and come inside and you know hurt me or my family or take things away from us. But
 
-[01:40:25] Unknown Speaker 16:  
+[01:40:25] Unknown Speaker 4:  
 Well,
 
 [01:40:25] Art Bell:  
@@ -1582,7 +1582,7 @@ Sir, may I speak to you off the air?
 [01:44:39] Art Bell:  
 Yeah, hold on.
 
-[01:45:37] Unknown Speaker 17:  
+[01:45:37] Unknown Speaker 5:  
 Armstrong;
 
 [01:46:40] Art Bell:  
@@ -1795,7 +1795,7 @@ Lies. The typical response from an extremist like yourself, is this? I can't cal
 [01:51:05] Caller 9 (Jay):  
 On one issue, sir.
 
-[01:51:06] Unknown Speaker 21:  
+[01:51:06] Unknown Speaker 6:  
 No,
 
 [01:51:06] Charlie:  
@@ -1822,7 +1822,7 @@ What the hell does?
 [01:51:38] Caller 9 (Jay):  
 No, no, no. I want you to answer my questions, sir.
 
-[01:51:42] Unknown Speaker 22:  
+[01:51:42] Unknown Speaker 7:  
 What
 
 [01:51:42] Charlie:  
@@ -2044,7 +2044,7 @@ Innocent people, I've already told you
 [01:56:44] Charlie:  
 How I believe. Common sense tells me, when you kill innocent people, you are a criminal. Period.
 
-[01:56:49] Unknown Speaker 25:  
+[01:56:49] Unknown Speaker 8:  
 Period.
 
 [01:56:50] Caller 9 (Jay):  
@@ -2359,7 +2359,7 @@ But but I guess finally, you know, when you form these groups, there's a certain
 [02:15:19] Gary:  
 Right. Well, and you know when you listen, and it sickens me to have to agree with Charlie, but I totally agreed with Charlie when you listen to their reasoning, and then when you try to hit him up on any solid issue to try to get him to answer, all he did, all he did, was sit there and yell back at Charlie. Yeah, I know. You know, and I don't know. Even the lady that you had on last night that debated on this issue.
 
-[02:15:44] Unknown Speaker 36:  
+[02:15:44] Unknown Speaker 9:  
 Yes.
 
 [02:15:44] Gary:  
@@ -2812,7 +2812,7 @@ Yeah. Media. ABC, CBS, CNN, NBC. Media.
 [02:44:46] Slick Willie:  
 Mmm.
 
-[02:44:47] Unknown Speaker 39:  
+[02:44:47] Unknown Speaker 10:  
 Mmm.
 
 [02:44:47] Art Bell:  

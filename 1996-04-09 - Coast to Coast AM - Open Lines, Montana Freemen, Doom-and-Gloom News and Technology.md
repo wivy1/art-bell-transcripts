@@ -60,7 +60,7 @@ Yeah.
 [00:23:22] Art Bell:  
 So maybe life is... Maybe we're some sort of intergalactic video game, and we're all just little pieces running around.
 
-[00:23:30] Unknown Speaker 2:  
+[00:23:30] Unknown Speaker 1:  
 No.
 
 [00:23:32] Art Bell:  
@@ -2232,7 +2232,7 @@ Well, I'll tell you. we were we got up this morning and had coffee and heard the
 [02:18:56] Art Bell:  
 Just a test. Well, a test.
 
-[02:18:58] Unknown Speaker 8:  
+[02:18:58] Unknown Speaker 2:  
 Yes.
 
 [02:18:59] Art Bell:  

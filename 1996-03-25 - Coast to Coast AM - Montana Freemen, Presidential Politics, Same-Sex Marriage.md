@@ -771,7 +771,7 @@ Desire. I've been waiting for the day, and I'm excited about these new happening
 [01:18:17] Art Bell:  
 I can imagine. Right. Hold on, Ryan. Hold on. Let's see who else we've got here. Your first name, please.
 
-[01:18:22] Unknown Speaker 4:  
+[01:18:22] Unknown Speaker 3:  
 Is
 
 [01:18:23] Art Bell:  
@@ -1193,7 +1193,7 @@ All right.
 [01:32:31] Caller 18 (Alice):  
 But okay, now let's let's look at this planet as a whole, the whole planet itself.
 
-[01:32:37] Unknown Speaker 13:  
+[01:32:37] Unknown Speaker 4:  
 Right.
 
 [01:32:38] Caller 18 (Alice):  
@@ -1357,7 +1357,7 @@ Yes, you are. Yes, you are. But that's okay.
 [01:40:43] Caller 18 (Alice):  
 You can't be.
 
-[01:40:44] Unknown Speaker 16:  
+[01:40:44] Unknown Speaker 5:  
 I'm
 
 [01:40:44] Caller 17 (Anson):  
@@ -1423,7 +1423,7 @@ I guess because we're just a small town. Oh, small towns don't have gay people. 
 [01:42:10] Caller 17 (Anson):  
 Right, but you wouldn't want you wouldn't if somebody said, " Okay, we're going to vote to see if it's okay for these people to get married." You'd say, " No, it's against God's law," and I'm going to vote for no.
 
-[01:42:19] Unknown Speaker 18:  
+[01:42:19] Unknown Speaker 6:  
 No,
 
 [01:42:19] Caller 18 (Alice):  
@@ -1935,7 +1935,7 @@ No, no, no. It isn't just a religious issue. There are a whole litany of financi
 [02:05:58] Art Bell:  
 You know, there absolutely are, and most of those arguments would be on their side.
 
-[02:06:01] Unknown Speaker 21:  
+[02:06:01] Unknown Speaker 7:  
 Oh
 
 [02:06:02] Caller 23 (Mitch):  
@@ -2248,7 +2248,7 @@ Yeah, yeah,
 [02:19:22] Caller 27 (Chuck):  
 Yeah, yeah, yeah. But what about them? God creating the earth.
 
-[02:19:25] Unknown Speaker 26:  
+[02:19:25] Unknown Speaker 8:  
 Then
 
 [02:19:25] Art Bell:  

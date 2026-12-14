@@ -1585,19 +1585,19 @@ Yeah. huh. Yep, I've heard somebody sent me a tape of some of his talks.
 [01:36:03] Art Bell:  
 So he's got the new enterprise mission that claims to be going where someone has gone before.
 
-[01:36:08] Unknown Speaker 10:  
+[01:36:08] Unknown Speaker 4:  
 Mm-hmm.
 
 [01:36:09] Art Bell:  
 Thinks they went, but thinks there's ancient civilizations represented by giant glass domes on the moon.
 
-[01:36:15] Unknown Speaker 11:  
+[01:36:15] Unknown Speaker 5:  
 Right.
 
 [01:36:15] Art Bell:  
 Then I had Edgar Mitchell on. He said that's so much green cheese and baloney.
 
-[01:36:19] Unknown Speaker 11:  
+[01:36:19] Unknown Speaker 5:  
 Right.
 
 [01:36:19] Art Bell:  
@@ -2613,7 +2613,7 @@ Sure. Okay. When I transfer the heat energy, I'm going to try that experiment. W
 [02:11:29] Wayne Green:  
 Well, you want to build a little something a little bit larger than a glass on the table for that.
 
-[02:11:33] Unknown Speaker 19:  
+[02:11:33] Unknown Speaker 6:  
 Right.
 
 [02:11:35] Caller 10:  
@@ -3422,7 +3422,7 @@ Three.
 [02:39:37] Art Bell:  
 Send as many pages as you want.
 
-[02:39:39] Unknown Speaker 24:  
+[02:39:39] Unknown Speaker 7:  
 Ah.
 
 [02:39:40] Wayne Green:  
@@ -3860,7 +3860,7 @@ That
 [02:57:22] Caller 31 (Val):  
 Tricks the brain. Now, is that has that that that has been approved by FDA? That's
 
-[02:57:28] Unknown Speaker 27:  
+[02:57:28] Unknown Speaker 8:  
 Right.
 
 [02:57:28] Art Bell:  
@@ -4343,5 +4343,5 @@ Good night, America, from Kansas City, KCMO, and Art Bell.
 [03:20:48] Art Bell:  
 All right. Good night, America, from the High Desert. See you Sunday on Dreamland, Monday night, Tuesday morning. Back with the regular show. Good night.
 
-[03:20:59] Unknown Speaker 35:  
+[03:20:59] Unknown Speaker 9:  
 I'm gonna make you mine.

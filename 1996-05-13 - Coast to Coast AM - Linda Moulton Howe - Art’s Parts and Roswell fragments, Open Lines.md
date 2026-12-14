@@ -1180,7 +1180,7 @@ On that and on what we're calling the little vent were granules that were differ
 [01:36:39] Art Bell:  
 Yes.
 
-[01:36:39] Unknown Speaker 30:  
+[01:36:39] Unknown Speaker 1:  
 Yes.
 
 [01:36:39] Linda Moulton Howe:  
@@ -2040,10 +2040,10 @@ Right. Right, right. But I'm just saying in regards to this contract with Americ
 [02:21:31] Art Bell:  
 Well, if Bill Clinton can claim a mandate, then the Republicans in the elections of ninety four can claim and did claim, rightfully so, a mandate. Just because an election is swung with less than half of the vote doesn't mean there's no mandate. The number of House and Senate seats that were gained could be argued to be a mandate. All right, we're going to break here at the bottom of the hour. Don't forget tomorrow night at 1:00 a.m. Pacific time, 4:00 a.m. Eastern time, the Hoagland-Mitchell debate. That should be something.
 
-[02:22:16] Unknown Speaker 50:  
+[02:22:16] Unknown Speaker 2:  
 The world was on fire,
 
-[02:22:28] Unknown Speaker 51:  
+[02:22:28] Unknown Speaker 3:  
 And no one can save me
 
 [02:22:50] Art Bell:  

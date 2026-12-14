@@ -259,7 +259,7 @@ Yeah, I've been doing that for many years. I
 [00:36:18] Caller 5 (Mike):  
 Have. I have never reached the point where I could say yes, I believe. So I'm waiting. I don't discourage anybody who has faith from continuing on.
 
-[00:36:29] Unknown Speaker 7:  
+[00:36:29] Unknown Speaker 2:  
 Huh.
 
 [00:36:30] Caller 5 (Mike):  
@@ -520,7 +520,7 @@ Okay, and
 [00:52:19] Caller 8 (Lyle):  
 I I think that's wrong. And I when I feel that way, I think what what a jerk.
 
-[00:52:23] Unknown Speaker 10:  
+[00:52:23] Unknown Speaker 3:  
 Yeah.
 
 [00:52:24] Caller 8 (Lyle):  
@@ -757,7 +757,7 @@ Yes,
 [01:10:47] Caller 11 (Craig):  
 But but it brought him back down to earth.
 
-[01:10:49] Unknown Speaker 12:  
+[01:10:49] Unknown Speaker 4:  
 Something
 
 [01:10:51] Art Bell:  
@@ -901,7 +901,7 @@ Yes, sir. Yes, sir.
 [01:21:27] Caller 14 (Brett):  
 Yeah, I wanted to make a few comments about people that are so down on technology. Okay.
 
-[01:21:31] Unknown Speaker 14:  
+[01:21:31] Unknown Speaker 5:  
 Half
 
 [01:21:32] Caller 14 (Brett):  
@@ -949,10 +949,10 @@ I know. All right, I've got to run, sir. Thank you very much for the call. More 
 [01:23:10] Ross Mitchell:  
 Together,
 
-[01:23:19] Unknown Speaker 16:  
+[01:23:19] Unknown Speaker 6:  
 Together,
 
-[01:23:58] Unknown Speaker 17:  
+[01:23:58] Unknown Speaker 7:  
 Don't give up the struggle. Together, together, don't give up
 
 [01:24:56] Art Bell:  
@@ -1113,7 +1113,7 @@ Wanted to tell you that the last two news broadcasts on the radio-that's ABC Rad
 [01:40:44] Art Bell:  
 Yes.
 
-[01:40:45] Unknown Speaker 23:  
+[01:40:45] Unknown Speaker 8:  
 Yes.
 
 [01:40:45] Caller 18:  
@@ -1170,7 +1170,7 @@ The other night there was a stories of the CHP where a couple Caucasians were ru
 [01:44:31] Art Bell:  
 Yeah, of course, sir. Somebody sent me a fax yesterday that said, "Hey, Art, just for the mental exercise of it, imagine for a second that a bunch of white guys get in a beat-up old pickup truck, crash through the Mexican border at Tijuana, and proceed to throw things at the Mexican police that would then be chasing them, sideswiping Mexican cars, and so forth. What do you think would happen to them when the policeier caught them?" We will be right back.
 
-[01:45:57] Unknown Speaker 24:  
+[01:45:57] Unknown Speaker 9:  
 There are times that you feel you're part of the scenery.
 
 [01:46:58] Art Bell:  

@@ -36,7 +36,7 @@ I am looking at the Capitol Dome of the United States Capitol, in the in the cen
 [00:05:13] Art Bell:  
 Wow.
 
-[00:05:14] Unknown Speaker 2:  
+[00:05:14] Unknown Speaker 1:  
 We
 
 [00:05:14] Richard C. Hoagland:  
@@ -225,7 +225,7 @@ Back now to Richard C. Hoagland and Ken Johnston. Ken, you were you were in the 
 [00:23:13] Ken Johnston:  
 Well, I was just explaining you about whether or not I think you asked us whether we had seen any unusual features in the pictures.
 
-[00:23:20] Unknown Speaker 2:  
+[00:23:20] Unknown Speaker 1:  
 Right,
 
 [00:23:20] Ken Johnston:  
@@ -282,7 +282,7 @@ Case,
 [00:28:13] Richard C. Hoagland:  
 He is from Missouri.
 
-[00:28:15] Unknown Speaker 3:  
+[00:28:15] Unknown Speaker 2:  
 Well,
 
 [00:28:15] Art Bell:  
@@ -396,7 +396,7 @@ They would be the copies right off the first generation positive transparencies 
 [00:35:41] Richard C. Hoagland:  
 Now, see, this is a very important piece of information. When when when NASA sent the Apollo crews to the moon, for some reason, and we have our suspicions, but we don't have a memo describing why, there wasn't any negative film sent. In other words, they didn't send a a roll of film that, when you bring it back and develop it, you get a negative from which you can make a paper print.
 
-[00:36:04] Unknown Speaker 2:  
+[00:36:04] Unknown Speaker 1:  
 Right.
 
 [00:36:05] Richard C. Hoagland:  
@@ -408,7 +408,7 @@ Going to interject here.
 [00:36:44] Art Bell:  
 Sure,
 
-[00:36:45] Unknown Speaker 2:  
+[00:36:45] Unknown Speaker 1:  
 That
 
 [00:36:46] Ken Johnston:  
@@ -426,7 +426,7 @@ And what what is your more recent explanation?
 [00:37:21] Ken Johnston:  
 I'm going to let Richard
 
-[00:37:22] Unknown Speaker 4:  
+[00:37:22] Unknown Speaker 3:  
 Answer
 
 [00:37:22] Ken Johnston:  
@@ -438,7 +438,7 @@ Richard.
 [00:37:23] Richard C. Hoagland:  
 Well, if you take a a reversal film and you expose it, if the if if the moon was as advertised, all right. Even if you stop the the if you open the lens wide, and you had a time exposure of let's say several seconds, the sky should still be absolutely black. A vacuum is a vacuum is a vacuum.
 
-[00:37:43] Unknown Speaker 2:  
+[00:37:43] Unknown Speaker 1:  
 There's
 
 [00:37:43] Richard C. Hoagland:  
@@ -471,7 +471,7 @@ No air to suspend. Anyway, so we put these photos under the optical scanner and 
 [00:39:22] Art Bell:  
 Sure.
 
-[00:39:22] Unknown Speaker 5:  
+[00:39:22] Unknown Speaker 4:  
 Oh,
 
 [00:39:22] Art Bell:  
@@ -501,7 +501,7 @@ We had Australian television. We had German television. I did interviews. We wer
 [00:41:13] Art Bell:  
 Well, they were
 
-[00:41:13] Unknown Speaker 6:  
+[00:41:13] Unknown Speaker 5:  
 Fair.
 
 [00:41:14] Art Bell:  
@@ -549,7 +549,7 @@ Right. As we go back to our two guests, this report of coverage by KABC Televisi
 [00:46:11] Richard C. Hoagland:  
 It's interesting about Alan Bean. We have a film that was released by NASA in 1969 called Apollo 12: Pinpoint for Science, which was the half-hour official NASA PR film on the Apollo 12
 
-[00:46:26] Unknown Speaker 2:  
+[00:46:26] Unknown Speaker 1:  
 Mission.
 
 [00:46:27] Richard C. Hoagland:  
@@ -627,7 +627,7 @@ Could it be?
 [00:52:41] Richard C. Hoagland:  
 No, and I'll tell you why, because we have photographs of the astronauts with those gold over visors raised up, looking at the moon directly with the unaided eye through the plastic visor. Right. Those were used when looking
 
-[00:52:53] Unknown Speaker 7:  
+[00:52:53] Unknown Speaker 6:  
 Directly
 
 [00:52:54] Ken Johnston:  
@@ -669,13 +669,13 @@ Right and you you could actually see some of these right there in fact that my w
 [00:54:17] Richard C. Hoagland:  
 There's something else all right
 
-[00:54:18] Unknown Speaker 8:  
+[00:54:18] Unknown Speaker 7:  
 Yes
 
 [00:54:20] Richard C. Hoagland:  
 Yes two years ago when Alan Bean and it's interesting that Alan Bean has has been picked you know obviously he's been picked because we cited him at the press conference this morning is one of the guys that we've got photographs up standing in front of these things we also have the lunar module parked right in front of one of these step tiered buttresses which is identical to the same kind of buttressing we see on the Apollo 14 data 122 miles away but at a greater distance. In other words, we got convergent data on two different data sets: the NASA film and the prints that Ken, you know, put away in the archive. And they're two different sources, and they're showing us the same stuff. That's called science. But let me get back to Bean. All right?
 
-[00:54:59] Unknown Speaker 9:  
+[00:54:59] Unknown Speaker 8:  
 Sure.
 
 [00:55:00] Richard C. Hoagland:  
@@ -729,7 +729,7 @@ Yeah, you may. Sure.
 [00:58:25] Ken Johnston:  
 Okay. The same thing is that we discussed how to present this this material, and because it's kind of a progressive process because when you first look at it you say oh well that's the moon I mean we've been looking at the moon for thousands of years
 
-[00:58:37] Unknown Speaker 2:  
+[00:58:37] Unknown Speaker 1:  
 Yes
 
 [00:58:38] Ken Johnston:  
@@ -822,7 +822,7 @@ Yeah.
 [01:02:06] Art Bell:  
 Well, I mean, will there be? Will there also be some sort of, if nothing else, condensed transcript?
 
-[01:02:13] Unknown Speaker 2:  
+[01:02:13] Unknown Speaker 1:  
 Yes.
 
 [01:02:14] Art Bell:  
@@ -858,7 +858,7 @@ Very good. I'm surprised you got it that quick. Susan was very good.
 [01:07:09] Art Bell:  
 The
 
-[01:07:09] Unknown Speaker 10:  
+[01:07:09] Unknown Speaker 9:  
 Evidence
 
 [01:07:10] Richard C. Hoagland:  
@@ -963,7 +963,7 @@ Will come forward
 [01:15:01] Richard C. Hoagland:  
 And do the same thing. All right, I want to make an announcement. We we announced at the Press Club that we have changed the name of the Mars Mission to the Enterprise Mission.
 
-[01:15:09] Unknown Speaker 4:  
+[01:15:09] Unknown Speaker 3:  
 All right.
 
 [01:15:10] Richard C. Hoagland:  
@@ -1005,7 +1005,7 @@ Matter of fact, he did, yes.
 [01:16:45] Richard C. Hoagland:  
 And I tried to get from C-SPAN. You know, C-SPAN is becoming my pain in the, you know what?
 
-[01:16:50] Unknown Speaker 2:  
+[01:16:50] Unknown Speaker 1:  
 We
 
 [01:16:50] Richard C. Hoagland:  
@@ -1017,7 +1017,7 @@ Indeed. Well, I think NASA feels a pain, or not NASA, but C-SPAN feels a pain in
 [01:17:21] Richard C. Hoagland:  
 Anyway, so taking a cue from Alan Keyes, I realized that what the Star Trek community had done many years ago, when they overrode NASA's insistence on calling the first space shuttle Constitution,
 
-[01:17:34] Unknown Speaker 5:  
+[01:17:34] Unknown Speaker 4:  
 And
 
 [01:17:35] Richard C. Hoagland:  
@@ -1071,7 +1071,7 @@ And this is part of the.
 [01:20:13] Richard C. Hoagland:  
 This is part of the
 
-[01:20:13] Unknown Speaker 12:  
+[01:20:13] Unknown Speaker 10:  
 Evidence. Yes,
 
 [01:20:14] Art Bell:  

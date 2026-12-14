@@ -236,7 +236,7 @@ I said you said hello to him. That's nice.
 [00:32:29] Caller 2 (Kumi):  
 Hello, Jerry.
 
-[00:32:30] Unknown Speaker 2:  
+[00:32:30] Unknown Speaker 1:  
 Can
 
 [00:32:30] Art Bell:  
@@ -305,7 +305,7 @@ That's psychic. That's psychic.
 [00:35:23] Caller 4:  
 In the chest of you know where my clothes are. Yes, sir.
 
-[00:35:28] Unknown Speaker 4:  
+[00:35:28] Unknown Speaker 2:  
 Yes.
 
 [00:35:28] Caller 4:  
@@ -996,7 +996,7 @@ Dash four seven five
 [01:08:28] Art Bell:  
 Five.
 
-[01:08:29] Unknown Speaker 5:  
+[01:08:29] Unknown Speaker 3:  
 Okay.
 
 [01:08:29] Caller 12 (Virginia):  
@@ -2223,7 +2223,7 @@ East of the Rockies, you're on the air. Hello.
 [02:32:38] Caller 28 (Stephen):  
 Yeah, Art.
 
-[02:32:41] Unknown Speaker 7:  
+[02:32:41] Unknown Speaker 4:  
 Hello.
 
 [02:32:41] Caller 28 (Stephen):  
@@ -2232,7 +2232,7 @@ Yeah, Art.
 [02:32:42] Art Bell:  
 Hello.
 
-[02:32:42] Unknown Speaker 8:  
+[02:32:42] Unknown Speaker 5:  
 Hello.
 
 [02:32:43] Caller 28 (Stephen):  
