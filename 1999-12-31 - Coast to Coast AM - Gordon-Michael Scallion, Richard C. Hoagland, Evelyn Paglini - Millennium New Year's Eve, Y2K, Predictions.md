@@ -5304,127 +5304,127 @@ All right, here we go. The final segment and the millennium racing toward its fi
 [05:59:59] Art Bell:  
 Hi.
 
-[06:00:00] Caller 51 (Chris):  
+[06:00:00] Caller 50 (Chris):  
 Hi, the impeccable Art Bell. How are you, sir?
 
 [06:00:02] Art Bell:  
 I'm reasonably well for a guy who just blew a hundred bucks.
 
-[06:00:06] Caller 51 (Chris):  
+[06:00:06] Caller 50 (Chris):  
 Yeah, I heard about that. It's too bad. Sorry, this is Chris from Peoria, Illinois.
 
 [06:00:10] Art Bell:  
 Yes, Chris.
 
-[06:00:11] Caller 51 (Chris):  
+[06:00:11] Caller 50 (Chris):  
 A couple of different things. First, I'd like to convey a hope for the new millennium, as well as a prediction. First of all, my hope is that the people of the United States will realize that the legalization of marijuana is a necessity.
 
 [06:00:26] Art Bell:  
 Oh, I think the people of the U.S. have long now realized that. Or at least, I don't know about necessity. I'm not sure that's the right word. I well, maybe it is. Maybe it is necessary to revisit the whole question of marijuana. The trouble is, we came up with a president who, had that stupid remark that he made that blew any chance. Of I thought the first Democrat that came along would legalize marijuana, and then Clinton comes along says, " Oh, didn't inhale." Yeah,
 
-[06:00:58] Caller 51 (Chris):  
+[06:00:58] Caller 50 (Chris):  
 Yeah, I see where you're coming from. Just from a a medicinal standpoint, I believe that marijuana should should at least be legalized from that point of view. Well, of course, there have been ballots, ballot initiatives, as you know. Sure.
 
 [06:01:17] Art Bell:  
 And there probably is going to be
 
-[06:01:18] Caller 51 (Chris):  
+[06:01:18] Caller 50 (Chris):  
 More
 
 [06:01:18] Art Bell:  
 Of that. I mean, eventually it's going
 
-[06:01:20] Caller 51 (Chris):  
+[06:01:20] Caller 50 (Chris):  
 To move that way. So we just can't seem to cross the line to get it finalized. Yeah, I hear you. Yeah. as far as a prediction, this may have been mentioned earlier. I'm not I'm not positive, but in the year 2000, I believe, that the first human clone will be perfected.
 
 [06:01:36] Art Bell:  
 I don't think it's been mentioned.
 
-[06:01:38] Caller 51 (Chris):  
+[06:01:38] Caller 50 (Chris):  
 Okay.
 
 [06:01:39] Art Bell:  
 Somebody did
 
-[06:01:42] Caller 51 (Chris):  
+[06:01:42] Caller 50 (Chris):  
 Predict that for last
 
 [06:01:42] Art Bell:  
 Year, and I bonked it because
 
-[06:01:44] Caller 51 (Chris):  
+[06:01:44] Caller 50 (Chris):  
 We don't know about it. This will definitely be the year.
 
 [06:01:47] Art Bell:  
 But you're saying it'll be
 
-[06:01:48] Caller 51 (Chris):  
+[06:01:48] Caller 50 (Chris):  
 A
 
 [06:01:49] Art Bell:  
 Public matter.
 
-[06:01:52] Caller 51 (Chris):  
+[06:01:52] Caller 50 (Chris):  
 Yes, yes, it'll be in the pub in the public eye, but it the time has come for the people to actually see the benefits of cloning, also from a standpoint of of giving people extended lives from donated organs from your from your clone. Exactly. Exactly. not a lot
 
 [06:02:16] Art Bell:  
 Of people consider that to be a big benefit. I mean, you do if you need a liver, for example. Well, yes,
 
-[06:02:21] Caller 51 (Chris):  
+[06:02:21] Caller 50 (Chris):  
 Sure,
 
 [06:02:21] Art Bell:  
 Sure. But the clone is its own individual person, even though it's identical. It will have, because of environmental considerations and everything else, it'll be a a human being.
 
-[06:02:39] Caller 51 (Chris):  
+[06:02:39] Caller 50 (Chris):  
 True.
 
 [06:02:40] Art Bell:  
 As far as we
 
-[06:02:41] Caller 51 (Chris):  
+[06:02:41] Caller 50 (Chris):  
 Know, that's true.
 
 [06:02:42] Art Bell:  
 Well, yeah, ripping its organs out on on need or request,
 
-[06:02:47] Caller 51 (Chris):  
+[06:02:47] Caller 50 (Chris):  
 You know, it's not going to go over real well
 
 [06:02:48] Art Bell:  
 With that person. I
 
-[06:02:50] Caller 51 (Chris):  
+[06:02:50] Caller 50 (Chris):  
 Think the the problem that a lot of people have is they assume that the clone will automatically be enabled with a soul. And by looking at it that way, I can see where, from a vantage point of like religion, it's a touchy subject for people. But well, I
 
 [06:03:05] Art Bell:  
 Know if it was me, I'd say I have a soul. Keep your hands off my liver. True,
 
-[06:03:10] Caller 51 (Chris):  
+[06:03:10] Caller 50 (Chris):  
 True.
 
 [06:03:12] Art Bell:  
 But but I do agree with you that we are that close, and we probably will clone a human for better or for worse. We're going to clone a human. Oh, I hope so. I hope so. All right, sir. All right. Thank you. You and take care. Wildcard line, you're on the air. Hello. Hi. Hi. Turn your radio off. Very important.
 
-[06:03:38] Caller 52 (Dave):  
+[06:03:38] Caller 51 (Dave):  
 This is Dave from Kingdom of Nye.
 
 [06:03:40] Art Bell:  
 From where?
 
-[06:03:41] Caller 52 (Dave):  
+[06:03:41] Caller 51 (Dave):  
 The Kingdom of Nye.
 
 [06:03:43] Art Bell:  
 Oh, the here in Pahrump?
 
-[06:03:44] Caller 52 (Dave):  
+[06:03:44] Caller 51 (Dave):  
 Yeah, got you got you again.
 
 [06:03:46] Art Bell:  
 No kidding. Uh, welcome. Proceed.
 
-[06:03:52] Caller 52 (Dave):  
+[06:03:52] Caller 51 (Dave):  
 I predict for the population of Pahrump to increase thirty thousand more.
 
 [06:04:00] Art Bell:  
@@ -5436,13 +5436,13 @@ Yeah.
 [06:04:21] Art Bell:  
 You could be right. Yeah, looks like it's going that way. Me? You know what I want? Where the hell is our Walmart? If we had a Walmart out here, life would be complete. It's supposed to be on its way a couple of times. I know, I know. I've heard all the rumors, but I don't see any ground moving around for a Walmart yet. I think that's where the population, when it comes in, that's what'll come with it. I appreciate your call, sir. Thank you, thank you. Oh, by the way, that's number seventy-four. Okay, and maybe we can get that pizza punch. Marketed for next year. We'll see what we can do. Okay. All right. Take care. East of the Rockies, you're on the air. Hi. Ooh. Now that did not sound good at all. What the hell was that? West of the Rockies, you're on the air.
 
-[06:05:18] Caller 53 (Barney):  
+[06:05:18] Caller 52 (Barney):  
 Yeah, Happy New Year, Art.
 
 [06:05:19] Art Bell:  
 Same to you.
 
-[06:05:19] Caller 53 (Barney):  
+[06:05:19] Caller 52 (Barney):  
 This is Barney in balmy Downtown Fairbanks, Alaska. Yeah. I have a prediction. I believe that you and Ramona will be involved in a highly successful business venture centered around the design and marketing of a line of clothing, casual clothing.
 
 [06:05:37] Art Bell:  
@@ -5451,46 +5451,46 @@ Really? Yeah, based on the Night People theme.
 [06:05:40] Art Bell:  
 I think
 
-[06:05:41] Caller 53 (Barney):  
+[06:05:41] Caller 52 (Barney):  
 Will be very popular with the younger generation. I really just have a gut feeling it is going to be.
 
 [06:05:47] Art Bell:  
 Well, Ramona might certainly do something like that, but when it comes to me and clothing, if I didn't have Ramona, I'd be wearing the same thing every day. Well, so would I if I didn't have my. Well, that's an an interesting prediction. It's number seventy-five, by the way. Oh, thank you. All right. So we'll see. Thank you, Art. All right, take care. Me. You know the pizza punch I do have. That's all over my clothing. First time caller line, you're on the air.
 
-[06:06:17] Caller 54:  
+[06:06:17] Caller 53:  
 Art, how you doing? Happy New Year.
 
 [06:06:17] Art Bell:  
 And same to you, sir. Where are you?
 
-[06:06:19] Caller 54:  
+[06:06:19] Caller 53:  
 Buffalo, New York.
 
 [06:06:20] Art Bell:  
 Buffalo.
 
-[06:06:22] Caller 54:  
+[06:06:22] Caller 53:  
 Yes. Hey, I was wondering, did you happen to hear about the reference to yourself in the February issue of Guitar Player magazine?
 
 [06:06:30] Art Bell:  
 No. What did they say?
 
-[06:06:32] Caller 54:  
+[06:06:32] Caller 53:  
 Well, it's an interview with Billy Gibbons of ZZ Top.
 
-[06:06:36] Caller 54:  
+[06:06:36] Caller 53:  
 Oh
 
 [06:06:36] Art Bell:  
 Yes.
 
-[06:06:38] Caller 54:  
+[06:06:38] Caller 53:  
 And apparently on their new album, CD, whatever, they have a song called " Dreadmonboogaloo."
 
 [06:06:45] Art Bell:  
 Do indeed. I've got a copy of it here. Okay, and they and they use Ross Mitchell, my announcer, East of the Rockies, West Western Rockies, Wild Card Line. Okay, Walt says that the name of the song is based
 
-[06:07:00] Caller 54:  
+[06:07:00] Caller 53:  
 On the reggae expression " dread," which means the beard or cool. So a dread man is sort of a dude in the know. That part of the title was inspired by Art Powell, who is the host of a late night AM radio show. We tune in after working in the studio.
 
 [06:07:15] Art Bell:  
@@ -5508,43 +5508,43 @@ Oh
 [06:07:37] Art Bell:  
 Yeah, I'll be. Okay. Yes, sir. Thank you. Thank you. Thanks for the information. Wildcard line, you're on the air.
 
-[06:07:44] Caller 55 (Tony):  
+[06:07:44] Caller 54 (Tony):  
 Hi. Ah, hello, Art. This is Tony from Gary, Indiana.
 
 [06:07:47] Art Bell:  
 Hi, Tony.
 
-[06:07:47] Caller 55 (Tony):  
+[06:07:47] Caller 54 (Tony):  
 And I wish you a very, very good New Year.
 
 [06:07:51] Art Bell:  
 Thank you.
 
-[06:07:51] Caller 55 (Tony):  
+[06:07:51] Caller 54 (Tony):  
 And I hope none of this bad stuff comes up for you. All good. Oh, I'll get right to it. I do believe that in this year there will be a nuclear exchange. Oh. It may only be in one direction, but there will definitely be an aggressive use of a nuclear weapon.
 
 [06:08:12] Art Bell:  
 Yeah, you've got to believe we're getting closer, and it's going to happen eventually. It's
 
-[06:08:16] Caller 55 (Tony):  
+[06:08:16] Caller 54 (Tony):  
 Frightening, but I I think things are getting out of hand, and I think there's enough time, and it just seems to be running that way. It may not be major, but it'll be enough to really stir things up because it's only happened once before. I
 
 [06:08:33] Art Bell:  
 Appreciate your call, sir, and that's number seventy-six. And you know, it it I I don't necessarily disagree with this caller. Probably India and Pakistan, possibly North Korea, and possibly something we don't even imagine-one of the suitcase nukes. Who knows? But with a little bit of luck, there'll be a small loss of life if it occurs, and it will remind the world again why you don't use those things. But I have a sneaky feeling the scholar is correct. East of the Rockies, you're on the air. Hi. Hi, Don. Okay, turn your radio off, please.
 
-[06:09:16] Caller 56 (Sean):  
+[06:09:16] Caller 55 (Sean):  
 Yeah, just turn it off. I'm in. My name's Sean. I'm in Delaware.
 
 [06:09:19] Art Bell:  
 Yes, sir.
 
-[06:09:20] Caller 56 (Sean):  
+[06:09:20] Caller 55 (Sean):  
 And I'm also ham opera. When Skye
 
-[06:09:25] Caller 56 (Sean):  
+[06:09:25] Caller 55 (Sean):  
 Was
 
-[06:09:27] Caller 56 (Sean):  
+[06:09:27] Caller 55 (Sean):  
 On,
 
 [06:09:28] Art Bell:  
@@ -5553,124 +5553,124 @@ Talking about
 [06:09:29] Art Bell:  
 The
 
-[06:09:29] Caller 56 (Sean):  
+[06:09:29] Caller 55 (Sean):  
 Sunspots.
 
 [06:09:30] Art Bell:  
 Yeah, he was right. By the way, there is a storm going on right
 
-[06:09:37] Caller 56 (Sean):  
+[06:09:37] Caller 55 (Sean):  
 Now. Yeah. Well, when the sunspots increase, doesn't radio waves propagation increase?
 
 [06:09:44] Art Bell:  
 Yes, as a general rule, as the number of sunspots increase, propagation gets better and better on the short wave bands. Yes.
 
-[06:09:53] Caller 56 (Sean):  
+[06:09:53] Caller 55 (Sean):  
 I prediction. I predict that there is going to be more and more UFO sightings and possible landings.
 
 [06:10:02] Art Bell:  
 Well, I'd agree with that. More UFO sightings and maybe a landing, huh?
 
-[06:10:07] Caller 56 (Sean):  
+[06:10:07] Caller 55 (Sean):  
 Yeah, I'm just a technician right now, but I'm working on the upgrade. Well, they just I heard about that. You heard about that, huh? Yeah, they're resetting words per minute.
 
 [06:10:17] Art Bell:  
 Yeah,
 
-[06:10:17] Caller 56 (Sean):  
+[06:10:17] Caller 55 (Sean):  
 I know to go, but I just haven't had time to go up there and take the darn test.
 
 [06:10:21] Art Bell:  
 A lot of older hams are going to really raise hell about that. Yeah, I know. You know what? They're wrong. They're wrong, and I appreciate your calls, sir. What the commission has done is to reduce the code requirement for all classes of license, including the the highest, to five words per minute, which is very very slow and very easy to obtain. And I'm glad they've done it. It will increase the number of hams, and I don't think the fear of the quality of the people obtaining licenses will be justified. I think that you'll find that we'll still get a good a good group of people, and the technical test is still there, so they've got to know what they're doing. Once to the Rockies, you're on the air, huh?
 
-[06:11:19] Caller 58 (Olan):  
+[06:11:19] Caller 56 (Olan):  
 Hi there, this is Olan in Culver City.
 
 [06:11:20] Art Bell:  
 Yes, sir.
 
-[06:11:21] Caller 58 (Olan):  
+[06:11:21] Caller 56 (Olan):  
 I think that Boris Yeltsin stepped down to let a younger, more energetic leader for winning the war in Chechnya and building the new world order. So I predict that Russia will conquer the Chechen oil fields next year.
 
 [06:11:38] Art Bell:  
 Well, I'd say you're probably right about that. This is a guy pursuing a victory in Chechnya, and I'm sure now he will really have his way, and there's going to be who knows what's going to occur over there.
 
-[06:11:52] Caller 58 (Olan):  
+[06:11:52] Caller 56 (Olan):  
 Well, that's right. I understand that he's a military leader, so that could be bad. Do
 
 [06:11:59] Art Bell:  
 You find it? As a matter of fact, he's a former KGB spy. Do you do you find it strange that there has been no U.S. reaction yet to the fact that Yeltsin just? I don't even think they knew in Washington that it was going to happen.
 
-[06:12:18] Caller 58 (Olan):  
+[06:12:18] Caller 56 (Olan):  
 Well, a lot of these things are done when there's something else taking up all the news headlines, like Y2K and New Year's Eve. So whatever did happen got buried in the Y2K New Year's Eve celebration.
 
 [06:12:33] Art Bell:  
 Well, it did. You're right, but in a way, it also it scared the hell out of me. I mean, here I was the night before, and the millennium was just breaking when Yeltsin went on TV and resigned, and do you think he resigned or was resigned? Well, I think that
 
-[06:12:53] Caller 58 (Olan):  
+[06:12:53] Caller 56 (Olan):  
 He
 
-[06:12:54] Caller 58 (Olan):  
+[06:12:54] Caller 56 (Olan):  
 Was resigned because they need to win that war in Chechnya and get those oil fields. And if if we're going to have a new world order next year, we need a younger, more energetic leader of the Soviet Union. I mean, we're not going to have a new world order.
 
 [06:13:11] Art Bell:  
 Well, I hope not. I think you're right about Chechnya, but I don't think you're right about the new world order. Well, thank you very much for. Nevertheless, your your prediction is registered number seventy-eight.
 
-[06:13:25] Caller 58 (Olan):  
+[06:13:25] Caller 56 (Olan):  
 Oh, good.
 
 [06:13:26] Art Bell:  
 All right, thank you. You bet. International line, you're on the air. Hello.
 
-[06:13:30] Caller 59:  
+[06:13:30] Caller 57:  
 Oh, hi, Eric.
 
 [06:13:32] Art Bell:  
 Hi. Calling from Canada. Yes, sir. Vancouver Island. Okay.
 
-[06:13:36] Caller 59:  
+[06:13:36] Caller 57:  
 Has anybody mentioned the royal family tonight?
 
 [06:13:39] Art Bell:  
 I know.
 
-[06:13:40] Caller 59:  
+[06:13:40] Caller 57:  
 Okay. Well, I'm going to say that Prince Charles becomes king this year.
 
 [06:13:44] Art Bell:  
 Prince Charles becomes king.
 
-[06:13:45] Caller 59:  
+[06:13:45] Caller 57:  
 Yeah. And I'm not going to call him the antichrist.
 
 [06:13:49] Art Bell:  
 With a cup of tea or something. No, no. I think he's a false prophet. Really? Not the antichrist. Yeah. Yeah. I don't think he's the antichrist either. No.
 
-[06:13:56] Caller 59:  
+[06:13:56] Caller 57:  
 But
 
 [06:13:56] Art Bell:  
 You know, like,
 
-[06:13:58] Caller 59:  
+[06:13:58] Caller 57:  
 You remember the Brookings report? Of course. Well, I think the problems still exist. You know, like, look at how people have started freaking out about Y2K.
 
 [06:14:07] Art Bell:  
 Actually, actually, people, by and large, really didn't freak out about Y2K. It it was done rather smoothly, I thought, and you've got to give the authorities some marks, good marks for that. Yeah, around the world they did pretty well.
 
-[06:14:23] Caller 59:  
+[06:14:23] Caller 57:  
 Yeah, they handled it pretty good. And so, what about the landing? What better person to tell the world that the aliens aren't that bad than a non-threatening person like the King of England? A lot of people respect him.
 
 [06:14:34] Art Bell:  
 A cup of tea. Yeah.
 
-[06:14:37] Caller 59:  
+[06:14:37] Caller 57:  
 Have a good one, Art.
 
 [06:14:38] Art Bell:  
 Right, you two. First time caller line, you're on the air. Yeah, Art. Yes.
 
-[06:14:44] Caller 60 (Ron):  
+[06:14:44] Caller 58 (Ron):  
 This is Ron from Deadman Lake, Alaska.
 
 [06:14:48] Art Bell:  
@@ -5679,91 +5679,91 @@ Hi, Ron. Hi.
 [06:14:49] Art Bell:  
 Boy, now there's a name, Deadman Lake.
 
-[06:14:52] Caller 60 (Ron):  
+[06:14:52] Caller 58 (Ron):  
 Yeah, well, you know, I sent you a video a couple years ago. I don't know if you remember getting it. I fly a skull and crossbone flag out in
 
 [06:15:00] Art Bell:  
 Out in front. I do that too. I do it in the back, but I I occasionally fly it. I think we've got the French flag up there right now. You don't
 
-[06:15:06] Caller 60 (Ron):  
+[06:15:06] Caller 58 (Ron):  
 Remember me sending you that video, then?
 
 [06:15:08] Art Bell:  
 I I vaguely do, but but
 
-[06:15:10] Caller 60 (Ron):  
+[06:15:10] Caller 58 (Ron):  
 Yeah. Well, anyway, we got about we got about sixty two below out here for the last two days now. Sixty two below. Sixty two below. Where exactly are you? We're towards Manley Hot Springs. That'd be about eighty miles west of Fairbanks.
 
 [06:15:28] Art Bell:  
 West of Fairbanks. Oh man, you are out in the middle of
 
-[06:15:31] Caller 60 (Ron):  
+[06:15:31] Caller 58 (Ron):  
 Nowhere. Yeah. Well, I live on a flying remote lake. In fact, there's I don't have anybody around me right now for ten miles away. So you're using what?
 
 [06:15:43] Art Bell:  
 You obviously don't have have a telephone there. No,
 
-[06:15:46] Caller 60 (Ron):  
+[06:15:46] Caller 58 (Ron):  
 Actually, you know, I used to have a radio telephone, and I bought this cell phone, and I bounce off of the mountain and pick the signal up from the tower here at Fairbanks. No kidding. Yeah, no kidding. Well, it's working very well.
 
 [06:16:00] Art Bell:  
 Actually, you sound better than a lot of people who are using portable phones down here.
 
-[06:16:04] Caller 60 (Ron):  
+[06:16:04] Caller 58 (Ron):  
 Yeah, isn't
 
 [06:16:07] Art Bell:  
 It amazing? Yeah, absolutely amazing.
 
-[06:16:08] Caller 60 (Ron):  
+[06:16:08] Caller 58 (Ron):  
 Yeah, well it is. Well, I'll tell you, Art. If you ever get up this way, you'll have to come out to the real bush. This is the way to live. You're in the real
 
 [06:16:16] Art Bell:  
 Bush, all right. No
 
-[06:16:17] Caller 60 (Ron):  
+[06:16:17] Caller 58 (Ron):  
 Electricity, no running water. Chop a hole through three to five feet ice to get my water.
 
 [06:16:23] Art Bell:  
 And how the hell do you keep warm?
 
-[06:16:27] Caller 60 (Ron):  
+[06:16:27] Caller 58 (Ron):  
 Right now, I got my wood stove at 400 Just keeping stuff in the wood in there. Me and my three. Me and my three cats. You have three cats. Yeah, three cats. I imagine they stay pretty close to that wood stove. Ah, they do. Yeah. Cats. Cats love warm places. And oh, they they do. And it's so great to talk to you, Art. I I just you know I know a lot of people out in the bush listen to you, and you'd never hear from them because most people don't have communication out here. But I hear you. Listen, I've got one last
 
 [06:17:00] Art Bell:  
 Number eighty prediction. If you would like to make it.
 
-[06:17:02] Caller 60 (Ron):  
+[06:17:02] Caller 58 (Ron):  
 Yes, I would. And I predict that the stock market is going to take a big rise.
 
 [06:17:09] Art Bell:  
 How how big?
 
-[06:17:09] Caller 60 (Ron):  
+[06:17:09] Caller 58 (Ron):  
 I think it's going to go through the roof. I think it's going to be fantastic this year, especially especially since the Y2K thing didn't turn out to be as bad as everybody thought.
 
 [06:17:22] Art Bell:  
 I think you're making a really really good point.
 
-[06:17:25] Caller 60 (Ron):  
+[06:17:25] Caller 58 (Ron):  
 Yeah, in fact, another prediction I predicted after this cold snaps over, I'm going to go to Hawaii for a week. In
 
 [06:17:33] Art Bell:  
 Other words, even for a hardened Alaskan, 62 below is pushing it a little bit, huh?
 
-[06:17:39] Caller 60 (Ron):  
+[06:17:39] Caller 58 (Ron):  
 Yeah, well I've been out here for six winters now, so it's as cold as I care to see it. You know.
 
 [06:17:45] Art Bell:  
 I hear you. Well, listen, now you qualify, I think, as my most remote caller of the night.
 
-[06:17:52] Caller 60 (Ron):  
+[06:17:52] Caller 58 (Ron):  
 Well, thank you, Art, and it's great it's great talking to you, and keep it
 
 [06:17:57] Art Bell:  
 Up. Well, listen, tell everybody from the middle of nowhere. Good night, because
 
-[06:18:01] Caller 60 (Ron):  
+[06:18:01] Caller 58 (Ron):  
 The show. Well, you know we we were going to have a big New Year's party tonight, but everybody had to cancel because it was too cold for the snow machines and the dog sleds tonight. So, that's true. We were going to have a log cabin party about fifteen miles from here, and my friends Bill and Cheryl canceled out. Well, tell them good night. Okay, Art. Good night. Good night.
 
 [06:18:21] Art Bell:  
