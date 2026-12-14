@@ -341,7 +341,7 @@ The Teletubbies started singing.
 By themselves, yeah. We were petrified. We woke up. We were like shaking and scared. I threw them out. You know, I threw them out.
 
 [00:15:32] Art Bell:  
-You know, I'll tell you what I'll do, Stephanie. I've got your phone phone number, your personal phone number. So if any investigator out there feels like pursuing this with cameras or a team, they they're going to need more details, and and I'll I'll sort of screen them, and if they, you know, I'll put you in touch. Hello.
+You know, I'll tell you what I'll do, Stephanie. I've got your phone phone number, your personal phone number. So if any investigator out there feels like pursuing this with cameras or a team, they they're going to need more details, and and I'll I'll sort of screen them, and if they, you know, I'll put you in touch. How's that?
 
 [00:15:53] Stephanie:  
 I you know I appreciate it because I would like to you know I mean if there's something here if someone did you know some evil spirit here I definitely wanted to get out of this house.
