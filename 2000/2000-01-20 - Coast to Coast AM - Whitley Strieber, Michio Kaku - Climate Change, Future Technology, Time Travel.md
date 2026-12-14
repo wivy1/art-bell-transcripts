@@ -9,7 +9,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 
 Now, because there is a lot of news to talk about that relates coincidentally to what we have written, as you all know, the networks blasted it all yesterday about climate change. We'll get to that, and then in the second hour, one of the actually, perhaps one of the greatest minds in America today, that of Professor Michio Kaku. He's just an amazing, remarkable man who, with whom we can discuss all kinds of things that otherwise sound like science fiction. And I caught him on a financial channel in a discussion the other day that was really awesome. I mean, he had them reeling on their heels. So there'd be a lot of interesting talk in the next hour. This one as well. That's kind of a brief outline of what's going to happen now. 
 
-The moon tonight, as you know, is in total. Has gone through total eclipse. It's going through it, and you know, I live here in the desert where I swear to you, we must have, on average, 345 days at least, if not more, of pure sunshine, clear skies in the desert, because that's what you get, except when you have a celestial event of this magnitude, and then the high clouds come in, and screw up picture taking totally. So I have taken a fairly pathetic picture of the moon as it looks here. About twenty minutes ago, just as the moon was starting to come back, barely you could see a little bit at the bottom, and it is a pathetic picture because I was doing it through the clouds. So, if any of you out there, and I presume that some of you out there have done good things and have really good pictures. I would like to invite you now to send them to my webmaster, who is alert and ready, and all set to receive your pictures and put up the really good ones. So, who out there got a really, really good picture of what was, in fact, a blood-red moon in eclipse? Send your pictures right now at the speed of light to webmaster at `artbell.com`. That's the address, and we will share them with the world as the moon does its thing. Kind of an eerie thing too, isn't it, to see the moon disappear that way? Anyway, send your best candidates right now to webmaster at artbell dot com, and we'll get them up for you. Coming up in a moment, my co-author of a soon to be announced New York Times best-selling book called " The Coming Global Superstorm," and we're going to cover sort of a multitude of things here. Should be rather interesting.
+The moon tonight, as you know, is in total. Has gone through total eclipse. It's going through it, and you know, I live here in the desert where I swear to you, we must have, on average, 345 days at least, if not more, of pure sunshine, clear skies in the desert, because that's what you get, except when you have a celestial event of this magnitude, and then the high clouds come in, and screw up picture taking totally. So I have taken a fairly pathetic picture of the moon as it looks here. About twenty minutes ago, just as the moon was starting to come back, barely you could see a little bit at the bottom, and it is a pathetic picture because I was doing it through the clouds. So, if any of you out there, and I presume that some of you out there have done good things and have really good pictures. I would like to invite you now to send them to my webmaster, who is alert and ready, and all set to receive your pictures and put up the really good ones. So, who out there got a really, really good picture of what was, in fact, a blood-red moon in eclipse? Send your pictures right now at the speed of light to webmaster at `artbell.com`. That's the address, and we will share them with the world as the moon does its thing. Kind of an eerie thing too, isn't it, to see the moon disappear that way? Anyway, send your best candidates right now to webmaster at artbell dot com, and we'll get them up for you. Coming up in a moment, my co-author of a soon to be announced New York Times best-selling book called "The Coming Global Superstorm," and we're going to cover sort of a multitude of things here. Should be rather interesting.
 
 [00:05:26] Ross Mitchell:  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First-time callers may reach Art at one seven seven five seven two seven twelve twenty two. The wild card line is open at one seven seven five seven two seven twelve ninety five. And to reach Art on the toll-free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is coast to coast AM with Art Bell on the Premiere Radio Network
@@ -368,7 +368,7 @@ Mm-hmm.
 I mean, hopelessly out of date. And where is that going? Is that is can that continue, Doctor? Can they really keep doubling every eighteen months, or where are they going to hit a brick wall? Aren't they?
 
 [00:30:31] Michio Kaku:  
-That's right. By twenty sixteen, twenty twenty, Silicon Valley could become a rust belt. In my book, Visions, I take I take science out to a hundred years, and by twenty twenty, you may see homeless people and slums in Silicon Valley. In fact, your glasses may recognize a humble person selling pencils on the street with a tin cup, and your glasses will say, " My God, it's Bill Gates." 
+That's right. By twenty sixteen, twenty twenty, Silicon Valley could become a rust belt. In my book, Visions, I take I take science out to a hundred years, and by twenty twenty, you may see homeless people and slums in Silicon Valley. In fact, your glasses may recognize a humble person selling pencils on the street with a tin cup, and your glasses will say, "My God, it's Bill Gates." 
 
 The point here is that Silicon cannot sustain these fantastic advances beyond about 2015, and the reason is that we'll be etching on molecules by that point. We're going to go to DNA computers, protein computers, molecular computers, quantum computers. A new generation of computers will be up for grabs.
 
@@ -382,13 +382,13 @@ If they can make the transition, any nation that sees this transition could grab
 Well, do you think that we can develop all this technology? Obviously, the brain power is coming from here, and keep it and market it, or will the Chinese take it and market it and do us in like the Japanese did for a time?
 
 [00:32:04] Michio Kaku:  
-There's a problem in Asia. The problem is that they don't have creativity. They're very good at mimicking. They're very good at making things run better, but idea generation is the problem. in the school system? It's quite rigid. You know, in the West there's the expression " the squeaky wheel gets the grease."
+There's a problem in Asia. The problem is that they don't have creativity. They're very good at mimicking. They're very good at making things run better, but idea generation is the problem. in the school system? It's quite rigid. You know, in the West there's the expression "the squeaky wheel gets the grease."
 
 [00:32:21] Art Bell:  
 That's right.
 
 [00:32:21] Michio Kaku:  
-In Asia there's the expression " the nail that sticks out gets hammered down."
+In Asia there's the expression "the nail that sticks out gets hammered down."
 
 [00:32:25] Art Bell:  
 That's right.
@@ -517,7 +517,7 @@ Okay, that's step one. Right, but
 Step two, the doctor will give you a shot in the arm, not to cure, you know, measles or chickenpox, but to cure cystic fibrosis, to cure Tay-Sachs for Jews, to cure sickle cell anemia for African Americans, and we'll be able to cure many genetic diseases within about twenty years.
 
 [00:40:43] Art Bell:  
-And then eventually, we will cure old age, right? As a matter of fact, I have a aging. I have a Dr. Klatz that I've interviewed, and he said, " Look, if you if you can hang on for about another thirty-five or forty years, he thinks there will be an answer that will allow the cessation or even the reversal of the aging process."
+And then eventually, we will cure old age, right? As a matter of fact, I have a aging. I have a Dr. Klatz that I've interviewed, and he said, "Look, if you if you can hang on for about another thirty-five or forty years, he thinks there will be an answer that will allow the cessation or even the reversal of the aging process."
 
 [00:41:06] Michio Kaku:  
 That's right. You know, already we can double the lifespan of many animals. We can double their lifespan. Already, just about four months ago, a mouse was genetically bred for the first time in history to live 35 percent longer.
@@ -559,7 +559,7 @@ Well, I think it's a good thing because I think the human potential can be fully
 Well, that brings up what I what I what touched on here at the top of the hour. I was thinking during the break, we have people without partners now. With this cyber revolution, the complete experience, without getting too graphic here, it seems to me could be embraced by a user. And would the need for a man and the need for a woman to have a man more or less fade into the woodwork?
 
 [00:45:46] Michio Kaku:  
-I don't think so. I think cybersex is going to revolutionize relations between men and women. Of course, but I think initially it's going to increase our interaction between the sexes. Within twenty years, for example, you'll simply talk to the wall screen on Friday night and say, " Mirror, mirror on the wall, who's available on Friday night?" And your wall screen will contact all the other wall screens of people who are also talking to their wall screens, wondering who's available on Friday night, and will match all your characteristics, your choices, income level, looks, all that kind of stuff. And boom, you'll see all the faces and profiles of people who are able and willing to go out with you on Friday night.
+I don't think so. I think cybersex is going to revolutionize relations between men and women. Of course, but I think initially it's going to increase our interaction between the sexes. Within twenty years, for example, you'll simply talk to the wall screen on Friday night and say, "Mirror, mirror on the wall, who's available on Friday night?" And your wall screen will contact all the other wall screens of people who are also talking to their wall screens, wondering who's available on Friday night, and will match all your characteristics, your choices, income level, looks, all that kind of stuff. And boom, you'll see all the faces and profiles of people who are able and willing to go out with you on Friday night.
 
 [00:46:26] Art Bell:  
 I see, but it would still be a physical, a real physical union. In other words, you wouldn't meet in cyberspace somewhere having a collective experience.
@@ -700,7 +700,7 @@ At Type Two, because Type Two, by definition, is a civilization that has stellar
 And if you were Type III, then of course you exist on many star systems, and then of course you are literally invulnerable. You simply move to another star system, or simply bounce that black hole back where it came from. But that's if you're Type III, and that of course requires about, you see, a billion billion times the energy output of the Earth.
 
 [00:54:29] Art Bell:  
-A very good friend of mine, a doctor in Southern California, wrote a sentence that he wanted me to relay to you about when we were talking about black holes tonight. And he simply said, " And for Dr. Kaku, black holes are where God divides by zero." Mm-hmm.
+A very good friend of mine, a doctor in Southern California, wrote a sentence that he wanted me to relay to you about when we were talking about black holes tonight. And he simply said, "And for Dr. Kaku, black holes are where God divides by zero." Mm-hmm.
 
 [00:54:45] Michio Kaku:  
 Yes, these are called singularities. And if you take a pocket calculator and you divide by zero on that pocket calculator, the pocket calculator says error, error, error.
@@ -797,7 +797,7 @@ And if you were an ant in a forest and somebody's building a six-lane super high
 We wouldn't know it, and they would if they cared.
 
 [01:01:32] Michio Kaku:  
-Yeah, and if they cared, they would probably say, " Oh, yeah, look, there's an emerging Type Zero." But then again, there are probably a few hundred, a few thousand emerging Type Zero civilizations out there, and so we would be interesting to them to a degree, but not much.
+Yeah, and if they cared, they would probably say, "Oh, yeah, look, there's an emerging Type Zero." But then again, there are probably a few hundred, a few thousand emerging Type Zero civilizations out there, and so we would be interesting to them to a degree, but not much.
 
 [01:01:45] Art Bell:  
 So, is it then odd or not a surprise that so far SETI and all the programs that have tried to hear something, or see something, or get some signal from anywhere else of any intelligent life has thus far absolutely failed?
@@ -1117,7 +1117,7 @@ It is indeed, and we are honored to have Professor Michio Kaku here tonight to a
 Right, right here.
 
 [01:25:56] Art Bell:  
-Listen, I want to give you an opportunity. I know you have any number of books. I have in front of me " Visions." I know you have Hyperspace. You have other books. If somebody were to begin, doctor, to read, you know, a first timer, what would you recommend they would read first of your works?
+Listen, I want to give you an opportunity. I know you have any number of books. I have in front of me "Visions." I know you have Hyperspace. You have other books. If somebody were to begin, doctor, to read, you know, a first timer, what would you recommend they would read first of your works?
 
 [01:26:16] Michio Kaku:  
 Well, I would recommend that they read Visions because that takes us twenty, fifty, hundred years into the future, and then I would recommend Beyond Einstein and Hyperspace because then we're talking about going a few thousand years into the future when we have the ability to manipulate hyperspace, and of course that's far beyond anything that we could do at the present time. So I would first start with Visions because it starts with the year twenty twenty, and then works its way up to twenty one hundred, and I've interviewed one hundred fifty of the world's top scientists for that book. That book is the most authoritative, the most scientifically valid understanding of the next century by one hundred fifty interviews with the scientists who are inventing the future. these are the people inventing the future in their laboratories, and this is their story presented in the book Visions. A thousand, of course, far beyond that.
@@ -1438,9 +1438,9 @@ Right. And that means that within 20, 30 years, we're going to see a dramatic in
 I absolutely agree with that. But the problem is we have these massive mega corporations that are retrieving, distributing the oil, and you know they have the gold, and those people have the gold rule.
 
 [01:53:19] Michio Kaku:  
-That's right. Which means that we will probably face a catastrophic planetary crisis before the governments of the world wake up and say to themselves, " Oh my God, I didn't realize it was that bad." So we're going to play it very close to the edge. Humanity has always lived very close to the edge. Humanity as a whole never moves unless they see crisis staring at them in the face, and that's what's going to happen. 
+That's right. Which means that we will probably face a catastrophic planetary crisis before the governments of the world wake up and say to themselves, "Oh my God, I didn't realize it was that bad." So we're going to play it very close to the edge. Humanity has always lived very close to the edge. Humanity as a whole never moves unless they see crisis staring at them in the face, and that's what's going to happen. 
 
-What's going to happen is we're going to see massive disruptions of the weather. We're gradually going to be running out of oil. We'll face huge rises in prices as oil starts to rise. Coastal cities will gradually be inundated by gigantic storms. At that point, we're going to be staring, staring doomsday in the face. And at that point, perhaps humanity will say, " Okay, enough is enough. We've got to make the transition for pure self-interest."
+What's going to happen is we're going to see massive disruptions of the weather. We're gradually going to be running out of oil. We'll face huge rises in prices as oil starts to rise. Coastal cities will gradually be inundated by gigantic storms. At that point, we're going to be staring, staring doomsday in the face. And at that point, perhaps humanity will say, "Okay, enough is enough. We've got to make the transition for pure self-interest."
 
 [01:54:13] Art Bell:  
 Sure.
@@ -1493,7 +1493,7 @@ They're going to have to do something about that pretty soon. Slash, squiggle, a
 Yeah, in fact, yeah. The reason why we have that is that we physicists and mathematicians, you know, we didn't care about that. We are user belligerent. We're not user friendly. And we created that horrible, horrible nomenclature because that's the way we talk. We talk like that.
 
 [01:55:51] Art Bell:  
-You say, " Well, how are you, slash, squiggle, today?"
+You say, "Well, how are you, slash, squiggle, today?"
 
 [01:55:55] Michio Kaku:  
 That's right. We use stop talk when we talk to each other.
@@ -1502,7 +1502,7 @@ That's right. We use stop talk when we talk to each other.
 West of the Rockies, you're on the air with Dr. Kaku. Hi.
 
 [01:56:01] Caller 4 (Rob):  
-Hi. Good morning, Professor. Good morning, Art. Morning. Morning. Rob from LA here. Yeah, things about the black hole and the weather. I was going to say about it's strange. I don't know. You're the first person I've ever listened to that actually talks about the same sort of things I talk about. It's weird. I explain things in physics to people and stuff. It's funny. One person asked me about UFOs. I said, " We're no more gonna notice UFOs because if they were here in front of us, they'd be so advanced, it'd be like a dog trying to identify a plane flying over."
+Hi. Good morning, Professor. Good morning, Art. Morning. Morning. Rob from LA here. Yeah, things about the black hole and the weather. I was going to say about it's strange. I don't know. You're the first person I've ever listened to that actually talks about the same sort of things I talk about. It's weird. I explain things in physics to people and stuff. It's funny. One person asked me about UFOs. I said, "We're no more gonna notice UFOs because if they were here in front of us, they'd be so advanced, it'd be like a dog trying to identify a plane flying over."
 
 [01:56:31] Caller 4 (Rob):  
 And it's basically the same thing. It could even be here and weren't not even seen them yet.
@@ -1560,7 +1560,7 @@ They've got a real problem.
 Yeah, you know, I was in Russia about five years ago, and speaking to the Russian Academy of Sciences, I was a guest there, and two physicists came up to me and asked for a job. These were weapon scientists. These people designed hydrogen warheads, and I could have hired two physicists right on the spot if I wanted to. I didn't have the funds for it, but that's how bad the situation is in Russia right now.
 
 [02:01:22] Art Bell:  
-Do you think that if you had been wearing a turban, and you had had the money, and said, " Oh, we'll hire you. We've got a project for you," Would it matter that you had a turban on?
+Do you think that if you had been wearing a turban, and you had had the money, and said, "Oh, we'll hire you. We've got a project for you," Would it matter that you had a turban on?
 
 [02:01:33] Michio Kaku:  
 I think that it would be a very tempting offer if somebody had oil money and were to offer it to these starving bomb scientists in Russia, and were to outfit them with top-rate laboratories, assistants, multi-million-dollar budgets. It's going on.
