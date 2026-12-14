@@ -529,20 +529,14 @@ His employer?
 [01:07:38] Richard C. Hoagland:  
 Yeah, his employer in the video company in Beverly Hills. I see. It is not the former member of the cult. He is involved in a legal controversy over who owns the website.
 
-[01:07:51] Unknown Speaker 10:  
-Heaven's
-
-[01:07:53] Richard C. Hoagland:  
-Gate company. Heaven's not Heaven's Gate. The other one, Higher Source.
+[01:07:51] Richard C. Hoagland:  
+Heaven's Gate company. Heaven's not Heaven's Gate. The other one, Higher Source.
 
 [01:07:57] Art Bell:  
 Higher Source.
 
-[01:07:59] Unknown Speaker 11:  
-Which
-
 [01:07:59] Richard C. Hoagland:  
-Was the web development company side of the of the of the operation. In fact, this group, which was very nomadic, and in their 20 years, you know, begged for food and begged for clothes and whatever. suddenly became extremely well financed at the end, and when you actually looked at their balance sheet, you know, at the website design.
+Which was the web development company side of the of the of the operation. In fact, this group, which was very nomadic, and in their 20 years, you know, begged for food and begged for clothes and whatever. suddenly became extremely well financed at the end, and when you actually looked at their balance sheet, you know, at the website design.
 
 [01:08:25] Art Bell:  
 Well, they had sold a something they had constructed in Texas or somewhere New Mexico. It was New Mexico.
@@ -613,7 +607,7 @@ It's a possible hypothesis. I'm not saying that's what happened. I'm saying that
 [01:15:13] Art Bell:  
 And and you believe on purpose, Richard. Hold tight. We're at the top of the hour. Rest. We will be back. My guest is Richard C. Hoagland. This is CBC.
 
-[01:15:30] Unknown Speaker 12:  
+[01:15:30] Unknown Speaker 10:  
 Hi, this is Joe Garri. Call free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033.
 
 [01:15:49] Ross Mitchell:  
@@ -631,7 +625,7 @@ Let me ask a question. Yeah, sure. Where does
 [01:18:29] Richard C. Hoagland:  
 It mention suicide?
 
-[01:18:31] Unknown Speaker 13:  
+[01:18:31] Unknown Speaker 11:  
 Nowhere.
 
 [01:18:32] Art Bell:  
@@ -769,7 +763,7 @@ Was it? That's my point, Art. That's the contradiction. When you pack your bags 
 [01:25:46] Art Bell:  
 Your point is well taken. Your point is well taken. Let's move on, if we can now. Leave this alone, and for a second, talk about this new video. And I would presume, maybe I shouldn't, that the new material is now up on the website.
 
-[01:26:04] Unknown Speaker 14:  
+[01:26:04] Unknown Speaker 12:  
 No,
 
 [01:26:04] Richard C. Hoagland:  
@@ -838,7 +832,7 @@ That's right. But although extensive analyses by myself, Dr. Mark Carlato, and D
 [01:31:10] Art Bell:  
 Right.
 
-[01:31:10] Unknown Speaker 15:  
+[01:31:10] Unknown Speaker 13:  
 Okay.
 
 [01:31:11] Richard C. Hoagland:  
@@ -934,7 +928,7 @@ Why? Because I have. You didn't yet. You didn't yet. Are you now using that?
 [01:34:45] Richard C. Hoagland:  
 I'm now using it. I'll tell you why. I have had in the last 48 hours what I consider to be some expert experts reviewing this video. Yes. I've sent it to them. They are veterans of the aerospace community.
 
-[01:35:01] Unknown Speaker 16:  
+[01:35:01] Unknown Speaker 14:  
 Yes.
 
 [01:35:02] Richard C. Hoagland:  
@@ -970,7 +964,7 @@ I agree.
 [01:38:26] Richard C. Hoagland:  
 It's an order of magnitude or more beyond what we had with SDS 48. And let me start with what we can absolutely say in terms of the video. All
 
-[01:38:35] Unknown Speaker 17:  
+[01:38:35] Unknown Speaker 15:  
 Right.
 
 [01:38:36] Richard C. Hoagland:  
@@ -994,13 +988,13 @@ So we're not dealing with tumbling
 [01:39:55] Richard C. Hoagland:  
 Urine. Well, my point is that objects in space, not under intelligent or self-control, move move in straight lines, and they tumble and they blink at a constant rate. In one part of this video, the camera operator, who was presumably at Houston, right, is really intrigued with this thing which flew into the field of view, station kept for a while, then left at five miles per second without getting dimmer. That's one really neat trick. How's a little tiny ice particle, smaller than your fingernail, get obviously ten, twenty, thirty, forty, fifty miles away from the shuttle, and stay the same brightness. There's a little thing called the one over r squared law, the inverse square law. If I am shining by reflected sunlight, and I start out at a certain distance from you, and then I move back to twice that distance, the laws of physics say that I will apparently become one quarter as bright. I will be dimmed by a factor of four, two squared divided into one. Of course,
 
-[01:41:03] Unknown Speaker 18:  
+[01:41:03] Unknown Speaker 16:  
 Yes.
 
 [01:41:04] Richard C. Hoagland:  
 Three times farther away, I'm one ninth as bright. Five times, one twenty-fifth is bright, and so on. When these objects move away, they maintain constant brightness, even though it's demonstrable, because they're moving with the ground speed of the clouds below the shuttle, that they're getting five miles further away each second. So we're seeing several laws of physics just casually, rather frivolously violated by what these things are doing. And the most interesting and the most hilarious, and that's why I'm really smiling about this, is when the camera operator on the ground, through the Teeter satellite remote control, sends up the signals to frantically zoom in on one set of objects, kind of cavorting at the edge of the atmosphere above the airglow. You can see before he starts the zoom that this object is blinking at a certain rate. You can time it: blink, blink, blink, blink. zooms in, the blink rate suddenly goes blink, blink, blink, blink, blink, blink, blink, blink.
 
-[01:42:07] Unknown Speaker 19:  
+[01:42:07] Unknown Speaker 17:  
 Right.
 
 [01:42:08] Richard C. Hoagland:  
@@ -1096,13 +1090,13 @@ No, not yet. All right. All What I'm trying to do is to get additional copies fr
 [01:46:55] Art Bell:  
 All right. All right. We're not going to get to this yet, but before the top of the hour, I want to mention this. There is on Richard C. Hoagland's web page, which you can reach through mine or go to his directly. It doesn't matter. Something that we are about to discuss. So you should go up there and begin to take a look right now. Go to www. Artbell. Richard C. Hoagland's webpage, and go to the top item which says " A Key to the Mystery of Comet Origins," and begin to take a look at that because we're going to start talking about that after the top of the hour. Just wanted to get that out so they can begin to go up there and take a look, Richard.
 
-[01:47:36] Unknown Speaker 20:  
+[01:47:36] Unknown Speaker 18:  
 I've
 
 [01:47:36] Richard C. Hoagland:  
 Been
 
-[01:47:36] Unknown Speaker 21:  
+[01:47:36] Unknown Speaker 19:  
 Telling myself to prepare it for
 
 [01:47:38] Art Bell:  
@@ -1195,7 +1189,7 @@ Irrelevant.
 [01:52:47] Art Bell:  
 That's
 
-[01:52:47] Unknown Speaker 22:  
+[01:52:47] Unknown Speaker 20:  
 Right.
 
 [01:52:48] Richard C. Hoagland:  
@@ -1216,7 +1210,7 @@ How many times has seven years come up? Seven years, seven years, seven years. W
 [01:53:32] Art Bell:  
 All
 
-[01:53:32] Unknown Speaker 23:  
+[01:53:32] Unknown Speaker 21:  
 Right, Richard.
 
 [01:53:32] Richard C. Hoagland:  
@@ -1231,7 +1225,7 @@ Happen.
 [01:53:34] Art Bell:  
 Okay, hold tight. We'll pick this up after the top of the hour. All right. Let me quickly mention, and then we will hear from Richard after the top of the hour about his book. I do have a book. It's called The Quickening, and the the first edition is nearly sold out. If you order now, you will get an autographed first edition copy. Within the next few days, it's going to be sold out. I've never seen. I guess publisher said it. He's never seen anything like it in his whole life. So if you want an autographed copy of the quickening, call one eight hundred eight six four seven nine nine one. That's one eight hundred eight six four seven nine nine one.
 
-[01:54:22] Unknown Speaker 24:  
+[01:54:22] Unknown Speaker 22:  
 Right now. We'll be right
 
 [01:54:49] Ross Mitchell:  
@@ -1399,7 +1393,7 @@ Who
 [02:07:22] Richard C. Hoagland:  
 Knows what's going on upstairs? Who knows why the shuttle that went up on a 16-day mission a few days ago suddenly came down. I mean, we discussed at that time that maybe there were other reasons than broken fuel cells, and I still think that it was rather interesting that they came down so quickly, but not as quickly as one would imagine in terms of an emergency. They came down within four days when the solar flare that was predicted was
 
-[02:07:53] Unknown Speaker 25:  
+[02:07:53] Unknown Speaker 23:  
 Going to hit. Okay. All right.
 
 [02:07:54] Art Bell:  
@@ -1459,7 +1453,7 @@ All right,
 [02:13:21] Richard C. Hoagland:  
 Because it's the key to our past.
 
-[02:13:22] Unknown Speaker 26:  
+[02:13:22] Unknown Speaker 24:  
 All
 
 [02:13:23] Art Bell:  
@@ -1495,7 +1489,7 @@ What does that mean for
 [02:17:37] Richard C. Hoagland:  
 Us?
 
-[02:17:37] Unknown Speaker 27:  
+[02:17:37] Unknown Speaker 25:  
 Well,
 
 [02:17:37] Art Bell:  
@@ -1636,7 +1630,7 @@ Where on the one side of the line things were going along, and then suddenly the
 [02:25:58] Art Bell:  
 Right, Richard. If Van Flandern is correct, and there was a planet that blew up, blew to smithereens, blown up, blown up. All
 
-[02:26:07] Unknown Speaker 28:  
+[02:26:07] Unknown Speaker 26:  
 Right, blown
 
 [02:26:07] Richard C. Hoagland:  
@@ -1687,7 +1681,7 @@ Small physics, of course. Why do you think it's so important that we reconnect w
 [02:31:45] Art Bell:  
 Well, you misinterpret what I say. I'm not saying everything's going to hell in a handbasket. I'm saying that events of all natures are moving faster. You'll discern that if you get to read my book.
 
-[02:31:58] Unknown Speaker 29:  
+[02:31:58] Unknown Speaker 27:  
 Well,
 
 [02:31:58] Richard C. Hoagland:  
@@ -1762,7 +1756,7 @@ If that's true, what else might also be a blind
 [02:34:40] Art Bell:  
 Alley? All right. We will consider that. Stay right where you are. To get my book, The Quickening, or Richard's materials, including the Monuments of Mars, call one eight hundred eight six four seven nine nine one. I'm Art Bell, and this is CBC.
 
-[02:34:59] Unknown Speaker 30:  
+[02:34:59] Unknown Speaker 28:  
 Five
 
 [02:35:11] Art Bell:  
@@ -1792,7 +1786,7 @@ Should I tell you? Well,
 [02:38:09] Art Bell:  
 Yes.
 
-[02:38:09] Unknown Speaker 31:  
+[02:38:09] Unknown Speaker 29:  
 This
 
 [02:38:10] Richard C. Hoagland:  
@@ -1801,7 +1795,7 @@ Reminds me of that old joke about from my grandmother during during the Depressi
 [02:38:41] Art Bell:  
 To, you know, pass them.
 
-[02:38:43] Unknown Speaker 32:  
+[02:38:43] Unknown Speaker 30:  
 Decline,
 
 [02:38:43] Richard C. Hoagland:  
@@ -1822,13 +1816,13 @@ Well, but I mean, he says this in absolutely, you know, straight face sincerity.
 [02:40:05] Art Bell:  
 That is dangerous.
 
-[02:40:07] Unknown Speaker 33:  
+[02:40:07] Unknown Speaker 31:  
 Yes.
 
 [02:40:07] Richard C. Hoagland:  
 When he properly acknowledged our priority in terms of the Europa material, I have it on excellent authority because a friend of mine was there. That when he got into the elevator and was going down to leave that that morning in his car, he made the comment to this crowded elevator that a lot of of other things that had been revealed to him on this subject matter appeared to be coming true. So it looks like there has been a learning curve and a learning process that that at you know underway even in Washington at major media levels. My my my point of all this art was you cannot listen to people based only on who you think they are. You have to listen to the words. You have to listen to the logic. You have to actually follow the evidence, follow the reasoning, follow the paper trail. And if it's internally consistent and it's testable, and you can go out and verify pieces of it, even if you can't verify all of it, Then you should look further. If you can't verify it, if none of it makes sense, then turn the dial. Nobody has to listen to me.
 
-[02:41:22] Unknown Speaker 34:  
+[02:41:22] Unknown Speaker 32:  
 All right?
 
 [02:41:24] Art Bell:  
@@ -1912,7 +1906,7 @@ Technically without without
 [02:49:50] Art Bell:  
 Risk without
 
-[02:49:51] Unknown Speaker 35:  
+[02:49:51] Unknown Speaker 33:  
 Without risk
 
 [02:49:52] Richard C. Hoagland:  
@@ -1957,7 +1951,7 @@ Well, actually, I have new data. There's another data
 [02:51:06] Art Bell:  
 Point. All right, another data point. We shall get to shortly. If you would like Richard C. Hoagland's material, and a good starting point, I think would be the Monuments of Mars. or you would like a signed first edition? That is an autographed copy, first edition of my book, which is now only going to be available for a few more days. That's how fast it's, and the whole first printing is going to be gone. Either way, for Richard's materials or my new book, The Quickening, you can call 24 hours a day one eight hundred eight six four seven nine nine one. That's one eight hundred eight six four seven nine nine one. From the High Desert, this is CBC, the talk station, AM fifteen hundred
 
-[02:52:12] Unknown Speaker 36:  
+[02:52:12] Unknown Speaker 34:  
 KSTP.
 
 [02:52:29] Ross Mitchell:  
@@ -1972,7 +1966,7 @@ Bell.
 [02:53:12] Art Bell:  
 Good morning, everybody. Richard C. Hoagland is my guest, and this morning's program has not been, as as you can tell, a caller-driven program. We may get to a few calls here. I don't know. I've got something that I think Richard is going to very much enjoy in a moment,
 
-[02:53:31] Unknown Speaker 37:  
+[02:53:31] Unknown Speaker 35:  
 Or maybe not.
 
 [02:53:32] Art Bell:  
@@ -2245,7 +2239,7 @@ Hoagland. Hi.
 [03:07:47] Caller 5:  
 Hello. Hello. Hey. Is this? Who is this?
 
-[03:07:50] Unknown Speaker 38:  
+[03:07:50] Unknown Speaker 36:  
 Well,
 
 [03:07:50] Art Bell:  
@@ -2266,7 +2260,7 @@ Yes.
 [03:08:08] Caller 5:  
 Okay. There's a super mall here. That has the Navy store here.
 
-[03:08:18] Unknown Speaker 39:  
+[03:08:18] Unknown Speaker 37:  
 Okay. Okay.
 
 [03:08:21] Caller 5:  
@@ -2290,7 +2284,7 @@ Exactly.
 [03:09:37] Caller 5:  
 You know what I'm talking about? Yeah. You know, and so it was just weird because I went in. She never looked up at me once, not even once. No eye contact. But I, I just decided to leave. But I, I said, well, can you tell me where the nearest bathroom is? Because I'm four months along, pregnant, you know, first I had to go to the bathroom at the wrong time. But she goes, yes. She goes, the closest one is right outside the doorway, down the hall, and to the right. So before, which is stupid, what I did is I did exactly what she said. But I went down this hallway in the mall, thinking you know it's just a hallway in the mall, never looking up to see what the hallway sign said above where I was going, right? I went down this hallway. I swear to you, this is a hundred percent true story. I have no reason to lie. I went down this hallway, which had cameras, you know, like cameras when you see in the malls, in the hallways. But then I took a left because then it did say down there that there was a bathroom, and I saw two huge rooms with cast iron like steel doors, and they said that there was there showers, shower rooms which I don't know why they have in the mall, but I'm just trying to everything I saw down there. Then I saw someone opening a door. I was a man dressed like she was, but it was a man. I mean he had this head set on too.
 
-[03:10:52] Unknown Speaker 39:  
+[03:10:52] Unknown Speaker 37:  
 Mm-hmm.
 
 [03:10:53] Caller 5:  

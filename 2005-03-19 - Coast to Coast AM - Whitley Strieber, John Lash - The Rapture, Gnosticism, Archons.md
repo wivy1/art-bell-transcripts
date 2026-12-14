@@ -325,11 +325,8 @@ And here's the most extraordinary part of this: the most, the one that there is 
 [00:33:03] Art Bell:  
 How do we make that assessment, Whitley? That we have begun this climax that takes most life off. Well,
 
-[00:33:11] Unknown Speaker 4:  
-The
-
 [00:33:11] Whitley Strieber:  
-Number of species dying off has been accelerating exponentially for fifteen thousand years, and it's going really very quickly now.
+The number of species dying off has been accelerating exponentially for fifteen thousand years, and it's going really very quickly now.
 
 [00:33:20] Art Bell:  
 So the numbers say
@@ -370,7 +367,7 @@ Both of those things are going to happen. There's no doubt in my mind about it. 
 [00:39:38] Art Bell:  
 Been a lot of that in the
 
-[00:39:39] Unknown Speaker 5:  
+[00:39:39] Unknown Speaker 4:  
 Last
 
 [00:39:40] Whitley Strieber:  
@@ -495,7 +492,7 @@ And what I've put together over a period now of more than twenty years is a pict
 [00:52:25] Art Bell:  
 Which which matches our modern understand understanding of
 
-[00:52:29] Unknown Speaker 6:  
+[00:52:29] Unknown Speaker 5:  
 It
 
 [00:52:29] John Lash:  
@@ -624,7 +621,7 @@ Talk with Art Bell, call the Line at area code seven seven five seven two seven 
 [01:07:24] Art Bell:  
 Know it really is, where it seems like it is very important to modern Ufology, to understand what the world thought at different times about it, perhaps very ancient times where knowledge that we have and perhaps are just regaining right now was almost common knowledge, and they understood apparently what we were dealing with. Here, telling us about that tonight is John Lash. Again, all the way from Belgium, he'll be right back.
 
-[01:07:54] Unknown Speaker 7:  
+[01:07:54] Unknown Speaker 6:  
 Good news about a.
 
 [01:08:11] Art Bell:  
@@ -702,7 +699,7 @@ Yeah. Now, of course, with the Hubble space photographs, I think everyone has be
 [01:11:49] Art Bell:  
 And yes, we have certainly confirmed that we have
 
-[01:11:52] Unknown Speaker 8:  
+[01:11:52] Unknown Speaker 7:  
 Confirmed
 
 [01:11:52] John Lash:  
@@ -834,11 +831,8 @@ You describe them as our cousins.
 [01:22:07] John Lash:  
 Mm-hmm.
 
-[01:22:08] Unknown Speaker 9:  
-You
-
-[01:22:09] Art Bell:  
-Really think that's an appropriate description as as cousins?
+[01:22:08] Art Bell:  
+You really think that's an appropriate description as as cousins?
 
 [01:22:14] John Lash:  
 I'm not sure. I'm not entirely comfortable with that. But I think that we do need to recognize that there is a certain kind of kinship because they are they belong not to the Earth. Again, I emphasize this, but to the solar system, and the Earth belongs the solar system, so you put that together. Somewhere, we are related to them in a cosmic sense.
@@ -867,7 +861,7 @@ Gosh, that's so interesting, John. Because the Greys have been described a milli
 [01:24:26] John Lash:  
 Well, absolutely, and I think that among the many things that this Gnostic interpretation of Archons has to offer us is a confirmation of where we stand with the Greys in that respect. And even in this this text that I'm referring to, the Second Apocalypse of James, the teacher makes a very great point to his student. They will not rule over you. They do not have dominion over the earth.
 
-[01:24:50] Unknown Speaker 10:  
+[01:24:50] Unknown Speaker 8:  
 Right.
 
 [01:24:50] John Lash:  
@@ -900,7 +894,7 @@ To talk with Art Bell, call the Wildcard Line at area code seven seven five seve
 [01:29:11] Art Bell:  
 It is, and from all the way in Belgium, John Lash is here, and what he is saying this night seems to be resonating with many of you out there quite well. Mike in Kent, Washington says, " You know, I've long thought that Greys and other visitors envy us for our emotions and ability to experience feelings. Many abductions seem to be centered on forcing the abductee to relive emotions and emotional experiences." Or this from area in Fort Lauderdale, Florida, Mr. Bell. I'm rather new listener to C2C, and in addition to saying I love the program as usual, thank you. I wanted to thank you for tonight's guest as a Wiccan. I'm rather proud to have my religious ancestors given the credit they deserve. Today is our Ostara holiday. Blessed be. So, and and then from Christians, they see this course as proof of angelic presence. So it's resonating obviously with a lot of people, but for different reasons. Would
 
-[01:30:22] Unknown Speaker 11:  
+[01:30:22] Unknown Speaker 9:  
 You?
 
 [01:30:33] Art Bell:  
@@ -915,11 +909,8 @@ Okay, read me one.
 [01:32:22] John Lash:  
 Let me give you an example of from the what's called the Gospel of Truth, in which the the writer is describing the archons and the mentality of the archons. He's saying they are ignorant of the source, for the source is something that they cannot see, and so it is through terror and disturbance, through instability, doubt, and division, and many illusions they implant as empty fictions in our minds that they work. And they work at their best when we are sunk in sleep, and find ourselves in disturbing dreams. So this is not like something that you have. This is not symbolic language. This is psychological language,
 
-[01:33:14] Unknown Speaker 1:  
-And
-
-[01:33:15] John Lash:  
-Quite precise. And I would say that I assure you that the great part of of the Nag Hammadi material is like that.
+[01:33:14] John Lash:  
+And quite precise. And I would say that I assure you that the great part of of the Nag Hammadi material is like that.
 
 [01:33:23] Art Bell:  
 John, were these your expectations when you began researching this material? Is this what you thought you would find, or what were your expectations when you began this research?
@@ -1029,7 +1020,7 @@ God, that was good, John. Okay, you want to you want to take off with that one? 
 [01:42:20] John Lash:  
 Well, I'm going to take a little stretch here for a minute, just see if see if this extrapolation, you know, is valid for you. One of the things that we have observed. I'm just going to talk about something that we observe in in our world today.
 
-[01:42:34] Unknown Speaker 12:  
+[01:42:34] Unknown Speaker 10:  
 Okay,
 
 [01:42:35] Art Bell:  
@@ -1077,7 +1068,7 @@ I believe that there are probably there's probably a technology that would allow
 [01:45:34] Art Bell:  
 It's crude, but it's
 
-[01:45:35] Unknown Speaker 13:  
+[01:45:35] Unknown Speaker 11:  
 Right.
 
 [01:45:37] Art Bell:  
@@ -1152,13 +1143,13 @@ That could never happen, huh? People giving up or gaining security for just givi
 [01:49:07] Unknown Speaker 1:  
 Time. Oh
 
-[01:49:19] Unknown Speaker 14:  
+[01:49:19] Unknown Speaker 12:  
 Lord, and I've been waiting
 
 [01:49:21] Unknown Speaker 1:  
 For this
 
-[01:49:23] Unknown Speaker 15:  
+[01:49:23] Unknown Speaker 13:  
 Moment. And what
 
 [01:49:27] Unknown Speaker 1:  
@@ -1332,7 +1323,7 @@ Well, pagans were Native Europeans.
 [02:08:37] John Lash:  
 They were the exact parallel. Pagan civilization before the era of Christ, say 600 B.C. or 1,000 B.C., consisted of a vast mosaic of tribal cultures that were shamanically oriented, exactly like the Confederacy of tribes that the Europeans encountered when they came to America. It's an exact parallel. Native Native Europeans were pagans. That's how I define the word pagan, and their religion was earth-oriented or Gaia-oriented. So it's out of that consciousness that the Gnostic knowledge came.
 
-[02:09:15] Unknown Speaker 16:  
+[02:09:15] Unknown Speaker 14:  
 Well, it seems
 
 [02:09:16] Art Bell:  
@@ -1362,34 +1353,34 @@ Sure.
 [02:10:34] Art Bell:  
 And we'll be right back. And when we do come back, we'll go to the phones. Remember, we're talking all the way to Belgium. So.
 
-[02:10:41] Unknown Speaker 17:  
-Yeah. In
+[02:10:41] Unknown Speaker 15:  
+Yeah.
 
 [02:10:43] Art Bell:  
-A moment, it will begin.
+In a moment, it will begin.
 
 [02:10:45] Unknown Speaker 1:  
 Now that
 
-[02:10:51] Unknown Speaker 18:  
+[02:10:51] Unknown Speaker 16:  
 You're
 
 [02:10:53] Unknown Speaker 1:  
 Gone, needles
 
-[02:10:54] Unknown Speaker 19:  
+[02:10:54] Unknown Speaker 17:  
 And pins.
 
 [02:10:56] Unknown Speaker 1:  
 While I sit here, watching that
 
-[02:10:59] Unknown Speaker 20:  
+[02:10:59] Unknown Speaker 18:  
 Clock, till
 
 [02:11:04] Unknown Speaker 1:  
 You return, lighting
 
-[02:11:11] Unknown Speaker 21:  
+[02:11:11] Unknown Speaker 19:  
 That
 
 [02:12:38] Ross Mitchell:  
@@ -1569,23 +1560,17 @@ Yeah, that's right.
 [02:23:03] Caller 3 (Al):  
 Okay, this is Al from Old Brooklyn, Cleveland. I think I was on a couple weeks ago.
 
-[02:23:07] Unknown Speaker 22:  
-Okay. I
+[02:23:07] Unknown Speaker 20:  
+Okay.
 
 [02:23:07] Caller 3 (Al):  
-Have a question. I'm calling from WTAM 1100. I have a question for your guest.
+I have a question. I'm calling from WTAM 1100. I have a question for your guest.
 
 [02:23:13] Art Bell:  
 Yes.
 
-[02:23:13] Unknown Speaker 23:  
-Are
-
-[02:23:14] Caller 3 (Al):  
-You
-
-[02:23:14] Unknown Speaker 24:  
-There?
+[02:23:13] Caller 3 (Al):  
+Are you there?
 
 [02:23:15] Art Bell:  
 Yes,
@@ -1647,7 +1632,7 @@ Pagan view of life.
 [02:26:32] Art Bell:  
 I understand. West of the Rockies. West of the Rockies. You're on the air with John Lash in Belgium. Hello.
 
-[02:26:38] Unknown Speaker 25:  
+[02:26:38] Unknown Speaker 21:  
 Hi,
 
 [02:26:38] Caller 4:  
@@ -1758,7 +1743,7 @@ Well, I understand that people who believe the Bible and who accept the Christia
 [02:32:14] Art Bell:  
 All right, All right, hold it right there, and we'll come back and find out who did make the Archons. You know, it seems like he he almost had to have, unless they were simply a byproduct of creation. If we buy into that creative instant, that tiny little thing smaller than a quark that became all that now is, all that we know of. I'm Art Bell.
 
-[02:33:11] Unknown Speaker 26:  
+[02:33:11] Unknown Speaker 22:  
 It is the night.
 
 [02:33:41] Unknown Speaker 1:  
@@ -1845,16 +1830,13 @@ My my question basically all all life as we know it and basically everything abo
 [02:40:31] Art Bell:  
 I think that's what he's been saying.
 
-[02:40:32] Unknown Speaker 27:  
-That's
-
 [02:40:32] John Lash:  
-Exactly what I've been saying. And if you read certain passages on in `metahistory.org`, where I make exact parallels, and I think those parallels will stand up to to criticism between the birth of a star in the arms of the galactic disk, the formation of atomic matter, the formation of inorganic life forms previous to the formation of the Earth. It's a very very reasonable cosmology that the Gnostics presented to us, but it's a it it's a it's strange in many ways because we're not conditioned to think along those lines.
+That's exactly what I've been saying. And if you read certain passages on in `metahistory.org`, where I make exact parallels, and I think those parallels will stand up to to criticism between the birth of a star in the arms of the galactic disk, the formation of atomic matter, the formation of inorganic life forms previous to the formation of the Earth. It's a very very reasonable cosmology that the Gnostics presented to us, but it's a it it's a it's strange in many ways because we're not conditioned to think along those lines.
 
 [02:41:11] Art Bell:  
 Is there Gnostic talk of of the creation of the instant of creation. Do they deal with that?
 
-[02:41:21] Unknown Speaker 28:  
+[02:41:21] Unknown Speaker 23:  
 Yes,
 
 [02:41:22] John Lash:  
