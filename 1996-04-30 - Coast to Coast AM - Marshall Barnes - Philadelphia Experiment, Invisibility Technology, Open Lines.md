@@ -2727,43 +2727,43 @@ Act on
 [02:33:38] Art Bell:  
 It. All right, very good. Well, a search for the truth is important, and that's the only way it's going to get better. If people on a personal, one-on-one basis endeavor to make things better. And I will watch for you having some effect on what I otherwise observe to be a quickly deteriorating situation. East of the Rockies, you're on the air. Hi.
 
-[02:34:04] Caller 37:  
+[02:34:04] Caller 37 (Bob):  
 Yes, Art.
 
 [02:34:05] Art Bell:  
 Yes, sir.
 
-[02:34:06] Caller 37:  
+[02:34:06] Caller 37 (Bob):  
 The gentleman that was just on, I agree with him. That's what we need to do.
 
 [02:34:11] Art Bell:  
 There's no question
 
-[02:34:12] Caller 37:  
+[02:34:12] Caller 37 (Bob):  
 About this thing.
 
 [02:34:13] Art Bell:  
 There's no question about it.
 
-[02:34:15] Caller 37:  
+[02:34:15] Caller 37 (Bob):  
 See, there's two sides of this thing, Art. There are some people that will really see progress, while other people are seeing the fall.
 
 [02:34:25] Art Bell:  
 Mm-hmm.
 
-[02:34:25] Caller 37:  
+[02:34:25] Caller 37 (Bob):  
 I'm Bob from Tuskaloosa. But anyway, Art, that's one thing we really need to get a hold of, but you do need to get on something solid. Say you can trust ten times ten being a hundred, can't you, Art?
 
 [02:34:40] Art Bell:  
 Sure.
 
-[02:34:41] Caller 37:  
+[02:34:41] Caller 37 (Bob):  
 Okay. Now we should not get off that. We should not let anyone bring us to doubt whether that's right or wrong, should we, Art?
 
 [02:34:51] Art Bell:  
 No.
 
-[02:34:52] Caller 37:  
+[02:34:52] Caller 37 (Bob):  
 Okay. Now let's take. There are other things that we can know, and we need to get our little bag of knowledge and continue to add to that, and get those wild, hairy ideas, and leave those things in the realm of belief or mabys or they say or something like that. Nice talking to you, Art. Take care, sir. You're holding the road there, man. Well, see
 
 [02:35:16] Art Bell:  

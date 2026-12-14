@@ -451,37 +451,37 @@ Oh, I know, Art. The reason why I wanted to call tonight, I wanted to share with
 [00:32:56] Art Bell:  
 All right. Well, I I'm going to hold it right there because it's getting. sounds like a case that is still being, you know, in the investigation stage, and I'm not so sure that I want to proceed with that line of a discussion. I'm very sorry to hear about that, of course, and you know, you do take your chances when you go to a foreign country. Americans really have to remember that that other countries are a bit more dangerous than America is. Other countries don't have quite the same rights as we are used to here in America. I think a lot of Americans who have not traveled think or feel that these rights are kind of universal. Let me tell you, they're not. And you can get in an awful lot of trouble in a foreign country, without without any recourse as you would have here in America. So check into the laws of wherever you go. It it can be dangerous. Welcome to the Rockies. You're on the air. Hi.
 
-[00:34:04] Caller 9:  
+[00:34:04] Caller 9 (Thomas):  
 Good morning, Art. Or, well, actually, it's not morning there, is it yet?
 
 [00:34:07] Art Bell:  
 Ah, well, that's all right. I think most of it is morning anyway. What's up, sir?
 
-[00:34:12] Caller 9:  
+[00:34:12] Caller 9 (Thomas):  
 Well, I was just wondering. This is Thomas from Alaska. And when you first moved to Pahrump, did you go off grid or anything like that?
 
 [00:34:19] Art Bell:  
 I'm off grid now, sir.
 
-[00:34:20] Caller 9:  
+[00:34:20] Caller 9 (Thomas):  
 You are.
 
 [00:34:21] Art Bell:  
 No. In other words, I have I have the capability to be hooked up to the grid that's here. But no, I'm off grid. I've got solar and wind power.
 
-[00:34:32] Caller 9:  
+[00:34:32] Caller 9 (Thomas):  
 Yeah, that's what I thought. I thought you had mentioned that years ago when I was listening to the show one night. I'm about ready to move a hop, skip and a jump away from you over to Flagstaff, and I was just wondering if you have any good leads on on how to get started into solar and wind power.
 
 [00:34:46] Art Bell:  
 Well, you're going to have to contact. You're going to have to start to do some research, and the best thing you can do is get on the web.
 
-[00:34:53] Caller 9:  
+[00:34:53] Caller 9 (Thomas):  
 Oh, I've been doing that quite a bit.
 
 [00:34:54] Art Bell:  
 Yeah, and and begin to investigate the cost of solar panels. Begin to investigate. Be be very careful when you get to the inverters you're going to use. Assuming that you're going to use the power instead of selling it back, is that correct? Yes. Uh huh. So if you're going to use the power, you've got to be very careful about the inverters you get. You want to get true sine wave inverters, and if you get the right ones, and I don't want to, you know, give a company name here, but if you give get the right ones, you'll have better power, a more pure sine wave, better for your equipment, you know, like CD players and that kind of thing. Then, right, yeah, then the power company could ever deliver to you in a million years.
 
-[00:35:38] Caller 9:  
+[00:35:38] Caller 9 (Thomas):  
 Now, the sine wave-that's the the nice round wave and not a square wave.
 
 [00:35:42] Art Bell:  

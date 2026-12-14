@@ -564,79 +564,79 @@ Okay,
 [01:01:20] Art Bell:  
 Thank you, Art. Thank you, and take care. Now, let us see what we've got here on my vampire line. You are on the air.
 
-[01:01:33] Caller 10:  
+[01:01:33] Caller 10 (Wade):  
 Good morning, Art. This is Wade. Wade, Sarasota, Florida, Sarasota, WKXY.
 
 [01:01:39] Art Bell:  
 Ah, yes.
 
-[01:01:40] Caller 10:  
+[01:01:40] Caller 10 (Wade):  
 Ah, my my, Odyssey began March sixth, nineteen ninety six, in New Orleans, at a place called the Dungeon.
 
 [01:01:50] Art Bell:  
 That's where you met somebody, I take it.
 
-[01:01:53] Caller 10:  
+[01:01:53] Caller 10 (Wade):  
 Ah, just the most amazing place, most amazing thing that ever happened to me. What
 
 [01:01:59] Art Bell:  
 Was it? Tell us.
 
-[01:02:01] Caller 10:  
+[01:02:01] Caller 10 (Wade):  
 Walked in, beautiful gals, white skin, black lips, dark eyes, dark hair, and it was you know four flights up, and it was the most amazing club I've ever been into, and things started to happen from there, and it's been all
 
 [01:02:18] Art Bell:  
 Right. What did what? Now, obviously, don't get into anything pornographic, if you please. But of
 
-[01:02:24] Caller 10:  
+[01:02:24] Caller 10 (Wade):  
 Course.
 
 [01:02:24] Art Bell:  
 But I mean, what what happened to you?
 
-[01:02:28] Caller 10:  
+[01:02:28] Caller 10 (Wade):  
 A feeling of euphoria is the only thing I can say. Euphoria,
 
 [01:02:40] Art Bell:  
 Yeah.
 
-[01:02:41] Caller 10:  
+[01:02:41] Caller 10 (Wade):  
 Well, that was just totally beyond anything I had ever expected. I'm 42. It's were you seduced? Absolutely.
 
 [01:02:50] Art Bell:  
 Did you promise your soul in return for this seduction?
 
-[01:02:54] Caller 10:  
+[01:02:54] Caller 10 (Wade):  
 No, no. It was just one thing that just one thing led to another, and and I have witnesses, and it's just.
 
 [01:03:06] Art Bell:  
 Well, you're saying a lot of things without saying anything. I want you to tell me what happened.
 
-[01:03:12] Caller 10:  
+[01:03:12] Caller 10 (Wade):  
 Rather personal, you know, and and and without getting pornographic, rather personal. It's just a.
 
 [01:03:25] Art Bell:  
 All right. Well, look. From what I read, this letter that I read from the internet, it seemed quite clear that the seduction was occurring to to obtain that person's soul, and that that that that was the trade off.
 
-[01:03:47] Caller 10:  
+[01:03:47] Caller 10 (Wade):  
 Ah, I I don't have a soul. I I had a soul up to March sixth.
 
 [01:03:54] Art Bell:  
 Oh, you so you're saying
 
-[01:03:56] Caller 10:  
+[01:03:56] Caller 10 (Wade):  
 Something happened.
 
 [01:03:57] Art Bell:  
 You're saying you have lost your soul.
 
-[01:04:00] Caller 10:  
+[01:04:00] Caller 10 (Wade):  
 Something has happened. You know, I've been like in a in a bad limbo, a bad karma situation. you know, it's just, but at the same time, it's the most pleasurable thing that you can imagine.
 
 [01:04:16] Art Bell:  
 That's exactly what this other person said. Are you not concerned for your soul?
 
-[01:04:21] Caller 10:  
+[01:04:21] Caller 10 (Wade):  
 Ah, being a Christian as I have been my whole life. Nah,
 
 [01:04:28] Art Bell:  

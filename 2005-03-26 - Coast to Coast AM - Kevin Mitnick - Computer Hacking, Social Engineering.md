@@ -1183,11 +1183,11 @@ Oh my God. Oh, that's so frightening, and and yet and it's all our convenience v
 [01:36:06] Kevin Mitnick:  
 Absolutely. There's the balance. There's the magic balance. And imagine a social engineering attack with wireless. Right? Imagine an industrial spy wants to get access to a company's secrets. So what they do is they will do a little bit of research on on the on the on the person, you know, the family, and what what if the executive, you know, received a gift around Christmas time, purportedly from a company they'd normally do business with, with a wireless access point and with instructions to install it.
 
-[01:36:35] Unknown Speaker 8:  
-What
+[01:36:35] Art Bell:  
+Oh.
 
 [01:36:35] Kevin Mitnick:  
-Are the chances that that executive will just, you know, happily install that at their house, and then they send their operatives, you know, around three to four weeks later, and then they have complete access to the network and will likely be able to break into the executive’s machine or computer, if you will. And then once that executive is VPNed, you know, in other words, connected to the corporation securely from home, the attackers could hijack that person's connection.
+What are the chances that that executive will just, you know, happily install that at their house, and then they send their operatives, you know, around three to four weeks later, and then they have complete access to the network and will likely be able to break into the executive’s machine or computer, if you will. And then once that executive is VPNed, you know, in other words, connected to the corporation securely from home, the attackers could hijack that person's connection.
 
 [01:37:01] Art Bell:  
 Good lord!

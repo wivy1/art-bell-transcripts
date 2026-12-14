@@ -3669,31 +3669,31 @@ Pretty much.
 [02:50:34] Art Bell:  
 All right. Well, I don't know what to say about that. I don't believe it works. If it did, I would have tried it. My does it work? Does anybody know? Can you can you cast a spell and get somebody? West of the Rockies, you're on the air. Hi. Hi. Hello.
 
-[02:50:56] Caller 28:  
+[02:50:56] Caller 28 (Ian):  
 Hello, Art.
 
 [02:50:56] Art Bell:  
 Yes.
 
-[02:50:57] Caller 28:  
+[02:50:57] Caller 28 (Ian):  
 Hey, listen. This is Ian. in in Banning, California. Yes, two things. I can't get your. I want to get you on KVEG. The KBC doesn't come in here worth a hoot. Is any other station out in Palm Springs?
 
 [02:51:12] Art Bell:  
 Sure. I believe you've got an FM station in the Palm Springs area. Yeah. WZ, right? Yeah. How about that?
 
-[02:51:21] Caller 28:  
+[02:51:21] Caller 28 (Ian):  
 Does that carry you? Yes. Okay, I'll give it a try. Hey, another thing. In all fairness, Wayne Green calling. Basically, Neil Armstrong, a liar. How don't you have Neil Armstrong on your program?
 
 [02:51:33] Art Bell:  
 I'd love to.
 
-[02:51:35] Caller 28:  
+[02:51:35] Caller 28 (Ian):  
 Get him on there. Have him give me a call. I don't know him personally, but I.
 
 [02:51:39] Art Bell:  
 Well, that makes two of us. So I can't just call Neil Armstrong up because I don't have his number.
 
-[02:51:45] Caller 28:  
+[02:51:45] Caller 28 (Ian):  
 But I think that'd only be fair because you know I mean that'd have to be a terrible because all the people involved and you know NASA didn't just
 
 [02:51:53] Art Bell:  
@@ -3906,49 +3906,49 @@ And I'll tell you, with the surveys coming in the way they are, it's going to be
 [03:00:48] Art Bell:  
 Like a kid's dream come true, you know. It really is. L.A. is the second largest market in the United States, and we cleaned it up, along with so many others. It's great. Thank you all. It's going to be a good reason for me to celebrate. Probably get stinky faced later this weekend, and I don't do that very frequently. And I think this weekend's going to be an exception. East of the Rockies, you're on the air. Hello.
 
-[03:01:20] Caller 32:  
+[03:01:20] Caller 32 (Rick):  
 Art.
 
 [03:01:21] Art Bell:  
 Yes.
 
-[03:01:22] Caller 32:  
+[03:01:22] Caller 32 (Rick):  
 This is Rick in Greenville, South Carolina, listening to you on W O R D.
 
 [03:01:25] Art Bell:  
 How you doing, Rick?
 
-[03:01:26] Caller 32:  
+[03:01:26] Caller 32 (Rick):  
 Oh, just fine. I wanted to ask you about Gordon Michael.
 
 [03:01:30] Art Bell:  
 Sure.
 
-[03:01:30] Caller 32:  
+[03:01:30] Caller 32 (Rick):  
 I haven't heard you say anything tonight.
 
 [03:01:31] Art Bell:  
 Oh, I read. What do you mean? I didn't say anything. I read the facts from him when I came on the air. Oh, I missed. I missed. I was listening on and off through the night. I see. Well, sorry you missed it. It's on my web page if you want to get it up there.
 
-[03:01:46] Caller 32:  
+[03:01:46] Caller 32 (Rick):  
 Well, don't have a computer, but could you just tell me what basically what his announcement was? Would you mind?
 
 [03:01:51] Art Bell:  
 You mean the part about the end of Greenville?
 
-[03:01:54] Caller 32:  
+[03:01:54] Caller 32 (Rick):  
 Yeah, whatever. No,
 
 [03:01:55] Art Bell:  
 I really can't go over it all right now. Again, I'm sorry. I'll try and get it on either Dreamland or the show Monday night.
 
-[03:02:04] Caller 32:  
+[03:02:04] Caller 32 (Rick):  
 Okay, Doug. And I was real curious. The newsletter that came out. A friend of mine gets his newsletter, and he didn't have anything on the thing about the planet that was on the TV show. You know, was the moon that was going to zip out of orbit of Mars and come his way?
 
 [03:02:15] Art Bell:  
 Phobos, yes.
 
-[03:02:17] Caller 32:  
+[03:02:17] Caller 32 (Rick):  
 Yes.
 
 [03:02:18] Art Bell:  
@@ -4116,46 +4116,46 @@ You know, the thing about Ronald Reagan is Ronald Reagan was a solid politician,
 [03:10:34] Art Bell:  
 All right. Well, that was about what you said. That's, I guess, what I'm referring to. I don't completely disagree with you, no matter what I may think personally of Mr. Clinton. There are certain things that you've got to give him, and that is that the majority of his foreign policy forays have worked out moderately well. There has not yet been a disaster in Bosnia. And if you look back at a great deal of what he's done, with the exception perhaps of Somalia, most of it has worked out. A lot of it, thanks to Jimmy Carter, with regard to the economy, there can be no denying that it is on a fairly even keel. Unless you're out of work right now, the economy nationally looks fairly good. Unemployment went from 5.6 to 5.4 yesterday. Gas taxes are on the way to being repealed. Minimum wage may take a moderate rise. It looks like Dole is signing on to that right now. So that much you've got to give him, and if you give him that much, the odds are he's going to be reelected. Mix into that a dour Dole, and you've got almost a sure re-election. Now, what another four years of Bill Clinton, particularly should he bring a a congressional majority with him? For many of us, represent an absolute terror because, of course, then he'll be able to do exactly what he wants to do. And four years of an unfettered Bill Clinton scare the hell out of me. I think a great president is one who is proactive. And I don't think Mr. Clinton can earn the title of a great president basically, you know, by being there while things go okay. A great president is a man who actually does something. Granted, things have been going okay for Bill Clinton. I think Ronald Reagan was a great president, and I can tell you why. For one thing, he solidified and virtually ended the Cold War by, in effect, outbidding the Russians. I give him credit for that. That's something he proactively did. Whether it was real or not, SDI scared the you know what out of the Russians, and they decided they didn't have the money to compete with it, and they didn't. We did have an arms race. It was very costly. Mr. Reagan had to compromise with Congress in order to do it. He restored the military because during the Carter administration it was, and along with the CIA, I might add, gutted and weak. And so I give Mr. Credit, Mr. Reagan credit, for being very proactive, and he did things. To me, that is a great president. A Mr. Clinton so far has, as a doctor is required to do, done no harm, and things have gone okay. So he'll be remembered well if things continue to go okay. But being crowned as a great president, I don't think so. He's not yet earned that title. East of the Rockies, you're on the air.
 
-[03:14:14] Caller 36:  
+[03:14:14] Caller 36 (Les):  
 Hi, Art. How you doing?
 
 [03:14:15] Art Bell:  
 Fine.
 
-[03:14:16] Caller 36:  
+[03:14:16] Caller 36 (Les):  
 This is Les from Elk River, Minnesota.
 
 [03:14:19] Art Bell:  
 Yes, sir.
 
-[03:14:20] Caller 36:  
+[03:14:20] Caller 36 (Les):  
 I just want to compliment you on your Dreamland a couple weeks ago on Bigfoot.
 
 [03:14:24] Art Bell:  
 Oh yes.
 
-[03:14:25] Caller 36:  
+[03:14:25] Caller 36 (Les):  
 Awesome. I recorded it.
 
 [03:14:26] Art Bell:  
 Yes. Wasn't that good?
 
-[03:14:27] Caller 36:  
+[03:14:27] Caller 36 (Les):  
 Yeah. And I kind of got a request. The reason I recorded it is I wanted to get both of your Bigfoot yells on tape.
 
 [03:14:33] Art Bell:  
 Yes.
 
-[03:14:34] Caller 36:  
+[03:14:34] Caller 36 (Les):  
 And I only got the one. I was wondering if you could play the other one for me.
 
-[03:14:39] Caller 36:  
+[03:14:39] Caller 36 (Les):  
 That would be awesome, Art.
 
 [03:14:40] Art Bell:  
 It would, huh? All right, I'll do it.
 
-[03:14:43] Caller 36:  
+[03:14:43] Caller 36 (Les):  
 Okay. Thanks a lot. All right.
 
 [03:14:44] Art Bell:  

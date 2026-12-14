@@ -1429,61 +1429,61 @@ Well, that sounds good. I love your show. I I've only been listening for a coupl
 [01:32:24] Art Bell:  
 Well, I'm glad you enjoy it, sir. Yes, take a little stroll in the woods. Take a tape recorder with you, and that way, if there's an attack, I doubt the chupacabra would want to eat the radio or the tape recorder. So there'd be a record left. Probably awful. All we'd hear is munching sounds, or maybe just one, and then you'd be gone. East of the Rockies? No, make that first-time caller line. You're on the air.
 
-[01:32:53] Caller 12:  
+[01:32:53] Caller 12 (Jeff):  
 Art?
 
 [01:32:53] Art Bell:  
 Yes?
 
-[01:32:54] Caller 12:  
+[01:32:54] Caller 12 (Jeff):  
 This is Jeff from Tucson, Arizona.
 
 [01:32:56] Art Bell:  
 How you doing, Jeff? I heard chupacabras down in Arizona now.
 
-[01:32:59] Caller 12:  
+[01:32:59] Caller 12 (Jeff):  
 I haven't heard anything about it. To tell you the truth, I wasn't really calling about that.
 
 [01:33:03] Art Bell:  
 Well, that's quite all right. But he's down there, so watch yourself.
 
-[01:33:06] Caller 12:  
+[01:33:06] Caller 12 (Jeff):  
 All right. Well, you know, the first thing I want to let you know is that you know I'm I'm 23 years old, and I believe I've been listening to you for at least 10 years. All right. That Grew up in Phoenix, and I listened to you on KFOI, and I just wanted to let you know that you've been a part of my well, pretty much my subconscious for most of the time, but my my conscious listening for a couple of years now.
 
 [01:33:26] Art Bell:  
 Well, that's good to know.
 
-[01:33:27] Caller 12:  
+[01:33:27] Caller 12 (Jeff):  
 Yeah. I had two things. First thing is you can answer this maybe after I get off the air.
 
 [01:33:34] Unknown Speaker 14:  
 All right.
 
-[01:33:34] Caller 12:  
+[01:33:34] Caller 12 (Jeff):  
 But I was taking a trip up to Alaska to do the work on the fishing boats and possibly in the canneries and stuff. And I understood that I heard that you talked a couple times about how you lived up there, and I was wondering if you had any advice for me.
 
 [01:33:49] Art Bell:  
 Any advice for you?
 
-[01:33:50] Caller 12:  
+[01:33:50] Caller 12 (Jeff):  
 Well, yeah, I mean, you know, I mean, on how things work up there. I heard some stories about, you know, I mean, you know, ornery fishing fishing captains, you know, kind of throwing you overboard if they didn't like you or wanted to, you know, they wanted to get some profit off you or something like that. And
 
 [01:34:05] Art Bell:  
 Really,
 
-[01:34:06] Caller 12:  
+[01:34:06] Caller 12 (Jeff):  
 Well, I heard stories about it. Well,
 
 [01:34:07] Art Bell:  
 One of the best places you one of the best places you can go in Alaska, sir, is in Kodiak, Alaska. Now, I've got an affiliate in Kodiak where they do a lot of fishing, commercial fishing, and canning and processing. And so, if you like, we'll see if we can get hold of somebody in Kodiak.
 
-[01:34:21] Caller 12:  
+[01:34:21] Caller 12 (Jeff):  
 Okay, yeah, I'll listen the rest of the night. You're on. I'm in Tucson right now, and I'm listening on KTUC 1400 here.
 
 [01:34:28] Art Bell:  
 You bet.
 
-[01:34:28] Caller 12:  
+[01:34:28] Caller 12 (Jeff):  
 And I'll be listening until you know until four o'clock when you get off. The other thing I was wondering about is, you know, you have a lot of militia, you know, type people on here, and you know, a lot of I guess would to be described as right wing type guys. And I was wondering if you yourself, you live in in well, I guess in western Western Nevada, if you yourself own any firearms, and if so, what kind?
 
 [01:34:51] Art Bell:  
@@ -1822,61 +1822,61 @@ Well, thank you, Art.
 [01:48:15] Art Bell:  
 Thank you, my friend. Take care. West of the Rockies, you're on the air. Good morning.
 
-[01:48:19] Caller 18:  
+[01:48:19] Caller 18 (Ed):  
 Oh, hi, Art. This is Ed in Finland, California.
 
 [01:48:22] Art Bell:  
 How you doing?
 
-[01:48:23] Caller 18:  
+[01:48:23] Caller 18 (Ed):  
 Okay. A couple things. One about the chupacabra.
 
 [01:48:27] Art Bell:  
 Yes.
 
-[01:48:27] Caller 18:  
+[01:48:27] Caller 18 (Ed):  
 Has they ever heard any noise from this creature? Does it make a sound or?
 
 [01:48:34] Art Bell:  
 You know, that's a very good question, and I'm not really familiar whether it does normally make a sound or what.
 
-[01:48:40] Caller 18:  
+[01:48:40] Caller 18 (Ed):  
 Because if it could, you know, you could, I guess, have a chupacabra call, and maybe call this thing in and see what happens because I
 
 [01:48:50] Art Bell:  
 Don't think that'd be such a good idea. Why would you want to call something like that toward you?
 
-[01:48:55] Caller 18:  
+[01:48:55] Caller 18 (Ed):  
 Well, of course you want to capture it. Be ready to capture it. That's the main thing. But you had a recording of the Bigfoot scream.
 
 [01:49:07] Art Bell:  
 No, I like this one better. Out. By the way, that's a wave file now available on my web page as a wave file for anybody who wants it.
 
-[01:49:17] Caller 18:  
+[01:49:17] Caller 18 (Ed):  
 Well, my other question is: Have you ever had anybody talking about electric vehicles and if they're going to ever be practical?
 
 [01:49:25] Art Bell:  
 Oh yes, I certainly have, and I'm particularly fascinated with that whole thing, so we'll try and find another guest who will talk about that electric vehicles. I'd love to have one. I'd love to have one. Wouldn't that be neat? Hey, listen. If you are listening to us outside the USA, I always forget to do this, and I've sort of been putting it off until we get on short wave. But you know, we have so many big 50,000 watt affiliates that you can hear us outside the USA. Of course, internet real audio takes us around the world. So if you're somewhere else in the world, anywhere else, you can call us toll free. We have the world's first true toll free international line, and here's how you do it. You call. Just pick up the telephone, no matter what country you're in, and get the AT&T direct access number for your country. They differ from country to country, or if you have to get hold of the AT&T operator, and call us at eight hundred eight nine three zero nine zero three. That's the way you get hold of us internationally. Eight hundred eight nine three zero nine zero three, and for you it'll be toll-free. Won't cost you a penny, not a penny, to call from anywhere in the world. And I've been neglectful in giving out that number, so there you've got it. Shortly, we'll be on short wave. We're working very, very hard on that. East of the Rockies, you're on the air. Hi.
 
-[01:51:07] Caller 19:  
+[01:51:07] Caller 19 (Tim):  
 Hi, Art. This is Tim in Minneapolis.
 
 [01:51:08] Art Bell:  
 Yes, sir.
 
-[01:51:09] Caller 19:  
+[01:51:09] Caller 19 (Tim):  
 If I called yesterday about a dream sheet for a ballot box, do you remember that?
 
 [01:51:13] Art Bell:  
 Yes. Uh huh.
 
-[01:51:13] Caller 19:  
+[01:51:13] Caller 19 (Tim):  
 I was you went off the air here in Minneapolis, and I was wondering, was there any reaction to that or?
 
 [01:51:18] Art Bell:  
 No, there wasn't. Only yours. People did not pick up on it. Don't ask me why. Okay.
 
-[01:51:23] Caller 19:  
+[01:51:23] Caller 19 (Tim):  
 Well, I guess we'll leave it alone then. That's all I wanted to talk about.
 
 [01:51:27] Art Bell:  
@@ -2305,19 +2305,19 @@ Hi, Art.
 [02:05:56] Art Bell:  
 Yes. Hello.
 
-[02:05:57] Caller 31:  
+[02:05:57] Caller 31 (Corey):  
 Hi. This is Corey from Vancouver, Washington.
 
 [02:05:59] Art Bell:  
 Corey, you're breaking up a little bit, partner.
 
-[02:06:02] Caller 31:  
+[02:06:02] Caller 31 (Corey):  
 Oh, I'm on a cell phone. I'm sorry about that.
 
 [02:06:05] Art Bell:  
 Turn, turn your radio off, Corey.
 
-[02:06:06] Caller 31:  
+[02:06:06] Caller 31 (Corey):  
 Okay. I just wanted to find out if there's anything going on with the tethered satellite. I haven't heard anything about that.
 
 [02:06:13] Art Bell:  
@@ -2638,31 +2638,31 @@ Yes. I was wondering if you could tell me what Gordon Cooper had to say on paran
 [02:29:39] Art Bell:  
 Sure. Yes, I will. He said that when he was at Edwards Air Force Base, there was a flying saucer that came down and landed. He, moreover, stated that a military film crew, who happened to be filming some training exercises, filmed this flying saucer. And when it landed, they rushed toward it, filming as they went. It lifted off, retracted its landing gear, and shot straight up like a bat out of hell. And that they got all of this on film. A report was filed. The film was sent to Washington. It's not been seen since. That came from Gordon Cooper. U.S. astronaut Gordon Cooper. Believe it if you wish. West of the Rockies, you're on the air. Hello.
 
-[02:30:42] Caller 42:  
+[02:30:42] Caller 42 (Robert):  
 Hi, Art. This is Robert in Everett.
 
 [02:30:44] Art Bell:  
 Robert in Everett, yes.
 
-[02:30:47] Caller 42:  
+[02:30:47] Caller 42 (Robert):  
 Listen, back about nineteen ninety four, when you used to have your show out of Vegas, right? Yes. Okay, you had Al Belicon. Yes. And he talked about an experiment and sex in space. Do you remember that?
 
 [02:31:01] Art Bell:  
 An experiment where?
 
-[02:31:02] Caller 42:  
+[02:31:02] Caller 42 (Robert):  
 In space.
 
 [02:31:03] Art Bell:  
 No, he talked about the Philadelphia experiment.
 
-[02:31:07] Caller 42:  
+[02:31:07] Caller 42 (Robert):  
 Oh, but somebody calling asking me, " Has there ever been sex in space? " You don't remember that? And he said it was like, like the dolphins do in water. It took three of them to do it. I remember that.
 
 [02:31:18] Art Bell:  
 I, well, okay.
 
-[02:31:20] Caller 42:  
+[02:31:20] Caller 42 (Robert):  
 Okay.
 
 [02:31:21] Art Bell:  

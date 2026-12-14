@@ -1809,25 +1809,25 @@ Oh, how you doing, Art?
 [02:30:04] Art Bell:  
 Oh, all right.
 
-[02:30:04] Caller 3:  
+[02:30:04] Caller 3 (Ted):  
 This is Ted in Houston.
 
 [02:30:05] Art Bell:  
 Yes, sir.
 
-[02:30:05] Caller 3:  
+[02:30:05] Caller 3 (Ted):  
 I sort of want to echo the last caller and and give a more realistic echo to the facts that you began the last segment with. Two nights ago, I was trying to find sources of renutrient or Fioron on the internet, and apparently they've been put under FDA control and restriction by a new law that just went into effect three days ago, because there is again some possibility for abuse of these medications. But for the most part, for the most people that use them, they're very positive medicines.
 
 [02:30:42] Art Bell:  
 Are
 
-[02:30:43] Caller 3:  
+[02:30:43] Caller 3 (Ted):  
 You there?
 
 [02:30:45] Art Bell:  
 Well, I'm here.
 
-[02:30:46] Caller 3:  
+[02:30:46] Caller 3 (Ted):  
 Yeah.
 
 [02:30:47] Art Bell:  

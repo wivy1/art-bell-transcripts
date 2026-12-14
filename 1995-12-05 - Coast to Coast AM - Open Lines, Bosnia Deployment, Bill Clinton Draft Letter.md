@@ -1064,115 +1064,115 @@ Uh huh. No, I didn't, and I really cannot imagine that's what it would mean beca
 [01:20:09] Caller 17:  
 This
 
-[01:20:10] Caller 18:  
+[01:20:10] Caller 17:  
 Clinton, there hasn't made any sense since
 
 [01:20:12] Caller 17:  
 He's
 
-[01:20:12] Caller 18:  
+[01:20:12] Caller 17:  
 Been in in office.
 
 [01:20:14] Art Bell:  
 Well, that's a different argument.
 
-[01:20:16] Caller 18:  
+[01:20:16] Caller 17:  
 I
 
 [01:20:16] Art Bell:  
 Think.
 
-[01:20:17] Caller 18:  
+[01:20:17] Caller 17:  
 I don't.
 
 [01:20:17] Art Bell:  
 I hope. I I will find out about it and we'll talk about it.
 
-[01:20:20] Caller 18:  
+[01:20:20] Caller 17:  
 Okay.
 
 [01:20:21] Art Bell:  
 All right. Thank you very much. Why would you give away what you just negotiated? First time caller line. You're on the air.
 
-[01:20:28] Caller 18:  
+[01:20:28] Caller 18 (Ken):  
 Yeah.
 
 [01:20:29] Art Bell:  
 Sorry. Hello. This
 
-[01:20:30] Caller 18:  
+[01:20:30] Caller 18 (Ken):  
 Is Ken from Cincinnati.
 
 [01:20:31] Art Bell:  
 Hello, Ken.
 
-[01:20:33] Caller 18:  
+[01:20:33] Caller 18 (Ken):  
 Getting you on WJR
 
 [01:20:34] Art Bell:  
 In
 
-[01:20:34] Caller 18:  
+[01:20:34] Caller 18 (Ken):  
 Detroit.
 
 [01:20:35] Art Bell:  
 It's a big one, isn't it?
 
-[01:20:36] Caller 18:  
+[01:20:36] Caller 18 (Ken):  
 Sure is, but
 
 [01:20:37] Art Bell:  
 It
 
-[01:20:37] Caller 18:  
+[01:20:37] Caller 18 (Ken):  
 Is fading a
 
 [01:20:38] Art Bell:  
 Little in
 
-[01:20:38] Caller 18:  
+[01:20:38] Caller 18 (Ken):  
 And out tonight. But
 
 [01:20:40] Art Bell:  
 Well, that's what it does.
 
-[01:20:42] Caller 18:  
+[01:20:42] Caller 18 (Ken):  
 I want to respectfully disagree with you on the Michael New decision.
 
 [01:20:47] Art Bell:  
 All right.
 
-[01:20:47] Caller 18:  
+[01:20:47] Caller 18 (Ken):  
 I know people that, incidentally, that are working in the Pat Buchanan campaign that are trying to get his father to appear with Pat.
 
 [01:20:55] Art Bell:  
 Why? I heard Pat Buchanan comment on the Michael New thing on Meet the press, and Mr. Buchanan's comment was that Michael New should obey a lawful order.
 
-[01:21:06] Caller 18:  
+[01:21:06] Caller 18 (Ken):  
 I believe he since modified that opinion. That was several weeks ago.
 
 [01:21:10] Art Bell:  
 Okay, and what has he said since?
 
-[01:21:12] Caller 18:  
+[01:21:12] Caller 18 (Ken):  
 Well, I don't want to put words in his mouth exactly, but he has adopted a more sympathetic attitude toward it.
 
 [01:21:18] Art Bell:  
 I see.
 
-[01:21:18] Caller 18:  
+[01:21:18] Caller 18 (Ken):  
 But if I could quote just one sentence here from the Army Field Manual, which I understand Michael New is going to use to defend himself, it says, " Moral courage is as important as physical courage. You show moral courage when you do something based on one of your values or moral principles, knowing that the action may not be in your best interest. It takes special courage to support unpopular decisions, stand up for your beliefs, and what you know is right. If you believe you are right, after sober and considered judgment, hold your position. That's right out of the Army Field Manual under military leadership.
 
 [01:21:54] Art Bell:  
 You know what? It sounded just exactly like what Bill Clinton wrote to in that letter that I read in the first hour.
 
-[01:22:01] Caller 18:  
+[01:22:01] Caller 18 (Ken):  
 Yes, but the big difference there is Michael New puts America first, and Bill Clinton puts an international one-world government philosophy first. And I believe it would be a good precedent. In fact, there's already another Staff Sergeant named Sudweeks that has followed New. He's stationed in America, but he has said he would not wear the UN insignia either.
 
 [01:22:23] Art Bell:  
 Well, then he also is disobeying a lawful order and ought to be court-martialed.
 
-[01:22:28] Caller 18:  
+[01:22:28] Caller 18 (Ken):  
 Well, that's where where we disagree because I believe it could set
 
 [01:22:32] Art Bell:  

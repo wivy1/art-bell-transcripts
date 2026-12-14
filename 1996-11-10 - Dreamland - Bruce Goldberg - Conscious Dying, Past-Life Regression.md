@@ -1183,13 +1183,13 @@ It's called a dissociated state. It's very common.
 [01:08:41] Art Bell:  
 All right, got you. Back to the lines we go. First time caller line, your turn with Dr. Bruce Goldberg. Hi.
 
-[01:08:46] Caller 5:  
+[01:08:46] Caller 5 (Randy):  
 Hi, all right.
 
 [01:08:47] Art Bell:  
 Hi, where are you, sir?
 
-[01:08:48] Caller 5:  
+[01:08:48] Caller 5 (Randy):  
 This is Randy, and I live in St. Louis.
 
 [01:08:51] Art Bell:  
@@ -1198,25 +1198,25 @@ All right.
 [01:08:51] Bruce Goldberg:  
 Hi, Randy.
 
-[01:08:52] Caller 5:  
+[01:08:52] Caller 5 (Randy):  
 Hi, hi, Dr. Goldberg. I, I'm one of those people that try and try to to have an out of body experience, but been able to, but when I go to bed, quite real often, I have that sleep paralysis.
 
 [01:09:07] Bruce Goldberg:  
 Okay, you're describing now. This is now what's going on here. But the problem, I'm sure that one of your goals, Randy, is that you'd like to do this during the day and not just before going to bed.
 
-[01:09:16] Caller 5:  
+[01:09:16] Caller 5 (Randy):  
 Right.
 
 [01:09:16] Bruce Goldberg:  
 It
 
-[01:09:16] Caller 5:  
+[01:09:16] Caller 5 (Randy):  
 Scares me.
 
 [01:09:17] Bruce Goldberg:  
 Right. And you might also want to lighten up the the the numbing of the arms and legs and what you're calling the paralysis. Right. Right. Okay. You can do that. Let me show you a much better way of doing that. If you just do like, let's say you play an out of body experience tape. It doesn't. There's a million of them on the market. That's not really going to solve your problem. What I would suggest, what I do with my patients is I teach them to do the super conscious mind tap technique first. This is accessing your higher self. And remember, I told you earlier, if you listen to the early part of the show, the conscious out of body experience is a melding of the superconscious mind tap with the out of body experience that eliminates pretty much the paralysis, unless you're a somnambul patient, which is very rare. Right. So now what you can do is access the higher self, which will get you out of the body smoother and faster, eliminate most, if not all, of what you would consider to be discomforting side effects like the numbing or you call paralysis. That's
 
-[01:10:03] Caller 5:  
+[01:10:03] Caller 5 (Randy):  
 What I think that maybe there is something I don't know evil or wrong about it because because one time I was I was paralyzed in a in darkness to start coming in.
 
 [01:10:16] Bruce Goldberg:  
