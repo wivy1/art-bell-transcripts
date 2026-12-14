@@ -878,19 +878,19 @@ Right.
 Anyway, this is fascinating, and so this is real. It works. The people can go see for themselves, try it for themselves, and I guess we need to do something about it.
 
 [00:55:48] Wayne Green:  
-One of the major funders, excuse me, in this field is Toyota, and indeed, doctors Pons and Fleischman were so humiliated by the media response to the few laboratories that said, " Oh, this is baloney," and of course, the the newspapers love anything negative like that and played it up big. Well, Toyota came along to Pons and Fleischman and said, " Look, we'll build you the laboratory of your dreams anywhere in the world. Where would you like it?" And they are now in a twenty-five million-dollar laboratory over in the French Riviera. Thank you.
+One of the major funders, excuse me, in this field is Toyota, and indeed, doctors Pons and Fleischmann were so humiliated by the media response to the few laboratories that said, " Oh, this is baloney," and of course, the the newspapers love anything negative like that and played it up big. Well, Toyota came along to Pons and Fleischmann and said, " Look, we'll build you the laboratory of your dreams anywhere in the world. Where would you like it?" And they are now in a twenty-five million-dollar laboratory over in the French Riviera. Thank you.
 
 [00:56:25] Art Bell:  
 Well, they've got good taste. Now, how are they doing? I mean, are we getting any reports, or is it all now proprietary information?
 
 [00:56:35] Wayne Green:  
-We were getting reports up until just a little over a year ago, and then all of a sudden the lid went on, and there's been no more reports coming out. So I expect that we will be seeing a Toyota car within a year or two, maybe three, that is powered by a power source that just will keep on going. Indeed, the last time that we saw anything from them, Dr. Fleischman was on British television
+We were getting reports up until just a little over a year ago, and then all of a sudden the lid went on, and there's been no more reports coming out. So I expect that we will be seeing a Toyota car within a year or two, maybe three, that is powered by a power source that just will keep on going. Indeed, the last time that we saw anything from them, Dr. Fleischmann was on British television
 
 [00:57:01] Wayne Green:  
 In
 
 [00:57:02] Wayne Green:  
-An interview, and he held up a bottle about the size of a thermos bottle. And they said, " Well, Dr. Fleischman, you know how much power can you get out of that little thing?" And he says, " Oh, about ten thousand watts."
+An interview, and he held up a bottle about the size of a thermos bottle. And they said, " Well, Dr. Fleischmann, you know how much power can you get out of that little thing?" And he says, " Oh, about ten thousand watts."
 
 [00:57:13] Art Bell:  
 What?
@@ -1007,10 +1007,10 @@ Okay, Wayne. Here's kind of a wrap. Thanks.
 Oh, by the way, all right. Yes. This is you know this is a brand new field. It is mostly empirical. That means that people just test this, that, the other thing. So there's a ground floor opportunity for inventors or tinkerers to get in there and be the next Bill Gates, the next Steve Jobs, in this field, because there's almost nothing going on in the United States in this field other than Dr. Patterson. So there's just an enormous opportunity. It doesn't take long to learn the fundamentals of this. Indeed, I have a little booklet out that I mentioned last time on books. You're crazy if you haven't read, and several of these give you the fundamentals that go into cold fusion. For instance, there's one by Louis Curvran about transmutation, biological transmutation. Another one by Michio Kushi on the philosopher's stone that has to do with transmutation. And once you read these, you're pretty well in on the ground floor of how to go ahead and start developing your own experiments.
 
 [01:04:33] Art Bell:  
-All right, Wayne. Here comes here comes a bit of a wrap. Art, thanks to Wayne Green's pushing computers over the years, a great number of young people who might have taken up ham radio as a hobby instead took up computers. The result is ham radio is becoming an old man's hobby. Signed, Charlie, also a ham, ARL life member. So there, there you are. Answer, answer that one.
+All right, Wayne. Here comes here comes a bit of a wrap. Art, thanks to Wayne Green's pushing computers over the years, a great number of young people who might have taken up ham radio as a hobby instead took up computers. The result is ham radio is becoming an old man's hobby. Signed, Charlie, also a ham, ARRL life member. So there, there you are. Answer, answer that one.
 
 [01:04:57] Wayne Green:  
-Well, we've always had a lot of other attractions, and if you promote something, you sell it. And the ARL has done virtually nothing in recent years to promote amateur radio in the general media. Back in the old days, when amateur radio was growing at eleven percent per year, the ARL was doing promotion. When somebody new got a license, they sent out notices to the local newspapers. When somebody would get an award, they would send out notices to the newspapers. So there was a constant mentioning of amateur radio in newspapers and and so forth. But that all stopped.
+Well, we've always had a lot of other attractions, and if you promote something, you sell it. And the ARRL has done virtually nothing in recent years to promote amateur radio in the general media. Back in the old days, when amateur radio was growing at eleven percent per year, the ARRL was doing promotion. When somebody new got a license, they sent out notices to the local newspapers. When somebody would get an award, they would send out notices to the newspapers. So there was a constant mentioning of amateur radio in newspapers and and so forth. But that all stopped.
 
 [01:05:41] Art Bell:  
 All right, let's move on a little bit. Last time you were on, you talked to us about I don't know if it's a cure for AIDS. I guess you have to be careful what you say here. But it it well, it
@@ -2269,7 +2269,7 @@ Well, all of the other physicists think though
 Think so. Well, I think I don't think it's now at RPI. I don't think it works the way you say it does.
 
 [01:57:31] Wayne Green:  
-Well, at RPI, as I recall reading in the RPI Review, you were successful in duplicating Pons and Fleischman's. No,
+Well, at RPI, as I recall reading in the RPI Review, you were successful in duplicating Pons and Fleischmann's. No,
 
 [01:57:39] Caller 9:  
 No, we weren't.
@@ -2308,7 +2308,7 @@ Okay, I really didn't want to get into a technical conversation on twin new on C
 All right, caller.
 
 [01:59:23] Caller 9:  
-Okay, okay. Here's the thing. I don't think that your magazine is credible because I remember in the late ' 70s. But you haven't read it. No, it's my turn. I let you talk. You let me talk. When I was in the late ' 70s, I saw this antenna theory come out in Lyndon Larusso's Fusion magazine. Do you think that's a credible magazine? No. Okay. Well, that's where this theory first came out of this antenna theory for AIDS. And now you're saying that col you know col fusion's going down the same road. You can't duplicate the experiments of Pons and Fleischman. No one has been able to do it.
+Okay, okay. Here's the thing. I don't think that your magazine is credible because I remember in the late ' 70s. But you haven't read it. No, it's my turn. I let you talk. You let me talk. When I was in the late ' 70s, I saw this antenna theory come out in Lyndon Larusso's Fusion magazine. Do you think that's a credible magazine? No. Okay. Well, that's where this theory first came out of this antenna theory for AIDS. And now you're saying that col you know col fusion's going down the same road. You can't duplicate the experiments of Pons and Fleischmann. No one has been able to do it.
 
 [02:00:00] Wayne Green:  
 You're wrong.
