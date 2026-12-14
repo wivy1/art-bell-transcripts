@@ -3086,10 +3086,10 @@ Yeah, I'll tell you one thing for sure, though, it's a damn sight easier to drop
 That's for sure. Can we do something? Would you be willing to like hold open the first time caller line for somebody that's already met me and has a fidget? And we already did that. And look,
 
 [02:28:19] Art Bell:  
-I know they're out there because I got a million emails from them. So I'd like
+I know they're out there because I got a million emails from them.
 
 [02:28:23] Mr. Fidget:  
-To talk to somebody that hasn't seen me for a few years or at least a few months. That's not in Santa Cruz.
+So I'd like to talk to somebody that hasn't seen me for a few years or at least a few months. That's not in Santa Cruz.
 
 [02:28:29] Art Bell:  
 All right. Hold on, we'll do that.
