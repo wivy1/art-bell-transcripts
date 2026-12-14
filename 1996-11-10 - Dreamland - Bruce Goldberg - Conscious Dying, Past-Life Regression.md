@@ -755,49 +755,49 @@ Money back guaranteed. No, it's a lifetime money back. It's a future life money 
 [00:50:37] Art Bell:  
 All right, look, I would like to take few calls, so let's spread it around around a little bit. So, east the Rockies, you're on the air with Doctor Bruce Goldberg. Hi.
 
-[00:50:44] Caller 1:  
+[00:50:44] Caller 1 (Sue):  
 Hi. Thank you for taking that call. Sure.
 
 [00:50:46] Art Bell:  
 Where Where are you?
 
-[00:50:47] Caller 1:  
+[00:50:47] Caller 1 (Sue):  
 I'm actually calling from Bemidji, Minnesota, from Stillwater originally. All right. Oh. and I want to thank you, Mr. Bell, for your show. As I'm really learning a lot, and I appreciate you're putting those kind of shows on. Thank you. Thank you. I'd quickly like to get to a couple. What's your name
 
 [00:51:04] Bruce Goldberg:  
 Now?
 
-[00:51:05] Caller 1:  
+[00:51:05] Caller 1 (Sue):  
 Pardon me.
 
 [00:51:05] Bruce Goldberg:  
 What's your first name?
 
-[00:51:06] Caller 1:  
+[00:51:06] Caller 1 (Sue):  
 Sue.
 
 [00:51:07] Bruce Goldberg:  
 Sue.
 
-[00:51:07] Caller 1:  
+[00:51:07] Caller 1 (Sue):  
 Suey. Sue. Yeah. Hi. I had had a couple of spontaneous out-of-body experiences when I was fairly young and didn't know what they were until I started reading some literature about astral projection and out-of-body experiences. Right. And when I tried to start practicing it to do it consciously, I had an experience one of the first times I tried it of there being this kind of flash of blue light in the room, and it felt like there was a hand in front of my face, about an inch above my nose, and I heard this voice say, " No," and I never tried
 
 [00:51:49] Bruce Goldberg:  
 It
 
-[00:51:49] Caller 1:  
+[00:51:49] Caller 1 (Sue):  
 Again.
 
 [00:51:50] Bruce Goldberg:  
 All right. Now, this hand that said no. Did you feel any kind of a feeling of like impending doom or negativity or positivity or anything in between when you had that experience? It
 
-[00:51:59] Caller 1:  
+[00:51:59] Caller 1 (Sue):  
 Was like someone was protecting me and saying, " Don't do this. It's
 
 [00:52:04] Bruce Goldberg:  
 Dangerous." Oh, but that's not. But that's not my question. My question was, did you feel yourself uncomfortable as a result of that instruction or the presence of that blue light, if you will?
 
-[00:52:15] Caller 1:  
+[00:52:15] Caller 1 (Sue):  
 Uncomfortable in the sense that it. I was afraid that I was doing something dangerous, and that was. Let me give you a snapshot.
 
 [00:52:22] Bruce Goldberg:  

@@ -702,7 +702,7 @@ I've
 [01:04:56] Art Bell:  
 Been saying that right along, sir. Right along.
 
-[01:05:00] Caller 11:  
+[01:05:00] Caller 10:  
 Are you going to vote Libertarian or what?
 
 [01:05:03] Art Bell:  
@@ -711,61 +711,61 @@ I'll be damned if I know. I'm right now politically. I'm out in the cold, adrift
 [01:05:27] Caller 10:  
 So I'll
 
-[01:05:27] Caller 11:  
+[01:05:27] Caller 10:  
 Keep true to my word.
 
 [01:05:29] Art Bell:  
 All right, deal. Let's see you. You see, I don't just I don't just do a talk show. I'm a talk show listener. I listen to talk shows, lots of talk shows, and there are some fairly frequent callers like this caller. And and I don't frankly mind being slammed. And and and to fill you in, he called me a big sellout. Is what he did. Went on another station, said, " A sellout like Ding Dong, or I forget how he referred to me, Tinker Bell, I think, something like that." Then I'm a sellout because I come on here and tell you what I really believe, as opposed to being some sort of cheerleader. And you know, it's free country, and I'm a public person, and he's welcome to take a shot at me. It's just that I just didn't have him do it face to face. So that was what that was all about. I listen to talk radio too. West of the Rockies, you're on the air.
 
-[01:06:37] Caller 11:  
+[01:06:37] Caller 11 (Pablo):  
 Hey, Art.
 
 [01:06:37] Art Bell:  
 Hello.
 
-[01:06:38] Caller 11:  
+[01:06:38] Caller 11 (Pablo):  
 Hi. Thanks for taking my call.
 
 [01:06:39] Art Bell:  
 Yes, sir.
 
-[01:06:39] Caller 11:  
+[01:06:39] Caller 11 (Pablo):  
 Pablo in Santa Rosa, California.
 
 [01:06:41] Art Bell:  
 Yes, sir.
 
-[01:06:42] Caller 11:  
+[01:06:42] Caller 11 (Pablo):  
 It was 100 degrees yesterday.
 
 [01:06:44] Art Bell:  
 Yeah, I know. It's really hot out west. We got a big high pressure system, and the the jet stream is coming down in the middle of the country and curling its way east.
 
-[01:06:55] Caller 11:  
+[01:06:55] Caller 11 (Pablo):  
 Yeah, it's helping the crop out here, the wine crop.
 
 [01:06:57] Art Bell:  
 Mm-hmm.
 
-[01:06:59] Caller 11:  
+[01:06:59] Caller 11 (Pablo):  
 Want to commend you for telling a radio free American guy. I think you caught him off guard on that a little bit.
 
 [01:07:04] Art Bell:  
 Well, I disagree
 
-[01:07:06] Caller 11:  
+[01:07:06] Caller 11 (Pablo):  
 With him because when he called, I don't. Well, he's always on one candidate, and then he's so anti-Clinton, and I don't think he has an open mind about Clinton. Which, unfortunately, I voted for Clinton, but I just didn't like him and Bush.
 
 [01:07:17] Art Bell:  
 Well, all right. Now he'll accuse me of saying this, but since we're on the subject, his closed mind on on Clinton blinded him to what was going on in his in his own beloved party, and I'll just leave it at that.
 
-[01:07:33] Caller 11:  
+[01:07:33] Caller 11 (Pablo):  
 Well, thing about Pat Buchanan and like Jesse Jackson and guys like that, Jerry Brown. Those guys, I mean, they're smart as anything, but they just don't know. Like Clinton, and with the debate other day, he was cool, he was calm. You know, he just knows when to say, when to shut up, and not when they when to talk. You know, crazy. The other day, with the other night in the debate, when Dole said, " Well, I'm not going to mention anything about Whitewater," I thought that was kind of a cheap shot. Well, if you're going to bring that up, you might as well go go after him because you know it just. And then the next day, a couple days yesterday, calls him a bozo, and he said he wasn't going to do his name calling. I just don't, you know, get the guy is just I don't know. Dole is, you know, he's two weeks to the election, and you should watch every single word he says.
 
 [01:08:22] Art Bell:  
 It's done, sir.
 
-[01:08:23] Caller 11:  
+[01:08:23] Caller 11 (Pablo):  
 Yeah, you're probably right. Okay, thanks, sir. I
 
 [01:08:26] Art Bell:  

@@ -157,19 +157,19 @@ Well, also not only that, but the function of which you are seeing the rise of s
 [00:15:24] Art Bell:  
 Well, I have thought. Thank you very much. I that was very interesting. I have thought that modern day computers, which frequently vibrate, they actually vibrate. In other words, there are you have a refresh rate with a monitor, for example, and you can set that refresh rate. And as you sit in front of a computer for hours on end, it is my theory, and it's only a theory, that you actually your your brain begins to assimilate the vibrational characteristics of what you've been watching for hours, and that just may give us a peek, a look, an occasional glimpse of what may be another dimension. And I'm talking now about another virtual vibrational state. This will make sense to some of you and be gibberish to others, but I I'm rather convinced that's why modern people are beginning to see things that they just can't account for, you know, little, little movements and shadows and things that might be going on at a different vibrational rate. East of the Rockies, you're on the air. Hello.
 
-[00:16:41] Caller 3:  
+[00:16:41] Caller 3 (Bob):  
 Yes, sir.
 
 [00:16:42] Art Bell:  
 Hi.
 
-[00:16:43] Caller 3:  
+[00:16:43] Caller 3 (Bob):  
 Bob, WMAN 1400 Mansfield, Ohio.
 
 [00:16:47] Art Bell:  
 Yes, sir. Welcome.
 
-[00:16:49] Caller 3:  
+[00:16:49] Caller 3 (Bob):  
 I would like if you would have a guest on that would describe the mechanism that would make it possible to shade the equator and as far north as hurricanes and tornadoes like this evening exist, such that there would be less thermal gradient from the equator to the poles, and you could still have essentially the same weather at the pole, but we wouldn't have these violent windstorms.
 
 [00:17:17] Art Bell:  

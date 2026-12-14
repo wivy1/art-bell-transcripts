@@ -1455,7 +1455,7 @@ Hello, Carson, California.
 [01:55:35] Art Bell:  
 Yes, Carson.
 
-[01:55:35] Caller 13:  
+[01:55:35] Caller 14:  
 I'm curious. One of the interesting Bible verses your guest hasn't alluded to, at least from what I've heard, is the one where a star called Wormwood apparently falls in all fresh water, making all fresh water undrinkable and deadly. And some prophecy-type preacher in the radio has equated that star to be some kind of mineral that is actually poisonous to the fresh water system.
 
 And I'm curious, is your guest aware of any asteroid or comet that potentially has some kind of a mineral or a compound in it that could do that kind of damage to all fresh water?
@@ -1477,19 +1477,19 @@ Anchorage, Alaska.
 [01:56:35] Art Bell:  
 Yes, sir.
 
-[01:56:36] Caller 14 (Martin):  
+[01:56:36] Caller 15 (Martin):  
 This is Martin, ufologist, theologian. We've talked lots of times.
 
 [01:56:39] Art Bell:  
 Yes, Martin.
 
-[01:56:41] Caller 14 (Martin):  
+[01:56:41] Caller 15 (Martin):  
 A couple of questions. I'm curious. I think that it is possible that there could be a combination of extraterrestrial or superior intelligence, other than earthly, and not necessarily the supreme being involved here. Is it not possible?
 
 [01:57:03] John Zajac:  
 Well, only if that, that, that extraterrestrial being had the desire to promote religion and at the same time had the ability to control events thousands of years in advance. And then, then you'd be right. Then my only question is why is he promoting religion and why is he telling the whole world that these events will occur at these particular times? Particularly, the most significant one is the birth and crucifixion of Jesus Christ.
 
-[01:57:28] Caller 14 (Martin):  
+[01:57:28] Caller 15 (Martin):  
 Well, my real question would be not regarding necessarily religion, but the truth. I mean, that's [unclear], and that's my religion, but religion [unclear] beliefs, so many of them false.
 
 [01:57:37] John Zajac:  
@@ -1498,13 +1498,13 @@ Oh, but what I'm saying is that if this, this Martian, if you want - for want of
 [01:58:00] John Zajac:  
 Message directed at a religious figure?
 
-[01:58:02] Caller 14 (Martin):  
+[01:58:02] Caller 15 (Martin):  
 Yeah, I have a problem with the term religion in that...
 
 [01:58:06] John Zajac:  
 Spiritual.
 
-[01:58:07] Caller 14 (Martin):  
+[01:58:07] Caller 15 (Martin):  
 I mean, okay, there you go.
 
 [01:58:09] Unknown Speaker 3:  
@@ -1513,25 +1513,25 @@ I mean, okay, there you go.
 [01:58:11] John Zajac:  
 Okay.
 
-[01:58:11] Caller 14 (Martin):  
+[01:58:11] Caller 15 (Martin):  
 Well, then, okay, I don't have a problem with it.
 
 [01:58:13] John Zajac:  
 Neither do I.
 
-[01:58:14] Caller 14 (Martin):  
+[01:58:14] Caller 15 (Martin):  
 Do you believe that, you know, planet Earth is the only place that God created life?
 
 [01:58:18] John Zajac:  
 No, and nothing that I said here.
 
-[01:58:21] Caller 14 (Martin):  
+[01:58:21] Caller 15 (Martin):  
 Okay, well, [unclear] the, uh, um, life from other places. I mean, he said, we are not of this world, and he had sheep which were not of this flock, and I would interpret it as...
 
 [01:58:31] John Zajac:  
 That could certainly be the tribes of the ten tribes of Israel.
 
-[01:58:34] Caller 14 (Martin):  
+[01:58:34] Caller 15 (Martin):  
 But that's what's been assumed, uh, [unclear] years-
 
 [01:58:37] John Zajac:  

@@ -1881,7 +1881,7 @@ So when I would wake up in the morning, I would begin interviewing guests all da
 Didn't sleep much, did you?
 
 [02:03:25] Art Bell:  
-No, no, I didn't. And so now I've turned some of that pre-interview of guests over to my. I do have a staff in Medford, Oregon. Wonderful people. Alan Corbath runs it, and I've turned some of those pre-interview duties over to them. And then, of course, I still have final approval. Yes, no. I want that guest or I don't want that guest. But they're doing some of the you know hard trench work now during the day. I still do all of this weird stuff myself.
+No, no, I didn't. And so now I've turned some of that pre-interview of guests over to my. I do have a staff in Medford, Oregon. Wonderful people. Alan Corbeth runs it, and I've turned some of those pre-interview duties over to them. And then, of course, I still have final approval. Yes, no. I want that guest or I don't want that guest. But they're doing some of the you know hard trench work now during the day. I still do all of this weird stuff myself.
 
 [02:03:54] Caller 17:  
 You do the fun stuff yourself.

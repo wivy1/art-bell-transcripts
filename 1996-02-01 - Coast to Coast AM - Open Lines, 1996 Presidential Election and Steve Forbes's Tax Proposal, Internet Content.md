@@ -2198,103 +2198,103 @@ Well, good morning, Art. This is Jeremiah from Evans, Colorado.
 [01:51:12] Art Bell:  
 Jeremiah.
 
-[01:51:13] Caller 22:  
+[01:51:13] Caller 22 (Jeremiah):  
 Yeah, I got three things to talk about. First, the flat tax, real quick.
 
 [01:51:17] Art Bell:  
 Yes.
 
-[01:51:18] Caller 22:  
+[01:51:18] Caller 22 (Jeremiah):  
 It doesn't work in SimCity, so I can't understand why it works anywhere else.
 
 [01:51:22] Art Bell:  
 Well, Jeremiah, you need to pull your head out of SimCity.
 
-[01:51:26] Caller 22:  
+[01:51:26] Caller 22 (Jeremiah):  
 I agree. On your video telephone thing.
 
 [01:51:29] Art Bell:  
 Yes.
 
-[01:51:29] Caller 22:  
+[01:51:29] Caller 22 (Jeremiah):  
 What happens if you reach an answering machine?
 
 [01:51:34] Art Bell:  
 Then you get an answering machine.
 
-[01:51:36] Caller 22:  
+[01:51:36] Caller 22 (Jeremiah):  
 I mean, could you?
 
 [01:51:36] Art Bell:  
 If your video phone is on, then it isn't on.
 
-[01:51:39] Caller 22:  
+[01:51:39] Caller 22 (Jeremiah):  
 Oh, really? So you couldn't compress the signal onto a regular audio cassette, could you?
 
 [01:51:43] Art Bell:  
 No.
 
-[01:51:44] Caller 22:  
+[01:51:44] Caller 22 (Jeremiah):  
 Oh, that's too bad. Also, with environmentalists, maybe an environmentalist could call up and explain to me why it's-or actually, vegetarians, I guess-why it's okay to eat fish, but it's not okay to eat a dolphin. So you can kill a fish, but you like can't kill a cat or this or that, you know.
 
 [01:52:01] Art Bell:  
 Well, you need a dolphin.
 
-[01:52:03] Caller 22:  
+[01:52:03] Caller 22 (Jeremiah):  
 Oh, of course. I think they taste kind of nasty myself, but
 
 [01:52:06] Art Bell:  
 Have you, Jeremiah?
 
-[01:52:08] Caller 22:  
+[01:52:08] Caller 22 (Jeremiah):  
 Mhm.
 
 [01:52:09] Art Bell:  
 You've had dolphin?
 
-[01:52:10] Caller 22:  
+[01:52:10] Caller 22 (Jeremiah):  
 Yeah.
 
 [01:52:12] Art Bell:  
 I'm shocked.
 
-[01:52:13] Caller 22:  
+[01:52:13] Caller 22 (Jeremiah):  
 You are?
 
 [01:52:14] Art Bell:  
 Yes.
 
-[01:52:15] Caller 22:  
+[01:52:15] Caller 22 (Jeremiah):  
 I don't know. I think they're repulsive. They're probably what gives tuna its flavor, though. I think I think there should be a constitutional convention.
 
 [01:52:25] Art Bell:  
 You why?
 
-[01:52:26] Caller 22:  
+[01:52:26] Caller 22 (Jeremiah):  
 I think they should change the part of the presidential race where it says you got to be 35.
 
 [01:52:30] Art Bell:  
 Yeah,
 
-[01:52:31] Caller 22:  
+[01:52:31] Caller 22 (Jeremiah):  
 They should lower it by twenty years.
 
 [01:52:32] Art Bell:  
 Really?
 
-[01:52:33] Caller 22:  
+[01:52:33] Caller 22 (Jeremiah):  
 Yeah.
 
 [01:52:33] Art Bell:  
 So you could run.
 
-[01:52:34] Caller 22:  
+[01:52:34] Caller 22 (Jeremiah):  
 Yeah, I think I could do the job.
 
 [01:52:35] Art Bell:  
 And what would Jeremiah's fifteen-year-old platform be?
 
-[01:52:39] Caller 22:  
+[01:52:39] Caller 22 (Jeremiah):  
 Go back to the Constitution. No, just forget about all this political garbage.
 
 [01:52:43] Art Bell:  

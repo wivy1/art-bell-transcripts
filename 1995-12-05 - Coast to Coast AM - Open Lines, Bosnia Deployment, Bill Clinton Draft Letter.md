@@ -2282,37 +2282,37 @@ Yes, it does.
 [02:16:03] Art Bell:  
 Thanks, Dave. in other words, in other words, that's animation of the dead. That's coming to life from death. Three and a quarter hours, folks. That's coming to life from death. Now it's gonna. It takes a while to sink in. You know the importance of this story. It's so outlandish that I think a lot of people simply don't believe it. You know, they will attribute it to anything but a miracle. They will attribute it to doctors who did not read weak but still remaining life signs or something or another. But that's bolderdash. These were top notch physicians. There was no mistake made. This child was without life, and then life came. Now, you let that one roll around in the noggin for a while. East of the Rockies, you're on there.
 
-[02:17:11] Unknown Speaker 53:  
+[02:17:11] Caller 32 (James):  
 Art, this is James in Oklahoma City. Have you heard about the discovery of the dwarf star, the
 
 [02:17:17] Art Bell:  
 Red sun. Ah, yes, sir. I have. I haven't photographed of it actually. Do you think it has any connection with Hale Bopp or the asteroid belt between? No, that's no, sir, no, sir. That's about eighteen light years out. But don't they all intertwine? You know, like no, they don't weave. Well, I accept as the universe is. They would be too far away. In other words, way, way far away. Yes. Okay. Thank you, Art. You are, sir, in Oklahoma City. Yeah. I don't. I don't believe there is any connection. Except some of the discoveries we're making are incredible. Those photographs of the birth of stars, ooh, those are incredible. Incredible, those photographs are in our next newsletter. Now, in the newsletter following that, it will be the quickening. In the newsletter following that, there will be a big story and photographs of nanotechnology. Just some of the few things that we're doing right now. On the first-time caller line, you're on the air.
 
-[02:18:41] Caller 32 (Judy):  
+[02:18:41] Caller 33 (Judy):  
 This is a miracle. It truly is. Hi, kid. What's going on?
 
 [02:18:45] Art Bell:  
 Well, on me at the moment, I'm and
 
-[02:18:48] Caller 32 (Judy):  
+[02:18:48] Caller 33 (Judy):  
 On. Well, I'm really, I'm really glad that you put on the air the earthquake and volcanic activities because I always get a really panicky feeling, and and I've never figured out what it was. But when I, since I started listening to your show about a year ago, I started correlating my feelings with
 
 [02:19:08] Art Bell:  
 What's going on.
 
-[02:19:09] Caller 32 (Judy):  
+[02:19:09] Caller 33 (Judy):  
 Yeah, that's great. And I don't know, since I I don't get you past five o'clock.
 
 [02:19:15] Art Bell:  
 Where are you? Where? Where? When?
 
-[02:19:16] Caller 32 (Judy):  
+[02:19:16] Caller 33 (Judy):  
 Oh, I'm sorry. I'm Judy from Oklahoma.
 
 [02:19:18] Art Bell:  
 Oh, okay. What what station are you listening to?
 
-[02:19:21] Caller 32 (Judy):  
+[02:19:21] Caller 33 (Judy):  
 WKY.
 
 [02:19:22] Art Bell:  
@@ -2321,67 +2321,67 @@ So then.
 [02:19:23] Unknown Speaker 55:  
 Nine
 
-[02:19:23] Caller 32 (Judy):  
+[02:19:23] Caller 33 (Judy):  
 Thirty.
 
 [02:19:24] Art Bell:  
 Some fella called earlier and said we weren't on. So they.
 
-[02:19:26] Caller 32 (Judy):  
+[02:19:26] Caller 33 (Judy):  
 I know. You know. I'm really sorry. Oklahomans really aren't all that smart sometimes.
 
 [02:19:33] Art Bell:  
 You mean his name
 
-[02:19:34] Caller 32 (Judy):  
+[02:19:34] Caller 33 (Judy):  
 Really Steve?
 
 [02:19:35] Art Bell:  
 Did he ever say that? Do you mean he was just flat wrong?
 
-[02:19:38] Caller 32 (Judy):  
+[02:19:38] Caller 33 (Judy):  
 Yeah, I'm sorry.
 
 [02:19:40] Art Bell:  
 I think he just got the wrong station.
 
-[02:19:42] Caller 32 (Judy):  
+[02:19:42] Caller 33 (Judy):  
 Maybe I don't know. I catch you from from San Antonio until three o'clock, and then I go to WKY.
 
 [02:19:49] Art Bell:  
 I see.
 
-[02:19:50] Caller 32 (Judy):  
+[02:19:50] Caller 33 (Judy):  
 Has anyone ever correlated the happenings in Australia with the horses you were talking about?
 
 [02:19:57] Art Bell:  
 They ought to because what's going on down there is really weird.
 
-[02:20:02] Caller 32 (Judy):  
+[02:20:02] Caller 33 (Judy):  
 Well, did anyone think that maybe it's the killer rabbit virus that isn't supposed to touch anyone else but rabbits?
 
 [02:20:09] Art Bell:  
 Already mutated, eh?
 
-[02:20:11] Caller 32 (Judy):  
+[02:20:11] Caller 33 (Judy):  
 Exactly. I mean, who would ever say?
 
 [02:20:13] Art Bell:  
 Yeah, I I really do think the killer rabbit virus. Much as I dislike rabbits, I think that it's a bad idea. And I think one of these times, one of these things is going to turn around and bite humanity in the butt. You don't mess around with Mother Nature.
 
-[02:20:27] Caller 32 (Judy):  
+[02:20:27] Caller 33 (Judy):  
 Well, yeah. I mean, who's to say that the AIDS virus and the Ebola virus isn't the same way? I mean, look at killer bees. They started in as an experiment.
 
 [02:20:38] Art Bell:  
 You've got them in Oklahoma now, don't you?
 
-[02:20:40] Caller 32 (Judy):  
+[02:20:40] Caller 33 (Judy):  
 Yes, in southern Oklahoma. I live more in the northwest
 
 [02:20:44] Art Bell:  
 Section.
 
-[02:20:44] Caller 32 (Judy):  
+[02:20:44] Caller 33 (Judy):  
 I see. I love your show, Dreamland. It is so great. I have read so many of the books of the people you have interviewed.
 
 [02:20:50] Art Bell:  
@@ -2390,13 +2390,13 @@ They're good, aren't they?
 [02:20:51] Unknown Speaker 61:  
 Oh
 
-[02:20:51] Caller 32 (Judy):  
+[02:20:51] Caller 33 (Judy):  
 Yes, Doctor Strange. Of course, I've read At Witting Tomorrow and his book, Strangers in the Pentagon.
 
 [02:20:58] Art Bell:  
 Right.
 
-[02:20:58] Caller 32 (Judy):  
+[02:20:58] Caller 33 (Judy):  
 They were both very exciting to me.
 
 [02:21:00] Art Bell:  
@@ -2405,25 +2405,25 @@ Oh yes.
 [02:21:00] Unknown Speaker 62:  
 Gosh,
 
-[02:21:00] Caller 32 (Judy):  
+[02:21:00] Caller 33 (Judy):  
 So many things are happening, and I'm like you. You know, I there we I have let me start over. I go to a meeting once a month. There's a lot of people in our area who are sensitive. I hate the word psychic. I don't believe in it. I'm not a new ageer.
 
 [02:21:21] Art Bell:  
 Sensitive,
 
-[02:21:22] Caller 32 (Judy):  
+[02:21:22] Caller 33 (Judy):  
 Yeah, okay. Yeah, okay. And one of the girls, there was a lecture, and one of the girls said, " No, I forgot what I was talking about. I hate it when I do that."
 
 [02:21:35] Art Bell:  
 It's a brain lock.
 
-[02:21:37] Caller 32 (Judy):  
+[02:21:37] Caller 33 (Judy):  
 It really is, yeah. And I'm sure it's the HAARP project. I'll blame it on that. That sounds that sounds good.
 
 [02:21:42] Art Bell:  
 Yeah, someone threw a switch up there and all stopped in mid-sentence. All right, dear. Not really. I'm
 
-[02:21:47] Caller 32 (Judy):  
+[02:21:47] Caller 33 (Judy):  
 Almost forty. I think that's why.
 
 [02:21:50] Art Bell:  
@@ -2432,19 +2432,19 @@ Oh boy. Well, I'm fifty, so.
 [02:21:53] Unknown Speaker 64:  
 Well,
 
-[02:21:54] Caller 32 (Judy):  
+[02:21:54] Caller 33 (Judy):  
 You don't sound like it.
 
 [02:21:56] Art Bell:  
 Really? Does
 
-[02:21:56] Caller 32 (Judy):  
+[02:21:56] Caller 33 (Judy):  
 That help?
 
 [02:21:57] Art Bell:  
 Is there a way that you sound when you get to be fifty?
 
-[02:22:00] Caller 32 (Judy):  
+[02:22:00] Caller 33 (Judy):  
 Oh, I think
 
 [02:22:01] Art Bell:  
@@ -2453,7 +2453,7 @@ So.
 [02:22:01] Unknown Speaker 65:  
 Yeah.
 
-[02:22:01] Caller 32 (Judy):  
+[02:22:01] Caller 33 (Judy):  
 Yeah, I really do. Oh, anyway, I was going to say, you know, with the the glass half empty and half full.
 
 [02:22:07] Art Bell:  
@@ -2462,37 +2462,37 @@ Yes.
 [02:22:10] Art Bell:  
 I. All right. Let me finish on the air, dear. Listen on the air. I do look at it as half empty. I admit it. But. All right. Let me finish on the air. Listen on the air. I do. I want to see how it turns out, and that goes back to the guy. I'm still not over that. The guy who wanted to have the government death clinics. You know. Euthanasia clinics. where people who have had enough can go to end it all. What do y'all think of that idea? Not too cool. Government death clinics. Doctor Kavorkian Memorial Clinic. East of the Rockies. Oh, whoops! You would have been on the air, but you're not. West of the Rockies, on the wild card line. You're on the air.
 
-[02:23:00] Caller 33:  
+[02:23:00] Caller 34:  
 Hey, I heard you calling for a weather report from Alaska.
 
 [02:23:04] Art Bell:  
 Oh yes, you're in Alaska.
 
-[02:23:06] Caller 33:  
+[02:23:06] Caller 34:  
 Yeah, I'm here in
 
 [02:23:06] Art Bell:  
 Anchorage. Anchorage, and how cold is it?
 
-[02:23:10] Caller 33:  
+[02:23:10] Caller 34:  
 Well, over here on the east side, it's about 22 below right now. That's without the wind.
 
 [02:23:14] Art Bell:  
 Actually twenty two below zero.
 
-[02:23:17] Caller 33:  
+[02:23:17] Caller 34:  
 Yes.
 
 [02:23:18] Art Bell:  
 Oh man, that's cold.
 
-[02:23:20] Caller 33:  
+[02:23:20] Caller 34:  
 It's cold.
 
 [02:23:22] Art Bell:  
 How much snow do you all have?
 
-[02:23:24] Caller 33:  
+[02:23:24] Caller 34:  
 We have less than an inch, and mostly there's none covering anything. That's ridiculous. I know. We had about four feet by this time last year.
 
 [02:23:32] Unknown Speaker 66:  
@@ -2501,91 +2501,91 @@ What
 [02:23:32] Art Bell:  
 The hell's going on?
 
-[02:23:34] Caller 33:  
+[02:23:34] Caller 34:  
 Don't ask me. I want to go skiing though.
 
 [02:23:37] Art Bell:  
 That's ridiculous. Twenty two below, no snow, less than an inch, or none at all.
 
-[02:23:42] Caller 33:  
+[02:23:42] Caller 34:  
 That's
 
 [02:23:42] Art Bell:  
 Outrageous. What's going on up in Fairbanks? Do you know?
 
-[02:23:46] Caller 33:  
+[02:23:46] Caller 34:  
 Yeah, my little sister is going to college up there, and I guess it's just as cold, and they have about four inches of snow.
 
 [02:23:55] Art Bell:  
 Huh. Boy, is that a heart project?
 
-[02:23:58] Caller 33:  
+[02:23:58] Caller 34:  
 It must be.
 
 [02:24:00] Art Bell:  
 Ridiculous. That really is ridiculous, and everything's down south, and it's blowing in. And I understand there's more rain headed to the northwest, and the rivers are at the breaking point. They've started to recede a little, but now it's warming, and they're worried about snow melt off and more rain coming in. I'm telling you.
 
-[02:24:23] Caller 33:  
+[02:24:23] Caller 34:  
 On our local weather, they said the jet stream was just completely skipping Alaska and heading down south.
 
 [02:24:29] Art Bell:  
 That's what it looks like, and that's what's got the northwest, I believe, in trouble. I
 
-[02:24:33] Caller 33:  
+[02:24:33] Caller 34:  
 Think so.
 
 [02:24:34] Art Bell:  
 Well, that's fine. Now we've done it. We've screwed up the jet stream. Damn rockets! All right, thank you for the call.
 
-[02:24:41] Caller 33:  
+[02:24:41] Caller 34:  
 Thank you.
 
 [02:24:45] Art Bell:  
 Launching all those rockets eastward. And east of the Rockies, you're on the air. Hello.
 
-[02:24:55] Caller 34 (Mike):  
+[02:24:55] Caller 35 (Mike):  
 Hi there. This is Mike from Peoria.
 
 [02:24:57] Art Bell:  
 Hello, Mike.
 
-[02:24:58] Caller 34 (Mike):  
+[02:24:58] Caller 35 (Mike):  
 Well, I to to put things on a little happier note here. I I really did have to grit my teeth for a minute there about the guy with the government death things, death and everything. But
 
 [02:25:10] Art Bell:  
 The the Cavorkian chamber, memorial chambers.
 
-[02:25:16] Caller 34 (Mike):  
+[02:25:16] Caller 35 (Mike):  
 Yeah, I had to kind of grit my teeth on that. I think I think there's a lot of people in the world that got it a lot worse than us.
 
 [02:25:24] Art Bell:  
 You know, you got to ask yourself though, if they had such government sponsored Institutions of death. How many people do you think would walk through the door?
 
-[02:25:35] Caller 34 (Mike):  
+[02:25:35] Caller 35 (Mike):  
 Boy, I tell you what, things are turned so far upside down these days. I it wouldn't surprise me if they had it on CNN and they said, " Well, all the death camps started up today, and there people are lining up in droves." It wouldn't shock me a bit. I tell you something. What I really want to talk to you about.
 
 [02:25:52] Art Bell:  
 He's really right about this. I believe there would be lines. I mean, it'd be it'd be more impressive than the opening of a movie. I bet you. What
 
-[02:26:01] Caller 34 (Mike):  
+[02:26:01] Caller 35 (Mike):  
 I really called you about is you got to talking about the Pointer Sisters a while ago.
 
 [02:26:05] Art Bell:  
 Oh, I love the Pointer Sisters.
 
-[02:26:06] Caller 34 (Mike):  
+[02:26:06] Caller 35 (Mike):  
 And I know somebody else that you love a lot. And you happened to ask a question within I think it was within the last week, and you said, " Boy, you know what? I'd really love to have
 
 [02:26:15] Art Bell:  
 A photograph of Maria Muldaur.
 
-[02:26:16] Caller 34 (Mike):  
+[02:26:16] Caller 35 (Mike):  
 Yes, and if you haven't went out and picked, they reissued her first album, which is the one that has Midnight at the Oasis.
 
 [02:26:24] Art Bell:  
 Sir, could I ask you to hold through the break? You willing to do that?
 
-[02:26:27] Caller 34 (Mike):  
+[02:26:27] Caller 35 (Mike):  
 Sure.
 
 [02:26:28] Art Bell:  
@@ -2627,61 +2627,61 @@ Listening to Art Bell Somewhere in Time on Premiere Radio Networks tonight. An e
 [02:27:56] Art Bell:  
 See, when you've got your own talk show, you can do whatever you want, including playing the same bumper music twice in a row. Not only do I feel very special about Maria, but you know when it was my birthday. This last time I had my birthday, my wife somehow found Maria Muldaur, found her somewhere out there, and Maria sent me this. Listen.
 
-[02:28:33] Unknown Speaker 68:  
+[02:28:33] Maria Muldaur (recording):  
 Happy birthday to you. Happy birthday to you. Happy fiftieth birthday to you, Art Bell. Happy birthday to you and many more. All right, this is Maria Muldaur calling you from the Oasis, wishing you the happiest of fiftieth birthdays. Meet me at midnight.
 
 [02:29:08] Art Bell:  
 So you ask? I mean, yeah, I want a photograph of her. Hi there! You're back on the air again.
 
-[02:29:17] Caller 34 (Mike):  
+[02:29:17] Caller 35 (Mike):  
 Yeah, I was just going to say I I just picked up the they just reissued that first album on CD and I went out and got it and there is just a incredibly gorgeous picture of her in the in the sleeve that goes in the CD jacket.
 
 [02:29:32] Art Bell:  
 Okey dokey.
 
-[02:29:34] Caller 34 (Mike):  
+[02:29:34] Caller 35 (Mike):  
 And and it's really a great CD. I mean for you know even that many years ago. I mean you've got Doctor John playing keyboards for.
 
 [02:29:42] Art Bell:  
 Oh, listen, this woman's into the blues now. She and
 
-[02:29:45] Caller 34 (Mike):  
+[02:29:45] Caller 35 (Mike):  
 And Jim Keltner who used to do work with Eric Clapton and John Lennon.
 
 [02:29:49] Art Bell:  
 Yep.
 
-[02:29:50] Caller 34 (Mike):  
+[02:29:50] Caller 35 (Mike):  
 And Ry Cooder playing guitars. I mean these are these are no small time.
 
 [02:29:53] Art Bell:  
 Oh, I hear you. And did you hear that Happy Birthday? Do you know what that reminded me of?
 
-[02:29:57] Caller 34 (Mike):  
+[02:29:57] Caller 35 (Mike):  
 What's that?
 
 [02:29:58] Art Bell:  
 That reminded me of when Marilyn sang " Happy Birthday to John."
 
-[02:30:01] Caller 34 (Mike):  
+[02:30:01] Caller 35 (Mike):  
 Yeah, I
 
 [02:30:02] Art Bell:  
 Mean, I mean, you listen to the timbre of the voice, and it's all right there.
 
-[02:30:07] Caller 34 (Mike):  
+[02:30:07] Caller 35 (Mike):  
 Well, I was very fortunate being a musician for most of my life. I got to meet her once.
 
 [02:30:12] Art Bell:  
 Really?
 
-[02:30:12] Caller 34 (Mike):  
+[02:30:12] Caller 35 (Mike):  
 And and it was she was one of those type of people that I don't know. It was very you just wanted to be in the room with her. Oh. And it was only for about maybe ten minutes or so because I happened to be at a party that that some managers were throwing. There
 
 [02:30:31] Art Bell:  
 Are certain things you remember all your life. I I once got to kiss Olivia Newton-John.
 
-[02:30:36] Caller 34 (Mike):  
+[02:30:36] Caller 35 (Mike):  
 No kidding.
 
 [02:30:37] Art Bell:  
@@ -2690,175 +2690,175 @@ Oh yeah.
 [02:30:38] Unknown Speaker 77:  
 Well,
 
-[02:30:38] Caller 34 (Mike):  
+[02:30:38] Caller 35 (Mike):  
 Hey, a lot of people might joke about that, but you know,
 
 [02:30:42] Art Bell:  
 I know they would. But at the time, she was in her serious prime. The eyes were about the deepest blue you've ever seen. Her face was absolutely vibrant, and you know, if you if you can remember back to the days of oh God, what was the name of that movie she did? Well, there
 
-[02:31:03] Caller 34 (Mike):  
+[02:31:03] Caller 35 (Mike):  
 Were several.
 
 [02:31:04] Art Bell:  
 The musical.
 
-[02:31:05] Caller 34 (Mike):  
+[02:31:05] Caller 35 (Mike):  
 Well, Grease.
 
 [02:31:06] Art Bell:  
 Grease, thank you, Grease. If you can remember back to the days of Grease, I went to a press party for her, and I got to kiss her. It was so neat. You know, since we're reminiscing about things we've done, listen, sir. Thank you very, very much for your call, and I will pick up that CD.
 
-[02:31:27] Caller 34 (Mike):  
+[02:31:27] Caller 35 (Mike):  
 Oh, I'm telling you what, if you thought Olivia's eyes were something, wait till you see Marie's. They'll just melt you right down.
 
 [02:31:34] Art Bell:  
 That's covered. We'll get the photograph right here in the studio. Thank you very much. Put it next to the one of Shannon Dowdery here. Mr. Bell, a moment of your time to discuss a serious matter. I am very nervous about my new neighbor. I live in an apartment complex full of only one-bedroom apartments. No, I've seen many come and go, but now I'm very nervous about this new one. Art. His name is Steve. And there's little skull and crossbones there. Imagine my horror when he told me his name. All I could do is grab my crucifix, the one I had around my neck, and run away screaming, " Die, spawn of Satan!" What actions can I take, Art? Silver bullet through the heart. What? Very disturbed and afraid. Mark in Vegas. And there is a unsmiling face there, Mark. I can't tell you what to do. When you're steved, it's. I mean, it's like you're you're marked. So you'll just have to sort of take it a day at a time, Mark. West of the Rockies, you're on the air. Hello.
 
-[02:32:45] Caller 35:  
+[02:32:45] Caller 36:  
 Hi, Art.
 
 [02:32:45] Art Bell:  
 Hello.
 
-[02:32:46] Caller 35:  
+[02:32:46] Caller 36:  
 I'd like to comment on this miracle, if I may.
 
 [02:32:50] Art Bell:  
 You may.
 
-[02:32:51] Caller 35:  
+[02:32:51] Caller 36:  
 Also, I just talked to my son's friend in in Thorne Bay, Alaska, yesterday.
 
 [02:32:59] Art Bell:  
 Yes.
 
-[02:33:00] Caller 35:  
+[02:33:00] Caller 36:  
 And she said they've been having nothing but snow there. That it's been up to the knees.
 
 [02:33:05] Art Bell:  
 Where is that?
 
-[02:33:06] Caller 35:  
+[02:33:06] Caller 36:  
 Thorne Bay, at the southern tip of Alaska.
 
 [02:33:09] Art Bell:  
 You mean down toward the capital?
 
-[02:33:11] Caller 35:  
+[02:33:11] Caller 36:  
 Ah, so in the southern part of Alaska, they're having snow.
 
 [02:33:14] Art Bell:  
 Well, that would that would that would make sense because the the jet stream has come south. So it would make sense that Juno would be getting dumped on. And by the way, we're going on the air, or we did in Juno. I don't know which. I think we're going on the air, real soon in Juno with Coast to Coast AM. They already take Dreamland, but we're going to be on the air. So we'll be hearing a lot from Juno.
 
-[02:33:37] Caller 35:  
+[02:33:37] Caller 36:  
 Well, this is by Catchcan.
 
 [02:33:39] Art Bell:  
 Catchcan, okay. Then
 
-[02:33:41] Caller 35:  
+[02:33:41] Caller 36:  
 Thorne Bay is kind of remote little area. My son is homesteading up there.
 
 [02:33:48] Art Bell:  
 Well, you can still do that. They probably got a lot more moisture because they're near the water. Any, anyway, what about the baby?
 
-[02:33:55] Caller 35:  
+[02:33:55] Caller 36:  
 Well, it isn't a surprise to me, or because I'm hoping to write a book on all the miracles that I have seen in my Christian walk for thirty years.
 
 [02:34:05] Art Bell:  
 Well, then I sure would include this one.
 
-[02:34:07] Caller 35:  
+[02:34:07] Caller 36:  
 Well, well, I have seen so many miracles. In fact, I held a little miracle on my lap, which kind of goes along with when does life enter? You know, enter the baby. Well, when you plant a flower seed, the life is already there, isn't it? And it starts sprouting very soon. It's the same with human and animal, the sperm is a seed with a life in it. But the little baby, I was sitting in Newberry's in Spokane one day, and sitting out here in the shoe department, this darling little black girl come up, rolling around, wanting to sit on my lap. You know, she was about three, I think.
 
 [02:34:50] Art Bell:  
 Yes.
 
-[02:34:50] Caller 35:  
+[02:34:50] Caller 36:  
 That's been about forty years ago. I wish I could run into her again, but her mother seen I was friendly. Yes. She started talking to me, and I was telling her how cute the little girl was. She was awfully tiny, but she was really cute. And her mother said, " Well, she's in the World Book of Records and the Guinness World Book of Records for having been the shortest term baby in you know in." ever. Well,
 
 [02:35:16] Art Bell:  
 That would have been at that time. They have done incredible things since, you know.
 
-[02:35:22] Caller 35:  
+[02:35:22] Caller 36:  
 Well, she she carried her four and one half months. Oh my
 
 [02:35:26] Art Bell:  
 Gosh!
 
-[02:35:27] Caller 35:  
+[02:35:27] Caller 36:  
 And that little girl was just as perfect as any could be, except her mother's bed. Pardon? I
 
 [02:35:34] Art Bell:  
 Said. I said that seems impossible.
 
-[02:35:36] Caller 35:  
+[02:35:36] Caller 36:  
 I know, but it it it all adds up because she told me that when she's a couple years older, all she will need is a light surgery on her female organs because they didn't quite finish developing.
 
 [02:35:49] Art Bell:  
 Maturing, yes. All right, ma'am, I've got to run, but thank you very much for the call. And this is right down the alley of what you were just saying. Listen very carefully. The rebirth of the baby is no miracle in the big picture. However, to us it is. I call it the spontaneous regeneration of life created by the mother's love for her child. It was the mother's faith and love and grief that sparked or rekindled the life force from behind the child, on the other side, brought it here, and now. She would make for a great study herself. She's a great mom, teaching us all a lesson in compassion. On the quantum level, the very tiny level, these things happen all the time. It's just rare for us to see or witness them. what is interesting to me is that it took three and a half hours. Realize our time is relative. She's also teaching us that our belief systems can be flexible, and are not set in concrete. I'm sure you'll see and hear more of this kind of miracle, but understand they are not. They are only rare so far in our world. Look around you and examine nature. Even a tiny blade of grass, it is a miracle. It is able to grow out of the ground at all. Stop and think about it. Transforming dirt, water, and sunlight into a living thing must be black magic. The seed is always the unmanifest potential. It is always here. Everything is intentional. It's all part of the quickening. Signed, one of your listeners. It is the most cogent facts I've received this morning on what, to me, is a miracle. East of the Rockies, you're on the air. Hi.
 
-[02:37:48] Caller 36 (Chris):  
+[02:37:48] Caller 37 (Chris):  
 Hi. This is Chris from Peoria.
 
 [02:37:49] Art Bell:  
 Okay, Chris, turn your radio off.
 
-[02:37:51] Caller 36 (Chris):  
+[02:37:51] Caller 37 (Chris):  
 Okay, it's off, sir.
 
 [02:37:52] Art Bell:  
 Good. Welcome to the show.
 
-[02:37:54] Caller 36 (Chris):  
+[02:37:54] Caller 37 (Chris):  
 How you doing?
 
 [02:37:54] Art Bell:  
 Fine.
 
-[02:37:55] Caller 36 (Chris):  
+[02:37:55] Caller 37 (Chris):  
 I just wanted to call and see what the status was on the BBC thing that you were talking about yesterday.
 
 [02:38:02] Art Bell:  
 I'm not going to do it.
 
-[02:38:04] Caller 36 (Chris):  
+[02:38:04] Caller 37 (Chris):  
 You're just definitely not going. Did they call? Did they call you back?
 
 [02:38:06] Art Bell:  
 No, they'll probably call today.
 
-[02:38:08] Caller 36 (Chris):  
+[02:38:08] Caller 37 (Chris):  
 Yeah.
 
 [02:38:10] Art Bell:  
 I'm not going to do it.
 
-[02:38:11] Caller 36 (Chris):  
+[02:38:11] Caller 37 (Chris):  
 I had sent you a fax. I didn't know if you had gotten it.
 
 [02:38:13] Art Bell:  
 You know, I get all kinds of. I did, yes, thank you. I get all kinds of invitations of that kind, or to go out on the road and do a show here or there. And you know, I don't do it. The reason I don't do it is because when I get out of my element, I don't do the same kind of program.
 
-[02:38:33] Caller 36 (Chris):  
+[02:38:33] Caller 37 (Chris):  
 That's too bad. They couldn't do something where they didn't actually want to come into your studio.
 
 [02:38:37] Art Bell:  
 Or when when when a camera. It's the same as when a camera comes in here. It throws me off my game.
 
-[02:38:43] Caller 36 (Chris):  
+[02:38:43] Caller 37 (Chris):  
 Well, it kind of takes away from it too.
 
 [02:38:45] Art Bell:  
 I'm used to this sort of one-on-one deal that I have here in my quiet little studio, you know, and it's a very special kind of magic. And when I tamper with it,
 
-[02:38:56] Caller 36 (Chris):  
+[02:38:56] Caller 37 (Chris):  
 It
 
 [02:38:57] Art Bell:  
 Kicks me in the butt.
 
-[02:38:58] Caller 36 (Chris):  
+[02:38:58] Caller 37 (Chris):  
 Does it? Show doesn't come out of.
 
 [02:39:00] Art Bell:  
@@ -2867,61 +2867,61 @@ It doesn't. Yeah, no, it doesn't come out the same.
 [02:39:03] Unknown Speaker 86:  
 I'm
 
-[02:39:04] Caller 36 (Chris):  
+[02:39:04] Caller 37 (Chris):  
 Kind of interested to see if they call you back and see what they have to say.
 
 [02:39:07] Art Bell:  
 Yeah, I'm sure they'll call today, and I'm sure they'll be very disappointed. They'll say, " Well, why?" And then I'll have to try to explain it, and so they
 
-[02:39:17] Caller 36 (Chris):  
+[02:39:17] Caller 37 (Chris):  
 May not understand that they don't have that over their radio shows like you have. They only have what four TV stations there, you know, that one, two, three, and four.
 
 [02:39:25] Art Bell:  
 Right.
 
-[02:39:26] Caller 36 (Chris):  
+[02:39:26] Caller 37 (Chris):  
 No, that's right. Just like NBC, ABC, CBS, like that over there. But
 
 [02:39:29] Art Bell:  
 I know, and they don't have presenters, and it's really a very different kind of television. But
 
-[02:39:33] Caller 36 (Chris):  
+[02:39:33] Caller 37 (Chris):  
 Yeah,
 
 [02:39:34] Art Bell:  
 After I thought about it, I thought, well, if a camera is invasive, or I feel it is, and it throws me off my game, then it's invasive. I don't care whether it's the British camera or American camera doesn't matter. It's invasive.
 
-[02:39:46] Caller 36 (Chris):  
+[02:39:46] Caller 37 (Chris):  
 Well, I was kind of interested that they were going to do a show on you because when I was over there, they're like almost ten years behind on TV shows in general. You know, they were like when I was there, they were just starting to show Charlie's Angels and stuff like that.
 
 [02:39:58] Art Bell:  
 Really?
 
-[02:39:59] Caller 36 (Chris):  
+[02:39:59] Caller 37 (Chris):  
 I'm not kidding.
 
 [02:40:00] Art Bell:  
 When was that?
 
-[02:40:01] Caller 36 (Chris):  
+[02:40:01] Caller 37 (Chris):  
 I was there from '84 to '88.
 
 [02:40:03] Art Bell:  
 '84 to '88. Just showing Charlie's Angels. Well, all right, sir. Thank you very much. All
 
-[02:40:08] Caller 36 (Chris):  
+[02:40:08] Caller 37 (Chris):  
 Righty.
 
 [02:40:09] Art Bell:  
 Take care. No, I'm not going to do it. And I really, really, really hate turning these things down all the time. You know, makes me feel like a poop. But but I have learned that I have learned that I don't like TV, and I don't like going out and doing shows in front of audiences and that kind of thing. It's just it's a quirk of mine, and I am best when I am in my own element. I am best when I am not thinking, for example, about a big audience out there. You know, I don't do that, even though I know there's a lot of radio stations and millions of people. I block it out, and it's sort of like I talk to you one at one at a time, or like I'm talking to one person. But when the reality, it's like I went on vacation. I was talking to somebody about this yesterday. I went on vacation to Mazatlan. When I did, I went down to LAX. When I flew into LAX, and I looked out the airplane window down at Los Angeles below me. It totally freaked me out. I said, " I'm on the air there." Oh man, how do I do it? And it freaked me out. And then at LAX, I had a lot of time. You know, you always have time at LAX, unfortunately. So I went out, you know, and smoked my cigarette, sitting in front of LAX, and I was watching the people. They were running, most of them, and moving very fast. And I just sat there quietly next to the ashtray, exiled from those inside because I wanted to smoke and I didn't want to go to their glass enclosure, stupid glass enclosure. So I watched, and there were millions of people, and I sat there and I thought, how do I do it? You know, if I had to really see these people, I couldn't do it. And so when I'm in front of an audience, or I realize, or I begin to think about the size of the audience, it totally screws me up. And it doesn't take much. And a camera in here, that'd do it. Screw me up totally. So I don't do it. I just sort of live within my world and my own little zone of comfort here, and try not to think about it all. And and then it works. And if I think about it or over intellectualize it, which is something I tend to do, it it gets me, bites me right in the butt. First time caller line, you're on the air.
 
-[02:42:51] Caller 37:  
+[02:42:51] Caller 38:  
 I'd like to revisit the Bosnia subject, okay, and tell you about the way I have interpreted this thing over the last couple of years. It's been obvious through the newspapers and is reported widely that the Serbs have always had superior firepower.
 
 [02:43:12] Art Bell:  
 Yes,
 
-[02:43:12] Caller 37:  
+[02:43:12] Caller 38:  
 They have been unable to defeat or achieve a victory against the Muslims. In any event, I think that if we were able to release this embargo, I think that very quickly this thing would come to a stalemate.
 
 [02:43:27] Art Bell:  
@@ -3047,25 +3047,25 @@ All right. Good night, Art.
 [02:48:03] Art Bell:  
 You take care. And to our first-time caller line, without a lot of time, you're on the air.
 
-[02:48:09] Caller 38 (Bill):  
+[02:48:09] Caller 39 (Bill):  
 Good morning, Art. This is Bill in Portland.
 
 [02:48:11] Art Bell:  
 Hi, Bill. We don't have a lot of time.
 
-[02:48:13] Caller 38 (Bill):  
+[02:48:13] Caller 39 (Bill):  
 I sent you the facts about the the baby in Kalamazoo.
 
 [02:48:18] Art Bell:  
 Oh yes.
 
-[02:48:18] Caller 38 (Bill):  
+[02:48:18] Caller 39 (Bill):  
 Possibly having the Ben gene and being an immortal.
 
 [02:48:22] Art Bell:  
 Ah, several people said that baby might be an immortal, and it might. It might. I think it is. I think it's the neatest story that I've heard all year long. Listen, the show is over. There's only time for you to have the great honor of the night.
 
-[02:48:38] Caller 38 (Bill):  
+[02:48:38] Caller 39 (Bill):  
 Well, thank you very much. And America, good night, America.
 
 [02:48:44] Art Bell:  

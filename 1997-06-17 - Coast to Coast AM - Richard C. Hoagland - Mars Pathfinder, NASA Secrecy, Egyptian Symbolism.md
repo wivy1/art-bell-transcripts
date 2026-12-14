@@ -4,17 +4,17 @@
 **Guest:** Richard C. Hoagland  
 **Topics:** Mars Pathfinder, NASA Secrecy, Egyptian Symbolism  
 
-[00:00:00] Unknown Speaker 1:  
+[00:00:00] Chancellor Broadcasting Staff:  
 A few of us at the network just wanted to dedicate this little song to you on this special day. Happy birthday to you. Happy birthday to you. Happy birthday, Art Bell, To you!
 
 [00:00:51] Steve Burgess:  
 Arthur, this is Steve Burgess from Philly Relations, and from me and all the rest of the staff here, we want to wish you a very happy birthday.
 
-[00:00:57] Unknown Speaker 1:  
+[00:00:57] Chancellor Broadcasting Staff:  
 Brian Sailor, Holly Marple, Arthur, Tim Austin, Happy birthday to you, big guy! John Newman, Lisa Lyon, Alex Joy, Karen Edding, Bob Joss, and Fredenberg, Thomas West, Donna Customer Service, Mike Stafford, Stephanie Smith, Vicki Eastwood, Jose Corona, Omar Corona, Marcelo Corota, Miley Reed, and here's one you haven't heard: Verlin Beard, Kathy Parr, Jennifer Bates, Jim Oaks, You're the sense God, Julian Hudson, Summer Thompson, Roger Daniels, Valerie Knight, Marvin Pangburn, Douglas Sims Gardner, David Shortreed, Alan Masters, Delaney Conrad.
 
-[00:01:38] Alan Corbett:  
-Hey Art, happy birthday to you! Just to show you how sophomoric this staff can be, this is what they actually wanted me to recite to you: a poem. Excuse me. Roses are red, violets are blue. Some folks are young, but you're 52. Diligently worked on by the staff of your network here. Never mind, you and I share that esteemed age, and it's a real good one. Arthur, from me, Alan Corbett, president of Chancellor Broadcasting and Talk Radio Network. Happy birthday to you, and many, many, many more. All the best, buddy.
+[00:01:38] Alan Corbeth:  
+Hey Art, happy birthday to you! Just to show you how sophomoric this staff can be, this is what they actually wanted me to recite to you: a poem. Excuse me. Roses are red, violets are blue. Some folks are young, but you're 52. Diligently worked on by the staff of your network here. Never mind, you and I share that esteemed age, and it's a real good one. Arthur, from me, Alan Corbeth, president of Chancellor Broadcasting and Talk Radio Network. Happy birthday to you, and many, many, many more. All the best, buddy.
 
 [00:02:15] Dave Dawson:  
 Hey Art, this is the regular guy here, and I have been informed that now you have become older than dirt. As a matter of fact, the rumor in the desert, Art, I don't know if your wife's Freddie Moore or what, but the rumor is you're not as good as you once were, but you're as good once as you ever were. Hey, happy birthday! This is Dave Dawson, and to the absolute owner of nighttime radio, Art Bell. Happy birthday, Art!
@@ -22,8 +22,8 @@ Hey Art, this is the regular guy here, and I have been informed that now you hav
 [00:02:42] Deborah Ray:  
 Listening to Art Bell is good for your health. It's high in fiber and low in fat. Hi, I'm Deborah Ray from Here's to Your Health, wishing Art Bell the happiest and the healthiest of birthdays. Keep up the good work, Art.
 
-[00:02:55] Ed Nowicky:  
-Hi Art, this is Ed Nowicky, host of American Crime Line. I want to wish you a happy birthday. I would have sang you happy birthday, but if you ever heard me sing, that's present enough that I didn't sing. Happy birthday, Art!
+[00:02:55] Ed Nowicki:  
+Hi Art, this is Ed Nowicki, host of American Crime Line. I want to wish you a happy birthday. I would have sang you happy birthday, but if you ever heard me sing, that's present enough that I didn't sing. Happy birthday, Art!
 
 [00:03:08] Caller 1 (Elvis):  
 Art, it's your old buddy Elvis, and I've been listening to your show out there, and I have a few of them life after death experiences I'd like to talk to you about. Art, happy birthday!
@@ -962,11 +962,11 @@ Now the personal computer allows us guys to be equal to them guys because we can
 [01:19:16] Art Bell:  
 All right, we're not going to have time for this. We're approaching the top of the hour, so we've got a couple of things to do, and when we come back, we will talk in detail about your prediction and why you're saying this will happen. So, Richard, stay right where you are. We will return. All right. Okay. All right. We'll be back. There's a lot to hear, and it's coming up next. You're listening to the CBC Radio Network. I'm Art Bell.
 
-[01:20:57] Unknown Speaker 3:  
+[01:20:57] Chancellor Broadcasting Staff:  
 A few of us at the network just want to dedicate this little song to you on this special day. Happy birthday to you! Happy birthday to you! Shh. Happy birthday, Art Bell. Happy birthday to you. Arthur, this is Steve Burgess, my Philly relations, and for me and all the rest of the staff here, we want to wish you a very happy birthday. Brian Sailor, Holly Marple, Arthur, Jim Austin, happy birthday to you, big guy. John Newman, Lisa Lyon, Alex Joy, Karen Eddings, Bob Just, and Fredenberg, Thomas West. Donna, customer service. Mike Stafford. Stephanie Smith. Vicky Eastwood. Jose Corona. Omar Corona. Marcelo Corona. Miley Reed. And here's one you haven't heard. Verlin Beard. Kathy Pear. Jennifer Bates. Jim Oaks. You're the Sims God. Julian Hudson. Summer Thompson. Roger Daniels. Valerie Knight. Marvin Pangburn. You're the Sims God. David Shortreed. Alan Masters. Delaney Conrad.
 
-[01:22:14] Alan Corbett:  
-Hey Art, happy birthday to you. Just to show you how sophomoric the staff can be. This is what they actually wanted me to recite to you, a poem. Excuse me. Roses are red. Violets are blue. Some folks are young, but you're 52. Diligently worked on by the staff of your network here. Never mind, you and I share that esteemed age, and it's a real good one. Arthur, from me, Alan Corbett, president of Chancellor Broadcasting and Talk Radio Network. Happy birthday to you, and many, many, many more. All the best, buddy.
+[01:22:14] Alan Corbeth:  
+Hey Art, happy birthday to you. Just to show you how sophomoric the staff can be. This is what they actually wanted me to recite to you, a poem. Excuse me. Roses are red. Violets are blue. Some folks are young, but you're 52. Diligently worked on by the staff of your network here. Never mind, you and I share that esteemed age, and it's a real good one. Arthur, from me, Alan Corbeth, president of Chancellor Broadcasting and Talk Radio Network. Happy birthday to you, and many, many, many more. All the best, buddy.
 
 [01:22:51] Dave Dawson:  
 Hey Art, this is the regular guy here, and I have been informed that now you have well become older than dirt. As a matter of fact, the rumor in the desert, Art, I don't know if your wife's spreading the rumor or what, but rumor is you're not as good as you once were, but you're as good once as you ever were. Hey, happy birthday! This is Dave Dawson, and to the absolute owners of nighttime radio, Art Bell.
@@ -974,8 +974,8 @@ Hey Art, this is the regular guy here, and I have been informed that now you hav
 [01:23:16] Deborah Ray:  
 Listening to Art Bell is good for your health. It's high in fiber and low in fat. Hi, I'm Deborah Ray from Here's to Your Health. Wishing Art Bell the happiest and the healthiest of birthdays. Keep up the good work, Art.
 
-[01:23:31] Ed Nowicky:  
-Hi, Art. This is Ed Nowicky, host of American Crime Line. I want to wish you a happy birthday. I would have sang you Happy Birthday, but if you ever heard me sing, that's present enough that I didn't sing. Happy Birthday, Art.
+[01:23:31] Ed Nowicki:  
+Hi, Art. This is Ed Nowicki, host of American Crime Line. I want to wish you a happy birthday. I would have sang you Happy Birthday, but if you ever heard me sing, that's present enough that I didn't sing. Happy Birthday, Art.
 
 [01:23:44] Caller 1 (Elvis):  
 Art, it's your old buddy Elvis, isn't that? I've been listening to your show quite a lot there, and I have a few of them life after death experiences I like to talk to you about.

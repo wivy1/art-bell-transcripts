@@ -980,25 +980,25 @@ Pretty much, yeah, I agree with him in that respect. Yes.
 [01:26:45] Art Bell:  
 Okay, East of the Rockies, you're on the air with Doctor O'Leary. Hello. Yes, this is
 
-[01:26:50] Caller 8:  
+[01:26:50] Caller 8 (Doug):  
 Doug in Spring Valley, and I have two questions and a comment.
 
 [01:26:52] Art Bell:  
 Yes.
 
-[01:26:53] Caller 8:  
+[01:26:53] Caller 8 (Doug):  
 Okay, two questions. Is this power system related to the Tesla system that was supposedly wireless power transmission. And well, okay, go ahead.
 
 [01:27:04] Dr. Brian O'Leary:  
 Yeah, yeah. Well, that's basically true. And Tesla came up with one design, and there have been just literally hundreds of different designs of the kinds of systems that can pluck this energy out of the vacuum. So some of it is transmission that was in Tesla's time, but now I think we need to bring the context up to date and talk about it in terms of contemporary inventions that are coming along, and that includes solid state devices, cold fusion devices, rotating magnet devices, and certain Tesla devices.
 
-[01:27:35] Caller 8:  
+[01:27:35] Caller 8 (Doug):  
 Will these devices be encumbered by patents, or will it be possible since they've been tried and tested around the world that it'll be a more of an open market? No, good question. Will they? Very
 
 [01:27:46] Dr. Brian O'Leary:  
 Good question.
 
-[01:27:46] Caller 8:  
+[01:27:46] Caller 8 (Doug):  
 Will they be in comfort?
 
 [01:27:48] Dr. Brian O'Leary:  

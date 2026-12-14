@@ -2981,13 +2981,13 @@ Yeah, I like the red rum. The
 [02:51:39] Art Bell:  
 Right. Well, there. All right. So apply that to your cocker spaniel and don't lock him in a cage. What's the matter with you? Here's an application for the word " poop." Wildcard line, you're on the air. Hello.
 
-[02:51:55] Caller 25:  
+[02:51:55] Caller 25 (Sam):  
 Yes. Hi.
 
 [02:51:56] Art Bell:  
 Hi.
 
-[02:51:56] Caller 25:  
+[02:51:56] Caller 25 (Sam):  
 Hi. Well. Hi.
 
 [02:51:58] Art Bell:  
@@ -2996,55 +2996,55 @@ Do the wild thing. It's seven o two seven two seven one two nine five.
 [02:52:04] Art Bell:  
 You're not allowed to use your last name here.
 
-[02:52:06] Caller 25:  
+[02:52:06] Caller 25 (Sam):  
 No. This is a made up name.
 
 [02:52:08] Art Bell:  
 Well, it doesn't matter. I mean, if you make up a first and last name, then I've got to bleep it because I don't know that it's made up. See. Okay. So just give me a first. Give me a first name.
 
-[02:52:17] Caller 25:  
+[02:52:17] Caller 25 (Sam):  
 I'll go by Sam.
 
 [02:52:18] Art Bell:  
 Sam. All right.
 
-[02:52:19] Caller 25:  
+[02:52:19] Caller 25 (Sam):  
 Uh huh. I just called to say that Hale-Bopp is up there. It's quite beautiful.
 
 [02:52:24] Art Bell:  
 You can see it now.
 
-[02:52:25] Caller 25:  
+[02:52:25] Caller 25 (Sam):  
 Oh no, not right now. But about four thirty in the morning, I'm in west, and I also called to ask you what is HARP. HARP. I've been listening. I I just got on your show.
 
 [02:52:39] Art Bell:  
 HARP is a project in Alaska.
 
-[02:52:41] Caller 25:  
+[02:52:41] Caller 25 (Sam):  
 Mm-hmm.
 
 [02:52:42] Art Bell:  
 Ah, to actually heat the ionosphere, our ionospheric layer, and actually burn a hole in it. There are a lot of people who don't much like the the idea and worry about the implications of HARP. We've done programs on it before, and I'll do yet another. Mm-hmm. so there are a lot of people worry about it. Other people say, " No, it's no big deal." Uh-huh. we have.
 
-[02:53:07] Caller 25:  
+[02:53:07] Caller 25 (Sam):  
 It is a big deal.
 
 [02:53:08] Art Bell:  
 Yeah, yeah, it probably is. Very
 
-[02:53:10] Caller 25:  
+[02:53:10] Caller 25 (Sam):  
 Big.
 
 [02:53:10] Art Bell:  
 Yeah.
 
-[02:53:11] Caller 25:  
+[02:53:11] Caller 25 (Sam):  
 Let me ask you another question that has nothing to do with HARP.
 
 [02:53:14] Art Bell:  
 Sure.
 
-[02:53:15] Caller 25:  
+[02:53:15] Caller 25 (Sam):  
 You know what goes on at Hangar Twenty-Fifty-One?
 
 [02:53:18] Art Bell:  
@@ -3053,37 +3053,37 @@ Hangar Fifty-One. No, actually, it was Hangar Eighteen, and it's Area 51. Do I k
 [02:53:28] Art Bell:  
 Yeah, do
 
-[02:53:29] Caller 25:  
+[02:53:29] Caller 25 (Sam):  
 You know
 
 [02:53:29] Art Bell:  
 What goes on there? Yes. You do.
 
-[02:53:30] Caller 25:  
+[02:53:30] Caller 25 (Sam):  
 Mm-hmm. I have an idea. What goes on there, too?
 
 [02:53:32] Art Bell:  
 What do you think?
 
-[02:53:32] Caller 25:  
+[02:53:32] Caller 25 (Sam):  
 Oh well, I think that what I've seen flying around that makes no sound comes from there, and I think it's man-made.
 
 [02:53:40] Art Bell:  
 You bet it does.
 
-[02:53:42] Caller 25:  
+[02:53:42] Caller 25 (Sam):  
 Yeah.
 
 [02:53:42] Art Bell:  
 You know what else they do up there?
 
-[02:53:44] Caller 25:  
+[02:53:44] Caller 25 (Sam):  
 What else?
 
 [02:53:44] Art Bell:  
 They cut people up into little parts.
 
-[02:53:47] Caller 25:  
+[02:53:47] Caller 25 (Sam):  
 Right, and they're midgets after that, right?
 
 [02:53:51] Art Bell:  

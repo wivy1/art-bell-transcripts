@@ -2374,49 +2374,49 @@ But I am an alien-
 [02:06:27] Art Bell:  
 Then well, then you're out of here. Um, look, the alien line is the alien line. The rest of the lines are the rest of the lines. You know what the alien line number is? Aliens got to follow the rules on this program, just like just like earthlings. East of the Rockies, you're on the air. Hello.
 
-[02:06:42] Caller 23:  
+[02:06:42] Caller 23 (Tim):  
 Good morning, Art.
 
 [02:06:43] Art Bell:  
 Good morning.
 
-[02:06:44] Caller 23:  
+[02:06:44] Caller 23 (Tim):  
 Tim in Cahow Country.
 
 [02:06:46] Art Bell:  
 Yes, sir.
 
-[02:06:46] Caller 23:  
+[02:06:46] Caller 23 (Tim):  
 I just wanted to check with you. Did you hear about the 5.8 earthquake off the coast of Peru?
 
 [02:06:54] Art Bell:  
 Really,
 
-[02:06:55] Caller 23:  
+[02:06:55] Caller 23 (Tim):  
 Really.
 
 [02:06:55] Art Bell:  
 When?
 
-[02:06:56] Caller 23:  
+[02:06:56] Caller 23 (Tim):  
 This afternoon at let's see, it was 10.4 degrees south and 78.8 degrees west, 35.7 kilometers.
 
 [02:07:06] Art Bell:  
 5.8. Well, it's not in in the predicted range of magnitude. Nevertheless.
 
-[02:07:13] Caller 23:  
+[02:07:13] Caller 23 (Tim):  
 Nevertheless, it it bears listening. Watching.
 
 [02:07:15] Art Bell:  
 Yes, sir. I I would say it sure does. that's not good. So,
 
-[02:07:20] Caller 23:  
+[02:07:20] Caller 23 (Tim):  
 Quick question. Years ago, did you ever interview Vladimir Pozner?
 
 [02:07:25] Art Bell:  
 No, I wanted to.
 
-[02:07:26] Caller 23:  
+[02:07:26] Caller 23 (Tim):  
 You wanted to, but you never did.
 
 [02:07:28] Art Bell:  
@@ -2425,19 +2425,19 @@ I never did.
 [02:07:28] Unknown Speaker 13:  
 Okay,
 
-[02:07:29] Caller 23:  
+[02:07:29] Caller 23 (Tim):  
 I
 
 [02:07:30] Art Bell:  
 Was Ray Ray Briem. I think had a pretty good relationship with Mr. Pozner, and and interviewed him ongoing for a number of years. And I never did get the opportunity, but I would I would I would enjoy that.
 
-[02:07:44] Caller 23:  
+[02:07:44] Caller 23 (Tim):  
 Well, I was I was traveling across country one evening about seven eight years ago, and listening to a talk show, and there was a gentleman that was interviewing him, and I've I've only listened to you for about a year that I know of. Pretty okay, but I thought maybe I had. No,
 
 [02:07:59] Art Bell:  
 A pretty good chance that was Ray Briem, and for a short period of time, I I don't know how long. Ray was syndicated from KABC, and then that ended. So I bet that's what you heard.
 
-[02:08:12] Caller 23:  
+[02:08:12] Caller 23 (Tim):  
 Could have been. Well, I I just thought well maybe I had stumbled across you earlier than a year ago, but I had just forgotten, and I remembered that interview.
 
 [02:08:20] Art Bell:  

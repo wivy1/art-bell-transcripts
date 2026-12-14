@@ -883,7 +883,7 @@ Well, yeah, but sir, remember, you might be the first to hear the whirling blade
 [01:28:56] Art Bell:  
 Gee, from one of my board ops, Vincent, Mr. Bell. Good, good morning, sir. I have been your board operator at WDUN AM fifty-five in Gainesville, Georgia, ever since we became an affiliate. I'd like to know who do I have to get in touch with to become part of your team.
 
-Well, actually, I don't have a team. Well, I have my wife. That's it. Now there is, of course, the network, and you are welcome to contact the network. Alan Corbath loves talking to aspiring talk show hosts. Alan Corbath is boss guy there.
+Well, actually, I don't have a team. Well, I have my wife. That's it. Now there is, of course, the network, and you are welcome to contact the network. Alan Corbeth loves talking to aspiring talk show hosts. Alan Corbeth is boss guy there.
 
 The base closure committee art. This is from Cliff in Santa Barbara. Determined that the closing of McClellan Air Force Base would save between $11 million and $21 million annually. This savings to the federal government is minuscule compared to the loss that would be suffered by the state of California. You are using the issue to grind your axe with the president? No, I'm not. No, that's not true. I'm actually enjoying it. Now that's not axe grinding. Enjoyment is not axe grinding. I see the president with an insurmountable no-win situation, and I am genuinely enjoying it. I- well, I guess that might be axe grinding. Anyway, you're using this. You blah blah blah.
 

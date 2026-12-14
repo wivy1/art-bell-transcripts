@@ -657,55 +657,55 @@ Absolutely.
 [00:35:11] Art Bell:  
 I guess I can only say to my audience, look, would you do if you were in my position, getting all this information, all these different sources? Would you not report on it? Would you keep it under your hat? East of the Rockies, you're on the air with Doctor Shargel. Hi.
 
-[00:35:25] Caller 7:  
+[00:35:25] Caller 7 (Will):  
 Hi, I'm calling from Duluth, Minnesota, listening to W.
 
 [00:35:29] Art Bell:  
 First time callers, call area 702-727-1222.
 
-[00:35:35] Caller 7:  
+[00:35:35] Caller 7 (Will):  
 Chumps or chums, we're not sure yet. Ah.
 
 [00:35:39] Art Bell:  
 What what what is your first name, sir?
 
-[00:35:41] Caller 7:  
+[00:35:41] Caller 7 (Will):  
 Ah, Will.
 
 [00:35:42] Art Bell:  
 Will,
 
-[00:35:43] Caller 7:  
+[00:35:43] Caller 7 (Will):  
 Okay. I'm from Duluth, Minnesota.
 
 [00:35:44] Art Bell:  
 Right.
 
-[00:35:45] Caller 7:  
+[00:35:45] Caller 7 (Will):  
 And I do have a doctorate in molecular genetics. I am, and this is a fact, the first person to write in black and white that was my doctoral thesis, the molecular genetic mechanism for production of variability. in the light and heavy chains of immunoglobulins. I did this in the sixties, and that's how we fight viruses and bacteria. But a number of us, a reasonable large number of we, the people, some of us occasional listeners to and participants on various radio and TV talk shows, are beginning to raise a very important question: Is all this mysterious object with Hale-Bopp,
 
 [00:36:35] Art Bell:  
 Hale-Bopp? That's Hale-Bopp, sir. B O P P.
 
-[00:36:39] Caller 7:  
+[00:36:39] Caller 7 (Will):  
 Okay, thank you for correcting me. I apologize. All this hype being done sinister, evil purpose,
 
 [00:36:47] Art Bell:  
 Like what,
 
-[00:36:47] Caller 7:  
+[00:36:47] Caller 7 (Will):  
 And are some of us, including Hoagland and yourself, a nice gentleman, allegedly possibly being used in an allegedly possible sinister attempt
 
 [00:37:05] Art Bell:  
 To
 
-[00:37:05] Caller 7:  
+[00:37:05] Caller 7 (Will):  
 A hidden agenda
 
 [00:37:07] Art Bell:  
 To do what
 
-[00:37:08] Caller 7:  
+[00:37:08] Caller 7 (Will):  
 By the head of the America's new secret police, the Bureau of Alcohol, Firearms, and Tobacco.
 
 [00:37:15] Art Bell:  

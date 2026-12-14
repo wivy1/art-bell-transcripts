@@ -2688,7 +2688,7 @@ Wrong, into the inner circle. If I'm wrong, nothing will happen. All right, but 
 [03:14:48] Art Bell:  
 Right, you've got it out. Can I answer? Can I go through these people? Have been waiting. Sure, sure. All right, Wildcard Line, you're on the air with Richard C. Hoagland. Hello. Good morning, Mister Bell. This is
 
-[03:14:58] Caller 1:  
+[03:14:58] Caller 1 (Robert):  
 Robert in the San Joaquin Joaquin Valley, California. Yes, Robert. Mr. Richard C. Hogan, it's a pleasure, sir. Thank you. This is more fun than the Barrel of Monkeys. I'm having a lot of fun with this. I am a scientist. I'm greatly involved with many of the things you're talking about tonight, and I would like to mention to you a couple of things. I've listened to Mr. Bell's show for quite some time, and I listened very intently. And I talked to many of my scientist friends on his show. One of his shows of the past, talking about the pyramid, the Great Pyramid, below the ground, below the pyramid, some 260 feet and two and a half football field length is supposed to be other buildings that was talked about long time. All right, sir, you're going to have to get to the point. Well, I'm wondering if because I believe on one of the past shows, Mr. Holgren had mentioned about metallic objects, other other items. That's one point that I
 
 [03:16:05] Art Bell:  

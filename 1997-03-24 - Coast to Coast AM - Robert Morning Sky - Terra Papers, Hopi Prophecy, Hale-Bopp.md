@@ -2007,25 +2007,25 @@ Try to blame it on the men somehow.
 [03:02:50] Art Bell:  
 Yeah, I'm sure you would. Thank you, dear. That's our ten. Oh boy, west of the Rockies, you're on the air. Hello.
 
-[03:03:02] Caller 29:  
+[03:03:02] Caller 29 (Francis):  
 Yes, Art.
 
 [03:03:03] Art Bell:  
 Yes,
 
-[03:03:04] Caller 29:  
+[03:03:04] Caller 29 (Francis):  
 Francis from
 
 [03:03:06] Art Bell:  
 Carmichael. I'm tired. Are you sound tired, Francis?
 
-[03:03:11] Caller 29:  
+[03:03:11] Caller 29 (Francis):  
 I wanted to know your book that's coming out.
 
 [03:03:14] Art Bell:  
 Yes.
 
-[03:03:15] Caller 29:  
+[03:03:15] Caller 29 (Francis):  
 Is it going to be on tape?
 
 [03:03:18] Art Bell:  

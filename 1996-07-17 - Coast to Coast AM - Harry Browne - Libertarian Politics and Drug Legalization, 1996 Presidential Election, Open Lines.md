@@ -687,37 +687,37 @@ Well put.
 [01:39:32] Art Bell:  
 East of the Rockies, you're on the air with Harry Browne. Hi.
 
-[01:39:35] Caller 4:  
+[01:39:35] Caller 4 (Gregory):  
 Hello, Art. Good morning.
 
 [01:39:37] Art Bell:  
 Good morning,
 
-[01:39:37] Caller 4:  
+[01:39:37] Caller 4 (Gregory):  
 Caller.
 
 [01:39:38] Art Bell:  
 Yes, sir.
 
-[01:39:38] Caller 4:  
+[01:39:38] Caller 4 (Gregory):  
 Gregory, from
 
 [01:39:40] Art Bell:  
 Detroit. Detroit, yes, sir.
 
-[01:39:41] Caller 4:  
+[01:39:41] Caller 4 (Gregory):  
 Yes, Harry. Good morning. Good morning. I saw you on C-SPAN at the convention, and I was very impressed. Thank you. And I want to make a few statements here. Art.
 
 [01:39:54] Art Bell:  
 Yes, sir.
 
-[01:39:54] Caller 4:  
+[01:39:54] Caller 4 (Gregory):  
 I was somewhat saddened when you asked Harry what would he do for the black voter.
 
 [01:40:05] Art Bell:  
 No, I didn't ask that. I'm sorry. I said, " What would you say to the black people of America?"
 
-[01:40:11] Caller 4:  
+[01:40:11] Caller 4 (Gregory):  
 Yeah, I think that's wrong in my opinion. When we did that, you excluded every other ethnic group in the country. I think we, as a citizen in this country, and Harry should do, is just stick with us American citizens. Look to us as a whole. Not try to divide us racially. So Harry, don't allow these people, and not including you, are building this, but the people like Jesse Jackson and Al Sharpton and so forth, to race pimp this this political year. Now my question is to you, Harry Browne, is this: What is your opinion, and what is the libertarian's opinion on Clarence Thomas, if he's done anything, if he's decided anything wrong or correctly? Give some examples. And I'm hoping that in the future, if you're confronted with these race pimps in the black community and whatever community that should approach you, that you stand strong, do not cower, do not have a bent knee, and become a pit bull. Tell them what the problem is in this country, and it is it is not racism, but a socialist philosophy that has dogged this country for over 60
 
 [01:41:29] Harry Browne:  

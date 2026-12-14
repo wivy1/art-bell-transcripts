@@ -787,31 +787,31 @@ Hey, Art Bell, it's good to talk to you again.
 [01:13:41] Art Bell:  
 Ah, good.
 
-[01:13:41] Caller 12:  
+[01:13:41] Caller 12 (David):  
 I'm calling from Merced, California.
 
 [01:13:43] Art Bell:  
 Merced, KYOS. Yes, sir.
 
-[01:13:45] Caller 12:  
+[01:13:45] Caller 12 (David):  
 David. I remember listening to one of your guests that spoke on the Mayan calendar.
 
 [01:13:54] Art Bell:  
 Yes.
 
-[01:13:55] Caller 12:  
+[01:13:55] Caller 12 (David):  
 And I was reading in the paper today, and they had the lunar eclipse that she was talking about yesterday.
 
 [01:14:03] Art Bell:  
 Right.
 
-[01:14:03] Caller 12:  
+[01:14:03] Caller 12 (David):  
 And I, from what I remember, I think fifty two days from yesterday, there's supposed to be a catastrophic event or some type of disaster,
 
 [01:14:17] Art Bell:  
 And yet here we are, still.
 
-[01:14:19] Caller 12:  
+[01:14:19] Caller 12 (David):  
 Yes, but so I think it's May twenty fifth is fifty two days from from the lunar eclipse that happened yesterday.
 
 [01:14:29] Art Bell:  

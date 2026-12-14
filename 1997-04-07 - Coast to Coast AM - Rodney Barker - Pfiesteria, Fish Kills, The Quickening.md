@@ -961,13 +961,13 @@ Oh, I see. Yeah, I
 [01:28:00] Art Bell:  
 Know. East of the Rockies, you're on the air with first time callers. Call area 702-727-1222. Oh, hold it, Steve. We can't allow you to put a last name on the air.
 
-[01:28:12] Caller 6:  
+[01:28:12] Caller 6 (Steve):  
 Okay.
 
 [01:28:12] Art Bell:  
 So let us begin again. Your name is Steve, and Steve, where are you calling from?
 
-[01:28:16] Caller 6:  
+[01:28:16] Caller 6 (Steve):  
 I'm calling from Wilmington, North Carolina. Uh huh. Two questions for you, and maybe main concern. This you said it's going might go be going airborne, right? No,
 
 [01:28:29] Rodney Barker:  
@@ -976,13 +976,13 @@ It does. The toxin aerosolizes.
 [01:28:31] Art Bell:  
 Is airborne?
 
-[01:28:32] Caller 6:  
+[01:28:32] Caller 6 (Steve):  
 It is airborne. All right. Being that I'm just about two minutes away from the ocean, and a few minutes away from several branches of off the Cape Fear River, is it possible that I could be affected? And if so, should I be in the thought of moving someplace else?
 
 [01:28:49] Rodney Barker:  
 Oh no, I wouldn't alarm there. First of all, yeah, we're talking about blooms of this organism. That's when you have concerns. When it blooms in the water, then and apologies, like a red tide, you don't get the discoloration. That's when the toxin aerosolizes. In terms of the ocean side, even though it has a salinity tolerance for the ocean, the churning of the waves, the turning over makes it so that it's inhospitable for it. So on the exterior parts of the oceans, you don't need to worry. It has been found in the Cape Fear, yes. I would keep my, you know, attuned to the the newspaper there. The Wilmington Star News is very good on this kind of thing. I was just in Wilmington last week, and you have a riverkeeper there who is monitoring this kind of situation. And I had a long conversation with him, so there will be those kind of alerts posting. He's going to be looking for it too. So I would not consider moving at this time. No.
 
-[01:29:40] Caller 6:  
+[01:29:40] Caller 6 (Steve):  
 Okay.
 
 [01:29:41] Rodney Barker:  
@@ -997,7 +997,7 @@ The Cape Fear's got its problems too. I mean, all those all those coastal rivers
 [01:30:25] Art Bell:  
 All right, caller. So the the word is you don't have to move, but stay informed.
 
-[01:30:29] Caller 6:  
+[01:30:29] Caller 6 (Steve):  
 Okay. One more quick question for you. Sure. How much do you think it's going to get worse?
 
 [01:30:34] Art Bell:  

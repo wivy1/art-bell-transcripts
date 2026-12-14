@@ -4901,7 +4901,7 @@ Happy New Year, News.
 [05:30:34] Steve Kathan:  
 I'm Steve Kathan. It's the year 2000 now being welcomed in Hawaii. Reporter Kai Maxwell of affiliate KGU joins us live from Honolulu.
 
-[05:30:44] Unknown Speaker 84:  
+[05:30:44] Kai Maxwell:  
 Hello, and Hālāi Maʻakahikiho, which means Happy New Year in Hawaiian. The party started early out here in Honolulu. Public parties in Waikiki on the waterfront and in the middle of town. Professional fireworks set off by several hotels over Waikiki, but as you can probably hear, there are a lot of amateur fireworks going on as well. Firework sales are legal here in Hawaii. Even so, the Honolulu Police Department seized 14 tons of illegal aerial fireworks in the last week. Firefighters got about 99 calls today, 77 of them fireworks related. Lots of people opted to stay home this year. Hotel prices doubled and tripled because of the Millennium celebration. but we're happy to say that there have been no Y2K problems. Power, telephone, emergency services, hospitals, everything is still working. Reporting live from Honolulu, I'm Kai Maxwell for CBS News.
 
 [05:31:44] Steve Kathan:  

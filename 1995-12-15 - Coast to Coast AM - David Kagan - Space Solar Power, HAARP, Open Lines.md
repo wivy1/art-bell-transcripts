@@ -1243,7 +1243,7 @@ Yeah, my name is Jim, calling from Fayetteville, Arkansas.
 [01:39:28] Art Bell:  
 Fayetteville, Arkansas. Hi, Jim. You're going to have to speak up good and loud for us.
 
-[01:39:31] Caller 3:  
+[01:39:31] Caller 3 (Jim):  
 Okay. I had something that I saw personally back in the mid ' 80s. I lived near an Air Force Base, Scott in Scott Air Force Base in Illinois. Like a ball of light coming, it wasn't a meteor or anything. It was just a ball of light that came down and landed in, you know, somewhere in the town. And I would like to have him comment on that.
 
 [01:39:55] Art Bell:  
@@ -2180,55 +2180,55 @@ Hello, Art. How you doing?
 [02:40:16] Art Bell:  
 I'm doing okay.
 
-[02:40:17] Caller 16:  
+[02:40:17] Caller 16 (Mike):  
 Mike from Portland again.
 
 [02:40:18] Art Bell:  
 Yes.
 
-[02:40:21] Caller 16:  
+[02:40:21] Caller 16 (Mike):  
 I had some opinion about Bosnia.
 
 [02:40:24] Art Bell:  
 What's your opinion?
 
-[02:40:26] Caller 16:  
+[02:40:26] Caller 16 (Mike):  
 Okay. Now, I, in a sense, I really don't feel that we need to be in Bosnia.
 
 [02:40:33] Art Bell:  
 Well, we're there. We're going.
 
-[02:40:35] Caller 16:  
+[02:40:35] Caller 16 (Mike):  
 No, I know that they're held up because of the weather in Germany.
 
 [02:40:39] Art Bell:  
 Yeah, so it's too late. I mean, we're going. It's a. No, I
 
-[02:40:41] Caller 16:  
+[02:40:41] Caller 16 (Mike):  
 Understand that in a way we do need to be there, but in a way we really don't. I mean, that really has no concern of the United States. I mean, the United States, they go a lot into places they don't belong. In a way, it's good to be there because they got trying. You know, this world should be all democratic. What? Shouldn't be? I mean, they eliminated communism.
 
 [02:41:02] Art Bell:  
 No, no, they haven't.
 
-[02:41:03] Caller 16:  
+[02:41:03] Caller 16 (Mike):  
 Oh, in Soviet Union, so much.
 
 [02:41:05] Art Bell:  
 Oh yeah. Now they've
 
-[02:41:05] Caller 16:  
+[02:41:05] Caller 16 (Mike):  
 Got communism in China.
 
 [02:41:07] Art Bell:  
 Oh, they certainly do. I was there. I saw it. I know. It's definitely communist. Still Cuba. Still North Korea.
 
-[02:41:14] Caller 16:  
+[02:41:14] Caller 16 (Mike):  
 Well, that'll be until
 
 [02:41:15] Art Bell:  
 Fidel dies. I mean, there's still communism.
 
-[02:41:18] Caller 16:  
+[02:41:18] Caller 16 (Mike):  
 You know, I understand that. But I really don't feel that we should have our troops over there. I mean, I was in the army for a long time. I was a staff sergeant, and I saw a lot. I mean, I did a lot of tours all over. I've been to a lot of different countries. I was in the Ranger Battalion for two years and about seven days. That was enough for me. But I really don't feel we need to be there.
 
 [02:41:47] Art Bell:  
@@ -2246,37 +2246,37 @@ I am your board op up here.
 [02:42:45] Art Bell:  
 Well, son of a gun, in Denver, KHOW, big station. Tell them what frequency you're on.
 
-[02:42:50] Caller 17:  
+[02:42:50] Caller 17 (Mike):  
 News Talk 63 KHOW 630 on your AM dial.
 
 [02:42:55] Art Bell:  
 Probably about 5,000 watts, right?
 
-[02:42:57] Caller 17:  
+[02:42:57] Caller 17 (Mike):  
 Yes, 5,000 watts exactly.
 
 [02:42:59] Art Bell:  
 That's a big signal on 630.
 
-[02:43:01] Caller 17:  
+[02:43:01] Caller 17 (Mike):  
 On 630, it is.
 
 [02:43:03] Art Bell:  
 Well, glad to have you.
 
-[02:43:04] Caller 17:  
+[02:43:04] Caller 17 (Mike):  
 Art, I've got a secret to let you in on.
 
 [02:43:06] Art Bell:  
 Really?
 
-[02:43:07] Caller 17:  
+[02:43:07] Caller 17 (Mike):  
 I'm 20 years old. That means I've been getting up in the middle of the night and going to the bathroom for 18 years now. I have never once forgotten to look and make sure to put the toilet seat up before I went to the bathroom. Why it is that women can get up and forget to put the toilet seat down and fall in, I don't understand.
 
 [02:43:29] Art Bell:  
 I have never fallen in.
 
-[02:43:31] Caller 17:  
+[02:43:31] Caller 17 (Mike):  
 I the the thing is, you know,
 
 [02:43:33] Art Bell:  
@@ -2300,37 +2300,37 @@ But I'm, I'm just saying, you know, I've never accidentally peed on the toilet s
 [02:43:58] Art Bell:  
 Can do that. I I have never fallen in. I I would say that never. And and I guess it can be done if you stagger in totally asleep. I can imagine it could occur.
 
-[02:44:08] Caller 17:  
+[02:44:08] Caller 17 (Mike):  
 You'd have to be pretty asleep, I imagine. Well,
 
 [02:44:12] Art Bell:  
 A lot of times you are. I mean, have you ever, not ever, sort of been in bed and it's like you're asleep, right?
 
-[02:44:19] Caller 17:  
+[02:44:19] Caller 17 (Mike):  
 Yeah.
 
 [02:44:20] Art Bell:  
 But you know you need to make a trip, fairly urgently, and yet you're asleep and you're asleep and you don't want to do it, and then finally, you sort of do it, and I suppose it could occur that a person is falling asleep. Yeah,
 
-[02:44:32] Caller 17:  
+[02:44:32] Caller 17 (Mike):  
 I just I've never been that groggy myself.
 
 [02:44:35] Art Bell:  
 Definitely would wake you up.
 
-[02:44:37] Caller 17:  
+[02:44:37] Caller 17 (Mike):  
 That that would wake me up, by golly. Hey, am I am I close enough to the five o'clock hour to get the honors?
 
 [02:44:44] Art Bell:  
 Oh,
 
-[02:44:45] Caller 17:  
+[02:44:45] Caller 17 (Mike):  
 I hear
 
 [02:44:45] Art Bell:  
 Them. Well, in let's see, you're in Denver, so it is almost five o'clock. You absolutely get the honors. So my board operator from Denver, Khow Radio, gets the honors tonight. You know how to say it.
 
-[02:44:56] Caller 17:  
+[02:44:56] Caller 17 (Mike):  
 Good night, America, from KHOW in Denver.
 
 [02:44:59] Art Bell:  

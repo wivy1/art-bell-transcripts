@@ -561,8 +561,11 @@ I'll see if I can dig it out for you, sir.
 [01:01:19] Caller 10 (Ray):  
 Okay,
 
-[01:01:20] Art Bell:  
-Thank you, Art. Thank you, and take care. Now, let us see what we've got here on my vampire line. You are on the air.
+[01:01:20] Caller 10 (Ray):  
+Thank you, Art.
+
+[01:01:21] Art Bell:  
+Thank you, and take care. Now, let us see what we've got here on my vampire line. You are on the air.
 
 [01:01:33] Caller 11 (Wade):  
 Good morning, Art. This is Wade. Wade, Sarasota, Florida, Sarasota, WKXY.

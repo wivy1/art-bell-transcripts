@@ -1074,13 +1074,13 @@ Well, we're heading there. We shouldn't even go.
 [01:34:55] Art Bell:  
 Well, it's a little late for that. I mean, they're already arriving.
 
-[01:34:59] Caller 18:  
+[01:34:59] Caller 17:  
 Well, hope there's nothing like Vietnam or like they think it's going to be Kuwait. Our boys over
 
-[01:35:05] Caller 18:  
+[01:35:05] Caller 17:  
 There is what they're thinking. They think they're coming out of the holes with white flags.
 
-[01:35:10] Caller 18:  
+[01:35:10] Caller 17:  
 Not going to happen.
 
 [01:35:11] Art Bell:  

@@ -1477,13 +1477,13 @@ Oh yes. For instance, the whole part of I think it's in Corinthians where it spe
 [01:40:33] Art Bell:  
 Okay, here here we go. East of the Rockies, you're on the air with Father Coomaraswamy.
 
-[01:40:40] Caller 13:  
+[01:40:40] Caller 13 (Tim):  
 Hello.
 
 [01:40:40] Art Bell:  
 Hello.
 
-[01:40:41] Caller 13:  
+[01:40:41] Caller 13 (Tim):  
 Hello, Tim from Asheville.
 
 [01:40:43] Art Bell:  
@@ -1492,19 +1492,19 @@ Yes, sir.
 [01:40:44] Art Bell:  
 Yes, sir.
 
-[01:40:45] Caller 13:  
+[01:40:45] Caller 13 (Tim):  
 Listening to you on WJTN out of Jamestown.
 
 [01:40:47] Art Bell:  
 Yes.
 
-[01:40:48] Caller 13:  
+[01:40:48] Caller 13 (Tim):  
 And I just wanted to ask the Father if he agreed with this statement. I think it's very important that the love between two men or the love between two women is not evil. The love itself is not evil. It's when you bring sexuality into it is where the evil comes from.
 
 [01:41:07] Art Bell:  
 Oh, how interesting!
 
-[01:41:08] Caller 13:  
+[01:41:08] Caller 13 (Tim):  
 I wondered what comments he had on that.
 
 [01:41:11] Rama P. Coomaraswamy:  

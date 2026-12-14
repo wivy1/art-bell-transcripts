@@ -2038,37 +2038,37 @@ The church organization, yes. I always make that distinction out because there's
 [02:43:33] Art Bell:  
 West of the Rockies, you're on the air with Father Malachi Martin. Hello.
 
-[02:43:37] Caller 7:  
+[02:43:37] Caller 7 (Jack):  
 Hi, this
 
 [02:43:38] Art Bell:  
 Is
 
-[02:43:38] Caller 7:  
+[02:43:38] Caller 7 (Jack):  
 Jack in Seattle.
 
 [02:43:39] Art Bell:  
 It's
 
-[02:43:40] Caller 7:  
+[02:43:40] Caller 7 (Jack):  
 Good
 
 [02:43:40] Art Bell:  
 To
 
-[02:43:40] Caller 7:  
+[02:43:40] Caller 7 (Jack):  
 Talk to you, Father Martin. Thank you. I happen to be a member of a different faith, but I've always been fascinated when you've been on the show. My question is, I'm 40 years old, and there's been so much talk, even in my own faith, of this being the last days and the second coming being just around the corner.
 
 [02:43:57] Unknown Speaker 18:  
 Yeah.
 
-[02:43:57] Caller 7:  
+[02:43:57] Caller 7 (Jack):  
 And I find I have a really hard time preparing for the future when I think about things like retirement. Of course. I think that the world is not going to be the same when it's time for me to retire. I have hard time. I want to prepare spiritually, but when I think about preparing financially in the way that most people do, it's hard for me. Do you think it's really that close?
 
 [02:44:18] Malachi Martin:  
 No, I'll tell you what I do think, sir. Honestly, and you're asking for my personal opinion, but I'll also give you what normal church doctrine would be. For instance, you will know if it's the second coming because the antichrist will have come, and you will know the antichrist has come by two things, chief things. First of all, he will be a human figure, and secondly, he can solve all our problems. He will have human wisdom, and thirdly, the last note, which is the most important, he we will adore him as God, or at least a lot of people will, and he will accept to be adored as God. Once that happens, you know the antichrist has come, and he's in power, and he's solving our problems, not in a godly way, but solving them. And after that, then comes the second coming. Well, that's one thing that will blow him away at the breath of his mouth. So, sorry.
 
-[02:45:10] Caller 7:  
+[02:45:10] Caller 7 (Jack):  
 That's one thing that that also makes me wonder. Then, could it possibly be Lucifer that makes me think that I don't want to be prepared for?
 
 [02:45:19] Malachi Martin:  

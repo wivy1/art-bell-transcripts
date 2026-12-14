@@ -2874,97 +2874,97 @@ Oh, thank you very much, Art.
 [01:58:43] Art Bell:  
 You're welcome. Take care. Glad you called. And that was Las Vegas, indeed. East of the Rockies, you're on the air. Hello.
 
-[01:58:51] Caller 38:  
+[01:58:51] Caller 38 (Mike):  
 Hello, Art. Mike in Nashville. Hi,
 
 [01:58:53] Art Bell:  
 Mike.
 
-[01:58:54] Caller 38:  
+[01:58:54] Caller 38 (Mike):  
 How you doing?
 
 [01:58:54] Art Bell:  
 Fine.
 
-[01:58:55] Caller 38:  
+[01:58:55] Caller 38 (Mike):  
 Listen, I tried to get through Friday when you had Father Martin on.
 
 [01:58:58] Art Bell:  
 Yes, sir.
 
-[01:58:59] Caller 38:  
+[01:58:59] Caller 38 (Mike):  
 I was unable to, and all. I had a couple of questions I wanted to ask him, but I know this had to be pumping through your mind. Did you catch all of the parallels? I mean, almost right down to the T of the things
 
 [01:59:12] Art Bell:  
 He saw
 
-[01:59:13] Caller 38:  
+[01:59:13] Caller 38 (Mike):  
 In the next three or four years that Major Dames has already talked about
 
 [01:59:16] Art Bell:  
 Stopped me cold.
 
-[01:59:18] Caller 38:  
+[01:59:18] Caller 38 (Mike):  
 Man, I
 
 [01:59:20] Art Bell:  
 Mean, I I knew to the audience that listens to my show, I really didn't even have to say anything. I knew all of you were catching it.
 
-[01:59:26] Caller 38:  
+[01:59:26] Caller 38 (Mike):  
 Oh golly, boy! I mean, it was it was right down to the t. But he said one thing that jumped out at me when we started talking about the Antichrist, whether he is yet to come or may already be here.
 
 [01:59:36] Art Bell:  
 Right,
 
-[01:59:36] Caller 38:  
+[01:59:36] Caller 38 (Mike):  
 He'll be the one that will present these problems to us, and then maybe show show the solution.
 
 [01:59:41] Art Bell:  
 That's right.
 
-[01:59:42] Caller 38:  
+[01:59:42] Caller 38 (Mike):  
 And that was that was scary, but I really enjoyed that interview with him. I you know he did say that he would come back any time, and I'm glad he said that. So I hope you have him back more often.
 
 [01:59:53] Art Bell:  
 Well, I will.
 
-[01:59:54] Caller 38:  
+[01:59:54] Caller 38 (Mike):  
 And and the the but but but the parallels there with what I I just can't wait till till Ed Dames comes back after he has spent a month or two with putting all his resources into this next three and a half four years.
 
 [02:00:10] Art Bell:  
 Yeah, well, it was so obvious the things that just went click click click click. Not just Ed Dames, but so many of my other guests.
 
-[02:00:19] Caller 38:  
+[02:00:19] Caller 38 (Mike):  
 Yeah, yeah.
 
 [02:00:19] Art Bell:  
 And then to have somebody of the the church on who I just it stopped me cold, and I just I thought I don't even need to call attention to this. They're all getting it.
 
-[02:00:28] Caller 38:  
+[02:00:28] Caller 38 (Mike):  
 Well, I tell you what, Art. Hey, I've turned fifty years old August first, and I don't know whether this comes with getting older or what, but I know that something has changed in my life just in the last four or five years. I think when you get older, you get more spiritual.
 
 [02:00:41] Unknown Speaker 19:  
 Mm-hmm.
 
-[02:00:42] Caller 38:  
+[02:00:42] Caller 38 (Mike):  
 You get more introspective, within you know, looking into yourself, and I've become aware of a lot of things that are happening around me and around the world that I never have been concerned about before.
 
 [02:00:54] Art Bell:  
 I haven't
 
-[02:00:55] Caller 38:  
+[02:00:55] Caller 38 (Mike):  
 You know concerned myself about them enough to put these things together.
 
 [02:00:58] Art Bell:  
 I hear you. I'm 51 years old, and I have begun to awaken to many of the same things, sir. It it
 
-[02:01:03] Caller 38:  
+[02:01:03] Caller 38 (Mike):  
 It is really an adventure, and I I think that we might see a wave of more of this. But if anybody was ever the conduit to bring these things to the attention of people, I think you're doing a wonderful job of it. As a matter of fact, I bought me an espresso machine.
 
 [02:01:21] Art Bell:  
 All right, look, I got to run. We're at the news here. All
 
-[02:01:23] Caller 38:  
+[02:01:23] Caller 38 (Mike):  
 Righty,
 
 [02:01:23] Art Bell:  
@@ -3291,31 +3291,31 @@ All right, I appreciate the call. Thank you. They called a halt. You mean they b
 [02:17:00] Art Bell:  
 East of the Rockies, you're on the air. Good morning. Yeah, art is
 
-[02:17:03] Caller 42:  
+[02:17:03] Caller 42 (Bob):  
 Bob in Central Indiana. How you
 
 [02:17:05] Art Bell:  
 Doing this morning? Well, I'm well. I don't know. Things are going downhill. There's the smoking thing, and now they're banning guns altogether in England. I understand, and I don't know. It's just a bad day.
 
-[02:17:16] Caller 42:  
+[02:17:16] Caller 42 (Bob):  
 Well, I guess I might cheer you up here a little bit. I heard something on the radio the other day that I just got to pass it on to you. It could affect some real changes in the government. All elections will be held the Tuesday after April the fifteenth.
 
 [02:17:32] Art Bell:  
 What do you think? Think it might work? I do. I do because I I personally am in a foul mood for actually weeks following April fifteenth. Oh yeah. I I've determined that I will not pay my taxes until that final day. I hold on to it. Oh, same here. You know, for as long as I can. Why should they get interest when I can get it? That's right. And then when I have to sit down and I have to write the check, I'm really angry for a while.
 
-[02:17:57] Caller 42:  
+[02:17:57] Caller 42 (Bob):  
 Oh yeah.
 
 [02:17:58] Art Bell:  
 And then I forget.
 
-[02:17:59] Caller 42:  
+[02:17:59] Caller 42 (Bob):  
 Yeah. yeah. It just makes too much sense. It'll never happen.
 
 [02:18:02] Art Bell:  
 That's correct. They're not. They're not fools. Yeah. You
 
-[02:18:06] Caller 42:  
+[02:18:06] Caller 42 (Bob):  
 Have a good day,
 
 [02:18:06] Art Bell:  
