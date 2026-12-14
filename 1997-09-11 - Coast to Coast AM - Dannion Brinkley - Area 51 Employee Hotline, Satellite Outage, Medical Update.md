@@ -4088,7 +4088,7 @@ Your show is great. Thank you. Keep up the good work.
 Take care. All right, without a lot of time, west of the Rockies, you're on the air. Hi.
 
 [03:08:39] Caller 37 (Lady of Kenai):  
-All right, you got only eight minutes more until you close out.
+Art, you got only eight minutes more until you close out.
 
 [03:08:42] Art Bell:  
 Yep.
