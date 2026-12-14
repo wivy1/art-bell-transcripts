@@ -876,7 +876,7 @@ But this happened to me when I was still in radio, and it's kind of amusing, and
 Oh no!
 
 [01:48:16] Caller 18 (Rick):  
-Twisted my neck, threw it out of place again, and this is all true. Anyway, I was in pain again severely, so I turn around and I go back to St. Joe with deer mucus on my shoulder, my hair, the side of my face. I go back to this place, pay another fifty dollars to get my neck snapped back into place. Anyway, at this point, I decide I'm going to drive. You know, because he's given me a prescription for painkillers, which I hadn't filled yet. I thought I'm going to go home, and I'm going to call in today. I am not going in today. This is a bad day. So anyway, I called the station, and the then general manager says, " That's the most bizarre lie I've ever heard." He said, " If you don't show up for work today, you're fired."
+Twisted my neck, threw it out of place again, and this is all true. Anyway, I was in pain again severely, so I turn around and I go back to St. Joe with deer mucus on my shoulder, my hair, the side of my face. I go back to this place, pay another $50 to get my neck snapped back into place. Anyway, at this point, I decide I'm going to drive. You know, because he's given me a prescription for painkillers, which I hadn't filled yet. I thought I'm going to go home, and I'm going to call in today. I am not going in today. This is a bad day. So anyway, I called the station, and the then general manager says, " That's the most bizarre lie I've ever heard." He said, " If you don't show up for work today, you're fired."
 
 [01:49:07] Art Bell:  
 Ah.
