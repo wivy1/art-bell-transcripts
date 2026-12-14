@@ -1171,25 +1171,25 @@ Well, I think all these things are going to be revealed because if you notice, t
 [02:05:11] Art Bell:  
 Well, I hope you're right. I really do. Let's go to Skype and Trey in Atlanta. Hello.
 
-[02:05:16] Caller 10:  
+[02:05:16] Caller 10 (Trey):  
 Hey Art, how you doing?
 
 [02:05:18] Art Bell:  
 Fine.
 
-[02:05:19] Caller 10:  
+[02:05:19] Caller 10 (Trey):  
 I have two quick things. Then response, I'll take off the air.
 
 [02:05:22] Art Bell:  
 Sure.
 
-[02:05:23] Caller 10:  
+[02:05:23] Caller 10 (Trey):  
 First of all, these seem sort of similar to like the ancient fairy and Wendigo stories. And second of all, as a boy, I remember going into the woods. I'm from the South, and I remember there were certain places that just didn't feel right, and things happened there as you grew up. There were murders, you know, whatnot. Sure. And even going on to my own son in Boy Scouts, when I'd take him hiking or camping, whatever, there was very few places, but some places you just felt as a parent that weren't right, that you didn't belong there. There was something there watching back.
 
 [02:05:55] Art Bell:  
 I get it. Yeah.
 
-[02:05:56] Caller 10:  
+[02:05:56] Caller 10 (Trey):  
 Exactly. And thank you both. I'll take it off the air.
 
 [02:05:59] Art Bell:  
@@ -1231,31 +1231,31 @@ Yeah, I just wanted to state that I firmly believe that the government knows wha
 [02:09:24] Art Bell:  
 Well, you know, all that sounds pretty crazy until you realize that the truth is the government has experimented on its own people. There's a lot of history, for example, in San Francisco years ago of experiments that were done with chemicals. And you know, you go, oh no, our government wouldn't do that, and yet they absolutely did. so you just can't rule it out. James, you're on the air with David. Hi,
 
-[02:09:51] Caller 13:  
+[02:09:51] Caller 13 (James):  
 Hi, Art. Hi, David. It's a pleasure to speak with both you. Art, I had emailed you a couple weeks ago about some mysterious staircases.
 
 [02:10:01] Art Bell:  
 You're the one.
 
-[02:10:01] Caller 13:  
+[02:10:01] Caller 13 (James):  
 I I emailed you a couple weeks ago.
 
 [02:10:05] Art Bell:  
 Yes, yes, yes, yes. I've already I already brought this up earlier to David. So go ahead.
 
-[02:10:10] Caller 13:  
+[02:10:10] Caller 13 (James):  
 Yeah, sorry. I I I must have missed that part, Dave. I had a question regarding the individuals that appeared to be drugged or in a lucid state. I was wondering if you were familiar with the drug scopolamine.
 
 [02:10:28] David Paulides:  
 I used to take it.
 
-[02:10:30] Caller 13:  
+[02:10:30] Caller 13 (James):  
 Scopolamine, really?
 
 [02:10:32] David Paulides:  
 Yeah,
 
-[02:10:34] Caller 13:  
+[02:10:34] Caller 13 (James):  
 Because I, as far as I'm familiar with, from what I've been hearing, hearing is that that's the particular drug that's been used in, like South America and Colombia to drug people in order to kind of put them in a zombified state. Some people call it devil's breath.
 
 [02:10:56] David Paulides:  
@@ -1267,7 +1267,7 @@ Right.
 [02:11:12] David Paulides:  
 It it makes you completely immovable, you know what's happening, and that was found in high levels in many of the cases of these people that drowned. So you put somebody in water; they're alive, they're breathing, they can't fight, they can't swim. They it appears they drowned, but unless the coroner's testing for GHB, it's just going to go by as a drowning, and the kid's dead.
 
-[02:11:39] Caller 13:  
+[02:11:39] Caller 13 (James):  
 And
 
 [02:11:40] Art Bell:  
