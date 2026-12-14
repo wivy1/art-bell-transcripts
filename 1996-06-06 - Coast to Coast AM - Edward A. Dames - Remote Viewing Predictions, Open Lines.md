@@ -509,7 +509,7 @@ And what is this all related? Now you talked about babies dying, immunological c
 It, I'm not certain. I'm not certain if the two are correlated. All I'm saying is that when we work the way that we work, we see this parallel, these parallel tracks: the degradation of the atmosphere in conjunction with very rapid mutations and extremely serious epidemics and pandemics, mostly bacteriological, to the point where the Center for Disease Control, along with many laboratories, will not be able to keep up with vaccines. The bacteriological mutations and their subsequent epidemics, epidemiologically speaking, will run ahead of our ability to counter them, producing very serious epidemics, and particularly third-world countries, Africa, and even developed countries like China.
 
 [00:48:14] Art Bell:  
-Major, what probability do you assign to this all occurring, as you have suggested it will occur? In other words, is there some probability that a different path can be?
+Major, what, what probability do you assign to this all occurring, as you have suggested it will occur? In other words, is there some probability that a different path can be?
 
 [00:48:27] Edward A. Dames:  
 No, no. The answer is no. I wouldn't be talking on the phone. When I speak about Psi Tech studies, I put my company's reputation on the line. Here we just have general and cursory results, and there's no my signature is not on a report to the public yet. But it's the confidence factors are high enough to tell you that this is what is going to occur. As far as we're concerned in the company, the timelines have not been established. But as far as we're concerned, and we have double checked this, it's too late. There's there is no remedial action.
@@ -524,7 +524,7 @@ All right, you need to move to a cold climate. The colder the better. Here are t
 So in other words, store food.
 
 [00:50:17] Edward A. Dames:  
-Well, yeah, store food, but we're going to have to, as a country, start really rethinking the way we grow food. It's ridiculous to think that we can continue to grow crops the way we do now, subject to the changes in the weather that we see right now. Not to mention in a few years where we'll have no food. You know, our wheat crop's gone for the first time, and I think in history.
+Well, yeah, store food, but we're going to have to, as a, as a country, start really rethinking the way we grow food. It's ridiculous to think that we can continue to grow crops the way we do now, subject to the changes in the weather that we see right now. Not to mention in a few years where we'll have no food. You know, our wheat crop's gone for the first time, and I think in history.
 
 [00:50:38] Art Bell:  
 It's true. There's a horrendous drought in the Midwest. What can you forecast for that? Is there going to be relief, or it just continues to worsen?
@@ -545,7 +545,7 @@ Ten years ago.
 About ten years ago, and of course that kind of, that kind of work had nothing to do with national defense issues. So we didn't spend a lot of time with it. We were looking at the Russians and the Chinese and other potential adversaries.
 
 [00:52:58] Art Bell:  
-So it was really then when you moved into the civilian sector that you began to concentrate on this.
+So it was really then when you moved into the civilian sector that you begin to, begin to concentrate on this.
 
 [00:53:03] Edward A. Dames:  
 That's correct. When I civilianized the military technology and founded Psi Tech, we began to look at this, and another project that we call Project Starman that that we keep pretty close to our chest. These are our two in-house projects that are our initiative Psi Tech projects, where we essentially do the studies and provide the public with the outcome.
