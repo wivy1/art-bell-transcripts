@@ -2734,7 +2734,7 @@ Stopped the communists. Hey, you guys. Hold on. Just say. Now, now listen to thi
 Talk about family values. Sheesh.
 
 [02:33:55] Caller 32 (Socialist from Kansas City):  
-Mister Bell, and my my debater here. The Democratic Party backed the Family Leave Act, Medical Leave Act. The Republicans and the right wingers they're against that. Now you you go tell me which party is backing family values. Look at Head Start. Look at nutrition. I'm live out here in the real world. I take my paycheck. I can't afford to buy the. I don't get food stamps by the way, and I can't afford to buy the vegetables and fruit my children should have. You know, we go to the the grocery store and well, we'll get hot dogs and potato chips this time. You know, because you know that day, that particular day, maybe we only have five dollars to spend or ten dollars to spend. You know,
+Mister Bell, and my my debater here. The Democratic Party backed the Family Leave Act, Medical Leave Act. The Republicans and the right wingers they're against that. Now you you go tell me which party is backing family values. Look at Head Start. Look at nutrition. I'm live out here in the real world. I take my paycheck. I can't afford to buy the. I don't get food stamps by the way, and I can't afford to buy the vegetables and fruit my children should have. You know, we go to the the grocery store and well, we'll get hot dogs and potato chips this time. You know, because you know that day, that particular day, maybe we only have $5 to spend or $10 to spend. You know,
 
 [02:34:37] Caller 33 (Ben):  
 You think that's anything spectacular? I've been going to college for six years. I've had a whole a full time job the whole time, and I've been going full time college. I've been working my butt off and going to college, and I don't get any government assistance. I don't get any federal grants. I don't get any federal.
@@ -2794,7 +2794,7 @@ I don't know, but I'll tell you how much is going out in mine.
 These government workers, they aren't they aren't living on the big house on the hill. They're living in the little house.
 
 [02:37:15] Caller 33 (Ben):  
-Eighteen hundred dollars every month with me. Eighteen hundred dollars, and do you know how much that goes to taxes out of that gross? I bring home eight hundred, maybe nine hundred dollars, and my gross is sixteen hundred, seven hundred dollars of my wages go a month to taxes, and I'm just working. I'm a college student. I'm trying to earn my pay.
+$1,800 every month with me. $1,800, and do you know how much that goes to taxes out of that gross? I bring home $800, maybe $900, and my gross is sixteen hundred, $700 of my wages go a month to taxes, and I'm just working. I'm a college student. I'm trying to earn my pay.
 
 [02:37:36] Caller 32 (Socialist from Kansas City):  
 Wait a minute. This isn't real. Seven hundred a month. How much money do you make?
@@ -2824,13 +2824,13 @@ I don't have anything taken out right now, as far as.
 I mean, what do you expect? Are you going to have this money when you get old?
 
 [02:38:10] Caller 33 (Ben):  
-I pay into 401(k). I do all everything I need to do, but I also have go to college right now. Most my money goes to tuition and food, period, and rent. That's all I have. But if I had an extra seven hundred dollars that they take out in taxes, if I had that, what more could I do? I could invest more. I could do lots of things. I don't think the government's going to take care of me. I can make better investments than they can. What do they do? They take my money and then they give it back to me at the end of the year, no interest earned on it. What kind of crap is that?
+I pay into 401(k). I do all everything I need to do, but I also have go to college right now. Most my money goes to tuition and food, period, and rent. That's all I have. But if I had an extra $700 that they take out in taxes, if I had that, what more could I do? I could invest more. I could do lots of things. I don't think the government's going to take care of me. I can make better investments than they can. What do they do? They take my money and then they give it back to me at the end of the year, no interest earned on it. What kind of crap is that?
 
 [02:38:38] Caller 32 (Socialist from Kansas City):  
 What are you talking about? What kind of crap?
 
 [02:38:40] Caller 33 (Ben):  
-Well, look. If I had that extra seven hundred dollars a month, I could invest that. I could be making way more interest than just giving it to the government for free interest. What? What? That's not taking care of me. That's screwing me. And that's what big government is like.
+Well, look. If I had that extra $700 a month, I could invest that. I could be making way more interest than just giving it to the government for free interest. What? What? That's not taking care of me. That's screwing me. And that's what big government is like.
 
 [02:38:56] Caller 32 (Socialist from Kansas City):  
 Society. Okay. Number one, it's a complex problem. You might be, you might say, okay, give me my money now, give me my money now. But but what what happens when the boats come to your state, you know, and where you're in a gamble? Oh my gosh, I I'm hooked on gambling. Well, there goes your 401. Well, then when you reach 65 and you're laying out in the excuse me, I have morals. You know what are we supposed to do with you when you took your 401 and spent it on boats? That's
