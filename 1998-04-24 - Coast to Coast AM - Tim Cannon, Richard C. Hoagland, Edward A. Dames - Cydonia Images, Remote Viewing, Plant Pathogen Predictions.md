@@ -1934,7 +1934,7 @@ I do.
 Huh. All right. Good answer. So would I. West of the Rockies. You're on the air.
 
 [03:08:58] Caller 13 (Charles):  
-I'm Charles [unclear: from Kauai]. I'm wondering if my energy chip.
+I'm Charles from Kauai. I'm wondering if my energy chip.
 
 [03:09:03] Art Bell:  
 You're in Kauai, Hawaii.
