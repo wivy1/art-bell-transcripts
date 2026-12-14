@@ -1859,10 +1859,10 @@ Okay.
 Geez. West of the Rockies, you're on the air with Bryce Zabel. Hi.
 
 [01:56:49] Caller 18 (Jim):  
-Hi,
+Hi, Art.
 
 [01:56:50] Art Bell:  
-Art. Hi.
+Hi.
 
 [01:56:50] Caller 18 (Jim):  
 Jim from Fresno, California.

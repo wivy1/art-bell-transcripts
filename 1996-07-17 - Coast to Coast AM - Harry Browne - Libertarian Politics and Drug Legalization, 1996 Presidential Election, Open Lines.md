@@ -1234,10 +1234,10 @@ That's true. That we make a terrible mistake in asking the federal government to
 Well, I guess I'd disagree on your position on that, but I guess the point I was trying to make is if the federal government goes back to its constitutional positions that the founding fathers intended, the states that have the sovereignty to do what they thought was right in their own states. He
 
 [02:45:03] Harry Browne:  
-Agreed. That's absolutely right. The federal government has no authority to be involved in law enforcement or crime control in any way whatsoever. There are only three federal crimes in the Constitution: piracy, treason, and counterfeiting. And aside from treason, piracy and counterfeiting are mostly the province of the federal government these days and politicians. They're the only ones engaging in those acts, pretty much. All right. But but one other point there with regard to the state sovereignty. I'm sorry, it must be getting late at night. It just flew out of my mind. So go ahead,
+Agreed. That's absolutely right. The federal government has no authority to be involved in law enforcement or crime control in any way whatsoever. There are only three federal crimes in the Constitution: piracy, treason, and counterfeiting. And aside from treason, piracy and counterfeiting are mostly the province of the federal government these days and politicians. They're the only ones engaging in those acts, pretty much. All right. But but one other point there with regard to the state sovereignty. I'm sorry, it must be getting late at night. It just flew out of my mind. So go ahead, Art.
 
 [02:45:39] Art Bell:  
-Art. All right, let's just let's just move on. You're simply saying that states could do what you would not urge them to do, but you would allow them to do. That's it's as simple as that. I would keep
+All right, let's just let's just move on. You're simply saying that states could do what you would not urge them to do, but you would allow them to do. That's it's as simple as that. I would keep
 
 [02:45:53] Harry Browne:  
 The federal government out of their affairs. Yeah,

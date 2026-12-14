@@ -283,10 +283,10 @@ And there's one of them who's here right now at Enterprise here, having come up 
 Okay, hi Dana.
 
 [00:31:32] Dana:  
-Hi
+Hi Art.
 
 [00:31:32] Art Bell:  
-Art. How are you?
+How are you?
 
 [00:31:33] Dana:  
 Good.

@@ -3314,10 +3314,10 @@ Yeah. yeah. It just makes too much sense. It'll never happen.
 That's correct. They're not. They're not fools. Yeah. You
 
 [02:18:06] Caller 42 (Bob):  
-Have a good day,
+Have a good day, Art.
 
 [02:18:06] Art Bell:  
-Art. All right. Well, you too, sir. Thanks for cheering me up. That's right. If they held the elections the first Tuesday after April fifteenth, it'd be, it'd be a whole different tune out there, wouldn't it? But they're not that dumb. They're not going to do that. They know that we have short memories, relatively short. Now, when I'm forced to think about it, I can recall my anger, and I'm sure you can too. But it doesn't last, does it? You forget. And if they weren't taking it from you in small parts, contract employees know this is true. At the end of the year, they get generally hit for, well, they get lots of trouble because they go and they spend their money and they forget about the tax and then it comes and bites them. You know where on April fifteenth. Wildcard line, you're on the air.
+All right. Well, you too, sir. Thanks for cheering me up. That's right. If they held the elections the first Tuesday after April fifteenth, it'd be, it'd be a whole different tune out there, wouldn't it? But they're not that dumb. They're not going to do that. They know that we have short memories, relatively short. Now, when I'm forced to think about it, I can recall my anger, and I'm sure you can too. But it doesn't last, does it? You forget. And if they weren't taking it from you in small parts, contract employees know this is true. At the end of the year, they get generally hit for, well, they get lots of trouble because they go and they spend their money and they forget about the tax and then it comes and bites them. You know where on April fifteenth. Wildcard line, you're on the air.
 
 [02:18:52] Caller 43:  
 Art.

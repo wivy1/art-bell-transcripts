@@ -1950,10 +1950,10 @@ You know, because although you know, biblically, God had like. cast a lot of ang
 Have you heard of a movie called God's Army?
 
 [02:02:34] Caller 34 (Louis):  
-No, I haven't,
+No, I haven't, Art.
 
 [02:02:35] Art Bell:  
-Art. It's actually now called The Prophecy. It was originally God's Army.
+It's actually now called The Prophecy. It was originally God's Army.
 
 [02:02:40] Caller 34 (Louis):  
 Oh, okay,

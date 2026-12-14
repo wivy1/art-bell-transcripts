@@ -3159,10 +3159,10 @@ Yeah, that's true.
 Yeah. So I I don't know. They don't follow you. I think they're just in the sky, and you should consider the possibility. I mean, this man sent me a computer file files of these things, and to me it looks like a star. And there was nothing more discernible than that. For all the photographs he sent me, there was not. He calls them spaceballs. I think he's seeing Venus myself. First time caller line. You're on the air.
 
 [02:55:20] Caller 47 (John):  
-Yeah. Hi,
+Yeah. Hi, Art.
 
 [02:55:20] Art Bell:  
-Art. Hello.
+Hello.
 
 [02:55:22] Caller 47 (John):  
 John from State of Washington.

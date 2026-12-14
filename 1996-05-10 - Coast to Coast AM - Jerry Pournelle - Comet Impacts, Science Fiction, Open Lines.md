@@ -1495,73 +1495,73 @@ And I'll be listening until you know until four o'clock when you get off. The ot
 [01:34:51] Art Bell:  
 All my life, thank you. I own shotguns. I own rifles of various assortments. I have handguns. I've got an AK forty seven. I've got SKS's. So I have an assortment. Thank you. Been collecting over the years. Now I want to hear from the Virgin Islands. It just occurred to me that I answered that phone. He was in Tucson. Now, I'm trying to hold that line open for the U.S. Virgin Islands. I want to hear from the Virgin Islands. Do you hear me? Everybody else, hold off, please. If you're in the Virgin Islands, area code seven o two seven two seven one two two two. I forgot what I said. I should have adhered to that. Now I want to hear from Kodiak too. In just a moment, I've got a caller from Mexico, Tijuana, way wants to talk about Chupacabra. You're on the air.
 
-[01:35:47] Caller 13:  
+[01:35:47] Caller 13 (Enrique):  
 Yeah, hi, this is a first-time caller from Tijuana. It's Enrique.
 
 [01:35:50] Art Bell:  
 Yes, sir.
 
-[01:35:50] Caller 13:  
+[01:35:50] Caller 13 (Enrique):  
 And I want to call about the Chupacabras.
 
 [01:35:52] Art Bell:  
 What can you tell us?
 
-[01:35:53] Caller 13:  
+[01:35:53] Caller 13 (Enrique):  
 Yeah, well, apparently the news that you got is wrong. They found one supposedly dead in a Sonora dam.
 
 [01:36:00] Art Bell:  
 It apparently
 
-[01:36:00] Caller 13:  
+[01:36:00] Caller 13 (Enrique):  
 Drowned there or something.
 
 [01:36:02] Art Bell:  
 Oh, really?
 
-[01:36:03] Caller 13:  
+[01:36:03] Caller 13 (Enrique):  
 Yeah, and there's the pictures in the newspaper.
 
 [01:36:05] Art Bell:  
 Oh, you've got photographs?
 
-[01:36:07] Caller 13:  
+[01:36:07] Caller 13 (Enrique):  
 Yeah, well, they look like pictures taken from the TV or something.
 
 [01:36:12] Art Bell:  
 Oh boy. listen, do you have a computer?
 
-[01:36:15] Caller 13:  
+[01:36:15] Caller 13 (Enrique):  
 Yeah, well, yeah, but it's my brother's and I, I don't know how quite how to use it.
 
 [01:36:19] Art Bell:  
 I, I would surely love to get those photographs. What publication did they appear in?
 
-[01:36:24] Caller 13:  
+[01:36:24] Caller 13 (Enrique):  
 Well, it's the Tijuana newspaper called the Heraldo, and it's Thursday's edition.
 
 [01:36:30] Art Bell:  
 Thursday's edition. And what does this creature look like?
 
-[01:36:34] Caller 13:  
+[01:36:34] Caller 13 (Enrique):  
 Well, it's sort of like a mixture between like an iguana and a vampire bat. There's a picture of the overall body and then a close-up of the teeth, and so it has wings and a tail and like four sharp, very sharp fangs in the mouth. Wow! You see that, and yes, it's been around the news. Well, at least in Latin America for about the last year or so.
 
 [01:36:56] Art Bell:  
 How hot is the news? You're in Mexico, so how hot is the news? How much is Mexican television and radio talking about this thing?
 
-[01:37:03] Caller 13:  
+[01:37:03] Caller 13 (Enrique):  
 A lot. There's a lot of also Mexican talk show radios. Excuse me, radio talk shows, and it's all over. There's the most respected news news show in Mexico is by a name by a man of name of Sabludovski. I don't know if you've heard of him. He's like the Mexican equivalent to Brokard. You know, somebody really important.
 
 [01:37:26] Art Bell:  
 Yes.
 
-[01:37:26] Caller 13:  
+[01:37:26] Caller 13 (Enrique):  
 And like for the last week or so, every day there's a story on his newscast, and that is something like I don't know, incredible because he is the most respected figure in in broadcasting here in Mexico.
 
 [01:37:38] Art Bell:  
 Well, you should know that we are also getting many reports in our major media here in Los Angeles.
 
-[01:37:43] Caller 13:  
+[01:37:43] Caller 13 (Enrique):  
 Yeah,
 
 [01:37:44] Art Bell:  
@@ -1570,13 +1570,13 @@ Yeah,
 [01:37:44] Unknown Speaker 15:  
 Yeah.
 
-[01:37:45] Caller 13:  
+[01:37:45] Caller 13 (Enrique):  
 Well, since I'm here in Tijuana, I can get Univision and Telemundo, also the two Spanish broadcasting channels in in the USA, and it's also been a daily news since about a year ago. It all started in Puerto Rico, and it's just about extended everywhere.
 
 [01:37:59] Art Bell:  
 All right, what is the speculation there about what this damn thing is?
 
-[01:38:04] Caller 13:  
+[01:38:04] Caller 13 (Enrique):  
 Well, there's there are those of us you know who think that something exists, some kind of mutated vampire bat or something, and then there are some people right now in the Mexican media, saying that it's just an invention of the Mexican government, so that people have something else to think about besides, you know, the economic difficulties.
 
 [01:38:24] Art Bell:  
@@ -1588,19 +1588,19 @@ Mm-hmm.
 [01:38:31] Art Bell:  
 And when I was there, I talked to a number of cab drivers and just regular people, and they were saying they think there's going to be a revolution in Mexico.
 
-[01:38:40] Caller 13:  
+[01:38:40] Caller 13 (Enrique):  
 Yeah. Well, there's a lot of talk about that, you know, because of the PRI party ruling for something like 66 years, and you know, people feel oppressed, and there's the Zapatistas and everything like that. But I wouldn't call it a revolution yet, but it could be. It could be.
 
 [01:38:54] Art Bell:  
 It could be. So you, some people think this might be an invention of the press to keep keep the minds
 
-[01:39:00] Caller 13:  
+[01:39:00] Caller 13 (Enrique):  
 Off. Yeah, there are those you know who think that it's an actual creature preying on on innocent animals and stuff, and there are those those that say that it's just you know something that that the the government invented so that people would have something else to talk about and you know.
 
 [01:39:14] Art Bell:  
 Well, that might explain that might explain your Mexican press, but it doesn't explain the American press.
 
-[01:39:20] Caller 13:  
+[01:39:20] Caller 13 (Enrique):  
 Yeah, well, that's true. That's true.
 
 [01:39:23] Art Bell:  

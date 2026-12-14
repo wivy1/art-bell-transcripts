@@ -1336,10 +1336,10 @@ In check.
 You bet.
 
 [01:17:00] Caller 20 (Jerry):  
-Okay,
+Okay, Art.
 
 [01:17:00] Art Bell:  
-Art. The only way to go. Thank you very much. It's going to be a close call in the House. I predict President Clinton an easy reelection. The Republicans retain control by the skin of their teeth of the House, they retain control of the Senate, and then in the year that follows, President Clinton is going to be in a great deal of trouble. These these scandals are going to begin to have some traction in the next year. Unfortunately for Bob Dole, they did not get traction soon enough. The big news, of course, Bob Dole sent his campaign manager down, see Ross Perot, and Ross Perot basically said nuts, and the whole thing has backfired on Bob Dole at a bad time. Things have not gone well for Bob Dole. This is one of the poorest campaigns in memory, rivaling and possibly even surpassing these the George Bush campaign for re-election, which I thought was really lame. East of the Rockies, you're on the air. Hello.
+The only way to go. Thank you very much. It's going to be a close call in the House. I predict President Clinton an easy reelection. The Republicans retain control by the skin of their teeth of the House, they retain control of the Senate, and then in the year that follows, President Clinton is going to be in a great deal of trouble. These these scandals are going to begin to have some traction in the next year. Unfortunately for Bob Dole, they did not get traction soon enough. The big news, of course, Bob Dole sent his campaign manager down, see Ross Perot, and Ross Perot basically said nuts, and the whole thing has backfired on Bob Dole at a bad time. Things have not gone well for Bob Dole. This is one of the poorest campaigns in memory, rivaling and possibly even surpassing these the George Bush campaign for re-election, which I thought was really lame. East of the Rockies, you're on the air. Hello.
 
 [01:18:05] Caller 21:  
 Oh, hi, Art.

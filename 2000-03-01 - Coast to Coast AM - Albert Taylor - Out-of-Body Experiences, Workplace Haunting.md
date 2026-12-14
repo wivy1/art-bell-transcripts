@@ -412,49 +412,49 @@ Well, thank you for your time, sir.
 [00:35:06] Art Bell:  
 Well, hey, listen, do what your God tells you to do, man. All right. All right. Thanks. See you. Good luck. Let us know. Call us back. And Margaret's not even there. From the, she's going to tell the whole echelon story. I'm telling you, that's too odd. Just too odd. Where is Margaret? Welcome to the Rockies. You're on the air. Hello.
 
-[00:35:32] Caller 2:  
+[00:35:32] Caller 2 (Towasi):  
 Hello, Art Bell. This is Towasi calling from Eugene, Oregon.
 
 [00:35:35] Art Bell:  
 Towasi.
 
-[00:35:36] Caller 2:  
+[00:35:36] Caller 2 (Towasi):  
 All right. Yeah, I'm calling. actually, about the fellow who just called.
 
 [00:35:41] Art Bell:  
 Okay.
 
-[00:35:41] Caller 2:  
+[00:35:41] Caller 2 (Towasi):  
 I feel that spirits, after they leave bodies,
 
 [00:35:45] Art Bell:  
 Yes,
 
-[00:35:45] Caller 2:  
+[00:35:45] Caller 2 (Towasi):  
 Continue to have a will. Like they, they consciously choose what they want to do.
 
 [00:35:52] Art Bell:  
 Well, then that's saying a lot because you're saying that consciousness continues after death. Full consciousness.
 
-[00:35:59] Caller 2:  
+[00:35:59] Caller 2 (Towasi):  
 I believe so, and you know the saying where there's a will, there's a way.
 
 [00:36:03] Art Bell:  
 You know.
 
-[00:36:03] Caller 2:  
+[00:36:03] Caller 2 (Towasi):  
 Yeah. Well, if if consciousness continues after death, or will continues after death, then spirit could cause someone to sail across the room.
 
 [00:36:18] Art Bell:  
 Well, you know, as I told the fellow who called, you can imagine what I detailed for him occurring, or you can imagine that he works out the month, or you can imagine that he gets the hell out of there.
 
-[00:36:34] Caller 2:  
+[00:36:34] Caller 2 (Towasi):  
 Well, I have a solution for that, actually.
 
 [00:36:36] Art Bell:  
 What?
 
-[00:36:37] Caller 2:  
+[00:36:37] Caller 2 (Towasi):  
 That is that we are all part of the same spirit. So if he believes that that spirit is nothing more or less than he is. Than any effect that it has on him is actually him affecting himself.
 
 [00:36:53] Art Bell:  

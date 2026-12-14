@@ -707,10 +707,10 @@ Yeah.
 All right, sir. Thank you very much, and watch your neck. West of the Rockies, you're on the air. Hello.
 
 [01:00:16] Sean:  
-Hi,
+Hi, Art.
 
 [01:00:16] Art Bell:  
-Art. Yes, hello.
+Yes, hello.
 
 [01:00:17] Sean:  
 Yeah, hi. I was calling to talk about the a chupacabra.
