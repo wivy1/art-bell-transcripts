@@ -847,25 +847,25 @@ Okay. And he said, I don't know whether you call it an oxymoron or whatever. He 
 [01:12:02] Art Bell:  
 Did he really? Yeah. Oh my. All right. Thank you very much. Well, that must have been obviously a big slip of the tongue. African Americans, grand olems. I didn't hear that, and I wonder if it really came out that way. I'm sure he mentally whipped himself after he said that. West of the Rockies, you're on the air.
 
-[01:12:46] Caller 13:  
+[01:12:46] Caller 13 (Scott):  
 Well, good, Art. I wanted to talk to you about the frogs.
 
 [01:12:49] Art Bell:  
 Okay.
 
-[01:12:50] Caller 13:  
+[01:12:50] Caller 13 (Scott):  
 This is Scott and Spanaway.
 
 [01:12:51] Art Bell:  
 Yes, sir.
 
-[01:12:52] Caller 13:  
+[01:12:52] Caller 13 (Scott):  
 Okay, I saw it on CNN. They showed some of the frogs.
 
 [01:12:55] Art Bell:  
 Pretty ugly, huh?
 
-[01:12:56] Caller 13:  
+[01:12:56] Caller 13 (Scott):  
 Yeah, but the one thing that about six six months ago, they were talking about the ozone layer and the ultraviolet ray getting in and killing the frog eggs.
 
 [01:13:06] Art Bell:  
@@ -877,55 +877,55 @@ Well,
 [01:13:17] Art Bell:  
 Yeah. Now, I'm not saying that the ozone is what's doing this to the frogs, but I think there's a good possibility. And when when when you start understanding that these deformed frogs are from Vermont to Montreal in Canada to Wisconsin, South Dakota, blah blah blah. I mean, they're all over the place. Something is very seriously, very seriously wrong.
 
-[01:13:46] Caller 13:  
+[01:13:46] Caller 13 (Scott):  
 Well, definitely, and that's what they were talking about. And another thing, I lived in kind of a brushy area, and every year when I mow my lawn, I always run into like hundreds of garter snakes.
 
 [01:13:57] Art Bell:  
 Oh yes.
 
-[01:13:57] Caller 13:  
+[01:13:57] Caller 13 (Scott):  
 This year, I had absolutely none.
 
 [01:14:00] Art Bell:  
 No garter snakes.
 
-[01:14:01] Caller 13:  
+[01:14:01] Caller 13 (Scott):  
 Ah, you probably got tons of snakes out there, but
 
 [01:14:04] Art Bell:  
 No, not tons. Occasionally, and when we do get them, they're real wallopers. Believe me, I had one crawl across my front desert area. I don't say yard desert area. That was a monster here about a year ago, but we don't get a lot of them.
 
-[01:14:18] Caller 13:  
+[01:14:18] Caller 13 (Scott):  
 So anyway, I still say it's pollution probably and the violet rays, harmful violet rays that are getting in and changing the Eggs.
 
 [01:14:25] Art Bell:  
 You know what I wonder? How long is it from the frogs to the people?
 
-[01:14:30] Caller 13:  
+[01:14:30] Caller 13 (Scott):  
 Well, that's what they were talking about.
 
 [01:14:31] Art Bell:  
 Right.
 
-[01:14:32] Caller 13:  
+[01:14:32] Caller 13 (Scott):  
 You know, on CNN.
 
 [01:14:33] Art Bell:  
 What do What do you think?
 
-[01:14:35] Caller 13:  
+[01:14:35] Caller 13 (Scott):  
 Well, I think you know, like you say, the quickening. I mean, it's here, as far as I'm concerned. And and if the sun didn't come up,
 
 [01:14:42] Art Bell:  
 Yes,
 
-[01:14:43] Caller 13:  
+[01:14:43] Caller 13 (Scott):  
 I would load up my truck and my little trailer and I'd head up into the woods because I wouldn't deal with being in the city if the sun never came up.
 
 [01:14:51] Art Bell:  
 You know, you make an awfully good point. So no matter what the cause would be, your inclination would be to get out of Dodge.
 
-[01:14:59] Caller 13:  
+[01:14:59] Caller 13 (Scott):  
 That's
 
 [01:14:59] Art Bell:  
