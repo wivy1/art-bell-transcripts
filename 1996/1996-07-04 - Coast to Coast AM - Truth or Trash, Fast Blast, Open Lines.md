@@ -1073,7 +1073,7 @@ Late last year, I had a job where I was a delivery person, and I lived here in L
 Sure.
 
 [00:51:56] Caller 25 (Roger):  
-So I went to the casino, came back out, and as I was coming out, I was walking by some bushes, and I saw some money laying there. So I picked it up, and it was forty dollars. You know, it was no big deal. So I thought, well, you know, I got a got another week before I get paid, before I get my first paycheck. So I kept twenty to get me through, and I went back into the casino, and you know, I like to play slot machines every now and then. Sure. And they had one of the one of their slot machines was a was a progressive quarter machine, and the jackpot was was up to like seventy two thousand dollars. Wow! So I went in there and I got twenty dollars in in quarters, and on the third, my third pull, I hit the progressive jackpot seventy two thousand dollars. Wow! No kidding. Okay, now this is only the first part of the story.
+So I went to the casino, came back out, and as I was coming out, I was walking by some bushes, and I saw some money laying there. So I picked it up, and it was $40. You know, it was no big deal. So I thought, well, you know, I got a got another week before I get paid, before I get my first paycheck. So I kept $20 to get me through, and I went back into the casino, and you know, I like to play slot machines every now and then. Sure. And they had one of the one of their slot machines was a was a progressive quarter machine, and the jackpot was was up to like $72,000. Wow! So I went in there and I got $20 in in quarters, and on the third, my third pull, I hit the progressive jackpot $72,000. Wow! No kidding. Okay, now this is only the first part of the story.
 
 [00:52:53] Art Bell:  
 All right. So you hit a seventy two thousand dollar jackpot, right? With found with found money.
@@ -1091,31 +1091,31 @@ Okay. Now the second part of the story is, I've always been interested intereste
 Sure.
 
 [00:53:12] Caller 25 (Roger):  
-So earlier this year, well, I ended up with like fifty-five thousand dollars after they they took out taxes and everything.
+So earlier this year, well, I ended up with like $55,000 after they they took out taxes and everything.
 
 [00:53:18] Art Bell:  
 Sounds about right.
 
 [00:53:19] Caller 25 (Roger):  
-So I had to pay off a few bills, so I held back like like six thousand dollars, and I called my broker up, and there's this this penny stock that I've been looking at for for a number of years, and I did a little research on it, and I sank fifty thousand dollars into this penny stock. Now, can I give the name of the company?
+So I had to pay off a few bills, so I held back like like $6,000, and I called my broker up, and there's this this penny stock that I've been looking at for for a number of years, and I did a little research on it, and I sank $50,000 into this penny stock. Now, can I give the name of the company?
 
 [00:53:40] Art Bell:  
 Yeah.
 
 [00:53:40] Caller 25 (Roger):  
-Okay, it's Comparator Systems. Now, somebody's knowledgeable about trading and the stock market. Don't don't know what I'm talking about. Okay, so I sank fifty thousand dollars in there.
+Okay, it's Comparator Systems. Now, somebody's knowledgeable about trading and the stock market. Don't don't know what I'm talking about. Okay, so I sank $50,000 in there.
 
 [00:53:50] Unknown Speaker 1:  
 Huh.
 
 [00:53:50] Caller 25 (Roger):  
-Okay, and the stock at the time I bought it, I bought it for five cents a share.
+Okay, and the stock at the time I bought it, I bought it for 5¢ a share.
 
 [00:53:55] Art Bell:  
 Right.
 
 [00:53:56] Caller 25 (Roger):  
-Okay. Here, about three months ago, the stock went up to two dollars a share. Okay, I sold it at a dollar and a half, and now I'm a millionaire.
+Okay. Here, about three months ago, the stock went up to $2 a share. Okay, I sold it at $1.50, and now I'm a millionaire.
 
 [00:54:09] Art Bell:  
 You're a millionaire.
@@ -1130,7 +1130,7 @@ Oh my god! What a story, Roger.
 I went from dead broke to a million. That day, I just got the job. Like I said, I wasn't going to get paid for another week.
 
 [00:54:19] Art Bell:  
-Oh, this is a superior story, Roger. I've got the story. Stand by. Roger goes from zero to a million, finds twenty dollars, hits a seventy-two thousand dollar jackpot, invests fifty thousand, and is now a millionaire. What do you think of Roger's rags to riches story? It's one of the best I've ever heard. Truth or trash? What a great story, whichever it is. East of the Rockies, you're on the air. Rogers, rags to riches story, truth or trash?
+Oh, this is a superior story, Roger. I've got the story. Stand by. Roger goes from zero to a million, finds $20, hits a $72,000 jackpot, invests $50,000, and is now a millionaire. What do you think of Roger's rags to riches story? It's one of the best I've ever heard. Truth or trash? What a great story, whichever it is. East of the Rockies, you're on the air. Rogers, rags to riches story, truth or trash?
 
 [00:54:50] Caller 26:  
 All right, nobody makes money like that. I'm calling from Detroit, and I think his story is total bullcrap. Total. I mean, it can't be real. We don't. People just don't make Money like that on penny stocks.
@@ -1160,7 +1160,7 @@ The
 Thing that got me was I thought he said at first that the progressive jackpot was seven thousand, and then when he later continued with a
 
 [00:55:35] Art Bell:  
-No, no, no, he said I believe he said seventy-two thousand dollars. Isn't that right, Roger?
+No, no, no, he said I believe he said $72,000. Isn't that right, Roger?
 
 [00:55:40] Unknown Speaker 2:  
 Yep, that's right. So he said he said that both at the same time.
@@ -1187,7 +1187,7 @@ Is trash.
 It is trash.
 
 [00:56:17] Caller 25 (Roger):  
-But the truth, there's a true part of the story. Comparator Systems did go to two dollars, and that guy who said you can't make money on penny stocks, he's absolutely wrong.
+But the truth, there's a true part of the story. Comparator Systems did go to $2, and that guy who said you can't make money on penny stocks, he's absolutely wrong.
 
 [00:56:26] Art Bell:  
 Wrong, huh? Well, it was a. I like the story, Roger. I really, I really like the story myself. All right, my friend. Thank you. Take care. That's. I thought that was a good story. And anyway, the backup part of it, with regard to the penny stocks, was correct. Now, I should have asked him whether he actually made any money or not, or is just one of the fish that got away. First time caller line. Actually, truth or trash line. You're on the air. Well, no, you're not. Now you are. Where are you calling from?
@@ -2101,7 +2101,7 @@ The truth.
 Ah, and and so you got a you got a free TV a color TV from Mrs. Nat King Cole right for fixing a flat tire for
 
 [01:35:22] Caller 61 (Ron):  
-Fixing the flat tire she wanted to give me five dollars and we went through a big you know
+Fixing the flat tire she wanted to give me $5 and we went through a big you know
 
 [01:35:26] Art Bell:  
 Yeah I understand Ron very cool story hold on we'll find out what the audience thinks pretty cool story could it be true Elvis used to give pink Cadillacs didn't he could be west of the Rockies Ron's a color TV story what do you think
@@ -4141,7 +4141,7 @@ I'm not a daddy. I'm not a daddy.
 I bet you're not. West of the Rockies, you're on the air.
 
 [02:42:56] Caller 236:  
-Hey, you may have already won a million dollars.
+Hey, you may have already won $1 million.
 
 [02:42:59] Art Bell:  
 I. That's right. That's what most of those envelopes say. I. I still open them. Don't you? First time caller line, you're on the air.
