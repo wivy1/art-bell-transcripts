@@ -1846,25 +1846,25 @@ Yep, I think so. And again, remember this whole idea we talked about it a little
 [02:29:38] Art Bell:  
 Sure, exactly. East of the Rockies, you're on the air with Dr. Levison. Good morning.
 
-[02:29:42] Caller 13:  
+[02:29:42] Caller 13 (Carl):  
 Good morning. This is Carl from Carlin from Murfreesboro, Tennessee.
 
 [02:29:46] Art Bell:  
 Yes, sir.
 
-[02:29:47] Caller 13:  
+[02:29:47] Caller 13 (Carl):  
 My question is about the impact that happened on the Earth just not too long ago, and the Siberian forest in Russia. And what have we learned about it, and what that what it might have been.
 
 [02:30:01] Harold Levison:  
 There was a there was just a meeting on that. I didn't go to it about a month ago. Actually, I think the current belief and scientific thinking on that is was it was a comet that hit the atmosphere, and it was so small enough comet that it couldn't penetrate the atmosphere. So as it was streaking through the Earth's atmosphere, it blew up, and so the actual explosion which occurred above the atmosphere was very violent, knocked down all those trees, but yet did not leave a crater.
 
-[02:30:43] Caller 13:  
+[02:30:43] Caller 13 (Carl):  
 So because I was reading that they did not find any kind of, you know, any kind of debris or whatsoever that a meteorite might have hit it or an asteroid of some sort.
 
 [02:30:52] Art Bell:  
 Well, he just answered that if it blew up before it hit the Earth, then it would have about that effect.
 
-[02:30:58] Caller 13:  
+[02:30:58] Caller 13 (Carl):  
 Yeah, would be no, no thanks. Well, thank you very much, and Art, it's great to finally get through to you.
 
 [02:31:04] Art Bell:  
