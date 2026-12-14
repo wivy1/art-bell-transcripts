@@ -233,7 +233,7 @@ I see. I and one question. Nothing against NDEs and all that, but with all of th
 Or it's relatively safe.
 
 [00:35:26] Caller 2 (Dave):  
-Yeah, because I mean, like I got a 78 year old mother, and we don't have a lot of money, but we could move a good place with a good water source is is always Arkansas. They have a lot of especially with the solar flares that Stan and everybody were talking about. They have a lot of limestone caves.
+Yeah, because I mean, like I got a 78 year old mother, and we don't have a lot of money, but we could move a good place with a good water source is always Arkansas. They have a lot of especially with the solar flares that Stan and everybody were talking about. They have a lot of limestone caves.
 
 [00:35:52] Art Bell:  
 Well, there's a lot of ways of looking at it, and the average Joe like you and me and everybody else. One thing. There's only one thing we're all going to do. You know what that is?
@@ -695,7 +695,7 @@ Right?
 To yield control completely, to allow this paralyzed, and then you hear this loud buzzing sound. Right, I've gone there, believe me. But it is so frightening. There's no way that I can let go of it. I intentionally yank myself back from it. Usually, I startle myself, and I'm back. Thank goodness. And I'm scared.
 
 [01:16:52] J. Timothy Green:  
-If you could do some work around that fear and relax and allow yourself to have the experience once, you would that would really get you over that fear. For instance, the other thing that happens to many people, and this is what really kept me for a long time from having the experience, is is a belief system. I believed that other people had these experiences, but I didn't believe it would ever happen to me, and it wasn't until I started having lucid dreams and out of body experiences that, in retrospect, I was able to see how much that belief system was interfering with me being able to actually have the experience.
+If you could do some work around that fear and relax and allow yourself to have the experience once, you would that would really get you over that fear. For instance, the other thing that happens to many people, and this is what really kept me for a long time from having the experience, is a belief system. I believed that other people had these experiences, but I didn't believe it would ever happen to me, and it wasn't until I started having lucid dreams and out of body experiences that, in retrospect, I was able to see how much that belief system was interfering with me being able to actually have the experience.
 
 [01:17:28] Art Bell:  
 All right, you're a clinical psychologist. You have published on these things. Now your peers read this material.
@@ -767,7 +767,7 @@ You need the ego to be a functioning member of society.
 Oh yes.
 
 [01:23:51] J. Timothy Green:  
-So even if you were a saint, you would need an ego just to kind of get yourself around and things like that. So it's what it is is more of seeing the ego in proper perspective. Most of us think our ego is is our all and everything. The analogy that I use sometimes is thinking of yourself as a very patriotic American, and then being up in a space capsule and seeing Earth from space and realizing that the Earth is really just one that we're all together. And actually, this has happened to a number of astronauts, and they come back with a whole different perspective. Now they still are Americans.
+So even if you were a saint, you would need an ego just to kind of get yourself around and things like that. So it's what it is is more of seeing the ego in proper perspective. Most of us think our ego is our all and everything. The analogy that I use sometimes is thinking of yourself as a very patriotic American, and then being up in a space capsule and seeing Earth from space and realizing that the Earth is really just one that we're all together. And actually, this has happened to a number of astronauts, and they come back with a whole different perspective. Now they still are Americans.
 
 [01:24:35] Art Bell:  
 Actually, though, there's another side to it, Doctor. I have interviewed a lot of astronauts, U.S. astronauts, and a lot of them have experienced broken marriages. A lot of them have turned to booze. A lot of them have come to all kinds of trouble and psychological harm as a result of being out there.
@@ -908,7 +908,7 @@ Right,
 Leaves and is experiences outside of your physical body.
 
 [01:37:16] Art Bell:  
-So so the answer is more or less yes.
+So the answer is more or less yes.
 
 [01:37:18] J. Timothy Green:  
 What I would say is your consciousness.
@@ -1520,7 +1520,7 @@ Underlying that she was going to do something that was evil, and was kind of giv
 Wow.
 
 [02:28:33] J. Timothy Green:  
-So so his your caller's experience is not unprecedented. I have heard other accounts that are similar to that.
+So his your caller's experience is not unprecedented. I have heard other accounts that are similar to that.
 
 [02:28:41] Art Bell:  
 All right. West of the Rockies, you're on the air with Doctor Green. Good morning. Where are you, please?
@@ -1610,7 +1610,7 @@ It would. It would. It would help to do that, and the way it would help is that 
 Exactly.
 
 [02:35:13] J. Timothy Green:  
-And perception. So, so you don't have to deal with that.
+And perception. So you don't have to deal with that.
 
 [02:35:15] Art Bell:  
 So it leaves you with absolutely nothing but the inner realm.
@@ -1748,7 +1748,7 @@ No, this last caller. He said that before the tree hit her, she left her body.
 Right
 
 [02:42:26] Art Bell:  
-Now, have you? Is is that common? People, for example, will have at least a couple of seconds of notice of impending absolute death, like a big Mack truck headed straight at you, or who knows what it might be-a tornado about to sweep you up, whatever. Is that a protective measure of our spiritual selves?
+Now, have you? Is that common? People, for example, will have at least a couple of seconds of notice of impending absolute death, like a big Mack truck headed straight at you, or who knows what it might be-a tornado about to sweep you up, whatever. Is that a protective measure of our spiritual selves?
 
 [02:42:52] J. Timothy Green:  
 Well, the most the people who I have spoken to over the years usually do not observe how they leave their bodies. So this person apparently observed that they left their body before the tree came down. That's a little bit uncommon to be that observant at that, you know, during the course of a accident like that.
