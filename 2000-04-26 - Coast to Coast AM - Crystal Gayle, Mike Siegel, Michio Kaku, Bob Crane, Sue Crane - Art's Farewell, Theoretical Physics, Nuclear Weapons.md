@@ -1449,7 +1449,7 @@ I remember. I remember watching a movie about the Manhattan Project, and apparen
 Yeah,
 
 [02:31:42] Art Bell:  
-and they got too close together. And I remember the fellow who made the mistake and got them close together. Coffee spilled or something happened. Maybe that was just drama in the movie, but they got too close together, and suddenly there was this giant emission. And they quickly did the calculations, and the fellow who, of course, was right in front of it, said, "I'm dead,"and he was.
+and they got too close together. And I remember the fellow who made the mistake and got them close together. Coffee spilled or something happened. Maybe that was just drama in the movie, but they got too close together, and suddenly there was this giant emission. And they quickly did the calculations, and the fellow who, of course, was right in front of it, said, "I'm dead," and he was.
 
 [02:32:05] Michio Kaku:  
 That's right.
@@ -1484,7 +1484,7 @@ Yes, but it would be very slow, and billions would die.
 Yes.
 
 [02:34:31] Michio Kaku:  
-Only a handful, the smallest handful of humans, would survive, in order to then propagate a new species of humans that could feel radiation. They would say, "Ouch,"if they got too close to uranium, or if they got too close to nuclear fallout. However, our sensors, our nerve sensors, are totally incapable of feeling irradiation. So we could get hit with a lethal amount of radiation and not feel a thing. These people were hit with 2,000 to 5,000 rads of radiation. 500 rads is enough to kill you. These people were hit with up ten times the lethal amount of radiation, and they didn't feel a thing.
+Only a handful, the smallest handful of humans, would survive, in order to then propagate a new species of humans that could feel radiation. They would say, "Ouch," if they got too close to uranium, or if they got too close to nuclear fallout. However, our sensors, our nerve sensors, are totally incapable of feeling irradiation. So we could get hit with a lethal amount of radiation and not feel a thing. These people were hit with 2,000 to 5,000 rads of radiation. 500 rads is enough to kill you. These people were hit with up ten times the lethal amount of radiation, and they didn't feel a thing.
 
 [02:35:10] Art Bell:  
 They virtually disintegrated.

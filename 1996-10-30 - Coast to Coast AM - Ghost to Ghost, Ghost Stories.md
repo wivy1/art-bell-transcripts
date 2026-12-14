@@ -589,7 +589,7 @@ And one night it was real bright moonlight, and I took a chance to walk up on th
 Okay, we don't have a lot of time.
 
 [00:37:26] Caller 7 (Chris):  
-Okay, there was a boy sitting on the end of my bed, and I thought, well, I never even had friends over, let alone boys. But I never thought anything strange about this at the time. And he started talking to me, and he said, "You know,"he said, "I slept in this room once." He said, "I was riding for the Pony Express,"and he said, "and I was shot and killed."
+Okay, there was a boy sitting on the end of my bed, and I thought, well, I never even had friends over, let alone boys. But I never thought anything strange about this at the time. And he started talking to me, and he said, "You know," he said, "I slept in this room once." He said, "I was riding for the Pony Express," and he said, "and I was shot and killed."
 
 [00:37:48] Art Bell:  
 Now wait a minute. How could a boy be in a room where he shouldn't be in your house, and you not think anything strange about it?
@@ -975,7 +975,7 @@ That might have been,
 or something may have been after you.
 
 [00:56:27] Caller 12:  
-Right. Yeah. Within that home, there were odd things that would happen. Sometimes I'd be in my room and someone would call my name and say, "Come here,"and I would be like playing the guitar or something, and I say, "Well, didn't want to be bothered,"and I say, "What do you want?" It sounded like my mother. Three or four times this would happen. I finally go downstairs, disgusted. They wouldn't tell me, and there wouldn't be anybody in the house. It was just me. So the old home had belonged to a very large family. They built it in the 1800s, and they were still there, I think.
+Right. Yeah. Within that home, there were odd things that would happen. Sometimes I'd be in my room and someone would call my name and say, "Come here," and I would be like playing the guitar or something, and I say, "Well, didn't want to be bothered," and I say, "What do you want?" It sounded like my mother. Three or four times this would happen. I finally go downstairs, disgusted. They wouldn't tell me, and there wouldn't be anybody in the house. It was just me. So the old home had belonged to a very large family. They built it in the 1800s, and they were still there, I think.
 
 [00:56:55] Art Bell:  
 Were you a pretty hyperactive teenage girl?
@@ -1604,7 +1604,7 @@ As I was leaving the building, I was dispatched on another call to meet a detect
 
 When I returned to the station for end of shift, I showed the report to a fellow officer, who studied this kind of thing, she was very interested, and I was surprised at her behavior. She called a friend of hers. We all went back to the courthouse and entered the courtroom. It was now midnight, on the dot, when we sat in the room in question. My friend sat on one side of the room; I on the other, supposedly to keep from interfering with their procedure. I was very unaware at this point what to expect. I still thought I was getting set up.
 
-All of a sudden, the temperature in the room dropped drastically. I felt a tingling on my skin. I looked at my partner and her friend, and they seemed to be in a trance-like state. I was getting a little frightened when they said, "She's here,"and I left the courtroom by the nearest door available. I didn't know if there really was something there, but I was of the mind to wait outside the room.
+All of a sudden, the temperature in the room dropped drastically. I felt a tingling on my skin. I looked at my partner and her friend, and they seemed to be in a trance-like state. I was getting a little frightened when they said, "She's here," and I left the courtroom by the nearest door available. I didn't know if there really was something there, but I was of the mind to wait outside the room.
 
 Suddenly, my partner and her friend opened the door to the courtroom and asked me back inside. After some considerable argument, I returned with them. Never saw anything, but I felt a presence near me, and I asked my partner what the thing wanted. I was told the spirit wanted to tell or ask me something. This point, I really was frightened, so I asked, "What does it want?" I was told by my partner's friend that the spirit wanted to know if it was all right to leave. I looked at my partner, and she nodded to me, and so I told the spirit she could leave, and everything was all right. As suddenly as it appeared, the cold, the feeling of presence, disappeared. I was completely in awe.
 
@@ -1985,7 +1985,7 @@ And my friend Conrad is making notes on a pad of paper, and I was sitting there,
 
 Well, then Conrad got a weird feeling. We went back to the truck. The girls were sitting there, kind of shook up, and then Conrad went and sat in that chair, and he had the papers still in his hand, and he started writing, and he wrote three pages of what would look like, at the time I thought like maybe kind of Chinese, and then later I found out it looks like what the Lakota Sioux writing used to look like, and we don't know what it was going on.
 
-We we knew there was a spirit there or something, and I says, "You know, let's get out of here,"and so we started picking up our stuff and putting in the truck, and Conrad's wife, who was slight in stature, all of a sudden jumped out of the truck and was standing there like she was a man. Big, her arms flexed out to her side, and her voice came out in this low voice. And she started talking to us in English. And I don't remember everything that she said because we talked to this spirit that was coming through Barbara for a long time. But basically, what we found out was there was a hunting party of Indians up in this Box Canyon.
+We we knew there was a spirit there or something, and I says, "You know, let's get out of here," and so we started picking up our stuff and putting in the truck, and Conrad's wife, who was slight in stature, all of a sudden jumped out of the truck and was standing there like she was a man. Big, her arms flexed out to her side, and her voice came out in this low voice. And she started talking to us in English. And I don't remember everything that she said because we talked to this spirit that was coming through Barbara for a long time. But basically, what we found out was there was a hunting party of Indians up in this Box Canyon.
 
 [01:46:10] Art Bell:  
 Yes.
@@ -2003,7 +2003,7 @@ And they didn't bury them, and their spirits were lost in this Box Canyon, and t
 Yes.
 
 [01:46:43] Caller 21:  
-He says this person, Amy, will help you cross over, and everything is okay. And he sent them home. And then about a month later, I talked to the guy at work. He says, "You know,"he says, "I was telling you about all that problems I was having in my kid's room." He says, "We haven't had any more problems." So we solved this problem by getting rid of the spirits that were lost there and never buried.
+He says this person, Amy, will help you cross over, and everything is okay. And he sent them home. And then about a month later, I talked to the guy at work. He says, "You know," he says, "I was telling you about all that problems I was having in my kid's room." He says, "We haven't had any more problems." So we solved this problem by getting rid of the spirits that were lost there and never buried.
 
 [01:47:05] Art Bell:  
 You did a good thing. I don't know that I could have gone that far with it.
@@ -2267,7 +2267,7 @@ I'm calling from Essex Junction, Vermont.
 Essex Junction, Vermont. All right. Welcome to the program.
 
 [01:58:57] Caller 25:  
-My story was really creepy because I never believed in it. My best friend and I got to be real close when we were growing up, and this happened in Connecticut. And his father was killed, and after that, it was probably two or three months after that. He told me one day that he thought that somebody was watching him. That he would see a man like across the street, or if he was in a store, he could see a man outside on the street across the street watching him. And I, you know, I said, "Well, you're you're out of your mind,"or "Have you ever told anybody? You know, call the cops or anything?" And he said, "No." He was a pretty conservative kid. We were about 17 at the time, and one day, and this this kept happening more frequently. It wouldn't happen just once a month. Sometimes it was happening two, three times a month, and sometimes it was happening once a week.
+My story was really creepy because I never believed in it. My best friend and I got to be real close when we were growing up, and this happened in Connecticut. And his father was killed, and after that, it was probably two or three months after that. He told me one day that he thought that somebody was watching him. That he would see a man like across the street, or if he was in a store, he could see a man outside on the street across the street watching him. And I, you know, I said, "Well, you're you're out of your mind," or "Have you ever told anybody? You know, call the cops or anything?" And he said, "No." He was a pretty conservative kid. We were about 17 at the time, and one day, and this this kept happening more frequently. It wouldn't happen just once a month. Sometimes it was happening two, three times a month, and sometimes it was happening once a week.
 
 And one day, I went over to his house, and he was. I walked through the door, and went into the kitchen, and he was sitting at the kitchen table, talking to a guy, and I just I just saw this guy for an instant, and my friend looked at me, and when we both walked to where this guy was sitting, he wasn't sitting there anymore.
 

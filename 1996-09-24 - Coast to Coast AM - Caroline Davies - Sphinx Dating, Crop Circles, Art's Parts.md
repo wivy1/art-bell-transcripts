@@ -3063,7 +3063,7 @@ It is. Not one person in my audience believes it, but it's a hell of a promise.
 Oh, I hope somebody does.
 
 [02:51:36] Art Bell:  
-All right. Thanks. Well, if Bill Clinton or Bob Dole were to stand up and say, " I promise not to lie,"How would you react to that? I promise not to lie. I bet you would react the way I just did with a good hearty laugh. If they're promising not to lie, what does that say about their previous behavior? Well, west of the Rockies, you are on the air. Top of the morning.
+All right. Thanks. Well, if Bill Clinton or Bob Dole were to stand up and say, " I promise not to lie," How would you react to that? I promise not to lie. I bet you would react the way I just did with a good hearty laugh. If they're promising not to lie, what does that say about their previous behavior? Well, west of the Rockies, you are on the air. Top of the morning.
 
 [02:52:04] Caller 45 (Tim):  
 Hi, Art. This is Tim, nonpartisan Tim in San Diego.
