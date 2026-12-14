@@ -1296,7 +1296,7 @@ So that's a hell of a lot of territory.
 [01:52:24] Art Bell:  
 It is. All right, Martin. Hold on. We'll be right back to you. Anybody wanting to fax in a question, it's area code seven zero two seven two seven eight four nine nine eighty four ninety nine. I'm Art Bell, my guest Martin Caidin. If it's got anything to do with aircraft, and odd and unusual occurrences, he's your man. This is Dreamland.
 
-[01:52:58] Unknown Speaker 6:  
+[01:52:58] Network Announcer:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:58:38] Unknown Speaker 7:  

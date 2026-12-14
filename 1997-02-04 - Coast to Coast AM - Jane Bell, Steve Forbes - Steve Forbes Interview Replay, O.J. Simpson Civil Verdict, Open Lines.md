@@ -178,7 +178,7 @@ Right. Well, you know, we've been here at our school, and we've gone to them and
 [00:19:56] Art Bell:  
 Oh please, oh please. All right, my friends. Thank you very much. Thank you. When we come back, repeat of a late yesterday morning interview with Steve Forbes. We'll be right back.
 
-[00:20:17] Unknown Speaker 1:  
+[00:20:17] Network Announcer:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [00:20:27] Art Bell:  
@@ -3539,7 +3539,7 @@ Oh, no problem.
 [02:30:32] Art Bell:  
 All right, stay where you are and we'll come back to you after the break. 1950s vintage automobiles falling from the sky, not your everyday occurrence. We'll be right back.
 
-[02:30:52] Unknown Speaker 16:  
+[02:30:52] Network Announcer:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [02:31:24] Ross Mitchell:  

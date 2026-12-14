@@ -160,7 +160,7 @@ Correct. You wouldn't want to contaminate landscape that you want to occupy.
 [00:17:05] Art Bell:  
 Now you said reformed Soviet Union. Maybe Russia is still a pretty strange place. I was there. China is not all that reformed economically. They're taking some pretty good steps. Politically, they have not budged. And then, of course, there's North Korea. Stay right where you are, Philip. We'll be right back to you. Philip Hoag is my guest. His book, No Such Thing as Doomsday. This is CBC.
 
-[00:17:46] Unknown Speaker 1:  
+[00:17:46] Network Announcer:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [00:17:57] Unknown Speaker 2:  
