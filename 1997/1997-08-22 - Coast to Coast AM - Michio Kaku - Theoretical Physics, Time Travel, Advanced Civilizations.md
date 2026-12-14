@@ -332,7 +332,7 @@ So, and they're not going to want to mate with us, just like you know, I'm not g
 Well, there are many who think that the reason for the abductions has to do with DNA. As you all know, that they're trying to replenish their sinking pool of DNA, their inbred pool of DNA that is somehow weakened.
 
 [00:47:43] Michio Kaku:  
-Yeah, but their DNA, if they even have DNA, is going to be so different from ours, right? DNA is just one of perhaps many molecules that are autocatalytic; that is, have the capability of reproducing themselves, xeroxing themselves. Okay, and the chances in outer space of another being having exactly the same you know sequence of molecules and arranged just the same way as ours is fantastically small I think, and so I think that they would be much more in a much more sophisticated design. They would not be based on the same hydrocarbon chemistry that that that we're based on.
+Yeah, but their DNA, if they even have DNA, is going to be so different from ours, right? DNA is just one of perhaps many molecules that are autocatalytic; that is, have the capability of reproducing themselves, xeroxing themselves. Okay, and the chances in outer space of another being having exactly the same you know sequence of molecules and arranged just the same way as ours is fantastically small I think, and so I think that they would be much more in a much more sophisticated design. They would not be based on the same hydrocarbon chemistry that we're based on.
 
 [00:48:19] Art Bell:  
 Okay, then short of a Stargate as the one in the movie on Earth, we've got if we want to travel in time, really travel or really go a good distance, we've got to get to a black hole. What is the closest black hole we have thus far identified?
@@ -398,7 +398,7 @@ They're actually invisible, right? People often ask the question, " How do you k
 Okay, so that is how we discovered them.
 
 [00:55:57] Michio Kaku:  
-That's right, and twelve of them have now been discovered definitively. By the way, not no ifs, ands, or buts, okay, and we now suspect that in the Milky Way galaxy, which is just a hop, skip, and a jump, right, the center of our Milky Way galaxy, about thirty thousand light years from us, there probably is is a black hole, and also there's fountains of antimatter. By the way, okay.
+That's right, and twelve of them have now been discovered definitively. By the way, not no ifs, ands, or buts, okay, and we now suspect that in the Milky Way galaxy, which is just a hop, skip, and a jump, right, the center of our Milky Way galaxy, about thirty thousand light years from us, there probably is a black hole, and also there's fountains of antimatter. By the way, okay.
 
 [00:56:20] Art Bell:  
 Before we get to what is a black hole? A black hole is, I thought, a collapsed star
@@ -545,7 +545,7 @@ If not already, however, the dynamics are pretty simple. You know, our embryos a
 Yes.
 
 [01:10:19] Michio Kaku:  
-And we'll have the power of a god. You know, usually God has that power over life and death, right? But within 20, 30 years, some of the great scientific debates will be over biotechnology, and about a third of my book, by the way, " Visions," is is devoted to these questions of how far can we push this technology.
+And we'll have the power of a god. You know, usually God has that power over life and death, right? But within 20, 30 years, some of the great scientific debates will be over biotechnology, and about a third of my book, by the way, " Visions," is devoted to these questions of how far can we push this technology.
 
 [01:10:39] Art Bell:  
 If I want blue eyes, you'll be able to give them to me.
@@ -858,7 +858,7 @@ Okay.
 All right. Now here's something for you. If the doctor thinks that Von Neumann probes are possible, why can't these probes be in the form of bacteria? That is, why couldn't these advanced civilizations, in fact, seed the universe with their own DNA? That would imply that individuals from these advanced civilizations could possibly interbreed with humans. It could also be possible that we were formed in the image of these beings.
 
 [01:45:44] Michio Kaku:  
-That's possible. That's called the panspermia thesis, and Fred Hoyle, who's a prominent cosmologist, has actually advanced this theory, stating that life occurred on Earth in a very short period of time. You know, Earth is about four and a half billion years old, and within a few hundreds of millions of years, DNA formed, so that it's too short, he claims, and so there were spores or seeding that that took place.
+That's possible. That's called the panspermia thesis, and Fred Hoyle, who's a prominent cosmologist, has actually advanced this theory, stating that life occurred on Earth in a very short period of time. You know, Earth is about four and a half billion years old, and within a few hundreds of millions of years, DNA formed, so that it's too short, he claims, and so there were spores or seeding that took place.
 
 [01:46:08] Art Bell:  
 Precisely.
@@ -876,7 +876,7 @@ Maybe. Maybe it's a civilization that sprang up and decided to settle old scores
 So that might argue there would be a similarity in DNA.
 
 [01:47:00] Michio Kaku:  
-Possibly, if the origin of life is is just within the solar system, then it's just going to be DNA for us and us only. And so, in outer space, we expect aliens not to want to mate with us because they're just different species and different DNA. However, if panspermia turns out to be true, then perhaps there maybe is a similarity, and perhaps they're maybe not look so much different from us. Exobiologists,
+Possibly, if the origin of life is just within the solar system, then it's just going to be DNA for us and us only. And so, in outer space, we expect aliens not to want to mate with us because they're just different species and different DNA. However, if panspermia turns out to be true, then perhaps there maybe is a similarity, and perhaps they're maybe not look so much different from us. Exobiologists,
 
 [01:47:29] Art Bell:  
 In which case they'd regard us more kindly, in all probability.
@@ -1050,7 +1050,7 @@ Good morning. This is Dan in Virginia. Yes, sir. Doctor, first of all, I'd like 
 You may not be familiar with Doug Ruby, Doctor. Let me begin by asking you about the crop circle phenomenon. It is intensely interesting. It obviously is more than a couple of guys running around with boards and chains, and they are becoming these crop circles are becoming increasingly complex and increasingly frequent. This is the biggest year yet, and they are absolutely astounding. What is a likely explanation? Is there one?
 
 [02:06:21] Michio Kaku:  
-Well, I've heard that. I've heard some people claim that there's some kind of gateway to another dimension. You know, and look, I'm a scientist. I'm open to all sorts of crazy things. Richard Feynman, you know, one of the greatest scientists of our generation, was always open to the craziest ideas because you never know. Because you know, the laws of physics are always much more sophisticated than you think they are. Right? They always pull tricks on us. Right? And that's the way the universe is, right. My only statement, though, is that if you were to build a dimensional gateway, which of course is is possible, I think, the energy would be enormous. It would take an engine to drive this thing forward.
+Well, I've heard that. I've heard some people claim that there's some kind of gateway to another dimension. You know, and look, I'm a scientist. I'm open to all sorts of crazy things. Richard Feynman, you know, one of the greatest scientists of our generation, was always open to the craziest ideas because you never know. Because you know, the laws of physics are always much more sophisticated than you think they are. Right? They always pull tricks on us. Right? And that's the way the universe is, right. My only statement, though, is that if you were to build a dimensional gateway, which of course is possible, I think, the energy would be enormous. It would take an engine to drive this thing forward.
 
 [02:07:00] Art Bell:  
 Well, then let me give you the basics of what Doug Ruby. He mentioned Doug Ruby. I had him on the program. Doug Ruby is a major airline pilot, and as a hobby, he began to try and decipher crop circles. In that work, he found that if you take a crop circle and put it, for example, on a piece of cardboard, and it's round, and you spin it, as you spin it begins to look entirely different than it did as it was sitting alone. It is There's some sort of symmetrical reason to it. And when you take two or three of them, they bend over in another dimension as they spin. And he's claiming these are designs for either a ship or now with the latter crop circles. They began very simply in about 1989, and they're getting very complex now. And he suggests what we're receiving now are plans for a propulsion system.
@@ -1092,7 +1092,7 @@ Okay. Now this is where there's some debate among physicists. It used to be thou
 I'm going to ask you to stay good and close to your phone.
 
 [02:10:53] Michio Kaku:  
-Yeah. And when we when they did this, they found that you could get traversable wormholes that, as you go back and forth, they have no event horizon, which was quite astonishing. That that dispelled the old idea that black holes are one way streets. You can go to Alpha Centauri, but you'd never be able to come back. If these traversable wormholes hold up, then yeah, two-way travel is possible.
+Yeah. And when we when they did this, they found that you could get traversable wormholes that, as you go back and forth, they have no event horizon, which was quite astonishing. That dispelled the old idea that black holes are one way streets. You can go to Alpha Centauri, but you'd never be able to come back. If these traversable wormholes hold up, then yeah, two-way travel is possible.
 
 [02:11:17] Art Bell:  
 There have been many things ascribed to the paranormal that were kind of like that, seeming holes that opened up, places from which creatures that we can't identify may have come, ships in the Bermuda Triangle that have entered areas that seem to defy explanation with spinning compasses and strange fogs and otherworldly surroundings, and then suddenly, bush your back. Could these be evidence of those?
@@ -1185,7 +1185,7 @@ In about twenty years, the rate of deceleration has gone down, but the absolute 
 Could that occur before we turn before the twenty years ends?
 
 [02:22:07] Michio Kaku:  
-I'm crossing my fingers. I hope that an ozone hole does not erupt over the North Pole. Okay, the reason, by the way, is is rather interesting. The CFC theory was untestable on the Earth. We tried to duplicate the effect on Earth, but we failed. Then we put ice crystals in these test canisters, and then the ozone depletion took place on the Earth on the laboratory, so we now know that ice crystals are a platform on which the ozone molecule is eaten up by CFCs. We can now induce it in a laboratory on the Earth. It's not a theory anymore. We can actually duplicate it on the Earth now in a laboratory. So ice crystals form in Antarctica twice a year, precisely when the hole opens up over Antarctica. The North Pole has less ice crystals. That's why we do not seem to have a large hole over the North Pole that we have over the South Pole because of the formation of ice crystals, which form as a catalyst, as a platform on which the chemical reactions take place.
+I'm crossing my fingers. I hope that an ozone hole does not erupt over the North Pole. Okay, the reason, by the way, is rather interesting. The CFC theory was untestable on the Earth. We tried to duplicate the effect on Earth, but we failed. Then we put ice crystals in these test canisters, and then the ozone depletion took place on the Earth on the laboratory, so we now know that ice crystals are a platform on which the ozone molecule is eaten up by CFCs. We can now induce it in a laboratory on the Earth. It's not a theory anymore. We can actually duplicate it on the Earth now in a laboratory. So ice crystals form in Antarctica twice a year, precisely when the hole opens up over Antarctica. The North Pole has less ice crystals. That's why we do not seem to have a large hole over the North Pole that we have over the South Pole because of the formation of ice crystals, which form as a catalyst, as a platform on which the chemical reactions take place.
 
 [02:23:07] Art Bell:  
 Well, this latest Challenger, this latest shuttle mission released a German satellite that went up specifically to study the ozone, and I can only assume that they are concerned, or they wouldn't be launching missions to study it.
@@ -1257,7 +1257,7 @@ Yes, by the way, even with reference to that high-level waste that we now have s
 Yucca Mountains.
 
 [02:28:30] Art Bell:  
-A Yucca Mountain, indeed. And it looks as though it's going through. What's called the Screw Nevada bill is is is plowing through now. And should I be concerned?
+A Yucca Mountain, indeed. And it looks as though it's going through. What's called the Screw Nevada bill is plowing through now. And should I be concerned?
 
 [02:28:42] Michio Kaku:  
 I think you should be concerned because geologists have looked at the stability of that site, and many geologists say that over ten thousand years there have been flooding. There's been tremendous rainfalls, and what looks like a desert today, a few thousand years ago wasn't a desert. And as
@@ -1563,7 +1563,7 @@ Yeah, and he is now developing a laptop computer with a crank.
 Yes, I know.
 
 [02:51:16] Caller 9 (Robert):  
-Well, that that was extremely interesting.
+Well, that was extremely interesting.
 
 [02:51:18] Art Bell:  
 He has also developed a flashlight with the same mechanism.
@@ -1731,7 +1731,7 @@ A mother nova, right? And the atoms of your body that you see right in front of 
 Ask you a hard question. Do you find in Genesis and generally in the Bible more contradictions, or do you find more in common with what you believe as a physicist?
 
 [03:06:12] Michio Kaku:  
-Well, I think there are certain parts of the Bible that that resonate with science. You know, Einstein once talked about the God of order, right? When most people talk about the Bible, they talk about the God of intervention. You know, the God that answers prayers, the God that parts the waters, the God of Isaac and Jacob and Abraham and Moses.
+Well, I think there are certain parts of the Bible that resonate with science. You know, Einstein once talked about the God of order, right? When most people talk about the Bible, they talk about the God of intervention. You know, the God that answers prayers, the God that parts the waters, the God of Isaac and Jacob and Abraham and Moses.
 
 [03:06:35] Art Bell:  
 Yes.
