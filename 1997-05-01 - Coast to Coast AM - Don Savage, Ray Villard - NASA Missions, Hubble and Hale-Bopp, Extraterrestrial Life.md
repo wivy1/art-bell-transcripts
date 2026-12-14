@@ -1422,7 +1422,7 @@ Morning.
 Well, pleasant good morning to you from Oklahoma.
 
 [02:38:53] Art Bell:  
-Yes, Oklahoma. Where in Oklahoma, Praytell,
+Yes, Oklahoma. Where in Oklahoma, pray tell,
 
 [02:38:56] Art Bell:  
 Are you?
