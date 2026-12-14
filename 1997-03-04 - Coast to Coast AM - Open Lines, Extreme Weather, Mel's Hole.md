@@ -3813,97 +3813,97 @@ Yes.
 [02:45:10] Art Bell:  
 See you later. Yeah, for a dead guy. Now that was part of it. That's something Vixman has no idea about. The whole thing that Art was dead-that was part of it. Part of it. I really can't discuss the details, but it all winds together. West of the Rockies, you're on the air. Hello.
 
-[02:45:32] Caller 58:  
+[02:45:32] Caller 58 (Peerless):  
 Radio's off.
 
 [02:45:34] Art Bell:  
 Good for you.
 
-[02:45:35] Caller 58:  
+[02:45:35] Caller 58 (Peerless):  
 All right. This is Peerless and Spokane.
 
 [02:45:37] Art Bell:  
 Peerless.
 
-[02:45:38] Caller 58:  
+[02:45:38] Caller 58 (Peerless):  
 Yes.
 
 [02:45:38] Art Bell:  
 Without Peer. All right.
 
-[02:45:39] Caller 58:  
+[02:45:39] Caller 58 (Peerless):  
 And and I I have some comments about the the whole.
 
 [02:45:45] Art Bell:  
 Mel's hole.
 
-[02:45:46] Caller 58:  
+[02:45:46] Caller 58 (Peerless):  
 Yeah, it's only about let's say 150 miles away from me here, and I know of two other gigantic holes like that right around here.
 
 [02:45:54] Art Bell:  
 Do you know of them personally?
 
-[02:45:56] Caller 58:  
+[02:45:56] Caller 58 (Peerless):  
 I've actually been inside one.
 
 [02:45:58] Art Bell:  
 You went inside one?
 
-[02:46:00] Caller 58:  
+[02:46:00] Caller 58 (Peerless):  
 Yes.
 
 [02:46:01] Art Bell:  
 This is an apparent endless hole.
 
-[02:46:03] Caller 58:  
+[02:46:03] Caller 58 (Peerless):  
 Well, actually, we don't. We we've never found a bottom, and this one's full of water. And it's next to a lake.
 
 [02:46:11] Art Bell:  
 What what could possibly have motivated you to go down?
 
-[02:46:18] Caller 58:  
+[02:46:18] Caller 58 (Peerless):  
 Well, I wanted to go swimming. In a hole? Well, yeah. There's pop cans and things floating around in there, and I decided to pull them out. So.
 
 [02:46:27] Art Bell:  
 That's disgusting.
 
-[02:46:28] Caller 58:  
+[02:46:28] Caller 58 (Peerless):  
 Well, you know, I mean, the water's clean.
 
 [02:46:31] Art Bell:  
 Well, there's pop cans floating around in there. What else? You know, who knows what could be down in there?
 
-[02:46:37] Caller 58:  
+[02:46:37] Caller 58 (Peerless):  
 That wasn't too funny. But anyway, we went down, and the water level's about ten feet higher than the lake next to it.
 
 [02:46:46] Art Bell:  
 Yeah.
 
-[02:46:47] Caller 58:  
+[02:46:47] Caller 58 (Peerless):  
 Can't figure that out because you'd think if they were connected, maybe or something.
 
 [02:46:51] Art Bell:  
 The water level would be even, sure.
 
-[02:46:53] Caller 58:  
+[02:46:53] Caller 58 (Peerless):  
 Yeah. But anyway, and and I'm sick of of hearing these people call you and and quote scripture and stuff. That just really gets on my nerves.
 
 [02:47:02] Art Bell:  
 Well, I don't allow scripture quoting.
 
-[02:47:03] Caller 58:  
+[02:47:03] Caller 58 (Peerless):  
 Well, I I know that. I mean, I just I just you know, if I wanted to listen to right wing talk radio, I'd tune in in the daytime. Just kind of
 
 [02:47:11] Art Bell:  
 Listen mostly all day and all night, right or left wing.
 
-[02:47:16] Caller 58:  
+[02:47:16] Caller 58 (Peerless):  
 Yeah, no kidding. I don't know. It kind of, kind of bothers me.
 
 [02:47:21] Art Bell:  
 It bothers me too, and that's why I don't do a lot of it. That's why I try and offer something a little different in the night.
 
-[02:47:28] Caller 58:  
+[02:47:28] Caller 58 (Peerless):  
 Well, you're wonderful, Art, and thanks for your, your keeping me awake all night.
 
 [02:47:32] Art Bell:  

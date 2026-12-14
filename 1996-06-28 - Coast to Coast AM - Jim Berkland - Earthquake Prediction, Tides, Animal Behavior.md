@@ -2690,49 +2690,49 @@ And she had to get up onto the dry sand. And the foot that shock was occurring i
 [02:38:09] Art Bell:  
 Maybe they are. Wildcard line, you're on the air with Jim Berkland. Hello.
 
-[02:38:13] Caller 20:  
+[02:38:13] Caller 20 (Smokin’ Joe):  
 Good morning, Art. Good morning, Jim.
 
 [02:38:15] Jim Berkland:  
 Hi.
 
-[02:38:15] Caller 20:  
+[02:38:15] Caller 20 (Smokin’ Joe):  
 This is Smokin’ Joe from Anchorage, Alaska. All
 
 [02:38:18] Jim Berkland:  
 Right.
 
-[02:38:18] Caller 20:  
+[02:38:18] Caller 20 (Smokin’ Joe):  
 Regarding the heat plumes, you know that Standale was a temperature anomaly. I guess it's Otis files.
 
 [02:38:25] Art Bell:  
 Yes.
 
-[02:38:26] Caller 20:  
+[02:38:26] Caller 20 (Smokin’ Joe):  
 At the moment, I've been following a couple of plumes, and I think there's one right underneath Alaska right at the moment because it's lit up all along the coastline like a corona. And the other area that's lit up right now is Kamchatka. Oh well,
 
 [02:38:44] Jim Berkland:  
 Yeah, they've certainly been having some big shakes there.
 
-[02:38:47] Caller 20:  
+[02:38:47] Caller 20 (Smokin’ Joe):  
 The other thing is, I was cruising the web pages in University of Dundee.
 
 [02:38:56] Jim Berkland:  
 Yes.
 
-[02:38:57] Caller 20:  
+[02:38:57] Caller 20 (Smokin’ Joe):  
 And they have a Fortean Times. I really love that website. It's my favorite.
 
 [02:39:02] Unknown Speaker 21:  
 Huh.
 
-[02:39:05] Caller 20:  
+[02:39:05] Caller 20 (Smokin’ Joe):  
 There was a blurb in there. You know, it's unexplained phenomena website.
 
 [02:39:10] Art Bell:  
 Yes.
 
-[02:39:10] Caller 20:  
+[02:39:10] Caller 20 (Smokin’ Joe):  
 And he mentioned a report of a large magnet which temporarily lost its charge.
 
 [02:39:19] Jim Berkland:  
@@ -2744,7 +2744,7 @@ My!
 [02:39:31] Jim Berkland:  
 Yeah.
 
-[02:39:31] Caller 20:  
+[02:39:31] Caller 20 (Smokin’ Joe):  
 Cool.
 
 [02:39:32] Jim Berkland:  

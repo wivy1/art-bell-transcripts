@@ -1621,37 +1621,37 @@ I believe the answer is yes. I've actually been invited to do an interview with 
 [02:20:00] Art Bell:  
 There is, of course, one additional benefit for Microsoft in all of this. They will have something to blame their Windows 95 problems on. West of the Rockies, you're on the air with Gregg Braden. Hello.
 
-[02:20:11] Caller 7 (Lady):  
+[02:20:11] Caller 7 (Lady of Knik):  
 Well, hello, Art. This is Lady of Knik, Alaska, and first I got a comment, and then I got a question for your guest.
 
 [02:20:18] Art Bell:  
 Okay.
 
-[02:20:19] Caller 7 (Lady):  
+[02:20:19] Caller 7 (Lady of Knik):  
 Okay. My comment is that the Book of Genesis said that God had replenished the earth, so for Him to have to replenish it, there had to have been something here before. Next thing I want to talk about is beams. I live here in Knik, Alaska, across Cook Inlet from Fort Rich. I, where I live, I sleep in front of a big plate glass window, and as I look out north northwest, I always notice like Charlie 130s and troop moving helicopters always going that way, and it's like I even have like the AWACS comes over my house. It's almost like they use me for a heading correction. And once in a while, looking at north northwest, I don't know if it's HAARP or what it is, but at nighttime I see like someone has got a camera pointed towards the sky and it'll do like these flashes of light.
 
 [02:21:08] Art Bell:  
 Uh huh.
 
-[02:21:09] Caller 7 (Lady):  
+[02:21:09] Caller 7 (Lady of Knik):  
 But that's not what bothers me. I had to live like seven years without electricity, and I've had solar panels. And where my control box is on the one side where the amp meter is for when the panels are taken in the energy. You can see if it's registering three or seven amps, you know, per hour, and the needle fluctuates. But on the other side, there's a voltage which shows the capacitance on the battery. And like once you got your base charge established, and your capacitance is there, that needle it'll go up or it'll go down, considering what you use. But what is really weird is it's not the amp, it's the voltage needle. At night time, it will like something is sucking down my power, and it will take and it will like do this fluctuation where it'll bring it down and draw like a battery drain.
 
 [02:22:00] Art Bell:  
 That's interesting.
 
-[02:22:00] Caller 7 (Lady):  
+[02:22:00] Caller 7 (Lady of Knik):  
 And it'll hold it and then it'll fluctuate it back up, and then it'll pull it back down and hold it. And I have been noting noticing this periodically, you know. And I also there don't seem to be as much northern borealis as are usually as either, you know.
 
 [02:22:17] Gregg Braden:  
 So is the question what might be the cause of that?
 
-[02:22:20] Caller 7 (Lady):  
+[02:22:20] Caller 7 (Lady of Knik):  
 Yeah, what is causing this? I mean, I've had this for like seven years. I can see the ammeter needle doing that, you know, the clouds going from the sun, but not where you got your batteries got flat.
 
 [02:22:30] Art Bell:  
 Are you using lead acid batteries?
 
-[02:22:32] Caller 7 (Lady):  
+[02:22:32] Caller 7 (Lady of Knik):  
 Yeah, the TBO2, right? The two six volt cap batteries. All right.
 
 [02:22:35] Gregg Braden:  

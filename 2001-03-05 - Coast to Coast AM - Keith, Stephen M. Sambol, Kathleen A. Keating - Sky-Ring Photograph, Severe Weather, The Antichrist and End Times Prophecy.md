@@ -3649,31 +3649,31 @@ Okay. Wow. Thank you very much.
 [03:20:33] Art Bell:  
 All right. You're welcome. Equally much, and thank you. West of the Rockies. You're on the air with Kathleen Keating. Hi.
 
-[03:20:39] Caller 28:  
+[03:20:39] Caller 28 (Lady of Kenai):  
 Yes. Good evening, Miss Kathleen. Hi. This is Lady of Kenai, K-E-N-A-I, Alaska.
 
 [03:20:46] Art Bell:  
 Right.
 
-[03:20:47] Caller 28:  
+[03:20:47] Caller 28 (Lady of Kenai):  
 And hello, Art. Shalom. And about the Book of the Bible Codes, I read that, and everything was all synchronized. And then they got into where they were talking about that large earthquake of 5760, and that ended on Yom Kippur. But I noticed that we don't really the year don't really end until we step until the month of Nisan, and that's March going into April, and that's when like the Jewish calendar that the new year begins. And I think that is just really really interesting that that hasn't happened yet, and except for that one in India, I thought that was phenomenal. And also the code working in seven. If I'm not mistaken, wasn't it 1994 February the 28th that the siege of Waco started, and then on this February 28th, seven years later, we had that happening in Seattle, and also where it was talking about as in times of Noah, it said they're saying March the 28th that the morning star is going to be the closest to the Earth that it's been in 3,500 years, and the last time it did that was in the times of Noah when the flood came.
 
 [03:22:01] Art Bell:  
 Gee, I'll give you one. I've been watching this. The scientists, the astronomers, are now saying we are going to have a visible to the eye comet this Christmas.
 
-[03:22:13] Caller 28:  
+[03:22:13] Caller 28 (Lady of Kenai):  
 Hale-Bopp was in 1997.
 
 [03:22:15] Art Bell:  
 Right.
 
-[03:22:16] Caller 28:  
+[03:22:16] Caller 28 (Lady of Kenai):  
 And John the Revelator.
 
 [03:22:17] Art Bell:  
 And this will be, they say, the next biggest thing to Hale-Bopp, and it will come at Christmas.
 
-[03:22:24] Caller 28:  
+[03:22:24] Caller 28 (Lady of Kenai):  
 But Art, you know what's really interesting about this thing is if you think back in 1997, Rosh Hashanah, September. Okay, back in March of '97, it was when they had the peak of Hale-Bopp, and that was March the 29th. And if you and in your Zondervan, you read it, and it'll tell you that 97 AD is when John the Revelator wrote the book of Revelation, and that would mark 1900 years to the day. And if you go from September Rosh Hashanah '97 till this here coming Easter, which is supposed to be the first after the first Sunday after the first full moon after March the 21st, is supposed to be that would be making around the eighth. Okay.
 
 [03:23:04] Art Bell:  
