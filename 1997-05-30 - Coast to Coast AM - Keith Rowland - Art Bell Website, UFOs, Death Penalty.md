@@ -1631,7 +1631,7 @@ I'm wondering what you saw in the sky. Wasn't that new fighter that they're test
 No, no, it is not the new fighter they're testing out. What I saw in the sky was a saucer. I might add, the first saucer I have ever seen in my life, with my own eyes. I mean, we've got photographs. Web page is a replete with lots of saucer photographs, but I had never seen one. What my wife and I saw days ago now, without question, was your basic saucer, and it was glowing like. How would I do? Like a miniature sun, almost. No, it was not a flare. It then it remained stationary and then, took off to the south and mostly up in altitude, like a bandit. I mean that sucker moved, so it was indeed not a flare. West of the Rockies, you're on the air. Hi.
 
 [01:47:43] Caller 33 (Uncle Leo):  
-Hi, Uncle Art. There we go. Get the radio real fast. Thank you. This is Uncle Leo from KBC Land. Well, hi. Am I lucky to get through?
+Hi, Uncle Art. There we go. Get the radio real fast. Thank you. This is Uncle Leo from KABC Land. Well, hi. Am I lucky to get through?
 
 [01:47:53] Art Bell:  
 Yes, sir.

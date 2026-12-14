@@ -2252,7 +2252,7 @@ Okay, if you search, I searched on AltaVista. I searched for nuclear near bomb n
 Okay, very good. Nuclear bomb and range in AltaVista. We'll get you there. I don't give out unknown web addresses because usually it's some horrible little pornographic site somewhere. I shouldn't say usually. Sometimes, and so I just don't do it. Wildcard line, you're on the air. Hello.
 
 [02:21:27] Caller 31:  
-Hi, is this Bob from KBC Land?
+Hi, is this Bob from KABC Land?
 
 [02:21:30] Art Bell:  
 Yes, sir.
