@@ -680,7 +680,7 @@ Well, the potential wild card is that there could be, and there probably will be
 How much of a chance do you attach to that heinous act you just mentioned?
 
 [00:55:43] Gerald Celente:  
-I think there's a better than ninety percent chance of-
+I think there's a better than 90% chance of-
 
 [00:55:48] Art Bell:  
 Really.
@@ -1016,7 +1016,7 @@ That's right. And this is open markets. Again, so most say it's good, bad, right
 And the telecommunications world is open up. So now it's so cheap. It's cheaper to pay someone in India to answer questions about your Windows problem, and you're talking to the other side of the world. It's cheaper to have that guy over there doing it.
 
 [01:24:09] Gerald Celente:  
-And how many people they have? They're looking at over a billion people. Yeah. You know? Yeah, they're dying to get a little job. The fifth O is online. Twenty-five percent of the world gross product comes from raw material processing and manufacturing because of computer efficiencies, the B2B efficiencies. Right. That's driven down profits and has increased productivity remarkably. So when you put all these five O's together: overcapacity, overproduction, overpopulation, open market, and online. You have a United States of America where the standard of living you're not going to find. You're not going to find a better job than the one you had before. Your benefits and wages are going to decline.
+And how many people they have? They're looking at over a billion people. Yeah. You know? Yeah, they're dying to get a little job. The fifth O is online. 25% of the world gross product comes from raw material processing and manufacturing because of computer efficiencies, the B2B efficiencies. Right. That's driven down profits and has increased productivity remarkably. So when you put all these five O's together: overcapacity, overproduction, overpopulation, open market, and online. You have a United States of America where the standard of living you're not going to find. You're not going to find a better job than the one you had before. Your benefits and wages are going to decline.
 
 [01:24:59] Art Bell:  
 Hold it right there. That's a cheery little note where we can stop and pick up. Wages and benefits declining. In the high desert, in the middle of the night, a man who looks at trends and predicts the future. Gerald Celente is my guest.
@@ -1037,7 +1037,7 @@ But-
 And you know you go back again to 1992 when George Bush Sr. was running and they said you know it was the economy, stupid. So the Democrats said it'll be that again. And but again, that's of course in the absence of a wild card, you know, we see it staying pretty much the same. But we're looking actually, we're calling it the Great Recession.
 
 [01:29:15] Art Bell:  
-No, but you're saying there's a ninety percent chance there's going to be a wild card.
+No, but you're saying there's a 90% chance there's going to be a wild card.
 
 [01:29:19] Gerald Celente:  
 Right, there's going to be a wild card. We're saying that by 2006, we're going to enter into a long. We're going to call it a great recession, a ten year period, if not longer, of a declining economic standard. Look what they're doing now. They call this another thing besides a jobless recovery. They call it a profits recession. Yeah, no kidding. Aren't they all? Again, current events form future trends. Look at the hype we heard about what a great retail Christmas this was going to be.
@@ -1052,7 +1052,7 @@ Mixed reviews, but you know where there was the greatest growth?
 Where?
 
 [01:30:04] Gerald Celente:  
-The luxury items, because it goes back to exactly what I was talking about before. You have a loss of jobs for the working class. The only growth is on the upper end. You have one percent of the population owning forty percent of all the assets. The higher end is going to do very well. So if you're in the business of providing, actually, about twenty percent of the population is going to step up to quality.
+The luxury items, because it goes back to exactly what I was talking about before. You have a loss of jobs for the working class. The only growth is on the upper end. You have 1% of the population owning 40% of all the assets. The higher end is going to do very well. So if you're in the business of providing, actually, about 20% of the population is going to step up to quality.
 
 [01:30:35] Art Bell:  
 Actually, a good question for you, maybe an opportunity for you to give a positive kind of answer, would be, if you were going into the job market now or in the next, I don't know, five years, let's say, Gerald. What kind of career field would you think would be a good one to be in the kind of times you're describing?
@@ -1280,7 +1280,7 @@ Well, and again, that's what I'm doing myself. And this band that I'm putting to
 Well, as I said, if all this turns music around, maybe to be almost worth it.
 
 [01:41:56] Gerald Celente:  
-I agree. You know, it's going to happen. Well, hard are dying for entertainment. They're dying for a good time. Only the people that really have their heads buried in the sand don't know how bad it is. Look at the people. Look again at the latest polls. What if forty-five percent of the people are worried about having jobs or losing them? You know, these are real numbers. When people are working like crazy, they don't have. They're working harder. They're earning less. You know, I talked about how different it is in Europe than here. We're working nine full work weeks longer than the Europeans. That's true. We're not number one. We're number thirty-seventh in healthcare according to the World Health Organization. We're number fourteenth when it comes to longevity. That's a big one. I want to be number one with longevity. You know, people know how bad things are, and they want to be entertained.
+I agree. You know, it's going to happen. Well, hard are dying for entertainment. They're dying for a good time. Only the people that really have their heads buried in the sand don't know how bad it is. Look at the people. Look again at the latest polls. What if 45% of the people are worried about having jobs or losing them? You know, these are real numbers. When people are working like crazy, they don't have. They're working harder. They're earning less. You know, I talked about how different it is in Europe than here. We're working nine full work weeks longer than the Europeans. That's true. We're not number one. We're number thirty-seventh in healthcare according to the World Health Organization. We're number fourteenth when it comes to longevity. That's a big one. I want to be number one with longevity. You know, people know how bad things are, and they want to be entertained.
 
 [01:42:49] Art Bell:  
 All right, Jesse from South Shore, Kentucky writes, "I don't think people give in to martial law, referring to something you said earlier. People in this country will only take so much of this, and then there'll be a major rebellion. If this happens, I'll for sure be listening to Coast to Coast AM from Canada." Oh well, not if there's martial law. Unless you're up in Canada too.
@@ -1352,7 +1352,7 @@ Entertainment field.
 And the entertainment field, perhaps exactly the kind of business you're about to spawn.
 
 [01:52:02] Gerald Celente:  
-That's right, and I also like I like a lot of the moving items. Again, in understanding where your market is and where the profits are, start making more and more products available to the twenty percent, about twenty to twenty five percent of the nation that's going to have money.
+That's right, and I also like I like a lot of the moving items. Again, in understanding where your market is and where the profits are, start making more and more products available to the 20%, about 20% to 25% of the nation that's going to have money.
 
 [01:52:20] Art Bell:  
 Well, there's no way I cannot ask you about politics. Gee, the Iowa caucuses later today, most time zones, and election 2004, and so give me what you got. What do you think?
@@ -1400,7 +1400,7 @@ I mean, look at all the expats down there.
 Oh yeah.
 
 [01:55:19] Gerald Celente:  
-And by the way, when you're talking about Europe, let's look again at what's really going on economically and why we're saying there's going to be a great recession coming up. Two years ago, I was when I was in Europe. It was getting eighty-six cost me eighty-six cents to buy one euro. What does it cost today? About a dollar twenty-five to buy one euro. Who would have? I wouldn't have thought this would have happened. Matter of fact, we didn't forecast it. We had no idea that they would bring interest rates down to forty-five year lows. Again, cheap dollars equals high gold. And matter of fact, there's a story that just moved over the wire a little while ago. The former prime minister or president of Malaysia had issued a statement saying that the Saudis and OPEC should peg their price of the oil. This is big news to gold, not dollars.
+And by the way, when you're talking about Europe, let's look again at what's really going on economically and why we're saying there's going to be a great recession coming up. Two years ago, I was when I was in Europe. It was getting eighty-six cost me 86¢ to buy one euro. What does it cost today? About $1.25 to buy one euro. Who would have? I wouldn't have thought this would have happened. Matter of fact, we didn't forecast it. We had no idea that they would bring interest rates down to forty-five year lows. Again, cheap dollars equals high gold. And matter of fact, there's a story that just moved over the wire a little while ago. The former prime minister or president of Malaysia had issued a statement saying that the Saudis and OPEC should peg their price of the oil. This is big news to gold, not dollars.
 
 [01:56:19] Art Bell:  
 Wow.
@@ -1490,7 +1490,7 @@ And then I said, "What does this mean? What I know they're lying. What does it m
 Really?
 
 [01:58:49] Gerald Celente:  
-And I rode it, by the way, all the way up. I bought it the last day too, when it hit eight hundred and seventy-five. Eight hundred and seventy-five dollars. Yeah.
+And I rode it, by the way, all the way up. I bought it the last day too, when it hit 875. $875. Yeah.
 
 [01:58:57] Art Bell:  
 You actually sold at that point.
@@ -1526,7 +1526,7 @@ And within a very short time after that, boom! They shot right back up to 370.
 That's right.
 
 [01:59:46] Gerald Celente:  
-Past 370 into 400. This is strength, and it's based on the weakness of the dollar. Now you throw in all the geopolitical instability, the reality that terrorism could strike at any time. Something happens. I think anybody that doesn't own gold is really making a mistake. It's a financial mistake. We're advising people to put at least fifteen to twenty percent of their portfolio in gold.
+Past 370 into 400. This is strength, and it's based on the weakness of the dollar. Now you throw in all the geopolitical instability, the reality that terrorism could strike at any time. Something happens. I think anybody that doesn't own gold is really making a mistake. It's a financial mistake. We're advising people to put at least 15% to 20% of their portfolio in gold.
 
 [02:00:15] Art Bell:  
 Really?
@@ -1727,7 +1727,7 @@ I can see that coming. I think I can see that coming. That's very interesting. A
 Hi, Art. You have a great show, Gerald. I think you're right on the money, and I'll get right to the point. First of all, do you believe, based upon what you have said, that the middle class is basically on its way out? And secondly, if we continue down the same road that we're going, it seems like at the least we're going to be bankrupt as a nation, financially, and even if we won the war, in order to do so, we're going to end up losing all our rights. So how can we win if we lose everything that this country was based upon? And I'd like your comment on that.
 
 [02:14:37] Gerald Celente:  
-Well, you know, the going back, we'll start with the middle class on its way out. Yeah, it is because when you know we're growing up, at me being a kid, you know, my father may rest in peace. He raised seven children, and he was the only one working in the household. And as Art mentioned earlier about you know the fat times during you know post-World War II era, those days are gone. Two people could barely make it happen. You look at the debt levels now; they're astronomical. You have about each family is holding about $19,000 worth of debt. You know, so these things aren't going to get better. And as far as going bankrupt, yeah, it's really happening. You know, there was another kind of a report that wasn't put out that we didn't hear much about. It was the International Monetary Fund warning that the with the you know the United States, the IMF report showed that funding, for instance, of Social Security and Medicare would lead to a forty-seven. Now catch this number: $47 trillion shortage over the next seventy years, or five hundred percent of the current gross domestic product. That's just in that area. And you look at the current budget deficit between the budget deficit and the trade deficit. What are we talking about? We're talking about a trillion dollars of a $10 trillion economy. So I mean, these are real things. This is why we're saying when the Great Recession of 2007 hits, people are going to be blindsided by it.
+Well, you know, the going back, we'll start with the middle class on its way out. Yeah, it is because when you know we're growing up, at me being a kid, you know, my father may rest in peace. He raised seven children, and he was the only one working in the household. And as Art mentioned earlier about you know the fat times during you know post-World War II era, those days are gone. Two people could barely make it happen. You look at the debt levels now; they're astronomical. You have about each family is holding about $19,000 worth of debt. You know, so these things aren't going to get better. And as far as going bankrupt, yeah, it's really happening. You know, there was another kind of a report that wasn't put out that we didn't hear much about. It was the International Monetary Fund warning that the with the you know the United States, the IMF report showed that funding, for instance, of Social Security and Medicare would lead to a forty-seven. Now catch this number: $47 trillion shortage over the next seventy years, or 500% of the current gross domestic product. That's just in that area. And you look at the current budget deficit between the budget deficit and the trade deficit. What are we talking about? We're talking about $1 trillion of a $10 trillion economy. So I mean, these are real things. This is why we're saying when the Great Recession of 2007 hits, people are going to be blindsided by it.
 
 [02:16:11] Art Bell:  
 All right. And the second thing he was saying was that-is there really any way? I think he was saying this to win. In other words, we lose either way. Yeah, you lose. We're fighting terrorism, and we're losing our rights.
