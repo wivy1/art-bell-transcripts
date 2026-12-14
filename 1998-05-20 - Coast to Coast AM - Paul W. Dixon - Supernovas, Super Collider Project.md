@@ -161,7 +161,7 @@ I've got the question of the day for you.
 Okay.
 
 [00:24:29] Caller 4 (Mark):  
-Is it safe to come near Parump, Nevada? Because your son's a pedestrian again, or should we not come near Parump?
+Is it safe to come near Pahrump, Nevada? Because your son's a pedestrian again, or should we not come near Pahrump?
 
 [00:24:35] Art Bell:  
 Well, only if you're afraid of walking teens.

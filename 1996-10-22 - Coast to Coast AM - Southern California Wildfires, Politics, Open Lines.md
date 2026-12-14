@@ -1935,13 +1935,13 @@ Right. I think we're the only place in the country.
 Well, there there may be one other. I I would very much like to join you. I am so sick of changing clocks, I could scream.
 
 [01:25:02] Caller 28:  
-I was just talking to my wife earlier. I must be out of state. She's up in Idaho. And you know, it's kind of frustrating for her. She likes it down here as well, especially as cold as it is up there right now. But she's up there skiing, visiting her family and stuff. Huh. And I said, well, why don't why don't I drive up there and we drive down and let's let's go over to Parump, Nevada. Oh
+I was just talking to my wife earlier. I must be out of state. She's up in Idaho. And you know, it's kind of frustrating for her. She likes it down here as well, especially as cold as it is up there right now. But she's up there skiing, visiting her family and stuff. Huh. And I said, well, why don't why don't I drive up there and we drive down and let's let's go over to Pahrump, Nevada. Oh
 
 [01:25:26] Art Bell:  
 No. See
 
 [01:25:27] Caller 28:  
-What this Parump place is all about, but yeah, I've been really, really enjoying your show. It's a it's a godsend. I mean, that someone would take the time to bring some of these issues to the air with. I mean, it's like I know you cannot act with impunity. I'm sure that there's you know concerns that may allay many of the issues that could be dealt with.
+What this Pahrump place is all about, but yeah, I've been really, really enjoying your show. It's a it's a godsend. I mean, that someone would take the time to bring some of these issues to the air with. I mean, it's like I know you cannot act with impunity. I'm sure that there's you know concerns that may allay many of the issues that could be dealt with.
 
 [01:25:56] Art Bell:  
 Not really. No, actually, the truth is I can talk about anything I want.
