@@ -356,7 +356,7 @@ Yeah, that's what they were. They were implying there was.
 It was herbal stuff. All right. Well, all right. So they scare you the hell away. Then, how did you come to make a deal with the government? How did that happen?
 
 [00:15:56] Mel Waters:  
-I, you know, I have a hard time figuring out what led around here. Basically, I wasn't going to back off. I was talking, basically, talking to the press. You are the press, Art Bell. And so what they did is offer to lease my property from me in perpetuity for a very healthy sum of money. I'm talking like a quarter of a million dollars a month.
+I, you know, I have a hard time figuring out what led around here. Basically, I wasn't going to back off. I was talking, basically, talking to the press. You are the press, Art Bell. And so what they did is offer to lease my property from me in perpetuity for a very healthy sum of money. I'm talking like $250,000 a month.
 
 [00:16:19] Art Bell:  
 Oh my God!
