@@ -945,7 +945,7 @@ Art.
 Yes.
 
 [01:11:15] Caller 13 (Gary):  
-This is Gary KEX.
+This is Gary, KEX.
 
 [01:11:17] Art Bell:  
 KEX in Portland, yes.

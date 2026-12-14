@@ -2056,7 +2056,7 @@ What would the local time in Bolivia have been when this earthquake occurred, wr
 On the toll-free line, you're on the air. Hello.
 
 [01:26:33] Caller 12 (Theodore):  
-Hello, Art. This is Theodore KBI.
+Hello, Art. This is Theodore, KBI.
 
 [01:26:36] Art Bell:  
 Hello, Theodore.

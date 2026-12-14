@@ -1930,7 +1930,7 @@ Hi. Ah, good morning, Art. I guess you never do this, and you can't this morning
 Yeah.
 
 [02:05:28] Caller 26 (Will):  
-This is Will WTDY, Madison, Wisconsin.
+This is Will, WTDY, Madison, Wisconsin.
 
 [02:05:31] Art Bell:  
 I could mail you some lip.

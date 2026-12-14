@@ -156,7 +156,7 @@ Okay. You know, tune in for that. You know, back when I guess it was the first d
 Well, it's entirely possible, Pete. Thank you. Again, I you get up there and you take a look at that photograph and you let me know. You tell me what that is, or what kind of chance there is that what you're seeing is a missile, the right place, the right time, the right angle, and it is certainly an anomaly that looks an awful lot like a missile to me. But again, when you're taking a photograph like that, you're taking the photograph of people because they were trying to capture a photograph. You know, they were at a fundraiser, I believe, political fundraiser, and they were trying to get the people in the picture. So, what they got in the sky as a small part of the picture was not the target. It just showed up. What is it? Wildcard line, you're on the air. Hi.
 
 [00:35:13] Caller 5 (Bernard):  
-I have a wildcard question for you from Columbia, South Carolina. This is Bernard W B O C. Okay,
+I have a wildcard question for you from Columbia, South Carolina. This is Bernard, W B O C. Okay,
 
 [00:35:19] Art Bell:  
 Speak up, good and loud.

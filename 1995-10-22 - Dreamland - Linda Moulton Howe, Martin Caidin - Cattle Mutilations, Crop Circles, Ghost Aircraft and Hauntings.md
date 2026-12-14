@@ -1093,7 +1093,7 @@ Well, you know, it's strange, but but this story grew out of bounds to where thi
 No, I appreciate your honesty, really. East of the Rockies, you're on the air with Martin Caidin. Hi.
 
 [01:40:29] Caller 7 (Glenn):  
-Hi. This is Glenn WFOY Saint Augustine.
+Hi. This is Glenn, WFOY, Saint Augustine.
 
 [01:40:32] Art Bell:  
 Saint Augustine, Florida. Yes, sir.

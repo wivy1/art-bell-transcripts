@@ -290,7 +290,7 @@ Hello, Art.
 Hello.
 
 [00:22:25] Caller 6 (Dave):  
-This is Dave WTAQ 1360 Green Bay.
+This is Dave, WTAQ 1360, Green Bay.
 
 [00:22:28] Art Bell:  
 Yes, sir.

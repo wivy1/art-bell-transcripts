@@ -958,13 +958,13 @@ Correct.
 All right, that's to the point. Let's go to our first time caller line. You're on the air. Hello.
 
 [01:41:12] Caller 2 (Mike):  
-Hello. It's Mike KXNT.
+Hello. It's Mike, KXNT.
 
 [01:41:16] Art Bell:  
 I beg your pardon?
 
 [01:41:18] Caller 2 (Mike):  
-Mike KXNT GE Superadio. I wanted to ask: Is there a?
+Mike, KXNT, GE Superadio. I wanted to ask: Is there a?
 
 [01:41:26] Art Bell:  
 Wait a minute, caller. Caller, did you say you're listening to KXNT?

@@ -1274,7 +1274,7 @@ Is. You're not always in equal relationships in that bond, however. Certainly, t
 All right, on the wild card line, you're on the air with Dr. Turner. Good evening.
 
 [01:27:24] Caller 9 (Jody):  
-Good evening. This is Jody K O A Torino.
+Good evening. This is Jody, KOH, Reno.
 
 [01:27:26] Art Bell:  
 Hi, Jody.
@@ -1386,7 +1386,7 @@ Yes, I do. I just don't understand the exact nature of the relationship. I reall
 All right, on the first-time caller line, you're on the air with Dr. Karla Turner. Good evening.
 
 [01:35:07] Caller 12 (John):  
-Hi, this is John KBI.
+Hi, this is John, KBI.
 
 [01:35:09] Art Bell:  
 Hello, John.

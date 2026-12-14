@@ -1679,7 +1679,7 @@ Oh, so well, thanks, gentlemen. You're on the right track. I enjoy the program.
 Thank you very much for the call, sir, and take care. Let's go here, I guess. That would be the West of the Rockies line. You're on the air with Chuck Missler and Mark Eastman. Hi.
 
 [02:20:30] Caller 12 (Roger):  
-Hi. This is Roger KJJR at Kalispell, Montana.
+Hi. This is Roger, KJJR at Kalispell, Montana.
 
 [02:20:33] Art Bell:  
 Hello, Roger.

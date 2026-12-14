@@ -1357,7 +1357,7 @@ Yes, this is Imam George from Chicago. Yes.
 All right, I'm going to keep you on hold, and I disconnected that other poor soul. I'm so sorry. Let me see if I can do this. See, I haven't tried this before like this. Let's try this. Hello there.
 
 [02:10:11] Caller 10 (Carol):  
-This is Carol KPAY. Are you talking to our lovely show? I'm against the death penalty.
+This is Carol, KPAY. Are you talking to our lovely show? I'm against the death penalty.
 
 [02:10:16] Art Bell:  
 You're against it. All right, great. Well, here's what is your first name again?

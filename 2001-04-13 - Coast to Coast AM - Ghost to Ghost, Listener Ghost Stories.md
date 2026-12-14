@@ -256,7 +256,7 @@ Hello. Hello, Art.
 Hi.
 
 [00:24:44] Caller 5 (Robert):  
-This is Robert KFI in Los Angeles.
+This is Robert, KFI in Los Angeles.
 
 [00:24:47] Art Bell:  
 Yes, sir, the mighty KFI.

@@ -2065,37 +2065,37 @@ There you go.
 [01:32:01] Art Bell:  
 Here we go.
 
-[01:32:02] Unknown Speaker 11:  
+[01:32:02] 911 dispatcher:  
 911 emergency.
 
 [01:32:04] Caller 14:  
 I look. My legs they itch so bad. I think I'm going to go crazy.
 
-[01:32:12] Unknown Speaker 11:  
+[01:32:12] 911 dispatcher:  
 Okay, your legs itch very bad.
 
 [01:32:14] Caller 14:  
 Are you listening to me?
 
-[01:32:15] Unknown Speaker 11:  
+[01:32:15] 911 dispatcher:  
 I sure am.
 
 [01:32:16] Caller 14:  
 Well, all right now. My legs are itching so bad.
 
-[01:32:20] Unknown Speaker 11:  
+[01:32:20] 911 dispatcher:  
 Uh-huh.
 
 [01:32:21] Caller 14:  
 They're driving me crazy.
 
-[01:32:24] Unknown Speaker 11:  
+[01:32:24] 911 dispatcher:  
 Okay, would you like to speak with the paramedics?
 
 [01:32:27] Caller 14:  
 I would like to speak to them, please. Thank you.
 
-[01:32:29] Unknown Speaker 11:  
+[01:32:29] 911 dispatcher:  
 Here, let me transfer you. Hold on, please.
 
 [01:32:33] Fire dispatcher:  

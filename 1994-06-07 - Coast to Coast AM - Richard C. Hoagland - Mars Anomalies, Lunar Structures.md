@@ -3204,7 +3204,7 @@ Yeah, I mean we have really covered ourselves carefully, and we're not speculati
 All right, on the wild card line, you're on the air with Richard C. Hoagland. Hello.
 
 [02:39:04] Caller 8 (Greg):  
-Good morning, Art. This is Greg KVI
+Good morning, Art. This is Greg, KVI
 
 [02:39:07] Art Bell:  
 In Seattle.

@@ -903,10 +903,10 @@ Quantum physics, of course.
 Quantum physics or quantum mechanics is what we say is that there is no. We can't test things the way we really like to because your actually affects the results, even if you if you don't observe something, it doesn't exist. Is what it says.
 
 [01:11:20] Art Bell:  
-There you go. So when you're sitting there with your patient and you're getting information from them, you are also involved in that information, right? Very
+There you go. So when you're sitting there with your patient and you're getting information from them, you are also involved in that information, right?
 
 [01:11:28] Bruce Goldberg:  
-Profound, very accurate, very profound statement. That's actually true.
+Very profound, very accurate, very profound statement. That's actually true.
 
 [01:11:32] Art Bell:  
 And there's no way to really know how to separate and purify which is which.
