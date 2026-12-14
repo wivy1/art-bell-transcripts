@@ -119,7 +119,7 @@ Media people said, yeah, they would. It was
 Like, of course they did. Of course they did.
 
 [00:21:59] Caller 2:  
-But it was like, the sixty thousand dollars they make on one flight full of people, if they average two hundred dollars a ticket. I mean, how much money do they need to make to make sure that people are are that security is up to what it should be? And the other thing was, did you see the Dateline thing about Roswell? Just about oh maybe a week or two ago.
+But it was like, the $60,000 they make on one flight full of people, if they average $200 a ticket. I mean, how much money do they need to make to make sure that people are are that security is up to what it should be? And the other thing was, did you see the Dateline thing about Roswell? Just about oh maybe a week or two ago.
 
 [00:22:17] Art Bell:  
 Ah, no, I did not. What did they say about Roswell?
@@ -3822,7 +3822,7 @@ Not really.
 Not really.
 
 [03:13:15] Caller 56 (Annie):  
-No, I get six dollars an hour just whenever it comes in.
+No, I get $6 an hour just whenever it comes in.
 
 [03:13:19] Art Bell:  
 How do you get that as a self-employed person? Cleaning
