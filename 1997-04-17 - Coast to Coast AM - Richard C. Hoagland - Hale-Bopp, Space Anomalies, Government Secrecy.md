@@ -2176,7 +2176,19 @@ Russia.
 Right, I am from Russia, and I'm freelance
 
 [03:05:58] Art Bell:  
-A freelance photographer. And I've been here for seven years and I was trying to actually somehow advertise the video I shot a long time ago in Moscow between 1999 and 1990. What is the video of? Well, a bunch of UFO activities in Moscow. And it was widespread in Europe. Well, I would be very interested in that video, so if you would send it to me, I would, I'd be glad to take a look. How's that?
+A freelance photographer.
+
+[03:06:00] Caller 3 (Boris):  
+And I've been here for seven years and I was trying to actually somehow advertise the video I shot a long time ago in Moscow between 1999 and 1990.
+
+[03:06:13] Art Bell:  
+What is the video of?
+
+[03:06:15] Caller 3 (Boris):  
+Well, a bunch of UFO activities in Moscow. And it was widespread in Europe.
+
+[03:06:20] Art Bell:  
+Well, I would be very interested in that video, so if you would send it to me, I would, I'd be glad to take a look. How's that?
 
 [03:06:28] Caller 3 (Boris):  
 Well, the sound is great, but I want to tell you one story. You probably heard about Real TV. I'm sorry. Real TV, right?
@@ -2190,25 +2202,35 @@ So I sent a tape to them, I talked to the folks, and they called me back and sai
 [03:06:47] Art Bell:  
 Right. Well, if you will send it to me, I I will show some interest and watch it and and pass it on to other people. East of the Rockies, you're on
 
-[03:06:58] Caller 3 (Boris):  
-The air with Richard C. Hoagland. Hi. Hi.
+[03:06:58] Art Bell:  
+The air with Richard C. Hoagland. Hi.
 
-[03:07:00] Art Bell:  
+[03:06:59] Caller 4 (Mo):  
+Hi.
+
+[03:07:00] Caller 4 (Mo):  
 This is Mo
 
-[03:07:02] Caller 3 (Boris):  
-From Chicago. Chicago, yes, sir. Sir, I have a question. What's your opinion
+[03:07:02] Caller 4 (Mo):  
+From Chicago.
 
-[03:07:08] Unknown Speaker 38:  
+[03:07:03] Art Bell:  
+Chicago, yes, sir.
+
+[03:07:04] Caller 4 (Mo):  
+Sir, I have a question. What's your opinion
+
+[03:07:08] Caller 4 (Mo):  
 About the upcoming polar shift? Again, when is
 
-[03:07:08] Art Bell:  
-It going to be one? All right, Richard. Does a polar
+It going to be one?
 
-[03:07:10] Caller 3 (Boris):  
-Shift
+[03:07:09] Art Bell:  
+All right, Richard. Does a polar
 
 [03:07:10] Art Bell:  
+Shift
+
 At any point seem part of the model if things continue in a direction that we hope they don't?
 
 [03:07:22] Richard C. Hoagland:  
@@ -2217,71 +2239,77 @@ Well, we know there have been shifts in the past. The problem is the precision o
 [03:07:42] Art Bell:  
 All right. First time caller line. You're on the air with Richard C.
 
-[03:07:46] Caller 4:  
-Hoagland. Hi. Hello. Hello. Hey. Is this? Who is this?
+[03:07:46] Art Bell:  
+Hoagland. Hi.
 
-[03:07:50] Unknown Speaker 39:  
+[03:07:47] Caller 5:  
+Hello. Hello. Hey. Is this? Who is this?
+
+[03:07:50] Unknown Speaker 38:  
 Well,
 
 [03:07:50] Art Bell:  
 Who who are you calling?
 
-[03:07:51] Caller 4:  
+[03:07:51] Caller 5:  
 Oh, I'm calling you. I'm totally shocked that I got through. Okay. Okay. Yeah. The radio's on, so I thought, and I didn't.
 
 [03:07:59] Art Bell:  
 Turn it off.
 
-[03:07:59] Caller 4:  
+[03:07:59] Caller 5:  
 Oh yeah. Okay. I turn it off. Okay. I have something interesting that well might interest you guys. I I'm from Auburn, Washington.
 
 [03:08:08] Art Bell:  
 Yes.
 
-[03:08:08] Caller 4:  
+[03:08:08] Caller 5:  
 Okay. There's a super mall here. That has the Navy store here.
 
-[03:08:18] Unknown Speaker 40:  
+[03:08:18] Unknown Speaker 39:  
 Okay. Okay.
 
-[03:08:21] Caller 4:  
+[03:08:21] Caller 5:  
 Now this is really pissing me off because I can't remember the I think it was a star with a circle around it. There was a thing above the sign that was in the mall.
 
 [03:08:31] Richard C. Hoagland:  
 Can you go and photograph it?
 
-[03:08:32] Caller 4:  
+[03:08:32] Caller 5:  
 Absolutely.
 
 [03:08:34] Richard C. Hoagland:  
 Send me the picture.
 
-[03:08:35] Caller 4:  
+[03:08:35] Caller 5:  
 Oh yeah, but I wait. I have a. I have. After I have to tell you because it it's very very interesting. I walked in there and because I heard what you said about it before. We tried to call that number, you know, and it said that there weren't any stores in our area. So because we were in Bellingham then. Right. We were in Bellingham because we were staying up with some friends. We heard your program. We just called it and instantly said blah blah. You know, there's no stores in this area. But So I went to the mall the other day. I walked in there, and there was a woman with She looked like she had headphones on, and plus she had like a hip pack on, like black stuff. I don't know. Like it looked like maybe there was a battery holder and stuff for her headpiece or something. But she was like decked head, just weird. And she never looked up at me or anything. But I asked her. She was like really rude, you know. And I thought that's really strange that she would be standing right in the doorway because, you know, if you know anything about like selling stuff, you know that that kind of a look would scare people away.
 
 [03:09:36] Richard C. Hoagland:  
 Exactly.
 
-[03:09:37] Caller 4:  
+[03:09:37] Caller 5:  
 You know what I'm talking about? Yeah. You know, and so it was just weird because I went in. She never looked up at me once, not even once. No eye contact. But I, I just decided to leave. But I, I said, well, can you tell me where the nearest bathroom is? Because I'm four months along, pregnant, you know, first I had to go to the bathroom at the wrong time. But she goes, yes. She goes, the closest one is right outside the doorway, down the hall, and to the right. So before, which is stupid, what I did is I did exactly what she said. But I went down this hallway in the mall, thinking you know it's just a hallway in the mall, never looking up to see what the hallway sign said above where I was going, right? I went down this hallway. I swear to you, this is a hundred percent true story. I have no reason to lie. I went down this hallway, which had cameras, you know, like cameras when you see in the malls, in the hallways. But then I took a left because then it did say down there that there was a bathroom, and I saw two huge rooms with cast iron like steel doors, and they said that there was there showers, shower rooms which I don't know why they have in the mall, but I'm just trying to everything I saw down there. Then I saw someone opening a door. I was a man dressed like she was, but it was a man. I mean he had this head set on too.
 
-[03:10:52] Unknown Speaker 40:  
+[03:10:52] Unknown Speaker 39:  
 Mm-hmm.
 
-[03:10:53] Caller 4:  
+[03:10:53] Caller 5:  
 And there was a whole bunch of men in there. I didn't see any women. I don't know what that has to do with it, but I did saw a bunch of men. They were all wearing this kind of headset like her.
 
 [03:11:02] Richard C. Hoagland:  
 What were they doing?
 
-[03:11:04] Caller 4:  
+[03:11:04] Caller 5:  
 I have no idea. I can only tell you that I saw one. Are you not? Hello.
 
 [03:11:09] Richard C. Hoagland:  
 Were they sitting at desks or
 
-[03:11:10] Caller 4:  
-Consoles? No, no, walking. They're walking, and I couldn't see. See, I only got in here because I'm walking towards the bathroom. So one of them walks into this room. He opens the door, so I just see a crack. So no, I was no one showed me in or anything. But I thought it was really strange, and I thought it was strange that there were shower rooms and there was hundreds of rooms down there that weren't they didn't like they did they weren't entrances. You know, like I've worked in a mall before, and I've worked like you walk out of the back of the office and it'll say you know enter this exit or whatever to go back into your own little store. You know, and they they weren't marked like the stores.
+[03:11:10] Richard C. Hoagland:  
+Consoles?
+
+[03:11:11] Caller 5:  
+No, no, walking. They're walking, and I couldn't see. See, I only got in here because I'm walking towards the bathroom. So one of them walks into this room. He opens the door, so I just see a crack. So no, I was no one showed me in or anything. But I thought it was really strange, and I thought it was strange that there were shower rooms and there was hundreds of rooms down there that weren't they didn't like they did they weren't entrances. You know, like I've worked in a mall before, and I've worked like you walk out of the back of the office and it'll say you know enter this exit or whatever to go back into your own little store. You know, and they they weren't marked like the stores.
 
 [03:11:52] Art Bell:  
 Well, there you go, Richard.
@@ -2292,28 +2320,41 @@ Let's just keep asking questions. It
 [03:11:58] Art Bell:  
 Is the strangest, something
 
-[03:12:00] Unknown Speaker 40:  
-Most unusual story. We might have time for one more. Wild Guard Line, you're on the air with Richard Hover. Hi. Good morning, General. This is Dan from Gardena, California. Yes, Dan. Yes, sir. Richard. that
+[03:12:00] Art Bell:  
+Most unusual story. We might have time for one more. Wild Guard Line, you're on the air with Richard Hover. Hi.
 
-[03:12:20] Art Bell:  
-Another researcher is looking into, named Jose Escamilla. No, I
+[03:12:10] Caller 6 (Dan):  
+Good morning, General. This is Dan from Gardena, California.
+
+[03:12:15] Art Bell:  
+Yes, Dan.
+
+[03:12:16] Caller 6 (Dan):  
+Yes, sir. Richard. that
+
+[03:12:20] Caller 6 (Dan):  
+Another researcher is looking into, named Jose Escamilla.
+
+[03:12:33] Richard C. Hoagland:  
+No, I
 
 [03:12:35] Richard C. Hoagland:  
-Don't. All
+Don't.
 
 [03:12:35] Art Bell:  
+All
+
 Right, east of the Rockies, you're on the air with Richard C. Hoagland.
 
-[03:12:39] Caller 5 (Rich):  
+[03:12:39] Caller 7 (Rich):  
 Hello. Yeah, this is Rich calling from South Carolina. A-10 plane. Is it possible that might be different kind of bombs than than what they're telling us? Would
 
 [03:12:53] Art Bell:  
 Be on that airplane, not 500 pound bombs, but something more dire, Richard.
 
-[03:13:00] Caller 5 (Rich):  
+[03:13:00] Richard C. Hoagland:  
 Well, I mean, you can
 
-[03:13:00] Richard C. Hoagland:  
 Pack a tactical nuke in in anything.
 
 [03:13:03] Art Bell:  
