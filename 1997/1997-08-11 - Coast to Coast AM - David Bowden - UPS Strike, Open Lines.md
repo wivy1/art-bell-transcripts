@@ -77,7 +77,7 @@ Well, basically, we feel there should be a vote. Like I'm not talking UPSY. I'm 
 I understand.
 
 [00:23:40] Caller 1:  
-Here through the line is we. All we want is just for our members, our teamsters that work for UPS, have a chance to vote on contract. And some of the teamsters that've spoken with me that I still maintain contact with, they would like the opportunity to vote. But for example, in the state that we're from, the teamsters have threatened their members that if they cross a picket line, they will be fined five thousand dollars, and also the union card will be taken away. And UPS has been called a closed union shop.
+Here through the line is we. All we want is just for our members, our teamsters that work for UPS, have a chance to vote on contract. And some of the teamsters that've spoken with me that I still maintain contact with, they would like the opportunity to vote. But for example, in the state that we're from, the teamsters have threatened their members that if they cross a picket line, they will be fined $5,000, and also the union card will be taken away. And UPS has been called a closed union shop.
 
 [00:24:08] Art Bell:  
 Boy, are you on the road yourself? Some management personnel. You are. Of course, there was a tragedy. I'm sure you know about it already. Back in Nashville.
@@ -317,7 +317,7 @@ Yes, with well, they say that the union will still be involved, but then I don't
 Mm-hmm. What is the company pension program like say for you, what does it mean to you?
 
 [00:37:32] Caller 3:  
-Well, actually, as a part timer, I can retire. There is a formula that does have to be met underneath the Teamsters, and I can retire at age fifty two with about a twelve hundred dollar benefit
+Well, actually, as a part timer, I can retire. There is a formula that does have to be met underneath the Teamsters, and I can retire at age fifty two with about a $1,200 benefit
 
 [00:37:48] Art Bell:  
 Per month.
@@ -335,7 +335,7 @@ Yes, and listening to your program, that your previous caller did state about th
 How long do you think that UPS effectively can hold out? I could ask you about your own personal situation. How long you can hold out? But how long do you think UPS can hold out? I'm beginning to get word that millions and millions of dollars per day are going down the drain, and eventually UPS itself is going to be in trouble, and then there's not going to be much left for anybody.
 
 [00:38:31] Caller 3:  
-Well, I think the company can hold out a long time. I think the company has a lot of money. We grossed, if this is correct, and I'm not quite sure, but we grossed approximately 24 billion dollars last year, and our net profit after everything is paid was approximately 1.2 billion.
+Well, I think the company can hold out a long time. I think the company has a lot of money. We grossed, if this is correct, and I'm not quite sure, but we grossed approximately $24 billion last year, and our net profit after everything is paid was approximately 1.2 billion.
 
 [00:38:54] Art Bell:  
 I think that's right. I think you're about right.
@@ -380,13 +380,13 @@ Hey, I'm a UPS employee with a year, and I wanted to make something really clear
 In what way?
 
 [00:41:44] Caller 4:  
-UPS workers do not make eleven dollars an hour. That's not true. They start at eight, and you get fifty cents raises every year, and you would have to work for six years to be making eleven bucks an hour. I don't know where that statistic came from. It's not true.
+UPS workers do not make $11 an hour. That's not true. They start at eight, and you get 50¢ raises every year, and you would have to work for six years to be making eleven bucks an hour. I don't know where that statistic came from. It's not true.
 
 [00:41:57] Art Bell:  
 I suppose it would depend on the job.
 
 [00:42:00] Caller 4:  
-It starts at eight or nine dollars if you're a sorter. But
+It starts at $8 or $9 if you're a sorter. But
 
 [00:42:04] Art Bell:  
 What about the drivers?
@@ -563,10 +563,10 @@ You do too, huh?
 Yes, sir.
 
 [00:47:21] Art Bell:  
-All right. You're on the air with another employee. Okay. Why do you guys support the strike? Is it true? Is it eight dollars and fifty cents an hour? I mean, I'm hearing all kinds of, you know, salaries be being bandied about. Do people start at eight and a half bucks?
+All right. You're on the air with another employee. Okay. Why do you guys support the strike? Is it true? Is it $8.50 an hour? I mean, I'm hearing all kinds of, you know, salaries be being bandied about. Do people start at eight and a half bucks?
 
 [00:47:36] Caller 6:  
-They start at eight dollars an hour.
+They start at $8 an hour.
 
 [00:47:38] Art Bell:  
 Eight bucks an hour.
@@ -584,7 +584,7 @@ And that is on part timers that if this contract passes, they'll still be they'l
 That is correct.
 
 [00:48:22] Caller 6:  
-And also on the pension part of it. Yes, sir. That if say you got 25 years and you go out and you're drawing $2,500, that's just an estimate. And when you start drawing your Social Security, and so you're drawing a thousand dollars in your Social Security, right? Then that is subtracted from your benefits, so you're actually only going to get fifteen hundred dollars after your social security kicks in.
+And also on the pension part of it. Yes, sir. That if say you got 25 years and you go out and you're drawing $2,500, that's just an estimate. And when you start drawing your Social Security, and so you're drawing $1,000 in your Social Security, right? Then that is subtracted from your benefits, so you're actually only going to get $1,500 after your social security kicks in.
 
 [00:48:51] Art Bell:  
 And that's as the contract stands now.
@@ -656,7 +656,7 @@ All right. So the advice you would both give your union is go ahead and let ther
 Correct.
 
 [00:52:33] Caller 6:  
-Also, let me point out one thing on this new contract, and that is that UPS, in sort of a roundabout way, on a part timer they're offering them a dollar an hour raise plus a fifteen hundred dollar bonus. Okay. And when you're a part timer and you're going to school, fifteen hundred dollars is a lot of money. You bet. So if you know it's I'm not saying this is what they're doing, but it's almost like buying a vote. You know, if you think about it. I mean, in sort of a roundabout way, it is. But I still think it would be defeated if it was put out for a vote. Well, rather it be that way than let Bill Clinton.
+Also, let me point out one thing on this new contract, and that is that UPS, in sort of a roundabout way, on a part timer they're offering them a dollar an hour raise plus a $1,500 bonus. Okay. And when you're a part timer and you're going to school, $1,500 is a lot of money. You bet. So if you know it's I'm not saying this is what they're doing, but it's almost like buying a vote. You know, if you think about it. I mean, in sort of a roundabout way, it is. But I still think it would be defeated if it was put out for a vote. Well, rather it be that way than let Bill Clinton.
 
 [00:53:09] Art Bell:  
 I would think that the longer time goes by.
@@ -716,7 +716,7 @@ Oh, probably another week. A week. Right. I'm going to school, and I mean, I can
 What are you asking? What are your questions?
 
 [00:55:43] Caller 7:  
-Well, I'm trying to get updates. I ask for like numbers, you know, numbers I can call. They say, "Oh, well, I don't know right now." And I pay twenty three dollars a month for union dues, and it's ridiculous that they can't give me just accurate information or straight information. And it's just getting ridiculous.
+Well, I'm trying to get updates. I ask for like numbers, you know, numbers I can call. They say, "Oh, well, I don't know right now." And I pay $23 a month for union dues, and it's ridiculous that they can't give me just accurate information or straight information. And it's just getting ridiculous.
 
 [00:56:01] Art Bell:  
 If you see UPS beginning to hire people, non union people, to come in and do the work, what would you do?
@@ -833,7 +833,7 @@ Yeah.
 Which begins? What is the beginning scale? Is it? Are these colors we've had correct? About eight dollars and some odd.
 
 [01:01:45] Caller 8 (Byron P. Moore):  
-It depends on which area you're in. In my region, it's eight dollars. Some regions, I heard, it was nine dollars.
+It depends on which area you're in. In my region, it's $8. Some regions, I heard, it was $9.
 
 [01:01:55] Art Bell:  
 And with about a fifty cent per year raise.
@@ -1469,7 +1469,7 @@ Okay. Let me go on here. Okay. I was. I've been given a shift to work down at th
 David, you want to comment on that?
 
 [01:42:33] David Bowden:  
-Well, I don't. You know, the issue of he talked about several different things, and you know, I have a tendency to drift. I've been up so long, but I hear a lot of frustration in his voice, and you know, I of course I've been getting it all day long out on the line. But the issue on the pension plan, my main problem with it, as well as the negotiators, is that, for example, when Eastern Airline they maintained the employees' pension program, and so when they started coming on hard times, they used that money to float the airplanes a while longer. Yep. And what happened at the point that they went bankrupt, the employees ended up with nothing. And so, under the Teamsters pension plan under Central States is what that gentleman in Texas falls under. That's administered by it's either five or six union representatives and five or six company, or it may be four, but it's an equal number, and it's also governed and overseen by ERISA, which is a federal agency, and keeps it in line and keeps it from doing things that it shouldn't be doing. Now, what the company's proposal is, they would be not controlled by ERISA, and they would be able to take that money. They had a program with UPS. They started back in oh years ago. It was called the Thrift Plan. It was sort of a profit sharing program that they did, and they had it for many many years, and without anyone's, you know, without coming to the membership or to the employees, the company took it on themselves to stop that program. And that's an example of what could happen with the pension. The gentleman, if he would read the proposals that the company is given on the pension issue, he needs to read the fine print in it because the fine print says that well, number one, once you reach your social security age where you start drawing social security, they're going to deduct that from the payment that they would give you. Say if they're offering three thousand for thirty and out, or thirty five hundred, or whatever it is they're offering, at the point that you start drawing Social Security, you would deduct your Social Security from that amount, and you would get that much less on your pension. It also says that these benefits will be maintained at no less than what is in effect of May 1997. I believe that's what it says. So, on a for example, a 25 and out right now under Central States is only $1,500 a month. So the company at any time could cut the benefit down to $1,500 a month. Let me also say that the pension issue with Central States has been resolved in that Central States trustees have agreed to a higher benefit that matches what UPS has already. Has already put on the table. So why is the company continuing to drag this? You know, like Ron Carey said, it's not a red herring. It's a dead you know it's a dead sardine that they're dragging around the room. The issue's resolved. The money's been negotiated. The trustees have agreed to the benefit, but the company wants their hands on this money. And let me just say this, all listeners, UPS is one of eleven companies in the whole country. There's only eleven of them, and they're one of them. They're AAA rated, and they just went out and negotiated a loan about four months ago for three billion dollars to invest into their air operation. Now, if UPS were sitting on all this pension money right now, and with this strike going on, where would your money go? Would it go to pay the interest on that note? Would it go to pay the principal on that note? Where would that money go? Who would control it? You wouldn't be, because you'd be out on the picket line. So we're not going to let the company have that money to use as a stick, you know, to beat the employees over the head with every time they want something better in their contract. Also, in regards to your fifty-five dollars a week, brother, all I can tell you is that you know you're gonna at some point you got to fight for something. It hurts. I know you're hurting for your money, and it irritates you that you're having to walk strike lines. I'm telling you that most people in it that have had their ear to the ground on this thing, and the employees I've been telling all my employees save your money, prepare to go one day longer than they can go. And I don't believe the company is going to be able to maintain it. They need to get real and get back to the table.
+Well, I don't. You know, the issue of he talked about several different things, and you know, I have a tendency to drift. I've been up so long, but I hear a lot of frustration in his voice, and you know, I of course I've been getting it all day long out on the line. But the issue on the pension plan, my main problem with it, as well as the negotiators, is that, for example, when Eastern Airline they maintained the employees' pension program, and so when they started coming on hard times, they used that money to float the airplanes a while longer. Yep. And what happened at the point that they went bankrupt, the employees ended up with nothing. And so, under the Teamsters pension plan under Central States is what that gentleman in Texas falls under. That's administered by it's either five or six union representatives and five or six company, or it may be four, but it's an equal number, and it's also governed and overseen by ERISA, which is a federal agency, and keeps it in line and keeps it from doing things that it shouldn't be doing. Now, what the company's proposal is, they would be not controlled by ERISA, and they would be able to take that money. They had a program with UPS. They started back in oh years ago. It was called the Thrift Plan. It was sort of a profit sharing program that they did, and they had it for many many years, and without anyone's, you know, without coming to the membership or to the employees, the company took it on themselves to stop that program. And that's an example of what could happen with the pension. The gentleman, if he would read the proposals that the company is given on the pension issue, he needs to read the fine print in it because the fine print says that well, number one, once you reach your social security age where you start drawing social security, they're going to deduct that from the payment that they would give you. Say if they're offering three thousand for thirty and out, or thirty five hundred, or whatever it is they're offering, at the point that you start drawing Social Security, you would deduct your Social Security from that amount, and you would get that much less on your pension. It also says that these benefits will be maintained at no less than what is in effect of May 1997. I believe that's what it says. So, on a for example, a 25 and out right now under Central States is only $1,500 a month. So the company at any time could cut the benefit down to $1,500 a month. Let me also say that the pension issue with Central States has been resolved in that Central States trustees have agreed to a higher benefit that matches what UPS has already. Has already put on the table. So why is the company continuing to drag this? You know, like Ron Carey said, it's not a red herring. It's a dead you know it's a dead sardine that they're dragging around the room. The issue's resolved. The money's been negotiated. The trustees have agreed to the benefit, but the company wants their hands on this money. And let me just say this, all listeners, UPS is one of eleven companies in the whole country. There's only eleven of them, and they're one of them. They're AAA rated, and they just went out and negotiated a loan about four months ago for $3 billion to invest into their air operation. Now, if UPS were sitting on all this pension money right now, and with this strike going on, where would your money go? Would it go to pay the interest on that note? Would it go to pay the principal on that note? Where would that money go? Who would control it? You wouldn't be, because you'd be out on the picket line. So we're not going to let the company have that money to use as a stick, you know, to beat the employees over the head with every time they want something better in their contract. Also, in regards to your $55 a week, brother, all I can tell you is that you know you're gonna at some point you got to fight for something. It hurts. I know you're hurting for your money, and it irritates you that you're having to walk strike lines. I'm telling you that most people in it that have had their ear to the ground on this thing, and the employees I've been telling all my employees save your money, prepare to go one day longer than they can go. And I don't believe the company is going to be able to maintain it. They need to get real and get back to the table.
 
 [01:47:35] Art Bell:  
 They are hemorrhaging. Does all that make sense to you, caller?
