@@ -2557,7 +2557,7 @@ All right, hold it right there, Richard. When we come back, we are going to make
 [03:09:00] Art Bell:  
 The high deserts, you're listening to the independent CBC Radio Network. A little new bumper music for you.
 
-[03:09:47] Network Announcer:  
+[03:09:47] Unknown Speaker 9:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:09:56] Art Bell:  

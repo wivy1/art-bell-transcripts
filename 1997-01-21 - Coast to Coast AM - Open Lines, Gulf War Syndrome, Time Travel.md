@@ -1469,7 +1469,7 @@ Right. Well, this is the kind of you're not sure because it doesn't fit into you
 [00:56:48] Art Bell:  
 No, you see, that's that's where I differ, and I don't understand what what occurred with Courtney Brown. The remote viewing aspect of it totally aside, there's a great deal of physical evidence. There's a fraudulent picture, and there's a refusal on his part to examine or to allow any physical evidence that he now still claims to have to be examined. Well, that there's nothing hard to understand about that for me. Not any of it. I'm Art Bell, and this is CBC.
 
-[00:57:27] Network Announcer:  
+[00:57:27] Unknown Speaker 2:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [00:57:37] Art Bell:  
@@ -2426,7 +2426,7 @@ You too. Bye bye.
 [01:39:54] Art Bell:  
 See you later. That that was that was the big retort. It's nice down here. Yeah, well, it it may be nice down there, but you people are all going to fall into the ocean. And though we be cold up here, we'll laugh when it happens to you. That is when the sun is out. It's supposed to rain here in the desert tomorrow, so it's been pretty weird here too. The definite there's a definite change in the weather. No question about it. It is becoming more severe in every way. From the high desert, I'm Art Bell, and this is the American CBC Radio Network.
 
-[01:40:40] Network Announcer:  
+[01:40:40] Unknown Speaker 7:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:41:12] Ross Mitchell:  

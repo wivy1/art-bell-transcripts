@@ -286,7 +286,7 @@ Yeah. I was thinking if you knew anybody that would trade like the meteor for li
 [00:19:23] Art Bell:  
 You want a Tickle Me Elmo? Yeah, that seems like that seems like a very cheap trade to me, sir. You're selling out cheap. I mean, NASA says if we find the big green meteorite, you could find thousand dollars, and you could you could tickle yourself to death for five grand. So, I don't know. You decide. Tickle me, old dog. From the high desert, this is CBC.
 
-[00:19:57] Network Announcer:  
+[00:19:57] Unknown Speaker 2:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [00:20:14] Ross Mitchell:  
@@ -1265,7 +1265,7 @@ Yes, but the organization that that pulled the stats
 [01:00:00] Art Bell:  
 Yeah. Okay. I've already got you. I've got a a question for you, sir. Sure. Yes. And I'll let you consider it during the break if you can hold on. And that is, not so much arguing about the increase in drug use, but the why of it. Why people are driven today more than ever to use drugs. Think about that. We'll be right back to you. This is CBC.
 
-[01:00:32] Network Announcer:  
+[01:00:32] Unknown Speaker 6:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:00:44] Art Bell:  
@@ -2038,7 +2038,7 @@ Order.
 [01:44:47] Art Bell:  
 Yes, I'm going to be part of the ruling class. Thank you. Oh my God. We'll be right back. This is C B C.
 
-[01:45:05] Network Announcer:  
+[01:45:05] Unknown Speaker 13:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:45:16] Ross Mitchell:  
@@ -4726,7 +4726,7 @@ But I've seen a drawing of it, and it looks sort of like the down you'd see on a
 [03:08:34] Art Bell:  
 Interesting. All right. Well, listen. I got a break at the bottom of the hour. Thank you very much. Take care. Just for everybody in Ohio. You people be careful out there. It's dangerous. Came
 
-[03:09:27] Network Announcer:  
+[03:09:27] Unknown Speaker 32:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:10:08] Ross Mitchell:  

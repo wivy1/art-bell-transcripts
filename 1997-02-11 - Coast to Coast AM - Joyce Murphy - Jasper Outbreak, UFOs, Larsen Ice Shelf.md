@@ -1080,7 +1080,7 @@ And we saw a what we thought was a meteor heading north to south, and it seemed 
 [01:01:12] Art Bell:  
 All right, well that's kind of a kind of a long shot, but look, I I appreciate the report, sir. And Joyce, hold on. We'll be right back. We're going to discuss a little more about some of the UFO work that that Joyce does in conjunction with Beyond Boundaries. This is CBC.
 
-[01:01:42] Network Announcer:  
+[01:01:42] Unknown Speaker 2:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:01:53] Art Bell:  
@@ -1826,7 +1826,7 @@ Okay, great. So I'll stay tuned.
 [01:42:15] Art Bell:  
 All right, stay tuned. All right. Well, I've learned not to scoff at that which I hear of this sort. People in Arizona, what do you know about this? Is there any truth to it? Should we expect to see these people, this crew, this disappeared crew, drop from the skies like a mid fifties automobile? Maybe a decade from now. What's going on out there? Anyway, anybody in Arizona know what this man was talking about? I've certainly heard of some sabotage being committed against rail lines and trains, but nothing about entire crews disappearing. What is going on out there? From the high desert, right in the middle of high weirdness, this is CBC.
 
-[01:43:15] Network Announcer:  
+[01:43:15] Unknown Speaker 5:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:44:03] Ross Mitchell:  

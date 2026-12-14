@@ -178,7 +178,7 @@ Bruce was doing many years ago was studying all different facets of rotation, ma
 [00:11:58] Art Bell:  
 All right, we're at the bottom of the hour, so we'll get to the results of that experiment in just a moment. From New York City, in the middle of the night, it is Richard C. Hoagland. This is CBC.
 
-[00:12:18] Network Announcer:  
+[00:12:18] Unknown Speaker 1:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [00:12:45] Unknown Speaker 2:  

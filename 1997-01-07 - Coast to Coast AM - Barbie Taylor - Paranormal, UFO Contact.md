@@ -178,7 +178,7 @@ Right. It was a question that might be something like, " Have you ever felt ther
 [00:18:45] Art Bell:  
 Doctor. Doctor, stand by. We'll be back to you. We're at the bottom of the hour. Doctor Barbie Taylor is my guest, and she will be back in a moment from Las Vegas. We're going to cover a lot of very interesting territory tonight. Stay right where you are.
 
-[00:19:08] Network Announcer:  
+[00:19:08] Unknown Speaker 1:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [00:20:41] Art Bell:  

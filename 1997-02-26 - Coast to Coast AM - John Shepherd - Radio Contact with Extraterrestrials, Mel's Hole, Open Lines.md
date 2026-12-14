@@ -166,7 +166,7 @@ Yes, it did. It got it got me started down this path of exploring and trying in 
 [00:19:42] Art Bell:  
 All right, hold that thought. We'll be right back to you, and we'll find out what that compulsion led to. And if you want to see what that compulsion led to, and believe me, it's something to see. It's on my website now. If you've got a computer, `www.artbell.com`, go look at the Strat photographs. If you don't have a computer, it'll be an inside an upcoming newsletter. Be right back.
 
-[00:20:15] Network Announcer:  
+[00:20:15] Unknown Speaker 1:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [00:20:23] Ross Mitchell:  
@@ -2483,7 +2483,7 @@ Yeah.
 [03:05:54] Art Bell:  
 All right, I'm going to break here. This man is actually perhaps onto something. I've never heard about this, but it sounds logical. This is CBC.
 
-[03:06:12] Network Announcer:  
+[03:06:12] Unknown Speaker 1:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:06:44] Ross Mitchell:  

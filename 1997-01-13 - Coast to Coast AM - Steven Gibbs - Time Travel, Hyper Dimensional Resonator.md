@@ -1020,7 +1020,7 @@ Probably not, because I know right there that the guy probably wouldn't get resu
 [00:51:29] Art Bell:  
 All right, hold it right there. We'll be right back to you. Steve Gibbs is my guest. Stay right there.
 
-[00:51:45] Network Announcer:  
+[00:51:45] Unknown Speaker 6:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [00:51:52] Art Bell:  
