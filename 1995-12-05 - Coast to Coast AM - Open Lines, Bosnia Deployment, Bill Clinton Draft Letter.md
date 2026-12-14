@@ -93,7 +93,7 @@ Yes. Oh well,
 [00:30:43] Caller 2:  
 I wonder what lodge it belongs to.
 
-[00:30:45] Unknown Speaker 4:  
+[00:30:45] Unknown Speaker 1:  
 Belongs to.
 
 [00:30:46] Art Bell:  
@@ -186,7 +186,7 @@ Y'all,
 [00:33:21] Caller 3 (Alan):  
 And if you believe in something hard enough, be it religion, be it your lucky coin,
 
-[00:33:26] Unknown Speaker 5:  
+[00:33:26] Unknown Speaker 2:  
 Huh,
 
 [00:33:27] Caller 3 (Alan):  
@@ -207,7 +207,7 @@ Yeah.
 [00:33:45] Art Bell:  
 Well, I appreciate your call, thank you. And I, I wouldn't jump on your belief. I know a lot of people are going to out there.
 
-[00:33:57] Unknown Speaker 6:  
+[00:33:57] Unknown Speaker 3:  
 Lucky coins, rabbits' feets, black cats-it's all a bunch of devil stuff, Art.
 
 [00:34:07] Art Bell:  
@@ -420,7 +420,7 @@ Why?
 [00:40:19] Caller 6 (Jason):  
 Because they felt later on, don't like the military or any government agency or police department would be able to get access to it.
 
-[00:40:27] Unknown Speaker 11:  
+[00:40:27] Unknown Speaker 4:  
 Huh.
 
 [00:40:28] Caller 6 (Jason):  
@@ -456,7 +456,7 @@ Okay, well, so when you're ordered to give blood, you give it, or else you follo
 [00:41:41] Ross Mitchell:  
 You're listening to Art Bell, Somewhere in Time tonight, featuring a replay of Coast to Coast AM from December 5th, 1995. Tonight, tonight, we're gonna make it happen.
 
-[00:41:59] Unknown Speaker 12:  
+[00:41:59] Unknown Speaker 5:  
 We'll put all other things aside in this time.
 
 [00:43:01] Ross Mitchell:  
@@ -522,7 +522,7 @@ I mean, in his book, he said he kind of respected the man for how much he can re
 [00:51:18] Art Bell:  
 I have, well, I don't. He can say whatever he wants. I mean, I guess Colin Powell would have his opinion, and I would have mine. Mr. Clinton is the consummate politician. He is the best campaigner I've ever seen, and that's about as far as I can go in finding any praise.
 
-[00:51:35] Unknown Speaker 15:  
+[00:51:35] Unknown Speaker 6:  
 Yeah,
 
 [00:51:35] Caller 8:  
@@ -713,7 +713,7 @@ It does. It certainly does.
 [00:58:37] Art Bell:  
 I hope it just doesn't absorb your attention so much that you miss something.
 
-[00:58:41] Unknown Speaker 17:  
+[00:58:41] Unknown Speaker 7:  
 Well,
 
 [00:58:41] Caller 10 (Andy):  
@@ -740,7 +740,7 @@ Oh, it's yeah. I think if you came back through here, you'd be surprised. It's g
 [00:59:38] Art Bell:  
 Well, I can. I can. Let me tell you, I can remember Salt Lake then downtown, the city had, like most cities, skyscrapers.
 
-[00:59:46] Unknown Speaker 18:  
+[00:59:46] Unknown Speaker 8:  
 Mm-hmm.
 
 [00:59:47] Art Bell:  
@@ -767,7 +767,7 @@ Oh yeah, yeah. You never know what you're going to get, do you? It's kind of lik
 [01:00:27] Art Bell:  
 Ah yes, it is. As you know, if you've listened, I was a dispatcher nine one one for Monterey County for a year.
 
-[01:00:34] Unknown Speaker 19:  
+[01:00:34] Unknown Speaker 9:  
 Mm
 
 [01:00:35] Art Bell:  
@@ -833,7 +833,7 @@ Art Bell, Somewhere in Time, on Premiere Radio Networks. Tonight, an encore pres
 [01:04:07] Art Bell:  
 It is live overnight talk radio because this radio station cares enough about you to have live talk radio on 241 affiliates now, nationwide. Boy, it's getting so big. Ah, here's a really nice fact from a ham. Hi Art, just wanted to let you know you ought to feel guilty. I've got a Kenwood TS50 and a blah blah blah antenna system in my blazer, and now all I use it for, on my one-hour drive home from work at night, two in the morning, is listening to you on AM 760 WJR in Detroit. Two thousand dollars worth of radio gear to listen to the AM broadcast band. I used to work DX all the way home. Thanks, Bernie, Flint, Michigan.
 
-[01:05:06] Unknown Speaker 20:  
+[01:05:06] Unknown Speaker 10:  
 Well,
 
 [01:05:08] Art Bell:  
@@ -1234,7 +1234,7 @@ Right, we found him. That's Bill Clinton, and we have elevated him to the highes
 [01:34:51] Caller 18:  
 He spent so much time composing that letter, so much thought into that.
 
-[01:34:56] Unknown Speaker 22:  
+[01:34:56] Unknown Speaker 11:  
 Oh
 
 [01:34:56] Art Bell:  
@@ -1243,7 +1243,7 @@ Yes.
 [01:34:57] Caller 18:  
 And my goodness, he must have really had a lot. I mean, this was not a casual thing to him, even back then.
 
-[01:35:08] Unknown Speaker 23:  
+[01:35:08] Unknown Speaker 12:  
 Right.
 
 [01:35:08] Caller 18:  
@@ -1435,7 +1435,7 @@ Two hundred two hundred and forty one.
 [01:42:02] Caller 21 (Chris):  
 Two hundred and forty one. Okay.
 
-[01:42:03] Unknown Speaker 30:  
+[01:42:03] Unknown Speaker 13:  
 What
 
 [01:42:03] Art Bell:  
@@ -1537,7 +1537,7 @@ Well, thank you.
 [01:46:46] Caller 23:  
 Being in Japan, I think you know what that means.
 
-[01:46:48] Unknown Speaker 36:  
+[01:46:48] Unknown Speaker 14:  
 Well,
 
 [01:46:48] Art Bell:  
@@ -1586,10 +1586,10 @@ Usually, I live out in the you know woods in the camps and you know at the camps
 You haven't seen Bigfoot, have you?
 
 [01:48:45] Caller 23:  
-No, actually, you know, we've been looking for him. Though, keep
+No, actually, you know, we've been looking for him, though.
 
-[01:48:48] Art Bell:  
-Your eye out. Anyway,
+[01:48:47] Art Bell:  
+Keep your eye out. Anyway,
 
 [01:48:49] Caller 23:  
 Yeah, but you know, we've been talking about you know the way things go. I've turned a lot of people on. Every intellectual I know, different you know levels of society and stuff, all onto you know your show.
@@ -1869,7 +1869,7 @@ Seeing your face play on the big screen?
 [01:58:17] Art Bell:  
 No.
 
-[01:58:18] Unknown Speaker 39:  
+[01:58:18] Unknown Speaker 15:  
 No.
 
 [01:58:18] Caller 25 (John):  
@@ -1965,7 +1965,7 @@ Yeah, that's right.
 [02:01:06] Caller 26 (Mike):  
 Okay, that would depend on the weight of the truck, Mike. The maximum weight you can be is eighty thousand pounds.
 
-[02:01:09] Unknown Speaker 40:  
+[02:01:09] Unknown Speaker 16:  
 All
 
 [02:01:09] Art Bell:  
@@ -2088,13 +2088,13 @@ You're listening to Art Bell, Somewhere in Time on Premiere Radio Networks tonig
 [02:06:21] Art Bell:  
 There's a full moon out there, big old full moon out there. Now I don't know technically if it's full, but when I go out and look at it, sure does look full to me. Somebody actually might call me. Let me know. Is it technically full tonight? It sure sounds like it.
 
-[02:06:37] Unknown Speaker 45:  
+[02:06:37] Unknown Speaker 17:  
 [unclear] Tell me how you want
 
 [02:06:40] Art Bell:  
 I've got a couple of faxes here you've got to hear. But first, I had to get my blood going. These are the gals that do it.
 
-[02:06:50] Unknown Speaker 45:  
+[02:06:50] Unknown Speaker 17:  
 Hold me. Give you all that you need. Wrap your love around me. So excited, I can feel you getting hotter. Oh baby, I'll take you down. I'll take you down where no one's ever gone before.
 
 [02:07:12] Art Bell:  
@@ -2118,7 +2118,7 @@ Did somebody yet call in about the article in Reno Gazette Journal yesterday?
 [02:08:58] Art Bell:  
 No.
 
-[02:08:59] Unknown Speaker 48:  
+[02:08:59] Unknown Speaker 18:  
 Well,
 
 [02:09:00] Caller 28:  
@@ -2175,7 +2175,7 @@ Considering our present moral code, all of the moral handwringing and hypocrisy,
 [02:12:38] Art Bell:  
 No, I'm referring to it's not the government's job to be into death any more than it is into a lot of the rest of our personal lives. People want to do themselves in. There's a multitude ways to do that. You don't need the government help.
 
-[02:12:51] Unknown Speaker 49:  
+[02:12:51] Unknown Speaker 19:  
 Well,
 
 [02:12:52] Caller 29:  
@@ -2202,7 +2202,7 @@ I remember that one scene in there where it was so such a streamlined operation,
 [02:13:21] Art Bell:  
 So you think you think the government could make the death trains run on time?
 
-[02:13:26] Unknown Speaker 50:  
+[02:13:26] Unknown Speaker 20:  
 It's
 
 [02:13:26] Caller 29:  
@@ -2220,7 +2220,7 @@ Yeah, but don't you really want to stick around long enough to see how it all co
 [02:13:58] Caller 29:  
 I won't profess to have seen it all-not by any means-but in 5.2 decades of existence, I dare say I've seen enough.
 
-[02:14:07] Unknown Speaker 51:  
+[02:14:07] Unknown Speaker 21:  
 Well,
 
 [02:14:08] Caller 29:  
@@ -2256,7 +2256,7 @@ Yep, that's what I came up with, Dave. Huh? So I guess it's a bomb.
 [02:15:45] Caller 30 (Dave):  
 I guess.
 
-[02:15:48] Unknown Speaker 52:  
+[02:15:48] Unknown Speaker 22:  
 Sorry,
 
 [02:15:48] Art Bell:  
@@ -2284,7 +2284,31 @@ Thanks, Dave. in other words, in other words, that's animation of the dead. That
 Art, this is James in Oklahoma City. Have you heard about the discovery of the dwarf star, the
 
 [02:17:17] Art Bell:  
-Red sun. Ah, yes, sir. I have. I haven't photographed of it actually. Do you think it has any connection with Hale Bopp or the asteroid belt between? No, that's no, sir, no, sir. That's about eighteen light years out. But don't they all intertwine? You know, like no, they don't weave. Well, I accept as the universe is. They would be too far away. In other words, way, way far away. Yes. Okay. Thank you, Art. You are, sir, in Oklahoma City. Yeah. I don't. I don't believe there is any connection. Except some of the discoveries we're making are incredible. Those photographs of the birth of stars, ooh, those are incredible. Incredible, those photographs are in our next newsletter. Now, in the newsletter following that, it will be the quickening. In the newsletter following that, there will be a big story and photographs of nanotechnology. Just some of the few things that we're doing right now. On the first-time caller line, you're on the air.
+Red sun. Ah, yes, sir. I have. I haven't photographed of it actually.
+
+[02:17:24] Caller 31 (James):  
+Do you think it has any connection with Hale Bopp or the asteroid belt between?
+
+[02:17:31] Art Bell:  
+No, that's no, sir, no, sir. That's about eighteen light years out.
+
+[02:17:37] Caller 31 (James):  
+But don't they all intertwine? You know, like
+
+[02:17:41] Art Bell:  
+No, they don't weave. Well, I accept as the universe is. They would be too far away. In other words, way, way far away.
+
+[02:17:52] Caller 31 (James):  
+Yes. Okay. Thank you, Art.
+
+[02:17:54] Art Bell:  
+You are, sir, in Oklahoma City.
+
+[02:17:57] Caller 31 (James):  
+Yeah.
+
+[02:17:58] Art Bell:  
+I don't. I don't believe there is any connection. Except some of the discoveries we're making are incredible. Those photographs of the birth of stars, ooh, those are incredible. Incredible, those photographs are in our next newsletter. Now, in the newsletter following that, it will be the quickening. In the newsletter following that, there will be a big story and photographs of nanotechnology. Just some of the few things that we're doing right now. On the first-time caller line, you're on the air.
 
 [02:18:41] Caller 32 (Judy):  
 This is a miracle. It truly is. Hi, kid. What's going on?
@@ -2316,7 +2340,7 @@ WKY.
 [02:19:22] Art Bell:  
 So then.
 
-[02:19:23] Unknown Speaker 55:  
+[02:19:23] Unknown Speaker 23:  
 Nine
 
 [02:19:23] Caller 32 (Judy):  
@@ -2385,7 +2409,7 @@ I see. I love your show, Dreamland. It is so great. I have read so many of the b
 [02:20:50] Art Bell:  
 They're good, aren't they?
 
-[02:20:51] Unknown Speaker 61:  
+[02:20:51] Unknown Speaker 24:  
 Oh
 
 [02:20:51] Caller 32 (Judy):  
@@ -2400,7 +2424,7 @@ They were both very exciting to me.
 [02:21:00] Art Bell:  
 Oh yes.
 
-[02:21:00] Unknown Speaker 62:  
+[02:21:00] Unknown Speaker 25:  
 Gosh,
 
 [02:21:00] Caller 32 (Judy):  
@@ -2427,7 +2451,7 @@ Almost forty. I think that's why.
 [02:21:50] Art Bell:  
 Oh boy. Well, I'm fifty, so.
 
-[02:21:53] Unknown Speaker 64:  
+[02:21:53] Unknown Speaker 26:  
 Well,
 
 [02:21:54] Caller 32 (Judy):  
@@ -2448,7 +2472,7 @@ Oh, I think
 [02:22:01] Art Bell:  
 So.
 
-[02:22:01] Unknown Speaker 65:  
+[02:22:01] Unknown Speaker 27:  
 Yeah.
 
 [02:22:01] Caller 32 (Judy):  
@@ -2493,7 +2517,7 @@ How much snow do you all have?
 [02:23:24] Caller 33:  
 We have less than an inch, and mostly there's none covering anything. That's ridiculous. I know. We had about four feet by this time last year.
 
-[02:23:32] Unknown Speaker 66:  
+[02:23:32] Unknown Speaker 28:  
 What
 
 [02:23:32] Art Bell:  
@@ -2589,25 +2613,25 @@ Sure.
 [02:26:28] Art Bell:  
 All right. Well, then I'll set the mood for it. Ha ha. Here she is. This is Maria.
 
-[02:26:35] Unknown Speaker 68:  
+[02:26:35] Unknown Speaker 29:  
 Midnight at the Oasis. Sing your camel to bed.
 
 [02:26:42] Art Bell:  
 I am told she is one of the cutest.
 
-[02:26:44] Unknown Speaker 68:  
+[02:26:44] Unknown Speaker 29:  
 Shadows painting our faces. Tracing the romance in our heads.
 
 [02:26:51] Art Bell:  
 I want to see her photograph when she sang this.
 
-[02:26:54] Unknown Speaker 68:  
+[02:26:54] Unknown Speaker 29:  
 Heaven's holding a half moon.
 
 [02:26:57] Art Bell:  
 I love this song.
 
-[02:26:58] Unknown Speaker 68:  
+[02:26:58] Unknown Speaker 29:  
 Shining
 
 [02:27:01] Art Bell:  
@@ -2616,7 +2640,7 @@ It's all about my desert, the high desert.
 [02:27:04] Ross Mitchell:  
 You're listening to Art Bell somewhere in time on Premiere Radio Networks tonight. An encore presentation of Coast to Coast AM from December 5th, 1995.
 
-[02:27:13] Unknown Speaker 68:  
+[02:27:13] Unknown Speaker 29:  
 Cactuses on fire, deep warmth out the way. Come on, till the evening ends. Midnight at the oasis. Send your camel to bed. Shadows painting
 
 [02:27:46] Ross Mitchell:  
@@ -2685,7 +2709,7 @@ No kidding.
 [02:30:37] Art Bell:  
 Oh yeah.
 
-[02:30:38] Unknown Speaker 77:  
+[02:30:38] Unknown Speaker 30:  
 Well,
 
 [02:30:38] Caller 34 (Mike):  
@@ -2862,7 +2886,7 @@ Does it? Show doesn't come out of.
 [02:39:00] Art Bell:  
 It doesn't. Yeah, no, it doesn't come out the same.
 
-[02:39:03] Unknown Speaker 86:  
+[02:39:03] Unknown Speaker 31:  
 I'm
 
 [02:39:04] Caller 36 (Chris):  
