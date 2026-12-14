@@ -1502,51 +1502,51 @@ Right.
 And I was, you know, I was just as much in awe as everybody else. I was kind of peeking over there, trying to figure out what it was, and you know, I guess if I would have thought about it being somebody over there trying to play a prank, I might have tried to get over there and stop it, you know, because I'm not-I don't want my tour operation to get into any type of deal like that. Nor do I want anybody else down there playing jokes on us that are going down there. But now, my intuition was that it was real. Okay. Whatever it was.
 
 [01:57:18] Linda Moulton Howe:  
-Another tour guide, Dow Roland of Everglade Day Safari, had four adults and two boys in his van when they saw a primate creature three times. Dow Roland,
+Another tour guide, Dow Rowland of Everglade Day Safari, had four adults and two boys in his van when they saw a primate creature three times. Dow Rowland,
 
-[01:57:30] Dow Roland:  
+[01:57:30] Dow Rowland:  
 Eight-year-old shouts, " Bigfoot! Bigfoot!" I guess he'd seen on TV or something. Anyhow, we turned and looked in the direction he was looking, and about a hundred yards up the road, at the edge of the brush, out near outside next to the road was Bigfoot, and that's what it looked like.
 
 [01:57:52] Linda Moulton Howe:  
 What were you seeing in terms of height and color and so forth?
 
-[01:57:56] Dow Roland:  
+[01:57:56] Dow Rowland:  
 Well, it was very at that distance. It was very dark, hairy creature, around six feet tall.
 
 [01:58:03] Linda Moulton Howe:  
 Could it have been seven or eight feet tall? I doubt it. Okay, so from your perspective, it was about six feet tall, and was it standing, moving?
 
-[01:58:14] Dow Roland:  
+[01:58:14] Dow Rowland:  
 It was standing, looking in our direction. Then it looked in the opposite direction, and it looked at us again, and then ran into the swamp.
 
 [01:58:23] Linda Moulton Howe:  
 And when it ran, how did it run?
 
-[01:58:26] Dow Roland:  
+[01:58:26] Dow Rowland:  
 Kind of loped or elongate.
 
 [01:58:29] Linda Moulton Howe:  
 And when it turned to you a couple of times, could you see anything about its eyes or facial features?
 
-[01:58:36] Dow Roland:  
+[01:58:36] Dow Rowland:  
 No. But we drove further up the road to get closer to it because by this time I wanted to be sure what I was looking at, and the people did, and so forth. So we drove on up about half the distance again, and it came out again at about 150 feet. And this time I could see the face and the front of the body and the back as it turned around. The hair was long, dark brown hair, very full hair on the head, the neck, the arms, even hanging down from the arms, and the chest was covered with hair. The face seemed to be clear, and it looked like a gorilla.
 
 [01:59:18] Linda Moulton Howe:  
 And about how long do you think the seven of you got to see it, total front?
 
-[01:59:25] Dow Roland:  
+[01:59:25] Dow Rowland:  
 Probably three or four seconds.
 
 [01:59:29] Linda Moulton Howe:  
 Well, that's a good long time. And then what did it do then?
 
-[01:59:34] Dow Roland:  
+[01:59:34] Dow Rowland:  
 It turned around and ran back into the swamp.
 
 [01:59:37] Linda Moulton Howe:  
 And did you get out and look to see if there were tracks there?
 
-[01:59:42] Dow Roland:  
+[01:59:42] Dow Rowland:  
 I drove up to where it went into the swamp, took out my camera. By this time, I was I had forgot about the camera, looking at the creature, of course. When you're surprised like that, you don't do what you would expect you might do. Anyhow, I got out of the vehicle and went into the swamp where it had gone with my camera. I have a 300 millimeter lens on a Nikon, and I couldn't see it, and I didn't see any tracks. It was real brushy, and I stood around in the swamp for a little bit, hoping to get a shot of it with the camera. And the mosquitoes were so bad, I just couldn't bear it, and so I got out of there, and got back in the van and waited a while, and nothing happened. It didn't come back out, and I drove off, and I got up the road about a quarter of a mile, and looked in the rearview mirror, and there it was again, standing alongside the road.
 
 [02:00:39] Linda Moulton Howe:  
