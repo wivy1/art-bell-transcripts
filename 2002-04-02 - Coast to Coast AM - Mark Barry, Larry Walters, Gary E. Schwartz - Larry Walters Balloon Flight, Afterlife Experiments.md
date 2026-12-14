@@ -650,13 +650,25 @@ Oh, I think it went on for another hour or more, even. I don't know the exact ti
 Yeah, his girlfriend was really losing it there.
 
 [00:38:34] Mark Barry:  
-Oh yeah, she's just is freaking out. I get this for his safety; she's concerned about his safety. But of course, you know what's funny too is Larry took a camera with him, and he was so into the view he never took any pictures.
+Oh yeah, she's just is freaking out. I get this for his safety; she's concerned about his safety. But
+
+[00:38:39] Art Bell:  
+Of course.
+
+[00:38:40] Mark Barry:  
+You know what's funny too is Larry took a camera with him, and he was so into the view he never took any pictures.
 
 [00:38:46] Art Bell:  
 Oh no, really?
 
 [00:38:48] Mark Barry:  
-Yeah. But at least the ground crew got photos. We got- there's a few photos on my website that shows right before he launched and right after he launched.
+Yeah.
+
+[00:38:49] Art Bell:  
+But at least the ground crew got photos.
+
+[00:38:51] Mark Barry:  
+We got- there's a few photos on my website that shows right before he launched and right after he launched.
 
 [00:38:55] Art Bell:  
 All right, we have now put up a link, so prepare to test your bandwidth, but on my site, for those who want to know how to find it, go to `artbell.com`, go to program tonight's guest info, and there you will see now in the ten o'clock position the name Mark Barry, and you will see Larry Walters' lawn chair trip audio recordings, and the website link is right there. So we'll see now how well your website holds up.
