@@ -2793,7 +2793,7 @@ I just want to make a comment about Charlie. I wonder how Charlie would have fel
 Everybody would feel the same way, probably.
 
 [02:16:53] Caller 39 (Phil):  
-Angry. Yeah, because of of the race. Also, if you were to run a a recording of his conversations with with you backwards, some of the stuff would would probably come out something like this. Next break. Hurry. Need new cushion for chair. is next raise? When is quitting time almost here?
+Angry. Yeah, because of of the race. Also, if you were to run a a recording of his conversations with with you backwards, some of the stuff would would probably come out something like this. Next break. Hurry. Need new cushion for chair. When is next raise? When is quitting time almost here?
 
 [02:17:25] Art Bell:  
 I love working for the
