@@ -512,7 +512,7 @@ Sure.
 Our data tonight is different and better than it was when you and I did the show with Graham and Bauval some weeks ago. We know more. In fact, I know enough tonight that I am going to make a prediction specifically on your show for the first time ever as to when this darn secret chamber is going to be opened on Giza, irrespective of all the machinations, all the politics, all the committees, all the strange Byzantine, you know, Middle East stuff we've been talking about, I'm going to give you a flat prediction of when it's going to happen tonight on your show, based on what we have figured out. That is not out of Egypt; it's out of NASA. It's out of data that is in public domain. All you got to do is know how to put it together, and that's the neat part about science. This is democratic. Anybody can do this, folks. All you got to do is really want to do it and be as determined to get to the bottom of this as I and my colleagues. And you too can have the same kind of fun we're having.
 
 [00:38:11] Art Bell:  
-All right, Hawas Zahi Hawas. He is the. antiquities curator. He's the guy who's in charge at Giza. Is that correct?
+All right, Hawass, Zahi Hawass. He is the antiquities curator. He's the guy who's in charge at Giza. Is that correct?
 
 [00:38:19] Richard C. Hoagland:  
 The
@@ -524,7 +524,7 @@ Giza
 Plateau.
 
 [00:38:20] Art Bell:  
-All right. Linda Moulton Howe did an interview following our last show. In it, she interviewed Mr. Wos, who said about the following: Richard, I'm paraphrasing, but he said accused people of doing bad science, talked about Bauval and Hancock and included them in the group bad science, and there were some threats made and so forth and so on. Then he said, " Look, there's nothing in those chambers. Those chambers, he said, were opened. I forget back in the 1920s or something, and they're going to open them, and there's going to be nothing in those chambers. That's what he said with Linda Moulton Howe.
+All right. Linda Moulton Howe did an interview following our last show. In it, she interviewed Mr. Hawass, who said about the following: Richard, I'm paraphrasing, but he said accused people of doing bad science, talked about Bauval and Hancock and included them in the group bad science, and there were some threats made and so forth and so on. Then he said, " Look, there's nothing in those chambers. Those chambers, he said, were opened. I forget back in the 1920s or something, and they're going to open them, and there's going to be nothing in those chambers. That's what he said with Linda Moulton Howe.
 
 [00:39:00] Richard C. Hoagland:  
 Okay,
