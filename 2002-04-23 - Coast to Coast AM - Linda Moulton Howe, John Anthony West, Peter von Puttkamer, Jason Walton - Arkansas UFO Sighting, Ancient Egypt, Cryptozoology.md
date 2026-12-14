@@ -1043,7 +1043,7 @@ No. You did order one, anchovies, right?
 [01:26:43] Caller 12:  
 No, no anchovies. I can't stand anchovies.
 
-[01:26:46] Unknown Speaker 21:  
+[01:26:46] Programme announcer:  
 Coast to Coast AM with Art Bell. Be sure to turn your radio off. Know who you're calling and know who you are.
 
 [01:26:52] Art Bell:  
@@ -2577,7 +2577,7 @@ You did order one, anchovies, right?
 [03:26:41] Caller 12:  
 No, no anchovies. I can't stand anchovies.
 
-[03:26:45] Unknown Speaker 21:  
+[03:26:45] Programme announcer:  
 Coast to Coast AM with Art Bell. Be sure to turn your radio off. Know who you're calling and know who you are.
 
 [03:26:51] Art Bell:  

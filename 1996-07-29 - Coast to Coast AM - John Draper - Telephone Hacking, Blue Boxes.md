@@ -4388,7 +4388,7 @@ Yeah, but I'm talking. We're now talking about the later versions. The
 [02:54:51] Caller 35 (Doctor Kat):  
 Later versions of PGP, the commercial versions of PGP, I would tend to not trust as much because usually commercial versions of software do
 
-[02:55:00] Caller 36 (Bill):  
+[02:55:00] Caller 35 (Doctor Kat):  
 Not provide you with source
 
 [02:55:01] Art Bell:  
@@ -4403,13 +4403,13 @@ No, that's one we covered. Oh, Captain. Captain says they are useless.
 [02:55:25] Caller 36 (Bill):  
 Oh, okay, good. And also, is there any way you can tell if your line is either being bugged or tape recorded without technology.
 
-[02:55:35] Caller 36 (Bill):  
+[02:55:35] John Draper:  
 Yeah,
 
 [02:55:36] Art Bell:  
 Really?
 
-[02:55:37] Caller 36 (Bill):  
+[02:55:37] John Draper:  
 Yeah, actually, Kevin Mitnick did it. It's called social engineering. Talking to the right kind of people, convincing the person at the other end of the telephone that you are who you are, not who you are, but are somebody else. In other words, social engineering. You know, calling the switching office and say, " Hey, I got a box on this phone line. Do you have the phone number?" Say, " Let me go check."
 
 [02:56:01] Caller 37:  
@@ -4418,19 +4418,19 @@ Ah.
 [02:56:02] Art Bell:  
 Oh my gosh, really?
 
-[02:56:03] Caller 36 (Bill):  
+[02:56:03] John Draper:  
 Yeah, if you read the book Takedown. `www.takedown.com`, by the way, is the website. Yes. Yeah. Bye. It's a Japanese named Hikaru. Can't pronounce it all from UC San Diego. Roeschek was was the victim of Kevin Mitnick's antics, who went on a rampage trying to hunt him down, and that was how he got busted. He cooperated very well with the FBI. FBI did a very good job of tracking him down.
 
 [02:56:36] Art Bell:  
 So, in other words, you you can actually convince.
 
-[02:56:39] Caller 36 (Bill):  
+[02:56:39] John Draper:  
 Mitnick was able to actually contact, according
 
-[02:56:43] Unknown Speaker 14:  
+[02:56:43] John Draper:  
 To the book, anyway. Mitnick was
 
-[02:56:45] Caller 36 (Bill):  
+[02:56:45] John Draper:  
 Actually able to contact contact the phone company's switching office and actually actually got a tap removed from his line and actually put on the FBI line.
 
 [02:56:55] Unknown Speaker 15:  

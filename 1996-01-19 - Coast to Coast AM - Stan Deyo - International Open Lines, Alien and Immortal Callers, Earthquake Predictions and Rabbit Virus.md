@@ -2381,7 +2381,7 @@ Good morning, Art.
 Good morning.
 
 [02:06:44] Caller 23 (Tim):  
-Tim in Cahow Country.
+Tim in KHOW Country.
 
 [02:06:46] Art Bell:  
 Yes, sir.

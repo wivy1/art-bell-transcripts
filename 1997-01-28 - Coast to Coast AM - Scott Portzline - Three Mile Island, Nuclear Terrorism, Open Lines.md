@@ -209,7 +209,7 @@ Well, what we think happened was somebody associated with the cult was involved 
 A cult?
 
 [00:26:30] Scott Portzline:  
-Yes, there was a cult in the Harrisburg area, even in the mid ' 70s, which was very surprising because nobody would have thought, especially in your own hometown, that there's a cult living right next door to everyday people. And I had a Boy Scout troop that met only half a block away from where this cult lived. And the cult leader was arrested for especially molesting children, and he was arrested on the 10th of April 1975 and put in state penitentiary for more than 20 years, where he's still located now. And what they did before the accident was issue warnings to some of their members, and some of their members tipped off other relatives to leave Harrisburg, sooner before April of 1979. One of the relatives sent a portion of a letter to the Paxton Herald newspaper, who printed the a portion of the letter. And let me read that to you.
+Yes, there was a cult in the Harrisburg area, even in the mid ' 70s, which was very surprising because nobody would have thought, especially in your own hometown, that there's a cult living right next door to everyday people. And I had a Boy Scout troop that met only half a block away from where this cult lived. And the cult leader was arrested for sexually molesting children, and he was arrested on the 10th of April 1975 and put in state penitentiary for more than 20 years, where he's still located now. And what they did before the accident was issue warnings to some of their members, and some of their members tipped off other relatives to leave Harrisburg, sooner before April of 1979. One of the relatives sent a portion of a letter to the Paxton Herald newspaper, who printed the a portion of the letter. And let me read that to you.
 
 [00:27:39] Art Bell:  
 All right.
@@ -1800,10 +1800,10 @@ Right.
 [02:31:46] Art Bell:  
 West of the Rockies,
 
-[02:31:47] Unknown Speaker 19:  
+[02:31:47] Art Bell:  
 You're on the air. Hello. Hi,
 
-[02:31:48] Caller 9 (Jim):  
+[02:31:48] Caller 36 (Sam):  
 Art.
 
 [02:31:48] Caller 36 (Sam):  

@@ -2121,13 +2121,13 @@ Kansas City.
 [02:00:14] Caller 32 (Brett):  
 That's right. I just had a couple of quick comments on the guy that tried to kill himself before he got put to death.
 
-[02:00:22] Caller 31 (Doug):  
+[02:00:22] Art Bell:  
 Yes,
 
 [02:00:22] Caller 32 (Brett):  
 I remember when I was young, I used to try and stick a book in my shorts before I got spanked too.
 
-[02:00:27] Caller 31 (Doug):  
+[02:00:27] Art Bell:  
 Yeah.
 
 [02:00:28] Caller 32 (Brett):  

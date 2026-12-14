@@ -1240,19 +1240,19 @@ Yep.
 [02:18:17] Art Bell:  
 And you're calling from where?
 
-[02:18:18] Caller 2:  
+[02:18:18] Caller 1 (Aaron):  
 Vancouver, BC.
 
 [02:18:19] Art Bell:  
 All right. Go ahead.
 
-[02:18:22] Caller 2:  
+[02:18:22] Caller 1 (Aaron):  
 Okay. I was wondering. Ah, during your research in the Stargate program, did you follow the work being done by Charles Honorton in the Ganzfeld experiment?
 
 [02:18:35] Lyn Buchanan:  
 The Ganzfeld, Ganzfeld experiments. Yeah. We had we had read about them. They didn't directly apply to us since we weren't a research side, I think that the people out at SRI would probably know a whole lot more about it and more of the inside work. We were mainly tasked with the use of of whatever worked to collect information. Now we tried some Ganzfeld work, and and it worked about the same as as the ERV extended remote viewing that we were doing. It required a lot more equipment, and so basically we just went back to the ERV. Okay,
 
-[02:19:30] Caller 2:  
+[02:19:30] Caller 1 (Aaron):  
 Hyman. He he was on the panel, the evaluation panel.
 
 [02:19:34] Lyn Buchanan:  
@@ -1314,7 +1314,7 @@ This is what Paul was saying earlier. One of the one of the reactions we met wit
 [02:24:04] Art Bell:  
 All right, back to the many waiting phones. Wildcard line, you're on the air with Lyn Buchanan. Hi.
 
-[02:24:10] Caller 3 (Michael):  
+[02:24:10] Caller 2 (Michael):  
 Howdy. I'm Michael in California. Just as a footnote, I recall the government doing considerable research on the use of mind-altering substances in the 50s, which they also abandoned at some point and now considered somewhat threatening or, for some reason, pretty penalizable. But aside from that, would you not think say that some people are more adept at becoming quality viewers and that at certain times it seems to function better than perhaps with others.
 
 [02:24:45] Art Bell:  
@@ -1335,19 +1335,19 @@ I hear you. I am very opposed to drugs and especially to anyone you know doing d
 [02:26:55] Art Bell:  
 All right, East of the Rockies, you're on the air with Lyn Buchanan. where are you, please?
 
-[02:27:00] Caller 4 (Nancy):  
+[02:27:00] Caller 3 (Nancy):  
 This is Nancy from Northwest Indiana.
 
 [02:27:03] Art Bell:  
 Northwest Indiana, all right.
 
-[02:27:06] Caller 4 (Nancy):  
+[02:27:06] Caller 3 (Nancy):  
 Okay. Fundamentalist religions view mental telepathy and parapsychology as work of the devil.
 
 [02:27:11] Art Bell:  
 That's right.
 
-[02:27:11] Caller 4 (Nancy):  
+[02:27:11] Caller 3 (Nancy):  
 And you earlier mentioned positive feelings of Christ and the great prophets. So on the opposite side of the coin, have you experienced evil forces, and how might that be influencing people's lives today?
 
 [02:27:22] Art Bell:  
@@ -1389,25 +1389,25 @@ Oh, absolutely.
 [02:29:51] Art Bell:  
 All right, west of the Rockies, you're on the air with Lyn Buchanan. Hello.
 
-[02:29:55] Caller 5:  
+[02:29:55] Caller 4:  
 Oh, how are you doing, Art?
 
 [02:29:56] Art Bell:  
 Again. Fine.
 
-[02:29:57] Caller 5:  
+[02:29:57] Caller 4:  
 This is [unclear: Dal]. Thanks a lot for for taking the phone call.
 
 [02:30:01] Art Bell:  
 Sure. Where are you?
 
-[02:30:02] Caller 5:  
+[02:30:02] Caller 4:  
 I'm in Paso Robles, California. KPRL.
 
 [02:30:05] Art Bell:  
 All right.
 
-[02:30:07] Caller 5:  
+[02:30:07] Caller 4:  
 Question there, Mr. Buchanan. Yeah. First of all, are we evolving and learning to use our gray matter in our in our upper part of our brains now? Are we are we actually learning how to to use the part that this that they don't understand that that's that's being utilized? From what I gather, the gray matter in front of your mind is the part that they they have no knowledge of what it does. Are we starting to evolve to use this now?
 
 [02:30:43] Art Bell:  
@@ -1467,37 +1467,37 @@ Coming here first. I
 [02:37:35] Art Bell:  
 See. Yeah, I understand that. Really, I do. First time caller line. You're on the air with Lyn Buchanan. Hello.
 
-[02:37:41] Caller 6 (John):  
+[02:37:41] Caller 5 (John):  
 Is there? Am I on?
 
 [02:37:42] Art Bell:  
 You're on.
 
-[02:37:43] Caller 6 (John):  
+[02:37:43] Caller 5 (John):  
 My name is John, and I'm from Rochester, New York.
 
 [02:37:45] Art Bell:  
 Hi, John.
 
-[02:37:46] Caller 6 (John):  
+[02:37:46] Caller 5 (John):  
 And thank you, Mr. Bell and Art. I appreciate your service you're providing, Lyn. Can you hear me? Yes, huh? I have a number of questions. Is it possible that in the future that we will all be able to talk to each other and absorb all of the information at the same time, like a Pentium II computer?
 
 [02:38:09] Lyn Buchanan:  
 Excuse another place where I would say I hope so. I hope that we can get to the point where we understand each other better, where where good intentions are realized as good intentions, and so forth. I think it's possible, and I I know that there are many influences that hold people back, and I just hope that those influences aren't as strong as man's desire to go forward. One of the most frustrating things is that that we hear all the information coming at us, and that we can't interchange it as quickly as we wish to.
 
-[02:38:52] Caller 6 (John):  
+[02:38:52] Caller 5 (John):  
 Do you know anything about Jane Roberts?
 
 [02:38:56] Lyn Buchanan:  
 Oh, vaguely,
 
-[02:38:58] Caller 6 (John):  
+[02:38:58] Caller 5 (John):  
 And also another question: Frank Herbert wrote a book called Dune, and the threads that Muad’Dib was seen as far as the future was concerned.
 
 [02:39:10] Lyn Buchanan:  
 Right.
 
-[02:39:11] Caller 6 (John):  
+[02:39:11] Caller 5 (John):  
 Is our future in threads, as he kind of alluded to?
 
 [02:39:16] Art Bell:  
@@ -1506,22 +1506,22 @@ That's a good question.
 [02:39:18] Lyn Buchanan:  
 Let me refresh my memory on this. It's been a long time since I read Dune. The threads mean there is
 
-[02:39:29] Caller 6 (John):  
+[02:39:29] Caller 5 (John):  
 Another science fiction. There are many, many multifaceted, interconnected future tracks.
 
-[02:39:35] Caller 6 (John):  
+[02:39:35] Caller 5 (John):  
 I was getting that
 
 [02:39:37] Art Bell:  
 Many possibilities.
 
-[02:39:38] Caller 6 (John):  
+[02:39:38] Lyn Buchanan:  
 Right. I think so. I was getting that confused with another science fiction, which has threads dropping from the sky and and as plant pathogens killing all the life. There is a science fiction book out to that.
 
 [02:39:56] Lyn Buchanan:  
 I think that we'll find that there are many paths we can go down.
 
-[02:40:04] Caller 6 (John):  
+[02:40:04] Lyn Buchanan:  
 And I don't know about alternate universes. As far as I'm concerned, I stick with one, and so that one is the one I'm concerned about. But I think there are many threads. Yes,
 
 [02:40:17] Lyn Buchanan:  
@@ -1557,19 +1557,19 @@ We find one kid, and I tell you, they're hooked. They don't care about Marilyn M
 [02:41:45] Art Bell:  
 I understand. Wildcard line, you're on the air with Lyn Buchanan. Good morning.
 
-[02:41:51] Caller 7 (Harold):  
+[02:41:51] Caller 6 (Harold):  
 Good morning, Harold from Calgary, Alberta. Greetings to you.
 
 [02:41:55] Art Bell:  
 Calgary, Alberta. Yes, sir.
 
-[02:41:58] Caller 7 (Harold):  
+[02:41:58] Caller 6 (Harold):  
 QR77. Art, have you ever heard of Jose Silva method? It was mainly under mind control, but we did lots of remote viewing.
 
 [02:42:13] Lyn Buchanan:  
 Right. Uh huh. Yes, and the term remote viewing was basically taken by the Silva people, and is not the classical definition of remote viewing. Now, the people who do the Silva mind mind work that I've met have very good results, and I say if it works, use it. stuff taught by the Silva Group is not the controlled situational laboratory provable classic remote viewing.
 
-[02:42:59] Caller 7 (Harold):  
+[02:42:59] Caller 6 (Harold):  
 My second question: Would you favor us with one of your shareable remote forecasts or current affairs that you could tell us and sort of be a control of your talents?
 
 [02:43:15] Art Bell:  
@@ -1620,13 +1620,13 @@ Oh yeah, I wouldn't give that target to anyone else. I gave it to myself just ba
 [02:46:30] Art Bell:  
 It's almost like slipping a little LSD into somebody's orange juice. You know, East of the Rockies. You're on the air with Lyn Buchanan. Hello,
 
-[02:46:39] Caller 8:  
+[02:46:39] Caller 7:  
 Hello, Art.
 
 [02:46:40] Art Bell:  
 Yes.
 
-[02:46:40] Caller 8:  
+[02:46:40] Caller 7:  
 Yeah. You know, I have a very good reason for asking Lyn this question. The woman who called Beverly Jagger.
 
 [02:46:49] Lyn Buchanan:  
@@ -1635,25 +1635,25 @@ Yes.
 [02:46:50] Lyn Buchanan:  
 Huh.
 
-[02:46:51] Caller 8:  
+[02:46:51] Caller 7:  
 Lyn, do you know her?
 
 [02:46:53] Lyn Buchanan:  
 No, I don't. Uh huh.
 
-[02:46:55] Caller 8:  
+[02:46:55] Caller 7:  
 Many years ago, I have a son missing and assumed dead. And many years ago, I read about her in, I think it was the Enquirer, and I called the lieutenant. I think his name was Kirkwood, and he put he got me in touch with her, and she was trying with her group at that particular time to try to find out what happened to my son.
 
 [02:47:21] Lyn Buchanan:  
 Right.
 
-[02:47:22] Caller 8:  
+[02:47:22] Caller 7:  
 And that's been a long, long time ago.
 
 [02:47:25] Lyn Buchanan:  
 It's still hard, right?
 
-[02:47:27] Caller 7 (Harold):  
+[02:47:27] Caller 7:  
 And before I die, I have to find out what happened to him.
 
 [02:47:34] Art Bell:  
@@ -1665,7 +1665,7 @@ Yes. Now, one of the problems that I have is this security clearance, and for ma
 [02:48:27] Art Bell:  
 All right, ma'am, ma'am, ma'am, ma'am, listen to me, listen to me. He just said have the investigating officer in your case, the case of your son, contact him.
 
-[02:48:38] Caller 7 (Harold):  
+[02:48:38] Caller 7:  
 There aren't there is none. It's been so many years. The case is closed.
 
 [02:48:43] Art Bell:  
@@ -1674,7 +1674,7 @@ Yes, but there was an original investigating officer on the case.
 [02:48:47] Lyn Buchanan:  
 We
 
-[02:48:47] Caller 7 (Harold):  
+[02:48:47] Caller 7:  
 Well, he's probably retired by now.
 
 [02:48:49] Lyn Buchanan:  
@@ -1683,7 +1683,7 @@ We worked a case not too long ago, last year sometime that had been closed for n
 [02:49:14] Art Bell:  
 Finding I hear some some new evidence. So do that, ma'am. Well,
 
-[02:49:15] Caller 7 (Harold):  
+[02:49:15] Caller 7:  
 How can I get a hold of Lyn?
 
 [02:49:17] Art Bell:  

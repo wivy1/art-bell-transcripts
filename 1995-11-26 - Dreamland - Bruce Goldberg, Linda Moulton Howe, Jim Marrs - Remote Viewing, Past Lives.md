@@ -1357,9 +1357,10 @@ What he means, what doctor, what he means is he doesn't remember dreams.
 [01:47:40] Bruce Goldberg:  
 You
 
-[01:47:40] Caller 12:  
+[01:47:40] Bruce Goldberg:  
 Don't remember them, but you go into REM for three hours a night.
 
+[01:47:44] Caller 12:  
 Well, as a child, I can remember dreams, but I have not remembered dreams in probably thirty years. Okay, Dad, I have a hard time going to sleep, also. Right.
 
 [01:47:52] Bruce Goldberg:  

@@ -1267,24 +1267,36 @@ I'm trying to reach Art Bell.
 Uh huh. Who do you think you've reached?
 
 [01:26:31] Caller 19:  
-I have no idea. So who? Well, you you you
+I have no idea. So who?
+
+[01:26:33] Art Bell:  
+Well, you you you
 
 [01:26:34] Art Bell:  
-Wanted what kind of pizza? Oh, I don't want any pizza. No thanks. You did order one anchovies, right? no, no anchovies.
+Wanted what kind of pizza?
 
-[01:26:46] Unknown Speaker 8:  
-I can't stand anchovies. Coast to coast AM with Art
+[01:26:36] Caller 19:  
+Oh, I don't want any pizza. No thanks.
 
-[01:26:47] Caller 19:  
-Bell. Be sure to turn your radio off. Know who you're calling and know who you are. Are
+[01:26:39] Art Bell:  
+You did order one anchovies, right?
+
+[01:26:43] Caller 19:  
+no, no anchovies.
+
+[01:26:46] Caller 19:  
+I can't stand anchovies.
+
+[01:26:46] Programme announcer:  
+Coast to coast AM with Art Bell. Be sure to turn your radio off. Know who you're calling and know who you are.
 
 [01:26:52] Art Bell:  
-You sure you're canceling this order then? No pizza.
+Are you sure you're canceling this order then? No pizza.
 
 [01:26:56] Caller 19:  
 All right.
 
-[01:26:57] Unknown Speaker 9:  
+[01:26:57] Art Bell:  
 Well, all right. Fine.
 
 [01:26:59] Art Bell:  

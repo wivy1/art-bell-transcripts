@@ -634,7 +634,7 @@ That's true.
 And then down in Tri City, we've been looking for another missing child who we say is has was murdered. Looking for her body for quite a while. We have all the remote viewing data we can possibly get. So I have a four man. I'm leading a four man Sandman team. These are top guns. They're all except for one instructor level remote viewers, and they know what they're doing. We can remote view right on site. We don't have to sit back in an office somewhere if we if some if we need extra information. We'll be working with the police in two two towns up there, and actually to pinpoint in one case a murderer we say is a a murderer who killed two girls, and we're walking the police onto the the site where we we're saying the the murderer placed the bodies. By the way, we're also going to stop in and make a courtesy visit to Premier Networks with Alan Corbin. Spend a little bit of time with him and your
 
 [00:52:22] Art Bell:  
-Crew. Corbett,
+Crew. Corbeth,
 
 [00:52:23] Edward A. Dames:  
 Your crew up there in Medford.

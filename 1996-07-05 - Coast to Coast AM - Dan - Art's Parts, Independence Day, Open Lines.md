@@ -2052,7 +2052,7 @@ Yes, sir. Where are you?
 I'm in Denver, Colorado.
 
 [02:15:15] Art Bell:  
-Denver, Cahow country.
+Denver, KHOW country.
 
 [02:15:18] Caller 27:  
 Yeah, that's it.
