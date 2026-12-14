@@ -134,10 +134,10 @@ Evelyn, has this happened all your life, or has it intensified in recent years?
 It's happened all my life, but I basically stay into the magical end because I am a spiritual warrior, and that's what I've always been called upon. I've made warnings and predictions in the past that have come true. When I was in Chicago, I've had a lot of write ups, but I steered away from it. But 2004, I believe I talked to you about this. I made a switch. It seemed like I was getting these signals, these warnings, and I wasn't hearing it from anyone else. And I said, " I'm going to have to talk about it. I have to." And so I, I kind of sidetracked a little bit about talking about the elements of natural magic and psychic self-defense and mirror magic, and you know how to.
 
 [00:14:37] Art Bell:  
-Well, you know, I said this a little earlier in the show, Evelyn. I've had all kinds of soothsayers, you know, psychics, remote viewers, people who make various claims to knowing the future, but no one's come anywhere, anywhere even close to the kind of. You know, your record is just spotless, and that's not good because most of what you've had to say, of course, has been scary stuff, and it's manifested. So it's been hit after hit after hit after hit, and so I'm almost afraid. And by the way, a lot of people who emailed Evelyn asked that you say something about our economic future. You know, oil just went sailing over ninety dollars a barrel.
+Well, you know, I said this a little earlier in the show, Evelyn. I've had all kinds of soothsayers, you know, psychics, remote viewers, people who make various claims to knowing the future, but no one's come anywhere, anywhere even close to the kind of. You know, your record is just spotless, and that's not good because most of what you've had to say, of course, has been scary stuff, and it's manifested. So it's been hit after hit after hit after hit, and so I'm almost afraid. And by the way, a lot of people who emailed Evelyn asked that you say something about our economic future. You know, oil just went sailing over $90 a barrel.
 
 [00:15:24] Evelyn Paglini:  
-Yeah, ninety two twenty two.
+Yeah, $92.22.
 
 [00:15:26] Art Bell:  
 And people are very worried about their economic future and the future of the country. As a matter of fact,
