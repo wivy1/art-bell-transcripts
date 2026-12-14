@@ -809,7 +809,7 @@ Yeah.
 I'd seal that damn thing up, and I'd never get near it again.
 
 [00:27:35] Mel Waters:  
-Yeah. I'd put the lid down on it at that point there, and say that the dump is closed.
+Yeah. I'd put the lid down on it at that point there, and say that's it. The dump is closed.
 
 [00:27:40] Caller 7:  
 And at any point, did you ever pull up the weight and look at it?
