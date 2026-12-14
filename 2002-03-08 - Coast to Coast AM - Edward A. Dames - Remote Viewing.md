@@ -1827,7 +1827,7 @@ It'll be a while before I get over this clock thing. All right, west of the Rock
 [02:23:42] Caller 10 (Ria):  
 Hello.
 
-[02:23:42] Unknown Speaker 9:  
+[02:23:42] Unknown Speaker 8:  
 Hi.
 
 [02:23:43] Caller 10 (Ria):  
@@ -2047,7 +2047,7 @@ Okay.
 [02:34:12] Caller 14 (Joel):  
 It was really great. Okay.
 
-[02:34:14] Unknown Speaker 11:  
+[02:34:14] Unknown Speaker 9:  
 That's
 
 [02:34:15] Edward A. Dames:  

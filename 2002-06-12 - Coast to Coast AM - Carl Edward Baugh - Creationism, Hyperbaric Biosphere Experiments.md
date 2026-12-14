@@ -814,7 +814,7 @@ Oh, a single word, light. Okay. Ah, so then, ah, there there was, what was creat
 [01:13:38] Carl Edward Baugh:  
 Well, first of all, the dinosaurs in that world were absolutely necessary. When you take the increments, the parameters of that world, we know that we had additional atmospheric pressure. But when it was something else, NASA admits readily in their technical data that we're losing the Earth's electromagnetic field. The intensity of that field.
 
-[01:13:59] Unknown Speaker 5:  
+[01:13:59] Unknown Speaker 4:  
 That's
 
 [01:13:59] Unknown Speaker 1:  
@@ -1005,13 +1005,13 @@ Listen, hold hold on. We're we're here at the top of the hour, so right. Hold on
 [01:24:20] Unknown Speaker 1:  
 Up me, gonna dance the day away. Jenny
 
-[01:24:27] Unknown Speaker 6:  
+[01:24:27] Unknown Speaker 5:  
 Was
 
 [01:24:32] Unknown Speaker 1:  
 Sweet. She always smiled for the people she knew. On troubled streets, she had be a rolling stone, you know. If the cause was right, I'd
 
-[01:25:26] Unknown Speaker 7:  
+[01:25:26] Unknown Speaker 6:  
 Leave to find it, and I'm so on the road.
 
 [01:25:29] Unknown Speaker 1:  
@@ -1138,7 +1138,7 @@ Time is stretching.
 [01:35:07] Art Bell:  
 That's an easy way to put it so people can understand.
 
-[01:35:10] Unknown Speaker 8:  
+[01:35:10] Unknown Speaker 7:  
 Yeah.
 
 [01:35:11] Carl Edward Baugh:  
@@ -1232,7 +1232,7 @@ All right, I'm sorry. I've got to hold it here. We're at the bottom of the hour.
 [01:46:27] Unknown Speaker 1:  
 With that?
 
-[01:46:29] Unknown Speaker 9:  
+[01:46:29] Unknown Speaker 8:  
 I like
 
 [01:47:16] Art Bell:  
@@ -1481,7 +1481,7 @@ He wasn't using much of it at that time. But it was there for him to use. All tw
 [02:06:33] Art Bell:  
 Too bad our our bodies are not. Doctor, hold on. We're at the top of the hour. I promise we'll be more into the phones this coming hour from the High Desert. I'm Art Bell. This is Coast.
 
-[02:08:54] Unknown Speaker 10:  
+[02:08:54] Unknown Speaker 9:  
 So I'll do the drowning when we're all
 
 [02:09:31] Art Bell:  
@@ -1634,7 +1634,7 @@ Essentially slept through the trip, but I've done research on Noah's Ark. Ed Dav
 [02:26:55] Art Bell:  
 All right, all right, hold on, Dr. Baugh. This is incredible stuff. You've got to admit, and I guess it's all right back where we started from, and we will be back.
 
-[02:28:29] Unknown Speaker 11:  
+[02:28:29] Unknown Speaker 10:  
 Couldn't
 
 [02:29:33] Art Bell:  

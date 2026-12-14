@@ -1314,7 +1314,7 @@ No, it's ridiculous. I mean, you could say that the ground security has been som
 [01:20:24] Art Bell:  
 All right, hold hold on, Harvey. All right, Harvey Wasserman's here. He's Greenpeace. He's the senior advisor to you know to Greenpeace. So you've got to say he is Greenpeace. His statement in this first hour was pretty interesting. Assassination of single individuals, but no use of any nuclear weapons. Boy, these are wild times we live in, aren't they? It's the the old Chinese curse at work once again. Actually, it's always at work out there. I'm Art Bell and this is Coast.
 
-[01:21:01] Unknown Speaker 5:  
+[01:21:01] Unknown Speaker 4:  
 Well, you got down about an hour ago.
 
 [01:21:47] Art Bell:  
@@ -1914,7 +1914,7 @@ Yes, it is.
 [02:02:46] Caller 1 (Brian):  
 No, that is not true. The whole planet not die. Categorically not true. Okay, it's the same thing like when the Cassini satellite went up and Greenpeace was claiming that the battery blew up over New York, all New York would die. That is not true.
 
-[02:02:58] Unknown Speaker 6:  
+[02:02:58] Unknown Speaker 5:  
 Well,
 
 [02:02:58] Caller 1 (Brian):  
@@ -2235,7 +2235,7 @@ My guest is the Senior Advisor to Greenpeace, Harvey Wasserman. We're talking ab
 [02:21:08] Harvey Wasserman:  
 That's nice.
 
-[02:21:09] Unknown Speaker 7:  
+[02:21:09] Unknown Speaker 6:  
 Well,
 
 [02:21:09] Harvey Wasserman:  
@@ -2247,7 +2247,7 @@ Caller, you're on the line with Harvey. Hello.
 [02:21:15] Caller 3:  
 Hello. Yes, Mister Wasserman. I was wondering if you could tell me. I'm sure you remember since when TMI leaked in ' 79.
 
-[02:21:25] Unknown Speaker 8:  
+[02:21:25] Unknown Speaker 7:  
 Right.
 
 [02:21:25] Caller 3:  
@@ -2274,7 +2274,7 @@ Right.
 [02:23:35] Harvey Wasserman:  
 But what we do have is something somewhat well. It is more insidious in a way because they really weren't lunatics in some ways. I mean, they were crazy. The U.S. and the USSR in that era were crazy to have all these weapons. On the other hand, there was a rational government at the head of each one of them, and they weren't used. I mean, you know, you wouldn't have known that at the time, but they were never used.
 
-[02:23:57] Unknown Speaker 9:  
+[02:23:57] Unknown Speaker 8:  
 Well,
 
 [02:23:57] Harvey Wasserman:  

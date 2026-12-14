@@ -381,10 +381,10 @@ Good night.
 [00:16:19] Art Bell:  
 Good night. All right. That's Stephanie from New York. Yeah, you know, after hearing all of that, and obviously there was more we didn't hear. That's a case I think of. I can only consider two possibilities. But you know who the hell am I? I can only consider that she has allowed something in that is still with her and may always be with her. It echoes last night's program about the Bell Witch, or it's coming from her. You know, young teenage girls, boy, again and again and again, you hear about these stories. But here it is, still with her. Here's something that I would like to help you have you all follow up on for me. It comes from a listener in Toledo, Ohio, Maggie. Maggie, Art, I heard a news story this morning at eight or 9 o'clock on Clear Channel WSPD in Toledo, Ohio. About a bottomless pothole in the middle of the street. Firefighters put a 1,000 foot line down that hole and didn't hit bottom. I only heard part of the story and think they said it was in a place called Washington or Washington Township. Anyway, think this may be another of the bottomless holes like Mel's. Let's do a real quick break. Well, I almost did it again. I get so involved in what I'm doing that I blow right through breaks. I do it all the time. Things on my mind. You. My back is, by the way, threatening to ruin my vacation. My back is really giving me fits right now, and it may steal my vacation from me. I, I hope not. So I'm doing a little back. Get better. Knocks on the wood. All right, listen. We're going to take the regular network break now, and we'll be back shortly with a couple of more items. Boy, there's an awful lot going on out there. Can you believe an earthquake on the New Madrid Fault? Gordon Michael said, " Watch for it." I'm Art Bell, and this from the Left Coast Gives Coast.
 
-[00:18:44] Unknown Speaker 2:  
+[00:18:44] Unknown Speaker 1:  
 Had to give, why did it have
 
-[00:19:27] Unknown Speaker 2:  
+[00:19:27] Unknown Speaker 1:  
 To recharge
 
 [00:19:55] Ross Mitchell:  
@@ -402,7 +402,7 @@ Well, let's see what did say. Let's see, about a bottomless hole in the middle o
 [00:22:48] Caller 1:  
 It's in King County, Washington. Okay.
 
-[00:22:50] Unknown Speaker 3:  
+[00:22:50] Unknown Speaker 2:  
 Yeah,
 
 [00:22:51] Caller 1:  
@@ -465,7 +465,7 @@ Yep.
 [00:23:52] Art Bell:  
 All right, thank you.
 
-[00:23:53] Unknown Speaker 2:  
+[00:23:53] Unknown Speaker 1:  
 Huh.
 
 [00:23:54] Art Bell:  
@@ -702,7 +702,7 @@ Sure.
 [00:32:58] Art Bell:  
 Okay, proceed.
 
-[00:32:59] Unknown Speaker 5:  
+[00:32:59] Unknown Speaker 3:  
 Okay.
 
 [00:32:59] Caller 5:  
@@ -774,7 +774,7 @@ Thank you.
 [00:36:11] Caller 7:  
 I couldn't get through last night to tell you. Ah, finally got to check out your website. Ah, I checked out that American Antigravity that you had on the website. That's a pretty neat little deal there.
 
-[00:36:26] Unknown Speaker 2:  
+[00:36:26] Unknown Speaker 1:  
 Yeah.
 
 [00:36:27] Caller 7:  
@@ -861,10 +861,10 @@ You got it. Gotta go.
 [00:39:56] Art Bell:  
 I recently had a conversation in my Firebird. I've got a Firebird Trans Am. I barely ever drive it. We drive the Geo Metro. But now, come to think of it, it's been acting a little strangely. I wonder what it wants. I wonder what it's going to do. I wonder what it's going to take. There's an incredible debate coming up directly ahead.
 
-[00:40:29] Unknown Speaker 2:  
+[00:40:29] Unknown Speaker 1:  
 Up
 
-[00:41:12] Unknown Speaker 6:  
+[00:41:12] Unknown Speaker 4:  
 From falling
 
 [00:41:44] Ross Mitchell:  
@@ -1044,13 +1044,13 @@ It certainly is. My guests, nuclear physicist Stanton Friedman and Dr. Paul Shuc
 [01:04:01] Stanton Friedman:  
 Oh
 
-[01:04:02] Unknown Speaker 7:  
+[01:04:02] Unknown Speaker 5:  
 Well,
 
 [01:04:02] Stanton Friedman:  
 I don't
 
-[01:04:02] Unknown Speaker 7:  
+[01:04:02] Unknown Speaker 5:  
 Think of little green guys. Right? You know that.
 
 [01:04:04] Stanton Friedman:  
@@ -1242,7 +1242,7 @@ Even before.
 [01:19:40] Stanton Friedman:  
 Yeah, nineteen forty-six when Jimmy Doolittle talked to the Swedish Defense Department. Nobody's seen a report of that about all the sightings, over a thousand sightings of what they called ghost rockets before flying saucer.
 
-[01:19:52] Unknown Speaker 9:  
+[01:19:52] Unknown Speaker 6:  
 Well,
 
 [01:19:52] H. Paul Shuch:  
@@ -1771,7 +1771,7 @@ Well, if this government that you both admit lies like a bandit and watches us a
 [01:57:51] H. Paul Shuch:  
 Well, that's the beauty of amateur radio. Many of our members are hams. Have you ever tried to stop a ham radio signal from propagating around the world? It can't be done.
 
-[01:57:59] Unknown Speaker 13:  
+[01:57:59] Unknown Speaker 7:  
 Well,
 
 [01:58:00] Stanton Friedman:  
@@ -1873,7 +1873,7 @@ Now, to do that, you would ideally have a satellite dish, maybe one of the big C
 [02:02:07] H. Paul Shuch:  
 Well, that's what our hundred and fifteen stations around the world are using right now: converted backyard satellite TV dishes in the three to five meter diameter range, that's ten to fifteen feet or so. You add some electronics, which we help our members to construct, and we identify sources. Right. Our SETI League tech manual gives you a lot of this information, and there's detailed construction information in my new hypertext book, *Tune In The Universe!*, which is available through the non-profit SETI League and also linked from the Art Bell website.
 
-[02:02:40] Unknown Speaker 17:  
+[02:02:40] Unknown Speaker 8:  
 Huh.
 
 [02:02:41] H. Paul Shuch:  
@@ -2080,7 +2080,7 @@ I don't think the planet looks upon George Bush as the the spokesman for planet 
 [02:20:52] H. Paul Shuch:  
 The son of a bush.
 
-[02:20:53] Unknown Speaker 19:  
+[02:20:53] Unknown Speaker 9:  
 Well,
 
 [02:20:53] Art Bell:  
@@ -2291,7 +2291,7 @@ Or, or conversely, He could decide not to create life, but in one place.
 [02:38:50] H. Paul Shuch:  
 Well, I wasn't given the choice. The fact is, if we have an all-powerful Supreme Being, and I believe we do, then we should find a universe teeming with life. I mean, my wife and I have been given the capacity to create life, and between us, we've created seven children.
 
-[02:39:07] Unknown Speaker 2:  
+[02:39:07] Unknown Speaker 1:  
 Oh,
 
 [02:39:07] H. Paul Shuch:  
@@ -2324,7 +2324,7 @@ I don't think we qualify for the cosmic kindergarten yet. Frankly, not even a co
 [02:41:01] H. Paul Shuch:  
 On the other hand, we have to consider the possibility: what if we do the research and do it well and come up empty, come up completely dry for generations? We do our best science, and what if we did come to the conclusion that we are alone? I don't believe so, but if that happened, that would profoundly influence us too. Because if we are the only game in town, we better take care of our local neighborhood. Well, okay,
 
-[02:41:22] Unknown Speaker 20:  
+[02:41:22] Unknown Speaker 10:  
 All right.
 
 [02:41:23] Art Bell:  
@@ -2390,7 +2390,7 @@ My pleasure.
 [02:43:57] Art Bell:  
 Good night, gentlemen.
 
-[02:43:58] Unknown Speaker 18:  
+[02:43:58] Unknown Speaker 11:  
 Good night. Thanks.
 
 [02:43:59] Art Bell:  

@@ -812,7 +812,7 @@ She came in and told us that we should be outside digging the ditch around the h
 [00:45:51] Art Bell:  
 Yeah.
 
-[00:45:51] Unknown Speaker 3:  
+[00:45:51] Unknown Speaker 2:  
 So,
 
 [00:45:55] Art Bell:  

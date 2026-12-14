@@ -3952,7 +3952,7 @@ Well, I'm 43, and you shouldn't have got me on that one. I should have known the
 [04:43:33] Art Bell:  
 All right, see you later. Bye bye. Bye bye. Actually, it was Peter and Gordon. Yeah, we ought to do that. We ought to make up some pizza punch and send it out to some people. It's so unique. It's so good. It's. We might try it. It's just something that we have never somehow gotten around you, but maybe we'll do that. It is incredible stuff, folks. Well, yeah, for a while they'll never get through all this.
 
-[04:44:01] Unknown Speaker 71:  
+[04:44:01] Unknown Speaker 70:  
 There's no way.
 
 [04:44:03] Art Bell:  
@@ -3996,7 +3996,7 @@ Brother! All it takes is one person.
 [04:44:41] Art Bell:  
 Yeah, apparently so. I take it that no bomb has been found. It's just somebody wanted apparently to ruin the the night.
 
-[04:44:48] Unknown Speaker 72:  
+[04:44:48] Unknown Speaker 71:  
 Ah,
 
 [04:44:48] Caller 36:  
@@ -4185,7 +4185,7 @@ All right.
 [04:48:42] Art Bell:  
 See you later.
 
-[04:48:45] Unknown Speaker 73:  
+[04:48:45] Unknown Speaker 72:  
 We're going to be running up on the year 2000 in Anchorage, Fairbanks...
 
 [04:48:49] Art Bell:  
@@ -4194,13 +4194,13 @@ Anchorage, Fairbanks? Are you sure? I thought they were two hours. They're just 
 [04:49:24] Unknown Speaker 1:  
 AM 840 KXNT.
 
-[04:49:25] Unknown Speaker 74:  
+[04:49:25] Unknown Speaker 73:  
 How much longer are you going to wait?
 
 [04:49:29] David Dow:  
 C B S News. I'm David Dow in Los Angeles. The big light show is over, but the celebration goes on. With a flick of a ceremonial switch, Mayor Richard Riordan and talk show host Jay Leno lit up the famous Hollywood sign in blinking Technicolor. The show was viewed on big screens by crowds from the Los Angeles Harbor to the San Fernando Valley, and here at the Paramount Studios at a black tie gala. The first real rain of the season held down crowds somewhat and caused some power outages in the city, but none of the outages was thought to be Y2K related. I'm David Dow in Los Angeles with more on the nation's celebration. Here's Terry Anderson in Anchorage, Alaska.
 
-[04:50:10] Unknown Speaker 75:  
+[04:50:10] Unknown Speaker 74:  
 Finally, it's Alaska's turn to ring in the year 2000. One of the last places on earth to do so. After a night of indoor cultural events ranging from Middle Eastern belly dancing to Native Eskimo drumming, thousands of people are gathered now outside on the streets of Anchorage for the fireworks display near town square. It's minus five degrees here, so the dress code is parka, hat, warm boots, and gloves. For CBS News, this is Carrie Anderson live in Anchorage town square. Now with more New Year's festivities, we go to Seattle and Patty Lane of the affiliate KIRO.
 
 [04:50:42] Patty Lane:  
@@ -4215,7 +4215,7 @@ Welcome to the new year in a big way in Washington D.C. Fireworks, music, huge c
 [04:52:29] Sam Litzinger:  
 Some the rich and famous, and some of the not so rich and famous, are welcoming in the new year in Acapulco, Mexico. CBS News reporter Adrian Bor. The
 
-[04:52:37] Unknown Speaker 76:  
+[04:52:37] Unknown Speaker 75:  
 Fireworks are exploding over Acapulco's bay, and tens of thousands of people are lining the beaches watching the show. There are dozens of boats with their mastheads lit up floating along in the bay, and on the hillside at private parties like this one in the Palos Rices neighborhood, people are dancing, hugging, and wishing each other a feliz año nuevo, happy new year.
 
 [04:53:00] Sam Litzinger:  
@@ -4314,7 +4314,7 @@ Many police around.
 [04:59:16] Art Bell:  
 I see. So you you you're comfortable with the protection of all the police?
 
-[04:59:20] Unknown Speaker 77:  
+[04:59:20] Unknown Speaker 76:  
 Well,
 
 [04:59:22] Caller 39:  
@@ -4389,7 +4389,7 @@ Both, sir. All right, I got you. Well, God bless. Thank you, and take care. Law 
 [05:01:29] Art Bell:  
 I got my fortunes. Oh, you're scaring me here. He's exactly right.
 
-[05:01:39] Unknown Speaker 78:  
+[05:01:39] Unknown Speaker 77:  
 All right. Oh no!
 
 [05:01:43] Art Bell:  
@@ -4520,7 +4520,7 @@ All right. Listening
 [05:06:30] Art Bell:  
 To it over the phone might make it a little harder, but it might. But I mean, you'll hear it pretty well. You ready? Uh huh. All right.
 
-[05:06:36] Unknown Speaker 79:  
+[05:06:36] Unknown Speaker 78:  
 Okay, here we go. Ricky Nelson traveling in.
 
 [05:06:42] Art Bell:  
@@ -4733,7 +4733,7 @@ So yeah, hit me with your rhythm
 [05:22:23] Art Bell:  
 Stick. All right. Here it comes. Listen very carefully. Oh, that's Blueway by Joe Kennedy. Oh boy, you said that awful fast. Every tone do I have to get? That worries me. All
 
-[05:22:36] Unknown Speaker 80:  
+[05:22:36] Unknown Speaker 79:  
 Right. Sway's with a. Okay, that's
 
 [05:22:40] Caller 45 (Tom):  
@@ -4781,7 +4781,7 @@ It's a group called the Kalin Twins, and the name of the song is When and You Lo
 [05:24:09] Caller 45 (Tom):  
 I want to ask you one last thing. Was did you ever heard that one last kiss version by Pearl Jam?
 
-[05:24:14] Unknown Speaker 81:  
+[05:24:14] Unknown Speaker 80:  
 Oh
 
 [05:24:14] Art Bell:  
@@ -4862,7 +4862,7 @@ Not real happy. You got to admit
 [05:28:30] Art Bell:  
 Good. The guy's good, right? All right. Well, you you get to take his name and address and write write out the check. I can't believe it. In the last minute here.
 
-[05:28:40] Unknown Speaker 82:  
+[05:28:40] Unknown Speaker 81:  
 For my contest, I'd be [unclear: crap] right now.
 
 [05:28:45] Art Bell:  
@@ -4871,7 +4871,7 @@ I can't believe that guy. He was really too good. Honolulu, Honolulu. Yes, comin
 [05:28:54] Art Bell:  
 And down in the Tahitian Islands. Coming up. All right. Well, I don't feel like saying anything else. I just lost a hundred dollars.
 
-[05:29:04] Unknown Speaker 83:  
+[05:29:04] Unknown Speaker 82:  
 That's the best contest you'll ever have.
 
 [05:29:06] Art Bell:  
@@ -5191,7 +5191,7 @@ Well, I guess Anchorage is increasing pretty much, but up here in Fairbanks, it 
 [05:49:21] Art Bell:  
 Well, I would really like to come back to Alaska, and I told my wife I wanted to come to Alaska, and she said, " Well, fine, buy a fur coat, and if you buy me a fur coat, I'll go. And so I bought her a fur coat, and I really ought to book a flight up to Fairbanks.
 
-[05:49:37] Unknown Speaker 85:  
+[05:49:37] Unknown Speaker 83:  
 Oh,
 
 [05:49:38] Caller 48 (Chris):  
@@ -5277,7 +5277,7 @@ And all right, sir, I've got a scoot. As a matter of fact, I didn't do a break, 
 [05:55:31] Art Bell:  
 You know that reminds me. We just had a commercial by Larry King, the first one I've ever had. I was on Larry's show, and he promised me he would come on my program. A promise he has not kept yet. So any of you with connections to Larry King, email him, write him, remind him he promised to come on my program, and he's been back trying to get me back on his program again. And I sent a message back to the producer, now a new person, and said Larry promised to come on mine. So if you have any sway with Larry, remind him he promised to come on my program, and I promised to play this record. So here it is. Couldn't let the night go without it. I'm Art Bell.
 
-[05:57:06] Unknown Speaker 86:  
+[05:57:06] Unknown Speaker 84:  
 AM 840 KXNT.
 
 [05:58:06] Ross Mitchell:  
@@ -5286,7 +5286,7 @@ Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. E
 [05:58:44] Art Bell:  
 Well, this absolutely marks my longest show. It's going to be an eight-hour show in about twenty-four and a half minutes, and it will be the new year in Samoa, which is the last time zone at the top of this coming hour, and we will have gone all the way around.
 
-[05:59:03] Unknown Speaker 87:  
+[05:59:03] Unknown Speaker 85:  
 I know your daddies are so petty.
 
 [05:59:05] Art Bell:  
@@ -5430,7 +5430,7 @@ I predict for the population of Pahrump to increase thirty thousand more.
 [06:04:00] Art Bell:  
 Thirty thousand in one year? Double. Oh man. You could be right. The freeway. Yeah. Freeway is why. Yeah, I know. Population of Pahrump doubles in one year. That would be too much.
 
-[06:04:19] Unknown Speaker 89:  
+[06:04:19] Unknown Speaker 86:  
 Yeah.
 
 [06:04:21] Art Bell:  
@@ -5502,7 +5502,7 @@ Sure. You
 [06:07:25] Art Bell:  
 Know, so I was very honored. Sure thing. And I, I'm pleased that he has such good taste as to listen to the same radio as I do. Oh, that's kind. But I did not know it was in that magazine.
 
-[06:07:37] Unknown Speaker 90:  
+[06:07:37] Unknown Speaker 87:  
 Oh
 
 [06:07:37] Art Bell:  
@@ -5769,13 +5769,13 @@ The show. Well, you know we we were going to have a big New Year's party tonight
 [06:18:21] Art Bell:  
 That's it, folks. That's eight hours in a row.
 
-[06:18:23] Unknown Speaker 91:  
+[06:18:23] Unknown Speaker 88:  
 Boy, long haul.
 
 [06:18:25] Art Bell:  
 Long haul, but it was fun.
 
-[06:18:27] Unknown Speaker 91:  
+[06:18:27] Unknown Speaker 88:  
 Happy New Year, everyone.
 
 [06:18:28] Art Bell:  

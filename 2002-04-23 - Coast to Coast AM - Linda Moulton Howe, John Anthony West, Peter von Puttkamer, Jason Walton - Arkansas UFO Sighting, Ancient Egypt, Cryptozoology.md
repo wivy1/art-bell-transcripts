@@ -347,7 +347,7 @@ That's right.
 [00:25:48] Art Bell:  
 Hello. The satanic feminist. You know, there's a lot of people say it. Well, they're all satanic.
 
-[00:26:00] Unknown Speaker 5:  
+[00:26:00] Unknown Speaker 4:  
 Coast to Coast AM with Art Bell. Anyone for a dentist?
 
 [00:26:03] Art Bell:  
@@ -698,7 +698,7 @@ Ninety-four workers at the two airports closest to Washington D.C. Have been arr
 [00:54:48] Jason Walker:  
 Still no official word on what caused two trains to be on the same track Tuesday near Los Angeles. That collision between the commuter and freight train killed two people and hurt as many as 250. This eyewitness says he and several others immediately began to help the injured.
 
-[00:55:03] Unknown Speaker 9:  
+[00:55:03] Unknown Speaker 5:  
 We tried to get people off as quickly as we could. We commandeered a ladder and put that up. They started taking people off because I was afraid there was going to be a fire. And within a couple of minutes, the emergency units started responding.
 
 [00:55:17] Jason Walker:  
@@ -858,22 +858,22 @@ All right, that that's the first cut, and that's about the Jersey Devil, and thi
 [01:16:48] Laura Luder:  
 There's just the immense curiosity that builds up behind this legend. How can it be a hoax when all of this stuff has happened? How could all of these people have seen it? Is it really the Thirteenth Child? Is it a biological creature we haven't found yet? What is it?
 
-[01:17:05] Unknown Speaker 10:  
+[01:17:05] Unknown Speaker 6:  
 The Jersey Devil has been called the official state demon of the state of New Jersey. All states have state birds, butterflies, fish, but New Jersey is the only one with a demon.
 
-[01:17:16] Unknown Speaker 11:  
+[01:17:16] Unknown Speaker 7:  
 The Jersey Devil has a number of forms. Quite a few monsters just have maybe one form that they're known for, but the Jersey Devil has been anything from a demonic type of shape. One of its most common features, kind of gargoyle looking, with a horse-like head, bat wings. Put that all together, it makes it a kind of a different, unexplained monster.
 
 [01:17:38] Art Bell:  
 And then finally, on the scream of the Jersey Devil.
 
-[01:17:43] Unknown Speaker 12:  
+[01:17:43] Unknown Speaker 8:  
 Yeah, we're all in. Yeah, I'm good. All right, let's keep going. Mary, Lori, hear something?
 
-[01:17:51] Unknown Speaker 13:  
+[01:17:51] Unknown Speaker 9:  
 Yeah, I do.
 
-[01:17:53] Unknown Speaker 14:  
+[01:17:53] Unknown Speaker 10:  
 We we've come across the Jersey Devil screech a couple times collectively, the people in the group, and it sounded like machinery and a woman and an animal all combined.
 
 It sent chills up my spine.
@@ -965,7 +965,7 @@ Oslo, Norway.
 [01:24:15] Art Bell:  
 Coast to Coast AM with Art Bell.
 
-[01:24:18] Unknown Speaker 18:  
+[01:24:18] Unknown Speaker 11:  
 Coast to Coast and worldwide.
 
 [01:25:27] Caller 9 (Kayla):  
@@ -1167,19 +1167,19 @@ All right, let's play that segment. Here on the chupacabra. Here is Bob.
 [01:44:18] Bob Buck:  
 Not an animal. I think you'd really want to upset. Anything can kill a healthy 1,500 pound bull. Run it down and kill it. I don't think most people would really want to come face to face with it.
 
-[01:44:33] Unknown Speaker 22:  
+[01:44:33] Unknown Speaker 12:  
 And one night, we can hear rattling noises. Cages were bent in. Some of them just the wounds were in the neck. The ones that were laid on the floor, but the ones that were still in their cages, it seems like whatever it was was pulling the rabbits out of the cages.
 
 [01:44:49] Art Bell:  
 All right, and here's one more eyewitness.
 
-[01:44:53] Unknown Speaker 23:  
+[01:44:53] Unknown Speaker 13:  
 I personally do not believe or disbelieve on the chupacabra. I take it that the people that see these witnesses aren't lying, aren't crazy, aren't drunk, and that well, illusions don't kill animals. It's definitely a creature, and once you determine that, then you look at the evidence to try to determine what this creature may be.
 
 [01:45:16] Art Bell:  
 Okay, let's move back one more time to the actual eyewitness accounts.
 
-[01:45:21] Unknown Speaker 22:  
+[01:45:21] Unknown Speaker 12:  
 And one night, we could hear rattling noises. Cages were bent in. Some of them just the wounds were in the neck. The ones that were laid on the floor, but the ones that were still in their cages, it seems like whatever it was was pulling the rabbits out of the cages.
 
 [01:45:41] Art Bell:  
@@ -1486,13 +1486,13 @@ The Cadborosaurus, the serpent, was about 20 feet, probably from the beach. It w
 [02:15:28] Don Berends:  
 We proceeded to land, and we landed beside this log that moved. We then realized that it was the Cadborosaurus. There
 
-[02:15:36] Unknown Speaker 24:  
+[02:15:36] Unknown Speaker 14:  
 Was this huge neck and head came out of the water, and about 15 feet maybe behind that, big curve of a body with fins, and about another 15 feet behind that was the second fin. Second thing,
 
 [02:15:55] Art Bell:  
 And then here is yet one other.
 
-[02:16:00] Unknown Speaker 25:  
+[02:16:00] Unknown Speaker 15:  
 There's got to be some reason this animal comes into this part of the world. The sea serpents and these mysterious animals are sighted all over the place, all over the world, in every sea. But this animal is sighted every year, and we just have to think that it's here for some purpose, whether that's reproductive reasons. And if it wasn't for the fact that you have hundreds of people seeing exactly the same thing, there probably wouldn't be a point to all this. But it's the one thing that drives us all on.
 
 [02:16:33] Art Bell:  
@@ -1682,7 +1682,7 @@ That's right.
 [02:25:50] Art Bell:  
 Hello. The satanic feminist. You know, there's a lot of people that say, "Well, they're all satanic."
 
-[02:26:02] Unknown Speaker 5:  
+[02:26:02] Unknown Speaker 4:  
 Coast to Coast AM with Art Bell. Anyone for a dentist?
 
 [02:26:06] Art Bell:  
@@ -1812,7 +1812,7 @@ All right. We're going to hear from Dean Harrison now, and we're going to follow
 [02:37:31] Dean Harrison:  
 The favorite means of death of animals by the Yowie: decapitation, a quick break of the neck, and bodily dismemberment. All those things don't sit very well with me.
 
-[02:37:42] Unknown Speaker 26:  
+[02:37:42] Unknown Speaker 16:  
 I was told we have kangaroos, wallabies, wombats, everything, but what I heard behind that bush is something I have never heard, and nor could I describe that roar to anybody. It was so menacing, so savage, and it was directed at me. It made the hair on my neck literally stand up. I break out into goose pimples every time I think about it.
 
 [02:38:09] Art Bell:  
@@ -1996,7 +1996,7 @@ Yeah.
 [02:50:30] Art Bell:  
 Regarding the sightings of Bigfoot, that really would account for a lot. Yep. Well, I don't know why I like monsters, but I do. Sitting here doing the show, talking to you, I like monsters, but in seeing one, no, thank you. Listen, we'll hold you around.
 
-[02:50:45] Unknown Speaker 23:  
+[02:50:45] Unknown Speaker 13:  
 Believe or disbelieve on the chupacabra.
 
 [02:50:48] Art Bell:  
@@ -2468,7 +2468,7 @@ Yes, and check your local listings. And June 25th at ten o'clock.
 [03:23:17] Art Bell:  
 All right. See if you can email that to me, and we'll get those times on again for the show, and we'll be right back with Peter.
 
-[03:23:59] Unknown Speaker 28:  
+[03:23:59] Unknown Speaker 17:  
 Art and special guest George Carlin.
 
 [03:24:03] George Carlin:  
@@ -2480,7 +2480,7 @@ George, a twenty-five would turn entire continents over.
 [03:24:23] George Carlin:  
 Ah, now you're talking, Art.
 
-[03:24:27] Unknown Speaker 28:  
+[03:24:27] Unknown Speaker 17:  
 Coast to Coast AM with Art Bell, weeknights on this station.
 
 [03:25:31] Art Bell:  
@@ -2507,7 +2507,7 @@ On the international line, you're on the air. Where are you, please?
 [03:25:46] Caller 8:  
 Oslo, Norway.
 
-[03:25:47] Unknown Speaker 18:  
+[03:25:47] Unknown Speaker 11:  
 Coast to Coast AM with Art Bell. Coast to Coast and worldwide.
 
 [03:25:58] Art Bell:  

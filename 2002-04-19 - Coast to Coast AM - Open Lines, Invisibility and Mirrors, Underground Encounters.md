@@ -1484,7 +1484,7 @@ I'm in Missouri.
 [01:43:46] Art Bell:  
 Missouri.
 
-[01:43:48] Unknown Speaker 10:  
+[01:43:48] Unknown Speaker 8:  
 Okay.
 
 [01:43:49] Caller 22:  
@@ -1565,13 +1565,13 @@ So you got to be real careful.
 [01:46:18] Art Bell:  
 Well, weren't you a little concerned headed for the door of Circuit City with a DVD?
 
-[01:46:21] Unknown Speaker 11:  
+[01:46:21] Unknown Speaker 9:  
 Oh,
 
 [01:46:21] Caller 22:  
 Yeah, it gets real risky. That's why.
 
-[01:46:24] Unknown Speaker 12:  
+[01:46:24] Unknown Speaker 10:  
 Ha!
 
 [01:46:25] Caller 22:  
@@ -1750,7 +1750,7 @@ Hold, hold it right there. Can you hold on through the break? Sure. All right, g
 [01:51:50] Art Bell:  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Gray's at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free one eight eight eight seven two seven fifty five zero five for just thirty nine ninety five. You get two free issues, fourteen for the price of twelve, the number to subscribe is one eight eight eight seven two seven fifty five zero five. Or log on artbel. dot com, hit the library link to the secure server to order. Call now one eight eight eight seven two seven five five zero five. No matter what time you catch Coast to Coast AM with Art Bell, it's always midnight in the desert. Wildcard line, you're on the air,
 
-[01:52:57] Unknown Speaker 13:  
+[01:52:57] Unknown Speaker 11:  
 Huh?
 
 [01:52:58] Caller 24 (Anne):  
@@ -2279,7 +2279,7 @@ That's pretty heavy. Tell your parents, Art said All right.
 [02:24:47] Caller 2:  
 Thank you.
 
-[02:24:48] Unknown Speaker 14:  
+[02:24:48] Unknown Speaker 12:  
 Nice.
 
 [02:24:48] Art Bell:  
@@ -2526,7 +2526,7 @@ Sure. You said it was at like the. I never heard about it. So it was at the Clin
 [02:40:33] Art Bell:  
 You know, yes, they did. They did a whole big deal on this. As a matter of fact, they had this man on Crossfire and programs like Crossfire.
 
-[02:40:45] Unknown Speaker 15:  
+[02:40:45] Unknown Speaker 13:  
 Wow.
 
 [02:40:46] Art Bell:  
@@ -3202,13 +3202,13 @@ Sure.
 [03:22:39] Art Bell:  
 Okay, Mark, hold tight. All right, and that's exactly what we're going to do. Well, down to ten thousand feet below the surface, but at about a mile and a half, Mark and two others found what to me sounds very much like an alien craft. And so I think the next logical step, having heard what we all just did, is to get a number and get hold of one or both of the other parties and proceed. What do you think? Coast to coast, am with Art Bell, where the minds of millions meet.
 
-[03:24:02] Unknown Speaker 16:  
+[03:24:02] Unknown Speaker 14:  
 Do you ever consider taking one of your own spoons and putting it up in front of the webcam?
 
 [03:24:07] Art Bell:  
 Yes.
 
-[03:24:07] Unknown Speaker 16:  
+[03:24:07] Unknown Speaker 14:  
 And then you, at a certain time, having everybody watching that moment, concentrate and try to bend it.
 
 [03:24:11] Art Bell:  
@@ -3265,7 +3265,7 @@ Too. You mean like the sizzle?
 [03:25:34] Art Bell:  
 Like the crying? Like listen. Yeah,
 
-[03:25:36] Unknown Speaker 16:  
+[03:25:36] Unknown Speaker 14:  
 I don't know if I like that sound.
 
 [03:25:43] Art Bell:  
@@ -3435,7 +3435,7 @@ It's a good story.
 [03:34:58] Caller 34:  
 So you know, another thing with the cops too is the fact that I seem that lady brings up a good point about that. That I've you know.
 
-[03:35:05] Unknown Speaker 17:  
+[03:35:05] Unknown Speaker 15:  
 Oh,
 
 [03:35:06] Art Bell:  
@@ -3841,25 +3841,25 @@ This one I'll remember for a while. Will I follow up with Mark? You bet. Listen,
 
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free one eight eight eight seven two seven fifty five zero five for just thirty nine ninety five. You get two free issues, fourteen for the price of The number to subscribe is one eight eight eight seven two seven fifty five zero five. Or log on artbell dot com, hit the library link to the secure server to order. Call now one eight eight eight seven two seven five five zero five. One thing's for certain, anything can happen on coast to coast AM. No ands, ifs, or buts about it.
 
-[03:52:57] Unknown Speaker 18:  
+[03:52:57] Unknown Speaker 16:  
 I'm with a society. Sorry, it's not the Masons. It's
 
-[03:53:01] Unknown Speaker 19:  
+[03:53:01] Unknown Speaker 17:  
 An offshoot called the Mystical Order of the Declawed Gerbil.
 
 [03:53:04] Art Bell:  
 And you lying sucker, the Mystical Order of the Declawed Gerbil. My eye. I don't believe it for a second. Oh really? Declawed Gerbil. no such thing.
 
-[03:53:15] Unknown Speaker 18:  
+[03:53:15] Unknown Speaker 16:  
 Oh yeah, we. It's a it's a rigorous process to get in.
 
 [03:53:21] Art Bell:  
 Yeah, I'm sure it is, and I'm sure a lot of your members end up in the hospital too. Goodbye. You're out of here, Mister Porter. The declawed gerbil. My butt.
 
-[03:53:33] Unknown Speaker 18:  
+[03:53:33] Unknown Speaker 16:  
 That. That I
 
-[03:54:00] Unknown Speaker 20:  
+[03:54:00] Unknown Speaker 18:  
 Network
 
 [03:54:05] Pete Combs:  

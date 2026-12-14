@@ -88,7 +88,7 @@ And and you know they're trying to ship this. One of the proposals is to ship fr
 [00:13:04] Art Bell:  
 Holy mackerel, 43 states.
 
-[00:13:07] Unknown Speaker 5:  
+[00:13:07] Unknown Speaker 3:  
 Yep.
 
 [00:13:08] Harry Reid:  
@@ -217,13 +217,13 @@ Well, it's you know every time we have about four thousand things to talk about,
 [00:26:39] Art Bell:  
 Well, I just slammed the most current thing on you, Brad. That that people have been Friday night after I told that story, I read the email on the air. We, I was just Swampthuth called.
 
-[00:26:50] Unknown Speaker 7:  
+[00:26:50] Unknown Speaker 5:  
 Oh
 
 [00:26:50] Brad Steiger:  
 Yeah,
 
-[00:26:50] Unknown Speaker 8:  
+[00:26:50] Unknown Speaker 6:  
 Yeah.
 
 [00:26:51] Art Bell:  
@@ -265,7 +265,7 @@ Sure, sure.
 [00:28:36] Art Bell:  
 But something is here, and now increasingly manifesting itself to be seen with these balls of light. I
 
-[00:28:45] Unknown Speaker 9:  
+[00:28:45] Unknown Speaker 7:  
 Oh,
 
 [00:28:45] Brad Steiger:  
@@ -340,7 +340,7 @@ Oh, I took a swing. I was going to cold cock it.
 [00:36:36] Art Bell:  
 Brad, hold on, hold it right there. That's a great place to to break. you have to ask yourself if you were confronted with a being from somewhere else or somewhere else, whatever it would be, a dead, dead flat in front of you. Would you rear back, clench your fists, and give it a good one, or would you turn around and halt? But or would you be frozen? I suppose any of the above reactions are possible. I'm Art Bell. This is Coast to Coast AM. Now there's the thunder, and here's Brad. All right, Brad. You know, rarely do we get a first-hand account like the officer gave and like you're about to give. I mean, you actually went through this yourself. So
 
-[00:37:37] Unknown Speaker 10:  
+[00:37:37] Unknown Speaker 8:  
 Yeah,
 
 [00:37:38] Brad Steiger:  
@@ -691,7 +691,7 @@ I do too, and and certainly a richer oxygen mixture would have been needed.
 [01:00:59] Brad Steiger:  
 Yeah.
 
-[01:00:59] Unknown Speaker 11:  
+[01:00:59] Unknown Speaker 9:  
 Mm-hmm.
 
 [01:01:00] Art Bell:  
@@ -835,7 +835,7 @@ And I think it's interesting how we have made this incredible discovery that som
 [01:11:44] Art Bell:  
 Hold it right there. We'll be right back. I'm Art Bell.
 
-[01:11:50] Unknown Speaker 8:  
+[01:11:50] Unknown Speaker 6:  
 Yeah.
 
 [01:11:54] Art Bell:  
@@ -1225,7 +1225,7 @@ Did you speak with him about it?
 [01:28:41] Brad Steiger:  
 Oh yeah, yeah. I mean, this was. What had his? This was during WW2. So when he went into the navy,
 
-[01:28:49] Unknown Speaker 15:  
+[01:28:49] Unknown Speaker 10:  
 Yeah,
 
 [01:28:50] Brad Steiger:  
@@ -1246,7 +1246,7 @@ I just hope someone from the hometown isn't listening now, because okay,
 [01:29:20] Art Bell:  
 But I mean, did the doctors actually go that far out on a limb to say it was a residual tail, or it was just
 
-[01:29:27] Unknown Speaker 17:  
+[01:29:27] Unknown Speaker 11:  
 Yeah,
 
 [01:29:28] Brad Steiger:  
@@ -1320,7 +1320,7 @@ Yeah, yeah.
 [01:32:07] Caller 1 (Dave):  
 People, I really appreciate you describing that that story that you had with them. You also mentioned that in those spheres, besides people seeing reptiles, right, right. They also you you mentioned hooded master,
 
-[01:32:20] Unknown Speaker 18:  
+[01:32:20] Unknown Speaker 12:  
 Yes.
 
 [01:32:21] Caller 1 (Dave):  
@@ -1377,7 +1377,7 @@ Yes. Yes.
 [01:34:22] Caller 2 (Lee):  
 Okay, about ten years ago, when I was living in Washington D.C., right on 16th Street, about 24 blocks from the White House, I was, I had my back to the wall that divides the kitchen from the living area, and my neighbor from down the hall and my 18 year old daughter, we were all standing there in like a little conversation circle. In the middle of the comp, we were talking about finding a bigger apartment, and all of a sudden, this ball at eye level, traveling, oh, I don't know, I guess you'd say about maybe 10 miles an hour. It's kind of hard to judge that, but it's moving, right? It comes from the direction of the window. When we first spotted it, it was coming from that direction. I didn't see it actually come through that window Because I didn't spot it till it was actually in the room. You see what I'm saying?
 
-[01:35:19] Unknown Speaker 19:  
+[01:35:19] Unknown Speaker 13:  
 Right.
 
 [01:35:19] Caller 2 (Lee):  
@@ -1428,7 +1428,7 @@ Yes. Yes. And it is distinctly different because if one of the ladies in her sto
 [01:38:38] Art Bell:  
 So.
 
-[01:38:39] Unknown Speaker 21:  
+[01:38:39] Unknown Speaker 14:  
 Absolutely.
 
 [01:38:40] Brad Steiger:  
@@ -1560,7 +1560,7 @@ Us. How do you know that?
 [01:45:11] Caller 4 (Bob):  
 Because it it started out in front of the car, and as soon as we turned the lights on, it it went and it moved through the branches of the trees, maneuvered through the branches of the trees at a velocity you wouldn't believe. It was incredible. Yeah.
 
-[01:45:27] Unknown Speaker 22:  
+[01:45:27] Unknown Speaker 15:  
 Again,
 
 [01:45:28] Brad Steiger:  
@@ -1928,7 +1928,7 @@ Well, I'm not either. But but I'm I guess what's changed is my attitude is that 
 [02:00:37] Art Bell:  
 I certainly agree with that. Oh my God, this photograph. When you when we get off the air, you've got to go.
 
-[02:00:42] Unknown Speaker 25:  
+[02:00:42] Unknown Speaker 16:  
 Oh,
 
 [02:00:43] Brad Steiger:  
@@ -2320,7 +2320,7 @@ Yes, it is. And so, so this is a very good message From the Art Bell show becaus
 [02:40:42] Art Bell:  
 What is the best way these days to contact your senator? Is it sending an actual letter? Is it email? I know letters are a hard thing in Washington.
 
-[02:40:51] Unknown Speaker 26:  
+[02:40:51] Unknown Speaker 17:  
 No
 
 [02:40:52] Harry Reid:  

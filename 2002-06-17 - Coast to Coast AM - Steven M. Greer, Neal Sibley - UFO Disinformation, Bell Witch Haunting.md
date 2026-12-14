@@ -1701,7 +1701,7 @@ Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rocki
 [02:06:24] Art Bell:  
 It is. Good morning, everybody. This this Bell Witch story really is beginning to seriously bother me, and I'll tell you why. There are certain things about my family that I would never tell you, and will never tell you. And you know, I think that's probably true of everybody everywhere, isn't it? know certain family things, right? So that's that's all I'll say about that. But when I was young, we had a cane in our family, and the cane hung over the the fireplace. It was over our, you know, up on the mantle over the fireplace. And that cane traveled with us, I guess, ever since I could first remember it being there, and until I went into the Air Force. And then after I was in the Air Force, this is you know 22 years after I'm born, my parents divorce. My father took possession of this cane. Now, what what was it about this cane? This cane had been in our family since the Mayflower. Actually, since the Mayflower, and the cane traced every Arthur Bell name going all the way back that far, the Mayflower. And my father, at the divorce, came into possession of the cane, and then it disappeared. And I've asked my mom about it a bunch of times, and it's just you know it's gone. And she says she's sorry she ever let my dad keep possession of the cane that it should have gone to me. But that cane had our family history on And so I don't claim any connection to this Bell Witch thing at all in any way. But then again, I don't know my full family history. That cane just disappeared. It is the Bell Witch. Remember, now I was born in North Carolina, right? And and it is my birthday today, and I am a Bell. Now, I you know that's just probably a lot of coincidence, but it is it is starting to freak me out. Anyway, the story is not mine. It's Neal's, and we were to the point where with Neal, where it was beginning to to affect Neal personally, and that's exactly what we'll get back to in a moment. all right, Neal. Let us continue with your story.
 
-[02:09:05] Unknown Speaker 7:  
+[02:09:05] Unknown Speaker 2:  
 All
 
 [02:09:06] Neal Sibley:  
@@ -1758,7 +1758,7 @@ Yeah. After I was warned by, evidently the Lord, you know, to not change the tit
 [02:12:53] Art Bell:  
 Sounds like some preacher would say,
 
-[02:12:55] Unknown Speaker 8:  
+[02:12:55] Unknown Speaker 3:  
 Yeah.
 
 [02:12:56] Neal Sibley:  

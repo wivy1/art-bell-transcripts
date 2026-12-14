@@ -724,7 +724,7 @@ Uh huh.
 [01:01:24] Art Bell:  
 And in would go Bill. And knock knock. Who's there? Art Bell. Well. you're dead.
 
-[01:02:15] Unknown Speaker 3:  
+[01:02:15] Unknown Speaker 1:  
 Gotta
 
 [01:02:44] Art Bell:  
@@ -2093,7 +2093,7 @@ Yes.
 [02:04:22] Art Bell:  
 Uh huh. Right. All right. Well, listen, I got to go. Thank you. I'm Art Bell from the High Desert. We're talking a what if. It's all about Planet X, and soon, if it's true, there'll be photographs, folks.
 
-[02:05:10] Unknown Speaker 9:  
+[02:05:10] Unknown Speaker 2:  
 You went away, but I can't make
 
 [02:05:53] Ross Mitchell:  
