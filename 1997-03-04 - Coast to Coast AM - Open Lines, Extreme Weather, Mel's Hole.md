@@ -2242,79 +2242,79 @@ I thought they were full of baloney. They said that their leader came from a spa
 [01:55:05] Art Bell:  
 Well, I used to be able to comment on this kind of stuff, but now that I'm a member of the CFR Trilateral Commission and and well, I shouldn't let it slip, the CFR too. I just can't comment on this kind of stuff anymore. But I appreciate the call. West of the Rockies, you're on the air. Hello.
 
-[01:55:20] Caller 35:  
+[01:55:20] Caller 35 (Garland):  
 Hello.
 
 [01:55:21] Art Bell:  
 Hi there.
 
-[01:55:22] Caller 35:  
+[01:55:22] Caller 35 (Garland):  
 Hi. It's Garland from Everett.
 
 [01:55:24] Art Bell:  
 Everett, Washington.
 
-[01:55:25] Caller 35:  
+[01:55:25] Caller 35 (Garland):  
 Everett, Washington.
 
 [01:55:26] Art Bell:  
 Okay. Turn your radio off up there,
 
-[01:55:29] Caller 35:  
+[01:55:29] Caller 35 (Garland):  
 Got the television on.
 
 [01:55:31] Art Bell:  
 They turn the TV off.
 
-[01:55:33] Caller 35:  
+[01:55:33] Caller 35 (Garland):  
 Oh, there you go.
 
 [01:55:35] Art Bell:  
 Stereo. Any other noise-making devices? Turn them off.
 
-[01:55:38] Caller 35:  
+[01:55:38] Caller 35 (Garland):  
 That's all I got.
 
 [01:55:39] Art Bell:  
 All right.
 
-[01:55:41] Caller 35:  
+[01:55:41] Caller 35 (Garland):  
 Yeah, about that comet.
 
 [01:55:44] Art Bell:  
 The comet Hale-Bopp. Yes.
 
-[01:55:47] Caller 35:  
+[01:55:47] Caller 35 (Garland):  
 Yeah. Do you think it'll hit Earth?
 
 [01:55:50] Art Bell:  
 Do I think it'll hit Earth?
 
-[01:55:52] Caller 35:  
+[01:55:52] Caller 35 (Garland):  
 Yes.
 
 [01:55:53] Art Bell:  
 Probably.
 
-[01:55:54] Caller 35:  
+[01:55:54] Caller 35 (Garland):  
 Oh boy. What time? I mean, what date?
 
 [01:56:00] Art Bell:  
 April first.
 
-[01:56:01] Caller 35:  
+[01:56:01] Caller 35 (Garland):  
 April first. Two days from my girl's birthday.
 
 [01:56:05] Art Bell:  
 No, dear. It's not going to hit Earth. Its closest approach will be 123 million miles away.
 
-[01:56:11] Unknown Speaker 14:  
+[01:56:11] Caller 35 (Garland):  
 Oh.
 
 [01:56:11] Art Bell:  
 Okay.
 
-[01:56:12] Unknown Speaker 14:  
+[01:56:12] Caller 35 (Garland):  
 Okay.
 
 [01:56:13] Art Bell:  
@@ -2440,7 +2440,7 @@ I was gonna. That's what I was going about. One of the things. Do the wild thing
 [01:59:47] Caller 38 (Jeff):  
 Make these the best.
 
-[01:59:47] Unknown Speaker 15:  
+[01:59:47] Unknown Speaker 14:  
 All
 
 [01:59:47] Art Bell:  
@@ -2458,7 +2458,7 @@ Yes, sir. I was wondering what might be the best time to view the comet these da
 [02:00:01] Art Bell:  
 Where? About an hour to an hour and a half before your local sunrise.
 
-[02:00:07] Unknown Speaker 16:  
+[02:00:07] Unknown Speaker 15:  
 Okay.
 
 [02:00:08] Art Bell:  
@@ -2470,7 +2470,7 @@ Know when I see it.
 [02:00:23] Art Bell:  
 And if you've got binoculars or a little eyepiece of some kind, it will be startlingly clear.
 
-[02:00:30] Unknown Speaker 17:  
+[02:00:30] Unknown Speaker 16:  
 Great.
 
 [02:00:31] Art Bell:  
@@ -2674,7 +2674,7 @@ Thanks, sir.
 [02:06:53] Art Bell:  
 Right, thank you. From a member. We'll be right back. Here's a little song about the devil. That's right, is.
 
-[02:07:51] Unknown Speaker 18:  
+[02:07:51] Unknown Speaker 17:  
 You’re listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code seven zero two seven twenty seven one two two two, and the wild card line is area code seven zero two seven twenty seven one two nine five. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio
 
 [02:08:59] Ross Mitchell:  
@@ -2880,7 +2880,7 @@ Mm-hmm.
 [02:15:19] Art Bell:  
 It'll it'll happen.
 
-[02:15:20] Unknown Speaker 19:  
+[02:15:20] Unknown Speaker 18:  
 Mm-hmm.
 
 [02:15:21] Art Bell:  
@@ -3253,7 +3253,7 @@ Please send me a copy of that. I think it's because there's so many cat lovers a
 [02:26:44] Art Bell:  
 That's true. Thank you very much for the call. And my cat Comet, by the way, Comet Report, is doing so well. Comet now spends 80 percent of his time out with the rest of us, as opposed to being under the bed, it used to be the other way around. You would only come out when people went to sleep. Now, Comet comes out and is becoming a social cat. I mean, not completely social, mind you. He has yet to intentionally come up and rub up against me, but that day is coming. That day is coming, and I can pick him up and I can cuddle him. It's a really weird thing. I can pick Comet up and cuddle him, but he doesn't like sitting on laps. But boy, if you cuddle him, he'll start to purr. Ooh, Comet is my wild cat, and when I say wild, we're talking ten on a scale of ten, this cat was get me near a human, and I'm going to bite him and scratch him and die if I have to stay, you know, that kind of wild. So that's a long way. We've come a long way. It's been about what nine or ten months. Breaking here at the bottom of the hour. I'm your trilateral guy at CBC. This
 
-[02:28:18] Unknown Speaker 20:  
+[02:28:18] Unknown Speaker 19:  
 Is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [02:28:53] Ross Mitchell:  
@@ -3384,7 +3384,7 @@ Talk
 [02:32:58] Art Bell:  
 About dumb.
 
-[02:33:00] Unknown Speaker 21:  
+[02:33:00] Unknown Speaker 20:  
 Dumb.
 
 [02:33:02] Caller 51:  
@@ -3516,7 +3516,7 @@ Well, I think there are more risks involved in in in terrestrial production of o
 [02:35:37] Caller 52 (Stephen):  
 That's true. And then the the trucker tonight who said he has lost time and had the same song.
 
-[02:35:44] Unknown Speaker 22:  
+[02:35:44] Unknown Speaker 21:  
 Yep.
 
 [02:35:44] Caller 52 (Stephen):  
@@ -3633,7 +3633,7 @@ I'm a son of God.
 [02:40:08] Art Bell:  
 You're this. You're the son of God. A son of God. A son of God. A god or the god. I think we all are. So God is within it all, and so your your godliness is in that sense.
 
-[02:40:24] Unknown Speaker 23:  
+[02:40:24] Unknown Speaker 22:  
 Sure.
 
 [02:40:24] Art Bell:  
@@ -3909,10 +3909,10 @@ Well, you're wonderful, Art, and thanks for your, your keeping me awake all nigh
 [02:47:32] Art Bell:  
 All right, my friend. Take care, and report immediately to the John Birch Society. All right. Well, we're going to pause here. And again, if you want proof of my power in my recent trilateral association, check out the Las Vegas Sun newspaper. I ordered them to print an article. You'll see it.
 
-[02:48:10] Unknown Speaker 24:  
+[02:48:10] Unknown Speaker 23:  
 This is CBC.
 
-[02:48:30] Unknown Speaker 25:  
+[02:48:30] Unknown Speaker 24:  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first-time caller line at area code seven zero two seven twenty seven one two two two, and the wildcard line is area code seven zero two seven twenty seven one two nine five. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio
 
 [02:49:48] Ross Mitchell:  
@@ -3999,7 +3999,7 @@ Oh, I gotta write this down.
 [02:52:25] Art Bell:  
 Yep. Her name is Maria Muldaur, and you know what? She's gonna be out in Boulder City.
 
-[02:52:30] Unknown Speaker 26:  
+[02:52:30] Unknown Speaker 25:  
 Really?
 
 [02:52:31] Art Bell:  
@@ -4014,7 +4014,7 @@ That's it.
 [02:52:45] Art Bell:  
 Uh huh. That's Maria Muldaur.
 
-[02:52:47] Unknown Speaker 27:  
+[02:52:47] Unknown Speaker 26:  
 What a classic.
 
 [02:52:48] Art Bell:  
@@ -4533,7 +4533,7 @@ It's cold, about sixteen to twenty degrees below zero. And as we speak, I'm look
 [03:04:08] Caller 66:  
 Ah,
 
-[03:04:08] Unknown Speaker 28:  
+[03:04:08] Unknown Speaker 27:  
 Yeah. What?
 
 [03:04:08] Caller 66:  
@@ -4649,7 +4649,7 @@ Figures.
 [03:06:55] Caller 67 (David):  
 One more thing.
 
-[03:06:56] Unknown Speaker 29:  
+[03:06:56] Unknown Speaker 28:  
 Mm-hmm.
 
 [03:06:56] Caller 67 (David):  
@@ -4724,7 +4724,7 @@ But I've seen a drawing of it, and it looks sort of like the down you'd see on a
 [03:08:34] Art Bell:  
 Interesting. All right. Well, listen. I got a break at the bottom of the hour. Thank you very much. Take care. Just for everybody in Ohio. You people be careful out there. It's dangerous. Came
 
-[03:09:27] Unknown Speaker 30:  
+[03:09:27] Unknown Speaker 29:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:10:08] Ross Mitchell:  
@@ -4739,7 +4739,7 @@ She? You don't have to answer. There's no need
 [03:10:44] Art Bell:  
 To see. Coming to Boulder City
 
-[03:10:46] Unknown Speaker 31:  
+[03:10:46] Unknown Speaker 30:  
 Too. I'll see your belly dance, dancer, and you can be my.
 
 [03:10:53] Art Bell:  
@@ -4892,7 +4892,7 @@ Okay.
 [03:16:15] Art Bell:  
 All right, thank you. Of course, I would love to get them, but. I really, really worry when it's you know a one of a kind thing, and you're sending it, and you want to get it back. That please don't do that. You know, I never thought of that. Go out and buy a scanner, scan the stuff, and take the scanner back the next day.
 
-[03:16:34] Unknown Speaker 32:  
+[03:16:34] Unknown Speaker 31:  
 No.
 
 [03:16:35] Art Bell:  
@@ -5090,7 +5090,7 @@ I got this thing. I'm a, I'm a paramedic, and I went on a retreat, and kind of l
 [03:21:36] Caller 72 (Kate):  
 And he gave me the seat, and talks about the Antichrist. Yes, the seat says the Antichrist is.
 
-[03:21:43] Unknown Speaker 33:  
+[03:21:43] Unknown Speaker 32:  
 Me.
 
 [03:21:44] Caller 72 (Kate):  

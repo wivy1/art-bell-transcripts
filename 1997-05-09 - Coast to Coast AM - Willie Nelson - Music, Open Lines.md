@@ -778,8 +778,12 @@ Yes, sir.
 Willie, this is Gary Unger, the real writer of " Born in USA," almost titled " God Bless USA." A very important question for you, and we love you here in Clinton, Iowa.
 
 [00:52:10] Willie Nelson:  
-Yes, sir. Okay. How do you audition for Farm Aid? If you've been singing like 25 years.
+Yes, sir. Okay.
 
+[00:52:12] Caller 2 (Gary Unger):  
+How do you audition for Farm Aid? If you've been singing like 25 years.
+
+[00:52:18] Willie Nelson:  
 Well, if you want to send a tape of what you do to Farm Aid, Cambridge, Massachusetts, in care of Carolyn Mugar.
 
 [00:52:28] Caller 2 (Gary Unger):  
