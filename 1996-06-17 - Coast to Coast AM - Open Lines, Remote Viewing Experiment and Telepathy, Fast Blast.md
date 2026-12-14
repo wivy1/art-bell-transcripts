@@ -73,7 +73,7 @@ Yeah, that'd be about right. That's selective fading. It's called selective fadi
 Okay.
 
 [00:24:56] Art Bell:  
-And one thing that well, the only thing I know of that helps it directly is the select antenna that Sea Crane sells.
+And one thing that well, the only thing I know of that helps it directly is the select antenna that C. Crane sells.
 
 [00:25:03] Caller 1 (Ben):  
 Oh, okay.
