@@ -1043,100 +1043,100 @@ Very much.
 [00:47:55] Art Bell:  
 All right, thank you, sir, for the call. And with respect to the the cranky caller a little while ago, it's all right. Don't don't let it bother you all. It does not bother me. I'm used to it over the last 13 years now of doing this program. I've had lots of them, and I include them in. As far as I'm concerned, talk radio should be free, open, unlimited, and those who want to come along and take a shot at me are perfectly welcome to do it. I don't mind a bit. That's that's part of what open lines is all about, and if it's not, then it's not open lines, and I happen to believe in it. West of the Rockies, you're on the air. Hello.
 
-[00:48:36] Caller 14:  
+[00:48:36] Caller 14 (Dorothy):  
 Well, hello, Art. This is your old friend Dorothy. Hi, Dorothy. Formerly from the land of Oz,
 
 [00:48:42] Art Bell:  
 Now from
 
-[00:48:43] Caller 14:  
+[00:48:43] Caller 14 (Dorothy):  
 The land of make believe.
 
 [00:48:44] Art Bell:  
 That would be us, I guess.
 
-[00:48:46] Caller 14:  
+[00:48:46] Caller 14 (Dorothy):  
 Right.
 
 [00:48:47] Art Bell:  
 Right.
 
-[00:48:48] Caller 14:  
+[00:48:48] Caller 14 (Dorothy):  
 Listen, you know what's the guess that they've had on? That makes three that are predicting three and a half years, three years, and I know of a fourth source that's saying the same thing. The most logical to me to put up for election at this time is Charlton Heston and Steven Spielberg. They're asking those other turkeys all the wrong questions.
 
-[00:49:13] Caller 14:  
+[00:49:13] Caller 14 (Dorothy):  
 Now, Charlton, all he has to do is walk off that mountaintop, and everybody will take notice.
 
 [00:49:18] Art Bell:  
 Did you know I interviewed Charlton?
 
-[00:49:20] Caller 14:  
+[00:49:20] Caller 14 (Dorothy):  
 Did you?
 
 [00:49:20] Art Bell:  
 Yes.
 
-[00:49:21] Caller 14:  
+[00:49:21] Caller 14 (Dorothy):  
 He's a marvelous person.
 
 [00:49:22] Art Bell:  
 Yes, he is.
 
-[00:49:23] Caller 14:  
+[00:49:23] Caller 14 (Dorothy):  
 Very astute in politics.
 
 [00:49:24] Art Bell:  
 Yes, he is.
 
-[00:49:25] Caller 14:  
+[00:49:25] Caller 14 (Dorothy):  
 Right. Oh, by the way, on your chupacabra.
 
 [00:49:29] Art Bell:  
 Yes.
 
-[00:49:30] Caller 14:  
+[00:49:30] Caller 14 (Dorothy):  
 I think I might have a picture of one.
 
 [00:49:34] Art Bell:  
 Oh, I want it! I want
 
-[00:49:35] Caller 14:  
+[00:49:35] Caller 14 (Dorothy):  
 It. Well, let me finish. It was dug up in Mexico back in the forties.
 
 [00:49:41] Art Bell:  
 Wow.
 
-[00:49:42] Caller 14:  
+[00:49:42] Caller 14 (Dorothy):  
 And it is a statue, and I have the original pictures.
 
 [00:49:46] Art Bell:  
 Well, you have the pictures of the statue or of the creature.
 
-[00:49:51] Caller 14:  
+[00:49:51] Caller 14 (Dorothy):  
 The statue. Oh,
 
 [00:49:52] Art Bell:  
 I need I need a picture of the creature.
 
-[00:49:54] Caller 14:  
+[00:49:54] Caller 14 (Dorothy):  
 Okay, I have shown this picture to some local folk here who are from close by the area where this came from, and they says that's
 
 [00:50:03] Art Bell:  
 A chupacabra. Well, you send it along.
 
-[00:50:05] Caller 14:  
+[00:50:05] Caller 14 (Dorothy):  
 I will do that. When are you going to have Daryl Sims on again?
 
 [00:50:09] Art Bell:  
 Daryl Sims.
 
-[00:50:10] Caller 14:  
+[00:50:10] Caller 14 (Dorothy):  
 Mm-hmm. From Houston.
 
 [00:50:12] Art Bell:  
 Well, one of these days we'll have him on again.
 
-[00:50:14] Caller 14:  
+[00:50:14] Caller 14 (Dorothy):  
 Okey-do. All right, bye bye.
 
 [00:50:16] Art Bell:  
@@ -1277,7 +1277,7 @@ Live out there. It's horrible. I live in Oklahoma and just wondered how my buddi
 [00:56:56] Art Bell:  
 Is that where you are now?
 
-[00:56:57] Unknown Speaker 5:  
+[00:56:57] Unknown Speaker 4:  
 No,
 
 [00:56:57] Caller 17:  
@@ -1466,7 +1466,7 @@ Yes, he has.
 [01:03:28] Caller 20 (Ed):  
 And, you know, I mean, what else can you say? What what what what else does a president make?
 
-[01:03:36] Unknown Speaker 6:  
+[01:03:36] Unknown Speaker 5:  
 Okay.
 
 [01:03:37] Art Bell:  
@@ -1652,7 +1652,7 @@ That is our best hope.
 [01:10:51] Caller 23 (Brett):  
 Right, right. Another thing I wanted to cover with you real quick is Robert Morning's guy. He he now has a program on shortwave, and I thought maybe some of your listeners would be interested in knowing about it.
 
-[01:11:05] Unknown Speaker 7:  
+[01:11:05] Unknown Speaker 6:  
 Sure.
 
 [01:11:06] Caller 23 (Brett):  
@@ -1697,7 +1697,7 @@ I wonder why your buddy Ross Perot didn't come on the air with you like you aske
 [01:13:00] Art Bell:  
 Well, I issued in the last election, sir, an invitation to Ross Perot.
 
-[01:13:06] Unknown Speaker 8:  
+[01:13:06] Unknown Speaker 7:  
 Uh huh.
 
 [01:13:06] Art Bell:  
@@ -1907,13 +1907,13 @@ Will.
 [01:20:37] Art Bell:  
 All right. Take care. Thank you. Pacifier.
 
-[01:20:39] Unknown Speaker 9:  
+[01:20:39] Unknown Speaker 8:  
 All
 
 [01:20:40] Art Bell:  
 Right. We'll be right back.
 
-[01:20:59] Unknown Speaker 10:  
+[01:20:59] Unknown Speaker 9:  
 You're
 
 [01:21:30] Art Bell:  
@@ -2108,7 +2108,7 @@ Yes, sir. I
 [01:31:26] Caller 29 (Kevin):  
 Understand that you've been looking for a witch to interview.
 
-[01:31:29] Unknown Speaker 11:  
+[01:31:29] Unknown Speaker 10:  
 Oh
 
 [01:31:29] Art Bell:  
@@ -2291,25 +2291,25 @@ And you know where Point Conception
 [01:35:38] Art Bell:  
 Is? Sure.
 
-[01:35:39] Unknown Speaker 12:  
+[01:35:39] Unknown Speaker 11:  
 Okay, Point Conception is is called the Western Gate. It's the departing place for souls.
 
 [01:35:46] Art Bell:  
 It is.
 
-[01:35:47] Unknown Speaker 12:  
+[01:35:47] Unknown Speaker 11:  
 Mhm.
 
 [01:35:48] Art Bell:  
 Wow.
 
-[01:35:48] Unknown Speaker 12:  
+[01:35:48] Unknown Speaker 11:  
 And when I heard about that crop circle, I just said, " Oh, geez, I wonder what it looks like." And then you guys described it a little bit, and I said, " Ah, sounds like the cave paintings." Yep. And I I just, yeah, it's getting close. Another thing I thought about was with the crop circles. You know, what's going to happen when when I live in an Oregon now? You know, we got all these trees up here. What happens when you get a crop circle made out of trees?
 
 [01:36:16] Art Bell:  
 You know. you would. I guess you'd be able to see that from the aircraft. I
 
-[01:36:19] Unknown Speaker 12:  
+[01:36:19] Unknown Speaker 11:  
 Think that might catch somebody's attention. Yeah.
 
 [01:36:21] Art Bell:  
@@ -2459,7 +2459,7 @@ No wonder comments bouncing off the walls. I'll
 [01:40:27] Art Bell:  
 Talk to you later. All right. Bye. Take care. I will count the clocks this time, and I'll let you know. There's clocks and everything. See, I like electronic gizmos, and they are all over my house. And each one has a clock. Believe me, each one has a clock. Radios everywhere. They all have clocks. Ham radios, they have clocks. VCRs have clocks. Televisions have clocks.
 
-[01:40:49] Unknown Speaker 13:  
+[01:40:49] Unknown Speaker 12:  
 Clocks,
 
 [01:40:50] Art Bell:  
@@ -2603,7 +2603,7 @@ Malachi Martin.
 [01:46:25] Caller 34:  
 Yeah, that was very, very chilling and very fascinating. I think he was right on about a lot of stuff. When you asked him about the Antichrist and all that, that was really my radio started fading really bad in and out when he started answering that question, started banging on my radio and everything.
 
-[01:46:43] Unknown Speaker 14:  
+[01:46:43] Unknown Speaker 13:  
 Really?
 
 [01:46:43] Caller 34:  
@@ -2674,7 +2674,7 @@ Charlie, liberal in California.
 [01:49:10] Art Bell:  
 Well,
 
-[01:49:11] Unknown Speaker 16:  
+[01:49:11] Unknown Speaker 14:  
 Well, well. Well,
 
 [01:49:12] Caller 36:  
@@ -2716,7 +2716,7 @@ He is. He is ruthless. You're right. He's
 [01:51:21] Caller 36:  
 Absolutely ruthless.
 
-[01:51:22] Unknown Speaker 17:  
+[01:51:22] Unknown Speaker 15:  
 Yes,
 
 [01:51:23] Art Bell:  
@@ -2797,7 +2797,7 @@ I don't know. That's why I would like. Now, when you first came on this radio st
 [01:56:55] Art Bell:  
 Haven't changed my mind at all. I had Roy several times, as you know.
 
-[01:56:59] Unknown Speaker 18:  
+[01:56:59] Unknown Speaker 16:  
 Oh,
 
 [01:56:59] Caller 37:  
@@ -2941,7 +2941,7 @@ And then to have somebody of the the church on who I just it stopped me cold, an
 [02:00:28] Caller 38 (Mike):  
 Well, I tell you what, Art. Hey, I've turned fifty years old August first, and I don't know whether this comes with getting older or what, but I know that something has changed in my life just in the last four or five years. I think when you get older, you get more spiritual.
 
-[02:00:41] Unknown Speaker 19:  
+[02:00:41] Unknown Speaker 17:  
 Mm-hmm.
 
 [02:00:42] Caller 38 (Mike):  
@@ -3175,7 +3175,7 @@ Oh no kidding! Yeah, it was just unbelievable. Do you remember the airplane that
 [02:10:13] Art Bell:  
 I'm sorry, I don't know.
 
-[02:10:14] Unknown Speaker 21:  
+[02:10:14] Unknown Speaker 18:  
 You don't?
 
 [02:10:15] Caller 40:  
@@ -3529,7 +3529,7 @@ Yes, I got a comment about that smoky thing in Maryland.
 [02:25:00] Art Bell:  
 Yes.
 
-[02:25:02] Unknown Speaker 22:  
+[02:25:02] Unknown Speaker 19:  
 What
 
 [02:25:03] Caller 46:  

@@ -3715,7 +3715,7 @@ Is this one is unknowable.
 [02:48:39] Art Bell:  
 All right. Well, unknowable. Well, your your answer to a lot of things you don't know is that it is unknowable, and with that course, no doubt something is going to shortly crash into our planet because it was unknowable that it was headed toward us. Oh my! West of the Rockies, you're on the air.
 
-[02:49:00] Caller 51:  
+[02:49:00] Caller 51 (Raleigh):  
 Yeah, hi, Art. Raleigh calling from near Windsor.
 
 [02:49:04] Art Bell:  
@@ -3723,25 +3723,25 @@ Yes, sir.
 
 And that would be Windsor, Ontario.
 
-[02:49:08] Caller 51:  
-No, California, just near Santa Rosa, CSRO country.
+[02:49:08] Caller 51 (Raleigh):  
+No, California, just near Santa Rosa, KSRO country.
 
 [02:49:12] Art Bell:  
 Oh, okay.
 
-[02:49:13] Caller 51:  
+[02:49:13] Caller 51 (Raleigh):  
 Ah, anyway, on the frogs. Yes. One thing that dawns on me is that those mutations. Those, what is the gestation period of a frog? How long are they in an egg and tadpole stage? This would have to be something that happened back then.
 
 [02:49:29] Art Bell:  
 Answer is I don't know.
 
-[02:49:32] Caller 51:  
+[02:49:32] Caller 51 (Raleigh):  
 Okay. Also, you were talking about how would a mutated frog sound?
 
 [02:49:38] Art Bell:  
 Yes.
 
-[02:49:39] Caller 51:  
+[02:49:39] Caller 51 (Raleigh):  
 How about Jimir? This is just basically ribbit backwards.
 
 [02:49:44] Art Bell:  
@@ -3753,7 +3753,7 @@ Okay.
 [02:49:53] Art Bell:  
 Thank you very much.
 
-[02:49:54] Caller 51:  
+[02:49:54] Caller 51 (Raleigh):  
 Have a good one.
 
 [02:49:55] Art Bell:  

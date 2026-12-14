@@ -2216,61 +2216,61 @@ Right.
 [02:16:38] Art Bell:  
 I think I've got it. All right, sir. Thank you very much, Shadow, for your call. East of the Rockies, you're on the air. Hello.
 
-[02:16:44] Caller 30:  
+[02:16:44] Caller 30 (Dwight):  
 Very good morning, sir. Dwight in Tennessee. How are you?
 
 [02:16:46] Art Bell:  
 I'm just fine.
 
-[02:16:48] Caller 30:  
+[02:16:48] Caller 30 (Dwight):  
 Oh, that's good. Oh, boy! Sure is nice to hear you on an FM station on the mighty WTN.
 
 [02:16:54] Art Bell:  
 Well.
 
-[02:16:55] Caller 30:  
+[02:16:55] Caller 30 (Dwight):  
 We don't have to put up with that fading and all that.
 
 [02:16:57] Art Bell:  
 That's right. An FM station gives you perfect voice quality.
 
-[02:17:00] Caller 30:  
+[02:17:00] Caller 30 (Dwight):  
 Always does. You sound quite a bit different on the phone, but I can tell the cheat.
 
 [02:17:04] Art Bell:  
 Well, I bet it. I sure, of course, I do. And in fact, the difference from AM to FM would make my voice on the phone sound even more out to lunch.
 
-[02:17:19] Caller 30:  
+[02:17:19] Caller 30 (Dwight):  
 Matter of fact, I have a ham operator also, and I really enjoy the hobby. And
 
 [02:17:23] Art Bell:  
 I love it. Oh,
 
-[02:17:24] Caller 30:  
+[02:17:24] Caller 30 (Dwight):  
 I do too.
 
 [02:17:24] Art Bell:  
 I wish the bands would get better.
 
-[02:17:26] Caller 30:  
+[02:17:26] Caller 30 (Dwight):  
 Yeah, I know. Anyway, what I called about?
 
 [02:17:30] Art Bell:  
 Do you know I've got a brand new transceiver here? I mean, we're talking serious transceiver-an FT, a one thousand MP.
 
-[02:17:38] Caller 30:  
+[02:17:38] Caller 30 (Dwight):  
 Oh
 
 [02:17:38] Art Bell:  
 Yeah. And it is beautiful. And I sit here and I look at it, and I go and I turn on twenty meters, fifteen meters during the day. My face sags. I mean, this brand new transceiver, and I want the bands
 
-[02:17:50] Caller 30:  
+[02:17:50] Caller 30 (Dwight):  
 To get
 
 [02:17:50] Art Bell:  
 Better.
 
-[02:17:51] Caller 30:  
+[02:17:51] Caller 30 (Dwight):  
 Yeah, I've got. Stupid son. I got a Kenwood four fifty at home, and then a ICOM seven hundred six here in the truck with me.
 
 [02:17:57] Art Bell:  
@@ -2279,67 +2279,67 @@ Well, I say we all go out and chant at the sun.
 [02:18:01] Unknown Speaker 57:  
 Oh,
 
-[02:18:03] Caller 30:  
+[02:18:03] Caller 30 (Dwight):  
 By the way, I didn't really call about this, but have you heard about the new FCC ruling at the first of the year that may cut us back to fifty watts on HF? Heard about this? Well,
 
 [02:18:15] Art Bell:  
 Look, yeah, I know about it. They're talking about RF levels for safety and that kind of thing.
 
-[02:18:22] Caller 30:  
+[02:18:22] Caller 30 (Dwight):  
 And we got heart going on up there, and they're worried about us.
 
 [02:18:24] Art Bell:  
 Yeah, really. I mean, look, I really don't think it's going to result in that. I know what the proposed rulemaking is, but
 
-[02:18:32] Caller 30:  
+[02:18:32] Caller 30 (Dwight):  
 I
 
 [02:18:33] Art Bell:  
 Got my SP two twenty here, and that sucker's running fifty watt limit or not.
 
-[02:18:37] Caller 30:  
+[02:18:37] Caller 30 (Dwight):  
 Oh yeah, me too. Anyway, what I called about a couple of days ago, there was a couple of things on Paul Harvey that called my attention. He mentioned Courtney Brown.
 
 [02:18:46] Art Bell:  
 Oh, oh, oh, he
 
-[02:18:47] Caller 30:  
+[02:18:47] Caller 30 (Dwight):  
 Did. Yes, he did. About possibility of life on Mars.
 
 [02:18:50] Art Bell:  
 Yes,
 
-[02:18:51] Caller 30:  
+[02:18:51] Caller 30 (Dwight):  
 And believes that Billy Graham also believes it. But anyway, and another thing, I called about.
 
 [02:18:57] Art Bell:  
 Wait a minute. Excuse me. He said Billy Graham has said he believes in life on Mars, or life
 
-[02:19:01] Caller 30:  
+[02:19:01] Caller 30 (Dwight):  
 Well, life away from here,
 
 [02:19:03] Art Bell:  
 Out there somewhere. Yeah. Okay.
 
-[02:19:05] Caller 30:  
+[02:19:05] Caller 30 (Dwight):  
 Anyway, another thing that on the same broadcast that I called about was about this student somewhere that was evidently in grammar school. I guess he was script searched, and to to look for paddle marks. Apparently, maybe someone thought he was getting paddled at home.
 
 [02:19:23] Art Bell:  
 Oh, really?
 
-[02:19:25] Caller 30:  
+[02:19:25] Caller 30 (Dwight):  
 And so the parents, the
 
 [02:19:30] Art Bell:  
 School did the strip search.
 
-[02:19:31] Caller 30:  
+[02:19:31] Caller 30 (Dwight):  
 Yes, without parents' permission.
 
 [02:19:33] Art Bell:  
 Oh, that's very bad, very bad. Listen, I'm at a break and I gotta go. Yes, you are. I gotta go. I gotta go. I gotta go. Seventy threes.
 
-[02:19:39] Caller 30:  
+[02:19:39] Caller 30 (Dwight):  
 Okay, seventy threes to you, and eighty eight to Ramona.
 
 [02:19:42] Art Bell:  

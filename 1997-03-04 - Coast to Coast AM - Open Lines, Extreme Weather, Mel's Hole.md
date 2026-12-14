@@ -1223,43 +1223,43 @@ He is void of completely, completely of all understanding. And that would be lik
 [00:58:33] Art Bell:  
 Oh, I'm a great believer in that. A great believer in that. You bet. Thank you. I've learned, over the years, I have learned from people who call in and say things that seem absolutely incredible and unbelievable, and over the edge and all the rest of it. And I have learned to listen and not to scoff because whenever I do, I get in trouble. And inevitably, people call and say, " Guess what? That caller was dead right, and you laughed at him." Wildcard Line, you're on the air, huh?
 
-[00:59:07] Caller 19:  
-Hi, it's Michael and Mike Elson.
+[00:59:07] Caller 19 (Michael):  
+Hi, it's Michael in Lake Elsinore.
 
 [00:59:11] Art Bell:  
 Hi.
 
-[00:59:12] Caller 19:  
+[00:59:12] Caller 19 (Michael):  
 Hi. The statistics that were released today in regards to the rise in drug
 
 [00:59:18] Art Bell:  
 Use. It has doubled
 
-[00:59:19] Caller 19:  
+[00:59:19] Caller 19 (Michael):  
 For our young people. Those statistics were released, I believe, by the Agency for Stopping the Use of Drugs in America, one of your sponsors. I forget what their name is.
 
 [00:59:31] Art Bell:  
 Not my sponsor.
 
-[00:59:32] Caller 19:  
+[00:59:32] Caller 19 (Michael):  
 Well, I just run one of
 
 [00:59:35] Art Bell:  
 Your one of your stations. That could be. Uh huh.
 
-[00:59:37] Caller 19:  
+[00:59:37] Caller 19 (Michael):  
 Anyway, that organization, one of its major major contributors, is the tobacco industry, and that just kind of seems peculiar to me.
 
 [00:59:47] Art Bell:  
 These stats were with regard to marijuana.
 
-[00:59:51] Caller 19:  
+[00:59:51] Caller 19 (Michael):  
 Yes.
 
 [00:59:52] Art Bell:  
 That's true.
 
-[00:59:53] Caller 19:  
+[00:59:53] Caller 19 (Michael):  
 Yes, but the organization that that pulled the stats
 
 [01:00:00] Art Bell:  
@@ -1277,13 +1277,13 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 [01:02:35] Art Bell:  
 Good morning. I'll tell you what. You better grab a pen or a pencil, because our Alaska cruise, I am told, is already beginning to sell out. The special price offered for the cruise I'm about to tell you about is going to go up in mid March. that is the middle of this month, and that is very soon. today is March 5th already. Yikes! See, think of that word yikes. Look, August 23rd, we are going on the vacation of a lifetime. We are going on the wildest Alaskan tour you've ever been on, and I would like to invite you to come along. But you cannot wait. These things happen so quickly. It's the way it works, I guess, in the cruise business. I don't know. Anyway, third week in August specifically, August 23rd, we all meet in Vancouver, British Columbia, and I would like to urge you to arrive a little bit earlier because Vancouver is a beautiful city. There we board a brand new princess ship, the Dawn, the Dawn Princess. Do you like that name? And by the way, they're going to be filming a television episode. I'll tell you more about that on this cruise. I'm told. At any rate, we'll board the Dawn Princess and sail through the famed Inside Passage to Katmai, Juno, historic Skagway. Then we sail straight up to the base of the towering ice fields in Glacier Bay National Park and the majestic College Fiord. Now, most Alaska cruises do that. I mean, it is spectacular, absolutely spectacular. I'm really looking forward to this because you know almost everywhere we're stopping. It's a big cruise. I'm on the air, and so you know I'll be meeting people. It'd be fun. Anyway, it doesn't stop there. You see, when the ship gets to Seward, Alaska, then we all head into Anchorage and board the Princess Cruises luxurious Ultra Dome railcars. And somebody in Alaska will call us and tell us about these. They really are special. And travel on the Alaska Railroad to Denali National Park. Then we continue on by rail through some of the most amazing, amazing country you have ever seen in your life to Fairbanks, way up north. Take a look at the map. You see where Fairbanks is. Now they will send you a full-color, beautiful brochure on this trip, but you must call immediately. You must call. Let me say it again, immediately, because obviously by the time you get the brochure and the middle of the month comes and the price goes up, we'll still be booking after that, but the price is going to go up and it may book out. It's booking very quickly. I talked to him a few hours ago to Paul Niskanen. So take down the number I'm going to give you now and call it in the morning without fail. At eight o'clock in the morning, Pacific time. If you are east of the Rockies, call one eight hundred six three three two seven three two. That's one eight hundred six three three two seven three two. If you're west of the Rockies, one eight hundred eight four eight seventy one twenty. That's one eight hundred eight four eight seventy one twenty. Everything is paid for: the hotels, the rail cars, the cruise, the whole smear, all put together. So call in the morning and get the brochure on the way, or it'll be too late. Back to my caller on the wild card line. You're back on the air.
 
-[01:06:43] Caller 19:  
+[01:06:43] Caller 19 (Michael):  
 How do you do? And I think it's a really complex thing, and I don't think we really give it the credit or the credence that it deserves, because it's involving a whole lot of years of people getting to this point of desperation to be needing to use something.
 
 [01:07:01] Art Bell:  
 But but it is a great and a very important subject. I mean, something in in our you know modern society is driving people to escape.
 
-[01:07:10] Caller 19:  
+[01:07:10] Caller 19 (Michael):  
 I think it's a number of things that have just you know been layered on top. I'm about your age, and I think that coming from that kind of leisure, semi-leisurely, whatever middle class life, baby boomerness, there was a lot of reference to the future. Then I mean, people talked about their kids going to college and whatever, and they went to church and whatever they did. But it just seems like today there's just about enough time to exist, and not a whole lot of inspiration to or any reason to get too concerned about the future when you're just preoccupied trying to get through the day.
 
 [01:07:46] Art Bell:  
