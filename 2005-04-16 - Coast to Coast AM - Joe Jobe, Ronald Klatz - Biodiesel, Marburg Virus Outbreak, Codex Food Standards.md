@@ -756,13 +756,13 @@ Exactly,
 [01:16:22] Art Bell:  
 You could potentially infect hundreds of thousands of people in the space of a day.
 
-[01:16:35] Unknown Speaker 3:  
+[01:16:35] Art Bell:  
 If you were going to test a newer, deadlier version of Marburg with a very, very high.
 
 [01:16:43] Ronald Klatz:  
 Now the good news is, there's a caveat, and the good news is, is that many of these biologicals are are are inactivated by sunlight. So if it was if it was sprayed during the day and it was you know any reasonable exposure to you know high intensity sunlight that would tend to deactivate the virus.
 
-[01:17:05] Unknown Speaker 3:  
+[01:17:05] Art Bell:  
 Well, then they wouldn't spray it during the
 
 [01:17:08] Art Bell:  
@@ -777,28 +777,28 @@ Well, I I do hope that, but I'm. I mean, there's. I think there's reason to be c
 [01:17:41] Ronald Klatz:  
 Well, that is a very sad fact. Is that the world doesn't really, you know, the world expects horrors to occur in Africa because they're happening all the time. Whether it be civil wars or disease outbreaks or famine or, you know, God only knows what other miseries and. Africa is probably a testbed, certainly a testbed for infectious disease. So could this be another example of it? Well, that's a good question, aren't?
 
-[01:18:17] Unknown Speaker 3:  
+[01:18:17] Art Bell:  
 How hard would it be for a terrorist to go to this part of Africa and perhaps come up with a blood sample?
 
 [01:18:25] Ronald Klatz:  
 Probably not that difficult.
 
-[01:18:28] Unknown Speaker 3:  
+[01:18:28] Art Bell:  
 How hard would it be once you had that blood sample to culture additional quantities or big quantities of Marburg?
 
-[01:18:37] Art Bell:  
+[01:18:37] Ronald Klatz:  
 If you had a if you had a biological laboratory,
 
 [01:18:42] Art Bell:  
 Yes,
 
-[01:18:43] Art Bell:  
+[01:18:43] Ronald Klatz:  
 And you know it wouldn't have to be a terribly sophisticated biological laboratory.
 
 [01:18:47] Art Bell:  
 Was going to be
 
-[01:18:47] Unknown Speaker 3:  
+[01:18:47] Art Bell:  
 My next question: How sophisticated would it have to be?
 
 [01:18:51] Ronald Klatz:  
@@ -948,13 +948,13 @@ All right, I just sort of thought of a term during the news. Think of the term "
 [01:33:22] Ronald Klatz:  
 All right,
 
-[01:33:23] Unknown Speaker 3:  
+[01:33:23] Art Bell:  
 Vectoring martyrs. Now that would only be a concerning thing, of course, if you had people willing to die for their cause, right?
 
 [01:33:33] Ronald Klatz:  
 Certainly, certainly, some of these people are willing to die for their cause. Yes,
 
-[01:33:40] Unknown Speaker 3:  
+[01:33:40] Art Bell:  
 Vectoring martyrs. That's a terrible phrase and a terrible thought. So, you know, with that with those things in mind, and I don't see how you cannot have them in mind. Shouldn't there be United Nations forces surrounding this area, preventing people from from getting in?
 
 [01:34:04] Ronald Klatz:  

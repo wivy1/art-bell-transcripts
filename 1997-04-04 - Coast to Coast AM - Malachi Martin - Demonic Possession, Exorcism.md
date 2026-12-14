@@ -2680,31 +2680,31 @@ I'm
 [03:05:18] Caller 11 (Gordon):  
 Sorry, please.
 
-[03:05:21] Unknown Speaker 25:  
+[03:05:21] Malachi Martin:  
 No, the the nature of Antichrist is such that he will he does know he will know he does know completely who he is, who he comes from, and what he's supposed to do.
 
 [03:05:37] Art Bell:  
 How would he be aware? The caller asked. He would simply be aware. It would be something he would just simply know.
 
-[03:05:44] Unknown Speaker 25:  
+[03:05:44] Malachi Martin:  
 Yes, just as I know instinctively that I'm a man and that I'm male and that I think and feel it is his very nature.
 
 [03:05:58] Art Bell:  
 Then what would what what would what would key this man, this antichrist, toward his goal, start him toward his mission?
 
-[03:06:07] Unknown Speaker 25:  
+[03:06:07] Malachi Martin:  
 Ah, his parentage. His parentage.
 
 [03:06:13] Art Bell:  
 His
 
-[03:06:14] Unknown Speaker 25:  
+[03:06:14] Malachi Martin:  
 Parentage. Yes, he's not. That's why when when one of our callers spoke about his being born, I said, No, I'm not saying that.
 
 [03:06:23] Art Bell:  
 Yeah, he's alive. Yeah, that he is simply alive now.
 
-[03:06:26] Unknown Speaker 25:  
+[03:06:26] Malachi Martin:  
 He's alive. Born is something else, but his parentage is such that he cannot but know who he is.
 
 [03:06:34] Art Bell:  
@@ -2740,7 +2740,7 @@ That's right.
 [03:09:07] Art Bell:  
 Now, why would they have done that, Father?
 
-[03:09:13] Unknown Speaker 25:  
+[03:09:13] Malachi Martin:  
 Because the mental, the attitude, mentality amongst those who, at the higher levels, the highest levels of Vatican administration and Vatican geopolitics, know that now knowledge of what's going on in space and what's approaching us could be of great import in the next five years, ten years.
 
 [03:09:48] Art Bell:  
@@ -2764,10 +2764,10 @@ Okay. Good question.
 [03:10:18] Caller 12 (Dan):  
 Two one seven,
 
-[03:10:20] Unknown Speaker 28:  
+[03:10:20] Malachi Martin:  
 Two hundred seventeen. In other words,
 
-[03:10:22] Unknown Speaker 28:  
+[03:10:22] Malachi Martin:  
 Huh. East sixty sixth Street, six six, New York, New York, one zero zero two one.
 
 [03:10:33] Caller 12 (Dan):  

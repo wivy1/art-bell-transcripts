@@ -1255,19 +1255,19 @@ Right?
 [01:14:14] Art Bell:  
 Would it or would it not hold up, or would there be a meltdown?
 
-[01:14:19] Unknown Speaker 4:  
+[01:14:19] Harvey Wasserman:  
 Not a single of the 103 reactors in the United States that license operate could withstand a crash of a jet like the one that hit the World Trade Center.
 
 [01:14:28] Art Bell:  
 It could not. You're saying the containment containment would be breached.
 
-[01:14:32] Unknown Speaker 4:  
+[01:14:32] Harvey Wasserman:  
 Absolutely. If not by the by the crash itself, then certainly by the follow up fire of the jet fuel, which would pulverize and granulize the concrete in the containment, and would certainly knock out the cooling systems, the control systems, the backup power.
 
 [01:14:52] Art Bell:  
 Okay, so the inevitable result of that would be China Syndrome meltdown.
 
-[01:14:56] Unknown Speaker 4:  
+[01:14:56] Harvey Wasserman:  
 More than one. For example, had the jet that hit the Trade Center dive down one minute earlier and hit Indian Point on the Hudson River, 40 miles north, two reactors there would have melted. Three spent fuel pools would might well have melted. The Hudson River would be a permanent dead zone. You'd have thousands of square miles of radioactive real estate. We would talk be talking now about hundreds of thousands of Americans dead already, millions more suffering from cancers and other fallout-related diseases. It would have been the worst thing that ever happened, and it would have been definitely comparable to an attack by a nuclear weapon. You wouldn't have had the explosion, but you would have had more fallout because the amount of burden of radioactivity inside the Indian Point reactors and most reactors in the United States, which have operated now for twenty to thirty years, many of them, is incalculable. Many times more radiation in the in the two in the important reactors and the three spent fuel pools there than was released at Hiroshima and Nagasaki. By far more than Chernobyl, more than Three Mile Island, and the the radioactive fallout would have been. You can't you can't say Holocaust. It's an apocalypse. All of New York City now would be a radioactive wasteland. The World Trade Centers would be every bit as unusable, have the jet hit Indian Point, as they are today. You know, being gone, having been hit directly by the jet. I mean, it's you can't begin to comprehend the death and destruction. And well, they were trying to
 
 [01:16:27] Art Bell:  
@@ -1279,7 +1279,7 @@ I have no idea. I couldn't even begin to put myself in the head of these people 
 [01:17:36] Art Bell:  
 We're not giving anything away to terrorists here. But would a handheld, a shoulder-fired, armor-piercing round get through the containments?
 
-[01:17:47] Unknown Speaker 4:  
+[01:17:47] Harvey Wasserman:  
 It might, but what it could also do, unfortunately, is hit the control room or the backup power supply or the cooling system and achieve the same end. And that's where the real danger is. These reactors are very complicated. They're very vulnerable. They cannot be protected. Certainly not from the air. Barely from the ground. There's nothing to be done with them except shut them down.
 
 [01:18:07] Art Bell:  
@@ -1405,7 +1405,7 @@ Absolutely. Well, what you're doing is you're taking 70,000 tons of the most rad
 [01:27:41] Art Bell:  
 Poisonous. Okay,
 
-[01:27:41] Unknown Speaker 4:  
+[01:27:41] Harvey Wasserman:  
 But how can you how can you put it on trucks and trains and send it thousands and thousands of shipments from all over the United States, passing by 30 million American homes within one mile on the freeways and the railways, and not expect these things to be sitting ducks for
 
 [01:27:59] Art Bell:  
@@ -1447,7 +1447,7 @@ Created. Number two is it's got to stay where it is. You cannot move this stuff.
 [01:29:43] Art Bell:  
 Right.
 
-[01:29:44] Unknown Speaker 4:  
+[01:29:44] Harvey Wasserman:  
 And the ability to hit them is very. What you really have to do at the nuclear sites, the 70 reactor sites, after you shut the reactors, is put hardened containments over the spent fuel pools. You got to remove the fuel from the reactors and let the stuff sit and make sure it's protected until we can figure out what to do with it. But you got to remember, look, this technology is not new. This, the first commercial reactor went online in the ' 50s, and you know, at that time they said there was going to be, you know, we would certainly have a solution to this problem in the near future. It's 50 years later, a half a century,
 
 [01:30:17] Art Bell:  
@@ -2107,7 +2107,7 @@ Buildings.
 [02:09:35] Caller 1 (Brian):  
 You're wrong. The
 
-[02:09:36] Unknown Speaker 4:  
+[02:09:36] Harvey Wasserman:  
 Industry has conceded. No, that not one reactor in this country can withstand the crash of the jet that hit the World Trade Center on September 11th. Not one. Every reactor in this country that's operating now, lies 102 since Davis-Besse went down, was designed prior to 1974. There were no commercial jets. You know, B-52s, but there were no commercial jets of the size that crashed into the World Trade Center. And the idea that a jet would crash into a nuclear plant was not considered a credible event, and therefore the containment domes were not required to be built to withstand the crash of a commercial jetliner when they were designed prior to 1974. When the jets, the size of the one that hit the World Trade Center, did not exist. There is not a single containment dome in the United States at 102 operating reactors that could withstand what happened on September 11th.
 
 [02:10:31] Art Bell:  
