@@ -2168,7 +2168,7 @@ Just a very bad itch.
 Okay. We'll be right there, okay?
 
 [01:33:35] Caller 14:  
-Now, look, I don't want to spend a lot of money on [unclear] and things like that, because it is so, my legs itch me very bad.
+Now, look, I don't want to spend a lot of money on [unclear: bandages] and things like that, because it is so, my legs itch me very bad.
 
 [01:33:44] Fire dispatcher:  
 That's fine. You can tell the paramedics when they get there, okay?

@@ -1705,14 +1705,14 @@ Sir, basically, it's so complicated, but all right, it's very simple. I'll have 
 [02:37:09] Art Bell:  
 All right, I'll look forward to that then. Wildcard line, you're on the air with Stanton Friedman. Hello.
 
-[02:37:13] Caller 9:  
+[02:37:13] Caller 9 (Clayton):  
 Hi, Art. Hi, Stanton.
 
 [02:37:15] Stanton Friedman:  
 Hi.
 
-[02:37:16] Caller 9:  
-I just wanted to give you some information, Stanton, in in regards to the the Brazil thing in February, late February. I'm down in Laughlin, Nevada. This is Clayton Art. I saw a diesel go up on 95 heading towards Las Vegas, a flatbed on the back of it. It said " Biological Containment Unit."
+[02:37:16] Caller 9 (Clayton):  
+I just wanted to give you some information, Stanton, in in regards to the the Brazil thing in February, late February. I'm down in Laughlin, Nevada. This is Clayton, Art. I saw a diesel go up on 95 heading towards Las Vegas, a flatbed on the back of it. It said " Biological Containment Unit."
 
 [02:37:35] Art Bell:  
 Great,
@@ -1720,13 +1720,13 @@ Great,
 [02:37:37] Stanton Friedman:  
 I love it.
 
-[02:37:38] Caller 9:  
+[02:37:38] Caller 9 (Clayton):  
 Who knows where that was headed? I guess
 
 [02:37:40] Art Bell:  
 You didn't get a photograph, did you?
 
-[02:37:41] Caller 9:  
+[02:37:41] Caller 9 (Clayton):  
 Oh, I wish I would have had a camera at the time. There were two pieces to this unit, and one it was real big, and the other one was kind of small, and it was olive green. Couldn't tell if it was wood or plastic, but it was all framed in, tethered down, and back flap was flapping, and it was written in stencils with black.
 
 [02:38:00] Art Bell:  

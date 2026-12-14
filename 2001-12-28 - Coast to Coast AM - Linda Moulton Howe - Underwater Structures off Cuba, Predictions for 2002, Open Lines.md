@@ -3112,7 +3112,7 @@ Well, the other part of it.
 No, no, no. Don't give me the other part of it. I appreciate it. Thank you very much. I already didn't air the first part, so the second part, you just know, I wouldn't. First time caller line, you are on the air. Hello.
 
 [02:39:44] Caller 38 (Matt):  
-Hey, Art Bell, this is Matt Alaska.
+Hey, Art Bell, this is Matt, Alaska.
 
 [02:39:47] Art Bell:  
 Hello Matt Alaska, how you doing?
@@ -3153,67 +3153,67 @@ Nope.
 [02:40:44] Art Bell:  
 Well, I think there's a good chance that what you're saying is probably dead right. Thank you very much. It'll be number 78 Mississippi floods, and that would go with the increased weird weather we're having. All the weather that's upside down, wrong, and very violent. And so I wouldn't be surprised at all. West of the Rockies, you're on the air. Good morning.
 
-[02:41:06] Caller 39:  
+[02:41:06] Caller 39 (Slacker Slayer):  
 Hello, Art. How's your back been?
 
 [02:41:08] Art Bell:  
 Actually, pretty spiffy.
 
-[02:41:10] Caller 39:  
+[02:41:10] Caller 39 (Slacker Slayer):  
 Pretty spiffy.
 
 [02:41:11] Art Bell:  
 Yeah, like I traveled in time and went back to my old back. You know.
 
-[02:41:14] Caller 39:  
+[02:41:14] Caller 39 (Slacker Slayer):  
 Oh, great. Hey, if I gave you the name Slacker Slayer, would you like to make a prediction? I've been emailing you.
 
 [02:41:24] Art Bell:  
 I don't know. Do you want to make a prediction? That's what I mean. That's what we're here for. So sure.
 
-[02:41:28] Caller 39:  
+[02:41:28] Caller 39 (Slacker Slayer):  
 Okay, a new energy source that will completely eliminate nuclear, fossil fuels, solar, wind power, everything will all be a joke.
 
 [02:41:41] Art Bell:  
 An energy source so powerful, so plentiful, that it just wipes everything off the map.
 
-[02:41:48] Caller 39:  
+[02:41:48] Caller 39 (Slacker Slayer):  
 Yeah, there is no input whatsoever, and the only output is electricity. No pollution whatsoever. The only resources are the resources to construct
 
 [02:42:02] Art Bell:  
 Have designed it, right?
 
-[02:42:03] Caller 39:  
+[02:42:03] Caller 39 (Slacker Slayer):  
 I have designed it. It's in a patent right now, so it should be out here real soon.
 
 [02:42:09] Art Bell:  
 Well, you know, my threshold of belief regarding this kind of thing is pretty high, or pretty low, depending on how you look at it. I'd be satisfied with a toy that could demonstrate overunity. You know, a little Energizer Bunny that could keep jumping around the room until the cows came home, or whatever, something like that, at that scale, and you'll get me on board. That's all. That's all I need.
 
-[02:42:33] Caller 39:  
+[02:42:33] Caller 39 (Slacker Slayer):  
 Power grid. Eliminate all power grid.
 
 [02:42:35] Art Bell:  
 Well, see, that's thinking big.
 
-[02:42:38] Caller 39:  
+[02:42:38] Caller 39 (Slacker Slayer):  
 Thinking big.
 
 [02:42:39] Art Bell:  
 Yeah.
 
-[02:42:39] Caller 39:  
+[02:42:39] Caller 39 (Slacker Slayer):  
 Coming around.
 
 [02:42:40] Art Bell:  
 But all I want is a little toy. When can I get that?
 
-[02:42:45] Caller 39:  
+[02:42:45] Caller 39 (Slacker Slayer):  
 Be working on it.
 
 [02:42:46] Art Bell:  
 All right, all right. A little thing that'll hop around until I'm tired of looking at it. All right.
 
-[02:42:50] Caller 39:  
+[02:42:50] Caller 39 (Slacker Slayer):  
 Keep your TV running. Anything you want.
 
 [02:42:52] Art Bell:  

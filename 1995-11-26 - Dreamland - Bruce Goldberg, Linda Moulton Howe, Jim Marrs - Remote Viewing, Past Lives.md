@@ -890,25 +890,25 @@ Okay.
 [01:10:31] Art Bell:  
 All right, Bonnie. Thank you. We appreciate that. Yeah, hold on, Doctor Goldberg. That's what makes the world go round. I don't like you. That's not exactly a fact-based challenge. Come
 
-[01:10:47] Unknown Speaker 9:  
+[01:10:47] Art Bell:  
 To my mind, there's a principle in science that has fairly recently been brought to light, and have to forgive me, I can't think of the term that is used for it. You'll probably recognize what I'm talking about. It's when the the examiner or the scientist affects the results just somehow by his presence. Yeah,
 
 [01:11:05] Bruce Goldberg:  
 That's quantum physics. This is called the
 
-[01:11:06] Unknown Speaker 9:  
+[01:11:06] Art Bell:  
 Quantum physics, of course.
 
 [01:11:07] Bruce Goldberg:  
 Quantum physics or quantum mechanics is what we say is that there is no. We can't test things the way we really like to because your actually affects the results, even if you if you don't observe something, it doesn't exist. Is what it says.
 
-[01:11:20] Unknown Speaker 9:  
+[01:11:20] Art Bell:  
 There you go. So when you're sitting there with your patient and you're getting information from them, you are also involved in that information, right? Very
 
 [01:11:28] Bruce Goldberg:  
 Profound, very accurate, very profound statement. That's actually true.
 
-[01:11:32] Unknown Speaker 9:  
+[01:11:32] Art Bell:  
 And there's no way to really know how to separate and purify which is which.
 
 [01:11:36] Bruce Goldberg:  

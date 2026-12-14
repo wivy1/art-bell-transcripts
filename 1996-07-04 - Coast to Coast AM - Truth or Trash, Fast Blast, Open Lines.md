@@ -1833,7 +1833,7 @@ All right, my friend. Thank you. I'm I am not going to get over that toothbrush 
 It is a holiday weekend, and so we are playing something called Truth or Trash. And the last story will be with me for the rest of my life. Oh man, it was awful. I'll never look at a toothbrush in a motel the same way again. Ever? it's horrible, horrible, horrible, horrible. Truth or trash is the object of the game. is simple. I need a very Rod Serling-like kind of story. No ghost stories, no precognition stories, that sort of thing. Just doesn't. No U F O stories. Those kinds of things don't fly. These have got to relate in some way to real life, and they've got to be weird, really weird, hard to believe, or I guess easy to believe, but weird. Now you can lie your tail end off, or you can tell the truth. Object is to fool the panel. The panel is actually doing better than normal this morning. A little bit better than half, I would say. The panel has been nailing my callers, and here comes another one. The only line on which you can tell a story. Now, I need to make that clear. There's only one line where you can tell a story. That's area code 702-727-1222 702-727-1222. All other lines are for rendering judgments on the stories. And on my truth or trash line, you are on the air. What is your first name, please?
 
 [01:25:11] Caller 50 (Cindy):  
-This is Cindy Art, and I'm calling from Carson City.
+This is Cindy, Art, and I'm calling from Carson City.
 
 [01:25:14] Art Bell:  
 All right, Cindy in Carson City.

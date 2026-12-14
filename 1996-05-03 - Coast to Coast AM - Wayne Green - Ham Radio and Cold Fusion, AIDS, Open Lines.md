@@ -895,7 +895,7 @@ An interview, and he held up a bottle about the size of a thermos bottle. And th
 [00:57:13] Art Bell:  
 What?
 
-[00:57:14] Unknown Speaker 3:  
+[00:57:14] Wayne Green:  
 Well, that's enough to run a car. And they said, " Well, yes, but how often do you have to replenish the fuel in there?" He says, " Oh, about every ten to the fifth years, every hundred thousand years."
 
 [00:57:25] Art Bell:  

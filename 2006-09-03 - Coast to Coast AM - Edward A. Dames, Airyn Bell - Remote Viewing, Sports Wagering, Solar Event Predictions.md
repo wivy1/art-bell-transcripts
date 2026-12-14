@@ -1079,7 +1079,7 @@ Good morning, Happy Labor Day.
 Thank you.
 
 [02:14:59] Caller 13 (Rat Man):  
-Hi, this is Rat Man from Hoageland.
+Hi, this is Rat Man from Hoagie Land.
 
 [02:15:03] Art Bell:  
 Rat Man,

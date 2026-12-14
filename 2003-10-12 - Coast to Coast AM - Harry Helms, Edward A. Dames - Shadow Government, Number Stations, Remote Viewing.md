@@ -109,19 +109,19 @@ Or USB,
 [00:12:37] Art Bell:  
 Right?
 
-[00:12:38] Unknown Speaker 1:  
+[00:12:38] Harry Helms:  
 During the daytime, it operates on 10493 kilohertz.
 
 [00:12:43] Art Bell:  
 10493? No kidding.
 
-[00:12:45] Unknown Speaker 1:  
+[00:12:45] Harry Helms:  
 And at night, 5211 kilohertz, and the call sign they use is WGY 912.
 
 [00:12:55] Art Bell:  
 WGY 912?
 
-[00:12:58] Unknown Speaker 1:  
+[00:12:58] Harry Helms:  
 912.
 
 [00:12:58] Art Bell:  
@@ -157,13 +157,13 @@ The traffic was primarily encoded, but some of the call signs I copied of the st
 [00:13:54] Art Bell:  
 Lion's Den, American Girl?
 
-[00:13:57] Unknown Speaker 1:  
+[00:13:57] Harry Helms:  
 Ajax Cleaner.
 
 [00:13:58] Art Bell:  
 Ajax Cleaner. I don't even want to know what that one was.
 
-[00:14:02] Unknown Speaker 1:  
+[00:14:02] Harry Helms:  
 And Alert Lab.
 
 [00:14:04] Art Bell:  
@@ -171,7 +171,7 @@ Alert Labs. Wow. And so you see, folks, you don't need a special license nor any
 
 And
 
-[00:14:27] Unknown Speaker 1:  
+[00:14:27] Harry Helms:  
 The main FEMA station, FEMA headquarters, is WGY 903.
 
 [00:14:32] Art Bell:  
@@ -681,13 +681,13 @@ Well, of course, because many of the FCC employees felt that same magic in their
 [00:39:54] Art Bell:  
 Good answer. All right, I've got a million fast blasts wanting the frequencies of Mount Weather again, and about what times the appropriate times to listen. They're really interested in that, obviously. So lay it out one more time.
 
-[00:40:08] Unknown Speaker 1:  
+[00:40:08] Harry Helms:  
 Okay, during the daytime, and this is daytime on the East Coast, they operate on 10493 kilohertz.
 
 [00:40:17] Art Bell:  
 Right.
 
-[00:40:18] Unknown Speaker 1:  
+[00:40:18] Harry Helms:  
 At night, and again, this is night on the East Coast. Five two one one kilohertz. Both times in both frequencies in upper sideband. They run drills at irregular times, but usually once a week. But if there is a significant natural disaster or a terrorist strike, those are the two frequencies come to life almost 24 hours a day.
 
 [00:40:44] Art Bell:  

@@ -229,7 +229,7 @@ So it would vary in a linear fashion from the poles down to the equator, five to
 [00:32:35] Caller 1:  
 Right.
 
-[00:32:36] Unknown Speaker 1:  
+[00:32:36] Peter Davenport:  
 I was doing the same thing during the break. I agree with this gentleman, and thank you very much for correcting us. The troposphere is the lowest stratum in the atmosphere, and it again goes up to about ten or eleven miles only. So, this object that we're talking about, Art, must have been pretty high, but relatively
 
 [00:32:54] Caller 1:  
@@ -238,7 +238,7 @@ Close to the surface, within let's say five to ten miles of the surface. that ma
 [00:33:01] Art Bell:  
 It sure does. And again, the fact that that it actually, whatever it was, cast a shadow on the Earth, kind of cast doubt in my mind on the possibility that it could have been some sort of strange artifact captured by several cameras, which seems unlikely at best anyway. Would you agree?
 
-[00:33:23] Unknown Speaker 1:  
+[00:33:23] Peter Davenport:  
 Yes. You know, as you were talking, I would agree with that. One of the things that somebody might do is capture that photograph and do a little enhancement analysis with a computer to see if the object in fact casts a shadow, which can be detected because the sun is coming up at that hour. The object is fairly high. it should cast a fairly long shadow on the clouds below it, which might be detectable with computer enhancement.
 
 [00:33:52] Art Bell:  

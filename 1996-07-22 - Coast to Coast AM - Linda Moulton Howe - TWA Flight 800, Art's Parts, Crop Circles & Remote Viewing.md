@@ -2583,7 +2583,7 @@ All right,
 I sure will. Thank you, St. Louis. I will be coming in on flight 844 TWA. See, I think they're a fine airline, actually. And so, on the second, I'll be in St. Louis at 12:14 p.m. How about that? Leaving here at about seven in the morning. Seven in the morning, and of course I've got about. Oh, by the way, on the last day I'm going to be live. I I didn't have to be, but I'm going to be because, what's the point of not being? Does that make sense to you? I'm going to be live until three o'clock in the morning. At three o'clock in the morning, we're going to shut down and go into repeat. And I'm going to be out of here. I'm going to have family members who are going to be house sitting for me. And and I'm going to be out of here. I've got to be out of here by about three, but I will stay live until that very moment. Then that's the second, August second, and then out we will go, out. And to the airport, and we'll be in St. Louis for about an hour. And I don't know whether I can see anybody or not. I I would imagine it's possible. But I'm not sure. From about twelve fourteen to one fifteen, so an hour and one minute, we'll be in St. Louis. And by the way, when I get, I'll be leaving on a seven forty seven from New York, but coming back on a triple seven, a seven seven seven, and I'm really looking forward to that. Have you seen those men? Those are incredible airplanes, a triple seven. So, that's how we're coming back, and I'll be landing in Washington D.C. West of the Rockies. You're on the air. Hi.
 
 [02:12:36] Caller 35 (Don the Raven):  
-All right. Yes. Don the Raven KPNW Eugene Oregon.
+All right. Yes. Don the Raven, KPNW, Eugene, Oregon.
 
 [02:12:40] Art Bell:  
 Yes, sir.

@@ -824,7 +824,7 @@ On that, but there is this interesting correlation in that series of books.
 All right, sir. Well, I look. I appreciate your call, but I'm going to say this to everybody. If there's any place where I think there's reason to be suspicious of information obtained through a process they're calling channeling, it is channeling. It's these people who will tell you go into a trance and tell you that in a past life you were related to some great Roman warrior or something or another, and here's information for the world from that great Roman warrior who now speaks through me, Swami Bell. No, I don't. I'm extremely suspicious of that. It doesn't mean that there might not be something to channeling, but I think that for me it means there is so much phony baloney going on in the area that nobody could properly discern if there was something real because there's too much baloney in the middle of it all. So I kind of tend to dismiss that pending further and better evidence. Wildcard line, you're on the air.
 
 [01:38:35] Caller 7 (Rittmeister Gerhardt):  
-Good morning, Art Rittmeister Gerhardt, conservative in California.
+Good morning, Art. Rittmeister Gerhardt, conservative in California.
 
 [01:38:40] Art Bell:  
 Okay.
