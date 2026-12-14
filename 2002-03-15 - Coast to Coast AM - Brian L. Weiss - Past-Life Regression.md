@@ -570,7 +570,7 @@ Because she's not actually there. She's remembering this. If, for example, you u
 So she's able to use a cognitive contemporary reference.
 
 [01:03:17] Brian L. Weiss:  
-Exactly. She's looking from a larger perspective. At the same time, she's experiencing it. It's much like being in the movie theater and watching a movie. But the person next to you can ask you a question. You can answer it and still watch the movie. Okay. This is the same rationale for her speaking English, which wasn't even invented in 1800 B.C..
+Exactly. She's looking from a larger perspective. At the same time, she's experiencing it. It's much like being in the movie theater and watching a movie. But the person next to you can ask you a question. You can answer it and still watch the movie. Okay. This is the same rationale for her speaking English, which wasn't even invented in 1800 B.C.
 
 [01:03:39] Art Bell:  
 Right.
