@@ -409,13 +409,7 @@ It's a reality. It's all right. It's amazing that you, as a caller, one of the f
 That's not right, though.
 
 [00:34:28] Art Bell:  
-Well, I
-
-[00:34:30] Caller 6 (Bill):  
-Mean,
-
-[00:34:31] Art Bell:  
-What's right, what's wrong these days? I
+Well, I mean, what's right, what's wrong these days? I
 
 [00:34:32] Caller 6 (Bill):  
 Mean, if Earth people are going to be calling pe other people, I mean, it should be it shouldn't be a voice recording. It should be a human being that they want to talk to.
@@ -2430,13 +2424,7 @@ Recognizable.
 Sure.
 
 [02:16:01] John A. Nolan:  
-Drifts in
-
-[02:16:02] Art Bell:  
-And
-
-[02:16:02] John A. Nolan:  
-Out.
+Drifts in and out.
 
 [02:16:02] Art Bell:  
 Absolutely. But if the big guys are trying to listen to you, it
