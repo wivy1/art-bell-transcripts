@@ -2353,7 +2353,7 @@ Hi. My name is Harv. I'm from Morro Bay, California.
 Hello,
 
 [02:23:31] Caller 29 (Harv):  
-Harv. I listen to you every night with my San Gian radio that I bought from Eddie Crane. It's a good one. It's wonder. It's wonderful.
+Harv. I listen to you every night with my Sangean radio that I bought from Eddie Crane. It's a good one. It's wonder. It's wonderful.
 
 [02:23:39] Art Bell:  
 Yes.
@@ -2506,7 +2506,7 @@ I have a suggestion for you.
 Do you?
 
 [02:32:05] Caller 32:  
-Okay, you remember how you were talking? You're advertising for the San Gene Radio.
+Okay, you remember how you were talking? You're advertising for the Sangean radio.
 
 [02:32:09] Art Bell:  
 Yes.
