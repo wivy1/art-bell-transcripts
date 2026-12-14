@@ -1077,10 +1077,16 @@ But my question was, have you read any of the Dead Sea Scrolls and the the refer
 Our resources come from all over the United States. I do have a source coming out of Australia that has provided, as best as is possible, ancient interpretations, the linguistic interpretations of the Dead Sea Scrolls, and so I'm familiar with it. Again, you know, you're subject to the researcher and their interpretation of our particular phrase or or a word. So I am familiar with it. I I am very fortunate in that I have Native American background. I've worked with the Aborigines, the Maoris, other Native people throughout the planet, and that has played a very very big part in one assisting me in unraveling a lot of the prophecies that that we find around the planet, but the prophecies and the work that I had been doing up to less than two months ago supports dramatically what is in the Dead Sea Scrolls and what is occurring now. So I find myself overwhelmed with what what is coming out of all of this.
 
 [01:40:08] Art Bell:  
-All right, east of the Rockies, you're on the air with Robert Morning Sky. Hello. Hello there. Yes. Where are you, please?
+All right, east of the Rockies, you're on the air with Robert Morning Sky. Hello.
+
+[01:40:13] Caller 16 (Jason):  
+Hello there. Yes.
+
+[01:40:15] Art Bell:  
+Where are you, please?
 
 [01:40:16] Caller 16 (Jason):  
-I'm Kansas, Jason.
+I'm Kansas City, Jason.
 
 [01:40:18] Art Bell:  
 Hi, Jason.

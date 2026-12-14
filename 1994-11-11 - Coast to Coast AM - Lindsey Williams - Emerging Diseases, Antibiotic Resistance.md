@@ -1216,8 +1216,11 @@ In fact, I think it appeared in the Homer newspaper, if I remember correctly, or
 [01:42:56] Art Bell:  
 On the wild card line, you're on the air with Lindsey Williams.
 
-[01:43:00] Caller 11 (Nikki):  
-Hello. Hello there. This is Nikki in Belltown, downtown Seattle.
+[01:43:00] Art Bell:  
+Hello.
+
+[01:43:01] Caller 11 (Nikki):  
+Hello there. This is Nikki in Belltown, downtown Seattle.
 
 [01:43:06] Art Bell:  
 Yes.
