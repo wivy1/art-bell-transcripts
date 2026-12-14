@@ -1906,7 +1906,7 @@ It's not there's an area called Port of Catoosa, and it's there's an area called
 All right. Well, with regard to the first thing you saw, that was obviously one of those. With regard to the second thing you saw, Tulsa, Oklahoma, of course, that area is in a very violent thunderstorm belt. It's actually in the tornado belt. Part of the tornado belt swings on up through that area, and ball lightning or plasma balls could explain the second thing. Certainly not the first. On my international line, you are on the air. Hello, where are you, please?
 
 [02:09:26] Caller 35 (Al):  
-Yeah, hi, Art. This is Al Khan from Korea.
+Yeah, hi, Art. This is Al calling from Korea.
 
 [02:09:28] Art Bell:  
 Korea? What part? North.
