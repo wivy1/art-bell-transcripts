@@ -216,7 +216,7 @@ For those persons who believe or who don't believe that MJ-12 exists, my source 
 Well, I don't want to push anybody into the grave, John. But are we going to have a long wait, do you suppose?
 
 [00:30:36] John Lear:  
-Elderly, it will not be a long wait. And when he does pass away, I will tell you my source for the existence of MJ-12, which I believe to be the secret government.
+He's quite elderly. It will not be a long wait. And when he does pass away, I will tell you my source for the existence of MJ-12, which I believe to be the secret government.
 
 [00:30:46] Art Bell:  
 Well, that's going to be a big story, and I hope you'll break it here.
