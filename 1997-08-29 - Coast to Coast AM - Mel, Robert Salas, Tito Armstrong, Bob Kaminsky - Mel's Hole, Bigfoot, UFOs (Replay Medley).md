@@ -1,7 +1,7 @@
 **Program:** Coast to Coast AM  
 **Date:** 1997-08-29 (compilation)  
 **Host:** Art Bell  
-**Guests:** Mel, Robert Salas, Tito Armstrong, Bob Kaminsky  
+**Guests:** Mel, Robert Salas, Tito Armstrong, Bob Kaminski  
 **Topics:** Mel's Hole, Bigfoot, UFOs  
 
 [00:00:00] Art Bell:  
@@ -3439,152 +3439,152 @@ You're welcome.
 [03:16:43] Art Bell:  
 And good night. That's Robert Salas, and you just heard a man who lived down in the Command Launch Center near Malmstrom, and had at least five of his intercontinental ballistic missiles shut down by an object that hovered right over the facility, and then another at least ten missiles, or all the missiles, at what was called E Flight. Now that is quite a remarkable revelation when you sit and think about it. Once again, here I am, and we are going to do a follow-up to what we just did. Now, for the last hour, for those of you that have missed it, we have talked with Robert Salas up in the Seattle area, who many years ago, on actually, I believe it was March 16, 1967, was sitting down in a launch control facility for a Minuteman site near Malmstrom. A UFO hovered over that launch facility and began shutting down intercontinental ballistic missiles. At least five, where my guest was, he was an officer there, typical sidearm, that sort of thing. Shut down five of our ICBMs. Then that another UFO, apparently, or the same one, who knows? In roughly the same time period, hovered over Echo Flight, another launch facility, and shut down all of their missiles, all of them, ten ICBMs, shut down. Now, in a moment, I've received a fax from a man. We'll let you let him give his name to you if he so desires, who works for Boeing for the Material Improvement Project, whatever that is, I guess we're going to find out here shortly. And he was responsible for dispatching the team to Echo Company to check all of this out. And so, in a moment, that gentleman, Now, to again the Seattle area, which happens to be where Boeing is, and it happens to be where my present guest is. Can we give your name?
 
-[03:25:16] Bob Kaminsky:  
+[03:25:16] Bob Kaminski:  
 Certainly.
 
 [03:25:17] Art Bell:  
-All right. It's Bob Kaminsky, right?
+All right. It's Bob Kaminski, right?
 
-[03:25:19] Bob Kaminsky:  
+[03:25:19] Bob Kaminski:  
 That's correct.
 
 [03:25:20] Art Bell:  
 That's K A M I N S K I.
 
-[03:25:22] Bob Kaminsky:  
+[03:25:22] Bob Kaminski:  
 Yes, correct.
 
 [03:25:23] Art Bell:  
 All right, Bob. Very good. Do you presently work for Boeing?
 
-[03:25:28] Bob Kaminsky:  
+[03:25:28] Bob Kaminski:  
 No, I am retired now.
 
 [03:25:29] Art Bell:  
 Retired.
 
-[03:25:30] Bob Kaminsky:  
+[03:25:30] Bob Kaminski:  
 But that did happen back in the mid-'60s.
 
 [03:25:33] Art Bell:  
 It did, huh?
 
-[03:25:33] Bob Kaminsky:  
+[03:25:33] Bob Kaminski:  
 Yes, it did.
 
 [03:25:34] Art Bell:  
 And what had, what were you told, or what were you doing? Where were you working when it occurred?
 
-[03:25:39] Bob Kaminsky:  
+[03:25:39] Bob Kaminski:  
 Well, it was my job to be one of the interface engineers with the Ogden Air Material Command of the Air Force, and we took engineering problems that they would have with the Minuteman sites, and then we would do investigations, do engineering, whatever is required to help them out of a particular problem they might have been having.
 
 [03:26:00] Art Bell:  
 In other words, you were the techno geeks.
 
-[03:26:02] Bob Kaminsky:  
+[03:26:02] Bob Kaminski:  
 Right.
 
 [03:26:03] Art Bell:  
 Right. All right. How frequently, Bob, did you guys get a call saying ten ICBMs just shut down with a UFO hovering over them?
 
-[03:26:15] Bob Kaminsky:  
+[03:26:15] Bob Kaminski:  
 Art, to my knowledge, that happened only once to us. Now, it happened other places, according to what Bob Salas is saying, but the only project that I know that I was handed was one of them, and it was on Echo Flight because it was the one that had ten missiles go down.
 
 [03:26:34] Art Bell:  
 What are the odds of ten missiles?
 
-[03:26:35] Bob Kaminsky:  
+[03:26:35] Bob Kaminski:  
 Impossible.
 
 [03:26:36] Art Bell:  
 Impossible.
 
-[03:26:37] Bob Kaminsky:  
+[03:26:37] Bob Kaminski:  
 It's absolutely impossible. Even if the power leading to the sites go down, these sites are so complex in their design and electronics, and they're so duplicated in circuitry and intertied to other sites and other launch control facilities, it's virtually impossible to shut down ten sites.
 
 [03:26:59] Art Bell:  
 That's what I would think. All right, so you were responsible then for dispatching a team to Echo Company to go and find out what the hell happened.
 
-[03:27:08] Bob Kaminsky:  
+[03:27:08] Bob Kaminski:  
 Exactly. I was at the time I was handed it. I was not told that there was UFO involvement. I was just told, Hey, we have a strange occurrence. Ten missiles went down. It's your job to organize a team and send them out there immediately and have them investigate, crawl over the place, look at everything, check out every possibility, and come back and write a report. Well, we sent out glaciologists, we sent out engineers, electronics people, technicians. We sent them out there to check everything out.
 
 [03:27:40] Art Bell:  
 And?
 
-[03:27:41] Bob Kaminsky:  
+[03:27:41] Bob Kaminski:  
 They found nothing. The only thing they could find that would even come close to explaining any kind of a abnormality was the power line leading into one of the transformers and the commercial line outside of the site. It wasn't even inside the site, right? And they found that there was a transformer that was slowly degrading, and they thought it might be setting up some kind of a
 
 [03:28:06] Art Bell:  
 Spike or something.
 
-[03:28:07] Bob Kaminsky:  
+[03:28:07] Bob Kaminski:  
 Yeah, right. Several of them, of course. And but when they came back and we had our meetings and asked them what happened, and the total amount of information was zero.
 
 [03:28:21] Art Bell:  
 Zero.
 
-[03:28:22] Bob Kaminsky:  
+[03:28:22] Bob Kaminski:  
 We had no explanation. Then Art mysteriously, I got a call from our representative, the Boeing representative, who I worked with through the Ogden Air Material area down in Ogden, and that's where he was stationed.
 
 [03:28:37] Art Bell:  
 Right.
 
-[03:28:37] Bob Kaminsky:  
+[03:28:37] Bob Kaminski:  
 He was the one that sent the projects up and told us what to do.
 
 [03:28:40] Art Bell:  
 Right.
 
-[03:28:41] Bob Kaminsky:  
+[03:28:41] Bob Kaminski:  
 He called me and says, " Bob, stop everything you're doing." I says, " Stop everything." What do you mean? He says, " Just stop it." I said, " Just don't do any more." I says, " Well, do we have to submit a final report?" He says, " No, no final report." Now this is very strange because every time you spend government money on an engineering report, you have to send in a report of what you did.
 
 [03:29:04] Art Bell:  
 You bet.
 
-[03:29:06] Bob Kaminsky:  
+[03:29:06] Bob Kaminski:  
 In this case, they said stop. No report. They said stop. Do not submit a final report. And then he told me this is under the table. It's been rumored that there was a UFO over the launch control facility that knocked out those ten birds.
 
 [03:29:22] Art Bell:  
 Holy smokes!
 
-[03:29:24] Bob Kaminsky:  
+[03:29:24] Bob Kaminski:  
 And with that, we were just put on hold and put on stop. Now I cover this art in a book I just released two months ago. This particular incident, and then it's a whole bunch of things. I sent you a copy. It's called Lying Wonders.
 
 [03:29:37] Art Bell:  
 Lying wonders.
 
-[03:29:38] Bob Kaminsky:  
+[03:29:38] Bob Kaminski:  
 Lying wonders. Yeah. It has a Christian flavor to it, but I went through a lot of things, and I mentioned this report because I actually was involved in it.
 
 [03:29:50] Art Bell:  
 Well, you know, it sounds, Bob, as though you ought to talk to Robert Salas.
 
-[03:29:54] Bob Kaminsky:  
+[03:29:54] Bob Kaminski:  
 It does indeed.
 
 [03:29:55] Art Bell:  
 And I can arrange that. I can arrange that for you.
 
-[03:30:00] Bob Kaminsky:  
+[03:30:00] Bob Kaminski:  
 Okay, good.
 
 [03:30:00] Art Bell:  
 So, what I would like to do, if there's anything else you can think of that we ought to know, I guess I could ask you the same question I asked Robert. This is such an incredible revelation. If the public had been told at the time, or let me redo that. Why do you think at the time this was slam shot classified, public wasn't told, and why do you think it's getting out now?
 
-[03:30:27] Bob Kaminsky:  
+[03:30:27] Bob Kaminski:  
 Well, first of all, I think people are beginning a little bolder now, and it's been past several years that I think it'd be classified. That's the first thing. But secondly, I think the originally why it wasn't is people are afraid to talk about it because of scorn and laughter, and behind the scenes, there may have been a second layer, another layer of governmental management pulling the string.
 
 [03:30:50] Art Bell:  
 Oh, I'm not laughing. There's nothing funny at all.
 
-[03:30:52] Bob Kaminsky:  
+[03:30:52] Bob Kaminski:  
 Well, no, not today. Now it's everything's coming out today. But years ago, people just wouldn't talk about it. You know, they just made fun about it. But no, I actually went through this, and I didn't go out to the sites myself, but I was responsible for sending the team out.
 
 [03:31:08] Art Bell:  
 I understand. All right, I want to put you on hold because I want to get you together with Robert Salas. All right?
 
-[03:31:14] Bob Kaminsky:  
+[03:31:14] Bob Kaminski:  
 Okay, sure.
 
 [03:31:15] Art Bell:  
-All right, putting you on hold. Stay right there. Can you imagine that, folks? A total of 15 intercontinental ballistic missiles shutting down, with objects hovering above them. What do you think the message might be, and if you put that together with the 20/20 piece a couple of years ago, and I'll never ever forget it, with a UFO hovering above a similar Russian facility, only there, they went into launch sequence. Somewhere there is a message. All right, briefly, let me recap some of the stuff available on the internet right now. A lot of it very new. Strange Universe did indeed run a short piece on me tonight. It had to do with Hale-Bopp and Hale-Bopp's alleged companion. Now I don't want to tell you who's been calling me, and I can't tonight, but I can tell you that there is some very heavy stuff about to come down with respect to Chuck Shramek's sighting and Professor Courtney Brown and others, and I cannot mention them tonight. But as this week progresses, you're going to begin to hear some really amazing things, and I'm going to have to leave it at that for now. On the website presently is the appearance on Strange Universe. Is if you jump over to their page from our page, find out when it's going to be in your area. Otherwise, consult a TV guide, and you'll catch me on TV tomorrow. Really, was a very nice piece. I got to see it already. Very nice piece. Very enjoyable. I think you'll enjoy it. If you enjoy the show, you'll enjoy watching that. Crystal Gayle. I went to see Crystal Gayle Saturday night, and I want to thank Ann and the whole crew back in Nashville. It was a wonderful experience. Crystal Gayle is a beautiful woman. You know her to be every bit, believe me, inside and out. Somebody sent me a fax and said, " How long is her hair?" And the answer is about as long as she is. Just about drags the floor, actually. That's very long hair. And I don't frequently smile in photographs, but you will see me on the web page with Crystal Gayle, and you'll see a big smile on my face for good, obvious reason. So that photograph is up there. The Whitley Strieber photograph is up there, and Whitley sent this to me, very excited. Said, " Art, it's the real thing. You be the judge." It's on my web page now. Take a look. The MJ12 badge that I absconded with from Dark Skies, or a photograph of it, scan of it, is up there. And there are now a couple of other photographs up there. These are photographs of the day we did the shoot. Now, these are my photographs, not those of Dark Skies. I await Dark Skies to send me the, you know, the promo photos that I'm sure they're going to have. In the meantime, these are some that my wife took, and I think you'll see myself, General Twining, the man who played General Twining in Univore, and the man who played Hubert Humphrey. And you will see a couple of photographs of the day we did the Dark Skies shoot up there as well. So that is there, and of course Dark Skies, the appearance coming up on December 14th. That's a Saturday night on NBC. So that's kind of a catch-up on what's available on the web page right now, and you might catch me tomorrow night if you get a chance on Strange Universe. In the meantime, O.J. Simpson spent second day on the stand. He ended his second grueling day on the witness stand in his civil trial Monday, fending off a barrage of accusations that he murdered his ex-wife and her friend, admitting that he had contemplated suicide. Daniel Petrocelli, the lead attorney for the plaintiffs, contended that Simpson was planning to kill himself during the infamous Bronco Freeway chase. " Quote, because you knew you were going to spend the rest of your life in jail." End quote. No, that's incorrect," replied Simpson, though he did admit he was contemplating killing himself. Earlier, Simpson testified he could not explain the blood found inside his Ford Bronco, and at his estate, or account for some of the cuts on his hand after the murders of Nicole Brown Simpson and Ronald Goldman. Petrocelli also attacked Simpson's alibi, accused him of failing a lie detector test. A federal judge has ordered accused CIA double agent Harold Nicholson, held in jail pending trial on charges of conspiracy to spy for Russia. Despite testimonials from his mother, sister, brother, and a childhood friend, the judge denied a request for the one-time CIA station chief for bail. So he's not going to get out, and I would agree he certainly should not get out. The space shuttle Columbia used its long robotic arm to pluck a prototype satellite factory from Space Monday night, as a second satellite orbited nearby. The satellite retrieval occurred at 9:01 p.m. Eastern time, and came three hours earlier than originally scheduled. The co-pilot of the Ethiopian Airlines plane that crashed near the Comoro Islands was unable to identify two detained men as suspected hijackers. The hijacked airplane ditched in the sea, as you must know now, off the idyllic holiday islands Saturday after it ran out of fuel about 500 yards from the beach. We are having too many accidents, airline accidents. I just don't understand. Maybe you do. Winter weather causing havoc in Texas, other parts of the U.S., in Dallas and surrounding areas. Dozens of accidents reported as commuters tried to go to work after snow and freezing rain created very hazardous driving conditions from Austin north all the way to the Oklahoma border. This is indeed a very very strange and severe winter, and it has only just begun. So there you have it. We're going to discuss any number of other things, but that'll do it for now. I wonder how you feel about what you heard with regard to our missiles near Malmstrom. That's an absolutely incredible story, and I wonder what you think the message was. Why would they simply shut down our missiles? Was the message that this kind of stuff has got to stop? Was the message that look here, you are not as much in control as you think you were or are? Was the message one little slip and the world is done for? That's it. Was the message now you better begin talking to the other side? You better begin eliminating these weapons, or else. What do you think the message was? Why do you think they would have done such a thing? Moreover, not being precisely certain of the date that the incident occurred in Russia, I can imagine that they were fairly close. And while it's bad enough to think about our missiles shutting down, it's even worse to contemplate Russian missiles beginning to light up and going into launch sequence at the same moment, isn't it? All right, we're going to pause here at the bottom of the hour. When we come back, it'll be open lines throughout the night time. We've got some interviews planned for later in the week, and I'll tell you about those. Vince De Pietro, for one, on Friday night, Saturday morning, and I'll fill you in on the rest. This is CBC.
+All right, putting you on hold. Stay right there. Can you imagine that, folks? A total of 15 intercontinental ballistic missiles shutting down, with objects hovering above them. What do you think the message might be, and if you put that together with the 20/20 piece a couple of years ago, and I'll never ever forget it, with a UFO hovering above a similar Russian facility, only there, they went into launch sequence. Somewhere there is a message. All right, briefly, let me recap some of the stuff available on the internet right now. A lot of it very new. Strange Universe did indeed run a short piece on me tonight. It had to do with Hale-Bopp and Hale-Bopp's alleged companion. Now I don't want to tell you who's been calling me, and I can't tonight, but I can tell you that there is some very heavy stuff about to come down with respect to Chuck Shramek's sighting and Professor Courtney Brown and others, and I cannot mention them tonight. But as this week progresses, you're going to begin to hear some really amazing things, and I'm going to have to leave it at that for now. On the website presently is the appearance on Strange Universe. Is if you jump over to their page from our page, find out when it's going to be in your area. Otherwise, consult a TV guide, and you'll catch me on TV tomorrow. Really, was a very nice piece. I got to see it already. Very nice piece. Very enjoyable. I think you'll enjoy it. If you enjoy the show, you'll enjoy watching that. Crystal Gayle. I went to see Crystal Gayle Saturday night, and I want to thank Ann and the whole crew back in Nashville. It was a wonderful experience. Crystal Gayle is a beautiful woman. You know her to be every bit, believe me, inside and out. Somebody sent me a fax and said, " How long is her hair?" And the answer is about as long as she is. Just about drags the floor, actually. That's very long hair. And I don't frequently smile in photographs, but you will see me on the web page with Crystal Gayle, and you'll see a big smile on my face for good, obvious reason. So that photograph is up there. The Whitley Strieber photograph is up there, and Whitley sent this to me, very excited. Said, " Art, it's the real thing. You be the judge." It's on my web page now. Take a look. The MJ12 badge that I absconded with from Dark Skies, or a photograph of it, scan of it, is up there. And there are now a couple of other photographs up there. These are photographs of the day we did the shoot. Now, these are my photographs, not those of Dark Skies. I await Dark Skies to send me the, you know, the promo photos that I'm sure they're going to have. In the meantime, these are some that my wife took, and I think you'll see myself, General Twining, the man who played General Twining in Univore, and the man who played Hubert Humphrey. And you will see a couple of photographs of the day we did the Dark Skies shoot up there as well. So that is there, and of course Dark Skies, the appearance coming up on December 14th. That's a Saturday night on NBC. So that's kind of a catch-up on what's available on the web page right now, and you might catch me tomorrow night if you get a chance on Strange Universe. In the meantime, O.J. Simpson spent second day on the stand. He ended his second grueling day on the witness stand in his civil trial Monday, fending off a barrage of accusations that he murdered his ex-wife and her friend, admitting that he had contemplated suicide. Daniel Petrocelli, the lead attorney for the plaintiffs, contended that Simpson was planning to kill himself during the infamous Bronco Freeway chase. " Quote, because you knew you were going to spend the rest of your life in jail." End quote. No, that's incorrect," replied Simpson, though he did admit he was contemplating killing himself. Earlier, Simpson testified he could not explain the blood found inside his Ford Bronco, and at his estate, or account for some of the cuts on his hand after the murders of Nicole Brown Simpson and Ronald Goldman. Petrocelli also attacked Simpson's alibi, accused him of failing a lie detector test. A federal judge has ordered accused CIA double agent Harold Nicholson, held in jail pending trial on charges of conspiracy to spy for Russia. Despite testimonials from his mother, sister, brother, and a childhood friend, the judge denied a request for the one-time CIA station chief for bail. So he's not going to get out, and I would agree he certainly should not get out. The space shuttle Columbia used its long robotic arm to pluck a prototype satellite factory from Space Monday night, as a second satellite orbited nearby. The satellite retrieval occurred at 9:01 p.m. Eastern time, and came three hours earlier than originally scheduled. The co-pilot of the Ethiopian Airlines plane that crashed near the Comoro Islands was unable to identify two detained men as suspected hijackers. The hijacked airplane ditched in the sea, as you must know now, off the idyllic holiday islands Saturday after it ran out of fuel about 500 yards from the beach. We are having too many accidents, airline accidents. I just don't understand. Maybe you do. Winter weather causing havoc in Texas, other parts of the U.S., in Dallas and surrounding areas. Dozens of accidents reported as commuters tried to go to work after snow and freezing rain created very hazardous driving conditions from Austin north all the way to the Oklahoma border. This is indeed a very very strange and severe winter, and it has only just begun. So there you have it. We're going to discuss any number of other things, but that'll do it for now. I wonder how you feel about what you heard with regard to our missiles near Malmstrom. That's an absolutely incredible story, and I wonder what you think the message was. Why would they simply shut down our missiles? Was the message that this kind of stuff has got to stop? Was the message that look here, you are not as much in control as you think you were or are? Was the message one little slip and the world is done for? That's it. Was the message now you better begin talking to the other side? You better begin eliminating these weapons, or else. What do you think the message was? Why do you think they would have done such a thing? Moreover, not being precisely certain of the date that the incident occurred in Russia, I can imagine that they were fairly close. And while it's bad enough to think about our missiles shutting down, it's even worse to contemplate Russian missiles beginning to light up and going into launch sequence at the same moment, isn't it? All right, we're going to pause here at the bottom of the hour. When we come back, it'll be open lines throughout the night time. We've got some interviews planned for later in the week, and I'll tell you about those. Vince DiPietro, for one, on Friday night, Saturday morning, and I'll fill you in on the rest. This is CBC.
