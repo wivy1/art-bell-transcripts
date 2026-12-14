@@ -293,7 +293,7 @@ Right.
 The glass itself is the wormhole. The black hole is the frame, the circular frame of the looking glass.
 
 [00:27:59] Art Bell:  
-Well, yeah, but that that that analogy would imply that the wormhole is very large.
+Well, yeah, but that analogy would imply that the wormhole is very large.
 
 [00:28:04] Michio Kaku:  
 That's right, and we think that some of these black holes could be quite large, you know, large enough for objects to fall through them without being ripped apart. If the black hole is very small, then of course you can you might hit the black hole by accident and then get ripped apart by tidal forces. But very large black holes, perhaps we can fall right through. Now, some physicists, like at Caltech, have speculated that if negative matter exists, okay, negative matter is not antimatter. Antimatter exists. In fact, when I was in high school, I used to play with antimatter as a science fair project, for which I won the national science fair award. Anyway, negative matter has never been seen. Negative matter falls up. Okay, it has anti-gravity.
@@ -470,7 +470,7 @@ The universe. The edge of the visible universe is about fifteen billion light ye
 A wall of light.
 
 [00:36:32] Michio Kaku:  
-Yeah, you would see a wall of light that that occurred about two hundred thousand or so years after the Big Bang. Okay. However, microwave radiation allows you to see even beyond that, and microwave radiation from the Big Bang has been observed. The COBE space satellite has given us hundreds of data points. Hundreds of data points of this background microwave radiation that permeates the universe, and that's the echo of the Big Bang. Now, the echo of the Big Bang has been confirmed by the COBE space telescope, and that has generated a tremendous amount of excitement in the physics community. And in fact, Time Magazine even called it the face of God.
+Yeah, you would see a wall of light that occurred about two hundred thousand or so years after the Big Bang. Okay. However, microwave radiation allows you to see even beyond that, and microwave radiation from the Big Bang has been observed. The COBE space satellite has given us hundreds of data points. Hundreds of data points of this background microwave radiation that permeates the universe, and that's the echo of the Big Bang. Now, the echo of the Big Bang has been confirmed by the COBE space telescope, and that has generated a tremendous amount of excitement in the physics community. And in fact, Time Magazine even called it the face of God.
 
 [00:37:14] Art Bell:  
 So you believe the Big Bang roughly as described?
@@ -878,7 +878,7 @@ This is inevitable. It's going to happen. You know, already the United States is
 Witness the crash in the Oriental stock.
 
 [01:08:22] Michio Kaku:  
-That's right. It's already beginning to affect the United States in terms of depressed prices for certain products, dumping and stuff. So, and the Internet is the beginning of a type one telephone system. That's what the Internet is. So we are already entering a the beginning of a type one. Again, it's going to take another hundred years, and in a hundred years, Europe will be a European Union. Okay, and remember that that the tribes of Europe have been killing each other for ten thousand years ever since the Ice Age ended. They've been slaughtering each other for ten thousand years, and in a hundred years, we're going to see the emergence of a united Europe. Okay, it's already happening with the European Union. So what I'm saying is precisely how it happens. I don't know politically, but I know that just by looking at the laws of physics, it's inevitable. This is going to happen, and I'm seeing it happen. That's why I'm quite optimistic.
+That's right. It's already beginning to affect the United States in terms of depressed prices for certain products, dumping and stuff. So, and the Internet is the beginning of a type one telephone system. That's what the Internet is. So we are already entering a the beginning of a type one. Again, it's going to take another hundred years, and in a hundred years, Europe will be a European Union. Okay, and remember that the tribes of Europe have been killing each other for ten thousand years ever since the Ice Age ended. They've been slaughtering each other for ten thousand years, and in a hundred years, we're going to see the emergence of a united Europe. Okay, it's already happening with the European Union. So what I'm saying is precisely how it happens. I don't know politically, but I know that just by looking at the laws of physics, it's inevitable. This is going to happen, and I'm seeing it happen. That's why I'm quite optimistic.
 
 [01:09:15] Art Bell:  
 Oh, I believe it too.
@@ -1232,7 +1232,7 @@ That's right.
 Do you teach today?
 
 [01:34:52] Michio Kaku:  
-No, I don't. Good thing you called me on a day that that I don't teach. Otherwise, I'd be off to the university right now talking about quasars and black holes. And I'm teaching astronomy this semester.
+No, I don't. Good thing you called me on a day that I don't teach. Otherwise, I'd be off to the university right now talking about quasars and black holes. And I'm teaching astronomy this semester.
 
 [01:35:04] Art Bell:  
 Oh, you are.
