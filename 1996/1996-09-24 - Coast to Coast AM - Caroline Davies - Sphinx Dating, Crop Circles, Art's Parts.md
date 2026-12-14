@@ -1668,7 +1668,7 @@ Yeah, actually, it was a great thing to be a participant of because up until tha
 All right. Well, it was controversial because it it attempted to date the Sphinx to to what date, and how did that collide with traditional thought on the subject.
 
 [01:28:31] Caroline Davies:  
-Well, I think really we still have a very nebulous date. Dr. Robert Shock from Boston University, who is the major geologist that's been working on this project since at least 1991, maybe 1990, he is saying that it's probably seven to nine thousand, or it was built seven to nine thousand BC. We don't have evidence that that's the exact date. I have a personal feeling, and I think it's probably much older than that at this particular point.
+Well, I think really we still have a very nebulous date. Dr. Robert Schoch from Boston University, who is the major geologist that's been working on this project since at least 1991, maybe 1990, he is saying that it's probably seven to nine thousand, or it was built seven to nine thousand BC. We don't have evidence that that's the exact date. I have a personal feeling, and I think it's probably much older than that at this particular point.
 
 [01:29:06] Art Bell:  
 How much older?
