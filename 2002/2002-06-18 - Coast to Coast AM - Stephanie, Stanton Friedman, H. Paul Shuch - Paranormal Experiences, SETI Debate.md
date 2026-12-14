@@ -1709,7 +1709,7 @@ By the way, I have to compliment you on that very fine book, Stan. Nicely done.
 Well, thank you. Thank you. It's still available from me, even if the bookstores don't carry it anymore. Well,
 
 [01:53:30] Art Bell:  
-Everybody's right about limited resources. Now, Doctor Doctor Shuck, if if you have read his book, and if you became convinced that in fact we have been visited and or are being visited right now, why not take your resources and and apply them to search for what may be already here or in orbit or has been here or taking your money and trying to prove that it's already happened? And so, what are we looking for?
+Everybody's right about limited resources. Now, Doctor Doctor Shuch, if if you have read his book, and if you became convinced that in fact we have been visited and or are being visited right now, why not take your resources and and apply them to search for what may be already here or in orbit or has been here or taking your money and trying to prove that it's already happened? And so, what are we looking for?
 
 [01:54:01] Stanton Friedman:  
 I think he's using his resources for that, aren't you?
@@ -2030,7 +2030,7 @@ Okay, well, and then what? I believe I saw it was like a 2020 or one of those pr
 I think it's possible, but whether you convince the guys in the White House and the Kremlin forever. you know, because things change.
 
 [02:17:17] Art Bell:  
-What about you, Doctor Shuck? Are you aware of these stories? Do you put them down as myth, or do you think they might be so?
+What about you, Doctor Shuch? Are you aware of these stories? Do you put them down as myth, or do you think they might be so?
 
 [02:17:23] H. Paul Shuch:  
 Well, I have no direct knowledge of the extraterrestrial craft that are alleged. However, I do know that there have been times that we have gone to high alert and then stood down. I want to thank Bob for the question. For one thing, it shows us that there is intelligent life in Los Angeles.
