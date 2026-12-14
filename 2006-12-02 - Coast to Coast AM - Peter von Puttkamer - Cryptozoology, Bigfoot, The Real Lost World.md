@@ -67,91 +67,91 @@ Oh yes, yes. No, this thing was was cruising rather slow, rather slow, and it wa
 [00:29:03] Art Bell:  
 Ah, okay. Well, that's still entirely too too slow for it to have been aerodynamically navigating the sky. It wasn't doing that. The one I saw was going considerably slower than that, and and to this very day, I will laugh and I'll forever laugh at what the the Air Force said about it all. Our newspaper, you know, I wasn't the only one. Ramona and myself are not the only ones who saw this thing. It was reported widely, and you know, so Nellis Air Force Base had to say something. I've said this before on the air. Their response in the next week's paper was yes, yes, we admit there was a secret mission that may have overflown the Pahrump Valley. They said it was a C-130. They said, ha ha ha. What an insult! Anybody who's ever been around aircraft knows aircraft at all. A C-130 at 150 feet above your head would rattle your teeth as it flew over. This was no C-130 or any even far distant relative of the C-130. So I thought I thought they had real guts to say something like that. I mean that's embarrassing as far as I'm concerned. A silent triangle goes over your head, floating, defying gravity, giant triangle. You watch it head out or over toward Area 51, and the Air Force says it was a C-130. Oh please! First time caller, make that wild card line. Paul in Wisconsin, you're on the air.
 
-[00:30:41] Caller 2:  
+[00:30:41] Caller 2 (Paul):  
 Yeah, hi Art, it's Paul from Greenfield.
 
 [00:30:43] Art Bell:  
 Yes, sir.
 
-[00:30:44] Caller 2:  
+[00:30:44] Caller 2 (Paul):  
 I was in the Air Force in the C-130. I mean, just from that last caller, that's a propeller plane. That
 
 [00:30:50] Art Bell:  
 Yeah, yeah.
 
-[00:30:51] Caller 2:  
+[00:30:51] Caller 2 (Paul):  
 You know, I mean, it's hard to compare that to a Silent Triangle.
 
 [00:30:55] Art Bell:  
 That's an insult.
 
-[00:30:57] Caller 2:  
+[00:30:57] Caller 2 (Paul):  
 Totally, totally. Yeah. Anyway, question was back probably like three or four years ago. You had some folks on that were describing a black like pyramid, not pyramid, but like. Well, it was they had an alien in the in the ice chest. Remember those guys?
 
 [00:31:17] Art Bell:  
 Oh yes, of course.
 
-[00:31:18] Caller 2:  
+[00:31:18] Caller 2 (Paul):  
 And I think that the want to take a ride actually came from that.
 
 [00:31:22] Art Bell:  
 Jonathan Reed.
 
-[00:31:23] Caller 2:  
+[00:31:23] Caller 2 (Paul):  
 Yeah. Whatever happened? I mean, I never heard. I apologize if if this you know had been debunked or whatever. But whatever happened to those guys? I mean, I
 
 [00:31:31] Art Bell:  
 Know. Well, there's a lot. Look, there a lot of debunking went on. People claim to have seen people working jobs and all all kinds of things. But as far as I'm concerned, it's still, as they say, in my gray box. There is not one thing that has not been debunked. I mean, look at Roswell. Look at anything really that that you want to talk about. You know, if the debunkers want to go to work on something like that, they can absolutely ruin it.
 
-[00:32:00] Caller 2:  
+[00:32:00] Caller 2 (Paul):  
 Yeah, that was an outstanding story, though. I mean, they you know the the dog that I think imploded into another dimension and.
 
 [00:32:06] Art Bell:  
 Yeah, it was either a great story or it was real. It was either a great story or real. Either way, it was fun.
 
-[00:32:13] Caller 2:  
+[00:32:13] Caller 2 (Paul):  
 Yep.
 
 [00:32:15] Art Bell:  
 All right. Okay. Thank you very much. I approached it absolutely honestly, and so if there if it was fake, if it was somebody's made up story, it was a damn good one. But I can assure you that I approached it honestly at the time. And yes, the debunkers went to work on that. The debunkers went to work on Mel's Hole. The debunkers have gone to work. In fact, on every major story that we have reported, the debunkers take it as their personal job to find holes, make holes, or otherwise just say it cannot be. Let's go to Steve on West of the Rockies line in California.
 
-[00:32:54] Caller 3:  
+[00:32:54] Caller 3 (Steve):  
 Hi, Art. Hi. I want to commend you and thank you so much for taking little Dolly into your life, oh, she won the lottery. If only, well, she did. If only, all little creatures could be so lucky. I take care of twenty to thirty cats, possums, skunks, you name it.
 
 [00:33:18] Art Bell:  
 You must have a lot of space.
 
-[00:33:19] Caller 3:  
+[00:33:19] Caller 3 (Steve):  
 Well, I live in the country, and it's on my front porch. They have food, they have water. I do what I can for them.
 
 [00:33:26] Art Bell:  
 Good for you.
 
-[00:33:27] Caller 3:  
+[00:33:27] Caller 3 (Steve):  
 My heart breaks. I've seen so many tragedies, as you might imagine, but I do the best I can do. So I really want to thank you so much. You're truly a wonderful and magnificent individual.
 
 [00:33:40] Art Bell:  
 Well,
 
-[00:33:40] Caller 3:  
+[00:33:40] Caller 3 (Steve):  
 I have a question for you.
 
 [00:33:42] Art Bell:  
 Sure.
 
-[00:33:43] Caller 3:  
+[00:33:43] Caller 3 (Steve):  
 That has nothing to do with that.
 
 [00:33:44] Art Bell:  
 Sure.
 
-[00:33:45] Caller 3:  
+[00:33:45] Caller 3 (Steve):  
 The rocket guy, the guy who was going to launch himself, the guy who made his money, I think, inventing Legos, and then he got married. Remember him?
 
 [00:33:53] Art Bell:  
 Yeah, yeah, yeah. I have not heard back from him. I, I don't know. You're right. He was going to launch himself. What? Well, then she was a wise woman. I, I had, I had some negative vibes about that. I,
 
-[00:34:09] Caller 3:  
+[00:34:09] Caller 3 (Steve):  
 I just never heard anything more about it. And you know, he was quite interesting.
 
 [00:34:14] Art Bell:  

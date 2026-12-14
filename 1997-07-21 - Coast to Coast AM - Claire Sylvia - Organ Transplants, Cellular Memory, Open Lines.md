@@ -448,103 +448,103 @@ Okay. Yeah. When you have him on, here's some questions I like to ask if you get
 [00:38:08] Art Bell:  
 I really like the schizophrenic question best of all, and I plan. Thank you. I plan to ask David that if somebody is schizophrenic, that that would mean that they believe themselves, right, what they are saying, whacked out as it may be, they absolutely believe it. And so then, would you find congruence in the reversals? I would like to know that myself. East of the Rockies, you're on the air. Hi.
 
-[00:38:34] Caller 11:  
+[00:38:34] Caller 11 (Professor Alien Storm):  
 Good evening, Art. You've got the professor here.
 
 [00:38:36] Art Bell:  
 Well, hello.
 
-[00:38:38] Caller 11:  
+[00:38:38] Caller 11 (Professor Alien Storm):  
 How are you this evening?
 
 [00:38:39] Art Bell:  
 Spiffy.
 
-[00:38:40] Caller 11:  
+[00:38:40] Caller 11 (Professor Alien Storm):  
 Well, look, there's some things I wanted to talk to you about. I know we don't, I know we're up against the clock and we don't have much time. Crop circles. Why can't they be made by our saucer craft by our engineers engineering it for a certain purpose? I don't know if you've noticed, but there's a crop circle that has the Tree of Life, which happens to be the religion of the Kabbalah, the way to immortality.
 
 [00:39:03] Art Bell:  
 It's absolutely possible. I had a guest on last night, Dr. Brian Olary, astronaut, who said that indeed these may be-I don't want to say figments of our imagination, but figments of our id. In other words, we may actually be doing it with our own mind.
 
-[00:39:19] Caller 11:  
+[00:39:19] Caller 11 (Professor Alien Storm):  
 I suggest something else. I suggest we are being forced into a religion. And let me tell you, there was the first crop circle this year. You can go look at the crop circle connector. Check it out. Of course, now you have access to it, an outlet for it. It was six sixes like a saw blade. Six sixes. I tell you, Art. You know, you've heard me talk about the evil entity and Dr. Malachi. I mean Malachi Martin. I want to correct something he said? There is no profile for those that could be possessed. I've had two very interesting attacks by demons in which they tried to grab me, and they did grab me. All the only thing I could move was my head, and I invoked the name of Jesus Christ and quickly dispatched them. One of them.
 
 [00:40:01] Art Bell:  
 How do we know that's true, though? How do we know that you are not at this very moment possessed, feeding us disinformation?
 
-[00:40:07] Caller 11:  
+[00:40:07] Caller 11 (Professor Alien Storm):  
 Because of my fruits, because of the things I do. Listen, I do want to say hey to everybody in the chat rooms. I'll be there in just a moment. By the way.
 
 [00:40:14] Art Bell:  
 All right. Well, you go in there and you prove to them you're not possessed.
 
-[00:40:18] Caller 11:  
+[00:40:18] Caller 11 (Professor Alien Storm):  
 No, hey, Art. One more. I
 
 [00:40:19] Art Bell:  
 Suggest everybody. What chat room is it?
 
-[00:40:21] Caller 11:  
+[00:40:21] Caller 11 (Professor Alien Storm):  
 It's. I like your chit chat. All of them on your on. You know the blue room. You're talking on
 
 [00:40:27] Art Bell:  
 My website.
 
-[00:40:28] Caller 11:  
+[00:40:28] Caller 11 (Professor Alien Storm):  
 Yeah. Do you ever go in there?
 
 [00:40:29] Art Bell:  
 I was in there last week. Yeah.
 
-[00:40:31] Caller 11:  
+[00:40:31] Caller 11 (Professor Alien Storm):  
 What is your name? You use Art.
 
 [00:40:33] Art Bell:  
 Art Bell.
 
-[00:40:34] Caller 11:  
+[00:40:34] Caller 11 (Professor Alien Storm):  
 Y'all get out of here. Are you for real?
 
 [00:40:38] Art Bell:  
 What would you expect me to use?
 
-[00:40:39] Caller 11:  
+[00:40:39] Caller 11 (Professor Alien Storm):  
 Okay, I look forward to
 
 [00:40:40] Art Bell:  
 Art Bell happens to be my real name.
 
-[00:40:42] Caller 11:  
+[00:40:42] Caller 11 (Professor Alien Storm):  
 I look forward to seeing you in there, Art. One more thing, though, about the demons that that attacking people right now. Malachi Martin said they can possess anyone, not anyone that's saved by Jesus Christ.
 
 [00:40:52] Art Bell:  
 All right, I want to prove something to you now. Okay. What is your name in the chat room?
 
-[00:40:57] Caller 11:  
+[00:40:57] Caller 11 (Professor Alien Storm):  
 Professor Alien Storm.
 
 [00:40:59] Art Bell:  
 That's too long.
 
-[00:41:01] Caller 11:  
+[00:41:01] Caller 11 (Professor Alien Storm):  
 That's what it is. P A S.
 
 [00:41:02] Art Bell:  
 Oh, I see. P A S. Huh?
 
-[00:41:04] Caller 11:  
+[00:41:04] Caller 11 (Professor Alien Storm):  
 Okay.
 
 [00:41:04] Art Bell:  
 All right. I want you to go in there, and I want everybody in that chat room to demand that you prove that you are not perfectly possessed. All right?
 
-[00:41:12] Caller 11:  
+[00:41:12] Caller 11 (Professor Alien Storm):  
 They do that all the time.
 
 [00:41:13] Art Bell:  
 Well, I want them. I want them to demand that of you, and I want to know how it comes out. All right.
 
-[00:41:18] Caller 11:  
+[00:41:18] Caller 11 (Professor Alien Storm):  
 Be there in a minute.
 
 [00:41:18] Art Bell:  

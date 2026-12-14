@@ -2250,37 +2250,37 @@ Robert.
 [01:42:04] Art Bell:  
 All right.
 
-[01:42:06] Unknown Speaker 10:  
+[01:42:06] Caller 33 (Robert):  
 I've been working and studying the the design of a an alien craft.
 
 [01:42:13] Art Bell:  
 Cool.
 
-[01:42:13] Unknown Speaker 10:  
+[01:42:13] Caller 33 (Robert):  
 And I've understood it, and I'm understanding the the communications that they're sending.
 
 [01:42:21] Art Bell:  
 Oh wait a wait a minute. Who's sending?
 
-[01:42:24] Unknown Speaker 10:  
+[01:42:24] Caller 33 (Robert):  
 Well, the
 
 [01:42:25] Art Bell:  
 Are you talking about the signal on nine forty?
 
-[01:42:27] Unknown Speaker 10:  
+[01:42:27] Caller 33 (Robert):  
 Yes, hellbot.
 
 [01:42:28] Art Bell:  
 I see.
 
-[01:42:30] Unknown Speaker 10:  
+[01:42:30] Caller 33 (Robert):  
 The way that their communication is is by static electricity charges.
 
 [01:42:38] Art Bell:  
 Really.
 
-[01:42:39] Unknown Speaker 10:  
+[01:42:39] Caller 33 (Robert):  
 That way, it's.
 
 [01:42:40] Art Bell:  
@@ -2292,7 +2292,7 @@ Do
 [01:42:50] Art Bell:  
 You want to hold on during the break here?
 
-[01:42:51] Unknown Speaker 10:  
+[01:42:51] Caller 33 (Robert):  
 Sure,
 
 [01:42:52] Art Bell:  

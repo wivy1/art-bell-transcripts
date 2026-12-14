@@ -2784,7 +2784,7 @@ Oh, take me to the next level.
 [02:44:56] Caller 37:  
 With
 
-[02:44:57] Unknown Speaker 13:  
+[02:44:57] Caller 37:  
 Twentieth Century
 
 [02:44:58] Caller 37:  
@@ -2794,7 +2794,10 @@ Fox, friend.
 Tell me how to be successful. Wait a minute! Wait a minute! Wait a minute! Twentieth Century Fox. I don't want a thing to do with them. I hate TV. I don't want the movies. I don't want anything like that. I like radio. I don't. I don't want to go to the next level. Well, depending on the offer, my friend. Anyway, as a matter of fact, did you know that Rush Limbaugh's TV shows? I don't. I don't care about Rush
 
 [02:45:16] Unknown Speaker 13:  
-Limbaugh. By the way, that's one. One. One thing you should do is concentrate on the topic at hand. The politics are irrelevant at this stage in the game. You should just forget about that.
+Limbaugh.
+
+[02:45:17] Caller 37:  
+By the way, that's one. One. One thing you should do is concentrate on the topic at hand. The politics are irrelevant at this stage in the game. You should just forget about that.
 
 [02:45:24] Art Bell:  
 I have.
@@ -2811,7 +2814,7 @@ Concentrate on. If you're a listener, on the unknown.
 [02:45:28] Caller 37:  
 Well, if you're a listener, you know that. Well, no, I'm. I'm. You know, I'm. This is really my second night listening, but I've been familiar with you from certain people. Number one, word of mouth. Okay, number one, this this vampire stuff. A lot of this stuff. I'm sure you're a smart enough guy to understand that all of these people are full of crap. I don't understand that at all. Well, okay then. You you must
 
-[02:45:56] Unknown Speaker 13:  
+[02:45:56] Caller 37:  
 You must be able to understand patterns in people's voice and actions. For instance, look at the you
 
 [02:46:01] Art Bell:  
@@ -2822,25 +2825,25 @@ In other words, that's your opinion, and that's fine. You can have yours. Don't 
 [02:46:12] Caller 37:  
 No, I'm not telling you what your opinion must be. But you also have to understand that more
 
-[02:46:17] Unknown Speaker 13:  
+[02:46:17] Caller 37:  
 Intelligent human beings are able to pick up easier able to assemble patterns from other people and other and other observations they make.
 
 [02:46:26] Art Bell:  
 All right.
 
-[02:46:26] Unknown Speaker 13:  
+[02:46:26] Caller 37:  
 Therefore, they can easily detect lies and truths.
 
 [02:46:29] Art Bell:  
 Okay.
 
-[02:46:30] Unknown Speaker 13:  
+[02:46:30] Caller 37:  
 Now, and also, you must understand, and I'm sure you do, from interviewing a lot of the doctors and PhD level people you you talk to.
 
 [02:46:37] Art Bell:  
 Yes.
 
-[02:46:38] Unknown Speaker 13:  
+[02:46:38] Caller 37:  
 These people in dealing with theoretical physics and stuff like that can automatically look at certain a certain group of people and say, " Well, these people are full of crap," because it's simply.
 
 [02:46:47] Art Bell:  

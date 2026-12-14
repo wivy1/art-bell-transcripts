@@ -65,43 +65,43 @@ Oh wow, that's nice.
 [00:16:06] Art Bell:  
 Sorry about that, and I appreciate your call. Take care. East of the Rockies, you're on the air. Good morning.
 
-[00:16:12] Caller 2:  
+[00:16:12] Caller 2 (New World Leader):  
 Hello. Good morning.
 
 [00:16:13] Art Bell:  
 Hi. Where are you?
 
-[00:16:14] Caller 2:  
+[00:16:14] Caller 2 (New World Leader):  
 Oh, I'm in southern Manitoba, Canada.
 
 [00:16:16] Art Bell:  
 And what's your first name?
 
-[00:16:18] Caller 2:  
+[00:16:18] Caller 2 (New World Leader):  
 Well, you've nicknamed me already.
 
 [00:16:20] Art Bell:  
 I have.
 
-[00:16:20] Caller 2:  
+[00:16:20] Caller 2 (New World Leader):  
 Yeah, you did last time we talked. You called me the new world leader. The
 
 [00:16:24] Art Bell:  
 New world leader. All right. New world leader. What's up tonight?
 
-[00:16:27] Caller 2:  
+[00:16:27] Caller 2 (New World Leader):  
 What's up tonight? Well, I don't know. I wanted to get that email off to you, but I don't. I don't have enough bells on it. It's a one eight hundred number.
 
 [00:16:35] Art Bell:  
 Now who's in the background making all the
 
-[00:16:37] Caller 2:  
+[00:16:37] Caller 2 (New World Leader):  
 Noise? Somebody's objecting to me using her phone.
 
 [00:16:40] Art Bell:  
 I'll tell you what. I'm going to have to break away from this because I can't let. Yeah, I know.
 
-[00:16:45] Caller 2:  
+[00:16:45] Caller 2 (New World Leader):  
 Sorry about that, Art.
 
 [00:16:46] Art Bell:  

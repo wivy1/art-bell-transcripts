@@ -2241,13 +2241,13 @@ Holding on to something without proof.
 [01:46:35] Art Bell:  
 Look, all right, I'm, I'm, I'm going to hold that one right there. It seems to me that we're, we're not having productive arguments because the Big Bang theory, the Big Bang, we know it occurred, right? We hear the echoes of it. Scientists can find that, so we know it occurred. But scientists have no clue whatsoever what happened with regard to the Big Bang itself as it occurred or just prior to it occurring. We don't know. So, atheist friend, hold it right there. We'll find somebody eventually. I guarantee. Tennessee, maybe. Hello.
 
-[01:47:11] Caller 28:  
+[01:47:11] Caller 28 (Candlelight LM):  
 Hi, Art. This is Tennessee. I'm calling from Hendersonville, Tennessee.
 
 [01:47:17] Art Bell:  
 Okay.
 
-[01:47:17] Caller 28:  
+[01:47:17] Caller 28 (Candlelight LM):  
 I wanted I wanted to talk to Matt.
 
 [01:47:20] Art Bell:  
@@ -2256,13 +2256,13 @@ Okay, I can arrange it, Matt.
 [01:47:22] Caller 16 (Matt):  
 Yes.
 
-[01:47:23] Caller 28:  
+[01:47:23] Caller 28 (Candlelight LM):  
 Hi, Matt.
 
 [01:47:25] Caller 16 (Matt):  
 Hey,
 
-[01:47:26] Caller 28:  
+[01:47:26] Caller 28 (Candlelight LM):  
 We we know each other from Twitter.
 
 [01:47:28] Caller 16 (Matt):  
@@ -2271,37 +2271,37 @@ All right.
 [01:47:29] Art Bell:  
 Really?
 
-[01:47:31] Caller 28:  
+[01:47:31] Caller 28 (Candlelight LM):  
 Yeah, we talk on the DM Talk hashtag.
 
 [01:47:36] Caller 16 (Matt):  
 Yes, we do. What's your What's your screen name?
 
-[01:47:39] Caller 28:  
+[01:47:39] Caller 28 (Candlelight LM):  
 Candlelight LM.
 
 [01:47:43] Caller 16 (Matt):  
 Okay.
 
-[01:47:44] Caller 28:  
+[01:47:44] Caller 28 (Candlelight LM):  
 I I just wanted to get your thoughts. So, if you don't believe in God at all, then you believe there's no moral plane that we live on, meaning that there's no consequences for anything we do at all in life.
 
 [01:48:14] Caller 16 (Matt):  
 Well, okay. Number one, I never stated that. You don't have to have morals to be anything. Like I have morals, but it's it doesn't come from religion. I have morals from being a decent human being. Like I don't know how this works, where some people, and I'm not saying you in particular, but some people make the comment, " Well, if you're an atheist, what stops you just from raping, killing, and all that stuff?" Because I don't do that because I'm, you know, Christian or whatever. Like that, I don't have those thoughts. I'm a very calm individual. I have empathy for other individuals, and there is consequences in what we do. We have laws to justify those things, and I think that inherently, from what we see and how we get treated, we realize if you believe in some sort of, I guess, you know, what everyone call golden rule, or just from life experience, you'll go ahead and realize you shouldn't do some things. You wouldn't want them done to you, would you?
 
-[01:49:17] Caller 28:  
+[01:49:17] Caller 28 (Candlelight LM):  
 No,
 
 [01:49:19] Caller 16 (Matt):  
 But that doesn't come from like religion. That just comes from a person not wanting a certain thing to happen to them in that way.
 
-[01:49:27] Caller 28:  
+[01:49:27] Caller 28 (Candlelight LM):  
 So. So to add to that, then then you believe life has no meaning. Then is that what you're saying?
 
 [01:49:40] Caller 16 (Matt):  
 No, I never said that either. I mean, I choose to do with my life, which I believe I only have one of. I don't believe in reincarnation or anything like that. I believe I should make the most of it, and I do that. I do some volunteer work. I mean, I even donated a year of my life to AmeriCorps to go ahead and work with homeless people in North Dakota and help write some of their. They had grants there for big oil projects that were happening there to help the homeless people and the Native American people who weren't really getting a fair shake out of life, and I figured that I could at least, as a person, donate a year of my life to that, and I just reached that conclusion just on, you know, myself because I think that you know I got a pretty good fair shake in life, and I want somebody else to maybe have one too.
 
-[01:50:31] Caller 28:  
+[01:50:31] Caller 28 (Candlelight LM):  
 But if we die and and nothing happens, other what what good did did that do?
 
 [01:50:38] Caller 16 (Matt):  

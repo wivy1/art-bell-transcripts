@@ -2544,7 +2544,7 @@ Well, I have quite a few in my book, but Last Cry. But basically, you know, just
 All right, we are coming to the end of the program. So Robert, one more time, give us clearly the numbers, the two numbers where people can get Last Cry.
 
 [04:51:23] Robert Ghost Wolf:  
-If they're interested in getting the Native American prophecies, they can get us at www. wolf lodge. org. That's www. wolf lodge. org, or they can call us at five zero nine six two three two four nine six. That's five zero nine six two three two four nine six, or five zero nine four six five one six zero six five zero nine four six five one six zero six, and they'll answer the phone. Magical intricacies because they handle all of the orders for me.
+If they're interested in getting the Native American prophecies, they can get us at www.wolflodge.org. That's www.wolflodge.org, or they can call us at five zero nine six two three two four nine six. That's five zero nine six two three two four nine six, or five zero nine four six five one six zero six five zero nine four six five one six zero six, and they'll answer the phone. Magical intricacies because they handle all of the orders for me.
 
 [04:51:55] Art Bell:  
 All right, my friend. It has been a great pleasure once again, and it is not goodbye, but until we do it next.

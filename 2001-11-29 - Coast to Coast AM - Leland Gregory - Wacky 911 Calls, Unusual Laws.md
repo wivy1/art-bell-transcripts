@@ -2512,49 +2512,49 @@ Hello, Art. Art, I've got two words that will make a lot of the cloning opponent
 [02:27:54] Art Bell:  
 Yeah, well, even the words George Harrison don't convince me. I don't know. Listen, I'm thinking really hard about this. I think this cloning issue is so serious, and I know that it would make sense to be able to bring somebody like George back, to have another George Harrison or another John Lennon or another. Oh, there are so many great minds and talents that we could imagine calling back to Earth through cloning. But no, I feel it's wrong. I think cloning is wrong. I see where it can go. I see where it will inevitably go. I don't know that my feelings are going to stop it. Probably nothing is going to stop it, but we are going to make a terrible, terrible mistake if we proceed. It's never stopped us before, has it? We built the bomb. We used the bomb. We have stockpiles of the bomb. We've not blown ourselves yet off the face of the earth, but it's still possible. And they went ahead. And cloning might be in that category. If cloning gets out of control, no matter how well to bring back the George Harrisons and maybe the Kennedys and all the rest of it? Not worth it. Not worth it, and not right. And there's just something wrong with it. And maybe that's my age showing, but I don't think so. Art, my words. West of the Rockies, you're on the air.
 
-[02:29:35] Caller 16:  
+[02:29:35] Caller 16 (Lady of Knik):  
 Well, hello, Art. Long time. Howdy. Lady of Knik.
 
 [02:29:39] Art Bell:  
 Yes. Oh, yes. It has been a long time.
 
-[02:29:41] Caller 16:  
+[02:29:41] Caller 16 (Lady of Knik):  
 Yeah. Tonight, when I was listening to that man with that program about that foreign guy walking through the park.
 
 [02:29:50] Art Bell:  
 Oh, yes.
 
-[02:29:50] Caller 16:  
+[02:29:50] Caller 16 (Lady of Knik):  
 And he got raped by them guys.
 
 [02:29:52] Art Bell:  
 Well, he said.
 
-[02:29:53] Caller 16:  
+[02:29:53] Caller 16 (Lady of Knik):  
 Yeah, but listening to those women laughing in the background, I know that if I was a rape victim and I heard men in the back on 911 laughing like that. I'd be even more devastated. And when I was in the Air Force in Alexandria Station, there a brother airman was hitchhiking to base, and he got raped, and it traumatized him so bad that you know it destroyed his life.
 
 [02:30:18] Art Bell:  
 Well, it may have been a very serious thing. I again, I say, and I you know I said when I heard it too.
 
-[02:30:25] Caller 16:  
+[02:30:25] Caller 16 (Lady of Knik):  
 Sometimes I think we're at the time of where it's written about that there was so much wickedness in the world that men couldn't think of like the cloning issue.
 
 [02:30:34] Art Bell:  
 Right.
 
-[02:30:34] Caller 16:  
+[02:30:34] Caller 16 (Lady of Knik):  
 You know, is it going to come down to the clones versus the unclone? Like, who's more evolved? You know, and I'd hate to be a clone and know that they're going to come at four o'clock to get my leg for somebody else.
 
 [02:30:45] Art Bell:  
 Yeah, we're just. I, I've said again. I think if we proceed, we're making a terrible, terrible mistake. Just really a bad mistake.
 
-[02:30:54] Caller 16:  
+[02:30:54] Caller 16 (Lady of Knik):  
 And them red skies, we had them up here in Alaska too. They were awesome, and I've never seen anything like it.
 
 [02:30:59] Art Bell:  
 Oh, I bet it's been quite a year for the lights up there.
 
-[02:31:02] Caller 16:  
+[02:31:02] Caller 16 (Lady of Knik):  
 Yes, sir. Well, I love you, and you have a good holiday.
 
 [02:31:05] Art Bell:  

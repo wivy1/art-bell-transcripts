@@ -856,46 +856,46 @@ Read any of Howard Stern's books? I listened to him on the radio a couple of tim
 [01:04:51] Art Bell:  
 Good answer. West of the Rockies, you're on the air with Doctor Pournelle. Hi.
 
-[01:04:56] Caller 4:  
-Hi, Art. Hi, Doctor Pournelle. Andy and Eugene, Oregon. Hi. I was wondering, Doctor Pournelle, your considered opinion on on Robert Monroe's work in involving interdimensional travel and so on. Are you familiar?
+[01:04:56] Caller 4 (Andy):  
+Hi, Art. Hi, Doctor Pournelle. Andy in Eugene, Oregon. Hi. I was wondering, Doctor Pournelle, your considered opinion on on Robert Monroe's work in involving interdimensional travel and so on. Are you familiar?
 
-[01:05:13] Unknown Speaker 7:  
+[01:05:13] Jerry Pournelle:  
 I'm
 
-[01:05:14] Unknown Speaker 8:  
+[01:05:14] Jerry Pournelle:  
 Afraid I'm not. I'm I am what you would call a hard science writer, and I I spend more time at things like the American Association for the Advancement of Science meetings than I do in places that discuss philosophy and metaphysics and occult and that sort of thing. I I know some people who do pay a great deal of attention to that sort of thing, but I am not one of
 
-[01:05:38] Caller 4:  
+[01:05:38] Caller 4 (Andy):  
 Them. Sure. Okay. Thanks. And Art, congratulations on being number one, pal.
 
 [01:05:42] Art Bell:  
 Oh, thank you, my friend. All right. Take care. Yes, I rather have always enjoyed the style of science fiction that you do. The good hard sciences kind of science fiction, as opposed to the the paranormal aspect. Although I look into that as well.
 
-[01:05:59] Unknown Speaker 8:  
+[01:05:59] Jerry Pournelle:  
 Yeah, and and you know, for instance, my friend Tim Powers has this new book out, expiration date, in which the basically the ghost of Thomas Edison is imprisoned in a vial and is allowed to get loose. Now, I don't write that sort of thing, but Powers does it splendidly.
 
 [01:06:22] Art Bell:  
 Well,
 
-[01:06:22] Unknown Speaker 8:  
+[01:06:22] Jerry Pournelle:  
 There you would think that you were reading about Los Angeles until you suddenly realize that there really is a ghost in this story.
 
 [01:06:30] Art Bell:  
 Well, there really may be ghosts. Oh, I
 
-[01:06:33] Unknown Speaker 8:  
+[01:06:33] Jerry Pournelle:  
 Didn't mean. I don't mean that there might not be. What all I mean is that Powers makes it extremely real. That isn't the kind of thing I write, but there are people who do what you might call fantasy with rivets and
 
 [01:06:46] Art Bell:  
 Yeah,
 
-[01:06:46] Unknown Speaker 8:  
+[01:06:46] Jerry Pournelle:  
 And powers is certainly one of them.
 
 [01:06:48] Art Bell:  
 No, I like science fiction that may well or could easily be seen to become science fact.
 
-[01:06:54] Unknown Speaker 8:  
+[01:06:54] Jerry Pournelle:  
 Yeah, that's the sort of thing I like to write
 
 [01:06:56] Art Bell:  

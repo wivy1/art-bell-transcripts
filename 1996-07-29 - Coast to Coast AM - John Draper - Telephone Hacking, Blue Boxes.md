@@ -3767,55 +3767,55 @@ I'm sure it identifies the line somehow. Marks it, as it were.
 [02:34:45] Art Bell:  
 First time caller line. You're on the air with Captain Crunch. Hello.
 
-[02:34:49] Caller 27:  
+[02:34:49] Caller 27 (Dave):  
 Hello.
 
 [02:34:50] Art Bell:  
 Hello. You're on the air, sir.
 
-[02:34:52] Caller 27:  
+[02:34:52] Caller 27 (Dave):  
 All good.
 
 [02:34:54] Art Bell:  
 Where are you?
 
-[02:34:55] Caller 27:  
+[02:34:55] Caller 27 (Dave):  
 I'm in the Royal Kong Valley. My
 
 [02:34:57] Art Bell:  
 Name's
 
-[02:34:58] Caller 27:  
+[02:34:58] Caller 27 (Dave):  
 Dave. Hi, Dave. Yeah, I've been trying to to get on Herb Bell's web page from American Online.
 
 [02:35:06] Art Bell:  
 Yes.
 
-[02:35:06] Caller 27:  
+[02:35:06] Caller 27 (Dave):  
 And I connected there, first couple, first couple times, and now I'm getting a message back saying that.
 
 [02:35:16] Art Bell:  
 Yes, we understand. Listen, it's a problem with America Online. Our webpage is up, but AOL is having some kind of problem connecting to it.
 
-[02:35:24] Caller 27:  
+[02:35:24] Caller 27 (Dave):  
 Oh, they're saying it's you.
 
 [02:35:26] Art Bell:  
 Well, they'll get it worked out. It'll be all okay soon. All right.
 
-[02:35:32] Caller 27:  
+[02:35:32] Caller 27 (Dave):  
 Yeah.
 
 [02:35:32] Art Bell:  
 All right, sir.
 
-[02:35:33] Caller 27:  
+[02:35:33] Caller 27 (Dave):  
 What about? I've been trying to get you through the corporate server, and then having the same damn problem. I can't get to you.
 
 [02:35:41] Art Bell:  
 Yeah, I got a call from the person who runs my webpage earlier, and he said there's a widespread problem going on right now, and it may still be going on.
 
-[02:35:49] Caller 27:  
+[02:35:49] John Draper:  
 Well, you know, maybe maybe there's so many people trying to get on the webpage right now that it's like overloading the server.
 
 [02:35:54] Art Bell:  

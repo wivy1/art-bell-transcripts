@@ -1968,7 +1968,7 @@ Very clear. Very clear.
 [02:25:21] David John Oates:  
 Just thanking someone for doing that for him. We got. We're almost down to the last one here now. All right. This There's three more to play. Here we go on this one. This
 
-[02:25:35] Unknown Speaker 5:  
+[02:25:35] Dan Goldin:  
 Is exciting. We are now really in the electronic age, and I'm so proud that we could get this information to everyone who wants to see it.
 
 [02:25:43] David John Oates:  
@@ -1992,7 +1992,7 @@ Well, there you are, folks. Your tax dollars at work.
 [02:26:08] David John Oates:  
 Oh, actually, that brings up another one I should play too. This is well. This is just the last one here.
 
-[02:26:14] Unknown Speaker 5:  
+[02:26:14] Dan Goldin:  
 Me at this point turn the program over to the real people who did it, and tell you and all the people who work for you how proud I am, the Vice President, the President, and the American people.
 
 [02:26:26] Art Bell:  

@@ -2613,7 +2613,7 @@ Yeah. I said, " Oh no, I want to hear this part because that was a really good q
 [01:47:05] Art Bell:  
 I'm not exactly sure what you're talking about. The Turkish government. I know the Egyptian government is is having some a war with people who want to come in, the antiquities people in Egypt, is that what you're talking about?
 
-[01:47:19] Unknown Speaker 15:  
+[01:47:19] Caller 34:  
 No, I'm
 
 [01:47:19] Caller 34:  
