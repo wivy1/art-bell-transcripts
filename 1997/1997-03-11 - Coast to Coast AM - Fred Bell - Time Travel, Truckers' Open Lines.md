@@ -310,7 +310,7 @@ I don't know how far out you want to go with this.
 Not very. What I really want to know about is is time travel.
 
 [00:18:52] Fred Bell:  
-Yeah. Well, we're working on it here, you know. Now, now, if you were to, for example, get into a Pleiadian spaceship, and I'm sure you your listeners are probably familiar with some of the Pleiadian photos that have been taken by Billy Meyer and and the talk about Pleiadian ships, and you were to go into one of some ship that's capable of going the fastest speed of light and beyond. Basically, what would happen as you accelerate up toward the the speed of light and beyond?
+Yeah. Well, we're working on it here, you know. Now, now, if you were to, for example, get into a Pleiadian spaceship, and I'm sure you your listeners are probably familiar with some of the Pleiadian photos that have been taken by Billy Meier and and the talk about Pleiadian ships, and you were to go into one of some ship that's capable of going the fastest speed of light and beyond. Basically, what would happen as you accelerate up toward the the speed of light and beyond?
 
 [00:19:23] Art Bell:  
 Yes.
