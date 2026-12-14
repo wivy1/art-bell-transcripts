@@ -3065,7 +3065,7 @@ You. You'll get a earful now.
 Yeah. Here it comes.
 
 [02:05:58] Unknown Speaker 19:  
-Thank you for calling, Mrs. T. Tony. Let me help you.
+Thank you for calling SST Towing. Let me help you.
 
 [02:05:59] Caller 22:  
 I just picked up my ' 92 Accord from your lot, and there is a huge turd in the back seat.
@@ -3092,7 +3092,7 @@ You oh you want to take a look at it?
 All right. Well, for some reason we lost the audio on that, so we're going to have to try it again. I have no idea what just occurred. Let's let's try this again.
 
 [02:06:48] Unknown Speaker 19:  
-Thank you for calling. This is Tito. How may I help you?
+Thank you for calling SST Towing. How may I help you?
 
 [02:06:50] Caller 22:  
 I just picked up my ninety two Accord from your lot, and there is a huge turd in the back seat.
