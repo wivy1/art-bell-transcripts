@@ -1516,19 +1516,13 @@ Exactly.
 And I am curious now. What is it you need to sustain yourself in this immortality?
 
 [01:42:10] Caller 17 (Peter):  
-The blood of
-
-[01:42:11] Art Bell:  
-A
-
-[01:42:11] Caller 17 (Peter):  
-Living person.
+The blood of a living person.
 
 [01:42:13] Art Bell:  
-And how frequently
+And how frequently is that needed?
 
-[01:42:14] Caller 17 (Peter):  
-Is that needed? Oh, I often do it once every two weeks. If I'm really, really in the mood, maybe three times a week.
+[01:42:15] Caller 17 (Peter):  
+Oh, I often do it once every two weeks. If I'm really, really in the mood, maybe three times a week.
 
 [01:42:24] Art Bell:  
 What about the law? I mean, do you not fear being caught in the act?
