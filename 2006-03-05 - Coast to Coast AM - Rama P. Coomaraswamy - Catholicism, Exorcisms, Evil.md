@@ -10,562 +10,562 @@ Coomaraswamy-that's his name-and he was apparently a a friend of Father Malachi 
 [00:12:24] Art Bell:  
 Well, it is a guy kind of thing. All right, let's take some unscreened, random, God only knows what might be coming calls. First time caller line, you are on the air. Good morning.
 
-[00:12:40] Caller 1:  
+[00:12:40] Caller 1 (Jeremy):  
 Good morning.
 
 [00:12:41] Art Bell:  
 Hello.
 
-[00:12:41] Caller 1:  
+[00:12:41] Caller 1 (Jeremy):  
 How are you?
 
 [00:12:42] Art Bell:  
 I'm rather well. Extinguish your radio promptly. I
 
-[00:12:45] Caller 1:  
+[00:12:45] Caller 1 (Jeremy):  
 Will.
 
 [00:12:45] Art Bell:  
 Can
 
-[00:12:45] Caller 1:  
+[00:12:45] Caller 1 (Jeremy):  
 You hold on?
 
 [00:12:46] Art Bell:  
 Well, I suppose. Why not? Just
 
-[00:12:48] Caller 2 (Jeremy):  
+[00:12:48] Caller 1 (Jeremy):  
 Like ten feet away. I'll be right back.
 
 [00:12:49] Art Bell:  
 Thanks. Supposed to have it close. Now, see, there's a lesson, folks. Have your radio close enough to you so that you can easily reach it. Okay. Very good.
 
-[00:12:57] Caller 1:  
+[00:12:57] Caller 1 (Jeremy):  
 Thanks very much, Mister Bell. You
 
 [00:12:58] Art Bell:  
 Bet.
 
-[00:12:59] Caller 1:  
+[00:12:59] Caller 1 (Jeremy):  
 I've appreciated your service over the years.
 
 [00:13:01] Art Bell:  
 What is your first
 
-[00:13:03] Caller 1:  
+[00:13:03] Caller 1 (Jeremy):  
 Name?
 
-[00:13:04] Caller 2 (Jeremy):  
+[00:13:04] Caller 1 (Jeremy):  
 Jeremy.
 
 [00:13:04] Art Bell:  
 All right, Jeremy. And where are you?
 
-[00:13:06] Caller 1:  
+[00:13:06] Caller 1 (Jeremy):  
 I'm on the west coast of Canada.
 
-[00:13:10] Caller 1:  
+[00:13:10] Caller 1 (Jeremy):  
 I have a question in relation to history.
 
 [00:13:12] Art Bell:  
 History?
 
-[00:13:13] Caller 1:  
+[00:13:13] Caller 1 (Jeremy):  
 You had a female. I guess it was a professor of psychology, and she was talking about electrical fields.
 
 [00:13:25] Art Bell:  
 I'm thinking, yes.
 
-[00:13:26] Caller 1:  
+[00:13:26] Caller 1 (Jeremy):  
 And in relation to walking past streetlights, being
 
 [00:13:33] Art Bell:  
 able-was this that thing when you turn off streetlights?
 
-[00:13:35] Caller 1:  
+[00:13:35] Caller 1 (Jeremy):  
 Yeah, turn them off and on. So I'm walking past one.
 
 [00:13:38] Art Bell:  
 Yeah, and it-it, you know, there's an explanation for that.
 
-[00:13:42] Caller 1:  
+[00:13:42] Caller 1 (Jeremy):  
 It meant something, and I missed the repeat.
 
 [00:13:45] Art Bell:  
 In other words, this guest, whoever it was, said it meant something.
 
-[00:13:49] Caller 1:  
+[00:13:49] Caller 1 (Jeremy):  
 Yeah, about the individual that you could go and and and turn them on and off as you just walk by
 
 [00:13:55] Art Bell:  
 Them. I'm afraid that I missed the program, so I'm just not. There's no way I can help you. No,
 
-[00:14:02] Caller 1:  
+[00:14:02] Caller 1 (Jeremy):  
 It was with you.
 
 [00:14:03] Art Bell:  
 Well, I don't remember it. I must have missed it anyway. I've I've over the years here, I've had a lot of people who claim that they turn them on and off. There's supposed to be some kind of conventional, real explanation for that, but maybe you're just weird.
 
-[00:14:19] Caller 1:  
+[00:14:19] Caller 1 (Jeremy):  
 Maybe I'm just weird.
 
 [00:14:20] Art Bell:  
 I don't know. I don't have an answer for you. I'm sorry.
 
-[00:14:23] Caller 1:  
+[00:14:23] Caller 1 (Jeremy):  
 Oh, okay. I'm
 
 [00:14:30] Art Bell:  
 Afraid that's it. You're weird.
 
-[00:14:31] Caller 1:  
+[00:14:31] Caller 1 (Jeremy):  
 I'm weird. Well, I don't want to leave. I don't want to leave you being weird.
 
 [00:14:36] Art Bell:  
 I appreciate your call, and if I if I come across somebody who tells me what it might mean, I'll be sure and pass it along to you,
 
-[00:14:44] Caller 1:  
+[00:14:44] Caller 1 (Jeremy):  
 Doctor Somebody, and it was
 
 [00:14:45] Art Bell:  
 Usually Doctor Somebody.
 
-[00:14:47] Caller 1:  
+[00:14:47] Caller 1 (Jeremy):  
 Yeah. Okay. Well, thanks again, Art.
 
 [00:14:48] Art Bell:  
 Yeah, you're very welcome. Wildcard line, you're on the air. Hello.
 
-[00:14:52] Caller 3:  
+[00:14:52] Caller 2:  
 Hello.
 
 [00:14:52] Art Bell:  
 Hello.
 
-[00:14:54] Caller 3:  
+[00:14:54] Caller 2:  
 Hi. I was calling for Art Bell.
 
 [00:14:56] Art Bell:  
 You were. Why would? Why did you want to speak with him?
 
-[00:15:00] Caller 3:  
+[00:15:00] Caller 2:  
 Pardon
 
 [00:15:00] Art Bell:  
 Me. Now, why did you want to speak with him?
 
-[00:15:02] Caller 3:  
+[00:15:02] Caller 2:  
 Well, I wanted to thank him for all the time that he spent with me here in the truck, and that letter he wrote there had my eyes just just watering.
 
 [00:15:10] Art Bell:  
 The one I just read. This is Art Bell, sir.
 
-[00:15:14] Caller 3:  
+[00:15:14] Caller 2:  
 Ah, I just recognize your voice.
 
 [00:15:16] Art Bell:  
 Yeah, well,
 
-[00:15:17] Caller 3:  
+[00:15:17] Caller 2:  
 I don't.
 
 [00:15:17] Art Bell:  
 I don't have a screener, so it's just like boom-you go right on the air.
 
-[00:15:21] Caller 3:  
+[00:15:21] Caller 2:  
 Oh, I see. I was kind of kind of listening in the radio in my right ear and listening at phone ringing in my left ear, so I didn't know it was you.
 
 [00:15:28] Art Bell:  
 Well, you know, you see, as I read that story, I kind of identified with it. I mean, a little device like that-you'd have to like try it out once at least.
 
-[00:15:37] Caller 3:  
+[00:15:37] Caller 2:  
 Well, you know, what was so funny to me is, as you're reading this, I picked out about three people that I knew that would do that.
 
 [00:15:46] Art Bell:  
 Oh yeah,
 
-[00:15:47] Caller 3:  
+[00:15:47] Caller 2:  
 Yeah, and and and it justified why they did it.
 
 [00:15:49] Art Bell:  
 Oh yeah, absolutely. It's just you know another experience in life.
 
-[00:15:55] Caller 4:  
+[00:15:55] Caller 2:  
 Oh good lord! But anyway, thank you so much for for everything you've done.
 
 [00:16:00] Art Bell:  
 You're
 
-[00:16:00] Caller 3:  
+[00:16:00] Caller 2:  
 Very welcome. Like I said, I'm a I'm a driver, been a driver all my life, and and I I found you back in I think in ninety one or ninety two, and I I've never tried calling in because I knew I I just wouldn't make it.
 
 [00:16:12] Art Bell:  
 Well, see, you made it, so it it can happen. Thank you very much. I very much of course enjoy all the the truckers out there, and I'll tell you, it was a lot of fun when I was RVing, and you know I'd get out there in the RV and I turn on the CB radio. I'm not ashamed of it. I've got a CB radio in the RV, and you know, you get talking to the truckers, and a very, very-I think, to be honest with you-more truckers, and I've said this before on the program, listen to this program as they traverse the highways and byways of America than any other radio program in existence. Period. I mean, there was there was never a trucker out there that I could not talk to on CB who didn't know who I was and what the show was all about. Now, some of them didn't believe it was me, but that's all right. East of the Rockies, you're on the air. Hi.
 
-[00:17:03] Caller 5:  
+[00:17:03] Caller 3 (Earl):  
 Hey, Mr. Bell.
 
 [00:17:04] Art Bell:  
 Hey.
 
-[00:17:05] Caller 5:  
+[00:17:05] Caller 3 (Earl):  
 Good evening.
 
 [00:17:05] Art Bell:  
 Good evening.
 
-[00:17:06] Caller 5:  
+[00:17:06] Caller 3 (Earl):  
 This is Earl from Kentucky?
 
 [00:17:08] Art Bell:  
 Okay, Earl, you're going to have to yell at me. You're not too loud.
 
-[00:17:10] Caller 5:  
+[00:17:10] Caller 3 (Earl):  
 Okay, sorry about that. I just wanted to tell you about an interesting experience I had the other or last week I guess just kind of sitting in my chair in my house and early in the morning just the birds just started it's probably about three a.m. birds just started chirping really kind of wildly.
 
 [00:17:31] Art Bell:  
 Yeah, that's a very odd time. The birds shouldn't do that until the sun begins coming up.
 
-[00:17:35] Caller 5:  
+[00:17:35] Caller 3 (Earl):  
 Yeah, it was at least three o'clock or so. But later on that that morning, I just happened to fall asleep in the same chair and was watching television, and a bird actually flew into the window and kind of it made a you know a thud sound and started flapping around just kind of right outside. I just thought that was kind of odd.
 
 [00:17:57] Art Bell:  
 Oh man, yeah, it is. It is a little odd, and I'll I'll tell you a story that I don't really know if I want to tell, but I'll tell. I I don't know if I believe in these things or not, but I believe that birds are harbingers. Now, I may have told this story on the air when my father died. A little bat came and landed on our porch, and I took the little guy and Ramona and I put him in the causeway between our house and the garage, and he recovered. And when dark came, he just flew away. It was very hot out there. That was one that happened just when my dad died, and then before we left on our trip that the last trip for Ramona, when we were on vacation, when it happened, the day before I left, a bird. I was out on the porch, and a bird. How odd is this at night? Came onto the porch, you know, hovering basically, and came up to my face, right up to my face, and I could feel its little wings beating on my face as it hovered there. This is a wild, you know, who who knows what, finch or what you know what some bird, and it just flapped right in my face. I could actually feel its wings up against my cheek, and I've kind of come to view these sorts of encounters since that gentleman mentioned that as as being harbingers. I don't know of good, bad, but certainly of change. Listening to that commercial with regard to shopping, that that was exactly right. I'd rather wait in the car, and I always did wait in the car. Now I'm doing all my own shopping, and I have become convinced that for whatever devious reason it might be, many stores intentionally hide certain products, making it impossible for the normal person to find in the array of possible products. I mean, if you're looking for toothpaste, there will be every kind of tooth. Anyway, long story. First time caller line, you're on the air. Hi.
 
-[00:20:24] Caller 6 (Nick):  
+[00:20:24] Caller 4 (Nick):  
 Hey, Art. How are you?
 
 [00:20:24] Art Bell:  
 I am reasonably well.
 
-[00:20:27] Caller 6 (Nick):  
+[00:20:27] Caller 4 (Nick):  
 Good. Good. This is Nick from Indiana.
 
 [00:20:29] Art Bell:  
 Yes, sir.
 
-[00:20:29] Caller 6 (Nick):  
+[00:20:29] Caller 4 (Nick):  
 Hey, I wanted to let you know that you came up with something a couple months ago, and I wanted to call and tell you that you were right on. But you said that basically the reason that you know we didn't hear anything about UFOs or flying saucers, or even the term flying saucer, didn't come out until 1947. And you said, " Well, did the nuclear bomb have anything to do with it?"
 
 [00:20:46] Unknown Speaker 2:  
 Well,
 
-[00:20:46] Caller 6 (Nick):  
+[00:20:46] Caller 4 (Nick):  
 The one thing that is definitely constant in the universe is nuclear fusion. If you look at all the suns, most of them work off of that. You know, just by going out there and looking, we can see that.
 
 [00:20:55] Art Bell:  
 Totally, no question about it. I think that any planet suddenly igniting a nuke, it would be like a flashlight going on off in the dark. And if they were out there, they would say, " Oh, look at that!" At least,
 
-[00:21:10] Caller 6 (Nick):  
+[00:21:10] Caller 4 (Nick):  
 Especially an advanced race that would be able to travel outside of their system would understand how their sun works.
 
 [00:21:17] Art Bell:  
 Of course, yes.
 
-[00:21:17] Caller 6 (Nick):  
+[00:21:17] Caller 4 (Nick):  
 So, and then here we are, just detonate them like their Fourth of July. So, but that's all I wanted to say. And I just want to say thank you for all the work you do, and and keep up the good work.
 
 [00:21:26] Art Bell:  
 Thank you very much for the call. Yeah, sure. It would be the one thing that would differentiate a very important point for any civilization. When that thing went off, it would absolutely be a marker. Oh, look! They've discovered element ninety-two. Now we better pay attention, and of course since then we've had endless UFO sightings. Wildcard line, you're on the air. Good morning.
 
-[00:21:52] Caller 7:  
+[00:21:52] Caller 5:  
 All right, so good to talk to you. Thanks for taking my call, Professor here in Columbus, Georgia.
 
 [00:21:56] Art Bell:  
 Yes, sir.
 
-[00:21:56] Caller 7:  
+[00:21:56] Caller 5:  
 I wanted to refresh your memory about a few things. Last week with Aaron Donahue revealing that remote viewing was done with Luciferian help and demonic help. I just wanted to point out to you all those years ago when you first started interviewing Malachi Martin. The year would have been 1996. I remember where I was standing in my kitchen when Malachi Martin revealed that he had been called to the Pentagon on one of your interviews. He said that they had called him. Yes, he knew about remote viewing. They had called him to the Pentagon many times to do exorcisms from what some of those chaps had got from their demonic interaction. Well, do
 
 [00:22:31] Art Bell:  
 You do you recall the well? I don't want to say debate, but discussion we had between Major Ed Dames and Malachi and Father Martin.
 
-[00:22:39] Caller 7:  
+[00:22:39] Caller 5:  
 Well, my cat just opened the door. He is so smart, Art. You know, I don't like cats, but I'm listening to you all those years about cats. I've got a cat that can open doors. He can close doors. He'll sit down and give you his paw, and he'll talk to you.
 
 [00:22:52] Art Bell:  
 And you still don't like cats?
 
-[00:22:54] Caller 7:  
+[00:22:54] Caller 5:  
 I love him now.
 
-[00:22:56] Caller 7:  
+[00:22:56] Caller 5:  
 This one, this little guy, changed my attitude a lot.
 
 [00:22:58] Art Bell:  
 If I could turn up my mic volume a little bit, you'd hear my cats batting their heads against the door right now. I'm going to have to give in soon.
 
-[00:23:05] Caller 7:  
+[00:23:05] Caller 5:  
 Well, he was crying out there, but he pushed the door up and bless his heart, he got in. And
 
 [00:23:10] Art Bell:  
 Yeah, cats don't like closed doors.
 
-[00:23:12] Caller 7:  
+[00:23:12] Caller 5:  
 I'm going to send you a video of all the things he can do, he does so many things. I've rolled a ball to him, and he rolls it back to me sometimes. And he's fickle, you know. It depends on if he's in the mood. If he's in the mood, if he's in the mood, he'll come up to me and he wants me to open all the drawers and all the doors so he can show me he can close them. If he's
 
 [00:23:29] Art Bell:  
 In the mood, I fully listen. I completely understand. Mine do the same thing. One of them will play ball with me and bat the ball back to me, and I'll just and and you know, in the bathtub, they love the bathtub. So to them, that's you know, that's fun time. When I go in near the bathtub, they all line up. Five of them, well, four of them anyway. All four line up and they they play ball. That's all there is to it. And they will run into the bathroom if they have determined that I'm in a mood to play ball with them. Cats are very, what's the right word? They're very discriminating, and I think that's why a lot of people don't have much to do with them because they don't realize the the subtle discriminating qualities of a cat. And I don't want to get into a dog versus cat thing because it's endless. But but cats are rather more discriminating. East of the Rockies, you're on the air. Hello.
 
-[00:24:30] Caller 8:  
+[00:24:30] Caller 6:  
 Hello, Art. What a delight to speak with you again. Spoke with you a whole bunch of years ago, and it was a delight then too. And so many things, but I do believe that there is a way that we can manifest a peace-oriented world. I really do. I think that we are we are we're going to be going through whatever challenges. I mean, we're in the midst of all of these challenges. We're going to go through them no matter what. But there is there are ways, and one is it's a it's a multifaceted thing. The the first part is to first recognize and acknowledge that 500 years ago there was an invasion on this part of the earth, and I think it was not necessarily only from only across the seas. I think an
 
 [00:25:21] Art Bell:  
 Invasion.
 
-[00:25:23] Caller 8:  
+[00:25:23] Caller 6:  
 An invasion.
 
 [00:25:23] Art Bell:  
 Yeah. Are you talking about an alien invasion?
 
-[00:25:25] Caller 8:  
+[00:25:25] Caller 6:  
 Yeah.
 
 [00:25:26] Art Bell:  
 Yeah.
 
-[00:25:26] Caller 8:  
+[00:25:26] Caller 6:  
 I.
 
 [00:25:27] Art Bell:  
 Five hundred years ago.
 
-[00:25:28] Caller 8:  
+[00:25:28] Caller 6:  
 Well, you know, I I it certainly it came from across the seas. I mean, the the people who were living here 500 years ago, and for much time before that, were people who recognized that the earth was here, that that we were interconnected with it, and to that they were not all perfect people either, but they recognized that there was that that we had to take care of everything, that take care of it for the next seven generations.
 
 [00:25:59] Art Bell:  
 Well, we're not doing a real good job at the moment.
 
-[00:26:01] Caller 8:  
+[00:26:01] Caller 6:  
 No, we're certainly not.
 
 [00:26:02] Art Bell:  
 And and with regard to peace, dear lady, a lot of people, of course, have promulgated the idea of mass consciousness directed toward peace. What I worry about, and I know this may seem silly to you, I have now concluded and firmly believe that directed mass consciousness absolutely does work, but it doesn't always work as intended. So it could be, for example, that you would want, you would you would study and just concentrate and go into all kinds of, you know, we could have millions of people concentrating on peace, and then it could all get turned around on us. I mean, there could be a big nuclear war, and then there'd be peace. Pieces. All I'm trying to say is that somehow, without knowing exactly what we're doing in directing mass consciousness, I really am concerned that we would do the wrong thing. I think we need to do investigation-very heavy investigation-into this area and then begin to tentatively explore. West of the Rockies, you're on the air. Hi.
 
-[00:27:19] Caller 9:  
+[00:27:19] Caller 7:  
 Hey, Art. Hi. I think you're. First of all, you're absolutely right. We're not smart enough to do mass consciousness.
 
 [00:27:25] Art Bell:  
 Not yet. Not yet.
 
-[00:27:27] Caller 9:  
+[00:27:27] Caller 7:  
 We just are not that clever. I have a bird story.
 
 [00:27:32] Art Bell:  
 Fire away.
 
-[00:27:33] Caller 9:  
+[00:27:33] Caller 7:  
 Okay. I was. It was. I don't know. It was one morning. I was sleeping and I heard this noise outside my window, and it was the most god awful. What the hell is that?
 
 [00:27:44] Art Bell:  
 Kind of annoying?
 
-[00:27:45] Caller 9:  
+[00:27:45] Caller 7:  
 Oh my God, you know, and it wouldn't stop. I said, " Is it a rusty door? Is it? You know, I mean, what is this?"
 
-[00:27:51] Caller 10:  
+[00:27:51] Caller 7:  
 I
 
-[00:27:52] Caller 9:  
+[00:27:52] Caller 7:  
 Look out and there's this goose.
 
 [00:27:55] Art Bell:  
 A goose.
 
-[00:27:56] Caller 9:  
+[00:27:56] Caller 7:  
 A goose.
 
 [00:27:57] Art Bell:  
 Now that is unusual.
 
-[00:27:58] Caller 9:  
+[00:27:58] Caller 7:  
 Oh, Art. Yeah. This thing is just just cackling away at me, right? And it won't shut up.
 
 [00:28:07] Art Bell:  
 Uh huh.
 
-[00:28:08] Caller 9:  
+[00:28:08] Caller 7:  
 And I want to sleep, so I get up. I go outside. The goose. I was living in a trailer, so you know you can hear people walking inside the trailer. The goose followed me. He was waiting in front of my front door
 
-[00:28:20] Caller 10:  
+[00:28:20] Caller 7:  
 When
 
-[00:28:21] Caller 9:  
+[00:28:21] Caller 7:  
 I went out,
 
-[00:28:21] Caller 10:  
+[00:28:21] Caller 7:  
 And
 
-[00:28:23] Caller 9:  
+[00:28:23] Caller 7:  
 Just started cooing at me, Art. And I thought, " What is this?" Yeah. And when I was a kid, my brother and I were feeding geese at a pond, and my brother got his hand too close to the goose's mouth with popcorn, and damn near took his hand off. So I'm scared of the geese, right? But before I know it, this goose has got his neck wrapped around my leg, and he's got his wing up, and he's patting me on the bottom.
 
 [00:28:50] Art Bell:  
 Patting you on the bottom? Yes,
 
-[00:28:51] Caller 9:  
+[00:28:51] Caller 7:  
 He is. And true story, this is a true story.
 
 [00:28:54] Art Bell:  
 So this goose just wanted a gander.
 
-[00:28:57] Caller 9:  
+[00:28:57] Caller 7:  
 You know what? That's the truth. I found out he was widowed. The people who owned him ate his mate, and he decided that I was it. And he hung around for months and months and months and
 
-[00:29:16] Caller 10:  
+[00:29:16] Caller 7:  
 Months
 
-[00:29:17] Caller 9:  
+[00:29:17] Caller 7:  
 Followed me around. It was and you know what, Art? It was one of the darkest, most miserable periods of my life. And I think if it hadn't been for that goose to give me some sort of wonder and awe at life, I might not be here.
 
 [00:29:32] Art Bell:  
 That's a remarkable story. I there's something about these feathered friends of ours, some sort of something. And I haven't put it all together in my mind yet, but I'm telling you.
 
-[00:29:44] Caller 9:  
+[00:29:44] Caller 7:  
 You know, there's there's something that I've heard about called the secret language of the birds. Do you know anything about that?
 
 [00:29:50] Art Bell:  
 No, I don't. It's you know what? It's something that I think I'll if I'm able to, if I can find a guest on the subject, I'll explore it.
 
-[00:29:59] Caller 9:  
+[00:29:59] Caller 7:  
 Oh, I would love that because it's one of the most. I mean, I've done a Google on it before, and it's this heavy mystical thing, but it's fascinating.
 
 [00:30:07] Art Bell:  
 Oh, I I couldn't agree more. Thank you very very much for your call. I I couldn't agree more. There is something about birds, and I I don't they're harbingers. I believe they're harbingers, and not just of the negative necessarily, although that has been my experience thus far. But they're definitely harbingers. I've seen them depicted. Remember Captain Trips? They used birds in that way. A lot of movies have used birds in that way, right? International line, you're on the air. Good morning. Well, if I push the button, you are. Now you're on the air. Hi.
 
-[00:30:45] Caller 11:  
+[00:30:45] Caller 8:  
 Good morning, Art.
 
 [00:30:46] Art Bell:  
 Good morning.
 
-[00:30:46] Caller 11:  
+[00:30:46] Caller 8:  
 It's Jeff calling. I live about 80 miles north of Toronto. Welcome. I haven't spoken with you for about a year now, but oh, by the way, I live with seven felines, so I completely concur with your feeling with regards to them. Pinball is my favorite. He just loves to sleep in the. I
 
 [00:31:04] Art Bell:  
 Wouldn't have done this, sir, except I don't know. I'm just a soft touch.
 
-[00:31:10] Caller 11:  
+[00:31:10] Caller 8:  
 Oh, I know, Art. The reason why I wanted to call tonight, I wanted to share with you a rather extraordinary, mysterious murder that took place either two weeks ago tonight or tomorrow morning in in Mexico, in the Yucatan Peninsula. There was a couple who had gone down to a resort from a small town north of Toronto for to celebrate their daughter's upcoming wedding, which was going to be taking place on the twenty second of February, and on the Monday morning they were everybody had congregated for breakfast. The parents weren't there. The staff went up and found the two people had had their throats slit. Wow. Yes. Why are you? Well, it has now turned into a rather international incident. I would imagine. Because what has happened is that immediately, the damnedest thing is is that nobody was questioned. The first thing that happened, the blood stains and everything that were on the in the hallways, coming from the room, were cleaned up. And the the federals immediately said that there is no way that it was done by any locals. That it must have been a professional hit. People who had been down in at this resort for a a previous wedding a couple of days earlier, they had they left and flew back here to Canada. And now we've got these two single moms from a place called Thunder Bay who are now being fingered as the as the most likely perpetrators of this hit.
 
 [00:32:56] Art Bell:  
 All right. Well, I I'm going to hold it right there because it's getting. sounds like a case that is still being, you know, in the investigation stage, and I'm not so sure that I want to proceed with that line of a discussion. I'm very sorry to hear about that, of course, and you know, you do take your chances when you go to a foreign country. Americans really have to remember that that other countries are a bit more dangerous than America is. Other countries don't have quite the same rights as we are used to here in America. I think a lot of Americans who have not traveled think or feel that these rights are kind of universal. Let me tell you, they're not. And you can get in an awful lot of trouble in a foreign country, without without any recourse as you would have here in America. So check into the laws of wherever you go. It it can be dangerous. Welcome to the Rockies. You're on the air. Hi.
 
-[00:34:04] Caller 12:  
+[00:34:04] Caller 9:  
 Good morning, Art. Or, well, actually, it's not morning there, is it yet?
 
 [00:34:07] Art Bell:  
 Ah, well, that's all right. I think most of it is morning anyway. What's up, sir?
 
-[00:34:12] Caller 12:  
+[00:34:12] Caller 9:  
 Well, I was just wondering. This is Thomas from Alaska. And when you first moved to Pahrump, did you go off grid or anything like that?
 
 [00:34:19] Art Bell:  
 I'm off grid now, sir.
 
-[00:34:20] Caller 12:  
+[00:34:20] Caller 9:  
 You are.
 
 [00:34:21] Art Bell:  
 No. In other words, I have I have the capability to be hooked up to the grid that's here. But no, I'm off grid. I've got solar and wind power.
 
-[00:34:32] Caller 12:  
+[00:34:32] Caller 9:  
 Yeah, that's what I thought. I thought you had mentioned that years ago when I was listening to the show one night. I'm about ready to move a hop, skip and a jump away from you over to Flagstaff, and I was just wondering if you have any good leads on on how to get started into solar and wind power.
 
 [00:34:46] Art Bell:  
 Well, you're going to have to contact. You're going to have to start to do some research, and the best thing you can do is get on the web.
 
-[00:34:53] Caller 12:  
+[00:34:53] Caller 9:  
 Oh, I've been doing that quite a bit.
 
 [00:34:54] Art Bell:  
 Yeah, and and begin to investigate the cost of solar panels. Begin to investigate. Be be very careful when you get to the inverters you're going to use. Assuming that you're going to use the power instead of selling it back, is that correct? Yes. Uh huh. So if you're going to use the power, you've got to be very careful about the inverters you get. You want to get true sine wave inverters, and if you get the right ones, and I don't want to, you know, give a company name here, but if you give get the right ones, you'll have better power, a more pure sine wave, better for your equipment, you know, like CD players and that kind of thing. Then, right, yeah, then the power company could ever deliver to you in a million years.
 
-[00:35:38] Caller 12:  
+[00:35:38] Caller 9:  
 Now, the sine wave-that's the the nice round wave and not a square wave.
 
 [00:35:42] Art Bell:  
 Well, a sine wave is exactly that, sir-a sine wave. But what I'm saying is the purity, the purity, the power that you'll get will exceed that which the local power company can deliver to you many times. There will be-it'll be kind of dirty. There'll be some, you know, type interruptions very quick. That's bad for electronics. So, if you get the right inverters, you will enjoy very pure power. Indeed, wildcard line, you're on the air. Hi. Hello.
 
-[00:36:11] Caller 13:  
+[00:36:11] Caller 10:  
 Art.
 
 [00:36:11] Art Bell:  
 Yes.
 
-[00:36:12] Caller 13:  
+[00:36:12] Caller 10:  
 Yes, I'm sorry. How's my connection? Okay.
 
 [00:36:15] Art Bell:  
 Well, so far.
 
-[00:36:17] Caller 13:  
+[00:36:17] Caller 10:  
 Okay. A few years back, I remember it was a Thursday night. It was Thanksgiving Wednesday night, Thanksgiving Eve, and you had on the attorney that was trying to prove that the government was involved in those triangles.
 
 [00:36:30] Art Bell:  
 Oh yes.
 
-[00:36:31] Caller 13:  
+[00:36:31] Caller 10:  
 Well, I'm heading through New York City, and I'm looking up, and here is the lights coming out. It's like foggy, like maybe 100, 100 feet, 200 feet up. It was like low visibility. The triangles coming at me. Well, the light is coming at me, and to my right, another light is coming at me. Now this is really weird because I'm saying this minor is very low.
 
 [00:36:54] Art Bell:  
 Now this is New York City.
 
-[00:36:56] Caller 13:  
+[00:36:56] Caller 10:  
 New York City.
 
 [00:36:57] Art Bell:  
 Okay.
 
-[00:36:57] Caller 13:  
+[00:36:57] Caller 10:  
 I'm on 95 South, going towards the Cross Bronx.
 
 [00:37:01] Art Bell:  
 Okay.
 
-[00:37:01] Caller 13:  
+[00:37:01] Caller 10:  
 That's where you slow down to about 35, 40 miles an hour.
 
 [00:37:04] Art Bell:  
 Right.
 
-[00:37:05] Caller 13:  
+[00:37:05] Caller 10:  
 And there was a low cloud cover. Excuse me, I'm a little nervous. I'm speaking fast. Anyways, I see this very large. It's one light, and then it breaks into three. And to my right, I see another light, and I'm saying these two, whatever they are, they're going to hit. These, you know, the lights are almost intersecting.
 
 [00:37:22] Art Bell:  
 Yes.
 
-[00:37:23] Caller 13:  
+[00:37:23] Caller 10:  
 And the light to my right stops, and it's a helicopter, And your huge triangular shape with three lights underneath goes right underneath it. With the light shining, it's going about thirty. I would say like seem like thirty miles an hour.
 
 [00:37:41] Art Bell:  
 Very, very much like what I saw.
 
-[00:37:44] Caller 13:  
+[00:37:44] Caller 10:  
 And it was in, you know, New York City.
 
 [00:37:47] Art Bell:  
 Yeah, well, that's the other odd thing, isn't it? I mean, there you've got a city full of millions and millions of people, but more so in New York than perhaps anywhere else. People don't look up, sir. If you're in New York, you know you're looking at what's directly ahead of you. You're looking down the street. You're looking at a million different things, but you're not looking
 
-[00:38:05] Caller 13:  
+[00:38:05] Caller 10:  
 Up. And there's a lot of this is pre nine eleven, of course.
 
 [00:38:08] Art Bell:  
 Yeah.
 
-[00:38:09] Caller 13:  
+[00:38:09] Caller 10:  
 And but this is very low. And I'm saying to myself, what what is this guy doing? And then I see the other one coming towards it, and that's what caught my eye. The two were like the two lights were coming together because there's a lot of air traffic around the city.
 
 [00:38:24] Art Bell:  
 Sure.
 
-[00:38:24] Caller 13:  
+[00:38:24] Caller 10:  
 I just thought that was very strange. And of course, the ironic thing is that you're speaking with I think Peter Gersten. His name is.
 
 [00:38:29] Art Bell:  
 Yes, Peter.
 
-[00:38:30] Caller 13:  
+[00:38:30] Caller 10:  
 And that was just strange. I thought I'd relate that story to you.
 
 [00:38:33] Art Bell:  
@@ -1381,7 +1381,7 @@ Brogue.
 [01:34:37] Art Bell:  
 Yes, but certainly the words that you say are very, very similar to his. And let's let's take some calls and see what happens. First time caller line, you're on the air with Father Coomaraswamy.
 
-[01:34:52] Caller 14:  
+[01:34:52] Caller 11:  
 Hi, Art.
 
 [01:34:52] Art Bell:  
@@ -1390,7 +1390,7 @@ Hello.
 [01:34:53] Rama P. Coomaraswamy:  
 Hello.
 
-[01:34:53] Caller 14:  
+[01:34:53] Caller 11:  
 My name is Hi Father Coomaraswamy. Basically, want to number one offer a little bit of assistance into a demonstration on the existence of the devil. And Art, I think that at least as far as you have said before, I think you have a feeling that there is truly evil in the world, and there are evil people.
 
 [01:35:17] Art Bell:  
@@ -1399,19 +1399,19 @@ It's true.
 [01:35:18] Art Bell:  
 It would seem so. Yes.
 
-[01:35:20] Caller 14:  
+[01:35:20] Caller 11:  
 And do you believe that there are different levels of evil?
 
 [01:35:26] Rama P. Coomaraswamy:  
 Well, I think yes. There are different levels of evil, and there are different levels of attacks by demons. Well, and
 
-[01:35:35] Caller 14:  
+[01:35:35] Caller 11:  
 This was this was primarily for for art, just as a demonstration to him. But if there are different levels of evil, and there are different levels of good, then there must be an ultimate evil, and there must be an ultimate good.
 
 [01:35:52] Rama P. Coomaraswamy:  
 Well, I think that's certainly true.
 
-[01:35:54] Caller 14:  
+[01:35:54] Caller 11:  
 And then, as far as for Father Coomaraswamy, a question for you. you feel that there are some perfectly possessed people who may be in the Vatican and people who are in control of the destiny of the church?
 
 [01:36:12] Art Bell:  
@@ -1429,13 +1429,13 @@ Well, I think one could, but I would, and I would not. Thank you. Legal reasons
 [01:36:44] Art Bell:  
 To put my neck in the noose. Good for you. Wildcard line, you're on the air with Father Coomaraswamy.
 
-[01:36:52] Caller 15:  
+[01:36:52] Caller 12:  
 Hi, Father. I have a question for you. I have been fascinated by spirit releases and exorcisms for several years, over twenty now, and I have a question concerning women. Ah, I was raised a Catholic in a convent. I almost became a nun, and then I became a spiritual investigator and found out there was a whole lot out there I needed to know, and I went a route similar to yours-Buddhism, Hinduism-and I studied a lot of Judaism, Kabbalah, everything.
 
 [01:37:30] Art Bell:  
 And
 
-[01:37:31] Caller 15:  
+[01:37:31] Caller 12:  
 And I want to know what your feelings are about women that perform spirit releases or exorcisms. I have done these things in my lifetime because the Holy Spirit called me to do it, not because I sat out there and hung out a shingle, and it was ruthless.
 
 [01:37:50] Art Bell:  
@@ -1477,13 +1477,13 @@ Oh yes. For instance, the whole part of I think it's in Corinthians where it spe
 [01:40:33] Art Bell:  
 Okay, here here we go. East of the Rockies, you're on the air with Father Coomaraswamy.
 
-[01:40:40] Caller 16:  
+[01:40:40] Caller 13:  
 Hello.
 
 [01:40:40] Art Bell:  
 Hello.
 
-[01:40:41] Caller 16:  
+[01:40:41] Caller 13:  
 Hello, Tim from Asheville.
 
 [01:40:43] Art Bell:  
@@ -1492,19 +1492,19 @@ Yes, sir.
 [01:40:44] Art Bell:  
 Yes, sir.
 
-[01:40:45] Caller 16:  
+[01:40:45] Caller 13:  
 Listening to you on WJTN out of Jamestown.
 
 [01:40:47] Art Bell:  
 Yes.
 
-[01:40:48] Caller 16:  
+[01:40:48] Caller 13:  
 And I just wanted to ask the Father if he agreed with this statement. I think it's very important that the love between two men or the love between two women is not evil. The love itself is not evil. It's when you bring sexuality into it is where the evil comes from.
 
 [01:41:07] Art Bell:  
 Oh, how interesting!
 
-[01:41:08] Caller 16:  
+[01:41:08] Caller 13:  
 I wondered what comments he had on that.
 
 [01:41:11] Rama P. Coomaraswamy:  
@@ -1519,7 +1519,7 @@ Certainly a man can love a man, just as a father can love a child, or two two fr
 [01:41:59] Art Bell:  
 Okay. Mm-hmm. Okay. Well, again, love of course is somewhat intangible. West of the Rockies, you're on the air with Father Coomaraswamy. Hi.
 
-[01:42:08] Caller 17 (Richard):  
+[01:42:08] Caller 14 (Richard):  
 Yes. Good evening, Father. Richard here from Las Vegas. Art, you're the best. I have a question, Father, about the when the Bible was first constructed in, I think it was the third century. They picked from different books. You know, I wonder what your feeling is about what they picked from, and and how they how they finally resolved it. Well, now they've resolved it, but how you feel about that resolution? and and if I can make a quick comment, if we went back to a Latin mass, I'd be out the door in a flash.
 
 [01:42:55] Rama P. Coomaraswamy:  
@@ -1531,13 +1531,13 @@ Yes,
 [01:43:06] Rama P. Coomaraswamy:  
 I do discuss this as a chapter on Scripture in my book on The Destruction of the Christian Tradition. In the early part of the church, early days of the church, many different texts were read in the church, and some of them were of questionable value. And at the Council of Carthage, which was. a relatively small. It's not an ecumenical council, but at the Council of Carthage in, I think, seven ninety three or, I'm sorry, three, three ninety or three seventy around there, they went through all the various books and all the things that were read, and they picked out those that they were sure represented the teaching of Christ, and these became the New Testament.
 
-[01:44:06] Caller 17 (Richard):  
+[01:44:06] Caller 14 (Richard):  
 Well, it seems to me that the New Testament is more like hearsay, where the Old Testament is more like the real thing.
 
 [01:44:16] Rama P. Coomaraswamy:  
 Well, I don't see why you should consider it hearsay. I mean, it did. This is a fact, a historically proven fact that this is when the New Testament was put together.
 
-[01:44:27] Caller 17 (Richard):  
+[01:44:27] Caller 14 (Richard):  
 Yeah, but weren't they gospels and writings of disciples who knew Jesus Christ as opposed to things that he may have actually been alive and said?
 
 [01:44:45] Rama P. Coomaraswamy:  
@@ -1585,82 +1585,82 @@ The male.
 [01:47:55] Art Bell:  
 Okay, international line, you're on the air with Father Coomaraswamy.
 
-[01:48:00] Caller 18:  
+[01:48:00] Caller 15 (Michael):  
 Yeah, Art, is that you?
 
 [01:48:01] Art Bell:  
 That's me.
 
-[01:48:01] Caller 18:  
+[01:48:01] Caller 15 (Michael):  
 Hey, it's Michael calling from Minneapolis.
 
 [01:48:03] Art Bell:  
 Yes, Michael.
 
-[01:48:04] Caller 18:  
+[01:48:04] Caller 15 (Michael):  
 Yeah, hey, Father, it's an honor to talk to you.
 
 [01:48:07] Rama P. Coomaraswamy:  
 Yeah,
 
-[01:48:07] Caller 18:  
+[01:48:07] Caller 15 (Michael):  
 And I don't know if you know my uncle. He was on a council in the Vatican. He's a physician like yourself, and his name is Dr. Robert White.
 
 [01:48:15] Art Bell:  
 Oh my gosh!
 
-[01:48:16] Caller 18:  
+[01:48:16] Caller 15 (Michael):  
 And he he just retired a little while ago, but he's a former neurosurgeon. Do you know who that is?
 
 [01:48:22] Art Bell:  
 I, Father, do you know who this man is? He he he's a doctor who transferred. Now you stop me if I'm wrong, but go ahead. Actually, transferred heads on monkeys. On monkeys, yes. He actually, actually, I interviewed him.
 
-[01:48:42] Caller 18:  
+[01:48:42] Caller 15 (Michael):  
 Oh, did you?
 
 [01:48:42] Art Bell:  
 Yeah, yeah. I didn't
 
-[01:48:43] Caller 18:  
+[01:48:43] Caller 15 (Michael):  
 Know that. I didn't know that.
 
 [01:48:44] Art Bell:  
 Yeah, and I think I did. Yeah, I did, or somebody that worked with him or something. Anyway, definitely, he transferred heads of monkeys and from one monkey to another. And in fact, these heads, the eyes blinked, the senses appeared to be working. He successfully did that. Now we're going to have to turn this into sort of a science. Yeah,
 
-[01:49:06] Caller 18:  
+[01:49:06] Caller 15 (Michael):  
 It's actually a question about the soul. Actually, fire
 
 [01:49:09] Art Bell:  
 Away. Go
 
-[01:49:10] Caller 18:  
+[01:49:10] Caller 15 (Michael):  
 Ahead. Yeah, he did. He did that that experiment with monkeys for about twenty or thirty years. I think he did it probably a total of ten times. And his goal, and he still is working on, even though he's retired from surgery. But his goal is to have that done with humans, because sometimes you have somebody who is brain dead, like Terri Schiavo, you know, the girl in Florida,
 
-[01:49:30] Caller 19 (Michael):  
+[01:49:30] Caller 15 (Michael):  
 And
 
-[01:49:31] Caller 18:  
+[01:49:31] Caller 15 (Michael):  
 Somebody who is dead from the neck down, who's paralyzed, like Christopher Reeve, and you know his goal in science is to do. You know it sounds so radical and horrible, but it's sort of like an organ transplant, but with with the head. And so he got into a discussion, my uncle, with the Pope about where the soul resides, and it was my uncle's opinion that the soul is in the brain, and the Pope kind of kind of looked at him and and you know kind of just gave him a look to my uncle and.
 
 [01:50:03] Art Bell:  
 Which Pope?
 
-[01:50:04] Caller 19 (Michael):  
+[01:50:04] Caller 15 (Michael):  
 Pope
 
-[01:50:05] Caller 18:  
+[01:50:05] Caller 15 (Michael):  
 John Paul.
 
 [01:50:06] Art Bell:  
 Okay.
 
-[01:50:06] Caller 18:  
+[01:50:06] Caller 15 (Michael):  
 Yeah, and it's in it's in the Reader's Digest November 2002 article, but about this interaction with the Pope, but you know the Pope kind of that's his domain about the soul. But I'm wondering if if you have an opinion if the soul resides in the brain or where
 
 [01:50:22] Rama P. Coomaraswamy:  
 Resides. Well, I I do have an opinion that it resides within the human being.
 
-[01:50:28] Caller 18:  
+[01:50:28] Caller 15 (Michael):  
 Okay.
 
 [01:50:29] Rama P. Coomaraswamy:  
@@ -1669,13 +1669,13 @@ Not just not just the brain. Located in the right or left hand or in the brain, 
 [01:50:54] Art Bell:  
 No, no. I think the answer to that is no. If I recall correctly, their spinal cords, of course, were not attached. However, the head appeared to be functioning normally. Otherwise, is that correct?
 
-[01:51:05] Caller 18:  
+[01:51:05] Caller 15 (Michael):  
 Yeah, that is correct. The longest he got, the the best results he got with the transfer of heads was about eight days.
 
 [01:51:14] Art Bell:  
 That's quite. That's quite a while.
 
-[01:51:16] Caller 18:  
+[01:51:16] Caller 15 (Michael):  
 It is.
 
 [01:51:17] Rama P. Coomaraswamy:  
@@ -1708,13 +1708,13 @@ Following Aristotle, would certainly hold that the soul is within the whole body
 [01:52:49] Art Bell:  
 I wouldn't have thought so. Having, as I said, thought thought about it during the break. All right, fine. Let's keep going then. First time caller line. You're on the air with Father Coomaraswamy.
 
-[01:53:01] Caller 20 (Rick):  
+[01:53:01] Caller 16 (Rick):  
 Hello, my name is Rick. I'm from Wilmington, Delaware.
 
 [01:53:03] Art Bell:  
 Yes, sir.
 
-[01:53:04] Caller 20 (Rick):  
+[01:53:04] Caller 16 (Rick):  
 I want to ask you: Do you feel that a few select people know the answer to when the end times are going to be?
 
 [01:53:12] Art Bell:  
@@ -1762,19 +1762,19 @@ But it falls under the seal of confession.
 [01:55:26] Art Bell:  
 Oh, I'm certain it would. Yes. All right. Wild Line, you're on the air with Father Coomaraswamy. Hello. Yes, hello. Wildcard Line, are you there?
 
-[01:55:38] Caller 21:  
+[01:55:38] Caller 17:  
 Art, can you hear me?
 
 [01:55:39] Art Bell:  
 I can barely hear you.
 
-[01:55:40] Caller 21:  
+[01:55:40] Caller 17:  
 I'm sorry about that.
 
 [01:55:41] Art Bell:  
 Okay.
 
-[01:55:41] Caller 21:  
+[01:55:41] Caller 17:  
 Art, didn't Father Martin say that there was a before he passed away that he there was a really bad problem with homosexuality in the Catholic Church? And Father, wouldn't the John Jay report that 81 of the sexual abuse cases in the Catholic Church were homosexual in nature? Don't we have a major problem? Don't in the scandal homosexual in nature? And do you have any information with the mysterious deaths of Father Minkler and Kunz of the Albany and Madison dioceses?
 
 [01:56:12] Rama P. Coomaraswamy:  
@@ -1783,25 +1783,25 @@ I don't have any information about that. it is true that Father Malachi did spea
 [01:56:26] Art Bell:  
 Ah, okay. East of the Rockies, you're on the air with Father Coomaraswamy.
 
-[01:56:32] Caller 22:  
+[01:56:32] Caller 18:  
 Yes, is this me, Art?
 
 [01:56:33] Art Bell:  
 It's you.
 
-[01:56:34] Caller 22:  
+[01:56:34] Caller 18:  
 Okay, I didn't hear you say East Coast. Our East of the Rockies, Father. I'm a Catholic. I used to go to mass every day. I moved to this small town in Wisconsin, and the priest doesn't even know the order of the mass. I mean, sometimes he'll. No, I mean I don't like the new mass either, but sometimes he'll consecrate the body and not or the blood and not not the bread and or vice versa and I just quit going. Well, I think you
 
 [01:57:03] Rama P. Coomaraswamy:  
 Were wise.
 
-[01:57:04] Caller 22:  
+[01:57:04] Caller 18:  
 I I still pray. I do the rosary every day and a bunch of other prayers, and I confess my sins to God. But I'm not going to go to that man.
 
 [01:57:15] Rama P. Coomaraswamy:  
 Well, I don't blame you.
 
-[01:57:16] Caller 22:  
+[01:57:16] Caller 18:  
 And it's I'm you know I'm retired and I don't have a lot to live on. So the nearest church, other than that, is like 15 miles away, and I really can't afford to go. And I don't like to drive that far anyway anymore.
 
 [01:57:29] Rama P. Coomaraswamy:  
@@ -1837,19 +1837,19 @@ And that's all. Ultimately, I would say part of the preparation for the Antichri
 [01:59:51] Art Bell:  
 West of the Rockies, you're on the air with Father Coomaraswamy. Hello,
 
-[01:59:55] Caller 23 (Chris):  
+[01:59:55] Caller 19 (Chris):  
 This is me.
 
 [01:59:56] Art Bell:  
 You, yes.
 
-[01:59:57] Caller 23 (Chris):  
+[01:59:57] Caller 19 (Chris):  
 Okay, this is Chris from Craig, Colorado.
 
 [01:59:59] Art Bell:  
 Yes, sir.
 
-[02:00:00] Caller 23 (Chris):  
+[02:00:00] Caller 19 (Chris):  
 And my question is for the father: Is what kind of evil does he think is present in the church today?
 
 [02:00:08] Rama P. Coomaraswamy:  
@@ -1882,43 +1882,43 @@ Otherwise not. You'd have some clue. I mean, you may not have you would may not 
 [02:01:24] Art Bell:  
 All right, international line, you're on the air with Father Coomaraswamy. Hi.
 
-[02:01:29] Caller 24:  
+[02:01:29] Caller 20:  
 Is it me?
 
 [02:01:30] Art Bell:  
 It's you.
 
-[02:01:31] Caller 24:  
+[02:01:31] Caller 20:  
 Oh, good.
 
 [02:01:32] Art Bell:  
 Speak up, good and loud for me, if you would, please.
 
-[02:01:34] Caller 24:  
+[02:01:34] Caller 20:  
 How's that?
 
 [02:01:35] Art Bell:  
 Better.
 
-[02:01:36] Caller 24:  
+[02:01:36] Caller 20:  
 Okay. I'm not even going to try to say his name. It's quite difficult for you, so I might as well hang
 
 [02:01:42] Art Bell:  
 It up. Don't try. Don't try. Just rock him.
 
-[02:01:44] Caller 24:  
+[02:01:44] Caller 20:  
 Oh, well, I'll call him Father. Father. Okay. The the question I have to ask is concerning the the term Father, and I'm sure that he's probably addressed this question before, when the Scripture talks about how when Jesus said, " Call no man upon this earth Father, for you have but one Father, and that is God," and " Call no man upon this earth Rabbi, for that means teacher, for you have but one teacher, and that's Jesus Christ. Okay, you follow me so far?
 
 [02:02:19] Unknown Speaker 8:  
 Yes.
 
-[02:02:19] Caller 24:  
+[02:02:19] Caller 20:  
 Okay, praise God. Now, I have heard that that's that it was the Catholic Church that got started the term " dad" for a man or a woman's biological father, and why the Catholic Church bestowed upon themselves their priests calling themselves father, and the Pope calling himself a father.
 
 [02:02:42] Art Bell:  
 All right, maybe
 
-[02:02:43] Caller 24:  
+[02:02:43] Caller 20:  
 I'm ignorant. I don't understand that.
 
 [02:02:45] Art Bell:  
@@ -1954,37 +1954,37 @@ Know. Yes,
 [02:04:11] Art Bell:  
 I think that would be fine. First time caller line, you're on the air with Father Coomaraswamy.
 
-[02:04:16] Caller 25 (Patrick):  
+[02:04:16] Caller 21 (Patrick):  
 Okay, Patrick from Apopka Beach.
 
 [02:04:18] Art Bell:  
 I can barely hear you there, buddy.
 
-[02:04:20] Caller 25 (Patrick):  
+[02:04:20] Caller 21 (Patrick):  
 Okay, can you hear better now?
 
 [02:04:21] Art Bell:  
 Much better.
 
-[02:04:22] Caller 25 (Patrick):  
+[02:04:22] Caller 21 (Patrick):  
 Okay, thank you, sir. Listen, I detect some inaccuracies in what number one are in what you said. doesn't say in the scripture that that it says no man knows the day or the hour when Jesus will return. It doesn't say no man knows the year.
 
 [02:04:42] Art Bell:  
 Okay. And
 
-[02:04:43] Caller 25 (Patrick):  
+[02:04:43] Caller 21 (Patrick):  
 The second thing is with Father Swami there, he says the church is against reincarnation. Now, in one sense, yes, but if you analyze that word to be re
 
 [02:05:01] Art Bell:  
 Born again,
 
-[02:05:02] Caller 25 (Patrick):  
+[02:05:02] Caller 21 (Patrick):  
 Reincarnated means to come back in the flesh,
 
 [02:05:05] Art Bell:  
 And
 
-[02:05:06] Caller 25 (Patrick):  
+[02:05:06] Caller 21 (Patrick):  
 We know that Jesus is due back in the flesh. In fact, the sign is that He is already here. The first time Jesus came, the blood of the infants showed that He was already here, getting ready to restore me. That's right in the New American Bible in Matthew two sixteen.
 
 [02:05:25] Art Bell:  
@@ -2014,127 +2014,127 @@ Well, it's possible, but I doubt it.
 [02:05:55] Art Bell:  
 Okay, because I was about to ask you which year, so I'll refrain. Wildcard line, you're on the air with Father Coomaraswamy.
 
-[02:06:03] Caller 26:  
+[02:06:03] Caller 22:  
 Hello.
 
 [02:06:03] Art Bell:  
 Hello.
 
-[02:06:04] Caller 26:  
+[02:06:04] Caller 22:  
 Yes, I was married to a man that was possessed perfectly, and it was due to Father Malachi's book. There was a book review in the Minneapolis Star about his book 1976 about Hostage to the Devil.
 
 [02:06:23] Art Bell:  
 Yes.
 
-[02:06:23] Caller 26:  
+[02:06:23] Caller 22:  
 And thank goodness, because I was about ready to go crazy because I didn't know what I was dealing with, and so eventually I contacted. If I had been born and raised a Catholic, but I left about when I was 18, but I knew that they were, you know, into exorcisms things. So I needed help, and but when I when I brought the subject up to him after reading the book review, I realized that he had all the symptoms. I had no idea until I read that, and including the non-human smell, and you know various other things. And so, when I contacted the priest, he had a stroke.
 
 [02:07:07] Art Bell:  
 Oh no, sir! Let's cut it short. Are you saying you had an exorcism?
 
-[02:07:11] Caller 26:  
+[02:07:11] Caller 22:  
 I tried to.
 
 [02:07:13] Art Bell:  
 You tried.
 
-[02:07:13] Caller 26:  
+[02:07:13] Caller 22:  
 Yes. Twice.
 
 [02:07:15] Art Bell:  
 Twice. All right. Do you remain homosexual?
 
-[02:07:18] Caller 26:  
+[02:07:18] Caller 22:  
 No, no, no. I I've got a low voice. I'm a 75 year old old lady.
 
 [02:07:23] Art Bell:  
 Oh, I'm sorry. I thought I thought you said you were. I see. Okay. Yeah, that was my husband. Boy, did I.
 
-[02:07:30] Caller 26:  
+[02:07:30] Caller 22:  
 That's okay, Art.
 
 [02:07:31] Art Bell:  
 It was your husband.
 
-[02:07:32] Caller 26:  
+[02:07:32] Caller 22:  
 Hey, I get lots of action when I call up a gas station to get my car fixed. Oh yeah, we can do that for you. You know. But but I sing. I have a tenor voice too. So, but I am. I look like Bea Arthur.
 
 [02:07:48] Art Bell:  
 It doesn't matter. All right. So your husband was perfectly possessed.
 
-[02:07:52] Caller 26:  
+[02:07:52] Caller 22:  
 Yes.
 
 [02:07:53] Art Bell:  
 In what way? And in what way did you know this to be true?
 
-[02:07:56] Caller 26:  
+[02:07:56] Caller 22:  
 Well, after I read the book review that was in the Minneapolis paper about Father Malachi's book, you know, Hostage to
 
-[02:08:04] Caller 27:  
+[02:08:04] Caller 22:  
 The
 
 [02:08:04] Art Bell:  
 Devil. Yes.
 
-[02:08:05] Caller 26:  
+[02:08:05] Caller 22:  
 Yes. He. It was listed in there. You know, someone that you know could be possessed by evil spirits, and you might not be aware of it. And then went on to tell. you know, and I'm going. Oh my God, you know, because all these years it was 24 years I'd been married to him, and I mean, I thought I was pretty intelligent. I knew there's something wrong with my marriage, but I didn't know what. And anyways, so so what happened is that I I asked him when he came home, you know, and he just looked at me. I said, " Are you?" I said, " I think I found out what's the matter with our marriage." I said, " I think," and I said it very calmly. I think you're possessed by evil spirits.
 
-[02:08:46] Caller 27:  
+[02:08:46] Caller 22:  
 And
 
-[02:08:47] Caller 26:  
+[02:08:47] Caller 22:  
 He he just looked at me and he went back to reading his paper. Well, that I thought I was going to get some. You know, when you do that to a man that's not even religious, you know, I figured I was going to really get it, and I didn't. And
 
 [02:09:02] Art Bell:  
 So he just went back to the paper.
 
-[02:09:04] Caller 26:  
+[02:09:04] Caller 22:  
 Yeah. So then I did it. I don't know. I think it was a few days later, and I did it again.
 
 [02:09:08] Art Bell:  
 Like, of course I am, dear.
 
-[02:09:10] Caller 26:  
+[02:09:10] Caller 22:  
 No, same response. Nothing.
 
 [02:09:12] Art Bell:  
 Nothing.
 
-[02:09:13] Caller 26:  
+[02:09:13] Caller 22:  
 And I'm saying, oh no, I'm in for it. So the you know, and there's the thing about three times. Well, the third time, third time, he he looked at me very seriously, very calmly, and he said, " I don't know if I am." I will never forget that. And so then I propositioned him, like, let's see if we can do something about it, you know. And so then when I called him and I said, I don't, you know, how do I know what to do? So I said, " Would can you pray and say, you know, to the Jesus and say, " Lord Jesus, help me get rid of this evil spirit." Well, then it happened.
 
 [02:09:50] Art Bell:  
 What
 
-[02:09:50] Caller 27:  
+[02:09:50] Caller 22:  
 He
 
-[02:09:50] Caller 26:  
+[02:09:50] Caller 22:  
 Come up out of his seat and he pointed his fingers at me, and what I saw in his eyes was something I never want to see was pure evil.
 
 [02:10:11] Art Bell:  
 Once again, Father Coomaraswamy, Father, welcome back. Thank you. Here we go again. First time caller line, you're on the air.
 
-[02:10:19] Caller 28:  
+[02:10:19] Caller 23 (Michelle):  
 Yes. Hi. Thanks for taking my call.
 
 [02:10:21] Art Bell:  
 Sure.
 
-[02:10:21] Caller 28:  
+[02:10:21] Caller 23 (Michelle):  
 My name is Michelle. I'm calling from Orange County.
 
 [02:10:24] Art Bell:  
 Yes.
 
-[02:10:25] Caller 28:  
+[02:10:25] Caller 23 (Michelle):  
 Father, with this bird flu that's going around, I asked my doctor about it, and he said that bird flu actually isn't a flu or bacteria. It's actually a it's transmitted through a mite, and that it's only with the birds now. But when it mutates, it can you know cross over to humans. And I know it started over in China. And I was listening to Coast to Coast, and they had a news break. I think it could have been a year or two ago, and they had said that two objects had collided in China over the ocean. It was at night, and it sounded like a bomb, and that it lit up the sky for four hours.
 
 [02:11:10] Art Bell:  
 And where are you going with this?
 
-[02:11:12] Caller 28:  
+[02:11:12] Caller 23 (Michelle):  
 Well, I just started putting things together, and I know in Revelations eight ten, it talks about a burning mountain and a flaming star that will fall into the ocean, and it will. The star was called wormwood, and that it will poison a third of all the water on the earth. And I want to ask you, Father, do you believe that this has occurred already?
 
 [02:11:38] Art Bell:  
@@ -2146,13 +2146,13 @@ Well, I simply have to say I don't know.
 [02:11:47] Art Bell:  
 That's a fair answer. Thank you. Wildcard line, you're on the air with Father Coomaraswamy.
 
-[02:11:53] Caller 29 (Kevin):  
+[02:11:53] Caller 24 (Kevin):  
 Good morning, Mr. Bell. Father Coomaraswamy, Kevin in transit somewhere in Arkansas.
 
 [02:11:57] Art Bell:  
 Yes, sir. Good
 
-[02:11:58] Caller 29 (Kevin):  
+[02:11:58] Caller 24 (Kevin):  
 Morning, Father, I was just wondering, since you were a surgeon for quite many years, if you'd ever heard of any of the MRI studies on the schizophrenics, where they actually, when they hear the voices, it's actually active in the part of their brain where, like you and I are talking right now. Whereas, you know, if I think in my brain of like my mother's voice or art's voice or anyone else's voice, it's in the frontal part of the brain which accesses memories. And since I'm a police officer, I see this sort of thing all the time. And well, I can also vouch for the fact that there's evil out there. I've stared it in the face. But I was I was mainly curious if you'd heard about that MRIs.
 
 [02:12:41] Rama P. Coomaraswamy:  
@@ -2161,31 +2161,31 @@ Oh yes, in fact, the psychiatric literature is full of reports about MRI studies
 [02:13:21] Art Bell:  
 Well, that's amazing. Caller,
 
-[02:13:24] Caller 29 (Kevin):  
+[02:13:24] Caller 24 (Kevin):  
 Thank you much.
 
 [02:13:25] Art Bell:  
 You're very welcome. That was that was a good answer. East of the Rockies, you're on the air with Father. here we go, Coomaraswamy. I've got it.
 
-[02:13:34] Caller 30:  
+[02:13:34] Caller 25:  
 Yes, hello, Art. Hello, Father.
 
 [02:13:35] Art Bell:  
 Can barely hear you, sir. Yell at us.
 
-[02:13:37] Caller 30:  
+[02:13:37] Caller 25:  
 Yes. Hi. How are you doing today?
 
 [02:13:39] Art Bell:  
 There you go.
 
-[02:13:41] Caller 30:  
+[02:13:41] Caller 25:  
 Yes, I have a question. Ask. Actually, it's a two-part questions concerning the Society of Saint Pius the Tenth. First of all, the first part of the question is: Is the Society Mass licit? And the second part of the question was: Is John Paul the Second legitimate and justified in his excommunication of Archbishop Lefebvre?
 
 [02:14:04] Rama P. Coomaraswamy:  
 What was the first part again?
 
-[02:14:06] Caller 30:  
+[02:14:06] Caller 25:  
 What is the Society of Saint Pius the Tenth Mass? Is that licit? It's
 
 [02:14:12] Rama P. Coomaraswamy:  
@@ -2199,34 +2199,34 @@ The answer to that question is a little complex, because on the one hand they cl
 [02:15:16] Art Bell:  
 All right.
 
-[02:15:20] Caller 31:  
+[02:15:20] Caller 25:  
 All
 
-[02:15:21] Caller 30:  
+[02:15:21] Caller 25:  
 Righty, thank you.
 
 [02:15:22] Art Bell:  
 All right, thank you. West of the Rockies, you're on the air with Father Coomaraswamy.
 
-[02:15:27] Caller 32:  
+[02:15:27] Caller 26:  
 Good evening, Art. Thanks for taking my call. It's Brian in Bakersfield.
 
 [02:15:31] Art Bell:  
 Yes, sir.
 
-[02:15:31] Caller 32:  
+[02:15:31] Caller 26:  
 And good evening, Father Coomaraswamy.
 
 [02:15:33] Rama P. Coomaraswamy:  
 Good evening.
 
-[02:15:34] Caller 32:  
+[02:15:34] Caller 26:  
 I confess, I haven't heard the entirety of the conversation tonight, so I hope you don't mind my possibly retracing a little bit of ground. I thought maybe my question might be answered by the preceding caller, but it was not, in in as the case happened to be, because I thought perhaps that you may be a sedevacantist, as they're called. So I wanted to ask that I am
 
 [02:16:10] Rama P. Coomaraswamy:  
 A sedevacantist.
 
-[02:16:12] Caller 32:  
+[02:16:12] Caller 26:  
 Okay, and because you made a comment concerning the Novus Ordo Missae, and commented to one of the callers that you didn't blame her for not attending that mass in the absence of a Roman Rite Tridentine mass, and it occurs to me that that really may be doing a disservice to to fellow Catholics, and
 
 [02:16:42] Art Bell:  
@@ -2238,7 +2238,7 @@ Well, the Mass of John the Twenty Third, which is the mass that they use, is if 
 [02:18:03] Art Bell:  
 All right, caller.
 
-[02:18:04] Caller 32:  
+[02:18:04] Caller 26:  
 Well, I'm not myself a member of the society, but the basic question remains: Who, in fact, has the authority to declare that a given pope is not, in fact, the pope? That's the ten million dollar question, and I
 
 [02:18:23] Rama P. Coomaraswamy:  
@@ -2253,7 +2253,7 @@ And if the Pope acts in such a way that it's no longer Catholic, then one has to
 [02:19:06] Art Bell:  
 First time caller line, you're on the air with Father Coomaraswamy. Hello, hello,
 
-[02:19:13] Caller 33 (Lorene):  
+[02:19:13] Caller 27 (Lorene):  
 Hello.
 
 [02:19:13] Art Bell:  
@@ -2262,25 +2262,25 @@ Yes.
 [02:19:14] Rama P. Coomaraswamy:  
 Hello.
 
-[02:19:15] Caller 33 (Lorene):  
+[02:19:15] Caller 27 (Lorene):  
 Hi, this is Lorene calling from Cape Girardeau, Missouri.
 
 [02:19:18] Art Bell:  
 Yes, ma'am.
 
-[02:19:19] Caller 33 (Lorene):  
+[02:19:19] Caller 27 (Lorene):  
 I have a question for Father.
 
 [02:19:23] Rama P. Coomaraswamy:  
 I'll do my best.
 
-[02:19:25] Caller 33 (Lorene):  
+[02:19:25] Caller 27 (Lorene):  
 Thank you for taking my call.
 
 [02:19:26] Art Bell:  
 Sure.
 
-[02:19:27] Caller 33 (Lorene):  
+[02:19:27] Caller 27 (Lorene):  
 My son died November the 11th. He [unclear: choked to death] on a peanut butter sandwich and had a heart attack, and I want to know why some people have to suffer so much in this world. He was head injured when he was sixteen, and for twenty-two years he he tried to get back to where he was, but he never did. And he was just starting to turn around, and when this happened, and also, do do souls know when they're going to die? Because he was writing things like, " I hope the angels are coming down on me again tonight, and I'm going again to, I'm going real soon to see the good Lord."
 
 [02:20:04] Art Bell:  
@@ -2319,13 +2319,13 @@ So I think that most people do know when they're close to the end.
 [02:22:05] Art Bell:  
 Wildcard line, you're on the air with Father Rama P. Coomaraswamy. Hello.
 
-[02:22:10] Caller 34:  
+[02:22:10] Caller 28:  
 Hello.
 
 [02:22:11] Art Bell:  
 Hi.
 
-[02:22:12] Caller 34:  
+[02:22:12] Caller 28:  
 Hi. I have a question for both of you. Maybe you both can help me. This tends to run on the women's side of the family. We tend to see spirits and stuff like that. I am a paper a paper route carrier. I do deliver door to door. Now, there is this one particular street that I deliver on, and I almost want to say it's the Grim Reaper. I don't know what it is, but it's like it torments me on this particular street. This thing has grabbed my shoulder one night as I was trying to get into my truck, and I dodged it. It made the whole left side of my body tingle for about a half hour after that, and I still see him from time to time. I don't know what it is, but I've seen him. He doesn't run; he leaps.
 
 [02:23:07] Art Bell:  
@@ -2343,7 +2343,7 @@ But I'm very hesitant to be specific about that. However, I think she is quite r
 [02:23:56] Art Bell:  
 Okay. east of the Rockies, you're on the air with Father Coomaraswamy. Hi.
 
-[02:24:02] Caller 35:  
+[02:24:02] Caller 29:  
 Yes. Hi, Father. I just want to know, with the exception of using a sixth sense of the five senses that God gave us, is there any way to recognize pure evil using sight, hearing, touch, taste, smell? I mean, I have come across some people that I am sure are pure evil, but I'm not quite sure what I saw in them, what I felt in them, what I smelled in them. You know, I mean, is there a way to recognize pure evil using our God-given senses?
 
 [02:24:33] Rama P. Coomaraswamy:  
@@ -2352,25 +2352,25 @@ I would, I would be inclined to answer no. Nevertheless, I think there are There
 [02:24:54] Art Bell:  
 Well, Father, there was a Supreme Court justice commenting on on obscenity, and well, maybe it wasn't obscenity. I guess pornography, and he said something like he cannot define it legally, but he knows it when he sees it. I think that's an excellent answer to the question. West of the Rockies, you're on the air with Father Coomaraswamy.
 
-[02:25:20] Caller 36 (Jeff):  
+[02:25:20] Caller 30 (Jeff):  
 Hi, this is Jeff from Marysville, Yuba City, California.
 
 [02:25:22] Art Bell:  
 Hey, you're going to have to yell at me, Jeff.
 
-[02:25:24] Caller 36 (Jeff):  
+[02:25:24] Caller 30 (Jeff):  
 Jeff from Yuba City, Marysville, California.
 
 [02:25:26] Art Bell:  
 Yes,
 
-[02:25:27] Caller 36 (Jeff):  
+[02:25:27] Caller 30 (Jeff):  
 And thank you for letting us for remembering Harry Browne, he was. I'm a 25 year old. That's the first man I voted for president for. So thank you for sharing that art. And on to the topic, I wanted to share that I used to be a Christian. I went to church. I was married to a beautiful young woman, and the truth that was revealed to me is that it is okay to be gay. That God loves me, and I, I do believe there is evil, but I flat out reject evil. And I'm sorry that. My conclusion is that it is okay to be gay. That God loves you, and it's the thing I'm concerned about is religiously, it's just going hand in hand with politics anymore, and I'm nervous. So forgive me, but anyway,
 
 [02:26:11] Art Bell:  
 Just slow down. Do you have a question, for example, in what you just said? you said that you said it's okay to be gay, and that God loves you.
 
-[02:26:19] Caller 36 (Jeff):  
+[02:26:19] Caller 30 (Jeff):  
 That's just my belief. I can't.
 
 [02:26:21] Art Bell:  
@@ -2382,25 +2382,25 @@ Well, I certainly think that God loves him. I would have some question as to whe
 [02:26:38] Art Bell:  
 Half, half full there, caller. And I
 
-[02:26:42] Caller 36 (Jeff):  
+[02:26:42] Caller 30 (Jeff):  
 Wouldn't. You know, why would I choose to to be? I used to be married to a beautiful young woman. Why would I? And I gave it to God. And the thing is, I feel like you know, no matter who I would tell as a Christian, you know, that I gave to God this. You know, of course I want to go to heaven and be in the goodness and be with God and not separated from that merely to you know for sexual reasons, but it's not just a sexual reason. I believe that I am whole, complete, being honest with myself, and accepted by God to be gay. And I just and I reject evil, and I believe there is evil, and I know that I'm not evil, and that I reject evil, and that it's okay to be gay. And well,
 
 [02:27:20] Rama P. Coomaraswamy:  
 All I can say is that God told us in Scripture, He said, " If you love me, you will obey my commandments." And He has rejected homosexual activity as acceptable.
 
-[02:27:41] Caller 36 (Jeff):  
+[02:27:41] Caller 30 (Jeff):  
 Hello.
 
 [02:27:42] Art Bell:  
 Perhaps you shouldn't press the point.
 
-[02:27:44] Caller 36 (Jeff):  
+[02:27:44] Caller 30 (Jeff):  
 Can you hear me?
 
 [02:27:45] Art Bell:  
 Oh yeah.
 
-[02:27:46] Caller 36 (Jeff):  
+[02:27:46] Caller 30 (Jeff):  
 Oh yeah. Yeah. Well, that's that's my point. And then, you know, again, I'm concerned religiously because politically, I mean, this day and age, we have the church is being used to advocate. You know, our religion says this, so go out and vote this way. And then, as gays, we sort of. And I know this. We're not talking politics too much, but it does go hand in hand.
 
 [02:28:04] Art Bell:  

@@ -2035,13 +2035,13 @@ Ooh, not true. Ooh, don't! It's two o'clock. I'm in the kitchen alone.
 [01:55:26] Art Bell:  
 That's right. It's not true. Wildcard line, you're on the air. Hello.
 
-[01:55:35] Caller 23:  
+[01:55:35] Caller 23 (Bill):  
 Hi, Art. This is Bill calling from Youngstown, Ohio.
 
 [01:55:38] Art Bell:  
 Hi, Bill.
 
-[01:55:39] Caller 23:  
+[01:55:39] Caller 23 (Bill):  
 As per Chupacabra, I don't think I have too much to contribute. Nor did I call to name drop, but I have done some readings for some people in very high places in Puerto Puerto Rico and the government. And I've had three calls, maybe over the past month, just asking me if I can get any take on this. And all I I have a feeling they might be involved with UFOs. It's just a gut feeling, but I can tell you this that these official people are very very scared. They're taking it very seriously.
 
 [01:56:13] Art Bell:  
@@ -2413,19 +2413,19 @@ And they found that rats that the were reproducing in our space, the babies deve
 [02:08:04] Art Bell:  
 I'll be darned. Well, listen, I'm going to leave now because that's awful. That that is what happens when you get interfered with. Did you hear that kind of warbly tone in the background? That was another. Well, the the in the in the first channel he had two channels. First channel, he was breaking up, lousy, typical portable phone. Then what he did was when you heard him go click, he switched channels, and he was on the same channel as somebody else. That's why those old portable phones need to be put in trash compactors. First time caller line, you're on the air. Hello. Hello. No, guess not. East of the Rockies, you're on the air. Hello.
 
-[02:08:44] Caller 36:  
+[02:08:44] Caller 36 (Mike):  
 Yeah. Hey, Art. This is Mike again from North Dakota.
 
 [02:08:47] Art Bell:  
 Yes, Mike.
 
-[02:08:47] Caller 36:  
+[02:08:47] Caller 36 (Mike):  
 Yeah. Yeah. A couple nights ago, you were talking about that letter that you got from that guy that sent you that stuff from Roswell.
 
 [02:08:57] Art Bell:  
 Yes.
 
-[02:08:57] Caller 36:  
+[02:08:57] Caller 36 (Mike):  
 I was wondering if you were going to comment on that tonight or not?
 
 [02:09:01] Art Bell:  

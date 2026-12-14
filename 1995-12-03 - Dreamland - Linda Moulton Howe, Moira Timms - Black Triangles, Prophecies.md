@@ -1117,31 +1117,31 @@ Yes.
 [01:47:10] Art Bell:  
 So that would mean there would be many paths. One more quick question, wildcard line. You're on the air with Moira Timms. Hello.
 
-[01:47:16] Caller 10:  
+[01:47:16] Caller 10 (Fritz):  
 Hello. This is Fritz from Phoenix.
 
 [01:47:17] Art Bell:  
 Hi, Fritz.
 
-[01:47:18] Caller 10:  
+[01:47:18] Caller 10 (Fritz):  
 Just a quick comment.
 
 [01:47:19] Art Bell:  
 Yes.
 
-[01:47:19] Caller 10:  
+[01:47:19] Caller 10 (Fritz):  
 Art, as a student of life, and you know, I've been calling and listening to this show for years.
 
 [01:47:24] Art Bell:  
 Oh, yeah.
 
-[01:47:24] Caller 10:  
+[01:47:24] Caller 10 (Fritz):  
 In my opinion, that mankind, as we know it, has reached the point of no return in the early seventies.
 
 [01:47:30] Art Bell:  
 All right.
 
-[01:47:31] Caller 10:  
+[01:47:31] Caller 10 (Fritz):  
 Now, if only 50 percent of all the prediction come true that were given to us by all the prophets the last 500 years, the human animal, that what we are, will in the end learn to live together and respect creation and nature.
 
 [01:47:47] Art Bell:  

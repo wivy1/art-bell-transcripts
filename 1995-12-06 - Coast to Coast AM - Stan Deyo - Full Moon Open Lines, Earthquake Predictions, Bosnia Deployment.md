@@ -607,25 +607,25 @@ You're listening to Art Bell, Somewhere in Time, tonight featuring a replay of C
 [01:01:49] Art Bell:  
 Hi, everybody. Well, I guess Nightline did a piece on Gingrich's latest problems, and I got a fax from Larry, listening in Kansasville, Land up there in the Bay Area. And he says, first, I don't understand why the press is so interested in Newt's improprieties, while Clinton, it seems, can literally get away with murder. Well, I. I know why. It's karma. It's get back time. You'll recall Newt Gingrich had a lot to do with getting Jim right, and he was vilified, and now Newt is being vilified. The Democrats going after Newt. That's all there is to it. It is a straight on payback. You can be sure of it. A lot of the charges against Newt Gingrich are pure bull, but that doesn't matter. They're going after him anyway. It is political payback. That's all there is to it. They're going after him. Hey Art, if you asked the dinosaurs, 65 million years ago, would you like to be extinct? They would have said, " Bad idea." But if not for that change, we, as in Homo sapiens, would not be here. You, my friend, are just another dinosaur. Jeff and Pam from Eugene. Well, you're probably right. That doesn't change my answer. If they would ask me, " Do I want to be extinct?" I would still respond, " Bad idea." Though I might be about to turn into somebody's future petroleum supply, I still think it's bad idea. I just cannot get behind this new age. Welcome it with open arms. You know, if it's coming, whatever change is coming, welcome it. The human condition is going to improve. Ah, sure. Oh, yeah. Well, maybe millions will die, but through it all, on the other end, we're going to come out stronger-or not at all. Whatever the case is, that way of looking at it, I just-I've been unable to bring myself to that point. I don't want major disasters and earthquakes. Thank you very much. West of the Rockies, you're on the air. Hello.
 
-[01:04:14] Caller 11:  
+[01:04:14] Caller 11 (Roxanne):  
 Hi. This is Roxanne. I'm in Bend, Oregon.
 
 [01:04:17] Art Bell:  
 Hello, Roxanne.
 
-[01:04:18] Caller 11:  
+[01:04:18] Caller 11 (Roxanne):  
 Oh, this is a thrill. This is an absolute thrill.
 
 [01:04:21] Art Bell:  
 Well, here you are.
 
-[01:04:24] Caller 11:  
+[01:04:24] Caller 11 (Roxanne):  
 I really appreciate your information on what's going on. We need to know. I think it's very informative, and the quickening is an excellent word for it because when I was younger, I thought it was going to be happening in five years. I didn't know what to name it, and here we are. Here we are, 1995, almost 96.
 
-[01:04:47] Caller 11:  
+[01:04:47] Caller 11 (Roxanne):  
 We're
 
-[01:04:48] Caller 11:  
+[01:04:48] Caller 11 (Roxanne):  
 Still here. And you know, there was an argument in the 70s about the uniformists believed that everything happened over a slow period of time. Then there is the catastrophic believers, and they thought, well, things happen quickly. Volcanoes went off, all the earthquakes hit up and down the coast around the Ring of Fire, and I kind of go with the second, the catastrophic. And when Michael is talking about his visions and everything. I can understand that too because I've had dreams, and it's. I think everybody's starting to get a little bit of edge right now.
 
 [01:05:25] Art Bell:  

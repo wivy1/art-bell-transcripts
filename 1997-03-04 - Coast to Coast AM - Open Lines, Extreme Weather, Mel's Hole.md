@@ -1720,85 +1720,85 @@ Pick the regular.
 [01:36:46] Art Bell:  
 Thanks. Yeah, I, yeah, I've seen the trailers of the Stern movie, and I don't think that I would have picked that scene to advertise private parts. I mean, that's all I've seen is Stern standing there, and someone throws a frisbee, and he doesn't raise his arms to try to do anything, and it hits him in the face. And that is supposed to be a riotous trailer to entice one to go see the movie. Okay. First time caller line, you're on the air. Hi.
 
-[01:37:18] Caller 29:  
+[01:37:18] Caller 29 (Nancy):  
 Cool. I can't believe it.
 
 [01:37:19] Art Bell:  
 You're here.
 
-[01:37:20] Caller 29:  
+[01:37:20] Caller 29 (Nancy):  
 Yeah.
 
 [01:37:21] Art Bell:  
 Where is? Where are you actually?
 
-[01:37:23] Caller 29:  
+[01:37:23] Caller 29 (Nancy):  
 Jacksonville, Florida. I don't want to tell you my name.
 
 [01:37:25] Art Bell:  
 Jacksonville, Florida, and you don't want to tell me your name?
 
-[01:37:28] Caller 29:  
+[01:37:28] Caller 29 (Nancy):  
 No, but I do want to stress.
 
 [01:37:31] Art Bell:  
 There must be a name that all your life you wanted to have secretly. How about using that?
 
-[01:37:36] Caller 29:  
+[01:37:36] Caller 29 (Nancy):  
 Okay.
 
 [01:37:37] Art Bell:  
 What? So, what do we call you?
 
-[01:37:39] Caller 29:  
+[01:37:39] Caller 29 (Nancy):  
 Oh, it doesn't matter. My name is not important. Well,
 
 [01:37:42] Art Bell:  
 It is
 
-[01:37:42] Caller 29:  
+[01:37:42] Caller 29 (Nancy):  
 Too. Okay. Okay, you can have my name.
 
 [01:37:45] Art Bell:  
 All right.
 
-[01:37:45] Caller 29:  
+[01:37:45] Caller 29 (Nancy):  
 My real name is Nancy.
 
 [01:37:47] Art Bell:  
 Nancy. That's a good name. All right. All right. What's on your mind, Nancy?
 
-[01:37:51] Caller 29:  
+[01:37:51] Caller 29 (Nancy):  
 Well, I have an implant, and I wanted to stress the importance of to your guest on the previous show, Whitley.
 
 [01:38:01] Art Bell:  
 Whitley Strieber.
 
-[01:38:02] Caller 29:  
+[01:38:02] Caller 29 (Nancy):  
 Thank you. But he ought to keep hers.
 
 [01:38:06] Art Bell:  
 Well, he's yeah, he's thinking about having it removed. where is yours?
 
-[01:38:11] Caller 29:  
+[01:38:11] Caller 29 (Nancy):  
 It's in my head.
 
 [01:38:14] Art Bell:  
 In your head?
 
-[01:38:16] Caller 29:  
+[01:38:16] Caller 29 (Nancy):  
 Yes.
 
 [01:38:16] Art Bell:  
 And what does it seem to do?
 
-[01:38:19] Caller 29:  
+[01:38:19] Caller 29 (Nancy):  
 Well, it it's not doing anything right now.
 
 [01:38:21] Art Bell:  
 I'm sorry.
 
-[01:38:22] Caller 29:  
+[01:38:22] Caller 29 (Nancy):  
 It's been there for 20 years.
 
 [01:38:23] Art Bell:  
@@ -1807,43 +1807,43 @@ Okay. How how old are you now?
 [01:38:28] Art Bell:  
 Roughly.
 
-[01:38:29] Caller 29:  
+[01:38:29] Caller 29 (Nancy):  
 Thirty something.
 
 [01:38:29] Art Bell:  
 Thirty something. So for 20 years. So you got it as a teen.
 
-[01:38:35] Caller 29:  
+[01:38:35] Caller 29 (Nancy):  
 Yeah. And I was telepathically connected with these beings.
 
 [01:38:43] Art Bell:  
 Oh.
 
-[01:38:44] Caller 29:  
+[01:38:44] Caller 29 (Nancy):  
 And I went and met them and saw several different ships. I'm very nervous talking about this, but I would like to.
 
 [01:38:51] Art Bell:  
 I can understand, sure. And so you went met them and saw ships.
 
-[01:38:57] Caller 29:  
+[01:38:57] Caller 29 (Nancy):  
 Yes, and at one point I was taken aboard. and I I was not abducted. I went voluntarily.
 
 [01:39:06] Art Bell:  
 Really.
 
-[01:39:07] Caller 29:  
+[01:39:07] Caller 29 (Nancy):  
 Yes.
 
 [01:39:11] Art Bell:  
 Should we ask what happened?
 
-[01:39:14] Caller 29:  
+[01:39:14] Caller 29 (Nancy):  
 Well, I didn't recall immediately what had happened. it was quite some time later that I realized what had actually happened, and that I do have an implant. But after that particular encounter, and there were other witnesses, and there is tangible evidence still here, other than my implant.
 
 [01:39:38] Art Bell:  
 Like what?
 
-[01:39:40] Caller 29:  
+[01:39:40] Caller 29 (Nancy):  
 A homing device that I was looking for, and then this other family found it, and I thought I was looking for a triangle. And I thought I flubbed my mission because someone else found it on the other side of the river, and it became the mysterious death ball.
 
 [01:39:58] Unknown Speaker 11:  
@@ -1852,19 +1852,19 @@ Well,
 [01:39:59] Art Bell:  
 Now now you're starting to lose me a little bit. I think you're skipping through too much of the story or something.
 
-[01:40:03] Caller 29:  
+[01:40:03] Caller 29 (Nancy):  
 There's too much information,
 
 [01:40:04] Art Bell:  
 Really. So you're an abductee, is what it comes down to.
 
-[01:40:08] Caller 29:  
+[01:40:08] Caller 29 (Nancy):  
 Well, I don't feel like I'm an abductee.
 
 [01:40:10] Art Bell:  
 Oh, excuse me, a volunteer.
 
-[01:40:12] Caller 29:  
+[01:40:12] Caller 29 (Nancy):  
 Well, not a volunteer either. I just had my radio on. I heard, I answered the call, and I went, and they came. And the first two times I saw fighting, I logically said, " Oh, those are shooting stars. When they were in touch with me telepathically, I was very comfortable.
 
 [01:40:35] Art Bell:  

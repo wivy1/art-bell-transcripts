@@ -2008,19 +2008,19 @@ Well, the zero three four five eight gets it through.
 [01:49:55] Art Bell:  
 All right. Wildcard line, you're on the air with Wayne Green. Where are you, please? Or
 
-[01:50:00] Caller 4:  
+[01:50:00] Caller 4 (Jim):  
 This is Jim calling from Houston. Great show as always.
 
 [01:50:02] Art Bell:  
 Thank you, Jim.
 
-[01:50:03] Caller 4:  
+[01:50:03] Caller 4 (Jim):  
 Wayne, with regard to the stuff about the moon, number one, if I write to your address, can I get? Do you have some information on how to get that book?
 
 [01:50:11] Wayne Green:  
 Oh, sure. That's in my list of books. You're crazy if you don't read.
 
-[01:50:15] Caller 4:  
+[01:50:15] Caller 4 (Jim):  
 Okay, and also one more thing. So I'll get back to the other callers. Did what is your belief about Richard Hoagland's feelings about stuff being on the moon?
 
 [01:50:24] Art Bell:  
@@ -2182,37 +2182,37 @@ In our our faucets.
 [01:54:45] Art Bell:  
 I'm not sure about fluoride, but dioxin is certainly a carcinogen. All right, back to the phones. West of the Rockies. Wayne Green is on the air. You're on the air with him, actually.
 
-[01:54:55] Caller 8:  
+[01:54:55] Caller 8 (David):  
 Good evening, Art. First, I want to say I love your Dreamland program. This is the first time I caught your Coast to Coast.
 
 [01:55:01] Art Bell:  
 Oh well, here you go. Glad to have you. Where are you?
 
-[01:55:04] Caller 8:  
+[01:55:04] Caller 8 (David):  
 My name is David, and I'm from Glendale, Arizona.
 
 [01:55:07] Art Bell:  
 Okay, David.
 
-[01:55:08] Caller 8:  
+[01:55:08] Caller 8 (David):  
 I just caught the part where he was talking about the moon mission, and I had a question concerning debunking it. As far as how did they explain the Why don't you read the book? Well, I might read it. But my question is, does the author of the book? No, I'd like to. All right, all right. My question is, how did they explain the picture of the Earth
 
 [01:55:32] Art Bell:  
 From space? Oh, it's a very good point. It's a very good point. They took a picture of Earth from space.
 
-[01:55:39] Caller 8:  
+[01:55:39] Caller 8 (David):  
 Yeah.
 
 [01:55:40] Art Bell:  
 From the moon.
 
-[01:55:41] Caller 8:  
+[01:55:41] Caller 8 (David):  
 And you're telling me that you do not think that any of our computer simulations could possibly do that, right?
 
 [01:55:49] Art Bell:  
 Ah, I wouldn't tell you that.
 
-[01:55:50] Caller 8:  
+[01:55:50] Caller 8 (David):  
 Okay, don't tell me that.
 
 [01:55:51] Art Bell:  
@@ -3219,43 +3219,43 @@ Okay. Ah, that's it. Thanks a lot.
 [02:31:09] Art Bell:  
 All right. Thank you, West of the Rockies. You're on the air with Wayne Green. Hi.
 
-[02:31:13] Caller 21:  
+[02:31:13] Caller 21 (Dennis):  
 Good morning, Art and Wayne. Dennis from Portland calling.
 
 [02:31:15] Art Bell:  
 Yes, Dennis.
 
-[02:31:16] Caller 21:  
+[02:31:16] Caller 21 (Dennis):  
 I have another celebrity ham operator to add to your list for you.
 
 [02:31:20] Art Bell:  
 All right.
 
-[02:31:20] Caller 21:  
+[02:31:20] Caller 21 (Dennis):  
 Major Jesse Marcel.
 
 [02:31:23] Art Bell:  
 Ah, junior.
 
-[02:31:24] Caller 21:  
+[02:31:24] Caller 21 (Dennis):  
 Senior.
 
 [02:31:24] Art Bell:  
 Senior.
 
-[02:31:25] Caller 21:  
+[02:31:25] Caller 21 (Dennis):  
 As a matter of fact,
 
 [02:31:26] Art Bell:  
 I thought I thought Senior had passed away.
 
-[02:31:29] Caller 21:  
+[02:31:29] Caller 21 (Dennis):  
 Yes, he had, but that is how the Roswell story was broken. A fellow that he used to talk to on the radio very often, a good friend of his, went to a Stanton Friedman lecture, and after the lecture, walked up to Stanton and mentioned what Marcel had told him, and asked him if he'd like to get in contact with him. And within a year, the Unsolved Mysteries special was on the air, and the rest is history.
 
 [02:31:56] Art Bell:  
 I'll be darned! I didn't know that.
 
-[02:31:58] Caller 21:  
+[02:31:58] Caller 21 (Dennis):  
 Yeah, I spent some time with Stanton Friedman, and he relayed that story to me. Pretty interesting how it broke through the ham radio.
 
 [02:32:05] Art Bell:  
@@ -4278,67 +4278,67 @@ It's true, and I wouldn't want you to disappear. Well, you think it over, and if
 [03:19:40] Art Bell:  
 Wildcard line, you're on the air. Hello.
 
-[03:19:42] Caller 39:  
+[03:19:42] Caller 39 (Don):  
 Yes, sir. Don in Kansas City.
 
 [03:19:44] Art Bell:  
 Hi, Don. How you doing?
 
-[03:19:45] Caller 39:  
+[03:19:45] Caller 39 (Don):  
 About the cold fusion thing?
 
 [03:19:46] Art Bell:  
 Yes, sir.
 
-[03:19:47] Caller 39:  
+[03:19:47] Caller 39 (Don):  
 Yeah, you must have missed the videotape I sent you. It's a copy of ABC News's Nightline, February seventh.
 
 [03:19:53] Art Bell:  
 No, I
 
-[03:19:54] Caller 39:  
+[03:19:54] Caller 39 (Don):  
 It devoted a whole show to Mr. Patterson.
 
 [03:19:56] Art Bell:  
 I saw it.
 
-[03:19:57] Caller 39:  
+[03:19:57] Caller 39 (Don):  
 You did.
 
 [03:19:58] Art Bell:  
 Yes, I saw it. I saw it on tape. I appreciate that.
 
-[03:20:00] Caller 39:  
+[03:20:00] Caller 39 (Don):  
 Yeah, I I I thought with you know not having heard from you. Well, I'm going to take a trip over to the University of Missouri where they have a working model and try and take a look at this thing.
 
 [03:20:13] Art Bell:  
 I know it's wild, isn't
 
-[03:20:15] Caller 39:  
+[03:20:15] Caller 39 (Don):  
 I'll tell you what. Keep stirring the pot. The folks need to know about this kind of energy. Maybe we can cut our power lines to the utilities and tell them where to stick them.
 
 [03:20:24] Art Bell:  
 Well, on that note, I'm going to give you an opportunity to have the honors, and I guess you know what they are.
 
-[03:20:31] Caller 39:  
+[03:20:31] Caller 39 (Don):  
 I sure don't, sir.
 
 [03:20:32] Art Bell:  
 You don't?
 
-[03:20:33] Caller 39:  
+[03:20:33] Caller 39 (Don):  
 No, I never hear these.
 
 [03:20:34] Art Bell:  
 You don't know what the honors are?
 
-[03:20:35] Caller 39:  
+[03:20:35] Caller 39 (Don):  
 KCMO cut you off at 5:30.
 
 [03:20:37] Art Bell:  
 Oh, so you never hear it. All right. Well, then you're going to get a chance from Kansas City. All you've got to say is Good night, America.
 
-[03:20:44] Caller 39:  
+[03:20:44] Caller 39 (Don):  
 Good night, America, from Kansas City, KCMO, and Art Bell.
 
 [03:20:48] Art Bell:  

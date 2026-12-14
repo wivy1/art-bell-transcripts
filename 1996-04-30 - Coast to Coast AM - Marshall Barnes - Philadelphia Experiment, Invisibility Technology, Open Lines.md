@@ -588,25 +588,25 @@ And not only that, if you do it in the wrong place, it's going to mess up people
 [00:53:26] Art Bell:  
 Then you're really in trouble. I'm sure that's true. First-time caller line, you're on the air with Marshall Barnes. Where are you, please?
 
-[00:53:35] Caller 5:  
+[00:53:35] Caller 5 (David):  
 I'm in Albuquerque.
 
 [00:53:35] Art Bell:  
 Albuquerque. All right. Go ahead.
 
-[00:53:38] Caller 5:  
+[00:53:38] Caller 5 (David):  
 Hello, Marshall. My name is David. I want to make a comment and then ask you a question. I believe, first of all, in UFOs, and I know that's not the subject, but it came up in your discussion about the stealth planes.
 
 [00:54:00] Art Bell:  
 But not not with respect to UFOs. It did not. Well, it came up with respect to real research and real aircraft that exist now.
 
-[00:54:11] Caller 5:  
+[00:54:11] Caller 5 (David):  
 Right, and and that's what I'm talking about. When I was growing up, my father was a test pilot, and he worked on a lot of black projects, which I've only found out in later years. one one time, around 1973, we were on an air force base where there are a lot of those kind of projects going on, even now. And we were walking at night to the store, and we saw bright lights in the sky. A pattern of blue lights, and they seemed to hover for a while, and then took off instantaneously, out of sight. And as soon as we got to the store, my father used the payphone to place a call to report that sighting. And I know that if it had been any one of the black projects that were going on at that time in that area, that that wouldn't have happened. And that has that has always made me somewhat of a believer, although I'm skeptical about a lot of the reports. But anyway,
 
 [00:55:28] Art Bell:  
 But a believer in what
 
-[00:55:30] Caller 5:  
+[00:55:30] Caller 5 (David):  
 Stealth stealth aircraft? A believer that there are that there are machines piloted by someone from somewhere else.
 
 [00:55:41] Art Bell:  
@@ -792,13 +792,13 @@ And and so those are the kind of things I looked at, like the stuff that I found
 [01:08:45] Art Bell:  
 Yeah, I think your investigative approach is a different one, and that's why I find it interesting. You came at this in a whole different way. West of the Rockies, you're on the air with Marshall Barnes. Hello.
 
-[01:08:54] Caller 10:  
+[01:08:54] Caller 10 (Brian):  
 Yeah, Art. This is Brian from Puyallup.
 
 [01:08:56] Art Bell:  
 Hi, Brian.
 
-[01:08:56] Caller 10:  
+[01:08:56] Caller 10 (Brian):  
 I was in the Navy for some time, and I had a lot of friends that were in the intelligence community in the Navy, and spent a lot of time on aircraft carriers. And I had a lot of them tell me that there was ways of pumping RF through the ship. I don't know; they had a a maze of tubes that were kind of square, gray tubes they had on the ship that they said could actually change the configuration of the ship as it would appear on radar. Not, you know, not we didn't disappear or anything like that, of course. But, but they said that they had ways that they could pump RF through the ship to where it would change the configuration, where it would end up looking like four or five different boats, or it would look like a trawler or a cargo ship.
 
 [01:09:37] Art Bell:  
@@ -807,25 +807,25 @@ When
 [01:09:37] Marshall Barnes:  
 Was
 
-[01:09:37] Caller 10:  
+[01:09:37] Caller 10 (Brian):  
 This?
 
 [01:09:37] Art Bell:  
 When was
 
-[01:09:38] Caller 10:  
+[01:09:38] Caller 10 (Brian):  
 This? This was eighty-one through eighty-five.
 
 [01:09:41] Marshall Barnes:  
 Now, see, that's that that is an outgrowth of what allegedly they were trying to do at the Philadelphia experiment in terms of the radar stuff, right? Because they were trying, they were going for both optical and radar visibility, and because radar was big in World War II, I mean that's when all the developments in radar really start to take off,
 
-[01:09:58] Caller 10:  
+[01:09:58] Caller 10 (Brian):  
 Right?
 
 [01:09:58] Marshall Barnes:  
 And we ended up with some of the best radar stuff because we had the British help us out, and they're the ones that made most advances on radar, at least initially. The Germans were in the game too, but the British beat them out. I mean they were they were just better at it, right? So, but what you're describing is an outgrowth of what the Philadelphia experiment was trying to do, one part of it at least,
 
-[01:10:19] Caller 10:  
+[01:10:19] Caller 10 (Brian):  
 Right? And then they do they do optical stuff too, like they had a couple cranes they kept on the boats. They move out in the middle of the deck, so if it saw optically, it appeared as though it had cranes on the deck, like a cargo ship, or something like that, from a from an optical point of view, but
 
 [01:10:32] Unknown Speaker 15:  
@@ -1809,103 +1809,103 @@ Damn it, woman! You've got to try. Okay, okay, I'll click it twice. I mean once.
 [02:03:37] Art Bell:  
 No. No, we're rebooting. We're gonna crash. It's so complicated. Charlton Heston, Karen Black, and George Kennedy as billionaire Bill Gates. Windows ninety five upgrading soon near you. West of the Rockies, you're on the air. Hello. Yes,
 
-[02:03:41] Caller 25:  
+[02:03:41] Caller 25 (Paul):  
 Hello, Art. Hi. This is Paul from West Los Angeles.
 
 [02:03:45] Art Bell:  
 Yes, Paul.
 
-[02:03:45] Caller 25:  
+[02:03:45] Caller 25 (Paul):  
 How are you doing?
 
 [02:03:46] Art Bell:  
 All right.
 
-[02:03:46] Caller 25:  
+[02:03:46] Caller 25 (Paul):  
 Good. Regarding Gabriel's Horn.
 
 [02:03:50] Art Bell:  
 Yes.
 
-[02:03:50] Caller 25:  
+[02:03:50] Caller 25 (Paul):  
 I have some suggestions.
 
 [02:03:52] Art Bell:  
 Yes.
 
-[02:03:53] Caller 25:  
+[02:03:53] Caller 25 (Paul):  
 Yes. First of all, have you heard of a movie called The Horn Blows at Midnight?
 
 [02:03:58] Unknown Speaker 28:  
 No.
 
-[02:03:59] Caller 25:  
+[02:03:59] Caller 25 (Paul):  
 It stars Jack Benny, and I do not have a copy of the film handy, but I believe it is rentable, as most films with Jack Benny would be. And I have right here in front of me the Leonard Maltin video guide.
 
 [02:04:12] Art Bell:  
 Yes.
 
-[02:04:13] Caller 25:  
+[02:04:13] Caller 25 (Paul):  
 And a little tiny description of the thing. It says enjoyable original comedy fantasy about an angel Jack Benny sent to destroy Earth with a blast from Gabriel's Horn.
 
 [02:04:24] Art Bell:  
 So now, have you personally heard this Gabriel Gabriel's Horn?
 
-[02:04:27] Caller 25:  
+[02:04:27] Caller 25 (Paul):  
 I saw the film so many years ago. I can't remember whether the horn actually blows at the end or not. But it's worth investigating.
 
 [02:04:34] Art Bell:  
 Well, it is one way or the other. I'm sure that this audience will come up with a good Gabriel's horn.
 
-[02:04:40] Caller 25:  
+[02:04:40] Caller 25 (Paul):  
 Yeah, I have two others.
 
 [02:04:41] Art Bell:  
 All right,
 
-[02:04:41] Caller 25:  
+[02:04:41] Caller 25 (Paul):  
 Two other suggestions. There is a very good, as I recall, horn sound.
 
 [02:04:46] Art Bell:  
 By the way, I've got to tell you, this is not easy. I our network has a sound library, and I stumped them. I called yesterday and said I need Gabriel's horn. They looked all day for it.
 
-[02:04:55] Caller 25:  
+[02:04:55] Caller 25 (Paul):  
 I think I could get you two. There, there, there. Two films that I recall have very good horn sounds by themselves, clear, ringing, exactly the kind of thing you're looking for. One of the films is Planet of the Apes. Really, the hunting sequences in Planet of the Apes, where the gorillas are hunting the human beings, they have these hunting horns that they blow, and it's a very chilling kind of sound.
 
 [02:05:16] Unknown Speaker 29:  
 That's
 
-[02:05:18] Caller 25:  
+[02:05:18] Caller 25 (Paul):  
 Worth investigating. Either Planet of the Apes or Beneath the Planet of the Apes. The people, they both may have it. Or
 
 [02:05:23] Art Bell:  
 I had to remember that. I remember the hunt, but
 
-[02:05:25] Caller 25:  
+[02:05:25] Caller 25 (Paul):  
 Yeah, doo doo doo doo. These kind of
 
 [02:05:28] Art Bell:  
 Yeah, but that's that's not Gabriel's Horn. I'm telling you, it's got a it's got a special sound to it.
 
-[02:05:33] Caller 25:  
+[02:05:33] Caller 25 (Paul):  
 Well, there's one other suggestion,
 
 [02:05:34] Art Bell:  
 And that is?
 
-[02:05:34] Caller 25:  
+[02:05:34] Caller 25 (Paul):  
 A film called The Lord of the Flies.
 
 [02:05:37] Art Bell:  
 Lord of the Flies.
 
-[02:05:38] Caller 25:  
+[02:05:38] Caller 25 (Paul):  
 Yeah, it's black and white. There's two versions. There was a remake. I don't know about the remake, but in the original version, which was made I think in the ' 60s, black and white, and I've got a copy of it somewhere. There is a sequence on this island where the story takes place, where these marooned school kids get a hold of this horn and they blow this thing as a signal, and that is exactly the sound I think they're looking for. It's actually in the movie produced by this conch, a shell that they blow into as a signal. But it's this clear, ringing tone, and I'll bet you this whoever the sound people were did not actually use a conch shell to produce that sound.
 
 [02:06:17] Art Bell:  
 All right. Well, I appreciate the suggestions, and I'll look into them. Yep. All right.
 
-[02:06:22] Caller 25:  
+[02:06:22] Caller 25 (Paul):  
 Very good.
 
 [02:06:22] Art Bell:  
@@ -2121,73 +2121,73 @@ Good luck.
 [02:14:53] Art Bell:  
 All right. Thank you. Yeah, I'm sure all dogs go to heaven. Dogs are so happy. East of the Rockies, you're on the air. Good morning.
 
-[02:15:03] Caller 29:  
+[02:15:03] Caller 29 (Jim):  
 Hey, how you doing? My name is Jim.
 
 [02:15:05] Art Bell:  
 Hi, Jim.
 
-[02:15:05] Caller 29:  
+[02:15:05] Caller 29 (Jim):  
 Hey, I was. I'm calling from Fort Campbell.
 
 [02:15:08] Art Bell:  
 Where?
 
-[02:15:09] Caller 29:  
+[02:15:09] Caller 29 (Jim):  
 In reference to the. Where are you? Fort Campbell.
 
 [02:15:11] Art Bell:  
 All right.
 
-[02:15:12] Caller 29:  
+[02:15:12] Caller 29 (Jim):  
 All right. And I'm calling in reference to the Yeti. The Yeti that was on TV a couple weeks, a couple days ago.
 
 [02:15:18] Art Bell:  
 Yes.
 
-[02:15:19] Caller 29:  
+[02:15:19] Caller 29 (Jim):  
 And I do have one discrepancy with it. I mean, I kind of believe in believing believe for a little bit, you know, until I'm proven, until they prove it wrong, you know. But when them hikers were walking up that trail, you can see clearly in the snow where their footprints coming up the mountain and stuff, and this Yeti was sitting right next to it. Yeah. However, you can't see where that Yeti came from, it looks like he just was like placed there right off the trail next to the hiker. So you know, that's why.
 
 [02:15:50] Art Bell:  
 Well, would you have believed more or less if you had seen the yeti suddenly appear?
 
-[02:15:56] Caller 29:  
+[02:15:56] Caller 29 (Jim):  
 Well, It depends. Like for me, from just being a viewer on TV, you know, I just kind of, you know, at first you just kind of laugh at it, you know, thinking maybe it's a little bit of a hoax. But I guess maybe in their shoes, if I was just out there in the woods and something, if I seen something like that, you know, I'd probably believe it. But but as far as on TV, and like I said, I saw no tracks. I just saw where that yeti was just sitting in that one spot. But there was no tracks where he went up or down the trail, and their their trail had came like within one foot of where the yeti was. How'd
 
 [02:16:37] Art Bell:  
 You like to hear that out in the woods?
 
-[02:16:39] Caller 29:  
+[02:16:39] Caller 29 (Jim):  
 Oh, I believe now.
 
 [02:16:41] Art Bell:  
 Me too. All right, sir. Thank you very much. West of the Rockies, you're on the air. Hello.
 
-[02:16:45] Caller 31:  
+[02:16:45] Caller 31 (Emory):  
 Yeah, Emory from Everett.
 
 [02:16:47] Art Bell:  
 Hello, Emory.
 
-[02:16:48] Caller 31:  
+[02:16:48] Caller 31 (Emory):  
 Yeah, I got a joke for you. It's real clean. I just wanted to share it with you.
 
 [02:16:53] Art Bell:  
 No jokes.
 
-[02:16:54] Caller 31:  
+[02:16:54] Caller 31 (Emory):  
 No jokes today.
 
 [02:16:55] Art Bell:  
 No jokes.
 
-[02:16:56] Caller 31:  
+[02:16:56] Caller 31 (Emory):  
 Okay.
 
 [02:16:56] Art Bell:  
 Every time I do it, it turns out poorly, Emory. I'm sorry.
 
-[02:17:00] Caller 31:  
+[02:17:00] Caller 31 (Emory):  
 No problem, partner.
 
 [02:17:01] Art Bell:  
@@ -2274,61 +2274,61 @@ Song.
 [02:21:44] Art Bell:  
 Hello, Mr. Bishop. Coming right up. Piece of piano work that goes down in the annals of all piano work, as far as I'm concerned. I know it's coming up. About now. Oh, that do something to your spine. Let's go lay down on the thing. Anyway, back to business. Talk radio it is on the first-time caller line. You're on the air. Hello.
 
-[02:22:34] Caller 32:  
+[02:22:34] Caller 32 (Jeff):  
 Hi, Art. Jeff calling from Ellensburg, Washington.
 
 [02:22:36] Art Bell:  
 Hi, Jeff.
 
-[02:22:38] Caller 32:  
+[02:22:38] Caller 32 (Jeff):  
 Good to talk to you, first-time caller. Been listening to you now for a little over a year, and I want to say I really, really do enjoy your show.
 
 [02:22:45] Art Bell:  
 Thank you. It is weird.
 
-[02:22:46] Caller 32:  
+[02:22:46] Caller 32 (Jeff):  
 Yeah, yeah, it's different.
 
 [02:22:49] Art Bell:  
 Different.
 
-[02:22:50] Caller 32:  
+[02:22:50] Caller 32 (Jeff):  
 Yeah, different. Different is good, though.
 
 [02:22:51] Art Bell:  
 That's what they say.
 
-[02:22:53] Caller 32:  
+[02:22:53] Caller 32 (Jeff):  
 A couple of things here, and I don't want to run it to ground, but everybody's talking about the quickening. I'm an ER nurse. Have been for about eight years now.
 
 [02:23:06] Art Bell:  
 You know why that is? It's because everybody feels
 
-[02:23:09] Caller 32:  
+[02:23:09] Caller 32 (Jeff):  
 It. Yeah, it's the truth.
 
 [02:23:09] Art Bell:  
 That's why.
 
-[02:23:11] Caller 32:  
+[02:23:11] Caller 32 (Jeff):  
 You know, and I don't know in The you know short eight years I've been in the ER you know you see these things firsthand and you see the apathy and the lack of inhibitions of people and it's getting worse.
 
 [02:23:28] Art Bell:  
 I know.
 
-[02:23:29] Caller 32:  
+[02:23:29] Caller 32 (Jeff):  
 It's a sad and scary thing.
 
 [02:23:33] Art Bell:  
 Well, I'm not sure where it's all headed, but I guess a lot of us are going to find out.
 
-[02:23:37] Caller 32:  
+[02:23:37] Caller 32 (Jeff):  
 Yeah, I hope I'm around to see it, see the end of the story.
 
 [02:23:42] Art Bell:  
 The rest of the story. That's right. All right, thank you very much. All right,
 
-[02:23:45] Caller 32:  
+[02:23:45] Caller 32 (Jeff):  
 Thanks.
 
 [02:23:46] Art Bell:  
@@ -2811,73 +2811,73 @@ Okay, well I'll look into it on myself and have a good morning.
 [02:36:25] Art Bell:  
 All right, take care. I should remember, but so many things occurred in the 40s. Allegedly, first time caller line, you're on the air. No wild card line, you're on the air. Hi.
 
-[02:36:37] Caller 38:  
+[02:36:37] Caller 38 (Scott):  
 Hello.
 
 [02:36:38] Art Bell:  
 Hello.
 
-[02:36:39] Caller 38:  
+[02:36:39] Caller 38 (Scott):  
 Hi, Art.
 
 [02:36:39] Art Bell:  
 Hi, sir.
 
-[02:36:40] Caller 38:  
+[02:36:40] Caller 38 (Scott):  
 This is Scott in Oregon.
 
 [02:36:41] Art Bell:  
 Yes, Scott.
 
-[02:36:42] Caller 38:  
+[02:36:42] Caller 38 (Scott):  
 I got the radio off. That's
 
 [02:36:43] Art Bell:  
 Good.
 
-[02:36:45] Caller 38:  
+[02:36:45] Caller 38 (Scott):  
 You know the quickening you talk about and everything. I used to have when I was a little younger, and I wanted to rile people up. I had two questions that I always asked them older people.
 
 [02:36:55] Art Bell:  
 What were those, Scott?
 
-[02:36:56] Caller 38:  
+[02:36:56] Caller 38 (Scott):  
 Number one was to give me one reason why marijuana was illegal, and the other was to give me one reason for religion other than fear.
 
 [02:37:06] Art Bell:  
 Well, there would be lots of good answers to both.
 
-[02:37:10] Caller 38:  
+[02:37:10] Caller 38 (Scott):  
 You think so?
 
 [02:37:12] Art Bell:  
 I'd be glad to give you some.
 
-[02:37:13] Caller 38:  
+[02:37:13] Caller 38 (Scott):  
 Sure.
 
 [02:37:14] Art Bell:  
 Because with respect to the first, people will abuse it and hurt themselves. With respect to the second, faith, comfort, all of the things that you probably don't have, or you wouldn't ask a question like that.
 
-[02:37:31] Caller 38:  
+[02:37:31] Caller 38 (Scott):  
 Faith and comfort. I mean,
 
 [02:37:33] Art Bell:  
 Sure. I mean, that's why people have religion, faith. They it is a leap of faith to have religion. It comforts people. It helps people.
 
-[02:37:43] Caller 38:  
+[02:37:43] Caller 38 (Scott):  
 Why would people be uncomfortable in the first place?
 
 [02:37:45] Art Bell:  
 Fear is not the only reason to have religion.
 
-[02:37:50] Caller 38:  
+[02:37:50] Caller 38 (Scott):  
 Well, I mean, I think just this quickening and all these things that are definitely happening. I think that you can almost always look and see that fear is at the base of it. Because if you have an open mind to this universe that we're in, we all wherever you're at, you're always at the center of the universe. Being if if the periphery of the universe. if if you look in any direction,
 
 [02:38:17] Art Bell:  
 That guy that killed all the people down in Australia, was he centered at the center of the universe?
 
-[02:38:24] Caller 38:  
+[02:38:24] Caller 38 (Scott):  
 Oh, I'm sure he was, but I'm sure he was driven by fear.
 
 [02:38:27] Art Bell:  

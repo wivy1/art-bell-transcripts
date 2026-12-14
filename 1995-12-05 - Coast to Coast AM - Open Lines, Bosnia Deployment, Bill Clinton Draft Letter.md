@@ -129,79 +129,79 @@ Children are resilient, that's for sure.
 [00:31:42] Art Bell:  
 All right, thank you. They are not that resilient. Children, with regard to life and death, are very much like the rest of us. Dead is dead, and baby, at three and a quarter hours, you're really dead. I mean, you're not. That's not even close. That is reanimation. That is a miracle. And I don't. I I can't conceive that you could come up with any word that would describe anything else for what has occurred in Kalamazoo. Remarkable. Wildcard line, you're on the air. Hello.
 
-[00:32:24] Caller 4:  
+[00:32:24] Caller 4 (Alan):  
 Hey, Art. This is Alan calling from Chico.
 
 [00:32:26] Art Bell:  
 Hello, Alan.
 
-[00:32:27] Caller 4:  
+[00:32:27] Caller 4 (Alan):  
 How you doing tonight?
 
 [00:32:27] Art Bell:  
 Fine.
 
-[00:32:28] Caller 4:  
+[00:32:28] Caller 4 (Alan):  
 Yeah, I just called. I'm sitting here thinking about this baby you guys are talking about.
 
 [00:32:32] Art Bell:  
 Yes.
 
-[00:32:33] Caller 4:  
+[00:32:33] Caller 4 (Alan):  
 I haven't seen the report on CNN. I've only heard what you've told about it.
 
 [00:32:36] Art Bell:  
 It's been running. It ran at the nine o'clock main CNN newscast.
 
-[00:32:41] Caller 4:  
+[00:32:41] Caller 4 (Alan):  
 Yeah. Is is this a kind of a work of God here? Do you think?
 
 [00:32:51] Art Bell:  
 I don't. I don't have that answer. I'm sorry.
 
-[00:32:54] Caller 4:  
+[00:32:54] Caller 4 (Alan):  
 What do you believe? What do you believe, Art?
 
 [00:33:02] Art Bell:  
 I believe in God.
 
-[00:33:04] Caller 4:  
+[00:33:04] Caller 4 (Alan):  
 But do
 
 [00:33:05] Art Bell:  
 You believe this? Do I believe this is a work of God? I have no other answer.
 
-[00:33:14] Caller 4:  
+[00:33:14] Caller 4 (Alan):  
 I, I, I think.
 
 [00:33:15] Art Bell:  
 What do you believe, sir?
 
-[00:33:16] Caller 4:  
+[00:33:16] Caller 4 (Alan):  
 I believe that if you put your mind to something,
 
 [00:33:20] Art Bell:  
 Y'all,
 
-[00:33:21] Caller 4:  
+[00:33:21] Caller 4 (Alan):  
 And if you believe in something hard enough, be it religion, be it your lucky coin,
 
 [00:33:26] Unknown Speaker 5:  
 Huh,
 
-[00:33:27] Caller 4:  
+[00:33:27] Caller 4 (Alan):  
 I believe anything's possible.
 
 [00:33:28] Art Bell:  
 All right. Well, then you're you're going to be in lots of trouble. I mean, to suggest that believing in anything strongly enough, God or your lucky coin, they would be at opposite corners, no doubt.
 
-[00:33:42] Caller 4:  
+[00:33:42] Caller 4 (Alan):  
 No, no,
 
 [00:33:43] Art Bell:  
 It's going to get you in a lot of trouble. yeah.
 
-[00:33:45] Caller 4:  
+[00:33:45] Caller 4 (Alan):  
 Yeah.
 
 [00:33:45] Art Bell:  
@@ -543,25 +543,25 @@ Yeah, I heard the letter. Yeah, yeah. I mean, the guy just-I read the book about
 [00:52:42] Art Bell:  
 Yep, James Carville. I'm glad you brought his name up. Thank you. Did anybody happen to see Meet the Press two weeks ago Sunday? It featured James Carville and Mary Matalin. She is the Republican strategist. He is the Bill Clinton strategist. They are married, and they sat there and they they both responded with due deference to the other, but you could see Carville cringing, you know, at what Matalin would say. You've got to kind of wonder what kind of home life they have, whether they discuss politics at home. I mean, these are two absolutely rabid ideological beings who somehow found love through it all. You know, but there's got to come a time. I mean, there are so many radical differences between the two that you could almost imagine dishes flying, chandeliers crashing. I mean, the home life. I I wonder if they pull it off at home. They didn't really ask them about it. They should have, because it's what I was sitting there wondering as they were trying to answer these questions. Matalin cringing. Anyway, it was entertaining. Wildcard line, you're on the air. Hello.
 
-[00:54:05] Caller 10:  
+[00:54:05] Caller 10 (Bob):  
 Hello, Art.
 
 [00:54:06] Art Bell:  
 Hello.
 
-[00:54:07] Caller 10:  
+[00:54:07] Caller 10 (Bob):  
 This is Bob in Wichita.
 
 [00:54:08] Art Bell:  
 Hello, Bob.
 
-[00:54:09] Caller 10:  
+[00:54:09] Caller 10 (Bob):  
 How's
 
 [00:54:11] Art Bell:  
 Everything in Kansas?
 
-[00:54:13] Caller 10:  
+[00:54:13] Caller 10 (Bob):  
 It's warm here.
 
 I mean, lit my pilot light on the furnace yet?
@@ -569,109 +569,109 @@ I mean, lit my pilot light on the furnace yet?
 [00:54:19] Art Bell:  
 Really?
 
-[00:54:19] Caller 10:  
+[00:54:19] Caller 10 (Bob):  
 Yeah.
 
 [00:54:20] Art Bell:  
 Well, we haven't had to really do too much of that here either, Casey. Yeah,
 
-[00:54:24] Caller 10:  
+[00:54:24] Caller 10 (Bob):  
 I can imagine.
 
 [00:54:25] Art Bell:  
 Anyway, what's up?
 
-[00:54:26] Caller 10:  
+[00:54:26] Caller 10 (Bob):  
 Well, I was against the Vietnam War. I was not mad at servicemen. That's ridiculous. And I don't like the idea of sending the troops to Bosnia either. And I hope that makes me consistent. I don't know. Do you think so?
 
 [00:54:45] Art Bell:  
 Well, I wouldn't judge your view. I mean, you can have whatever view you want, I guess. Well,
 
-[00:54:52] Caller 10:  
+[00:54:52] Caller 10 (Bob):  
 Yeah.
 
 [00:54:52] Art Bell:  
 I would say that probably makes you fairly consistent. I really thought that we did have business resisting North Vietnam from consolidating their communist hold on the whole country. I thought the West had business, national security interest type business, doing that, or at least there was a good argument for it. There is far less argument for putting men and women in harm's way in Bosnia. Far less, and that's why I read the letter from the president.
 
-[00:55:23] Caller 10:  
+[00:55:23] Caller 10 (Bob):  
 I I enjoyed listening to it.
 
 [00:55:26] Art Bell:  
 Yes. Well, it gives you insight into a man who is now doing what, ordering people to do what he refused to do himself.
 
-[00:55:38] Caller 10:  
+[00:55:38] Caller 10 (Bob):  
 Yeah.
 
 [00:55:39] Art Bell:  
 Yeah.
 
-[00:55:39] Caller 10:  
+[00:55:39] Caller 10 (Bob):  
 May I bring up a new subject?
 
 [00:55:42] Art Bell:  
 Okay.
 
-[00:55:44] Caller 10:  
+[00:55:44] Caller 10 (Bob):  
 When in a thousand years, if we launch rockets to the east,
 
 [00:55:52] Art Bell:  
 To where?
 
-[00:55:53] Caller 10:  
+[00:55:53] Caller 10 (Bob):  
 Pardon me.
 
 [00:55:54] Art Bell:  
 If we launch rockets where?
 
-[00:55:55] Caller 10:  
+[00:55:55] Caller 10 (Bob):  
 Eastward.
 
 [00:55:56] Art Bell:  
 Eastward.
 
-[00:55:57] Caller 10:  
+[00:55:57] Caller 10 (Bob):  
 In order to gain the thousand miles an hour that we start with, you know.
 
 [00:56:01] Art Bell:  
 What?
 
-[00:56:01] Caller 10:  
+[00:56:01] Caller 10 (Bob):  
 Well, the Earth travels at a thousand miles at the surface.
 
 [00:56:05] Art Bell:  
 Oh, I see. Yeah.
 
-[00:56:06] Caller 10:  
+[00:56:06] Caller 10 (Bob):  
 Yeah. Right. So we gain that thousand miles.
 
 [00:56:08] Art Bell:  
 Yeah.
 
-[00:56:08] Caller 10:  
+[00:56:08] Caller 10 (Bob):  
 But
 
 [00:56:09] Art Bell:  
 In
 
-[00:56:09] Caller 10:  
+[00:56:09] Caller 10 (Bob):  
 Putting in those, in putting up those, the rockets.
 
 [00:56:12] Art Bell:  
 Yeah.
 
-[00:56:12] Caller 10:  
+[00:56:12] Caller 10 (Bob):  
 It it has an equal and opposite reaction, which would well
 
 [00:56:16] Art Bell:  
 Escape velocity is somewhere around seventeen, eighteen thousand miles an hour, sir.
 
-[00:56:21] Caller 10:  
+[00:56:21] Caller 10 (Bob):  
 Well, yeah, but I'm talking about you get down to fine points. Even micro forces add up.
 
 [00:56:28] Art Bell:  
 I have no idea what you're talking about. Well, I
 
-[00:56:31] Caller 10:  
+[00:56:31] Caller 10 (Bob):  
 Wanted to tell you when after a thousand years, all the accumulated forces of the rocket launchings would make the Earth slow. Oh, we don't know by a millisecond or what.
 
 [00:56:44] Art Bell:  
@@ -839,124 +839,124 @@ Well,
 [01:05:08] Art Bell:  
 And then this, Hi Art, I have noticed a strange tone in your voice whenever you are addressing anyone named Steve these days, is it possible you will never be able to react normally to another Steve again? By the way, there must be something to the whole secret Steve phenomenon. I have so many friends named Steve that my other friends want me to create Steve flashcards just so they'll know which one I'm talking about in conversation. What does that say about me? Well, sir, my mama used to say, " Birds of a feather." Now I'm not sure that that relates directly to the Steve thing or not, but I'm afraid you're going to have to give it some thought yourself. It's your moral problem, not mine. You associate with Steves-that's your business. First-time caller line, you're on the air. Hello.
 
-[01:06:12] Caller 12:  
+[01:06:12] Caller 12 (Martha):  
 Hello there. Is this you, Art?
 
 [01:06:14] Art Bell:  
 No.
 
-[01:06:15] Caller 12:  
+[01:06:15] Caller 12 (Martha):  
 Please.
 
 [01:06:16] Art Bell:  
 Okay, then it is.
 
-[01:06:17] Caller 12:  
+[01:06:17] Caller 12 (Martha):  
 You've done. You've done
 
 [01:06:20] Art Bell:  
 So different. Oh no.
 
-[01:06:21] Caller 12:  
+[01:06:21] Caller 12 (Martha):  
 Yes.
 
 [01:06:22] Art Bell:  
 And no one's ever told me that.
 
-[01:06:24] Caller 12:  
+[01:06:24] Caller 12 (Martha):  
 Oh my! I'm not going to ask you how you are because you sound handsome and healthy.
 
 [01:06:30] Art Bell:  
 I'm handsome.
 
-[01:06:32] Caller 12:  
+[01:06:32] Caller 12 (Martha):  
 Handsome
 
 [01:06:32] Art Bell:  
 And
 
-[01:06:32] Caller 12:  
+[01:06:32] Caller 12 (Martha):  
 Healthy.
 
 [01:06:33] Art Bell:  
 Yeah, I guess I'm healthy.
 
-[01:06:34] Caller 12:  
+[01:06:34] Caller 12 (Martha):  
 So I just, I'm, I'm so upset over this Bosnian situation. I'm an 80-year-old woman. My name is Martha. I'm coming from Bend, Oregon.
 
 [01:06:46] Art Bell:  
 Oh yes, Martha.
 
-[01:06:47] Caller 12:  
+[01:06:47] Caller 12 (Martha):  
 And I'm so upset over it because I know I have two brothers that fought over there with the Partisans during the World War
 
-[01:06:57] Caller 12:  
+[01:06:57] Caller 12 (Martha):  
 II.
 
-[01:06:58] Caller 12:  
+[01:06:58] Caller 12 (Martha):  
 I lost track of them for fifty-two years because my mother and dad got a divorce. He took the boys back to Serbia, so the Red Cross helped me find them after the war. I went back in 1977, and I listened to Tito talk in the town square at Belgrade.
 
 [01:07:16] Art Bell:  
 Wow!
 
-[01:07:17] Caller 12:  
+[01:07:17] Caller 12 (Martha):  
 And he said that he wanted the country to remain together because he said he wanted to follow the course of their wonderful friends, the United States.
 
 [01:07:29] Art Bell:  
 Well, you know, Martha, I've been trying to figure out exactly what our presence there is going to accomplish. You know, the president says that it will be one nation, but we are going over there and, in effect, helping to divide it. The Serbs that live, for example, in Sarajevo are not going to be able to remain in Sarajevo. So we are going over there and actually helping to ethnically divide the country, even though we're claiming it's one country. I don't know how it ever can be. I mean, it's mission impossible, Martha. And when we leave, the fighting will resume. And if we have not armed the Bosnians, the slaughter then will also resume.
 
-[01:08:13] Caller 12:  
+[01:08:13] Caller 12 (Martha):  
 Well, what people don't understand is, I research this carefully because I have relatives in Croatia and some in Serbia.
 
 [01:08:23] Art Bell:  
 Well, then, then, then you know what I'm saying is true, Martha. Thank you. It's just, you know, it's been going on forever, and our one year there, if you believe that, certainly is not going to change what is, without a doubt, a generational hatred that will span many, many generations. You listen to some of the interviews the networks are doing over there with the people who live there. You listen to that, and then you tell me that what we're doing is going to make some sort of difference. We better arm the Bosnians. First-time caller line, you're on the air.
 
-[01:09:05] Caller 13:  
+[01:09:05] Caller 13 (Leslie):  
 Hi, Art. This is Leslie from Reno.
 
 [01:09:07] Art Bell:  
 Hello, Leslie.
 
-[01:09:08] Caller 13:  
+[01:09:08] Caller 13 (Leslie):  
 Hi. I was reading in the paper today, and there was another thing about. There was a baby that was born that was not breathing for about twenty minutes.
 
 [01:09:17] Art Bell:  
 Right.
 
-[01:09:18] Caller 13:  
+[01:09:18] Caller 13 (Leslie):  
 And all the doctors and technicians said they were that said the baby was dead.
 
 [01:09:22] Art Bell:  
 Okay.
 
-[01:09:23] Caller 13:  
+[01:09:23] Caller 13 (Leslie):  
 And so I just wanted to add this to the other thing. It's not quite as dramatic. Twenty
 
 [01:09:27] Art Bell:  
 Minutes, three and a half hours. Yeah, twenty minutes. That's one thing, but three and a quarter hours.
 
-[01:09:32] Caller 13:  
+[01:09:32] Caller 13 (Leslie):  
 Mm-hmm.
 
 [01:09:32] Art Bell:  
 That's really thoroughly, completely, utterly dead. Oh, it is. And that is a reanimation of a body.
 
-[01:09:41] Caller 13:  
+[01:09:41] Caller 13 (Leslie):  
 Mm-hmm.
 
 [01:09:41] Art Bell:  
 Now. Now, I
 
-[01:09:45] Caller 13:  
+[01:09:45] Caller 13 (Leslie):  
 They were-you know-her muscle tone was limp. She was blue. Yeah. The reflexes didn't respond, and they checked her, you know, at one, five, and ten minutes, and at twenty minutes she started moving, and all the doctors said it was a miracle.
 
-[01:09:58] Caller 13:  
+[01:09:58] Caller 13 (Leslie):  
 They had no explanation for it at all.
 
 [01:10:00] Art Bell:  
 Well, I've never seen a story like the one I saw tonight. What word, other than miracle, which has religious connotations? What word could you use?
 
-[01:10:10] Caller 13:  
+[01:10:10] Caller 13 (Leslie):  
 Oh, it's amazing.
 
 [01:10:12] Art Bell:  
@@ -1301,61 +1301,61 @@ We peace keep to the north and to the south, but we got jihad to the south.
 [01:37:37] Art Bell:  
 All right. Well, jihad, sir. Thank you for the call. Jihad. Now he's talking about the Islamic fundamentalism there, and the jihad is a religious war. And so I'm not exactly sure where you were going with that. There are people who hate our guts. There is simply no question about that. I'm not precisely sure where you were going with that. It began to seem a little drifty to me. There is, and has been, a jihad against us forever. I mean, they don't like us. The Islamic world does not like the West, and ultimately, there is going to be a clash. It's not a matter of if; it's a matter of when. East of the Rockies, you're on the air.
 
-[01:38:28] Caller 20:  
+[01:38:28] Caller 20 (Jake):  
 Hi, Art. Hello. Jake in Columbia, Missouri.
 
 [01:38:31] Art Bell:  
 Hi, Jake.
 
-[01:38:32] Caller 20:  
+[01:38:32] Caller 20 (Jake):  
 Hi. It's really a miracle what happened with the baby up there, isn't it?
 
 [01:38:36] Art Bell:  
 I can't find another word for it. It'd
 
-[01:38:39] Caller 20:  
+[01:38:39] Caller 20 (Jake):  
 Be nice to know if he or she lived to make a full recovery after that.
 
 [01:38:48] Art Bell:  
 Now, if there is no brain damage, I mean, if there is no brain damage, then it is utterly and so completely inexplicable. Unbelievable! Yeah, yeah, it just-it can't be-and really-and I think that it's so inexplicable right now that people are having a hard time reacting to it. They're going, " Whoa!"
 
-[01:39:13] Caller 20:  
+[01:39:13] Caller 20 (Jake):  
 I don't know. I don't know what to think.
 
 [01:39:15] Art Bell:  
 Exactly, and I think that's exactly the way most people feel. And I've been chewing over-you know-I had more of a a chance to chew it over. The story ran at nine o'clock last night, and the more I thought about it, the more I thought, " Wow!"
 
-[01:39:31] Caller 20:  
+[01:39:31] Caller 20 (Jake):  
 I didn't get to see it. I would have liked to have seen it.
 
 [01:39:33] Art Bell:  
 Well, I bet CNN is still running it.
 
-[01:39:36] Caller 20:  
+[01:39:36] Caller 20 (Jake):  
 Oh, they'll probably play it all day tomorrow. All right, thank you, thank you very much. I had one other thing to say. I appreciate you telling exactly where to find these? Oh, your your bulletin board. Yeah, yes. Pictures. Yes, I downloaded a skull off of that one time. Oh, Max, Max. That's no, I didn't get Max. It was some archaeological find.
 
 [01:40:00] Art Bell:  
 Oh, you got to get. And I wasted about
 
-[01:40:02] Caller 20:  
+[01:40:02] Caller 20 (Jake):  
 Ten minutes downloading that.
 
 [01:40:03] Art Bell:  
 You got to see Max.
 
-[01:40:05] Caller 20:  
+[01:40:05] Caller 20 (Jake):  
 Yeah, yeah. What what's the name of that?
 
 [01:40:07] Art Bell:  
 Max the crystal skull. It's Max dot gif. I think.
 
-[01:40:10] Caller 20:  
+[01:40:10] Caller 20 (Jake):  
 Okay.
 
 [01:40:11] Art Bell:  
 I think. Okay.
 
-[01:40:12] Caller 20:  
+[01:40:12] Caller 20 (Jake):  
 Have a good night, Art.
 
 [01:40:13] Art Bell:  
@@ -2237,25 +2237,25 @@ I guess it's all in how you view things. But I wanted to put this idea forward t
 [02:14:19] Art Bell:  
 See. Okay, well, you believe me, you'll get a reaction from the audience. Government death clinics. What do you folks think? Good idea, bad idea? Report here. Fill out the form. Put Social Security number. Let's have your fingerprint. Into the chamber, you go. Crushed like a puppy. Yeah, great. Government death chambers. Sure, why not? Not me. I'm going to stick around for. You know, I realize there are a lot of negative things going on, but to me, it is like a great story. I mean, it's better than the O.J. trial. On a daily basis, things like the miracle in Kalamazoo, things like that, on a day-to-day basis. How can you not want to see what's coming next? Besides, think of all the forms you'd have to fill out. East of the Rockies, you're on the air.
 
-[02:15:23] Caller 31:  
+[02:15:23] Caller 31 (Dave):  
 Hi, Art. This is Dave in Illinois.
 
 [02:15:25] Art Bell:  
 Hello, Dave.
 
-[02:15:26] Caller 31:  
+[02:15:26] Caller 31 (Dave):  
 Hi. I was wondering if you had a chance to check on the bombs in Roswell that I called you about last night.
 
 [02:15:32] Art Bell:  
 No, I haven't. Bombs in Roswell? No, I've not heard anything about it.
 
-[02:15:37] Caller 31:  
+[02:15:37] Caller 31 (Dave):  
 I looked in the papers again today, and nothing.
 
 [02:15:40] Art Bell:  
 Yep, that's what I came up with, Dave. Huh? So I guess it's a bomb.
 
-[02:15:45] Caller 31:  
+[02:15:45] Caller 31 (Dave):  
 I guess.
 
 [02:15:48] Unknown Speaker 52:  
@@ -2264,19 +2264,19 @@ Sorry,
 [02:15:48] Art Bell:  
 Dave. I wish I could help you out.
 
-[02:15:50] Caller 31:  
+[02:15:50] Caller 31 (Dave):  
 Yeah, I wish you could too. And on that baby thing.
 
 [02:15:53] Art Bell:  
 Yes.
 
-[02:15:54] Caller 31:  
+[02:15:54] Caller 31 (Dave):  
 Wow, that's about all you can say.
 
 [02:15:58] Art Bell:  
 It makes you reflective, doesn't it?
 
-[02:16:01] Caller 31:  
+[02:16:01] Caller 31 (Dave):  
 Yes, it does.
 
 [02:16:03] Art Bell:  
@@ -2543,49 +2543,49 @@ Thank you.
 [02:24:45] Art Bell:  
 Launching all those rockets eastward. And east of the Rockies, you're on the air. Hello.
 
-[02:24:55] Caller 34:  
+[02:24:55] Caller 34 (Mike):  
 Hi there. This is Mike from Peoria.
 
 [02:24:57] Art Bell:  
 Hello, Mike.
 
-[02:24:58] Caller 34:  
+[02:24:58] Caller 34 (Mike):  
 Well, I to to put things on a little happier note here. I I really did have to grit my teeth for a minute there about the guy with the government death things, death and everything. But
 
 [02:25:10] Art Bell:  
 The the Cavorkian chamber, memorial chambers.
 
-[02:25:16] Caller 34:  
+[02:25:16] Caller 34 (Mike):  
 Yeah, I had to kind of grit my teeth on that. I think I think there's a lot of people in the world that got it a lot worse than us.
 
 [02:25:24] Art Bell:  
 You know, you got to ask yourself though, if they had such government sponsored Institutions of death. How many people do you think would walk through the door?
 
-[02:25:35] Caller 34:  
+[02:25:35] Caller 34 (Mike):  
 Boy, I tell you what, things are turned so far upside down these days. I it wouldn't surprise me if they had it on CNN and they said, " Well, all the death camps started up today, and there people are lining up in droves." It wouldn't shock me a bit. I tell you something. What I really want to talk to you about.
 
 [02:25:52] Art Bell:  
 He's really right about this. I believe there would be lines. I mean, it'd be it'd be more impressive than the opening of a movie. I bet you. What
 
-[02:26:01] Caller 34:  
+[02:26:01] Caller 34 (Mike):  
 I really called you about is you got to talking about the Pointer Sisters a while ago.
 
 [02:26:05] Art Bell:  
 Oh, I love the Pointer Sisters.
 
-[02:26:06] Caller 34:  
+[02:26:06] Caller 34 (Mike):  
 And I know somebody else that you love a lot. And you happened to ask a question within I think it was within the last week, and you said, " Boy, you know what? I'd really love to have
 
 [02:26:15] Art Bell:  
 A photograph of Maria Muldaur.
 
-[02:26:16] Caller 34:  
+[02:26:16] Caller 34 (Mike):  
 Yes, and if you haven't went out and picked, they reissued her first album, which is the one that has Midnight at the Oasis.
 
 [02:26:24] Art Bell:  
 Sir, could I ask you to hold through the break? You willing to do that?
 
-[02:26:27] Caller 34:  
+[02:26:27] Caller 34 (Mike):  
 Sure.
 
 [02:26:28] Art Bell:  
@@ -2633,55 +2633,55 @@ Happy birthday to you. Happy birthday to you. Happy fiftieth birthday to you, Ar
 [02:29:08] Art Bell:  
 So you ask? I mean, yeah, I want a photograph of her. Hi there! You're back on the air again.
 
-[02:29:17] Caller 34:  
+[02:29:17] Caller 34 (Mike):  
 Yeah, I was just going to say I I just picked up the they just reissued that first album on CD and I went out and got it and there is just a incredibly gorgeous picture of her in the in the sleeve that goes in the CD jacket.
 
 [02:29:32] Art Bell:  
 Okey dokey.
 
-[02:29:34] Caller 34:  
+[02:29:34] Caller 34 (Mike):  
 And and it's really a great CD. I mean for you know even that many years ago. I mean you've got Doctor John playing keyboards for.
 
 [02:29:42] Art Bell:  
 Oh, listen, this woman's into the blues now. She and
 
-[02:29:45] Caller 34:  
+[02:29:45] Caller 34 (Mike):  
 And Jim Keltner who used to do work with Eric Clapton and John Lennon.
 
 [02:29:49] Art Bell:  
 Yep.
 
-[02:29:50] Caller 34:  
+[02:29:50] Caller 34 (Mike):  
 And Ry Cooder playing guitars. I mean these are these are no small time.
 
 [02:29:53] Art Bell:  
 Oh, I hear you. And did you hear that Happy Birthday? Do you know what that reminded me of?
 
-[02:29:57] Caller 34:  
+[02:29:57] Caller 34 (Mike):  
 What's that?
 
 [02:29:58] Art Bell:  
 That reminded me of when Marilyn sang " Happy Birthday to John."
 
-[02:30:01] Caller 34:  
+[02:30:01] Caller 34 (Mike):  
 Yeah, I
 
 [02:30:02] Art Bell:  
 Mean, I mean, you listen to the timbre of the voice, and it's all right there.
 
-[02:30:07] Caller 34:  
+[02:30:07] Caller 34 (Mike):  
 Well, I was very fortunate being a musician for most of my life. I got to meet her once.
 
 [02:30:12] Art Bell:  
 Really?
 
-[02:30:12] Caller 34:  
+[02:30:12] Caller 34 (Mike):  
 And and it was she was one of those type of people that I don't know. It was very you just wanted to be in the room with her. Oh. And it was only for about maybe ten minutes or so because I happened to be at a party that that some managers were throwing. There
 
 [02:30:31] Art Bell:  
 Are certain things you remember all your life. I I once got to kiss Olivia Newton-John.
 
-[02:30:36] Caller 34:  
+[02:30:36] Caller 34 (Mike):  
 No kidding.
 
 [02:30:37] Art Bell:  
@@ -2690,25 +2690,25 @@ Oh yeah.
 [02:30:38] Unknown Speaker 77:  
 Well,
 
-[02:30:38] Caller 34:  
+[02:30:38] Caller 34 (Mike):  
 Hey, a lot of people might joke about that, but you know,
 
 [02:30:42] Art Bell:  
 I know they would. But at the time, she was in her serious prime. The eyes were about the deepest blue you've ever seen. Her face was absolutely vibrant, and you know, if you if you can remember back to the days of oh God, what was the name of that movie she did? Well, there
 
-[02:31:03] Caller 34:  
+[02:31:03] Caller 34 (Mike):  
 Were several.
 
 [02:31:04] Art Bell:  
 The musical.
 
-[02:31:05] Caller 34:  
+[02:31:05] Caller 34 (Mike):  
 Well, Grease.
 
 [02:31:06] Art Bell:  
 Grease, thank you, Grease. If you can remember back to the days of Grease, I went to a press party for her, and I got to kiss her. It was so neat. You know, since we're reminiscing about things we've done, listen, sir. Thank you very, very much for your call, and I will pick up that CD.
 
-[02:31:27] Caller 34:  
+[02:31:27] Caller 34 (Mike):  
 Oh, I'm telling you what, if you thought Olivia's eyes were something, wait till you see Marie's. They'll just melt you right down.
 
 [02:31:34] Art Bell:  
@@ -3047,25 +3047,25 @@ All right. Good night, Art.
 [02:48:03] Art Bell:  
 You take care. And to our first-time caller line, without a lot of time, you're on the air.
 
-[02:48:09] Caller 38:  
+[02:48:09] Caller 38 (Bill):  
 Good morning, Art. This is Bill in Portland.
 
 [02:48:11] Art Bell:  
 Hi, Bill. We don't have a lot of time.
 
-[02:48:13] Caller 38:  
+[02:48:13] Caller 38 (Bill):  
 I sent you the facts about the the baby in Kalamazoo.
 
 [02:48:18] Art Bell:  
 Oh yes.
 
-[02:48:18] Caller 38:  
+[02:48:18] Caller 38 (Bill):  
 Possibly having the Ben gene and being an immortal.
 
 [02:48:22] Art Bell:  
 Ah, several people said that baby might be an immortal, and it might. It might. I think it is. I think it's the neatest story that I've heard all year long. Listen, the show is over. There's only time for you to have the great honor of the night.
 
-[02:48:38] Caller 38:  
+[02:48:38] Caller 38 (Bill):  
 Well, thank you very much. And America, good night, America.
 
 [02:48:44] Art Bell:  
