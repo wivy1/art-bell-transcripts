@@ -1493,7 +1493,7 @@ I would like to talk to Mr. O'Dean about security clearances, okay. It seems lik
 That's correct, yes.
 
 [01:20:31] Caller 1:  
-And what I would like to ask, Miss Harding, why when there's, would you agree that there's literally thousands of people have top secret clearances, Mr. Dean?
+And what I would like to ask, Mr. Dean, why when there's, would you agree that there's literally thousands of people have top secret clearances, Mr. Dean?
 
 [01:20:50] Robert O. Dean:  
 Yes.
