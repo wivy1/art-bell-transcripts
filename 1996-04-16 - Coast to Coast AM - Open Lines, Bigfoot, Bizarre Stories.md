@@ -1459,7 +1459,7 @@ The way he, you know, described everything, and just, you know what weapons you 
 Yeah, I know it hit me that way too.
 
 [01:24:13] Caller 21 (Sky):  
-There's something else that also, you know, I don't know if you can allow the time for this. I've tried to get through before with your Halloween show or Truth or Trash, but a related story is I don't know if you've ever heard of the Falk Monster or the Honey Island Swamp Monster down in this area.
+There's something else that also, you know, I don't know if you can allow the time for this. I've tried to get through before with your Halloween show or Truth or Trash, but a related story is I don't know if you've ever heard of the Fouke Monster or the Honey Island Swamp Monster down in this area.
 
 [01:24:30] Art Bell:  
 No, I haven't. I'll tell you what, though. I will put you on hold. All right. Okay. And you're going to have to sit for a while. Just relax. Let me do a little work here, and we'll get to those stories.
