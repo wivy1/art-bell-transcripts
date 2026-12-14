@@ -2971,73 +2971,73 @@ You take care, my friend.
 [02:02:07] Art Bell:  
 Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it. All right. Since I tell you folks everything, and I try to, I'm going to tell you something now because there's about to be a change on the air. Since before I went on the air this evening, my wife has been having a severe asthma attack, and it is particularly severe right now. So I'm sorry, but at this point, I'm going to bail out, folks, and I'm going to go help her. She's having a difficult time breathing. So, if you're listening up there at the network, on my mark, please roll the tape. That's it, folks. Mark. See you tomorrow. No, Richard Nixon.
 
-[02:03:25] Unknown Speaker 20:  
+[02:03:25] Charlie:  
 No, no. What I'm saying is that on a morality level, the American people have decided that Bill Clinton is no angel, but he's no Richard Nixon. He's probably someplace in between, which is correct. Which is absolutely correct.
 
 [02:03:37] Art Bell:  
 That's about right.
 
-[02:03:38] Unknown Speaker 20:  
+[02:03:38] Charlie:  
 And they've decided that that, although it's not maybe perfect on the morality scale,
 
 [02:03:42] Art Bell:  
 He's in between Richard Nixon and an angel, and that there's a lot of territory in there.
 
-[02:03:45] Unknown Speaker 20:  
+[02:03:45] Charlie:  
 Exactly, and Bill Clinton is acceptable on a morality scale. And then has he done the job? The answer to that is yes.
 
 [02:03:52] Art Bell:  
 Let's examine this. If Richard Nixon was a zero, okay, and an angel is a ten, where would you say Bill Clinton would be?
 
-[02:04:03] Unknown Speaker 20:  
+[02:04:03] Charlie:  
 I would put I would put Bill Clinton more toward the the you know toward the lack of morality scale. But let me let me say this real fast.
 
 [02:04:12] Art Bell:  
 I mean,
 
-[02:04:13] Unknown Speaker 20:  
+[02:04:13] Charlie:  
 Like a two or a three. Let me say this real fast. The best executives and a psychologist. Wait, wait a minute! I really
 
 [02:04:19] Art Bell:  
 Want to be clear, Charlie, Charlie, Charlie. I want to be clear on this. Is is is he closer to Richard Nixon or an angelic form?
 
-[02:04:27] Unknown Speaker 20:  
+[02:04:27] Charlie:  
 He's probably closer to Richard Nixon. But let me say this real fast. The best executives tend to be sociopaths, people with sociopathic personalities, who actually are actually tend to be great mass murderers. But they, but the thing about is that people who are executives have to, to some extent, be ruthless and be heartless. And so, if you look at some of our best presidents, morality speaking, they haven't been very good people, but they've been very good executives, and that's what I think that actually helps Bill Clinton. Doesn't hurt him; it helps
 
 [02:04:56] Art Bell:  
 Him. Would you like to be a smoking cop?
 
-[02:04:58] Unknown Speaker 20:  
+[02:04:58] Charlie:  
 A what?
 
 [02:04:59] Art Bell:  
 A smoking cop.
 
-[02:05:00] Unknown Speaker 20:  
+[02:05:00] Charlie:  
 What is that?
 
 [02:05:01] Art Bell:  
 A nicotine policeman.
 
-[02:05:03] Unknown Speaker 20:  
+[02:05:03] Charlie:  
 No, but I think we're going to need those.
 
 [02:05:05] Art Bell:  
 A tobacco flatfoot.
 
-[02:05:07] Unknown Speaker 20:  
+[02:05:07] Charlie:  
 I think. I think it's going to come down to that.
 
 [02:05:09] Art Bell:  
 I'm sure it is. But you wouldn't want to personally be one.
 
-[02:05:13] Unknown Speaker 20:  
+[02:05:13] Charlie:  
 Personally, be one?
 
 [02:05:13] Art Bell:  
 Yeah.
 
-[02:05:14] Unknown Speaker 20:  
+[02:05:14] Charlie:  
 No, but I I I I I think what we can do is have if we had people who were who are strong anti on an anti smoking scale as they did some of these religious anti abortion people we could get some we could get a lot of things done because those people even though I hate their guts those people know know what to do if we got some people out with signs who are willing to go and break into some of these places and do some aggressive stuff then we then I think we could get something done on that anti on that anti smoking level because that's what it's going to take.
 
 [02:05:45] Art Bell:  

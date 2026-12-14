@@ -2454,91 +2454,91 @@ It's this. Actually, what I really think it is, it's this band here in Columbia,
 [02:37:18] Art Bell:  
 All right, sir. Thank you. That was a sneaky little plug. Wildcard line, you're on the air.
 
-[02:37:23] Caller 39:  
+[02:37:23] Caller 39 (Radio Free America):  
 Radio Free America.
 
 [02:37:24] Art Bell:  
 Hey, hey.
 
-[02:37:25] Caller 39:  
+[02:37:25] Caller 39 (Radio Free America):  
 Fifty-one percent approve of Clem's handling, huh?
 
 [02:37:28] Art Bell:  
 That's what it says.
 
-[02:37:30] Caller 39:  
+[02:37:30] Caller 39 (Radio Free America):  
 Boy, the majority-he can fool the majority of the people all the time.
 
 [02:37:35] Art Bell:  
 Well, or at least most of the time.
 
-[02:37:37] Caller 39:  
+[02:37:37] Caller 39 (Radio Free America):  
 You know, Art, and dumb as rocks. But anyway, you know the Gingrich deal.
 
 [02:37:42] Art Bell:  
 Yeah.
 
-[02:37:42] Caller 39:  
+[02:37:42] Caller 39 (Radio Free America):  
 You know, he might have done something wrong, but I mean, they're nitpicking, and we got a guy, a president, who's been charged with drug dealing, money laundering, and what looks to me-I hesitate to use a word, but looks to me like murder in Foster's case.
 
 [02:38:03] Art Bell:  
 Well, that puts you way out in an extreme limb.
 
-[02:38:08] Caller 39:  
+[02:38:08] Caller 39 (Radio Free America):  
 Well, you know, me being the extremist that I am,
 
 [02:38:11] Art Bell:  
 I
 
-[02:38:12] Caller 39:  
+[02:38:12] Caller 39 (Radio Free America):  
 Of course have to say that.
 
 [02:38:13] Art Bell:  
 Well, nobody has officially charged him with murder. Nobody has officially charged him with drug dealing, as far as I know. And if you know that, that is, you know, when you make an allegation like that, allegations.
 
-[02:38:26] Caller 39:  
+[02:38:26] Caller 39 (Radio Free America):  
 Wall Street Journal's made those allegations.
 
 [02:38:28] Art Bell:  
 Yeah, but see, the word allegation and the word charged with are different. Charged with is like indicted by a grand jury, or charged with by the police or the FBI, arrested for, charged with.
 
-[02:38:43] Caller 39:  
+[02:38:43] Caller 39 (Radio Free America):  
 Okay. Okay.
 
 [02:38:44] Art Bell:  
 As opposed to allegation.
 
-[02:38:45] Caller 39:  
+[02:38:45] Caller 39 (Radio Free America):  
 Okay, they've been alleged, but they really haven't been pursued or investigated.
 
 [02:38:50] Art Bell:  
 Thank you.
 
-[02:38:51] Caller 39:  
+[02:38:51] Caller 39 (Radio Free America):  
 Now, you know, and I think that that's a heck of a lot more troubling to me than than Benedict Gingrich, who I'm no fan of, as you know, of his college Corsa dilly dally.
 
 [02:39:03] Art Bell:  
 That's simple political revenge.
 
-[02:39:06] Caller 39:  
+[02:39:06] Caller 39 (Radio Free America):  
 Do you think that Starr is ever going to come out with anything? I mean, what has he been doing?
 
 [02:39:11] Art Bell:  
 Well, I'm not privy to what he's doing, but the rumors are-I can tell you this: the rumors are there's some pretty heavy-duty whitewater-related stuff about to come up, bubbling up.
 
-[02:39:25] Caller 39:  
+[02:39:25] Caller 39 (Radio Free America):  
 You know, you said payback-you know-for for Wright, but wasn't Hillary Clinton? Wasn't she an attorney against Nixon too?
 
 [02:39:34] Art Bell:  
 I believe she was, yes.
 
-[02:39:36] Caller 39:  
+[02:39:36] Caller 39 (Radio Free America):  
 Would that be considered payback also?
 
 [02:39:39] Art Bell:  
 Well, I do know that what's happening to Gingrich is pure political payback. Yeah.
 
-[02:39:44] Caller 39:  
+[02:39:44] Caller 39 (Radio Free America):  
 I'll talk to you later.
 
 [02:39:45] Art Bell:  
