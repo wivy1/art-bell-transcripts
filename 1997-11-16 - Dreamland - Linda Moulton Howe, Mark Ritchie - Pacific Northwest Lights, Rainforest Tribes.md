@@ -252,7 +252,3 @@ Okay.
 
 [00:17:39] Art Bell:  
 All right, Linda. Thank you very much. That's Linda Moulton Howe from Philadelphia, and I don't know if that helps you put together what happened Friday, but it's got a lot of people still scratching their heads. I'm Art Bell, and this is Dreamland.
-
-
-
-[00:17:59] [Silence]

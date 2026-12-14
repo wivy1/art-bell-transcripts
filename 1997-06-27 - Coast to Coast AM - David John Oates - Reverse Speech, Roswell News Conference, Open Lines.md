@@ -134,7 +134,7 @@ That's very interesting.
 Right. Yeah. I please go to my website and download " Popeye the Sailor Man," and you'll hear a classic example of
 
 [00:18:00] Art Bell:  
-And we can reach that. You folks can reach it by, I'm sure, going to my website, and we've got a link, of course, to David Oates' reverse speech website. So if you have me bookmarked, go there and jump over. Otherwise, David, your website is `www.reversespeech`. com.
+And we can reach that. You folks can reach it by, I'm sure, going to my website, and we've got a link, of course, to David Oates' reverse speech website. So if you have me bookmarked, go there and jump over. Otherwise, David, your website is `www.reversespeech.com`.
 
 [00:18:22] David John Oates:  
 Reverse speech in one word, all lowercase.

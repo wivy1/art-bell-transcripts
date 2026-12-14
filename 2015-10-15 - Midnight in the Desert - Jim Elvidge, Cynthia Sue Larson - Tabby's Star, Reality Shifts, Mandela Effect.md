@@ -1482,7 +1482,7 @@ I'm a big fan.
 Thank you.
 
 [02:17:13] Caller 12 (Peter):  
-I had a really [inaudible] story to tell you. I'm an identical twin, and you were just telling a story about a lady coming through the door that was nicely dressed. You see her again. Well, I've actually done that to my boss once because we both dressed up in exactly the same clothes, and because we look so alike, I would come in one door, walk through, and go out the other, and then my twin brother would come through another door, dressed exactly the same, and go through another door, and we'd do that a couple times until our boss thought he was going nuts, and then we both walked into both at the same time,
+I had a really [unclear] story to tell you. I'm an identical twin, and you were just telling a story about a lady coming through the door that was nicely dressed. You see her again. Well, I've actually done that to my boss once because we both dressed up in exactly the same clothes, and because we look so alike, I would come in one door, walk through, and go out the other, and then my twin brother would come through another door, dressed exactly the same, and go through another door, and we'd do that a couple times until our boss thought he was going nuts, and then we both walked into both at the same time,
 
 [02:17:53] Art Bell:  
 Pretty cruel, pretty cruel.
