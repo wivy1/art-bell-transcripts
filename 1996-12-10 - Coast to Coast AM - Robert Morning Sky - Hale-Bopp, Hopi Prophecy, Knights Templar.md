@@ -269,7 +269,7 @@ Cobwebs. And the the moment that I heard the net.
 It's like a big. You mean the web? You mean the web? The web.
 
 [00:36:15] Art Bell:  
-We're talking about the internet. Robert Morning Sky, hold on. Take a break. We'll be back to you after the top of the hour. And don't forget for the latest in photos of Hale-Bopp, it's the web at www. Artbell. Com. That's www. Artbell. Com. We'll be right back.
+We're talking about the internet. Robert Morning Sky, hold on. Take a break. We'll be back to you after the top of the hour. And don't forget for the latest in photos of Hale-Bopp, it's the web at www.Artbell.Com. That's www.Artbell.Com. We'll be right back.
 
 [00:36:41] Art Bell:  
 Back now to Robert Morning Sky in the middle of an absolutely fascinating discussion about a procession, and Robert. One other thing I would like to note that is very different this year is the weather. Ask the people in nearly any part of the country whether it's hurricane country, the northwest, which has been plagued with flooding and snow in Spokane, that's taken down lines, hundreds of thousands of people without power. The northeast is getting absolutely clobbered. The weather has been absolutely strange.

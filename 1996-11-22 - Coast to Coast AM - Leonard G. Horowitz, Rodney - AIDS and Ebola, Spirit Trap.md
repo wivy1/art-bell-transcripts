@@ -524,7 +524,7 @@ It absolutely is. Yes.
 And then for lots of free information, I noticed that you talked about your website, and I'm going to have to link to your website, and I hope you'll link to ours. We have a fabulous website that exists. It's called Tetrahedron dot org, and we link to all the people who are making a difference in this field, taking political action, looking at issues like AIDS, chronic fatigue, immune dysfunction syndrome, syndromes, and you know, there's lots of free downloadable information, including how to boost your immune system naturally. Information given to us by Joan Priestley, who's been a physician who's been treating very successfully over 600 HIV/AIDS chronic fatigue patients. All
 
 [00:38:49] Art Bell:  
-Right, Doctor, we've got as as you mentioned, we do have a very large website up with just millions of hits, and so we'd be glad to do it. It's www dot http: forward slash forward slash www. tetrahedron. org. Is that correct?
+Right, Doctor, we've got as as you mentioned, we do have a very large website up with just millions of hits, and so we'd be glad to do it. It's www dot http: forward slash forward slash www.tetrahedron.org. Is that correct?
 
 [00:39:06] Leonard G. Horowitz:  
 That's correct.
@@ -734,7 +734,7 @@ Great. just our kind of guy, I guess, huh?
 Yep, and we'll take it from there when we get back.
 
 [00:54:50] Art Bell:  
-All right, fine. Stay right there, Doctor Len Horowitz. Emerging viruses, AIDS, and Ebola-his latest book. And again, we will we'll instruct you on how to get it. I do want to notify you already. We have a link to his site, so if you want to go up to our worldwide website, there is a link there to Doctor Horowitz's site. If you can handle the information, it's available through www. Artbell. Com. We'll be right back. All right, let's try an interesting approach, Doctor. how important is population control?
+All right, fine. Stay right there, Doctor Len Horowitz. Emerging viruses, AIDS, and Ebola-his latest book. And again, we will we'll instruct you on how to get it. I do want to notify you already. We have a link to his site, so if you want to go up to our worldwide website, there is a link there to Doctor Horowitz's site. If you can handle the information, it's available through www.Artbell.Com. We'll be right back. All right, let's try an interesting approach, Doctor. how important is population control?
 
 [00:55:33] Leonard G. Horowitz:  
 Well, population control is actually it's being debated as whether that is a major issue. Depends on who you speak with. If you speak to Henry Kissinger, George Bush, Nelson Rockefeller, all the presidents since virtually George Bush was in 1968 in front of Congress heralding the need for drastic reductions in the third world populations, you find all the you know there's a tremendous amount of belief that we need to reduce the populations. Let me go back, with your permission, and talk about Kissinger's connection then to Erich Traub,

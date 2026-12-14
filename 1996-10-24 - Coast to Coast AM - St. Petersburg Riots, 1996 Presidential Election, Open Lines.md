@@ -2398,7 +2398,7 @@ Oh my yes.
 Oh okay. Well, I've got a friend that I will get in contact with. All right. It's
 
 [02:00:37] Art Bell:  
-Www. artbell. com.
+Www.artbell.com.
 
 [02:00:39] Caller 34 (Tracy):  
 Yeah, I've got that written down. Okay,

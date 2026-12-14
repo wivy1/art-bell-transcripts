@@ -625,7 +625,7 @@ That's a great line. All right, listen, Al, relax, take it easy. We'll come back
 Great.
 
 [00:50:35] Art Bell:  
-All right, my guest is Albert Taylor, Al Taylor. He has authored a book called Soul Traveler. He also has a web page. If you would like to see his web page and you're a computer type, we've got a link up for you tonight. Simply go on up to www. artbell. com and jump right across. You'll see it right there at the top.
+All right, my guest is Albert Taylor, Al Taylor. He has authored a book called Soul Traveler. He also has a web page. If you would like to see his web page and you're a computer type, we've got a link up for you tonight. Simply go on up to www.artbell.com and jump right across. You'll see it right there at the top.
 
 [01:00:43] Art Bell:  
 Do you fear a little slice of death every night. Well, you asked for it, so here it is. We're discussing sleep paralysis. My guest is Al Taylor. He's written a book called Soul Traveler. That gives you an idea of where we're going and where you may be going. He had it as a youngster. This man was an engineer. He worked on SDI. He worked on the stealth program. He runs a computer company. Not a likely candidate to write a book like Soul Traveler. So, if you want to find out what sleep paralysis-that little slice slice of death-is all about, stay right here. We'll get back to Al Taylor in just a moment.

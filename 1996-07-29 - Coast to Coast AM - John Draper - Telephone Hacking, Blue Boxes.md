@@ -4980,10 +4980,10 @@ KSFO in San Francisco.
 Oh, yeah. Okay, five sixty.
 
 [03:16:45] Art Bell:  
-Yeah, five sixty in San Francisco. Sure. listen, give out. now anybody going to my website whenever it can be accessed again, and it can really now all except AOL, I guess. that mine is www. Artbell. Com, and the captain's is give it to him, Captain.
+Yeah, five sixty in San Francisco. Sure. listen, give out. now anybody going to my website whenever it can be accessed again, and it can really now all except AOL, I guess. that mine is www.Artbell.Com, and the captain's is give it to him, Captain.
 
 [03:17:03] John Draper:  
-Www. Well. Com forward slash user forward slash crunch. And
+Www.Well.Com forward slash user forward slash crunch. And
 
 [03:17:08] Art Bell:  
 Your email address?
@@ -4992,7 +4992,7 @@ Your email address?
 Crunch at well. Com.
 
 [03:17:12] Art Bell:  
-Crunch at well. Com. All right. are certainly your your web address is a little long. As soon as we'll leave up that link for some number of days, if not weeks. So www. artbell. com, and you can jump right over to the captain's location.
+Crunch at well. Com. All right. are certainly your your web address is a little long. As soon as we'll leave up that link for some number of days, if not weeks. So www.artbell.com, and you can jump right over to the captain's location.
 
 [03:17:29] John Draper:  
 Yeah, I'm in all the databases. Yahoo knows about me too. Just type in Captain Crunch in your favorite search engine. You'll find me.

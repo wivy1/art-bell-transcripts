@@ -2385,7 +2385,7 @@ Front page.
 Uh huh. Well, I'm going to send for for both Thursday and Sundays. I think those were the days.
 
 [02:38:28] Art Bell:  
-Ah yes. Ah yes. It's a big story, and if anybody wants a photograph of the of the piece of alleged wreckage picked up and turned into the Roswell Museum, we've got that photograph up on my web page. My web page is www. artbell. com. That's www. artbell. com, and there is something of a story up there. I believe they put it up there. A little voice clip that you can download of my explaining all about it. So, if you're able to download that, do it. We don't have the newspaper stories up there or anything, but I think there is a voice clip of me explaining about it.
+Ah yes. Ah yes. It's a big story, and if anybody wants a photograph of the of the piece of alleged wreckage picked up and turned into the Roswell Museum, we've got that photograph up on my web page. My web page is www.artbell.com. That's www.artbell.com, and there is something of a story up there. I believe they put it up there. A little voice clip that you can download of my explaining all about it. So, if you're able to download that, do it. We don't have the newspaper stories up there or anything, but I think there is a voice clip of me explaining about it.
 
 First-time caller line, you're on the air. Hello.
 
