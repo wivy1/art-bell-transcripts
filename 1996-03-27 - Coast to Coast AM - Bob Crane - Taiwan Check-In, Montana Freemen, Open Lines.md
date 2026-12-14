@@ -2286,7 +2286,13 @@ Okay,
 I'm going to take that out because you started to give me give me last name there. Okay, and we're going to start fresh all over again. It's Mike from Missoula, Montana. Montana. Yes, sir. The very state in question.
 
 [02:45:30] Caller 20 (Mike):  
-Yes. Well, you're on the air. Okay, I just wanted to say that it sounds like Montana is getting a real bad name, and there's a lot of good people up here, and those people over there, east of the mountains over there. It's they're doing the time. They're doing the crime, so let them do the time. But there's a lot of caring people up here, and there's an HBO documentary out on Missoula that was filmed in Missoula about a hospice organization, and it shows that there is caring people here in Missoula. Of course, there are.
+Yes.
+
+[02:45:31] Art Bell:  
+Well, you're on the air.
+
+[02:45:33] Caller 20 (Mike):  
+Okay, I just wanted to say that it sounds like Montana is getting a real bad name, and there's a lot of good people up here, and those people over there, east of the mountains over there. It's they're doing the time. They're doing the crime, so let them do the time. But there's a lot of caring people up here, and there's an HBO documentary out on Missoula that was filmed in Missoula about a hospice organization, and it shows that there is caring people here in Missoula. Of course, there are.
 
 [02:46:04] Art Bell:  
 And and and and yeah, Missoula, Montana in general is getting a bad rap. You're absolutely right. But you know what, sir? Of all the phone calls, and I've taken zillions of them from the state of Montana this morning, so far not one person has come on and said, "Boy, we're really behind those Freemen." Everybody has come on and said, "Thank God the FBI is here." It sure took an awful long time, but we're glad they're here. Yes,
