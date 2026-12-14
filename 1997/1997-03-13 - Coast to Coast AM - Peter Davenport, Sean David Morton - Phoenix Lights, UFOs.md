@@ -564,10 +564,10 @@ Exactly. And so you have to find a way, and this is what this is what we're tryi
 Which was what? What was he ostensibly allowed to do?
 
 [01:04:35] Sean David Morton:  
-Basically film. I mean, there's. Let me tell you the things they have found. The things that they have found that that are probably the most interesting right now is that they have found the base of what appears to be a fourth pyramid on the Giza Plateau, a very very large pyramid. The base for it, they found a new solar boat. by the smallest of the three pyramids. Wait a minute,
+Basically film. I mean, there's. Let me tell you the things they have found. The things that they have found that that are probably the most interesting right now is that they have found the base of what appears to be a fourth pyramid on the Giza Plateau, a very very large pyramid. The base for it, they found a new solar boat, by the smallest of the three pyramids.
 
 [01:04:54] Art Bell:  
-Hey, wait a minute. A fourth pyramid with only the base and the rest of it missing?
+Wait a minute. Hey, wait a minute. A fourth pyramid with only the base and the rest of it missing?
 
 [01:04:58] Sean David Morton:  
 Yes, just the base. just the base. They found.
@@ -591,7 +591,7 @@ Well, you definitely have to go take the camel ride.
 Oh, the camel ride!
 
 [01:06:50] Sean David Morton:  
-Yes, sir. They have camels and horses. There's a there's a gentleman there by the name of Antonio who has the the abul cell. There's a there's a series of stables that are sort of right there in the Mina village where you can jump on these very spirited Arabian horses and they'll and just flail off like like Indiana Jones off through the backside of the desert because they take you into the desert onto the various mounds, which they still haven't really done any investigations on yet. These these mounds to the direct southern edge of the pyramids. That's great fun, and then of course taking the entire tour that goes into all the pyramids, you should probably do Mykerinos, the smallest one, first, because Mykerinos represents the father or the male energy, and then Kefren, which is the second one, represents the mother or the female energy, and then of course the third one, the Great Pyramid of Giza, is the masculine or sun energy, going down into the pit first, and then going into the Queen's Chamber, and of course the legend is you can make a wish in the Queen's Chamber and it will come true because it's supposed to be the path of material reality, and then of course up into the Grand Gallery, into the King's Chamber. There, let me also let me mention one thing, Artu. I wanted to be able to mention the newsletter, if I may, please.
+Yes, sir. They have camels and horses. There's a there's a gentleman there by the name of Antonio who has the the abul cell. There's a there's a series of stables that are sort of right there in the Mina village where you can jump on these very spirited Arabian horses and they'll and just flail off like like Indiana Jones off through the backside of the desert because they take you into the desert onto the various mounds, which they still haven't really done any investigations on yet. These these mounds to the direct southern edge of the pyramids. That's great fun, and then of course taking the entire tour that goes into all the pyramids, you should probably do Mykerinos, the smallest one, first, because Mykerinos represents the father or the male energy, and then Kefren, which is the second one, represents the mother or the female energy, and then of course the third one, the Great Pyramid of Giza, is the masculine or sun energy, going down into the pit first, and then going into the Queen's Chamber, and of course the legend is you can make a wish in the Queen's Chamber and it will come true because it's supposed to be the path of material reality, and then of course up into the Grand Gallery, into the King's Chamber, there. Let me also let me mention one thing, Art. I wanted to be able to mention the newsletter, if I may, please.
 
 [01:08:03] Art Bell:  
 Oh, you may. What is the newsletter is primarily prophecy, isn't it?
