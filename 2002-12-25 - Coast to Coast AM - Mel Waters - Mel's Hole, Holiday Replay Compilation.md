@@ -2756,7 +2756,7 @@ You can see the encampment of people. You could see the Basque if you're standin
 Mel, your opinion. Yeah. Does this hole go down somewhere near the center of the earth? I mean, how far?
 
 [02:05:23] Mel Waters:  
-I well, of course you know people know what my experience what that was lowering all that fishing line into it, and I have I'm absolutely certain that I got fifty- 80,000 feet of line into it, which is I don't know fifteen miles or so of line. It's I mean that's a crazy thing to do, but I did. I'm just one of those people that are determined to get to the bottom of things.
+I well, of course you know people know what my experience with it was lowering all that fishing line into it, and I have I'm absolutely certain that I got fifty- 80,000 feet of line into it, which is I don't know fifteen miles or so of line. It's I mean that's a crazy thing to do, but I did. I'm just one of those people that are determined to get to the bottom of things.
 
 [02:05:44] Art Bell:  
 Only you never did get to the bottom.
@@ -3026,7 +3026,7 @@ Out in the boondocks, he's got a shack that you know, if it burned down, he woul
 Gotcha.
 
 [02:15:33] Mel Waters:  
-But he decides, okay, well, there's no way to really trace me, you know, two years, so I'm not going to get any trouble. So we say, okay, we you know, get back with this guy here. This is exactly where to find it, you know, tell him how to get there, and so at that point, there's a team dispatched to the site of the former cabin.
+But he decides, okay, well, there's no way to really trace me, you know, to here, so I'm not going to get any trouble. So we say, okay, we you know, get back with this guy here. This is exactly where to find it, you know, tell him how to get there, and so at that point, there's a team dispatched to the site of the former cabin.
 
 [02:15:52] Art Bell:  
 A team, a
