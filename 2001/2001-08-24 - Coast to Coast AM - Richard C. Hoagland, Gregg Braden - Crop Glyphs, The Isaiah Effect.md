@@ -68,7 +68,7 @@ Yes.
 Okay, good. Because mine just blanked out. I love technology. I love computers. Okay. Anyway, on August 19th, a few days ago.
 
 [00:05:12] Art Bell:  
-By the way, we were talking about that earlier with Keith about computers in general, and my webcam shot tonight. I'm wearing a Microsoft T-shirt, and he said, " Well, that's why."
+By the way, we were talking about that earlier with Keith about computers in general, and my webcam shot tonight. I'm wearing a Microsoft T-shirt, and he said, "Well, that's why."
 
 [00:05:24] Richard C. Hoagland:  
 Yeah, they want to go to more crop glyph images,
@@ -995,7 +995,7 @@ We put some images up there earlier today that I'll reference.
 I know, but please don't reference them yet.
 
 [00:52:34] Gregg Braden:  
-Well, I couldn't see them. So so what I'd like to say about the crop circles, I've been deeply involved with many researchers from many walks of life. Crop circles, the Shroud of Turin, researchers, Dead Sea Scrolls, Egyptology, Genesis, and we're going to bring all that to bear on the mystery of tonight. Many people have asked me whether or not I believe this crop circle phenomenon is is authentic or if it if it's a hoax. And what I can say is is I was in the fields in 1993 and '94 studying the crop circles.
+Well, I couldn't see them. So so what I'd like to say about the crop circles, I've been deeply involved with many researchers from many walks of life. Crop circles, the Shroud of Turin, researchers, Dead Sea Scrolls, Egyptology, Genesis, and we're going to bring all that to bear on the mystery of tonight. Many people have asked me whether or not I believe this crop circle phenomenon is authentic or if it if it's a hoax. And what I can say is I was in the fields in 1993 and '94 studying the crop circles.
 
 [00:53:08] Art Bell:  
 Yes,
@@ -1655,7 +1655,7 @@ What they're saying is the first one is saying that human DNA has a direct effec
 Right.
 
 [02:07:23] Gregg Braden:  
-And this now, through the language of 21st century science, is is shedding new light on what so many of the ancient texts and traditions have tried to say in the language of their time. They said, when you become these things in your body, this is what you can expect. This is the healing you can expect. This is the peace you can expect in your world. And it is through these kinds of experiments that the Isaiah Scrolls is taking on new meaning.
+And this now, through the language of 21st century science, is shedding new light on what so many of the ancient texts and traditions have tried to say in the language of their time. They said, when you become these things in your body, this is what you can expect. This is the healing you can expect. This is the peace you can expect in your world. And it is through these kinds of experiments that the Isaiah Scrolls is taking on new meaning.
 
 [02:07:48] Art Bell:  
 All right. When we get back, then, if you then take this, what should be pristine DNA, and you make it not so pristine by cloning, then really it is a good question about whether what results, what you have birthed, or if you will, what you have created, will have a soul. Will it have a soul? Will it have a pristine soul? Will it have a soul of its own? Will it have any soul at all? We're about to go where perhaps we ought not be going. I'm Art Bell. This is Coast to Coast AM. Stay right there.
@@ -1775,7 +1775,7 @@ So so what is what I'm showing on that image? I think is it number image number 
 Yes. It kind of looked like a mountainside and trees.
 
 [02:24:03] Gregg Braden:  
-Okay. What this is now that we've spoken about NASA's VP8 analyzer, and we've talked about if an image is is hoaxed, if it were painted or drawn in two dimensions, if the images from George De La Warr's machine had been hoaxed or just simply photographs, we ran them through the analyzer. They would appear out of shape, and very distorted. The information would be truncated. The same researchers that worked with De La Warr's work, primarily M. Sue Benford and Joseph Marino, a colleague of hers, took the principles from De La Warr's work and said what would happen if we were to run the image of the face of the Shroud of Turin through the VP-8 analyzer,
+Okay. What this is now that we've spoken about NASA's VP8 analyzer, and we've talked about if an image is hoaxed, if it were painted or drawn in two dimensions, if the images from George De La Warr's machine had been hoaxed or just simply photographs, we ran them through the analyzer. They would appear out of shape, and very distorted. The information would be truncated. The same researchers that worked with De La Warr's work, primarily M. Sue Benford and Joseph Marino, a colleague of hers, took the principles from De La Warr's work and said what would happen if we were to run the image of the face of the Shroud of Turin through the VP-8 analyzer,
 
 [02:24:48] Art Bell:  
 Right,
@@ -1946,7 +1946,7 @@ Good morning,
 Mr. Braden. I wanted to ask you about the. I guess you call it the. Would you prefer to call it the ether field, or what would you call this matrix of energy that that pervades all of reality?
 
 [02:42:22] Gregg Braden:  
-Well, since the late 1800s, it's had many names, and the ether field is the one that physics shies away from. And I think now the accepted name is is the non-local quantum hologram, or the matrix of creation.
+Well, since the late 1800s, it's had many names, and the ether field is the one that physics shies away from. And I think now the accepted name is the non-local quantum hologram, or the matrix of creation.
 
 [02:42:35] Caller 3:  
 Well, the one of the questions that's been bothering me, and I guess encouraging me, or something I've really been wondering about is, do you think that field itself could it be conscious in and of itself? And what I'm getting to is, could that be, actually God as basically spirit? I've noticed that a lot of the things you've talked about, I can relate to my Christian belief. I've always wondered what the spirit means.
@@ -1997,7 +1997,7 @@ Precisely.
 I actually do harm to them.
 
 [02:45:08] Gregg Braden:  
-Well, what rather than judging it as harm or good, the way that the ancient texts invite us to see this. This is how we move out of our judgment. Whatever we feel in our bodies, we can full well expect to see mirrored in the world around us. So if we feel hate in our bodies, that hate may we may full well expect that to come back to us in many different ways. And rather than judging it as bad or as a mistake, what we do is is we say there's a way to transcend that. And as we transcend the hate and become compassion, which is what the Tibetans are teaching so beautifully right now. That it's mirrored in the chemistry of our bodies. What the researchers now have found, HeartMath is one of the research institutions. For every emotion in our bodies, there's a chemistry that matches it. So we have love chemistry and hate chemistry that either encourages or denies the life in our bodies, and it extends far beyond our bodies. It's a very different way for the Western mind to think about this.
+Well, what rather than judging it as harm or good, the way that the ancient texts invite us to see this. This is how we move out of our judgment. Whatever we feel in our bodies, we can full well expect to see mirrored in the world around us. So if we feel hate in our bodies, that hate may we may full well expect that to come back to us in many different ways. And rather than judging it as bad or as a mistake, what we do is we say there's a way to transcend that. And as we transcend the hate and become compassion, which is what the Tibetans are teaching so beautifully right now. That it's mirrored in the chemistry of our bodies. What the researchers now have found, HeartMath is one of the research institutions. For every emotion in our bodies, there's a chemistry that matches it. So we have love chemistry and hate chemistry that either encourages or denies the life in our bodies, and it extends far beyond our bodies. It's a very different way for the Western mind to think about this.
 
 [02:46:09] Art Bell:  
 It sure is.
