@@ -1432,7 +1432,7 @@ Well, we we did have a lot of hovering up there in the air. I'll tell you that. 
 They stopped you, right? In other words, there was a barrier there.
 
 [01:35:11] Mel Waters:  
-Well, there was on. you, I'm getting a little confused about days. I guess it's now Tuesday morning.
+Well, there was on. I'll tell you, I'm getting a little confused about days. I guess it's now Tuesday morning.
 
 [01:35:20] Art Bell:  
 Yeah, that's right.
@@ -1985,7 +1985,7 @@ All
 Right, Mel. One thing I've got to ask you. Yeah. Don't think me rude, but I've got to ask Mel. Yeah. That's not a drug lab you've got out there, is it?
 
 [02:04:10] Mel Waters:  
-No, no, no. We we are working with Native American plants. They're plants that Native Americans used in making what what they with. This was a Northern Nevada doctor back in World War One time who found a cure for the flu. He gave this stuff to his. a military doctor, gave to the people under his command.
+No, no, no. We we are working with Native American plants. They're plants that Native Americans used in making what what they with. This was a Northern Nevada doctor back in World War One time who found a cure for the flu. He gave this stuff to his. He was a military doctor, gave to the people under his command.
 
 [02:04:33] Art Bell:  
 All right, Mel, hold on. We're going to do a break here at the top of the hour. We'll be back to you, Mel Waters, the guy with the endless hole, is my guest. We will start taking some calls. Anybody have any advice for Mel or thoughts on all of this? Yikes!

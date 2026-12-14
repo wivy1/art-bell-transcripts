@@ -68,7 +68,7 @@ Oh, so they heard your voice.
 Yeah, that's right. They would not believe it was me. Oh, they finally did, but it took about an hour. Anyway, Mel.
 
 [00:03:48] Mel Waters:  
-Yeah, so we're you know we're heading back and we're near Portland. Then he turns on the radio and I'm on the air. You know, at first I didn't believe I was. You know, now this is a dream. We've been on the road too long. And no, no, that was me. And we were wrapping up the show there, and I decided, well, I'm heading back here. I to see a doctor for a checkup here, and so we, you know, I came up here and I decided, what the heck? I'll bring the audience up to date here. I kind of left people dangling there at the end of-
+Yeah, so we're you know we're heading back and we're near Portland. Then he turns on the radio and I'm on the air. You know, at first I didn't believe I was. You know, now this is a dream. We've been on the road too long. And no, no, that was me. And we were wrapping up the show there, and I decided, well, I'm heading back here. I had to see a doctor for a checkup here, and so we, you know, I came up here and I decided, what the heck? I'll bring the audience up to date here. I kind of left people dangling there at the end of-
 
 [00:04:18] Art Bell:  
 Yeah, I got a lot of hey, I'm dangling here. What's the story on Mel's hole now? Let's bring everybody just very quickly the one and one. You found you had a piece of property in Washington.

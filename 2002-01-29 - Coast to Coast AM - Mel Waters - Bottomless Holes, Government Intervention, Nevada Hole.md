@@ -1034,7 +1034,7 @@ I did no, I do not deal with anything like.
 Well, but that's normal. I mean, that's all over the desert. It may not be widely known, but it's the truth. There's all kinds of hallucinogens that grow naturally in the desert.
 
 [01:00:05] Mel Waters:  
-Oh, the people that know, and I've worked extensively with Native Americans, and you know they can walk through an area and they can tell you.
+Oh, the people that know, and I've worked extensively with Native Americans, and you know they can walk through an area and they can tell you everything.
 
 [01:00:14] Art Bell:  
 Okay, so it's not like you had a meth lab up there? Anything?
@@ -1283,10 +1283,10 @@ Yeah. So we're looking at the coins there, and we're noticing there it is a 1943
 Yeah.
 
 [01:12:58] Mel Waters:  
-Franklin Roosevelt was still alive in 1943. That's
+Franklin Roosevelt was still alive in 1943.
 
 [01:13:02] Art Bell:  
-In 19, you're sure?
+That's a good point. In 19, you're sure?
 
 [01:13:05] Mel Waters:  
 Yes, absolutely sure. Absolutely sure. It was a 1943 dime.

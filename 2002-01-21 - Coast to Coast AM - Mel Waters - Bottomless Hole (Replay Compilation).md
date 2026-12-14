@@ -272,7 +272,7 @@ You would?
 Based on the dog's tale. It is in my will that I meet my demise.
 
 [00:12:05] Art Bell:  
-That you would be thrown in the
+That you would be thrown in the hole.
 
 [00:12:07] Mel Waters:  
 Disposed of into the well.
@@ -2649,7 +2649,7 @@ Oh sure, I'll recap.
 Especially after all these years, it'll be good to see if your story now fits your story then.
 
 [01:58:26] Mel Waters:  
-Okay. Well, sure. Well, basically, this all started. I sent Art a fax, and you know, I had this property or had this property. Well, we're going to get that later on.
+Okay. Well, sure. Well, basically, this all started. I sent Art a fax, and you know, I had this property or had this property. Well, we're going to get into that later on.
 
 [01:58:43] Art Bell:  
 But you owned the property at the time, right?
@@ -3165,7 +3165,7 @@ Let me ask you this, Mel. It's pretty wide hole, nine feet. Could you take a rea
 Yes, I did. I did. I did shine lights down there, and really didn't get very far with the lights that I had.
 
 [02:22:39] Art Bell:  
-I would presume you would see the sides of the.
+I would presume you would see the sides of the hole or what?
 
 [02:22:40] Mel Waters:  
 I could see that side, and I could see where the rock work and the rock work went down several feet, ran out, and then it was you know the that the masonry work around there, you know where it was like dirt or rock rocky below that. But you know, I could see that. You know, I could definitely see that far. But then I guess the light

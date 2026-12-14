@@ -62,7 +62,7 @@ Oh sure, I'll recap.
 Especially after all these years, it'll be good to see if your story now fits your story then.
 
 [00:03:28] Mel Waters:  
-Okay. Well, sure. Well, basically, this all started. I sent artifacts, and you know, I had this property or had this property. Well, we're going to get into that later on.
+Okay. Well, sure. Well, basically, this all started. I sent Art a fax, and you know, I had this property or had this property. Well, we're going to get into that later on.
 
 [00:03:44] Art Bell:  
 But you owned the property at the time, right?
@@ -1505,7 +1505,7 @@ Obviously, a big mistake.
 Back in the U.S. here, and that was my primary reason for coming up here.
 
 [01:03:39] Art Bell:  
-But if you stayed, yeah, I know. But if you had stayed there, you might still be pina coladas and stuff.
+But if you stayed, yeah, I know. But if you had stayed there, you might still be sipping pina coladas and stuff.
 
 [01:03:46] Mel Waters:  
 You know, I do wish I was there. I got to tell you, on the beaches in Australia, the women there were barely more than two Band-Aids and a postage stamp.
@@ -1688,7 +1688,7 @@ Well, I want, I really want to. I want to know if something, if that priest will
 Any of the people from back then that had to do with you and the hole.
 
 [01:09:37] Mel Waters:  
-That's right. The Hungarian man. I'm very, very, very anxious to get hold of, and I do believe he would in touch with me.
+That's right. The Hungarian man. I'm very, very, very anxious to get hold of, and I do believe he would get in touch with me.
 
 [01:09:46] Art Bell:  
 Well, Mel, I'm so sorry all this has happened to you. We're running out of time here, but I'm you will never know how sorry I am that all this has happened to you. And
