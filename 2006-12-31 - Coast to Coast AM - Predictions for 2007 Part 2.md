@@ -2154,7 +2154,7 @@ The baked potatoes are ready. My wife Tamra says any time you want them, give th
 Okay, you take care. She's a she is. It's the darndest thing. That's not part of the Filipino diet, and one baked potato. And now I cannot. We cooked four baked potatoes tonight, and she just ravaged her way through. I think two or possibly three of them. I know I had one. So how many are left? I'll have to go out and check. But she is in love, in love with baked potatoes. East of the Rockies, Tony, you are on the air from New York.
 
 [02:24:57] Caller 52 (Tony):  
-Yes, hi, Art. Welcome back to the good old U.S. of A..
+Yes, hi, Art. Welcome back to the good old U.S. of A.
 
 [02:25:01] Art Bell:  
 Thank you, sir.
