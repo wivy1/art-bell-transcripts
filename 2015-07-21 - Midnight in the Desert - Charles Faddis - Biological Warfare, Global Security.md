@@ -8,9 +8,11 @@
 From the high desert and the great American Southwest, which tonight is peaceful, wonderful, calm, no storms around. Good morning, good afternoon, good evening, wherever you may be in God's universe, I'm Art Bell, and this is Midnight in the Desert. It's great to be here. This is night number two, so I know that you know a lot of you are new, and you're going to have to excuse me for this, but I'm going to roll over a few of the basics because man, they're joining in droves. It's unbelievable. Thank you all so much, and thank Telos for great sound. Joe Talbot, great guy, right here in Vermont. I want to thank Keith Rowland, my webmaster of, you know, Keith. One of these years, you're going to have to tell me how many years it's been. I don't even know. Doctor J is my producer. He's just a great guy. Lines people up for me, like tonight, for example. We're going to talk to a spy, Charles Faddis. We're going to talk to a spy, CIA, well retired but spy. I want to thank all of you. I want to thank the Bellgap website for so much support. The Stream Guys, oh Stream Guys, I'll thank you, and you know maybe you throw in another month. Las Vegas dot net, they get the internet here, and we, and you know they get it from here to there, so forth. And our new one more, Peter Eberhardt. I want to thank you too. He's our sales guy up in Anchorage. And then I want to roll over the rules. There are only two of them really: no bad language, we don't need bad language, and only one call per show. That's it. Those are the rules: no bad language, one call per show. Oh, and now the way to call. I know it's Tarzan if you already know how to call, but really the cool way to do it. If you've got an Apple product or you've got an Android or whatever, if you put Skype on it, you can call us, and you'll sound like a million dollars. Or you can call from your computer on Skype. You'll sound like a million dollars if you have a headset mic. So please use one if calling on a computer. So put Skype on your phone or your tablet, whatever. If it's a tablet, then you have to kind of talk into the, you know, the mic part of the tablet. We have two ways for you to get in. North America calls at MITD 51. That's Midnight in the Desert 51. MITD. All you need is the initials 51, and then you know, set it up like you're going to call me, but you don't really have to. And then it'll be in your list, and you can call anytime. And then overseas, that means everybody outside North America calls MITD 55. MITD 55. Important things to go over. When you do call on a phone and you're using Skype, boy, does it sound good. Really, really good. Okay. Charles will be with us at the bottom of the hour. I've got a couple things I want to go over. I've got the drone blues. I mean, I've got drone blues tonight. I have a DJI drone. I got one of the early ones. It's wonderful. It does exactly what it's supposed to do. Takes high definition video and everything, and is just awesome. And being a ham operator, of course, I toyed around with it a little bit for additional range. But I've got the drone blues tonight. Now, not as much as this leader of the Khorasan Group has in Syria. They flew a drone silently above his head, and I'm sure he never knew what hit him. That's one of our big drones, and so he's gone. He was an important leader, Horizon, in Syria. So bye bye. I don't think you ever hear them. I don't think you ever hear the drone. I don't think you ever hear the missile that comes from it. You just cease to exist. All right, I've still got the drone blues, and I have the drone blues because all day today CNN was showing some guy. Ah man, he put a semi-automatic handgun on a drone, and he was firing it, and the drone, of course, was GPS controlled, so it took the recoil, went right back to where it was, fired another shot, boom, boom, boom, boom, boom. We're going to get new laws. Already the FAA is descending on us, drone people. But I mean, now the guy with a gun, shh. So I've really got the drone blues, but as I mentioned, not as much as our friend from Khorasan Group. He's really got the blues. So drones are a thing. What else to say about it? They're a thing. I'm just afraid that you know they're going to make laws. We've got laws for everything, right? So we're going to have severe drone laws. I'm sure of it. Briefly, mayors around the world, mayors that is, declared Tuesday to be climate change day. Sort of. I mean, they said climate change is real. What happened is the Vatican invited all of these mayors to sort of proclaim that climate change is real, man-made, and we have got to do something about it. Then there's Donald Trump. This is actually what I want to talk to you about. I'm not, you know, I'm not a real political person, but I can't stop myself. Early on, let me just level with you. Early on, when the Donald began what he's doing, I called my 2B producer at the time, and I said, " Dr. J, you have got to get me the Donald. I really want the Donald. Not necessarily because I'm going to vote for him, but because he's a really interesting guy and really rich. That's what he says, right? I'm really rich. Ten billion. He's rich. Anyway, he's a very interesting guy. I think that I really do. I think he's interesting. In fact, I may have a couple people, if I have time, comment it on it here on the show. He may well not be somebody I'm going to vote for, or maybe you never know. Maybe I will. But it's incredible! What's going on is just too incredible not to comment on. Here's a copy of the ABC Washington Post poll. Now, this is unbelievable. I mean, even after the gigantic shot leveled at McCain, even after that, listen to this: Trump leads the pack and not by a little. Actually, after he took the shot at McCain and went up, Trump, 24 percent. Oh man! Next to him, Scott Walker, 13, followed by Jeb Bush, now only 12 percent. Huckabee eight, Rubio seven, Paul six. So, holy Joseph, it's Trump is leading everything. I mean, he is just wiping the Republican Party out. They can't seem to cover anything else. He opens his mouth, and all the cameras are there because they're sure he's going to say something crazy. And well, he will. Now, there is a number of ways of looking at this, and I think it's a really important story. Why? Why is it an important story? People are going, ah, Trump, come on, that's not important. It is. It is important. Why? Why? Well, because, in my opinion, and you can either be with me on this or not. There's only one way to explain it. Because he is a wild man. There's no question, a wild man. Here's what I think. For years and years, at every election that we all trudge through, there are candidates out there saying, " We've got to take America back," right? We've got to take America back. And it never really amounts to much. No matter who we elect, we pretty much get the same America, whether you vote Republican or Democrat, yeah, there's a little difference, but we pretty much get the same America, and people are fed up. And man, I don't mean just a little bit fed up; I mean really fed up. So, what accounts for Donald Trump's 24% being so far ahead of the what? Scott Walker at 13%. So, I mean, he's really out ahead now, even after the shot fired at Senator McCain. In my opinion, the American people are very close to being so fed up they're ready to burn it all down. I really mean that. I think they're ready to burn it all down. I don't mean rioting. God save us from something like that. But I mean politically, burn it all down. They're ready. I mean, they're so fed up with people from the right, people from the left, and then new boss same as the old boss, right? So they're fed up, and I've never seen the American people this fed up. It's the only thing that can account for Trump at 24 percent. For Trump at 24 percent after he goes after McCain. No matter what you think about that, the fact that he is still rising in the polls, in my opinion, can only mean that people are ready to burn it all down. That we are at some kind of I don't know. I've I'm mad as hell and I'm not going to take it anymore and I'm going to vote for Donald. So I would love to interview the Donald, but of course now he's such big news that that I don't know that I'm going to get that opportunity. But if anybody knows a Donald, I would dearly love to talk to him. I surely would. I was asking back before he was even getting going. I thought he was interesting. So yeah, I think we're at a really important, interesting place right now in America, and I don't think that we've ever been here before that I know about. How about the rest of you? Do you ever recall a moment like this? Do you ever recall a time when Americans were so on the edge that they're ready to vote for somebody who has said the things that that Donald has said, Candidate Trump? They were even talking about not allowing him into the debates. How do you not allow somebody who leads the Republican pack into the debates. Answer: The other guys are afraid to talk to him. They're afraid to debate him. They're afraid of him. Period. And I can't say that I blame them. They've got good reason to fear the guy. When anybody says anything about him, he comes back and just levels them, and seems to get away with it. Now, again, that's all I can think of. I would love to hear from you on the subject. So, if you want to call on that subject, by all means, pick up the phone and call me. In other words, I guess I want to know: Do you think that I'm on the mark? Do you think that accounts for it? And if that doesn't account for that kind of leading the pack number, then what does account for it? Just pure entertainment? No, I have no idea at all. But I would like to hear from you. So, if you have a comment on that that we can get to before the bottom of the hour.
 
 [00:16:10] Ross Mitchell:  
-Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only, use Skype with a headset mic if on a computer, and call MITD fifty-five. That's MITD fifty-five. That man's
+Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only, use Skype with a headset mic if on a computer, and call MITD fifty-five. That's MITD fifty-five.
 
 [00:16:23] Art Bell:  
+That man's
+
 Voice is so intimidating. I'm surprised I use it. It's hard to come on after that, but that's what I have to do. All right, Midnight in the Desert is underway, and we're going to try a few calls and see what people think. Let's see, where should I go? All right, how about Michael? Hello, Michael on Skype.
 
 [00:16:49] Caller 1 (Michael):  
@@ -19,11 +21,17 @@ Hey,
 [00:16:50] Art Bell:  
 It's midnight and you're on. Go ahead.
 
-[00:16:58] Caller 1 (Michael):  
+[00:16:58] Art Bell:  
 How are you, Mike?
 
-[00:16:59] Art Bell:  
-I'm Michael. Yes, Michael, I've got that. I can barely
+[00:16:59] Caller 1 (Michael):  
+I'm Michael.
+
+[00:17:00] Art Bell:  
+Yes, Michael, I've got that.
+
+[00:17:02] Caller 1 (Michael):  
+I can barely
 
 [00:17:03] Caller 1 (Michael):  
 Hear you. It's getting better.
@@ -62,9 +70,11 @@ I realized, you know what? They're fixing to walk him right through here. So we 
 Mm-hmm.
 
 [00:17:38] Caller 1 (Michael):  
-And we stood there. I was standing by a counter and he stopped, right next to the counter. When was
+And we stood there. I was standing by a counter and he stopped, right next to the counter.
 
 [00:17:46] Art Bell:  
+When was
+
 It? How long ago? I'm sorry. How long ago?
 
 [00:17:48] Caller 1 (Michael):  
@@ -86,9 +96,17 @@ But at that point I looked at Donald Trump in the face and I said, " Are you gon
 Ha ha. Yeah. Well. So did you get that on tape?
 
 [00:18:13] Caller 1 (Michael):  
-Yes, it is on tape. My wife was filming. Really? It is on. Oh man, you should
+Yes, it is on tape. My wife was filming.
+
+[00:18:15] Art Bell:  
+Really?
+
+[00:18:16] Caller 1 (Michael):  
+It is on.
 
 [00:18:17] Art Bell:  
+Oh man, you should
+
 Have had that ready to play.
 
 [00:18:19] Caller 1 (Michael):  
@@ -98,9 +116,11 @@ Oh, it's on a video camera from our trip, but I will have it.
 I'll tell you what. Get it off the camera, put it on audio, and call me back with that.
 
 [00:18:29] Caller 1 (Michael):  
-I sure will. All
+I sure will.
 
 [00:18:30] Art Bell:  
+All
+
 Right, not tonight, but another night. And by the way, what do you think about? I mean, 24 percent. He's leading the total pack. All the cameras are covering nothing but the Donald.
 
 [00:18:42] Caller 1 (Michael):  
