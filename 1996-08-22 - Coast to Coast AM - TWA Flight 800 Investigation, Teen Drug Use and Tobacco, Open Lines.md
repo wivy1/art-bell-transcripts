@@ -1216,7 +1216,31 @@ Yeah. This Art Bell.
 It is.
 
 [01:45:44] Caller 18:  
-I want to talk to you. Well, you're talking. I've got to turn the radio off. Just a second. That's true. You do. Okay. I've got some very interesting things for you. Where are you? I am in Lakehead above Redding, California. All right. I've watched some of these missiles going through the air. I've got some pretty good eyes, and I've seen missiles being shot through the air that I've been able to track with my eyes that head towards the ocean almost every day.
+I want to talk to you.
+
+[01:45:46] Art Bell:  
+Well, you're talking.
+
+[01:45:47] Caller 18:  
+I've got to turn the radio off. Just a second.
+
+[01:45:51] Art Bell:  
+That's true. You do.
+
+[01:45:53] Caller 18:  
+Okay. I've got some very interesting things for you.
+
+[01:45:56] Art Bell:  
+Where are you?
+
+[01:45:57] Caller 18:  
+I am in Lakehead above Redding, California.
+
+[01:46:00] Art Bell:  
+All right.
+
+[01:46:01] Caller 18:  
+I've watched some of these missiles going through the air. I've got some pretty good eyes, and I've seen missiles being shot through the air that I've been able to track with my eyes that head towards the ocean almost every day.
 
 [01:46:17] Art Bell:  
 Well, yeah, we fire missiles,

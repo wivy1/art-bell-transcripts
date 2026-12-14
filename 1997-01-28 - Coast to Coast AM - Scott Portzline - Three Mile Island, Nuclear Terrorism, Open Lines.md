@@ -1878,25 +1878,97 @@ Is Doc from Denton, Texas.
 Yes, Sir.
 
 [02:35:28] Caller 38 (Doc):  
-I was wanting to call about the sighting that was seen here in the DFW area. Yes. It was mentioned all over the radio that early morning. but there was a lot of UFO sightings, green lights in the sky. I know. I'm hearing a lot about it. Yeah. It was. It was chaos. What is What is going on down there? I don't know. It's pretty whack. I'll tell you something, man. I said I wouldn't tell anybody. I know somebody whose family member used to be in the military, CIA specifically, the Aurora Project. There are two. Ah, sir, would you turn your radio off, please? Oh yes, sir. Why do I have to? Yeah, I'm sorry. There is two Auroas that are based in Dallas, Navy Dallas, and they're in underwater hangars, and they take off during certain hours of the week, late at night on Tuesdays and Thursdays. They do? Yes. You said underwater hangars? There's a runway that runs into a lake. It stretches, it goes like a hangar, not a hangar, but an aircraft carrier. It's a runway that goes along the lake, and at the end of it is the deepest part of the lake. How do you know all this? Like I said, I I I met somebody who had a relative that was in the CIA, was part of a cleanup crew, and and is now out of the CIA because of all the BS, and you know is willing to spread it out. Also, when they do the testing, the thing is, is the whole area blacks out. Me and some friends went to go watch it, but it was too foggy. Someone else has seen it. They clear out the area around the lake. The lake has been supposedly contaminated as of three years ago when they were brought to the base, and now no one is allowed to fish in it, ski in it, go near it. There's a bike route around it, and that's it. At a certain time, at 3:20 every morning, yes, the lights around the lake, which is a park area, shut off. And that's to allow the aurora to rise from the water. Well, yes, and they have four black, unmarked helicopters that go out and hover into the middle of the lake, which escort it over the city, and then that's when it leaves the city area. In the city of Dallas. Yes, it was the aurora was hovering over the Pink Floyd laser light show the second night in Dallas at the at the Dallas Cowboy Stadium. It was during a major storm because they didn't think anybody would look up, but it was hovering right over it.
+I was wanting to call about the sighting that was seen here in the DFW area. Yes. It was mentioned all over the radio that early morning. but there was a lot of UFO sightings, green lights in the sky.
+
+[02:35:43] Art Bell:  
+I know. I'm hearing a lot about it.
+
+[02:35:46] Caller 38 (Doc):  
+Yeah. It was. It was chaos.
+
+[02:35:48] Art Bell:  
+What is What is going on down there?
+
+[02:35:51] Caller 38 (Doc):  
+I don't know. It's pretty whack. I'll tell you something, man. I said I wouldn't tell anybody. I know somebody whose family member used to be in the military, CIA specifically, the Aurora Project. There are two.
+
+[02:36:05] Art Bell:  
+Ah, sir, would you turn your radio off, please?
+
+[02:36:09] Caller 38 (Doc):  
+Oh yes, sir. Why do I have to? Yeah, I'm sorry. There is two Auroas that are based in Dallas, Navy Dallas, and they're in underwater hangars, and they take off during certain hours of the week, late at night on Tuesdays and Thursdays.
+
+[02:36:26] Art Bell:  
+They do?
+
+[02:36:26] Caller 38 (Doc):  
+Yes.
+
+[02:36:27] Art Bell:  
+You said underwater hangars?
+
+[02:36:28] Caller 38 (Doc):  
+There's a runway that runs into a lake. It stretches, it goes like a hangar, not a hangar, but an aircraft carrier. It's a runway that goes along the lake, and at the end of it is the deepest part of the lake.
+
+[02:36:44] Art Bell:  
+How do you know all this?
+
+[02:36:47] Caller 38 (Doc):  
+Like I said, I I I met somebody who had a relative that was in the CIA, was part of a cleanup crew, and and is now out of the CIA because of all the BS, and you know is willing to spread it out. Also, when they do the testing, the thing is, is the whole area blacks out. Me and some friends went to go watch it, but it was too foggy. Someone else has seen it. They clear out the area around the lake. The lake has been supposedly contaminated as of three years ago when they were brought to the base, and now no one is allowed to fish in it, ski in it, go near it. There's a bike route around it, and that's it. At a certain time, at 3:20 every morning, yes, the lights around the lake, which is a park area, shut off.
+
+[02:37:44] Art Bell:  
+And that's to allow the aurora to rise from the water.
+
+[02:37:48] Caller 38 (Doc):  
+Well, yes, and they have four black, unmarked helicopters that go out and hover into the middle of the lake, which escort it over the city, and then that's when it leaves the city area.
+
+[02:38:01] Art Bell:  
+In the city of Dallas.
+
+[02:38:03] Caller 38 (Doc):  
+Yes, it was the aurora was hovering over the Pink Floyd laser light show the second night in Dallas at the at the Dallas Cowboy Stadium. It was during a major storm because they didn't think anybody would look up, but it was hovering right over it.
 
 [02:38:21] Art Bell:  
 Why would they want to take a chance at hovering in such a public location?
 
 [02:38:26] Caller 38 (Doc):  
-Because they they expected anybody that was going to look up at a Pink Floyd concert who was going to believe them. You've got a very good point there. And I have one question for you. Yes. The man on the time machines. Yes. I sent away for a catalog. Yes. Have you gotten yours yet? I am dying to see this. I want to know more about it. Yes, I've
+Because they they expected anybody that was going to look up at a Pink Floyd concert who was going to believe them.
 
-[02:38:49] Art Bell:  
-Got it here.
+[02:38:33] Art Bell:  
+You've got a very good point there.
+
+[02:38:35] Caller 38 (Doc):  
+And I have one question for you. Yes. The man on the time machines. Yes. I sent away for a catalog. Yes. Have you gotten yours yet? I am dying to see this. I want to know more about it.
+
+[02:38:48] Art Bell:  
+Yes, I've got it here.
 
 [02:38:49] Caller 38 (Doc):  
-Okay. And are they? They're not that expensive. Does it look practical? Look, I
+Okay. And are they? They're not that expensive. Does it look practical?
 
 [02:38:56] Art Bell:  
-Don't have the slightest idea. I just had them on the air, and the catalog is real. I've got one here. I can't tell you about the machine. I don't have a slightest idea. How do I do? Oh,
+Look, I don't have the slightest idea. I just had them on the air, and the catalog is real. I've got one here. I can't tell you about the machine. I don't have a slightest idea. How do I do? Oh,
 
 [02:39:05] Caller 38 (Doc):  
-I thought maybe it had pictures in it or something. Oh, it it does. It's got diagrams. Oh, really? Oh, yeah. And have you ordered one? Are you planning on to? No. No?
+I thought maybe it had pictures in it or something.
+
+[02:39:08] Art Bell:  
+Oh, it it does. It's got diagrams.
+
+[02:39:10] Caller 38 (Doc):  
+Oh, really?
+
+[02:39:10] Art Bell:  
+Oh, yeah.
+
+[02:39:11] Caller 38 (Doc):  
+And have you ordered one? Are you planning on to?
+
+[02:39:13] Art Bell:  
+No.
+
+[02:39:14] Caller 38 (Doc):  
+No?
 
 [02:39:14] Art Bell:  
 Not me.

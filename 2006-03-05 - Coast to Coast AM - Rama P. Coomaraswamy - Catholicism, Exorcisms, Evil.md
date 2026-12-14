@@ -439,10 +439,10 @@ Good morning, Art.
 Good morning.
 
 [00:30:46] Caller 8 (Jeff):  
-It's Jeff calling. I live about 80 miles north of Toronto. Welcome. I haven't spoken with you for about a year now, but oh, by the way, I live with seven felines, so I completely concur with your feeling with regards to them. Pinball is my favorite. He just loves to sleep in the. I
+It's Jeff calling. I live about 80 miles north of Toronto. Welcome. I haven't spoken with you for about a year now, but oh, by the way, I live with seven felines, so I completely concur with your feeling with regards to them. Pinball is my favorite. He just loves to sleep in the.
 
 [00:31:04] Art Bell:  
-Wouldn't have done this, sir, except I don't know. I'm just a soft touch.
+I wouldn't have done this, sir, except I don't know. I'm just a soft touch.
 
 [00:31:10] Caller 8 (Jeff):  
 Oh, I know, Art. The reason why I wanted to call tonight, I wanted to share with you a rather extraordinary, mysterious murder that took place either two weeks ago tonight or tomorrow morning in in Mexico, in the Yucatan Peninsula. There was a couple who had gone down to a resort from a small town north of Toronto for to celebrate their daughter's upcoming wedding, which was going to be taking place on the twenty second of February, and on the Monday morning they were everybody had congregated for breakfast. The parents weren't there. The staff went up and found the two people had had their throats slit. Wow. Yes. Why are you? Well, it has now turned into a rather international incident. I would imagine. Because what has happened is that immediately, the damnedest thing is is that nobody was questioned. The first thing that happened, the blood stains and everything that were on the in the hallways, coming from the room, were cleaned up. And the the federals immediately said that there is no way that it was done by any locals. That it must have been a professional hit. People who had been down in at this resort for a a previous wedding a couple of days earlier, they had they left and flew back here to Canada. And now we've got these two single moms from a place called Thunder Bay who are now being fingered as the as the most likely perpetrators of this hit.
@@ -2218,10 +2218,10 @@ And good evening, Father Coomaraswamy.
 Good evening.
 
 [02:15:34] Caller 26 (Brian):  
-I confess, I haven't heard the entirety of the conversation tonight, so I hope you don't mind my possibly retracing a little bit of ground. I thought maybe my question might be answered by the preceding caller, but it was not, in in as the case happened to be, because I thought perhaps that you may be a sedevacantist, as they're called. So I wanted to ask that I am
+I confess, I haven't heard the entirety of the conversation tonight, so I hope you don't mind my possibly retracing a little bit of ground. I thought maybe my question might be answered by the preceding caller, but it was not, in in as the case happened to be, because I thought perhaps that you may be a sedevacantist, as they're called. So I wanted to ask that
 
 [02:16:10] Rama P. Coomaraswamy:  
-A sedevacantist.
+I am a sedevacantist.
 
 [02:16:12] Caller 26 (Brian):  
 Okay, and because you made a comment concerning the Novus Ordo Missae, and commented to one of the callers that you didn't blame her for not attending that mass in the absence of a Roman Rite Tridentine mass, and it occurs to me that that really may be doing a disservice to to fellow Catholics, and
