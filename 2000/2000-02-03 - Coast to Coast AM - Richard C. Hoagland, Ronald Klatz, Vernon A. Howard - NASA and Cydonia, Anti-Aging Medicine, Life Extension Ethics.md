@@ -253,7 +253,7 @@ You know, I think this is another part of the the year that we're in, which is q
 Yeah,
 
 [00:23:35] Richard C. Hoagland:  
-We've done some calculations. I got some good data from Jim Deletoso and his folks over at Village Labs when we were in Phoenix several years ago. And one of the most remarkable things to me, and again, people are going to say, " Oh, there he goes again," is that it appeared over Phoenix at about eight o'clock, if my memory serves, but with Mars at exactly nineteen point five degrees above the western horizon.
+We've done some calculations. I got some good data from Jim Dilettoso and his folks over at Village Labs when we were in Phoenix several years ago. And one of the most remarkable things to me, and again, people are going to say, "Oh, there he goes again," is that it appeared over Phoenix at about eight o'clock, if my memory serves, but with Mars at exactly nineteen point five degrees above the western horizon.
 
 [00:24:01] Art Bell:  
 There he goes again.
