@@ -2774,10 +2774,10 @@ Hello.
 Hello.
 
 [03:05:12] Caller 8 (Cindy):  
-Hi, my name is Cindy and Dannion, I saw you a few weeks ago at the Marriott.
+Hi, my name is Cindy, and Dannion, I saw you a few weeks ago at the Marriott.
 
 [03:05:19] Art Bell:  
-A dumb Marriott. Where are you?
+Marriott? Where are you?
 
 [03:05:22] Caller 8 (Cindy):  
 I'm in West Los Angeles.
