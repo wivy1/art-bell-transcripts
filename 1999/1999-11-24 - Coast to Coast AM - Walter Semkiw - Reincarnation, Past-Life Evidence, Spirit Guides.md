@@ -1723,7 +1723,7 @@ Hello. Hello, Byron in San Mateo.
 Yes, sir.
 
 [02:24:54] Caller 10 (Byron):  
-On KSFo five sixty. Question for the doctor: Have you heard of the Michael Studies or read any of the books on the Michael Studies?
+On KSFO 560. Question for the doctor: Have you heard of the Michael Studies or read any of the books on the Michael Studies?
 
 [02:25:02] Walter Semkiw:  
 Yeah, actually, I know. I know somebody who wrote one of those books.
@@ -1939,10 +1939,7 @@ They're on that track.
 The scariest thing. You know what made me think that is that a neighbor that passed away, and a week after that, this is really odd. A little kitten came out of nowhere, and it went up to me and it stared at me. I looked at its eyes. It gave me a creepy feeling. Looked like I mean, it had that kind of like human. Yeah, it followed me.
 
 [02:39:03] Art Bell:  
-Recognize your neighbor
-
-[02:39:04] Art Bell:  
-In that?
+Recognize your neighbor in that?
 
 [02:39:04] Caller 13 (Robert):  
 It followed me around for months, and and my neighbor used to always talk to me. Won't talk to anybody else but me.
@@ -2071,10 +2068,7 @@ All right, well, you're confused because you won't turn your radio off. I don't 
 Hey, Art, it's Phil in New Hampshire.
 
 [02:43:00] Art Bell:  
-Hi
-
-[02:43:01] Art Bell:  
-Phil.
+Hi Phil.
 
 [02:43:01] Caller 15 (Phil):  
 Happy Thanksgiving. And
@@ -2298,10 +2292,7 @@ Yeah, I guess the other thing I was going to ask you was, how do you know which 
 That.
 
 [02:51:16] Art Bell:  
-Oh, there is no method to my madness. There's just madness. Usually, I try and follow a kind of a logical progression of what lines I
-
-[02:51:27] Art Bell:  
-Pick up.
+Oh, there is no method to my madness. There's just madness. Usually, I try and follow a kind of a logical progression of what lines I pick up.
 
 [02:51:27] Caller 19 (Dave):  
 Yeah, because I gave him trying to figure out. Because I figured I call a couple times where I was on hold and the phone would just ring and ring and East of the Rockies the next one and then you pick up first time caller line or something like that.
@@ -2404,6 +2395,3 @@ All right.
 
 [02:53:37] Art Bell:  
 Happy Thanksgiving. Good night.
-
-[02:54:09] Unknown Speaker 10:  
-Okay.
