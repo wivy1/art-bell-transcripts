@@ -3249,310 +3249,321 @@ Let it go.
 [02:36:47] Art Bell:  
 All right. Well, I appreciate the call, and all I guess I can say is, aren't we all glad he's not sitting there? And on that note, to our alien line, I think we've got an alien here. Hello. Hello. Yes, you are an alien, eh?
 
-[02:37:09] Unknown Speaker 18:  
-Yes, I am. I am from Star System Zero Nine Point Zero Two, Universe Ninety Eight, Galaxy Seven. I'm Commander. I
+[02:37:09] Caller 32:  
+Yes, I am. I am from Star System Zero Nine Point Zero Two, Universe Ninety Eight, Galaxy Seven. I'm Commander.
 
 [02:37:16] Art Bell:  
+I
+
 Know where that is, and you're a commander.
 
-[02:37:19] Unknown Speaker 18:  
+[02:37:19] Caller 32:  
 Yes, of Exhibition Three, Operation
 
-[02:37:20] Art Bell:  
-Lightsaber. oh. sounds a little like Apocalypse Now. If we don't do something, eh? Well,
+[02:37:20] Caller 32:  
+Lightsaber.
 
-[02:37:28] Unknown Speaker 19:  
+[02:37:21] Art Bell:  
+oh. sounds a little like Apocalypse Now. If we don't do something, eh? Well,
+
+[02:37:28] Caller 32:  
 When we first arrived here, we got hit by lightning and we crashed in a place called Roswell.
 
 [02:37:35] Art Bell:  
 Ah, well, there's a big debate, and maybe you can settle that. If some say Roswell, some say Socorro, and you're telling us, in fact, it was Roswell.
 
-[02:37:45] Unknown Speaker 18:  
+[02:37:45] Caller 32:  
 Well, our ship crashed in Roswell. The other one crashed in Socorro.
 
 [02:37:50] Art Bell:  
 And then the story goes on that you had these little boxes. Now, do you have six fingers and six toes?
 
-[02:37:57] Unknown Speaker 18:  
+[02:37:57] Caller 32:  
 Yes, I do.
 
 [02:37:58] Art Bell:  
 You do? Yep. How do you manage? I mean, don't people notice that?
 
-[02:38:02] Unknown Speaker 18:  
+[02:38:02] Caller 32:  
 No, I can tuck one under, in like in my gloves.
 
 [02:38:05] Art Bell:  
 Oh, I see.
 
-[02:38:06] Unknown Speaker 18:  
+[02:38:06] Caller 32:  
 Have to wear gloves wherever I go.
 
 [02:38:08] Art Bell:  
 That would work. and of course, your shoes might have to be a little larger, wider, that is.
 
-[02:38:15] Unknown Speaker 18:  
+[02:38:15] Caller 32:  
 Yeah, they have to special order my shoes.
 
 [02:38:16] Art Bell:  
 I see, and so you sound young. I mean, the crash, of course, was back in the forties. So
 
-[02:38:25] Unknown Speaker 18:  
+[02:38:25] Caller 32:  
 Well, I had to alter my voice to sound more like
 
-[02:38:29] Unknown Speaker 19:  
-Human. That would make sense. Well, okay, so you you implied that something is coming up for Earth that we've got to try to avoid, or you're going to help us avoid?
+[02:38:29] Caller 32:  
+Human.
 
-[02:38:41] Unknown Speaker 18:  
+[02:38:30] Art Bell:  
+That would make sense. Well, okay, so you you implied that something is coming up for Earth that we've got to try to avoid, or you're going to help us avoid?
+
+[02:38:41] Caller 32:  
 No, negative.
 
 [02:38:43] Art Bell:  
 You're not going to help us.
 
-[02:38:44] Unknown Speaker 18:  
+[02:38:44] Caller 32:  
 No, it's kind of grim.
 
 [02:38:46] Art Bell:  
 Grim.
 
-[02:38:46] Unknown Speaker 18:  
+[02:38:46] Caller 32:  
 We're here to extract blood plasma
 
 [02:38:49] Art Bell:  
 Because
 
-[02:38:49] Unknown Speaker 18:  
+[02:38:49] Caller 32:  
 We use that by we need to take that back to our home planet and we pump it into our the turbines which pump out steam into our atmosphere.
 
 [02:38:59] Art Bell:  
 You use blood for energy?
 
-[02:39:01] Unknown Speaker 18:  
+[02:39:01] Caller 32:  
 Well, that's what we survive on by inhaling the blood plasma.
 
 [02:39:05] Art Bell:  
 Oh, that sucks.
 
-[02:39:07] Unknown Speaker 18:  
+[02:39:07] Caller 32:  
 And so we need that because we don't have a diet. We don't eat. We simply survive by inhaling the blood plasma that's in our atmosphere that has slowly depleted over the years, much like your ozone layer.
 
 [02:39:18] Art Bell:  
 So, in other words, we're nothing but a bunch of atmospheric refreshers to you.
 
-[02:39:26] Unknown Speaker 18:  
+[02:39:26] Caller 32:  
 Yes, that's
 
 [02:39:28] Art Bell:  
 That's that's disgusting. That's really disgusting. You know, can you imagine that we think would think of that as disgusting?
 
-[02:39:38] Unknown Speaker 18:  
+[02:39:38] Caller 32:  
 Yes, but for us, it's rather, it's a
 
 [02:39:41] Art Bell:  
 Life and death.
 
-[02:39:41] Unknown Speaker 18:  
+[02:39:41] Caller 32:  
 Wonderful scent.
 
 [02:39:44] Art Bell:  
 Blood? Well, does it have to be human, or will animal blood?
 
-[02:39:49] Unknown Speaker 18:  
+[02:39:49] Caller 32:  
 Only cattle. Only cattle, because the blood plasma is very similar to human.
 
 [02:39:54] Art Bell:  
 So, in other words, that answers the mutilation question.
 
-[02:40:00] Unknown Speaker 18:  
+[02:40:00] Caller 32:  
 Oh well, I guess it would. I never thought of that.
 
 [02:40:04] Art Bell:  
 What do you mean you never thought of it?
 
-[02:40:05] Unknown Speaker 18:  
+[02:40:05] Caller 32:  
 Well, I never thought of it that way.
 
 [02:40:07] Art Bell:  
 Well, aren't you part of the people that are doing it?
 
-[02:40:10] Unknown Speaker 18:  
+[02:40:10] Caller 32:  
 Yes, but there are other species also that need that too. We're not the only. We're not the only ones that we're at war right now, also with other other species.
 
 [02:40:20] Art Bell:  
 This is really the worst yet.
 
-[02:40:21] Unknown Speaker 18:  
+[02:40:21] Caller 32:  
 And one time, you guys, it was even caught on a video of a space shuttle, one of our missiles.
 
 [02:40:28] Art Bell:  
 Ah, you're referring to STS 48.
 
-[02:40:31] Unknown Speaker 18:  
+[02:40:31] Caller 32:  
 Yes.
 
 [02:40:32] Art Bell:  
 That was one of yours.
 
-[02:40:34] Unknown Speaker 18:  
+[02:40:34] Caller 32:  
 Yes. But we missed.
 
 [02:40:40] Art Bell:  
-Well, it's. We're
+Well, it's.
 
-[02:40:42] Unknown Speaker 18:  
+[02:40:41] Caller 32:  
+We're
+
+[02:40:42] Caller 32:  
 Doing the best we can.
 
 [02:40:44] Art Bell:  
 Yeah, sounds like it. Well, look, I appreciate. I guess I appreciate your call. It's a hell of a way to end up the start the weekend. Thank you very much. So. We're nothing but a bunch of atmospheric replenishers, ultimately. A wild card line. You're on the air.
 
-[02:41:10] Caller 32:  
+[02:41:10] Caller 33:  
 Art, I just need your fax number.
 
 [02:41:13] Art Bell:  
 What will you do with it?
 
-[02:41:15] Caller 32:  
+[02:41:15] Caller 33:  
 I've got something I want to fax you on Dreamland on Sunday.
 
 [02:41:18] Art Bell:  
 Okay, it's no more than three pages. That's the maximum.
 
-[02:41:22] Caller 32:  
+[02:41:22] Caller 33:  
 It's only two, so.
 
 [02:41:23] Art Bell:  
 All right. Area code seven zero two. Seven two seven. Eight four nine nine.
 
-[02:41:32] Caller 32:  
+[02:41:32] Caller 33:  
 Thank you. Have a good weekend.
 
 [02:41:34] Art Bell:  
 Yep, you too. And my internet address is Art Bell at aol dot com. No spaces in there, folks. Art A R T B E L L at aol dot com. Wildcard line, you're on the air. Well, you would have been, but you have a bad phone. First time caller line. You're on the air.
 
-[02:42:03] Caller 33 (Don):  
+[02:42:03] Caller 34 (Don):  
 Hi, is this the immortal line?
 
 [02:42:04] Art Bell:  
 Oh, I'm sorry. Yes, yes, of course. Bad me, immortal. Yes, you're an immortal.
 
-[02:42:10] Caller 33 (Don):  
+[02:42:10] Caller 34 (Don):  
 Yes, I am, as a matter of fact.
 
 [02:42:11] Art Bell:  
 And for how long have you been with us?
 
-[02:42:13] Caller 33 (Don):  
+[02:42:13] Caller 34 (Don):  
 I've only been around for about 35 years.
 
 [02:42:16] Art Bell:  
 Well, then you're like the other guy. How do you know you're immortal?
 
-[02:42:19] Caller 33 (Don):  
+[02:42:19] Caller 34 (Don):  
 Well, I'll tell you, Art. I when I was two or three years old, there's a couple of reasons actually that I know.
 
 [02:42:26] Art Bell:  
 What is it?
 
-[02:42:27] Caller 33 (Don):  
+[02:42:27] Caller 34 (Don):  
 Come across a few people who've been able to see, the auras around people.
 
 [02:42:32] Art Bell:  
 Yes.
 
-[02:42:33] Caller 33 (Don):  
+[02:42:33] Caller 34 (Don):  
 And what they look like.
 
 [02:42:34] Art Bell:  
 Yes.
 
-[02:42:35] Caller 33 (Don):  
+[02:42:35] Caller 34 (Don):  
 And when I was about two or three years old, I saw a very, very old gentleman who called me over to him. I was at a park with my mom.
 
 [02:42:43] Art Bell:  
 Yeah.
 
-[02:42:44] Caller 33 (Don):  
+[02:42:44] Caller 34 (Don):  
 And he told me that I was immortal, and I asked my mom what that meant, and she told me that well, it means you're not going to die. And I said, well, she said, well, why? What did? Where did you hear that? And I pointed to the guy, and I said, well, he told me that I was. So she went over and talked to him, and you know, that's that that I don't know exactly what she said to him or anything, but I'm sure he's long gone. And there was there was another time I was walking around in a mall, and there was a girl there that obviously had the same condition that could she could see auras. Yes. And out of the blue, she just blurted out, " Hey, that guy's immortal," and she was pointing right at me, and I didn't even know who this was.
 
 [02:43:27] Art Bell:  
 A mall immortal.
 
-[02:43:29] Caller 33 (Don):  
+[02:43:29] Caller 34 (Don):  
 Well. that's just where that happened, Art.
 
 [02:43:36] Art Bell:  
 Well, have you ceased aging?
 
-[02:43:39] Caller 33 (Don):  
+[02:43:39] Caller 34 (Don):  
 Well, actually, I've asked people in the past few years how old I look when they ask how old I am, and they say, " Well, you look about twenty-eight, twenty-nine."
 
 [02:43:45] Art Bell:  
 Yeah, but how can you be sure that you won't get to be like forty and speed rot?
 
-[02:43:51] Caller 33 (Don):  
+[02:43:51] Caller 34 (Don):  
 I expect to be around a long time.
 
 [02:43:52] Art Bell:  
 The old picture of Dorian Gray, you know.
 
-[02:43:54] Unknown Speaker 20:  
+[02:43:54] Unknown Speaker 18:  
 No,
 
-[02:43:54] Caller 33 (Don):  
+[02:43:54] Caller 34 (Don):  
 No, no. I, I, I believe I have a mission, and I believe I know what it is.
 
 [02:43:58] Art Bell:  
 And.
 
-[02:43:59] Caller 33 (Don):  
+[02:43:59] Caller 34 (Don):  
 And I can't tell you what it is.
 
 [02:44:00] Art Bell:  
 Oh, oh!
 
-[02:44:02] Caller 33 (Don):  
+[02:44:02] Caller 34 (Don):  
 But I can tell you this. Remember this phone call, because in a few years my mission will begin, and everyone will know who I am.
 
 [02:44:12] Art Bell:  
 Ah, oh, that will be ominous sounding to the the religious people out there. We will remember your your call, though, sir.
 
-[02:44:21] Caller 33 (Don):  
+[02:44:21] Caller 34 (Don):  
 I will say my name is Don. That's not my name.
 
 [02:44:24] Art Bell:  
 That's not the
 
-[02:44:24] Caller 33 (Don):  
+[02:44:24] Caller 34 (Don):  
 Name I'll use.
 
 [02:44:28] Art Bell:  
 All right. but all right. Well, listen, we gotta go.
 
-[02:44:30] Caller 33 (Don):  
+[02:44:30] Caller 34 (Don):  
 Already.
 
 [02:44:31] Art Bell:  
 We are limited in our time here. I'm sorry to say, east of the Rockies, you're on the air without a lot of time.
 
-[02:44:36] Caller 34 (Mike):  
+[02:44:36] Caller 35 (Mike):  
 Hallelujah! This is Mike in Madison. Last chance to say something.
 
 [02:44:43] Art Bell:  
 Yes, Mike.
 
-[02:44:43] Caller 34 (Mike):  
+[02:44:43] Caller 35 (Mike):  
 Mr. Bell, why don't you seek out, and maybe I'll help you if you need help on this, a decent climatologist who can really enlighten us as to what's really going on with the weather.
 
 [02:44:55] Art Bell:  
 Mike, if you can help, you know I'll do it.
 
-[02:44:57] Caller 34 (Mike):  
+[02:44:57] Caller 35 (Mike):  
 Okay. Well, I hear the music creeping in.
 
 [02:45:01] Art Bell:  
 And so, Mike from Madison, Wisconsin, gets the honors this morning.
 
-[02:45:06] Caller 34 (Mike):  
+[02:45:06] Caller 35 (Mike):  
 To all the people who either love it or hate it. Good night, America.
 
 [02:45:14] Art Bell:  
