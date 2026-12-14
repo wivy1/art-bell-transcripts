@@ -62,7 +62,7 @@ Yes, that is what I'm trying to figure out. And as the very brief captions point
 What do you figure such an operation would cost?
 
 [00:12:01] Peter Davenport:  
-Well, I have pinned it out, and this is why the whole thing is a bit mysterious. It's got to be a million-dollar operation. Those whales consume, I'm told, between 20 and 50 kilograms of fish every day in captivity, and that fish runs, let's say, in rough round figures, between one and two dollars per pound. So we're talking hundreds of dollars per day of board for these or these organisms, these whales, and there are about 12 to 16 of them. Now, it is unexplained at this point who picked up the tab for those whales, but even at this early part or early point in their rehabilitation, it looks like a government job. I know a very few organizations, let's say, aquariums, that have that kind of budget to commit to the resurrection of whales, only to release them 13 months ago.
+Well, I have pinned it out, and this is why the whole thing is a bit mysterious. It's got to be a $1 million operation. Those whales consume, I'm told, between 20 and 50 kilograms of fish every day in captivity, and that fish runs, let's say, in rough round figures, between $1 and $2 per pound. So we're talking hundreds of dollars per day of board for these or these organisms, these whales, and there are about 12 to 16 of them. Now, it is unexplained at this point who picked up the tab for those whales, but even at this early part or early point in their rehabilitation, it looks like a government job. I know a very few organizations, let's say, aquariums, that have that kind of budget to commit to the resurrection of whales, only to release them 13 months ago.
 
 [00:12:59] Art Bell:  
 Our government, our government is not like that. They're not in the whale saving business.
@@ -74,7 +74,7 @@ That is the other mystery: who would do this? And in view of the fact that the w
 Yeah, Black Hawks are not Geo Metros. They cost money to operate.
 
 [00:13:24] Peter Davenport:  
-That's right, and I've been told that a Black Hawk helicopter, a UH-60 Black Hawk, costs somewhere between two thousand and six thousand, maybe even eight thousand dollars per flight hour, depending on the conditions in which it flies.
+That's right, and I've been told that a Black Hawk helicopter, a UH-60 Black Hawk, costs somewhere between $2,000 and $6,000, maybe even $8,000 per flight hour, depending on the conditions in which it flies.
 
 [00:13:37] Art Bell:  
 Holy moly!
@@ -104,7 +104,7 @@ Cut to the bottom line: there were three large helicopters, military helicopters
 All right, and clearly now, folks, I'm sitting here looking at it. You can see that the pictures came out quite well. You can see this whale actually in midair being dropped from a Black Hawk helicopter out at sea. It's the damnedest thing you ever saw. Go to my website, go down to Peter Davenport's name, and click on it. You'll get photographs. It's astounding.
 
 [00:17:05] Peter Davenport:  
-It is quite a mystery, Art. And one thing I want to point out is that it appears to be at first blush, anyway, on the face of it, a civilian operation. At least it may have started that way, and I pose the question to my listeners: Have you ever tried to get a piece of military equipment for a civilian operation? It is almost impossible. And moreover, can you imagine what a general's response would be if you went to him and you said, General, I want to borrow three of your twelve million dollar helicopters to deliver some sick fish?
+It is quite a mystery, Art. And one thing I want to point out is that it appears to be at first blush, anyway, on the face of it, a civilian operation. At least it may have started that way, and I pose the question to my listeners: Have you ever tried to get a piece of military equipment for a civilian operation? It is almost impossible. And moreover, can you imagine what a general's response would be if you went to him and you said, General, I want to borrow three of your $12 million helicopters to deliver some sick fish?
 
 [00:17:39] Art Bell:  
 No, no way in hell. No, no way in hell. No way in hell. Cannot imagine. There's only one way, and that is if, in that 13 months, our military did some very, very serious. Well, I don't know what they were up to
@@ -149,7 +149,7 @@ That is the question. I presume, Art, that there are people out there who may kn
 Well, we had to have the photographs. I mean, you couldn't come on the air and say this and have people believe you without the photographs. I mean, that was just really important. So go take a look, folks. Whale coming right out of a Black Hawk. No kidding.
 
 [00:23:33] Peter Davenport:  
-What would induce the military to spend the type of money that would be necessary to rescue, to house, to feed, to medicate, and rehabilitate 16 whales? Only then to turn around and spend, by my calculation, Art, those eight flights by three helicopters, 150 miles offshore or so. I estimate cost the American taxpayer somewhere between a quarter million and a half a million dollars. That is a sizable tax fare. Why, for example, would the people who possessed those animals or who had medicated them for those thirteen months not simply open the gate to their pen and let them swim out under their own steam? Somebody, I reason, was terribly interested in those whales to house them for the well over a year, and then, moreover, to carry them out in very fancy machines, risking the crews and the machines themselves. Black Hawk helicopters, I understand, go for somewhere between ten million and twenty million dollars, depending on the model. Now, why would anybody in his right mind fly one of those craft 150 miles from shore, if the captions to the photographs are correct, 150 miles from shore, only to drop the cetacean in the water and then fly back to shore and get another one and do it over again? There's got to be some reason somebody was terribly interested in those animals.
+What would induce the military to spend the type of money that would be necessary to rescue, to house, to feed, to medicate, and rehabilitate 16 whales? Only then to turn around and spend, by my calculation, Art, those eight flights by three helicopters, 150 miles offshore or so. I estimate cost the American taxpayer somewhere between $250,000 and $500,000. That is a sizable tax fare. Why, for example, would the people who possessed those animals or who had medicated them for those thirteen months not simply open the gate to their pen and let them swim out under their own steam? Somebody, I reason, was terribly interested in those whales to house them for the well over a year, and then, moreover, to carry them out in very fancy machines, risking the crews and the machines themselves. Black Hawk helicopters, I understand, go for somewhere between $10 million and $20 million, depending on the model. Now, why would anybody in his right mind fly one of those craft 150 miles from shore, if the captions to the photographs are correct, 150 miles from shore, only to drop the cetacean in the water and then fly back to shore and get another one and do it over again? There's got to be some reason somebody was terribly interested in those animals.
 
 [00:25:10] Art Bell:  
 Well, you can imagine, I suppose, that if they were going to rebeach themselves, or if there was a concern about their rebeaching, taking you know taking them 150 miles out might lessen that possibility because they'd have to go an awful long way to rebeach themselves. That's the only thing I could think of off the top of my head,
@@ -161,7 +161,7 @@ Now there is a very good observation that I have to admit had not occurred to me
 Well, all right, I can tell you this. Look, I went and I visited the Air National Guard in Alaska, and I can tell you this: they do not fire up a Black Hawk and go out on a rescue, even a rescue mission, Peter, without a very very serious reason because of the cost. It is tremendously costly to fly them, as you have pointed out. So, right, I just you know I think the overall question of why our military would be involved at all under any circumstances with whales for a 15-month period of time-I think that's just beyond my understanding.
 
 [00:26:27] Peter Davenport:  
-Yes, the fact that they were not destroyed, the fact that they had bent tails, and I'll come back to that point in just a moment. The fact that somebody on very short notice had some mad money totaling at least a million dollars-I calculate probably more-to throw at a group of whales. Now, if it had been some kind of commercial operation, it's almost understandable. They had a group of whales, they would train them for performances and so on and so forth. But in this case, if we can believe the caption, if we can believe the photo, they were treated for over a year, only to be released to the wild again. Now, of course, we can't rule out that there might have been somebody with a magnanimous streak to his soul or her soul, who has a love for cetaceans. I think most human beings do, certainly a respect, and decided to treat these animals well. That is certainly possible. In fact, it could be said of the government. Maybe they have some kind of fund for resurrecting injured animals like this. However, let's go back to the bent tail for just a moment, Art.
+Yes, the fact that they were not destroyed, the fact that they had bent tails, and I'll come back to that point in just a moment. The fact that somebody on very short notice had some mad money totaling at least $1 million-I calculate probably more-to throw at a group of whales. Now, if it had been some kind of commercial operation, it's almost understandable. They had a group of whales, they would train them for performances and so on and so forth. But in this case, if we can believe the caption, if we can believe the photo, they were treated for over a year, only to be released to the wild again. Now, of course, we can't rule out that there might have been somebody with a magnanimous streak to his soul or her soul, who has a love for cetaceans. I think most human beings do, certainly a respect, and decided to treat these animals well. That is certainly possible. In fact, it could be said of the government. Maybe they have some kind of fund for resurrecting injured animals like this. However, let's go back to the bent tail for just a moment, Art.
 
 [00:27:36] Art Bell:  
 All right.
@@ -254,7 +254,7 @@ And then wouldn't that account also for the military's intense interest in this 
 That is certainly the next step in the chain of logic, in my opinion. But I would invite people to look at those photographs on your websites. I think after they've analyzed them carefully for perhaps five or ten minutes and they've read the captions and they've sat and ruminated on what the significance of that photograph is, and all of the facts that are reported about it. I will be very curious to know whether I am crazy or whether there's something very special about this photograph that does not meet the eye and which could be potentially very deep, very profound.
 
 [00:37:06] Art Bell:  
-All right, we're running out of time. If you would like a response from anybody out there, how would they get the response to you? And don't forget, folks, five or ten dollar donations to the above address or the address you're about to hear would be very much appreciated for the work Peter's doing. It's a nonprofit organization.
+All right, we're running out of time. If you would like a response from anybody out there, how would they get the response to you? And don't forget, folks, $5 or $10 donations to the above address or the address you're about to hear would be very much appreciated for the work Peter's doing. It's a nonprofit organization.
 
 [00:37:20] Peter Davenport:  
 And let me say we are terribly grateful to those people who've been sending donations. All right, we've been overwhelmed, and we're preparing a little package to send out to those people to say thanks very much to them. We have just been swamped with
@@ -1373,7 +1373,7 @@ You know, there's one thing I would like to talk about, and that is the wonderfu
 I remember that.
 
 [01:43:04] Pamela Stonebrooke:  
-Yeah. Well, I only got two hundred dollars, but I got hundreds of more letters, and I wasn't able to press a CD. But I took some of my own money when I lost the last job, and it was about the time of the Roswell 50th anniversary.
+Yeah. Well, I only got $200, but I got hundreds of more letters, and I wasn't able to press a CD. But I took some of my own money when I lost the last job, and it was about the time of the Roswell 50th anniversary.
 
 [01:43:18] Art Bell:  
 Boy, bad timing.
@@ -1451,7 +1451,7 @@ And what I'll do for the people that sent me a dollar, if they send me their nam
 That's very generous, especially for a buck.
 
 [01:45:18] Pamela Stonebrooke:  
-Well, no, but the thing is, the people that sent me the dollar, that they can have the cassette for eight dollars. That includes shipping and handling. Anyone else that wants it can get it for fifteen, including shipping and handling. And I paid for all the mastering myself. The J cards are really high quality, and the songs are great. I've got a song called The Heart of the Gray Matter that it's so moving. One of the women in my support group came up and started crying. She says, "I can't believe that song is so healing, and it talks about what it's like to be waiting for an experience to occur."
+Well, no, but the thing is, the people that sent me the dollar, that they can have the cassette for $8. That includes shipping and handling. Anyone else that wants it can get it for $15, including shipping and handling. And I paid for all the mastering myself. The J cards are really high quality, and the songs are great. I've got a song called The Heart of the Gray Matter that it's so moving. One of the women in my support group came up and started crying. She says, "I can't believe that song is so healing, and it talks about what it's like to be waiting for an experience to occur."
 
 [01:45:53] Art Bell:  
 What did you write any songs about him?

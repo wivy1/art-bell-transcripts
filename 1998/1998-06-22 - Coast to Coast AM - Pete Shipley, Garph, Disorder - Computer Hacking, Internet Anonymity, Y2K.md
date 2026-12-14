@@ -1052,7 +1052,7 @@ All right, look, we were at the bottom of the hour, so I'm going to break it her
 From the Kingdom of Nye. This is Coast to Coast AM with Art Bell from east of the Rockies. Caller at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:29:06] Art Bell:  
-Thank you. I'm always interrupting my own announcer. Great, huh? We've got hackers on the air this morning. Real thing. Disorder Shipley and Garph. They know the people who testified in front of the Senate not long ago that the entire internet could be brought down in about 20 minutes. We'll talk about fear of hackers here in a moment, and why there's fear of hackers. I know why there is. As mentioned on numerous occasions, I use Snappy from Play Incorporated, a computer peripheral to put pictures on my website. Snappy really is an amazing piece of equipment. For a mere 99 bucks, it's a must-have for anybody who owns a PC. It allows you to obtain spectacular high-res pictures from any camcorder, VCR, or TV. But this company never quits. Now comes Snappy Deluxe 3.0, like the original, but it also captures moving video clips and gives you a virtual graphics studio full of professional software programs. Because of the high-res capabilities, Snappy spans the bridge between your PC and all those other electronic gadgets you've got at home. Using a live camcorder, listen now, Snappy is able to capture images with resolutions as high as 1500 by 1125. The only other way to do that is with a digital camera costing more than a thousand dollars. See the Snappy at your local computer store. Get all the details on it and other great Play products, and they do have other great products on their website at `www.play.com`, P-L-A-Y dot com. Then, drop into your local computer store and see a Snappy. Bring your checkbook. There's no way you'll leave without one.
+Thank you. I'm always interrupting my own announcer. Great, huh? We've got hackers on the air this morning. Real thing. Disorder Shipley and Garph. They know the people who testified in front of the Senate not long ago that the entire internet could be brought down in about 20 minutes. We'll talk about fear of hackers here in a moment, and why there's fear of hackers. I know why there is. As mentioned on numerous occasions, I use Snappy from Play Incorporated, a computer peripheral to put pictures on my website. Snappy really is an amazing piece of equipment. For a mere 99 bucks, it's a must-have for anybody who owns a PC. It allows you to obtain spectacular high-res pictures from any camcorder, VCR, or TV. But this company never quits. Now comes Snappy Deluxe 3.0, like the original, but it also captures moving video clips and gives you a virtual graphics studio full of professional software programs. Because of the high-res capabilities, Snappy spans the bridge between your PC and all those other electronic gadgets you've got at home. Using a live camcorder, listen now, Snappy is able to capture images with resolutions as high as 1500 by 1125. The only other way to do that is with a digital camera costing more than $1,000. See the Snappy at your local computer store. Get all the details on it and other great Play products, and they do have other great products on their website at `www.play.com`, P-L-A-Y dot com. Then, drop into your local computer store and see a Snappy. Bring your checkbook. There's no way you'll leave without one.
 
 [01:31:54] Art Bell:  
 All right, Disorder, Shipley and Garph back again. We're going to talk a little bit about the fear of hacking. So let's talk about that. You guys, look. Let me tell you one thing first. I've got in my home five, count 'em, five computers. I've got all kinds of personal, business information on those computers. And one fear everybody has is somehow somebody's going to get to all your personal information and use it against you. It's a natural fear. Anybody want to comment?
@@ -2771,13 +2771,13 @@ You could do that.
 How much would it cost? How much is it worth to you to fix the credit?
 
 [02:50:30] Art Bell:  
-Well, it depends on how bad your credit is. It could be worth. Fifty thousand dollars. Could be worth that much, depending.
+Well, it depends on how bad your credit is. It could be worth. $50,000. Could be worth that much, depending.
 
 [02:50:34] Pete Shipley:  
-Half a million. Well, if you had that money, you wouldn't have bad credit.
+$500,000. Well, if you had that money, you wouldn't have bad credit.
 
 [02:50:39] Art Bell:  
-That's a good point. But I mean, if you've got say half a million dollars or a million dollars in bad business deals and bad credit and all the rest of it, $50,000 might be pretty reasonable.
+That's a good point. But I mean, if you've got say $500,000 or $1 million in bad business deals and bad credit and all the rest of it, $50,000 might be pretty reasonable.
 
 [02:50:52] Pete Shipley:  
 Well, $50,000 won't just go bankrupt for a few years.
@@ -4100,10 +4100,10 @@ Fires have burned about 100,000 acres of land since Memorial Day, leaving much o
 Florida's wildfires are the result of two months of desert-like conditions. The drought has wiped out 90 percent of the corn crop in North Florida. And Agriculture Commissioner Bob Crawford, says hay, peanut, cotton, watermelon, and soybean crops are taking a beating.
 
 [03:54:49] Bob Crawford:  
-We estimate the damage at this point to be in excess of a hundred million dollars, and losses continue to mount on an hourly basis.
+We estimate the damage at this point to be in excess of $100 million, and losses continue to mount on an hourly basis.
 
 [03:54:58] Rick Flagg:  
-Ten million dollars worth of timber has gone up in smoke, and the lack of hay is forcing ranchers to dump their cattle at fire sale prices. Crawford says the state is under siege, and the situation is getting desperate. Rick Flagg for CBS News, Tallahassee.
+$10 million worth of timber has gone up in smoke, and the lack of hay is forcing ranchers to dump their cattle at fire sale prices. Crawford says the state is under siege, and the situation is getting desperate. Rick Flagg for CBS News, Tallahassee.
 
 [03:55:11] Frank Settipani:  
 United Nations inspectors reportedly found evidence that Iraq armed missile warheads with nerve gas just before the Gulf War. The Washington Post says the evidence was detected by Army experts who looked at warhead fragments collected last March. Four hundred of Linda McCartney's friends and relatives got together in New York last night for a memorial service, Peter Haskell of CBS radio station WCBS has that.
