@@ -417,10 +417,10 @@ We can see your balloons, but not you. You're over, you're like north of our hou
 Negative. I'm over residential areas. Over.
 
 [00:24:18] Carol:  
-Okay, you're over Paul's 30s. What direction are you heading right now?
+Okay, you're over Palos Verdes. What direction are you heading right now?
 
 [00:24:23] Larry Walters:  
-Let's see. I'm east of Paul's 30s. I'm almost just kind of right now. I'm just immobile. I'm kind of stabilized right here.
+Let's see. I'm east of Palos Verdes. I'm almost just kind of right now. I'm just immobile. I'm kind of stabilized right here.
 
 [00:24:36] Carol:  
 It's moving. You're just in one spot. You're right. You're over us. We can see you. So you got to be. You have to be kind of north. You're a little north of our house. Can you see anything besides just houses only?
@@ -453,7 +453,7 @@ Well, you try to come down slowly, and you can always, if you start coming down 
 Altitude, four thousand seven hundred fifty feet. All systems are normal up here.
 
 [00:26:24] Carol:  
-You're coming down to the South Asia area now. But I can't promise you what they're... What? How many ruins are there in the area?
+You're coming down to the San Pedro area now. But I can't promise you what they're... What? How many ruins are there in the area?
 
 [00:26:33] Larry Walters:  
 Forty-four? I believe forty-four, yeah. Forty-two, I think, or forty-four.
@@ -504,7 +504,7 @@ Yeah, I can hear you. Over. Now Carol, let's switch to channel 14. Over.
 Alrighty.
 
 [00:28:25] REACT Operator:  
-KLW 901-6202, this is Naniaga REAC, KBW 8882, unit 66, sir, have you identified your location? Unit six six sir, you identify your location at this time.
+KLW 91602, this is Santiago REACT, KBW 8882, unit 66, sir, have you identified your location? Unit six six sir, you identify your location at this time.
 
 [00:28:35] Larry Walters:  
 Ah, I can from my altitude, which is approximately 13,000 feet, I'm over an airport. I think it's Long Beach Airport. Over, they should have me on radar. Over.
@@ -516,19 +516,31 @@ Roger. What kind of assistance can I obtain for you? This location isn't equippe
 Ah, I'm down into a gradual descent, and we're on the descent. I don't know, and I can see a few. I believe I see the interchange of the. I can see the ports of Los Angeles. I can see a freeway, which is probably a four or five. So that would make it to Long Beach Freeway. I mean, the Long Beach Airport. Hold on.
 
 [00:29:27] REACT Operator:  
-KLW-901-602, say again your point of departure.
+KLW-91602, say again your point of departure.
 
 [00:29:32] Larry Walters:  
-My point of departure was 1633, left 77. Two.
+My point of departure was 1633 West 7th Street, San Pedro.
 
-[00:29:34] REACT Operator:  
-Do you have sideband
+[00:29:41] REACT Operator:  
+Sir, if you're at 13,000 feet in the air, what airport did you take off from?
+
+[00:29:49] Larry Walters:  
+This is KLW-91602. I'm having difficulty picking up your signal. Over. Could you please repeat?
+
+[00:29:57] REACT Operator:  
+KLW-91602, do you have sideband capability?
 
 [00:30:02] Larry Walters:  
-I'm talking with a 5-watt portable TV handheld unit. Over.
+I'm talking with a 5-watt portable CB handheld unit. Over.
 
 [00:30:09] Ground Crew:  
-Breaking into conversation, this is KRR 91405, ground control of... Am I being copied, over? The closest airport would be... We are determined that Florence would be the closest, Florence airport would be closest from my departure.
+Breaking into conversation, this is KRR 91405, ground control of, [unclear: craft], of- Am I being copied, over?
+
+[00:30:25] REACT Operator:  
+What airport did you depart from?
+
+[00:30:27] Larry Walters:  
+The closest airport would be... [unclear] Torrance would be the closest. Torrance Airport would be closest from my departure.
 
 [00:30:39] Mark Barry:  
 Mr. Bell.
@@ -570,19 +582,19 @@ Yeah, go ahead.
 Okay.
 
 [00:31:45] REACT Operator:  
-Airplane, the name of the airport.
+Say again the name of the airport?
 
 [00:31:47] Larry Walters:  
-Point, point, airport.
+Torrance. Torrance Airport.
 
 [00:31:48] REACT Operator:  
-Roger, that's fine. Sir, can you give me the direction of your trip?
+Roger, that's Torrance. Sir, can you give me the direction of your drift
 
-[00:31:58] Larry Walters:  
-In the windlock, sir.
+[00:31:58] REACT Operator:  
+In the winds aloft? Over.
 
-[00:32:03] REACT Operator:  
-How is it? K L W nine one six zero two. Is it?
+[00:32:03] Larry Walters:  
+This is KLW-91602, [unclear].
 
 [00:32:12] Larry Walters:  
 I can make out a path. I can make out what appears to be a cluster of maybe about 12, maybe like oil storage tanks. Over.
@@ -600,7 +612,7 @@ Roger, sir, that's northwest.
 That's correct, northwest.
 
 [00:32:40] REACT Operator:  
-I still have you on voice contact sir. You have a colonel on the ground that has prepared to assist you at this time.
+I still have you on voice contact sir. Do you have a crew on the ground that is prepared to assist you at this time?
 
 [00:32:46] Ground Crew:  
 This is the ground crew. Can anybody copy? I am KRR 91405. Over.
@@ -618,7 +630,13 @@ Roger, sir. Is that a 2-1-3-8, sir?
 Yes, sir.
 
 [00:33:13] REACT Operator:  
-What information can I disseminate to that telephone number at this time? What information do you wish me to tell them at this time as to your location and your difficulty?
+What information can I disseminate to that telephone number at this time?
+
+[00:33:19] Larry Walters:  
+Could you please repeat?
+
+[00:33:21] REACT Operator:  
+What information do you wish me to tell them at this time as to your location and your difficulty?
 
 [00:33:28] Larry Walters:  
 The difficulty is, this is an unauthorized balloon launch. And I'm sorry, I know I'm interfering with federal airspace, and I'm sure my ground crew has a load of proper authority. But just to call them and tell them that I'm okay.
