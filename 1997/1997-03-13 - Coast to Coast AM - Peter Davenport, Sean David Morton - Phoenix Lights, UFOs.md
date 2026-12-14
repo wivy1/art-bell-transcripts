@@ -393,10 +393,10 @@ None of it true. What's the deal?
 Let me let me tell you what happened when we were in Egypt. The reason that I went there originally was because we had been approached specifically by some financiers who were interested in funding a major television project about a number of the new discoveries in Egypt.
 
 [00:50:37] Art Bell:  
-So was that Mr. Shore?
+So was that Mr. Schor?
 
 [00:50:39] Sean David Morton:  
-No, no. As a matter of fact, Joseph Shore is a whole other story. And
+No, no. As a matter of fact, Joseph Schor is a whole other story. And
 
 [00:50:44] Art Bell:  
 All right, all right. So it was somebody
@@ -426,7 +426,7 @@ Correct.
 That is correct.
 
 [00:53:08] Sean David Morton:  
-Absolutely correct. Matter of fact, I was there inside the Great Pyramid on December fifth, and I can tell you that nobody opened a chamber. Nobody opened a box. Nobody has any intention of opening any boxes. The area that was actually originally ultrasounded and drilled by the the Japanese and the German crews over the last year or so has been completely paved over with about a million dollar project by the Egyptian government to push the cars and the various shops because there were a lot of shops and cars that were obscuring the view of the Sphinx. They bought out an entire section of the little town of Mina, which is right near the Sphinx, tore it all out, tore it down, and then pushed everything back about 500 yards or so and put a huge concrete designed pavilion along with a with a rock wall. Now Joseph Shore went over there. This is according to according to Hawass and everybody that I spoke to, and anybody can get rights to film and or shoot, and because they believe that the the Giza Plateau does belong to the entire world, there are people out there shooting.
+Absolutely correct. Matter of fact, I was there inside the Great Pyramid on December fifth, and I can tell you that nobody opened a chamber. Nobody opened a box. Nobody has any intention of opening any boxes. The area that was actually originally ultrasounded and drilled by the the Japanese and the German crews over the last year or so has been completely paved over with about a million dollar project by the Egyptian government to push the cars and the various shops because there were a lot of shops and cars that were obscuring the view of the Sphinx. They bought out an entire section of the little town of Mina, which is right near the Sphinx, tore it all out, tore it down, and then pushed everything back about 500 yards or so and put a huge concrete designed pavilion along with a with a rock wall. Now Joseph Schor went over there. This is according to according to Hawass and everybody that I spoke to, and anybody can get rights to film and or shoot, and because they believe that the the Giza Plateau does belong to the entire world, there are people out there shooting.
 
 [00:54:13] Art Bell:  
 Yeah, that's on the outside.
@@ -558,7 +558,7 @@ But that's kind of where it stops because that that that German scientist, you k
 The antiquities people are not going to go for that.
 
 [01:04:15] Sean David Morton:  
-Exactly. And so you have to find a way, and this is what this is what we're trying to do now. Joseph Shore went over there last April, ran around doing what he was doing, what it was he was doing, and then which was started doing things that he didn't have a permit to permit to do. All right,
+Exactly. And so you have to find a way, and this is what this is what we're trying to do now. Joseph Schor went over there last April, ran around doing what he was doing, what it was he was doing, and then which was started doing things that he didn't have a permit to permit to do. All right,
 
 [01:04:30] Art Bell:  
 Which was what? What was he ostensibly allowed to do?
