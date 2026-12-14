@@ -2478,7 +2478,7 @@ What is basically the contention of it? Quickly, because that
 [02:44:52] Caller 34:  
 The greenhouse effect was known some many years ago, and and the scientists of the world met in Alabama, and they were trying to tell them about the carbon dioxide and the fluorocarbons being loosed in the air plus industrial pollution.
 
-[02:45:09] Unknown Speaker 6:  
+[02:45:09] Unknown Speaker 4:  
 Huh?
 
 [02:45:09] Caller 34:  

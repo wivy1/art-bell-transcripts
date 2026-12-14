@@ -1747,7 +1747,7 @@ Sure.
 [02:06:41] Caller 16:  
 There's another body of work known as the Egyptian Book of the Dead, other than Tibetan, and please research that.
 
-[02:06:50] Unknown Speaker 4:  
+[02:06:50] Unknown Speaker 3:  
 Yeah,
 
 [02:06:50] John Lear:  
@@ -1820,7 +1820,7 @@ Delta forces,
 [02:10:39] Caller 17:  
 Yes.
 
-[02:10:41] Unknown Speaker 5:  
+[02:10:41] Unknown Speaker 4:  
 Yes.
 
 [02:10:42] Caller 17:  
@@ -2505,7 +2505,7 @@ Yes, sir.
 [02:38:23] Caller 31:  
 Hi, John. Yeah. Oh, this is fantastic. John, I'm an old fighter pilot from Korea, and we used to fly the old F-86s. Yeah, my favorite one, D's. D mile. Okay. They were Pratt Whitney and and we do the Rolls-Royce engine.
 
-[02:38:45] Unknown Speaker 6:  
+[02:38:45] Unknown Speaker 5:  
 Yeah.
 
 [02:38:45] Caller 31:  
@@ -2818,7 +2818,7 @@ Wait, the device relies on the transmission of sonar bursts. Blah, blah, blah.
 
 Well, I've heard the thing over the radio, and it sounds like a heartbeat. It goes boom, ba doom, boom, ba doom, boom, ba doom. Well, Sam Farr, the congressman, thinks he stopped it. Well, 20 miles north of where they were going to place it, a couple of divers heard exactly the same thing. They just went on with it.
 
-[02:56:06] Unknown Speaker 7:  
+[02:56:06] Unknown Speaker 6:  
 All
 
 [02:56:07] Caller 36:  
@@ -2953,7 +2953,7 @@ Well, I just described how security works. The lowest clearance is top secret, a
 [03:01:13] Caller 39:  
 What what sort of is this? Some sort of German agency that that this security you had mentioned some name.
 
-[03:01:21] Unknown Speaker 8:  
+[03:01:21] Unknown Speaker 7:  
 MJ-12.
 
 [03:01:22] Caller 39:  
@@ -3157,7 +3157,7 @@ Final portion now. From Omaha, Nebraska, somebody wants to know, John, isn't it 
 [03:09:23] John Lear:  
 Yes. You know, they they've been several documents said that they are deceptive, and I was going to tell the previous caller that a friend of mine had seen, was looking up one morning, ready to go fly, and he saw a saucer, one twentieth the size of the moon, just go across it.
 
-[03:09:42] Unknown Speaker 10:  
+[03:09:42] Unknown Speaker 8:  
 Wow.
 
 [03:09:43] John Lear:  
@@ -3169,7 +3169,7 @@ All right. Well, if you run across it, we'll do it. Matt in Portland wants to kn
 [03:10:22] John Lear:  
 Yeah, she was saying that that somebody had, you know, they have these secret vaults where they hold high level discussions that are soundproofed and monitored and swept all the time.
 
-[03:10:33] Unknown Speaker 11:  
+[03:10:33] Unknown Speaker 9:  
 Sure.
 
 [03:10:34] John Lear:  
@@ -3300,7 +3300,7 @@ It's going okay.
 [03:16:16] Caller 45:  
 Great. I was wondering. I live in Phoenix, Arizona. A few years back, a bunch of my friends and I, we were out in the front yard, and we saw a great green light beam going across the sky, and it was solid. And it had a beginning and it had an end to it, like water coming out of a hose when you first turn it on and shut it off.
 
-[03:16:43] Unknown Speaker 5:  
+[03:16:43] Unknown Speaker 4:  
 Yeah,
 
 [03:16:43] Caller 45:  
@@ -3327,7 +3327,7 @@ Yeah.
 [03:17:26] Caller 46 (Matt):  
 Where he describes the humans have been manipulated throughout history by extraterrestrials. And what I wanted to know is if you've had any information indicating that possibly the New World Order push is being orchestrated by these beings.
 
-[03:17:46] Unknown Speaker 13:  
+[03:17:46] Unknown Speaker 10:  
 The order of what?
 
 [03:17:46] Caller 46 (Matt):  

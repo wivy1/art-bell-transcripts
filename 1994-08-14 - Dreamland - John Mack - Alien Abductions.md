@@ -627,10 +627,10 @@ Seattle, yes, ma'am.
 [01:00:04] Caller 11:  
 Hi, Art. Hi, Doctor Mack.
 
-[01:00:06] Unknown Speaker 3:  
+[01:00:06] Unknown Speaker 1:  
 Hi.
 
-[01:00:06] Unknown Speaker 4:  
+[01:00:06] Unknown Speaker 2:  
 Hi.
 
 [01:00:07] Caller 11:  

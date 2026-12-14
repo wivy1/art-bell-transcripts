@@ -3673,5 +3673,5 @@ Well, I'll tell you-they can just...
 
 Thank you all. Another good night of talk radio. We'll be back tomorrow, whatever time you normally join us. Thank you. Good night. Good night. Good night.
 
-[03:26:20] Unknown Speaker 2:  
+[03:26:20] Unknown Speaker 1:  
 Good night.

@@ -1272,7 +1272,7 @@ Oh, okay. Well, then you heard your report.
 [01:21:36] Caller 21 (John Vasquez):  
 Yes, I did.
 
-[01:21:37] Unknown Speaker 2:  
+[01:21:37] Unknown Speaker 1:  
 Huh.
 
 [01:21:37] Caller 21 (John Vasquez):  
@@ -3202,7 +3202,7 @@ You know. You know what I think killed Foley? I think he is suing with regard to
 [02:46:05] Caller 52:  
 That's a backdoor way of looking at it, but it's right. Yeah,
 
-[02:46:08] Unknown Speaker 4:  
+[02:46:08] Unknown Speaker 2:  
 No,
 
 [02:46:08] Art Bell:  

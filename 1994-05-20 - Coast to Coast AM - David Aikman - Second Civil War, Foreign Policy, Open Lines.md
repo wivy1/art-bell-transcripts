@@ -3151,7 +3151,7 @@ We've got to know our history to understand what's going on now.
 [03:07:23] Art Bell:  
 Hey, listen, you two. I've got a break, but I'll hold you both over if you want to.
 
-[03:07:27] Unknown Speaker 6:  
+[03:07:27] Unknown Speaker 5:  
 Fine.
 
 [03:07:28] Caller 44:  

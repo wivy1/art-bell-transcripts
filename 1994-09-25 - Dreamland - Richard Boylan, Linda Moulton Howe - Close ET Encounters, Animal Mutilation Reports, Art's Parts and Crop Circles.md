@@ -488,7 +488,7 @@ Yeah, and you know, the '70s we started having close encounters. The '80s we had
 [01:03:11] Art Bell:  
 Long tail. Hold it, hold, Doctor. Hold it right there for a moment. We'll be right back with Dr. Richard Boylan.
 
-[01:03:31] Unknown Speaker 3:  
+[01:03:31] Unknown Speaker 2:  
 Radio
 
 [01:03:35] Art Bell:  
@@ -541,7 +541,7 @@ No four one, sir. Four
 [01:04:57] Caller 1:  
 One.
 
-[01:04:57] Unknown Speaker 4:  
+[01:04:57] Unknown Speaker 3:  
 Four one.
 
 [01:04:57] Art Bell:  
@@ -804,7 +804,7 @@ Almost nobody have heard anything.
 [01:23:50] Art Bell:  
 Okay, Doctor, we've got to pause here. Every line is lit. Stay right where you are. We'll be right back. Doctor Richard Boylan is my guest coming up on the hour.
 
-[01:29:12] Unknown Speaker 5:  
+[01:29:12] Unknown Speaker 4:  
 Richard
 
 [01:29:16] Art Bell:  
@@ -1109,8 +1109,8 @@ I always enjoy it, Art, and thank you for wonderful hosting here.
 [01:55:08] Art Bell:  
 Take care, Doctor Richard Boylan. Boy, time goes quickly, doesn't it? If you would like a copy of this particular program, and I'll bet you do, you can get it by calling 1-800-917-4-ART beginning right now. That's this evening's Dreamland at 1-800-917-4-ART. I'm Art Bell from the High Desert. Good night.
 
-[01:55:40] Unknown Speaker 6:  
+[01:55:40] Unknown Speaker 5:  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe but don't see. Please join us again next week at this time for Dreamland.
 
-[01:56:20] Unknown Speaker 7:  
+[01:56:20] Unknown Speaker 6:  
 WTAZ, Fort Myer.

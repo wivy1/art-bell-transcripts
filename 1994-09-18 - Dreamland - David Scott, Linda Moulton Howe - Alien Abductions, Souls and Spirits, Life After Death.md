@@ -1232,7 +1232,7 @@ Let me see if I'm getting this right. Are you suggesting that matter has its own
 [01:37:07] David Scott:  
 Yes, it does.
 
-[01:37:08] Unknown Speaker 6:  
+[01:37:08] Unknown Speaker 5:  
 Yes.
 
 [01:37:08] Art Bell:  
@@ -1326,7 +1326,7 @@ Yes.
 [01:42:14] Caller 15 (David):  
 Same state, just up the road away.
 
-[01:42:17] Unknown Speaker 7:  
+[01:42:17] Unknown Speaker 6:  
 Yes.
 
 [01:42:17] Caller 15 (David):  
@@ -1334,7 +1334,7 @@ Been reading an interesting book by another local author by the name of James L.
 
 And you've touched on a couple of the issues regarding UFOs and the relationship to the spiritual world. My personal opinion: I don't deny the fact that we may have visitors from other- other places in the universe visiting us. I think where you see a lot of the things with abductions and some of the things interfering with free will, I think you may be seeing manifestations of what you've been calling some of the- some of the darker realms. Maybe.
 
-[01:42:58] Unknown Speaker 8:  
+[01:42:58] Unknown Speaker 7:  
 Could be.
 
 [01:43:01] Caller 15 (David):  
@@ -1458,7 +1458,7 @@ All right. Good. On the toll-free line, you're on the air with David Scott. Hi.
 [01:49:57] Caller 19:  
 Hi, David. Hi, Art. Hi. I had a problem with some of the things that David was saying about father, always associating with father. I know that's a very Christian concept in terms of certain theologies, but there is a concept of mother as being sacred.
 
-[01:50:15] Unknown Speaker 9:  
+[01:50:15] Unknown Speaker 8:  
 Oh, yes, and you're absolutely correct.
 
 [01:50:17] Caller 19:  
@@ -1479,7 +1479,7 @@ Yeah, that's what I was going to say too. Why does it matter? Yeah, father is ju
 [01:51:23] David Scott:  
 I am referring to my my God as my father.
 
-[01:51:27] Unknown Speaker 10:  
+[01:51:27] Unknown Speaker 9:  
 Yes.
 
 [01:51:28] Art Bell:  
@@ -1530,7 +1530,7 @@ How, though, as a matter of curiosity, do you think the Mormon Church would reac
 [01:53:31] Art Bell:  
 I'm Art Bell. Stay right where you are.
 
-[01:53:39] Unknown Speaker 11:  
+[01:53:39] Unknown Speaker 10:  
 Radio Network.
 
 [01:53:39] Art Bell:  
@@ -1609,7 +1609,7 @@ All right.
 [01:59:22] Caller 22:  
 Okay, Mr. Scott, the spiritual planes or realms that you're referring to, do you think of them as the same as parallel dimensions?
 
-[01:59:32] Unknown Speaker 12:  
+[01:59:32] Unknown Speaker 11:  
 No.
 
 [01:59:32] David Scott:  
@@ -1793,7 +1793,7 @@ All right, on the wild card line, you're on the air with David Scott. Hi.
 [02:07:22] Caller 26:  
 Mr. Scott.
 
-[02:07:23] Unknown Speaker 13:  
+[02:07:23] Unknown Speaker 12:  
 Hi.
 
 [02:07:24] Caller 26:  
@@ -1823,7 +1823,7 @@ I love Debussy.
 [02:08:22] Caller 26:  
 Oh, that is so cool. Can I ask you, if you have any comments on the infinite nature of the overtone series? I'd be glad to hear them. Thank you.
 
-[02:08:32] Unknown Speaker 14:  
+[02:08:32] Unknown Speaker 13:  
 All right.
 
 [02:08:34] David Scott:  

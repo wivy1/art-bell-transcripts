@@ -1274,7 +1274,7 @@ Thing. The declaration. My phone might be bugged, by the way, because of that. I
 [01:45:43] Michael Lindemann:  
 No problem.
 
-[01:45:43] Unknown Speaker 10:  
+[01:45:43] Unknown Speaker 9:  
 All right.
 
 [01:45:44] Caller 10:  
@@ -1488,7 +1488,7 @@ I would believe that because it certainly would fit the one sighting that I've h
 
 We will also give you the address again. Get a pencil for the Roswell Declaration when we come back. So get a pencil and a piece of paper and get ready. This is the CBC Radio Network and Dreamland.
 
-[01:55:49] Unknown Speaker 11:  
+[01:55:49] Unknown Speaker 10:  
 You're listening to Dreamland on Talk Radio 102 FM.
 
 [01:55:58] Ross Mitchell:  
@@ -1691,7 +1691,7 @@ Hi, Mike.
 [02:09:36] Caller 20 (Mike):  
 I'm a MUFON member up here, and I - we're busily getting out these Roswell declarations, also.
 
-[02:09:44] Unknown Speaker 12:  
+[02:09:44] Unknown Speaker 11:  
 Great.
 
 [02:09:44] Caller 20 (Mike):  

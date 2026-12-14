@@ -489,7 +489,7 @@ I, you know, I would bet you that there's a lot more that going on than you woul
 [00:57:50] Art Bell:  
 Like what?
 
-[00:57:51] Unknown Speaker 2:  
+[00:57:51] Unknown Speaker 1:  
 Oh, oh -
 
 [00:57:52] Don McAlvany:  
@@ -566,7 +566,7 @@ I think you want to, you want, you want to develop alternate sources of informat
 [01:04:35] Art Bell:  
 Alternative energy. I suppose all the rest of it. Whatever you can do to become independent. Don, look, we got a we've got a break here at the bottom of the hour. Hold on just a sec. All right. Don McAlvany is my guest, author of the McAlvany Intelligence Advisor. There's a lot of information being dispensed at the moment. More in about four moments. This is -
 
-[01:05:29] Unknown Speaker 3:  
+[01:05:29] Unknown Speaker 2:  
 This is the -
 
 [01:05:29] Ross Mitchell:  
@@ -700,7 +700,7 @@ They were murdered. It was something on the on the level of that the Nazis would
 
 This is why, and I don't know, I don't know if I said this earlier in the program, or maybe I said it to you off the air. I think I said it earlier in the program. Don't count off. Don't count Bill Clinton out for being reelected in 1996.
 
-[01:23:55] Unknown Speaker 4:  
+[01:23:55] Unknown Speaker 3:  
 I don't
 
 [01:23:56] Don McAlvany:  
@@ -796,19 +796,19 @@ Yeah, I see a lot of faxes like that, and I think that some end up being accurat
 
 Let me tell you why it's not off the wall, though. Whether this particular communiqué is accurate, conceptually it's not off the wall. We know that they went in for warrantless searches in the public housing projects in Chicago earlier this year.
 
-[01:34:01] Unknown Speaker 5:  
+[01:34:01] Unknown Speaker 4:  
 That's right.
 
 [01:34:02] Don McAlvany:  
 And then bragged about it on MTV.
 
-[01:34:03] Unknown Speaker 5:  
+[01:34:03] Unknown Speaker 4:  
 That's right.
 
 [01:34:03] Don McAlvany:  
 Do a lot more of that.
 
-[01:34:04] Unknown Speaker 5:  
+[01:34:04] Unknown Speaker 4:  
 That's it.
 
 [01:34:05] Don McAlvany:  
@@ -1067,10 +1067,10 @@ All right, good, Don. On the wild card line, you're on the air with Don McAlvany
 [02:03:56] Caller 5:  
 Well, hello, Don.
 
-[02:03:58] Unknown Speaker 6:  
+[02:03:58] Unknown Speaker 5:  
 Yes.
 
-[02:03:58] Unknown Speaker 7:  
+[02:03:58] Unknown Speaker 6:  
 Yes.
 
 [02:03:59] Caller 5:  
