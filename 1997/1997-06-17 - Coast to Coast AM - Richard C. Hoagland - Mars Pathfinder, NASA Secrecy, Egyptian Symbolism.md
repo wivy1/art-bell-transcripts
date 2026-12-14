@@ -350,7 +350,7 @@ Universally, good God, why didn't we see this?
 I my jaw hit my chest. I could not believe my eyes. It is one of the most exciting things I have ever seen in my life. And is there any way, Richard, they're going to try and explain this away as ice crystals?
 
 [00:33:14] Richard C. Hoagland:  
-Well, what's interesting is that the vocal NASA critics, like Jim Oberg, who have tried to poo-poo the STS-48 video, despite you know my analysis and Mark Carlotto's and Matt Casher's, many others, yes, has been quite silent about STS-80. You know, Jim's no dummy. He looks at this and he knows that he can't explain. For one thing, ice crystals. I've never seen an ice crystal in zero jet gravity that could slow down and stop, and then hang in a parking orbit off the port bow for several minutes, and then decide to warp out at a leisurely velocity opposite to the original flight path direction.
+Well, what's interesting is that the vocal NASA critics, like Jim Oberg, who have tried to poo-poo the STS-48 video, despite you know my analysis and Mark Carlotto's and Matt Kasher's, many others, yes, has been quite silent about STS-80. You know, Jim's no dummy. He looks at this and he knows that he can't explain. For one thing, ice crystals. I've never seen an ice crystal in zero jet gravity that could slow down and stop, and then hang in a parking orbit off the port bow for several minutes, and then decide to warp out at a leisurely velocity opposite to the original flight path direction.
 
 [00:33:56] Art Bell:  
 Right.
