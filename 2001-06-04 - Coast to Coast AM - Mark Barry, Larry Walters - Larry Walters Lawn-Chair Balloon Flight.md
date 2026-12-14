@@ -459,7 +459,7 @@ Well, you try to come down slowly, and you can always, if you start coming down 
 Altitude, four thousand seven hundred fifty feet. All systems are normal up here.
 
 [00:26:24] Carol:  
-You're coming down to the San Pedro area now. But I can't promise you what they're... What? How many ruins are there in the area?
+You're coming down to the San Pedro area now. But I can't promise you what they're... What? How many balloons are there in the area?
 
 [00:26:33] Larry Walters:  
 Forty-four? I believe forty-four, yeah. Forty-two, I think, or forty-four.
@@ -627,12 +627,15 @@ This is the ground crew. Can anybody copy? I am KRR 91405. Over.
 Could you please repeat?
 
 [00:32:57] Ground Crew:  
-This is KRR nine one four zero five on the ground at the launch point. Do you copy? 2-3-8-4-4.
+This is KRR nine one four zero five on the ground at the launch point. Do you copy?
+
+[00:33:03] Larry Walters:  
+2-3-8-4-4.
 
 [00:33:07] REACT Operator:  
-Roger, sir. Is that a 2-1-3-8, sir?
+Roger, sir. Is that a 213 area code?
 
-[00:33:10] Ground Crew:  
+[00:33:10] Larry Walters:  
 Yes, sir.
 
 [00:33:13] REACT Operator:  
