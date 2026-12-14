@@ -1733,7 +1733,7 @@ Yes, of course.
 Okay.
 
 [02:10:14] Richard C. Hoagland:  
-And they were among the last pictures sent back from Mariner 9. They showed tetrahedral pyramids, Art, in pretty good condition located in a geometric pattern and a place on the other side of Mars from Cydonia called Elysium, photographed by Mariner 9, and then rephotographed by the Viking. And those photographs were missing for many, many, many years, and they were discovered as part of Dupretro and Brannenberg and Carlato's sweep through the archives a couple years ago. You know that we have now seen stunning tetrahedral ruins of pyramids of Cydonia. Yes. And the night that we posted them, you know, you kind of did me a great favor and went ballistic and endorsed.
+And they were among the last pictures sent back from Mariner 9. They showed tetrahedral pyramids, Art, in pretty good condition located in a geometric pattern and a place on the other side of Mars from Cydonia called Elysium, photographed by Mariner 9, and then rephotographed by the Viking. And those photographs were missing for many, many, many years, and they were discovered as part of DiPietro and Brandenburg and Carlotto's sweep through the archives a couple years ago. You know that we have now seen stunning tetrahedral ruins of pyramids of Cydonia. Yes. And the night that we posted them, you know, you kind of did me a great favor and went ballistic and endorsed.
 
 [02:11:01] Art Bell:  
 Yes, and I can see all kinds of neat things. That's right, I saw it.
