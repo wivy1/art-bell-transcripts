@@ -1639,7 +1639,7 @@ There's a big mountain between me and KOB and I have been replacing all our lamp
 So you have noise
 
 [03:05:38] Richard C. Hoagland:  
-Well unless I position the radio just right stand on one foot and kind of point my head towards the anyway I was able to hear and it was extraordinary what Stallion was saying which comes as you know from his visions and his sources and what we have figured out from the science and the due diligence and the elbow grease, and there's an extraordinary overlay art. I was absolutely fascinated, and in the coming weeks and months, as we do these things, as we get ready and post things on the web, people will be able to see a remarkable correlation between some of the things the Scallion was saying tonight and some of the real history that we are unearthing as part of the Enterprise Science Do It By The Numbers research.
+Well unless I position the radio just right stand on one foot and kind of point my head towards the anyway I was able to hear and it was extraordinary what Scallion was saying which comes as you know from his visions and his sources and what we have figured out from the science and the due diligence and the elbow grease, and there's an extraordinary overlay art. I was absolutely fascinated, and in the coming weeks and months, as we do these things, as we get ready and post things on the web, people will be able to see a remarkable correlation between some of the things the Scallion was saying tonight and some of the real history that we are unearthing as part of the Enterprise Science Do It By The Numbers research.
 
 [03:06:25] Art Bell:  
 All right, listen, Richard. Wonderful having you here. The new millennium is about to crash upon your head. There. Would you like to make a prediction for the year 2000? A prediction? Yeah, sure.
@@ -5257,7 +5257,7 @@ Who are? Hello. How are you? Oh, quite well.
 
 Okay. First of
 
-[05:50:22] Caller 50:  
+[05:50:22] Caller 49:  
 All,
 
 [05:50:23] Caller 49:  
@@ -5557,7 +5557,7 @@ Yes, sir.
 [06:09:20] Caller 56 (Sean):  
 And I'm also ham opera. When Skye
 
-[06:09:25] Caller 57:  
+[06:09:25] Caller 56 (Sean):  
 Was
 
 [06:09:27] Caller 56 (Sean):  
@@ -5569,7 +5569,7 @@ Talking about
 [06:09:29] Art Bell:  
 The
 
-[06:09:29] Caller 57:  
+[06:09:29] Caller 56 (Sean):  
 Sunspots.
 
 [06:09:30] Art Bell:  

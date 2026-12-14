@@ -1016,7 +1016,7 @@ Not more than a couple of years, I'd say, top whack.
 Oh, we're really going through some strange times, I think between now and the spring of 2000, I think it's going to be pretty wild riding.
 
 [01:43:36] Stuart Wilde:  
-Oh, it's weird now. I mean, you know, you were talking about the triangles, the flying triangles, and we have a phenomenon in Great Britain which I'm sure you know, Linderman and those kind of guys that get on your show talk about. But they fly down from a place in Scotland called Donibrook, and they kind of come down the west coast. And this enormous triangle came down the west coast maybe six months ago, and was seen by hundreds of people, including I think half a dozen policemen in Cornwall.
+Oh, it's weird now. I mean, you know, you were talking about the triangles, the flying triangles, and we have a phenomenon in Great Britain which I'm sure you know, Lindemann and those kind of guys that get on your show talk about. But they fly down from a place in Scotland called Donibrook, and they kind of come down the west coast. And this enormous triangle came down the west coast maybe six months ago, and was seen by hundreds of people, including I think half a dozen policemen in Cornwall.
 
 [01:44:01] Art Bell:  
 Right.

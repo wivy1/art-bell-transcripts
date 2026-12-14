@@ -365,7 +365,7 @@ Okay, I got a call two days before that was to break from the BBC. They had a le
 Sure.
 
 [00:23:13] Richard C. Hoagland:  
-And then the next day, I got calls from Fox and NBC and CNN. I was on Talkback Live with Berenson from American University.
+And then the next day, I got calls from Fox and NBC and CNN. I was on Talkback Live with Berendzen from American University.
 
 [00:23:22] Art Bell:  
 I missed you.

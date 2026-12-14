@@ -901,7 +901,7 @@ Okay. One other thing. Who
 Knows?
 
 [01:18:02] Caller 16:  
-Richard Hogland and Scallion. You had Richard Hogland on, and at one point you were talking about Scallion with him, and Richard Hogland was saying that he gets Scallion gets his information from somewhere else. Now, what did he mean by that? I
+Richard Hoagland and Scallion. You had Richard Hoagland on, and at one point you were talking about Scallion with him, and Richard Hoagland was saying that he gets Scallion gets his information from somewhere else. Now, what did he mean by that? I
 
 [01:18:17] Art Bell:  
 Don't know. You'd have to ask Richard.

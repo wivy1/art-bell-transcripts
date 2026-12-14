@@ -652,7 +652,7 @@ Oh sure. You do absolutely. You can it can be sent to my AOL address, which is a
 I do the same thing. It's getting a little difficult.
 
 [00:43:35] Whitley Strieber:  
-It is hard, but but I also respond to questions placed on the questions for Whitley Bulletin Board in my website, which is www. streber. com. Don't get upset if you don't get a response. Just bear in mind that I'm there and I'm trying.
+It is hard, but but I also respond to questions placed on the questions for Whitley Bulletin Board in my website, which is www. strieber. com. Don't get upset if you don't get a response. Just bear in mind that I'm there and I'm trying.
 
 [00:43:51] Art Bell:  
 All right, we. I'm going to forward this to you as we speak. I don't know if you're capable of getting on a computer while you're on the air.

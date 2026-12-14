@@ -260,7 +260,7 @@ I'm right here.
 All right, let's talk about the speed of light for a moment. How do you contemplate that it could be possibly exceeded? It's rather unusual statement for a scientist to make.
 
 [00:21:41] Edgar Mitchell:  
-Well, as a matter of fact, the work has been done by gentleman in Europe, in University in Wales, but a paper has been written on it by Doctor Harold Putoff in Austin. It's called the Alcubierre warp drive. It's the idea that the speed of light is based upon certain parameters in deep space, and as we know, the speed of light slows down when it goes through certain matter like glass or travels through any of the translucent things that we can send light through.
+Well, as a matter of fact, the work has been done by gentleman in Europe, in University in Wales, but a paper has been written on it by Doctor Harold Puthoff in Austin. It's called the Alcubierre warp drive. It's the idea that the speed of light is based upon certain parameters in deep space, and as we know, the speed of light slows down when it goes through certain matter like glass or travels through any of the translucent things that we can send light through.
 
 [00:22:19] Art Bell:  
 Resistance, yes,
@@ -836,7 +836,7 @@ Physicists, both here and in Europe and in the Soviet Union, in England and the 
 Would this? It is now well known, doctor, that for 20 years our government financed remote viewing.
 
 [01:10:05] Edgar Mitchell:  
-Yep. As a matter of fact, my colleague Hal Putoff, when we were doing the work back at Stanford Research Institute 20 some years ago, was simultaneously working under classified programs for the CIA, which have now been declassified, and he's just this year written a number of reports which I have right here in my office on that work that was going on at the same time we were working on non-classified projects,
+Yep. As a matter of fact, my colleague Hal Puthoff, when we were doing the work back at Stanford Research Institute 20 some years ago, was simultaneously working under classified programs for the CIA, which have now been declassified, and he's just this year written a number of reports which I have right here in my office on that work that was going on at the same time we were working on non-classified projects,
 
 [01:10:31] Art Bell:  
 And that is exactly-is it not-what you've been talking about tonight?

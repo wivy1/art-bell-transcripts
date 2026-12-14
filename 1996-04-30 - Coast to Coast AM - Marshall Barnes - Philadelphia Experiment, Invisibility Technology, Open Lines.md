@@ -1594,7 +1594,7 @@ Oh, I didn't know that. I thought maybe that was some reason to.
 Nah, it's been
 
 [01:51:39] Caller 20:  
-Going on forever. Business or whatever the case is that yeah some background on the dinosaur business there and and if Mister Barnes could, if he's going to be in the Florida area, make sure as well as Mister Hoglin, those presentations would be, I'm sure, well received. A lot of college students out there, even junior college people, we like to get neat little bits and pieces here and there, and more than that.
+Going on forever. Business or whatever the case is that yeah some background on the dinosaur business there and and if Mister Barnes could, if he's going to be in the Florida area, make sure as well as Mister Hoagland, those presentations would be, I'm sure, well received. A lot of college students out there, even junior college people, we like to get neat little bits and pieces here and there, and more than that.
 
 [01:52:03] Art Bell:  
 All right. Well, I very much enjoyed his presentation. I thought the way he came at it was logical and well grounded, and I thought that he built from the bottom and showed us exactly why the armed services would have a stupendous interest in developing that technology. And if they didn't take it to the degree that would culminate in the Philadelphia experiment, and no doubt far more since then. Then they would have been neglectful of national security. So do I think there was an experiment? Experiment of that sort? You bet I do. West of the Rockies, you're on the air.

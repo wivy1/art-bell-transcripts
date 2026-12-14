@@ -556,7 +556,7 @@ Sure, I can characterize Doctor Lear. Go
 Right ahead.
 
 [00:31:58] Whitley Strieber:  
-Roger Lear is a is he's a podiatrist and works, by the way, with other surgeons in this because he's he's not authorized to do surgeries above the ankle and doesn't. He's very religious about that. He is a MuPhi member who, who as a scientist, a amateur became interested in the fact that these witnesses witnesses were often reporting that they had objects in their body. Lear is a very practical, down to earth guy, and his attitude was all right. If people say they have these things in them, let's look and see.
+Roger Leir is a is he's a podiatrist and works, by the way, with other surgeons in this because he's he's not authorized to do surgeries above the ankle and doesn't. He's very religious about that. He is a MuPhi member who, who as a scientist, a amateur became interested in the fact that these witnesses witnesses were often reporting that they had objects in their body. Lear is a very practical, down to earth guy, and his attitude was all right. If people say they have these things in them, let's look and see.
 
 [00:32:31] Art Bell:  
 Sure.

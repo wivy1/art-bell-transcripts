@@ -1773,7 +1773,7 @@ That's right.
 Also, did you notice in one part you have the scientist that rushes over to the Department of Defense and he's talking to these people, saying, " No, don't send the don't send the F-16s after these people." What if this had been Muhammad or Buddha or Jesus? that makes one wonder. What point are they trying to make?
 
 [02:31:11] Art Bell:  
-It does. It also makes one wonder about Halebop, and a lot of interesting things have been said recently about Halebop by Richard Hoglund regarding guidance west of the Rockies. You're on the air with Dr. Rod Lewis. Hi.
+It does. It also makes one wonder about Halebop, and a lot of interesting things have been said recently about Halebop by Richard Hoagland regarding guidance west of the Rockies. You're on the air with Dr. Rod Lewis. Hi.
 
 [02:31:24] Caller 17 (Darrell):  
 Hi. This is Darrell from Salt Lake City, Utah.

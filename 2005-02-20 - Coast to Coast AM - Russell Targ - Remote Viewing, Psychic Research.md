@@ -1473,7 +1473,7 @@ Well, to find a remote viewing teacher, I would go to the website for the Intern
 But you've looked over what they do, and you would recommend it.
 
 [02:26:21] Russell Targ:  
-That's right. Paul Smith is a very is one of them is very experienced remote viewing teacher. Lynn Buchanan is another one. They're both out of the army,
+That's right. Paul Smith is a very is one of them is very experienced remote viewing teacher. Lyn Buchanan is another one. They're both out of the army,
 
 [02:26:31] Art Bell:  
 Sure.

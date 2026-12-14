@@ -555,7 +555,7 @@ No.
 [00:29:54] Caller 7 (Ken):  
 Okay. The title for Frontline was " Why Do Americans
 
-[00:29:59] Caller 6:  
+[00:29:59] Caller 7 (Ken):  
 Hate
 
 [00:29:59] Caller 7 (Ken):  
@@ -3370,7 +3370,7 @@ Oh, that was that was fantastic.
 Well, it was. A lot of people misunderstood. It was such a critical, important thing that was actually being argued. They thought we should have done the show on what might have been under the Sphinx or in the pyramids or whatever. But what was being argued was near-term, extremely important. And so some people were disappointed. They said, " Well, they want to talk about what was in there, not the politics of what was going to be done to get in there." But it's so right on top of us that it was an important argument, very important.
 
 [02:20:53] Caller 43:  
-Oh, right. But I had kind of a philosophy question for you. If you held a conference call and you had like Wayne Green, Richard Hoglin, Stan Dale, and then threw Bill Wattenberg in there just for a little reality. When when the conversation got away from you, it
+Oh, right. But I had kind of a philosophy question for you. If you held a conference call and you had like Wayne Green, Richard Hoagland, Stan Dale, and then threw Bill Wattenberg in there just for a little reality. When when the conversation got away from you, it
 
 [02:21:11] Art Bell:  
 Would it would quickly. Bill Wattenberg would be so angry.

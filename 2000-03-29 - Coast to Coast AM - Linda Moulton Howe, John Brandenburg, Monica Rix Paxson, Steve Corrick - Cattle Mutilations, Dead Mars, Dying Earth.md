@@ -2216,7 +2216,7 @@ Yes, indeed. [unclear: Doug], listen, you too. I'm sorry, we're out of time. Hol
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:42:37] Art Bell:  
-Indeed, and we've got two guests right now: Monica Rix Paxson and her counterpart, the other bookend, Steve Corrach, and of course the book is Dead Mars, Dying Earth. So, if you have any questions, and by now you certainly ought to have, I would imagine, we are going to open the line. So, get ready, cause here it comes. We're in a way open lines. My guests are Monica Rix Paxson and her other half, Steve Corrach, and they are here talking about the book, Dead Mars, Dying Earth. Are you two there?
+Indeed, and we've got two guests right now: Monica Rix Paxson and her counterpart, the other bookend, Steve Corrick, and of course the book is Dead Mars, Dying Earth. So, if you have any questions, and by now you certainly ought to have, I would imagine, we are going to open the line. So, get ready, cause here it comes. We're in a way open lines. My guests are Monica Rix Paxson and her other half, Steve Corrick, and they are here talking about the book, Dead Mars, Dying Earth. Are you two there?
 
 [02:43:23] Monica Rix Paxson:  
 Yes, we are.

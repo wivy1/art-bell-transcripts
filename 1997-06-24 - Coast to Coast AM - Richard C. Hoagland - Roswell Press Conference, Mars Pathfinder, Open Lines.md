@@ -1895,7 +1895,7 @@ Ah.
 I guess you.
 
 [02:20:34] Art Bell:  
-Well, you know, it's like any, it's like an author, for example, they always like their latest book best. I think that I probably would put the Terrence McKenna interview in.
+Well, you know, it's like any, it's like an author, for example, they always like their latest book best. I think that I probably would put the Terence McKenna interview in.
 
 [02:20:44] Caller 28:  
 Really.

@@ -1383,7 +1383,7 @@ Certainly is.
 [02:02:08] Art Bell:  
 What a mess this morning, huh? I walked right into this one. Shh. Anyway, good music. Remember this, Kim Carnes. Another one I'm stuck on lately. I get stuck on a lot of stuff.
 
-[02:02:30] Caller 20:  
+[02:02:30] Art Bell:  
 Oh my, dear art. Good morning.
 
 [02:02:36] Art Bell:  

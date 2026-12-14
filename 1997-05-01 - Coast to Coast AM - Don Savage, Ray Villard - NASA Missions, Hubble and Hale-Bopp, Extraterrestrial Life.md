@@ -1099,7 +1099,7 @@ West of the Rockies, you're on the air. Good morning.
 Hey, Art. Just listening on KHVH,
 
 [02:22:07] Caller 7:  
-830 AM Oh no, Lulu. Oh no, Lulu. On your little commentary, I was just was walking through my mind here, thinking about the government, and it dawned on me that that actually the people make the government. That's right. If we start to having a government that is afraid to act against terrorism or afraid to pay the price from the then truly I think maybe the public opinion is what drives the the government. So if we have a government that is afraid to go in like the Peruvian government went in and did their thing, yes, and get out, our government wouldn't do that because the people making the call would pay the price in the case of many
+830 AM Honolulu. Honolulu. On your little commentary, I was just was walking through my mind here, thinking about the government, and it dawned on me that that actually the people make the government. That's right. If we start to having a government that is afraid to act against terrorism or afraid to pay the price from the then truly I think maybe the public opinion is what drives the the government. So if we have a government that is afraid to go in like the Peruvian government went in and did their thing, yes, and get out, our government wouldn't do that because the people making the call would pay the price in the case of many
 
 [02:22:59] Caller 7:  
 Hostages being killed.

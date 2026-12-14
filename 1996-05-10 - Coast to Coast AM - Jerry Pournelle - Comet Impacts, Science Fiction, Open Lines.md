@@ -3488,7 +3488,7 @@ Yeah, I know. So do I.
 Yeah.
 
 [03:03:39] Art Bell:  
-So do I. And and let me tell you, Hoagland is sending the photographs to Doctor Mitchell, so we're all going to be on the same page, and Hoglin can say, " Now take a look at that. What's that? You know." Yeah. So.
+So do I. And and let me tell you, Hoagland is sending the photographs to Doctor Mitchell, so we're all going to be on the same page, and Hoagland can say, " Now take a look at that. What's that? You know." Yeah. So.
 
 [03:03:52] Sampson:  
 Yeah, that's. Believe me, I'll be. I'll be listening. What day is that going to be on, anyway?

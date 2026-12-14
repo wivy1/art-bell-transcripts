@@ -271,7 +271,7 @@ Yeah. Yeah. Oh, you want to watch out for this woman.
 Oh yeah. But actually, what reason why I called?
 
 [00:38:46] Art Bell:  
-There's a lot of Pagliani in this woman. Anyway, go ahead.
+There's a lot of Paglini in this woman. Anyway, go ahead.
 
 [00:38:49] Caller 5 (Max):  
 Yeah, she definitely. We'd love to have her back on the air once again. Eventually, you know.

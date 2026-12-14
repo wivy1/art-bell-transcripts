@@ -197,7 +197,7 @@ This is about to be changed, and the change will happen rather quickly, in my op
 Well, I do know that if you buy a computer today, it's out of date in about two or three months.
 
 [00:22:25] Charles Ostman:  
-That's exactly right. If one at TortaShe Reed, Gardner Group, or all the professional logistics analysis. People that supply this kind of information, you're actually right. The aggregate average lifetime profitability window, if you will, of a piece of hardware that goes out in the shelf. If you don't capture your expected profit returns in three months, it doesn't justify the shelf space. Occupied and software is a matter of weeks.
+That's exactly right. If one at TortaShe Reed, Gartner Group, or all the professional logistics analysis. People that supply this kind of information, you're actually right. The aggregate average lifetime profitability window, if you will, of a piece of hardware that goes out in the shelf. If you don't capture your expected profit returns in three months, it doesn't justify the shelf space. Occupied and software is a matter of weeks.
 
 [00:22:47] Art Bell:  
 Talk about a rough business.

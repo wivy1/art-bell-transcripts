@@ -247,7 +247,7 @@ Okay, that that's a toll. That's a toll. I
 Can't speak
 
 [00:25:55] Caller 3:  
-For the Pope. No, no, no, no. I'm talking about science. If we're talking about science, you didn't make a big point of that in reference to Hoglan. What? Who had the man on who you extolled more than anybody else in your in your lifetime?
+For the Pope. No, no, no, no. I'm talking about science. If we're talking about science, you didn't make a big point of that in reference to Hoagland. What? Who had the man on who you extolled more than anybody else in your in your lifetime?
 
 [00:26:09] Art Bell:  
 No, I don't.
@@ -2352,7 +2352,7 @@ Well, we're beginning to. We believe their purpose may be as anti-gravitic mater
 [01:59:13] Caller 34 (Tracy):  
 Okay.
 
-[01:59:13] Caller 33:  
+[01:59:13] Art Bell:  
 And
 
 [01:59:13] Art Bell:  
@@ -2551,7 +2551,7 @@ Thank you. Everybody's got questions. All right, go ahead.
 I believe it was back in June. There was a man talking about the Philadelphia experiment, and he was planning to prove it to a group of individuals. And I'm not sure exactly who it was. or what all that entailed.
 
 [02:05:20] Art Bell:  
-Well, when I was on vacation in Russia, they replayed a program by Al Belik. Could that have been it? Turn your radio off, sir. Sir, good. Could that have been it?
+Well, when I was on vacation in Russia, they replayed a program by Al Bielek. Could that have been it? Turn your radio off, sir. Sir, good. Could that have been it?
 
 [02:05:33] Caller 36:  
 It was before you went to Russia.

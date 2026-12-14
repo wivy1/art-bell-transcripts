@@ -689,7 +689,7 @@ Absolutely, absolutely. And by productivity, I mean I mean things which would be
 No, and let's get to that in just one second. I I do want to welcome again because I think they join in the third hour. KSYG in Little Rock, Arkansas. If you're just catching us, this is the third of three hours, and to get the whole show, you'd want to give your station there in Little Rock a call. Just one joining Little Rock, joining 150 other affiliates. This is Dreamland. It is a program dedicated to discussions about things that, as I say in my little piece at the beginning of the program, are not so easily or neatly put in a box. And nanotechnology definitely is in that category. So all I can tell you is, let your mind rest, listen carefully, and open up and receive what we're sending because this is very important stuff. You don't have to put up with it. What am I talking about? Hard, foul water. That's right. Hard water gets into everything, fouls it up. You know what I mean? The white, scaly stuff. The
 
 [00:54:32] Caller 6:  
-Statement. Our society, the way we see it, is so dysfunctional as it is. We're overwhelmed with information. Now comes nanoscience. I mean, we challenge in creation, and I have a feeling we're going to lose six time now, Elliot. I'm going to throw you something. You may reject it or catch it. For over 40 years now, upstartees and various key people have taken space rides with we call UFOs. It has been reported from many sources, that's global wide, that the hull of the spacecraft totally become transparent, totally invisible. Now, remember the smart bricks with the sunset. Yes, looks like ET is already working with nanoscience.
+Statement. Our society, the way we see it, is so dysfunctional as it is. We're overwhelmed with information. Now comes nanoscience. I mean, we challenge in creation, and I have a feeling we're going to lose six time now, Elliott. I'm going to throw you something. You may reject it or catch it. For over 40 years now, upstartees and various key people have taken space rides with we call UFOs. It has been reported from many sources, that's global wide, that the hull of the spacecraft totally become transparent, totally invisible. Now, remember the smart bricks with the sunset. Yes, looks like ET is already working with nanoscience.
 
 [00:55:13] Art Bell:  
 All right. Well, there you are. Yes, it's a good point he makes.
@@ -910,7 +910,7 @@ Okay, and miniaturizing STMs, putting a whole bunch of them on a chip. Now, if y
 On the wildcard line, you're on the air with Elton Elliott. Hi.
 
 [01:08:58] Caller 10 (Pete):  
-Hi, Ding Dongs, Mr. Bell. This is Pete in Portland. Hello, Elliot.
+Hi, Ding Dongs, Mr. Bell. This is Pete in Portland. Hello, Elliott.
 
 [01:09:01] Elton Elliott:  
 Hello.
@@ -994,7 +994,7 @@ Why
 I'm appalled I'm appalled by political correctness.
 
 [01:13:51] Art Bell:  
-Why, Elliot? If man had been meant to fly, he'd have been given little wings he could flap, just like the birds. Man will never fly, Elliot. Never, never fly. Nope, nope, nope. He just so there you are. Well, Elton, We're at the end of the time. The guy in Princeton's right. We don't have enough time. It has been a great pleasure, and we will we will have you back. I guarantee, and we will talk more about this.
+Why, Elliott? If man had been meant to fly, he'd have been given little wings he could flap, just like the birds. Man will never fly, Elliott. Never, never fly. Nope, nope, nope. He just so there you are. Well, Elton, We're at the end of the time. The guy in Princeton's right. We don't have enough time. It has been a great pleasure, and we will we will have you back. I guarantee, and we will talk more about this.
 
 [01:14:15] Elton Elliott:  
 I would love to be back,

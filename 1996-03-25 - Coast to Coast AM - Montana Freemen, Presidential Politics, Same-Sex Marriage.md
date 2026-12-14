@@ -2335,7 +2335,7 @@ Yeah, you talk. You talk about these homosexuals. Where
 Are you calling from, sir?
 
 [02:21:58] Caller 28:  
-Oh, I'm calling from St. Louis. Hey, by the way, 6:30 KSW got the idea where that's at. Denver. Oh, Denver. All right. But anyway, you talk about these homosexuals, and I want to know. You know what about the homo that have these kids? You know they're going to be screwed up. You know what I'm saying?
+Oh, I'm calling from St. Louis. Hey, by the way, 630 KSW got the idea where that's at. Denver. Oh, Denver. All right. But anyway, you talk about these homosexuals, and I want to know. You know what about the homo that have these kids? You know they're going to be screwed up. You know what I'm saying?
 
 [02:22:19] Art Bell:  
 I know what you're saying. I'm not sure if it's true. I think it certainly is possible to be true. Thank you. In other words, simply, I'm not saying that two people of the same sex cannot raise a child who will turn out okay. I would think the odds of it would be very much against them, not necessarily because of their behavior, but because society lays such a pressure on the norm, in quotes, heterosexual relationship, that that child would be up against some pretty tough odds. Wouldn't you think that would be true? The child would be against some pretty tough odds. 
