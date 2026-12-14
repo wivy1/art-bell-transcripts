@@ -2237,7 +2237,7 @@ That's what the government, the Vatican, wants to be able to photograph and keep
 When the tenth planet passes near Earth again. Do you know what is coming?
 
 [02:09:17] Robert O. Dean:  
-Well, I can pretty well put together, and I'm only a you know an amateur here. I all I know is what happened the last time it made a pass. It was 1600 B.C.. The entire Minoan civilization came to an end. One of the largest volcanoes in the Mediterranean blew its top and literally obliterated the great Minoan civilization. Santorini, they call it, or Thera.
+Well, I can pretty well put together, and I'm only a you know an amateur here. I all I know is what happened the last time it made a pass. It was 1600 B.C. The entire Minoan civilization came to an end. One of the largest volcanoes in the Mediterranean blew its top and literally obliterated the great Minoan civilization. Santorini, they call it, or Thera.
 
 [02:09:45] Art Bell:  
 Well, I'm absolutely willing to believe that
