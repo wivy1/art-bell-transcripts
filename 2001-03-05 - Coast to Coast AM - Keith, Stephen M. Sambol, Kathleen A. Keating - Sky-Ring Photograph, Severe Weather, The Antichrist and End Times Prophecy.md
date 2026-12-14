@@ -3311,7 +3311,13 @@ Absolutely, absolutely, and that's our downfall, and we're paying for it.
 Number two, you mentioned the massacre of the church, except for a remnant. Could you possibly go into that? And third,
 
 [03:02:50] Art Bell:  
-I'm not going to air that caller. It's too close. Too close, and it would identify. I'm just not going to do it. I'll tell you what. Just know that you were correct. All right. Thank you, Art. I bleep that out, but you were correct.
+I'm not going to air that caller. It's too close. Too close, and it would identify. I'm just not going to do it. I'll tell you what. Just know that you were correct. All right.
+
+[03:03:05] Caller 21:  
+Thank you, Art.
+
+[03:03:06] Art Bell:  
+I bleep that out, but you were correct.
 
 [03:03:10] Caller 21:  
 Thank you, Art.

@@ -547,8 +547,11 @@ Well, certainly with respect to what he said, that does not fit what the church 
 [00:53:42] Caller 9 (Cheryl):  
 And his level of integrity was such that I would come far closer to believing him than the release that was given out by the general general announcement.
 
-[00:53:50] Art Bell:  
-Well, thanks, Art. You're very welcome, and take care. So you know properly. I I think properly. She she says she'd volunteer to be one of the loose women. Well, okay, if that'd get you in the bunker and get you to the other side, then I suppose why not, eh? But the other response I got, I thought perhaps was better that there are plenty of loose women with big brains as well. What an interesting group of responses so far. West of the Rockies, you're on the air.
+[00:53:50] Caller 9 (Cheryl):  
+Well, thanks, Art.
+
+[00:53:52] Art Bell:  
+You're very welcome, and take care. So you know properly. I I think properly. She she says she'd volunteer to be one of the loose women. Well, okay, if that'd get you in the bunker and get you to the other side, then I suppose why not, eh? But the other response I got, I thought perhaps was better that there are plenty of loose women with big brains as well. What an interesting group of responses so far. West of the Rockies, you're on the air.
 
 [00:54:25] Caller 10:  
 Hello. Hello there, Art. Hi. Pleased to speak with you. There's a couple of points that I would like to bring up in in in this regard. One thing that I would like to say, though, is that as far as the politicians are concerned that get down in those bunkers, I do believe in cosmic in karmic law, and I do believe that they will be hit by an earthquake and buried alive,

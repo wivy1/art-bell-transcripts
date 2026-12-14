@@ -2357,7 +2357,13 @@ So there are people walking around with my initials in their in their anatomy an
 Oh, I've done thousands.
 
 [02:26:38] Art Bell:  
-That's the best yet. All right, I appreciate it, sir. All right, thanks, Art. Take care. Oh my God. So my mark is in your mouth. Thousands of mouths. Every time you chomp down on a quarter pounder, you're doing it with my initials.
+That's the best yet. All right, I appreciate it, sir.
+
+[02:26:42] Caller 9:  
+All right, thanks, Art.
+
+[02:26:44] Art Bell:  
+Take care. Oh my God. So my mark is in your mouth. Thousands of mouths. Every time you chomp down on a quarter pounder, you're doing it with my initials.
 
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free one eight eight eight seven two seven fifty five zero five for just thirty nine ninety five. You get two free issues, fourteen for the price of twelve. The number to subscribe is one eight eight eight seven two seven fifty five zero five, or log on `artbell.com`, hit the library link to secure a server to order. Call now one eight eight eight seven two seven five five zero five.
 

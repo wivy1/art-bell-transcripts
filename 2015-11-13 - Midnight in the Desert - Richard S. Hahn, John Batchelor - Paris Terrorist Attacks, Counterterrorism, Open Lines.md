@@ -557,7 +557,13 @@ Well, you're an optimist, and I'm going to try to be with you. And I am going to
 Oh, I work bad news, Art, and you know this is early. I work bad news.
 
 [00:59:48] Art Bell:  
-Yeah, don't we all? Well, I'm going to proceed. I've got open lines to do, John. But it was a oh such a pleasure having you on, and we'll do it again. Let's see how this story proceeds. Who knows? Maybe back on Monday. Thank you, Art. Good night. Thank you, my friend. Good night. You've heard two views tonight, a little divergent, but two views. Rick Hahn and John Batchelor, and I want to thank them both heartily for being here tonight. And I now want to invite all of you to join in any way you want. It's open lines, so you can really talk about anything you want. If you want to talk about Paris, I'm prepared for it. If not, I'm prepared for it. I'm easy. So here comes the talk. My national line is area code nine five two, two two five five two seven eight. Are you getting a pencil? It's area code nine five two two two five five two seven eight. Yank a piece of paper out here, and of course you can reach us on Skype if you have a well, a computer, a tablet, an iPhone, whatever, or an Android, whatever. You can download Skype. Get Skype. Go get it. It's free. Once you've got Skype, you can put us in. It's that easy. Pretty cool, actually. So in North America, Canada, and America, once you've got Skype, go to the little plus sign. That's add a contact and add us. We are MITD51, as in Midnight in the Desert 51, no spaces. Doesn't matter whether it's uppercase, lowercase MITD51. If you're outside the United States, we are in Canada. We are MITD55, and then we'll be on your contact list. And when you're moved, you can hit that button and call us instantly, and it's free. Oh, and we also have a first-time caller line, which I'm operating tonight, and that number would be area code seven seven five two eight five fifty eight hundred. Once again, seven seven five two eight five fifty eight hundred. So whether it be Paris or whatever else you would like to talk about, it's open. Come get it on the first-time caller line. You are on the air. Hello.
+Yeah, don't we all? Well, I'm going to proceed. I've got open lines to do, John. But it was a oh such a pleasure having you on, and we'll do it again. Let's see how this story proceeds. Who knows? Maybe back on Monday.
+
+[01:00:06] John Batchelor:  
+Thank you, Art. Good night.
+
+[01:00:09] Art Bell:  
+Thank you, my friend. Good night. You've heard two views tonight, a little divergent, but two views. Rick Hahn and John Batchelor, and I want to thank them both heartily for being here tonight. And I now want to invite all of you to join in any way you want. It's open lines, so you can really talk about anything you want. If you want to talk about Paris, I'm prepared for it. If not, I'm prepared for it. I'm easy. So here comes the talk. My national line is area code nine five two, two two five five two seven eight. Are you getting a pencil? It's area code nine five two two two five five two seven eight. Yank a piece of paper out here, and of course you can reach us on Skype if you have a well, a computer, a tablet, an iPhone, whatever, or an Android, whatever. You can download Skype. Get Skype. Go get it. It's free. Once you've got Skype, you can put us in. It's that easy. Pretty cool, actually. So in North America, Canada, and America, once you've got Skype, go to the little plus sign. That's add a contact and add us. We are MITD51, as in Midnight in the Desert 51, no spaces. Doesn't matter whether it's uppercase, lowercase MITD51. If you're outside the United States, we are in Canada. We are MITD55, and then we'll be on your contact list. And when you're moved, you can hit that button and call us instantly, and it's free. Oh, and we also have a first-time caller line, which I'm operating tonight, and that number would be area code seven seven five two eight five fifty eight hundred. Once again, seven seven five two eight five fifty eight hundred. So whether it be Paris or whatever else you would like to talk about, it's open. Come get it on the first-time caller line. You are on the air. Hello.
 
 [01:02:36] Caller 1:  
 Hello, Art. How are you?
@@ -572,13 +578,13 @@ Well, I think it's time that we call on the great grandsons of our greatest gene
 He's not a Muslim.
 
 [01:03:15] Caller 1:  
-I believe
+I believe he is.
 
 [01:03:16] Art Bell:  
-He is. You know he's not a Muslim. No, you know he's not. See that that's where you walk right over the line. He's not a Muslim. He's just not effective. He can't
+You know he's not a Muslim. No, you know he's not. See that that's where you walk right over the line. He's not a Muslim. He's just not effective.
 
 [01:03:25] Caller 1:  
-Even prove who he is.
+He can't even prove who he is.
 
 [01:03:27] Art Bell:  
 Well, sure he can. He's got a birth certificate and he showed it to everybody. That's why do people go over the line? You know, I voted for this president first time around, and I am very, very disappointed in his apparent. Apparent. What's the right way to phrase this? Lack of interest in foreign policy as it affects our national security. But no, I don't think he's a Muslim. I think he's ineffective. That's perhaps more of an insult. I mean, that's kind of like saying if you're a talk show host, well, you're boring. There isn't any greater insult than boring. You can be a lot of things, but you can't be boring. What a night, huh? Let's go here. Hello, in New Jersey, you are on the air.
