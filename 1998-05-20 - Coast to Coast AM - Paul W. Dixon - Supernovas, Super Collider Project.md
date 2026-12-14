@@ -1528,103 +1528,103 @@ Well, thank you, sir.
 [02:18:43] Art Bell:  
 I thank you for the call and take care. West of the Rockies, you're on the air.
 
-[02:18:47] Caller 20:  
+[02:18:47] Caller 20 (Rand):  
 Hello.
 
 [02:18:48] Art Bell:  
 Hello.
 
-[02:18:49] Caller 20:  
+[02:18:49] Caller 20 (Rand):  
 Art Bell.
 
 [02:18:50] Art Bell:  
 That's me.
 
-[02:18:50] Caller 20:  
+[02:18:50] Caller 20 (Rand):  
 Hey,
 
 [02:18:51] Art Bell:  
 How you doing?
 
-[02:18:53] Caller 20:  
+[02:18:53] Caller 20 (Rand):  
 Okay. Open line, isn't it?
 
 [02:18:54] Art Bell:  
 It is.
 
-[02:18:55] Caller 20:  
+[02:18:55] Caller 20 (Rand):  
 Oh, good. I'm surprised I got through.
 
 [02:18:57] Art Bell:  
 Well, now you're through.
 
-[02:18:59] Caller 20:  
+[02:18:59] Caller 20 (Rand):  
 Oh, cool.
 
 [02:18:59] Art Bell:  
 B Productions.
 
-[02:19:02] Caller 20:  
+[02:19:02] Caller 20 (Rand):  
 Well, this is a great show. I've been listening all night. Listen since about what New Year's now. And you know, I thought I find interesting all the stuff you talk about holes.
 
 [02:19:14] Art Bell:  
 In the ground.
 
-[02:19:15] Caller 20:  
+[02:19:15] Caller 20 (Rand):  
 Yeah, those deep holes.
 
 [02:19:17] Art Bell:  
 Oh yes.
 
-[02:19:18] Caller 20:  
+[02:19:18] Caller 20 (Rand):  
 You know.
 
 [02:19:19] Art Bell:  
 We've got another one now, two miles deep.
 
-[02:19:21] Caller 20:  
+[02:19:21] Caller 20 (Rand):  
 You know, my aunt's backyard. There's this little teeny hole, not very big. She poured it. She ran irrigation water in there, and it never filled up.
 
 [02:19:30] Art Bell:  
 It never a little hole.
 
-[02:19:32] Caller 20:  
+[02:19:32] Caller 20 (Rand):  
 Yeah, it's only about maybe six inches in diameter.
 
 [02:19:35] Art Bell:  
 So how long did she try to fill it with water?
 
-[02:19:38] Caller 20:  
+[02:19:38] Caller 20 (Rand):  
 Oh, she let it run all night, and it never filled up.
 
 [02:19:40] Art Bell:  
 You're kidding.
 
-[02:19:41] Caller 20:  
+[02:19:41] Caller 20 (Rand):  
 Don't know where it went.
 
 [02:19:42] Art Bell:  
 God knows what could crawl out of that thing in the middle of the night, huh?
 
-[02:19:46] Caller 20:  
-Yeah, because where I live. Oh, by the way, my name is Random in St. George, Utah.
+[02:19:46] Caller 20 (Rand):  
+Yeah, because where I live. Oh, by the way, my name is Rand. I'm in St. George, Utah.
 
 [02:19:51] Art Bell:  
 Okay.
 
-[02:19:52] Caller 20:  
+[02:19:52] Caller 20 (Rand):  
 KDXU AM.
 
 [02:19:53] Art Bell:  
 Yes. So a monster of a signal. Boy, do they have a big signal. I can hear them here. Actually, they're one of the stronger stations that I can hear here.
 
-[02:20:01] Caller 20:  
+[02:20:01] Caller 20 (Rand):  
 Uh-huh. Anyway, like I was saying, she run irrigation water in there all night, and nothing.
 
 [02:20:11] Art Bell:  
 Cool. I don't know. I'm not exactly sure what the fascination with holes is. Can you hold on through the break?
 
-[02:20:18] Caller 20:  
+[02:20:18] Caller 20 (Rand):  
 Sure.
 
 [02:20:18] Art Bell:  
@@ -1633,55 +1633,55 @@ All right. Come on now, folks. The big experiment. Are you tuned in? Six point e
 [02:23:09] Art Bell:  
 Our own little SETI experiment going on for the next 48 hours, monitoring 6890 megahertz. That's six dot or six point eight nine zero, six decimal eight nine zero in the shortwave band, and it is a clear frequency. If anybody hears anything, you might want to let me know. I just got one message from Alaska that they're hearing some sort of weird count on there. All right. It says here you might want to clarify to your listeners it's 6890 kilohertz or six point eight nine zero megahertz, as you will. That's Jim in New Albany, Indiana. It is a listen-only frequency. It is a clear frequency, nearly as I can tell, and so if there is anything to be heard, we're going to hear it. Here's somebody else, Art. I'm tuned to frequency 6.890.0, and I'm hearing a voice on upper sideband saying, "We hear you," but my signal is weak. Can you check with other callers? This was at 2:08 a.m. in Scranton, Pennsylvania. All right, west of the Rockies. We're talking about a hole, a little bitty hole, that you have in the ground. Is that right, sir?
 
-[02:24:33] Caller 20:  
+[02:24:33] Caller 20 (Rand):  
 Yeah.
 
 [02:24:34] Art Bell:  
 And you've been pouring water in it for literally hours and hours, or all day?
 
-[02:24:40] Caller 20:  
+[02:24:40] Caller 20 (Rand):  
 Well, like I said, this is in my aunt's backyard, and it's been a while since she did that. She found when she first moved up here, she, you know, she's out in the back and found this little hole, and so she has irrigation had irrigation water that would she'd run in there every week, and they did a little trench right to it, and they let the water run in there, let it run, let it run, let it run, never filled it up, let it run for I think it was all night or something, you know, running for quite a while.
 
 [02:25:14] Art Bell:  
 All right, you need to perform a hole experiment 1A, which is getting a little monofilament line and a little tiny weight and begin lowering it into the hole.
 
-[02:25:26] Caller 20:  
+[02:25:26] Caller 20 (Rand):  
 Okay.
 
 [02:25:27] Art Bell:  
 And report back to us and tell us how deep it is.
 
-[02:25:30] Caller 20:  
+[02:25:30] Caller 20 (Rand):  
 Okay. Yeah, I don't know if it's you know it's really deep or what because.
 
 [02:25:33] Art Bell:  
 Well, that's how you find out.
 
-[02:25:35] Caller 20:  
+[02:25:35] Caller 20 (Rand):  
 Where I live here in Southern Utah, got a lot of volcanic rock around there. So I don't know whether it just kind of makes those a maze of the volcanic rock, or whether it goes straight down. I don't know.
 
 [02:25:48] Art Bell:  
 Well, I don't either. That's how we're going to find out, though. So if you would do that experiment and report back. Okay.
 
-[02:25:54] Caller 20:  
+[02:25:54] Caller 20 (Rand):  
 All right. Just to let you know, too, your commercial about Father's Day.
 
 [02:25:59] Art Bell:  
 Yes.
 
-[02:25:59] Caller 20:  
+[02:25:59] Caller 20 (Rand):  
 It's the twenty-first of June, not the fourteenth.
 
 [02:26:01] Art Bell:  
 Is that right?
 
-[02:26:02] Caller 20:  
+[02:26:02] Caller 20 (Rand):  
 Fourteenth Flag Day.
 
 [02:26:03] Art Bell:  
 Well, it's still a sale on Geiger counters, but I appreciate the correction.
 
-[02:26:08] Caller 20:  
+[02:26:08] Caller 20 (Rand):  
 All right.
 
 [02:26:09] Art Bell:  
