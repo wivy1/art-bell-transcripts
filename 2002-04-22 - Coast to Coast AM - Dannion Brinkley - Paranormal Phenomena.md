@@ -1300,7 +1300,7 @@ No, never.
 All right. So here we are at this. You're part of the Crystal City, and this being is not going in with you.
 
 [01:33:27] Dannion Brinkley:  
-Yeah, I'm expanding. Our the the Dannion that is is is not anymore. It's I'm different. I'm like lost. I don't really know who I am, but I am so comfortable in. I feel so safe because my job had been done, and what I had to go through to get to this next phase of growing and expanding, and this being staying with me. I believe that the being merged with me aren't. I can never get this to be true to know this, but it disappeared because that I had taken a deep breath, and when I took the breath, the entrance lit up as though it was the energy was colors. You know, it was red, and I mean the color of it, the violet, then a hue of red.
+Yeah, I'm expanding, Art. The the Dannion that is is is not anymore. It's I'm different. I'm like lost. I don't really know who I am, but I am so comfortable in. I feel so safe because my job had been done, and what I had to go through to get to this next phase of growing and expanding, and this being staying with me. I believe that the being merged with me, Art. I can never get this to be true to know this, but it disappeared because that I had taken a deep breath, and when I took the breath, the entrance lit up as though it was the energy was colors. You know, it was red, and I mean the color of it, the violet, then a hue of red.
 
 [01:34:14] Art Bell:  
 Okay.
@@ -1395,7 +1395,7 @@ So these were obviously twelve separate beings.
 Separate and so so magnificent. It was I can remember the taste of being humbled, art, the humbling all of these beings as it moved across me. I can remember that. This is distinct. These are the little moments that I hold on to.
 
 [01:37:34] Art Bell:  
-Now, remember, folks, this is where you go when you make the wrong choice. So myself. Yeah, I mean, you told me yourself, wrong choice. Anyway, so here you are. For
+Now, remember, folks, this is where you go when you make the wrong choice. So watch yourself. Yeah, I mean, you told me yourself, wrong choice. Anyway, so here you are. For
 
 [01:37:44] Dannion Brinkley:  
 Not forgiving myself was the wrong choice.
