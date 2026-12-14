@@ -677,7 +677,7 @@ What do you what do you see ahead for us? Are we going to pull away from that po
 You know, have you seen the DCX? Have you seen the flights of this little little ship that flies out in the desert that goes straight up and comes straight down again, lands on the tail of fire like God and Robert Heinlein intended?
 
 [00:55:24] Art Bell:  
-Well, I tell you, I live in a place called Parump, Nevada, adjacent to, or just across the mountain range from Area 51.
+Well, I tell you, I live in a place called Pahrump, Nevada, adjacent to, or just across the mountain range from Area 51.
 
 [00:55:31] Jerry Pournelle:  
 Ah,

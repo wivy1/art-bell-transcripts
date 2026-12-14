@@ -2542,7 +2542,7 @@ That's right. It holds you off from going crazy, thinking about the more serious
 Yeah.
 
 [02:00:54] Art Bell:  
-Listen, we happen to have a Parump is a little bit small town, but we actually have a really good golf course here, Willie.
+Listen, we happen to have a Pahrump is a little bit small town, but we actually have a really good golf course here, Willie.
 
 [02:01:02] Willie Nelson:  
 I played that golf course.

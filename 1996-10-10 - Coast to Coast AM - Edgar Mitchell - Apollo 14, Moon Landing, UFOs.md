@@ -89,7 +89,7 @@ Somebody sent me a poster of the universe last night that very much impressed me
 There you go.
 
 [00:14:11] Art Bell:  
-And then it showed the universe itself, and you know we're really. we're in the Parump Nevada part of the universe. I mean, we're really out in the middle of nowhere compared to where all the action really is, aren't we?
+And then it showed the universe itself, and you know we're really. we're in the Pahrump Nevada part of the universe. I mean, we're really out in the middle of nowhere compared to where all the action really is, aren't we?
 
 [00:14:23] Edgar Mitchell:  
 Well, I've never seen a picture of where we are in the universe because I think it's kind of hard to know that. On the other hand, we're way out on the spiral arm of our own galaxy.
@@ -911,7 +911,7 @@ Doctor. I'll give you something that's solid for me. Okay, that's something soli
 Yeah.
 
 [01:17:34] Art Bell:  
-And I, I hate to tell the story again, but I'm going to very quickly. About two years ago, on my way home from Las Vegas to here in Parump, Nevada, little Parump, where I live, which by the way is not far from the test area.
+And I, I hate to tell the story again, but I'm going to very quickly. About two years ago, on my way home from Las Vegas to here in Pahrump, Nevada, little Pahrump, where I live, which by the way is not far from the test area.
 
 [01:17:48] Edgar Mitchell:  
 Right.

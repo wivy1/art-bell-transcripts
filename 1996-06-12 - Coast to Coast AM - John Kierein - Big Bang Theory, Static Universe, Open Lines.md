@@ -1753,13 +1753,13 @@ Yeah, she was on that ancient prophecy. It's the very first one.
 Oh yes.
 
 [02:06:01] Caller 27:  
-I looked up about the hot winds that blow across the land and will turn the earth into dust bowls, and that it sounds like Parump will become a sinkhole because it will even dry up the artesian water and the aquifers.
+I looked up about the hot winds that blow across the land and will turn the earth into dust bowls, and that it sounds like Pahrump will become a sinkhole because it will even dry up the artesian water and the aquifers.
 
 [02:06:19] Art Bell:  
 Well, yeah, but it's in the Midwest, not here. I mean, the climate change they're talking about is affecting a very specific area-the central part of the country-as it did in the 1930s. So that doesn't mean that our aquifer here is going to dry up, and we're already desert. We know how to deal with desert.
 
 [02:06:37] Caller 27:  
-Yeah, but doesn't Parump mean big water? And
+Yeah, but doesn't Pahrump mean big water? And
 
 [02:06:39] Unknown Speaker 19:  
 Pahrump

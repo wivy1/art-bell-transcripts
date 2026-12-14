@@ -353,7 +353,7 @@ That's right. That's right. Well, I'm sure proud to have been part of introducin
 Well, thank you very much for your appreciation and for the kindness that you all the time treated us. And I'm myself. I'm very curious what will happen at the moment. I have no idea, but this is also part of the fun that when you spend before a new project, you have no idea what will come out, and then slowly, slowly the ideas unfold, and more and more you go forward. And at the end, there is a result, hopefully one that you love very much.
 
 [00:39:10] Art Bell:  
-Well, the song that I'm playing right now behind us is the one that I use every night to close my program. I absolutely love it, and I love Cusco, and Michael. It has been such a pleasure having you on the program, and you've got a wonderful day to look forward to. And we shall get together, whether it's in Bavaria or Parump. Definitely, we will get together, my friend. I guarantee it.
+Well, the song that I'm playing right now behind us is the one that I use every night to close my program. I absolutely love it, and I love Cusco, and Michael. It has been such a pleasure having you on the program, and you've got a wonderful day to look forward to. And we shall get together, whether it's in Bavaria or Pahrump. Definitely, we will get together, my friend. I guarantee it.
 
 [00:39:38] Michael Holm:  
 Beautiful. Thank you very much, and big hello to you, Tiara, and Ramona, and of course to your listeners and to a fantastic, growing fan community in the United States.
