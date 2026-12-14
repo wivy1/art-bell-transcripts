@@ -251,7 +251,7 @@ What I was referring to, Jim, and I think you know this, is if you analyze a pho
 We're part of a team. I am a member of a team, and Jim, five members of the team spent many, many, many hundreds of days at the location.
 
 [00:28:28] Kal Korff:  
-That's not the same as going there, Jim. Also, if you had gone to these locations, you would know that some of them are not where the books say they are. So whatever data you got was wrong, and the only way you can know is to go over there and see it yourself. The Meier case is over twenty years old. You've never gone to Switzerland, and if you had saved as little as a hundred dollars a month during this entire time, you could have gone there back and forth many times. But you never have.
+That's not the same as going there, Jim. Also, if you had gone to these locations, you would know that some of them are not where the books say they are. So whatever data you got was wrong, and the only way you can know is to go over there and see it yourself. The Meier case is over twenty years old. You've never gone to Switzerland, and if you had saved as little as $100 a month during this entire time, you could have gone there back and forth many times. But you never have.
 
 [00:28:54] Jim Dilettoso:  
 I felt very confident that Lee and Brit Elders, Tom Welch, Wendell Stevens, and others going there as the lead members of the team that I was on were more than qualified to do the things that you alone went and did, and I commend your effort,
@@ -1691,16 +1691,16 @@ I'll make sure he calls Art.
 All right, hold it, gentlemen. I thought the words con artist and swindler were very serious words with serious consequences, and I thought that if you did write them, which you did, Kal, that you would be able to tell me in what way Jim swindled.
 
 [02:11:10] Kal Korff:  
-Okay, Art. If you'll have Doc Hilford on your show, he'll give you the inside story stuff.
+Okay, Art. If you'll have Docc Hilford on your show, he'll give you the inside story stuff.
 
 [02:11:15] Jim Dilettoso:  
-Doc Hilford's boss is here in the building, Mister Larry Giometti.
+Docc Hilford's boss is here in the building, Mister Larry Giometti.
 
 [02:11:19] Kal Korff:  
 That's irrelevant, Jim.
 
 [02:11:20] Jim Dilettoso:  
-Doc Hilford's boss.
+Docc Hilford's boss.
 
 [02:11:22] Kal Korff:  
 Art.
@@ -1712,7 +1712,7 @@ Call the wild card lines, area 702-727-1295.
 Hold it! Hold it! Hold it! Hold it! That I can't air. Okay, I'm sorry. That I'm not going to air.
 
 [02:11:34] Kal Korff:  
-Okay, Art Doc Hilford was with Jim Dilettoso years ago. His quote is something to this effect: "It's a lie." Well, fine, Jim, but he says you're a con artist, and the tape is out there. Who is nineteen years old? I didn't record the tape. I never knew who Hilford was. I heard a copy of the tape when he was on. I. What I think it was Erskine Show, if I remember in Phoenix, his radio show.
+Okay, Art Docc Hilford was with Jim Dilettoso years ago. His quote is something to this effect: "It's a lie." Well, fine, Jim, but he says you're a con artist, and the tape is out there. Who is nineteen years old? I didn't record the tape. I never knew who Hilford was. I heard a copy of the tape when he was on. I. What I think it was Erskine Show, if I remember in Phoenix, his radio show.
 
 [02:11:59] Jim Dilettoso:  
 Part of you being on the air.
@@ -1733,16 +1733,16 @@ What are you talking about, Jim?
 I'm talking about what Mr. Korff and Mr. Erskine are claiming as a source of authority. I don't know what you're. Who is not a source of authority because his boss is present here in the building right now?
 
 [02:12:22] Kal Korff:  
-Jim, I'm simply telling Art because he may not know and the listeners may not know that Doc Hilford has already done a radio show where he says that about you. And well,
+Jim, I'm simply telling Art because he may not know and the listeners may not know that Docc Hilford has already done a radio show where he says that about you. And well,
 
 [02:12:31] Jim Dilettoso:  
-Doc Hilford is is.
+Docc Hilford is is.
 
 [02:12:33] Art Bell:  
 Okay, look. Look. Other people may have said something. A newspaper may have said something. I don't know what these people said. I just know, Kal, that you said it. And so I asking you to provide proof that he's swindled. That's such a strong thing to lay on somebody.
 
 [02:12:51] Kal Korff:  
-Art, if you look at Ortega's article or whatever the quote was, I think he says basically the same thing. Doc Hilford has said that, and he's laying on the show.
+Art, if you look at Ortega's article or whatever the quote was, I think he says basically the same thing. Docc Hilford has said that, and he's laying on the show.
 
 [02:13:01] Art Bell:  
 But they're not here right now. No, but you are, Kal. You did say it. Now, now, please. If you call somebody a swindler and or a con artist, you should be able to back it up. Not with what other people have said, but on your own
@@ -1754,7 +1754,7 @@ Steam. So you're saying eyewitness testimony is not to be relied in this case? W
 I don't have an eyewitness here now, Kal. I have you.
 
 [02:13:26] Kal Korff:  
-Oh yeah, but I'm not Doc Hilford, okay?
+Oh yeah, but I'm not Docc Hilford, okay?
 
 [02:13:29] Jim Dilettoso:  
 But Ortega story.
