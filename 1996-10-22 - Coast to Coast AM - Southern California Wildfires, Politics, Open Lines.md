@@ -1368,7 +1368,7 @@ He's back on the air. That's five words. He's. Oh. I think he's on Talk America 
 Okay. Well, and I got your crank radio, and I love it.
 
 [01:02:08] Art Bell:  
-Oh, you you got one of the Beijing radios. Yep. Aren't they hot?
+Oh, you you got one of the BayGen radios. Yep. Aren't they hot?
 
 [01:02:13] Caller 19:  
 Yes.

@@ -2934,7 +2934,7 @@ It's off.
 Okay. Good. Yeah, we're number one,
 
 [02:42:00] Caller 43 (Ed):  
-Right? You're number one, and and I'm going to have to stop listening to you now. I've got the All Talk Radio, I've got the Beijing Radio. Oh, you've got waiting for my Levitron.
+Right? You're number one, and and I'm going to have to stop listening to you now. I've got the All Talk Radio, I've got the BayGen radio. Oh, you've got waiting for my Levitron.
 
 [02:42:10] Art Bell:  
 Wait, wait, wait, wait! You've got the BayGen?

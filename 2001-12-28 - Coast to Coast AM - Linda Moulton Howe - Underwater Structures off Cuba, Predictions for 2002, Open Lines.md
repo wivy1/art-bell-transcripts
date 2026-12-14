@@ -1423,7 +1423,7 @@ I have a prediction.
 Okay.
 
 [01:37:09] Caller 14 (Max):  
-Between the 19th of January and the 23rd, the Beijing radio will be sold out.
+Between the 19th of January and the 23rd, the BayGen radio will be sold out.
 
 [01:37:18] Art Bell:  
 Yeah, well, that's probably a fairly safe prediction. It might even happen before that.
