@@ -2207,13 +2207,7 @@ Very true.
 I appreciate your call. Now there is that to consider. In other words, even though real damage, I think all of us agree, really couldn't be done by anybody with a with terror on their mind. It is reasonable to conclude that somebody might think of the might think about the symbology of such an attack. Just as on the Murrow Federal Building, the bomb symbolically went off in the middle of you know America's heartland, an area where you would least expect it. Shock value. West of the Rockies, you're on the air. Good morning. Hello. Going once, twice, gone. Wild card line, you're on the air. Hi.
 
 [02:37:28] Caller 28:  
-Hi, this
-
-[02:37:29] Art Bell:  
-Is
-
-[02:37:29] Caller 28:  
-Bill.
+Hi, this is Bill.
 
 [02:37:29] Art Bell:  
 Yes, it is.
