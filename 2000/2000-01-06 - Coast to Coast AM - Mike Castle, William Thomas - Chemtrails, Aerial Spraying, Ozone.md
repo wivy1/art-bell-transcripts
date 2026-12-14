@@ -140,7 +140,7 @@ And that particular fuel has a high flash, and it is mil spec. And of course, I 
 All right, we've got to take a break here. When we come back, I want to ask you what happens when ethylene dibromide and ozone get together in our skies. Summer in the city. Summer in the city. And the contrails ain't what they used to be. Upper respiratory infections going on. I wonder if that might be a byproduct of whatever they're trying to do up there. We'll be right back.
 
 [00:17:12] Ross Mitchell:  
-To reach out on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. Dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. Dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:17:32] Art Bell:  
 Mike Castle is an environmentalist. He has testified in front of Congress on Superfund site cleanups. He's an industrial polymer chemist, and we're talking about chemtrails or whatever the hell they are. We don't know. We just know they're different. William Thomas, I think, has outlined that very passionately and very well, as far as he has been able to go tonight. A different view what they might be from Mike Castle. We'll be right back.

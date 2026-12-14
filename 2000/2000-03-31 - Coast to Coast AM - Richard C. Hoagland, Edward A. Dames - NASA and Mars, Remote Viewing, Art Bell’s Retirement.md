@@ -463,7 +463,7 @@ All right. Listen, take this down, folks. Senator McCain, fax number public, are
 AM 840, KXNT.
 
 [00:34:29] Ross Mitchell:  
-From West of the Rockies at 1-800-618-8255. East of the Rockies at 1-775-727-1295. And to reach out on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network. Want to take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-
+From West of the Rockies at 1-800-618-8255. East of the Rockies at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network. Want to take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-
 
 [00:35:38] Art Bell:  
 Well, it's ride time. Good morning, everybody. I am Art Bell, and this is Coast to Coast AM. Coming up toward the bottom of the hour is Major Ed Dames, following on the heels of an incredible interview last night with the master himself. But in a moment, I've got an announcement coming up for you that frankly has been much too long in coming. Should have been made a long time ago. Couldn't do it though, and I'll tell you all about it in a moment.

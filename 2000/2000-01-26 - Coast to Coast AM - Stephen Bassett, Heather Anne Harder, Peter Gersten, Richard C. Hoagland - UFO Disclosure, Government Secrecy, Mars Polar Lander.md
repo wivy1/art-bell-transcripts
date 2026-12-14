@@ -1997,7 +1997,7 @@ You're listening to the Twin Cities Talk Station, AM fifteen hundred KSTP.
 Lots of lovin' for a man.
 
 [02:44:55] Ross Mitchell:  
-Call Art Bell in the at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach our at one seven seven five seven. Control card line is open at one seven seven five seven two seven twelve ninety five. To reach Art on the toll free international line, call your AT and T zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at one seven seven five seven. Control card line is open at one seven seven five seven two seven twelve ninety five. To reach Art on the toll free international line, call your AT and T zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:45:26] Art Bell:  
 I'll tell you, I've got a fax here for Richard. I mean, this is right down his alley. He's going to melt when he hears this. So we'll do that in a moment. All right. First of all, I have a Richard C. Hoagland kind of fax. I mean, if there ever was one, this is it. Richard, listen to the following, and then I've got some hard questions for you. Okay? Okay.

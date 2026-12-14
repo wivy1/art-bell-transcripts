@@ -755,7 +755,7 @@ Okay.
 All right, Ingo Swann, the father of remote viewing and so much more to say, is my guest. A rare opportunity. He'll be right back.
 
 [00:58:04] Ross Mitchell:  
-Ride? Well, call Art Bell. From west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach out at one seven seven five seven two seven twelve twenty two. The wildcard line is open at one seven seven five seven two seven twelve ninety five. And to reach out on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Ride? Well, call Art Bell. From west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two. The wildcard line is open at one seven seven five seven two seven twelve ninety five. And to reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:58:40] Art Bell:  
 Well, I must say that was pretty bizarre. In about the last five minutes of conversation, we had a cross conversation going on of some sort, and such things have happened before. But I just called my network and they checked the tape and they said it's absolutely on there. Ingo heard it, I heard it, and it was on the tape. We'll see if another connection takes care of it. Ingo Swann, back in a moment. All right, let's see if I've got this right. First of all, let's see if we've got a connection, Ingo.
