@@ -461,7 +461,7 @@ Very soon, and Africa first, and then in the Caribbean and Latin America, becaus
 As you have always said, Ed. Hold on, we're at the bottom of the hour. We will be right back. This is Coast to Coast AM.
 
 [00:53:06] KSTP Station ID:  
-Broadcasting to twenty states and five Canadian provinces with fifty thousand watts, Windy's Radio. You're listening 1500 KSTP, St. Paul, Minneapolis. Leaping. This is Art Bell live on AM 1500 KSTP.
+Broadcasting to twenty states and five Canadian provinces with fifty thousand watts of Twin Cities radio. You're listening to AM 1500 KSTP, St. Paul, Minneapolis. Leaping. This is Art Bell live on AM 1500 KSTP.
 
 [00:53:26] Ross Mitchell:  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222. Now here again is Art.
