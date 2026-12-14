@@ -127,10 +127,10 @@ You don't
 Believe you don't believe that the crisis is real at all.
 
 [00:30:04] Caller 2 (Robert):  
-The crisis is in the White House. If we were to have accidentally a Democrat in the president, there would be lawsuits and people in prison, like Enron. There would be people in jail right now. Gas would be there'd be a lawsuit settled, and the gas price would be adjusted to about fifty-nine cents a gallon to compensate from the.
+The crisis is in the White House. If we were to have accidentally a Democrat in the president, there would be lawsuits and people in prison, like Enron. There would be people in jail right now. Gas would be there'd be a lawsuit settled, and the gas price would be adjusted to about 59¢ a gallon to compensate from the.
 
 [00:30:21] Art Bell:  
-You think a Democrat would get it down to fifty-nine cents, huh?
+You think a Democrat would get it down to 59¢, huh?
 
 [00:30:24] Caller 2 (Robert):  
 Due to a lawsuit, yeah, they would say we'll offset the price. This is how much you gouged everybody,
@@ -142,7 +142,7 @@ And fifty-nine
 Cents for approximately two years.
 
 [00:30:31] Art Bell:  
-All right. Well, I accept what you've said, but I think it's delusional. I don't think any lawsuit is going to bring oil down to fifty-nine cents gallon. None of us is going to live to see that again. I'm sorry, I just I I don't buy into that because it is a world price. It's not just the U.S. that wants oil anymore. It's not just the U.S. buying oil. Hell, some of our oil from Alaska goes to Japan, right? And then we import oil from elsewhere. And so this is a world oil price. It's not a U.S. oil price, even though I'm sure our oil companies manipulate the hell out of prices sometimes. You know they do. We all know they do. Summertime comes, we drive. They raise the price of gas. But this is kind of beyond that. This these questions that I'm asking go beyond that. Go beyond the little annoyances and misdoings that they might have done. This goes to the world supply of oil, and that's out of even their hands. East of the Rockies, you're on the air. Hello.
+All right. Well, I accept what you've said, but I think it's delusional. I don't think any lawsuit is going to bring oil down to 59¢ gallon. None of us is going to live to see that again. I'm sorry, I just I I don't buy into that because it is a world price. It's not just the U.S. that wants oil anymore. It's not just the U.S. buying oil. Hell, some of our oil from Alaska goes to Japan, right? And then we import oil from elsewhere. And so this is a world oil price. It's not a U.S. oil price, even though I'm sure our oil companies manipulate the hell out of prices sometimes. You know they do. We all know they do. Summertime comes, we drive. They raise the price of gas. But this is kind of beyond that. This these questions that I'm asking go beyond that. Go beyond the little annoyances and misdoings that they might have done. This goes to the world supply of oil, and that's out of even their hands. East of the Rockies, you're on the air. Hello.
 
 [00:31:32] Caller 3 (Diane):  
 This is
@@ -334,7 +334,7 @@ Maybe maybe because they don't know the solution themselves and what's the point
 You know what? And I agree with that statement a hundred percent. But I think they need to say, you know what? Maybe not in our lifetime, Mister Bell, but in the in the next lifetime, I think we really need to make our governments know that we all have the right to know exactly what's going on, whether it's going to hurt us.
 
 [00:40:52] Art Bell:  
-Maybe in the next lifetime, like that guy was talking about, gas will be fifty-nine cents. But we're not going to get to it in this lifetime.
+Maybe in the next lifetime, like that guy was talking about, gas will be 59¢. But we're not going to get to it in this lifetime.
 
 [00:40:59] Caller 5:  
 Unless we, you know, go back to Star Trek ways.
@@ -1129,10 +1129,10 @@ And it's kind of a necessity. I've been a student for the last three years. can'
 How much do you pay to participate in the transit system on a regular basis?
 
 [01:21:08] Caller 15:  
-A bus transit ticket would run Canadian about sixty-nine dollars a month.
+A bus transit ticket would run Canadian about $69 a month.
 
 [01:21:13] Art Bell:  
-Sixty-nine dollars a month. How far would that have to go before? I mean, it's going to go up. Everything's going to go up.
+$69 a month. How far would that have to go before? I mean, it's going to go up. Everything's going to go up.
 
 [01:21:19] Caller 15:  
 Oh
@@ -1147,7 +1147,7 @@ I don't know. I think it has to be compared to cigarettes. Then
 Cigarettes.
 
 [01:21:39] Caller 15:  
-I'm a smoker, and I think I said, well, three dollars they'll get up there, or five bucks, or seven dollars, or now they're like ten dollars Canadian.
+I'm a smoker, and I think I said, well, three dollars they'll get up there, or five bucks, or seven dollars, or now they're like $10 Canadian.
 
 [01:21:48] Art Bell:  
 What a pack of cigarettes?
@@ -1180,7 +1180,7 @@ Well, you know, we were kind of talking about this little bit earlier. Domestic 
 No, that sounds good to me.
 
 [01:22:53] Art Bell:  
-Yeah, seems wise. It seems wise. I had heard, for example, that long before we would hit 55 dollars per barrel, that you know the pumping in California and all around the nation would be going full tilt boogie, but it's not yet. Really, isn't? I mean, we're already at 55 dollars a barrel, and they're not crank. You don't see them cranking up yet, so maybe that's the wrong price. Maybe it's going to be seventy-five dollars a barrel, a hundred dollars a barrel before it becomes interesting and productive to start our own wells up again to get what's left. I don't know. First-time caller line, you're on the air.
+Yeah, seems wise. It seems wise. I had heard, for example, that long before we would hit 55 dollars per barrel, that you know the pumping in California and all around the nation would be going full tilt boogie, but it's not yet. Really, isn't? I mean, we're already at 55 dollars a barrel, and they're not crank. You don't see them cranking up yet, so maybe that's the wrong price. Maybe it's going to be $75 a barrel, $100 a barrel before it becomes interesting and productive to start our own wells up again to get what's left. I don't know. First-time caller line, you're on the air.
 
 [01:23:35] Caller 16 (Stephanie):  
 This is Stephanie from Del Mar, California. Hello. Hello. I'm also an organic farmer.
@@ -2501,7 +2501,7 @@ By all means,
 We've adapted quite well to prices that the American people haven't even yet realized. That's true. And research and development in Europe is one of our priorities. Is to basically look into means of producing energy efficient cars, and we've we've accomplished that to a certain degree. And the public seem to be they seem to accept that state of affair. If I'd like you to ask me specific questions, because I'm a little bit nervous.
 
 [02:36:04] Art Bell:  
-Well, all right. I just read a little earlier a a Detroit Free Press article said the price of gas there is about five dollars and sixty cents a gallon. Let me do a
+Well, all right. I just read a little earlier a a Detroit Free Press article said the price of gas there is about $5.60 a gallon. Let me do a
 
 [02:36:15] Caller 30:  
 Quick calculation. It's about one euro fifty a liter. It's actually more expensive. It's closer to seven dollars.
