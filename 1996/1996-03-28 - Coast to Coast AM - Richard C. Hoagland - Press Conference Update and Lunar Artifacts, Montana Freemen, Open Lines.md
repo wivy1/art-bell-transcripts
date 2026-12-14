@@ -1164,7 +1164,7 @@ No.
 [01:32:48] Art Bell:  
 Okay, sir.
 
-One quick question for you. Do you, do you pay income tax, or do you believe that that is also unconstitutional and illegal?
+One quick question for you. Do you pay income tax, or do you believe that that is also unconstitutional and illegal?
 
 [01:32:55] Caller 10:  
 Well, Article One, Section Nine says there will be no direct tax.
@@ -1266,7 +1266,7 @@ I mean, it's a good question, sir.
 Yes, it is, and I'm going to try to explain that.
 
 [01:36:44] Art Bell:  
-It's a relative term. There's no such thing as total absolute freedom. There are rules and regulations wherever you go and whatever you do. So my question is, which government have you, have you seen that would be freer?
+It's a relative term. There's no such thing as total absolute freedom. There are rules and regulations wherever you go and whatever you do. So my question is, which government have you seen that would be freer?
 
 [01:36:55] Caller 10:  
 Well, I guess I could say this. I haven't been to China, but I just had a good friend who returned from there,

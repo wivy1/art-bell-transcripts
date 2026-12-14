@@ -1279,7 +1279,7 @@ So it was their way of telling you, listen, brother, stay away. Let us do what w
 Mm-hmm, mm-hmm, yeah. So they're clearly letting me know, and my feeling was that they were in control.
 
 [00:51:06] Art Bell:  
-So what we got? We got some kind of national security hole now, or is it what?
+So we got some kind of national security hole now, or is it what?
 
 [00:51:10] Mel Waters:  
 Well, excuse me. I assume by now they've made a lot of determinations about it, and it sounds like it's something they want. Today on my answering machine, I had a message from my real estate agent.
