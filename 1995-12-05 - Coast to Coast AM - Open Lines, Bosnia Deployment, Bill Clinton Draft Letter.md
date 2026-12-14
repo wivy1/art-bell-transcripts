@@ -229,7 +229,13 @@ All right. Turn it all the way off.
 It's all the way off.
 
 [00:34:37] Art Bell:  
-Well, that's even better. All right. Good morning. Good morning. Where are you?
+Well, that's even better. All right.
+
+[00:34:38] Caller 4 (Michael):  
+Good morning.
+
+[00:34:39] Art Bell:  
+Good morning. Where are you?
 
 [00:34:40] Caller 4 (Michael):  
 Ah, Anthony's California.
@@ -1523,7 +1529,13 @@ Listening to Art Bell somewhere in time on Premiere Radio Networks tonight an en
 Good morning, everybody. Good to have you here. You're listening to Spontaneous, Crazy, Full Moon Talk Radio, and as you can see, we don't screen calls except on the air. We sort of screen on the air here, and that results in rough edges. But I really wouldn't have it any other way. It gives you a sense of the night, a sense of what's out there. And now we're going back to Portland, and let's see what's up in Portland. Hello.
 
 [01:46:31] Caller 23:  
-Hi. Hi. My name is Sedan. What's going on?
+Hi.
+
+[01:46:32] Art Bell:  
+Hi.
+
+[01:46:32] Caller 23:  
+My name is Sedan. What's going on?
 
 [01:46:34] Art Bell:  
 I don't know.

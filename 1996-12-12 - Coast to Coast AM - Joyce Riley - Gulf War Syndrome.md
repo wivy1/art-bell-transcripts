@@ -673,7 +673,13 @@ When you go to them and you've got some very serious stuff now, what do they say
 They say, " Thank you very much. I'll consider it." That's just what I've been told by all the major news networks and the programming, the major tabloid programs. Also, is that we'll consider it. I was told by one of the major programs on TV, we don't think that's a big enough story for us. I mean, my God, give me a break.
 
 [01:21:26] Art Bell:  
-Excuse me. Yes, I mean, yeah. Well, maybe breaking a classified document will get you some attention. Whatever it takes. East of the Rockies, you're on the air with Joyce Riley. Hello. Hello there.
+Excuse me. Yes, I mean, yeah. Well, maybe breaking a classified document will get you some attention. Whatever it takes. East of the Rockies, you're on the air with Joyce Riley.
+
+[01:21:36] Caller 5 (Matt):  
+Hello.
+
+[01:21:38] Art Bell:  
+Hello there.
 
 [01:21:39] Caller 5 (Matt):  
 Hello. Yes, Art Bell.
