@@ -668,7 +668,7 @@ That put a number of people and cameras and documentarians and geologists and al
 Yes,
 
 [00:54:46] Richard C. Hoagland:  
-And Graham Hancock and Robert Bauval had made accusations regarding undue influence of ARE with the Shore Expedition to Egypt and with the Egyptian Antiquities Council and decisions being made on the plateau and all that.
+And Graham Hancock and Robert Bauval had made accusations regarding undue influence of ARE with the Schor Expedition to Egypt and with the Egyptian Antiquities Council and decisions being made on the plateau and all that.
 
 [00:55:01] Art Bell:  
 And let us be clear, all right? This civilized nation, which has as the head of the antiquities department, Mr. Zahi Hawass. Actually,
@@ -891,7 +891,7 @@ And it's all due to the smartness of the American people and their ability to le
 Right.
 
 [01:12:55] Richard C. Hoagland:  
-On July 25th, at about three something in the afternoon, when the Viking camera on Orbiter A looked down and snapped the picture of Cydonia that we all see on our website and on your website and many other websites now around the world, that picture was taken when the face on Mars was looking at Leo above the horizon, the counterpart of the so-called Martian Sphinx. If you hearken back to your Egyptian mythology, the Sphinx on Earth, Ahhurum Akhti, is Horus of the Horizon, and its counterpart in the sky is the constellation of Leo, the Lion. And this is from the work of Hancock and Bauval and many, many, many others.
+On July 25th, at about three something in the afternoon, when the Viking camera on Orbiter A looked down and snapped the picture of Cydonia that we all see on our website and on your website and many other websites now around the world, that picture was taken when the face on Mars was looking at Leo above the horizon, the counterpart of the so-called Martian Sphinx. If you hearken back to your Egyptian mythology, the Sphinx on Earth, Horemakhet, is Horus of the Horizon, and its counterpart in the sky is the constellation of Leo, the Lion. And this is from the work of Hancock and Bauval and many, many, many others.
 
 [01:13:42] Art Bell:  
 Yes.
