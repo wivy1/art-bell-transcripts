@@ -1538,7 +1538,13 @@ They are. When we die, do we know the people that's already passed on?
 Excuse me.
 
 [02:02:05] Caller 5:  
-When we die, will we know? Like, say, my son has passed away. Well, I know him when I die. Yes, certainly. Because he's not dead. I like the answer.
+When we die, will we know? Like, say, my son has passed away. Will I know him when I die?
+
+[02:02:13] R. Scott Lemriel:  
+Yes, certainly. Because he's not dead.
+
+[02:02:17] Caller 5:  
+I like the answer.
 
 [02:02:19] Art Bell:  
 Well, I didn't think you were going to like it. I had a feeling that that the Cere's were themselves to us as gods.
