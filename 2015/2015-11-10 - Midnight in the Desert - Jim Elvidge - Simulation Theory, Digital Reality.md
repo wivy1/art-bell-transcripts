@@ -894,10 +894,10 @@ No, no Bluetooth. Get rid of the Bluetooth, Marty. Go to the phone.
 Okay.
 
 [01:49:36] Art Bell:  
-Okay. Now this will be a good demonstration. We've done this before. I think the phone end will be better.
+Okay. Now this will be a good demonstration. We've done this before.
 
 [01:49:41] Jim Elvidge:  
-Bristol is actually one of my favorite towns in the UK. I've had a lot of fun there, and so yeah, it's good to hear somebody from Bristol.
+I think the phone will be better. Bristol is actually one of my favorite towns in the UK. I've had a lot of fun there, and so yeah, it's good to hear somebody from Bristol.
 
 [01:49:49] Art Bell:  
 It is. I wish we could hear. Marty?
