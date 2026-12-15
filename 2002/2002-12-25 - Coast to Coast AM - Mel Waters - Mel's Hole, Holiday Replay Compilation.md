@@ -254,10 +254,10 @@ I don't know. I mean, it. It. You know, to me, that. You know, I. I think about 
 Oh, absolutely.
 
 [00:11:25] Mel Waters:  
-Okay, you got you deep holes there. I don't know how what the depth of a hole is. The stuff the hole there has been there for as long as anybody could remember. If you talk to some people there, they say, "Oh, yeah, this was there," you know, from-
+Okay, you got you deep holes there. I don't know how what the depth of a hole is. The stuff the hole there has been there for as long as anybody could remember. If you talk to some people there, they say, "Oh, yeah, this was there," you know, from my grandpa.
 
 [00:11:37] Art Bell:  
-A grand people who say there are volcanic vents or whatever
+There are people who say there are volcanic vents or whatever.
 
 [00:11:41] Mel Waters:  
 Could be.
@@ -3002,7 +3002,7 @@ And then I did something which I thought I would never do, and that is I contact
 Okay.
 
 [02:14:52] Mel Waters:  
-Okay. At a number, and I described the situation to this guy here, and he pretty much said the same thing that I said: "Holy smoke!" And he tells me it's like really important that I tell him where the cabin was,
+Okay. I had a number, and I described the situation to this guy here, and he pretty much said the same thing that I said: "Holy smoke!" And he tells me it's like really important that I tell him where the cabin was,
 
 [02:15:04] Art Bell:  
 Of course,
