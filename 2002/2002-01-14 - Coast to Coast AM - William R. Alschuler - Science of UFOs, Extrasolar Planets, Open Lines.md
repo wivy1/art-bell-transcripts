@@ -1940,7 +1940,13 @@ Right.
 And the experiments are not so gigantic that there isn't a prospect of actually getting one going, which might succeed in seeing something.
 
 [02:23:50] Art Bell:  
-Well, that could certainly change a thing or two. That would change many things. Indeed, it would. All right, Wildcard line, you're on the air with Professor Alschuler. Hi.
+Well, that could certainly change a thing or two.
+
+[02:23:52] William R. Alschuler:  
+That would change many things. Indeed, it would.
+
+[02:23:55] Art Bell:  
+All right, Wildcard line, you're on the air with Professor Alschuler. Hi.
 
 [02:24:00] Caller 16:  
 Good morning.
