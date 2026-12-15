@@ -3440,7 +3440,7 @@ You know if KOH, well, no, if they go off, you wouldn't hear it.
 Well, thank you very much.
 
 [02:23:15] Art Bell:  
-Call K O H and thank them.
+Call KOH and thank them.
 
 [02:23:16] Caller 44 (Scott):  
 Okay.

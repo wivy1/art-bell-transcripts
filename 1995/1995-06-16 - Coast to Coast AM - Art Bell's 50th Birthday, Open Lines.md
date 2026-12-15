@@ -2146,7 +2146,7 @@ Oh, happy happy birthday.
 Thank you, thank you.
 
 [01:58:16] Caller 29:  
-K O H.
+KOH.
 
 [01:58:17] Art Bell:  
 Reno.

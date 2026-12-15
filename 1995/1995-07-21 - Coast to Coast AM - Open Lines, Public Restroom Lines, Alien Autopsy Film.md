@@ -798,7 +798,7 @@ Good for you.
 I want to let you know, I've been listening to you for about two years and a half, and I'm calling from Reno.
 
 [01:18:58] Art Bell:  
-Reno. K O H.
+Reno. KOH.
 
 [01:19:00] Art Bell:  
 Of course.

@@ -874,7 +874,7 @@ Hi.
 I'm calling from Carson City. My name's Marty.
 
 [01:32:07] Art Bell:  
-Okay, Marty. K O H. Glad to have you.
+Okay, Marty. KOH. Glad to have you.
 
 [01:32:09] Caller 9 (Marty):  
 Hi. I'd like to ask Robert a question in regards to the. Does he believe that there were other other other beings living on other planets, the other planets like the Moon, Uranus, Pluto, so on and so forth.

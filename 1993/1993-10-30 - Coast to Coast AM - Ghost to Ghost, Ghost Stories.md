@@ -650,7 +650,7 @@ Well, I'm glad you gave everybody else the caution. I don't need it. Believe me.
 Okay, I'm calling from Reno.
 
 [01:00:41] Art Bell:  
-Reno, oh K O H, yes.
+Reno, oh KOH, yes.
 
 [01:00:43] Caller 12:  
 And this concerns the old mining camp of Virginia City, where the big mines, excuse me, the big mines been abandoned for many years, but there are seven hundred miles of shafts and tunnels and drifts and winders underground.
