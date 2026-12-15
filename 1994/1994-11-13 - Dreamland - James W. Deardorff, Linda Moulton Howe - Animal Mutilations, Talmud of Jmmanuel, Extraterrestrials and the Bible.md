@@ -1242,10 +1242,10 @@ Well, you just have such nice callers.
 That's a fact. We do. On the first-time caller line, you're on the air with Professor Deardorff. Hello.
 
 [01:30:30] Caller 10:  
-Hi. I'm calling from
+Hi. I'm calling from Seattle.
 
 [01:30:32] Art Bell:  
-Seattle. Seattle. Yes.
+Seattle. Yes.
 
 [01:30:33] Caller 10:  
 I was wondering, maybe you covered this a little bit. Why this occurred just this one time so long ago, and is the second coming that some people think is going to occur going to be another kind of alien human mutation, and and what the reason behind these two, if there is going to be a second one, these two things happening is.
