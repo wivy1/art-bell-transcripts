@@ -2006,7 +2006,13 @@ About the whole mid to early '80s, excuse me. I was logging up here in Northern 
 Oh, you mean back in the days when you could actually log in California?
 
 [02:05:05] Caller 15:  
-Yeah, we used to be able to do that. But anyway, it was a burn, lightning strike. You know, hit it and burned up quite a few thousand acres. But anyway, in amongst this burn was a an Indian burial ground, or maybe a medicine area. Okay, we finally moved into that area, and I was waiting for the trucks to gather up. We had all our machinery there, and well, it was a circle of oak trees. Anyway, one truck come dragging in. He says, " Oh, this is the place. I'm going to get my shovel out and go scratch around and look for artifacts." And I'm half a Native American. I said, " This is not a thing to do." Well, anyway, it took me quite a while to consider, you know. To meaning you were saying, don't, don't, don't be logging here. Don't be scratching around with your shovel looking for artifacts,
+Yeah, we used to be able to do that. But anyway, it was a burn, lightning strike. You know, hit it and burned up quite a few thousand acres. But anyway, in amongst this burn was a an Indian burial ground, or maybe a medicine area. Okay, we finally moved into that area, and I was waiting for the trucks to gather up. We had all our machinery there, and well, it was a circle of oak trees. Anyway, one truck come dragging in. He says, " Oh, this is the place. I'm going to get my shovel out and go scratch around and look for artifacts." And I'm half a Native American. I said, " This is not a thing to do." Well, anyway, it took me quite a while to consider, you know. To...
+
+[02:06:01] Art Bell:  
+Meaning you were saying, don't, don't, don't be logging here?
+
+[02:06:06] Caller 15:  
+Don't be scratching around with your shovel looking for artifacts,
 
 [02:06:09] Art Bell:  
 Much less logging.
