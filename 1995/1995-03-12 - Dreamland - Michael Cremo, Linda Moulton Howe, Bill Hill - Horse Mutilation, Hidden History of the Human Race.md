@@ -1534,6 +1534,3 @@ Art, it's been a pleasure for me as well. Hope we get to talk again sometime.
 Thank you, my friend. That's Michael Cremo and his version of the hidden history of the human race. To get a copy of this program, call 1-800-917-4278. That's 1-800-917-4278. Thank you all, and we'll see you again next Sunday at 7 Pacific time from the High Desert. Good night, everybody.
 
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
-
-[01:56:14] Unknown Speaker 2:  
-Linda Moulton Howe; Michael Cremo.
