@@ -288,43 +288,7 @@ To observe
 It,
 
 [00:24:59] Dr. Brian O'Leary:  
-And
-
-[00:24:59] Art Bell:  
-In
-
-[00:24:59] Dr. Brian O'Leary:  
-My
-
-[00:24:59] Art Bell:  
-Case,
-
-[00:25:00] Dr. Brian O'Leary:  
-To go all the way
-
-[00:25:01] Art Bell:  
-To
-
-[00:25:01] Dr. Brian O'Leary:  
-India
-
-[00:25:01] Art Bell:  
-And
-
-[00:25:02] Dr. Brian O'Leary:  
-See
-
-[00:25:02] Art Bell:  
-Sai
-
-[00:25:02] Dr. Brian O'Leary:  
-Baba and be
-
-[00:25:03] Art Bell:  
-Able to get in to see him personally,
-
-[00:25:05] Dr. Brian O'Leary:  
-Which was in itself a miracle.
+And in my case, to go all the way to India and see Sai Baba and be able to get in to see him personally, which was in itself a miracle.
 
 [00:25:06] Art Bell:  
 Well, you know, John Mac has spoken out at Harvard, and you know what happened to him
