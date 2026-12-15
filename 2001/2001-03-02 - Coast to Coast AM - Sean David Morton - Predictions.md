@@ -1436,7 +1436,7 @@ Hi there, Sean. Hi. I'm just over the mountain in Henderson, listening to you on
 No, no, no, KDWN.
 
 [02:23:22] Caller 4:  
-KDWN, sorry, Kdon.
+KDWN, sorry, K-Dawn.
 
 [02:23:24] Art Bell:  
 That's right.
