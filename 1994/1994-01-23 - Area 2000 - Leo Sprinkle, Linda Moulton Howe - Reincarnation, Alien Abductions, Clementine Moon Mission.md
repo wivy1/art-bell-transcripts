@@ -1235,6 +1235,3 @@ That's my suggestion. Contact the radio station that you would like to hear it o
 
 [01:46:56] Unknown Speaker 1:  
 The preceding program was made possible by a grant from the Bigelow Foundation. This has been Area 2000, a program that introduces our listeners to the scientific approach for discussion of two particular subjects: UFOs and near-death and death experiences. To contact the Bigelow Foundation, please call during the week between 9 a.m. and 5 p.m. Area code 702-456-1606. Ask for Angela Thompson. That's area code 702-456-1606. And be with us next Sunday evening at eight for another edition of Area 2000.
-
-[01:47:54] Unknown Speaker 2:  
-From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
