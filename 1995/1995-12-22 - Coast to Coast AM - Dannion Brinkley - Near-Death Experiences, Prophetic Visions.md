@@ -434,28 +434,16 @@ No,
 I am listening.
 
 [00:51:43] Dannion Brinkley:  
-Yeah, there's a complete difference between what's going on in Bosnia and murdering and raping and killing each other, as opposed to natural disasters. So, as people prepare and as they look at their lives, because I write about it too. I mean, some of the stuff that I've seen come true it scares the hang out of me. But it doesn't mean that I'm not going to tell people and write it and tell it as honestly as I can tell it, because I have to deal with. They can buy the book and deal with it and see how to protect themselves in a lot of situations, or they don't have to. I have to deal with it, you know. But I always, ever did like I like understanding that I can see from the visions that I saw 20 years ago and how consistent that they keep coming true. It just means that what they're doing on the other side, they know what they're doing because the key to the whole vision that I saw was that we could affect it. We can't affect natural phenomena that's going to occur. And what really gets me about people, Gordon Michael is sensing the nature of this planet in a solar system with thousands and thousands and thousands of other planets working in conjunction with each other in the natural course of their evolutionary process as a planet. And for us to conceive, to think that that we are having any great and grand effect on that, other than we might be messing up the environment, which is true. But the Earth and the natural nature of of this solar system and this physical existence will in itself balance itself. Okay, let
+Yeah, there's a complete difference between what's going on in Bosnia and murdering and raping and killing each other, as opposed to natural disasters. So, as people prepare and as they look at their lives, because I write about it too. I mean, some of the stuff that I've seen come true it scares the hang out of me. But it doesn't mean that I'm not going to tell people and write it and tell it as honestly as I can tell it, because I have to deal with. They can buy the book and deal with it and see how to protect themselves in a lot of situations, or they don't have to. I have to deal with it, you know. But I always, ever did like I like understanding that I can see from the visions that I saw 20 years ago and how consistent that they keep coming true. It just means that what they're doing on the other side, they know what they're doing because the key to the whole vision that I saw was that we could affect it. We can't affect natural phenomena that's going to occur. And what really gets me about people, Gordon Michael is sensing the nature of this planet in a solar system with thousands and thousands and thousands of other planets working in conjunction with each other in the natural course of their evolutionary process as a planet. And for us to conceive, to think that that we are having any great and grand effect on that, other than we might be messing up the environment, which is true. But the Earth and the natural nature of of this solar system and this physical existence will in itself balance itself.
 
 [00:53:20] Art Bell:  
-Me stop you for a second. And with my own little thing, you haven't heard this because we haven't talked about it. Not
+Okay, let me stop you for a second. And with my own little thing, you haven't heard this because we haven't talked about it.
 
 [00:53:27] Dannion Brinkley:  
-Going to hurt
-
-[00:53:27] Art Bell:  
-Me,
-
-[00:53:27] Dannion Brinkley:  
-Are you?
+You're not going to hurt me, are you?
 
 [00:53:28] Art Bell:  
-No, Chrismer. Anyway,
-
-[00:53:31] Dannion Brinkley:  
-I
-
-[00:53:32] Art Bell:  
-Doubt I could based on what you told me. I am a talk show host. I haven't died. I haven't had a, thanks, an NDE or a death experience. I haven't seen what Gordon says he's seen. But I've been doing this program or a form of it all night long for eleven years now, and I perceive that events, economic, political, social, all areas of human endeavor, right now, are accelerating, quickening, quickening, moving quickly toward. I don't know for.
+No, of course not. Anyway, I doubt I could based on what you told me. I am a talk show host. I haven't died. I haven't had a, thanks, an NDE or a death experience. I haven't seen what Gordon says he's seen. But I've been doing this program or a form of it all night long for eleven years now, and I perceive that events, economic, political, social, all areas of human endeavor, right now, are accelerating, quickening, quickening, moving quickly toward. I don't know for.
 
 Well, okay, I don't know what I don't. I, you know, I haven't seen that, but I do perceive what I call a quickening. And then there's one other thing, and this is maybe a little on the negative side, but I'll run it by you very quickly, and and that is that remember the old movie *High and Mighty*? They're going from Honolulu to San Francisco, and in those days, you only had enough gas to get from point A to point B, not extra, so that by the time you're out in the mid-Pacific, past the halfway point, you reach what was called a point of no return, and that meant no matter what the heck happened to the aircraft, you had to go on. You're going on. You're sure as hell weren't going back because you didn't have enough gas to get back. So I kind of think that we passed that point. I feel that we passed that point of no return. Now that doesn't mean I think the end of the world's coming. It just means that I think that we're going to go on to whatever is next, and that it's not very far away.
 
