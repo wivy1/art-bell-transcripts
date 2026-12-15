@@ -473,7 +473,13 @@ Okay,
 He woke up in the middle of the night because one of his children woke him up and said, "Dad, we can't sleep because of the voices." And this is a technical man, a ham operator, as I am, and so he went into the other room and he listened. And when he got to the spot in the room the children were talking about, he could hear voices, not threatening voices, just voices in some kind of conversation. He described it as if you were listening to voices through a fan, you know, a type thing. And strangely, thought, "Well, it's some radio station resonating on something here in the room, causing this." But guess what? Over a period of days, weeks, and even months, the voices began to move, literally an inch or two a day. In other words, the spot you had to stand to hear the voices would move an inch or two. And now it's a year later, and the voices. He's actually got to go out into his yard to a certain spot to hear the voices. Now, that clearly suggests that there might be some sort of rift between this and another dimension, allowing this sort of thing to occur, and I'll tell you some of our best minds, theoretical physicists, now proclaim there are indeed at least ten, perhaps twelve, different dimensions.
 
 [00:58:01] John Major Jenkins:  
-So. Yeah, that's fascinating. Isn't that interesting? Yeah, and also there's a strange parallel between the most recent discoveries of atomic physics. This idea of wormholes,
+So. Yeah, that's fascinating.
+
+[00:58:04] Art Bell:  
+Isn't that interesting?
+
+[00:58:05] John Major Jenkins:  
+Yeah, and also there's a strange parallel between the most recent discoveries of atomic physics. This idea of wormholes,
 
 [00:58:15] Art Bell:  
 Oh yes,
@@ -632,7 +638,7 @@ Yes, certainly. A quick comment on that. I would like to say that you know there
 So, right? Why universe basically a complex interweaving of multi dimensions. Right, and the one thing I point out in my book, there's a large chapter on the shamanistic techniques of vision journeys. And this early site, this early Mayan site that I write about, called Izapa. Well, two things happen there. The early Izapans invented this Long Count calendar, which pinpoints 2012 as a transformative time. They also created the Maya creation myth, which is the mythological telling of that astronomical process. The third factor in this early Maya context at Izapa is that that was the place where a very early mushroom cult existed in Mesoamerica. Were utilizing these tools of vision to have an understanding of the very complex nature of reality and what I call the galactic cosmology, which is basically about our changing relationship to the galactic center. Was then incorporated and built into their basic institutions, such as king ascensions. For example, the Maya institution of king ascensions is like the ball game, another metaphor for this astronomical process of the solar king, the December solstice sun, moving into union with his throne in the womb of the great mother.
 
 [01:14:56] Caller 3:  
-That's really interesting. I have another quick question, or just a quick comment? I'm wondering if you think that we may have lost many of the keys to these ideas you're thinking about because of the missionaries burned. I don't know what the actual percentage is, but we lost about 90 percent of what the Maya actually wrote when they burned all of the codices as they thought that they were satanic, which was the common view back then of anything that wasn't Christian. So I wonder if you feel like we have enough of the Mayan material to really be able to judge what they were thinking, or if we may have lost some of the major keys to
+That's really interesting. I have another quick question, or just a quick comment? I'm wondering if you think that we may have lost many of the keys to these ideas you're thinking about because of the missionaries burned. I don't know what the actual percentage is, but we lost about 90 percent of what the Maya actually wrote when they burned all of the codices as they thought that they were satanic, which was the common view back then of anything that wasn't Christian. So I wonder if you feel like we have enough of the Mayan material to really be able to judge what they were thinking, or if we may have lost some of the major keys to understanding?
 
 [01:15:28] Art Bell:  
 Oh, good question.
