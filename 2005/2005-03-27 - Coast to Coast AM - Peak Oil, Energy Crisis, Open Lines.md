@@ -43,10 +43,10 @@ I would say roughly around $4.
 About four bucks, huh?
 
 [00:25:47] Caller 1 (James):  
-Yes. I'd say at that time I would be working with my family, and we'd try to pool together and and try to do all our chores and shopping and all that. All
+Yes. I'd say at that time I would be working with my family, and we'd try to pool together and and try to do all our chores and shopping and all that.
 
 [00:26:03] Art Bell:  
-Right, let's go backwards a little bit because the first question, I guess, is the most relevant. Do you think the crisis, as I outlined it through that article, is real? Is it real?
+All right, let's go backwards a little bit because the first question, I guess, is the most relevant. Do you think the crisis, as I outlined it through that article, is real? Is it real?
 
 [00:26:14] Caller 1 (James):  
 I don't, I don't really think so. But I don't, I don't have enough information to really determine. But it, I don't think there is.
@@ -456,10 +456,10 @@ Number one. Do I believe that the oil crisis is real? Yes, sir. I do believe it.
 Actually, sir, I think that with the climate, just you know, stick with that for a second. Kilimanjaro is sticking its bare self up to the world right now, about 15 years before they thought it was going to happen. So if they're wrong, they seem to be wrong on the conservative side, not the other side. And anyway, you you do think there is a crisis?
 
 [00:47:21] Caller 6 (Brian):  
-Oh, I certainly do. All
+Oh, I certainly do.
 
 [00:47:22] Art Bell:  
-Right, all right, all right, all right. At what pump price would your life not be sustainable at current levels?
+All right, all right, all right, all right. At what pump price would your life not be sustainable at current levels?
 
 [00:47:30] Caller 6 (Brian):  
 I have never owned an automobile, so at this time, I it doesn't concern me. I don't, or maybe I don't know in which ways it concerns me. But I don't actually own a vehicle, so I don't worry about that.
@@ -841,10 +841,10 @@ That's
 Right.
 
 [01:08:36] Caller 11 (Scott):  
-And and that that baby powers up a lot of stuff. And you know, and it can be increased like double capacity with modernization and everything. And there's a lot of dams that could be done with that that applied. Secondly, Army Corps and on these books I mentioned, the Army Corps of Engineers has a list of almost 2,000 dams and levees that could be that are just strictly for irrigation now, but that they could and they already exist. They don't have to be built or anything like that. All
+And and that that baby powers up a lot of stuff. And you know, and it can be increased like double capacity with modernization and everything. And there's a lot of dams that could be done with that that applied. Secondly, Army Corps and on these books I mentioned, the Army Corps of Engineers has a list of almost 2,000 dams and levees that could be that are just strictly for irrigation now, but that they could and they already exist. They don't have to be built or anything like that.
 
 [01:09:07] Art Bell:  
-Right, point well taken. There's hydroelectric power out there yet to be yielded. We still need oil. And do you believe this crisis over oil is real or fabricated?
+All right, point well taken. There's hydroelectric power out there yet to be yielded. We still need oil. And do you believe this crisis over oil is real or fabricated?
 
 [01:09:17] Caller 11 (Scott):  
 Well, I believe that it's. I believe it's both. I believe that there is a conspiracy, but however, eventually the oil is either going to run out or it's going to be too expensive to to extract.
