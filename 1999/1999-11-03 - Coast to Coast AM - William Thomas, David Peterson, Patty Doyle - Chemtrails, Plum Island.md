@@ -215,7 +215,7 @@ God, you know, I think a lot of people think you're cracked, and you. But you re
 One million.
 
 [00:31:27] Art Bell:  
-Then you know damn well they're doing it here too, and it it really bolsters your argument. Anyway, look, we've got something that we want to do right now. We've got another guest with us. In fact, let let me punch the button here. His name is Dave Peterson. Set it up for me, William. Who's Dave Peterson, and why are we bringing him on the air right now?
+Then you know damn well they're doing it here too, and it really bolsters your argument. Anyway, look, we've got something that we want to do right now. We've got another guest with us. In fact, let let me punch the button here. His name is Dave Peterson. Set it up for me, William. Who's Dave Peterson, and why are we bringing him on the air right now?
 
 [00:31:48] William Thomas:  
 Dave Peterson is a gentleman from Aspen, Colorado, who has taken it on himself to come front and center on the chemtrail issue, following very heavy spraying in Aspen, and he sponsored me into that city last summer during my speaking tour, and I did make a presentation there, chemtrails over America, and after that presentation, which was visited by at least one pilot, and now we're thinking maybe another. He came into possession of a fax sent to the editor of the Aspen Daily News, signed by someone calling himself a former NOAA pilot. That's NOAA, National Oceanic and Atmospheric Administration pilot. Right. I'll quickly note that NOAA and NASA have, in recent years, been very interested in and have been running intensive experiments with normal contrails and how they might affect the weather and climate. I wrote one of the first stories on this.
@@ -323,7 +323,7 @@ Huh? Well, there's a hell of a response. In other words, the guy is the guy. Wha
 Yeah, that's what I gather too. What I believe happened, he was accurate when he said he could turn up missing. Either someone put the fear of God in him, or he decided for his own safety not to take this any further.
 
 [00:39:34] Art Bell:  
-What do you think? I mean, you you you were in conversation with the man, so you must have had a sense of how this was progressing over time. You think he decided that he was in danger?
+What do you think? I mean, you were in conversation with the man, so you must have had a sense of how this was progressing over time. You think he decided that he was in danger?
 
 [00:39:50] David Peterson:  
 That's my feeling on it. Yes.
@@ -332,13 +332,13 @@ That's my feeling on it. Yes.
 Can David? Is it your sense the man was real?
 
 [00:40:00] David Peterson:  
-Yeah, very much so. I, I, my gut level feeling was this was, this was very right on, and there was no evidence for me to believe that this was a hoax, especially with the jargon he uses, etc. And the the rest of the questions certainly say more about this. If you want me to continue with those,
+Yeah, very much so. I, I, my gut level feeling was this was, this was very right on, and there was no evidence for me to believe that this was a hoax, especially with the jargon he uses, etc. And the rest of the questions certainly say more about this. If you want me to continue with those,
 
 [00:40:22] Art Bell:  
 Yeah, I do.
 
 [00:40:23] David Peterson:  
-Yeah. So let's see where were we? The the fourth question was where are these remote air bases? The answer was Groom Lake, Nevada, in parentheses, Area 51, and the new one in Utah.
+Yeah. So let's see where were we? The fourth question was where are these remote air bases? The answer was Groom Lake, Nevada, in parentheses, Area 51, and the new one in Utah.
 
 [00:40:44] Art Bell:  
 Well, there's been a lot of speculation that Area 51 was moved to Utah.
@@ -734,7 +734,7 @@ All right, both of you, hold on. We'll be right back.
 Okay.
 
 [01:18:41] Art Bell:  
-Well, we'll shortly begin to take phone calls for William. I'm Art Bell, and this is Coast to Coast AM. I have a feeling one of the chain links is broken. What do you think? All right, back now to William Thomas, and I want to get the phone call shortly, William. But I also want to finish up with Patty. Anything else we should know? The the record so far of Plum Island, as she has related, it sounds pathetic, totally pathetic,
+Well, we'll shortly begin to take phone calls for William. I'm Art Bell, and this is Coast to Coast AM. I have a feeling one of the chain links is broken. What do you think? All right, back now to William Thomas, and I want to get the phone call shortly, William. But I also want to finish up with Patty. Anything else we should know? The record so far of Plum Island, as she has related, it sounds pathetic, totally pathetic,
 
 [01:19:42] William Thomas:  
 Pathetic or frightening. We might use that term for a level five lab, so close to major population centers. All right, I'd like to break in here if I could with a rather urgent update on the chemtrail story. Just came in.
@@ -994,7 +994,7 @@ Oh, yes. My name is Diane, and I'm calling from Long Island, New York.
 Okay, Diane, you're going to have to screech at us a little bit, but go ahead.
 
 [01:43:26] Caller 4 (Diane):  
-Okay, I was born and raised in Orient Point, Long Island, which is the very tippy end of the North Fork, as as you said, it's two miles away from Plum Island. And my father worked on Plum Island when I was a kid. Oh, really? Yes, he did. He he worked in the laundry, and he came home with some stories. There's restricted areas over there where nobody was allowed. And if the workers wandered into them, they were escorted out by the by the security system over there, which was very that was strange. I was not allowed. Well, the whole families were not allowed to go to things like zoos, zoos and circuses, because we were told that we were in danger of spreading diseases to the other animals. Really? Yeah, this was. I never went to a zoo until I was in my thirties, and my husband and I went to the Bronx Zoo. And then I went to the circus later. It was like this whole. None of the families could do things like that.
+Okay, I was born and raised in Orient Point, Long Island, which is the very tippy end of the North Fork, as as you said, it's two miles away from Plum Island. And my father worked on Plum Island when I was a kid. Oh, really? Yes, he did. He worked in the laundry, and he came home with some stories. There's restricted areas over there where nobody was allowed. And if the workers wandered into them, they were escorted out by the by the security system over there, which was very that was strange. I was not allowed. Well, the whole families were not allowed to go to things like zoos, zoos and circuses, because we were told that we were in danger of spreading diseases to the other animals. Really? Yeah, this was. I never went to a zoo until I was in my thirties, and my husband and I went to the Bronx Zoo. And then I went to the circus later. It was like this whole. None of the families could do things like that.
 
 [01:44:38] Art Bell:  
 Have you ever heard of this, William?
@@ -1045,7 +1045,7 @@ This is really, I think, very important. This is actually the scariest show I've
 Yeah. Too.
 
 [01:48:14] Caller 5 (Joy):  
-Last winter, I saw a whole bunch of chemtrails after you first started doing this, doing all of this coverage, and we had like about seven or eight go over our skies. And I live in Santa Cruz in the mountains, and you just don't see that. And we live in a flight line. There's nothing like this, and it covered the skies entirely after a while. And the next day, both my husband and I came down with 104 fevers. We got really sick. I mean, really, really sick. and right after that, when we got that, said we were so sick we couldn't even get to the doctors. I called my doctor, you know, the after hours number, and I said, " These are our symptoms," and he he prescribed for us something which was totally strange. And do you know what that was? Without even seeing us, what?
+Last winter, I saw a whole bunch of chemtrails after you first started doing this, doing all of this coverage, and we had like about seven or eight go over our skies. And I live in Santa Cruz in the mountains, and you just don't see that. And we live in a flight line. There's nothing like this, and it covered the skies entirely after a while. And the next day, both my husband and I came down with 104 fevers. We got really sick. I mean, really, really sick. and right after that, when we got that, said we were so sick we couldn't even get to the doctors. I called my doctor, you know, the after hours number, and I said, " These are our symptoms," and he prescribed for us something which was totally strange. And do you know what that was? Without even seeing us, what?
 
 [01:49:09] Caller 5 (Joy):  
 It was called Symmetrel, and it's a drug that's used for Parkinson's disease.
@@ -1066,7 +1066,7 @@ Yeah.
 Did it work?
 
 [01:49:23] Caller 5 (Joy):  
-Yeah, yes, it did. It it gave us a night of hallucinations, actually, but the next morning our fevers had gone down dramatically, and this was-it's being evidently used for influenza A. But without seeing us, and I don't know that there's that many antivirals out there, you know, antiviral drugs. I'm nervous talking to you because it's not just the fact that I'm nervous on the air; I'm nervous about the whole thing. Sure. and it-it cleared it out of our system really, really fast. But we were really sick.
+Yeah, yes, it did. It gave us a night of hallucinations, actually, but the next morning our fevers had gone down dramatically, and this was-it's being evidently used for influenza A. But without seeing us, and I don't know that there's that many antivirals out there, you know, antiviral drugs. I'm nervous talking to you because it's not just the fact that I'm nervous on the air; I'm nervous about the whole thing. Sure. and it-it cleared it out of our system really, really fast. But we were really sick.
 
 [01:49:59] Art Bell:  
 Well, it bothers me that he would react just when you give him the symptoms and already know exactly what it was and know exactly what to prescribe. That-that's undoctor-like. Very. Usually, they won't do a thing without seeing you.
