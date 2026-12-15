@@ -192,10 +192,10 @@ A gigantic night ahead for you. I am Art Bell and we are going to explore many m
 Once again, here's Billy Rogers, and as I explained, Billy, I was in Alaska. I actually read the Associated Press bullet when it came across the wire. The Alaska Supreme Court allowed marijuana an ounce, I think it was, or whatever it was, and this went on for a long time and after the Supreme Court decision in Alaska, and everything was just spiffy. I mean, there really were not problems with it at all in Alaska for a long time. That is until the government declared the war on drugs. When they declared war on drugs, they sent people up to Alaska and got it overturned. I mean, campaigned until it was overturned. Is that the way you recall it?
 
 [00:23:38] Billy Rogers:  
-That's absolutely the way I recall it. And you know, again, they've got a lot invested in this war on drugs. I mean, John Walters just announced that he's going to spend $1 billion over the next ten years on television commercials. I mean, there's a whole bureaucracy behind this, and you know, they want to protect the money that they're getting. I mean, I think that's a big part of the opposition, and I think that's why you see that most of the opposition is not coming from just ordinary people, but they're coming from the opposition is coming from people who work for the government. I did want to let your listeners know, you know, we are going up, you know, against the federal government on this issue, and it costs a lot of money to run a political campaign. We're up on television right now, and we bought television ads through October first, but we're going to need more money to complete this television buy during the month of October. And I did want to let your listeners know if they want to make a contribution to our campaign, they can go to `NRLE.org` and make a contribution right on the internet to our campaign.
+That's absolutely the way I recall it. And you know, again, they've got a lot invested in this war on drugs. I mean, John Walters just announced that he's going to spend $1 billion over the next ten years on television commercials. I mean, there's a whole bureaucracy behind this, and you know, they want to protect the money that they're getting. I mean, I think that's a big part of the opposition, and I think that's why you see that most of the opposition is not coming from just ordinary people, but they're coming from the opposition is coming from people who work for the government. I did want to let your listeners know, you know, we are going up, you know, against the federal government on this issue, and it costs a lot of money to run a political campaign. We're up on television right now, and we bought television ads through October first, but we're going to need more money to complete this television buy during the month of October. And I did want to let your listeners know if they want to make a contribution to our campaign, they can go to `nrle.org` and make a contribution right on the internet to our campaign.
 
 [00:24:46] Art Bell:  
-That's `NRLE.org`?
+That's `nrle.org`?
 
 [00:24:48] Billy Rogers:  
 Dot org. Nevadans for Responsible Law Enforcement acronym. I'm sorry,
@@ -210,7 +210,7 @@ N-R-L-E.
 Okay, got it.
 
 [00:24:56] Billy Rogers:  
-Nevadans for Responsible Law Enforcement. `NRLE.org`. You know, the federal government. I mean, they just launched just this year. They're going to spend $120 million on these anti-marijuana ads.
+Nevadans for Responsible Law Enforcement. `nrle.org`. You know, the federal government. I mean, they just launched just this year. They're going to spend $120 million on these anti-marijuana ads.
 
 [00:25:07] Art Bell:  
 So in other words, you're in a political campaign really against federal dollars.
@@ -420,7 +420,7 @@ We're putting this in the constitution, and we believe the state constitution tr
 All right, having said that, Billy, we are out of time. Thank you for being here. One more time, please. If people would like to make donations to your cause,
 
 [00:40:24] Billy Rogers:  
-Absolutely. Go to `NRLE.org`, `NRLE.org` and you can make a contribution right now.
+Absolutely. Go to `nrle.org`, `nrle.org` and you can make a contribution right now.
 
 [00:40:32] Art Bell:  
 Billy, thank you for being here.
@@ -948,7 +948,7 @@ Level three, level four, level five.
 Right.
 
 [01:26:47] Bonnie Crystal:  
-Is widescreen, high definition, as big as a plasma display, hang on the wall type thing, and you can really see how all the technology is on the website. There's like a little technology thing, diagrams of how it works. `Telegen.com` website.
+Is widescreen, high definition, as big as a plasma display, hang on the wall type thing, and you can really see how all the technology is on the website. There's like a little technology thing, diagrams of how it works. `telegen.com` website.
 
 [01:27:04] Art Bell:  
 Okay, can I ask you a question? Is America bungling high definition? I mean, in Japan, it's already well entrenched. It's there. It's operating. I think in parts of Europe, it's already well underway.
