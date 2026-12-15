@@ -1049,7 +1049,7 @@ All right. All right. Then I want to thank both of you, Will and Tiffany, and we
 Yeah, I've gathered because I could not get any information from anyone else.
 
 [00:42:00] Art Bell:  
-All.
+Good night, all.
 
 [00:42:01] Tiffany Brendt:  
 Good night, thank you, Art.
