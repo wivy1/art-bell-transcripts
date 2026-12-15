@@ -568,7 +568,7 @@ Okay, you can call it playing the market.
 It's kind of a slang term, of course, but and I understand that you did it at a level that rises above such a saying. Did you do it well?
 
 [00:48:24] Benjamin Baruch:  
-I did it very well for my first two years. I was running money in ’95 and in ’96, and I was 5,200 basis points ahead of the S&P 500, so I was in the top one percent.
+I did it very well for my first two years. I was running money in ’95 and in ’96, and I was 5,200 basis points ahead of the S&P 500, so I was in the top 1%.
 
 [00:48:40] Art Bell:  
 How many?
@@ -601,7 +601,7 @@ Right?
 So I was on the verge of putting together that type of track record.
 
 [00:49:33] Art Bell:  
-Well, type top one percent. That's pretty good.
+Well, type top 1%. That's pretty good.
 
 That's pretty good.
 
@@ -609,7 +609,7 @@ That's pretty good.
 Yeah,
 
 [00:49:37] Art Bell:  
-Top one percent. Are you psychic?
+Top 1%. Are you psychic?
 
 [00:49:41] Benjamin Baruch:  
 No, I wouldn't describe myself as a psychic. Just picked some of the right stocks out of the gate and had a little bit of beginner's luck, I guess. But in any event, yeah.
@@ -797,7 +797,7 @@ Well, if you live in a community property state, and you've got a corporation, a
 Right.
 
 [00:57:47] Benjamin Baruch:  
-If those same shareholders are all partners in a partnership, the wives own fifty percent of the community interest in the partnership, but they are not partners. They just have a community interest in the partnership. As a result, the stock owned by the wives, which they own directly, is not counted in doing attribution to the partners. The result is you can shrink the number of shareholders that that are subject to the related party rules under Code Section 267.
+If those same shareholders are all partners in a partnership, the wives own 50% of the community interest in the partnership, but they are not partners. They just have a community interest in the partnership. As a result, the stock owned by the wives, which they own directly, is not counted in doing attribution to the partners. The result is you can shrink the number of shareholders that that are subject to the related party rules under Code Section 267.
 
 [00:58:20] Art Bell:  
 Well,
@@ -940,7 +940,7 @@ Blue under moon and stars. Where am I to go now that
 Talk with Art Bell, call the Wildcard Line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. To talk with Art Bell from East of the Rockies, call toll free at eight hundred eight two five five zero three three. From West of the Rockies, call Art at eight hundred six one eight eight two five five. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free eight hundred eight nine three zero nine zero three. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:33] Art Bell:  
-Told you, be interesting. Benjamin Baruch, a lot of Fast Blasts just like this from Cortez Lake, Arizona. Art, he's telling the truth. I've heard him too. No mistaking his voice. By the way, I'm not a Christian, so I don't have to read about him in a book. This is a this is a stock market man, top one percent, picking you know for funds and stuff like that. Who prays to God get answers gets answers about stock market and that sort of thing. And then, but then goes on to get all kinds of information. Is shown all kinds of information about the future of our country. It is interesting if you stay right there. It's about to unfold in front of your ears. Once again, Benjamin Baruch. Benjamin, welcome back.
+Told you, be interesting. Benjamin Baruch, a lot of Fast Blasts just like this from Cortez Lake, Arizona. Art, he's telling the truth. I've heard him too. No mistaking his voice. By the way, I'm not a Christian, so I don't have to read about him in a book. This is a this is a stock market man, top 1%, picking you know for funds and stuff like that. Who prays to God get answers gets answers about stock market and that sort of thing. And then, but then goes on to get all kinds of information. Is shown all kinds of information about the future of our country. It is interesting if you stay right there. It's about to unfold in front of your ears. Once again, Benjamin Baruch. Benjamin, welcome back.
 
 [01:07:37] Benjamin Baruch:  
 Well, thank you, Art.
@@ -1762,7 +1762,7 @@ To talk with Art Bell, call the Wildcard Line at area code seven seven five seve
 Benjamin Baruch is my guest, and he talks to God. God talks to Benjamin, and they have talked of stock market things. They have talked of many things, including the future of America, which is clearly apocalyptic. He'll be right back. And so will I, but it's just impossible to cut off sax that good. An obvious question to Benjamin would be why you, Benjamin? Why would God pick you? But the obvious answer, already entwined within the interview, is that God speaks not just with Benjamin, but apparently anybody who asks sufficiently well, Benjamin, you're back. Well, okay, fine. Let give me an overview then, if you would, fairly quickly, of the state of the economy. If you're advising on stock market buys now, where you might advise to buy or sell, and what you think's going on with our economy. Jobs are not part of this apparent resuscitation of the economy so far. A very troubling aspect to it. What do you think?
 
 [01:51:30] Benjamin Baruch:  
-Well, it's difficult to give a quick overview that would be sufficient to cover the a comprehensive understanding. But in a nutshell, we are experiencing a reflation of the debt bubble, and the bubble has moved from the stock market to the housing market. There are no real jobs being created in America. I read a statistic recently that 60 percent or more of the new jobs that were created in the last two years have been filled by illegal immigrants at basic minimum wages. There's virtually no high-income job creation, and one of the reasons is we are exporting our manufacturing base, and now we're exporting a large number of white-collar jobs to third world countries.
+Well, it's difficult to give a quick overview that would be sufficient to cover the a comprehensive understanding. But in a nutshell, we are experiencing a reflation of the debt bubble, and the bubble has moved from the stock market to the housing market. There are no real jobs being created in America. I read a statistic recently that 60% or more of the new jobs that were created in the last two years have been filled by illegal immigrants at basic minimum wages. There's virtually no high-income job creation, and one of the reasons is we are exporting our manufacturing base, and now we're exporting a large number of white-collar jobs to third world countries.
 
 [01:52:24] Art Bell:  
 Absolutely true. Back up a little bit, and we'll take our time with a couple things. One is the housing bubble. There are homes in California right now, Benjamin. That here, where I live, might cost $100,000, and in California, they cost $400,000. So there is a gigantic housing bubble going on. Is it about to burst?
@@ -2409,7 +2409,7 @@ Well, I think that my viewpoint is the minority. The majority of the the profess
 Well, why have they not yet flocked?
 
 [02:27:27] Benjamin Baruch:  
-Well, I think they have in a sense. Gold's up thirty, forty percent from its lows. The movement in gold, though, has been primarily in U.S. dollars. If you look at gold priced in euros, gold has been pretty well flat.
+Well, I think they have in a sense. Gold's up 30, 40% from its lows. The movement in gold, though, has been primarily in U.S. dollars. If you look at gold priced in euros, gold has been pretty well flat.
 
 [02:27:40] Art Bell:  
 So, so should we use gold as the indicator when it begins to really spike hard, then the end economic game is almost at hand.
