@@ -94,10 +94,10 @@ I built a small one a long time ago. I'm going to build a smaller one now.
 Even a smaller one. Yes. Usually people build bigger ones.
 
 [00:15:08] Caller 1:  
-A what? A big one. Now see, the big one would use one to five percent. The small one would take around about forty-five to fifty percent to run it because it's so small. It's going to be about oh six feet high by about.
+A what? A big one. Now see, the big one would use 1 to 5%. The small one would take around about 45 to 50% to run it because it's so small. It's going to be about oh six feet high by about.
 
 [00:15:25] Art Bell:  
-Oh no! Wait, wait! I'm thinking of something. If you use forty-five, fifty percent of the power to run it,
+Oh no! Wait, wait! I'm thinking of something. If you use 45, 50% of the power to run it,
 
 [00:15:33] Caller 1:  
 Yeah,
@@ -704,7 +704,7 @@ Yeah, and there's an additional percentage which I would find hard at the moment
 Gotcha,
 
 [00:48:03] Richard Boylan:  
-And decide they've had an alien encounter, as they might say it. And once you move those folks aside, there's still a probably a solid eighty percent of the folks I've dealt with that whose accounts stand up in rigorous kinds of tests of whether they're all
+And decide they've had an alien encounter, as they might say it. And once you move those folks aside, there's still a probably a solid 80% of the folks I've dealt with that whose accounts stand up in rigorous kinds of tests of whether they're all
 
 [00:48:24] Art Bell:  
 Right,
@@ -764,10 +764,10 @@ Well,
 Apes,
 
 [00:54:33] Richard Boylan:  
-Chimps were about, I think, 98 percent.
+Chimps were about, I think, 98%.
 
 [00:54:36] Art Bell:  
-98 percent,
+98%,
 
 [00:54:37] Richard Boylan:  
 And dolphins do very high level too, which is another story we'll get into maybe during our time, but without that classified extraterrestrial genome information, the civilian labs out in the open can't make those side by side analyses.
@@ -839,7 +839,7 @@ No, like a galactic Peace Corps. We're at the bottom of the hour, doctor. Hold o
 Area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:03:12] Art Bell:  
-That would be me. With me this evening, Doctor Richard Boylan, and we're talking about star children, and we're talking about why they're here. We're going to talk about what the motive is of those who are putting them here might be, and that motive, as the doctor suggested, might be right in front of our eyes. If you objectively look around you, and you look at the North Pole and the South Pole melting, the North Pole is virtually two third melted. The South Pole is calving. I mean, it's just incredible what's going on. It's actually frightening. And then you get things like this from the journal Nature, the story that just broke over the weekend about climate change extinction. Talking about within fifty years, twenty five percent of all animals and plants being gone from the planet. Then yes, we're not objectively we're not in good shape right now, Doctor. That's true. And you think that their intention is a benign one, that they're trying to help us with this.
+That would be me. With me this evening, Doctor Richard Boylan, and we're talking about star children, and we're talking about why they're here. We're going to talk about what the motive is of those who are putting them here might be, and that motive, as the doctor suggested, might be right in front of our eyes. If you objectively look around you, and you look at the North Pole and the South Pole melting, the North Pole is virtually two third melted. The South Pole is calving. I mean, it's just incredible what's going on. It's actually frightening. And then you get things like this from the journal Nature, the story that just broke over the weekend about climate change extinction. Talking about within fifty years, 25% of all animals and plants being gone from the planet. Then yes, we're not objectively we're not in good shape right now, Doctor. That's true. And you think that their intention is a benign one, that they're trying to help us with this.
 
 [01:04:31] Richard Boylan:  
 Yeah, and let me as long as we're blowing people's minds, let's finish the job here. I want to put this a little historical perspective because the typical take on the star visitor phenomenon is that you know one of their ships wandered around, crashed in '47, and they've been coming back ever since. This is a very telescope kind of vision of what contact between the nations out there and Earth has been like over time. The indigenous peoples all over the Earth hold in their oral traditions origin from the stars and the star people, and the star people say that same thing to people that they meet with currently. You know, in the last 50 years, the indications are also from anthropology that there is discontinuity in the evolution picture of primates to man. The missing link problem, if you will.
@@ -968,7 +968,7 @@ The official website of Coast to Coast AM is `www.coasttocoastam.com`. Log on no
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:23:25] Art Bell:  
-It is, you know, I can get computer messages as you well know while we go along in the night. And Bob in Havelock, North Carolina. Hey, Bob, he says, "All communism, all the time. You environmental freakoids make me sick." And that's probably not the fast blast of a star child, I would guess. You know, I don't know, Bob. You really ought to think about it a little bit. Communism. Just notice what's going on around you. To notice that twenty-five percent of all the plants and animals and people, at least animals and plants could be gone in your lifetime, Bob. That's worth noticing. To notice is the North Pole is melting. Well, you know that's worth noticing. These things, Bob, like our rapid climate change, they're all worth noticing, Bob. I don't know that it's communism to notice them. I suppose you it is. Yeah, Bob, definitely not a star child. Once again, Doctor Boylan, Doctor, there's a lot of Bobs out there, and you know when we look at what's going on objectively in the world right now, and we look at the timeline and the timeline of the apparent star children, star seed situation. It doesn't look like the timeline is fitting. It doesn't look like there's going to be movement fast enough to prevent our own extinction. It really doesn't look that way now.
+It is, you know, I can get computer messages as you well know while we go along in the night. And Bob in Havelock, North Carolina. Hey, Bob, he says, "All communism, all the time. You environmental freakoids make me sick." And that's probably not the fast blast of a star child, I would guess. You know, I don't know, Bob. You really ought to think about it a little bit. Communism. Just notice what's going on around you. To notice that 25% of all the plants and animals and people, at least animals and plants could be gone in your lifetime, Bob. That's worth noticing. To notice is the North Pole is melting. Well, you know that's worth noticing. These things, Bob, like our rapid climate change, they're all worth noticing, Bob. I don't know that it's communism to notice them. I suppose you it is. Yeah, Bob, definitely not a star child. Once again, Doctor Boylan, Doctor, there's a lot of Bobs out there, and you know when we look at what's going on objectively in the world right now, and we look at the timeline and the timeline of the apparent star children, star seed situation. It doesn't look like the timeline is fitting. It doesn't look like there's going to be movement fast enough to prevent our own extinction. It really doesn't look that way now.
 
 [01:25:02] Richard Boylan:  
 Yeah, they're
@@ -1388,7 +1388,7 @@ Well, first of all, I'll tell you what the National Security Council's informati
 But mostly, that's yes. That's yes. You're saying they are.
 
 [02:16:21] Richard Boylan:  
-They're peaceable, and further, they are dedicated to making sure that the occasional rogue operator out there that tries to sneak in and pull their stuff off is stopped and interdicted. They don't have a hundred percent success rate, but they have a pretty good success rate. And furthermore, we're talking individual, occasional individuals, not whole invasion races.
+They're peaceable, and further, they are dedicated to making sure that the occasional rogue operator out there that tries to sneak in and pull their stuff off is stopped and interdicted. They don't have a 100% success rate, but they have a pretty good success rate. And furthermore, we're talking individual, occasional individuals, not whole invasion races.
 
 [02:16:52] Art Bell:  
 But for the first time, I just heard you acknowledge occasional rogue operator.
