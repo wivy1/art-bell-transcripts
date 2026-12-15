@@ -239,7 +239,7 @@ All right, good.
 And he said, "I find the photographs themselves credible. They're good photographs. They appear to represent a real phenomenon. The story that some farmer in Switzerland is on a first-name basis with dozens of aliens who come to visit him, I find that incredible."
 
 [00:26:47] Art Bell:  
-Well, so do I. Yeah, but but but but but from Malin, that's quite a statement.
+Well, so do I. Yeah, but from Malin, that's quite a statement.
 
 [00:26:51] Michael Horn:  
 Well, he goes on. He says, "But I find the photographs more credible. They're reasonable evidence of something. What that something is, I don't know. If the photographs are hoaxes, then I am intrigued by the quality of the hoax. How did he do it? I'm always interested in seeing a master at work." Now, let's just jump. Since we're talking about people that looked at the photos, there was a man whose name was Wally Gentleman, and Wally was apparently a major player in the special effects world in films. He was the director of special effects on the Canadian Film Board. He was the director of special photographic effects for Kubrick's 2001. He had seen Meier’s eight-millimeter film segments,
@@ -366,7 +366,7 @@ That is remarkable. Listen, a number of skeptics have tried to duplicate the Mei
 Yeah.
 
 [00:36:05] Art Bell:  
-And what do you know about that? I know what evidence have been made and and and how much success.
+And what do you know about that? I know what evidence have been made and how much success.
 
 [00:36:10] Michael Horn:  
 Oh yes, well this is this is like been my pet project for a little while here. Three years ago, I took a reel of the Meier films that were on video and that lovely picture book that many of us have, and I went over to visit some fine fellows at a place called CFI West Center for Inquiry West. And Center for Inquiry is an international professional skeptics organization. I met with a case investigator named Mr. Vaughn Rees, a very nice gentleman, and he and I went over the films and photographs, and he told me that they were all easily duplicated hoaxes. He took the time to explain.
@@ -600,7 +600,7 @@ Yes, correct.
 Explain.
 
 [00:57:11] Michael Horn:  
-Sure. Remember, I mentioned to you the contact reports, and these were the transcripts of documents that Meier started to publish in 1975, originally in German, and he disseminated them, and they were available not only in Switzerland but in Germany and other places throughout Europe. By about 1980, I believe, they had the rough English translation that I, you know, came into my possession in 1986. Now, the man who gave them to me had had them in his possession for at least a couple years, so the the the likelihood that it's true that by about 1980 or 81 the English translations were available, you know it holds water. Now, let's look at exactly what you've asked me. In these documents, I also said to you that there was very interesting information, and what that information constituted was a specific scientific and world event-related information of the nature of wars, assassinations, earthquakes, terrorist activities, scientific discoveries, a broad band spectrum of unique and specific information covering a wide variety of areas.
+Sure. Remember, I mentioned to you the contact reports, and these were the transcripts of documents that Meier started to publish in 1975, originally in German, and he disseminated them, and they were available not only in Switzerland but in Germany and other places throughout Europe. By about 1980, I believe, they had the rough English translation that I, you know, came into my possession in 1986. Now, the man who gave them to me had had them in his possession for at least a couple years, so the likelihood that it's true that by about 1980 or 81 the English translations were available, you know it holds water. Now, let's look at exactly what you've asked me. In these documents, I also said to you that there was very interesting information, and what that information constituted was a specific scientific and world event-related information of the nature of wars, assassinations, earthquakes, terrorist activities, scientific discoveries, a broad band spectrum of unique and specific information covering a wide variety of areas.
 
 [00:58:25] Art Bell:  
 Why do you think this information, in other words, a sort of a whole slew of predictions in time to come were delivered to Billy. What was this for? Was the purpose of this to validate the information? Period. Was that the idea?
@@ -1373,7 +1373,7 @@ You have yet to provide the metal to us that you claim that's available.
 Marcel Vogel held 32 patents at IBM. His video analysis is available. Buy my DVD and see it. And if you think Marcel Vogel was hoaxing, if you think Michael Malin was hoaxing, and Wally Gentleman and Steve Ambrose and and all the rest of these people, where's your credibility?
 
 [02:03:14] Caller 1 (Vaughn):  
-You need to understand that all those tests do not prove. All that all they're going to do is say, well, okay, the the densitometer is going to tell you how much light actually went through the film, how dense the the the media is on the film.
+You need to understand that all those tests do not prove. All that all they're going to do is say, well, okay, the the densitometer is going to tell you how much light actually went through the film, how dense the media is on the film.
 
 [02:03:26] Michael Horn:  
 No, you'll get edge enhancement. You'll be able.
