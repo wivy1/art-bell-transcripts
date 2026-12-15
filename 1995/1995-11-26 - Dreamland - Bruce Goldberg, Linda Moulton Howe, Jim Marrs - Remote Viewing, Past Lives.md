@@ -752,19 +752,19 @@ A
 Question?
 
 [01:08:19] Caller 5 (Diane):  
-No, I just wanted to tell Art that I had seen you and that I there are definitely parallel universes. I do use your tapes, Doctor, and the the ones for relaxation and also for you know for the you know going into a trance. I do that. The conscious
+No, I just wanted to tell Art that I had seen you and that I there are definitely parallel universes. I do use your tapes, Doctor, and the the ones for relaxation and also for you know for the you know going into a trance. I do that.
 
 [01:08:35] Bruce Goldberg:  
-Mind is the main one, right?
+The superconscious mind is the main one, right?
 
 [01:08:36] Caller 5 (Diane):  
 I beg your pardon.
 
 [01:08:37] Bruce Goldberg:  
-The superconscious mind
+The superconscious mind tape.
 
-[01:08:38] Bruce Goldberg:  
-Tape. Yes.
+[01:08:38] Caller 5 (Diane):  
+Yes.
 
 [01:08:39] Art Bell:  
 Maybe
