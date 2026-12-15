@@ -554,7 +554,7 @@ Well, thanks, Art.
 You're very welcome, and take care. So you know properly. I I think properly. She she says she'd volunteer to be one of the loose women. Well, okay, if that'd get you in the bunker and get you to the other side, then I suppose why not, eh? But the other response I got, I thought perhaps was better that there are plenty of loose women with big brains as well. What an interesting group of responses so far. West of the Rockies, you're on the air.
 
 [00:54:25] Caller 10:  
-Hello. Hello there, Art. Hi. Pleased to speak with you. There's a couple of points that I would like to bring up in in in this regard. One thing that I would like to say, though, is that as far as the politicians are concerned that get down in those bunkers, I do believe in cosmic in karmic law, and I do believe that they will be hit by an earthquake and buried alive,
+Hello. Hello there, Art. Hi. Pleased to speak with you. There's a couple of points that I would like to bring up in this regard. One thing that I would like to say, though, is that as far as the politicians are concerned that get down in those bunkers, I do believe in cosmic in karmic law, and I do believe that they will be hit by an earthquake and buried alive,
 
 [00:54:47] Art Bell:  
 Sealed in there.
@@ -2175,7 +2175,7 @@ Oh well, thank you very much.
 It's Paul calling from west of Patpong.
 
 [02:10:20] Art Bell:  
-Pat Patpong in in in Bangkok.
+Pat Patpong in Bangkok.
 
 [02:10:26] Caller 30 (Paul):  
 You know your kingdom well, Arthur.

@@ -188,7 +188,7 @@ Well, certainly, as you mentioned, there were certain ones that immediately came
 I see.
 
 [00:13:29] René Barnett:  
-And we went over remaining number, which was the majority of the cases, together. And I think that we tried to select cases where there were sufficient documentation, and mainly something more than just a sighting, but something more like interaction with the environment, such as in the Kenneth Arnold sighting, the the the compass of Fred Johnson that went spinning. That was actually some effect on the environment that this had. You know, of course, the crash at Roswell. We had you know trace evidence. course, lots of documentation, and we had a press release by the by the Army Air Air Corps, I guess it was called at the time.
+And we went over remaining number, which was the majority of the cases, together. And I think that we tried to select cases where there were sufficient documentation, and mainly something more than just a sighting, but something more like interaction with the environment, such as in the Kenneth Arnold sighting, the compass of Fred Johnson that went spinning. That was actually some effect on the environment that this had. You know, of course, the crash at Roswell. We had you know trace evidence. course, lots of documentation, and we had a press release by the by the Army Air Air Corps, I guess it was called at the time.
 
 [00:14:26] Kevin Randle:  
 Army actually was the Army Air Forces then.
@@ -197,7 +197,7 @@ Army actually was the Army Air Forces then.
 Army Air Force.
 
 [00:14:29] Kevin Randle:  
-Air Forces. Air Forces wasn't really it. Yeah, and and and as a bit of trivia, which probably no one cares about but me, the the the Army Air Corps became the Army Air Force in 1941, and by the end of the war, it was the Army Air Forces. So in 1947, before broke off to become its own branch of the service, it was the Army Air Forces.
+Air Forces. Air Forces wasn't really it. Yeah, and and and as a bit of trivia, which probably no one cares about but me, the Army Air Corps became the Army Air Force in 1941, and by the end of the war, it was the Army Air Forces. So in 1947, before broke off to become its own branch of the service, it was the Army Air Forces.
 
 [00:14:49] Art Bell:  
 I think. Now, why did they do that? Do you have any idea, Kevin? Why?
@@ -1501,7 +1501,7 @@ Chicago. Okay.
 Didn't you have somebody who had just written a book at one time or two mentioned the fact that Menzel was a government agent, I believe? That who was Menzel from Harvard? I know I read that. I know I did read that, but because I remember.
 
 [02:08:57] Kevin Randle:  
-Well, actually, actually, if you go back, Thornton Page and Carl Sagan did a book. They had arranged a symposium at an AIAA meeting about UFOs. And in the course of Menzel's lecture, he mentioned that he had been, of course, working for the government in a decrypting capability during the Second World War. And I don't find that particularly heinous. I mean, anybody who was a science, any kind of scientific capability in the Second World War, I think, contributed to our effort to to to win the war. All
+Well, actually, actually, if you go back, Thornton Page and Carl Sagan did a book. They had arranged a symposium at an AIAA meeting about UFOs. And in the course of Menzel's lecture, he mentioned that he had been, of course, working for the government in a decrypting capability during the Second World War. And I don't find that particularly heinous. I mean, anybody who was a science, any kind of scientific capability in the Second World War, I think, contributed to our effort to win the war. All
 
 [02:09:28] Caller 16:  
 Right, as I remember, excuse me, I remember hearing the person who wrote this book say that he went to the home of Menzel after he was dead, introduced himself to the guy's wife, said he was writing a book and he wanted to include him. She was very flattered and allowed him to delve into personal papers. And there, in the papers, he found. one paper which identified him as having been hired by the government, so to speak, to debunk UFOs.

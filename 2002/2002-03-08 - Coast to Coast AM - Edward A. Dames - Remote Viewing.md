@@ -1309,7 +1309,7 @@ No, don't. I came and say that cold
 Not equaling evil. Cold equaling without emotion or without without emotions.
 
 [01:48:09] Edward A. Dames:  
-Totally emotional. Completely emotional. I would not put the the the label evil on it. I think it's some level down, you know, where the rubber meets the road at our level, material, physical reality. There, there, we have terms evil, and it may originate from this entity. But I I actually didn't establish an association between the term.
+Totally emotional. Completely emotional. I would not put the label evil on it. I think it's some level down, you know, where the rubber meets the road at our level, material, physical reality. There, there, we have terms evil, and it may originate from this entity. But I I actually didn't establish an association between the term.
 
 [01:48:39] Art Bell:  
 Well, you know, to a human being, Ed, a cold, beautiful, beautiful intellect, pure intellect, but utterly cold, would be evil. Would would it would seem evil? Because the only thing that gives us, with our intelligence, warmth is our emotion and our heart.

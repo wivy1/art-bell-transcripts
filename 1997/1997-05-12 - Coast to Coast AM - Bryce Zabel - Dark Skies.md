@@ -283,7 +283,7 @@ Yes,
 I remember last time I asked you about taping it. You said you didn't have a problem. You wanted everybody to tape it, distribute it to everybody they know. You still way?
 
 [00:25:31] Bryce Zabel:  
-Well, sure. I mean, the only problem I have with taping it is is just that in in in effect, someone who watches a tape that someone else made is is is part of the problem, and that NBC is not was not measuring them, and and so they feel like those people weren't represented. One of the things that I was encouraging people to do if they taped it is to take that little black tab out of the tape, the the record tab, and mail it to these people and say, hey, you know, just because I'm watching it, a lot of other people are watching it too. Great, appreciate it. Thanks, guys. Thank you. Thank
+Well, sure. I mean, the only problem I have with taping it is is just that in effect, someone who watches a tape that someone else made is is is part of the problem, and that NBC is not was not measuring them, and and so they feel like those people weren't represented. One of the things that I was encouraging people to do if they taped it is to take that little black tab out of the tape, the the record tab, and mail it to these people and say, hey, you know, just because I'm watching it, a lot of other people are watching it too. Great, appreciate it. Thanks, guys. Thank you. Thank
 
 [00:26:03] Art Bell:  
 You very much for the call, and have a good morning. First time caller line, you're on the air with Bryce Zabel.
