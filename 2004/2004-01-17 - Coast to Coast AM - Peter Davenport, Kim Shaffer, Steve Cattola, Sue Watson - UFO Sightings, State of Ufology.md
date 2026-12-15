@@ -1765,7 +1765,7 @@ Hi there, gentlemen. First off, what is Mr. Davenport's web address?
 All right, a reasonable question. Your web address, Peter.
 
 [02:32:41] Peter Davenport:  
-Absolutely, our website address is simply `www.ufocenter.com`. `Ufocenter.com`.
+Absolutely, our website address is simply `www.ufocenter.com`. `ufocenter.com`.
 
 [02:32:48] Caller 6:  
 Thank you. Second question: What are your thoughts on published stories like Above Black? For my spare time, I like doing puzzles. You know, puzzles that cause me to you know put stuff together. You know, not only just physically, but also mentally, as far as pick particular orders. Throughout the short time that I've been sort of fascinated and inquiring into this subject, I've seen common threads. You've got this Above Black gentleman who claims to have been from NSA and have been, you know, in some Project Preserve Destiny situation. You've got reports from our own astronauts, you know, coming around from the dark side of the moon, saying, you know, Santa Claus lives on the moon. You know, as well as you know, if just my own observation, you know, if you want to observe a country, you would look at its highest level of government. And why not, if you were trying to observe a planet, look from its highest vantage point, which wouldn't be a mountaintop, which would be its satellites, like our moon. You know.
