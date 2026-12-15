@@ -5,7 +5,7 @@
 **Topics:** Near-Death Experiences, Out-of-Body Experiences, Lucid Dreams  
 
 [00:00:31] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, whatever the case may be, wherever you may be, across all these many prolific time zones, from the Tahitian and Hawaiian island chains out west, eastward to the Caribbean, the U.S. Virgin Islands, south, well into South America, north, all the way to the pole, and worldwide, on the internet. This is Coast to Coast AM. Good morning. I'm Art Bell. Lots and lots to do tonight. We will have a sort of a partial open line segment. We will have a guest in about an hour. Actually, we'll have a guest here in a few moments. I know a lot of you, and I'm certainly going to include myself in on that, are sick to death of El Nino. It has had effects from drenching the West Coast with houses falling into ravines and off hilltops. It has had effects across the country. It's warm where it should not have been, cold where it should not be. It actually, in many or most parts of the country, was the warmest winter on record. There was an F5. I don't know if you know what an F5 tornado is, but it is the very worst category through the south. We suffered over 30 dead. I think they're still counting. And I just got a fax from Stan Deyo in Australia, down in Perth, Australia. And Stan said, " Hey Art." Well, I could read the fax, but basically, paraphrasing, it looks like El Nino may not be over. As a matter of fact, there may be some signs that it is once again building. And as you know, we those of you who tuned in late the other night, we had a couple of reasons we wanted to contact Stan. And so I've got Stan Deyo in Australia on the phone, and we will get to him shortly.
+From the high desert and the great American Southwest, I bid you all good evening, good morning, whatever the case may be, wherever you may be, across all these many prolific time zones, from the Tahitian and Hawaiian island chains out west, eastward to the Caribbean, the U.S. Virgin Islands, south, well into South America, north, all the way to the pole, and worldwide, on the internet. This is Coast to Coast AM. Good morning. I'm Art Bell. Lots and lots to do tonight. We will have a sort of a partial open line segment. We will have a guest in about an hour. Actually, we'll have a guest here in a few moments. I know a lot of you, and I'm certainly going to include myself in on that, are sick to death of El Nino. It has had effects from drenching the West Coast with houses falling into ravines and off hilltops. It has had effects across the country. It's warm where it should not have been, cold where it should not be. It actually, in many or most parts of the country, was the warmest winter on record. There was an F5. I don't know if you know what an F5 tornado is, but it is the very worst category through the south. We suffered over 30 dead. I think they're still counting. And I just got a fax from Stan Deyo in Australia, down in Perth, Australia. And Stan said, "Hey Art." Well, I could read the fax, but basically, paraphrasing, it looks like El Nino may not be over. As a matter of fact, there may be some signs that it is once again building. And as you know, we those of you who tuned in late the other night, we had a couple of reasons we wanted to contact Stan. And so I've got Stan Deyo in Australia on the phone, and we will get to him shortly.
 
 [00:06:02] Art Bell:  
 All right. Here's a guy who, using U.S. Naval satellite weather charts and reading ocean temperatures, called long before the scientists talked about it. Called what was going on out in our oceans. Talked about what was building in the oceans. Saw the heat signatures in the ocean. It, of course, was El Nino that was building. He is Stan Deyo. He's in Australia, and I'm afraid he's got news that you might not want to hear about El Nino. And we'll also talk a bit about earthquakes as we did last night. Stan, are you there?
@@ -374,7 +374,7 @@ Oh, listen, I've got to break away because I'm going to the top of the hour news
 Good morning. In a moment, J. Timothy Green, PhD, Dr. Green. We're going to be talking about near-death experiences because that's how he began his quest, and then he moved to OBEs and beyond. We've got a lot of fertile ground to explore with Dr. Green coming up in a moment.
 
 [00:45:58] Art Bell:  
-Now, J. Timothy Green, Ph.D., is a clinical psychologist in private practice in Irvine, California. He's a leading authority on near-death experiences. Dr. Green published one of the very first studies documenting this phenomenon in a very large group of people. Since that time, he's been involved in transpersonal psychology in general, and more specifically, lucid dreaming, out-of-body experiences, and shamanism. He has mastered the art of lucid dreaming and has learned to induce out of body experiences from the sleeping state. He is currently involved in an advanced three year program in shamanism, taught by Michael Harner. He has been widely published, and he is currently working on a book entitled " Entrance into Light," which should be published later this year. Doctor Green, welcome to the program.
+Now, J. Timothy Green, Ph.D., is a clinical psychologist in private practice in Irvine, California. He's a leading authority on near-death experiences. Dr. Green published one of the very first studies documenting this phenomenon in a very large group of people. Since that time, he's been involved in transpersonal psychology in general, and more specifically, lucid dreaming, out-of-body experiences, and shamanism. He has mastered the art of lucid dreaming and has learned to induce out of body experiences from the sleeping state. He is currently involved in an advanced three year program in shamanism, taught by Michael Harner. He has been widely published, and he is currently working on a book entitled "Entrance into Light," which should be published later this year. Doctor Green, welcome to the program.
 
 [00:46:56] J. Timothy Green:  
 Well, thank you. It's a pleasure to be on your program.
@@ -521,7 +521,7 @@ There's all kinds of evidence that shows that that's not true. For instance, peo
 That's right.
 
 [00:59:58] J. Timothy Green:  
-Now, Melvin Morse went and talked to children. Now, if you asked a child who would they want to see if they died, they would probably say, " I would like to see my mother and father."
+Now, Melvin Morse went and talked to children. Now, if you asked a child who would they want to see if they died, they would probably say, "I would like to see my mother and father."
 
 [01:00:07] Art Bell:  
 Right.
@@ -545,7 +545,7 @@ They would see grandparents. They would see siblings who had died. They would se
 Absolutely.
 
 [01:00:55] J. Timothy Green:  
-We don't see that. There actually are some we have records of people who saw someone during their near death experience and they did not know that the person had died. So in other words, they came back and they said, " I saw Uncle Charlie," and the last time they knew, no one had told them that Uncle Charlie had died.
+We don't see that. There actually are some we have records of people who saw someone during their near death experience and they did not know that the person had died. So in other words, they came back and they said, "I saw Uncle Charlie," and the last time they knew, no one had told them that Uncle Charlie had died.
 
 [01:01:19] Art Bell:  
 Right. These would seem pretty good proofs. All right. Another thing that NDE experiencers report, Dannion certainly did, was a life review.
@@ -578,10 +578,10 @@ You know, it's you are so correct. I, Dannion was in process of dying; he had se
 Yeah.
 
 [01:03:34] Art Bell:  
-He was saying, " Look, no problem. Don't worry about it. I know what's coming. I'm not afraid." And he wasn't.
+He was saying, "Look, no problem. Don't worry about it. I know what's coming. I'm not afraid." And he wasn't.
 
 [01:03:41] J. Timothy Green:  
-I have I had a couple of friends over here who'd had near-death experiences one day, and they were smoking. I said, " Guys, you guys should quit smoking," and they laughed at me. They really do not care.
+I have I had a couple of friends over here who'd had near-death experiences one day, and they were smoking. I said, "Guys, you guys should quit smoking," and they laughed at me. They really do not care.
 
 [01:03:54] Art Bell:  
 Now I'm particularly interested in that because I am a smoker. You say they laughed at that, huh?
@@ -629,13 +629,13 @@ If you have had this sleep paralysis, you're very very close to having an out of
 I know
 
 [01:09:45] J. Timothy Green:  
-From the sleep state. Let me say something. The best way to understand this entire issue is to use the concept of ecstasy. Ecstasy is a word that comes from the Latin " extasis," which means to stand outside of oneself. So, understood correctly, ecstasy is the experience of finding your conscious awareness outside of your physical body. Now, this occurs when people are near death in a near-death experience. It occurs also during a lucid or conscious dream, and that is simply a dream in which you, at some point during the dream, become aware that you are dreaming. And many conscious or lucid dreams take on transcendental aspects that that are quite common and quite similar to near-death experiences, as they should, because they're both experiences of ecstasy. And the third experience of ecstasy is an out-of-body experience. And finally, the highest form of ecstasy is that which you find in shamanism, because the shaman is a person who has mastered the art of ecstasy, is able to do it at will and with purpose. So all four, and this is what I've really been trying to bring out in the things that I have written, is that these really are the same underlying phenomenological experience, but they happen at different times.
+From the sleep state. Let me say something. The best way to understand this entire issue is to use the concept of ecstasy. Ecstasy is a word that comes from the Latin "extasis," which means to stand outside of oneself. So, understood correctly, ecstasy is the experience of finding your conscious awareness outside of your physical body. Now, this occurs when people are near death in a near-death experience. It occurs also during a lucid or conscious dream, and that is simply a dream in which you, at some point during the dream, become aware that you are dreaming. And many conscious or lucid dreams take on transcendental aspects that that are quite common and quite similar to near-death experiences, as they should, because they're both experiences of ecstasy. And the third experience of ecstasy is an out-of-body experience. And finally, the highest form of ecstasy is that which you find in shamanism, because the shaman is a person who has mastered the art of ecstasy, is able to do it at will and with purpose. So all four, and this is what I've really been trying to bring out in the things that I have written, is that these really are the same underlying phenomenological experience, but they happen at different times.
 
 [01:11:16] Art Bell:  
 Are you able to document that an OBE, for example, is in the same realm as an NDE? In other words, do people out of body meet dead relatives?
 
 [01:11:29] J. Timothy Green:  
-Yeah. Actually, there's a wonderful study by two psychiatrists at the University of Kansas, and their book is called " With the Eyes of the Mind." And they did a very large study of people who reported out of body experiences. One thing they found is that the person, the average person who reports an out of body experience, is pretty typical of the average American in most ways. The other thing that they found is that about a quarter of out of body experiences start to take on transcendental features. For instance, people start going down the tunnel, seeing lights, seeing dead relatives and friends, having this wonderful sense of peace, calm, and painlessness that is described so often by people who have near death experiences.
+Yeah. Actually, there's a wonderful study by two psychiatrists at the University of Kansas, and their book is called "With the Eyes of the Mind." And they did a very large study of people who reported out of body experiences. One thing they found is that the person, the average person who reports an out of body experience, is pretty typical of the average American in most ways. The other thing that they found is that about a quarter of out of body experiences start to take on transcendental features. For instance, people start going down the tunnel, seeing lights, seeing dead relatives and friends, having this wonderful sense of peace, calm, and painlessness that is described so often by people who have near death experiences.
 
 [01:12:18] Art Bell:  
 So ecstasy, an interesting term for it. In other words, any time for whatever reason that you're out of your body, you're experiencing ecstasy.
@@ -653,7 +653,7 @@ Well, what I did, I learned the art of lucid dreaming, which is you become consc
 Okay, I don't even understand that. You become conscious within the dream state.
 
 [01:13:50] J. Timothy Green:  
-In other words, you're dreaming, and something happens in the dream, and suddenly you become. You say, " Oh, I am dreaming," and now, and you can become as conscious as you are in your everyday life, and yet you are suddenly in this dreamscape, which is looks for all intents and purposes real. You can touch things, you can walk around, you can fly around. You are as conscious as you are in your normal everyday lives.
+In other words, you're dreaming, and something happens in the dream, and suddenly you become. You say, "Oh, I am dreaming," and now, and you can become as conscious as you are in your everyday life, and yet you are suddenly in this dreamscape, which is looks for all intents and purposes real. You can touch things, you can walk around, you can fly around. You are as conscious as you are in your normal everyday lives.
 
 [01:14:20] Art Bell:  
 In every sense of consciousness,
@@ -674,7 +674,7 @@ Spontaneous.
 Spontaneously, and it is like a natural progression where you start to have dreams, then lucid dreams, then out-of-body experiences from the dream state.
 
 [01:15:35] Art Bell:  
-So then this begins happening more and more, spontaneously. Boy, I don't know why it's scary for me. Now, now most of the people I've interviewed said, " Oh, it's silly. There's no danger."
+So then this begins happening more and more, spontaneously. Boy, I don't know why it's scary for me. Now, now most of the people I've interviewed said, "Oh, it's silly. There's no danger."
 
 [01:15:49] J. Timothy Green:  
 Absolutely, there's no.

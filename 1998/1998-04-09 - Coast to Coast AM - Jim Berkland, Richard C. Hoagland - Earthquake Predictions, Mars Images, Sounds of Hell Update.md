@@ -23,7 +23,7 @@ Yes, for a long time, the only time I saw anything about it was on the tabloids 
 Right,
 
 [00:06:24] Jim Berkland:  
-And then about oh, nineteen ninety-two or three, I finally says, " Why am I not hearing from my colleagues in this? This obviously is face-like, and I'm tired of hearing so-called experts saying it doesn't look like a face. It's just a funny-looking hill." And from my experience with geomorphology and aerial photographs, I can say there's nothing approaching it on the face of the earth except at the Sphinx and maybe Mount Rushmore.
+And then about oh, nineteen ninety-two or three, I finally says, "Why am I not hearing from my colleagues in this? This obviously is face-like, and I'm tired of hearing so-called experts saying it doesn't look like a face. It's just a funny-looking hill." And from my experience with geomorphology and aerial photographs, I can say there's nothing approaching it on the face of the earth except at the Sphinx and maybe Mount Rushmore.
 
 [00:06:52] Art Bell:  
 And by the way, just as a matter of curiosity, Robert Ghost Wolf went into the Rockies and found what to me is a Sphinx. And he originally took some photographs that were just you know sort of so-so in quality in scanning. But I rescan these photographs and I put them up there, and it knocks you right in the eye. Have you seen them?
@@ -110,7 +110,7 @@ That's true.
 And it's most interesting that when you look at this so-called the face with this first photograph, I couldn't believe it was the same part of Mars.
 
 [00:13:09] Art Bell:  
-And it looked like one of two things happened: either an atom bomb went off, completely destroying the whole damn thing, or my analogy. When I first saw it, I said, " Man, it looks like cat box to me. I got to clean up the cat box." It looks like cat box.
+And it looked like one of two things happened: either an atom bomb went off, completely destroying the whole damn thing, or my analogy. When I first saw it, I said, "Man, it looks like cat box to me. I got to clean up the cat box." It looks like cat box.
 
 [00:13:23] Jim Berkland:  
 That's about it. It also it has just a vague resemblance to an Egyptian cartouche.
@@ -128,13 +128,13 @@ No, you wouldn't. Not, not, not anything recognizable.
 Yes, and in Carlotto's latest book, "The Martian Enigmas: A Closer Look," he shows how statues are almost indecipherable under certain lighting conditions, and how the face on Mars through a Martian day, based on models they've made, most of the pictures are very ambiguous, and it's only towards when the low sun angles come in that it becomes very clear.
 
 [00:15:02] Art Bell:  
-You know, you've just given me a really good idea. Somebody could go out and play a game by imaging in different lights statues that we know to be not natural, statues formed by the hand of man, and photographed at different angles in different lighting. That would be a very interesting experiment, and then submit it to somebody and say, " Here, look, this is a photograph of Mars. What do you think?"
+You know, you've just given me a really good idea. Somebody could go out and play a game by imaging in different lights statues that we know to be not natural, statues formed by the hand of man, and photographed at different angles in different lighting. That would be a very interesting experiment, and then submit it to somebody and say, "Here, look, this is a photograph of Mars. What do you think?"
 
 [00:15:29] Jim Berkland:  
 Yeah.
 
 [00:15:29] Art Bell:  
-Well, certain groups out there would say, " No matter what, obviously, tricks of light and shadow."
+Well, certain groups out there would say, "No matter what, obviously, tricks of light and shadow."
 
 [00:15:35] Jim Berkland:  
 Yeah, we've been hearing that from the very beginning, and this does explain, though, why suddenly Dr. Malin and said, " Oh yes, we really want to show everything there, and we will show it to the public immediately." Instead of before, they said, " We're not even interested in Cydonia, and if we do take pictures, we're going to look through them and we'll let you know in a month or two."
@@ -263,7 +263,7 @@ Yeah. I was called a clown. I was called a clown by leading light at the U.S. Ge
 Oh.
 
 [00:26:23] Jim Berkland:  
-You'll see on my website, I have a special called " Send in the Clowns." These experts haven't done so well. So, about time to send in the clowns. By the way, I do have a website, and today we've got a link to it. By the way, on my page, I topped a hundred thousand finally today. You know, it's like ten minutes of your web action, but I'm very, very pleased to see that. And we've also opened up a chat room and getting all kinds of interesting chats in the last just month.
+You'll see on my website, I have a special called "Send in the Clowns." These experts haven't done so well. So, about time to send in the clowns. By the way, I do have a website, and today we've got a link to it. By the way, on my page, I topped a hundred thousand finally today. You know, it's like ten minutes of your web action, but I'm very, very pleased to see that. And we've also opened up a chat room and getting all kinds of interesting chats in the last just month.
 
 [00:26:53] Art Bell:  
 Well, since my website at this moment is more or less crippled because everybody's rushing up there for the new stuff we've got, give out your website. They can go to it directly or go through our links if they come to my site.
@@ -302,7 +302,7 @@ Circumspect.
 Circumspect, yes, uh-huh. Because people have a career ahead of them.
 
 [00:28:25] Art Bell:  
-Let's say you would have had to say something like, " Well, there may have been a mistake made in the imaging."
+Let's say you would have had to say something like, "Well, there may have been a mistake made in the imaging."
 
 [00:28:33] Jim Berkland:  
 Well, a mistake like I discovered in 1979 that literally thousands of people died in the 1906 earthquake, and all of the textbooks were saying a few hundred. And I talked to five eyewitness accounts. One man was 102 years old. This was back in the early '80s. I got them all transcribed on oral interviews. I wrote a brief summary of this, submitted it to the state of California, and it was just sent back to me very quickly, saying they had the official numbers, and this was just too hypothetical. And but I've been vindicated. Just about three years ago, with the latest list of U.S. earthquakes, it says that the San Francisco earthquake caused at least three thousand deaths. Well, I think it was more like ten thousand, but it's far better than the two hundred seventy-seven or the three hundred fifteen or the four hundred fifty-two or the four hundred ninety-eight that you see in official publications.
@@ -425,7 +425,7 @@ Because I had seen it on the email.
 Well, you wanted confirmation of
 
 [00:35:14] Jim Berkland:  
-That's right. And you said, " Gee, I usually call Jim for confirmation on earthquakes,"
+That's right. And you said, "Gee, I usually call Jim for confirmation on earthquakes,"
 
 [00:35:18] Art Bell:  
 And he's writing to me,
@@ -479,7 +479,7 @@ And if a tsunami had developed, it certainly would have caused the floating ice 
 I would think, Jim, that the presumption would be that one earthquake could trigger another, not the other way around. In other words, if you have pressures that are building between two moving plates, and something is sitting on the edge of going, and something else jolts it from far away. I mean, this is not rocket science.
 
 [00:37:51] Jim Berkland:  
-It was not the accepted scientific notion. Although back in, I heard Dr. Bruce Bolt give a talk at the University of California, Davis back in 1981, I believe, and I mentioned to him that in 1906 on April 18th, when the 8.1 hit San Francisco about 5:13 in the morning, that afternoon, 500 miles to the south on the San Andreas Fault, there was a 6.5 that did severe damage down in Brawley. So, in essence, it was an aftershock. And I mentioned that to Doctor Bolt, and of course, because it was 4:30 in the afternoon, that ends up as the next day, Greenwich time, where most earthquakes are reported. So the significance didn't come out to most people. Gee, that was on the same day as the great earthquake in San Francisco. So Doctor Bolt thought for a moment. He says, " Well, yes, I have recognized that, and it does open up the possibility of a superquake, like the whole thing could unzip."
+It was not the accepted scientific notion. Although back in, I heard Dr. Bruce Bolt give a talk at the University of California, Davis back in 1981, I believe, and I mentioned to him that in 1906 on April 18th, when the 8.1 hit San Francisco about 5:13 in the morning, that afternoon, 500 miles to the south on the San Andreas Fault, there was a 6.5 that did severe damage down in Brawley. So, in essence, it was an aftershock. And I mentioned that to Doctor Bolt, and of course, because it was 4:30 in the afternoon, that ends up as the next day, Greenwich time, where most earthquakes are reported. So the significance didn't come out to most people. Gee, that was on the same day as the great earthquake in San Francisco. So Doctor Bolt thought for a moment. He says, "Well, yes, I have recognized that, and it does open up the possibility of a superquake, like the whole thing could unzip."
 
 [00:38:56] Art Bell:  
 The whole thing could unzip. That doesn't sound good.
@@ -665,13 +665,13 @@ What Fred discovered was that he basically simply recopied his original scan and
 I know who you're talking about.
 
 [00:50:36] Richard C. Hoagland:  
-And the correspondent basically said, " I don't care."
+And the correspondent basically said, "I don't care."
 
 [00:50:41] Art Bell:  
 What? What?
 
 [00:50:45] Richard C. Hoagland:  
-Direct quote: " I don't care." Now we can care who Bill is sleeping with, but when it comes to verifying the potential revolution in civilization, the discovery and confirmation of alien or other ruins on another planet, with a mission which we as taxpayers are paying for. This corresponds.
+Direct quote: "I don't care." Now we can care who Bill is sleeping with, but when it comes to verifying the potential revolution in civilization, the discovery and confirmation of alien or other ruins on another planet, with a mission which we as taxpayers are paying for. This corresponds.
 
 [00:51:06] Art Bell:  
 Good Lord!
