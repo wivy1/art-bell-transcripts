@@ -8,7 +8,13 @@
 Coming up in a moment, Sean David Morton, and he is back by popular acclaim. It was what a week ago when the whole thing with the president began. I started getting faxes after faxes after faxes, saying, "Oh my God, Art, do you realize Sean David Morton predicted this as one of his major first of the year predictions?" And I said, "Yes, indeed." And Sean sent me a fax saying, "Art, I've got the flu." And oh, he was down with the flu the way I was, so he didn't get with us last week, but we've got him here tonight. And you've got to have a lot of respect for somebody who gets a hit like this. I mean, that was out of the blue. Nobody could have predicted that the president would be facing possibly a politically fatal a scandal this year, early this year. But Sean hit it on the head. Sean David Morton has degrees in drama, political science, organic chemistry from the University of Southern California. He attended Stanford, the British International School in Cairo, Egypt, and has a doctorate in theology as well. In the summer of ' 76, he was part of a team that developed the original remote viewing protocols at the Stanford Research Institute. Then later, he studied Tibetan Buddhism with the Dalai Lama at his school in India. Later, became an initiated monk of the Black Hat Mastered Black Hat Order at a monastery in Nepal, it was there that he mastered certain meditation techniques that allow him to journey into and visualize future events and tune into the frequency of our Earth. He has used this visionary technique with obvious great success in predicting very specific Earth changes and occurrences. So, coming up in just a very few moments, Sean David Morton, who called what's occurring right now, Sean. Welcome to the program.
 
 [00:02:08] Sean David Morton:  
-Oh, thank you so much, Art, and congratulations on the definitely the triple crown of you and Rush and Dr. Laura, yeah, and that's something. It's a very proud moment. Well, it's I guess just to prove to them that there's not going to be a change in the programming or having a crazy guy like me back on the show.
+Oh, thank you so much, Art, and congratulations on the definitely the triple crown of you and Rush and Dr. Laura.
+
+[00:02:16] Art Bell:  
+Yeah, and that's something. It's a very proud moment.
+
+[00:02:19] Sean David Morton:  
+Well, it's I guess just to prove to them that there's not going to be a change in the programming or having a crazy guy like me back on the show.
 
 [00:02:26] Art Bell:  
 Oh, there'll be no change. You know, these people are smart and they don't mess around with that which works, and that is their reputation. And this works, albeit in a strange kind of weird way. I understand my program is kind of weird, and I have a ironclad that that weirdness will be allowed to continue. So,
