@@ -2698,19 +2698,7 @@ Yeah, it's yeah, it's done pretty good.
 Had a question to ask you. Do you ever do anything with David Allan Coe anymore?
 
 [02:06:50] Willie Nelson:  
-I haven't seen him
-
-[02:06:50] Caller 29 (Mike):  
-In
-
-[02:06:50] Willie Nelson:  
-A while.
-
-[02:06:52] Caller 29 (Mike):  
-I think
-
-[02:06:52] Willie Nelson:  
-Last time I saw him was the Fourth of July picnic.
+I haven't seen him in a while. I think last time I saw him was the Fourth of July picnic.
 
 [02:06:56] Caller 29 (Mike):  
 Oh, really?
@@ -2728,25 +2716,19 @@ Thanks. Yeah,
 He's
 
 [02:07:08] Willie Nelson:  
-He's got
-
-[02:07:08] Caller 29 (Mike):  
-A
-
-[02:07:08] Willie Nelson:  
-Lot of talent.
+He's got a lot of talent.
 
 [02:07:10] Caller 29 (Mike):  
 Yeah. Is he still recording?
 
 [02:07:13] Willie Nelson:  
-I guess so. I think he is. I'm not really sure.
+I guess so. I think he is. I'm not really sure. I hadn't talked to him in about a year.
 
 [02:07:16] Caller 29 (Mike):  
-I hadn't talked to him in about a year. Well, Willie, appreciate it. I hope you get around to Renfro Valley. I
+Well, Willie, appreciate it. I hope you get around to Renfro Valley.
 
 [02:07:21] Willie Nelson:  
-Hope so too. Tell them hello up there.
+I hope so too. Tell them hello up there.
 
 [02:07:22] Caller 29 (Mike):  
 Okay, sure will.
