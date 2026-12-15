@@ -1502,6 +1502,3 @@ There he is, Don Berliner, aviation science writer, and yet another guest from t
 
 [01:48:04] Unknown Speaker 1:  
 The preceding program was sponsored by the Bigelow Foundation.
-
-[01:48:36] Unknown Speaker 2:  
-Plaza. This is KDWN, Las Vegas.
