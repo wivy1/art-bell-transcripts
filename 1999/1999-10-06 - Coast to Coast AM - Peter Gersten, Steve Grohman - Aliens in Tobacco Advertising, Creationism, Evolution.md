@@ -566,10 +566,10 @@ And you don't think people, humans have messed with the Bible between then and n
 Oh, there's been a lot of messing with it. Sure, absolutely. But the Bible also declares, you know, God also
 
 [00:47:56] Art Bell:  
-Declares that be the hand and the word of man as well as that of God. God.
+Declares that be the hand and the word of man as well as that of God. God. Well, but not the pure Word of God.
 
 [00:48:01] Steve Grohman:  
-Well, but not the pure Word of God. Well, but God Himself says that He's going to preserve His Word, and so I certainly believe that He did, and the evidence seems to be there that in fact He did.
+Well, but God Himself says that He's going to preserve His Word, and so I certainly believe that He did, and the evidence seems to be there that in fact He did.
 
 [00:48:12] Art Bell:  
 Well, God knows some trick we don't, because if you line up 13 people and they whisper a secret from one end to the other, it's completely changed by the time it reaches person 13.
