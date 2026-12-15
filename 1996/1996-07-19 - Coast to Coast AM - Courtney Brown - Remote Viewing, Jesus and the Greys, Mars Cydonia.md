@@ -393,19 +393,7 @@ Right
 Now,
 
 [01:07:21] Art Bell:  
-Actually,
-
-[01:07:21] Courtney Brown:  
-It
-
-[01:07:21] Art Bell:  
-Was
-
-[01:07:21] Courtney Brown:  
-A
-
-[01:07:21] Art Bell:  
-Very close call.
+Actually, it was a very close call.
 
 [01:07:23] Courtney Brown:  
 It was a very close call, and after a year and a half of closed door meetings and really, nip and tuck as far as John Mack was concerned, Pulitzer Prize-winning author or not, he almost lost his job. And what finally happened after a year and a half, the dean finally put closure on it and said, " Ah, I guess this is an academic freedom issue." And you know, just closed the door, closed the door on it, and said, " This is let's not hear anything more about this." John Mac can do whatever he wants, but by doing that, John Mac actually set out a principle for all universities because by doing that, he forced Harvard to make a statement saying that people studying these high, advanced-level subjects of consciousness and extraterrestrials, ETs, UFOs, that this is legitimate within the realm of scientific inquiry. By forcing Harvard to do it, he saved the careers of an awful lot of other scientists because no other university is going to do something that that Harvard finally, at long last, decided not to do. Now understand, Harvard is is not known for its innovation. Harvard basically hires people that are that have done their creative work, and you know they they are really often the their creative work has been elsewhere, and then Harvard hires them after they become you know very big,
