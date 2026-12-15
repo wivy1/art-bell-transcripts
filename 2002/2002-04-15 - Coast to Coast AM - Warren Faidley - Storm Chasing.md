@@ -2899,44 +2899,5 @@ All right, that's it for tonight from the windblown high desert, everybody, and 
 [03:51:51] Art Bell:  
 Now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get fourteen issues for the price of twelve. That's two free, free. The number again 1-888-727-5505 or subscribe online at `ArtBell.com`. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
-[03:54:00] Jason Walker:  
-Radio Network News. I'm Jason Walker. Israeli security sources say they've arrested the leader of Yasser Arafat's Fatah movement. They say Marwan Barghouti was a top militant, but Palestinian spokesman Hassan Abdel Rahman says that Barghouti was just defending his country.
-
-[03:54:21] Hassan Abdel Rahman:  
-He sees that his country is under military occupation. He has the God-given right to defend his country.
-
-[03:54:28] Jason Walker:  
-Israeli Deputy Prime Minister Natan Sharansky disagrees.
-
-[03:54:33] Natan Sharansky:  
-We have to remember that Barghouti, who started as almost the leader of youth movement, where quickly turned this movement into the leading terrorist organization. In fact, in the last months, more terrorist attacks were done by his movement than any other organization, including Hamas.
-
-[03:54:47] Jason Walker:  
-Rahman counters by claiming that Israel is trying to move into Palestinian territory.
-
-[03:54:52] Hassan Abdel Rahman:  
-Because it's what they want. They want to steal land from the Palestinians. Are they allowed to? Is anybody in the world allowed to take anybody else's land?
-
-[03:55:00] Jason Walker:  
-And Sharansky says that Israel remains on alert.
-
-[03:55:04] Natan Sharansky:  
-We are under attacks of terror for a year and a half already, and we have to be ready.
-
-[03:55:09] Jason Walker:  
-Israeli Prime Minister Ariel Sharon telling President Bush he will withdraw his forces from Jenin and Nablus by the weekend, but he says troops will stay in Bethlehem and Ramallah indefinitely. In the meantime, Secretary of State Colin Powell meets with Sharon on Tuesday and Yasser Arafat Wednesday. This is USA Radio News. Major victory for the prosecution in their efforts to convict Cary Stayner of the Yosemite sightseer triple murder. Judge Thomas Hastings' ruling: the confessions he made to the FBI and a reporter are admissible in court.
-
-[03:56:42] Don Andrews:  
-Stayner's lawyer, Marcia Morrissey, wanted the statements thrown out because she said the former motel handyman was coerced or duped into making the confessions. Hastings disagreed and set a trial date of July fifteenth. Jury selection begins June tenth. Stayner has pled not guilty to killing Carole and Juli Sund and Silvina Pelosso in February '99. He's already serving a life term in federal prison for killing Yosemite naturalist Joie Armstrong, he could face a death sentence if he's convicted in the Sund-Pelosso murders. Don Andrews, Sacramento.
-
-[03:57:08] Jason Walker:  
-Federal Trade Commission proposing a national Do Not Call list to prevent unsolicited calls by telemarketers. Violators could face an $11,000 fine. Astronauts working on the International Space Station running into a little trouble. A rail car has stalled during its inaugural run. This is USA Radio News. Environmental ministers from developing nations slamming President Bush's stance on the Kyoto Protocol. Judith Smelser has the story.
-
-[03:58:08] Judith Smelser:  
-The Kyoto Protocol dominated discussions at a meeting of environment ministers from the Group of Eight industrialized nations in Canada over the weekend. Germany's environment minister Jürgen Trittin was skeptical about President Bush's argument that Kyoto would hurt the U.S. economy, saying Germany had reduced greenhouse gas emissions without any major economic problems. President Bush has suggested an alternate plan that would cut greenhouse gas emissions as they relate to U.S. economic growth, but European countries insist on the absolute cut that Kyoto requires. Judith Smelser, Washington.
-
-[03:58:40] Jason Walker:  
-The investigation continues into the crash of that Air China plane in South Korea early Monday. Of the 166 people on board, at least 119 are known to have died. Jason Walker with News on the USA Radio Network.
-
 [03:58:59] Art Bell:  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505. For just $39.95, you get two free issues fourteen for the price of twelve. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
