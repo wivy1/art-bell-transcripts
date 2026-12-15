@@ -935,13 +935,13 @@ There the people in Mission Control at the time really were not aware of the con
 How are we doing in the casualty and risk versus benefit category with our manned space program?
 
 [00:53:43] Robert Zimmerman:  
-Well, see, this is one of my pet peeves because, as tragic as the Columbia accident was, I think we're doing spectacular for rocket science and exploration. We've we launched a little over a hundred shuttle missions, and in that time we lost essentially 2 percent of those missions.
+Well, see, this is one of my pet peeves because, as tragic as the Columbia accident was, I think we're doing spectacular for rocket science and exploration. We've we launched a little over a hundred shuttle missions, and in that time we lost essentially 2% of those missions.
 
 [00:54:05] Art Bell:  
 Right,
 
 [00:54:05] Robert Zimmerman:  
-And that's you could say we've lost 40 percent of our fleet. We built five shuttles and we've lost two. That's one way to look at it. But in actual launches, we've launched about over a hundred and lost about 2 percent. And I mentioned this on my last appearance, but I'll say it again. When the clipper ship existed as the epitome of the sailing ship, 5,000 years of technology. On an average, they lost 5 percent of their best ships every year, and that was the best technology. The shuttle is a prototype, first prototype reusable ship. It's the first spaceship that's ever been built that's even partly reusable, and for that reason, it's an extremely experimental, and it's been incredibly successful in that respect. I was once asked at a lecture, "Isn't the International Space Station an accident waiting to happen?" My response to that was, "Yes, it is. Shuttle, so is the Soyuz, so was Mir, so was the Apollo."
+And that's you could say we've lost 40% of our fleet. We built five shuttles and we've lost two. That's one way to look at it. But in actual launches, we've launched about over a hundred and lost about 2%. And I mentioned this on my last appearance, but I'll say it again. When the clipper ship existed as the epitome of the sailing ship, 5,000 years of technology. On an average, they lost 5% of their best ships every year, and that was the best technology. The shuttle is a prototype, first prototype reusable ship. It's the first spaceship that's ever been built that's even partly reusable, and for that reason, it's an extremely experimental, and it's been incredibly successful in that respect. I was once asked at a lecture, "Isn't the International Space Station an accident waiting to happen?" My response to that was, "Yes, it is. Shuttle, so is the Soyuz, so was Mir, so was the Apollo."
 
 [00:55:02] Art Bell:  
 Based on what? An accident.
@@ -1331,10 +1331,10 @@ Well, you know, it's interesting if you consider the reactions of the three men 
 Yes.
 
 [01:22:30] Robert Zimmerman:  
-And what we don't realize is that he was also on Apollo 8. Had the same thing happened on Apollo 8 that happened to him on Apollo 13, he would have been dead in sixty minutes. It was a much more risky mission, Apollo 8. They actually thought they had about a 50 percent chance of failure. It didn't have the lunar modules, so if something had gone wrong as they left Earth orbit, they could not have survived.
+And what we don't realize is that he was also on Apollo 8. Had the same thing happened on Apollo 8 that happened to him on Apollo 13, he would have been dead in sixty minutes. It was a much more risky mission, Apollo 8. They actually thought they had about a 50% chance of failure. It didn't have the lunar modules, so if something had gone wrong as they left Earth orbit, they could not have survived.
 
 [01:22:51] Art Bell:  
-Were they told a 50 percent chance of failure?
+Were they told a 50% chance of failure?
 
 [01:22:55] Robert Zimmerman:  
 That's right. Were they told? That's right. That shocked me too. Everyone at NASA believed it was about a 50-50 chance of success. They went anyway. Wow. Their wives told them they had to go. They all asked their wives, and they said, "Yeah, you got to do this. It's for the nation, for the world." Now, in retrospect, we now know the odds were probably better because Apollo-the Apollo systems-is a really good system. But nonetheless, it was very risky. Jim Lovell told me to him, God is you know, there's the spiritual stuff, but to him, you know, it doesn't matter if you go to the moon or go to Earth. He's everywhere, and it's going to be the same. So he really didn't change spiritually. He just felt, you know, this is I wanted to go space. I was always wanted to be a spaceman to explore.
@@ -1727,7 +1727,7 @@ In this particular case, too, Art, because remember that mission was a foreign p
 We were talking at the beginning of the program about the reasons to go, and for the pragmatists out there, Robert, I really think you ought to take a moment and nevertheless outline the real hardline money benefits we can realize by going to space, or potentially realize. Any American investor worth his salt would want to know the possible upside of a venture.
 
 [02:02:02] Robert Zimmerman:  
-Well, I can give you one in particular that is directly beneficial to people on Earth that a long-term space flight connects with, and that's bone loss. When you're in space, if you don't exercise in space, you're going to lose anywhere from a half to 3 percent of your bone density in the weight-bearing bones per month. Very similar to osteoporosis, which I have myself personally. It's a problem. So, and a lot of people have on you know on Earth. So you lose bone density.
+Well, I can give you one in particular that is directly beneficial to people on Earth that a long-term space flight connects with, and that's bone loss. When you're in space, if you don't exercise in space, you're going to lose anywhere from 0.5% to 3% of your bone density in the weight-bearing bones per month. Very similar to osteoporosis, which I have myself personally. It's a problem. So, and a lot of people have on you know on Earth. So you lose bone density.
 
 [02:02:30] Art Bell:  
 Sure.
@@ -1745,7 +1745,7 @@ No. They what they have found, and I mentioned this with Polyakov. What they hav
 Right.
 
 [02:03:11] Robert Zimmerman:  
-And what they have learned is that if you do certain exercises and certain a certain regiment of diet, but mostly exercise, and that includes anywhere from 90 minutes to two hours of exercise per day, and it's got to be specific kinds of exercises, you can reduce the bone loss pretty routinely to about a half a percent a month, which in space is tolerable for getting to and from Mars without question.
+And what they have learned is that if you do certain exercises and certain a certain regiment of diet, but mostly exercise, and that includes anywhere from 90 minutes to two hours of exercise per day, and it's got to be specific kinds of exercises, you can reduce the bone loss pretty routinely to about 0.5% a month, which in space is tolerable for getting to and from Mars without question.
 
 [02:03:34] Art Bell:  
 Maybe Mars, but not much beyond.
@@ -2417,7 +2417,7 @@ That? Yes, actually, right. So, yeah, but you have to once again balance it. Thi
 Look, I'll talk to you about something that has to be taken seriously. The program is ending, so you've got a couple of books, and you've been a real trooper. Plug the hell out of your books. I mean, have at it. What should be? You've got several, right? So, what's your-
 
 [02:48:00] Robert Zimmerman:  
-Well, I mean, the most recent one, Leaving Earth. Yes. It it's basically a history of space since Apollo, and it's therefore it's about 80 percent Russian. And what it does is, I'm telling the history of space exploration in the context of why it was going on with the politicians on the ground. And so you see a cultural change in the United States and Russia. At the same time, you're learning how and what needs to be done to build interplanetary spaceships. And I cover that history very detailed. And some of the stories I told come right out of that book. My first book was Genesis. I told you some of that about Apollo 8 mission. Yes. And then I have an encyclopedia, which is basically a chronological encyclopedia of every single mission that went into space, not just simply science or manned, but also the military, the communication satellites, and what was learned or accomplished. So, example, you can find out when they when the GPS system was first installed and all that. I find out, you know, the first military surveillance photos that were taken.
+Well, I mean, the most recent one, Leaving Earth. Yes. It it's basically a history of space since Apollo, and it's therefore it's about 80% Russian. And what it does is, I'm telling the history of space exploration in the context of why it was going on with the politicians on the ground. And so you see a cultural change in the United States and Russia. At the same time, you're learning how and what needs to be done to build interplanetary spaceships. And I cover that history very detailed. And some of the stories I told come right out of that book. My first book was Genesis. I told you some of that about Apollo 8 mission. Yes. And then I have an encyclopedia, which is basically a chronological encyclopedia of every single mission that went into space, not just simply science or manned, but also the military, the communication satellites, and what was learned or accomplished. So, example, you can find out when they when the GPS system was first installed and all that. I find out, you know, the first military surveillance photos that were taken.
 
 [02:48:54] Art Bell:  
 I have a question for you: Is the space race, Robert, back on? Yeah. I mean, yeah, because we've got the Chinese out there and the Russians doing lots of work, and everybody jumping in. So, in way, the space race is reborn.
