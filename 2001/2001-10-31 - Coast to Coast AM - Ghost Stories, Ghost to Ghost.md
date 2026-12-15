@@ -973,16 +973,22 @@ Hi.
 Yes, sir.
 
 [00:51:19] Caller 11 (Dave):  
-I'm on the air? Yes, yes, yes. Hi, Art.
+I'm on the air?
+
+[00:51:19] Art Bell:  
+Yes, yes, yes.
+
+[00:51:21] Caller 11 (Dave):  
+Hi, Art.
 
 [00:51:21] Art Bell:  
 Your name is?
 
 [00:51:22] Caller 11 (Dave):  
-My name is Dave. Dave.
+My name is Dave.
 
 [00:51:24] Art Bell:  
-Hi, Dave.
+Dave. Hi, Dave.
 
 [00:51:24] Caller 11 (Dave):  
 Hi. I'm from Canal Winchester, Ohio.
