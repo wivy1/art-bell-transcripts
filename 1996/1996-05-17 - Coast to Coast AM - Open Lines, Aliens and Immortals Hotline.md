@@ -838,55 +838,43 @@ I'm fine.
 My name is Pete. I'm calling from Indiana, from Craigville. That's close to Fort Wayne, so I listen to you on WGL.
 
 [00:52:40] Art Bell:  
-Yes, sir, the mighty WGL. That's
+Yes, sir, the mighty WGL.
 
 [00:52:43] Caller 13 (Pete):  
-Right, the family adult entertainment station. The reason I called was a couple things. First time, I'm a first time caller. I've been listening to you since the Ebola breakout in Africa.
+That's right, the family adult entertainment station. The reason I called was a couple things. First time, I'm a first time caller. I've been listening to you since the Ebola breakout in Africa.
 
 [00:52:55] Art Bell:  
 Ah, yes.
 
 [00:52:56] Caller 13 (Pete):  
-Ah, and you really impressed me because you were. Well, I listened to you all night, and then I watched NBC News in the morning, and you were still giving more information than they
+Ah, and you really impressed me because you were. Well, I listened to you all night, and then I watched NBC News in the morning, and you were still giving more information than they were.
 
 [00:53:07] Art Bell:  
-Were. Well, we're out ahead in a lot of things.
+Well, we're out ahead in a lot of things.
 
 [00:53:10] Caller 13 (Pete):  
-Oh, you certainly are. That's why
-
-[00:53:11] Art Bell:  
-I
-
-[00:53:11] Caller 13 (Pete):  
-Like
-
-[00:53:11] Art Bell:  
-It.
-
-[00:53:11] Caller 13 (Pete):  
-You're cutting edge. But
+Oh, you certainly are. That's why I like it. You're cutting edge.
 
 [00:53:13] Art Bell:  
-That's okay. You know, I mean, when I when when we get them on the air, and we do them, people go, " There goes Bell again, cracked as can be." And then about a week or two weeks later, it hits the mainstream press, and people go, " Oh,
+But that's okay. You know, I mean, when I when when we get them on the air, and we do them, people go, " There goes Bell again, cracked as can be." And then about a week or two weeks later, it hits the mainstream press, and people go, "Oh..."
 
 [00:53:25] Caller 13 (Pete):  
-Oh yeah, like Tom Leica, he really cracked me up with a with a meteor, with a comet." I had two things I wanted to to make a statement about. Yes, your parts of the alleged UFO you received. Have you thought about carbon dating?
+Oh yeah, like Tom Leica, he really cracked me up with a with a meteor, with a comet. I had two things I wanted to to make a statement about. Yes, your parts of the alleged UFO you received. Have you thought about carbon dating?
 
 [00:53:44] Art Bell:  
-I'm yeah. I'm going to ask about that. I'm I I guess can they carbon
+I'm yeah. I'm going to ask about that. I'm I I guess can they carbon date metal?
 
 [00:53:48] Caller 13 (Pete):  
-Date metal? I don't know. That's what I was wondering. If they could, you know, if if they're common materials, which is like you say, that's logical. Carbon dating. If they were like so old that our technology wouldn't produce something of that nature, then
+I don't know. That's what I was wondering. If they could, you know, if if they're common materials, which is like you say, that's logical. Carbon dating. If they were like so old that our technology wouldn't produce something of that nature, then
 
 [00:54:02] Art Bell:  
 No, it's a really good point, and believe me, I'm going to ask.
 
 [00:54:05] Caller 13 (Pete):  
-We'll find out, okay. And one more thing, I'm going to slaughter this name, the Chupa Fagua. We're
+We'll find out, okay. And one more thing, I'm going to slaughter this name, the Chupa Fagua.
 
 [00:54:14] Art Bell:  
-Going to have a class in this. I can only do it one at a time. Say this, Chupa,
+We're going to have a class in this. I can only do it one at a time. Say this, Chupa,
 
 [00:54:22] Caller 13 (Pete):  
 Chupa,
@@ -895,10 +883,16 @@ Chupa,
 Cobra, Cobra. Now say it quickly,
 
 [00:54:26] Caller 13 (Pete):  
-Chupacabra. You got it. Okay, great, thank you. I'm sure that you've noticed similarity between them and the old gargoyles from medieval times. I
+Chupacabra.
+
+[00:54:27] Art Bell:  
+You got it.
+
+[00:54:28] Caller 13 (Pete):  
+Okay, great, thank you. I'm sure that you've noticed similarity between them and the old gargoyles from medieval times.
 
 [00:54:36] Art Bell:  
-Have indeed.
+I have indeed.
 
 [00:54:38] Caller 13 (Pete):  
 Could it be possible that this is something that has a long gestation period in an egg form and comes out every so often. Yes, and then disappears again. It could be, and maybe there's been a few that stick around that that you know that reproduce eggs. They're not being many of them, so they're seen very rarely. But then all of a sudden there's a there's a huge population of them for a while, then they disappear again.
