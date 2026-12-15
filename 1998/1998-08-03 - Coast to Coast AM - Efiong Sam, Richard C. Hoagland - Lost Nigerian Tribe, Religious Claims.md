@@ -728,7 +728,7 @@ Ten months or so.
 About 18 months.
 
 [01:15:02] Art Bell:  
-So the end of the millennium is is the end.
+So the end of the millennium is the end.
 
 [01:15:07] Efiong Sam:  
 That's it. That's it. Up.
@@ -1829,7 +1829,7 @@ With a flush toilet and suntan oil.
 That's right.
 
 [02:25:05] Caller 15:  
-But you know, I have to admit that you know I'd like to believe that that that we can just be open minded to this concept. I mean, it's a possibility. You know, for years I was raised in black churches where we had a picture of a Caucasian Jesus on there, and you know, I mean, that's what I had an image of God as being Caucasian. I can't rule it out, but by the same token, would not pass up the idea that a Messiah could be black or Asian or Hispanic or what have you, you know, until and hopefully you and Richard will have the opportunity to go and look into this a little bit. I'd be really thrilled about some images here.
+But you know, I have to admit that you know I'd like to believe that we can just be open minded to this concept. I mean, it's a possibility. You know, for years I was raised in black churches where we had a picture of a Caucasian Jesus on there, and you know, I mean, that's what I had an image of God as being Caucasian. I can't rule it out, but by the same token, would not pass up the idea that a Messiah could be black or Asian or Hispanic or what have you, you know, until and hopefully you and Richard will have the opportunity to go and look into this a little bit. I'd be really thrilled about some images here.
 
 [02:25:47] Art Bell:  
 I wonder if one would know if they were in the presence of God.

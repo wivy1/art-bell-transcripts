@@ -1387,7 +1387,7 @@ No, I haven't, but I have to say, you know, I my break away from it wasn't very 
 You killed an MIB.
 
 [01:53:07] Caller 11:  
-Yes. He seemed to be a robot, and I killed him. There seemed to be mechanical things inside of him, but basically, my only protection right now is is my original abductors, as you say, or my exponents. They basically make sure there's been some instances where I have come into peril, and they've interceded. Basically, that's why I stay in Sedona, Arizona. There's people in Sedona who will know the Bell Rock area is a porthole or a doorway into the.
+Yes. He seemed to be a robot, and I killed him. There seemed to be mechanical things inside of him, but basically, my only protection right now is my original abductors, as you say, or my exponents. They basically make sure there's been some instances where I have come into peril, and they've interceded. Basically, that's why I stay in Sedona, Arizona. There's people in Sedona who will know the Bell Rock area is a porthole or a doorway into the.
 
 [01:53:43] Art Bell:  
 I think most of us are pretty well aware of that, so that really is true.
@@ -1417,7 +1417,7 @@ My race was. My race has six fingers. We were born with six fingers. I was born 
 In other words, you are you're here doing a sort of a mop-up operation.
 
 [01:58:25] Caller 12 (Six Finger):  
-It, yeah, we're you know we're trying to find the descendants of the ones of our own that we lost in our own history is much like yours, you know, filled with you know terrible and senseless wars, and the only difference is is the cosmic scale upon which we fought them, and we lost a lot of our own around here, and it is it looks incredibly probable that you know some of our own survived among you, and you know we're simply looking for our own among you to close the books. You know what I mean. And this is the reason for the tests we perform are to find the genetic material of distinctive to our race that will give closure for the descendants of the missing in our own system. We're from very far away.
+It, yeah, we're you know we're trying to find the descendants of the ones of our own that we lost in our own history is much like yours, you know, filled with you know terrible and senseless wars, and the only difference is the cosmic scale upon which we fought them, and we lost a lot of our own around here, and it is it looks incredibly probable that you know some of our own survived among you, and you know we're simply looking for our own among you to close the books. You know what I mean. And this is the reason for the tests we perform are to find the genetic material of distinctive to our race that will give closure for the descendants of the missing in our own system. We're from very far away.
 
 [01:59:48] Art Bell:  
 What are your intentions toward Earth and its people?
