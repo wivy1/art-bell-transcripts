@@ -1199,7 +1199,16 @@ Jim, I am within my legal rights as an investigative journalist to protect sourc
 Okay, that's fair.
 
 [01:40:06] Kal Korff:  
-Okay, thank you. Now, if I can just finish, please. The information that was communicated to me verbally regarded Barry Young Show, KFYI. Okay. As you know, and you claim two other radio stations for a total of three. That's true. That's the information that had been communicated to me. I'm reiterating that.
+Okay, thank you. Now, if I can just finish, please. The information that was communicated to me verbally regarded Barry Young Show, KFYI. Okay. As you know.
+
+[01:40:17] Jim Dilettoso:  
+And you claim two other radio stations for a total of three.
+
+[01:40:20] Art Bell:  
+That's true.
+
+[01:40:21] Kal Korff:  
+That's the information that had been communicated to me. I'm reiterating that.
 
 [01:40:25] Jim Dilettoso:  
 Okay. By whom?
@@ -1412,7 +1421,13 @@ Jim, I don't know what that
 You are in collusion because they have interviewed you on their radio shows.
 
 [01:54:36] Kal Korff:  
-I was on Erskine's radio show. I did. I didn't think Richard had a radio show. Where's it at, Jim? What station? Richard has no radio show. Well, you just said their radio show, Erskine and Motzer, right? I haven't talked to Richard Motzer in months. Ask him. You want my phone bills? There's no numbers calls to him.
+I was on Erskine's radio show. I did. I didn't think Richard had a radio show. Where's it at, Jim? What station?
+
+[01:54:43] Jim Dilettoso:  
+Richard has no radio show.
+
+[01:54:44] Kal Korff:  
+Well, you just said their radio show, Erskine and Motzer, right? I haven't talked to Richard Motzer in months. Ask him. You want my phone bills? There's no numbers calls to him.
 
 [01:54:56] Art Bell:  
 Okay. All right, gentlemen, we're at the top of the hour, so everybody cool off a little bit. We'll come back and settle this on the other side of the news, and we will, in fact, let Jim read those words. And either they are Kal Korff's words or they are not. This is a line that we can follow. We can't talk to the gentleman you're talking about now, so we can't settle it. This we can.
