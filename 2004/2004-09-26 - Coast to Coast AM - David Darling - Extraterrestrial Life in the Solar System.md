@@ -2412,7 +2412,13 @@ Well, no, like where can I find the most sightings?
 South the moment, South America.
 
 [02:46:26] Caller 21:  
-South America. Yes. And another question. did we Did how should I say? Did the world change after Roswell? Like the technology and all that.
+South America?
+
+[02:46:27] David Darling:  
+Yes.
+
+[02:46:28] Caller 21:  
+And another question. did we Did how should I say? Did the world change after Roswell? Like the technology and all that.
 
 [02:46:37] Art Bell:  
 Actually, that's a pretty good one. There are a number of people, many of them I've interviewed. Colonel Corso comes to mind, Professor. Colonel Corso was a very credible person who was a colonel who claimed that he was given technology essentially from the Roswell crash, and that he integrated this technology into the private sector through government programs, and that's how many of today's modern inventions came to be. Modern inventions, you know, he siphoned this technology off. Now, I personally believed the man, or that he believed what he was saying. I guess I should put it that way. That he was giving this technology to private industry. You and indeed, about that time, technology started leaping forward.
