@@ -1070,7 +1070,7 @@ But not at that rate, Joyce. Not at that rate, and that's that's easily document
 Now we're not talking about massive deformities. We're talking of some type of a congenital deformity. It may be a urinary tract deformity. It may be a club foot. We're not talking about golden hair in every child. Please don't misunderstand that. But Dr. Betty McDece of Orlando, Florida, has started the Gulf War Baby Registry. There is a 1-800 number that exists. You can contact Dr. McDece about information on the Gulf War babies. The tragedy is Dan Rather is not telling you about it, so it doesn't exist to the American people.
 
 [01:36:44] Art Bell:  
-Well, that's for sure. All right, hold on, Joyce. We'll be right back to you. My guest is Joyce Riley. If this one has not shaken you up, then you are unshakable. If you'd like a copy of this program, it's going to be a three-hour show. You can get it by calling beginning now one eight hundred nine one seven four two seven eight. Let me give you that number again one eight hundred nine one seven four two seven eight. This is CBC. Back now to Joyce Riley in Houston, Texas. Joyce, still there?
+Well, that's for sure. All right, hold on, Joyce. We'll be right back to you. My guest is Joyce Riley. If this one has not shaken you up, then you are unshakable. If you'd like a copy of this program, it's going to be a three-hour show. You can get it by calling beginning now 1-800-917-4278. Let me give you that number again 1-800-917-4278. This is CBC. Back now to Joyce Riley in Houston, Texas. Joyce, still there?
 
 [01:37:22] Joyce Riley:  
 Yes, I

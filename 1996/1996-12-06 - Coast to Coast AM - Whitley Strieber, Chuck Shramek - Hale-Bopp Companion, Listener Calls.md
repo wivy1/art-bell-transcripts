@@ -610,7 +610,7 @@ And I, I'm not sure when that is. I mean, the the tendency is to want to pin a d
 But I think that if we present the amateur data in a credible manner to the science to the professional community, and it still remains silent, and the debunking becomes obviously irrational, then that's when it's time.
 
 [00:37:58] Art Bell:  
-I, I would have to agree. All right, Whitley, stand by, and we'll get back to you. You've got a good break now, so get yourself a cup of tea, relax a little bit, and we will do one more hour now. To get a copy of this program or any program that we do with a guest, You can call one eight hundred nine one seven four two seven eight. That's one eight hundred nine one seven four two seven eight. For those who are trying to understand this whole Hale-Bopp business, these particular programs are are certainly very useful. And so there you've got it. One eight hundred nine one seven four two seven eight. We're going to take a break here. Come right back and do one more hour with Whitley Strieber. I'm Art Bell, and this is the American CBC Radio Network.
+I, I would have to agree. All right, Whitley, stand by, and we'll get back to you. You've got a good break now, so get yourself a cup of tea, relax a little bit, and we will do one more hour now. To get a copy of this program or any program that we do with a guest, You can call 1-800-917-4278. That's 1-800-917-4278. For those who are trying to understand this whole Hale-Bopp business, these particular programs are are certainly very useful. And so there you've got it. 1-800-917-4278. We're going to take a break here. Come right back and do one more hour with Whitley Strieber. I'm Art Bell, and this is the American CBC Radio Network.
 
 [00:39:27] Ross Mitchell:  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network. Are
@@ -1087,4 +1087,4 @@ Take care, my friend.
 Good night.
 
 [01:18:56] Art Bell:  
-All right, that's Whitley, and the rest, I guess, is up to you to sort of chew on and decide for yourself of what path you're going to pursue with regard to this continuing information. I'm Art Bell, and you're listening to the CBC Radio Network. To get a copy of the program you just heard, you can call beginning now one eight hundred nine one seven four two seven eight. Let me give that again: one eight hundred nine one seven four two seven eight.
+All right, that's Whitley, and the rest, I guess, is up to you to sort of chew on and decide for yourself of what path you're going to pursue with regard to this continuing information. I'm Art Bell, and you're listening to the CBC Radio Network. To get a copy of the program you just heard, you can call beginning now 1-800-917-4278. Let me give that again: 1-800-917-4278.

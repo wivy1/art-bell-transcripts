@@ -1249,7 +1249,7 @@ I will see what I can do.
 Okay, I really appreciate it.
 
 [01:31:40] Art Bell:  
-All right, take care. And one way to get those items from long ago is to get a copy of the show in question. And the number to get a copy of a show is one eight hundred nine one seven four two seven eight. That's one eight hundred nine one seven four two seven eight. East of the Rockies, you're on the air.
+All right, take care. And one way to get those items from long ago is to get a copy of the show in question. And the number to get a copy of a show is 1-800-917-4278. That's 1-800-917-4278. East of the Rockies, you're on the air.
 
 [01:32:06] Caller 18 (Mike):  
 Hi.
