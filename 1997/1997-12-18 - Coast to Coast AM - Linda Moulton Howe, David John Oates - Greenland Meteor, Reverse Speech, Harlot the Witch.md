@@ -943,11 +943,8 @@ Yeah, you'll like this one. You were obviously in the beginning of the interview
 [01:11:51] Art Bell:  
 That's right.
 
-[01:11:52] David John Oates:  
-Very interesting.
-
-[01:11:53] Art Bell (recording):  
-At any moment, I have interviewed. If you've been a listener to the program, you know I've interviewed Malachi Martin, a Catholic priest. Advisor to popes, way up in the Catholic Church.
+[01:11:52] Art Bell (recording):  
+Very interesting. I have interviewed. If you've been a listener to the program, you know I've interviewed Malachi Martin, a Catholic priest, advisor to popes, way up in the Catholic Church.
 
 [01:12:03] David John Oates:  
 And reversal is: see if you're faking. You're faking. You're faking. See if you're faking. You're faking.
@@ -974,10 +971,10 @@ Shall we just run that forward again and backward?
 Yep.
 
 [01:12:36] David John Oates:  
-Yep. Very interesting.
+Yep.
 
 [01:12:37] Art Bell (recording):  
-One moment. I have interviewed. If you've been a listener to the program, you know I've interviewed Malachi Martin, a Catholic priest. I advisor to popes way up in the Catholic Church.
+Very interesting. I have interviewed. If you've been a listener to the program, you know I've interviewed Malachi Martin, a Catholic priest, advisor to popes, way up in the Catholic Church.
 
 [01:12:48] David John Oates:  
 And reversal, see if you're faking. You're faking. You're faking. You're faking. And you know what you just said bears out over and over and over again. There's not a week that goes by in my session work with my clients. You know, I use this in therapy, as you know, and there's not a week that goes by where I don't find reversals where people say, "Oh my gosh, that's exactly what's going on. That is what I was thinking at the time I was speaking."
@@ -1076,7 +1073,7 @@ Jesus said. Every time I say that name, well, he said, the Father in heaven know
 And hell, and I was scared to meet him. Yeah, when I was scared, I mean. Yeah, when I was scared, I mean. Okay. All right. Clear. Very clear. Now she's the next one. She talked about going to churches and sitting in the congregations, and we get back to the harlot who we have come to know on your program and some of her motives. That was the and here we go.
 
 [01:20:34] Harlot (recording):  
-I have went into churches, I guess I've been coast to coast, and I have been to these churches and I have fed in their congregations. I have become active in their churches.
+I have went into churches, I guess I've been coast to coast, and I have been to these churches and I have sat in their congregations. I have become active in their churches.
 
 [01:20:47] David John Oates:  
 But reversal says she was before. She's saying she was active in the churches, but backwards she says fed massacre. Fed massacre. Fed massacre. Fed massacre. So you know, part of her motivation to massacre or destroy the Christian faith, I would imagine. Yeah. This next one is just an incidental reversal. There's no real significance to it. It just reverse speech will often give extra information behind an act someone is performing or something they're talking about.
@@ -1096,11 +1093,8 @@ Okay, that's where we practice unholy arts and backwards. She says we wore satin
 [01:22:03] Art Bell:  
 That's right.
 
-[01:22:03] David John Oates:  
-I just shivered.
-
-[01:22:06] Art Bell (recording):  
-You have hitchhiked across the country, spreading evil in what form, Harlot?
+[01:22:04] Art Bell (recording):  
+I just shivered. You have hitchhiked across the country, spreading evil in what form, Harlot?
 
 [01:22:12] David John Oates:  
 And reversal is need Oates. Need Oates. Huh? Need Oates.
