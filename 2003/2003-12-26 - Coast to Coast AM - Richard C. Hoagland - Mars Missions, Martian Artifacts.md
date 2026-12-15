@@ -647,7 +647,7 @@ And for what reason?
 Well, all right. If you have radar, you probe beneath the surface.
 
 [00:39:22] Art Bell:  
-Yes, I'm trapping you, Richard. I I'm going. Yes, I am. I'm going back. That's a high level. That's a high level. If they had it removed, it was because they would have seen the Martian cities.
+Yes, I'm trapping you, Richard. I'm going. Yes, I am. I'm going back. That's a high level. That's a high level. If they had it removed, it was because they would have seen the Martian cities.
 
 [00:39:33] Richard C. Hoagland:  
 That's right.
