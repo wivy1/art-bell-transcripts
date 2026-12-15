@@ -676,10 +676,10 @@ Was right after they said he's gone. Yes. And I take it at that point, you weren
 That was gone.
 
 [00:48:42] Art Bell:  
-Gone. All
+Gone. All right.
 
 [00:48:43] Dannion Brinkley:  
-Right. Then I'm in a darker place, but it was moving whether I was moving or not. It had a rotation about it, and it was moving whether I was moving or not. And when I, when you can take a deep breath, you know, a lot of times when you go, right, that feeling of letting that breath out and total tranquility and total calm, and I still didn't understand half the stuff that was going on, but total calm and tranquility, and then I moved down this tunnel, and as I moved down this tunnel, and it's hard to put into words, but like an onion peeling away each layer.
+Then I'm in a darker place, but it was moving whether I was moving or not. It had a rotation about it, and it was moving whether I was moving or not. And when I, when you can take a deep breath, you know, a lot of times when you go, right, that feeling of letting that breath out and total tranquility and total calm, and I still didn't understand half the stuff that was going on, but total calm and tranquility, and then I moved down this tunnel, and as I moved down this tunnel, and it's hard to put into words, but like an onion peeling away each layer.
 
 [00:49:20] Art Bell:  
 But a tunnel couldn't be black. A color there would have to be a perceived color to see a form of a tunnel, right?
@@ -919,10 +919,10 @@ It. Oh yeah.
 But if Granddaddy caught you, or Grandmother caught you, you're still going to have to answer for it, but it's the guilt you would possess because it was grandmother you did it to, or grandmother who called you. You know it's embarrassing. It's or granddad. You know you can work your way out of it, but it's still embarrassing.
 
 [01:12:14] Art Bell:  
-Yeah. All
+Yeah. All right.
 
 [01:12:14] Dannion Brinkley:  
-Right. Now this was the place that I. This is me as honest as I know how to be. This was the place where I felt, and as this being came closer to me, I have after 25 years I have heard every description of this being, and after seeing this being three times in the last 25 years, everybody says Buddha, Krishna, God. This being is moving, living energy, as though you could look at love. You could take love as we feel it in our hearts and our minds for something,
+Now this was the place that I. This is me as honest as I know how to be. This was the place where I felt, and as this being came closer to me, I have after 25 years I have heard every description of this being, and after seeing this being three times in the last 25 years, everybody says Buddha, Krishna, God. This being is moving, living energy, as though you could look at love. You could take love as we feel it in our hearts and our minds for something,
 
 [01:12:47] Art Bell:  
 But we can't picture love.
