@@ -1634,10 +1634,10 @@ What do you say to people? I mean, you sound you sound lucid to me, Al, but ther
 Well, I can say is do your own research. If you don't believe me, that's your choice. I mean, I can't force anyone to believe the story. I know it's certain aspects of it are very difficult to accept, but there are people who know of these aspects of the experiment, namely the age regression research that was done from 1947 approximately onward at a research institute in Miami, Florida, which Howard Hughes himself bought.
 
 [02:05:49] Art Bell:  
-Age, age regression. You
+Age, age regression. You mean psychological?
 
 [02:05:51] Al Bielek:  
-Mean psychological research, which led to age regression.
+Physical research, which led to age regression.
 
 [02:05:55] Art Bell:  
 You mean psychological regression?
