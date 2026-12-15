@@ -1953,7 +1953,7 @@ Listen to me, you two. I don't for one second- I heard Sarah. Now I've heard Kar
 No.
 
 [01:45:36] Art Bell:  
-Absolutely not. But the one reservation I have, and a dead or dying mind, more accurately, I guess, a dying mind in a very short amount of time, indeed, is capable itself of producing all that we heard from both of these young ladies, and I don't doubt them for one second. So the only argument that Art Bell has inside himself is not whether they were telling us what they really believe is true, but whether it could have been a function of a living and in-the-process-of-dying brain.
+Absolutely not. But the one reservation I have, and it haunts me like a ghost, is whether a dead or dying mind, more accurately, I guess, a dying mind in a very short amount of time, indeed, is capable itself of producing all that we heard from both of these young ladies, and I don't doubt them for one second. So the only argument that Art Bell has inside himself is not whether they were telling us what they really believe is true, but whether it could have been a function of a living and in-the-process-of-dying brain.
 
 [01:46:22] Jeffrey Long:  
 Okay.
