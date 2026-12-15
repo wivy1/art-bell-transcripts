@@ -680,10 +680,10 @@ Right?
 With us now,
 
 [01:52:51] Starfire Tor:  
-Right? That's how time.
+Right?
 
 [01:52:52] Art Bell:  
-Yeah, I've got you. I've got you.
+That's how time is happening. Yeah, I've got you. I've got you.
 
 [01:52:55] Starfire Tor:  
 Right. Right. So what may seem to be a future event from where we're dreaming from is actually something that's happening at that moment in that coexisting timeline.
