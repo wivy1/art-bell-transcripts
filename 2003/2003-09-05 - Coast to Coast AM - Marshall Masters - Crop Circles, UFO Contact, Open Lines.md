@@ -470,7 +470,7 @@ The most powerful hurricane to hit Bermuda in 50 years went slamming into the is
 
 Oh, I do want to mention there is a really good new TV show that I bet a lot you don't, a lot of you out there have no idea about. It's on Showtime and it's called *Dead Like Me*. And there's little cute little actress in there who does that, named I think Ellen Muth is her name, and she she's really incredible. She's sort of a pouty little, I think she was an 18 year old who was walking along one day, and a re-entering Russian toilet seat took her out big time, and then she got turned into a reaper, and she has to go and take souls of other people who are going to die violently, and it's pretty cool show, really. It's you know sort of half series, half comedy, the kind of thing I like, and you might too. Sort of, I don't know, mysterious and reassuring. 
 
-By the way, I just received this and I I'm hesitant to even read it and I don't know why I'm going to it comes from an anonymous source who beseeches me to delete the email as soon as possible should I decide to read it on the air and this may be pure you know baloney total crap but this person writes art I have it by a very reliable source that the accident in quotes at Disneyland today is being treated by the Anaheim police as a crime scene now that just may be his interpretation of it but he claims to have this from a reliable source and I have nothing more totally nothing more on it than that and so I I have really. although you would certainly think they would check out that aspect of it anyway, wouldn't you? All right, this is going to be an open lines, unscreened, unprotected. Look out, build in, because who the heck knows what's going to happen? Kind of show, and here we go. First time caller line, you're on the air with Art Bell at Coast to Coast AM and all that stuff. Hi.
+By the way, I just received this and I'm hesitant to even read it and I don't know why I'm going to it comes from an anonymous source who beseeches me to delete the email as soon as possible should I decide to read it on the air and this may be pure you know baloney total crap but this person writes art I have it by a very reliable source that the accident in quotes at Disneyland today is being treated by the Anaheim police as a crime scene now that just may be his interpretation of it but he claims to have this from a reliable source and I have nothing more totally nothing more on it than that and so I I have really. although you would certainly think they would check out that aspect of it anyway, wouldn't you? All right, this is going to be an open lines, unscreened, unprotected. Look out, build in, because who the heck knows what's going to happen? Kind of show, and here we go. First time caller line, you're on the air with Art Bell at Coast to Coast AM and all that stuff. Hi.
 
 [00:46:52] Caller 1:  
 Hello, am I on the air?
@@ -752,7 +752,7 @@ Fine. Which was come with us, come along with us, be with us. And I was very, ve
 Why? I mean, this is what you wanted.
 
 [00:59:32] Caller 4:  
-Because I saw, I I I fully saw their craft. It was huge, triangular, red, glowing like the sun. Three. But
+Because I saw, I fully saw their craft. It was huge, triangular, red, glowing like the sun. Three. But
 
 [00:59:43] Art Bell:  
 You went down there for this reason. You wanted contact, and now you've got it. Now you're scared.
@@ -1846,7 +1846,7 @@ Oh, oh, oh! That's right. You're the the gentleman who once played an exorcism f
 Yes, sir.
 
 [01:57:42] Art Bell:  
-And you you you have now another exorcism.
+And you have now another exorcism.
 
 [01:57:45] Caller 21:  
 I have another one. Yeah, I ran across it.
@@ -1998,7 +1998,7 @@ That really is weird.
 Yeah.
 
 [02:04:27] Art Bell:  
-I I I don't know. I've heard so many stories over years of what appear to be steps into other dimensions, or time slips, or little things that seem out of place that happen in just regular course of life. A lot of people probably don't even notice or don't pay attention, and then every now and then somebody does, and boom, you catch it.
+I don't know. I've heard so many stories over years of what appear to be steps into other dimensions, or time slips, or little things that seem out of place that happen in just regular course of life. A lot of people probably don't even notice or don't pay attention, and then every now and then somebody does, and boom, you catch it.
 
 [02:04:47] Caller 23 (Teresa):  
 Yeah, this nothing ever you know happened to us like that before. This was just a one-time occurrence, and we we both saw. If it had just been one of us, it would be different. But you know, having both seen it, and you know, everybody just saying, " No, there's only been one." We're just wondering, you know, maybe maybe a coast to coast listener has had the same experience.
