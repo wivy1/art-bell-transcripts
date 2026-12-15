@@ -553,7 +553,7 @@ Right now, he mentioned. I have actually two comments here. He mentioned that oc
 Yes, and I'm sure that's correct.
 
 [00:36:54] Caller 7:  
-Right. I just wanted to mention, and I'm not sure why he didn't bring it up. Just in the last couple weeks here in San Diego, they had one of those outbounds by our agents, and they seized a late model minivan containing 1.3 million dollars in large, fresh U.S. currency. Wow. Yeah. And so that kind of thing is going on all the time.
+Right. I just wanted to mention, and I'm not sure why he didn't bring it up. Just in the last couple weeks here in San Diego, they had one of those outbounds by our agents, and they seized a late model minivan containing $1.3 million in large, fresh U.S. currency. Wow. Yeah. And so that kind of thing is going on all the time.
 
 [00:37:19] Art Bell:  
 I'm sure it is, and you can only wonder why that kind of money would be headed down into Mexico in a minivan, and there could be a lot of reasons.

@@ -1490,7 +1490,7 @@ Yeah.
 All right. What would it cost a person? Good question. To build a reasonable shelter.
 
 [01:46:29] Ted Wright:  
-There is a person called the grandfather of the log homes, and he claims that you can make a good living, three bedroom etc. for around five hundred dollars.
+There is a person called the grandfather of the log homes, and he claims that you can make a good living, three bedroom etc. for around $500.
 
 [01:46:40] Art Bell:  
 You're kidding.
@@ -2840,7 +2840,7 @@ After the program on the wildcard line or your other line?
 Yes. Well, on the wildcard line.
 
 [02:39:35] Caller 30:  
-Okay, because chupacabras have existed for years and years and years, and they were proved, as a matter of fact, to be doing all the cattle mutilations around the country. UCLA and University Irvine did a study, and as a matter of fact, they had Kodak develop some special film for them at eight thousand dollars a roll. Clear back in the early seventies, in order to take pictures of them.
+Okay, because chupacabras have existed for years and years and years, and they were proved, as a matter of fact, to be doing all the cattle mutilations around the country. UCLA and University Irvine did a study, and as a matter of fact, they had Kodak develop some special film for them at $8,000 a roll. Clear back in the early seventies, in order to take pictures of them.
 
 [02:39:58] Art Bell:  
 And where, pray tell, are these photographs now?
