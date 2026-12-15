@@ -290,7 +290,7 @@ All right, it's stupid argument. All right, let's move on to another one. What a
 Well, remember Wayne? I was Walter Cronkite's science advisor. I watched. I lived every single microsecond of all these missions. I literally sat surrounded by forty-two, forty-five, a hundred monitors. I was, you know, there were my colleagues who said that I never goes home, and it was because it was the experience of a lifetime.
 
 [00:13:48] Wayne Green:  
-But you know, Richard, they made the same argument. You did. They said 99.9 percent of NASA would never have known.
+But you know, Richard, they made the same argument. You did. They said 99.9% of NASA would never have known.
 
 [00:13:54] Richard C. Hoagland:  
 Yeah, but I'm not NASA, and it's now thirty years in hindsight. And I was there, and I'm here now, and I've looked and analyzed with a team of experts ranging from geologists to ex-NASA people to photographic people, and I can say absolutely we went to the moon. NASA covered up extraordinary discoveries, and this moon hoax nonsense is a blind alley. It is a wonderful diversion.
@@ -548,7 +548,7 @@ That percentage of people are going to die of cancer.
 One out of nine, just on the average. What are the cancer statistics? I think I asked Collier this, and he didn't know.
 
 [00:26:51] Wayne Green:  
-It's about 30 percent.
+It's about 30%.
 
 [00:26:53] Art Bell:  
 You mean in the end, people who in the end, right? Yeah. Okay. Well, maybe that's about right. I have to be
@@ -1361,10 +1361,10 @@ Which means when three hours pass outside of the field, we can have, or when one
 Holy smokes!
 
 [01:32:03] David Anderson:  
-Yeah, and we've been able to stably slow the time rate in the field down to about, I'll say, about 35%, meaning that we could slow the time rate inside the field to that point, 35 percent of the reference time rate. So when a hundred minutes pass outside, we can have 35 minutes passing inside.
+Yeah, and we've been able to stably slow the time rate in the field down to about, I'll say, about 35%, meaning that we could slow the time rate inside the field to that point, 35% of the reference time rate. So when a hundred minutes pass outside, we can have 35 minutes passing inside.
 
 [01:32:22] Art Bell:  
-Well, that's incredible. That is absolutely incredible. Oh my God! And so then when you take the clock out, there is in one instance a 300 percent difference, and you're sitting there looking at two clocks with that much difference.
+Well, that's incredible. That is absolutely incredible. Oh my God! And so then when you take the clock out, there is in one instance a 300% difference, and you're sitting there looking at two clocks with that much difference.
 
 [01:32:40] David Anderson:  
 Yes, absolutely. Always, always. In some cases, when we initiate the field, we have to. You can't always visually observe the clock inside the field. The field has a characteristic of Dopplering energy up or down, mostly because of the time rate in the boundary of that plasma field. When it does, sometimes the visual- I think everybody's pretty much familiar with the Doppler effect, the shift in frequencies.

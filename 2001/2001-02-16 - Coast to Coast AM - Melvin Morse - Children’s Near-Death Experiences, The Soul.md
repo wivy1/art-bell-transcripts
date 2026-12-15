@@ -167,7 +167,7 @@ For sure.
 Then, would you say that most physicians, upon resuscitating a person, ask about their experiences, or want to listen to their experiences, or do they think it's caca, or what?
 
 [00:17:01] Melvin Morse:  
-Boy, that's a tough question. I think that five years ago, most of physicians would say it was just some sort of hallucination of the brain. It was caca, as you say. It was something that they're not interested in. I think that in this day and age, probably 10 percent of physicians listen very attentively to these reports. And for example, I just got a letter not less than three weeks ago from the director of an intensive care unit at a children's hospital down in Texas, and he was writing to me because a child had told him about a near-death experience, and you know he wanted to know my opinion of the situation and the case. And I don't think I would have gotten such a letter 10 years ago, whereas now actually it's fairly routine. I get such a letter maybe two or three times a month.
+Boy, that's a tough question. I think that five years ago, most of physicians would say it was just some sort of hallucination of the brain. It was caca, as you say. It was something that they're not interested in. I think that in this day and age, probably 10% of physicians listen very attentively to these reports. And for example, I just got a letter not less than three weeks ago from the director of an intensive care unit at a children's hospital down in Texas, and he was writing to me because a child had told him about a near-death experience, and you know he wanted to know my opinion of the situation and the case. And I don't think I would have gotten such a letter 10 years ago, whereas now actually it's fairly routine. I get such a letter maybe two or three times a month.
 
 [00:17:52] Art Bell:  
 Can you remember the first person you resuscitated who began all of this?
@@ -347,7 +347,7 @@ Absolutely. And there's no doubt that's when it happens. You know, in my studies
 Yes. I understand. What sort of physiological reason would there be for that, or don't we know?
 
 [00:30:32] Melvin Morse:  
-Well, we don't know. I mean, that's what's so exciting about it. You know, but we do know from studies like Jim Whinnery's and also studies like mine out of Seattle Children's Hospital that the closer you come to death, the deeper you go in coma, that suddenly you hit a phase in which you're conscious and awake. And these fighter pilots described the same thing as you know my children described in their near-death experience. They would describe going through tunnels, floating out of their body, seeing themselves below. So so that's the one fact. We're conscious and awake when we die. The second fact is that about 20 percent of our brain apparently is hardwired to allow us to have this experience. And again, this is not controversial. You have people like Matthew Alper that you know wrote the God area of the brain.
+Well, we don't know. I mean, that's what's so exciting about it. You know, but we do know from studies like Jim Whinnery's and also studies like mine out of Seattle Children's Hospital that the closer you come to death, the deeper you go in coma, that suddenly you hit a phase in which you're conscious and awake. And these fighter pilots described the same thing as you know my children described in their near-death experience. They would describe going through tunnels, floating out of their body, seeing themselves below. So so that's the one fact. We're conscious and awake when we die. The second fact is that about 20% of our brain apparently is hardwired to allow us to have this experience. And again, this is not controversial. You have people like Matthew Alper that you know wrote the God area of the brain.
 
 [00:31:18] Art Bell:  
 The God part of the brain,
@@ -554,7 +554,7 @@ I want to take you off course for just one second, or maybe it's not off course.
 Yeah.
 
 [00:45:26] Art Bell:  
-And Art, I've been seeing things around MRI machines now for years, and I won't talk to my, you know, my fellow technicians about it. And I really thought, holy mackerel! I mean, you talk about the part of the brain that allows for this sort of thing. You said about 20 percent. Matthew Alper calls it the God part of the brain. You don't disagree on that basic tenet. After that, you all disagree, but you don't disagree on that.
+And Art, I've been seeing things around MRI machines now for years, and I won't talk to my, you know, my fellow technicians about it. And I really thought, holy mackerel! I mean, you talk about the part of the brain that allows for this sort of thing. You said about 20%. Matthew Alper calls it the God part of the brain. You don't disagree on that basic tenet. After that, you all disagree, but you don't disagree on that.
 
 [00:45:55] Melvin Morse:  
 But except, I'm saying it's our God communicator. It's the thing that allows us to access this non-local reality, this timeless, spaceless.
@@ -1577,13 +1577,13 @@ Yeah.
 Yes, I am familiar with that.
 
 [01:57:04] Caller 2 (Dave):  
-So if when we die, and that 20 percent of our brain is responsible, and well, we know that like a half ounce or something like that escapes our body.
+So if when we die, and that 20% of our brain is responsible, and well, we know that like a half ounce or something like that escapes our body.
 
 [01:57:15] Art Bell:  
 Well, I'll tell Doctor Morse about that.
 
 [01:57:18] Caller 2 (Dave):  
-Okay. Well, wouldn't it be logical to think that that 20 percent is the energy leaving our body and becoming the energy of the universe, and that we are in fact going back to what some may call God. I mean.
+Okay. Well, wouldn't it be logical to think that that 20% is the energy leaving our body and becoming the energy of the universe, and that we are in fact going back to what some may call God. I mean.
 
 [01:57:42] Art Bell:  
 To which Doctor Morse, I guess you would say what? Well, maybe.
@@ -1736,7 +1736,7 @@ So it made it worse. It wasn't of comfort to you then.
 Well, he. It seemed to me that he knew. I guess my question is, I don't really have a specific question. I just wanted to get your opinion on it.
 
 [02:02:43] Melvin Morse:  
-Well, I certainly have documented many, many such cases. In fact, we did a study of mothers who had infants die of sudden infant death, and we showed that about 25 to 30 percent of the time they also had vivid premonitions, you know, not of course that they were going to die, but that they, you know, that their infant was going to die, and you know these are vivid premonitions, you know, things that they would write down in journals, lucid dreams, you know, not just the ordinary fears that a parent might have, and certainly we know from studies of adults that many adults know a week or two before they die, and usually it is because they've had some sort of a dream or a spiritual vision, etc.
+Well, I certainly have documented many, many such cases. In fact, we did a study of mothers who had infants die of sudden infant death, and we showed that about 25 to 30% of the time they also had vivid premonitions, you know, not of course that they were going to die, but that they, you know, that their infant was going to die, and you know these are vivid premonitions, you know, things that they would write down in journals, lucid dreams, you know, not just the ordinary fears that a parent might have, and certainly we know from studies of adults that many adults know a week or two before they die, and usually it is because they've had some sort of a dream or a spiritual vision, etc.
 
 [02:03:29] Art Bell:  
 That's precognition, right?
