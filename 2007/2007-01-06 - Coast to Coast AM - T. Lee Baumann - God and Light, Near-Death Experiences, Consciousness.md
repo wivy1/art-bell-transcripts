@@ -1084,16 +1084,16 @@ I hope so, and I hope my work may be, you know, a seed which which helps that fl
 And again, your colleagues, you say, have greeted this quite well. I would not have expected that. I mean, the the average scientist and doctor just simply doesn't have time for all of this. They believe in what they can prove and what they can lay their hands on, and that's about it. You press them, and they simply don't believe in God.
 
 [01:57:05] T. Lee Baumann:  
-Yes, and I certainly have many colleagues that would stand by that on the same level. However, I have physician colleagues that love my books, have taken me out to dinner because they just want to interrogate me and interview me, and you know, glean more information. And they have actually talked their colleagues into buying my books. It's just been a phenomenally wonderful experience for me. That
+Yes, and I certainly have many colleagues that would stand by that on the same level. However, I have physician colleagues that love my books, have taken me out to dinner because they just want to interrogate me and interview me, and you know, glean more information. And they have actually talked their colleagues into buying my books. It's just been a phenomenally wonderful experience for me.
 
 [01:57:34] Art Bell:  
-May be because, though they're agnostic, they really want the comfort of being able to believe, and perhaps they think somebody of your stature can convince them.
+That may be because, though they're agnostic, they really want the comfort of being able to believe, and perhaps they think somebody of your stature can convince them.
 
 [01:57:45] T. Lee Baumann:  
-And I hope I have, in some small way, achieved
+And I hope I have, in some small way, achieved that.
 
 [01:57:49] Art Bell:  
-That. All right. When we get back, it's the audience's turn, and I'm going to be very, very curious, and you should be prepared, Doctor, because you're going to get just about anything and everything as we open the phone lines for Doctor Lee Baumann. Light, consciousness, God-that's what we've been talking about. When we get back, it's your turn from the High Desert and the Great American Southwest. I'm Art Bell.
+All right. When we get back, it's the audience's turn, and I'm going to be very, very curious, and you should be prepared, Doctor, because you're going to get just about anything and everything as we open the phone lines for Doctor Lee Baumann. Light, consciousness, God-that's what we've been talking about. When we get back, it's your turn from the High Desert and the Great American Southwest. I'm Art Bell.
 
 [01:58:19] Art Bell:  
 Let there be consciousness. Good morning, everybody. Doctor Lee Baumann is my guest. He's written a number of books. Actually, the akashic light. We haven't discussed that yet. A window to God. A physician's spiritual pilgrimage. God at the Speed of Light. The melding of science and spirituality. So, and and then of course the akashic light, the religion's rather common thread. And I guess we should discuss that in a moment, and then we'll go directly to calls. If you'll just stay right there. The akashic light, religion's common thread. What are those threads, Doctor?
