@@ -837,7 +837,7 @@ Outside of the Pentagon. So there was there was plausible denial. He would pass 
 You mean like UFO photographs, that kind of thing?
 
 [00:58:37] Edward A. Dames:  
-Yes. Uh huh. Where the foreign country, for instance, let's say Brazil, something went down, and the Brazilian government and military had no idea what happened. They would approach the U.S. embassy and the military attaché in Brazil and say, " Can you help out here? Do you know anything about that?" That information would be passed through, and you know, Brazil never knew where it went, of course. And then it would end up in my hands, and because we and our work can provide pieces of the puzzle-not only a piece of the puzzle, but the first piece where there's no pieces at all. What the heck went down? What happened to this crew out in the middle of the Gulf? What happened to this person who said he was abducted, these kinds of things. And what is this glowing sphere above the submarine out here? All those all those things landed in my lap, and so I used them as targeting material. So some of them were actually tasked; they weren't just me.
+Yes. Uh huh. Where the foreign country, for instance, let's say Brazil, something went down, and the Brazilian government and military had no idea what happened. They would approach the U.S. embassy and the military attaché in Brazil and say, "Can you help out here? Do you know anything about that?" That information would be passed through, and you know, Brazil never knew where it went, of course. And then it would end up in my hands, and because we and our work can provide pieces of the puzzle-not only a piece of the puzzle, but the first piece where there's no pieces at all. What the heck went down? What happened to this crew out in the middle of the Gulf? What happened to this person who said he was abducted, these kinds of things. And what is this glowing sphere above the submarine out here? All those all those things landed in my lap, and so I used them as targeting material. So some of them were actually tasked; they weren't just me.
 
 [00:59:32] Art Bell:  
 I had no idea they were tasking you. This well, I don't know this exotic material to look at. I had no idea.
@@ -1248,7 +1248,7 @@ I knew this would happen.
 Well,
 
 [01:35:38] Edward A. Dames:  
-Of course. I use an example. I try to use an example that would be an analogy to set the problem up, and then people say, " Ed said this." Oh no, that's not what I'm saying.
+Of course. I use an example. I try to use an example that would be an analogy to set the problem up, and then people say, "Ed said this." Oh no, that's not what I'm saying.
 
 [01:35:46] Art Bell:  
 Okay, then clarify it for me. What specifically?
@@ -1537,7 +1537,7 @@ Yes.
 So what I'll do on the second remote viewing colloquium when when that is given and that's called called timeline. What we're doing when we present that is we're looking at these very very critical events in human history coming up, and we are going to tag them with markers. When you see this happen, whether it's the Academy Awards or something else like that, then the next thing you'll see will be this. So we can bracket and bracket these these critical events into some type of a window, because we cannot pull out calendrical time and remote viewing. Calendar time doesn't work. It's not part of this global mind. It's a convention that doesn't appear to to be practical.
 
 [01:54:39] Art Bell:  
-Well, you know how radio listeners are. When they hear a prediction made on a radio show, they nail it down, and they expect it to happen within a certain amount of time. They're very, you know, we all have a very short attention span, and if it doesn't happen pretty quick, then they're going to say, " Well, it just is not so." I've seen a lot of your predictions manifest over time, not exactly at the time that you said it would happen necessarily. I've seen you miss some of those. This is a case of that, I guess, but that doesn't mean it won't happen. You're saying it's still going to happen, right?
+Well, you know how radio listeners are. When they hear a prediction made on a radio show, they nail it down, and they expect it to happen within a certain amount of time. They're very, you know, we all have a very short attention span, and if it doesn't happen pretty quick, then they're going to say, "Well, it just is not so." I've seen a lot of your predictions manifest over time, not exactly at the time that you said it would happen necessarily. I've seen you miss some of those. This is a case of that, I guess, but that doesn't mean it won't happen. You're saying it's still going to happen, right?
 
 [01:55:16] Edward A. Dames:  
 It's a fait accompli. It's going to happen. Yeah.
@@ -1770,7 +1770,7 @@ Danger close. That's a good title. I just wish we knew how close, Ed.
 Well, we will. It just takes more work, or we'll be we'll be overcome by events one way or another.
 
 [02:13:41] Art Bell:  
-Because of the nature of the material that you talk about on this radio program, and I guess elsewhere in events like this, you really are. I billed you at the beginning of the program. I think is the most liked and hated guest that I have. You are that. You are the most liked and hated. Oh my goodness, Ed. People write some things about you, and I I'm the recipient of those things. They either hate your guts, or just absolutely love you, or there's a certain group that finds a high entertainment value in in you, and they just turn off a lot of what you have to say, which people tend to do. And a lot of people, you, as I'm sure you understand, if they don't turn it off, they get angry. Oh boy, did they get angry! So,
+Because of the nature of the material that you talk about on this radio program, and I guess elsewhere in events like this, you really are. I billed you at the beginning of the program. I think is the most liked and hated guest that I have. You are that. You are the most liked and hated. Oh my goodness, Ed. People write some things about you, and I'm the recipient of those things. They either hate your guts, or just absolutely love you, or there's a certain group that finds a high entertainment value in in you, and they just turn off a lot of what you have to say, which people tend to do. And a lot of people, you, as I'm sure you understand, if they don't turn it off, they get angry. Oh boy, did they get angry! So,
 
 [02:14:26] Edward A. Dames:  
 I'm aware of all that. I love my work. I love my job. It's passion, and I feel very, I'm a lot of gratitude about being in my position. Many people would love to be in my position.
@@ -1980,7 +1980,7 @@ You're running in the night with Coast to Coast AM. Good morning, everybody. Sta
 All right, let's do this, shall we? Ed mentioned the coming economic collapse, and as you can imagine, Ed, I'm getting a lot of fast blasts with regard to that. They want more details. When you say economic collapse, how serious? How big? And what can people do to protect themselves?
 
 [02:32:13] Edward A. Dames:  
-It's global. ergo the term global economic collapse. And in terms of protection, I I'm not a financial advisor, so I I'm in a growth industry. I you know my business goes up, especially goes up in times of disaster, just like the the alcohol business or gambling. You know, it's just one of those things. People want more, they they need these tools. So, but I'm not a financial advisor.
+It's global. ergo the term global economic collapse. And in terms of protection, I'm not a financial advisor, so I'm in a growth industry. I you know my business goes up, especially goes up in times of disaster, just like the the alcohol business or gambling. You know, it's just one of those things. People want more, they they need these tools. So, but I'm not a financial advisor.
 
 [02:32:42] Art Bell:  
 Nevertheless, though, if I assume that
@@ -2054,7 +2054,7 @@ No, you're talking about EgyptAir Flight 990 when it went down. I happened to do
 You did
 
 [02:37:18] Edward A. Dames:  
-Day after, and I said that I personally remote viewed two remote viewing sessions, an hour each, and looked at what brought the plane down, and said it was an altercation in the cabin. And Art, there was silence on the other end because the odds of something like that happening were slim to none. And I said, " What the voice recorder will be found, and and and the FAA will find that there was indeed [unclear: an obtusicauffs] on the part of not a passenger, but on the part of crew members."
+Day after, and I said that I personally remote viewed two remote viewing sessions, an hour each, and looked at what brought the plane down, and said it was an altercation in the cabin. And Art, there was silence on the other end because the odds of something like that happening were slim to none. And I said, "What the voice recorder will be found, and and and the FAA will find that there was indeed [unclear: an obtusicauffs] on the part of not a passenger, but on the part of crew members."
 
 [02:37:45] Art Bell:  
 I remember, I remember that. Yes, yes, I I remember.
