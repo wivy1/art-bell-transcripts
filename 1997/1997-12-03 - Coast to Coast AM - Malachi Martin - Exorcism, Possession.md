@@ -17,7 +17,7 @@ I went to the Vatican.
 Yes.
 
 [00:00:09] Art Bell:  
-And I went to the Sistine Chapel, and I did all the things that one does. And by the way, Father, it was very interesting. When we arrived at the Vatican, there was a massive, massive crowd there, and we were kind of looking around, saying, " Wow, look at all the people! What in the world is going on?" And somebody turned around and said, " You mean you don't know? The Pope's going to be here in five minutes." And so we got to watch and listen to the Pope, which I thought was quite a treat. That was just very lucky.
+And I went to the Sistine Chapel, and I did all the things that one does. And by the way, Father, it was very interesting. When we arrived at the Vatican, there was a massive, massive crowd there, and we were kind of looking around, saying, "Wow, look at all the people! What in the world is going on?" And somebody turned around and said, "You mean you don't know? The Pope's going to be here in five minutes." And so we got to watch and listen to the Pope, which I thought was quite a treat. That was just very lucky.
 
 [00:00:38] Malachi Martin:  
 Just lucky, if you want to call that luck. Yes.
@@ -322,13 +322,13 @@ No, it's not. You don't communicate very much because laws of privacy govern eve
 Okay, well that's really where my question goes now. Apparently, the allegation is this woman had these personalities inserted into her through hypnosis. How do you delineate? How do you know that some of the people that you have not performed exorcisms on are not people who have been victims of this induced MPD?
 
 [00:17:08] Malachi Martin:  
-It's one of the things we have been alerted to from the mid-'70s out because we. So we came across very accurate information about the programmers that do exist that did exist then and do exist today, and we form criteria, principles by which to judge that. And it's a simple matter, but it can be done. And more than once, I have dismissed people who applied for exorcism, saying, " No, no, no, there's no exorcism here at all." Who is your psychiatrist? Or who is your psychologist? Or who is your whatever, your guru, your channeler, whatever it was.
+It's one of the things we have been alerted to from the mid-'70s out because we. So we came across very accurate information about the programmers that do exist that did exist then and do exist today, and we form criteria, principles by which to judge that. And it's a simple matter, but it can be done. And more than once, I have dismissed people who applied for exorcism, saying, "No, no, no, there's no exorcism here at all." Who is your psychiatrist? Or who is your psychologist? Or who is your whatever, your guru, your channeler, whatever it was.
 
 [00:17:57] Art Bell:  
 One would presume that usually prior coming to somebody like yourself, people would have been to a psychiatrist or two or three.
 
 [00:18:05] Malachi Martin:  
-Usually they come to a psychiatrist. Actually, a psychiatrist writes to you and says, " Dear Father Martin, dear Doctor Martin, look, I have a patient, blah blah blah blah blah," and he or she is the etiology of it all. Would you have a talk with them
+Usually they come to a psychiatrist. Actually, a psychiatrist writes to you and says, "Dear Father Martin, dear Doctor Martin, look, I have a patient, blah blah blah blah blah," and he or she is the etiology of it all. Would you have a talk with them
 
 [00:18:19] Art Bell:  
 Without discussing specific cases, Father?
@@ -358,7 +358,7 @@ And Tourette's syndrome just has a lot of the behaviourisms of possessed people,
 Oh, that's even worse.
 
 [00:19:20] Malachi Martin:  
-Yeah, it is. There's a double family there, so you've got to undo all that, and you can only undo all that if you have authority. You can't just do it because you say, " Well, okay." Now tell me, what the truth are you there or not? It's nothing like that. It's far more.
+Yeah, it is. There's a double family there, so you've got to undo all that, and you can only undo all that if you have authority. You can't just do it because you say, "Well, okay." Now tell me, what the truth are you there or not? It's nothing like that. It's far more.
 
 [00:19:38] Art Bell:  
 Are you allowed to discuss the tests?
@@ -547,7 +547,7 @@ So I, I'm sure you get this kind of question all the time. But how could a merci
 I have no answer to that. I do know it happens. I do know that there's full consent on the part of the child. I do know that they have a development of will and mind that frightens you when you come across it. You know you're in the presence of a tiny body, which is as developed as your will, your adult will, although not with the experience, and it's a very frightening thing.
 
 [00:33:13] Art Bell:  
-Boy, it's a scary world we live in. God, you know, I sort of half expected you to say, " Don't worry, that child is not in hell."
+Boy, it's a scary world we live in. God, you know, I sort of half expected you to say, "Don't worry, that child is not in hell."
 
 [00:33:22] Malachi Martin:  
 Well,
@@ -649,7 +649,7 @@ I'm sure you didn't.
 But since I've had this much success, there have been some times, particularly, I must say, since I heard you describe the perfectly possessed, when I have worried, did I do something mentally? Did I make some pact that I'm not consciously recalling? I worry constantly. It's like,
 
 [00:39:30] Malachi Martin:  
-Let me make a remark about that. Perfect possession is consequent on a very conscious step, consciously taken step. It's not something that's implicit. To contrast, to make a contrast, we now get young people, twenty somethings or thirty somethings in age, and they do come and say, " Look, I made a pact with the devil because I needed this job. I needed to be. I needed this woman. I really wanted to marry her, and I wanted to get this job abroad, and I want to get this loan. And now I can't get rid of it." That's something else. They were simply very stupid and foolish, and generally they can be helped, and it's a thing they regret. Be perfectly possessed through a certain graduation, it's a gradual thing. It's not all. It's not suddenly overnight. The devil doesn't appear in the morning with a scroll and say, " Sign this, and your fifty years of happiness may come to hell with me." The Faustian picture, you know, Aristophanes,
+Let me make a remark about that. Perfect possession is consequent on a very conscious step, consciously taken step. It's not something that's implicit. To contrast, to make a contrast, we now get young people, twenty somethings or thirty somethings in age, and they do come and say, "Look, I made a pact with the devil because I needed this job. I needed to be. I needed this woman. I really wanted to marry her, and I wanted to get this job abroad, and I want to get this loan. And now I can't get rid of it." That's something else. They were simply very stupid and foolish, and generally they can be helped, and it's a thing they regret. Be perfectly possessed through a certain graduation, it's a gradual thing. It's not all. It's not suddenly overnight. The devil doesn't appear in the morning with a scroll and say, "Sign this, and your fifty years of happiness may come to hell with me." The Faustian picture, you know, Aristophanes,
 
 [00:40:46] Art Bell:  
 Yeah, Hollywood,
@@ -697,7 +697,7 @@ Yeah, obsessed in that good sense. Yeah, not even the Calvin Klein kind. Obsessi
 Yes, I could use a joke, huh?
 
 [00:45:16] Malachi Martin:  
-Yes. But I know it's a question of destiny. They factor your destiny before you were born, before you were conceived, before your parents were married, was such that you would achieve this eminence, and apparently it fits into God's plan. Oh, I hope. And I'm not saying that to bother you up, and not bothering you up at all. I'm loading on your shoulders, broader though they may be, a responsibility that ain't easy because he will look you straight in the eye, Art. One day, when you pass over, and say, " Now tell me, Art, how did you really do?"
+Yes. But I know it's a question of destiny. They factor your destiny before you were born, before you were conceived, before your parents were married, was such that you would achieve this eminence, and apparently it fits into God's plan. Oh, I hope. And I'm not saying that to bother you up, and not bothering you up at all. I'm loading on your shoulders, broader though they may be, a responsibility that ain't easy because he will look you straight in the eye, Art. One day, when you pass over, and say, "Now tell me, Art, how did you really do?"
 
 [00:45:54] Art Bell:  
 I worried all the way.
@@ -721,7 +721,7 @@ Well, I'll tell you. Coincidentally, coincidentally, I'm dealing with at least t
 They let themselves in for it.
 
 [00:48:18] Malachi Martin:  
-Yes, they did. They made mistakes. They made errors, and they have to pay for it. And they are paying for it. Thank God. And they are doing penance, and they're taking good direction. But they have to liquidate, and those may sound funny to you-not funny, but may sound peculiar to you. I keep saying to them, " Look, it's far better that you liquidate here your guilt than that you do it in purgatory."
+Yes, they did. They made mistakes. They made errors, and they have to pay for it. And they are paying for it. Thank God. And they are doing penance, and they're taking good direction. But they have to liquidate, and those may sound funny to you-not funny, but may sound peculiar to you. I keep saying to them, "Look, it's far better that you liquidate here your guilt than that you do it in purgatory."
 
 [00:48:48] Art Bell:  
 You liquidate here your?
@@ -850,7 +850,7 @@ First time round, they come out shaken, and they generally they vomit, and somet
 Yes,
 
 [01:00:15] Malachi Martin:  
-It's little devastating stuff to their lives. You know, we laugh because it's embarrassing. In fact, the first time I assisted an exorcism in the United States, I was in bed, and was called up by an exorcist who said, " Malachi, my assistant has collapsed. Please come over and help me out." It was in the Bronx.
+It's little devastating stuff to their lives. You know, we laugh because it's embarrassing. In fact, the first time I assisted an exorcism in the United States, I was in bed, and was called up by an exorcist who said, "Malachi, my assistant has collapsed. Please come over and help me out." It was in the Bronx.
 
 [01:00:36] Art Bell:  
 In the Bronx.

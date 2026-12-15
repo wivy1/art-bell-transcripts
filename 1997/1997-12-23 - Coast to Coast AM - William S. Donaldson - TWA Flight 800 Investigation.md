@@ -320,7 +320,7 @@ Well, they were handing out the media flight data recorder. Right, they were han
 Was it lined out in such a way that they intended for you not to be able to read it, or was it lined out in such a way? Do you believe it's legible if you look at it closely?
 
 [00:35:48] William S. Donaldson:  
-But remember, they're handing this out to reporters, and reporters would go down and say, " What? How come this last line's so screwed up?" I don't think they wanted reporters to ask the fact, that I'm led to believe that last line is not lined out on the internet. When they posted the stuff on the internet, right, it's in plain view. But let me finish on this angle of attack thing.
+But remember, they're handing this out to reporters, and reporters would go down and say, "What? How come this last line's so screwed up?" I don't think they wanted reporters to ask the fact, that I'm led to believe that last line is not lined out on the internet. When they posted the stuff on the internet, right, it's in plain view. But let me finish on this angle of attack thing.
 
 [00:36:13] Art Bell:  
 Sure.

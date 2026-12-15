@@ -302,7 +302,7 @@ The one portable ground beacon that the airport had was missing, was stolen just
 What a terrible coincidence!
 
 [00:38:03] Christopher Ruddy:  
-So, I mean, there's more than enough to raise all sorts of questions. That I think people say, " Oh, well, it's conspiracy mongering." Are you implying that the president killed Bill Clinton? I'm implying nothing. I'm saying, Ground Zero. You have a body of a cabinet official with an apparent gunshot wound. That's what they described it as. Yep. They should have done an autopsy and they didn't.
+So, I mean, there's more than enough to raise all sorts of questions. That I think people say, "Oh, well, it's conspiracy mongering." Are you implying that the president killed Bill Clinton? I'm implying nothing. I'm saying, Ground Zero. You have a body of a cabinet official with an apparent gunshot wound. That's what they described it as. Yep. They should have done an autopsy and they didn't.
 
 [00:38:29] Art Bell:  
 That's just beyond my ability to comprehend that they would not do an autopsy. Anything suspicious, particularly in a very high-level case like this, would automatically trigger an autopsy. But it didn't.
