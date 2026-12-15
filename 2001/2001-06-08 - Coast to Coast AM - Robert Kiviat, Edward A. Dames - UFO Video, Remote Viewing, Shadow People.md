@@ -602,7 +602,7 @@ I love it. But if I can train anyone to be a very very good remote viewer, bette
 Truly anyone, Ed, or are there duds in the world?
 
 [00:56:01] Ed Dames:  
-There's a couple of duds, but I'd say the less than about 4 percent of the population are.
+There's a couple of duds, but I'd say the less than about 4% of the population are.
 
 [00:56:05] Art Bell:  
 Wow.
@@ -617,7 +617,7 @@ Well, gee, Ed. According to the American Psychiatric Association, one out of fou
 What association is that,
 
 [00:56:36] Art Bell:  
-Ed? Really, I mean, I believe that is an accurate figure. They to one degree or another. I mean, well, that means that's a 50 percent chance that you or I are mentally ill. Well, I've never doubted it for a moment, Ed. Flip a coin. Anyway, or that, and there's an even smaller chance that we're both cockeyed.
+Ed? Really, I mean, I believe that is an accurate figure. They to one degree or another. I mean, well, that means that's a 50% chance that you or I are mentally ill. Well, I've never doubted it for a moment, Ed. Flip a coin. Anyway, or that, and there's an even smaller chance that we're both cockeyed.
 
 [00:56:59] Ed Dames:  
 That's right.
@@ -866,7 +866,7 @@ Well, you know, if Randi really was so confident that he can easily dispatch any
 Yeah, I think it was. It was. It was. I think he was too busy trying. I think he was upset that his backers were pulling out, that he wouldn't have been able to have the pledges that he needed because people were pulling out because they found out who was taking the challenge. Who picked up the gauntlet?
 
 [01:23:03] Art Bell:  
-Randi. He's tortured me over the years, so I. I don't find my journey. I mean, really, we are the largest program of its type by about 600 percent or 1,000 percent above anything else it's running, and so you'd have every reason to come on here. But come on, listen, hold it right there. We're at the top of the hour, Ed. When we get back, we'll take up the shadow people. You said that was pretty rough one. The shadow people was a rough one, huh?
+Randi. He's tortured me over the years, so I. I don't find my journey. I mean, really, we are the largest program of its type by about 600% or 1,000% above anything else it's running, and so you'd have every reason to come on here. But come on, listen, hold it right there. We're at the top of the hour, Ed. When we get back, we'll take up the shadow people. You said that was pretty rough one. The shadow people was a rough one, huh?
 
 [01:23:36] Ed Dames:  
 That was a rough one, Art. That beat me up pretty badly, but we got it. We did it, and you'll be impressed. It very, very exciting. Very exciting stuff.

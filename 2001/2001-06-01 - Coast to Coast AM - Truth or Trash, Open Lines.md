@@ -1813,7 +1813,7 @@ I will give it. I'll give it to him as truth for one reason. He didn't open a ca
 I know. I read the story in the first hour. Your governor has said like 20-minute blackouts in Arizona.
 
 [01:23:11] Caller 37 (Steve):  
-For 160 hours in a state that produces 130 percent of its peak energy needs.
+For 160 hours in a state that produces 130% of its peak energy needs.
 
 [01:23:17] Art Bell:  
 Yeah, I know, but your neighbor has needs.
