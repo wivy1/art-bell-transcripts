@@ -42,10 +42,10 @@ What was it?
 I was up at Goodyear Lake, upstate New York, and near the end of August, 1969, and saw a silver disc come over the mountain. And when it passed our position with several other kids there, it banked, righted up, and then it just went. And ever since that time, it's stayed with me. And the fact that I have always wanted to replicate what I saw, and so I guess since 1969 to now, we I've been working on that concept. And
 
 [00:13:07] Art Bell:  
-Well, Professor, before we go on, you and I share something. I had my own sighting, and it was a beaut. Couldn't have been more than 150 feet above my head. A gigantic triangle that blanked out the moon and the stars, and sailed right over me, directly over my head. If I hadn't been in such shock, I probably could have thrown a rock at it, or felt like I could. It was that big. Went out across the valley and kept going, and it left a
+Well, Professor, before we go on, you and I share something. I had my own sighting, and it was a beaut. Couldn't have been more than 150 feet above my head. A gigantic triangle that blanked out the moon and the stars, and sailed right over me, directly over my head. If I hadn't been in such shock, I probably could have thrown a rock at it, or felt like I could. It was that big. Went out across the valley and kept going.
 
 [00:13:35] David Pares:  
-Definite impression on you.
+And it left a definite impression on you.
 
 [00:13:36] Art Bell:  
 Oh God, impression! It changes your life. Yes, this thing was not flying; it was doing maybe thirty, thirty-five miles an hour. It was floating, or defying gravity. It appeared to be metallic, so I would say defying gravity. And yes, when these things happen, of course they do; they change your life. How can you ever be the same?
