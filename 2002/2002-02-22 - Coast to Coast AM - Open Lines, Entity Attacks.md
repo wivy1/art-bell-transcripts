@@ -142,7 +142,7 @@ Exactly.
 And basically, I believe they exist. I think that it's kind of a gift that maybe they expand upon. I think it's an easy matter to draw life force away from living beings. I've had a couple other experiences, but that by far was the most the strongest one.
 
 [00:29:14] Art Bell:  
-That'll do. And all I can do is sort of picture her with a satisfied cigarette, sort of after her meal, sort of looking at them, saying, " Thanks, that was great." You know, obviously they munched down on some kind of food, and she psychically munched down on them. First time caller line, you're on the air. Hello.
+That'll do. And all I can do is sort of picture her with a satisfied cigarette, sort of after her meal, sort of looking at them, saying, "Thanks, that was great." You know, obviously they munched down on some kind of food, and she psychically munched down on them. First time caller line, you're on the air. Hello.
 
 [00:29:40] Caller 4 (Frank):  
 Hello, Mr. Bell, this is Frank, Orlando, Florida.
@@ -211,7 +211,7 @@ Well, I thought you were going to say that quite a bit, but I wasn't delusional.
 Okay, so you're really really sure of what you saw?
 
 [00:31:43] Caller 4 (Frank):  
-Odd, I have never forgotten it. It was three years ago. I've never seen anything like it again. I hope I never do. And to confirm this a little more, a month or so later, maybe twenty something miles from that area, because I would constantly go up there and pick up loads. Yeah. Running another road in the backwoods, I heard a couple truckers yelling on the CB. Did you see that? And the other driver said, " I don't believe what I saw, but yeah, I saw it." And then I lost it. Wave with them. I came up. I saw what looked like a werewolf, but it was a dog type.
+Odd, I have never forgotten it. It was three years ago. I've never seen anything like it again. I hope I never do. And to confirm this a little more, a month or so later, maybe twenty something miles from that area, because I would constantly go up there and pick up loads. Yeah. Running another road in the backwoods, I heard a couple truckers yelling on the CB. Did you see that? And the other driver said, "I don't believe what I saw, but yeah, I saw it." And then I lost it. Wave with them. I came up. I saw what looked like a werewolf, but it was a dog type.
 
 [00:32:22] Art Bell:  
 A werewolf? That's what you're thinking? You saw was a werewolf?
