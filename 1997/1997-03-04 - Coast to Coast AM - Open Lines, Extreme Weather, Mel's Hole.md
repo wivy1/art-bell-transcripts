@@ -3820,7 +3820,7 @@ Radio's off.
 Good for you.
 
 [02:45:35] Caller 58 (Peerless):  
-All right. This is Peerless and Spokane.
+All right. This is Peerless in Spokane.
 
 [02:45:37] Art Bell:  
 Peerless.
