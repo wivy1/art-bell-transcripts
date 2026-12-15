@@ -199,7 +199,7 @@ Well, I would hope I could answer it, but you know, all I could give you is an o
 That's all I'm asking. That's all I'm asking for. Now, again, we'll give the caveat. You've done hundreds of hours of research. That puts you way ahead of me, and I've done some.
 
 [00:16:15] Lia Marie Danks:  
-Let's just say I'm not real optimistic because we are talking about an incredibly complex system, and I read something fascinating off the internet. I have a friend who spends a lot of time cruising the net and emailing me pertinent information, and he sent me a fascinating piece of information the other day, and it was about systems tolerance. And it said basically that a complex system can usually operate and continue functioning with a fault tolerance of about one percent, which isn't very high.
+Let's just say I'm not real optimistic because we are talking about an incredibly complex system, and I read something fascinating off the internet. I have a friend who spends a lot of time cruising the net and emailing me pertinent information, and he sent me a fascinating piece of information the other day, and it was about systems tolerance. And it said basically that a complex system can usually operate and continue functioning with a fault tolerance of about 1%, which isn't very high.
 
 [00:16:48] Art Bell:  
 A fault tolerance, in other words, any complex system,
@@ -214,13 +214,13 @@ Will continue chugging along.
 Yeah, it can have things going wrong
 
 [00:16:55] Art Bell:  
-Until you get to about one percent fault rate,
+Until you get to about 1% fault rate,
 
 [00:16:58] Lia Marie Danks:  
-And then it starts having problems. And so this guy went through a long, you know, fairly technical article talking about fault tolerance, and at the end he just sort of summarized it and said basically, everything's going to have to work to about ninety nine percent.
+And then it starts having problems. And so this guy went through a long, you know, fairly technical article talking about fault tolerance, and at the end he just sort of summarized it and said basically, everything's going to have to work to about 99%.
 
 [00:17:13] Art Bell:  
-And when we are well into this, January 1, 2000. Now I fully understand that Y2K is not a singular day event. Something most people haven't quite come to grips with yet. Last half of this year, the first half of next year will contain the bulk of the trouble. I've read that about eight percent, or maybe a little more, will occur actually on the day. Do you agree with that?
+And when we are well into this, January 1, 2000. Now I fully understand that Y2K is not a singular day event. Something most people haven't quite come to grips with yet. Last half of this year, the first half of next year will contain the bulk of the trouble. I've read that about 8%, or maybe a little more, will occur actually on the day. Do you agree with that?
 
 [00:17:38] Lia Marie Danks:  
 Yes, I do. In my book, I list some dates to be aware of that might be helpful. Now you know, at the end of March, the governments of Japan, Canada, and the state of New York will roll their computers over to their new fiscal year, which will include the first three months of the year 2000.
@@ -2616,10 +2616,10 @@ Right, I actually design some of the.
 What nationwide? What do you really expect?
 
 [02:14:14] Caller 11 (Rob Allen):  
-At least fifteen to thirty-five percent failure.
+At least 15% to 35% failure.
 
 [02:14:18] Art Bell:  
-Oh my God! Fifteen to thirty-five percent failure.
+Oh my God! 15% to 35% failure.
 
 [02:14:23] Caller 11 (Rob Allen):  
 Yeah, right. Now that doesn't sound like a whole lot until you start looking.
@@ -2628,13 +2628,13 @@ Yeah, right. Now that doesn't sound like a whole lot until you start looking.
 Oh yes it does. Oh yes it does. Because Lia earlier in the program, I'm remembering something she said. She said complex systems rely on about where do you say, Lia? Nine
 
 [02:14:37] Lia Marie Danks:  
-One percent.
+1%.
 
 [02:14:38] Art Bell:  
-One percent failure.
+1% failure.
 
 [02:14:40] Lia Marie Danks:  
-Yeah, the fault tolerance in a very complex system is only about one percent. I mean, you know, obviously it can't continue to run with millions of parts and such if it has many of those parts.
+Yeah, the fault tolerance in a very complex system is only about 1%. I mean, you know, obviously it can't continue to run with millions of parts and such if it has many of those parts.
 
 [02:14:53] Art Bell:  
 Appreciate your call, sir.
