@@ -2119,7 +2119,7 @@ All the time.
 Not all the time, but a lot of time. East of the Rockies, you're on the air with Art Ma Bell. Hi.
 
 [01:43:03] Caller 34 (Fred):  
-All Rogers to New York, Art Bud Collie.
+Oh, Rochester, New York. Art, Fred calling.
 
 [01:43:06] Art Bell:  
 Oh, Fred from where?
