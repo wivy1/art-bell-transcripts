@@ -1072,10 +1072,10 @@ I am. A clear analogy is a swing set, and if you push a swing, it goes higher an
 Yes. Here's one. Hi, Art. Are there any reports about what the spider web spraying is doing to livestock? That's a good question. Cows eat grass. What they eat comes through in the milk. Now, really out in left field, are these continuing cattle mutilations that nobody can seem to understand? If you don't want to believe that they're from ETs, you know that's a reach. Then you shouldn't believe that they are some sort of ritualistic thing because it's done with such precision that you've got to imagine. Well, I don't know what you can imagine, but you can imagine that somebody is doing environmental monitoring. Some body, some bodies That ever occurred?
 
 [01:49:33] William Thomas:  
-Not in connection with this phenomena, and I have no reports of livestock. That's a very good point. Again, just dogs and
+Not in connection with this phenomena, and I have no reports of livestock. That's a very good point. Again, just dogs and birds.
 
 [01:49:41] Art Bell:  
-Birds. But I mean, this person is right. Cows are doing what? They're sitting out there eating grass.
+But I mean, this person is right. Cows are doing what? They're sitting out there eating grass.
 
 [01:49:47] William Thomas:  
 Absolutely.
@@ -1296,10 +1296,10 @@ Okay. I wanted to clarify something. Cobwebs are spider webs that have gathered 
 Unfortunately, it is. Have you read the link? You read it?
 
 [02:05:05] Caller 16 (Dan):  
-No, I haven't had a chance to get
+No, I haven't had a chance to get on.
 
 [02:05:07] Art Bell:  
-On. Well, you heard what I said, and it's up there for the seeing now.
+Well, you heard what I said, and it's up there for the seeing now.
 
 [02:05:11] Caller 16 (Dan):  
 Yeah, but it just doesn't seem like I know doesn't seem like that I knew.
