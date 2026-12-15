@@ -1660,7 +1660,7 @@ And you'll be able to see what it actually looks like from.
 Am I going to see your toe somehow touching the ground?
 
 [01:48:55] Caller 24 (Kurt):  
-It is a very, very good illusion. It is a perfect illusion, but it's all about the psychological setup. There's like I'd say 80 percent of it is about what is said to the individual who's about to see it prior to doing it.
+It is a very, very good illusion. It is a perfect illusion, but it's all about the psychological setup. There's like I'd say 80% of it is about what is said to the individual who's about to see it prior to doing it.
 
 [01:49:08] Art Bell:  
 Ah no, see, I can't buy that because I no, no, but sir, I looked at this photograph with nobody telling me.
@@ -1789,7 +1789,7 @@ Okay, well that's my point.
 All right.
 
 [01:54:55] Art Bell:  
-Yeah, very interesting. Thank you very much. Yeah, the photograph. I hope ABC doesn't yell at us. They probably won't. I mean, it's good publicity, right? Look at this photograph. How to look at the photograph, everybody? We can't see the photograph. Go to `artbell.com`. What's new? And the first item there is David Blaine levitation photo. The second item is the beginning of the orb collection. People sending orb photographs, and the third is ghost in Indonesia. And the ghost in Indonesia. Oh my my my! It's going to be one of the top one percent ghost photographs we've ever received. I reject, as I said last night, about 99.9 percent of them, and send on to Keith the ones that I consider to be particularly interesting. Some just fairly interesting. This one, high interest. East of the Rockies, you're on the air.
+Yeah, very interesting. Thank you very much. Yeah, the photograph. I hope ABC doesn't yell at us. They probably won't. I mean, it's good publicity, right? Look at this photograph. How to look at the photograph, everybody? We can't see the photograph. Go to `artbell.com`. What's new? And the first item there is David Blaine levitation photo. The second item is the beginning of the orb collection. People sending orb photographs, and the third is ghost in Indonesia. And the ghost in Indonesia. Oh my my my! It's going to be one of the top one percent ghost photographs we've ever received. I reject, as I said last night, about 99.9% of them, and send on to Keith the ones that I consider to be particularly interesting. Some just fairly interesting. This one, high interest. East of the Rockies, you're on the air.
 
 [01:55:51] Caller 27 (John):  
 Hi. Hi, Art.
@@ -2116,13 +2116,13 @@ Oh, they are. They are. And then on the evening, or towards sunset of the 14th, 
 Up to about what percent? Do you know?
 
 [02:16:25] Caller 33:  
-Okay, in your area, it's going to probably run around 20 percent.
+Okay, in your area, it's going to probably run around 20%.
 
 [02:16:29] Art Bell:  
 Uh-huh. Uh-huh.
 
 [02:16:30] Caller 33:  
-As you get up towards Canada, I think the northern limit. It's just over the border into Canada. Probably be down around, oh, say, for northern Montana and the Dakotas, 10 percent. Well, here in Oklahoma, it'll run about 30 percent.
+As you get up towards Canada, I think the northern limit. It's just over the border into Canada. Probably be down around, oh, say, for northern Montana and the Dakotas, 10%. Well, here in Oklahoma, it'll run about 30%.
 
 [02:16:46] Art Bell:  
 Well, that's a pretty good lineup of events on the way.
