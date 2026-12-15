@@ -2224,31 +2224,31 @@ Yes, we are.
 [02:43:24] Art Bell:  
 All right. I want to go to the phones this hour. If that's okay. Great. All right. Turn you over to the audience. I've hogged this long enough. So, hello there, first time caller line. You're on the air with Steve and Monica.
 
-[02:43:37] Caller 1:  
+[02:43:37] Caller 1 (Mars Revealer):  
 Yes, how you doing? It's me.
 
 [02:43:39] Art Bell:  
 Yeah, well, only you know that for sure. Definitely sounds like you.
 
-[02:43:43] Caller 1:  
+[02:43:43] Caller 1 (Mars Revealer):  
 First off, Art, I'd like to say it's a very big show, man. Great job. Keep rocking.
 
 [02:43:47] Art Bell:  
 Thank you.
 
-[02:43:48] Caller 1:  
+[02:43:48] Caller 1 (Mars Revealer):  
 And second off, hello Monica and hello other guy. I just basically caught on to you, but I really miss John Brandenburg, dude. I really wanted to talk to him. I gotta ask. I got a few questions in mind. If I can bring them up, I know Art, you promote anything can be said, right?
 
 [02:44:06] Art Bell:  
 Sure.
 
-[02:44:07] Caller 1:  
+[02:44:07] Caller 1 (Mars Revealer):  
 Well, all right. Well, I deal with Mars. I'm also an anomaly researcher, and you may have heard of me, Mars Revealer. I've been trying to get through your show for quite some time now, and I really like to touch about this issue with Mars and the situation with the face and what's going on with Mars. Oh, it's so dead. It's all rock. It's all this. I'm looking right now. I've been working on all night for the past week and a half for the final of my large size mama of the city Cydonia swath picture. I'm a little nervous, sorry, but and I'm looking at it right now, and I just see so much intelligence all over this swath. Not only this swath, the Cydonian face swath, the another picture near the Cydonia city swath that was released. I've also been working on the recent MOC two one forty two Cydonian reslap of the city. Well, the little segment they give since it's a closer up view, a little bit, right? And I've been working on global pics. I've been working on Viking pics.
 
 [02:45:10] Steve Corrick:  
 What are you seeing?
 
-[02:45:12] Caller 1:  
+[02:45:12] Caller 1 (Mars Revealer):  
 Excuse me?
 
 [02:45:13] Steve Corrick:  
@@ -2257,19 +2257,19 @@ What are you seeing?
 [02:45:13] Monica Rix Paxson:  
 What are you seeing?
 
-[02:45:14] Caller 1:  
+[02:45:14] Caller 1 (Mars Revealer):  
 What do I see in it? Geometrical designages. Let's put it this way: how it looks to me, and this is my opinion from what I see, as far kooky as it may seem. Now you know there's an asteroid belt out there, right?
 
 [02:45:28] Monica Rix Paxson:  
 Yes.
 
-[02:45:29] Caller 1:  
+[02:45:29] Caller 1 (Mars Revealer):  
 Now how these features look to me is like maybe someone dug in, blew the crap, I mean the hell, heck out of this place, and dug in, artistically carved everything there because like this face and the pyramids and everything that you see is all a part of the landscape, and if you look closely, all these patterns cover over these pyramids as well as the face itself, covering under the landscape, continuing in a pattern which changes with distance. You know what I mean, like a fish scale. You know how the scales of a fish.
 
 [02:46:00] Monica Rix Paxson:  
 Yeah.
 
-[02:46:00] Caller 1:  
+[02:46:00] Caller 1 (Mars Revealer):  
 You go. Let's say these scales of a fish had all artistical patterns on them, and when you move closer, you can see the how it changes and like it morphs literally with changes with distance with light. But all these things are even apparent already, even without enhancing them. Once you learn how to see it.
 
 [02:46:20] Art Bell:  
@@ -2779,7 +2779,7 @@ All right, thanks a lot.
 [03:15:00] Art Bell:  
 All right. Thank you. Bye bye. Bye bye. First time caller line. You're on the air with Steve and Monica. Not a lot of time here. Hello.
 
-[03:15:07] Caller 1:  
+[03:15:07] Caller 1 (Mars Revealer):  
 Yes. How you doing? This is me again. I forgot to answer her question before I got this connected.
 
 [03:15:12] Art Bell:  
