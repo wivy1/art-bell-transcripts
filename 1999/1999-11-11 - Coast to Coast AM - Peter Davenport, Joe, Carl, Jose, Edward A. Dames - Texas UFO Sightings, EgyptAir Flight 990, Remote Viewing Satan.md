@@ -488,7 +488,7 @@ Yes, sir. Good evening.
 Welcome to the program. Thank you very, very much for coming on. As a matter of fact, this is the first time I've ever had the pleasure of having a a captain of a big airline come on to report something like this. Can you you tell us a little bit about yourself, Captain? You flew, I guess, for the Air Force.
 
 [00:45:24] Captain Carl:  
-Sure. Yeah, I'm retired military. Flew fighters for 25 years and retired from the reserves in ' 96.
+Sure. Yeah, I'm retired military. Flew fighters for 25 years and retired from the reserves in '96.
 
 [00:45:32] Art Bell:  
 Uh huh. Says you were a Warthog pilot.
@@ -767,7 +767,7 @@ Absolutely sure,
 Jose. How about you? Reporting these things, have you ever seen anything like this before?
 
 [01:04:12] Jose:  
-I've flown in the military. I've been flying military since ' 79, and I've never seen anything like this. Even though I've done a lot of refueling, done a lot of different things in the military, but I can honestly say, but at this altitude, what I saw was nothing I've ever seen, and we basically saw some type of shape. But if we do have it, why are we flying it over Dallas?
+I've flown in the military. I've been flying military since '79, and I've never seen anything like this. Even though I've done a lot of refueling, done a lot of different things in the military, but I can honestly say, but at this altitude, what I saw was nothing I've ever seen, and we basically saw some type of shape. But if we do have it, why are we flying it over Dallas?
 
 [01:04:48] Art Bell:  
 Yeah, indeed, over Dallas. You said some sort of shape. Do you do you lean toward more more toward the possibility that this was one single object as opposed to three, Jose?

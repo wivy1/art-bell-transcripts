@@ -2502,13 +2502,13 @@ I just wanted to suggest a potential show topic.
 Okay.
 
 [02:24:03] Caller 33 (Joe):  
-Well, I have a couple of friends. I've actually three old friends who just recently got really heavily involved in this group. It's basically I don't know if you know what it is. It's an offshoot of what was the Human Potential Movement in the ' 70s. It was big
+Well, I have a couple of friends. I've actually three old friends who just recently got really heavily involved in this group. It's basically I don't know if you know what it is. It's an offshoot of what was the Human Potential Movement in the '70s. It was big
 
 [02:24:16] Art Bell:  
 In
 
 [02:24:17] Caller 33 (Joe):  
-The ' 70s, ' 80s. Mmm. Groups like I don't know if I should name anything.
+The '70s, '80s. Mmm. Groups like I don't know if I should name anything.
 
 [02:24:20] Art Bell:  
 Well. probably not. Probably not.
@@ -2766,7 +2766,7 @@ No, dear. That was a caller.
 Oh.
 
 [02:39:20] Art Bell:  
-And that that was a. It was October of ' 98.
+And that that was a. It was October of '98.
 
 [02:39:24] Caller 38 (Connie):  
 Oh, I'm happy. Almost gave me a heart failure because I want you to be there on New Year's Eve.
@@ -3042,7 +3042,7 @@ Oh, this is what I was going to explain. When I first turned the TV on, it was a
 Huh.
 
 [02:52:54] Caller 43:  
-So, by the way, that cow I also had in the courtroom back in ' 74 as a character witness. The United States government tried to accuse me of having to do with a robbery. It did. Yes.
+So, by the way, that cow I also had in the courtroom back in '74 as a character witness. The United States government tried to accuse me of having to do with a robbery. It did. Yes.
 
 [02:53:09] Art Bell:  
 And you had nothing to do with it.

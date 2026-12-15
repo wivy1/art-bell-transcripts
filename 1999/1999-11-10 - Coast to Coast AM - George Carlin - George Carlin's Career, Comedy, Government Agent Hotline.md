@@ -875,13 +875,13 @@ I do sort of just for my entertainment. It's a very selfish thing, but I I sort 
 Have you have you ever been in one?
 
 [00:55:29] George Carlin:  
-Yeah. Well, they're not very big. I was in two of those California ones-the one in the early ' 70s, and then the one that we had here. I don't know what-ten years ago, eight,
+Yeah. Well, they're not very big. I was in two of those California ones-the one in the early '70s, and then the one that we had here. I don't know what-ten years ago, eight,
 
 [00:55:38] Art Bell:  
 Something. Well, you're just over the hill in Las Vegas. Let me tell you, we had a pretty damn good one-seven point whatever it was-just a three weeks ago, whatever.
 
 [00:55:47] George Carlin:  
-No, we need a twenty-five. I think of it as an amusement park ride. All right, it's really-I mean, it's such a wonderful thing to realize you have absolutely no control, and to see the dresser move across the bedroom floor unassisted-it just, to me, it's very exciting thing. And and I'll tell you the truth-I never got scared in either quake I was in. I did go. I did cover my wife with my body. You know, kind of an instinctive thing. I rolled over in the bed and kind of covered her. I thought the ceiling might fall in or something. And our daughter, Wren, and Kelly ran in. Went and went. This was the one in the early ' 70s. She was she was about nine or ten. But but I honestly felt gee disappointed when it was over that it wasn't bigger. And I looked out and I you know there wasn't enough destruction. I really think there's great human drama in destruction and in nature unleashed. And and I don't get enough of it.
+No, we need a twenty-five. I think of it as an amusement park ride. All right, it's really-I mean, it's such a wonderful thing to realize you have absolutely no control, and to see the dresser move across the bedroom floor unassisted-it just, to me, it's very exciting thing. And and I'll tell you the truth-I never got scared in either quake I was in. I did go. I did cover my wife with my body. You know, kind of an instinctive thing. I rolled over in the bed and kind of covered her. I thought the ceiling might fall in or something. And our daughter, Wren, and Kelly ran in. Went and went. This was the one in the early '70s. She was she was about nine or ten. But but I honestly felt gee disappointed when it was over that it wasn't bigger. And I looked out and I you know there wasn't enough destruction. I really think there's great human drama in destruction and in nature unleashed. And and I don't get enough of it.
 
 [00:56:42] Art Bell:  
 George, a 25 would turn entire continents over.
@@ -1541,13 +1541,13 @@ I have not since 1977, when I began with them 12 shows ago. They have never said
 Right.
 
 [01:41:24] George Carlin:  
-But I had an album career in the ' 70s where I had six albums, and four of them went gold. You referred to one of them, the Class Clown album, had the seven words you can never say on TV. Right. The next album after that, Occupation Fool, had a had a sequel called Filthy Words, and that's the one that went to the Supreme Court. I'm the only comedian who ever had one of his routines as the subject of a Supreme Court case. And in 1978, they decided five to four that those seven words I said were indecent. It wasn't an obscenity case, but it was called. They created a whole new category of filth just for me, and I was trying to. I am perversely proud of that. I'm a footnote in American legal history, but I then, when my album career kind of, you know, you can't be the hot new guy in town forever.
+But I had an album career in the '70s where I had six albums, and four of them went gold. You referred to one of them, the Class Clown album, had the seven words you can never say on TV. Right. The next album after that, Occupation Fool, had a had a sequel called Filthy Words, and that's the one that went to the Supreme Court. I'm the only comedian who ever had one of his routines as the subject of a Supreme Court case. And in 1978, they decided five to four that those seven words I said were indecent. It wasn't an obscenity case, but it was called. They created a whole new category of filth just for me, and I was trying to. I am perversely proud of that. I'm a footnote in American legal history, but I then, when my album career kind of, you know, you can't be the hot new guy in town forever.
 
 [01:42:16] Art Bell:  
 That's
 
 [01:42:16] George Carlin:  
-Right. So that that kind of faded in ' 76, ' 77, and along came HBO, and I had another medium, such as albums are, where I was uninterrupted by commercials, and I was uncensored by someone looking over my shoulder. On an album, you put out whatever you want, and on an HBO show, I do whatever I want, and that took my career, which was in the middle of a crossroads, and really pushed it to a high status. And I've done those shows. I average one every. I'm sorry, I've done 11. I keep thinking about the next one, but I've done 11 of them. And in 22 years now, I've done 11, and that's every two years.
+Right. So that that kind of faded in '76, '77, and along came HBO, and I had another medium, such as albums are, where I was uninterrupted by commercials, and I was uncensored by someone looking over my shoulder. On an album, you put out whatever you want, and on an HBO show, I do whatever I want, and that took my career, which was in the middle of a crossroads, and really pushed it to a high status. And I've done those shows. I average one every. I'm sorry, I've done 11. I keep thinking about the next one, but I've done 11 of them. And in 22 years now, I've done 11, and that's every two years.
 
 [01:42:54] Art Bell:  
 How did you feel about the cross from doing albums to television? That's
