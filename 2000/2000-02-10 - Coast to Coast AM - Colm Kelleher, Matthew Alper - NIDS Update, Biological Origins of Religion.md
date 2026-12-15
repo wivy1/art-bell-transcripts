@@ -1984,31 +1984,31 @@ Mm-hmm.
 [02:31:22] Art Bell:  
 I agree. So, if that should occur, then where is the order in death? Mr. Kelleher, a wild card line. You're on the air with Matthew Alper. Hello.
 
-[02:31:34] Caller 6 (Colm):  
+[02:31:34] Caller 6 (Colm Kelleher):  
 Yes. Hello. Am I on?
 
 [02:31:35] Art Bell:  
 Oh yes.
 
-[02:31:35] Caller 6 (Colm):  
+[02:31:35] Caller 6 (Colm Kelleher):  
 Okay. Yeah, I've got a couple of observations. Curious though that when we're speaking about theists here, that we're looking at them as presumptive and as imposing assumptions upon the universe. But the reality is that everybody does that. And your guest this evening also has a metaphysical naturalism that he's presuming and casting upon all of the evidences, and casting upon all of his research, and casting upon all of the conversations that are going on right now. He has no way to prove his metaphysical positions and distinctives. He might talk about the inferential method. He might talk about the empirical method. But the fact is that even if you look at the empirical method itself, the empir the empirical method itself is not able to to prove itself because it's a metaphysical construct. The fact is we all approach life, we approach relationships, we approach our research and our studies, presupposing things about the universe. And I would argue that the reality of God is rational knowledge, and that all human beings possess that rational knowledge. Now the problem comes when we think about human sin and the biblical view of this is that human beings, in their ambition and in their autonomy in paradise, sought to arrest something from the Creator that wasn't theirs. They sought knowledge outside of the Creator and began to transpose that onto their own beings. When they did that, they began to think outside of the laws and outside of the ethics that God had given them. And so, what has happened now is that we have an arrogant, and sinful, and repressive nature. We don't want to fess up to the fact that we're sinners. We don't. We we live this doctrine of autonomy. We cast contempt upon the Creator and upon God, when deep down in our heart we know He exists. But in our bitterness and in our anguish of heart, and in our anger over death and our anger over broken relationships, we tend to squash Him and to put Him under our feet because we don't want to look at Him. And another thing too is it's really interesting. I mean, we're so finite and so small, just particles in the grand scheme of things, and to impose a naturalistic metaphysic upon the entire universe when we can't even see behind us when we're walking, when we lay down at night and we fall asleep and we're unconscious, and we have to lock our doors. We're so limited, and we have to understand those limitations.
 
 [02:34:32] Art Bell:  
 I think, though, Matthew is arguing there is not a grand scheme of things,
 
-[02:34:38] Caller 6 (Colm):  
+[02:34:38] Caller 6 (Colm Kelleher):  
 Except for his naturalistic metaphysic, which makes sense of everything.
 
 [02:34:44] Matthew Alper:  
 Right,
 
-[02:34:45] Caller 6 (Colm):  
+[02:34:45] Caller 6 (Colm Kelleher):  
 It is ultimate to him, and he is casting that naturalistic metaphysic on all things. He's making sense of the universe, of man, of our assumptions, of all human beings, of the doctrine of man.
 
 [02:34:57] Matthew Alper:  
 Let
 
-[02:34:57] Caller 6 (Colm):  
+[02:34:57] Caller 6 (Colm Kelleher):  
 Me tell you, it's everything according to that naturalistic metaphysic. Let
 
 [02:35:00] Matthew Alper:  
@@ -2020,49 +2020,49 @@ And it's the same great unseen power that got us through Y2K. So when you throw 
 [02:36:10] Matthew Alper:  
 That's right.
 
-[02:36:11] Caller 6 (Colm):  
+[02:36:11] Caller 6 (Colm Kelleher):  
 Well, the fact of the matter is that personality does not flow from impersonality, and creative ability does not flow from uncreative ability. That the fact that we can plumb the depths of what exists is a direct byproduct of the fact that we've been made very intelligent creatures by an intelligent creator. It almost seems to fly in the face of what you're saying, and the fact is, every human being has a presupposition about the universe. we all presuppose it, and you do that as well. And I can make sense for every one of your arguments. That there, oh, we can talk about science, or we can talk about technology, we can talk about the development of whatever, of electricity, and this and that and the other thing. Fact is that we can do these things because we are creative. We can do these things because we have a personality. We have intelligence because we've been given personality by the person who is God. We've been given intelligence by intelligent creator, and we can do these things because He blesses us with the ability to pursue, to advance.
 
 [02:37:21] Matthew Alper:  
 Again, that's your paradigm, and you're very articulate in expressing it. It's just that I don't know if you're expressing anything.
 
-[02:37:27] Caller 6 (Colm):  
+[02:37:27] Caller 6 (Colm Kelleher):  
 Yeah, well, I am.
 
 [02:37:28] Art Bell:  
 What I'm saying is that why is it not possible, Colm, that all of the things that you just named we are able to do because we have evolved from the original muck and now have the creative brains that that that you're articulating so well?
 
-[02:37:47] Caller 6 (Colm):  
+[02:37:47] Caller 6 (Colm Kelleher):  
 Well, you know, then I would argue then that if evolution is true, if biological evolution is true,
 
 [02:37:53] Unknown Speaker 2:  
 Yes,
 
-[02:37:54] Caller 6 (Colm):  
+[02:37:54] Caller 6 (Colm Kelleher):  
 Then epistemological evolution is also true. That is, that our knowledge is constantly changing. Now, if that is the case, we have no metaphysical basis for making any value judgments on anything because our intellectual content is constantly morphing. How can we possibly make sense of anything? A hundred years down the road, this whole conversation is irrelevant. Truth is laid waste in the whole process of things. It doesn't make any. Give this
 
 [02:38:23] Matthew Alper:  
 Man a pulpit. He's good at saying it, but I don't know what he's saying.
 
-[02:38:26] Caller 6 (Colm):  
+[02:38:26] Caller 6 (Colm Kelleher):  
 Well, the fact is, it's very simple. If the doctrine of evolution is true, and it impacts my intelligence, it impacts ethics, and it impacts reason.
 
 [02:38:38] Matthew Alper:  
 And
 
-[02:38:38] Caller 6 (Colm):  
+[02:38:38] Caller 6 (Colm Kelleher):  
 The fact is that the stuff that we're discussing in this very moment is going to be irrelevant and outdated and relative to this particular time. Only for an outdated species. Only
 
 [02:38:50] Matthew Alper:  
 For an outdated species. Otherwise, our chances are our wiring will still pretty much be the same, and our sense of ethics will be the same as it always has.
 
-[02:39:00] Caller 6 (Colm):  
+[02:39:00] Caller 6 (Colm Kelleher):  
 Well, well. You don't have a metaphysical basis for ethics. How do you make sense of ethics
 
 [02:39:05] Matthew Alper:  
 Biologically?
 
-[02:39:05] Caller 6 (Colm):  
+[02:39:05] Caller 6 (Colm Kelleher):  
 How does how does an ethic of value like don't kill your neighbor and don't steal from your neighbor and don't commit adultery with your neighbor's wife? How do you ground that in chemical surges and firing synapses? That doesn't make any sense whatsoever. Well, it hasn't
 
 [02:39:23] Matthew Alper:  
@@ -2071,13 +2071,13 @@ Made sense yet to you because you have not read the guilt and morality function 
 [02:39:46] Art Bell:  
 In a very elegant way, you just really said asked him the same question I did earlier. Then why would we not have a Mad Max world?
 
-[02:39:54] Caller 6 (Colm):  
+[02:39:54] Caller 6 (Colm Kelleher):  
 Indeed.
 
 [02:39:55] Art Bell:  
 Yeah, and he's
 
-[02:39:56] Caller 6 (Colm):  
+[02:39:56] Caller 6 (Colm Kelleher):  
 Making so many assumptions.
 
 [02:39:57] Art Bell:  
@@ -2092,37 +2092,37 @@ For one of the most primal of all reasons, callers, survival.
 [02:40:56] Matthew Alper:  
 That's right,
 
-[02:40:57] Caller 6 (Colm):  
+[02:40:57] Caller 6 (Colm Kelleher):  
 Survival. Why? Why is is survival a tangible concept?
 
 [02:41:03] Art Bell:  
 Oh yes,
 
-[02:41:04] Caller 6 (Colm):  
+[02:41:04] Caller 6 (Colm Kelleher):  
 It is a tangible. It's
 
 [02:41:06] Matthew Alper:  
 Tangible insofar as the existence of organic matter.
 
-[02:41:10] Caller 6 (Colm):  
+[02:41:10] Caller 6 (Colm Kelleher):  
 Are ethics material or immaterial? Material, incorporeal or corporeal? Right,
 
 [02:41:15] Matthew Alper:  
 I got it. Material, corporeal.
 
-[02:41:17] Caller 6 (Colm):  
+[02:41:17] Caller 6 (Colm Kelleher):  
 Ethics are material. If ethics are material.
 
 [02:41:21] Matthew Alper:  
 Yeah.
 
-[02:41:21] Caller 6 (Colm):  
+[02:41:21] Caller 6 (Colm Kelleher):  
 And they are just chemicals flowing.
 
 [02:41:24] Matthew Alper:  
 That's right.
 
-[02:41:24] Caller 6 (Colm):  
+[02:41:24] Caller 6 (Colm Kelleher):  
 Then everything is indeed relative, and that means that your concepts are relative as well, and they're confined to you, and they don't have any ultimate meaning for the rest of us.
 
 [02:41:35] Art Bell:  
