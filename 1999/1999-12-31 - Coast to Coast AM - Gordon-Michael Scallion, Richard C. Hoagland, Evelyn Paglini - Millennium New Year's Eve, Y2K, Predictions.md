@@ -667,7 +667,7 @@ The shift? Well, the the window that I that I published in ninety one and wrote 
 Sure.
 
 [01:27:56] Gordon-Michael Scallion:  
-The clues that I had was that between ' 98 and 2002, it's a four-year time period. It would be a high-stress area where we would see major weather changes. I mean, it would just be off the top of the chart. ' 98 was record breaker. ' 99 beat
+The clues that I had was that between '98 and 2002, it's a four-year time period. It would be a high-stress area where we would see major weather changes. I mean, it would just be off the top of the chart. '98 was record breaker. '99 beat
 
 [01:28:16] Art Bell:  
 That. Oh yeah, we've got that now.
@@ -694,7 +694,7 @@ Yeah.
 So, oh, by the way, Gordon, I I meant to mention, it it went largely unnoticed. Well, no, it didn't. It was in the news. There was a seven point oh earthquake, very very close to me, Gordon. It shook the you know what out of us here. I mean, it really scared us. That that was a big earthquake here in Provo, Nevada. It was out just out a little bit in the desert, and it it scared me, but good.
 
 [01:29:59] Gordon-Michael Scallion:  
-Yeah, I. What one of the things I had said for for ' 99 was that we would have to see a quake greater than seven in South America. Now there was a quake in Central America, Mexico, and then very shortly thereafter that quake hit you. But I haven't. I I'm seeing more weather related changes than I'm seeing and and volcanic changes. Like I think I think next year is going to be the year of volcano.
+Yeah, I. What one of the things I had said for for '99 was that we would have to see a quake greater than seven in South America. Now there was a quake in Central America, Mexico, and then very shortly thereafter that quake hit you. But I haven't. I I'm seeing more weather related changes than I'm seeing and and volcanic changes. Like I think I think next year is going to be the year of volcano.
 
 [01:30:30] Art Bell:  
 Oh.
@@ -1350,7 +1350,7 @@ In the realm of possibility. We're having a terrible drought here, two years in 
 I know the the the world's weather, sir. Without question, is in the middle of a change. I don't think anybody's arguing about that one anymore. Yeah.
 
 [02:45:22] Caller 4:  
-All right. Well, listen. Wonderful. I just wanted to tell you, I don't know many other people here in Israel that listen to you, but I was in the states in ' 97, driving around on a great tour I took with my daughter, and listened to you at night while we were driving great distances. You changed our lives here. You had Philip Corso on then. That's right. And light bulbs went off all over the place in my head as I heard him explaining transistors and optical fibers and mylar and all this. Of a sudden, all all of it made so much sense. All of a sudden,
+All right. Well, listen. Wonderful. I just wanted to tell you, I don't know many other people here in Israel that listen to you, but I was in the states in '97, driving around on a great tour I took with my daughter, and listened to you at night while we were driving great distances. You changed our lives here. You had Philip Corso on then. That's right. And light bulbs went off all over the place in my head as I heard him explaining transistors and optical fibers and mylar and all this. Of a sudden, all all of it made so much sense. All of a sudden,
 
 [02:45:52] Art Bell:  
 He was. The world hasn't been the same since I listened to that show in July. He was an amazing man. There's no question about it. An amazing man. And I love it. Thank you. It was a real honor to have. I had more hours of interview of Colonel Corso than anybody in the American media or the media anywhere, for that matter. Thank you so much, sir. I just want to let you know the world keeps turning and the sun will come up soon. Soon where you are too. Good night and and and good luck to you in Israel. Yeah, this is a really good night, by the way, for the international line. So I guess I had to plug that, huh? If you would like to reach us from any exotic spot in the world and give us your report. The way you do it is get hold of the AT and T operator and then have her call eight hundred eight nine three zero nine zero three. Now I realize that Canadians can call that line, but if Canadians would sort of leave that alone and come in on one of the other lines tonight, we'll try and see what parts of the world we're able to hear from. Now Israel is a pretty good start. So if you're out there in the middle of wherever, South Africa, Asia, up late listening to the program, get hold of the AT and T operator and give us a call eight hundred eight nine three zero nine zero three. Wester the Rockies, you're on the air. Hi.
@@ -1781,7 +1781,7 @@ Inquired about gasoline, about dollar twenty a gallon. About a dollar twenty a g
 Bigger the engine, the more you pay.
 
 [03:13:28] Caller 8 (David):  
-That's right. Well, I don't know how well, I wouldn't enjoy that either. I have an ' 81 Camaro Z28.
+That's right. Well, I don't know how well, I wouldn't enjoy that either. I have an '81 Camaro Z28.
 
 [03:13:34] Art Bell:  
 You do.
@@ -1796,10 +1796,10 @@ Has a Camaro. I've got I've got a Firebird Trans Am Firebird.
 Ah, what year?
 
 [03:13:42] Art Bell:  
-Ah, ' 98. ' 98. Yeah,
+Ah, '98. '98. Yeah,
 
 [03:13:44] Caller 8 (David):  
-Mine's an ' 81.
+Mine's an '81.
 
 [03:13:45] Art Bell:  
 The mid midnight blue or black, almost blue black color. It's really yeah.
@@ -4692,7 +4692,7 @@ You
 Do. And on average, it might even be colder. But I have seen it just about well between now and about the middle of February, it can get down to fifty below in Anchorage. I've
 
 [05:19:03] Caller 44 (Bill):  
-Seen that. Well, it hasn't the last fifteen twenty years. I've lived in Anchorage since ' 67. February is the coldest. It's I can remember back in all the early ' 80s. It got down to twenty-five below in Anchorage. I remember fifty-four degrees below. Now I was outside of Anchorage, but why? Yes, not not that far out. Just on the. You were at Eagle at Eagle River or down in Gerwood, yes, you get. Yeah, well, that's not that's not very far out of town. No. All right. Well, listen. Do you have a prediction for us? I predict that your listening audience will double within the next year. Listening, that's that would be really something. I'm not sure there's that
+Seen that. Well, it hasn't the last fifteen twenty years. I've lived in Anchorage since '67. February is the coldest. It's I can remember back in all the early '80s. It got down to twenty-five below in Anchorage. I remember fifty-four degrees below. Now I was outside of Anchorage, but why? Yes, not not that far out. Just on the. You were at Eagle at Eagle River or down in Gerwood, yes, you get. Yeah, well, that's not that's not very far out of town. No. All right. Well, listen. Do you have a prediction for us? I predict that your listening audience will double within the next year. Listening, that's that would be really something. I'm not sure there's that
 
 [05:19:47] Art Bell:  
 Many people
