@@ -449,7 +449,7 @@ Well, see, for me, it was quite indelible. I mean, I was nine years old. I remem
 Well, it sounds like a DreamWorks project.
 
 [00:35:53] Arnold Leibovit:  
-Well, it very well very well might be, but you know, it certainly has everything. It has magic and effects, and he teaches the lessons using mythological creatures and all sorts of wonderful things. And it really that movie really needs and deserves an updating. And I'm hoping that I can get that one moving along as well. So we all, you know, we just keep moving along. We keep coming up with things, and I think for me, you know, people say, you know, what are you doing? Are you going to make other films of this and that? And and my answer is always, and I kind of say what George Pal used to say, which is he always looked for something different. And Pal would say, and I say now too that if when people say it's impossible, I'm already interested.
+Well, it very well very well might be, but you know, it certainly has everything. It has magic and effects, and he teaches the lessons using mythological creatures and all sorts of wonderful things. And it really that movie really needs and deserves an updating. And I'm hoping that I can get that one moving along as well. So we all, you know, we just keep moving along. We keep coming up with things, and I think for me, you know, people say, you know, what are you doing? Are you going to make other films of this and that? And my answer is always, and I kind of say what George Pal used to say, which is he always looked for something different. And Pal would say, and I say now too that if when people say it's impossible, I'm already interested.
 
 [00:36:45] Art Bell:  
 You go. You've got to have that's just vision, you know, a lot of vision, and you've got to have that in your business. To imagine this project though has been going since the ’80s. Since the
@@ -482,7 +482,7 @@ It's out two weeks.
 Two weeks.
 
 [00:37:39] Arnold Leibovit:  
-We're still doing pretty good, and hopefully we'll stick in there, and people will continue to come to see it. I think they'll enjoy it. I get great comments from people. It's exciting. It's a visual wonder, really, to see the the special effects and and also the star. I think another thing is Guy Pearce. Guy Pearce is really a thinking man's hero. He's different than than Rod Taylor was, who was a real manly man, man's hero. And I think the thing about Guy is, and Guy is a wonderful actor. He can do anything. He's done a lot of great pictures. But the the whole intent of it is he's sort of a thinking man's hero, and I think he's very appropriate for this character. You could have easily gone with, say, a big star like a Mel Gibson or or something like that or Schwarzenegger, but here you have a very astute thinking approach to the movie.
+We're still doing pretty good, and hopefully we'll stick in there, and people will continue to come to see it. I think they'll enjoy it. I get great comments from people. It's exciting. It's a visual wonder, really, to see the special effects and also the star. I think another thing is Guy Pearce. Guy Pearce is really a thinking man's hero. He's different than than Rod Taylor was, who was a real manly man, man's hero. And I think the thing about Guy is, and Guy is a wonderful actor. He can do anything. He's done a lot of great pictures. But the whole intent of it is he's sort of a thinking man's hero, and I think he's very appropriate for this character. You could have easily gone with, say, a big star like a Mel Gibson or or something like that or Schwarzenegger, but here you have a very astute thinking approach to the movie.
 
 [00:38:41] Art Bell:  
 Would you think he'd be available either for the next installment of the movie or for a television series if something like that occurred? You think he'd be interested?
@@ -494,7 +494,7 @@ He might be, but you never know till you.
 It's an obvious question.
 
 [00:38:55] Arnold Leibovit:  
-Yeah, he might be. He might even there might be some contractual things, but I'm not aware of those specifically, but he might, he might very well be. I, I think that a lot of the performers in the picture, they're not big stars. I think that was smart. One of the things, again, going back to Pal, because this is something I always did, advised on the picture. I always advised them on all these things about Pal and the elements and and all that, all that input was given. And one of the things that he did was he usually made his pictures without big names. He made them into big names, but he didn't use big names because when you do a film about the future, you don't want the audience to be thinking, oh, that's Mel Gibson of the present.
+Yeah, he might be. He might even there might be some contractual things, but I'm not aware of those specifically, but he might, he might very well be. I, I think that a lot of the performers in the picture, they're not big stars. I think that was smart. One of the things, again, going back to Pal, because this is something I always did, advised on the picture. I always advised them on all these things about Pal and the elements and all that, all that input was given. And one of the things that he did was he usually made his pictures without big names. He made them into big names, but he didn't use big names because when you do a film about the future, you don't want the audience to be thinking, oh, that's Mel Gibson of the present.
 
 [00:39:35] Arnold Leibovit:  
 Right.
@@ -536,7 +536,7 @@ She speaks with a thick... She has a beautiful, beautiful accent.
 She does.
 
 [00:40:17] Arnold Leibovit:  
-Yeah, and she's English. She's kind of English Irish, but she's she's you know just beautiful and she's very charming. She has a very a real innocence about her that fits the part perfectly. the little boy Omero, plays the the her brother, and I think he does a a superb job. We also have Jeremy Irons in it, who is the who is so sublime and so brilliant, really, and and and a number of other actors. Sienna Guillory, for instance, who is his who is Emma, who is beautiful, beautiful lady. She's English also. And Philip Bosco played a part in it, and we had Phyllida Law, who played Mrs. Watchit, who was excellent. So the the casting it was very classy. My feeling is the movie is very classy.
+Yeah, and she's English. She's kind of English Irish, but she's she's you know just beautiful and she's very charming. She has a very a real innocence about her that fits the part perfectly. the little boy Omero, plays the the her brother, and I think he does a superb job. We also have Jeremy Irons in it, who is the who is so sublime and so brilliant, really, and a number of other actors. Sienna Guillory, for instance, who is his who is Emma, who is beautiful, beautiful lady. She's English also. And Philip Bosco played a part in it, and we had Phyllida Law, who played Mrs. Watchit, who was excellent. So the casting it was very classy. My feeling is the movie is very classy.
 
 [00:41:10] Art Bell:  
 The whole thing is classy, and and sorry you, Arnold, we're out of time.
@@ -611,7 +611,7 @@ And you know what was strange? In 1966, think how long ago this was. In the jour
 Oh yes, indeed. Sure.
 
 [00:49:54] Paul Pearsall:  
-It's not one of these far-out things, and it's one of the problems in me doing the research in this area is that wherever there's gold, there's counterfeiters, and some of these weird stories and weird things start to dominate when the real science is is strange enough and hard hard enough to accept. Because in 1966, at UCLA, scientists able to transfer memories from one organism to another by transferring the RNA. What they did is typical kind of boring science, I guess. But they took 400 little tiny worms, divided them into two groups. One they conditioned to respond to light and and then move toward food.
+It's not one of these far-out things, and it's one of the problems in me doing the research in this area is that wherever there's gold, there's counterfeiters, and some of these weird stories and weird things start to dominate when the real science is is strange enough and hard hard enough to accept. Because in 1966, at UCLA, scientists able to transfer memories from one organism to another by transferring the RNA. What they did is typical kind of boring science, I guess. But they took 400 little tiny worms, divided them into two groups. One they conditioned to respond to light and then move toward food.
 
 [00:50:33] Art Bell:  
 Right.
@@ -635,7 +635,7 @@ This data has accumulated and accumulated, and this evening we'll talk about cer
 Really,
 
 [00:51:03] Paul Pearsall:  
-And I and I wrote these down because I said I got to share these first with you guys because these stories come constantly, even when you apply our good scientific standard to to dismiss these and and be skeptical. But I hope tonight, as your listeners tune into this topic, they will realize that skepticism is everything,
+And I and I wrote these down because I said I got to share these first with you guys because these stories come constantly, even when you apply our good scientific standard to dismiss these and be skeptical. But I hope tonight, as your listeners tune into this topic, they will realize that skepticism is everything,
 
 [00:51:23] Art Bell:  
 Doctor. How many surgeons who do transplant work do you think would laugh and walk away at the concept versus those who would, because of their own experience, let's put it that way, not not laugh and not walk away.
@@ -722,7 +722,7 @@ Right.
 It is immensely powerful. So, and then we also talked already a little about cellular memory. Now, you take those millions of cells. We know the heart has 40,000 neurons in it. Years ago, they formed a field called neural cardiology, endocardiology, knowing that the heart has hormones in it. It has substances we used to think were only in the brain, but we now find them in the heart. A substance, a substance called atrial natriuretic factor. It's a factor we call the balance hormone. It keeps the body in balance. That's in the heart. It looks to us in our research that the heart reacts to signals in our environment faster. And yes, I said faster than the brain. So if we're going to put that heart in somebody else's chest, it is awfully naive to think that that powerful organ isn't really doing something more than we thought it did.
 
 [00:56:56] Art Bell:  
-Well, but you know, if you if you prove that, doctor, then you raise ethical questions for heart transplant surgeons that have never been raised before. I mean, it's tough enough as it is right now, and I I wonder if you've been told that by by some of them because it's obvious to me. If you if you prove what you're telling us tonight, and I have a feeling you will to this audience, then then they've got ethical problems that go beyond the ones they've got already.
+Well, but you know, if you if you prove that, doctor, then you raise ethical questions for heart transplant surgeons that have never been raised before. I mean, it's tough enough as it is right now, and I wonder if you've been told that by some of them because it's obvious to me. If you if you prove what you're telling us tonight, and I have a feeling you will to this audience, then then they've got ethical problems that go beyond the ones they've got already.
 
 [00:57:27] Paul Pearsall:  
 Well, you know, the good news for me as a scientist, Art, is that actually just the opposite. We'll talk a little later. I'm a transplant recipient, not of a heart, but a bone marrow transplant, because I almost died of cancer, as you described earlier. And the good news here is because transplant is such a sacred process that when we interview these donor families and recipient families, as we'll discuss this evening, this is a source of relief, not fear or ethical dilemma, because we are we to say that by taking that sacred gift, it's nothing but a piece of tissue. It is not. It is a sacred gift, and the research we'll present tonight actually documents how important that is and how gracious a gift that is, rather than alarming people away from it.
@@ -952,7 +952,7 @@ That's what I just did,
 And I hope tonight that people will open their hearts to this because the brain's going to say, " I don't want to hear this. I'm in charge."
 
 [01:15:30] Art Bell:  
-Okay, let's tell some stories. I I know that you've published in the Journal of Integrative Medicine and the Journal of Near-Death Studies, and you told some stories in there. So you know, most of my listeners will not have heard these stories. Let loose. Tell me a couple.
+Okay, let's tell some stories. I know that you've published in the Journal of Integrative Medicine and the Journal of Near-Death Studies, and you told some stories in there. So you know, most of my listeners will not have heard these stories. Let loose. Tell me a couple.
 
 [01:15:48] Paul Pearsall:  
 Well, you know, it's my job, as I said, when we collect these stories, and I have some rules as we have done them. I'm interested in collecting the stories from the people who do not want to tell them.
