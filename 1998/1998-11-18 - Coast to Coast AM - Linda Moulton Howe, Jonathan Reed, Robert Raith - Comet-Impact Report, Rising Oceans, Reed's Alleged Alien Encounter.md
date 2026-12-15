@@ -2821,7 +2821,7 @@ Expected to be ready for rush hour. That's King County Road Department spokesman
 This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [03:39:27] Art Bell:  
-The information you're hearing tonight, or any night for that matter, is presented for your consideration, and I understand that many of you feel violently one way or the other about it. That's understandable. It's very controversial material, but this is the place where you can hear it. I don't know where else you can. I'm Art Bell, and it's called Coast to Coast AM. Glad to have you along.  In a moment, my guests will be right back.
+The information you're hearing tonight, or any night for that matter, is presented for your consideration, and I understand that many of you feel violently one way or the other about it. That's understandable. It's very controversial material, but this is the place where you can hear it. I don't know where else you can. I'm Art Bell, and it's called Coast to Coast AM. Glad to have you along. In a moment, my guests will be right back.
 
 [03:40:16] Unknown Speaker 5:  
 What could be more cutting edge than Art's unique guests or his phenomenal website? The answer, you. Now you, the listener, can help decide the content of the Art Bell After Dark newsletter. Send in your stories, photos, artwork, strange experiences, even news clippings. The best submissions will be published in the After Dark newsletter. You'll continue to get photos from Art's website and Art's articles, as well as stories and pictures you send in. You won't want to miss a single issue. To subscribe, call 1-800-917-4278, or send $39.95, foreign a little more, to P.O. Box 3130, Central Point, Oregon 97502. Send your submissions to the same address. Articles must be typed. Do not send originals of photo or art as submissions become property of CBC. Subscribe now. Call 1-800-917-4278. 1-800-917-4278.
@@ -3076,7 +3076,7 @@ Okay, I understand that. And you said when you first encountered the creature, i
 Your words were, "It was a look that could kill." Or what did you say, Doctor?
 
 [03:50:38] Jonathan Reed:  
-It was angry. It was an angry look.  That's the best way I can explain it. It was a look of anger, of like hate. I don't know if it was pointed or directed at me directly, or if it was the circumstances of what the dog was doing. Again, it happened in you know a matter of seconds. Later on, when the freezer was opened, there was a look of almost pain, almost like it was in pain and saying- it, I don't know. Just it was in pain.
+It was angry. It was an angry look. That's the best way I can explain it. It was a look of anger, of like hate. I don't know if it was pointed or directed at me directly, or if it was the circumstances of what the dog was doing. Again, it happened in you know a matter of seconds. Later on, when the freezer was opened, there was a look of almost pain, almost like it was in pain and saying- it, I don't know. Just it was in pain.
 
 [03:51:21] Caller 29 (Dave):  
 Did you have the feeling that it was trying to get you to help it or anything?

@@ -1604,4 +1604,4 @@ We'll do it again sometime. Take care, Doctor. Good night.
 Nice talking to you, Art.
 
 [02:53:57] Art Bell:  
-Good night. Dr. Paul A. LaViolette was my guest, and that should give you some food for thought.  And the first two hours tomorrow night, followed by David Icke, or is it Icky? We'll find out tomorrow night. Good night!
+Good night. Dr. Paul A. LaViolette was my guest, and that should give you some food for thought. And the first two hours tomorrow night, followed by David Icke, or is it Icky? We'll find out tomorrow night. Good night!
