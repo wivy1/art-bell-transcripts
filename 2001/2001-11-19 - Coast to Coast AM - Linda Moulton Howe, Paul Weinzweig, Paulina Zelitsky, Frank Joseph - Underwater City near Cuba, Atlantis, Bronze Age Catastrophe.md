@@ -710,10 +710,16 @@ The Trojans were a people who built their city around 3000 BC, and they chose th
 Well. This is very similar to what Plato talks about.
 
 [01:02:23] Frank Joseph:  
-And Pleione was the sea goddess who produced what is known as the Pleiades. And Pleiade means daughter of Atlas, which is Atlantis. That's what Atlantis means. Pleiades means daughter of Atlas.
+And Pleione was the sea goddess who produced what is known as the Pleiades. And Pleiade means daughter of Atlas, which is Atlantis. That's what Atlantis means.
 
-[01:02:42] Linda Moulton Howe:  
-Pleiades means daughter of Atlas. Wow.
+[01:02:39] Linda Moulton Howe:  
+Pleiades means daughter of Atlas?
+
+[01:02:42] Frank Joseph:  
+Pleiades means daughter of Atlas.
+
+[01:02:45] Linda Moulton Howe:  
+Wow.
 
 [01:02:47] Frank Joseph:  
 Is a poetic way of saying that this is on Atlantis.
