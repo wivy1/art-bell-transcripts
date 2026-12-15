@@ -1420,20 +1420,11 @@ As we say, from what I saw, it was purely physical. But this thing was definitel
 [02:13:30] Unknown Speaker 7:  
 On set. Right, right. They and that. I was to say
 
-[02:13:33] Unknown Speaker 9:  
-Anyone
-
-[02:13:34] Caller 12 (AR):  
-That
-
-[02:13:34] Unknown Speaker 10:  
-Goes
-
 [02:13:34] Unknown Speaker 7:  
 In it. Right.
 
 [02:13:37] Caller 12 (AR):  
-Anyone that goes into the woods knows you won't find a complete body. You'll find bones or transfers. Sure. You're not going to find a complete skeleton of anything.
+Anyone that goes into the woods knows you won't find a complete body. You'll find bones or scraps of fur. Sure. You're not going to find a complete skeleton of anything.
 
 [02:13:46] Art Bell:  
 All right.
