@@ -1957,11 +1957,8 @@ They are indeed.
 [02:50:14] M. R. Franks:  
 I updated the manuscript. I copyrighted it many years ago as an unpublished manuscript. I updated it, sent it off to a major occult publisher up in Minnesota, who expressed immediate interest in it. But then they wanted me to rewrite it entirely to their liking, and I was unwilling to make the changes they wanted. I found a great publisher, iUniverse. They're wonderful to work with. They published it. It's brand new. This is the first interview I've done on the book. You got the first copy of the book that came off the presses, Art.
 
-[02:50:52] Art Bell:  
-And this is the
-
-[02:50:53] M. R. Franks:  
-First interview I've done.
+[02:50:52] M. R. Franks:  
+And this is the first interview I've done.
 
 [02:50:54] Art Bell:  
 And I appreciate the fact that you have done it with me, Professor. Thank you and good night.
