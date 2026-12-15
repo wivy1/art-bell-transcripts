@@ -908,11 +908,8 @@ It doesn't fit. No, no, no,
 [01:40:17] Bill Sweet:  
 No.
 
-[01:40:17] Art Bell:  
-I
-
 [01:40:18] Bill Sweet:  
-Don't have the answer for you, Art. The thing is, it's still a mystery because we're trying to figure out how that could happen. There are a lot of people who work for Spindrift that were stranded out there and in Salem, Oregon, because I was still back here in Illinois, and
+I don't have the answer for you, Art. The thing is, it's still a mystery because we're trying to figure out how that could happen. There are a lot of people who work for Spindrift that were stranded out there and in Salem, Oregon, because I was still back here in Illinois, and
 
 [01:40:30] Art Bell:  
 That's where it was. That was
@@ -1792,10 +1789,10 @@ Yes, you're on the air.
 Hi. I have a quick comment I want to make about something I noticed in the news recently. That's kind of scary and seems to fit into this entire motif that we've been talking about tonight.
 
 [02:44:41] Art Bell:  
-Okay. I
+Okay.
 
 [02:44:42] Caller 17:  
-Don't know if you noticed, but the Sony Corporation actually took out a patent this week on a an experiment they've been working on, which beams radio waves into subjects' brain and elicits responses such as smell, sight, and sound.
+I don't know if you noticed, but the Sony Corporation actually took out a patent this week on a an experiment they've been working on, which beams radio waves into subjects' brain and elicits responses such as smell, sight, and sound.
 
 [02:44:59] Art Bell:  
 No kidding.
