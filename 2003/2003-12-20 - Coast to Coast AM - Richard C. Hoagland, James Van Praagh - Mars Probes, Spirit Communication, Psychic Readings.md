@@ -2243,7 +2243,13 @@ Yes, but I'm saying in their current state, if all they lost was the belief in a
 They just might if they realize there was nothing else yet that they're going to lose. They just might do that.
 
 [02:19:03] Art Bell:  
-They just might, huh? Sure. Well, that says something for religion, then, doesn't it? It does. It certainly does. West of the Rockies, you're on the air with James Van Praagh. Hello.
+They just might, huh? Sure. Well, that says something for religion, then, doesn't it?
+
+[02:19:08] James Van Praagh:  
+It does. It certainly does.
+
+[02:19:09] Art Bell:  
+West of the Rockies, you're on the air with James Van Praagh. Hello.
 
 [02:19:13] Caller 4:  
 Is that me?
