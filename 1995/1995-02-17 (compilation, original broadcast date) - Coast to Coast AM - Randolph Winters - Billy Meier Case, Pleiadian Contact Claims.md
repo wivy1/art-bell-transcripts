@@ -49,10 +49,10 @@ He did. He took one picture of Semjase once, and she asked him not to give copie
 Have you seen them?
 
 [00:02:56] Randolph Winters:  
-Yeah. What I've seen is about six or seven pictures of them around the house, out in front of the house, and standing by a craft. In all the pictures, the face is blacked out. He's done that some with like a blotter or something like that. What
+Yeah. What I've seen is about six or seven pictures of them around the house, out in front of the house, and standing by a craft. In all the pictures, the face is blacked out. He's done that some with like a blotter or something like that.
 
 [00:03:09] Art Bell:  
-Do they look like otherwise?
+What do they look like otherwise?
 
 [00:03:11] Randolph Winters:  
 Just like us, they're human, just like we are. They're telling us that's the reason they even take an interest in us. That our forefathers were also their forefathers. That we have common ancestry way back, and that once we leave Earth and have the technology to do it, we will discover that the human form, variations of the human form, just like ours, proliferates all over the universe. The human form is a very common natural part of the evolution of the universe. We'll find them everywhere.
