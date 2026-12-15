@@ -1199,7 +1199,7 @@ That's really generous. Okay, where?
 It's at `secretsofremoteviewing.com`, and that's all one word.
 
 [01:25:32] Art Bell:  
-`Secretsofremoteviewing.com`. Well, I think people can get there, and I'm sure we probably have a link or something like that. Cool, one whole chapter. Okay, this is sensitive stuff. I guess it's all sensitive stuff we're talking about, but it long ago occurred to me, Lyn, that if you could remote view, then maybe you could also remotely affect the mind of another person.
+`secretsofremoteviewing.com`. Well, I think people can get there, and I'm sure we probably have a link or something like that. Cool, one whole chapter. Okay, this is sensitive stuff. I guess it's all sensitive stuff we're talking about, but it long ago occurred to me, Lyn, that if you could remote view, then maybe you could also remotely affect the mind of another person.
 
 [01:26:02] Lyn Buchanan:  
 This is true.
