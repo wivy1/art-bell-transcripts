@@ -740,10 +740,10 @@ MC two zero one two.
 Good address.
 
 [01:25:58] John Major Jenkins:  
-MC twenty twelve. Yeah. So. Yeah. To answer your question. I really started working in earnest on this question of the Maya end date in 1992, and you know, asking the right questions and finding the right answers. As an independent researcher, I've availed myself of the local university to answer these questions. And luckily, we live in an age in which, with some amount of computer technology, you can access vast fields of information and do your deductions and synthesis based upon that. So, for a period of about three years between '94 and '97, is when a lot of these discoveries gelled, and I was able to support a lot of my theories as they appear in my Cosmogenesis 2012 with a real solid academic argument
+MC twenty twelve. Yeah. So. Yeah. To answer your question. I really started working in earnest on this question of the Maya end date in 1992, and you know, asking the right questions and finding the right answers. As an independent researcher, I've availed myself of the local university to answer these questions. And luckily, we live in an age in which, with some amount of computer technology, you can access vast fields of information and do your deductions and synthesis based upon that. So, for a period of about three years between '94 and '97, is when a lot of these discoveries gelled, and I was able to support a lot of my theories as they appear in my Cosmogenesis 2012 with a real solid academic argument behind it.
 
 [01:26:59] Art Bell:  
-Behind the Rockies, you're on air with John Major Jenkins. Hi,
+All right. East of the Rockies, you're on air with John Major Jenkins. Hi.
 
 [01:27:05] Caller 4:  
 Hello, Art.
