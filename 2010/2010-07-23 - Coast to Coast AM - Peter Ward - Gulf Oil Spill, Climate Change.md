@@ -641,7 +641,7 @@ It's not the end. I think it's actually the way. I think it's going to be the be
 Well, you know, I do think that, but the people in the Gulf have a sort of a rebirth of thought about things. But I don't think that that translates to a national rebirth at all? In fact, once the cap went on the well, you'll notice that the media coverage changed drastically. It hasn't gone away, but we forget about things very quickly, out of sight, out of mind. I hope it's not true, but I fear it is. Wildcard line, top of the morning. You're on the air with Dr. Peter Ward and Art Bell.
 
 [01:55:11] Caller 5:  
-Oh, hello, Art Bell. It's an honor to talk to you because back in the '90s, my mom would take middle of the night drives and listen to you. My brother would quote say, " Mom, please don't put the scary guy on until I fall-"
+Oh, hello, Art Bell. It's an honor to talk to you because back in the '90s, my mom would take middle of the night drives and listen to you. My brother would quote say, " Mom, please don't put the scary guy on until I fall asleep."
 
 [01:55:31] Art Bell:  
 The scary guy. Okay.
