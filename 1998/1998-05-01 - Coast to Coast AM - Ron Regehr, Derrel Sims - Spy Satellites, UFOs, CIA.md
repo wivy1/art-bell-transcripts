@@ -495,7 +495,7 @@ Yeah. Sort of like being in a great B movie, and you want to see how it turns ou
 Excellent, excellent. So you do you finally get fed up? What about the people? And this is really a more important question. I'm very glad that you guys were that way, and I can understand why you'd get fed up and quit. While I enjoyed my stay in the Air Force, I found the way they did things was not particularly to my liking, and I was more independent. So I left. I mean, it's kind of the same psychology. Only you guys even had it worse. Now, what I want to ask you about is the guys who stay, the guys who can digest all this and stay. What does that mean? We end up with in the CIA, in the spy satellite business, the people who can be integrate into the kind of system we're just talking about right now. What kind of quality of people end up being lifers?
 
 [00:50:29] Ron Regehr:  
-Well, I can talk about the aerospace business a little bit. For one thing, we're right there on the cutting edge, and that's exciting and that's challenging and it's professionally it's wonderful. I would venture that probably less than one percent of the engineers that I know of would give a hoot and holler about UFOs or anything like that.
+Well, I can talk about the aerospace business a little bit. For one thing, we're right there on the cutting edge, and that's exciting and that's challenging and it's professionally it's wonderful. I would venture that probably less than 1% of the engineers that I know of would give a hoot and holler about UFOs or anything like that.
 
 [00:50:52] Art Bell:  
 Yeah.

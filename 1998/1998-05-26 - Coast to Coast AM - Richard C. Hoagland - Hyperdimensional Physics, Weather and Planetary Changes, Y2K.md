@@ -218,7 +218,7 @@ Ah, yes. But there is a proportional constant that relates mass to acceleration 
 All right, real quick now because we're coming on.
 
 [00:16:54] Richard C. Hoagland:  
-Basically, measures this constant of gravity. Well, guess what, guys? In the last few months, the constant of gravity has changed by in one measurement six percent compared to the standard textbook models.
+Basically, measures this constant of gravity. Well, guess what, guys? In the last few months, the constant of gravity has changed by in one measurement 6% compared to the standard textbook models.
 
 [00:17:08] Art Bell:  
 What? What? What? What? What? The constant of gravity? You mean on Earth?
@@ -233,7 +233,7 @@ Cool, cool. Break. Hold on, right there. Excuse me. The constant of gravity has 
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033, 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [00:18:36] Art Bell:  
-Once again, here I am. Good morning, everybody. Boy oh boy, the constant of gravity has changed by six percent on Earth. Some statement to go into a break with, huh? We'll find out. All right, I just got the following from Laura in Half Moon Bay. Our local news, NBC, I believe, stated tonight 5/26/98 at ten o'clock that seals off of Half Moon Bay coast are now going into spasms. Wow. Now, how do you figure that one? Moon that seals off Half Moon Bay coast are going into dolphins, seals. Richard, what do you mean that the constant of gravity has changed six? First of all, what is the constant of gravity? The amount of pull for the mass of an object is that what we talk about as a constant?
+Once again, here I am. Good morning, everybody. Boy oh boy, the constant of gravity has changed by 6% on Earth. Some statement to go into a break with, huh? We'll find out. All right, I just got the following from Laura in Half Moon Bay. Our local news, NBC, I believe, stated tonight 5/26/98 at ten o'clock that seals off of Half Moon Bay coast are now going into spasms. Wow. Now, how do you figure that one? Moon that seals off Half Moon Bay coast are going into dolphins, seals. Richard, what do you mean that the constant of gravity has changed six? First of all, what is the constant of gravity? The amount of pull for the mass of an object is that what we talk about as a constant?
 
 [00:19:50] Richard C. Hoagland:  
 Yeah, there's a very simple equation which every you know high school physics class is taught, which is that the force of gravity is proportional, meaning it's dependent upon the mass of an object times the mass of a second object divided by the square of the distance of proportionality, and this constant is supposed to be a fundamental constant, like the speed of light.
@@ -260,10 +260,10 @@ It has changed now.
 How do you know that?
 
 [00:20:55] Richard C. Hoagland:  
-It's not six percent. It's six tenths of one percent.
+It's not 6%. It's 0.6%.
 
 [00:20:58] Art Bell:  
-Six tenths of one percent.
+0.6%.
 
 [00:20:59] Richard C. Hoagland:  
 And that's why you should always go back to your primary sources. I am holding in front of me an article in Science News, dated 1995.
@@ -362,13 +362,13 @@ No, it's six tenths
 Of a degree. I'm saying yeah, fine.
 
 [00:26:48] Richard C. Hoagland:  
-Which is almost one percent. That's one part in a hundred.
+Which is almost 1%. That's one part in a hundred.
 
 [00:26:50] Art Bell:  
 All right. Who?
 
 [00:26:52] Richard C. Hoagland:  
-Each of these groups. The last group, Michaelis, measured a change of almost one percent, six tenths of one percent. Now, what's significant, Art, is that each of these laboratories is located at a different spot on the Earth's surface. Gotcha. Right. Yes. Now, constant things like the rotation of the Earth gives you a centrifugal force, so that if I'm standing at the equator, gravity will be less than if I'm standing at the pole.
+Each of these groups. The last group, Michaelis, measured a change of almost 1%, 0.6%. Now, what's significant, Art, is that each of these laboratories is located at a different spot on the Earth's surface. Gotcha. Right. Yes. Now, constant things like the rotation of the Earth gives you a centrifugal force, so that if I'm standing at the equator, gravity will be less than if I'm standing at the pole.
 
 [00:27:20] Art Bell:  
 Yeah, I've got that. I have a question, Richard. The constant of gravity. Then are we saying it is not a constant at all, and never has been, or was a constant, and recently has become not at all constant? Which?
@@ -629,10 +629,10 @@ Higher desert, huh?
 Anyway, they were supposed to conduct their own gravity experiment, and this was back in '95.
 
 [00:48:37] Art Bell:  
-We're talking about the constant of gravity. For those of you who joined us at midnight, Richard is saying the constant of gravity changed six tenths of one percent, which ain't constant at all.
+We're talking about the constant of gravity. For those of you who joined us at midnight, Richard is saying the constant of gravity changed 0.6%, which ain't constant at all.
 
 [00:48:48] Richard C. Hoagland:  
-No, I mean six tenths of one percent. If anybody knows anything about physics, is a humongous change. I mean that's like, well, think of it. You know, in terms of a bank account, that means that mysteriously, you know, you think you got a hundred bucks in there, and you go in one day, and you know, when you take into account all the factors, oh, the ATM card, you know, the fact that your wife may be taking money out, the fact that you have to write checks, and there's little surcharges on each check, you're missing a hefty chunk of change, and you can't account for it.
+No, I mean 0.6%. If anybody knows anything about physics, is a humongous change. I mean that's like, well, think of it. You know, in terms of a bank account, that means that mysteriously, you know, you think you got a hundred bucks in there, and you go in one day, and you know, when you take into account all the factors, oh, the ATM card, you know, the fact that your wife may be taking money out, the fact that you have to write checks, and there's little surcharges on each check, you're missing a hefty chunk of change, and you can't account for it.
 
 [00:49:20] Art Bell:  
 Well, sometimes you can. There is a constant. There is a constant of disappearing money. It's called a wife.
@@ -662,7 +662,7 @@ And the rate of rotation. Now this is not to be confused with centrifugal force 
 No, but you better be careful because it's beginning to get confusing. Okay. In other words, it will measure differently at different points on the planet, right? Okay.
 
 [00:50:48] Richard C. Hoagland:  
-And the most interesting deviation was the one of the Michaelis group. And let me see where they were. They were in New Zealand, I believe. No, I'm sorry. They were in Braunschweig, Germany. All right. That's the six tenths of one percent deviation. So you have from New Zealand in the south to Braunschweig, Germany in the northern hemisphere, and you have a major difference between two very careful, very well known groups of physicists who have world class distinction in the published papers, and their colleagues kind of know they know what they're doing.
+And the most interesting deviation was the one of the Michaelis group. And let me see where they were. They were in New Zealand, I believe. No, I'm sorry. They were in Braunschweig, Germany. All right. That's the 0.6% deviation. So you have from New Zealand in the south to Braunschweig, Germany in the northern hemisphere, and you have a major difference between two very careful, very well known groups of physicists who have world class distinction in the published papers, and their colleagues kind of know they know what they're doing.
 
 [00:51:26] Art Bell:  
 Yes. So what does this mean?
