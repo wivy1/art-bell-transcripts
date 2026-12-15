@@ -482,7 +482,13 @@ Well, we'll have lots of people then looking. Have at it, folks. Be my guest, an
 How dare you deny me the ability to debate that disgusting Dimond, Mister Bell? I called in twice, and that hussy did not allow me to get through. On your orders, no doubt. Or
 
 [00:38:22] Art Bell:  
-No, no, I've never ordered anybody to keep you away. She kept me away. Oh no, no, no! Wait, there was a time. We were in the middle of. Oh, that's right. I remember. No, there was a guest on. Yes. And I was aware that you were on the line waiting, and I had an option to either answer the phone or not, J.C., and I chose not to.
+No, no, I've never ordered anybody to keep you away.
+
+[00:38:25] Caller 13 (J.C.):  
+She kept me away.
+
+[00:38:26] Art Bell:  
+Oh no, no, no! Wait, there was a time. We were in the middle of. Oh, that's right. I remember. No, there was a guest on. Yes. And I was aware that you were on the line waiting, and I had an option to either answer the phone or not, J.C., and I chose not to.
 
 [00:38:40] Caller 13 (J.C.):  
 Not to, because I was going to shout down that disgustinger with my truth, and that's beside the point anyway. Because I want to address you about your your fully you've fully ascended into the realm of food pornography, pizza punch pornography, and I told you to happen, people. Oh, that he would be on the forefront of doing this, and you have done it. You have unleashed. How dare you do this to America? Indulging and encouraging the butchery and gluttony among ours.
@@ -983,10 +989,10 @@ Majority of people, I think, in New York City don't own a car.
 Absolutely.
 
 [01:29:43] Art Bell:  
-Where to park it? Where
+Where to park it?
 
 [01:29:45] Peter Ward:  
-Would you park it?
+Where would you park it?
 
 [01:29:46] Art Bell:  
 That's right. Doug in Hollywood, Hollywood, California, I presume, west of the Rockies. You're on the air.
