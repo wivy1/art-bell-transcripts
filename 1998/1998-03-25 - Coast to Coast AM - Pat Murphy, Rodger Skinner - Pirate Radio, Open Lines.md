@@ -1142,10 +1142,10 @@ No, I hadn't heard that.
 Yeah, that.
 
 [00:55:43] Art Bell:  
-I I can imagine a lot of effects of El Niño, but I cannot imagine it actually lengthening the day. In what's lengthening the day? In what sense? You mean more sunlight?
+I can imagine a lot of effects of El Niño, but I cannot imagine it actually lengthening the day. In what's lengthening the day? In what sense? You mean more sunlight?
 
 [00:55:54] Caller 10 (Travis):  
-I I guess the length of the day.
+I guess the length of the day.
 
 [00:55:57] Art Bell:  
 Well, no, I'm sorry. I wish I could help you out, but I don't. I can't. No, I can't. I don't rule out anything because you know it'll turn out I'm somehow screwed up. But how would El Niño actually affect time? Mean, that is what you're saying, right? The actual length of a day. We have 24 hours in a day. And I cannot imagine how that could occur. Maybe, maybe they were talking about something else. I'm sorry, I don't know. Wildcard line, you're on the air.
@@ -1719,7 +1719,7 @@ Right. The Association of Clandestine Radio Enthusiasts is a group of people who
 Is that how you answer the FCC when they?
 
 [01:21:35] Pat Murphy:  
-Oh, absolutely, really. I mean, the fact that the phenomena is there and that we have a newsletter that I I'd have to tell you, we probably have at least 200 loggings a month of anywhere from shortwave to FM to TV pirates who simply seize the airways. Many of them political in nature, who simply want to have a voice about what's going on.
+Oh, absolutely, really. I mean, the fact that the phenomena is there and that we have a newsletter that I'd have to tell you, we probably have at least 200 loggings a month of anywhere from shortwave to FM to TV pirates who simply seize the airways. Many of them political in nature, who simply want to have a voice about what's going on.
 
 [01:22:01] Art Bell:  
 I'm doing a chancey thing here because next week is going to be, well, not next week, the following week is going to be the National Association of Broadcasters meeting in Las Vegas, which is just over the hill from me.
@@ -1992,7 +1992,7 @@ Well, that's the way I read the Constitution, and you know John Marshall said th
 That's the way I read it.
 
 [01:35:29] Art Bell:  
-I I read it about the same way, but it's funny. I feel both sides of this issue,
+I read it about the same way, but it's funny. I feel both sides of this issue,
 
 [01:35:36] Pat Murphy:  
 And I do too. I truly do. But on the other hand, there is a proliferation of pirates because commercial broadcasting has let the community down.
@@ -2111,7 +2111,7 @@ Now, gentlemen, women, now you're really stepping on toes because what you're ta
 [01:42:05] Pat Murphy:  
 Oh, absolutely.
 
-I think I think to tell these people, yes, you can broadcast, but you can't generate the revenue for overhead is is nonsense. It truly is nonsense. And to tell them, well, you can do it as a nonprofit. We know all the all the PBS and I call them the pleading broadcasting system stations are all tied into tax dollars, and not to mention the fact that they have to beg every five minutes for money to keep big brother. He's going on.
+I think I think to tell these people, yes, you can broadcast, but you can't generate the revenue for overhead is nonsense. It truly is nonsense. And to tell them, well, you can do it as a nonprofit. We know all the all the PBS and I call them the pleading broadcasting system stations are all tied into tax dollars, and not to mention the fact that they have to beg every five minutes for money to keep big brother. He's going on.
 
 [01:42:32] Art Bell:  
 Yeah, I know.
@@ -2300,7 +2300,7 @@ Sure.
 Yeah, to make the low power work, you have to have it licensed.
 
 [01:52:44] Art Bell:  
-Oh. Well, now that brings up a whole different set of questions because the FCC is is moving away from more work, more licensing, more regulation.
+Oh. Well, now that brings up a whole different set of questions because the FCC is moving away from more work, more licensing, more regulation.
 
 And so, how are you going to get that one through?
 
@@ -2755,7 +2755,7 @@ Well, they're not separate proposals. They're all they're all in one proposal.
 Oh.
 
 [02:16:59] Rodger Skinner:  
-They're basically saying there there are three areas here that need to be addressed, and the primary service that I'm talking about is is very important to bring the mom and pop broadcasters back into the business. These are people that may have been forced out because it's just gotten too expensive. People like myself who wanted to own their own radio station since they've been 16.
+They're basically saying there there are three areas here that need to be addressed, and the primary service that I'm talking about is very important to bring the mom and pop broadcasters back into the business. These are people that may have been forced out because it's just gotten too expensive. People like myself who wanted to own their own radio station since they've been 16.
 
 I've got 35 years in the business. I don't want to have to move to Podunk, Idaho, where I might be able to afford a station. I live in South Florida. The FM stations here - if you could find one that you could buy that hasn't been bought up already - the going price is $50 million, which is a little more than I carry on me. You know, my air unit - it's just out of question. Even AM stations. Somebody said, "Why don't you buy an AM station, Rodger?" Well, even the lowest stations in the market with signal problems and so forth are going for $1.5 million, $2 million, $3 million.
 
@@ -2861,7 +2861,7 @@ Yes.
 So do I. He's in the Bay Area. Stephen is one of the original pirates in the world. He is still at this time broadcasting, and has been in a grip lock battle with the FCC now for years, and actually has won a couple of rounds, and they are not shutting Stephen down. How come?
 
 [02:23:03] Pat Murphy:  
-Well, because Stephen has taken an interesting tack. He is, by the way, getting some pro bono work from a freedom of speech group out there, and I read Judge Wilken. He did find a sympathetic judge in San Francisco to rule on the case. Judge Wilken said that Dunifer is challenging the FCC not based on free speech, but that the regulations that require him to operate at such a high power limit and pay so much money to do this is is unconstitutional. Not that it violates his freedom of speech, but that the regulations themselves are unconstitutional. And Judge Wilken has upheld this and kept the FCC in an absolute tizzy.
+Well, because Stephen has taken an interesting tack. He is, by the way, getting some pro bono work from a freedom of speech group out there, and I read Judge Wilken. He did find a sympathetic judge in San Francisco to rule on the case. Judge Wilken said that Dunifer is challenging the FCC not based on free speech, but that the regulations that require him to operate at such a high power limit and pay so much money to do this is unconstitutional. Not that it violates his freedom of speech, but that the regulations themselves are unconstitutional. And Judge Wilken has upheld this and kept the FCC in an absolute tizzy.
 
 [02:23:48] Art Bell:  
 Oh, they're really upset about this now. It's liable to go to a higher court, but the FCC so far hasn't busted Stephen because Stephen figures they're afraid to go to a higher court because they're afraid of what the ruling might be. Do you think there would be substance in that? Is that why they're leaving them alone?

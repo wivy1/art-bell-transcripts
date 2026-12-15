@@ -2412,7 +2412,7 @@ Yeah, but I mean it'll add up.
 Yeah, that's true. That's true. I mean, there's a lot of strange things been going on. What do you think's coming?
 
 [02:29:57] Art Bell:  
-Well, I tell you what, I I'm gonna have an open mind, but listening to some of your guests, if we don't get blown away, if we don't have an asteroid that lands on Earth, I don't know. All right. I appreciate the call, sir. Thank you. Yeah, we're speeding towards something. I don't think there's any question about that, and the weather change is part of that. Are we the reason for it, or is it something that is occurring to us without our input? East of the Rockies, you're on the air.
+Well, I tell you what, I'm gonna have an open mind, but listening to some of your guests, if we don't get blown away, if we don't have an asteroid that lands on Earth, I don't know. All right. I appreciate the call, sir. Thank you. Yeah, we're speeding towards something. I don't think there's any question about that, and the weather change is part of that. Are we the reason for it, or is it something that is occurring to us without our input? East of the Rockies, you're on the air.
 
 [02:30:32] Caller 5 (Dominic):  
 Hi, Art. Dominic from New York. Yes. I loved your show tonight. But, you remember I talked to you about we keep drilling, taking oil out of the earth. Yes. I think that that's something to do with all of our, aluminum and all the weather conditions that we're having. It can't take things out of the spirit and say,

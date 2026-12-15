@@ -512,7 +512,7 @@ Yes, a long time ago. It says here, and this is also in Light Years, by the way,
 I don't own that, but Kal, you found hoax. You found it to be a hoax on the same thing that Dr. Malin could find no evidence of a hoax.
 
 [00:47:22] Art Bell:  
-Yes, that that that does seem rather telling. In other words, Kal, you have declared these photographs to be a hoax minus the negatives, and Dr. Malin said it was not possible to make that judgment minus the negatives.
+Yes, that does seem rather telling. In other words, Kal, you have declared these photographs to be a hoax minus the negatives, and Dr. Malin said it was not possible to make that judgment minus the negatives.
 
 [00:47:37] Kal Korff:  
 Well, where is that quote that Malin said that? I'm not familiar. That's the first I've ever heard of that.

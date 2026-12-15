@@ -2081,7 +2081,7 @@ Maybe let's go back to the movie Contact. You remember, of course, the very aged
 Yes, the John Hurt character.
 
 [02:36:18] Art Bell:  
-Yeah. Do you have anybody like that that that you don't name?
+Yeah. Do you have anybody like that that you don't name?
 
 [02:36:24] Seth Shostak:  
 No, we don't. We don't. That's the ultimate sugar daddy, indeed. And if there's somebody listening tonight who would like to be the John Hurt character, the address is.
