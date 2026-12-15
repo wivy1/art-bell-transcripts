@@ -950,7 +950,7 @@ I think it's a code. They're talking to each other or without vocalizations. The
 Right.
 
 [01:19:20] Ron Morehead:  
-But the whooping sounds have different intonations and they're not meant directed at the humans that are present. I don't believe, and they are meant to some type of a signal to another one, and it is until they get past that stage that they start making their sounds.
+But the whooping sounds have different intonations and they're not meant directed at the humans that are present. I don't believe, and they are meant to some type of a signal to another one, and it isn't until they get past that stage that they start making their sounds.
 
 [01:19:38] Art Bell:  
 Okay, in this rock cracking audio that we have, is it one creature you believe cracking these rocks, or is it communicate? Are we hearing a communication back and forth? Are there two creatures involved?
