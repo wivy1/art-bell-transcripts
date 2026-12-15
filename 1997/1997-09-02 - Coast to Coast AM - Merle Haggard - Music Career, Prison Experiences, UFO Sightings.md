@@ -1427,7 +1427,7 @@ Well, no. My first album was recorded for Tally Records in 1962.
 In 1962. Yeah. What was that?
 
 [02:21:55] Merle Haggard:  
-That was called " Sing Me a Sad Song."
+That was called "Sing Me a Sad Song."
 
 [02:21:58] Art Bell:  
 Sing Me a Sad Song. Yeah. In 1962. So. So you've been at it for a little over 30 years then.
@@ -2024,7 +2024,7 @@ Is he that type of person?
 Absolutely.
 
 [03:03:10] Caller 12 (Becky):  
-You know, I kind of thought he probably was. I, you know, especially the first time I saw him in concert, I thought, " Boy, there's a man I'd love to just sit and talk with." He just seems like a neat guy.
+You know, I kind of thought he probably was. I, you know, especially the first time I saw him in concert, I thought, "Boy, there's a man I'd love to just sit and talk with." He just seems like a neat guy.
 
 [03:03:18] Merle Haggard:  
 He's the only guy that I converse with on a regular basis. I'll call Willie at any time of the day or night, and we'll just pick up our conversation.

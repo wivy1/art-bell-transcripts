@@ -164,7 +164,7 @@ Well, in fact, I'm going to show you example of that in just a second here, in w
 All right, you said Tri Service Vaccine Task Force. What is that?
 
 [00:15:15] Joyce Riley:  
-Okay, that appears to be the Army, Navy, and Air Force. The commander, by the way, is at USA Medical Research and Development Command in Fort Detrick, Maryland. This Tri Service Vaccine Task Force was headed by a Colonel named Edmund C. Tramont, T-R-A-M-O-N-T, who I understand now denies that he was the head of this committee. However, I have the unclassified memorandum, the confidential now unclassified memorandum with his signature on it. That they were trying to find out what would be good for Gulf War veterans to use during the war, and they decided to use certain " quote unquote" untested items. These were not proven to be safe. In fact, one of them that they state they were going to use recommend institute available IND that's institutional new drug or investigational new drug cholera vaccine immediately to prevent diarrhea. Okay, so they were going to provide a cholera vaccine that had not been proven safe, and I know that some troops did get this, and it was an investigational drug. You cannot do that without consent. You cannot do that to your troops. Another one that was given was investigational drug hepatitis A vaccine to obviously prevent hepatitis A. However, in 1990 1991, it was not approved.
+Okay, that appears to be the Army, Navy, and Air Force. The commander, by the way, is at USA Medical Research and Development Command in Fort Detrick, Maryland. This Tri Service Vaccine Task Force was headed by a Colonel named Edmund C. Tramont, T-R-A-M-O-N-T, who I understand now denies that he was the head of this committee. However, I have the unclassified memorandum, the confidential now unclassified memorandum with his signature on it. That they were trying to find out what would be good for Gulf War veterans to use during the war, and they decided to use certain "quote unquote" untested items. These were not proven to be safe. In fact, one of them that they state they were going to use recommend institute available IND that's institutional new drug or investigational new drug cholera vaccine immediately to prevent diarrhea. Okay, so they were going to provide a cholera vaccine that had not been proven safe, and I know that some troops did get this, and it was an investigational drug. You cannot do that without consent. You cannot do that to your troops. Another one that was given was investigational drug hepatitis A vaccine to obviously prevent hepatitis A. However, in 1990 1991, it was not approved.
 
 [00:16:38] Art Bell:  
 Joyce, what is the regulation, military or otherwise, that says you may not give a drug that is not fully proven in some manner to military guys? Because when you're a military guy, I was there, Joyce, in lots of countries where I had to get shot records updated. You are not asked if you want the shot. You get in line, and there's a guy with a gun, usually going into your arm, and that's all there is to it. I mean, you don't ask, you don't argue with them. There's no discussion about whether or not you want it, what kind of shot this is. Here's your shot, and that's it.
@@ -440,7 +440,7 @@ In all the above cases, yes, we have reports of husband-to-wife transmission, wh
 Yes.
 
 [00:50:45] Joyce Riley:  
-He gave the disease to his wife after returning from the Gulf War. They have since divorced. She has now married someone else, and the subsequent husband is the one who contacted me and said, " I've got the disease now."
+He gave the disease to his wife after returning from the Gulf War. They have since divorced. She has now married someone else, and the subsequent husband is the one who contacted me and said, "I've got the disease now."
 
 [00:51:00] Art Bell:  
 Right? All right,
@@ -470,7 +470,7 @@ That frightens me.
 Well, it's frightening enough. Is there any evidence that it is transmitted in ways other than sexual?
 
 [00:51:14] Joyce Riley:  
-Oh, absolutely. We know that the children and the families are coming down with it. Also, we're what we're finding is close living environments report the disease being transferred among the entire family. In fact, Kevin Wright, the bodyguard, we played a statement from him as you recall, saying, " General Schwarzkopf, tell the American people the truth."
+Oh, absolutely. We know that the children and the families are coming down with it. Also, we're what we're finding is close living environments report the disease being transferred among the entire family. In fact, Kevin Wright, the bodyguard, we played a statement from him as you recall, saying, "General Schwarzkopf, tell the American people the truth."
 
 [00:51:32] Art Bell:  
 Yes, sir. Yes,
@@ -560,7 +560,7 @@ Related to Kennametal Corporation. Now, during the war, they were found to have 
 Directly, that's correct. Directly, not through Jordan, but directly.
 
 [00:58:56] Joyce Riley:  
-No, they were directly selling. They were marking them EEC. They were transshipping to the UK. They transshipped to the UK in violation of the Export Control Administration Act, and then fraudulently marked " Made in the EEC" for shipment to Iraq. So they didn't go direct. They did. They were transshipped. However, it was illegal to do that. It was not supposed to have been done that, and so there is a letter. And by the way, if you go to our website,
+No, they were directly selling. They were marking them EEC. They were transshipping to the UK. They transshipped to the UK in violation of the Export Control Administration Act, and then fraudulently marked "Made in the EEC" for shipment to Iraq. So they didn't go direct. They did. They were transshipped. However, it was illegal to do that. It was not supposed to have been done that, and so there is a letter. And by the way, if you go to our website,
 
 [00:59:21] Art Bell:  
 The UK was also involved as one of our partners in that war. So, are you suggesting the UK then was transshipping during that period of time that we were at war?
@@ -653,13 +653,13 @@ Well, they've got the copy. I know they do, and it's just a matter of when they'
 We sold it to him. Yeah.
 
 [01:10:21] Joyce Riley:  
-May 2nd of 1986, the batch went to the Ministry of Higher Education, Brucella abortus. How did we know he was going to use Clostridium botulinum because the American Type Culture Collection batch zero eight one eight sold it to them. I mean, we've got the dates, times, places; everything is in this document. And because people don't look at it, don't get the documents, and don't study it, they sit at home and listen to CNN and think, " Oh well, if it was true, it would be on CNN."
+May 2nd of 1986, the batch went to the Ministry of Higher Education, Brucella abortus. How did we know he was going to use Clostridium botulinum because the American Type Culture Collection batch zero eight one eight sold it to them. I mean, we've got the dates, times, places; everything is in this document. And because people don't look at it, don't get the documents, and don't study it, they sit at home and listen to CNN and think, "Oh well, if it was true, it would be on CNN."
 
 [01:10:48] Art Bell:  
 Yeah.
 
 [01:10:48] Joyce Riley:  
-I'm sorry. And so we put together this video because it's got nothing but documentation in it. Nobody can walk away from that and say, " I don't think so." Nobody can, because it's too well documented. Now, where is the Pentagon going to go? By the way, back to Hillary Clinton. Before I finish that, I want to say that the Treasury Department did respond to a letter. The letter was to what had happened with the investigation of Hillary Clinton sitting on the board of a corporation that was arming Iraq, or that was providing weapons, and the response came on August 18th of this year from the Department of Treasury, from a guy named R. Richard Newcomb, director of the Foreign Assets Control, and it says the U.S. Treasury Department's Office of Foreign Assets Control reached a civil monetary penalty settlement under the Iraq Sanctions Program with Kennametal, and the matter is now closed before this office. This case was previously under investigation by the United States Department of Justice and Customs Service, and it was forwarded to OFAC for civil penalty consideration. So it is a closed investigation now. But the Gulf War veterans and the young man that did this, his name is Danny Wolfe in Lawton, Oklahoma, is the one that did all the work on this. Gulf War veterans are having to give up everything they own, literally, to try and track down and get the Pentagon to come clean.
+I'm sorry. And so we put together this video because it's got nothing but documentation in it. Nobody can walk away from that and say, "I don't think so." Nobody can, because it's too well documented. Now, where is the Pentagon going to go? By the way, back to Hillary Clinton. Before I finish that, I want to say that the Treasury Department did respond to a letter. The letter was to what had happened with the investigation of Hillary Clinton sitting on the board of a corporation that was arming Iraq, or that was providing weapons, and the response came on August 18th of this year from the Department of Treasury, from a guy named R. Richard Newcomb, director of the Foreign Assets Control, and it says the U.S. Treasury Department's Office of Foreign Assets Control reached a civil monetary penalty settlement under the Iraq Sanctions Program with Kennametal, and the matter is now closed before this office. This case was previously under investigation by the United States Department of Justice and Customs Service, and it was forwarded to OFAC for civil penalty consideration. So it is a closed investigation now. But the Gulf War veterans and the young man that did this, his name is Danny Wolfe in Lawton, Oklahoma, is the one that did all the work on this. Gulf War veterans are having to give up everything they own, literally, to try and track down and get the Pentagon to come clean.
 
 [01:12:05] Art Bell:  
 Okay, we still have a lot of service people rotating into the Gulf. What are they now being exposed to?
@@ -713,7 +713,7 @@ You're absolutely right.
 All right, now let's see. Where do we go from here, Joyce?
 
 [01:16:56] Joyce Riley:  
-Well, first of all, I want to say that the Gulf War veterans don't give up. Every time I do this program with you, I get tear stained letters, and it breaks my heart because I know there are men and women out there hearing this for the first time, and they're saying, " My God, she's right about everything she's saying. Don't give up."
+Well, first of all, I want to say that the Gulf War veterans don't give up. Every time I do this program with you, I get tear stained letters, and it breaks my heart because I know there are men and women out there hearing this for the first time, and they're saying, "My God, she's right about everything she's saying. Don't give up."
 
 [01:17:13] Art Bell:  
 All right, the phone number you gave. I recall you're saying that you had a tape or something you would send to vets, Gulf War vets.
@@ -875,7 +875,7 @@ Yes.
 And last 12 hours, we had a Richter six down there on that. Okay. So I'm paying very close attention to that because we've had two earthquakes inland from us here, all Richter fours. It looks like in the last week. So we're getting action over here in the Indian Ocean, and I think it was Scallion, wasn't it, said that there was a four quake scenario when it started. There would be one in the Pacific, one in the Indian, South American move up.
 
 [01:40:59] Art Bell:  
-Yes, I believe that. Stan, a lot of people mistake what Mr. Scallion said and didn't hear it properly, and they suggest that this whole scenario should have played out already. Mr. Scallion never said any such thing. He said when this cycle completes, then you will expect real trouble to follow, and not until the cycle repeats. And he did not guarantee the cycle would repeat at any given time. He just said, " Watch it. When you see it, you'll know."
+Yes, I believe that. Stan, a lot of people mistake what Mr. Scallion said and didn't hear it properly, and they suggest that this whole scenario should have played out already. Mr. Scallion never said any such thing. He said when this cycle completes, then you will expect real trouble to follow, and not until the cycle repeats. And he did not guarantee the cycle would repeat at any given time. He just said, "Watch it. When you see it, you'll know."
 
 [01:41:28] Stan Deyo:  
 Yep, yep.
