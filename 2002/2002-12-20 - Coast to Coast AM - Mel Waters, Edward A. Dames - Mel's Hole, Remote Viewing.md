@@ -146,7 +146,7 @@ He just had in the back of his pickup truck.
 Trying to tell me it was burning while it was in there?
 
 [00:07:09] Mel Waters:  
-Yeah, yeah. Well, he wanted to take it home and put in his wood stove to see if it would keep him warm.
+Yeah, yeah. Well, he wanted to take it home and put it in his wood stove to see if it would keep him warm.
 
 [00:07:14] Art Bell:  
 Well, so you did that.
@@ -224,7 +224,7 @@ It was
 Would be coming back down and then absorbed by the stove.
 
 [00:09:44] Mel Waters:  
-Yeah, it would. It was like dispersing and then coming around and just like, link. I guess the word to describe is lingering around. But it looked like it was being absorbed by the stove. That's the. I think that's the best picture I can. That
+Yeah, it would. It was like dispersing and then coming around and just like, linger. I guess the word to describe is lingering around. But it looked like it was being absorbed by the stove. That's the. I think that's the best picture I can. That
 
 [00:09:58] Art Bell:  
 Now that's weird.
