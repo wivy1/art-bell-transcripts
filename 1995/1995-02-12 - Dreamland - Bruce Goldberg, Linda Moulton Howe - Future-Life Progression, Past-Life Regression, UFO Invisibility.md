@@ -1049,16 +1049,16 @@ And guess we're having the worst snow in 25 years here today, so.
 Wow.
 
 [01:27:09] Caller 9 (Tim):  
-But which isn't much for a lot of part of the country, but Northwest we don't get. It
+But which isn't much for a lot of part of the country, but Northwest we don't get.
 
 [01:27:13] Bruce Goldberg:  
-Keeps you listening to the radio, however.
+It keeps you listening to the radio, however.
 
 [01:27:15] Caller 9 (Tim):  
-Yes. At home, warm and listening to the radio. What's
+Yes. At home, warm and listening to the radio.
 
 [01:27:18] Bruce Goldberg:  
-Your question, Tim?
+What's your question, Tim?
 
 [01:27:19] Caller 9 (Tim):  
 I've got two things. One is how do I find a good person in the area for regression, and the second is sometimes I'll be asleep and I'll just wake up like bolt upright and just wondering what causes that.
