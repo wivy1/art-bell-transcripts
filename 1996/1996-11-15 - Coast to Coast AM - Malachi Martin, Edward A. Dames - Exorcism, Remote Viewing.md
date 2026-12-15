@@ -3066,4 +3066,4 @@ Doctor, thank you.
 God bless you all.
 
 [03:04:04] Art Bell:  
-Good night. That's Dr. Malachi Martin, and obviously he will be back again. Thank you all very much to obtain a copy of this program or any other program we do with a guest. 24 hours a day, you may call one eight hundred nine one seven four two seven eight. That's one eight hundred nine one seven four two seven eight. From the High Desert, I'm Art Bell. Good night, all.
+Good night. That's Dr. Malachi Martin, and obviously he will be back again. Thank you all very much to obtain a copy of this program or any other program we do with a guest. 24 hours a day, you may call 1-800-917-4278. That's 1-800-917-4278. From the High Desert, I'm Art Bell. Good night, all.

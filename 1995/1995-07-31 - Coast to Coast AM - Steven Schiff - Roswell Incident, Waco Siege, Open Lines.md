@@ -2046,7 +2046,7 @@ All right, Josh. Thank you very much for the call, but you should be able to get
 
 And while I'm on the subject, and before I forget, God, what have I done with it? My network sent me a memo, and you guys have got to get going here. You cannot. I'll. I'll just read the memo. It's entitled "Newsletter Cutoff." Art, we are so swamped with newsletter orders that we need to cut off the September issue very soon in order to get it out early on time, I know you've been warning about this. So the final cutoff for Visa Mastercard orders will be 6 a.m. West Coast time on Wednesday morning, when your tape replays go off the air. That's it. When you go off the air around the country Wednesday, the deadline is passed for getting the next issue. So you can't mail anymore. You must quickly call. Be sure that you do this before Wednesday, or you're going to miss a very important issue.
 
-Newsletters, $29.95 a year. The number to order it right now, or twenty four hours a day, and keep calling, damn it, till you get through. One eight hundred nine one seven four two seven eight. One eight hundred nine one seven four two seven eight. Don't let it go.
+Newsletters, $29.95 a year. The number to order it right now, or twenty four hours a day, and keep calling, damn it, till you get through. 1-800-917-4278. 1-800-917-4278. Don't let it go.
 
 West of the Rockies, you're on the air.
 
@@ -2301,7 +2301,7 @@ Well, I think they tried this back in the '80s during the Carter era, and they h
 [02:44:51] Art Bell:  
 All right, sir. Thank you. I'm not sure it's a dastardly deed, and I'm not sure that it's a frightening that they would know there are millions and millions and millions of people who have purchased firearms, and having some sort of master list does not make me think that they're going to come marching about like a bunch of Nazis, collecting up the guns suddenly. We do live in an electronic age, and it does not scare me. I've filled them out, lots of them. I collect guns, and and so if they're going to go into a computer, I don't care. Let them know what I have. Doesn't bother me a bit. Maybe that's too cavalier an attitude, but it really doesn't. I mean, it is no great secret. They could find out any time, anyway, what I own. Big deal.
 
-So try it. Let me repeat one other number because this is critical. The cutoff is tomorrow for our newsletter. If you want the issue with the incredible Roswell photographs, and let me tell you, the four best photographs, we'll get all five in there, but the four best are going to take a full half page each. Check it out. Deadline time is now. Call one eight hundred nine one seven four two seven eight. If you want those photographs, the copy of the newsletter with those photographs, you've got to you've got to do it now. One eight hundred nine one seven four two seven eight. Just keep trying.
+So try it. Let me repeat one other number because this is critical. The cutoff is tomorrow for our newsletter. If you want the issue with the incredible Roswell photographs, and let me tell you, the four best photographs, we'll get all five in there, but the four best are going to take a full half page each. Check it out. Deadline time is now. Call 1-800-917-4278. If you want those photographs, the copy of the newsletter with those photographs, you've got to you've got to do it now. 1-800-917-4278. Just keep trying.
 
 [02:47:08] Ross Mitchell:  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
@@ -2575,7 +2575,7 @@ It is. Good morning. Somebody was kind enough to fax me a copy of the London Obs
 
 Art, read this on the air. I have just downloaded the Roswell autopsy photos. For those who are serious about UFO research, this is a must-have. They had better get your newsletter if they're not active computer users, so they can see these photos immediately.
 
-I agree. Newsletter number again is one eight hundred nine one seven four two seven eight. Deadline tomorrow morning. Just please keep calling until you get through. Be persistent, as if you were trying to get through to this show. The number to call one eight hundred nine one seven four two seven eight.
+I agree. Newsletter number again is 1-800-917-4278. Deadline tomorrow morning. Just please keep calling until you get through. Be persistent, as if you were trying to get through to this show. The number to call 1-800-917-4278.
 
 Art Bell. What do the Ford? What do the four dead BATF agents have in common? The last caller was also right. They tried to kill a lot of birds with a stone at Waco. How can they tell the truth? If they did, there'd be a revolution tomorrow. How about Oklahoma City? I agree. We're in deep. Expletive deleted. Dave in Redwood City.
 

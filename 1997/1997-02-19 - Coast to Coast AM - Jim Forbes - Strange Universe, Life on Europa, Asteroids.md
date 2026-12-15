@@ -3073,7 +3073,7 @@ Okay.
 Okay. Is there any chance to retrieve their number so I can call them?
 
 [02:59:58] Art Bell:  
-To retrieve the number? No, you know I don't hang on to those numbers. All you can do is order a copy of that program, and you can do that by calling one eight hundred nine one seven four two seven eight. That's one eight hundred nine one seven four two seven eight. It's good twenty four hours a day.
+To retrieve the number? No, you know I don't hang on to those numbers. All you can do is order a copy of that program, and you can do that by calling 1-800-917-4278. That's 1-800-917-4278. It's good twenty four hours a day.
 
 [03:00:54] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at seven o two seven two seven one two nine five. That's seven o two seven two seven one two nine five. First time callers can reach Art Bell at seven o two seven two seven one two two two. Seven o two seven two seven one two two two. Now here again, Art Bell.

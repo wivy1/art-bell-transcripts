@@ -2800,7 +2800,7 @@ Yeah, it was an excellent show, and we're going to have her on again. But I'm so
 Right. What I was wanting to know is, I was wanting to know if I could get a copy of that show tape somehow.
 
 [02:25:46] Art Bell:  
-Yes, you can get tapes of shows we have done with guests by calling one eight hundred nine one seven four two seven eight.
+Yes, you can get tapes of shows we have done with guests by calling 1-800-917-4278.
 
 [02:25:59] Caller 17 (JD):  
 Four two seven eight.
