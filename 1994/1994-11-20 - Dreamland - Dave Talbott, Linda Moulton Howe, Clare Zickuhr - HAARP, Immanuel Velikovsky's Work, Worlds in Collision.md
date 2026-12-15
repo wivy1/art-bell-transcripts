@@ -424,20 +424,20 @@ All right, Dave, we've got to hold it right there. We're going to take a break h
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-825, callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:55:42] Art Bell:  
-Worlds in collision? Could they have been? Could the solar system have been aligned, as Dave Talbott, an extension of some of Velikovsky's work suggests. If you have questions, we'd be glad to try and answer them for you, or engage in any discussion you would like. We'll give you the full. All right, back now to Dave Talbott. Dave, you there? I
+Worlds in collision? Could they have been? Could the solar system have been aligned, as Dave Talbott, an extension of some of Velikovsky's work suggests. If you have questions, we'd be glad to try and answer them for you, or engage in any discussion you would like. We'll give you the full. All right, back now to Dave Talbott. Dave, you there?
 
 [00:56:07] Dave Talbott:  
-Am indeed.
+I am indeed.
 
 [00:56:07] Art Bell:  
 All right, Dave. Let me do just one thing. Let me give out a full set of numbers here. We're going to open the lines right now. The first time caller line. In case you have never called the program, is area code 702-727-1222. That's 702-727-1222. 
 
 We have the wildcard line, several of those available at area code 702-727-1295, 702-727-1295. And finally, for everybody east or west of the Rockies, toll free it's 1-800-618-8255, 1-800-618-8255. 
 
-Let the lines ring, please, until they are answered. We will come to you as soon as it is your turn. Are you ready, Dave? I
+Let the lines ring, please, until they are answered. We will come to you as soon as it is your turn. Are you ready, Dave?
 
 [00:57:03] Dave Talbott:  
-Am, sir.
+I am, sir.
 
 [00:57:03] Art Bell:  
 All right. Here they come on the wild card line. You're on the air with Dave Talbott. Hi.
