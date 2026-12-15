@@ -1335,7 +1335,7 @@ And I could confirm this from a different slant. There's an astronomer in New Je
 A year?
 
 [01:15:39] Caller 2 (John):  
-A year. Listen, but see, the- I have to ask you gentlemen to stretch, even you guys, because this- even me. He's an astronomer, but he uses the Bible as an astrological interpretation of the universe. And he has a show on Manhattan Cable, and I just turned it on once by a freak. And he went on that the Book of Revelations, the end coming, the first horse of the apocalypse is the white horse, whose constellation equivalent in the sky is Pegasus.
+A year. Listen, but see, the- I have to ask you gentlemen to stretch, even you guys, because this is quite a stretch for even me. He's an astronomer, but he uses the Bible as an astrological interpretation of the universe. And he has a show on Manhattan Cable, and I just turned it on once by a freak. And he went on that the Book of Revelations, the end coming, the first horse of the apocalypse is the white horse, whose constellation equivalent in the sky is Pegasus.
 
 [01:16:11] Richard C. Hoagland:  
 That's not a stretch at all, sir.
