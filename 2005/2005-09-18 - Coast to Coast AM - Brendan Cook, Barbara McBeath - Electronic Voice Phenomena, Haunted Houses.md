@@ -1877,7 +1877,13 @@ I can imagine. Yes, I can imagine there would be many instances of that.
 There's too many. There's way too many, and it really upsets us when we have this great voice, but it's just going right over us.
 
 [02:16:23] Art Bell:  
-But I understand that it would occur if the people involved were not in a contemporary conversation with you, and that's true. Yes, definitely. A big, big question that we've had. I mean, how many, how often do you get these? What we call in radio doubles.
+But I understand that it would occur if the people involved were not in a contemporary conversation with you.
+
+[02:16:31] Brendan Cook:  
+And that's true. Yes, definitely.
+
+[02:16:32] Art Bell:  
+A big, big question that we've had. I mean, how many, how often do you get these? What we call in radio doubles.
 
 [02:16:39] Brendan Cook:  
 You know, I it's hard. I would say probably fifty percent, but
@@ -2051,16 +2057,22 @@ Yeah, you're very very welcome. Well, the first or the last rather was somewhat 
 Well, the first, you know, just a regular tape recorder would work fine. Even a lot of people, you know, have laptops. Just get a even a cheap microphone and hook it into your laptop. I mean, if you're using Windows, it has a free sound recorder built in. Mac has a free sound recorder built in.
 
 [02:22:42] Art Bell:  
-Can I ask this? Does it have to have the mic hooked up? In other words, if you do, I don't know, several hours on a hard drive with absolutely nothing, not even a mic, are you not going to get the EVP? There has been cases where you get the EVP. We do the mics. I mean, how much rarer is it if you don't use a mic, or how much more frequent is it if you do? I don't know which way.
+Can I ask this? Does it have to have the mic hooked up? In other words, if you do, I don't know, several hours on a hard drive with absolutely nothing, not even a mic, are you not going to get the EVP?
+
+[02:22:56] Brendan Cook:  
+There has been cases where you get the EVP. We do the mics.
+
+[02:23:00] Art Bell:  
+I mean, how much rarer is it if you don't use a mic, or how much more frequent is it if you do? I don't know which way.
 
 [02:23:07] Brendan Cook:  
 Very rare if you don't use a mic.
 
 [02:23:09] Art Bell:  
-Very rare
+Very rare without a mic.
 
-[02:23:09] Brendan Cook:  
-Without a mic, and it leads me to believe that it is some acoustic deal, and a lot of that is because you hear echoes in certain places. If we're in a mausoleum, you can actually hear the voice echo.
+[02:23:10] Brendan Cook:  
+And it leads me to believe that it is some acoustic deal, and a lot of that is because you hear echoes in certain places. If we're in a mausoleum, you can actually hear the voice echo.
 
 [02:23:21] Art Bell:  
 I wonder if it could be that the sound that is produced is actually in the audible range, but that perhaps the entity can only get it. It's so weak that it can only get it right in front of that mic or right involved in that mic, some somehow or another. Does that seem reasonable?
