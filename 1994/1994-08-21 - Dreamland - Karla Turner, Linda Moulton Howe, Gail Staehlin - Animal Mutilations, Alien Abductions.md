@@ -1262,13 +1262,13 @@ The responses of people to these so-called hybrid infants that they're shown and
 So there's no, there's no sense of what they're trying to achieve with that kind of union.
 
 [01:26:50] Karla Turner:  
-Well, I can see a number of reasons they might want to, but again, we're theorizing: to bond us in a certain subordinate position, to convince us on some level that this a benevolent interference, to elicit more cooperation from us. If you're bonded by sharing offspring, that's a pretty close bond. It
+Well, I can see a number of reasons they might want to, but again, we're theorizing: to bond us in a certain subordinate position, to convince us on some level that this a benevolent interference, to elicit more cooperation from us. If you're bonded by sharing offspring, that's a pretty close bond.
 
 [01:27:08] Art Bell:  
-Sure
+It sure is.
 
 [01:27:09] Karla Turner:  
-Is. You're not always in equal relationships in that bond, however. Certainly, there would be, you know, reasons for that kind of approach in the in the setup from their point of view.
+You're not always in equal relationships in that bond, however. Certainly, there would be, you know, reasons for that kind of approach in the in the setup from their point of view.
 
 [01:27:19] Art Bell:  
 All right, on the wild card line, you're on the air with Dr. Turner. Good evening.
