@@ -3457,13 +3457,13 @@ Seems like it's Redding, maybe. I really? Yeah. In
 California?
 
 [02:34:31] Art Bell:  
-I think that might be right. Because
+I think that might be right.
 
 [02:34:32] Caller 51:  
-I'm in
+Because I'm in Hayward.
 
 [02:34:33] Art Bell:  
-Hayward. Are you?
+Are you?
 
 [02:34:33] Caller 51:  
 Yeah, and I'm a biker. I could get there pretty fast.
