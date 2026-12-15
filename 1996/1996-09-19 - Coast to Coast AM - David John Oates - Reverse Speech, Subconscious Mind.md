@@ -2810,7 +2810,7 @@ Okay.
 First time caller line.
 
 [02:45:40] Art Bell:  
-K F M B.
+KFMB.
 
 [02:45:42] Caller 18:  
 Yes. Yes. About the sleep paralysis.

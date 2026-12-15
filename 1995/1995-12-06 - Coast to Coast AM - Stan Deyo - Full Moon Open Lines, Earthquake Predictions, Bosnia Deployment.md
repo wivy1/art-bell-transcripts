@@ -2589,7 +2589,7 @@ A steel boat
 With a lot of steel.
 
 [02:40:54] Art Bell:  
-K K K E X in Portland. K P N W in Eugene. K O M O in Seattle. Excellent. K G A in Spokane. Want to
+KEX in Portland. KPNW in Eugene. KOMO in Seattle. Excellent. KGA in Spokane. Want to
 
 [02:41:08] Caller 40:  
 Make sure they all went up that far.

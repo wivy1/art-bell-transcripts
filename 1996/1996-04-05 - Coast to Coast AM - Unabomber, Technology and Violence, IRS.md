@@ -2467,7 +2467,7 @@ Sure. Oh yeah. Well, they're neat. I mean, I I don't I appreciate the the kind o
 W K P N W
 
 [02:35:51] Caller 43 (Brian):  
-K P N W in Eugene Springfield.
+KPNW in Eugene Springfield.
 
 [02:35:53] Art Bell:  
 And

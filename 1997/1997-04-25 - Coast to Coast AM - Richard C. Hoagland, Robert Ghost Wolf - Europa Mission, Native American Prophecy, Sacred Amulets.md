@@ -2506,7 +2506,7 @@ Art Bell. This is Bill from Richmond, California, right outside of San Francisco
 Yes, sir.
 
 [04:49:24] Caller 27 (Bill):  
-This is K S F O number one.
+This is KSFO number one.
 
 [04:49:28] Art Bell:  
 KSFO. Tell me about it, buddy.
