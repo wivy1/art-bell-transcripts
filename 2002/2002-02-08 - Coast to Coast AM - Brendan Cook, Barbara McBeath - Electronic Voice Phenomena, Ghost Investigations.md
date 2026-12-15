@@ -1355,13 +1355,13 @@ No. God, even in the afterlife, huh? Let's see if it really says that. It does s
 Yeah.
 
 [01:50:11] Art Bell:  
-You are. Let's hear it again. Ah. It's never going to be over, then, is it? Your desires stay the same.
+You are. Let's hear it again. Ah. It's never going to be over, then, is it?
 
 [01:50:28] Barbara McBeath:  
-That's right,
+Your desires stay the same.
 
 [01:50:28] Art Bell:  
-And I bet. Well, I don't even want to comment on what it's like on the other side for smoking. Oh, that was something. As a matter of curiosity, were you at the time smoking?
+That's right. And I bet. Well, I don't even want to comment on what it's like on the other side for smoking. Oh, that was something. As a matter of curiosity, were you at the time smoking?
 
 [01:50:45] Barbara McBeath:  
 No, you can't smoke inside.
