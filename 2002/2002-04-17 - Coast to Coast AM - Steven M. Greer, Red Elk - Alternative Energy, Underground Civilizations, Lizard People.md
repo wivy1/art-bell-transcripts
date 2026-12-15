@@ -2341,32 +2341,5 @@ Good night, my brother.
 [03:51:22] Art Bell:  
 Okay, folks, that's it for tonight. And I know that some of you, a good portion actually, heard and understood what you heard. Others rejected it entirely, but that's the way the world goes. From the High Desert, I'm Art Bell. Good night. Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505, or log on `artbell.com`. Hit the library link to the secure server to order. Call now 1-888-727-5505.
 
-[03:54:00] Jason Walker:  
-I'm Jason Walker. Friendly fire incident in Afghanistan. Four Canadian soldiers are dead, eight wounded when an American warplane dropped two 500-pound bombs on their position. Investigation is underway. President Bush has already called Prime Minister Jean Chrétien to apologize. The president is repeating a call for other countries to assist the U.S. in routing out terrorism worldwide.
-
-[03:54:27] George W. Bush:  
-Wherever global terror threatens the civilized world, we and our friends and our allies will respond and will respond decisively. Every nation that joins our cause is welcome. Every nation that needs our help will have it. No nation can be neutral.
-
-[03:54:50] Jason Walker:  
-At the Virginia Military Institute, Bush also addressed the Middle East crisis.
-
-[03:54:56] George W. Bush:  
-The entire world is witnessing the agonizing cost of this conflict. Now every nation and every leader in the region must work to end terror. All parties have responsibilities. These responsibilities are not easy, but they're clear.
-
-[03:55:17] Jason Walker:  
-Secretary of State Colin Powell now back in Washington following his trip to the Middle East. Officials say he could be going back in the next two to three weeks. This is USA Radio News. An investigation conducted by the El Paso County, Colorado Sheriff's Department concludes that Columbine High student Daniel Rohrbough was shot by a teenage gunman, not a police officer. The family alleged their son was killed by Denver Police Sergeant Daniel O'Shea, but Sheriff spokesman Joe Breister says a radio transmission proves O'Shea did not shoot the boy.
-
-[03:56:51] Joe Breister:  
-Sergeant O'Shea comes on his Metro Nine and says, "Remain calm, maintain your cover. We'll get you a rescue team as soon as possible." What's interesting point out is Sergeant O'Shea is still not on the southwest side of the building, and when that transmission occurs, we're 28 minutes after the fact that we can unequivocally say Daniel Rohrbough is down and not moving.
-
-[03:57:11] Jason Walker:  
-Two Lewisville, Texas kids in court to face murder charges. They've confessed to killing their six-year-old brother. Power companies asking New York residents to conserve electricity. Parts of the Northeast have seen record high temperatures for the last three days. This is USA Radio News. Well, the Senate is set to vote on a bill to open up Alaska's Arctic National Wildlife Refuge. More on that story from USA's John Decker.
-
-[03:58:07] John Decker:  
-Democrats say they remain confident ANWR supporters will be unable to muster the 60 votes needed in the Senate to end a filibuster on the amendment to a broader energy bill. A vote is set for Thursday. The amendment represents a cornerstone of President Bush's national energy plan. Meanwhile, a long stalled border security bill cleared a major hurdle Wednesday when Senator Robert Byrd, who had held it up, agreed not to offer amendments seen as obstacles to quick passage. Senators are now expected to vote this week on the measure. John Decker, USA Radio News, Washington.
-
-[03:58:40] Jason Walker:  
-Fed Chairman Alan Greenspan says he doesn't know what the future holds for the economy, despite the recent positive signs. He does say the struggling global markets could slow down the recovery process. Jason Walker with news on the USA Radio Network.
-
 [03:59:06] Art Bell:  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
