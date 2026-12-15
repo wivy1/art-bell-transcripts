@@ -1945,7 +1945,7 @@ But you have to be somewhat careful of it because it has an irritating effect on
 Let me try this one out on you. This does seem to be true that some people who live lives that you would consider far less than ideal do not come up with arteriosclerosis, or they don't have a heart attack or stroke or get cancer, they seem to live and then live to a ripe old age and then die of whatever. It doesn't happen to them. Where on the other hand, some other people, doctor, are particularly prone to clogged arteries and their counts. I forget what it is. You look at always are high, while other people seem to be able to get away with food murder, and their count remains low and normal, and they just go sailing through life.
 
 [02:30:38] Lorraine Day:  
-Okay. Well, first of all, let's just look at the trends. In 1900, the percentage of all deaths from heart, percentage of the total deaths of people who died in the United States, heart disease was only eight percent.
+Okay. Well, first of all, let's just look at the trends. In 1900, the percentage of all deaths from heart, percentage of the total deaths of people who died in the United States, heart disease was only 8%.
 
 [02:30:54] Art Bell:  
 Oh, I'm not even going to begin to make this argument. I wouldn't even try because I know you're correct. All I'm saying is, why are there these seeming exceptions to the rule?

@@ -256,7 +256,7 @@ Hey, Art. I just want to tell you a little bit about the CMOS in your computer.
 Oh yes. Oh, really?
 
 [00:32:10] Caller 3:  
-Yes. Ninety-nine percent of the personal computers on the market have a real-time clock called the RTC,
+Yes. 99% of the personal computers on the market have a real-time clock called the RTC,
 
 [00:32:16] Art Bell:  
 Right?
@@ -295,7 +295,7 @@ Companies like Dell and whatever else. Oh, that's just great. Economy. All right
 Okay. Thanks, Art.
 
 [00:33:48] Art Bell:  
-Thank you. Take care. Great. Would have cost him four cents. Wildcard line, you're on the air. Hello.
+Thank you. Take care. Great. Would have cost him 4¢. Wildcard line, you're on the air. Hello.
 
 [00:33:57] Caller 4 (Dan):  
 Yeah, Art. This is Dan in Virginia.
