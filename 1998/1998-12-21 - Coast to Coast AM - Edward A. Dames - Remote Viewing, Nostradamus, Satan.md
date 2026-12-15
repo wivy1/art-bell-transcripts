@@ -1181,7 +1181,13 @@ You got the fax the night before, which was the same time.
 I know I did. As a matter of fact, I took the time and trouble to call this guy who faxed me about the sheriff and the parents, and I told him, "Look, how do you account for I got the fax the night before they made the announcement? How can you possibly account for that?" And he couldn't.
 
 [01:23:28] Edward A. Dames:  
-Well, there's a lot of people that work in the sheriff's department, but if things were moving so fast then, if they were overcome by events, but can you imagine where my company would be if- Now this is not a predictive thing, Art. This is an intelligence collection operation. If we had announced that to a child's parents that the child was dead and the child was not - turned up living, now where do you think I would stand? Now, do you- In terms of corporate risk, you know what that means? Really sticking your neck out on a line. So that's what we do in terms of intelligence.
+Well, there's a lot of people that work in the sheriff's department, but if things were moving so fast then, if they were overcome by events, but can you imagine where my company would be if- Now this is not a predictive thing, Art. This is an intelligence collection operation. If we had announced that to a child's parents that the child was dead and the child was not - turned up living, now where do you think I would stand? Now, do you- In terms of corporate risk, you know what that means?
+
+[01:23:59] Art Bell:  
+Of course I do.
+
+[01:24:00] Edward A. Dames:  
+That is really sticking your neck out on a line. So that's what we do in terms of intelligence.
 
 [01:24:06] Art Bell:  
 Yeah, but there are so many things that you should be listing here. Ed, the frogs, for example. My God, it was what? How many years ago now?
