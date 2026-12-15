@@ -266,10 +266,10 @@ Thank you. Well,
 I
 
 [00:18:52] Richard C. Hoagland:  
-Was kind of lapping it up, and poor Peter, I could hear his eyes glazing over, you know, from Arizona. But it was important that Garvin and I established a kind of a rapport at a technical level, among other many levels, as we'll get to as the you know next few minutes progress. So he spent about a half of the two hour long phone call, about an hour, going through all the reasons why we did not have pictures yet that we had requested from our surveyor. The bottom line being that they're in the extended extended mission, they have fewer and fewer people, they have a limited list of targets that they can turn the spacecraft and point to. All
+Was kind of lapping it up, and poor Peter, I could hear his eyes glazing over, you know, from Arizona. But it was important that Garvin and I established a kind of a rapport at a technical level, among other many levels, as we'll get to as the you know next few minutes progress. So he spent about a half of the two hour long phone call, about an hour, going through all the reasons why we did not have pictures yet that we had requested from our surveyor. The bottom line being that they're in the extended extended mission, they have fewer and fewer people, they have a limited list of targets that they can turn the spacecraft and point to.
 
 [00:19:32] Art Bell:  
-Right, I think I get the picture there. Hold on, Richard. We're at the bottom of the hour. Richard C. Hoagland is here, and he's been talking to NASA.
+All right, I think I get the picture there. Hold on, Richard. We're at the bottom of the hour. Richard C. Hoagland is here, and he's been talking to NASA.
 
 [00:19:40] Art Bell:  
 And
@@ -350,10 +350,10 @@ Right.
 I forget what the other. It's been so long since we looked at the list.
 
 [00:25:22] Art Bell:  
-Well, that's all right. You just gave me the top contenders, and they'd be some pretty big ones. All
+Well, that's all right. You just gave me the top contenders, and they'd be some pretty big ones. All right.
 
 [00:25:25] Richard C. Hoagland:  
-Right. The tunnels. If we had stereo of the tunnels, we'd be able to instantly dismiss the sand dune nonsense and get to what they really are, so that's why they were on the list. And you know that kind of reasoning. What was really important is after he finished telling us why we didn't have them from Surveyor,
+The tunnels. If we had stereo of the tunnels, we'd be able to instantly dismiss the sand dune nonsense and get to what they really are, so that's why they were on the list. And you know that kind of reasoning. What was really important is after he finished telling us why we didn't have them from Surveyor,
 
 [00:25:41] Art Bell:  
 Yes.
