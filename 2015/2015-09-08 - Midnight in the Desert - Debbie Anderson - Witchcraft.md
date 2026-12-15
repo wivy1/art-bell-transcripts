@@ -1528,10 +1528,10 @@ Absolutely.
 But as a witch, if you were aware that person was guilty of sin and they were asking your help in some, I I don't know what it might be, but you you might refuse that help based on your ethics as a witch.
 
 [01:40:55] Debbie Anderson:  
-I would probably work harder to help them if I knew that they were guilty of something as
+I would probably work harder to help them if I knew that they were guilty of something as a witch.
 
 [01:40:59] Art Bell:  
-A witch. Really?
+Really?
 
 [01:41:01] Debbie Anderson:  
 Yes. Especially practicing in D.C. Something that I have learned is this week's criminal, and I'm using criminal in Brad's air quotes, was last week’s victim.
