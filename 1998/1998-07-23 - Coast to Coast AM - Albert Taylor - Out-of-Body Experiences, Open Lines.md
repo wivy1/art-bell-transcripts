@@ -1472,7 +1472,7 @@ And so I've always wondered about that.
 All right, well that's a very interesting question. Physical manifestations from something like this, Al.
 
 [01:50:44] Albert Taylor:  
-Her case is is is a little different because a bruise is a negative thing. The body, the spirit, the consciousness, whatever you want to call it, definitely can have an impact on the physical body.
+Her case is a little different because a bruise is a negative thing. The body, the spirit, the consciousness, whatever you want to call it, definitely can have an impact on the physical body.
 
 [01:50:58] Art Bell:  
 Well, I don't know. It might not be. I mean, look at suppose you're imbibing some super libido formula and you incur a bruise. Might be positive.
