@@ -754,7 +754,7 @@ Fifteen days in the Grey Bar Motel, you know, and you know, and and and you know
 I hear you. Well, that's that's definitely qualifying as a bad day, Jim. Definitely driving into a house. My God. I wonder how many of us get warnings of a bad day. I mean, could we become so sensitive that instead of proceeding into the day, we just decide, no, you know, this feels everything about this day. Have you had one of those? Everything about this day feels wrong. I'm just going to stay home, lay on the couch, and watch a little TV. I'm not going to expose myself to the possibility. No, most of us don't do that, do we? Wonder how many people have saved themselves. Of course, you never really know, would you? Even if you had that feeling and you took it easy and nothing happened, you would say, " Well, that was you know, I was kind of dumb, wasn't I? That was dumb. I just I thought it was going to be a bad day and I stayed home and nothing happened." Well, you'll never know, will you? Whether it would have been an awful day, whether it could have been the day you would die, you wouldn't know. A wild card line, number four, I think it is, Christopher in Pueblo, Colorado.
 
 [01:35:27] Caller 16 (Christopher):  
-Yes, first of all, I'd like to say what an honor it is to speak with you, and and how much I I I'm a huge fan of this show since about 1984. I've been listening off and on, but I want to tell you about my my worst and best day in that order.
+Yes, first of all, I'd like to say what an honor it is to speak with you, and and how much I'm a huge fan of this show since about 1984. I've been listening off and on, but I want to tell you about my my worst and best day in that order.
 
 [01:35:44] Art Bell:  
 Okay.

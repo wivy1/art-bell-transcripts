@@ -2165,7 +2165,7 @@ Once you start to begin to believe this, you you're given real pause, and you be
 Very serious.
 
 [01:47:12] Caller 2 (Tim):  
-I'm yeah, I I kind of a little scared with that, but I I think it's a good thing. I you know I I I I'm for truth, you know. I think overall it's better. Well, and
+I'm yeah, I I kind of a little scared with that, but I I think it's a good thing. I you know I'm for truth, you know. I think overall it's better. Well, and
 
 [01:47:24] David John Oates:  
 Look, I understand this gap decision too. I mean, it took me many years to fully grasp it myself. You know, I mean, I'm just basically I'm a typical Aussie from the from the outback, you know, and I'm as scept sceptical as everyone else. And I suddenly found myself in this whole new field, you know, and I'm going, oh my gosh, what does this mean? And it took me it took me many years to really own it and grasp it and say, oh my gosh, this really is real.

@@ -1442,7 +1442,7 @@ Actually, yes, it would have been yesterday. It's the, the 22nd issue of the Tac
 You swear this?
 
 [01:53:42] Caller 21 (Dusty):  
-I I I'll fax you a copy of it.
+I'll fax you a copy of it.
 
 [01:53:45] Art Bell:  
 No, I've got a copy. I mean, if this this must be the picture. God, I've got it here. It shows the. I would say the closest. Let's see if I'm right. There's the $500 and the $350 in a dollars in a blank spot in between.

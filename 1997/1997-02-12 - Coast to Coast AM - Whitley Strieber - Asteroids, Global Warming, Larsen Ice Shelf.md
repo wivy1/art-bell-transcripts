@@ -1643,7 +1643,7 @@ I just want to preface this by saying that I'm a big fan of yours.
 Okay.
 
 [02:30:28] Caller 14:  
-I I I've read *Communion* and a couple of your other books and I saw the movie. But I don't I don't think you're going to like what I have to tell you.
+I've read *Communion* and a couple of your other books and I saw the movie. But I don't I don't think you're going to like what I have to tell you.
 
 [02:30:43] Art Bell:  
 I

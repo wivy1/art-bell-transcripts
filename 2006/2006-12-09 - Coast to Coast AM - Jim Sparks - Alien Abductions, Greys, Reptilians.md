@@ -610,7 +610,7 @@ I started it in I started it almost ten years ago, and it went to. Took a couple
 The book here a couple years ago to, or the manuscript at the time to Granite Publishing, and they're the ones that have it now, and it's published.
 
 [01:23:16] Art Bell:  
-Maybe it was good for you. I I I've written books, and it's very cathartic to read a book to write a book. It it really is to go back over the experiences. It's very cathartic. It's good for you. Anyway, you explained that you were trained by the Greys, and have had dealings with the reptilians. Now, whatever you can, just for a moment,
+Maybe it was good for you. I've written books, and it's very cathartic to read a book to write a book. It it really is to go back over the experiences. It's very cathartic. It's good for you. Anyway, you explained that you were trained by the Greys, and have had dealings with the reptilians. Now, whatever you can, just for a moment,
 
 [01:23:40] Jim Sparks:  
 Sure,
