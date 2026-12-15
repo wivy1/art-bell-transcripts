@@ -2897,7 +2897,7 @@ Let's ask.
 Anybody's had that?
 
 [03:19:20] Art Bell:  
-We're going to ask. All right. We'll find out. Anybody else have that? Canada is going through a definite, gigantic flap right now. UFO sightings in Canada, forty percent. That is gigantic. Now, maybe the UFOs are just sick of the reaction they're getting down here, and they decided to go see what the Canadians would do with it all. I don't know. They're pretty laid back in Canada. For the most part. It's a UFO, eh? Look at that. You know, and not much more than that. Maybe the UFOs operate more easily up there without getting people going as berserk as they do down here in the states. I don't know. East of the Rockies, you're on the air. Hello.
+We're going to ask. All right. We'll find out. Anybody else have that? Canada is going through a definite, gigantic flap right now. UFO sightings in Canada up 40%. That is gigantic. Now, maybe the UFOs are just sick of the reaction they're getting down here, and they decided to go see what the Canadians would do with it all. I don't know. They're pretty laid back in Canada. For the most part. It's a UFO, eh? Look at that. You know, and not much more than that. Maybe the UFOs operate more easily up there without getting people going as berserk as they do down here in the states. I don't know. East of the Rockies, you're on the air. Hello.
 
 [03:20:06] Caller 21:  
 Hi.
