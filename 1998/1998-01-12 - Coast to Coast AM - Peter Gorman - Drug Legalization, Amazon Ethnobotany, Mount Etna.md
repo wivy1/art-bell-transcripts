@@ -1823,10 +1823,10 @@ And I wanted to tell you about a case that I investigated here on the subject of
 Okay. Are you an officer of the law?
 
 [02:41:38] Caller 26 (Jim):  
-Yes, I
+Yes, I am.
 
 [02:41:39] Art Bell:  
-Am. I had a feeling. Go right ahead.
+I had a feeling. Go right ahead.
 
 [02:41:42] Caller 26 (Jim):  
 November 26, 1979, at 10:50 p.m. Here in Grays Harbor County, we had an object come down. It was seen over a distance of 40 miles. It stopped traffic in both directions on the highway. I was able to go back and speak to witnesses, probably oh six or seven years after the fact, and I located two dozen witnesses. There's two parts to this event: the object crashed, and the local newspaper headline the next day said UFO crashes in Elk River. And it went on for three days. There was a search and all that. I ended up sending in my FOIA requests and approached NORAD, other organizations, and basically they state that it never happened.
