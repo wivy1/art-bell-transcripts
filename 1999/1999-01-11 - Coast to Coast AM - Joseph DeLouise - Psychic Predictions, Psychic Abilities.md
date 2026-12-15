@@ -2656,7 +2656,7 @@ The question is just an open one that I haven't only wondered about you, Joseph,
 Oh, in other words, I can accuse you of causing a big event, causing the floods.
 
 [02:39:27] Art Bell:  
-No, absolutely, you can, and I I'll tell you I don't necessarily
+No, absolutely, you can, and I'll tell you I don't necessarily
 
 [02:39:32] Joseph DeLouise:  
 But you didn't do it alone. You did it with thousands of other people,
