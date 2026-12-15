@@ -1603,13 +1603,13 @@ In.
 All right. Would you like to give that number out?
 
 [02:40:11] Hugh Ross:  
-Sure. That's six two six three three five one four eight zero.
+Sure. That's 626-335-1480.
 
 [02:40:18] Art Bell:  
 One more time, twice always with numbers. People are writing down, scrambling.
 
 [02:40:22] Hugh Ross:  
-Six two six three three five one four eight zero.
+626-335-1480.
 
 [02:40:28] Art Bell:  
 Well, it has been. instructional to have the two of you on tonight, and very different for me, as you might imagine. And I can't tell you how much I appreciate your staying up this late.
