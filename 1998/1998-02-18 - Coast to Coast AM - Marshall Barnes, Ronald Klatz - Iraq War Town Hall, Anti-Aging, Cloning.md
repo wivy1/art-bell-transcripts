@@ -365,10 +365,10 @@ My great pleasure to be on your show, Art. You're very well respected in many di
 Well, thank you. Where are you located, Doctor?
 
 [00:41:26] Ronald Klatz:  
-Well, I'm with the American Academy of Anti-Aging Medicine right now. I'm at their headquarters in Chicago, Illinois. All
+Well, I'm with the American Academy of Anti-Aging Medicine right now. I'm at their headquarters in Chicago, Illinois.
 
 [00:41:32] Art Bell:  
-Right. I heard somebody, I think, wrote to me about you, and they said that Doctor Klatz believes that if you can stay alive for the next 30 years, make it 30 years, that there is some great possibility that we may stop the clock at about that point. Any truth to that?
+All right. I heard somebody, I think, wrote to me about you, and they said that Doctor Klatz believes that if you can stay alive for the next 30 years, make it 30 years, that there is some great possibility that we may stop the clock at about that point. Any truth to that?
 
 [00:41:56] Ronald Klatz:  
 There's a great deal of truth to that statement, Art. Technologies that are under development right now by biomedical technology companies in the United States and around the world are bearing unbelievably exciting fruits. Technologies that literally will allow us to reset the very genetic programming within the cells itself, and by doing such, we will be able to eliminate most, if not all, the degenerative diseases of aging that we have come to expect as normal consequences of the aging process.
