@@ -347,7 +347,7 @@ Forgot his briefcase at Burbank Airport. So Derrel and I volunteered to go pick 
 Night turned into now, a very populated area.
 
 [00:47:17] Roger Leir:  
-It's quite well populated, but there are some barren hillsides that border the freeway in that section, and the traffic was let's say light for the Ventura freeway. There wasn't that much traffic, but when this happened, everybody sort of came to a screeching halt. Derrel and I turned around, looked each other, because right next to us, to our left or north of the freeway, over the hills, somewhere between eight hundred and a thousand feet in the air, was a brilliant gold, most beautiful ball light that I've ever seen in my life, and it was trailing this pure white tail, and at the end of the tail there were what appeared to be sparks. So again, as I said, we were absolutely dumbfounded, and Derrel and I looked at each other. This probably went on for maybe twenty, twenty-five seconds, and then it just went out.
+It's quite well populated, but there are some barren hillsides that border the freeway in that section, and the traffic was let's say light for the Ventura freeway. There wasn't that much traffic, but when this happened, everybody sort of came to a screeching halt. Derrel and I turned around, looked each other, because right next to us, to our left or north of the freeway, over the hills, somewhere between 800 and 1,000 feet in the air, was a brilliant gold, most beautiful ball light that I've ever seen in my life, and it was trailing this pure white tail, and at the end of the tail there were what appeared to be sparks. So again, as I said, we were absolutely dumbfounded, and Derrel and I looked at each other. This probably went on for maybe twenty, twenty-five seconds, and then it just went out.
 
 [00:48:24] Art Bell:  
 Was this object obviously, from what you describe, one might conclude you were looking at a reentering object of some sort?
@@ -395,7 +395,7 @@ No sound whatsoever.
 No sound. Would you? Is there any way that you could estimate the distance from you? You were talking about it possibly impacting a hill.
 
 [00:51:22] Roger Leir:  
-I would say again, I do a bit of flying, so I have some judge of distance even at night. I would say it was between eight hundred and a thousand feet above the terrain, and then probably from us, probably certainly not over about twelve hundred feet.
+I would say again, I do a bit of flying, so I have some judge of distance even at night. I would say it was between 800 and 1,000 feet above the terrain, and then probably from us, probably certainly not over about twelve hundred feet.
 
 [00:51:41] Art Bell:  
 All right.
@@ -794,7 +794,7 @@ I'm in Modesto.
 Modesto. Yes. Uh huh. Where were you when you saw this?
 
 [01:40:21] Caller 1 (Mausi):  
-Well, my wife and I were coming back from L.A., going up the mountain, and from what I understand is, Roger Leir was going down the mountain, going, I believe south, because he said the object was about eight hundred to a thousand feet above him. As we came up the hill, it's exactly as he said. In an instant, it just turned into daytime. The entire field of view, front to back, left to right, was completely illuminated, and an object flew directly over us.
+Well, my wife and I were coming back from L.A., going up the mountain, and from what I understand is, Roger Leir was going down the mountain, going, I believe south, because he said the object was about 800 to 1,000 feet above him. As we came up the hill, it's exactly as he said. In an instant, it just turned into daytime. The entire field of view, front to back, left to right, was completely illuminated, and an object flew directly over us.
 
 [01:40:53] Art Bell:  
 Did it have any discernible shape?

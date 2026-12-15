@@ -236,7 +236,7 @@ It could be a message to those who understand and believe and wish to survive.
 Yes.
 
 [00:19:06] Art Bell:  
-It could be a lot of things, and I guess I I'm sorry to take the negative side of things, but you know I wrote a book called The Quickening, which really parallels or talks about what I believe to be coming, and I think it is as clear as clear can be economically, politically, socially, environmentally, oh boy, you name it. In every single category, we're moving rapidly towards something. I am not a prophet, and so I have never said what that something is because, frankly, I don't know.
+It could be a lot of things, and I guess I'm sorry to take the negative side of things, but you know I wrote a book called The Quickening, which really parallels or talks about what I believe to be coming, and I think it is as clear as clear can be economically, politically, socially, environmentally, oh boy, you name it. In every single category, we're moving rapidly towards something. I am not a prophet, and so I have never said what that something is because, frankly, I don't know.
 
 [00:19:43] Lori Toye:  
 Well, and many other people too are voicing this, Art. I know you know just around town here in little Payson, many people talk about you know that they do sense that something's going on.

@@ -2126,7 +2126,7 @@ That's the first I've heard.
 Oh no, I know that's so. And then I've also heard about this haze, and I hadn't heard that they were burning to clear land for farming, but it could be that they've done that, of course, down in the rainforest, right, on a continuing basis. So it could be that.
 
 [02:09:31] Caller 22 (Marco):  
-And well, that that that bears to mind global warming and what have you, and you know, the sun bearing down, we're going to melt.
+And well, that bears to mind global warming and what have you, and you know, the sun bearing down, we're going to melt.
 
 [02:09:42] Art Bell:  
 Oh please, we're going to melt.

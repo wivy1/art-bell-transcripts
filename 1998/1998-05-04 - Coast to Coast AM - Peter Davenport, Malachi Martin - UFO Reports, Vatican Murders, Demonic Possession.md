@@ -1478,7 +1478,7 @@ Is this the Arctic Circle?
 Antarctic. The Antarctic.
 
 [01:48:45] Malachi Martin:  
-Well, that that that is very interesting. At least I find it very relevant and interesting. There is, you see, don't I think that all of us, without going to extremes, we all have a feeling that something huge
+Well, that is very interesting. At least I find it very relevant and interesting. There is, you see, don't I think that all of us, without going to extremes, we all have a feeling that something huge
 
 [01:49:01] Art Bell:  
 Is coming,
