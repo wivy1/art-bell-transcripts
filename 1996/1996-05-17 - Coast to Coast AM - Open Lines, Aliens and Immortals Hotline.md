@@ -2211,13 +2211,7 @@ Sauteed in a cream sauce. It's very good.
 No, they don't. Yes,
 
 [01:58:35] Caller 33 (TJ):  
-It
-
-[01:58:35] Art Bell:  
-Comes to
-
-[01:58:35] Caller 33 (TJ):  
-Minneapolis.
+It comes to Minneapolis.
 
 [01:58:36] Art Bell:  
 No, oh, come on.
