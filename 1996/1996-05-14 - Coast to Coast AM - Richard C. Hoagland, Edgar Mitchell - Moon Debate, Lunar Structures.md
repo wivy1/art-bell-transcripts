@@ -263,19 +263,7 @@ Or or portions of it or whatever.
 Okay, let's paint some a picture. Let me paint a picture here for a couple of minutes with our audience. Let's pin down exactly what we're talking about. If you look up at the full moon, right in the center, both vertically and horizontally, the center, and just to the left and down, not 15 degrees down, about three degrees, you get the area that we're talking about to center the moon. The Apollo 14 landing was the Fra Mauro area.
 
 [00:32:37] Richard C. Hoagland:  
-South
-
-[00:32:37] Edgar Mitchell:  
-Of the
-
-[00:32:37] Richard C. Hoagland:  
-Bright
-
-[00:32:38] Edgar Mitchell:  
-Ray
-
-[00:32:38] Richard C. Hoagland:  
-Crater Copernicus,
+South of the bright-ray crater Copernicus.
 
 [00:32:39] Edgar Mitchell:  
 Yeah, just a bit south of Copernicus, and a little bit to the east of Copernicus. The Apollo 12 mission was almost directly south of Copernicus. We're just a bit east of that. We're a couple hundred miles apart, or maybe a little more. The immediate location of Apollo 14. Let's picture this. Picture a strip about a mile or a mile and a half running east to west, slightly tilted northeast southwest. About a mile and a half long and maybe a hundred a hundred yards wide. Now that little rectangular strip represents the area of investigation of the Apollo 14 crew.
@@ -376,32 +364,11 @@ Well, we were we were Richard was trying to make his case here that what we're o
 [00:41:34] Richard C. Hoagland:  
 All right. May I say something? There are a couple of assumptions in in your description, Ed, that were not in my description. One is the the altitude. We don't know for sure what the altitude of of this proposed dome structure is. The the perisicilian altitude or the perilune of the of the command lunar module combination when they brought you down to that orbit was about fifty thousand feet. You're right, so that's ten miles roughly. So let's presume that the top parts of this are lower than that. That's consistent with hair text analysis and some other geometry. So you need not have, you know, encountered this on that low orbit prior to the to the actual descent, or on any on any other mission. The the when you say no physical effects, there are a wide variety of other observations from the Apollo missions, which are now consistent with this model. The most intriguing of which being the seismic data, beginning on Apollo 11 and really getting you know in stride on Apollo 12, the AlSEP seismometers, the Lunar Science Packages that were left behind on the Moon, powered by these radioisotope thermoelectric generators that lasted for years until NASA arbitrarily turned them all off back in 1978. They sent miles and miles and miles of data, and I had long discussions prior to the missions as science advisor to Cronkite and the CBS with Gary Latham, who was the PI out of Columbia, regarding the seismic data he expected from these seismometers at the various landing sites across the surface of the Moon. And the major anomaly that was detected immediately on 11 and discounted because it was so bizarre, and then encountered again on the Apollo 12 mission with that seismometer, and continued through the rest of the missions which carried seismometers, which you left, was this remarkable ringing effect where the moon, when it was struck by either meteors or meteorites or spent rocket stages, the S4B from the from from the launch was used as a kind of an impactor on many missions. The impact would generate ringing like a bell for hours and hours in the lunar seismic data.
 
-[00:44:01] Edgar Mitchell:  
-And
-
 [00:44:01] Richard C. Hoagland:  
-I have literally stacks of papers from the lunar science conferences.
+And I have literally stacks of papers from the lunar science conferences.
 
 [00:44:06] Edgar Mitchell:  
-Okay, but
-
-[00:44:06] Richard C. Hoagland:  
-Where where did that
-
-[00:44:07] Edgar Mitchell:  
-End? Why
-
-[00:44:08] Richard C. Hoagland:  
-That is
-
-[00:44:09] Edgar Mitchell:  
-Consistent with
-
-[00:44:10] Richard C. Hoagland:  
-The
-
-[00:44:10] Edgar Mitchell:  
-Structure?
+Okay, but go ahead and tie that in to why that is consistent with the structure, though.
 
 [00:44:10] Richard C. Hoagland:  
 Because if we're looking at a glass trestle-like material, we're looking at glass structure, which has a very low Q. No, it resonates and transmits sound very efficiently. Then that would that would be consistent with what we're seeing in the seismic data. The other thing that's interesting is the most.
