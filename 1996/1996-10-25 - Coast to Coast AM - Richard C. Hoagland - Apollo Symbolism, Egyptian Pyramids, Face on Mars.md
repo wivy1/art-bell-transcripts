@@ -245,25 +245,10 @@ Going back thirty years, carefully socked away in the Oklahoma City University a
 All right, I can go along with that. All right, then what data has changed? Ah,
 
 [00:18:49] Richard C. Hoagland:  
-That's what we're going
-
-[00:18:50] Art Bell:  
-To
-
-[00:18:50] Richard C. Hoagland:  
-Take
-
-[00:18:50] Art Bell:  
-The
-
-[00:18:50] Richard C. Hoagland:  
-Morning to go through step by step.
-
-[00:18:52] Art Bell:  
-I
+That's what we're going to take the morning to go through step by step.
 
 [00:18:53] Richard C. Hoagland:  
-Want to do this in a very orderly way because it's going to be hard to follow without the images. And since most people in America are not going to be able to get to the Cape and to show up for these demonstrations on both coasts, and I'll get to what I mean by that in a minute.
+I want to do this in a very orderly way because it's going to be hard to follow without the images. And since most people in America are not going to be able to get to the Cape and to show up for these demonstrations on both coasts, and I'll get to what I mean by that in a minute.
 
 [00:19:06] Art Bell:  
 Got a lot of listeners in Florida, so
