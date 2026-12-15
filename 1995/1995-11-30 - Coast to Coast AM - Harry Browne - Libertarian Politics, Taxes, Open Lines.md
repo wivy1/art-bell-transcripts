@@ -1885,16 +1885,10 @@ So what I'm saying here is, is I got into a big dispute with the welfare departm
 All right, listen, dear. I'm we're gonna have to end it. I'm sorry. The clock is the clock.
 
 [02:47:18] Caller 21 (Christie):  
-I know. I was gonna. I
-
-[02:47:19] Art Bell:  
-Was just gonna
-
-[02:47:20] Caller 21 (Christie):  
-Kind of comment on
+I know. I was gonna... I was just gonna kind of comment on that. Maybe try to call back tomorrow.
 
 [02:47:21] Art Bell:  
-That. Maybe try to call back tomorrow. Listen, the show is over. So call back tomorrow. Say good night, America.
+Listen, the show is over. So call back tomorrow. Say good night, America.
 
 [02:47:25] Caller 21 (Christie):  
 Good night, America, and God bless.
