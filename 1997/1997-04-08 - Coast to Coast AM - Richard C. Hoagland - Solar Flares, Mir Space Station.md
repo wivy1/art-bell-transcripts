@@ -806,10 +806,10 @@ Right,
 Well,
 
 [00:37:03] Richard C. Hoagland:  
-And Jaroff is going to have to answer for it at
+And Jaroff is going to have to answer for it at some level.
 
 [00:37:06] Art Bell:  
-Some level. Keep me informed on how that goes. And we've got to go. But Richard, thank you so much for the report. And in the next few days or next week, we'll have you back after this has occurred, and we'll see what happens. We'll talk about it. Well,
+Keep me informed on how that goes. And we've got to go. But Richard, thank you so much for the report. And in the next few days or next week, we'll have you back after this has occurred, and we'll see what happens. We'll talk about it. Well,
 
 [00:37:22] Richard C. Hoagland:  
 The key thing here is it's occurring at 19.5. That physics is unfortunately alive and well, and is being confirmed and there is more. So stay tuned.
