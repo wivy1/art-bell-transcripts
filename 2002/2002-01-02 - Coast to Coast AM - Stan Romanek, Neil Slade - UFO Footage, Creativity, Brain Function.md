@@ -1808,7 +1808,13 @@ And that was my experience.
 I thought you were going to say that.
 
 [02:03:44] Neil Slade:  
-Back to should we you know again after being poked fun at by Randi's group I said okay well you know I say you can see these things and make alien contact if you turn on your frontal lobes I'm going to do it stand in it I'm going to do it okay so it took me eight weeks and the way I you know I did it on a couple of different levels. I did it visually, using visualization, which is a function of the frontal lobes. Every day I said to myself and I visualized with imagery, seeing an object in the sky that was not a plane, that was not a balloon, that was not a bird. I went through all kinds of different scenarios, and I'd be taking my dogs for a walk, and I would visualize an object. The second thing I did, and I think this was pretty important, is I carried a camera around with me. If I walked outside my front door, I made sure I had a camera in my pocket, either a video camera or a still camera. And I had a video camera that I stuck under my car seat. In other words, it was part of the experiment. It was part of the experiment.
+Back to should we you know again after being poked fun at by Randi's group I said okay well you know I say you can see these things and make alien contact if you turn on your frontal lobes I'm going to do it stand in it I'm going to do it okay so it took me eight weeks and the way I you know I did it on a couple of different levels. I did it visually, using visualization, which is a function of the frontal lobes. Every day I said to myself and I visualized with imagery, seeing an object in the sky that was not a plane, that was not a balloon, that was not a bird. I went through all kinds of different scenarios, and I'd be taking my dogs for a walk, and I would visualize an object. The second thing I did, and I think this was pretty important, is I carried a camera around with me. If I walked outside my front door, I made sure I had a camera in my pocket, either a video camera or a still camera. And I had a video camera that I stuck under my car seat.
+
+[02:05:07] Art Bell:  
+In other words, it was part of the experiment.
+
+[02:05:09] Neil Slade:  
+It was part of the experiment.
 
 [02:05:10] Art Bell:  
 You were waiting for this.
