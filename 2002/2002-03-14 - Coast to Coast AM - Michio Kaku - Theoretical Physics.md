@@ -1027,10 +1027,7 @@ Yikes!
 You would still feel everything in your body until the final the final switch, the final switch is then made, whereby you have nothing left inside your cranial system, but everything is in silicon on the other tabletop.
 
 [01:06:21] Art Bell:  
-And so you are now
-
-[01:06:24] Michio Kaku:  
-Fully conscious inside the body of a robot.
+And so you are now fully conscious inside the body of a robot.
 
 [01:06:26] Art Bell:  
 I understand, but what you were is now just lifeless.
