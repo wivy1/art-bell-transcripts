@@ -105,19 +105,13 @@ Right.
 It would almost seem that the those abduction experiences involving physical examinations and things like that may not be specifically genetic engineering at all. It it almost looks like we are being bred like we would breed a herd of cattle. In other words, people being tested, examined, and so forth, for something else that's coming. In a nutshell, I would make an analogy like this: that we have larvae, for example, that lives in a water dimension, and later on it transforms into a dragonfly that lives in a totally different air dimension. And I hypothesize, and this is just a summary statement, that perhaps the dragonflies are the entities, and they're returning to care for and warn the larvae, humans, that they are polluting the pond, the earth, so badly that the larvae's existence is in danger. No more larvae, no more dragonflies, and this would explain the abduction NDE similarities. The entities' great concern about Earth's ecology and its attempts to monitor and preserve the human form for the next plane of existence.
 
 [00:22:30] Art Bell:  
-That's very
+That's very good.
 
 [00:22:30] Raymond E. Fowler:  
-Good. They, we are they, and
+They, we are they, and
 
 [00:22:34] Art Bell:  
-They
-
-[00:22:34] Raymond E. Fowler:  
-Are
-
-[00:22:35] Art Bell:  
-Us.
+They are us.
 
 [00:22:35] Raymond E. Fowler:  
 They are us, and no more us, no more them.
