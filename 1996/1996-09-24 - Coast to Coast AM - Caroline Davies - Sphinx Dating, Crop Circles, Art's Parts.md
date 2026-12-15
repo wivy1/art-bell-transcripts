@@ -1863,19 +1863,10 @@ Well, I I try to look at both, and while Graham's work and Robert Buvall's very 
 Yes, it
 
 [01:46:54] Art Bell:  
-Is on the mechanical kind of side of things. There is another side to these. You know, what are they, Caroline? Are these monuments? Are these? I mean, the old idea was that the the pyramids were burial places for pharaohs and kings and such. I
-
-[01:47:13] Unknown Speaker 9:  
-Don't
+Is on the mechanical kind of side of things. There is another side to these. You know, what are they, Caroline? Are these monuments? Are these? I mean, the old idea was that the the pyramids were burial places for pharaohs and kings and such.
 
 [01:47:13] Caroline Davies:  
-Personally believe that.
-
-[01:47:15] Art Bell:  
-I'm not saying that's
-
-[01:47:16] Caroline Davies:  
-Not the truth.
+I don't personally believe that. I'm not saying that's not the truth.
 
 [01:47:17] Art Bell:  
 I understand. What do you think? Well,
@@ -1884,7 +1875,7 @@ I understand. What do you think? Well,
 Well, I think that they. I think that they have to serve multi-level purposes, such as we have multi-dimensional purposes. You know, and I think that even people's individual abilities can serve them either in a you know fully expanded way, so they've got full sight, or in a very limited way. I think these monuments are monuments. I think they're reminders. I think we can put a lot of different meanings to them. I think that they have important latitudal, longitudinal messages in them. I think they were used for technical reasons, and I think alongside of that, there is a spiritual access to them, and maybe that's what we we can aspire to when we get a grasp on this about what balance is. You know, we've had an industrial time where we haven't, or we've been losing the balance of, you know, a positive spiritual life. And you know, maybe that's one of the things we can garner from these areas. I mean, certainly when I'm going around and photographing ancient sites, you know, some people say, "Why are you photographing these old stones?" And I'm just hoping that when I get my bodies of works together and people are viewing them, that in some way they can be touched by something beautiful.
 
 [01:48:32] Art Bell:  
-What would you say to somebody who would say, " Oh man, all this is too touchy-feely for me. What a bunch of baloney! This is rock. It's just rock. You go over there and have a spiritual experience. It's all in your own head.
+What would you say to somebody who would say, " Oh man, all this is too touchy-feely for me. What a bunch of baloney! This is rock. It's just rock. You go over there and have a spiritual experience. It's all in your own head."
 
 [01:48:45] Caroline Davies:  
 Uh huh.
@@ -2111,10 +2102,10 @@ I was a sailor, I was born upon the tide. the sea, I did a bite. I sailed a scho
 [02:03:25] Music:  
 I
 
-[02:03:29] Unknown Speaker 10:  
+[02:03:29] Unknown Speaker 9:  
 Was a dam builder across a river deep and wide, where steel and water did collide. A place called Boulder on the wild Colorado. This is CBC. They've buried me in that gray tomb that knows no sound, but I'm still around.
 
-[02:04:01] Unknown Speaker 11:  
+[02:04:01] Unknown Speaker 10:  
 Hello.
 
 [02:04:02] Ross Mitchell:  
@@ -2390,7 +2381,7 @@ Yeah.
 [02:21:38] Art Bell:  
 About the way they are proceeding to be shortly opening all of this. Do you share that?
 
-[02:21:45] Unknown Speaker 12:  
+[02:21:45] Unknown Speaker 11:  
 Not,
 
 [02:21:45] Caroline Davies:  
@@ -2477,7 +2468,7 @@ Yes.
 [02:26:56] Caroline Davies:  
 Oh, yeah. And we had him restructure the face from what is left now, and it's certainly not the same face that has been attributed to the building of this thing, which is the Pharaoh Chephren.
 
-[02:27:09] Unknown Speaker 13:  
+[02:27:09] Unknown Speaker 12:  
 Right.
 
 [02:27:10] Caroline Davies:  
@@ -2594,7 +2585,7 @@ Right.
 [02:31:42] Caller 37:  
 What was that?
 
-[02:31:43] Unknown Speaker 14:  
+[02:31:43] Unknown Speaker 13:  
 Tells
 
 [02:31:44] Caller 37:  
@@ -3014,7 +3005,7 @@ I do. I do. Really? Of course I do.
 [02:50:38] Art Bell:  
 Really?
 
-[02:50:39] Unknown Speaker 15:  
+[02:50:39] Unknown Speaker 14:  
 You know. So.
 
 [02:50:40] Art Bell:  
@@ -3044,7 +3035,7 @@ I promise that I will use common sense and I will not lie to the American public
 [02:51:27] Art Bell:  
 Well, that's a hell of a promise.
 
-[02:51:29] Unknown Speaker 15:  
+[02:51:29] Unknown Speaker 14:  
 Yeah, isn't it, Dole?
 
 [02:51:30] Art Bell:  
@@ -3179,7 +3170,7 @@ It seems like your show would have more on reincarnation.
 [02:55:39] Art Bell:  
 Do
 
-[02:55:39] Unknown Speaker 16:  
+[02:55:39] Unknown Speaker 15:  
 You ever
 
 [02:55:40] Caller 47 (John):  
@@ -3254,7 +3245,7 @@ Mm-hmm. That's what it sounds like to me.
 [02:59:18] Art Bell:  
 Well, at this point, though, it's a simple disciplinary thing. I mean, the school has a policy. A six-year-old kissed kissed a six-year-old on the cheek, and sexual harassment.
 
-[02:59:31] Unknown Speaker 17:  
+[02:59:31] Unknown Speaker 16:  
 God,
 
 [02:59:33] Caller 48 (Keith):  
@@ -3308,7 +3299,7 @@ Yeah.
 [03:03:24] Caller 49:  
 How's this going to affect the nursery rhymes in the future? How about something like this? Oh no. Georgie Porgie, pudding pie, kissed the girls and made them seek legal representation in a class-action sexual harassment lawsuit.
 
-[03:03:40] Unknown Speaker 18:  
+[03:03:40] Unknown Speaker 17:  
 Oh my God.
 
 [03:03:44] Art Bell:  
