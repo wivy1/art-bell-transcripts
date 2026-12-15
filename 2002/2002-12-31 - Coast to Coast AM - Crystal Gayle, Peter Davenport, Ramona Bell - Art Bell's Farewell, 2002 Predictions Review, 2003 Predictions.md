@@ -1396,7 +1396,13 @@ Not a bad thing to do, I'm telling you. This, I think that Pahrump is going to b
 And got their own water.
 
 [02:13:24] Art Bell:  
-And we've got superb water. We could bottle the water out here. We've got the second largest aquifer in the U.S., right about thirty feet underground, and if Bugsy Siegel had come here instead of Las Vegas, Las Vegas would be here and it would have water. So I, you know, I think that definitely something to think about. Yeah, I think you know if you get a chance to grab some property here, it's a good move. You know, we're definitely looking into it. It's the one thing God's not making any more of.
+And we've got superb water. We could bottle the water out here. We've got the second largest aquifer in the U.S., right about thirty feet underground, and if Bugsy Siegel had come here instead of Las Vegas, Las Vegas would be here and it would have water. So I, you know, I think that definitely something to think about. Yeah, I think you know if you get a chance to grab some property here, it's a good move.
+
+[02:13:55] Caller 23 (Scott):  
+You know, we're definitely looking into it.
+
+[02:13:56] Art Bell:  
+It's the one thing God's not making any more of.
 
 [02:13:58] Caller 23 (Scott):  
 That's true.
