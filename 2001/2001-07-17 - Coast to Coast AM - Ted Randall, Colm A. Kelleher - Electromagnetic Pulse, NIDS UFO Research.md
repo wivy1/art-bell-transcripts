@@ -1321,10 +1321,10 @@ That's. I just wanted
 That and occasional painkillers.
 
 [02:15:36] Caller 1 (Christine):  
-Well, those help too, but I just wanted to give you my best wishes and hope for everybody to you know direct our positive energy towards
+Well, those help too, but I just wanted to give you my best wishes and hope for everybody to you know direct our positive energy towards you.
 
 [02:15:45] Art Bell:  
-Sweet. Thank you.
+That's very sweet. Thank you.
 
 [02:15:46] Caller 1 (Christine):  
 Okay, thank you. Goodbye.
@@ -2519,7 +2519,13 @@ Yeah, but I would advise people to put cloth between themselves and the aluminum
 All right, dear. Thank you. And you know, normally something like that is so outrageous that you just laugh. Except for the Pravda report here, an amazing report straight from Pravda. Check it out yourself. And they, the person who wrote this, ends by citing a true Roman proverb: "Time reveals all things." Don't believe me? Time reveals all things. West of the Rockies, you're on the air. Hello.
 
 [03:05:05] Caller 16:  
-Hey, how you doing? I'm doing. You're doing.
+Hey, how you doing?
+
+[03:05:06] Art Bell:  
+I'm doing.
+
+[03:05:07] Caller 16:  
+You're doing.
 
 [03:05:08] Art Bell:  
 I'm doing.
@@ -2540,10 +2546,10 @@ What? Wait a minute. Where is out here?
 Flagstaff, Arizona.
 
 [03:05:21] Art Bell:  
-Flagstaff.
+Flagstaff. All right.
 
 [03:05:22] Caller 16:  
-All right. Yeah. No, you said high desert. Where are you?
+Yeah. No, you said high desert. Where are you?
 
 [03:05:24] Art Bell:  
 Pahrump, Nevada, which is about, oh, 2,650. You're probably higher than that.
