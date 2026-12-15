@@ -14,7 +14,13 @@ From the high desert in the Great American Southwest, I bid you all good evening
 Yes, I am.
 
 [00:05:27] Art Bell:  
-Okay, good. I just I wanted to keep everything linear, you know, kind of the way it was last week. Yep. And so we began with your voice, and we started to do your report, and then boom.
+Okay, good. I just I wanted to keep everything linear, you know, kind of the way it was last week.
+
+[00:05:32] Whitley Strieber:  
+Yep.
+
+[00:05:32] Art Bell:  
+And so we began with your voice, and we started to do your report, and then boom.
 
 [00:05:40] Whitley Strieber:  
 Well, we're going to begin with my voice again tonight, but this time we're going to go shortly to Peter Davenport. Well, and we all know what's going on.
@@ -26,10 +32,10 @@ Yes, that's right. So Whitley, hang tight. Give us just a little idea. We're goi
 Going to Glenrock, Wyoming later to listen to one of the. I think it's probably one of the places in the United States where there has been more sightings and close encounters than practically anywhere, and it's so far totally unknown. It's an amazing story, and we will end the Glenrock story by listening to the audio from a piece of videotape that was made by some of the witnesses who will be on the air. They did not know that they were during this videotape. It was literally made during missing time, and right at the end of the tape, there's a fascinating moment when one of them seems to lapse into a totally unknown language. It's a really interesting piece of tape.
 
 [00:06:42] Art Bell:  
-Okay, so we'll do that. We'll doctor, a very famous doctor, Roger Leir. Doctor Roger Leir.
+Okay, so we'll do that. We'll talk to a doctor, a very famous doctor, Roger Leir.
 
 [00:06:49] Whitley Strieber:  
-After that, and possibly the surgeon who did my surgery. If he can get, he's I believe he's at the hospital now. And if he can get some time off duty, he will call in.
+Doctor Roger Leir after that, and possibly the surgeon who did my surgery. If he can get, he's I believe he's at the hospital now. And if he can get some time off duty, he will call in.
 
 [00:07:00] Art Bell:  
 And then if we have any time left, we can talk about Mexico. And you just heard the story I read about Chile.
@@ -782,16 +788,19 @@ And then as you're watching the rainbow cloud, all of a sudden at the top of the
 So in other words, you all four of you, is that correct?
 
 [01:27:45] Marla Hendricks:  
-Four of us, right?
+Yep, four of us. Right.
 
 [01:27:46] Art Bell:  
-Actually, did taping Whitley. How long is the videotape?
+Actually did taping. Whitley, how long is the videotape?
 
 [01:27:51] Whitley Strieber:  
 It's about ninety seconds.
 
-[01:27:52] Marla Hendricks:  
-About ninety seconds in total. And you can hear each of us talking and saying, "Oh gosh, it's just beautiful," you know, because of the colors and everything. Right. And not one of us remember videotaping.
+[01:27:52] Art Bell:  
+About ninety seconds in total.
+
+[01:27:54] Marla Hendricks:  
+And you can hear each of us talking and saying, "Oh gosh, it's just beautiful," you know, because of the colors and everything. Right. And not one of us remember videotaping.
 
 [01:28:02] Art Bell:  
 All right, I want to finish this up. We're at the top of the hour, so everybody hold tight through the break, and we will be back. And we've got Marla Hendricks, Jamie Eager, both Glenrock people. As the saga of Glenrock continues, we'll finish up in a moment. My guest throughout the night tonight is Whitley Strieber, and you will hear his story and the story of implants. Roger Leir, Dr. Roger Leir, who's been a pioneer implant surgeon, is going to be our guest shortly.
