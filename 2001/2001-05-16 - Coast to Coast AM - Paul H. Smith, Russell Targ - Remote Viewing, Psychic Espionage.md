@@ -510,7 +510,7 @@ Or you can find what stock to buy. You can also find a way to stop your mental c
 How are the two of you doing in the market?
 
 [00:54:10] Paul H. Smith:  
-Well, actually, I'm engaged in a preliminary, you know, the assessment valuation part of an experiment in stock picking using what we call associative remote viewing. Although we haven't put money on a stock yet, partly because it's been a down market. I've hit eight out, well, 80 percent essentially, eight out of ten tries.
+Well, actually, I'm engaged in a preliminary, you know, the assessment valuation part of an experiment in stock picking using what we call associative remote viewing. Although we haven't put money on a stock yet, partly because it's been a down market. I've hit eight out, well, 80% essentially, eight out of ten tries.
 
 [00:54:31] Art Bell:  
 Oh, really?
@@ -689,7 +689,7 @@ Well-
 Or does it?
 
 [01:06:43] Paul H. Smith:  
-I always tell people that there's a 10 percent chance that they may still be doing it, and it's way down deep, buried in some you know vault in Virginia. I say 10 percent because, as I explained before, I think the bureaucracy probably gives a 90 percent chance that it really is dead. So, you know, the fact that they haven't passed along- well, maybe they are trying to protect the notion. But the fact is, so much is known about remote viewing now, so much is out there in the public that the records that they've got that they could declassify that aren't sensitive for other reasons, they're not going to add that much more to the picture. So I don't see any real reason to keep them embargoed like that.
+I always tell people that there's a 10% chance that they may still be doing it, and it's way down deep, buried in some you know vault in Virginia. I say 10% because, as I explained before, I think the bureaucracy probably gives a 90% chance that it really is dead. So, you know, the fact that they haven't passed along- well, maybe they are trying to protect the notion. But the fact is, so much is known about remote viewing now, so much is out there in the public that the records that they've got that they could declassify that aren't sensitive for other reasons, they're not going to add that much more to the picture. So I don't see any real reason to keep them embargoed like that.
 
 [01:07:24] Art Bell:  
 Well, yes, but your point is what makes me suspicious, and that is that there is so much now known, a lot of what you've talked about tonight. That in my mind, if we're not using it, and others are, what kind of national security do we have?

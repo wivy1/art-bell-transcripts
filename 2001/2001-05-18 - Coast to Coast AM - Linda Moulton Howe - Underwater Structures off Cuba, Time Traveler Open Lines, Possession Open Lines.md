@@ -2225,7 +2225,7 @@ Yeah.
 So we're still worried about that then.
 
 [02:01:33] Caller 13 (Mark):  
-Not so much, but it's more like a preventative thing. And there's also underground gardens. There's certain like light things that they work out that people have underground gardens. There is like a lot of fallout towards the end, you know, around 2073. Fallout. There's like there is some kind of a fallout, and we do lose about 29 percent of the population.
+Not so much, but it's more like a preventative thing. And there's also underground gardens. There's certain like light things that they work out that people have underground gardens. There is like a lot of fallout towards the end, you know, around 2073. Fallout. There's like there is some kind of a fallout, and we do lose about 29% of the population.
 
 [02:01:58] Art Bell:  
 Oh my god!

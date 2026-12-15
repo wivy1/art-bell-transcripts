@@ -944,7 +944,7 @@ Well, it's kind of long. Are you sure you want to hear it?
 No, not if it's not going to take up the rest of my program. I mean, give it to us in a nutshell, if you can.
 
 [01:52:45] Caller 5 (Margaret):  
-Okay. Number one, I was a Seventh-day Adventist. I very much believed in creationism for starters. I found out just how much of our DNA we share with chimps, and I discovered I could not, I could no longer not believe in evolution. It was just so obvious. We share something like 90 percent of our DNA with chimps.
+Okay. Number one, I was a Seventh-day Adventist. I very much believed in creationism for starters. I found out just how much of our DNA we share with chimps, and I discovered I could not, I could no longer not believe in evolution. It was just so obvious. We share something like 90% of our DNA with chimps.
 
 [01:53:09] Matthew Alper:  
 Better than that, I. It's like 99.2.

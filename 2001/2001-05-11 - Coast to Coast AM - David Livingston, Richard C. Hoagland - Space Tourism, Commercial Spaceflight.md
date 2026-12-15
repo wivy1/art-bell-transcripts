@@ -1424,7 +1424,7 @@ Well, that is what we're doing, and our launch technology has really not changed
 Good question.
 
 [02:07:30] David Livingston:  
-They're making small improvements. The EELVs are coming on the market, which will be 25 percent more efficient.
+They're making small improvements. The EELVs are coming on the market, which will be 25% more efficient.
 
 [02:07:35] Richard C. Hoagland:  
 And EELV is an extended.
@@ -1766,7 +1766,7 @@ Right. And see, the government space agencies; these include NASA, the European 
 Sure.
 
 [02:33:55] David Livingston:  
-But there are no industries that grow out of any of these government space agency works. What businesses or industries are growing out of NASA's work? And the return on the space station is minus 100 percent.
+But there are no industries that grow out of any of these government space agency works. What businesses or industries are growing out of NASA's work? And the return on the space station is minus 100%.
 
 [02:34:06] Art Bell:  
 Well, I believe there was a mandate from our Congress for NASA to actually move toward a mandate to move toward privatizing everything, and that mandate's kind of up on the shelf, and they're just not following it.

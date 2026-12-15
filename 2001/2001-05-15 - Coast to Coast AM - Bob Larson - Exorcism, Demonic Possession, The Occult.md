@@ -299,7 +299,7 @@ I would agree with that completely. And I encounter the same individuals, and th
 No compass at all.
 
 [00:26:11] Bob Larson:  
-No, no. They just-they've lost their moral compass. Now, you know, I believe that God always leaves a shred of light within every individual. That if they will turn to that, there is hope for them. And I've often said, you know, if you've got 1 percent left of the moral consciousness of God, Satan can never totally dominate you. But there are those people who reach the 99 percent, and there's not a lot of hope for them unless they truly strive toward God.
+No, no. They just-they've lost their moral compass. Now, you know, I believe that God always leaves a shred of light within every individual. That if they will turn to that, there is hope for them. And I've often said, you know, if you've got 1% left of the moral consciousness of God, Satan can never totally dominate you. But there are those people who reach the 99%, and there's not a lot of hope for them unless they truly strive toward God.
 
 [00:26:44] Art Bell:  
 Okay, the Catholic Church really puts any individual claiming possession through the grinder before they will agree. It's very rare they agree to do an exorcism. What is the history of exorcism, and how did you get involved in this very strange, unusual ritual?
@@ -362,7 +362,7 @@ Well, you must have a lot of work because I'm sorry to keep referring to Father 
 Oh, a lot of them there, I imagine.
 
 [00:34:54] Art Bell:  
-And he said, " Art, in the last year or two, the need for exorcism in my area is up by 800 percent." Now, if we are to imagine a war between heaven and hell, between God and the devil, and we have numbers like this appearing before us. What does that mean, Reverend?
+And he said, " Art, in the last year or two, the need for exorcism in my area is up by 800%." Now, if we are to imagine a war between heaven and hell, between God and the devil, and we have numbers like this appearing before us. What does that mean, Reverend?
 
 [00:35:19] Bob Larson:  
 It means several things. First, that we are near the return of Jesus Christ, and as prophesied, there would be an outbreak of evil. It also means that the breakdown in the moral fiber of the country, which has previously restrained evil, has made it more bold and more free to function than ever before.
@@ -371,13 +371,13 @@ It means several things. First, that we are near the return of Jesus Christ, and
 So, the devil's getting a pretty good foothold, and we're making it easy for him.
 
 [00:35:52] Bob Larson:  
-Oh, we're making it very easy for him. And if you just look at the violence and the level of inhumanity in our society today, and how little is done about it. I was told recently by a prison chaplain in a large state that over 13 prisons that that he looks after, 80 percent of the juvenile offenders in there have been sexually violated.
+Oh, we're making it very easy for him. And if you just look at the violence and the level of inhumanity in our society today, and how little is done about it. I was told recently by a prison chaplain in a large state that over 13 prisons that that he looks after, 80% of the juvenile offenders in there have been sexually violated.
 
 [00:36:17] Art Bell:  
-80 percent.
+80%.
 
 [00:36:18] Bob Larson:  
-80 percent. And what are we as a culture doing to address that? How often are the pedophiles turned back out on the streets again to torment our children? What are we doing remedially to help people who got in that place because the abused became the abuser, became the abuser, became the abuser? We've got this cycle of abuse and violence in our society. We're simply looking the other way and not doing too much about it, and the devil has a heyday in that realm.
+80%. And what are we as a culture doing to address that? How often are the pedophiles turned back out on the streets again to torment our children? What are we doing remedially to help people who got in that place because the abused became the abuser, became the abuser, became the abuser? We've got this cycle of abuse and violence in our society. We're simply looking the other way and not doing too much about it, and the devil has a heyday in that realm.
 
 [00:36:54] Art Bell:  
 Is the United States unique in that, or is it equally prevalent worldwide?
@@ -908,7 +908,7 @@ Actually, the latest book, " Shock Talk," is an excellent starter because it's a
 Spiritual warfare. You said multiple personalities. I thought that was a psychiatric disorder. It's more.
 
 [01:27:41] Bob Larson:  
-Well, it is a recognizable disorder, generally referred to as DID or dissociative identity disorder, but in fact more than 50 percent of the cases of demonization that we deal with also have dissociation, and the reason is because the severity of trauma, which causes multiplicity or dissociation, which is also an opening for demons, means that sometimes certain demons hide within certain personalities, and so very frequently what we have to do is find out if a person is a multiple, and if they're a multiple, then to locate the demon may not be in the core or the host person. In other words, in that part of the person's soul consciousness, the demon may not be evident. They may be fairly normal.
+Well, it is a recognizable disorder, generally referred to as DID or dissociative identity disorder, but in fact more than 50% of the cases of demonization that we deal with also have dissociation, and the reason is because the severity of trauma, which causes multiplicity or dissociation, which is also an opening for demons, means that sometimes certain demons hide within certain personalities, and so very frequently what we have to do is find out if a person is a multiple, and if they're a multiple, then to locate the demon may not be in the core or the host person. In other words, in that part of the person's soul consciousness, the demon may not be evident. They may be fairly normal.
 
 [01:28:35] Art Bell:  
 You know, Reverend, something I've always wondered about: our mental hospitals across America are full of people, and I've always wondered what percentage really shouldn't be there. What percentage of the people in the mental institutions across America are actually possessed?
