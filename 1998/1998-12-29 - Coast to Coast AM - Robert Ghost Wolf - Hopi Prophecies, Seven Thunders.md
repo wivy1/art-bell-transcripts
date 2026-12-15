@@ -1957,7 +1957,7 @@ Hello, Mr. Bell.
 Yes, sir.
 
 [02:37:10] Caller 21:  
-Hi, Mr. Ghost Wolf.  Robert, how you doing today?
+Hi, Mr. Ghost Wolf. Robert, how you doing today?
 
 [02:37:15] Robert Ghost Wolf:  
 Okay.
