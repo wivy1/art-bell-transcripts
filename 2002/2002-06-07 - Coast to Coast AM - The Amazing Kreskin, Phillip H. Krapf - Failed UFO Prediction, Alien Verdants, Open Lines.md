@@ -638,7 +638,7 @@ Well, I think yeah, I think they probably figured into it. Yeah, yeah. But they 
 What was this message, Phil? Yeah. A direct communicate? Do you think to the ambassadors? In other words, giving them the or was that just for domestic total consumption. Do you think the ambassadors received specific instructions different from this?
 
 [00:52:37] Phillip H. Krapf:  
-I I I just can't say. I do know that they probably are more in contact with the aliens than I am. I got that indication before that they have more. You see, I've had difficulty in I've tried to establish communications and have not been very successful. And and when they want me to have information, somehow they seem to get it to me, and that's what has occurred in this in this situation here. Information has gotten to me. So there's as I say, there's this tenuous conduit that has kind of opened up, but I'm not actually exploiting it by saying, okay, I got I got the line open, you know. Now, quick, get in a whole bunch of questions and start, you know, you know, engaging them in conversation and everything else. I I don't want to push it, so I just kind of wait because I know that the the conduit is open right now, tenuously. I don't expect it to last much longer, and and this this information came to me along that line, you know. So.
+I just can't say. I do know that they probably are more in contact with the aliens than I am. I got that indication before that they have more. You see, I've had difficulty in I've tried to establish communications and have not been very successful. And and when they want me to have information, somehow they seem to get it to me, and that's what has occurred in this in this situation here. Information has gotten to me. So there's as I say, there's this tenuous conduit that has kind of opened up, but I'm not actually exploiting it by saying, okay, I got I got the line open, you know. Now, quick, get in a whole bunch of questions and start, you know, you know, engaging them in conversation and everything else. I I don't want to push it, so I just kind of wait because I know that the the conduit is open right now, tenuously. I don't expect it to last much longer, and and this this information came to me along that line, you know. So.
 
 [00:53:46] Art Bell:  
 So this would be a rather sad event for the human race. Not only what would occur here on Earth, but the loss of the opportunity for contact now. Who knows? In their time, they might not come by for a few thousand or a million more years.
@@ -1182,7 +1182,7 @@ Yeah, and I'm sure you do. I went around and and we talked, sir. There you go. S
 So I I agree. So I don't know how we're going to come out of this.
 
 [01:24:57] Caller 5:  
-I I I don't know. I was I was born in ' 62. So when I was born, there was something sort of like happening like this. So I don't know. It's wild.
+I don't know. I was born in ' 62. So when I was born, there was something sort of like happening like this. So I don't know. It's wild.
 
 [01:25:08] Art Bell:  
 There sure was. It is wild. Thank you very much. Yeah. I I agree. I know it seems duplicitous. Probably isn't the right word. Just not not really workable. I mean, on the one side, nobody wants war. Nobody really and nobody with any sanity wants war. Oh, by the way, don't forget the insanity test on my website. I'd love to get some comments on that, either in fast blast or here on phone lines. It's really fun. You really enjoy this. It takes you about one minute. It's under what's new, and it it reads the insanity test. Be sure you have your computer speakers on. Take the insanity test. It comes from apparently Cornell University. If you look at the URL, it's a Cornell URL, and it's really worth the look see and the listen. The insanity test on my website now. Want to know how you make out? East of the Rockies, you're on the air. Hi. Hello.
@@ -1308,13 +1308,13 @@ So anyway, the the thing I wanted to discuss with you is, you know, I was obviou
 When
 
 [01:31:00] Caller 7 (John):  
-When that whole thing went down. It was a horrible time, but you know, I I've listened to you probably going on for about five or six years now, and I've heard every guest you know that you've had from every category, from Major Threat Dames to Whitley Strieber.
+When that whole thing went down. It was a horrible time, but you know, I've listened to you probably going on for about five or six years now, and I've heard every guest you know that you've had from every category, from Major Threat Dames to Whitley Strieber.
 
 [01:31:16] Art Bell:  
 Then you know they go across the whole spectrum.
 
 [01:31:18] Caller 7 (John):  
-Yeah, it's I I've listened to the whole cross section, and I I have to say that one thing, and I don't know whether it's a self comforting theory, But I really come to at least one conclusion after listening to you after all these years, and that is that there is definitely powers out there that you know obviously we can't explain. But I believe that there's, albeit creatures or another race or something along those lines.
+Yeah, it's I've listened to the whole cross section, and I have to say that one thing, and I don't know whether it's a self comforting theory, But I really come to at least one conclusion after listening to you after all these years, and that is that there is definitely powers out there that you know obviously we can't explain. But I believe that there's, albeit creatures or another race or something along those lines.
 
 [01:31:49] Art Bell:  
 Or as the one caller a little while ago said, even if it's us collectively,
@@ -1488,7 +1488,7 @@ I heard that. Yeah, that this doctor did did help Howard. I heard that.
 Well, I wasn't able to get to New York, Art, but I got his book, Healing Back Pain. I read about half of it, and I swear to God, in three days, my back pain was a thing of the past.
 
 [01:40:02] Art Bell:  
-Well, I'll give it a try. I have a copy of that, folks. Sir, now that you mention it, I I have a copy. Thank you very much. Someone sent it to me. I haven't gotten to it yet, but I I've been to some of the best sports doctors in Los Angeles in the world. You know, take care of the NFL players and that sort of thing. So I kind of know what the story is with my back, but I'll read anyway. You are
+Well, I'll give it a try. I have a copy of that, folks. Sir, now that you mention it, I have a copy. Thank you very much. Someone sent it to me. I haven't gotten to it yet, but I I've been to some of the best sports doctors in Los Angeles in the world. You know, take care of the NFL players and that sort of thing. So I kind of know what the story is with my back, but I'll read anyway. You are
 
 [01:41:03] Art Bell:  
 Our love is alive, and so it begins. And you know, I think I like this because I think basically I feel that love is probably, truthfully, the most important, powerful human emotion that exists, and there's a lot more to it than we understand right now. We'll be right back if you'll be so kind as to stay planted. Let us step back into the night. First-time caller line, you're on the air. Hello.
