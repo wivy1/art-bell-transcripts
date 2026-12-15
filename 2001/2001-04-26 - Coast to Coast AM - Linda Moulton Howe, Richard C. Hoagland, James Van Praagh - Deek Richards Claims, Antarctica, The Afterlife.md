@@ -119,7 +119,7 @@ Well, based on what we all decided that it was about the average size of one of 
 So this is pretty big.
 
 [00:10:06] Sergio Arellano (recording):  
-It was a big thing, and the sun was hitting it. I mean, we had a clear view, and besides us, at the battalion, a parade field, the battalion was having a formation. So practically, maybe 90 percent of the battalion was present.
+It was a big thing, and the sun was hitting it. I mean, we had a clear view, and besides us, at the battalion, a parade field, the battalion was having a formation. So practically, maybe 90% of the battalion was present.
 
 [00:10:24] Linda Moulton Howe:  
 How many people were there?
