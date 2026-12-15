@@ -1264,10 +1264,10 @@ Twenty three bucks
 Includes the shipping,
 
 [01:29:10] Art Bell:  
-And when you're done viewing this, you'll know we never went to the moon.
+And when you're done viewing this, you'll know we never went to the moon. Right.
 
 [01:29:13] James Collier:  
-Right, it's a ninety minute tape, and has ever seen it, including hard-boiled newsmen. I've shown it to who ever again believe that we went to the moon.
+It's a ninety-minute tape, and nobody has ever seen it, including hard-boiled newsmen I've shown it to, who ever again believed that we went to the moon.
 
 [01:29:22] Art Bell:  
 All right, hold on. Now, to be fair, Richard,
