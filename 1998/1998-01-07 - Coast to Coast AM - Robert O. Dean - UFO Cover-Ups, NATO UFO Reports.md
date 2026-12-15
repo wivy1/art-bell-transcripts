@@ -1660,7 +1660,7 @@ Every American taxpayer out there, but who is making the decisions to spend this
 Yeah.
 
 [01:33:43] Robert O. Dean:  
-And I I'm tempted to give you his name, but I think that he himself needs to speak out about this. He's a brilliant man, and he's a trusted member of the Senate Appropriations Committee.
+And I'm tempted to give you his name, but I think that he himself needs to speak out about this. He's a brilliant man, and he's a trusted member of the Senate Appropriations Committee.
 
 [01:33:57] Art Bell:  
 Why do you think you're not in jail?

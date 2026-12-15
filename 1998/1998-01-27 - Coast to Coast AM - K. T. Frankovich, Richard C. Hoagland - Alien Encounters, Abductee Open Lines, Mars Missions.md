@@ -1447,7 +1447,7 @@ When do you expect that to be complete?
 Not at least within the next couple of months. All right. There's so many things going on, and we want to do it right. And obviously now we have to factor in the whole new political spin here, which is on the one hand NASA is telling folks, "Oh, we're going to give you the pictures." On the other hand, they're basically locking us into a prison on this planet.
 
 [01:46:50] Art Bell:  
-Quarantined again is the word that comes to mind. I can actually imagine a number of reasons why we would be possibly quarantined or be ordered to be quarantined. I I'm not exactly sure how this would come down. I'm sure that NASA would have received word in some way or another.
+Quarantined again is the word that comes to mind. I can actually imagine a number of reasons why we would be possibly quarantined or be ordered to be quarantined. I'm not exactly sure how this would come down. I'm sure that NASA would have received word in some way or another.
 
 [01:47:11] Richard C. Hoagland:  
 Well, there are more reversals in Clinton, and again with David's permission, what he did was he went to the end of the speech and he was dead tired and just before he collapsed to get up tomorrow morning and tape Hillary on Good Morning America, and to do two Clinton speeches which are being given in Pennsylvania and in Wisconsin, because obviously we're not getting the truth forward. Maybe we can get it backward. He did two more reversals at the end of the speech. Remember the part about John Glenn?
