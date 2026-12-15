@@ -1103,19 +1103,13 @@ Telling myself to prepare it for
 Tonight. I know, and and so it is there now. Everybody, you can take a look. Richard, as you know, I want to know if this is tied in, and I guess you're the only person I know to ask. Really, I've authored a book. You know about it's called The Quickening.
 
 [01:47:54] Richard C. Hoagland:  
-I
+I heard something about it.
 
-[01:47:56] Art Bell:  
-Heard something about
+[01:47:58] Art Bell:  
+And Richard,
 
-[01:47:56] Richard C. Hoagland:  
-It. And Richard, I've authored book. It's
-
-[01:48:00] Art Bell:  
-Called
-
-[01:48:02] Richard C. Hoagland:  
-The Monuments of Mars.
+[01:47:59] Richard C. Hoagland:  
+I've authored a book. It's called *The Monuments of Mars*.
 
 [01:48:03] Art Bell:  
 Exactly. It
@@ -2015,10 +2009,10 @@ Using that known law, which was basically Newton's theory of gravitation, there 
 The
 
 [03:01:01] Richard C. Hoagland:  
-Signals somehow are different than they are here. I obviously don't know any of the details. I need to read the paper. But what it seems to me to be approaching is the hyperdimensional model, which says that space, the structure of space, the reality of space, the laws of physics themselves are uniquely determined by what's going on in terms of mass rotating in that region of space, and that all of the space can't be viewed as uniform with the laws the same all over simultaneously from one end of the universe, whatever that means, to the
+Signals somehow are different than they are here. I obviously don't know any of the details. I need to read the paper. But what it seems to me to be approaching is the hyperdimensional model, which says that space, the structure of space, the reality of space, the laws of physics themselves are uniquely determined by what's going on in terms of mass rotating in that region of space, and that all of the space can't be viewed as uniform with the laws the same all over simultaneously from one end of the universe, whatever that means, to the other.
 
 [03:01:41] Art Bell:  
-Other. Yeah, I really thought you might say that. Oh, it was just a guess.
+Yeah, I really thought you might say that. Oh, it was just a guess.
 
 [03:01:45] Richard C. Hoagland:  
 Oh, just just an average guess. Just an average guess,
@@ -2030,22 +2024,22 @@ Or maybe,
 Maybe you're paying close attention.
 
 [03:01:50] Art Bell:  
-Maybe I've been interviewing you long enough. I guess
+Maybe I've been interviewing you long enough.
 
 [03:01:53] Richard C. Hoagland:  
-You
+I guess you have.
 
-[03:01:53] Art Bell:  
-Have. Do
+[03:01:54] Art Bell:  
+Do you want to take a couple of calls?
 
 [03:01:55] Richard C. Hoagland:  
-You want to take a couple of calls? Absolutely,
+Absolutely,
 
 [03:01:56] Art Bell:  
-Yes. All right, let's do
+Yes. All right, let's do that.
 
 [03:01:58] Richard C. Hoagland:  
-That. Feedback will be useful to see if anybody's been listening.
+Feedback will be useful to see if anybody's been listening.
 
 [03:02:00] Art Bell:  
 Oh, I
