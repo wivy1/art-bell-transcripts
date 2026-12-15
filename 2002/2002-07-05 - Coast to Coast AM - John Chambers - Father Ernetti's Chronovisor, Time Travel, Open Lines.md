@@ -242,10 +242,10 @@ Yeah. Well, apparently he says that once they did look a little bit into the fut
 Oh, that's incredible. That's absolutely incredible.
 
 [00:40:32] John Chambers:  
-Yeah, that's you know, and of course, I haven't, I didn't see all that movie, but just part of it. But there, you see that this ability that these police have to look a little bit into the future and arrest people for murder before they murder, that ability has corrupted the police force absolutely, and you know that power has corrupted them. And perhaps I think François Brune feels that perhaps the Vatican is is holding something. Maybe not the Chronovisor, but maybe the plans for it. All
+Yeah, that's you know, and of course, I haven't, I didn't see all that movie, but just part of it. But there, you see that this ability that these police have to look a little bit into the future and arrest people for murder before they murder, that ability has corrupted the police force absolutely, and you know that power has corrupted them. And perhaps I think François Brune feels that perhaps the Vatican is is holding something. Maybe not the Chronovisor, but maybe the plans for it.
 
 [00:41:00] Art Bell:  
-Right,
+All right,
 
 [00:41:00] John Chambers:  
 Because they're afraid people will be corrupted by it.
@@ -1128,10 +1128,10 @@ And I literally wake up from a sound sleep to the bed shaking violently, and I'v
 Well, let me ask you this. Let me ask you this. When you wake up, number one, are you sure you're awake?
 
 [01:38:34] Caller 9:  
-Yeah. My wife asked me that same question. I'm absolutely positive because. All
+Yeah. My wife asked me that same question. I'm absolutely positive because.
 
 [01:38:38] Art Bell:  
-Right. And so then you're also absolutely positive that your bed actually, physically, when you say shaking, you mean just like shaking or.
+All right. And so then you're also absolutely positive that your bed actually, physically, when you say shaking, you mean just like shaking or.
 
 [01:38:48] Caller 9:  
 Yeah. Not not like not like exorcist shaking where the thing is levitating, but I mean to the point where it's like you know the headboard's hitting hitting the the wall.
