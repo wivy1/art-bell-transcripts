@@ -705,7 +705,13 @@ But in a brand new item that never worked, you can't assume anything.
 No.
 
 [00:33:15] Caller 4 (John):  
-But now some of these guys wanted to be hams, but what stopped them was the fact that they couldn't do the code. Well, I was lucky. It always it came very easily to me. Some people it doesn't like. Some people can play musical instruments. Some people
+But now some of these guys wanted to be hams, but what stopped them was the fact that they couldn't do the code.
+
+[00:33:23] Art Bell:  
+Well, I was lucky. It always it came very easily to me.
+
+[00:33:28] Caller 4 (John):  
+Some people, it doesn't. Like, some people can play musical instruments. Some people can't.
 
 [00:33:31] Art Bell:  
 That's right.
