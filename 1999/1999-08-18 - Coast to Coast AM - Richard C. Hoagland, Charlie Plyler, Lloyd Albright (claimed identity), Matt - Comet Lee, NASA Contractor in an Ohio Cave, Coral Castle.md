@@ -1543,7 +1543,7 @@ So okay, well, he wanted me to stress to you that he really didn't feel that he 
 Right.
 
 [01:35:20] Matt:  
-To discredit a part of his hysteria actually came from the `MillenniumGroup.com` website, which I've just been made aware of tonight. And I don't know if Mr. Hoagland has any association with that website or not.
+To discredit a part of his hysteria actually came from the `millenniumgroup.com` website, which I've just been made aware of tonight. And I don't know if Mr. Hoagland has any association with that website or not.
 
 [01:35:33] Art Bell:  
 All right. So he claims he saw this. Wait a minute. Now we're getting a couple of stories here. One, the Millennium Group is one thing. Hearing it from somebody at work, in his case, work being NASA, is something else again.

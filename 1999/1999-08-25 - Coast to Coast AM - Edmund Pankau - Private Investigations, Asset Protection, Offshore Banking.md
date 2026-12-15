@@ -606,7 +606,7 @@ So you wouldn't be alone.
 Yeah, you'd done just this, and that's it. You'd have hundreds of other Americans. You can pick up a local newspaper called the Tico Times, and they advertise for members of the opposite sex to just come live with them down there.
 
 [00:42:21] Art Bell:  
-Hold on, Ed. You see now why this book is so popular, right? It's called Hide Your Assets and Disappear. You can get it just about anywhere, including my website. If you'll just click on Ed Pankau's name, it'll take you over to `Amazon.com`. You can get your copy on the way. We'll be right back.
+Hold on, Ed. You see now why this book is so popular, right? It's called Hide Your Assets and Disappear. You can get it just about anywhere, including my website. If you'll just click on Ed Pankau's name, it'll take you over to `amazon.com`. You can get your copy on the way. We'll be right back.
 
 [00:45:22] Art Bell:  
 I thought this would go well with the current topic in mind and Ed Pankau here. That mean woman. Yes. Anyway, how does Belize look to you, folks? We'll ask a little bit about Belize in a moment.
@@ -864,7 +864,7 @@ Oh my God! $600,000 taken in. You know, you're talking now about a country where
 The people that meet you at the plane have enough stroke to make sure that doesn't happen. They are the guys that run the country.
 
 [01:04:16] Art Bell:  
-Yeah, I've heard that, Ed. I've heard that. All right, hold on, stay right there. Edmund Pankau is my guest. His book, which I'm sure you really want to read, is "Hide Your Assets and Disappear." You go to my website and click on Ed's name. It'll take you to `Amazon.com` where you can get the book on the way. If you're not intrigued, then you're just not listening. I'm Art Bell, and this is Coast to Coast AM.
+Yeah, I've heard that, Ed. I've heard that. All right, hold on, stay right there. Edmund Pankau is my guest. His book, which I'm sure you really want to read, is "Hide Your Assets and Disappear." You go to my website and click on Ed's name. It'll take you to `amazon.com` where you can get the book on the way. If you're not intrigued, then you're just not listening. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:07:13] Art Bell:  
 Hide Your Assets and Disappear is the book, and I see why it's selling so well. We've got the author of it here, Ed Pankau, and we are talking of many things. I've got a little. Actually, it's pretty nice. It's from somebody in the audience. Faxed to me. "Hi, Art. I was in Tallinn, Estonia last summer, and I must say that it is one of the most beautiful places I've ever been. Imagine, if you will, a city straight out of the Middle Ages with all of the romantic appeal. It was an enchanting city with old, beautiful buildings and cobblestone streets. The people there were very friendly as well. It is the way that I always pictured Europe would be. I did not realize all of the things that Ed Pankau has mentioned about it when I was there. Ever since being there, I've wished to get back. And now that I know what I know, I shall. I advise all in your audience to go to Estonia if they get an opportunity. After hearing this, I certainly plan to get back there as soon as possible." Signed, Easy Street Dreamer in Phoenix. Easy Street Dreamer, that's a good handle.
@@ -969,7 +969,7 @@ The technology certainly is there.
 Back to what we were talking about: taking $10,000, say, at a time out. Let's say you wanted to begin putting your money in a bank, say, in the Isle of Man. So, you've got to make trip after trip after trip. You and your wife taking 10,000 bucks apiece out and putting it in the bank in the Isle of Man, or can you go once, establish the account, and then just wire the money over there?
 
 [01:14:06] Edmund Pankau:  
-You can go once, establish the account, have them tie it to a international MasterCard Visa, and from then on do all your business with them through the internet. In my book and on my new website, which is `HideYourAssets.com`, I have a list of banks and other businesses that are user friendly and do this kind of thing.
+You can go once, establish the account, have them tie it to a international MasterCard Visa, and from then on do all your business with them through the internet. In my book and on my new website, which is `hideyourassets.com`, I have a list of banks and other businesses that are user friendly and do this kind of thing.
 
 [01:14:29] Art Bell:  
 So, no cash goes anywhere. In other words, you get your money over there. You establish these international. What did you say, MasterCard and Visa accounts?
@@ -1155,7 +1155,7 @@ Well, I try to answer every email. I spend at least an hour or two a day doing t
 Oh, how do you do it? How do you do it? I get now 600, 700 mails, emails every time I open my mailbox, and I'll tell people out there right now it's a triage system, and I look at the subject header, and you better attract my attention in that, or it might not get read because it's just it's not humanly possible.
 
 [01:25:09] Edmund Pankau:  
-Yeah. Well, one thing I did is I created a second website called `HideYourAssets.com`
+Yeah. Well, one thing I did is I created a second website called `hideyourassets.com`
 
 [01:25:15] Art Bell:  
 Right.
@@ -1173,7 +1173,7 @@ Or send me an email, and I do. I answer almost every one because, and you know, 
 All right. Well, here's your chance, folks. We're at the top of the hour. We're going to go to the phones. Email is EJ Pankau. That's P-A-N-K-A-U at `aol.com`. `ejpankau@aol.com`. He's going to be writing for a while. This is Coast to Coast AM.
 
 [01:28:24] Art Bell:  
-Where to find me? You know where to find Ed Pankau. You know where to find his book. Bookstores, I guess, nationwide. `Amazon.com` through my website. You can email him at EJ Pankau, all strung together, lowercase E-J-P-A-N-K-A-U at `aol.com`. And if you want to find me, you'll find me at `artbell@mindspring.com`.
+Where to find me? You know where to find Ed Pankau. You know where to find his book. Bookstores, I guess, nationwide. `amazon.com` through my website. You can email him at EJ Pankau, all strung together, lowercase E-J-P-A-N-K-A-U at `aol.com`. And if you want to find me, you'll find me at `artbell@mindspring.com`.
 
 [01:30:51] Art Bell:  
 All right, here we go. Now I promised you we would begin to take calls for Ed Pankau, who is one of our nation's top ten private investigators. Has authored Hide Your Assets and Disappear, one of five books actually that he's authored. And so we're going to do exactly that. If you have a question, we've covered a lot of territory, and there's a lot of territory that could be covered here, depending on what you would like to ask. We're now going to make him available if that is okay with Ed. Ed?
@@ -1869,7 +1869,7 @@ All right, listen. I've got one more hour. Are you good to go?
 Oh, I'm good to go.
 
 [02:09:53] Art Bell:  
-All right. If you'd like to email this brilliant man, he is EJ Pankau. That's E-J-P-A-N-K-A-U at `aol.com`. If you want his book, my website, `Amazon.com`. You've got it on the way, or of course in your local bookstore. It's called Hide Your Assets and Disappear, which is what I'm going to do for about five minutes. Be right back.
+All right. If you'd like to email this brilliant man, he is EJ Pankau. That's E-J-P-A-N-K-A-U at `aol.com`. If you want his book, my website, `amazon.com`. You've got it on the way, or of course in your local bookstore. It's called Hide Your Assets and Disappear, which is what I'm going to do for about five minutes. Be right back.
 
 [02:11:43] Art Bell:  
 And Ed Pankau, who's authored "Hide Your Assets and Disappear." It's a runaway bestseller, no question about it. And I guess if you've been listening tonight, you know why.

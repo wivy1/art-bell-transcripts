@@ -786,7 +786,7 @@ Truly radical, right?
 Yeah, we certainly think that the problem should be stopped at its source, and we might want to get into the question of animal rights as opposed to animal welfare.
 
 [00:55:27] Art Bell:  
-They might want to know your website name. It's very rootical. It's `MeatStinks.com`.
+They might want to know your website name. It's very rootical. It's `meatstinks.com`.
 
 [00:55:33] Bruce Friedrich:  
 W-W-W dot MeatStinks dot com, right? We also have a toll-free vegetarian hotline, and we send out a free vegetarian starter pack.
@@ -921,7 +921,7 @@ And in the 12 years on his vegetarian diet, he got them all heart attack proof.
 If I had to eat vegetables for 12 years, I'd rather be dead. Bruce, hold on, we'll be back. This is Coast to Coast AM.
 
 [01:06:36] Art Bell:  
-`MeatStinks.com` is the link you'll find on my website right now, along with Bruce's name. But we've got a new section of the website, actually, and there's a couple of things. Actually, several. You should pay attention to on the website. One is the new area we have for tonight's show, which in this particular case has a very, very interesting photograph that you've really got to see. It's a photograph taken, I believe, in the Andes, the side of a mountain, and what would appear to be a what some would say a dimensional portal. There is an entire website associated with it. You can read about it. You can look at it. You can say what I'm sure a lot of you pixel people are going to say: "Oh, obvious lens flare,", but it really is not an obvious lens flare. Number two, the photograph of the mountain is extremely clear, so it just might be what it represents itself to be, and that is an apparent dimensional portal opening. If you want to see it, it's there. Then all the information on PETA and Bruce Friedrich, who is my guest.
+`meatstinks.com` is the link you'll find on my website right now, along with Bruce's name. But we've got a new section of the website, actually, and there's a couple of things. Actually, several. You should pay attention to on the website. One is the new area we have for tonight's show, which in this particular case has a very, very interesting photograph that you've really got to see. It's a photograph taken, I believe, in the Andes, the side of a mountain, and what would appear to be a what some would say a dimensional portal. There is an entire website associated with it. You can read about it. You can look at it. You can say what I'm sure a lot of you pixel people are going to say: "Oh, obvious lens flare,", but it really is not an obvious lens flare. Number two, the photograph of the mountain is extremely clear, so it just might be what it represents itself to be, and that is an apparent dimensional portal opening. If you want to see it, it's there. Then all the information on PETA and Bruce Friedrich, who is my guest.
 
 [01:08:22] Art Bell:  
 All right. Once again, here is the representative of PETA, People for the Ethical Treatment of Animals, Bruce Friedrich. And Bruce, I bet you guys don't like it when you hear People Eating Tasty Animals, huh?
@@ -2109,7 +2109,7 @@ Yeah,
 And you say
 
 [02:16:32] Bruce Friedrich:  
-There's also a flashing link on `MeatStinks.com`. People can get the same veg pack through the web.
+There's also a flashing link on `meatstinks.com`. People can get the same veg pack through the web.
 
 [02:16:39] Art Bell:  
 You're saying if you dial 800, you reach a caterer by mistake?
@@ -2898,7 +2898,7 @@ Well, it seems to me we should try to get you know what we say to be in line wit
 I'm with you part of the way, partner. Listen, it's been a super pleasure having you on the program. Let's give out your number again because I know a lot of people will call it.
 
 [02:51:52] Bruce Friedrich:  
-Our toll-free vegetarian hotline is 888-VEG-FOOD, 888-834-3663. People can also visit us on the web at `MeatStinks.com`, `www.MeatStinks.com`.
+Our toll-free vegetarian hotline is 888-VEG-FOOD, 888-834-3663. People can also visit us on the web at `meatstinks.com`, `www.meatstinks.com`.
 
 [02:52:09] Art Bell:  
 Who thought that one up?

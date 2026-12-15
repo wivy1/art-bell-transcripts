@@ -928,7 +928,7 @@ For those that I know, there's a lot of people out there that might not stay up 
 Of course you can. Is your book on Amazon?
 
 [01:03:46] Philip Hoag:  
-Oh, you can get it on `BarnesandNoble.com`. You can get it on `Amazon.com`, or you can order it direct from us.
+Oh, you can get it on `barnesandnoble.com`. You can get it on `amazon.com`, or you can order it direct from us.
 
 [01:03:53] Art Bell:  
 All right.
@@ -1003,7 +1003,7 @@ Mind if I also give out my website there for all those surfers?
 Well, we've got links. Yeah, sure. Go ahead. We've got links up on our website. I think we do anyway.
 
 [01:06:20] Philip Hoag:  
-Yeah, you can go right into Art Bell's `ArtBell.com`, and there's a link there that goes to our website, which is `NoDoom.com`.
+Yeah, you can go right into Art Bell's `artbell.com`, and there's a link there that goes to our website, which is `nodoom.com`.
 
 [01:06:29] Art Bell:  
 That's N-O-D-O-O-M dot com.
@@ -1012,7 +1012,7 @@ That's N-O-D-O-O-M dot com.
 You got it.
 
 [01:06:33] Art Bell:  
-And then there's a secondary one. It's `Y2KSurvivalFood.com` too, right?
+And then there's a secondary one. It's `y2ksurvivalfood.com` too, right?
 
 [01:06:37] Philip Hoag:  
 Right.

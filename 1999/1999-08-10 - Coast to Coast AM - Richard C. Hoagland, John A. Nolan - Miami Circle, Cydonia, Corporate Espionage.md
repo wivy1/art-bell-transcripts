@@ -1112,7 +1112,7 @@ All right, you have taken your military experience, obviously,
 Obviously,
 
 [01:24:57] Art Bell:  
-And converted it to the civilian sector. And just the title of your book alone really says it all: Confidential: Uncover Your Competitors' Top Business Secrets Legally and Quickly, and Protect Your Own. All right, there's a lot of business people out there listening this morning, and I'm sure they would like to know. Obviously, they can buy your book. They can go to my website and hop across to `Amazon.com` and buy the book. And by the way, thank you for the autographed copy.
+And converted it to the civilian sector. And just the title of your book alone really says it all: Confidential: Uncover Your Competitors' Top Business Secrets Legally and Quickly, and Protect Your Own. All right, there's a lot of business people out there listening this morning, and I'm sure they would like to know. Obviously, they can buy your book. They can go to my website and hop across to `amazon.com` and buy the book. And by the way, thank you for the autographed copy.
 
 [01:25:25] John A. Nolan:  
 Oh, you're welcome.
@@ -1982,7 +1982,7 @@ So it's all of 12 days. Make that 11 days old.
 Yes, indeed.
 
 [02:43:54] Art Bell:  
-Oh my. Well, all right. So you can get it in bookstores. You can go to `Amazon.com` and get it, folks. John, we have come to the end of the program.
+Oh my. Well, all right. So you can get it in bookstores. You can go to `amazon.com` and get it, folks. John, we have come to the end of the program.
 
 [02:44:02] John A. Nolan:  
 I thank you very much for your time, Art.
