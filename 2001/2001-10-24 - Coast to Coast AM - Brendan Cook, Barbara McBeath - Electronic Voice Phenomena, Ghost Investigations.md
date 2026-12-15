@@ -383,10 +383,10 @@ I was wondering two or three days ago. I get a Portland news station here in New
 Yeah, I've heard that one. That's been going around for two three days now. Yes.
 
 [00:19:10] Caller 6 (Mark):  
-Did you hear where it was or anything like that, or what's come of it? It
+Did you hear where it was or anything like that, or what's come of it?
 
 [00:19:13] Art Bell:  
-Was in Mississippi, I believe.
+It was in Mississippi, I believe.
 
 [00:19:15] Caller 6 (Mark):  
 Okay. Is there anything on the city they found off the coast of Havana?
