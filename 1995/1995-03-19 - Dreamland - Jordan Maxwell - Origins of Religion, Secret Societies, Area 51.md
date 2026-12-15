@@ -901,10 +901,10 @@ Well, indeed, wars have been fought.
 [01:15:27] Jordan Maxwell:  
 Well, I know, and I'm not I'm not attributing anything bad to the Catholic people today, but I am saying you better do some history, you know, research into your history of how the church got to be so powerful in a dog-eat-dog world.
 
-How did the Catholic Church get to be as powerful as it is? It got to be that way says it was a very despotic and powerful movement in Europe, and if you didn't join, you're dead. I
+How did the Catholic Church get to be as powerful as it is? It got to be that way says it was a very despotic and powerful movement in Europe, and if you didn't join, you're dead.
 
 [01:15:54] Art Bell:  
-Didn't mean to touch off again, Jordan. Stand by. We'll be right back to you for another thirty minutes. You're listening to Dreamland on the CBC Radio-
+I didn't mean to touch off again, Jordan. Stand by. We'll be right back to you for another thirty minutes. You're listening to Dreamland on the CBC Radio-
 
 [01:16:29] Ross Mitchell:  
 Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.
@@ -916,10 +916,10 @@ Dear Art,
 
 Please ask your guest if the Mormons use secret hand signals to identify each other. This is a great show, fabulous guests. Thanks, Greg and Linda, Salt Lake City.
 
-Well, I guess they ought to know. What about it, Jordan? I
+Well, I guess they ought to know. What about it, Jordan?
 
 [01:17:17] Jordan Maxwell:  
-Think they do, though I'm not a Mormon, so I can't say for sure. But I do know that the Mormon Church is absolutely, without a doubt, based on occult Freemasonry. Both Joseph Smith and Brigham Young were Freemasons. They were very heavily involved in Freemasonic activities, even at the time of his death.
+I think they do, though I'm not a Mormon, so I can't say for sure. But I do know that the Mormon Church is absolutely, without a doubt, based on occult Freemasonry. Both Joseph Smith and Brigham Young were Freemasons. They were very heavily involved in Freemasonic activities, even at the time of his death.
 
 And some very formidable historians and writers, such as James Billington, in the Fire in the Minds of Men - he's a very good historian, along with many others who have commented on Joseph Smith and Brigham Young's connections with the secret societies of Freemasonry. And
 
