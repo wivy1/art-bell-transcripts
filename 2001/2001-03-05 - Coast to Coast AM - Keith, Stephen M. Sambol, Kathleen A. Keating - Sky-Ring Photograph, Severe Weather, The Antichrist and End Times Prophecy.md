@@ -254,7 +254,7 @@ Yes, it has.
 Are there a bunch of other truckers that that that know you real well?
 
 [00:10:47] Keith:  
-Well, yeah, I I've done a lot of things in North America, in England, in South Africa. I write trucking related articles for the industry, and I
+Well, yeah, I've done a lot of things in North America, in England, in South Africa. I write trucking related articles for the industry, and I
 
 [00:10:58] Art Bell:  
 I see.

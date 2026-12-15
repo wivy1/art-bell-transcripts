@@ -731,7 +731,7 @@ And it has a lot to do with the violent times we're entering into and wars in th
 Assuming that your predictions on the economy go the positive direction.
 
 [01:13:40] Sean David Morton:  
-Correct. Yeah. Well, I also think that I mean, the economy was purposely manipulated in 2000, and I I've said this over and over again that the oil structures were manipulated. The and of course Y2K, whether or not I mean the effect of Y2K was, is that even though it sort of turned out to be a bust, we still spent something like $350 billion fixing it, which is like $365 for every man, woman, and child in the United States.
+Correct. Yeah. Well, I also think that I mean, the economy was purposely manipulated in 2000, and I've said this over and over again that the oil structures were manipulated. The and of course Y2K, whether or not I mean the effect of Y2K was, is that even though it sort of turned out to be a bust, we still spent something like $350 billion fixing it, which is like $365 for every man, woman, and child in the United States.
 
 [01:14:05] Art Bell:  
 Well, my view of the whole thing was that those who did preparation for Y2K are probably well served by holding on to their stuff because get ready for the weather, folks.
