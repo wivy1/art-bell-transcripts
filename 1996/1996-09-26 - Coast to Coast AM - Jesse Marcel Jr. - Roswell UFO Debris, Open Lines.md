@@ -1796,16 +1796,10 @@ Well, he was a Ghostbuster.
 Well. All right.
 
 [01:39:24] Caller 13 (Tim):  
-Have
-
-[01:39:24] Art Bell:  
-A
-
-[01:39:25] Caller 13 (Tim):  
-Good
+Have a good evening.
 
 [01:39:25] Art Bell:  
-Evening. Yeah. You too. Take care. It wouldn't seem like a natural subject for him. When I tackle these topics, I try and do it seriously. Oh, I I will walk off into humor occasionally, but I try and treat these subjects seriously. And I would think that would be very difficult for Mister Aykroyd. East of the Rockies, you're on the air. Hi.
+Yeah. You too. Take care. It wouldn't seem like a natural subject for him. When I tackle these topics, I try and do it seriously. Oh, I I will walk off into humor occasionally, but I try and treat these subjects seriously. And I would think that would be very difficult for Mister Aykroyd. East of the Rockies, you're on the air. Hi.
 
 [01:39:47] Caller 14:  
 Hi. Hello, Mr. Bell.
