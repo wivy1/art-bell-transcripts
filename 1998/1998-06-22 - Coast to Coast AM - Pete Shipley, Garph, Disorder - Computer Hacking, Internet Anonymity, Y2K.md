@@ -5016,39 +5016,3 @@ Do they will they block the viruses or let you know like when you open email tha
 
 [04:51:23] Art Bell:  
 Boy, I you know I wish I had that answer. I thought there was no way in hell that a virus could get at you through email, but live and learn. Apparently there is. Maybe I'll start reading those warnings more carefully. Anyway, look, we're out of time. Sean David Morton tomorrow night. I'm Art Bell for tonight. Good night.
-
-[04:53:59] Frank Settipani:  
-CBS News. This is Frank Settipani. Weary Florida firefighters lucked out overnight when temperatures cooled off, but the morning sun will push the mercury higher, and that's likely to make their job a lot tougher. Fire officials say an average of 80 new fires are breaking out every day in Volusia County, northeast of Orlando. Ian McQueen was barely able to save his house.
-
-[04:54:20] Ian McQueen:  
-I thought the house was going to go up. I thought for sure everything was going to be gone.
-
-[04:54:24] Frank Settipani:  
-Homeowner Curtis Wolfe knows things don't always work out. With the change of the wind, you just never know where it's going to go. Fires have burned about 100,000 acres of land in Florida since Memorial Day, leaving much of the state in a smoky haze. Triple-digit temperatures are turning thousands of acres of grassland into what firefighters call Texas kindling. 143,000 acres have gone up in smoke in Texas since May first. One official says we really need to get some rain in here quick, but this is going to be a long summer. Evidence that Iraq put nerve gas on missile warheads before the start of the Gulf War is causing a stir in Washington. We're live with CBS News correspondent Dan Raviv. Dan, how did this come out?
-
-[04:55:03] Dan Raviv:  
-Frank, Republicans on Capitol Hill got hold of a U.S. Army lab report done for the United Nations that suggests Iraq has been lying about a nerve gas called VX. The Iraqis saying they never found a way to put VX in missile warheads, but the Army lab found VX in warheads destroyed by a UN team. So, according to the Washington Post, Republicans are now accusing the Clinton administration of going easy on Iraq, ignoring evidence that Iraq may now have nerve gas missiles. Live in Washington, Dan Raviv, CBS News.
-
-[04:55:33] Frank Settipani:  
-More than 100 passengers and crew members are being held hostage in Valencia, Spain, on a hijacked Iberia Airlines domestic flight. The hijackers have released 18 children and older adults. Joanne Episcopal has the latest from Madrid.
-
-[04:55:46] Joanne Episcopal:  
-The hijackers said that they wanted to fly first to Athens and then on to Tel Aviv. It's known that there's three people hijacking the plane, but it's not clear where they're from or what their demands are.
-
-[04:55:57] Frank Settipani:  
-CBS News correspondent Jesse Shulman says the hijackers may want to change their travel plans.
-
-[04:56:02] Jesse Shulman:  
-Israel generally refuses point blank even to let hijacked aircraft enter its airspace, so the chances of the Iberia plane reaching Tel Aviv seem very small. And the reception the hijackers would get here if they did make it would be very chilly.
-
-[04:56:17] Frank Settipani:  
-The hijackers claim they have a bomb. Three Albanian soldiers who went AWOL during a NATO exercise at Camp Lejeune, North Carolina, remain at large, but 11 others have been located. 400 invited guests took part in last night's New York memorial service for Linda McCartney, who died last April. But Yoko Ono is conspicuously absent. A spokesman tells the New York Post John Lennon's widow was saddened by the alleged snub. A crowd that gathered outside Riverside Church gave former Beatle Paul McCartney a noisy reception as he left the service. Claudia Musson says she turned out because she admired the way Linda McCartney fought breast cancer.
-
-[04:56:50] Claudia Musson:  
-Tenacity to overcome, you know, and get through the most difficult thing any woman could go through. Really.
-
-[04:56:56] Frank Settipani:  
-This is CBS News.
-
-[04:58:01] Frank Settipani:  
-Local, state, and federal officials have reached an agreement to phase out the busing of inner-city black youngsters to suburbs surrounding Indianapolis. The program would wind down over the next 18 years. As part of the agreement, officials will try to help more blacks find homes in the suburbs. A federal judge says James P. Hoffa tried to mislead Teamsters members about the source of his financial support and the fact that a felon was on his campaign staff. And the judge increased the fine Hoffa has to pay by $150,000. But he still cleared Hoffa to take part in a new election for Teamsters president. President Clinton is set to sign a big farm bill that restores food stamps for legal immigrants whose benefits were cut off by the 1996 welfare reform bill. A Kentucky man who tried to shoot a beer can off a friend's head but missed has been charged with felony assault. The shot hit the friend in the head. He's in critical condition in an Knoxville hospital. Police say both men had been drinking. Frank Settipani, CBS News.
