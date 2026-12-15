@@ -917,10 +917,10 @@ San Diego. Go ahead.
 Yes. What can you tell us about Area 51?
 
 [01:42:56] Art Bell:  
-Nothing. He can tell you nothing. And if he did know something with the security clearances he had, he could probably not tell you. Thank you. Know anything about it?
+Nothing. He can tell you nothing. And if he did know something with the security clearances he had, he could probably not tell you. Thank you.
 
 [01:43:06] Raymond Fowler:  
-Even with the security clearances, except for the rumors that come out of there, and I consider them rumors until I see something more substantial.
+I don't know anything about it, even with the security clearances, except for the rumors that come out of there, and I consider them rumors until I see something more substantial.
 
 [01:43:12] Art Bell:  
 All right. Wildcard line three. Good evening. You're on the air with Ray Fowler.
@@ -954,11 +954,9 @@ That's fairly profound, actually.
 [01:44:45] Raymond Fowler:  
 It's very profound. And as I mentioned at the MIT conference afterwards, a bunch of the experts got together and they said, well, when things like that come out, that that's a danger. We don't want to talk about this.
 
-We ignore this stuff and get on with
+We ignore this stuff and get on with the real work.
 
 [01:45:02] Art Bell:  
-With the real work.
-
 Yes.
 
 [01:45:03] Raymond Fowler:  
