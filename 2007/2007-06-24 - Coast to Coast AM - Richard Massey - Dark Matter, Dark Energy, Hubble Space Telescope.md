@@ -470,7 +470,7 @@ I do. Yes.
 Okay. Was dark matter present prior to the Big Bang? Do you think?
 
 [00:50:48] Richard Massey:  
-Well, we have no idea. I know prior to the Big Bang. So
+Well, we have no idea what happened prior to the Big Bang.
 
 [00:50:54] Art Bell:  
 Sorry, I had to ask. Ah,
@@ -701,10 +701,10 @@ Oh, are you? Why?
 So there might be. There might potentially be very primitive life, or there might be very advanced life. I'd suggest, but I'm very skeptical about the idea that there would be anything around our own level of advancement that would be sort of an interesting interaction for us.
 
 [01:13:12] Art Bell:  
-Now, are you talking about this particular planet that was discovered, or
+Now, are you talking about this particular planet that was discovered?
 
 [01:13:15] Richard Massey:  
-Particular planet? I mean, just in in general.
+Not this particular planet. I mean, just in in general.
 
 [01:13:17] Art Bell:  
 In general,
