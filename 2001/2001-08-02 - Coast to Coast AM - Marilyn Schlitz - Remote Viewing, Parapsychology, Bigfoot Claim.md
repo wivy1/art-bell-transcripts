@@ -2462,7 +2462,13 @@ Have you actually ever observed it, psychokinesis? That is.
 Well, you know, in these experiments, we're seeing indirect indications of it, where it looks as though the intention of a healer can influence the health outcomes of a patient.
 
 [02:17:31] Art Bell:  
-Right. That's more. I would almost put that more in a remote influencing. There may not be a great deal of difference. What's the difference? I'm not sure. Maybe the magnitude of the ability, perhaps. But I heard the Russians have done some pretty wild experiments with psychokinesis.
+Right. That's more. I would almost put that more in a remote influencing. There may not be a great deal of difference.
+
+[02:17:37] Marilyn Schlitz:  
+What's the difference?
+
+[02:17:38] Art Bell:  
+I'm not sure. Maybe the magnitude of the ability, perhaps. But I heard the Russians have done some pretty wild experiments with psychokinesis.
 
 [02:17:50] Marilyn Schlitz:  
 Huh.
@@ -2471,7 +2477,7 @@ Huh.
 Is there validity to that, or are those like internet rumors or something?
 
 [02:17:56] Marilyn Schlitz:  
-Oh well, there was a wonderful book that was called Psychic Discoveries Behind the that talked about a whole lot of the stuff that was going on there, and no, there was definitely a lot of interesting work, and I think there still is some interesting work going on.
+Oh well, there was a wonderful book that was called *Psychic Discoveries Behind the Iron Curtain* that talked about a whole lot of the stuff that was going on there, and no, there was definitely a lot of interesting work, and I think there still is some interesting work going on.
 
 [02:18:07] Art Bell:  
 I believe there's video of people in Russia bending.
