@@ -1131,7 +1131,7 @@ Oh, yes, they are. Yes, they are. But thirteen of them in the same spot at the s
 Well, without an autopsy having been performed to determine a cause of death, we're really guessing.
 
 [01:15:09] Caller 15:  
-Yes, and for some reason they didn't take hair samples or tissue samples or anything to to to a pathologist.
+Yes, and for some reason they didn't take hair samples or tissue samples or anything to a pathologist.
 
 [01:15:18] Art Bell:  
 Yeah, well, you know where they are now, don't you? Wright-Patterson Air Force Base, Level Seven.

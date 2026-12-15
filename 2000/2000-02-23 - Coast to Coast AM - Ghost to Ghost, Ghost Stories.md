@@ -28,7 +28,7 @@ This is really the first time I'll ever be able to really have ever really told 
 Sure.
 
 [00:23:34] Caller 1 (Dean):  
-And I was living in Key West, Florida, at the time. It was literally an Ernest Hemingway novel. And when I was four years old, I remember walking out the back of my grandfather's house and being literally blinded by the sun. Well, in Key West, Florida, that's nothing-nothing, you know, an occurrence or anything like that. But the thing that shocked me so much was the color of the the the blindness. It was almost like a rainbow effect. Well, as I turned, I remember as I was turning one way get that out of my vision, I was suddenly then blinded by the sun, and to me that was such a shock because the first thing I think is I'm you know seeing the sun or a rainbow effect, and even as even as a four year old child, I remember the first thing I remember doing is just automatically reacting by looking to my left and bam the sun hits me. I remember then reacting back, going back to that what I saw initially, and it was gone, and it was just until recently that I really just started to see a real clear picture of what it was.
+And I was living in Key West, Florida, at the time. It was literally an Ernest Hemingway novel. And when I was four years old, I remember walking out the back of my grandfather's house and being literally blinded by the sun. Well, in Key West, Florida, that's nothing-nothing, you know, an occurrence or anything like that. But the thing that shocked me so much was the color of the blindness. It was almost like a rainbow effect. Well, as I turned, I remember as I was turning one way get that out of my vision, I was suddenly then blinded by the sun, and to me that was such a shock because the first thing I think is I'm you know seeing the sun or a rainbow effect, and even as even as a four year old child, I remember the first thing I remember doing is just automatically reacting by looking to my left and bam the sun hits me. I remember then reacting back, going back to that what I saw initially, and it was gone, and it was just until recently that I really just started to see a real clear picture of what it was.
 
 [00:24:26] Art Bell:  
 And what do you think it was?
@@ -765,7 +765,7 @@ Under the couch,
 A human foot, not not a boot, not a not a
 
 [00:59:12] Caller 6 (Tony):  
-Not a shoe, a naked foot, a naked. I touched. I touched. I felt the the the instep, and up to the ankle, and I looked, and whatever this thing, I mean, it was absolutely there. It was. I I felt it.
+Not a shoe, a naked foot, a naked. I touched. I touched. I felt the instep, and up to the ankle, and I looked, and whatever this thing, I mean, it was absolutely there. It was. I I felt it.
 
 [00:59:32] Art Bell:  
 A foot under the couch.

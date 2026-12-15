@@ -384,7 +384,7 @@ Yes.
 [00:26:25] Louis Turi:  
 All right. That's an interesting situation here. Okay, that's - that to show you my honesty. Okay, so let's review those dates that I mentioned.
 
-You know, as I said, when people out there give you dates for earthquakes, you know, that you can do that. Out, you say, okay, it's going to be an earthquake next month in in in California. You ain't going to get wrong. But you want to give the day. That's a different story. That's where people should start to trust in your predictions and your work.
+You know, as I said, when people out there give you dates for earthquakes, you know, that you can do that. Out, you say, okay, it's going to be an earthquake next month in California. You ain't going to get wrong. But you want to give the day. That's a different story. That's where people should start to trust in your predictions and your work.
 
 [00:26:52] Art Bell:  
 All right. Well, fine. We've got it: April 2nd, 16th, 23rd, and 28th.

@@ -465,7 +465,7 @@ Now, would you declare that to have been your business? You were in the shipbuil
 Well, really, it was never my business. It was always my desire and to experience the adventure and to to seek out the unknown.
 
 [00:50:55] Art Bell:  
-But you spent what thirty years in in in motion picture writing and producing, right,
+But you spent what thirty years in motion picture writing and producing, right,
 
 [00:51:00] Robert D. Miles:  
 And also in in basic video production, doing lots of television commercials and corporate videos.
@@ -1716,7 +1716,7 @@ And his the minute that he had developed the World Game model in Lincoln, Nebras
 Now you see, I didn't know about that. I mean, other than Bucky Ball Soup or something, I don't know what what he did that leaves us with evidence that all of this technology to improve everything existed then or now or ever. How do we know that?
 
 [02:02:48] Robert D. Miles:  
-Well, basically, I would invite you to to to study a little bit about Bucky Fuller. You know, the geodesic dome was just one of his structures, but he he went on to to say that the the basic cause of the shortages and those kind of things was the transportation and and collection centers that were put in. You know, I mean, just look at the what our government does on the whole food supply thing with in regard to paying for not planting and for you know creation of you know how many tons of oranges do they dispose of every year to keep the price levels and and all those different things. But really, there's a there's a much greater issue here, and that is the issue is that we need to connect up, and you're doing it. I mean, you you of all people are are the the great master Of giving people the opportunity to get the good news out, and I thank you for that.
+Well, basically, I would invite you to study a little bit about Bucky Fuller. You know, the geodesic dome was just one of his structures, but he he went on to to say that the the basic cause of the shortages and those kind of things was the transportation and and collection centers that were put in. You know, I mean, just look at the what our government does on the whole food supply thing with in regard to paying for not planting and for you know creation of you know how many tons of oranges do they dispose of every year to keep the price levels and and all those different things. But really, there's a there's a much greater issue here, and that is the issue is that we need to connect up, and you're doing it. I mean, you you of all people are are the the great master Of giving people the opportunity to get the good news out, and I thank you for that.
 
 [02:03:52] Art Bell:  
 And that was your mission: get the good news out.

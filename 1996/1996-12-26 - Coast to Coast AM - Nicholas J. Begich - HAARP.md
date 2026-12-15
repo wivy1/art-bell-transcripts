@@ -68,7 +68,7 @@ That's exactly it. And it's you know, when you think of the old, an old way of l
 All right, so it's kind of like when you were a kid and you had a magnifying glass, or maybe even as an adult, and you took a leaf and you focused a little dot of light on the leaf and smoke, and then maybe even fire, and you burn a hole right through the leaf. That is roughly what HAARP does in reverse to the ionosphere. In other words, they're calling it an ionospheric heater. Why would a person want to heat a little dot or a little area of the ionosphere? Why?
 
 [00:10:47] Nicholas J. Begich:  
-Well, you know, depends on how they're going to use it. And one instance, if if you heat an area, a region above the the the place where where your station is, and you can heat it sufficiently, you can actually lift the ionosphere, which then creates a space below which lower atmosphere rushes in. So that if a satellite, for instance, were crossing that particular area, it would cause it to malfunction because it would hit drag forces that shouldn't be there. Right.
+Well, you know, depends on how they're going to use it. And one instance, if if you heat an area, a region above the place where where your station is, and you can heat it sufficiently, you can actually lift the ionosphere, which then creates a space below which lower atmosphere rushes in. So that if a satellite, for instance, were crossing that particular area, it would cause it to malfunction because it would hit drag forces that shouldn't be there. Right.
 
 [00:11:12] Art Bell:  
 Now that's something I hadn't heard before. Whoa! You said the the energy could cause the ionosphere to lift.
@@ -206,7 +206,7 @@ Yeah, that gives you the ability to communicate in the low frequency range and a
 Well, that's clearly SDI type stuff.
 
 [00:26:21] Nicholas J. Begich:  
-Exactly. In fact, there was an article that came out after the book was published that was actually written in a in a Moscow newspaper proposing a phased array antenna system as a ground based SDI weapons technology. And that article, which was translated into English in a magazine called Twenty First Century, actually discussed in in in the same terms as Harp documents discussed the use of phased array. But in the Russian case or the former Soviet Union's case, they were at least honest about saying it is SDI, and our government is saying it's just an experiment.
+Exactly. In fact, there was an article that came out after the book was published that was actually written in a in a Moscow newspaper proposing a phased array antenna system as a ground based SDI weapons technology. And that article, which was translated into English in a magazine called Twenty First Century, actually discussed in the same terms as Harp documents discussed the use of phased array. But in the Russian case or the former Soviet Union's case, they were at least honest about saying it is SDI, and our government is saying it's just an experiment.
 
 [00:26:56] Art Bell:  
 Just an experiment. What What about this topography business? You mean it could actually look underground?
