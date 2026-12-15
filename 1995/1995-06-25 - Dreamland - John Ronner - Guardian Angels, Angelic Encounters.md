@@ -1177,9 +1177,9 @@ I hear you out of Portland.
 Okay.
 
 [01:49:40] Caller 11:  
-Well, I don't know where to start. I believe in guardian angels because I've had one. My family's had one for years. Have it now or not, I don't know. My wife died in October, and it may have been her guardian angel. Anyway, I got my job through the guardian angel. The guardian angel told my wife where to look for the job, and I got my job. When I retired out of service, I got my house through a guardian angel.
+Well, I don't know where to start. I believe in guardian angels because I've had one. My family's had one for years. Whether I have it now or not, I don't know. My wife died in October, and it may have been her guardian angel. Anyway, I got my job through the guardian angel. The guardian angel told my wife where to look for the job, and I got my job. When I retired out of service, I got my house through a guardian angel.
 
-My son passed away with muscular dystrophy in '89, and the day he died, he told my wife that he had somebody holding his left hand, and my wife said, "There's nobody there." She said, "But there's somebody holding my hand, Mom," and apparently there was, you know, because he died that night. And but there was many cases in my family where the guardian angel helped us. Never got us the greatest things, but always kept us right on the verge of disaster. You know what I mean?
+My son passed away with muscular dystrophy in '89, and the day he died, he told my wife that he had somebody holding his left hand, and my wife said, "There's nobody there." He said, "But there's somebody holding my hand, Mom," and apparently there was, you know, because he died that night. And but there was many cases in my family where the guardian angel helped us. Never got us the greatest things, but always kept us right on the verge of disaster. You know what I mean?
 
 [01:50:48] Art Bell:  
 Yes. Thank you, John. It begs a good question, and that is, he said he thought the guardian angel might have been his wife's. Now, does it seem true to you, John, that guardian angels follow one particular person versus another, and then when that person is gone, and then so is the guardian angel? Would that?
