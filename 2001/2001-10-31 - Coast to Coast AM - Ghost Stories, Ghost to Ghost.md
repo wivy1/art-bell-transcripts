@@ -2842,7 +2842,13 @@ And then it gets okay. That was the 2:30 when my leg got broken. So this is now 
 What?
 
 [02:28:59] Caller 32 (Roger):  
-He took. Oh yes, sir. Yeah, he took the whole cast off. Again. Took a long. Yeah, he took this one of these power tools. Yeah, I know. Cast on, cast off. Continually kept on asking me all these questions, and then he starts out. He says, " Well, you know, what do you do for a living, and all this stuff. You know, and what is some of your history? Not the things that a normal doctor would ask you.
+He took. Oh yes, sir. Yeah, he took the whole cast off. Again. Took a long. Yeah, he took this one of these power tools.
+
+[02:29:07] Art Bell:  
+Yeah, I know. Cast on, cast off.
+
+[02:29:09] Caller 32 (Roger):  
+Continually kept on asking me all these questions, and then he starts out. He says, " Well, you know, what do you do for a living, and all this stuff. You know, and what is some of your history? Not the things that a normal doctor would ask you.
 
 [02:29:21] Art Bell:  
 All right.
