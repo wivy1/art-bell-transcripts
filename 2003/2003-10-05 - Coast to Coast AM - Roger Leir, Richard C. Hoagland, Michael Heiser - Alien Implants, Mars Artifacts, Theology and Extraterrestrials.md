@@ -2523,7 +2523,7 @@ Richard, if and Mike, if if Brookings, just for the sake of discussion, if Brook
 Mike, you want me to do something, or you want to do it?
 
 [02:33:22] Michael Heiser:  
-Well, I I I'll speak for the the Christian community.
+Well, I'll speak for the the Christian community.
 
 [02:33:25] Art Bell:  
 Sure.

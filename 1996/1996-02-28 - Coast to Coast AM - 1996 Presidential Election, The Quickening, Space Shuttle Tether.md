@@ -2944,7 +2944,7 @@ Okay, sir. Thank you very much.
 That's it.
 
 [02:44:31] Caller 43 (Sig):  
-That's it. I I I'm still confused.
+That's it. I'm still confused.
 
 [02:44:34] Art Bell:  
 Well. That's. That's. We depend on that. Confusion. Without that factor, without confusion. We wouldn't be able to do the things we do as 99th degree Masons. First time caller line. You're on the air.

@@ -437,7 +437,7 @@ Kind of a bumpy one.
 I guess the thing that we're most surprised about, since we went to a lot of dimensions with this level of technology, is the lack of space travel that that you have done. I've I've seen other I guess I've seen other areas with the same tech level or the the same technology that you have, and they have already put they already have a a colony on the moon. They've already landed people on Mars. They're towing asteroids.
 
 [00:19:10] Art Bell:  
-Listen here, I I I'm pressed by the clock. I've got to take a break. Do you want do you want to hold on? You're really an interesting person.
+Listen here, I'm pressed by the clock. I've got to take a break. Do you want do you want to hold on? You're really an interesting person.
 
 [00:19:17] Caller 2 (Robert):  
 Yes, I can hold on for just a little bit longer.

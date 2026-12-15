@@ -878,7 +878,7 @@ I don't think the Bigfoot guy was insane. I don't think this person is. I think 
 Well, that's the way I'm reading it too. That's how I feel.
 
 [00:49:41] Caller 4 (Brian):  
-Okay, a couple of questions. how now? This may sound sound a little flip, but how would you encourage something like this to happen? Because my life is so incredibly mundane. No, I'm being serious. I mean, if you were to see a craft, you know, I mean, I I I've tried to signal them. I've seen half a dozen things different, you know, craft in my life, and I've tried to signal them. You know, get their attention. And I mean, have you ever done anything to get their attention? So this would spice up.
+Okay, a couple of questions. how now? This may sound sound a little flip, but how would you encourage something like this to happen? Because my life is so incredibly mundane. No, I'm being serious. I mean, if you were to see a craft, you know, I mean, I've tried to signal them. I've seen half a dozen things different, you know, craft in my life, and I've tried to signal them. You know, get their attention. And I mean, have you ever done anything to get their attention? So this would spice up.
 
 [00:50:06] Art Bell:  
 It would spice up your life a little bit. You wouldn't mind it happening, right?
