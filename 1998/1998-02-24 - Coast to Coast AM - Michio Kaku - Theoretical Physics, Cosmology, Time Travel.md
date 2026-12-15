@@ -1109,10 +1109,10 @@ They do it.
 For example, they can lower their metabolism rate below the fatal level.
 
 [01:24:53] Art Bell:  
-That's right. They
+That's right.
 
 [01:24:53] Michio Kaku:  
-Can be buried alive and have prayer beads sticking out in the dirt while they're buried alive underground.
+They can be buried alive and have prayer beads sticking out in the dirt while they're buried alive underground.
 
 [01:25:00] Art Bell:  
 I believe there is also, Doctor, videotape evidence of Russian experiments showing people with the apparent power of their mind bending a laser, bending light.
