@@ -1195,6 +1195,3 @@ Remember, your contact at the Bigelow Foundation is Angela Thompson at area code
 The preceding program was made possible by a grant from the Bigelow Foundation. This has been Area 2000, a program that introduces our listeners to the scientific approach for discussion of two particular subjects: UFOs and near death and after death experiences.
 
 To contact the Bigelow Foundation, please call during the week between nine a.m. and five p.m. Area code 702-456-1606. Ask for Angela Thompson. That's area code 702-456-1606. And be with us next Sunday evening at eight for another edition of Area 2000.
-
-[01:47:48] Unknown Speaker 2:  
-Plaza Downtown. This is KDWN Las Vegas.
