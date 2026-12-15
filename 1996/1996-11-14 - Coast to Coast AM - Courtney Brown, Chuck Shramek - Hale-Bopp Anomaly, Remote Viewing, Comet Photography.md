@@ -1702,10 +1702,10 @@ Mr. Brown. Your that's
 Doctor Brown.
 
 [02:56:18] Caller 1:  
-I'm sorry, Doctor Brown. You can
+I'm sorry, Doctor Brown.
 
 [02:56:19] Courtney Brown:  
-Even call me Courtney. Some of my students at Emory call me things with four letter words depending on what grade they get.
+You can even call me Courtney. Some of my students at Emory call me things with four letter words depending on what grade they get.
 
 [02:56:24] Caller 1:  
 Okay, all right, Courtney. On your September 12th interview with Hale-Bopp, you described God as this being that had exploded himself.
