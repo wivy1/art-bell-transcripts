@@ -1316,16 +1316,10 @@ Right.
 Yeah, but like you know, as you say, a 25, and we don't get to enjoy it. Maybe something like a 12. can enjoy it.
 
 [01:19:32] Art Bell:  
-Well, I just wrote out a seven here a few weeks ago, and I don't care to do that at all. It was horrible. How
+Well, I just rode out a seven here a few weeks ago, and I don't care to do that at all. It was horrible.
 
 [01:19:37] George Carlin:  
-Far is
-
-[01:19:37] Art Bell:  
-Palom? How far is
-
-[01:19:39] George Carlin:  
-Palom from Las Vegas?
+How far is Pahrump? How far is Pahrump from Las Vegas?
 
 [01:19:40] Art Bell:  
 Sixty-five miles west.
@@ -2072,19 +2066,10 @@ You are.
 I'm trying to rush, but but it has to do with superstition. It is not a reality. The two most uncompromising forces in human experience are going to the bathroom and having sex, and these are the two things that are obscene. Not the taking of human life, but but these two things are considered obscene, and and these are the most irrepressible forces in nature.
 
 [02:07:24] Art Bell:  
-That's what Howard Stern gets
-
-[02:07:25] George Carlin:  
-In
-
-[02:07:25] Art Bell:  
-Trouble for.
+That's what Howard Stern gets in trouble for.
 
 [02:07:26] George Carlin:  
-Well, how are we talking
-
-[02:07:27] Art Bell:  
-About that stuff?
+Well, how are we talking about that stuff?
 
 [02:07:28] George Carlin:  
 Yeah, I know, but he doesn't. You know, he he's he's kind of has to be kind of cute. How is your breath?
@@ -2582,25 +2567,7 @@ Was there anything? Is there anything during your career with the NSA in the Far
 Well, the I was involved in several, well, actually two different wet ops, in one in Laos and another one in Vietnam in 1968.
 
 [02:43:22] Art Bell:  
-Yeah, I know
-
-[02:43:23] Caller 12:  
-There's
-
-[02:43:24] Art Bell:  
-There's
-
-[02:43:24] Caller 12:  
-A
-
-[02:43:24] Art Bell:  
-Lot
-
-[02:43:24] Caller 12:  
-Of
-
-[02:43:24] Art Bell:  
-That.
+Yeah, I know there's, there's a lot of that.
 
 [02:43:25] Caller 12:  
 The U.S. Marshal Service, though, what was interesting is basically I retired prematurely because I became a somewhat of a relic, I guess, an artifact, and a lot of it came to pass after the Ruby Ridge debacle and some of the things that happened. I was still with the Marshal Service when the Oklahoma City bombing occurred. A lot of the reasons that the Marshal Service, I think, decided to retire me, other than the fact that they wanted to put, once the Democrats had come into power, they wanted to replace the those in supervisory positions with their own people.
