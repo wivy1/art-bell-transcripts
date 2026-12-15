@@ -5,7 +5,7 @@
 **Topics:** Consciousness, Distant Healing, Prayer  
 
 [00:00:59] Ross Mitchell:  
-Ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two. The wild card line is open at one seven seven five seven two seven twelve ninety five. And to reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is coast to coast AM with Art Bell on the Premiere Radio Network.
+Ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell on the Premiere Radio Network.
 
 [00:01:34] Art Bell:  
 Heartaches, teardrops. That was my day yesterday. Today will be better. Coming up shortly is Doctor Larry Dossey. I'll tell you all about him. Doctor Dossey is a physician of internal medicine, very standard, right? Formerly with the Dallas Diagnostic Association and former chief of staff of Medical City Dallas Hospital. So very mainstream. After graduating with high honors from the University of Texas in Austin, he received his M.D. degree from Southwestern Medical School in Dallas in 1967. Following internship, he served as a battalion surgeon in Vietnam, later completing his residency in internal medicine at the Veterans Administration Hospital and Parkland Hospital in Dallas, remember Parkland. Dossey is a past president of the Isthmus Institute of Dallas, an organization dedicated to exploring the possible convergences of science and religious thought. He lectures widely in the U.S. and abroad. In '88, he delivered the annual Mahatma Gandhi Memorial Lecture in New Delhi, India, the only physician ever invited to do that. He's published again and again, as you must do in that position, I guess.
@@ -128,7 +128,7 @@ Yet in Fort Collins, Colorado, we have an atomic clock that keeps a very, very a
 Days?
 
 [00:20:46] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two, and the wildcard line is open at one seven seven five seven two seven twelve ninety five. To reach Art on the toll-free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:21:22] Art Bell:  
 It
@@ -348,7 +348,7 @@ Well, that's for sure.
 All right, hold on, Doctor. Top of the hour already. Doctor Larry Dossey is my guest, and we're talking about, you know, the kind of stuff we talk about here: our minds, our souls, our non-local experiences, prayer, the fact that it really does work. But I guess we're asking how come it works, Why it works? We'll be back.
 
 [00:40:42] Ross Mitchell:  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two, or use the wildcard line at one seven seven five seven two seven twelve ninety five. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:41:18] Art Bell:  
 Good morning, everybody. Doctor Larry Dossey is here, a conventional researcher into the unconventional. An interesting and very, very difficult topic from a lot of points of view, and I suppose I'm not making it easy with the questions I'm asking. We'll get back to Doctor Dossey in a moment. All right. Once again, Doctor Larry Dossey, M.D., and he has he's written so many books. The latest one, Reinventing Medicine, but he's gone down a kind of a a non-traditional path in looking at consciousness and really a whole lot more than just consciousness. But that's where we've been going so far.
@@ -523,7 +523,7 @@ But I found that as this information about particularly the intercessory prayer 
 Hold on one second. We'll be right back.
 
 [00:59:13] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye, from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two, and the wild card line is open at one seven seven five seven two seven twelve ninety five. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the kingdom of Nye.
+Call Art Bell in the Kingdom of Nye, from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the kingdom of Nye.
 
 [00:59:53] Art Bell:  
 Not many raindrops around here lately. All right. Once again, Dr. Larry Dossey, doctor, that radiologist. How's he doing?
@@ -765,7 +765,7 @@ I would love it.
 All right, then that's what we're going to do next. Stay right where you are. Pretty convincing evidence, isn't it, folks? But of what? Ah, that's the sixty-four. These days, I guess, the one million dollar question.
 
 [01:19:03] Ross Mitchell:  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at one seven seven five seven two seven twelve twenty two, or use the wildcard line at one seven seven five seven two seven twelve ninety five. To reach Art on the toll-free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:19:39] Art Bell:  
 Good morning, my guest is Dr. Larry Dossey, and he's talking of things that, well, I guess to a lot of science, not a year or two ago would have been heretical. Definitely so. If you have questions, we're about to go to the phones, so stay right where you are for that's coming next. Once again, back to Dr. Larry Dossey, and the phones coming right up, Doctor. This is kind of out on the edge too, but I thought I would ask.
@@ -977,7 +977,7 @@ Yes. When I
 All right, I'll tell you what. Hold that story. We're right at the bottom of another hour. Time passes very quickly when you have an interesting topic. Biofeedback. We'll explore that in a moment.
 
 [01:38:52] Ross Mitchell:  
-Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at one seven seven five seven two seven twelve twenty two, and the wildcard line is open at one seven seven five seven two seven twelve ninety five. To reach Art on the toll-free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:39:26] Art Bell:  
 That would be me, and my guest is Doctor Larry Dossey. He'll be right back. Once again, here is Doctor Larry Dossey. Doctor, welcome back.
@@ -1262,7 +1262,7 @@ Good night.
 That's Doctor Larry Dossey. One hour of open lines directly ahead. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:59:55] Ross Mitchell:  
-To reach Art Bell in the Kingdom of Nye from west of the Rockies, dial eight hundred six one eight eight two five five. East of the Rockies 1-800-825-5033. First-time callers may reach Art at one seven seven five seven two seven twelve twenty two, or use the wildcard line at one seven seven five seven two seven twelve ninety five. To reach Art on the toll-free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye from west of the Rockies, dial eight hundred six one eight eight two five five. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:00:32] Art Bell:  
 Oh, I've got a very very interesting New York Times story here that I thought you might enjoy. Several years ago, I wrote a book called The Quickening, which basically suggested that everything around us is speeding up. Society, economics, politics, everything, every aspect of life around us is speeding up, and that was a basic contention of the book, and it still holds true today.
@@ -1658,7 +1658,7 @@ Thing. Right.
 I've considered that really carefully and don't reject it as absolutely possible. And so the antithesis of everything that we've talked about tonight is certainly possible. And it may be that as you can cure people, you can kill them. In fact, in a way, we touched on that with the doctor a little bit earlier, didn't we? Remember this from the other night? We'll be right back.
 
 [02:20:47] Ross Mitchell:  
-Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty-two. The wild card line is open at one seven seven five seven two seven twelve ninety-five. And to call it on the toll-free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty-two. The wild card line is open at one seven seven five seven two seven twelve ninety-five. And to call it on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:21:24] Art Bell:  
 Ah, good morning. Memories, huh? Memories from the last millennium. Good morning, everybody. I'm Art Bell, and this is Open Lines on Coast to Coast AM. All right, here we go again. Open lines. First time caller line. You're on the air. Good morning.
