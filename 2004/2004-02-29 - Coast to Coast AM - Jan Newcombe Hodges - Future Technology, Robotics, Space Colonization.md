@@ -279,7 +279,7 @@ Now I was a farmer just about all my life, and you know, on this gay marriage is
 Ah yes the
 
 [00:27:46] Caller 7 (Sam):  
-I I don't think a religion should be involved in it one way or the other, or maybe even non-religion. If ninety percent of the country was religious and wanted to vote one way, fine. If ninety percent of the country was not religious and wanted to vote one way, well, fine. But they missed one point, I think, in the state. And nobody seems to say this. Bush said it one time, but in the state of California, we voted. Well, not we, but people voted that against that. And then when the judiciary branch goes ahead and does against what people voted for, I think that's maybe what Bush is. He's trying to enforce what people did vote for.
+I I don't think a religion should be involved in it one way or the other, or maybe even non-religion. If 90% of the country was religious and wanted to vote one way, fine. If 90% of the country was not religious and wanted to vote one way, well, fine. But they missed one point, I think, in the state. And nobody seems to say this. Bush said it one time, but in the state of California, we voted. Well, not we, but people voted that against that. And then when the judiciary branch goes ahead and does against what people voted for, I think that's maybe what Bush is. He's trying to enforce what people did vote for.
 
 [00:28:31] Caller 7 (Sam):  
 And that.
@@ -342,7 +342,7 @@ Hi, Art. This is Jack in Tucson.
 Hey, Jack.
 
 [00:32:51] Caller 9 (Jack):  
-I'd like to say first off that review was excellent. It was right on the money, and I can tell you I spent almost 10 bucks for the popcorn and a drink, and I don't think I got ten cents worth.
+I'd like to say first off that review was excellent. It was right on the money, and I can tell you I spent almost 10 bucks for the popcorn and a drink, and I don't think I got 10 cents worth.
 
 [00:33:01] Art Bell:  
 It's almost enough to make me jump in the car and go see it in the theater, not wait for the DVD. And there are not many movies I will do that for. But it sounds like a monstrously important emotional impact on people, and that's what a good movie is, huh?
@@ -1888,7 +1888,7 @@ We covered passive and active technology.
 Yes.
 
 [01:47:12] Jan Newcombe Hodges:  
-Now, when we get down to, say we want to put a chip on an orange and a pack of gum. Well, that's totally ludicrous because not only is the chip probably costs more than the gum, maybe you can get it down to five cents, but you're going to need an antenna. People don't think about that. At least probably two or three inches.
+Now, when we get down to, say we want to put a chip on an orange and a pack of gum. Well, that's totally ludicrous because not only is the chip probably costs more than the gum, maybe you can get it down to 5 cents, but you're going to need an antenna. People don't think about that. At least probably two or three inches.
 
 [01:47:32] Art Bell:  
 No, that's right. You're going to need. Listen, I want to hear all about the patent. That I do want to hear. So we'll get that when we get back from the break. Gee, I wonder if he's patented the chip that they're going to be sliding into you pretty soon, huh? The one that you'll be able to put in your palm of your hand there and just slide it over something and buy anything you want, do anything you want, long as you take the number.
@@ -1956,7 +1956,7 @@ And be read just like a passive tag.
 Huh.
 
 [01:53:22] Jan Newcombe Hodges:  
-Okay. Let's say I get a new car. The primer paint, five percent of the surface is got the VIN number in it. Is that cool or what?
+Okay. Let's say I get a new car. The primer paint, 5% of the surface is got the VIN number in it. Is that cool or what?
 
 [01:53:32] Jan Newcombe Hodges:  
 You have a.
@@ -2325,7 +2325,7 @@ Pencils and pens and sticks of gum.
 Right.
 
 [02:06:51] Jan Newcombe Hodges:  
-On the computer screen, it says one stick of gum, five cents. Manufacturer put in at this time. You take it out. It says removed at this time, and it gives you a running timestamp. And
+On the computer screen, it says one stick of gum, 5 cents. Manufacturer put in at this time. You take it out. It says removed at this time, and it gives you a running timestamp. And
 
 [02:07:04] Art Bell:  
 Yeah, you could make a lot of money with that.
