@@ -263,7 +263,7 @@ And that's a good question. It made it. What depends on what chart you're talkin
 Oh, it did. Okay.
 
 [00:11:16] Art Bell:  
-It made it up to I think number ten on `Amazon.com`.
+It made it up to I think number ten on `amazon.com`.
 
 [00:11:20] Caller 5 (Mark):  
 Okay.

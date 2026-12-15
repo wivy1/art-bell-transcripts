@@ -713,7 +713,7 @@ Oh, you'll get plenty of that. Believe me.
 We must be mistaken. We drive well. Then to have beings appear, or call you on the phone, or make arrangements, talk with you, and claim to be someone you know, but yet it's not quite that person. It is for some reason we don't. I mean, what is the agenda? What is going? Is this for education? Is this testing? Is this evaluation? Is it something we can't even guess at? But I have several stories in the book about spirit mimics that I think are the eeriest that I've ever written, and I would really be curious if people have those experiences.
 
 [01:06:16] Art Bell:  
-Shadow World, by the way, is available by going to my website and taking the usual hop over to `Amazon.com`. Now, you won't get immediate delivery. What you can be is one of the very first people to get Shadow World. If I'm reading what it says on `Amazon.com` correctly,
+Shadow World, by the way, is available by going to my website and taking the usual hop over to `amazon.com`. Now, you won't get immediate delivery. What you can be is one of the very first people to get Shadow World. If I'm reading what it says on `amazon.com` correctly,
 
 [01:06:32] Brad Steiger:  
 I think it is available now.
@@ -722,7 +722,7 @@ I think it is available now.
 Oh, is it really?
 
 [01:06:35] Brad Steiger:  
-Just one thing too. Now, all the you know various electronic people have the book, but `Amazon.com` they let you blow up the cover, and this I think has the most gorgeous cover.
+Just one thing too. Now, all the you know various electronic people have the book, but `amazon.com` they let you blow up the cover, and this I think has the most gorgeous cover.
 
 [01:06:48] Art Bell:  
 It is pretty,
@@ -743,13 +743,13 @@ Yes. Well, okay then. Hold on, Brad. What I would like to do, let me instruct th
 Take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:09:54] Art Bell:  
-And with Brad Steiger, and maybe sort of a portion of Ghost to Ghost AM, we're soliciting from you the stories that you have told so many times on Ghost to Ghost, maybe even some repeats of those, and then the opinion of an expert. We've got that, Brad Steiger. His brand new book deals with this kind of thing. It's called Shadow World. You'll find it on `Amazon.com`. It's just now available, and then eventually, of course, at bookstores across America. But Shadow World, you should definitely check out. The man who's lived in it for so many years, Brad Steiger is here, and we're about to launch into a series of your stories. I'm Art Bell. Stay right where you are.
+And with Brad Steiger, and maybe sort of a portion of Ghost to Ghost AM, we're soliciting from you the stories that you have told so many times on Ghost to Ghost, maybe even some repeats of those, and then the opinion of an expert. We've got that, Brad Steiger. His brand new book deals with this kind of thing. It's called Shadow World. You'll find it on `amazon.com`. It's just now available, and then eventually, of course, at bookstores across America. But Shadow World, you should definitely check out. The man who's lived in it for so many years, Brad Steiger is here, and we're about to launch into a series of your stories. I'm Art Bell. Stay right where you are.
 
 [01:10:48] Ross Mitchell:  
 Now, from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [01:10:56] Art Bell:  
-All right, the author of so many books, the latest being Shadow World, which again you can get on `Amazon.com` now. Just barely. I mean, you can just-it's just materializing on `Amazon.com`. Brad Steiger, Brad, welcome back.
+All right, the author of so many books, the latest being Shadow World, which again you can get on `amazon.com` now. Just barely. I mean, you can just-it's just materializing on `amazon.com`. Brad Steiger, Brad, welcome back.
 
 [01:11:10] Brad Steiger:  
 Thank you.
@@ -1079,7 +1079,7 @@ Brad, hold on, we'll be right back. We're telling ghost stories with an expert.
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:28:38] Art Bell:  
-Well, when you hear it from the lips of those who have experienced it all of a sudden seems very, very real, and it is the Shadow World, right here, right now. That's the name of Brad Steiger's latest book, Shadow World. You can get it on `Amazon.com` or probably in bookstores coming up shortly. It's a exactly what we're talking about this morning. Morning. So if you get the opportunity, pick it up. If you have a computer, you can do that right now. If not, why wait for the bookstore? It'll be there shortly.
+Well, when you hear it from the lips of those who have experienced it all of a sudden seems very, very real, and it is the Shadow World, right here, right now. That's the name of Brad Steiger's latest book, Shadow World. You can get it on `amazon.com` or probably in bookstores coming up shortly. It's a exactly what we're talking about this morning. Morning. So if you get the opportunity, pick it up. If you have a computer, you can do that right now. If not, why wait for the bookstore? It'll be there shortly.
 
 [01:29:15] Ross Mitchell:  
 More Coast to Coast AM with Art Bell. Here again is Art.
