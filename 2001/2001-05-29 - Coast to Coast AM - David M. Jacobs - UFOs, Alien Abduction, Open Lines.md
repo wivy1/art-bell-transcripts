@@ -1232,7 +1232,7 @@ Good night, my friend.
 Bye.
 
 [02:07:22] Art Bell:  
-That's Professor David M. Jacobs, and you can see, can't you, how this kind of work would indeed burn you out. We've got a link to his website and books, and they're on `Amazon.com`. And if you want to know more of about the subject, `ArtBell.com` is the place to go right now. I am Art Bell, not dot com, the Art Bell.
+That's Professor David M. Jacobs, and you can see, can't you, how this kind of work would indeed burn you out. We've got a link to his website and books, and they're on `amazon.com`. And if you want to know more of about the subject, `artbell.com` is the place to go right now. I am Art Bell, not dot com, the Art Bell.
 
 [02:09:50] Art Bell:  
 You know maybe we ought to keep doing abductions tonight. We're going into open lines now, and I guess we'll sort of lead it that way. We will leave it in open lines, but you know I think if you're an abductee and you want to tell us what happened or is happening, I guess is more like it. Then my inclination is to go with that and to kind of stay with that. So if you're an abductee, try real hard to get through, and let's see if we can't get you on the air. Talk about it a little bit. Can you imagine what if everything he said is true? What if the entire planet is being assaulted? What if the idea is that eventually we all are going to join a hive, and that's our future as a species. We're going to become the hive. Pretty freaky. Into this night we're thrown. Here we go again. West of the Rockies. You're on the air. Good morning.
