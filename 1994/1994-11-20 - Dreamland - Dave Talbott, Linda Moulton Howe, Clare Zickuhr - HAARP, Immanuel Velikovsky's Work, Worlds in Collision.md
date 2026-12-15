@@ -721,7 +721,13 @@ For what?
 Pardon?
 
 [01:13:51] Art Bell:  
-For what? Could you hold on just a second? No. Goodbye. On the first-time caller line, you're on the air with Dave Talbott. Good evening. Hello there.
+For what?
+
+[01:13:51] Caller 8:  
+Could you hold on just a second?
+
+[01:13:51] Art Bell:  
+No. Goodbye. On the first-time caller line, you're on the air with Dave Talbott. Good evening. Hello there.
 
 [01:14:01] Caller 9:  
 Hello.
