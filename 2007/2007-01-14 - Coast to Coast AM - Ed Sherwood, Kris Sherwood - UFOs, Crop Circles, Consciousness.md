@@ -355,10 +355,10 @@ Not at all, barely visible. These are very visible objects, although perhaps hal
 Yeah, they're quite high up. You'd have to really be, you know, looking to the sky to spot a lot of the ones that we've seen.
 
 [00:39:27] Ed Sherwood:  
-A few thousand feet, perhaps at the most, but you know, most people going about their daily lives don't look up to see perhaps these things. At least at the heights we've been seeing them. But we have had some that have been very notable in the sky. If anyone was out looking up, they would not have missed it, including. Well, now we've seen more than eight different types of UFO. That
+A few thousand feet, perhaps at the most, but you know, most people going about their daily lives don't look up to see perhaps these things. At least at the heights we've been seeing them. But we have had some that have been very notable in the sky. If anyone was out looking up, they would not have missed it, including. Well, now we've seen more than eight different types of UFO.
 
 [00:39:55] Art Bell:  
-Was my next question. What are you seeing?
+That was my next question. What are you seeing?
 
 [00:39:58] Ed Sherwood:  
 Well, we're seeing all kinds of things. We have been witnessing spheres, for example, that appear almost on cue to certain things that we've been doing, holding stationary positions for up to fifteen minutes. We've had a large, white, opaque white worm-looking thing in the sky, or tubular object, very large. The one we filmed on the ninth, September tenth, looked more than 100 feet long. Imagine a a large white maggot in the sky, scalloped-edged, round ball on each end, moving against the wind. And I filmed this for 30 minutes and filmed it clearly flying against the wind. You can see the palm trees all going in one direction, and this thing is going in the opposite direction. And after about 20 minutes of filming it, it dissolved down into a much smaller object, but with many bright spheres below it, which just popped on like stars in daytime. And then the whole lot flew away in formation, maintaining their formation at speed. So it was like I'm calling this a UFO sphere container. We've now seen several of these, and they've been seen in Mexico, filmed as well in Mexico and a further parts of the world. And oftentimes, they are seen in conjunction with multiple spheres. And we we've now filmed the apparent process of a long, white, opaque object that you can't see through becoming a UFO fleet. What is called a UFO fleet and flying away, and we filmed it.
@@ -382,10 +382,10 @@ The last time we were on coast to coast a few months ago. We actually mentioned 
 All right, you have in order to appear tonight on Coast, you've put up a number of photographs on the website, a whole bunch of them. In fact, I think you've got several pages of them, don't you?
 
 [00:43:24] Ed Sherwood:  
-That's right, one to four. And I know that we we won't have time necessarily go through all of these, but they're up there for people to see. A lot of the things we will be talking about can be looked at, give you an idea of what we are filming. Some of the stills, you know, were shot off our television. We we don't have access to high end equipment and studios to to give you the best of the best that could be extracted from our images. But what we've put up is the best that we can obtain, and it gives you an idea of what we're seeing. Okay, you're
+That's right, one to four. And I know that we we won't have time necessarily go through all of these, but they're up there for people to see. A lot of the things we will be talking about can be looked at, give you an idea of what we are filming. Some of the stills, you know, were shot off our television. We we don't have access to high end equipment and studios to to give you the best of the best that could be extracted from our images. But what we've put up is the best that we can obtain, and it gives you an idea of what we're seeing.
 
 [00:44:02] Art Bell:  
-Using Hi8 video equipment. Is that correct?
+Okay, you're using Hi8 video equipment. Is that correct?
 
 [00:44:06] Ed Sherwood:  
 Yes, it's an old camera, but it's a very good one. We're told by people who are expert with these cameras has a very good zoom. some of these objects that we've filmed, even though they are close to us, i.e., less than quarter of a mile away, a thousand or a few thousand feet up, some of the objects have been at the limit of our camera's ability to to get them in detail. I think this is a symptom of of ufology. It
@@ -460,10 +460,10 @@ Thank you.
 Hi, Phil. Hello.
 
 [00:57:48] Art Bell:  
-Hi. How's that
+Hi.
 
 [00:57:50] Kris Sherwood:  
-Hum sounding to you now? Is it getting any better?
+How's that hum sounding to you now? Is it getting any better?
 
 [00:57:53] Art Bell:  
 It's not awful, but it's not good either. It's sort of distracting to the interview.
