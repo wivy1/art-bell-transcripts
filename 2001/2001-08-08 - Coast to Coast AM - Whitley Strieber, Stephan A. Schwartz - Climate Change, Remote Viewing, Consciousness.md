@@ -905,7 +905,7 @@ Is going to be water. I mean, it's going to be killing issue. People are going t
 That's right. You sound just like the guest in my first hour, Whitley Strieber. He said, I don't know whether you heard it. You probably didn't, but he said exactly that. He gave that as an example of what could easily occur with a rapid climate change today.
 
 [01:38:31] Stephan A. Schwartz:  
-Oh yeah, I mean, if you really want to get into really freaky stuff, pull down the. Oh, I'm terribly. It's going to crash these poor guys. Oh dear, I shouldn't do this. The July 1999 American Scientist. There is a piece about ice coring and climate change that really is one of the best things written. And I know these people are going to hate me, but anyway, it's the truth. It's real stuff. What is really scary is that we now have evidence that the shift from an interglacial to a glacial period may occur in as little as 40 years and might be as small as ten. And if you think about what moving the Earth into a glacial period would be like, I mean, there I've seen models where 40 percent of the human race gets wiped out. To say nothing of thousands of species.
+Oh yeah, I mean, if you really want to get into really freaky stuff, pull down the. Oh, I'm terribly. It's going to crash these poor guys. Oh dear, I shouldn't do this. The July 1999 American Scientist. There is a piece about ice coring and climate change that really is one of the best things written. And I know these people are going to hate me, but anyway, it's the truth. It's real stuff. What is really scary is that we now have evidence that the shift from an interglacial to a glacial period may occur in as little as 40 years and might be as small as ten. And if you think about what moving the Earth into a glacial period would be like, I mean, there I've seen models where 40% of the human race gets wiped out. To say nothing of thousands of species.
 
 [01:39:22] Art Bell:  
 Forty percent of the human race.
@@ -1631,7 +1631,7 @@ Right.
 But they just haven't. The people, it hasn't sunk in yet.
 
 [02:52:04] Stephan A. Schwartz:  
-Believe me, if I tell you, caller, if the government would say we'll give you a tax credit of 20 percent or 25 percent of the cost of every light bulb that you can send us a receipt for having bought, you would see this a wave go across this country of people buying energy efficient light bulbs. The cost would be practically nothing to run this relative to the scale of country level cost, and you would produce an immediate savings of millions of dollars just as that one thing.
+Believe me, if I tell you, caller, if the government would say we'll give you a tax credit of 20% or 25% of the cost of every light bulb that you can send us a receipt for having bought, you would see this a wave go across this country of people buying energy efficient light bulbs. The cost would be practically nothing to run this relative to the scale of country level cost, and you would produce an immediate savings of millions of dollars just as that one thing.
 
 [02:52:36] Art Bell:  
 All right, listen. Your website is down, perhaps for the count, and I would like to give you a chance to plug whatever you'd like. Plug your latest book, whatever.
