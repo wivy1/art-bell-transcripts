@@ -1118,7 +1118,7 @@ Yeah, 1961 was the last time, and that went right up to April twelfth. So we've 
 Now in your profession, do you have any guesses about you know weather everywhere seems to be undergoing a really drastic change? People have noted, for example, this year that there doesn't seem to be a springtime. People have gone from winter straight into summer, and they're missing the seasonal change. It's getting radical.
 
 [01:12:50] Warren Faidley:  
-Very true, and as a matter of fact, if you look at some of the data from this year, this is a very unusual year. Not only the tornado counts down, but the number of very strong cold fronts that usually go down into the deep south and create these storms, we haven't had those this year. So the whole pattern has suddenly shifted into a very benign system. Of course, today, if you were in Las Vegas, you would be thinking that.
+Very true, and as a matter of fact, if you look at some of the data from this year, this is a very unusual year. Not only the tornado counts down, but the number of very strong cold fronts that usually go down into the deep south and create these storms, we haven't had those this year. So the whole pattern has suddenly shifted into a very benign system. Of course, today, if you were in Las Vegas, you wouldn't be thinking that.
 
 [01:13:17] Art Bell:  
 That's right.
@@ -1694,7 +1694,7 @@ Well, with the supercell storms you have out in the plains that create the major
 Okay. About how high is the jet stream?
 
 [02:13:11] Warren Faidley:  
-Well, the jet stream generally, when you hear someone referring to the jet stream, they're talking about somewhere in the range of anywhere from probably you know 10,000 feet on up to 40, 50, 60,000 feet.
+Well, the jet stream generally, when you hear someone referring to the jet stream, they're talking about somewhere in the range of anywhere from probably you know 10,000 feet on up to 40,000, 50,000, 60,000 feet.
 
 [02:13:26] Art Bell:  
 All right. The reason I ask that is because when you get when you start talking about the supercells, you and I have been talking about the kind that form out in the Panhandle and up into Oklahoma. Those supercells, I believe, can get as high as 50,000 or 60,000 feet, can't they?
