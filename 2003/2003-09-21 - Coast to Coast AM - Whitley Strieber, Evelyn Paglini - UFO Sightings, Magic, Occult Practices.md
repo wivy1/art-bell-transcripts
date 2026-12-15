@@ -113,7 +113,7 @@ Yeah, but it's absolutely typical.
 But again, to me, there you go. We've got the paranormal and ufology is sort of all mixed up together, mixing it up.
 
 [00:10:50] Whitley Strieber:  
-Yeah, it's all one thing. I I I I hate it when I see these people trying to turn this into something where we're saying, well, these are aliens from another planet. On the one hand, on the other hand, there's fascinating stuff like the Mars effect. What does it mean?
+Yeah, it's all one thing. I hate it when I see these people trying to turn this into something where we're saying, well, these are aliens from another planet. On the one hand, on the other hand, there's fascinating stuff like the Mars effect. What does it mean?
 
 [00:11:07] Art Bell:  
 Well, it doesn't mean just the the very proximity of Mars itself has some kind of oh I don't know what would be the right word. Some sort of vibratory, dimensional effect on Earth and Earthlings, or is it, you know, something coming from Mars? Or I mean,
@@ -1519,7 +1519,7 @@ Well, one night I had a Native American on Red Elk, and as an experiment, we ask
 That's right.
 
 [01:53:10] Art Bell:  
-With all the different things that people were seeing, he he actually went through them one by one. Oh my God! This is so and so. This is so and so, and he was describing the various beings that the people were seeing. It was incredible. Listen, I I I want to open up the telephone lines. I really want to give people an opportunity to ask you questions or to interact with you. And I have no idea what we're about to face. I'm just gonna open the lines and do it.
+With all the different things that people were seeing, he actually went through them one by one. Oh my God! This is so and so. This is so and so, and he was describing the various beings that the people were seeing. It was incredible. Listen, I want to open up the telephone lines. I really want to give people an opportunity to ask you questions or to interact with you. And I have no idea what we're about to face. I'm just gonna open the lines and do it.
 
 [01:53:32] Evelyn Paglini:  
 Can I do something first?
