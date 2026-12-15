@@ -1333,7 +1333,19 @@ It's the one they should all be looking for at `Amazon.com` or whatever. I, you 
 The easy way is Dean at Noetic, N-O-E-T-I-C dot org.
 
 [02:40:04] Art Bell:  
-Dean. Dean at noetic dot org. Right. Is that right? That's right. So if somebody's got some money they want to pour into this, no harm in asking. Send me an email. Send you an email, and you're obviously out front on all this. So, Dr. Radin, thank you for being on the program. Thank you for being such a light in the night.
+Dean. Dean at noetic dot org. Right. Is that right?
+
+[02:40:07] Dean Radin:  
+That's right.
+
+[02:40:08] Art Bell:  
+So if somebody's got some money they want to pour into this, no harm in asking.
+
+[02:40:12] Dean Radin:  
+Send me an email.
+
+[02:40:14] Art Bell:  
+Send you an email, and you're obviously out front on all this. So, Dr. Radin, thank you for being on the program. Thank you for being such a light in the night.
 
 [02:40:23] Dean Radin:  
 Thank you so much.
