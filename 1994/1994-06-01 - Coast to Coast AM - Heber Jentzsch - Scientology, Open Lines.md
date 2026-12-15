@@ -3672,6 +3672,3 @@ Well, I'll tell you-they can just...
 38.90 is where 38.92 actually is where I'm going to be. I'm going to crank up the shortwave now. 38.92.
 
 Thank you all. Another good night of talk radio. We'll be back tomorrow, whatever time you normally join us. Thank you. Good night. Good night. Good night.
-
-[03:26:20] Unknown Speaker 1:  
-Good night.
