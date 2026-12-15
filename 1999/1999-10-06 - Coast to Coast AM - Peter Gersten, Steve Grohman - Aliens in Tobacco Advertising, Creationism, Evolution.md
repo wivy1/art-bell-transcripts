@@ -2885,7 +2885,7 @@ I have found I have not found a way yet to confirm it, and I have not confirmed 
 Yeah. I'm Yeah, I'm calling from Denver, and I was just hoping that you could maybe confirm some of that for me.
 
 [02:39:40] Art Bell:  
-Well, I I'm not doing that.
+Well, I'm not doing that.
 
 [02:39:42] Caller 16:  
 You can't do that. Okay.

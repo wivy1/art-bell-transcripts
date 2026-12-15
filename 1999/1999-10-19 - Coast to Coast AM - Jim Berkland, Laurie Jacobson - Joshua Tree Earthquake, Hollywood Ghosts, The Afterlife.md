@@ -62,7 +62,7 @@ Reincarnation.
 Mm-hmm. If we didn't get it right, or we have some things to work out, we get sent back down, and I think that's kind of hell. Once is really feels like enough for me.
 
 [00:14:17] Art Bell:  
-I have sympathy with that particular view. I I'm not saying I'm not enjoying life because there are many things in life I enjoy, but baby, it's a rough ride. Yeah. It's a rough ride, and it's no picnic down here. And I guess since Adam got tossed out, if you believe in all that sort of stuff, it's not meant to be. Well, it's not. It's a rough ride down here, and but you don't necessarily though. Still, you don't. What do you think happens to us when we finally, in effect, graduate? If you think we come back and back and again and again and again, something I sort of lean toward myself. Eventually, we don't come back, and then what?
+I have sympathy with that particular view. I'm not saying I'm not enjoying life because there are many things in life I enjoy, but baby, it's a rough ride. Yeah. It's a rough ride, and it's no picnic down here. And I guess since Adam got tossed out, if you believe in all that sort of stuff, it's not meant to be. Well, it's not. It's a rough ride down here, and but you don't necessarily though. Still, you don't. What do you think happens to us when we finally, in effect, graduate? If you think we come back and back and again and again and again, something I sort of lean toward myself. Eventually, we don't come back, and then what?
 
 [00:14:58] Laurie Jacobson:  
 I think that we get sort of high level jobs.

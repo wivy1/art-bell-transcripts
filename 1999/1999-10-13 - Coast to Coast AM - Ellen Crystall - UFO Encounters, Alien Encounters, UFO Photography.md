@@ -1137,7 +1137,7 @@ I understand. Yep, I understand. But you're the first person. You are the first 
 I got a response.
 
 [01:36:21] Art Bell:  
-And and it had a response, right? And now, if you had continued to yell, I wonder if it would have, like a, you know, like a whale or something, swatted you with its tail.
+And it had a response, right? And now, if you had continued to yell, I wonder if it would have, like a, you know, like a whale or something, swatted you with its tail.
 
 [01:36:32] Ellen Crystall:  
 Well, what our joke was that the aliens turned the sound off and just watched our lips move, so we could say whatever we wanted to them, and they didn't hear a thing. They'd say, "Aha! Look at that! Look at that!" You know, they make jokes about everybody who was.
@@ -1625,7 +1625,7 @@ I know this was my plan.
 No, knocking is perfectly logical. Okay.
 
 [02:06:11] Ellen Crystall:  
-What else you gonna do? Kick it. Unless they had a doorbell, and then. Anyway. Yeah. So I came down the street about one mile an hour, and I was shining my flashlight. You know, you make stupid jokes like here shippy shippy whatever. You know, I'm talking to myself out loud, which everybody tends to do in these situations. And I'm shining the flashlight, and I come past some forest, and the flashlight catches on on something like fluttery. So I'm thinking, oh, it's a moth. And I'm shining the flashlight, and I'm looking at the thing, and I was in a little clearing at that point, and I'm saying, "Well, that's not a moth. What is that?" And my foot is on the brake at this point, and I'm shining the light, and then I happen to see there's something below what I think is a moth. So I'm shining the flashlight down, and part of me, it's starting to sink in. Well, this thing ran across this little clearing and stopped, and when it stopped, my whole flashlight lit this thing, and that's when I saw this basically three and a half foot tall being. It just stood there, and what threw me off, and I discuss this at length in the book, is it had a worried look on its face.
+What else you gonna do? Kick it. Unless they had a doorbell, and then. Anyway. Yeah. So I came down the street about one mile an hour, and I was shining my flashlight. You know, you make stupid jokes like here shippy shippy whatever. You know, I'm talking to myself out loud, which everybody tends to do in these situations. And I'm shining the flashlight, and I come past some forest, and the flashlight catches on something like fluttery. So I'm thinking, oh, it's a moth. And I'm shining the flashlight, and I'm looking at the thing, and I was in a little clearing at that point, and I'm saying, "Well, that's not a moth. What is that?" And my foot is on the brake at this point, and I'm shining the light, and then I happen to see there's something below what I think is a moth. So I'm shining the flashlight down, and part of me, it's starting to sink in. Well, this thing ran across this little clearing and stopped, and when it stopped, my whole flashlight lit this thing, and that's when I saw this basically three and a half foot tall being. It just stood there, and what threw me off, and I discuss this at length in the book, is it had a worried look on its face.
 
 [02:07:30] Art Bell:  
 A worried look.
@@ -1742,7 +1742,7 @@ Are you sure or relatively sure?
 No, no, I was looking at the thing. I'm a hundred percent sure. I was wide awake looking at the thing, and I'd seen the craft go down, and I never expected.
 
 [02:11:17] Art Bell:  
-Yeah, you keep saying go down. That that that could mean crash or land.
+Yeah, you keep saying go down. That could mean crash or land.
 
 [02:11:21] Ellen Crystall:  
 No, land, land. I I saw it land.
@@ -3661,7 +3661,7 @@ Yeah. Nothing. Thank you. Nothing scares me in the world like the concept of bei
 Hello. I want to talk to Art.
 
 [04:14:03] Art Bell:  
-That that would be me. Turn your radio off and proceed.
+That would be me. Turn your radio off and proceed.
 
 [04:14:05] Caller 20:  
 Okay. Thank you. Turn your radio off. Hi, Art. Yes. I'm calling from Burnaby, B.C.
