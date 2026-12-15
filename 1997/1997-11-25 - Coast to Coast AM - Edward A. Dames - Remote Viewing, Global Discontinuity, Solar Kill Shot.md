@@ -1049,10 +1049,10 @@ Well, Pfiesteria in the oceans now the North Sea. Now there was a big, big story
 We have to remake ourselves some other way.
 
 [01:39:25] Art Bell:  
-So that, but that's happening. I mean, the big story came out that they were the sperm counts were drastically being reduced. Then another study came out and said study one was baloney, and they're as they always were. And now a third study says it's even worse than we
+So that, but that's happening. I mean, the big story came out that they were the sperm counts were drastically being reduced. Then another study came out and said study one was baloney, and they're as they always were. And now a third study says it's even worse than we thought.
 
 [01:39:42] Edward A. Dames:  
-Thought. Yes, and as we mentioned last year, our bovine AIDS finally is rearing its ugly head, and babies will begin dying of diseases, and diseases will result in a global economic collapse in spring or early summer, at the latest. Really? '98. Yes, and we mentioned that too. That was that that was one of the big hallmarks of '98.
+Yes, and as we mentioned last year, our bovine AIDS finally is rearing its ugly head, and babies will begin dying of diseases, and diseases will result in a global economic collapse in spring or early summer, at the latest. Really? '98. Yes, and we mentioned that too. That was that that was one of the big hallmarks of '98.
 
 [01:40:05] Art Bell:  
 Will Asia have anything to do with this? I mean, what's been going on recently in Asia is astounding. We all thought the Japanese economy was so sound, even too sound, Russ, and yet banks are collapsing, financial institutions are in trouble, stock markets in Asia are plummeting, and most of Asia-it's kind of like dominoes-is in big financial trouble. And we're talking about an IMF, International Monetary Fund bailout of Asia.
@@ -1700,10 +1700,10 @@ But in caves, everybody knows that caves have a an occurrence of forcing air in 
 Yeah. As a yeah, as a spelunker, you should also know that there areas that if you do not have a second hole in the cave, you don't have that chimney effect. So there is no flow of air; it just becomes stagnant and stale. My point is simply that that the air at higher altitudes, a lot of the oxygen will be burned up somehow. I use burned up loosely. All we know is that the caves at the lower levels near sea level, especially for the long term, are where the survivors are. They're not surviving in caves that are higher, and they're not surviving because the oxygen isn't there. And we think that even in the precursor event, there'll be a little bit of for some for reasons we don't understand. Maybe it does. Maybe for physiological other physiological reasons. Might lead to some deaths.
 
 [02:42:47] Art Bell:  
-Ed, can you comment at all on the quality or apparent quality of life of the
+Ed, can you comment at all on the quality or apparent quality of life of the survivors?
 
 [02:42:54] Edward A. Dames:  
-Survivors? It's pretty grim for a while, and what we a while may be up to two years before something very special happens.
+It's pretty grim for a while, and what we a while may be up to two years before something very special happens.
 
 [02:43:04] Art Bell:  
 So, see that goes back to my comment about whether there would. I mean, how do you answer that? Obviously, I guess you want to be a survivor, but you probably wouldn't want to be around under such a condition. Absolutely. And I haven't really decided whether I'd want to be one of those, or which I'd be. I'd probably head for a cave. I mean, am I kidding? I probably would. I don't know that for sure.
@@ -1724,10 +1724,10 @@ And we'll come on after the top of the hour, and we will describe Project Starma
 East of the Rockies, west of the Rockies, wherever you are in the vast and growing world of Art Bell listeners, you may sometimes miss one of Art's cindled. You don't have time, or don't have the computer to download those amazing photos that Art puts up on his website. But even if you can't listen to every word on the air, or visit the website regularly, you don't have to let those hot topics and interviews get away. You'll find many of them in the brisk and readable Art Bell After Dark, the official Art Bell monthly newsletter. Read more about Art himself, more about his guests and their fascinating topics, and Art's own column of commentary. Subscribe today by hundred nine one seven four two seven eight to receive the handsome and stimulating subscriptions to the Art Bell newsletter, 744 East Pine Street, Central Point, Oregon 97502. It's yours in print, Art Bell.
 
 [02:48:13] Art Bell:  
-A couple of faxed questions that I think are pretty interesting. From somebody named Cubed. There's a name for you. A question: Is it possible that the solar event that missed the Earth a few months ago could have been the precursor Ed was talking
+A couple of faxed questions that I think are pretty interesting. From somebody named Cubed. There's a name for you. A question: Is it possible that the solar event that missed the Earth a few months ago could have been the precursor Ed was talking about?
 
 [02:48:33] Edward A. Dames:  
-About? I had considered that, Art, and I think that it's possible. I think that the event. I'm not positive about this. I'd given it a lot of thought, but we're more concerned with the kill shot that we think is in '99.
+I had considered that, Art, and I think that it's possible. I think that the event. I'm not positive about this. I'd given it a lot of thought, but we're more concerned with the kill shot that we think is in '99.
 
 [02:48:56] Art Bell:  
 Right, but it could have been. I'm not sure. Yeah, but the timing of that is referenced against the warning shot, isn't it, or is it?
