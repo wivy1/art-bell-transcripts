@@ -1635,10 +1635,7 @@ I feel like punching somebody. Yeah, you know that's what it makes feel like. Yo
 And the thing about it is, it's always a few people. It's always a few people that get a lot of power in and go crazy and just.
 
 [02:32:02] Art Bell:  
-No, but there can't possibly be a statute allowing experimentation on the general American public. There can't be. If I
-
-[02:32:08] Caller 28 (Scott):  
-Didn't know any better, I think I was in Nazi Germany.
+No, but there can't possibly be a statute allowing experimentation on the general American public. There can't be. If I didn't know any better, I think I was in Nazi Germany.
 
 [02:32:13] Art Bell:  
 It is ridiculous. ridiculous, is right. All right, I've got to run. Look, I'm in a chat room right now. AOL, if you want to join in, you're welcome to. It's just enter keyword Art Bell. We're in the Periscope area, the Grassy Knoll chat room. Come on in.
@@ -1823,11 +1820,8 @@ Yes, sir.
 [02:47:10] Caller 33 (Greg):  
 The reason that I was calling, I was listening tonight, and excuse me, I'm a little nervous. when I when I hear about like the Gulf War disease, it always reminds me of people like going back to the time before the war when they first heard about it, and they were upset that we were even going there. And Saddam Hussein is still there, and you know these people like are soldiers, and we sent them over there to fight a war, and people get hurt. And I'm not advocating that that these people are sick. You know, I mean, sorry, I'm just really passionate about this. it just makes me mad because it's not, you know, I mean, I listen to your show, and you know, like I hear people talking about, you know, the government dupes us or people dupes, and it's like, man, you know, I I have like so many instances where this has happened to people year after year. There's always something that comes up, and you know,
 
-[02:48:11] Unknown Speaker 17:  
-I
-
 [02:48:13] Art Bell:  
-Mean, you know, let me put it to you this way, sir. There was a time when at least we had the illusion that our government was fairly moral. Fairly moral. We had that illusion. We had the illusion that when the FBI said something, you could generally believe it. We had the illusion that when we, as a nation, did something, there was a moral principle behind it. Try and explain to me, if you can, the morality of a provision, a statute that allows experimentation with biological weapons on civilian populations. Good God! East of the Rockies, you're on the air. Hello. Going once. Going twice. Gone. First time caller line. You're on the air.
+I mean, you know, let me put it to you this way, sir. There was a time when at least we had the illusion that our government was fairly moral. Fairly moral. We had that illusion. We had the illusion that when the FBI said something, you could generally believe it. We had the illusion that when we, as a nation, did something, there was a moral principle behind it. Try and explain to me, if you can, the morality of a provision, a statute that allows experimentation with biological weapons on civilian populations. Good God! East of the Rockies, you're on the air. Hello. Going once. Going twice. Gone. First time caller line. You're on the air.
 
 [02:49:12] Caller 34 (Brian):  
 Hi, Art. How you doing?
@@ -1922,7 +1916,7 @@ Yes,
 [02:53:48] Caller 35:  
 And I believe they used that supposedly because of their gasoline fumes and so forth. They used that additive that supposedly brings down the the in the air. Well, they did that up here in Alaska. You know
 
-[02:54:02] Unknown Speaker 18:  
+[02:54:02] Unknown Speaker 17:  
 That
 
 [02:54:03] Art Bell:  
@@ -1931,7 +1925,7 @@ That stuff smells absolutely foul. I mean, it is horrible smelling.
 [02:54:08] Caller 35:  
 I used
 
-[02:54:08] Unknown Speaker 19:  
+[02:54:08] Unknown Speaker 18:  
 To
 
 [02:54:08] Art Bell:  
