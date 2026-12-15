@@ -295,7 +295,7 @@ Yeah, sure. I felt very privileged. Why they would pick me out of a hat, I hones
 Right. Right. So how does that impact Y two K?
 
 [00:46:25] Charles Ostman:  
-So this is why Y two K is relevant. It's not so much that everything's going to turn off precisely at January one. In fact, roughly about six percent of the expected failures will actually be occurring right then at that moment.
+So this is why Y two K is relevant. It's not so much that everything's going to turn off precisely at January one. In fact, roughly about 6% of the expected failures will actually be occurring right then at that moment.
 
 [00:46:35] Art Bell:  
 Right.
@@ -313,7 +313,7 @@ Correct. And so here's what, and I won't get too complex, but here's what the ma
 How did a man from the World Bank think that it was going to come down?
 
 [00:47:30] Charles Ostman:  
-Well, he and I agreed on the following things: that first of all, U.S., Japan, much of Europe, etc., are very highly symbiotically attached, you might say, to what's commonly called a JIT or just-in-time technology-based economy. That is, most of our infrastructure, certainly all of our manufacturing, the vast majority of it, are reliant upon highly automated, highly distribution-dependent systems, where you have these large value chains scattered throughout the world. The whole idea is to minimize the amount of material you have in the pipeline at a given point in time, and deliver just those point just those things that are required to manufacture or distribute precisely as needed. For every one percent of JIT capacity you can approach, you get something like eight or nine percent profit margin increase. But you also increase your risk exposure, and risk analysis in of itself is a very complex science. I won't even bother to go into right now.
+Well, he and I agreed on the following things: that first of all, U.S., Japan, much of Europe, etc., are very highly symbiotically attached, you might say, to what's commonly called a JIT or just-in-time technology-based economy. That is, most of our infrastructure, certainly all of our manufacturing, the vast majority of it, are reliant upon highly automated, highly distribution-dependent systems, where you have these large value chains scattered throughout the world. The whole idea is to minimize the amount of material you have in the pipeline at a given point in time, and deliver just those point just those things that are required to manufacture or distribute precisely as needed. For every 1% of JIT capacity you can approach, you get something like 8 or 9% profit margin increase. But you also increase your risk exposure, and risk analysis in of itself is a very complex science. I won't even bother to go into right now.
 
 [00:48:24] Art Bell:  
 No, please don't. Just give me an overview of what you think will happen. What you agreed on.
@@ -340,13 +340,13 @@ I didn't ask that. I said, have you been watching?
 Certainly have, and my sense of it is as follows: that what we see right now is a combination of psychology, if I can put it in those terms, and a combination of systems that are operating on top of systems that are operating on top of systems, all of which are supplanted by a what I call a virtual commodity asset-based system, that as we are ever more extended into debt, leveraged upon other debt, which is really leveraged upon not physical material or manufactured goods, but the promise of implied worth, and that's been going for some time, and this has been scaling ever upward. A correction is due anyway, no matter what happens.
 
 [00:50:25] Art Bell:  
-Well, we're actually already in the middle of a crash. I mean, we're down ten percent now.
+Well, we're actually already in the middle of a crash. I mean, we're down 10% now.
 
 [00:50:29] Charles Ostman:  
 At the front edge of one, and lots of arguments ensue about the shape of the curve.
 
 [00:50:34] Art Bell:  
-Well, a lot of the economists think, look, it's ten percent already. It might be fifteen, worst case twenty, and then it's going to come back.
+Well, a lot of the economists think, look, it's 10% already. It might be fifteen, worst case twenty, and then it's going to come back.
 
 [00:50:41] Charles Ostman:  
 All right, that's that second part. I'm not too much in agreement about.
@@ -1504,7 +1504,7 @@ That is exactly where this could be going. And in fact, well, I'm glad you broug
 Yeah, well, it's pretty good because I guess in biochemistry now we're able to actually do that with just in solution. Now we can do that by.
 
 [02:35:32] Charles Ostman:  
-I'll give you the example when Randy Scott, who's the president of Incyte, was at this Emerging Opportunities in Biochips conference, and I've met him several times. A very very bright guy. He spent you know a number of years in his postdoctoral work synthesizing one protein, one, and it was a big big deal. I mean it was a major breakthrough. Now his company spews out thousands of proteins a week. They run biochip arrays, as they would say, twenty four seven, married to these enormously powerful computing systems, they hybridize. They throw away 99 percent of what they invent, but the 1 percent they do get is very interesting indeed. And then they can sell those as subunits to other pharmacological houses that will then turn them into drugs. And that's exactly what the business model is right now.
+I'll give you the example when Randy Scott, who's the president of Incyte, was at this Emerging Opportunities in Biochips conference, and I've met him several times. A very very bright guy. He spent you know a number of years in his postdoctoral work synthesizing one protein, one, and it was a big big deal. I mean it was a major breakthrough. Now his company spews out thousands of proteins a week. They run biochip arrays, as they would say, twenty four seven, married to these enormously powerful computing systems, they hybridize. They throw away 99% of what they invent, but the 1% they do get is very interesting indeed. And then they can sell those as subunits to other pharmacological houses that will then turn them into drugs. And that's exactly what the business model is right now.
 
 [02:36:19] Caller 3:  
 That's very amazing because now that we've even have subcellular computers and the gates to

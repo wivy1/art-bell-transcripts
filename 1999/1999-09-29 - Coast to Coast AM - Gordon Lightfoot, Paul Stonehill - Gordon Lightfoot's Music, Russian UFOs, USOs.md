@@ -1834,7 +1834,7 @@ Yeah, yeah, he said that. You forgot that, huh?
 No, I guess I didn't hear it, but I mean, he ought to like publish them before they happen and have them, you know.
 
 [02:46:27] Art Bell:  
-Well, when he goes on the radio and gives them, that's like publishing them and obviously have some hits, you have some misses. That's all there is to it. He doesn't claim, short- what- if you listen, Ed Dames carefully, he says that only predictions that are done by the entire group at PSI TECH will be guaranteed to be a hundred percent. Anything else, independent work he's done and so forth, well, I know, is not a hundred percent at all, and he doesn't claim it.
+Well, when he goes on the radio and gives them, that's like publishing them and obviously have some hits, you have some misses. That's all there is to it. He doesn't claim, short- what- if you listen, Ed Dames carefully, he says that only predictions that are done by the entire group at PSI TECH will be guaranteed to be 100%. Anything else, independent work he's done and so forth, well, I know, is not 100% at all, and he doesn't claim it.
 
 [02:46:55] Caller 11:  
 But I remember that the Nostradamus thing was one that he claimed that, you know, several members had worked on.

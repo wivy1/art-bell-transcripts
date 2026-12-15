@@ -799,7 +799,7 @@ Yes, but they've always had a certain finite quality. They've never been so glob
 Yes.
 
 [01:10:58] John Hogue:  
-We have the population is now invading the rainforest, which the Amazon Indians used to say, the tropical rainforest supports the sky. Cut down the trees, and disaster will follow. That's a pre-Columbian tribal statement. We've never cut down the rainforest before, so we've never seen what that might do to change the climate. We've never released all the unknown sixty percent of the organic matter and life forms of our planet lived there. So sixty percent of viruses and diseases we've never known before lived there.
+We have the population is now invading the rainforest, which the Amazon Indians used to say, the tropical rainforest supports the sky. Cut down the trees, and disaster will follow. That's a pre-Columbian tribal statement. We've never cut down the rainforest before, so we've never seen what that might do to change the climate. We've never released all the unknown 60% of the organic matter and life forms of our planet lived there. So 60% of viruses and diseases we've never known before lived there.
 
 [01:11:31] Art Bell:  
 I definitely would say cutting down the rainforest is a terrible idea, and we are doing it.
@@ -883,7 +883,7 @@ But you know, yeah, I mean, I agree with you. At any time, life is so tenuous. B
 Did he see anything about people fighting over water?
 
 [01:18:02] John Hogue:  
-Oh yes, many prophets do. That in fact, water will be the cause of the wars of Armageddon, not religion. It's supposed to happen according to Ezekiel when the Euphrates dries up. Well, the Atatürk Dam project, at times when it's drawing water from the headwaters of the Euphrates, has dropped the volume seventy-five percent. So the people in the Golden Crescent, Fertile Crescent, are pretty angry about that, and it could very well. Forty percent of Israel's water comes from the West Bank.
+Oh yes, many prophets do. That in fact, water will be the cause of the wars of Armageddon, not religion. It's supposed to happen according to Ezekiel when the Euphrates dries up. Well, the Atatürk Dam project, at times when it's drawing water from the headwaters of the Euphrates, has dropped the volume 75%. So the people in the Golden Crescent, Fertile Crescent, are pretty angry about that, and it could very well. Forty percent of Israel's water comes from the West Bank.
 
 [01:18:37] Art Bell:  
 Oh yes.
@@ -1474,10 +1474,10 @@ And I think there's a lot of people that are not open to that at all.
 Yeah, I know. It's very hard for the ego, for the conceit, you know, that we have about ourselves.
 
 [02:17:55] Art Bell:  
-Maybe we were like Sitchin said, you know, just put here to dig gold, not made too bright. We do only use about ten percent of brain capacity. You know.
+Maybe we were like Sitchin said, you know, just put here to dig gold, not made too bright. We do only use about 10% of brain capacity. You know.
 
 [02:18:04] John Hogue:  
-Yeah, and that brings a whole other issue of what the real final frontier may be for the human race in the next thousand years. May not be going into space, although we'll do that. It may be just understanding the capacity of that other ninety percent of the brain we don't use.
+Yeah, and that brings a whole other issue of what the real final frontier may be for the human race in the next thousand years. May not be going into space, although we'll do that. It may be just understanding the capacity of that other 90% of the brain we don't use.
 
 [02:18:20] Art Bell:  
 That might be it. All right, let's see what's out there. First time caller line. You're on the air with John Hogue.
@@ -1717,7 +1717,7 @@ Okay, well let's look at since we've been talking about North Carolina, let's lo
 You mean like a superstorm, right?
 
 [02:38:33] John Hogue:  
-Yeah, yeah, like one of these storms that they're expecting in the next forty years that could be fifty percent stronger than Hurricane Mitch and Hurricane Floyd. Where he saw ships thrown on shore and many collapsed buildings and much wreckage and floating on the water. Later he said, and then I was shown Holland, Belgium, the German coasts of the North Sea, even Denmark's western and northern coasts and Sweden's western coasts had suffered, and- And you know we might see hurricane warnings that's far north. In 1990, a bit of a hurricane did slam into southwestern England, and that was and knocked down thousands of trees in Europe. So unfortunately, situations like Hurricane Floyd are just beginning. I would not be surprised if every year the southeastern United States has to see two or three million people evacuate. And hopefully, the people will take heed of those warnings and not get lackadaisical about it, because the storms that are coming are getting more serious. And if there's some good that can come out of this, hopefully, the constant battering from these storms may tell people the world that we really have to get serious about eradicating global warming, stopping the destruction of the forests that eat up the carbon that make the hot atmosphere, and we could fix it. You know, you only have to plant six billion trees. It sounds like a lot, but it only covers an area of the size of Australia. And you know, if it was just a simple process of everybody being responsible for every one tree they cut, they plant three. That would that could within a 10 years time do a lot to devour the carbon in the air and stop the global warming.
+Yeah, yeah, like one of these storms that they're expecting in the next forty years that could be 50% stronger than Hurricane Mitch and Hurricane Floyd. Where he saw ships thrown on shore and many collapsed buildings and much wreckage and floating on the water. Later he said, and then I was shown Holland, Belgium, the German coasts of the North Sea, even Denmark's western and northern coasts and Sweden's western coasts had suffered, and- And you know we might see hurricane warnings that's far north. In 1990, a bit of a hurricane did slam into southwestern England, and that was and knocked down thousands of trees in Europe. So unfortunately, situations like Hurricane Floyd are just beginning. I would not be surprised if every year the southeastern United States has to see two or three million people evacuate. And hopefully, the people will take heed of those warnings and not get lackadaisical about it, because the storms that are coming are getting more serious. And if there's some good that can come out of this, hopefully, the constant battering from these storms may tell people the world that we really have to get serious about eradicating global warming, stopping the destruction of the forests that eat up the carbon that make the hot atmosphere, and we could fix it. You know, you only have to plant six billion trees. It sounds like a lot, but it only covers an area of the size of Australia. And you know, if it was just a simple process of everybody being responsible for every one tree they cut, they plant three. That would that could within a 10 years time do a lot to devour the carbon in the air and stop the global warming.
 
 [02:40:31] Art Bell:  
 All right, back to the phones. West of the Rockies, you're on the air with John Hogue. Hello.
