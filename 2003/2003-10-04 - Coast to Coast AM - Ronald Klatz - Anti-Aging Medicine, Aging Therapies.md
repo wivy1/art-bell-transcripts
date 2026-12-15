@@ -38,7 +38,7 @@ Yeah, I think they would probably regulate it pretty pretty heavily. But I got a
 You mean she would launch herself with with a trampoline?
 
 [00:28:12] Caller 1 (Patrick):  
-Right, but then she would stay at at the top of her jump. She wouldn't fall down, and then the person who was there said, " Never do that again. You're not allowed back in the gym or something like that."
+Right, but then she would stay at at the top of her jump. She wouldn't fall down, and then the person who was there said, "Never do that again. You're not allowed back in the gym or something like that."
 
 [00:28:21] Art Bell:  
 You know, I kind of don't remember that. However, I like the concept.
@@ -759,7 +759,7 @@ I have.
 And what did you think?
 
 [01:17:17] Art Bell:  
-Well, I, you know, I just, of course, got it at the last minute yesterday, actually. But all I can do is leaf through it. It looks incredible to me. I, I, I hope everybody goes out and grabs it. And you also wrote " Stopping the Clock," right?
+Well, I, you know, I just, of course, got it at the last minute yesterday, actually. But all I can do is leaf through it. It looks incredible to me. I, I, I hope everybody goes out and grabs it. And you also wrote "Stopping the Clock," right?
 
 [01:17:32] Ronald Klatz:  
 Yes, I did.
@@ -771,7 +771,7 @@ Longevity for the new millennium. So you've written and written on this subject.
 Well, I have over 32 books in print, but my newest one is *The New Anti-Aging Revolution*. It's over 600 pages, and it's all heavily documented, and it really details all these different types of therapies, both hormonal therapy, drug therapy, exercise, nutritional therapies. I mean, it's really a how-to manual on performing your own anti-aging medicine program.
 
 [01:17:59] Art Bell:  
-Here's a basic question for you, Doctor. A basic question, and that is, if you went for the whole magilla, this is a money question. If you just wanted to go hog wild and you said, " Hey, I want everything done that science can do right now to either keep me young or make me younger," and I've got all the money I need, how much would it take?
+Here's a basic question for you, Doctor. A basic question, and that is, if you went for the whole magilla, this is a money question. If you just wanted to go hog wild and you said, "Hey, I want everything done that science can do right now to either keep me young or make me younger," and I've got all the money I need, how much would it take?
 
 [01:18:25] Ronald Klatz:  
 Including plastic surgery and hormones?
@@ -845,7 +845,7 @@ Actually, I don't.
 You're too young to remember that.
 
 [01:22:37] Art Bell:  
-I'm a little older than I thought. My wife just handed me a paper and said, " By the way, you're 58." Damn.
+I'm a little older than I thought. My wife just handed me a paper and said, "By the way, you're 58." Damn.
 
 [01:22:43] Ronald Klatz:  
 Okay, but I'm sure you remember. You know, I'm sure you remember Viagra. Okay, here's. I'm sure you're young enough to remember Viagra.
@@ -1110,7 +1110,7 @@ Wow.
 It's only a question of time, and that's why it's so critical that the American public stands up for their own future, and that they get behind biomedical research that can really change the world in a very meaningful way. In America, we're spending a trillion and a half dollars a year on health care, and we sure as heck ain't getting our money's worth.
 
 [01:36:48] Art Bell:  
-Let me tell you, nobody is happy with the health care system as I know it, as it works today. You told me about Viagra, and so let's try this one out. This is from Richard in Toronto, and he says, " Are there anti-aging methods out there that mainstream medicine does not acknowledge?" Question mark. If a breakthrough drug should come out, what chance is there that mainstream medicine might keep it suppressed?
+Let me tell you, nobody is happy with the health care system as I know it, as it works today. You told me about Viagra, and so let's try this one out. This is from Richard in Toronto, and he says, "Are there anti-aging methods out there that mainstream medicine does not acknowledge?" Question mark. If a breakthrough drug should come out, what chance is there that mainstream medicine might keep it suppressed?
 
 [01:37:16] Ronald Klatz:  
 It all depends on where the drug is coming from. If it's coming from Dr. Moskowitz and his small startup biotech company, the chances of it being suppressed are great. If it comes out of a mainstream,
@@ -1599,7 +1599,7 @@ Want you to listen very closely to the telephone numbers that are coming up. Bec
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295, and to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell from the Kingdom of Nye.
 
 [02:10:48] Art Bell:  
-Certainly is, and you know, one question might be, how much with regard age and the ability to age ever so gracefully? How much is enough? Would there ever be enough? Where a point where you would say enough is enough? I want out of here. We'll ask about that in a moment. You ready? I've got one. Before we go to the telephones, I've got one. I think really important question, and it is this: if we achieve lifespans, Doctor Klatz, of oh, I don't know, 300 years, a thousand years, five thousand years, immortality, as it is right now, and maybe maybe you can comment on this. Maybe it's an artifact of aging itself. However, I've long for a long time now sort of held the theory. I may have told you about it before that, and this is almost universal too. Almost everybody feels it. It seems like as we age, as we get older, we begin to notice that the world is going to hell in a handbasket. That young people have proceeded to new heights of debauchery, and their music stinks. And a lot of things are happening that, frankly, by the time if you made it into your 90s, let's say, you're ready to go. You're going to throw up your hands and say, " This sucks. I'm out of here. I'm ready to go. I really am ready to go." Now, if you lived 300 years, a thousand, five thousand years, there would come a time, no doubt, even though physically you were able to stay alive when you simply didn't want to be here any longer. Now, talk about stepping into a Pandora's box of ethical questions, there is a there is a biggie.
+Certainly is, and you know, one question might be, how much with regard age and the ability to age ever so gracefully? How much is enough? Would there ever be enough? Where a point where you would say enough is enough? I want out of here. We'll ask about that in a moment. You ready? I've got one. Before we go to the telephones, I've got one. I think really important question, and it is this: if we achieve lifespans, Doctor Klatz, of oh, I don't know, 300 years, a thousand years, five thousand years, immortality, as it is right now, and maybe maybe you can comment on this. Maybe it's an artifact of aging itself. However, I've long for a long time now sort of held the theory. I may have told you about it before that, and this is almost universal too. Almost everybody feels it. It seems like as we age, as we get older, we begin to notice that the world is going to hell in a handbasket. That young people have proceeded to new heights of debauchery, and their music stinks. And a lot of things are happening that, frankly, by the time if you made it into your 90s, let's say, you're ready to go. You're going to throw up your hands and say, "This sucks. I'm out of here. I'm ready to go. I really am ready to go." Now, if you lived 300 years, a thousand, five thousand years, there would come a time, no doubt, even though physically you were able to stay alive when you simply didn't want to be here any longer. Now, talk about stepping into a Pandora's box of ethical questions, there is a there is a biggie.
 
 [02:12:51] Ronald Klatz:  
 But Art, isn't that wonderful? I mean, what do you want? I mean, I don't know. Forget about what you want. Let me tell you what I want.
@@ -1758,7 +1758,7 @@ You are,
 Yeah,
 
 [02:19:37] Art Bell:  
-Yeah. You're right. You do look younger. Well, how many celebrity type money or moneyed corporation type people come to you and say, " Let's do business, doc."
+Yeah. You're right. You do look younger. Well, how many celebrity type money or moneyed corporation type people come to you and say, "Let's do business, doc."
 
 [02:19:52] Ronald Klatz:  
 Well, you know, they all want to do business for themselves and for their own health care.
@@ -1923,7 +1923,7 @@ Okay, prostate cancer is kind of a bag of worms. If you have prostate cancer, yo
 Yeah.
 
 [02:26:01] Ronald Klatz:  
-Any aspect of it. Now it turns out, let's talk about human growth hormone. There was a big again misinformation program out there about IGF, which is one of the mediators that when you take human growth hormone as an injection, it has an effect in the body, but it also circulates to the liver and is converted to IGF, which is insulin growth factor one, and that circulates and has another effect similar to growth hormone, but a little bit different. And a number of researchers looked at a bunch of people with prostate cancer and said, " Oh, look at this! Some of these people with prostate cancers have high IGF levels, and therefore their theory was, ' Well, IGF stimulates, you know, is stimulated with prostate cancer. Therefore, don't take human growth hormone.'" Well, that research hasn't panned out; it hasn't been replicated. And it turns out that human growth hormone stimulates the immune system, which may protect you against prostate cancer. But having said all that, the basic conventional wisdom in medicine is: don't give anything to somebody with a cancer that might possibly stimulate the growth of their cancer. In other words, the good advice is: don't take stimulants such as DHEA and human growth.
+Any aspect of it. Now it turns out, let's talk about human growth hormone. There was a big again misinformation program out there about IGF, which is one of the mediators that when you take human growth hormone as an injection, it has an effect in the body, but it also circulates to the liver and is converted to IGF, which is insulin growth factor one, and that circulates and has another effect similar to growth hormone, but a little bit different. And a number of researchers looked at a bunch of people with prostate cancer and said, "Oh, look at this! Some of these people with prostate cancers have high IGF levels, and therefore their theory was, ' Well, IGF stimulates, you know, is stimulated with prostate cancer. Therefore, don't take human growth hormone.'" Well, that research hasn't panned out; it hasn't been replicated. And it turns out that human growth hormone stimulates the immune system, which may protect you against prostate cancer. But having said all that, the basic conventional wisdom in medicine is: don't give anything to somebody with a cancer that might possibly stimulate the growth of their cancer. In other words, the good advice is: don't take stimulants such as DHEA and human growth.
 
 [02:27:18] Art Bell:  
 In other words, if you already have cells that are growing out of control, you don't want to toss gasoline on the process.
@@ -1965,7 +1965,7 @@ Only eight to 12 percent of the people, but mostly consistently 10 percent of th
 Which is?
 
 [02:28:19] Caller 9:  
-I asked myself the question, and I asked two 72 year olds and three 68 year olds, and they said yes, the same motive as mine. Three 14 year olds said to me, " No way."
+I asked myself the question, and I asked two 72 year olds and three 68 year olds, and they said yes, the same motive as mine. Three 14 year olds said to me, "No way."
 
 [02:28:28] Art Bell:  
 What's the wait a minute? What's the motive? Why
@@ -2058,7 +2058,7 @@ That's a long time, but you know, maybe you know, I'm thinking that 70 years jus
 Right?
 
 [02:33:56] Ronald Klatz:  
-And you know, heck, I've given up. You know, I didn't have much of a youth. I studied hard. I had to put myself through school. I, you know, it's been a rough life for me. I'm not asking for anyone to feel sorry for me, but you know, I'd like to get some of those those years back. So you know, if I could have another 30 years of youth before I hit my middle age or my senior years, I'd be very happy with that. You know, and that's really what anti-aging medicine is about. And let's forget about any longer years. Let's just talk about quality of life. You know, when I was growing up, and you know, I lived on the East Coast. You know, people were old in their fifties. When I was, you know, during the Vietnam War, remember the slogan " Don't trust anyone over thirty."
+And you know, heck, I've given up. You know, I didn't have much of a youth. I studied hard. I had to put myself through school. I, you know, it's been a rough life for me. I'm not asking for anyone to feel sorry for me, but you know, I'd like to get some of those those years back. So you know, if I could have another 30 years of youth before I hit my middle age or my senior years, I'd be very happy with that. You know, and that's really what anti-aging medicine is about. And let's forget about any longer years. Let's just talk about quality of life. You know, when I was growing up, and you know, I lived on the East Coast. You know, people were old in their fifties. When I was, you know, during the Vietnam War, remember the slogan "Don't trust anyone over thirty."
 
 [02:34:35] Art Bell:  
 Yeah, that's right.
