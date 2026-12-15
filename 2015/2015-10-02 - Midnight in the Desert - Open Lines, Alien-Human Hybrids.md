@@ -615,7 +615,7 @@ Yeah.
 According to Dr. Jacobs, they look absolutely normal.
 
 [00:40:46] Caller 10:  
-Well, this is here's the thing. This is more normal. Not the whole marrying part. I mean, well, that's normal too. But there's a lot. Most, I'd say, about three percent of the population, more or less, are, you know, tares or aliens. You know, it's been going on forever, Art, and the fact of the matter is that I ended up marrying one, and I found out after the fact. After the fact, I mean.
+Well, this is here's the thing. This is more normal. Not the whole marrying part. I mean, well, that's normal too. But there's a lot. Most, I'd say, about 3% of the population, more or less, are, you know, tares or aliens. You know, it's been going on forever, Art, and the fact of the matter is that I ended up marrying one, and I found out after the fact. After the fact, I mean.
 
 [00:41:13] Art Bell:  
 In other words, you think she was converted after you married her?
