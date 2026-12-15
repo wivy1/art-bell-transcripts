@@ -1447,7 +1447,7 @@ Well, no, definitely. I'm not saying that. I'm just saying that you're not going
 Maybe not.
 
 [01:27:39] Caller 5:  
-You can only do it about five percent of the population. And I'm saying I've read novels. Some of the best novels I've ever read, which you probably, I don't, I imagine, or it's probably read this was Area 51 by Robert Doherty.
+You can only do it about 5% of the population. And I'm saying I've read novels. Some of the best novels I've ever read, which you probably, I don't, I imagine, or it's probably read this was Area 51 by Robert Doherty.
 
 [01:27:47] Art Bell:  
 Oh yes,
@@ -1609,7 +1609,7 @@ Inspired me to,
 Huh? Do you have a question?
 
 [01:32:19] Caller 8 (Thomas):  
-Well, I guess, but you know, yes, I do. Or I have a comment for what's his name, Bruce Rux. Bruce, yes. Do you know that the lower levels? Well, I'm in the metaphysics. Lower level people, about twenty percent, can be conditioned and hypnotized to do these things. Like in India, they'll put a dagger on the table, and a lower level assassin will assassinate the person by the viewing into the knife, and they will pick it up. Now, how you think of that?
+Well, I guess, but you know, yes, I do. Or I have a comment for what's his name, Bruce Rux. Bruce, yes. Do you know that the lower levels? Well, I'm in the metaphysics. Lower level people, about 20%, can be conditioned and hypnotized to do these things. Like in India, they'll put a dagger on the table, and a lower level assassin will assassinate the person by the viewing into the knife, and they will pick it up. Now, how you think of that?
 
 [01:32:52] Bruce Rux:  
 I don't know anything about it, so I really can't comment.

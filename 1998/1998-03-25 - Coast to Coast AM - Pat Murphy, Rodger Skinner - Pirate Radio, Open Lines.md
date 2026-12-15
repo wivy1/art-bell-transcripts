@@ -3023,7 +3023,7 @@ Oh goodness! Well, we know that there's at least 200 active shortwave pirates. I
 How many get busted?
 
 [02:30:05] Pat Murphy:  
-Well, I would say probably about ten percent of those get busted because they have high profile. Good example would be when, and both of you have pointed out, both Rodger and you, where the newspaper came to you and said, "Gee, we'd like to do a story about you." And that, of course, is the kiss of death because the FCC people do read the paper.
+Well, I would say probably about 10% of those get busted because they have high profile. Good example would be when, and both of you have pointed out, both Rodger and you, where the newspaper came to you and said, "Gee, we'd like to do a story about you." And that, of course, is the kiss of death because the FCC people do read the paper.
 
 [02:30:25] Art Bell:  
 Yeah, you know, they said, "But, but your number was on the screen." I said, "That wasn't my number." I just, I, I went into complete, absolute, total denial, and they finally, in frustration, said, "Okay, thank you." And there were a lot of cars driving around my house for a while.

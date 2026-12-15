@@ -2300,7 +2300,7 @@ Stay right there. Cynthia Turnage is my guest. We'll be right back.
 Cynthia, and I'm getting more interesting faxes on you. In fact, my I'm going to have to turn my machine off. It's going so crazy. Somebody here compares you to a Christmas turkey stuffing, which I won't repeat. Others absolutely love you. It's running about fifty-fifty on the fax machine. Here's somebody who's nice. Says this lady seems to be a very sweet and personable Fruit Loop. So listen, not to worry. It's running about fifty-fifty. Others are saying you really are sweet. You know what you're talking about. These people don't. They simply have not been exposed to this material, and there is a lot of that. Cynthia, you're saying a lot of things to people they've never heard before. They're not mentally prepared for it, and so what they do is reject it or get angry.
 
 [01:59:48] Cynthia L. Turnage:  
-That's okay. You know, it doesn't really matter. The fact is, I've won fifty percent of the people. I feel like I've got a victory going here.
+That's okay. You know, it doesn't really matter. The fact is, I've won 50% of the people. I feel like I've got a victory going here.
 
 [01:59:57] Art Bell:  
 Well, it is a kind of victory. Here's one. My question is, if you can't have vegetation without light, then how can there be plants on the moon? Now, that's the fact. Here is wrong. You can have vegetation without light. Witness mushrooms and all kinds of other things that grow without light.

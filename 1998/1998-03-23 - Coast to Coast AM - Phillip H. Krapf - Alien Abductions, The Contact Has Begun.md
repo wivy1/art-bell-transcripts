@@ -1046,7 +1046,7 @@ Was that what that is?
 Yeah.
 
 [01:18:17] Phillip H. Krapf:  
-I never. My wife's a Star Trek fan, and my daughter. I have seen a few of them, but I don't know. Anyway, so my question was, well, then you're going to, you know, you're going to take care of these people, and they said, no, absolutely not. That's your job. But when they see the poss when the good people of the world, and they estimate that at eighty percent, they figure all the mischief in the world, the crime, the mischief, the international terrorist is well, it's actually a pretty large percentage, about twenty percent, which is a lot of people.
+I never. My wife's a Star Trek fan, and my daughter. I have seen a few of them, but I don't know. Anyway, so my question was, well, then you're going to, you know, you're going to take care of these people, and they said, no, absolutely not. That's your job. But when they see the poss when the good people of the world, and they estimate that at 80%, they figure all the mischief in the world, the crime, the mischief, the international terrorist is well, it's actually a pretty large percentage, about 20%, which is a lot of people.
 
 [01:18:54] Art Bell:  
 It is,
@@ -1055,10 +1055,10 @@ It is,
 Yeah,
 
 [01:18:55] Art Bell:  
-But still eighty percent.
+But still 80%.
 
 [01:18:57] Phillip H. Krapf:  
-Eighty percent they figure are very decent human beings.
+80% they figure are very decent human beings.
 
 [01:19:03] Art Bell:  
 Phillip, what would have happened had we not passed muster?

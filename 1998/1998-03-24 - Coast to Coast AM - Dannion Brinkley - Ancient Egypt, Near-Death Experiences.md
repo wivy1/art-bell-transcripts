@@ -329,7 +329,7 @@ Look at what occurred, and look what it did. Do you know that?
 I understand they're down 50 to 60 percent and that's a catastrophe.
 
 [00:33:47] Dannion Brinkley:  
-Eighty percent of the money you're talking about.
+80% of the money you're talking about.
 
 [00:33:51] Art Bell:  
 My God,
