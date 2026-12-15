@@ -576,10 +576,10 @@ I know Sightings, of course.
 [00:53:08] Michael Cremo:  
 Right, and and she's trying to get that message out. Now, this, this is one example of some very direct suppression that's going on.
 
-In another field, this Dr. John Mack, who's a psychiatrist at
+In another field, this Dr. John Mack, who's a psychiatrist at Harvard.
 
 [00:53:24] Art Bell:  
-Harvard. He's been a guest on the program.
+He's been a guest on the program.
 
 [00:53:27] Michael Cremo:  
 Right. Now, here's what's happened to him recently. We've received some communication from his his attorneys, who have told us that he is- of course, you know what he does. He he he has investigated reports of alien abductions of people under hypnosis,
@@ -633,15 +633,15 @@ All right, let us begin taking a few calls. Michael, on west of the Rockies, you
 Good evening, Art Bell. This is Ed. I'm in Whittier, Los Angeles, California.
 
 [00:56:29] Art Bell:  
-Hello, Ed.
+Hello, Ed. A very good evening to you.
 
 [00:56:30] Caller 1 (Ed):  
-A very good evening to you. Been very interested. I've been following your program off of other stations and got shifted off a KSFO.
+Been very interested. I've been following your program off of other stations and got shifted off a KSFO.
 
-I picked you up in my car. I don't have a phone there. I can't get it in my house, but that's where I'm calling you from. I
+I picked you up in my car. I don't have a phone there. I can't get it in my house, but that's where I'm calling you from.
 
 [00:56:43] Art Bell:  
-Understand,
+I understand.
 
 [00:56:44] Caller 1 (Ed):  
 My friend. I have something that perhaps you'll laugh. But about a year ago, I came across a series of books beginning in 1982, published by a credentialed person in Southern California who is a transcriber.
