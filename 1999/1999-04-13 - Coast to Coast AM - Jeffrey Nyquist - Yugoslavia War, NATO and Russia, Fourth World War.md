@@ -342,7 +342,7 @@ Yeah, when I talked to Colonel Stanislav Lunev, I spoke together with him in Feb
 Now there are those who would say Lunev and others like him are tools of the old guard right wing in America trying to scare the hell out of people, and that this stuff is just being said so that we buy more weapons, bolster our military, feed the industrial, you know, the industrial complex that gets so happy when we start dropping bombs because then you got to have new bombs and all the rest of it. That's the accusation they would make - that it's propaganda.
 
 [00:29:32] Jeffrey Nyquist:  
-I hope they're right. I don't want to be right about this, and of course, you know, we all make mistakes, you know, and I can get certain facts wrong, or I can, you know, and I'm glad when people correct me, but there is so much here that- and I don't have an agenda. I don't work for the Pentagon or a big defense contractor. I'm just a guy who's done all this research and follows it, and if you're- I would suggest your listeners if they want to read the most recent stuff I've written to go to `Newsmax.com` on the internet and look at my articles. There's about eight of them there. I've been writing intensively about this since January and February, and look at those and see that I have developed this pattern. This is- these are things that are happening that have happened in the last several months, especially in the last four months. Russia and China have allied themselves. They are sharing all intelligence with each other. They demilitarized their border last year. Russia pulled 300 combat units off the Chinese border.
+I hope they're right. I don't want to be right about this, and of course, you know, we all make mistakes, you know, and I can get certain facts wrong, or I can, you know, and I'm glad when people correct me, but there is so much here that- and I don't have an agenda. I don't work for the Pentagon or a big defense contractor. I'm just a guy who's done all this research and follows it, and if you're- I would suggest your listeners if they want to read the most recent stuff I've written to go to `newsmax.com` on the internet and look at my articles. There's about eight of them there. I've been writing intensively about this since January and February, and look at those and see that I have developed this pattern. This is- these are things that are happening that have happened in the last several months, especially in the last four months. Russia and China have allied themselves. They are sharing all intelligence with each other. They demilitarized their border last year. Russia pulled 300 combat units off the Chinese border.
 
 [00:30:44] Art Bell:  
 I am aware of that.
@@ -1074,7 +1074,7 @@ Which would help people. If not, Keith, if you would please.
 Yeah.
 
 [01:23:53] Art Bell:  
-Otherwise, how do they get? It's `Newsmax.com`.
+Otherwise, how do they get? It's `newsmax.com`.
 
 [01:23:56] Jeffrey Nyquist:  
 Yeah. It's Newsmax `www.Newsmax.com` and they can explore the site. And my name is there on the left-hand column with all the articles I've done. And then Chris Ruddy has done some articles. And for those who can't get on Newsmax, we have a magazine that comes out every month. It's called Vortex, and they can call 1-800-NEWSMAX. That's 1-800-N-E-W-S-M-A-X. And they can ask for the Vortex magazine. They can ask for the Russia Y2K package, in which there's a video that I appear in, and there's a video also with Colonel Lunev.

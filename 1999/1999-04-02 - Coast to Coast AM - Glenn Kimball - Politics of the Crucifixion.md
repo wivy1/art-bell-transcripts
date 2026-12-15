@@ -723,7 +723,7 @@ Resurrected, I understand.
 We have the account in my book at the end of my book, where two of the resurrected beings came back to the floor of the Sanhedrin and left witness records independently in separate rooms to testify and witness that Jesus had in fact been resurrected and that they were among the fruits of the resurrection. And those records survive in our day and are in my book, the Hidden Politics of the Crucifixion.
 
 [01:16:25] Art Bell:  
-All right, and I want to plug your book again. Hidden Politics of the Crucifixion is the latest book, but by no means the - it's not the only book you can get. You can get Hidden Stories of the Childhood of Jesus. That too is probably worth some discussion this evening. It's fascinating, and there's a 24-hour number, and there are people actually standing by right now who will take your order. The number is 1-800-500-1847. That's 1-800-500-1847. And of course, you can get them at `Amazon.com`. We're linked through all of that, if that's the way you buy your books. You know, I heard that `Amazon.com` just bought Broadcast dot com.
+All right, and I want to plug your book again. Hidden Politics of the Crucifixion is the latest book, but by no means the - it's not the only book you can get. You can get Hidden Stories of the Childhood of Jesus. That too is probably worth some discussion this evening. It's fascinating, and there's a 24-hour number, and there are people actually standing by right now who will take your order. The number is 1-800-500-1847. That's 1-800-500-1847. And of course, you can get them at `amazon.com`. We're linked through all of that, if that's the way you buy your books. You know, I heard that `Amazon.com` just bought Broadcast dot com.
 
 [01:17:15] Glenn Kimball:  
 Correct.
