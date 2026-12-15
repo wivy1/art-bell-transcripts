@@ -440,7 +440,7 @@ Well, what what a lot of people think when they think Y2K was a giant non event 
 Right, but you know I was a follower of yours, Denny, and quite a few people that time too, and the the general consensus at that time, and I recall you going into quite in depth too, was that regardless the amount of money spent, it wasn't a question you could throw money at it. There was only going to be certain amount that could be done, and there was going to be some repercussions. I look at it back and it now, and I said, what a tremendous exercise in controlled panic, yeah, in trying to keep people, you know, in a mind frame where you know we're dealing with this issue, we want you to prepare, but you know limit limit the amount of times where people are going to be involved in it. I think it was very effective if that's what it was meant to do. And well, maybe I'm taking a little bit to the edge of conspiracy now, but it certainly would be applicable if this was coming up. Coming up, we could get people gradually acclimated the idea there was something coming our way. But don't worry, we can deal with it. It's probably going to be minimal, and maybe that's what we're looking at.
 
 [00:46:53] Art Bell:  
-Well, once you admitted it existed, that'd be some tough sell. But yeah, you you you try it, I guess.
+Well, once you admitted it existed, that'd be some tough sell. But yeah, you try it, I guess.
 
 [00:47:01] Caller 7 (Jim):  
 I could, and you know, as far as some of the other people, when your previous callers mentioned Fátima, I well recall a great program you had with the late, great Father Martin, and I believe that's what he was referencing then. I mean, it's pretty clear what he was discussing at
@@ -938,7 +938,7 @@ Hope so. Mm-hmm. A quick comment on the Kokomo hum.
 Yes.
 
 [01:12:26] Caller 14 (Chris):  
-I don't actually live in Kokomo, but I stay here frequently, and I I'd heard your you know brief program about it, and then I looked on your website and read a couple articles, and I I don't hear it. But then one morning, oddly enough, just coming out of a sleep, I I kind of thought maybe I heard the low frequency kind of.
+I don't actually live in Kokomo, but I stay here frequently, and I'd heard your you know brief program about it, and then I looked on your website and read a couple articles, and I I don't hear it. But then one morning, oddly enough, just coming out of a sleep, I I kind of thought maybe I heard the low frequency kind of.
 
 [01:12:49] Art Bell:  
 Well, there's people moving out of Kokomo. You know, they're moving out of town because.
@@ -989,7 +989,7 @@ People would start looking at plump people in an entirely new, more respectful w
 Yeah. And I don't know about some of these people, but anyhow, being a realist, I'm pushing 71 now, and I'm in excellent. It's not that I'm in bad shape. I'm in excellent shape, but this world has become boring in the sense of you know, it's just continually going on. And personally, I'm ready to go. Well,
 
 [01:15:00] Art Bell:  
-I I'm convinced. I've said this a million times that God does that to you as you get older. And I'm going to be. I was surprised. I always get my birthdays wrong. I've got a birthday coming up in a few days, and I'll be 57. I thought I was going to be 58. I'm only going to be 57. Some I get it screwed up every year. But you know, as we go along, I think God slowly but surely prepares us. He makes the music worse. He makes people.
+I'm convinced. I've said this a million times that God does that to you as you get older. And I'm going to be. I was surprised. I always get my birthdays wrong. I've got a birthday coming up in a few days, and I'll be 57. I thought I was going to be 58. I'm only going to be 57. Some I get it screwed up every year. But you know, as we go along, I think God slowly but surely prepares us. He makes the music worse. He makes people.
 
 [01:15:27] Caller 15 (Dan):  
 Oh God, does he?
@@ -2792,10 +2792,10 @@ Yeah, I guess I'll just have to wait for another time then.
 We'll try and leave it on the links page. All right.
 
 [02:39:10] Caller 38 (Kathy):  
-That would be really cool. All
+That would be really cool.
 
 [02:39:11] Art Bell:  
-Right, all right, you got it. Right now, it's under what's new, and you know, you can't keep things there forever. We should sort of use it as a instant, easy reference point for you to hit the website, and there it is. You know, what's new? First item, can't miss it. Even that, at that, you know, people do. They they miss it. It's amazing. West of the Rockies, you're on the air. Good morning.
+All right, all right, you got it. Right now, it's under what's new, and you know, you can't keep things there forever. We should sort of use it as a instant, easy reference point for you to hit the website, and there it is. You know, what's new? First item, can't miss it. Even that, at that, you know, people do. They they miss it. It's amazing. West of the Rockies, you're on the air. Good morning.
 
 [02:39:32] Caller 39:  
 Yeah. All right, Bill.
