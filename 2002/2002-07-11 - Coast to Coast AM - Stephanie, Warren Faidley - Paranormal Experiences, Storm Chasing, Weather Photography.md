@@ -1585,8 +1585,12 @@ So they're learning. I mean, for example, they found out that a lot of the torna
 Just as a matter of interest, since you do this as a full time profession, when things are totally calm and it's a beautiful day and the birds are singing and there's no bad weather anywhere, do you sit around and pout or what?
 
 [01:29:13] Warren Faidley:  
-No, you know I enjoy that. I really enjoy a nice day.
+No, you know I enjoy that.
 
+[01:29:15] Art Bell:  
+Do you really enjoy a nice day?
+
+[01:29:17] Warren Faidley:  
 I really do. You know, I don't enjoy the death and destruction.
 
 [01:29:19] Art Bell:  
@@ -2243,7 +2247,13 @@ Right, and and the problem with that now is that because of that coverage, what 
 You can't do that because it'll change course on you for sure.
 
 [02:05:40] Warren Faidley:  
-That's true. And even even as a journalist with all the credentials I have, and if I'm doing consulting work for MSNBC or somebody, there are times they won't let you through. They won't let you through. Now, of course, you know I spent many years as a journalist before I was a storm chaser, so I know some of the ways that it works.
+That's true. And even even as a journalist with all the credentials I have, and if I'm doing consulting work for MSNBC or somebody,
+
+[02:05:49] Art Bell:  
+There are times they won't let you through?
+
+[02:05:50] Warren Faidley:  
+They won't let you through. Now, of course, you know I spent many years as a journalist before I was a storm chaser, so I know some of the ways that it works.
 
 [02:05:58] Art Bell:  
 All right, listen. Both of you hold on. I'm gonna, I'm gonna hold you over, caller, and just stand by. I'll bring you back with Warren. And we are going to continue to take calls for Warren Faidley. Fascinating topic. The weather always is. Boy, it was wild here today from the high desert. I'm Art Bell, and this is Coast to Coast AM.
