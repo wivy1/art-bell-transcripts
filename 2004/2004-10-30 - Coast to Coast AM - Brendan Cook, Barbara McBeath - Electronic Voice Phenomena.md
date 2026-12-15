@@ -506,10 +506,10 @@ And I'm upset. You never give them a fair chance. Like.
 What else I do?
 
 [00:37:08] Caller 12 (Brian):  
-I don't know. I. I just. All
+I don't know. I. I just.
 
 [00:37:10] Art Bell:  
-Right. All right. All right. Let's turn it around. You be the talk show host. I'm from the future. What would you ask me?
+All right. All right. All right. Let's turn it around. You be the talk show host. I'm from the future. What would you ask me?
 
 [00:37:19] Caller 12 (Brian):  
 I would. I would be like. Well, where are you from?
