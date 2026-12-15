@@ -168,7 +168,7 @@ And talk directly to the American people, to the film community, to CNN, to you,
 Oh yeah, I mean I'm sure we're putting dollars in the box office already. I'm sure.
 
 [00:11:58] Richard C. Hoagland:  
-Well, I emphatically want to urge people to on Friday and across the weekend go see this film because it turns out that this is like a magical mystery tour of the monuments of Mars, and and and what we're going to probably think of between you and me is some kind of prize for the person who calls in, you know, in the next few days, having seen the film and spots all of the hyperdimensional Cydonia monuments of Mars, Enterprise, Hoagland, clinky-dinkies. All right, and I'm apparently buried in this.
+Well, I emphatically want to urge people to on Friday and across the weekend go see this film because it turns out that this is like a magical mystery tour of the monuments of Mars, and what we're going to probably think of between you and me is some kind of prize for the person who calls in, you know, in the next few days, having seen the film and spots all of the hyperdimensional Cydonia monuments of Mars, Enterprise, Hoagland, clinky-dinkies. All right, and I'm apparently buried in this.
 
 [00:12:28] Art Bell:  
 There's going to be a ton of that. I mean, that will be a contest. But here comes the clincher, folks. This is the clincher. Now, I've seen the trailer that's running for Mission to Mars, and in the trailer that I have seen, they show a face, and the face could be more said to be more closely resembling an alien gray than the face that is we all know, at Cydonia.
@@ -442,7 +442,7 @@ This has been done before. Remember, Art, I mentioned two thousand and one.
 Yes.
 
 [00:27:18] Richard C. Hoagland:  
-When Kubrick went, he had he had a screening in New York, and and and the critics really didn't like it. They didn't get it. They didn't understand it. So he on a train between New York and Los Angeles for the L.A. premiere, he re-edited the film.
+When Kubrick went, he had he had a screening in New York, and the critics really didn't like it. They didn't get it. They didn't understand it. So he on a train between New York and Los Angeles for the L.A. premiere, he re-edited the film.
 
 [00:27:33] Art Bell:  
 On on the train.
@@ -724,7 +724,7 @@ In the adjacent room, that's right. She calls them once she's
 Out. And then in the next room, there's the potential recipient of the organ who just happens to be a match, whose kidney who's ready for the surgery. So as is the case in a lot of these urban legends, are when you really start dissecting them, if you will, you'll see that they they really don't pan out. But again, yeah, I mean, is it true that men have been slipped Mickeys and have been knocked out by gals? Absolutely.
 
 [00:44:48] Art Bell:  
-Yeah, but Richard, I almost read this one on the air. I went. Oh my god! I mean, there are so many horror stories in real life. That's why these things work because I think the American people are numb to what can go on, you know, kids killing kids, six year old, jail on all that kind of stuff. So, it's one of those things where you go, oh, geez, you know, right over the hill from me. Usually it's Vegas, and so I I I came that close to reading that on the air.
+Yeah, but Richard, I almost read this one on the air. I went. Oh my god! I mean, there are so many horror stories in real life. That's why these things work because I think the American people are numb to what can go on, you know, kids killing kids, six year old, jail on all that kind of stuff. So, it's one of those things where you go, oh, geez, you know, right over the hill from me. Usually it's Vegas, and so I came that close to reading that on the air.
 
 [00:45:15] Richard Roeper:  
 And you know what? Had you read that on the air, you would not have been the first broadcaster to fall for something. I mean, a lot of these stories have been reported as truth either by you know radio hosts or newspaper columnists or TV anchors, whatever the case may be. And part of the reason is because they really do have that element of credibility, and it's also just much more fun to believe these things are really happening. You make a really good point. There's so much stuff that goes on every day in the real world that is beyond anything you or I could ever create. That when we hear these unbelievable tales, you think, well, why not?
@@ -970,7 +970,7 @@ Just wanted to thank you, Neil. So that one-I mean, I literally get that one eve
 Yeah, and once again, because of the internet, I think if if not for the internet, some of these stories might finally die out. But they just keep getting reborn, and you'd think that, especially you know, the younger people who are so cynical about you know, don't believe everything you read or don't you know believe half of what you hear. You'd think people would be more jaded, but I swear they hear these stories and they they still think that because it's on the internet, it must be true.
 
 [01:05:45] Art Bell:  
-Well, there's no way, is there? I mean, but but this was, of course, these went around even before the internet, not so well as today. But there must be some way to finally track down the the the author of this thing, somebody wrote it with feeling. I mean, they really had to think this out to get this as this good a story. And wouldn't it be wonderful to somehow find that person?
+Well, there's no way, is there? I mean, but but this was, of course, these went around even before the internet, not so well as today. But there must be some way to finally track down the author of this thing, somebody wrote it with feeling. I mean, they really had to think this out to get this as this good a story. And wouldn't it be wonderful to somehow find that person?
 
 [01:06:11] Richard Roeper:  
 It really would. You'd think, you'd think that the authors, if you will, the creators of these urban legends, would step forward. But you know, trying to track the source of an urban legend is like trying to find the bottom of a of a bottomless pit. You know, you just you just keep spiraling downward, and you never find ground zero. And even with you know some of these warnings we talked about, where you know they're telling you about this or that virus or whatever the case may be, nobody has ever stepped forward to my knowledge and said, you know what, I'm the author of this urban legend.
@@ -1147,7 +1147,7 @@ Well, you know, sloppiness. Somebody did it there, and and really, people didn't
 People could still frame it.
 
 [01:22:34] Richard Roeper:  
-You could still frame it, rewind, take a look at it again. And and and where this story really falls apart is Three Men and a Baby was actually filmed on a soundstage in Toronto, so it was not even filmed in an actual apartment building. But the delicious part about that story, some people really got into the details on that one, is that supposedly the mom of this little boy rented the movie because, of course, her apartment featured in it. And only when she rented the movie did she see the ghost of her own little boy. And then she supposedly went on the talk show circuit talking about how cruel the producers were to include this image of her ghostly son. And then she supposedly was committed to a mental asylum because she just couldn't handle seeing this ghost in the movie whenever it show up on people.
+You could still frame it, rewind, take a look at it again. And where this story really falls apart is Three Men and a Baby was actually filmed on a soundstage in Toronto, so it was not even filmed in an actual apartment building. But the delicious part about that story, some people really got into the details on that one, is that supposedly the mom of this little boy rented the movie because, of course, her apartment featured in it. And only when she rented the movie did she see the ghost of her own little boy. And then she supposedly went on the talk show circuit talking about how cruel the producers were to include this image of her ghostly son. And then she supposedly was committed to a mental asylum because she just couldn't handle seeing this ghost in the movie whenever it show up on people.
 
 [01:23:20] Art Bell:  
 Holy smokes. Well, did did the when it came out on video, is this something, you know, you don't want to accuse a movie studio, of course, or anybody production company or anybody or advertising, of perpetrating something like this. But you gotta know, a gazillion people went out and rented that movie to try to find that ghost shot.
@@ -1282,7 +1282,7 @@ Yeah, the movie was called Eight Millimeter.
 Thank you, Eight Millimeter. Nicolas Cage.
 
 [01:31:11] Richard Roeper:  
-Yeah, and and and that really is one of the many examples of a fictional film that kind of takes an urban legend and says what if? And for years there have been stories going around about these supposed you know snuff movie. If the listeners don't know, is a movie with somebody who's actually killed in you know for real, not not as a dramatic effect. For somebody's
+Yeah, and that really is one of the many examples of a fictional film that kind of takes an urban legend and says what if? And for years there have been stories going around about these supposed you know snuff movie. If the listeners don't know, is a movie with somebody who's actually killed in you know for real, not not as a dramatic effect. For somebody's
 
 [01:31:30] Art Bell:  
 Perverted pleasure,
@@ -2009,7 +2009,7 @@ It's
 Really true. It is really true. It is there. I live in that thing.
 
 [02:07:12] Art Bell:  
-You you you live in it.
+You live in it.
 
 [02:07:13] Chad Martin:  
 Basically, most of my days when I'm in the desert, I'm standing in that booth.
@@ -2405,7 +2405,7 @@ Yeah, so I took the phone off the hook, and I get in my van, and I'm just I can'
 Actually, I tell people across this country that where I live, you can look and you can see the Milky Way literally from one horizon all the way to the other horizon.
 
 [02:23:16] Chad Martin:  
-Yes, I know. I I've seen it. Right. It's incredible. So I'm enjoying the view, and God, I hope I can describe this right. It's the entrance. I need to get right on this. At the, I see a a pinpoint of light. At the second, at the second I see the pinpoint of light. It burst out to the sides. I would say like a a lighthouse beacon. Yeah. You know the the the light got wider as it went out.
+Yes, I know. I I've seen it. Right. It's incredible. So I'm enjoying the view, and God, I hope I can describe this right. It's the entrance. I need to get right on this. At the, I see a a pinpoint of light. At the second, at the second I see the pinpoint of light. It burst out to the sides. I would say like a a lighthouse beacon. Yeah. You know the light got wider as it went out.
 
 [02:23:42] Art Bell:  
 Right.
@@ -2714,7 +2714,7 @@ Right. Well, there it is. Not an urban legend, but really the the real thing. Cr
 When the wind blows. Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies. 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two, and the wild card line is open at one seven seven five seven two seven twelve ninety five. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:36:32] Art Bell:  
-Well, it's all true. Desert Chad's website is linked from our site now, and there are very good photographs of the phone booth out in the middle of nowhere where Chad goes. And I suggest you go take a look. Plus, this is such a catchy tune. You'll find it going through your brain again and again. If you go to the site, the urban legend site that was mentioned, we've got a link up there. You will see the bare-breasted photograph or frame that was referenced in in in the discussion we had a little while ago. It is one of several, many actually, that are there. But we have the the link to that website as well. So there you are. In a moment, we will we'll begin open lines. Anything you want to talk about? Fair game. I've got just a couple of things, but then we'll move to open lines. Once again, as far as the elections are concerned, I don't care. You know, if it's come down to Bush and Gore, you know what? I just don't care. Right back to where I was. Any little glimmer of hope that there could be some change, Bradley, maybe McCain, gone.
+Well, it's all true. Desert Chad's website is linked from our site now, and there are very good photographs of the phone booth out in the middle of nowhere where Chad goes. And I suggest you go take a look. Plus, this is such a catchy tune. You'll find it going through your brain again and again. If you go to the site, the urban legend site that was mentioned, we've got a link up there. You will see the bare-breasted photograph or frame that was referenced in the discussion we had a little while ago. It is one of several, many actually, that are there. But we have the the link to that website as well. So there you are. In a moment, we will we'll begin open lines. Anything you want to talk about? Fair game. I've got just a couple of things, but then we'll move to open lines. Once again, as far as the elections are concerned, I don't care. You know, if it's come down to Bush and Gore, you know what? I just don't care. Right back to where I was. Any little glimmer of hope that there could be some change, Bradley, maybe McCain, gone.
 
 So, it's a nightmare. It's going to be a choice between Bush, who I consider to be personally gives me the creeps. Maybe it's just because he looks so much like his dad. I don't know. And Gore, who will be a continuation, no doubt of. And you know, I already know what the campaign is going to be about. Gore took money at a Buddhist temple. Right, pound that one. Gore is going to probably draw parallels to the last part of the Bush president, and you know the whole thing. 
 

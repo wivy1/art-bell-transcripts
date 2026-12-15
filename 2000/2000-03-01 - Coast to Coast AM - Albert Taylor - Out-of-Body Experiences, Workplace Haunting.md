@@ -179,7 +179,7 @@ It's a because it's a black screen with with green writing on it. It reflects ev
 Right.
 
 [00:27:23] Caller 1:  
-And I'll and I'll see just faces, random faces, and it's not faces. Yeah, they're like echoed faces. They're not real clear, and it's just the weirdest thing because I'm one of the normal guys. I don't believe in the ghosts and this, that, and the other, and I I I I like to hear the stories, but I just never had anything substantial to say. Hey, this is really happening, and it just-it's blowing my mind. That just-I like I said-I put up my notice this morning.
+And I'll and I'll see just faces, random faces, and it's not faces. Yeah, they're like echoed faces. They're not real clear, and it's just the weirdest thing because I'm one of the normal guys. I don't believe in the ghosts and this, that, and the other, and I like to hear the stories, but I just never had anything substantial to say. Hey, this is really happening, and it just-it's blowing my mind. That just-I like I said-I put up my notice this morning.
 
 [00:27:48] Art Bell:  
 You're really-you're going to quit your job?
@@ -845,7 +845,7 @@ By the way, you sound like Danyan.
 That's what you always say. And Danyan is a wonderful friend of mine, and he has helped me so much. I'm truly grateful to him because he was one of the few people that I can actually talk about this beyond just using the label " angel." We were talking about the same thing, but Danyan was very, very non-dogmatic in in his references.
 
 [01:03:20] Art Bell:  
-Let me return to my question. You you you are very thankful for what this angel, God, an angel, has done for you in this physical world, right?
+Let me return to my question. You are very thankful for what this angel, God, an angel, has done for you in this physical world, right?
 
 [01:03:29] Albert Taylor:  
 Yes, as far as my understanding of why I'm here, yes. Because if I would remained in the dark, I think that would have promoted hopelessness. But it it allowed me to have have a spiritual light at the end of the tunnel, no matter how bad my life got, and that's what this is all about. I still realize that there was something more.
@@ -1085,7 +1085,7 @@ Well, I don't. You know, I just I look at this. Maybe that's where
 Maybe that's where ghosts come from, Al.
 
 [01:20:17] Albert Taylor:  
-Well, let me tell you this: leaving the body is one thing, but then there's something that happens every once in a while when you leave the body, and it's far more than just an activity. And it happened to me for the first time, and I never even imagined it or even knew it was even possible. It happened to me in 1993 in July. I never ever will forget it. I was I was. This is when I was leaving the body and thinking, okay, what do I want to do now? I would go to friends' houses. I would fly around and that type of thing. But while I was hovering there in my bedroom, and it's in my book. This is what happened. All of a sudden, I felt as if my consciousness was literally opened up, and everything you could possibly want to know about anything was temporarily poured in. I had this awareness that I had never ever experienced, and what happened was I suddenly realized who and what I truly was, and who and and and why I really came here to experience this life as Albert Taylor. And what and the thing about it is, what's the difference between what happened to me and a dream? Is when I came back to the physical body, and I haven't had a near death experience. But when I came back to the physical body after this experience, the fear of death has left me and has never ever returned. And one of the things that I realized was, oh my God! After I started meeting all these people who had near death experiences, they were talking about the exact same thing. So there's consistency across the board.
+Well, let me tell you this: leaving the body is one thing, but then there's something that happens every once in a while when you leave the body, and it's far more than just an activity. And it happened to me for the first time, and I never even imagined it or even knew it was even possible. It happened to me in 1993 in July. I never ever will forget it. I was I was. This is when I was leaving the body and thinking, okay, what do I want to do now? I would go to friends' houses. I would fly around and that type of thing. But while I was hovering there in my bedroom, and it's in my book. This is what happened. All of a sudden, I felt as if my consciousness was literally opened up, and everything you could possibly want to know about anything was temporarily poured in. I had this awareness that I had never ever experienced, and what happened was I suddenly realized who and what I truly was, and who and why I really came here to experience this life as Albert Taylor. And what and the thing about it is, what's the difference between what happened to me and a dream? Is when I came back to the physical body, and I haven't had a near death experience. But when I came back to the physical body after this experience, the fear of death has left me and has never ever returned. And one of the things that I realized was, oh my God! After I started meeting all these people who had near death experiences, they were talking about the exact same thing. So there's consistency across the board.
 
 [01:21:47] Art Bell:  
 Well, suppose suppose I were to suggest to you, playing devil's advocate, I like to say when I'm doing that, that these people who have had NDEs and now no longer fear death are delusional. In other words, they've had a delusion, they've had an experience that they has convinced them surely in belief. I mean, I know you believe what you're saying.
@@ -1124,7 +1124,7 @@ So the five senses automatically we know they don't tell us everything. Even sci
 That's true. They
 
 [01:22:55] Albert Taylor:  
-Are. So there are far more things out there than our puny little five senses can tell us, and through the out of body experience, that's tapping into that sixth or seventh area, and the experience brings on a knowing. It's not about belief because I wasn't a believer. Believe me, I wasn't a believer at all. I didn't buy into any of this stuff, but through the experiences, it has changed my awareness and it has let me know that I I I took the whole kitten caboodle. I bet the farm on what the five senses were telling me, and I was
+Are. So there are far more things out there than our puny little five senses can tell us, and through the out of body experience, that's tapping into that sixth or seventh area, and the experience brings on a knowing. It's not about belief because I wasn't a believer. Believe me, I wasn't a believer at all. I didn't buy into any of this stuff, but through the experiences, it has changed my awareness and it has let me know that I took the whole kitten caboodle. I bet the farm on what the five senses were telling me, and I was
 
 [01:23:26] Art Bell:  
 Wrong. Bet the farm. Well, look, I I fail to understand how you can believe in a creator, how you can believe in angelic beings, and the basic goodness of all that is without belief. There's a ying, there's a yang, there's a good, there's a bad, there's a creator, there's probably an enemy of the creator. I mean, why wouldn't all of that follow that if there's one, there would be the other? Because in every other aspect of life, or even what we know about death, there is both,
@@ -1264,7 +1264,7 @@ I would say he's at the extreme low vibrational level of the astral plane. Extre
 Extremely low.
 
 [01:34:24] Albert Taylor:  
-Yeah, like Robert Monroe talked about in his book, where people were obsessed with the material world and and and things like that, I would say that is probably where he is because that type of behavior in the physical body is not going to elevate your particular vibrational rate of your soul. So,
+Yeah, like Robert Monroe talked about in his book, where people were obsessed with the material world and things like that, I would say that is probably where he is because that type of behavior in the physical body is not going to elevate your particular vibrational rate of your soul. So,
 
 [01:34:43] Art Bell:  
 I just I have this feeling that we're fooling with words. I mean, a very low or even ultra low vibrational level. Well, what do we think is going on at this extremely low vibrational level?
@@ -2475,7 +2475,7 @@ It is
 That no, no figure anywhere. Well, we're really talking about
 
 [02:47:21] Albert Taylor:  
-Is your feelings, and and and this is what I found out: the way I feel doesn't necessarily mean that that has to do or that dictates my experience, or you know, or that the experience is negative. I could feel negative, but it doesn't mean that the experience is because you know, after a lot of experience, I have to ask you: nothing really happened except you felt that way.
+Is your feelings, and this is what I found out: the way I feel doesn't necessarily mean that that has to do or that dictates my experience, or you know, or that the experience is negative. I could feel negative, but it doesn't mean that the experience is because you know, after a lot of experience, I have to ask you: nothing really happened except you felt that way.
 
 [02:47:44] Caller 18:  
 Well, that's all.
