@@ -1811,10 +1811,10 @@ The all right. So let's see here. I've got a lot of notes. I'm calling from Clev
 Cleveland. All right.
 
 [02:38:38] Caller 12 (Dan):  
-My name is Dan also. The I guess one of my questions is maybe why didn't you stay with the program to if you felt you needed did you feel you needed to divulge this before you
+My name is Dan also. The I guess one of my questions is maybe why didn't you stay with the program to if you felt you needed did you feel you needed to divulge this before you left?
 
 [02:38:54] Dan Sherman:  
-Left? No, no. I had absolutely no intention of telling anybody this.
+No, no. I had absolutely no intention of telling anybody this.
 
 [02:39:00] Art Bell:  
 He's already really told us why he left the program. But it bears repeating.
