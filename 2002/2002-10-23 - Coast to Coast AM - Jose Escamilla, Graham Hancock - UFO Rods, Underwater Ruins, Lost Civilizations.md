@@ -242,10 +242,10 @@ And we have critics out there that still maintain it's an insect, but you know w
 Indeed. How do people contact you, Jose? Is there a way? Is there anything, by the way, in the waning moments here that you'd like to plug, including your way for people to get a hold of you?
 
 [00:39:56] Jose Escamilla:  
-Okay, well they can contact me through `RoswellRods.com`. That's the website.
+Okay, well they can contact me through `roswellrods.com`. That's the website.
 
 [00:40:00] Art Bell:  
-`RoswellRods.com`.
+`roswellrods.com`.
 
 [00:40:03] Jose Escamilla:  
 Exactly.
@@ -465,7 +465,7 @@ It was lovely. But in the end, I decided that the focus really is on the mysteri
 Of course.
 
 [01:03:02] Graham Hancock:  
-Since you mentioned that I am in the States, I am indeed. I'm in Chicago at the moment. I'm going back to New York tomorrow, where I'm giving a lecture in a Barnes & Noble in Chelsea, New York, at seven o'clock. And I'm giving lectures also in Boulder and in Denver, and at three locations around San Francisco, and also in Portland, Oregon, and in Seattle. And obviously, we don't want to go use up airtime to give the details of all of these places. But on my website, on the Underworld page of my website, is a complete tour schedule for me, the bookshops, the contacts at `www.grahamhancock.com`. And if anybody in the wonderful Art Bell audience, which I know from past experience is a great audience of thinking people, would like to come along to those talks. If they happen to be in those areas, they'll find that on the Underworld page of `GrahamHancock.com`.
+Since you mentioned that I am in the States, I am indeed. I'm in Chicago at the moment. I'm going back to New York tomorrow, where I'm giving a lecture in a Barnes & Noble in Chelsea, New York, at seven o'clock. And I'm giving lectures also in Boulder and in Denver, and at three locations around San Francisco, and also in Portland, Oregon, and in Seattle. And obviously, we don't want to go use up airtime to give the details of all of these places. But on my website, on the Underworld page of my website, is a complete tour schedule for me, the bookshops, the contacts at `www.grahamhancock.com`. And if anybody in the wonderful Art Bell audience, which I know from past experience is a great audience of thinking people, would like to come along to those talks. If they happen to be in those areas, they'll find that on the Underworld page of `grahamhancock.com`.
 
 [01:03:57] Art Bell:  
 All right. Just before we go to Japan, one quick question. I mean, in terms of myths, or perhaps not, but things written in the Bible, for example. I mean, there's Noah, and there was the very great flood, right?
