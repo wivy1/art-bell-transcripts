@@ -1436,7 +1436,7 @@ Things really have changed. Hold it right there. We'll be right back. Top of the
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:25:44] Art Bell:  
-It is indeed Candice DeLong. Twenty years in the FBI as a special agent is my guest tonight, and I just went searching on `Amazon.com` and found her book looking for a photograph of her, and they've got the book there, of course. Special Agent: My Life on the Front Lines as a Woman in the FBI. And they slashed the price. What `Amazon.com` does, I don't know how they can do that, but they do. It's a really good book, and I went searching for a picture. It's not on the front of the book, but guess what? It's on the back. It certainly is. I just had my wife get the book, and it's on the back, and I'll tell you all about it in a moment. Twenty years in the FBI. Well, there's no picture of Candice on the front of the book, you know, but I, on the back of the book, there's a great big, full back cover picture of Candice DeLong, and boy, those big guns. I mean, it's a big gun. You're really cute. You're really cute, Candice.
+It is indeed Candice DeLong. Twenty years in the FBI as a special agent is my guest tonight, and I just went searching on `amazon.com` and found her book looking for a photograph of her, and they've got the book there, of course. Special Agent: My Life on the Front Lines as a Woman in the FBI. And they slashed the price. What `Amazon.com` does, I don't know how they can do that, but they do. It's a really good book, and I went searching for a picture. It's not on the front of the book, but guess what? It's on the back. It certainly is. I just had my wife get the book, and it's on the back, and I'll tell you all about it in a moment. Twenty years in the FBI. Well, there's no picture of Candice on the front of the book, you know, but I, on the back of the book, there's a great big, full back cover picture of Candice DeLong, and boy, those big guns. I mean, it's a big gun. You're really cute. You're really cute, Candice.
 
 [01:26:47] Candice DeLong:  
 Oh, cute.
@@ -1685,7 +1685,7 @@ Well,
 You must have.
 
 [01:37:59] Candice DeLong:  
-I didn't want. Yes, I did. I went through that process. I didn't want my book to be what I would call a bitch and moan fest. And I pretty much. It's like going through labor and having a baby. I left out the bad, and put in the good. Although I've noticed I've got about 28 reader reviews on `Amazon.com` now.
+I didn't want. Yes, I did. I went through that process. I didn't want my book to be what I would call a bitch and moan fest. And I pretty much. It's like going through labor and having a baby. I left out the bad, and put in the good. Although I've noticed I've got about 28 reader reviews on `amazon.com` now.
 
 [01:38:20] Art Bell:  
 Yes, I just checked them out. By the way, you did actually very well. It looks to me like where are the stars? One, two, three, four and a half stars.
@@ -2156,7 +2156,7 @@ Yeah, that is a recent trend and very worrisome and concerning. It should be for
 Absolutely. I have, you know, and getting back to the mental ill. Before we get into the death penalty thing, because I can see this is going to really get into a long conversation. I mean, I think a society should be judged on how they treat their mental ill, and I don't think we do a very good job in this country.
 
 [02:05:30] Art Bell:  
-Nor do I. Listen, we're right at the top of the hour, and we'll pick up on this when we get back. Stay right there, Candice DeLong. Her book is Special Agent: My Life on the Front Lines as a Woman in the FBI. Check it out on `Amazon.com` through my website right now. I'm Art Bell.
+Nor do I. Listen, we're right at the top of the hour, and we'll pick up on this when we get back. Stay right there, Candice DeLong. Her book is Special Agent: My Life on the Front Lines as a Woman in the FBI. Check it out on `amazon.com` through my website right now. I'm Art Bell.
 
 [02:06:28] Ross Mitchell:  
 Take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -2456,7 +2456,7 @@ You know, we'll probably only have time when we get back. But one way, sometimes
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:28:37] Art Bell:  
-Candice DeLong, twenty years in the FBI, is my guest. Her book is "Special Agent: My Life on the Front Lines as a Woman in the FBI". You go to my website and you go to program tonight's guest info. It'll take you right over to `Amazon.com` where you can buy that book at a gigantic discount. And Candice, though a couple of times saying you're going to have to read the book, has been very candid with us on very very difficult subjects. And I'm going to take her back to one of them in a moment. I'm Art Bell as we move through the night. Stay right where you are. All right, I'm going to entertain some phone calls this half hour. Just a couple of things that I want to get out of the way. Candice DeLong, once again, welcome back and thanks for being a trooper and staying with us the whole time here.
+Candice DeLong, twenty years in the FBI, is my guest. Her book is "Special Agent: My Life on the Front Lines as a Woman in the FBI". You go to my website and you go to program tonight's guest info. It'll take you right over to `amazon.com` where you can buy that book at a gigantic discount. And Candice, though a couple of times saying you're going to have to read the book, has been very candid with us on very very difficult subjects. And I'm going to take her back to one of them in a moment. I'm Art Bell as we move through the night. Stay right where you are. All right, I'm going to entertain some phone calls this half hour. Just a couple of things that I want to get out of the way. Candice DeLong, once again, welcome back and thanks for being a trooper and staying with us the whole time here.
 
 [02:29:23] Candice DeLong:  
 Oh, thank you.
