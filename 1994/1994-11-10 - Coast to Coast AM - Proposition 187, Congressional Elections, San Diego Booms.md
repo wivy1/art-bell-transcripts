@@ -3371,13 +3371,13 @@ All right, take care. Perfect. Straight from W. Webster's or somebody or another
 Yeah, hi. This is Jim in Fairbanks.
 
 [02:51:02] Art Bell:  
-Hey, Jim. K
+Hey, Jim.
 
 [02:51:03] Caller 55 (Jim):  
-F A
+KFAR.
 
 [02:51:04] Art Bell:  
-R. Yes.
+Yes.
 
 [02:51:05] Caller 55 (Jim):  
 Just have a question with Art.
