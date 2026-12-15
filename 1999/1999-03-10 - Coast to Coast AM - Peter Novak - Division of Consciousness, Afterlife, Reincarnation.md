@@ -603,10 +603,13 @@ That's right. What have we learned? Nothing. Just down here and play the game ag
 Right
 
 [01:04:01] Art Bell:  
-From the start. But I'm not quite certain what you're saying here. You say creation myths. Do you believe that there was an Adam and Eve? You obviously do not.
+From the start. But I'm not quite certain what you're saying here. You say creation myths. Do you believe that there was an Adam and Eve? You obviously do not, apparently.
 
 [01:04:14] Peter Novak:  
-Apparently, I would say that the stories are allegorical, that they are symbolic of actual events. But I don't know that they're as
+I would say that the stories are allegorical, that they are symbolic of actual events.
+
+[01:04:25] Art Bell:  
+But I don't know that they're as...
 
 [01:04:28] Art Bell:  
 Okay. Well, if you don't think Adam and Eve were literal. Then explain how it's allegorical. In other words, what really? If that didn't happen, what happened that caused somebody to make up that story? How about that?
