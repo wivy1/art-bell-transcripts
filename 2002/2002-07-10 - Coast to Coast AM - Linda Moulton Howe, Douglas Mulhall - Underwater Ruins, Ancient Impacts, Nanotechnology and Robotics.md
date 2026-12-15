@@ -1151,10 +1151,16 @@ Oh, my next question is, Douglas, have you ever heard? Do you know what suggesto
 Never heard of it.
 
 [02:41:37] Caller 3:  
-Okay, well, it's this book I'm reading. It's called Super Learning, and this this person who wrote it, they're saying suggestopedia. If you do it, you can make like you can increase fifty percent of your memory. Like you can. Oh yes, okay. I I think I know what he's talking about. There there are these various disciplines that will allow you to read ten or twenty or thirty or a hundred times faster, or remember things that you cannot remember otherwise with certain disciplines. In other words, other ways to increase your your memory capacity, that sort of thing.
+Okay, well, it's this book I'm reading. It's called Super Learning, and this this person who wrote it, they're saying suggestopedia. If you do it, you can make like you can increase fifty percent of your memory. Like you can.
+
+[02:41:47] Art Bell:  
+Oh yes, okay. I I think I know what he's talking about. There there are these various disciplines that will allow you to read ten or twenty or thirty or a hundred times faster, or remember things that you cannot remember otherwise with certain disciplines. In other words, other ways to increase your your memory capacity, that sort of thing.
 
 [02:42:12] Douglas Mulhall:  
-Yeah, and as we learn more about the human brain, we may be able to leapfrog from those methodologies into other methodologies that are enhanced by the methods we talked about earlier. So nanotechnology might provide neural connection that doesn't presently exist.
+Yeah, and as we learn more about the human brain, we may be able to leapfrog from those methodologies into other methodologies that are enhanced by the methods we talked about earlier.
+
+[02:42:23] Art Bell:  
+So nanotechnology might provide neural connection that doesn't presently exist.
 
 [02:42:28] Douglas Mulhall:  
 Yeah, and again, nanotechnology doesn't come from nowhere. It's it comes from a whole bunch of technologies and methodologies that exist now, and so it's just the next step.
