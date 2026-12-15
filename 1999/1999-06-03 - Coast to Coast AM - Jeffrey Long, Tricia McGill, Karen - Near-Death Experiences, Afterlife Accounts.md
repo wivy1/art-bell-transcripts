@@ -333,7 +333,7 @@ Yeah.
 If it's a glioblastoma, and from all you're telling me, it certainly sounds like it.
 
 [00:16:52] Art Bell:  
-Yeah, one percent.
+Yeah, 1%.
 
 [00:16:54] Jeffrey Long:  
 Yeah.
