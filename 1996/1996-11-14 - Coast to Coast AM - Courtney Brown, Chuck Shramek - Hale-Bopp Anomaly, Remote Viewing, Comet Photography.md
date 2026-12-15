@@ -1657,10 +1657,10 @@ Middle name.
 All right. It's time to get a little reaction. Again, order copies of this program when you're able to get through. It's 1-800-917-4278, and we will be right back.
 
 [02:53:34] Ross Mitchell:  
-From the kingdom of Nye, more coast to coast AM with Art Bell. Here again is Art. All
+From the kingdom of Nye, more coast to coast AM with Art Bell. Here again is Art.
 
 [02:53:41] Art Bell:  
-Right, here is an important question, Doctor. How can you be one hundred percent sure that you're not receiving back what they, in quotes, want you and your team to receive in terms of a massive deception? How do you know this could not be a Trojan horse?
+All right, here is an important question, Doctor. How can you be one hundred percent sure that you're not receiving back what they, in quotes, want you and your team to receive in terms of a massive deception? How do you know this could not be a Trojan horse?
 
 [02:54:00] Courtney Brown:  
 Well, there's no absolute guarantee of anything. The reason being is this is a relatively new science, and I have to say that we use the exact same procedures for remote viewing this object as we do for remote viewing anything else. So if there were going to be deceivers, they would have to be very good at disguising mental imagery, mental signals, to be exactly like the ones we use for the completely verifiable targets. And you have to understand that much of these sessions that we have just described to you are are verifiable. We are we are describing an object in the skies that is visible by telescope, and these people are describing that same thing right next to right next to a a comet. So the point is that this is there's a lot of verifiable stuff already in this, but if you're dealing with a level of technology that you're dealing with an object the size of four times the planet Earth that is both technological and sentient, then we have to understand that we're probably dealing in a realm that's beyond us. However, all the evidence seems to suggest that we're not up against any type of hostile species that would be interested in that type of deception. All the evidence suggests that they're much more interested in education.

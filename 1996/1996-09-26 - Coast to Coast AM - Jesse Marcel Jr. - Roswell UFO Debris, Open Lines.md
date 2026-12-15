@@ -839,10 +839,10 @@ Hi, Art. This is Jason from Fresno, California, via KMJ.
 KMJ, of course.
 
 [00:59:33] Caller 2 (Jason):  
-I want to make two comments, and then I'm going to get off the radio. All
+I want to make two comments, and then I'm going to get off the radio.
 
 [00:59:36] Art Bell:  
-Right.
+All right.
 
 [00:59:37] Caller 2 (Jason):  
 Number one, three nights ago, when you were talking about the midnight paralysis or the paralysis the middle of the night,

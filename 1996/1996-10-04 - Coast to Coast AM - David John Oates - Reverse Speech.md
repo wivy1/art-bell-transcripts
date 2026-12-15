@@ -520,10 +520,10 @@ Absolutely, what you what? That's exactly what you would expect a child to say. 
 I I absolutely did. An ethereal sort of sound. It was really that that these particular ones, the children really do stand my hair on end because this is before. Well, not in this case, but the earlier case was before forward speech.
 
 [00:36:29] David John Oates:  
-Absolutely correct. Absolutely. Well, let me let me let me play you one more. In case I don't know whether I played this one on your last show last week or not, but we'll play it again anyway. All
+Absolutely correct. Absolutely. Well, let me let me let me play you one more. In case I don't know whether I played this one on your last show last week or not, but we'll play it again anyway.
 
 [00:36:38] Art Bell:  
-Right.
+All right.
 
 [00:36:39] David John Oates:  
 If if I did, and this is where I moved one of my children from one room to another, and I was setting up the table to record, and I just moved my daughter from the lounge room to the kitchen. Okay, so that's the scene, and so we'll run it forwards first. Here we go. Okay, now I'll run it backwards, and the reversal says I now come here. You know, from one room to the next, and notice the typical sing-song tone. This is very typical of reverse speech. I now come here.
@@ -610,10 +610,10 @@ Correct.
 How does that affect? And I'm sure you've studied others with speech impediments as well as yourself. How does that affect reversals? Are there more of them? Fewer of them? Harder to detect?
 
 [00:43:48] David John Oates:  
-No. When my speech stutter clicks in, my whole system shuts down, and I actually don't have reversals of my speech stutter. It's like my whole left and right brain goes into a lock trying to get it out. Which is an unusual observation. I would have expected to see the opposite. But when my natural speech stutter clicks in, there's occasional here a speech reversal, but not very often. All
+No. When my speech stutter clicks in, my whole system shuts down, and I actually don't have reversals of my speech stutter. It's like my whole left and right brain goes into a lock trying to get it out. Which is an unusual observation. I would have expected to see the opposite. But when my natural speech stutter clicks in, there's occasional here a speech reversal, but not very often.
 
 [00:44:13] Art Bell:  
-Right. Let's move on. I know you've got some more. You've got another child example.
+All right. Let's move on. I know you've got some more. You've got another child example.
 
 [00:44:18] David John Oates:  
 Correct. This one is a really this this is a very interesting example. One of the things we see in reverse speech is that we'll often get a mirror m m image. The reversal will use exactly the same words as the forwards, but the words will not be a reversal of each other. So you get the same words backwards and the same words forwards, but they're not occurring on the same words. If that makes sense, and and so you get this mirror projection. So here is here is my daughter actually at just six years of age, and she's just running away from home. Well, she just finished running away from home, and I followed her the whole time, and I was watching her. Okay, so we're talking about this forwards. Okay, so here we go.
@@ -937,10 +937,10 @@ We're at the bottom of the hour. Crank out some more of the best of Bill Clinton
 Do we? What do we ask for? How do we do it?
 
 [00:57:17] David John Oates:  
-You need to call my office at six one nine seven three two three zero nine seven. We're currently out of stock, but we have a back load of orders. We'll have new stock in two or three weeks. They need to call in now and pre-order them. All
+You need to call my office at six one nine seven three two three zero nine seven. We're currently out of stock, but we have a back load of orders. We'll have new stock in two or three weeks. They need to call in now and pre-order them.
 
 [00:57:34] Art Bell:  
-Right. Give me the number. Give me the number again, please.
+All right. Give me the number. Give me the number again, please.
 
 [00:57:36] Unknown Speaker 17:  
 Six
@@ -2084,10 +2084,10 @@ Yeah.
 This this is clearly a field by itself.
 
 [01:42:39] David John Oates:  
-Oh, totally. It doesn't fit into any field currently known. It's a whole new industry, completely new technology. All
+Oh, totally. It doesn't fit into any field currently known. It's a whole new industry, completely new technology.
 
 [01:42:47] Art Bell:  
-Right, west of the Rockies, you're on the air with David John Oates. Hi.
+All right, west of the Rockies, you're on the air with David John Oates. Hi.
 
 [01:42:51] Caller 1 (Kevin):  
 Yes, I'm. This is I'm Kevin from Phoenix. Hi, Kevin.
@@ -2246,10 +2246,10 @@ Yeah.
 But that's the way things get done, David.
 
 [01:50:45] David John Oates:  
-That is true, and we've forgotten that we really have. You know, we need to take responsibility for our own lives and our own direction. And anyone can do anything if they put all their attention and mind to it and don't get swayed by people pulling them either side, you know. Yes, the ethic of obsession. Correct. All
+That is true, and we've forgotten that we really have. You know, we need to take responsibility for our own lives and our own direction. And anyone can do anything if they put all their attention and mind to it and don't get swayed by people pulling them either side, you know. Yes, the ethic of obsession. Correct.
 
 [01:51:05] Art Bell:  
-Right, David. The show is over, so I'm going to give you the the honors, and I I don't know if you know what they are or not, but simply, well, do you know what they are?
+All right, David. The show is over, so I'm going to give you the the honors, and I I don't know if you know what they are or not, but simply, well, do you know what they are?
 
 [01:51:14] David John Oates:  
 The honors.

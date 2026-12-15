@@ -748,10 +748,10 @@ But but what we mustn't let the scientific community do is hide its head in the 
 That's exactly what they're doing right now.
 
 [00:50:00] Whitley Strieber:  
-They're trying to, but the public's got to keep the pressure up. I mean, that's why I went on in the first place. I thought to myself, I'm going to be accused by my friends in the scientific community of taking this out in the wrong way and causing and causing it causing being counterproductive, and those accusations have come. But I keep saying back to these people, there's data in the public record now. It's there. It's there. Art has brought it out, and it's there. You can't get away from it now. It's there, and that is what we're doing here. And we have to keep that pressure up. When the committee's finished, we come back on. We show the. We talk about the results. We make sure that the astronomical community, the scientific community, know that the public is out there. That we are aware of this, and that we have substantial, effective reasons to believe that there is something going on. In other words, we're looking at sensible data. We're not just. We're not just. dreaming. All
+They're trying to, but the public's got to keep the pressure up. I mean, that's why I went on in the first place. I thought to myself, I'm going to be accused by my friends in the scientific community of taking this out in the wrong way and causing and causing it causing being counterproductive, and those accusations have come. But I keep saying back to these people, there's data in the public record now. It's there. It's there. Art has brought it out, and it's there. You can't get away from it now. It's there, and that is what we're doing here. And we have to keep that pressure up. When the committee's finished, we come back on. We show the. We talk about the results. We make sure that the astronomical community, the scientific community, know that the public is out there. That we are aware of this, and that we have substantial, effective reasons to believe that there is something going on. In other words, we're looking at sensible data. We're not just. We're not just. dreaming.
 
 [00:51:01] Art Bell:  
-Right, east of the Rockies, you're on the air with Whitley Strieber and Art Bell.
+All right, east of the Rockies, you're on the air with Whitley Strieber and Art Bell.
 
 [00:51:06] Caller 9:  
 Oh, hello, Art.

@@ -248,10 +248,10 @@ Okay. Well, actually, I just queued up. I just cued up a famous soundbite. I act
 Neil Armstrong.
 
 [00:18:57] David John Oates:  
-Neil Armstrong walking on the moon. Oh, son! Sorry, my computer just glitched for one second. All
+Neil Armstrong walking on the moon. Oh, son! Sorry, my computer just glitched for one second.
 
 [00:19:03] Art Bell:  
-Right.
+All right.
 
 [00:19:04] David John Oates:  
 Get that back. No
@@ -260,10 +260,10 @@ Get that back. No
 Problem.
 
 [00:19:05] David John Oates:  
-Yeah. All
+Yeah.
 
 [00:19:06] Art Bell:  
-Right. This is coming off a computer then.
+All right. This is coming off a computer then.
 
 [00:19:08] David John Oates:  
 Correct.

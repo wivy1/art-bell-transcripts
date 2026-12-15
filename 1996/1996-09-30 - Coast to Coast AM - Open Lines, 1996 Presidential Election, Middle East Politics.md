@@ -2634,10 +2634,10 @@ Well, I'll try to do that because I have talked to him a few times, and I'm very
 Well, tell tell him Art Bell wants to interview.
 
 [02:33:53] Caller 37 (Peter):  
-Well, marvelous, sir. Keep up the good work. All
+Well, marvelous, sir. Keep up the good work.
 
 [02:33:56] Art Bell:  
-Right, thank you very much for the call. Y'all listen to him. There's a, you know, he's an ex FBI guy, and I would like to see what he has to say. East of the Rockies, you're on the air. Hello.
+All right, thank you very much for the call. Y'all listen to him. There's a, you know, he's an ex FBI guy, and I would like to see what he has to say. East of the Rockies, you're on the air. Hello.
 
 [02:34:26] Caller 38 (Rusty):  
 Yeah, Mr. Bell.

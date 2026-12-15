@@ -286,10 +286,10 @@ Yes, I do. I teach a weekly class every Thursday at twelve twelve Lincoln Boulev
 Really?
 
 [00:33:15] Albert Taylor:  
-And and and you know what's interesting about this is that it has nothing to do with your age. I mean, my my six year old son experiences it, and my seventy four year old mother experiences it. And my and what's interesting about my seventy four year old mother, she's had this paralysis practically all her life too. But only about four years ago, I shared with her what was going on, and she used some of the techniques that I listed in my book. And the very first time she tried it, she had an an out of body experience, a wonderful one. All
+And and and you know what's interesting about this is that it has nothing to do with your age. I mean, my my six year old son experiences it, and my seventy four year old mother experiences it. And my and what's interesting about my seventy four year old mother, she's had this paralysis practically all her life too. But only about four years ago, I shared with her what was going on, and she used some of the techniques that I listed in my book. And the very first time she tried it, she had an an out of body experience, a wonderful one.
 
 [00:33:42] Art Bell:  
-Right, let's start with this. Are there any dangers?
+All right, let's start with this. Are there any dangers?
 
 [00:33:45] Albert Taylor:  
 Okay, that's a that's a great question that I get all the time, and they break it down to this: They say, " Can anything happen to me? Can while I'm out, can someone come over and take over my body?" And the answer to that is no.
@@ -1297,10 +1297,10 @@ Did you feel like a force pulling you, like gravity type of thing, reverse gravi
 You? Yeah.
 
 [02:10:58] Caller 2 (Peter):  
-I, you know, it's very hard to say. Now it's been a long time. I got the feeling that I could almost see something dark behind me, like it was a dark entity. It was tremendous force. I have, I have, I have definitely over the years. I've always fought it since a child. I always fought it, and I always knew that I could feel that floating sensation, and you jump almost back into the body. I could tell the difference between floating and being somehow pulled-a force, an arm, a hand, claws, all right, all right, thing with black wings. I don't know. All
+I, you know, it's very hard to say. Now it's been a long time. I got the feeling that I could almost see something dark behind me, like it was a dark entity. It was tremendous force. I have, I have, I have definitely over the years. I've always fought it since a child. I always fought it, and I always knew that I could feel that floating sensation, and you jump almost back into the body. I could tell the difference between floating and being somehow pulled-a force, an arm, a hand, claws, all right, all right, thing with black wings. I don't know.
 
 [02:11:33] Art Bell:  
-Right, good enough. All right. So, in other words, whatever it was, he can't define it, obviously. Right, right. But he was being pulled by something, some force. It was not just sort of a drifting out of body type deal. Something was trying to yank him out. Now, what about that?
+All right, good enough. All right. So, in other words, whatever it was, he can't define it, obviously. Right, right. But he was being pulled by something, some force. It was not just sort of a drifting out of body type deal. Something was trying to yank him out. Now, what about that?
 
 [02:11:48] Albert Taylor:  
 Well, listening to him, you know, and see, I hear a lot of people describe their their experiences, and a lot of times they will say something like, like, like the caller just said, a dark force. And see, see, I'm a researcher, and I'm a middle of the road person. And from what I heard from him, there's really no indication that it's a negative thing. He may have perceived it that way.

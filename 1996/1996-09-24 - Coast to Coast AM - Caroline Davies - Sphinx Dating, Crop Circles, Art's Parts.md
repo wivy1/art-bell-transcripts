@@ -2094,10 +2094,10 @@ Outstanding. Look forward to it. You know where
 That is. And KABC shortly. So yes, seven sixty from San Diego, and then of course KABC will carry it soon.
 
 [02:00:33] Caller 27 (Kathy):  
-Wonderful. We've missed it very much. When she talked about the the paralysis in the King's Chamber, I was wondering if she had any kind of mystical vision. If she saw anything. If she experienced, if experienced anything other than just that state of being. All
+Wonderful. We've missed it very much. When she talked about the the paralysis in the King's Chamber, I was wondering if she had any kind of mystical vision. If she saw anything. If she experienced, if experienced anything other than just that state of being.
 
 [02:00:57] Art Bell:  
-Right, that that's a good fair question. Good fair question. Anything beyond apparent paralysis?
+All right, that that's a good fair question. Good fair question. Anything beyond apparent paralysis?
 
 [02:01:03] Caroline Davies:  
 No, other than the eye. And what's been interesting about that eye is that that eye has followed me through through my next body of work, which I thought was was really really fascinating. I I like to delve into a country's psyche as as much as I possibly can. I was born in Britain, although I I haven't lived there for any length of time. But when I returned to Britain to start working, I've had some really extraordinary experiences with Stonehenge. And the first time, and you know, I've been given access to be able to shoot in Stonehenge.
