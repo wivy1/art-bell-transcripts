@@ -4342,6 +4342,3 @@ Good night, America, from Kansas City, KCMO, and Art Bell.
 
 [03:20:48] Art Bell:  
 All right. Good night, America, from the High Desert. See you Sunday on Dreamland, Monday night, Tuesday morning. Back with the regular show. Good night.
-
-[03:20:59] Unknown Speaker 9:  
-I'm gonna make you mine.
