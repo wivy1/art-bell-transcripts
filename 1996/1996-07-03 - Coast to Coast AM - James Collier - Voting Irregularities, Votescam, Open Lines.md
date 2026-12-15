@@ -2162,16 +2162,7 @@ And I just wanted to know your take about that. I heard you mention them earlier
 Owns AIS.
 
 [01:49:12] Art Bell:  
-You mean he owns
-
-[01:49:13] Unknown Speaker 3:  
-The
-
-[01:49:13] Caller 19:  
-Omaha
-
-[01:49:13] James Collier:  
-World-Herald?
+You mean he owns the Omaha World-Herald?
 
 [01:49:14] Art Bell:  
 You mean you mean he owns? All right, he owns the actual voting machines. Is that what you're saying?
@@ -3664,7 +3655,7 @@ In his own way. I just thought I'd call to see if you recall that event. And
 [03:02:36] Art Bell:  
 Well, I'm glad you remembered it to
 
-[03:02:37] Unknown Speaker 4:  
+[03:02:37] Unknown Speaker 3:  
 Tell
 
 [03:02:38] Caller 41:  
@@ -4138,7 +4129,7 @@ The little kitty electric chair.
 [03:16:06] Caller 47:  
 No.
 
-[03:16:08] Unknown Speaker 5:  
+[03:16:08] Unknown Speaker 4:  
 No,
 
 [03:16:09] Art Bell:  
