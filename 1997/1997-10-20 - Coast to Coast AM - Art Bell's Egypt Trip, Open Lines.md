@@ -96,13 +96,13 @@ The mystery of nothing. But to give the people that we hope that something can b
 Could be true.
 
 [00:43:28] Zahi Hawass:  
-The people needs hope. But in my opinion, for someone who has studied every piece of sand in this area, I know there is nothing in this except a desert. This is what we do. There is no one single artifact or a piece of sand has been found in the plateau to prove the existence of nothing.
+The people needs hope. But in my opinion, for someone who has studied every piece of sand in this area, I know there is nothing in this except a desert. This is what we do. There is no one single artifact or a piece of sand has been found in the plateau to prove the existence of Atlantis.
 
 [00:43:46] Art Bell (recording):  
-That's true.
+Nothing. That's true. Of Atlantis.
 
 [00:43:47] Zahi Hawass:  
-Of Atlantis, all that is covered that you will see up from this moment to the end of your trip is something that's really covered every day. Yeah.
+All that is covered that you will see up from this moment to the end of your trip is something that's really covered every day. Yeah.
 
 [00:43:57] Art Bell:  
 All right. Well, there you were. That was Zahi at the side of the Sphinx, suggesting there had been nothing found, and certainly nothing found to prove the existence of Atlantis. And he made reference to Bauval and Hancock. So I've got many, many more like that, but I will not play them for you now. I just wanted to give you a kind of a taste of what the sound was like, and of course I have a videotape and I have video to go with all of this, and it makes a lot more sense when you're able to see the video. And this is the one time I wish this was TV and not radio. I've got a lot of very good and interesting video.
