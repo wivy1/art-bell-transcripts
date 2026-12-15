@@ -1564,19 +1564,19 @@ Well, I had heard yeah, I had heard 50 billion.
 Now in the paper, seventy.
 
 [02:16:58] Art Bell:  
-Oh, seventy. Well, they've upped the figure a little bit. CNN is running a survey that says forty-seven percent of the American people plan to go to the money, the bank, and draw out money for Y2K.
+Oh, seventy. Well, they've upped the figure a little bit. CNN is running a survey that says 47% of the American people plan to go to the money, the bank, and draw out money for Y2K.
 
 [02:17:11] Caller 19 (Michael):  
 Yeah, I believe it.
 
 [02:17:13] Art Bell:  
-Now, if forty-seven percent of the people do that, there is not enough money.
+Now, if 47% of the people do that, there is not enough money.
 
 [02:17:20] Caller 19 (Michael):  
 Oh, I know. If everybody goes to withdraw, it could be a big problem.
 
 [02:17:23] Art Bell:  
-No, just that percentage, not everybody. Forty-seven percent of people with money in the bank.
+No, just that percentage, not everybody. 47% of people with money in the bank.
 
 [02:17:28] Caller 19 (Michael):  
 Oh well, they don't have enough for that either, right?

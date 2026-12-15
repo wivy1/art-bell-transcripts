@@ -7,7 +7,7 @@
 [00:00:05] Art Bell:  
 From the high desert in the great American Southwest, I bid you all good evening or good morning, as the case may be, wherever you are, from the Tahitian and Hawaiian Islands in the West, Eastward to the Caribbean and the U.S. Virgin Islands, Tally ho in St. Thomas, down to South America, up to the North Pole, worldwide on the internet. Thank you, `Broadcast.com`. This is Coast to Coast AM, whatever that is, and on any given night it might be something different. Tonight we are going to talk a little bit about Y2K with Stuart H. Rodman and how it relates, you know, what might happen with the power grid. There's a lot of interesting discussion going on about the power grid. There are some assurances, somewhat shallow, hollow assurances about the power grid that are being issued by... I'm not exactly sure who, but we'll see what Mr. Rodman thinks about the power grid. Now I depend on the power, as you know, to broadcast. Actually, a whole lot more than that. I depend on so much to broadcast. Satellites, telecommunications, power, radio stations, having all of that too. Y2K is going to be interesting for broadcasters and me, in particular.
 
-Otherwise, the lead item tonight. Last night, it was a basketball player, Jordan, retiring. Is it lead story tonight? It's McGwire's 70th home run ball that sold for three million dollars at auction. Three million dollars for a baseball? Yes, McGwire's 70th home run ball. I guess, but a baseball, nevertheless. Like any other baseball, I suppose it's signed by him. I think. Now, you know, I wonder who this who the money goes to? And this is five to six times the record of any other sports artifact ever selling for. 23 times the world record for any baseball ever sold. Three million dollars for one baseball. Okay. Guy will probably put it up on the mantel, and some maid will come in and wipe it off. You know.
+Otherwise, the lead item tonight. Last night, it was a basketball player, Jordan, retiring. Is it lead story tonight? It's McGwire's 70th home run ball that sold for $3 million at auction. $3 million for a baseball? Yes, McGwire's 70th home run ball. I guess, but a baseball, nevertheless. Like any other baseball, I suppose it's signed by him. I think. Now, you know, I wonder who this who the money goes to? And this is five to six times the record of any other sports artifact ever selling for. 23 times the world record for any baseball ever sold. $3 million for one baseball. Okay. Guy will probably put it up on the mantel, and some maid will come in and wipe it off. You know.
 
 Somebody sent me this earlier. Actually, it's from Cooter in Montgomery, Alabama, entitled " Wisdom Teeth," and it has to do with money. One day, a man walks into a dentist's office and asks how much it will cost to extract wisdom teeth. Says the dentist, $80. By the way, that's a very good bargain. But the man says that's a ridiculous amount. Isn't there a cheaper way? Well, the dentist says if you don't use anesthetic, I can knock it down to $60. Man says, well, that's still too expensive for me. So the dentist says, okay. If I look, if I save on anesthesia and simply rip the teeth out with a pair of pliers, well, we can get it down to ten, but maybe twenty bucks. The man moans and says, no, still too much. Dentist says, scratching his head well if I let one of my students do it for the experience, I suppose I could charge you just $10. Marvelous, the man says. Book my wife for next Tuesday.
 
@@ -899,7 +899,7 @@ Correct, correct. That's a very good point, and she was quite right to bring tha
 Well, I'm they don't think of it that way, I'm sure, but
 
 [00:52:10] Stuart H. Rodman:  
-Right. We I would hate to have a bill for a hundred thousand dollars instead of a hundred dollars.
+Right. We I would hate to have a bill for $100,000 instead of $100.
 
 [00:52:15] Art Bell:  
 Oh, me too.
@@ -2105,7 +2105,7 @@ And so here is another source. If we have extensive rains, we might not be able 
 Wow.
 
 [01:58:40] Caller 10:  
-Now, as far as distribution, let me explain. Since 1974, all of the line load balancing has been done by computers. To actually do that by hand anymore would mean that we would have to have a person who, and a lot of these people who even know how to do that, no longer work for the utilities. So we're looking at a serious problem, and I am amazed that people don't address it. Also, I'd encourage some other upper management people to perhaps tell you what we're actually facing as far as our risk management liability insurance rates, we're paying as much as one hundred and seventy-seven thousand dollars a month now for our insurance.
+Now, as far as distribution, let me explain. Since 1974, all of the line load balancing has been done by computers. To actually do that by hand anymore would mean that we would have to have a person who, and a lot of these people who even know how to do that, no longer work for the utilities. So we're looking at a serious problem, and I am amazed that people don't address it. Also, I'd encourage some other upper management people to perhaps tell you what we're actually facing as far as our risk management liability insurance rates, we're paying as much as $177,000 a month now for our insurance.
 
 [01:59:29] Art Bell:  
 Wow!
@@ -2138,7 +2138,7 @@ Right.
 Do you disagree that these particular systems are problematic?
 
 [02:00:12] Caller 10:  
-They are. You know, we have somewhere between thirty and fifty billion PLCs in the world. One tenth of those are date related. Of that number, somewhere between three and five percent of those we know will fail. But you also have to understand that power companies communicate via the transmission lines from site to site, station to station.
+They are. You know, we have somewhere between thirty and fifty billion PLCs in the world. One tenth of those are date related. Of that number, somewhere between 3% and 5% of those we know will fail. But you also have to understand that power companies communicate via the transmission lines from site to site, station to station.
 
 [02:00:34] Art Bell:  
 So you're telling me that when the power, if the power were to go down, as in a massive area failure, the companies could no longer communicate.
