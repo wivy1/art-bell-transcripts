@@ -2332,19 +2332,7 @@ Well, it wouldn't be denied because nobody says you have to have them, and and e
 Then, on what basis do you deny same-sex marriages?
 
 [02:57:57] Caller 34 (Sandy):  
-Because they aren't
-
-[02:57:58] Art Bell:  
-Going
-
-[02:57:58] Caller 34 (Sandy):  
-To have any
-
-[02:57:58] Art Bell:  
-At
-
-[02:57:58] Caller 34 (Sandy):  
-All.
+Because they aren't going to have any at all.
 
 [02:57:59] Art Bell:  
 Well, either is the couple that I described.
