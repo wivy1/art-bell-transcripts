@@ -806,7 +806,7 @@ Good to have you back.
 Thank you very much.
 
 [00:42:58] Art Bell:  
-Neil, do you think that in the undeveloped ninety percent of our brain, there rests ESP, the ability, obviously ESP is real, to perhaps move objects with our brain, to control the weather, and I know we're going to talk about that tonight, and other things. But all of these strange, hard to control, but nevertheless absolutely true things that we can do with our brains, is that lying in the vast untapped area?
+Neil, do you think that in the undeveloped 90% of our brain, there rests ESP, the ability, obviously ESP is real, to perhaps move objects with our brain, to control the weather, and I know we're going to talk about that tonight, and other things. But all of these strange, hard to control, but nevertheless absolutely true things that we can do with our brains, is that lying in the vast untapped area?
 
 [00:43:29] Neil Slade:  
 Yes, it's a definite reality, and specifically, it's in a specific area of the brain, which is the frontal lobes. If you grab your forehead with your hand right above your eyes, everything that's underneath your fingertips is your frontal lobes. Frontal lobes, the first front third of your brain, and that's evolutionarily the most advanced part of the human brain.
@@ -863,7 +863,7 @@ So I have my notes here, and I will get right to them. The human brain is in lay
 I would rather think of my brain, if you don't mind, as an apple than a baseball.
 
 [00:47:41] Neil Slade:  
-Now, I would like to use that too. Actually, you can use that analogy for kids because we want to teach the kids today how the human brain works, so that when they grow up, they're using more than just one or two percent of their brain.
+Now, I would like to use that too. Actually, you can use that analogy for kids because we want to teach the kids today how the human brain works, so that when they grow up, they're using more than just 1 or 2% of their brain.
 
 [00:47:55] Art Bell:  
 Right.
@@ -875,7 +875,7 @@ So that's this apple is. I'm glad you said that because that is a better way. So
 Yes.
 
 [00:48:30] Neil Slade:  
-Okay. Now the reptile brain merely reacts with the rest of the universe. It doesn't think. It just reacts. It's a hundred percent competitive consciousness, and it only computes me, me, me types of behavior, just like snakes and lizards, it's
+Okay. Now the reptile brain merely reacts with the rest of the universe. It doesn't think. It just reacts. It's 100% competitive consciousness, and it only computes me, me, me types of behavior, just like snakes and lizards, it's
 
 [00:48:46] Art Bell:  
 Like a Howard Stern brain.
@@ -923,7 +923,7 @@ Typical talk radio. The next layer surrounding this inner core of the brain is c
 Is it cooperative behavior?
 
 [00:51:07] Neil Slade:  
-Fifty percent cooperative behavior because you know if you threaten a mammal, okay, a typical mammal or something that has no ability to reason or think ahead, which is what the frontal lobes do, then the mammal brain can either click backwards into reptile brain counterattack, self defense, or can click forward into cooperative behavior. But it's unpredictable. It's just depending upon the environment. The individual really doesn't have control over that in the in a mammal brain, so it's
+50% cooperative behavior because you know if you threaten a mammal, okay, a typical mammal or something that has no ability to reason or think ahead, which is what the frontal lobes do, then the mammal brain can either click backwards into reptile brain counterattack, self defense, or can click forward into cooperative behavior. But it's unpredictable. It's just depending upon the environment. The individual really doesn't have control over that in the in a mammal brain, so it's
 
 [00:51:47] Art Bell:  
 Well. If somebody's coming at us with a pickaxe, or putting a gun at us, or pulls a knife on us, reptile brain is going full strength.
@@ -941,7 +941,7 @@ We just like when you take the food away from the dog, or take a bone away from 
 If we're on a baseball team, and we are playing a team game, we're using our mammal brain, probably.
 
 [00:52:14] Neil Slade:  
-Well, we're using half our mammal brain, but we're using half our reptile brain to beat the other team. See, competitive sports requires you to be fifty percent in your reptile brain. Okay, but yes, but competitiveness is an important attribute for human beings in a play type of environment. Well, you know when we have a football game, we know we're not really going to kill the other team.
+Well, we're using half our mammal brain, but we're using half our reptile brain to beat the other team. See, competitive sports requires you to be 50% in your reptile brain. Okay, but yes, but competitiveness is an important attribute for human beings in a play type of environment. Well, you know when we have a football game, we know we're not really going to kill the other team.
 
 [00:52:44] Art Bell:  
 We wish for it sometimes. I've thought about it many times to break his leg.
@@ -1019,7 +1019,7 @@ I don't know. What do you?
 I'm not asking about Neil Slade because I, you know, you know a lot about this. I'm asking about the general population of the world.
 
 [00:57:47] Neil Slade:  
-I think we're teeter tottering. I think we could go either way, and this is really what the focus of the work that T.D.A. Lingo did at the dormant brain lab, and that was to explain to people how they can then teeter totter into the most advanced part of their brain. So we as a society learn to teach the little ones and our friends, and so instead of using just one percent of our brain, we can start to tap into the infinity circuits. And what he found was that, you know, I mean, for two thousand years we've had different religions, you know, and we've had all kinds of philosophies. And in the '60s, we had the Summer of Love, where everyone thought, "Oh, we're going to love everyone." But unfortunately, all these things fizzled out, and we have Pakistan and India doing the nuclear tests, and we hear.
+I think we're teeter tottering. I think we could go either way, and this is really what the focus of the work that T.D.A. Lingo did at the dormant brain lab, and that was to explain to people how they can then teeter totter into the most advanced part of their brain. So we as a society learn to teach the little ones and our friends, and so instead of using just 1% of our brain, we can start to tap into the infinity circuits. And what he found was that, you know, I mean, for two thousand years we've had different religions, you know, and we've had all kinds of philosophies. And in the '60s, we had the Summer of Love, where everyone thought, "Oh, we're going to love everyone." But unfortunately, all these things fizzled out, and we have Pakistan and India doing the nuclear tests, and we hear.
 
 [00:58:48] Art Bell:  
 Well, I'm not sure that the Summer of Love really was exactly that. It was kind of more like the Summer of Sex. And well, I mean that's true. If it had really been the Summer of Love, then it might have lived up to its billing. But the Summer of Love really meant let's get it on. Neil, Neil, hold on. We're actually bottom of the hour, and we'll be right back. Neil Slade is my guest, and we're talking about the human brain. And shortly, we're going to talk about what the human brain, when the frontal lobes are popped on correctly, can do. And one of the things that Neil Slade will prove to you it can do is control the weather. And talk about the weather a lot lately. Stay-
@@ -1028,7 +1028,7 @@ Well, I'm not sure that the Summer of Love really was exactly that. It was kind 
 For Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art,
 
 [01:00:38] Art Bell:  
-And we've got Neil Slade here tonight. Neil studied the human brain with one of the greatest for many, many years, and he's here talking about the human brain this morning. Stay tuned. I think you'll find it absolutely fascinating. Listen, new crop circle on the website. Man, they're having quite a season in Great Britain, Clanfield, Hampshire crop circle, recorded June 19th. Now we've got a photograph for you on the website. You're going to want to take a look at this. They're becoming more complex as time goes on. Ah, I bet if we could control some great portion of that 90 percent, we'd probably understand exactly what they mean. What do you think? Anyway, a brand new one. We're going to do a show on crop circles pretty soon. We're going to bring a reporter who's over there, going through each and every one every day now in Great Britain on the air, and we'll probably bring him on the air from Great Britain. He'll talk to you about crop circles. See if he understands any more than he did previously. Once again, Neil Slade. Oh wait, there are a couple of things that I do want to mention. One again is the Cranfield, Hampshire crop circle. The other is when Keith gets back online. He's kind of out of pocket right now. I have sent him a ghost photograph that is really intriguing. You know, it's either a fake or it's one of the more interesting ghost photographs I've ever seen. One of the two. I don't know. You never know, but it sure is intriguing. And so we'll get that up on the website, I'm sure, before the night is done. The other is anybody. I think Linda Moulton Howe is also out of pocket right now, not in Philadelphia. I need to get hold of Linda Moulton Howe. So Linda, if you're out there, call me, or somebody knows where Linda is, tell her to call me, please. Sometime during the day, later in the day, between I don't know, 11 and 3 Pacific time, or something. I need to get hold of Linda Moulton Howe. All right. Now back to Neil Slade. Neil, hi.
+And we've got Neil Slade here tonight. Neil studied the human brain with one of the greatest for many, many years, and he's here talking about the human brain this morning. Stay tuned. I think you'll find it absolutely fascinating. Listen, new crop circle on the website. Man, they're having quite a season in Great Britain, Clanfield, Hampshire crop circle, recorded June 19th. Now we've got a photograph for you on the website. You're going to want to take a look at this. They're becoming more complex as time goes on. Ah, I bet if we could control some great portion of that 90%, we'd probably understand exactly what they mean. What do you think? Anyway, a brand new one. We're going to do a show on crop circles pretty soon. We're going to bring a reporter who's over there, going through each and every one every day now in Great Britain on the air, and we'll probably bring him on the air from Great Britain. He'll talk to you about crop circles. See if he understands any more than he did previously. Once again, Neil Slade. Oh wait, there are a couple of things that I do want to mention. One again is the Cranfield, Hampshire crop circle. The other is when Keith gets back online. He's kind of out of pocket right now. I have sent him a ghost photograph that is really intriguing. You know, it's either a fake or it's one of the more interesting ghost photographs I've ever seen. One of the two. I don't know. You never know, but it sure is intriguing. And so we'll get that up on the website, I'm sure, before the night is done. The other is anybody. I think Linda Moulton Howe is also out of pocket right now, not in Philadelphia. I need to get hold of Linda Moulton Howe. So Linda, if you're out there, call me, or somebody knows where Linda is, tell her to call me, please. Sometime during the day, later in the day, between I don't know, 11 and 3 Pacific time, or something. I need to get hold of Linda Moulton Howe. All right. Now back to Neil Slade. Neil, hi.
 
 [01:02:50] Neil Slade:  
 Hi again.
@@ -1397,7 +1397,7 @@ Yeah.
 What percentage can you affect? Have you found?
 
 [01:35:45] Neil Slade:  
-I have. I haven't done it that much, but I feel that if you can increase twenty percent, you really you're doing very well.
+I have. I haven't done it that much, but I feel that if you can increase 20%, you really you're doing very well.
 
 [01:35:56] Art Bell:  
 Wouldn't the same principle apply to somebody working a craps table, craps table.
@@ -1673,10 +1673,10 @@ Okay. Now we know there's a tradition of rainmaking in the Native Americans and 
 I know.
 
 [01:55:20] Neil Slade:  
-There's actually. I even put a link on my- If you go to the cloud busting page on my site, I brought up. I did a link to an article about Indians in the Amazon, it was in either the Amazon or, I think it was in the Amazon, where they were having fires and absolutely no rain, and just two Indians, two medicine men went and they did a ceremony, and within 24 hours they had a colossal downpour of rain in the area where there had been absolutely no rain. So that's two people. Now what would happen if we had, let's say, one percent out of that 15 million that did this, or what if we had 50 percent of the people listening right now?
+There's actually. I even put a link on my- If you go to the cloud busting page on my site, I brought up. I did a link to an article about Indians in the Amazon, it was in either the Amazon or, I think it was in the Amazon, where they were having fires and absolutely no rain, and just two Indians, two medicine men went and they did a ceremony, and within 24 hours they had a colossal downpour of rain in the area where there had been absolutely no rain. So that's two people. Now what would happen if we had, let's say, 1% out of that 15 million that did this, or what if we had 50% of the people listening right now?
 
 [01:56:05] Art Bell:  
-Well, we can probably get something in the order of about 20 percent, but that's still a whole bunch of people.
+Well, we can probably get something in the order of about 20%, but that's still a whole bunch of people.
 
 [01:56:10] Neil Slade:  
 Yeah, that's a lot of people.
@@ -2387,7 +2387,7 @@ It's our nickel. And Neil, hold on for a moment. I've got to a couple of things 
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network. In the Kingdom of Nye. From outside the U.S., first dial your access number to the- then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:46:22] Art Bell:  
-It certainly is. Neil Slade is my guest, and this is irresistible. It's a fax that just came in. Coincidence, or could it be working? "Art, I captured the current weather conditions for Daytona Beach, Florida, which is one of the affected areas. Both at 12:30 a.m. and at 1:30 a.m. our time, there does seem to be some condensing of water occurring, as you can see. I also looked at the Doppler radar maps for the area, and at both times, a green dot, which was not, repeat, not in the 12:30 a.m. photo, has now appeared in the 1:30 a.m. photo in northeast Florida. Coincidence?" Steve in Portland. Weather report for Daytona Beach, Florida, updated at 3:30 a.m. Eastern Daylight Time, 7/8/98. Temperature, 74 degrees Fahrenheit. Wind, 3 miles per hour, south-southwest. Relative humidity, 95 percent. Current conditions, haze. Weather report for Daytona Beach, Florida, updated at 4:30 a.m. Eastern Daylight Time, 7/8/98. Temperature, 74. Winds, 4 miles per hour, now from the south. Relative humidity, now 96 percent. Current conditions, light fog. Oh my! Well, if this works, we'll try it again elsewhere. Okay, back now to Neil Slade, and thank you for holding Neil and the nice young lady who was on the air with us. You're back on the air again.
+It certainly is. Neil Slade is my guest, and this is irresistible. It's a fax that just came in. Coincidence, or could it be working? "Art, I captured the current weather conditions for Daytona Beach, Florida, which is one of the affected areas. Both at 12:30 a.m. and at 1:30 a.m. our time, there does seem to be some condensing of water occurring, as you can see. I also looked at the Doppler radar maps for the area, and at both times, a green dot, which was not, repeat, not in the 12:30 a.m. photo, has now appeared in the 1:30 a.m. photo in northeast Florida. Coincidence?" Steve in Portland. Weather report for Daytona Beach, Florida, updated at 3:30 a.m. Eastern Daylight Time, 7/8/98. Temperature, 74 degrees Fahrenheit. Wind, 3 miles per hour, south-southwest. Relative humidity, 95%. Current conditions, haze. Weather report for Daytona Beach, Florida, updated at 4:30 a.m. Eastern Daylight Time, 7/8/98. Temperature, 74. Winds, 4 miles per hour, now from the south. Relative humidity, now 96%. Current conditions, light fog. Oh my! Well, if this works, we'll try it again elsewhere. Okay, back now to Neil Slade, and thank you for holding Neil and the nice young lady who was on the air with us. You're back on the air again.
 
 [02:48:06] Caller 18:  
 Yes, I'm still here.
@@ -2492,7 +2492,7 @@ Who can imagine like a chess game,
 Yes,
 
 [02:53:42] Neil Slade:  
-All the possibilities, right? The one who can come into that reptilian sport with the most amount of intelligence is going to do an end run around all those people who are only using one percent of their frontal lobes.
+All the possibilities, right? The one who can come into that reptilian sport with the most amount of intelligence is going to do an end run around all those people who are only using 1% of their frontal lobes.
 
 [02:53:56] Art Bell:  
 All right, but let's not talk about the quarterback. I see where you're driving there, and you're absolutely right. Let's talk about the guy who is sitting up on the line, and his job is to crush and possibly break the bones of the guy on the other side. The minute the ball is snapped, what about that guy?

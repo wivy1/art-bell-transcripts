@@ -68,7 +68,7 @@ Yes, that's true. Now the interesting thing was that within 24 hours of that fam
 Yes.
 
 [00:11:35] Gary North:  
-And specifically said that because 75 percent of all of Social Security checks are electronically transferred to private accounts, he said that we are not really compliant. If you're talking about the banking system, because he said the banking system is not yet compliant, and we really are not compliant with the banking system.
+And specifically said that because 75% of all of Social Security checks are electronically transferred to private accounts, he said that we are not really compliant. If you're talking about the banking system, because he said the banking system is not yet compliant, and we really are not compliant with the banking system.
 
 [00:11:59] Art Bell:  
 Oh, I didn't know about
@@ -295,7 +295,7 @@ Yes, and I think it makes eminently good sense. Unfortunately, I mean, I really 
 Yes,
 
 [00:29:20] Gary North:  
-You're going to begin to see doubts. And I'll tell you where I think you're going to start seeing them. March 31st, the federal government has said that it will be compliant throughout the systems, no less than 80 percent compliance. With testing begun to verify the compliance that the fixes have not created more new problems, they've guaranteed that date. Now, business guaranteed the date of December 31st, 1998, and virtually every large company in the United States that said that has missed the date. And now we have had the same promise given with the federal government for March 31st. So I think in April, when it becomes obvious that the Defense Department didn't make the grade and isn't going to make the grade, doubts will begin to creep in even to the mass media and the reporters. And that's when I think you're going to see an increased awareness of not the whole public, but at least a sizable minority of the general public that is going to realize they couldn't meet the deadline.
+You're going to begin to see doubts. And I'll tell you where I think you're going to start seeing them. March 31st, the federal government has said that it will be compliant throughout the systems, no less than 80% compliance. With testing begun to verify the compliance that the fixes have not created more new problems, they've guaranteed that date. Now, business guaranteed the date of December 31st, 1998, and virtually every large company in the United States that said that has missed the date. And now we have had the same promise given with the federal government for March 31st. So I think in April, when it becomes obvious that the Defense Department didn't make the grade and isn't going to make the grade, doubts will begin to creep in even to the mass media and the reporters. And that's when I think you're going to see an increased awareness of not the whole public, but at least a sizable minority of the general public that is going to realize they couldn't meet the deadline.
 
 [00:30:30] Art Bell:  
 It's going to reach a critical mass, Gary. This year, it's going to at some point this year. I understand, and I've come to understand in my own mind from talking to a lot of people, not just you, that it's going to reach in the public's mind a critical mass, and when that occurs, whether or not Y2K fulfills its worst, the American public will precipitate the worst. They will start a bank run. Now, you and I talked privately about this area, and I'm going to tell you that I had a conversation with a vice president of a large bank that I will not identify for their sake and his sake. And he told me that they are scared to death of a bank run. That they know a bank run is coming, and he told me straight out they don't begin to have the cash to cover it. Now I'm saying these things. I know that you're a little hesitant to. I'm telling you what I was told by the vice president of a large bank. We've got about two. If as many people go to the bank as are being surveyed by CNN and some internet people survey people, if even a portion of those people go to the banks, it's going to shut it down, Gary. And so I know this is true now. And so I have this dilemma. I go to my friends and I say, listen, I know this is going to happen this year. I don't know when. I know there's going to be a critical mass moment, and when I'm talking to my friends, I say, " Listen to me. Get some cash, put aside. Do it. Don't just think about it. Do it. Go to the bank, take out small amounts, whatever. Put some cash aside. Get some food. Have some guns. Get a water supply." I'm telling this to my personal friends because I now firmly believe it, Gary. But you know, telling it to everybody, kind of like we're doing right now,
@@ -349,7 +349,7 @@ The smaller ones because it's an alternative coin. Now this is happening right n
 Okay, sure.
 
 [00:36:32] Gary North:  
-And you may run the show again, so you pick up a couple of million more. The- if each let's say this if 800,000 of them, ten percent.
+And you may run the show again, so you pick up a couple of million more. The- if each let's say this if 800,000 of them, 10%.
 
 [00:36:45] Art Bell:  
 Yes.
@@ -361,7 +361,7 @@ Ordered two coins, two one ounce coins.
 Yes.
 
 [00:36:52] Gary North:  
-Ten percent of your listeners, that would more than equal the entire purchase of all coins from the U.S. Mint in fiscal 1998.
+10% of your listeners, that would more than equal the entire purchase of all coins from the U.S. Mint in fiscal 1998.
 
 [00:37:05] Art Bell:  
 Wow.
@@ -424,13 +424,13 @@ Yes.
 Okay.
 
 [00:42:14] Gary North:  
-So that was what people bought, and up until about a year ago, that constituted somewhere in the range of 80 to 85 percent of all of the U.S. gold coins that were being manufactured by the mint. That is, it's for a traditional purpose: put them in the retirement fund and leave them as a store of value.
+So that was what people bought, and up until about a year ago, that constituted somewhere in the range of 80 to 85% of all of the U.S. gold coins that were being manufactured by the mint. That is, it's for a traditional purpose: put them in the retirement fund and leave them as a store of value.
 
 [00:42:36] Art Bell:  
 Sure.
 
 [00:42:37] Gary North:  
-Now, what began happening in the middle of last year was the purchase, as I had recommended to my subscribers, of the tenth ounce coins, and the reason is you get more transactions per ounce, ten times as many. Now you had to pay a slight premium to get that. It was more expensive to buy an ounce of tenth ounce coins than a one-ounce gold coin. You had to pay about ten percent more to buy the tenth ounce coins.
+Now, what began happening in the middle of last year was the purchase, as I had recommended to my subscribers, of the tenth ounce coins, and the reason is you get more transactions per ounce, ten times as many. Now you had to pay a slight premium to get that. It was more expensive to buy an ounce of tenth ounce coins than a one-ounce gold coin. You had to pay about 10% more to buy the tenth ounce coins.
 
 [00:43:15] Art Bell:  
 Gotcha.
@@ -463,7 +463,7 @@ That's right. That's right. That's exactly right. Now, talk to me about the bank
 That's very much a function of public perception. Let me-
 
 [00:45:14] Art Bell:  
-Let's use CNN. CNN ran a survey that will sort of bolster us here, so we can talk about this. Okay. CNN said that 47 percent of the American people surveyed, big survey, plan to go and withdraw extra money. They didn't say how much from the bank for Y2K. If that happens, what happens?
+Let's use CNN. CNN ran a survey that will sort of bolster us here, so we can talk about this. Okay. CNN said that 47% of the American people surveyed, big survey, plan to go and withdraw extra money. They didn't say how much from the bank for Y2K. If that happens, what happens?
 
 [00:45:41] Gary North:  
 The American Red Cross has released a Y2K related document telling people what they ought to do, and it's a traditional kind of thing, like they would give you if you were going to go through a hurricane. The trouble is, it's the same hurricane's going to hit everywhere on Earth on the same day. That's the problem. It's a big, big hurricane, and the Red Cross has said, as a number of organizations, responsible type, conservative organizations, has said, well, you better get a few days of cash. Well, let's talk about that, Art.
@@ -478,7 +478,7 @@ Let's talk a few days of cash.
 All right.
 
 [00:46:17] Gary North:  
-There are about 100 million households in the United States, which means you've got about 8 percent of them on any given night.
+There are about 100 million households in the United States, which means you've got about 8% of them on any given night.
 
 [00:46:25] Art Bell:  
 Okay.
@@ -580,7 +580,7 @@ As of right now. Actually, it's been probably the last three months. Aladdin lam
 Of course.
 
 [00:54:53] Gary North:  
-And you just don't go out and say, well, gee, I got this money, I got this piece of plastic, I want it. Well, you may want it, but you can't get it because it isn't there. It's been bought, and nobody's going to give up that item because he's bought it for Y2K. It's life and death. He's not going to sell it to you for plastic. And what we're going to see with the curtailment of the right to get all of the currency you want out of the bank is a shift of psychology among a minority of Americans. But it could be five percent, it could be eight, it could be ten percent, and they're going to say, okay, I'm buying the stuff I know I'm going to need, so I don't get into a similar situation with respect to food or with respect to wood stoves or whatever. I'm not going to get in this situation that I'm in right now because the bank has rationed my money back to me. That is what they don't want to happen.
+And you just don't go out and say, well, gee, I got this money, I got this piece of plastic, I want it. Well, you may want it, but you can't get it because it isn't there. It's been bought, and nobody's going to give up that item because he's bought it for Y2K. It's life and death. He's not going to sell it to you for plastic. And what we're going to see with the curtailment of the right to get all of the currency you want out of the bank is a shift of psychology among a minority of Americans. But it could be 5%, it could be 8, it could be 10%, and they're going to say, okay, I'm buying the stuff I know I'm going to need, so I don't get into a similar situation with respect to food or with respect to wood stoves or whatever. I'm not going to get in this situation that I'm in right now because the bank has rationed my money back to me. That is what they don't want to happen.
 
 [00:55:46] Art Bell:  
 If you were to have to guess when that process of rationing, that direct rationing might occur, when do you think it might start? Second half of the year.
@@ -792,7 +792,7 @@ Now they can come and say, " Well, we want you to save money in space." But if t
 All right, fine. Here's one. I'm an ex law enforcement officer that's driven a semi truck for the past six years. In the past, I've sat at a large food warehouse for over 30 hours waiting for a computer problem to be fixed. Art, I was with about 85 other truck drivers, and we would walk into the warehouse and look and count our respective loads, but we were not allowed to load it onto our trucks. The managers in the warehouses said the food did not exist until the computer said it did. My truck is controlled by a computer. I don't plan to work during the months of December and January of 2000. Please tell the people to begin tomorrow to buy a little extra food each time they go shopping. Good advice, I guess.
 
 [01:26:34] Gary North:  
-Yeah, that's that really is very good advice. Karen Anderson has the site that I like, just called `Y2KWomen.com`, and that's one of the strategies she deals, she recommends to the wives and the mothers, not to get frantic, but every time you go to the store, on the items that you know you're going to buy, you know you're going to need later, buy two, buy extras, put them aside, or if you can't afford it, then allocate say twenty percent of your money. Well, over a year's time, you build up an inventory.
+Yeah, that's that really is very good advice. Karen Anderson has the site that I like, just called `Y2KWomen.com`, and that's one of the strategies she deals, she recommends to the wives and the mothers, not to get frantic, but every time you go to the store, on the items that you know you're going to buy, you know you're going to need later, buy two, buy extras, put them aside, or if you can't afford it, then allocate say 20% of your money. Well, over a year's time, you build up an inventory.
 
 [01:27:11] Art Bell:  
 Sure.
@@ -828,13 +828,13 @@ Minimum?
 Minimum. Yes, sir.
 
 [01:30:24] Gary North:  
-Unemployment by the end of the year 2000 at 15 percent.
+Unemployment by the end of the year 2000 at 15%.
 
 [01:30:34] Art Bell:  
 Sheesh.
 
 [01:30:34] Gary North:  
-At least a five percent, and I believe closer to 10 percent drop in total GNP in this country and worldwide. International drop of GNP of 10 percentage point. I think you are going to see unemployment by in 2001. And again, we're talking best case. I think you are going to see unemployment in 2001 approaching the unemployment levels of the Great Depression. Unemployment, which would mean then 23, 25 percent unemployment.
+At least a 5%, and I believe closer to 10% drop in total GNP in this country and worldwide. International drop of GNP of 10 percentage point. I think you are going to see unemployment by in 2001. And again, we're talking best case. I think you are going to see unemployment in 2001 approaching the unemployment levels of the Great Depression. Unemployment, which would mean then 23, 25% unemployment.
 
 [01:31:10] Art Bell:  
 That's unthinkable.
@@ -1107,7 +1107,7 @@ And if money fails, if the means of payment should fail, we go back to barter in
 Well, while the third world nations or the third tier are the least prepared, isn't it true that if there is actually a collapse, they are the best prepared to weather it, and we are the least prepared to weather it in the sense that we are so dependent upon the very technology that could be going down the drain.
 
 [01:51:44] Gary North:  
-I think that is the case. There are intermediate countries. The ones that you can say are the most threatened. The most threatened country is Japan. They import hundred percent of their oil. They import most of their food. They live on exports. Their banks are the biggest in the world. They're the least liquid in the world. They've been going through nine years almost now of recession. Japan is the most vulnerable country from the point of view of strictly economics. Now I think there are other countries militarily: Taiwan, South Korea, Israel. These countries have military problems that they've got to deal with. But if you're talking pure economics, Japan is going to be the big loser in this thing. So I would say, yeah, that probably is the right assessment. That the bigger they are, the harder they fall. The more heavily dependent they are on the division of labor, the more at risk they are.
+I think that is the case. There are intermediate countries. The ones that you can say are the most threatened. The most threatened country is Japan. They import 100% of their oil. They import most of their food. They live on exports. Their banks are the biggest in the world. They're the least liquid in the world. They've been going through nine years almost now of recession. Japan is the most vulnerable country from the point of view of strictly economics. Now I think there are other countries militarily: Taiwan, South Korea, Israel. These countries have military problems that they've got to deal with. But if you're talking pure economics, Japan is going to be the big loser in this thing. So I would say, yeah, that probably is the right assessment. That the bigger they are, the harder they fall. The more heavily dependent they are on the division of labor, the more at risk they are.
 
 [01:52:44] Art Bell:  
 All right,
@@ -1146,7 +1146,7 @@ Sure. On my site, I have some kind of minimal things you can do in that report. 
 Food,
 
 [01:53:58] Gary North:  
-Which you can get unbelievably cheap if you really want to. You can get the hundred pound sack of beans for thirty bucks and a hundred pound sack of rice for thirty bucks. People in the United States, in terms of food supply of the basic necessities, not the packaged stuff, but I mean the basic necessities, I bet probably only about fifteen percent of our income goes directly to those necessities. So you don't buy the expensive packaged stuff, and you start going back to the basics, which are cheap, relatively cheap, and that is one of the very first things you do.
+Which you can get unbelievably cheap if you really want to. You can get the hundred pound sack of beans for thirty bucks and a hundred pound sack of rice for thirty bucks. People in the United States, in terms of food supply of the basic necessities, not the packaged stuff, but I mean the basic necessities, I bet probably only about 15% of our income goes directly to those necessities. So you don't buy the expensive packaged stuff, and you start going back to the basics, which are cheap, relatively cheap, and that is one of the very first things you do.
 
 [01:54:38] Art Bell:  
 Got to have water.
@@ -1194,7 +1194,7 @@ Did you say withdrawal freeze?
 Yes, sir.
 
 [01:57:41] Gary North:  
-Well, at some point, that will be done. It will have to be done. We've talked about it before, simply because there's not enough currency to meet the demand. The question really is, when that happens, what will be the response of depositors and the response of the stock market to that kind of a freeze? Because people will say, obviously, they'll say something like, " What would cause a demand of currency so strong that my bank would have to freeze my money? What would cause it? What am I really facing that would cause this?" And the moment that large numbers of people say that, oh come on, the moment that fifty percent of this audience says that the race is on, so that's there. There will be that freeze. I am rather surprised, though, that they would talk about it within hearing distance of a depositor.
+Well, at some point, that will be done. It will have to be done. We've talked about it before, simply because there's not enough currency to meet the demand. The question really is, when that happens, what will be the response of depositors and the response of the stock market to that kind of a freeze? Because people will say, obviously, they'll say something like, " What would cause a demand of currency so strong that my bank would have to freeze my money? What would cause it? What am I really facing that would cause this?" And the moment that large numbers of people say that, oh come on, the moment that 50% of this audience says that the race is on, so that's there. There will be that freeze. I am rather surprised, though, that they would talk about it within hearing distance of a depositor.
 
 [01:58:44] Caller 4 (Brenda):  
 Well, they didn't think that I was there.
@@ -1689,7 +1689,7 @@ Yes, yes. All right, hold on, sir, and we'll get your answer to you. The prison 
 Yeah, that that is one of the big ones that is not being discussed publicly. There was a meeting that was held last October in Dallas, where senior prison officials from around the country came in specifically to discuss Y2K and I have never seen any published document that came out of that meeting. That's not to say it didn't happen, but I've not been able to locate it. We are getting some reports of problems of systems that lock up and they can't unlock the doors, and we're also getting reports at the other end that say they the doors are unlocked. My belief is that they will attempt as best they can to keep order, but unlike most people who listen, I really have spent a lot of time inside maximum security prisons, or at least one, because of evangelism work that I've been involved in. And I can tell you that with all the systems they have, they are hard pressed to keep order in those places on a consistent basis. It's amazing that they do as well as they do. The breakdowns of law and order inside those prisons is always at the door. My feeling is they're going to have to get even more prison guards and become even more difficult to keep order under those circumstances because the guys in the prisons will know what's going on. They do see television. The rumor mill does work, and it will become more and more difficult inside those prisons to maintain order if they think that the system is going to lose track of their records, which could happen; that they won't get their paroles, which could happen. It's going to be more and more difficult to keep order inside those institutions.
 
 [02:30:20] Art Bell:  
-Gary, I've heard that I had one person who said that look, only about eight percent of the entire Y2K problem is going to manifest itself January 1st, 2000. The rest of it will be spread out between the latter half of this year and the first half of 2000. Is that correct? Do you think, or-
+Gary, I've heard that I had one person who said that look, only about 8% of the entire Y2K problem is going to manifest itself January 1st, 2000. The rest of it will be spread out between the latter half of this year and the first half of 2000. Is that correct? Do you think, or-
 
 [02:30:41] Gary North:  
 That certainly is a very distinct possibility, especially with respect to embedded chips, because we don't know how they will respond. So I don't think it's all going to be on that day. Some systems will shut down, but I think it will escalate as we get closer to it. And I think that it will not be over in 30 days. Even the disruptions and the breakdowns and bad data will not take place all at once. But enough of them will to create a great deal of panic.
