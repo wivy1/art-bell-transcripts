@@ -1533,7 +1533,7 @@ But exactly, whenever something so vivid, yeah.
 All right.
 
 [02:02:49] Katia Romanoff:  
-Well, there's some area of your life, all right.
+Well, there's some area of your life, all right. Some part of your personality you need to complete.
 
 [02:02:52] Caller 8 (Jessie):  
 Well, sure.
