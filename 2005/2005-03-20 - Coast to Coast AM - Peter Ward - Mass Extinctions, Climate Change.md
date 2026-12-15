@@ -432,10 +432,16 @@ Yes, go.
 Hello.
 
 [00:37:08] Art Bell:  
-There's no screener, buddy. You're on the air. I'm on the air. Yes. Yes.
+There's no screener, buddy. You're on the air.
+
+[00:37:10] Caller 8 (Joe):  
+I'm on the air.
+
+[00:37:11] Art Bell:  
+Yes.
 
 [00:37:12] Caller 8 (Joe):  
-Okay. Ah, how are you?
+Yes. Okay. Ah, how are you?
 
 [00:37:13] Art Bell:  
 Quite well. Thank you.
