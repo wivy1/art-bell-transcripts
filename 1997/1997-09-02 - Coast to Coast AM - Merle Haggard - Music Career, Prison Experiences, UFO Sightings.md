@@ -614,7 +614,7 @@ Yeah, it's a dimension. It's like two two time zones rubbing together and things
 Yep, and I'll tell you something. I think that the weirder things get in society and with the environment, the more of this that we're going to experience. Now I don't know why I feel that, but I do. Now maybe that means they're watching us, watching over us, waiting for us to destroy ourselves. I have no idea.
 
 [01:07:42] Merle Haggard:  
-Well, the increase of earthquakes alone, seismographic activity, is is is a reversal from all scientific ideas of the cooling of the Earth and of us being, you know, shut out of the sun some millions of years ago. And that's an opposite that shouldn't be. We should be having fewer earthquakes, but we've had more earthquakes to a degree eighteen in 1946. Now they're having something over 150. Yeah, a year.
+Well, the increase of earthquakes alone, seismographic activity, is a reversal from all scientific ideas of the cooling of the Earth and of us being, you know, shut out of the sun some millions of years ago. And that's an opposite that shouldn't be. We should be having fewer earthquakes, but we've had more earthquakes to a degree eighteen in 1946. Now they're having something over 150. Yeah, a year.
 
 [01:08:25] Art Bell:  
 That's right. No, the number of six plus earthquakes has gone up very, very dramatically.
@@ -1946,7 +1946,7 @@ Thank you, Art.
 Take care. I'll look forward to that, Merle. I'd like that a lot. Wildcard line, you're on the air with Merle Haggard. Hi there,
 
 [02:54:35] Caller 11:  
-Merle. First, I got to thank you for the music you've been putting out over the years, and maybe Art, you and the listeners don't know that Merle is not only a major influence in and a major singer in country music, but is actually a founder of a whole genre of country music. And there's a whole like sort of Bakersfield scene now that that that emerges from his music. And your music has just moved me so much over the years. But I do have a bone to pick with you, and it's admittedly at this point kind of old and moldy bone. But back in the '60s, you were really negative on the people like me that were protesting the Vietnam War that that said that there needs to be change in this country. And I think that you're you know there's a lot of people in the counterculture in the left that really love country music. That we didn't hate America.
+Merle. First, I got to thank you for the music you've been putting out over the years, and maybe Art, you and the listeners don't know that Merle is not only a major influence in and a major singer in country music, but is actually a founder of a whole genre of country music. And there's a whole like sort of Bakersfield scene now that emerges from his music. And your music has just moved me so much over the years. But I do have a bone to pick with you, and it's admittedly at this point kind of old and moldy bone. But back in the '60s, you were really negative on the people like me that were protesting the Vietnam War that that said that there needs to be change in this country. And I think that you're you know there's a lot of people in the counterculture in the left that really love country music. That we didn't hate America.
 
 [02:55:32] Merle Haggard:  
 You may have misread me.

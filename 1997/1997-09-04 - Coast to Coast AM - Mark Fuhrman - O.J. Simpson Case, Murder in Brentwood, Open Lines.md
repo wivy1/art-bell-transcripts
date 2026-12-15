@@ -941,7 +941,7 @@ Is that a fact?
 It's copyrighted and it exists today.
 
 [01:51:57] Caller 3 (Jack):  
-Because I was wondering because everything you said sounded pretty straight to me, and I couldn't believe that that that you could just turn it around like that.
+Because I was wondering because everything you said sounded pretty straight to me, and I couldn't believe that you could just turn it around like that.
 
 [01:52:06] Mark Fuhrman:  
 Well, you know what's interesting is is do you see how effective the defense and the media's careful picking and choosing of half truth?

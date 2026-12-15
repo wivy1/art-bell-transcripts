@@ -998,7 +998,7 @@ It's a perfect we hang them up place. Ready to pull the plug, a dead brain scan,
 West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial one eight hundred six one eight two five five. That's 1-800-618-8255. Now again, here's Art.
 
 [02:07:37] Art Bell:  
-I hope it's the age of Aquarius. No marks on the doors. No rocks. No explanation. You know how I said it was so much fun to be scared. I may be revising that that that opinion any time now. Oh boy, back to Brad and company in a moment, and tell them Art Bell told you to call. Well, all right, right now. I'm sorry for the interruption, though it was a good way to hang you all up for a few minutes. Brad, we're back on the air, and ma'am, you're back on the air. And to recap, you had an NDE for sure.
+I hope it's the age of Aquarius. No marks on the doors. No rocks. No explanation. You know how I said it was so much fun to be scared. I may be revising that opinion any time now. Oh boy, back to Brad and company in a moment, and tell them Art Bell told you to call. Well, all right, right now. I'm sorry for the interruption, though it was a good way to hang you all up for a few minutes. Brad, we're back on the air, and ma'am, you're back on the air. And to recap, you had an NDE for sure.
 
 [02:08:15] Caller 4 (Jan):  
 Yeah, it was a cardiac arrest, and so of course, when you have a cardiac arrest, you just you're just like immediately dead.

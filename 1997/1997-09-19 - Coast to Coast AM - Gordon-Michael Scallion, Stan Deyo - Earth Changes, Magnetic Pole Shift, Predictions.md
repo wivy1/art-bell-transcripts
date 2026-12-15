@@ -938,7 +938,7 @@ But a lot of parts, a lot of components in a satellite or an airplane, there's l
 Right.
 
 [01:41:00] Gordon-Michael Scallion:  
-But you put a stress on them, like heat or magnetic disturbances, and or energy waves that that that at least the public is not aware of, and you subject them to those things, then you get these failures. That's what I think we've been seeing all week with these crashes,
+But you put a stress on them, like heat or magnetic disturbances, and or energy waves that at least the public is not aware of, and you subject them to those things, then you get these failures. That's what I think we've been seeing all week with these crashes,
 
 [01:41:16] Art Bell:  
 Military crashes, more military crashes than we've seen in years,
@@ -1298,7 +1298,7 @@ Wait. I went there before they really began. My source told me they were going t
 Yes.
 
 [02:34:41] Gordon-Michael Scallion:  
-Well, if you can imagine that that that after death, physical death, there's many levels, and that one of these levels, which the Etherians tell me is the fifth level of consciousness of the Earth, there's another society that that that operates differently than we do, and they're more of light beings, and so they create this sphere of light, which is able to move through the dimensions, and then and this little sphere, it's like a stylus, it moves in and it creates the patterns, and it does it in a matter, literally in a matter of a few seconds, and it's a time shift when it happens, and the messages are pointing to key alignments or times when things are going to happen. It also gives symbols that we might understand. So what they're trying to do is set up a symbolic rapport for us to see and note this. And the fields were chosen because it's grand. It focuses it on a very large scale. And that the my prediction is three or four years ago said that they would become more complex, go into spirals, going into Mandelbrot, going into pyramidal structures, and each stage would take us to the next level.
+Well, if you can imagine that after death, physical death, there's many levels, and that one of these levels, which the Etherians tell me is the fifth level of consciousness of the Earth, there's another society that operates differently than we do, and they're more of light beings, and so they create this sphere of light, which is able to move through the dimensions, and then and this little sphere, it's like a stylus, it moves in and it creates the patterns, and it does it in a matter, literally in a matter of a few seconds, and it's a time shift when it happens, and the messages are pointing to key alignments or times when things are going to happen. It also gives symbols that we might understand. So what they're trying to do is set up a symbolic rapport for us to see and note this. And the fields were chosen because it's grand. It focuses it on a very large scale. And that the my prediction is three or four years ago said that they would become more complex, go into spirals, going into Mandelbrot, going into pyramidal structures, and each stage would take us to the next level.
 
 [02:35:48] Art Bell:  
 Well, they have certainly done that. All right. He asked about safe zones, and I imagine a lot of people want to know about that. He mentioned Colorado.
