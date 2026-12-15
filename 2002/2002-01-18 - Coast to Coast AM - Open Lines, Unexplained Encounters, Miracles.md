@@ -1570,7 +1570,7 @@ Technique for human error rate prediction, and it was developed by Alan Swain at
 I've never heard the term THERP,
 
 [01:56:27] Caller 29 (Jerry):  
-And it says right here, its enduring contributions have been to analysis and design of human-machine interactions, and it's supposed to be useful in the robustness of a design, and so I typed in a `Google.com` just in the last couple months. I've been listening to your show more since September 11th, and feel kind of I guess the word convergence, just the topics you cover and the possibilities. Well, if you type Therp Beam in on `Google.com`, the fourth link you'll come information that a PhD could probably interpret? It's related to nuclear astrophysics. Now,
+And it says right here, its enduring contributions have been to analysis and design of human-machine interactions, and it's supposed to be useful in the robustness of a design, and so I typed in a `google.com` just in the last couple months. I've been listening to your show more since September 11th, and feel kind of I guess the word convergence, just the topics you cover and the possibilities. Well, if you type Therp Beam in on `google.com`, the fourth link you'll come information that a PhD could probably interpret? It's related to nuclear astrophysics. Now,
 
 [01:57:08] Art Bell:  
 All right. All I can do is offer you the opportunity to have some people call in or send me email on about the Therp beam, and I'll get it on.
