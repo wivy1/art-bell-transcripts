@@ -1595,10 +1595,10 @@ So create enough of a magnetic field and you create kind of an invisible sail. I
 That's the idea. Wow! Don't know if it'll work, but it's a great idea.
 
 [02:03:34] Art Bell:  
-Well, is NASA looking at this now? I mean, oh yeah, he
+Well, is NASA looking at this now? I mean,
 
 [02:03:37] Ramon E. Lopez:  
-Got funded. He got a he got a good deal of money to explore the feasibility of this. Dr. Robert Winglee at University of Washington in Seattle.
+Oh, yeah, he got funded. He got a he got a good deal of money to explore the feasibility of this. Dr. Robert Winglee at University of Washington in Seattle.
 
 [02:03:46] Art Bell:  
 Are there any active plans to put up a satellite that would utilize that technology?
