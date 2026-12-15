@@ -2416,7 +2416,19 @@ Grabbing him, like sucking him in. And you know, like they, it's like they takin
 Somewhere else, yeah.
 
 [03:45:28] Caller 26 (Jeff):  
-And then all of a sudden, I seen this really bright light. I was in a really bright area. And all of a sudden, I was going through this like curtain. And I was walking hand in hand with Jesus Christ. And Jesus Christ was in a really beautiful apricot-colored robe, really beautiful robe. And then when I were walking through this forest of little biney tree, you know, real, real, real beautiful. And all of a sudden, his hand starts slipping out of mine. He says, "Jeff, I do not have time to take you back with me now. I'm going to leave you on the earth. Make something of yourself. Come back, UK." And then I woke up after 33 days. Yeah, after 33.
+And then all of a sudden, I seen this really bright light. I was in a really bright area. And all of a sudden, I was going through this like curtain. And I was walking hand in hand with Jesus Christ. And Jesus Christ was in a really beautiful apricot-colored robe, really beautiful robe. And then when I were walking through this forest of little biney tree, you know, real, real, real beautiful. And all of a sudden, his hand starts slipping out of mine. He says, "Jeff, I do not have time to take you back with me now. I'm going to leave you on the earth. Make something of yourself."
+
+[03:46:09] Art Bell:  
+And back you came.
+
+[03:46:10] Caller 26 (Jeff):  
+And then I woke up.
+
+[03:46:12] Art Bell:  
+After 33 days.
+
+[03:46:14] Caller 26 (Jeff):  
+Yeah, after 33 days.
 
 [03:46:16] Art Bell:  
 All right. Well, that's interesting. That's the near death experience of a Christian. Now, I wonder what would happen if he'd been Buddhist. I wonder if it would have been Buddha. Or would a Buddhist be surprised, shocked, and dismayed to find it was Jesus? You ever wonder about that? I've wondered a lot about that. On my clinically dead line, you're on the air.
