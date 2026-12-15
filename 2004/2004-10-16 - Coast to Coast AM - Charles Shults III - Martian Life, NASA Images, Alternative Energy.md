@@ -284,10 +284,10 @@ To recognize and resist the misleading words of leaders who deceive us into doin
 I guess you're talking about the politicians. That's a pretty tall order.
 
 [00:41:58] Caller 8:  
-Well, no, it's about world leaders and it's
+Well, no, it's about world leaders and it's about peace for...
 
 [00:42:01] Art Bell:  
-About peace for
+Well, those are politicians.
 
 [00:42:03] Caller 8:  
 Peace worldwide tomorrow.
