@@ -2307,7 +2307,13 @@ Yeah, 2000.
 So. I'm so I'm sorry, caller. You'll have to find a way to hear the show. That's that's all I can say. All right, let's see if we can quickly do one before a masked man on Skype. Hello. Hello. Going once. Yes.
 
 [02:28:40] Caller 14:  
-Art. Yes. Yeah, I got a question. I'm wondering if he knows whether he is in the same dimension he left in. You know what I mean? Yes, I do. Go to another Earth with another universe.
+Art. Yes. Yeah, I got a question. I'm wondering if he knows whether he is in the same dimension he left in. You know what I mean?
+
+[02:28:48] Art Bell:  
+Yes, I do.
+
+[02:28:49] Caller 14:  
+Did he go to another Earth with another universe?
 
 [02:28:51] Art Bell:  
 It's a good question.
