@@ -551,7 +551,7 @@ Yeah, I am enjoying the freedom, and I'm making the best of it.
 John, John, hold on. We're at the top of the hour. Just hang in there. We'll be right back. This is CBC.
 
 [00:41:26] Unknown Speaker 1:  
-Purchase all five hours of tonight's interview with hacker Captain Crunch, all without commercial interruptions, dial one eight hundred nine one seven four two seven eight and ask for tape number nine seven zero two zero six C. The cost is thirty three dollars and fifty cents. That number is one eight hundred nine one seven four two seven eight. And now that's the best of Art Bell.
+Purchase all five hours of tonight's interview with hacker Captain Crunch, all without commercial interruptions, dial 1-800-917-4278 and ask for tape number nine seven zero two zero six C. The cost is thirty three dollars and fifty cents. That number is 1-800-917-4278. And now that's the best of Art Bell.
 
 [00:41:54] Art Bell:  
 All right, back now to the captain, Captain Crunch, who found out a way years ago, many years ago now, to defeat the telephone company's internal system, and he did things like locking up trunk systems, having meetings with his friends in these big party chat trunk basements. He was so far into the phone company it wasn't even funny. John, are you there?
@@ -3995,7 +3995,7 @@ Can do it, Captain.
 Stay right there.
 
 [02:40:02] Unknown Speaker 10:  
-To purchase all five hours of tonight's interview with Hacker Captain Crunch, all without commercial interruptions, dial one eight hundred nine one seven four two seven eight and ask for tape number nine seven zero two zero six cost is thirty three dollars and fifty cents. That number is one eight hundred nine one seven four two seven eight. And now back to the best of Art Bell.
+To purchase all five hours of tonight's interview with Hacker Captain Crunch, all without commercial interruptions, dial 1-800-917-4278 and ask for tape number nine seven zero two zero six cost is thirty three dollars and fifty cents. That number is 1-800-917-4278. And now back to the best of Art Bell.
 
 [02:40:42] Art Bell:  
 Now back to Captain Crunch. Captain, are you there? Yep. All right. I've got a fax here from. It says, " Good morning, Art. I work as a telephone operator doing the graveyard shift at the Grand. Well, a hotel in San Francisco. I'm not going to give the name. I can always tell," she says, " when a PBX hacker is calling in to access a hotel line. Most common way is they pose as a Pac Bell or AT and T employee, and they say they're having a problem calling his or her office, and will call our hotel and ask to be connected to an operator with a telephone company. Oh, I see what they're doing now. I see what they're doing. So is that is that a new a new way to hack to get free calls? Apparently so. Oh,

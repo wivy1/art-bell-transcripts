@@ -2973,4 +2973,4 @@ Good night, Dannion.
 Good morning, Art.
 
 [03:53:05] Art Bell:  
-Take care. That's it, folks. To get a copy of this program, it's five hours. Call one eight hundred nine one seven four two seven eight. That's one eight hundred nine one seven four two seven eight, Whitley Strieber Dreamland Sunday. Good night.
+Take care. That's it, folks. To get a copy of this program, it's five hours. Call 1-800-917-4278. That's 1-800-917-4278, Whitley Strieber Dreamland Sunday. Good night.

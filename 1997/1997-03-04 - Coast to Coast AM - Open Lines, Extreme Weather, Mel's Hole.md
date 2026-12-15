@@ -4519,7 +4519,7 @@ They are.
 Okay. Well, I guess that's all I had.
 
 [03:03:23] Art Bell:  
-All right. You call. I'll give you the number and ask for the Zecharia Sitchin programs. Okay. Take care. If you want to get a copy of a program we have done the past, the number is one eight hundred nine one seven four two seven eight. And to get a special Discount price. Say, hail one world order when you call. Kidding. The number is one eight hundred nine one seven four two seven eight. East of the Rockies, you're on the air. Hello.
+All right. You call. I'll give you the number and ask for the Zecharia Sitchin programs. Okay. Take care. If you want to get a copy of a program we have done the past, the number is 1-800-917-4278. And to get a special Discount price. Say, hail one world order when you call. Kidding. The number is 1-800-917-4278. East of the Rockies, you're on the air. Hello.
 
 [03:03:57] Caller 66:  
 Good morning, Art, from freezing North Dakota. Ah,

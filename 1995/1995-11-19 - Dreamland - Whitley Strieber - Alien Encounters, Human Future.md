@@ -615,7 +615,7 @@ Almost the almost the premise of 2001. Almost,
 But even less mythological than that. I think it's going to be incredibly personal. That this that this relationship between the individual and God is going to be like the most like the deepest, oldest, most perfect, most difficult, most beautiful, most sentimental, most objective marriage that could ever exist. All right.
 
 [00:56:42] Art Bell:  
-On that note, relax. You've got several minutes. Whitley Strieber is my guest. I'm well aware you're going to want a copy of this interview. If you do, you can get it by calling one eight hundred nine one seven four two seven eight. I'm going to repeat that number, and I will not repeat it again. So perhaps at the end of the show, take it down. I know you want a copy. It's one eight hundred nine one seven four two seven eight. This is CBC. Whitley Strieber, and there's a million people waiting, of course, to talk to you. Somebody, Dave from Redwood City, just said, " Simply bingo. God was lonely, thus man was created." Yeah, I
+On that note, relax. You've got several minutes. Whitley Strieber is my guest. I'm well aware you're going to want a copy of this interview. If you do, you can get it by calling 1-800-917-4278. I'm going to repeat that number, and I will not repeat it again. So perhaps at the end of the show, take it down. I know you want a copy. It's 1-800-917-4278. This is CBC. Whitley Strieber, and there's a million people waiting, of course, to talk to you. Somebody, Dave from Redwood City, just said, " Simply bingo. God was lonely, thus man was created." Yeah, I
 
 [00:57:32] Whitley Strieber:  
 Think that's something like
@@ -818,7 +818,7 @@ Right.
 And two is keeping the questions open about what was happening to me and what this was. I learned to seek out the questions I couldn't stand not to answer and to live with them. And those two things are what helped me to expand my mind, and I think my mind is expanding because of this.
 
 [01:13:33] Art Bell:  
-Interesting chronology. All right, stand by, Whitley. We're at the bottom of the hour again. My guest is Whitley Strieber. Boy, what an interview! If you want a copy of this, it's one eight hundred nine one seven four two seven eight. We'll be right back.
+Interesting chronology. All right, stand by, Whitley. We're at the bottom of the hour again. My guest is Whitley Strieber. Boy, what an interview! If you want a copy of this, it's 1-800-917-4278. We'll be right back.
 
 [01:14:12] Ross Mitchell:  
 From the Kingdom of Nye, you're hearing [unclear: new member].

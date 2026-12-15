@@ -1436,7 +1436,7 @@ I
 Mean, it's a frightening thing for the gentle Christ to say that, and it's the truth. There are things that happen. We deplore them. I deplore the the whole Shoah, the the Holocaust. I deplore there's a little boy, Dayton Bennett, who was just beaten and starved by his mother progressively until finally she went to the hospital with a dead body. Now she's up and she's being hauled in, accused allegedly of murder, and it does seem to be that. Why did God allow that? And you know what a priest like me has to do in a case like that? What I say to Christ, please unite Dayton's, and I did. Dayton's sufferings with your sufferings to save souls.
 
 [02:08:19] Art Bell:  
-All right, Father, hold it right there. I want to remind everybody out there to get a copy of this program. You can call one eight hundred nine one seven four two seven eight. That's one eight hundred nine one seven four two seven eight. It will be a five hour program. I'm Art Bell. This is CBC. The
+All right, Father, hold it right there. I want to remind everybody out there to get a copy of this program. You can call 1-800-917-4278. That's 1-800-917-4278. It will be a five hour program. I'm Art Bell. This is CBC. The
 
 [02:08:44] Unknown Speaker 7:  
 Devil went down to Georgia. He was looking for a soul to steal. He was in a bind because he was way behind. He was willing to make a deal. When he came across this young man, sawing on a fiddle and playing it hot, and the devil jumped up on a hickory stump and said, " Boy, let me tell you what. I guess you didn't know it, but I'm a fiddle player too, and if you'd care to take a dare, I'll make a bet with you. Now you play pretty good fiddle, boy, but give the devil his due. I bet a fiddle of gold against your soul, ' cause I think I'm better than you. The boy says, " My name's Johnny, and it might be a sin, but I'll take your bet. You're gonna regret, ' cause I'm the best as ever been." Art
@@ -1775,7 +1775,7 @@ It
 Does. It answers many questions that people are still scratching their heads over in the evolution of man and the evolution of of animals and the evolution of the world from the beginning.
 
 [02:28:09] Art Bell:  
-All right, that'll have to do it, caller. Thank you very much, Father. Hold on, we'll be right back from the high desert. You're listening to the CBC Radio Network. I'm Art Bell. And once again, to get a copy of this program, you call one eight hundred nine one seven four two seven eight.
+All right, that'll have to do it, caller. Thank you very much, Father. Hold on, we'll be right back from the high desert. You're listening to the CBC Radio Network. I'm Art Bell. And once again, to get a copy of this program, you call 1-800-917-4278.
 
 [02:28:37] Malachi Martin:  
 Yes.
@@ -2699,7 +2699,7 @@ All right. Well, I feel a little bit better. I have people calling me up all the
 Okay then. I'll expose them to me. I'll chat with them.
 
 [03:06:44] Art Bell:  
-All right, Father, stay right there. We'll be right back to you from the high desert. I'm Art Bell, and you're listening to Coast to Coast AM. Again, to get a copy of this program, one eight hundred nine one seven four two seven eight.
+All right, Father, stay right there. We'll be right back to you from the high desert. I'm Art Bell, and you're listening to Coast to Coast AM. Again, to get a copy of this program, 1-800-917-4278.
 
 [03:07:51] Ross Mitchell:  
 West of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
@@ -3239,4 +3239,4 @@ You know you'll be back, so it's not goodbye, but till next time.
 Exactly, God bless.
 
 [03:27:07] Art Bell:  
-Father, thank you. That's Father Malachi Martin. Well, I hope we asked the questions or got to the topics that you wanted us to get to. Naturally, we cannot get to them all. That's why there'll be another program. I want to thank you all. It has been, it has been an intriguing week, or is it two weeks now? And to all all of you who helped out and stayed with me through all of this, I say thank you. To those of you who would like to order a copy of this five-hour program. Please call one eight hundred nine one seven four two seven eight. That's one eight hundred nine one seven four two seven eight from the High Desert. Good night.
+Father, thank you. That's Father Malachi Martin. Well, I hope we asked the questions or got to the topics that you wanted us to get to. Naturally, we cannot get to them all. That's why there'll be another program. I want to thank you all. It has been, it has been an intriguing week, or is it two weeks now? And to all all of you who helped out and stayed with me through all of this, I say thank you. To those of you who would like to order a copy of this five-hour program. Please call 1-800-917-4278. That's 1-800-917-4278 from the High Desert. Good night.
