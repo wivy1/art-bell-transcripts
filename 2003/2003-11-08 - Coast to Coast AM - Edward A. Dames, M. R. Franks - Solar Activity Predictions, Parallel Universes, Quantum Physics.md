@@ -302,7 +302,7 @@ This is. It was supposedly the end of the solar cycle, and the sun is supposed t
 Yeah, you're darn right, it didn't. So this is utterly unprecedented, and I don't think anybody who's a listener and has listened to you for years could suggest that you just didn't flat out call what just happened. Ed, I appreciate your being here, my friend, and that website again.
 
 [00:41:45] Edward A. Dames:  
-`Remoteviewing2003.com`.
+`remoteviewing2003.com`.
 
 [00:41:47] Art Bell:  
 Take care, buddy. Talk to you soon.
