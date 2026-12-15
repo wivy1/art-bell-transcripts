@@ -2058,7 +2058,7 @@ All right, we're going to have to finish this after the bottom of the hour. Repe
 And I promise to take phone calls.
 
 [02:15:26] Art Bell:  
-All right, you heard it. You heard it. Phone calls coming up, and we'll finish up on this, and then I promise we'll get phones, everybody. Remember, if you want to get a copy of this program, you can call one eight hundred nine one seven four two seven eight. That's one eight hundred nine one seven four two seven eight. We'll be right back.
+All right, you heard it. You heard it. Phone calls coming up, and we'll finish up on this, and then I promise we'll get phones, everybody. Remember, if you want to get a copy of this program, you can call 1-800-917-4278. That's 1-800-917-4278. We'll be right back.
 
 [02:16:01] Art Bell:  
 Oh, to Richard C. Hoagland, science advisor to Walter Cronkite, Angstrom Science Award winner, advisor to NASA, and with us this morning. I've decided I'm not even going to ask Richard anything else. I'm going to go to the phones. All right. All right, Richard.

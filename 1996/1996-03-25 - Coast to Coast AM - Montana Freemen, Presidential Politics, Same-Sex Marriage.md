@@ -1639,7 +1639,7 @@ Okay. Do you want to know
 It? I sure would.
 
 [01:50:48] Art Bell:  
-One eight hundred nine one seven four two seven eight.
+1-800-917-4278.
 
 [01:50:54] Caller 20 (Scott):  
 Four two seven

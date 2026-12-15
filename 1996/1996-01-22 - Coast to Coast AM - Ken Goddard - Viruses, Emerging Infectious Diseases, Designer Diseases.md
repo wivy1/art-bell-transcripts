@@ -1526,4 +1526,4 @@ Depend on it, Ken. Thank you, my friend. Sleep tight.
 Thank you.
 
 [01:21:51] Art Bell:  
-All right, that's Ken Goddard. Whoa, what a guest! What a show! If you want copies of it, you can call one eight hundred nine one seven four two seven eight. I'll give that one more time. Beginning right now, it's a four-hour program. One eight hundred nine one seven four two seven eight. Back in a moment with an hour of open line talk radio.
+All right, that's Ken Goddard. Whoa, what a guest! What a show! If you want copies of it, you can call 1-800-917-4278. I'll give that one more time. Beginning right now, it's a four-hour program. 1-800-917-4278. Back in a moment with an hour of open line talk radio.
