@@ -3199,6 +3199,3 @@ Good night, America.
 
 [02:40:19] Art Bell:  
 So well trained this audience is. Thank you all very much from the now drier high desert. Good night, America.
-
-[02:40:31] Unknown Speaker 12:  
-Gonna make you mine.
