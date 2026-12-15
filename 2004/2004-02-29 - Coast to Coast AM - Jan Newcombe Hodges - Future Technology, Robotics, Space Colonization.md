@@ -2856,7 +2856,13 @@ Hi, Art. This is Dave in Reno.
 Hello, Dave.
 
 [02:36:27] Caller 18 (Dave):  
-Mr. Hodges, I'm very interested in your technology regarding the RSB. Okay. Are you concerned that a new standard will be brought out and that the packaging industry will take that on, and you'll be left holding the bag while you're
+Mr. Hodges, I'm very interested in your technology regarding the RSB.
+
+[02:36:31] Jan Newcombe Hodges:  
+Okay.
+
+[02:36:32] Caller 18 (Dave):  
+Are you concerned that a new standard will be brought out and that the packaging industry will take that on, and you'll be left holding the bag while you're
 
 [02:36:40] Jan Newcombe Hodges:  
 There? You go
