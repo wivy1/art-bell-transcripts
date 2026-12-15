@@ -783,7 +783,7 @@ With the Reaper's diagnostician, Dr. Janis Amatuzio, like the song says, 40,000 
 I do recall hearing about that, and I don't recall knowing what the answer to that was, or if they ever figured out what that was.
 
 [01:20:59] Art Bell:  
-Right, right, exactly right. That's the same position I was left in. It is like they told the story and went, " Oh my God, what was that?" And then there was never any follow up.
+Right, right, exactly right. That's the same position I was left in. It is like they told the story and went, "Oh my God, what was that?" And then there was never any follow up.
 
 [01:21:08] Janis Amatuzio:  
 And you know, at the in the forensic literature and at the meetings, I have never heard that case discussed. Really, never. Very interesting. You know, there's a lot we don't know.
@@ -927,7 +927,7 @@ Isn't that what they always say? Must have been the medication.
 And this guy said it wasn't a reaction. He said it was the most real thing that has ever happened to me. The doctor said you were dead. You were dead and gone. You were gone for fifteen minutes. Wow. This man said, " I know. I watched you." And the guy said, " Impossible. You were unconscious." And in a few minutes passed, and this patient said to me, " You're the first person I've ever told that whole story to, and I said I am so honored. And even then I said, what did this mean to you? Has this changed your life? Because I think that's what we're all really asking. And he said, I'm not afraid to die. It's the most magnificent thing that's ever happened to me. And he said, Doctor, I know that love is what counts, not things. And I've learned, I have found out that I'm supposed to learn something each day and apply it, because wisdom is knowledge applied. And my goal is to live as well as I can and to make the lives of others better.
 
 [01:36:42] Art Bell:  
-Well, that's almost universally what those who have had near death or death experiences say, they say, " I'm not afraid of death." A good friend of mine is Dannion Brinkley. I'm sure you've heard the name.
+Well, that's almost universally what those who have had near death or death experiences say, they say, "I'm not afraid of death." A good friend of mine is Dannion Brinkley. I'm sure you've heard the name.
 
 [01:36:54] Janis Amatuzio:  
 Yes,
@@ -966,7 +966,7 @@ Well, that's quite interesting. Most of my colleagues have accepted it pretty we
 Huh.
 
 [01:40:45] Janis Amatuzio:  
-And I said, " Well, we'll see, won't we, John?" And another
+And I said, "Well, we'll see, won't we, John?" And another
 
 [01:40:50] Art Bell:  
 John will see. Yes, he will.
@@ -1314,7 +1314,7 @@ Yes, sir.
 [02:13:49] Caller 9 (Roger):  
 Wonderful show, Art and Doctor. Thank you. Wonderful. Anyway, I have a story about 20 years ago. I grew up in a small town close by here, Nevada City, little old mining town. And I had two friends that were like best friends. We went through grade school and high school together. And one name was Dan. One name was Wendell. And basically we'd been partying at the California State Fair, and then we went home. I had my girlfriend. I had to take my girlfriend to her house, and she promptly snuck out of the house, and we went to my house. Well, at 1:29 in the morning, I remember because I looked at the clock. I snapped awake out of a deep sleep because somebody was in my room, and when I kind of in and out of grogginess, I knew that was Wendell, and he was with somebody, and Wendell was saying to whoever he was with that he didn't want to wake me up, didn't want to disturb me, and whatever he was with said no, he won't mind. He wants you, and Wendell came up to me and said goodbye. And I got a really good feeling from the person or being or whatever it was that he was with. Well, and my girlfriend also woke up, so and she remembered something about Wendell being in the room, and went back to sleep. Had to get up early to sneak my girlfriend back to her house. Drove back home, went back to sleep.
 
-At about 10 o'clock, my mom came in, woke me up crying, and said that Wendell and Dan had gotten a car accident, and Wendell was killed at the morning. Wow. And then, the accident happened in front of my girlfriend's house, and by the time I brought her back, they'd already removed the wreckage. Dan, who was the driver, had popped out of the windshield and landed in a pile of hay. And when I asked him, " Does he remember what happened?" he said that somebody grabbed a hold of him, carried him out of the windshield, and set him on the hay. That's God's honest truth story.
+At about 10 o'clock, my mom came in, woke me up crying, and said that Wendell and Dan had gotten a car accident, and Wendell was killed at the morning. Wow. And then, the accident happened in front of my girlfriend's house, and by the time I brought her back, they'd already removed the wreckage. Dan, who was the driver, had popped out of the windshield and landed in a pile of hay. And when I asked him, "Does he remember what happened?" he said that somebody grabbed a hold of him, carried him out of the windshield, and set him on the hay. That's God's honest truth story.
 
 [02:16:15] Art Bell:  
 Wow. Oh no, I believe it.
