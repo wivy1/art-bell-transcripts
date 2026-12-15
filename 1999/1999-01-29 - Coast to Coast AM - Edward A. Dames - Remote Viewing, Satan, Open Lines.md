@@ -1724,10 +1724,10 @@ A debate? We're running out of time. We're coming down. We sure are.
 We sure are. If you don't get to it, so I'm asking you again, what is it they say that calls for?
 
 [03:49:54] Caller 8:  
-Can I ask you one question, Art? Remember when Richard Hoagland went against Ken Collier about the did we land on the
+Can I ask you one question, Art? Remember when Richard Hoagland went against Ken Collier about the did we land on the moon?
 
 [03:50:02] Art Bell:  
-Moon? Yes. Yes. Yes. Yes.
+Yes. Yes. Yes. Yes.
 
 [03:50:04] Caller 8:  
 Do you remember when he went against Doré? Yes. I'm telling you, if you had Peter Gersten and you're wasting my time. Versus. You already said this. Versus.
