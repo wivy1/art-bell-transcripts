@@ -1737,7 +1737,7 @@ It gave a lot of it gives a lot of scientific evidence of a civilization before 
 Right?
 
 [01:51:23] Caller 29 (Jeff):  
-And about how and it proved the story of the flood by or gave gave evidence about how in over ninety eight percent of known civilizations right now that there's some some story of a great flood that wiped out everything, but before that, it's talking about how the entire world, the entire Earth, was completely different. The atmosphere and the environment, and how the the atmosphere had like double or triple oxygen content, and the atmospheric pressure was like two times what it is now, and people were actually able, human beings were actually able to live a thousand years. I mean, there's all kind of scientific evidence showing how they they found some kind of metal like deep down in the earth where this time period could have been.
+And about how and it proved the story of the flood by or gave gave evidence about how in over 98% of known civilizations right now that there's some some story of a great flood that wiped out everything, but before that, it's talking about how the entire world, the entire Earth, was completely different. The atmosphere and the environment, and how the the atmosphere had like double or triple oxygen content, and the atmospheric pressure was like two times what it is now, and people were actually able, human beings were actually able to live a thousand years. I mean, there's all kind of scientific evidence showing how they they found some kind of metal like deep down in the earth where this time period could have been.
 
 [01:52:10] Art Bell:  
 Well, you know, that's not necessarily inconsistent with the Bible.
@@ -1782,7 +1782,7 @@ I appreciate your call.
 No problem.
 
 [01:53:26] Art Bell:  
-Thank you. So, I have an open mind about this, and as I said in a promo I did, I think for a Dreamland, human beings only use about ten percent of their brain. So why is it we think we know it all? It is because we are compelled to have answers for things. We must have answers, and these are pressing, hard questions. How did we get here? Who are we? Are we alone? All of these things they demand answers, and the scientific community has given us answers. They're not necessarily the right answers, and they're certainly subject to proof that would contend otherwise. And I think there is a growing body of evidence that there is an otherwise. If you follow me, it's just going to come out very slowly and very painfully. East of the Rockies, you're on the air. Hi.
+Thank you. So, I have an open mind about this, and as I said in a promo I did, I think for a Dreamland, human beings only use about 10% of their brain. So why is it we think we know it all? It is because we are compelled to have answers for things. We must have answers, and these are pressing, hard questions. How did we get here? Who are we? Are we alone? All of these things they demand answers, and the scientific community has given us answers. They're not necessarily the right answers, and they're certainly subject to proof that would contend otherwise. And I think there is a growing body of evidence that there is an otherwise. If you follow me, it's just going to come out very slowly and very painfully. East of the Rockies, you're on the air. Hi.
 
 [01:54:27] Caller 30:  
 Hi, Art.

@@ -26,7 +26,7 @@ Oh, it's about looks five after three
 P.m. Late afternoon. Well, Bob. Yeah. Okay, we've got a little bit of a delay here, so we're going to have to kind of work with that. It's really really good to hear your voice and hear that you are safe. What is going on in Taiwan?
 
 [00:01:51] Bob Crane:  
-Well, right now, I think there's a general sense of relief. China has really their their move at the the military actions really backfired on them. The President Lee, who got elected, was they had four candidates and he took a fifty four percent margin, which is could be that's only could be considered a landslide victory, and a mandate that China is going to have to back down on their tactics and treat Taiwan a little bit different. So it's, I think everybody here is quite happy about that. It's a very complex situation, which is not over and will be fodder for the the news for a long time to come.
+Well, right now, I think there's a general sense of relief. China has really their their move at the the military actions really backfired on them. The President Lee, who got elected, was they had four candidates and he took a 54% margin, which is could be that's only could be considered a landslide victory, and a mandate that China is going to have to back down on their tactics and treat Taiwan a little bit different. So it's, I think everybody here is quite happy about that. It's a very complex situation, which is not over and will be fodder for the the news for a long time to come.
 
 [00:02:37] Art Bell:  
 Very good. Well, you, I, I understand that you're actually at the Sangean, I guess, group of factories. It's not just one factory, but there are many factories there, and you've been getting the grand tour. Is that right? Oh,

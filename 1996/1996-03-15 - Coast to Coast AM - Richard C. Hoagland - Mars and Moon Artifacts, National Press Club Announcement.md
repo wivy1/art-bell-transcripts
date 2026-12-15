@@ -367,7 +367,7 @@ Geometric molecular
 Structure, Richard? Why would people build on the moon out of glass? What would be the reasons?
 
 [00:30:34] Richard C. Hoagland:  
-It's the most abundant, cheapest stuff available. Sixty percent of the crustal materials of the Earth, the Moon, Mars, and all the silicate planets for which we have any knowledge is glass, silicon and oxygen. That makes up sixty percent of the crust of the solid planets on which people can walk on.
+It's the most abundant, cheapest stuff available. 60% of the crustal materials of the Earth, the Moon, Mars, and all the silicate planets for which we have any knowledge is glass, silicon and oxygen. That makes up 60% of the crust of the solid planets on which people can walk on.
 
 [00:30:54] Art Bell:  
 That's good answer.
