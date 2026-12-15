@@ -356,10 +356,10 @@ That was told me by one of the FBI agents who was participating in the arrest.
 I appreciate your call, sir. Thank you. A a comrade in arms. In arms. Coming up in a moment, folks. The person in question himself, Kevin Mitnick. He is described as the most celebrated hacker. I'll add in the world from the high desert in the middle of the night. Indeed, it's a lot.
 
 [00:44:37] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at eight hundred eight two five five zero three three. From west of the Rockies, call Art at eight hundred six one eight eight two five five. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell. It
+Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at eight hundred eight two five five zero three three. From west of the Rockies, call Art at eight hundred six one eight eight two five five. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:45:18] Art Bell:  
-Is, and in a moment, the world's most celebrated hacker, Kevin Mitnick. Mitnick, Mitnick, that's what it is. He's quite a guy, and in a moment, we'll try and find out why he's so celebrated. Kevin Mitnick, directly ahead.
+It is, and in a moment, the world's most celebrated hacker, Kevin Mitnick. Mitnick, Mitnick, that's what it is. He's quite a guy, and in a moment, we'll try and find out why he's so celebrated. Kevin Mitnick, directly ahead.
 
 [00:45:43] Unknown Speaker 2:  
 Meet.
