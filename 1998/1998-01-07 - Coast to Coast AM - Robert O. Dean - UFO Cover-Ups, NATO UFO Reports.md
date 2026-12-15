@@ -2247,10 +2247,10 @@ Yes, John, it's one of my favorite books. Yeah, I wrote to him and he wrote me b
 Pretty important question.
 
 [02:09:40] Robert O. Dean:  
-It is a good question, and I recommend people read Bramley's book. I
+It is a good question, and I recommend people read Bramley's book.
 
 [02:09:43] Art Bell:  
-Didn't mean that. I meant whether or not they're friendly.
+I didn't mean that. I meant whether or not they're friendly.
 
 [02:09:46] Robert O. Dean:  
 Yeah, well, you see, in the infinity of space, for God's sake, we've got to understand that we're probably dealing with some that are, and some that may not be.
