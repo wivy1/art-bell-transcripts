@@ -928,7 +928,7 @@ I make no assumptions along those lines. I have to agree with Stan in some regar
 Where do you disagree with him?
 
 [00:51:45] H. Paul Shuch:  
-One thing, my friends at the SETI Institute are, for the most part, professional radio astronomers. They, many of them, are former employees of the late NASA SETI program. You see, the U.S. government did fund SETI for a blink of human history. Yes, yes. For a short moment, there was a NASA SETI office at the Ames Research Center in Mountain View, California, and that office was operating on a shoestring budget of five cents per U.S. citizen per year. That's quite literally pocket change, but in its aggregate, it did amount to twelve and a half million dollars a year. And in 1993, the budget balancers decided they could find better uses for that money. So the NASA SETI program was canceled. Whereupon, many government employees regrouped under the private sponsorship of the nonprofit SETI. Well,
+One thing, my friends at the SETI Institute are, for the most part, professional radio astronomers. They, many of them, are former employees of the late NASA SETI program. You see, the U.S. government did fund SETI for a blink of human history. Yes, yes. For a short moment, there was a NASA SETI office at the Ames Research Center in Mountain View, California, and that office was operating on a shoestring budget of 5 cents per U.S. citizen per year. That's quite literally pocket change, but in its aggregate, it did amount to $12.5 million a year. And in 1993, the budget balancers decided they could find better uses for that money. So the NASA SETI program was canceled. Whereupon, many government employees regrouped under the private sponsorship of the nonprofit SETI. Well,
 
 [00:52:33] Art Bell:  
 That's that's a little interesting history about SETI, but it doesn't say where you disagree with him.
@@ -2142,13 +2142,19 @@ Tells you sort of my life story encapsulated. Has me a little lecturing, respond
 Maybe so. All right. Well, so we're not going to get to see it. Darn. All right, and Dr. Paul Shuch, one one more plug, if you would, for the SETI League. You're a really interesting group. You're a you're a ham like I am. I have a very great deal in common with you, and and and you have a I think a great plan, and that is to get people together who've got twelve foot dishes or better, and do a little conversion, and actually be out there looking. And you guys could be the ones, or the SETI@home people could be the ones to find the Wow signal that they're looking for at Arecibo and other big dishes that are very narrow. Right.
 
 [02:28:17] H. Paul Shuch:  
-Well, we don't know who's going to be the first to make the detection, but I do know that the more telescopes you have looking, the better your odds. And radio amateurs around the world, and hobbyists, and experimenters, and even laymen have the opportunity to be a part of this global grassroots search. You can get involved by going to our website www.setileague.org, or drop us an email. Those of you listening on the radio can email to radio at setileague.org, or for those of you who don't have internet access or email, there is always the old-fashioned telephone line. The membership hotline is one eight hundred tau SETI. That's T A U S E T I. Give me just the numbers if you got them. One eight zero zero eight two eight seven three eight four, which spells tau SETI. T A U S E T I. That's the membership hotline. Don't call now because I can't answer that phone. I'm talking to you right now. After we sign off, leave your name and postal address on the hotline or in your email to `radio@setileague.org`. We'll get a brochure right off to you.
+Well, we don't know who's going to be the first to make the detection, but I do know that the more telescopes you have looking, the better your odds. And radio amateurs around the world, and hobbyists, and experimenters, and even laymen have the opportunity to be a part of this global grassroots search. You can get involved by going to our website www.setileague.org, or drop us an email. Those of you listening on the radio can email to radio at setileague.org, or for those of you who don't have internet access or email, there is always the old-fashioned telephone line. The membership hotline is 1-800-TAU-SETI. That's T A U S E T I.
+
+[02:28:57] Art Bell:  
+Give me just the numbers if you got them.
+
+[02:28:59] H. Paul Shuch:  
+1-800-828-7384, which spells tau SETI. T A U S E T I. That's the membership hotline. Don't call now because I can't answer that phone. I'm talking to you right now. After we sign off, leave your name and postal address on the hotline or in your email to `radio@setileague.org`. We'll get a brochure right off to you.
 
 [02:29:22] Art Bell:  
-So you guys pay for an 800 line. That's pretty good. One eight hundred eight two eight seven three eight four. Correct. That's
+So you guys pay for an 800 line. That's pretty good. 1-800-828-7384, correct?
 
 [02:29:28] H. Paul Shuch:  
-It.
+That's it.
 
 [02:29:28] Art Bell:  
 Okay.
