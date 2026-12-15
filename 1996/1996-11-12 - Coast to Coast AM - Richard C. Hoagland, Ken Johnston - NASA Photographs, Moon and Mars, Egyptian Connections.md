@@ -1394,6 +1394,3 @@ Thanks, Arthur.
 
 [02:11:03] Art Bell:  
 Have a good sleep, and it was certainly a good program. Very provocative, very enjoyable. Thank you all. We'll be back tomorrow night or morning, as the case may be, with Craig Roberts. Craig Roberts was a sniper. He wrote a book called Kill Zone. He's going to be here talking about many things that he thinks are sort of like icebergs. That is to say, you only see a little bit above the surface. And well, as Paul would say, tomorrow night you'll get the rest of the story. Craig Roberts, author of Kill Zone. I'm Art Bell, and from the High Desert. Good night.
-
-[02:12:00] Unknown Speaker 14:  
-I'm going to be talking about the different types of data that
