@@ -222,10 +222,7 @@ That's us.
 That's us. All right. That that makes these that makes these beings you know literally physically ill. So it's very difficult for them to be around.
 
 [00:35:12] Art Bell:  
-They
-
-[00:35:13] Art Bell:  
-Are so ascended that they to be around our base selves,
+They are so ascended that they to be around our base selves,
 
 [00:35:18] Sean David Morton:  
 Eh? So he claims, and he says that that's also presented some major problems for you know. Well, this gets gets off into because I'm relating things.
