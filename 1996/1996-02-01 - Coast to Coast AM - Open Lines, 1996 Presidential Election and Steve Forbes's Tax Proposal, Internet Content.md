@@ -1959,10 +1959,10 @@ Yeah.
 I said revenue neutral. If you're going to say flat tax, replace the current system. You've got to come up with a revenue neutral number. In other words, produce the same amount of money. So, not not not on a wish and a hope. There'll be more jobs. You've got to actually prove it.
 
 [01:44:38] Caller 20:  
-One percent on everything.
+1% on everything.
 
 [01:44:40] Art Bell:  
-One percent on everything.
+1% on everything.
 
 [01:44:42] Caller 20:  
 Yeah, Fair Tax.
@@ -1974,7 +1974,7 @@ No.
 The Eight Hundred Fair Tax organization.
 
 [01:44:47] Art Bell:  
-All right. Well, that's enough plugs. Thanks. I don't think one percent on everything would do much of anything. That's just my view. We've got a lot more than one percent on most everything now, and still we are falling behind. We have a deficit. Bill Clinton brags he's cut it in half. That means, if he's correct, and that's arguable, that we are going in debt at half as fast as we were the year before. Doesn't mean we're cutting down the debt; means we're going into debt at half the speed. That seems to be something people don't get. Wildcard line, you're on the air. Hi.
+All right. Well, that's enough plugs. Thanks. I don't think 1% on everything would do much of anything. That's just my view. We've got a lot more than 1% on most everything now, and still we are falling behind. We have a deficit. Bill Clinton brags he's cut it in half. That means, if he's correct, and that's arguable, that we are going in debt at half as fast as we were the year before. Doesn't mean we're cutting down the debt; means we're going into debt at half the speed. That seems to be something people don't get. Wildcard line, you're on the air. Hi.
 
 [01:45:30] Caller 21 (Jim):  
 All right, one heck of a pleasure.
@@ -2656,7 +2656,7 @@ Well, that that would be fine, but but it has a lot of long-term benefits. I mea
 Percent. No, it doesn't.
 
 [02:08:22] Caller 28:  
-Well, since we're running a deficit already, even if we lost the foreign trade, you're looking at seven hundred billion right there, according to the U. S. You know what's what's been published, in the in the seven hundred billion range. Okay, even if you lost that, since we're running a deficit, you would, you know, you're still gonna. I mean, the U.S. consumer is is is such that there is a fair amount of people out there would be willing to pay the thirty percent. So you wouldn't really lose all that. I mean, you would only lose probably about twenty five percent of it.
+Well, since we're running a deficit already, even if we lost the foreign trade, you're looking at seven hundred billion right there, according to the U. S. You know what's what's been published, in the in the seven hundred billion range. Okay, even if you lost that, since we're running a deficit, you would, you know, you're still gonna. I mean, the U.S. consumer is is is such that there is a fair amount of people out there would be willing to pay the 30%. So you wouldn't really lose all that. I mean, you would only lose probably about 25% of it.
 
 [02:08:57] Unknown Speaker 6:  
 No,

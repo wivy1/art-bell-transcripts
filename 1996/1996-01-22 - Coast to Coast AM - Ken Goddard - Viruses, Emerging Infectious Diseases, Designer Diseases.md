@@ -271,7 +271,7 @@ There, Bill Boy. You're a hard guy to get through to. Well,
 You got me anyway. Where are you?
 
 [00:13:04] Caller 4:  
-Okay, I'm in Springfield, Oregon. Yes, sir. And I've got a lot of family and friends that are in both county and state police up here. And boy, Ken Goddard, maybe five percent or less is is what all of these conspiracy theorists are relating to. But by golly, I I am glad you are down there because you guys are doing ballistics all these poachers and everything,
+Okay, I'm in Springfield, Oregon. Yes, sir. And I've got a lot of family and friends that are in both county and state police up here. And boy, Ken Goddard, maybe 5% or less is is what all of these conspiracy theorists are relating to. But by golly, I I am glad you are down there because you guys are doing ballistics all these poachers and everything,
 
 [00:13:31] Ken Goddard:  
 Because we help the local folks around here.
@@ -1027,10 +1027,10 @@ It's not likely. But boy, what an idea!
 What a cool question, huh? East of the Rockies, you're on the air with Ken Goddard. Hi.
 
 [00:49:54] Caller 11:  
-Hi. I was curious if you were aware that those figures that you gave on infectious diseases being up 58, 87. Yes. Uh huh. Well, actually, if you subtract the number of AIDS people with AIDS, it drops down to twenty two percent. At least that's what I've heard.
+Hi. I was curious if you were aware that those figures that you gave on infectious diseases being up 58, 87. Yes. Uh huh. Well, actually, if you subtract the number of AIDS people with AIDS, it drops down to 22%. At least that's what I've heard.
 
 [00:50:21] Art Bell:  
-In other words, a well, no, I heard the exact opposite. That the AIDS people accounted for twenty two percent of the total figure. Oh, the total increase. So it's still horrifying, no matter which way you look at it. But the fact of the matter is, AIDS is here, and it is, and and the tot totality of the increase in disease, infectious disease deaths, is up 87%.
+In other words, a well, no, I heard the exact opposite. That the AIDS people accounted for 22% of the total figure. Oh, the total increase. So it's still horrifying, no matter which way you look at it. But the fact of the matter is, AIDS is here, and it is, and and the tot totality of the increase in disease, infectious disease deaths, is up 87%.
 
 That's a non nontrivial number.
 

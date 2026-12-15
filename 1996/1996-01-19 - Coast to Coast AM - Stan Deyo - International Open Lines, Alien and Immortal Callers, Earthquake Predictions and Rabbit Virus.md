@@ -662,7 +662,7 @@ Tell me something. I I visited Mazatlan, as you may have heard if you listen. Ye
 And the the people I talked to in Mazatlan felt that a revolution would come in Mexico. That it was probably inevitable. What are your feelings about that?
 
 [01:00:26] Caller 7 (Jim):  
-It's quite a question. I've been living in Mexico for about thirty-five years now. The situation isn't really very good. I would say that at least fifty percent of Mexicans are in a very, very poor situation, close to starvation. It's pretty bad, but Mexicans are sort of a noble type, you know. They're not a fighting type.
+It's quite a question. I've been living in Mexico for about thirty-five years now. The situation isn't really very good. I would say that at least 50% of Mexicans are in a very, very poor situation, close to starvation. It's pretty bad, but Mexicans are sort of a noble type, you know. They're not a fighting type.
 
 [01:00:52] Caller 7 (Jim):  
 If this was Europe or Argentinos, I mean, something probably would be done about it. The big problem here is the two problems actually: ignorance and corruption. You know, ignorance allows corruption, and that's the way it goes.

@@ -1434,7 +1434,7 @@ You know, I I mean, I know Gordon Michael Scallion just like you know you do, an
 About
 
 [01:37:09] Caller 21 (Randy):  
-Eighty-seven percent. Eighty-seven percent. Yes, sir. That's pretty good.
+87%. 87%. Yes, sir. That's pretty good.
 
 [01:37:14] Art Bell:  
 Well, it's better than a sharp stick in the eye. Thank you very much for the call. And yeah, that phone sounded very good. Matter of fact, it's very rare. Most forty-nine megahertz phones really sound lousy. On the first time caller line, you're on the air. Hello.
@@ -2193,7 +2193,7 @@ It. Well, the big question is. and it's going to be a tough decision in Washingt
 Decision, and I think he's got to put planes in the air.
 
 [02:18:31] Caller 32:  
-I I agree. And you know what? And as far as let me tell you, if the MiGs come out to play, and we shoot a couple of them down, the man you referred to as Bozo, his stock is going to go up about twenty percent.
+I I agree. And you know what? And as far as let me tell you, if the MiGs come out to play, and we shoot a couple of them down, the man you referred to as Bozo, his stock is going to go up about 20%.
 
 [02:18:44] Art Bell:  
 Yes, unfortunately.

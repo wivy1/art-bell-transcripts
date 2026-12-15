@@ -831,7 +831,7 @@ Milwaukee, Wisconsin.
 All right.
 
 [02:22:33] Caller 7:  
-I wanted to ask him a question. I think on your last show you had a scenario of using this microwave energy that if they were to use it, you'd be walking around and you hear a clicking in your head, and being that we're ninety-eight percent water, what would happen to us?
+I wanted to ask him a question. I think on your last show you had a scenario of using this microwave energy that if they were to use it, you'd be walking around and you hear a clicking in your head, and being that we're 98% water, what would happen to us?
 
 [02:22:50] Nicholas J. Begich:  
 What we were probably talking about. I mean, I know we got a question. I don't remember which show it was on, whether it was Art's or a different one about the Taos hum, which is perceived as that way, and certain certain radio frequencies. Certain people perceive them as a buzz or a low, like diesel rumbling
