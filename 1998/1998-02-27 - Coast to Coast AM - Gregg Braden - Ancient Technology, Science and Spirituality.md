@@ -86,7 +86,7 @@ I'm more interested in your answer.
 What I believe I'm seeing both sides of the story, and what I'm seeing is there are many more people that are ready, and a handful of people it appears that are reluctant. And even in the power structures, I'm seeing a lot of disagreement within the power structures. In the past, that have said we're not ready, and now there are some that say, " Well, maybe this is the time if we're ever going to do it."
 
 [00:12:13] Art Bell:  
-Maybe let me give you an example of why I feel the way I do, and I want you to jump in, and you just jump all over me anytime you want to. All right, I get mail by bins. I get bins of mail at a time. Every time we go to the post office, we have bins of mail, thousands and thousands of letters, and about twenty percent of those letters, Gregg, are from devout Christians,
+Maybe let me give you an example of why I feel the way I do, and I want you to jump in, and you just jump all over me anytime you want to. All right, I get mail by bins. I get bins of mail at a time. Every time we go to the post office, we have bins of mail, thousands and thousands of letters, and about 20% of those letters, Gregg, are from devout Christians,
 
 [00:12:42] Gregg Braden:  
 Right.
@@ -98,7 +98,7 @@ Who think that I'm damn near the devil incarnate, or that I am, and that because
 Right.
 
 [00:12:59] Art Bell:  
-That I'm going to go straight to hell without passing go, that I'm deceived, and that I'm working for the devil, twenty percent, Gregg, twenty percent.
+That I'm going to go straight to hell without passing go, that I'm deceived, and that I'm working for the devil, 20%, Gregg, 20%.
 
 [00:13:08] Gregg Braden:  
 And what's the reason that they would give for that?
@@ -218,13 +218,13 @@ All right, we will do that. We're getting close to the bottom of the hour. Perce
 Do I know? Huh. I know it took just a handful.
 
 [00:19:23] Art Bell:  
-Ah, nowhere near twenty percent, Gregg.
+Ah, nowhere near 20%, Gregg.
 
 [00:19:26] Gregg Braden:  
 No.
 
 [00:19:27] Art Bell:  
-Nowhere near twenty percent. All right, hold on. We'll be back to you. I know I'm kind of hung up on that, but I'm so in touch with all of you out there, and 80% of you, I know, are going to say baloney. I'm ready, man. I can handle it. Give me an ancient civilization. Let me know that I was genetically constructed from somebody else. I don't have a problem with that. 80% of you, but fully, 20% of you couldn't even begin to handle it. I rest my case. This is Coast to Coast AM.
+Nowhere near 20%. All right, hold on. We'll be back to you. I know I'm kind of hung up on that, but I'm so in touch with all of you out there, and 80% of you, I know, are going to say baloney. I'm ready, man. I can handle it. Give me an ancient civilization. Let me know that I was genetically constructed from somebody else. I don't have a problem with that. 80% of you, but fully, 20% of you couldn't even begin to handle it. I rest my case. This is Coast to Coast AM.
 
 [00:20:27] Ross Mitchell:  
 From the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.

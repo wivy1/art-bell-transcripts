@@ -203,13 +203,13 @@ The other criterion we used was the brain mass to body mass ratio. We congratula
 Yes,
 
 [00:31:49] Peter Davenport:  
-The neocortex is that outer shell of the brain where the higher thought processes occur, where personality, things like personality, are thought to dwell, and so on. Well, the bottlenose dolphin and perhaps other cetaceans, but I believe the bottlenose has up to ninety-eight percent of its brain dedicated to neocortex. So clearly, I cite these things to underscore the fact that those organisms are very intelligent by any measure.
+The neocortex is that outer shell of the brain where the higher thought processes occur, where personality, things like personality, are thought to dwell, and so on. Well, the bottlenose dolphin and perhaps other cetaceans, but I believe the bottlenose has up to 98% of its brain dedicated to neocortex. So clearly, I cite these things to underscore the fact that those organisms are very intelligent by any measure.
 
 [00:32:19] Art Bell:  
-I'm beginning to feel rather poorly as I listen to all of that. Particularly this last slam. Ninety-eight percent, Peter.
+I'm beginning to feel rather poorly as I listen to all of that. Particularly this last slam. 98%, Peter.
 
 [00:32:26] Peter Davenport:  
-Some ninety-eight percent is my understanding. I may stand corrected down the road by people who have accumulated a great deal more knowledge about these organisms than I have. I am a marine biologist in a sense, albeit not a specialist when it comes to cetaceans. But these are things that I have read from seemingly credible sources. I cite them to point out the fact that any organism coming to this planet almost certainly would be as interested in cetaceans as they would be in human beings,
+Some 98% is my understanding. I may stand corrected down the road by people who have accumulated a great deal more knowledge about these organisms than I have. I am a marine biologist in a sense, albeit not a specialist when it comes to cetaceans. But these are things that I have read from seemingly credible sources. I cite them to point out the fact that any organism coming to this planet almost certainly would be as interested in cetaceans as they would be in human beings,
 
 [00:32:58] Art Bell:  
 Or maybe even more so, or more so. Maybe they would be the reason, in fact, that somebody or something would come to visit here. Period. Look at the classic Star Trek movie. I mean, it's not beyond reason. Anything we can think of and imagine can occur, and it could well be that they are some sort of very special marker species on this planet, and that they have intelligence that we don't begin to understand or communicate with, but that others would, and they would be the reason they'd come here, not us.

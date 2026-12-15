@@ -821,13 +821,13 @@ Let me see if I can. Would you phrase that once again for me?
 Yes. Of those cases that involve hard evidence that you then go on to use hypnotherapy with, what percentage of those cases, at the end of the day, would you say are unambiguous? Offer proof.
 
 [01:14:52] Derrel Sims:  
-Oh, I would say about twenty percent.
+Oh, I would say about 20%.
 
 [01:14:54] Art Bell:  
-About twenty percent.
+About 20%.
 
 [01:14:55] Derrel Sims:  
-About twenty percent of the cases.
+About 20% of the cases.
 
 [01:14:56] Art Bell:  
 Now, what happens if I deduct the 10 to 15 percent that you suggested might be subject to false memory syndrome.

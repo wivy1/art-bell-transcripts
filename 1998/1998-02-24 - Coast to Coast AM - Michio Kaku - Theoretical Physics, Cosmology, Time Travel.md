@@ -14,7 +14,7 @@ Glad to be on, Art.
 Well, how does that all sound to you, Professor? I mean, it just it reads like something the size of a cork expanding and then becoming all we know with regard to matter for as far as we can see out to 15 or 20 billion years. I don't buy it.
 
 [00:07:20] Michio Kaku:  
-Well, that's the standard Big Bang theory. However, I think Mr. Preston probably simplifies it a little bit too much because there are a lot of mysteries that are still unresolved. For example, the question of dark matter. You probably heard there's been enormous amount of excitement among astronomers about the fact that we really don't know what the universe is made out of. Ninety percent of the universe is made out of a substance that does not fit the scenario given by Mr. Preston. It's called dark matter, and the Hubble Space Telescope, in fact, has given us perhaps the most detailed indirect evidence that there is an invisible substance out there in the universe which has gravity but is invisible. So, if you theoretically, if you dropped it on your foot, you'd feel it, but if you held it in your hand, it'd be invisible. And perhaps ninety percent of the universe is made out of this stuff, and that dark matter will eventually determine where the universe is going to go in terms of what's going to happen billions of years from now, when the universe may either come to a big crunch or into the big chill, and the recent astronomical evidence, by the way, indicates that we're going to go to a big chill, that there's going to be a big freeze out there, that the universe is going to continue to expand perhaps forever. Okay, which of course is kind of disheartening, but that's the latest astronomical data. So there's a lot of gaps that we still have within the scenario that still have to be filled.
+Well, that's the standard Big Bang theory. However, I think Mr. Preston probably simplifies it a little bit too much because there are a lot of mysteries that are still unresolved. For example, the question of dark matter. You probably heard there's been enormous amount of excitement among astronomers about the fact that we really don't know what the universe is made out of. 90% of the universe is made out of a substance that does not fit the scenario given by Mr. Preston. It's called dark matter, and the Hubble Space Telescope, in fact, has given us perhaps the most detailed indirect evidence that there is an invisible substance out there in the universe which has gravity but is invisible. So, if you theoretically, if you dropped it on your foot, you'd feel it, but if you held it in your hand, it'd be invisible. And perhaps 90% of the universe is made out of this stuff, and that dark matter will eventually determine where the universe is going to go in terms of what's going to happen billions of years from now, when the universe may either come to a big crunch or into the big chill, and the recent astronomical evidence, by the way, indicates that we're going to go to a big chill, that there's going to be a big freeze out there, that the universe is going to continue to expand perhaps forever. Okay, which of course is kind of disheartening, but that's the latest astronomical data. So there's a lot of gaps that we still have within the scenario that still have to be filled.
 
 [00:08:48] Art Bell:  
 Okay, I don't understand what dark matter is.
@@ -830,7 +830,7 @@ Yeah, by accident, because they would be so far advanced. For example, on Star T
 Or even being interested in them in any way.
 
 [01:05:05] Michio Kaku:  
-That's right. And then there's Type Three, okay, which is even beyond stellar, even beyond Independence Day, and these civilizations are truly galactic. They now have taken over huge portions of the galaxy, and their energy source is star systems and black holes, and that's what they use for energy. And if you take the United States of America, growing at three percent GNP per year, right, and you just get a calculator, you can calculate at what point we are going to be Type One, Type Two, and Type Three. It's a very simple calculation. I do it in my book Visions. If you want to see how this calculation is actually done.
+That's right. And then there's Type Three, okay, which is even beyond stellar, even beyond Independence Day, and these civilizations are truly galactic. They now have taken over huge portions of the galaxy, and their energy source is star systems and black holes, and that's what they use for energy. And if you take the United States of America, growing at 3% GNP per year, right, and you just get a calculator, you can calculate at what point we are going to be Type One, Type Two, and Type Three. It's a very simple calculation. I do it in my book Visions. If you want to see how this calculation is actually done.
 
 [01:05:45] Art Bell:  
 And we have spoken before about this. The odds of Type Zeroes making it to Type One, the odds are not good.
@@ -1214,7 +1214,7 @@ I had two hundred emails the next day.
 I see.
 
 [01:34:28] Michio Kaku:  
-And I spent the next week answering about ninety percent of them.
+And I spent the next week answering about 90% of them.
 
 [01:34:32] Art Bell:  
 Oh my, that's quite a chore. I don't know how you do it. I face that every day, fearfully.

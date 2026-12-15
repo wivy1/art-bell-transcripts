@@ -842,7 +842,7 @@ I'm not surprised.
 He came up. He was going to come up to Goddard and sit in the audience at NASA and see our first NASA presentation, our first official invitation, and he couldn't because he didn't have a job. The fact that one religious fanatic believes something doesn't mean that Christians and religious people believe that.
 
 [00:58:50] Art Bell:  
-No, but Richard, stop and listen to me for a second. You know the kind of show I do. You listen nearly every night. You know the topics I cover. Yep. I would say I'm going to be conservative, Richard. I'm going to say that 20% of the mail that I get regards me as the Antichrist, regards me as somebody who is giving service to the UFOs and/or objects in our sky that can't be accounted for, or creatures that might abduct human beings, or you know whatever angle of this you want to talk about, are not what I say they are or imagine they might be, but rather representatives of the devil. Now that's about 20% of my mail, Richard. Twenty percent of my mail.
+No, but Richard, stop and listen to me for a second. You know the kind of show I do. You listen nearly every night. You know the topics I cover. Yep. I would say I'm going to be conservative, Richard. I'm going to say that 20% of the mail that I get regards me as the Antichrist, regards me as somebody who is giving service to the UFOs and/or objects in our sky that can't be accounted for, or creatures that might abduct human beings, or you know whatever angle of this you want to talk about, are not what I say they are or imagine they might be, but rather representatives of the devil. Now that's about 20% of my mail, Richard. 20% of my mail.
 
 [00:59:40] Richard C. Hoagland:  
 So that means now the American
@@ -851,7 +851,7 @@ So that means now the American
 Revolution.
 
 [00:59:43] Richard C. Hoagland:  
-Eighty percent want to know.
+80% want to know.
 
 [00:59:44] Art Bell:  
 Yeah, oh, I'm with you, Richard. Listen, I'm with you. I'm just telling you that I'm very aware of what would occur socially and scientifically and religiously if we get the images back and they're unambiguous and they're absolutely not natural objects, Richard. I know what's going to happen, and it ain't going to be pretty.
