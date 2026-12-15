@@ -76,8 +76,14 @@ Sure.
 [00:08:28] Al Bielek:  
 So we did. We both acquired an education in physics, PhD. I first went to Princeton, then I was transferred to Harvard at Dr. von Neumann's suggestion because I met him at Princeton. To the PhD from Harvard in summer '39, and my brother Duncan from the University of Edinburgh, Edinburgh, Scotland, and also the summer of 1939. By father's insistence and arrangement, we both joined the Navy in September 1939.
 
+[00:08:54] Art Bell:  
+So you have a PhD in physics?
+
+[00:08:57] Al Bielek:  
+Under the name of Edward Cameron.
+
 [00:08:59] Art Bell:  
-So you have a PhD in physics under the name of Edward Cameron. I see.
+I see.
 
 [00:08:59] Al Bielek:  
 How does Al Bielek? I have to stress that because of what happened later. So we both joined the Navy. We were given, shall we say, a 90-day wonder school treatment by the Navy for officers who were for special assignment. We were given commissions upon enlistment, a lieutenant JG, which was quite standard at that time.
@@ -1979,7 +1985,7 @@ Hello. Where are you coming from?
 [02:46:49] Caller 31:  
 I'm from Las Vegas, and I want to thank you guys for taking my call. It's very interesting and pretty believable. I just wanted to ask a question about Tesla. One caller got cut off. It seems kind of interesting. Is there any more information that we could get about Tesla?
 
-[02:47:07] Al Bielek:  
+[02:47:07] Art Bell:  
 Oh, there's all kinds of information about Tesla. If you're interested in his history,
 
 [02:47:12] Art Bell:  
