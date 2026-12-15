@@ -1507,10 +1507,10 @@ Ooh,
 Yes. Well, so there you have it.
 
 [01:53:28] Tess Gerritsen:  
-You read something.
+You read something. You read something in there in those people.
 
 [01:53:31] Art Bell:  
-You read something in there in those people. That's right. That's right. So there is something, Tess. There's something.
+That's right. That's right. So there is something, Tess. There's something.
 
 [01:53:40] Tess Gerritsen:  
 Oh, there is something. I just feel that it's going to be chemical or physical.
