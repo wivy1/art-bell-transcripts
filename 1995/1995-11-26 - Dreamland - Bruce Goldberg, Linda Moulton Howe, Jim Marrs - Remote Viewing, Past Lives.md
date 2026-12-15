@@ -776,16 +776,7 @@ That
 One. Yes. All right. All right. Thank you very much. We we appreciate your call. And East of the Rockies, you're on the air with Doctor Goldberg. Hello.
 
 [01:08:45] Caller 6:  
-Hi,
-
-[01:08:46] Art Bell:  
-Art.
-
-[01:08:47] Unknown Speaker 5:  
-Was that
-
-[01:08:47] Caller 6:  
-Dianne Feinstein?
+Hi, Art. Was that Dianne Feinstein?
 
 [01:08:48] Bruce Goldberg:  
 No,
@@ -805,22 +796,22 @@ Different.
 [01:08:51] Caller 6:  
 I can't get all that.
 
-[01:08:52] Unknown Speaker 6:  
+[01:08:52] Unknown Speaker 5:  
 Is that that prophetic, Diana?
 
 [01:08:53] Art Bell:  
-Well, no, we we protect the the the last names of what can we
+Well, no, we we protect the the the last names of... What can we do for you?
 
 [01:08:57] Caller 6:  
-Do for you? I said she was a prophet. Okay. First, I want to make a comment on the the quake. I looked it up in my Rand McNally, and Sakhalin Island is located the northern tip of
+I said she was a prophet. Okay. First, I want to make a comment on the the quake. I looked it up in my Rand McNally, and Sakhalin Island is located the northern tip of Japan.
 
 [01:09:08] Art Bell:  
-Japan. Yes, we know we know where it is.
+Yes, we know we know where it is.
 
 [01:09:10] Caller 6:  
 Yeah, well, that like Kobe, that sounds like a good place to have, you know, where the earthquake would be. It doesn't sound unusual. But I was just thinking, maybe the Russians have a.
 
-[01:09:18] Unknown Speaker 7:  
+[01:09:18] Unknown Speaker 6:  
 Okay.
 
 [01:09:18] Art Bell:  
@@ -836,10 +827,10 @@ Do you have a question?
 Okay, my question, Dr. Goldberg. Everyone talks about the devastating New Madrid quake. Could you give us your prediction on that?
 
 [01:09:32] Art Bell:  
-No, all right, thank you. You don't predict. No, not not that kind of prediction. I
+No, all right, thank you. You don't predict. No, not not that kind of prediction.
 
 [01:09:36] Bruce Goldberg:  
-Can predict this call is ended.
+I can predict this call is ended.
 
 [01:09:37] Art Bell:  
 So her yeah, that's right. Her question went to absolute naught, and she's obviously not been listening, or she she would know that you were not doing those kinds of predictions, west of the Rockies, you're on the air with Doctor Goldberg. Hi.
@@ -870,7 +861,7 @@ Yeah, but you're taking the voice of some patients. I'm taking the voice. I'm ta
 [01:10:15] Bruce Goldberg:  
 The corroboration of thousands of patients.
 
-[01:10:17] Unknown Speaker 8:  
+[01:10:17] Unknown Speaker 7:  
 Man
 
 [01:10:18] Caller 7 (Bonnie):  
@@ -947,7 +938,7 @@ Yes, just
 [01:13:44] Art Bell:  
 As electronics, it just as physics and just as a medicine. Yes, but I was relating the possibility false memory syndrome into it or the injection. We're going to have to hold this until we get back. It's very interesting path to follow, as a matter of fact. Doctor Bruce Goldberg is my guest, and I presume most of you, except the ladies, call attention. You don't like him. We'll be back in a moment with Dreamland. I'm Art Bell. Stay right there.
 
-[01:14:05] Unknown Speaker 9:  
+[01:14:05] Unknown Speaker 8:  
 Radio that
 
 [01:14:09] Ross Mitchell:  
@@ -1180,7 +1171,7 @@ I've heard a great deal about it. All right, thank you very much. Yes, I have he
 [01:34:15] Unknown Speaker 3:  
 The coast a with our step
 
-[01:34:17] Unknown Speaker 10:  
+[01:34:17] Unknown Speaker 9:  
 And our bed. Okay, here
 
 [01:34:19] Art Bell:  
@@ -1311,16 +1302,16 @@ Well. Also, don't forget, social sciences as in behavioral sciences are really n
 [01:46:33] Art Bell:  
 All right, doctor. Hold on, we'll be right back to you. Doctor Bruce Goldberg is my guest.
 
-[01:46:38] Unknown Speaker 11:  
+[01:46:38] Unknown Speaker 10:  
 We
 
-[01:46:38] Unknown Speaker 12:  
+[01:46:38] Unknown Speaker 11:  
 Are. And
 
 [01:46:38] Art Bell:  
 Another number for you is Doctor Goldberg's. His tapes, his information, all the rest of it. One eight hundred Karma for you. That's an easy number to remember, right, doctor? One eight hundred.
 
-[01:46:48] Unknown Speaker 13:  
+[01:46:48] Unknown Speaker 12:  
 He
 
 [01:46:48] Bruce Goldberg:  
