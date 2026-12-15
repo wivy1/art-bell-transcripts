@@ -1097,10 +1097,10 @@ Oh, what about it?
 Well, a guy called up and said if we impeach Clinton, Al Gore should go with him. Do you know if both of them are impeached?
 
 [01:15:36] Caller 18:  
-Who is next
+Who is next in line?
 
 [01:15:37] Art Bell:  
-In line? He said if we ask the president to resign and he resigns, that Al Gore ought to have to go with him. Now, here's the way it works. If the president goes and the vice president goes, it'll be the speaker of the House would be president. So Newt Gingrich would be would be president of the United States. But that would take the president and Al Gore leaving, and that is not going to happen.
+He said if we ask the president to resign and he resigns, that Al Gore ought to have to go with him. Now, here's the way it works. If the president goes and the vice president goes, it'll be the speaker of the House would be president. So Newt Gingrich would be would be president of the United States. But that would take the president and Al Gore leaving, and that is not going to happen.
 
 [01:16:02] Caller 18:  
 Oh yeah. Well, I suppose I can dream. Yeah, and I'm really happy that I was able to take the pictures of Tom Foley and Jim Sasser off my dartboard. And I'm looking forward to the day where I can take Clinton off as well.
