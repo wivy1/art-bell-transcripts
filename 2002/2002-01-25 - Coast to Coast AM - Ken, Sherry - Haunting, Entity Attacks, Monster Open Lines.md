@@ -1007,10 +1007,10 @@ You were going to dig it up.
 I was going to dig it up. The only thing is, is that there's concrete under that gravel, and the shovel wouldn't go through it.
 
 [00:55:37] Art Bell:  
-So. So you were trying when Ken came
+So. So you were trying when Ken came down?
 
 [00:55:40] Sherry:  
-Down. Yeah. Mm-hmm.
+Yeah. Mm-hmm.
 
 [00:55:43] Art Bell:  
 Wow. Wow, Sherry, the being that Ken just described that came up the steps.
@@ -1201,10 +1201,10 @@ Hope well, and I wish you both well.
 I'll get those pictures back to you. You can study those for a while
 
 [01:03:53] Art Bell:  
-And put them on the website with your
+And put them on the website with your permission.
 
 [01:03:55] Ken:  
-Permission. Okay, we'll discuss that.
+Okay, we'll discuss that.
 
 [01:03:58] Art Bell:  
 All right.
