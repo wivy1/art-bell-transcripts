@@ -2069,7 +2069,7 @@ Well, my story is, my son used to come in. He was 19 years old and used to pick 
 Right.
 
 [02:33:43] Caller 35:  
-So one day he said. that he was going to go out of state, and I didn't agree. He says, " Let me go." He says, " I have a premonition that I don't have a lot on lifespan. I just don't be silly. If it's anybody that's going to go first, it'll be me." He says, " Well," he says, " Promise me if anything happens to me, he says, you'll send me roses." I says, " Oh yeah, and send me lilacs."
+So one day he said. that he was going to go out of state, and I didn't agree. He says, " Let me go." He says, " I have a premonition that I don't have a lot of life span." I says, "Don't be silly. If it's anybody that's going to go first, it'll be me." He says, " Well," he says, " Promise me if anything happens to me, he says, you'll send me roses." I says, " Oh yeah, and send me lilacs."
 
 [02:34:08] Art Bell:  
 Right.
