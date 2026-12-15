@@ -755,7 +755,4 @@ All right.
 And I appreciated the chance to be on your program,
 
 [01:17:33] Art Bell:  
-Doctor Pierce.
-
-[01:17:35] Art Bell:  
-Thank you.
+Doctor Pierce. Thank you.
