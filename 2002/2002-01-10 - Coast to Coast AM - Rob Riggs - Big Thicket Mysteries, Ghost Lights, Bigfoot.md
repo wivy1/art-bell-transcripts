@@ -278,7 +278,7 @@ All right, hold it right there. We're at the bottom of the hour. He's I'm sure h
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:22:28] Art Bell:  
-It certainly is, and I just got a very interesting fast blast. This is interesting. I'm not going to give the name of the person who sent it from Bangor, Maine. But it says, "Art, when I was a kid in Boston, and obviously he's older now, right? I met a man who represented himself as you, meaning me, Art Bell. Was it you or an impostor? Now, get this, folks. If it was you, I told you all about time travel and about the future. If it was, it wasn't you. Let me know." This person might want to send me an email for any further communication. Back now into the thicket with Rob Riggs, who wrote a book that you can find out about on my website and of course `Amazon.com` and so forth and so on. It's called "In the Big Thicket: On the Trail of the Wild Man." Here's Rob again. Okay, Rob, question for you, if you don't mind. With regard to either one of these classes, you know, the wild man or Sasquatch or Bigfoot, whatever you want to call it, what are the reports that you consider perhaps credible involving what they can do that to us seems paranormal?
+It certainly is, and I just got a very interesting fast blast. This is interesting. I'm not going to give the name of the person who sent it from Bangor, Maine. But it says, "Art, when I was a kid in Boston, and obviously he's older now, right? I met a man who represented himself as you, meaning me, Art Bell. Was it you or an impostor? Now, get this, folks. If it was you, I told you all about time travel and about the future. If it was, it wasn't you. Let me know." This person might want to send me an email for any further communication. Back now into the thicket with Rob Riggs, who wrote a book that you can find out about on my website and of course `amazon.com` and so forth and so on. It's called "In the Big Thicket: On the Trail of the Wild Man." Here's Rob again. Okay, Rob, question for you, if you don't mind. With regard to either one of these classes, you know, the wild man or Sasquatch or Bigfoot, whatever you want to call it, what are the reports that you consider perhaps credible involving what they can do that to us seems paranormal?
 
 [00:24:00] Rob Riggs:  
 Well, the James Swan, who is a professor at Cal State Davis, did a study in the Pacific Northwest about 12 years ago, and he noted that a typical Bigfoot sighting involved a feeling of charged energy in the atmosphere, and then you would hear. Typically, you would hear a howling sound. Sometimes you would smell a musky odor. Then people would see. Frequently, would see the wild man or the Sasquatch or the Bigfoot in a range of usually a few miles over a period of a few days, and then it would simply vanish. And many times there have been search parties put together and posses going out with bloodhounds and so on.
@@ -626,7 +626,7 @@ Who caught these photographs as it manifested like this? Wow.
 My friend and Bill Fleming and I, who is my associate, research done a lot of research down there with me, and I took this photograph. Now listen to this is really interesting. We went to the ghost road, and drove about halfway down the link. And in the distant, we in the distance, we thought we saw a light cross the road and go off in into the woods. So we drove up to about where we thought that was, and we set up. And we had talked to a man from Joplin, Missouri, who had done some photographic studies.
 
 [00:41:37] Art Bell:  
-Hold your story. Hold your no. Hold your story right there. It'll be a cliffhanger during the break. That's how we get people to stick around. Well, his pictures are awesome. You've got to see what he's got. Go to my website. Go to tonight's guest info and click on his website. This is absolutely excellent stuff. Really good photographs. My, my, my! It's the `MysteriousDimension.com` website, and the link is right there on my website. So go take a look. It's well worth the look. I'm Art Bell.
+Hold your story. Hold your no. Hold your story right there. It'll be a cliffhanger during the break. That's how we get people to stick around. Well, his pictures are awesome. You've got to see what he's got. Go to my website. Go to tonight's guest info and click on his website. This is absolutely excellent stuff. Really good photographs. My, my, my! It's the `mysteriousdimension.com` website, and the link is right there on my website. So go take a look. It's well worth the look. I'm Art Bell.
 
 [00:43:57] Ross Mitchell:  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -1732,7 +1732,7 @@ Why there really is so much in this world that we just simply don't understand, 
 Thank you, sir.
 
 [01:47:43] Art Bell:  
-Your book is available, I take it, on `Amazon.com` and such.
+Your book is available, I take it, on `amazon.com` and such.
 
 [01:47:46] Rob Riggs:  
 Yes, it is.
@@ -1765,7 +1765,7 @@ And you know, I'd like to show some of these book distributors the emails I'm ge
 Well, why don't? What would do it?
 
 [01:48:30] Rob Riggs:  
-Yeah, but it is available on `Amazon.com`, and you could go to any bookstore in the country and order it. It is available through the book distributors.
+Yeah, but it is available on `amazon.com`, and you could go to any bookstore in the country and order it. It is available through the book distributors.
 
 [01:48:39] Art Bell:  
 All right,
