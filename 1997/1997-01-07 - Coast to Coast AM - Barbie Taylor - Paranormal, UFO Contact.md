@@ -1229,7 +1229,7 @@ I listen on WLS in Chicago.
 Right.
 
 [01:55:16] Caller 12:  
-And if there's one thing I've learned listening to your show, that we don't sleep that much, so I don't think out-of-body experiences are that common with our Bell listeners.
+And if there's one thing I've learned listening to your show, that we don't sleep that much, so I don't think out-of-body experiences are that common with Art Bell listeners.
 
 [01:55:26] Art Bell:  
 That may be.

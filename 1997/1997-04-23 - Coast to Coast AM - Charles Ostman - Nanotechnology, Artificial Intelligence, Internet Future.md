@@ -2617,7 +2617,7 @@ Right.
 And there could be endless numbers of them in all different types. Well, well, that's the essence of how I see this being played out.
 
 [03:07:16] Caller 24:  
-I understand, and that makes sense. And I'll tell you, I and a lot of people that I know stand. I can speak for a lot of people listening right now. We stand very firmly with Art Bell as individuals, but also in step with our bell, and if you can prove to us the same thing that you will, you know, respect the rights or respect, you know, humanity and not be above it or below it, we'll stand by you too. Because it's an incredible science, and are you going in the greatest directions? I'm so glad that the way things are going, and I'm not going to ask you how you're doing either.
+I understand, and that makes sense. And I'll tell you, I and a lot of people that I know stand. I can speak for a lot of people listening right now. We stand very firmly with Art Bell as individuals, but also in step with Art Bell, and if you can prove to us the same thing that you will, you know, respect the rights or respect, you know, humanity and not be above it or below it, we'll stand by you too. Because it's an incredible science, and are you going in the greatest directions? I'm so glad that the way things are going, and I'm not going to ask you how you're doing either.
 
 [03:07:52] Art Bell:  
 All right. Well, thank you, thank you very much for that. East of the Rockies, you're on the air with Charles Ostman. Hi.
