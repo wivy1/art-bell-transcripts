@@ -269,7 +269,7 @@ All right. All right, give me ten minutes. I'd be happy with that. Right, stand 
 That's kind of time travel, right? The year of the cat.
 
 [00:18:18] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. But wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. But wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:18:56] Art Bell:  
 You know, at the top of the hour, we have a PhD type professor coming on to talk about time travel, real time travel. It's such a romantic notion for me. How about you? Can you imagine another time? Maybe another dimension, another world, another way things worked out in time. Really, really interesting stuff. Anyway, we're going to get back to our dimensional traveler in a moment. All right, I am only accepting calls from time or dimensional travelers, and I'm not sure there is a really big difference. And by the way, thank you for waiting, caller. Is there a big? I mean, isn't dimensional travel a type of time travel?
@@ -845,7 +845,7 @@ I've got a scoop. We are going to talk about time tonight, as we already have be
 Romantic notion, a secret place in time.
 
 [00:37:35] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell.
 
 [00:38:21] Art Bell:  
 During the first hour, we spoke with travelers in time, actually in dimensions. This hour, we're going to talk seriously about time travel. Actually, we were last hour too, or maybe not. You decide. But coming up shortly is David Anderson, who is a former United States Air Force officer, flight test engineer, and scientist. He developed a passion for spacetime study while conducting research at the prestigious Air Force Flight Test Center. For the last twenty years, two decades, he's been formulating and developing his breakthrough concepts in spacetime physics and the study of time. His work led to the promise for the development of the application of practical time control technology. Oh, doesn't that sound interesting? In 1995, Dr. Anderson founded the Time Travel Research Center. Today, the most advanced research laboratory dedicated exclusively to the study and development of time control technology and its application. His company also sponsors an organization entitled the Time Travel Research Association, which networks time travel information interests from more than 80 countries all around the world. That's who's directly ahead, Dr. Anderson. All right, here comes Doctor David Anderson. Doctor, welcome to the program.
@@ -1079,7 +1079,7 @@ What we did last year.
 Hold that. Hold that. It's a great place to hang everybody up, including me. I want to hear this. Stay right where you are. Oh my.
 
 [00:57:44] Ross Mitchell:  
-Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295 to reach Art on the toll free international line. Call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network,
+Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295 to reach Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network,
 
 [00:58:19] Art Bell:  
 And we are talking about the control of time and eventually time travel with Doctor David Anderson. And oh man, he's already done it in a way, a time warp field, thirty to forty centimeters, which will either accelerate or decelerate time, right now. More in a moment. All right, back now to Dr. Anderson, Dr. David Anderson, and I must tell you that obviously many of you are going to want to read more. On my website right now is a link to Dr. David Anderson's website, which is `www.time-travel.com`. So if you'll go to my website and just click on that link, you can do a lot more reading about what you're hearing about right now. Would that be accurate, Doctor?
@@ -1523,7 +1523,7 @@ String. Well, a little bit different. The concept is with a rotating cylinder. T
 Doctor, hold it! Holy smokes, hold it right there. We'll be right back. Oh my goodness! My guest, Doctor David Anderson. I'm Art Bell.
 
 [01:35:41] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To recharge on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To recharge on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell from the Kingdom of Nye.
 
 [01:36:16] Art Bell:  
 Very good friend of mine just back from an overseas trip sends the following. Art, the subject tonight contains within it the ultimate enigma, and I am reminded of this observation. Time is God's way of keeping everything from happening all at once. Now, if we can just find a way to counter this entropy thing, your guest's exciting work may provide an incredible step in this direction. Doctor David Anderson will be right back. All right. Once again, Dr. David Anderson, Dr. Very quickly, a couple of things have come in. A lot of faxes are just pouring in here. A couple of them say the following: DePalma, in the mid-60s, put an FM receiver above a shielded rotating mass, and the received frequency was shifted radically. Now, is that time travel or spacetime alteration? Rotation, rotation, rotation.
@@ -1793,7 +1793,7 @@ Yeah, we're much closer there. And actually, I think that's where a big part of 
 Doctor, hold that. I'm sorry. Clock says my clock says what it says, and I can't change that. So I've got to take a break here. Hold on. Doctor David Anderson is my guest, and we are talking about time. Don't touch that dial.
 
 [01:57:44] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:58:27] Art Bell:  
 You know where time and spirituality meet the road. You've got to wonder if some of the strange things that we discuss here the apparitions, the ghosts, the spirits, the whatever you want to call them, if they don't have something to do with time. That if there isn't every now and then some sort of aberration with regard to time that produces these things that we simply cannot explain. Worth a little bit of thought. God, this is fascinating. We are going to go to the phones with Dr. Anderson shortly, but just a few more things, Doctor. You heard what I said coming into this hour. You know, if spirituality and all of this hits the road at the same time.
@@ -2036,7 +2036,7 @@ And I got everything broken down real simple. Can be either expressed in space, 
 All right, that's a really good question. Hold the answer, doctor. In fact, you stay on the line, caller. We've got a break here, but that's a really really good question. In what frequency range? Now that may be proprietary. I don't know. We'll find out. But it's a really good question. I know in the case of the Philadelphia experiment, I know what the range was there. So we'll find out here in a moment. I'm Art Bell.
 
 [02:15:51] Ross Mitchell:  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks,
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks,
 
 [02:16:27] Art Bell:  
 And Dr. David Anderson is my guest. He has created something that I had no idea existed. He's actually controlled time. He's doing it now. He's created a time warp field technology that you didn't know about. That did you? Because I sure didn't. I mean, this really is very serious news, and the direction it's headed, well, that may be even more serious. Tell you what, you stay right there, and we'll do more. All right, this is really something. Back now to Dr. David Anderson and our caller. And caller, if you would rephrase your question quickly.
@@ -2300,7 +2300,7 @@ I will make it. Make it happen.
 All right, let's make it happen then. Shall we? Maybe with this technology, we won't have quite the same wait. That occur to anybody out there? I'm Art Bell. I've got to tell you, I've-
 
 [02:37:45] Ross Mitchell:  
-Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295 to talk with Art on the toll free international line. Call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295 to talk with Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:38:19] Art Bell:  
 We're having a very interesting talk with Doctor Anderson about time travel and what has already been achieved, which is an amazing bulletin. Hello there, time control. He's already done that. Think about that. He's already done it. Just one more year. We'll be right back. All right, I've got one of those difficult breaks that I've got to get done here, so we'll just kind of take it as it comes, and here it comes. All right, Doctor Anderson, welcome back.
@@ -2522,7 +2522,7 @@ Yes, but there's still the answer is is yes, you do. But when you make that circ
 Okay, hold it right there, doctor. We are once again forced, as networks are, to conform to conductive time constraints. Now maybe we could change that in the future. And boy, that sure would rearrange my breaks, wouldn't it? I'm Art Bell. This is Coast to Coast AM.
 
 [02:58:14] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:58:39] Art Bell:  
 Well, I'm sure we should have got this on earlier, but if you would like to email Dr. Anderson, it is simple. It's D as in dog, but not dog like. D Anderson at time dash travel dot com. And I'd like to also remind you that if you would like to read more about all of this, and I'm sure you would, we've got a link on our website right now at www dot artbell dot com or- All right, once again, Doctor David Anderson. Doctor, wow, this non-local effect that you were discussing a few moments ago, which suggests, I guess, that if something happens to a molecule here, thirty light years away, a molecule would be affected in a similar way, instantly, virtually instantly. Is that correct?
