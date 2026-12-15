@@ -1638,10 +1638,10 @@ All right. What is the animosity between Jews and Christians?
 Sort of developed naturally when Christianity evolved from Paul's teachings, and the the Jews that did convert to Christianity were pretty darn disappointed that a lot more other Jews didn't convert, but just stayed with their strict Judaism, so this was one of the problems. Some of the Gentiles were easier to convert than the pagans. Now, as to the last part of your question, maybe Art can rephrase it.
 
 [01:57:59] Art Bell:  
-Well, no, I didn't. I don't know that I fully understood it myself, so I really can't. Okay,
+Well, no, I didn't. I don't know that I fully understood it myself, so I really can't.
 
 [01:58:04] James W. Deardorff:  
-I had problems with that.
+Okay, I had problems with that.
 
 [01:58:05] Art Bell:  
 Yeah, you too, huh? Okay, on the wildcard line, very little time. You're on the air with Professor Deardorff.
