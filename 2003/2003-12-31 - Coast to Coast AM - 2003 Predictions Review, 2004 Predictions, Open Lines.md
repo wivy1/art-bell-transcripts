@@ -1582,7 +1582,7 @@ Major bank, top five, loses how much, please? How many?
 Three.
 
 [01:09:16] Art Bell:  
-Three billion dollars. Three billion dollars. Wow.
+$3 billion. $3 billion. Wow.
 
 [01:09:20] Caller 25:  
 Shortly after that,
@@ -2011,7 +2011,7 @@ It's going to wake us up a little bit and maybe get us started back into the spa
 Well, I can tell you this: the people would definitely demand that we have a better warning system in place. In fact, I can almost, it's like I can close my eyes and I can see the Senate hearings that would happen after we got hit with something, and there would be all these recriminations about why didn't we spend the money to have early warning satellites, more early warning satellites up there? Why weren't there more observatories tasked to looking for something coming right at Earth? Well, sir, because it was coming right out of the sun and we couldn't see it. I mean, I can see the whole thing in my head now.
 
 [01:31:04] Caller 30:  
-Yep, and I truly believe that the American public should talk to their congressmen and say that we need to actually put a little bit more money than a million dollars or you know, towards looking at that.
+Yep, and I truly believe that the American public should talk to their congressmen and say that we need to actually put a little bit more money than $1 million or you know, towards looking at that.
 
 [01:31:17] Art Bell:  
 Well, with a little bit of luck, which sounds like a song title, we won't all have to look up and see a small spot getting suddenly larger and larger and larger until there's hardly time to say, "Oh shoot!"
