@@ -2327,7 +2327,7 @@ You don't really believe the media and the polls, do you? When a third of the bl
 Oh, how do you know?
 
 [02:18:01] Pamela Stonebrooke:  
-Twenty-three million dollars.
+$23 million.
 
 [02:18:02] Art Bell:  
 Where's my part?

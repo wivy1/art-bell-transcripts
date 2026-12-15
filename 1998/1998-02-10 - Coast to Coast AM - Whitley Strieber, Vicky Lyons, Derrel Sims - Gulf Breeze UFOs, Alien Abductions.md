@@ -2009,7 +2009,7 @@ Be glad to help you and answer that question. Here's what you need to do. The ve
 Yeah, go ahead.
 
 [02:48:52] Derrel Sims:  
-Okay, here's what you do. One is you either email derrel, D-E-R-R-E-L, at holman dot net, H-O-L-M-A-N dot net, or you call the number 281-587-5455. And on there, you'll also get my personal number, and you can talk to me directly if you call. My phone bills are over a thousand dollars a month now, and so I can't. I will call people back, but on their dime, and talk to them as long as they want about this. But on there, you can request or call me on the internet and request our abduction forms, and I will be glad to get those to you.
+Okay, here's what you do. One is you either email derrel, D-E-R-R-E-L, at holman dot net, H-O-L-M-A-N dot net, or you call the number 281-587-5455. And on there, you'll also get my personal number, and you can talk to me directly if you call. My phone bills are over $1,000 a month now, and so I can't. I will call people back, but on their dime, and talk to them as long as they want about this. But on there, you can request or call me on the internet and request our abduction forms, and I will be glad to get those to you.
 
 [02:49:36] Art Bell:  
 Boy, are you going to be busy?
