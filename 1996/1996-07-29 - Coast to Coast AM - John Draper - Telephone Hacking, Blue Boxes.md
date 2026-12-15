@@ -3434,7 +3434,7 @@ What, Seven, do you have for the Captain?
 Ah, I'm a San Francisco Bay resident. I'm currently on the road, calling out of Denver, Colorado. I don't have access to radio shows at the time.
 
 [02:24:10] Art Bell:  
-Yes, yes, you do. K how in Denver? Six thirty on the dial.
+Yes, yes, you do. KHOW in Denver? Six thirty on the dial.
 
 [02:24:14] Caller 22 (Seven):  
 Six thirty on the dial. Yep. I've only been here a few hours.

@@ -2328,7 +2328,7 @@ Oh,
 I hear
 
 [02:44:45] Art Bell:  
-Them. Well, in let's see, you're in Denver, so it is almost five o'clock. You absolutely get the honors. So my board operator from Denver, Khow Radio, gets the honors tonight. You know how to say it.
+Them. Well, in let's see, you're in Denver, so it is almost five o'clock. You absolutely get the honors. So my board operator from Denver, KHOW Radio, gets the honors tonight. You know how to say it.
 
 [02:44:56] Caller 17 (Mike):  
 Good night, America, from KHOW in Denver.
