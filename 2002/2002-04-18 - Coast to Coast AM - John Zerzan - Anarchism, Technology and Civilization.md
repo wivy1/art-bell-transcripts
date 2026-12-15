@@ -2149,38 +2149,5 @@ Terrific, thank you. Take care.
 [03:51:06] Art Bell:  
 I'm so sorry we're out of time. Really could have gone on mostly forever with this. Very, very interesting. John Zerzan, an anarchist to the point of violence, and certainly some cases. And now you've heard what he's had to say, and you can digest and think about it, and think if it makes sense to you, or if there were too many contradictions there for you. It's all up to you. That's what it's all about. I'm Art Bell. Good night. Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505. Or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505
 
-[03:54:00] Jason Walker:  
-News. I'm Jason Walker. A stinging defeat for the White House. The Senate has rejected an administration plan to drill for oil in a wildlife refuge in Alaska. More on that story from USA's Connie Lawn.
-
-[03:54:16] Connie Lawn:  
-White House spokesman Ari Fleischer said at a time when oil and gas prices are rising, the Senate missed an opportunity to lead America to greater energy independence. He said the president will continue to fight for the tens of thousands of jobs that are created by opening up the Alaskan National Wilderness Reserve, as well as more importantly, for the need for America to be able to achieve more energy independence, which would result from opening ANWR. Connie Lawn, USA Radio News. The White House.
-
-[03:54:44] Jason Walker:  
-Secretary of Defense Donald Rumsfeld thanking members of the armed forces for their sacrifices in the war against terrorism.
-
-[03:54:50] Donald Rumsfeld:  
-We're about freedom and going in our every daily life, just going out to schools and to churches and to work without fear. And to the extent the terrorist is able to terrorize, there's no question, but they win.
-
-[03:55:05] Jason Walker:  
-He was addressing troops at Scott Air Force Base in Illinois. Authorities in Milan, Italy, say the crash of a small plane into a skyscraper was an accident. At least three people were killed. Actor Robert Blake and his bodyguard have been arrested in connection with the shooting death of Blake's wife, Bonny Lee Bakley, was gunned down a year ago. This is USA Radio News.
-
-[03:56:29] Jason Walker:  
-President Bush is pushing Congress to renew and enhance welfare reform.
-
-[03:56:33] Terry Moore:  
-The 1996 law that reformed welfare in America is up for renewal in Congress this year. President Bush says it has been a big success, but much more needs to be done. In a White House speech, Bush said enhanced welfare reform is about encouraging hope and encouraging families. He said when you give people some hope, they can transform their lives. Adding, it helps lift people out of pockets of despair. I'm Terry Moore at the White House.
-
-[03:56:57] Jason Walker:  
-Talks have ended between the Justice Department and Arthur Andersen, two sides had reportedly been very close settling obstruction charges against the accounting firm. Atlantis returns to Earth around midday Friday. NASA says the weather in Florida looks very good for the landing. That mission took the seven astronauts to the International Space Station. Good news from the CDC: health officials say fewer people today are getting sick from foodborne ailments. This is USA Radio News.
-
-[03:57:59] Jason Walker:  
-A money laundering ring in Colombia has been broken up. Vicky Ford explains.
-
-[03:58:04] Vicky Ford:  
-The money laundering ring diverted proceeds from the sale of drugs to a number of countries, including the U.S., Spain, and Venezuela. In a meeting with Colombia's President Pastrana, U.S. President Bush praised him for standing tall against narcotics traffickers and terrorists, and he called on Congress to remove restrictions put in place to stop the U.S. from becoming embroiled in a larger war that prevents the South American nation from using American equipment in its fight against leftist guerrillas. Vicky Ford, Washington.
-
-[03:58:33] Jason Walker:  
-American Airlines is being sued for $10 million. A man blames the carrier for negligence in the disappearance of his 70-year-old wife, who has Alzheimer's. Woman was last seen in December at Dallas Fort Worth International Airport. Wall Street Thursday, the Dow lost 15 points. Jason Walker with news on the USA Radio Network.
-
 [03:58:59] Art Bell:  
 Military weather control. The Indiana Hum. Planet X. Earth changes. Underground cities. Human experiments by the Grays at New Mexico military bases. Lizard people under the Denver airport. Green children. Robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505, or log on to `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
