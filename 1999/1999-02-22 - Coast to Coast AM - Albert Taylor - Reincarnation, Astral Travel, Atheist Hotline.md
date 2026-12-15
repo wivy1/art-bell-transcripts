@@ -1894,7 +1894,7 @@ Well, I don't look at it as having a soul when you're born. I think a soul is so
 Can your soul or your spirit manipulate physical matter in any way, shape, or form?
 
 [01:40:09] Albert Taylor:  
-I would say there are no limitations to it. I would say that's more than probable, impossible.
+I would say there are a lot of limitations to it. I would say that's more than probable, impossible.
 
 [01:40:14] Caller 6 (Bob):  
 Impossible that you could.
