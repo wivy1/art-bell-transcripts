@@ -969,10 +969,10 @@ It's been that long. Yes.
 Do you
 
 [01:21:49] Patrick Combs:  
-Know what the last conversation I had with the bank was? Was like this. It took every ounce of hardest phone call I've ever made in my life, and I called them and I said, " It was the day I was. They expected me to return the money, and I said, ' I'm not going to give the money back unless we reach a different agreement because I know that I gained a legal right to that money, and I am upset because of the way that I've been treated in this situation. And and what I asked him for, and he was in complete agreement to get it get it for me, was a letter, an official letter from the bank, and some new ATM cards. And in
+Know what the last conversation I had with the bank was? Was like this. It took every ounce of hardest phone call I've ever made in my life, and I called them and I said, " It was the day I was. They expected me to return the money, and I said, ' I'm not going to give the money back unless we reach a different agreement because I know that I gained a legal right to that money, and I am upset because of the way that I've been treated in this situation. And and what I asked him for, and he was in complete agreement to get it get it for me, was a letter, an official letter from the bank, and some new ATM cards.
 
 [01:22:24] Art Bell:  
-Other words, you wanted your account restored.
+And in other words, you wanted your account restored.
 
 [01:22:26] Patrick Combs:  
 Yes.
@@ -2674,19 +2674,16 @@ Right?
 Then it may be that the bank, if they can't get it from Patrick, is going to have to take legal steps to try and get the the issuer to pay it. Look, I'm no attorney. I have no idea, but there is that possibility. And if that should be the case, I would imagine a lot of people are going through their trash right now, real quick. And I I worry that there's going to be a lot of checks and a lot of ATM machines, and a lot of tellers are going to. There's going to be a red alert going out to every teller in the U.S. later today. Look out, here it comes.
 
 [02:51:12] Caller 31:  
-But you know, as you stated, Art, and I think many of us out here, I hate that kind of junk mail, and there are people such as this little lady that we heard about, North Carolina, this elderly lady, that are fooled by this, that are taken in by it, and maybe this is what it will take to stop that nonsense. So maybe a lot of good will come out of what Patrick did, and I for one think he took the right approach. I like his attitude. He's not trying to cheat them. Well, I'm
+But you know, as you stated, Art, and I think many of us out here, I hate that kind of junk mail, and there are people such as this little lady that we heard about, North Carolina, this elderly lady, that are fooled by this, that are taken in by it, and maybe this is what it will take to stop that nonsense. So maybe a lot of good will come out of what Patrick did, and I for one think he took the right approach. I like his attitude. He's not trying to cheat them.
 
 [02:51:37] Art Bell:  
-Not sure. I'm not sure he had thought of that attitude. I kind of gave him that idea, and then a caller kind of jumped on my case for giving him that idea. but it is reasonable, and I'm sick of that kind of mail. And if it stops, it, then I'm glad.
+Well, I'm not sure. I'm not sure he had thought of that attitude. I kind of gave him that idea, and then a caller kind of jumped on my case for giving him that idea. but it is reasonable, and I'm sick of that kind of mail. And if it stops, it, then I'm glad.
 
 [02:51:50] Caller 31:  
 And I am too.
 
-[02:51:51] Art Bell:  
-Thanks
-
 [02:51:51] Caller 31:  
-For your show, Art.
+Thanks for your show, Art.
 
 [02:51:52] Art Bell:  
 Thank you for your call, ma'am. East of the Rockies, you're on the air. Hi.
