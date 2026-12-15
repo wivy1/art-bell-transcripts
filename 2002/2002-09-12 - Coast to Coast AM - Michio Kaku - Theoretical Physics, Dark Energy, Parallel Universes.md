@@ -524,10 +524,16 @@ Well, we physicists just like to call it a quantum fluctuation.
 I mean, some call it creation, right?
 
 [00:59:56] Michio Kaku:  
-Yeah. Well, so we call this well eternal creation. That they're the new picture emerging. Okay, and this is the picture that all the science magazines are now finally realizing, is the multiverse. And we no longer think of only a universe. We now believe that these inflationary universes are for free. They don't take much to create, and that tears in the fabric of hyperspace happen all the time, like boiling water. And we have a multiverse, and in our universe, it's expanding quite rapidly. But we haven't proven that part yet.
+Yeah. Well, so we call this well eternal creation. That they're the new picture emerging. Okay, and this is the picture that all the science magazines are now finally realizing, is the multiverse. And we no longer think of only a universe. We now believe that these inflationary universes are for free. They don't take much to create, and that tears in the fabric of hyperspace happen all the time, like boiling water. And we have a multiverse, and in our universe, it's expanding quite rapidly.
 
-[01:00:29] Art Bell:  
-That part has been proven. Yeah, but what we do seem to be proving is that it's going to get lonely and dark, and stuff is going to start disappearing.
+[01:00:26] Art Bell:  
+But we haven't proven that part yet.
+
+[01:00:29] Michio Kaku:  
+That part hasn't been proven.
+
+[01:00:30] Art Bell:  
+Yeah, but what we do seem to be proving is that it's going to get lonely and dark, and stuff is going to start disappearing.
 
 [01:00:36] Michio Kaku:  
 That's right.
