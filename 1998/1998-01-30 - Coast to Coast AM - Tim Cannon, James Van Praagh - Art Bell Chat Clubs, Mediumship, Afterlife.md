@@ -14,7 +14,7 @@ Thanks, Art. Thanks for having me.
 How does it feel, James, to have something skyrocket to number one on the bestseller list?
 
 [00:01:30] James Van Praagh:  
-Kind of bizarre, actually, kind of surreal. Because I had a feeling it would do that, but I didn't know it'd be this quickly. And the head of the publishing company called me up and said to me, " In her 30 years of doing this, she'd never seen a book go up so quickly. There was such a demand on the book."
+Kind of bizarre, actually, kind of surreal. Because I had a feeling it would do that, but I didn't know it'd be this quickly. And the head of the publishing company called me up and said to me, "In her 30 years of doing this, she'd never seen a book go up so quickly. There was such a demand on the book."
 
 [00:01:45] Art Bell:  
 All right, that's a good place to start. Why?
@@ -41,7 +41,7 @@ I do. I don't think we're supposed to be afraid of God.
 I don't think so. My God is not a God of punishment and judgment. Mine is of pure love, and that's the way I think it was meant to be.
 
 [00:04:02] Art Bell:  
-And yet, a lot of what you do crosses to religion. There's no question about it. I mean, we're talking about heaven, right? Look, a lot of people, James, I'll just lay it out for you, think that what you do, being a medium, is absolute baloney. I mean, they just think that it's baloney that that nobody can talk to the dead, nobody can break that barrier. Lot of people don't even believe there is a barrier, and don't think that you go anywhere except down to the dirt. The worms crawl in, and the worms crawl out. I know. So, what do you say to the skeptics, the people, and there's plenty of skeptics, the people who say, " What a bunch of baloney, crystal ball stuff! It just flat can't be true." What do you say to these people? Anything at all?
+And yet, a lot of what you do crosses to religion. There's no question about it. I mean, we're talking about heaven, right? Look, a lot of people, James, I'll just lay it out for you, think that what you do, being a medium, is absolute baloney. I mean, they just think that it's baloney that that nobody can talk to the dead, nobody can break that barrier. Lot of people don't even believe there is a barrier, and don't think that you go anywhere except down to the dirt. The worms crawl in, and the worms crawl out. I know. So, what do you say to the skeptics, the people, and there's plenty of skeptics, the people who say, "What a bunch of baloney, crystal ball stuff! It just flat can't be true." What do you say to these people? Anything at all?
 
 [00:04:49] James Van Praagh:  
 Well, you know, you have to come from based on experiences, don't you? I mean, they really have to have the experience in order to judge it. Everyone tends to judge things before they have the experience. They don't understand something. What's the first thing they do? They judge it,
@@ -92,7 +92,7 @@ Right.
 Is there any attachment between what is buried under these headstones?
 
 [00:06:54] James Van Praagh:  
-No, but let me just go back real quickly. So I tell you real quick, funny things in my book. I note this in my book. One of my earliest childhood experiences about this stuff. I cut school with some friends of mine when I was about eight years old, and we went to a graveyard and we're sitting there having lunch. And so these two little kids, all three of us, saw these two little kids playing. A little girl, a little boy, about five and six years of age, and they were playing around the gravestone, a little bit away. And we looked at them, and I walked over. We said, " Look to see them." We walked over there, and they kind of disappeared. That we can find them, and we looked on the gravestone, and it was a little boy and girl, brother and sister, that died two years earlier, and they were buried there, and that was the very first experience I had with
+No, but let me just go back real quickly. So I tell you real quick, funny things in my book. I note this in my book. One of my earliest childhood experiences about this stuff. I cut school with some friends of mine when I was about eight years old, and we went to a graveyard and we're sitting there having lunch. And so these two little kids, all three of us, saw these two little kids playing. A little girl, a little boy, about five and six years of age, and they were playing around the gravestone, a little bit away. And we looked at them, and I walked over. We said, "Look to see them." We walked over there, and they kind of disappeared. That we can find them, and we looked on the gravestone, and it was a little boy and girl, brother and sister, that died two years earlier, and they were buried there, and that was the very first experience I had with
 
 [00:07:35] Art Bell:  
 Well, okay. See, that implies there's some sort of connection. I don't want to think that somehow. Many of us are when we die not buried but cremated or something else. So, is there a connection between our bodies and our afterlife? There is a connection.
@@ -230,7 +230,7 @@ Definitely, definitely, most definitely, I would say so. More so in some ways th
 When did you first find out that you were able to communicate across this dimensional barrier?
 
 [00:16:52] James Van Praagh:  
-Well, I was about let's see, 14 years ago. I went to a medium from England. A lady I was working with said to me, and I was just doing some work in an agent talent agency in a basement somewhere. She said, " Would you like to see a medium?" And I said, " What is that?" And she said, " He talks to the dead." And I didn't believe in it. I said, " Sure, let's go." It'd be a big laugh riot. And I walked in, and the first thing this man said to me was, " I see lights around you, and he said things about me which no one knew. He brought through an uncle that passed over, with a name, with details, and I was pretty blown away. And then he said to me, " You're going to start doing what I'm doing in two years." The spirit people were telling me this, and I said, " No way! I'm not trouble with the living. I want to talk to dead." He said, " You're going to," and I thought this is fascinating. You know, I was very fascinated with this, and the research, the scientist in me, wanted to find out more. So I read up on the subject about psychic phenomena, mediumship, life after death, NDEs, and I started meditating and started just playing with the psychic stuff. And I must tell you that I was like talking to some lady once, and I said, " I feel like there's a grandmother around you," and I gave the name, and I said, " Somewhere Idaho," and she goes, " Yes, my grandmother lived in Idaho, and I said she's showing me a rose petal footstool, and she said well she did needlepoint and she made a footstool with roses, you know, and it was at her feet all the time.
+Well, I was about let's see, 14 years ago. I went to a medium from England. A lady I was working with said to me, and I was just doing some work in an agent talent agency in a basement somewhere. She said, "Would you like to see a medium?" And I said, "What is that?" And she said, "He talks to the dead." And I didn't believe in it. I said, "Sure, let's go." It'd be a big laugh riot. And I walked in, and the first thing this man said to me was, " I see lights around you, and he said things about me which no one knew. He brought through an uncle that passed over, with a name, with details, and I was pretty blown away. And then he said to me, "You're going to start doing what I'm doing in two years." The spirit people were telling me this, and I said, "No way! I'm not trouble with the living. I want to talk to dead." He said, "You're going to," and I thought this is fascinating. You know, I was very fascinated with this, and the research, the scientist in me, wanted to find out more. So I read up on the subject about psychic phenomena, mediumship, life after death, NDEs, and I started meditating and started just playing with the psychic stuff. And I must tell you that I was like talking to some lady once, and I said, "I feel like there's a grandmother around you," and I gave the name, and I said, "Somewhere Idaho," and she goes, " Yes, my grandmother lived in Idaho, and I said she's showing me a rose petal footstool, and she said well she did needlepoint and she made a footstool with roses, you know, and it was at her feet all the time.
 
 [00:18:10] Art Bell:  
 So in other words, there was proof.
@@ -314,7 +314,7 @@ That is a feeling I can relate to. That's exactly what I felt. I felt this in a 
 Here we go.
 
 [00:24:12] James Van Praagh:  
-Here we go. And they said to me, " Love, why is it so difficult for the human race to learn about love? You have love all around you, everywhere in your world, yet you never use it."
+Here we go. And they said to me, "Love, why is it so difficult for the human race to learn about love? You have love all around you, everywhere in your world, yet you never use it."
 
 [00:24:27] Art Bell:  
 I think love is probably the strongest force in the universe. That's what I think.
@@ -341,7 +341,7 @@ Yes,
 That's why I do it because I feel a rush of energy when I do this work, which I cannot describe to you. How can you describe love? How can we describe it? It's like describing the wind.
 
 [00:25:55] Art Bell:  
-Oh, I'm glad you brought that up. One of the most interesting lines in the movie Contact, which I love so dearly, was when Jodie Foster was talking to this man of the cloth, and you know he asked her. In a moment of trying to get to the proof of things, he said, " Did you love your father?" And Jodie Foster said, " Oh yes, of course, deeply." And he said, " Prove it." She just stood there, wide-eyed. And of course, how do you prove that? There's no words that you can say that will prove that you love somebody. It's just something that is.
+Oh, I'm glad you brought that up. One of the most interesting lines in the movie Contact, which I love so dearly, was when Jodie Foster was talking to this man of the cloth, and you know he asked her. In a moment of trying to get to the proof of things, he said, "Did you love your father?" And Jodie Foster said, "Oh yes, of course, deeply." And he said, "Prove it." She just stood there, wide-eyed. And of course, how do you prove that? There's no words that you can say that will prove that you love somebody. It's just something that is.
 
 [00:26:38] James Van Praagh:  
 It just is. It's a different language. And now when you ask people about skeptics, what do I say to skeptics? What can I say to skeptics? How can I describe it? You can't describe these things. They're feelings. How can you describe feelings? How can you describe?
@@ -368,7 +368,7 @@ Tell about heaven.
 Yeah, that's right. Everybody wants to know about heaven. What lies on the other side? You've talked to people there; you must know.
 
 [00:27:48] James Van Praagh:  
-Sure. Well, in the book, I talk a little bit about that because I also, in the book, I bring through different sessions that I've done, and of course, and inevitably with a session, the spirit will talk about what they're living or what they're doing, and so forth. And I have found that the only way I could describe it is the Bible says, " My Father has a house with many mansions," and what that means are the various spiritual levels which exist, of which there are many, many levels. And we go to that level that we create based upon our life on the earth. Most everyday average people have no problem, no worry, because they'll go to a. At least, are decent human beings. They go to a decent place. It's a very real world. It's a very solid world because the energy, the molecules vibrate at a very, very, very fast speed. So when a spirit body, which vibrates at the same fast speed, leaves the dense physical, slow-moving earth,
+Sure. Well, in the book, I talk a little bit about that because I also, in the book, I bring through different sessions that I've done, and of course, and inevitably with a session, the spirit will talk about what they're living or what they're doing, and so forth. And I have found that the only way I could describe it is the Bible says, "My Father has a house with many mansions," and what that means are the various spiritual levels which exist, of which there are many, many levels. And we go to that level that we create based upon our life on the earth. Most everyday average people have no problem, no worry, because they'll go to a. At least, are decent human beings. They go to a decent place. It's a very real world. It's a very solid world because the energy, the molecules vibrate at a very, very, very fast speed. So when a spirit body, which vibrates at the same fast speed, leaves the dense physical, slow-moving earth,
 
 [00:28:41] Art Bell:  
 Yes,
@@ -428,7 +428,7 @@ And that's what they saw was that aura, and they interpreted that as wings, and 
 As a matter of fact, it's interesting you should mention auras because my guest this coming week on Dreamland is going to talk about auras. It's one of the most I've been searching for a guest on the subject for I don't know how long. Do you see auras?
 
 [00:31:25] James Van Praagh:  
-I see. Yes, I do see auras. I see auras, and I will tell you, it's stronger with certain people than other people, and it's very interesting because the aura, of course, records your thoughts, your you know, your feelings, your emotions, your mental state, your health state. And many times I'll see things. The color, for instance, I'll see a lot of green around someone around their neck area, their shoulder, and I'll say, " I'm having trouble your shoulder, neck, aren't you?" And they'll say, " Yes, I am. I have pain there."
+I see. Yes, I do see auras. I see auras, and I will tell you, it's stronger with certain people than other people, and it's very interesting because the aura, of course, records your thoughts, your you know, your feelings, your emotions, your mental state, your health state. And many times I'll see things. The color, for instance, I'll see a lot of green around someone around their neck area, their shoulder, and I'll say, "I'm having trouble your shoulder, neck, aren't you?" And they'll say, "Yes, I am. I have pain there."
 
 [00:31:49] Art Bell:  
 Green means pain.
@@ -650,7 +650,7 @@ Many, many, and I believe it's a lesson in love.
 A lot of them carry that guilt their whole life.
 
 [00:43:18] James Van Praagh:  
-Oh God! And I'll tell you a story that's very interesting. I work with some Philippine healers, and many times I've seen them open up women, you know, with their hands. They'll go right to the midsection and they pull out yards and yards of this red, sloppy stuff, solid, solid material. And what that is is it's the materialization of the guilt that this woman has carried with her all these years. I said, " Did you have an abortion?" Was yes. This is the materialization of that negative charge. You see, it has-it's a negative charge, and it has to be-it has to manifest physically in order to be taken out.
+Oh God! And I'll tell you a story that's very interesting. I work with some Philippine healers, and many times I've seen them open up women, you know, with their hands. They'll go right to the midsection and they pull out yards and yards of this red, sloppy stuff, solid, solid material. And what that is is it's the materialization of the guilt that this woman has carried with her all these years. I said, "Did you have an abortion?" Was yes. This is the materialization of that negative charge. You see, it has-it's a negative charge, and it has to be-it has to manifest physically in order to be taken out.
 
 [00:43:51] Art Bell:  
 You have seen these Filipino healers do this.
@@ -767,7 +767,7 @@ All right, here's somebody really taking on. He says, James says that his God is
 Oh, I love those Bible people.
 
 [00:51:02] Art Bell:  
-He is a God of love, but and the " but" is in capitals. He's also a God of justice. He does not tolerate certain things, like it or not. Some people will go to hell by their own choice, not God's. He only complies with your wishes.
+He is a God of love, but and the "but" is in capitals. He's also a God of justice. He does not tolerate certain things, like it or not. Some people will go to hell by their own choice, not God's. He only complies with your wishes.
 
 [00:51:21] James Van Praagh:  
 Interesting. Very interesting.
@@ -785,7 +785,7 @@ You know,
 Way beyond our comprehension.
 
 [00:52:10] Art Bell:  
-There's a lot of things about God that are beyond my comprehension. I mean, Saddam Hussein will say, " We're going to war, and God is on our side, and we'll be victorious." And we will say the very same thing, as will the Chinese, as will the Tibetans, as will anybody out there who goes to war. God is on their side.
+There's a lot of things about God that are beyond my comprehension. I mean, Saddam Hussein will say, "We're going to war, and God is on our side, and we'll be victorious." And we will say the very same thing, as will the Chinese, as will the Tibetans, as will anybody out there who goes to war. God is on their side.
 
 [00:52:30] James Van Praagh:  
 Sure, sure. And we start talking about religion and organized religion and so forth. And my way of saying or thinking about this is the following: I believe that, and I'm going to get flack for it, and that's fine. This is my way of thinking. I believe that most religions are man-made. They are man-made rules. The Bible is man-made. Okay.
@@ -887,7 +887,7 @@ This is going to sound really strange to you, I suppose, and to a lot of people 
 Sure.
 
 [00:59:01] Art Bell:  
-I think, and I know I can. In fact, that's all there is to it. I can telepathically talk to my wild cat, and he will suddenly just melt down and let me pet him, and is suddenly very calm, and this is normally a wild animal. And so somebody here, Irene in Montana, writes, " Art, please ask James if we will again see pets who have died and to whom we have been very, very attached."
+I think, and I know I can. In fact, that's all there is to it. I can telepathically talk to my wild cat, and he will suddenly just melt down and let me pet him, and is suddenly very calm, and this is normally a wild animal. And so somebody here, Irene in Montana, writes, "Art, please ask James if we will again see pets who have died and to whom we have been very, very attached."
 
 [00:59:29] James Van Praagh:  
 Yes, I mean, again, again, there's a chapter in my book about animals, and I can't tell you. I mean, it's so incredible the love bonds that that are there between the living and their pets. I mean, it's just incredible this bond.
@@ -896,13 +896,13 @@ Yes, I mean, again, again, there's a chapter in my book about animals, and I can
 Very strong.
 
 [00:59:44] James Van Praagh:  
-I had a demonstration once with 400, 500 people, and I went to this girl in the second row of the auditorium, and I said, " There's a lady standing here." And I said, " She's a grandmother," and she's from the mother side of the family. And I said, " This is a very odd thing," but she's giving you a cat, and it's a black and white cat, and she's handing this cat to you, and the girl broke down. I mean, completely broke down in tears. And I said, " What is the matter?" And she said, " When I was standing in line to come in here, I concentrated on my little cat. The cat got died last week. I had to put the cat down, and I just wanted to communicate with her."
+I had a demonstration once with 400, 500 people, and I went to this girl in the second row of the auditorium, and I said, "There's a lady standing here." And I said, "She's a grandmother," and she's from the mother side of the family. And I said, "This is a very odd thing," but she's giving you a cat, and it's a black and white cat, and she's handing this cat to you, and the girl broke down. I mean, completely broke down in tears. And I said, "What is the matter?" And she said, "When I was standing in line to come in here, I concentrated on my little cat. The cat got died last week. I had to put the cat down, and I just wanted to communicate with her."
 
 [01:00:22] Art Bell:  
 Yeah, I absolutely understand that. Boy, do I understand that.
 
 [01:00:25] James Van Praagh:  
-But the best part is, she said, and I understand why my grandmother gave me the brought the cat in. I said, " What is that?" She goes, " Well, when I when on the earth, my grandmother when she was alive, you know, as a little girl, she gave me this cat as a kitten. And now here is the grandmother in spirit giving her back her cat this way. And I've had examples of animals coming through. Oh, incredible! Even down to the detail. I once had a this girl came to me who was deaf, and she had a dog that would let her know someone's at the door and so forth. And the dog died. And again, this girl came to my office. I knew nothing about her. I didn't know who she wanted to contact whatsoever. And said, " There's a dog in the room here. It's a spirit dog." And I said, " It's very strange. It's talking about a red light." And she goes, " Yes, you know, understand it through the interpreter. Yes, I understand that." And I said, " The dog talks about you bringing it to the corner on Fridays, and getting milk and bread at the corner store, and used to tie it outside, and used to sit and wait for you." And she said, " Exactly right." And said, " It also talks about the red collar with it. Described the collar perfectly. See, I've had animals describe their death condition. I've had one animal say it had arthritis. Said, " Oh, the animal said it had arthritis in its legs, and you had to carry it up the steps." And the lady broke down. Said, " It's exactly right. Animals are pure. I mean, they have pure love. Look at the lessons they teach us in unconditional love."
+But the best part is, she said, and I understand why my grandmother gave me the brought the cat in. I said, "What is that?" She goes, " Well, when I when on the earth, my grandmother when she was alive, you know, as a little girl, she gave me this cat as a kitten. And now here is the grandmother in spirit giving her back her cat this way. And I've had examples of animals coming through. Oh, incredible! Even down to the detail. I once had a this girl came to me who was deaf, and she had a dog that would let her know someone's at the door and so forth. And the dog died. And again, this girl came to my office. I knew nothing about her. I didn't know who she wanted to contact whatsoever. And said, "There's a dog in the room here. It's a spirit dog." And I said, "It's very strange. It's talking about a red light." And she goes, "Yes, you know, understand it through the interpreter. Yes, I understand that." And I said, "The dog talks about you bringing it to the corner on Fridays, and getting milk and bread at the corner store, and used to tie it outside, and used to sit and wait for you." And she said, "Exactly right." And said, " It also talks about the red collar with it. Described the collar perfectly. See, I've had animals describe their death condition. I've had one animal say it had arthritis. Said, "Oh, the animal said it had arthritis in its legs, and you had to carry it up the steps." And the lady broke down. Said, "It's exactly right. Animals are pure. I mean, they have pure love. Look at the lessons they teach us in unconditional love."
 
 [01:01:48] Art Bell:  
 Oh, it's absolutely true. So then, animals have souls?
@@ -995,7 +995,7 @@ Sorry, Bill. I couldn't resist.
 Everyone has a sense of moving on when they're going to move on. You know, each soul grows when they're ready to grow, and they might not have an awareness about growing. There are those beings on that level of consciousness, and maybe not aware of the growth. There are people that passed over that don't even know they passed over. You know.
 
 [01:07:04] Art Bell:  
-All right, here's another one for you. Again, from the UK news, they're a rich source for all kinds of good things. Terrifying accounts of gravely ill people who claim to have been dragged virtually to the gates of hell by demons are to be studied scientifically for the first time by a British psychologist. The existence of so-called NDEs, which dying people report having mystical sensations before being resuscitated, now, widely accepted by doctors and scientists, and people, of course, like you, James. Their cause is unknown, but they typically involve a feeling of peace, followed by a sensation of floating up through a tunnel towards a bright light into a beautiful kingdom. But it is now becoming clear that for many people, NDEs are far from blissful. Instead of feeling of having a feeling floating upwards, they report being pulled down toward a pit inhabited by demons. And they are going to study this. Now, of course, when people have this, they don't report it. You don't come back and say, " Guess what? I just went to hell and came back." So you don't get a lot of reports of that. But apparently, a lot of people are now coming forward and fessing up,
+All right, here's another one for you. Again, from the UK news, they're a rich source for all kinds of good things. Terrifying accounts of gravely ill people who claim to have been dragged virtually to the gates of hell by demons are to be studied scientifically for the first time by a British psychologist. The existence of so-called NDEs, which dying people report having mystical sensations before being resuscitated, now, widely accepted by doctors and scientists, and people, of course, like you, James. Their cause is unknown, but they typically involve a feeling of peace, followed by a sensation of floating up through a tunnel towards a bright light into a beautiful kingdom. But it is now becoming clear that for many people, NDEs are far from blissful. Instead of feeling of having a feeling floating upwards, they report being pulled down toward a pit inhabited by demons. And they are going to study this. Now, of course, when people have this, they don't report it. You don't come back and say, "Guess what? I just went to hell and came back." So you don't get a lot of reports of that. But apparently, a lot of people are now coming forward and fessing up,
 
 [01:08:16] James Van Praagh:  
 And I would have to question that person's own belief system when you talk about demons and so forth. You know, I'd have to question that. I'd have to question who they were, what they were, what guilt they were carrying around with them, and it manifested possibly as that, demons, or they want to. I'd have to question their religious background. You know, I'd have to question all these things. You have to consider the source.
@@ -1181,7 +1181,7 @@ All right. Here's a blast from a born again.
 Okay,
 
 [01:18:47] Art Bell:  
-This guest of yours is a hypocrite and a pagan. His afterlife is spelled out in the Bible. He quoted, " My father's house has many mansions." He is grouped with magicians, astrologers, witches, and other sadly deluded and lied to people. That's I would say this comes straight from a born again.
+This guest of yours is a hypocrite and a pagan. His afterlife is spelled out in the Bible. He quoted, "My father's house has many mansions." He is grouped with magicians, astrologers, witches, and other sadly deluded and lied to people. That's I would say this comes straight from a born again.
 
 [01:19:11] James Van Praagh:  
 Yeah, I would like. Can they tell me what they really think? You know, it's so interesting how people judge. What are they better? They judge people that makes them better. That's okay. They like to empower themselves. They have to make the other person wrong, and judge them. You see, judge them. We all have our own truth, you know. Who are they to say?
@@ -1424,7 +1424,7 @@ So there really are angels.
 There are angels, but angels not with wings. Angels are your family that passed over. Angels are teachers that you knew, known before in lifetimes. Those are angels or guides. I always say angels are guides, the same thing.
 
 [01:27:30] Art Bell:  
-All right. John writes the following. Edgar Mitchell, the Apollo 14 astronaut I have interviewed many times, has said, " I see spirituality as a personal experience of divine reality. I see religion as believing in somebody else's experience of divine reality."
+All right. John writes the following. Edgar Mitchell, the Apollo 14 astronaut I have interviewed many times, has said, "I see spirituality as a personal experience of divine reality. I see religion as believing in somebody else's experience of divine reality."
 
 [01:27:48] James Van Praagh:  
 I couldn't say it better myself. I totally agree. Totally, totally agree.
@@ -1514,7 +1514,7 @@ All right. Listen, we're at the top of the hour. Are you tired or good to go?
 I'm good to go. I'm cleaning. I'm fine.
 
 [01:30:50] Art Bell:  
-Hold on, James. James Van Praagh is my guest. He is, without a doubt, the nation's number one spiritual medium, and he certainly has the number one bestseller right now, New York Times bestseller called " Talking to Heaven." I'm Art Bell, and this is Coast to Coast AM, talking not to heaven, but to a lot of earth. We'll be right back. James, you've taken quite a few hits this morning from those who describe themselves as born again. I've got, you know, a lot of faxes here from those folks, and I just got one from my friend Daryl that has to be the classic of all time. It says, " I have no problem with those that are born again. I would simply ask that they keep the afterbirth out of my face."
+Hold on, James. James Van Praagh is my guest. He is, without a doubt, the nation's number one spiritual medium, and he certainly has the number one bestseller right now, New York Times bestseller called "Talking to Heaven." I'm Art Bell, and this is Coast to Coast AM, talking not to heaven, but to a lot of earth. We'll be right back. James, you've taken quite a few hits this morning from those who describe themselves as born again. I've got, you know, a lot of faxes here from those folks, and I just got one from my friend Daryl that has to be the classic of all time. It says, "I have no problem with those that are born again. I would simply ask that they keep the afterbirth out of my face."
 
 [01:31:44] James Van Praagh:  
 That's great.
@@ -1646,7 +1646,7 @@ Yes, I would like to thank you both for taking everybody to the next level.
 Oh, great.
 
 [01:35:47] Caller 6 (Mike):  
-I would like to ask you, James, what would you tell everybody out there? You know, when you die, you know, people say, " Well, should you go to the light or you should you go to the darkness?" And I'll hang up for the answer.
+I would like to ask you, James, what would you tell everybody out there? You know, when you die, you know, people say, "Well, should you go to the light or you should you go to the darkness?" And I'll hang up for the answer.
 
 [01:35:58] Art Bell:  
 Oh, all right. Well, let me add to it. A very good friend of mine, James, named John Lear, who is the son of Bill Lear, who invented the Learjet. John's a good friend, and he was told, and passed on to me, that Art, he said, be careful when you pass away, when you die, you will have an opportunity to go to the light. But I have been told it's a trick that you should go to the darkness. That it's a trick, and that has preyed on my mind ever since he said it.
@@ -1664,7 +1664,7 @@ In light, you see. You're illuminated. You see where you're going. I told everyt
 Though you have no problem with that, it's straight to the light.
 
 [01:36:51] James Van Praagh:  
-That's right, to the light. You know, whenever when I first started doing this work, you know, like I told you earlier, that when I opened up, there were some strange beings around me, and whenever I would say, " Are you of God? Are you of the light?" It would, God, they'd be gone, dissipate right away.
+That's right, to the light. You know, whenever when I first started doing this work, you know, like I told you earlier, that when I opened up, there were some strange beings around me, and whenever I would say, "Are you of God? Are you of the light?" It would, God, they'd be gone, dissipate right away.
 
 [01:37:08] Art Bell:  
 And so you
@@ -1973,7 +1973,7 @@ Ah. Ah, good question. I once did. I used to work with the police, and I had to 
 Oh my God,
 
 [01:51:33] James Van Praagh:  
-Bury them and put leaves on top and boulders. I stopped doing that, but that was that, and I stopped doing it. I couldn't take it. It was too much for me. There was one situation I did a reading with, which was very very interesting. There was a someone that came to me, and it was the lady and her husband died. Now I didn't know this, but he came through. I said, " You think this was a suicide?" And he says, " It was not a suicide." And she was shocked. And said, " What are you talking about?" I said, " Well, your husband is talking to me that there were two men responsible for his death." And I said, " He's talking about diamonds, and there was a fight about diamonds, and you found him in a field, didn't you?" She says, " Yes." And there was a gun. Yes. What happened was this man, as we found out, was working. He worked in a jewelry exchange, and two coworkers were in some kind of a cahoots, and they killed him. Wow. Made it look like a suicide, and it's the information that was gathered from that. The police listened to it, and they were able to apprehend the two men and announce serving jail time.
+Bury them and put leaves on top and boulders. I stopped doing that, but that was that, and I stopped doing it. I couldn't take it. It was too much for me. There was one situation I did a reading with, which was very very interesting. There was a someone that came to me, and it was the lady and her husband died. Now I didn't know this, but he came through. I said, "You think this was a suicide?" And he says, "It was not a suicide." And she was shocked. And said, "What are you talking about?" I said, "Well, your husband is talking to me that there were two men responsible for his death." And I said, "He's talking about diamonds, and there was a fight about diamonds, and you found him in a field, didn't you?" She says, "Yes." And there was a gun. Yes. What happened was this man, as we found out, was working. He worked in a jewelry exchange, and two coworkers were in some kind of a cahoots, and they killed him. Wow. Made it look like a suicide, and it's the information that was gathered from that. The police listened to it, and they were able to apprehend the two men and announce serving jail time.
 
 [01:52:39] Art Bell:  
 That isn't that wild. So the answer is yes. Yeah. Yeah. Wow. West of the Rockies, you're on there with James Van Praagh. Hello.
@@ -2099,7 +2099,7 @@ Aha. Well, you are God. Okay. If you just know that you are God, and that God is
 Oh, she's gone. She's listening. Okay, good.
 
 [01:56:58] James Van Praagh:  
-What I would like her to do, and people can do this, they write " I love you" with their name. Okay, you put that on a mirror in the bathroom. You say it three times in the morning and three times at night when you're washing your face, brushing your teeth. Okay, what happens is the word " love," like I said earlier, is the fastest vibrational word we have. When you say that over and over again, it will start changing the energy field around you to one of the higher vibration of love, and you will begin. I've had people do this after like two or three weeks. You begin to feel very, very, very different, very self-confident, and it makes a major, major, profound change in one's life. How they feel about themselves.
+What I would like her to do, and people can do this, they write "I love you" with their name. Okay, you put that on a mirror in the bathroom. You say it three times in the morning and three times at night when you're washing your face, brushing your teeth. Okay, what happens is the word "love," like I said earlier, is the fastest vibrational word we have. When you say that over and over again, it will start changing the energy field around you to one of the higher vibration of love, and you will begin. I've had people do this after like two or three weeks. You begin to feel very, very, very different, very self-confident, and it makes a major, major, profound change in one's life. How they feel about themselves.
 
 [01:57:38] Art Bell:  
 Just one thing, James. When you do that, when you write on the mirror, for example, you must be sure to tell your partner in life what you're doing, right? Yeah.
@@ -2180,7 +2180,7 @@ Yes, a very good question. And let me mention the first divorce. Remember, you'r
 But in the afterworld, right? What would the bonding of those souls be? Would you be right?
 
 [02:02:17] James Van Praagh:  
-So let me. I'm going to go on to that. I've had many experiences where I've had sessions where I've had like children come. Their both parents have died. The parents were married for 50 or 60 years, and I would say to them, " Your mother and father are not together." And they say, " What are you talking about? They were loved, you know, 50 years, for God's sake." But no, they go to that level which is right for them, and when they've passed over, they're found that they were not at the same level. They might love each other, and that love still continues, but it doesn't mean they live together over there. You understand what I'm saying?
+So let me. I'm going to go on to that. I've had many experiences where I've had sessions where I've had like children come. Their both parents have died. The parents were married for 50 or 60 years, and I would say to them, "Your mother and father are not together." And they say, "What are you talking about? They were loved, you know, 50 years, for God's sake." But no, they go to that level which is right for them, and when they've passed over, they're found that they were not at the same level. They might love each other, and that love still continues, but it doesn't mean they live together over there. You understand what I'm saying?
 
 [02:02:49] Caller 14 (Dave):  
 Yes, I do.
@@ -2192,7 +2192,7 @@ And if someone was married to someone else, they will go to the person that is r
 Oh, do you believe just as we're looking for? Look. Through an eternity of experiences, we're perhaps also looking through an eternity of finding the soulmate that we're at the same level at.
 
 [02:03:08] James Van Praagh:  
-Yes, but you know it's so interesting. People think there's a soulmate. There are soulmates. It's not just one mate. There are soulmates, and we come back in this incarnation. When we go down here, we choose to come back on the earth. We come in group souls, almost like you say to your friend, " Let's go take a class in something." We come back with our friends and our family because we are also learning lessons with them and also tying up past karma with those individuals as well. We all come back at one time.
+Yes, but you know it's so interesting. People think there's a soulmate. There are soulmates. It's not just one mate. There are soulmates, and we come back in this incarnation. When we go down here, we choose to come back on the earth. We come in group souls, almost like you say to your friend, "Let's go take a class in something." We come back with our friends and our family because we are also learning lessons with them and also tying up past karma with those individuals as well. We all come back at one time.
 
 [02:03:37] Caller 14 (Dave):  
 But isn't that a little, to a certain extent, a little nihilist to think that by that, that love really doesn't necessarily mean anything here?

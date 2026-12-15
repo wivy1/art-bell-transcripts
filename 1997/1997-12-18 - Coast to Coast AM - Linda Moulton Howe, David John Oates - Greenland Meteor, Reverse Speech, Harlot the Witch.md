@@ -89,7 +89,7 @@ I do understand that for the sake of your family, you are restructuring the dire
 Yeah, I am a little bit. I'm. Well, see, I don't know. You know, my immediate reaction is to back right off on some of my controversial topics. But you know, I'm going to be playing TWA 800 reversal tonight. So, I mean, I want to back down on some of the more controversial stuff. But even though that's what I want to do, I'm still led to doing them. So it's hard to tell.
 
 [00:08:52] Art Bell:  
-All right. Let us give the audience a good example. I was on a talk show in Philadelphia the other day, right? And the famous Neil Armstrong statement, as he first stepped on the moon, was part of the opening sequence of the very popular morning show in Philadelphia on WPHT, our affiliate there. And it was really funny, David. He played that as part of sort of the opening of his show. And when we got into the interview, one of the first things I said is, " Hey, have your engineer go play that backwards and recover what he gets playing it backwards at a regular speed. And in the next break, come back and play it on the air." And they did, and the engineer's mind was completely blown. You know, I just happened to remember the Neil Armstrong statement as one of the more impressive things I've heard on reverse speech. Right, and it just it set off the whole interview. I mean, there was no denying it. So let us begin by introducing the audience to that now very famous Neil Armstrong statement. If you can do it, when he landed on the moon, what it is in forward and then reverse.
+All right. Let us give the audience a good example. I was on a talk show in Philadelphia the other day, right? And the famous Neil Armstrong statement, as he first stepped on the moon, was part of the opening sequence of the very popular morning show in Philadelphia on WPHT, our affiliate there. And it was really funny, David. He played that as part of sort of the opening of his show. And when we got into the interview, one of the first things I said is, "Hey, have your engineer go play that backwards and recover what he gets playing it backwards at a regular speed. And in the next break, come back and play it on the air." And they did, and the engineer's mind was completely blown. You know, I just happened to remember the Neil Armstrong statement as one of the more impressive things I've heard on reverse speech. Right, and it just it set off the whole interview. I mean, there was no denying it. So let us begin by introducing the audience to that now very famous Neil Armstrong statement. If you can do it, when he landed on the moon, what it is in forward and then reverse.
 
 [00:10:09] David John Oates:  
 Okay, all right, we've got it cued up now, and here is Neil Armstrong's very famous first words that we all know very very well.
@@ -98,7 +98,7 @@ Okay, all right, we've got it cued up now, and here is Neil Armstrong's very fam
 It's one small step for man, one giant leap for mankind.
 
 [00:10:25] David John Oates:  
-We've all heard that time and time again, but I wonder how many people have heard it in reverse, and I predict that over the next few years, what it says backwards will become just as famous as what it says forwards, and we'll run this in reverse at three different speeds for the new listeners. And literally backwards, he's saying, " Man will spacewalk." That's straight backwards. We'll just play that twice. Actually, we don't need to play it three times.
+We've all heard that time and time again, but I wonder how many people have heard it in reverse, and I predict that over the next few years, what it says backwards will become just as famous as what it says forwards, and we'll run this in reverse at three different speeds for the new listeners. And literally backwards, he's saying, "Man will spacewalk." That's straight backwards. We'll just play that twice. Actually, we don't need to play it three times.
 
 [00:10:55] Art Bell:  
 That's really correct. That is so clear, David, that you need not play it at the third slower speed. As a matter of fact, as the audience will note, as you get used to listening to reverse speech, you will hear it more clearly and more easily as time goes on. You've got to kind of calibrate your ears to it. I did that as a dispatcher, 911 dispatcher, and you now have to do it to participate in this program. At regular speed, play it in reverse, if you would, one more time.
@@ -140,7 +140,7 @@ At this time, she was seven months of age.
 All right,
 
 [00:13:59] David John Oates:  
-And she sees a tape player. She reaches out for it with interest. And backwards, she says, " What's that?" And again. And let's run that forwards and backwards. When I run this forwards and backwards, I want you to listen very carefully. There's a very definite G sound forwards, but when you run it in reverse, the G disappears. It is.
+And she sees a tape player. She reaches out for it with interest. And backwards, she says, "What's that?" And again. And let's run that forwards and backwards. When I run this forwards and backwards, I want you to listen very carefully. There's a very definite G sound forwards, but when you run it in reverse, the G disappears. It is.
 
 [00:14:29] Art Bell:  
 It is obviously what a child would do if you put something in front of them. If they could speak, they would say What's that? And you. And if the audience would listen very carefully, there is. We've talked about this many times. An ethereal sort of something to stand your hair on end, kind of sound that comes with the reversals of children before they can speak forward. Right. Go ahead and do it again.
@@ -296,7 +296,7 @@ Let me just run that that key section again.
 A gracious goodbye to an outgoing administration.
 
 [00:23:51] David John Oates:  
-And of course we all know what really happened to George Bush. He was fired. Reverse speech says, " You're fired." You're fired. Reversal. Yeah. Let me just run it.
+And of course we all know what really happened to George Bush. He was fired. Reverse speech says, "You're fired." You're fired. Reversal. Yeah. Let me just run it.
 
 [00:24:04] Art Bell:  
 All right, what David's doing is he's reversing these at three speeds. The first speed you're hearing is the regular speed, the same speed it was spoken forward, and he's only reversing this so those of you hearing it for the first time can kind of calibrate your ear.
@@ -329,7 +329,7 @@ I like the listen to the precise forward dialogue again where the reversal occur
 And what positions he's articulating?
 
 [00:25:55] David John Oates:  
-And on the same token, here's one. I don't even think I played this one on your program either. This is actually a classic video clip. Bill Clinton's giving a speech, and just momentarily his eyes glance down to this very attractive woman in the front row, battling discrimination against mental illness, caring for children of veterans who suffer from a terrible disease, and backwards he says, " Seize little breasts." Seize little breasts.
+And on the same token, here's one. I don't even think I played this one on your program either. This is actually a classic video clip. Bill Clinton's giving a speech, and just momentarily his eyes glance down to this very attractive woman in the front row, battling discrimination against mental illness, caring for children of veterans who suffer from a terrible disease, and backwards he says, "Seize little breasts." Seize little breasts.
 
 [00:26:25] Art Bell:  
 Ooh.
@@ -437,7 +437,7 @@ We'll find you. We will find you. I have that as a sole mission for the rest of 
 Sounds like something that O.J. Simpson said, and backwards we now fool you. We now fool you. God, we now fool you. And once more, we now fool you. I mean, this is a revolutionary dynamite technology, and it literally will shake the foundation stones of civilization as it gets out more and more.
 
 [00:31:48] Art Bell:  
-And for anybody sitting out there saying, " What a bunch of baloney," be my guest. Record any of this, play it back, and prove it to yourself.
+And for anybody sitting out there saying, "What a bunch of baloney," be my guest. Record any of this, play it back, and prove it to yourself.
 
 [00:31:59] David John Oates:  
 Oh, sure. All I'm doing is just running the tape straight backwards. There's no manipulation of soundtrack. There's no nothing. You can validate this very easily. If anyone wants to go to my website, I've got a whole site up. Which, by the way, we have a new site that's coming online tonight.
@@ -596,7 +596,7 @@ That's a very significant reversal to what's coming up. He simply says we have t
 We have the killer.
 
 [00:47:41] David John Oates:  
-We have the killer. Who is the killer? That's a very interesting question. Okay, and we'll move on to the next one now. And still, this is all in order in which they occurred. And here it is. This and here we have, and he's talking about the recovery of the terror from the ocean floor. Actually, see, Joe Cannon, NASA, who so expertly ran the and coordinated all the activities on the ocean, the dive, the recovery of all the material. And where he talks about the recovery of all the material, he says, " I erased them." We erased them.
+We have the killer. Who is the killer? That's a very interesting question. Okay, and we'll move on to the next one now. And still, this is all in order in which they occurred. And here it is. This and here we have, and he's talking about the recovery of the terror from the ocean floor. Actually, see, Joe Cannon, NASA, who so expertly ran the and coordinated all the activities on the ocean, the dive, the recovery of all the material. And where he talks about the recovery of all the material, he says, "I erased them." We erased them.
 
 [00:48:20] Art Bell:  
 Oh,
@@ -689,7 +689,7 @@ And one more reversal coming up on the TWA 800, and I want you to listen very ca
 See, I must tell you, I mean, I believe my ears, David, but I do not believe that we shot down. In other words, that statement, my God Almighty, that statement is suggesting, obviously, that we shot down, we murdered our own people, shot down our own plane, and I must tell you, David, I don't believe that.
 
 [00:53:57] David John Oates:  
-I have exactly the same struggles with that question as well, and you know I've had long talks with Richard Hoagland and other people about this, and I'm saying the same thing. Look, I'm hearing these reversals. They're as plain as day, as far as I can tell. They're using the words " we" constantly. We don't serve the law. We beat the crime. We flubbed the wing. We assassinated. And I'm going, why on earth? I mean, why? I know.
+I have exactly the same struggles with that question as well, and you know I've had long talks with Richard Hoagland and other people about this, and I'm saying the same thing. Look, I'm hearing these reversals. They're as plain as day, as far as I can tell. They're using the words "we" constantly. We don't serve the law. We beat the crime. We flubbed the wing. We assassinated. And I'm going, why on earth? I mean, why? I know.
 
 [00:54:25] Art Bell:  
 I'm absolutely willing to believe that a terrorist may have brought down this airplane with a missile. I'm willing to believe variations of that. I'm not willing to believe we killed that plane ourselves and those people. I just. So maybe your reversals would indicate some compliance with a cover-up, with regard to knowledge of who did do it. I can only hope.
@@ -758,7 +758,7 @@ Correct. Okay, now she's talking about she wants an opportunity to meet. I think
 They know who it is now, and they have an opportunity, and I welcome the opportunity. I am not going to bicker. I will not get into a rambling discussion about irrelevant things.
 
 [01:00:45] David John Oates:  
-She won't get into a rambling discussion. Reversal says, " Where's your gun? Why are you finished?" Where's not on my eyes finished. And again, where's not on my eyes finished. She's looking for a fight, you know. Where's not on my eyes finished.
+She won't get into a rambling discussion. Reversal says, "Where's your gun? Why are you finished?" Where's not on my eyes finished. And again, where's not on my eyes finished. She's looking for a fight, you know. Where's not on my eyes finished.
 
 [01:01:02] Art Bell:  
 I sense that the whole time I talk to her, an undertone of real serious anger.
@@ -776,13 +776,13 @@ And reversal is they'll force the venom. Force the venom. Force the venom. Force
 And it bothered quite a few people that Mark began to slowly disappear as I grow older. I still have it, but not in the fulfilment that it was at birth.
 
 [01:02:37] David John Oates:  
-And bear in mind, this was a birthmark. Yeah. And she says in reverse, " How terrible! I'll get that rapist." How it shall all get that rapist. God, that was. How it shall all get that rapist.
+And bear in mind, this was a birthmark. Yeah. And she says in reverse, "How terrible! I'll get that rapist." How it shall all get that rapist. God, that was. How it shall all get that rapist.
 
 [01:02:52] Art Bell:  
 Very clear, David.
 
 [01:02:53] David John Oates:  
-Yeah, exactly right. Let's do it one more time. How it shall all get that rapist. And then she says, " Serve my soul." There up myself. There up myself. There up myself. It would appear she. It really makes you wonder about the state of her soul. Yes, it does. And the mark and the rapist. Who was the rapist? If the mark was on her body.
+Yeah, exactly right. Let's do it one more time. How it shall all get that rapist. And then she says, "Serve my soul." There up myself. There up myself. There up myself. It would appear she. It really makes you wonder about the state of her soul. Yes, it does. And the mark and the rapist. Who was the rapist? If the mark was on her body.
 
 [01:03:21] Art Bell:  
 Does not surprise me.
@@ -824,7 +824,7 @@ Okay. Well, here we go. She's talking about the words of Christ.
 Many shall come unto me in that day, saying, Did I or did I not, or did I do these things in Thy name? Haven't I done all these great works in Thy name? Have not I believed in You? And He shall say unto them, Leave me, you worker of lawlessness.
 
 [01:06:01] David John Oates:  
-Now remember the reversal. I'll get that rapist. This one says, " Got under thy man, having a screw." Got under thy man, out in the school. Got under thy man, out in the school. You hear that one, okay?
+Now remember the reversal. I'll get that rapist. This one says, "Got under thy man, having a screw." Got under thy man, out in the school. Got under thy man, out in the school. You hear that one, okay?
 
 [01:06:15] Art Bell:  
 Too clearly, yes.
@@ -833,7 +833,7 @@ Too clearly, yes.
 Yeah, we'll do it once more. Got under thy man, out in the school, and that occurs right at the very end. This is actually on the words of Christ. I just want to run the end section again for you, please.
 
 [01:06:27] Harlot (recording):  
-I believe in you, and He shall say unto them, " Leave me, you worker of lawlessness."
+I believe in you, and He shall say unto them, "Leave me, you worker of lawlessness."
 
 [01:06:32] David John Oates:  
 And on the words of Christ, we have this, what I could only describe as a blasphemy. Got under thy man, out in the school. Okay. Now she's not all that. Not her reversals were what I could call totally evil. There is you know there is a touch of kindness in her. This reversal really tugged at my heart, and I didn't really know exactly what it meant till we got to the end of the interview.
@@ -887,13 +887,13 @@ And if that won't bring tears to your eyes, I interviewed Father Malachi Martin.
 Yeah.
 
 [01:09:32] Art Bell:  
-And I brought this up to him and I said, Good Lord, Father, how would it be possible that any adult could take a child and be sure and ensure a child would go to hell? And I expected him to say, " Well, of course, that could not be done."
+And I brought this up to him and I said, Good Lord, Father, how would it be possible that any adult could take a child and be sure and ensure a child would go to hell? And I expected him to say, "Well, of course, that could not be done."
 
 [01:09:49] David John Oates:  
 Yeah.
 
 [01:09:50] Art Bell:  
-Instead, he said, " I'm sorry to tell you, Art, it could be done, has been done."
+Instead, he said, "I'm sorry to tell you, Art, it could be done, has been done."
 
 [01:09:56] David John Oates:  
 And you know, I've got some reversals to play you on this, that, or even worse than this. It gets pretty rough towards the middle of the transcript. Let's run this whole forwards again. I'm like Tom's breaking out in a sweat.
@@ -980,7 +980,7 @@ Yep. Very interesting.
 One moment. I have interviewed. If you've been a listener to the program, you know I've interviewed Malachi Martin, a Catholic priest. I advisor to popes way up in the Catholic Church.
 
 [01:12:48] David John Oates:  
-And reversal, see if you're faking. You're faking. You're faking. You're faking. And you know what you just said bears out over and over and over again. There's not a week that goes by in my session work with my clients. You know, I use this in therapy, as you know, and there's not a week that goes by where I don't find reversals where people say, " Oh my gosh, that's exactly what's going on. That is what I was thinking at the time I was speaking."
+And reversal, see if you're faking. You're faking. You're faking. You're faking. And you know what you just said bears out over and over and over again. There's not a week that goes by in my session work with my clients. You know, I use this in therapy, as you know, and there's not a week that goes by where I don't find reversals where people say, "Oh my gosh, that's exactly what's going on. That is what I was thinking at the time I was speaking."
 
 [01:13:16] Art Bell:  
 And well, I you know it's always hard to, I it's impossible to say that for somebody else and to know what they were thinking. You can see the congruence and you know between the forward and the reversal.
@@ -1244,7 +1244,7 @@ Well, that's enough for me.
 It's enough for me too. I this is of all the projects you have given me to do reversals on ranging from NASA to Victor to I mean we've done a lot over the year. This was the toughest one I've had to do. It I really had to force myself to go to the tape player to do it as you know you asked me a few weeks ago and it took me a long time to get to it because it's just been a tough one to do. See, when you do tapes, when you're actually doing the reversals, as much as you try to be objective and not get into it, unfortunately you really do. The reversals take on a life of their own sometimes, and I find myself deeply affected by some of these reversals.
 
 [01:32:31] Art Bell:  
-And how could you not be? All right, David. Hang tight. We're at the bottom of the hour. That, folks, was Harlot, and that was enough for me. How about you? We will take some calls, and we will get ready. Cause boy, have I got something for you. It occurred actually, fortunately, I know exactly when it occurred during the reversals of Harlot, and just before the bottom of the hour, the weirdest thing that I've ever seen just happened. Get ready. If you have access to the internet, let me tell the audience we have on my website something called a webcam. I have three cameras in my studio. One, two, three, and one takes a side shot, one takes a front shot, and one takes a shot from not quite in reverse, but toward the back of the room, toward the front of the studio. Let's see, this shot that I'm talking about now would have been the side shot. It was taken at, according to this, 1:26 and 21 seconds. In other words, about 10 minutes ago. And, you know, I have a monitor here, and we were getting these reversals on Harlot, and I happened to glance up at my own photograph, the one it took, and I said, " What in the hell is that?" And I quickly reached over and froze the photograph, and stopped the sequence. And I called Keith during the break here. Keith Rowland, my webmaster. And I said, Keith, would you do me a favor and take a look at that photograph? Now I'm a smoker, all right. I smoke cigarettes and I don't apologize for it. All the anti-smokers, you can go pound dirt. I smoke. That's the way it is. Maybe one day I'll quit. I don't know. But I was not smoking in this photograph. And there is, God, if you look at this photograph of me, around the whole top part of my head, there is something utterly indecipherable. Had I been smoking, you would have seen the trail of smoke obviously going up there. I've had Keith save this photograph. You go see what you think of it yourself. It's the damnedest thing I've ever seen. I had to. I just barely caught it and froze it. Again, this photograph was taken by my webcam at 1:26 and 21 seconds, 12/19/97. Because we've got the date stamp and the time stamp at the bottom. You go take a look at that yourself. Go to my website right now. And David Oates, if you happen to be out there and you can get on the web, do it now. Go to www- and I think what's happening is right now we're really loading up on the server. Take a look at that photo. If you don't get it now, I'm going to leave that there tonight. I'm not going to turn the live cam back on right now. I'm going to leave that up. So go take a look at that photograph. It was just taken, and it is. Get up there and take a look. On the left hand side, you'll see Studio cam. Just click on it and you'll see that photograph. I hope if we haven't created too much congestion on the net, it's freaky, really freaky. Absolutely fresh flowers is here's an.
+And how could you not be? All right, David. Hang tight. We're at the bottom of the hour. That, folks, was Harlot, and that was enough for me. How about you? We will take some calls, and we will get ready. Cause boy, have I got something for you. It occurred actually, fortunately, I know exactly when it occurred during the reversals of Harlot, and just before the bottom of the hour, the weirdest thing that I've ever seen just happened. Get ready. If you have access to the internet, let me tell the audience we have on my website something called a webcam. I have three cameras in my studio. One, two, three, and one takes a side shot, one takes a front shot, and one takes a shot from not quite in reverse, but toward the back of the room, toward the front of the studio. Let's see, this shot that I'm talking about now would have been the side shot. It was taken at, according to this, 1:26 and 21 seconds. In other words, about 10 minutes ago. And, you know, I have a monitor here, and we were getting these reversals on Harlot, and I happened to glance up at my own photograph, the one it took, and I said, "What in the hell is that?" And I quickly reached over and froze the photograph, and stopped the sequence. And I called Keith during the break here. Keith Rowland, my webmaster. And I said, Keith, would you do me a favor and take a look at that photograph? Now I'm a smoker, all right. I smoke cigarettes and I don't apologize for it. All the anti-smokers, you can go pound dirt. I smoke. That's the way it is. Maybe one day I'll quit. I don't know. But I was not smoking in this photograph. And there is, God, if you look at this photograph of me, around the whole top part of my head, there is something utterly indecipherable. Had I been smoking, you would have seen the trail of smoke obviously going up there. I've had Keith save this photograph. You go see what you think of it yourself. It's the damnedest thing I've ever seen. I had to. I just barely caught it and froze it. Again, this photograph was taken by my webcam at 1:26 and 21 seconds, 12/19/97. Because we've got the date stamp and the time stamp at the bottom. You go take a look at that yourself. Go to my website right now. And David Oates, if you happen to be out there and you can get on the web, do it now. Go to www- and I think what's happening is right now we're really loading up on the server. Take a look at that photo. If you don't get it now, I'm going to leave that there tonight. I'm not going to turn the live cam back on right now. I'm going to leave that up. So go take a look at that photograph. It was just taken, and it is. Get up there and take a look. On the left hand side, you'll see Studio cam. Just click on it and you'll see that photograph. I hope if we haven't created too much congestion on the net, it's freaky, really freaky. Absolutely fresh flowers is here's an.
 
 [01:37:03] David John Oates:  
 I am and looking at that photo, that's pretty creepy. You know, and I got to tell you, I've had some. The last four weeks of my life have been absolutely bizarre, and I don't know whether that's connected with doing the reversals on this tape or not. But I've had tensions and chaos for no reason, just spring up out of nowhere. Strange odors in my house. Just it's been very bizarre. I'm very glad to be done with this harlot tape. I can.
@@ -1415,7 +1415,7 @@ Yeah, quite amazing stuff. Let's look at a couple more of these NASA reversals. 
 You don't have a whole lot of pixels covering it, so you know these aren't the best pictures that that you can make some kind of a determination.
 
 [01:49:08] David John Oates:  
-And they obviously wonder what's going on there. Now, this is two reversals I've got back to back here, so there's actually normally there's a little bit of gibberish separating these reversals, but I've just spliced it. This one says, " Worst thing, are they hiding a fort?" It's two reversals with just a second or two of gibberish in between them. Right thing. How the hiding a fort? What? For what? And you know, it's a question. The worst thing, worst possible case scenario. What is there on the face of Mars? Who are they? Are they hiding a fort? It just raises all sorts of interesting questions. And let's just look at one more reversal on that line. And if we've got time, we can look at some other Mars reversals. We had some classic ones over the years, over the months. And this next one is also about the base on Mars, and we're just loading that up right now. And here we go.
+And they obviously wonder what's going on there. Now, this is two reversals I've got back to back here, so there's actually normally there's a little bit of gibberish separating these reversals, but I've just spliced it. This one says, "Worst thing, are they hiding a fort?" It's two reversals with just a second or two of gibberish in between them. Right thing. How the hiding a fort? What? For what? And you know, it's a question. The worst thing, worst possible case scenario. What is there on the face of Mars? Who are they? Are they hiding a fort? It just raises all sorts of interesting questions. And let's just look at one more reversal on that line. And if we've got time, we can look at some other Mars reversals. We had some classic ones over the years, over the months. And this next one is also about the base on Mars, and we're just loading that up right now. And here we go.
 
 [01:50:15] NASA Spokesman (recording):  
 And for the record, I think it's interesting that if you look at some Mars pictures, you find Kermit the Frog and a couple smiley faces on Mars. Personally, I've never been convinced with it.
@@ -1436,7 +1436,7 @@ All right, go right ahead.
 Then set even greater land distance rover records on Mars by going a full six meters in autonomous fashion, as will be described later, over to this region behind these two rocks named Calvin and Hob.
 
 [01:52:19] David John Oates:  
-Two reversals here. The first one says, " Reveal the dark city." Reveal the dark city. Reveal the dark city.
+Two reversals here. The first one says, "Reveal the dark city." Reveal the dark city. Reveal the dark city.
 
 [01:52:26] Art Bell:  
 Yeah.
@@ -1694,7 +1694,7 @@ This is Pam in Memphis.
 Okay.
 
 [02:07:41] Caller 5 (Pam):  
-I had two thoughts about reversals. The one, the guy that was just talked about, you know, he just couldn't understand his own reversal. As soon as that was played, I was going. He was thinking about how could anybody, you know, be on the side of the beast, and I really feel like he was, you know, thinking about Satan, you know, about this lady, and he really did believe she was that. The other one where. Says something about something out there. To me, it sounded like she's saying, " Yes, this is out there, meaning Satanists and witchcraft."
+I had two thoughts about reversals. The one, the guy that was just talked about, you know, he just couldn't understand his own reversal. As soon as that was played, I was going. He was thinking about how could anybody, you know, be on the side of the beast, and I really feel like he was, you know, thinking about Satan, you know, about this lady, and he really did believe she was that. The other one where. Says something about something out there. To me, it sounded like she's saying, "Yes, this is out there, meaning Satanists and witchcraft."
 
 [02:08:34] David John Oates:  
 Which particular reverse?

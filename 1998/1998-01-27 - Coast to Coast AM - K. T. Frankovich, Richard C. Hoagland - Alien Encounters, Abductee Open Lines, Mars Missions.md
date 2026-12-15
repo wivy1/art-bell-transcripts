@@ -350,7 +350,7 @@ I mean, like, well, I mean, like, something smacking us, like maybe a fragment f
 Well, yeah, but that it would make more sense for us to be going outbound if that was true to stop anything like that, not to shut everything down. I think that's very suspicious.
 
 [00:13:44] Caller 4 (Jason):  
-Yeah, I mean, they're not going to. If something's going to come hurt the Earth, they're not going to warn us. Saying, " Well, you have ten days to live. Have fun."
+Yeah, I mean, they're not going to. If something's going to come hurt the Earth, they're not going to warn us. Saying, "Well, you have ten days to live. Have fun."
 
 [00:13:49] Art Bell:  
 No, they wouldn't do that. No question about that. They wouldn't do that. They would not warn us. I've always known that. Heck, listen to the news of objects that have come close to the planet. We hear about them as they have passed. You know, Earth had a close call yesterday, or the day before. Always after they have passed. The one that gets you. The one that comes straight on, of course, you're not going to see. On my abduction line, you are on the air. Hello.
@@ -416,7 +416,7 @@ And we started running and the next thing I knew I was this. This was a Sunday. 
 I think you've got your radio on. That makes it really hard. You turn off your radio. Shut it off all the way. Yeah.
 
 [00:16:46] Caller 5 (Pete):  
-Okay. I was standing. This is like on a Thursday. I'm standing in my grandmother's kitchen, and I started to realize she's standing there talking to me and going, " You've been a zombie for four days. What in the world is wrong with you?"
+Okay. I was standing. This is like on a Thursday. I'm standing in my grandmother's kitchen, and I started to realize she's standing there talking to me and going, "You've been a zombie for four days. What in the world is wrong with you?"
 
 [00:17:00] Art Bell:  
 In other words, you were actually physically present, but catatonic.
@@ -512,7 +512,7 @@ It began very unexpectedly. I lived in an apartment complex right on the Lime Gr
 Okay.
 
 [00:22:31] K. T. Frankovich:  
-I had spotted this apartment because it was fairly isolated, and I wanted to move back there. I had mentioned it to several of my neighbors, and each time I did, I was always warned, " Don't go in the Grove. Strange things happen there." Well, I didn't really give that much thought, and then quite unexpectedly, the apartment opened up, and I moved back there. And I noticed the day that I moved in, scrawled on the front door facing the Grove, was an inscription which read, " May God protect us." I didn't give that much thought. I just thought, well, perhaps somebody religious was living back here.
+I had spotted this apartment because it was fairly isolated, and I wanted to move back there. I had mentioned it to several of my neighbors, and each time I did, I was always warned, "Don't go in the Grove. Strange things happen there." Well, I didn't really give that much thought, and then quite unexpectedly, the apartment opened up, and I moved back there. And I noticed the day that I moved in, scrawled on the front door facing the Grove, was an inscription which read, "May God protect us." I didn't give that much thought. I just thought, well, perhaps somebody religious was living back here.
 
 [00:23:14] Art Bell:  
 Sure.
@@ -764,7 +764,7 @@ Okay, I can add a comment to that. I can understand that comment. If you look at
 Exactly.
 
 [00:39:34] K. T. Frankovich:  
-And yes, this creature does have that type of look to it. On top of which, there is nothing that we have to identify this with mentally. I mean, if I had seen a snake, even though I had not seen that species before, I could have said, " Oh, this is a snake."
+And yes, this creature does have that type of look to it. On top of which, there is nothing that we have to identify this with mentally. I mean, if I had seen a snake, even though I had not seen that species before, I could have said, "Oh, this is a snake."
 
 [00:39:52] Art Bell:  
 No point of reference.
@@ -786,7 +786,7 @@ Well, it wasn't mine.
 All right, so you stood there and-
 
 [00:43:34] K. T. Frankovich:  
-I had no thought of it, no conscious thought whatsoever. The next thing I found myself doing was tugging both leashes. The dogs stood up immediately, and I turned and kept on walking as if nothing had occurred. Now, when I took about fifteen steps away from this sight, I stopped dead cold in my tracks. In fact, I said out loud, " I hope you can swear on this program." I said, " What the hell was I looking at?" You can say that. Thank you. At that point, I tugged both leashes and I ran back as fast as I could with the dogs, and they were very excited because they were running. Right. Now it was my intention when I got back there to sit down on the ground, because if you're familiar with observing wildlife, this is an action which is not aggressive. Right. You want to be still and.
+I had no thought of it, no conscious thought whatsoever. The next thing I found myself doing was tugging both leashes. The dogs stood up immediately, and I turned and kept on walking as if nothing had occurred. Now, when I took about fifteen steps away from this sight, I stopped dead cold in my tracks. In fact, I said out loud, "I hope you can swear on this program." I said, "What the hell was I looking at?" You can say that. Thank you. At that point, I tugged both leashes and I ran back as fast as I could with the dogs, and they were very excited because they were running. Right. Now it was my intention when I got back there to sit down on the ground, because if you're familiar with observing wildlife, this is an action which is not aggressive. Right. You want to be still and.
 
 [00:44:34] Art Bell:  
 Right,
@@ -858,7 +858,7 @@ Now, I can see this tunnel coming up in my peripheral vision as we were running.
 I would think your dogs would have reacted to that too.
 
 [00:51:23] K. T. Frankovich:  
-I didn't. I can't. I don't have any memory of that. I know that they were running right with me. I don't. I wasn't looking at how they were reacting. When I hit that smell, you have to remember, I was aimed and going right for that tunnel right behind him. I mean, I was going to run with this creature. When I hit that wall, it knocked me to my senses. Right, literally knocked me, and I said, " My God, what am I doing?" I knew, but I can't tell you how I knew. But I did know there were others like him very near. I knew I was outnumbered. I also realized that I was in a grove. I was very isolated area. It was just starting to get dark. No one could have heard me. No one knew where I was. And it was like, " You idiot! What are you doing?" Was that moment of truth? I literally turned while I was running, and ran the opposite direction. I must have run a good mile and a half through that grove.
+I didn't. I can't. I don't have any memory of that. I know that they were running right with me. I don't. I wasn't looking at how they were reacting. When I hit that smell, you have to remember, I was aimed and going right for that tunnel right behind him. I mean, I was going to run with this creature. When I hit that wall, it knocked me to my senses. Right, literally knocked me, and I said, "My God, what am I doing?" I knew, but I can't tell you how I knew. But I did know there were others like him very near. I knew I was outnumbered. I also realized that I was in a grove. I was very isolated area. It was just starting to get dark. No one could have heard me. No one knew where I was. And it was like, "You idiot! What are you doing?" Was that moment of truth? I literally turned while I was running, and ran the opposite direction. I must have run a good mile and a half through that grove.
 
 [00:52:41] Art Bell:  
 Now you're cooking. That's what I would have done.
@@ -870,7 +870,7 @@ Right, I'm cooking, boy. I'm running as fast as I can. I went, ran all the way u
 And yet, you reported this at that time to nobody.
 
 [00:53:31] K. T. Frankovich:  
-No, I walked in. I can remember. I walked in this apartment. My heart is racing. My adrenaline is pumping, and it's like, who are you going to call, the Ghostbusters? Right. You can't call the police. Ah, you can't very well pick up the phone and say, " Hi, mom. I got to tell you something." No. And yet, it is the most phenomenal thing that has just happened. I paced around the apartment for a few minutes, and I have a friend that I had met several years before. Her name is Linda, and I remembered that at one point, Linda had told me this was many years ago. She and her husband had been driving late one night in a region not too far from Gulf Breeze. They spotted a UFO, which came directly over their car. Their car stopped. They were paralyzed with fear. A beam of light came down, and then there is something like three and a half to four hours missing time. I remembered that she had told me this in confidence, and at the time, I was fascinated with it, but it never went any further than that. So she was the person I called.
+No, I walked in. I can remember. I walked in this apartment. My heart is racing. My adrenaline is pumping, and it's like, who are you going to call, the Ghostbusters? Right. You can't call the police. Ah, you can't very well pick up the phone and say, "Hi, mom. I got to tell you something." No. And yet, it is the most phenomenal thing that has just happened. I paced around the apartment for a few minutes, and I have a friend that I had met several years before. Her name is Linda, and I remembered that at one point, Linda had told me this was many years ago. She and her husband had been driving late one night in a region not too far from Gulf Breeze. They spotted a UFO, which came directly over their car. Their car stopped. They were paralyzed with fear. A beam of light came down, and then there is something like three and a half to four hours missing time. I remembered that she had told me this in confidence, and at the time, I was fascinated with it, but it never went any further than that. So she was the person I called.
 
 [00:54:53] Art Bell:  
 Somebody who would at least understand
@@ -894,7 +894,7 @@ So I called this individual, and I we were on the phone for quite a while that n
 Have you had any artist do a rendition? I mean, you are so descriptive about the creature, both the creatures, that it seems to me, you could sit down with an artist and come up with a rendition of what you saw.
 
 [00:55:35] K. T. Frankovich:  
-There are two sketches that I did in Unknown Magazine, this magazine that is coming out, hitting the stands. I did them both. One is of this being alone, as I looked at him right away, and the second one is the being with the creatures. Now, I accidentally forgot to tell you one other thing that occurred while we were running down this grove together. While we were running, I distinctively heard over and over and over again through telepathy, and it was said as one word, " biente, biente." I am not Spanish. I am not Italian. I don't speak any other languages but English. I understood that that word meant welcome, come hither. It was like a come on. Like I said, I can't verify what language that is, Art. I don't speak any other languages besides the English language.
+There are two sketches that I did in Unknown Magazine, this magazine that is coming out, hitting the stands. I did them both. One is of this being alone, as I looked at him right away, and the second one is the being with the creatures. Now, I accidentally forgot to tell you one other thing that occurred while we were running down this grove together. While we were running, I distinctively heard over and over and over again through telepathy, and it was said as one word, "biente, biente." I am not Spanish. I am not Italian. I don't speak any other languages but English. I understood that that word meant welcome, come hither. It was like a come on. Like I said, I can't verify what language that is, Art. I don't speak any other languages besides the English language.
 
 [00:56:39] Art Bell:  
 Well, we've got lots of people out there who do. Katie, I want to hold you over for a few moments after the top of the hour and sort of finish this up. So stay right where you are.
@@ -956,7 +956,7 @@ Absolutely.
 Presented you with a card with the White House.
 
 [01:03:52] K. T. Frankovich:  
-Absolutely. Yeah, it was a regular. Let me just finish this second encounter very quickly. Sure. There going to the to government agents because there's something here that I has always fascinated me about this. While we had our hands up in the air, I perceived through telepathy very strong over and over again the words " protector of life." And it was in English, " protector of life."
+Absolutely. Yeah, it was a regular. Let me just finish this second encounter very quickly. Sure. There going to the to government agents because there's something here that I has always fascinated me about this. While we had our hands up in the air, I perceived through telepathy very strong over and over again the words "protector of life." And it was in English, "protector of life."
 
 [01:04:22] Art Bell:  
 Protector of life.
@@ -974,7 +974,7 @@ I put my hand down, and so did she. And after several moments, I observed her tu
 Right.
 
 [01:04:53] K. T. Frankovich:  
-With the little one, and I said to Linda at this point, " Linda, they've just left. Hold on, I'm going outside. I want to see if they're still there." Of course, Linda is having a heart attack. Like, oh my god, I can't stand this. But I did go outside, and there was nothing. They were gone.
+With the little one, and I said to Linda at this point, "Linda, they've just left. Hold on, I'm going outside. I want to see if they're still there." Of course, Linda is having a heart attack. Like, oh my god, I can't stand this. But I did go outside, and there was nothing. They were gone.
 
 [01:05:12] Art Bell:  
 Not even any tracks?
@@ -992,7 +992,7 @@ Well, you couldn't see it was at night.
 All right, all right, we're going to have to hurry here. How in the world? Who came to see you, and how did they know to come and see you?
 
 [01:05:24] K. T. Frankovich:  
-They didn't come to the apartment. What happened within? I would say two days. I was in that grove again, and I looked up and saw this black government car coming towards me, which startled me because I wasn't used to seeing people in the grove. There were two men in the car. They were dressed in business suits. They pulled up right next to me. Of course, I had the dogs with me, and they rolled down the window. And the first question out of their mouth was, " Have you ever seen anything strange in this grove?" And I said I played dumb. I said, " What do you mean, strange? I saw a wild goose here one time." And they said, " No, you would know what we meant. You would absolutely know what we meant." Now they tried very hard to get me to tell them if I had ever seen anything. They asked my name. They took my phone number. They gave me their business card, and on this card it had a telephone number. They put their beeper number on it and instructed me to call them any time a day or night. And in the right hand corner of this card was a raised emblem of the White House, but that emblem was in gold. In other words, the White House was gold.
+They didn't come to the apartment. What happened within? I would say two days. I was in that grove again, and I looked up and saw this black government car coming towards me, which startled me because I wasn't used to seeing people in the grove. There were two men in the car. They were dressed in business suits. They pulled up right next to me. Of course, I had the dogs with me, and they rolled down the window. And the first question out of their mouth was, "Have you ever seen anything strange in this grove?" And I said I played dumb. I said, "What do you mean, strange? I saw a wild goose here one time." And they said, "No, you would know what we meant. You would absolutely know what we meant." Now they tried very hard to get me to tell them if I had ever seen anything. They asked my name. They took my phone number. They gave me their business card, and on this card it had a telephone number. They put their beeper number on it and instructed me to call them any time a day or night. And in the right hand corner of this card was a raised emblem of the White House, but that emblem was in gold. In other words, the White House was gold.
 
 [01:06:44] Art Bell:  
 Right.
@@ -1300,7 +1300,7 @@ So the fact that Carl Pilcher, head of Solar System Exploration at headquarters,
 Van Flandern's new courage and everything else taken into consideration. No matter whose discovery it is, how likely is it, in your opinion, now, Richard, that these objects, the face, the other objects in the Cydonia region, are simply not natural? Were put there by somebody from somewhere.
 
 [01:34:12] Richard C. Hoagland:  
-Years ago, I passed that threshold. There's no doubt in my mind that we're dealing with an artificial complex, and one of the reasons is because of what Pathfinder found. I mean, Pathfinder landed in the middle of a second city, but that's a whole other discussion. The point is that I have tried to tell through various sources these people in that meeting, including Tom, that don't get their hopes up. That even in promising DiPietro he'd get the nod, there was a part of me which said, " Wait a minute! This is not going down the way the 20 years leading up to it have mandated." We should look at this, and I've tried to caution them not to get their hopes up. Well, this letter from you know Mr. Wisniewski, the acting administrator for Space Flight, effectively
+Years ago, I passed that threshold. There's no doubt in my mind that we're dealing with an artificial complex, and one of the reasons is because of what Pathfinder found. I mean, Pathfinder landed in the middle of a second city, but that's a whole other discussion. The point is that I have tried to tell through various sources these people in that meeting, including Tom, that don't get their hopes up. That even in promising DiPietro he'd get the nod, there was a part of me which said, "Wait a minute! This is not going down the way the 20 years leading up to it have mandated." We should look at this, and I've tried to caution them not to get their hopes up. Well, this letter from you know Mr. Wisniewski, the acting administrator for Space Flight, effectively
 
 [01:34:57] Art Bell:  
 Quarantining mankind.
@@ -1348,7 +1348,7 @@ In that deep, deep, dark, forever night crater where it's cold trapped, then a M
 Yes,
 
 [01:38:22] Richard C. Hoagland:  
-He sat there on the show with Ted, and he said, " If there is water, it makes human occupation of the moon much, much easier." In fact, he even said something else, which was bizarre because it makes no sense at all. He said it opens up the prospect, albeit small, of life, which makes no sense at all because you're not going to have microbes living on the moon. The only life that water on the moon would open up would be colonization, the kind of thing that we've been looking at now for several years. So, what was Doctor Sagan trying to say a few days before he left us, this letter is so antithetical to what NASA has been telling us. I mean, this $63 million mission is supposed to go there and assay the resources of the moon, not just for science, not just for the lunar selenologists to figure out how the moon got there and how it evolved, but primarily in the minds of a lot of people, Houston in particular, for moon base studies. There are actually ongoing plans that Dr. Goldin has set in motion, and suddenly, if this gentleman is correct, days before they even got there, the rug is yanked out from all those plans because it doesn't matter how much water there is if you don't have the vehicles in the pipeline, the development of a technology to go and make use of it, it means nothing, nothing at all.
+He sat there on the show with Ted, and he said, "If there is water, it makes human occupation of the moon much, much easier." In fact, he even said something else, which was bizarre because it makes no sense at all. He said it opens up the prospect, albeit small, of life, which makes no sense at all because you're not going to have microbes living on the moon. The only life that water on the moon would open up would be colonization, the kind of thing that we've been looking at now for several years. So, what was Doctor Sagan trying to say a few days before he left us, this letter is so antithetical to what NASA has been telling us. I mean, this $63 million mission is supposed to go there and assay the resources of the moon, not just for science, not just for the lunar selenologists to figure out how the moon got there and how it evolved, but primarily in the minds of a lot of people, Houston in particular, for moon base studies. There are actually ongoing plans that Dr. Goldin has set in motion, and suddenly, if this gentleman is correct, days before they even got there, the rug is yanked out from all those plans because it doesn't matter how much water there is if you don't have the vehicles in the pipeline, the development of a technology to go and make use of it, it means nothing, nothing at all.
 
 [01:39:51] Art Bell:  
 It just doesn't make sense.
@@ -1390,7 +1390,7 @@ Yeah, it's like Europa. Remember Europa?
 Of course.
 
 [01:42:56] Richard C. Hoagland:  
-Remember the wonderful program that Ted did? You know, acknowledging me at the top, and Wes Huntress is sitting there saying, " Oh, we're going to put these submarines down, and we're going to plow around in this ocean, and who knows what we're going to find, and you know, examine the beasties." And the next day, NASA announced it was canceling the Discovery missions being in the pipeline in competition for the limited slots for NASA funding to go to Europa.
+Remember the wonderful program that Ted did? You know, acknowledging me at the top, and Wes Huntress is sitting there saying, "Oh, we're going to put these submarines down, and we're going to plow around in this ocean, and who knows what we're going to find, and you know, examine the beasties." And the next day, NASA announced it was canceling the Discovery missions being in the pipeline in competition for the limited slots for NASA funding to go to Europa.
 
 [01:43:20] Art Bell:  
 Correct again.
@@ -1444,7 +1444,7 @@ And I discussed it on your show. Well, the those people ran like you know terrif
 When do you expect that to be complete?
 
 [01:46:30] Richard C. Hoagland:  
-Not at least within the next couple of months. All right. There's so many things going on, and we want to do it right. And obviously now we have to factor in the whole new political spin here, which is on the one hand NASA is telling folks, " Oh, we're going to give you the pictures." On the other hand, they're basically locking us into a prison on this planet.
+Not at least within the next couple of months. All right. There's so many things going on, and we want to do it right. And obviously now we have to factor in the whole new political spin here, which is on the one hand NASA is telling folks, "Oh, we're going to give you the pictures." On the other hand, they're basically locking us into a prison on this planet.
 
 [01:46:50] Art Bell:  
 Quarantined again is the word that comes to mind. I can actually imagine a number of reasons why we would be possibly quarantined or be ordered to be quarantined. I I'm not exactly sure how this would come down. I'm sure that NASA would have received word in some way or another.
@@ -1510,7 +1510,7 @@ And is it bigger than Saddam Hussein? Remember, we are looking from Enterprise p
 No, we should not be shooting at them.
 
 [01:51:11] Richard C. Hoagland:  
-So when Clinton says to hell with the Earth, the desert will answer. It gave me an awful chill. Then tonight he says, " Your life, see a war, see a war," and then NASA feels lost with it. What you don't know, but you're about to find out, is that there was a spacecraft, a NASA spacecraft, launched a year ago, that came by the Earth a couple days ago on January 23rd, at around 10:23 in the morning. It made its closest approach to the Earth. It came back to the Earth. In other words,
+So when Clinton says to hell with the Earth, the desert will answer. It gave me an awful chill. Then tonight he says, "Your life, see a war, see a war," and then NASA feels lost with it. What you don't know, but you're about to find out, is that there was a spacecraft, a NASA spacecraft, launched a year ago, that came by the Earth a couple days ago on January 23rd, at around 10:23 in the morning. It made its closest approach to the Earth. It came back to the Earth. In other words,
 
 [01:51:43] Art Bell:  
 Using the Earth as slingshot,
@@ -1582,7 +1582,7 @@ Of this ancient ritual pattern, because I ran the pattern for Washington tonight
 Yes.
 
 [01:57:05] Richard C. Hoagland:  
-The speech started at nine o'clock, about 9:05, 9:08, right? Right. At 9:35, Sirius, which is a key participant in this cosmic drama, used to be the Egyptians, reached 33 degrees elevation above the horizon. That magic 33 again, okay? And then as we're moving up toward ten o'clock, and I'm watching, you know, at 10:04, when he gets to the Saddam Hussein part, basically saying, " Saddam, we're going to war. You're not going to get away with this. The world is watching. You can't ignore the world." Remember that part?
+The speech started at nine o'clock, about 9:05, 9:08, right? Right. At 9:35, Sirius, which is a key participant in this cosmic drama, used to be the Egyptians, reached 33 degrees elevation above the horizon. That magic 33 again, okay? And then as we're moving up toward ten o'clock, and I'm watching, you know, at 10:04, when he gets to the Saddam Hussein part, basically saying, "Saddam, we're going to war. You're not going to get away with this. The world is watching. You can't ignore the world." Remember that part?
 
 [01:57:43] Art Bell:  
 Of course.
@@ -1591,7 +1591,7 @@ Of course.
 At that exact moment, literally at 10:04, when he's saying that, in the east, rising is Leo, the lion, the Sphinx, which stands for Mars in the Egyptian cosmology, the god of war, and Regulus, the king, the heart of the lion, is precisely at 33 degrees.
 
 [01:58:05] Art Bell:  
-All of the symbology, and of course, as you know, I asked Zahi Hawass if he thought anything in Egypt was based on the symbology, and he gave me a great big Egyptian " no way."
+All of the symbology, and of course, as you know, I asked Zahi Hawass if he thought anything in Egypt was based on the symbology, and he gave me a great big Egyptian "no way."
 
 [01:58:17] Richard C. Hoagland:  
 Well, Mr. Hawass, Dr. Hawass was lying, flat out lying. Let me give you the denouement here. Bill, end of the speech at 10:24, right?
@@ -1708,19 +1708,19 @@ She didn't say Republican; she said right-wing.
 Mm-hmm.
 
 [02:04:04] Richard C. Hoagland:  
-Well, we will get into that at some other program. The point is that from the White House itself and from the First Lady, there is indication of what we suspect, which is this was not just an accident. This was timed to basically jerk this president's chain and say, " Look, Bill, if you go beyond the edge of the paper, all there's going to be all hell to pay." And I've been watching over the last week the most remarkable shenanigans, up to and including that Dallas Herald story last night that went out there and suddenly is retracted.
+Well, we will get into that at some other program. The point is that from the White House itself and from the First Lady, there is indication of what we suspect, which is this was not just an accident. This was timed to basically jerk this president's chain and say, "Look, Bill, if you go beyond the edge of the paper, all there's going to be all hell to pay." And I've been watching over the last week the most remarkable shenanigans, up to and including that Dallas Herald story last night that went out there and suddenly is retracted.
 
 [02:04:39] Art Bell:  
 Dallas Morning News, yeah.
 
 [02:04:40] Richard C. Hoagland:  
-Dallas Morning News. I'm going to go out on the limb here and make a fearless prediction that in the next day or so, Ken Starr's case disappears. He will not give Monica the immunity that she wants. He will not prosecute her. She will stand pat. And this has been a holding pattern to see if Bill was going to do the right thing, stay with the party line, or whether he was going to break cover. Now, now, what's the independent correlation that we're onto something? Upstairs in orbit. The Mir space station was visited a couple of days ago by Endeavour. They are still docked, and David Wolf, former astronaut, I mean current astronaut, formerly on Mir for four months, was going to come home, and Andy Thomas, who's the new guy, is going to replace him for the next four months. The night they arrived, or the morning they arrived, suddenly NASA tells the world, " Whoops, the Russian spacesuit doesn't fit."
+Dallas Morning News. I'm going to go out on the limb here and make a fearless prediction that in the next day or so, Ken Starr's case disappears. He will not give Monica the immunity that she wants. He will not prosecute her. She will stand pat. And this has been a holding pattern to see if Bill was going to do the right thing, stay with the party line, or whether he was going to break cover. Now, now, what's the independent correlation that we're onto something? Upstairs in orbit. The Mir space station was visited a couple of days ago by Endeavour. They are still docked, and David Wolf, former astronaut, I mean current astronaut, formerly on Mir for four months, was going to come home, and Andy Thomas, who's the new guy, is going to replace him for the next four months. The night they arrived, or the morning they arrived, suddenly NASA tells the world, "Whoops, the Russian spacesuit doesn't fit."
 
 [02:05:43] Art Bell:  
 That's right. As a matter of fact, the Russians were angry.
 
 [02:05:47] Richard C. Hoagland:  
-They were pissed. They were furious. Gentlemen, boys, and girls, come on. Let's all grow up. This is a code. They were given an alert. It was kind of like if the president is going to be dumb enough to do this stupid thing and let part of this cat out of the bag? We're going to get you guys home down below the atmosphere quicker than you can say " scat" because it ain't going to be healthy upstairs. This is a projection. This is a model. All right. Twelve hours later, yesterday morning, just before the speech, the day of the speech, suddenly Thomas says, " Well, you know, we pull out a couple of straps and we did this, and boy, you know, the damn thing fits."
+They were pissed. They were furious. Gentlemen, boys, and girls, come on. Let's all grow up. This is a code. They were given an alert. It was kind of like if the president is going to be dumb enough to do this stupid thing and let part of this cat out of the bag? We're going to get you guys home down below the atmosphere quicker than you can say "scat" because it ain't going to be healthy upstairs. This is a projection. This is a model. All right. Twelve hours later, yesterday morning, just before the speech, the day of the speech, suddenly Thomas says, "Well, you know, we pull out a couple of straps and we did this, and boy, you know, the damn thing fits."
 
 [02:06:26] Art Bell:  
 Right.
@@ -1972,9 +1972,9 @@ And I heard him in one of the air to ground interviews with the astronauts a cou
 [02:24:49] Richard C. Hoagland:  
 Well, you know, this is like tea leaf reading. This reminds me of when the CIA used to try to predict what the Kremlin was going to do back during the good old days of the Cold War. The simple answer is that cameras and images really produce tremendous bandwidth problems, and bandwidth and processing images translates to a lot of money that they don't have. And the stated objective here was to get the geophysical data from the neutron, you know, information, the gamma ray information, the composition to look for the water, to look for you know minerals and unusual distribution of materials on the moon's surface, and that the camera data that you had from Clementine, the mission, the DOD mission that went up in '94, had given us two million images. So why would you be redundant with a NASA mission, which would have another camera to take more images? Because things don't change on the moon. I mean, the rate of change on the moon is very, very, very small, and has not changed between '94 and '98. That's the common sense approach.
 
-Okay, the more interesting arcane interpretation is that you had a DOD mission, which falls under security and black budgets, with two million pictures, all the high-res pictures of which we've never seen. And with the open NASA mission under the Space Act, which ostensibly is supposed to make it, you know, non-classified and available to anybody, you wouldn't put a camera on that because then anybody could look at those pictures and might find things they weren't supposed to find. So by segregating the two missions, what you do in the behind closed doors is match the two data sets. You take the data from Prospector, which shows you where all the good stuff is-the minerals and the composition-and you match it with the secret maps made from the high-res pictures from Clementine. And the guys in the back room say, " Wowie, zowie! Look at that city down there, and look what it's made of. And there's the titanium, and there's where the water is, and there's what that kind of thing."
+Okay, the more interesting arcane interpretation is that you had a DOD mission, which falls under security and black budgets, with two million pictures, all the high-res pictures of which we've never seen. And with the open NASA mission under the Space Act, which ostensibly is supposed to make it, you know, non-classified and available to anybody, you wouldn't put a camera on that because then anybody could look at those pictures and might find things they weren't supposed to find. So by segregating the two missions, what you do in the behind closed doors is match the two data sets. You take the data from Prospector, which shows you where all the good stuff is-the minerals and the composition-and you match it with the secret maps made from the high-res pictures from Clementine. And the guys in the back room say, "Wowie, zowie! Look at that city down there, and look what it's made of. And there's the titanium, and there's where the water is, and there's what that kind of thing."
 
-Now we're going to try to do that because what NASA's done on their website up at Ames is to put live data from Prospector, the gamma ray readouts and the neutron readouts and the reflectometer readouts and all that. They will not let you download this data. One of our guys the other day called them or emailed them and said, " Why don't you allow you know downloading?" And they said, " Well, we don't want the public to have too much control over this data." A bizarre statement from the webmaster at NASA Ames. But there are ways to do screen capture, and I would heartily recommend to folks that are listening to us tonight, for God's sake, get a dedicated computer, get a read-write CD-ROM, set up your program so you do a screen capture, and every 20 seconds as this data is coming in from Prospector, download and save the data, and then make a copy and send it to us, because we don't have the wherewithal. Because we're up to our eyebrows in these legal problems, we don't have the two grand that it would require to do a dedicated system. That's how we've been backed into a corner. We're not quite at the half million level mark like poor David tonight, but we're having our own legal problems, and we could use some help on this. And we ought to diversify and democratize this anyway.
+Now we're going to try to do that because what NASA's done on their website up at Ames is to put live data from Prospector, the gamma ray readouts and the neutron readouts and the reflectometer readouts and all that. They will not let you download this data. One of our guys the other day called them or emailed them and said, "Why don't you allow you know downloading?" And they said, "Well, we don't want the public to have too much control over this data." A bizarre statement from the webmaster at NASA Ames. But there are ways to do screen capture, and I would heartily recommend to folks that are listening to us tonight, for God's sake, get a dedicated computer, get a read-write CD-ROM, set up your program so you do a screen capture, and every 20 seconds as this data is coming in from Prospector, download and save the data, and then make a copy and send it to us, because we don't have the wherewithal. Because we're up to our eyebrows in these legal problems, we don't have the two grand that it would require to do a dedicated system. That's how we've been backed into a corner. We're not quite at the half million level mark like poor David tonight, but we're having our own legal problems, and we could use some help on this. And we ought to diversify and democratize this anyway.
 
 The point of fact is that it's all irrelevant if we've been quarantined. If NASA really is calling a shuttering halt to any plans to go beyond low Earth orbit with men, then what the heck are we doing up there? Why is John Glenn going to go up and risk his life? Why are we? Why is Bill Clinton painting this expansive picture about a space station which is going to basically go around and around and around and around and around, and do nothing, when the solar system beckons and we are basically killing all means of going out there and doing anything beyond we've been doing for thirty years here at Earth.
 
@@ -2132,13 +2132,13 @@ Well, the thing that impresses throughout the world. The thing that impresses me
 Yes.
 
 [02:42:13] Richard C. Hoagland:  
-That was beamed down to us live. Somebody leaked that. They wanted us to see it. Is that? Yeah. There's somebody shooting at these things, and the things are not shooting back. This, to me, is extremely important because that and the miss distances indicate to me that we're seeing almost a staged setup. We're being manipulated by imagery. You know, Gene Roddenberry once said to me, " Dick, if it's real, it'll be on television." And it's a very useful you know rule of thumb, the master manipulators now. Remember Reagan's chief guy for television? I forget his name. You remember Art? I. He always was staging the perfect photo op.
+That was beamed down to us live. Somebody leaked that. They wanted us to see it. Is that? Yeah. There's somebody shooting at these things, and the things are not shooting back. This, to me, is extremely important because that and the miss distances indicate to me that we're seeing almost a staged setup. We're being manipulated by imagery. You know, Gene Roddenberry once said to me, "Dick, if it's real, it'll be on television." And it's a very useful you know rule of thumb, the master manipulators now. Remember Reagan's chief guy for television? I forget his name. You remember Art? I. He always was staging the perfect photo op.
 
 [02:42:55] Art Bell:  
 Oh yes.
 
 [02:42:55] Richard C. Hoagland:  
-Because images now are everything. Well, the images coming out of NASA are of a war going on upstairs. When I heard David or Andy Thomas couldn't fit the Russian spacesuit, and it was such an absurd excuse after all that money to get there and find the damn suit doesn't fit, I realized that someone was desperately trying to communicate to a lot of people in the NASA loop that there's something really wrong, and we're going to kind of wait and see how this falls, and then it fell in the direction that they wanted, and he could stay, and it was only a few hours from the warning to the " Okay, we fixed it." We're dealing with codes here. We're dealing with layers of deception. We're dealing with security at various layers. People in the know. People more in the know. People all in the know. I mean, this is a puzzle palace par excellence. And the only thing I can say definitively tonight is that I've finally resolved in my own mind whether Bill Clinton is a mindless dupe or is in charge and involved and engaged in what's really going on. And the answer is he's in charge and engaged. And watch him really closely, and let's tape everything that happens because the truth is not only out there, but it's in reverse.
+Because images now are everything. Well, the images coming out of NASA are of a war going on upstairs. When I heard David or Andy Thomas couldn't fit the Russian spacesuit, and it was such an absurd excuse after all that money to get there and find the damn suit doesn't fit, I realized that someone was desperately trying to communicate to a lot of people in the NASA loop that there's something really wrong, and we're going to kind of wait and see how this falls, and then it fell in the direction that they wanted, and he could stay, and it was only a few hours from the warning to the "Okay, we fixed it." We're dealing with codes here. We're dealing with layers of deception. We're dealing with security at various layers. People in the know. People more in the know. People all in the know. I mean, this is a puzzle palace par excellence. And the only thing I can say definitively tonight is that I've finally resolved in my own mind whether Bill Clinton is a mindless dupe or is in charge and involved and engaged in what's really going on. And the answer is he's in charge and engaged. And watch him really closely, and let's tape everything that happens because the truth is not only out there, but it's in reverse.
 
 [02:44:14] Art Bell:  
 All right, West of the Rockies, you're on there with Richard C. Hoagland.
