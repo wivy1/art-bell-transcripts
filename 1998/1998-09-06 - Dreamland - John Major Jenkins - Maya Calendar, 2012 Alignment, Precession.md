@@ -887,4 +887,4 @@ What a pleasure it has been to have you on the program, which is now over. John 
 Thank you, Art.
 
 [01:38:40] Art Bell:  
-And good night, as we all look forward to what comes next. I'm Art Bell for a Dreamland tonight. That's it. Good night. This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put Things seen at the edge of vision, awakening a part of the mind as yet not that. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
+And good night, as we all look forward to what comes next. I'm Art Bell for a Dreamland tonight. That's it. Good night. This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
