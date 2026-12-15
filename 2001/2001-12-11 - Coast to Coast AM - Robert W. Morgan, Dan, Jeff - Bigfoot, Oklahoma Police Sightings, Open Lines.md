@@ -1637,7 +1637,7 @@ Bet.
 All right, Robert Morgan is my guest.
 
 [02:34:32] Art Bell:  
-I'm so hooked on this record and a few others that I don't know. They just affect me mightily. Anyway, listen, Robert Morgan is here. We're talking about Bigfoot and taking your calls. Gee, guess what? I got a photo up. I said I was going to try and get the DT-200V up, and I do have that photo up on my webcam right now. To get to my webcam, and you can see my cool new T-shirt at the same time. We've got these T-shirts. Oh, I love them. Go to `ArtBell.com`. Go to program and then over to Art Bell Studio Cam, and you'll see a picture of this cool little radio. It really is such a slick radio. Promise it, and there it is, finally, so you can legibly see it. Robert Morgan, back in a moment.
+I'm so hooked on this record and a few others that I don't know. They just affect me mightily. Anyway, listen, Robert Morgan is here. We're talking about Bigfoot and taking your calls. Gee, guess what? I got a photo up. I said I was going to try and get the DT-200V up, and I do have that photo up on my webcam right now. To get to my webcam, and you can see my cool new T-shirt at the same time. We've got these T-shirts. Oh, I love them. Go to `artbell.com`. Go to program and then over to Art Bell Studio Cam, and you'll see a picture of this cool little radio. It really is such a slick radio. Promise it, and there it is, finally, so you can legibly see it. Robert Morgan, back in a moment.
 
 [02:35:48] Art Bell:  
 All right, back now to Robert Morgan. You're back on the air, Robert.
