@@ -512,13 +512,13 @@ Out of the hole.
 Well, they didn't see it from the hole. They saw the dog out, you know around town and you know in the area and stuff and so
 
 [00:24:03] Art Bell:  
-Then you're telling me the guy threw his dead dog
+Then you're telling me the guy threw his dead dog in the hole.
 
 [00:24:06] Mel Waters:  
-In the hole. Dead dog.
+Dead dog in the hole.
 
 [00:24:06] Art Bell:  
-And then the same dog was seen later around?
+And then the same dog was seen later around the hole?
 
 [00:24:10] Mel Waters:  
 Right, that's right. And in fact, there was one other-
