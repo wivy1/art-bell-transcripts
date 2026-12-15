@@ -1350,13 +1350,10 @@ I think that the Christian community needs to be exposed again to what Richard's
 Yes, it's the non-negotiables.
 
 [02:13:22] Michael Heiser:  
-That doesn't the fact that there is a non-negotiable does not damage the pursuit of what Richard is trying to do. In other words, does everyone have to agree 100% with Richard Hoagland?
+That doesn't the fact that there is a non-negotiable does not damage the pursuit of what Richard is trying to do. In other words, does everyone have to agree 100% with Richard Hoagland to say yes?
 
 [02:13:37] Art Bell:  
 No, but
-
-[02:13:38] Michael Heiser:  
-To say yes.
 
 [02:13:39] Art Bell:  
 No,
