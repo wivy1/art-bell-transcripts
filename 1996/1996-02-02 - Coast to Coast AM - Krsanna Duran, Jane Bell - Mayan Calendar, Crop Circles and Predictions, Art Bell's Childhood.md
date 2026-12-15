@@ -2437,13 +2437,7 @@ Thank you.
 A number one.
 
 [01:57:19] Jane Bell:  
-How
-
-[01:57:19] Caller 29 (Jeff):  
-Nice
-
-[01:57:20] Jane Bell:  
-Of you.
+How nice of you.
 
 [01:57:20] Caller 29 (Jeff):  
 Kind
@@ -2454,11 +2448,8 @@ Of you.
 [01:57:21] Caller 29 (Jeff):  
 Sorry, I haven't been able to call you much lately, Art.
 
-[01:57:23] Art Bell:  
-I'll try to
-
-[01:57:24] Caller 29 (Jeff):  
-Get more regular.
+[01:57:23] Caller 29 (Jeff):  
+I'll try to get more regular.
 
 [01:57:24] Art Bell:  
 All right, I appreciate your call. Thank you very much. Wildcard line, you're on the air with Ma Bell. Hi.
