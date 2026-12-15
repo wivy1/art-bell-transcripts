@@ -616,10 +616,10 @@ That doesn't mean that Earth-like planets don't exist elsewhere in the universe 
 But they didn't necessarily think that these archons actually came from another physical planet necessarily, right? I'll tell you what. Hold on to that thought. We're at the bottom of the hour. The way I got it, they were kind of part of creation itself, beings that coexist with us, but got here at the moment of creation. Virtually, unlike us, we came later.
 
 [01:06:43] Ross Mitchell:  
-Talk with Art Bell, call the Line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. To talk with Art Bell from East of the Rockies, call toll free at eight hundred eight two five five zero three three. From West of the Rockies, call Art at eight hundred six one eight eight two five five. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free eight hundred eight nine three zero nine zero three. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell. You
+Talk with Art Bell, call the Line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. To talk with Art Bell from East of the Rockies, call toll free at eight hundred eight two five five zero three three. From West of the Rockies, call Art at eight hundred six one eight eight two five five. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free eight hundred eight nine three zero nine zero three. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:24] Art Bell:  
-Know it really is, where it seems like it is very important to modern Ufology, to understand what the world thought at different times about it, perhaps very ancient times where knowledge that we have and perhaps are just regaining right now was almost common knowledge, and they understood apparently what we were dealing with. Here, telling us about that tonight is John Lash. Again, all the way from Belgium, he'll be right back.
+You know it really is, where it seems like it is very important to modern Ufology, to understand what the world thought at different times about it, perhaps very ancient times where knowledge that we have and perhaps are just regaining right now was almost common knowledge, and they understood apparently what we were dealing with. Here, telling us about that tonight is John Lash. Again, all the way from Belgium, he'll be right back.
 
 [01:07:54] Unknown Speaker 6:  
 Good news about a.
@@ -1891,10 +1891,10 @@ And this is not your interpretation, but
 Not at all. No, the Mesotes is an actual term from Gnostic texts, which means something like autopilot, self-guiding function.
 
 [02:46:08] Art Bell:  
-All
+All right.
 
 [02:46:08] John Lash:  
-Right, yeah.
+Yeah.
 
 [02:46:09] Art Bell:  
 All right, no, I think that's clear. East of the Rockies, yes, I think so. East of the Rockies, I'm not sure I agree with it. It was clear. You're on the air with John Lash, Lash rather. Hello.
