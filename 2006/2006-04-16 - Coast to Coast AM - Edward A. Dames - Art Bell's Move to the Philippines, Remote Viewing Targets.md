@@ -122,7 +122,25 @@ The air, the food, the people. It's almost like you died and went to heaven.
 Like another dimension, and you know. Again, put the capper on this one. You're really right. It's a choice of life. It's a it's choosing life instead of a road that's eventually just going to lead to a slow erosion. Is just one of those choices. That's why I said to people who are on the cusp of a life-altering decision out there. Yes, think it over carefully, but don't be afraid to change and make your life better suddenly, if that's what you want to do. You you have a good night, sir, and thank you. It's interesting. A lot of people have written and said, " Well, how can you how can you get rid of all that stuff?" It's easy. It's just stuff, you know. Stuff doesn't mean that much. And if you don't know that now, then you will as you get older. That, and you certainly will if you suffer a great big loss. It's just stuff, albeit real nice stuff. I've got a lot of really nice stuff, and some of it is certainly for sale. Now I'm giving a very good friend of mine, Paul, here in town, a power of attorney, and he will sell some of this stuff. But that's all it is-stuff. And as I mentioned last night, if you're interested in stuff, you can give. Actually, you can send Paul a fax. So what I'm doing is giving out Paul's fax number for that purpose, and that purpose only, which is area code seven seven five five eight two one three one zero. Let me repeat: area code seven seven five five eight two one three one zero. One last time. Assuming you might have run for a pen, it's a fax number, and Paul will be handling all this for me. Area code seven seven five five eight two one three one zero. With regard to the properties, again, it's just yes, it's five beautiful acres here with the biggest amateur radio antenna ever built. If a ham were to buy this place, I might be tempted to sell it. Otherwise, I'm not in a position where I need to at all, so I may well hang on to it. But you know, if a ham operator came along, this location should not remain idle. This antenna is killer class, not to mention the hundred-foot tower and all the rest of it. So, and you know, two houses, a main house and a guest house, each equally large. So and racquetball courts, indoor racquetball courts, and solar power, and oh my God, there's so much at these residences. If a good ham came along, I'd probably sell it to him, just and give him a good buy, just because it's a ham radio operator. But otherwise, I'll hold on to the properties. So, no big deal, either way. All right, back to the lines. First time caller, line. You are on the air. Good morning.
 
 [00:22:33] Caller 3:  
-Good morning. Hi, Art. I’ve been listening to you since 1995. Long time. Yeah, got all your books, and we'll make a long story short. July 4th, 1990, I spent six weeks in the Philippines and almost 24 hours a day with my Chinese-born Filipina. Really? Yeah. Well, congratulations. What? It'll be 16 years we've been married coming up this July 4th.
+Good morning. Hi, Art. I’ve been listening to you since 1995.
+
+[00:22:38] Art Bell:  
+Long time.
+
+[00:22:38] Caller 3:  
+Yeah, got all your books, and we'll make a long story short. July 4th, 1990, I spent six weeks in the Philippines and almost 24 hours a day with my Chinese-born Filipina.
+
+[00:22:57] Art Bell:  
+Really?
+
+[00:22:57] Caller 3:  
+Yeah.
+
+[00:22:58] Art Bell:  
+Well, congratulations.
+
+[00:22:59] Caller 3:  
+What? It'll be 16 years we've been married coming up this July 4th.
 
 [00:23:04] Art Bell:  
 Well, would you like to try and explain to the audience something that is very difficult for me? There is such a large difference in our cultures and the way a Filipina thinks than than we think. Can you explain the difference in culture?
