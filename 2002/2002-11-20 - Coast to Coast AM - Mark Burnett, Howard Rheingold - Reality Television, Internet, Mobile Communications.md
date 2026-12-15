@@ -440,10 +440,10 @@ That's excellent. What about the contestants themselves? I mean, when they get h
 Big financial penalty.
 
 [00:38:26] Art Bell:  
-They can't say a word, right, but what about family and friends? They must get also
+They can't say a word, right, but what about family and friends? They must get also...
 
 [00:38:30] Mark Burnett:  
-Sign the contract. So you know, oh, it goes well beyond the person. But beyond the contract, there's a level of integrity where you've given a couple of months of your life to play an incredibly deep-rooted sensory experience game, and you know, why ruin it for everybody, including yourself, if you can't just keep your mouth shut for a few weeks? And we tend to, it works. The integrity works better than the contract.
+They also sign the contract. So you know, oh, it goes well beyond the person. But beyond the contract, there's a level of integrity where you've given a couple of months of your life to play an incredibly deep-rooted sensory experience game, and you know, why ruin it for everybody, including yourself, if you can't just keep your mouth shut for a few weeks? And we tend to, it works. The integrity works better than the contract.
 
 [00:38:58] Art Bell:  
 I suppose that's right. What about the future of reality TV? I mean, you're almost sort of the father here of reality TV at this level, for sure. You're that, and so you'd be the one to tell us where it's going to go. I mean, what's next? Television always has to push the envelope with everything they do, and that includes reality TV. And I notice it's getting wilder and wilder and wilder. Where's it going?
