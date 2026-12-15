@@ -740,7 +740,13 @@ Yeah, they were on my property.
 They were on the property. Just showed up laying on the property.
 
 [00:32:55] Mel Waters:  
-No, I was actually digging around there, you know, because I, you know, turned a lot of dirt over there to plant stuff and grow things there. And you know, I think about this and nothing explains it. I mean, time travel would not explain it. The only you know the only thing that I you know I even began to think about you know it's like over the years I didn't pay attention to it but it was like the ever I don't know if you've noticed this but in the middle of every intersection you know on the road
+No, I was actually digging around there, you know, because I, you know, turned a lot of dirt over there to plant stuff and grow things there.
+
+[00:33:03] Art Bell:  
+And you know, I think about this and nothing explains it. I mean, time travel would not explain it.
+
+[00:33:10] Mel Waters:  
+The only you know the only thing that I you know I even began to think about you know it's like over the years I didn't pay attention to it but it was like the ever I don't know if you've noticed this but in the middle of every intersection you know on the road
 
 [00:33:24] Art Bell:  
 Yes
