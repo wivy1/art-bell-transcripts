@@ -3064,7 +3064,7 @@ And in gleaning the information, we go to a source to get information. Although 
 All right, we don't have a lot of time here, so be real quick.
 
 [02:21:20] Caller 49 (David):  
-The I was in the same source that gave me the information asked me not to reveal it, so I had to swap to another prediction that other people have been experiencing that have been emailing George in regards to the tsunami.
+The same source that gave me the information asked me not to reveal it, so I had to swap to another prediction that other people have been experiencing that have been emailing George in regards to the tsunami.
 
 [02:21:34] Art Bell:  
 I mean, it's like you're calling me up to tell me a prediction that you can't tell me about.
