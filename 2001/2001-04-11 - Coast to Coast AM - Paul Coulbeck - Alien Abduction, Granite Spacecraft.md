@@ -1417,11 +1417,8 @@ There are records of that.
 [01:37:18] Paul Coulbeck:  
 There are records of blackouts and things. He called around to the airports and to the air force. He called everybody all around to see if they'd seen anything.
 
-[01:37:26] Art Bell:  
-And
-
 [01:37:27] Paul Coulbeck:  
-Nobody had really seen anything. So he about a week and a half, two weeks later, he's going out back door of his house to take out the garbage, and he notices that it's absolutely silent. And there's always bird sound. He lives in you know there's always something going on, and it's absolutely quiet.
+And nobody had really seen anything. So he about a week and a half, two weeks later, he's going out back door of his house to take out the garbage, and he notices that it's absolutely silent. And there's always bird sound. He lives in you know there's always something going on, and it's absolutely quiet.
 
 [01:37:48] Art Bell:  
 Yes.
