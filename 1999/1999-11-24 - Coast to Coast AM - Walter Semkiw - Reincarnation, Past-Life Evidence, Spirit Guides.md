@@ -1162,13 +1162,13 @@ Sure.
 And then Jesus's disciples believed in reincarnation, and and in the New Testament there's a there's a passage where Jesus says, " Who do men say I am?" And the disciples reply, " Some say that thou art John the Baptist, some Elias, others Jeremiah, or one of the prophets." So the disciples were trying to figure out who Jesus was. You know, he must have been one of the prophets before. You know, who is this guy? And Herod, who's the one who had John the Baptist beheaded, he also was trying to figure out who Jesus was. And then there's another passage where it says, " The scribes say Elias must come first," and then Jesus replies that Elias is come already, and they knew him not. And the disciples understood that he spake unto him of John the Baptist. And then he goes on, among them that were born of women, there hath not not risen a greater than John the Baptist. And if ye will receive it, this is Elias. He that has ears to hear, let him hear.
 
 [01:44:34] Art Bell:  
-All right, but for for all of that, Jesus
+All right, but for for all of that.
 
 [01:44:37] Walter Semkiw:  
-Is specifically
+Jesus is specifically saying that John the Baptist was the reincarnation of Elias.
 
 [01:44:38] Art Bell:  
-Saying that John the Baptist was the reincarnation of Elias. But for all of that, believe me, fundamentalists will come to you and they will say, " Oh, come on now, look. In other areas of the Bible, it says man will live but one time until he is resurrected. So so there's lots of controversy there.
+But for all of that, believe me, fundamentalists will come to you and they will say, " Oh, come on now, look. In other areas of the Bible, it says man will live but one time until he is resurrected. So so there's lots of controversy there.
 
 [01:44:56] Walter Semkiw:  
 Well, I guess it depends on you go back to the actual sayings of, I mean, I'm not a theologian. I can't tell you exactly what the argument is. Nor am I. But but I can tell you this: that the early church fathers did believe in reincarnation, at least some of them. And being a church father was no small thing. I mean, that's kind of like being in the Christian Hall of Fame.
