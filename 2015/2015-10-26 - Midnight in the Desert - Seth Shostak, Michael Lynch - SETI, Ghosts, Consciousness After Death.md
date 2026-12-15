@@ -1617,7 +1617,7 @@ You go to a school.
 Yeah, used to be an insane asylum. So I'm calling from the dorm right now. My father used to work at the insane asylum, and I was just wondering if there's a way to either, you know, like go on both sides of the spectrum, stay away from any kind of activity, or maybe, I guess, invite any kind of activity if I want to, you know, just yeah.
 
 [02:24:43] Art Bell:  
-Is that what? What do you want to do, sir? You want to invite her, or you want to stay away?
+Is that what? What do you want to do, sir? You want to invite it, or you want to stay away?
 
 [02:24:47] Caller 8:  
 Both, you know, both. I'm not really sure. I guess. I guess. Yeah. I want the doctor's opinion on that.
@@ -1626,7 +1626,7 @@ Both, you know, both. I'm not really sure. I guess. I guess. Yeah. I want the do
 All right, Doctor. So should he-
 
 [02:24:59] Michael Lynch:  
-Should not invite it. No, I'm of the content that no one wants another person's lifestyle imposed upon themselves. So no, I don't classify to invite it or do anything like that. I don't even recommend them having a school. These buildings like this that remain dormant clear across the country should be destroyed. They should be destroyed.
+He should not invite it. No, I'm of the content that no one wants another person's lifestyle imposed upon themselves. So no, I don't classify to invite it or do anything like that. I don't even recommend them having a school. These buildings like this that remain dormant clear across the country should be destroyed. They should be destroyed.
 
 [02:25:26] Art Bell:  
 Really?
