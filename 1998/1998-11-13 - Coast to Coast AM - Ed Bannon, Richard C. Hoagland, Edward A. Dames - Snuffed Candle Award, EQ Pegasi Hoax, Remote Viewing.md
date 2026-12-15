@@ -2114,7 +2114,7 @@ Yes, I have three questions. I'll try to get them through.
 Where are you, sir?
 
 [02:28:55] Caller 15 (Ray):  
-Ray from San Antonio, Texas. WAI Radio.
+Ray from San Antonio, Texas. WOAI Radio.
 
 [02:28:59] Art Bell:  
 Of course.
