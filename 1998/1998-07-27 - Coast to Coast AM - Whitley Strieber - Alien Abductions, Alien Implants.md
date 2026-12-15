@@ -461,13 +461,7 @@ Yeah. Well, I've been face to face with some of these children, and they are rea
 All right, there has been a recent wave of UFO activity over Florida. What's going on down there, anyway?
 
 [00:36:52] Whitley Strieber:  
-Well, I mean, obviously there was there were all the fires. The UFO activity was trailed off during the period of the fires because it was so polluted, just like it was over Mexico. Jaime Maussan said, "
-
-[00:37:06] Art Bell:  
-Now, does that have any
-
-[00:37:06] Whitley Strieber:  
-Activity because we can't see anything?"
+Well, I mean, obviously there was there were all the fires. The UFO activity was trailed off during the period of the fires because it was so polluted, just like it was over Mexico. Jaime Maussan said, "Now, does that have any activity because we can't see anything?"
 
 [00:37:08] Art Bell:  
 Well, that's where I was going. In other words, in Florida, of course, was heavily affected by the Mexican fires, and so
