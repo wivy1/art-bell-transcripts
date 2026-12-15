@@ -1938,10 +1938,10 @@ Very well put, and thank you very much.
 [03:49:51] Art Bell:  
 Thank you. And unfortunately, we're about out of time, John. A lot of what you've said this morning has resonated with me. I don't know that it's resonated in the way you've wanted it to, but most of what you have quoted, sort of on the negative side, before just then turning positive in your way, the negative side of it, of course, has resonated with me.
 
-And I don't see the upturn, the uptick, the, the pulling out of the bottom. To me, we're still at the bottom, or it's even going to get worse. And I just- I see bad signs all around me, socially, economically. I
+And I don't see the upturn, the uptick, the, the pulling out of the bottom. To me, we're still at the bottom, or it's even going to get worse. And I just- I see bad signs all around me, socially, economically.
 
 [03:50:27] John Hogue:  
-Do too. It's going to get worse.
+I do too. It's going to get worse.
 
 [03:50:29] Art Bell:  
 Yeah,
