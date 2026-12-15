@@ -283,7 +283,7 @@ Absolutely.
 Not me though, and not me. All right, hold on, Peter, Peter Davenport, and something's under that ice. Obviously, what would what would leave that ring that he talked about? That part just doesn't make any sense at all. None. Well, interesting evening already, wouldn't you say? I would. I'm Art Bell and this is Coast to Coast AM.
 
 [00:18:14] Art Bell:  
-This is a group, ABBA, that you know I love. There is news about ABBA tonight. You know, they just turned down one billion dollars, one billion dollars to get together and have a world tour, and I congratulate them. You know why? Because they're never, ever going to be this good. And maybe they, maybe just maybe they want to be remembered as this good. They were absolutely one of the best. So Abba turning down one billion dollars to get together, proving I guess that money ain't everything. Not all the time, and not for everybody. How about that? 
+This is a group, ABBA, that you know I love. There is news about ABBA tonight. You know, they just turned down $1 billion, $1 billion to get together and have a world tour, and I congratulate them. You know why? Because they're never, ever going to be this good. And maybe they, maybe just maybe they want to be remembered as this good. They were absolutely one of the best. So Abba turning down $1 billion to get together, proving I guess that money ain't everything. Not all the time, and not for everybody. How about that? 
 
 By the way, for those of you wanting in the press, wanting to contact Peter Gersten, I know there's going to be a lot of press activity about this. I use that same number, but between nine and five, please. That same phone number to get hold of Peter Gersten: 480, 480, 609, 9120. During business hours, please. So we're just breaking the ice all over the place. Sorry for the pun, but that's that's it. Peter Gersten with his foot through the door in the courtroom against the feds versus the feds, and now Peter Davenport with the ice in Missouri. That, well, we don't know. That's just it. We don't know. We don't know what happened. Peter, there's there's more. I got a report and I said I should fax this to you, and you already knew about it. You were a step ahead of me, but it looked like an important report to me. Something about a triangle and a couple little girls. You know anything about that?
 
@@ -2170,7 +2170,7 @@ All right. Hold on, Kathleen. We'll be right back. I guess that would be a world
 Is coast to coast AM with Art Bell from the Kingdom of Nye.
 
 [02:10:18] Art Bell:  
-The movie, of course, was The Rapture with Mimi Rogers, and I would recommend this movie to anyone. It has a very shocking beginning, and for that matter, a shocking ending, and a lot of people never get past the beginning, but I urge you to do so. The first minutes of the movie are liable to turn those off who ought not be turned off. It's not a movie for children, but go rent it. It's called The Rapture, and it's by with Mimi Rogers. And again, in the first minutes of the movie, there is some adult objectionable material. Get past that because that's not what it's about. Believe me. Maybe in a way it is. My guest is Kathleen Keating, and she'll be right back. Kathleen Keating's book is called The Final Warning. It's not out yet. When it is, it'll probably be priced about twenty five dollars or something like that. It's not available yet, but it will be available ultimately at `Amazon.com` and your bookstore and all that. But right now, because she's on the air with me, they've got a special deal going. You can get in a pre-order, I guess. You can order it for how much?
+The movie, of course, was The Rapture with Mimi Rogers, and I would recommend this movie to anyone. It has a very shocking beginning, and for that matter, a shocking ending, and a lot of people never get past the beginning, but I urge you to do so. The first minutes of the movie are liable to turn those off who ought not be turned off. It's not a movie for children, but go rent it. It's called The Rapture, and it's by with Mimi Rogers. And again, in the first minutes of the movie, there is some adult objectionable material. Get past that because that's not what it's about. Believe me. Maybe in a way it is. My guest is Kathleen Keating, and she'll be right back. Kathleen Keating's book is called The Final Warning. It's not out yet. When it is, it'll probably be priced about $25 or something like that. It's not available yet, but it will be available ultimately at `Amazon.com` and your bookstore and all that. But right now, because she's on the air with me, they've got a special deal going. You can get in a pre-order, I guess. You can order it for how much?
 
 [02:11:32] Kathleen A. Keating:  
 $10.95.
@@ -2527,10 +2527,10 @@ You are, huh?
 You bet.
 
 [02:29:23] Art Bell:  
-All right, then, so be it. My guest is Kathleen Keating. She is an acquaintance, was an acquaintance of the former Father Malachi Martin, who I'm sure you heard interviewed many, many times right here. She'll be back for a final hour about the final warning. In a moment, the the group called Abba, this group, just turned down one billion dollars to get back together again and have a world tour.
+All right, then, so be it. My guest is Kathleen Keating. She is an acquaintance, was an acquaintance of the former Father Malachi Martin, who I'm sure you heard interviewed many, many times right here. She'll be back for a final hour about the final warning. In a moment, the the group called Abba, this group, just turned down $1 billion to get back together again and have a world tour.
 
 [02:29:59] Art Bell:  
-You imagine that turning down one billion dollars. Why do you think they did it?
+You imagine that turning down $1 billion. Why do you think they did it?
 
 [02:30:44] Ross Mitchell:  
 Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies. 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two, and the wildcard line is open at one seven seven five seven two seven twelve ninety five. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -3441,10 +3441,10 @@ And I'm sorry to have to break it off, but we are out of time, Kathleen. It has 
 Chance, Art.
 
 [03:09:48] Art Bell:  
-I can say, and your book is called The Final Warning, and the phone number to get that at an incredibly, what, fifty percent discount? More than fifty percent?
+I can say, and your book is called The Final Warning, and the phone number to get that at an incredibly, what, 50% discount? More than 50%?
 
 [03:09:56] Kathleen A. Keating:  
-More than fifty percent.
+More than 50%.
 
 [03:09:58] Art Bell:  
 Is what is the number again?

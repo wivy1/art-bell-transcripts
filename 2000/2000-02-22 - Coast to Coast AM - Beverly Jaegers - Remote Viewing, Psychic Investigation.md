@@ -418,7 +418,7 @@ I also have here. I want the public to know who they're dealing with when they h
 Yeah,
 
 [00:20:55] Art Bell:  
-And the Weekly, and it says Bev Jaegers psychic picks baffle the experts, but fare well. And in here, it says that you made some guy a million dollars just telling him what coffee futures to buy.
+And the Weekly, and it says Bev Jaegers psychic picks baffle the experts, but fare well. And in here, it says that you made some guy $1 million just telling him what coffee futures to buy.
 
 [00:21:12] Beverly Jaegers:  
 Well, can I tell that exactly the way it occurred?
@@ -445,7 +445,7 @@ And when I took it, I started seeing these weird bushes with red berries and peo
 Huh. And I didn't know futures from futons at the time, but I understood that if he bought them at today's price, that if the crop failed, then he should make some money. Big time. So he bought two hundred contracts,
 
 [00:22:20] Beverly Jaegers:  
-Twenty four thousand dollars. That's all the money he had in the world. And I was terrified because what if what if I was wrong? And so after a amount of time, they hadn't really moved yet, although it had. There had been a terrible freeze. And
+$24,000. That's all the money he had in the world. And I was terrified because what if what if I was wrong? And so after a amount of time, they hadn't really moved yet, although it had. There had been a terrible freeze. And
 
 [00:22:41] Art Bell:  
 So, if I may, ask this: How did you identify the fact that they were coffee beans?
@@ -460,10 +460,10 @@ I see. He had written coffee. I see. And so he picked the target.
 Yeah.
 
 [00:23:03] Art Bell:  
-You got the envelope. You said a massive crop failure. He smiled. He invested all his money, and he made more than a million dollars.
+You got the envelope. You said a massive crop failure. He smiled. He invested all his money, and he made more than $1 million.
 
 [00:23:11] Beverly Jaegers:  
-He made almost two million dollars, and he gave me sixty thousand dollars. Well, he bought me a house.
+He made almost $2 million, and he gave me $60,000. Well, he bought me a house.
 
 [00:23:17] Art Bell:  
 He bought you a house.
@@ -1941,7 +1941,7 @@ And she will find all the information she needs. They're very inexpensive, extre
 Oh, I know.
 
 [01:47:08] Beverly Jaegers:  
-Appeared at. The entry fee is minuscule, and I believe the accommodations are thirty nine dollars a night.
+Appeared at. The entry fee is minuscule, and I believe the accommodations are $39 a night.
 
 [01:47:17] Art Bell:  
 Wow, that's very inexpensive.
