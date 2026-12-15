@@ -569,7 +569,7 @@ Now that's been paid for in part with DoD money. A lot of this research is going
 And I think if you don't want to pick on John McCain, let's not forget that one of the candidates on the other side is the Vice President of the United States, has been for eight years. Al Gore. Yes. Here's an example of a question I think that would be a really good one for Vice President Gore. Are you aware of the briefings provided to President Clinton on the UFO ET issues by Laurance Rockefeller, as well as UFO ET briefings provided by others to high level administration officials between 1993 and 1998? Our government claims the UFO ET matters of no consequence. If so, why would such briefings have taken place? That's you know only the beginning. There will be more questions added to this list. We expect your listeners will probably email in other suggestions, and it'll continue to grow. But this is campaign season. You know, John McCain may have been able to maneuver away from Frances Barwood's demands, but that wasn't under the cameras, and that wasn't in the middle of a presidential campaign.
 
 [01:07:45] Richard C. Hoagland:  
-No, it was directly between letters that were exchanged between her office and his office, and nobody knew about them. And Frances, being the the the lady that she is, she refused to make it a major issue. And ultimately, the opportunity came and went. In this case, it's a very different arena. He is in the national spotlight. The entire press corps is there. He is a military officer who served with distinction. He is a veteran who has an extraordinary record. He's been in the Senate for you know at least a decade, if not more, he has a public set of positions to defend, and if a question is asked with seriousness and respect, I guarantee you it will have to be addressed.
+No, it was directly between letters that were exchanged between her office and his office, and nobody knew about them. And Frances, being the lady that she is, she refused to make it a major issue. And ultimately, the opportunity came and went. In this case, it's a very different arena. He is in the national spotlight. The entire press corps is there. He is a military officer who served with distinction. He is a veteran who has an extraordinary record. He's been in the Senate for you know at least a decade, if not more, he has a public set of positions to defend, and if a question is asked with seriousness and respect, I guarantee you it will have to be addressed.
 
 [01:08:27] Art Bell:  
 I really like McCain. He's he's. They say he's got a temper. That was a big wrap. I kind of like a guy myself with a temper. A little bit of a temper'd be nice for a change. I just I think that you know I mean here's a guy who was tortured as a POW. I I just I I think he's hardened. I think he's real, and I guess we can ask him these questions. It's going to be hard for him, and he's kind of suffering now under a bit of an attack as it is. But yeah, I'd like to hear the question.
@@ -890,7 +890,7 @@ All help.
 So so in other words, something changes.
 
 [01:37:59] Richard C. Hoagland:  
-Something radically changes because the the the crew on the second mission undergo an extraordinary series of events and occurrences and bizarre things, and apparently a lot of the 120 million is being spent on special effects, the likes of which has never been seen on the screen before.
+Something radically changes because the crew on the second mission undergo an extraordinary series of events and occurrences and bizarre things, and apparently a lot of the 120 million is being spent on special effects, the likes of which has never been seen on the screen before.
 
 [01:38:18] Art Bell:  
 That's what I've been told as well. As matter of fact, the movie will not be available for screening until the very last minute because the special effects are so heavy, and nobody's they say has ever seen anything like it.
@@ -987,7 +987,7 @@ And and possibly, and this is where it gets interesting. If it's possible to use
 Well, NASA, go ahead, Peter.
 
 [01:47:25] Peter Gersten:  
-Richard's idea last year to take a look at NASA was was the inspiration to bring the lawsuit under Article Four, Section Four, because basically Richard said to me, Peter, you have to think creatively, and and unfortunately at that time my focus wasn't with NASA; it was with the Department of Defense and and and alien abductions and so forth. But I think now I'm getting several emails from some of the CAUS members saying, why don't we take a look at NASA? You know, what's going on with with all these missions to Mars that are failing?
+Richard's idea last year to take a look at NASA was was the inspiration to bring the lawsuit under Article Four, Section Four, because basically Richard said to me, Peter, you have to think creatively, and and unfortunately at that time my focus wasn't with NASA; it was with the Department of Defense and alien abductions and so forth. But I think now I'm getting several emails from some of the CAUS members saying, why don't we take a look at NASA? You know, what's going on with with all these missions to Mars that are failing?
 
 [01:47:57] Art Bell:  
 All right, listen, you guys, hold it, hold it, hold it. Top of the Who's staying? Who's going?

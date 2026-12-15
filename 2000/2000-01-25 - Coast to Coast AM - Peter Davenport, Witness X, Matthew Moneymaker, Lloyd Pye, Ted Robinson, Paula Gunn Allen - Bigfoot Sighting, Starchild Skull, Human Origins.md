@@ -1682,7 +1682,7 @@ Thank you,
 Lloyd. You brought Dr. Allen on for an obvious reason this morning, and I don't know that I've gotten to the core of everything that you wanted to get from Dr. Allen. So why don't you ask her whatever you would like?
 
 [02:17:10] Lloyd Pye:  
-Well, the the the whole point of bringing her on was to show that these stories of aliens coming down to Earth and impregnating human females to produce hybrid offspring is endemic to all cultures in the world and all times that we're aware of, stretching way back into history. And she's a scholar of that body of knowledge who was willing to come forward and and express that to your audience so that they would understand that it's not just me saying that it's a true and well known phenomena. It's just well known within a tight group of scholars. It isn't it isn't common knowledge.
+Well, the whole point of bringing her on was to show that these stories of aliens coming down to Earth and impregnating human females to produce hybrid offspring is endemic to all cultures in the world and all times that we're aware of, stretching way back into history. And she's a scholar of that body of knowledge who was willing to come forward and and express that to your audience so that they would understand that it's not just me saying that it's a true and well known phenomena. It's just well known within a tight group of scholars. It isn't it isn't common knowledge.
 
 [02:17:49] Art Bell:  
 It's not acknowledged certainly by the mainstream archaeologists in the world or or those who have any recorded paperwork of any kind. I mean, this is a this is sort of myth, but it's myth that's everywhere, and that's the inexplicable part of it. In other words, how can it be in Egypt, in Asia, in Europe, in Africa, in America? How how can we have the same myth? How could we possibly all have the same myth unless it was something to it?
@@ -1739,7 +1739,7 @@ Certainly not impossible. Yeah, I I had Michio Kaku, Dr. Kaku, just last week, a
 That's it. You're following me?
 
 [02:21:30] Art Bell:  
-Oh, sure. And and and of multi-dimensionality.
+Oh, sure. And of multi-dimensionality.
 
 [02:21:34] Paula Gunn Allen:  
 Yep. And so I think that's what they do. Is they and certainly our our so-called legends. They're not legends. They're our oral tradition. They tell us a lot about this. I've written about it. I've got a couple books that focus on these, on the oddity of the way the world works from a native point of view, because we interface continually with these beings, and that's very hard to convey to modern people, because modern people are raised not to notice that. Although actually, it happens to us all all the time. We just we just don't talk about it to each other.
@@ -1933,7 +1933,7 @@ All right, yeah, but you seem to be. Where do I have to accept it?
 I understand, sir. All right, thank you. You seem to be presupposing it's not human at all, or has any part of human in it. We'll be right back. I'm Art Bell, and my guest is Lloyd Pye. If you have questions, that's what we're here for. Pick up the telephone, call us.
 
 [02:34:42] Art Bell:  
-We will spend another segment with Lloyd Pye talking about the Starchild or whatever it is. If you want to take a look, do so. It's on my website now at `www.artbell.com`. Lloyd Pye also has a website. We have a link there, and when it's a little quieter tomorrow, say you'll have a better chance of getting in. In the meantime, if you want to see the photographs we're talking about, they're on my website, and we've got enough bandwidth, so go take a look. It's pretty odd. I I I don't know how you can sit there and look at that and believe that it's human or ever was human and only has a you know slight resemblance to anything that might be human. It definitely should be looked at.
+We will spend another segment with Lloyd Pye talking about the Starchild or whatever it is. If you want to take a look, do so. It's on my website now at `www.artbell.com`. Lloyd Pye also has a website. We have a link there, and when it's a little quieter tomorrow, say you'll have a better chance of getting in. In the meantime, if you want to see the photographs we're talking about, they're on my website, and we've got enough bandwidth, so go take a look. It's pretty odd. I don't know how you can sit there and look at that and believe that it's human or ever was human and only has a you know slight resemblance to anything that might be human. It definitely should be looked at.
 
 [02:37:55] Art Bell:  
 All right, why don't I come right out and make a suggestion first? First, a question, Lloyd? Are you there?
