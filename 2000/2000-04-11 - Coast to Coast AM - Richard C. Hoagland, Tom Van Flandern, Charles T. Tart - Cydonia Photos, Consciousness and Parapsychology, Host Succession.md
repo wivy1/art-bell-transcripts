@@ -479,7 +479,13 @@ Generally speaking, not. There have been just a couple of other places on Mars t
 So, if you were setting a list of priorities of things that should be looked at, Cydonia would be at the top of the list.
 
 [00:28:56] Tom Van Flandern:  
-That's right. I'd be making that Mission to Mars movie as NASA's marching orders for the next generation, and the face would be at the top of the list of Cydonia. That's right, it sure would. Top of my list.
+That's right. I'd be making that Mission to Mars movie as NASA's marching orders for the next generation.
+
+[00:29:05] Art Bell:  
+And the face would be at the top of the list of Cydonia.
+
+[00:29:08] Tom Van Flandern:  
+That's right, it sure would. Top of my list.
 
 [00:29:11] Richard C. Hoagland:  
 Well, the nice part about Cydonia is you got so many neat things in a relatively small area that you could use rovers, and depending upon your stay time, if it was a year, you could visit everything and best eat all kinds of things. Go inside. I mean, that's the place to land because if you're looking for intelligent life or ruins, it's the single signal in the noise that says come here.
