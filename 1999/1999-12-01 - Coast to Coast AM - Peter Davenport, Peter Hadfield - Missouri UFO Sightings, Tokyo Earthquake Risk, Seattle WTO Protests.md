@@ -1233,10 +1233,7 @@ Oh, it is. It is. It is, sir. And thank you. Absolutely, it is. Economically, it
 Hi.
 
 [02:19:54] Caller 6 (Bruce):  
-Hi,
-
-[02:19:55] Caller 6 (Bruce):  
-Art.
+Hi, Art.
 
 [02:19:55] Art Bell:  
 Hello.
