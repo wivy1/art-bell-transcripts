@@ -290,7 +290,7 @@ Defy gravity, sure.
 Right, and the pieces of paper defy gravity. And the Earth weighs about six sextillion tons. That's the weight of the Earth. And the Earth's gravitational field is so weak that even a comb, even a comb, can lift pieces of paper and defy the gravitational pull of six sextillion tons of dirt. So gravity is quite weak. And it's according to Einstein, it's not possible to magnify gravity unless you concentrate matter. If you can concentrate matter, like in a black hole or a neutron star, then of course the magnetic, the gravitational field is going to be enormous.
 
 [00:33:34] Art Bell:  
-Is is gravity a push or a pull?
+Is gravity a push or a pull?
 
 [00:33:38] Michio Kaku:  
 Well, gravity is nothing but the bending of space itself. And again, like Newton thought, that matter is like dancers dancing on a stage that's flat. However, if the stage begins to bend, if the stage begins to bend and dancers dance on a stage that is bent, they'll say that there's a force acting on them that prevents them from walking in a straight line. But that force, of course, is nothing but the stage that is warped. You know, the wood that's warped on a stage.
@@ -467,7 +467,7 @@ That's a number one.
 That's a number one. Now sooner or later a type one civilization exhausts the energy of a planet, and therefore they have to go to the star. Now that means that they simply grab pieces of sun material and they put it into their gas tank. So this is not just getting a suntan on a beach from the sun. When Junior wants to borrow the starship, Junior says, "Dad, can I borrow the starship?" And Dad says, "Yeah, just put a few white dwarf stars inside the gas tank, and off you go." So they have stellar energy. They control the output of a star. They can play with stars. A type three civilization has exhausted the power of a star, and they now go to galactic systems. Okay, they have many many star clusters that they get their energy from, and that's called a Type Three civilization. Okay, now we've looked for these civilizations in space. A Type Two civilization, for example, is immortal. Nothing known to science can destroy a Type Two civilization. So once one forms in the galaxy,
 
 [00:52:05] Art Bell:  
-The civilization is is immortal, or those within it are, or both.
+The civilization is immortal, or those within it are, or both.
 
 [00:52:10] Michio Kaku:  
 Probably both, in the sense that, for example, meteors, comets cannot; they can be deflected by a Type Two civilization. Even a Type One can do that. Earthquakes, ice ages can be thwarted. Even a passing supernova, which could destroy many, many planetary systems, even a supernova can be controlled, okay, and even they themselves may become immortal. In my book, Visions, that I just completed a book tour with, I take us to the next 100 years in science and DNA and computer technology.
@@ -632,7 +632,7 @@ I would answer the following, the way Einstein that question. That he said there
 That god.
 
 [01:10:21] Michio Kaku:  
-Right. I would say that most scientists I know would ascribe to the first god, the god of order, cosmic harmony. That universe is is so gorgeous.
+Right. I would say that most scientists I know would ascribe to the first god, the god of order, cosmic harmony. That universe is so gorgeous.
 
 [01:10:31] Art Bell:  
 There goes-
@@ -1277,7 +1277,7 @@ Okay, certain emotions are not that hard to program into a computer. Those peopl
 And has the biggest problem with jokes and humor.
 
 [02:28:49] Michio Kaku:  
-That's right. So certain kinds of emotions are actually rather easy to put into a computer. They're not that hard. Anger, for example, or embarrassment. However, humor is difficult because humor depends on the unexpected, the punchline, and the unexpected depends upon what you already know. Right. And that's why humor is is difficult to program into a computer. However, scientists do know that humor has a definite purpose. Okay, for example, a dirty humor. The reason why dirty jokes are important is because it defines what is forbidden and what is known. And for a young teenager going through puberty, they don't know the conventions of dating and sexuality. They don't know those conventions, and so they're the first people who like a dirty humor, because that allows them to explore the limits of what is acceptable and what is not acceptable. And that's why dirty jokes are funny because we have an unexpected punchline that tells us the limits of what is acceptable behavior and what is not acceptable behavior.
+That's right. So certain kinds of emotions are actually rather easy to put into a computer. They're not that hard. Anger, for example, or embarrassment. However, humor is difficult because humor depends on the unexpected, the punchline, and the unexpected depends upon what you already know. Right. And that's why humor is difficult to program into a computer. However, scientists do know that humor has a definite purpose. Okay, for example, a dirty humor. The reason why dirty jokes are important is because it defines what is forbidden and what is known. And for a young teenager going through puberty, they don't know the conventions of dating and sexuality. They don't know those conventions, and so they're the first people who like a dirty humor, because that allows them to explore the limits of what is acceptable and what is not acceptable. And that's why dirty jokes are funny because we have an unexpected punchline that tells us the limits of what is acceptable behavior and what is not acceptable behavior.
 
 [02:29:56] Art Bell:  
 So then one might even extrapolate: dirty jokes are important, if not critical.

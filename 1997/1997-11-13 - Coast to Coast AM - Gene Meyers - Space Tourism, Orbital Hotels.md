@@ -1616,7 +1616,7 @@ Right.
 I was wondering, Gene, if any of your efforts on this project take you to Huntsville, Alabama.
 
 [02:54:14] Gene Meyers:  
-Yeah. As a matter of fact, the external tanks were designed at Huntsville. The Skylab station, I think, was primarily designed through Huntsville. The Huntsville Space Center is is probably the one NASA center that would be most enthusiastic about this, but they're being kept on a kind of a short leash by NASA headquarters and by the Johnson Space Center. There's a lot of politics that are going on inside NASA, but the individual, a lot of the studies on how you would get these tanks to stay in orbit were actually done by the Huntsville, yeah, the space, right?
+Yeah. As a matter of fact, the external tanks were designed at Huntsville. The Skylab station, I think, was primarily designed through Huntsville. The Huntsville Space Center is probably the one NASA center that would be most enthusiastic about this, but they're being kept on a kind of a short leash by NASA headquarters and by the Johnson Space Center. There's a lot of politics that are going on inside NASA, but the individual, a lot of the studies on how you would get these tanks to stay in orbit were actually done by the Huntsville, yeah, the space, right?
 
 [02:54:46] Caller 8:  
 Well, I'm a resident of Huntsville until recently, and one thing that I do know is that the Discovery Channel founder is a University of Alabama Huntsville graduate, and he lives in Huntsville. So, from the publicity point of view, if you make a trip to Huntsville, you might want to arrange a meeting with someone there.

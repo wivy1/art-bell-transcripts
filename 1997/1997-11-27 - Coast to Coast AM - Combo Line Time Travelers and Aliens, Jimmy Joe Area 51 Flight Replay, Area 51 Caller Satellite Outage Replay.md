@@ -1549,7 +1549,7 @@ I can generally relay a couple of experiences that will happen.
 All right. The Middle East is one.
 
 [01:25:43] Caller 15 (John):  
-The Middle East is is a pivotal experience that is going to set up the world upon many changes.
+The Middle East is a pivotal experience that is going to set up the world upon many changes.
 
 [01:25:53] Art Bell:  
 Can you tell us anything about what the world is like in the time that you came from?
