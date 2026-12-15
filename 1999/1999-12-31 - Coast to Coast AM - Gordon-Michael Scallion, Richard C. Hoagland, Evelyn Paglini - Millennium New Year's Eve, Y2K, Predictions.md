@@ -4318,22 +4318,10 @@ It's like a war zone. Everyone, everyone has fireworks.
 Really?
 
 [04:58:45] Caller 39:  
-Yes, yes. It's like it's unbelievable. It's like the whole island, Chinatown, on New Year's. Have
+Yes, yes. It's like it's unbelievable. It's like the whole island, Chinatown, on New Year's.
 
 [04:58:51] Art Bell:  
-You
-
-[04:58:51] Caller 39:  
-Been
-
-[04:58:51] Art Bell:  
-Watching the fireworks around
-
-[04:58:52] Caller 39:  
-The
-
-[04:58:53] Art Bell:  
-World?
+Have you been watching the fireworks around the world?
 
 [04:58:53] Caller 39:  
 Ah, yes, but this is all individual.
@@ -5246,25 +5234,10 @@ Vet said this thing is the size of a bobcat,
 So it
 
 [05:47:33] Art Bell:  
-Gives you an idea of how big it is. Well, cats rarely win, so it's interesting to hear such
+Gives you an idea of how big it is. Well, cats rarely win, so it's interesting to hear such a story.
 
 [05:47:40] Caller 48 (Chris):  
-A
-
-[05:47:40] Art Bell:  
-Story. Yeah, my dad had to
-
-[05:47:40] Caller 48 (Chris):  
-Pull him up before he
-
-[05:47:41] Art Bell:  
-Hurt
-
-[05:47:42] Caller 48 (Chris):  
-The
-
-[05:47:42] Art Bell:  
-Dog.
+Yeah, my dad had to pull him up before he hurt the dog.
 
 [05:47:43] Unknown Speaker 26:  
 Oh,
