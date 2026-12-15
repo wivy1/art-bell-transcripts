@@ -1607,10 +1607,16 @@ As John Lear said.
 Yeah, just kind of going through and doing your thing and live life, enjoy life.
 
 [02:25:15] Caller 16 (Jeb):  
-Exactly, exactly. Hope that doesn't happen to you and just have a nice life.
+Exactly, exactly.
 
-[02:25:20] Art Bell:  
-Live long and prosper. That's right. That's a good way to end it. Actually, Kevin, we have to because we are out of time. So thank you for being here.
+[02:25:17] Art Bell:  
+Hope that doesn't happen to you and just have a nice life.
+
+[02:25:20] Kevin D. Randle:  
+Live long and prosper.
+
+[02:25:21] Art Bell:  
+That's right. That's a good way to end it. Actually, Kevin, we have to because we are out of time. So thank you for being here.
 
 [02:25:28] Kevin D. Randle:  
 I've enjoyed it.
