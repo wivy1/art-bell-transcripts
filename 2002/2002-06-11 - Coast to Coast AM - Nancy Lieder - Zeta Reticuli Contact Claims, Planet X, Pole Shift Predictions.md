@@ -1046,7 +1046,7 @@ People have sighted this at the Zeta coordinates in early 2001.
 All right. How did they find it? What are the coordinates?
 
 [01:27:38] Nancy Lieder:  
-Well, the coordinates are on my on the Troubled Times website, and if you go to my website, `ZetaTalk.com`, you under the image of the Zeta face, where it says ZetaTalk, in there, there's a census that has several hot buttons. It says Planet X sightings. Click on that, and you'll go there. And one of the things that you can find is the coordinates page, where they give every six weeks or so they renew this. So in early 2001, we had teams of people that decided to go out and look, and somebody in France in the Newshuttle Observatory sighted it. They were very excited. They said it's either a comet or a brown dwarf about to go foof, you know, about to.
+Well, the coordinates are on my on the Troubled Times website, and if you go to my website, `zetatalk.com`, you under the image of the Zeta face, where it says ZetaTalk, in there, there's a census that has several hot buttons. It says Planet X sightings. Click on that, and you'll go there. And one of the things that you can find is the coordinates page, where they give every six weeks or so they renew this. So in early 2001, we had teams of people that decided to go out and look, and somebody in France in the Newshuttle Observatory sighted it. They were very excited. They said it's either a comet or a brown dwarf about to go foof, you know, about to.
 
 [01:28:19] Art Bell:  
 That's right.
@@ -2057,7 +2057,7 @@ So almost pendulum-like.
 Yes. Yes. Exactly. Very good description.
 
 [02:40:09] Art Bell:  
-Boy, you know we have just chewed up the time, Nancy. We're going to have you back. Your website is `ZetaTalk.com`, right?
+Boy, you know we have just chewed up the time, Nancy. We're going to have you back. Your website is `zetatalk.com`, right?
 
 [02:40:18] Nancy Lieder:  
 Yes, Z-E-T-A-T-A-L-K dot com.
