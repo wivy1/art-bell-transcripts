@@ -1346,7 +1346,7 @@ This was recorded in the auditorium, and I can see where a student at one time w
 All right, we've got a lot to get through. I want to get to some phones tonight and allow people tonight, if we can, to ask you some questions. We don't get to that enough, so let's see if we can get through these. The next one, number thirteen. Where was this done?
 
 [01:49:39] Barbara McBeath:  
-This was at a hotel while we were conducting an investigation, and I recorded this voice that says, " You can't smoke."
+This was at a hotel while we were conducting an investigation, and I recorded this voice that says, "You can't smoke."
 
 [01:49:47] Art Bell:  
 No. God, even in the afterlife, huh? Let's see if it really says that. It does say you can't smoke. Are you a smoker?
