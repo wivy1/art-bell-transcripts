@@ -72,7 +72,7 @@ Well, it's a great liberation.
 I'm extremely concerned about the deadly side here. Let's see. Let's see. Let me pamper you with a few questions. First of all, all the myths that we've grown up with about vampires, you know, that are perpetrated by all the movies about vampires, are they, are they, basically mostly true, or you know?
 
 [00:06:14] Morgan:  
-Well, we adopt probably seventy percent of what you see in the movies into our lifestyle.
+Well, we adopt probably 70% of what you see in the movies into our lifestyle.
 
 [00:06:20] Art Bell:  
 You do.
@@ -1635,7 +1635,7 @@ They can, but they're much less frequent.
 Okay.
 
 [00:57:24] William Buhlman:  
-They generally way I don't know the exact percentage, but I would say high 90, certainly 95 to 98 percent of people they are asleep or on the verge of sleep.
+They generally way I don't know the exact percentage, but I would say high 90, certainly 95 to 98% of people they are asleep or on the verge of sleep.
 
 [00:57:36] Art Bell:  
 Well, that was my next question. When you say sleep, do you mean the little twilight zone between this world and that? Whatever the sleep.
@@ -1707,7 +1707,7 @@ And I like to briefly go over that because I think your listeners may identify w
 All right, the beginning of an OBE.
 
 [01:00:07] William Buhlman:  
-Yeah, the beginning of an OBE is is number one is energy sensations. Sleep paralysis is seventy two percent of people in the survey reported sleep paralysis, which I'm sure a large percentage. By that I mean your consciousness is awake or at some point, but you can't move your body.
+Yeah, the beginning of an OBE is is number one is energy sensations. Sleep paralysis is 72% of people in the survey reported sleep paralysis, which I'm sure a large percentage. By that I mean your consciousness is awake or at some point, but you can't move your body.
 
 [01:00:31] Art Bell:  
 Right,
@@ -1719,7 +1719,7 @@ And it's quite shocking to people. It's one of the scariest sensations that peop
 Actually, it is. If if you become conscious enough to be aware of the fact that you are frozen, it's frightening, of course,
 
 [01:00:44] William Buhlman:  
-And that is one that especially scares children, but everyone. Now you you can't control it, and that's one thing that everyone fears: is that sense of being having no control, but yet you're fully aware. The other of the other one that's very prevalent: eighty five percent of people reported buzzing, humming, and roaring sounds. In other words, an unusual sound while you're asleep.
+And that is one that especially scares children, but everyone. Now you you can't control it, and that's one thing that everyone fears: is that sense of being having no control, but yet you're fully aware. The other of the other one that's very prevalent: 85% of people reported buzzing, humming, and roaring sounds. In other words, an unusual sound while you're asleep.
 
 [01:01:10] Art Bell:  
 Yes,
@@ -2641,7 +2641,7 @@ Sign up for Streamlink at `www.coasttocoastam.com`, and you can hear tonight's s
 With Art Bell, call the Wildcard Line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. To talk with Art Bell from east of the Rockies, call toll free at eight hundred eight two five five zero three three. From west of the Rockies, call Art at eight hundred six one eight eight two five five. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free eight hundred eight nine three zero nine zero three from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:11:33] Art Bell:  
-A simple physical dissociative experience, do you think, folks? Or do you think it's as real as everything else that's around us? I guess that's what it really comes down to. My guest is William Buhlman, and we're going to be discussing OBEs, and we're going to start taking your calls. And of course, they're stacked up like cordwood because so many of you have had these. It is common. It's everywhere. Everybody's having them, or almost having them. We'll be right back. This should be interesting. From William's survey. Now, bear in mind, this is a survey of sixteen thousand one hundred eighty-five people. A ninety-eight percent of those responding experienced a jolt or jerk awake. Eighty-five percent experienced sounds like buzzing, humming, roaring. Fifty-six percent experienced vibrations or high energy sensations, eighty-two percent. Wow, experience floating, sinking, or spinning sensations, seventy-two percent. Sleep paralysis, eighty-one percent. Flying in a dream, my personal favorite, thirty-three percent. Being touched or lifted, never had that one. Forty-six percent, a panic attack. I've had that one. Overwhelming urge or fear created by strange vibrations or sounds, forty-six percent. Hearing voices or footsteps, thirty-seven percent. Seeing through closed eyelids, forty-nine percent. Wow, lucid dreaming, seventy-nine percent. Seeing or feeling the presence of an unknown non-physical being, twenty-two percent, and seeing, hearing, or speaking to a deceased loved one, twenty-four percent, and the phone lines are just blazing. As is my computer screen. So obviously, this is serious stuff. This is, this is, I guess, universal, almost universal.
+A simple physical dissociative experience, do you think, folks? Or do you think it's as real as everything else that's around us? I guess that's what it really comes down to. My guest is William Buhlman, and we're going to be discussing OBEs, and we're going to start taking your calls. And of course, they're stacked up like cordwood because so many of you have had these. It is common. It's everywhere. Everybody's having them, or almost having them. We'll be right back. This should be interesting. From William's survey. Now, bear in mind, this is a survey of sixteen thousand one hundred eighty-five people. A 98% of those responding experienced a jolt or jerk awake. 85% experienced sounds like buzzing, humming, roaring. 56% experienced vibrations or high energy sensations, 82%. Wow, experience floating, sinking, or spinning sensations, 72%. Sleep paralysis, 81%. Flying in a dream, my personal favorite, 33%. Being touched or lifted, never had that one. 46%, a panic attack. I've had that one. Overwhelming urge or fear created by strange vibrations or sounds, 46%. Hearing voices or footsteps, 37%. Seeing through closed eyelids, 49%. Wow, lucid dreaming, 79%. Seeing or feeling the presence of an unknown non-physical being, 22%, and seeing, hearing, or speaking to a deceased loved one, 24%, and the phone lines are just blazing. As is my computer screen. So obviously, this is serious stuff. This is, this is, I guess, universal, almost universal.
 
 [02:13:45] William Buhlman:  
 Oh, absolutely. And you know what I found really interesting is that there seems to be almost an evolutionary shift. People are becoming, let's just say, more open.
