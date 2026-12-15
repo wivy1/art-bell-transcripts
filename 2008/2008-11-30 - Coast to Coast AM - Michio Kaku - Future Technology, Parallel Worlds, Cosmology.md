@@ -511,11 +511,8 @@ Let me ask you about nanotechnology. Good, you went exactly where I was hoping y
 [01:24:35] Michio Kaku:  
 Well, it turned out that robots are much more difficult than we expected because the human brain is really not a computer. There's no Windows in our brain. There's no Pentium chip. There's no software. There's no programming. Our brain is not an adding machine. Our brain is a learning machine. It's a neural network. It rewires itself every time it learns something. And a computer can't do that. A computer cannot rewire itself. That's beyond the capability of any computer.
 
-[01:25:04] Art Bell:  
-That's
-
 [01:25:05] Michio Kaku:  
-Why our brain requires no Pentium chip or requires no programming. Nanotechnology, however, is somewhat similar in the sense that it's been overhyped, but the potential is there. Many people are worried that nanotechnology will destroy the world. Prince Charles has railed against nanotechnology.
+That's why our brain requires no Pentium chip or requires no programming. Nanotechnology, however, is somewhat similar in the sense that it's been overhyped, but the potential is there. Many people are worried that nanotechnology will destroy the world. Prince Charles has railed against nanotechnology.
 
 [01:25:25] Art Bell:  
 Great
