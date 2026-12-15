@@ -29,7 +29,7 @@ Is going to be tires.
 You're going to take tires, and you're going to chop them up.
 
 [00:10:19] Stan Abrams:  
-We're going to shred the tires. We're going to remove about 95 percent of the wire, and then we're going to combust them in our two-stage gasifier, the thermal combustor. What it basically does, Art, is it destroys the solids and turns them into converts the solids into a gas.
+We're going to shred the tires. We're going to remove about 95% of the wire, and then we're going to combust them in our two-stage gasifier, the thermal combustor. What it basically does, Art, is it destroys the solids and turns them into converts the solids into a gas.
 
 [00:10:36] Art Bell:  
 Into gas.
@@ -107,7 +107,7 @@ That's correct. And it comes out in the shredding process.
 Sure, I'm sure it would. Yes, in pieces.
 
 [00:13:22] Stan Abrams:  
-Right, and then we will extract from the process after we break this solid down into a gas, and we burn the gas. There's sulfur in these tires. Every tire has about two percent sulfur.
+Right, and then we will extract from the process after we break this solid down into a gas, and we burn the gas. There's sulfur in these tires. Every tire has about 2% sulfur.
 
 [00:13:36] Art Bell:  
 Okay.
@@ -119,7 +119,7 @@ And we will recover the sulfur, and in what we call SO3, which is we take that o
 Holy mackerel!
 
 [00:14:03] Stan Abrams:  
-All right. Then we will also strip the gas stream, and we'll make carbon black, which is the basic pure carbon. We get 93 percent pure carbon out of our process without doing anything. That carbon black is used for many things, many household things. Besides being able to sell it back into the tire industry, and if we were to sell it back into the tire industry, we could make another four and a half million new tires. But instead of doing that, we would rather sell it and purify it and sell it for water filters for your house.
+All right. Then we will also strip the gas stream, and we'll make carbon black, which is the basic pure carbon. We get 93% pure carbon out of our process without doing anything. That carbon black is used for many things, many household things. Besides being able to sell it back into the tire industry, and if we were to sell it back into the tire industry, we could make another four and a half million new tires. But instead of doing that, we would rather sell it and purify it and sell it for water filters for your house.
 
 [00:14:41] Art Bell:  
 Oh yes, carbon black. And
@@ -329,13 +329,13 @@ It's definitely there, and you know, we have alternate fuels, and not just tires
 Ah, now how much of a process? As a matter of curiosity, for example, for garbage, do you have to go through there? I would think the yield wouldn't be quite as high as it would be with tires.
 
 [00:28:12] Stan Abrams:  
-We have a process that has been around now for probably twenty years. That they separate the waste stream in the garbage. If a typical waste truck comes to your site, we can take between fifty and sixty percent of it out and combust it.
+We have a process that has been around now for probably twenty years. That they separate the waste stream in the garbage. If a typical waste truck comes to your site, we can take between 50% and 60% of it out and combust it.
 
 [00:28:29] Art Bell:  
 Wow!
 
 [00:28:30] Stan Abrams:  
-And the rest, and the best part of that is, there's about 30 percent of it is recyclable, and then another 15 or 20 percent is inert. It's dirt, concrete, things that won't hurt anybody that can go into a landfill. And Art, I don't know if you know this or not, but in the last 20 years, we've lost almost two thirds of our landfills in this country.
+And the rest, and the best part of that is, there's about 30% of it is recyclable, and then another 15% or 20% is inert. It's dirt, concrete, things that won't hurt anybody that can go into a landfill. And Art, I don't know if you know this or not, but in the last 20 years, we've lost almost two thirds of our landfills in this country.
 
 [00:28:52] Art Bell:  
 Yeah, I know we've got a problem there. I and you're telling me over half of the garbage they pick up from my house could be combusted and turned into electricity.
@@ -371,7 +371,7 @@ And the biggest problem is education with the public. The problem is going back 
 Really, really ugly stuff. That's why that was my first question to you.
 
 [00:30:03] Stan Abrams:  
-Of course, that's correct. And the EPA has gotten smart over the last thirty years, and they've really cracked down and regulated these things so that we have to be clean, and we are clean, and we're well under it. We just were in Ireland a year and a half ago and did a test with the Ireland EPA for the EC and the EU tests, and they're stronger than the United States tests, believe it or not. And we passed those with 75 percent clearance, and it's good. You have to be on the cutting edge in order to survive. But in the last three four years, they have tightened the EPA regs really really tight, and they should. But that also eliminates a lot of people that can do things. But if you can do it, then you should do it, and it should be done right.
+Of course, that's correct. And the EPA has gotten smart over the last thirty years, and they've really cracked down and regulated these things so that we have to be clean, and we are clean, and we're well under it. We just were in Ireland a year and a half ago and did a test with the Ireland EPA for the EC and the EU tests, and they're stronger than the United States tests, believe it or not. And we passed those with 75% clearance, and it's good. You have to be on the cutting edge in order to survive. But in the last three four years, they have tightened the EPA regs really really tight, and they should. But that also eliminates a lot of people that can do things. But if you can do it, then you should do it, and it should be done right.
 
 [00:30:47] Art Bell:  
 And you're saying you can clearly, you can do it.
@@ -1052,7 +1052,7 @@ Uh-huh. And I don't know that we fully measured, nor do we fully understand the 
 Well, without a doubt, I think that there is certainly clear evidence that changes in air quality have had a dramatic effect on human health, and that's in some cases it's air quality that we trap ourselves in within buildings, and but it's also air quality right outdoors, and it's not just in cities; it's downwind from industrial sources, downwind from large population areas, and in some cases, the chemicals are things that we understand fairly well, like nitric and acid and sulfuric acids that are part of acid rain. But some of these chemicals are also things which we don't understand, haven't even really started to measure as well yet. Things like lead in the atmosphere, which many people, well, which the medical field has demonstrated, have a dramatic effect on our nervous system.
 
 [01:41:47] Art Bell:  
-Well, I know, for example, that cancer rates in adult males, and this is very interesting, and this is non-smoking adult males that we're talking about here, since the Second World War have gone up 300 percent, 300 percent since the Second World War. That seems ah, keen to me.
+Well, I know, for example, that cancer rates in adult males, and this is very interesting, and this is non-smoking adult males that we're talking about here, since the Second World War have gone up 300%, 300% since the Second World War. That seems ah, keen to me.
 
 [01:42:10] Paul Mayewski:  
 Yes, and certainly I wouldn't doubt that a large part of that a significant portion of it is due to air and water quality. It's also of course due to the type of foods that we eat and the type of stresses that we're subjected to. But one shouldn't underestimate the degradation of air and water quality. And the government is working hard to increase the quality of our air and water. But at the same time, we're constantly emitting more things, greater volumes, and more exotic things at the same time, and we need to be very careful about the quality of life that we exchange for what we get in the future.
@@ -1232,7 +1232,7 @@ Wow, I had no idea. I asked, but I had no idea. There's that much of an effect, 
 Yes.
 
 [02:07:46] Art Bell:  
-That's kind of frightening. And of course, for a lot of years, we were starting to see three to five percent, I think, reduction in the ozone over North America at times, and that would produce they had the numbers of cancers that it would produce, and all the rest of it, the extra skin cancer and all the rest of it. So you're saying that that is at least one battle that man seems to be winning.
+That's kind of frightening. And of course, for a lot of years, we were starting to see 3% to 5%, I think, reduction in the ozone over North America at times, and that would produce they had the numbers of cancers that it would produce, and all the rest of it, the extra skin cancer and all the rest of it. So you're saying that that is at least one battle that man seems to be winning.
 
 [02:08:14] Paul Mayewski:  
 It's one that we have a very that we have a smart plan for, and yes, I'd say that we have to be cautious, but we're going in the right direction. Many different countries got together to develop what's called the Montreal Protocol to reduce the emissions of chlorofluorocarbons. They have been reduced dramatically, and we're on the mending process. But over the next few decades, that doesn't mean that the ozone hole will necessarily heal up in the Antarctic. It will take 50 to 100 years of sustaining even better management practices than we have now to let to see that hole heal up and be the way it was prior to 1950, when humanly derived chemicals were put into the atmosphere and help create that hole.
@@ -1271,7 +1271,7 @@ Hello, Art. Hello, Doctor. I won't try to pronounce your last name. On concernin
 Okay, well, yeah, that's a very good question. Everybody wants to know that. In other words, how much of an effect are we having? If you were to at least hazard a guess, a doctor, since obviously ice cores are not that reflective of something this new, and you had to hazard a guess, which I guess you do. What do you think?
 
 [02:16:56] Paul Mayewski:  
-Well, it is a very good question. I say for something like the ozone hole, human activity, and the in the form of CFCs, which were only produced in the late 1950s, has been the cause for probably an increase on the order of 30 to 50 percent of the size of the ozone hole-that's pretty dramatic.
+Well, it is a very good question. I say for something like the ozone hole, human activity, and the in the form of CFCs, which were only produced in the late 1950s, has been the cause for probably an increase on the order of 30% to 50% of the size of the ozone hole-that's pretty dramatic.
 
 [02:17:20] Art Bell:  
 That is pretty dramatic, and we will live to see it reverse as long as we continue on the present path.
@@ -1313,7 +1313,7 @@ There you go, caller.
 Okay, and what about the? Can you see what the solar, the sun has done in the last hundred thousand years. How it affected the Earth and the water?
 
 [02:18:50] Paul Mayewski:  
-That's a very good question. There are two ways that we're our climate is affected by the sun. One is over time, in hundred thousand year and forty thousand year and twenty thousand year cycles, our position relative to the sun changes. And the closer we get, obviously, the more energy we get from the sun. There are times when we are very close, and times that we're very far. The other thing that's very important, and this operates on faster periods, maybe the 11-year cycle and an 80-year cycle, are changes in the amount of energy that the sun actually gives off. It's like it's a big heat engine doesn't always give off the same amount of energy, and that varies over time. And that has a great deal to do with how the natural climate of the last few thousand years has operated, and I would say that changes in the energy output of the sun probably account for between 40 and 60 percent of natural climate change over the last ten thousand years.
+That's a very good question. There are two ways that we're our climate is affected by the sun. One is over time, in hundred thousand year and forty thousand year and twenty thousand year cycles, our position relative to the sun changes. And the closer we get, obviously, the more energy we get from the sun. There are times when we are very close, and times that we're very far. The other thing that's very important, and this operates on faster periods, maybe the 11-year cycle and an 80-year cycle, are changes in the amount of energy that the sun actually gives off. It's like it's a big heat engine doesn't always give off the same amount of energy, and that varies over time. And that has a great deal to do with how the natural climate of the last few thousand years has operated, and I would say that changes in the energy output of the sun probably account for between 40% and 60% of natural climate change over the last ten thousand years.
 
 [02:19:44] Art Bell:  
 Really interesting. I'm a sun watcher, doctor, because I'm a ham radio operator, and so I watch very closely what's going on with the sun. And I also watch predictions that our scientists make of the sun cycle and what it's going to do, and how big a sun cycle it's going to be, and how active, and how much solar storming we're going to have. And this last one that we're having right now has been sort of fooling the scientists. It was supposed to be peaking and going down, then all of a sudden it was a double peak, and then there's even more activity. I mean, at times some pretty wild activity from the sun lately. You think that has a big effect on our climate?
