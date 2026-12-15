@@ -182,7 +182,7 @@ Good morning, Art.
 Hi.
 
 [00:35:09] Caller 3 (Art):  
-Hi. This is Art from Portland. You're listening to you on 1190 KEX.
+Hi. This is Art from Portland. Listening to you on 1190 KEX.
 
 [00:35:12] Art Bell:  
 Yes, sir.
