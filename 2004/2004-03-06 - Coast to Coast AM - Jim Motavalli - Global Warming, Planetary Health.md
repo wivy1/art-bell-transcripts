@@ -37,7 +37,7 @@ Code 775-727-1295. The first time caller line is area code 775-727-1222. To talk
 [00:23:34] Art Bell:  
 There's a great big full moon hanging over the Nevada Southern Nevada desert tonight. It's just the right night for talk radio. We'll get to it in a moment.
 
-At first, it was unclear what was going on at the Arctic, but now, in a dramatic rescue mission, 12 stranded Russian scientists have been plucked from an Arctic research station all but crushed by a freak wall of ice, according to Russian media. Russian helicopters had battled freezing conditions deep beyond the Arctic Circle Saturday to reach the drifting Russian meteorological research station, North Pole 32. According to an Interfax report, the mission to save our people can be considered successful. We have on board our helicopter all 12 explorers and two dogs. Rescuers first landed an Mi-8 helicopter to establish coordinates before evacuating researchers from the station on board a naval transport, Mi-26 in temperatures of get this minus 39 degrees Celsius, about minus 38 Fahrenheit. Deputy Parliament Speaker removed a polar explorer who took part in the rescue. Said that the men, for the men, it would be a festive return to what they call International Women's Day in Russia, big holiday there. What happened is the windswept outpost was almost completely destroyed when a 10-meter or 30-foot-high wall of ice reared up from the surrounding ice floe and then collapsed on top of the base Wednesday. Authorities immediately launched a rescue mission, but progress was hampered by vast distances and freezing conditions, this ice just literally came right up out of nowhere and crushed 90 percent of the station. Boom, like that. And so these poor guys and dogs were huddled with about five days left of their rations. And the Russian station at the Arctic is now history. It's gone. And that's quite a remarkable story indeed. But all souls rescued. First time caller line, you're on the air. Good morning.
+At first, it was unclear what was going on at the Arctic, but now, in a dramatic rescue mission, 12 stranded Russian scientists have been plucked from an Arctic research station all but crushed by a freak wall of ice, according to Russian media. Russian helicopters had battled freezing conditions deep beyond the Arctic Circle Saturday to reach the drifting Russian meteorological research station, North Pole 32. According to an Interfax report, the mission to save our people can be considered successful. We have on board our helicopter all 12 explorers and two dogs. Rescuers first landed an Mi-8 helicopter to establish coordinates before evacuating researchers from the station on board a naval transport, Mi-26 in temperatures of get this minus 39 degrees Celsius, about minus 38 Fahrenheit. Deputy Parliament Speaker removed a polar explorer who took part in the rescue. Said that the men, for the men, it would be a festive return to what they call International Women's Day in Russia, big holiday there. What happened is the windswept outpost was almost completely destroyed when a 10-meter or 30-foot-high wall of ice reared up from the surrounding ice floe and then collapsed on top of the base Wednesday. Authorities immediately launched a rescue mission, but progress was hampered by vast distances and freezing conditions, this ice just literally came right up out of nowhere and crushed 90% of the station. Boom, like that. And so these poor guys and dogs were huddled with about five days left of their rations. And the Russian station at the Arctic is now history. It's gone. And that's quite a remarkable story indeed. But all souls rescued. First time caller line, you're on the air. Good morning.
 
 [00:26:06] Caller 1:  
 Yeah, hi, Art.
@@ -247,7 +247,7 @@ Yes, sir.
 I didn't catch what their experimentation was, equipment that they were using there.
 
 [00:36:05] Art Bell:  
-Well, I didn't either. They they weren't talking about that. They were on a, they were actually on a floe. So in other words, the station was actually moving with the rest of the floes, and it almost never happens. But some giant piece of ice came right up and collapsed, destroying ninety percent of that station. I mean, it's an amazing story.
+Well, I didn't either. They they weren't talking about that. They were on a, they were actually on a floe. So in other words, the station was actually moving with the rest of the floes, and it almost never happens. But some giant piece of ice came right up and collapsed, destroying 90% of that station. I mean, it's an amazing story.
 
 [00:36:26] Caller 5 (Ted):  
 Right, and and because of that, that's my next question. If any of your listeners might be able to understand it, do you think it's possible that a U.S. sub came up underneath and maybe nudged it a little?
@@ -514,7 +514,7 @@ You think that's really virtually over? And if you if you want to see it happeni
 Right. It doesn't matter where you live. That's what we try to get into in our book, Feeling the Heat. We went all over the world, and we're talking about places like New Jersey. We're talking about California and the Pacific Northwest, where I am right now. And these effects have already started, and they're very noticeable. Scientists are writing articles in peer-reviewed journals about these effects, and we're beginning to see animal populations on the move because they're very, very sensitive to minor climatic changes.
 
 [00:51:05] Art Bell:  
-Yes, very minor ones, even more minor than have already occurred. But if in the NASA article, for example, I've got on the website right now, they show the Arctic, and they show the dramatic, scary lessening of the ice. I mean, there's about I don't know, 40 percent of the ice gone just very recently. It's just going.
+Yes, very minor ones, even more minor than have already occurred. But if in the NASA article, for example, I've got on the website right now, they show the Arctic, and they show the dramatic, scary lessening of the ice. I mean, there's about I don't know, 40% of the ice gone just very recently. It's just going.
 
 [00:51:27] Jim Motavalli:  
 Yeah, and if you've been looking at our book, you see that we have a photographic section. There are photographs by Gary Braasch, and he is on a personal mission to document global climate change around the world, and he has taken pictures of that disappearing ice and those floating icebergs.
@@ -586,7 +586,7 @@ We have done that. It's possible that Kyoto could go into effect without the Uni
 Right.
 
 [00:57:21] Jim Motavalli:  
-But even even with a number of nations endorsing the treaty, the actual carbon dioxide emissions from most of the industrialized countries is far above what would be necessary for them to meet Kyoto goals. If you look, for instance, at Mexico, in 2010, it's projected to be 78 percent above the Kyoto goals. Korea is supposed to be 233 percent above, Brazil 150 percent above. So, these are these are emerging industrial powers that are drastically increasing their carbon dioxide emissions from manufacturing, from adding cars to the road, from burning coal, all the different things that contribute to.
+But even even with a number of nations endorsing the treaty, the actual carbon dioxide emissions from most of the industrialized countries is far above what would be necessary for them to meet Kyoto goals. If you look, for instance, at Mexico, in 2010, it's projected to be 78% above the Kyoto goals. Korea is supposed to be 233% above, Brazil 150% above. So, these are these are emerging industrial powers that are drastically increasing their carbon dioxide emissions from manufacturing, from adding cars to the road, from burning coal, all the different things that contribute to.
 
 [00:58:04] Art Bell:  
 Well, I mean it's true. At one time, not very long ago, the United States was the leading and one of the only truly industrialized nations. And now, well, some years ago, I visited China, and that'll scare you to death. I mean, they've got 40 miles of factories I drove past, and and and semis going back and forth, and the air would would make our air look pristine. It was awful. And and and
@@ -601,7 +601,7 @@ Really?
 And they're switching to more and more private cars. They're they're building them themselves, and I think the air there could get dramatically worse. But they're also making some changes. Some of their coal-fired plants are switching to natural gas, and that'll make a difference.
 
 [00:58:55] Art Bell:  
-Look, I was in Bangkok, and in Bangkok the air is so bad that it hurts to take a lungful of it. Really. And in Bangkok, for example, when I was there, 40 percent of the traffic control policemen had lung disease. So, you know, it's the rest of the world is now going where we have been, and they want the luxuries, they want the cars, they want the, you know, the goods that they can get, and all of this is going to have the world burning oil at about the same rate we have been burning oil, and so, yikes.
+Look, I was in Bangkok, and in Bangkok the air is so bad that it hurts to take a lungful of it. Really. And in Bangkok, for example, when I was there, 40% of the traffic control policemen had lung disease. So, you know, it's the rest of the world is now going where we have been, and they want the luxuries, they want the cars, they want the, you know, the goods that they can get, and all of this is going to have the world burning oil at about the same rate we have been burning oil, and so, yikes.
 
 [00:59:31] Jim Motavalli:  
 But the thing is, Art, this is a really good point to make that there have been reports recently about whether Saudi Arabia is actually capable of increasing oil supply at the level to meet the demand. That's why some people think we're reaching a peak of oil production, and after that, prices are going to go up dramatically. It's not like we're going to run out of oil tomorrow.
@@ -625,7 +625,7 @@ And I think we may have to buckle our belts and get ready for that kind of price
 Look, if gasoline was $5 a gallon in the United States, our economy would go kaboom. I mean, we we just couldn't stand it.
 
 [01:00:25] Jim Motavalli:  
-Well, it's because we're so car dependent. We're ninety-six percent car dependent in the United States. Only four percent of our trips, particularly commuting trips, are taken via mass transit. We don't have the mass transit infrastructure that Europe has or even Asia has, and we're close to closing Amtrak, which is one of our one of our few public transit links.
+Well, it's because we're so car dependent. We're 96% car dependent in the United States. Only 4% of our trips, particularly commuting trips, are taken via mass transit. We don't have the mass transit infrastructure that Europe has or even Asia has, and we're close to closing Amtrak, which is one of our one of our few public transit links.
 
 [01:00:48] Art Bell:  
 Yes. So, you know, practically and honestly, Kyoto Treaty or not, Jim, the the you know stopping this or turning it around would mean such a drastic lifestyle change that it's not going to happen.
@@ -775,7 +775,7 @@ One of our chapters goes into this on on studies off the California coast.
 What did they find?
 
 [01:12:09] Jim Motavalli:  
-They found something like a seventy percent drop in phytoplankton, which is near the bottom of the food chain and which is feeds much of our marine life.
+They found something like a 70% drop in phytoplankton, which is near the bottom of the food chain and which is feeds much of our marine life.
 
 [01:12:19] Art Bell:  
 Yes,
@@ -891,7 +891,7 @@ They do. They enforce. I think this is actually breaking down a bit, but they ha
 Right.
 
 [01:19:24] Jim Motavalli:  
-And I think in some cases you can have two children now, but it's interesting because the world fertility, the number of children people have, is actually falling around the world. That's why world population is expected to level off, probably around nine to ten billion, and it actually could start shrinking after that. The problem is that all of the population increase, 97 percent of it, is in the third world, which means that the places least able to to support greater populations are where they're going to be. We're talking about Africa and Asia. Asia is already under a brown cloud of particulate matter caused by burning cooking fires and auto rickshaws. And you you were in Asia, so you've had this
+And I think in some cases you can have two children now, but it's interesting because the world fertility, the number of children people have, is actually falling around the world. That's why world population is expected to level off, probably around nine to ten billion, and it actually could start shrinking after that. The problem is that all of the population increase, 97% of it, is in the third world, which means that the places least able to to support greater populations are where they're going to be. We're talking about Africa and Asia. Asia is already under a brown cloud of particulate matter caused by burning cooking fires and auto rickshaws. And you you were in Asia, so you've had this
 
 [01:20:15] Art Bell:  
 Experienced it, and it's hard for any American to understand how really bad it is. I mean, it's so bad that you take in a lungful of air, and it hurts.
@@ -915,7 +915,7 @@ Yeah, and I think five states in the Northeast now follow the California emissio
 I'm one of them. What is it?
 
 [01:21:13] Jim Motavalli:  
-It's 12 different car manufacturers. I did a story about this for the New York Times, but 12 different car manufacturers now sell these cars that are 90 percent cleaner, 98 percent cleaner in terms of their exhaust than the average 2003 model car. And it looks, it's the same car as your Ford Focus or Honda Accord or Toyota Camry. It is a Camry or an Accord, and there's really nothing to look at that you'd see any different.
+It's 12 different car manufacturers. I did a story about this for the New York Times, but 12 different car manufacturers now sell these cars that are 90% cleaner, 98% cleaner in terms of their exhaust than the average 2003 model car. And it looks, it's the same car as your Ford Focus or Honda Accord or Toyota Camry. It is a Camry or an Accord, and there's really nothing to look at that you'd see any different.
 
 [01:21:43] Art Bell:  
 But that's amazing.
@@ -954,13 +954,13 @@ Right.
 I write about cars for the New York Times, and it's been a pattern that the car industry does what it's ordered to do and no more than that. If if you've got a five percent a five-cent part, car makers and it'll increase safety on the car. Car makers need to be ordered to do that. They fought seatbelts. They fought airbags. They fought even the most minor pollution controls. So when they're told they have to do something, they will definitely do it. And they are they're enormously capable. So given the given the order, they will comply with it. And I think the PZEV is a great example of that.
 
 [01:23:15] Art Bell:  
-But let me be clear on this. You're saying this PZEV, whatever it is, at $200 or $300 per vehicle in cost would reduce emissions ninety percent.
+But let me be clear on this. You're saying this PZEV, whatever it is, at $200 or $300 per vehicle in cost would reduce emissions 90%.
 
 [01:23:25] Jim Motavalli:  
 Ninety eight.
 
 [01:23:26] Art Bell:  
-Ninety eight percent. Ninety eight percent.
+98%. 98%.
 
 [01:23:29] Jim Motavalli:  
 I wouldn't say will. I say does because you can buy them in in six states.
@@ -1827,13 +1827,13 @@ If we look at what causes climate change, what causes carbon dioxide emissions, 
 Chainsaws.
 
 [02:34:51] Jim Motavalli:  
-Chainsaws, because we are cutting down the world's forests. In some cases, burning them, which was even worse, because that is a huge global warming aggravator. We're cutting down the world's forests, and forests, as most people know, are carbon sinks in that they absorb carbon dioxide and prevent it from being released into the atmosphere. So we're burning forests, the world's rainforests, particularly in Brazil. We're turning we're turning these lovely old-growth forests into toilet paper and toothpicks, and we're getting into T's here. But we're also increasing the world's fleet of cars. It's currently at like 500 million cars, five or six hundred million. China is starting to add private cars. India is adding private cars at a huge rate, and this is a source of 30 or 40 percent of the carbon dioxide emissions. And then we have coal, which is one of our major fuels around the world. So those are the things that are producing carbon dioxide.
+Chainsaws, because we are cutting down the world's forests. In some cases, burning them, which was even worse, because that is a huge global warming aggravator. We're cutting down the world's forests, and forests, as most people know, are carbon sinks in that they absorb carbon dioxide and prevent it from being released into the atmosphere. So we're burning forests, the world's rainforests, particularly in Brazil. We're turning we're turning these lovely old-growth forests into toilet paper and toothpicks, and we're getting into T's here. But we're also increasing the world's fleet of cars. It's currently at like 500 million cars, five or six hundred million. China is starting to add private cars. India is adding private cars at a huge rate, and this is a source of 30 or 40% of the carbon dioxide emissions. And then we have coal, which is one of our major fuels around the world. So those are the things that are producing carbon dioxide.
 
 [02:36:03] Art Bell:  
 And the solutions?
 
 [02:36:04] Jim Motavalli:  
-Well, one of them, I think, is people need to look at what they drive. I personally have written quite a lot about SUVs, and SUVs are major global warming emitters. They're allowed to emit 30 to 40 percent more global warming gas than cars in many cases, and they're not particularly regulated because there's sort of a loophole for SUVs in the law. I think people should be driving the most fuel-efficient cars they can imagine or they can they can afford and get their family into, and they should look at alternatives to driving if it's possible to take public transit. They should look at that. I think I mentioned before that we're the most car-dependent nation on earth.
+Well, one of them, I think, is people need to look at what they drive. I personally have written quite a lot about SUVs, and SUVs are major global warming emitters. They're allowed to emit 30 to 40% more global warming gas than cars in many cases, and they're not particularly regulated because there's sort of a loophole for SUVs in the law. I think people should be driving the most fuel-efficient cars they can imagine or they can they can afford and get their family into, and they should look at alternatives to driving if it's possible to take public transit. They should look at that. I think I mentioned before that we're the most car-dependent nation on earth.
 
 [02:36:47] Art Bell:  
 Well, if you're a Californian, Jim, to be honest with you, you almost have to own a car.
@@ -1853,7 +1853,7 @@ Well, sure they are.
 [02:37:37] Jim Motavalli:  
 And I think for the first time in history, we're starting to move backwards in terms of the fuel economy of our average automobile. And this is because of the larger, heavier SUVs we have on the road. And I think people have irrationally become attached to having these large four-wheel-drive vehicles. And I have actually done a story for the New York Times recently. It's sort of counterintuitive in a way because it says that SUVs are not the best car to have on ice. And I think I think we have SUV overconfidence in America. I interviewed a whole number of state troopers for this story about how the the cars they see having accidents in winter storms are SUVs because the drivers are overconfident.
 
-So that's one thing we we need to look at. I think we need to look at our consumption patterns. I think people are living in larger and larger houses every year. The average size of the American house has gotten larger, and that means more more home heating oil is being burned to keep them warm. Our consumption patterns in general have shot up in every respect. We're the most consumptive people on earth. The Americans are five percent of the world's population.
+So that's one thing we we need to look at. I think we need to look at our consumption patterns. I think people are living in larger and larger houses every year. The average size of the American house has gotten larger, and that means more more home heating oil is being burned to keep them warm. Our consumption patterns in general have shot up in every respect. We're the most consumptive people on earth. The Americans are 5% of the world's population.
 
 [02:38:55] Art Bell:  
 Well, you said solutions, but what you've been giving me here sounds pretty. I don't know. Not exactly optimistic.
