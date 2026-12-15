@@ -1031,7 +1031,7 @@ Well, the super collider, which was to be built outside Dallas, Texas, this $11 
 Yes.
 
 [01:57:07] Michio Kaku:  
-That would have taken us as close as humanly possible to the instant of the Big Bang and to the moment of creation. Okay. However, the United States Congress canceled it. They gave us a billion dollars to dig a hole 50 miles in circumference, and they canceled it. Then they gave us another billion dollars to fill it up. I can't think of anything more stupid than digging a hole with a billion dollars and filling it up with another billion dollars.
+That would have taken us as close as humanly possible to the instant of the Big Bang and to the moment of creation. Okay. However, the United States Congress canceled it. They gave us $1 billion to dig a hole 50 miles in circumference, and they canceled it. Then they gave us another $1 billion to fill it up. I can't think of anything more stupid than digging a hole with $1 billion and filling it up with another $1 billion.
 
 [01:57:32] Art Bell:  
 Well, you're just validating our Type Zero-ness.

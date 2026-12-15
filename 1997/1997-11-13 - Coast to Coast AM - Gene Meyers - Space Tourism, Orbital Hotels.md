@@ -131,7 +131,7 @@ You've got to be kidding! Ten billion, and then how much for number two?
 Number two would be about six, and from that point on, they'd be about four each. About four each.
 
 [00:30:35] Art Bell:  
-Four billion dollars. And each one of these would carry and hold 300 tourists.
+$4 billion. And each one of these would carry and hold 300 tourists.
 
 [00:30:42] Gene Meyers:  
 Right, and they wouldn't be jammed in the way they are in Remember, a crowded 747 can hold about 500 people.
@@ -500,7 +500,7 @@ Rockwell was, you know, had no contact with tourism, and neither did Martin Mari
 Private sector.
 
 [01:05:20] Gene Meyers:  
-Private sector, right? And you know, when I mentioned that NASA paid two and a half billion dollars for the shuttles, and these people at Rockwell and now Boeing think they could build a much more a second generation,
+Private sector, right? And you know, when I mentioned that NASA paid $2.5 billion for the shuttles, and these people at Rockwell and now Boeing think they could build a much more a second generation,
 
 [01:05:35] Art Bell:  
 Second generation,
