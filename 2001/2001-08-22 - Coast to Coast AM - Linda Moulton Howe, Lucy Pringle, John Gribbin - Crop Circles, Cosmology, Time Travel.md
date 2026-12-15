@@ -103,7 +103,7 @@ We estimate seven hours, Art.
 Seven hours, and that it was raining. It was spotted Sunday from the air. Do either one of you? Let's just cut right to it. Believe there's any way that man could have done this?
 
 [00:18:30] Lucy Pringle:  
-No, personally, I don't. And I've got a denial from the circle makers who say that they were not meaning the guys involved in the creation of Milk Hill formation, nor were any of the circle makers with whom they are in contact. Now they know all of them, but quite apart from that, one doesn't even need to have a denial because it just humanly would not be possible to create something so enormous and with that number of circles and with the precision. And Lucy, I think Andreas will be talking about
+No, personally, I don't. And I've got a denial from the circle makers who say that they were not meaning the guys involved in the creation of Milk Hill formation, nor were any of the circle makers with whom they are in contact. Now they know all of them, but quite apart from that, one doesn't even need to have a denial because it just humanly would not be possible to create something so enormous and with that number of circles and with the precision, which I think Andreas will be talking about later.
 
 [00:19:03] Linda Moulton Howe:  
 Linda. Yes, he will. And Lucy, what did the farmer Ron Reed say to you about being paid for anything?
