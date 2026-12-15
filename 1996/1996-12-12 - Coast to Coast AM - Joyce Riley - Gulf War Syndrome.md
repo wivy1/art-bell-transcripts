@@ -652,10 +652,10 @@ And I I just thought, my God, you know, I'm out in the community, I wasn't there
 Going, where did this come from? All this right now.
 
 [01:19:30] Joyce Riley:  
-This has-is this something that was always there that didn't have a name, or is this something new and now has a name? But where did it come from? That's what they're telling you. It was something that didn't have a name, but it's always been with us. No, I'm sorry. It came over in some scud missiles, and it has affected our troops, be it from the immunizations, which we really haven't talked about, or whatever. But we now have it, and it is contagious, and people are getting this disease. Entire families are now getting it, and my heart goes out to you. And please write to me, and I'll send you the information. All
+This has-is this something that was always there that didn't have a name, or is this something new and now has a name? But where did it come from? That's what they're telling you. It was something that didn't have a name, but it's always been with us. No, I'm sorry. It came over in some scud missiles, and it has affected our troops, be it from the immunizations, which we really haven't talked about, or whatever. But we now have it, and it is contagious, and people are getting this disease. Entire families are now getting it, and my heart goes out to you. And please write to me, and I'll send you the information.
 
 [01:19:58] Art Bell:  
-Right, Joyce. How does somebody like that lady? I mean, it's bad enough for the Gulf War vets who are fighting the fight and not getting treated, but my gosh, the family members-they're another notch removed. How do they get treatment?
+All right, Joyce. How does somebody like that lady? I mean, it's bad enough for the Gulf War vets who are fighting the fight and not getting treated, but my gosh, the family members-they're another notch removed. How do they get treatment?
 
 [01:20:12] Joyce Riley:  
 Well, they have to go to a private physician. The problem is, they go to a doctor. They say, " I've got the Gulf War illness." They say, " Yeah, right." I listen to Dan Rather. There is no Gulf War illness, and so they're not being treated, and they are being turned away. They're being put on Prozac, Ativan. They're head cases.

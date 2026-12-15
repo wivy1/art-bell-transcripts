@@ -100,10 +100,10 @@ Well,
 Tell me what it says then.
 
 [00:19:45] Caller 2 (Tim):  
-Well, I'll let you read it for yourself. All
+Well, I'll let you read it for yourself.
 
 [00:19:48] Art Bell:  
-Right. If you have if you have a choice on your fax machine, make sure you put it on light, because newspaper stories a lot of times don't come out too well.
+All right. If you have if you have a choice on your fax machine, make sure you put it on light, because newspaper stories a lot of times don't come out too well.
 
 [00:19:56] Caller 2 (Tim):  
 Right. I usually darken it up before I send it out.
@@ -112,10 +112,10 @@ Right. I usually darken it up before I send it out.
 I see.
 
 [00:20:00] Caller 2 (Tim):  
-So I was going to do that for you, but curiosity's up over tomorrow night's show. All
+So I was going to do that for you, but curiosity's up over tomorrow night's show.
 
 [00:20:06] Art Bell:  
-Right. Tell me about it. I don't even know. I mean, can you imagine Richard's comment to me? I ask him what it's about, and he kind of hems and haws, and really doesn't want to tell me, and and and so I said, " Come on, Richard, I got to know what it's about." He said, " Well, then you'll ask good questions."
+All right. Tell me about it. I don't even know. I mean, can you imagine Richard's comment to me? I ask him what it's about, and he kind of hems and haws, and really doesn't want to tell me, and and and so I said, " Come on, Richard, I got to know what it's about." He said, " Well, then you'll ask good questions."
 
 [00:20:21] Caller 2 (Tim):  
 But aren't you always asking good questions? That's one of the reasons we like to listen to you.

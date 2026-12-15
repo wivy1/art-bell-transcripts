@@ -2128,10 +2128,10 @@ Yeah, I hope so too.
 But you know, normally in America, you you can predict a war in the next four years and be pretty much right on.
 
 [02:12:30] Caller 29:  
-Yeah. All right. All right. You have a good night and do the good jobs. All
+Yeah. All right. All right. You have a good night and do the good jobs.
 
 [02:12:34] Art Bell:  
-Right. Take care, sir. Thank you. Yeah, you can usually predict a war within the next four. We're actually rather warlike. You know, as a people. You you compare the American people to the Canadian people, and I know they're listening at this hour. And we're pretty much warlike. We're very aggressive, or at least traditionally we've been, and we still have great vestiges of that left. We're a very aggressive, entrepreneur-like, even warlike people. I don't shy from that. It's true. Look at all of our history and see if you can deny it. East of the Rockies, you're on the air. Hello.
+All right. Take care, sir. Thank you. Yeah, you can usually predict a war within the next four. We're actually rather warlike. You know, as a people. You you compare the American people to the Canadian people, and I know they're listening at this hour. And we're pretty much warlike. We're very aggressive, or at least traditionally we've been, and we still have great vestiges of that left. We're a very aggressive, entrepreneur-like, even warlike people. I don't shy from that. It's true. Look at all of our history and see if you can deny it. East of the Rockies, you're on the air. Hello.
 
 [02:13:13] Caller 30:  
 Art. Yes. I was wanting to talk to you about the little government assistance type thing that you all were talking about earlier.

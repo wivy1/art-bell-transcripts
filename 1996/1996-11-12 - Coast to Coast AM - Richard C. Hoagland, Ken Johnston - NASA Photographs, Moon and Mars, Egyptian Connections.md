@@ -1279,10 +1279,10 @@ Hi. It's a pleasure to listen to Richard C. Hoagland for five hours. I could lis
 Are you, sir?
 
 [02:04:14] Caller 11:  
-Tulsa, Oklahoma. All
+Tulsa, Oklahoma.
 
 [02:04:15] Art Bell:  
-Right.
+All right.
 
 [02:04:16] Caller 11:  
 I'm in Tulsa. I I read your book early on and bought about a half a dozen copies for family and friends. I wrote the first-hand book on the Atlas missile flight control system and the acceptance test procedures for the lunar excursion module baffle velocity sensors. So, I've touched the aerospace program, and I don't mean to to take the Christian callers on odd homonym, but to me it's like a perfect example of having cash pearls that you don't want. I have a question. Don't you think, from a totally practical point of view, that NASA has concealed their agenda simply because they're afraid of losing their money, their funding? That

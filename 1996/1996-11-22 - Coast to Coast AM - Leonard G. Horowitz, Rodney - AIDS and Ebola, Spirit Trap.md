@@ -1046,10 +1046,10 @@ Yeah, I mean, it's like it's documented facts, art.
 Well, then why why aren't you in front of Congress?
 
 [01:24:51] Leonard G. Horowitz:  
-Well, maybe with your help I'll get there. That's my goal. All
+Well, maybe with your help I'll get there. That's my goal.
 
 [01:24:55] Art Bell:  
-Right, first time caller line. You're on the air with Dr. Leonard Horowitz. Hello. Oh,
+All right, first time caller line. You're on the air with Dr. Leonard Horowitz. Hello. Oh,
 
 [01:24:59] Caller 3:  
 Mr. Bell.
@@ -2671,10 +2671,10 @@ Okay.
 Seeing is sort of believing. Now I've got a fax here from Fairbanks, Alaska, and I don't want you to take it wrong. It's from T J. and Nicole up there. All right. Uh huh. They say, please let Rodney know that we believe his wife may have gone to Tulsa to a voodoo conference, in quotes, as a cover up to visit a lover. She she has cleverly left poor Rodney staring into empty space, surrounded by jerry-rigged bug zappers, and even his cat has now left him.
 
 [02:32:19] Rodney:  
-Well, if she is, I hope she's listening. All
+Well, if she is, I hope she's listening.
 
 [02:32:23] Art Bell:  
-Right, first-time caller line, you are on the air with Rodney in Arkansas.
+All right, first-time caller line, you are on the air with Rodney in Arkansas.
 
 [02:32:28] Caller 17 (Penny):  
 This is Penny from Burbank.
@@ -3136,10 +3136,10 @@ Absolutely.
 It
 
 [02:45:06] Caller 23 (John):  
-Couldn't have done it. As I said, he couldn't have done it a couple of years ago because the astral plane and the physical plane were too far apart. But now they're being brought together. It's like mentioned in Redfield's " The Tenth Insight," where the afterlife world and the physical world are being brought together. Now, this is essential for bringing about the new age. All
+Couldn't have done it. As I said, he couldn't have done it a couple of years ago because the astral plane and the physical plane were too far apart. But now they're being brought together. It's like mentioned in Redfield's " The Tenth Insight," where the afterlife world and the physical world are being brought together. Now, this is essential for bringing about the new age.
 
 [02:45:29] Art Bell:  
-Right. Well, look, that's getting pretty deep. What does he do with this thing?
+All right. Well, look, that's getting pretty deep. What does he do with this thing?
 
 [02:45:33] Caller 23 (John):  
 Keep it, keep it locked up. Keep it there. Don't turn off the switch because the thing that's going to destroy this thing and its cousins, as it refers to, are other demons. They're very dangerous. is the photon belt. The intensity of the photon belt, the light energy, the spiritual forces coming through the photon belt will destroy all these entities. If he lets it go, chances are he'll either die in a car wreck or his house will burn down. Oh

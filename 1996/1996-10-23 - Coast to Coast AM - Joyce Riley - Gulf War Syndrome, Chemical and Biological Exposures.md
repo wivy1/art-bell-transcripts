@@ -647,10 +647,10 @@ Oh, it's absolute insanity. You are right, and it is also insanity to bring thes
 Could there have been strategic reasons why we didn't tell them take cover, folks? It's incoming. In other words, in other words, once you once you have said to the troops these agents are being used, then a response of the kind that we threatened and the Israelis threatened would be almost mandated, so that's why I say, could there be strategic reasons why they weren't told?
 
 [01:05:21] Joyce Riley:  
-I would only have to guess that there is, because for no other reason can I imagine why we would put our troops in harm's way in the fashion that they were. I have no answer to that particular situation. I think it is abominable. I think there is no excuse for it, and I think that it would have to be only of a negative nature that one would do that. So I'm sorry, Art. I have no idea why they would do it. All
+I would only have to guess that there is, because for no other reason can I imagine why we would put our troops in harm's way in the fashion that they were. I have no answer to that particular situation. I think it is abominable. I think there is no excuse for it, and I think that it would have to be only of a negative nature that one would do that. So I'm sorry, Art. I have no idea why they would do it.
 
 [01:05:43] Art Bell:  
-Right, first time caller line. You're on the air with Joyce Riley. Where are you, please?
+All right, first time caller line. You're on the air with Joyce Riley. Where are you, please?
 
 [01:05:47] Caller 2:  
 On the Grand Oregon. Okay, you're
