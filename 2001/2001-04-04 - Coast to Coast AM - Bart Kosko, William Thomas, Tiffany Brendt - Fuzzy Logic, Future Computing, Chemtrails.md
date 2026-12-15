@@ -2360,7 +2360,7 @@ Yes, it is. It is.
 Is it in bookstores?
 
 [02:34:37] Bart Kosko:  
-In bookstores, and I have a lot of bookstores. And `Amazon.com` or your website's the easiest way to go to get them. And if you want the hardcore stuff, I have textbooks, you know, with mathematics and problems in it. You can take a shot at it. If you're an instructor, you can even get a solutions manual.
+In bookstores, and I have a lot of bookstores. And `amazon.com` or your website's the easiest way to go to get them. And if you want the hardcore stuff, I have textbooks, you know, with mathematics and problems in it. You can take a shot at it. If you're an instructor, you can even get a solutions manual.
 
 [02:34:50] Art Bell:  
 My guess is though that a lot of the audience is going to want to read Heaven in a Chip. It's designed, is it not? Not as a scientific paper, but it's written about. I guess it's a kind of future shock, right?
@@ -2369,7 +2369,7 @@ My guess is though that a lot of the audience is going to want to read Heaven in
 To some extent, and the text is straightforward. The footnotes are complicated. Should you choose to explore that, and my website at USC, which people can access, has that as well. Also, again for the for those looking for little homework, you can download some recent technical papers that are there as well. But Heaven in a Chip is by far the simplest way to get this and to see the vast literature on almost all the points that we've talked about. You'd be surprised how many scientists have covered this ground well.
 
 [02:35:28] Art Bell:  
-Okay, well off you go again. It's available on `Amazon.com` through my website. We've got a link, obviously. But how about an 800 number? Do you have one of those?
+Okay, well off you go again. It's available on `amazon.com` through my website. We've got a link, obviously. But how about an 800 number? Do you have one of those?
 
 [02:35:38] Bart Kosko:  
 No, I don't.
@@ -2381,13 +2381,13 @@ You don't have an 800 number. Wow, you really are future.
 I'm trusting randomizers.
 
 [02:35:44] Art Bell:  
-That would be a great risk. So we point everybody then at `Amazon.com` where you get a really cool discount until someday they can't afford it anymore and they go to business. Right now, though, `Amazon.com` will sell it to you very inexpensively. How much is it?
+That would be a great risk. So we point everybody then at `amazon.com` where you get a really cool discount until someday they can't afford it anymore and they go to business. Right now, though, `amazon.com` will sell it to you very inexpensively. How much is it?
 
 [02:35:59] Bart Kosko:  
 I think it's around $14. Quality paperback now.
 
 [02:36:03] Art Bell:  
-Wow, fourteen bucks. All right, `Amazon.com` folks, go to my website, go to tonight's guest info, and there'll be a trail to buy the book right there. And I can't imagine you wouldn't. Now, here's something that I want to bring up with you, Professor. I've interviewed another man that a lot of people love to hate, whose name is Matthew Alper, and I want to discuss what he believes with you for a second.
+Wow, fourteen bucks. All right, `amazon.com` folks, go to my website, go to tonight's guest info, and there'll be a trail to buy the book right there. And I can't imagine you wouldn't. Now, here's something that I want to bring up with you, Professor. I've interviewed another man that a lot of people love to hate, whose name is Matthew Alper, and I want to discuss what he believes with you for a second.
 
 [02:36:28] Bart Kosko:  
 Sure.

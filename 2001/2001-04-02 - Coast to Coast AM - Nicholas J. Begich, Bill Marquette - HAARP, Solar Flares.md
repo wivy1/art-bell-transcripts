@@ -815,7 +815,7 @@ It is really a new book. We cover HAARP for maybe 30 or 40 pages, and the rest o
 Talk right into that phone, okay? So, Earth Rising is the new one. Earth Rising: The Revolution. It's available on my website. We have a link to you right now. How else do they get the book? Bookstores or
 
 [01:52:26] Nick Begich:  
-Bookstores? Certainly `Amazon.com`, and I can give a toll-free number, which is 888-690-1277, and for out of the country callers, it's 907-249-9111.
+Bookstores? Certainly `amazon.com`, and I can give a toll-free number, which is 888-690-1277, and for out of the country callers, it's 907-249-9111.
 
 [01:52:44] Art Bell:  
 All right. But again, in country, 888. If you haven't heard that in a while, in country, 888-690-1277. 888-690-1277. Earth Rising: The Revolution. How much is that book?

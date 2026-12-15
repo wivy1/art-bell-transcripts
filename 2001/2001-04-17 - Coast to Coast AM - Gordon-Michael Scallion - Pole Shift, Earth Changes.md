@@ -1079,10 +1079,10 @@ Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1
 We're getting a show in the heavens tonight. Some of the heavens. This from Larry, a retired chief petty officer, not a cook. He says, "Just getting home from work, could not miss the show in the sky. It was just fantastic. Blue to pink light, and the lights were coming in waves across the sky. I live 60 miles south of Yellowstone Park and have a great view of the Tetons from my location. To give you an idea of where I live, so it's putting on a show for us tonight. Barely synchronistic, wouldn't you say? Once again, here is Gordon-Michael Scallion, and Gordon, your book is available pretty much, I guess, worldwide, right?
 
 [02:07:30] Gordon-Michael Scallion:  
-It is. They can most, you know, all the major book sellers have it. And if you can't find it in stock, you can get it through `Amazon.com` or through our website at `MatrixInstitute.com`.
+It is. They can most, you know, all the major book sellers have it. And if you can't find it in stock, you can get it through `amazon.com` or through our website at `MatrixInstitute.com`.
 
 [02:07:45] Art Bell:  
-And we've got a link to `Amazon.com` where they right now for your book where they discount everything to the point where I wonder how much longer they're going to be in business. They make it so cheap.
+And we've got a link to `amazon.com` where they right now for your book where they discount everything to the point where I wonder how much longer they're going to be in business. They make it so cheap.
 
 [02:07:55] Gordon-Michael Scallion:  
 They're going to do well. I forecasted years ago that they were going to they were going to make it. The distribution would be a problem once they solve that. `Amazon.com` is going to do well, and they're good folks. And

@@ -2064,7 +2064,7 @@ Song of the Deer.
 Song of the Deer.
 
 [02:16:58] Thunder Strikes:  
-It's put out by Jaguar Books, and they can pick it up in a local bookstore or `Amazon.com`, or they can email JagPub, J-A-G-P-U-B, at `aol.com`, or they can call toll free. Is that
+It's put out by Jaguar Books, and they can pick it up in a local bookstore or `amazon.com`, or they can email JagPub, J-A-G-P-U-B, at `aol.com`, or they can call toll free. Is that
 
 [02:17:14] Art Bell:  
 Wait a moment? Whoa, whoa, whoa!
@@ -2562,7 +2562,7 @@ Yes, and it's $16.95 USA and $26 Canadian.
 Okay, and
 
 [02:38:16] Thunder Strikes:  
-They can get it through `Amazon.com` also. I think.
+They can get it through `amazon.com` also. I think.
 
 [02:38:19] Art Bell:  
 Really? Yes. So I. Well, I just, it's like I don't know how to thank you enough for being here tonight. And you were- you were exactly.

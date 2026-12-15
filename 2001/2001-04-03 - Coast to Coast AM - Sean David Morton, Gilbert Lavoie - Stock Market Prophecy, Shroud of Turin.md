@@ -188,7 +188,7 @@ A lot of things. There's a lot of strange things going on, and I'm sure you've s
 All right, well, plug your newspaper newsletter. How do I get your newsletter?
 
 [00:49:28] Sean David Morton:  
-It's called the Delphi newsletter. There's a lot of ways you can order it. We have an 800 number. The 800 number is 888. That's 888-452-7999, 888-452-7999. You can order it off our website if you go to `www.DelphiAssociates.org`, and actually you can just go to `ArtBell.com` also, and there's a link directly to our website. That's right. Art Bell.
+It's called the Delphi newsletter. There's a lot of ways you can order it. We have an 800 number. The 800 number is 888. That's 888-452-7999, 888-452-7999. You can order it off our website if you go to `www.DelphiAssociates.org`, and actually you can just go to `artbell.com` also, and there's a link directly to our website. That's right. Art Bell.
 
 [00:49:55] Art Bell:  
 That's right.
@@ -920,7 +920,7 @@ Right?
 And it's available where, Doctor?
 
 [02:30:48] Gilbert Lavoie:  
-Well, certainly it's available through my website. They can call. There's a telephone number there. They can call from eight to five. The company Thomas More. It's available in bookstores. It should. If it's not, they can order it. It's certainly available on `Amazon.com`.
+Well, certainly it's available through my website. They can call. There's a telephone number there. They can call from eight to five. The company Thomas More. It's available in bookstores. It should. If it's not, they can order it. It's certainly available on `amazon.com`.
 
 [02:31:09] Art Bell:  
 Okay,
@@ -968,7 +968,7 @@ No,
 No, there's no operators standing by. All right, daytime phone number, folks.
 
 [02:32:30] Gilbert Lavoie:  
-Yeah, nine. And then of course `Amazon.com` through my website, through your website, and just going there directly.
+Yeah, nine. And then of course `amazon.com` through my website, through your website, and just going there directly.
 
 [02:32:38] Art Bell:  
 Yeah, we will keep the photographs that I've got on our website at least for a few days, so because I know a lot of people will listen to this by computer the next day and replays of it, and they're going to want to go and look at the photographs.

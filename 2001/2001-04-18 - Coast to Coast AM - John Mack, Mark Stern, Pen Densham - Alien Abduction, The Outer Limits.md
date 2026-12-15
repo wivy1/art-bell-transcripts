@@ -425,7 +425,7 @@ Very important. That's why I put her on the air, doctor. Hold on, we're at the b
 Ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two. The wildcard line is open at one seven seven five seven two seven twelve ninety five, and to call it on the toll free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:07:04] Art Bell:  
-Here comes your opportunity and a rare one at that. To speak with Professor John E. Mack, rare that he does interviews. Harvard's John Mack. I'm Art Bell. This is Coast to Coast AM, and if you'll stay right where you are, that's what's coming next. Once again, Professor John Mack, his book Passport to the Cosmos available everywhere, bookstores, of course, `Amazon.com`. We've got a link up for it right now, and he has boldly, perhaps foolishly, given out his personal email address, which is polar, P-O-L-A-R, M-A-C-K at A-O-L dot com. So you are welcome to email him. This will probably be a new, invigorating experience for him. Your email box will be full before you get off the air. All right, doctor.
+Here comes your opportunity and a rare one at that. To speak with Professor John E. Mack, rare that he does interviews. Harvard's John Mack. I'm Art Bell. This is Coast to Coast AM, and if you'll stay right where you are, that's what's coming next. Once again, Professor John Mack, his book Passport to the Cosmos available everywhere, bookstores, of course, `amazon.com`. We've got a link up for it right now, and he has boldly, perhaps foolishly, given out his personal email address, which is polar, P-O-L-A-R, M-A-C-K at A-O-L dot com. So you are welcome to email him. This will probably be a new, invigorating experience for him. Your email box will be full before you get off the air. All right, doctor.
 
 [01:08:05] John Mack:  
 Just one. All right, I got to make a correction there. It's polar peer, not polar Mack.
@@ -674,7 +674,7 @@ I admire you, Doctor. I hope you get this tribunal going.
 Yeah, thanks.
 
 [01:25:28] Art Bell:  
-All right, thank you very much, caller. And promised two hours, and you have given two hours, and it evaporates very, very quickly, doctor. Again, again, your book is Passport to the Cosmos. It's available nationwide in bookstores, `Amazon.com`, which gives incredible discounts available through our website, and your web address, which we again we gave out a wrong one. The right one is Polar, P-O-L-A-R.
+All right, thank you very much, caller. And promised two hours, and you have given two hours, and it evaporates very, very quickly, doctor. Again, again, your book is Passport to the Cosmos. It's available nationwide in bookstores, `amazon.com`, which gives incredible discounts available through our website, and your web address, which we again we gave out a wrong one. The right one is Polar, P-O-L-A-R.
 
 [01:25:56] John Mack:  
 That's my personal one. Let's give the web, which is where you get the book.

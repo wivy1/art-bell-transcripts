@@ -210,7 +210,7 @@ Well, maybe a miracle. Yes, you never know. And you had written a book called On
 Soul Traveler.
 
 [00:16:00] Art Bell:  
-Soul Traveler, which everybody can still get. I take it on `Amazon.com`. It's still
+Soul Traveler, which everybody can still get. I take it on `amazon.com`. It's still
 
 [00:16:05] Albert Taylor:  
 Available and still moving like the wind.
@@ -1263,7 +1263,7 @@ I understand that, but my question is, how do you manage to move from the astral
 Practice, Robert, and it depends on this too. There's one thing that matters that is not that we have very little control over in this lifetime, and that one thing is the particular evolutionary state of our soul. Our souls are different levels of evolution. They've evolved to a certain point. The more evolved a particular soul is, the more talents it has, the more capabilities it has, and it could branch into everything from being able to move physical objects in the astral to healing and a bunch of other things. So not everyone who has an out of body experience is going to be able to do the same thing. Some people will barely be able to move around the room. Some people will be able to move around a lot. I was just at this conference where an individual was telling me he, she, no, if she was telling me that she was able to move the blinds in her bedroom. I haven't seen anybody do that yet, but she was explaining to me that she had gotten to that point. So it just depends on the evolutionary state of the person, and in the physical, it depends on the amount of practice and where they're really focused on how much they think they can do consciously.
 
 [01:25:48] Art Bell:  
-All right, your first book still available on `Amazon.com`.
+All right, your first book still available on `amazon.com`.
 
 [01:25:51] Albert Taylor:  
 Yes, it is.
