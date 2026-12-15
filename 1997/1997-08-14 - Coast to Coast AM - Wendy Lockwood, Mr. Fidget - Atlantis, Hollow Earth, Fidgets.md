@@ -677,7 +677,7 @@ I would. Do you mind if I mention my publication?
 Not one bit. Go ahead.
 
 [00:40:31] Wendy Lockwood:  
-All right. I send out a publication once per month. My, actually, I have a publishing partner who has one as well. It's called the Web of Light, and my web became came before this web that we have in the computers. And my address is 9462 Rim Rock, one word. Pardon me. Road, Sonora, S-O-N-O-R-A, California, 95370. They're two dollars per month, twenty dollars per year. I give a lot of prophecy, and I give a lot of the new teachings of the New Age that's coming in. Nothing is. Everything I give has been proven to the maximum degree I can.
+All right. I send out a publication once per month. My, actually, I have a publishing partner who has one as well. It's called the Web of Light, and my web became came before this web that we have in the computers. And my address is 9462 Rim Rock, one word. Pardon me. Road, Sonora, S-O-N-O-R-A, California, 95370. They're $2 per month, $20 per year. I give a lot of prophecy, and I give a lot of the new teachings of the New Age that's coming in. Nothing is. Everything I give has been proven to the maximum degree I can.
 
 [00:41:15] Art Bell:  
 All right, give that address one more time. Okay,

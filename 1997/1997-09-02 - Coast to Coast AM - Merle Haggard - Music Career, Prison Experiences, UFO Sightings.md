@@ -134,7 +134,7 @@ And but when I woke up in the hole and realized what was that, I made a turnarou
 And you could have been. You probably could have been in another timeline. You could have been. You know, some other. I believe there may be different timelines, and if there are, you could have made a different decision, go a whole different way.
 
 [00:16:44] Merle Haggard:  
-That's right. And I did make a decision to come out and do everything I could. I never was afraid of work. I came out, went to work as an electrician for my brother. I was twenty-two years old, and started playing four nights a week in a little bar in Bakersfield. And for ten dollars a night, and that was nineteen sixty. And then one thing led to another. By nineteen sixty-two, I was in Las Vegas working the best country band on the West Coast, Wynn Stewart. I worked there on East Fremont back in Las Vegas, which is a little town.
+That's right. And I did make a decision to come out and do everything I could. I never was afraid of work. I came out, went to work as an electrician for my brother. I was twenty-two years old, and started playing four nights a week in a little bar in Bakersfield. And for $10 a night, and that was nineteen sixty. And then one thing led to another. By nineteen sixty-two, I was in Las Vegas working the best country band on the West Coast, Wynn Stewart. I worked there on East Fremont back in Las Vegas, which is a little town.
 
 [00:17:23] Art Bell:  
 Yeah, that's when I lived there. It was about one hundred and fifty thousand. It's a million people.

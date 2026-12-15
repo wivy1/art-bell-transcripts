@@ -92,7 +92,7 @@ That's right, and that's how we're going to get in trouble again. I think when t
 What left the market yesterday in terms of money? About a half trillion.
 
 [00:15:21] Andrew Gause:  
-Yeah. If you look at the flows for the last 14 weeks, now I'm not a stock market expert. I'm an expert in currency and finance. But if you look at the last 14 weeks, you've been averaging about $7.1 billion a week in money coming into the stock market. Last week it was a negative $100 million, and I'm sure that now the flow of funds will reverse and you'll start seeing anywhere from four to seven billion dollars a week going out of the market, averaged, of course, over the next fourteen or fifteen weeks.
+Yeah. If you look at the flows for the last 14 weeks, now I'm not a stock market expert. I'm an expert in currency and finance. But if you look at the last 14 weeks, you've been averaging about $7.1 billion a week in money coming into the stock market. Last week it was a negative $100 million, and I'm sure that now the flow of funds will reverse and you'll start seeing anywhere from $4 to $7 billion a week going out of the market, averaged, of course, over the next fourteen or fifteen weeks.
 
 [00:15:50] Art Bell:  
 Where is the money going?
@@ -299,7 +299,7 @@ I'll take two thousand of them tonight at $460 a coin, and I doubt that I'll be 
 Of course, I saw stockbrokers or traders rather on the exchange banging their head on their desk today. Are they going to begin having trouble? Are people going to start getting margin calls here? What will happen if it continues down?
 
 [00:35:54] Andrew Gause:  
-Yeah, a typical investor I spoke to last Tuesday, and on Tuesday I recommended this investor move a portion of his wealth into gold coins, and he told me, "No, look, I just bought a thousand shares of Iomega. It's $22 a share. I put up $11 a share, and I'm not going to spend eleven thousand on gold coins. I'll spend the eleven thousand on this stock." Well, today, his eleven it was eleven dollars a share. He's got to come up with 50¢ a share today just to hold his position. And tomorrow, if it drops below $20 a share, then he's going to have to come up with another dollar or two dollars a share. These are the margin calls. When you own stock and you have not fully paid for it, each time fifty percent is the limit. Each time it drops before that, below that, your broker calls you and orders you to get him the money by wire by check. That's how Groucho Marx lost all his money in the crash of '29 on those margin calls, that's where the real damage will be done because investors have been taught, you know, if a stock is a dollar today and it's going to be two dollars tomorrow, and you have a thousand dollars, you should buy two thousand shares. You know, borrow the other thousand dollars and buy two thousand shares, and that's what investors have been doing. They've been margining or leveraging their investment as they've been taught by many investment gurus. Unfortunately, in a rising market, it's very profitable, but in a falling market, it can come back and chop your head off, and that's going to exacerbate the problem as more people face their margin calls and are forced to dump their stock in order to raise the money.
+Yeah, a typical investor I spoke to last Tuesday, and on Tuesday I recommended this investor move a portion of his wealth into gold coins, and he told me, "No, look, I just bought a thousand shares of Iomega. It's $22 a share. I put up $11 a share, and I'm not going to spend eleven thousand on gold coins. I'll spend the eleven thousand on this stock." Well, today, his eleven it was $11 a share. He's got to come up with 50¢ a share today just to hold his position. And tomorrow, if it drops below $20 a share, then he's going to have to come up with another dollar or two dollars a share. These are the margin calls. When you own stock and you have not fully paid for it, each time fifty percent is the limit. Each time it drops before that, below that, your broker calls you and orders you to get him the money by wire by check. That's how Groucho Marx lost all his money in the crash of '29 on those margin calls, that's where the real damage will be done because investors have been taught, you know, if a stock is a dollar today and it's going to be two dollars tomorrow, and you have a thousand dollars, you should buy two thousand shares. You know, borrow the other thousand dollars and buy two thousand shares, and that's what investors have been doing. They've been margining or leveraging their investment as they've been taught by many investment gurus. Unfortunately, in a rising market, it's very profitable, but in a falling market, it can come back and chop your head off, and that's going to exacerbate the problem as more people face their margin calls and are forced to dump their stock in order to raise the money.
 
 [00:37:20] Art Bell:  
 All right, well, help me out with a little history. My understanding was that after nineteen twenty nine, they stopped all this margin business, but here it is again. How did that happen?
@@ -368,7 +368,7 @@ That's not their fault. That's exactly what President Clinton wants them to do. 
 All right. So the debt remains there, and in fact, we are still piling more money onto the debt. Into
 
 [00:44:54] Andrew Gause:  
-A billion dollars a day. I got that figure from Ernest Hollings.
+$1 billion a day. I got that figure from Ernest Hollings.
 
 [00:44:57] Art Bell:  
 How much?
@@ -377,7 +377,7 @@ How much?
 A billion a day.
 
 [00:45:00] Art Bell:  
-A billion dollars a day.
+$1 billion a day.
 
 [00:45:01] Andrew Gause:  
 That's right. One of the day. It's at. Let's see. I got the figure today: five trillion three hundred and eighty-five billion. Now, for those of you counting, that means we're fifteen billion away from hitting our debt ceiling again. So it's still the same old bag that we were talking about a year ago. It's just another five hundred billion higher.
