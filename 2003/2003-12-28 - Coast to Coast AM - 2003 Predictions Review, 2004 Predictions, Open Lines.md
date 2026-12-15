@@ -997,7 +997,7 @@ Yes.
 What? Describe it?
 
 [00:51:21] Caller 13 (Francis):  
-Well, I believe it'll be one type of currency that will be for domestic economic transactions, and the second type for the international balance of payments. Over the year, we had two major setbacks that I think are related to our excessive spending with regard to our wars around the globe, and that would be one we've lost between 35 and 40 percent of the U.S. dollar against the E.U. currency over the last 18 months.
+Well, I believe it'll be one type of currency that will be for domestic economic transactions, and the second type for the international balance of payments. Over the year, we had two major setbacks that I think are related to our excessive spending with regard to our wars around the globe, and that would be one we've lost between 35% and 40% of the U.S. dollar against the E.U. currency over the last 18 months.
 
 [00:51:52] Art Bell:  
 That's true.
