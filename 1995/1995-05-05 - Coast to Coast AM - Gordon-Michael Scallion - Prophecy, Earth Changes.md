@@ -1701,6 +1701,3 @@ Good night.
 
 [02:36:35] Art Bell:  
 Gordon-Michael Scallion. Well, if that wasn't a classic four hours, there is no such thing.
-
-[02:39:16] Unknown Speaker 6:  
-Oh.
