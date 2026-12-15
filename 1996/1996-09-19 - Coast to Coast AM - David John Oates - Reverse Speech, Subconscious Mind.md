@@ -2861,10 +2861,10 @@ I want to make two three comments. The reverse speech that was very very interes
 I missed the first hour, and I want to ask a couple of quick questions.
 
 [02:50:22] Art Bell:  
-All right. Did
+All right.
 
 [02:50:23] Caller 19 (Jane):  
-He say that his stutter led him into that line of work, like to study speech?
+Did he say that his stutter led him into that line of work, like to study speech?
 
 [02:50:30] Art Bell:  
 That's correct. Yes. Obviously, he would be very very interested in speech patterns, and so that's what led him there. Sure.
@@ -2893,22 +2893,16 @@ You're you you are paralyzed. She said because if you didn't, you would get up a
 [02:51:23] Art Bell:  
 I I don't think so.
 
-[02:51:26] Unknown Speaker 35:  
-I've
-
-[02:51:27] Caller 19 (Jane):  
-Never had it. I hope it never happens to me.
+[02:51:26] Caller 19 (Jane):  
+I've never had it. I hope it never happens to me.
 
 [02:51:29] Art Bell:  
-It's not fun. It's very disturbing. That's all I can say. And and I just told the story about myself. Yeah,
+It's not fun. It's very disturbing. That's all I can say. And and I just told the story about myself.
 
 [02:51:36] Caller 19 (Jane):  
-That was that was
+Yeah, that was that was interesting.
 
 [02:51:38] Art Bell:  
-Interesting.
-
-[02:51:39] Unknown Speaker 36:  
 Interesting.
 
 [02:51:39] Caller 19 (Jane):  
@@ -2920,14 +2914,11 @@ Yes, he did. Well, sometimes it is in metaphors. Sometimes it's quite clear, and
 [02:52:02] Caller 19 (Jane):  
 Yeah, that'd be fun.
 
-[02:52:03] Unknown Speaker 37:  
+[02:52:03] Unknown Speaker 35:  
 Okay,
 
-[02:52:04] Art Bell:  
-That's
-
 [02:52:04] Caller 19 (Jane):  
-All I had this morning, and it was a really good show. Maybe you could have him again.
+That's all I had this morning, and it was a really good show. Maybe you could have him again.
 
 [02:52:08] Art Bell:  
 Ah, no doubt. Yeah, Pollywanna cracker really means dumb, stupid human. I'm hungry. East of the Rockies, you're on the air.
