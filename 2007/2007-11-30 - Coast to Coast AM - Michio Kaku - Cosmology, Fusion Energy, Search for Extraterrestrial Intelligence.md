@@ -266,7 +266,13 @@ Yes, he did.
 So, what to you was a triangle? To him, was weather balloon.
 
 [00:34:02] Caller 5 (Wade):  
-Yeah, yeah, exactly. It was. It was so high up that it was reflecting sunlight. It was nighttime. I see. And it was triangular shaped, and you could see the reflection of the sunlight because the sun had gone down a couple, maybe a couple of hours before.
+Yeah, yeah, exactly. It was. It was so high up that it was reflecting sunlight. It was nighttime.
+
+[00:34:10] Art Bell:  
+I see.
+
+[00:34:11] Caller 5 (Wade):  
+And it was triangular shaped, and you could see the reflection of the sunlight because the sun had gone down a couple, maybe a couple of hours before.
 
 [00:34:23] Art Bell:  
 No, well, then that would have made it very, very high in the sky, if still within the atmosphere at all, to be reflecting any sunlight whatsoever. Within an hour or two at the most, I guess, of sunrise or sunset, rather, you might observe, for example, a satellite that would still be in sunlight. But you've got to get awfully high two hours after sunset to be seeing reflected sun on anything. Wildcard line, you're on the air. Hi.
