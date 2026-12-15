@@ -232,34 +232,7 @@ Right.
 It had communications and it had air conditioning, and of course that's where all the NASA folks were in the air conditioning. While we were out burling under this brilliant Florida sun, putting on what we had, what thirty four sunblock cans. I only had the who did the second day. The first day we got cooked. Anyway, some of us got cooked. Anyway, so out of this door, this air conditioned little little control room comes this Air Force second lieutenant, and this woman then makes her big speech, and I'm you know basically causing a disturbance, and I'm not comporting with the rules of facility, and you know I have to take this thing down, or I'm going to be ejected, et cetera. And this very nice second lieutenant looks at me, and she looks at the poster, and she looks at this JPL person, and she says basically, well I there's nothing I can do. And this woman then said, not the Air Force person, but the JPL woman says, she says don't you understand? You're on a military reservation. And I said, Madam, I said, I am in the United States of America. I am an accredited member of the press, functioning under the First Amendment of the Constitution. And unless you can provide someone who is complaining, I said that poster stays where it is, and she walked away. She said, " Well, stay on my way." Now Ken can describe what happened next.
 
 [00:29:26] Ken Johnston:  
-Well, that that caused people that may not have been paying any attention to certainly start taking a look at it. Let me jump ahead just a little bit there, Richard. Is it up until that point we really hadn't made any headway and and hadn't really tried talking to very many members of the press. We were focusing on getting ready for the launch, and it seemed like everyone was just waiting. As soon as the bird was up and going and secure and safe and on its way, we lift the switch, you know, and every single one of the press, maybe about six of them, the major networks, turning off the CNN. Every one of them wanted to get
-
-[00:30:00] Richard C. Hoagland:  
-Richard cornered and do a spotlight piece,
-
-[00:30:02] Ken Johnston:  
-And that's
-
-[00:30:03] Richard C. Hoagland:  
-What they did. Throughout the next hour, there was just one right after the
-
-[00:30:06] Ken Johnston:  
-Other. So
-
-[00:30:07] Richard C. Hoagland:  
-It got
-
-[00:30:07] Ken Johnston:  
-It
-
-[00:30:08] Richard C. Hoagland:  
-Created
-
-[00:30:08] Ken Johnston:  
-The
-
-[00:30:09] Richard C. Hoagland:  
-Attention that they were trying to avoid.
+Well, that that caused people that may not have been paying any attention to certainly start taking a look at it. Let me jump ahead just a little bit there, Richard. Is it up until that point we really hadn't made any headway and and hadn't really tried talking to very many members of the press. We were focusing on getting ready for the launch, and it seemed like everyone was just waiting. As soon as the bird was up and going and secure and safe and on its way, we lift the switch, you know, and every single one of the press, maybe about six of them, the major networks, starting off with CNN. Every one of them wanted to get Richard cornered and do a spotlight piece, and that's what they did. Throughout the next hour, there was just one right after the other. So it got, it created the attention that they were trying to avoid.
 
 [00:30:13] Art Bell:  
 Inevitably,
@@ -638,31 +611,20 @@ That. I know. So I I think we would see a bit more of of a conflict going on wit
 [01:14:26] Art Bell:  
 All right. Well, if you want to stay on, I'm perfectly happy to keep you on. I just thought you sounded kind of tired, and so I was going to give you an opportunity to bail if you want to. If you want to stay around, we're going to be here, and you're welcome to stick around.
 
-[01:14:37] Richard C. Hoagland:  
-Well, let me ask
-
-[01:14:38] Ken Johnston:  
-You to
-
-[01:14:38] Richard C. Hoagland:  
-Do. You think I stick around
-
-[01:14:39] Ken Johnston:  
-For
-
-[01:14:40] Richard C. Hoagland:  
-That the other part of
-
-[01:14:40] Ken Johnston:  
-This
+[01:14:37] Ken Johnston:  
+Well, let me ask, Richard, do you think that I need to stick around for the other part of this stuff?
 
 [01:14:41] Richard C. Hoagland:  
-Stuff?
-
-Well, we have to complete the story of what we presented
+Well, we have to complete the story of what we presented at Brevard.
 
 [01:14:43] Ken Johnston:  
-At Brevard. I guess I better stick around then. All right. You can't do without me.
+I guess I better stick around then.
+
+[01:14:43] Art Bell:  
+All right.
+
+[01:14:43] Ken Johnston:  
+You can't do without me.
 
 [01:14:47] Art Bell:  
 You see, I I do. Apparently, we we agree somewhat, Richard, Ken, and I do. That I'm telling you right now, Richard, just take this as a as a working hypothesis. If something came down and some little guys walked out, there would be enough people who would regard these little guys, wherever they were from, as devils, as agents from the devil, whatever, and they would take their shotguns down and fill them so full of lead before any sign, any of you
