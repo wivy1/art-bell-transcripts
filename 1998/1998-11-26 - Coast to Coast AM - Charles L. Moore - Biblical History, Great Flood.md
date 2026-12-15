@@ -466,7 +466,13 @@ In the air.
 In the air.
 
 [00:30:53] Caller 5 (Phil):  
-Feet up. The radar was tilting down, looking at it, and we couldn't see anything except an area, darkened area, approximately three miles long, a mile, mile and a half wide, darkened area, which looked exactly like what the radar return was indicating. The only thing that could have been was something very dense right beneath the surface of the water, and all our experience was that the radar energy would not pick up anything as soon as it went under the water. Too deep to have been the shadow of a submarine or anything. No other interference. No interference on our radios. As we passed behind it, we lost track of it because of the configuration of the aircraft. We sent the coded message into Hickam that we had an unidentified sighting, gave it the latitude, longitude. What the hell that could have been, we don't know. We landed. We were debriefed by a Navy officer. He said it was this. We said no, it could have been a garbage slick. It wasn't this. It was an oil slick, and he had the ultimate answer for it.
+Feet up. The radar was tilting down, looking at it, and we couldn't see anything except an area, darkened area, approximately three miles long, a mile, mile and a half wide, darkened area, which looked exactly like what the radar return was indicating. The only thing that could have been was something very dense right beneath the surface of the water, and all our experience was that the radar energy would not pick up anything as soon as it went under the water. Too deep to have been the shadow of a submarine or anything. No other interference. No interference on our radios. As we passed behind it, we lost track of it because of the configuration of the aircraft. We sent the coded message into Hickam that we had an unidentified sighting, gave it the latitude, longitude.
+
+[00:31:43] Art Bell:  
+What the hell that could have been?
+
+[00:31:45] Caller 5 (Phil):  
+We don't know. We landed. We were debriefed by a Navy officer. He said it was this. We said no, it could have been a garbage slick. It wasn't this. It was an oil slick, and he had the ultimate answer for it.
 
 [00:31:59] Art Bell:  
 And that was?
