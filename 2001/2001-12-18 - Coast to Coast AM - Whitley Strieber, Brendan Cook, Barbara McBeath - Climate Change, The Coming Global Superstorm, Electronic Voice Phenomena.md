@@ -138,10 +138,10 @@ Well, they exactly it happened about fifteen thousand years ago, and has been pa
 I know,
 
 [00:14:45] Whitley Strieber:  
-And you know what we really ought to be doing is just forget the emotions and objectively figure out what's really going on and plan for whatever we have to plan
+And you know what we really ought to be doing is just forget the emotions and objectively figure out what's really going on and plan for whatever we have to plan for.
 
 [00:14:55] Art Bell:  
-For. But you see, that requires the leaders that I was talking to a little about a little while ago, to realize that these agencies forget listening to us. You know, these agencies that they sustain with government money, our money, that they listen to them, and they're not listening to them because the implications of listening to them are well, they're not something they can face up to.
+But you see, that requires the leaders that I was talking to a little about a little while ago, to realize that these agencies forget listening to us. You know, these agencies that they sustain with government money, our money, that they listen to them, and they're not listening to them because the implications of listening to them are well, they're not something they can face up to.
 
 [00:15:20] Whitley Strieber:  
 Right, they just can't, and especially because of the fact that the United States Congress and the administration, all of them, are heavily influenced by lobbyists who are saying that this isn't the problem, and unfortunately, that a lot of different companies and industries that could benefit from reducing their emissions are working on the assumption that that would be a very costly process that they would not be able to recover from, and that it would cause them a lot of economic hardship. When the opposite, at least according to Dupont's experience, is true,
