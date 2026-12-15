@@ -385,7 +385,7 @@ Ha! And did you note when it ended? In other words, was there an apparent time w
 Well, it continued until I arrived home. I looked in the mirror, and there I was. I was actually existing. But what I'm saying is that I felt visible in public places, and I found that this is also true in, for instance, public offices. You know, we're trying to. But
 
 [00:38:37] Art Bell:  
-But you you you just don't think you're a nondescript person, do you? In other words,
+But you just don't think you're a nondescript person, do you? In other words,
 
 [00:38:41] Caller 6 (Roger):  
 Well, this could very well be the problem. But I considered myself rather colorful. This is a problem, and I've never had this until quite recently. It's been happening regularly and increasingly all the past several years.
@@ -520,7 +520,7 @@ And and it works.
 It's worked.
 
 [00:45:02] Art Bell:  
-You're a very valuable person. Have you ever? So you you you've consciously tested this theory many many times since you were a child.
+You're a very valuable person. Have you ever? So you've consciously tested this theory many many times since you were a child.
 
 [00:45:15] Caller 7 (Mary):  
 I just thought everybody could do this.
@@ -712,7 +712,7 @@ And there are many, many crowns with a little Art Bell twist on them.
 Are you Are you serious?
 
 [00:53:07] Caller 9:  
-Yeah. I I I weave little A's and B's into the anatomy.
+Yeah. I weave little A's and B's into the anatomy.
 
 [00:53:13] Art Bell:  
 So there are people walking around with my initials in their in their anatomy and their crown of bridge. Yeah. How many how many of these things do you?
@@ -1147,7 +1147,7 @@ A matter of fact, the image that we have seen many, many times is of my deceased
 You know that to be true from photographs, or I don't know what.
 
 [01:21:16] Caller 12 (Tom):  
-Well, I I I knew him personally
+Well, I knew him personally
 
 [01:21:19] Art Bell:  
 Before he passed
@@ -2058,7 +2058,7 @@ Know, I was just going to interject before you go on that. Perhaps the name for 
 Falling in the bathtub.
 
 [02:17:11] Art Bell:  
-That's right. Anyway, you you you begin to get serious there and say you have seen images. You've seen what exactly?
+That's right. Anyway, you begin to get serious there and say you have seen images. You've seen what exactly?
 
 [02:17:20] Caller 27:  
 Actually, in the beginning, I didn't know what it was, but it was an older woman, and she looked just like me, except she was old, real old.
