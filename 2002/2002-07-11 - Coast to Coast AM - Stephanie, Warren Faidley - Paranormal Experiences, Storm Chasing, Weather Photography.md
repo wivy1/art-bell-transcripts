@@ -260,7 +260,7 @@ Yeah, it's five marks. You know, looks like. Well, it looks brownish, sort of. I
 They're like pointy. You know, on the wall. I don't know. I don't know if it's the the blood or the creatures that my cat scratched. You know, I don't. I don't know. I don't know what's going on.
 
 [00:11:09] Art Bell:  
-Normally, you see. Normally, I would beg you for photographs, of course. but you you you mentioned in your email that your computer is launched, I guess, huh?
+Normally, you see. Normally, I would beg you for photographs, of course. but you mentioned in your email that your computer is launched, I guess, huh?
 
 [00:11:21] Stephanie:  
 I was surprised I even got through to you today. You know, I was praying that I'd get through you because if someone else is going to think I'm crazy here, but I know, you know, I listen to you for the past almost three years. You know, so I know your program there. You know, I'm.
@@ -1165,7 +1165,7 @@ Yeah, there may be. Do you particularly chase? Are tornadoes your specialty, or 
 Well, I chase everything. I start in the winter with blizzards and work the way through the spring with tornadoes, and then lightning in the desert Southwest during the summer, late summer, and then of course hurricanes along the Gulf, the Atlantic, and and occasionally down in Baja during the late fall. And then I usually get three or four months to to relax and and go through everything and and and do the marketing.
 
 [00:57:37] Art Bell:  
-May I ask you a question? I I'm also a weather nut and and when there's a hurricane, for example, I watch CNN like a lot of other people. And do you know some of the CNN correspondents by any chance? I would think you brush up against them occasionally.
+May I ask you a question? I'm also a weather nut and when there's a hurricane, for example, I watch CNN like a lot of other people. And do you know some of the CNN correspondents by any chance? I would think you brush up against them occasionally.
 
 [00:57:55] Warren Faidley:  
 I have run into them.
@@ -2082,7 +2082,7 @@ Glad to meet you.
 There we go. But yeah, when the antennas, you know, a lot of times, believe it or not, I've been there. Storms and the antennas will actually sizzle and pop, and that is the the energy building up. Now that doesn't necessarily say there's going to be that connection made between between the ground, the cloud, the cloud, the ground, whichever way it is. That doesn't mean that. And I have to tell you this story. This this is really quick, but it's awfully funny. I was on top of a mountain here in Arizona shooting lightning a couple years ago, and there were a number of other photographers there watching watching what I was doing, and I I heard the antennas and saw them starting to pop and sizzle. Well, I thought I'm not staying here, so I jumped in the truck immediately, packed everything up, and these guys were all just laughing. You know, there's Warren. The storm chasers, you know, jumping in the truck when there's a little bit of lightning. About five seconds later, a lightning bolt hit, must be maybe a quarter mile away, and these guys jumped about you know two feet off the ground. Of course.
 
 [01:58:46] Art Bell:  
-So, so when something, you know, normally I I've got like a hundred foot tower here at the house, and I've got 175 feet on each side of the tower coming off 100 feet for low band work. And of course, if you don't have that insulated, when there's a lot of wind, you get incredible voltages. But or in a thunderstorm, it gets really mean. I mean, you get big arcs that appear in the antenna tuner to ground. But gee whiz, for a two meter antenna to be taking a charge like that. You're in a very dangerous area.
+So, so when something, you know, normally I've got like a hundred foot tower here at the house, and I've got 175 feet on each side of the tower coming off 100 feet for low band work. And of course, if you don't have that insulated, when there's a lot of wind, you get incredible voltages. But or in a thunderstorm, it gets really mean. I mean, you get big arcs that appear in the antenna tuner to ground. But gee whiz, for a two meter antenna to be taking a charge like that. You're in a very dangerous area.
 
 [01:59:18] Warren Faidley:  
 Yeah, absolutely. You know, and I don't know what the wisdom would be of unplugging it. He may have saved his radio, but you know, who knows? The law. You know, who knows if you're safer leaving it connected or not? That's that's probably pretty hard to say.
@@ -2193,7 +2193,7 @@ Yeah, how you doing?
 Okay, sir.
 
 [02:03:45] Caller 12:  
-Okay, I I'm a storm chaser too, but I restrict myself mostly to hurricanes.
+Okay, I'm a storm chaser too, but I restrict myself mostly to hurricanes.
 
 [02:03:50] Art Bell:  
 What part of
