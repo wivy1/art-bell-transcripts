@@ -2497,55 +2497,55 @@ Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. Eas
 [02:49:37] Art Bell:  
 All right. In honor of the appearance of Patch Adams, I just took a webcam photo. Oh my! And we'll see how it looks. I had forgotten to take a webcam photo for this evening, so now I have done it. Check it out. We'll all look at it together and see how it came out. I don't know. And there, with the crack of the thunder, we return to the well. Who knows what? Whatever it is that we do here at night, yeah. Neil Slade will be here tomorrow night, and boy, is there going to be some interesting stuff on. Neil Slade is a guy who launched me into the experiments that we did here on the air. I haven't repeated them in a long time. I've been thoughtful and unsure of such a venture, and I may choose to resume the experiments. I don't know. I really, really don't know. These were experiments using millions of minds out there, enlisting the cooperation of literally millions of you in a single endeavor. To affect something as large as the weather, and or somebody's health, and we had incredible success. But I don't know. I still, I'm unsure. I watched it happen to the degree that it scared me. Anyway, well, I'm sure we'll talk about that tomorrow night and more, a lot more. Wildcard line, you're on the air. Hello.
 
-[02:51:28] Caller 23 (Craig):  
+[02:51:28] Caller 23 (Craig Stein):  
 Hi, this is Craig from Dallas. I've been listening tonight, so I don't know if you spoke about it or not. But I sent you an email about the whirlpool going backwards.
 
 [02:51:37] Art Bell:  
 Ah, were you were the one, huh?
 
-[02:51:39] Caller 23 (Craig):  
+[02:51:39] Caller 23 (Craig Stein):  
 I guess I waited a couple days. I figured a bunch of other people probably did too. But then I thought your,
 
 [02:51:44] Art Bell:  
 Your last name begins with an S, right?
 
-[02:51:46] Caller 23 (Craig):  
+[02:51:46] Caller 23 (Craig Stein):  
 Exactly.
 
 [02:51:47] Art Bell:  
 Oh yeah, I read your email on the air, and I went back and I looked at that thing. I went into my sink so I could be sure I wasn't going nuts, and I let some water go down the sink and watched it. Then came back and looked at my own website, and I went, "I'll be damned." He's right.
 
-[02:52:02] Caller 23 (Craig):  
+[02:52:02] Caller 23 (Craig Stein):  
 Yeah, it's impossible that a natural whirlpool would flow clockwise in the northern.
 
 [02:52:08] Art Bell:  
 I agree.
 
-[02:52:10] Caller 23 (Craig):  
+[02:52:10] Caller 23 (Craig Stein):  
 I mean, there could be a small one, maybe.
 
 [02:52:12] Art Bell:  
 But that's big.
 
-[02:52:13] Caller 23 (Craig):  
+[02:52:13] Caller 23 (Craig Stein):  
 Yeah, it's big, and it's picking up so much sediment from so far away.
 
 [02:52:17] Art Bell:  
 Yeah, and it's obviously defying the ocean current around it, which would take an unbelievable amount of power.
 
-[02:52:24] Caller 23 (Craig):  
+[02:52:24] Caller 23 (Craig Stein):  
 Absolutely.
 
 [02:52:25] Art Bell:  
 So it's really bizarre. Wow! Very cool. Oh, so and anyway, you just wanted to confirm you were the one, huh?
 
-[02:52:32] Caller 23 (Craig):  
+[02:52:32] Caller 23 (Craig Stein):  
 Yeah, I wanted to know if yeah, I read.
 
 [02:52:34] Art Bell:  
 Sure, I read. Yeah, absolutely, I read your email and checked it out myself.
 
-[02:52:37] Caller 23 (Craig):  
+[02:52:37] Caller 23 (Craig Stein):  
 Excellent. Good to talk to you, Art. Thanks.
 
 [02:52:39] Art Bell:  
