@@ -1435,13 +1435,10 @@ Take it on. I mean, it's a world I don't know very much about, and I wouldn't pr
 It is, but it there are parts of it certainly that might bear investigation because oh
 
 [02:45:54] Rupert Sheldrake:  
-Certainly I mean I take seriously the possibility of these things happening, and I think they can be a real serious nuisance in people's lives. I
-
-[02:46:02] Art Bell:  
-Mean, a
+Certainly I mean I take seriously the possibility of these things happening, and I think they can be a real serious nuisance in people's lives.
 
 [02:46:02] Rupert Sheldrake:  
-Danger indeed.
+I mean, it's a danger, indeed.
 
 [02:46:03] Art Bell:  
 Yes,
