@@ -1323,10 +1323,10 @@ Right?
 On a set up enormous earthquake, and we talk about things on the Richter scale, and Lisbon was about nine, about the biggest that we've ever conceive of in historical times. We think that the Yucatan hit was up in you know ten, eleven, and these things are going up on a log scale. We've got legends in Australia. One, the Aborigines described perfectly a comet coming in, and it was in a debris. It just wasn't a single object, but they talked about the whole ground shaking. And it's obvious that when these objects hit, and they don't have to be that big, that they can generate earthquakes. And if you've got this type of impact or debris impacting in an area like the San Andreas Fault, what do you need to trigger an earthquake? I don't think you're going to split half of California into the ocean, but you would certainly have the possibility of secondary effects like setting off and triggering an earthquake.
 
 [02:32:05] Art Bell:  
-All right, you might like to know, Ted, that on my website right now we've got links to not one but three of your books, actually. I guess that they're over on `Amazon.com`. So people have enjoyed listening tonight. Might want to look into the following books: Climate Process and Change. That's one book. Another is Natural Hazards, and the third book is Tsunami: The Underrated Hazard. So actually, Ted, we've got links on my website to all of your books. And thank you.
+All right, you might like to know, Ted, that on my website right now we've got links to not one but three of your books, actually. I guess that they're over on `amazon.com`. So people have enjoyed listening tonight. Might want to look into the following books: Climate Process and Change. That's one book. Another is Natural Hazards, and the third book is Tsunami: The Underrated Hazard. So actually, Ted, we've got links on my website to all of your books. And thank you.
 
 [02:32:36] Ted Bryant:  
-But you'll probably find the first one is now totally out of print. Natural Hazards, but `Amazon.com` also sells secondhand books, so there might be some secondhand copies of it. Yeah,
+But you'll probably find the first one is now totally out of print. Natural Hazards, but `amazon.com` also sells secondhand books, so there might be some secondhand copies of it. Yeah,
 
 [02:32:46] Art Bell:  
 They're pretty good. They give you a good discount too.
