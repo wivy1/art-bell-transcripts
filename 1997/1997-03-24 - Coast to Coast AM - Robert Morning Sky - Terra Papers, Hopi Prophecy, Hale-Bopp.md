@@ -977,7 +977,7 @@ Call
 Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:01:06] Art Bell:  
-Well, it is. I was trying to give some poor fellow in Miami the place where he could listen fourteen hundred on the dial in Miami, WFTL, and so we double bumped our way back. All right, here we are once again. By the way, if you want to get a copy of the program you're hearing tonight with Robert Morning Sky or any other guest appearance that we have had, you can call 24 hours a day, one, eight hundred nine one seven four two seven eight. That's one eight hundred nine one seven four two seven eight. This will be a four hour program. Repeating, this will be a four hour program. One, eight hundred nine one seven four two seven eight. Here once again is Robert Morning Sky. Hi Robert.
+Well, it is. I was trying to give some poor fellow in Miami the place where he could listen fourteen hundred on the dial in Miami, WFTL, and so we double bumped our way back. All right, here we are once again. By the way, if you want to get a copy of the program you're hearing tonight with Robert Morning Sky or any other guest appearance that we have had, you can call 24 hours a day, 1-800-917-4278. That's 1-800-917-4278. This will be a four hour program. Repeating, this will be a four hour program. 1-800-917-4278. Here once again is Robert Morning Sky. Hi Robert.
 
 [02:01:58] Robert Morning Sky:  
 Good morning, sir.
@@ -1208,7 +1208,7 @@ Art
 Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:19:47] Art Bell:  
-Would I like a pointer, sisters? Ha ha! A poster. What a silly question. I love them, as you know. Good morning, everybody, and welcome in. My guest is Robert Morning Sky, Native American, Hopi and Apache. If you have a question, now's a good time to come. If you'd like to get a copy of the program, we can arrange it. Twenty-four hours a day. This one will be a four-hour program. Call one eight hundred nine one seven four two seven eight. That's one eight hundred nine one seven four two seven eight. If you would like to join me in a chat room, all you've got to do is get onto America Online right now. Go up and hit the go to thing and keyword and enter Art Bell A R T B E L L. And when you get there, click on the grassy knoll chat room and we'll see you in there. They're talking about the program in there. That's the grassy knoll chat room on AOL. All right, back now to Robert Morning Sky. Robert, you there?
+Would I like a pointer, sisters? Ha ha! A poster. What a silly question. I love them, as you know. Good morning, everybody, and welcome in. My guest is Robert Morning Sky, Native American, Hopi and Apache. If you have a question, now's a good time to come. If you'd like to get a copy of the program, we can arrange it. Twenty-four hours a day. This one will be a four-hour program. Call 1-800-917-4278. That's 1-800-917-4278. If you would like to join me in a chat room, all you've got to do is get onto America Online right now. Go up and hit the go to thing and keyword and enter Art Bell A R T B E L L. And when you get there, click on the grassy knoll chat room and we'll see you in there. They're talking about the program in there. That's the grassy knoll chat room on AOL. All right, back now to Robert Morning Sky. Robert, you there?
 
 [02:20:58] Robert Morning Sky:  
 Yes, sir. Good morning.
