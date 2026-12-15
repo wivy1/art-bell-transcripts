@@ -1205,10 +1205,7 @@ Good.
 It was amazing. It's a mysterious dream. I'm trying to still put together a quick footnote here that relates to it. My father had passed away from cancer in 1979. Since that time, I've been on a my own personal quest to try to communicate in some form, or to just, as we all would like, from loved ones that passed away, to have faith that he is still around or still knows I'm here. And you know, naturally, I like that you know knowledge that I would one day be united with him. I've had maybe a dozen dreams about him in my life, and some of which I've written down. You know, conversations on paper napkins quickly in the middle of the night in a sweat. Okay. Yeah, this one, he he appeared and invited me and my sisters to join him for dinner at a restaurant where we used to gather when we were kids down in Sarasota, Florida. And I had on his clothes were a translucent color. His golf clothes. He loved golf. He always said heaven was one big golf course. Is a little sense of humor, but anyway, his facial expression was so clear, and I was so nervous in my dream. I said, " Dad, I need to order a beer. This is unbelievable." He says, " No, no, you don't need that. Just an iced tea will do." And he ordered an iced tea and an orange juice for my sister. And we went on talking. I said, " Dad, this is unbelievable. You don't know what you're doing to my faith." Now, one of the and he
 
 [01:47:44] Albert Taylor:  
-Appeared
-
-[01:47:45] Albert Taylor:  
-To be in the prime of his life too. I would imagine
+Appeared to be in the prime of his life too. I would imagine
 
 [01:47:47] Caller 4 (John):  
 He was. Yeah, yeah, he was just 46. I was 18.
