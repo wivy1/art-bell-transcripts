@@ -965,7 +965,10 @@ And the whole scandal. What the hell? You're telling us there is some kind of co
 And we've got two things. There's a new article on the Millennium Group homepage that discusses that issue, and the second thing is I was invited and then disinvited to a conference that was held over in the Canary Islands by the European Space Agency, which was subsequently taken over by NASA, and NASA people were the primary speakers as opposed to Europeans. And one of the topics on the list of topics there was the companion. I mean, it was a topic at the Hale-Bopp conference.
 
 [00:49:16] Whitley Strieber:  
-You're kidding. Because they, in other words, they just lied massively. What was their purpose to drive people crazy?
+You're kidding. Because they, in other words, they just lied massively.
+
+[00:49:19] Art Bell:  
+What was their purpose, to drive people crazy?
 
 [00:49:21] Art Bell:  
 No, this is more than a. It's more than a lie because Professor Hainaut at the University of Hawaii came up with a photograph of clearly minus the companion, which was an identical photograph.
