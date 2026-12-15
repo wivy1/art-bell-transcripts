@@ -4367,7 +4367,7 @@ Right. It's just that I heard all that, and he said, "Isn't there, you know, som
 Yes.
 
 [03:08:26] Caller 31:  
-There's no possible way he could ever, ever get close enough to get a picture, because what my whole thing was on that is that you asked me, you said, "Can you draw us a picture?" And he said, " Sure."
+There's no possible way he could ever, ever get close enough to get a picture, because what my whole thing was on that is that you asked me, you said, "Can you draw us a picture?" And he said, "Sure."
 
 [03:08:38] Art Bell:  
 Yes.
