@@ -1242,6 +1242,3 @@ Right. Take care, Richard Sauder, author of Underground Bases and Tunnels.
 Just a quick note. For heaven's sakes, don't let it go. The five Roswell photographs are going to be published in our newsletter. The next edition. We are on deadline. Don't wait. Order now. It's $29.95 a month. I think perhaps next month we're going to, we're going to publish a photograph of Max the Crystal Skull. We're going to publish a photograph of my studio and any other anomalies or interesting things that occur between now and then. The number for the newsletter is 1-800-917-4278. Near deadline for the Roswell photographs: 1-800-917-4278.
 
 It's been a dream. Thank you from the High Desert, everybody. Good night. This has been Dream-
-
-[02:01:57] Jim Metzner:  
-It's thought that arthritis occurs when the body's immune system mistakes tissues in the joints for foreign material and attacks them. This can lead to painful swelling and deterioration of cartilage. Well, now scientists are beginning to fight the disease on a genetic level. I'm Jim Metzner, and this is the Pulse of the-
