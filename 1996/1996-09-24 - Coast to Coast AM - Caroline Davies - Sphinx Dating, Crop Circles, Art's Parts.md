@@ -1255,17 +1255,8 @@ Right? What I said is, it is not magnetic.
 [01:13:57] Caller 20 (James):  
 No, it's not.
 
-[01:13:58] Art Bell:  
-But it
-
 [01:13:58] Caller 20 (James):  
-Has a
-
-[01:13:59] Art Bell:  
-Diamagnetic
-
-[01:14:00] Caller 20 (James):  
-Property.
+But it has a diamagnetic property.
 
 [01:14:01] Art Bell:  
 Yes, that may well be so.
