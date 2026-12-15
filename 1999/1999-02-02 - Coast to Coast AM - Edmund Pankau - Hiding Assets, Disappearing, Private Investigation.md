@@ -949,7 +949,7 @@ And that's a lot of people in the U.S.
 Exactly.
 
 [01:01:37] Art Bell:  
-Assuming Social Security holds up, what's average? About six or seven hundred dollars a month.
+Assuming Social Security holds up, what's average? About $600 or $700 a month.
 
 [01:01:41] Edmund Pankau:  
 Well, even if it's a thousand, that will not pay your rent and utilities and leave you enough for food.
@@ -2396,7 +2396,7 @@ Well, the first thing you do is go through their house with a fine tooth comb fr
 Well, how would you use a detective, or could you trust a detective in this, so they don't walk away with the assets that they find out.
 
 [02:06:04] Edmund Pankau:  
-Well, they can't. First off, most detectives are legitimate, and we have to carry like a million dollars worth of insurance to protect our clients. Most state law requires us to have a bond or insurance policy. But the other thing is, is I can tell you where the money is, but I've got to prove to that trust or that bank or whatever that I'm the legitimate heir to get my hands on it. I had people come to me once and said, "We're the grandchildren of Haile Selassie. We want you to get the $100 million our grandfather hid in the bank." You know, and I said, "Well, it can be done if it's there, but you know, let's sit down and talk. What you got?" So you know these things are doable. It's all a function of getting enough information.
+Well, they can't. First off, most detectives are legitimate, and we have to carry like $1 million worth of insurance to protect our clients. Most state law requires us to have a bond or insurance policy. But the other thing is, is I can tell you where the money is, but I've got to prove to that trust or that bank or whatever that I'm the legitimate heir to get my hands on it. I had people come to me once and said, "We're the grandchildren of Haile Selassie. We want you to get the $100 million our grandfather hid in the bank." You know, and I said, "Well, it can be done if it's there, but you know, let's sit down and talk. What you got?" So you know these things are doable. It's all a function of getting enough information.
 
 [02:06:52] Caller 17:  
 Oh, so well you would recommend then hiring a private investigator then?
