@@ -2442,7 +2442,7 @@ You let me do this.
 Well, sure, I'll let you do it. Tell America, tell tell America a great big socialist good night.
 
 [02:45:02] Caller 40:  
-Good night, America. All
+Good night, America.
 
 [02:45:04] Art Bell:  
-Right, good night, dear. We've got to go from the high desert. I'm Art Bell. Thank you all very much. See you tomorrow night. Don't forget, Major Dames says he'll be here. See you then. Good night, America.
+All right, good night, dear. We've got to go from the high desert. I'm Art Bell. Thank you all very much. See you tomorrow night. Don't forget, Major Dames says he'll be here. See you then. Good night, America.

@@ -1769,7 +1769,7 @@ Pleasure's mine. I love my job, and and my job is people too.
 Major Ed Dames, thank you, sir. Have a good night. Get some sleep.
 
 [02:27:48] Art Bell:  
-Okay, thanks. There he is, Major Ed Dames. Incredible program. If you want a copy of it, it's one eight hundred nine one seven four two seven eight. That's one eight hundred nine one seven four two seven eight.
+Okay, thanks. There he is, Major Ed Dames. Incredible program. If you want a copy of it, it's 1-800-917-4278. That's 1-800-917-4278.
 
 [02:28:01] Ross Mitchell:  
 This is the CBC Radio Network.
