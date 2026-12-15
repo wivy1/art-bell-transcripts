@@ -23,313 +23,313 @@ Now listen to me-I'm telling you one of the more interesting things that you can
 [00:23:14] Art Bell:  
 Well, I tell you, everybody, I've really been on a music kick lately. I've been collecting the music of my youth, and having a lot of fun doing it too. And so that's some of what you're hearing. But you know this other song? It's been driving me abs- And I've got it. I mean, I played it for you, right, going into the last break. I played it for you, but I can't figure out who it is, when it was sung, or anything else. But I got my hands on it. It's driving me crazy. Please help. You know these things? They get to you. Nothing you can do. Something. Maybe it's piano. I love piano. I don't know. But this one's driving me crazy. Anyway, one of you out there, I'm sure, will be able to help out. On the first time caller line, you're on the air. Good morning.
 
-[00:24:18] Caller 1 (Paulette):  
+[00:24:18] Caller 1:  
 Hi, Art.
 
 [00:24:18] Art Bell:  
 Hi there.
 
-[00:24:19] Caller 1 (Paulette):  
+[00:24:19] Caller 1:  
 How you doing?
 
 [00:24:20] Art Bell:  
 Extinguish your radio, please.
 
-[00:24:21] Caller 1 (Paulette):  
+[00:24:21] Caller 1:  
 Thank you.
 
 [00:24:22] Art Bell:  
 Even though I love that song.
 
-[00:24:23] Caller 1 (Paulette):  
+[00:24:23] Caller 1:  
 Yeah, that's the Babys.
 
 [00:24:25] Art Bell:  
 The Babys?
 
-[00:24:26] Caller 1 (Paulette):  
+[00:24:26] Caller 1:  
 Babys. Yes, John Waite on lead vocals. He went on- he's got- You know, he has another hit. That song, "Missing You."
 
 [00:24:32] Art Bell:  
 God, that's a great song. When do you have any idea when he recorded that?
 
-[00:24:37] Caller 1 (Paulette):  
+[00:24:37] Caller 1:  
 Like '79 or '80?
 
 [00:24:37] Art Bell:  
 Oh, I just- I, you know, I picked it up. I was in the search, as I said, for my the music of my youth, and in that I ran into that song, and it's been going through my mind like a freight train ever since.
 
-[00:24:51] Caller 1 (Paulette):  
+[00:24:51] Caller 1:  
 Yeah.
 
 [00:24:51] Art Bell:  
 Several days now.
 
-[00:24:52] Caller 1 (Paulette):  
+[00:24:52] Caller 1:  
 The album's called Broken Heart. I don't know if it's available anymore. I have it on vinyl. It's Chrysalis label. I've been playing guitar and writing songs since I was six, and I'm in my forties. So,
 
 [00:25:03] Art Bell:  
 Well, you know, then how it goes.
 
-[00:25:05] Caller 1 (Paulette):  
+[00:25:05] Caller 1:  
 Oh yeah,
 
 [00:25:06] Art Bell:  
 You get a song like that, it's just driving you nuts.
 
-[00:25:08] Caller 1 (Paulette):  
+[00:25:08] Caller 1:  
 Totally, totally.
 
 [00:25:09] Art Bell:  
 And you say it's the Babys?
 
-[00:25:10] Caller 1 (Paulette):  
+[00:25:10] Caller 1:  
 The Babys, B-A-B-Y-S.
 
 [00:25:12] Art Bell:  
 And the name of it again?
 
-[00:25:14] Caller 1 (Paulette):  
+[00:25:14] Caller 1:  
 Broken Heart. Oh wait, the album's Broken Heart. The song is Isn't It Time?
 
 [00:25:18] Art Bell:  
 Isn't It Time?
 
-[00:25:19] Caller 1 (Paulette):  
+[00:25:19] Caller 1:  
 Yeah.
 
 [00:25:19] Art Bell:  
 See, I wouldn't have guessed either one.
 
-[00:25:21] Caller 1 (Paulette):  
+[00:25:21] Caller 1:  
 The guitar player was Wally Stocker. Bass player was John Waite, who you know also sang lead.
 
 [00:25:27] Art Bell:  
 Boy, you're really good.
 
-[00:25:28] Caller 1 (Paulette):  
+[00:25:28] Caller 1:  
 Michael Corby on keyboards and the drummer went on to play with Rod Stewart.
 
 [00:25:33] Art Bell:  
 You're really good.
 
-[00:25:35] Caller 1 (Paulette):  
+[00:25:35] Caller 1:  
 Tony Brock. Thank you!
 
 [00:25:36] Art Bell:  
 You should be on a quiz program.
 
-[00:25:38] Caller 1 (Paulette):  
+[00:25:38] Caller 1:  
 I'd love that.
 
 [00:25:40] Art Bell:  
 You know, they ought to have one for rock and roll. See, I just gave away a million dollar idea.
 
-[00:25:44] Caller 1 (Paulette):  
+[00:25:44] Caller 1:  
 Yeah, there you go.
 
 [00:25:45] Art Bell:  
 You just play a few bars of the song, and the person has to name the group. Tell us which guitar player has gone where and all the rest.
 
-[00:25:56] Caller 1 (Paulette):  
+[00:25:56] Caller 1:  
 Well, I did a short stint in Arizona on a rock station out there, and you know I didn't know what I was doing. I mean, it was a you know something I always like wanted to do.
 
 [00:26:07] Art Bell:  
 Sure.
 
-[00:26:07] Caller 1 (Paulette):  
+[00:26:07] Caller 1:  
 And the opportunity came up, so I went for it. But I didn't realize that they didn't have like liner notes and stuff for you. I mean, I had to pull all that stuff out of thin air. So
 
 [00:26:15] Art Bell:  
 I pull everything I have out of thin air.
 
-[00:26:17] Caller 1 (Paulette):  
+[00:26:17] Caller 1:  
 It served me well. But my wife is your biggest fan in the whole world, and she's sitting right here with a grin the size of Wyoming on her face.
 
 [00:26:25] Art Bell:  
 Really?
 
-[00:26:26] Caller 1 (Paulette):  
+[00:26:26] Caller 1:  
 Her name's Paulette.
 
 [00:26:27] Art Bell:  
 Paulette, thank you for being my largest fan in all the world. You want to let her say something?
 
-[00:26:32] Caller 1 (Paulette):  
+[00:26:32] Caller 1:  
 Sure. Here. Let me-
 
 [00:26:33] Art Bell:  
 Hand her the phone.
 
-[00:26:34] Caller 1 (Paulette):  
+[00:26:34] Caller 2 (Paulette):  
 Thank you. Hi, Art.
 
 [00:26:36] Art Bell:  
 Hello, Paulette. How are you?
 
-[00:26:38] Caller 1 (Paulette):  
+[00:26:38] Caller 2 (Paulette):  
 I'm fine.
 
 [00:26:39] Art Bell:  
 You're-
 
-[00:26:39] Caller 1 (Paulette):  
+[00:26:39] Caller 2 (Paulette):  
 He wanted to get through so bad, so we could tell you who that was.
 
 [00:26:42] Art Bell:  
 Well, he saved my life. I've never heard of the Babys.
 
-[00:26:45] Caller 1 (Paulette):  
+[00:26:45] Caller 2 (Paulette):  
 Oh, you haven't?
 
 [00:26:46] Art Bell:  
 No.
 
-[00:26:46] Caller 1 (Paulette):  
+[00:26:46] Caller 2 (Paulette):  
 Oh, they're great.
 
 [00:26:47] Art Bell:  
 Well, that is some great tune.
 
-[00:26:49] Caller 1 (Paulette):  
+[00:26:49] Caller 2 (Paulette):  
 Yeah, it is. A lot of hits. Lot of hits.
 
 [00:26:53] Art Bell:  
 Was that their biggest hit?
 
-[00:26:55] Caller 1 (Paulette):  
+[00:26:55] Caller 2 (Paulette):  
 Pardon me?
 
 [00:26:56] Art Bell:  
 Ask him if that was their biggest hit.
 
-[00:26:58] Caller 1 (Paulette):  
+[00:26:58] Caller 2 (Paulette):  
 Was that their biggest hit?
 
 [00:27:00] Art Bell:  
 Stumped him finally. Finally, stumped him, huh?
 
-[00:27:05] Caller 1 (Paulette):  
+[00:27:05] Caller 2 (Paulette):  
 Yeah. Well, you sure are a good. We love your show, and I listen to you as much as I can.
 
 [00:27:12] Art Bell:  
 Well, Paulette, it's great to have you there. And where is it you are?
 
-[00:27:15] Caller 1 (Paulette):  
+[00:27:15] Caller 2 (Paulette):  
 We're in Fullerton, California.
 
 [00:27:17] Art Bell:  
 Fullerton, California. All right.
 
-[00:27:18] Caller 1 (Paulette):  
+[00:27:18] Caller 2 (Paulette):  
 Yes.
 
 [00:27:19] Art Bell:  
 Well, bless your heart for being out there, hon.
 
-[00:27:21] Caller 1 (Paulette):  
+[00:27:21] Caller 2 (Paulette):  
 Oh, thanks.
 
 [00:27:23] Art Bell:  
 All right.
 
-[00:27:23] Caller 1 (Paulette):  
+[00:27:23] Caller 2 (Paulette):  
 Okay, thanks, Art.
 
 [00:27:23] Art Bell:  
 Take care and good night, and thank your husband again. That was the Babys. Now I was in rock and roll for a lot of years, folks. Twenty years. Twenty years I did that, and so I, you know, I remember almost everything, but somehow that one escaped me. I was no doubt out of the country, but there's no excuse because I was still in rock and roll. East of the Rockies, you're on the air. Good morning.
 
-[00:27:52] Caller 2 (Tony):  
+[00:27:52] Caller 3 (Tony):  
 Good morning, Art. How are you today?
 
 [00:27:53] Art Bell:  
 I'm just fine. Where are you?
 
-[00:27:55] Caller 2 (Tony):  
+[00:27:55] Caller 3 (Tony):  
 Ah, this is Tony calling from London, Kentucky, listening to you on the big one, WTAM 1100 in Cleveland.
 
 [00:28:01] Art Bell:  
 That's the one. That's big, all right.
 
-[00:28:03] Caller 2 (Tony):  
+[00:28:03] Caller 3 (Tony):  
 It's a great station. They always love to play and, like I said, go Browns!
 
 [00:28:09] Art Bell:  
 They're going to have a good year.
 
-[00:28:10] Caller 2 (Tony):  
+[00:28:10] Caller 3 (Tony):  
 Ah, yeah, Tim Couch is going to be excellent for them. I've watched him for years. As a matter of fact, I watched him in high school.
 
 [00:28:16] Art Bell:  
 Ah, I agree with you. He's going to have a hell of a year.
 
-[00:28:19] Caller 2 (Tony):  
+[00:28:19] Caller 3 (Tony):  
 Oh yeah, I can't wait to go the first game. But-
 
 [00:28:22] Art Bell:  
 I know real life begins when the NFL comes back. I've been watching most of the preseason games just to get my blood going.
 
-[00:28:31] Caller 2 (Tony):  
+[00:28:31] Caller 3 (Tony):  
 I did. I'm so excited to have football back in Cleveland. You know, that's just wonderful. About the Babys, I believe they do have a CD, The Babys Anthology. Their greatest hits.
 
 [00:28:46] Art Bell:  
 Really?
 
-[00:28:47] Caller 2 (Tony):  
+[00:28:47] Caller 3 (Tony):  
 Yes.
 
 [00:28:47] Art Bell:  
 Well, that particular song, you know how it is. I've not heard it before, and it infected me like a virus. And I've been listening to it all weekend long.
 
-[00:28:57] Caller 2 (Tony):  
+[00:28:57] Caller 3 (Tony):  
 I have songs do that to me all the time. Unfortunately.
 
 [00:29:01] Art Bell:  
 Yeah.
 
-[00:29:01] Caller 2 (Tony):  
+[00:29:01] Caller 3 (Tony):  
 Now, also, I was calling you, you know, talking about changes in the earth and the weather and things like that.
 
 [00:29:06] Art Bell:  
 Oh yes.
 
-[00:29:07] Caller 2 (Tony):  
+[00:29:07] Caller 3 (Tony):  
 When you talk about the ozone and the problems with it, I think the earth is actually with these storms, these strong storms we've seen, I think the Earth is actually trying to heal itself because lightning produces ozone.
 
 [00:29:24] Art Bell:  
 Yes, although you know, I saw a very interesting story the other day indicating that there's actually less lightning, and do you know why?
 
-[00:29:36] Caller 2 (Tony):  
+[00:29:36] Caller 3 (Tony):  
 No.
 
 [00:29:37] Art Bell:  
 Because the Air Force is dropping a great deal of chaff. You know what chaff is?
 
-[00:29:43] Caller 2 (Tony):  
+[00:29:43] Caller 3 (Tony):  
 I've never heard of that.
 
 [00:29:45] Art Bell:  
 Okay, chaff is something that airplanes drop to foil missile radars and that sort of thing. You know, it's like little tiny pieces of aluminum or metal, millions of them that they drop.
 
-[00:29:56] Caller 2 (Tony):  
+[00:29:56] Caller 3 (Tony):  
 Yeah.
 
 [00:29:57] Art Bell:  
 And they're actually suggesting that the dropping of this chaff is providing a conduit for electricity from the air to the ground that is preventing as much lightning as we used to have.
 
-[00:30:11] Caller 2 (Tony):  
+[00:30:11] Caller 3 (Tony):  
 Well, that doesn't shock me. The government's screwing something else up.
 
 [00:30:17] Art Bell:  
 It's technically possible, that's for sure. So the Air Force actually did a report on it, and I don't know whether it's really a factor, but they're saying it might be.
 
-[00:30:27] Caller 2 (Tony):  
+[00:30:27] Caller 3 (Tony):  
 Well, that wouldn't surprise me in the least, little bit.
 
 [00:30:31] Art Bell:  
 So, in other words, what we're doing is shorting out the atmosphere.
 
-[00:30:35] Caller 2 (Tony):  
+[00:30:35] Caller 3 (Tony):  
 U.S. government at its best.
 
 [00:30:38] Art Bell:  
@@ -338,217 +338,217 @@ At its best, sir. Thank you very, very much for your call. And that would work, 
 [00:31:51] Art Bell:  
 West of the Rockies, you're on the air. Good morning.
 
-[00:31:53] Caller 3:  
+[00:31:53] Caller 4:  
 Hi, Art.
 
 [00:31:54] Art Bell:  
 Hi.
 
-[00:31:55] Caller 3:  
+[00:31:55] Caller 4:  
 Hi. I was just calling to see, have you heard anything about Mount Rainier?
 
 [00:32:02] Art Bell:  
 Mount Rainier.
 
-[00:32:03] Caller 3:  
+[00:32:03] Caller 4:  
 Right in Washington.
 
 [00:32:05] Art Bell:  
 Well, I mean, I'm well aware of Mount Rainier.
 
-[00:32:07] Caller 3:  
+[00:32:07] Caller 4:  
 Yeah. Well, I heard that the ice on the mountain was actually starting to melt, so they're expecting an eruption like at and if they said if it goes off, it's going to be like bigger than St. Helens.
 
 [00:32:19] Art Bell:  
 Yeah, Mount Rainier would be a big one were it to go. But you're telling me the ice is melting.
 
-[00:32:26] Caller 3:  
+[00:32:26] Caller 4:  
 Yes, I'm telling you. They are saying on the news up there from the miners up there. He's been telling me about it for months.
 
 [00:32:32] Art Bell:  
 How high is Mount Rainier?
 
-[00:32:33] Caller 3:  
+[00:32:33] Caller 4:  
 Oh, I don't know. It's like one of the largest mountains on the Pacific Northwest, I know.
 
 [00:32:37] Art Bell:  
 So there's no way at any time during the year the ice should melt. I mean, it is
 
-[00:32:42] Caller 3:  
+[00:32:42] Caller 4:  
 No, no. It's supposed to stay covered with ice all the time, but it's starting to melt. So they expected it to go like at any time.
 
 [00:32:47] Art Bell:  
 That's probably a bad sign, huh?
 
-[00:32:49] Caller 3:  
+[00:32:49] Caller 4:  
 Yeah, really, no kidding. So I was just wondering why we haven't heard anything about that, and if you've heard anything about it.
 
 [00:32:55] Art Bell:  
 Do you live near it?
 
-[00:32:57] Caller 3:  
+[00:32:57] Caller 4:  
 I was just wondering if maybe the rumbling in San Francisco. They say the fault lines. They were showing pictures of it?
 
 [00:33:03] Art Bell:  
 Well, they said it was San Andreas.
 
-[00:33:05] Caller 3:  
+[00:33:05] Caller 4:  
 Okay. Well, that Mount Rainier is connected to all the fault lines going through Oregon and Northern California.
 
 [00:33:11] Art Bell:  
 I'm sure. So, do you live near Mount Rainier?
 
-[00:33:15] Caller 3:  
+[00:33:15] Caller 4:  
 No, I live in Sacramento.
 
 [00:33:17] Art Bell:  
 Oh.
 
-[00:33:17] Caller 3:  
+[00:33:17] Caller 4:  
 But a friend of mine is in Seattle, or actually in Puyallup, which is like right at the almost the base of Mount Rainier.
 
 [00:33:24] Art Bell:  
 Well, maybe somebody from that area will call in and tell us.
 
-[00:33:27] Caller 3:  
+[00:33:27] Caller 4:  
 I wish they would, because I would like to hear something. I heard a blurb on a local news station about the ice melting.
 
 [00:33:33] Art Bell:  
 Yeah, yeah. If I were to be living at the base of that, and I looked up and I saw ice melting that never melts.
 
-[00:33:38] Caller 3:  
+[00:33:38] Caller 4:  
 Exactly.
 
 [00:33:39] Art Bell:  
 I'd be worried. All right. Thank you very much.
 
-[00:33:41] Caller 3:  
+[00:33:41] Caller 4:  
 Listen, you do a great job. Keep on going.
 
 [00:33:43] Art Bell:  
 Thank you, and take care. And of course, big earthquake, 7.8, and that is big in Turkey. The death toll there is going to go a lot higher. The initial death toll reported was 300, and I notice that within 24 hours it went to 2,000, and you can expect it to go beyond that. Terrible, terrible earthquake. Maybe it's beginning to heat up again in the earthquake category. A 5.0 in the Bay Area. 5.0, not too bad, but you always wonder. You know, precursor. East of the Rockies, you're on the air. Hi.
 
-[00:34:20] Caller 4:  
+[00:34:20] Caller 5:  
 How you doing?
 
 [00:34:21] Art Bell:  
 I'm doing.
 
-[00:34:22] Caller 4:  
+[00:34:22] Caller 5:  
 Is this Art?
 
 [00:34:23] Art Bell:  
 It is.
 
-[00:34:24] Caller 4:  
+[00:34:24] Caller 5:  
 Okay. How you doing?
 
 [00:34:25] Art Bell:  
 I'm doing.
 
-[00:34:26] Caller 4:  
+[00:34:26] Caller 5:  
 I don't know if you know it, but VH1 has something called Rock & Roll Jeopardy!
 
 [00:34:33] Art Bell:  
 They do.
 
-[00:34:34] Caller 4:  
+[00:34:34] Caller 5:  
 Yes, they do.
 
 [00:34:35] Art Bell:  
 Well, figured there's hardly anything new under the sun. So in other words, they do exactly that. They play a little bit of a tune.
 
-[00:34:41] Caller 4:  
+[00:34:41] Caller 5:  
 Right.
 
 [00:34:42] Art Bell:  
 And then people have to come up with the name, the artist, probably where the guitar player is now in the world, that kind of stuff. Is that what they do?
 
-[00:34:53] Caller 4:  
+[00:34:53] Caller 5:  
 Yeah.
 
 [00:34:54] Art Bell:  
 Figures.
 
-[00:34:57] Caller 4:  
+[00:34:57] Caller 5:  
 Another thing, I just finished reading Richard Belzer's book.
 
 [00:35:02] Art Bell:  
 Yes.
 
-[00:35:03] Caller 4:  
+[00:35:03] Caller 5:  
 What a good book! Excellent book.
 
 [00:35:06] Art Bell:  
 I agree with you.
 
-[00:35:08] Caller 4:  
+[00:35:08] Caller 5:  
 I love the way he puts things across. It's funny too.
 
 [00:35:13] Art Bell:  
 Is it?
 
-[00:35:13] Caller 4:  
+[00:35:13] Caller 5:  
 Yeah, I think so.
 
 [00:35:15] Art Bell:  
 Very good book. Well, I'm glad you enjoyed it.
 
-[00:35:18] Caller 4:  
+[00:35:18] Caller 5:  
 Okay, Art, good to talk to you.
 
 [00:35:22] Art Bell:  
 Now wait a minute. Hold on there, just a minute. Let me try something here. I'm going to play just a couple of bars of something, and I'm going to see if you can get it. All right?
 
-[00:35:33] Caller 4:  
+[00:35:33] Caller 5:  
 Okay.
 
 [00:35:35] Art Bell:  
 Are you ready?
 
-[00:35:37] Caller 4:  
+[00:35:37] Caller 5:  
 Yeah.
 
 [00:35:37] Art Bell:  
 Here it comes. That's all you get.
 
-[00:35:39] Caller 4:  
+[00:35:39] Caller 5:  
 I hardly even heard it.
 
 [00:35:41] Art Bell:  
 Really?
 
-[00:35:41] Caller 4:  
+[00:35:41] Caller 5:  
 Yeah.
 
 [00:35:42] Art Bell:  
 All right. Let me give it to you. I'm going to give it to you again. You ready?
 
-[00:35:44] Caller 4:  
+[00:35:44] Caller 5:  
 Okay.
 
 [00:35:45] Art Bell:  
 Here we go. That's more than I gave you the first time. Let me give you a hint. I play it as bumper music occasionally. You're drawing an absolute blank, aren't you?
 
-[00:36:03] Caller 4:  
+[00:36:03] Caller 5:  
 Yes, at this point in time.
 
 [00:36:05] Art Bell:  
 If you could possibly win a million dollars by naming that tune, what would you say?
 
-[00:36:11] Caller 4:  
+[00:36:11] Caller 5:  
 I'd be in a lot of trouble.
 
 [00:36:14] Art Bell:  
 You wouldn't even guess.
 
-[00:36:16] Caller 4:  
+[00:36:16] Caller 5:  
 Ah, I think I know it.
 
 [00:36:21] Art Bell:  
 Yes, but just on the tip. It's right there on the tip. You need just a little more.
 
-[00:36:26] Caller 4:  
+[00:36:26] Caller 5:  
 Just a little more.
 
 [00:36:27] Art Bell:  
@@ -557,7 +557,7 @@ All right, just a little more, then.
 [00:36:32] Art Bell:  
 Yeah, that's all you get.
 
-[00:36:33] Caller 4:  
+[00:36:33] Caller 5:  
 Nope, nope, I don't know it.
 
 [00:36:35] Art Bell:  
@@ -569,169 +569,169 @@ Right, you've heard me play this.
 [00:37:03] Art Bell:  
 So, MTV does that, huh? It figures. West of the Rockies, you're on the air. Good morning.
 
-[00:37:10] Caller 5 (Bert):  
+[00:37:10] Caller 6 (Bert):  
 Hi, Art.
 
 [00:37:11] Art Bell:  
 Hello.
 
-[00:37:12] Caller 5 (Bert):  
+[00:37:12] Caller 6 (Bert):  
 This is Bert from Berkeley, California.
 
 [00:37:15] Art Bell:  
 Bert from Berkeley.
 
-[00:37:16] Caller 5 (Bert):  
+[00:37:16] Caller 6 (Bert):  
 I was the one who spoke with you the night we had the problem with our radio station out here.
 
 [00:37:20] Art Bell:  
 Oh, yes, indeed. I trust that PPFA is back on the air as annoyingly normal, right?
 
-[00:37:30] Caller 5 (Bert):  
+[00:37:30] Caller 6 (Bert):  
 Well, yeah. Actually, absolutely normal in the sense that we got major concessions from the board.
 
 [00:37:38] Art Bell:  
 Yes.
 
-[00:37:38] Caller 5 (Bert):  
+[00:37:38] Caller 6 (Bert):  
 So that we were not only reinstalled in our building, but and are back on the air. But the gag rule was lifted, so we are now able to continue to dispense the truth about what's going on.
 
 [00:37:51] Art Bell:  
 Well, that's what I meant by annoyingly normal. I know they're a pretty wild radio station, and they're like me. You know, you never know what's going to happen, and it might be something unpredictable and weird.
 
-[00:38:02] Caller 5 (Bert):  
+[00:38:02] Caller 6 (Bert):  
 Well, we've also been able to be truthful about what's going on between the radio station and the board itself, and that was what I was actually referring to.
 
 [00:38:10] Art Bell:  
 Well, why not? I mean, what the hell? It probably is going to help their ratings, the whole thing. I'm sure the whole controversy is going to help their ratings.
 
-[00:38:19] Caller 5 (Bert):  
+[00:38:19] Caller 6 (Bert):  
 Well, it has. It has galvanized the support in the community here for the radio station.
 
 [00:38:25] Art Bell:  
 Uh huh. There you are.
 
-[00:38:26] Caller 5 (Bert):  
+[00:38:26] Caller 6 (Bert):  
 Yeah. I also wanted to mention to you about the Babys. That song would have been from, he said, 1979, 1980, definitely 1978 at the latest, maybe 1977.
 
 [00:38:38] Art Bell:  
 Right.
 
-[00:38:39] Caller 5 (Bert):  
+[00:38:39] Caller 6 (Bert):  
 I remember that because I was going through something at that time. You know how you associate songs with certain.
 
 [00:38:44] Art Bell:  
 As a matter of fact, it's so serious for me that when I hear a certain song, I actually see a picture in my mind.
 
-[00:38:54] Caller 5 (Bert):  
+[00:38:54] Caller 6 (Bert):  
 Yeah. You know, I can feel- re-feel emotions and feelings that I had. I mean, even when you were playing that song, that really took me back because that song haunted me when it was out.
 
 [00:39:05] Art Bell:  
 Really?
 
-[00:39:06] Caller 5 (Bert):  
+[00:39:06] Caller 6 (Bert):  
 Oh, absolutely. That was really one of the more powerful songs.
 
 [00:39:11] Art Bell:  
 I'm telling you, I've been I know I've been playing it all weekend long, again and again and again.
 
-[00:39:18] Caller 5 (Bert):  
+[00:39:18] Caller 6 (Bert):  
 I knew right away as soon as you said. In fact, when you played that other song, your bumper song, when you played it the first time and you only played it for about one second, I recognized it as one of the songs that you play.
 
 [00:39:29] Art Bell:  
 Really?
 
-[00:39:30] Caller 5 (Bert):  
+[00:39:30] Caller 6 (Bert):  
 I didn't remember the name of it, but I knew right away which song it was. It-
 
 [00:39:33] Art Bell:  
 You didn't get it, huh?
 
-[00:39:34] Caller 5 (Bert):  
+[00:39:34] Caller 6 (Bert):  
 Because I've heard you play it before, I immediately recognized it.
 
 [00:39:37] Art Bell:  
 All right, I'm going to give you one then. All right, that's for fun. So this is going to be if you don't get this. I mean, if you don't get this, you got nothing. You ready?
 
-[00:39:47] Caller 5 (Bert):  
+[00:39:47] Caller 6 (Bert):  
 I'll probably get it. Go ahead.
 
 [00:39:48] Art Bell:  
 All right, here we go. That's all you get.
 
-[00:39:54] Caller 5 (Bert):  
+[00:39:54] Caller 6 (Bert):  
 Pretty Woman, Roy Orbison.
 
 [00:39:56] Art Bell:  
 Oh, I'm glad I didn't have the million up for you.
 
-[00:39:59] Caller 5 (Bert):  
+[00:39:59] Caller 6 (Bert):  
 Listen, can I run something else by you?
 
 [00:40:03] Art Bell:  
 Yeah, why not? Yeah, sure.
 
-[00:40:05] Caller 5 (Bert):  
+[00:40:05] Caller 6 (Bert):  
 This is a little hard to put into words, but has anybody on your show, speaking from a metaphysical standpoint, talked about the fact that some things of a phenomenal nature have only a relative reality?
 
 [00:40:19] Art Bell:  
 Some things of a phenomenal nature only have a relative reality. What do you mean by that?
 
-[00:40:25] Caller 5 (Bert):  
+[00:40:25] Caller 6 (Bert):  
 Okay, what I'm saying is that well, for example, there was a book out called The Holographic Universe. I would have loved for you to have interviewed the author, but unfortunately, he has died.
 
 [00:40:34] Art Bell:  
 Well, that doesn't rule out an interview on my program.
 
-[00:40:38] Caller 5 (Bert):  
+[00:40:38] Caller 6 (Bert):  
 But what he talks about in that book, and I've heard this from other sources too, is the fact that a lot of so called reality is a holographic manifestation of the mass consciousness. For example, when there are visions of the Virgin Mary on walls of buildings or something.
 
 [00:40:57] Art Bell:  
 Right.
 
-[00:40:57] Caller 5 (Bert):  
+[00:40:57] Caller 6 (Bert):  
 That's a phenomenon that results from a number of people, maybe in the area that believe in that sort of thing, and together they create this phenomenon. And then after a while, when the interest starts to wane, the image starts to fade.
 
 [00:41:12] Art Bell:  
 And what would be a perfect example of that? The chupacabra.
 
-[00:41:15] Caller 5 (Bert):  
+[00:41:15] Caller 6 (Bert):  
 Yeah, sure. And you know, and a more perfect example would be UFOs. And that explains why
 
 [00:41:25] Art Bell:  
 We have these sudden tremendous showings of UFOs, and then it all lets up.
 
-[00:41:32] Caller 5 (Bert):  
+[00:41:32] Caller 6 (Bert):  
 Right, and it also explains why one never lands in the White House lawn, because it they really only have a relative reality.
 
 [00:41:39] Art Bell:  
 Although with my program and the millions of listeners that I have, it could be that if we did another grand experiment, we could cause one to land on the South Lawn.
 
-[00:41:53] Caller 5 (Bert):  
+[00:41:53] Caller 6 (Bert):  
 But then you would really want to second guess yourself, because you're not really sure that you want to do that.
 
 [00:42:01] Art Bell:  
 Well, no, not when there's a possibility that Hillary would come out and greet whoever it is who landed in behalf of all mankind.
 
-[00:42:09] Caller 5 (Bert):  
+[00:42:09] Caller 6 (Bert):  
 But you'd have a certain responsibility
 
 [00:42:11] Art Bell:  
 Out there talking about a village or something, and they'd zap the entire planet.
 
-[00:42:17] Caller 5 (Bert):  
+[00:42:17] Caller 6 (Bert):  
 It would take a pretty powerful focusing to.
 
 [00:42:19] Art Bell:  
 Well, I got a lot of listeners.
 
-[00:42:21] Caller 5 (Bert):  
+[00:42:21] Caller 6 (Bert):  
 Oh yeah, I know.
 
 [00:42:23] Art Bell:  
 It's very-
 
-[00:42:23] Caller 5 (Bert):  
+[00:42:23] Caller 6 (Bert):  
 Twenty million.
 
 [00:42:23] Art Bell:  
@@ -1976,7 +1976,7 @@ Well, I think they're going to have a bill of rights in the same way that human 
 [02:05:39] Art Bell:  
 A lot of people want to talk to you, and so I should not hog you. So, wildcard line, you're on the air with Bruce Friedrich of PETA. Hello.
 
-[02:05:48] Caller 6 (Andy):  
+[02:05:48] Caller 7 (Andy):  
 Hi, this is Andy from Largo, Florida.
 
 [02:05:50] Art Bell:  
@@ -1985,61 +1985,61 @@ Hello, Andy.
 [02:05:50] Bruce Friedrich:  
 Hey, Andy.
 
-[02:05:51] Caller 6 (Andy):  
+[02:05:51] Caller 7 (Andy):  
 Hi, Art. Good to talk to you. Bruce, okay, don't get defensive. Just hear me out. Don't interrupt.
 
 [02:05:56] Bruce Friedrich:  
 Okay.
 
-[02:05:57] Caller 6 (Andy):  
+[02:05:57] Caller 7 (Andy):  
 I think you got a lot of good ideas and your intent's good, but I think you're kind of stuck with a metaphor and don't realize its reference. Example: There's a documentary on the nomadic Punan Dayaks of Borneo's thick interior, a tribe, and they talk about the natural rhythms of the earth. In other words, if everybody just stopped eating chicken and meat and everything else like that, you know, in about three months, and I was told this by a friend of mine who's really into math and stuff, that the worst that the earth rhythms would be thrown off, and not only that. Here's a quick little story. I got a friend, Mike, where I used to live in Michigan, and he met this girl, and she wanted to be a photographer, and she wanted to be a model, and she her parents lived in upstate New York, so he moved away with her for six months. Well, he took a couple weeks off and came back home. Well, she was a vegetarian, and her mother was a vegetarian, but her father wasn't. And her father was a is now a retired neurologist. And I've talked to him, and there's a lot of other professionals I've talked to who don't agree with you as far as it being good for the body. Anyway, when Mike came back home, he looked different because you know he turned a vegetarian. You know, as a faith, he kept his faith. He hung in there for six months. But when he came back, you know, according to vegetarians, he was healthy. But you know, I know him. I grew up with him. He looked ill. His complexion looked off. He didn't look right. He said he felt kind of okay, but in a way, he just felt like there was something missing.
 
 [02:07:26] Art Bell:  
 You see, Mike, that's right. People say that they say they feel great, but to the rest of us, they look emaciated.
 
-[02:07:34] Caller 6 (Andy):  
+[02:07:34] Caller 7 (Andy):  
 Right,
 
 [02:07:35] Art Bell:  
 Their color is poor.
 
-[02:07:37] Caller 6 (Andy):  
+[02:07:37] Caller 7 (Andy):  
 Right.
 
 [02:07:37] Art Bell:  
 They just.
 
-[02:07:38] Caller 6 (Andy):  
+[02:07:38] Caller 7 (Andy):  
 We bought some ground chuck, and you know we got set up, and I was making hamburgers, and I said, "Well, I-" You know, turned on the gas grill, and he was like, 'God, that smells good.' And anyway, we talked him into eating one. He says, "Don't tell my old lady, please." Well, no, we won't. You know, my buddies are on five of us. He sat there and he ate three of them.
 
 [02:07:55] Art Bell:  
 Yeah.
 
-[02:07:55] Caller 6 (Andy):  
+[02:07:55] Caller 7 (Andy):  
 Within-
 
 [02:07:56] Art Bell:  
 His color came back, right?
 
-[02:07:58] Caller 6 (Andy):  
+[02:07:58] Caller 7 (Andy):  
 And within 20 minutes, his whole complexion changed, and it's like the blood was flowing again. And then within 45 minutes, once these proteins were hitting his bloodstream,
 
 [02:08:07] Art Bell:  
 Yes, sir.
 
-[02:08:07] Caller 6 (Andy):  
+[02:08:07] Caller 7 (Andy):  
 He says, "Andy, I feel alive."
 
 [02:08:10] Art Bell:  
 Yes.
 
-[02:08:11] Caller 6 (Andy):  
+[02:08:11] Caller 7 (Andy):  
 And Art, he was just glowing. And then,
 
 [02:08:13] Art Bell:  
 Yes.
 
-[02:08:13] Caller 6 (Andy):  
+[02:08:13] Caller 7 (Andy):  
 There's a lot of medical science professionals out there who will back up this claim.
 
 [02:08:17] Art Bell:  
@@ -2054,13 +2054,13 @@ Let Bruce say something.
 [02:08:30] Bruce Friedrich:  
 You can certainly be an unhealthy vegetarian. It's easier to be an unhealthy carnivore. The fact is, these foods are laden with saturated fat and cholesterol. They're devoid of carbohydrates and fiber. And people like Michael Eisner, Steve Jobs, Pamela Anderson, Kim Basinger, Jennie Garth, many, many people have adopted vegetarian diets. They're doing just fine, thank you. And if you go into the diet not wanting to do it, as this fellow obviously did, if you eat nothing but you know Twizzlers and Coca-Cola, certainly you're going to waste away and you're going to be pale and you're going to have problems, but the fact is, even the American Dietetic Association, who gets awards from the meat industry, the Heart Association, the Cancer Society, the USDA, for gracious sake, all of these people and the medical evidence could not be more conclusive. If you want to stave off heart disease, cancer, stroke, obesity, the biggest killers, the worst health problems we're having in this country, a veggie diet is the way to go.
 
-[02:09:20] Caller 6 (Andy):  
+[02:09:20] Caller 7 (Andy):  
 Okay, listen, this is very important.
 
 [02:09:23] Bruce Friedrich:  
 Okay.
 
-[02:09:24] Caller 6 (Andy):  
+[02:09:24] Caller 7 (Andy):  
 Okay. This is backed up by a friend of mine who's not only a doctor in philosophy, but he's also a veterinarian.
 
 [02:09:31] Art Bell:  
@@ -2246,25 +2246,25 @@ So in sympathy.
 [02:19:42] Art Bell:  
 And anyway, here's the caller back again. Wildcard line, you're back on.
 
-[02:19:46] Caller 6 (Andy):  
+[02:19:46] Caller 7 (Andy):  
 Hi, Art. Thanks for keeping me over.
 
 [02:19:47] Art Bell:  
 Sure.
 
-[02:19:47] Caller 6 (Andy):  
+[02:19:47] Caller 7 (Andy):  
 I don't know. Basically, in my ending thought, I got a lot of friends that are professionals, from vets to internal medicine specialists. In my ending thought, of all the medical professionals I've talked to about this issue, why does it seem that 90% of them have this to say, though they don't like to talk about it? Meaning vegetarians, an alarming percent of them have to take another protein source, vitamin based. These mineral-based sources are the same mineral-based proteins that we get that we non-vegetarians get in our daily diet.
 
 [02:20:21] Art Bell:  
 Ah.
 
-[02:20:22] Caller 6 (Andy):  
+[02:20:22] Caller 7 (Andy):  
 Okay.
 
 [02:20:22] Art Bell:  
 Ah.
 
-[02:20:23] Caller 6 (Andy):  
+[02:20:23] Caller 7 (Andy):  
 And on that note, Art, thank you for my call, okay?
 
 [02:20:26] Art Bell:  
@@ -2336,37 +2336,37 @@ Okay.
 [02:23:00] Art Bell:  
 East of the Rockies, you're on the air with Bruce and Art. Hello. Hello. Going once. He waited. Hello.
 
-[02:23:08] Caller 7 (Mike):  
+[02:23:08] Caller 8 (Mike):  
 Hello.
 
 [02:23:09] Art Bell:  
 Yes, you're on the air, sir.
 
-[02:23:10] Caller 7 (Mike):  
+[02:23:10] Caller 8 (Mike):  
 Okay. All right.
 
 [02:23:11] Art Bell:  
 Let's rock and roll.
 
-[02:23:13] Caller 7 (Mike):  
+[02:23:13] Caller 8 (Mike):  
 I'm calling from Indianapolis, Indiana.
 
 [02:23:15] Art Bell:  
 All right.
 
-[02:23:16] Caller 7 (Mike):  
+[02:23:16] Caller 8 (Mike):  
 And I might have misrepresented myself. I said I'm a member of PETA. Let me put this way: my mom's a member, and I believe in all this about not experimenting on animals and stuff. And she says, Mike, you know, you really ought to give money to that. Okay, fine. They send me literature, and I'll be honest: I don't read a whole lot. I don't have the time. But from what I gather, I go along with not, you know, I don't like them, you know, using animals, you know, see about perfume and that kind of garbage. But the food thing, I mean, like you were saying earlier, Art, I mean, the stuff tastes good.
 
 [02:23:43] Art Bell:  
 Yeah,
 
-[02:23:43] Caller 7 (Mike):  
+[02:23:43] Caller 8 (Mike):  
 And you know, I mean, you know, let's face it: McDonald's double cheeseburgers pretty good.
 
 [02:23:48] Art Bell:  
 Oh, they're delicious. Their Quarter Pounder is- nothing compares to it.
 
-[02:23:53] Caller 7 (Mike):  
+[02:23:53] Caller 8 (Mike):  
 But I, you know, I give her money to send in for me, and they send me this stuff. I say, oh, I have time to read it, but to advocate burning down McDonald's, that kind of thing.
 
 [02:24:02] Art Bell:  
@@ -2462,13 +2462,13 @@ That's true enough.
 [02:27:01] Art Bell:  
 All right. West of the Rockies, you're on the air with Bruce Friedrich. Hello.
 
-[02:27:05] Caller 8 (Mike):  
+[02:27:05] Caller 9 (Mike):  
 Hi, Art. This is Mike in Denver.
 
 [02:27:06] Art Bell:  
 Hi, Mike.
 
-[02:27:07] Caller 8 (Mike):  
+[02:27:07] Caller 9 (Mike):  
 I just want to thank you for taking my call, and I love the show so far and your guest's points. But I have to ask him a few questions, like three or one. Like you said, the law is the law, and it's a cruel world in nature, and you got to eat. And the laws of nature dictate that a lot of animals are carnivorous and violently kill their prey. What makes it different for or immoral for humans?
 
 [02:27:35] Bruce Friedrich:  
@@ -2486,7 +2486,7 @@ Yeah, it's kind of a double standard.
 [02:28:35] Bruce Friedrich:  
 It is, and I say, "My gracious, do you think we're doing anything like that here?" You know, and people are flummoxed. But the reality is, there isn't a moral difference between factory farming and eating a dog or a cat, or factory farming and eating any other animal.
 
-[02:28:49] Caller 8 (Mike):  
+[02:28:49] Caller 9 (Mike):  
 Well, what makes humans different from the rest of animals who can go out there and hunt and sneak up on and attack and violently kill their prey, just like we would scare to death a cow in a slaughterhouse? What makes us so different from those animals? We got to eat. Is there enough vegan food in the world to feed everybody without all the meat?
 
 [02:29:13] Bruce Friedrich:  
@@ -2495,7 +2495,7 @@ Well, the reality again, and this goes back to the reason I went vegan in the fi
 [02:29:45] Art Bell:  
 Yeah, and if that's all you had was vegetables to eat, it would taste like crap.
 
-[02:29:49] Caller 8 (Mike):  
+[02:29:49] Caller 9 (Mike):  
 But I think that's an awesome answer.
 
 [02:29:51] Bruce Friedrich:  
@@ -2507,7 +2507,7 @@ Not just as deliciously, no way.
 [02:30:09] Bruce Friedrich:  
 Yeah, absolutely.
 
-[02:30:10] Caller 8 (Mike):  
+[02:30:10] Caller 9 (Mike):  
 I think so! You've got to try some vegan foods, Art.
 
 [02:30:13] Art Bell:  
@@ -2531,31 +2531,31 @@ Good morning, everybody. Bruce Friedrich from PETA is here. That's People for th
 [02:33:33] Art Bell:  
 Here we go again with Bruce Friedrich of PETA, and we're going to go to the phones in this segment, this last half hour, and so here you are, first time caller line. You're on the air with Bruce Friedrich. Hi.
 
-[02:33:53] Caller 9 (Larry):  
+[02:33:53] Caller 10 (Larry):  
 Hello.
 
 [02:33:54] Art Bell:  
 Hello. Where are you?
 
-[02:33:56] Caller 9 (Larry):  
+[02:33:56] Caller 10 (Larry):  
 Northern California.
 
 [02:33:58] Art Bell:  
 Okay.
 
-[02:33:58] Caller 9 (Larry):  
+[02:33:58] Caller 10 (Larry):  
 My name's Larry.
 
 [02:34:00] Art Bell:  
 Hi, Larry.
 
-[02:34:01] Caller 9 (Larry):  
+[02:34:01] Caller 10 (Larry):  
 What your guest has been saying, and I've been listening to him for some time here now this evening.
 
 [02:34:06] Art Bell:  
 Right.
 
-[02:34:06] Caller 9 (Larry):  
+[02:34:06] Caller 10 (Larry):  
 And I know for a fact, I can from listening to him that he knows that what he's laying out is a lot of it is a bunch of bull. He's not giving you the truth. That low calorie, all vegetable diet that is clearing up the cholesterol out of the bloodstreams. It's not clearing it up because of being an all vegetable diet. It's clearing it up because of it being a low fat diet, low in saturated fats. Now, if they fry that food up in a bunch of hydrogenated vegetable oil, their cholesterol is going to shoot up as high as a person living on pork.
 
 [02:34:40] Art Bell:  
@@ -2603,19 +2603,19 @@ It's not that people were lying when they were asked if you had any meat in the 
 [02:37:13] Art Bell:  
 Caller, caller. We have a caller. Caller.
 
-[02:37:15] Caller 9 (Larry):  
+[02:37:15] Caller 10 (Larry):  
 Yeah. Well, see, he just did it again, and I got a whole bunch of points because I raise cattle and I raise chickens.
 
 [02:37:21] Art Bell:  
 Ah.
 
-[02:37:22] Caller 9 (Larry):  
+[02:37:22] Caller 10 (Larry):  
 Yeah. And-
 
 [02:37:23] Art Bell:  
 So?
 
-[02:37:24] Caller 9 (Larry):  
+[02:37:24] Caller 10 (Larry):  
 Well, he did it again. He just said the leanest meat you can get is 30% fat, and that's a pile of bull. It's almost impossible to find meat that's anywhere near 30% fat anymore. The lean meat is 20% fat maximum, and the extra lean meat is 10%.
 
 [02:37:40] Art Bell:  
@@ -2627,49 +2627,49 @@ Well, and you see 2% milk. You see milk labeled 2%, and if you read the calorica
 [02:37:58] Art Bell:  
 Yeah, but we're talking about-
 
-[02:37:58] Caller 9 (Larry):  
+[02:37:58] Caller 10 (Larry):  
 Dairy fat- Dairy fat doesn't hurt you one bit because dairy fat is a monounsaturated fat that is incapable of solidifying in the bloodstream at body temperature, so it never does pack up and clog arteries or anything.
 
 [02:38:15] Bruce Friedrich:  
 You're not going to find.
 
-[02:38:15] Caller 9 (Larry):  
+[02:38:15] Caller 10 (Larry):  
 I drink a gallon a day of raw milk, and I have a cholesterol level of 82.
 
 [02:38:20] Bruce Friedrich:  
 I'm not sure a cholesterol level of 82 is physically possible. Maybe you're talking about either your LDL or your HDL.
 
-[02:38:27] Caller 9 (Larry):  
+[02:38:27] Caller 10 (Larry):  
 No.
 
 [02:38:28] Bruce Friedrich:  
 But-
 
-[02:38:28] Caller 9 (Larry):  
+[02:38:28] Caller 10 (Larry):  
 No, I am talking overall total number.
 
 [02:38:31] Bruce Friedrich:  
 Well, then you have obviously a zero chance of a heart attack, and not every meat eater is going to die of a heart attack. But the average meat eater's cholesterol level is over 200, and the average vegan's cholesterol level is 123. And I would encourage people to read.
 
-[02:38:45] Caller 9 (Larry):  
+[02:38:45] Caller 10 (Larry):  
 They like to eat a lot of fatty meat.
 
 [02:38:47] Bruce Friedrich:  
 Larry, I would encourage people to check the labels because the reality is, calorie for calorie, the leanest cuts of meat are still 30% fat, and they might be 10% fat by weight. But what people need to do is monitor their caloric intake. How many calories are they taking in, and they need to reduce that. And even the leanest cuts or the fattest cut,
 
-[02:39:06] Caller 9 (Larry):  
+[02:39:06] Caller 10 (Larry):  
 And 10% fat by weight, fat has a calorie content of nine calories per gram of fat, whereas protein and carbohydrate are four calories per gram. And so if you got 10% of your weight is in fat, then the most you can have is 21% of your calories coming from fat.
 
 [02:39:27] Bruce Friedrich:  
 I would encourage
 
-[02:39:28] Caller 9 (Larry):  
+[02:39:28] Caller 10 (Larry):  
 If you're going to lay out these numbers, you ought to do the math first.
 
 [02:39:31] Bruce Friedrich:  
 I would encourage people. Well, you're the one who's talking about the leanest cuts of meat being 10% fat, which I think is not possible.
 
-[02:39:37] Caller 9 (Larry):  
+[02:39:37] Caller 10 (Larry):  
 I didn't say the leanest cut. I said that the extra lean is 10% fat, and you can get meat that has all the fat trimmed off of it and has virtually no marbling in the meat whatsoever, which is what has become very popular today because of the Limousin cattle that they're raising out there that don't put on a lot of fat the way the Herefords do and the Angus do. Now, as far as
 
 [02:40:03] Art Bell:  
@@ -2681,43 +2681,43 @@ I would encourage people to read labels and read the medical literature. The onl
 [02:41:03] Art Bell:  
 All right, all right.
 
-[02:41:04] Caller 9 (Larry):  
+[02:41:04] Caller 10 (Larry):  
 If you want some good high fiber food, go to McDonald's. McDonald's happens to be the very biggest customer of Weyerhaeuser because they buy sawdust from Weyerhaeuser, they put sawdust into their meat. They put sawdust into their bone or their buns and everything. Their milkshakes are made out of sawdust instead of ice cream.
 
 [02:41:27] Bruce Friedrich:  
 Are you serious?
 
-[02:41:28] Caller 9 (Larry):  
+[02:41:28] Caller 10 (Larry):  
 It may sound bad, but really, all it is is fiber, and that fiber cleans out the bloodstream.
 
 [02:41:34] Art Bell:  
 Love that little extra taste.
 
-[02:41:35] Caller 9 (Larry):  
+[02:41:35] Caller 10 (Larry):  
 Cleans out your digestive system. It's good for you.
 
 [02:41:38] Bruce Friedrich:  
 Hey, Larry, are you serious? Are you really? Do you really believe that McDonald's puts sawdust in their food?
 
-[02:41:42] Caller 9 (Larry):  
+[02:41:42] Caller 10 (Larry):  
 I happen to know they do.
 
 [02:41:45] Art Bell:  
 You know, whether they do or not, I want to ask you what you-
 
-[02:41:46] Caller 9 (Larry):  
+[02:41:46] Caller 10 (Larry):  
 I have a relative that works at Weyerhaeuser, and-
 
 [02:41:49] Art Bell:  
 Hold on, sir, hold on. You raise cattle, right?
 
-[02:41:51] Caller 9 (Larry):  
+[02:41:51] Caller 10 (Larry):  
 Yes.
 
 [02:41:52] Art Bell:  
 Are you cruel to them?
 
-[02:41:54] Caller 9 (Larry):  
+[02:41:54] Caller 10 (Larry):  
 No. In fact, I'm much nicer to them than they are. I raise polled cattle. The reason and they're naturally polled. It's a genetic thing. It's in the breeding. The reason I like polled cattle is because the cattle kill each other with their horns. Just because they get a wild hair up their butt, they get angry and they kill each other, goring each other to death. And if you've ever had to charge out there and wrestle a 1,400-pound cow down to the ground because she is killing her offspring, you know, just because she decided that right at that moment she didn't want to let it drink out of the pond.
 
 [02:42:32] Art Bell:  
@@ -2741,19 +2741,19 @@ Well, my experience of cows growing up in Oklahoma is that they're extremely doc
 [02:43:20] Art Bell:  
 Wildcard line, you're on the air with Bruce Friedrich. Hi.
 
-[02:43:24] Caller 10:  
+[02:43:24] Caller 11:  
 Yes, sir.
 
 [02:43:25] Art Bell:  
 You're on the air. Yes, you'll have to yell at us though. You're not loud. Where are you, sir?
 
-[02:43:28] Caller 10:  
+[02:43:28] Caller 11:  
 I'm in Sacramento, California, talking from 650 KSTE.
 
 [02:43:34] Art Bell:  
 Right.
 
-[02:43:35] Caller 10:  
+[02:43:35] Caller 11:  
 Let's just say, for discussion's sake, that PETA laws were on the books. What would be the punishment for your first, second, and third offense for eating meat?
 
 [02:43:49] Art Bell:  
@@ -2831,49 +2831,49 @@ Animals are not a means to an end any more than other human beings are a means t
 [02:47:21] Art Bell:  
 East of the Rockies, you're on the air with Bruce Friedrich. Hello. Hello. East of the Rockies, going once.
 
-[02:47:28] Caller 11 (David):  
+[02:47:28] Caller 12 (David):  
 Hello.
 
 [02:47:28] Art Bell:  
 Yes, you're on the air.
 
-[02:47:30] Caller 11 (David):  
+[02:47:30] Caller 12 (David):  
 Yes, hi, Art. This is David from Philadelphia.
 
 [02:47:33] Art Bell:  
 Hi, David.
 
-[02:47:34] Caller 11 (David):  
+[02:47:34] Caller 12 (David):  
 Hi. I have a couple of points to bring up. I actually am someone who has been a vegetarian for many years, and actually engaged in a vegan diet for several years.
 
 [02:47:46] Art Bell:  
 Yes. And you grew puny and weak, right?
 
-[02:47:54] Caller 11 (David):  
+[02:47:54] Caller 12 (David):  
 Not really, but I was fairly meticulous about it. So in terms of nutrition, and making sure I got my requirements. But what I will say is that there's an interesting body of research that has to do with the blood typing of the human being.
 
 [02:48:09] Art Bell:  
 Oh.
 
-[02:48:10] Caller 11 (David):  
+[02:48:10] Caller 12 (David):  
 And excuse me, I'm getting nervous there for a second. And what that body of research says, and that's by Dr. Peter D'Adamo, and that that body research says that as they looked at blood types, they found out that type O's were generally predisposed to meat eating.
 
 [02:48:32] Art Bell:  
 I'm a type O, by the way.
 
-[02:48:33] Caller 11 (David):  
+[02:48:33] Caller 12 (David):  
 Right, and myself as well. And type A's were really their best diet was a vegetarian diet.
 
 [02:48:41] Art Bell:  
 See, the O's are saying, oh, but that's good. That meat is good, A's well. I'll leave that to your imagination.
 
-[02:48:48] Caller 11 (David):  
+[02:48:48] Caller 12 (David):  
 And because they were those people come from primarily an agricultural culture, and type B's are nomadic, so they really have more of a fruit and nut and some meat type of diet. So that is kind of an interesting thing. I think this is an incredible subject. That's just we need to keep exploring it. But I have started to incorporate some meat in my diet. But what I do do is to use antibiotic- and hormone-free, free-range, organic meat. And the humaneness issue is a big issue to me. And I think that.
 
 [02:49:29] Art Bell:  
 Oh, me too.
 
-[02:49:29] Caller 11 (David):  
+[02:49:29] Caller 12 (David):  
 In that regard, I agree with you know Bruce completely, but I think that there's some other aspects that as we go through this continued understanding of what this all means, that we need to try to encourage the meat growers to use. I think it's appalling. Obviously, we all feel that way, but we need to encourage the humanity aspect and the organic and the antibiotic and steroid free.
 
 [02:50:01] Art Bell:  
