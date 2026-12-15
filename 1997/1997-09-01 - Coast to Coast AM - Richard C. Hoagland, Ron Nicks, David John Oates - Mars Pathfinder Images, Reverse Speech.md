@@ -269,16 +269,16 @@ All right. Well, I appreciate your point of view, but I don't agree with you. I 
 Hey, good morning or good afternoon, whatever it is. I'm in New York State.
 
 [00:40:26] Art Bell:  
-Well, it can't possibly be afternoon
+Well, it can't possibly be afternoon in New York State.
 
 [00:40:31] Caller 6:  
-Am also a builder of a Heathkit AR-3.
+I am also a builder of a Heathkit AR-3.
 
 [00:40:34] Art Bell:  
-Ah! And then
+Ah!
 
 [00:40:35] Caller 6:  
-I went on to work for Lafayette Radio as a technician.
+And then I went on to work for Lafayette Radio as a technician.
 
 [00:40:38] Art Bell:  
 We were an exclusive club AR-3 builder.
@@ -1463,16 +1463,16 @@ All right. Good.
 Do I stay on the line?
 
 [02:02:24] Art Bell:  
-Well, it's actually easier if
+Well, it's actually easier if I don't hold you on.
 
 [02:02:27] Ron Nicks:  
-Oh, that's fine. Call back if I don't hold you on.
+Oh, that's fine.
 
 [02:02:29] Art Bell:  
-All right. Fine. So I'll drop you off the line. Thank you, Ron. And
+All right. Fine. So I'll drop you off the line. Thank you, Ron. And Richard,
 
 [02:02:34] Richard C. Hoagland:  
-Art, go check the website and check that I've done it properly.
+Go check the website and check that I've done it properly.
 
 [02:02:38] Art Bell:  
 I have. I took a look as we were talking, and I marvelled. I did marvel that black and white photograph does seem to show something that is not geologically a simple mind. You know, our mind, as Michio Kaku said, Professor, putting together something out of chaos. It doesn't seem that at all. It does look rather manufactured to me. It doesn't look like it came down with the rover. I suppose somebody might suggest that it's some sort of remnant from the rover itself because it is so close. It's not. It's not that. It's what other people would look casually at and say it's a rock. But it really, yeah, it to me it doesn't look like a rock. It looks like it's something else, perhaps very old, very ancient, very pitted, but very manufactured as well. So.
