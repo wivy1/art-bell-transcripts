@@ -293,10 +293,10 @@ Okay, you're in somewhere in Arizona, right, Vance?
 I am in Phoenix, Arizona.
 
 [00:15:53] Art Bell:  
-Yes. Okay. Down here in
+Yes. Okay.
 
 [00:15:55] Vance Davis:  
-104 degrees.
+Down here in 104 degrees.
 
 [00:15:57] Art Bell:  
 104 degrees, Vance. When were you NSA?
