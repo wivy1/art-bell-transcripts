@@ -1405,8 +1405,11 @@ Really? All right. Let's see. Oh. Wow! It really does sound like that. But God, 
 [01:53:35] Brendan Cook:  
 It almost it could be a residual voice. I mean, there's no real interaction other than us leaving at the time.
 
-[01:53:45] Art Bell:  
-Or could have been a line that she used. Yeah. How about this one? Just let me throw another one in on the pile here. Suppose it's true that a prostitution is some kind of sin. I'm just throwing this in, right? That it's some kind of serious sin that we don't know about, more serious than we thought that is. So then maybe she, the ghost, is eternally a prostitute. Now I would think that would be pretty much a hell. Listen to it one more time. Just thought I'd throw that in. You guys think about that kind of thing at all?
+[01:53:45] Barbara McBeath:  
+Or it could have been a line that she used.
+
+[01:53:48] Art Bell:  
+Yeah. How about this one? Just let me throw another one in on the pile here. Suppose it's true that a prostitution is some kind of sin. I'm just throwing this in, right? That it's some kind of serious sin that we don't know about, more serious than we thought that is. So then maybe she, the ghost, is eternally a prostitute. Now I would think that would be pretty much a hell. Listen to it one more time. Just thought I'd throw that in. You guys think about that kind of thing at all?
 
 [01:54:38] Brendan Cook:  
 Oh yeah.
