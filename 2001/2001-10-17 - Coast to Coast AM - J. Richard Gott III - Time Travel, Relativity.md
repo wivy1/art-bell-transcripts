@@ -1157,10 +1157,10 @@ Can't change the past. That's the conservative view. The other view is that ther
 Now here we go. Well, now you're going down the Professor Kaku path.
 
 [01:24:16] J. Richard Gott III:  
-Yes, that's right.
+Yes, that's right. He was quite right about that.
 
 [01:24:17] Art Bell:  
-He was quite right about that. All you would do is virtually create a new universe, a universe in which things unwound in a totally different way because of what you did.
+All you would do is virtually create a new universe, a universe in which things unwound in a totally different way because of what you did.
 
 [01:24:29] J. Richard Gott III:  
 Right.
@@ -1268,10 +1268,10 @@ Finds his name.
 He sees that he has signed in. His own signature is there in the 1912 book, and the room number and the time is 9:18 a.m. And so when he goes back in the past, he's endeavors to get there at exactly 9:18 a.m. So that he'll sign that book and it'll be self-consistent.
 
 [01:30:30] Art Bell:  
-Yeah, he's up in front of the registry and looks at time. Says, "Oh my God, this is wrong." And there's a little delay, and then he gets to put 9:18 in. And it's
+Yeah, he's up in front of the registry and looks at time. Says, "Oh my God, this is wrong." And there's a little delay, and then he gets to put 9:18 in.
 
 [01:30:37] J. Richard Gott III:  
-Perfect.
+And it's perfect.
 
 [01:30:38] Art Bell:  
 Yeah, it's absolutely perfect.
