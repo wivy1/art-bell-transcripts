@@ -289,7 +289,7 @@ The thing that bothered me about this, Art, was, if this was my mother, it wasn'
 Obviously.
 
 [00:26:55] Caller 2 (Greg):  
-Her appearance was not as foreboding as this particular situation, and I started. That's when I started thinking, "My God, is is there a portal or something else that followed?"
+Her appearance was not as foreboding as this particular situation, and I started. That's when I started thinking, "My God, is there a portal or something else that followed?"
 
 [00:27:10] Art Bell:  
 That's exactly where I was about to go. We've got to wrap this up, but that's exactly where I was going. Is there a close line to this, or is that essentially? Did you get out of there, or what?

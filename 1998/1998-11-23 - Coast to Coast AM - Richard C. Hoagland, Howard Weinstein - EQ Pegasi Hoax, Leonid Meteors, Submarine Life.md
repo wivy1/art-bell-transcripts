@@ -3482,7 +3482,7 @@ Right.
 What do you think?
 
 [03:06:05] Howard Weinstein:  
-Well, if you've got an experienced crew and a wardroom and they're willing to do something like this, there's always that slight possibility. The secret is is you've got to have a crew who can take the boat out to sea, and operate her, and launch weapons, and willing to do that. And God only knows that it's possible, but God willing, it'll never happen.
+Well, if you've got an experienced crew and a wardroom and they're willing to do something like this, there's always that slight possibility. The secret is you've got to have a crew who can take the boat out to sea, and operate her, and launch weapons, and willing to do that. And God only knows that it's possible, but God willing, it'll never happen.
 
 [03:06:31] Art Bell:  
 Very good. Wildcard line, you're on the air with Howard Weinstein. Hi.
