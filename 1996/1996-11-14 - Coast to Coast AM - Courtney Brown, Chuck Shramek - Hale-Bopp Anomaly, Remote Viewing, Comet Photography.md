@@ -1771,49 +1771,19 @@ And I had pretty much deciphered their their meaning.
 Yes,
 
 [03:01:41] Caller 3:  
-And what I found was a connection between the scientific and the spiritual.
-
-[03:01:47] Courtney Brown:  
-The
-
-[03:01:48] Caller 3:  
-Lines connect exactly.
+And what I found was a connection between the scientific and the spiritual. The lines connect exactly.
 
 [03:01:50] Courtney Brown:  
 Yeah,
 
 [03:01:51] Caller 3:  
-And this object was here thirteen thousand years ago.
-
-[03:01:54] Courtney Brown:  
-And
-
-[03:01:56] Caller 3:  
-Through the crop circles, it explains the event that happened to Mars,
-
-[03:02:00] Courtney Brown:  
-The
-
-[03:02:01] Caller 3:  
-Event that happened to Venus,
-
-[03:02:03] Courtney Brown:  
-And
-
-[03:02:03] Caller 3:  
-A small planet that orbited near Venus between Venus and Mercury.
+And this object was here thirteen thousand years ago. And through the crop circles, it explains the event that happened to Mars, the event that happened to Venus, and a small planet that orbited near Venus between Venus and Mercury.
 
 [03:02:08] Courtney Brown:  
 Actually, I'd like to comment that this is a very great question. Just recently, we put up a whole study, up on our website at `www.farsight.org`. We put up a whole study on the crop circles. Oh, this yeah. There's five. I believe there's five remote viewing sessions done by professionals, not trainees, but professionals, on the crop circles, and all of this same type of information came out under completely controlled laboratory blind conditions.
 
 [03:02:38] Caller 3:  
-Well, I was able to connect it with spiritual teachings here.
-
-[03:02:44] Courtney Brown:  
-The
-
-[03:02:45] Caller 3:  
-Have been around for thousands of years. And also, you mentioned the this these people in like Southern America.
+Well, I was able to connect it with spiritual teachings here that have been around for thousands of years. And also, you mentioned the this these people in like Southern America.
 
 [03:02:56] Courtney Brown:  
 Yes.
@@ -1840,10 +1810,7 @@ Where are they? It's going to be very interesting.
 Do you know where they are?
 
 [03:03:26] Caller 3:  
-I might have it on a videotape,
-
-[03:03:28] Courtney Brown:  
-I think.
+I might have it on a videotape, I think.
 
 [03:03:29] Art Bell:  
 This tribe, all right. West of the Rockies, you're on the air with Dr. Courtney Brown. Hi.
