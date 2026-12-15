@@ -2514,6 +2514,3 @@ Well, good night and God bless America.
 
 [02:54:12] Art Bell:  
 That was nice. God bless America. Certainly can use his help. Well, listen, another great night of talk radio. Tomorrow we'll learn more about Windows 95. As for me, I've got this CD. What should I do with it? See you tomorrow. Good night.
-
-[02:54:45] Unknown Speaker 8:  
-USGS.
