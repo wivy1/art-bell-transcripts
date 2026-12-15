@@ -169,7 +169,7 @@ All right, hold it, hold it right there. We're already at the bottom. Okay, so s
 All right, I'm going to try and fit in a few questions for Chris Carter. If you have any, we'll try and get them in. Time is short, but I'll do what I can. Chris, once again, you were about to tell a story about Lance when all this was beginning and the proposition was put to him.
 
 [00:19:08] Chris Carter:  
-Lance, you know, he's been an actor for some time, and he we came he came to Millennium, and I asked him if he would not use his hands at all. That that Frank Black was on a salesman. He was a man of tremendous conviction, and that if he used his hands, it looked a little like he was trying to persuade people. It was one of the hardest things ever for Lance.
+Lance, you know, he's been an actor for some time, and he we came he came to Millennium, and I asked him if he would not use his hands at all. That I thought Frank Black was not a salesman. He was a man of tremendous conviction, and that if he used his hands, it looked a little like he was trying to persuade people. It was one of the hardest things ever for Lance.
 
 [00:19:33] Art Bell:  
 That's so interesting because when Lance and I were sitting across from each other, he said, " Don't use your hands." Oh, it must have been passed down. I'm curious. I'm sure you know, with the run that Millennium had, all the demographics involved. But there's something about Lance Henriksen and women.
