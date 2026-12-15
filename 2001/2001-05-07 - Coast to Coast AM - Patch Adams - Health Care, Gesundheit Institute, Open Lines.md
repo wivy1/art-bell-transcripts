@@ -1112,7 +1112,7 @@ I'm a first-time caller. I've been listening to your show for about a month now,
 Thank you.
 
 [01:21:35] Caller 2:  
-I wanted to call your attention to a website that tracks psychiatric crimes. It's called `PsychCrime.org`.
+I wanted to call your attention to a website that tracks psychiatric crimes. It's called `psychcrime.org`.
 
 [01:21:44] Art Bell:  
 Oh. Okay, I usually don't allow these on, but that's fine.
@@ -1757,7 +1757,7 @@ Well, it's a pretty obvious thing. I've only been saying it for the last million
 Right. And then I
 
 [02:14:53] Art Bell:  
-`Artbell.com`. I mean, come on.
+`artbell.com`. I mean, come on.
 
 [02:14:55] Caller 12 (The Shadow):  
 Right. I remembered mindspring.
@@ -2489,7 +2489,7 @@ Well, how come you have high tech stuff like a cell phone, but you don't have a 
 Well, I'm in the process of getting one. I'll have one soon. In fact, I'm working on one right now.
 
 [02:47:15] Art Bell:  
-Well, you'll be lucky to get it soon enough to see our whirlpool. But I suggest you take a look. It's `artbell.com`. That's the best way to say it. `Artbell.com`. Take a look at that thing. I'd like to talk to some of you who have actually seen the whirlpool. Then we could talk intelligently about it because I think it's impossible myself.
+Well, you'll be lucky to get it soon enough to see our whirlpool. But I suggest you take a look. It's `artbell.com`. That's the best way to say it. `artbell.com`. Take a look at that thing. I'd like to talk to some of you who have actually seen the whirlpool. Then we could talk intelligently about it because I think it's impossible myself.
 
 [02:49:00] Ross Mitchell:  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two. The wildcard line is open at one seven seven five seven two seven twelve ninety five. And to call Art on the toll free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.

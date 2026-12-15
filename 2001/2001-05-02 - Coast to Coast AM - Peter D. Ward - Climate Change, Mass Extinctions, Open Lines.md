@@ -2057,7 +2057,7 @@ We shall, and I'm going to be thinking about that that book.
 In you know where to get hold of it.
 
 [02:53:08] Art Bell:  
-Yeah, I do. In the meantime, your book is available on `Amazon.com`. How about bookstores?
+Yeah, I do. In the meantime, your book is available on `amazon.com`. How about bookstores?
 
 [02:53:14] Peter D. Ward:  
 Yes, it's in bookstores too. Again, science. The science sections in bookstores are pretty minimal, but most bookstores will have it.
@@ -2069,4 +2069,4 @@ Indeed. All right, Professor. Thank you, my friend, and good night.
 Good. Thank you.
 
 [02:53:25] Art Bell:  
-Until next time. His book is Rivers in Time, and you can get it. You can go get it at `Amazon.com`. After hearing the professor tonight, I cannot imagine that you would not want to read this book and others. And of course, when you go to Amazon, it will list the others that he has written. But Rivers in Time. Now that's a book title. Anyway, this river has got to float away right now. We'll do this again tomorrow night. And by the way, tomorrow night, we're going to all take a trip to hell and back. I'm Art Bell.
+Until next time. His book is Rivers in Time, and you can get it. You can go get it at `amazon.com`. After hearing the professor tonight, I cannot imagine that you would not want to read this book and others. And of course, when you go to Amazon, it will list the others that he has written. But Rivers in Time. Now that's a book title. Anyway, this river has got to float away right now. We'll do this again tomorrow night. And by the way, tomorrow night, we're going to all take a trip to hell and back. I'm Art Bell.
