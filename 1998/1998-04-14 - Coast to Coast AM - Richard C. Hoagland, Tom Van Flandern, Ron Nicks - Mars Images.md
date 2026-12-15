@@ -1148,7 +1148,7 @@ This is Dwayne from Duluth, Minnesota.
 Yes, sir.
 
 [02:14:53] Caller 2 (Dwayne):  
-And I just want to ask, Richard, how big is that International Space
+And I just want to ask, Richard, how big is that International Space Station?
 
 [02:15:00] Richard C. Hoagland:  
 Well, Bill Clinton was saying it's the size of a football field, and that includes, of course, the solar panels. But remember, once you've got the modular, you know, design down, it's built to be expanded. If you don't think that if Bill Clinton were to stand in the well of the House of Representatives to a joint session of Congress and put these pictures up on a screen behind him and say, "Boys and girls, we got to go to Mars and find out who they were," you don't think he would have the money to expand the space station with a few more modular elements, put some nuclear rocket engines on it, and send it to Mars? I bet he would.
@@ -1187,7 +1187,25 @@ And Richard, it's really nice to hear your voice.
 Well, thank you.
 
 [02:17:17] Caller 3:  
-I have a couple of quick comments. In other words, it's an answer to you, Mister Bell, and a question to Richard. Sure, hey, sure. The answer to your surprise, Clinton going to NASA? I think he's listening to the Art Bell show. Maybe. And the other answer to your Mister Bell is the first man when he went to the Mars when they put on Mars. How would he feel like? No new taxes, no bills, and no return ticket. Yeah, well, that's true. Anyway, I do have a question to Richard, if I may, Richard. Sure. By the way, we're on TV. That's a comment. That's not the question, but that's a comment that just came to me. And I talked to Art. I think where it was last night or before last night. It's surprisingly you don't hear nothing on TV. Which is, I mean, this is, folks. I'm thrilled. I'm excited. This is true. This is the biggest event in the history of humankind.
+I have a couple of quick comments. In other words, it's an answer to you, Mister Bell, and a question to Richard.
+
+[02:17:25] Art Bell:  
+Sure.
+
+[02:17:26] Caller 3:  
+The answer to your surprise, Clinton going to NASA? I think he's listening to the Art Bell show.
+
+[02:17:35] Art Bell:  
+Maybe.
+
+[02:17:36] Caller 3:  
+And the other answer to your Mister Bell is the first man when he went to the Mars when they put on Mars. How would he feel like? No new taxes, no bills, and no return ticket. Yeah, well, that's true. Anyway, I do have a question to Richard, if I may, Richard.
+
+[02:17:55] Richard C. Hoagland:  
+Sure.
+
+[02:17:57] Caller 3:  
+By the way, we're not hearing anything on TV. That's a comment. That's not the question, but that's a comment that just came to me. And I talked to Art. I think where it was last night or before last night. It's surprisingly you don't hear nothing on TV. Which is, I mean, this is, folks. I'm thrilled. I'm excited. If this is true, this is the biggest event in the history of humankind.
 
 [02:18:21] Richard C. Hoagland:  
 I was thinking earlier tonight, and I don't want you to get embarrassed, Art. But I must say this. All right. If this was happening and we didn't have the Art Bell show, we would be up a creek without a paddle. And stepping back one step further, if we didn't have the Art Bell show, I strongly and firmly believe we would not be having this conversation tonight because we would not be having these pictures tonight.
