@@ -1903,7 +1903,13 @@ Yes.
 And I think that your current guest is confusing prayer with collective consciousness.
 
 [02:49:59] Art Bell:  
-Do you? Do you think it really is a confusion that they are different? Absolutely. Do you, Bill?
+Do you? Do you think it really is a confusion that they are different?
+
+[02:50:03] Caller 19:  
+Absolutely.
+
+[02:50:04] Art Bell:  
+Do you, Bill?
 
 [02:50:06] Bill Sweet:  
 Oh, I well, I think one can. I I think that a person we're trying to establish in our research that one person praying for one object one experiment. You can show an interrelationship. They're going on interaction. We believe that that prayerful interaction can be shown. It and it as you cut right away. You say, well, where does this field go? Does it go out and affect other things? Well, it can't be isolated enough that it's not going out and affecting everything else. I think everything does affect everything else. Everything is an input, but I think too that prayer can be individualistic, and I think that's what the caller is talking about.
