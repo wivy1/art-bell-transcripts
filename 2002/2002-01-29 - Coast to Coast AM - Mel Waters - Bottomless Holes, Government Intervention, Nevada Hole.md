@@ -860,7 +860,7 @@ You start warning people, and that gets people enticed.
 But how about protecting people? I mean,
 
 [00:52:00] Mel Waters:  
-Oh well, again, that you could just the corrugated metal on top was for. It was secured on there pretty good, so you can you know you couldn't open this up without basically busting the mechanism open.
+Oh well, again, that's what the corrugated metal on top was for. It was secured on there pretty good, so you can you know you couldn't open this up without basically busting the mechanism open.
 
 [00:52:12] Art Bell:  
 So you began lowering fishing line into the hole from this centerpiece, right?
@@ -989,7 +989,7 @@ At least it was happy.
 It was there on the same places where he had gone to?
 
 [00:57:20] Art Bell:  
-Now you believe so strongly in the powers of this all I know that as one condition, well, I'm getting ahead of myself. The government came and took your hole. It's well documented.
+Now you believe so strongly in the powers of this hole. I know that as one condition, well, I'm getting ahead of myself. The government came and took your hole. It's well documented.
 
 [00:57:32] Mel Waters:  
 There was quite a period of time there where after the program, all hell had broken loose, and I was going back to the hole. I actually wasn't living when I had talked to you originally. I was not living on the property. We had just had a really major snowstorm, like two feet of snow in 24 hours, and most of my trailer buildings and stuff were all caved in on the property. So it was a real mess out there. Anyway, I'd taken an apartment in town, and so you know it was the next day or whatever. I go back there, and I'm driving up to my property, and even before I get anywhere near the property, I'm met by basically uniformed people who are telling me that there was a plane crash on my property that they have to investigate and clear the accident, and that I'm you know not to you know they will let me know when I can come back.
