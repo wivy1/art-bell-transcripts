@@ -230,7 +230,13 @@ I said, look, there's a whole collection of this stuff someone has. I can identi
 Oh, you said you'll help arrest him.
 
 [00:17:09] Dannion Brinkley:  
-Sure. Whoever this dastardly person is. Yeah, it's probably been dead for what it is.
+Sure.
+
+[00:17:09] Art Bell:  
+Whoever this dastardly person is.
+
+[00:17:11] Dannion Brinkley:  
+Yeah, it's probably been dead 400 years.
 
 [00:17:14] Art Bell:  
 Zahi, who is a brilliant man, looked at all these and said, " What?"
