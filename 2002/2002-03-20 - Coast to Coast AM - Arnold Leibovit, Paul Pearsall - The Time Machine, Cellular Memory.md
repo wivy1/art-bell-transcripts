@@ -850,7 +850,11 @@ Here we are now. That's maybe almost 14 years ago. I feel you'll get a laugh out
 [01:10:23] Art Bell:  
 Of course, it'll come back.
 
-Oh, I just don't know. So I get a call, and the doctor says, " You got to come in and talk to me. I've got bad news." and I thought, oh jeez, I made it. So I go in there, and we sit down, similar to your story, I guess. And he looks at me. He says, " Dr. Pearsall, here's the news: your cholesterol is 210." Oh, God!
+[01:10:25] Paul Pearsall:  
+Oh, I just don't know. So I get a call, and the doctor says, " You got to come in and talk to me. I've got bad news." and I thought, oh jeez, I made it. So I go in there, and we sit down, similar to your story, I guess. And he looks at me. He says, " Dr. Pearsall, here's the news: your cholesterol is 210."
+
+[01:10:41] Art Bell:  
+Oh, God!
 
 [01:10:43] Paul Pearsall:  
 And I said, you know what? This calls for a celebration. I'm going out to get a Big Mac. And pertinent to that story, I remember, and I've been dead three times. I don't know how many of your guests come on here and tell you stories they learned from my death, but I've been brought back.
@@ -982,7 +986,13 @@ Oh,
 By other doctors, or they get sent to the psychiatrist because they're crazy. And before we tell these stories, I just want to make sure we're clear on this. We are scientists looking at this. I want to know why this happens. Is it due to some degree to all these terribly strong immunosuppressive drugs that these people are on for life? Is it due to because of the transplant process, to the trauma, there are many other explanations. But to be a good scientist, you must not think either or, but perhaps and.
 
 [01:17:24] Art Bell:  
-So, if you have a heart transplant, you're going to be on. You're going to be on immunosuppressive drugs your entire life for the rest of your life.
+So, if you have a heart transplant, you're going to be on.
+
+[01:17:27] Paul Pearsall:  
+You're going to be on immunosuppressive drugs your entire life.
+
+[01:17:30] Art Bell:  
+For the rest of your life.
 
 [01:17:31] Paul Pearsall:  
 And some of those are very, very strong.
@@ -2179,12 +2189,16 @@ Since I'm doing a lot of the research, there's not been enough of that kind. But
 You bet,
 
 [02:40:58] Paul Pearsall:  
-And a lot of cells. Yes, the the effect does seem to be more profound, more profound. But you're going to have cynics now say, well, that's because the surgery surgery was more radical. They were sicker people. You know, there's arguments for it, but the answer is absolutely unequivocally yes. I had a patient the other day, who had a new liver, just to show you. We're talking about the heart, and this was the most calm, gentle woman prior to her surgery. She had to leave the room when her husband watched football; it was too violent. She got the liver of a boxer. Now she's a pro wrestling, boxing, violent sports fan.
+And a lot of cells. Yes, the the effect does seem to be more profound, more profound. But you're going to have cynics now say, well, that's because the surgery surgery was more radical. They were sicker people. You know, there's arguments for it, but the answer is absolutely unequivocally yes. I had a patient the other day, who had a new liver, just to show you. We're talking about the heart, and this was the most calm, gentle woman prior to her surgery. She had to leave the room when her husband watched football; it was too violent. She got the liver of a boxer. Now she's a pro wrestling, boxing, violent sports fan. So it shows you it's not just the heart.
 
 [02:41:36] Art Bell:  
-So it shows you it's not just the heart.
+That's amazing. All right, east of the Rockies, you're on the air with Doctor Pearsall. Where are you, please?
 
-That's amazing. All right, east of the Rockies, you're on the air with Doctor Pearsall. Where are you, please? Ohio. Cincinnati. I'm sorry, I didn't get you up there quickly enough. All right, you're on the air. Go ahead.
+[02:41:45] Caller 4:  
+Ohio.
+
+[02:41:46] Art Bell:  
+Cincinnati. I'm sorry, I didn't get you up there quickly enough. All right, you're on the air. Go ahead.
 
 [02:41:49] Caller 4:  
 Okay, I'm glad to talk to you, Art. And for the doctor, you were talking before about how the heart, you know, remembers things and that. And even in the Bible, it states how Jesus even said, " Let not your heart be troubled." You know, and even it says, " God knows what's in your heart."
