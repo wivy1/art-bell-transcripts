@@ -73,10 +73,10 @@ Okay, then I'll use my former AFRTS voice.
 There you go.
 
 [00:27:20] Caller 2 (Greg):  
-Okay. Yes. Well, here's the question: If you could ask the guests coming up, do they plan on going to any historical places, such as maybe Ford's Theatre, or maybe Monticello, or places where former presidents had been, or maybe? All
+Okay. Yes. Well, here's the question: If you could ask the guests coming up, do they plan on going to any historical places, such as maybe Ford's Theatre, or maybe Monticello, or places where former presidents had been, or maybe?
 
 [00:27:35] Art Bell:  
-Right. Well, here's the thing: These two are not moneyed people. They're just representing a very small group of very dedicated people who do this for nothing, for free, they don't write books, they don't solicit donations, they don't do any of that baloney. They just do this. That's another thing that sort of you know sides on on the credibility of what they do. I've looked at this so hard, so I doubt they'll be traveling very much unless you know a pot of gold falls in their lap.
+All right. Well, here's the thing: These two are not moneyed people. They're just representing a very small group of very dedicated people who do this for nothing, for free, they don't write books, they don't solicit donations, they don't do any of that baloney. They just do this. That's another thing that sort of you know sides on on the credibility of what they do. I've looked at this so hard, so I doubt they'll be traveling very much unless you know a pot of gold falls in their lap.
 
 [00:28:05] Caller 2 (Greg):  
 Okay,
@@ -178,13 +178,13 @@ I was in Mississippi once. I remember that. Greenville Air Force Base.
 No, you said you were having these dreams, and it was actually like a second life, and it kept recurring and recurring and recurring.
 
 [00:33:07] Art Bell:  
-Well, I kind of I sort of do remember that actually. Yeah. And I
+Well, I kind of I sort of do remember that actually. Yeah.
 
 [00:33:10] Caller 3 (Alessandra):  
-Was just kind of wondering if that had continued, or if you'd ever done any research on the place or whatever to try to figure out why you were having that kind
+And I was just kind of wondering if that had continued, or if you'd ever done any research on the place or whatever to try to figure out why you were having that kind of experience.
 
 [00:33:18] Art Bell:  
-Of experience. No, it has not continued. Thankfully, I like going to sleep and just having the world blank out. I love that. I don't dreaming is work, with the exception of a few dreams. But but basically, it's work. I mean, like if you're running away from a monster,
+No, it has not continued. Thankfully, I like going to sleep and just having the world blank out. I love that. I don't dreaming is work, with the exception of a few dreams. But but basically, it's work. I mean, like if you're running away from a monster,
 
 [00:33:36] Caller 3 (Alessandra):  
 That's work.
@@ -657,10 +657,10 @@ Yes, thank you.
 I don't think that that is the case, but I I have to say that there is the possibility because we do not know.
 
 [01:02:14] Art Bell:  
-Or it could be the other side is another dimension. And I
+Or it could be the other side is another dimension.
 
 [01:02:19] Brendan Cook:  
-Was just about to to say that. I mean, because technically, that's really what you're looking at. I mean, it is another dimension. It's something else that we don't see, but there's something there.
+And I was just about to to say that. I mean, because technically, that's really what you're looking at. I mean, it is another dimension. It's something else that we don't see, but there's something there.
 
 [01:02:31] Art Bell:  
 All right. This is a very important question. Many times, you get a response to some comment one of you made that appears to be a contemporary, in other words, an immediate response to something you said, indicating that whoever it is and wherever they are, they're able either to hear or understand or see us on this side. Do you both believe that to be true?
