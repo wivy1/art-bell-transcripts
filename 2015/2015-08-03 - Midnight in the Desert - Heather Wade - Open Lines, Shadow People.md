@@ -199,10 +199,10 @@ This song goes out to the Donald. They had the, you know, the first debate with 
 Sorry, I couldn't resist. We're in open lines, and our guest tonight was a no-show or late. At any rate, not there. So sad, but I think we'll make it with open lines. You and I will we'll make it just fine. I'm going to bring on for a second my new producer for a very good reason. Hey, new producer. New producer, are you?
 
 [00:34:18] Heather Wade:  
-Good evening, Art.
+Good evening, Art. What are you up to this evening?
 
 [00:34:19] Art Bell:  
-What are you up to this evening? Well, number one, I wanted to introduce this pleasant voice to everybody as my new producer. That's one thing. And your name is Heather Wade, right?
+Well, number one, I wanted to introduce this pleasant voice to everybody as my new producer. That's one thing. And your name is Heather Wade, right?
 
 [00:34:35] Heather Wade:  
 Yes, it is.
@@ -547,13 +547,13 @@ But a little bit of pressure,
 Yes.
 
 [00:51:07] Caller 5 (Rob):  
-Now, you know, I'm thinking, well, I'm not going to look back, you know, like I'm thinking now, there's no way I'm going to look back, and I figured, okay, if this thing doesn't touch me, I'm not going to look back, and I just let it go, and I fell asleep, you know, but there was definitely pressure at the end of my bed as well.
+Now, you know, I'm thinking, well, I'm not going to look back, you know, like I'm thinking now, there's no way I'm going to look back, and I figured, okay, if this thing doesn't touch me, I'm not going to look back, and I just let it go, and I fell asleep, you know, but there was definitely pressure at the end of my bed as well. Now, I have a reservation.
 
 [00:51:26] Art Bell:  
-How did you fall? Yeah, wait, how did you fall asleep? That'd be the last thing in the world I could do after that.
+How did you fall asleep? Yeah, wait, how did you fall asleep? That'd be the last thing in the world I could do after that.
 
 [00:51:33] Caller 5 (Rob):  
-Well, again, I was tired. It was 2:30 in the morning. You know, I felt a little pressure. I mean, I didn't like I didn't want to look back. Like I didn't, I just was afraid to see what I would
+Well, again, I was tired. It was 2:30 in the morning. You know, I felt a little pressure. I mean, I didn't like I didn't want to look back. Like I didn't, I just was afraid to see what I would find.
 
 [00:51:45] Art Bell:  
 Guess you're on a Bluetooth, right?
