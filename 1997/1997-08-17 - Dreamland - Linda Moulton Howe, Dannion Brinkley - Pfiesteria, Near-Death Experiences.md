@@ -986,4 +986,4 @@ You know I will, Dannion. And listen, stay on the line for a minute, all right?
 Okay.
 
 [02:50:41] Art Bell:  
-All right. That's it for now, folks. If you would like a copy of tonight's program, you can get it by calling one eight hundred nine one seven four two seven eight. That's one eight hundred nine one seven four two seven eight. From an area near Dreamland, this has been Dreamland. Good night.
+All right. That's it for now, folks. If you would like a copy of tonight's program, you can get it by calling 1-800-917-4278. That's 1-800-917-4278. From an area near Dreamland, this has been Dreamland. Good night.
