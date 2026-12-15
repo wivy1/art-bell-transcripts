@@ -1556,19 +1556,37 @@ Yes,
 Asked the President of the United States this afternoon in the Rose Garden the Y2K question
 
 [01:57:29] Art Bell:  
-Is Y2K, actually year 2000 question about the computers. Well, good for Sarah. Took the opportunity.
+It's Y2K, actually.
 
-[01:57:35] Richard C. Hoagland:  
-Yes, good old Sarah. All right. So within six and a half hours, it had gone from the Art Bell show to the President of the United States responding to the world press in very interesting manner, and he said- Well, he said basically, "God, I'm glad you asked this question." And then he carefully, politically danced around all the hard issues that North talked about last night. But basically, the bottom line was, ask us more questions. We're working on things. This is important. Now, let me tell you why this is analogous to what we've been discussing.
+[01:57:30] Richard C. Hoagland:  
+Year 2000 question about the computers.
+
+[01:57:33] Art Bell:  
+Well, good for Sarah.
+
+[01:57:34] Richard C. Hoagland:  
+Took the opportunity. Yes, good old Sarah. All right. So within six and a half hours, it had gone from the Art Bell show to the President of the United States responding to the world press in very interesting manner.
+
+[01:57:46] Art Bell:  
+And he said?
+
+[01:57:47] Richard C. Hoagland:  
+Well, he said basically, "God, I'm glad you asked this question." And then he carefully, politically danced around all the hard issues that North talked about last night. But basically, the bottom line was, ask us more questions. We're working on things. This is important. Now, let me tell you why this is analogous to what we've been discussing.
 
 [01:58:05] Art Bell:  
-And let me give you one more thing to support it. I'm looking at the latest Reuters news tonight. You know what it says? No, I'm sorry. This is from AP on Reuters. It says, while the world struggles to avoid a year 2000 computer crash, a prominent technology consultant warns some Wall Street computers could go berserk once the Dow Jones Industrial Averages crosses ten thousand. Now you know something. Nobody was talking about this stuff before that program last night. That's right. Nobody. And now here it is in the latest Reuters hourly news.
+And let me give you one more thing to support it. I'm looking at the latest Reuters news tonight. You know what it says? No, I'm sorry. This is from AP on Reuters. It says, while the world struggles to avoid a year 2000 computer crash, a prominent technology consultant warns some Wall Street computers could go berserk once the Dow Jones Industrial Averages crosses ten thousand. Now you know something. Nobody was talking about this stuff before that program last night.
+
+[01:58:37] Richard C. Hoagland:  
+That's right. Nobody.
+
+[01:58:38] Art Bell:  
+And now here it is in the latest Reuters hourly news.
 
 [01:58:42] Richard C. Hoagland:  
-Well, I happen to have exquisite information as to how Sarah got onto this question because of your show. I mean, there's no doubt in my mind, unequivocally, without doubt, and I will provide you the documentation. It was your show that prompted Sarah to ask the president that question.
+Well, I happen to have exquisite information as to how Sarah got onto this question because of your show. I mean, there's no doubt in my mind, unequivocally, without doubt, and I will provide you the documentation. It was your show that prompted Sarah to ask the president that question and his response.
 
 [01:58:57] Art Bell:  
-Oh, good. His response. Good.
+Oh, good. Good.
 
 [01:58:57] Richard C. Hoagland:  
 So you can have an effect, or you are having an effect. This is kind of like the Open University of the Air. My own metaphor, my own analogy here is because of national security, because of secrecy, because of computers, because of experts, because of the priesthood. This Y2K problem has been relatively unknown even in the last couple of years. Imagine if we'd been able to freely discuss this problem ten years ago, we would not be facing a problem in the next couple of years because there would have been time to deal with it. Now we have almost no time. Similarly, in terms of the geological and meteorological and environmental factors, including the consciousness part, which we really haven't gotten into, I know. If we can get rid of some of this infernal nonsensical security and secrecy, which has no means to serve except to protect those who are still doing stuff they don't want the rest of us to know about, there is no enemy anymore. Really, come on, that technology, that knowledge, which is fundamentally revolutionary, it tosses oil and coal and nuclear in it in the ash can of history, which means, of course, it threatens a few mega empires, economic and otherwise. That technology can be used to serve all of us and to guide us into a much more fruitful future, where this planet is going to do pretty nasty things to us, not because it doesn't like us, but because it's the nature of the physics of the solar system in which we live.
