@@ -170,7 +170,13 @@ No, I. They should have some technology that can give me an idea of how deep thi
 What we need here is a volunteer. Mel, I'm serious. Somebody who would be willing to be lowered in into this hole.
 
 [00:10:33] Mel:  
-Well, I don't. You know, to be honest, I don't even know if there's any air down that far. I mean, well, I wouldn't know about that either. Or what kind of pressures we're dealing with. I, you know, these are things that you know are totally beyond my grasp in terms of you know knowledge about these things.
+Well, I don't. You know, to be honest, I don't even know if there's any air down that far. I mean,
+
+[00:10:40] Art Bell:  
+Well, I wouldn't know about that either. Or what kind of pressures we're dealing with.
+
+[00:10:43] Mel:  
+I, you know, these are things that you know are totally beyond my grasp in terms of you know knowledge about these things.
 
 [00:10:51] Art Bell:  
 But do you own this property?
@@ -430,17 +436,20 @@ I would be willing to do that.
 [00:18:53] Art Bell:  
 See, there you go, sir. A volunteer.
 
-[00:18:55] Caller 5:  
-We've got a volunteer. I mean, obviously, under certain conditions. Like
+[00:18:55] Mel:  
+We've got a volunteer.
+
+[00:18:56] Caller 5:  
+I mean, obviously, under certain conditions. Like
 
 [00:18:58] Art Bell:  
 What?
 
 [00:18:58] Caller 5:  
-Just a cage, for one. A
+Just a cage, for one.
 
 [00:19:01] Art Bell:  
-Cage?
+A cage?
 
 [00:19:02] Caller 5:  
 Yeah, just in the event that there's some kind of weird subterranean thing eating all of this garbage down there. Obviously, I would want to be in some kind of a cage.
@@ -794,7 +803,7 @@ Twenty pounds. Do you think you have twenty pounds of line on it already?
 Pardon me.
 
 [00:31:28] Caller 9 (Terry):  
-Do you think you have twenty pounds of line in the whole array?
+Do you think you have twenty pounds of line in the hole already?
 
 [00:31:31] Mel:  
 Oh, I'm sure there's more line than that. It would break by then. You know, we're talking how many?
@@ -992,7 +1001,13 @@ Well, that's what they. I think that's right, isn't it?
 Oh yes, of course. By the time it's down four thousand feet in the ground, the temperature would probably be well over a hundred degrees Fahrenheit.
 
 [00:37:56] Art Bell:  
-If the a hundred, well, the monofilament and the lead would certainly survive a hundred degrees just fine. You're probably right. That is interesting. Mel, I say that we got to put a person down there, a volunteer. Not a cat. No, not a cat. No cats. But a person, maybe like a media person, one of these anchors from maybe one of the Seattle KOMO stations or something. You know, lower them down.
+If the a hundred, well, the monofilament and the lead would certainly survive a hundred degrees just fine. You're probably right. That is interesting. Mel, I say that we got to put a person down there, a volunteer.
+
+[00:38:12] Mel:  
+Not a cat.
+
+[00:38:13] Art Bell:  
+No, not a cat. No cats. But a person, maybe like a media person, one of these anchors from maybe one of the Seattle KOMO stations or something. You know, lower them down.
 
 [00:38:29] Mel:  
 Oh boy. Again, I'm in I'm intrigued. Again, I've been running line down there for quite a while, and I don't think I've hit bottom. That the weight seems to be hanging plumb over there, and like I say, we've been throwing things down there for a long, long, long, long time, and you know this hole has not filled up. It keep. I don't know. Maybe it's getting incinerated down there. I don't know.
