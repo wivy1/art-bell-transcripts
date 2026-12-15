@@ -1338,7 +1338,7 @@ And
 [02:13:39] Caller 3 (Jared):  
 My first my my first response was to fight it, to try to move my body, to to try to you know jump out of bed so it would go away. The more I tried, the harder it was, and so I finally decided to let go and to see what would happen. As soon as I you know said, okay, I'm gonna let go. As soon as I let go, I I started you know I was hearing this noise, very loud noise, like somebody was spraying a water hose onto the side of a tin barn. Right. Right.
 
-[02:14:10] Unknown Speaker 1:  
+[02:14:10] Albert Taylor:  
 Horrific noise.
 
 [02:14:11] Caller 3 (Jared):  
@@ -1354,7 +1354,7 @@ You know, no, no. See, the body has like an automatic recall kind of mechanism. 
 Yeah.
 
 [02:15:34] Albert Taylor:  
-So you don't you can try to stay out. My main fear after a period of time, the body starts to recall you.
+So you don't you can try to stay out. After a period of time, the body starts to recall you.
 
 [02:15:40] Caller 3 (Jared):  
 Yeah, my main fear was that if I kept going and going and going, because I didn't know where I was going to go. Actually, if I felt like if I kept letting myself go, that I may, you know, I could have maybe never have gone back into my body, and so that's why I automatically started fighting it again.
