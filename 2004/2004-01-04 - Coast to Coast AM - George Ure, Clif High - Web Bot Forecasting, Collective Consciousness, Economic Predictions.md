@@ -323,10 +323,10 @@ Since I've moved away,
 Well, that wouldn't matter once it's in you, brother. It's there. So you you check that mirror and you let me know.
 
 [00:25:09] Caller 4 (Mike):  
-Okay. All
+Okay.
 
 [00:25:09] Art Bell:  
-Right. Well, good luck.
+All right. Well, good luck.
 
 [00:25:17] Art Bell:  
 A wild card line. You're on the air. Hello.
@@ -830,10 +830,10 @@ This is very large. Oh, that's very bad. I I I would definitely keep the lights 
 Is there anything I could do?
 
 [00:41:00] Art Bell:  
-I'd put a light by that mirror, and I gotta go. All
+I'd put a light by that mirror, and I gotta go. All right.
 
 [00:41:04] Caller 11:  
-Right, bye,
+Bye,
 
 [00:41:05] Art Bell:  
 Archie. Yeah, good good luck. Well, there it was, the the hour of the possessed. We're gonna take a break, and when we come back, George Ure will be here. We're going to talk about collective consciousness as it as it relates to our web, the ever-growing internet. This will be fascinating. Stay right where you are.
