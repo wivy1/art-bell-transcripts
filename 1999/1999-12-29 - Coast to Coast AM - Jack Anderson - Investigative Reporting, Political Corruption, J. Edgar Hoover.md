@@ -560,10 +560,10 @@ Story was Nixon.
 They were following me two blocks behind wherever I went. I mean, literally following me.
 
 [01:06:16] Art Bell:  
-Nixon used the IRS. Did they use the IRS?
+Nixon used the IRS?
 
 [01:06:21] Jack Anderson:  
-Let me tell you the sad story. They cracked down on my income tax returns. My accountant said, " Don't worry about it. They will determine in 48 hours that your returns are clear. They're very simple. I've taken good care of them. Don't worry." Six years later, they were still investigating me. They were looking for dirt, and believe this or not, Art, they forged a tax return in my name. I cannot prove that this was done by the top people. It may have been done by anybody inside the IRS. They forged a phony tax return and used that to crack down on my bank accounts, to start closing my bank accounts, to start putting me out of business. Fortunately, I had a source inside of Internal Revenue. He came up with the forged return, and I waved this under the noses of the Internal Revenue people, and they dropped their investigation.
+Did they use the IRS? Let me tell you the sad story. They cracked down on my income tax returns. My accountant said, " Don't worry about it. They will determine in 48 hours that your returns are clear. They're very simple. I've taken good care of them. Don't worry." Six years later, they were still investigating me. They were looking for dirt, and believe this or not, Art, they forged a tax return in my name. I cannot prove that this was done by the top people. It may have been done by anybody inside the IRS. They forged a phony tax return and used that to crack down on my bank accounts, to start closing my bank accounts, to start putting me out of business. Fortunately, I had a source inside of Internal Revenue. He came up with the forged return, and I waved this under the noses of the Internal Revenue people, and they dropped their investigation.
 
 [01:07:29] Art Bell:  
 You're telling me they forged your signature on a tax return.
