@@ -3529,38 +3529,5 @@ You too.
 [03:51:12] Art Bell:  
 Take care. Has been a very good friend over the years, Richard C. Hoagland, folks. That's it for tonight. Again, for those of you in the local Southern Nevada area, we've had a revision of the forecast, and we're looking at the possibility of 55 mile an hour winds later on this morning and into the day. So beware. Buckle up, everybody. Good night. Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you didn't believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. Number to subscribe is 1-888-727-5505. Or log on `artbell.com`, hit the library link to the secure server to order.
 
-[03:54:00] Jason Walker:  
-Network News. I'm Jason Walker. White House responding to criticism from unlikely sources about the administration's handling of the Middle East crisis. USA's Connie Lawn reports.
-
-[03:54:14] Connie Lawn:  
-During the daily White House briefing, spokesman Ari Fleischer was asked about the massive pro-Israeli rally at the Capitol Monday, and was asked about conservative criticism of the administration's stand on Israel. Ari Fleischer said the huge demonstration underscores the passions inflamed by the Middle East, and he insists the Bush administration is Israel's closest friend, but said they favor a Palestinian state next to Israel when conditions are right. Connie Lawn, USA Radio News, Washington.
-
-[03:54:42] Jason Walker:  
-Stinging setback for family values and conservatives. The Supreme Court striking down a federal pornography law that makes it a crime to have computer-generated photos of what appears to be real kids engaged in sexual activities. Attorney General John Ashcroft says he's very disappointed by the decision and says those involved in the kiddie porn industry are not getting a break.
-
-[03:55:03] John Ashcroft:  
-I would warn the child pornographers and others who exploit our children that they will find little refuge in today's decision. We will continue to use every available resource to identify, investigate, and prosecute child pornography cases to the fullest extent of the law.
-
-[03:55:21] Jason Walker:  
-Measure was signed into law in 1996 by former President Clinton. This is USA Radio News.
-
-[03:56:29] Jason Walker:  
-Record heat wave in the East. New York City and Washington D.C. both had highs in the nineties Tuesday, and a series of tornadoes blasting parts of Dallas, Fort Worth, hit hard Arlington, where dozens of homes and businesses were either badly damaged or destroyed. Residents say it's a mess.
-
-[03:56:47] Arlington resident:  
-Debris is laying everywhere, and power lines are laying down all over. And police they just won't let anyone through. They said that one the houses is some houses messed up bad. First somebody said that one the houses, the was there and it's not there no more. And I said it just, it's a mess down there right now.
-
-[03:57:07] Jason Walker:  
-No deaths have been reported. Three churches also damaged by those twisters. It is controversial. The FDA has approved a drug that reduces facial wrinkles. Botox is a low concentration preparation of botulism. Treatments can run as high as $400. This is USA Radio News.
-
-[03:57:59] Jason Walker:  
-Republicans using the threat of an Iraqi oil embargo to try to boost support for oil drilling in Alaska as the Senate nears a vote on that issue.
-
-[03:58:08] John Decker:  
-Alaska's two senators on Tuesday introduced the long-awaited amendment that would lift a congressional ban on drilling in the Arctic National Wildlife Refuge's 1.5 million-acre coastal plain in northeastern Alaska. Within hours, a group of 15 Democratic senators promised to filibuster the proposal. Supporters argue that the oil from the refuge needs to be developed to reduce the country's dependence on oil imports. Tapping the oil, they say, is a matter of national security. John Decker, USA Radio News, Washington.
-
-[03:58:41] Jason Walker:  
-TV and film actor Robert Urich is dead, following a six-year battle with cancer. He was 55. On Wall Street Tuesday, the Dow was up 207 points in heavy trading. Jason Walker with news on the USA Radio Network.
-
 [03:58:59] Art Bell:  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505 or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
