@@ -1586,16 +1586,22 @@ Yes.
 And it could be the spirit body. I've seen it, and I've heard about this, and I've tuned in when that happened. I tune into that area, and I saw there were a lot of people who were stuck. And when I say stuck, it happened so instantly they didn't know where they were. They didn't know what happened. So they would necessarily they would be there until something guided them out of there into a new reality. So do you bet? That sounds very very possible, and it sounds like that would be the way. Actually, many orbs are spirit lights, if you will, and people in meditation and development circles they see these orbs all the time around. Yes. And their spirit photography, they happen for years and years and years. You'll see orbs or shapes. I was just given one by someone in my family. Took a picture of a man who died. My brother-in-law died, and it was his three. It was his granddaughter's birthday, and my sister showed me this picture, and I was blown away because I've seen many spirit photos over the years. This one had him, his outline, including his sideburns of his head, his nose, and chin, and his arm reaching out to the granddaughter, a spirit form.
 
 [01:46:46] Art Bell:  
-I would love to have a copy of.
+I would love to have a copy of that.
 
 [01:46:47] James Van Praagh:  
-I'm going to get you a copy. That
+I'm going to get you a copy of that.
 
 [01:46:49] Art Bell:  
 Are you really adamant?
 
 [01:46:49] James Van Praagh:  
-Yes, I will get you a copy. That yes, indeed, it's the most incredible spirit photograph I've ever seen.
+Yes, I will get you a copy of that.
+
+[01:46:49] Art Bell:  
+Yes, indeed.
+
+[01:46:49] James Van Praagh:  
+It's the most incredible spirit photograph I've ever seen.
 
 [01:46:53] Art Bell:  
 Oh, get that to me. So, do you have that in computer form?
