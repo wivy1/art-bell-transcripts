@@ -2075,10 +2075,10 @@ Yes, sir. But as soon as I went out to Matrox and they're up in Canada and you k
 I agree.
 
 [02:38:16] Caller 36 (Dave):  
-Norton's and PC Tools, these kinds of, and even Photoshop, if you're into multimedia like I
+Norton's and PC Tools, these kinds of, and even Photoshop, if you're into multimedia like I am.
 
 [02:38:23] Art Bell:  
-Am, and I do have Norton and I do have PC Tools, and you're going to tell me they're not going to run?
+I am. And I do have Norton and I do have PC Tools, and you're going to tell me they're not going to run?
 
 [02:38:29] Caller 36 (Dave):  
 No, and don't even try because you can really, you know, you can have long file names, and now in Windows 95, right. And you try Norton's on it, you're going to trash it. You're going to hurt yourself. So don't, don't even try. WordPerfect for Windows, a lot of people use that. I use Microsoft Word, but WordPerfect has got some bugs in it that's going to lock you up and give you some problems if you're doing certain things. Otherwise, a Quicken version 4.0, Quicken three runs better on Windows 95 than Quicken version 4.0 does.
