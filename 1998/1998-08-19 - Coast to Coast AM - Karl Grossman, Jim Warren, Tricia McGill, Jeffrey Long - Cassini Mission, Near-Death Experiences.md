@@ -1079,7 +1079,7 @@ Yeah, I'm sorry, reject them?
 Yeah, do you reject those stories?
 
 [01:36:30] Jeffrey Long:  
-No, not at all. I think that's not because probably one to two percent of people have frightening near-death experiences, and I think that's probably just part of the spectrum of what we're running into with near-death experiences. With regard to the earlier story, all right, this individual stayed in the Catholic-
+No, not at all. I think that's not because probably 1% to 2% of people have frightening near-death experiences, and I think that's probably just part of the spectrum of what we're running into with near-death experiences. With regard to the earlier story, all right, this individual stayed in the Catholic-
 
 [01:37:29] Ross Mitchell:  
 This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
@@ -2228,7 +2228,7 @@ Well, I'm look. I'm trying to be honest. I interview a lot of people, not just y
 Oh, I am.
 
 [02:46:23] Jeffrey Long:  
-Oh, the Near Death Experience Research Foundation that we're working on is absolutely interested in both positive and frightening NDE experiences. I think that's very important to learning what NDE is all about. I think it's very much a real part of the spectrum of NDE experiences, even though they only occur, at least among reported experiences, one to two percent of the time. They're significant and they're real.
+Oh, the Near Death Experience Research Foundation that we're working on is absolutely interested in both positive and frightening NDE experiences. I think that's very important to learning what NDE is all about. I think it's very much a real part of the spectrum of NDE experiences, even though they only occur, at least among reported experiences, 1% to 2% of the time. They're significant and they're real.
 
 [02:46:44] Art Bell:  
 Why do you think people in NDE study are reluctant to discuss that?

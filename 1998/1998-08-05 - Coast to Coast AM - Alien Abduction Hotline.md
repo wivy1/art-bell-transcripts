@@ -1258,7 +1258,7 @@ That's Marion resident Flenny Williams. This is the day Monica Lewinsky goes bef
 I want us to drive the agenda of this country until the last hour of the last day of my term in January of 2001.
 
 [01:43:20] Dorothy McIntyre:  
-Mr. Clinton helped raise more than a million dollars at last night's dinner. Money's on the minds of a lot of folks now that Wall Street has rebounded from Tuesday's big drop, closing up Wednesday with a nearly sixty-point gain. Mary Farrell is an analyst with PaineWebber in New York.
+Mr. Clinton helped raise more than $1 million at last night's dinner. Money's on the minds of a lot of folks now that Wall Street has rebounded from Tuesday's big drop, closing up Wednesday with a nearly sixty-point gain. Mary Farrell is an analyst with PaineWebber in New York.
 
 [01:43:34] Mary Farrell:  
 For individual investors, it's not market timing; it's time in the market. The longer term your time frame, the better off you are.
@@ -2083,7 +2083,7 @@ It's pretty shocking. To say the truth, because that's the reason you put stuff 
 Unless bank customers bought their own policies, the items taken in the burglary were not insured. Some leaders of Washington state's Indian tribes were in the nation's capital yesterday, explaining to federal regulators why they need slot machines at tribal casinos. The flap is over an order by the government for the Shoalwater Indian Tribe to remove several hundred of the gambling devices from its casino near the coastal town of Tokeland. Joseph McCruthers of the Toar Colville Tribe says the slots bring in much needed revenue.
 
 [02:43:48] Unknown Speaker 7:  
-Been a big boost for our tribe. It's about seventy-five to eighty percent of our revenues right now is our machine gaming.
+Been a big boost for our tribe. It's about 75% to 80% of our revenues right now is our machine gaming.
 
 [02:43:55] Eric Kirschner:  
 Washington State's gaming laws forbid the use of slot machines in Indian casinos. Firefighters in our state are scrambling to put out yet another wildfire. Flames and smoke can be seen coming from the south end of Lake Chelan in central Washington. Marty Ames with Wenatchee National Forest says Mother Nature is not helping the situation.

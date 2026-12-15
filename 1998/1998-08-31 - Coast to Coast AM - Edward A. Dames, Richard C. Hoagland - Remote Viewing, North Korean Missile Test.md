@@ -1378,7 +1378,7 @@ Hello.
 Yes, sir. You're on the air.
 
 [01:34:39] Caller 6:  
-Yes, I had a. I believe Ed had said in previous programs that gold would be going to two thousand dollars an ounce.
+Yes, I had a. I believe Ed had said in previous programs that gold would be going to $2,000 an ounce.
 
 [01:34:48] Art Bell:  
 I believe that is correct. In fact, gold, of course, is languishing, although it's up like five or six dollars over the last few days of terror in the markets.
