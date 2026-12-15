@@ -428,7 +428,7 @@ Hi.
 Hello.
 
 [00:29:12] Caller 7:  
-I I I just couldn't help chuckle and listen, comment on my in my own head when you were when you were saying things to people. I have a problem, and I need your help, and I need your listeners' help.
+I just couldn't help chuckle and listen, comment on my in my own head when you were when you were saying things to people. I have a problem, and I need your help, and I need your listeners' help.
 
 [00:29:26] Art Bell:  
 Listening.
@@ -704,7 +704,7 @@ Huh.
 Because of operational security. Yeah,
 
 [00:35:58] Art Bell:  
-But see, there's always a real good out. I mean, you can say, well, it was the Art Bell show, but but but then, see, you want to be careful about sounding even more credible, and then adding adding to the credibility of the statement. Now, see what I mean?
+But see, there's always a real good out. I mean, you can say, well, it was the Art Bell show, but then, see, you want to be careful about sounding even more credible, and then adding adding to the credibility of the statement. Now, see what I mean?
 
 [00:36:11] Caller 9:  
 Yeah, I'm like I said, I cannot confirm it or I
@@ -755,7 +755,7 @@ Yeah. This is Joe from the Mean Streets of East Los Angeles.
 Yeah. KFI. Yes, Joe.
 
 [00:37:16] Caller 10 (Joe):  
-Anyhow, the reason I want to talk about a certain string of events that happened on your show and and and the other show, it happened with Lord Maitreya. It seems like you had an exorcist who came after? Do you remember? Father Malachi would mention that the Antichrist would present himself in his exorcisms. Yes. And then the following exorcist would state that he identified something called Lord Maitreya would actually
+Anyhow, the reason I want to talk about a certain string of events that happened on your show and the other show, it happened with Lord Maitreya. It seems like you had an exorcist who came after? Do you remember? Father Malachi would mention that the Antichrist would present himself in his exorcisms. Yes. And then the following exorcist would state that he identified something called Lord Maitreya would actually
 
 [00:37:46] Art Bell:  
 That's right
@@ -824,7 +824,7 @@ Well, I'll tell you this: it's big, and it's got a mouth about the size of Milwa
 No,
 
 [00:40:50] Art Bell:  
-This is very large. Oh, that's very bad. I I I would definitely keep the lights on. In fact, I'd go get myself another light.
+This is very large. Oh, that's very bad. I would definitely keep the lights on. In fact, I'd go get myself another light.
 
 [00:40:59] Caller 11:  
 Is there anything I could do?
@@ -1040,7 +1040,7 @@ You have succeeded in doing so, and so.
 I'm not saying we've succeeded in doing it the best way possible or the only way possible. Just one of the ways that are possible.
 
 [00:56:42] George Ure:  
-And and and it sort of aren't like the early days of radio. Remember, little crystal receivers were not very selective.
+And it sort of aren't like the early days of radio. Remember, little crystal receivers were not very selective.
 
 [00:56:50] Art Bell:  
 You bet, sure.
@@ -1106,7 +1106,7 @@ Berg as an
 Oh, Berg, the debt Berg. Yes.
 
 [01:00:03] George Ure:  
-Yeah. In in in long wave economics, this is kind of a weird one. I'm sure to listen to tonight. In long wave economics, you you can look at accumulated debt over a long wave period.
+Yeah. In long wave economics, this is kind of a weird one. I'm sure to listen to tonight. In long wave economics, you you can look at accumulated debt over a long wave period.
 
 [01:00:16] Art Bell:  
 Right.
@@ -1136,7 +1136,7 @@ Scent of the sand or the strength of an oak roots deep in the ground. The wonder
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:04:15] Art Bell:  
-Well, all right, this is a certified ride for sure. I've got it. I finally got it. I know exactly the ground we're going down. You all know about the experiments done at Princeton, don't you? I think that mass consciousness may well be the most powerful force in the entire universe, and maybe that's sticking my neck out a little bit, but I do believe that, and I think Princeton is looking at the beginnings of that kind of with their own crystal set. In a way, they put out all these little things they call eggs, not bots, and these are computers spitting out random numbers at different geographic locations scattered around the world, reporting back to Big Mama at Princeton, and there they really have driven the chart right off the the graph, or the graph right off the chart every now and then by getting reports from these computers who suddenly, for some reason, begin not acting in such a random fashion, but suddenly acting with some coherence, and that coherence shows up as a spike on a graph reported by all these computers. And so, what is it sending these computers right off scale with not with the with the non-randomness? Well, it's the human mind, and it would seem to spike around large national events like 9/11. Just send it right off the chart. We actually have the chart; we could see it. And so, this to me was an amazing thing, followed up by some by a series of experiments that we did here on the air, one of them in conjunction with a show we did on what was going on at Princeton and elsewhere, and now come George comes George Ure and and Clif, and I think they've walked into exactly the same realm. They've just taken a different corridor to get there. They were sending out these well bots, they'll call them, into the web, and they were assigning numbers to words for emotional value. And their purpose in doing this was monetary gain. Let's be fair here. They were looking at predicting what would happen with the market. An admirable I would say, but in in in doing so, they were successful in that. We'll ask about that, but certainly in the process itself, very very successful. And then they began to see more than they were asking for in terms of results. They began to see all kinds of spikes and strange things they could not explain, like the blips seen at Princeton. And they began to put it together. And to me, it looks like they're tapping into exactly the same, perhaps ultimately strong signal when we separate it from the noise. Maybe it is a very strong signal indeed, this mass consciousness thing. But right now, it looks like it's mixed in more than we would want with the noise, signal to noise. You always talk about that, right? Well, maybe they'll find ways to pull more of the signal from the noise, or maybe they will at Princeton. But all at once, I get exactly what we're talking about here. We have found a way through the giant complex web to tap into information that's from essentially the collective, because what is the web but nothing but a large collector of everything, right? That's what the web does. It collects information on virtually everything, including people who have written things and emotional things at that. And so these two gentlemen would appear to have walked into exactly the same beginning room that the Princeton people have. Fascinating. Perhaps the people at Princeton should be listening tonight. We will be. We'll be right back. Certainly, there is no greater single source of information, collective, current, contemporary human thought, no greater collection of it on the face of the earth, greater than on the internet. Wouldn't that be true?
+Well, all right, this is a certified ride for sure. I've got it. I finally got it. I know exactly the ground we're going down. You all know about the experiments done at Princeton, don't you? I think that mass consciousness may well be the most powerful force in the entire universe, and maybe that's sticking my neck out a little bit, but I do believe that, and I think Princeton is looking at the beginnings of that kind of with their own crystal set. In a way, they put out all these little things they call eggs, not bots, and these are computers spitting out random numbers at different geographic locations scattered around the world, reporting back to Big Mama at Princeton, and there they really have driven the chart right off the the graph, or the graph right off the chart every now and then by getting reports from these computers who suddenly, for some reason, begin not acting in such a random fashion, but suddenly acting with some coherence, and that coherence shows up as a spike on a graph reported by all these computers. And so, what is it sending these computers right off scale with not with the with the non-randomness? Well, it's the human mind, and it would seem to spike around large national events like 9/11. Just send it right off the chart. We actually have the chart; we could see it. And so, this to me was an amazing thing, followed up by some by a series of experiments that we did here on the air, one of them in conjunction with a show we did on what was going on at Princeton and elsewhere, and now come George comes George Ure and and Clif, and I think they've walked into exactly the same realm. They've just taken a different corridor to get there. They were sending out these well bots, they'll call them, into the web, and they were assigning numbers to words for emotional value. And their purpose in doing this was monetary gain. Let's be fair here. They were looking at predicting what would happen with the market. An admirable I would say, but in doing so, they were successful in that. We'll ask about that, but certainly in the process itself, very very successful. And then they began to see more than they were asking for in terms of results. They began to see all kinds of spikes and strange things they could not explain, like the blips seen at Princeton. And they began to put it together. And to me, it looks like they're tapping into exactly the same, perhaps ultimately strong signal when we separate it from the noise. Maybe it is a very strong signal indeed, this mass consciousness thing. But right now, it looks like it's mixed in more than we would want with the noise, signal to noise. You always talk about that, right? Well, maybe they'll find ways to pull more of the signal from the noise, or maybe they will at Princeton. But all at once, I get exactly what we're talking about here. We have found a way through the giant complex web to tap into information that's from essentially the collective, because what is the web but nothing but a large collector of everything, right? That's what the web does. It collects information on virtually everything, including people who have written things and emotional things at that. And so these two gentlemen would appear to have walked into exactly the same beginning room that the Princeton people have. Fascinating. Perhaps the people at Princeton should be listening tonight. We will be. We'll be right back. Certainly, there is no greater single source of information, collective, current, contemporary human thought, no greater collection of it on the face of the earth, greater than on the internet. Wouldn't that be true?
 
 [01:08:59] George Ure:  
 Absolutely, no question about it.
@@ -1226,7 +1226,7 @@ Okay, because see, it's not going to come back and say New York City, but we mig
 All right.
 
 [01:14:47] George Ure:  
-Yeah, and and and art, if I could, in in the original web bot work, we did get some directional indicators. There were actually three that we put up on a map. One of them was an interesting cloud of geographical indicators that was moving over Las Vegas toward California, and that was in late June, which is interesting because that's about the time that the no-goodniks were off partying
+Yeah, and art, if I could, in in the original web bot work, we did get some directional indicators. There were actually three that we put up on a map. One of them was an interesting cloud of geographical indicators that was moving over Las Vegas toward California, and that was in late June, which is interesting because that's about the time that the no-goodniks were off partying
 
 [01:15:19] Art Bell:  
 In Las Vegas.
@@ -1556,7 +1556,7 @@ Holy mackerel! Holy mackerel! Really?
 Oh yes.
 
 [01:34:31] Art Bell:  
-So not only did you get some of their source code and meet one of their bots, but they they they know you exist as well now.
+So not only did you get some of their source code and meet one of their bots, but they know you exist as well now.
 
 [01:34:40] Clif High:  
 That's pretty much it.
@@ -1652,7 +1652,7 @@ Huh. that's been your one instance of running into another entity, if you will.
 Correct. We've discovered no one else's code or software, but once the Chinese became aware of us, we were suddenly a little hot spot from all over the planet.
 
 [01:40:30] Art Bell:  
-And and and then the onslaught, I guess, huh? Correct. Was it your view that they were trying to that they recognized perhaps that you were not a large enough operation, and that attacking you electronically would prevent you from progressing?
+And then the onslaught, I guess, huh? Correct. Was it your view that they were trying to that they recognized perhaps that you were not a large enough operation, and that attacking you electronically would prevent you from progressing?
 
 [01:40:48] Clif High:  
 No, that was not my that's not my opinion. I think that what they were attempting to do was to probe and see exactly what I was doing. It's relatively rare to encounter other intelligent agents on the net and to be able to see that your source code, for instance, in this case, was taken. So they must have been rather startled, just as I was, and so I think they were just more curious as to well, what's this guy doing?
@@ -1766,7 +1766,7 @@ Well,
 They're the strong ones that we seem to have.
 
 [01:49:55] George Ure:  
-Yeah, and and and in the in the world, you know, in the in the psychic world, the individual psychics might be able to tune into something more positive.
+Yeah, and in the in the world, you know, in the in the psychic world, the individual psychics might be able to tune into something more positive.
 
 [01:50:04] Art Bell:  
 I don't know. My experience with psychics, people who look at future world events, some of the very best in the world, I get to interview them, as well as people who work in the realm of remote viewing. I mean, all of this I sort of lump together, and when I look at it, frankly, it's exactly it's exactly the same realm that you all are working in, whether you know it or not. It really is the same realm. I'm convinced. The
@@ -1865,7 +1865,7 @@ Yeah.
 Wow.
 
 [01:54:37] George Ure:  
-And in fact, it's kind of curious. One of the readers of my website actually sent in the insignia from from Fort Lewis, of the particular army group. I mean, we we had things that that were associated with military paratrooper kinds of things, including globes circling above and and and so forth. And to us, you know, it's like okay, we we've been there, we've time stamped, and I think really one of our motivations for being on your show tonight is is to put it out there because we're confident there are other researchers. And and for example, Princeton. I mean, if if you if you took the Princeton Egg Project and married it up with our project, you know, it's like getting a number of different perspectives, and if you can then take all of those, yeah, it's like diversity receivers almost.
+And in fact, it's kind of curious. One of the readers of my website actually sent in the insignia from from Fort Lewis, of the particular army group. I mean, we we had things that that were associated with military paratrooper kinds of things, including globes circling above and so forth. And to us, you know, it's like okay, we we've been there, we've time stamped, and I think really one of our motivations for being on your show tonight is is to put it out there because we're confident there are other researchers. And and for example, Princeton. I mean, if if you if you took the Princeton Egg Project and married it up with our project, you know, it's like getting a number of different perspectives, and if you can then take all of those, yeah, it's like diversity receivers almost.
 
 [01:55:36] Art Bell:  
 Yeah, absolutely, absolutely, and there may be others out there. Who knows what kind of research is is going on? Again, when was that real aha moment? When you when you describe that again, when you realize that instead of just seeing a sort of a return expected on economic data that you were seeking, which is a legitimate reason to have started into all of this, to to begin to see these other these other things.
@@ -1931,7 +1931,7 @@ Has. I'm just just noticing, you know, you you had the thing from that gold grou
 Wow.
 
 [02:01:10] George Ure:  
-And and and so one of the one of the real questions is, gosh, we here we've got this really cool technology, and the threats to it are one we could be right, and and the Fed could become irrelevant along with the U.S. standing as the global reserve currency. Then there's the dropping number of what was the dropping number of servers. I think we've seen it stabilize, and I think we'll see growth resume. But then there's the issue of taxation. When something gets successful enough,
+And so one of the one of the real questions is, gosh, we here we've got this really cool technology, and the threats to it are one we could be right, and and the Fed could become irrelevant along with the U.S. standing as the global reserve currency. Then there's the dropping number of what was the dropping number of servers. I think we've seen it stabilize, and I think we'll see growth resume. But then there's the issue of taxation. When something gets successful enough,
 
 [02:01:44] Art Bell:  
 That's right.
@@ -1952,7 +1952,7 @@ You got to be careful not to choke the baby in the cradle.
 Yeah, exactly, exactly. On the other hand, some of the things, you know, the last time we made a a V12 engine in the U.S. was back in the Depression, and I noticed that I think it's 2004 or 2005, Cadillac's coming out with its V12. Well, you
 
 [02:02:33] Art Bell:  
-You guys are in the the the new big business coming for the internet. I mean, you should think that way. Think big, right? Well,
+You guys are in the new big business coming for the internet. I mean, you should think that way. Think big, right? Well,
 
 [02:02:42] George Ure:  
 Yeah.
@@ -1994,7 +1994,7 @@ Unfortunately, to do that, we would have to have had the bots pretty much contin
 Yes,
 
 [02:10:35] George Ure:  
-Which is up on his website, and and one of the one of the things that's that's unique about this particular run, is it focuses on immediacy. So, in other words, back to that Toronto listener's question, what seems to happen is there's the shift in language that happens, let's say forty-five to sixty days before a major emotional event, and then a couple of hours before the event. As think of it as this quantum potential for an event moves forward in time, it begins to get into a non-linear curve and begins. The potential rises at an exponential rate, and and and at some point as it as it ascends this exponential probability curve, the Princeton eggs go. Yep, that's it. And then the event itself is the actual realization of the quantum change. Makes sense.
+Which is up on his website, and and one of the one of the things that's that's unique about this particular run, is it focuses on immediacy. So, in other words, back to that Toronto listener's question, what seems to happen is there's the shift in language that happens, let's say forty-five to sixty days before a major emotional event, and then a couple of hours before the event. As think of it as this quantum potential for an event moves forward in time, it begins to get into a non-linear curve and begins. The potential rises at an exponential rate, and at some point as it as it ascends this exponential probability curve, the Princeton eggs go. Yep, that's it. And then the event itself is the actual realization of the quantum change. Makes sense.
 
 [02:11:36] Art Bell:  
 I believe so. And so potentially your method, your method of sending out these bots, would be better at longer range predictions than than what Princeton has demonstrated so far. Would that be fair?
@@ -2021,7 +2021,7 @@ All right. Well, yeah. Speaking of that, you're on a national radio program righ
 I wish we had a whopper to make. Yeah,
 
 [02:12:52] George Ure:  
-The the the run that Clif just did. Yes. One interpretation of of the run that was just posted this afternoon was that, or let's see, this afternoon East Coast time, this morning West Coast time.
+The run that Clif just did. Yes. One interpretation of of the run that was just posted this afternoon was that, or let's see, this afternoon East Coast time, this morning West Coast time.
 
 [02:13:08] Art Bell:  
 Yes.
@@ -2141,7 +2141,7 @@ Better, well, right. No major incidents. So maybe, maybe they're doing okay. Tha
 That's inevitable, though. When one looks at things rationally, we're in a very unfortunate position as the receiving end of asymmetric warfare. We simply have to stand there and be ready 100 of the time, 24 by seven, three sixty five. So it is inevitable that that our readiness will be found a hole will be found in it, and something will occur.
 
 [02:20:29] George Ure:  
-The the the interesting distinction art is how our technology works versus some of the technology that's being pursued publicly by the government. I think I think everyone's probably heard about Poindexter's you know great marrying of all databases into a single massive lookup, and and that's that's worthwhile technology, but it's very Focused drill down technology. In other words, Art Bell goes out to the airport, and people can see that Art Bell had a speeding ticket in 1903, or you know, whatever. This technology doesn't doesn't give you that kind of drill down. Rather, it it says, surveying all the people going to McCarran Airport, look for somebody who smokes cigarettes once in a while, and has a good voice and is about this tall. So, so you know, there are several ways to approach the problem of intelligence, and and Clif characterizes this as really a a fourth order thinking approach versus a a third order thinking approach, which which marrying of databases is
+The interesting distinction art is how our technology works versus some of the technology that's being pursued publicly by the government. I think I think everyone's probably heard about Poindexter's you know great marrying of all databases into a single massive lookup, and and that's that's worthwhile technology, but it's very Focused drill down technology. In other words, Art Bell goes out to the airport, and people can see that Art Bell had a speeding ticket in 1903, or you know, whatever. This technology doesn't doesn't give you that kind of drill down. Rather, it it says, surveying all the people going to McCarran Airport, look for somebody who smokes cigarettes once in a while, and has a good voice and is about this tall. So, so you know, there are several ways to approach the problem of intelligence, and and Clif characterizes this as really a a fourth order thinking approach versus a a third order thinking approach, which which marrying of databases is
 
 [02:21:49] Art Bell:  
 Fascinating. You can't smoke in McCarran, save these stupid little rooms where you all choke to death. But aside from that, no, I understand. They do seem to be operating, you know, with that kind of level of data based on their actions. I mean, that's pretty loose, I admit. But after all, we're stopping airliners. We don't know why. We don't know what they're doing.
@@ -2189,7 +2189,7 @@ All right. Well, right now you guys are like the striving artists of the cyber w
 Problem is, we would have to send a human along with it. Bear in mind that really, what we end up with at the end of the software.
 
 [02:29:25] Art Bell:  
-Well, I know, but all you'd need to send is a lesson in in in in evaluating the results. You know, you sent a little videotape of that for twenty nine ninety five. See, I'm trying to help you guys. Sure,
+Well, I know, but all you'd need to send is a lesson in evaluating the results. You know, you sent a little videotape of that for twenty nine ninety five. See, I'm trying to help you guys. Sure,
 
 [02:29:39] Clif High:  
 Sure. I understand. I'm not really throwing up an objection so much as is countering with some of the complexities involved in the sense that I have often questioned whether any of the emotive values that I've assigned, while showing some level of meaningfulness, are really meaningful in the broad scheme of things. So just because I've signed a particular value to a particular word or group doesn't necessarily mean that someone else wouldn't would interpret it that same way. So what we have here at this stage is nine Prolog programs, some C programs, a big IntelliCAD situation that's run by an AutoLISP program, and then I sit down and drill into all of these words with this lexicon. Believe me, no one would ever want to run this as a recreational kind of a product.
@@ -2204,7 +2204,7 @@ I love it, Art.
 Well, I'm trying to think market here, you know. Yeah. And I figured you'd love it because I can see which side of this you're on, and this, you know, so this is one way. You really could do this. I mean, if you could sort of work this into a program that would would run, it would be real popular, and you would make money.
 
 [02:30:57] George Ure:  
-Well, you you you could actually use the technology in a little different way. You could you could build something that would scan all of your incoming emails and would tell you what people really think about you because it's a lexical shift over time.
+Well, you could actually use the technology in a little different way. You could you could build something that would scan all of your incoming emails and would tell you what people really think about you because it's a lexical shift over time.
 
 [02:31:15] Art Bell:  
 You know, if I were to run that with my current email, people would they would think that I'm under deprived in my manhood because there'd be so many of those that would come through. You know, the patches and the lotions and the potions and all the rest of that. So how do you? I wonder how your bots do they get affected by this horrible onslaught of crap that's on the internet?
@@ -2231,10 +2231,10 @@ Bunch of of discussions going on at places like Lymnopole, and so pieces of my p
 And
 
 [02:33:20] George Ure:  
-Then we go out and sweep that same stuff. Then then then we end up getting this this feedback loop going. So we it it it's not really the kind of thing that you can put out there on a hey today here's here's the update on the web bots. You you you really need to.
+Then we go out and sweep that same stuff. Then then then we end up getting this this feedback loop going. So we it it it's not really the kind of thing that you can put out there on a hey today here's here's the update on the web bots. You really need to.
 
 [02:33:36] Art Bell:  
-I see your problem, and your problem is just like Princeton's problem. They are scared to death for understandable reasons, of coming on the radio and talking about what they're doing for fear that it will affect the the the experiment, their ongoing experiments, and I do understand that concern and fear, and that's why you don't hear a lot from them. They really are concerned about that. For you, it was a feedback problem. For them, since they, you know, it's science. They, you know, they're trying to keep their results pure. So coming on there and talking about it to millions of people could potentially pollute it.
+I see your problem, and your problem is just like Princeton's problem. They are scared to death for understandable reasons, of coming on the radio and talking about what they're doing for fear that it will affect the experiment, their ongoing experiments, and I do understand that concern and fear, and that's why you don't hear a lot from them. They really are concerned about that. For you, it was a feedback problem. For them, since they, you know, it's science. They, you know, they're trying to keep their results pure. So coming on there and talking about it to millions of people could potentially pollute it.
 
 [02:34:19] Clif High:  
 And
