@@ -800,7 +800,7 @@ Yeah, I saw it. I saw it on CNN back during the Iraq War. They were showing what
 Well, more than that, they had actual filters in their home and many of their homes were sealed.
 
 [01:07:12] Art Bell:  
-All right, hold on. We'll take a break here, Ed. We will be right back. I think, and we'll try and give you as many specifics of this Armageddon. Armageddon. Gee, that is just about where they said it would all begin, or the beginning of the end would begin. We'll back.  Once again, here is Major Ed Dames. Ed, all right. We're talking about Jerusalem. We're talking about a place in Iraq called Mosul, where they have apparently put a whole lot of anthrax together. And you said their method of targeting Jerusalem is insidious.
+All right, hold on. We'll take a break here, Ed. We will be right back. I think, and we'll try and give you as many specifics of this Armageddon. Armageddon. Gee, that is just about where they said it would all begin, or the beginning of the end would begin. We'll back. Once again, here is Major Ed Dames. Ed, all right. We're talking about Jerusalem. We're talking about a place in Iraq called Mosul, where they have apparently put a whole lot of anthrax together. And you said their method of targeting Jerusalem is insidious.
 
 [01:08:02] Edward A. Dames:  
 It's well. Once again, this was part of this was the critical element and the key, the core strategy in a larger plan. One of the small one of the supporting attacks was the what I reported on your last show. This three man assassination team that would assassinate a key Israeli cleric or official.
