@@ -599,7 +599,13 @@ We didn't do the pizza experiment.
 Well, it doesn't matter.
 
 [01:11:31] Gary E. Schwartz:  
-Right? You got it. You got it. In other words, a control. You're right. Exactly. And we also did things where the where she couldn't see the picture, and you know, we did various kinds of controls to look at this. And this was all quote exploratory.
+Right? You got it. You got it.
+
+[01:11:33] Art Bell:  
+In other words, a control.
+
+[01:11:34] Gary E. Schwartz:  
+You're right. Exactly. And we also did things where the where she couldn't see the picture, and you know, we did various kinds of controls to look at this. And this was all quote exploratory.
 
 [01:11:45] Art Bell:  
 I understand, but it's still startling. Now, what did you discern? In other words, what percentage of the time were you able to say, " Hey, there's Linda thinking about her father," and we've established some kind of what we consider to be feedback loop because there's the frequency. Was it a giant spike? Was it barely discernible? Was it? How conclusive was it?
