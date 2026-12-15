@@ -353,7 +353,7 @@ The only place where that is is in South America. And he went through all this s
 Well, then maybe it's not so surprising if you just follow across from South or Central America into the Caribbean. Just move a little. That they're making this find.
 
 [00:28:00] Caller 6 (Brandi):  
-Right, right. But there's a city called Tiwanaku that that that looks just amazing, and they've only excavated like 3.5 percent of it. And they've got they found in it things that to fasten blocks of stone together made of copper and nickel alloy. To make that, you have to have temperatures of 3,500 degrees, and we couldn't do that until the 1930s.
+Right, right. But there's a city called Tiwanaku that that that looks just amazing, and they've only excavated like 3.5% of it. And they've got they found in it things that to fasten blocks of stone together made of copper and nickel alloy. To make that, you have to have temperatures of 3,500 degrees, and we couldn't do that until the 1930s.
 
 [00:28:22] Art Bell:  
 Oh, to be sure. Oh, listen, there were civilizations here before, absolutely, and they had technology that we have not yet relearned.
@@ -2627,7 +2627,7 @@ I think she went to well. You know, we say that that she went some. We don't. We
 No, no. It's listen. We'll cut it off there, but it's a very good point. In other words, we tromping around Earth doing whatever we do every day, we think of this as reality, but the sense that I got from listening to you, Pam, was that there was a much greater reality, a much heightened sense of consciousness and reality where you were than here?
 
 [02:10:37] Pamela Reynolds:  
-Precisely. A lot. It's a lot more increased. But I got the feeling coming back into the body, and being there a day or two that 99 percent of the people around we were asleep, and the rest of us were in a profound state of shock from what we were seeing. People sort of just like slumber.
+Precisely. A lot. It's a lot more increased. But I got the feeling coming back into the body, and being there a day or two that 99% of the people around we were asleep, and the rest of us were in a profound state of shock from what we were seeing. People sort of just like slumber.
 
 [02:11:00] Art Bell:  
 People sort of like but walking around like robots in a
