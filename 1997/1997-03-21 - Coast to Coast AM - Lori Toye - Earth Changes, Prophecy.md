@@ -2178,6 +2178,3 @@ Godspeed.
 
 [02:52:24] Art Bell:  
 All right, ladies and gentlemen, that's Lori Toye, and the preceding four hours, with a very great deal of information in it, is available on audio tape. Our network produces audio tapes of the programs that we do. These audio tapes are devoid of news and commercials and contain only the content of the programs. In other words, they are edited very especially and painfully and specifically for you. So whether it's Lori Toye, Sean David Morton, Richard Hoagland, or any of the other many many guests that we've had on, you can get a copy of the program by calling 24 hours a day, including now. And if it is busy, please bear with us. And to all of you, throughout the cosmos, wherever you are, thank you very much from the high desert. I'm Art Bell. Keep your eyes on the skies. Good
-
-[02:53:59] Unknown Speaker 7:  
-Lori Toye.
