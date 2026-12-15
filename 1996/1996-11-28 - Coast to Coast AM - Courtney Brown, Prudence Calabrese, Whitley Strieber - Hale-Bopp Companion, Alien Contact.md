@@ -2095,19 +2095,22 @@ Let me be clear, Laurance Rockefeller. You say,
 Yeah,
 
 [03:10:15] Art Bell:  
-Sat them down and asked them. Absolutely,
+Sat them down and asked them.
 
 [03:10:17] Whitley Strieber:  
-Asked them directly, both of them,
+Absolutely. Asked them directly, both of them.
 
 [03:10:19] Art Bell:  
-With respect to what
+With respect to what?
 
 [03:10:20] Whitley Strieber:  
 The whole UFO phenomenon.
 
 [03:10:22] Art Bell:  
-And they said, " We don't want to talk about it. Please don't bring it up again."
+And they said?
+
+[03:10:22] Whitley Strieber:  
+"We don't want to talk about it. Please don't bring it up again."
 
 [03:10:28] Art Bell:  
 I wonder if they'll talk about it now.
