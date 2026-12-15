@@ -1332,7 +1332,7 @@ It's about we're learning to balance the male and female polarities of our being
 Right. Well, homosexual is supposed to be gay or lesbian. I suppose.
 
 [01:55:25] Katia Romanoff:  
-Yes. And so you might even dream you're having sex with your mother or your father, it's just a merger of energies. It means you're taking within yourself qualities you associate with that person. Has nothing to do with actual sexual desire toward that person. A lot of people will email us or call us and say, "I dreamed of having sex with my boss. What the heck does that mean? That means you're trying to emulate your boss. You're trying to
+Yes. And so you might even dream you're having sex with your mother or your father, it's just a merger of energies. It means you're taking within yourself qualities you associate with that person. Has nothing to do with actual sexual desire toward that person. A lot of people will email us or call us and say, "I dreamed of having sex with my boss. What the heck does that mean?" That means you're trying to emulate your boss. You're trying to
 
 [01:55:54] Art Bell:  
 Or you want a raise.
