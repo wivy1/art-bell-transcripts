@@ -206,7 +206,7 @@ And from when I when we made it outside, it was coming towards us and it was goi
 Oh, I meant to ask your mom about that. I'm glad you added that. How slowly would you guess this thing is moving?
 
 [00:27:20] Amy:  
-Oh my goodness, it was such a such a sight to see. You know what I mean? I I I really couldn't tell you, but I know it was going super slow.
+Oh my goodness, it was such a such a sight to see. You know what I mean? I really couldn't tell you, but I know it was going super slow.
 
 [00:27:29] Art Bell:  
 Well, your mom said
@@ -446,7 +446,7 @@ I'm a freelance journalist. I work. I I don't know if I can give any names out, 
 Yeah, you can. I don't care.
 
 [00:41:15] Peter Hadfield:  
-Radio networks in the U.S. I I I I freelance for ABC News.
+Radio networks in the U.S. I freelance for ABC News.
 
 [00:41:20] Art Bell:  
 ABC. I I knew I'd heard your name somewhere. It was on ABC. That's where.
@@ -470,7 +470,7 @@ Yeah, I mean, you know, let's not go overboard on this. There is a threat here, 
 Los Angeles.
 
 [00:42:04] Peter Hadfield:  
-Things other than earthquakes. You know, I mean, one has to sort of take the threats as they come. And of course, part of the job of being a journalist is you go to where the threats are. I mean, I was out in Taipei when the the earthquake struck in in in Taiwan, and I was actually broadcasting live when one of the aftershocks happened. And you know, you can't run for cover. You just got to keep on going. And part of the job of being a journalist is to is to be in in sort of the hot spots, and and that's what makes the job, I suppose, exciting as well as interesting.
+Things other than earthquakes. You know, I mean, one has to sort of take the threats as they come. And of course, part of the job of being a journalist is you go to where the threats are. I mean, I was out in Taipei when the the earthquake struck in Taiwan, and I was actually broadcasting live when one of the aftershocks happened. And you know, you can't run for cover. You just got to keep on going. And part of the job of being a journalist is to is to be in in sort of the hot spots, and and that's what makes the job, I suppose, exciting as well as interesting.
 
 [00:42:37] Art Bell:  
 Well, Peter, I live out here in the middle of the desert, west of Las Vegas, in a little town called Pahrump, Nye County, Nevada, and here a few weeks ago we had a 7.0 up in the high desert of California, and let me tell you, my friend, we it just scared the you know what out of me and everybody else around this valley. We got hit really hard here.
@@ -500,7 +500,7 @@ Absolutely,
 Actually unimaginable.
 
 [00:44:21] Peter Hadfield:  
-Yeah, it's going to be as you say. I mean, these earthquakes are really scary when they hit, and you can you can think you're as safe as anything when you don't feel one. But when it hits and everything is moving around, then then you think the whole world is going to collapse. So this is going to be quite a big one. Now the question is, what will be the threat to the capital? I'm actually more interested in in in the damage that that will do to the industrial belt west of Tokyo, because we're talking about upwards of a trillion dollars worth of damage, and this has been calculated by by a bank, and and and it's a very rough estimate. A trillion dollars.
+Yeah, it's going to be as you say. I mean, these earthquakes are really scary when they hit, and you can you can think you're as safe as anything when you don't feel one. But when it hits and everything is moving around, then then you think the whole world is going to collapse. So this is going to be quite a big one. Now the question is, what will be the threat to the capital? I'm actually more interested in the damage that that will do to the industrial belt west of Tokyo, because we're talking about upwards of a trillion dollars worth of damage, and this has been calculated by by a bank, and it's a very rough estimate. A trillion dollars.
 
 [00:44:56] Art Bell:  
 A trillion dollars.
@@ -560,7 +560,7 @@ Yeah, we have a we have there is an expression in Japanese which means basically
 Why?
 
 [00:50:59] Peter Hadfield:  
-I mean, if we are talking about major damage to the the heartland, industrial heartland of Japan, admittedly the the the damage to Tokyo from that particular earthquake may not be extensive. There will there will certainly be a lot of shaking, a lot of physical damage, but it's not going to exactly devastate Tokyo. But it will cause financial implications. And if I can just run you through the scenario, I've spoken to a lot of economists and and people who work in banks who've sort of looked at this problem. What would happen is that the Japanese, despite the fact that this is a country still in the deep recession, are still the world's major creditors. Now you mustn't forget that this country has huge trade surpluses, and it's reinvesting all that money, all the cash surpluses it has from its exports, is being reinvested and re-ploughed into things like the American stock market, the U.S. bond market. I mean, at one time the Japanese were buying up a third of U.S. treasuries at auction.
+I mean, if we are talking about major damage to the the heartland, industrial heartland of Japan, admittedly the damage to Tokyo from that particular earthquake may not be extensive. There will there will certainly be a lot of shaking, a lot of physical damage, but it's not going to exactly devastate Tokyo. But it will cause financial implications. And if I can just run you through the scenario, I've spoken to a lot of economists and and people who work in banks who've sort of looked at this problem. What would happen is that the Japanese, despite the fact that this is a country still in the deep recession, are still the world's major creditors. Now you mustn't forget that this country has huge trade surpluses, and it's reinvesting all that money, all the cash surpluses it has from its exports, is being reinvested and re-ploughed into things like the American stock market, the U.S. bond market. I mean, at one time the Japanese were buying up a third of U.S. treasuries at auction.
 
 [00:52:04] Art Bell:  
 No recall.

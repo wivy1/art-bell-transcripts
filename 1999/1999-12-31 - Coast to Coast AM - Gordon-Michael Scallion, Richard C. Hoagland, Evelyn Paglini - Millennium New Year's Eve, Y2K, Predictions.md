@@ -278,7 +278,7 @@ Know what? Technology has been. You know, my my sources tell me that technology 
 Again, Doctor Hawass at the pyramids. When you ask him about Atlantis, he goes, " Oh, baloney! Who built the pyramids? Well, the built pyramids, and he will demonstrate how that was done. But then, when you get you get to the point where you ask him, well, then, Doctor, how did they actually build the pyramids? And he just goes silent, and he goes, ah, but that is the great mystery, isn't it? We we have no idea how they did it. Well,
 
 [00:39:19] Gordon-Michael Scallion:  
-He is a he is a politician. Yes, and I have had conversations with him, and he loves his country, and he loves what he does, and there is a very strong religious control over what he does. But regardless of that, this is all going to be coming out in the year 2000. We're gonna we're gonna we're gonna see short pieces of it because the the the entrance that they found under the Sphinx, and when they showed it on television, all you saw was nothing. Everything was removed. It was just a it was part of a sarcophagus there.
+He is a he is a politician. Yes, and I have had conversations with him, and he loves his country, and he loves what he does, and there is a very strong religious control over what he does. But regardless of that, this is all going to be coming out in the year 2000. We're gonna we're gonna we're gonna see short pieces of it because the entrance that they found under the Sphinx, and when they showed it on television, all you saw was nothing. Everything was removed. It was just a it was part of a sarcophagus there.
 
 [00:40:01] Art Bell:  
 That's
@@ -730,7 +730,7 @@ It around. Perception. I'll say you watch it go, Bing, Bing, Bing, and then and 
 Right.
 
 [01:32:22] Gordon-Michael Scallion:  
-You know, which is a good thing. I think it's still active, but you know, the things that I'm seeing now seem to be much more powerful visions than than the earthquakes, and it it deals with massive amounts of water moving around and and and fire, volcanoes. The fire and water is is what
+You know, which is a good thing. I think it's still active, but you know, the things that I'm seeing now seem to be much more powerful visions than than the earthquakes, and it it deals with massive amounts of water moving around and fire, volcanoes. The fire and water is is what
 
 [01:32:48] Art Bell:  
 I see for for 2000. Boy, I hate to say this, but what you're saying now coincides with what a lot of other intuitives have said, particularly particularly about the sun, and about the current weather changes.
@@ -1347,13 +1347,13 @@ Oh, all right. It is
 In the realm of possibility. We're having a terrible drought here, two years in a row, here in the desert. Yes, well, we haven't had enough rain to generate to germinate annual seeds. I know the desert usually blooms in the winter, just like the winter rains you have there.
 
 [02:45:12] Art Bell:  
-I know the the the world's weather, sir. Without question, is in the middle of a change. I don't think anybody's arguing about that one anymore. Yeah.
+I know the world's weather, sir. Without question, is in the middle of a change. I don't think anybody's arguing about that one anymore. Yeah.
 
 [02:45:22] Caller 4:  
 All right. Well, listen. Wonderful. I just wanted to tell you, I don't know many other people here in Israel that listen to you, but I was in the states in '97, driving around on a great tour I took with my daughter, and listened to you at night while we were driving great distances. You changed our lives here. You had Philip Corso on then. That's right. And light bulbs went off all over the place in my head as I heard him explaining transistors and optical fibers and mylar and all this. Of a sudden, all all of it made so much sense. All of a sudden,
 
 [02:45:52] Art Bell:  
-He was. The world hasn't been the same since I listened to that show in July. He was an amazing man. There's no question about it. An amazing man. And I love it. Thank you. It was a real honor to have. I had more hours of interview of Colonel Corso than anybody in the American media or the media anywhere, for that matter. Thank you so much, sir. I just want to let you know the world keeps turning and the sun will come up soon. Soon where you are too. Good night and and and good luck to you in Israel. Yeah, this is a really good night, by the way, for the international line. So I guess I had to plug that, huh? If you would like to reach us from any exotic spot in the world and give us your report. The way you do it is get hold of the AT and T operator and then have her call eight hundred eight nine three zero nine zero three. Now I realize that Canadians can call that line, but if Canadians would sort of leave that alone and come in on one of the other lines tonight, we'll try and see what parts of the world we're able to hear from. Now Israel is a pretty good start. So if you're out there in the middle of wherever, South Africa, Asia, up late listening to the program, get hold of the AT and T operator and give us a call eight hundred eight nine three zero nine zero three. Wester the Rockies, you're on the air. Hi.
+He was. The world hasn't been the same since I listened to that show in July. He was an amazing man. There's no question about it. An amazing man. And I love it. Thank you. It was a real honor to have. I had more hours of interview of Colonel Corso than anybody in the American media or the media anywhere, for that matter. Thank you so much, sir. I just want to let you know the world keeps turning and the sun will come up soon. Soon where you are too. Good night and good luck to you in Israel. Yeah, this is a really good night, by the way, for the international line. So I guess I had to plug that, huh? If you would like to reach us from any exotic spot in the world and give us your report. The way you do it is get hold of the AT and T operator and then have her call eight hundred eight nine three zero nine zero three. Now I realize that Canadians can call that line, but if Canadians would sort of leave that alone and come in on one of the other lines tonight, we'll try and see what parts of the world we're able to hear from. Now Israel is a pretty good start. So if you're out there in the middle of wherever, South Africa, Asia, up late listening to the program, get hold of the AT and T operator and give us a call eight hundred eight nine three zero nine zero three. Wester the Rockies, you're on the air. Hi.
 
 [02:47:24] Caller 5:  
 Hi, Art. Air Force veteran. Dittos to you.
