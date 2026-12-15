@@ -107,7 +107,7 @@ And the bottom line is that there was a dramatic upsurge of this on July 6 that 
 Well, maybe it's just we haven't asked the right questions or tickled the right person to get the answer answered. Somebody knows what's going on. And to create that kind of energy field would take something just astronomical as far as the energy to you know would take to generate that kind of energy.
 
 [00:08:20] Linda Moulton Howe:  
-Today I talked about the July 6 incident with Professor Michael Kelley, electrical engineer and physicist at Cornell University, who researches the Earth ionosphere and was a consultant on the construction of the HAARP facility in Gakona, Alaska. That was built to transmit bursts of microwave energy at the ionosphere in order to study it. Professor Kelley looked at my `Earthfiles.com` news report about Hartsville while we were on the phone, and this was his first reaction.
+Today I talked about the July 6 incident with Professor Michael Kelley, electrical engineer and physicist at Cornell University, who researches the Earth ionosphere and was a consultant on the construction of the HAARP facility in Gakona, Alaska. That was built to transmit bursts of microwave energy at the ionosphere in order to study it. Professor Kelley looked at my `earthfiles.com` news report about Hartsville while we were on the phone, and this was his first reaction.
 
 [00:08:49] Michael Kelley:  
 All right, it's pretty mysterious.

@@ -1438,7 +1438,7 @@ According to the Associated Press, nearby Newark Airport reported no unusual fli
 Very good, but video was taken, so that can be tracked down.
 
 [02:23:41] Art Bell:  
-You know, of course. In fact, they've got a kind of a picture that came from the video in the `ABCNews.com` story. So, if you want to pursue it, go to `ABCNews.com`, and you'll get more than you bargained for there.
+You know, of course. In fact, they've got a kind of a picture that came from the video in the `ABCNews.com` story. So, if you want to pursue it, go to `abcnews.com`, and you'll get more than you bargained for there.
 
 [02:23:56] Caller 3 (Mark):  
 Very good.
