@@ -2641,6 +2641,3 @@ Thank you, sir.
 
 [02:54:16] Art Bell:  
 Good night, Albert. Bye bye. That's it, folks. Tomorrow night, internet security, denial of service attacks, and much worse. Good night.
-
-[02:55:29] Unknown Speaker 13:  
-Albert Taylor.
