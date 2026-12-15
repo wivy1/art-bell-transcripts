@@ -50,10 +50,7 @@ Well, of course, I went around the southern tip of Florida and up the east coast
 By the way, you mentioned QSL card. That's amateur radio talk. Are you a ham?
 
 [00:01:50] Robert Bodell:  
-No,
-
-[00:01:51] Robert Bodell:  
-No. I I listen to shortwave a lot when I'm on the boat.
+No, no. I I listen to shortwave a lot when I'm on the boat.
 
 [00:01:56] Art Bell:  
 So you're a shortwave listener, okay?
