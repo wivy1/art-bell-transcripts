@@ -1763,13 +1763,7 @@ I really enjoyed talking to Mister Hoagland the other night. Thank you for lendi
 Well, try and imagine the dynamics of Richard Hoagland and Apollo 14 astronaut Edgar Mitchell together.
 
 [01:47:32] Caller 16 (Steve):  
-That's going
-
-[01:47:32] Art Bell:  
-To
-
-[01:47:32] Caller 16 (Steve):  
-Be spectacular.
+That's going to be spectacular.
 
 [01:47:33] Art Bell:  
 Yeah.
