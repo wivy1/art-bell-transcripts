@@ -2269,4 +2269,4 @@ All right, and Canada as well. All of our friends out there, my friend. Thank yo
 And thank you very much. Good night, everyone.
 
 [01:51:31] Art Bell:  
-All right. Well, this is going to take a bit of digestion for many. I know. If you want a copy of this program, and I'm sure you do, the number is one eight hundred nine one seven four two seven eight. That's one eight hundred nine one seven four two seven eight to get a copy of this program from the High Desert. Good night.
+All right. Well, this is going to take a bit of digestion for many. I know. If you want a copy of this program, and I'm sure you do, the number is 1-800-917-4278. That's 1-800-917-4278 to get a copy of this program from the High Desert. Good night.

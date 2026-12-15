@@ -1829,4 +1829,4 @@ Thank you, my friend.
 Thank you very much.
 
 [02:01:19] Art Bell:  
-That's Al Bielek. Ladies and gentlemen, if you would like a copy of this program, it is going to be a five-hour program because my guest coming up is going to follow up on what you just heard in part and take you way beyond. So Al Bielek, Sean David Morton, if you want a copy of the program, one eight hundred nine one seven four two seven eight is the number to call right now. That's one eight hundred nine one seven four two seven eight.
+That's Al Bielek. Ladies and gentlemen, if you would like a copy of this program, it is going to be a five-hour program because my guest coming up is going to follow up on what you just heard in part and take you way beyond. So Al Bielek, Sean David Morton, if you want a copy of the program, 1-800-917-4278 is the number to call right now. That's 1-800-917-4278.

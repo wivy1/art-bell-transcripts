@@ -854,4 +854,4 @@ All right, my friend, out of time. That's it. Networks have to operate by the cl
 Same for me. It's been wonderful.
 
 [01:30:42] Art Bell:  
-Take care, my friend, John Hogue, and that's it, folks. We're out of time. To get a copy of this program, call beginning now one eight hundred nine one seven four two seven eight. That's one eight hundred nine one seven four two seven eight. From the high desert near Dreamland, I'm Art Bell. Good night.
+Take care, my friend, John Hogue, and that's it, folks. We're out of time. To get a copy of this program, call beginning now 1-800-917-4278. That's 1-800-917-4278. From the high desert near Dreamland, I'm Art Bell. Good night.
