@@ -968,7 +968,7 @@ And I never said I did, Art.
 No, I'm asking you now, Kal.
 
 [01:30:39] Art Bell:  
-You do agree, Kal, that you have not talked with him since July of nineteen ninety five?
+You do agree, Kal, that you have not talked with him since July of 1995?
 
 [01:30:44] Kal Korff:  
 I agree have not talked in person on the phone with him. I did send him an email. It also went to UFO Update. That if he didn't get it and someone intercepted it, which I don't understand what that means. No, that's not my problem.

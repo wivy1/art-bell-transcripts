@@ -133,7 +133,7 @@ They show very, very clear pictures taken over several hours of the comet. And a
 Do the best you can.
 
 [00:07:57] Lee Shargel:  
-If anybody has ever seen the HST PRC ninety five dash forty one photo taken on October fifth, nineteen ninety five, there is two definite objects in that in that Hubble picture, and that's because the Hubble was looking at it dead on.
+If anybody has ever seen the HST PRC ninety five dash forty one photo taken on October 5th, 1995, there is two definite objects in that in that Hubble picture, and that's because the Hubble was looking at it dead on.
 
 [00:08:17] Art Bell:  
 Is that the one that they call Hale-Bopp's eyes?
@@ -379,7 +379,7 @@ Rockies at 1-800-618-8255 1-800-618-8255 East of the Rockies at 1-800-825-5033 1
 It is indeed. And how could a person not follow this story? I guess that's what I would ask. With all of these different sources seemingly disconnected, but saying the same thing, how could a person not follow it? I wonder. All right, we're going to get back to Doctor Shargel in just a moment.  My guest is Dr. Lee Shargel. He wrote a book years ago about all of this. How many years ago did you write that book?
 
 [00:23:40] Lee Shargel:  
-I actually wrote the book. I began writing it in nineteen ninety one. I finished it in nineteen ninety three, and rewrote it again, and finished it last year. And it'll be out on March first of nineteen ninety seven.
+I actually wrote the book. I began writing it in 1991. I finished it in 1993, and rewrote it again, and finished it last year. And it'll be out on March 1st of 1997.
 
 [00:23:56] Art Bell:  
 Oh, so if a person wanted your book right now.
