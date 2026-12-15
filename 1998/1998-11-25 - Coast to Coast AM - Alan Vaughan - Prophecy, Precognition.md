@@ -1846,7 +1846,13 @@ I'm not sure of that.
 So what part of you went up above your head and looked at Paris?
 
 [02:27:12] Art Bell:  
-Well, look, I not the flesh and bone. Look, I firmly believe that our conscious brains we don't know a whole lot about. In fact, we probably know a fraction of what we ought to know about what our brains are capable of doing. And who's to say that what happened to me is not a function of a living, conscious, working brain? But that is not. I can't extend that to automatically include a life that follows this one, a soul, an immortal soul. Oh, yes, but that goes along with the Big G, God.
+Well, look, I...
+
+[02:27:13] Alan Vaughan:  
+Not the flesh and bone.
+
+[02:27:13] Art Bell:  
+Look, I firmly believe that our conscious brains we don't know a whole lot about. In fact, we probably know a fraction of what we ought to know about what our brains are capable of doing. And who's to say that what happened to me is not a function of a living, conscious, working brain? But that is not. I can't extend that to automatically include a life that follows this one, a soul, an immortal soul. Oh, yes, but that goes along with the Big G, God.
 
 [02:27:55] Alan Vaughan:  
 That's related,
