@@ -233,7 +233,7 @@ Well, we have a lot of resources because we have a lot of investigative tools an
 Yeah, it's SRSmith and the number one, SRSmith1 at EarthLink dot com. SRSmith1 at EarthLink dot com.
 
 [00:23:03] Art Bell:  
-Okay. Well, I guarantee you are going to get some email. Now, all the only advice I'm going to give to you is, do custodial control of this tooth. Yeah, no matter what's offered to you.
+Okay. Well, I guarantee you are going to get some email. Now, all the only advice I'm going to give to you is, do not lose custodial control of this tooth. Yeah, no matter what's offered to you.
 
 [00:23:22] Steve Smith:  
 I had thought about getting this carbon dated, but carbon dating only goes back 50,000 years. That's a joke, you know. So, I don't know how this could be dated. And the thing about this tooth is, to me, it doesn't look fossilized. It's got- I don't know if you can tell it from the photos that I sent you, but this thing has still got like gloss enamel on it. It's not like a rock. It's like a tooth.
