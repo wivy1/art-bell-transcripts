@@ -795,7 +795,10 @@ And what is that? What is the new class?
 There's no name on it, but it's a class above X.
 
 [01:16:09] Stewart Best:  
-They know something's going on. There's no question about it.
+They know something's going on.
+
+[01:16:11] Art Bell:  
+There's no question about it.
 
 [01:16:14] Earl Crockett:  
 So X was the largest possible kind of sun event that we could have, and now we have a category above X.
