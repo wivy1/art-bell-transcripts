@@ -675,8 +675,29 @@ Yeah, I'm Doug. I'm calling from Coquitlam, British Columbia.
 [00:44:14] Art Bell:  
 Yes, sir.
 
-[00:44:15] Whitley Strieber:  
-Hello, Mr. Strieber. Hi, how are you? Truly an honor to speak with you, sir. Well, thank you. Okay, Mr. Strieber, with your experiences of of abduction and knowledge of ETs, if this comes to first contact, in your opinion, how do you think that we we will be approached? It's going to be a very stressful experience, and it will be devised that way because, as I've said earlier, this experience is in in its overall structure, it's evolutionary. I think we should be very cautious about the experience, just in general. I always advise that this is how it appears to me, but evolution-remember-to the to the creatures that are experiencing it-is is a difficulty. Is difficult. It's only afterwards when you look at the results that you think, " Oh, what a wonderful thing has happened!" But while it's happening, it isn't easy. When I saw Independence Day come out last summer, I thought to myself, " It's quite possible that the visitors are getting closer, and that this has something to do with it." The reason being that they come when they come into the individual's life, they come on a tide of fear. The first thing that that happens to you when when when they usually they're in your life when you're a child, and it's wonderful. Then they go away and they come back again when you're an adult, and it's terrible. And you you are then in a position of you have to overcome your fear, and you do that not by convincing yourself that they're not dangerous because they won't let you do that. The more you try to convince yourself of that, as it happened to me and many other people, the more dangerous they seem. You have to just surrender to the situation completely. Okay, I think it's going to be tough, but I can guarantee you one thing: we'll get through it. The individual always gets through this thing. You don't. You just don't find people who are destroyed by the contact experience. A few probably, but the great majority of people who have it get through it. It seems impossible, but they do, and they grow from it. Most of them, I think, as a species and as a and as a society, we certainly will. Do you feel positive about this situation? Overall, yeah, a tough, difficult situation to handle, but one that, in the end, is going to have positive benefits for mankind. That's my feeling. I don't. There's certain things I don't buy into anymore. I used to. I used to really fear the idea that they were going to sort of take us over in some way. But there's no. It. It would have already happened. The problem is, if this is an invasion, they're they're not using the most valuable tool that they could possess, which would be surprise.
+[00:44:15] Caller 7 (Doug):  
+Hello, Mr. Strieber.
+
+[00:44:17] Whitley Strieber:  
+Hi, how are you?
+
+[00:44:17] Caller 7 (Doug):  
+Truly an honor to speak with you, sir.
+
+[00:44:19] Whitley Strieber:  
+Well, thank you.
+
+[00:44:20] Caller 7 (Doug):  
+Okay, Mr. Strieber, with your experiences of of abduction and knowledge of ETs, if this comes to first contact, in your opinion, how do you think that we we will be approached?
+
+[00:44:35] Whitley Strieber:  
+It's going to be a very stressful experience, and it will be devised that way because, as I've said earlier, this experience is in in its overall structure, it's evolutionary. I think we should be very cautious about the experience, just in general. I always advise that this is how it appears to me, but evolution-remember-to the to the creatures that are experiencing it-is is a difficulty. Is difficult. It's only afterwards when you look at the results that you think, " Oh, what a wonderful thing has happened!" But while it's happening, it isn't easy. When I saw Independence Day come out last summer, I thought to myself, " It's quite possible that the visitors are getting closer, and that this has something to do with it." The reason being that they come when they come into the individual's life, they come on a tide of fear. The first thing that that happens to you when when when they usually they're in your life when you're a child, and it's wonderful. Then they go away and they come back again when you're an adult, and it's terrible. And you you are then in a position of you have to overcome your fear, and you do that not by convincing yourself that they're not dangerous because they won't let you do that. The more you try to convince yourself of that, as it happened to me and many other people, the more dangerous they seem. You have to just surrender to the situation completely. Okay, I think it's going to be tough, but I can guarantee you one thing: we'll get through it. The individual always gets through this thing. You don't. You just don't find people who are destroyed by the contact experience. A few probably, but the great majority of people who have it get through it. It seems impossible, but they do, and they grow from it. Most of them, I think, as a species and as a and as a society, we certainly will.
+
+[00:46:41] Caller 7 (Doug):  
+Do you feel positive about this situation?
+
+[00:46:46] Whitley Strieber:  
+Overall, yeah, a tough, difficult situation to handle, but one that, in the end, is going to have positive benefits for mankind. That's my feeling. I don't. There's certain things I don't buy into anymore. I used to. I used to really fear the idea that they were going to sort of take us over in some way. But there's no. It. It would have already happened. The problem is, if this is an invasion, they're they're not using the most valuable tool that they could possess, which would be surprise.
 
 [00:47:16] Caller 7 (Doug):  
 Certainly,
