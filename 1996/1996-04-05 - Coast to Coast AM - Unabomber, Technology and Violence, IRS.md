@@ -7,7 +7,7 @@
 From the High Desert and the Great American Southwest, I bid you all good evening, good morning, wherever it is you may be. From the Tahitian and Hawaiian Islands in the West, all the way back east to the Caribbean and the U.S. Virgin Islands, south, well into hammock country in South America, north to the pole. This is Coast to Coast AM. Hi, everybody. It is Good Friday. Now, see, would the Antichrist point that out? No. Good Friday, Easter is coming Sunday. The weekend is here. It's going to be a lot of open line talk radio all night long. There's somebody I've got to thank out there. You know, I recommended to you about about a week ago the movie Seven. With a little asterisk warning, yes, it's a rough and tumble movie, so you be warned. But such acting, such production. Got a call from Mark Sundrack at Gateway Productions. Thank you, Mark. Mark sent me an original script to the movie Seven, the actual script, script form, used.
 
 [00:01:48] Art Bell:  
-And so, thank you, Mark. It's a great honor to have it. I don't know how I'm going. I'm going to mount it or frame it or something. Not exactly sure what I'm going to do with it, but I'm very honored. That was an incredible, absolutely an incredible motion picture. If you get a chance to go out and rent it, or maybe you already have, based on what I said last week, I'd be interested in your reaction. Gratuitous violence? I don't think so. A a whale of a story, to be sure, one of the most tense, fun. You know, I say fun from a sort of it. I actually had to stop that movie about three times and just sort of relax for a few minutes, get it back together again, go back to watching it. So thank you, Mark. The Unabomber, Theodore Kaczynski, is now in a Helena, Montana jail. The FBI going very carefully, bit by bit, through his small cabin and his whole past. He waived hearings that would have put everything on a fast track, and so it looks like it'll be a while before we see him in front of a grand jury. Allegedly, he killed, evaded capture for 17 years. A math professor turned recluse. They're looking very carefully at hotel records. It seems on 25 occasions, since 1982, he went to a Helena hotel. On many occasions, right after the stay, they're able to document bombs exploded, killing or maiming people. The postmarks on the bombs were never from Montana, but from various places, usually California. He bought obscure books and read them while he was there. But the big break of the day appears to be one of the manual typewriters at that little cabin, according to the FBI, would appear to be a match for the one used to type his manifesto. There was a one million dollar reward for his capture. No word on whether it's going to go to the family.
+And so, thank you, Mark. It's a great honor to have it. I don't know how I'm going. I'm going to mount it or frame it or something. Not exactly sure what I'm going to do with it, but I'm very honored. That was an incredible, absolutely an incredible motion picture. If you get a chance to go out and rent it, or maybe you already have, based on what I said last week, I'd be interested in your reaction. Gratuitous violence? I don't think so. A whale of a story, to be sure, one of the most tense, fun. You know, I say fun from a sort of it. I actually had to stop that movie about three times and just sort of relax for a few minutes, get it back together again, go back to watching it. So thank you, Mark. The Unabomber, Theodore Kaczynski, is now in a Helena, Montana jail. The FBI going very carefully, bit by bit, through his small cabin and his whole past. He waived hearings that would have put everything on a fast track, and so it looks like it'll be a while before we see him in front of a grand jury. Allegedly, he killed, evaded capture for 17 years. A math professor turned recluse. They're looking very carefully at hotel records. It seems on 25 occasions, since 1982, he went to a Helena hotel. On many occasions, right after the stay, they're able to document bombs exploded, killing or maiming people. The postmarks on the bombs were never from Montana, but from various places, usually California. He bought obscure books and read them while he was there. But the big break of the day appears to be one of the manual typewriters at that little cabin, according to the FBI, would appear to be a match for the one used to type his manifesto. There was a one million dollar reward for his capture. No word on whether it's going to go to the family.
 
 And again, the reason I am now and have always been interested in the Unabomber is his message. I read the manifesto. Did you? He rages against modern technology-the very kind of things that I'm using here. And I have questions. We talked about this yesterday about technology, and I wonder if it's moving just a bit faster than society's ability to assimilate it. Anyway, with what we know of the Unabomber, he lived the life he preached: little cabin, broken-down bicycle, no plumbing, no electricity, an outhouse-a very austere life indeed. So there you've got it. I don't know that he had it all wrong about technology. He certainly didn't have it all right either, and the manner of the message, no matter the argument, was of course wrong.
 
@@ -25,13 +25,13 @@ Good morning, Art.
 Yes, sir.
 
 [00:24:42] Caller 1:  
-Yes, sir. I was just wondering what your opinion is on the the conditions up in Montana.
+Yes, sir. I was just wondering what your opinion is on the conditions up in Montana.
 
 [00:24:51] Art Bell:  
 Which conditions do you speak of?
 
 [00:24:54] Caller 1:  
-I am talking about the Unabomber and the the Aryan Nation, or
+I am talking about the Unabomber and the Aryan Nation, or
 
 [00:25:01] Art Bell:  
 Now, now, not the Aryan Nations. It's the Freemen.
@@ -78,7 +78,7 @@ Do you?
 Yeah.
 
 [00:26:34] Art Bell:  
-Do you have any preferences? You you know what I'm talking about, don't you? When I say that domestic shortwave is okay, but the big powerhouses are in the former communist Eastern Bloc countries.
+Do you have any preferences? You know what I'm talking about, don't you? When I say that domestic shortwave is okay, but the big powerhouses are in the former communist Eastern Bloc countries.
 
 [00:26:50] Caller 2:  
 Yeah, I've heard they had like those super huge stations that they used to use to block messages from the West.
@@ -326,7 +326,7 @@ Yes,
 And British Columbia just had one.
 
 [00:34:00] Art Bell:  
-Well, I mean, you you don't have to just look there. Thank you very much. Look at our own cities. In the places where we have got the strictest gun laws, Washington D.C. can't have a handgun there. New York, New York City, can't have one there. California's got stricter than average laws, and all of these places lead the crime stats. That goes back to yesterday's discussion about why we have crime. Somebody was trying to tell me if only we'd spend more billions of dollars, more money, we wouldn't have crime. Baloney. I say baloney. Around the world, in lots of third world nations, which I said yesterday, you will find crushing, profound poverty, hillsides with people living in tiny, ramshackle affairs that fall down when it rains hard. I mean real poverty, crunching, grinding poverty, as we don't know here, and yet without basically a lot of crime. How can that be? If money is the factor that lessens crime, well, then the U.S. with its relative rich, rich people, shouldn't have very much crime. And yet we do. Why? Why? East of the Rockies, you're on the air. Good morning.
+Well, I mean, you don't have to just look there. Thank you very much. Look at our own cities. In the places where we have got the strictest gun laws, Washington D.C. can't have a handgun there. New York, New York City, can't have one there. California's got stricter than average laws, and all of these places lead the crime stats. That goes back to yesterday's discussion about why we have crime. Somebody was trying to tell me if only we'd spend more billions of dollars, more money, we wouldn't have crime. Baloney. I say baloney. Around the world, in lots of third world nations, which I said yesterday, you will find crushing, profound poverty, hillsides with people living in tiny, ramshackle affairs that fall down when it rains hard. I mean real poverty, crunching, grinding poverty, as we don't know here, and yet without basically a lot of crime. How can that be? If money is the factor that lessens crime, well, then the U.S. with its relative rich, rich people, shouldn't have very much crime. And yet we do. Why? Why? East of the Rockies, you're on the air. Good morning.
 
 [00:35:38] Caller 6:  
 Good morning. I am so glad you're going short wave.
@@ -389,7 +389,7 @@ Yeah.
 No, I, I've become rather possessive of my hand, and it's healing now, and I have no desire to send it through another cycle. So I'm letting, I'm going to let Comet come to me, and he slowly is venturing forth. It is the most amazing thing that you've ever seen in your whole life. Watching a completely wild animal begin to say to himself, " eternal food. What an interesting concept. Eternal water. Eternal soft places to sleep. perhaps this will be all right. You know, from that first, I'll kill anybody who gets in my way. Kind of reaction.
 
 [00:38:07] Caller 7 (Dan):  
-Sure. Yeah, it's really neat to see that happen. And I, I'm, you're to be commended for for doing that and putting up with all the, you know, the pain that goes with it.
+Sure. Yeah, it's really neat to see that happen. And I, I'm, you're to be commended for doing that and putting up with all the, you know, the pain that goes with it.
 
 [00:38:16] Art Bell:  
 No pain, no gain.
@@ -455,7 +455,7 @@ Yes.
 You know, many people forget that Native Americans were the ones that came up with the Constitution. You know, if you look back in history, the Cherokee people had a Constitution that almost mimics our Constitution, and they believed in you know freedom is one of the highest things that they believe in in their Constitution. People forget about that and say you know things derogatory about Native American Indians, and I think that people ought to look back and take a look at that a little bit stronger. I enjoy your show.
 
 [00:40:58] Art Bell:  
-I thank you for the call, my friend. I think freedom is hardly an original concept. I think freedom is probably as basic a part of our longings and wants and natural needs and all the rest of it is any any human aspiration that has ever been. Don't you suppose that would be true? What do you think about Mr. Brando's idea of breeding or discovering a genetic way to take violence out of man? My question for you is: If they did that, do you think that more than just our violent nature would go? Wouldn't it sort of take the the edge off altogether? We'll be back.
+I thank you for the call, my friend. I think freedom is hardly an original concept. I think freedom is probably as basic a part of our longings and wants and natural needs and all the rest of it is any any human aspiration that has ever been. Don't you suppose that would be true? What do you think about Mr. Brando's idea of breeding or discovering a genetic way to take violence out of man? My question for you is: If they did that, do you think that more than just our violent nature would go? Wouldn't it sort of take the edge off altogether? We'll be back.
 
 [00:42:57] Art Bell:  
 Good morning. It's good to be here, everybody. As usual, off on kind of a weird track. Before listen, before I get back onto it, don't forget our international line. It is open.
@@ -643,7 +643,7 @@ I did too, and I thought of something that was really dynamic.
 Yes.
 
 [00:54:04] Caller 11 (Ann):  
-And that is, what if? Well, let me preface this. I had read a story a number of years ago about World War One, how the Germans had taken a projector, and they had gone into the small French town and projected an image of the Blessed Mother, and the French soldier soldiers dropped their guns upon seeing this image, and so it was like an instant surrender on their part. And I wondered, with our technology and holographic imagery, if they, for example, projected the image of of Christ as it's predicted in the Bible coming from east to west, how some evil force could manipulate people with that.
+And that is, what if? Well, let me preface this. I had read a story a number of years ago about World War One, how the Germans had taken a projector, and they had gone into the small French town and projected an image of the Blessed Mother, and the French soldier soldiers dropped their guns upon seeing this image, and so it was like an instant surrender on their part. And I wondered, with our technology and holographic imagery, if they, for example, projected the image of Christ as it's predicted in the Bible coming from east to west, how some evil force could manipulate people with that.
 
 [00:55:03] Art Bell:  
 Well, I must admit, if the image of Christ were to suddenly appear in the heavens, it would it would get to me too.
@@ -811,7 +811,7 @@ It goes under a couple different names. Mr. Buchanan calls it controlled remote 
 Controlled remote viewing,
 
 [01:03:00] Caller 13:  
-Which which is really pretty, I'd say an apt title for it because it really is under a very controlled environment that you do this. In in response to the question you asked me before the break, I was thinking about it a little bit, and I guess the best way to answer it is I'm not the best person to answer it because of the nature of learning remote viewing. It's kind of akin to like learning to play the piano. You first learn out, you learn to you know do your scales,
+Which which is really pretty, I'd say an apt title for it because it really is under a very controlled environment that you do this. In response to the question you asked me before the break, I was thinking about it a little bit, and I guess the best way to answer it is I'm not the best person to answer it because of the nature of learning remote viewing. It's kind of akin to like learning to play the piano. You first learn out, you learn to you know do your scales,
 
 [01:03:32] Art Bell:  
 Sure,
@@ -964,7 +964,7 @@ Well, just just the people who don't belong here, really.
 I see.
 
 [01:11:04] Caller 15 (Todd):  
-And the second part is about the the gene to get rid of the violence.
+And the second part is about the gene to get rid of the violence.
 
 [01:11:10] Art Bell:  
 Yes.
@@ -1124,7 +1124,7 @@ Well, I'm not a joiner. I don't join anything. I never have been. I don't know w
 Well, what kind of organization is it? That's what I'm asking.
 
 [01:18:26] Art Bell:  
-Well, I'm sure you were able to read that in the brochures, and you know what they're concerned with-the things they're concerned with-that is-and you've just got to sit down and decide whether you associate with that, whether you agreed to to the extent that you would become involved. I've just always shied away from involvement in that kind of thing. So, again, I wouldn't, I wouldn't advise you.
+Well, I'm sure you were able to read that in the brochures, and you know what they're concerned with-the things they're concerned with-that is-and you've just got to sit down and decide whether you associate with that, whether you agreed to the extent that you would become involved. I've just always shied away from involvement in that kind of thing. So, again, I wouldn't, I wouldn't advise you.
 
 [01:18:51] Caller 19 (Ann):  
 Okay. Well, I don't know anything about political organizations and stuff, and I, so I just, I'll just toss it. I just. That's
@@ -1508,7 +1508,7 @@ But I bet you don't really give them a ticket, though, huh?
 No, but I have talked to sergeants and superior officers on them.
 
 [01:41:55] Art Bell:  
-All right, sir. Thank you. I yes, I suppose I can tell this story now. I used to work for the Monterey 9-1-1 system. I was a 9-1-1 operator. Boy, what a job that was! I'll tell you, keeping control of and in your head what a whole bunch of police cars and officers are doing, what kind of call they're on, controlling the local fire department at the same time dispatching fire and talking to frantic people on 9-1-1 lines. I did that for a year, and of course that doesn't make you a cop, but since you are the one who dispatches the cops, in other words, you control their workload. They show some deference you, and I, as I said, I'm a little heavy on the pedal. And I remember going home one day in excess of the speed limit by probably about 20 miles an hour, and I was stopped, and I didn't, I didn't claim any special. You know, I didn't even tell the the cop who I was, even though I dispatched him, and he wrote out the ticket, and asked me for took a look at my ID after he had written the ticket. Somehow he took a look at the ID a little closer, and figured out who I was, and got jumping up and down angry because he was going to have to cancel that ticket because there was no way in hell he was about to write a dispatcher a ticket, he was really angry with me for not telling him who I was in the first place. I mean, I'll tell you privately. Said, " Do you think I'm out of my mind? Do you think I'm going to write you a ticket? I know your boss, and he determines my workload. And you let me write out this. And he was angry with me. So cops rarely give each other tickets. It's part of the great code of silence and protection of each other that occasionally gets them in trouble. That's a small example of it, but it's a true story. So I got chewed out for not telling him who I was. He had to end up ripping that ticket up. I said, "Go ahead, give it to me." Said, "Are you kidding?" We'll be back.
+All right, sir. Thank you. I yes, I suppose I can tell this story now. I used to work for the Monterey 9-1-1 system. I was a 9-1-1 operator. Boy, what a job that was! I'll tell you, keeping control of and in your head what a whole bunch of police cars and officers are doing, what kind of call they're on, controlling the local fire department at the same time dispatching fire and talking to frantic people on 9-1-1 lines. I did that for a year, and of course that doesn't make you a cop, but since you are the one who dispatches the cops, in other words, you control their workload. They show some deference you, and I, as I said, I'm a little heavy on the pedal. And I remember going home one day in excess of the speed limit by probably about 20 miles an hour, and I was stopped, and I didn't, I didn't claim any special. You know, I didn't even tell the cop who I was, even though I dispatched him, and he wrote out the ticket, and asked me for took a look at my ID after he had written the ticket. Somehow he took a look at the ID a little closer, and figured out who I was, and got jumping up and down angry because he was going to have to cancel that ticket because there was no way in hell he was about to write a dispatcher a ticket, he was really angry with me for not telling him who I was in the first place. I mean, I'll tell you privately. Said, " Do you think I'm out of my mind? Do you think I'm going to write you a ticket? I know your boss, and he determines my workload. And you let me write out this. And he was angry with me. So cops rarely give each other tickets. It's part of the great code of silence and protection of each other that occasionally gets them in trouble. That's a small example of it, but it's a true story. So I got chewed out for not telling him who I was. He had to end up ripping that ticket up. I said, "Go ahead, give it to me." Said, "Are you kidding?" We'll be back.
 
 [01:46:26] Art Bell:  
 Good morning, everybody. This is a Friday night, Saturday morning version, or if you're listening to the repeat, the Sunday night, Monday morning, one way or the other. Anyway, we're here from the National Werewolf Society. That's right, the Werewolf Society. I just got a fax. And I wonder what it'll say. Dear Art, we're tired of you, goofy humans, and we're declaring war against you, jerks. Art, please don't be offended. We consider you to be a useful tool for opening human minds to the possibility of other realities. However, we are now initiating our first wave of human consumption in the state of Oregon, as of this morning. Oh no! Why would you want to start eating Oregonians? They are particularly a tough breed, and oh well. West of the Rockies, you're on the air. Hello.
@@ -1658,7 +1658,7 @@ Well, I certainly would rather believe Charlie's coming to the right than I woul
 Well, I don't think there's much chance of that, though.
 
 [01:54:25] Art Bell:  
-But you know, does one know when it's happening to to one? In other words, when you're undergoing a ideological change, maybe you don't know it, like the frog in the slowly warming, finally boiling water.
+But you know, does one know when it's happening to one? In other words, when you're undergoing a ideological change, maybe you don't know it, like the frog in the slowly warming, finally boiling water.
 
 Maybe it sneaks up on you.
 
