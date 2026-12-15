@@ -1484,7 +1484,7 @@ Well, thanks, Art. I really enjoyed it.
 Absolutely amazed, and if you would one more time give the number, the 800 number for your book.
 
 [01:48:49] Sue Kovach:  
-Okay, it's 800 905 8367.
+Okay, it's 800-905-8367.
 
 [01:48:55] Art Bell:  
 8367\. All right, I have held your book up and put the number up on my website, and I'll leave it up there overnight. How about that?
