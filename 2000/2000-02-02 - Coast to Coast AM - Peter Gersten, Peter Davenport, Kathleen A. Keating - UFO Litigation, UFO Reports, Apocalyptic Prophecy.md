@@ -1742,7 +1742,7 @@ Yes.
 [01:46:24] Art Bell:  
 Did you hear? She of course she was coming home from church on a bicycle, got slammed by a truck and thrown sixty feet. She was dead,
 
-[01:46:36] Kathleen A. Keating:  
+[01:46:36] Art Bell:  
 And she went to. You know, do I want to say hell? She saw. She said. Parts of the place that she went to. Had to be hell. And she was also with the light. It was a remarkable, remarkable thing to hear that interview, and. She talked about. Agonizing thousands and millions of bodies and agony and that sort of thing. Is. Is that the hell you think you know?
 
 [01:47:12] Kathleen A. Keating:  
