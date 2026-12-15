@@ -331,7 +331,7 @@ Yeah, wouldn't
 We all? You bring up-it's a wonderful question. What do we do? You know, do we take advantage of the technology, and what does that do to us as humans?
 
 [00:15:56] Art Bell:  
-Well, all right. Yesterday, when they announced this new definitive test for breast cancer, they said it raises some horrendous questions about whether people even ought to take the test. We like that we haven't got the cure yet. Well, so there's that. Now, being forewarned is forearmed, I suppose, and you could have breasts and ovaries removed. You have that option. Sure. Or you could just go for a close scrutiny and monitoring, recognizing that just because the gene is there doesn't mean that that's going to trigger anything. But beyond that, if with an eighty-seven percent lifetime probability, you know this information, if it gets to an insurance company, yes, you are dead meat. That gets back to privacy issues we were
+Well, all right. Yesterday, when they announced this new definitive test for breast cancer, they said it raises some horrendous questions about whether people even ought to take the test. We like that we haven't got the cure yet. Well, so there's that. Now, being forewarned is forearmed, I suppose, and you could have breasts and ovaries removed. You have that option. Sure. Or you could just go for a close scrutiny and monitoring, recognizing that just because the gene is there doesn't mean that that's going to trigger anything. But beyond that, if with an 87% lifetime probability, you know this information, if it gets to an insurance company, yes, you are dead meat. That gets back to privacy issues we were
 
 [00:16:47] Ken Goddard:  
 Talking about before. We've got to work these things out at a social level. How do we deal with all this information? And there is going to be a whole lot more available. Scientists are picking us apart.
@@ -1030,7 +1030,7 @@ What a cool question, huh? East of the Rockies, you're on the air with Ken Godda
 Hi. I was curious if you were aware that those figures that you gave on infectious diseases being up 58, 87. Yes. Uh huh. Well, actually, if you subtract the number of AIDS people with AIDS, it drops down to twenty two percent. At least that's what I've heard.
 
 [00:50:21] Art Bell:  
-In other words, a well, no, I heard the exact opposite. That the AIDS people accounted for twenty two percent of the total figure. Oh, the total increase. So it's still horrifying, no matter which way you look at it. But the fact of the matter is, AIDS is here, and it is, and and the tot totality of the increase in disease, infectious disease deaths, is up eighty seven percent.
+In other words, a well, no, I heard the exact opposite. That the AIDS people accounted for twenty two percent of the total figure. Oh, the total increase. So it's still horrifying, no matter which way you look at it. But the fact of the matter is, AIDS is here, and it is, and and the tot totality of the increase in disease, infectious disease deaths, is up 87%.
 
 That's a non nontrivial number.
 

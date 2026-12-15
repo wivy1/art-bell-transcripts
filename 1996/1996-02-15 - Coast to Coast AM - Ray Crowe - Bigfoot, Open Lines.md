@@ -369,7 +369,7 @@ We don't think. We think it's a model of some kind. There's all kinds of things 
 All right, now despite the fact that you looked at some of these things that have really made the headlines, and you you come away doubtful about them, you still have a basic belief that the Bigfoot thing is real, don't you? Exactly
 
 [00:37:20] Ray Crowe:  
-Right. The problem is about ninety percent of the reports that come in are hoaxes, errors, as one thing or another, but that still doesn't mean I don't pay any attention to them because I know there are some of those reports that are good, and we do our best to investigate them all. But you never know. For instance, the Peter Byrne that I was talking about earlier once told me a story that he investigated of a state policeman that had come and told him about a Bigfoot sighting. Well, he went back with the state policeman, and the policeman was very embarrassed because there was just a big black stump
+Right. The problem is about 90% of the reports that come in are hoaxes, errors, as one thing or another, but that still doesn't mean I don't pay any attention to them because I know there are some of those reports that are good, and we do our best to investigate them all. But you never know. For instance, the Peter Byrne that I was talking about earlier once told me a story that he investigated of a state policeman that had come and told him about a Bigfoot sighting. Well, he went back with the state policeman, and the policeman was very embarrassed because there was just a big black stump
 
 [00:37:56] Art Bell:  
 There.
@@ -966,7 +966,7 @@ Yeah, I also watched the CNN debate and or the CNN coverage, and the I thought t
 I've been calling for it for I don't know how long. Something just like that, and lo and behold, after all these years, there it was on CNN last night. Did you, as you watched it, and this is the interesting question, did you generally find yourself in agreement with it as it went along? If you'd had the little knob in your hand, would you have been turning it pretty much like the people were?
 
 [01:52:52] Caller 10 (Tim):  
-Ah, yeah, about ninety percent of the time, I would say I was in agreement.
+Ah, yeah, about 90% of the time, I would say I was in agreement.
 
 [01:52:56] Art Bell:  
 Same here. Same here.

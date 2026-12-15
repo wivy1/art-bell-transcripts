@@ -852,7 +852,7 @@ So what it's telling us is sun and moon function, and but there's another reason
 That's right.
 
 [00:57:19] Krsanna Duran:  
-Then if you know how that stress is going to be released, you can plot your earthquake zones. Now, one of the key stress points in the Earth grid right now is marked by those two pyramids, and the evidence I've done a tremendous amount of research on this is that by extending angles at 52 degrees across the globe from those two pyramids, I explained. Well, I won't use the word "explained." Let's put it like this: eighty-five percent of the earthquakes in North America during a three-month, a random three-month period that I just went to the USGS and got the data was in those zones, in exact precise nine-degree zones extended from those two pyramids. So those two pyramids are stress point in the Earth's grid.
+Then if you know how that stress is going to be released, you can plot your earthquake zones. Now, one of the key stress points in the Earth grid right now is marked by those two pyramids, and the evidence I've done a tremendous amount of research on this is that by extending angles at 52 degrees across the globe from those two pyramids, I explained. Well, I won't use the word "explained." Let's put it like this: 85% of the earthquakes in North America during a three-month, a random three-month period that I just went to the USGS and got the data was in those zones, in exact precise nine-degree zones extended from those two pyramids. So those two pyramids are stress point in the Earth's grid.
 
 [00:58:08] Art Bell:  
 Is there going to be a big West Coast earthquake?

@@ -161,7 +161,7 @@ I see it coming in the next six to twelve months.
 Wow.
 
 [00:13:43] Andrew Gause:  
-On the basis of figure this out, as Ross Perot so adroitly pointed out in the campaign of ninety two, fully eighty percent of our total debt was due and payable within five years.
+On the basis of figure this out, as Ross Perot so adroitly pointed out in the campaign of ninety two, fully 80% of our total debt was due and payable within five years.
 
 [00:13:56] Art Bell:  
 Right.
@@ -877,7 +877,7 @@ My question is that I have been aware of predictions of economic collapse for a 
 All right, it's a it's a good question. I asked you that earlier, and you said you thought the end of the line was months, not years away.
 
 [01:01:58] Andrew Gause:  
-Yeah, it's the annual interest payment that's going to tell the whole story. You know, when you get to where you're spending 60 or 70 of your total income in interest payments, that's the real telling point. So we've reached the point where taxes are about as high as they can go. I mean, all I ever hear people talking about are tax cuts. I know it's an election year, but if somebody started talking about raising taxes, I think they'd be shot. You know, the American people would really feel that they're taxed to their limit. You couple that with the fact that every tax dollar west of the Mississippi is necessary right now just to pay the interest on the debt. I don't see how they can continue to roll this over beyond that point. When your entitlement spending, which is your welfare, and they're already talking about cutting welfare, Social Security, Medicare. When your entitlement spending and your interest payments make up 88¢ of every dollar that you take in, you know what is there left to cut? You reach that point where the combination of maturity dates on the debt, which remember we financed the entire Vietnam War on bonds. No one sacrificed for that war, and those thirty years are just about up. Like I said before, Ross Perot pointed it out that fully eighty percent of our total debt picture is coming due and payable, like now, like between now and nineteen ninety seven. That's the the real telling point. What's to prevent them from rolling it over? That huge interest payment. It is. It's getting bigger every day.
+Yeah, it's the annual interest payment that's going to tell the whole story. You know, when you get to where you're spending 60 or 70 of your total income in interest payments, that's the real telling point. So we've reached the point where taxes are about as high as they can go. I mean, all I ever hear people talking about are tax cuts. I know it's an election year, but if somebody started talking about raising taxes, I think they'd be shot. You know, the American people would really feel that they're taxed to their limit. You couple that with the fact that every tax dollar west of the Mississippi is necessary right now just to pay the interest on the debt. I don't see how they can continue to roll this over beyond that point. When your entitlement spending, which is your welfare, and they're already talking about cutting welfare, Social Security, Medicare. When your entitlement spending and your interest payments make up 88¢ of every dollar that you take in, you know what is there left to cut? You reach that point where the combination of maturity dates on the debt, which remember we financed the entire Vietnam War on bonds. No one sacrificed for that war, and those thirty years are just about up. Like I said before, Ross Perot pointed it out that fully 80% of our total debt picture is coming due and payable, like now, like between now and nineteen ninety seven. That's the the real telling point. What's to prevent them from rolling it over? That huge interest payment. It is. It's getting bigger every day.
 
 [01:03:23] Art Bell:  
 So, when you factor in all the smoke and mirrors and all the trust funds they can dip into and the manipulations and everything they can do, it's still going to come apart in that time span.
@@ -1170,7 +1170,7 @@ Like they wouldn't even get up for a hundred dollars.
 Well, they may be laughing, and it may turn out that way, or they may be chasing after us, old folks. And instead of the rocking chair, we'll be seeing how far and fast our feet can take us from a very angry generation ahead.
 
 [01:22:18] Andrew Gause:  
-Good point. What was that president's budget last year showed that that generation would be paying eighty-two percent of their lifetime earnings in taxes.
+Good point. What was that president's budget last year showed that that generation would be paying 82% of their lifetime earnings in taxes.
 
 [01:22:27] Art Bell:  
 Wow.

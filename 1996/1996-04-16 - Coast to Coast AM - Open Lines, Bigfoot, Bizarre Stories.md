@@ -2520,7 +2520,7 @@ Now you're describing the scenario and outbreak.
 Exactly. What are what
 
 [02:42:35] Art Bell:  
-Are your feelings? It would depend on what I suppose what the scientists were telling me, Charles. But the bottom line, of course, would be if there was a near sure Result that the general population would be infected, that ninety percent would die, then you would be weighing the rights of the many versus the rights of the few, and I think that gives you your answer. But it would be very hard, Charles.
+Are your feelings? It would depend on what I suppose what the scientists were telling me, Charles. But the bottom line, of course, would be if there was a near sure Result that the general population would be infected, that 90% would die, then you would be weighing the rights of the many versus the rights of the few, and I think that gives you your answer. But it would be very hard, Charles.
 
 [02:42:57] Caller 39 (Charlie):  
 Well, yeah, I would agree with that to an extent, and I think unfortunately there are there are people out there who do not who do not understand that people in the government, sometimes, including the president on down, sometimes have to make decisions between two evils: one being one being terribly evil, the other one being not as evil. And sometimes you have to sometimes you have to make that decision. It's not a good decision.
@@ -2754,7 +2754,7 @@ Well, it's mighty interesting. I tell you, this big thing's been around for all 
 Yep.
 
 [02:52:51] Caller 42 (Larry):  
-It's like the UFO thing. If anything could come out, if this could be ninety percent solved, it would be worth all the effort.
+It's like the UFO thing. If anything could come out, if this could be 90% solved, it would be worth all the effort.
 
 [02:52:57] Art Bell:  
 I I couldn't agree more. Thank you. Even if we got the photographs, and they went to the gravesites and got DNA evidence that was not that could not be explained, I would imagine they'd get much more than that after all these years. But as long as it was buried, not available to scavengers, I would think there would be that much. Even if all they found was bones, they'd get DNA. I think. I mean, they can close to getting dinosaur DNA, right? So something just 20 years ago, I would think, would yield DNA. It would be nice to see something settled about it. I quite agree. I mean, this is a story that stands out because it offers proof, or the possibility of proof. So naturally, it does stand out a little bit. Very interesting. And you're talking to somebody who sat here and listened to a lot of truth or trash stories over the years. But I've been fooled. I've been fooled. I can be fooled. I'm naive. You heard that, lady. I just long to have this kind of thing settled. I feel for him. No, Bill Clinton. I'm not going to say I feel his pain, but I feel and understand the fact that he wants to get this settled in his life. Wouldn't that make sense to you? It does to me. I think, after having listened to this tonight, I'd probably have the same reaction, Bugs. Frankly, listening to the people, I probably would have the same reaction. Now, good night.

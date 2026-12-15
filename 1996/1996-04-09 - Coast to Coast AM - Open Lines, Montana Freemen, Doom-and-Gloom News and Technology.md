@@ -1057,7 +1057,7 @@ Okay.
 All right.
 
 [01:09:14] Caller 15 (Elizabeth):  
-Ninety four percent of the world is at peace.
+94% of the world is at peace.
 
 [01:09:17] Art Bell:  
 That's true.
