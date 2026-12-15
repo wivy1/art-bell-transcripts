@@ -1823,7 +1823,13 @@ Well, all generators are magnetic to some extent.
 Well, they've got a magnetic generator right now that they're bringing out. I think the close of this, they gave. They had to have 1.6 million people to get this thing passed.
 
 [02:29:59] Art Bell:  
-Yeah. Oh, okay. Caller, hold on. I'm sure you've seen the ads, Don. Yeah. Haven't you? No. Well, really, you haven't. They've got these ads out saying that you invest. How much is it, caller?
+Yeah. Oh, okay. Caller, hold on. I'm sure you've seen the ads, Don. Yeah. Haven't you?
+
+[02:29:59] Donald Wulfinghoff:  
+No.
+
+[02:29:59] Art Bell:  
+Well, really, you haven't. They've got these ads out saying that you invest. How much is it, caller?
 
 [02:30:13] Caller 13:  
 Well, it was $9. First, it was $10. They brought it down to $9 for the first 1.6 million people, and then now they're giving it to them free, and because they're called a gifting that they give, and then the gifting helps the people that didn't get the generators to get them now.
