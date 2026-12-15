@@ -931,7 +931,13 @@ Sure.
 Two and a half years courting, and the thought of facing real divorce was somehow almost unhinging. Instead of like facing the stress of that, I projected it onto this comet idea, just use that, or just my mind latched onto the idea as a reason to leave.
 
 [01:07:12] Art Bell:  
-So, the mental stress of your divorce was somehow converted to the stories you've been hearing. The obvious question everybody has, Lloyd, is, did you have any information as a subcontractor for NASA that caused you to make this move?
+So, the mental stress of your divorce was somehow converted to the stories you've been hearing. The obvious question everybody has, Lloyd, is, did you have any information as a subcontractor for NASA?
+
+[01:07:30] Lloyd Albright (claimed identity):  
+No, absolutely not.
+
+[01:07:32] Art Bell:  
+That caused you to make this move?
 
 [01:07:33] Lloyd Albright (claimed identity):  
 No, no. What happened exactly was, I happened to belong to a group that dabbles with psychic stuff. Unfortunately, I made a grievous error, and that I happened to be awake at the same time as a lady in Ohio, and we both like tried to read for each other, and came up with completely bogus, but information that motivated me to go up there.
