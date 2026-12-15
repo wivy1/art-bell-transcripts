@@ -1141,13 +1141,7 @@ Well, being a Mormon myself, I guess I'd have to conclude that the Savior was co
 Three days of darkness
 
 [01:27:31] Caller 16 (Michael):  
-When the
-
-[01:27:32] Art Bell:  
-Savior
-
-[01:27:33] Caller 16 (Michael):  
-Was crucified.
+When the Savior was crucified.
 
 [01:27:34] Art Bell:  
 You know what? I think that socially, humanity would not survive three days of darkness. In fact, I'm not even sure about one.
