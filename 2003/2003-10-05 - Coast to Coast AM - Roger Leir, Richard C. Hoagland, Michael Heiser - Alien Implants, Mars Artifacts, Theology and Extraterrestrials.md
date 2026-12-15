@@ -44,7 +44,7 @@ That's correct. Involved him and the whole family. Now to shorten the story, so 
 That's right.
 
 [00:06:29] Roger Leir:  
-So he tried doing this for several times and was relatively unsuccessful. So whoever or whatever was stepping on the towel decided you know maybe they would step over it or something, and he got a few scratches and things, but no more prints. But one morning he woke up and looked at the towel, and he could see a dark object that was kind of hooked in the loops of the towel. So he called his wife in, who had seen him place the towel on the floor the night before, and was aware of the fact that it was clean. There was nothing on it. In fact, she was the one that laundered the towel. So here we have two eyewitnesses to this thing that's caught up in the fibers of this towel. So we took a look at it, and it's an object that's maybe about three quarters of an inch long, and it's dark in color and sort of has a point that goes down at the end. So he looked at it and he said, " this looks like a claw."
+So he tried doing this for several times and was relatively unsuccessful. So whoever or whatever was stepping on the towel decided you know maybe they would step over it or something, and he got a few scratches and things, but no more prints. But one morning he woke up and looked at the towel, and he could see a dark object that was kind of hooked in the loops of the towel. So he called his wife in, who had seen him place the towel on the floor the night before, and was aware of the fact that it was clean. There was nothing on it. In fact, she was the one that laundered the towel. So here we have two eyewitnesses to this thing that's caught up in the fibers of this towel. So we took a look at it, and it's an object that's maybe about three quarters of an inch long, and it's dark in color and sort of has a point that goes down at the end. So he looked at it and he said, "this looks like a claw."
 
 [00:07:40] Art Bell:  
 Claw.
@@ -122,7 +122,7 @@ So you raise more money.
 So we raise more money and continue the research with which virtually went on for about two years, still getting reports of stuff that we couldn't match for any terrestrial animal. So we had to go further with this.
 
 [00:13:00] Art Bell:  
-Yeah, I think by now anybody would have declared, " Hey, we've got something biological, not from this Earth." I mean, once you had DNA, would seem to be would seem to be and stand by, folks, because there's more to this, a pretty conclusive hunk of evidence. If you if you get DNA, but it's not human or not known DNA, you've got it. I I would think, but maybe not.
+Yeah, I think by now anybody would have declared, "Hey, we've got something biological, not from this Earth." I mean, once you had DNA, would seem to be would seem to be and stand by, folks, because there's more to this, a pretty conclusive hunk of evidence. If you if you get DNA, but it's not human or not known DNA, you've got it. I I would think, but maybe not.
 
 [00:13:27] Roger Leir:  
 Well, as I said, you know, the temptation was there to you know really toot the horn about this and to
@@ -311,7 +311,7 @@ New Zealand
 And a ninety-four percent match to a sea slug. How did either one of those get into Gary?
 
 [00:27:39] Art Bell:  
-Well, maybe whoever it was who had been conducting the abductions had a sense of humor, and and and you mentioned that it had recognized apparently the towel with the aluminum foil for the footprints. So maybe it just said to its little alien self, " Hey, let's have some fun. Let's drop one of these New Zealand slug claws."
+Well, maybe whoever it was who had been conducting the abductions had a sense of humor, and and and you mentioned that it had recognized apparently the towel with the aluminum foil for the footprints. So maybe it just said to its little alien self, "Hey, let's have some fun. Let's drop one of these New Zealand slug claws."
 
 [00:28:01] Roger Leir:  
 Or was it something that was on somebody's foot and fell off? I know I discussed this with Whitley, and he verified the fact that a number of different physical evidence cases showed things that were mysteriously there from the sea.
@@ -503,10 +503,10 @@ Yeah, should be able to get it, and if they can't, again, go through the website
 So one way or the other, they can get it.
 
 [00:41:23] Roger Leir:  
-Sure, and then my new one out that has one great story in it-the anthology that we wrote called " Chopped Liver."
+Sure, and then my new one out that has one great story in it-the anthology that we wrote called "Chopped Liver."
 
 [00:41:33] Art Bell:  
-Chopped Liver? There's a title for a book, " Chopped Liver," huh?
+Chopped Liver? There's a title for a book, "Chopped Liver," huh?
 
 [00:41:37] Roger Leir:  
 Chopped Liver.
@@ -530,7 +530,7 @@ Your love, all your love. All your
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code seven seven five seven two seven twelve twenty two, or call the Wild Card line at seven seven five seven two seven twelve ninety five to talk with Art on the toll free international line. Call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell.
 
 [00:44:19] Art Bell:  
-It is indeed a brand new weekend version. How y'all doing? And by the way, we're here all of Saturday and all of Sunday night. And so, if your radio station doesn't carry all of Saturday and all of Sunday night, call them up and say, " Hey, what's up? What are you doing in the middle of the night when you could be doing something much better?" Right on the mark is Richard C. Hoagland, a former space science museum curator. It's hard to picture him in that role. A former NASA consultant, and during the historic Apollo missions to the moon, was science advisor to Walter C. Cronkite, CBS News. Past nineteen years, Hoagland has been leading an outside scientific team in a critically acclaimed independent analysis of possible intelligently designed artifacts on Mars, and annoying legions of people. In the past four years, he and his team's investigators have been quietly extended to include over 30 years of previously hidden data from NASA. That's part why he's annoyed people. NASA, the Soviet and Pentagon missions to the Moon. Now, he's a remarkable man, and what I would suggest as a beginning point for all of us that are computer capable is that you immediately go to your computer for the conversation that's about to ensue, and go to `enterprisemission.com`. There'll be a link certainly on the coast to coast AM website. Get to `enterprisemission.com`, and you're going to want to. And I know that everything's going to go berserk here. You're going to want to go to the page that shows. There's a link there that says *The Light Finally Dawns at Cydonia*, and you're going to want to get that picture on your computer screen for what's coming, and it's coming next. And here is Richard C. Hoagland. Yay, Richard!
+It is indeed a brand new weekend version. How y'all doing? And by the way, we're here all of Saturday and all of Sunday night. And so, if your radio station doesn't carry all of Saturday and all of Sunday night, call them up and say, "Hey, what's up? What are you doing in the middle of the night when you could be doing something much better?" Right on the mark is Richard C. Hoagland, a former space science museum curator. It's hard to picture him in that role. A former NASA consultant, and during the historic Apollo missions to the moon, was science advisor to Walter C. Cronkite, CBS News. Past nineteen years, Hoagland has been leading an outside scientific team in a critically acclaimed independent analysis of possible intelligently designed artifacts on Mars, and annoying legions of people. In the past four years, he and his team's investigators have been quietly extended to include over 30 years of previously hidden data from NASA. That's part why he's annoyed people. NASA, the Soviet and Pentagon missions to the Moon. Now, he's a remarkable man, and what I would suggest as a beginning point for all of us that are computer capable is that you immediately go to your computer for the conversation that's about to ensue, and go to `enterprisemission.com`. There'll be a link certainly on the coast to coast AM website. Get to `enterprisemission.com`, and you're going to want to. And I know that everything's going to go berserk here. You're going to want to go to the page that shows. There's a link there that says *The Light Finally Dawns at Cydonia*, and you're going to want to get that picture on your computer screen for what's coming, and it's coming next. And here is Richard C. Hoagland. Yay, Richard!
 
 [00:46:30] Richard C. Hoagland:  
 Know, we got to stop meeting like this.
@@ -572,7 +572,7 @@ And she just took a real quick glance at it, and she said, " What's that reflect
 Robin test.
 
 [00:47:22] Art Bell:  
-Yes, it's a way of the Robin test. Yes, it's a new picture of Cydonia. Now I'm sure Richard will tell us how they got it and what they used and all the rest of it. But a new picture of Cydonia-it's at `enterprisemission.com`. You ought to be on the way there already, and you should be going to the area I said. There's a link down there. It says, " The Light Finally Dawns at Cydonia."
+Yes, it's a way of the Robin test. Yes, it's a new picture of Cydonia. Now I'm sure Richard will tell us how they got it and what they used and all the rest of it. But a new picture of Cydonia-it's at `enterprisemission.com`. You ought to be on the way there already, and you should be going to the area I said. There's a link down there. It says, "The Light Finally Dawns at Cydonia."
 
 [00:47:44] Richard C. Hoagland:  
 You like the title?
@@ -611,7 +611,7 @@ Well, the thing that struck me was I was in Roswell the weekend that they actual
 Right?
 
 [00:48:51] Richard C. Hoagland:  
-And I had never gone to Roswell. I wanted to take Robin down there and see a few friends. You know, like Paul Davids was going to be there, and Larry Landsman from Sci-Fi, and I'd never been part of the Roswell circus. So while I'm there, kind of taking a vacation, they released this picture. So I get back and I get caught up on email, and someone sent me, you know, some links and said, " Take a look at this." And what was unusual, first of all, is that it was the first morning shot of Cydonia we've ever had,
+And I had never gone to Roswell. I wanted to take Robin down there and see a few friends. You know, like Paul Davids was going to be there, and Larry Landsman from Sci-Fi, and I'd never been part of the Roswell circus. So while I'm there, kind of taking a vacation, they released this picture. So I get back and I get caught up on email, and someone sent me, you know, some links and said, "Take a look at this." And what was unusual, first of all, is that it was the first morning shot of Cydonia we've ever had,
 
 [00:49:25] Art Bell:  
 Showing the with light on the eastern on the eastern side of the face and other structures.
@@ -734,7 +734,7 @@ See what we saw, and a lot of other people saw.
 Yeah, I know.
 
 [00:54:21] Richard C. Hoagland:  
-Which is that no, it's not symmetrical. Remember, back at the UN, 11, 12 years ago now, I said it was not symmetrical. I said there were two different species represented from the western to the eastern half, and 99.9 percent of the other people looking at Cydonia seriously, people like Van Flandern and a whole bunch of others, they have been. Carlotto comes to mind. They had been expecting a symmetrical or close to symmetrical representation, and I think that's what you expected too. When it did not look symmetrical or anything close to it, you guys threw your hands up and said, " Oh my God!" Now you threw it up in one way. They threw it up in another way. They had the damage side, preserve side hypothesis, and everybody thought that the eastern side, the side on the right, was the damage side. We said in papers we published on Enterprise then that no, guys, you got it exactly backward. It's the western side, the hominid side, the side toward the city, toward the pyramids, which is the damaged side, and it's the eastern side which has been protected, and has preserved the original casing, whatever that was. Now we fast forward the film to July of this year. Odyssey takes a picture precisely at the one moment of day art where you can decide the issue, and they take it not just in one color, they give it to us in five colors. And if you look at that ASU diagram there, you'll see if you click on it. At the top, you've got a link which actually gives you band one, two, three, four, five,
+Which is that no, it's not symmetrical. Remember, back at the UN, 11, 12 years ago now, I said it was not symmetrical. I said there were two different species represented from the western to the eastern half, and 99.9 percent of the other people looking at Cydonia seriously, people like Van Flandern and a whole bunch of others, they have been. Carlotto comes to mind. They had been expecting a symmetrical or close to symmetrical representation, and I think that's what you expected too. When it did not look symmetrical or anything close to it, you guys threw your hands up and said, "Oh my God!" Now you threw it up in one way. They threw it up in another way. They had the damage side, preserve side hypothesis, and everybody thought that the eastern side, the side on the right, was the damage side. We said in papers we published on Enterprise then that no, guys, you got it exactly backward. It's the western side, the hominid side, the side toward the city, toward the pyramids, which is the damaged side, and it's the eastern side which has been protected, and has preserved the original casing, whatever that was. Now we fast forward the film to July of this year. Odyssey takes a picture precisely at the one moment of day art where you can decide the issue, and they take it not just in one color, they give it to us in five colors. And if you look at that ASU diagram there, you'll see if you click on it. At the top, you've got a link which actually gives you band one, two, three, four, five,
 
 [00:56:08] Art Bell:  
 Right?
@@ -1079,7 +1079,7 @@ In a dark closet,
 Right?
 
 [01:09:22] Richard C. Hoagland:  
-And everybody, Dan Rather included, said, " Oh, it doesn't look like the one in seventy-six." Yep. End of story. Well, the nice part about you, Art, is when you are confronted with new information, new evidence, you change your mind.
+And everybody, Dan Rather included, said, "Oh, it doesn't look like the one in seventy-six." Yep. End of story. Well, the nice part about you, Art, is when you are confronted with new information, new evidence, you change your mind.
 
 [01:09:35] Art Bell:  
 Well, sure.
@@ -1226,7 +1226,7 @@ Yes.
 This is on a planet where the sky is a hundred times dimmer at any given moment than it is on Earth because the air is a hundred times thinner. Put a little dust in it, but it's still nowhere near like the Earth.
 
 [01:12:52] Art Bell:  
-Well, Richard, there's got to be some way that you can fire off an email to somebody at NASA imaging somewhere and say, " All right, so what does this mean?"
+Well, Richard, there's got to be some way that you can fire off an email to somebody at NASA imaging somewhere and say, "All right, so what does this mean?"
 
 [01:13:03] Richard C. Hoagland:  
 But they're not going to tell us the truth.
@@ -1481,7 +1481,7 @@ Yep.
 And and there can only be, in my mind, honest to God, Richard, there can only be one reason why we would not have been told, and I think that reason is as valid today as the day it was first considered, and that reason is because if we were indeed the seeds, many people believe we Earthlings, human beings, are the seeds or the maturity of what was seeded from Mars, and that could mean all kinds of impossible to digest things like, well, gee, we were created in a way other than, for example, Genesis lays out so carefully, and boy, you got real trouble when you try to start to say that.
 
 [01:23:18] Richard C. Hoagland:  
-Well, this, of course, is the central point of the new book that I'm working on, " The Heritage of Mars: Remembering Forever."
+Well, this, of course, is the central point of the new book that I'm working on, "The Heritage of Mars: Remembering Forever."
 
 [01:23:24] Art Bell:  
 It's also, though, the central point, really, of what we're about to discuss next.
@@ -1580,7 +1580,7 @@ Can I restart for a sec?
 Well, you may hold on one second, Richard. With what you know about religion, you've studied it, you write, you translate. You must know, Mike, the deep, deep, deep trouble that religion would be in if if ET presence was a reality. Don't you? Do you agree with that or not?
 
 [01:33:38] Michael Heiser:  
-Well, I think it depends on a couple things. I think it depends. I don't want this to sound to sound superficial, but it might. But that's not the intention. I think it depends on how it's packaged and what the claims actually are. I mean, to me, theologically, and you know, this isn't new with me. I mean, this goes all the way back into the Middle Ages. The idea that there could be other worlds and other inhabitants of those worlds is an old question that you know the church was divided on. But the mere the mere fact that it was divided means that a lot of people within the church had no problem with it. And there have been some significant theologians along the way that said, " Wow, this would be neat. You know, this this is this would be great."
+Well, I think it depends on a couple things. I think it depends. I don't want this to sound to sound superficial, but it might. But that's not the intention. I think it depends on how it's packaged and what the claims actually are. I mean, to me, theologically, and you know, this isn't new with me. I mean, this goes all the way back into the Middle Ages. The idea that there could be other worlds and other inhabitants of those worlds is an old question that you know the church was divided on. But the mere the mere fact that it was divided means that a lot of people within the church had no problem with it. And there have been some significant theologians along the way that said, "Wow, this would be neat. You know, this this is this would be great."
 
 [01:34:20] Art Bell:  
 Well, I don't know a lot of them that say it would be neat, but I do know a lot of them who get really angry. They send me emails, and oh boy, I'm telling you, we are toying with concepts given directly by Lucifer.
@@ -1646,7 +1646,7 @@ Looks humanoid.
 I would agree that it's part of a number of people make that connection.
 
 [01:37:51] Richard C. Hoagland:  
-Well, I'm talking fairly like George Gaylord Simpson, who was a huge big biologist back in the 50s and 60s at Harvard. He basically coined the phrase: " If you if you threw the dice again, you might get intelligence, but it wouldn't look anything like us." And that has been the canonical standard. Finding a human face on Mars means it's humanity somewhere involved, and that would be the theological no-no, a la Mister Bell.
+Well, I'm talking fairly like George Gaylord Simpson, who was a huge big biologist back in the 50s and 60s at Harvard. He basically coined the phrase: "If you if you threw the dice again, you might get intelligence, but it wouldn't look anything like us." And that has been the canonical standard. Finding a human face on Mars means it's humanity somewhere involved, and that would be the theological no-no, a la Mister Bell.
 
 [01:38:18] Michael Heiser:  
 Right. It would. It would be. That's accurately stated. It would be the theological no-no. But what I'm saying is there's a logical disconnect there.
@@ -1820,7 +1820,7 @@ You didn't.
 No, and I was invited back.
 
 [01:45:10] Art Bell:  
-You hit him right in the nose with, " Look, everything you believe may be incorrect."
+You hit him right in the nose with, "Look, everything you believe may be incorrect."
 
 [01:45:15] Richard C. Hoagland:  
 Incorrectly interpreted. That was my out. That we're not talking about there not being God, and there not being a plan. We're just talking that we're not smart enough to really have figured it out yet, and we need more data, and that data is on Mars.
@@ -2065,7 +2065,7 @@ Yeah.
 Most people would prefer not to think. What makes this audience and Art different? What he's created with this venue is an audience of people from sea to shining sea who stay up night to think to think about the unthinkable.
 
 [02:02:20] Art Bell:  
-Yes, yes, and many of them. Many of them, when I take the positions I'm taking, and I am taking a position here because I want you guys to know what you're up against. So I'm taking a pretty rough position, but a lot of people just go berserk out there and they say, " Oh no, I'm as Christian as you can get. I have no problem with this at all." Well, I do have a very open-minded audience, Richard. You're right, but it's atypical. It's not the general population, and it's sure as heck not the Bible Belt.
+Yes, yes, and many of them. Many of them, when I take the positions I'm taking, and I am taking a position here because I want you guys to know what you're up against. So I'm taking a pretty rough position, but a lot of people just go berserk out there and they say, "Oh no, I'm as Christian as you can get. I have no problem with this at all." Well, I do have a very open-minded audience, Richard. You're right, but it's atypical. It's not the general population, and it's sure as heck not the Bible Belt.
 
 [02:02:52] Richard C. Hoagland:  
 Look, given my proclivities for the political side of this, which I came into the hard way because initially I thought it would just be science, it would just be data, it would just be testing it, and I found there's this huge impediment, the the the elephant in the room, the eight hundred pound elephant that nobody wants to talk about. Although I think elephants weigh a bit more than that, it's this whatever the agenda is to keep it down on the farm. I think it goes back to Brookings. The difference between me and Mike is that Mike, I think, believes that Brookings was an honest effort to assess the state of the country in the fifties on these issues.
@@ -2589,7 +2589,7 @@ The mechanism is negotiable.
 The mechanism is. So so you think it's how negotiable? Let's see. Let's see how negotiable you think it is. If we went to Mars, and we found out that indeed that it had been populated, and there was substantial, extremely strong evidence that we are Martians. For example, is it that negotiable?
 
 [02:37:12] Michael Heiser:  
-What does the phrase " we are Martians" mean? That we're common ancestry.
+What does the phrase "we are Martians" mean? That we're common ancestry.
 
 [02:37:16] Art Bell:  
 It means that we that we
@@ -2634,7 +2634,7 @@ They bill themselves as the smartest magazine on the rack.
 Yes,
 
 [02:39:14] Richard C. Hoagland:  
-Is an article by Paul Davies. Mr. Davies, Doctor Davies, is professor of natural philosophy at the Australian Center for Astrobiology at Macquarie University in Sydney. He's written something like twenty-five books. Anyway, his lead article this month or last month in the Atlantic Monthly was " E.T. and God: Could Earthly Religions Survive the Discovery of Life Elsewhere in the Universe?" And what fascinated me by the article, which of course I carefully saved as part of my arsenal when I go up against Mr. Ross and others.
+Is an article by Paul Davies. Mr. Davies, Doctor Davies, is professor of natural philosophy at the Australian Center for Astrobiology at Macquarie University in Sydney. He's written something like twenty-five books. Anyway, his lead article this month or last month in the Atlantic Monthly was "E.T. and God: Could Earthly Religions Survive the Discovery of Life Elsewhere in the Universe?" And what fascinated me by the article, which of course I carefully saved as part of my arsenal when I go up against Mr. Ross and others.
 
 [02:39:51] Art Bell:  
 Yes,
