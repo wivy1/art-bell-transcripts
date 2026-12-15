@@ -1622,7 +1622,13 @@ It's all relative. Relative, yeah. Thank you very much.
 Very interesting man.
 
 [01:30:14] Art Bell:  
-Where are you, ma'am? Indiana, Fort Wayne, Indiana.
+Where are you, ma'am?
+
+[01:30:15] Caller 11:  
+Indiana.
+
+[01:30:17] Art Bell:  
+Indiana, Fort Wayne, Indiana.
 
 [01:30:18] Mr. Fidget:  
 In the country, good people, ma'am.
@@ -2681,7 +2687,7 @@ Big it's a big gaggle, but I have a fidget.
 Do you?
 
 [02:15:27] Caller 18 (Phil):  
-And it got me through on the first caller line. Some had ever been able to get through with my fidget. I decided I'd give it a try.
+And it got me through on the first caller line. First time I've ever been able to get through with my fidget. I decided I'd give it a try.
 
 [02:15:34] Mr. Fidget:  
 That's it. If you want to get through to Art Bell, you better get a fidget.
@@ -2693,19 +2699,13 @@ There's a report from Fidgetland. They work on the first caller line.
 So you found a new place to live. I take it.
 
 [02:15:45] Caller 18 (Phil):  
-Yes.
-
-[02:15:45] Art Bell:  
-For the time
-
-[02:15:46] Caller 18 (Phil):  
-Being,
+Yes. For the time being.
 
 [02:15:46] Art Bell:  
-Sort of. Yeah. For the
+Sort of. Yeah.
 
 [02:15:47] Caller 18 (Phil):  
-Time being, but we don't. We don't broadcast from our house.
+For the time being, but we don't. We don't broadcast from our house.
 
 [02:15:50] Art Bell:  
 You're not flying the Jolly Roger up above or anything.
