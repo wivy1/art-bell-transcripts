@@ -3375,7 +3375,7 @@ And that's why when we have this SETI, the SETI project of trying to detect radi
 All right, Wayne, it has been wonderful having you here. I want to give you a chance to give your address once again, so people can get in touch with you, and we'll have you on the air again.
 
 [02:38:34] Wayne Green:  
-Okay, I'd love to. My address is Wayne Green, Peterborough, New Hampshire, zero three four five eight. And if they want to fax me, the number is six zero three five eight eight three two zero five. And don't wear my paper out too much.
+Okay, I'd love to. My address is Wayne Green, Peterborough, New Hampshire, zero three four five eight. And if they want to fax me, the number is 603-588-3205. And don't wear my paper out too much.
 
 [02:38:56] Art Bell:  
 I

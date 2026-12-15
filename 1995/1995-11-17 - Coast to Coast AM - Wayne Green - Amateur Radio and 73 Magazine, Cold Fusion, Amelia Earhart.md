@@ -2108,4 +2108,4 @@ Listen, I'll give you the honor. Just say good night, America. Good
 Night, America.
 
 [01:54:01] Art Bell:  
-That's it from from New Hampshire and from Wayne Green and from Art Bell. Good night, America. Is fax number, fax folks six zero three five eight eight three two zero five from the high desert. Good night, America.
+That's it from from New Hampshire and from Wayne Green and from Art Bell. Good night, America. His fax number, fax folks 603-588-3205 from the high desert. Good night, America.
