@@ -863,10 +863,10 @@ That's quite true. I I did the the weather for a couple of years, off and on, up
 I think you do. Yes.
 
 [01:05:34] Bryce Zabel:  
-Is this Jim? Hey,
+Is this Jim? Hey, Jim.
 
 [01:05:36] Caller 6 (Jim):  
-Jim. I really live in Eugene.
+I really live in Eugene.
 
 [01:05:40] Bryce Zabel:  
 Jim was the original weatherman, and I sort of studied under him, and never actually got it as right as he got it.
