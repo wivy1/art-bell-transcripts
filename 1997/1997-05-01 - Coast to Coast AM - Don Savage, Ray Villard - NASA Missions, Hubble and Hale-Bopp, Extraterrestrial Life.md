@@ -74,16 +74,10 @@ Astronomy peer review committees.
 All right. In the letter, it suggested the major contribution of Hubble estimate the size of the nucleus. Would it be true or not that in 1995, Mr. Weaver himself, Dr. Weaver, would it be? Yes. I would presume Dr. Weaver said our current best preliminary estimate is 40 kilometers or 25 miles. In other words, that was way back in 1995, and since that time, we had expected to get much photographs with much better resolution, which seemingly never came. In other words, there is a suggestion that there has been a deliberate. sure what the right word would be. A degrading of the sharpness of the photographs since the 1995 photographs.
 
 [00:09:57] Ray Villard:  
-Want to address that? Oh wow. Well, Hubble has very sharp vision, but again, if you think of Hale-Bopp, a nucleus 25 miles across that's millions of miles away. If you do a little geometry, you figure out that that's way below even Hubble's resolution limits, and Hubble never truly resolved the nucleus. Estimates were based on the brightness of the nucleus and
+Want to address that? Oh wow. Well, Hubble has very sharp vision, but again, if you think of Hale-Bopp, a nucleus 25 miles across that's millions of miles away. If you do a little geometry, you figure out that that's way below even Hubble's resolution limits, and Hubble never truly resolved the nucleus. Estimates were based on the brightness of the nucleus and other behavior.
 
 [00:10:23] Art Bell:  
-Other
-
-[00:10:23] Ray Villard:  
-Behavior. So, in other
-
-[00:10:23] Art Bell:  
-Words, you never actually saw the nucleus.
+So, in other words, you never actually saw the nucleus.
 
 [00:10:25] Ray Villard:  
 No.
@@ -92,19 +86,13 @@ No.
 Even with Hubble, you're seeing only the relative brightness.
 
 [00:10:28] Ray Villard:  
-Yeah, you're
-
-[00:10:30] Ray Villard:  
-A reflection of light from dust around the nucleus, but again, it's just it's even the 25 miles across, you can't
-
-[00:10:44] Ray Villard:  
-Resolve it. Even not with Hubble, it's just too far away.
+Yeah, you're seeing a reflection of light from dust around the nucleus, but again, it's just it's even the 25 miles across, you can't resolve it. Even not with Hubble, it's just too far away.
 
 [00:10:44] Art Bell:  
-All right, Tom Van Flandern, astronomer, has a model, a theory, which suggests that comets or the nucleus of comets are not necessarily solid, but are made up of orbiting pieces from a once long ago blown up planet. As many as six or seven, in this case, orbiting pieces. There would then be, with the photographs that we've got so far, thus far with Hubble, no way to confirm or deny that model, models I've heard about
+All right, Tom Van Flandern, astronomer, has a model, a theory, which suggests that comets or the nucleus of comets are not necessarily solid, but are made up of orbiting pieces from a once long ago blown up planet. As many as six or seven, in this case, orbiting pieces. There would then be, with the photographs that we've got so far, thus far with Hubble, no way to confirm or deny that model?
 
 [00:11:18] Ray Villard:  
-For the nucleus. Again, talk of it as sort of a flying rubble pile.
+Models I've heard about for the nucleus. Again, talk of it as sort of a flying rubble pile.
 
 [00:11:23] Unknown Speaker 4:  
 Yes.
@@ -1761,13 +1749,10 @@ Right, bye.
 First time caller line. You're on the air. Hi.
 
 [02:47:11] Caller 17 (Kevin):  
-Hi. This is Kevin. I'm calling from the
+Hi. This is Kevin. I'm calling from the Roaring Fork Valley in Colorado.
 
 [02:47:12] Art Bell:  
-Roaring Fork Valley in Colorado. Roaring Fork
-
-[02:47:15] Art Bell:  
-Valley,
+Roaring Fork Valley?
 
 [02:47:16] Caller 17 (Kevin):  
 Glenwood Springs to Aspen.
