@@ -20,7 +20,7 @@ Well, I guess you know everything starts from the beginning, and I guess it was 
 Huh.
 
 [00:05:07] Arnold Leibovit:  
-And I I had done a project early on back in the late seventies, and I took it to George, and you know I got to meet my hero, my my matinee hero, film film hero. And
+And I had done a project early on back in the late seventies, and I took it to George, and you know I got to meet my hero, my my matinee hero, film film hero. And
 
 [00:05:23] Art Bell:  
 So you were pitching the idea.
@@ -62,10 +62,10 @@ So the long and the short of it is, I did this fantasy film, Worlds, which was r
 Well, and the influence that movies have on America.
 
 [00:08:59] Arnold Leibovit:  
-Right, exactly, and it. One one fellow, the publisher of Starlog magazine, Kerry O'Quinn, wrote a beautiful, touching article after George Pal passed away, calling his effect on films, filmmakers, and audiences a ripple effect. Where he he made the analogy of how Pal influenced not just filmmakers but writers, Ray Bradbury, Robert Bloch, Robert Heinlein, Harlan Ellison. Talked about how Pal influenced the industry, the the science of the industry, like astronauts, Gene Roddenberry, and all of these different effects, just the ripple effect. So he really was the father of the science fiction movie.
+Right, exactly, and it. One one fellow, the publisher of Starlog magazine, Kerry O'Quinn, wrote a beautiful, touching article after George Pal passed away, calling his effect on films, filmmakers, and audiences a ripple effect. Where he he made the analogy of how Pal influenced not just filmmakers but writers, Ray Bradbury, Robert Bloch, Robert Heinlein, Harlan Ellison. Talked about how Pal influenced the industry, the science of the industry, like astronauts, Gene Roddenberry, and all of these different effects, just the ripple effect. So he really was the father of the science fiction movie.
 
 [00:09:51] Art Bell:  
-But to remake this, to remake something as classic as this, some decision. I I should tell you, I had an unsolicited call last night during open line session where somebody said I just got back from seeing the Time Machine. So I asked him, " What do you think?" He said, " Oh, totally excellent." He said, " I said, did it? As you know, I haven't seen it yet. Did it? You know, sort of go true to form with the original movie?" He said, " Yes, but with much better special effects." And so he just really gave a total thumbs up last night.
+But to remake this, to remake something as classic as this, some decision. I should tell you, I had an unsolicited call last night during open line session where somebody said I just got back from seeing the Time Machine. So I asked him, " What do you think?" He said, " Oh, totally excellent." He said, " I said, did it? As you know, I haven't seen it yet. Did it? You know, sort of go true to form with the original movie?" He said, " Yes, but with much better special effects." And so he just really gave a total thumbs up last night.
 
 [00:10:23] Arnold Leibovit:  
 Well, that's wonderful. It was a tough decision, Art. I actually didn't want to remake the movie? In the very beginning, we had talked about. I talked to Mrs. Pal about this at length. We were, we were. I was very, very aware of the love that the people have for the original movie, and and it really is a classic. Certainly, there's elements today that are flawed when you look at it, but it had a charm and and an innocence in that day, which was quite extraordinary. And Mrs. Pal and I basically said, you know, maybe we shouldn't redo it. She was concerned about revenue that she might lose because she's in her, you know, she was in her 80s at that time. Now she's in her 90s.
@@ -86,13 +86,13 @@ Yeah. And the thing with the sequel was I wanted to continue the adventures of t
 How would you? Oh, that's a wonderful question. How would you have continued the adventure? You certainly know that answer. How would you have continued it?
 
 [00:11:34] Arnold Leibovit:  
-Well, certainly the three books would have been answered, and I think that was done really very beautifully in the new movie, which we can talk about as you as we progress. But I want what I want to do and still want to do is explore the the the Morlock dynasty.
+Well, certainly the three books would have been answered, and I think that was done really very beautifully in the new movie, which we can talk about as you as we progress. But I want what I want to do and still want to do is explore the Morlock dynasty.
 
 [00:11:56] Art Bell:  
 Yes.
 
 [00:11:56] Arnold Leibovit:  
-The Eloi and the Morlock need further explanation, and the the the travails and travels of the time traveler need further exploration. It's an infinite idea because if you if you really think about it, he only landed one place on the planet, and you've got a whole planet. You know,
+The Eloi and the Morlock need further explanation, and the travails and travels of the time traveler need further exploration. It's an infinite idea because if you if you really think about it, he only landed one place on the planet, and you've got a whole planet. You know,
 
 [00:12:20] Art Bell:  
 You're absolutely right. I mean, it could go literally on and on. It could be Star Wars, really.
@@ -167,10 +167,10 @@ Uh huh.
 So I mean, this machine had. I mean, this machine. You really feel like this. You could travel in time with this thing. I I mean, there's a picture of my. I think there's a picture on your website that was put up of me in the machines, the early one in 1960, and then the current one. But there are a lot of interesting pictures of it, and it's a great design. It was Oliver Scholl, the production designer.
 
 [00:17:41] Art Bell:  
-I I see you in it right now. You're right. Everybody, go to my website under a program tonight's guest info. The first link is Arnold sitting in the time. It is an excellent looking time machine, and I must tell you that from those people that I've had on that talk about how a time machine might operate. Many of the descriptions include a large spinning wheel and, of course, electromagnetics. But the spinning, the spinning part is integral to a lot of even modern ideas of what a time machine might be. I don't know if you knew that.
+I see you in it right now. You're right. Everybody, go to my website under a program tonight's guest info. The first link is Arnold sitting in the time. It is an excellent looking time machine, and I must tell you that from those people that I've had on that talk about how a time machine might operate. Many of the descriptions include a large spinning wheel and, of course, electromagnetics. But the spinning, the spinning part is integral to a lot of even modern ideas of what a time machine might be. I don't know if you knew that.
 
 [00:18:19] Arnold Leibovit:  
-No, and I think a lot of that is attributed to Oliver, who designed it, and he was the fellow that did Independence Day. He was production designer, and also the director Simon Wells, who was the great-grandson of H. G. Wells, who directed actually ended up directing the film, and they toyed with a lot of. One of the things I respect a lot, and why I think the film really deserves a lot of attention and accolade, is what you're talking about. They spent a lot of time trying to be accurate in ways that George Pal really wasn't, in terms of the mechanics of the machine, the the time sphere that surrounds the machine when it travels.
+No, and I think a lot of that is attributed to Oliver, who designed it, and he was the fellow that did Independence Day. He was production designer, and also the director Simon Wells, who was the great-grandson of H. G. Wells, who directed actually ended up directing the film, and they toyed with a lot of. One of the things I respect a lot, and why I think the film really deserves a lot of attention and accolade, is what you're talking about. They spent a lot of time trying to be accurate in ways that George Pal really wasn't, in terms of the mechanics of the machine, the time sphere that surrounds the machine when it travels.
 
 [00:19:00] Art Bell:  
 Well, these things are really important to science fiction nuts, and I'm one of them. So believe me, that's important. Whoever said it was dead right.
@@ -248,7 +248,7 @@ While I was doing, oh,
 That's right.
 
 [00:22:53] Arnold Leibovit:  
-Oh gosh, I don't know. I I just got a thrill out of seeing all the pieces put together. I mean, you know, you go from paper and you see things on paper, and you you you dream and you dream and you dream, and then one day you're looking at a full-size time machine. I mean, when they brought me into the production design office and they sat me down in a chair, and they showed me an animatic of the time machine that they had done because I didn't know what it looked like at that point. This was like an early stage.
+Oh gosh, I don't know. I just got a thrill out of seeing all the pieces put together. I mean, you know, you go from paper and you see things on paper, and you dream and you dream and you dream, and then one day you're looking at a full-size time machine. I mean, when they brought me into the production design office and they sat me down in a chair, and they showed me an animatic of the time machine that they had done because I didn't know what it looked like at that point. This was like an early stage.
 
 [00:23:23] Art Bell:  
 Sure. And
@@ -416,7 +416,7 @@ The original?
 Yeah, the original. No. I mean, it's obviously a classic now.
 
 [00:33:55] Arnold Leibovit:  
-No. It wasn't a big smash. It was not a smash. In fact, it didn't have a big premiere. Alan Young is a friend of mine who was Filby in the original, who has a cameo in the new film. Told me that he didn't even know the film opened. He had to go to some theater in in in the Valley, San Fernando Valley.
+No. It wasn't a big smash. It was not a smash. In fact, it didn't have a big premiere. Alan Young is a friend of mine who was Filby in the original, who has a cameo in the new film. Told me that he didn't even know the film opened. He had to go to some theater in the Valley, San Fernando Valley.
 
 [00:34:14] Art Bell:  
 My my.
