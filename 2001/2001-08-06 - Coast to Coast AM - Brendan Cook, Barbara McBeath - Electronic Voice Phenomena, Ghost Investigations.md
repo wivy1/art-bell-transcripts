@@ -1376,10 +1376,10 @@ What do you think of that? Yeah. One thing. That's good. That's really good. Bli
 Yeah, very, a very strange, otherworldly sound to it. Are you all absolutely sure that there is no shenanigans here, there is no mistake here? It's not one of your voices. It's absolutely out of the blue, so to speak.
 
 [01:34:56] Brendan Cook:  
-No, we're positive, and you know we have people, and you have to expect it with what we're doing, but we do have people who email us and say, no, you guys are just full of it, and you're faking this, and you know, and all we can tell them is we write back to them and say, you know, why would we fake this? I mean, we couldn't come up with this stuff.
+No, we're positive, and you know we have people, and you have to expect it with what we're doing, but we do have people who email us and say, no, you guys are just full of it, and you're faking this, and you know, and all we can tell them is we write back to them and say, you know, why would we fake this?
 
 [01:35:18] Barbara McBeath:  
-I don't have the imagination for it myself.
+I mean, I couldn't come up with this stuff. I don't have the imagination for it myself.
 
 [01:35:21] Brendan Cook:  
 That you know, and we have nothing to gain. I mean, we don't want any money.
