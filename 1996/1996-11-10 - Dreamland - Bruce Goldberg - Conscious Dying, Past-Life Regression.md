@@ -699,31 +699,7 @@ As long as James Randi doesn't hold it, we're you're on. You're on. This is on t
 All right, that's right. It's the easiest thousand I ever made.
 
 [00:49:49] Bruce Goldberg:  
-Now again,
-
-[00:49:50] Art Bell:  
-The same time, you're going to have to
-
-[00:49:51] Bruce Goldberg:  
-Do
-
-[00:49:51] Art Bell:  
-A
-
-[00:49:51] Bruce Goldberg:  
-Lot
-
-[00:49:51] Art Bell:  
-Of
-
-[00:49:51] Bruce Goldberg:  
-Commercials
-
-[00:49:51] Art Bell:  
-For
-
-[00:49:52] Bruce Goldberg:  
-Me.
+Now again, the same time, you're going to have to do a lot of commercials for me.
 
 [00:49:52] Art Bell:  
 All look, I expect to make it long before twenty twelve. Okay.
