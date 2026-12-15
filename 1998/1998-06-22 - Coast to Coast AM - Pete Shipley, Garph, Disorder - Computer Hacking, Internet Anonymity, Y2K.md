@@ -152,7 +152,7 @@ Oh, what do I think they are?
 Yeah, yeah.
 
 [00:18:02] Caller 3 (Hans):  
-Some sort of vortex, something that that that causes you know bad stuff to happen.
+Some sort of vortex, something that causes you know bad stuff to happen.
 
 [00:18:07] Art Bell:  
 Yeah, but what kind of vortex? Something in space and time? Something probably magnetic? Something? Something from the Earth itself?
@@ -446,7 +446,7 @@ Oh well, I'm listening to you on something here.
 You're hearing me on something, yeah?
 
 [00:42:14] Caller 7 (Santos):  
-Yeah, I was just curious. I I've been listening to you since January thereabouts this January. Right. And I notice you many of your shows place emphasis on you know earth changes. Yes. And the dramatic weather phenomenon that's taking place.
+Yeah, I was just curious. I've been listening to you since January thereabouts this January. Right. And I notice you many of your shows place emphasis on you know earth changes. Yes. And the dramatic weather phenomenon that's taking place.
 
 [00:42:34] Art Bell:  
 Yes.
@@ -500,7 +500,7 @@ No.
 They? Oh, you didn't? No. Oh. Well, they need rain desperately in Florida. huh. And it's tempting to try an experiment. So that's something I'll do. If I wasn't going on vacation, I would do it soon. But I will do it. We'll try a mass experiment. What do you think?
 
 [00:44:25] Caller 7 (Santos):  
-I think it could work. But I mean, there are there researchers out there that that that have been doing this for a long time ever since what's his name Wilhelm Reich initiated this kind of this kind of discovery.
+I think it could work. But I mean, there are there researchers out there that have been doing this for a long time ever since what's his name Wilhelm Reich initiated this kind of this kind of discovery.
 
 [00:44:40] Art Bell:  
 Well, if anybody out there is actually responsible for our present weather, then certainly there's some wrong-headed thinking going on.
@@ -3152,10 +3152,10 @@ It's invite only. Okay, everyone on the channel saying do not invite. Apparently
 Apparently, what?
 
 [03:12:12] Disorder:  
-No, Chris, don't do that. Apparently, there's been a flood of people on the channel, and they're all yelling for us not to invite anyone else. All
+No, Chris, don't do that. Apparently, there's been a flood of people on the channel, and they're all yelling for us not to invite anyone else.
 
 [03:12:19] Art Bell:  
-Right.
+All right.
 
 [03:12:20] Pete Shipley:  
 Okay, okay. Send a message to Skip, S-K-I-P, and ask him to invite you. Okay, he's the guy in charge here.

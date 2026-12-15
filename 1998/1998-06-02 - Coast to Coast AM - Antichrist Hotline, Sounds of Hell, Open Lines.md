@@ -2554,7 +2554,7 @@ You know, even your program is is very exciting to me at this time to share the 
 Lovely things that are in store for us. Yeah, that's one very important question to ask you if you're willing to tell us what lies ahead.
 
 [02:00:16] Caller 35 (Nick):  
-Well, you know, I I'm a student of the past more than the future.
+Well, you know, I'm a student of the past more than the future.
 
 [02:00:22] Art Bell:  
 Aren't they one and the same usually?
