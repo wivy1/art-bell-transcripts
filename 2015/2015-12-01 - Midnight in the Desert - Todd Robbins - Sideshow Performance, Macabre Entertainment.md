@@ -866,7 +866,7 @@ Oh yeah, I've done a number of strange things throughout my career.
 Okay, well, have you encountered things in your career that you could not explain?
 
 [01:17:39] Todd Robbins:  
-Yeah, there's all sorts of strange coincidences. There's the one that perhaps is just a coincidence, perhaps. And I'm not. It's not. I'm not terribly proud about this, but I'll make this. I'll make this rather quick here. I have done a lot of entertaining through the years-traditional magic, walk around at corporate events-and it's all it's a challenge, especially in New York here, because you'll you know I will go in and to an event and I'll have a deck of cards in my hand. I'll walk up to a group of people, corporate event, and say, " Good evening, I'm Todd Robbins. I've been invited here to add a little fun to the evening. May I do something for you?" And they look and you go, " No."
+Yeah, there's all sorts of strange coincidences. There's the one that perhaps is just a coincidence, perhaps. And I'm not. It's not. I'm not terribly proud about this, but I'll make this. I'll make this rather quick here. I have done a lot of entertaining through the years-traditional magic, walk around at corporate events-and it's all it's a challenge, especially in New York here, because you'll you know I will go in and to an event and I'll have a deck of cards in my hand. I'll walk up to a group of people, corporate event, and say, " Good evening, I'm Todd Robbins. I've been invited here to add a little fun to the evening. May I do something for you?" And they'll look at you and go, "No."
 
 [01:18:33] Art Bell:  
 Yeah.
