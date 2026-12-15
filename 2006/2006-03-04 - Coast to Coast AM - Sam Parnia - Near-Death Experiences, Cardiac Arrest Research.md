@@ -1604,10 +1604,10 @@ Yes.
 And it's carried out in a similar manner.
 
 [02:19:13] Art Bell:  
-How frequently are these, you know, unexpected relatives? I guess that's a way to put it. To meet people that you would not necessarily have the expectation of meeting or be surprised to be meeting. Does that question make sense? Yes. Yes, I think.
+How frequently are these, you know, unexpected relatives? I guess that's a way to put it. To meet people that you would not necessarily have the expectation of meeting or be surprised to be meeting. Does that question make sense?
 
 [02:19:35] Sam Parnia:  
-Well, I couldn't give you an actual percentage, but the majority of times it's usually people who are closer. Although I have had people who've told me that they saw, say, this deceased aunt, or or maybe a friend, or somebody who isn't necessarily as close as we would expect, say, you know, a mother or father or a brother or sister.
+Yes. Yes, I think. Well, I couldn't give you an actual percentage, but the majority of times it's usually people who are closer. Although I have had people who've told me that they saw, say, this deceased aunt, or or maybe a friend, or somebody who isn't necessarily as close as we would expect, say, you know, a mother or father or a brother or sister.
 
 [02:19:53] Art Bell:  
 And you get up there and say, " My God, it's Aunt well, Aunt Doris."
