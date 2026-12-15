@@ -137,7 +137,7 @@ Well, that's why the name was chosen. This used to be a NASA program up until 19
 You were due to receive like $100 million or something like that.
 
 [00:15:13] Seth Shostak:  
-Well, the total cost of the project over time might have amounted to that, but in fact it was running at about $10 million a year, and you know to put that in perspective, that was less than you know one tenth or one percent of the NASA budget. It was something like four cents per year per taxpayer.
+Well, the total cost of the project over time might have amounted to that, but in fact it was running at about $10 million a year, and you know to put that in perspective, that was less than you know one tenth or one percent of the NASA budget. It was something like 4¢ per year per taxpayer.
 
 [00:15:29] Art Bell:  
 That's why did the budget get killed?
@@ -1727,13 +1727,13 @@ Sure.
 Okay. There's just so much to talk about, and you're such an interesting person. How far out in look back time with Hubble can we look back now?
 
 [02:05:11] Seth Shostak:  
-Well, they just discovered it was in the papers today. Found a galaxy that's about oh ninety to ninety five percent of the way back to the Big Bang.
+Well, they just discovered it was in the papers today. Found a galaxy that's about oh 90% to 95% of the way back to the Big Bang.
 
 [02:05:22] Art Bell:  
 Oh my gosh! And you're estimating that to be what? About fifteen billion years.
 
 [02:05:27] Seth Shostak:  
-That's a good number. Yeah, somewhere between ten and fifteen billion years. So this is ninety five percent of the way back to that.
+That's a good number. Yeah, somewhere between ten and fifteen billion years. So this is 95% of the way back to that.
 
 [02:05:32] Art Bell:  
 And if we could look past that Big Bang point, which someday I presume we'll be able to, I'll hold that one till we get back. Stay right there. I'm Art Bell, and this, of course, is Coast to Coast AM, the talk station.
@@ -1742,7 +1742,7 @@ And if we could look past that Big Bang point, which someday I presume we'll be 
 Coast to Coast AM with Art Bell. From east of the Rockies, call at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code seven zero two seven twelve twenty two, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:07:07] Art Bell:  
-Yes, indeed, my guest is Dr. Seth Shostak, and he's a scientist at SETI in Mountain View, California. The search for extraterrestrial intelligence is indeed a rare opportunity and very much of an honor for me to speak to him. And now you can speak to him. We've got the lines though they are utterly jammed. If you can get in, we'd love to hear from you, and we'll get right back to him.   If you are fascinated by what you are hearing, intrigued, then go on up to my website right now. Make it on up there. It's `www.artbell.com`. Scroll down the list until you get to the guest area. You will see the name Seth Shostak there. Click on it. Go ahead and click on it, and you will go whizzing over to SETI website, and there you can read about and learn much more about what SETI is doing. It is certainly a fascinating endeavor, and as I said earlier, if I wasn't doing this, I would-that would be my definitely would be my second choice. So you've got a good job, Seth. You said that we just looked back about ninety-five percent of lookback time. That means ninety-five percent of the way to about fifteen billion years, roughly. Yeah. If we were able to look back past the first or the excuse me, well, I guess the first object, last object that could be seen. What would be there?
+Yes, indeed, my guest is Dr. Seth Shostak, and he's a scientist at SETI in Mountain View, California. The search for extraterrestrial intelligence is indeed a rare opportunity and very much of an honor for me to speak to him. And now you can speak to him. We've got the lines though they are utterly jammed. If you can get in, we'd love to hear from you, and we'll get right back to him.   If you are fascinated by what you are hearing, intrigued, then go on up to my website right now. Make it on up there. It's `www.artbell.com`. Scroll down the list until you get to the guest area. You will see the name Seth Shostak there. Click on it. Go ahead and click on it, and you will go whizzing over to SETI website, and there you can read about and learn much more about what SETI is doing. It is certainly a fascinating endeavor, and as I said earlier, if I wasn't doing this, I would-that would be my definitely would be my second choice. So you've got a good job, Seth. You said that we just looked back about 95% of lookback time. That means 95% of the way to about fifteen billion years, roughly. Yeah. If we were able to look back past the first or the excuse me, well, I guess the first object, last object that could be seen. What would be there?
 
 [02:09:05] Seth Shostak:  
 Well, we can see farther back than that galaxy that was reported in the news today, yesterday, whenever. We can look back to the glow left over from the Big Bang. You know about that? That was found in the 1960s. And when you're looking at that, you're looking at the universe when it was only 300,000 years old. And given the fact that it's you know on the order of 15 billion years old now, that's a lot more than 95 percent of the way back.
@@ -2255,4 +2255,4 @@ Okay, thanks a lot. Bye-bye.
 All right, that's it, folks. I am sorry, we are flat out of time. There may be a very interesting debate next week between Jim Dilettoso and an old nemesis of mine. You're going to want to look forward to that Tuesday if it occurs. Right now, that's it. From the High Desert. Good night.
 
 [02:48:05] KSTP Announcer:  
-The talk station, AM fifteen hundred, KSTP.
+The talk station, AM 1500, KSTP.
