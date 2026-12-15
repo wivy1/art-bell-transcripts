@@ -1306,7 +1306,7 @@ Oh, great. All right. If I may mention one thing-
 Sure.
 
 [01:24:18] James McMullen:  
-For your listeners, it may be helpful. What we're talking about here, preliminary experiences that I've had with Bigfoot and everything, that it is being compiled into a manuscript in progress. And all I can say at this point is that yes, the manuscript is in progress. I have two publishers that are interested in them, in the manuscript. But obviously, I'm looking for others as well. And it too, once published, will be on `Amazon.com`, like Cry of the Panther is.
+For your listeners, it may be helpful. What we're talking about here, preliminary experiences that I've had with Bigfoot and everything, that it is being compiled into a manuscript in progress. And all I can say at this point is that yes, the manuscript is in progress. I have two publishers that are interested in them, in the manuscript. But obviously, I'm looking for others as well. And it too, once published, will be on `amazon.com`, like Cry of the Panther is.
 
 [01:24:51] Art Bell:  
 So, in other words, you're going to write a book.

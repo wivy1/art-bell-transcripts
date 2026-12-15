@@ -251,7 +251,7 @@ Yes, he was.
 So if people saw, Peter- Let's stop right now and give out a little information.
 
 [00:29:18] Peter Davenport:  
-Yeah, what we would really prefer, if anybody saw that or any other sighting this afternoon or evening, we would be most grateful if they would simply go to our website, and that website address is one of these easy to remember website addresses. It's `www.ufocenter.com`. `Ufocenter.com`.
+Yeah, what we would really prefer, if anybody saw that or any other sighting this afternoon or evening, we would be most grateful if they would simply go to our website, and that website address is one of these easy to remember website addresses. It's `www.ufocenter.com`. `ufocenter.com`.
 
 [00:29:38] Art Bell:  
 That's really easy. The only problem is we're still only at about 30% of the public with a computer capability.
@@ -1820,7 +1820,7 @@ Yes, we're in a small island very close to Bimini.
 No, no kidding.
 
 [02:24:16] Caller 5 (Solid):  
-Right, and we do security for this island and many other places. We do strategic security international, and I just wanted to. By the way, I've been working on the Y2K situation for over a year, and our computer department, which is really very high tech, doesn't feel that it will be a problem. Now, what I've done is I've used Gary North's website, `GaryNorth.com`,
+Right, and we do security for this island and many other places. We do strategic security international, and I just wanted to. By the way, I've been working on the Y2K situation for over a year, and our computer department, which is really very high tech, doesn't feel that it will be a problem. Now, what I've done is I've used Gary North's website, `garynorth.com`,
 
 [02:24:46] Art Bell:  
 Right.
@@ -2567,7 +2567,7 @@ Hey, I got a question. You know that flying triangle you've seen?
 Yes.
 
 [03:05:57] Caller 20 (Dean):  
-Well, anyways, I was checking on the internet, and I found on `FutureHorizons.net` they've got a three-foot scale working model of it for sale.
+Well, anyways, I was checking on the internet, and I found on `futurehorizons.net` they've got a three-foot scale working model of it for sale.
 
 [03:06:05] Art Bell:  
 A three-foot scale model?

@@ -807,7 +807,7 @@ I think I recall that story too, but that again, that's something that looking o
 And then Ebola, we've got Ebola back again. Here's another thing that comes out of nowhere, nowhere. Ebola, they still haven't figured out where it comes from, why it comes when it does, and why it goes away. Nobody has any idea what the hell's going on with Ebola. Do you know anything about that? I mean, it's kind of like the plant pathogen in a way.
 
 [01:19:12] Edward A. Dames:  
-Ebola is not- In fact, years ago we offered up our services to both the Army and National Institute of Health, and they had already spent about a million dollars attempting to track down the reservoir of Ebola. Where does Ebola- when it goes to sleep?
+Ebola is not- In fact, years ago we offered up our services to both the Army and National Institute of Health, and they had already spent about $1 million attempting to track down the reservoir of Ebola. Where does Ebola- when it goes to sleep?
 
 [01:19:33] Art Bell:  
 Exactly.

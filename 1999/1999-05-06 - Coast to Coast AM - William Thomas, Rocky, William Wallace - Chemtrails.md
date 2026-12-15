@@ -1116,7 +1116,7 @@ They can email me. That's the quickest way to reach me these days.
 All right.
 
 [01:53:20] William Thomas:  
-Wilco, W-I-L-C-O at IslandNet, one word, dot com. `Islandnet.com`. Your listeners can go to my website for information at `www.islandnet.com`.
+Wilco, W-I-L-C-O at IslandNet, one word, dot com. `islandnet.com`. Your listeners can go to my website for information at `www.islandnet.com`.
 
 [01:53:35] Art Bell:  
 And we've got a link up, of course, on our site.

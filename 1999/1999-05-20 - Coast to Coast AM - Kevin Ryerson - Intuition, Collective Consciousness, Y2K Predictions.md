@@ -1985,7 +1985,7 @@ Well, the Shirley MacLaine books kind of are sort of a primer on what it is that
 Still generally available in bookstores or by order, special order?
 
 [02:38:51] Kevin Ryerson:  
-Yes, it is. Yes, it is. And there is also several books that I'm represented in in my work. There's one called "The Channeling Zone" by Michael Brown, and then my own book, although it is currently out of print, it's called "The Soul's Path" or Spirit Communication: The Soul's Path, and that still is accessible through `Amazon.com`.
+Yes, it is. Yes, it is. And there is also several books that I'm represented in in my work. There's one called "The Channeling Zone" by Michael Brown, and then my own book, although it is currently out of print, it's called "The Soul's Path" or Spirit Communication: The Soul's Path, and that still is accessible through `amazon.com`.
 
 [02:39:15] Art Bell:  
 Oh, excellent! We'll get a link up to that.
