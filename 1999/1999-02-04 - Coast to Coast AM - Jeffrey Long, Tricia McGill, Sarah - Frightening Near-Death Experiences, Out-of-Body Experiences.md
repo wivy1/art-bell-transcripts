@@ -1339,7 +1339,13 @@ Well, we've got a couple that didn't do that here on the phone. Sarah, I don't k
 Well, thank you for the opportunity, Art. It's been wonderful to share it. I hope that other people will come forward and share their experiences too.
 
 [01:19:14] Art Bell:  
-Maybe now they will. Yeah, maybe now they will, Sarah.
+Maybe now they will.
+
+[01:19:15] Sarah:  
+They will learn more.
+
+[01:19:16] Art Bell:  
+Yeah, maybe now they will, Sarah.
 
 [01:19:18] Sarah:  
 Okay, wonderful.
