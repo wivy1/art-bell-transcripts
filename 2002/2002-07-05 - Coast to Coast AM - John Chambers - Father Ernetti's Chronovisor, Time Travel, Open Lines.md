@@ -26,10 +26,10 @@ It's kind of a long story. Let me let me think. I I you know sort of as a journa
 Right.
 
 [00:22:17] John Chambers:  
-And I I expected that the speakers would be you know rather elderly people of von Däniken's generation. I was fascinated by the subject, of course. I got up there, and there were a whole bunch of young, brilliant speakers-half from America, the other half from Germany, mostly Germany and Switzerland. Fellow named Peter Krassa, they got up from Austria, and they gave a talk about Father Ernetti's Chronovisor. And Peter had just published a book on Father Ernetti's Chronovisor. I had never heard of this before. And at that time, I was starting a publishing company, and it occurred to me that maybe I should buy the rights to this book and translate it into English. It was an astonishing subject. Well, then it
+And I I expected that the speakers would be you know rather elderly people of von Däniken's generation. I was fascinated by the subject, of course. I got up there, and there were a whole bunch of young, brilliant speakers-half from America, the other half from Germany, mostly Germany and Switzerland. Fellow named Peter Krassa, they got up from Austria, and they gave a talk about Father Ernetti's Chronovisor. And Peter had just published a book on Father Ernetti's Chronovisor. I had never heard of this before. And at that time, I was starting a publishing company, and it occurred to me that maybe I should buy the rights to this book and translate it into English. It was an astonishing subject.
 
 [00:23:01] Art Bell:  
-Hit you exactly the way it did me. I went, " Oh my God! Could this really could be true? And if the Vatican really did have such thing, what would they do with it? You bet! Exactly what it is said here, they allegedly did.
+Well, then it hit you exactly the way it did me. I went, " Oh my God! Could this really could be true? And if the Vatican really did have such thing, what would they do with it? You bet! Exactly what it is said here, they allegedly did.
 
 [00:23:17] John Chambers:  
 Well, it's you know, Ernetti. I'm sort of repeating here what what's in Peter's book, and then we did a lot of research on our own and added sections and so on. Ernetti was a Benedictine monk, Italian,
