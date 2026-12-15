@@ -65,7 +65,7 @@ Sure.
 But I would like to ask Grandfather One why he has decided to come forward public at this time.
 
 [00:05:28] Grandfather 2:  
-It is our time into the world, it has been taught to us by our elders from way back. That is why I have chosen to step forward to bring out the message today. There are people out there who are living, leading two lives. Are there- there to stop us from putting forth the message? But these the people, the elders that are that have given us this wisdom, that taught us the wisdom, are you know telling us to do this now. So we are here to do this for you, the rest of the world.
+It is our time to bring forth the message into the world. It has been taught to us by our elders from way back. That is why I have chosen to step forward to bring out the message today. There are people out there who are living, leading two lives. Are there- there to stop us from putting forth the message? But these the people, the elders that are that have given us this wisdom, that taught us the wisdom, are you know telling us to do this now. So we are here to do this for you, the rest of the world.
 
 [00:07:07] Art Bell:  
 With regard to what may be changing, Earth changes. Is the time now very short?
@@ -116,7 +116,7 @@ Can't hear you.
 Okay, the question was, and I'll translate here if I have to. Okay, would Grandfather care to share any specific details of the dreams that he has had about what may be coming soon?
 
 [00:13:30] Grandfather 2:  
-Exactly through the dreams. The dreams were part of this teachings that he knows, and part you know having to understand the exactness of the prophecies itself, and he had to go out and do a lot of prayers, and then he would go do this, and he was doing this for a whole year, and within a year's time, he had kind of lost interest in the giving of the prophecies to him because he never received anything, so he decided to quit for a while, and finally, you know, within you know a few months, he decided to go back to his prayers, and he would go out and pray, and within a four years time, he started receiving a lot of information. So that is how most of his information was received through asking in prayer.
+It wasn't exactly through the dreams. The dreams were part of this teachings that he knows, and part you know having to understand the exactness of the prophecies itself, and he had to go out and do a lot of prayers, and then he would go do this, and he was doing this for a whole year, and within a year's time, he had kind of lost interest in the giving of the prophecies to him because he never received anything, so he decided to quit for a while, and finally, you know, within you know a few months, he decided to go back to his prayers, and he would go out and pray, and within a four years time, he started receiving a lot of information. So that is how most of his information was received through asking in prayer.
 
 [00:14:59] Art Bell:  
 Could we please ask why he has decided to share it with the rest of the world? Because this has been something that has not been done before. So why has he decided to share this with us?
@@ -131,7 +131,7 @@ That was going to be my next question, Grandfather, and that is if you would ask
 [Speaking Hopi]
 
 [00:17:59] Grandfather 2:  
-You know a matter of quick change if you wanted to change now and to go and change your life around and do your prayers but it will you know help a little in the alleviation of much terrible outcome from you know the cataclysm and this is. You know, we're there. Is a lot in store for all of us, and the amount of the intensity of this will be a lot less if we can all settle down and behave and not be you know in the way the actions of what we have right now that you know like we are all being corrupt and that has to be taken care of. We have to, you know, try to keep ourselves from being corrupted by anything else from the outside.
+It's not a matter of quick change. If you wanted to change now and to go and change your life around and do your prayers but it will you know help a little in the alleviation of much terrible outcome from you know the cataclysm and this is. You know, we're there. Is a lot in store for all of us, and the amount of the intensity of this will be a lot less if we can all settle down and behave and not be you know in the way the actions of what we have right now that you know like we are all being corrupt and that has to be taken care of. We have to, you know, try to keep ourselves from being corrupted by anything else from the outside.
 
 [00:19:43] Art Bell:  
 All right, we are going to stop for a moment now for a few minutes. So everybody relax. Thank you very much. It is a great honor indeed. We have Grandfather One and Two with us, Robert Ghost Wolf, in the Black Hills, and we're talking about Hopi prophecy. And when we come back, we'll try and press for some details as best we can. I'm Art Bell. This is Coast to Coast AM.
@@ -329,7 +329,7 @@ In farmers' fields around the world, in many many places in the world, as a matt
 [Speaking Hopi]
 
 [00:55:30] Grandfather 2:  
-These things and seen pictures of the crop circles that have been, you know, out there. And these are in his own mind, you know. These are teachings also, and they're telling us what is becoming of our times and where it is leading us, and he has had a chance to look at a few of them, and he does understand what they're trying to put through the message in the circles itself, and it's telling us, you know, that we are very close to it, and what we need to do in order to get ourselves, you know, back on track, and see the other the other end of it, you know, more or less when you when he says the other end of it is where you get to see all the things happen and live again to you know for the new life to start.
+He has heard about these things and seen pictures of the crop circles that have been, you know, out there. And these are in his own mind, you know. These are teachings also, and they're telling us what is becoming of our times and where it is leading us, and he has had a chance to look at a few of them, and he does understand what they're trying to put through the message in the circles itself, and it's telling us, you know, that we are very close to it, and what we need to do in order to get ourselves, you know, back on track, and see the other the other end of it, you know, more or less when you when he says the other end of it is where you get to see all the things happen and live again to you know for the new life to start.
 
 [00:57:08] Art Bell:  
 Okay, then this is a good question. We have many strange machines that fly in our sky that we call UFOs. What do the Hopi have to say regarding these kinds of things that have been seen to fly in the sky? What the Hopi may have called star brothers who have come from the heavens.
@@ -461,7 +461,7 @@ Okay, Robert. Anything,
 Grandmother? What words can we share with some of the mothers that are out there? They're watching these conditions. There's so many mothers that seem to wonder what they can do and how they can help their children to see. Would you have any words that you can share with these mothers?
 
 [01:26:58] Grandmother Hopi:  
-Well, praying versus praying, and you know to go through that path with the Creator. We have forgotten how to walk that path, so they need to get on that path to survive.
+Well, praying. First is praying, and you know to go through that path with the Creator. We have forgotten how to walk that path, so they need to get on that path to survive.
 
 [01:27:27] Art Bell:  
 Okay, that seems quite clear to me. All right then, Grandmother, thank you very very much. Thank you for coming on. And I think now that we need to go back to Grandfather because I want to ask Grandfather, he has talked to us much about the prophecy of what is coming and coming very soon. So it is a very important question, I believe, to pose. And the question is, after the purification, after the purifier, after the changes, after the war, what will the world be like? So could we ask Grandfather that? And Grandmother, you should hang up the phone so that we can hear.
