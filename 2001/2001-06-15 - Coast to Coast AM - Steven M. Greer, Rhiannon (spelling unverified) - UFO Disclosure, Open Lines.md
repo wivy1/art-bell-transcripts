@@ -716,7 +716,7 @@ And I agreed with her. One letter, however, they both missed a key, a pivotal po
 You know, they covered that.
 
 [01:32:14] Caller 2:  
-An email ten, yeah, ten of your people on your list, or however many on your email list, get it out. Send a link to the `DisclosureProject.org`, or if you can't figure out how to send a link, just
+An email ten, yeah, ten of your people on your list, or however many on your email list, get it out. Send a link to the `disclosureproject.org`, or if you can't figure out how to send a link, just
 
 [01:32:28] Art Bell:  
 Well, if you're sending the email to your friends to urge them to write, fine. But they did cover email. Email to representatives, bad idea. Rhiannon said it all gets deleted.
