@@ -605,7 +605,7 @@ To talk to these governments about taking on these austerity measures.
 Well, it's a national defense issue in a way.
 
 [01:14:46] Gerald Celente:  
-Yeah, I guess so. So yes, they are going to also try to export their way out of this. It's going to cause a deflationary cycle to take hold, and it's also going to mean more lost jobs for the American worker, and it's already happening. We're in downsizing too. Look what's happened just in the last couple of weeks. Oh, and Corning announcing that they're laying off nine percent of their workforce. Kodak, Polaroid, Kimberly-Clark, Hasbro, Polaroid. Who else? All of these earnings warnings as well. Exactly. Boeing. There's another one. They're going to be laying off an estimated 12,500 workers by June.
+Yeah, I guess so. So yes, they are going to also try to export their way out of this. It's going to cause a deflationary cycle to take hold, and it's also going to mean more lost jobs for the American worker, and it's already happening. We're in downsizing too. Look what's happened just in the last couple of weeks. Oh, and Corning announcing that they're laying off 9% of their workforce. Kodak, Polaroid, Kimberly-Clark, Hasbro, Polaroid. Who else? All of these earnings warnings as well. Exactly. Boeing. There's another one. They're going to be laying off an estimated 12,500 workers by June.
 
 [01:15:32] Art Bell:  
 Wow, that's a lot.
@@ -1037,10 +1037,10 @@ There's no new paradigm. This is a typical boom bust cycle. The cycle has busted
 All right, let me take the other side for a second. Look, the market went down over 500 points not long ago. Everybody said it was doomsday. Well, it wasn't. The market came back. The market has had several mini crashes. You know, 200 plus points recently. The doomsayers all come out, and it bounces back. So so far, even though it's down from its highs, it's bounced back. Gerald,
 
 [02:04:47] Gerald Celente:  
-Exactly. And by the way, I was on the Cavuto report, Fox Network, the day of the crash, the day after the crash. I was on MSNBC the day of the crash. Right. And what we said was, the market's not going to collapse. This is not a this is not a stock market issue. This is a currency issue. The world is awash with cheap currencies, Art. They're not worth the paper they're printed on. That's what this devaluation means. And what devaluation means is that all of these Asian countries now, first of all, their debt, if it was whatever it was, if their currencies went down fifty percent, their debt increased fifty percent. Number two, the product that they sell us is going to be fifty percent cheaper for them to sell to us,
+Exactly. And by the way, I was on the Cavuto report, Fox Network, the day of the crash, the day after the crash. I was on MSNBC the day of the crash. Right. And what we said was, the market's not going to collapse. This is not a this is not a stock market issue. This is a currency issue. The world is awash with cheap currencies, Art. They're not worth the paper they're printed on. That's what this devaluation means. And what devaluation means is that all of these Asian countries now, first of all, their debt, if it was whatever it was, if their currencies went down 50%, their debt increased 50%. Number two, the product that they sell us is going to be 50% cheaper for them to sell to us,
 
 [02:05:37] Art Bell:  
-And fifty percent cheaper for us to buy.
+And 50% cheaper for us to buy.
 
 [02:05:39] Gerald Celente:  
 At some point, but it's also going to cost us our jobs. So what we're going to have is deflation. And now I know. Now they're saying, well, you know, a lot of our services are going up. Yeah, that's very true. Services are going up, but you still have to buy product. So there's a deflationary cycle of product. At the same time, we're going to begin to witness a loss of jobs. So

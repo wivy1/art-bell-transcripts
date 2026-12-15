@@ -175,7 +175,7 @@ Well, essentially, this story broke in the New York Post. Deborah Orin, the writ
 All right. Well, the answer that he got apparently was not satisfactory on either issue. Now that that goes back to what I said a little while ago. That alludes to what Richard C. Hoagland is talking about, and Dr. Mitchell will talk about.
 
 [00:32:23] Stephen Bassett:  
-Well, this is true. I mean, this has always been the case. A lot of people, believe me, over the years, ninety-five percent of it, if not more, all done behind the scenes. Okay, Stephen, gone and made queries and basically told to you know go away.
+Well, this is true. I mean, this has always been the case. A lot of people, believe me, over the years, 95% of it, if not more, all done behind the scenes. Okay, Stephen, gone and made queries and basically told to you know go away.
 
 [00:32:35] Art Bell:  
 Stephen, you work with the government that we have elected. That's what you do. Do you agree or disagree that there is another government pulling strings, one that we have not elected?

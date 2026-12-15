@@ -131,16 +131,16 @@ Really?
 So basically, they believe the creation story as given in the Bible.
 
 [00:17:28] Art Bell:  
-Thirty-six percent.
+36%.
 
 [00:17:30] Kent Hovind:  
-Thirty-six percent of the just average Joe Blow American citizens. The Mobile Press-Register did quite a poll in 1995, and they found that 61 percent of the population believes that the Earth is less than ten thousand years old and God made it.
+36% of the just average Joe Blow American citizens. The Mobile Press-Register did quite a poll in 1995, and they found that 61 percent of the population believes that the Earth is less than ten thousand years old and God made it.
 
 [00:17:43] Art Bell:  
 Okay.
 
 [00:17:44] Kent Hovind:  
-So they believe the creation account. Only four percent of the people were atheistic. Thirty percent were tried to blend the two together. You know, maybe God used evolution.
+So they believe the creation account. Only 4% of the people were atheistic. 30% were tried to blend the two together. You know, maybe God used evolution.
 
 [00:17:53] Art Bell:  
 That's me, by the way.
@@ -1091,13 +1091,13 @@ Sure.
 As in your neighbor killing you.
 
 [01:21:42] Kent Hovind:  
-Right, and people, and about thirty percent of the population of America takes that position, according to the surveys.
+Right, and people, and about 30% of the population of America takes that position, according to the surveys.
 
 [01:21:47] Art Bell:  
 Interesting.
 
 [01:21:48] Kent Hovind:  
-About sixty percent say no, God did it, and it was, he didn't use any evolution. Now, I think probably one thing we should have done earlier is define the term evolution.
+About 60% say no, God did it, and it was, he didn't use any evolution. Now, I think probably one thing we should have done earlier is define the term evolution.
 
 [01:21:57] Art Bell:  
 Okay.
