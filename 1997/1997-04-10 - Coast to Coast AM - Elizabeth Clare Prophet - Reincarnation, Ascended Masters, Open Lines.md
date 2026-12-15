@@ -2027,7 +2027,13 @@ Good morning, Art Bell.
 Good morning.
 
 [02:45:29] Caller 26:  
-Northern Minnesota, call it. Yes, sir. Had a tremendous northern lights display this morning.
+Northern Minnesota calling.
+
+[02:45:31] Art Bell:  
+Yes, sir.
+
+[02:45:32] Caller 26:  
+Had a tremendous northern lights display this morning.
 
 [02:45:36] Art Bell:  
 Really?
