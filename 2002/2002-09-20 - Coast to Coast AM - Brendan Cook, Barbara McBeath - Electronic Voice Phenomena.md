@@ -1877,7 +1877,7 @@ Well, yeah, it is. But look, it indicates to me that they've died, and that they
 Well, there's particular ones that are better. I mean, we've gone to cemeteries and it has not yielded EVP. You know, at certain places, you know, but there are some that do give you good EVP.
 
 [02:00:38] Art Bell:  
-Well, then that that I mean, I would say I'm just going to guess in all the shows that we've done, 60 percent, maybe 70 percent, 60 to 70 percent of the EVPs we've played on this program have come from cemeteries.
+Well, then that that I mean, I would say I'm just going to guess in all the shows that we've done, 60%, maybe 70%, 60 to 70% of the EVPs we've played on this program have come from cemeteries.
 
 [02:00:56] Brendan Cook:  
 Well, and to be honest, though, a lot of that was from one or two cemeteries. I mean, over and over again because we go back there so much because of the results we've gotten previously.
