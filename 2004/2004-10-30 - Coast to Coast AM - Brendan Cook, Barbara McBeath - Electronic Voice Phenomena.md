@@ -1963,7 +1963,7 @@ Yeah. More, much more frequently than we would like. A lot.
 Here it is, folks.
 
 [02:14:03] Unknown Speaker 1:  
-We know that there was a dungeon. Have you guys ever read that diary? We sell sweet smell sagebrush. No. The sweet smell sagebrush is Stanley Hudson. There's four different kinds, and he talks about the dungeon, so we know that there was a dungeon. He was an inmate. Yeah. Okay. Four times. Four different times. And he talks about the dungeon, so we know that. Four different times. And he talks about the dungeon.
+We know that there was a dungeon. Have you guys ever read that diary, The Sweet Smell of Sagebrush? No. The Sweet Smell of Sagebrush is Stanley Hudson, who's here four different times, and he talks about the dungeon, so we know that there was a dungeon. He was an inmate. Yeah. Okay. Four times. Four different times. And he talks about the dungeon, so we know that. Four different times. And he talks about the dungeon.
 
 [02:14:28] Art Bell:  
 Oh my God, that's awful. That's absolutely awful. That's a. That is a tortured scream. That's like somebody getting whipped.
