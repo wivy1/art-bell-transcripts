@@ -202,17 +202,8 @@ Was it was constructed for multiple purposes, but its primary function was that 
 [00:30:55] Art Bell:  
 Stop.
 
-[00:30:56] Gordon-Michael Scallion:  
-If if
-
 [00:30:56] Art Bell:  
-It
-
-[00:30:57] Gordon-Michael Scallion:  
-Was
-
-[00:30:59] Art Bell:  
-Originally a high technological device of some sort, as well as a spiritual device of some sort or center of some sort, then that means there was a civilization that had evolved indeed past our present point.
+If if it was originally a high technological device of some sort, as well as a spiritual device of some sort or center of some sort, then that means there was a civilization that had evolved indeed past our present point.
 
 [00:31:15] Gordon-Michael Scallion:  
 Let's say that we went the electrical route here in this country.
@@ -1058,10 +1049,10 @@ Hi, Donna.
 He mentions a couple of things. If it's possible, I would like to know more about. If he can share it, one changes in maps is if anything hazy or fuzzy. That further, he could say about that. And I was also interested that he said people look a little different when this is all over. That's
 
 [02:11:13] Art Bell:  
-Right. All right. Well, let's see if we can press on that. You have a map. I have it out in my hot tub room. It covers a whole wall. It's beautiful. It's a future map of the world. And is there anything that, since the publication of that map, Gordon, if you were to redo today, you would change? No,
+Right. All right. Well, let's see if we can press on that. You have a map. I have it out in my hot tub room. It covers a whole wall. It's beautiful. It's a future map of the world. And is there anything that, since the publication of that map, Gordon, if you were to redo today, you would change?
 
 [02:11:34] Gordon-Michael Scallion:  
-It's remained the same. The some of the of the of the windows of things happening. Some of them are earlier than I thought will happen earlier. Some of them will happen later. So there's there's a little time fluctuation there. But the map remains the same. There's a I have seen no changes in it for the past three, four, five years, whatever.
+No, it's remained the same. The some of the of the of the windows of things happening. Some of them are earlier than I thought will happen earlier. Some of them will happen later. So there's there's a little time fluctuation there. But the map remains the same. There's a I have seen no changes in it for the past three, four, five years, whatever.
 
 [02:11:59] Art Bell:  
 Right, and the people. She's right. You mentioned they look a bit different. Any further clarification on that?
@@ -1072,23 +1063,14 @@ Yes. Let me go back to the map for a second. In my book, I do describe the kind 
 [02:12:35] Unknown Speaker 15:  
 Okay.
 
-[02:12:36] Art Bell:  
-The
-
 [02:12:36] Gordon-Michael Scallion:  
-Changes I've seen in people in 1988, I did a paper and distributed it, and actually published it about these children that I saw that were that were coming in to the world that were different. I described them as children of the Blu-ray. And these children somehow had these very special, unique gifts. They were a lot of them wouldn't eat meat, for example. Just at birth, they just they wouldn't idiot. They couldn't handle meat. They were they were very bright, highly intuitive. They they tended to almost you know and now of course it's been you know several several decades later where I meet parents now and they remind me that that back in the 80s. So you're
+The changes I've seen in people in 1988, I did a paper and distributed it, and actually published it about these children that I saw that were that were coming in to the world that were different. I described them as children of the Blu-ray. And these children somehow had these very special, unique gifts. They were a lot of them wouldn't eat meat, for example. Just at birth, they just they wouldn't idiot. They couldn't handle meat. They were they were very bright, highly intuitive. They they tended to almost you know and now of course it's been you know several several decades later where I meet parents now and they remind me that that back in the 80s. So you're
 
 [02:13:31] Art Bell:  
-You're talking about
-
-[02:13:32] Gordon-Michael Scallion:  
-An
-
-[02:13:32] Art Bell:  
-Evolutionary
+You're talking about an evolutionary change.
 
 [02:13:33] Gordon-Michael Scallion:  
-Change. It is. It's another sub race of a people, and the changes of the race are due to the changes in our solar activity, position of our Earth relative to the Sun, the axis angle is going to change, and all that is going to create, bring about changes, just like a tree will go through changes, or an animal, for example, in the winter will get thicker fur as part of its natural cycle. If it's warm all the time, then the animal will change. It'll adapt, just as we will. And so these children, these these Blu-ray children, are are what I saw occurring in the the 90s, and then as we get into the year 2012, 2015, we see these the people who were born, not the people who are born now, but the people who are born at those years. If you looked at them, they would look different. That the the almost the pigmentation is is different in their skin. Whether whether you were you know black or white or red makes no difference. The pigmentation of the skin would give it almost a cast of a very very you know very ever so faint blue. But that but this is like the new generations, if you will, the new the new millennium children.
+It is. It's another sub race of a people, and the changes of the race are due to the changes in our solar activity, position of our Earth relative to the Sun, the axis angle is going to change, and all that is going to create, bring about changes, just like a tree will go through changes, or an animal, for example, in the winter will get thicker fur as part of its natural cycle. If it's warm all the time, then the animal will change. It'll adapt, just as we will. And so these children, these these Blu-ray children, are are what I saw occurring in the the 90s, and then as we get into the year 2012, 2015, we see these the people who were born, not the people who are born now, but the people who are born at those years. If you looked at them, they would look different. That the the almost the pigmentation is is different in their skin. Whether whether you were you know black or white or red makes no difference. The pigmentation of the skin would give it almost a cast of a very very you know very ever so faint blue. But that but this is like the new generations, if you will, the new the new millennium children.
 
 [02:14:53] Art Bell:  
 Well, we already have children in Australia who are required to wear headgear when they're outside going to school, whatever, because of the thinning of the ozone. And is that the kind of thing that produces an evolutionary change?
@@ -5440,13 +5422,7 @@ Year, and I bonked it because
 We don't know about it. This will definitely be the year.
 
 [06:01:47] Art Bell:  
-But you're saying it'll be
-
-[06:01:48] Caller 50 (Chris):  
-A
-
-[06:01:49] Art Bell:  
-Public matter.
+But you're saying it'll be a public matter.
 
 [06:01:52] Caller 50 (Chris):  
 Yes, yes, it'll be in the pub in the public eye, but it the time has come for the people to actually see the benefits of cloning, also from a standpoint of of giving people extended lives from donated organs from your from your clone. Exactly. Exactly. not a lot
@@ -5641,10 +5617,10 @@ The
 Sunspots.
 
 [06:09:30] Art Bell:  
-Yeah, he was right. By the way, there is a storm going on right
+Yeah, he was right. By the way, there is a storm going on right now.
 
 [06:09:37] Caller 55 (Sean):  
-Now. Yeah. Well, when the sunspots increase, doesn't radio waves propagation increase?
+Yeah. Well, when the sunspots increase, doesn't radio waves propagation increase?
 
 [06:09:44] Art Bell:  
 Yes, as a general rule, as the number of sunspots increase, propagation gets better and better on the short wave bands. Yes.
@@ -5794,10 +5770,10 @@ Actually, you know, I used to have a radio telephone, and I bought this cell pho
 Actually, you sound better than a lot of people who are using portable phones down here.
 
 [06:16:04] Caller 58 (Ron):  
-Yeah, isn't
+Yeah, isn't it amazing?
 
 [06:16:07] Art Bell:  
-It amazing? Yeah, absolutely amazing.
+Yeah, absolutely amazing.
 
 [06:16:08] Caller 58 (Ron):  
 Yeah, well it is. Well, I'll tell you, Art. If you ever get up this way, you'll have to come out to the real bush. This is the way to live. You're in the real
@@ -5830,10 +5806,10 @@ I think it's going to go through the roof. I think it's going to be fantastic th
 I think you're making a really really good point.
 
 [06:17:25] Caller 58 (Ron):  
-Yeah, in fact, another prediction I predicted after this cold snaps over, I'm going to go to Hawaii for a week. In
+Yeah, in fact, another prediction I predicted after this cold snaps over, I'm going to go to Hawaii for a week.
 
 [06:17:33] Art Bell:  
-Other words, even for a hardened Alaskan, 62 below is pushing it a little bit, huh?
+In other words, even for a hardened Alaskan, 62 below is pushing it a little bit, huh?
 
 [06:17:39] Caller 58 (Ron):  
 Yeah, well I've been out here for six winters now, so it's as cold as I care to see it. You know.
@@ -5842,10 +5818,10 @@ Yeah, well I've been out here for six winters now, so it's as cold as I care to 
 I hear you. Well, listen, now you qualify, I think, as my most remote caller of the night.
 
 [06:17:52] Caller 58 (Ron):  
-Well, thank you, Art, and it's great it's great talking to you, and keep it
+Well, thank you, Art, and it's great it's great talking to you, and keep it up.
 
 [06:17:57] Art Bell:  
-Up. Well, listen, tell everybody from the middle of nowhere. Good night, because
+Well, listen, tell everybody from the middle of nowhere. Good night, because
 
 [06:18:01] Caller 58 (Ron):  
 The show. Well, you know we we were going to have a big New Year's party tonight, but everybody had to cancel because it was too cold for the snow machines and the dog sleds tonight. So, that's true. We were going to have a log cabin party about fifteen miles from here, and my friends Bill and Cheryl canceled out. Well, tell them good night. Okay, Art. Good night. Good night.
