@@ -2131,7 +2131,7 @@ Yes. So reassuring.
 [02:49:46] Art Bell:  
 First-time caller line. You're on the air with Father Malachi Martin. Hi.
 
-[02:49:49] Malachi Martin:  
+[02:49:49] Caller 8 (Jason):  
 Yes. Hello, Art.
 
 [02:49:50] Art Bell:  
@@ -2144,25 +2144,13 @@ My name is Jason. I'm calling from KEX Country, Portland, Oregon.
 Yes, sir.
 
 [02:49:55] Caller 8 (Jason):  
-And I
-
-[02:49:55] Malachi Martin:  
-Have a question
-
-[02:49:56] Caller 8 (Jason):  
-For Father Martin.
+And I have a question for Father Martin.
 
 [02:49:57] Malachi Martin:  
-Yes, Jason. First
+Yes, Jason.
 
 [02:49:58] Caller 8 (Jason):  
-Of
-
-[02:49:58] Malachi Martin:  
-All, let me tell you, I'm a,
-
-[02:50:00] Caller 8 (Jason):  
-I am a Catholic.
+First of all, let me tell you, I'm a, I am a Catholic.
 
 [02:50:01] Malachi Martin:  
 Mm-hmm.
@@ -2183,13 +2171,7 @@ Ah.
 Yeah. the question is, is I find today a lot of people really don't think that there is truly a tangible evil out there, and do you think that it's just become people become too desensitized?
 
 [02:50:24] Malachi Martin:  
-Oh yes. Besides,
-
-[02:50:25] Caller 8 (Jason):  
-This is
-
-[02:50:26] Malachi Martin:  
-A very good PR job about Lucifer. I mean, the best spy is somebody you don't know is a spy. The best enemy in this society is the one you don't know is the enemy.
+Oh yes. Besides, this is a very good PR job about Lucifer. I mean, the best spy is somebody you don't know is a spy. The best enemy in this society is the one you don't know is the enemy.
 
 [02:50:37] Unknown Speaker 19:  
 Right.
