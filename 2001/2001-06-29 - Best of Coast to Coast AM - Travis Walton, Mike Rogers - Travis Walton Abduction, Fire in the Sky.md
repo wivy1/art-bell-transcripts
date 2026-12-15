@@ -1690,7 +1690,7 @@ All right. Thank you both for being on the air with us.
 Thank you, Art.
 
 [01:42:27] Art Bell:  
-Take care. Good night, Travis Walton, and Mike Rogers. And I hope that you all enjoyed this. I ended up not taking any calls because I wanted to get the story out. I thought it was an important story. These two strike me as very, very honest individuals, and I was very impressed by the story. So I'd like to take a second out to tell you that if you would like a copy of this program, and I can imagine that you would, it's probably one of the best renditions of the Travis Walton abduction. You can get it by calling 24 hours a day, beginning right now, one eight hundred nine one seven four two seven eight. Once again, one eight hundred nine one seven four two seven eight.
+Take care. Good night, Travis Walton, and Mike Rogers. And I hope that you all enjoyed this. I ended up not taking any calls because I wanted to get the story out. I thought it was an important story. These two strike me as very, very honest individuals, and I was very impressed by the story. So I'd like to take a second out to tell you that if you would like a copy of this program, and I can imagine that you would, it's probably one of the best renditions of the Travis Walton abduction. You can get it by calling 24 hours a day, beginning right now, 1-800-917-4278. Once again, 1-800-917-4278.
 
 [01:43:36] Unknown Speaker 1:  
 Get tuned for more with Art Bell and his guests Travis Walton and Mike Rogers. That's coming up after these messages.
@@ -3121,4 +3121,4 @@ Thank you.
 Take care. That's Travis Walton, and of course Mike Rogers. And there it is, folks. Fire in the Sky. The part that you had not heard, but now have.
 
 [03:26:15] Unknown Speaker 1:  
-If you've missed any part of tonight's program, five hours with Art Bell and his guests Travis Walton and Mike Rogers on the Arizona abduction case, this tape is now available for purchase on cassette. To order your copy, dial toll free one eight hundred nine one seven four two seven eight and ask for tape number zero one zero six two nine C. The cost is thirty three fifty for all five hours without the commercials. That tape number once again zero one zero six two nine C. To order, call toll free one eight hundred nine one seven four two seven eight.
+If you've missed any part of tonight's program, five hours with Art Bell and his guests Travis Walton and Mike Rogers on the Arizona abduction case, this tape is now available for purchase on cassette. To order your copy, dial toll free 1-800-917-4278 and ask for tape number zero one zero six two nine C. The cost is $33.50 for all five hours without the commercials. That tape number once again zero one zero six two nine C. To order, call toll free 1-800-917-4278.
