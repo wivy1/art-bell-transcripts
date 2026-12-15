@@ -1959,12 +1959,12 @@ That's what I thought too. I appreciate your call, sir.
 Thank you, Art.
 
 [02:40:58] Art Bell:  
-Take care. And by the way, if you want to hear the WABC interview, Keith Rowland, my webmaster, alertly because there are no archives, captured it and put it up on my website so you can hear it. And about halfway through, you will hear Curtis Sliwa, whose picture, by the way, I will have up tomorrow night. Also, Curtis didn't know it, but I defiled his little beret
+Take care. And by the way, if you want to hear the WABC interview, Keith Rowland, my webmaster, alertly because there are no archives, captured it and put it up on my website so you can hear it. And about halfway through, you will hear Curtis Sliwa, whose picture, by the way, I will have up tomorrow night. Also, Curtis didn't know it, but I defiled his little beret before he got there.
 
 [02:41:27] Art Bell:  
-Before he got there. It was hanging out there in the hall. Tomorrow
+It was hanging out there in the hall.
 
 [02:41:33] Art Bell:  
-We'll have photographs. Anyway, tonight you all have a good one. Tomorrow night we're going to have a CIA operative on the air. That's right, the CIA. So prepare thyself from the high desert.
+Tomorrow we'll have photographs. Anyway, tonight you all have a good one. Tomorrow night we're going to have a CIA operative on the air. That's right, the CIA. So prepare thyself from the high desert.
 
 I'm Art Bell. Good night.
