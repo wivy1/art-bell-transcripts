@@ -1403,7 +1403,7 @@ You know, oh, do you?
 Yeah.
 
 [01:34:38] Art Bell:  
-Sorry about that. And then you go in, you open your mouth, and they go, " Oh my God!"
+Sorry about that. And then you go in, you open your mouth, and they go, "Oh my God!"
 
 [01:34:42] Bryan Jameison:  
 Why did you come in here?
