@@ -915,9 +915,12 @@ Okay.
 All right. Any questions? Any questions from Mr. Bielek?
 
 [01:37:36] Caller 4:  
-Oh, questions. Gosh, I don't know how I'm going to be able to prove to anybody it's all the truth, but I don't really have a question. Good luck.
+Oh, questions. Gosh, I don't know how I'm going to be able to prove to anybody it's all the truth, but I don't really have a question.
 
-[01:37:45] Al Bielek:  
+[01:37:44] Art Bell:  
+Good luck.
+
+[01:37:45] Caller 4:  
 Thank you.
 
 [01:37:46] Art Bell:  
@@ -1374,8 +1377,12 @@ No, the magnetic field is propagated at a rate of 0.6 that of the electric field
 And a radio wave is propagated according to theory at the speed of light. Of course, you get into an argument there as what is the speed of light? It is not a constant. It is on the Earth and the manner in which we methods by which we have measured it. But Einstein himself denied it. Rosalind Thompson said he was misquoted. That he never said it was a constant other than on Earth on the magneto electromagnetic field as we know it here on Earth and on the conditions in which we have measured it.
 
 [02:12:38] Art Bell:  
-Well, we certainly know that magnetism affects light, as evidenced by what a black hole does. Would that's true?
+Well, we certainly know that magnetism affects light, as evidenced by what a black hole does with light.
 
+[02:12:44] Al Bielek:  
+That's true.
+
+[02:12:45] Art Bell:  
 All right, let's keep moving here. Line two, you're on the air with Al Bielek.
 
 [02:12:50] Caller 15:  
