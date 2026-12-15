@@ -617,7 +617,7 @@ No, I went there.
 That's good. That was just a stroke of luck, actually, dumb luck. Time travel, professor, is I guess my favorite subject in all the world, actually, and I have been thinking so hard about it for years and years and years. Is time travel going to be eventually possible, in your opinion?
 
 [00:43:59] J. Richard Gott III:  
-Well, time travel to the future is possible. Einstein showed that in 1905, moving clocks tick slowly, and so if you wanted to visit the world in the year 3000. All you'd have to do is get on a spaceship and go at 99.995 percent the speed of light. Go out to a star 500 light-years away. Turn around, come back. When you got back, the Earth would be a thousand years older, but you would have only aged ten years. So this is how you can visit the future.
+Well, time travel to the future is possible. Einstein showed that in 1905, moving clocks tick slowly, and so if you wanted to visit the world in the year 3000. All you'd have to do is get on a spaceship and go at 99.995% the speed of light. Go out to a star 500 light-years away. Turn around, come back. When you got back, the Earth would be a thousand years older, but you would have only aged ten years. So this is how you can visit the future.
 
 [00:44:41] Art Bell:  
 Well, that would be one way. That would be one way, but of course we can't go that fast just yet, can we?
@@ -662,7 +662,7 @@ It would be a constantly increasing acceleration, right?
 Well, you could have a one g acceleration, just like we experience on the Earth. So, if you did that and had that gentle acceleration, which you could obviously stand, then the trip to a thousand years to the future would take you about 24 years on your in your spaceship.
 
 [00:47:06] Art Bell:  
-You're kidding. For how long? Just for fun, how long would you have to accelerate at one g to achieve 99 percent of the speed of light. Say,
+You're kidding. For how long? Just for fun, how long would you have to accelerate at one g to achieve 99% of the speed of light. Say,
 
 [00:47:18] J. Richard Gott III:  
 Well, this would take in this picture would take you to get up to this speed would take you about six years.
@@ -827,7 +827,7 @@ Sure.
 And he says there are many, no doubt, many Type Zero planets like ours, and we're on the cusp of becoming a Type One. But when you really pin the professor down, the odds of going from zero to Type One without blowing oneself up, igniting the planet with element 92 explosions, is very slim indeed. Very slim indeed. That's why I was asking whether you think the human animal. You said cockroaches will be here, but they'll probably make it through that kind of Armageddon, right?
 
 [01:00:56] J. Richard Gott III:  
-Well, well, yes. I mean, I think that there, there's a very interesting argument here. We're having this conversation in the United States of America, which happens to be the third largest country in the world in terms of population. You've got China with 1.2 billion and India with one billion, and we've got 300 million with the third largest. There's 190 countries in the world, and half of them, as half of them, have populations of less than 5.8 million, but you are not likely to come from one of those tiny little countries because most people don't live in them. They live in the populous countries, right? So only, oh, like 97 percent of the people in the world live in countries that are larger than the median in population.
+Well, well, yes. I mean, I think that there, there's a very interesting argument here. We're having this conversation in the United States of America, which happens to be the third largest country in the world in terms of population. You've got China with 1.2 billion and India with one billion, and we've got 300 million with the third largest. There's 190 countries in the world, and half of them, as half of them, have populations of less than 5.8 million, but you are not likely to come from one of those tiny little countries because most people don't live in them. They live in the populous countries, right? So only, oh, like 97% of the people in the world live in countries that are larger than the median in population.
 
 [01:01:52] Art Bell:  
 Okay.
@@ -1043,7 +1043,7 @@ Now, when you got to Alpha Centauri, let's say we were making the trip. Let's sa
 Okay.
 
 [01:15:38] J. Richard Gott III:  
-You would pop out in Alpha Centauri. You, but when you might pop out in Al- You would pop out in Alpha Centauri, let's say, in the year 3000. Well, no time travel there. However, Thorne showed that if you move the wormhole mouth that's near the Earth, let's say you're taking on a little trip, two and a half light years away and back at you know 99 percent the speed of light.
+You would pop out in Alpha Centauri. You, but when you might pop out in Al- You would pop out in Alpha Centauri, let's say, in the year 3000. Well, no time travel there. However, Thorne showed that if you move the wormhole mouth that's near the Earth, let's say you're taking on a little trip, two and a half light years away and back at you know 99% the speed of light.
 
 [01:16:07] Art Bell:  
 Right.
@@ -1847,7 +1847,7 @@ Well, so in other words, professor, a lot of physicists and hard scientists have
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:19:19] Art Bell:  
-It certainly is. Good morning, Professor Gott. J. Richard Gott is my guest. His book is Time Travel in Einstein's Universe. We're in Einstein's universe, and if you'd like to get a hold of that book, and I can imagine you wouldn't do a lot more reading, it's available by going to my website tonight's guest info, and it'll take you right over to `Amazon.com` where you can snatch up a copy for yourself. Professor, be right back. Back now to Professor Gott. Behind me, Professor, I've got a Pentium 4, 1.7-gigahertz computer, and things are changing rapidly. But suppose we were to get to the point, Professor, where we suddenly had a Pentium 7000, you know, a quantum computer. Yeah, we had a quantum computer. What could we do with that?
+It certainly is. Good morning, Professor Gott. J. Richard Gott is my guest. His book is Time Travel in Einstein's Universe. We're in Einstein's universe, and if you'd like to get a hold of that book, and I can imagine you wouldn't do a lot more reading, it's available by going to my website tonight's guest info, and it'll take you right over to `amazon.com` where you can snatch up a copy for yourself. Professor, be right back. Back now to Professor Gott. Behind me, Professor, I've got a Pentium 4, 1.7-gigahertz computer, and things are changing rapidly. But suppose we were to get to the point, Professor, where we suddenly had a Pentium 7000, you know, a quantum computer. Yeah, we had a quantum computer. What could we do with that?
 
 [02:20:14] J. Richard Gott III:  
 Well, one of the people have talked about is having a quantum computer, which takes advantage of the fact that you know particles have a wave like nature, and so when you do some calculate when you do some calculation or you send an electron through a couple of slits and hit a wall, there's just a wave function that tells you the probability of the electron landing at different places, and so the one of the things that people have talked about is arranging a quantum computer so that it would do a calculation you were-you were-you were taking advantages, as it were, in the many worlds theory of quantum mechanics. So the fact that in the many different worlds, the computer would be working on many different aspects of the problem, and then at the end you would all in parallel, and then they would interact with each other, and you'd put together the answer at the end, and it would give you your answer at the end. And again, if you were on the conservative side, you'd say, well, the peculiar laws of quantum mechanics allowed you to do this calculation and get the benefit of many different calculations being done, and you got your answer at the end. So there are people thinking about these things of using this aspect that of quantum mechanics to increase the computational ability of computers.
@@ -2129,7 +2129,7 @@ We're out of time.
 Okay,
 
 [02:38:38] Art Bell:  
-Out of time. All right. So, Time Travel in Einstein's Universe is your book, and it's available generally around everywhere. Right, `Amazon.com`, and so forth.
+Out of time. All right. So, Time Travel in Einstein's Universe is your book, and it's available generally around everywhere. Right, `amazon.com`, and so forth.
 
 [02:38:46] J. Richard Gott III:  
 Yes,
