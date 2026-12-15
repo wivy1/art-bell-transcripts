@@ -80,7 +80,7 @@ No, no, a big sedan like a police car would be about forty-eight hundred.
 Forty-eight hundred versus eighty thousand.
 
 [00:26:20] Caller 1:  
-Oh, hey, let me tell you, they pull in front of you, slam the brakes on, they try and get off the off ramps. They go right in front of you. I've had them play games with me, and I look at them, I go, " What in God's name could you be thinking?" I could
+Oh, hey, let me tell you, they pull in front of you, slam the brakes on, they try and get off the off ramps. They go right in front of you. I've had them play games with me, and I look at them, I go, "What in God's name could you be thinking?" I could
 
 [00:26:31] Art Bell:  
 Darwin Award.
@@ -578,7 +578,7 @@ Yeah. My advice that I've been sharing for years was the same, whether we're hea
 That's true.
 
 [01:08:30] Gordon-Michael Scallion:  
-I think that people right now should be in a very strong cash position, whenever possible. I know there's a huge number of people out there waiting for the market to rebound, and they just said, " Well, it always comes back. It has, you know, for the past umpteen years, it's always come back if you wait."
+I think that people right now should be in a very strong cash position, whenever possible. I know there's a huge number of people out there waiting for the market to rebound, and they just said, "Well, it always comes back. It has, you know, for the past umpteen years, it's always come back if you wait."
 
 [01:08:46] Art Bell:  
 In your view?
@@ -677,7 +677,7 @@ Absolutely.
 And not just you know one or two. We're talking about many. A lot of them, and the reason that this is happening, and this, by the way, this sniper case is just one more piece of that same what I would call I'll call it an evil force. It's a collective. It's a very specific collective force.
 
 [01:21:05] Art Bell:  
-Let's deal with this for a second. I mean, you really hit on something that I've wanted to talk about. I have talked about it to a limited degree. I call them headshakers, where people just walk into an office, kill everybody in the office, or with a gun start shooting teachers or students, or all the things that have been going on, or the latest being the sniper thing. All of this stuff, I've been looking at it for a few years now, seeing it drastically increase, and saying to the audience, you know, I think, you know, this really is something happening now. In other words, I don't remember as a child growing up, you know, in the '50s, I don't remember these headlines, or if they were there, they were so tiny as to be just infinitesimal compared to the number of things going on now, and people say, " Well, you can attribute it to the media. You know, the media just didn't report this kind of thing like that then." I don't think I believe that. In other words, I think we're really seeing something new, and you've got to wonder where it's coming from. And I guess you know.
+Let's deal with this for a second. I mean, you really hit on something that I've wanted to talk about. I have talked about it to a limited degree. I call them headshakers, where people just walk into an office, kill everybody in the office, or with a gun start shooting teachers or students, or all the things that have been going on, or the latest being the sniper thing. All of this stuff, I've been looking at it for a few years now, seeing it drastically increase, and saying to the audience, you know, I think, you know, this really is something happening now. In other words, I don't remember as a child growing up, you know, in the '50s, I don't remember these headlines, or if they were there, they were so tiny as to be just infinitesimal compared to the number of things going on now, and people say, "Well, you can attribute it to the media. You know, the media just didn't report this kind of thing like that then." I don't think I believe that. In other words, I think we're really seeing something new, and you've got to wonder where it's coming from. And I guess you know.
 
 [01:22:06] Gordon-Michael Scallion:  
 Well, the media did report on it, but the cases were far and few between.
@@ -839,7 +839,7 @@ Ah, but it just- it doesn't seem like we have a choice of teams. Hold it right t
 Reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:47:17] Art Bell:  
-This is interesting. Paula in Salt Lake City, Utah, writes, " Hey Art, what you're hearing in Gordon-Michael Scallion's voice is unadulterated fear." We were talking about what team. You know, everybody has to start deciding what team they're on. But it seems to me the decision is pretty much made for us. I mean, it's, after me, it's simple. For example, that which lies directly in front of us right now, the war that we are about to have, what we experienced with 9/11, the people who want us dead. That's all it seems they want. They want us dead. I suppose in an ideal world they would like us converted, but they probably decided we're not converting, so now they want us dead, and so what choice is there? I mean, it seems to me that we have- we are on the path to war. We are going to have a war, and we are going to kill before we're killed, or we're going to kill in retaliation for what happened to us. But there's going to be this war, and I don't see how you can choose any other team, Gordon.
+This is interesting. Paula in Salt Lake City, Utah, writes, "Hey Art, what you're hearing in Gordon-Michael Scallion's voice is unadulterated fear." We were talking about what team. You know, everybody has to start deciding what team they're on. But it seems to me the decision is pretty much made for us. I mean, it's, after me, it's simple. For example, that which lies directly in front of us right now, the war that we are about to have, what we experienced with 9/11, the people who want us dead. That's all it seems they want. They want us dead. I suppose in an ideal world they would like us converted, but they probably decided we're not converting, so now they want us dead, and so what choice is there? I mean, it seems to me that we have- we are on the path to war. We are going to have a war, and we are going to kill before we're killed, or we're going to kill in retaliation for what happened to us. But there's going to be this war, and I don't see how you can choose any other team, Gordon.
 
 [01:48:25] Gordon-Michael Scallion:  
 Well, there, you know, we've had people from this country who chose another team.
