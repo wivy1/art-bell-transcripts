@@ -603,10 +603,10 @@ That we're about. I'll come back to it.
 So that figure was how many hours? Eight and a half.
 
 [01:19:30] Catherine Austin Fitts:  
-Eight
+Eight and a half hours.
 
 [01:19:31] Art Bell:  
-And a half hours. Eight and a half hours a day. All right. All right. Very good. My guest is Catherine Austin Fitts. We're discussing the economic pickle that we're in from the high desert. I'm Art Bell.
+Eight and a half hours a day. All right. All right. Very good. My guest is Catherine Austin Fitts. We're discussing the economic pickle that we're in from the high desert. I'm Art Bell.
 
 Good morning. It's an interesting time we're in. Catherine Austin Fitts is my guest. Catherine was very much an insider. She's founder and president of Solari. She actually served as managing director and member of the board of directors of the Wall Street investment bank Dillon, Read & Company. Also served as assistant secretary of housing, federal housing commissioner at HUD in the first Bush administration. President and founder of Hamilton Securities Group. It goes on and on and on. Very much an insider, and now out. And so she looks at things from many points of view. She's looking at, as I said before the break, the financial, and it doesn't really serve to describe what we're in. The pickle we're in. A pickle doesn't really do it. We'll be right back.
 
