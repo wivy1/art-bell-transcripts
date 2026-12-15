@@ -1562,19 +1562,13 @@ Well, because you know,
 I'm curious.
 
 [02:30:49] Caller 7 (Eric):  
-I'm kind of curious myself. Understand, understand, understand. I'm, you know, this is the way they view you, and that is your sideshow. Ah, you know, that's you're not regarded as hard news. You're not a responsible journalist.
+I'm kind of curious myself. Understand, understand, understand. I'm, you know, this is the way they view you, and that is, you're a sideshow. Ah, you know, that's you're not regarded as hard news. You're not a responsible journalist.
 
 [02:31:04] Art Bell:  
-No,
-
-[02:31:04] Caller 7 (Eric):  
-Again, rather,
-
-[02:31:06] Art Bell:  
-Don't give me that label.
+No, don't give me that label.
 
 [02:31:08] Caller 7 (Eric):  
-And that's
+And such.
 
 [02:31:09] Art Bell:  
 No, you're right, and you're absolutely right. I really don't intend to be. I intend to be a forum for the strange. And if you want to say, if you want to put it that way, that's fine. Sideshow.
