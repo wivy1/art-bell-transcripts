@@ -14,7 +14,7 @@ Thank you, Art. Greetings from Seattle once again. Boy, am I looking forward to 
 I I know I've thought that about my program Peter for a long time now. They're going to get me. It's just a matter of time. But that's all right. Until then, I'll have fun.
 
 [00:05:27] Peter Davenport:  
-I I have similar concerns every once in a while, but it it occurs to me that we we may have a few listeners who to get through these UFO programs may need a a sedative or two, whether prescribed by their physician or their favorite bartender. I don't know, but tonight's program, if if they're going to sit through this one, they might want to make sure they have a refill on that prescription and a designated driver, because I think we've got we put together a pretty good program. And
+I I have similar concerns every once in a while, but it occurs to me that we we may have a few listeners who to get through these UFO programs may need a a sedative or two, whether prescribed by their physician or their favorite bartender. I don't know, but tonight's program, if if they're going to sit through this one, they might want to make sure they have a refill on that prescription and a designated driver, because I think we've got we put together a pretty good program. And
 
 [00:05:56] Art Bell:  
 Yeah, we're going to be talking ultimately to two major airline pilots, well, pilot and I think co-pilot, who saw the same thing. I mean, this is really serious. Close encounters of the third kind. You want to report one of those things? No, not me. Or whatever it was they said. Well, tonight we're actually having the pilots, the FAA controller, who are going to report one of these things. I don't think it's ever been done before. So, at any rate, Peter, before we get to all of that, you have some even closer in breaking news, right?
@@ -38,7 +38,7 @@ We do,
 Yes. We'll play a couple very interesting cuts that came in this morning. But what I would like to do is go to an audio cut just to set the theme for what happened back on the 26th of October. I would like to set the theme with a cut. This is actual FAA footage, and I'd like to preface by saying we would not have this tape if it were not for the gentleman whose voice we're about to hear in a few minutes on his day off, driving an hour into his workplace, straightening things out that I'd succeeded in getting bollixed up and getting this tape to us today, really can't say enough fine things about the support and the help and the assistance that we've gotten from the FAA.
 
 [00:09:12] Art Bell:  
-Okay, this is the the gentleman that we are going to call Joe, who works for is an FAA air traffic controller, correct?
+Okay, this is the gentleman that we are going to call Joe, who works for is an FAA air traffic controller, correct?
 
 [00:09:19] Peter Davenport:  
 He prefers the covert name Joe tonight. Air traffic controller, let me play the radio reports that came in from two airliners on the morning of the 26th of October. Not a particularly good cut. It's typical radio communication with airliners, but I think it's. I think
@@ -125,7 +125,7 @@ That's great. Now and
 The ball got rolling from there.
 
 [00:15:47] Art Bell:  
-You work for the the federal government, in essence, right?
+You work for the federal government, in essence, right?
 
 [00:15:50] Joe:  
 Yes.
@@ -200,7 +200,7 @@ Thank you.
 And remember to yell at us, Joe.
 
 [00:21:42] Art Bell:  
-All right. That's very important. And and and Peter, are you there?
+All right. That's very important. And Peter, are you there?
 
 [00:21:46] Peter Davenport:  
 Still here, Art?
@@ -209,10 +209,10 @@ Still here, Art?
 Okay, good. Now, I guess I have a few more questions. Joe, what motivated you to report this one? I mean, this one could have slipped through the cracks just as easily as any other, and sort of gone nowhere. Certainly not to a UFO reporting center. So that must mean that that you you want this information out.
 
 [00:22:17] Joe:  
-Well, first of all, the the pilots indicated they were going to report it. They were pretty. I've never adamant. Adamant, yes. I've never heard them that adamant about wanting. Well, I've heard them that before when there's an incident of some kind, and that's about how they sounded. They wanted to turn it in, and I all I initially called for was, I believe you played that tape a couple of weeks ago. I heard was just to set the scene a little bit for Peter when he got the call from the pilot, so he'd have a little better idea of the scenario that he was going to hear.
+Well, first of all, the pilots indicated they were going to report it. They were pretty. I've never adamant. Adamant, yes. I've never heard them that adamant about wanting. Well, I've heard them that before when there's an incident of some kind, and that's about how they sounded. They wanted to turn it in, and I all I initially called for was, I believe you played that tape a couple of weeks ago. I heard was just to set the scene a little bit for Peter when he got the call from the pilot, so he'd have a little better idea of the scenario that he was going to hear.
 
 [00:23:01] Peter Davenport:  
-Peter, you want that's right. Actually, as I think back to it, the first call we took on this was from the pilot, actually the co-pilot from Southern Airlines. We're calling them tonight. After he landed, he gave us a call from the Florida area, and he was the first one to check in. And he he left no doubt in my mind, but what he wanted to report that incident. It was very unusual, and it leads me to a question, Joe. You know, there there are a lot of hard a lot of hardware that flies in our skies, covert, military, and so on. Can you share with our listeners? Is there any possibility that a military aircraft or some kind of intelligence platform would have been flying in that airspace on that morning, without strobes, without radio, without a transponder, and would not show up on radar? What's your read on that one, please?
+Peter, you want that's right. Actually, as I think back to it, the first call we took on this was from the pilot, actually the co-pilot from Southern Airlines. We're calling them tonight. After he landed, he gave us a call from the Florida area, and he was the first one to check in. And he left no doubt in my mind, but what he wanted to report that incident. It was very unusual, and it leads me to a question, Joe. You know, there there are a lot of hard a lot of hardware that flies in our skies, covert, military, and so on. Can you share with our listeners? Is there any possibility that a military aircraft or some kind of intelligence platform would have been flying in that airspace on that morning, without strobes, without radio, without a transponder, and would not show up on radar? What's your read on that one, please?
 
 [00:23:59] Joe:  
 Well, there's. you never say never. They're not supposed to be up there. We all have secret clearances, and you know we're supposed to be able to keep that kind of stuff secret. They're supposed to. I mean, if they're up there, we're supposed to know about it, especially at those altitudes where the airliners are at.
@@ -323,7 +323,7 @@ The only report I have to go by is what you played two weeks ago from the pilot 
 Yeah, the there's some disagreement among the the actual eyewitnesses, but certainly one you're correct, Joe. Certainly one of the crew members, his impression was was that this object was moving very fast, going from their 10 o'clock to their 11:30 position in a relatively short period of time. But we'll hear more on that subject from the pilots themselves when they come on after the top of the hour. I'm looking forward to that.
 
 [00:29:11] Art Bell:  
-Joe, I really want to thank you for all you've gone through, both in reporting this and I guess getting the the tape to Peter in time and so forth. So
+Joe, I really want to thank you for all you've gone through, both in reporting this and I guess getting the tape to Peter in time and so forth. So
 
 [00:29:21] Joe:  
 In my pleasure.
@@ -419,7 +419,7 @@ You know wouldn't know what it was, and he you know gets talking about it. He sa
 That's what happened,
 
 [00:35:38] Art Bell:  
-Man. I'm telling you, Peter. I'm really starting to get the feeling that all of this is breaking wide open, and people aren't going to keep their mouths shut anymore. And and and this is going to push it. It's going to push it to the edge, Peter.
+Man. I'm telling you, Peter. I'm really starting to get the feeling that all of this is breaking wide open, and people aren't going to keep their mouths shut anymore. And this is going to push it. It's going to push it to the edge, Peter.
 
 [00:35:54] Peter Davenport:  
 Now, yeah, those objects on the 26th of October, and then again this morning, Veterans Day, the 11th of November. As far as I know, I'm not a specialist in this field. The pilots whom we're going to bring on here in a few minutes, after the top of the hour, are. I think I will ask them whether they have any possible explanation for why something like this would be at 37,000 feet or so in American airspace, unbeknownst to the people on the ground who control those aircraft.

@@ -149,7 +149,7 @@ Right. Well, first of all, Al Gore will probably be assassinated if he is electe
 The new world order
 
 [00:13:38] Caller 1 (Steve):  
-By the North American Union, which will be administered from Britain, of course, and everything will be just fine until the the revolution begins.
+By the North American Union, which will be administered from Britain, of course, and everything will be just fine until the revolution begins.
 
 [00:13:48] Art Bell:  
 I'm not going for the Queen thing.
@@ -167,13 +167,13 @@ Has
 Nothing. And most Americans aren't. They would really object to being ruled by Great Britain again. I mean, we had a big war about that already. Oh, I know.
 
 [00:13:57] Caller 1 (Steve):  
-But this is different. This is like the secret empire, and it has been in in existence only since 1871. The Franco-Prussian War was one example of a ruse to fool everyone. The United States Civil War, for example, was actually triggered by Great Britain in order to weaken the internal structure of the U.S. enough to where they could filter their way in through the secret societies and take over the new United States that took place after the Civil War.
+But this is different. This is like the secret empire, and it has been in existence only since 1871. The Franco-Prussian War was one example of a ruse to fool everyone. The United States Civil War, for example, was actually triggered by Great Britain in order to weaken the internal structure of the U.S. enough to where they could filter their way in through the secret societies and take over the new United States that took place after the Civil War.
 
 [00:14:28] Art Bell:  
 So really, then you're saying since way back then, 1870, they've actually been running things anyway behind the scenes, even though we had this war and everything, and we thought we were independent.
 
 [00:14:39] Caller 1 (Steve):  
-But the point is, the point is, is that even Winston Churchill got in on it. But he he took over behind the scenes and declared himself the modern Augustus Caesar. But then Elizabeth was appointed by the Pliadians and recognized as the rightful leader.
+But the point is, the point is, is that even Winston Churchill got in on it. But he took over behind the scenes and declared himself the modern Augustus Caesar. But then Elizabeth was appointed by the Pliadians and recognized as the rightful leader.
 
 [00:14:56] Art Bell:  
 All right, but Stephen, we digress
@@ -239,7 +239,7 @@ Hi. Can I say hi to someone on the internet?
 No, you're not supposed to. But if you do, it leaks out, and I can't do anything about it.
 
 [00:17:16] Caller 2 (Quincy):  
-Okay, well, anyway, I was just calling about the the November seventh date. What what happened, or what was supposed
+Okay, well, anyway, I was just calling about the November seventh date. What what happened, or what was supposed
 
 [00:17:25] Art Bell:  
 To happen? We we died, Quincy. What happened is, some giant things impacted Earth, and we all died. Now, some extraterrestrial beings, knowing this was going to occur, have created something called the Matrix. Yes. And so, while we're all dead, we think we're alive, walking around just like we were before November seventh, when in fact we're all dead.
@@ -443,7 +443,7 @@ Well, I think that the if you're reading a story and you were there, as anyone c
 You know, I don't know about that. Most of the media in this country takes what's off the wire, the Associated Press or whatever else, and reads that, and takes that as gospel, and I'm not getting down on the AP, the UPI, Reuters, all of the major news distribution services are pretty much the same. I mean, you're taking their word for it.
 
 [00:30:17] Caller 4:  
-Well, that's right. Not only am I, you know, the the media in general. I mean, the media is huge. It includes everybody from every country, but that is a major source of information for any intelligence analyst. We don't have there's not people that are running around like in the James Bond films that are having human intelligence contacts with everybody in the field. You have to rely on guys like Matt Drudge, other internet sites, you have to rely on these wire stories. And in general, the main picture is true, and it's very easy to independently verify any story. Doesn't matter if it's in the heart of Iran or somewhere here in Washington D.C.
+Well, that's right. Not only am I, you know, the media in general. I mean, the media is huge. It includes everybody from every country, but that is a major source of information for any intelligence analyst. We don't have there's not people that are running around like in the James Bond films that are having human intelligence contacts with everybody in the field. You have to rely on guys like Matt Drudge, other internet sites, you have to rely on these wire stories. And in general, the main picture is true, and it's very easy to independently verify any story. Doesn't matter if it's in the heart of Iran or somewhere here in Washington D.C.
 
 [00:31:01] Art Bell:  
 You do sound like a government agent.
@@ -815,7 +815,7 @@ That wasn't mine.
 I wonder if He would though.
 
 [00:52:09] George Carlin:  
-He probably see only the the finest people.
+He probably see only the finest people.
 
 [00:52:11] Art Bell:  
 You talk a lot about God. Do you really believe in God? No,
