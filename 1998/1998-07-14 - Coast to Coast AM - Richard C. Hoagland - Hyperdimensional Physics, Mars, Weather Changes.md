@@ -1970,10 +1970,10 @@ Yes, sir.
 Richard, I'd like to. Well, before I get into that, Art, I just want to ask you, what do you think the jump in circulation was for this month's issue of Penthouse? Because I know I don't usually buy it, but I thought they treated you well.
 
 [02:08:36] Art Bell:  
-I thought it was a very good article, and I
+I thought it was a very good article, and
 
 [02:08:39] Richard C. Hoagland:  
-Heard I was even mentioned.
+I heard I was even mentioned.
 
 [02:08:40] Art Bell:  
 Yeah, yeah, you were. As a matter of fact, that's right. I don't know. I'm more interested in the demographics. In other words, you wouldn't normally presume that, say, a lot of old ladies would go and buy a Penthouse, right? True. So when they get all the figures together after the month, it'll be interesting to see the demographics of their sales.
