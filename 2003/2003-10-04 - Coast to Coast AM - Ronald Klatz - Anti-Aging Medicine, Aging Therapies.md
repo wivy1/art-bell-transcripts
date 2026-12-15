@@ -41,7 +41,7 @@ You mean she would launch herself with with a trampoline?
 Right, but then she would stay at at the top of her jump. She wouldn't fall down, and then the person who was there said, " Never do that again. You're not allowed back in the gym or something like that."
 
 [00:28:21] Art Bell:  
-You know, I I I kind of don't remember that. However, I like the concept.
+You know, I kind of don't remember that. However, I like the concept.
 
 [00:28:25] Caller 1 (Patrick):  
 Yeah.
@@ -158,7 +158,7 @@ Well, yeah, I know, but how do you know this isn't the? I I know I looked there,
 Yeah. Well, see, I step on the places on the floor, or I manage to look there, and you know the people who put it there. It's not me. They swear they did it, and it's like I don't know if you've seen the movie Dark City, but well, okay, I'm not spoiling the movie for you because I tell you three sentences in. It's called tuning. You kind of manipulate matter the way you would like it to be, and I have even had items that have changed, and nobody notices it but me. And I've seen. I haven't seen the Philadelphia experiment, but I'm familiar with it, and I I believe time travel is possible, but I don't know if my mind is going beyond linear time, and I'm putting them where they are, or I'm controlling people's minds from the future or from the past. But they're rather large items, like you know chairs, you know pieces of furniture that maybe stowed away, that sort of thing.
 
 [00:34:56] Art Bell:  
-Well, it sounds like you're chewing over your own problem pretty well. I I'm not sure exactly what to tell you. That's quite a talent, though.
+Well, it sounds like you're chewing over your own problem pretty well. I'm not sure exactly what to tell you. That's quite a talent, though.
 
 [00:35:04] Caller 3:  
 Yeah, I I don't know if I might involuntarily use it in a negative fashion is my big fear.
@@ -209,7 +209,7 @@ I'm in Sacramento, but.
 But what?
 
 [00:38:46] Caller 5:  
-I don't know. I I've heard you talking to somebody else just now.
+I don't know. I've heard you talking to somebody else just now.
 
 [00:38:51] Art Bell:  
 Oh well, that's because we have a delay system here, and your responsibility as a caller, because I come to you without screening your call, is to turn your radio down right away and trust in the fact when I say you're on the air that you are.
@@ -630,7 +630,7 @@ Electricity so fine. Look and dry your eyes.
 Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:05:46] Art Bell:  
-In the nighttime, we're talking about what we all do: getting old. It was pretty well described by Dr. Klatz, but there are things on the horizon that really will shock you, and that's what we're going to be talking about tonight: anti-aging medicine is the real thing, and what they're close to is really fascinating, and the implications of it, of course, are amazing. So stay right there, and we'll do more of it. Well, let me try once more because I I'm always going to be pushing you to places you don't want to go, doctor. But I mean, if there really was this magic elixir ready for the first human test, and there's nobody else around, would you, assuming that you had some confidence in it, risk it? And you know, if say it add another fifty or a hundred years, would you?
+In the nighttime, we're talking about what we all do: getting old. It was pretty well described by Dr. Klatz, but there are things on the horizon that really will shock you, and that's what we're going to be talking about tonight: anti-aging medicine is the real thing, and what they're close to is really fascinating, and the implications of it, of course, are amazing. So stay right there, and we'll do more of it. Well, let me try once more because I'm always going to be pushing you to places you don't want to go, doctor. But I mean, if there really was this magic elixir ready for the first human test, and there's nobody else around, would you, assuming that you had some confidence in it, risk it? And you know, if say it add another fifty or a hundred years, would you?
 
 [01:06:45] Ronald Klatz:  
 Well, okay. If if there was, if it was, if it wasn't a question of safety, uh huh, it was only question of efficacy. There's always a little bit of a question. Okay, but if it was a very minor question of safety, okay, but see, that's that's the that's the good thing about anti-aging medicine is that our docs and our our you know we're we're really very concerned about safety. And if the safety is there, then we don't care about the efficacy. We'll try anything because if it doesn't work, we're nowhere. We haven't lost anything.
@@ -1236,7 +1236,7 @@ Okay. All right. That's a tough one.
 Oh yeah, it is. And and it's an interesting one to ask somebody like yourself.
 
 [01:50:14] Ronald Klatz:  
-Well, let me let me tell you what I really do believe in. I I I believe in a personal relationship with God, and I like to think that I'm helping to discover God's creation and helping to bring that into reality. And I I believe that God wants us to live a long and healthy life as long as we have to to accomplish what we have to here on the earth. And for some people, maybe that's you know seventy years, and for other people, maybe it's 140 years. Now, with regard to the soul, I'm I suppose if I had absolute complete a belief that there was a soul and that there was a hereafter and another life that I was going to,
+Well, let me let me tell you what I really do believe in. I believe in a personal relationship with God, and I like to think that I'm helping to discover God's creation and helping to bring that into reality. And I I believe that God wants us to live a long and healthy life as long as we have to to accomplish what we have to here on the earth. And for some people, maybe that's you know seventy years, and for other people, maybe it's 140 years. Now, with regard to the soul, I'm I suppose if I had absolute complete a belief that there was a soul and that there was a hereafter and another life that I was going to,
 
 [01:50:51] Art Bell:  
 Yes,
