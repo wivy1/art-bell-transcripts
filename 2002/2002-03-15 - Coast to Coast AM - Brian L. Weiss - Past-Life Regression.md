@@ -478,7 +478,7 @@ Well, one can never be 100% sure. But in that case, and again, it helps to. I've
 Oh yes.
 
 [00:58:43] Brian L. Weiss:  
-And we were talking about what you and I are talking about now, and he was saying it can be and blah, blah. He was a member of the skeptic society, and
+And we were talking about what you and I are talking about now, and he was saying it can't be and blah, blah. He was a member of the skeptic society, and
 
 [00:58:53] Art Bell:  
 Although toward the end of his life he began to sort of change.
@@ -662,7 +662,7 @@ And there is no transmission of genetic material only from the parents, but the 
 As a matter of interest, Doctor, how many people in the world embrace the concept of reincarnation versus the percentage that do not? Do you have any idea?
 
 [01:10:07] Brian L. Weiss:  
-Some idea. I know that, of course, you know that in Eastern traditions, this has never gone underground. In the Jewish religion, belief in reincarnation was mainstream until the 19th century A.D. And in Christianity was for several centuries too. Right now, most of the world believes in reincarnation. In the United States, in a Gallup survey indicated 28% of Americans believed in reincarnation. I think it's much higher now.
+Some idea. I know that, of course, you know that in Eastern traditions, this has never gone underground. In the Jewish religion, belief in reincarnation was mainstream until the 19th century A.D. And in Christianity was for several centuries too. Right now, most of the world believes in reincarnation. In the United States, in 1994, a Gallup survey indicated 28% of Americans believed in reincarnation. I think it's much higher now.
 
 [01:10:36] Art Bell:  
 28% then, but you say in the world as a whole, more people believe in it. In other words, we're in the minority.
