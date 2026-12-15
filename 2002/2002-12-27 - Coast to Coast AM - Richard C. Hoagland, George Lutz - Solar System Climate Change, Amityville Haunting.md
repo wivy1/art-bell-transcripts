@@ -284,7 +284,7 @@ That instead of global warming on Earth being due to civilization and technology
 Are you talking about? You're not talking about what people popularly call Planet X, are you?
 
 [00:18:17] Richard C. Hoagland:  
-No. Well, maybe. Maybe. It might be a mistake, a case of mistaken identity, because in our model there has to be at least one, probably two more big guys out beyond Pluto, orbiting the sun to account for a lot of other factors that we've published on our website, `EnterpriseMission.com`.
+No. Well, maybe. Maybe. It might be a mistake, a case of mistaken identity, because in our model there has to be at least one, probably two more big guys out beyond Pluto, orbiting the sun to account for a lot of other factors that we've published on our website, `enterprisemission.com`.
 
 [00:18:37] Art Bell:  
 Well, there does seem to be mainstream evidence that there is something out there. They think a large planet or a burned-out sun or something.
@@ -2393,7 +2393,7 @@ Yeah, I guess you could say that.
 Even through your cold and all that, you've still got a good sense of humor, George. Listen, we're out of time. I really don't know how to thank you for coming and giving me this interview toward the end of my time on the air permanently anyway. And so George, thank you.
 
 [02:46:38] George Lutz:  
-Art, thank you for having me on. And anyone that's interested in any more that they would like to find out about this, the Lou Gentile Show, `LouGentile.com` has an archive up for a whole Amityville week that we did earlier this year. So that might help also.
+Art, thank you for having me on. And anyone that's interested in any more that they would like to find out about this, the Lou Gentile Show, `lougentile.com` has an archive up for a whole Amityville week that we did earlier this year. So that might help also.
 
 [02:46:53] Art Bell:  
 All right, my friend.
