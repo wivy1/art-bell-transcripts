@@ -4188,10 +4188,10 @@ I think it was February 21st of 1997. I got a call from my board op during the b
 I do believe, and that happened that occurred as you recall about a month after my appearance.
 
 [03:03:30] Art Bell:  
-I recall, yeah, I
+I recall, yeah, I recall our show.
 
 [03:03:31] Mel Waters:  
-Recall our show, and I don't want to I don't want to hurt anybody's feelings.
+And I don't want to I don't want to hurt anybody's feelings.
 
 [03:03:39] Art Bell:  
 Well, there's no way for people to get hold of you, is there? I mean, nothing that you can give out.
