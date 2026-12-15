@@ -918,7 +918,7 @@ Oh,
 [01:33:53] Albert Taylor:  
 Of course.
 
-You can call one eight hundred two two zero two two eight nine, and they'd be glad to get you a copy. And it's selling like crazy. We're having a tough time keeping it in the stores.
+You can call 1-800-220-2289, and they'd be glad to get you a copy. And it's selling like crazy. We're having a tough time keeping it in the stores.
 
 [01:34:04] Art Bell:  
 I I sympathize with that. It's an amazing thing, Albert. As I said, I published my book last week. It began advertising, and half of the entire first print run is gone in one week.
@@ -939,7 +939,7 @@ Congratulations.
 It's going like crazy.
 
 [01:34:20] Art Bell:  
-One eight hundred for Albert's book, Soul Traveler. One eight hundred two two zero two two eight nine. Nine. Correct. Are you ready? Are you ready for some people?
+One eight hundred for Albert's book, Soul Traveler. 1-800-220-2289. Nine. Correct. Are you ready? Are you ready for some people?
 
 [01:34:31] Albert Taylor:  
 Yeah, I just wanted to mention one thing. Last time I was on the show, you wanted I mentioned about my show Beyond Belief, the television show.
@@ -2070,7 +2070,7 @@ All right. Hi, Art Albert. There are many different types of out of body experie
 Well, astral projection is just that-projection to the astral plane. Like I said, I've left the astral body and achieved the higher level of consciousness, so I don't consider that astral projection. A lot of people think astral projection is just being out of the body. No, out of the body is is astral projection and more. So yes, you can. I have projected to the astral plane, which is the lowest level right above the physical plane. But to achieve the higher ones, you have to leave the astral form behind.
 
 [02:40:39] Art Bell:  
-All right. If you would like a copy of Soul Traveler, you can get it in any bookstore, just about. Or have me order it, or you can call one eight hundred two two zero two two eight nine. That's one eight hundred two two zero two two eight nine, right?
+All right. If you would like a copy of Soul Traveler, you can get it in any bookstore, just about. Or have me order it, or you can call 1-800-220-2289. That's 1-800-220-2289, right?
 
 [02:40:55] Albert Taylor:  
 Right. All right. I wonder if I could give the P.O. box number in case someone would like an autograph copy. Oh. I'd be inundated. Or they can write me at P.O. Box thirty one, Covina, California nine one seven two three. And he mentioned art, and I'd be glad to sign a book for you.
@@ -2226,7 +2226,7 @@ All right, first of all, thanks a lot. You're a great program guy.
 Well, thank you.
 
 [02:45:29] Caller 19:  
-Albert, I've called the one eight hundred two two zero two two eight nine, and I get a recording that says I can't dial this number from this location.
+Albert, I've called the 1-800-220-2289, and I get a recording that says I can't dial this number from this location.
 
 [02:45:38] Albert Taylor:  
 Where are you located?
@@ -2252,7 +2252,7 @@ That would probably be the only place I would guess where he probably could not 
 All right. Get in anywhere else.
 
 [02:46:08] Art Bell:  
-All right. That number again is one eight hundred two two zero two two eight nine. Right. Well, listen, my friend. As always, it has been a great, great pleasure having you on. And with the popularity of what you talk about, we'll have you back.
+All right. That number again is 1-800-220-2289. Right. Well, listen, my friend. As always, it has been a great, great pleasure having you on. And with the popularity of what you talk about, we'll have you back.
 
 [02:46:22] Albert Taylor:  
 Great, Art. And and tell Ramona give her give her my love and hug her for me. And I really enjoyed the opportunity that you've let me provide for people. Thank you, thank you very much.

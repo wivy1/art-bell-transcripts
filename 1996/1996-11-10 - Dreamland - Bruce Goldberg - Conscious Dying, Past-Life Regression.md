@@ -953,7 +953,7 @@ All right.
 That's right, and the search for Grace available how?
 
 [00:57:53] Bruce Goldberg:  
-Well, the Past Lives, Future Lives is a Ballantine book, which they can get in any bookstore, or they can call my one eight hundred Karma for You number, or one eight hundred five two seven six two four eight. The search for Grace right now is only available through my office. Next year, Llewellyn, the new publisher of Soul Healing, will.
+Well, the Past Lives, Future Lives is a Ballantine book, which they can get in any bookstore, or they can call my one eight hundred Karma for You number, or 1-800-527-6248. The search for Grace right now is only available through my office. Next year, Llewellyn, the new publisher of Soul Healing, will.
 
 [00:58:10] Art Bell:  
 Okay, but it's one eight hundred Karma for You for what's out there right now.
@@ -1529,4 +1529,4 @@ All right, one eight hundred Karma for you, doctor. Thank you.
 Thank you, Art.
 
 [01:23:48] Art Bell:  
-Take care. Now look, we've got a lot of good stuff, folks, on the web. You don't want to miss it. It's up there now. A new ghost photograph, a photograph of the demon seeds, a photograph, a new incredible UFO photograph, and all three of my cats and all of these photographs also available by the way at the same place you can buy tapes of my programs. That's one eight hundred nine one seven four two seven eight. You can get the newsletter one eight hundred nine one seven four two seven eight. Good night from the high desert.
+Take care. Now look, we've got a lot of good stuff, folks, on the web. You don't want to miss it. It's up there now. A new ghost photograph, a photograph of the demon seeds, a photograph, a new incredible UFO photograph, and all three of my cats and all of these photographs also available by the way at the same place you can buy tapes of my programs. That's 1-800-917-4278. You can get the newsletter 1-800-917-4278. Good night from the high desert.

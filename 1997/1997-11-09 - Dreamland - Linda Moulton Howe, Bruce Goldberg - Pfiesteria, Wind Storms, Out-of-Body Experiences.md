@@ -1046,7 +1046,7 @@ It's 1-800-527-6248. That spells out.
 Give it again.
 
 [01:52:58] Bruce Goldberg:  
-One eight hundred five two seven six two four eight.
+1-800-527-6248.
 
 [01:53:04] Art Bell:  
 And that is that's good. What, twenty-four hours?

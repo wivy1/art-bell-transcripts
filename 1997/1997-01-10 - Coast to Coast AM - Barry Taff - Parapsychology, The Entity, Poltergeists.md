@@ -1390,7 +1390,7 @@ All right. All right. Let me do that then, and stand by. We'll get right back to
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:04:03] Art Bell:  
-Once again, here I am, the principal investigator on the case that became known as the Entity, and many, many, many other cases. Dr. Barry Taff is my guest. For nine years, he worked in the parapsychology lab at UCLA. We'll get right back to him in your calls. Back now to Dr. Taff, and by the way, if you want to get a copy of this program beginning now, you can call one eight hundred nine one seven four two seven eight. That's one eight hundred nine one seven four two seven eight. And before we begin, Doctor, with the calls, you've got a videotape. I guess it's not out yet.
+Once again, here I am, the principal investigator on the case that became known as the Entity, and many, many, many other cases. Dr. Barry Taff is my guest. For nine years, he worked in the parapsychology lab at UCLA. We'll get right back to him in your calls. Back now to Dr. Taff, and by the way, if you want to get a copy of this program beginning now, you can call 1-800-917-4278. That's 1-800-917-4278. And before we begin, Doctor, with the calls, you've got a videotape. I guess it's not out yet.
 
 [02:04:59] Barry Taff:  
 No, it'll be out probably some time late spring or summer, and it's a ninety-five minute video called "An Unknown Encounter" that documents and chronicles our investigation in the San Pedro case, and it covers pretty covers pretty much the entire case.
@@ -1834,4 +1834,4 @@ Take care. Bye.
 Bye.
 
 [02:23:29] Art Bell:  
-That's Doctor Barry Taff. And again, to get a copy of this program, three and a half hours, I guess it was a. It's a one eight hundred nine one seven four two seven eight beginning now.
+That's Doctor Barry Taff. And again, to get a copy of this program, three and a half hours, I guess it was a. It's a 1-800-917-4278 beginning now.

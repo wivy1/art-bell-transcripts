@@ -603,7 +603,7 @@ To Yes he did
 Yeah
 
 [00:57:19] Art Bell:  
-And no I don't have it handy but but I appreciate the call sir The Brad Steiger show on Dreamland Sunday was excellent If you want a copy of it or for that matter the Mitchell Hoagland debate or anything we do with a guest or any Dreamland program you can get copies by calling one eight hundred nine one seven four two seven eight. That's one, eight hundred nine one seven four two seven eight. With regard to this plan to dig up these people frozen in the tundra with the 1918 epidemic that was called, I think they called it Spanish flu, not flu at the time. At any rate, they say it will quote be done with the greatest respect and dignity, adding that extreme safety precautions will be taken so the microbe will not be unleashed again. I'm still not convinced it is what I would call a good plan. First time caller line, you're on the air. Hello.
+And no I don't have it handy but but I appreciate the call sir The Brad Steiger show on Dreamland Sunday was excellent If you want a copy of it or for that matter the Mitchell Hoagland debate or anything we do with a guest or any Dreamland program you can get copies by calling 1-800-917-4278. That's one, eight hundred nine one seven four two seven eight. With regard to this plan to dig up these people frozen in the tundra with the 1918 epidemic that was called, I think they called it Spanish flu, not flu at the time. At any rate, they say it will quote be done with the greatest respect and dignity, adding that extreme safety precautions will be taken so the microbe will not be unleashed again. I'm still not convinced it is what I would call a good plan. First time caller line, you're on the air. Hello.
 
 [00:58:27] Caller 13:  
 Yes.

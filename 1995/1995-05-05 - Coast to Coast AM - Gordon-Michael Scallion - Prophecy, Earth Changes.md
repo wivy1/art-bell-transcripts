@@ -1449,7 +1449,7 @@ And gave up. I heard that. Yes.
 They and they used everything, technology, the whole nine yards, and they could not do it.
 
 [02:17:05] Art Bell:  
-Gordon, stand by. God, this is fascinating stuff. A lot of new stuff. If you would like to order a copy of this program, please be patient. The lines, of course, are jammed, but they are open twenty four hours a day, throughout the weekend and the week. The number is 1-800-917-4278. One eight hundred nine one seven four two seven eight. We'll be right back.
+Gordon, stand by. God, this is fascinating stuff. A lot of new stuff. If you would like to order a copy of this program, please be patient. The lines, of course, are jammed, but they are open twenty four hours a day, throughout the weekend and the week. The number is 1-800-917-4278. 1-800-917-4278. We'll be right back.
 
 [02:17:45] Art Bell:  
 Question. Gordon. Please ask Gordon: After the geologic fall of the West Coast and then really the rest of the country, what will be the major military world power? Will there be one? And also, and this is very important. Contamination. We've got stockpiles of chemical, biological, and nuclear weapons. Other countries do as well. What will happen to all of this stuff?
