@@ -1711,10 +1711,10 @@ Yes,
 Right. He couldn't do that, but he would love to have done it. And you know, but we did it under the table, and it's just so fascinating, right? I mean, what's more fascinating than that to you? Nothing. Nothing.
 
 [01:53:39] Art Bell:  
-That's it. All
+That's it. All right.
 
 [01:53:40] Edward A. Dames:  
-Right. Yeah, and so it's the same with me. And now I had a tool to do it. You know what I'm going to do with it?
+Yeah, and so it's the same with me. And now I had a tool to do it. You know what I'm going to do with it?
 
 [01:53:44] Art Bell:  
 I want to know, Ed, if the things that I have investigated all these years and press so hard about have substance, and they do. I mean, they're obviously real. And as I said earlier, collectively, you'd have to be an idiot to deny that something is happening, and you're saying that really it's happening so that we might continue to consider what is greater than our everyday world and our material objects and all the rest of it.
