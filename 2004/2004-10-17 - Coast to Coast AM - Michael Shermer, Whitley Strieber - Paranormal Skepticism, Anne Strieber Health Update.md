@@ -2413,7 +2413,19 @@ Yeah.
 So, what do you think's going on there?
 
 [02:48:56] Michael Shermer:  
-You mean with the stare at stuff? Yeah. Intuition in general. Anything like that? Okay. Here's what I think is going on with intuition in general: is that we evolved in a social environment as well as a physical environment, and it's really it was really important for our ancestors to be able to read social situations, be able to judge other people quickly, be able to assess relationships between people. That's equally as powerful a part of our evolutionary history as is other things, the physical environment, for example. So I think we've developed good skills, intuitive skills at that sort of thing, and I think some people are better at it than others. So when we talk about women having more intuitive power than men, something like that, I don't think it's a secret, mysterious, paranormal power. I think it's just being tuned into your social environment, and women tend to be more tuned into the social environment than men are. And so, yeah, I think there's something to intuition there,
+You mean with the stare at stuff?
+
+[02:48:58] Art Bell:  
+Yeah.
+
+[02:48:59] Michael Shermer:  
+Intuition in general?
+
+[02:49:00] Art Bell:  
+Anything like that?
+
+[02:49:00] Michael Shermer:  
+Okay. Here's what I think is going on with intuition in general: is that we evolved in a social environment as well as a physical environment, and it's really it was really important for our ancestors to be able to read social situations, be able to judge other people quickly, be able to assess relationships between people. That's equally as powerful a part of our evolutionary history as is other things, the physical environment, for example. So I think we've developed good skills, intuitive skills at that sort of thing, and I think some people are better at it than others. So when we talk about women having more intuitive power than men, something like that, I don't think it's a secret, mysterious, paranormal power. I think it's just being tuned into your social environment, and women tend to be more tuned into the social environment than men are. And so, yeah, I think there's something to intuition there,
 
 [02:49:50] Art Bell:  
 Doctor. When you die, are you hoping you'll be surprised?
