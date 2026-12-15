@@ -410,7 +410,7 @@ No,
 You didn't.
 
 [00:36:47] Zecharia Sitchin:  
-No, first of all, I I'll tell you that when I saw that when I read it for the first time, when I read the release, you know, release on their website was the first thing I read,
+No, first of all, I'll tell you that when I saw that when I read it for the first time, when I read the release, you know, release on their website was the first thing I read,
 
 [00:37:03] Art Bell:  
 Right?
