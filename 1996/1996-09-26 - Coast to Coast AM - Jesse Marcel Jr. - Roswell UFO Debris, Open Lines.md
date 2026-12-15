@@ -3296,13 +3296,7 @@ Well, she did it at work. She does hair, and
 Well, sometimes at work it might be all right.
 
 [02:51:37] Caller 34:  
-Yeah, I imagine if you're doing someone, excuse
-
-[02:51:40] Art Bell:  
-Me, some
-
-[02:51:41] Caller 34:  
-Old lady's hair, and
+Yeah, I imagine if you're doing someone, excuse me, some old lady's hair, and...
 
 [02:51:42] Art Bell:  
 You said she does hair.
@@ -3311,10 +3305,10 @@ You said she does hair.
 Yeah.
 
 [02:51:45] Art Bell:  
-Oh, now see. She's
+Oh, now see.
 
 [02:51:46] Caller 34:  
-A cosmetologist.
+She's a cosmetologist.
 
 [02:51:47] Art Bell:  
 I understand. Now, now there is one person you don't want to have an OBE is your barber. No. No.
@@ -3332,28 +3326,16 @@ Oh, yes, she did. She did. She did really. She really enjoyed the show.
 Airplane
 
 [02:52:04] Caller 34:  
-Get through.
+I didn't get through.
 
 [02:52:05] Art Bell:  
 Airplane pilots.
 
 [02:52:07] Caller 34:  
-No, that
-
-[02:52:08] Art Bell:  
-Won't
-
-[02:52:08] Unknown Speaker 31:  
-Be
-
-[02:52:08] Caller 34:  
-On that.
-
-[02:52:08] Unknown Speaker 32:  
-That'd
+No, that won't be on that.
 
 [02:52:09] Art Bell:  
-Be bad too. All right, sir. Well, I appreciate the call. I hope she enjoyed the show. Airplane pilots, bus drivers, train engineers. All, no, no, no, no for OBEs. West of the Rockies, you're on the air. Hello.
+That'd be bad too. All right, sir. Well, I appreciate the call. I hope she enjoyed the show. Airplane pilots, bus drivers, train engineers. All, no, no, no, no for OBEs. West of the Rockies, you're on the air. Hello.
 
 [02:52:26] Caller 35:  
 Good morning. Our pleasure to talk to you. I just had to respond on the Holly class. I think that guy should be hung up like a pinata.
