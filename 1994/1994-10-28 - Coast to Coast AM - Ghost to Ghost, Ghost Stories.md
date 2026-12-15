@@ -3,11 +3,8 @@
 **Host:** Art Bell  
 **Topics:** Ghost to Ghost, Ghost Stories  
 
-[00:00:00] Unknown Speaker 1:  
-Good
-
 [00:00:30] Art Bell:  
-Evening, and welcome to another edition, a Halloween weekend edition of Coast to Coast AM Live Talk Radio on the CBC Radio Network throughout the night time for those living and nots. I'm Art Bell, and it's good to be with you. This is the annual Coast to Coast AM Halloween show, and this morning, this evening, whatever the case may be, across all these time zones, we are going to talk about nothing but ghosts, a rather unlikely topic, save perhaps this weekend, this particular upcoming day, all Halloween Eve. It's a very dark out there. There is no discernible moon, save the dimly illuminating stars. There is no light out there at all, and on this kind of night, of course, anything can happen.
+Good evening, and welcome to another edition, a Halloween weekend edition of Coast to Coast AM Live Talk Radio on the CBC Radio Network throughout the night time for those living and nots. I'm Art Bell, and it's good to be with you. This is the annual Coast to Coast AM Halloween show, and this morning, this evening, whatever the case may be, across all these time zones, we are going to talk about nothing but ghosts, a rather unlikely topic, save perhaps this weekend, this particular upcoming day, all Halloween Eve. It's a very dark out there. There is no discernible moon, save the dimly illuminating stars. There is no light out there at all, and on this kind of night, of course, anything can happen.
 
 Now, when we do a ghost show, there are a couple of things I want to say before we get started. One, I treat this subject seriously, despite the opening laugh for you. I treat this subject seriously, ladies and gentlemen, for a lot of reasons. I've heard too many stories. I've done too many programs of this nature not to treat it seriously. As you may know, over the last year, I have been fortunate in receiving from a number of people photographs of what purport to be and certainly seem to be apparitions, ghosts. Something. Surely it is something, and I cannot tell you for sure that I know that there are ghosts, nor that I even understand for certain there is an afterlife. I don't. I don't know. I'm continually searching, and I want to know, and I suspect that mimics many of you out there. You want to know, and you're searching, and these stories, and this morning may help you to- in your struggle with trying to understand whether there is really something to all this or not. So we take serious ghost stories. We don't joke. These are hopefully true stories, and I guess that's what makes it all the more frightening: the fact that they are at least given to us as real ghost stories. So anyway, welcome to the weekend. Welcome to the Halloween program, and we'll get started shortly.
 
@@ -143,7 +140,7 @@ I mean, maybe what you said at that moment just absolutely astounded it, even in
 [00:19:45] Caller 2 (Andrea):  
 But was-
 
-[00:19:46] Unknown Speaker 2:  
+[00:19:46] Unknown Speaker 1:  
 I don't know.
 
 [00:19:47] Art Bell:  
@@ -1954,7 +1951,7 @@ No.
 [02:13:59] Art Bell:  
 No.
 
-[02:14:00] Unknown Speaker 3:  
+[02:14:00] Unknown Speaker 2:  
 No. No.
 
 [02:14:01] Caller 28:  
