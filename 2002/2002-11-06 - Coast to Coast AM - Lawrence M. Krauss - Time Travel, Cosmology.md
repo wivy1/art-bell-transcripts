@@ -476,10 +476,10 @@ It's nice to be here.
 I understand you're here under somewhat unusual circumstances over on your end, huh?
 
 [00:48:53] Lawrence M. Krauss:  
-Yes, yes. Every time I hear the lightning, it makes it very appropriate because I'm here in the dark. I'm at the University of California right now, and all of the power is out because of a fire. But remarkably, the phones still work. The
+Yes, yes. Every time I hear the lightning, it makes it very appropriate because I'm here in the dark. I'm at the University of California right now, and all of the power is out because of a fire. But remarkably, the phones still work.
 
 [00:49:07] Art Bell:  
-Phones work. So in other words, you're sitting at the university in pitch blackness.
+The phones work. So in other words, you're sitting at the university in pitch blackness.
 
 [00:49:11] Lawrence M. Krauss:  
 You got it.
@@ -845,7 +845,13 @@ Well,
 I mean, and you could say, well, maybe it's not. And the point is, one of the biggest misconceptions about science is that people think science can prove something to be- It can't. It can only prove something to be false, and it's false if it disagrees with experiments. There could all, even if a theory agrees with every observation you can make, there could always be a new observation down the line that would require you to revise your theory somewhat. It wouldn't make it wrong. Newton's laws are not wrong. They still apply today, just like they were when Newton developed them. But at the extremes of scale, and extremes of speed, we've had to revise them a little. Einstein had to revise them at one scale and quantum mechanics at another.
 
 [01:20:00] Art Bell:  
-But let's say that you physicists, theoretical physicists, can get us back to a baseball and to one second after the bang. You know about the temperatures and everything. But then just leaping across that one second, be you know, then you get like the God second, don't you? Yeah, well, exactly. Or do you? In other words, is there a point where you say, "Sorry, this doesn't have explanation"?
+But let's say that you physicists, theoretical physicists, can get us back to a baseball and to one second after the bang. You know about the temperatures and everything. But then just leaping across that one second, be you know, then you get like the God second, don't you?
+
+[01:20:19] Lawrence M. Krauss:  
+Yeah, well, exactly.
+
+[01:20:20] Art Bell:  
+Or do you? In other words, is there a point where you say, "Sorry, this doesn't have explanation"?
 
 [01:20:28] Lawrence M. Krauss:  
 Absolutely. I mean, that's what makes science interesting. We don't understand everything, and so we know, we fully know that the laws of physics, as we now understand them, cannot be applied beyond before a certain time.
