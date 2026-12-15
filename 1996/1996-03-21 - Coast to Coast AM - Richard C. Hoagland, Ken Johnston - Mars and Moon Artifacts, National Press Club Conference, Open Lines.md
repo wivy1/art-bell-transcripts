@@ -271,40 +271,19 @@ And he presented the results of their team's five-person independent analysis of
 All right, please, Ken.
 
 [00:27:45] Ken Johnston:  
-Well, I think it was the independent verification that is one of the things that he has said he's done all along. Is that he would, his team would go in and get the same negatives and pictures and do their own independent research, and then I think it was sort of shortly after that that he got in touch with you, Richard, after he had checked it out himself. And the same thing way that Alex Cook did. You know, these these are very honest people that wanted to, I guess you might say, from Missouri, show me. I want to find out for myself. In
+Well, I think it was the independent verification that is one of the things that he has said he's done all along. Is that he would, his team would go in and get the same negatives and pictures and do their own independent research, and then I think it was sort of shortly after that that he got in touch with you, Richard, after he had checked it out himself. And the same thing way that Alex Cook did. You know, these these are very honest people that wanted to, I guess you might say, from Missouri, show me. I want to find out for myself.
 
 [00:28:12] Richard C. Hoagland:  
-This
-
-[00:28:12] Ken Johnston:  
-Case,
-
-[00:28:13] Richard C. Hoagland:  
-He is from Missouri.
-
-[00:28:15] Unknown Speaker 2:  
-Well,
+In this case, he is from Missouri.
 
 [00:28:15] Art Bell:  
-Fair enough, and this is good information, Richard, because a lot of people say you're hanging out on a limb by yourself, claiming things that just aren't true with processed photographs that just don't show what was you say it shows. But there's been independent analysis of what you're saying,
+Well, fair enough, and this is good information, Richard, because a lot of people say you're hanging out on a limb by yourself, claiming things that just aren't true with processed photographs that just don't show what was you say it shows. But there's been independent analysis of what you're saying,
 
 [00:28:34] Richard C. Hoagland:  
 Which is crucial, and that's what I've been asking for from the start. Ken mentioned Alex Cook. Alex Cook was there representing, you know, basically Mr. Joe Average. Although I don't think that Alex could be called Average. Would you say, Ken?
 
 [00:28:48] Ken Johnston:  
-No, not
-
-[00:28:48] Richard C. Hoagland:  
-At
-
-[00:28:49] Ken Johnston:  
-All.
-
-[00:28:49] Richard C. Hoagland:  
-He is certainly
-
-[00:28:50] Ken Johnston:  
-Just a private individual.
+No, not at all. He is certainly just a private individual.
 
 [00:28:51] Richard C. Hoagland:  
 He represents the best, the brightest of ordinary folk who are properly motivated. Alex is a is a young man. He's going to school, going to university in up north of Seattle. He's married. He has a child, I believe. He attended one of my presentations at the at the University of Washington a couple, three years ago, and he saw this data for the first time. In fact, I think I did that right after Ohio State, and he was so taken with the photographs that he followed my recommendation. He called up NASA. He started ordering frames on a student's budget, and you remember I told you Art that they've now gone up eight hundred percent in price.
@@ -424,13 +403,7 @@ Yeah, the f-stop to the point to where it it caused the sky and everything to be
 And what what is your more recent explanation?
 
 [00:37:21] Ken Johnston:  
-I'm going to let Richard
-
-[00:37:22] Unknown Speaker 3:  
-Answer
-
-[00:37:22] Ken Johnston:  
-That one,
+I'm going to let Richard answer that one.
 
 [00:37:22] Art Bell:  
 Richard.
@@ -471,7 +444,7 @@ No air to suspend. Anyway, so we put these photos under the optical scanner and 
 [00:39:22] Art Bell:  
 Sure.
 
-[00:39:22] Unknown Speaker 4:  
+[00:39:22] Unknown Speaker 2:  
 Oh,
 
 [00:39:22] Art Bell:  
@@ -501,7 +474,7 @@ We had Australian television. We had German television. I did interviews. We wer
 [00:41:13] Art Bell:  
 Well, they were
 
-[00:41:13] Unknown Speaker 5:  
+[00:41:13] Unknown Speaker 3:  
 Fair.
 
 [00:41:14] Art Bell:  
@@ -627,7 +600,7 @@ Could it be?
 [00:52:41] Richard C. Hoagland:  
 No, and I'll tell you why, because we have photographs of the astronauts with those gold over visors raised up, looking at the moon directly with the unaided eye through the plastic visor. Right. Those were used when looking
 
-[00:52:53] Unknown Speaker 6:  
+[00:52:53] Unknown Speaker 4:  
 Directly
 
 [00:52:54] Ken Johnston:  
@@ -669,13 +642,13 @@ Right and you you could actually see some of these right there in fact that my w
 [00:54:17] Richard C. Hoagland:  
 There's something else all right
 
-[00:54:18] Unknown Speaker 7:  
+[00:54:18] Unknown Speaker 5:  
 Yes
 
 [00:54:20] Richard C. Hoagland:  
 Yes two years ago when Alan Bean and it's interesting that Alan Bean has has been picked you know obviously he's been picked because we cited him at the press conference this morning is one of the guys that we've got photographs up standing in front of these things we also have the lunar module parked right in front of one of these step tiered buttresses which is identical to the same kind of buttressing we see on the Apollo 14 data 122 miles away but at a greater distance. In other words, we got convergent data on two different data sets: the NASA film and the prints that Ken, you know, put away in the archive. And they're two different sources, and they're showing us the same stuff. That's called science. But let me get back to Bean. All right?
 
-[00:54:59] Unknown Speaker 8:  
+[00:54:59] Unknown Speaker 6:  
 Sure.
 
 [00:55:00] Richard C. Hoagland:  
@@ -858,7 +831,7 @@ Very good. I'm surprised you got it that quick. Susan was very good.
 [01:07:09] Art Bell:  
 The
 
-[01:07:09] Unknown Speaker 9:  
+[01:07:09] Unknown Speaker 7:  
 Evidence
 
 [01:07:10] Richard C. Hoagland:  
@@ -963,7 +936,7 @@ Will come forward
 [01:15:01] Richard C. Hoagland:  
 And do the same thing. All right, I want to make an announcement. We we announced at the Press Club that we have changed the name of the Mars Mission to the Enterprise Mission.
 
-[01:15:09] Unknown Speaker 3:  
+[01:15:09] Unknown Speaker 8:  
 All right.
 
 [01:15:10] Richard C. Hoagland:  
@@ -1017,7 +990,7 @@ Indeed. Well, I think NASA feels a pain, or not NASA, but C-SPAN feels a pain in
 [01:17:21] Richard C. Hoagland:  
 Anyway, so taking a cue from Alan Keyes, I realized that what the Star Trek community had done many years ago, when they overrode NASA's insistence on calling the first space shuttle Constitution,
 
-[01:17:34] Unknown Speaker 4:  
+[01:17:34] Unknown Speaker 2:  
 And
 
 [01:17:35] Richard C. Hoagland:  
@@ -1071,7 +1044,7 @@ And this is part of the.
 [01:20:13] Richard C. Hoagland:  
 This is part of the
 
-[01:20:13] Unknown Speaker 10:  
+[01:20:13] Unknown Speaker 9:  
 Evidence. Yes,
 
 [01:20:14] Art Bell:  
