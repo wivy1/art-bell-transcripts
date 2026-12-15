@@ -2169,10 +2169,10 @@ Launch into space. Yep. And you, you are willing, you think, to donate it to the
 Well, yeah, that's where we're damned up, potentially. Yes.
 
 [02:30:11] Art Bell:  
-All right. Wildcard line, you're on the air with Ky Michaelson. Hello. All
+All right. Wildcard line, you're on the air with Ky Michaelson. Hello. All right.
 
 [02:30:15] Caller 12:  
-Right. Yes. I'm surprised you haven't played Rocket Man as bumper music yet tonight.
+Yes. I'm surprised you haven't played Rocket Man as bumper music yet tonight.
 
 [02:30:20] Art Bell:  
 Well, you obviously haven't heard the whole show, have you?
@@ -2628,10 +2628,10 @@ No, no, not at all. I mean, all a rocket is is all all is a controlled explosion
 Right, but this apparently starts making a rocket go faster and faster in in almost no atmosphere, riding on the coattails of each explosion. You you can imagine.
 
 [02:50:48] Ky Michaelson:  
-Yeah, you know, I just be honest with you, I know nothing about that. All
+Yeah, you know, I just be honest with you, I know nothing about that.
 
 [02:50:52] Art Bell:  
-Right, west of the Rockies, you're on the air with Ky Michaelson. Hello.
+All right, west of the Rockies, you're on the air with Ky Michaelson. Hello.
 
 [02:50:57] Caller 19:  
 Yes. Yeah. Hi, hi, Art. Yeah, I just
@@ -2733,10 +2733,10 @@ Okay. Why don't we do it after the launch? That'd
 Be great.
 
 [02:54:25] Art Bell:  
-Done deal. See you up there at Black Rock. All
+Done deal. See you up there at Black Rock. All right.
 
 [02:54:27] Ky Michaelson:  
-Right. Take care now.
+Take care now.
 
 [02:54:27] Art Bell:  
 Take care. That's Ky Michaelson, folks. I'm Art Bell from the High Desert. Good night.
