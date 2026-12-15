@@ -1511,7 +1511,7 @@ All right, hold tight, Richard. We are at the top of the hour. It really is a cr
 To coast and worldwide on the internet, this is Coast to Coast AM with guest host Art Bell. To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. And now, sitting in for George Noory, here is Art Bell.
 
 [01:27:02] Art Bell:  
-Good evening, everybody. You see, I don't have this ironclad religious faith. While I do, I think I generally believe in a Maker and a Creator. Beyond that, I don't know about every word written in the Bible, and I do want the answers to these questions, and they are very important to me. Who are we? How did we get here? What's our destiny? What are we supposed to be doing? Is this a giant classroom? I mean, what's up? You know, these kinds of questions. I really do want those answers, and while I don't agree with Richard on every aspect of his presentation with regard to the secrecy behind all of this, and the relationship, for example, to Egypt and a lot of other aspects that he will discuss with regard to the Mars mystery - can we call it that? Whether or not there is a civilization that at one time thrived on Mars is critically important, answering some of the aforementioned questions. So, I'm with Richard on some of it. There's something on Mars. I'm pretty well convinced of that, and therefore this subject is not only viable but critical to all of us. And that's what we're kind of right in the middle of right now. We'll be right back. When you do a program like this, you receive an enormous number of emails. And by the way, I'm very thankful for that. And you can email me at, if you wish, `artbell@mindspring.com` or `artbell@aol.com`. Both are good addresses. That's Art Bell, all lowercase, either at `mindspring.com` or `aol.com`. So I get a lot of emails. I get thousands and thousands of emails. And over the years, I've had countless emails. And I would say, 20 percent, maybe 30 percent of those emails are from the Bible Belt and from hardcore religious fundamentalists, 20 to 30 percent. I'll hold it down at 20 percent. Really hardcore religious fundamentalists, and I can tell you right now that that group of people - not a small group, not 20 percent. Richard, you disagree with that figure, by the way, twenty?
+Good evening, everybody. You see, I don't have this ironclad religious faith. While I do, I think I generally believe in a Maker and a Creator. Beyond that, I don't know about every word written in the Bible, and I do want the answers to these questions, and they are very important to me. Who are we? How did we get here? What's our destiny? What are we supposed to be doing? Is this a giant classroom? I mean, what's up? You know, these kinds of questions. I really do want those answers, and while I don't agree with Richard on every aspect of his presentation with regard to the secrecy behind all of this, and the relationship, for example, to Egypt and a lot of other aspects that he will discuss with regard to the Mars mystery - can we call it that? Whether or not there is a civilization that at one time thrived on Mars is critically important, answering some of the aforementioned questions. So, I'm with Richard on some of it. There's something on Mars. I'm pretty well convinced of that, and therefore this subject is not only viable but critical to all of us. And that's what we're kind of right in the middle of right now. We'll be right back. When you do a program like this, you receive an enormous number of emails. And by the way, I'm very thankful for that. And you can email me at, if you wish, `artbell@mindspring.com` or `artbell@aol.com`. Both are good addresses. That's Art Bell, all lowercase, either at `mindspring.com` or `aol.com`. So I get a lot of emails. I get thousands and thousands of emails. And over the years, I've had countless emails. And I would say, 20%, maybe 30% of those emails are from the Bible Belt and from hardcore religious fundamentalists, 20% to 30%. I'll hold it down at 20%. Really hardcore religious fundamentalists, and I can tell you right now that that group of people - not a small group, not 20%. Richard, you disagree with that figure, by the way, twenty?
 
 [01:29:39] Richard C. Hoagland:  
 No, it sounds about right.
@@ -1541,7 +1541,7 @@ Even if I were to cut it in half,
 Okay,
 
 [01:29:58] Art Bell:  
-And make it ten percent.
+And make it 10%.
 
 [01:30:00] Richard C. Hoagland:  
 It is not a trivial percentage. It's an important part of American society. I will totally grant you that.
@@ -1637,7 +1637,7 @@ All right. So then, there's these twenty.
 The face says we're somehow involved.
 
 [01:39:25] Art Bell:  
-Ten percent of the audience out there that writes to me would be fundamentalist and would be extremely upset by that news.
+10% of the audience out there that writes to me would be fundamentalist and would be extremely upset by that news.
 
 [01:39:35] Richard C. Hoagland:  
 I don't buy that. I don't buy that.
@@ -1661,13 +1661,13 @@ We're dealing with really fundamental core beliefs, and I'm telling you right no
 Well, I watched.
 
 [01:40:28] Art Bell:  
-And you said you finished telling me that a very few people could accomplish a great deal, a very few very determined people. Yes. And if you had ten percent or even a portion thereof, and I've already halved it again, it wouldn't matter. That would be an enormous number of the, however many we are now three hundred million people in America, whatever the current figure is. It's a lot.
+And you said you finished telling me that a very few people could accomplish a great deal, a very few very determined people. Yes. And if you had 10% or even a portion thereof, and I've already halved it again, it wouldn't matter. That would be an enormous number of the, however many we are now three hundred million people in America, whatever the current figure is. It's a lot.
 
 [01:40:54] Richard C. Hoagland:  
 Yeah, it's coming up on three hundred million.
 
 [01:40:55] Art Bell:  
-Yeah. Okay. Ten percent of that would be a bunch, right? And they could accomplish a great deal in terms of turning things upside down, governments, religions, institutions.
+Yeah. Okay. 10% of that would be a bunch, right? And they could accomplish a great deal in terms of turning things upside down, governments, religions, institutions.
 
 [01:41:08] Richard C. Hoagland:  
 Look, I think that's a little extreme.
