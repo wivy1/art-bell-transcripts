@@ -338,7 +338,7 @@ Well, I don't know. I've only heard the headlines. I would have to really study 
 Even their technology. All right, Jim, hold on. When we come back, we're going to open the telephone lines. My guest is Jim Marrs. His latest book is Alien Agenda, and we are talking about that and our secret government in the face of a withering news story about the president this morning.
 
 [00:41:18] Ross Mitchell:  
-Talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at one eight hundred six one eight two five five, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+Talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:42:13] Art Bell:  
 It is, and the news this morning is Lewinsky offers to cooperate with Kenneth Starr. The Dallas Morning News had run a story indicating a Secret Service agent ready to come forward and indicate that he had seen the president in action. That story is being withdrawn, retracted, and so apparently is untrue. Otherwise, the Clinton story remaining fairly static this morning, still very much on top of the news. The president's denial yesterday, hardly anything else is being talked about. However, here we are talking about other things. My guest is Jim Marrs. He's author of Alien Agenda. He was a one-time employee reporter, investigative reporter for the Fort Worth Star-Telegram. As a matter of fact, a competitor of the Dallas Morning News. So we'll get back to him in a moment.
@@ -848,7 +848,7 @@ Probably so. You're talking about you're about the people with the heavy bucks a
 All right, Jim, hold on. We're at the bottom of the hour. Time flies. This is Coast to
 
 [01:45:16] Ross Mitchell:  
-The Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at one eight hundred six one eight two five five, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+The Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:46:01] Art Bell:  
 All right, back now to Jim Marrs, and you looked, you studied President Kennedy quite extensively. What did President Kennedy, if anything, know about this whole alien UFO question?
