@@ -1502,7 +1502,13 @@ Yeah, I do recall that now. I believe I prefaced it by saying just between you a
 Did you say that?
 
 [02:02:54] Tricia McGill:  
-I did. I did. Did you whisper? But you know what? I don't care. It's out. Yeah. You know, let me ask Jeff to take over from here because he's got some information on that.
+I did. I did.
+
+[02:02:54] Art Bell:  
+Did you whisper?
+
+[02:02:54] Tricia McGill:  
+But you know what? I don't care. It's out. Yeah. You know, let me ask Jeff to take over from here because he's got some information on that.
 
 [02:03:03] Art Bell:  
 You may have whispered that in my ear.
