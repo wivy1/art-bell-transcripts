@@ -1021,8 +1021,11 @@ You said it made a sound. You said it made a sound. Can you describe that sound?
 [01:47:37] Caller 7:  
 Well, sort of like a weird dog screaming. You know, sort of like that. I'm not really sure exactly how to describe it.
 
-[01:47:47] Art Bell:  
-Did it have a relationship to that doctor? Okay, hold on a sec, Linda. Go ahead.
+[01:47:47] Linda S. Godfrey:  
+Did it have a relationship to that doctor?
+
+[01:47:51] Art Bell:  
+Okay, hold on a sec, Linda. Go ahead.
 
 [01:47:53] Linda S. Godfrey:  
 Were you saying did it have a relationship to that doctor? I wasn't quite sure. Were you saying that the doctor transformed into this, or it was just outside when the doctor was driving home, or
