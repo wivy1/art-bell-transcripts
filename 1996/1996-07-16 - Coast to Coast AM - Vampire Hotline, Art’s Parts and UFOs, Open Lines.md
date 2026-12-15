@@ -1999,7 +1999,7 @@ When the spirit, so to speak, moves.
 Okay. All right. That's all. Bye. Thank you. Bye.
 
 [02:08:46] Art Bell:  
-As a matter of fact, I am actually leaving for Europe. By the way, it's toll-free to call from Transylvania. Just get the AT&T USA direct number from Transylvania, And then, or get the AT and T operator and call eight hundred eight nine three zero nine zero three from Transylvania or anywhere else around the world. We really do have a toll free international line. I always forget to mention it. AT and T USA direct operator or access number, and then eight hundred eight nine three zero nine zero three. And good morning on my vampire line. You're on the air. Hello. Goodbye. Wildcard line. You're on the air. East of the Rockies. You're on the air.
+As a matter of fact, I am actually leaving for Europe. By the way, it's toll-free to call from Transylvania. Just get the AT&T USA direct number from Transylvania, And then, or get the AT&T operator and call eight hundred eight nine three zero nine zero three from Transylvania or anywhere else around the world. We really do have a toll free international line. I always forget to mention it. AT&T USA direct operator or access number, and then eight hundred eight nine three zero nine zero three. And good morning on my vampire line. You're on the air. Hello. Goodbye. Wildcard line. You're on the air. East of the Rockies. You're on the air.
 
 [02:09:42] Caller 25:  
 Hi, Art. Hello. Calling from St. Paul.

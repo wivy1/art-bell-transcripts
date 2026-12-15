@@ -1743,7 +1743,7 @@ Okay.
 I will get it on for you, though. Thank you very much. Everything's getting so damn international, Stan. That it's hard to keep track of all the numbers.
 
 [01:53:37] Stan Deyo:  
-I know. I know. When I when I ring, if I ring one AT and T operator, I get hooked to you, and if I ring another one, I get charged. They're amazing.
+I know. I know. When I when I ring, if I ring one AT&T operator, I get hooked to you, and if I ring another one, I get charged. They're amazing.
 
 [01:53:47] Art Bell:  
 Maybe maybe you rang the one that's charging you, Stan.

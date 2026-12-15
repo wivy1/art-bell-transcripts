@@ -1246,7 +1246,7 @@ Indeed, they are.
 Thanks very much, Arthur.
 
 [01:10:13] Art Bell:  
-You're welcome. Yeah, I've never been into that Germany. If you want to call us internationally, two feet of snow, boy, it must be nice there, huh? Austria within sight, the Alps, cool, really cool. All right. Anyway, if you want to call us internationally, the way to do it is to get the AT and T operator on the line. Call her up. Say, " Give me that AT and T operator." When you get her, even though she's not the MCI girl, God, she's cute. Ask to call our 800 number. It's free. It will not cost you a penny from anywhere in the world. You call the AT and T USA direct access number, or get the operator, as I said, and then dial 800-893-0903. That's 800-893-0903. Wildcard line, you're on the air. Hello.
+You're welcome. Yeah, I've never been into that Germany. If you want to call us internationally, two feet of snow, boy, it must be nice there, huh? Austria within sight, the Alps, cool, really cool. All right. Anyway, if you want to call us internationally, the way to do it is to get the AT&T operator on the line. Call her up. Say, " Give me that AT&T operator." When you get her, even though she's not the MCI girl, God, she's cute. Ask to call our 800 number. It's free. It will not cost you a penny from anywhere in the world. You call the AT&T USA direct access number, or get the operator, as I said, and then dial 800-893-0903. That's 800-893-0903. Wildcard line, you're on the air. Hello.
 
 [01:11:12] Caller 18:  
 Good evening, Art.

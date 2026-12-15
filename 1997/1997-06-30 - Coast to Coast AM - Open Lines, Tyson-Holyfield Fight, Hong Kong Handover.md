@@ -254,7 +254,7 @@ Huh. Well, have a great time.
 Ah, thank you, and it's a good talk to you. I've been trying for ages.
 
 [00:28:29] Art Bell:  
-Good to talk to you. Hundred thousand people on motorcycles. Oh my! Listen, while I'm thinking about it, we do have an international line, and if you are anywhere outside the USA, in Europe, Asia, South America, wherever you might be, you can call us toll free. If you're listening on the internet and in England or Australia or New Zealand or Asia, wherever you might be, just call up and get your friendly AT and T operator on the line, and ask her to call 1-800-893-0903. That's 1-800-893-0903. It is a toll free international line. We will pay for the call, no matter where it comes from-South Africa, China. I'm gonna have to check the internet, see if Hong Kong remains on the internet. For now, I suspect they do. For how long? I don't know. East of the Rockies, you're on the air. Hi.
+Good to talk to you. Hundred thousand people on motorcycles. Oh my! Listen, while I'm thinking about it, we do have an international line, and if you are anywhere outside the USA, in Europe, Asia, South America, wherever you might be, you can call us toll free. If you're listening on the internet and in England or Australia or New Zealand or Asia, wherever you might be, just call up and get your friendly AT&T operator on the line, and ask her to call 1-800-893-0903. That's 1-800-893-0903. It is a toll free international line. We will pay for the call, no matter where it comes from-South Africa, China. I'm gonna have to check the internet, see if Hong Kong remains on the internet. For now, I suspect they do. For how long? I don't know. East of the Rockies, you're on the air. Hi.
 
 [00:29:46] Caller 4 (Ron):  
 Morning, Art.
