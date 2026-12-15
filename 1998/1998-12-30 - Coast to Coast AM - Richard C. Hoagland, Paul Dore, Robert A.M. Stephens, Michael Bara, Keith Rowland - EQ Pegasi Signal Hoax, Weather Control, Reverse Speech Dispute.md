@@ -2256,7 +2256,7 @@ I think that there are categorical things in high Earth space that have to do wi
 You just called me a pathological liar.
 
 [01:45:46] Art Bell:  
-Yeah, I I've got to agree. On the one hand, you're saying Richard, along with myself and others, is a serious researcher. I'm not a researcher. I'm a talk show host. Richard is a researcher.
+Yeah, I've got to agree. On the one hand, you're saying Richard, along with myself and others, is a serious researcher. I'm not a researcher. I'm a talk show host. Richard is a researcher.
 
 [01:45:57] Robert A.M. Stephens:  
 Right.

@@ -88,7 +88,7 @@ I've never heard about it. You know, Bob Kiviat did mention it on the show. How?
 That's correct. Doctor?
 
 [00:06:57] Jonathan Reed:  
-Yes, I found it fascinating from the standpoint that the only thing it proved to me was it's one more huge attempt of disinformation. I mean, it proves to me that the different disinformation campaign has risen to such a height that Hollywood is is behind it from the standpoint of it's making money for certain sources, and it's also creating, if nothing else, a balance. You know, on one side you have the believers and the people that bring up evidence and have stories of their own, and now you have the other side of the coin. So, if nothing else, it's creating a balance. But I didn't think it caught my attention in the way I hoped it would.
+Yes, I found it fascinating from the standpoint that the only thing it proved to me was it's one more huge attempt of disinformation. I mean, it proves to me that the different disinformation campaign has risen to such a height that Hollywood is behind it from the standpoint of it's making money for certain sources, and it's also creating, if nothing else, a balance. You know, on one side you have the believers and the people that bring up evidence and have stories of their own, and now you have the other side of the coin. So, if nothing else, it's creating a balance. But I didn't think it caught my attention in the way I hoped it would.
 
 [00:07:48] Art Bell:  
 All right, great. Then you heard Robert Kiviat on my show, obviously last week, and then got to see the program as well.
@@ -865,7 +865,7 @@ On the ninth day, I went back to my house, which was where the freezer in my gar
 So a lot of the evidence was gone. With was it Dottie?
 
 [00:50:51] Jonathan Reed:  
-Seventy-five percent of the evidence that I had at the let's say at the end of the ninth day, seventy-five percent is gone. What I have left is what I was able to hide away with myself. I had salted away some during this entire event.
+75% of the evidence that I had at the let's say at the end of the ninth day, 75% is gone. What I have left is what I was able to hide away with myself. I had salted away some during this entire event.
 
 [00:51:14] Art Bell:  
 All right. I think we're pretty well through the story now. Somebody asks by fax. I see you're going to have Jonathan Reed on again tonight. I live near the Cascade Mountains where he claims to have encountered the alien. Would you ask him tonight where in the Cascades he encountered the alien? Was it near Snoqualmie Pass? I'm not sure I'm getting that right. Or was
