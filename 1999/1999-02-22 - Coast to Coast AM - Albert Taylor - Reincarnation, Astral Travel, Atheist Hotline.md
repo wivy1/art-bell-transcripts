@@ -919,7 +919,7 @@ And they verified it,
 That would make me start wondering what I'd start looking in a different direction to believe in.
 
 [00:50:55] Art Bell:  
-Well, I would. Yeah, exactly. I wouldn't worry. I wouldn't wonder about my own mental state. I wouldn't think I was cracking up. I would say it's impossible. Therefore,
+Well, I wouldn't. Yeah, exactly. I wouldn't worry. I wouldn't wonder about my own mental state. I wouldn't think I was cracking up. I would say it's impossible. Therefore,
 
 [00:51:04] Albert Taylor:  
 I don't know. You know, sometimes even though you're confronted with something that has a lot of validity, you still doubt it. There's been so many people. Have had real situations happen.
