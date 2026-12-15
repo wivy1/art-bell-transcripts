@@ -1956,7 +1956,7 @@ This is a very worthy question, and in fact, my book *Visionseeker*. There's a c
 Yes,
 
 [02:07:08] Hank Wesselman:  
-And we experience the the physical plane the way in which we do because of three basic assumptions. First of all, everything's separate from everything else. Wolfgang, you're up there in Ontario, and I'm down here in Sacramento. No question about it. Secondly, everything on the physical plane has a beginning and an ending.
+And we experience the physical plane the way in which we do because of three basic assumptions. First of all, everything's separate from everything else. Wolfgang, you're up there in Ontario, and I'm down here in Sacramento. No question about it. Secondly, everything on the physical plane has a beginning and an ending.
 
 [02:07:25] Art Bell:  
 Right.
@@ -2007,7 +2007,7 @@ first-time callers, area code seven seven five seven two seven one two two two,
 Have my eyes kind of like Brigadoon appearing out of the mist. I can see the lodges. I can see the Indians. I can see the children playing in the. Let's
 
 [02:10:48] Art Bell:  
-Let's go back and rephrase that. I I I just zap that out for the, the ultra sensitive out there, you know. So, the whole damn thing.
+Let's go back and rephrase that. I just zap that out for the ultra sensitive out there, you know. So, the whole damn thing.
 
 [02:10:58] Hank Wesselman:  
 Right.
@@ -2114,10 +2114,10 @@ Huh. I was I thought you were on the West Coast, and I was going to invite you t
 Oh, I'd love to, but but that still wouldn't change my opinion.
 
 [02:15:50] Art Bell:  
-You know, it absolutely wouldn't, Doctor. Thank you, caller. You know, he's he's absolutely right. I mean, he would take a look at everything you would show him, and I guarantee you, his opinion would not change. He would say any any measurement that you're using, any process you're using, to date is wrong. And the reason he would say that is because he has faith. And there's that word, faith. You know, he has faith, which is a belief in something you cannot prove, which you you you wouldn't be able to shake. I don't care what you showed him.
+You know, it absolutely wouldn't, Doctor. Thank you, caller. You know, he's absolutely right. I mean, he would take a look at everything you would show him, and I guarantee you, his opinion would not change. He would say any any measurement that you're using, any process you're using, to date is wrong. And the reason he would say that is because he has faith. And there's that word, faith. You know, he has faith, which is a belief in something you cannot prove, which you wouldn't be able to shake. I don't care what you showed him.
 
 [02:16:26] Hank Wesselman:  
-Right, has to do with spiritual unfolding, really, doesn't it, you know. In in the stages of spiritual unfolding, there are four basic levels. The very first level is belief, you know, believing in God, believing in spirits. You can have mythic beliefs, you can have magical beliefs, you can have scientific and rational beliefs, but usually beliefs fail to compel us in the end. And you know, a decade, two decades can go by believing, and not much changes in our lives. This is where faith steps in. That's the second level, you know. Faith soldiers on while beliefs fail to compel us anymore, and faith can take you in two different directions. It can either spiral you back into belief, which in my opinion is what fundamentalism is, or it can take into the other direction, and the other direction is the third level of spiritual unfolding, direct experience. Now you can believe in spirits, you can have faith in spirits, but when you've had direct experience of spirit, it takes you immediately to the fourth and final stage, which is personal transformation.
+Right, has to do with spiritual unfolding, really, doesn't it, you know. In the stages of spiritual unfolding, there are four basic levels. The very first level is belief, you know, believing in God, believing in spirits. You can have mythic beliefs, you can have magical beliefs, you can have scientific and rational beliefs, but usually beliefs fail to compel us in the end. And you know, a decade, two decades can go by believing, and not much changes in our lives. This is where faith steps in. That's the second level, you know. Faith soldiers on while beliefs fail to compel us anymore, and faith can take you in two different directions. It can either spiral you back into belief, which in my opinion is what fundamentalism is, or it can take into the other direction, and the other direction is the third level of spiritual unfolding, direct experience. Now you can believe in spirits, you can have faith in spirits, but when you've had direct experience of spirit, it takes you immediately to the fourth and final stage, which is personal transformation.
 
 [02:17:35] Art Bell:  
 Well, that man would have said of the spirits that you speak of that they are not spirits; they are. They consume
@@ -2138,7 +2138,7 @@ Might be an interesting question when we get back, Doctor. Hold on, Doctor Hank 
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:20:12] Art Bell:  
-So in a sense, you see the Matrix is real. The concept is fascinating, and the probability is that it's real, and that may mean that, in essence, those of us who play some certain games only ever see the Matrix, never see anything else. That would probably amount to about half of us, and the other half, well, they probably think it's pure rubbish. I guess all I could say in my life is, I have had occasional fast, uninvited glimpses of the grid-very short, very brief, very unexpected-and and that's all. But then I usually I can understand that there may be some out there who literally can exist almost entirely. That that certainly would be something to imagine entirely outside of this matrix and within the grid. There probably are people like that. I'm certainly not one of them. Professor Hank Wesselman is almost one of them here, but you know, you you you get grounded enough to sit here and talk to us, right?
+So in a sense, you see the Matrix is real. The concept is fascinating, and the probability is that it's real, and that may mean that, in essence, those of us who play some certain games only ever see the Matrix, never see anything else. That would probably amount to about half of us, and the other half, well, they probably think it's pure rubbish. I guess all I could say in my life is, I have had occasional fast, uninvited glimpses of the grid-very short, very brief, very unexpected-and and that's all. But then I usually I can understand that there may be some out there who literally can exist almost entirely. That that certainly would be something to imagine entirely outside of this matrix and within the grid. There probably are people like that. I'm certainly not one of them. Professor Hank Wesselman is almost one of them here, but you know, you get grounded enough to sit here and talk to us, right?
 
 [02:21:42] Hank Wesselman:  
 Right. You know, the grid is very important because it takes us into the third level. The grid exists between the physical world and the third level, which is the spirit world.
@@ -2195,7 +2195,7 @@ He went to India looking for a guru who could achieve the direct conscious conne
 Right.
 
 [02:26:54] Hank Wesselman:  
-Because it's been known for a long time that Zen masters and meditators and shamans, visionaries, go into these theta wave brainwave states. Well, in fact, when he measured the the guru's brainwaves, the guru went in the other direction. He went way out beyond beta. Now, beta states are roughly thirteen to twenty cycles per second. That's called hertz.
+Because it's been known for a long time that Zen masters and meditators and shamans, visionaries, go into these theta wave brainwave states. Well, in fact, when he measured the guru's brainwaves, the guru went in the other direction. He went way out beyond beta. Now, beta states are roughly thirteen to twenty cycles per second. That's called hertz.
 
 [02:27:15] Art Bell:  
 Right.
@@ -2345,7 +2345,7 @@ Well, geochronology. You know, we're getting into an area here which is extremel
 Yeah, but he's he's saying essentially what I said in the beginning too, and that is, without knowing the original composition, you're you are making some presumptions in these dating methods are. Are you not? I mean, you're forced to.
 
 [02:38:20] Hank Wesselman:  
-Well, it's true to some extent, but at the same time, we sort of compare the geochronology of radiometric dating with what is already known from sites all over the world. I mean, you know, this is you know we're going into an area which is probably much more technical than most of your listeners would be interested in in hearing. But allow me to assure you that this is an extremely exact science. It's as exact as physics. We're essentially talking about geophysics.
+Well, it's true to some extent, but at the same time, we sort of compare the geochronology of radiometric dating with what is already known from sites all over the world. I mean, you know, this is you know we're going into an area which is probably much more technical than most of your listeners would be interested in hearing. But allow me to assure you that this is an extremely exact science. It's as exact as physics. We're essentially talking about geophysics.
 
 [02:38:57] Art Bell:  
 Okay. All right. Well, look, it has been incredible once again to have you on the program. You are an amazing person, Professor. Absolutely amazing, and I hope everybody will go, and I suspect many will, and take a good read of your books. And I want to thank you for being here tonight. And I guarantee we'll have you back again.
