@@ -79,7 +79,7 @@ Well, everybody's entitled to their own opinion. What I base my judgment about r
 So scientifically, it is not really controversial. In other words, it is sufficiently established as real.
 
 [00:10:57] Joseph McMoneagle:  
-Oh, I would think so. I think the people that balk at that idea are the ones who immediately raise the question of, well, you can't tell us how the information gets from one place to the other. So obviously, this isn't very good science, which is, of course - There's a lot of things in science that we don't know how it happens, but we do know it happens.
+Oh, I would think so. I think the people that balk at that idea are the ones who immediately raise the question of, well, you can't tell us how the information gets from one place to the other. So obviously, this isn't very good science, which is, of course, bunk. There's a lot of things in science that we don't know how it happens, but we do know it happens.
 
 [00:11:21] Art Bell:  
 Are you a natural psychic?
@@ -193,10 +193,10 @@ Wild ride, that's what we've got going on. Good morning. Joe McMoneagle is here.
 Well, all right, here we go. Joe, welcome back. You notice how I start with all the easy questions first?
 
 [00:22:27] Joseph McMoneagle:  
-Right.
+Right, I notice that.
 
 [00:22:30] Art Bell:  
-That is also of intense curiosity to me. And so you had a session with Robert Monroe on the life of Jesus. What did you find?
+But that is also of intense curiosity to me. And so you had a session with Robert Monroe on the life of Jesus. What did you find?
 
 [00:22:42] Joseph McMoneagle:  
 Well, it was kind of an interesting session in that there was a lot of interesting details about why there's a great deal of similarity between the man Jesus and some of the other prophets that have existed over the course of history.
