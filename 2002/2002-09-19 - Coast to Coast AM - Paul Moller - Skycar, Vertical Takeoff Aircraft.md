@@ -503,7 +503,7 @@ That's big.
 Between the two of them.
 
 [01:00:05] Art Bell:  
-Yeah, it's big. About 400 percent more.
+Yeah, it's big. About 400% more.
 
 [01:00:07] Paul Moller:  
 Right, and it's true of the aircraft engines produced today. They produce about a half a horsepower per pound. Some of them a little bit more than that, but never never one horsepower per pound. And we're we can operate at two.
@@ -1094,7 +1094,7 @@ Holy mackerel! That's our lifetimes. All right, I hope. Tom in Orlando, Florida,
 900 miles. 900 miles,
 
 [01:53:13] Paul Moller:  
-Which is interesting enough? You asked an earlier question. You know, would the big airplanes still be around? They would, but they would be flying the long distances because 80 percent of the flights today are less than 900 miles. So we could get rid of 80 percent of those flights, and then all of a sudden you could get to an airport and actually get on an airplane.
+Which is interesting enough? You asked an earlier question. You know, would the big airplanes still be around? They would, but they would be flying the long distances because 80% of the flights today are less than 900 miles. So we could get rid of 80% of those flights, and then all of a sudden you could get to an airport and actually get on an airplane.
 
 [01:53:33] Art Bell:  
 Well, hey, the way things are going for commercial airlines right now, you'll be lucky if there are any more of them flying in the skies by the time you get the air car off. True too. Do you plan to make, or has anybody even envisioned, Doctor? This is from Alberta, Canada. Something bigger, you know, like a bus version of the Skycar. I mean, if you can have a Skycar, can you have a sky bus?
@@ -1124,7 +1124,7 @@ There will be a certain amount that will. I think we can make some. We can make 
 So you think you'd be able to make a pretty good case for the environmentalists versus the present automobile setup that we've got right now? Right?
 
 [01:55:30] Paul Moller:  
-Because the automobile today is enough, and not a lot of people know that. But 90 percent of the emissions, actually over 90 percent of the emissions, occur in slow traffic or stopped in traffic. The automobile is actually pretty efficient. The modern car going down the highway at, you know, 60, 70 miles an hour, but it's terribly inefficient as a Skycar would be if it was idling. But there's no such a thing as idling with a sky car. You're either flying very fast or you're stopped and the engine's no longer running when you land on the ground. So we have a situation where the engine is a very low pollutant device in the first place, plus it's operated much more efficiently.
+Because the automobile today is enough, and not a lot of people know that. But 90% of the emissions, actually over 90% of the emissions, occur in slow traffic or stopped in traffic. The automobile is actually pretty efficient. The modern car going down the highway at, you know, 60, 70 miles an hour, but it's terribly inefficient as a Skycar would be if it was idling. But there's no such a thing as idling with a sky car. You're either flying very fast or you're stopped and the engine's no longer running when you land on the ground. So we have a situation where the engine is a very low pollutant device in the first place, plus it's operated much more efficiently.
 
 [01:56:09] Art Bell:  
 All right, Miles in Lubbock, Texas. Pretty good question. Miles says, "Hey, it's daylight. I want to check my cattle. Can I fly around the ranch at 15 or 20 miles an hour forward speed, or cruise over the hill to the next ranch at 80 to 100 miles away for coffee or whatever?"
