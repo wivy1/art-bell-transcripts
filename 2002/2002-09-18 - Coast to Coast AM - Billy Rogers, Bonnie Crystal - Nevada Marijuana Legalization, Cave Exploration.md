@@ -1266,7 +1266,7 @@ It starts to get really hot. The further down you go, but when you really take i
 Yes.
 
 [01:39:10] Bonnie Crystal:  
-We have only touched the very surface. We've only explored down to less than 0.2 percent of the 4,000 miles that it is to the center of the earth. We've the deepest hole in the earth is 7.5 miles deep, and it's a research project up in Russia's Kola Peninsula.
+We have only touched the very surface. We've only explored down to less than 0.2% of the 4,000 miles that it is to the center of the earth. We've the deepest hole in the earth is 7.5 miles deep, and it's a research project up in Russia's Kola Peninsula.
 
 [01:39:32] Art Bell:  
 Oh yes.
@@ -1736,7 +1736,7 @@ But they are monster machines. They take a lot of setup to bring them, and they 
 Bonnie, how much of the Earth have we explored? Are we getting near the end of it? I mean, is it where we almost know everything, or are we only at the beginning of our own Earth?
 
 [02:14:10] Bonnie Crystal:  
-We are less than a percent, less than one percent of the depth of the Earth has been explored. Although a lot of area on the surface has been explored, and probably a lot, most of it has been mapped, except for some areas of South America where they don't have topo maps. But the underground world, we have just barely scratched the surface. It's like you compare it to we know more about outer space than we do what's below our feet. Although we know a lot about what's below our feet, we haven't been to the places that are below our feet, and we can't see it.
+We are less than a percent, less than 1% of the depth of the Earth has been explored. Although a lot of area on the surface has been explored, and probably a lot, most of it has been mapped, except for some areas of South America where they don't have topo maps. But the underground world, we have just barely scratched the surface. It's like you compare it to we know more about outer space than we do what's below our feet. Although we know a lot about what's below our feet, we haven't been to the places that are below our feet, and we can't see it.
 
 [02:14:49] Art Bell:  
 Okay. Well, you've been down perhaps lower than any living human being, or very close. Now, you know there are a lot of people have theories that there have been civilizations on Earth before modern man, and when I say that, I mean that achieved some level of technological development that we don't imagine today. If that were true, Bonnie, there might be artifacts or suggestions of that far beneath the Earth. That, for one reason or another, geologically, God knows what went on in the Earth. You know, big asteroids hit, things happened. That might be, in other words, artifacts that might be found underground that would not be so easily explained. Have you run into any?
