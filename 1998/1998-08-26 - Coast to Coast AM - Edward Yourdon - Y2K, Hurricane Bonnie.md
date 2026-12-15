@@ -671,10 +671,10 @@ I plan on taking a month vacation. Seriously.
 Are you serious?
 
 [01:15:25] Edward Yourdon:  
-I mean, actually, this is very serious. I mean, you look at this situation and you think, well, if I'm lucky, it's only going to be messed up for a couple of days. But you know, it could be a month. Yeah, it could even be a year.
+I mean, actually, this is very serious. I mean, you look at this situation and you think, well, if I'm lucky, it's only going to be messed up for a couple of days. But you know, it could be a month.
 
 [01:15:38] Art Bell:  
-I mean, there's only two ways. This signal has to go from here to Oregon, Oregon back to New Jersey, New Jersey up to what they call Big Bird, and then down to radio stations, which wouldn't be broadcasting without electricity anyway. But-
+Yeah, it could even be a year. I mean, there's only two ways. This signal has to go from here to Oregon, Oregon back to New Jersey, New Jersey up to what they call Big Bird, and then down to radio stations, which wouldn't be broadcasting without electricity anyway. But-
 
 [01:15:51] Edward Yourdon:  
 Right.
