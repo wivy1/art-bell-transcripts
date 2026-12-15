@@ -448,7 +448,13 @@ No, I haven't ever interviewed him.
 Oh, I think that'd be a fun interview. I'd love to hear you interview him.
 
 [00:40:04] Art Bell:  
-Really? Yeah. You think I'd do all right in that?
+Really?
+
+[00:40:04] Caller 10:  
+Yeah.
+
+[00:40:04] Art Bell:  
+You think I'd do all right in that?
 
 [00:40:08] Caller 10:  
 Yeah, I think you guys would be a good team. I think it'd work.
