@@ -854,7 +854,7 @@ Could be.
 And I know who to be coming from too.
 
 [01:14:15] Evelyn Paglini:  
-But the only 15 percent is here in the physical. Eighty-five percent is in the astral. But what the 15 percent that you can use right here is just tremendous. Health and well-being and happiness can be enhanced by using the mirror and the mirror of the mind in order to work on rebuilding, revitalizing, rejuvenating the body.
+But the only 15% is here in the physical. 85% is in the astral. But what the 15% that you can use right here is just tremendous. Health and well-being and happiness can be enhanced by using the mirror and the mirror of the mind in order to work on rebuilding, revitalizing, rejuvenating the body.
 
 [01:14:44] Art Bell:  
 That seems a moral goal.
@@ -1409,7 +1409,7 @@ Most Americans wouldn't believe this.
 Oh, I think they would now. The last few years, they are seeing the exposure, okay, of natural magic and shamanism, and those pure people that are going to strive for spirituality, making themselves one with nature and the elements.
 
 [01:58:06] Art Bell:  
-Well, Father Malachi Martin, when he was alive and on this program, said that evil was increasing exponentially in the world. He couldn't keep up with it. He used to name the number of exorcisms that went on in his region alone, and it was up like 800 percent, 800 percent. And you know, to believe some of it, then maybe you've got to believe all of it. And I wonder, if Father Malachi Martin was talking about covens or some covens, or I don't know.
+Well, Father Malachi Martin, when he was alive and on this program, said that evil was increasing exponentially in the world. He couldn't keep up with it. He used to name the number of exorcisms that went on in his region alone, and it was up like 800%, 800%. And you know, to believe some of it, then maybe you've got to believe all of it. And I wonder, if Father Malachi Martin was talking about covens or some covens, or I don't know.
 
 [01:58:38] Evelyn Paglini:  
 He was talking about covens. He was talking about societies out there that have, again, been around for centuries, and what they do is they definitely practice the dark side of magic, and they are very proficient at it because they have had those centuries where they have been so secret, where no one has known about them, and so they have, let's say, fine-tuned their trade.
@@ -1442,7 +1442,7 @@ If they would send $1 for postage and handling,
 Right?
 
 [02:00:29] Evelyn Paglini:  
-They're going to get 10 percent off their first order.
+They're going to get 10% off their first order.
 
 [02:00:31] Art Bell:  
 Okay.
