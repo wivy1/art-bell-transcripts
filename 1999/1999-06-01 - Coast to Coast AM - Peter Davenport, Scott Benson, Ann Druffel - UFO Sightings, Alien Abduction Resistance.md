@@ -1323,7 +1323,7 @@ Yes.
 It's available nationwide, I guess in bookstores. Is that true?
 
 [01:27:08] Ann Druffel:  
-It's available in Barnes and Noble, in Borders, in other bookstores, on `Amazon.com`, on `RandomHouse.com`.
+It's available in Barnes and Noble, in Borders, in other bookstores, on `amazon.com`, on `randomhouse.com`.
 
 [01:27:16] Art Bell:  
 Okay, and we have links up.
@@ -1332,7 +1332,7 @@ Okay, and we have links up.
 Available widely.
 
 [01:27:19] Art Bell:  
-Right. If you want to go to my website, folks, we have links up, and you can just jump across, of course, and to `Amazon.com`, for example, and get the book. How has your book been received, Ann?
+Right. If you want to go to my website, folks, we have links up, and you can just jump across, of course, and to `amazon.com`, for example, and get the book. How has your book been received, Ann?
 
 [01:27:32] Ann Druffel:  
 It has been received very well by the public. It's selling well both in Britain and in the United States. It's out in a British edition also.
@@ -2601,7 +2601,7 @@ How to Defend Yourself Against Alien Abduction.
 In bookstores now, and if they don't have it, bug them until they get it, huh?
 
 [02:30:07] Ann Druffel:  
-And they can get it on `RandomHouse.com` or `Amazon.com` as well.
+And they can get it on `randomhouse.com` or `amazon.com` as well.
 
 [02:30:13] Art Bell:  
 And we have links on my website. All right, Ann, bless your heart. Thank you for being here, and thank you for being such a trooper in the middle of the night.

@@ -884,13 +884,13 @@ Alan Mesher's book is the T Zone. Alan, what is your book? Is it virtually an in
 The T in T Zone stands for transformation, and it's really the necessary steps one has to take to transform their lives. And in the book, we talk about the horizontal and the vertical scale of life, and the T Zone relates to the vertical scale, which is a scale of fulfillment, while the horizontal scale is a scale of material success. We need both to have a good life. And transformation occurs when we walk through the fire, so that we can rise in the light. So transformation is about walking through the fire. What does it take to go and turn the internal negatives into positives? What does it take to be able to harness the power, move forward? What does it take to free you from the past? This book is about answering all those questions. And what does it take to accelerate your evolution? What does it take to be whole? What does it take to be loving? That's what the transformation-
 
 [01:32:27] Art Bell:  
-There's a lot to tackle in a book. Is it available generally nationwide? `Amazon.com` or what?
+There's a lot to tackle in a book. Is it available generally nationwide? `amazon.com` or what?
 
 [01:32:34] Alan Mesher:  
-It's available on `Amazon.com`. It's available on my website, which is `thetzone.com`, and it's available at Barnes & Noble stores. If they don't carry it, they can special order it for you. It can be virtually ordered through any bookstore.
+It's available on `amazon.com`. It's available on my website, which is `thetzone.com`, and it's available at Barnes & Noble stores. If they don't carry it, they can special order it for you. It can be virtually ordered through any bookstore.
 
 [01:32:49] Art Bell:  
-Excellent. All right. Yeah, we've got a link to the T Zone website on my website, so people just go where they usually go and hop right over. Look for your name and hop right over, or go to `Amazon.com` and-
+Excellent. All right. Yeah, we've got a link to the T Zone website on my website, so people just go where they usually go and hop right over. Look for your name and hop right over, or go to `amazon.com` and-
 
 [01:33:01] Alan Mesher:  
 Or if they want to order it directly from me and get a signed copy, they can.
