@@ -1032,7 +1032,19 @@ And we've been told where items are that we that one of us might be looking for.
 Ah, and in fact, the next voice indicates that the child that's speaking this saw what it was that was recording its voice.
 
 [01:22:01] Art Bell:  
-Oh, really? All right. What is the next one? All right. Well, this one. This is number four. This is also from a mausoleum, right? And this, I had left the recorder upstairs. I just realized what it says, "Maws kid," and I just realized what that means. You had that written here. Mausoleum kid is what that means. Right.
+Oh, really? All right. What is the next one?
+
+[01:22:05] Brendan Cook:  
+All right. Well, this one. This is number four. This is also from a mausoleum.
+
+[01:22:10] Art Bell:  
+Right?
+
+[01:22:10] Brendan Cook:  
+And this, I had left the recorder upstairs.
+
+[01:22:14] Art Bell:  
+I just realized what it says, "Maws kid," and I just realized what that means. You had that written here. Mausoleum kid is what that means. Right.
 
 [01:22:23] Brendan Cook:  
 That's right.
