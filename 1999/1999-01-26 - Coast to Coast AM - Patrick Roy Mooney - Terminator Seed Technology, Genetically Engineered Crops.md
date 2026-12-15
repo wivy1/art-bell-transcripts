@@ -333,10 +333,10 @@ Do you think that perhaps they are spraying this web-type substance to use as a 
 Well, if you listened to the show last night, it sure sounds that way, doesn't it?
 
 [00:37:33] Caller 5:  
-It does. I didn't get to hear your show till today. I had recorded it last night, and I was just
+It does. I didn't get to hear your show till today. I had recorded it last night, and I was just blown away.
 
 [00:37:38] Art Bell:  
-Blown away. Yes, I know.
+Yes, I know.
 
 [00:37:40] Caller 5:  
 My sister, she lives in Georgia, and she has been very, very sick for quite some time.
