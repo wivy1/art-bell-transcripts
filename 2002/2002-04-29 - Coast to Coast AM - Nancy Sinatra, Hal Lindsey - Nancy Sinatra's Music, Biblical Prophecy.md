@@ -1960,44 +1960,5 @@ And likewise, I really enjoy it, Art. Thank you.
 [03:50:53] Art Bell:  
 Thank you, Hal, and good night. Good night. All right, that's it for now, folks. That was Hal Lindsey, an amazing man, no matter where you are in the spectrum, and I'm pretty far out of the strictly religious spectrum, way far out probably. I cannot ignore, nor will I ignore on this program, the possibility that people like Hal Lindsey are absolutely right. When you look at the signs and you listen to the news on a daily basis, it's all coming down just the way it was written. Something you've got to objectively observe and consider, as I am from the high deserts. I'm Art Bell. Good night. Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505. Or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
-[03:54:00] Jason Walker:  
-Network News. I'm Jason Walker. Within a few hours, the Israeli cabinet could make a decision on that UN fact-finding mission to Jenin. UN spokesman Stephane Dujarric says they have specialists from all fields needed for this mission.
-
-[03:54:19] Stephane Dujarric:  
-If you look at the people there on the mission, they cover a huge spectrum: humanitarian, legal, police, and military. We want to gather the facts about the events in Jenin. No one is going to go to the region with any preconceived notions of what happened.
-
-[03:54:40] Jason Walker:  
-Well, Israel though says people on that team do not have the necessary military expertise to assess the actions of Israeli soldiers. British Foreign Secretary Jack Straw says Israel should not try to hide anything.
-
-[03:54:53] Jack Straw:  
-Israel must cooperate without delay with the UN team in order to establish the facts. The Israeli government itself has claimed that its action in Jenin was necessary and proportionate. If this is so, they have nothing to fear and much to gain from such a fact-finding mission composed of such distinguished and internationally respected individuals.
-
-[03:55:12] Jason Walker:  
-Palestinians claim that Israeli troops slaughtered civilians during a three-week assault on the refugee camp in Jenin. Israel denies the accusation. As the impasse continues, Palestinians now calling for a full-scale investigation. This is USA Radio News. City leaders in Los Angeles marking the tenth anniversary of the riots that devastated parts of South Central L.A. President Bush says the city has recovered from that bloodshed and destruction.
-
-[03:56:41] George W. Bush:  
-The violence and the lawlessness always affects the most poor. Always hurts the weakest. And yet, out of this violence and ugliness came new hope.
-
-[03:56:55] Jason Walker:  
-Bush telling community leaders, education is the key.
-
-[03:56:59] George W. Bush:  
-I like to put it this way: reading is the new civil right. Because if you can't read, you cannot possibly be educated, and if you're not educated, you can't succeed.
-
-[03:57:08] Jason Walker:  
-The recovery process continues in Maryland, where a deadly twister hit Sunday. Experts say the winds reached 260 miles per hour. Major power outage in Jacksonville, Florida. More than one million residents affected. Branches getting tangled with power lines, and a power plant fire. The culprits. This is USA Radio News. As the internet grows, it also means more chances of cyberspace fraud. Kathy Culpepper explains.
-
-[03:58:08] Kathy Culpepper:  
-Virginia Tech consumer specialist Melissa Chase has some advice for how to keep from getting cheated when you buy online.
-
-[03:58:14] Melissa Chase:  
-Recommendation for people using online auctions would be to use a third-party service such as an escrow that handles your money for you and holds the money until the product is shipped and then they pay the vendor. So that may cut down on some of the problems with not receiving items that you have ordered.
-
-[03:58:30] Kathy Culpepper:  
-Chase also warns that what you buy sight unseen online may not be what you expected when your package arrives.
-
-[03:58:36] Jason Walker:  
-The leader of the largest diocese in the nation has been hospitalized for a blood clot in his lungs. Cardinal Roger Mahony in Los Angeles listed in good condition. Meanwhile, hundreds of priests have gathered in New York. They're discussing last week's meetings between American cardinals and Pope John Paul. Jason Walker with news on the USA Radio Network.
-
 [03:59:01] Art Bell:  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
