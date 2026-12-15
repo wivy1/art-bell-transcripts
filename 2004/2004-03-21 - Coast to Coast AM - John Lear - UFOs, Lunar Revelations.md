@@ -809,7 +809,7 @@ But not without a price.
 Oh yeah,
 
 [01:16:38] Art Bell:  
-Not without a big price. Somebody sent me an email that I want to read to you and see if you have a response to it. Abductions occur on a daily basis throughout the United States to at least 10 percent of the population. That was said to be a quote from you. This person says, "Do the math. 10 percent of the current U.S. population is about 28 million. If that many have been abducted over the past 50 years, that comes to 560,000 per year on average. That averages to 46,666 per month, which comes to about 1,555 a day. And none of them raise a red flag anywhere. Are there 1,555 craft taking one person each day for a period of 50 years? Nobody noticed.
+Not without a big price. Somebody sent me an email that I want to read to you and see if you have a response to it. Abductions occur on a daily basis throughout the United States to at least 10% of the population. That was said to be a quote from you. This person says, "Do the math. 10% of the current U.S. population is about 28 million. If that many have been abducted over the past 50 years, that comes to 560,000 per year on average. That averages to 46,666 per month, which comes to about 1,555 a day. And none of them raise a red flag anywhere. Are there 1,555 craft taking one person each day for a period of 50 years? Nobody noticed.
 
 [01:17:23] John Lear:  
 Yes.
@@ -1208,7 +1208,7 @@ No, I think I can understand where the problem arises because some of the footag
 The place that you begin to differ is with respect to what they saw when they got there. That's right. Do you suppose, John, that there was knowledge of what was on the moon before the astronauts reached the moon?
 
 [01:40:07] John Lear:  
-Yes, because what happened is when they sent the first ships there, you know, they couldn't get it right. They either missed it or they crashed in the moon. And the reason was is because they didn't realize the true gravity of the moon. Everybody accepts that it's one sixth that of Earth, but it's not. It's 64 percent. And when they got that right, then they started getting everything the rest right. But the thing is, they couldn't tell that to the public. The fact that it has only six that has 64 percent instead of one sixth is the reason when you saw pictures of the astronauts jumping, they could at best do a foot, maybe 18 inches. But and then when they went on walks, you know, they were just simply tired, lugging that equipment because they you know essentially more than half the gravity of Earth. And there is an atmosphere on the moon. It's equal to about 18,000 feet on Earth. As a matter of fact, they could have taken off their helmets and breathed for a little while.
+Yes, because what happened is when they sent the first ships there, you know, they couldn't get it right. They either missed it or they crashed in the moon. And the reason was is because they didn't realize the true gravity of the moon. Everybody accepts that it's one sixth that of Earth, but it's not. It's 64%. And when they got that right, then they started getting everything the rest right. But the thing is, they couldn't tell that to the public. The fact that it has only six that has 64% instead of one sixth is the reason when you saw pictures of the astronauts jumping, they could at best do a foot, maybe 18 inches. But and then when they went on walks, you know, they were just simply tired, lugging that equipment because they you know essentially more than half the gravity of Earth. And there is an atmosphere on the moon. It's equal to about 18,000 feet on Earth. As a matter of fact, they could have taken off their helmets and breathed for a little while.
 
 [01:41:12] Art Bell:  
 Oh my God! I've never heard that before. Certainly, we cannot see any atmosphere on the moon, can we?
@@ -2165,7 +2165,7 @@ No, I think that what they did was, you saw that, really. Now, I mean, did the o
 Huh.
 
 [03:09:37] John Lear:  
-It was part of the plan to keep things secret. In other words, when they went, they didn't tell them, "Hey, you're going to see these great big structures, so you got to keep your mouth shut.
+It was part of the plan to keep things secret. In other words, when they went, they didn't tell them, "Hey, you're going to see these great big structures, so you got to keep your mouth shut."
 
 [03:09:47] Art Bell:  
 Yeah, I'm just a talk show host, John. But when I hear an answer like that from Mitchell, I go, that's not possible. You were on the moon. You were there. You put your feet on the moon. You walked on the moon. You have to know what it felt like and like what it was and in your surroundings. It can't all be sort of a weird memory for you. It just can't be. It can't be. It's the biggest event of your life and of a lot of lives on the planet. You have to remember. But no, I mean that's too bizarre. So anyway, maybe you're on to it. I mean, maybe they did see all of this and maybe they were programmed out of it, and you believe that this antenna is a transmitter of souls, both sending the new ones and receiving the ones that expire.
