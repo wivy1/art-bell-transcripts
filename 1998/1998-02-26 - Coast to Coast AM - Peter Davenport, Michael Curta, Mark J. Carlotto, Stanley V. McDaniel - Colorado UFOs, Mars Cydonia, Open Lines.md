@@ -230,7 +230,7 @@ And that's really unusual. He had to be fairly close to that thing if he experie
 Way, way too close, I'm sure, in his opinion.
 
 [00:22:40] Michael Curta:  
-Yeah, I'm sure. And we haven't been able to get any more reports on that. But again, it sounds like another object, and for it to be seen at high noon in the daylight sky is is kind of unusual. Also, brings back the, I believe it was Texas. They caught some videotape a while back of a object during the daylight hours coming in
+Yeah, I'm sure. And we haven't been able to get any more reports on that. But again, it sounds like another object, and for it to be seen at high noon in the daylight sky is kind of unusual. Also, brings back the, I believe it was Texas. They caught some videotape a while back of a object during the daylight hours coming in
 
 [00:23:04] Art Bell:  
 El Paso.
@@ -848,7 +848,7 @@ Right.
 And let it go at that.
 
 [01:17:51] Mark J. Carlotto:  
-But administrations change, and perhaps I'm not saying that this is is true or I believe in it, but it's an alternative scenario, and it gives them a way of offline, looking at these pictures and sort of you know figuring it out, giving them a little you know a little breathing room rather than having things coming in real time and having to think, you know on their feet you know what's going on here.
+But administrations change, and perhaps I'm not saying that this is true or I believe in it, but it's an alternative scenario, and it gives them a way of offline, looking at these pictures and sort of you know figuring it out, giving them a little you know a little breathing room rather than having things coming in real time and having to think, you know on their feet you know what's going on here.
 
 [01:18:19] Art Bell:  
 If I was in possession of photographs that showed this object was not at all natural, I would think very, very hard before I released them.

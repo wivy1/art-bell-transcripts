@@ -113,7 +113,7 @@ Okay, now the picture that I saw, the one that we've got up there right now. Wha
 That is from the end of the story. This is just the first stage of this story. That's why we're on the air. I wouldn't come to you with what too many of your listeners would be a mere light in the sky. I mean, I'm talking two pros out there.
 
 [00:11:30] Art Bell:  
-Yeah, no, no, no. What we've got up there, folks, is a daylight shot. A daylight shot of a UFO. It's remarkable. It's not, of course, the best quality. We're going to get a better quality one up there here shortly. But look here. This is a very, very, very serious a photograph from Gulf Breeze. It's daytime. Feel it. There's reference. You can see the thing is is off the ground, off the water. Actually, I mean, this is pretty serious. It's just you're taken from a taken from video, folks. That's right. Snappy, done very quickly.
+Yeah, no, no, no. What we've got up there, folks, is a daylight shot. A daylight shot of a UFO. It's remarkable. It's not, of course, the best quality. We're going to get a better quality one up there here shortly. But look here. This is a very, very, very serious a photograph from Gulf Breeze. It's daytime. Feel it. There's reference. You can see the thing is off the ground, off the water. Actually, I mean, this is pretty serious. It's just you're taken from a taken from video, folks. That's right. Snappy, done very quickly.
 
 [00:12:08] Whitley Strieber:  
 This is this video. That that sighting started a whole wave of sightings. The next night, we were out on the beach again.

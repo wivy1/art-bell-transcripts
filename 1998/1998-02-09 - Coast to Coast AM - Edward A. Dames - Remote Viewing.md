@@ -461,7 +461,7 @@ It's remarkable. Is there now life on or in Mars?
 There is something that I don't want to talk about because it's a little bit too far out, even for this venue. But there are robots there. There are robots that are for all intents and purposes sentient, and they belong to another race that is not necessarily on Mars. They are there. They're running operations.
 
 [00:59:22] Art Bell:  
-Huh. Is that what we somehow are not going to be allowed to connect with? Is is that why we are in effect being restricted?
+Huh. Is that what we somehow are not going to be allowed to connect with? Is that why we are in effect being restricted?
 
 [00:59:36] Ed Dames:  
 Yes. Yes. There are wardens.
@@ -539,7 +539,7 @@ All right, Dick from Hawaii asks the following: Why did other viewers talk of go
 Actually, being there is that is this like astral travel or something like that? Is that what? Well,
 
 [01:07:10] Art Bell:  
-I think he's saying that others talk of actually going to the target, as in being there, versus TRV, which teaches you to collect impressions. Is is there a delineation there?
+I think he's saying that others talk of actually going to the target, as in being there, versus TRV, which teaches you to collect impressions. Is there a delineation there?
 
 [01:07:22] Ed Dames:  
 I think that what the individual is referring to is something like astral travel, where one's where part of oneself is really somewhere else. Our techniques are-we're downloading patterns of information. Think of all things in the universe existing as a pattern, and in terms of a field. Right now, there are radio waves going through us all the time, as you know, many different frequencies. If one has a radio receiver, that's not good enough. You have to tune in to a specific frequency, and you have to be able to download that, demodulate it, and tune into a specific frequency and a signal. That's what we do. We use our minds to tune into specific patterns, and then we use a pen, plain white paper, and a certain. In about an hour, we gain very close contact with the target, and objectify data in terms of words, sketches, and that's all that we do. We're not going anywhere at all. We're plugging into this field.
@@ -1205,7 +1205,7 @@ Oh boy!
 It actually proceeds away from that that chamber, goes under the desert sand, does a dog leg, and proceeds to one of the pyramids. That was a surprise to me.
 
 [01:53:12] Art Bell:  
-It's it brings a lot of things home for me. Believe me, a lot of us believe that that that tunnel is indeed there. West of the Rockies, you're on the air with Major Ed Dames. Hello.
+It's it brings a lot of things home for me. Believe me, a lot of us believe that that tunnel is indeed there. West of the Rockies, you're on the air with Major Ed Dames. Hello.
 
 [01:53:23] Caller 9 (Gale):  
 Hi, this is Gale in California.

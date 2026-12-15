@@ -395,7 +395,7 @@ It would be twice as good as we got from Viking, which was over a thousand miles
 Yeah, but if we were able to get a 150 mile direct look down at Cydonia, our picture would be fabulous.
 
 [00:25:06] Richard C. Hoagland:  
-It would be fabulous, and see, this is where how this geometry works. This orbit, of course, is is fixed in space in terms of its orientation, left and right. But in terms of the way that ellipse is slowly sliding around Mars in north south direction,
+It would be fabulous, and see, this is where how this geometry works. This orbit, of course, is fixed in space in terms of its orientation, left and right. But in terms of the way that ellipse is slowly sliding around Mars in north south direction,
 
 [00:25:25] Art Bell:  
 Right,

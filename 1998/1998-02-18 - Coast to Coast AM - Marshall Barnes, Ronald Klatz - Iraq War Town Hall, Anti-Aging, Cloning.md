@@ -1910,7 +1910,7 @@ Well, I hope not, Art. But who knows? Certainly, your guests would know better t
 But you are politically savvy enough to understand.
 
 [02:48:05] Ronald Klatz:  
-I do understand, and I think that that is something that needs to be that needs to be concerned to all of us. And the solution is is for the public to become more involved and more aware and you know practice this democracy that we have. I you know if in fact we do live in a democracy, then it's up to us to police ourselves because we get whatever we're willing to accept from our government.
+I do understand, and I think that that is something that needs to be that needs to be concerned to all of us. And the solution is for the public to become more involved and more aware and you know practice this democracy that we have. I you know if in fact we do live in a democracy, then it's up to us to police ourselves because we get whatever we're willing to accept from our government.
 
 [02:48:30] Art Bell:  
 Doctor, a lot of people are going to want information that you've been dispensing tonight. There are various ways they can do that. One is to go to my website, go down to the good doctor's name, click on the link, go over to his website, and read. Another is to make a phone call. Would you give us that number again, please?

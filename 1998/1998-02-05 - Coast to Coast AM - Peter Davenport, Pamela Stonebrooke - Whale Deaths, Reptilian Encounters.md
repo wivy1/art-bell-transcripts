@@ -443,7 +443,7 @@ Ah.
 And then the producer started asking me questions. In fact, I have the whole transcript of my Strange Universe interview. I made a point to get it before I wrote my book, because what they edited, it will clearly show that it was kind of like a 60 Minutes deception tape where they really make it look like you're an idiot and sensationalize everything you're saying without using the substance of what you're.
 
 [00:53:30] Art Bell:  
-Well, now let us at least be fair. You've got to admit that your story, you know, even told straight, is is absolutely sensational.
+Well, now let us at least be fair. You've got to admit that your story, you know, even told straight, is absolutely sensational.
 
 [00:53:41] Pamela Stonebrooke:  
 It is, but you know, the thing is, Art, and since I had this experience and went public with it, I can't tell you how many letters and emails I've received from people having the same experience. Well, you know, the night that I was on,
@@ -1148,7 +1148,7 @@ Sure. Well, and the thing is, we've got to have an allowance policy here if we'r
 Well, look, just give us a little tease about these items that have occurred, things that have occurred to you since the last time we spoke.
 
 [01:31:54] Pamela Stonebrooke:  
-All right. Well, all right. I'm going to share a couple of things. I've met a couple women who went public years ago when it wasn't quite as safe to do so. I mean, you have to understand. I believe that the UFO cover up is probably one of the most profound cover ups that we will ever face, and I know why because the ramifications of disclosure are so huge. We're talking religious, economic, political-you name it. Everything is going to crumble. So, so as far as our shadow government, because I don't even think our government is is aware of what's really going on. But as far as they're concerned, they have to do anything in their power to keep this quiet. And there have been a couple of women that I know, one one in particular, and I'm not going to use any names because I don't want to divulge who they are because I know that this one woman has been absolutely terrorized by the military. In fact, over a dozen of her neighbors have witnessed her being abducted by the military and interrogated, and I'm-I just want you to know that it's really going on.
+All right. Well, all right. I'm going to share a couple of things. I've met a couple women who went public years ago when it wasn't quite as safe to do so. I mean, you have to understand. I believe that the UFO cover up is probably one of the most profound cover ups that we will ever face, and I know why because the ramifications of disclosure are so huge. We're talking religious, economic, political-you name it. Everything is going to crumble. So, so as far as our shadow government, because I don't even think our government is aware of what's really going on. But as far as they're concerned, they have to do anything in their power to keep this quiet. And there have been a couple of women that I know, one one in particular, and I'm not going to use any names because I don't want to divulge who they are because I know that this one woman has been absolutely terrorized by the military. In fact, over a dozen of her neighbors have witnessed her being abducted by the military and interrogated, and I'm-I just want you to know that it's really going on.
 
 [01:33:11] Art Bell:  
 Abducted by the military and interrogated about an experience she had.
@@ -1940,7 +1940,7 @@ Yes, I'm sorry.
 You know, in Area 51, the alien interview, they showed this creature, like a typical, you know, the large, yeah, the a large eyes and the very small mouth, and not like your guy at all.
 
 [02:03:05] Pamela Stonebrooke:  
-Well, I saw the greys as well, and I can tell you that that that video looks very real to me. I haven't seen the whole video. I just saw the snips. In fact, I would love a copy of that. I'll make you a trade. I'll burn you a CD for a copy of that. Of the alien 51. I'd love to see that.
+Well, I saw the greys as well, and I can tell you that that video looks very real to me. I haven't seen the whole video. I just saw the snips. In fact, I would love a copy of that. I'll make you a trade. I'll burn you a CD for a copy of that. Of the alien 51. I'd love to see that.
 
 [02:03:23] Art Bell:  
 Area 51. Be all right. I think we can work something out.

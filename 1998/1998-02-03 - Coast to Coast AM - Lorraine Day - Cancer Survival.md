@@ -610,7 +610,7 @@ Well, you know the thing that we have to really say there are all sorts of diets
 Yep.
 
 [00:50:04] Lorraine Day:  
-I tried some of that at the beginning, and I had some pretty horrible experiences. That some other show I can go into. They were really very frightening. I realized that that that was not the way for me to get well, and so I again I went back. Really, I went back to how we were meant to eat in the beginning, to the Bible, and found out there.
+I tried some of that at the beginning, and I had some pretty horrible experiences. That some other show I can go into. They were really very frightening. I realized that that was not the way for me to get well, and so I again I went back. Really, I went back to how we were meant to eat in the beginning, to the Bible, and found out there.
 
 [00:50:28] Art Bell:  
 Doctor, what do you go through in terms of withdrawal? I mean, I eat meat, I drink coffee, I drink wine. I was told red wine was good for me. If I were to start getting a lot of sun, eliminate the stress from my life, I'd probably wouldn't be working. Ten glasses of water a day, glasses of carrot juice, four glasses of green leafy vegetables, and so much more. Do you go through? I'm sure you must go through a very serious withdrawal.
