@@ -2133,10 +2133,10 @@ Right. You made reference to that.
 Yes. Earlier, it's hard for me to imagine that we'll ever be able to create measurements of that sort. But do I believe that the underlying reality is like that? Yeah, I do. I really do. I really do believe that things can be in this strange mixture of being both one way and another, being in one place and another.
 
 [02:43:01] Art Bell:  
-All
+All right.
 
 [02:43:01] Brian Greene:  
-Right, that is the underlying.
+That is the underlying.
 
 [02:43:02] Caller 14:  
 It is within possibilities.
