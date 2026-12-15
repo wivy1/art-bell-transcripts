@@ -1912,22 +1912,10 @@ I'm calling from Memphis, Tennessee. Memphis, all right.
 Memphis,
 
 [02:26:53] Caller 6:  
-Tennessee. Yes. Yes. By the way, I wanted to mention Art Bell. You got a great show going on, man. I just recently started listening to it. It's the best
-
-[02:27:00] Malachi Martin:  
-Show on the face of this earth.
-
-[02:27:01] Caller 6:  
-It's
-
-[02:27:01] Malachi Martin:  
-Pretty
-
-[02:27:02] Caller 6:  
-Good. It really
+Tennessee. Yes. Yes. By the way, I wanted to mention Art Bell. You got a great show going on, man. I just recently started listening to it. It's the best show on the face of this earth. It's pretty good.
 
 [02:27:03] Malachi Martin:  
-Is. Nobody has done this thing. Only Art Bell.
+It really is. Nobody has done this thing. Only Art Bell.
 
 [02:27:06] Art Bell:  
 Stop, stop.
@@ -1936,22 +1924,16 @@ Stop, stop.
 Yeah.
 
 [02:27:07] Art Bell:  
-All right. And anything else you want to ask? No,
+All right. And anything else you want to ask?
 
 [02:27:09] Caller 6:  
-I just want to ask about the Dante. I just want
+No, I just want to ask about the Dante. I just want to. It's very enlightening.
 
 [02:27:12] Malachi Martin:  
-To. Is they enlightening? And I'll tell you something, caller. Too, if you if you do read that, do read in the Italian or the English.
+And I'll tell you something, caller. Too, if you if you do read that, do read in the Italian or the English.
 
 [02:27:19] Caller 6:  
-I read
-
-[02:27:19] Malachi Martin:  
-In the
-
-[02:27:19] Caller 6:  
-English.
+I read in the English.
 
 [02:27:20] Malachi Martin:  
 Okay, it doesn't matter. In double Dutch, it it's just as good. If you read it and cultivate him, you'll find that you you begin to get great instruction from it. Do you understand me? And enlightenment, and encouragement too. Right. Enlightenment above all. You begin to understand human frailty and human goodness and God's justice and that sort of business. You know.
