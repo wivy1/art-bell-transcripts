@@ -2429,6 +2429,3 @@ Well, you know I can't get it out of my mind, so I'm going to say aloha and God 
 
 [02:54:07] Art Bell:  
 Good night, Dorian. Thank you. From the high desert. Good night, America.
-
-[02:54:44] Unknown Speaker 3:  
-Weisel.
