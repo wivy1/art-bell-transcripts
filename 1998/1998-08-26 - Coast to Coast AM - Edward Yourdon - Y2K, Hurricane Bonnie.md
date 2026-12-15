@@ -1535,7 +1535,7 @@ Right, because the social security comes out on the third.
 Thank you. It's way out of your area of expertise, and I don't know whose area it is in. But civilization really does seem to hang by kind of a thin thread, Ed.
 
 [02:28:56] Edward Yourdon:  
-Well, that's the you know the pessimistic view, and I think we all have our pessimistic moments. There are the optimists who say that when things get rough, people pull together, as I'm sure they are in North Carolina right now to help each other out. And you know, I hope that does turn out to be the level of problem very different and more pervasive than anything we've had to face before, and that's going to try people's patience. By the way, you're also going to find people using year 2000 as an excuse for what they're having. This is already beginning to happen as well.
+Well, that's the you know the pessimistic view, and I think we all have our pessimistic moments. There are the optimists who say that when things get rough, people pull together, as I'm sure they are in North Carolina right now to help each other out. And you know, I hope that does turn out to be the case. But we may be facing a level of problem very different and more pervasive than anything we've had to face before, and that's going to try people's patience. By the way, you're also going to find people using year 2000 as an excuse for what they're having. This is already beginning to happen as well.
 
 [02:29:34] Art Bell:  
 Yeah, I'm sure that's true. I would have got my check in the mail to you, except that my poor old computer broke down because of that nasty old Y2K problem.
