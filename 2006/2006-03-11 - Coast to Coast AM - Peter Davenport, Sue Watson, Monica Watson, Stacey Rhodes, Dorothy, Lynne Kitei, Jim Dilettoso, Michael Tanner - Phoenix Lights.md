@@ -644,10 +644,16 @@ So coming up, we've got a couple of witnesses actually to what actually happened
 That's right, my daughter Monica.
 
 [00:50:17] Art Bell:  
-And also, so Sue and Monica and Stacey Rhodes. And are all of you, Stacey, are you in Phoenix? No, I'm in Tucson, Arizona. Tucson. Okay. We've got a little crackle on the line from there. Yeah, we're trying to get
+And also, so Sue and Monica and Stacey Rhodes. And are all of you, Stacey, are you in Phoenix?
+
+[00:50:25] Stacey Rhodes:  
+No, I'm in Tucson, Arizona.
+
+[00:50:27] Art Bell:  
+Tucson. Okay. We've got a little crackle on the line from there.
 
 [00:50:31] Sue Watson:  
-Rid of it here.
+Yeah, we're trying to get rid of it here.
 
 [00:50:32] Art Bell:  
 I see. All right. Well, let us begin then, Peter. Why don't you do the interview, Sue? You're first.
