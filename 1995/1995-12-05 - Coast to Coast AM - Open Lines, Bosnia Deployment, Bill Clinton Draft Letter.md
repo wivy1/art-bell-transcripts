@@ -1103,40 +1103,22 @@ All right. Thank you very much. Why would you give away what you just negotiated
 Yeah.
 
 [01:20:29] Art Bell:  
-Sorry. Hello. This
+Sorry. Hello.
 
 [01:20:30] Caller 17 (Ken):  
-Is Ken from Cincinnati.
+This is Ken from Cincinnati.
 
 [01:20:31] Art Bell:  
 Hello, Ken.
 
 [01:20:33] Caller 17 (Ken):  
-Getting you on WJR
-
-[01:20:34] Art Bell:  
-In
-
-[01:20:34] Caller 17 (Ken):  
-Detroit.
+Getting you on WJR in Detroit.
 
 [01:20:35] Art Bell:  
 It's a big one, isn't it?
 
 [01:20:36] Caller 17 (Ken):  
-Sure is, but
-
-[01:20:37] Art Bell:  
-It
-
-[01:20:37] Caller 17 (Ken):  
-Is fading a
-
-[01:20:38] Art Bell:  
-Little in
-
-[01:20:38] Caller 17 (Ken):  
-And out tonight. But
+Sure is, but it is fading a little in and out tonight. But
 
 [01:20:40] Art Bell:  
 Well, that's what it does.
