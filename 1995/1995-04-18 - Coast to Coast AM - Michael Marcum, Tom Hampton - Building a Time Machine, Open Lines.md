@@ -3101,16 +3101,7 @@ A tree hugger. No, I don't necessarily call myself a tree hugger.
 But do you do in fact actually, do you in fact actually hug trees?
 
 [02:17:36] Caller 27:  
-Oh, yes, I do, and
-
-[02:17:38] Art Bell:  
-I don't
-
-[02:17:38] Caller 27:  
-Think there's anything wrong with
-
-[02:17:40] Unknown Speaker 10:  
-That.
+Oh, yes, I do, and I don't think there's anything wrong with that.
 
 [02:17:40] Art Bell:  
 No, no, look, look, hey, what you do in the privacy, you know, it's- Well,
@@ -3607,7 +3598,7 @@ Did you sign?
 [02:37:58] Caller 32:  
 Did you?
 
-[02:37:58] Unknown Speaker 11:  
+[02:37:58] Unknown Speaker 10:  
 Yes.
 
 [02:37:59] Art Bell:  
