@@ -439,7 +439,13 @@ You know though this is the exact same reason that Seth says that a similar sign
 That's correct. In fact, we have some proof of that because during a false alarm we had in 1997, we saw exactly what happens when we do get a signal, and the first thing that happens is that the New York Times starts calling you up. So there is no possibility of a cover up from a radio signal as well, and a radio signal has the advantage that you get a lot more information, and anybody anywhere in the world can receive it.
 
 [00:23:34] Art Bell:  
-Well, now I didn't say I believe that Seth. I just said that's what you say. Just remind you to check with the New York Times. No, we know that happened, but I mean those who believe this would believe any conspiracy nearly, and they would certainly believe that there would be sort of a setup like that, so everybody would believe it would have to get out.
+Well, now I didn't say I believe that Seth. I just said that's what you say.
+
+[00:23:38] Seth Shostak:  
+You can check with the New York Times.
+
+[00:23:40] Art Bell:  
+No, we know that happened, but I mean those who believe this would believe any conspiracy nearly, and they would certainly believe that there would be sort of a setup like that, so everybody would believe it would have to get out.
 
 [00:23:51] Seth Shostak:  
 One thing that strikes me about these crop circles, I would like to get to the point that the signal has not gone anywhere, but one point that strikes me about these crop circles is their enormous preference for England, for the United Kingdom. There have been about 160 crop circles in the last ten or twenty years that have appeared, and almost a hundred of those have been in the UK. Now,
