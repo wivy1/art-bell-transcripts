@@ -182,10 +182,10 @@ Holy smokes, Linda! I, you know, I'm not a physicist, but I don't look ball ligh
 Yes, the size of this that has grown as they have examined the park area around the station. For people who might not be familiar with Hartsville, it covers many acres. This downtown Central Park and the radio station it covers five of the acres in the sort of in the center of the park. And at first they thought that the fried birds were confined around the perimeter of the station. In fact, they have found these birds from one end of the city park all the way to the other, covering a mile. And clearly now the Dave Fleury being in the insurance company in the afternoon when they were still experiencing power surges that the electrical people who were out there were completely baffled and could not explain. So far today, no one really has a complete, successful explanation for what has happened, and everyone agrees that if this is a natural phenomenon, let's say, it needs to be understood because if it had this effect on birds, what about the kids that might be playing in the jungle gym and the monkey bars? There's a big, elaborate kids' park right nearby.
 
 [00:16:26] Art Bell:  
-Linda, hold on. We're going to take a break here at the bottom of the hour, and when we come back,
+Linda, hold on. We're going to take a break here at the bottom of the hour, and we'll be back.
 
 [00:16:30] Linda Moulton Howe:  
-We can talk about Laos.
+When we come back, we can talk about Laos.
 
 [00:16:31] Art Bell:  
 Yeah, let's do that. Linda Moulton Howe is here, and the mystery deepens in Tennessee. To be sure, I'm Art Bell. This is Coast to Coast AM.
