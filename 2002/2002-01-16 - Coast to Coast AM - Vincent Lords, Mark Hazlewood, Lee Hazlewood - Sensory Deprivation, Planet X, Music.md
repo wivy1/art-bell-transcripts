@@ -233,7 +233,7 @@ So you have a website. Mm-hmm. Okay. Why don't? Is it a long address?
 It's `vincentlords.com`.
 
 [00:16:19] Art Bell:  
-`Vincentlords.com`. Right. Okay. As long as it doesn't crash before all my listeners get there.
+`vincentlords.com`. Right. Okay. As long as it doesn't crash before all my listeners get there.
 
 [00:16:33] Vincent Lords:  
 Let me state this too, because I did the buried, and David Blaine did the buried, and because David Blaine levitates, people also think that I'm levitating via camera tricks or some kind of magic trick. And I wish it were true. I mean, I'm not really enjoying any of these things that are happening to me. I don't know why they're happening.
@@ -773,7 +773,7 @@ Well, that would probably be the summertime, but there is a sieve of leaks now c
 Really, really, where?
 
 [00:48:17] Mark Hazlewood:  
-Well, if you were to go to `Yahoo.com` and register there, you know, just get yourself a little email address and click on eGroups and go to Preparation 2003 eGroup and check post number 8695.
+Well, if you were to go to `yahoo.com` and register there, you know, just get yourself a little email address and click on eGroups and go to Preparation 2003 eGroup and check post number 8695.
 
 [00:48:34] Art Bell:  
 Oh yeah, yeah, that's a lot to do. The masses are not going to be able to get there. Do you have this photograph?
@@ -2021,7 +2021,7 @@ About building a granite starship.
 Correct.
 
 [02:37:50] Mark Hazlewood:  
-You know, I don't mention aliens in my book except for one of my intuitives that I reference at `ZetaTalk.com`. Supposedly, that person gets knowledge from aliens. So, you know, I don't really know much about that.
+You know, I don't mention aliens in my book except for one of my intuitives that I reference at `zetatalk.com`. Supposedly, that person gets knowledge from aliens. So, you know, I don't really know much about that.
 
 [02:38:04] Art Bell:  
 Well, no, Mark. I guess you know you could speculate and you could think for a moment that if something as catastrophic as this were going to occur to a civilization as technical as ours, and as advanced in many ways as ours is, maybe not compared to them, but you know we seem to be doing pretty well in a lot of ways. Not so well on others, but in some ways we're doing okay. And it might be that an alien race, if they are out there and if they are observing, might decide that in some way it's time to help us. I mean, if ever there was going to be a moment to violate the prime directive, if indeed that's adhered to at all out there, that would be the time. You know, I mean, if there would be wipeout of a very promising civilization, maybe I'm giving us too much credit. That certainly would be the time to intervene, wouldn't it?
