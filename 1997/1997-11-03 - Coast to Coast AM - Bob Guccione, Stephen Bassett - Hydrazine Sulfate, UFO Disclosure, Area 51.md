@@ -311,7 +311,7 @@ Can you imagine? There isn't a family in America, there isn't an individual in t
 One out of every four people. One out of every four.
 
 [00:38:41] Bob Guccione:  
-Twenty-five percent of every American will come down with cancer in one form or another.
+25% of every American will come down with cancer in one form or another.
 
 [00:38:46] Art Bell:  
 All right. Well, Bob, I appreciate your being on again, and this is not the end of it. We'll have you back again as events warrant. All right.
@@ -1041,7 +1041,7 @@ The Cold War is over. This edifice hasn't gone away. We are operating with huge 
 And so the question is, real quick.
 
 [01:58:12] Stephen Bassett:  
-The question is, isn't it time for this to be dismantled? We do. We only need maybe five percent of all this stuff. You think it's time to get back to of a more normalized government?
+The question is, isn't it time for this to be dismantled? We do. We only need maybe 5% of all this stuff. You think it's time to get back to of a more normalized government?
 
 [01:58:22] Art Bell:  
 All right. We'll be right back. We'll be right back.

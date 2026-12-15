@@ -444,7 +444,7 @@ A one to about a one to one point five, somewhere right around in there, which j
 Now, if you were to graph that over the last two thousand years, what would the percentage of change be? Say in the last hundred compared to, you follow what I'm asking.
 
 [00:35:33] Gregg Braden:  
-Art, you are asking the perfect question because the magnetic appear to be falling faster. The more they fall, the faster they fall. In the last one hundred years, we've lost six percent of our magnetic field.
+Art, you are asking the perfect question because the magnetic appear to be falling faster. The more they fall, the faster they fall. In the last one hundred years, we've lost 6% of our magnetic field.
 
 [00:35:47] Art Bell:  
 Wow.

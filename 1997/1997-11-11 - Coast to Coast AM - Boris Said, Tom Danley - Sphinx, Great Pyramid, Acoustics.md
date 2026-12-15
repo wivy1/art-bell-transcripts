@@ -971,7 +971,7 @@ And the 800 number again is 800-243-1438.
 All right, well, tell us about the tape.
 
 [01:54:43] Boris Said:  
-Okay, and by the way, you can buy that with a credit card or any which way you like. Incidentally, it's $25, and we're calling that a donation. We're pledging that all the money for the tape is going to go towards this work that we're doing. It's $25 plus $3 shipping and handling. And an added plus is that we're going to select twenty names among the people who have bought the tape, and we're going to take them to Egypt with us. Eighteen people are going to go for about fifty percent off for the same rate that the film crew goes, and two people are going to go free. Two people are going to get their tickets and hotel rooms, and that's going to be done by lot.
+Okay, and by the way, you can buy that with a credit card or any which way you like. Incidentally, it's $25, and we're calling that a donation. We're pledging that all the money for the tape is going to go towards this work that we're doing. It's $25 plus $3 shipping and handling. And an added plus is that we're going to select twenty names among the people who have bought the tape, and we're going to take them to Egypt with us. Eighteen people are going to go for about 50% off for the same rate that the film crew goes, and two people are going to go free. Two people are going to get their tickets and hotel rooms, and that's going to be done by lot.
 
 [01:55:20] Art Bell:  
 Okay.
@@ -1307,7 +1307,7 @@ They get it by calling 1-800-243-1438. That's 1-800-243-1438. Or if they're in S
 All right.
 
 [02:29:45] Boris Said:  
-Incidentally, if I can mention just once again, we're going to run a drawing. We're going to draw twenty names out of a hat. And if we go over there to open this tunnel in the spring, which I hope we're going to be able to do, we're going to take twenty people with us. Eighteen are going to go at crew rate, which will be about fifty percent off on hotels and airplane fares, and two people will go absolutely free.
+Incidentally, if I can mention just once again, we're going to run a drawing. We're going to draw twenty names out of a hat. And if we go over there to open this tunnel in the spring, which I hope we're going to be able to do, we're going to take twenty people with us. Eighteen are going to go at crew rate, which will be about 50% off on hotels and airplane fares, and two people will go absolutely free.
 
 [02:30:09] Art Bell:  
 Free, that's cool.
@@ -1871,7 +1871,7 @@ Yes, sir.
 You've done very well. We are in the stretch run here. Okay. Now your videotape is absolutely astounding. I've got a copy, so now I can tell the audience that I watched it stem to stern. They will love it. How do they get it? 1-800-243-1438. 1438, and it's 25 bucks plus $3 shipping and handling.
 
 [03:11:26] Boris Said:  
-Right. And all the contributions, they are donations, they all go directly and specifically towards our efforts to get back over there this spring and get that tunnel open. I'm going to take twenty people with me as witnesses. They're going to go at fifty percent of a normal rate, which is our film crew rate, with EgyptAir and the local Movenpick Hotel over there, which is the five-star hotel. Two people are going to go absolutely free of the twenty, but
+Right. And all the contributions, they are donations, they all go directly and specifically towards our efforts to get back over there this spring and get that tunnel open. I'm going to take twenty people with me as witnesses. They're going to go at 50% of a normal rate, which is our film crew rate, with EgyptAir and the local Movenpick Hotel over there, which is the five-star hotel. Two people are going to go absolutely free of the twenty, but
 
 [03:11:52] Art Bell:  
 So they're really financing the expedition?
