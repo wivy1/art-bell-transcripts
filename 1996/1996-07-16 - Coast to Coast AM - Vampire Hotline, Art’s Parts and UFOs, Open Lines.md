@@ -898,46 +898,19 @@ Bye bye. You know, one of the most offensive shows that I ever had. It offended 
 East of the Rockies, you're on the air. Hi.
 
 [01:18:18] Caller 14:  
-Good morning, Art. Or the guy you just had
-
-[01:18:21] Caller 14:  
-On,
-
-[01:18:22] Caller 14:  
-Claimed to
-
-[01:18:23] Caller 14:  
-Be a vampire.
+Good morning, Art. Or the guy you just had on claimed to be a vampire.
 
 [01:18:24] Art Bell:  
-Yes. I
+Yes.
 
 [01:18:24] Caller 14:  
-Think
-
-He's full of malarkey because that was. I saw
-
-[01:18:27] Caller 14:  
-A
-
-Movie about ten, eleven years ago that was exact same
-
-[01:18:30] Caller 14:  
-Thing he
-
-Said called Life Force.
+I think he's full of malarkey because that was. I saw a movie about ten, eleven years ago that was exact same thing he said called *Lifeforce*.
 
 [01:18:32] Art Bell:  
-Yeah. Do you
+Yeah.
 
-[01:18:33] Caller 14:  
-Ever
-
-[01:18:33] Art Bell:  
-See
-
-[01:18:33] Caller 14:  
-That movie?
+[01:18:32] Caller 14:  
+Do you ever see that movie?
 
 [01:18:34] Art Bell:  
 Well, no, but there have been many movies, sir, about life force or what the soul is or what the essence is, and what he had to say. Whether it was in a movie or not is as reasonable a definition of what we think of as a soul as any.
