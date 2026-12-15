@@ -4452,10 +4452,10 @@ Okay. Yeah.
 Just enter keyword Art Bell.
 
 [03:04:13] Caller 65 (Eric):  
-Okay. All
+Okay.
 
 [03:04:14] Art Bell:  
-Right.
+All right.
 
 [03:04:15] Caller 65 (Eric):  
 Thanks a lot.

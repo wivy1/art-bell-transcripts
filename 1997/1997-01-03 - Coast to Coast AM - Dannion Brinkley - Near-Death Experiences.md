@@ -1216,10 +1216,10 @@ Right. Well, that's what killed you, I guess. Right.
 Yeah. For see, for me, it was a bolt of lightning, what that bolt of lightning did brought me to do
 
 [01:50:17] Caller 3 (Sean):  
-Hospice work. There really is a hell. All
+Hospice work. There really is a hell.
 
 [01:50:21] Art Bell:  
-Right, there you go. There really is a hell, Dannion.
+All right, there you go. There really is a hell, Dannion.
 
 [01:50:24] Dannion Brinkley:  
 Yeah, well, if let me tell you from a personal side, if I had a God that had saved my soul, and there was an enemy of that God, and they call that enemy Satan, and that enemy is in hell, then I would look forward to going to hell, because if my God, who had saved my soul, had an enemy, and wherever that enemy was, I, in my tradition, my tradition would engage the enemy of that God. So, if there is a hell, I will look forward to that day because then I get to engage the enemy of my God. But I believe just a little different from that, but nonetheless, we all have our rights to believe in our own way. And I am glad that God, in whatever method that God chose or Spirit chose to enter your life, Sean, I am glad for the change. For me, it was a bolt of lightning that killed me. So, born again in the symbolic nature of where you are born again. For me, born again. My religion is hospice work. I sit and be with people as they prepare to make their transition from this world to the next one. And wherever two or more gathered in thy name, so shall thou be among us.

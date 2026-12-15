@@ -1615,10 +1615,10 @@ We should stop making it. You know what are we going to do with all that nuclear
 Maybe they'd simply send it back our way. well,
 
 [02:19:30] Caller 30:  
-We would deserve it too. All
+We would deserve it too.
 
 [02:19:32] Art Bell:  
-Right, thanks. Y'all, consider the morality of burdening our children in so many generations-more than all of recorded human history-into the future. We are selfish, aren't we? East of the Rockies, you're on the air. Hi.
+All right, thanks. Y'all, consider the morality of burdening our children in so many generations-more than all of recorded human history-into the future. We are selfish, aren't we? East of the Rockies, you're on the air. Hi.
 
 [02:19:57] Caller 31 (Mike):  
 Hey, how's it going, right? This is Mike from the Rockies again.

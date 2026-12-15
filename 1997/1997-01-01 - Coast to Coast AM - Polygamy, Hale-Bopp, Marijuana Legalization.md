@@ -761,10 +761,10 @@ Okay.
 If we have you on as a guest, we would allow you to do that, but under normal circumstances,
 
 [00:53:19] Caller 13 (Thomas):  
-Huh. Okay. Well, let me let me go on then with some of the things that I felt very was very neat within your the predictions, and that is in 1997, someone called in saying that New York was thought to be bombed, and I also have those same feelings. I looked. I got my information from the Bible. in fact, in Psalms, if you coincide the yearly events due to some of the things that go on, I feel very strongly, and yeah, it was the ninety sixth caller, in fact, which is this year ninety six. That's right. So, so they all line up. All
+Huh. Okay. Well, let me let me go on then with some of the things that I felt very was very neat within your the predictions, and that is in 1997, someone called in saying that New York was thought to be bombed, and I also have those same feelings. I looked. I got my information from the Bible. in fact, in Psalms, if you coincide the yearly events due to some of the things that go on, I feel very strongly, and yeah, it was the ninety sixth caller, in fact, which is this year ninety six. That's right. So, so they all line up.
 
 [00:54:25] Art Bell:  
-Right. Well, very interesting. I will review your materials, and you never know-you might be guest material. If you were a terrorist, what target would you go after? Unfortunately, we are now in the era of terrorism, and we are going to be hit. We have been hit, and we will be hit again. Now, the question is, what would you hit for maximum terror? That's what you're trying to create. When terrorism, by its very nature, tries to scare people, and there are many, many, many targets of opportunity in the U.S. New York City, Washington, D.C. What manner of bomb would you use? Well, short of a nuclear device, frankly, I would think, and I'm sorry to say, and I'm not giving anybody any ideas, but a biological thing would be much worse, much more effective in a crowded metropolitan area. There is no question about that. East of the Rockies, you're on the air. Hello.
+All right. Well, very interesting. I will review your materials, and you never know-you might be guest material. If you were a terrorist, what target would you go after? Unfortunately, we are now in the era of terrorism, and we are going to be hit. We have been hit, and we will be hit again. Now, the question is, what would you hit for maximum terror? That's what you're trying to create. When terrorism, by its very nature, tries to scare people, and there are many, many, many targets of opportunity in the U.S. New York City, Washington, D.C. What manner of bomb would you use? Well, short of a nuclear device, frankly, I would think, and I'm sorry to say, and I'm not giving anybody any ideas, but a biological thing would be much worse, much more effective in a crowded metropolitan area. There is no question about that. East of the Rockies, you're on the air. Hello.
 
 [00:55:49] Caller 14:  
 Hello.
@@ -2856,10 +2856,10 @@ We talked about that the entire evening last night. Really? Yeah. We said of all
 I would love to get her on.
 
 [01:56:33] Caller 39 (Tim):  
-Well, best of luck to you. We hope you do it. All
+Well, best of luck to you. We hope you do it.
 
 [01:56:35] Art Bell:  
-Right, my friend.
+All right, my friend.
 
 [01:56:36] Unknown Speaker 14:  
 Okay,
@@ -3542,10 +3542,10 @@ And kill me, perchance.
 Yes.
 
 [02:18:10] Caller 44:  
-Okay. So. All
+Okay. So.
 
 [02:18:12] Art Bell:  
-Right, sir. Thank you very much for the the question. I appreciate it. East of the Rockies, you're on the air.
+All right, sir. Thank you very much for the the question. I appreciate it. East of the Rockies, you're on the air.
 
 [02:18:18] Caller 45 (Tony):  
 Yes. Hello, Art Bell.
@@ -4293,10 +4293,10 @@ Any more? Any more books about Ender have to be read.
 There's no question about it.
 
 [02:46:21] Caller 54:  
-I agree with you. All
+I agree with you.
 
 [02:46:22] Art Bell:  
-Right, my friend. Listen, I'm afraid that my program appears to be ending.
+All right, my friend. Listen, I'm afraid that my program appears to be ending.
 
 [02:46:26] Caller 54:  
 Does that mean I get the honors?

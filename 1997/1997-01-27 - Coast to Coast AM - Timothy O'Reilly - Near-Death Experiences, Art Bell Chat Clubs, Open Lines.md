@@ -1352,10 +1352,10 @@ And it's so fascinating. I finished the whole book, and oh, it. I don't know if 
 No, no, I have not read it, but I I will tell you this: I'm going to Egypt. As a matter of fact, with a lot of you, I think there are. So you might know, presently about 560 people booked to go to Egypt with us. I say us, I mean. There's going to be a lot of interesting people going along. My wife, of course, will be there. The Cranes will be there, Bob and Sue Crane. The president of my network will be there. There will be a whole bunch of interesting people there. And we're going to Egypt, and many other places, but we're going to Giza. The pyramid, the Sphinx. All my life, I have wanted to do that. I am really looking forward to it. And by the way, there is a waiting list. If you we're going October 1st, if you want to get on the waiting list, you're welcome to. But we're full. Those getting on the waiting list early have a pretty good chance of getting in. But it is a waiting list. The number is one eight hundred eight four eight seven one two zero. That's one eight hundred eight four eight seventy one twenty. And I recommend you get on the waiting list very early. And then inevitably, you know, some people will not be able to go. Something will happen, and there will be a slot available. they will fill those as they can. West of the Rockies, you're on the air. Hi,
 
 [02:01:35] Caller 14:  
-Hi, Art. Let's see. Tomorrow night on Strange Universe, they will be focusing on some of Jupiter's moons and about possible life. And they pointed out something. And yeah, I saw what's on Mr. Hoagland's web page, and it looks pretty interesting. All
+Hi, Art. Let's see. Tomorrow night on Strange Universe, they will be focusing on some of Jupiter's moons and about possible life. And they pointed out something. And yeah, I saw what's on Mr. Hoagland's web page, and it looks pretty interesting.
 
 [02:01:53] Art Bell:  
-Right, what do you see?
+All right, what do you see?
 
 [02:01:55] Caller 14:  
 It looks like well, there's it's an image of something under the ice, but but but but what it is is hard to tell because it is under ice. And he says there's windows to it, etc. But it does look interesting, and he compares it with a ruin of a cathedral on Earth after World War II,
@@ -1598,10 +1598,10 @@ Okay, we're talking about Catholic priests.
 Yes.
 
 [02:23:10] Mark:  
-Okay. All
+Okay.
 
 [02:23:11] Art Bell:  
-Right. That's all I can offer.
+All right. That's all I can offer.
 
 [02:23:13] Mark:  
 Okay.

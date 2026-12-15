@@ -1235,10 +1235,10 @@ Correct.
 Four one five two.
 
 [02:07:46] Chris Conrad:  
-And if people need more information about the, we will send information about the book titles and availability also. All
+And if people need more information about the, we will send information about the book titles and availability also.
 
 [02:07:52] Art Bell:  
-Right.
+All right.
 
 [02:07:53] Chris Conrad:  
 One other thing though, there's stores that specialize in hemp products, and the Hemp Industries Association has over a hundred businesses in the United States and elsewhere, but primarily in the U.S. that produce and provide hemp products, and many of them also carry this book, these books. And so, if people go and if you find a hemp store in your area, you can always check there too, and or anybody who's working with the Hemp Industries Association will have an opportunity to get my book through them.

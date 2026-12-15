@@ -56,10 +56,10 @@ I really wouldn't be able to answer that. When I was in graduate school, my my m
 But
 
 [00:09:43] Barbie Taylor:  
-That was I graduated in 1978. There's so much that has been done since then, and I just don't feel that my expertise is in the physiology of the brain. All
+That was I graduated in 1978. There's so much that has been done since then, and I just don't feel that my expertise is in the physiology of the brain.
 
 [00:09:53] Art Bell:  
-Right, well,
+All right, well,
 
 [00:09:53] Barbie Taylor:  
 We are more interested in the psychic aspect of the brain. And one of the things that did happen towards the end of graduate school that was very interesting and ties into the remote viewing is when I was going back to the University of Washington. By this time, I was doing my internship down at the VA hospital in Long Beach, and I was going back up to the University of Washington because I needed to do my doctoral defense. This is the kind of the final procedure before you get your PhD. I stopped at Stanford Research Institute and met with Hal Puthoff and Russell Targ. Their book *Mind-Reach* had just come out, where they had done their pioneering work in remote viewing and all of that work that they did with Ingo Swann, and I met with them for several hours. They took me to lunch, and we talked, and we went through the labs. And so, right from the very beginning, I was interested in remote viewing, and that was, of course, at a time before it began to. Well, it probably was already moving in that direction, but at least in *Mind-Reach*, they weren't talking as much about the military applications. But that's certainly the direction that it went into after that.
@@ -1241,10 +1241,10 @@ My question is a short two-parter. I have heard a theory, and I don't know if th
 Yes.
 
 [01:55:42] Caller 12:  
-And part two would be, you know, if anybody's heard anything about that. And part two would be regarding remote viewing. Has anybody attempted or heard that anybody attempted? Since this remote viewing seems to be, there seems to be a lot of relevance to it. Remote viewing of Area 51 for civilian reconnaissance. All
+And part two would be, you know, if anybody's heard anything about that. And part two would be regarding remote viewing. Has anybody attempted or heard that anybody attempted? Since this remote viewing seems to be, there seems to be a lot of relevance to it. Remote viewing of Area 51 for civilian reconnaissance.
 
 [01:56:03] Art Bell:  
-Right. I prefer to deal with the first question, really. And in this way, Doctor, is it possible that what we call entities or spirits, in fact, may be people who are, in fact, having an out-of-body experience.
+All right. I prefer to deal with the first question, really. And in this way, Doctor, is it possible that what we call entities or spirits, in fact, may be people who are, in fact, having an out-of-body experience.
 
 [01:56:24] Barbie Taylor:  
 Well, that's interesting. I think that when they're in that dimension, they certainly are like what we would think of as an entity when you're, you know, when you're shifting into that astral level.
@@ -1298,10 +1298,10 @@ Term, by the
 Way-that there is a spiritual change underway in many.
 
 [02:00:08] Barbie Taylor:  
-I totally agree with that. I believe that that is exactly what is taking place on this planet. That we are spiritual beings acting out a human lifetime, and that we're in a time of great change, and that it is going to be affecting us on all levels-physically, spiritually, politically, educationally. Our understanding of what extraterrestrial visitation is, the dimensionality shift-I believe in all of these things-that we are having an awakening and will begin to understand these things and experience them differently. All
+I totally agree with that. I believe that that is exactly what is taking place on this planet. That we are spiritual beings acting out a human lifetime, and that we're in a time of great change, and that it is going to be affecting us on all levels-physically, spiritually, politically, educationally. Our understanding of what extraterrestrial visitation is, the dimensionality shift-I believe in all of these things-that we are having an awakening and will begin to understand these things and experience them differently.
 
 [02:00:43] Art Bell:  
-Right, east of the Rockies, you're on the air with Dr. Barbie. Hi.
+All right, east of the Rockies, you're on the air with Dr. Barbie. Hi.
 
 [02:00:47] Caller 14:  
 How you doing, Art?
