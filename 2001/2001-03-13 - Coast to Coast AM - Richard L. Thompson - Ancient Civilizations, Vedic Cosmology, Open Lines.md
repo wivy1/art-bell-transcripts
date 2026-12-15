@@ -1446,7 +1446,7 @@ Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-825
 [02:07:22] Art Bell:  
 Tomorrow night, everybody, a very serious program. William Thomas will be here, and we're going to revisit the whole contrail thing, or is it chemtrails? That's what you'll have to decide, I guess, tomorrow night. There was a rumor that those of us that went to the Super Bowl got sprayed. We'll ask about that tomorrow night, and I've got a letter from a lady you're not going to believe. And William Thomas has a lot of evidence he's going to lay on the table tomorrow night.
 
-The following night, guess who's going to be here? Evelyn Paglini. That's who. And we're going to talk about witchcraft, the dark side of witchcraft. I don't know why. I really don't know why. I I'm interested in that aspect of witchcraft, but I am. And believe me, Evelyn Paglini is the one to talk to about it. There's no question about that. Anybody who knows Evelyn Paglini knows she is the real McCoy. You'd mess with a lot of things in life, but the last person you'd mess with would be Evelyn Paglini.
+The following night, guess who's going to be here? Evelyn Paglini. That's who. And we're going to talk about witchcraft, the dark side of witchcraft. I don't know why. I really don't know why. I'm interested in that aspect of witchcraft, but I am. And believe me, Evelyn Paglini is the one to talk to about it. There's no question about that. Anybody who knows Evelyn Paglini knows she is the real McCoy. You'd mess with a lot of things in life, but the last person you'd mess with would be Evelyn Paglini.
 
 Anyway, I'm not going to really set anything up this hour. I wanted to do sort of one last hour of pure open lines, unscreened. You name it, you figure out what you want to talk about. Open lines. So if you've got something wild you want to lay down for us, I'm appropriating the time right now.
 
@@ -2125,7 +2125,7 @@ Screams. Ha ha. He said he listened to it on the way home. I listened to it too,
 I would like to get a copy of that.
 
 [02:38:52] Caller 16:  
-I I've thought about putting it in either MP3 or I could put it in WAV format, but I would be willing to send it to you, and yet you really ought to talk to him. He's had so many amazing, amazing visitations.
+I've thought about putting it in either MP3 or I could put it in WAV format, but I would be willing to send it to you, and yet you really ought to talk to him. He's had so many amazing, amazing visitations.
 
 [02:39:04] Art Bell:  
 I would be more than happy to talk to him.

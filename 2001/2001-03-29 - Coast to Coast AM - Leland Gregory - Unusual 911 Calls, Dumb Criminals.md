@@ -2690,7 +2690,7 @@ No, oh no, no.
 An old lady. Hey, you send him over. You open the beer. Somebody at about twenty after six or eight beers, they go to jail.
 
 [02:36:14] Caller 4 (Shane):  
-Oh yeah. Well, by the time I'd gotten around to calling 911, probably would have needed to go to jail. I just wanted to say I have really enjoyed the show today, and I I've just been so entertained tonight. I started listening to your show recently. I've got a late night delivery route that I do, and I just got to say, Art, that you've kept me more entertained than any TV program I think I've ever watched.
+Oh yeah. Well, by the time I'd gotten around to calling 911, probably would have needed to go to jail. I just wanted to say I have really enjoyed the show today, and I've just been so entertained tonight. I started listening to your show recently. I've got a late night delivery route that I do, and I just got to say, Art, that you've kept me more entertained than any TV program I think I've ever watched.
 
 [02:36:40] Art Bell:  
 Very kind of you.
