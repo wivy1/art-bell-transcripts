@@ -1772,10 +1772,10 @@ In Wyoming certainly could see some weather there as well as earthquakes. I'm ju
 What about volcanic activity there?
 
 [02:46:48] Stan Deyo:  
-Well, again, a guess. I would say if there were going to be any, it would be on the northwest corner of Wyoming, where it borders into Idaho. All
+Well, again, a guess. I would say if there were going to be any, it would be on the northwest corner of Wyoming, where it borders into Idaho.
 
 [02:47:02] Art Bell:  
-Right, Stan. We're almost out of time. Finally, again, a piece of advice for everybody: simple preparation should be obvious. We can't know for sure what's going to happen. We just know that we've never really seen this level of heating before, and we don't know what it's going to produce. But preparations, personally-that means you, all of you-would be in order. And you don't have much to lose by being prepared, even if nothing happens. Would that be a fair assessment? That would be a fair assessment.
+All right, Stan. We're almost out of time. Finally, again, a piece of advice for everybody: simple preparation should be obvious. We can't know for sure what's going to happen. We just know that we've never really seen this level of heating before, and we don't know what it's going to produce. But preparations, personally-that means you, all of you-would be in order. And you don't have much to lose by being prepared, even if nothing happens. Would that be a fair assessment? That would be a fair assessment.
 
 [02:47:37] Stan Deyo:  
 Fair assessment. Just be prepared and help. Don't depend on the government and the civil authorities to do it for you.

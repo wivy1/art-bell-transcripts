@@ -164,10 +164,10 @@ They were all under the Strategic Air Command. Roswell, of course, was extremely
 Already gone.
 
 [00:33:28] Jaime Shandera:  
-Now, the Associated Press, in their efforts to find it, had determined specifically, and it's in numerous AP articles on the story, that the plane left with the debris at 10:00 a.m. on July 8, and as the press release said, it was released to higher headquarters, accompanied by Major Marcel, but it didn't say where higher headquarters were. So the press was going crazy. They were trying to find this stuff, and they were just sitting on Roswell looking for it. But they found it had already left at 10:00 a.m. Now the important thing about the 10:00 a.m. time frame is this: when Blanchard goes to Walter Haut at 11:30, with the material already gone, that means he Blanchard had already notified higher headquarters. Higher headquarters saw enough importance in this to say, get it to Ramey's office, let Ramey look at it first. He's the first general in the chain of command, and then on to Wright Field. So when Blanchard put out the press release, he did that only on orders from Washington. All
+Now, the Associated Press, in their efforts to find it, had determined specifically, and it's in numerous AP articles on the story, that the plane left with the debris at 10:00 a.m. on July 8, and as the press release said, it was released to higher headquarters, accompanied by Major Marcel, but it didn't say where higher headquarters were. So the press was going crazy. They were trying to find this stuff, and they were just sitting on Roswell looking for it. But they found it had already left at 10:00 a.m. Now the important thing about the 10:00 a.m. time frame is this: when Blanchard goes to Walter Haut at 11:30, with the material already gone, that means he Blanchard had already notified higher headquarters. Higher headquarters saw enough importance in this to say, get it to Ramey's office, let Ramey look at it first. He's the first general in the chain of command, and then on to Wright Field. So when Blanchard put out the press release, he did that only on orders from Washington.
 
 [00:34:24] Art Bell:  
-Right. So Ramey was in Fort Worth.
+All right. So Ramey was in Fort Worth.
 
 [00:34:27] Jaime Shandera:  
 No. Yes, Ramey's in Fort Worth.

@@ -1308,10 +1308,10 @@ The radio's turned down.
 That's good. You claim that you are the manufacturer and distributor of time machines.
 
 [01:09:36] Caller 9:  
-Indeed, Mr. Bell. We've spoken a few times in the past. I've never revealed what it is that I do exactly. I'd like to call myself the founder for the purposes of our phone call this evening. All
+Indeed, Mr. Bell. We've spoken a few times in the past. I've never revealed what it is that I do exactly. I'd like to call myself the founder for the purposes of our phone call this evening.
 
 [01:09:48] Art Bell:  
-Right, I'll try and remember that the founder.
+All right, I'll try and remember that the founder.
 
 [01:09:50] Caller 9:  
 The founder is a good way to go for now, although it may become more public in the future. Now, my time machines have a limited amount of history. They've been operating nationally and internationally for six years. They were first developed in 1991 in Colorado, and they were first distributed in Boulder.
