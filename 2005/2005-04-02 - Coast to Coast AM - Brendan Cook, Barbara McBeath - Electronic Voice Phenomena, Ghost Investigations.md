@@ -2231,16 +2231,10 @@ Oh my goodness.
 Yeah, and I have I have a videotape of her in life, and I have the tape recorded five years after she passed away, and I was wondering if it'd be possible ever to compare those to see if they are the same.
 
 [02:40:24] Brendan Cook:  
-Oh yeah, yeah, it's definitely possible. I mean, if you want, if you could, you can send us clips of both the live recording and the EVP recording. We can certainly, you know, run it through our programs, take you know spectrographs of it, and send them back to you and let you see what we found. Or you go to our website and we can show you how
+Oh yeah, yeah, it's definitely possible. I mean, if you want, if you could, you can send us clips of both the live recording and the EVP recording. We can certainly, you know, run it through our programs, take you know spectrographs of it, and send them back to you and let you see what we found. Or you go to our website and we can show you how to do it yourself.
 
 [02:40:49] Caller 9 (Howard):  
-To
-
-[02:40:49] Brendan Cook:  
-Do it
-
-[02:40:49] Caller 9 (Howard):  
-Yourself. Okay, that would be wonderful because I've wanted to do it for years.
+Okay, that would be wonderful because I've wanted to do it for years.
 
 [02:40:53] Art Bell:  
 Did your friend have a message for you, or was yes?
