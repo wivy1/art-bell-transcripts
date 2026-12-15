@@ -1075,11 +1075,8 @@ That was the goal. Correct. Individual stock.
 [00:58:25] Art Bell:  
 Do and so that's plenty of motivation to be writing the kind of software that you guys are dealing with. However, what you seem to have run into in the process is something a lot bigger than that. Am I grasping this correctly?
 
-[00:58:39] Clif High:  
-You're
-
 [00:58:39] George Ure:  
-Getting it.
+You're getting it.
 
 [00:58:40] Clif High:  
 You've got it. In fact, it was rather shocking because while it was very good for my personal small number of shares investment with Microsoft, because I saw the turn coming, it turns out that I was also able to look at larger and larger patterns. Now, let me also stop and say that that happens to be my forte in software is determining very early on in in projects what are known as design patterns.
@@ -2237,13 +2234,7 @@ Then we go out and sweep that same stuff. Then then then we end up getting this 
 I see your problem, and your problem is just like Princeton's problem. They are scared to death for understandable reasons, of coming on the radio and talking about what they're doing for fear that it will affect the experiment, their ongoing experiments, and I do understand that concern and fear, and that's why you don't hear a lot from them. They really are concerned about that. For you, it was a feedback problem. For them, since they, you know, it's science. They, you know, they're trying to keep their results pure. So coming on there and talking about it to millions of people could potentially pollute it.
 
 [02:34:19] Clif High:  
-And
-
-[02:34:19] Art Bell:  
-I would
-
-[02:34:20] Clif High:  
-Not, for instance, do a web bot run for some considerable time simply because we will pollute it just with the number of your listeners that will be discussing this online tomorrow.
+And I would not, for instance, do a web bot run for some considerable time simply because we will pollute it just with the number of your listeners that will be discussing this online tomorrow.
 
 [02:34:29] Art Bell:  
 Well, in fact, you haven't done that many recent runs, correct?
