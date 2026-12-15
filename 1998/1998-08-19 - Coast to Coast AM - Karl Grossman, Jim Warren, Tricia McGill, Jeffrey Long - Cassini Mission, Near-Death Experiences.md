@@ -914,7 +914,13 @@ But then this has been thirty-five years ago since this event, and she still is,
 All right. So then, there really does seem to be a kind of typical NDE experience: the tunnel, the light, the relatives, many times a life review. Is that kind of typical of an NDE? Am I missing something here? Obviously, seeing things in the external world that you couldn't possibly see, that sort of thing. Is that typical of an NDE, or am I missing some part?
 
 [01:14:34] Tricia McGill:  
-No, that's pretty common, actually, Art. That happens quite a bit. I'm going to let Jeff. He's motioning he'd like to talk. So yeah, sure. Go ahead, Jeff. Let him.
+No, that's pretty common, actually, Art. That happens quite a bit. I'm going to let Jeff. He's motioning he'd like to talk.
+
+[01:14:40] Art Bell:  
+So yeah, sure. Go ahead, Jeff.
+
+[01:14:42] Tricia McGill:  
+Let him.
 
 [01:14:42] Jeffrey Long:  
 Yeah, I think for the listeners, you know, that might be quite startled by a story like that. They may come away wondering, well, how do we know? Is this story unusual or unique in some particular way? And I'd like to assure your listeners that this story is not rare or even particularly unusual. But there are dozens and dozens, hundreds, and certainly with our near death experience research foundation, we're logging more and more of these types of experiences. This is not unusual for people to have experiences where there is this kind of sense of consciousness outside of their body, where they get information that is absolutely not verifiable. You know, that absolutely could not have happened with any other explanation other than a near death experience working. I mean, there's no brain chemistry explanation for this. There's really no alternate explanation other than that this is some kind of a significant phenomenon of a near death experience.
