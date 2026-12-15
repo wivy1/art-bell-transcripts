@@ -2110,19 +2110,13 @@ Well, that's human nature, but still, nevertheless, the the answer to your quest
 I understand that part, Art. But anyway, if I think I just do it once, then I'm going to try to do it right the first time, and that's sort of human nature too. But on another subject, there's a fellow whose name is David Blaine. Did you have him?
 
 [02:44:49] Art Bell:  
-I don't
-
-[02:44:51] Art Bell:  
-Think so.
+I don't think so.
 
 [02:44:51] Caller 16:  
 Have you heard his name?
 
 [02:44:52] Art Bell:  
-I don't think
-
-[02:44:54] Art Bell:  
-So.
+I don't think so.
 
 [02:44:54] Caller 16:  
 Okay. Well, you have an awful lot of people on your show that talks about different things like reincarnation, and this guy is doing it. He's called Magic Man, and if you haven't seen the films yet, they'll astound you.
@@ -2179,10 +2173,7 @@ Yeah, I can't deny it's eminently possible.
 Well, it's like you know, we're a recorder, records a tape, which is the demon. The tape goes into another tape player and plays it faithfully. Sure, all the world that second tape player could think that it it experienced the music.
 
 [02:47:42] Art Bell:  
-Kind of grates across free will a little
-
-[02:47:47] Art Bell:  
-Bit.
+Kind of grates across free will a little bit.
 
 [02:47:47] Caller 17 (Greg):  
 No, because I think that you know possession or or impression is up to our own vulnerabilities if we allow that to or persuade them.
@@ -2247,10 +2238,7 @@ Yeah, remember me, Dave from Packerland.
 Yes, I, I get, I get it now, Packerland.
 
 [02:49:57] Caller 19 (Dave):  
-Hey,
-
-[02:49:59] Caller 19 (Dave):  
-Happy Thanksgiving, guy.
+Hey, happy Thanksgiving, guy.
 
 [02:50:01] Art Bell:  
 Finally, you know, you know, Brett finally looked like himself this last Sunday.
@@ -2286,10 +2274,7 @@ Come on with me. Actually, first of all, I think we need a TG two to wise up and
 No, I never learned. I mean, it's a common thing. I I get down on people for it because it makes them sound confused. So I try to impress on them why it's important to have the radio down. But after all, you don't know that I'm going to answer the phone. I don't screen calls, so boom, you're just on the air and you're shocked, and so it doesn't occur to you. It's a human thing.
 
 [02:51:08] Caller 19 (Dave):  
-Yeah, I guess the other thing I was going to ask you was, how do you know which which line to pick up right away? Because I can't figure out the method to your madness when you do when you do
-
-[02:51:16] Caller 19 (Dave):  
-That.
+Yeah, I guess the other thing I was going to ask you was, how do you know which which line to pick up right away? Because I can't figure out the method to your madness when you do when you do that.
 
 [02:51:16] Art Bell:  
 Oh, there is no method to my madness. There's just madness. Usually, I try and follow a kind of a logical progression of what lines I pick up.
