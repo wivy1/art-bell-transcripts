@@ -1483,16 +1483,10 @@ Doctor doctor is there a danger to what he is doing?
 Listen, in my book there is, but if he's protected, he's protected, and you may have some protection, sir, of which I do not know. It must ultimately come from Christ Jesus. In my book,
 
 [02:41:34] Caller 4:  
-That's what I
+That's what I affirm.
 
 [02:41:34] Malachi Martin:  
-Affirm. But if you have that protection, fine and dandy.
-
-[02:41:38] Caller 4:  
-God
-
-[02:41:40] Malachi Martin:  
-Bless you. I'll pray for you.
+But if you have that protection, fine and dandy. God bless you. I'll pray for you.
 
 [02:41:41] Caller 4:  
 Thank you, Father. I
@@ -1609,37 +1603,16 @@ The power of cackling something.
 Of course,
 
 [02:49:38] Malachi Martin:  
-When that's diminished and diminished and diminished, then that's why I speak about little bits of you departing, little bits of you die. It's a sacrifice you make. You you can give as
-
-[02:49:53] Caller 4:  
-The
-
-[02:49:53] Malachi Martin:  
-Analogy I use was children to whom you give love. You can't get it back.
+When that's diminished and diminished and diminished, then that's why I speak about little bits of you departing, little bits of you die. It's a sacrifice you make. You you can give as the analogy I use was children to whom you give love. You can't get it back.
 
 [02:49:58] Art Bell:  
 Of your life essence or energy.
 
 [02:50:00] Malachi Martin:  
-Yeah,
-
-[02:50:00] Caller 4:  
-Yeah.
-
-[02:50:00] Malachi Martin:  
-You
-
-[02:50:00] Caller 4:  
-You
-
-[02:50:01] Malachi Martin:  
-Can't you can't give it
-
-[02:50:02] Caller 4:  
-To
+Yeah, yeah. You you can't you can't give it to somebody else.
 
 [02:50:02] Malachi Martin:  
-Somebody else. You know, you give something which is of of your very soul, and we willingly do it as parents or as parish priests or as councillors. But I know sufficient sufficient number of psychiatrists and psychologists, and I know they they expend themselves for the sake of their patients, and they can't get back what they give. They get money, sure, yes, but that's no substitute at all.
+You know, you give something which is of of your very soul, and we willingly do it as parents or as parish priests or as councillors. But I know sufficient sufficient number of psychiatrists and psychologists, and I know they they expend themselves for the sake of their patients, and they can't get back what they give. They get money, sure, yes, but that's no substitute at all.
 
 [02:50:28] Art Bell:  
 So then, when it happens to a priest or somebody of great faith or service to God, it is it is harder, it is deeper. It's it
