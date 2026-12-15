@@ -1346,16 +1346,19 @@ I was only able to get out halfway before I. What was your definition of a negat
 All right, wait a minute, wait a minute. He's hold it, caller. He's stopping you. What is your definition of a negative experience? He says.
 
 [01:18:22] Caller 7:  
-Well, it just
+Well, it just didn't seem right.
 
 [01:18:23] Bruce Goldberg:  
-Didn't seem right. Well, that doesn't to me sound like negative. You said that you you alluded to a demonic entity. Could you explain that, then?
+Well, that doesn't to me sound like negative. You said that you you alluded to a demonic entity. Could you explain that, then?
 
 [01:18:31] Caller 7:  
 Well, I felt the presence, felt the evil.
 
-[01:18:34] Bruce Goldberg:  
-I didn't see it. I just felt it. All right, now see. Here's here's the problem. You if you really had a demonic entity there, I don't think we'd be having this conversation. I think this demonic entity would have done a real number on you. However, if you had an experience there of an entity that was maybe trying to communicate, but you were half in and half out, you might not be in a very receptive position and would be more concerned about the experience you were having, half in and half out, plus the presence of an entity that obviously wasn't earthbound. And I think that would fit into the category of bizarre rather than than traumatic. You see what I'm saying?
+[01:18:34] Caller 7:  
+I didn't see it. I just felt it.
+
+[01:18:37] Bruce Goldberg:  
+All right, now see. Here's here's the problem. You if you really had a demonic entity there, I don't think we'd be having this conversation. I think this demonic entity would have done a real number on you. However, if you had an experience there of an entity that was maybe trying to communicate, but you were half in and half out, you might not be in a very receptive position and would be more concerned about the experience you were having, half in and half out, plus the presence of an entity that obviously wasn't earthbound. And I think that would fit into the category of bizarre rather than than traumatic. You see what I'm saying?
 
 [01:19:05] Bruce Goldberg:  
 Huh. Make sense here? Yeah. So I mean, it's a nice try, but I don't think it's cigar here. Okay. All
