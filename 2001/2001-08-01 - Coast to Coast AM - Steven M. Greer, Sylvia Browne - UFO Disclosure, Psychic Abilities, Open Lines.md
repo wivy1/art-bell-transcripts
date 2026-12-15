@@ -131,7 +131,7 @@ And even if you don't factor in the very serious issue of these advanced energy 
 Do you think you know some of the who's with regard to who is managing this relationship? Do you think you know some of the identifications?
 
 [00:17:30] Steven M. Greer:  
-Yes, I do because I've met with some of them, and there's no question in my mind that we know who some of them are. And I'll say this: that they're not a homogenous group. There's certainly 35 to 45 percent of them who support and favor what we're trying to do. They're a minority, obviously, but and the other two thirds would like to see us go away. But I think that there's a growing number of people within this operation who support this, and I have to say, this is why I'm encouraging anyone listening who is a military, government, intelligence, or corporate witness to UFO events and projects to please contact me personally through our website, `DisclosureProject.org`. It will be handled very confidentially, and it's very important that more and more these people come forward. By the way, we're now up over 450 people in the last since May 9th when we did this at the National Press Club. There are another over 30 witnesses. The last one I dealt with yesterday, who's a 93-year-old man who was present with Colonel Corso and knew and can corroborate much of Colonel Corso's testimony in his book The Day After Roswell.
+Yes, I do because I've met with some of them, and there's no question in my mind that we know who some of them are. And I'll say this: that they're not a homogenous group. There's certainly 35 to 45% of them who support and favor what we're trying to do. They're a minority, obviously, but and the other two thirds would like to see us go away. But I think that there's a growing number of people within this operation who support this, and I have to say, this is why I'm encouraging anyone listening who is a military, government, intelligence, or corporate witness to UFO events and projects to please contact me personally through our website, `DisclosureProject.org`. It will be handled very confidentially, and it's very important that more and more these people come forward. By the way, we're now up over 450 people in the last since May 9th when we did this at the National Press Club. There are another over 30 witnesses. The last one I dealt with yesterday, who's a 93-year-old man who was present with Colonel Corso and knew and can corroborate much of Colonel Corso's testimony in his book The Day After Roswell.
 
 [00:18:43] Art Bell:  
 As you know, I interviewed Colonel Corso several times. Very fortunate to have interviewed him. You take his testimony as rock solid.
@@ -599,7 +599,7 @@ Oh, absolutely. I don't think.
 Any idea of what your percentage is?
 
 [01:02:20] Sylvia Browne:  
-I run. We try to do a stat because we do validations all the time. I run about between 86 to sometimes 90 percent corrections.
+I run. We try to do a stat because we do validations all the time. I run about between 86 to sometimes 90% corrections.
 
 [01:02:31] Art Bell:  
 Oh, that's very high. That's very high.
