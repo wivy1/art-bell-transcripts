@@ -1753,16 +1753,16 @@ Right.
 Well, when we buried him, when we get to the grave site, the sun was shining and it was snowing. So I thought that was kind of nice.
 
 [03:23:11] Art Bell:  
-The sun was shining and it was snowing. And it was snowing. Okay.
+The sun was shining and it was snowing. And it was snowing.
 
 [03:23:15] Caller 21 (Larry):  
-When we buried him, this is more. And then about a week, me and my mom both had a funny feeling. You know, we had a feeling of presence. You know, but we didn't know who it was in the house. So one day I got up early and I went downstairs and there's my dad sitting on the couch.
+Okay. When we buried him, this is more. And then about a week, me and my mom both had a funny feeling. You know, we had a feeling of presence. You know, but we didn't know who it was in the house. So one day I got up early and I went downstairs and there's my dad sitting on the couch.
 
 [03:23:40] Art Bell:  
 Not good.
 
 [03:23:44] Caller 21 (Larry):  
-He, I kind of stopped. I wasn't afraid. I stopped and I looked at him. I said, " Hi, Dad." He answered me. And I says, " What are you doing here?" And he says, " I just come back to make sure to tell you take care of your mother." And after he said that, he got up and he walked into the bank room. He disappeared.
+He, I kind of stopped. I wasn't afraid. I stopped and I looked at him. I said, " Hi, Dad." He answered me. And I says, " What are you doing here?" And he says, " I just come back to make sure to tell you to take care of your mother." And after he said that, he got up and he walked into the dining room. He disappeared.
 
 [03:24:11] Art Bell:  
 Incredible! All right, well, thank you very much. Story after story after story after story. Can you really ignore them collectively? I don't think so. Is there life after death? Well, keep listening. I'm Art Bell from the High Desert. This is Ghost to Ghost AM.
@@ -1882,7 +1882,7 @@ To this day, he can't figure it out-who or what?
 Well, one thing's for sure: physical adults in this world don't walk through walls-at least not ones that I know of. First-time caller line, you're on the air. Hello.
 
 [03:43:22] Caller 24 (George):  
-Hello, Art. I lived in California. Where I live in California now, my name is George. And when I first moved into this apartment, it was a duplex. I had a young couple move in next door to me. At that time, I was 21, and I was kind of scared because the place. I didn't know the area or anything like that, and I went next door to meet the new neighbors. And while I was sitting on a couch, I heard things falling at my house, and I couldn't understand what was going on.
+Hello, Art. I lived in California. Well, I live in California now. My name is George. And when I first moved into this apartment, it was a duplex. I had a young couple move in next door to me. At that time, I was 21, and I was kind of scared because the place. I didn't know the area or anything like that, and I went next door to meet the new neighbors. And while I was sitting on a couch, I heard things falling at my house, and I couldn't understand what was going on.
 
 [03:43:52] Art Bell:  
 You were sure it was back at your house.
