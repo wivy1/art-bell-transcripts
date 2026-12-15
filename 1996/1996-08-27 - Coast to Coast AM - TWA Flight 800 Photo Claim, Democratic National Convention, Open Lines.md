@@ -942,7 +942,7 @@ Certainly have not seen that. Now, what I have seen are demonstrations of a shou
 Well, I I don't know. I was just watching the news, and they showed it hitting the plane, and they showed people watching it. So I just took it for granted that that was the real thing.
 
 [01:34:12] Art Bell:  
-No, I think not. I I'm sure that is what you saw, but I believe what you saw was a demonstration of how a plane would be taken down by a missile.
+No, I think not. I'm sure that is what you saw, but I believe what you saw was a demonstration of how a plane would be taken down by a missile.
 
 [01:34:21] Caller 20 (Deborah):  
 Oh, okay.

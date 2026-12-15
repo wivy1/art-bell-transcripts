@@ -2189,7 +2189,7 @@ You know, sometimes, but you know, for example, the guest I had on last night.
 No, no, he had he was had excellent credentials.
 
 [01:55:50] Art Bell:  
-Yeah, I really buy into that. I I've not done it, but I felt the beginnings of it, and I have a feeling he's dead right.
+Yeah, I really buy into that. I've not done it, but I felt the beginnings of it, and I have a feeling he's dead right.
 
 [01:55:58] Caller 18:  
 Listen, I want to tell you something else. You know what? I used to smoke cigarettes, and I got this subliminal tape, and I haven't smoked cigarette cigarettes since May. And the catalog that I got it out of has this tape in there called Freedom from Allergies.

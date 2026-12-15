@@ -233,7 +233,7 @@ Well, Art, this type of problem is is very easy for us to do. It's the kind of t
 Other words, you could be doing that work now, but couldn't comment.
 
 [00:24:32] Edward A. Dames:  
-We are. I I would. I I'm not going to prevaricate. I will always tell tell you the truth. Right now, we are not working the the flight, the TWA Flight 800 problem, but if we did, we would not work it in conjunction with a federal agency because it they would not provide feedback about our work to the public, and that is something that we demand in our work. We demand credit for what we do.
+We are. I I would. I'm not going to prevaricate. I will always tell tell you the truth. Right now, we are not working the the flight, the TWA Flight 800 problem, but if we did, we would not work it in conjunction with a federal agency because it they would not provide feedback about our work to the public, and that is something that we demand in our work. We demand credit for what we do.
 
 [00:25:04] Art Bell:  
 I see.
@@ -797,7 +797,7 @@ I think burned pretty badly. But
 They would have. I mean, you would have been declared a witch, a sorcerer, whatever. But in modern America, with all the news that's out about what the government did, all of a sudden, what you are doing is quite accepted. We've got. You're getting your wish. The phone lines are burning up. We've got a million calls. So, to them, we go. First time caller line, you're on the air with Major Ed Dames.
 
 [01:15:48] Caller 8:  
-Hi. Hello, Major Ed Dames. I I'm reading Cosmic Voyage at this time, and and I get the impression through Courtney's method of remote viewing, it's rather easy and exact. And and what is the difference between scientific remote viewing and technical remote viewing?
+Hi. Hello, Major Ed Dames. I'm reading Cosmic Voyage at this time, and and I get the impression through Courtney's method of remote viewing, it's rather easy and exact. And and what is the difference between scientific remote viewing and technical remote viewing?
 
 [01:16:04] Art Bell:  
 All right, scientific remote viewing versus technical remote viewing. Good question, and I don't know the answer.
@@ -1340,7 +1340,7 @@ My name is Brenda, and I have a few questions. First of all, I'd like to know if
 Right, not negative, really, but no, I understand. No, it's a perfectly reasonable question. First, astrology. We'll settle for just asking about astrology, the stars, the study of the stars, and their effect on human beings and behavior and so forth.
 
 [02:00:04] Edward A. Dames:  
-I don't know a lot about it, Art and Brenda. I I've been known as a military officer to hold those things in disdain. I've gone. I've publicly made statements like that before, but those were probably naive, if not ignorant, statements. I just don't know whether there's something there or not, and I haven't looked at it personally.
+I don't know a lot about it, Art and Brenda. I've been known as a military officer to hold those things in disdain. I've gone. I've publicly made statements like that before, but those were probably naive, if not ignorant, statements. I just don't know whether there's something there or not, and I haven't looked at it personally.
 
 [02:00:26] Art Bell:  
 Fair answer. All right, now with respect to what you're doing, motivations. You're a private corporation. PSI TECH is a company. I presume PSI TECH needs to make a profit, or PSI TECH will disappear as an entity. So one purpose of what you're doing is obviously to make money. Yes,

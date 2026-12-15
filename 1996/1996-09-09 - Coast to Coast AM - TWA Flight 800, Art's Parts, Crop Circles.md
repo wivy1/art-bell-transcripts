@@ -1134,7 +1134,7 @@ Galveston, yes sir.
 I was wondering when you ever have Stanton Friedman on again. I thought he was a very interesting man.
 
 [01:13:40] Art Bell:  
-He absolutely is. Stan is a good friend, and we can have him on again really any time. Stan's always willing to come on, so I I'll try and fit him in.
+He absolutely is. Stan is a good friend, and we can have him on again really any time. Stan's always willing to come on, so I'll try and fit him in.
 
 [01:13:50] Caller 14:  
 Okay, thank you.
@@ -2211,7 +2211,7 @@ And guns. Let's see, they had guns that they were that the contras had that I gu
 Well, this sounds like a political explanation for a local crime, but I, you know, I think there's something to it. Sure, some pilots brought back drugs. The CIA probably had some operations going on. The DEA probably had some sting stuff going on. And so, yeah, in a sense, some of it happened. But are they massively dealing drugs? I don't think so.
 
 [02:11:53] Caller 28 (David):  
-Well, I think some kind of investigation should be done on it, and I don't think Congress is doing anything about it. I, you know, I I I've seen an article where a guy who ran the money laundering operation for one of the cartels, for Escobar's cartel,
+Well, I think some kind of investigation should be done on it, and I don't think Congress is doing anything about it. I, you know, I've seen an article where a guy who ran the money laundering operation for one of the cartels, for Escobar's cartel,
 
 [02:12:08] Art Bell:  
 Yeah,
@@ -2833,7 +2833,7 @@ What are you talking about? What kind of crap?
 Well, look. If I had that extra $700 a month, I could invest that. I could be making way more interest than just giving it to the government for free interest. What? What? That's not taking care of me. That's screwing me. And that's what big government is like.
 
 [02:38:56] Caller 32 (Socialist from Kansas City):  
-Society. Okay. Number one, it's a complex problem. You might be, you might say, okay, give me my money now, give me my money now. But but what what happens when the boats come to your state, you know, and where you're in a gamble? Oh my gosh, I I'm hooked on gambling. Well, there goes your 401. Well, then when you reach 65 and you're laying out in the excuse me, I have morals. You know what are we supposed to do with you when you took your 401 and spent it on boats? That's
+Society. Okay. Number one, it's a complex problem. You might be, you might say, okay, give me my money now, give me my money now. But but what what happens when the boats come to your state, you know, and where you're in a gamble? Oh my gosh, I'm hooked on gambling. Well, there goes your 401. Well, then when you reach 65 and you're laying out in the excuse me, I have morals. You know what are we supposed to do with you when you took your 401 and spent it on boats? That's
 
 [02:39:23] Caller 33 (Ben):  
 Where you're all backwards and stuff.
