@@ -1958,7 +1958,7 @@ Oh, we
 Would systematically have been trying to hide this. Even some archaeologists are guilty of you know finding specific remnants and archaeological discoveries, which have been covered up, because they didn't want to, you know, rock the boat or rock the established quo, or, you know, they have invested all this time in teaching us one thing, and, you know, many times they don't want to have the courage to say, hey, we were wrong. It's really this.
 
 [02:41:39] Caller 13:  
-Oh, does it have to do with like man only uses about what ten percent of his brain capacity or something like that?
+Oh, does it have to do with like man only uses about what 10% of his brain capacity or something like that?
 
 [02:41:45] Alex Collier:  
 That's what they say.

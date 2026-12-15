@@ -1041,7 +1041,7 @@ Oh yeah.
 You could fly in. This would be a real show of support. And for folks who can't be there, you know, if you just sent one dollar to the Barwood campaign,
 
 [01:13:33] Art Bell:  
-I know she's like literally down to a thousand dollars of campaign money.
+I know she's like literally down to $1,000 of campaign money.
 
 [01:13:37] Richard C. Hoagland:  
 She is down to a thousand bucks, but if you just sent a dollar,

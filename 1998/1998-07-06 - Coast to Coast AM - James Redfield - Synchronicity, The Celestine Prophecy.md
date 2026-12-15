@@ -1847,7 +1847,7 @@ I know. I know. If you really want to have some fun, and bring out about sixty f
 I've been thinking about doing that, just to see what I would get on you know sixty meters of wire. Okay,
 
 [02:35:37] Art Bell:  
-You will experience about a three hundred percent improvement.
+You will experience about a 300% improvement.
 
 [02:35:43] Caller 19 (Fred):  
 Okay, I only have to try that, though. But I tell you though, the commercial does not do the radio justice.
