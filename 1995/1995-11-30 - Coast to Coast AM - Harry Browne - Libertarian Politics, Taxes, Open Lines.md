@@ -1747,10 +1747,10 @@ Yes, sir. Boy, I haven't heard your voice in a while.
 Well, I sure hear yours every night, and you're as always just a beacon in the night. Two quick comments. I think so highly of Mister Browne. I read his second book, and it helped me financially many years ago. And I just, I'm with him right up to this point of the drugs, and I just, I have to back off because I have some background in it, and people who who feel the way he does, and I know libertarians up here, and I'm associated with some. They're very well-meaning, but it's a form of idealism, and it's just not realistic. But in any of that, it was a very fine show you had with him. My my main comment for calling is about Bob Dole. You know, I am going to vote for Pat Buchanan in the primary, and I was going to vote for Bob Dole in the general. Art, but I tell you, I called you just before the. Well, when Bush and Clinton were running, and I told you that I didn't know that if I I could vote for President Bush again, I I don't think I pulled the handle for him. And I don't I don't know about Dole. I got the same feeling tonight when I heard Bob Dole say what he did about supporting Clinton on Bosnia. It really it really I felt I felt betrayed.
 
 [02:39:46] Art Bell:  
-I know, I feel the same. I
+I know, I feel the same.
 
 [02:39:48] Caller 19:  
-Feel very, very bad about it. I'm going to write him a letter, but you know that's not going to mean anything. I, I just, I it's a very discouraging feeling. I have. I don't know where to turn because I I need somebody to stand up and point out to the opposition to it, and not to, not to go along and and kind of waffle and say, well, I'm sort of opposed, but we're going to go along because of the troops' sake. Is basically what he's saying.
+I feel very, very bad about it. I'm going to write him a letter, but you know that's not going to mean anything. I, I just, I it's a very discouraging feeling. I have. I don't know where to turn because I I need somebody to stand up and point out to the opposition to it, and not to, not to go along and and kind of waffle and say, well, I'm sort of opposed, but we're going to go along because of the troops' sake. Is basically what he's saying.
 
 [02:40:14] Art Bell:  
 Yeah, I'm very pragmatic. I think it's going to be a Dole-Clinton race, and in such a situation, I have no idea what I'm going to do.
