@@ -41,7 +41,7 @@ Congratulations.
 Yeah, it's a lot of fun.
 
 [00:09:23] Art Bell:  
-Oh man, it's a blast. Do you maybe you've got some thoughts since you know you're you're a little bit younger? how would you say we would best go about getting more people interested, young people interested in amateur radios? You well know as you tune across bands, you know it's older guys that are in there. We've got the internet, and somehow the current population has become so entranced. I'm not saying there's a thing wrong with the internet. God knows I use it all the time, but it's not comparable to the magic of talking to somebody on the other side of the world and doing it through nothing but air. I mean, there's just no comparison. But how do we, how do we get young people to realize that?
+Oh man, it's a blast. Do you maybe you've got some thoughts since you know you're you're a little bit younger? how would you say we would best go about getting more people interested, young people interested in amateur radios? You well know as you tune across bands, you know it's older guys that are in there. We've got the internet, and somehow the current population has become so entranced. I'm not saying there's a thing wrong with the internet. God knows I use it all the time, but it's not comparable to the magic of talking to somebody on the other side of the world and doing it through nothing but air. I mean, there's just no comparison. But how do we get young people to realize that?
 
 [00:10:09] Caller 1 (Michael):  
 I'm not exactly sure. What did it for me was contesting. I'm very active in contesting now because it's a lot of fun just to work stations really fast. But yeah, the internet has taken some of it away, but I think a lot of it actually helps because we're able to schedule things and I can meet friends on the air, stuff like that.
@@ -593,7 +593,7 @@ Oh, we don't even want to think about it. All our roofs still have tarp on it fr
 Yes.
 
 [00:33:40] Caller 10 (Larry):  
-Two things came to mind. One, last night during one of your breaks, I don't know if you played it or a premiere played it or it was local, but there was a PSA that very succinctly explained the the the glorious and the good and the satisfying parts of ham radios and how they survive when everything else fails, like the telephone lines, cable lines, and everything else.
+Two things came to mind. One, last night during one of your breaks, I don't know if you played it or a premiere played it or it was local, but there was a PSA that very succinctly explained the glorious and the good and the satisfying parts of ham radios and how they survive when everything else fails, like the telephone lines, cable lines, and everything else.
 
 [00:33:59] Art Bell:  
 Yes, I believe that's an ARRL PSA, and I run it on KNYE here in Pahrump, Nevada. Oh, again, sir, it's a matter of trying to describe something that's almost indescribable-the magic that you experience when you transmit through the air. It's just magic.
