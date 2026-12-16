@@ -739,10 +739,10 @@ We have no information about a threat to any specific institution. The alert has
 The United Nations Security Council is now putting together a fact-finding team to be sent to Israel. They'll be looking into Palestinian allegations of an Israeli massacre in the Jenin refugee camp. Palestinians say hundreds of women and children died in that camp. Israelis say they went to great pains not to hurt civilians. Israel has agreed to let the team in, but says it won't allow this inspection to be turned into an inquisition. This is USA Radio News.
 
 [00:56:30] Pete Combs:  
-On Capitol Hill, the Senate has unanimously passed a bill that would tighten immigration and would closely monitor the activities of foreign students. That story from USA Radio's John Decker in Washington.
+On Capitol Hill, the Senate has unanimously passed a bill that would tighten immigration and would closely monitor the activities of foreign students. That story from USA Radio's Jon Decker in Washington.
 
-[00:56:42] John Decker:  
-The bill cleared the Senate by a 97 to zero margin, and President Bush has indicated that he will sign the bill into law. Under the legislation, U.S. immigration authorities will be required to implement a stricter entry system by 2003 through the use of biometric identifiers on passports and other documents. The bill would also change the way foreign students are allowed into the U.S. and how they are monitored by U.S. authorities. John Decker, USA Radio News, Washington.
+[00:56:42] Jon Decker:  
+The bill cleared the Senate by a 97 to zero margin, and President Bush has indicated that he will sign the bill into law. Under the legislation, U.S. immigration authorities will be required to implement a stricter entry system by 2003 through the use of biometric identifiers on passports and other documents. The bill would also change the way foreign students are allowed into the U.S. and how they are monitored by U.S. authorities. Jon Decker, USA Radio News, Washington.
 
 [00:57:11] Pete Combs:  
 Los Angeles police Friday searched the home of actor Robert Blake, who was arrested Thursday on charges of murdering his wife. Officers also searched the home of Blake's bodyguard Earl Caldwell. He has as well been implicated in the murder. This is USA Radio News.
@@ -3887,10 +3887,10 @@ We have no information about a threat to any specific institution. The alert has
 The United Nations Security Council is now putting together a fact-finding team that will be sent to Israel. They'll be looking into Palestinian allegations of an Israeli massacre at the Jenin refugee camp. Palestinians say hundreds of women and children died in that camp. Israelis say they went to great pains not to hurt civilians. Israel has agreed to allow the team in, but says it won't be subject to an inquisition. USA Radio
 
 [03:56:30] Pete Combs:  
-The Senate has unanimously passed a bill that would tighten immigration and would close closely monitor the activities of foreign students. We get that story from USA Radio's John Decker in Washington.
+The Senate has unanimously passed a bill that would tighten immigration and would close closely monitor the activities of foreign students. We get that story from USA Radio's Jon Decker in Washington.
 
-[03:56:42] John Decker:  
-The bill cleared the Senate by a 97 to zero margin, and President Bush has indicated that he will sign the bill into law. Under the legislation, U.S. immigration authorities will be required to implement a stricter entry system by 2003 through the use of biometric identifiers on passports and other documents. the bill would also change the way foreign students are allowed into the U.S. and how they are monitored by U.S. authorities. John Decker, USA Radio News, Washington.
+[03:56:42] Jon Decker:  
+The bill cleared the Senate by a 97 to zero margin, and President Bush has indicated that he will sign the bill into law. Under the legislation, U.S. immigration authorities will be required to implement a stricter entry system by 2003 through the use of biometric identifiers on passports and other documents. the bill would also change the way foreign students are allowed into the U.S. and how they are monitored by U.S. authorities. Jon Decker, USA Radio News, Washington.
 
 [03:57:10] Pete Combs:  
 Los Angeles police Friday searched the home of actor Robert Blake, arrested Thursday on charges of murdering his wife. Officers also searched the home of Blake's bodyguard, Earl Caldwell. He's been implicated in the murder as well. Blake maintains he did not kill his wife last May. USA Radio News.
