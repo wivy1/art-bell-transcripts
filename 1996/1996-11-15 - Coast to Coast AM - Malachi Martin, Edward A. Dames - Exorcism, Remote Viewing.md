@@ -1376,8 +1376,11 @@ Yes.
 [02:05:59] Malachi Martin:  
 You know what I mean. We'll all get together again, but I agree with you fully about the way life changes.
 
-[02:06:05] Malachi Martin:  
-And no doubt up there, the church is the way you recall it. Yes, of course.
+[02:06:05] Art Bell:  
+And no doubt up there, the church is the way you recall it.
+
+[02:06:08] Malachi Martin:  
+Yes, of course.
 
 [02:06:10] Art Bell:  
 All right, I I would like to begin to take some calls here, if we might. Lots of people want to talk to you. So east of the Rockies, you're on the air with Dr. Malachi Martin. Hi. Hello there. No, I guess I didn't push the right button. First time caller line. You're on the air with Dr. Malachi Martin. Hi.
