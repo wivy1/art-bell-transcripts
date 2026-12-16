@@ -43,55 +43,55 @@ Wow.
 [00:05:30] Linda Moulton Howe:  
 Yes, it's all an amazing and unpredictable, which is what makes it so wonderful. And one of the project scientists is Lucy McFadden. She's a geologist and professor of astronomy at the University of Maryland. She's been working on Near over this whole period, and I talk with her about this historic Eros landing, in which the orbiter survived and kept sending signal. Here is Dr. McFadden.
 
-[00:05:59] Lucy McFadden:  
+[00:05:59] Lucy McFadden (recording):  
 Excellent. And we weren't expecting that, so it was all very exciting. But then we then the mission director, the person who's in charge of basically driving the spacecraft, he got all excited. He said, " Well, wouldn't it be great if we could, you know, launch again from the asteroid, look back, and take a picture of where we landed?" But his engineers did an assessment from this telemetry packet, which has information about the spacecraft, and they determined that they only have about one kilogram of fuel, which is not enough to do anything. So basically, we're sitting there. But meanwhile, one of the other team leaders, who Jack Tromka, who's in charge of the X-ray gamma ray spectrometer, he and his team said, " Oh no, Wait a minute. Well, we're sitting right here on the surface, and we can detect gamma rays, the natural radiation from the soil surface itself, and maybe we can make some measurements if we integrated for a week, turned our spectrometer, gamma ray spectrometer back on, and integrated for a week, we'd get some improved signal and get a very good measurement for this part of the soil.
 
-[00:07:07] Linda Moulton Howe:  
+[00:07:07] Linda Moulton Howe (recording):  
 Now, if you can get the permission for extending communication with the spacecraft on Eros for the gamma ray research, what would gamma ray information tell you? Tell us about it.
 
-[00:07:22] Lucy McFadden:  
+[00:07:22] Lucy McFadden (recording):  
 Elemental composition of the soil.
 
-[00:07:26] Linda Moulton Howe:  
+[00:07:26] Linda Moulton Howe (recording):  
 And from that, what could you learn?
 
-[00:07:26] Lucy McFadden:  
+[00:07:26] Lucy McFadden (recording):  
 Well, we're interested in that. I'm particularly interested in that because I've been analyzing reflected sunlight in the near infrared, which gives us signatures of metal, of minerals, which is rock, the minerals in the rock. But if we can get the abundance of the element iron, for example, that will constrain our analysis, saying we have to, we have the iron has to exist in certain state, and we it allows us to determine whether all of the iron is in the crystal structure that I measure in the near infrared spectrum, or whether some of it is in metallic iron, which I don't measure in the mineral and that's a very important piece of information. Whether I can get it, whether it's all in the structures, the mineral structures, or whether it's in some of it's in the metallic state.
 
-[00:08:27] Linda Moulton Howe:  
+[00:08:27] Linda Moulton Howe (recording):  
 Well, if you can refine what the minerals are on the surface of Eros, what will that tell you about the bigger picture?
 
-[00:08:34] Lucy McFadden:  
+[00:08:34] Lucy McFadden (recording):  
 Well, that that helps us. The composition of the minerals there is a reflection of the processing that has gone on the surface. Whether it has whether it's material that condensed at the early form early time of the solar system, or whether it's been partially heated or heated since it formed. So that the knowledge of the minerals and the distribution of metallic iron or iron in other minerals tells us whether Eros is primitive and has been unaltered since it formed at the beginning of the solar system, or whether it may have experienced some subsequent heating in its course during its youth in the solar system. Some of my teammates are starting to model mechanisms which would move some of the dust, fill in the craters. We see a lot of filled-in craters, but there is a question: Are these craters deep craters that are filled in with a lot of stuff, or are they flat craters that aren't very deep that don't have much? But that's one of the questions as we move into the realm of geology, studying a geological out how this material moves around on the surface. How parts of areas are smooth, filled in. We're actually calling them ponds. They seem to be filled in and smooth, but they're still they're rocks. When we get up there, they're rocks all over the place. So it's still rough, and many you know still often rough at the same time as there are places that are smooth.
 
-[00:10:12] Linda Moulton Howe:  
+[00:10:12] Linda Moulton Howe (recording):  
 And why do you think that there are so many more rocks per square area than they even move?
 
-[00:10:16] Lucy McFadden:  
+[00:10:16] Lucy McFadden (recording):  
 Well, that's another question. We're trying to quantify that. That's our first assumption, or that's our first sense when we look at it. But you know what? We have to actually sit there and count the rocks per square area. Compare it to the rock count on the moon. So, you know, before we spend a lot of time trying to explain the difference, we're still getting our facts.
 
-[00:10:43] Linda Moulton Howe:  
+[00:10:43] Linda Moulton Howe (recording):  
 I think the last time we talked, we also had the question about what did this produce the asteroid belt? The first place some people have speculated is that maybe there was some sort of a planetary body there, and that there was some kind of an impact that broke it up.
 
-[00:10:59] Lucy McFadden:  
+[00:10:59] Lucy McFadden (recording):  
 No, I think we're pretty comfortable with the model that that there was no that that it's the gravitational force of Jupiter interplaying with the gravitational force of the that prevented the planet from growing in the asteroid belt, so that there was never any big planet-sized object. The asteroids are just failed planets.
 
-[00:11:25] Linda Moulton Howe:  
+[00:11:25] Linda Moulton Howe (recording):  
 But you're still after the mystery about why there are these unusual smooth areas on Eros, right?
 
-[00:11:32] Lucy McFadden:  
+[00:11:32] Lucy McFadden (recording):  
 I think our mystery is what's the distribution of the boulders and the distribution of the craters. Are there small craters? Is there an absence of small craters? When we look around now, we've looked all over Eros, and it's pretty. There's a lot of activity. I mean, we've gotten down. We've gotten down so we see things that are inches across, and so it doesn't look smooth anymore. There's all these rocks. There rocks and boulders. It's pretty rough. Places they're relatively smoother, but that's inside one of the larger features. We're debating whether it's a crater or not. We think it's a crater.
 
-[00:12:13] Linda Moulton Howe:  
+[00:12:13] Linda Moulton Howe (recording):  
 Is that that sort of shadow-shaped place where you landed?
 
-[00:12:16] Lucy McFadden:  
+[00:12:16] Lucy McFadden (recording):  
 That area is now called Himeros,
 
-[00:12:17] Linda Moulton Howe:  
+[00:12:17] Linda Moulton Howe (recording):  
 And that is very unusual to look at in the area photograph.
 
-[00:12:23] Lucy McFadden:  
+[00:12:23] Lucy McFadden (recording):  
 Right, and that from a large distance it looks relatively smoother, but when we get down there and we landed in that area, when you get down and look up close, there is still it's very rough. There's a lot of debris spread out all over the asteroid.
 
 [00:12:39] Linda Moulton Howe:  
