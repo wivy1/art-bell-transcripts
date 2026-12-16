@@ -2304,7 +2304,7 @@ Okay, got to be quick because we're running out of time.
 [02:27:03] Caller 4 (Doug):  
 Okay, well, I'm still trying to pick my jaw up off the ground. I wasn't sure if I didn't tap into a session of Science Weekly or something.
 
-[02:27:10] Unknown Speaker 1:  
+[02:27:10] Art Bell:  
 Call us toll free at 1-800-618-8255.
 
 [02:27:17] Art Bell:  
