@@ -1105,13 +1105,13 @@ It is an unusual opportunity. I would really prefer have preferred to have Richa
 Well, I can kind of understand where they're coming from too, because you do offer us an opportunity to kind of go at them without them having a chance to respond. That's right. And so program, so it's only fair that they get a program to themselves.
 
 [01:43:58] Art Bell:  
-I I agree. I I found that a very compelling argument. Richard was kind of upset about it. I bet
+I I agree. I I found that a very compelling argument. Richard was kind of upset about it.
 
 [01:44:03] Kevin Randle:  
-He would have loved to confront
+I bet he would have loved to confront them.
 
 [01:44:05] Art Bell:  
-Those. Of course he would. Of course he would. And I understand that, but it is a compelling argument, and I do give people their own time here. So maybe we can give them their time and then have them back and perhaps have some form of of debate at that point. But if you have any questions, get them to me, and I promise you, I will ask. A wild card line, you're on the air with Kevin Randle. Hi. Hello. Hello.
+Of course he would. Of course he would. And I understand that, but it is a compelling argument, and I do give people their own time here. So maybe we can give them their time and then have them back and perhaps have some form of of debate at that point. But if you have any questions, get them to me, and I promise you, I will ask. A wild card line, you're on the air with Kevin Randle. Hi. Hello. Hello.
 
 [01:44:27] Caller 9 (Richard):  
 Yes. My name is Richard.
@@ -1159,10 +1159,7 @@ Ah.
 And I also think if NASA would confront Richard, he'd be better than upcoming Tyson and Holyfield fight.
 
 [01:45:50] Art Bell:  
-It would be, but I had I really found their argument compelling, and I really couldn't say no. And
-
-[01:45:56] Caller 10:  
-I hope you understand.
+It would be, but I had I really found their argument compelling, and I really couldn't say no. And I hope you understand.
 
 [01:45:57] Caller 10:  
 I understand that Art. I'm just so glad you finally got him to respond. Where
