@@ -946,14 +946,20 @@ Now that it could be a multitude of non-physicals that you could meet. You could
 [01:23:18] Art Bell:  
 All right, wildcard line. You're on the air with Albert Taylor.
 
+[01:23:21] Art Bell:  
+Hi.
+
 [01:23:22] Caller 11 (Dan):  
-Hi. Hi, Arthur. This is Dan in Virginia.
+Hi, Arthur. This is Dan in Virginia.
 
 [01:23:24] Art Bell:  
 Yes, sir.
 
 [01:23:25] Caller 11 (Dan):  
-Sounds like you're getting ready to have another out of body experience. Sooner than thanks for that weather out there. Oh, near death experience.
+Sounds like you're getting ready to have another out of body experience sooner than you think with that weather out there.
+
+[01:23:31] Albert Taylor:  
+Oh, near death experience.
 
 [01:23:33] Art Bell:  
 Yeah, as a matter of fact, I would warn people in the Pahrump Valley and maybe Las Vegas. I don't know to be wary of flash flooding. We're getting that kind of rain.
