@@ -991,7 +991,7 @@ Yeah, it does still fluctuate here and there. You know, it'll go up and down a l
 Okay, let's move east of the Rockies. You're on the air with Dr. Dean Radin and Art Bell. Hi.
 
 [02:05:50] Caller 7 (Jacob):  
-Hello. This is Jacob from Chinook, Kansas.
+Hello. This is Jacob from Chanute, Kansas.
 
 [02:05:53] Art Bell:  
 Yes.
