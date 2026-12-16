@@ -585,7 +585,7 @@ No, no, no, no, I'm talking about the same craft at the same location that Billy
 There's about a hundred people there. I've spoken to twelve. There's four other photographers I've talked to, either all of them or three of them. There's one guy I was over there when I was over last year. He told me the year before he and fifteen other people were outside, and I talked to some of the other people, and they all said the same thing. In broad daylight, two of the ships came and hovered over the center, high up in the sky, and danced around. They took photographs for thirty minutes. To them, what we have to understand is, to them, the UFO part is old news. For us. We're still fascinated with the ships they came in, like the Niña, the Pinta, the Santa Maria, and the Columbus story. This isn't about the ships they came in. This is about us and our survival. But we're gonna we're gonna move to that. But it's fair. It's fair questions, and it's still to get back to the question about me. Yes, I sell this DVD. I want people to have it because, quite frankly, when when we open up what this is about, I think some people may understand that I have that my feelings that this is truly about our future survival, are genuine feelings in my part.
 
 [00:56:45] Art Bell:  
-This concerns the message, of course. Yeah, and and we're about to get to that. But we've got plenty of time intentionally, and I'm not trying to be mean to you in any way. I'm just trying to hit you
+This concerns the message, of course. Yeah, and and we're about to get to that. But we've got plenty of time intentionally, and I'm not trying to be mean to you in any way. I'm just trying to hit you with
 
 [00:56:55] Michael Horn:  
 Lay into it.
