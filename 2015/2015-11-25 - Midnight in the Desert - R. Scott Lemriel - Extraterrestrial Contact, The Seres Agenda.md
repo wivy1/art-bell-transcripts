@@ -14,10 +14,10 @@ My pleasure, Art. In a long circle since you first started 20 years ago, and how
 Yeah, it's been an interesting odyssey. My career seems to have been filled with them. Anyway, it's great to have you, Scott. And you are a pretty unusual individual. You are in touch. I guess that's the right way to put it. With the Seres, so the first thing I want to ask is, how did this begin? I mean, how did you first become in touch with another race?
 
 [00:19:18] R. Scott Lemriel:  
-Should I go back to childhood experiences and tell you three of
+Should I go back to childhood experiences and tell you three of them?
 
 [00:19:21] Art Bell:  
-Them? You can sort of lead into it, however you want, whatever the right way to describe this is.
+You can sort of lead into it, however you want, whatever the right way to describe this is.
 
 [00:19:27] R. Scott Lemriel:  
 Okay, just to give a little background, so that you, Art, and your listeners have a little understanding of what brought me to this point.
