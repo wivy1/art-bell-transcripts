@@ -1057,13 +1057,13 @@ Yeah, because we're not sure how far behind or away this.
 Well, we know how far away it is. We just don't know how much how reflective the gases are going to be that are coming off of it.
 
 [01:16:26] Caller 16:  
-Okay, I have another point and a little funny note for you. in case of an alien attack, the ban on prayer in the classroom will temporarily be lifted. That's an interesting concept. Let's
+Okay, I have another point and a little funny note for you. in case of an alien attack, the ban on prayer in the classroom will temporarily be lifted. That's an interesting concept.
 
-[01:16:37] Whitley Strieber:  
-Hope
+[01:16:37] Art Bell:  
+Let's hope so.
 
 [01:16:38] Caller 16:  
-So. Yeah.
+Yeah.
 
 [01:16:39] Art Bell:  
 Well, all right. So that's where we are, and I I'm glad you came on the air tonight, Whitley, because I wanted to update everybody on where we are, where the astronomer is, why there was no news conference, the fact that it's probably coming up very shortly, and that we are going to, I guess, be patient.
