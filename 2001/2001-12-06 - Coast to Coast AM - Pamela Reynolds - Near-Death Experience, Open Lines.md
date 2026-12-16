@@ -2315,10 +2315,13 @@ Right.
 Then, no hallucinations, no imaginations, no dreams, no anything should be occurring because that's the electrical process of the brain.
 
 [01:53:04] Pamela Reynolds:  
-Exactly, and we're talking about an hour in that state, aren't?
+Exactly, and we're talking about an hour in that state, Art.
 
 [01:53:07] Art Bell:  
-Oh, I meant we're talking about just a few minutes.
+Oh, I meant to ask.
+
+[01:53:08] Pamela Reynolds:  
+We're not talking about just a few minutes.
 
 [01:53:10] Pamela Reynolds:  
 We're talking about an hour.
