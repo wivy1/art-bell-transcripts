@@ -423,10 +423,10 @@ Oh wow. Gay marriage.
 Yes.
 
 [00:40:23] Caller 9:  
-Personally, I don't have a problem with gay people. Really don't. I'm not the Christian person, I suppose. I don't go to church every Sunday. I just believe in morals, right and wrong, et cetera, et cetera. I don't believe that people being gay is right. I believe that. I
+Personally, I don't have a problem with gay people. Really don't. I'm not the Christian person, I suppose. I don't go to church every Sunday. I just believe in morals, right and wrong, et cetera, et cetera. I don't believe that people being gay is right. I believe that.
 
 [00:40:47] Art Bell:  
-Don't think it's right or wrong. I think it just is.
+I don't think it's right or wrong. I think it just is.
 
 [00:40:51] Caller 9:  
 Well, I mean.
@@ -1191,10 +1191,10 @@ Yeah,
 I have no problem with it. You know, if if I could interface with some computer and be able to say do calculations more quickly, or perhaps to see more thoroughly to the answers to various physics problems,
 
 [01:36:25] Art Bell:  
-Yes, you
+Yes.
 
 [01:36:26] Brian Greene:  
-Would be great. In fact, I do it now. I just don't do it in a manner that, as you say, seems as intimate. I sit in front of my computer many hours a day, and I constantly use it and certain software to do calculations that I can't do on my own. I can't do them by hand. They're just too hard.
+That would be great. In fact, I do it now. I just don't do it in a manner that, as you say, seems as intimate. I sit in front of my computer many hours a day, and I constantly use it and certain software to do calculations that I can't do on my own. I can't do them by hand. They're just too hard.
 
 [01:36:43] Art Bell:  
 Well, doesn't that combination of humans and machines almost appear inevitable now? If you do some very simple projections from where we are at this moment,
