@@ -38,48 +38,48 @@ And now, the Hall of Fantasy.
 Boy, those were the days. Radio.
 
 [00:24:37] Hall of Fantasy Announcer (recording):  
-Welcome to the Hall of Fantasy. Welcome to the series of radio dramas dedicated the unusual, and the unknown. Come with me, my friends. We shall descend to the world of the unknown and forbidden, down to the depths where the veil of time is lifted and the supernatural reigns as king. Come with me, and this is the tale of the shadow people.
+Welcome to the Hall of Fantasy. Welcome to the series of radio dramas dedicated to the supernatural, the unusual, and the unknown. Come with me, my friends. We shall descend to the world of the unknown and forbidden, down to the depths where the veil of time is lifted and the supernatural reigns as king. Come with me, and this is the tale of the shadow people.
 
-[00:25:07] Radio Drama Male Voice (recording):  
+[00:25:07] David (radio drama recording):  
 Elaine, have you been? I mean, have you seen anything else since you spoke to me last?
 
-[00:25:12] Radio Drama Female Voice (recording):  
+[00:25:12] Elaine (radio drama recording):  
 No, I haven't. Ever since mother died, nothing's happened.
 
 [00:25:16] Radio Drama Male Voice (recording):  
 Well, I only hope. Came from upstairs. Come on. You don't. I don't know anything. I only hope.
 
-[00:25:25] Radio Drama Female Voice (recording):  
-Even if anything happened
+[00:25:25] Elaine (radio drama recording):  
+Even if anything happened to him.
 
-[00:25:27] Radio Drama Male Voice (recording):  
-To him. We'll see in a moment.
+[00:25:27] David (radio drama recording):  
+We'll see in a moment.
 
-[00:25:27] Radio Drama Female Voice (recording):  
+[00:25:27] Elaine (radio drama recording):  
 There's no light in this room.
 
-[00:25:29] Radio Drama Male Voice (recording):  
+[00:25:29] David (radio drama recording):  
 Stay right here, Elaine. Where's the light?
 
-[00:25:32] Radio Drama Female Voice (recording):  
+[00:25:32] Elaine (radio drama recording):  
 Over to your left. David, what's wrong? Why didn't you leave the light on?
 
-[00:25:44] Radio Drama Male Voice (recording):  
+[00:25:44] David (radio drama recording):  
 Your father's dead, Elaine.
 
 [00:25:53] Hall of Fantasy Announcer (recording):  
 In just a moment, the Hall of Fantasy will present the Shadow People. And now for our story, an original tale of fantasy by Richard Thorne entitled "The Shadow People."
 
-[00:26:08] Radio Drama Male Voice (recording):  
+[00:26:08] David (radio drama recording):  
 Somewhere along the line of your life, you've met them. You have come in contact with the shadow people. When did we first discuss it? Oh yes, Brian and Elaine and I. It was in my apartment. There was only one light on in the entire place. What's wrong, Elaine? What's the matter?
 
-[00:26:38] Radio Drama Female Voice (recording):  
+[00:26:38] Elaine (radio drama recording):  
 It's silly, I know, but I've I thought I saw something in that doorway over there.
 
-[00:26:42] Radio Drama Male Voice (recording):  
+[00:26:42] David (radio drama recording):  
 Where?
 
-[00:26:42] Radio Drama Female Voice (recording):  
+[00:26:42] Elaine (radio drama recording):  
 Over there, right over there. Where are you going, David?
 
 [00:26:45] Radio Drama Male Voice (recording):  
