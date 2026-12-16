@@ -2065,118 +2065,118 @@ There you go.
 [01:32:01] Art Bell:  
 Here we go.
 
-[01:32:02] 911 dispatcher:  
+[01:32:02] 911 dispatcher (recording):  
 911 emergency.
 
 [01:32:04] 911 caller 14 (recording):  
 I look. My legs they itch so bad. I think I'm going to go crazy.
 
-[01:32:12] 911 dispatcher:  
+[01:32:12] 911 dispatcher (recording):  
 Okay, your legs itch very bad.
 
 [01:32:14] 911 caller 14 (recording):  
 Are you listening to me?
 
-[01:32:15] 911 dispatcher:  
+[01:32:15] 911 dispatcher (recording):  
 I sure am.
 
 [01:32:16] 911 caller 14 (recording):  
 Well, all right now. My legs are itching so bad.
 
-[01:32:20] 911 dispatcher:  
+[01:32:20] 911 dispatcher (recording):  
 Uh-huh.
 
 [01:32:21] 911 caller 14 (recording):  
 They're driving me crazy.
 
-[01:32:24] 911 dispatcher:  
+[01:32:24] 911 dispatcher (recording):  
 Okay, would you like to speak with the paramedics?
 
 [01:32:27] 911 caller 14 (recording):  
 I would like to speak to them, please. Thank you.
 
-[01:32:29] 911 dispatcher:  
+[01:32:29] 911 dispatcher (recording):  
 Here, let me transfer you. Hold on, please.
 
-[01:32:33] Fire dispatcher:  
+[01:32:33] Fire dispatcher (recording):  
 Fire emergency.
 
 [01:32:35] 911 caller 14 (recording):  
 Hello, is this the medics?
 
-[01:32:37] Fire dispatcher:  
+[01:32:37] Fire dispatcher (recording):  
 This is the fire department.
 
 [01:32:39] 911 caller 14 (recording):  
 The fire department?
 
-[01:32:41] Fire dispatcher:  
+[01:32:41] Fire dispatcher (recording):  
 Uh-huh. What did you need?
 
 [01:32:42] 911 caller 14 (recording):  
 Well, I don't, I have no fire. I have no fire.
 
-[01:32:44] Fire dispatcher:  
+[01:32:44] Fire dispatcher (recording):  
 Okay, you need paramedics?
 
 [01:32:46] 911 caller 14 (recording):  
 Excuse me?
 
-[01:32:46] Fire dispatcher:  
+[01:32:46] Fire dispatcher (recording):  
 Do you need paramedics?
 
 [01:32:48] 911 caller 14 (recording):  
 Uh, I don't know whether I need paramedics. I don't know.
 
-[01:32:53] Fire dispatcher:  
+[01:32:53] Fire dispatcher (recording):  
 What's the problem?
 
 [01:32:54] 911 caller 14 (recording):  
 My legs, my legs are itching something terrible. It's been that way for two or three days now.
 
-[01:33:01] Fire dispatcher:  
+[01:33:01] Fire dispatcher (recording):  
 Okay, how is your breathing?
 
 [01:33:03] 911 caller 14 (recording):  
 My breathing is fine. It's just that my legs itch me something terrible.
 
-[01:33:08] Fire dispatcher:  
+[01:33:08] Fire dispatcher (recording):  
 Is there a rash on it?
 
 [01:33:09] 911 caller 14 (recording):  
 A rash? That's right. I've been to the doctor, and I have a rash on my legs. Do you understand?
 
-[01:33:19] Fire dispatcher:  
+[01:33:19] Fire dispatcher (recording):  
 Uh-huh.
 
 [01:33:20] 911 caller 14 (recording):  
 I'm not going crazy. I have all my marbles. Do you understand? Just my legs.
 
-[01:33:26] Fire dispatcher:  
+[01:33:26] Fire dispatcher (recording):  
 Is there any pain with that?
 
 [01:33:28] 911 caller 14 (recording):  
 Any pain?
 
-[01:33:29] Fire dispatcher:  
+[01:33:29] Fire dispatcher (recording):  
 Uh-huh.
 
 [01:33:30] 911 caller 14 (recording):  
 Just a very bad itch.
 
-[01:33:33] Fire dispatcher:  
+[01:33:33] Fire dispatcher (recording):  
 Okay. We'll be right there, okay?
 
 [01:33:35] 911 caller 14 (recording):  
 Now, look, I don't want to spend a lot of money on [unclear: bandages] and things like that, because it is so, my legs itch me very bad.
 
-[01:33:44] Fire dispatcher:  
+[01:33:44] Fire dispatcher (recording):  
 That's fine. You can tell the paramedics when they get there, okay?
 
 [01:33:48] 911 caller 14 (recording):  
 All right. Thank you.
 
-[01:33:48] Fire dispatcher:  
+[01:33:48] Fire dispatcher (recording):  
 Okay. Bye-bye.
 
 [01:33:50] Art Bell:  
