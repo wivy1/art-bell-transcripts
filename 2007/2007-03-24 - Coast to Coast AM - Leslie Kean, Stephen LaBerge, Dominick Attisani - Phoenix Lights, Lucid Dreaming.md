@@ -283,7 +283,7 @@ I found it really intriguing. It's coming out that only rather 25% of the report
 That's true. Although, wasn't that comparable to the Project Blue Book? Didn't they have something like 30% or 33%? I thought it was when you actually looked at the data. I think they claimed it was lower, but isn't it when you actually looked at it that it was much higher? I don't.
 
 [00:27:01] Art Bell:  
-Well, maybe it's subjective, but the official version was very low, under ten.
+Well, maybe it's subjective, but the official version was very low, under 10%.
 
 [00:27:06] Leslie Kean:  
 No, the official version was, but I think if you actually read it, you know, people like Stan Friedman and who have studied this thing inside out, I think they concluded that it was actually quite a large percentage of cases. But here, the government is coming out and actually saying it.
