@@ -1358,10 +1358,10 @@ Well, that's the paradox, isn't it?
 Yes, sure, sure, it is.
 
 [01:29:00] Dean Radin:  
-Many things going on in experiments like this. That if I talk about it in any depth, and suddenly the
+There are many things going on in experiments like this that if I talk about it in any depth, and suddenly the...
 
 [01:29:07] Art Bell:  
-You ruin the experiment, correct? Obviously, wouldn't it be interesting to have a large group of people in space, perhaps in orbit, generally away from the magnetic field altogether, in some sort of control group.
+You ruin the experiment, correct? Obviously, wouldn't it be interesting to have a large group of people in space, perhaps in orbit, generally away from the magnetic field altogether, in some sort of control group?
 
 [01:29:21] Dean Radin:  
 Yes, that reminds me. I'm currently at the Institute of Noetic Sciences, and our founder, the Apollo 14 astronaut Edgar Mitchell, did just that. We didn't have a group in space, but we had this astronaut in space coming back from the moon to the earth, and did, as far as we can tell, the only ESP experiment in history in space.
