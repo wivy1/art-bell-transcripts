@@ -1591,9 +1591,9 @@ And then all of a sudden, it just started going real quick, and it said, "Keep p
 [01:49:38] Art Bell:  
 I can understand. I appreciate the story, sir. Thank you. And that is the Ouija board, and I think that Ouija boards are nothing to play with. I think that when you use a Ouija board, you invite the possibility of a real danger. That when- and I don't even know that it is specifically the Ouija board. It's just that you have put yourself in such a receptive mood and such a non-specifically receptive mood that anything may show up. Ouija boards, mirrors, things that put you in a receptive mood. I think you do at your own risk. I mean that.
 
-Hi, Art. The following is more a premonition than a ghost story, but very strange and very true. In 1974, my husband's baby brother, 27 years old, had gone to visit some of his friends who owned a bar in Biloxi, Mississippi. He didn't drink, just liked to hang out with friends. A young woman walked into the bar. She'd been roller-skating and had fallen. She was about three months pregnant and was having some discomfort. Her husband was in the military overseas. My brother-in-law did not know this woman, but offered to drive her home and she accepted. On the way, they were hit by a drunk driver and killed instantly.
+“Hi, Art. The following is more a premonition than a ghost story, but very strange and very true. In 1974, my husband's baby brother, 27 years old, had gone to visit some of his friends who owned a bar in Biloxi, Mississippi. He didn't drink, just liked to hang out with friends. A young woman walked into the bar. She'd been roller-skating and had fallen. She was about three months pregnant and was having some discomfort. Her husband was in the military overseas. My brother-in-law did not know this woman, but offered to drive her home and she accepted. On the way, they were hit by a drunk driver and killed instantly.
 
-Later that day, my mother-in-law walked into his bedroom. Lying on his dresser, in plain sight, were his life insurance papers, instructions explaining how to distribute his personal effects, detailed instructions explaining how he wanted to be buried, and a list of people to contact in case of death. Art, I realize it sounds strange, but it's the truth. Linda in Metairie, Louisiana.
+Later that day, my mother-in-law walked into his bedroom. Lying on his dresser, in plain sight, were his life insurance papers, instructions explaining how to distribute his personal effects, detailed instructions explaining how he wanted to be buried, and a list of people to contact in case of death. Art, I realize it sounds strange, but it's the truth.” Linda in Metairie, Louisiana.
 
 On the toll-free line, you're on the air. Hello.
 
@@ -1780,7 +1780,7 @@ Call Art Bell in the Kingdom of Nye, toll-free at 1-800-618-8255, 1-800-618-TALK
 [02:05:03] Art Bell:  
 If you need proof, you may not find it here. On the other hand, collectively, as you listen, to deny the intelligent, articulate stories that you're hearing seem silly.
 
-Dear Art, my grandmother Lucy used to come to my family on certain days and tell us that she had seen the lady dressed in black. That day, somebody in the family would die. She was frighteningly right. For when she saw this woman, someone in the family always died on the same day. Lucy was the only one that could see the lady in black. That's Ryan from Kogoland.
+“Dear Art, my grandmother Lucy used to come to my family on certain days and tell us that she had seen the lady dressed in black. That day, somebody in the family would die. She was frighteningly right. For when she saw this woman, someone in the family always died on the same day. Lucy was the only one that could see the lady in black.” That's Ryan from Kogoland.
 
 On the wild card line, you're on the air. Good morning.
 
