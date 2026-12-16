@@ -380,13 +380,7 @@ Hello. How are you?
 Pretty well, sir.
 
 [00:36:43] Caller 8 (Joe):  
-Good. I'm from Boston,
-
-[00:36:44] Caller 8 (Joe):  
-And
-
-[00:36:45] Caller 8 (Joe):  
-My name is Joe.
+Good. I'm from Boston, and my name is Joe.
 
 [00:36:46] Art Bell:  
 Okay, Joe, extinguish your radio totally.
