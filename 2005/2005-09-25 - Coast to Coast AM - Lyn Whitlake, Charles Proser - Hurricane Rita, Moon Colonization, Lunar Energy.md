@@ -862,7 +862,7 @@ Same effect, less cost, and then the military said, "Well, then we don't have to
 It did.
 
 [01:18:08] Charles Proser:  
-And the main Russian, who was the father of the Russian space initiative, Korolev, also suddenly died. Khrushchev was deposed, and the Russians' space initiative went dormant. So there was no real reason to keep beating the Russians. We'd beaten them. We'd shown the flag, and people basically lost interest. Although NASA went on at thirteen billion dollars a year for the last for forty years, trying to come up with some other reasons to exist, which they successfully did, but colonizing the moon and having a base there, a continual base, was seen as too expensive, and there was no real reason to do it at that time.
+And the main Russian, who was the father of the Russian space initiative, Korolev, also suddenly died. Khrushchev was deposed, and the Russians' space initiative went dormant. So there was no real reason to keep beating the Russians. We'd beaten them. We'd shown the flag, and people basically lost interest. Although NASA went on at $13 billion a year for the last for forty years, trying to come up with some other reasons to exist, which they successfully did, but colonizing the moon and having a base there, a continual base, was seen as too expensive, and there was no real reason to do it at that time.
 
 [01:18:58] Art Bell:  
 Is helium three the reason?
@@ -892,7 +892,7 @@ Yes. In fact, there's a very intelligent scientist, David Criswell, at the Unive
 Right, and you're making the case what that solar power in orbit, solar power in orbit in the long run is not economically nor scientifically feasible because things would hit it. The amount of junk after a while that we'd have up there would be overwhelming to the point that it would make it not practical.
 
 [01:20:42] Charles Proser:  
-Well, that's it's one concern. Now there's ways around it. You know, a space junk man, space vacuum cleaner, something to keep cleaning it up. Yeah, but it would be continually degrading. You know, the but the main problem is again the cost to orbit at ten thousand dollars a kilo. That's coming down, but only as private enterprise gets into it, like Elon Musk and his rocket and Rutan and their ways to try to get into orbit. The space elevator may be the answer.
+Well, that's it's one concern. Now there's ways around it. You know, a space junk man, space vacuum cleaner, something to keep cleaning it up. Yeah, but it would be continually degrading. You know, the but the main problem is again the cost to orbit at $10,000 a kilo. That's coming down, but only as private enterprise gets into it, like Elon Musk and his rocket and Rutan and their ways to try to get into orbit. The space elevator may be the answer.
 
 [01:21:15] Art Bell:  
 Yes, you want to go ahead and explain that concept.
@@ -910,7 +910,7 @@ Same thing. A Russian, Tsiolkovsky, came up with this idea in 1885 or so, and th
 That would come from the nano
 
 [01:21:52] Charles Proser:  
-Carbon nanotubes. Yes, buckyballs expressed as carbon long carbon tubes, put together in a ribbon, and then you send a mechanical climber up and down, adding more ribbons as you go, until you can. Now mechanically, you're sending things into space, so you're not taking a big tank full of fuel, and you're getting power from the ground by hitting it with lasers, that are transformed into kinetic energy and drive the mechanical shuttles up and down the elevator. So using this, you can bring cost orbit down to something closer to a hundred dollars a kilo to orbit. Now things start getting doable as far as putting a lot of stuff up into space, including people.
+Carbon nanotubes. Yes, buckyballs expressed as carbon long carbon tubes, put together in a ribbon, and then you send a mechanical climber up and down, adding more ribbons as you go, until you can. Now mechanically, you're sending things into space, so you're not taking a big tank full of fuel, and you're getting power from the ground by hitting it with lasers, that are transformed into kinetic energy and drive the mechanical shuttles up and down the elevator. So using this, you can bring cost orbit down to something closer to $100 a kilo to orbit. Now things start getting doable as far as putting a lot of stuff up into space, including people.
 
 [01:22:45] Art Bell:  
 Very very doable. I love the idea of a space elevator or you know a freight elevator in essence to take things up at a very inexpensive price. But how realistic is it? I've interviewed people in the nano world and they seem to really feel that not only is it possible, but it's in the near term that we could come up with this substance in the near term.
