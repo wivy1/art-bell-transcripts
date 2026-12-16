@@ -1072,13 +1072,13 @@ Were recorded within 20 seconds of each other. And this is where I get the feeli
 [01:28:11] Art Bell:  
 All right, here it comes.
 
-[01:28:12] EVP recording:  
+[01:28:12] Brendan Cook (recording):  
 Did you scratch that lady? Why would you do that?
 
 [01:28:20] Art Bell:  
 Oh, brother, I'm a big freak. Clearly, it sounds. It does sound like he's saying. I shouldn't use the word clearly. It's not entirely clear, but yes, it sounds like he's saying I'm a big freak. Listen carefully.
 
-[01:28:40] EVP recording:  
+[01:28:40] Brendan Cook (recording):  
 Did you scratch that lady? Why would you do that?
 
 [01:28:53] Art Bell:  
