@@ -1660,7 +1660,10 @@ A mere 39 light years.
 From each other, those two stars are only an eighth of a light year apart. That's thirty-five times closer than the sun is to the next star over. They got next door neighbors, and much more important, they're a cool billion years older than the sun. You expect they know some things we don't know. I'm not saying everybody's from there. I say we have one case that points to them.
 
 [02:07:11] Art Bell:  
-Okay. What do they want? Well, I have. They tease us with appearances. They tease us with.
+Okay. What do they want? In other words, they tease us with appearances.
+
+[02:07:18] Stanton Friedman:  
+They tease us with...
 
 [02:07:20] Stanton Friedman:  
 They're doing their thing. They're not teasing us.
