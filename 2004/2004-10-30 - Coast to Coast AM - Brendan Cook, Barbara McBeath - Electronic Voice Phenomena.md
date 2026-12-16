@@ -2364,10 +2364,10 @@ Yeah, there really isn't one.
 [02:37:21] Art Bell:  
 Right. Listen again, folks. This is a good or a bad one, depending on your point of view.
 
-[02:37:27] Barbara McBeath:  
+[02:37:27] Barbara McBeath (recording):  
 Can you tell me who you are? My name Barbara and this is Brendan.
 
-[02:37:36] Brendan Cook:  
+[02:37:36] Brendan Cook (recording):  
 How old are you?
 
 [02:37:46] Art Bell:  
