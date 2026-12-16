@@ -242,7 +242,7 @@ The sex dealings.
 Of course. For example, is there are there indications that these sexual unions have produced offspring?
 
 [00:11:11] Cynthia L. Turnage:  
-Oh yes. Bud Hopkins wrote a book, and there's a woman in it. I think Kathie Davis was the name they used, and she saw her little hybrid children, and not only her, but there's been numerous other cases where they claim that they've seen a like a baby that looks like a little cross between a little gray and a human, and it's got the wispy blonde hair and the big eyes, and some of the aliens that we're seeing now that people are telling about appear to be crosses between humans and some type of extraterrestrial. I used to know this, or I know this girl named Christine Morciglio that used to work for Bud Hopkins, and she would go through his mail for him, and he's only interested in cases that concern the little grays.
+Oh yes. Budd Hopkins wrote a book, and there's a woman in it. I think Kathie Davis was the name they used, and she saw her little hybrid children, and not only her, but there's been numerous other cases where they claim that they've seen a like a baby that looks like a little cross between a little gray and a human, and it's got the wispy blonde hair and the big eyes, and some of the aliens that we're seeing now that people are telling about appear to be crosses between humans and some type of extraterrestrial. I used to know this, or I know this girl named Christine Morciglio that used to work for Budd Hopkins, and she would go through his mail for him, and he's only interested in cases that concern the little grays.
 
 [00:11:56] Art Bell:  
 Right.
@@ -1406,7 +1406,7 @@ Uh-huh.
 And that might give somebody some indication of how high.
 
 [01:13:09] Cynthia L. Turnage:  
-Well, plus there's tidal waves that occur during that pole shift. If you read the H. R. Hayes's, it describes in there flooding, terrible rain, a dark cloud, the earth's gone crazy. You know, if you read that book, 5/5/2000 Ice, he gives another excellent description of what happens. It's pretty much catastrophic all over the earth. Maybe some of the highest mountains people managed to survive on those, but that's all I know about that.
+Well, plus there's tidal waves that occur during that pole shift. If you read the Atrahasis, it describes in there flooding, terrible rain, a dark cloud, the earth's gone crazy. You know, if you read that book, 5/5/2000 Ice, he gives another excellent description of what happens. It's pretty much catastrophic all over the earth. Maybe some of the highest mountains people managed to survive on those, but that's all I know about that.
 
 [01:13:41] Art Bell:  
 All right, first time caller line, you're on the air with Cynthia Turnage. Good morning.
