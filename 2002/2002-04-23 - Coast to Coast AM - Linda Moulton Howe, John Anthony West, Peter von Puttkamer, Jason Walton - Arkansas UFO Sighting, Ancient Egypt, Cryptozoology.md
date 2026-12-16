@@ -70,52 +70,52 @@ Yeah. Yeah. It's huge and it's just creeping. Yeah. If that's a triangle,
 [00:09:00] Linda Moulton Howe:  
 It cannot be one thing, can it? Brent Cater, retired TV broadcast engineer from Clarksville, Arkansas.
 
-[00:09:10] Brent Cater:  
+[00:09:10] Brent Cater (recording):  
 And what I saw when I finally did see them were three lights in a triangle formation, very high, very high up in the stars. Seemingly, all three lights seem to stop almost directly overhead.
 
 [00:09:31] Linda Moulton Howe:  
 Don Klinebrink, service engineer for industrial equipment in Southaven, Mississippi.
 
-[00:09:39] Don Klinebrink:  
+[00:09:39] Don Klinebrink (recording):  
 Those points of light looked just like the stars, and they formed an asymmetrical triangle. They didn't to be all arranged evenly, but I was really impressed with how much of the how large it was and how slow it was moving. I was sort of blinded by the screen on my video camera, but I pointed it as best I could to up to where the three points of light were, and tried to get something. But there was no way to see on the video camera screen the objects because it just doesn't show small points of light very well.
 
 [00:10:21] Linda Moulton Howe:  
 Bob Martin, pilot and aircraft mechanic from Olivet, Missouri.
 
-[00:10:26] Bob Martin:  
+[00:10:26] Bob Martin (recording):  
 It could have been huge because I really had no reference point or them up against the stars. They were just big and bright, and they could have stretched for miles.
 
 [00:10:36] Linda Moulton Howe:  
 And that would tend to support the idea that this was a formation of three objects moving in exquisite precision over three minutes, not any kind of a large object, especially since all of us seem to see the stars in and around the moving stars. Yes, Nancy Martin, corporate marketing assistant in Olivet, Missouri.
 
-[00:11:00] Nancy Martin:  
+[00:11:00] Nancy Martin (recording):  
 They were moving too slowly to be satellites, and they moved till almost directly overhead, and then they faded to a brownish color and kind of flickered out.
 
-[00:11:12] Linda Moulton Howe:  
+[00:11:12] Linda Moulton Howe (recording):  
 Did you, watching through binoculars, note if all three lights, when they stopped, did they fade out together, or did one fade out and then another and another?
 
-[00:11:24] Nancy Martin:  
+[00:11:24] Nancy Martin (recording):  
 They seemed to fade out just slightly behind each other. It was 11:05 when they flickered out. That's when I said it's 11:05.
 
-[00:11:35] Bob Martin:  
+[00:11:35] Bob Martin (recording):  
 About five minutes after the lights went out, I noticed an F-15 flew overhead with an extremely bright strobe light, following their basically their same trajectory. And this guy was flat out flying. I mean, he was probably subsonic, but I bet he was doing over 600 knots.
 
 [00:11:56] Linda Moulton Howe:  
 Deanna Ming, TV studio tech, Memphis, Tennessee.
 
-[00:12:01] Deanna Ming:  
+[00:12:01] Deanna Ming (recording):  
 I think it was something alien, and I think it was something that was attempting to be hidden, but maybe we were supposed to see it. I'm not sure.
 
 [00:12:17] Linda Moulton Howe:  
 Stephen Kelbs, maintenance engineer in Wood River, Illinois.
 
-[00:12:21] Stephen Kelbs:  
+[00:12:21] Stephen Kelbs (recording):  
 It was just exhilarating. It's the only way I can put it for myself. It was just very exhilarating at that in that particular moment. I just never felt so alive. I was witness to something special. It was. I had adrenaline flowing through my veins like never before, and I was just so happy to be able to witness that, and I just kept thinking I wanted to see more.
 
 [00:12:50] Linda Moulton Howe:  
 Joanne Scarpellini, retired researcher, assistant in neurology and neurochemistry at Washington University Medical School in St. Louis.
 
-[00:13:01] Joanne Scarpellini:  
+[00:13:01] Joanne Scarpellini (recording):  
 What are they? What kind of mechanics are here? What who has something that we haven't, or at least as far as I know, don't have a clue as to propulsion and so on? Because these things can stop in flight and then continue. And sure wasn't a helicopter, and I think that's about the only thing we have that can do that.
 
 What are they here to do?
@@ -125,19 +125,19 @@ How long have they been here? Why they doing it? There's just no end to the ques
 [00:13:34] Linda Moulton Howe:  
 There are NASA satellites called clusters launched in July 2000 to study the magnetosphere. There are four of them that travel polar orbits together, and I wondered if cluster satellites could explain the strange triangle formation. So I contacted Melvin Goldstein, project manager of the Cluster Satellite Program at NASA Goddard in Greenbelt, Maryland.
 
-[00:14:00] Melvin Goldstein:  
+[00:14:00] Melvyn Goldstein (recording):  
 Then we pulled up the orbit here, and starting on day 104, which is April 14th, and running through day 105, which is the 15th, spacecraft are predominantly in the day side of the Earth, and throughout the entire day, one hundred four till the beginning of April 15th, they're out in front of the Earth on the day side, and it isn't until very late in the day on the fifteenth, which is Monday, that they actually go into the night side of the Earth. So it doesn't seem plausible.
 
-[00:14:40] Linda Moulton Howe:  
+[00:14:40] Linda Moulton Howe (recording):  
 So they could not the cluster two satellites could not explain that sighting on Sunday of April 14th.
 
-[00:14:48] Melvin Goldstein:  
+[00:14:48] Melvyn Goldstein (recording):  
 No, I don't. No, I don't think that's going to be viable as an explanation. I really have no idea what phenomena these people saw? There aren't that many satellites that are visible by naked eye, but there are a few.
 
-[00:15:11] Linda Moulton Howe:  
+[00:15:11] Linda Moulton Howe (recording):  
 But we just eliminated that cluster too. Could not.
 
-[00:15:14] Melvin Goldstein:  
+[00:15:14] Melvyn Goldstein (recording):  
 Yeah, cluster is almost impossible to see with naked eye. I mean, it's been seen with telescopes, but I would been very surprised if somebody actually had managed to see it with naked eye or even with binoculars.
 
 [00:15:29] Art Bell:  
