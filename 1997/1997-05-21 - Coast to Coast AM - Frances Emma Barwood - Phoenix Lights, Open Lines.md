@@ -2093,7 +2093,7 @@ What exactly did they say?
 Okay, well I'll go down to one of the paragraphs. It says, " Such microphone titans as Rush Limbaugh, Don Imus, and Larry King continue to flourish, but the buzz these days is more likely to be about Dr. Laura's advice on sexual responsibility or Art Bell, a lone wolf broadcasting from the desert outside Las Vegas."
 
 [02:16:58] Art Bell:  
-That's very nice, and it's very it's very correct. It's the buzz inside of talk radio right now as well. There is a new there's a magazine inside the business called Talkers, and I got my new issue of it. I think day before yesterday, and plastered right across the front is talk radio and politics. What future do they have together? And everybody inside talk radio is all of a sudden talking about it. I've known about this for a couple of years now.
+That's very nice, and it's very it's very correct. It's the buzz inside of talk radio right now as well. There is a new there's a magazine inside the business called Talkers, and I got my new issue of it. I think day before yesterday, and plastered right across the front is “Talk Radio and Politics.” What future do they have together? And everybody inside talk radio is all of a sudden talking about it. I've known about this for a couple of years now.
 
 [02:17:29] Caller 19 (Don):  
 Well, this is something I've heard you mention numerous times.
