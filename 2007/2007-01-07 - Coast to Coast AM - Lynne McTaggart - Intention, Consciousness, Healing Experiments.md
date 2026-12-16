@@ -134,10 +134,10 @@ Okay. From where?
 Dolores, Colorado.
 
 [00:14:56] Art Bell:  
-Dolores, Colorado. I'd love to see that. In
+Dolores, Colorado. I'd love to see that.
 
 [00:14:59] Caller 1 (Larry):  
-1897\.
+In 1897.
 
 [00:15:00] Art Bell:  
 But again, you're going to have to send it in the mail, right? And I really don't have a a mail address you can send to other than Premier. Now, if you send it, if you send it to Premier now, it'll be safe because they'll be able to get it to me. So, I guess that's the way you're going to have to do it.
