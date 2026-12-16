@@ -11,7 +11,7 @@ A one-time adviser to NASA and Walter Cronkite during the manned space years of 
 Good morning, Art.
 
 [00:00:31] Art Bell:  
-Good, good morning, Richard. Kind of, I don't know where to start. We have NASA news, but before I get to that, Richard, a second large iceberg has broken off the Antarctic and the Ross Ice Shelf. Let me read this to you. Reuters: A second giant iceberg has broken off from Antarctica and is bumping into a huge iceberg that broke off the Ross Ice Shelf last week. Matthew Lazzara of the University of Wisconsin's Antarctic Meteorological Research Center found the latest iceberg, which will be named B-17, while scanning images taken from a satellite orbiting the poles. He said the new iceberg, check this, lies to the north and east of Roosevelt Island and is 80 miles by 12 miles. The larger iceberg that broke off the other day is 183 miles by 23 miles, and all of this visible from satellite. Something's going on down in the Arctic.
+Good, good morning, Richard. Kind of, I don't know where to start. We have NASA news, but before I get to that, Richard, a second large iceberg has broken off the Antarctic and the Ross Ice Shelf. Let me read this to you. Reuters: A second giant iceberg has broken off from Antarctica and is bumping into a huge iceberg that broke off the Ross Ice Shelf last week. Matthew Lazzara of the University of Wisconsin's Antarctic Meteorological Research Center found the latest iceberg, which will be named B-17, while scanning images taken from a satellite orbiting the poles. He said the new iceberg, check this, lies to the north and east of Roosevelt Island and is 80 miles by 12 miles. The larger iceberg that broke off the other day is 183 miles by 23 miles, and all of this visible from satellite. Something's going on down in the Antarctic.
 
 [00:01:37] Richard C. Hoagland:  
 Yeah, I'm looking at the same Reuters story. By the way, they compared the larger iceberg, thank goodness, to Jamaica. They stopped picking on Rhode Island, I guess, or Delaware.
@@ -26,13 +26,13 @@ It's hyperdimensional weather. I mean, I'm sitting here in the middle of a blizz
 Yes.
 
 [00:01:54] Richard C. Hoagland:  
-Well, you gently gave it to us tonight, and so at 7,000 feet in front of a nice crackling fire, we've got snow whipping around. We have ice. We have winds above 50 miles an hour, according to the local weather forecast guys, and it's going to continue. They tell me for the next couple of days. And you know, tonight or tomorrow is April 1st, but I don't think this is an April Fool's joke. I think the weather is in fact changing. The climate is changing, and one of my authorities that I can cite is none other than Lee. Is it Lee Dwyer, the head of FEMA?
+Well, you gently gave it to us tonight, and so at 7,000 feet in front of a nice crackling fire, we've got snow whipping around. We have ice. We have winds above 50 miles an hour, according to the local weather forecast guys, and it's going to continue. They tell me for the next couple of days. And you know, tonight or tomorrow is April 1st, but I don't think this is an April Fool's joke. I think the weather is in fact changing. The climate is changing, and one of my authorities that I can cite is none other than Lee. Is it Lee DeWitt, the head of FEMA?
 
 [00:02:26] Art Bell:  
 I'm not sure.
 
 [00:02:27] Richard C. Hoagland:  
-Well, his last name is Dwyer. I forget his first name.
+Well, his last name is DeWitt. I forget his first name.
 
 [00:02:29] Art Bell:  
 Okay.
