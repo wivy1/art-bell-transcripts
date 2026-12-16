@@ -539,7 +539,16 @@ Even argue that we that we actually know less now than we did before. We're more
 All right. Well, then here comes a big one, and maybe the last one before we get going. But I would like to know your opinion. Having done this for years and years and years and years, about whether these are people that we're hearing from that are in heaven, or these are people that we're hearing from that are have died but are on Earth, stuck on Earth for some period of time, or in some cases, are we hearing from people that are burning?
 
 [00:53:49] Brendan Cook:  
-You know, I hate to answer it this way, but honestly, I think it's everything. I think judging by some of the voices, and again, context is the biggest part of this. Context is everything. How relevant are the answers to the question? Exactly. And I would say that we have a little bit of. We've recorded voices from everything, and how again? How we do this? I'm not sure how it works, but I do believe we have recorded voices from hell. I believe we have recorded voices from people that have been stuck here.
+You know, I hate to answer it this way, but honestly, I think it's everything. I think judging by some of the voices, and again, context is the biggest part of this. Context is everything.
+
+[00:54:07] Jimmy Chunga:  
+How relevant are the answers to the question?
+
+[00:54:09] Art Bell:  
+Exactly.
+
+[00:54:10] Brendan Cook:  
+And I would say that we have a little bit of. We've recorded voices from everything, and how again? How we do this? I'm not sure how it works, but I do believe we have recorded voices from hell. I believe we have recorded voices from people that have been stuck here.
 
 [00:54:30] Jimmy Chunga:  
 Recorded voices from things that have never been human and have never had a body.
@@ -2065,8 +2074,11 @@ And
 [02:26:20] Art Bell:  
 Absolutely,
 
-[02:26:21] Jimmy Chunga:  
-Yeah. So this is me tagging this. And again, because you know there there is something very very dark about Brendan and I have had some pretty malicious and malevolent run-ins at this place, and you'll clearly hear a very dark and deep voice say, " Get out." It's that classic haunted voice, you know.
+[02:26:21] Brendan Cook:  
+Yeah. So this is me tagging this.
+
+[02:26:23] Jimmy Chunga:  
+And again, because you know there there is something very very dark, both Brendan and I have had some pretty malicious and malevolent run-ins at this place, and you'll clearly hear a very dark and deep voice say, " Get out." It's that classic haunted voice, you know.
 
 [02:26:45] Art Bell:  
 All right, here it comes.
