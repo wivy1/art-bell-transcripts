@@ -411,11 +411,8 @@ I knew, and I would go to their house. With your beginning, all right, the physi
 [00:39:16] Art Bell:  
 All right, all right. But I've got to pin it down to something I understand. When you were out of your body,
 
-[00:39:20] Albert Taylor:  
-Do
-
 [00:39:20] Art Bell:  
-You see things still?
+Do you see things still?
 
 [00:39:21] Albert Taylor:  
 Definitely.
