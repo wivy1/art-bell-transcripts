@@ -340,7 +340,7 @@ Well, people are-they're probably picturing a an astronaut on the moon in a spac
 [01:10:46] Art Bell:  
 All right.
 
-[01:10:48] Tony Phillips:  
+[01:10:48] Tony Phillips (recording):  
 The January 20th proton storm was, by some measures, the biggest since 1989. It was particularly rich in high-speed protons, packing more than 100 million electron volts of energy. Such protons can burrow through 11 centimeters of water. A thin-skinned spacesuit would have offered little resistance.
 
 [01:11:09] Art Bell:  
