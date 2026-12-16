@@ -585,13 +585,13 @@ Okay, so the court. I was at a dinner party up in Washington at the end of 2007,
 Right.
 
 [01:19:06] Catherine Austin Fitts:  
-Okay, so let's look at that. Let's say
+Okay, so let's look at that. Let's say that.
 
 [01:19:08] Art Bell:  
-That sounds a little high, but I guess it could be
+Sounds a little high, but I guess it could be.
 
 [01:19:11] Catherine Austin Fitts:  
-Sounds a little. I think my guess is that that estimate includes when TV is on and you're doing other things, so you're making dinner or you're getting dressed in the morning and the television is on.
+Sounds a little high. I think my guess is that that estimate includes when TV is on and you're doing other things, so you're making dinner or you're getting dressed in the morning and the television is on.
 
 [01:19:23] Art Bell:  
 Yeah, that means we're about to get it.
