@@ -1331,7 +1331,13 @@ And they're proving scientifically. You're absolutely right.
 Yeah.
 
 [01:49:08] Art Bell:  
-In control groups. Now in control groups. They're doing some other work too at Princeton that involves the mind affecting random numbered generators, and they are proving that it can be done. And I have done it, Uri. I've got a I've got the program.
+In control groups. Now-
+
+[01:49:10] Uri Geller:  
+In control groups.
+
+[01:49:10] Art Bell:  
+They're doing some other work too at Princeton that involves the mind affecting random numbered generators, and they are proving that it can be done. And I have done it, Uri. I've got a I've got the program.
 
 [01:49:22] Uri Geller:  
 I believe you. I mean, Professor Jahn for 11 years, and this is Princeton University. We're not talking about a small parapsychological Association. Here, this is a mega university, a prestigious conservative place. I've been a professor for 11 years, not for one month, because I was tested at Stanford for just maybe six months.
