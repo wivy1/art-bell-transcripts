@@ -1313,7 +1313,7 @@ And what did you?
 And yes, and what did you find when you went and had these conversations. What did you discover?
 
 [01:57:03] M. R. Franks:  
-I discovered a firm belief in the ability of the human mind to act on matter, and that's all I can say about.
+I discovered a firm belief in the ability of the human mind to act on matter, and that's all I can say about that.
 
 [01:57:15] Art Bell:  
 Did you prove that to yourself to a satisfactory degree scientifically? Were you able to actually prove that somebody affected matter in a or?
