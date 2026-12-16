@@ -10,7 +10,7 @@ Translated, we're going to talk about reincarnation, and we have an incidence in
 And I, the way I look at this as I listen to you, is that it frightened you or challenged you to the degree that you then turned around and blocked it out, or in other words, you found more than you wanted to find.
 
 [00:00:39] John Altshuler:  
-I can't say I found more than I wanted to find. I simply would put it another way, and that is that the intimidation and the fear effectively helped my memory lapse in detail, and I found what I found. Now I can tell you, subsequent to that time, in the last few years, which only go back about four now, I've done additional studies that I am very cognizant of, and I know very well. But to go back to maybe seven, I can't give you the details that I can from today.
+I can't say I found more than I wanted to find. I simply would put it another way, and that is that the intimidation and the fear effectively helped my memory lapse in detail, and I found what I found. Now I can tell you, subsequent to that time, in the last few years, which only go back about four now, I've done additional studies that I am very cognizant of, and I know very well. But to go back to 1967, I can't give you the details that I can from today.
 
 [00:01:25] Art Bell:  
 That's probably one of the first examined animal mutilation cases in the country, and that's why I wanted to talk to you a little bit about that. And I'm glad I did. That's a remarkable thing to have done, Doctor. And so now I guess we can move forward a little bit. When did you come back to this whole? In other words, a number of years obviously elapsed when you not only didn't think about it, but actively blocked it out. And then at some point you came back to it again. How did that happen?
@@ -21,7 +21,7 @@ The period of time from that early situation to my getting back into investigati
 I thought I was involved. I just would say, " Hey, this is crazy."
 
 [00:02:47] Art Bell:  
-22 years brings us to about 1989, and I think the beginning of your relationship with Linda Howe. Doctor, I must ID the radio station. So stand by, just one moment. We'll be right back you. You're listening to Dr. Altshuler, who, by the way, is with us from his home in Englewood, Colorado, and we'll be right back to him.
+22 years brings us to about 1989, and I think the beginning of your relationship with Linda Howe. Doctor, I must ID the radio station. So stand by, just one moment. We'll be right back to you. You're listening to Dr. Altshuler, who, by the way, is with us from his home in Englewood, Colorado, and we'll be right back to him.
 
 [00:03:21] Unknown Speaker 1:  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
