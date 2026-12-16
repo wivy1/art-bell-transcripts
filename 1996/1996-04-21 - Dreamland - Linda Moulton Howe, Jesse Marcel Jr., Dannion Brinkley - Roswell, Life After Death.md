@@ -705,7 +705,7 @@ In other words, it doesn't really matter what we do. Do we? Do we?
 Do we rise like a phoenix?
 
 [01:12:16] Dannion Brinkley:  
-Oh yes. Yeah, we are the we're the we're the champions. We're the we're the great. We must. We are the great champion, and we will succeed. So, 1975 to 1989, or 19 when I turned 40 years old, I had lost faith. I couldn't believe that the predictions started coming true, and I didn't know it was the future art. I just started. So it started happening, and it kept happening, and I kept working on the centers, and I started doing hospice work, which I honestly and sincerely believe that the greatest endeavor that any of us can do is to do hospice work.
+Oh yes. Yeah, we are the we're the we're the champions. We're the we're the great. We must. We are the great champion, and we will succeed. So, 1975 to 1989 or 1990, when I turned 40 years old, I had lost faith. I couldn't believe that the predictions started coming true, and I didn't know it was the future art. I just started. So it started happening, and it kept happening, and I kept working on the centers, and I started doing hospice work, which I honestly and sincerely believe that the greatest endeavor that any of us can do is to do hospice work.
 
 [01:12:51] Art Bell:  
 What do you tell people when when you go to a person who's dying, who's scared, who's holding on to their last breath, fighting for life? What do you tell these people? They know they're dying. What do you tell them?
