@@ -621,7 +621,7 @@ Well,
 They're very different,
 
 [00:38:34] Richard C. Hoagland:  
-But in two different processings. One, remember, back in the 60s, we didn't have digital. Everything was dark rooms, photographs. Remember film, guys. Remember Tri-X and Ektachrome and all those.
+But there's two different processings. One, remember, back in the 60s, we didn't have digital. Everything was dark rooms, photographs. Remember film, guys. Remember Tri-X and Ektachrome and all those.
 
 [00:38:49] Art Bell:  
 Sure, sure, sure.
