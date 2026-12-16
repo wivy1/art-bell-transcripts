@@ -403,7 +403,7 @@ And I had a law enforcement officer live across the pasture. I tried to tell him
 [00:37:53] Art Bell:  
 All right, I'm going to play a little bit of audio. But when the audio that I'm going to play, I'll let you date it after we hear it. Here, here it comes, and I had to cut it short because there was an expletive that her son said at some point.
 
-[00:38:20] Unknown Speaker 3:  
+[00:38:20] Elaine (recording):  
 Sierra, something's out here.
 
 [00:38:21] Unknown Speaker 2:  
@@ -1420,8 +1420,11 @@ Thanks.
 [01:52:28] Art Bell:  
 So more people than not appeared be believing you, Elaine, and and I do too. Not for really strange reasons, I believe you. You're obviously a real person with a real life, really encountering this creature. And again, I'm going to say this again because that's what I think. If you're going to make this up, you could have done a far better job of making it up than what you've told us. You could have come across with a picture. There's a million of them out there, and you could have come across with all kinds of stuff. So I tend to buy what you're saying. I really do. I'm going to play this audio one more time. I want. I promised I would do that, and so I'm going to do it. Here it comes.
 
+[01:53:14] Elaine (recording):  
+Oh, Sierra, something's out here.
+
 [01:53:14] Unknown Speaker 3:  
-Oh, Sierra, something's out here. I know.
+I know.
 
 [01:53:29] Unknown Speaker 11:  
 Oh
