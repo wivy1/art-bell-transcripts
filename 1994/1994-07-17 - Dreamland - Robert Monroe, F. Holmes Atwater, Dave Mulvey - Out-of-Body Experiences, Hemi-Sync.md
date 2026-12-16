@@ -154,7 +154,7 @@ Then became a series of experiments and I took this research team that I had and
 No, sir.
 
 [00:16:00] Robert Monroe:  
-Well, he was the leading figure in parapsychology in that era, not about 1960, I guess, 50, good 90. Anyway, to make it short, I met with him, and he said, on a Saturday at Duke University, and he was very. He says it's very, indeed, very interesting, but he says it's not my department, and I said, well, what is your department? He says, oh, we work with cards. And I said oh thinking that I had a poker game the night before, and he explained to how they were have subjects testing subjects for psychic ability by having them read cards before they're turned over and this kind of thing.
+Well, he was the leading figure in parapsychology in that era, I don't know, about 1960, I guess, [unclear]. Anyway, to make it short, I met with him, and he said, on a Saturday at Duke University, and he was very. He says it's very, indeed, very interesting, but he says it's not my department, and I said, well, what is your department? He says, oh, we work with cards. And I said oh thinking that I had a poker game the night before, and he explained to how they were have subjects testing subjects for psychic ability by having them read cards before they're turned over and this kind of thing.
 
 [00:16:50] Art Bell:  
 Oh yes, I'm familiar with that.
