@@ -352,7 +352,7 @@ Three weeks. Will there come a time when when it'll have to be reduced more yet 
 No, well, not according to them. There will come a time when the the offer stops. But they said that they said like yesterday or day before that they had no intention of dropping the offer at that present time.
 
 [00:23:05] Art Bell:  
-Yeah. Okay. Good. And now I heard. I'm sure. I'm Darn. I'm sure I heard earlier on USA Radio News that that you had this for sale. I talked about your ad, and then they said, " I'm sure they said." I thought they said something about you're already being offered seven million and change.
+Yeah. Okay. Good. And now I heard. I'm sure. I'm Darn. I'm sure I heard earlier on USA Radio News that that you had this for sale. I talked about your ad, and then they said... I'm sure they said. I thought they said something about you're already being offered seven million and change.
 
 [00:23:24] James Hughes:  
 Yes, seven point five million.
