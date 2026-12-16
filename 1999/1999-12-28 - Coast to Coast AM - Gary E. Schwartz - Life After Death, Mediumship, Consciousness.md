@@ -485,7 +485,7 @@ Yes.
 Infinity, which is a tough enough concept to try wrap your head around.
 
 [01:07:00] Gary E. Schwartz:  
-That's right. So Linda asked me this question about whether she thought her father was still here, and I ultimately explained her the theory. Now, when I shared it with her, she, of course, being a scientist, tried to figure out there was a flaw in the logic, and she couldn't find one either. And she said, " You know, Gary, she said this is really important. She said, ' I do you realize its potential significance?'" And I said, " Well, I was aware of some of it, but I said, tell you the truth, I'm very frightened about it." And she said, " Listen, she said this is, it's very important. It could potentially help me discover if my father is here. Would you help me test your theory, and apply it to the question of my father's continued existence?
+That's right. So Linda asked me this question about whether she thought her father was still here, and I ultimately explained her the theory. Now, when I shared it with her, she, of course, being a scientist, tried to figure out if there was a flaw in the logic, and she couldn't find one either. And she said, " You know, Gary, she said this is really important. She said, ' I do you realize its potential significance?'" And I said, " Well, I was aware of some of it, but I said, tell you the truth, I'm very frightened about it." And she said, " Listen, she said this is, it's very important. It could potentially help me discover if my father is here. Would you help me test your theory, and apply it to the question of my father's continued existence?
 
 [01:07:38] Art Bell:  
 How in the world would you do that?
