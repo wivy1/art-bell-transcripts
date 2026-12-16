@@ -1814,7 +1814,13 @@ Let's be clear that semantically we're all on the same page.
 Yes.
 
 [02:40:54] Richard C. Hoagland:  
-When you say raw data, the super resolution frame eight one. He's not talking about that. But that is a raw data.
+When you say raw data, the super resolution frame eight one.
+
+[02:41:01] Art Bell:  
+He's not talking about that.
+
+[02:41:02] Richard C. Hoagland:  
+But that is a raw data.
 
 [02:41:04] Ron Nicks:  
 Yeah, yeah. Richard's correct in that. That is raw data.
