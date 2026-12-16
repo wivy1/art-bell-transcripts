@@ -1616,7 +1616,7 @@ Hello, Art.
 Yes,
 
 [01:35:26] Caller 12 (Mark):  
-This is Mark from Dwight Ellinray on Tech Talk.
+This is Mark from Dwight, Illinois on Tech Talk.
 
 [01:35:28] Art Bell:  
 Yes, sir.
