@@ -418,10 +418,10 @@ Hey, Art. I've been trying to reach for a while. This is Nate from Yuma, Arizona
 Okay, Nate, you're on the air.
 
 [00:40:08] Caller 7 (Nate):  
-Yeah. Well, I've been trying to. You know, you remember Mike Markham?
+Yeah. Well, I've been trying to. You know, you remember Mike Marcum?
 
 [00:40:14] Art Bell:  
-Madman Markham.
+Madman Marcum.
 
 [00:40:16] Caller 7 (Nate):  
 Yeah. Yeah, I've been. You know, I was interested in his physics he was doing, and I
