@@ -1432,7 +1432,10 @@ I have done that.
 Good. Where are you?
 
 [01:12:06] Caller 29 (Ken):  
-I'm in Sandpoint, Idaho, listening on KSPT 1400 AM in Bonner County. Best way to do a plug.
+I'm in Sandpoint, Idaho, listening on KSPT 1400 AM in Bonner County.
+
+[01:12:11] Art Bell:  
+Best way to do a plug.
 
 [01:12:12] Art Bell:  
 Thanks. All right. Your name?
@@ -1999,7 +2002,7 @@ Well, there's not much to say. They're there, and mainly we haven't had to servi
 Yeah. All right. Thank you.
 
 [01:31:52] Art Bell:  
-Right. Take care. The little Geo Metros. We drive those probably 95 of the time, and then our other cars. We call them fun cars. You know, when you want to get out, and I probably shouldn't talk about that. First time caller line. You're on the air. Hello. Hello. Yes, sir. Radio off, please. Oh, you don't have to destroy it. Just turn it off the other way. There you go. Okay. Your name is
+Right. Take care. The little Geo Metros. We drive those probably 95% of the time, and then our other cars. We call them fun cars. You know, when you want to get out, and I probably shouldn't talk about that. First time caller line. You're on the air. Hello. Hello. Yes, sir. Radio off, please. Oh, you don't have to destroy it. Just turn it off the other way. There you go. Okay. Your name is
 
 [01:32:22] Caller 39 (Bob):  
 Bob.
