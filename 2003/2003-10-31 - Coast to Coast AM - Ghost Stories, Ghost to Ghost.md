@@ -811,7 +811,7 @@ And just a quick and brief note: how weird this is. Last night I was watching TV
 And
 
 [00:48:38] Caller 6 (Cindy):  
-When I saw it last night, I just knew. I said, I'll be on your show tonight telling the story.
+When I saw it last night, I just knew. I said, "I'll be on your show tonight telling the story."
 
 [00:48:43] Art Bell:  
 And so you have been. Thank you.
