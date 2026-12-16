@@ -638,10 +638,10 @@ Right. And
 Because we can't do it.
 
 [01:36:10] Michio Kaku:  
-Right. That's what automatons do. That is, they think for themselves rather than having a remote control device. Most of our so-called robots are not really robots at all. They're remote control devices. Where a human has a little device that pushes and he pushes buttons and manipulates the object. So yeah. So
+Right. That's what automatons do. That is, they think for themselves rather than having a remote control device. Most of our so-called robots are not really robots at all. They're remote control devices. Where a human has a little device that pushes and he pushes buttons and manipulates the object. So yeah.
 
 [01:36:28] Art Bell:  
-That's why we don't have robots. That's the answer to why robots never happen because we don't have the computing power necessary, or any actually, according to you, anywhere near it.
+So that's why we don't have robots. That's the answer to why robots never happen because we don't have the computing power necessary, or any actually, according to you, anywhere near it.
 
 [01:36:39] Michio Kaku:  
 That's right. At the present time, the fundamental problem is the common sense problem. The reason why we don't have robots is the common sense problem. We know that water is wet. We know that when you die, you don't come back the next day. We know that mothers are older than their daughters. We know that strings can pull, strings cannot push, and sticks can push, but sticks cannot pull. Now, how did you know that? How did you know that strings can pull, but strings cannot push? How did you know that animals do not like pain? Well, we've seen string. Any idiot knows that that animals do not like pain, but robots do not. Robots have not interacted with string. There's no line of mathematics that says that animals do not like pain. There's no line of computer science that says that when you die, you don't come back the next day. These have to be learned. You have to bump into reality, and so this is a common sense problem. A three-year-old child has more common sense than our most advanced computers, because our children bump into reality. They pull string. They see animals. They see things die. They don't come back the next day, but robots do not. And there's no law of logic that is programmed into them. And we've tried to program the laws of common sense, but it takes hundreds of millions of lines of common sense to approach the common sense of a three, four-year-old child.
@@ -1091,10 +1091,10 @@ That's right. And every eleven years, we get hit with the sunspot cycle when its
 Right.
 
 [02:17:20] Michio Kaku:  
-And so the flipping of the sun's magnetic field and the wobbling of our magnetic poles could create problems, and we may have to temporarily live underground or in safe structures, live indoors because of the ultraviolet radiation from the sun. Our ozone layer helps to protect us, and our magnetic field protects us. But when the magnetic field drops to zero, it's going to be it's going to be rough for us for
+And so the flipping of the sun's magnetic field and the wobbling of our magnetic poles could create problems, and we may have to temporarily live underground or in safe structures, live indoors because of the ultraviolet radiation from the sun. Our ozone layer helps to protect us, and our magnetic field protects us. But when the magnetic field drops to zero, it's going to be it's going to be rough for us for a while.
 
 [02:17:46] Art Bell:  
-A while. I know when we get hit with a big sunspot blast, it depresses the magnetic field, and if the field on top of that is weakening or going to zero, then you're right. The only way to survive it, and it would be survivable, I guess, would be in a cave or underground or maybe in a bank vault somewhere.
+I know when we get hit with a big sunspot blast, it depresses the magnetic field, and if the field on top of that is weakening or going to zero, then you're right. The only way to survive it, and it would be survivable, I guess, would be in a cave or underground or maybe in a bank vault somewhere.
 
 [02:18:03] Michio Kaku:  
 Permanently indoors someplace, right? It may come to that again on a scale of millennia, but we can see it happening.
