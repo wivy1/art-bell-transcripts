@@ -2099,7 +2099,13 @@ Yeah, it just said I'm a furry ball, and I said, oh, okay. So then I'm telling W
 No, but I can see as a cat would like a fuzzy light ball.
 
 [03:28:24] Caller 16:  
-It's probably kind of like a tennis ball sort of thing, but it's a light ball, but you. Actually touch them. But you know people that see them probably don't reach out and grab them. I didn't know it was a light ball. I just let it roll over my hand and it felt. Did you ever touch a chinchilla? Oh no. Oh it was oh it's the softest thing in the world. It was the softest little. I thought well no wonder he loves to play with those things so much.
+It's probably kind of like a tennis ball sort of thing, but it's a light ball, but you. Actually touch them. But you know people that see them probably don't reach out and grab them. I didn't know it was a light ball. I just let it roll over my hand and it felt. Did you ever touch a chinchilla?
+
+[03:28:45] Art Bell:  
+Oh, no.
+
+[03:28:46] Caller 16:  
+Oh it was oh it's the softest thing in the world. It was the softest little. I thought well no wonder he loves to play with those things so much.
 
 [03:28:53] Art Bell:  
 So whatever the hell it was, it disappeared.
