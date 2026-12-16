@@ -1013,10 +1013,10 @@ So anyway, and he also had the fastest execution. He went straight in, and withi
 Other voices also coming out of his cell that were not his voice.
 
 [01:34:57] Brendan Cook:  
-Exactly, and this is and
+Exactly, and this is
 
 [01:34:58] Barbara McBeath:  
-He never slept.
+And he never slept.
 
 [01:35:00] Brendan Cook:  
 This is the only reason you know we can really rationalize why you would hear a child's voice in this prison.
