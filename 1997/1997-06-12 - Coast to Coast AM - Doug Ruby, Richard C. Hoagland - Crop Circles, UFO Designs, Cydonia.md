@@ -1150,7 +1150,7 @@ Wow.
 Yeah. Well, that's what life's about-fun.
 
 [02:09:13] Art Bell:  
-Yeah. Even commercial pilots have fun. I'm sure. As a matter of fact, I'll tell you a funny little story about that when we come back. First time caller line, you're on the air with the author of the gift, the crop circles deciphered, Doug Ruby.
+Yeah. Even commercial pilots have fun. I'm sure. As a matter of fact, I'll tell you a funny little story about that when we come back. First time caller line, you're on the air with the author of *The Gift: The Crop Circles Deciphered*, Doug Ruby.
 
 [02:09:30] Caller 4 (Debbie):  
 Good evening, Art, and good evening, Doug. This is Debbie. I'm calling from Puyallup, Washington.
