@@ -1671,10 +1671,10 @@ He said, " Why don't we do a reggae album?" And I just wanted, you know, I like 
 How do you like it?
 
 [01:24:08] Willie Nelson:  
-I love it. I think it's great. We do a song, a Jimmy Cliff song, on the show every night called "
+I love it. I think it's great. We do a song, a Jimmy Cliff song, on the show every night called "Sitting in Limbo."
 
 [01:24:16] Art Bell:  
-Sitting in Limbo." Sitting in Limbo.
+Sitting in Limbo.
 
 [01:24:17] Willie Nelson:  
 Yeah, you ever heard that one? I know.
@@ -2048,10 +2048,16 @@ Yes, sir.
 And Mr. Nelson, I think you're the one of the coolest guys to ever walk the face of the earth, and I mean it sincerely. Even if you don't like Willie Nelson, you you know dang well you're the coolest guy. I was just wondering, though. what are some of the newer singer songwriters today that you respect or listen to, and and also I want to know want to know a I one of my guys I like a lot who has a lot respect to you is Steve Earl and if you could say a few words about him.
 
 [01:43:47] Willie Nelson:  
-Well, first of all, yeah, Steve Earl is is is a great writer and he's one of those younger guys that I would you know say him and Rodney Crowell and of course to me Kristoffson is still a young guy so but but the real young guys I really don't know who they are I don't know
+Well, first of all, yeah, Steve Earl is is is a great writer and he's one of those younger guys that I would you know say him and Rodney Crowell and of course to me Kristoffson is still a young guy so but but the real young guys I really don't know who they are. I don't know who's writing these songs these days.
 
-[01:44:07] Caller 19 (Gary):  
-Who's writing these songs these days. Well, I saw you guys do that on Austin City Limits with Billy Joe Shaver and Kimmy Rhodes, and she was kind of new to me, and I really liked her a lot. Well, yeah, she's a great writer, and she's there in Austin. She's an old friend. She'd be playing the picnic again this year too. But man, I'd love to go down that picnic.
+[01:44:10] Caller 19 (Gary):  
+Well, I saw you guys do that on Austin City Limits with Billy Joe Shaver and Kimmy Rhodes, and she was kind of new to me, and I really liked her a lot.
+
+[01:44:20] Willie Nelson:  
+Well, yeah, she's a great writer, and she's there in Austin. She's an old friend. She'd be playing the picnic again this year too.
+
+[01:44:26] Caller 19 (Gary):  
+But man, I'd love to go down that picnic.
 
 [01:44:29] Willie Nelson:  
 And Billy Joe Shaver, I mean, to me, he's still a young, a young writer. You know, back when with all this stuff about country music was going on, I knew I was in trouble when I heard those people say, " Well, I wish they'd play some of them old guys again, like George Strait and Randy Travis."
