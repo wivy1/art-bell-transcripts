@@ -2298,10 +2298,10 @@ My God, what happened to us?
 It was a good call.
 
 [02:39:16] Art Bell:  
-We went away. We lost
+We went away.
 
 [02:39:17] Ky Michaelson:  
-Our thoughts.
+We lost our thoughts.
 
 [02:39:17] Art Bell:  
 I mean, that just blew everything right out of my mind. Wow. All right. Well, let's just continue. Okay. With the old line. I forgot what I was thinking. Believe me, that was weird. First time caller line. You're on the air with Ky Michaelson. Hello.
