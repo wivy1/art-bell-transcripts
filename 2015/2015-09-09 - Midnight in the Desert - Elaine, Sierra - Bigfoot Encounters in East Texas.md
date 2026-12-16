@@ -1630,11 +1630,8 @@ Well, again, Elaine is my guest. Her son Sierra is here as well, if needed, and 
 [02:09:50] Elaine:  
 Yes, I'm here.
 
-[02:09:50] Unknown Speaker 14:  
-Okay,
-
-[02:09:51] Art Bell:  
-Let's see if Aaron is. Hi, hello. Okay, you're back on, Aaron.
+[02:09:50] Art Bell:  
+Okay, let's see if Aaron is. Hi, hello. Okay, you're back on, Aaron.
 
 [02:09:55] Caller 17 (Aaron):  
 Well, what I was going to say is the second time that we went out, the second year that we went out hunting, the sound was not there. So it leads me to believe that they moved on for some reason. Maybe they're migratory. I, I don't know. But you know, the Trinity River bottom is such a big place that you know it's a it's a big valley around the river. You know, Trinity River runs basically from north of Dallas and ends in the Houston Ship Channel. But you're you're always hearing a bud or we're always hearing a Bigfoot sightings in the Trinity River bottom. So I believe they may migrate up and down that valley.
@@ -1804,7 +1801,7 @@ Hi.
 [02:21:51] Caller 23:  
 Hi. I'm sorry. I have not been on the radio before either. I actually was told to call in, or actually listen to your show for the first time by a gentleman named David Ellis. He's part of the Olympic Project, and he thought I would be very interested in this story because I have the same thing happening here at my place.
 
-[02:22:07] Unknown Speaker 15:  
+[02:22:07] Unknown Speaker 14:  
 Really?
 
 [02:22:08] Caller 23:  
