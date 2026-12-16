@@ -1414,13 +1414,10 @@ I wanted to know what's uppermost on your mind. I know that you know that you ha
 What pray tell have you found?
 
 [02:11:37] Edward A. Dames:  
-That antenna of yours,
-
-[02:11:38] Art Bell:  
-Hanging right there,
+That antenna of yours hanging right there is such a big thing.
 
 [02:11:40] Edward A. Dames:  
-Is such a big thing. I sketched your antenna.
+I sketched your antenna.
 
 [02:11:43] Art Bell:  
 Well, you know what, Ed? Okay, we'll get into this in a second, but that's not a hard call, Ed, because I'm talking about almost nothing else.
