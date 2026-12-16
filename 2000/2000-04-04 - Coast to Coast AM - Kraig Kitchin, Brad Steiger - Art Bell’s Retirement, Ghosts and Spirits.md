@@ -2006,7 +2006,7 @@ Well, do you think it was him, or do you think it was you?
 I can't tell.
 
 [02:25:25] Art Bell:  
-Well, either can we, Brad? Any comments, quickly?
+Well, neither can we. Brad, any comments, quickly?
 
 [02:25:28] Brad Steiger:  
 Well, again, this is not an uncommon phenomenon, believe it or not. The electric, I sing the body electric.
