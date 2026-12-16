@@ -255,10 +255,10 @@ Why was it killed, Bob?
 Well, I won't give names. I won't give names of particular congressmen, but there was a particular congressman who was the chairman of a certain committee, and he felt that NASA was being distracted and wanted to maintain have them maintain their focus in other directions, and that this kind of system might encourage NASA to be too invigorated about going to Mars, and so they wouldn't. It was called the M word at that point at that time. They would say, " Well, don't say the M word here in the you know around the halls of headquarters or JSC or wherever you know. Don't talk about Mars. That's not the word you want to use." So again, that's the silliness of politics.
 
 [00:34:55] Art Bell:  
-I guess, but not mention the word Mars. Mars was unmentionable because
+I guess, but not mention the word Mars.
 
 [00:35:03] Robert Bigelow:  
-It wasn't the agenda. It was not approved as an appropriate agenda for at that moment in time. At that point, this goes back to 1999 and 2000, and it was not appropriate. There was this application to use this structure as a dormitory for the ISS, but somehow that was drowned in the noise of instead of that it, you know, being something that could be looked upon as applicable to Mars. So, you know, it was a good program that should have continued.
+Mars was unmentionable because it wasn't the agenda. It was not approved as an appropriate agenda for at that moment in time. At that point, this goes back to 1999 and 2000, and it was not appropriate. There was this application to use this structure as a dormitory for the ISS, but somehow that was drowned in the noise of instead of that it, you know, being something that could be looked upon as applicable to Mars. So, you know, it was a good program that should have continued.
 
 [00:35:38] Art Bell:  
 Yeah, it should have. I don't get it, Bob. There's a breaking news story from Pasadena right now. New measurements of Mars' south pole region are indicating extensive frozen water. Now listen, the polar region contains enough water to cover the entire planet in a liquid layer about 11 meters or 36 feet deep. In other words, cover all of Mars to 36 feet deep. That's a lot of water, Bob.
