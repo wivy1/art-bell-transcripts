@@ -848,7 +848,13 @@ Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8
 Well, if we're just now finding out and can prove that another life form coexists with us on the planet. A life form we cannot quite see, or we see only sometimes. If we're going to prove that to you tonight, and we are, then what else might there be that we don't know about? The possibilities are endless. Now, you may have seen rods. You may even see rods. I don't know. I think that I've seen rods, and I'll tell you how. Aside from the incontrovertible video proof that we have on my website right now, have you ever seen in the corner of your eye in a quick move you detect a movement in the, you know, out of the corner of your eye, just a real flash of a movement out of the corner of your eye. Jose, could those be rods?
 
 [01:05:24] Jose Escamilla:  
-So that's the way you see them. That's the way they've always appeared to me too. When I see with the naked eye, it's like a flash or something that just zipped in front of me, man. And you look and there's nothing there. I see it mostly in my peripheral vision and kind of when I'm moving and all of a sudden I sense motion and I look over there and there's nothing. Yeah, and when you know once you get used to the thought that, and I say this carefully, once you get used to the thought that these things exist, you'll see them. I mean, you know, the people that we're talking about the prana and the and higher consciousness, you know, once you open up that there's something there, then you definitely see things, you know, and you don't need marijuana, you know.
+So that's the way you see them. That's the way they've always appeared to me too. When I see with the naked eye, it's like a flash or something that just zipped in front of me, man. And you look and there's nothing there.
+
+[01:05:34] Art Bell:  
+I see it mostly in my peripheral vision and kind of when I'm moving and all of a sudden I sense motion and I look over there and there's nothing.
+
+[01:05:41] Jose Escamilla:  
+Yeah, and when you know once you get used to the thought that, and I say this carefully, once you get used to the thought that these things exist, you'll see them. I mean, you know, the people that we're talking about the prana and the and higher consciousness, you know, once you open up that there's something there, then you definitely see things, you know, and you don't need marijuana, you know.
 
 [01:06:02] Art Bell:  
 Yes, I know.
