@@ -669,7 +669,13 @@ Well, there are 14 million of those accounts, and each person sees it different.
 Ah!
 
 [01:26:18] Dannion Brinkley:  
-I mean, they have those slight-you have slight things that affect you in the early moments of you trying to comprehend the experience. Is that your predisposition? In other words, if you're a very religious person, do you perceive the same experience that you had? But yes, I would have to say that yes, because the makeup by which a lot of people are met by relatives-I have not, I've never been to let you know what kind of person that I am. I've been over there twice, and no relatives ever come to meet me yet.
+I mean, they have those slight-you have slight things that affect you in the early moments of you trying to comprehend the experience.
+
+[01:26:24] Art Bell:  
+Is that your predisposition? In other words, if you're a very religious person, do you perceive the same experience that you had?
+
+[01:26:32] Dannion Brinkley:  
+But yes, I would have to say that yes, because the makeup by which a lot of people are met by relatives-I have not, I've never been to let you know what kind of person that I am. I've been over there twice, and no relatives ever come to meet me yet.
 
 [01:26:48] Unknown Speaker 1:  
 Not yet, okay.
