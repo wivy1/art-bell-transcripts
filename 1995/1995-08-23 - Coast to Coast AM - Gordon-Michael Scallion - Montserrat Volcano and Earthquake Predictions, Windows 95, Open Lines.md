@@ -569,7 +569,7 @@ Enjoy your show, immensely. Thank you. Just one quick question, and I'll, and I'
 Well, give me an example.
 
 [01:09:50] Caller 10:  
-Not not anything in specific, but whenever somebody tries to call and call you on something, I you you you you can admit you're wrong. Ever, I mean, you'll dig your way out of it any way possible. But other than that, I I love your show. I just like to hear a little. Well,
+Not not anything in specific, but whenever somebody tries to call and call you on something, I you you you you can't admit you're wrong, ever. I mean, you'll dig your way out of it any way possible. But other than that, I I love your show. I just like to hear a little. Well,
 
 [01:10:04] Art Bell:  
 I I appreciate the criticism, but I would imagine that you you should be able to come up with at least one example.
