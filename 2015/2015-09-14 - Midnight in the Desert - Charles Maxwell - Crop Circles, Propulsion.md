@@ -995,7 +995,7 @@ Yeah, well, you know, I just wanted to give a shout out to everybody under the h
 Oh, now you're talking about Ronald.
 
 [01:32:19] Caller 8:  
-Yeah, I I I really don't know what you can spend one hundred fifty thousand dollars on.
+Yeah, I really don't know what you can spend one hundred fifty thousand dollars on.
 
 [01:32:26] Art Bell:  
 No, no, no, no. Wait, wait, wait, wait, wait, wait. You're confusing guests here. You're talking about Charles now, Maxwell, not Ronald, right?
@@ -1081,7 +1081,7 @@ Yeah, letting us know what's happening from. I guess you would call it the under
 Well, I guess when he comes out, he he could say, " Well, it didn't happen. I'm glad now. I'm going home."
 
 [01:37:48] Caller 10:  
-Well, I guess, but I I I obviously am a skeptic about it. But I think I am. I'm kind of fascinated at the mindset of someone that would go to that length and is so convinced that it's going to happen.
+Well, I guess, but I obviously am a skeptic about it. But I think I am. I'm kind of fascinated at the mindset of someone that would go to that length and is so convinced that it's going to happen.
 
 [01:38:03] Art Bell:  
 I do agree. I I really do agree that somebody would be so convinced of something that just sort of grew and germinated on the internet that they would flee where they live. I know it's remarkable,
