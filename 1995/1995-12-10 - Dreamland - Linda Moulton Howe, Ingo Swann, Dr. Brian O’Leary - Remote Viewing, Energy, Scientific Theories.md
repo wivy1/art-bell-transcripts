@@ -177,16 +177,16 @@ Oh, it was exhilarating, and it was really quite a process to be selected too. A
 So you didn't go home and ask your wife first.
 
 [00:16:05] Dr. Brian O'Leary:  
-Well, you see, that of course those were the days of the right stuff. I had crew cod. I was a fresh PhD from Berkeley, and you know, it was those were the good old days in
+Well, you see, that of course those were the days of the right stuff. I had crew cod. I was a fresh PhD from Berkeley, and you know, it was those were the good old days in Apollo. It was a time to be there because NASA in those days had a vision, a purpose, and a goal.
 
-[00:16:15] Art Bell:  
-Apollo. It was a time to be there because NASA in those days had a vision, a purpose, and a goal. What about now? No, it's I see a
+[00:16:22] Art Bell:  
+What about now?
 
-[00:16:26] Dr. Brian O'Leary:  
-Lot of these federal agencies: NASA, the Department of Energy, the the CIA and all these secret agencies as being more and more
+[00:16:24] Dr. Brian O'Leary:  
+No, it's, I see a lot of these federal agencies: NASA, the Department of Energy, the DOD, and the CIA and all these secret agencies as being more and more bureaucratic dinosaurs. They really have to do with with the realities that are unfolding around us.
 
-[00:16:34] Art Bell:  
-Bureaucratic dinosaurs. They really have to do with with the realities that are unfolding around us. What do you think happened to our vision, Doctor? We did have a vision. I mean, Kennedy inspired it. We're going to the moon, and then we were going to go to Mars. And now, you know, we barely even can get excited about putting up a shuttle.
+[00:16:41] Art Bell:  
+What do you think happened to our vision, Doctor? We did have a vision. I mean, Kennedy inspired it. We're going to the moon, and then we were going to go to Mars. And now, you know, we barely even can get excited about putting up a shuttle.
 
 [00:16:55] Dr. Brian O'Leary:  
 I
