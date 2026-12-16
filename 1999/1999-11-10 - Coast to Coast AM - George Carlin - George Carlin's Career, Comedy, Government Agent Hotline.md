@@ -1022,7 +1022,13 @@ Hold on to the positive part. We'll get to that right after the break. Bigger th
 Ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two. The wild card line is open at one seven seven five seven two seven twelve ninety five, and to call it on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three.
 
 [01:06:58] Art Bell:  
-After that, we're wondering if God is still there and if he's coming back. Once again, here is George Carlin. Actually, I've always read disaster books, gone to disaster movies, and I think most people, even though they don't admit it, are just like George. the bigger the disaster, the better. You know it. Yeah. So I think a lot of people are like that. They just they they don't admit it.
+After that, we're wondering if God is still there and if he's coming back. Once again, here is George Carlin. Actually, I've always read disaster books, gone to disaster movies, and I think most people, even though they don't admit it, are just like George. the bigger the disaster, the better.
+
+[01:07:32] George Carlin:  
+You know it.
+
+[01:07:33] Art Bell:  
+Yeah. So I think a lot of people are like that. They just they they don't admit it.
 
 [01:07:37] George Carlin:  
 No, there are a lot of things like that they they don't admit. But I I understand that they think they have to live up to something.
