@@ -723,13 +723,7 @@ Come on, you've written about this.
 I do know something about it.
 
 [00:52:00] Peter Ward:  
-You do, and the last time I was on your show was right before the wonderful movie, The Day After Tomorrow, came out because
-
-[00:52:06] Art Bell:  
-I got in
-
-[00:52:06] Peter Ward:  
-The script, and we had a wonderful three hours. Luckily, over that little deal.
+You do, and the last time I was on your show was right before the wonderful movie, The Day After Tomorrow, came out because I've gotten the script, and we had a wonderful three hours. Luckily, over that little deal.
 
 [00:52:10] Art Bell:  
 Yes, it really caused quite a stir, you know.
