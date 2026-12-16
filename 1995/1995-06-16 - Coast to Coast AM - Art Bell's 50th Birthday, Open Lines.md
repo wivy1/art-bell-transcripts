@@ -1464,7 +1464,7 @@ Happy birthday, Art! Julian Hudson, Director of Affiliate Relations, 200 affilia
 Happy
 
 [01:25:44] Board Operator:  
-Happy birthday, Art! From [unclear: Berlin Beard], board op. What's that lights in the sky? Hey, who you guys? Hey, wait, who you?
+Happy birthday, Art! From Verland Beard, board op. What's that lights in the sky? Hey, who you guys? Hey, wait, who you?
 
 [01:25:52] Jim Oaks:  
 Happy birthday, Art! This is Jim Oaks, copywriter. You know you don't look a day over 49.
