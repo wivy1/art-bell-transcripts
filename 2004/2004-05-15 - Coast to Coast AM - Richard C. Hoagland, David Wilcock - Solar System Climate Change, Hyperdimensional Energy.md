@@ -1297,10 +1297,10 @@ Well, Zahi
 Was trying to do was
 
 [01:56:03] Art Bell:  
-I know what Zahi. I know what Zahi was. What I'm asking is,
+I know what Zahi. I know what Zahi was.
 
-[01:56:07] Richard C. Hoagland:  
-Can I finish where we were going?
+[01:56:06] Richard C. Hoagland:  
+What I'm asking is, can I finish where we were going?
 
 [01:56:09] Art Bell:  
 Yes,
