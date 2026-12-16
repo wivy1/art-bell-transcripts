@@ -1051,17 +1051,14 @@ Yes,
 [01:16:24] Richard C. Hoagland:  
 The most important star in the in the Egyptian calendar because it marked when it returned after 70 days behind the sun,
 
-[01:16:32] Art Bell:  
-It
-
 [01:16:32] Richard C. Hoagland:  
-Marked the flood of the Nile, roughly 3200 BC. That moment of rising in the dawn, the helical rising of the duality of Osiris and Isis, was called the helical return. That flash of brilliant starlight before the sun overwhelmed it in the dawn skies over ancient Egypt.
+It marked the flood of the Nile, roughly 3200 BC. That moment of rising in the dawn, the heliacal rising of the duality of Osiris and Isis, was called the heliacal return. That flash of brilliant starlight before the sun overwhelmed it in the dawn skies over ancient Egypt.
 
 [01:16:52] Art Bell:  
 Yes.
 
 [01:16:53] Richard C. Hoagland:  
-That date, July twentieth, Art was the date of Isis' helical return. They landed on the moon on the one date on the moon that commemorated Osiris over the pyramids at Giza.
+That date, July twentieth, Art was the date of Isis' heliacal return. They landed on the moon on the one date on the moon that commemorated Osiris over the pyramids at Giza.
 
 [01:17:12] Art Bell:  
 Good Lord.
@@ -1175,7 +1172,7 @@ Sure. This connection with Egypt is so incredibly fascinating and should not exi
 Right?
 
 [01:25:26] Richard C. Hoagland:  
-Which is connected to Egypt. We land on the moon at Tranquility, on the date which is constrained by that helical rising of Isis and Osiris, not Apollo. What else is there to be mined in this in this fertile field? So we have some computer programs now which are extremely good and extremely democratizable. They are astronomy software programs. Redshift is one commercial name that we're using, which was given to me, by the way, by Omni Magazine, and I'm very grateful to them because without them I probably wouldn't have tripped over this for quite a while. And you're able to, in the computer, either at a PC or with a laptop or whatever, a Mac, to literally put yourself on the surface of any other planet in the solar system. That's
+Which is connected to Egypt. We land on the moon at Tranquility, on the date which is constrained by that heliacal rising of Isis and Osiris, not Apollo. What else is there to be mined in this in this fertile field? So we have some computer programs now which are extremely good and extremely democratizable. They are astronomy software programs. Redshift is one commercial name that we're using, which was given to me, by the way, by Omni Magazine, and I'm very grateful to them because without them I probably wouldn't have tripped over this for quite a while. And you're able to, in the computer, either at a PC or with a laptop or whatever, a Mac, to literally put yourself on the surface of any other planet in the solar system. That's
 
 [01:26:14] Art Bell:  
 Right.
@@ -1214,16 +1211,16 @@ Wow, Richard, hold on, we'll be right back to you. Wow, that is something, isn't
 Landing sites on the moon. So we have an Egyptian, an Egyptologist from Egypt, by way of Germany,
 
 [01:29:19] Art Bell:  
-Picking comes to
+Picking.
 
 [01:29:20] Richard C. Hoagland:  
-NASA.
+Comes to NASA.
 
 [01:29:21] Art Bell:  
-I've got
+Gotcha.
 
 [01:29:22] Richard C. Hoagland:  
-Comes to Belcom. Winds up picking through the most interesting and intricate mechanisms, which Don Wilhelms lays out in his book. By the way, the Apollo landing sites, which now correspond, and we're going to lay this all out at Brevard Community College over and over again, and on the web and in other venues. Landing sites that correspond to an intricate pattern of the risings, meridian transits, and settings of Isis and Orion on the moon. It's the most astonishing pattern you've ever seen, and when I've shown this to these engineers who figured out the celestial mechanics. Well, I can't say what some of them said to me because this is family radio,
+Comes to Bellcomm. Winds up picking through the most interesting and intricate mechanisms, which Don Wilhelms lays out in his book. By the way, the Apollo landing sites, which now correspond, and we're going to lay this all out at Brevard Community College over and over again, and on the web and in other venues. Landing sites that correspond to an intricate pattern of the risings, meridian transits, and settings of Isis and Orion on the moon. It's the most astonishing pattern you've ever seen, and when I've shown this to these engineers who figured out the celestial mechanics. Well, I can't say what some of them said to me because this is family radio,
 
 [01:30:06] Art Bell:  
 Right?
@@ -1456,17 +1453,14 @@ And what exactly do you think will occur?
 [01:39:19] Richard C. Hoagland:  
 Oh,
 
-[01:39:19] Art Bell:  
-It
-
 [01:39:20] Richard C. Hoagland:  
-Gets better and better. Let's go back to ' 69. Neil and Buzz land on the moon.
+It gets better and better. Let's go back to '69. Neil and Buzz land on the moon.
 
 [01:39:25] Art Bell:  
-Right. All
+Right.
 
 [01:39:25] Richard C. Hoagland:  
-Right. Now, remember, they landed long. Did you ever wonder why they landed long? You know what the story is? That when theLEM pitched over, the lunar module pitched over from the high gate position, the automatic radar control landing.
+All right. Now, remember, they landed long. Did you ever wonder why they landed long? You know what the story is? That when theLEM pitched over, the lunar module pitched over from the high gate position, the automatic radar control landing.
 
 [01:39:40] Art Bell:  
 Yes.
