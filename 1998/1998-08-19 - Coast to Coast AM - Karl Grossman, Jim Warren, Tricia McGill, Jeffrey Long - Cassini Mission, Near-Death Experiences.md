@@ -2642,7 +2642,13 @@ Yes, I don't want to discount any of the OBE or religious aspects of the NDEs, b
 I think so. I think so. But that's me. I've had my OBE, so I'm a believer. I haven't had an NDE, so I don't know what happens after you die. I have hopes and wishes, but I sure as hell don't know.
 
 [03:06:25] Jeffrey Long:  
-Well, I think, Art, there can be a consciousness after you clinically die, and I think if you have that consciousness, it's going to remain in the source of the consciousness, and that is the brain and in your physical body. You know, the stories we've shared with you involve people that have very clearly seen and heard things that are geographically removed from where their physical body is, that were later verified by people. I agree. It's very impressive. This is not due to consciousness remaining in the body.
+Well, I think, Art, there can be a consciousness after you clinically die, and I think if you have that consciousness, it's going to remain in the source of the consciousness, and that is the brain and in your physical body. You know, the stories we've shared with you involve people that have very clearly seen and heard things that are geographically removed from where their physical body is, that were later verified by people.
+
+[03:06:49] Art Bell:  
+I agree. It's very impressive.
+
+[03:06:50] Jeffrey Long:  
+This is not due to consciousness remaining in the body.
 
 [03:06:53] Art Bell:  
 Very impressive, and believe me, I want to believe.
