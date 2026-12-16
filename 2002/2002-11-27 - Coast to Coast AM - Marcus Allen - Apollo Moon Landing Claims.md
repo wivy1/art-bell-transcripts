@@ -2689,10 +2689,10 @@ If we really-
 And we probably barely scratched the surface, but you do make some extremely compelling arguments, and I just really want to thank you for being here. It's been a joy having you here, and I'm sorry the program's over.
 
 [02:49:47] Marcus Allen:  
-Well, thank you, Art. I've enjoyed our time together. It has been illuminating for me as well, my friend
+Well, thank you, Art. I've enjoyed our time together. It has been illuminating for me as well.
 
 [02:49:52] Art Bell:  
-Marcus. Good night, or a good day to you, I guess it is over there, huh?
+My friend, Marcus, good night, or a good day to you, I guess it is over there, huh?
 
 [02:49:55] Marcus Allen:  
 Well, the sun has just come out. It's good morning. So I will take my leave of you now.
