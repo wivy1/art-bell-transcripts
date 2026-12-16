@@ -763,7 +763,7 @@ Again, this is a funeral home, like in the middle of the night. There's no kids.
 [01:07:44] Art Bell:  
 I hear you. All right, here comes number two.
 
-[01:07:49] Brendan Cook:  
+[01:07:49] Brendan Cook (recording):  
 Can you guys tell me what you like to do where you are?
 
 [01:07:57] Art Bell:  
@@ -781,7 +781,7 @@ Well, and we should probably talk about this.
 [01:08:22] Art Bell:  
 All right, let's let's talk in one moment. I want to do it once more. I want people really to hear this. Okay. Yeah. Then we'll talk about it. Here we go.
 
-[01:08:32] Brendan Cook:  
+[01:08:32] Brendan Cook (recording):  
 Can you guys tell me what you like to do where you are?
 
 [01:08:45] Unknown Speaker 8:  
@@ -798,7 +798,7 @@ What? Well, you know, you bring you bring up an interesting point here, Art, bec
 [01:09:30] Art Bell:  
 All right, sorry about this, folks, but one more time. This time, see if you hear. You need to hang me. Here we go.
 
-[01:09:37] Brendan Cook:  
+[01:09:37] Brendan Cook (recording):  
 Can you guys tell me what you like to do where you are?
 
 [01:09:47] Unknown Speaker 8:  
@@ -921,7 +921,7 @@ No, there was no.
 [01:16:59] Art Bell:  
 All right, one more time. Here we go.
 
-[01:17:03] Brendan Cook:  
+[01:17:03] Brendan Cook (recording):  
 Can you describe what it's like where you're at?
 
 [01:17:08] Unknown Speaker 8:  
@@ -1598,7 +1598,7 @@ Yeah, you hear you hear a voice say, " I don't like you." It's messing with Bren
 [01:58:23] Art Bell:  
 Here it comes, number ten.
 
-[01:58:26] Brendan Cook:  
+[01:58:26] Brendan Cook (recording):  
 Hello. Okay. Does nobody's radio work? Oh my.
 
 [01:58:39] Unknown Speaker 1:  
@@ -1622,7 +1622,7 @@ The only way that EVP could have been better is if it said " me don't like you" 
 [01:59:37] Art Bell:  
 Cookie Monster. Okay, here it is.
 
-[01:59:39] Brendan Cook:  
+[01:59:39] Brendan Cook (recording):  
 Hello. Okay. Does nobody's radio work? Oh my.
 
 [01:59:59] Art Bell:  
@@ -1703,16 +1703,16 @@ And we asked the mortician had he worked on any kids that had had a broken neck,
 [02:04:08] Art Bell:  
 Here it comes.
 
-[02:04:12] Brendan Cook:  
+[02:04:12] Brendan Cook (recording):  
 Is anyone here?
 
-[02:04:19] Brendan Cook:  
+[02:04:19] Brendan Cook (recording):  
 No way.
 
-[02:04:27] Brendan Cook:  
+[02:04:27] Brendan Cook (recording):  
 No way.
 
-[02:04:33] Brendan Cook:  
+[02:04:33] Brendan Cook (recording):  
 No way.
 
 [02:04:36] Art Bell:  
@@ -1754,7 +1754,7 @@ Yeah, that was responding to what I just seen in the mirror, and then the kid la
 [02:05:01] Art Bell:  
 All right. One more time. Now listen very carefully. No way is Brendan in response to seeing this apparition. Here you go.
 
-[02:05:08] Brendan Cook:  
+[02:05:08] Brendan Cook (recording):  
 Is anyone here?
 
 [02:05:14] Brendan Cook:  
@@ -1823,7 +1823,7 @@ And this kid says there was blood.
 [02:08:59] Art Bell:  
 Oh great! All right, here it comes. Stand by, everybody.
 
-[02:09:04] Brendan Cook:  
+[02:09:04] Brendan Cook (recording):  
 Is anyone here? Do they want to talk to me?
 
 [02:09:14] Art Bell:  
@@ -1853,7 +1853,7 @@ All right, it's...
 [02:10:02] Art Bell:  
 I understand. It's coming up once more here, folks. Understand that what you're hearing is the result of hundreds of hours of work listening to basically nothing until you get to one of these EVPs here.
 
-[02:10:15] Brendan Cook:  
+[02:10:15] Brendan Cook (recording):  
 Anyone here? They want to talk to me?
 
 [02:10:26] Art Bell:  
@@ -2015,7 +2015,7 @@ I I almost don't want to.
 [02:21:27] Art Bell:  
 Yes. All right. Here here we go.
 
-[02:21:31] Brendan Cook:  
+[02:21:31] Brendan Cook (recording):  
 Are you by yourself? How big are you?
 
 [02:21:52] Unknown Speaker 12:  
@@ -2033,7 +2033,7 @@ Now we're kind of jealous.
 [02:22:38] Art Bell:  
 So yeah, she knows you're alone. Okay, I'm going to do it once more so everybody gets it straight. Here it is.
 
-[02:22:49] Brendan Cook:  
+[02:22:49] Brendan Cook (recording):  
 Are you by yourself? How big are you?
 
 [02:23:10] Art Bell:  
