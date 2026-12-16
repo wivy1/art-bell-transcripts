@@ -795,10 +795,10 @@ All of a sudden we have a way of growing hydrogen literally as a farm, as a farm
 Well, something like that, or better, had better, it better come long and soon. We're really headed
 
 [01:03:10] Charles Ostman:  
-For. Oh, I agree. In fact, to to give you a kind of a snapshot, I've been to many, many meetings. Some of which I probably won't talk about on the air, but one which I will. I was at the Woodrow Wilson Institute in Washington D.C. about a year ago, and I happened to share the stage with Richard Smalley, who actually won the Nobel Prize for his work in fullerene chemistry, and a lot of other people were there. But the whole context of the meeting was: we know energy is a problem. We see peak oil. We know it loud and clear. Even military people were there, and they believe me; they all saw the
+For. Oh, I agree. In fact, to to give you a kind of a snapshot, I've been to many, many meetings. Some of which I probably won't talk about on the air, but one which I will. I was at the Woodrow Wilson Institute in Washington D.C. about a year ago, and I happened to share the stage with Richard Smalley, who actually won the Nobel Prize for his work in fullerene chemistry, and a lot of other people were there. But the whole context of the meeting was: we know energy is a problem. We see peak oil. We know it loud and clear. Even military people were there, and they believe me; they all saw the same thing.
 
 [01:03:36] Art Bell:  
-Same. So, what can you do about it?
+So, what can you do about it?
 
 [01:03:38] Charles Ostman:  
 Here is what I think will probably happen in my own vision of things. It's not going to be anyone's solution fits all, and I think this is kind of where people tend to go wrong a little bit. They think that okay, we're going to scrap oil tomorrow and go into hydrogenism. It's not going to happen that way. But I think what will happen will be a variety, kind of like a mosaic of different.
