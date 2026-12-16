@@ -2237,7 +2237,7 @@ With current financial conditions, that's hard to imagine. So that's a pretty wi
 Well, not really. I've been unemployed for seven and a half years, and the stock market has kept me going. I never had to file for unemployment. I couldn't because I make too much money.
 
 [02:20:08] Art Bell:  
-The Secret. Okay, well, I'll look for that book. Number forty-seven. The market goes to fourteen five. Oh. First-time caller line, you're on the air. Hello.
+The Secret. Okay, well, I'll look for that book. Number forty-seven. The market goes to 14,500. Oh. First-time caller line, you're on the air. Hello.
 
 [02:20:19] Caller 50 (Bakker):  
 Good morning.
