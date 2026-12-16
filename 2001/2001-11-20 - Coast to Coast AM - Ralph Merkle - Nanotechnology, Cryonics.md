@@ -457,7 +457,7 @@ Because I, you know, I'm a true believer in God and a higher force, you know, wh
 Okay, well, his name has to be God. I mean, if my last caller were on the line, he would tell you it must be.
 
 [00:28:56] Caller 4 (Valerie):  
-This is Nathan Scott.
+His name is God.
 
 [00:28:58] Art Bell:  
 I appreciate the call. Thank you. Yes, has to be God. No other name will do. Is that true in today's modern world that there's a difference between a spiritual person and a religious person. I think there is a lot of people seem to sort of cherry pick what they want to believe, reject a lot of traditional values and faiths, and nevertheless claim they are spiritual in their own way. And I guess that's right. Wildcard line, you're on the air.
