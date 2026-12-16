@@ -865,8 +865,11 @@ Well, I agree with you.
 [01:16:59] Caller 3 (John):  
 There has to be a God.
 
-[01:17:01] Barbara Marx Hubbard:  
-We're back to George Bush now. I believe there's a transcendent designing intelligence.
+[01:17:01] Art Bell:  
+We're back to George Bush now.
+
+[01:17:04] Barbara Marx Hubbard:  
+I believe there's a transcendent designing intelligence.
 
 [01:17:08] Art Bell:  
 Ah.
