@@ -896,10 +896,22 @@ Unpacked the car in order to get to the video camera at that time.
 That's. I mean, because we've just racked our brain trying to figure out how we got it on video. Okay,
 
 [01:35:17] Art Bell:  
-Full one and one hour and ten minutes of flat missing time. All right, Whitley, play the very last part of this tape, and everybody's going to boost the volume up a little bit. Yeah, I boosted the volume a little bit. Okay, everybody's going to have to listen very carefully now. Okay, we'll get it right up to it. That's it. No, that that was not clear. That not clear for some reason. Okay,
+Full one and one hour and ten minutes of flat missing time. All right, Whitley, play the very last part of this tape, and everybody's going to boost the volume up a little bit.
+
+[01:35:26] Whitley Strieber:  
+Yeah, I boosted the volume a little bit.
+
+[01:35:28] Art Bell:  
+Okay, everybody's going to have to listen very carefully now.
+
+[01:35:30] Whitley Strieber:  
+Okay, we'll get it right up to it. That's it.
+
+[01:35:57] Art Bell:  
+No, that that was not clear. That not clear for some reason.
 
 [01:36:01] Whitley Strieber:  
-I don't know why it wasn't because it's extremely clear here. It's bell clear.
+Okay, I don't know why it wasn't because it's extremely clear here. It's bell clear.
 
 [01:36:07] Art Bell:  
 Were you holding the phone actually to the right place in the speaker?
