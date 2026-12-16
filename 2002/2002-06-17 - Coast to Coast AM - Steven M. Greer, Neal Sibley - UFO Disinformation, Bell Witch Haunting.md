@@ -2199,13 +2199,13 @@ Yeah, he's referring to family curses. They're like a family, exactly, like the 
 Yeah, I don't. You know, I don't know how that fits into the biblical view. I'm really probably not qualified to.
 
 [02:39:54] Art Bell:  
-Oh no, I'm not. I
+Oh no, I'm not.
 
 [02:39:54] Neal Sibley:  
-Didn't know a single Bible verse until I started this thing. So I'm not the best person to ask about.
+I didn't know a single Bible verse until I started this thing. So I'm not the best person to ask about.
 
 [02:39:58] Art Bell:  
-Not involved in the Bible. I'm just involved in the art. Well, the art, but the Bell family versus the Kennedys. I mean, you see the similarities there.
+I'm not involved in the Bible. I'm just involved in the art. Well, not the art, but the Bell family versus the Kennedys. I mean, you see the similarities there.
 
 [02:40:07] Neal Sibley:  
 Well, see that the Bell family, after this occurred, really has not been bothered by this. This entity. Yeah. So it did not carry down from generation to generation. Yes. Of course, they just haven't spoken of it. But keep in mind the reason it was there, and it actually served a
