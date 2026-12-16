@@ -768,7 +768,7 @@ Oh dear.
 No, but I mean, otherwise, what would you like to do? Do you want to do a talk show, for example?
 
 [00:46:15] Brittany Petros:  
-Oh, I would love to. Yeah, I mean, I have a agent. I'm with Amblin, Eisenstat, and Fraser, and a manager, Heinz and Hunt. And I've done a few little hosting things here and there, and I've started taking acting classes, and I have a few things coming up. There's this thing called the Seminar Center, out in New York, that's coming up March 12. Actually, they're getting a bunch of the Big Brother people together. There's six of us that are going to be out there to answer questions.
+Oh, I would love to. Yeah, I mean, I have a agent. I'm with Amsel, Eisenstadt & Frazier, and a manager, Hines and Hunt. And I've done a few little hosting things here and there, and I've started taking acting classes, and I have a few things coming up. There's this thing called the Seminar Center, out in New York, that's coming up March 12. Actually, they're getting a bunch of the Big Brother people together. There's six of us that are going to be out there to answer questions.
 
 [00:46:38] Art Bell:  
 So, so there might be something ahead for you.
