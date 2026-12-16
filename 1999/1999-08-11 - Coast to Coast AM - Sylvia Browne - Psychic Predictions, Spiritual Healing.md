@@ -1136,7 +1136,7 @@ It's not in a textbook.
 That's right. In college, the pressure would be even greater to be very specifically focused narrowly on an academic acquisition of knowledge.
 
 [01:35:57] Sylvia Browne:  
-Yes. Well, and you said something very valid to me when she said, " I don't know how I know." See, that's what I have to always say to people, and it sounds like such a dumb answer, but I don't know how to explain any other way. How do you know, Sylvia? I know because I know, and I don't know how I know it, but I know that I know it from the you know the tip of my toes to the top of my hair. It's just a sense of knowing.
+Yes. Well, and you said something very valid to me when she said, " I don't know how I know." See, that's what I have to always say to people, and it sounds like such a dumb answer, but I don't know how to explain any other way. "How do you know, Sylvia?" I know because I know, and I don't know how I know it, but I know that I know it from the you know the tip of my toes to the top of my hair. It's just a sense of knowing.
 
 [01:36:24] Art Bell:  
 Yeah. So it's not really something you can explain.
