@@ -138,7 +138,7 @@ And I now want to play for you a message that was left on my message machine aft
 [00:11:24] Art Bell:  
 All right.
 
-[00:11:28] Unknown Speaker 1:  
+[00:11:28] Unknown Speaker 1 (recording):  
 The government made contact in 1949 when they returned the alien that survived.
 
 [00:11:36] Linda Moulton Howe:  
