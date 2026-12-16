@@ -979,7 +979,7 @@ It's not really her. That would not be her. I I I wouldn't believe that she woul
 I just don't believe it, JC, because it sounds just like her. I got all kinds of email from Edna years ago, and and it sounds just like Edna.
 
 [02:04:51] Caller 13 (J.C.):  
-Her, I'm telling you right now, it is not Edna.
+It's not her. I'm telling you right now, it is not Edna.
 
 [02:04:54] Art Bell:  
 Well, if Edna would get on a motorcycle and go biking away with somebody, why wouldn't she put up a website and brag about it?
