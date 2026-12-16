@@ -1028,7 +1028,13 @@ All right.
 I would like. This is Joe. I'd like to add just one comment to that. And Lyn Lyn made a very good statement when he referred to talent. Essentially, within the research side of things, we've pretty much firmly established that every every living human being has an inherent talent at being psychic, remote viewing, of course. Any instruction or remote viewing should be teaching the technology or the protocol, whatever the you know the approach should teach the appropriate protocol. And while you can teach that technology, you're going to be pretty much stuck with the inherent talent within the individual as it's displayed. There is no existent proof that I'm aware of, at least from a research standpoint, that you can expand or or make someone more accurate than what their inherent talent might be.
 
 [01:59:02] Art Bell:  
-All right, this is an area where you all disagree, isn't it? No, in fact, I agree very much. Really, in other words, the natural talent aspect of it either very important or not very important?
+All right, this is an area where you all disagree, isn't it?
+
+[01:59:05] Lyn Buchanan:  
+No, in fact, I agree very much.
+
+[01:59:08] Art Bell:  
+Really? In other words, the natural talent aspect of it is either very important or not very important?
 
 [01:59:18] Lyn Buchanan:  
 I, as far as this is Lyn, as far as learning to connect, to get a conscious connection to that part of your subconscious mind which knows the universe or the information that's out there, that is that is extremely teachable. How much of the out there your subconscious is able to bring in, I think, is a matter of talent. And you know, like teaching a a person to play the piano, there are some people who have the same number of fingers as the virtuoso, and yet will never be in a concert hall, even though they can learn to play the piano. And this is very much true. You can't expand what's already there. I think the amazing thing is to most people, how much is there? And most people who learn the remote viewing are just astounded by the amount of ability that they have in the
