@@ -1293,10 +1293,10 @@ What do you mean the family can't hear it? What do you mean?
 They don't. They don't hear the demon speaking. As the little boy doesn't hear it, the dad doesn't hear it.
 
 [01:43:47] Brendan Cook:  
-Yeah. When this happened, I mean, it's it goes back to what we were saying about EVP. They're not hearing any of this. And then, can you
+Yeah. When this happened, I mean, it's it goes back to what we were saying about EVP. They're not hearing any of this. And then, can you imagine what a shock that is to go back and hear it?
 
 [01:43:53] Jimmy Chunga:  
-Imagine what a shock that is to go back and hear it? And the little boy says, " You know, I saw something move on the screen, but it's not there anymore." As the EVP is coming. Well,
+And the little boy says, " You know, I saw something move on the screen, but it's not there anymore." As the EVP is coming. Well,
 
 [01:44:04] Art Bell:  
 You know, I don't like anything that says I watch you sleep.
