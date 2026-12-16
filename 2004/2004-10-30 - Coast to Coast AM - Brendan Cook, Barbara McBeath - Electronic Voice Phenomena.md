@@ -2523,8 +2523,14 @@ This was recorded in a cemetery, and I was talking to the other GIS members abou
 [02:48:44] Art Bell:  
 Okay. Here you go.
 
+[02:48:47] Barbara McBeath (recording):  
+Is there something that we can do to help you?
+
 [02:48:59] Art Bell:  
 Wow! Is that ever clear? They followed you. They followed ya. Is absolutely clear. Listen yourself. Some are quite unambiguous. This is one of those. They followed you is quite clear.
+
+[02:49:13] Barbara McBeath (recording):  
+Is there something that we can do to help you?
 
 [02:49:26] Art Bell:  
 Oh, that's very clear. That's very clear. When you come home from, oh, I don't know, a prison or a mausoleum or something, how many hours typically do you spend evaluating what you've got?
