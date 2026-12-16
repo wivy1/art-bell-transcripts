@@ -415,7 +415,7 @@ And so after a little bit of a hectic discussion, a wild and crazy attempt to ex
 Unlike the movie, where in the movie they had the guys stand there by the road. That's one difference there. In reality, everybody elected to get back in the truck and go back rather than stand there in the dark.
 
 [00:18:44] Art Bell:  
-Oh, that's pretty big difference.
+Oh, that's a pretty big difference.
 
 [00:18:46] Mike Rogers:  
 Yeah.
@@ -424,7 +424,7 @@ Yeah.
 And, as a matter of fact, I would think the other guys would resent the way the movie portrayed them.
 
 [00:18:53] Mike Rogers:  
-Well, yeah, there has been little of that. Well, for all of us, I guess there's- there's been the, the good and the bad as far as the way we looked at the movie. But this was one particular difference that made a lot of difference to me because it made it look like I was the only one that went back at all and, and had any, you know, look-see, when in reality everybody went back.
+Well, yeah, there has been a little of that. Well, for all of us, I guess there's- there's been the, the good and the bad as far as the way we looked at the movie. But this was one particular difference that made a lot of difference to me because it made it look like I was the only one that went back at all and, and had any, you know, look-see, when in reality everybody went back.
 
 And one thing that made it easier for us, I think, was kind of the reason why we just went ahead and went back is because as I was rounding the truck to get back in my door on the other side of the truck, and the other guys are getting in, we looked back over in the direction that this thing had been, and- and a light. This thing never really got above the treetops. It just- you could see the light. I mean, it lifted up and streaked away to the, the northeast.
 
@@ -496,7 +496,7 @@ Well-
 Nothing like that?
 
 [00:23:26] Mike Rogers:  
-This was ninety to a hundred feet away where he fell. Ninety to a hundred feet from the road.
+This was 90 to 100 feet away where he fell. 90 to 100 feet from the road.
 
 [00:23:31] Art Bell:  
 Right.
