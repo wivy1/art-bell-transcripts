@@ -29,7 +29,7 @@ Thank you. It's an honor, Art. I'd like to predict that the astronomers of the w
 All right. I have a question for you. Haven't they already? It's you know, I vaguely recall they found something or a couple of somethings beyond Pluto already haven't they?
 
 [00:06:46] Caller 1 (Donald):  
-Well, yes, they sure have. Aren't Sedna is a planet, but that's beyond the orbit of Maldek.
+Well, yes, they sure have, Art. Sedna is a planet, but that's beyond the orbit of Maldek.
 
 [00:06:55] Art Bell:  
 All right, so you're saying these are going to be two additional objects, right?
