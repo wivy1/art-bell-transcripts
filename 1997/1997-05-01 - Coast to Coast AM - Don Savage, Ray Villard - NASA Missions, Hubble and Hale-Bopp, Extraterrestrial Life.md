@@ -227,7 +227,7 @@ Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1
 Now here again, Art Bell.
 
 [00:21:39] Art Bell:  
-Good morning, NASA is here in the personages of Don Savage and Ray Villard. get back to them in a moment. A R C, or in numbers, one eight eight eight four six five three five seven two. Back now to Don Savage and Ray Villard, gentlemen. Good
+Good morning, NASA is here in the personages of Don Savage and Ray Villard. get back to them in a moment. K-R-C, or in numbers, 1-888-465-3572. Back now to Don Savage and Ray Villard, gentlemen. Good
 
 [00:22:00] Art Bell:  
 Morning. Good morning again. All right. Back for a second to the Brookings report. I can say his name, though you might not. His name is Richard Hoagland. He's been a guest here a bunch of times. He's one of the first people who've been saying things that no doubt have brought you to the program. Now, I have one great disagreement with Richard, and I've had it for a long time regarding the Brookings report and its conclusions about how our institutions all sorts would react to announcement of life, and I'm here referring now to more than microbial life found in a rock from Mars. I happen to believe that the Brookings report is probably right, and you know I sit here and do talk radio, and I talk to people of all stripes and sorts. I've done it for years, and I can tell you that a lot of fundamentalist religious folks out there would find the discovery of life extremely disturbing to their belief systems, and that it would cause quite a bit of social disruption. I believe that Richard Hoagland does not, and are you suggesting to me that you, in effect, agree with Richard that those findings with regard to Brookings are not true
