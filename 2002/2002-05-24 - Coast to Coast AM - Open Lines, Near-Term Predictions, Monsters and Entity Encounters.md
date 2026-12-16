@@ -556,10 +556,10 @@ Well, it's a traveling show. It's show business.
 Yeah.
 
 [00:51:54] Caller 6 (Bobo):  
-The talent and the management are all former talent. They're all multi generational. Everybody intermarries. You have people. I was going to say
+The talent and the management are all former talent. They're all multi generational. Everybody intermarries. You have people.
 
 [00:52:06] Art Bell:  
-It's a really really tight group, and you're telling me it's even tighter than I imagine, huh?
+I was going to say It's a really really tight group, and you're telling me it's even tighter than I imagine, huh?
 
 [00:52:11] Caller 6 (Bobo):  
 An anthropologist would have a field day.
