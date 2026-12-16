@@ -1382,7 +1382,7 @@ All right, but there is this: unless there is something in physics we don't know
 Yeah. So you say so everybody's sitting around waiting for the other guy to call them up.
 
 [01:36:40] Art Bell:  
-Yeah. Actually, you know, let me tell you something interesting. I am a ham operator. And a lot of times, on 10 meters, which is a worldwide band when it's open, the whole band is dead. It's deader than a doornail. I mean, you can't hear a signal. There's nobody there, and you call CQ, and about a million people answer you. They were all sitting there listening, and when you made that one transmission, they all heard you, and they all replied. But they, there's no way they have known that the band was even open, except for the fact that you made a transmission. Doctor, hold on. We're at the bottom of the hour. All the hams out there know what I'm talking about. We'll be right back.
+Yeah. Actually, you know, let me tell you something interesting. I am a ham operator. And a lot of times, on 10 meters, which is a worldwide band when it's open, the whole band is dead. It's deader than a doornail. I mean, you can't hear a signal. There's nobody there, and you call CQ, and about a million people answer you. They were all sitting there listening, and when you made that one transmission, they all heard you, and they all replied. But they, there's no way they'd have known that the band was even open, except for the fact that you made a transmission. Doctor, hold on. We're at the bottom of the hour. All the hams out there know what I'm talking about. We'll be right back.
 
 [01:38:55] Unknown Speaker 1:  
 To spend my time. I'm just a good love and rambling man. Hey, buddy, can you spare
