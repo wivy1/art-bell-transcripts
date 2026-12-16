@@ -914,10 +914,10 @@ No, I do not. That's the project that we will begin immediately. That is the new
 Is the third secret itself specific beyond so specific that it would have created a worldwide panic? In other words, it is Revelations, but as you read Revelations in the Bible, it's specific and at the same time rather non-specific. Is the third secret very specific? What reason would there be other than duplication not to release it?
 
 [01:08:11] Edward A. Dames:  
-I mean, I think for the reason you just mentioned, or glossed over, worldwide panic. I think that that was a wrong- I mean, this is my own. This is Ed Dames speaking. I think that that may have been a mistake on the part of the Catholic Church.
+I mean, I think for the reason you just mentioned, or glossed over, worldwide panic. I think that that was a wrong- I mean, this is my own. This is Ed Dames speaking. I think that that may have been a mistake on the part of the Catholic Church to hold it back.
 
 [01:08:29] Art Bell:  
-To hold it back. To hold it back.
+To hold it back.
 
 [01:08:31] Edward A. Dames:  
 To hold it back. Yes, and I'll tell you why. Because knowing this now, albeit through technical remote viewing, has changed me. It's redirected and reordered my priorities in life. And in a way that I think is very important. I think that that knowledge would have done the same thing to many believers, at least Christians, had it been promulgated as the apparition said, not later than 1960, when the apparition said that it should be promulgated.
