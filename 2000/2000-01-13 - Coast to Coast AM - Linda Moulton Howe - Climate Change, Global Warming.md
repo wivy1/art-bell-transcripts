@@ -1169,10 +1169,10 @@ He's. You could ask yourself other questions, like maybe was he a child abuser, 
 You could ask those questions, and if they were answered yes, then obviously you would not want to return him.
 
 [02:04:49] Caller 10 (Anne):  
-One of the things I don't understand is that Cuba wants to constantly have nice, cozy relationships with Canada, and our government allows them to advertise on our television. Oh, it's
+One of the things I don't understand is that Cuba wants to constantly have nice, cozy relationships with Canada, and our government allows them to advertise on our television shows.
 
 [02:05:02] Art Bell:  
-Not just that, Canadians. Hey, listen, Canadian citizens can fly unfettered to Canada any any damn time they want. You can book a flight and go down to Havana with no problem at all.
+Oh, it's not just that, Canadians. Hey, listen, Canadian citizens can fly unfettered to Canada any any damn time they want. You can book a flight and go down to Havana with no problem at all.
 
 [02:05:14] Caller 10 (Anne):  
 Right.
