@@ -356,7 +356,7 @@ So something absolutely enormous is going on on this planet, and the point is, i
 When do you think? My guess: We're talking about an astrological event in July next July. Is coming next July.
 
 [00:34:21] Budd Hopkins:  
-Well, I was talking about the astrological event, which may or may not have much of effect on us. I'm talking about the very fact that the evidence, as it comes together, supporting the idea of an alien intelligence operating within our world and affecting our lives in a very profound way, abducting people from childhood on for some kind of ongoing genetic experiment, which implies the production of some sort of hybrid life form between them and us. This is so incredibly widespread that it simply the days are numbered, really, in which we're going to be able to keep this thing secret.
+Well, I wasn't talking about the astrological event, which may or may not have much of effect on us. I'm talking about the very fact that the evidence, as it comes together, supporting the idea of an alien intelligence operating within our world and affecting our lives in a very profound way, abducting people from childhood on for some kind of ongoing genetic experiment, which implies the production of some sort of hybrid life form between them and us. This is so incredibly widespread that it simply the days are numbered, really, in which we're going to be able to keep this thing secret.
 
 [00:35:05] Art Bell:  
 How would you think, Budd, that it would break open if that magic moment comes and all of this builds to some kind of climax? How would you think it might come?
