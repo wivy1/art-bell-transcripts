@@ -761,10 +761,10 @@ And by the way, where can people get that book?
 Well, linking to your website will allow them to link to mine, where there are instructions, or one can order from the publisher, North Atlantic Books, or through the major bookstores such as Well, I shouldn't.
 
 [01:53:41] Art Bell:  
-Yeah, doesn't matter.
+Yeah, doesn't matter. B. Dalton is one that I can think of.
 
 [01:53:41] Tom Van Flandern:  
-B. Dalton is one that I can think of. Barnes and Noble is another in the area.
+Barnes and Noble is another in the area.
 
 [01:53:47] Art Bell:  
 In other words, nationwide.
