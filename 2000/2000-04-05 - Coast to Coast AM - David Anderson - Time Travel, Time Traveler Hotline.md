@@ -1901,7 +1901,13 @@ Yes, as I'm familiar with his work too. And who else is it? There's another gent
 All right, there are a lot of people waiting to talk to you, so let's try some questions and see how we do with that. First-time caller line, you're on the air with Dr. Anderson. Hi.
 
 [02:08:14] Caller 6 (Joshua):  
-Hi, Art. Hi, Dr. Anderson. Hello. Yeah, I have a question.
+Hi, Art. Hi, Dr. Anderson.
+
+[02:08:15] David Anderson:  
+Hello.
+
+[02:08:16] Caller 6 (Joshua):  
+Yeah, I have a question.
 
 [02:08:18] Art Bell:  
 All right, where are you, sir?
@@ -2011,8 +2017,11 @@ In fact, there's probably ways we could take that. Maybe Mike has given us the i
 [02:13:02] Art Bell:  
 You guys on Long Island, east of the Rockies, you're on the air with Doctor Anderson. Hi.
 
-[02:13:08] Caller 8 (Scott):  
-Hello. Hello.
+[02:13:08] Art Bell:  
+Hello.
+
+[02:13:09] Caller 8 (Scott):  
+Hello.
 
 [02:13:09] Art Bell:  
 Yes, you're on the air.
@@ -2021,7 +2030,10 @@ Yes, you're on the air.
 This is Scott from Austin, Texas.
 
 [02:13:12] Art Bell:  
-Yes, sir. Hello, Scott.
+Yes, sir.
+
+[02:13:13] David Anderson:  
+Hello, Scott.
 
 [02:13:14] Caller 8 (Scott):  
 This is my first contact with Art.
