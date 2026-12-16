@@ -1066,7 +1066,7 @@ Yes, and there we have a lot of methane. And so what when you melt that stuff, m
 Okay, on our magnetic field.
 
 [02:22:47] Peter Ward:  
-Yeah, that's another really interesting one. I'm surprised. Art, you and I should write up the movie for this because the flipping of the field would cause a catastrophe that would be very interesting. Back in the day when I was a grad student, we thought that all the mass extinctions had been caused by a change in magnetic field because when the field goes to zero, all that ultraviolet and all the cosmic rays blast the surface, and yet there don't seem to be mass extinctions. Maybe the field flips too quickly to really cause big changes, or maybe it just doesn't cause extinction, but it kills a lot of stuff. But once again, I think be a fascinating movie.
+Yeah, that's another really interesting one. I'm surprised. Art, you and I should write up the movie for this because the flipping of the field would cause a catastrophe that would be very interesting. Back in the day when I was a grad student, we thought that all the mass extinctions had been caused by a change in magnetic field because when the field goes to zero, all that ultraviolet and all the cosmic rays blast the surface, and yet there don't seem to be mass extinctions. Maybe the field flips too quickly to really cause big changes, or maybe it just doesn't cause extinction, but it kills a lot of stuff. But once again, I think it would be a fascinating movie.
 
 [02:23:26] Art Bell:  
 It would be. There are some Israeli scientists who think that a change of that sort, with a big bombardment from the sun or elsewhere, caused the extinction of the dinosaurs. But I guess we're pretty clear on what killed them.
