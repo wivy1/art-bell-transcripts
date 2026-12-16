@@ -999,7 +999,7 @@ Well, I don't recall the person himself, and I do not hang up on people. But I d
 Right.
 
 [01:20:34] Bruce Goldberg:  
-And the producer of the show, very nice gentleman, really really knew the field, knew my career very well. He read Past Lives, Future Lives in detail because he was quoting line and verse, and he told me that he was associated with the Association of Past Life Research and Therapy, of which Chet Snow was an officer in. Think he was former president. And he said, " Did you know that we were going to have Chet Snow on a show, but we had you instead?" And I said, " Well, that's fine. You know, it didn't matter, but Chet Snow was in Paris at the time." And he said that, " well, the reason why we didn't want to have him on is because of his credentials. And I said, what do you mean?
+And the producer of the show, very nice gentleman, really really knew the field, knew my career very well. He read Past Lives, Future Lives in detail because he was quoting line and verse, and he told me that he was associated with the Association of Past Life Research and Therapy, of which Chet Snow was an officer in. Think he was former president. And he said, " Did you know that we were going to have Chet Snow on a show, but we had you instead?" And I said, " Well, that's fine. You know, it didn't matter, but Chet Snow was in Paris at the time." And he said that, "Well, the reason why we didn't want to have him on is because of his credentials." And I said, "What do you mean?"
 
 [01:21:05] Art Bell:  
 First time callers, call area 702-727-1222.
