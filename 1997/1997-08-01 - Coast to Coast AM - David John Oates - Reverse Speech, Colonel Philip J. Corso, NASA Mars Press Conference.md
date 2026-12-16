@@ -1614,7 +1614,7 @@ Yes.
 [02:05:36] David John Oates:  
 I mean, man, it's mind blowing. Here he is again.
 
-[02:05:42] Art Bell:  
+[02:05:42] Art Bell (recording):  
 Could you have been looking at a dummy, a non-bee? You know,
 
 [02:05:46] Philip J. Corso (recording):  
