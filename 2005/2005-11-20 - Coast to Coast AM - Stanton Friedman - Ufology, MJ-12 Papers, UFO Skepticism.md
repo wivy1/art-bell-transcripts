@@ -1219,7 +1219,7 @@ I still haven't found any that is satisfactory. Now you got to probe. You got to
 And you haven't found any that made you go, really?
 
 [01:41:17] Stanton Friedman:  
-No, not about these three documents. Now, there's a whole bunch of other ones that I demonstrate again by finding the original. The technique that was used to create at least seven emulations-I call them-you find a real document in a book, for example. Found three of them in a book by General Albert C. Wedemeyer. Wedemeyer Reports. He was a China expert,
+No, not about these three documents. Now, there's a whole bunch of other ones that I demonstrate again by finding the original. The technique that was used to create at least seven emulations-I call them-you find a real document in a book, for example. Found three of them in a book by General Albert C. Wedemeyer, *Wedemeyer Reports!* He was a China expert,
 
 [01:41:42] Art Bell:  
 Right?
