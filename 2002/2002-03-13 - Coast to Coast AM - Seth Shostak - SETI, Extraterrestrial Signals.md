@@ -548,7 +548,7 @@ Oh, I remember that. Yeah. Yeah. Okay. So, in other words, the bulb was inside t
 Well, actually, the bulb was on the outside of the banana. Now it would have been really cool if it was inside and the banana was somewhat opaque, and that that would have introduced manufacturing details. I had to build this in my bedroom.
 
 [00:52:30] Art Bell:  
-I see. All right. Somebody writes already on my. You know, I get these computer messages while I'm doing the show, and in in build up on our website, let's see. It's Eric from Bartlesville, Oklahoma, says the comment in tonight's guest info is somewhat misleading. It says, " quote Real life basis for the story portrayed in Contact sounds a bit exaggerated. You must admit, but but but it it isn't. It is not really, is it? I mean yourself and Jill Tarter. I believe Jill Tarter was the model for Jodie Foster's a character in Contact, wasn't she?
+I see. All right. Somebody writes already on my. You know, I get these computer messages while I'm doing the show, and in in build up on our website, let's see. It's Eric from Bartlesville, Oklahoma, says the comment in tonight's guest info is somewhat misleading. It says, quote, "Real life basis for the story portrayed in Contact." Sounds a bit exaggerated. You must admit, but but but it it isn't. It is not really, is it? I mean yourself and Jill Tarter. I believe Jill Tarter was the model for Jodie Foster's a character in Contact, wasn't she?
 
 [00:53:12] Seth Shostak:  
 She was. Insofar as anyone was the character, Jill was definitely it. Now, mind you, of course, Carl Sagan was well aware of the various SETI projects when he wrote that novel in, I believe, 1983 is when it came out, and
@@ -1448,7 +1448,7 @@ Could be.
 Maybe even more.
 
 [02:00:27] Art Bell:  
-All right. All right. From Roswell, Gene in Roswell, he says, " Here in Roswell, we've been living with denial since 1947. It'll be 55 years this Fourth of July, like being eligible for senior discounts. If what was proposed in the Brookings report is to be the real reason for non-disclosure of the evidence gathered here in forty-seven? Why wouldn't the same hold true for withholding any contacts or communication received by SETI at their very large array up the road from us?
+All right. All right. From Roswell, Gene in Roswell, he says, " Here in Roswell, we've been living with denial since 1947. It'll be 55 years this Fourth of July, like being eligible for senior discounts. If what was proposed in the Brookings report is to be the real reason for non-disclosure of the evidence gathered here in forty-seven? Why wouldn't the same hold true for withholding any contacts or communication received by SETI at their very large array up the road from us?"
 
 [02:00:58] Seth Shostak:  
 Right. Well, two things, Gene. First off, that very large array up the road from you, there in lovely Socorro, it's actually not in Socorro, but that's the nearest town of any size. Right. About an hour's drive outside of Socorro, the very large array, and that was also in the movie contact, by the way. It's not very good for doing SETI. It's the wrong kind of instrument for doing SETI. It was it was used for SETI in the movie because it's very photogenic, and but it's actually not used for SETI. But any other question is.
