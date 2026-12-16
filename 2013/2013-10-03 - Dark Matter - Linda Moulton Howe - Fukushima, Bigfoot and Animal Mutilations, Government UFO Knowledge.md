@@ -763,7 +763,7 @@ Yeah.
 [03:26:47] Art Bell:  
 Okay, that's it, folks. I'm sorry. We do have a limit to what we can do, and this is it.
 
-[03:26:53] Unknown Speaker 2:  
+[03:26:53] Crystal Gayle (recording):  
 This is a song that we wrote for a late night talk show radio host, Art Bell. And we had a great time writing this one.
 
 [03:27:54] Art Bell:  
