@@ -2213,7 +2213,7 @@ I, I'm not sure it would be quite that bad. I don't know the exact numbers, so I
 Okie dokie. Wildcard line. You're on the air with Robert Zimmerman. Hi.
 
 [02:36:07] Caller 17 (Tim):  
-Hi, this is Tim from Cold Lake over to Canada.
+Hi, this is Tim from Cold Lake, Alberta, Canada.
 
 [02:36:09] Art Bell:  
 Okay, you're going to have to yell at us a little, Tim. You're not too loud.
