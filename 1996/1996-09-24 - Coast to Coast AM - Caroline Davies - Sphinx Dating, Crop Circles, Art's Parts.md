@@ -1986,16 +1986,10 @@ Reincarnation.
 Yes, and so a lot of the things that I do in life, with with that, you know, deeply embedded in my subconscious as deeply as that, I think that you can start letting go of a lot of fears because what is there to be afraid of?
 
 [01:55:32] Art Bell:  
-Well, certainly, if reincarnation is a fact, you're absolutely correct. What is
+Well, certainly, if reincarnation is a fact, you're absolutely correct.
 
 [01:55:37] Caroline Davies:  
-There to
-
-[01:55:37] Art Bell:  
-Be afraid of?
-
-[01:55:37] Caroline Davies:  
-There's the unknown, and mostly we fear fear, and mostly we fear the unknown. And so, I, having had experiences, you know, and a great solid belief in spirit, I think that I don't think I can come to any harm. It doesn't mean that I won't come to any harm, but I have a great trust in in all that is. I mean, I I traveled, and I mean, I just did a seven thousand mile drive around Great Britain all by myself, and you know, spending times in the middle of the night in in the most extraordinary places. And Egypt was like that for me as well. I was fortunate enough to have been given permission to be able to spend, or you know, a couple of months in the darkest hours before dawn, all by myself in these extraordinary temples.
+What is there to be afraid of? There's the unknown, and mostly we fear fear, and mostly we fear the unknown. And so, I, having had experiences, you know, and a great solid belief in spirit, I think that I don't think I can come to any harm. It doesn't mean that I won't come to any harm, but I have a great trust in in all that is. I mean, I I traveled, and I mean, I just did a seven thousand mile drive around Great Britain all by myself, and you know, spending times in the middle of the night in in the most extraordinary places. And Egypt was like that for me as well. I was fortunate enough to have been given permission to be able to spend, or you know, a couple of months in the darkest hours before dawn, all by myself in these extraordinary temples.
 
 [01:56:24] Art Bell:  
 How do you get permission for that?
