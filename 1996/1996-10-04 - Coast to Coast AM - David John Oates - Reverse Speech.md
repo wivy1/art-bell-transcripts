@@ -50,16 +50,10 @@ That is very interesting. In other words, that was real backmasking, or or is it
 Oh yeah, they did it quite intensely with their whole Paul is dead controversy. They hid messages then that hinted Paul had died, and it was really just a marketing gimmick. There's actually two different types of backmasking, and the two get confused.
 
 [00:08:51] Art Bell:  
-One is intentional,
-
-[00:08:52] David John Oates:  
-And one is not intentional.
-
-[00:08:54] Art Bell:  
-There you
+One is intentional, and one is not intentional. There you are.
 
 [00:08:55] David John Oates:  
-Are. Yeah, and and that's just that's just and that's just caused by the way the words spoken or sung at the time, and religious fundamentalists got a hold of this, and they they heard these messages, and they were saying, " Oh, what? Gee, how did this get there?" And the only the only possible explanation is the singers are demon possessed, you know. I
+Yeah, and and that's just that's just and that's just caused by the way the words spoken or sung at the time, and religious fundamentalists got a hold of this, and they they heard these messages, and they were saying, " Oh, what? Gee, how did this get there?" And the only the only possible explanation is the singers are demon possessed, you know. I
 
 [00:09:14] Art Bell:  
 Know. Therein lies a question. When you're talking about music, David, would would the backmasking be the person who wrote the song or the person who sings it?
