@@ -155,7 +155,7 @@ Let's let everybody decide. Here we go.
 [00:19:20] Brendan Cook (recording):  
 I'm going to go see if the cell door is open.
 
-[00:19:27] Barry:  
+[00:19:27] Barry (recording):  
 Yeah,
 
 [00:19:28] Brendan Cook (recording):  
@@ -685,7 +685,7 @@ We this was at a mortician's home that he was having activity, and I've always f
 [00:47:53] Art Bell:  
 Okay. So, I guess first choice would be I don't know if I want to live. Here we go.
 
-[00:48:02] Mortician:  
+[00:48:02] Mortician (recording):  
 Can you see the waves here? Can you see the lights?
 
 [00:48:16] EVP recording:  
@@ -706,7 +706,7 @@ Or the mind is continuing, and they want to stop. And they're still, as far as t
 [00:48:55] Art Bell:  
 All right. One more time from the other side.
 
-[00:48:58] Mortician:  
+[00:48:58] Mortician (recording):  
 Can you see the waves here? Can you see the lights?
 
 [00:49:03] EVP recording:  
@@ -2200,7 +2200,7 @@ And you are going to hear. I think it's Brendan. He says, " Okay, this is our se
 [02:16:44] Art Bell:  
 It's dead. Okay.
 
-[02:16:45] Brendan Cook:  
+[02:16:45] Brendan Cook (recording):  
 Okay, this is our second recording from the - We are now getting ready to leave.
 
 [02:16:54] EVP recording:  
@@ -2359,7 +2359,7 @@ And she said - you're going to hear her say, ' This is, yeah, this was the main 
 [02:23:30] Art Bell:  
 Very feisty, really. Well, that's a new one.
 
-[02:23:33] Staff member:  
+[02:23:33] Staff member (recording):  
 This was, yeah, this was the main guy, Doctor Edward Woodruff, wife.
 
 [02:23:40] EVP recording:  
