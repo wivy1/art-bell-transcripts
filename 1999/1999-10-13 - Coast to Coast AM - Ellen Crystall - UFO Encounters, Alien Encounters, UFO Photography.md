@@ -3724,7 +3724,13 @@ No, this was about a month ago. Okay. It was raining out. Yeah, and about alien 
 My government?
 
 [04:15:10] Caller 20:  
-Yes. How do you know it's not your government? Canadian government wouldn't do that to people.
+Yes.
+
+[04:15:11] Art Bell:  
+How do you know it's not your government?
+
+[04:15:16] Caller 20:  
+Canadian government wouldn't do that to people.
 
 [04:15:19] Art Bell:  
 Why not?
