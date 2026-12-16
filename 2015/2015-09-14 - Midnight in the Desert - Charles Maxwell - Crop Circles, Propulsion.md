@@ -611,7 +611,7 @@ Yeah, I always, yeah, I always found that very fascinating because I think music
 Well, music is sort of math, right?
 
 [01:07:11] Charles Maxwell:  
-Yeah, it's about periods, and so it's yes, you can have, and and in fact, there there is. I've mentioned this man before. John Martineau wrote a book called " The Little Book of Coincidences," Tom, that you might find very interesting about the things like the fact that you know is described in the sky as an almost complete pentagon every eight years, and you get these really lovely, stunningly beautiful geometries when you describe the relationship of the orbits of Mars to Earth and Mercury to Mars. And he's done all these in this book by Wooden Press, a little book of coincidences, so you can see those those periods and those orbitals, and they're amazing. They're so you know, again, it looks like just really impressive, cohesive geometry.
+Yeah, it's about periods, and so it's yes, you can have, and and in fact, there there is. I've mentioned this man before. John Martineau wrote a book called " The Little Book of Coincidences," Tom, that you might find very interesting about the things like the fact that Venus is described in the sky as an almost complete pentagon every eight years, and you get these really lovely, stunningly beautiful geometries when you describe the relationship of the orbits of Mars to Earth and Mercury to Mars. And he's done all these in this book by Wooden Press, a little book of coincidences, so you can see those those periods and those orbitals, and they're amazing. They're so you know, again, it looks like just really impressive, cohesive geometry.
 
 [01:08:01] Caller 1 (Tom):  
 Well, thank you, Charles, and thank you, Art. I hope your daughter's feeling a lot better.
