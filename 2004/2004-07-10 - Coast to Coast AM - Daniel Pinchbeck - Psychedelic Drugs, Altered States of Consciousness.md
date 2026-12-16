@@ -476,13 +476,13 @@ Yeah, melatonin. Yeah.
 Right.
 
 [00:57:31] Daniel Pinchbeck:  
-And I mean, there's a very interesting book called DMT: The Spirit Molecule. Is Dr. Rick Strassman?
+And I mean, there's a very interesting book called *DMT: The Spirit Molecule*.
 
 [00:57:37] Art Bell:  
 Yes.
 
 [00:57:38] Daniel Pinchbeck:  
-Had official approval to study DMT, and came up with some very interesting theories about it.
+Dr. Rick Strassman had official approval to study DMT, and came up with some very interesting theories about it.
 
 [00:57:43] Art Bell:  
 The spiritual molecule.
