@@ -518,10 +518,10 @@ Oh, it's Chris before that.
 Yeah.
 
 [01:01:21] Budd Hopkins:  
-Well, but but Debbie was 83. Was when I got into that case. And this was
+Well, but but Debbie was 83. Was when I got into that case. And
 
 [01:01:27] David Jacobs:  
-The first one, though I think that you.
+This was the first one, though, I think that you.
 
 [01:01:29] Budd Hopkins:  
 Yeah,
