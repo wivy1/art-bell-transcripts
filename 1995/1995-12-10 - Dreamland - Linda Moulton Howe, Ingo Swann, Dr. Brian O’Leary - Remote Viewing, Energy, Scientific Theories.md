@@ -869,10 +869,10 @@ East of the Rockies.
 Pretty much, yeah, I agree with him in that respect. Yes.
 
 [01:26:45] Art Bell:  
-Okay, East of the Rockies, you're on the air with Doctor O'Leary. Hello. Yes, this is
+Okay, East of the Rockies, you're on the air with Doctor O'Leary. Hello.
 
 [01:26:50] Caller 8 (Doug):  
-Doug in Spring Valley, and I have two questions and a comment.
+Yes, this is Doug in Spring Valley, and I have two questions and a comment.
 
 [01:26:52] Art Bell:  
 Yes.
