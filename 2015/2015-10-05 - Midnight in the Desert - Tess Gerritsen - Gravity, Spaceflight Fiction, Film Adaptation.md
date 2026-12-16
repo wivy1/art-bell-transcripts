@@ -184,7 +184,7 @@ To what- Okay, what's out? So the book came out. You know, with two years of res
 So in other words, it was on its way to becoming a movie.
 
 [00:20:42] Tess Gerritsen:  
-Absolutely, it was. It was one of the biggest deals that for a book rights that had been done in Hollywood in a long, long time. It was on the front page of Daily Variety. And my deal with New Line Productions was that I got paid for first of all a huge advance, but if they made the movie, I was supposed to get credit based upon credit.
+Absolutely, it was. It was one of the biggest deals that for a book rights that had been done in Hollywood in a long, long time. It was on the front page of Daily Variety. And my deal with New Line Productions was that I got paid for first of all a huge advance, but if they made the movie, I was supposed to get credit, "based upon" credit.
 
 [00:21:07] Art Bell:  
 Right.
@@ -214,7 +214,7 @@ Untethered.
 Wow.
 
 [00:22:12] Tess Gerritsen:  
-Yeah. Okay. So I sent that. I faxed that into Artists Management Group, which is my manager there, and also incidentally, Alfonso Cuarón's manager.
+Yeah. Okay. So I sent that. I faxed that into Artist Management Group, which is my manager there, and also incidentally, Alfonso Cuarón's manager.
 
 [00:22:21] Art Bell:  
 Stop right there. Yeah, that's so interesting. And so she is out adrift, untethered. I presume without even jets to move around, or
@@ -290,7 +290,7 @@ Right. They always change things.
 Yeah, they always change things, and as you mentioned, when you get a piece of something, supposedly, you know, you're never going to get that. I mean, you just that has to be written off. It's never going to happen. I mentioned Hollywood can figure out a way. I get these statements all the time, and they're always zeros.
 
 [00:28:47] Tess Gerritsen:  
-Right. I mean, all you can hope for is a credit based upon credit, and that you sell more books. That's really
+Right. I mean, all you can hope for is a credit, "based upon" credit, and that you sell more books. That's really
 
 [00:28:54] Art Bell:  
 Well. That's right. Yeah. That's right. But if you do get paid up front, that's good. And so you got something from New Line. At least that's something. But ten years later.
