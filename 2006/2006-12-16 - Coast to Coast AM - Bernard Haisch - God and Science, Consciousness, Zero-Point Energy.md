@@ -26,7 +26,7 @@ My grandfather, back in 1960s, late 60s, early 70s, got me into listening to ham
 Oh,
 
 [00:23:13] Caller 1 (Ken):  
-Not feeling. KOGO from San Diego.
+KOGO from San Diego.
 
 [00:23:16] Art Bell:  
 No kidding.
