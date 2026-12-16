@@ -17,7 +17,7 @@ Well, thank you for having me on. I was so excited.
 I guess now I should reach back. I should tell everybody that one day you came to my house here in Nevada. You came all the way to Pahrump, Nevada, and handed me a song on a CD, and it blew me away. And then, Crystal, as time went on, and you said, "I sang this for you. Here you go. It's yours." And as time went on, I fell more and more and more in love with the song. It's the last song I play every single night. And so, first of all, I guess I would like to ask about the genesis of this song. Did you write it yourself?
 
 [00:04:42] Crystal Gayle:  
-I wrote this with Mike Loudermilk and then my husband Bill. But Mike and I started out the song. We listen to your program all the time, as you know. And we just started thinking about it. We said, "You know, we've got to come up with something,", and it just came. And we wrote it, and we decided we gotta, we had to bring it to you.
+I wrote this with Mike Loudermilk and then my husband Bill. But Mike and I started out the song. We listen to your program all the time, as you know. And we just started thinking about it. We said, "You know, we've got to come up with something," and it just came. And we wrote it, and we decided we gotta, we had to bring it to you.
 
 [00:05:04] Art Bell:  
 Crystal, when you write a song, does it most times just come, or are a lot of them struggles to write?
@@ -827,10 +827,10 @@ Which he signs with the Zahi Hawass signature. He's got his own Indiana Jones ha
 No, I didn't.
 
 [01:46:11] Graham Hancock:  
-All of that kind of thing. He has become a very famous public figure, and he's an outspoken voice in favour of the mainstream view. In other words, that there is nothing mysterious in the past of ancient Egypt, and I think Zahi is doing all of us a disservice by spreading
+All of that kind of thing. He has become a very famous public figure, and he's an outspoken voice in favour of the mainstream view. In other words, that there is nothing mysterious in the past of ancient Egypt, and I think Zahi is doing all of us a disservice by spreading that view.
 
 [01:46:30] Art Bell:  
-I'm going to tell you what he did when I was there.
+All right. I'm going to tell you what he did when I was there.
 
 [01:46:34] Graham Hancock:  
 Go.
