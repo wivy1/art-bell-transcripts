@@ -532,10 +532,10 @@ Yeah, the second thing it tells us again is how much we have to learn, and reall
 Instead of the thing that, since you don't understand, you just put in a closet somewhere and let it rot away until you can explain it.
 
 [01:14:42] Joseph Firmage:  
-Yeah, exactly.
+Yeah, exactly. I sure agree with that.
 
 [01:14:45] Art Bell:  
-I sure agree with that. How can the public help? Now, obviously, some portion of our population right now has computers. They can then go to your website. They can pursue the whole thing, or contact you or your organization that way. What about the larger percentage of the population, not yet computerized? Is there any- What can they do? Anything? Is there an address? Is there a phone number? Is there a way to get involved?
+How can the public help? Now, obviously, some portion of our population right now has computers. They can then go to your website. They can pursue the whole thing, or contact you or your organization that way. What about the larger percentage of the population, not yet computerized? Is there any- What can they do? Anything? Is there an address? Is there a phone number? Is there a way to get involved?
 
 [01:15:11] Joseph Firmage:  
 Well, as far as ISSO is concerned, there's not yet a way that has been institutionally set up for the general public to get involved. I will tell you that the website at `isso.org` now has a number of resources that are live, and those resources will grow over the next few weeks and months. Discussions- ISSO discussion boards just went live this morning, and there are a number of interesting threads and series of questions that have already begun to pop up on the boards, and hopefully over time, we'll be able to indeed have these types of discussions on the radio, and at the same time, be chatting through these discussions.
