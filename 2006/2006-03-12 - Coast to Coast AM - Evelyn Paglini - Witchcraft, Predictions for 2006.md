@@ -887,10 +887,10 @@ And I've given it away.
 And then and Shay from Parker, Colorado, says it's amazing that Evelyn's talking about Mother Earth doing a cleansing of the earth. I'm a witch too, and another very dear friend of mine is also a witch. We were just saying exactly the same thing two weeks ago. Thanks for having her on. So you're either going to get, you know, people agreeing with you, or you're going to get people hating you, kind of like Ed Dames. Not much in the middle. And I guess some people irresistibly couldn't take my warning, and they had to listen anyway. So they're angry. I guess, Evelyn, things that people don't understand, and of course, bad news delivered, which you've already delivered a little bit of, tends to make people angry.
 
 [00:59:02] Evelyn Paglini:  
-And I can understand that. There's an awful lot of fear. There's an awful lot of panic out there. They are feeling something, but they can't put their finger on
+And I can understand that. There's an awful lot of fear. There's an awful lot of panic out there. They are feeling something, but they can't put their finger on it.
 
 [00:59:10] Art Bell:  
-It. Oh, I agree.
+Oh, I agree.
 
 [00:59:11] Evelyn Paglini:  
 What I'm trying to do is make it a little bit clearer. And now I'm going to talk about the element of fire and air and earth. With all of the water and the flooding that we are having, you would think that we would have a mild fire season. Not the case.
