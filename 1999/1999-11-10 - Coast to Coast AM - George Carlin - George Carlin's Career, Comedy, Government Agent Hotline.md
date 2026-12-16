@@ -1193,10 +1193,10 @@ A lot of stuff is going to come down.
 All right, now now let me let me ask you to clarify. But first, let me tell you what I'm wondering myself, because you're probably and I'm sure you are better informed on this issue than I. Oh,
 
 [01:14:59] Art Bell:  
-I don't know about
+I don't know about that.
 
 [01:15:00] George Carlin:  
-That. Well, I have a smattering of information and speculation from people who have have agendas. You know, my feeling is that that probably a lot of the the larger major systems, at least in this country, have been that the correction will take, or they will have fairly simple corrections to come down the line. But I think there would be a lot of random, you know, like the like the sewers will back up in in one place, and the power will go out in another place, and this will overflow there, and that will go out here, and it'll be randomized checkerboard pattern.
+Well, I have a smattering of information and speculation from people who have have agendas. You know, my feeling is that that probably a lot of the the larger major systems, at least in this country, have been that the correction will take, or they will have fairly simple corrections to come down the line. But I think there would be a lot of random, you know, like the like the sewers will back up in in one place, and the power will go out in another place, and this will overflow there, and that will go out here, and it'll be randomized checkerboard pattern.
 
 [01:15:33] Art Bell:  
 That's right.
