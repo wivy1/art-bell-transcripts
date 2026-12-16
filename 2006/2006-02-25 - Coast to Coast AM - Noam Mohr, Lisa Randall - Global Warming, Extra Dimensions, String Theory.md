@@ -2045,7 +2045,10 @@ Thank you for having me. It's been- and thank you, your audience, for listening 
 Where are you located?
 
 [02:27:13] Lisa Randall:  
-I'm in Cambridge, in general.
+I'm in Cambridge.
+
+[02:27:15] Art Bell:  
+In general.
 
 [02:27:16] Art Bell:  
 So you're really pretty tired right now.
