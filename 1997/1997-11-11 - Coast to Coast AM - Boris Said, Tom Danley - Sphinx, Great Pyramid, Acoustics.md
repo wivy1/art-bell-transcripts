@@ -2066,7 +2066,7 @@ That's right. That's what the whole that's what the whole thing is about here. T
 Nothing. Nothing. Yeah. See, that's the great myth. The great myth is that pyramids are burial tombs, and that's absolutely incorrect. So if you get anything out of the program, get that, and that should start you wondering. Well, then, what are they? And that's what this is all about. West of the Rockies, you're on the air with Boris Said. Hello.
 
 [03:25:43] Caller 21 (Mike):  
-Hi, Art. This is Mike in KF Country.
+Hi, Art. This is Mike in KEX country.
 
 [03:25:46] Art Bell:  
 Yes, sir.
@@ -2087,10 +2087,10 @@ All right, I don't know anything about a bottomless pit, Boris.
 This is a devil of a long way down there, I'll tell you. As it is, I believe 200 176 paces up to the King's Chamber, it's something closer to 300 down to that pit.
 
 [03:26:18] Art Bell:  
-Well, yeah, but that's
+Well, yeah, but that's not bottomless.
 
 [03:26:19] Boris Said:  
-Not bottomless. It's not bottomless. I've been down there. It's a very claustrophobic experience, and it's a long way down, and it seems to be three times as far coming back up. But it's not bottomless.
+It's not bottomless. I've been down there. It's a very claustrophobic experience, and it's a long way down, and it seems to be three times as far coming back up. But it's not bottomless.
 
 [03:26:30] Art Bell:  
 Yeah. Nor is it a. I mean, I guess you could say a devil of a distance.
@@ -2108,7 +2108,7 @@ Hello.
 Turn your radio off.
 
 [03:26:48] Caller 22 (Alan):  
-Yes, thank you. Well, I just want to say what delighted is to hear this approach about this subject. This is Alan in Eugene.
+Yes, thank you. Well, I just want to say what a delight it is to hear this approach about this subject. This is Alan in Eugene.
 
 [03:27:00] Art Bell:  
 Hi there.
