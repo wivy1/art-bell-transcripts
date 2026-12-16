@@ -1118,7 +1118,7 @@ You fuzzed out for me, like through your whole comment, which sucked.
 I was waiting for somebody to bring that up.
 
 [01:01:03] Caller 16 (Rich):  
-You fuzzed out, but I'm a time traveler, so I'll check back with you. But
+You fuzzed out on me, but I'm a time traveler, so I'll check back with you. But
 
 [01:01:12] Art Bell:  
 All right, thank you.
@@ -1716,7 +1716,7 @@ And I knew that I sang in a band.
 Holy mackerel!
 
 [01:31:54] Caller 24 (Sheila):  
-One of the yeah, and he was the band leader, or he played in the band. I wasn't quite sure. He seemed to be kind of like my boss, but not exactly. And I knew that we were intimately involved as more than just friends, and he was married, and not to me, and as we walked toward the hotel, it was you know the doorman that opened the door, and it was a nice, fancy hotel, like in the movies. And he said hello, good evening, and we walked in, and
+One of the yeah, and he was the band leader, or he played in the band. I wasn't quite sure. He seemed to be kind of like my boss, but not exactly. And I knew that we were intimately involved as more than just friends, and he was married, and not to me, and as we walked toward the hotel, it was you know the doorman that opened the door, and it was a nice, fancy hotel, like in the movies. And he said, "Hello, good evening," and we walked in, and
 
 [01:32:35] Art Bell:  
 Kind of like he'd seen you many many times before,
