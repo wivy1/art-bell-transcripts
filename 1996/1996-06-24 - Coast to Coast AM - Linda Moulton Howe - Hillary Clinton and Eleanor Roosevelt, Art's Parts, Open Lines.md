@@ -1253,7 +1253,7 @@ All right.
 Yes.
 
 [01:19:43] Caller 23 (John):  
-Hey, this is John in KQSB, Galita.
+Hey, this is John in KQSB, Goleta.
 
 [01:19:48] Art Bell:  
 Yes.
