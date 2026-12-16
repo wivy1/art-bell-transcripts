@@ -3532,37 +3532,37 @@ Thank you, Art.
 [02:42:32] Art Bell:  
 That's Tony Howell at our network in Oregon. So, my transmitter didn't blow up, even though it acted like it blew up because it lost everything. My transmitter lost everything, and the network using the same satellite to transfer it to New Jersey, did not lose it, but it wasn't because of anything that happened here. It was because the satellite itself, they say, lost Earth, the link to Earth, didn't know where Earth was anymore, or at least a portion of it, and took about a quarter of the totality of the channels, 250, off the air. Now, is that weird or what? All right, what I'm going to do is my I'm going to do my little commercial set here, and then I want the folks at the network to back it up at least two minutes, at least two minutes or more before failure, and I want to replay that, and I want to hear it myself. I want to hear it myself. So I'm going to be listening to it down here. So if the network would please prepare to do that on my Area 51 line, you're on the air. Hello.
 
-[02:43:43] Caller 14:  
+[02:43:43] Caller 14 (recording):  
 Hello, Art.
 
-[02:43:43] Art Bell:  
+[02:43:43] Art Bell (recording):  
 Yes.
 
-[02:43:44] Caller 14:  
+[02:43:44] Caller 14 (recording):  
 Hi. I don't have a whole lot of time.
 
-[02:43:50] Art Bell:  
+[02:43:50] Art Bell (recording):  
 Well, look. Let's begin by finding out whether you're using this line properly or not.
 
-[02:43:55] Caller 14:  
+[02:43:55] Caller 14 (recording):  
 Area 51.
 
-[02:43:56] Art Bell:  
+[02:43:56] Art Bell (recording):  
 Yeah, that's right. Were you an employee, or are you now?
 
-[02:43:59] Caller 14:  
+[02:43:59] Caller 14 (recording):  
 I, a former employee. Former employee. I was let go on a medical discharge about a week ago, and I've kind of been running across the country. Oh man, I don't know where to start. They're gonna they'll triangulate on this position really really soon.
 
-[02:44:22] Art Bell:  
+[02:44:22] Art Bell (recording):  
 You can't spend a lot of time on the phone, so give us something quick.
 
-[02:44:25] Caller 14:  
+[02:44:25] Caller 14 (recording):  
 Okay. Okay. Well, what we're thinking of as aliens are they're extra dimensional beings that an earlier precursor of the space program made contact with. They are not what they claim to be. They have infiltrated a lot of aspects of the military establishment, particularly the Area 51, the disasters that are coming. They, the military. I'm sorry, the government knows about them, and there's a lot of safe areas in this world that they could begin moving the population to now, Art.
 
-[02:45:22] Art Bell:  
+[02:45:22] Art Bell (recording):  
 But they're not doing. They're not doing anything.
 
-[02:45:23] Caller 14:  
+[02:45:23] Caller 14 (recording):  
 They are not. They want the major population centers wiped out, so that the few that are left will be more easily controllable.
 
 [02:45:40] Art Bell:  
