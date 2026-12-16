@@ -1492,7 +1492,7 @@ Yes, I'm going to continue. You know, I have to tell you, Art. Even though Gravi
 That depresses me.
 
 [01:54:20] Tess Gerritsen:  
-It doesn't that depress you because I am such a fan of the space program, and there are a lot of people in America who don't care.
+Doesn't that depress you? Because I am such a fan of the space program, and there are a lot of people in America who don't care.
 
 [01:54:27] Art Bell:  
 That that depresses me too.
