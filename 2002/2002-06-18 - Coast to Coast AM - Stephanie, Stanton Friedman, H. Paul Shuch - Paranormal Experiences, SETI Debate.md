@@ -1778,13 +1778,10 @@ Yep.
 I agree that it may be a waste, but on the other hand, it's my time and my money. I'm wasting. I'm free to waste it any way I please.
 
 [01:58:32] Art Bell:  
-Would
-
-[01:58:32] H. Paul Shuch:  
-It be? I wouldn't
+Would it be?
 
 [01:58:33] Stanton Friedman:  
-Object to that.
+I wouldn't object to that.
 
 [01:58:34] Art Bell:  
 Would it be a waste of U.S. government money? Well,
@@ -1832,13 +1829,13 @@ Been many dissertations written on radio astronomy, but very few on SETI, becaus
 You mean like truth for the government?
 
 [02:00:52] H. Paul Shuch:  
-Well, I can't. I can't dis- I cannot disparage my government too vigorously here because, after all, I am part of the government's conspiracy. After all, I pay taxes. I
+Well, I can't. I can't dis- I cannot disparage my government too vigorously here because, after all, I am part of the government's conspiracy. After all, I pay taxes.
 
 [02:01:00] Stanton Friedman:  
-Live in Canada, so you also
+I live in Canada.
 
 [02:01:02] H. Paul Shuch:  
-Pay taxes to a different government.
+So you also pay taxes to a different government.
 
 [02:01:04] Stanton Friedman:  
 Yeah, we're a peaceful country. I think this subject comes up in that documentary. It's going to be on tonight about, you know, government versus people. Stanton T. Friedman is real. It's a snapshot of a life which is hard to capsize. All right. Well,
