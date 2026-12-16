@@ -1313,7 +1313,7 @@ By today's standards for book prices, that's nothing.
 [02:00:59] Richard Kieninger:  
 Well, as I said, we're not doing this in order to get rich,
 
-[02:01:03] Art Bell:  
+[02:01:03] Richard Kieninger:  
 But to get the information out-
 
 [02:01:04] Richard Kieninger:  
