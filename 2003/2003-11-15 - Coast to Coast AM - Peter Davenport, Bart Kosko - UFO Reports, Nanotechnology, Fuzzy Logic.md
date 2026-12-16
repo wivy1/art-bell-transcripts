@@ -1487,4 +1487,10 @@ Well, isn't that giving our thinking machine eyes? And then, gee, the cochlear i
 Right, and it gives new meanings to the sense of the eye in the sky when there's surveillance.
 
 [02:50:14] Art Bell:  
-It certainly does. Well, Professor, I want to thank you for being here. It has, as last time, been an absolute pleasure having you on the air. Thank you. Thank you, and good night. All right, Professor Bart Kosko. And speaking of surveillance, tomorrow night we're going to be talking about surveillance. The surveillance, perhaps, of you, me, all of us. Oh yes, the times they are a-changin'. From the high desert, good night, all.
+It certainly does. Well, Professor, I want to thank you for being here. It has, as last time, been an absolute pleasure having you on the air.
+
+[02:50:22] Bart Kosko:  
+Thank you.
+
+[02:50:22] Art Bell:  
+Thank you, and good night. All right, Professor Bart Kosko. And speaking of surveillance, tomorrow night we're going to be talking about surveillance. The surveillance, perhaps, of you, me, all of us. Oh yes, the times they are a-changin'. From the high desert, good night, all.
