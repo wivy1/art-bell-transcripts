@@ -2798,7 +2798,13 @@ And trying to shake myself out of sleep and everything, I just kind of glanced d
 Red eyes.
 
 [03:01:24] Caller 25 (James):  
-They were about a foot and a half above the end of my bed. The end of your bed. The end of my bed, and as I first thought I was dreaming or just or hallucinating whatever, and I glanced over at my alarm clock, and of course it said like three o'clock in the morning. So then I thought, okay, I'm awake. Okay, this is really happening, and I tried to scream, and of course nothing came out.
+They were about a foot and a half above the end of my bed.
+
+[03:01:28] Art Bell:  
+The end of your bed?
+
+[03:01:29] Caller 25 (James):  
+The end of my bed, and as I first thought I was dreaming or just or hallucinating whatever, and I glanced over at my alarm clock, and of course it said like three o'clock in the morning. So then I thought, okay, I'm awake. Okay, this is really happening, and I tried to scream, and of course nothing came out.
 
 [03:01:51] Art Bell:  
 Oh, listen, that'd be the equivalent of about ten cups of coffee.
