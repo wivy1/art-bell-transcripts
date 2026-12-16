@@ -985,10 +985,10 @@ Well, inspiration also involves writers using sources too. For instance, Luke in
 Actually, I'm not sure I'm satisfied. I got the answer to the question: Who originally wrote the Bible?
 
 [02:05:50] Michael Heiser:  
-Well, I thought Grant did a good job answering that. It wasn't so. It
+Well, I thought Grant did a good job answering that.
 
 [02:05:54] Art Bell:  
-Was no single person.
+So it was no single person?
 
 [02:05:55] Michael Heiser:  
 No, it's no single person. I can tell you the modern Scholarly view, which is a guess, is that around 450 B.C., roughly in the lifetime of Ezra the scribe, and a book of the Bible is named after him. He was a real historical person. Most rabbis would say that it was during Ezra's time that all the manuscript data was gathered. And when I say manuscript data, I mean the pages of the individual books. If I can use a modern term like page instead of scroll, and Ezra supervised the final editing and collation and getting it into a good readable form for posterity. So that you know, if you want to put somebody at the head of a process like that, that's what most
