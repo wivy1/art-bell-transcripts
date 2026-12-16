@@ -2060,7 +2060,13 @@ Hi, this is John calling from Laguna Beach.
 Yes, John.
 
 [02:03:06] Caller 14 (John):  
-I really enjoy the conversation that Mark McLaughlin and you are having on the subject. But I've got a couple of points. One is I would hesitate to suggest that you purchase a gasoline hybrid or gasoline electric hybrid, since there's probably in the background. I think GM is showing that regarding the hydrogen car. You know that there are hydrogen conversion kits that are available commercially. As a matter of fact, there is a high school in Arizona, has as a class project conversion of a gas car to hydrogen car. I don't know where they get their hydrogen, but well, that's the problem. That's the economics and the and regoing kind of going back to hydrocarbon sources for the hydrogen. But it's I understand from a prior guest on the Coast to Coast program over the weekend that was with one of the other people that handled the weekend program.
+I really enjoy the conversation that Mark McLaughlin and you are having on the subject. But I've got a couple of points. One is I would hesitate to suggest that you purchase a gasoline hybrid or gasoline electric hybrid, since there's probably in the background. I think GM is showing that regarding the hydrogen car. You know that there are hydrogen conversion kits that are available commercially. As a matter of fact, there is a high school in Arizona, has as a class project conversion of a gas car to hydrogen car. I don't know where they get their hydrogen, but well, that's the problem.
+
+[02:03:56] Art Bell:  
+That's the economics, and we're going, kind of going back to hydrocarbon sources for the hydrogen.
+
+[02:04:04] Caller 14 (John):  
+But it's I understand from a prior guest on the Coast to Coast program over the weekend that was with one of the other people that handled the weekend program.
 
 [02:04:18] Art Bell:  
 Right.
