@@ -433,10 +433,10 @@ I said, " What?"
 Yeah.
 
 [00:45:41] T. Lee Baumann:  
-So so that was my first introduction into this you know paranormal realm of what perhaps might be going on. So many things we don't understand on
+So so that was my first introduction into this you know paranormal realm of what perhaps might be going on. So many things we don't understand on the other side.
 
 [00:45:52] Art Bell:  
-The well. How could that? I'm curious about just that patient. How could that be? How how could you find no signs of life? You said you were extra careful.
+Well. How could that? I'm curious about just that patient. How could that be? How how could you find no signs of life? You said you were extra careful.
 
 [00:46:00] T. Lee Baumann:  
 Yes.
