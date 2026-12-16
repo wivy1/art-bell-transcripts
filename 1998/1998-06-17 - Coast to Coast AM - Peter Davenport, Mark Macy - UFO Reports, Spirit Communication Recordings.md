@@ -1786,25 +1786,25 @@ With the impact still spreading, talks are to continue this morning at two strik
 [02:43:00] Eric Kirschner:  
 KOMO News Time 1:02. Good morning. I'm Eric Kirschner with this hour's top local stories. The Asian economic crisis is hitting home. Weyerhaeuser says its second quarter profits will be well below what was predicted because of slumping demand for its wood products in Asia. The problem is particularly bad for the Federal Way based company in Japan because of a sharp drop in the housing market and the continued weakening of the yen. Air and ground crews are trying to rescue a Canadian man off of Mount Rainier. That happened yesterday morning after he broke his ankle while hiking. George Lynn has more.
 
-[02:43:30] Unknown Speaker 15:  
+[02:43:30] George Lynn:  
 The hiker from Alberta, Canada, was with two friends when he broke his ankle at the 10,000 foot level. Rescue crews in the air and on land are now trying to get to the man who's said to be in stable condition. Donna Ryers with Mount Rainier National Park.
 
-[02:43:43] Unknown Speaker 16:  
+[02:43:43] Unknown Speaker 15:  
 They are going to lower themselves to his location. It's going to be more of a technical rescue than they initially thought, so it's going to take longer to accomplish.
 
-[02:43:54] Unknown Speaker 15:  
+[02:43:54] George Lynn:  
 This is the third rescue attempt in less than a week on Mount Rainier. Last week, one man was killed after an avalanche came tumbling down on a group of 12 hikers. George Lynn, Seattle.
 
 [02:44:04] Eric Kirschner:  
 It's official. The Seattle SuperSonics basketball team has a new coach. He's former Sonics player and Phoenix Suns coach Paul Westphal.
 
-[02:44:11] Unknown Speaker 17:  
+[02:44:11] Wally Walker:  
 Leadership, his people skills, his knowledge of the game, and the fact that he's one of the most competitive people alive, and you combine that with the fact that he's been a successful competitor at every level, led us to this decision.
 
 [02:44:22] Eric Kirschner:  
 That Sonics president Wally Walker. Westphal says he welcomes the challenge.
 
-[02:44:26] Unknown Speaker 18:  
+[02:44:26] Paul Westphal:  
 Well, it feels great. I couldn't be happier. It's I think it's the best job that's come available in the time I've been out, and I've said for a long time that I was waiting for a great job, and this is a great job. I couldn't be happier.
 
 [02:44:40] Eric Kirschner:  
@@ -2038,7 +2038,7 @@ And said there ought to be some kind of crucifixion or something. Mark, hold on.
 [03:09:09] Eric Kirschner:  
 News Talk 1000, KOMO, Seattle's news, traffic, and weather station. KOMO News Time 1:29. Good morning. I'm Eric Kirschner. A 29 year old Sultan man accused of abducting and repeatedly raping a woman over a week's time has been slapped with drug charges. Russell Sturman is accused of possessing methamphetamine and growing marijuana in his home after he surrendered to police following a 21 hour standoff last week. The Seattle Supersonics have named Paul Westphal as their new head coach. Westphal, who signed a four year deal, replaces George Karl, who was fired after the Sonics were ousted by the Los Angeles Lakers in the Western Conference semifinals.
 
-[03:09:42] Unknown Speaker 18:  
+[03:09:42] Paul Westphal:  
 I hope that that my time as the coach is not going to be spent talking about how George did, because it's like I wasn't here.
 
 [03:09:53] Eric Kirschner:  
@@ -2227,7 +2227,7 @@ All right. You said you had one more to play.
 [03:29:04] Mark Macy:  
 Yeah. This is as I mentioned earlier. It's very difficult for our spirit colleagues to contact us, especially if they've been away from the Earth for a while. They have to revert to old patterns of thinking and acting that were that they were used to on Earth that they've long forgotten. And with this is a contact from Scott Joplin. He was a ragtime composer. He composed the music for a movie that came out a few years ago called The Sting. And he's been in contact with us a little bit off and on for the past ten years. And this was his very first contact with Earth after he had died. It came in 1987. He called Maggy Harsch-Fischbach in Luxembourg, and you can tell the difficulty he had trying to just say the word hello at the beginning of the conversation. It took about four efforts before he could finally say hello. Okay, so you'll hear that now.
 
-[03:30:08] Unknown Speaker 19:  
+[03:30:08] Unknown Speaker 16:  
 Hello? Hello? Hello? Hello? Hello? Hello? I'm Mr. Chaplin. Tell me if you want to speak. Chaplin. Chaplin Scott. Hello? Chaplin. Yes, I can hear you. Okay. I'm Mr. Chaplin. I'm here with me. Hello, Mr. Chaplin. I'm here with me. Hello. Mr. Chaplin. Yes? We see...
 
 [03:30:32] Mark Macy:  
@@ -2320,7 +2320,7 @@ Contrary to any rumors and any speculation that I've heard in America, I've not 
 [03:40:53] Joe Vaughn:  
 She also hinted that she hopes life will be back to normal now that she's back home. Democrats pledged to make yesterday's action in the Senate killing tobacco legislation an issue in the fall campaign. Republican leaders said the measure they scuttled was overloaded with unrelated amendments. But White House policy adviser Bruce Reed said there was really nothing wrong with the bill.
 
-[03:41:13] Unknown Speaker 20:  
+[03:41:13] Bruce Reed:  
 This is a good, strong, comprehensive piece of legislation that had a clear bipartisan majority in support, but the Republican leadership got together behind closed doors. The tobacco companies bought the gun, and the Republican leaders pulled the trigger.
 
 [03:41:28] Joe Vaughn:  
@@ -2335,10 +2335,10 @@ Some adult members in the house took the clip out of the gun, unloaded the clip,
 [03:42:41] Eric Kirschner:  
 The girl has been upgraded to serious condition at Mary Bridge Children's Hospital in Tacoma. Supporters of homosexuality here in our state are telling the Senate's most powerful member to get with the 90s. Senate Majority Leader Trent Lott says he believes homosexuality is a sin and that gays should get help in dealing with it, just like alcoholism or sex addiction. Lori Jenkins is a volunteer with Equality Washington.
 
-[03:43:02] Unknown Speaker 21:  
+[03:43:02] Lori Jenkins:  
 It is not an illness. It's just a sexual orientation, and it's as normal as heterosexuality. So, in the best of all possible worlds, it'd be great if Senator Lott would just come into the 1990s.
 
-[03:43:14] Unknown Speaker 15:  
+[03:43:14] George Lynn:  
 Jenkins says she believes Lott's comments won't have much of an effect in the long run, but will cause damage in the short term. The controversy has scientific experts as well as leaders from gay and conservative organizations buzzing again about whether homosexuality is a chosen way of life or whether it's biological. George Lynn, Seattle.
 
 [03:43:32] Eric Kirschner:  
