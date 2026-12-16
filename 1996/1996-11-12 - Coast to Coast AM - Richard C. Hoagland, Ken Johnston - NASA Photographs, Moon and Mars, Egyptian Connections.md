@@ -793,10 +793,22 @@ All right, thank you. Take care. We'll be right back with Richard C. Hoagland. I
 That we were going to do at Cape Canaveral a couple, three weeks ago, and I got this remarkable letter from the deputy commander of the lodge. Not only acknowledging this research, but really in a very nice way, asking us to come back and tell them what else we find out. And the reason is that 99.99% of the masons in this country and around the world don't know what we now know, because the whole Masonic tradition has become a filtering process to find a favored few that those behind the scenes can then endow with this so-called secret knowledge be trusted to carry on some thing. It's a social culture which is 99 percent totally banal, not even benign. It it it it has nothing to do with anything other than a social situation. The fact is that this system was corrupted. It was it was contravened. It was sabotaged by something else. We don't yet know what that something else is. We're going to know. But
 
 [01:36:25] Art Bell:  
-Richard, if if what you imagine is true. Yes. All right. Then there was priceless information which we were supposed to go to the moon and retrieve and bring home.
+Richard, if if what you imagine is true.
+
+[01:36:28] Richard C. Hoagland:  
+Yes.
+
+[01:36:28] Art Bell:  
+All right.
+
+[01:36:29] Richard C. Hoagland:  
+Then there was priceless information which we were supposed to go to the moon and retrieve and bring home.
+
+[01:36:34] Art Bell:  
+That's right.
 
 [01:36:35] Richard C. Hoagland:  
-That's right. That's right. And it got sidetracked.
+And it got sidetracked.
 
 [01:36:37] Art Bell:  
 That's right. If what you imagine is true, then these are closely held secrets. And so if what you're saying is true, You've got to imagine that people would go some distance to see to it that people like you don't tamper with these basic forces.
