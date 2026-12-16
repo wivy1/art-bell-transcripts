@@ -272,7 +272,7 @@ Well, this is the old thing. You know, empirical evidence is that's the metaphys
 In such a trial, if you were asked what other professional witnesses, other than yourself, would you think it would be valuable to call? What kind of names would you bring forward?
 
 [00:52:55] John Mack:  
-Well, I don't want to name names because it's going to bring you know drags people into this right now. My name might feel ready to be you know.
+Well, I don't want to name names because it's going to bring you know drags people into this right now who might not feel ready to be, you know...
 
 [00:53:03] Art Bell:  
 Yes, I understand.
