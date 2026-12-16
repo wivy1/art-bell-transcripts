@@ -2108,7 +2108,7 @@ Doctor.
 Yeah, I'm aware of that study. It has also been discussed widely among our colleagues about whether it's ethical to put somebody in a group where they say no, I don't want to be prayed for, and you pray for them anyway. I think it would be difficult now to get that past a review board to allow that to take place. In the past, it has taken place because the review boards always consider is there harm that could be done, and since most review boards don't believe the prayer will have any effect, then they say, well, what difference does it make? The prayer is not going to do anything, so it can't produce any harm. Well, now we're getting to the point where the clinical trials are beginning to show that maybe it can do harm or heal, in which case it becomes unethical to do something to someone who doesn't want it.
 
 [02:35:12] Art Bell:  
-Oh my, doctor, we're coming to the end of the program. Unfortunately, you have written a book called "The Conscious Universe: The Scientific Truth of Psychic Phenomena." That's a pretty strong title.
+Oh my, doctor, we're coming to the end of the program, unfortunately. You have written a book called "The Conscious Universe: The Scientific Truth of Psychic Phenomena." That's a pretty strong title.
 
 [02:35:24] Dean Radin:  
 Well, I didn't choose the title. That was-
