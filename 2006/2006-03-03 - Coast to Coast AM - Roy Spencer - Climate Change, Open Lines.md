@@ -1121,10 +1121,10 @@ I don't know. I I think my belief is that we're just we're we're a insignificant
 I agree with that. Listen to me when I say that I feel in every bone in my body. There's a profound change coming. That's no. I claim no psychic intuition. I don't claim any of that. I just. I'm very rarely wrong about these kinds of things when I feel them this strongly and for this long. Almost inevitably, I'm correct. Now, maybe it'll turn out, and I hope that I'm wrong. I really hope I'm wrong because I don't want the world shaken in a way that it, you know, perhaps can't recover from. I don't want that. I just feel it coming, and I guess the need to share it with you all. West of the Rockies, you're on the air. Good morning.
 
 [01:34:25] Caller 6 (Lewis):  
-Hello, Art. Hi. Art, this is Lewis in Colorado, and I wanted to ask you about the picture on your webcam. Is is that an old picture of Abby Dos, or did you get a new cat?
+Hello, Art. Hi. Art, this is Lewis in Colorado, and I wanted to ask you about the picture on your webcam. Is is that an old picture of Abydos, or did you get a new cat?
 
 [01:34:38] Art Bell:  
-That's an old picture of Abby Dos.
+That's an old picture of Abydos.
 
 [01:34:40] Caller 6 (Lewis):  
 That sure is cute.
