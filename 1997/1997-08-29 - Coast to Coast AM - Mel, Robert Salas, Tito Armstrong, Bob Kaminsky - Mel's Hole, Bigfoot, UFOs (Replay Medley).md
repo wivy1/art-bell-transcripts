@@ -2045,7 +2045,7 @@ I don't have my three. They burned in my house, burned in 1979. My friends still
 All right.
 
 [01:47:40] Caller 15 (Bugs):  
-They seven. They still seven photographs out there somewhere.
+They seven. There are still seven photographs out there somewhere.
 
 [01:47:44] Art Bell:  
 Huh. Here's so you feel you could return to the area, the site where these creatures are buried.
