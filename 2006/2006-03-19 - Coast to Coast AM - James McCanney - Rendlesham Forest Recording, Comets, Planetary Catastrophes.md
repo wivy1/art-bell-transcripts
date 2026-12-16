@@ -1578,10 +1578,10 @@ Well, the the woman I forget her name that was publishing this all up to a few y
 One would think,
 
 [01:50:31] James McCanney:  
-And somebody's got that data. I bet it exists somewhere.
+And somebody's got that data. I bet it exists somewhere. But it didn't show up.
 
 [01:50:37] Art Bell:  
-But it didn't show up. I mean, that's just impossible. If this is really a danger, and they're doing specials on Discovery Channel and such about it, and you're telling me they were giving us a data indicating it was bulging, and then the data stopped-that's very troubling, James.
+I mean, that's just impossible. If this is really a danger, and they're doing specials on Discovery Channel and such about it, and you're telling me they were giving us a data indicating it was bulging, and then the data stopped-that's very troubling, James.
 
 [01:50:51] James McCanney:  
 It is, and there again, it's just like the Hansen incident or the the issue with the dirty snowball comet model. Science is not science, and it is so controlled and distorted today that you could hardly recognize it as science. Somewhere above, however, I talk about the different tiers of science. Much of what we see today is I call Tier Two science. There are groups of scientists you don't know their names or you never hear from them. They don't publish, but they have real data and real information, and it does go somewhere.
