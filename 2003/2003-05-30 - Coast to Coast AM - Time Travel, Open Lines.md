@@ -61,10 +61,10 @@ Wait a minute now, let me finish.
 Well, I'm going to let you finish, but that's more like remote viewing, isn't it, Steve?
 
 [00:25:54] Caller 1 (Steve):  
-Oh no,
+Oh, no.
 
 [00:25:55] Art Bell:  
-Yes, okay.
+Yes, it is. Okay.
 
 [00:25:56] Caller 1 (Steve):  
 And as this progressed through my lifetime, I am now pushing sixty years old.
@@ -136,10 +136,10 @@ Yes.
 And we was going through time.
 
 [00:27:45] Art Bell:  
-Yes, and we
+Yes.
 
 [00:27:45] Caller 1 (Steve):  
-Would stop occasionally through our trip, and this entity. In what direction? Yes,
+And we would stop occasionally through our trip. And this entity would stop. In what direction? Yes,
 
 [00:27:52] Art Bell:  
 There was a Christmas story about this. Now, what, what did you go forward or reverse in time?
