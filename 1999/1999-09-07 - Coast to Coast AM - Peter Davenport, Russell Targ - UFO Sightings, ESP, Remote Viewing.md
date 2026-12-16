@@ -609,7 +609,7 @@ What it appears is that healing is a kind of surrender by the healer with a lovi
 Yes, yes.
 
 [01:25:13] Russell Targ:  
-That you are allowing the person to achieve a kind of resonance with the healer and heal themselves and pull themselves together, and that kind of loving energy appears to manifest from the surrender of the healer. In experiments with Olga Worrall, that Elizabeth Rauscher and Beverley Rubik did was a great experiment where Olga Worrall, the famous powerful healer, they wanted her to kill the bacteria in a test tube, and she said, "I have no way of doing that. I can only heal things. The healers are not able to kill stuff." So the experimenters infected the bacteria, gave the bacteria penicillin, so they were dying, and then Olga Worrall could extend the lives of the sick bacteria.
+That you are allowing the person to achieve a kind of resonance with the healer and heal themselves and pull themselves together, and that kind of loving energy appears to manifest from the surrender of the healer. In experiments with Olga Worrall, that Elizabeth Rauscher and Beverly Rubik did was a great experiment where Olga Worrall, the famous powerful healer, they wanted her to kill the bacteria in a test tube, and she said, "I have no way of doing that. I can only heal things. The healers are not able to kill stuff." So the experimenters infected the bacteria, gave the bacteria penicillin, so they were dying, and then Olga Worrall could extend the lives of the sick bacteria.
 
 [01:26:05] Art Bell:  
 Wow, wow! I say again. So-
