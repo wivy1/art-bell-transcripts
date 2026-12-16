@@ -1619,7 +1619,7 @@ Yep. Look on Vesuvius. Let me just point out: 24th of August this year, there wa
 All right.
 
 [01:36:35] Stan Deyo:  
-Volcano on the brew. Vesuvius still threatening after all these years. Okay. Most scientists agree there no risk of an eruption soon, but disagree over how much warning Vesuvius on the densely populated Bay of Naples will give before exploding again. We don't want to see similar destruction as what occurred in AD 79. We- let's see. About 50 people were killed in 1944 when we had the last major lava flow.
+Volcano on the brew. Vesuvius still threatening after all these years. Okay. Most scientists agree there is no risk of an eruption soon, but disagree over how much warning Vesuvius on the densely populated Bay of Naples will give before exploding again. We don't want to see similar destruction as what occurred in AD 79. We- let's see. About 50 people were killed in 1944 when we had the last major lava flow.
 
 [01:37:04] Art Bell:  
 Right.
