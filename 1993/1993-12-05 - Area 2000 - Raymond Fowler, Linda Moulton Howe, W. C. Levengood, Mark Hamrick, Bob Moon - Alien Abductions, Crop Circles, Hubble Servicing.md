@@ -454,10 +454,10 @@ You ready?
 Oh, I'm ready.
 
 [00:54:38] Thomas Akers (recording):  
-Okay. They say you got to go for release.
+Okay. They say you got a go for release.
 
 [00:54:40] Unknown Speaker 3:  
-Expect twenty pulses on the arm. Hey, Maria. Is going to be twenty pulses on the heart rate for a shut burn.
+Expect twenty pulses on the arm. Okay, no hands! Is going to be twenty pulses on the heart rate for a shut burn.
 
 [00:54:48] Unknown Speaker 3:  
 Okay.
