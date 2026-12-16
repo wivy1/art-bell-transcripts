@@ -1097,7 +1097,19 @@ Uh huh.
 All right, here they come. First time caller line, you're on the air with Albert Taylor. Hello.
 
 [02:01:50] Caller 1 (Keith):  
-Good morning, Las Vegas. The first time that I heard Albert, I was kind of doing things around the house and half heard it and half didn't. And when I went to bed, I decided that, well, at least I'd try to remember my dreams this night. And I got up in the middle of the night to go to the bathroom and went back to bed. And as I laid back down and went back to sleep, what I thought I was going back to sleep, I reinforced the idea to remember my dreams. And I heard a female voice, not audibly, but in my mind, just as clear as a bell, say, "It's natural to levitate up."
+Good morning, gentlemen.
+
+[02:01:51] Albert Taylor:  
+Good morning.
+
+[02:01:52] Caller 1 (Keith):  
+Keith in Las Vegas.
+
+[02:01:53] Art Bell:  
+Hi, Keith.
+
+[02:01:54] Caller 1 (Keith):  
+The first time that I heard Albert, I was kind of doing things around the house and half heard it and half didn't. And when I went to bed, I decided that, well, at least I'd try to remember my dreams this night. And I got up in the middle of the night to go to the bathroom and went back to bed. And as I laid back down and went back to sleep, what I thought I was going back to sleep, I reinforced the idea to remember my dreams. And I heard a female voice, not audibly, but in my mind, just as clear as a bell, say, "It's natural to levitate up."
 
 [02:02:30] Albert Taylor:  
 Mm-hmm.
