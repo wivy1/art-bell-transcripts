@@ -1682,10 +1682,10 @@ I'll settle for what the journalists are saying. I spent the two weeks in the Mi
 This is USA Radio
 
 [01:56:30] Jason Walker:  
-President Bush telling Congress he's willing to veto election year budget bills to prevent the return of runaway spending. USA's John Decker explains.
+President Bush telling Congress he's willing to veto election year budget bills to prevent the return of runaway spending. USA's Jon Decker explains.
 
-[01:56:38] John Decker:  
-President Bush's remarks reflect the hopes of the White House and some congressional Republicans of using this year's budget fight to portray Democrats as big spenders. Congress must consider thirteen spending bills every year, and veto fights would come during the campaigns for November elections. This was President Bush's first public veto threat of the budget cycle, and aides say the president is willing to take the risk that would come with a veto. John Decker, USA Radio News, Washington.
+[01:56:38] Jon Decker:  
+President Bush's remarks reflect the hopes of the White House and some congressional Republicans of using this year's budget fight to portray Democrats as big spenders. Congress must consider thirteen spending bills every year, and veto fights would come during the campaigns for November elections. This was President Bush's first public veto threat of the budget cycle, and aides say the president is willing to take the risk that would come with a veto. Jon Decker, USA Radio News, Washington.
 
 [01:57:05] Jason Walker:  
 Attorney General John Ashcroft blasting the Supreme Court decision to strike down a child porn law. Court ruled the law went too far in trying to ban computer simulations of minors having sex. Cardinal Bernard Law meeting with Pope John Paul. He's come away from the talks determined to clean up the clergy sexual abuse scandal in his archdiocese in Boston. This is USA Radio News.
