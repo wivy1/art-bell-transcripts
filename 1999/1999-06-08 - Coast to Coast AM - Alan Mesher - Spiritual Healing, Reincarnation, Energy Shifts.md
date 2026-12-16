@@ -72,40 +72,40 @@ This I didn't know, but I was, you know, thinking with the mass consciousness. I
 [00:31:51] Art Bell:  
 Yes, it does. It does work, sir. Thank you. But again, again, when you're wishing somebody to be well, it's unmistakably good and a fairly straightforward process. Or even when you're trying to bring rain, although I'm not sure about that one. But when you're trying to, when you're really trying to tamper with the basic forces of consciousness and nature and time and timelines and what's going to occur, you know the biggie in this dimension. I don't know. So I'm not rejecting the idea. It's just I have not fully bought into the idea yet. But be advised, I am thinking about it. Here's something that WABC in New York made up that I thought was really, really cute. Check this out.
 
-[00:32:41] Unknown Speaker 1:  
+[00:32:41] Unknown Speaker 1 (WABC promo recording):  
 Can't sleep?
 
-[00:32:42] Unknown Speaker 2:  
+[00:32:42] Unknown Speaker 2 (WABC promo recording):  
 Up antenna. Switch on. Press talk button.
 
-[00:32:47] Unknown Speaker 1:  
+[00:32:47] Unknown Speaker 1 (WABC promo recording):  
 It's a journey into the unknown. With Art Bell.
 
-[00:32:52] Unknown Speaker 3:  
+[00:32:52] Unknown Speaker 3 (WABC promo recording):  
 You're crazy.
 
-[00:32:53] Unknown Speaker 4:  
+[00:32:53] Unknown Speaker 4 (WABC promo recording):  
 Are you crazy?
 
-[00:32:53] Unknown Speaker 5:  
+[00:32:53] Unknown Speaker 5 (WABC promo recording):  
 Are you crazy?
 
-[00:32:56] Unknown Speaker 1:  
+[00:32:56] Unknown Speaker 1 (WABC promo recording):  
 Maybe he is crazy. What if he's right? Right.
 
-[00:32:58] Unknown Speaker 6:  
+[00:32:58] Unknown Speaker 6 (WABC promo recording):  
 I thought you were crazy!
 
-[00:33:01] Unknown Speaker 7:  
+[00:33:01] Unknown Speaker 7 (WABC promo recording):  
 This is a crazy man.
 
-[00:33:03] Unknown Speaker 1:  
+[00:33:03] Unknown Speaker 1 (WABC promo recording):  
 Art Bell overnight.
 
-[00:33:04] Unknown Speaker 2:  
+[00:33:04] Unknown Speaker 2 (WABC promo recording):  
 Ask for it by name.
 
-[00:33:06] Unknown Speaker 1:  
+[00:33:06] Unknown Speaker 1 (WABC promo recording):  
 On 77 WABC.
 
 [00:33:09] Art Bell:  
