@@ -510,7 +510,7 @@ Uh-huh. But I mean, as you pointed out, it's been all those years, and you rose 
 Well, who knows? Maybe he retired right after that or something.
 
 [00:36:19] Art Bell:  
-Oh, he retired.
+Oh, he retired?
 
 [00:36:20] Gordon Cooper:  
 No, I say maybe he did.
