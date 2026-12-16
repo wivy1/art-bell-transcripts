@@ -1457,10 +1457,10 @@ It is a little on the edge, and selling one's services, whether it be in Wicca o
 Maybe a little over the edge.
 
 [02:05:28] M. R. Franks:  
-And I'm talking also about televangelists who will tell you to send them money, and they will say prayers or conduct services to help you with whatever you want. That's a little over the top for
+And I'm talking also about televangelists who will tell you to send them money, and they will say prayers or conduct services to help you with whatever you want.
 
 [02:05:43] Art Bell:  
-You, is it, Professor?
+That's a little over the top for you, is it, Professor?
 
 [02:05:44] M. R. Franks:  
 Basically, a form of prostitution on a different level. I think a cosmic. I'd never charge someone to say a prayer for them. If I feel like saying a prayer, I'll say a prayer.
