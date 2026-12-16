@@ -1082,7 +1082,7 @@ Right. It didn't want us to go into the attic. It started to pretend. It started
 Right.
 
 [01:03:17] Deborah Moffitt:  
-And the entity wrote on the mirror, Nini, don't go near the attic.
+And the entity wrote on the mirror, "Nini, don't go near the attic."
 
 [01:03:23] Art Bell:  
 Sound advice, in my opinion.
@@ -1610,7 +1610,7 @@ Well, like I said, she was just awesome.
 I had her on the show many times, and here's what I'll tell you. I had all kinds of seers on the show, Debbie. I had you know all kinds of psychics and people like that, trying to predict the future. Nobody, nobody even came close to being as accurate as Doctor Paglini. It was bizarre how accurate she was. So if she couldn't do it, I guess nothing could be, nothing could do it. And she did say she couldn't get this thing out, but she felt it.
 
 [01:40:05] Deborah Moffitt:  
-Right. Well, like I said, she when she came here, tried to get rid of it. Then she called up later, like within a week's time or so, and she had my father-in-law write things on the mirror for her. And one of it was she wrote Doctor Paglini blank, blank. And at the bottom of the one thing she had my father write, God protects us, and Mister Entity crossed off God and put Prince protects us.
+Right. Well, like I said, she when she came here, tried to get rid of it. Then she called up later, like within a week's time or so, and she had my father-in-law write things on the mirror for her. And one of it was she wrote Doctor Paglini blank, blank. And at the bottom of the one thing she had my father write, "God protects us," and Mister Entity crossed off "God" and put "Prince protects us."
 
 [01:40:34] Art Bell:  
 All right, there must have been a way that you finally got rid of this thing. What did you do?
