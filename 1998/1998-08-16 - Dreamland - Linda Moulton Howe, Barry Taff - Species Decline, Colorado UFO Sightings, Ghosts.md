@@ -809,7 +809,13 @@ How you doing, Art? My name's Eric. I'm in Milwaukee.
 Milwaukee. Hi, Eric.
 
 [01:38:20] Caller 1 (Eric):  
-How are you? Fine. Well, you know, I guess I tend to agree with you. If that ever happened to me, I suppose I'd wet my pants too. Probably the reason why I had to turn off your show the other night on the impending or possible impending nuclear holocaust. It scared the hell out of me. I couldn't even listen anymore.
+How are you? Fine. Well, you know, I guess I tend to agree with you.
+
+[01:38:23] Barry Taff:  
+If that ever happened to me, I suppose I'd wet my pants too.
+
+[01:38:26] Caller 1 (Eric):  
+Probably the reason why I had to turn off your show the other night on the impending or possible impending nuclear holocaust. It scared the hell out of me. I couldn't even listen anymore.
 
 [01:38:35] Art Bell:  
 No, I know. It scared me too. My own shows frequently do that.
