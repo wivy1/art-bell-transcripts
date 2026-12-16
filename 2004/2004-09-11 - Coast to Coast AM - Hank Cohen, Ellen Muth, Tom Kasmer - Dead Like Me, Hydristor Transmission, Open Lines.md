@@ -101,10 +101,10 @@ No.
 It's just the pretty George in the second season.
 
 [00:07:17] Ellen Muth:  
-Yeah, she's starting to accept,
+Yeah, she's starting to accept, you know.
 
 [00:07:20] Hank Cohen:  
-You know. Art, one thing I you know I know you asked that to Ellen, but the I think our producers John Masius and Stephen Godchaux, who write and run the show, have done a great job this year because you know so many times in television shows come along and you know you really like the show the first season and it's pretty much virtually the same characters for five years and I think in in from one season to the next these guys our characters have grown so much which people do in real life and I think it's odd that a show that that you know I don't think anyone would argue that you know we don't have proof that there really are Grim Reapers out running around there so it is somewhat fantasy but the growth of our characters from one season to the next has been enormous and I think people really do grow that way and I think it reflects real life and I think George last year was struggling with sort of you know her passing I think this year she's struggling with living. And I think it's a throwback to where she was before the toilet seat hit her.
+Art, one thing I you know I know you asked that to Ellen, but the I think our producers John Masius and Stephen Godchaux, who write and run the show, have done a great job this year because you know so many times in television shows come along and you know you really like the show the first season and it's pretty much virtually the same characters for five years and I think in in from one season to the next these guys our characters have grown so much which people do in real life and I think it's odd that a show that that you know I don't think anyone would argue that you know we don't have proof that there really are Grim Reapers out running around there so it is somewhat fantasy but the growth of our characters from one season to the next has been enormous and I think people really do grow that way and I think it reflects real life and I think George last year was struggling with sort of you know her passing I think this year she's struggling with living. And I think it's a throwback to where she was before the toilet seat hit her.
 
 [00:08:20] Art Bell:  
 Well, yeah, the toilet seat.
