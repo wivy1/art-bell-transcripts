@@ -560,10 +560,10 @@ Huh. A craft, and it's coming in our direction. So, now would you announce that,
 Well, I think that that would be to begin with. You don't know that it's coming our way if you're the only one looking at it, right?
 
 [01:11:33] Art Bell:  
-I'm telling you, I'm telling you, it's coming our way. Okay,
+I'm telling you, I'm telling you, it's coming our way.
 
 [01:11:37] Seth Shostak:  
-Well, higher authority. But well,
+Okay, well, higher authority. But well,
 
 [01:11:41] Art Bell:  
 You're right. You wouldn't know really if it's coming our way. I suppose eventually, though, if the signal continued, you'd find a way to determine where it was going.
