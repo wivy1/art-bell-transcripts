@@ -190,7 +190,7 @@ Hi. Hi, Art. What do we do about the feral politicians? This is Jeff from San Be
 Any comment I would make would get me in trouble.
 
 [00:33:35] Caller 4 (Jeff):  
-Well, I don't know. So far, they haven't gone too far. After the people have been talking about stuff in Washington, but wanted to let you know, I'm calling from the land of KFI, the land of things that go Pahrump in the night. 95.1 KNYE FM, Pahrump, Nevada.
+Well, I don't know. So far, they haven't gone too far. After the people have been talking about stuff in Washington, but wanted to let you know, I'm calling from the land of KFI to the land of things that go Pahrump in the night. 95.1 KNYE FM, Pahrump, Nevada.
 
 [00:33:53] Art Bell:  
 I did not make you do that, did I?
