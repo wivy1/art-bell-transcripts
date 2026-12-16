@@ -1442,13 +1442,13 @@ And if they don't, then. I don't know what we're to think of of our own governme
 Pastime,
 
 [02:17:26] Art Bell:  
-All right, buddy. Thank you very very much for the call. Take care, Tom. We're up at a break, so stand by and we'll be back. If you have a relevant question for Tom Carey, who's written a book called Unmasking the Sixty Year Cover Up, how timely can it get? Come on ahead. I'm Art Bell. This is Coast to Coast AM. What a ride, huh? If programs get bigger than this, I don't know how. Tom Carey is my guest. His book is Unmasking the Sixty Year Cover Up. We'll be right back. Well, all right, Tom. Is there anything in the program thus far tonight? Has been a lot, probably too much, from your point of view. That we have not aired that we should.
+All right, buddy. Thank you very very much for the call. Take care, Tom. We're up at a break, so stand by and we'll be back. If you have a relevant question for Tom Carey, who's written a book called Unmasking the 60-Year Cover-Up, how timely can it get? Come on ahead. I'm Art Bell. This is Coast to Coast AM. What a ride, huh? If programs get bigger than this, I don't know how. Tom Carey is my guest. His book is Unmasking the 60-Year Cover-Up. We'll be right back. Well, all right, Tom. Is there anything in the program thus far tonight? Has been a lot, probably too much, from your point of view. That we have not aired that we should.
 
 [02:18:13] Tom Carey:  
-Oh, could I just make one one small correction? The full title of the book is " Witness to Roswell: Unmasking the Sixty Year Cover Up."
+Oh, could I just make one one small correction? The full title of the book is " Witness to Roswell: Unmasking the 60-Year Cover-Up."
 
 [02:18:23] Art Bell:  
-I'm sorry, it wasn't here. Okay, " Witness to Roswell." Well, that'll help people in looking it up. " Witness to Roswell: Unmasking the Sixty Year Cover Up." That's quite a correction. All right, thank you. But aside from that, Tom, anything else that we should be getting on the air tonight that you wanted to get on that we haven't?
+I'm sorry, it wasn't here. Okay, " Witness to Roswell." Well, that'll help people in looking it up. " Witness to Roswell: Unmasking the 60-Year Cover-Up." That's quite a correction. All right, thank you. But aside from that, Tom, anything else that we should be getting on the air tonight that you wanted to get on that we haven't?
 
 [02:18:43] Tom Carey:  
 The reason we wrote the book, Art, was to put out most of the not most but many new witnesses to the case. Everybody knows the the original witnesses, but we we've been uncovering, prying loose, whatever you want to term it, new witnesses since we teamed up in 1998. And we wanted to give them a voice. We wanted to tell their story in their own words. It's not our interpretation of what they said. So that was the purpose in writing the book to get their their stories out.
