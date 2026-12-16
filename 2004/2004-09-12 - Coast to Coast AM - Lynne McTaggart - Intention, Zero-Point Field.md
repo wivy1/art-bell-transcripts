@@ -436,7 +436,7 @@ Oh, unbelievable!
 That's when we do it. Thank you very much. Bonnie is an amazing person, really an amazing person, and she's into electronics. She's very much into electronics, a designer, and of course, then takes a month or two out of her year to go places like Peru and go for the deepest holes in the world. Wildcard line, you're on the air. Hi. Hello. Turn your radio off, please.
 
 [00:30:28] Caller 8 (Ed):  
-Yeah, this is Ed in Cataluma.
+Yeah, this is Ed in Petaluma.
 
 [00:30:30] Art Bell:  
 Yes, Ed.
