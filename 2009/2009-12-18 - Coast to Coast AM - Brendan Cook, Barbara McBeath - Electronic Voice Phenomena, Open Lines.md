@@ -634,7 +634,7 @@ Yeah, you're inviting something in. But as you, how does that differ if you see 
 There's a big difference, Barbara and I differ because I look at a, you know, a Ouija board is really. I mean, I don't recommend people use it. I mean, if they want, they can. Barbara is dead set against it. I don't think it's, you know, I don't think there's anything to it. You're playing with a piece of wood. That to me, that's what it is.
 
 [01:03:41] Barbara McBeath:  
-You're not playing with a piece of wood. Okay. It's promoted as a game, and it's and it's not a game.
+You're not playing with a piece of wood. Okay. It's promoted as a game, and it's not a game.
 
 [01:03:48] Art Bell:  
 Well, you know, it is in one sense just a piece of wood. But when you sit down and play with a Ouija board, you are in fact inviting entities in. If they exist, you're inviting them in.
