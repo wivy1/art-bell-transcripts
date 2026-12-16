@@ -358,7 +358,7 @@ But okay. But but you asked a question, and no, you're not going to put them out
 Well, there's a lot of people, you know, are going to fight it. There's a lot of people that want it. Chairman Kennard wants it. Some of the other commissioners, I understand, want it.
 
 [00:20:12] Art Bell:  
-Well, there may be there may be hope, and I really, really wish you luck with your with your petition, Liz. And I've got to go. But I it's it's a pleasure having you on, and I hope everybody goes up to my website, clicks on yours, and gets the petition and fills it out.
+Well, there may be hope, and I really, really wish you luck with your petition, Liz. And I've got to go. But I it's it's a pleasure having you on, and I hope everybody goes up to my website, clicks on yours, and gets the petition and fills it out.
 
 [00:20:29] Rodger Skinner:  
 Well, I sure appreciate you having me on, the chance to talk about it. And low power FM is coming. It's an idea whose time has come.
@@ -3116,7 +3116,7 @@ Yes, in fact, we have a we have a column written by a fellow named Bud Stacy tha
 Mmm. Are you going to stay out of trouble?
 
 [02:33:03] Pat Murphy:  
-Oh yeah, yeah. I, I, I'm at the age now where I'm looking at retirement.
+Oh yeah, yeah. I'm at the age now where I'm looking at retirement.
 
 [02:33:08] Art Bell:  
 Oh, I, I didn't mean whether you were personally going to put on a pirate station, but I mean with the newsletter, with the organization, you are probably not the favorite child of the FCC.
