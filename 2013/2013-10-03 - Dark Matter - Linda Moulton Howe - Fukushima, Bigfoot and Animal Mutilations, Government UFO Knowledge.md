@@ -764,7 +764,7 @@ Yeah.
 Okay, that's it, folks. I'm sorry. We do have a limit to what we can do, and this is it.
 
 [03:26:53] Unknown Speaker 2:  
-This is a song that we wrote for a late night talk show radio host, Art Bell,
+This is a song that we wrote for a late night talk show radio host, Art Bell. And we had a great time writing this one.
 
 [03:27:54] Art Bell:  
-It, everybody. Gotta go. It's been a wild, wild night. Boy, talk about JC being able to take a moment and just. I hope you all have a good weekend. And this, of course, is Crystal Gayle singing the song. Good night, all.
+That's it, everybody. Gotta go. It's been a wild, wild night. Boy, talk about JC being able to take a moment and just. I hope you all have a good weekend. And this, of course, is Crystal Gayle singing the song. Good night, all.
