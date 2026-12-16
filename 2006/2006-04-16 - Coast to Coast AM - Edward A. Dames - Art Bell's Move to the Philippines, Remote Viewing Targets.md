@@ -1562,7 +1562,13 @@ And you would declare that the average person, or a very high percentage of the 
 Very small, very small indeed. And my my natural abilities were very average, extremely average. It was only by dint of a whole lot of labor was I able to become good at what I do. You know, I wanted the job.
 
 [01:51:41] Art Bell:  
-Yeah, I would think that people who fork out money for something like this. I mean, they already sort of passed the first bar. That means they want to do it. It's a commitment, yes. So I would think you'd have a very high success rate. You've got people who really want to learn, really want a remote view. Otherwise, they wouldn't fork over the bucks.
+Yeah, I would think that people who fork out money for something like this. I mean, they already sort of passed the first bar. That means they want to do it.
+
+[01:51:51] Edward A. Dames:  
+It's a commitment, yes.
+
+[01:51:53] Art Bell:  
+So I would think you'd have a very high success rate. You've got people who really want to learn, really want a remote view. Otherwise, they wouldn't fork over the bucks.
 
 [01:52:01] Edward A. Dames:  
 Right, and I and I work hard at my job. I fail if they don't learn. It's the teacher's fault. It's not their fault.
