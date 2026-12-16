@@ -1061,7 +1061,13 @@ Right.
 But I guess you were curious, huh?
 
 [01:18:43] Joshua P. Warren:  
-Oh yes, we've been researching electrostatics for quite some time, and I'll give you sort of our basis for doing that type of work. Take for example a magnet. A magnet has these lines of force which emanate from it. We can't feel them, we can't see them, we can't detect them with our naked senses. But they are there. But if you put a piece of paper over top of it and you sprinkle iron filings, well, suddenly you have a physical representation of this field.
+Oh yes, we've been researching electrostatics for quite some time, and I'll give you sort of our basis for doing that type of work. Take for example a magnet. A magnet has these lines of force which emanate from it. We can't feel them, we can't see them, we can't detect them with our naked senses.
+
+[01:19:02] Art Bell:  
+But they are there.
+
+[01:19:03] Joshua P. Warren:  
+But if you put a piece of paper over top of it and you sprinkle iron filings, well, suddenly you have a physical representation of this field.
 
 [01:19:10] Art Bell:  
 You see the lines of force. They just line right up for you.
