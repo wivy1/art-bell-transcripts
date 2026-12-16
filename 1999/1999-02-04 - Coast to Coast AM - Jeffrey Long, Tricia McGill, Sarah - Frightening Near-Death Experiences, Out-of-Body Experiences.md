@@ -706,7 +706,7 @@ And so what I did was, this is where I really say that I had awareness of my bod
 You can actually remember. In other words, you say you rushed forward, as in physically running.
 
 [00:45:01] Sarah:  
-No, more than like whooshing, like flying.
+No, more as in like whooshing, like flying.
 
 [00:45:03] Art Bell:  
 I got you.
@@ -1210,7 +1210,7 @@ This is my last little experience. But there was a doorway near the end of the t
 Right.
 
 [01:11:14] Sarah:  
-And I kind of hovered on this doorway, and another little being came up and started talking to me about what my options were at this point. And through the opening of the doorway, I could hear voices that were saying, " Come back, Sarah. You know, what about Zane, which is my son's name?" And I got very annoyed with them because I thought, " Why are they bothering me about my son? Of course, I'm aware that I'm going to be returning to my son in my body." But I could hear them kind of clamoring through the doorway. And so I spoke with this little other being at this doorway, and we were talking. And suddenly, it was kind of like the doorbell with the other world, where a voice said, " If you pass through this door, you can't come back." And I thought, okay, well, I really don't want to go out there right now. And so I plopped myself back through the door where I came, and suddenly I was back in my body, and I was in a really brightly lit hospital bed, and there were all these tubes sticking into me, and I had a respirator in my face, and my body was humming with power. It was just full of electricity, but I couldn't move it at all because at that point I was pretty much completely paralyzed. And yet also, you know, I was full of joy. I had no fear of death. I had all this wonderful truth about myself, and I couldn't move, and I couldn't communicate it to anyone, at all.
+And I kind of hovered on this doorway, and another little being came up and started talking to me about what my options were at this point. And through the opening of the doorway, I could hear voices that were saying, " Come back, Sarah. You know, what about Zane, which is my son's name?" And I got very annoyed with them because I thought, " Why are they bothering me about my son? Of course, I'm aware that I'm going to be returning to my son and my body." But I could hear them kind of clamoring through the doorway. And so I spoke with this little other being at this doorway, and we were talking. And suddenly, it was kind of like the doorbell with the other world, where a voice said, " If you pass through this door, you can't come back." And I thought, okay, well, I really don't want to go out there right now. And so I plopped myself back through the door where I came, and suddenly I was back in my body, and I was in a really brightly lit hospital bed, and there were all these tubes sticking into me, and I had a respirator in my face, and my body was humming with power. It was just full of electricity, but I couldn't move it at all because at that point I was pretty much completely paralyzed. And yet also, you know, I was full of joy. I had no fear of death. I had all this wonderful truth about myself, and I couldn't move, and I couldn't communicate it to anyone, at all.
 
 [01:12:49] Art Bell:  
 You could you couldn't even write then?
