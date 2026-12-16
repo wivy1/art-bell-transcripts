@@ -118,118 +118,118 @@ No, this problem- and it depends on the regions. There's several things happenin
 [00:06:40] Art Bell:  
 All right, and here comes that report.
 
-[00:06:44] Greg Wiles:  
+[00:06:44] Greg Wiles (recording):  
 Well, yeah, there's certain areas where trees are becoming moisture-stressed as permafrost melts, and especially in the Arctic region. And furthermore, that those trees are being preferentially attacked by bugs and such. And so there are large parts of what we call the boreal forest in the north that are being impacted. When you have permafrost melting, the water table, you know, where the trees draw their water from, is becoming lower because the frozen ground is actually melting, and therefore there's a drop in the water table. So those trees don't have the same moisture source that they did in the past, and in that sense, they're not getting drowned. They're actually, you know, dying of thirst.
 
-[00:07:30] Linda Moulton Howe:  
+[00:07:30] Linda Moulton Howe (recording):  
 What is your projection over the next, let's say, 100 years, this next century, for what will happen at the poles, Alaska? Are we going to be in 100 years of continual melt and retreat?
 
-[00:07:45] Greg Wiles:  
+[00:07:45] Greg Wiles (recording):  
 Well, that's a good question. I think, based on what we've seen, the retreat of glaciers that we're seeing today, and some other evidence, suggests that over maybe a timescale of hundreds of years, that the warming we're experiencing today is unprecedented over that time period. Meaning, it hasn't occurred prior to the time of, say, over the last 1,000 years.
 
-[00:08:08] Linda Moulton Howe:  
+[00:08:08] Linda Moulton Howe (recording):  
 Mm-hmm.
 
-[00:08:09] Greg Wiles:  
+[00:08:09] Greg Wiles (recording):  
 So what that would suggest is that you know, perhaps the warming may continue.
 
 [00:08:14] Linda Moulton Howe:  
 Another major consequence of all the glacial melt on land is runoff into the oceans, and that means sea levels are rising millimeter by millimeter, centimeter by centimeter. Another scientist who studies sea level changes related to ice melt is Dr. Mike Meier, whose Ph.D. is in geophysics, glaciology. Dr. Meier works at the Institute for Arctic and Alpine Research at the University of Colorado in Boulder. I ask him to first comment about politicians and media commentators who still debunk global warming. Dr. Meier.
 
-[00:08:53] Mark Meier:  
+[00:08:53] Mark Meier (recording):  
 Yes, we know that there are some highly paid contrarians who go around the country publishing articles and giving speeches. They're well funded by those organizations that would like to see the status quo continue and not face up to the fact that nature is changing things.
 
-[00:09:12] Linda Moulton Howe:  
+[00:09:12] Linda Moulton Howe (recording):  
 Are we in global warming as a human-caused condition, or is it a perturbation of the Earth?
 
-[00:09:21] Mark Meier:  
+[00:09:21] Mark Meier (recording):  
 Okay, first of all, let me say that global warming is absolutely real. There are many, many records that prove that this is so. So you cannot deny the fact that there is warming. The big question is how much of global warming has been caused by humans' actions in releasing greenhouse gases and things like that. That's more difficult. But the IPCC, which was a consortium of thousands of scientists, did come to a consensus that we can now see the impact of humans.
 
-[00:09:54] Linda Moulton Howe:  
+[00:09:54] Linda Moulton Howe (recording):  
 What do you foresee could happen to sea levels over the next 100 years?
 
-[00:10:00] Mark Meier:  
+[00:10:00] Mark Meier (recording):  
 Well, I was a member of the Intergovernmental Panel on Climate Change, the IPCC, that has a whole chapter devoted to that subject. And we generally think that by the year 2100, sea level will rise, our best guess, about half a meter, about a foot and a half.
 
-[00:10:22] Linda Moulton Howe:  
+[00:10:22] Linda Moulton Howe (recording):  
 Mm-hmm.
 
-[00:10:22] Mark Meier:  
+[00:10:22] Mark Meier (recording):  
 And of that, about a fourth or a third will be due to the melt of these small glaciers.
 
-[00:10:32] Linda Moulton Howe:  
+[00:10:32] Linda Moulton Howe (recording):  
 Mm-hmm. And the consequences of a foot and a half in terms of global coastlines-
 
-[00:10:37] Mark Meier:  
+[00:10:37] Mark Meier (recording):  
 Mm-hmm.
 
-[00:10:38] Linda Moulton Howe:  
+[00:10:38] Linda Moulton Howe (recording):  
 What would we, as humans, living, and animals and marine life and so forth, what kind of consequences might that have, if any?
 
-[00:10:47] Mark Meier:  
+[00:10:47] Mark Meier (recording):  
 Right. You know, a foot and a half doesn't sound like much, but on the other hand, most of the shorelines of the world slope at a very flat slope of about 100 to 1. So 1.5 feet of sea level rise translates to 150 feet of coastline retreat.
 
 [00:11:08] Art Bell:  
 Mm.
 
-[00:11:10] Linda Moulton Howe:  
+[00:11:10] Linda Moulton Howe (recording):  
 150 feet?
 
-[00:11:10] Mark Meier:  
+[00:11:10] Mark Meier (recording):  
 Yeah, 100 times. And some things are even more pronounced, like the saltwater wedge in under the freshwater in estuaries will probably retreat maybe 1,000 times greater than the amount of actual sea level rise.
 
 [00:11:27] Art Bell:  
 Wow.
 
-[00:11:28] Mark Meier:  
+[00:11:28] Mark Meier (recording):  
 Furthermore, the retreat of a coastline of 150 feet will not only damage real estate, it will also pinch out coastal wetlands and have lots of other bad effects.
 
-[00:11:43] Linda Moulton Howe:  
+[00:11:43] Linda Moulton Howe (recording):  
 So far, in Western civilizations or this industrial civilization, we have not been through a 100-year period with a projected global temperature rise of 2 to 6 degrees Fahrenheit before. Could there be surprises out there?
 
-[00:12:00] Mark Meier:  
+[00:12:00] Mark Meier (recording):  
 There could be. Science always progresses, you know. Even though nature throws little surprises at us occasionally, there could be some surprises that we do not anticipate, cannot anticipate. But I think that the models are robust. The physics is very simple about greenhouse gas concentrations, so that although there may be some fluctuations that we didn't think about, in general terms, the global mean annual temperature is going to rise by about the amounts you said. Sea level will rise, and so on.
 
-[00:12:39] Linda Moulton Howe:  
+[00:12:39] Linda Moulton Howe (recording):  
 It's very clear from all of your research that we're headed for a foot and a half increase in sea levels over the next 100 years. It means that getting close to the oceans is problematic, no matter where you are.
 
-[00:12:52] Mark Meier:  
+[00:12:52] Mark Meier (recording):  
 That's right.
 
-[00:12:54] Linda Moulton Howe:  
+[00:12:54] Linda Moulton Howe (recording):  
 So shouldn't it be a policy of government to dissuade people from building close to shorelines that are going to disappear?
 
-[00:13:06] Mark Meier:  
+[00:13:06] Mark Meier (recording):  
 There's a gap between "should" and "will." And you can imagine the homeowner that has just bought this beautiful piece of real estate with this fantastic ocean view and puts a little dock down and so on. That person doesn't want to be told.
 
-[00:13:26] Linda Moulton Howe:  
+[00:13:26] Linda Moulton Howe (recording):  
 But aren't we past the point of where we've got to shift this to practical, global, environmental terms that are logical and in balance with what is happening in the world around us versus greed, politics, and money?
 
-[00:13:45] Mark Meier:  
+[00:13:45] Mark Meier (recording):  
 I agree with you completely. We should, and I wish we would. But-
 
-[00:13:51] Linda Moulton Howe:  
+[00:13:51] Linda Moulton Howe (recording):  
 Can scientists have an impact, for example, on administrations and policies?
 
-[00:13:57] Mark Meier:  
+[00:13:57] Mark Meier (recording):  
 Yeah, I think you have to criticize scientists. They're generally pretty reticent, and they produce a result, and they understand that there's certain basic assumptions about it and errors in the measurements that they don't want to come out and be dogmatic. And the politician wants a soundbite, you know, a dogmatic statement. And so scientists have been not so very good in terms of letting the public know.
 
-[00:14:25] Linda Moulton Howe:  
+[00:14:25] Linda Moulton Howe (recording):  
 But if you were running the world today and you could make a benevolent and guiding policy statement,
 
-[00:14:33] Mark Meier:  
+[00:14:33] Mark Meier (recording):  
 Yeah.
 
-[00:14:34] Linda Moulton Howe:  
+[00:14:34] Linda Moulton Howe (recording):  
 What would you say to everyone?
 
-[00:14:36] Mark Meier:  
+[00:14:36] Mark Meier (recording):  
 Well, I would be scared to death because there's so many considerations beyond just the science. But I would say that the science does point out, without much doubt at all, that sea level is going to rise, the climate is changing, and so on, and that ought to be factored into any decisions the policymakers make.
 
-[00:15:00] Linda Moulton Howe:  
+[00:15:00] Linda Moulton Howe (recording):  
 But from a scientist's point of view, if you are talking to your family or your neighbors about what they should try to do as homeowners and as people who are going to have some kind of stake in what kind of future we're having, what would you say?
 
-[00:15:21] Mark Meier:  
+[00:15:21] Mark Meier (recording):  
 Well, I would say that you better take into consideration the fact that sea level is rising and will rise even more rapidly in the future. That this will cause shoreline retreat, storm surges from storms will go further inland, wetlands will be endangered, and so on. And you should consider this before you buy or develop property or whatever.
 
 [00:15:48] Linda Moulton Howe:  
