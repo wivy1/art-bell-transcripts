@@ -110,7 +110,7 @@ I don't. I follow everything up to the point where you said it determined.
 Right. In other words, we don't know whether the cat is dead or alive until you open the box and make an observation. Before that, it's in Never Neverland. It's in a mixture of two states.
 
 [00:34:06] Art Bell:  
-Right. But how did your observation how did your observation determine which it was?
+Right. But how did your observation determine which it was?
 
 [00:34:13] Michio Kaku:  
 Well, the state can either be alive or dead before you open the box.
@@ -1730,10 +1730,10 @@ Hi. How are you tonight, Art?
 Just biffy.
 
 [03:11:13] Caller 14:  
-That's great. I'll tell you, it's been a long time coming. I guess it's been about oh two million miles since I started listening to one of the over the road drivers, and just wanted to call and say, " Hey, great to have you back." Two million miles,
+That's great. I'll tell you, it's been a long time coming. I guess it's been about, oh, 2 million miles since I started listening to you. One of the over-the-road drivers, and just wanted to call and say, " Hey, great to have you back."
 
 [03:11:29] Art Bell:  
-Huh?
+2 million miles, huh?
 
 [03:11:30] Caller 14:  
 Ah, well, it's substantially more than that. That's when I started listening to you was back in about ninety five.
