@@ -2988,10 +2988,10 @@ And then ultimately global.
 Obviously, art. I mean, but the job of this gentleman-it's not a-it's whether it's good or bad. It's here, you know. Well, I
 
 [03:02:36] Art Bell:  
-Think it's probably good and bad, like most everything else. Like
+Think it's probably good and bad, like most everything else.
 
 [03:02:39] Malachi Martin:  
-Every human act, it has its negative side.
+Like every human act, it has its negative side.
 
 [03:02:42] Art Bell:  
 Another place that I was blessed to visit was communist China. Ah. They are going through economic changes now that are astounding, dizzy, dizzy, even a little frightening, and inevitably, whether they like it or not, the political changes will follow. So you might mark that down as good, but then of course we can see many negative aspects of it.
