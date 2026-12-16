@@ -5,7 +5,7 @@
 **Topics:** Mars Anomalies, Lunar Structures  
 
 [00:00:24] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening or good morning, and welcome to Coast to Coast AM/PM. Yes, as promised, Richard C. Hoagland is here. By the skin of his or our teeth, just got him before showtime, and he'll be here in just a moment. And we'll be-he's of course author of Monuments, Monuments of Mars, and an awful lot more these days. And he's got something to say about the moon. And so we'll be talking with Richard C. Hoagland in just a moment.
+From the high desert and the great American Southwest, I bid you all good evening or good morning, and welcome to Coast to Coast AM/PM, the first or last hour, as the case may be. Yes, as promised, Richard C. Hoagland is here. By the skin of his or our teeth, just got him before showtime, and he'll be here in just a moment. And we'll be-he's of course author of Monuments, Monuments of Mars, and an awful lot more these days. And he's got something to say about the moon. And so we'll be talking with Richard C. Hoagland in just a moment.
 
 First, a programming note, and I know a lot of you are going to jump up and down when you hear this. But beginning one week from this Sunday, the latest, the 56th affiliate for Dreamland, KOGO, K-O-G-O in San Diego is going to begin carrying Dreamland live. That's one week from this coming Sunday, and I thought a lot of you down in Southern California would want to know that San Diego, Los Angeles, and on up the coast, so I'm sure you're pleased to hear that.
 
@@ -1620,11 +1620,8 @@ Yes.
 [01:27:32] Richard C. Hoagland:  
 Kind of metaphorical for NASA. Anyway, on the left hand side of the full moon, when you look at the moon on a full moon night, on the upper left hand side, there's this huge circular basin called Mare Imbrium. Okay, that does appear to have been filled with lava. It's the only mare on the moon that these guys, this paper, found that had actual wrinkle ridges and lava flows and all that. And as a byproduct of doing the work on the artifacts, guess what we discovered in these papers is the upwelling point for the lava that flowed to fill Mare Imbrium. 19.5 north.
 
-[01:28:12] Art Bell:  
-Which is
-
 [01:28:12] Richard C. Hoagland:  
-The geometry of the circumscribed tetrahedron. The way the planetary physics works.
+Which is the geometry of the circumscribed tetrahedron. The way the planetary physics works.
 
 [01:28:18] Art Bell:  
 Oh yes.
@@ -3766,7 +3763,7 @@ It'll be back now to Richard C. Hoagland. Richard, mm-hmm. You ready?
 I guess
 
 [03:02:11] Art Bell:  
-You're holding up.
+You're holding up?
 
 [03:02:12] Richard C. Hoagland:  
 I think so.
@@ -4062,7 +4059,7 @@ This Richard Hoagland?
 It is.
 
 [03:12:18] Caller 16:  
-I'd like to ask you about. Have you checked out the book? Somebody else is on the moon.
+I'd like to ask you about... Have you checked out the book Somebody Else Is on the Moon?
 
 [03:12:24] Richard C. Hoagland:  
 Yes, George. What's his name? Leonard. George Leonard. I unfortunately think I think Mr. Leonard passed away. Is he still with us?
