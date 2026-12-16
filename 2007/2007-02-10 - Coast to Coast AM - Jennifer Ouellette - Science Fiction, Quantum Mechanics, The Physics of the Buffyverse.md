@@ -550,7 +550,7 @@ Well, I don't know if it explains the inexplicable, but it certainly is an intri
 Well, that was a whole mode of travel in Contact, of course.
 
 [00:47:58] Jennifer Ouellette:  
-Exactly, exactly. And in fact, Kip Thorne was a Caltech physicist who came up is I should say is a Caltech physicist came up with the prototype for the wormhole that was used in Contact. Basically, by postulating we had this form of negative energy that could hold it open long enough to get something through. Very very interesting concept. We have yet to even find any example of negative energy or negative matter anywhere in the universe, but it's certainly an intriguing notion.
+Exactly, exactly. And in fact, Kip Thorne was a Caltech physicist who came up is I should say is a Caltech physicist came up with the prototype for the wormhole that was used in Contact. Basically, by postulating, well, if we had this form of negative energy that could hold it open long enough to get something through. Very very interesting concept. We have yet to even find any example of negative energy or negative matter anywhere in the universe, but it's certainly an intriguing notion.
 
 [00:48:26] Art Bell:  
 Was that one wormhole or was that a series of wormholes in Contact? It seemed like a series.
