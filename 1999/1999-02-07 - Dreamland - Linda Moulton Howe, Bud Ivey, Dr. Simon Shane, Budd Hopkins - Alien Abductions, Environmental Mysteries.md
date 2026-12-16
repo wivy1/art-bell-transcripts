@@ -859,7 +859,7 @@ I'm in Sumter, South Carolina.
 All right, welcome.
 
 [01:36:47] Caller 1:  
-Thank you very much. I was in Okinawa, and I was in the Air Force, and I have fond memories of Yukina Port.
+Thank you very much. I was in Okinawa, and I was in the Air Force, and I have fond memories of Yakena Port.
 
 [01:36:53] Art Bell:  
 Well, we have a lot in common then.
