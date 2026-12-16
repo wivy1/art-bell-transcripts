@@ -1523,7 +1523,7 @@ So I sympathize. Yeah.
 Oh no, I enjoyed my time there. Did you?
 
 [01:38:38] Caller 20 (Sid):  
-I did. I was there in the Blizzard of ' 57.
+I did. I was there in the Blizzard of '57.
 
 [01:38:41] Art Bell:  
 Well, you got to learn to enjoy what you get, you know. Yeah.
