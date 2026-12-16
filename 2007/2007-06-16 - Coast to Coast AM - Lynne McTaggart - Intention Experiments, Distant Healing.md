@@ -272,7 +272,7 @@ Not only do I agree with J.C. Line, but I I think that J.C. is a great and wonde
 Actually, if we were doing some sort of donation work for Mental Health Week, you'd be just my guy. Listen,
 
 [00:27:43] Caller 5 (J.C.):  
-People, I can take donations for the Lord. I'm willing to accept any kind of monetary compensation for my work. I mean, I I I'm doing this because God wants me to, but God also wants me to have a steady income. Yes,
+People, I can take donations for the Lord. I'm willing to accept any kind of monetary compensation for my work. I mean, I'm doing this because God wants me to, but God also wants me to have a steady income. Yes,
 
 [00:27:56] Art Bell:  
 I see. How many people have sent donations into what is it? Clamp is that your organization? Clamp.
