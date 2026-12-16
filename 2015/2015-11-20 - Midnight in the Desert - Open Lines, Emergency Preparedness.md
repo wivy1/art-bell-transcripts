@@ -1684,7 +1684,7 @@ All right, how's that?
 Oh, it is so much better.
 
 [01:47:32] Caller 21:  
-All right, so look, I made my list here. You ready? First, I wanted to thank you for coming back on the air. I'm the guy who called earlier and called you timeless art. I am just, I am excited to be able to talk to you after all these years. But thank you. Your popularity, I think, will probably overwhelm that opportunity. Present here. Are there rules to calling into your show, like once a week or month
+All right, so look, I made my list here. You ready? First, I wanted to thank you for coming back on the air. I'm the guy who called earlier and called you timeless art. I am just, I am excited to be able to talk to you after all these years. But thank you. Your popularity, I think, will probably overwhelm that opportunity pretty soon here. Are there rules to calling into your show, like once a week or month
 
 [01:47:55] Art Bell:  
 Or
