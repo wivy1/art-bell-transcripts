@@ -1080,7 +1080,10 @@ Yes.
 So when they come back and communicate, many will either some will show me things. Will be much more visual. So look at these visual evidence. Like will show me what the house looks like, or what they used to look like, or the dress they used to wear, and then I'll give the information out.
 
 [01:20:34] Art Bell:  
-All right. Do you see that as you see things as clearly as you see things in the physical? 3D, like a movie.
+All right. Do you see that as you see things as clearly as you see things in the physical world?
+
+[01:20:40] James Van Praagh:  
+3D, like a movie.
 
 [01:20:41] James Van Praagh:  
 Mm-hmm. Just like a movie.
@@ -1206,7 +1209,13 @@ You really think so?
 Oh yeah, definitely. More and more. Mhm.
 
 [01:28:31] Art Bell:  
-All right. Well, this was way back September 27, 1975. Yeah, we'll see more of it. All right, here comes the audience. Let's see what we get. First time caller line. You're on the air with James Van Praagh. Hi.
+All right. Well, this was way back September 27, 1975.
+
+[01:28:38] James Van Praagh:  
+Yeah, we'll see more of it.
+
+[01:28:39] Art Bell:  
+All right, here comes the audience. Let's see what we get. First time caller line. You're on the air with James Van Praagh. Hi.
 
 [01:28:45] Caller 2:  
 Hello.
