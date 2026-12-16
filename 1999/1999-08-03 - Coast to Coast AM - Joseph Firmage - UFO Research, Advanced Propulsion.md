@@ -277,13 +277,10 @@ And in fact, I have some thoughts later tonight on- if we get around to it this 
 Princeton work, for example.
 
 [00:42:08] Joseph Firmage:  
-Princeton work is right up there among them, that tell us that we have enormous amounts of well, enormously important new ideas to uncover, to discover, and to interpret for our future, and they all relate to the mysteries of consciousness. I personally believe, Art, that as potent and powerful as electromagnetic propulsion systems might be when they're mechanically engineered, the ultimate powers of consciousness may be staggeringly more potent, more powerful, and ultimately more meaningful as humanity evolves-
+Princeton work is right up there among them, that tell us that we have enormous amounts of well, enormously important new ideas to uncover, to discover, and to interpret for our future, and they all relate to the mysteries of consciousness. I personally believe, Art, that as potent and powerful as electromagnetic propulsion systems might be when they're mechanically engineered, the ultimate powers of consciousness may be staggeringly more potent, more powerful, and ultimately more meaningful as humanity evolves millions of years into the future.
 
 [00:42:50] Art Bell:  
 Has it occurred to you-
-
-[00:42:51] Joseph Firmage:  
-Millions of years into the future.
 
 [00:42:52] Art Bell:  
 Yes, has it occurred to you, Joe, that in the area of consciousness, some of the phenomena that we observe may be a function of human consciousness?
