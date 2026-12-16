@@ -589,10 +589,10 @@ Okay. All right. Here we go. Listen carefully, everybody. It's coming.
 [01:19:42] Niles Witness:  
 Okay. I saw this bright lights coming towards our home, and it this it and everything started to turn blue in our bedroom, and all the area, all our backyard, and all the neighborhood was all blue. And I jumped up and I thought, oh, I don't know what to do. I was afraid that it was going to crash into us, but it had a cabin, like in the front, it was four or five windows and very bright lights, and I thought probably someone was looking out the windows, And it was a blue, green, and like a great big round spaceship. Great big, just shaped like a hamburger, you know. But it was blue and green, and I think there was some orange on the back of it.
 
-[01:20:28] Peter Davenport:  
+[01:20:28] Peter Davenport (recording):  
 Uh huh. And how long did you watch it? Do you estimate?
 
-[01:20:31] Niles Witness:  
+[01:20:31] Niles Witness (recording):  
 I probably watched that for about maybe five minutes. Then I jumped up and I went to the window and I said to my husband, " Oh, something's happening. All the backyards are blue. The treetops are blue. The drapes are blue. He was blue. Everything was blue. A beautiful blue green. You know that they were talking about a meteorite, but it definitely was not a meteorite because I moved away because I was kind of frightened.
 
 [01:20:58] Art Bell:  
