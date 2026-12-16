@@ -1265,10 +1265,10 @@ What do I know?
 You can revoke the deal that God made with you. So why couldn't you reverse it and revoke the deal that the devil made? You know, we can do these things, but we still have to atone for these sins that we commit. So you know, the less you commit, the better it would be for you. But not as all not all is lost. As long as you're still breathing, you can always change everything that you've done. You can undo it.
 
 [02:11:18] Art Bell:  
-See, I've got to be honest with you, Ralph. That's another problem I've had with the church. That you can undo it. I mean, no matter how bad, no matter how mortal the sin, you can undo it. And I don't know. I don't know, Ralph. Let's go to the phones. We can't answer this one. You can't answer this one.
+See, I've got to be honest with you, Ralph. That's another problem I've had with the church. That you can undo it. I mean, no matter how bad, no matter how mortal the sin, you can undo it. And I don't know. I don't know, Ralph. Let's go to the phones. We can't answer this one. You can't answer this one. I don't think you can, anyway.
 
 [02:11:41] Ralph Sarchie:  
-I don't think you can, anyway. Well, I could try.
+Well, I could try.
 
 [02:11:43] Art Bell:  
 Really? All right. Well, go ahead. Try. I'll call her. Hold on a second.
