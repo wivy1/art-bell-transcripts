@@ -1022,13 +1022,19 @@ Oh, yeah. Well, all right. And then let's keep speculating. Is it not possible t
 Well, yes. Actually, I was sort of thinking perhaps this energy actually comes from that dimension because, as far as I can see it now, based on mainstream physics, there's just a tremendous amount of energy coming from nowhere, not our world because all of a sudden it's there. And like I said, the plasma balls theory. I mean, I can understand plasma balls, but these things have tremendous amount of energy, so it has to come from somewhere. Who knows? These things are just made from another dimension. There are actually many interesting reports. There are thousands of them. One interesting report is that, or well, one hypothesis is that in fact these crop circles only appear on boundaries between different dimensions, and because of that, it allows you to sort of peek into that different dimension, have a look in the other world, if you're capable of doing that. But also, it seems to induce disturbances in time and space. Well, I'm just going wild now, really. I mean, this is not mainstream science, right?
 
 [01:55:44] Art Bell:  
-No, no, no. It doesn't mean that you're not allowed to talk about. On my program, you're allowed to talk about. Believe me.
+No, no, no.
+
+[01:55:45] Eltjo Haselhoff:  
+It doesn't mean that you're not allowed to talk about it.
+
+[01:55:47] Art Bell:  
+On my program, you're allowed to talk about it. Believe me.
 
 [01:55:49] Eltjo Haselhoff:  
 Thank you.
 
 [01:55:50] Art Bell:  
-Believe me, you're allowed.
+Believe me, you're allowed to talk about it.
 
 [01:55:52] Eltjo Haselhoff:  
 So these time disturbances have been reported many times. I mean, I know many people say that their watch is going slow inside crop circles. And obviously, when you're a scientist, you say, Hey, I mean, what sort of watch have you got? I mean, did you check the battery? Yes, I did, but well, and you feel overvolted. If your watch is slow when you're sitting in your car, you just have it replaced. You know, you get a new battery, you buy a new watch. When you're in a crop circle, you say, "Well, this has been the circle powers doing this." I mean, that's your scientific approach. However, when it starts happening to you, to myself in this case, you sort of change your mind slightly because, hey, this is the fourth time in the last month that I'm in a crop circle, and my watch is 15 minutes slow. So that is strange. It happens many times: photographic gear acting up, all sorts of weird things, and always only the days that I was inside the crop circles. There is actually one very interesting case. It was described in a book by Andy Thomas. He is a British crop circle researcher. It's a photograph of a crop circle taken from ground level. So you're seeing some trees and the field, and you're seeing this imprint, and you see some people walking around in a formation. The interesting thing is though that inside the crop circle it seems to be a double exposure, because you see the same people twice. But it's not a double exposure at the same time. It's not like a reflection or something on the lens, because all the people are standing in slightly different poses. It's like the photograph was made twice with an interval of about one second or so. That is very strange. However, it only appears at the position where the crop circle is. If you look at the horizon, you see that all the trees straight above the crop circle are actually twice in the photograph. However, towards the edges of the photograph, is perfectly normal.
