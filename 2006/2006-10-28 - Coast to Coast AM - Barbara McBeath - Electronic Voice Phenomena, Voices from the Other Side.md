@@ -1070,7 +1070,7 @@ How old are you?
 Oh, that is strange. And again, folks, listen to the way it comes down. The answer is given before the question. Listen carefully.
 
 [01:38:28] Barbara McBeath (recording):  
-Can you show me who you are? My name is Barbara, and this is Brendan.
+Can you tell me who you are? My name is Barbara, and this is Brendan.
 
 [01:38:37] Brendan Cook (recording):  
 How old are you?
