@@ -2026,10 +2026,10 @@ Yes,
 Sir. And I really believed it when I hit that tunnel vision. It threw me forward damn near an hour. Wow. And I mean, I will never erase that. I have on my GPS forever. I got three different fields for route information. I look at that every night because I make the same run every night. And every time I get to the point where I had that tunnel vision, I get freaked out.
 
 [02:31:59] Art Bell:  
-That's pretty pretty convincing, actually. I really appreciate the story. And if I do the same thing, I keep it forever. Yep, all
+That's pretty pretty convincing, actually. I really appreciate the story. And if I do the same thing, I keep it forever. Yep, all right, sir.
 
 [02:32:07] Caller 44:  
-Right, sir. It's nothing else. It is a matrix, and I get one of those you know deja vu moments.
+If nothing else, it is a matrix, and I get one of those you know deja vu moments.
 
 [02:32:15] Art Bell:  
 I hear you. Quite a story. Thank you. And take care. Wow. Hi there. You're on the air. This is Dark Matter.
