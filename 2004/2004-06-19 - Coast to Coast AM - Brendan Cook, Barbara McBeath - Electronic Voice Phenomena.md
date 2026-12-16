@@ -956,7 +956,7 @@ So we were actually in the mindset that somebody had broken into this mausoleum.
 [01:17:20] Art Bell:  
 Hey, let's see if we can decide for ourselves. Here you go, folks.
 
-[01:17:23] EVP recording:  
+[01:17:23] Brendan Cook (recording):  
 Okay. Never mind.
 
 [01:17:44] Art Bell:  
@@ -1895,13 +1895,13 @@ And I just finished setting it up, and I say, and this should work just fine. An
 [02:17:26] Art Bell:  
 Oh, really? Okay.
 
-[02:17:28] EVP recording:  
+[02:17:28] Brendan Cook (recording):  
 And that should work just fine.
 
 [02:17:38] Art Bell:  
 I don't know. All right, now I certainly hear "Come have a look at us," but I don't hear anything singing about it. Let's try it again.
 
-[02:17:47] EVP recording:  
+[02:17:47] Brendan Cook (recording):  
 And that should work just fine.
 
 [02:17:58] Art Bell:  
@@ -2254,13 +2254,13 @@ Yes.
 [02:39:13] Art Bell:  
 Let's listen.
 
-[02:39:14] EVP recording:  
+[02:39:14] Roger (recording):  
 The daughter died about two three weeks ago.
 
 [02:39:23] Art Bell:  
 Yep. You know, you would think that would be I don't know perhaps the last thing you would think about would be the road of wealth of anybody when you don't have a body anymore, but.
 
-[02:39:42] EVP recording:  
+[02:39:42] Roger (recording):  
 The daughter died about two
 
 [02:39:57] Art Bell:  
