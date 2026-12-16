@@ -1621,7 +1621,7 @@ All right.
 That's better.
 
 [01:46:22] Caller 13 (Gabriel):  
-Well, I'm a big fan of like Resident Evil, you know, and all the horror movies are awesome. About the you know Walking Dead stuff. I don't know about the Walking Dead. Well, that show too much.
+Well, I'm a big fan of like Resident Evil, you know, and all the horror movies are awesome. About the you know Walking Dead stuff. I don't know about the Walking Dead. Well, I don't really like that show too much.
 
 [01:46:32] Art Bell:  
 Uh huh. Well, you understand, nevertheless, the concept of zombieism, right?
@@ -1660,13 +1660,13 @@ Maybe it's you know I think it's actually come to the point where if the radio a
 Yeah, it'd be really really something else. It'd be something else. But I think I'd be prepared.
 
 [01:47:52] Art Bell:  
-You would be prepared. Why?
+You would be prepared? Why?
 
 [01:47:53] Caller 13 (Gabriel):  
 I think I'd be prepared for a zombie apocalypse if it happened.
 
 [01:47:56] Art Bell:  
-I'm asking why would you be how
+I'm asking, why would you be prepared? How?
 
 [01:47:59] Caller 13 (Gabriel):  
 As a general person. You know.
