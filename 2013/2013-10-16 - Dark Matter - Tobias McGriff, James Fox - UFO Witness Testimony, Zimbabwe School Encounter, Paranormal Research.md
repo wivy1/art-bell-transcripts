@@ -768,10 +768,10 @@ It was absolutely.
 So the book is absolutely free, but the video is startling and right in the middle of what we're talking about right now. Be a great time, or maybe after whatever, for people to watch this video and get a sense of the impact that this sighting had on this man, along with Jimmy Carter. So, yeah, I had people begging me to repeat the website. So there you go.
 
 [02:07:30] Tobias McGriff:  
-And also I'm sorry, Art. I mean, interruption. Go ahead.
+And also, I'm sorry, Art, I didn't mean to interrupt you.
 
 [02:07:33] Art Bell:  
-That's right. No, you're not. Go.
+Go ahead. That's right. No, you're not. Go.
 
 [02:07:35] Tobias McGriff:  
 I was just going to say the articles are there too, and I think anyone who's into reading about this kind of stuff, these articles, to my knowledge, aren't available anywhere else on the web. I mean, we had to hand dig these out of a small newspaper in Southwest Georgia. So that was written by this newspaper. So to my knowledge, if they're not out there in this quantity, certainly not combined together. So if someone's interested in reading about just how many sightings there were, they can see those articles at that website as well.
@@ -932,10 +932,10 @@ I think they-
 Go.
 
 [02:28:28] Tobias McGriff:  
-Well, I do think they are connected. I mean, because we're using the same terms. I mean, we're talking about working, oftentimes with you know light and energy and dimensions and you know things that are impossible for us, very you know easy for them. And I and that's why one of the reasons I've kind of made the transition into looking you know at all things strange, if you will, because I think if we if I get pigeonholed into trying to explain all these events away as being just strictly paranormal or strictly metal craft, you know off planet metal craft, I think I'm going to miss the big picture. And so I'm trying to take a body of evidence from all these different perspectives, hearing what everybody has to say, and then trying to come up with a theory, and it's an early work for me, so I don't have many conclusions. But I do have that hunch that was enough to get me involved in multiple genres to try to dig a little deeper. And because the explanations that are being given, I mean, just going back to Varginha, you know, for a moment, they eventually tried to pawn off that creature as being a homeless person that had lived in Varginha. I mean, that
+Well, I do think they are connected. I mean, because we're using the same terms. I mean, we're talking about working, oftentimes with you know light and energy and dimensions and you know things that are impossible for us, very you know easy for them. And I and that's why one of the reasons I've kind of made the transition into looking you know at all things strange, if you will, because I think if we if I get pigeonholed into trying to explain all these events away as being just strictly paranormal or strictly metal craft, you know off planet metal craft, I think I'm going to miss the big picture. And so I'm trying to take a body of evidence from all these different perspectives, hearing what everybody has to say, and then trying to come up with a theory, and it's an early work for me, so I don't have many conclusions. But I do have that hunch that was enough to get me involved in multiple genres to try to dig a little deeper. And because the explanations that are being given, I mean, just going back to Varginha, you know, for a moment, they eventually tried to pawn off that creature as being a homeless person that had lived in Varginha. I mean-
 
-[02:29:43] Art Bell:  
-I hadn't heard.
+[02:29:43] James Fox:  
+That I hadn't heard.
 
 [02:29:44] Tobias McGriff:  
 What did they? Do you know what they called him, James, like little Louis or something like that, Luis or something like that? But yeah, they were trying. That became like the explanation. It's as ridiculous as the overalls hanging on a clothesline.
