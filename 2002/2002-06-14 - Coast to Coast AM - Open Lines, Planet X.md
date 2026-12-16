@@ -1391,7 +1391,7 @@ Well, knowing the government, probably.
 All right, thank you very much. West of the Rockies, you're on the air. Good morning,
 
 [01:32:15] Caller 22 (Steve):  
-Steve, from Elverde, Arizona.
+Steve, from Palo Verde, Arizona.
 
 [01:32:16] Art Bell:  
 Hey, Steve.
