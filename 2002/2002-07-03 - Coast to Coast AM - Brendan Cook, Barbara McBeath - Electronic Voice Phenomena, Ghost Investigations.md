@@ -416,7 +416,7 @@ Okay, somebody called. I don't know whether you caught the first hour of the pro
 Well, that theory may work. Aside from the fact, as we mentioned on every show we've done with you, that these voices interact with us, and in some cases, give us contemporary information. I mean, things that show there's a consciousness behind it. They're aware of themselves and they're aware of us.
 
 [00:41:25] Art Bell:  
-Yeah, that's problematic to the theory, all right. But what other alternatives? That's just one. You know, the fundamentalist Christians are going to say, " Oh, sure, it's demonic tricksters. Everybody knows that. Anybody knows it who reads the Bible. When you're dead, you're dead. And if you're getting voices, if you're getting contact, if you're being haunted, you're being haunted by a demonic entity. That and and and if it's your great grandmother Gerty, it's not really. It's a trickster. you know about that, of course.
+Yeah, that's problematic to the theory, all right. But what other alternatives? That's just one. You know, the fundamentalist Christians are going to say, " Oh, sure, it's demonic tricksters. Everybody knows that. Anybody knows it who reads the Bible. When you're dead, you're dead. And if you're getting voices, if you're getting contact, if you're being haunted, you're being haunted by a demonic entity. That and and and if it's your great grandmother Gerty, it's not really. It's a trickster." You know about that, of course.
 
 [00:42:02] Barbara McBeath:  
 Yes, well, the most most of the hauntings that we have investigated are not evil entities. On some occasions, they have been known to be helpful, and they don't display wickedness or evilness like what many people think hauntings are.
