@@ -1164,7 +1164,7 @@ And I took them through the processes, the geology, the environment, the compari
 Sure.
 
 [01:06:38] Richard C. Hoagland:  
-The things we're seeing set against that terrain are so stunning that if you're a geologist, you literally leap out of your seat, as I had two guys do at Ohio State the other night, Jim Erjavec and Dr. Bruce Cornett. Dr. Cornett, who is a former geologist with the Lamont-Doherty Observatory here in New York at Columbia University, has written a paper, a technical review of our data, and it has been published on the internet.
+The things we're seeing set against that terrain are so stunning that if you're a geologist, you literally leap out of your seat, as I had two guys do at Ohio State the other night, Jim Erjavec and Dr. Bruce Cornet. Dr. Cornet, who is a former geologist with the Lamont-Doherty Observatory here in New York at Columbia University, has written a paper, a technical review of our data, and it has been published on the internet.
 
 [01:07:06] Art Bell:  
 Oh.
