@@ -1022,13 +1022,13 @@ Yeah. Your in fact, your show helped kind of give his book a little boost. I thi
 I think. I think it did.
 
 [01:16:31] Michael Shermer:  
-I think there's something to that, although I don't think there's a god gene or a god module specifically. I think it has to do with a larger suite of behavioral, psychological things that are going on. For example, the whole idea of using God as an explanation for things-that's one aspect. But most people don't go to church in order to have some explanation for the origins of the universe. And that if you could only teach about the Big Bang, then people wouldn't believe in God anymore, or something like
+I think there's something to that, although I don't think there's a god gene or a god module specifically. I think it has to do with a larger suite of behavioral, psychological things that are going on. For example, the whole idea of using God as an explanation for things-that's one aspect. But most people don't go to church in order to have some explanation for the origins of the universe. And that if you could only teach about the Big Bang, then people wouldn't believe in God anymore, or something like that.
 
 [01:17:02] Art Bell:  
-That. Why do you think it is that even if you go to the deepest jungles of South America, where you know the tribe, you find the tribe that has never encountered the rest of modern humanity at all, and they indeed worship something or another, inevitably, always. Yeah, but
+Why do you think it is that even if you go to the deepest jungles of South America, where you know the tribe, you find the tribe that has never encountered the rest of modern humanity at all, and they indeed worship something or another, inevitably, always.
 
 [01:17:17] Michael Shermer:  
-That something or another is so radically different than the God we worship.
+Yeah, but that something or another is so radically different than the God we worship.
 
 [01:17:21] Art Bell:  
 Yes,
@@ -1075,7 +1075,10 @@ Oh, it jumps that far, huh?
 I think so. I think it's a higher moral value to be good rather than to not be good because people have value in and of themselves, and it's better for the group than the religious system, which is based on some payoff in the distant future. I would rather know that you want to be good and nice to me because you value me, as opposed to because you think you're going to get paid off or you're fear you have fear of punishment from God. I think it would be a higher moral value if you just held those values in and of themselves because people have value, and that's the point I think of the Enlightenment values that we cherish in this country that are built into the Constitution. Regardless of your religion, these values are important.
 
 [01:22:41] Art Bell:  
-Okay. Well, yes, they are. Yes, they are. Although I'm not sure how they're inculcated without religion, and then all you have is fear of punishment in the real world. Well, court sending you away to jail. Because we're used to religion.
+Okay. Well, yes, they are. Yes, they are. Although I'm not sure how they're inculcated without religion, and then all you have is fear of punishment in the real world. Well, court sending you away to jail.
+
+[01:22:56] Michael Shermer:  
+Because we're used to religion.
 
 [01:22:58] Michael Shermer:  
 Again, religions had a four thousand year head start. What the secular system in America is trying to do is to say we should raise our kids to be this way and have these values regardless of what religion you are, even if you're not religious at all. These are still good values, and so we've only had you know a little over 200 years to think about this and talk about it culturally. But you know, religion's been doing this for thousands of years, and you know that they do it pretty well. But we can do it better.
