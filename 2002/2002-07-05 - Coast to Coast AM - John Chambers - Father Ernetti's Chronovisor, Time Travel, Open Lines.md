@@ -32,16 +32,10 @@ And I I expected that the speakers would be you know rather elderly people of vo
 Well, then it hit you exactly the way it did me. I went, " Oh my God! Could this really could be true? And if the Vatican really did have such thing, what would they do with it? You bet! Exactly what it is said here, they allegedly did.
 
 [00:23:17] John Chambers:  
-Well, it's you know, Ernetti. I'm sort of repeating here what what's in Peter's book, and then we did a lot of research on our own and added sections and so on. Ernetti was a Benedictine monk, Italian,
-
-[00:23:34] Unknown Speaker 1:  
-Very
-
-[00:23:35] John Chambers:  
-Brilliant man. Became an expert very early on. Became an expert on what's called polyphonic music. That's music that was composed from about 2000 BC to 1000 AD. Ernetti wrote a whole mess of books on the subject, also called archaic music. His world authority on Gregorian chant. He held the only chair in the world on on polyphonic music. Okay, well,
+Well, it's you know, Ernetti. I'm sort of repeating here what what's in Peter's book, and then we did a lot of research on our own and added sections and so on. Ernetti was a Benedictine monk, Italian, a very brilliant man. Became an expert very early on. Became an expert on what's called polyphonic music. That's music that was composed from about 2000 BC to 1000 AD. Ernetti wrote a whole mess of books on the subject, also called archaic music. He was the world authority on Gregorian chant. He held the only chair in the world on on polyphonic music.
 
 [00:24:05] Art Bell:  
-That all sounds like various forms of altered states to me.
+Okay, well, that all sounds like various forms of altered states to me.
 
 [00:24:10] John Chambers:  
 Well, you've got a big point there. But the thing is, first of the first thing about his holding this chair, I think, is suggests that this is a considerable man. He's a very, very learned, substantial fellow.
@@ -61,7 +55,7 @@ Well, yeah, but maybe a much more profound state than than we know of in our pre
 [00:25:41] Art Bell:  
 Oh, listen! I studied Buddhism. I studied Nichiren Shoshu Buddhism, and in that you chant Nam Myoho Renge Kyo, Nam Myoho Renge Kyo, Nam Myoho Renge Kyo. Right.
 
-[00:25:53] Unknown Speaker 2:  
+[00:25:53] Unknown Speaker 1:  
 I know,
 
 [00:25:53] John Chambers:  
@@ -1343,7 +1337,7 @@ Oh my god!
 [01:45:27] Caller 12 (Gilbert):  
 Yeah, but I never had a bad wreck. You know, that never got hurt, and even raced up until I was thirty three in four wheelers and stuff.
 
-[01:45:33] Unknown Speaker 3:  
+[01:45:33] Unknown Speaker 2:  
 And
 
 [01:45:34] Art Bell:  
@@ -1409,7 +1403,7 @@ Well, the word says that my sons and daughters will prophecy, and my old man wil
 [01:49:47] Art Bell:  
 All right, sir, I got I got to scoot. We're at the top of the hour, but I appreciate the call. So he saw the world at times as though it was in fast forward. He could tell the man was being honest. He didn't have to tell me he was born-again Christian. He was being honest. That's why he saw it like VCR running in fast forward. Anybody else out there?
 
-[01:50:05] Unknown Speaker 4:  
+[01:50:05] Unknown Speaker 3:  
 Back in the USA, back in the bad old days, again,
 
 [01:50:46] Art Bell:  
@@ -1770,7 +1764,7 @@ Oh, jeez.
 [02:06:15] Caller 16 (Debra):  
 They're not coming. You know, and it went on for fifteen, twenty minutes. And we are looking at like over the top of the building, trying to see if they might be drifting down over that way.
 
-[02:06:25] Unknown Speaker 1:  
+[02:06:25] Unknown Speaker 4:  
 Yeah.
 
 [02:06:26] Caller 16 (Debra):  
