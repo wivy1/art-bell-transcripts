@@ -1167,61 +1167,61 @@ Okay, and I had an incident where, well, I woke up in the middle of the night an
 [02:36:14] Art Bell:  
 Okay, well, okay, the implication of what you just said is that you were asleep while this was going on. So, why should we not? Why should we not conclude that it was a dream? Because you just said you woke up. So, I don't know if I guess if you're going to if you're going to suddenly realize that there's a naked woman on top of you, you probably don't want it to be something you'd label as a hag. Wildcard line, you're on the air. Hello.
 
-[02:36:47] Caller 19 (Pathia):  
+[02:36:47] Caller 19 (Patia):  
 Yeah. Hi. How you doing, Art?
 
 [02:36:49] Art Bell:  
 All right, sir.
 
-[02:36:50] Caller 19 (Pathia):  
-Yeah. This is Pathia. How are you?
+[02:36:50] Caller 19 (Patia):  
+Yeah. This is Patia. How are you?
 
 [02:36:53] Art Bell:  
 And where are you?
 
-[02:36:55] Caller 19 (Pathia):  
+[02:36:55] Caller 19 (Patia):  
 All righty. Sorry about that. Had the speakerphone on.
 
 [02:36:58] Art Bell:  
 Oh, I'm glad you turned that off. Where are you?
 
-[02:37:00] Caller 19 (Pathia):  
+[02:37:00] Caller 19 (Patia):  
 I'm in Reynoldsburg, Ohio.
 
 [02:37:03] Art Bell:  
 Okay. We've got quite an echo here.
 
-[02:37:05] Caller 19 (Pathia):  
+[02:37:05] Caller 19 (Patia):  
 Oh, I do.
 
 [02:37:06] Art Bell:  
 Well, I'm hearing it. You may not be. What can I do for you?
 
-[02:37:10] Caller 19 (Pathia):  
+[02:37:10] Caller 19 (Patia):  
 Oh, I received a telepathic message by eleven o'clock yesterday. Said to call Art Bell on the wildcard line.
 
 [02:37:21] Art Bell:  
 Really?
 
-[02:37:22] Caller 19 (Pathia):  
+[02:37:22] Caller 19 (Patia):  
 Yeah.
 
 [02:37:23] Art Bell:  
 And what did the mind thought tell you to say when you got me?
 
-[02:37:28] Caller 19 (Pathia):  
+[02:37:28] Caller 19 (Patia):  
 Just said to tell you about everything I was told about giants.
 
 [02:37:35] Art Bell:  
 Okay, it's going to have to be quick. The show is ending.
 
-[02:37:37] Caller 19 (Pathia):  
+[02:37:37] Caller 19 (Patia):  
 All right. Well, I sent email to George Noory, so if you look up Pathia,
 
 [02:37:44] Art Bell:  
 I don't get his emails here, so-
 
-[02:37:46] Caller 19 (Pathia):  
+[02:37:46] Caller 19 (Patia):  
 All righty, but yeah, he I met a giant, and he was dressed in orange. He's about 20 foot tall, and he was telling me that we should. They're coming here to help, and it's the humans we should worry about.
 
 [02:38:07] Art Bell:  
