@@ -958,52 +958,52 @@ Kevin Randle called him and asked him about this situation, and you're going to 
 [01:23:54] Art Bell:  
 All right, go ahead.
 
-[01:23:55] Kevin Randle:  
+[01:23:55] Kevin Randle (recording):  
 I understand you were the Provost Marshal at one time.
 
-[01:23:59] Edwin Easley:  
+[01:23:59] Edwin Easley (recording):  
 That's right. At 509. Yes.
 
-[01:24:01] Kevin Randle:  
+[01:24:01] Kevin Randle (recording):  
 During July of 1947.
 
-[01:24:06] Edwin Easley:  
+[01:24:06] Edwin Easley (recording):  
 Pardon me?
 
-[01:24:06] Kevin Randle:  
+[01:24:06] Kevin Randle (recording):  
 Yes. Yes. You're aware of the incident that took place there in July of 1947, the alleged crash of a flying saucer.
 
-[01:24:15] Edwin Easley:  
+[01:24:15] Edwin Easley (recording):  
 I've heard about it.
 
-[01:24:18] Kevin Randle:  
+[01:24:18] Kevin Randle (recording):  
 Did you do you have any first hand knowledge of it?
 
-[01:24:21] Edwin Easley:  
+[01:24:21] Edwin Easley (recording):  
 Of what?
 
-[01:24:22] Kevin Randle:  
+[01:24:22] Kevin Randle (recording):  
 Do you have any first hand knowledge of the incident?
 
-[01:24:25] Edwin Easley:  
+[01:24:25] Edwin Easley (recording):  
 I can't talk about it.
 
-[01:24:28] Kevin Randle:  
+[01:24:28] Kevin Randle (recording):  
 Then you do have some first hand knowledge.
 
-[01:24:30] Edwin Easley:  
+[01:24:30] Edwin Easley (recording):  
 I can't talk about it.
 
-[01:24:32] Kevin Randle:  
+[01:24:32] Kevin Randle (recording):  
 Uh huh. Can you tell me if you were at the crash site?
 
-[01:24:37] Edwin Easley:  
+[01:24:37] Edwin Easley (recording):  
 I can't talk about it. I'm crazy, boss.
 
-[01:24:39] Kevin Randle:  
+[01:24:39] Kevin Randle (recording):  
 Yes, sir. I understand. Uh huh.
 
-[01:24:44] Edwin Easley:  
+[01:24:44] Edwin Easley (recording):  
 I'm not going to talk about it. Money.
 
 [01:24:48] John Kirby:  
@@ -1021,7 +1021,7 @@ Yes.
 [01:25:06] John Kirby:  
 And here's what he said.
 
-[01:25:12] Thomas DuBose:  
+[01:25:12] Thomas DuBose (recording):  
 A cover story. The balloon part of it. For the remnants that were taken from this location. That part of it was in fact the story that we were told to give to the public and the news, and that was it.
 
 [01:25:37] John Kirby:  
