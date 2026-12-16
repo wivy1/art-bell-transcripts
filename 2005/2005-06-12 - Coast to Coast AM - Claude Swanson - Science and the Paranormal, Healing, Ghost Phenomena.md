@@ -622,7 +622,7 @@ I am in a ghost museum, which has several ghosts in it, reportedly.
 Really? All right. So, how do we get from the higher levels of American education to where you are now? How does that happen?
 
 [00:40:07] Claude Swanson:  
-I think it really just started from a quest for the truth, just wanting to know how things, how the universe really works, you know, and have the deepest truthful understanding that I possibly could. Which I always had a lot of curiosity when I was a kid, and that was drew me into science in the first place, and to MIT and Princeton. But somewhere in the mid-'80s, I was working in the Washington D.C. area, and I met a couple of people. I knew them pretty well, really, and they mentioned remote viewing. They mentioned some of the Pat Price experiments.
+I think it really just started from a quest for the truth, just wanting to know how things, how the universe really works, you know, and have the deepest truthful understanding that I possibly could. Which I always had a lot of curiosity when I was a kid, and that was what drew me into science in the first place, and to MIT and Princeton. But somewhere in the mid-'80s, I was working in the Washington D.C. area, and I met a couple of people. I knew them pretty well, really, and they mentioned remote viewing. They mentioned some of the Pat Price experiments.
 
 [00:40:37] Art Bell:  
 Oh yes.
@@ -634,7 +634,7 @@ Where he would go into you know the basement of a shielded room at Stanford, and
 Well, I would assume the first thing you did was verify that this really was being done. Did you do that?
 
 [00:41:11] Claude Swanson:  
-I did. Yeah. There's once you have that first clue, and start looking at the literature. I found out whether there were published papers about this and books. And the more you look, the more you find. And there's just an enormous literature out there, even in the '80s. But unfortunately, growing up in this country, we have we're kind of taught that this stuff is all hoax. It's all you know, someone's making it up. Not don't believe it, especially in the sciences. That's the prevailing culture.
+I did. Yeah. There's once you have that first clue, and start looking at the literature. I found out where there were published papers about this and books. And the more you look, the more you find. And there's just an enormous literature out there, even in the '80s. But unfortunately, growing up in this country, we have we're kind of taught that this stuff is all hoax. It's all you know, someone's making it up. Not don't believe it, especially in the sciences. That's the prevailing culture.
 
 [00:41:40] Art Bell:  
 I would certainly think so. I mean, at Princeton or MIT, you know, eyebrows will be raised and people will chuckle and so forth.
