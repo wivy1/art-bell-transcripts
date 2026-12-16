@@ -530,10 +530,10 @@ I covered that. I was on the air the night that happened. I took call after call
 It's like somebody has to take the lead, I presume, and and report it, and then the others will follow. But maybe sometimes no one wants to take that.
 
 [01:03:28] Art Bell:  
-But it's right. It's happening again, right before our eyes, right now. And so
+But it's right. It's happening again, right before our eyes, right now.
 
 [01:03:35] Tom Carey:  
-That's good to hear from our perspective.
+And so that's good to hear from our perspective.
 
 [01:03:37] Art Bell:  
 Well, I guess so. I guess so. Tell me how you managed to get it in your book. Your book came out how long ago?
@@ -1345,11 +1345,14 @@ So yeah. Okay. Fine. Let's keep that private. John, thank you so very much.
 [02:09:26] Caller 9 (John):  
 Well, thank you for all your work, and and you too, Mr. Carey, and keep it up.
 
-[02:09:30] Art Bell:  
+[02:09:30] Tom Carey:  
 My pleasure.
 
-[02:09:31] Caller 9 (John):  
-Nice talking to you. Nice to talk to you, please. Thank you, sir.
+[02:09:31] Tom Carey:  
+Nice talking to you.
+
+[02:09:32] Caller 9 (John):  
+Nice to talk to you, please. Thank you, sir.
 
 [02:09:34] Art Bell:  
 Wow. All right, to Carol in Claremont, California. You're on with Tom.
@@ -1637,10 +1640,10 @@ Good morning, Art. Good morning, Tom. My name's Ed. Hey, show tonight. Thank you
 Oh, Richard Weaver or
 
 [02:32:40] Caller 16 (Ed):  
-I don't know. Yeah, bunch of decorations on his lapel. A lot of fruit salad, and she was interviewing him, and he was telling her about how the the dummies were found on Roswell, and that they the people the locals mistook the dummies for being aliens, and you know Joan Lunden even looked at him and said, " But excuse me, General Roswell, the dummies were part of the alleged Project Mogul, which took place in 1954, and Roswell was in 1947." And with a straight face, this general looked at her and he said, " Well, you know those old people-they get 1947 and 1954 confused." He said this on national television, and I taped it at the time. A lot of the media was like belittling the people that were celebrating the 50th anniversary. Yeah, of course.
+I don't know. Yeah, bunch of decorations on his lapel. A lot of fruit salad, and she was interviewing him, and he was telling her about how the the dummies were found on Roswell, and that they the people the locals mistook the dummies for being aliens, and you know Joan Lunden even looked at him and said, " But excuse me, General Roswell, the dummies were part of the alleged Project Mogul, which took place in 1954, and Roswell was in 1947." And with a straight face, this general looked at her and he said, " Well, you know those old people-they get 1947 and 1954 confused." He said this on national television, and I taped it at the time. A lot of the media was like belittling the people that were celebrating the 50th anniversary.
 
 [02:33:31] Tom Carey:  
-Yes, they were.
+Yeah, of course. Yes, they were.
 
 [02:33:32] Caller 16 (Ed):  
 I'm going to watch it for it again. Now, my question is, I don't know if you've ever interviewed one of the daughters, one of the firemen that was a guest on at the time in the media, said that they were roughhoused by the MPs that were on the scene.
