@@ -584,7 +584,13 @@ Oh, oh, really?
 About the sun and the sun being a problem and the sun getting restless.
 
 [00:48:38] Art Bell:  
-Well, it's doing all that. It is doing all. I'm here to tell you, Whitley. I've been a ham operator all my life. I've watched the sun up cycles, down cycles, up cycles. I've been with it all the way. I study it, and there's never, never Whitley. Not in our history keeping of what the sun has done. Has it done what it's doing now? No way. We're Whitley. We're at solar maximum now. We're at numbers three indexes at 330. I saw the A count at 180 yesterday. Now, these kind of numbers are beyond even what you might get during a solar max, and we're getting it now. Years down line, I'm telling you, it's not years down line.
+Well, it's doing all that.
+
+[00:48:39] Whitley Strieber:  
+It is doing all that.
+
+[00:48:40] Art Bell:  
+I'm here to tell you, Whitley. I've been a ham operator all my life. I've watched the sun up cycles, down cycles, up cycles. I've been with it all the way. I study it, and there's never, never Whitley. Not in our history keeping of what the sun has done. Has it done what it's doing now? No way. We're Whitley. We're at solar maximum now. We're at numbers three indexes at 330. I saw the A count at 180 yesterday. Now, these kind of numbers are beyond even what you might get during a solar max, and we're getting it now. Years down line, I'm telling you, it's not years down line.
 
 [00:49:16] Whitley Strieber:  
 And you know the monthly graph of solar activity is going to take a huge jump up in October, completely out of the scale. It isn't. It isn't something that's understood either, really.
