@@ -1826,7 +1826,13 @@ You don't remember the they released a long tethered line from a satellite, actu
 That's really interesting. And you know what he said about the sun's magnetic field now decreasing. If it's true that our rotation in the magnetic field of the sun is what's creating our own magnetic field on the Earth, as the sun's magnetic field decreases, our magnetic field then would also decrease to zero when the Earth, when the sun, if the sun should have its magnetic field to stop.
 
 [02:34:07] Gregg Braden:  
-I believe that's precisely what we're seeing. And tonight, you know, five hours has gone by very quickly, and we've spoken of the Earth. The reality is that the rest of our solar system is going through this shift, and I think that's one of the reasons NASA has sent so many interplanetary probes in 1997. We're witnessing these changes on many other planets, not just the Earth.
+I believe that's precisely what we're seeing.
+
+[02:34:09] Art Bell:  
+And tonight, you know, five hours has gone by very quickly, and we've spoken of the Earth.
+
+[02:34:14] Gregg Braden:  
+The reality is that the rest of our solar system is going through this shift, and I think that's one of the reasons NASA has sent so many interplanetary probes in 1997. We're witnessing these changes on many other planets, not just the Earth.
 
 [02:34:31] Art Bell:  
 By the way, it's interesting because it was brought up last night. If I can find the paper here, they have just rescheduled the Lunar Prospector, which is designed for a very low polar orbit investigation of the Moon, and they had not had a launch date for it. Now we have 6 January of '98 as a launch date for the Lunar Prospector. I thought a lot of people out there might want to know that it was just now announced. West of the Rockies, you're on the air with Gregg Braden. Hello.
