@@ -1091,7 +1091,7 @@ Right?
 And we perceive motion as we zip through them, and that motion operates according to the perceived laws of physics because each universe differs from the next only by the slightest quantum change.
 
 [01:37:26] Art Bell:  
-All right, then in what manner are people able to do? I don't know things like remote viewers do. Things like the lady down in New Orleans we talked about. How are they able to learn to manipulate their and navigate their way through these universes to obtain or to reach their goal?
+All right, then in what manner are people able to do (I don't know) things like remote viewers do, things like the lady down in New Orleans we talked about? How are they able to learn to manipulate their and navigate their way through these universes to obtain or to reach their goal?
 
 [01:37:50] M. R. Franks:  
 Because their consciousnesses are better developed. We all have it in us. Even the Lord himself said, if your faith is strong enough, you can move the mountain. Not if your faith is strong enough, I'll move it for you. He said, if your faith is strong enough, you can move the mountain. They have an unusual amount of confidence and faith in their ability to move that mountain.
@@ -1304,13 +1304,10 @@ Is a minimalist book, and therefore one that I wanted to be easy on people's wal
 Yeah, I'm curious, Professor. Did you when you said you were in New Orleans, did you actually go out and study the paranormal? Did you go to people who practiced voodoo and talk to them?
 
 [01:56:54] M. R. Franks:  
-Oh yes, I talked with them.
+Oh yes, I talked with them at great length.
 
 [01:56:55] Art Bell:  
 And what did you?
-
-[01:56:56] M. R. Franks:  
-Great length.
 
 [01:56:56] Art Bell:  
 And yes, and what did you find when you went and had these conversations. What did you discover?
