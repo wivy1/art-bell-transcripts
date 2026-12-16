@@ -1406,7 +1406,7 @@ Hi, Jack. Mr. Steiger.
 Yes.
 
 [01:44:25] Caller 7 (Jack):  
-I have. I'm wondering if your familiarity with an author by the name of Brant B R A N D T Kyle from Berkeley, California, published The War in Heaven, 1989, Stone Press called SR Press. He, like yourself, has a - an attention toward - addresses the importance of attention and manifestation and how it empowers the manifestation.
+I have. I'm wondering if your familiarity with an author by the name of Brant B R A N D T Kyle from Berkeley, California, published The War in Heaven, 1989, his own press called S.R. Press. He, like yourself, has a - an attention toward - addresses the importance of attention and manifestation and how it empowers the manifestation.
 
 [01:44:47] Unknown Speaker 5:  
 Mm-hmm.
