@@ -1961,10 +1961,10 @@ Yeah. Would the effects neutralize? Interesting question, Doctor.
 I haven't done experiments like that, and the closest I can think of experiments of that sort have been pairs of people who were assigned to work with a random number generator, and generally what it happens is that unless the pair is considered a coherent pair, sometimes we call it a bonded pair, where we are reasonably sure that they're in alignment. And what happens is the equivalent of wave interference, so you end up with nothing.
 
 [02:25:07] Art Bell:  
-So then the answer to her question is perhaps yes. It would cancel out.
+So then the answer to her question is perhaps yes.
 
 [02:25:11] Dean Radin:  
-That seems to be what would happen. Yes. Either that, or in terms of a plant, you get a very very confused plant.
+It would cancel out. That seems to be what would happen. Yes. Either that, or in terms of a plant, you get a very very confused plant.
 
 [02:25:17] Art Bell:  
 Are you aware of the experiment she discussed with regard to the seeds?
