@@ -326,13 +326,19 @@ Would you cue that one up, please?
 Okay. I'll give the one about you what you said. Okay. Here we go. This is what you said, and then I want to play one at the end too. Okay. Well, here we go.
 
 [00:22:18] Art Bell:  
-Well, let's begin by finding out whether you're using this line properly or not. Barely hear it. Okay. Did you hear it? I can barely. You need more audio. I can barely hear it.
+Well, let's begin by finding out whether you're using this line properly or not. Barely hear it.
+
+[00:22:23] Caller 1 (Ken):  
+Okay. Did you hear it?
+
+[00:22:25] Art Bell:  
+I can barely. You need more audio. I can barely hear it.
 
 [00:22:27] Caller 1 (Ken):  
-Oh boy. I asked you if
+Oh boy.
 
 [00:22:29] Art Bell:  
-You had your audio straight. Remember,
+I asked you if you had your audio straight. Remember?
 
 [00:22:31] Caller 1 (Ken):  
 I had it, but there's no harm. I mean, I thought. Well, let me play with it. Can you raise the volume on the audio? Could you raise your on your end, Art?
