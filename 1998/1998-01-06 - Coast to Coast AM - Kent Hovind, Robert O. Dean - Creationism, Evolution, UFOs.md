@@ -1460,10 +1460,16 @@ All right. Well, sounds like you'll get agreement here, Bob.
 Well, it's not only interesting to hear that caller because he's obviously somebody who's done his homework. I spoke to Zecharia about four weeks ago up in Phoenix, and he flatly tells me that the Anunnaki are back. He believes that they have reactivated their bases on Mars, and as a matter of fact, the Russian Phobos mission actually photographed an active facility up there that came across in the infrared very clearly. It's obviously generating a lot of heat, and it's under the Zecharia is convinced it is the Anunnaki again. You know there was also convinced that the Anunnaki are probably the ones that look very much like us, not the lizards.
 
 [01:58:42] Art Bell:  
-There was also, Bob, a photograph taken at the very last second before destruction of a Russian probe to Mars of a gigantic craft. I mean, this thing snapped it just before there was either a collision or it was destroyed or whatever.
+There was also, Bob, a photograph taken at the very last second before destruction of a Russian probe to Mars of a gigantic craft. I mean, this thing snapped it just before there was either a collision or it was destroyed or whatever. A Russian probe.
 
 [01:59:03] Robert O. Dean:  
-A Russian probe. Yeah, that picture does exist out there. Well, there's a couple of photographs. I got a copy from Marina, the lady cosmonaut that's been outspoken about this, and one thing they photographed was roughly 16 kilometers long. Yeah. The other photograph that the Phobos mission took was of a gigantic shadow on the surface of Mars, of a streamlined, enormous object that apparently was casting a tremendous shadow, and they photographed that on the surface. So this is part of some of the material that we've got in this video we've put together. And if I can tell you that one more time,
+Yeah.
+
+[01:59:05] Art Bell:  
+That picture does exist out there.
+
+[01:59:07] Robert O. Dean:  
+Well, there's a couple of photographs. I got a copy from Marina, the lady cosmonaut that's been outspoken about this, and one thing they photographed was roughly 16 kilometers long. Yeah. The other photograph that the Phobos mission took was of a gigantic shadow on the surface of Mars, of a streamlined, enormous object that apparently was casting a tremendous shadow, and they photographed that on the surface. So this is part of some of the material that we've got in this video we've put together. And if I can tell you that one more time,
 
 [01:59:43] Art Bell:  
 You may indeed. You have videos. 1-888-338-8581.
