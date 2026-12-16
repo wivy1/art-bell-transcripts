@@ -517,10 +517,10 @@ No need of faith. You conclude.
 I'm sorry.
 
 [00:45:29] Malachi Martin:  
-Therefore, you conclude there's no need for
+Therefore, you conclude there's no need for faith.
 
 [00:45:31] Edward A. Dames:  
-Faith. And personally, only personally, Father. Of course, I know. I know what you're saying is. And I'm I I I'm quite sure that you would not only take exception to that, but you could give me some good cases.
+And personally, only personally, Father. Of course, I know. I know what you're saying is. And I'm I I I'm quite sure that you would not only take exception to that, but you could give me some good cases.
 
 [00:45:44] Malachi Martin:  
 No, not not exception. I don't it. I have no sort of horror or sudden say, oh my God! I have no reaction like that. I'm just fascinated by it all for the moment.
