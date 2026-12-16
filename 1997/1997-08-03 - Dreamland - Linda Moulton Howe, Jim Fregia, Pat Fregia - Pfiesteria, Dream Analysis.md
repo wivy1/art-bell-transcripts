@@ -28,49 +28,49 @@ Darn.
 [00:09:09] Linda Moulton Howe:  
 I would say that from the Air Force's third effort this summer to explain away the alleged Roswell, New Mexico crash of a flying disc with bodies as dummies dropped from weather balloons, to this CIA admission of federal deception about UFOs, it seems to me that the only truth revealed is a chronic pattern of government knowledge and cover-up. Government knowledge and cover-up also extends to the deterioration of our environment and political denials that anything is seriously wrong. Other headlines this week included sea otters decline on Central California coast worries biologists. Viral infections found in manatees on Florida's Gulf Coast again, and state investigating why fish are dying off in South Florida. And after my report last week about the continuing and increasing problem of the Pfiesteria dinoflagellate in North Carolina estuaries, I have received dozens of faxes and calls from people upset with North Carolina's political efforts to contain and deny the sad implications for fish and human health. Last week, Dr. JoAnn Burkholder, the botanist who discovered Pfiesteria, described her own debilitation from breathing its toxins. Now she cannot run or do physical exercise without developing bronchitis and twice she has had pneumonia. One man who called me after my report last week also has breathing problems. His name is Andrew Lee Heron of Carolina Beach, North Carolina. Mr. Heron is 62 years old and made a living with his brother-in-law gathering clams from the estuaries. He was strong enough to drag heavy rakes along the bottom of the river for nine hours a day gathering clams until the summer of 1995, when he and his brother-in-law decided to try a different clamming method. Here is Andrew Lee Heron.
 
-[00:11:12] Andrew Lee Heron:  
+[00:11:12] Andrew Lee Heron (recording):  
 And a lot of the people clam on sandbars with little small race, but he said you can get out here when the tide goes down, and it's about a foot deep or foot and a half, you know, long enough to where you can float on top of the water on your stomach, and your hands still reach the bottom, and you just swirl your hands all around in that mud, and then them clams is all in that soft mud. But said you have to float in there and float out because if you try to stand up, you sink down in the mud, you know. And so I started doing that, and after about a week or about a week of that, all of a sudden I wasn't doing too much no more. Just started getting a walk couldn't breathe, and everything, and it was getting worse. And about a week later, I went up to the doctors, and they gave me some X-rays, X-rayed my lungs, said I had infection in my lungs, and I was shut down. In just a few days' time, I was from the strongest person you ever seen to watch them do anything. It's really terrible. I haven't worked any at all in the past year and a half.
 
 [00:12:07] Linda Moulton Howe:  
 The pollution of the Neuse and Pamlico rivers in North Carolina, and the impact on human health, is of such serious concern that 140 medical doctors from the New Bern, North Carolina area, signed a petition a few months ago calling for cleanup of the waters, and sent it with a letter to Vice President Al Gore and to Governor James Hunt of North Carolina. So far, the doctors have not received any response from Vice President Gore, who is supposed to be a champion of environmental concerns. Governor Hunt denies there is any real problem. One of the medical doctors is asking for federal and state action to clean up North Carolina's rivers. Is Dr. Chris Delaney from New Bern, who has a private medical practice in rehabilitation and wounds. This is what Dr. Delaney told me today.
 
-[00:12:58] Chris Delaney:  
+[00:12:58] Chris Delaney (recording):  
 I will tell you that I have seen state officials, as recently as two weeks ago, have the audacity and the disgraceful lack of professionalism to stand on television and on public stages in this area and deny that there is even a question of possible illness from the river. And that's ludicrous. That's despicable because the fact that you and I are having this question is de facto evidence that there is a question, and their denial that no one has ever come forward and claimed to have been made ill by the river is a blatant lie. And if it's not a lie, then it's a commentary that a journalist can so easily find two or three or four people who feel that they've been made ill by this or some other pathogen, and the state bureaucrats seem completely unaware of it. The question of hysteria is a secondary one for us. If it's causing people to be ill, and that's a sudden change in or behavior, if you will, then the question must surely be why. The physicians in this community, I think, are more of a feeling that Pfiesteria is is is a symptom of the disease rather than the disease itself. In other words, it's the canary in the mine shaft that's warning us that the pollution load on this river is so excessive that that the ecosystem is changing. And then surely you don't need to be a physician or state bureaucrat; you just need to be somebody with common sense to know that that's going to have potential health risks for the people. Right, and that's the role of myself as one of this large group of people, this large group of physicians, who have no personal agenda. You know, as you look at this, you got to look where everybody's coming from, and I have found that the response of the state bureaucrats is is just despicable, and clearly their motives are impure. On the other, the condition of the river is in clear decline. Anybody can see it. People around here are familiar with it. That's why you're getting calls. Everybody seems to know about it except for the state officials, who are charged with responsibility of actually doing anything. And aside from trying to say that everybody who says there's anything wrong with the rivers is crazy, and some grant money around in the hopes that this will shut everybody up for five years or so. I have not seen them do one single thing to reduce one pound of nitrogen, one ounce of feces, one gram of industrial runoff.
 
 [00:16:03] Linda Moulton Howe:  
 Further south in the ocean near Pompano Beach, Florida, tropical fish are sick and dying in the reefs where tourists dive and where human sewage is piped out to sea. Mike Halpern has a diving boat and has worked on the reef for 30 years. He has been so alarmed that he called state authorities, who have collected fish to study and have already reported there is quote a significant problem unquote. Halpern talked to me about what's happened so far.
 
-[00:16:31] Mike Halpern:  
+[00:16:31] Mike Halpern (recording):  
 People were coming up and saying that they were seeing more dead fish. I'd say on the whole, about 10, 10 to 15 dead fish per dive. Just one species or one type of sponge or one this or that. It was all seemed to be all kinds of fish across the board. Anything that had fins seemed to be sick down there. Finally, I started seeing dead fish on the surface. Since I'm the captain of the boat, I don't get to go down a whole lot. I just have to depend on the eyes and ears of the divers that are down there. So now I'm seeing dead fish for myself on the surface, floating around, which is real unusual. Some of them are half dead. Some of them are fully dead. They're sitting there with their fins laying on their sides, with their fins flapping on the surface, and this is pretty discon-you know-disheartening to me. I hate to see, you know, fish suffer and animals suffer, and here they are all over the ocean like this. I've never seen anything like this before. I've been diving here for 30 years. I was born here in Southport, and I've been diving for 30 years here, and I've never seen anything quite like this. So
 
-[00:17:34] Linda Moulton Howe:  
+[00:17:34] Linda Moulton Howe (recording):  
 Now, when you look at these lesions, can you describe for us what you're seeing?
 
-[00:17:40] Mike Halpern:  
+[00:17:40] Mike Halpern (recording):  
 Well, the lesions are how would you describe it? You know, from the mouth back to the end of the fish, running horizontally throughout the fish. Some of their fins are destroyed, and the lesions are pretty striking. Are
 
-[00:17:58] Linda Moulton Howe:  
+[00:17:58] Linda Moulton Howe (recording):  
 They round sores that are bleeding?
 
-[00:18:01] Mike Halpern:  
+[00:18:01] Mike Halpern (recording):  
 No, they're not ulcerated. They're just lesions, great white lesions throughout the fish, going like I said, you know, going from like the mouth to the tail.
 
-[00:18:11] Linda Moulton Howe:  
+[00:18:11] Linda Moulton Howe (recording):  
 And so these lesions are not open and bleeding.
 
-[00:18:15] Mike Halpern:  
+[00:18:15] Mike Halpern (recording):  
 Not that I can, you know, again I'm basing this on what I can see from the bridge down and what I see from the fish when they hand them up to me, and what they're telling me. The divers are you know telling me from down below.
 
-[00:18:26] Linda Moulton Howe:  
+[00:18:26] Linda Moulton Howe (recording):  
 Now have you or the divers or the scientists seen these long white lesions on fish before?
 
-[00:18:32] Mike Halpern:  
+[00:18:32] Mike Halpern (recording):  
 No, never have. They scientists probably have, but I've never seen anything quite like this. I've been trying to do a wake up call for a lot of the scientists here for years, working with the Ocean Watch Foundation down here and the DNR, we've been trying to bring to their attention this problem with all the algae, especially close to the sewage outfall pipe here in Pompano Beach. It's generally we have a north current out here most of the time, about I'd say 70 percent of the time off the shore here, and it just so happens that north of the sewage outfall pipe on one of our reefs is that reef is just heavily laden with this algae. So it's definitely related to the sewage outfall pipe, the algae. Now, if the algae is related to the lesions on the fish and their fish kill, that's a different story. They need to try to make that link or see if that's what is the case and what is the cause.
 
-[00:19:24] Linda Moulton Howe:  
+[00:19:24] Linda Moulton Howe (recording):  
 Right, because it's like dominoes. If they've got a process where sewage is going out into the ocean, partially treated or treated, and then it is creating these massive red algae that are, in fact, causing these lesions in the fish. You can't stop one without stopping the other.
 
-[00:19:43] Mike Halpern:  
+[00:19:43] Mike Halpern (recording):  
 Right.
 
 [00:19:45] Linda Moulton Howe:  
