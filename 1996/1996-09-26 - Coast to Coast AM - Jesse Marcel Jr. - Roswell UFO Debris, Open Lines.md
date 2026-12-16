@@ -572,10 +572,10 @@ What drove you to become a doctor?
 Well, I guess partly family pressure. My uncle was a doctor, and you know, I wanted to go in one of the fields of sciences. Actually, I was more interested in physical sciences like physics and chemistry. But but because of, I have to admit, pressures from the family, I went into medicine. I was interested in aviation or going into physics, and but I ended up in medicine.
 
 [00:31:34] Art Bell:  
-Interesting. If you had to do it all over again, would you change that direction and instead move toward the sciences? Do you
+Interesting. If you had to do it all over again, would you change that direction and instead move toward the sciences, do you think?
 
 [00:31:39] Jesse Marcel Jr.:  
-Think? I think I would. Yes, I definitely stay with the physical sciences.
+I think I would. Yes, I definitely stay with the physical sciences.
 
 [00:31:45] Art Bell:  
 Otherwise, what kind of man was your father? A good. Was it a good, solid family relationship?
