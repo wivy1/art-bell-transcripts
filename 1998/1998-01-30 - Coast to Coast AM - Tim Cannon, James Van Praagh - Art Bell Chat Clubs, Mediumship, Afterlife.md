@@ -1796,7 +1796,7 @@ Yeah.
 And then I started not seeing anything, but I would still feel conversations from other people, other beings.
 
 [01:42:16] James Van Praagh:  
-Yes, they didn't lose it completely.
+Yes, you didn't lose it completely, I don't think.
 
 [01:42:17] Caller 8 (Judy):  
 No, I didn't. I kept that part of it. And then when I was about, I guess, 25 or 26 years old, another phase, I guess you'd call it, started in, and I started hearing one particular voice, and I kind of think he's maybe like my guide.
