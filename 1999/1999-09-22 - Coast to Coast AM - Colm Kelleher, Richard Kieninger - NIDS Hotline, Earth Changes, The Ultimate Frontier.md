@@ -369,7 +369,13 @@ Ah, it predicts all of these terrible things that we talk about frequently. Eart
 Yes,
 
 [00:45:33] Art Bell:  
-Earth changes. Right, things that would just kind of naturally go along with those changes, right? Social and political upheavals, that kind of thing. Obviously, in fact, we saw it just happen with the threat of an oncoming hurricane, which of course did devastate Carolina and parts of Virginia, but even in the areas, it was really interesting to watch. Richard, I'm sure you watched it, didn't you?
+Earth changes. Right.
+
+[00:45:34] Richard Kieninger:  
+Things that would just kind of naturally go along with those changes.
+
+[00:45:38] Art Bell:  
+Right? Social and political upheavals, that kind of thing. Obviously, in fact, we saw it just happen with the threat of an oncoming hurricane, which of course did devastate Carolina and parts of Virginia, but even in the areas, it was really interesting to watch. Richard, I'm sure you watched it, didn't you?
 
 [00:45:56] Richard Kieninger:  
 Yeah, I've seen certain sections of it.
@@ -381,7 +387,13 @@ Yeah, as hurricane was, hurricane approached Florida. Millions of people, more p
 Yes, definitely a much smaller scale. But the May 5th, 2000, it's a slide of the entire crust of the Earth relative to the core to a new position.
 
 [00:46:39] Art Bell:  
-That's quite a statement to make. Now, it's a rather bumpy ride, I would think. May 5th, 2000 is a day, if I have my memory correctly registering, when the planets will align. Isn't that right?
+That's quite a statement to make.
+
+[00:46:42] Richard Kieninger:  
+Now, it's a rather bumpy ride, I would think.
+
+[00:46:44] Art Bell:  
+May 5th, 2000 is a day, if I have my memory correctly registering, when the planets will align. Isn't that right?
 
 [00:46:57] Richard Kieninger:  
 That's correct.
