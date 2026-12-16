@@ -10,193 +10,193 @@ Welcome to Dreamland, a program dedicated to an examination of areas in the huma
 [00:01:41] Linda Moulton Howe:  
 Well, hi, Art. And following up your Friday marathon, as the whole country knows by now, that Friday evening, November fourteenth, between 9:12 and 9:15 p.m. Pacific Standard Time, hundreds of residents in Washington and Oregon reported seeing a huge flash of light, followed by what some compared to a Fourth of July fireworks explosion. And in fact, there were eyewitness reports in Canada as well. Some people even captured the event on videotape, and the bright objects have been shown on TV news yesterday and today in Canada and the United States. Police, fire, and sheriff's offices were contacted for an explanation, and here's an example of one sheriff's dispatcher response.
 
-[00:02:30] Sheriff's Dispatcher:  
+[00:02:30] Sheriff's Dispatcher (recording):  
 All right. Right, we did get calls, and we were advised it was a meteor shower.
 
 [00:02:37] Linda Moulton Howe:  
 But one man who disagreed with the meteor explanation should know he was an eyewitness to the entire event, and is president of the Royal Astronomical Society of Canada, based in Vancouver, BC. Ken Henriksen estimates he has spent 400 hours skygazing, and told me:
 
-[00:02:55] Ken Henriksen:  
+[00:02:55] Ken Henriksen (recording):  
 Yeah, but it was 100%. It was not a meteor storm.
 
-[00:02:58] Linda Moulton Howe:  
+[00:02:58] Linda Moulton Howe (recording):  
 100% that it wasn't a meteor storm?
 
-[00:03:02] Ken Henriksen:  
+[00:03:02] Ken Henriksen (recording):  
 Yeah, there was no way that it was a meteor storm.
 
-[00:03:03] Linda Moulton Howe:  
+[00:03:03] Linda Moulton Howe (recording):  
 What were you doing that caused you to be able to see this?
 
-[00:03:08] Ken Henriksen:  
+[00:03:08] Ken Henriksen (recording):  
 Oh, it's a beautiful night. I was out walking my dog, of all things, and I had walked away from it. I was behind a building from it, and whatever reason the dog didn't come, I turned around to go get him, and I looked up, and it just flashed and appeared, and then just shot straight down towards the horizon, and then it traveled about halfway down the sky, almost in a straight line down, very slowly, and then broke up about halfway.
 
-[00:03:34] Linda Moulton Howe:  
+[00:03:34] Linda Moulton Howe (recording):  
 How many pieces?
 
-[00:03:34] Ken Henriksen:  
+[00:03:34] Ken Henriksen (recording):  
 Thirty-six.
 
-[00:03:35] Linda Moulton Howe:  
+[00:03:35] Linda Moulton Howe (recording):  
 Thirty-six pieces. You could count them?
 
-[00:03:38] Ken Henriksen:  
+[00:03:38] Ken Henriksen (recording):  
 Why, 45 seconds is a long time.
 
-[00:03:40] Linda Moulton Howe:  
+[00:03:40] Linda Moulton Howe (recording):  
 So you were able to watch this for 45?
 
-[00:03:42] Ken Henriksen:  
+[00:03:42] Ken Henriksen (recording):  
 Oh, it was stunning. It was stunning. It took 30 seconds before it broke, so it was, you know, a total of just over a minute, a minute and a quarter.
 
-[00:03:49] Linda Moulton Howe:  
+[00:03:49] Linda Moulton Howe (recording):  
 And you watched that whole thing, and the color was-
 
-[00:03:52] Ken Henriksen:  
+[00:03:52] Ken Henriksen (recording):  
 It was white, white, white, and it left. I don't even know how to describe it. Just streamers of almost like diamond dust on black felt.
 
-[00:04:03] Linda Moulton Howe:  
+[00:04:03] Linda Moulton Howe (recording):  
 And from your point of view as president of the Astronomical Society in Vancouver, why was this not a meteor shower?
 
-[00:04:11] Ken Henriksen:  
+[00:04:11] Ken Henriksen (recording):  
 Well, one is it came in as a solid body that broke up. And I've seen bolides before, big bright bolides. This was close. This was very close. And it just didn't have that characteristic look to it, and it was traveling much too slow. Like I said, the first half took maybe 30 seconds, and the second half took about 45 seconds from the point it broke, started to break up. It was actually decelerating as it was breaking up. There's no way that would have been a bolide. It would have been coming to get that far into the atmosphere. It would have been coming pretty fast. Wouldn't have lasted more than three to ten seconds.
 
-[00:04:46] Linda Moulton Howe:  
+[00:04:46] Linda Moulton Howe (recording):  
 And what you saw with your own eyes lasted about 45 seconds, falling down from the sky.
 
-[00:04:51] Ken Henriksen:  
+[00:04:51] Ken Henriksen (recording):  
 Yeah, the first 30 degrees of it, the first half of it, before it broke up, was about 20 to 30 seconds, and then about halfway down the sky in the north, that's when it started to break up. And after the breakup, it was another 45 seconds before it made landfall.
 
-[00:05:07] Linda Moulton Howe:  
+[00:05:07] Linda Moulton Howe (recording):  
 In the Vancouver area?
 
-[00:05:09] Ken Henriksen:  
+[00:05:09] Ken Henriksen (recording):  
 In the Vancouver area. It missed the city by about 50 kilometers, I'd say.
 
-[00:05:12] Linda Moulton Howe:  
+[00:05:12] Linda Moulton Howe (recording):  
 But it wouldn't have gotten all the way to the Idaho border?
 
-[00:05:16] Ken Henriksen:  
+[00:05:16] Ken Henriksen (recording):  
 No, this was north of Vancouver.
 
-[00:05:18] Linda Moulton Howe:  
+[00:05:18] Linda Moulton Howe (recording):  
 Right, and there was-
 
-[00:05:19] Ken Henriksen:  
+[00:05:19] Ken Henriksen (recording):  
 Yeah, but you would have seen it for 500 miles south.
 
-[00:05:23] Linda Moulton Howe:  
+[00:05:23] Linda Moulton Howe (recording):  
 Well, there are some confusing reports of red objects in formation.
 
-[00:05:28] Ken Henriksen:  
+[00:05:28] Ken Henriksen (recording):  
 They saw close enough to the horizon, just like just the atmospheric diffraction, meaning that the air moving and the water inside the air would have been lensing the light. So you would have been getting reds and blues and all kinds of strange colors.
 
 [00:05:40] Linda Moulton Howe:  
 Those red objects in formation that I mentioned to the astronomer came from a report that Peter Davenport at the UFO Reporting Center in Seattle received from Tonasket, Washington, in the Okanogan National Forest. Tonasket is almost in the center of Washington and not far from the Canadian border, east and a little south of Vancouver, not north, as the astronomer saw the debris falling. Perhaps the object seen through the lower atmosphere might have looked red to witnesses in Tonasket, or possibly there was something else moving in the sky further east. Here's what the Okanogan County Sheriff's dispatcher told me when I called.
 
-[00:06:19] Okanogan County Sheriff's Dispatcher:  
+[00:06:19] Okanogan County Sheriff's Dispatcher (recording):  
 That it appeared to be- well, matter of fact, I'll read you what I have.
 
-[00:06:22] Linda Moulton Howe:  
+[00:06:22] Linda Moulton Howe (recording):  
 Thank you.
 
-[00:06:24] Okanogan County Sheriff's Dispatcher:  
+[00:06:24] Okanogan County Sheriff's Dispatcher (recording):  
 Unidentified red lights flying in a formation through the county in a northward direction. That's it.
 
-[00:06:33] Linda Moulton Howe:  
+[00:06:33] Linda Moulton Howe (recording):  
 And you're reading from what?
 
-[00:06:34] Okanogan County Sheriff's Dispatcher:  
+[00:06:34] Okanogan County Sheriff's Dispatcher (recording):  
 I'm reading from our main file list.
 
-[00:06:38] Linda Moulton Howe:  
+[00:06:38] Linda Moulton Howe (recording):  
 And how many people called in with that description?
 
-[00:06:41] Okanogan County Sheriff's Dispatcher:  
+[00:06:41] Okanogan County Sheriff's Dispatcher (recording):  
 I don't have that precise information,
 
-[00:06:44] Linda Moulton Howe:  
+[00:06:44] Linda Moulton Howe (recording):  
 But more than half a dozen?
 
-[00:06:47] Okanogan County Sheriff's Dispatcher:  
+[00:06:47] Okanogan County Sheriff's Dispatcher (recording):  
 I somewhere right at that number.
 
-[00:06:50] Linda Moulton Howe:  
+[00:06:50] Linda Moulton Howe (recording):  
 And the color was definitely described as red.
 
-[00:06:54] Okanogan County Sheriff's Dispatcher:  
+[00:06:54] Okanogan County Sheriff's Dispatcher (recording):  
 It says red.
 
 [00:06:55] Linda Moulton Howe:  
 I also called the North American Aerospace Defense Command, known as NORAD, that works with the U.S. Space Command in Colorado Springs, Colorado. Their job is to monitor, track, and catalog over 8,000 man-made objects orbiting Earth, ranging from satellites to rocket launch debris. Scott Johnson in the Public Affairs Office told me NORAD had tracked what exploded over Vancouver.
 
-[00:07:20] Scott Johnson:  
+[00:07:20] Scott Johnson (recording):  
 An SL-12 Russian rocket body. The launch was conducted on the twelfth of November. This is the spent rocket body that comes off the booster, and it orbits for a while, for a few days, and it came back in and burned up.
 
-[00:07:38] Linda Moulton Howe:  
+[00:07:38] Linda Moulton Howe (recording):  
 Was NORAD tracking this Russian?
 
-[00:07:42] Scott Johnson:  
+[00:07:42] Scott Johnson (recording):  
 Yes, we monitor and track and catalog over 8,000 man-made objects in space.
 
-[00:07:49] Linda Moulton Howe:  
+[00:07:49] Linda Moulton Howe (recording):  
 And how long had you been monitoring, waiting for it to come down?
 
-[00:07:54] Scott Johnson:  
+[00:07:54] Scott Johnson (recording):  
 Well, a couple of days. We didn't know exactly when it was going to come in, of course, but like I say, that happens so quickly sometimes. It depends on the drag coefficients and all the other things.
 
-[00:08:04] Linda Moulton Howe:  
+[00:08:04] Linda Moulton Howe (recording):  
 And what was like the nature of what people said?
 
-[00:08:07] Scott Johnson:  
+[00:08:07] Scott Johnson (recording):  
 Well, that's basically a bright object coming in and breaking into many pieces over the city of Vancouver. Seattle, of course, saw from a distance to the north, but primarily, most of the calls have come from Vancouver.
 
-[00:08:22] Linda Moulton Howe:  
+[00:08:22] Linda Moulton Howe (recording):  
 And you never got any calls further east.
 
-[00:08:25] Scott Johnson:  
+[00:08:25] Scott Johnson (recording):  
 No, no calls further east. Only calls from Seattle, Vancouver, British Columbia, and Victoria, British Columbia, which is an island right off the coast there, next to Vancouver.
 
-[00:08:36] Linda Moulton Howe:  
+[00:08:36] Linda Moulton Howe (recording):  
 And NORAD tracked the Russian object down to that point?
 
-[00:08:42] Scott Johnson:  
+[00:08:42] Scott Johnson (recording):  
 That's correct, yes.
 
-[00:08:43] Linda Moulton Howe:  
+[00:08:43] Linda Moulton Howe (recording):  
 And anything that went further east is a question mark?
 
-[00:08:48] Scott Johnson:  
+[00:08:48] Scott Johnson (recording):  
 It's a question mark.
 
 [00:08:50] Linda Moulton Howe:  
 I had told Officer Johnson about the Tonasket reports, and he was puzzled. So was Marty Kellogg in Sandpoint, Idaho, around 9:15 p.m. Friday, about the same time that the Russian rocket fell apart. She was driving with her young son when they saw seven glowing white lights in the sky, not moving at all. Marty Kellogg.
 
-[00:09:11] Marty Kellogg:  
+[00:09:11] Marty Kellogg (recording):  
 It wasn't something far away that was moving and could have been an airplane. They were these huge lights in the sky, stationary, not moving.
 
-[00:09:18] Linda Moulton Howe:  
+[00:09:18] Linda Moulton Howe (recording):  
 Were they in a line or?
 
-[00:09:21] Marty Kellogg:  
+[00:09:21] Marty Kellogg (recording):  
 Yes, there was a definite formation. There were four on the top in a straight line, and if you draw four straight circles in a straight line, you have three spaces between the circles, and the bottom were three, and they were in those spaces.
 
-[00:09:38] Linda Moulton Howe:  
+[00:09:38] Linda Moulton Howe (recording):  
 So it was like a formation of four on top and three below, all in a line.
 
-[00:09:43] Marty Kellogg:  
+[00:09:43] Marty Kellogg (recording):  
 You have these seven bright lights, and every time I describe it, I hold my hands up and I hold them up in a circle that's about the size of a large coffee cup saucer. And the one of them, the one on the bottom, the most forward or the most north, had three lights coming out of the middle band of it. One light was blue, one light was red, one light was green, and the light that was coming out of it was kind of like a translucent light. You saw definite color. You know, we can just- Kim and I talked about the color real quickly, but it wasn't like a solid light. It was kind of like putting a drop of food coloring in a glass of water. That sort of translucent color. The others, all the others were just solid globes, except the most southern one on the top was about a third larger than all the others, and it had a tail of light coming out of the top. We looked at it. We talked for a few minutes, and then they were gone.
 
-[00:10:50] Linda Moulton Howe:  
+[00:10:50] Linda Moulton Howe (recording):  
 Well, how did they go?
 
-[00:10:52] Marty Kellogg:  
+[00:10:52] Marty Kellogg (recording):  
 They were just gone. Well, there was no movement. They didn't disappear. They didn't go to the right, go to the left, zoom off. They were gone. It's like if you had seven lights in the sky and you took a switch and you turned off the lights instantaneously. The tail, everything, instantaneously was gone.
 
 [00:11:15] Linda Moulton Howe:  
 About that same time, back west toward Vancouver, in Abbotsford, British Columbia, apparently pieces of the Russian rocket were falling to the ground. The John and Pat Kramer family even heard and felt huge booms.
 
-[00:11:28] Kramer Family Member:  
+[00:11:28] Kramer Family Member (recording):  
 It sounded like almost fireworks, except quite a bit stronger. Like you know, it impacted the walls a little bit more. You know, the percussion. So it was you know fairly strong, and there were about you know maybe four, five, or six booms. And I was just actually talking to my daughter since that phone call, and she saw them in the sky. And we actually the TV station here showed them. They looked like streaks of light with bright spots and sort of like you know, almost like fireworks.
 
 [00:12:03] Linda Moulton Howe:  
