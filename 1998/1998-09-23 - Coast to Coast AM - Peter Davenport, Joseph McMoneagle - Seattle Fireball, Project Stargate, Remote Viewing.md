@@ -1363,7 +1363,7 @@ I agree. We do have a lot of problems, and I think we're guilty for causing quit
 But is there anything in remote viewing itself, in looking at the future, that would suggest which is the case?
 
 [02:03:24] Joseph McMoneagle:  
-Oh yeah, certainly. Regardless of whether you believe it's cyclic or not, in my book, The Ultimate Time Machine, I'm predicting a period of time in the next certainly within the next 75 years that we're going to see significant sea level changes along the coast, which means during full moons, there's going to be water in a lot of people's basements. I don't think that that'll be a disaster in terms of it all happening overnight. That'll certainly affect us economically. You know, there'll probably be $3 to $4 trillion in changes necessary to deal with it.
+Oh yeah, certainly. Regardless of whether you believe it's cyclic or not, in my book, The Ultimate Time Machine, I'm predicting a period of time in the next certainly within the next 75 years that we're going to see significant sea level changes along the coast, which means during full moons, there's going to be water in a lot of people's basements. I don't think that that'll be a disaster in terms of it all happening overnight. That'll certainly affect us economically. You know, there'll probably be $3 trillion to $4 trillion in changes necessary to deal with it.
 
 [02:04:04] Art Bell:  
 Yeah, it's hard, very hard to look, of course, at the long term because we haven't even been monitoring the weather for that long.
