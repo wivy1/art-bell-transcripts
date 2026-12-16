@@ -26,7 +26,7 @@ Well, well, I don't know how much there is to tell. I sort of backed into this w
 I would think a lot of the audience got an opportunity to see that. I did. I remember that The Mystery of the Sphinx. What an incredible program. All right, see, I chewed up the first half hour, so we'll be clear next half hour. Take a rest, and we'll come back and really bite into all of this. Boris Said is my guest. We're going to be talking specifically about the pyramids, what he thinks is inside of, what part he played in the Schor Expedition and why he is now no longer a part of the Schor Expedition. Believe me when I tell you, this will be an interesting evening. Egypt. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:21:06] Art Bell:  
-Once again, you've got to get to my website right away. Now it's beginning to choke a little bit on the traffic, even as much bandwidth as we have. Just be patient. If you get a server not responding message, it will eventually respond. You know what you're hearing right now, don't you? You're hearing Cusco. By the way, I'm going to be interviewing Michael Home when I get back from Egypt. Now back to Boris Said. Boris, welcome back.
+Once again, you've got to get to my website right away. Now it's beginning to choke a little bit on the traffic, even as much bandwidth as we have. Just be patient. If you get a server not responding message, it will eventually respond. You know what you're hearing right now, don't you? You're hearing Cusco. By the way, I'm going to be interviewing Michael Holm when I get back from Egypt. Now back to Boris Said. Boris, welcome back.
 
 [00:21:38] Boris Said:  
 Thank you. I'm here.
