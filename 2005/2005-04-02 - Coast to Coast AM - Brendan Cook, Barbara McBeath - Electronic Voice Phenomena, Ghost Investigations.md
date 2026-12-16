@@ -1677,7 +1677,7 @@ Yeah,
 Yeah,
 
 [02:14:42] Art Bell:  
-No problem. Good, it should work out. Number nine is coming up. I still can't quite shake number seven. I probably. I should tell you all. Brendan called me before the program and said, " Art, you better listen to number seven before we air it, and I said no. Uh huh. I'm not afraid to run anything, as long as it doesn't have you know language I can't run. The disturbing aspect of it wouldn't stop me. So I had not heard it until you all heard it, and I can see why it'll stick with me for a while. All right, number nine.
+No problem. Good, it should work out. Number nine is coming up. I still can't quite shake number seven. I probably. I should tell you all. Brendan called me before the program and said, "Art, you better listen to number seven before we air it," and I said no. Uh huh. I'm not afraid to run anything, as long as it doesn't have you know language I can't run. The disturbing aspect of it wouldn't stop me. So I had not heard it until you all heard it, and I can see why it'll stick with me for a while. All right, number nine.
 
 [02:15:18] Brendan Cook:  
 All right. Well, this one was also obviously recorded in the mental hospital, and you're going to hear me in this clip say, " Okay, what we're going to do is just feed it straight into the sound card." Yeah, I mean, in essence, what you're doing is just cutting out the middleman, so it's going straight in, and we can take it straight back out. And I'm just referring to the microphone that's being hooked up to the laptop, and basically how we're going to extract voices for that night.
