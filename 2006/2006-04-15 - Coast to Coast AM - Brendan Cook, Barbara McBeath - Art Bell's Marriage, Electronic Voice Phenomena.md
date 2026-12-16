@@ -727,10 +727,10 @@ Oh yes, yes.
 How many times then have either one of you heard what later you hear on the recorder with your own ears?
 
 [00:52:57] Brendan Cook:  
-Rarely, but it's happened. It has happened, but very rarely. There was actually a voice we were going to use tonight, and we just decided, you know, this is too low. People aren't going to hear it on the radio. But what happened was Barbara and I were in the basement of a building, and all of a sudden, we just heard this. It sounded like a moaning, and I turned to Barbara. I'm like, " What is that?" Barbara, could be a cow. And I'm like, " Are you sure about that, Barb?" And that just kept going and going and going. And I'm like, " God, that's just a cliched horror movie sound, isn't
+Rarely, but it's happened. It has happened, but very rarely. There was actually a voice we were going to use tonight, and we just decided, you know, this is too low. People aren't going to hear it on the radio. But what happened was Barbara and I were in the basement of a building, and all of a sudden, we just heard this. It sounded like a moaning, and I turned to Barbara. I'm like, " What is that?" Barbara, could be a cow. And I'm like, " Are you sure about that, Barb?" And that just kept going and going and going. And I'm like, " God, that's just a cliched horror movie sound, isn't it?"
 
 [00:53:32] Art Bell:  
-It?" Yeah.
+Yeah.
 
 [00:53:32] Brendan Cook:  
 And I mean, this did pick up on the recording. It just it didn't seem like it was loud enough that you know it would actually come across.
