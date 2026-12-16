@@ -2203,7 +2203,7 @@ Yeah, in a populated area.
 Something like Los Angeles or
 
 [01:51:27] Caller 30 (Sergio):  
-San Francisco. Fish on the streets and stuff like that.
+San Francisco. I picture fish on the streets and stuff like that.
 
 [01:51:32] Art Bell:  
 Fish on the streets.
