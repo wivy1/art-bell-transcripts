@@ -95,7 +95,16 @@ Well, best of luck with that. But unfortunately, for several reasons, the statem
 Now, the papers you mentioned would constitute, in my mind, a test market. In other words, they didn't do this fully nationally. So, if they only did it in three markets, they're testing it for some reason.
 
 [00:15:30] Peter Gersten:  
-I'm trying to find out how many markets had actually appeared, and I'm not sure. They probably are testing it for whatever reason. Alien abductions is becoming more in the public forum. Unfortunately, with this advertisement, it's not in a positive way; it's in a negative way. But I guess any kind of publicity, in a way, is good and you know, quote unquote, good. Perhaps we should investigate and find out how many abductees are smokers. How could we find that out? I have no idea. I would say probably about 90 percent. Well, abductees and astrologists.
+I'm trying to find out how many markets had actually appeared, and I'm not sure. They probably are testing it for whatever reason. Alien abductions is becoming more in the public forum. Unfortunately, with this advertisement, it's not in a positive way; it's in a negative way. But I guess any kind of publicity, in a way, is good and you know, quote unquote, good.
+
+[00:15:51] Art Bell:  
+Perhaps we should investigate and find out how many abductees are smokers.
+
+[00:15:59] Peter Gersten:  
+How could we find that out? I have no idea. I would say probably about 90 percent.
+
+[00:16:05] Art Bell:  
+Well, abductees and astrologists.
 
 [00:16:07] Art Bell:  
 No, that would not make sense. I mean, if they were smokers, then this tobacco company, RJ Reynolds, a big tobacco company, would be deriding their own, and they wouldn't want to do that. They're having enough trouble these days, aren't they?
