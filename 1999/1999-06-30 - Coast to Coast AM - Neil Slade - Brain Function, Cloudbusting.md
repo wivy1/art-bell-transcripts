@@ -361,7 +361,7 @@ Yeah.
 So are you sure that it is not possible that somebody could click their amygdala forward and use it to negative ends?
 
 [00:24:55] Neil Slade:  
-Well, Hitler is a good example because the amygdala switch is like a rheostat. It's not just on or off. It's more like the thermostat on your wall. You can click it. You know, you've got two amygdalas. You've got one in the right hemisphere of your brain, the right side of your brain, and you've got one in the left side of your brain. And these switches are independent, so you can have your right switch click forward and your left switch click backward. Okay, you can control the amount that is flowing in different parts of your brain and it's just not on or off.
+Well, Hitler is a good example because the amygdala switch is like a rheostat. It's not just on or off. It's more like the thermostat on your wall. You can click it. You know, you've got two amygdalas. You've got one in the right hemisphere of your brain, the right side of your brain, and you've got one in the left side of your brain. And these switches are independent, so you can have your right switch click forward and your left switch click backward. Okay, you can control the amount of energy that is flowing in different parts of your brain and it's just not on or off.
 
 [00:25:36] Art Bell:  
 Well, I've got a story here that says, "Ruckus over Time Poll of most influential souls. Some name Hitler. Others want Jesus. Nobody's happy." They're doing this big poll right now.
