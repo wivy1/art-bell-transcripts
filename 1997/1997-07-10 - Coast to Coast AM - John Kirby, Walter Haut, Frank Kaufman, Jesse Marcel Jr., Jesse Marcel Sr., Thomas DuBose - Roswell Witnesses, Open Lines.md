@@ -286,13 +286,13 @@ And the first conversation, the first question was, how did you end up at Roswel
 [00:26:29] Walter Haut (recording):  
 All right. Well, take you back a long way. Out of high school, I went to work for our Donley and Sons Company. Stayed with them for a little while, and I worked for Western Electric. And then I went into the military, became an aviation cadet, spent a year playing that game, and got my commission. And after my commission, I also went through navigation school during that period of time. Came around to El Mexico and went to Bombardier school. After that, I was assigned to a crew and we did a lot of different things, getting ready to go overseas. Went overseas as on Saipan for almost a year, flew 35 missions against Japan. I received a Distinguished Flying Cross, four Air Medals, Purple Heart. After that was over, I came back to the states and figured, well, the rest of my life would be spent nice and peacefully. And I wasn't back in the states for About a couple of months, and I went back to Quadra Line. I dropped the blast gauge instruments into the atomic explosion on Able Day. Came back to Roswell, or other, you know. Came back to Roswell. I liked it here. Resigned my regular commission, and have been here ever since. I was an insurance agent, a real estate broker, art dealer, just a little bit of everything. Had a lot of fun doing most of it, and retired a number of years ago, and just do what I want now.
 
-[00:28:26] John Kirby:  
+[00:28:26] John Kirby (recording):  
 Now, after you came back to Roswell and worked at the base, what was your role there?
 
 [00:28:31] Walter Haut (recording):  
 I well, I was a bombardier navigator by profession, but I my additional duty, which is what I spent most of my time as, was a public relations officer for the base.
 
-[00:28:44] John Kirby:  
+[00:28:44] John Kirby (recording):  
 Now, how did you become a public relations officer? Did you happen to know the base commander, or what was the process by which you got that job?
 
 [00:28:51] Walter Haut (recording):  
@@ -355,7 +355,7 @@ Okay.
 [00:32:26] Walter Haut (recording):  
 Well, it was a very very simple thing. I got a call from Colonel Blanchard and I can't give you an exact time because I don't remember. It was somewhere probably between 10 and 10:30 in the morning. I went up to his office. I'd been called up there. I think the base adjutant called me, and he, after I gave him a highball and all that, said I've got a press release. I want you to take to town and deliver to all the news media.
 
-[00:33:02] John Kirby:  
+[00:33:02] John Kirby (recording):  
 Now, did you write that or did he write that? Did he give you a draft?
 
 [00:33:05] Walter Haut (recording):  
@@ -397,7 +397,7 @@ Exactly. Well, I wanted to find out whether he knew anything other than what he 
 [00:36:08] Walter Haut (recording):  
 I was not privy to any of that information. Just the information that Blanchard gave me to put in a press release.
 
-[00:36:15] John Kirby:  
+[00:36:15] John Kirby (recording):  
 So, did you ever see any debris or bodies associated with this particular incident?
 
 [00:36:20] Walter Haut (recording):  
@@ -409,19 +409,19 @@ You know, one thing that people have talked about is if this was happening, woul
 [00:36:57] Art Bell:  
 Right.
 
-[00:36:59] John Kirby:  
+[00:36:59] John Kirby (recording):  
 Do you remember any increased activity at the time, for example, an unusual number of incoming or outgoing flights or dignitaries?
 
 [00:37:06] Walter Haut (recording):  
 Not really. To me, so many of those things happen on the flight line. If people were coming in the town or were flying in, that was done on the flight line, and my office was quite a distance from it. If it was of any import, I was told about it, and I'd go out with the cameraman and we'd take pictures and do all those things. In essence, I didn't get a lot of that information. If they wanted to publicize, they let me know. If they wanted to keep it quiet, they didn't say anything to me.
 
-[00:37:44] John Kirby:  
+[00:37:44] John Kirby (recording):  
 Do you remember anything happening over the next couple of days as fallout to the event, or did pretty much end on that particular day?
 
 [00:37:50] Walter Haut (recording):  
 Well, I think the only thing that happened beyond that was General Ramey putting out his press release to the effect that it was not a flying disc; it was a weather balloon.
 
-[00:38:06] John Kirby:  
+[00:38:06] John Kirby (recording):  
 Now, were you involved in that release at all?
 
 [00:38:07] Walter Haut (recording):  
@@ -535,7 +535,7 @@ Well, I was assigned to a special unit at Roswell Army Airfield in 1947. I was a
 [00:51:12] Art Bell:  
 There you go.
 
-[00:51:13] John Kirby:  
+[00:51:13] John Kirby (recording):  
 Wasn't that unusual to get reclassified as a civilian and still maintain your operations at the base?
 
 [00:51:18] Frank Kaufman (recording):  
@@ -568,13 +568,13 @@ You would certainly think so. The way the story goes, Art is Frank was at Roswel
 [00:53:49] Frank Kaufman (recording):  
 Well, yeah, the sightings or the blips on the radar actually was noted latter part of June. Well, he was about mid-June and up till July. And it was in July that we were called from Roswell Field to White Sands to view the blips because we had radar, experienced radar people in giving us a radar reading.
 
-[00:54:29] John Kirby:  
+[00:54:29] John Kirby (recording):  
 Why were you personally selected to go to White Sands?
 
 [00:54:33] Frank Kaufman (recording):  
 Because I was part of this unit, special unit.
 
-[00:54:37] John Kirby:  
+[00:54:37] John Kirby (recording):  
 And the mission of that special unit was what?
 
 [00:54:41] Frank Kaufman (recording):  
@@ -616,13 +616,13 @@ And that's exactly what Corso reported as technology that was dispersed from the
 [00:58:47] Frank Kaufman (recording):  
 Well, as much as I can remember, the craft was about oh maybe twenty twenty four feet twenty twenty four feet in length, by twelve fourteen feet in width, and approximately six feet in height. Ah. It wasn't round with a dome type. It was almost like a V shape, or well, similar to a stealth bomber. And that that order of design. There was a glow still around the craft itself, but it diminished quite rapidly by the time we got there. And one the chemical boys, I imagine they were examining it, I guess, for about forty five minutes, if I can remember it, before we were allowed to get close to it.
 
-[00:59:41] John Kirby:  
+[00:59:41] John Kirby (recording):  
 Did you have the opportunity to look inside the craft, and did you see anything?
 
 [00:59:45] Frank Kaufman (recording):  
 Well, very briefly, I got I looked inside, and I noted that there was one body was thrown up against the awaya, one body was half in the craft. Half in the craft, half out. It was split at the seam, and then we, one of the one of our people noticed that deterioration was setting in on the skin. So we ordered body bags and had them removed and sent to the base hospital.
 
-[01:00:20] John Kirby:  
+[01:00:20] John Kirby (recording):  
 In Colonel Corso's book, he mentions that one of the creatures was shot. Do you agree with that?
 
 [01:00:28] Frank Kaufman (recording):  
@@ -658,13 +658,13 @@ So, here's a short answer from Frank about that. Have you had the opportunity to
 [01:01:31] Frank Kaufman (recording):  
 Right, you mean the Santilli films?
 
-[01:01:33] John Kirby:  
+[01:01:33] John Kirby (recording):  
 Yes, that's correct.
 
 [01:01:34] Frank Kaufman (recording):  
 Yeah, that's a hoax.
 
-[01:01:35] John Kirby:  
+[01:01:35] John Kirby (recording):  
 Okay, so you did not see any control panels inside the craft that looked like the things. Nothing like that.
 
 [01:01:42] Frank Kaufman (recording):  
