@@ -1316,10 +1316,10 @@ What's the new Mother Nature?
 The one that's going to get us all.
 
 [01:19:08] Art Bell:  
-Going to get us all? Yeah. Doomsday. We've got a long
+Going to get us all? Yeah. Doomsday.
 
 [01:19:13] Caller 18:  
-Time for that.
+We've got a long time for that.
 
 [01:19:14] Art Bell:  
 The end of the line.
