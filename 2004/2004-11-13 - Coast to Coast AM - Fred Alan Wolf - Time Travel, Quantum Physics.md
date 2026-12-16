@@ -1228,7 +1228,7 @@ We will have artificial intelligence five years after that. But first, we have t
 And you think we could be within five years of that?
 
 [01:47:25] Fred Alan Wolf:  
-From the time we get to one of those working, I think the artificial intelligent devices within five years of that. Yes, but first this, first the quantum computer, then the true-
+From the time we get to one of those working, I think the artificial intelligent device is within five years of that, yes. But first this. First the quantum computer, then the true intelligence.
 
 [01:47:35] Art Bell:  
 Well, all right. Then let me rephrase. How far from a viable quantum computer do you imagine we might be?
