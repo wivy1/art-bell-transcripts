@@ -787,10 +787,10 @@ I am indeed. I'm in London, so it's seven fifteen in the morning here.
 Seven fifteen in the morning.
 
 [00:42:08] Nick Pope:  
-Yes,
+Yes, Sunday morning.
 
 [00:42:08] Art Bell:  
-Sunday morning. Thank you for getting up early on a Sunday morning. That's very nice of you. Saturday night, still here at about eleven fourteen. So, is that a fair statement, first of all, Nick, that you essentially ran the program in Great Britain that was equivalent to our Blue Book?
+Thank you for getting up early on a Sunday morning. That's very nice of you. Saturday night, still here at about eleven fourteen. So, is that a fair statement, first of all, Nick, that you essentially ran the program in Great Britain that was equivalent to our Blue Book?
 
 [00:42:25] Nick Pope:  
 That's absolutely correct. I mean, the terms of reference for the British government's UFO project are really identical to the old United States Air Force project. It was basically as simple as look at all the UFO sightings reported to the department, be they by public or military sources, evaluate them, investigate to the best of your ability, and see whether you think there's evidence of any threat to the defence of the country. Anything, as it were, of any defence significance.
