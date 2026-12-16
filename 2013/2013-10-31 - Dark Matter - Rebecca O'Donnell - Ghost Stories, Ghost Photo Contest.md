@@ -1245,10 +1245,10 @@ So I was just kind of staring off in the space, and I saw in the reflection walk
 Yeah, that'd be it. That'd be actually the knife. The knives would have been it, but then so tell me, you did move.
 
 [01:37:45] Caller 15 (Anthony and Stella):  
-We are still here right now. Actually, the spirit here will usually cut off our cell phone conversation. Like it'll drop the signal on our cell phones if we ever talk about it. Like the spirit while we're in the house. Like if I'm if I call my mommy and talk to her about how I'm scared about the ghost. So it will even cut off on our home landline. Well, dropped.
+We are still here right now. Actually, the spirit here will usually cut off our cell phone conversation. Like it'll drop the signal on our cell phones if we ever talk about it. Like the spirit while we're in the house. Like if I'm if I call my mommy and talk to her about how I'm scared about the ghost. So it will even cut off on our home landline.
 
 [01:38:10] Art Bell:  
-Apparently, it's decided not to mess around with Skype.
+Well, just drop the call. Apparently, it's decided not to mess around with Skype.
 
 [01:38:15] Caller 15 (Anthony and Stella):  
 I'm surprised. Actually, I told my husband while he was waiting on the line. I hope it doesn't cut us off the Skype.
