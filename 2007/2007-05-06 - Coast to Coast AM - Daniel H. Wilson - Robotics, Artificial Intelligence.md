@@ -1596,7 +1596,13 @@ Sure. Yeah.
 Okay. And your other book is it still out there?
 
 [02:36:28] Daniel H. Wilson:  
-Oh yeah, How to Survive a Robot Uprising is it's still going strong. It's and actually I've been writing the next one. I've been having a really great time with that. Oh, and that's going to be that's coming out this fall. So it'll be a while from now, but I just got the illustrations and they're really great.
+Oh yeah, How to Survive a Robot Uprising is it's still going strong. It's and actually I've been writing the next one. I've been having a really great time with that.
+
+[02:36:37] Art Bell:  
+Oh, and that's going to be...
+
+[02:36:39] Daniel H. Wilson:  
+That's coming out this fall. So it'll be a while from now, but I just got the illustrations and they're really great.
 
 [02:36:44] Art Bell:  
 But it'll be about?
