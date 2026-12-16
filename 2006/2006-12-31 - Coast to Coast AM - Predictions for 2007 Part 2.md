@@ -1103,19 +1103,19 @@ You know, you do A mass conscious thing, consciousness thing where nobody gets s
 [01:16:18] Art Bell:  
 Right. Yeah, but you see, the problem is you cannot guarantee that. That's the problem. You simply cannot guarantee that. So there you go. I I don't know what to say to you except that bonk. I'm bonking that right now, but I'll leave it down. Actually, I'll leave it right there, east of the Rockies. Frank in Queens, New York.
 
-[01:16:41] Caller 27 (Frank):  
-Yes, this is E Frank from Astoria, Queens, New York City. Yeah, Art. I just want to make a prediction for 2007. You know, my prediction is that they will discover a secret document in Saddam Hussein's home in Tikrit, Iraq, that will prove that one of President George W. Bush's ancestors wrote the Book of Daniel from the Old Testament through the in the 14th century.
+[01:16:41] Caller 27 (E. Frank):  
+Yes, this is E. Frank from Astoria, Queens, New York City. Yeah, Art. I just want to make a prediction for 2007. You know, my prediction is that they will discover a secret document in Saddam Hussein's home in Tikrit, Iraq, that will prove that one of President George W. Bush's ancestors wrote the Book of Daniel from the Old Testament through the in the 14th century.
 
 [01:17:05] Art Bell:  
 I can't write all this down. You're going to have to capsuleize this for me.
 
-[01:17:12] Caller 27 (Frank):  
+[01:17:12] Caller 27 (E. Frank):  
 Well, they're going to find a secret document, Art, that will prove that you know one of the ancestors of President Bush wrote the Book of Daniel. He had a premonition that you know the that these things would come to to light the in the 21st century, and it was written. And even though they state state that the Book of Daniel was written in in first century or before that time, they're going to discover that it was basically submitted and changed around in the 14th century, and they're going to find that it was written in an English cottage during that Renaissance period.
 
 [01:17:48] Art Bell:  
 Well, this is a pretty wild prediction, and I am rather curious how you how you came up with it.
 
-[01:17:56] Caller 27 (Frank):  
+[01:17:56] Caller 27 (E. Frank):  
 Well, Art, you know I usually usually and there was a revelation that was given to me by the Holy Spirit, and and in my dream state, the Holy Spirit spoke to me and stated this in my mind. And you know,
 
 [01:18:10] Art Bell:  
