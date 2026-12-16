@@ -549,10 +549,10 @@ It just continues on.
 You know, on and on, yes, on and on, indeed. Have you ever had before we get into these? Have you ever had communication from a spirit which you thought was at a different or in a different place, a different realm? There are many who feel that only one level above us can communicate back to us, but that not other higher levels.
 
 [00:54:35] Barbara McBeath:  
-I that would be hard to say. I believe that the ones this is all just theory. You know, I don't know. The whole thing is just theory,
+I that would be hard to say. I believe that the ones this is all just theory. You know, I don't know.
 
-[00:54:43] Art Bell:  
-Sure.
+[00:54:42] Art Bell:  
+The whole thing is just theory, sure.
 
 [00:54:44] Barbara McBeath:  
 But I believe that the voices that we record are stuck in this plane that's with us. I think that they have not gone on to where they should go. I think that they are stuck here for some reason, whatever reason they haven't resolved something or they don't realize they're dead. They're in the same realm, unseen by us. I think that people that have continued on to where they go and are experienced by one of their loved ones or something like that, they are coming back for a purpose. But the ones that we record, I believe, are still around us.
