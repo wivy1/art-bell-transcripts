@@ -929,7 +929,7 @@ But privately, a newspaper reporter in the area told me that he had been told th
 All right, Sue. Fascinating. You might be interested to know all the lines are loaded. Right. We'll see. All right. Again, I want to restrict all of my lines to officers of the law, firefighters, people in official positions who have seen things they're willing to talk about. Now you can use a pseudonym here, of course, but we would love to hear the stories. And what we just got was typical of exactly what I'm looking for. There's no question about it. I believed every word that man said. How about you? From an area near Dreamland, this is Dreamland.
 
 [01:11:56] USA Radio News:  
-U.S. News and World Reports has the Justice Department has offered a deal to Clinton friend Charlie Trie. Connie Lawn tells us more.
+U.S. News and World Report says the Justice Department has offered a deal to Clinton friend Charlie Trie. Connie Lawn tells us more.
 
 [01:12:07] Connie Lawn:  
 There are reports the Justice Department has given an ultimatum to Charlie Trie. It has told him to enter into a plea bargain or face the possibility of indictment. The Justice Department and congressional investigators really want Trie to testify. They believe he is instrumental in many illegal campaign fundraising activities. They want him to shed light, if possible, on improper actions that might have been taken by the administration or the Democratic National Committee. Connie Lawn, USA Radio News, Washington.
