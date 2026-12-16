@@ -839,7 +839,7 @@ Yeah, we have had some interesting stories told to us about. Some of them have a
 So hopefully that transitions with one to the other side. One can imagine having so much fun.
 
 [01:23:40] Barbara McBeath:  
-You're going to keep it
+I think if you have it in life, you're going to keep it.
 
 [01:23:41] Art Bell:  
 Really. Gee, with the powers to create yellow sparks and little blobs that split across the living room and chains rattling in the attic to be able to do all that after you're gone. Yeah, not bad. Okay, you two hold on. Take a break. We're at the top of the hour. All right.
