@@ -235,7 +235,7 @@ Is there a way that you can explain to the layman what you see in a rock that te
 Sure.
 
 [00:20:25] Art Bell:  
-That disappeared.
+That this occurred?
 
 [00:20:26] Gregg Braden:  
 Sure, precisely. And it's a wonderful question. I'm asked that question in lectures all the time. We're looking at both the direction of the poles as well as the intensity, and primarily where we see these. If the listeners are really interested, they can go do keyword searches in libraries on geo or paleomagnetics, and they'll find a lot of this.
@@ -480,7 +480,7 @@ We call this the base pulse of the Earth, or the base resonance of the Earth, an
 Now, what do you mean by that? Do you mean a resonant frequency?
 
 [00:37:51] Gregg Braden:  
-That's what it is. Every one second, Art, that we experience our lives, Earth pulses a certain number of times. And historically, now about a hundred years ago, that pulse was first measured, and it hovered around seven point eight cycles per second, or seven point eight hertz.
+That's what it is. Every one second, Art, that we experience our lives, Earth pulses a certain number of times. And historically, now about a hundred years ago, that pulse was first measured, and it hovered around 7.8 cycles per second, or 7.8 hertz.
 
 [00:38:09] Art Bell:  
 Right.
@@ -588,7 +588,7 @@ Well, there are some new ones intact that are just being discovered in China and
 Not to mention Mexico and other South America, Peru.
 
 [00:49:22] Gregg Braden:  
-Precisely. And for the best of my knowledge, what I'll say is that there have never been any bodies found inside of the pyramids that were of the same age of the pyramids. Okay, so the pairs that the and if you talk to the indigenous peoples and if you look at the temple walls, they all say that the pyramids were not used for burial, but they were used for something else. It's only the historians in since the 1700s, since Napoleon's time, where that story has was developed and that's been perpetuated. This the answer to answer your question. I'll go back to what we said just a few moments ago. We have two digitally measurable parameters that are changing now that we have never seen change this way in recorded human history. When I was with these researchers back in the '80s, as we took our equipment into many of the temples, many of the chambers. Some are right here in the American Desert Southwest, the Kiva structures, for example, in Chaco Canyon, places like that. What we discovered was that those chambers simulated one, the other, and in some cases both of the parameters thousands of years ago that we're just now living on our Earth, and that the texts written during those times were written to us in the only way that they knew how, the only language saying we immerse ourselves into these chambers that you future generations would experience, and this is what it meant to our emotions. This is what it meant to our bodies, to our feelings. So the chambers that we studied simulated one, either the low magnetics, high frequencies. Every once in a while, we'd find a chamber that simulated both. The only chambers that I've ever seen that simulated both were the chambers that were inside of pyramids, and specifically the King's Chamber in the Great Pyramid. Is the only chamber that I've ever seen that really well. It's just so obvious on to the equipment. As we went into that chamber, the magnetics dropped to nearly zero. The frequencies go well above the 7.8 hertz, and we walk back outside. The instruments normalize.
+Precisely. And for the best of my knowledge, what I'll say is that there have never been any bodies found inside of the pyramids that were of the same age of the pyramids. Okay, so the pairs that the and if you talk to the indigenous peoples and if you look at the temple walls, they all say that the pyramids were not used for burial, but they were used for something else. It's only the historians in since the 1700s, since Napoleon's time, where that story has was developed and that's been perpetuated. This the answer to answer your question. I'll go back to what we said just a few moments ago. We have two digitally measurable parameters that are changing now that we have never seen change this way in recorded human history. When I was with these researchers back in the '80s, as we took our equipment into many of the temples, many of the chambers. Some are right here in the American Desert Southwest, the Kiva structures, for example, in Chaco Canyon, places like that. What we discovered was that those chambers simulated one, the other, and in some cases both of the parameters thousands of years ago that we're just now living on our Earth, and that the texts written during those times were written to us in the only way that they knew how, the only language, saying, "We immerse ourselves into these chambers that you future generations would experience, and this is what it meant to our emotions. This is what it meant to our bodies, to our feelings." So the chambers that we studied simulated one, either the low magnetics, high frequencies. Every once in a while, we'd find a chamber that simulated both. The only chambers that I've ever seen that simulated both were the chambers that were inside of pyramids, and specifically the King's Chamber in the Great Pyramid. Is the only chamber that I've ever seen that really well. It's just so obvious on to the equipment. As we went into that chamber, the magnetics dropped to nearly zero. The frequencies go well above the 7.8 hertz, and we walk back outside. The instruments normalize.
 
 [00:51:46] Art Bell:  
 I am still trying desperately to digest in a manner that allows me to articulate what I felt when I was in there.
@@ -597,7 +597,13 @@ I am still trying desperately to digest in a manner that allows me to articulate
 Well, you may not be able to articulate that, Art, because it happened to you on the level of human emotion, which from the ancient perspective was a highly sophisticated technology. Emotion is a powerful technology, and our language doesn't allow for us to articulate that emotion. But
 
 [00:52:14] Art Bell:  
-I'm a wordsmith. I'm supposed to be well, and myself as well. But you cannot do it. You cannot put words to it. At least I haven't figured out how to do it yet. But it was a total, every fiber of my body experience-that much I know I can say-but then in trying to describe what it actually felt like, I'm lost.
+I'm a wordsmith. I'm supposed to be a wordsmith.
+
+[00:52:16] Gregg Braden:  
+Well, and myself as well.
+
+[00:52:18] Art Bell:  
+But you cannot do it. You cannot put words to it. At least I haven't figured out how to do it yet. But it was a total, every fiber of my body experience-that much I know I can say-but then in trying to describe what it actually felt like, I'm lost.
 
 [00:52:38] Gregg Braden:  
 Those experiences, I believe, those to answer your question, that those chambers were built to allow us a reference experience to know what our bodies may feel like as Earth moves through these kinds of experiences. I should also say this, Art. You and I have never had this conversation before. I'm an optimist, and I believe that this change, this tremendous change that we're approaching, is an opportunity of hope and possibility. And I believe that Earth is living a healthy cycle that's rare by any standards, and I believe that it's a natural cycle that we have just not witnessed in human consciousness for a long, long time.
@@ -1208,7 +1214,7 @@ The books are available at 1-800.
 Another one of your 800 numbers.
 
 [01:50:23] Gregg Braden:  
-Of course. 1-800-243-1438. 438. Again, that's 1-800-243-1438. And for schedules of my journeys to sacred sites throughout the world or speaking engagements, it's area code 615-773-7691.
+Of course. 1-800-243-1438. 1-4-3-8. Again, that's 1-800-243-1438. And for schedules of my journeys to sacred sites throughout the world or speaking engagements, it's area code 615-773-7691.
 
 [01:50:42] Art Bell:  
 Let me do all that again for the audience. The books are available at 1-800-243-1438. Now, is that a 24-hour number?
@@ -1385,10 +1391,10 @@ Well, you probably have enough information out to from this show to answer that 
 Well, again, I appreciate your optimism about a rebirth and something new on the other side, but really, if you read not very far between the lines of what you're saying, the effects of no magnetic field and/or a then quick reversal, can't be minimized either.
 
 [02:03:57] Gregg Braden:  
-I believe that there are some people that will adapt well to it, and I believe there are a lot of others that will not adapt well to it. And I'm again, I'm not painting. My intent is not to paint a rosy picture. It's to demonstrate that this is a process that's unfolding, and that we have opportunities in terms of how we allow this process, what it means to us, and our context is so important. If this thing happens and we don't have context, it's frightening. If we are witnessing a context and we know what's coming-
+I believe that there are some people that will adapt well to it, and I believe there are a lot of others that will not adapt well to it. And I'm again, I'm not painting. My intent is not to paint a rosy picture. It's to demonstrate that this is a process that's unfolding, and that we have opportunities in terms of how we allow this process, what it means to us, and our context is so important. If this thing happens and we don't have context, it's frightening. If we are witnessing a context and we know what's coming down the road-
 
 [02:04:30] Art Bell:  
-Let's try this on you. Let's take two separate examples. One is a person like myself, who lives in a home dominated by electronics, computers, satellite uplinks, satellite downlinks. I've got four satellite dishes here. I've got stuff running all over the place. It is as much an electronic atmosphere as you would find on the planet of the Earth, and I live within and around this. I'm example A.
+All right, Gregg, let's try this on you. Let's take two separate examples. One is a person like myself, who lives in a home dominated by electronics, computers, satellite uplinks, satellite downlinks. I've got four satellite dishes here. I've got stuff running all over the place. It is as much an electronic atmosphere as you would find on the planet of the Earth, and I live within and around this. I'm example A.
 
 [02:05:02] Gregg Braden:  
 All right.
@@ -1748,10 +1754,10 @@ Yeah, it's a great place. It's in the center of the United States. You know, you
 It is. I lived in Independence, the early part of my life, actually.
 
 [02:29:51] Caller 9:  
-Well, it's just about in the center of the United States, right? That's unique. I had I wrote down some thoughts as I was listening to the program, one thing I did have a question for you. I looked at the Mayan and the Aztec calendars. I both believe they end in 2012, and you said as we enter approaches zero point. Have you thought in conjunction with these dates, the fact that these calendars run out? Does that has that meant anything to you, or have you had any thoughts about?
+Well, it's just about in the center of the United States, right? That's unique. I had I wrote down some thoughts as I was listening to the program, one thing I did have a question for you. I looked at the Mayan and the Aztec calendars. I both believe they end in 2012, and you said as we approached this zero point. Have you thought in conjunction with these dates, the fact that these calendars run out? Does that has that meant anything to you, or have you had any thoughts about?
 
 [02:30:26] Gregg Braden:  
-Certainly, that's and that's what we were referencing early in the show. That the Mayan calendar actually ended in July of 1992, and it says that between July of '92 and December of 2012, we're living a time that they called No Time, where the systems of energy reorganize themselves. And that's when I asked the Mayan holy man. I said, "Well, why didn't the Mayan build a new calendar?" And he laughed at me. He said, "Because at the end of this, at the end of that 20-year period, by December 2012, he said, ' You will never perceive time in the same manner, nor will you ever look at your world or your bodies the same again.' We're in the time that they called 'No Time' right now.
+Certainly, that's and that's what we were referencing early in the show. That the Mayan calendar actually ended in July of 1992, and it says that between July of '92 and December of 2012, we're living a time that they called No Time, where the systems of energy reorganize themselves. And that's when I asked the Mayan holy man. I said, "Well, why didn't the Mayan build a new calendar?" And he laughed at me. He said, "Because at the end of this, at the end of that 20-year period, by December 2012, he said, 'You will never perceive time in the same manner, nor will you ever look at your world or your bodies the same again.'" We're in the time that they called 'No Time' right now.
 
 [02:31:08] Art Bell:  
 All right, caller. Just one little humorous note for you. You sounded so proud of the fact that you live dead center in the middle of the country.
