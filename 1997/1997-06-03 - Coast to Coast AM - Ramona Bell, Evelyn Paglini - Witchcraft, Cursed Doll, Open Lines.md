@@ -1851,7 +1851,13 @@ Yeah, they're in the desert, weren't they? Oh yeah, that was my Stevie Nicks.
 Oh. Hey, you used to play a lot of Toto's "Africa".
 
 [02:05:45] Art Bell:  
-Ah, that's right. On your bum. You're right. I haven't heard that in a long time. Do you still have it? You know, well, yeah, sure. I have everything. Yeah. Do I have that particular one?
+Ah, that's right. On your bum. You're right.
+
+[02:05:47] Caller 14:  
+I haven't heard that in a long time. Do you still have it?
+
+[02:05:49] Art Bell:  
+You know, well, yeah, sure. I have everything. Yeah. Do I have that particular one?
 
 [02:05:56] Caller 14:  
 You used to play all this once in a while, but I haven't heard in a long time. That is my most favorite band.
