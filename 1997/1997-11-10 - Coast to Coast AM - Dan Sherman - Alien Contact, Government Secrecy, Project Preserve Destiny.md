@@ -2324,7 +2324,7 @@ Until it fell out. Makes sense.
 Yep. And I had a crew cut until I was about seven years of age, like you could see the back of my head, and no one noticed anything like that. And it wasn't there. It was not there.
 
 [03:10:51] Art Bell:  
-Well, you know what I would recommend to you? Go see a doctor. Yeah, absolutely. I'm serious, and get an MRI and see if you've got something in there.
+Well, you know what I would recommend to you? I don't- Go see a doctor. Yeah, absolutely. I'm serious, and get an MRI and see if you've got something in there.
 
 [03:11:00] Caller 25 (Tim):  
 Art, Art, Art! Come on, come on. It's not going to happen.
