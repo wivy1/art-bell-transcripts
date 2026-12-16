@@ -133,25 +133,25 @@ Why don't I just go to this audio cut, Art? It's about two minutes and fifteen s
 [00:22:07] Memphis witness (recording):  
 This afternoon, well, here in Memphis, Tennessee, I was looking up at the sky, which had only a scattering of clouds, and I saw an object moving in a southwest to north- southeast to northwest direction at a high speed. This was at about the altitude of the clouds, it was the few clouds which were there, and it was traveling approximately the speed of a jet aircraft. But I had a clear view of it. It was white and it was spherical in shape. There was no motor sound of any kind. It was quiet out, and this craft sped across the sky and went into a small cloud and did not emerge from the other side. And this was very surprising to me because it was not a meteor. There was no trail. I had a good view of it. It was distinctly spherical, and it was moving much too fast for a plane which would fly at that altitude.
 
-[00:23:18] Peter Davenport:  
+[00:23:18] Peter Davenport (recording):  
 And what direction were you looking when you saw it, please?
 
 [00:23:21] Memphis witness (recording):  
 I was looking due north.
 
-[00:23:24] Peter Davenport:  
+[00:23:24] Peter Davenport (recording):  
 And it was traveling in what direction?
 
 [00:23:26] Memphis witness (recording):  
 It was traveling from southwest to northeast.
 
-[00:23:31] Peter Davenport:  
+[00:23:31] Peter Davenport (recording):  
 And did you see it, please?
 
 [00:23:32] Memphis witness (recording):  
 I did. This was about 4:30 in the afternoon, Central Time.
 
-[00:23:37] Peter Davenport:  
+[00:23:37] Peter Davenport (recording):  
 Central Daylight Time. And how long do you estimate you witnessed it, please?
 
 [00:23:40] Memphis witness (recording):  
@@ -163,7 +163,7 @@ Okay.
 [00:23:55] Memphis witness (recording):  
 But I had a very good view of it. There was nothing else in the air other than a few scattered clouds.
 
-[00:24:03] Peter Davenport:  
+[00:24:03] Peter Davenport (recording):  
 Mm-hmm. And was it above the clouds or below the clouds? Could you tell?
 
 [00:24:07] Memphis witness (recording):  
@@ -199,7 +199,7 @@ Yeah. Let me go to Sebring, Florida. There was a sighting out there about I thin
 [00:25:36] Sebring witness (recording):  
 Okay, I had stepped outside, and we have a TV in the backyard where I was watching a basketball game, and I just happened to. It was dark, and I just happened to notice a light start from the eastern horizon. And as I started to notice it, I guess the first thing I thought was like a shooting star. I was going to say like normal money, money, money, and then I realized that I was watching this traveling at a high rate of speed and still seeing it. And I even started to walk towards the house and watched it go across to the west, and had plenty of time. But yet this was such a terrific speed that it was definitely nothing I've ever seen in my life, and I'm 42 years old. And then I ran inside and I told what I seen. It was a brilliant white light that I don't know what point I picked it up, but I just noticed it, and it was traveling relatively low from the horizon, the way I thought. It was something I've never experienced before.
 
-[00:26:37] Peter Davenport:  
+[00:26:37] Peter Davenport (recording):  
 What was its size relative to, for example, a star in the sky or the full moon?
 
 [00:26:43] Sebring witness (recording):  
