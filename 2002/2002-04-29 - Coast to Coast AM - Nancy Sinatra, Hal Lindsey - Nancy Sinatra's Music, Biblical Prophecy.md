@@ -19,7 +19,7 @@ It's great to have you. You're somewhere, no doubt, in California.
 [00:07:55] Nancy Sinatra:  
 Yes, sir. I am West LA,
 
-[00:07:57] Art Bell:  
+[00:07:57] Nancy Sinatra:  
 West Los Angeles.
 
 [00:07:58] Nancy Sinatra:  
@@ -50,13 +50,13 @@ Anyway, he is named. I forget whether it was a granddaughter, a niece, or someth
 Granddaughter.
 
 [00:08:53] Art Bell:  
-Yeah. A granddaughter. There you are. Named
+Yeah. A granddaughter. There you are. Named Phaedra.
 
 [00:08:56] Nancy Sinatra:  
-Phaedra.
+Mm-hmm.
 
 [00:08:56] Art Bell:  
-Mm-hmm. He said Phaedra was a very unlucky, very unlucky Greek goddess.
+He said Phaedra was a very unlucky, very unlucky Greek goddess.
 
 [00:09:02] Nancy Sinatra:  
 Yes. Yes. Did he tell you what the song means?
