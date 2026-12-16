@@ -54,7 +54,7 @@ In other words, he was not a photo analyst.
 No, and the real photo analysts from Kodak have not been willing to comment to anybody on camera yet.
 
 [00:03:37] Bob Shell:  
-That's further down the road. The, the coding, as you say, indicates 1927, or 1967. After the 60s, they changed the coding system so it wouldn't indicate 87. But the film base, the physical material that the film is made out of, was different in those different years. In '27, it was cellulose nitrate, very highly flammable material, which they stopped using later on. In the 40s, it was a type of acetate called acetate propionate, and later after that, in the 50s, they switched to triacetate.
+That's further down the road. The, the coding, as you say, indicates 1927, 1947, or 1967. After the 60s, they changed the coding system so it wouldn't indicate 87. But the film base, the physical material that the film is made out of, was different in those different years. In '27, it was cellulose nitrate, very highly flammable material, which they stopped using later on. In the 40s, it was a type of acetate called acetate propionate, and later after that, in the 50s, they switched to triacetate.
 
 [00:04:18] Art Bell:  
 All right, now let me just stop you there. It was my understanding that what they gave to Kodak for analysis was not actually imagery, but just part of the leader. Would that be correct?
