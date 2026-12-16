@@ -491,7 +491,7 @@ This is what this is what the man told me, and this is exactly what so some of t
 All right. Well, here's okay. I'm sorry. Again, I'm going back to that YouTube investigation thing. You know, they looked through Ely and talked to the population of Ely as best they could. They couldn't find anybody who could relate the kind of stories you're telling. I mean, my God, if you had climbed on top of a UFO, you, your son, your daughter, your wife, everybody connected with you would have heard that story because you'd be telling it like crazy. So it would be there for generations to come.
 
 [00:58:02] Jeremy Meador:  
-Well, the thing the thing about the because Ed Pierce is from KOLO 8 News over in Reno was one of the back stories that you're talking about.
+Well, the thing the thing about the because Ed Pearce is from KOLO 8 News over in Reno was one of the back stories that you're talking about.
 
 [00:58:10] Art Bell:  
 Right.
@@ -869,7 +869,7 @@ And I guess he said they were asking for information. I don't know if you want m
 Well, let's finish with what we've got.
 
 [01:27:43] Jeremy Meador:  
-All right. Well, so the men in black were in. They're still interested in it, or the military still interested, because back I guess as soon as the last five or six years, they were talking to some of the people that went on, went to the media, or were online talking about it. I talked to Ed Pierce, the guy that made that video, the news anchor. He said he hadn't seen anything weird or had anybody come up to him. So I don't know if it's just certain people or whatnot. But somebody was impersonating me and my best friend. I don't know who, and they were calls of military base, Hill Air Force Base, was calling me and asking me questions. I don't know what that had to do with anything, but it's weird.
+All right. Well, so the men in black were in. They're still interested in it, or the military still interested, because back I guess as soon as the last five or six years, they were talking to some of the people that went on, went to the media, or were online talking about it. I talked to Ed Pearce, the guy that made that video, the news anchor. He said he hadn't seen anything weird or had anybody come up to him. So I don't know if it's just certain people or whatnot. But somebody was impersonating me and my best friend. I don't know who, and they were calls of military base, Hill Air Force Base, was calling me and asking me questions. I don't know what that had to do with anything, but it's weird.
 
 [01:28:31] Art Bell:  
 All right. Pat sent me a message here that says the kid that it be you is backing into the most interesting material. It's getting better. At first, I thought he was just reading Wikipedia. Now it's like, oh, and I've got a physical sample of some unknown material. Wow. Yeah. So, what have you done with this material? Have you had it tested?
@@ -953,7 +953,7 @@ Well, they said it was August on the internet, but it was actually happened in J
 Well, 1952 is a long time ago in one way, and not very long in another way. As I mentioned, you know, if people have seen creatures, people have seen, have been climbing on a UFO, these are things that would be passed down through generations, and there'd be a story. Let me sit on my knee here, and I'm going to tell you about the time I climbed on a UFO. That kind of thing. So those stories really are going to be around. Now you've heard some of them, but holy mackerel, this is a pretty big deal. And Jeremy, did the military when they did come in, did they cordon off the area? What did they do? You told me about the train. What about the craft itself, and so forth?
 
 [01:39:48] Jeremy Meador:  
-Well, I know they picked up the craft with a giant crane and they hauled out the craft. He said that. I guess they weren't allowed to go back to work on the railroad for I don't know how long. He didn't really say. He said they weren't allowed to go back to work for a while. So I guess they stopped the trains going through. Claude House, the man that got scared when we asked him about UFOs, and his story that he actually told Ed Pierce of the Reno News. He said that the actual freeway was cordoned off. So from judging by that, I never heard anybody else say that the freeway was cordoned off. I don't see why it wouldn't be, but I guess apparently they kept the people out of the area, at least on the railroads, and judging by Claude's story, apparently they closed down the highway too.
+Well, I know they picked up the craft with a giant crane and they hauled out the craft. He said that. I guess they weren't allowed to go back to work on the railroad for I don't know how long. He didn't really say. He said they weren't allowed to go back to work for a while. So I guess they stopped the trains going through. Claude House, the man that got scared when we asked him about UFOs, and his story that he actually told Ed Pearce of the Reno News. He said that the actual freeway was cordoned off. So from judging by that, I never heard anybody else say that the freeway was cordoned off. I don't see why it wouldn't be, but I guess apparently they kept the people out of the area, at least on the railroads, and judging by Claude's story, apparently they closed down the highway too.
 
 [01:40:39] Art Bell:  
 Okay,
