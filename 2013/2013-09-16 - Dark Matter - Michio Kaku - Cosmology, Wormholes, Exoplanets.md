@@ -1085,10 +1085,10 @@ All right, Professor. I want to this be my first call that I'm going to take. So
 Hey, Art. Wow. Good evening. Incredible to hear you on the air again. My wife and I joked. I found out. I heard, or I guess I read on the internet, that you were coming back to the air while she was in active labor in late July. And she joked with me that if it were not for the fact that we were about to have our first child, a little girl, just as I know you've had a blessing in your life the past few years, she joked that if that weren't the case, that your news of coming back would be the biggest thing I'd be talking about for months. So I'm really excited to hear you back on the air. And also, by the way, I don't think you have any need to do any pacing around. You're absolutely knocking it out of the park tonight with Dr. Kaku. So
 
 [02:16:28] Art Bell:  
-He's knocking it out of the park. I'm just sitting here. Anyway, do you have a question? Do you have a question? Yes,
+He's knocking it out of the park. I'm just sitting here. Anyway, do you have a question? Do you have a question?
 
 [02:16:33] Caller 1:  
-I do. You know, he was talking about the matched particles earlier in the program, and the idea that you know something can be on the other end of the universe, and the and y'all were talking about how a particle can react a certain way. And I was wondering, there's something called, I guess it's the whole field is called new physics. You know, the idea that the standard model of the universe, how the universe works, doesn't explain everything. I wanted to know what he thinks is out there, you know, beyond the standard model that we have yet to discover.
+Yes, I do. You know, he was talking about the matched particles earlier in the program, and the idea that you know something can be on the other end of the universe, and the and y'all were talking about how a particle can react a certain way. And I was wondering, there's something called, I guess it's the whole field is called new physics. You know, the idea that the standard model of the universe, how the universe works, doesn't explain everything. I wanted to know what he thinks is out there, you know, beyond the standard model that we have yet to discover.
 
 [02:17:06] Art Bell:  
 Okay.
