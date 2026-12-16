@@ -1280,10 +1280,10 @@ Well, maybe so.
 Yeah.
 
 [02:00:49] Art Bell:  
-But listen, it is happening. I mean, global warming-that is ocean warming-is definitely happening.
+But listen, it is happening. I mean, global warming, that is.
 
 [02:00:56] Robert Felix:  
-I absolutely agree with you.
+Ocean warming is definitely happening. I absolutely agree with you.
 
 [02:00:59] Art Bell:  
 Well, but as goes the ocean, so goes our fortune, right?
@@ -2189,10 +2189,10 @@ Uh huh. Well, if we could just I don't know who you appeal to NASA perhaps I mea
 A big one that I'm appealing to is it would be so simple during the next El Nino to take a submersible down and look at the source of the heat. Where is the heat coming from that causes El Nino?
 
 [02:51:08] Art Bell:  
-Go find the source. All they got to do.
+Go find the source of the heat.
 
 [02:51:10] Robert Felix:  
-That's all it takes is follow that heat to its source, and we'll know whether I'm right or wrong.
+All they got to do. That's all it takes is follow that heat to its source, and we'll know whether I'm right or wrong.
 
 [02:51:16] Art Bell:  
 All right, brother. Thank you for being on the program tonight. Continued success with your book, and we'll talk to you again soon. All right.
