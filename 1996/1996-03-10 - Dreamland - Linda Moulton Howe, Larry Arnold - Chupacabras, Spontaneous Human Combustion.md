@@ -24,37 +24,37 @@ Oh.
 [00:03:32] Linda Moulton Howe:  
 Earlier today, I talked with reporters at El Vocero newspaper in San Juan about a recent police report in the town of Aguas Buenas. That's one of the places in which the chupacabras attacks have been reported the past few months. This new police report is dated March 4, 1996, which was last Monday, and states that 30 fighting cock roosters, each valued at several hundred dollars, were found in their individual cages, dead with clean puncture holes in their back along the spine or on the legs. The police used the term, quote, "vampire bite" because there were two holes about an inch apart, and on some of the roosters there were two pairs of bites or four holes. According to the police, there was no blood around the punctures, and despite the neatness of the wounds, violence had been done to the cages. The police report said that doors had been pulled off or bent off the cages. Other strange bird deaths have been reported, and recently I talked to Dr. Carlos Soto, who received his doctorate of veterinary medicine from Kansas State University in 1988. He then went back to Puerto Rico to treat both large and small animals. He has been very puzzled by some of the necropsies that he has done on animals allegedly attacked by these chupacabras, including various kinds of birds. That this is Dr. Carlos Soto.
 
-[00:05:10] Carlos Soto:  
+[00:05:10] Carlos Soto (recording):  
 Turkeys and some guinea guinea hens, in which the they had all a puncture wound, half a centimeter in diameter at the at the base of the skull.
 
-[00:05:23] Linda Moulton Howe:  
+[00:05:23] Linda Moulton Howe (recording):  
 So it punctured right through the feathers into the tissue.
 
-[00:05:27] Carlos Soto:  
+[00:05:27] Carlos Soto (recording):  
 Exactly. And the and and the one that I like, I'm going to explain you. It had two puncture wounds, one in the right and left thorax. All right. So let's let's imagine again. We have a right and left puncture wound.
 
-[00:05:41] Linda Moulton Howe:  
+[00:05:41] Linda Moulton Howe (recording):  
 Right. Okay. And the bird is on its back.
 
-[00:05:43] Carlos Soto:  
+[00:05:43] Carlos Soto (recording):  
 On its back, and no more external puncture wounds. That's it. Okay. Two. Two, right and left side.
 
-[00:05:51] Linda Moulton Howe:  
+[00:05:51] Linda Moulton Howe (recording):  
 Okay.
 
-[00:05:52] Carlos Soto:  
+[00:05:52] Carlos Soto (recording):  
 When I just open the the bird, okay. Mm-hmm. On its pectoral muscle, okay.
 
-[00:05:59] Linda Moulton Howe:  
+[00:05:59] Linda Moulton Howe (recording):  
 Right.
 
-[00:06:00] Carlos Soto:  
+[00:06:00] Carlos Soto (recording):  
 Had four on the right side, four additional wounds in which they didn't appear on the outside of the skin. Okay,
 
-[00:06:10] Linda Moulton Howe:  
+[00:06:10] Linda Moulton Howe (recording):  
 And there was no bruising on
 
-[00:06:12] Carlos Soto:  
+[00:06:12] Carlos Soto (recording):  
 The outside. No bruising on the outside or anything. Some parts of the liver were missing on that, on that hen.
 
 [00:06:22] Linda Moulton Howe:  
