@@ -1029,7 +1029,7 @@ My
 [01:00:08] David John Oates:  
 God.
 
-[01:00:13] Unknown Speaker 3:  
+[01:00:13] Unknown Speaker 3 (recording):  
 You're fired.
 
 [01:00:14] David John Oates:  
@@ -1044,7 +1044,7 @@ Yeah, and I've got a little bit of processing on this one. This is the only exam
 [01:00:31] Wendell Ford (recording):  
 Today our nation bids a gracious goodbye to an outgoing administration.
 
-[01:00:31] Unknown Speaker 18:  
+[01:00:31] Unknown Speaker 18 (recording):  
 You're fired.
 
 [01:00:44] David John Oates:  
@@ -1803,7 +1803,7 @@ All right. So that we all get some understanding of what we're talking about, ri
 [01:28:16] David John Oates:  
 Yep. Okay. And the reversal says an an excuse me an an answer no mistake divorce error. It's a simple metaphor an answer no mistake divorce error and it and it's reflection of your desire to want this to go very very smoothly. I don't want any mistakes here. Okay, holding the speaker up the phones will be a solution, but make sure you do this correctly, Dave. Okay, okay, okay. Here we go.
 
-[01:28:48] Unknown Speaker 3:  
+[01:28:48] Unknown Speaker 3 (recording):  
 Answer no mistake divorce error. Answer no mistake divorce error. Answer no mistake divorce error.
 
 [01:29:01] Art Bell:  
