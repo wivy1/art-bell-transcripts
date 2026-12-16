@@ -1576,10 +1576,10 @@ Potland, Oregon.
 Potland, Oregon.
 
 [02:20:41] Caller 7 (Bud Z. Green):  
-And Willie, if you're listening. No, Willie.
+And Willie, if you're listening.
 
 [02:20:45] Art Bell:  
-Another day for Willie, sir. I've got Paul Stonehill now.
+No, Willie. Another day for Willie, sir. I've got Paul Stonehill now.
 
 [02:20:48] Caller 7 (Bud Z. Green):  
 Yes, sorry. Willie Nelson's music seems to cross transcend through many ages, from young to old. And
