@@ -1352,10 +1352,10 @@ I think that probably shaped him more than anything.
 I'm, I guess, I'm kind of curious. You make comments about UFOs and being in the desert and all the rest of it. Have you heard? Had you heard my program before?
 
 [01:48:57] Eric Burdon:  
-No, I hadn't. Never heard about it. But
+No, I hadn't. Never heard about it, but I knew about it.
 
 [01:48:59] Art Bell:  
-You knew about it, so you never heard it.
+So you never heard it.
 
 [01:49:01] Eric Burdon:  
 Never ever had chance to receive it. I'm always traveling, and but I'm glad that you're there. Keeping, I always keep you know thinking the human mind as a parachute. Only it's only going to work if it's open. And that's
