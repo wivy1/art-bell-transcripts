@@ -1451,7 +1451,7 @@ Art, should I do dong or something?
 Get something. Anyway, do you have a question?
 
 [02:55:28] Caller 14 (Joe):  
-Yes, I. It's Joe from the Great White North there, and I'm a truck driver listening to you. It's ninety-one, the first-time caller, and I enjoy your show. I have a prediction, and I have two quick questions. My prediction is I think the Catholic Church or the Vatican is going to fall, based on a lot of corruption. I believe that's been going on there for a long time, and I like his opinion on that. And secondly, I like to know if we're ever going to, when we're going to have proof that there is alien life or, or something to that effect.
+Yes, I. It's Joe from the Great White North there, and I'm a truck driver listening to you since '91, the first-time caller, and I enjoy your show. I have a prediction, and I have two quick questions. My prediction is I think the Catholic Church or the Vatican is going to fall, based on a lot of corruption. I believe that's been going on there for a long time, and I like his opinion on that. And secondly, I like to know if we're ever going to, when we're going to have proof that there is alien life or, or something to that effect.
 
 [02:56:00] Art Bell:  
 I want to know too. Well, all right, let's attack them. Will the Catholic Church fall?
