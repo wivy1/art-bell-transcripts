@@ -2352,10 +2352,10 @@ I've got so many damn images. I've been spending months trying to write part two
 All right, this is undeniable in the sense that there is no way this is natural. Picture number nine. There is no way it's natural. The only thing I can do is say, Richard, are you sure this was not somehow in from our spacecraft or previous spacecrafts or whatever?
 
 [02:26:01] Richard C. Hoagland:  
-Well, for one thing, what are the odds that previous missions will be able to land on a planet with a surface area equivalent to all the continents on Earth within a couple hundred feet of the one that came after? Second, we've never been to Gale Crater. It's never been targeted.
+Well, for one thing, what are the odds that previous missions will be able to land on a planet with a surface area equivalent to all the continents on Earth within a couple hundred feet of the one that came after? Second, we've never been to Gale Crater.
 
 [02:26:19] Art Bell:  
-Yeah, this one is suspicious.
+It's never been targeted. Yeah, this one is suspicious.
 
 [02:26:21] Richard C. Hoagland:  
 It's incredibly suspicious. Remember, it only takes one white crow to prove all crows aren't black.
