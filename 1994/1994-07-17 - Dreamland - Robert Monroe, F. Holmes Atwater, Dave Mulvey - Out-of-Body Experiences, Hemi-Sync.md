@@ -78,7 +78,7 @@ So I turned with utter astonishment, rolled over, and as in that bumping against
 What an incredible experience! Now, you said that you were experimenting with some sounds or some audio in order to assist you with sleep. Can you can you amplify on that? What were you doing, and
 
 [00:09:01] Robert Monroe:  
-Was this was a pattern that we had we had developed? But I hadn't I hadn't done anything with it for over a year, and nobody else had had anything remotely like this particular effect.
+Well, this was a pattern that we had we had developed, but I hadn't I hadn't done anything with it for over a year, and nobody else had had anything remotely like this particular effect.
 
 [00:09:13] Art Bell:  
 Okay, so it was not due to that, and whatever was occurring to you was utterly spontaneous.
