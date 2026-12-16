@@ -1415,7 +1415,13 @@ That's just that's what it's called. Is the Exchange Building? It's been, I mean
 Okay, all right. So a mental health facility where you would expect to get some pretty unusual stuff, I suppose, huh?
 
 [01:49:21] Brendan Cook:  
-Oh yeah, yeah, exactly. In fact, we did get some unusual stuff there. Yesterday, I had an email from the woman that owns it. I mean, we're in constant contact with her, you know, because this is an ongoing investigation that we're involved with.
+Oh yeah, yeah, exactly.
+
+[01:49:22] Barbara McBeath:  
+In fact, we did get some unusual stuff there.
+
+[01:49:26] Brendan Cook:  
+Yesterday, I had an email from the woman that owns it. I mean, we're in constant contact with her, you know, because this is an ongoing investigation that we're involved with.
 
 [01:49:35] Art Bell:  
 Now, you guys call me negative, but here you are. Tonight's presentation consists of a Wiccan house and a mental hospital. Now, gee whiz, your expectations from places like this should be what?
