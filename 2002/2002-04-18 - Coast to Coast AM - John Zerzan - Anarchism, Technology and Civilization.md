@@ -1169,7 +1169,7 @@ Okay. John, you're all right, John.
 Some other stuff too.
 
 [02:08:36] Art Bell:  
-No, go ahead. I mean, Running on Emptiness, The Pathology of Civilization. Let's talk about it first. I mean, what's the book about?
+No, go ahead. I mean, *Running on Emptiness: The Pathology of Civilization*. Let's talk about it first. I mean, what's the book about?
 
 [02:08:43] John Zerzan:  
 Which one?
@@ -2123,7 +2123,7 @@ You know those shoes you wear. I think there's a lot of petroleum probably in th
 Yep, I bet you're right.
 
 [03:50:22] Art Bell:  
-Of course, you could always go with bare feet. Listen, I want to give you a chance. We're running out of time here, real quickly. It's been awful lot of fun. Your book is Running on Emptiness, The Pathology of Civilization. Available where on Amazon, that kind of place?
+Of course, you could always go with bare feet. Listen, I want to give you a chance. We're running out of time here, real quickly. It's been awful lot of fun. Your book is *Running on Emptiness: The Pathology of Civilization*. Available where on Amazon, that kind of place?
 
 [03:50:36] John Zerzan:  
 I guess so. Yeah, it's around and about. Feral House is a pretty good distributor, I think.
