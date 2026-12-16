@@ -637,7 +637,7 @@ He was actually on the parking lot, roughly this time.
 [00:58:44] Art Bell:  
 Okay. All right. All right. Here it comes. Let's all listen. Number one. Here we go. I think. Come on, number one, play.
 
-[00:58:56] Unknown Speaker 6:  
+[00:58:56] Unknown Speaker 6 (recording):  
 That poor girl's gonna be terrified.
 
 [00:59:21] Art Bell:  
@@ -655,7 +655,7 @@ Oh yeah, yeah. I mean, we control everything that we do. I we talked about this.
 [01:00:36] Art Bell:  
 All right, here it is one more time. Everybody, listen carefully. The part that is the voice from elsewhere is Ben. Come over here, and it's pretty clear.
 
-[01:00:47] Unknown Speaker 6:  
+[01:00:47] Unknown Speaker 6 (recording):  
 That poor girl's gonna be terrified.
 
 [01:00:49] Art Bell:  
