@@ -1735,7 +1735,7 @@ Well, you're right in the middle of the action down there in San Diego because t
 But you are right in the center of operations. I doubt if you could ever penetrate it, but if you could, you'd see a lot of real interesting stuff.
 
 [01:54:40] Caller 24:  
-Well, here's what we got. We're looking at times 10 ten to the minus thirty-third, and we're looking at instead of black holes, we're looking at wormholes.
+Well, here's what we got. We're looking at times ten to the minus thirty-third, and we're looking at instead of black holes, we're looking at wormholes.
 
 [01:54:51] John Lear:  
 Yeah.
