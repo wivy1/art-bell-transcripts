@@ -806,7 +806,7 @@ You know, I think when creatively, when you are working in these areas and you o
 That's right.
 
 [02:18:54] Dean Koontz:  
-And many years ago, I wrote a book called Demon Seed, which was made into a movie with Julie Christie. And when the movie came out, some of the reviews said, "Well, this is absolutely impossible. It's ridiculous. It's about a woman whose house has a very elaborate security system, and her house is completely computer operated." And the reviewers said, "The idea that there would be a computer in a private home is so ridiculous that you can't get involved with the movie." Well, that movie came out in '77, and they were some of the reviewers were saying it was absurd to think of a computer in a private home.
+And many years ago, I wrote a book called Demon Seed, which was made into a movie with Julie Christie. And when the movie came out, some of the reviews said, "Well, this is absolutely impossible. It's ridiculous." It's about a woman whose house has a very elaborate security system, and her house is completely computer operated. And the reviewers said, "The idea that there would be a computer in a private home is so ridiculous that you can't get involved with the movie." Well, that movie came out in '77, and they were some of the reviewers were saying it was absurd to think of a computer in a private home.
 
 [02:19:28] Art Bell:  
 I loved that movie,
