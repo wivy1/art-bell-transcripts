@@ -1026,7 +1026,7 @@ All right, that's that's a fair answer. And then this art, those so-called relig
 I don't disagree that the true image of the the teacher that appeared at that time has been completely distorted. I don't disagree with that at all. again, you know, I I I simply offer my my research and, you know, I think you need to sit down with the radical writings of Morning Sky, the Bible, the Koran, and and all of these books, and and every individual has to to weigh them for themselves.
 
 [01:37:16] Art Bell:  
-All right, back we go east to the Rockies. You're on the air with Robert Morning Sky. Hello.
+All right, back we go east of the Rockies. You're on the air with Robert Morning Sky. Hello.
 
 [01:37:23] Caller 14:  
 Hi.
