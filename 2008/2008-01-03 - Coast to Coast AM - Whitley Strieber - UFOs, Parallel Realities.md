@@ -840,7 +840,7 @@ Yeah, there was no sense of going to sleep or anything. Now that said, I would n
 Wow. All right. Yeah, there we are. That's pretty much the telling of it. Or is there anything we miss that's important?
 
 [01:26:29] Whitley Strieber:  
-Well, I don't think that I will tell you. I want to tell you another incident.
+Well, I don't think that. I will tell you, I want to tell you another incident.
 
 [01:26:38] Art Bell:  
 Sure.
