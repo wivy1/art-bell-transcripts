@@ -1553,7 +1553,7 @@ Exactly, and Russia does it openly. We just don't do it openly because, quote, t
 [01:03:56] Art Bell:  
 I wonder, with the high profile of your case, if when they heard this, they had, as I said, some other independent source, and their view was, for something that came to you, you felt this strongly about that they also know about. Why would they put you in jail? That'd be my view. If I were President Bush, and I had intelligence that other sources had been giving this, my inclination might not be to you know lock you up and throw away the key.
 
-Here's a couple of faxes, dear Art. In order for these military people to have been let off easily at the direction of Bush or Dole, they may have been given some rather sensitive information by the entity via the Ouija board, perhaps potentially embarrassing information about the administration at the time. Please ask your guest if my guess is correct. Is it?
+Here's a couple of faxes. "Dear Art. In order for these military people to have been let off easily at the direction of Bush or Dole, they may have been given some rather sensitive information by the entity via the Ouija board, perhaps potentially embarrassing information about the administration at the time. Please ask your guest if my guess is correct." Is it?
 
 [01:04:48] Vance Davis:  
 Well, the Gulf War was part of the predictions, and exactly how long it would last, and how Saddam Hussein would not be hurt or anything else during the skirmish. So, there could have been things in there that were they would consider highly sensitive about many things that we had that we didn't really consider sensitive, but they would.
