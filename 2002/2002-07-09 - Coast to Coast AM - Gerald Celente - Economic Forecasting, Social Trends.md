@@ -1145,7 +1145,7 @@ This is not a democracy that we're living in. We're living in a plutocracy. A pl
 So they're going to fight to get the country back,
 
 [01:30:16] Gerald Celente:  
-And we really believe it may well happen. And and when you look at what's going on with this, the concentration of wealth, you know, who makes a hundred million dollars? How do these people walk off with a hundred? Nobody makes that kind of money unless you're stealing it, and they're stealing it from us because what's going to happen, Art, is these pension programs, as all the baby boomers start hitting retirement age and the retirement programs they're not going to have any money in them because they were lost by these crooks who stole it and left the country or or put it into other hidden places. So we're going to see revolution and we think it's going to happen from the angry middle class
+And we really believe it may well happen. And and when you look at what's going on with this, the concentration of wealth, you know, who makes $100 million? How do these people walk off with $100 million? Nobody makes that kind of money unless you're stealing it, and they're stealing it from us because what's going to happen, Art, is these pension programs, as all the baby boomers start hitting retirement age and the retirement programs they're not going to have any money in them because they were lost by these crooks who stole it and left the country or or put it into other hidden places. So we're going to see revolution and we think it's going to happen from the angry middle class
 
 [01:31:09] Art Bell:  
 And how
