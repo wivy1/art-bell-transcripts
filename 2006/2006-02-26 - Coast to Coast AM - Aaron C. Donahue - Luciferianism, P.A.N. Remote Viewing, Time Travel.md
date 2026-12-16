@@ -1469,10 +1469,10 @@ In 2008, yes, it will occur then. That's when your highest probability is that t
 Large numbers.
 
 [01:51:46] Aaron C. Donahue:  
-Large numbers. Not a third of the human race. I would say no more than
+Large numbers. Not a third of the human race. I would say no more than 10%.
 
 [01:51:51] Art Bell:  
-Ten percent. Ten percent. Ten
+Ten percent. Ten
 
 [01:51:52] Aaron C. Donahue:  
 Percent. No more than that.
