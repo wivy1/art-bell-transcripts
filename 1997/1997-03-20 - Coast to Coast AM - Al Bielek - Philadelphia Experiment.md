@@ -1718,13 +1718,13 @@ Right,
 [01:55:39] Art Bell:  
 All right. East of the Rockies, you're on the air with Al Bielek. Where are you calling from, please?
 
-[01:55:43] Caller 3:  
-I'm just tall in KCMO territory, and I can't see
+[01:55:43] Caller 3 (Charles):  
+This is Charles from KCMO territory in Kansas City, Missouri.
 
 [01:55:48] Art Bell:  
-Missouri. Kansas City, yes, sir. You have a question?
+Kansas City, yes, sir. You have a question?
 
-[01:55:49] Caller 3:  
+[01:55:49] Caller 3 (Charles):  
 I used to do. Well, first the comment and then the question. The comment is that the frog was flying in a magnetic field. Just all
 
 [01:55:59] Art Bell:  
