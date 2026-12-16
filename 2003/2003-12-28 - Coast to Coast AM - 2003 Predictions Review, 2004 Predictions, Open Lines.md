@@ -1032,61 +1032,61 @@ And that would allow for the second currency to be backed by gold for the intern
 [00:53:28] Art Bell:  
 Well, I'm with you all the way. Thank you. Fascinating, fascinating prediction, actually. Fascinating. I have seen all rumors and emails about gold, and there was some. I'm not saying in the mass media there has been any word that U.S. citizens again would not be allowed to own gold, but there's some rum. You know, what's the right word? There's rumbles going on on the internet about that sort of thing. So I guess they are looking at something related, and a dual currency-one to meet domestic demands and one to service foreign-is a very, very interesting idea. Let's watch that one very carefully. That, by the way, is prediction number thirteen. West of the Rockies, you're on the air.
 
-[00:54:17] Caller 14 (Phoenix James):  
+[00:54:17] Caller 14 (James):  
 Hi. Hi. Hello.
 
 [00:54:18] Art Bell:  
 Yes, hello. Where are you?
 
-[00:54:20] Caller 14 (Phoenix James):  
+[00:54:20] Caller 14 (James):  
 This is Phoenix James, or something like that.
 
 [00:54:23] Art Bell:  
 No, you're in Phoenix.
 
-[00:54:24] Caller 14 (Phoenix James):  
+[00:54:24] Caller 14 (James):  
 James.
 
 [00:54:25] Art Bell:  
 And you're James.
 
-[00:54:25] Caller 14 (Phoenix James):  
+[00:54:25] Caller 14 (James):  
 Yes, sir.
 
 [00:54:26] Art Bell:  
 All right, James, yell at me because you're not too loud, and.
 
-[00:54:29] Caller 14 (Phoenix James):  
+[00:54:29] Caller 14 (James):  
 Okay. What? You know how that guy was talking about a your guest about a Tesla and taking energy out of the atmosphere?
 
 [00:54:41] Art Bell:  
 Oh yes.
 
-[00:54:42] Caller 14 (Phoenix James):  
+[00:54:42] Caller 14 (James):  
 Well, I believe that we're going to find that these belches from the sun are from HAARP taking too much energy from out there.
 
 [00:54:53] Art Bell:  
 Well,
 
-[00:54:54] Caller 14 (Phoenix James):  
+[00:54:54] Caller 14 (James):  
 Causing it drain.
 
 [00:54:55] Art Bell:  
 Well, right now HAARP is not taking energy from the ionosphere. It's actually blasting energy at the ionosphere.
 
-[00:55:03] Caller 14 (Phoenix James):  
+[00:55:03] Caller 14 (James):  
 Doesn't that draw it according to that?
 
 [00:55:05] Art Bell:  
 Well, it absolutely could disturb it. It could disturb the ionosphere. That's what everybody's concerned about. One of the things anyway. So why don't I put down HAARP disturbs atmosphere? Okay, and whether it's coming or going, energy wise, the effect is you're predicting a disturbance of the ionosphere, right?
 
-[00:55:29] Caller 14 (Phoenix James):  
+[00:55:29] Caller 14 (James):  
 Actually, I was predicting it for the sun, sir.
 
 [00:55:33] Art Bell:  
 For the sun.
 
-[00:55:33] Caller 14 (Phoenix James):  
+[00:55:33] Caller 14 (James):  
 Uh-huh. Since that's what was described as where the energy comes from, where it comes, where we get it anyway.
 
 [00:55:40] Art Bell:  
