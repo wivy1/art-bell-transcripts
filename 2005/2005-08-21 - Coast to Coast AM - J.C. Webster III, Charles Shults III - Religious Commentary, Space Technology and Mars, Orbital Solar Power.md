@@ -1053,10 +1053,10 @@ You. You're lucky I'm even calling you, little man.
 Hello, J.C. How are you?
 
 [00:33:54] J.C. Webster III:  
-You're honored. I know.
+You're honored. I know. It's an honor for you.
 
 [00:33:56] Caller 7:  
-It's an honor for you. Hello. Well, you know what? Do you believe in Jesus?
+Hello. Well, you know what? Do you believe in Jesus?
 
 [00:34:04] J.C. Webster III:  
 That is the stupidest question I have ever, ever heard. Of course I believe in Jesus.
