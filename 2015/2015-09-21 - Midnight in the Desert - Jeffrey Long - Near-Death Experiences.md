@@ -426,7 +426,7 @@ Dark Matter News. I'm Leo Ashcraft. The crowded field of competitors for the Rep
 [01:12:00] Chris Hadfield (recording):  
 First recording from space station.
 
-[01:12:03] Unknown Speaker 1:  
+[01:12:03] Unknown Speaker 1 (recording):  
 Ten, nine.
 
 [01:12:05] Chris Hadfield (recording):  
@@ -438,10 +438,10 @@ For over 30 years, the space shuttle earned its place in history.
 [01:12:10] Chris Hadfield (recording):  
 The whalers and the explorers and the merchant traders that were sailing all around the world.
 
-[01:12:14] Unknown Speaker 1:  
+[01:12:14] Unknown Speaker 1 (recording):  
 Seven, six.
 
-[01:12:16] Unknown Speaker 2:  
+[01:12:16] Unknown Speaker 2 (recording):  
 Discovery, you have a go for... start on time.
 
 [01:12:17] Rob Navias (recording):  
