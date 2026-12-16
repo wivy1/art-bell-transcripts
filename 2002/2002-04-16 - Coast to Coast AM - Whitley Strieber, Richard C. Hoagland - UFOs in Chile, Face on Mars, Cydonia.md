@@ -1322,7 +1322,7 @@ On, and here is the subject: pioneering the future. And one of the two things, o
 And so, what did he say?
 
 [01:39:45] Richard C. Hoagland:  
-Said that this is NASA's new vision for the future. I'm quoting from his speech now, which is on the NASA website. To improve life here, which is all the spinoffs and all the, you know, biological stuff the space station is going to do and all that, to extend life to there, meaning manned missions to other places in the solar system, and to find life beyond. And he said this is the roadmap our people will follow into this new millennium. These are exciting times. We are on the threshold of discovery, and we hope to take you on that journey into the future. We will pioneer the future, he said. And as Lincoln tasked us, we will quote disdain the beaten path and seek regions hitherto unexplored. Now,
+Said that this is NASA's new vision for the future. I'm quoting from his speech now, which is on the NASA website. "To improve life here," which is all the spinoffs and all the, you know, biological stuff the space station is going to do and all that, "to extend life to there," meaning manned missions to other places in the solar system, "and to find life beyond." And he said, "This is the roadmap our people will follow into this new millennium." These are exciting times. We are on the threshold of discovery, and we hope to take you on that journey into the future. We will pioneer the future, he said. And as Lincoln tasked us, we will quote disdain the beaten path and seek regions hitherto unexplored. Now,
 
 [01:40:33] Art Bell:  
 Sounds like the intro to Star Trek, doesn't it? Yeah.
