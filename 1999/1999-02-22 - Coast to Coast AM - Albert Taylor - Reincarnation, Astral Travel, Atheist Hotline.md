@@ -12,7 +12,7 @@ Thank you, Neil Diamond. I got my photo, you know. And it's up on the website. H
 
 Then, of course, there's The Source, and I want to tell you about that. Brad Steiger and I have written a book called The Source, which touches every single aspect of the paranormal. And then, in the end, in a way that I refuse to give away, ties it all together. In other words, so much in the world of the paranormal-whether it's what Al Taylor is going to talk about tonight, or it's UFO sightings, or it's Bigfoot sightings, or it's any one of a gazillion things-our speculation is, with some substance, that there is a single source that will explain all of this. And that's what the book is: The Source. If you would like a dual autograph copy, be aware, my tolerance for autographing is very, very small indeed, and so I will poop out early, which means that you must order soon if you want the Brad Steiger and Art Bell autograph. Brad Steiger, I think, has a lot of stamina, and will probably keep doing it, but I won't. So, if you want a copy of The Source autographed, it's 1-800-864-7991. Now it's hit in the bookstores nationwide, but of course there will not be autographs there. 1-800-864-7991. One last item. Something you didn't know: the guy who does the voice
 
-[00:05:10] Ross Mitchell:  
+[00:05:10] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye.
 
 [00:05:13] Art Bell:  
