@@ -974,7 +974,7 @@ Just a couple quick comments. Number one, what are we going to do when the alien
 I think that a lot of people like myself will quit hoping and start, you know, really getting down to believing.
 
 [01:00:43] Caller 11 (John):  
-A couple more comments. A suggestion for a show. Sometimes there's a lot of people like me out here that drive, all right? Truck drivers, pizza delivery, what have you. Why not have a show sometime?
+A couple more comments. A suggestion for a show. Sometimes there's a lot of people like me out here that drive all night. Truck drivers, pizza delivery, what have you. Why not have a show sometime?
 
 [01:00:56] Art Bell:  
 Are you? Excuse me. Are you in a truck?
@@ -1771,7 +1771,7 @@ I was just saying, it's about time for me to get to work. I'm drinking my mornin
 I see. Okay. Well, it's great to hear from you. You must have had something on your mind when you called.
 
 [01:37:33] Caller 21 (Dave):  
-Well, you keep me company out here. There's not a whole lot in my downtime, so I'm fortunate enough to have some internet out here. It's good to have you out there and keeping me company. I this past week, though, to be specific, probably some of the best programming you've put out there. I especially like the space elevator episode you had on.
+Well, you keep me company out here. There's not a whole lot to do in my downtime, so I'm fortunate enough to have some internet out here. It's good to have you out there and keeping me company. I this past week, though, to be specific, probably some of the best programming you've put out there. I especially like the space elevator episode you had on.
 
 [01:37:55] Art Bell:  
 So did I.
