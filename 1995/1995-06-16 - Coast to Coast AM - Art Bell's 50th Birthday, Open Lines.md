@@ -769,13 +769,13 @@ These guys are friends of mine, by the way.
 Really?
 
 [00:54:42] Caller 11 (Greg):  
-And I remember months ago you used the Shadowfax song for bumper music because I
+And I remember months ago you used the Shadowfax song for bumper music because-
 
 [00:54:48] Art Bell:  
-Did.
+I did?
 
 [00:54:49] Caller 11 (Greg):  
-Yeah, because it caught my attention. I used Dreams of Children. No, yeah, Dreams of Children is the CD, and Another Country was the song that you played. They used a lot of flutes and things, just like Cusco does.
+Yeah, because it caught my attention. You used Dreams of Children. No, yeah, Dreams of Children is the CD, and Another Country was the song that you played. They used a lot of flutes and things, just like Cusco does.
 
 [00:55:00] Art Bell:  
 I, you know what? I think you're right, and I'm trying to remember. I'm going to take a guess. This is a group that I thought sounded just like Cusco,
