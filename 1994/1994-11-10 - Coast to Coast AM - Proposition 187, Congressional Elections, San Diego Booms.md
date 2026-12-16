@@ -501,7 +501,7 @@ On the subject of President Clinton, yesterday I was wondering whether he was go
 
 Don't forget, Lindsey Williams will be here tomorrow morning. Is it Williams? I hope it is. Lindsey Williams, yes. And he'll be talking about new diseases. We're going to fire that one up at 11 o'clock Pacific time. Should be fascinating.
 
-Here is a fax from Ralph in Tacoma. In President Clinton's speech, he stated he is going on with his agenda, and he's against undoing what has been passed already. By the way, says Ralph, this is done on my new Sanyo fax machine. I love it. And then this to Art. For some time, I was very much afraid the Washington liberals would be successful in shutting the nation's talk show hosts up. That time, hopefully, is now deferred. But we must exercise eternal vigilance, lest it threaten to occur again. I agree with that. With the Republicans in place, talk radio is now safe. Thank goodness. On the wildcard line, you're on the air.
+Here is a fax from Ralph in Tacoma. In President Clinton's speech, he stated he is going on with his agenda, and he's against undoing what has been passed already. By the way, says Ralph, this is done on my new Sanyo fax machine. I love it. And then this to Art: "For some time, I was very much afraid the Washington liberals would be successful in shutting the nation's talk show hosts up. That time, hopefully, is now deferred. But we must exercise eternal vigilance, lest it threaten to occur again." I agree with that. With the Republicans in place, talk radio is now safe. Thank goodness. On the wildcard line, you're on the air.
 
 [00:48:18] Caller 8:  
 Oh, thank you for answering my call.
