@@ -792,13 +792,13 @@ Right. Energy.
 Okay. Yes. right. We've discussed this, and I agree absolutely. First law of thermodynamics, the foundation of all physics. Energy can neither be created nor destroyed. And again, and I've addressed you on this. Does it really matter if our energy is preserved in the form of a combination of soil and nitrogen and cosmic dust that will exist, yes, in many variations throughout all eternity? But it won't be Art Bell consciousness. Your lights will be out. So I mean, do you really get that much consolation out of the fact that you'll know that? Well, one day I'm going to be dirt, and that's good enough for me. Because if it is great, then you know you're set.
 
 [01:14:43] Art Bell:  
-No, that's not good enough for me. Okay,
+No, that's not good enough for me.
 
 [01:14:44] Matthew Alper:  
-I
+Okay.
 
 [01:14:45] Art Bell:  
-Don't want to think one day I'm going to be dirt.
+I don't want to think one day I'm going to be dirt.
 
 [01:14:47] Matthew Alper:  
 Right. Okay. So how do you perceive that eternal consciousness? How will it be more than dirt? How will it resemble Art Bell at all, or will it?
