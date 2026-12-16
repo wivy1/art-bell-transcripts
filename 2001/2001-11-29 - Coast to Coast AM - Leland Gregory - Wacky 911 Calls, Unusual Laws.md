@@ -176,7 +176,13 @@ Hello, Mr. Bell.
 Mr. Caller.
 
 [00:19:02] Caller 4:  
-Let me turn on my radio. Oh yes, at least. Can I tell you how thrilled I am to finally speak to you?
+Let me turn on my radio.
+
+[00:19:03] Art Bell:  
+Oh yes, at least.
+
+[00:19:05] Caller 4:  
+Can I tell you how thrilled I am to finally speak to you?
 
 [00:19:07] Art Bell:  
 Well, you may. Where are you?
