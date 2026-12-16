@@ -1201,7 +1201,7 @@ After a while, it's just like another box.
 Just like another box. Yeah, I got you. All right. Well, thank you very much. It's like asking a bank teller, what's it like having that much money? Even though it's not your money, you're laying hands on you know just zillions of dollars. What's it like? And you know it's kind of like most tellers will say, big deal, just like more paper. East of the Rockies, you're on the air. Hello.
 
 [01:29:19] Caller 11 (Kathy):  
-Hi, Art. It's Kathy from Woodbury, New Jersey.
+Hi, Art. It's Kathy from Woodbridge, New Jersey.
 
 [01:29:20] Art Bell:  
 Hi, Kathy.
