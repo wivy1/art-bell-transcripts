@@ -117,10 +117,10 @@ We can trace things back, let's say to the Babylonian astronomy. You go back to 
 How much earlier? I mean, here we're already talking about long before Christ.
 
 [00:11:16] Richard L. Thompson:  
-Yeah, well, the indications that I found would put it back around 3,000 B.C. or let's say 2,500 B.C.
+Yeah, well, the indications that I found would put it back around 3,000 B.C. or let's say 2,500 B.C. 2,500 years before Christ came to Earth.
 
 [00:11:26] Art Bell:  
-2,500 years before Christ came to Earth. Right, doctor. But that to go along with that, to go along with this advanced scientific knowledge, there would have to be, or you would imagine there would be, an advanced civilization of some sort that would benefit from all of this advanced knowledge that was there then. Wouldn't that make sense?
+Right, doctor. But that to go along with that, to go along with this advanced scientific knowledge, there would have to be, or you would imagine there would be, an advanced civilization of some sort that would benefit from all of this advanced knowledge that was there then. Wouldn't that make sense?
 
 [00:11:52] Richard L. Thompson:  
 Well, yes. It would seem knowledge can't exist in a vacuum. People had to have institutions both for doing the research, making measurements, and you know supporting the scientists, and then they would have to have institutions for teaching that knowledge and passing it down, and so forth.
@@ -363,7 +363,7 @@ Yeah. By the way, there's a funny thing about that alignment of planets that occ
 Right.
 
 [00:37:18] Richard L. Thompson:  
-One should say perhaps celestial bodies instead of planets. But and we're talking about Mercury, Venus, Mars, Jupiter, and Saturn. Uranus, Neptune, and Pluto supposedly weren't known back in those in those days. In fact, they weren't discovered until recently. But a curious thing is that Uranus, Neptune, and Pluto also are part of that alignment.
+One should say perhaps celestial bodies instead of planets. But and we're talking about Mercury, Venus, Mars, Jupiter, and Saturn. Uranus, Neptune, and Pluto supposedly weren't known back in those days. In fact, they weren't discovered until recently. But a curious thing is that Uranus, Neptune, and Pluto also are part of that alignment.
 
 [00:37:41] Art Bell:  
 Ha ha ha! You mean this flat Earth, whatever it is, that really isn't a flat Earth description at all. You're telling me it includes those three planets?
