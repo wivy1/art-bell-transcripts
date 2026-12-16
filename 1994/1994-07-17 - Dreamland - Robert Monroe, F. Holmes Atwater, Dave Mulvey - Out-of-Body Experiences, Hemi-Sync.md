@@ -168,7 +168,7 @@ So I had another friend, a psychologist, named Foster Bradshaw, and I finally go
 Uh huh.
 
 [00:17:56] Robert Monroe:  
-And I said, " Well, thinking about my business and my home and my wife and two children, and I said, " Well, how long would this take?" He says, " Well, that's not important. How long it takes was how long you think it'd take." He says, " Well, oh, maybe ten to fifteen to twenty years." And I had my usual run with him, and I said, " Well, Brad, what would you do?" Knowing that he has a wife who had two grand pianos, and that's why his industrial psychologist in New York maintains things like that. I says, " What would you do, Brad?" He looks at me with this lofty, all lofty smile and says, " It's not my problem. It's yours."
+And I said, well, thinking about my business and my home and my wife and two children, and I said, "Well, how long would this take?" He says, " Well, that's not important. How long it takes was how long you think it'd take." He says, " Well, oh, maybe ten to fifteen to twenty years." And I had my usual run with him, and I said, " Well, Brad, what would you do?" Knowing that he has a wife who had two grand pianos, and that's why his industrial psychologist in New York maintains things like that. I says, " What would you do, Brad?" He looks at me with this lofty, all lofty smile and says, " It's not my problem. It's yours."
 
 [00:18:42] Art Bell:  
 Yeah, nice answer. How much experimentation had you begun to do with this? In other words, once you realized it wasn't going to kill you, as you continued to have these experiences, what did you try to do?
