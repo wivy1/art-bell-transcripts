@@ -1470,7 +1470,7 @@ What is your opinion on that?
 I I have none particularly about the source of them. We we hear strange noises here all the time. Big booms, and we sort of know what they are. They're dropping bombs over at Fort Irwin. And and when I say big booms, I mean gigantic booms. So we're kind of used to hearing strange noises. But I I know what you're referring to on the internet. And no, I I have no idea. I guess he's gone. That's sad. Well, that's the cellular world that we live in now. Now you know why we require that our guests have a corded phone. Sorry about that, sir. The gods were not smiling on you. Dark matter, and you're on the air. Hello.
 
 [01:48:15] Caller 32 (Joey):  
-Hello, this is Joey, Alabama.
+Hello, this is Joey from Alabama.
 
 [01:48:19] Art Bell:  
 Hi, Joey.
