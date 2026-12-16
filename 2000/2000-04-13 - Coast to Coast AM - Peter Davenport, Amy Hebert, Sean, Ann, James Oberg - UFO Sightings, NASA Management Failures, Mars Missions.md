@@ -509,7 +509,7 @@ It had to be below the clouds. So I'd say good. Oh, within 2,000 feet.
 Okay.
 
 [00:28:22] Sean:  
-We traveled about four blocks. Now it was about 75 degrees above the horizon. That's when we pulled in a parking lot, and I get a clear view of it. My passenger, my girlfriend, stepped out of the car. I was careful to listen for a sound. There was no sound whatsoever, but it was clearly it emitted a light, but it wasn't necessarily from a bulb. The whole thing kind of glowed. It was an orange light. The intensity level varied, flickered, kind of faded in and out, and the entire thing just glowed, no sound whatsoever. At that point, it kind of made a V shape, started to return back from the way it came, only-
+We traveled about four blocks. Now it was about 75 degrees above the horizon. That's when we pulled in a parking lot, and I could get a clear view of it. My passenger, my girlfriend, stepped out of the car. I was careful to listen for a sound. There was no sound whatsoever, but it was clearly it emitted a light, but it wasn't necessarily from a bulb. The whole thing kind of glowed. It was an orange light. The intensity level varied, flickered, kind of faded in and out, and the entire thing just glowed, no sound whatsoever. At that point, it kind of made a V shape, started to return back from the way it came, only-
 
 [00:29:04] Art Bell:  
 Oh, really?
@@ -593,7 +593,7 @@ Oh yeah, it was almost above me at one point.
 Right above you.
 
 [00:31:48] Sean:  
-Yeah yeah, seventy five degrees out on the horizon.
+Yeah yeah, 75 degrees out on the horizon.
 
 [00:31:52] Art Bell:  
 So, you saw a UFO. I mean that's the I guess that's all you can say if you're not willing to go further and you really can't based on what you saw. You saw an unidentified flying object.
@@ -782,7 +782,7 @@ All right, go take a look. You won't believe your eyes.
 I don't know about you, but I have spent endless hours watching NASA's mission control on the NASA Channel, C-band satellite, and then finally Ku-band satellite. And I never expected to have the opportunity to actually speak with somebody who worked there, but not just worked there, but worked there for 22 years. That's a whole career, or at least one career. James Oberg, welcome to the program.
 
 [00:40:13] James Oberg:  
-Hello.
+Hello, Art.
 
 [00:40:14] Art Bell:  
 Hi. First of all, an honor to have you here. Of course.
@@ -884,10 +884,10 @@ Put a lot of smoke in the basement.
 Yeah, I did it in my mother's living room, and I cost her a rug. Long sad story. But yeah, it's something that gets in your blood, I guess, and once there, it never leaves.
 
 [00:48:05] James Oberg:  
-Well, you're doing something that's just historical. You're doing something, and not take anything away from people who do important work with keeping our society functioning and advancing knowledge and education and so forth. Those are all critical jobs. But there's only one time in human history we think that people have gotten off the planet and have broken through. It's the kind of thing that people, I think, a thousand years now will remember this last century for. They won't remember the presidents or the politicians or the sports figures or the entertainment figures or even the names of the countries. But they'll know that people went into space for the first time, opened that doorway and stepped through
+Well, you're doing something that's just historical. You're doing something, and not take anything away from people who do important work with keeping our society functioning and advancing knowledge and education and so forth. Those are all critical jobs. But there's only one time in human history we think that people have gotten off the planet and have broken through. It's the kind of thing that people, I think, a thousand years from now will remember this last century for. They won't remember the presidents or the politicians or the sports figures or the entertainment figures or even the names of the countries. But they'll know that people went into space for the first time, opened that doorway and stepped through it.
 
 [00:48:45] Art Bell:  
-I guess the big question is, thirty years plus now later, why haven't we gone back? Yes, we did the shuttle and we've done a lot of orbiting, but not back to the moon, not rushing ahead to Mars, as I'm sure you would have wished and many others.
+I guess the big question is, 30 years plus now later, why haven't we gone back? Yes, we did the shuttle and we've done a lot of orbiting, but not back to the moon, not rushing ahead to Mars, as I'm sure you would have wished and many others.
 
 [00:49:00] James Oberg:  
 Yes.
@@ -992,13 +992,13 @@ And there's this dynamic tension. And Mr. Goldin is a terrific inspirer, and he 
 Oh yes,
 
 [01:04:42] James Oberg:  
-It was a great success, and there were a lot of things done right. The program manager for that was Donna Shirley, and she led that that team. She wrote a book called Managing Martians, a marvelous book. And she's now, well, she left NASA because they asked her to be in charge of the follow-on probes, the ones that turned out to fail. She looked at that and said, "This can't be done. There's not enough resources. I can't redo this Pathfinder success because you're asking me to make four missions at less than the price of one, and there's too many corners have to be cut. I don't want to be here for the train wreck."
+It was a great success, and there were a lot of things done right. The program manager for that was Donna Shirley, and she led that team. She wrote a book called Managing Martians, a marvelous book. And she's now, well, she left NASA because they asked her to be in charge of the follow-on probes, the ones that turned out to fail. She looked at that and said, "This can't be done. There's not enough resources. I can't redo this Pathfinder success because you're asking me to make four missions at less than the price of one, and there's too many corners have to be cut. I don't want to be here for the train wreck."
 
 [01:05:14] Art Bell:  
 Nobody told us about that. I never heard that from Donna Shirley.
 
 [01:05:18] James Oberg:  
-Well, it's she's not talking about now, and she's been people been saying about people been saying those kind of things. But this culture, this NASA can do culture, people who are used to doing miracles, who are used to doing things that no one on this planet has ever done before, and to some degree, they. If you don't have enough judgment, real world judgment, and just experience in the world, and the bruises and the black eyes and the broken bones of that life gives you, you think you can do more than you can. Especially when some people at NASA get the feeling that they're the smartest people in the world. They say that we get the smartest people in the world working for us. Well, duh. Why were you so stupid?
+Well, she's not talking about it now, and she's been people been saying about people been saying those kind of things. But this culture, this NASA can do culture, people who are used to doing miracles, who are used to doing things that no one on this planet has ever done before, and to some degree, they. If you don't have enough judgment, real world judgment, and just experience in the world, and the bruises and the black eyes and the broken bones of that life gives you, you think you can do more than you can. Especially when some people at NASA get the feeling that they're the smartest people in the world. They say that we get the smartest people in the world working for us. Well, duh. Why were you so stupid?
 
 [01:06:03] Art Bell:  
 A lot of people right now are talking about a division between NASA and JPL, almost a almost an open warfare between the two. Do you believe there to be anything to that?
@@ -1214,7 +1214,7 @@ About it if this stuff hadn't been imagined and written.
 Okay, but here's nevertheless what surprised me about it. As you know, I guess you were no great fan of Richard C. Hoagland for a long time.
 
 [01:31:19] James Oberg:  
-Richard, I have go back to 1981 to the Mars conference. I know if I know all about his furry slippers and other items. He's a delightful storyteller, and we worked together on Star and Sky magazine.
+Richard and I have gone back to 1981 to the Mars conference. I know all about his furry slippers and other items. He's a delightful storyteller, and we worked together on Star and Sky magazine.
 
 [01:31:31] Art Bell:  
 All right, but where I'm going here is he's been a longtime critic of NASA and a longtime advocate of the Cydonia region, as you well know.
@@ -1460,7 +1460,7 @@ Yeah. So there's a whole other two hour discussion on that. I do have a speech I
 Well, it's going. It's turning out to be a very expensive space station, indeed. Is it one of those projects that gathered forward momentum and really should have been done in a different way, and is just sort of going on its own momentum now. That's
 
 [02:06:02] James Oberg:  
-Let me just quote you and say you write right back to you because I think that those exact words I would have used, and maybe you've read my stuff, or maybe just great minds work in parallel, Art. Because this project has been one that has always sought justification, and the main justification appears to be to build it, and they will come to build something big, anything big, and there always are going to be payoffs to that kind of work. The question always is, are they enough, and could you gotten the same payoffs for a whole lot less expenditures? The country decided to build a space station. That's national policy, and my concern is the way it's being done is both wasteful and also they're introducing new risks. Here you go again with space flight, which is inherently risky and dangerous, and is full of unpleasant surprises. And it's just inexcusable to keep adding new risks and new surprises, guarantee new surprises by bad management back on Earth.
+Let me just quote you and say it right back to you because I think that those exact words I would have used, and maybe you've read my stuff, or maybe just great minds work in parallel, Art. Because this project has been one that has always sought justification, and the main justification appears to be to build it, and they will come to build something big, anything big, and there always are going to be payoffs to that kind of work. The question always is, are they enough, and could you gotten the same payoffs for a whole lot less expenditures? The country decided to build a space station. That's national policy, and my concern is the way it's being done is both wasteful and also they're introducing new risks. Here you go again with space flight, which is inherently risky and dangerous, and is full of unpleasant surprises. And it's just inexcusable to keep adding new risks and new surprises, guarantee new surprises by bad management back on Earth.
 
 [02:07:02] Art Bell:  
 All right. Here's somebody I think with a really relevant question. First-time caller line. You're on the air with James Oberg. Hi.
@@ -1523,7 +1523,7 @@ So, in other words, they should be looking at some of this stuff.
 Well, if not them, then as or North Korea, someone else should be looking at it to fund it on their own. It's most of these ideas, as in any kind of groundbreaking area, most of these ideas are going to fail. A lot of them are really flaky. Some of them have within them, I think, the seeds of some extremely profitable and successful programs. You can't tell right now; it's going to shake out. All you can do right now is keep looking for new ideas, and that's why this topic, Art, why I think why your show is a culturally important thing because people have said that there's a scientist named Haldane who said that the universe he said is probably not only queerer than we imagine, it's queerer than we can imagine, and we need to stretch our imaginations in space and elsewhere. And right now, rather than being judgmental, I'd like to be more encouraging to these ideas.
 
 [02:13:08] Art Bell:  
-All right, good Wildcard line. You're on the air with James Oberg. Good morning.
+All right, good. Wildcard line. You're on the air with James Oberg. Good morning.
 
 [02:13:13] Caller 3 (Bill):  
 Good morning, Art. This is Bill from West Hartford, Connecticut. I have three important questions on Cydonia. I'm not going to ramble. I'm reading my questions right now. Let me read them.
