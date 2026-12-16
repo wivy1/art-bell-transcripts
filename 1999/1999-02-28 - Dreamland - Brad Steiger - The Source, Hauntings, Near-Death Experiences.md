@@ -405,7 +405,7 @@ This is KOMO, KOMO, KOMO. News Talk 1000.
 This is Scoot on KOMO News Talk 1000. All things that fly, even the birds, are heading to the Puyallup Fairgrounds for the Northwest Aviation Conference and Trade Show. It's February 27 to 28. Doors will open at 9 a.m. on Saturday and 10 a.m. on Sunday. This annual event is free to the public. And join me for Seattle's hottest talk about Seattle's biggest issues weekday mornings, nine to eleven, here on KOMO News Talk 1000.
 
 [00:51:43] KOMO announcer:  
-Newstalk 1000. KOMO, Seattle. Fisher Broadcasting. The best news. Plus traffic every six minutes in the morning. On KOMO, Newstalk 1000. Seattle's new traffic and weather station.
+Newstalk 1000. KOMO, Seattle. Fisher Broadcasting. The best news. Plus traffic every six minutes in the morning. On KOMO, Newstalk 1000. Seattle's news, traffic and weather station.
 
 [00:52:09] Catherine Smith:  
 From ABC News. I'm Catherine Smith, marking the end of the Persian Gulf War eight years ago today, under a light rain and an overcast sky, about 300 people gathered at Arlington National Cemetery to pay tribute to the 400 Americans who did not come home. Gulf War Commander, retired General Norman Schwarzkopf told them,
@@ -1138,7 +1138,7 @@ That would be hell on earth.
 All right, stay right where you are. Again, we'll be right back from an area near Dreamland. This is Dreamland.
 
 [02:19:21] KOMO announcer:  
-Ernie Brown, weekday afternoon, three till six on KOMO News Talk 1000, Seattle's new traffic and weather station.
+Ernie Brown, weekday afternoon, three till six on KOMO News Talk 1000, Seattle's news, traffic and weather station.
 
 [02:23:26] Eric Heintz:  
 At 9:33, the KOMO 24-hour traffic network reports northbound 405 just past 167. There's a disabled vehicle taking up the right lane. For heading over the passes, I-90 Snoqualmie traction tires advised, and US-2 Stevens Pass traction tires are also advised. The KOMO Weather Center forecast for tonight: showers and breezy, lows 35 to 40 degrees, wind southwest 15 to 25 miles per hour.  I'm Eric Heintz with Art Bell on KOMO News Talk 1000.
