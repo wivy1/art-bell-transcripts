@@ -776,7 +776,13 @@ They're as in dead. And this is documented.
 Oh, but wait! How many people are we talking about here?
 
 [01:54:23] Jonathan Reed:  
-We're talking about three team members that did the actual analysis. And they're dead. They are dead. And this is documented and can be verified and looked up.
+We're talking about three team members that did the actual analysis.
+
+[01:54:27] Art Bell:  
+And they're dead?
+
+[01:54:28] Jonathan Reed:  
+They are dead. And this is documented and can be verified and looked up.
 
 [01:54:33] Art Bell:  
 Well, we'll do that on a future show. I'm going to have you on. I just wanted to have you on to tell everybody that's horrible. Absolutely.
