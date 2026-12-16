@@ -2277,7 +2277,7 @@ Thank you very much.
 [02:16:19] Art Bell:  
 I will continue to hold this line open for the Caribbean. That line is now open exclusively for the Caribbean, and I'll tell you, I've got a fax here. This came in at 8 p.m. Pacific time.
 
-Major breaking news at 8 o'clock this evening. KNXT AM radio reports meteorologists are identifying Luis, the present hurricane in the Caribbean, as being the strongest in 50 years. Apparently, it is aimed at Puerto Rico and/or the U.S. Virgin Island area. Also, please an update on Montserrat. I don't have that right now, but this hurricane is a bad one. On my Caribbean line, you're on the air. Hello.
+"Major breaking news at 8 o'clock this evening. KNXT AM radio reports meteorologists are identifying Luis, the present hurricane in the Caribbean, as being the strongest in 50 years. Apparently, it is aimed at Puerto Rico and/or the U.S. Virgin Island area. Also, please an update on Montserrat." I don't have that right now, but this hurricane is a bad one. On my Caribbean line, you're on the air. Hello.
 
 [02:17:04] Caller 18:  
 Hello.
