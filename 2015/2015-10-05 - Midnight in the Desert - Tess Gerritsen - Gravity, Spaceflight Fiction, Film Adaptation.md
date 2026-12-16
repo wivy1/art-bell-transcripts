@@ -530,7 +530,7 @@ But you know what? These are people who were able to prove access by the produce
 Right.
 
 [00:42:19] Tess Gerritsen:  
-Turn. They said, Oh, we're not interested. And a few years later, they made the movie The Walk of Shame. So he sued, and this is what's chilling about it. So he's lost on appeal. The other side, the studio side, has now personally sued the writer's attorney for taking the case.
+Turn. They said, "Oh, we're not interested." And a few years later, they made the movie The Walk of Shame. So he sued, and this is what's chilling about it. So he's lost on appeal. The other side, the studio side, has now personally sued the writer's attorney for taking the case.
 
 [00:42:39] Art Bell:  
 What? What? What? They sued his attorney for
@@ -1928,7 +1928,7 @@ I do. I mean,
 Instead of sense,
 
 [02:15:29] Tess Gerritsen:  
-I am stuck on. I am stuck on logical explanations. I'm sorry.
+I am stuck on logical explanations. I'm sorry.
 
 [02:15:35] Art Bell:  
 All right. Let's see what Robert has. Robert on Skype. You're on the air.
