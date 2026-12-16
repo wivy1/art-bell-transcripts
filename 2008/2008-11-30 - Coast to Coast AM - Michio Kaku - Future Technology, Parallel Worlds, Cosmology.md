@@ -494,10 +494,10 @@ And turn inward, while the West turned outward. And you know, why are we speakin
 For the moment, and I hope it remains so. But I don't know, Professor. So, on balance, you'd rate yourself optimistic or no?
 
 [01:19:34] Michio Kaku:  
-Well, I don't know. Current trends are not very good. With the no, they're not.
+Well, I don't know. Current trends are not very good with the-
 
 [01:19:39] Art Bell:  
-I'm sorry. I've got to hold it right there. We'll be right back.
+No, they're not. I'm sorry. I've got to hold it right there. We'll be right back.
 
 [01:19:44] Art Bell:  
 Morning, everybody. My guest is one of the best minds, one of the brightest minds in the world, Dr. Michio Kaku, and his new book, newest book, I guess, is Physics of the Impossible, which is an awful lot of fun. Some of what you're hearing this morning and some of what we have yet to touch on certainly is laid out in a very articulate manner in this book. I suggest you go out and get it if you like listening to Professor Kaku. He explains things in a way that, well, you can understand, you know, physics that you can understand, and we'll get back to him in a moment. I, I've had, you know, he said he's perhaps not quite as optimistic as he's been as he looks around the world and looks at what's currently going on in the world, and certainly I've had to reorder some of my thinking. Watching this financial crisis unwind recently worldwide has been astounding to me. I just is just mind boggling to me that the United States, now of course the rest of the world as well, Asia, Europe, all of us could go down the drain, the proverbial train so quickly, you know, a couple of weeks, a couple of months, and what has taken so long to build, you know, appeared to be virtually disintegrating, really disintegrating. It's been one of the most frightening things that I think I've ever seen. Day by day, watching it happen, watching those experts comment on how could this be happening, how could our financial world be ending? What took so long to build could end so quickly, so abruptly. Just absolutely amazing. Back to Dr. Kaku in a moment, And once again, Dr. Kaku, welcome back, Doctor. So you're not so optimistic, and I-I don't obviously you're not a financial expert, but I wonder what it's been like for you watching this incredible period of, you know, the last month or two.
