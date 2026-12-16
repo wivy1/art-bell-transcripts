@@ -2282,7 +2282,7 @@ They turned the cameras and the microscopic imager on those tracks. Now, instead
 Right.
 
 [01:38:10] Charles Shults III:  
-They stand upright. I have the microscopic image that shows the spirals standing on the sand in the track that was absolutely flat and ridged by the rover's wheels.
+They stand upright. I have the microscopic image that shows the spherules standing on the sand in the track that was absolutely flat and ridged by the rover's wheels.
 
 [01:38:22] Art Bell:  
 Are you trying to suggest it rains on Mars?
