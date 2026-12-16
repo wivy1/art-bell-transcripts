@@ -791,7 +791,7 @@ I don't even want to think about it.
 Some would say that we're in a war now because of oil. I don't know if I would say that. I perhaps suspect it. Certainly has something to do with oil. I don't know, but gee, five years from now or ten years from now, the whole world could be aflame because of oil, couldn't it?
 
 [01:10:09] Joseph Meyer:  
-I think that's a very good possibility, and I think if things even stay stable to somewhat of a point, we're going to see significantly higher energy prices in the U.S. I read in the paper this morning the truckers out in California protesting $2.50 a gallon fuel costs had to rise to 36 cents a gallon just in two weeks.
+I think that's a very good possibility, and I think if things even stay stable to somewhat of a point, we're going to see significantly higher energy prices in the U.S. I read in the paper this morning the truckers out in California protesting $2.50 a gallon fuel costs had a rise of 36 cents a gallon just in two weeks.
 
 [01:10:33] Art Bell:  
 Yes,
