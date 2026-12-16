@@ -305,7 +305,7 @@ Yeah.
 And you answered what?
 
 [00:44:11] Jeremy Meador:  
-I actually have my cell phone at the moment.
+I actually only have my cell phone at the moment.
 
 [00:44:16] Art Bell:  
 Yeah, I understand that. When he asked you if you have a landline phone, what did you say?
