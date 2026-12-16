@@ -2183,7 +2183,13 @@ Okay, now that you do know who we mean, then this sort of thing must really scar
 I mean, can you imagine a more unlikely group of people to set out to clone? I mean, this is everyone's nightmare, and I think that they represent the and play into the hands of every critic of cloning and stem cell technology.
 
 [02:53:27] Art Bell:  
-Yeah, Professor, this is awful. Listen, I'm going to have you back. Thank you. It's like we're not done. This was wonderful, but we're out of time. That's it. All I can say is a incredible interview, Professor. Thank you.
+Yeah, Professor, this is awful. Listen, I'm going to have you back.
+
+[02:53:31] Ronald Munson:  
+Thank you.
+
+[02:53:31] Art Bell:  
+It's like we're not done. This was wonderful, but we're out of time. That's it. All I can say is a incredible interview, Professor. Thank you.
 
 [02:53:41] Ronald Munson:  
 Thank you.
