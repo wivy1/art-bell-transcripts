@@ -2097,7 +2097,7 @@ and you could crumple it up and it would spring right back out again.
 Right.
 
 [02:08:10] Art Bell:  
-Is that similar to the material that you described a little while
+Is that similar to the material that you described a little while ago?
 
 [02:08:15] John Lear:  
 As the construction,
