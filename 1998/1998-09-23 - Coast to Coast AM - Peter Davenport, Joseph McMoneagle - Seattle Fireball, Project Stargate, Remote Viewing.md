@@ -481,7 +481,7 @@ Yeah, we've been getting as many calls as you've been getting, apparently, Art. 
 Of what they saw in Dallas?
 
 [00:44:23] Peter Davenport:  
-Yeah, and we also took a report from a gentleman down in Oregon, who - green ball of light as well.
+Yeah, and we also took a report from a gentleman down in Oregon who saw that green ball of light as well.
 
 [00:44:32] Art Bell:  
 You're getting calls right now.
