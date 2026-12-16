@@ -1025,7 +1025,7 @@ Volcano, Hawaii.
 All right. Let me give that again. It's Professor Paul W. Dixon, D-I-X-O-N, and it's P.O. Box 244 in Volcano, Hawaii, 96785. All right. West of the Rockies, you're on the air with Professor Dixon. Hello.
 
 [01:47:46] Caller 10:  
-Hi. Hi. On the air.
+Hi. Hi. Am I on the air?
 
 [01:47:47] Art Bell:  
 You are. Where are you?
@@ -1037,7 +1037,7 @@ I am in Las Vegas.
 Yes, sir.
 
 [01:47:52] Caller 10:  
-Professor Dixon, I said that you were nominated for Nobel prizes. In what field?
+Professor Dixon, Art said that you were nominated for Nobel prizes. In what field?
 
 [01:47:59] Paul W. Dixon:  
 In physics.
