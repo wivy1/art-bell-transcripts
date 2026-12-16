@@ -689,10 +689,13 @@ Yeah, I think I've I've got that. How much money were you handling?
 It was a small sum, a little over ten million.
 
 [00:52:37] Art Bell:  
-Ten million. Well, so yeah, you can't miss. You can't get out early, but conversely, if you got out late, you could do some serious damage to your clients,
+Ten million. Well, so yeah, you can't miss.
+
+[00:52:42] Benjamin Baruch:  
+You can't get out early, but conversely, if you got out late, you could do some serious damage to your clients, to your customers.
 
 [00:52:49] Art Bell:  
-To your customers. Yeah, yeah. So you here you are. I guess at this point, you sat down and you prayed to God, asking God if you ought to sell your stock, and God answered you. Is that what you're saying?
+Yeah, yeah. So you here you are. I guess at this point, you sat down and you prayed to God, asking God if you ought to sell your stock, and God answered you. Is that what you're saying?
 
 [00:53:12] Benjamin Baruch:  
 It's not exactly like that.
