@@ -1813,8 +1813,11 @@ He almost sounds like he has a cold.
 [02:11:01] Art Bell:  
 Let's see. I'm not far. Well, maybe.
 
+[02:11:04] Barbara McBeath (recording):  
+Parker, don't leave.
+
 [02:11:04] EVP recording:  
-Parker, don't leave. Ha! Ha! I'm not far.
+Ha! Ha! I'm not far.
 
 [02:11:14] Art Bell:  
 Oh, that's fascinating. And that was as a light descended into a headstone by the name of Parker, right?
