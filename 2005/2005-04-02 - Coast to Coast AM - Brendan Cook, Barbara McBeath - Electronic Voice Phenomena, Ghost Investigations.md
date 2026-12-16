@@ -993,16 +993,16 @@ In some cases it's definitely power of suggestion. I mean, it's very subjective,
 Comes up with exactly the same thing.
 
 [01:24:09] Brendan Cook:  
-Exactly, they all say this is exactly what's being
+Exactly, they all say this is exactly what's being said.
 
 [01:24:14] Art Bell:  
-Said. How how do you do this? Once you've captured the various voices, do you then sort of have a a meeting where everybody sits around and you play them and try and come to a group conclusion, or how how is it decided on?
+How how do you do this? Once you've captured the various voices, do you then sort of have a a meeting where everybody sits around and you play them and try and come to a group conclusion, or how how is it decided on?
 
 [01:24:26] Brendan Cook:  
-That's that's exactly
+That's that's exactly what we do.
 
 [01:24:27] Barbara McBeath:  
-What we do. We do it because there's see on like this last voice that we played. I I think that it sounds like they're throwing it, but I really think that she's saying something else.
+We do it because there's see on like this last voice that we played. I I think that it sounds like they're throwing it, but I really think that she's saying something else.
 
 [01:24:41] Art Bell:  
 Really,
