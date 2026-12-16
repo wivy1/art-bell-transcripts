@@ -2663,10 +2663,10 @@ Well, that's
 That's
 
 [02:24:47] Art Bell:  
-That's the data. Oh, I see. So at
+That's the daytime. Oh, I see.
 
 [02:24:49] Caller 45 (Dave):  
-Night, when I'm, when I'm working the midnight watch here, I listen to you and Roger Fredinburg, and during the day watch, I listen to Rush.
+So at night, when I'm, when I'm working the midnight watch here, I listen to you and Roger Fredinburg, and during the day watch, I listen to Rush.
 
 [02:24:57] Art Bell:  
 Oh, there you go.
