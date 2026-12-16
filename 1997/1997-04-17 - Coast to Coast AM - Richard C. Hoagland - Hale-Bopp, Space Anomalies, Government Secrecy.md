@@ -1196,10 +1196,7 @@ Yes.
 How many times has seven years come up? Seven years, seven years, seven years. Well, seven is tetrahedral, and 2002 is the magic date.
 
 [01:53:32] Art Bell:  
-All
-
-[01:53:32] Unknown Speaker 19:  
-Right, Richard.
+All right, Richard.
 
 [01:53:32] Richard C. Hoagland:  
 Somebody thinks something's going
@@ -1213,7 +1210,7 @@ Happen.
 [01:53:34] Art Bell:  
 Okay, hold tight. We'll pick this up after the top of the hour. All right. Let me quickly mention, and then we will hear from Richard after the top of the hour about his book. I do have a book. It's called The Quickening, and the the first edition is nearly sold out. If you order now, you will get an autographed first edition copy. Within the next few days, it's going to be sold out. I've never seen. I guess publisher said it. He's never seen anything like it in his whole life. So if you want an autographed copy of the quickening, call one eight hundred eight six four seven nine nine one. That's one eight hundred eight six four seven nine nine one.
 
-[01:54:22] Unknown Speaker 20:  
+[01:54:22] Unknown Speaker 19:  
 Right now. We'll be right
 
 [01:54:49] Ross Mitchell:  
@@ -1381,7 +1378,7 @@ Who
 [02:07:22] Richard C. Hoagland:  
 Knows what's going on upstairs? Who knows why the shuttle that went up on a 16-day mission a few days ago suddenly came down. I mean, we discussed at that time that maybe there were other reasons than broken fuel cells, and I still think that it was rather interesting that they came down so quickly, but not as quickly as one would imagine in terms of an emergency. They came down within four days when the solar flare that was predicted was
 
-[02:07:53] Unknown Speaker 21:  
+[02:07:53] Unknown Speaker 20:  
 Going to hit. Okay. All right.
 
 [02:07:54] Art Bell:  
@@ -1441,7 +1438,7 @@ All right,
 [02:13:21] Richard C. Hoagland:  
 Because it's the key to our past.
 
-[02:13:22] Unknown Speaker 22:  
+[02:13:22] Unknown Speaker 21:  
 All
 
 [02:13:23] Art Bell:  
@@ -1477,7 +1474,7 @@ What does that mean for
 [02:17:37] Richard C. Hoagland:  
 Us?
 
-[02:17:37] Unknown Speaker 23:  
+[02:17:37] Unknown Speaker 22:  
 Well,
 
 [02:17:37] Art Bell:  
@@ -1618,7 +1615,7 @@ Where on the one side of the line things were going along, and then suddenly the
 [02:25:58] Art Bell:  
 Right, Richard. If Van Flandern is correct, and there was a planet that blew up, blew to smithereens, blown up, blown up. All
 
-[02:26:07] Unknown Speaker 24:  
+[02:26:07] Unknown Speaker 23:  
 Right, blown
 
 [02:26:07] Richard C. Hoagland:  
@@ -1669,7 +1666,7 @@ Small physics, of course. Why do you think it's so important that we reconnect w
 [02:31:45] Art Bell:  
 Well, you misinterpret what I say. I'm not saying everything's going to hell in a handbasket. I'm saying that events of all natures are moving faster. You'll discern that if you get to read my book.
 
-[02:31:58] Unknown Speaker 25:  
+[02:31:58] Unknown Speaker 24:  
 Well,
 
 [02:31:58] Richard C. Hoagland:  
@@ -1744,7 +1741,7 @@ If that's true, what else might also be a blind
 [02:34:40] Art Bell:  
 Alley? All right. We will consider that. Stay right where you are. To get my book, The Quickening, or Richard's materials, including the Monuments of Mars, call one eight hundred eight six four seven nine nine one. I'm Art Bell, and this is CBC.
 
-[02:34:59] Unknown Speaker 26:  
+[02:34:59] Unknown Speaker 25:  
 Five
 
 [02:35:11] Art Bell:  
@@ -1780,16 +1777,13 @@ Should I tell you? Well,
 [02:38:09] Art Bell:  
 Yes.
 
-[02:38:09] Unknown Speaker 27:  
-This
-
-[02:38:10] Richard C. Hoagland:  
-Reminds me of that old joke about from my grandmother during during the Depression when there wasn't a lot of food, and they were having guests over, and one of the young guys, one of the young kids, was was trying to help with setting up the table, and and my grandmother said to him, " Now look, there really isn't enough. I want our guests to have seconds. So if I pass you the potatoes, and I say, ' Will you have some more?' Then you can have some more. If I pass them and I say, ' Won't you have some more?' That means there's not enough to go around. You're supposed
+[02:38:09] Richard C. Hoagland:  
+This reminds me of that old joke about from my grandmother during during the Depression when there wasn't a lot of food, and they were having guests over, and one of the young guys, one of the young kids, was was trying to help with setting up the table, and and my grandmother said to him, " Now look, there really isn't enough. I want our guests to have seconds. So if I pass you the potatoes, and I say, ' Will you have some more?' Then you can have some more. If I pass them and I say, ' Won't you have some more?' That means there's not enough to go around. You're supposed
 
 [02:38:41] Art Bell:  
 To, you know, pass them.
 
-[02:38:43] Unknown Speaker 28:  
+[02:38:43] Unknown Speaker 26:  
 Decline,
 
 [02:38:43] Richard C. Hoagland:  
@@ -1810,13 +1804,13 @@ Well, but I mean, he says this in absolutely, you know, straight face sincerity.
 [02:40:05] Art Bell:  
 That is dangerous.
 
-[02:40:07] Unknown Speaker 29:  
+[02:40:07] Unknown Speaker 27:  
 Yes.
 
 [02:40:07] Richard C. Hoagland:  
 When he properly acknowledged our priority in terms of the Europa material, I have it on excellent authority because a friend of mine was there. That when he got into the elevator and was going down to leave that that morning in his car, he made the comment to this crowded elevator that a lot of of other things that had been revealed to him on this subject matter appeared to be coming true. So it looks like there has been a learning curve and a learning process that that at you know underway even in Washington at major media levels. My my my point of all this art was you cannot listen to people based only on who you think they are. You have to listen to the words. You have to listen to the logic. You have to actually follow the evidence, follow the reasoning, follow the paper trail. And if it's internally consistent and it's testable, and you can go out and verify pieces of it, even if you can't verify all of it, Then you should look further. If you can't verify it, if none of it makes sense, then turn the dial. Nobody has to listen to me.
 
-[02:41:22] Unknown Speaker 30:  
+[02:41:22] Unknown Speaker 28:  
 All right?
 
 [02:41:24] Art Bell:  
@@ -1900,7 +1894,7 @@ Technically without without
 [02:49:50] Art Bell:  
 Risk without
 
-[02:49:51] Unknown Speaker 31:  
+[02:49:51] Unknown Speaker 29:  
 Without risk
 
 [02:49:52] Richard C. Hoagland:  
@@ -1945,7 +1939,7 @@ Well, actually, I have new data. There's another data
 [02:51:06] Art Bell:  
 Point. All right, another data point. We shall get to shortly. If you would like Richard C. Hoagland's material, and a good starting point, I think would be the Monuments of Mars. or you would like a signed first edition? That is an autographed copy, first edition of my book, which is now only going to be available for a few more days. That's how fast it's, and the whole first printing is going to be gone. Either way, for Richard's materials or my new book, The Quickening, you can call 24 hours a day one eight hundred eight six four seven nine nine one. That's one eight hundred eight six four seven nine nine one. From the High Desert, this is CBC, the talk station, AM fifteen hundred
 
-[02:52:12] Unknown Speaker 32:  
+[02:52:12] Unknown Speaker 30:  
 KSTP.
 
 [02:52:29] Ross Mitchell:  
@@ -1960,7 +1954,7 @@ Bell.
 [02:53:12] Art Bell:  
 Good morning, everybody. Richard C. Hoagland is my guest, and this morning's program has not been, as as you can tell, a caller-driven program. We may get to a few calls here. I don't know. I've got something that I think Richard is going to very much enjoy in a moment,
 
-[02:53:31] Unknown Speaker 33:  
+[02:53:31] Unknown Speaker 31:  
 Or maybe not.
 
 [02:53:32] Art Bell:  
@@ -2259,7 +2253,7 @@ Yes.
 [03:08:08] Caller 5:  
 Okay. There's a super mall here. That has the Navy store here.
 
-[03:08:18] Unknown Speaker 34:  
+[03:08:18] Unknown Speaker 32:  
 Okay. Okay.
 
 [03:08:21] Caller 5:  
@@ -2283,7 +2277,7 @@ Exactly.
 [03:09:37] Caller 5:  
 You know what I'm talking about? Yeah. You know, and so it was just weird because I went in. She never looked up at me once, not even once. No eye contact. But I, I just decided to leave. But I, I said, well, can you tell me where the nearest bathroom is? Because I'm four months along, pregnant, you know, first I had to go to the bathroom at the wrong time. But she goes, yes. She goes, the closest one is right outside the doorway, down the hall, and to the right. So before, which is stupid, what I did is I did exactly what she said. But I went down this hallway in the mall, thinking you know it's just a hallway in the mall, never looking up to see what the hallway sign said above where I was going, right? I went down this hallway. I swear to you, this is a hundred percent true story. I have no reason to lie. I went down this hallway, which had cameras, you know, like cameras when you see in the malls, in the hallways. But then I took a left because then it did say down there that there was a bathroom, and I saw two huge rooms with cast iron like steel doors, and they said that there was there showers, shower rooms which I don't know why they have in the mall, but I'm just trying to everything I saw down there. Then I saw someone opening a door. I was a man dressed like she was, but it was a man. I mean he had this head set on too.
 
-[03:10:52] Unknown Speaker 34:  
+[03:10:52] Unknown Speaker 32:  
 Mm-hmm.
 
 [03:10:53] Caller 5:  
