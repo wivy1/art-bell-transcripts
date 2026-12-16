@@ -1909,8 +1909,11 @@ Yes. If you were to get his book, you'd find it fascinating because it is it goe
 [02:15:10] Cleve Backster:  
 Okay, well Ed Mitchell is going to be at the conference I'm going to be attending this Thursday. I realize that over in London.
 
-[02:15:17] Caller 15:  
-Yeah, there you are. You might want to check with him on that.
+[02:15:17] Art Bell:  
+Yeah, there you are.
+
+[02:15:18] Caller 15:  
+You might want to check with him on that.
 
 [02:15:19] Art Bell:  
 Well, I'm sure that Ed probably will talk about that as part of what he talks about. You think, Cleve?
