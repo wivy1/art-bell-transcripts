@@ -2183,7 +2183,7 @@ And you know, I was I was ready to listen.
 All right. Oh yeah, I clearly have that. Okay, good enough. Good answer. East of the Rockies, you're on the air with Robert. Hello.
 
 [02:36:05] Caller 8 (Leah):  
-Hello, I'm Leah from Parkside, Pennsylvania, and listening on WGEL.
+Hello, I'm Leah from Parkside, Pennsylvania, and listening on WDEL.
 
 [02:36:08] Art Bell:  
 Yes, ma'am.
