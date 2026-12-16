@@ -84,13 +84,7 @@ But that was the strength of your show.
 Well, you know -
 
 [00:16:32] Caller 2:  
-And it really kind of -
-
-[00:16:33] Art Bell:  
-To some degree, I -
-
-[00:16:34] Caller 2:  
-Depleted it when George started screening them.
+And it really kind of - to some degree, I hated it when George started screening them.
 
 [00:16:39] Art Bell:  
 Well, what can I say? I'm probably look. I'm probably the only person in radio that doesn't screen calls.
