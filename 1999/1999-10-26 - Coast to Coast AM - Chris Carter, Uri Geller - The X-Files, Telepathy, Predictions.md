@@ -875,7 +875,13 @@ Yeah. Hi. This is Robert out in Kalapana, Hawaii.
 Well, hi there.
 
 [01:25:03] Caller 1 (Robert):  
-Yeah. Hey. Okay. I have two. One's a clock. It's like this antique clock. Beautiful. I wouldn't throw it away because it has base relief statues like these angels and fairies on both sides. Yeah. Very colorful with all these flowers and a big sunflower around it, and it's just an art piece. And I swear it started ticking.
+Yeah. Hey. Okay. I have two. One's a clock. It's like this antique clock. Beautiful. I wouldn't throw it away because it has base relief statues like these angels and fairies on both sides.
+
+[01:25:14] Uri Geller:  
+Yeah.
+
+[01:25:14] Caller 1 (Robert):  
+Very colorful with all these flowers and a big sunflower around it, and it's just an art piece. And I swear it started ticking.
 
 [01:25:23] Uri Geller:  
 And you're actually calling from Hawaii?
