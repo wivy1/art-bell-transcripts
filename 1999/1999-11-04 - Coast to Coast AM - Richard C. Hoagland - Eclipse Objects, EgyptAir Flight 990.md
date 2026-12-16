@@ -355,7 +355,7 @@ No, this is the first I knew about the woolly mammoth, which is in apparently fa
 The tree is only forty or sixty thousand years old. Oh, forty or sixty thousand years old. So that's not that's relatively recent when you think.
 
 [00:35:13] Art Bell:  
-Oh, it is. I thought
+Oh, it is. I thought you said million. I'm sorry.
 
 [00:35:15] Caller 2 (Eric):  
 Well, the the the dinosaurs, the rhinoceros fossils were 45 million years old, and that of the alligators and some other type of creatures that are normally found in swampland. They're 45 million years old. Gotcha. But the but the trees are much more recent in relative terms, so they must have been clipped off
