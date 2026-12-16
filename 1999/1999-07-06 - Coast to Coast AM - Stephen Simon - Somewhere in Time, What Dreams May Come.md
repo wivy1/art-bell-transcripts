@@ -877,7 +877,7 @@ Yes, but the main reason why I'm calling is I'm 15. I plan to be a movie directo
 Well, there you go. What do you say to a 15-year-old who wants to be in your business?
 
 [01:24:19] Stephen Simon:  
-Well, that's- it's a- Let's start here. If you have the passion in your gut, you'll make it. It's that simple. People try to discourage people from getting in the movie business. Oh, it's too difficult. There's too many people. That's a bunch of baloney. If you have the passion inside of you and you really feel that you're not going to be happy in life unless this is what you do, then you'll find a way to do it. If you want to be a director and you're young, start with a video camera. Make you know, make movies.
+Well, that's- it's a- Let's start here. If you have the passion in your gut, you'll make it. It's that simple. People try to discourage people from getting in the movie business. They say, "Oh, it's too difficult. There's too many people." That's a bunch of baloney. If you have the passion inside of you and you really feel that you're not going to be happy in life unless this is what you do, then you'll find a way to do it. If you want to be a director and you're young, start with a video camera. Make you know, make movies.
 
 [01:24:48] Caller 2 (Eric Percy):  
 I've been doing it.
