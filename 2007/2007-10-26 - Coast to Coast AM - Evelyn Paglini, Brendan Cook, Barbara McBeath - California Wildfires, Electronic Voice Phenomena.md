@@ -2335,10 +2335,13 @@ Yeah, definitely, and I think we'll definitely bring them on the show. We've had
 What sounds like German? I don't know if it's German or not, and we've had many people respond that know German, saying what they believe it is, and there's been several different things that have come in on these German ones.
 
 [02:13:33] Art Bell:  
-Wouldn't it be interesting? And well, I suppose EVPs are done all over the world, so the Germans, as for the most part, get German EVPs, right? They
+Wouldn't it be interesting? And well, I suppose EVPs are done all over the world, so the Germans, as for the most part, get German EVPs, right?
+
+[02:13:44] Barbara McBeath:  
+They do.
 
 [02:13:44] Brendan Cook:  
-Do. That's correct.
+That's correct.
 
 [02:13:45] Art Bell:  
 And so, if you're in an English-speaking country, obviously you're going to get predominantly English. Have you ever had the experience to go to another country and see what you get?
