@@ -1031,7 +1031,7 @@ Yeah, I go for bad. I pretty much go for bad too. I'm you know I'm hoping for th
 Do you see the manner of the destruction? Is it a hurricane?
 
 [01:27:24] Sean David Morton:  
-You know, once again, it's a wind. It's probably I mean you know likely most likely a hurricane, but just Cuba. It's like there's sort of like a black hole where Cuba is. I mean everything begins to sort of collapse, and it's the final straw. Whatever occurs in Cuba is going to be the final straw that will finally topple the Castro government and allow Cuba, well, it's not to be free-at least to be sort of assimilated and start doing business, you know, more so with the United States. So that's the first major thing I'm picking up about El Nino and the weather catastrophes and what's going on.
+You know, once again, it's a wind. It's probably I mean you know likely most likely a hurricane, but just Cuba. It's like there's sort of like a black hole where Cuba is. I mean everything begins to sort of collapse, and it's the final straw. Whatever occurs in Cuba is going to be the final straw that will finally topple the Castro government and allow Cuba, well, if not to be free, at least to be sort of assimilated and start doing business, you know, more so with the United States. So that's the first major thing I'm picking up about El Nino and the weather catastrophes and what's going on.
 
 [01:27:58] Art Bell:  
 What about earthquakes?
