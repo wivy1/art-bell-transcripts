@@ -1582,10 +1582,10 @@ Yes, and he was talking about the the depths of the earth.
 Oh yes.
 
 [01:41:37] Caller 18:  
-Yes, and. An
+Yes, and.
 
 [01:41:39] Art Bell:  
-Entire civilization, civilization beneath the crust of the earth. Yes, way down.
+An entire civilization, civilization beneath the crust of the earth. Yes, way down.
 
 [01:41:44] Caller 18:  
 Yes, sir. And
