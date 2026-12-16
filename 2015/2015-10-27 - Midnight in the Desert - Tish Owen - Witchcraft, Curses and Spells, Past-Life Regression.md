@@ -2603,11 +2603,8 @@ That's why you're a witch,
 [02:20:28] Tish Owen:  
 Kind of fun.
 
-[02:20:29] Art Bell:  
-I kind of flip,
-
 [02:20:29] Tish Owen:  
-But I didn't mean it that way. But it's kind of it's cool.
+I said it kind of flip, but I didn't mean it that way. But it's kind of it's cool.
 
 [02:20:32] Art Bell:  
 All right, we're so out of time. One quick question from Portland, Oregon. I'm sorry, all the people waiting that don't-
