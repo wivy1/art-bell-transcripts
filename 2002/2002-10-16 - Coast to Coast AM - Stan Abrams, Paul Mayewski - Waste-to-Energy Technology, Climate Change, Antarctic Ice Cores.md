@@ -938,10 +938,10 @@ Wow!
 And as they drill down into that record, they realize from remote sensing, looking basically through the ice that there was a lake beneath that, so they stopped a hundred or two hundred feet above that lake with the ice coring program, the climate interpretation program, and are now trying to figure out ways to penetrate into that lake. It's a lake that's several hundred feet thick. It's several tens of kilometers or miles long, and they'd like to find out if something is living in that lake. It's certainly an environment that's never been explored before.
 
 [01:25:59] Art Bell:  
-So there is some feeling there could be something living down there.
+So there is some feeling there could be something living down there?
 
 [01:26:04] Paul Mayewski:  
-I think that there are some scientists who believe that yes, there may be something living down there. Would necessarily be very big, yes.
+I think that there are some scientists who believe that yes, there may be something living down there. Wouldn't necessarily be very big, but yes.
 
 [01:26:16] Art Bell:  
 That would be some fairly shocking news for the world if there was suddenly news that way. How far down is that actually?
