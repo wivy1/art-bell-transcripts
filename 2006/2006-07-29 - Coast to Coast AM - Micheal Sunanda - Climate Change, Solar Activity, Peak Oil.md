@@ -428,10 +428,10 @@ Okay. Well, if you take the model of the Earth as a vortex and the magnetic wave
 So then obviously the compass should be pointing north and not up. My question is
 
 [00:55:55] Micheal Sunanda:  
-Up into the north. Up
+Up and to the north.
 
 [00:55:58] Art Bell:  
-And to the north.
+Up and to the north.
 
 [00:55:59] Micheal Sunanda:  
 And and in the north, to the north, north of the equator or in the northern hemisphere, north and down.
