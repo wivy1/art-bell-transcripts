@@ -383,7 +383,7 @@ Like an article of faith.
 Yep, yep. And I I'm just saying, look, there's there's just nothing here. I mean, it's not the same in other issues. You know, that where you do, you know, there are issues of this is a good translation. That's a bad translation. Yeah, it it's not anything you could put in one category. But as far as the, I should mention this too. One of the other things I did beside creating that exciting video for people was I looked up all of the scholarly academic articles on the Anunnaki I could find. There were three of them. Unfortunately, they were all in German. There's nothing more recent than the mid 20th century. And I hired someone, a specialist in German, to translate the documents. People can get those translations as they are. It's a lot of pages because they're you know 50 60 pages. But you can actually have the best research on the Anunnaki. no Sumerian, Assyrian scholars. Again, I try to do this because I don't want people depending on Mike. I don't like arguments from authority. I like to direct people back to primary texts and say, " Go, just go read them. Don't take somebody's opinion. Just go read the things, and you'll see."
 
 [01:18:23] Art Bell:  
-All right. Here is Linda who sends me a message. Art, he does not believe the scientists who carbon date things. If you come up with a test done by other scientists, he will tell you that they did it wrong or made mistakes. Unfair?
+All right. Here is Linda who sends me a message. "Art, he does not believe the scientists who carbon date things. If you come up with a test done by other scientists, he will tell you that they did it wrong or made mistakes." Unfair?
 
 [01:18:42] Michael Heiser:  
 Yeah. What's wrong with carbon dating? I
