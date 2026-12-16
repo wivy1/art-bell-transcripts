@@ -1774,7 +1774,7 @@ Yes. Hello.
 Hello.
 
 [01:47:12] Caller 13 (Bud Z):  
-Hi. This is Bud Z from Portland, Oregon. Oh, and I just wanted to comment that one's for Willie. Anyways, do they seem to have an intelligence to them?
+Hi. This is Bud Z from Potland, Oregon. Oh, and I just wanted to comment that one's for Willie. Anyways, do they seem to have an intelligence to them?
 
 [01:47:29] Art Bell:  
 That - boy, that you know, Jose, you're welcome to try the answer. I asked it earlier. It seems hard to answer. How do you ascribe intelligence to movement that you can't?
