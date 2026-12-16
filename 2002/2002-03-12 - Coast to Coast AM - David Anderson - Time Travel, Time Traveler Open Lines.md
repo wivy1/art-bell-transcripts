@@ -2439,10 +2439,10 @@ Well, no, it just this is going to be a fascinating two years. I mean, when you 
 That's right. Well, let me plug it for you again. There's a new videotape, "Time Travel - Journeys into Time." It eventually will be in your video store, but if you can't wait-and I know I can't-you can go to the doctor's website, which is linked right now on my website, and you can actually order the tape right there. How much is the tape, by the way?
 
 [02:33:30] David Anderson:  
-The tape is thirty-nine dollars.
+The tape is $39.
 
 [02:33:32] Art Bell:  
-Thirty-nine dollars. That's not much money for a good grasp of an understanding of time and a glimpse into the lab where you're working. And you do get a glimpse in.
+$39. That's not much money for a good grasp of an understanding of time and a glimpse into the lab where you're working. And you do get a glimpse in.
 
 [02:33:42] David Anderson:  
 Absolutely, get a glimpse in a summary of our technology. overview of our performance, our system configuration, and many other details too. It's a complete exploration into the nature of time and time travel from from twenty thousand years ago to the latest groundbreaking technology.
