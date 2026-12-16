@@ -1723,7 +1723,7 @@ Well, look, you're asking me questions that my son asked me, and I can't answer 
 Oh, hi, Art Bell. I’m so happy to talk to you. This is Sundae in Fairbanks, Alaska.
 
 [01:33:09] Art Bell:  
-Sundae? Uh huh. Were you born on Sundae?
+Sundae? Uh huh. Were you born on Sunday?
 
 [01:33:12] Caller 26 (Sundae):  
 Ah, no, I was born on a Wednesday.
