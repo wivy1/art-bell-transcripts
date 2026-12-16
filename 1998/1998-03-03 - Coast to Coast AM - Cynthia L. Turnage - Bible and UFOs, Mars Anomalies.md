@@ -860,16 +860,16 @@ I think he did fix it, and he's been listening to it. But it's a there's a lot o
 I see.
 
 [00:42:44] Cynthia L. Turnage:  
-I mean, we have to have time to listen to it and edit it, you know, to get to the good stuff because you don't want to bore your listeners with.
+I mean, we have to have time to listen to it and edit it, you know, to get to the good stuff because you don't want to bore your listeners with-
 
 [00:42:50] Art Bell:  
 No, I don't.
 
 [00:42:51] Cynthia L. Turnage:  
-Station control, Tom. You're not.
+Mission control talk.
 
 [00:42:53] Art Bell:  
-You are, however, you are not boring me. And from extraterrestrials, how many? Do you have any idea how many are here on Earth?
+You're not. You are, however, you are not boring me. And from extraterrestrials, how many? Do you have any idea how many are here on Earth?
 
 [00:43:02] Cynthia L. Turnage:  
 Different types.
