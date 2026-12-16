@@ -1403,7 +1403,7 @@ Stars don't do that, sir.
 Yes, sir. I know. I was just wondering if he had heard anything. And as far as paranormal, I've seen paranormal things my whole life. As far as spirits, and I'm a big believer in that.
 
 [03:02:33] Tobias McGriff:  
-Well, in Valdosta, you're in the right spot as far as what we're looking in for the Leary film that I'm doing. 93, you said that's a little more recent than what we're looking at. But there's an article on the website that we had mentioned, `ArtBellGoodStuff.com`. If you'll scroll down, there's an article called "Neons Gone Mad," and I believe that it's right outside of Valdosta, and it talks about these neon lights, and it's a great description. Neon's gone mad, and they're doing basically exactly what you're talking about. So you may want to check that article out and see if it rings true with you.
+Well, in Valdosta, you're in the right spot as far as what we're looking in for the Leary film that I'm doing. 93, you said that's a little more recent than what we're looking at. But there's an article on the website that we had mentioned, `ArtBellGoodStuff.com`. If you'll scroll down, there's an article called "Neons Gone Mad," and I believe that it's right outside of Valdosta, and it talks about these neon lights, and it's a great description. Neons Gone Mad, and they're doing basically exactly what you're talking about. So you may want to check that article out and see if it rings true with you.
 
 [03:03:09] Art Bell:  
 Okay, Tobias, how long are you going to have `ArtBellGoodStuff.com` up?
