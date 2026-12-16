@@ -2774,7 +2774,7 @@ Yes.
 So everybody kind of sees that, so it's kind of built into the illusion.
 
 [02:36:40] Art Bell:  
-That's it. All right, sir. I'm afraid that was it. Thanks. Take care, Hal. Everybody should know where they can find your books on my website, on `Amazon.com`, in bookstores nationwide, and your latest book is?
+That's it. All right, sir. I'm afraid that was it. Thanks. Take care, Hal. Everybody should know where they can find your books on my website, on `amazon.com`, in bookstores nationwide, and your latest book is?
 
 [02:36:56] Hal Lindsey:  
 Planet Earth: The Final Chapter and Facing Millennial Midnight.
