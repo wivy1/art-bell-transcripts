@@ -478,7 +478,7 @@ Well, Dr. Mack came and I came into his picture. He came into mine. Oh gosh, I c
 Okay.
 
 [00:56:57] Jim Sparks:  
-But Dr. Mack came into the picture through. went to my first abductee support group meeting, and right around '95, I think it was six, seven years later. And again, I didn't even know these things were around. And the the then director of MUFON for Rhode Island, David Rubio, was happen to be at the meeting because he wintered in Florida, and he was a friend of Doctor Mack's. And you know, he he was listening, of course, to some of the stories and the experiences. And through David is how I met John. What John? What was really cool about John? John Mack was just so special. yeah. You know he was the pioneer, and every you know he had to take the rotten eggs and tomatoes thrown at him, and you know
+But Dr. Mack came into the picture through. went to my first abductee support group meeting, and right around '95, I think it was six, seven years later. And again, I didn't even know these things were around. And the the then director of MUFON for Rhode Island, David Rubien, happened to be at the meeting because he wintered in Florida, and he was a friend of Doctor Mack's. And you know, he he was listening, of course, to some of the stories and the experiences. And through David is how I met John. What John? What was really cool about John? John Mack was just so special. yeah. You know he was the pioneer, and every you know he had to take the rotten eggs and tomatoes thrown at him, and you know
 
 [00:57:50] Art Bell:  
 I know I did. I did a good solid twelve, thirteen interviews with John Mack, Jim, so I know him very. I knew him very well.
