@@ -923,7 +923,7 @@ That's hogwash. I got to him in the simplest way possible. I was at a television
 I'm sure it did.
 
 [01:37:31] Stanton Friedman:  
-What do you know about him? Well, he lives over in Homa, Louisiana. I didn't know where that was at the time. I was there later, and we're old ham radio buddies. Good guy. All the reporters showed up. I'm so glad that reporter was late. Next day, I called the Major Marcel. Called information, got his number, talked to him. He hadn't talked to anybody about this in years. But he told me what he remembered. He didn't have a date though. This is over 30 years later. I was at Bemidji State College in Bemidji, Minnesota. I'm sure they hear you up there.
+What do you know about him? Well, he lives over in Houma, Louisiana. I didn't know where that was at the time. I was there later, and we're old ham radio buddies. Good guy. All the reporters showed up. I'm so glad that reporter was late. Next day, I called the Major Marcel. Called information, got his number, talked to him. He hadn't talked to anybody about this in years. But he told me what he remembered. He didn't have a date though. This is over 30 years later. I was at Bemidji State College in Bemidji, Minnesota. I'm sure they hear you up there.
 
 [01:38:05] Art Bell:  
 Yes, they do.
