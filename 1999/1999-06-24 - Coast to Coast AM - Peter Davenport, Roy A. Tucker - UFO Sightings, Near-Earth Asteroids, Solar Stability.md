@@ -633,7 +633,7 @@ Yeah, you can't get them any better than that.
 No, you can't.
 
 [00:35:13] Peter Davenport:  
-And it's yet another what we've been talking about for months, even years now. Art, these objects are not meteors. They may be. They may fall under the category of fireballs, but they're fireballs with an intelligence. It seems this one apparently maneuvered, and I didn't tell our audience the whole story about how quickly this object may have gotten from Nicholasville, Kentucky, up to Pocatello or Lava Hot Springs, Idaho. But the people in Nicholasville, Kentucky, reported that they saw it at 11:10 p.m. Sunday night, and they watched it for two or three minutes.
+And it's yet another what we've been talking about for months, even years now. Art, these objects are not meteors. They may be. They may fall under the category of fireballs, but they're fireballs with an intelligence, it seems. This one apparently maneuvered, and I didn't tell our audience the whole story about how quickly this object may have gotten from Nicholasville, Kentucky, up to Pocatello or Lava Hot Springs, Idaho. But the people in Nicholasville, Kentucky, reported that they saw it at 11:10 p.m. Sunday night, and they watched it for two or three minutes.
 
 [00:35:57] Art Bell:  
 Right.
