@@ -536,10 +536,10 @@ Oh yes,
 Absolutely.
 
 [00:38:27] Art Bell:  
-Yes, but I
+Yes.
 
 [00:38:28] Debbie Anderson:  
-Don't think she was a witch.
+But I don't think she was a witch.
 
 [00:38:30] Art Bell:  
 Okay,
