@@ -217,7 +217,7 @@ Sure, go ahead.
 [00:25:31] Art Bell:  
 All right, all right. So here is a call that came to my answering machine the day before I was going to release these photographs.
 
-[00:25:42] Courtney Brown:  
+[00:25:42] Courtney Brown (recording):  
 Hello, Art. This is Courtney Brown. Returning your call. Art, I got you a message. I know you're planning on doing that. I do think it's a mistake. I don't think you're going to get any payback from putting the picture up. And I think you'd actually get a lot more payback from standing on what you recently said was your word of not putting that up. I think actually your audience, a large portion of your audience, there'll be some rabble rousers, but other than that, the large portion of your audience will remember you as someone who stuck to his word. And if you put that picture up, they're going to say the opposite, and you're not going to come out smelling as nice as you should.
 
 And I just think that the picture, it's a it's a blow up anyway of the original one, so just by itself, it probably couldn't trace the astronomer, but your public image will probably be damaged by putting that up. And I just want to give you my own from the heart feeling that it really is not going to do any good, and in the long run, will- in the short run, it may look like there'll be a little flit of interest, but it'll be very short lived, and in the long run, it'll hurt you.
