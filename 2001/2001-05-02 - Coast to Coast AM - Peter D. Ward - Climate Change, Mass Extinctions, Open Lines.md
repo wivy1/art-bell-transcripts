@@ -599,7 +599,7 @@ Yeah, right.
 But if nations began to starve, they get very dangerous. I mean, even North Korea right now, which is starving, is considered to be a very very dangerous place for the rest of the world just because they are starving to death. So, Professor. We're at the bottom of the hour. We'll pick this up in a moment. He's right. What do you think? Have we evolved our consciousness to the point where we would starve politely? Do you think, or do you think we might go to war over food? I think we're pretty warlike, actually.
 
 [01:06:16] Art Bell:  
-My guest is Professor Peter D. Ward, a professor of geological sciences, adjunct of professor zoology. Now that's interesting. That might fit right in, actually. He's a professor at the University of Washington, Seattle, and we're talking about mass extinction, and the reasons for it. So stay right where you are.
+My guest is Professor Peter D. Ward, a professor of geological sciences, adjunct professor of zoology. Now that's interesting. That might fit right in, actually. He's a professor at the University of Washington, Seattle, and we're talking about mass extinction, and the reasons for it. So stay right where you are.
 
 [01:07:10] Art Bell:  
 Once again, Professor Ward, Professor, welcome back.
