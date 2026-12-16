@@ -131,7 +131,13 @@ I have nothing to base it on, Art. I believe the Sphinx is older only because of
 All right,
 
 [00:31:00] Boris Said:  
-But assuming they were built in 3500 BC, there was the first pharaonic the first pharaoh's body that was ever found. I believe was in 2550 BC. So where were they all before that? What happened to them? And why did they have mummies in the first place? I mean, what was the purpose of preserving the body? And what was the purpose of creating this solar boat for the pharaoh's trip to the afterlife? Unless the Egyptians believed that that somehow the pharaoh would go into that structure, and the priests would somehow send him into another state. That's what I believe it is.
+But assuming they were built in 3500 BC, there was the first pharaonic the first pharaoh's body that was ever found. I believe was in 2550 BC. So where were they all before that?
+
+[00:31:13] Art Bell:  
+What happened to them?
+
+[00:31:15] Boris Said:  
+And why did they have mummies in the first place? I mean, what was the purpose of preserving the body? And what was the purpose of creating this solar boat for the pharaoh's trip to the afterlife? Unless the Egyptians believed that that somehow the pharaoh would go into that structure, and the priests would somehow send him into another state. That's what I believe it is.
 
 [00:31:38] Art Bell:  
 Well, they were put in there after death, not just prior to, weren't they?
