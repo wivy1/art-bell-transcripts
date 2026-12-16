@@ -575,13 +575,10 @@ And so we we then decided to say, okay, we're going to choose life, not death. A
 No, it's true they're not, and it's reasonable to ask why the Russians are doing this if they show, you know, if it's going to be war no more. So I tend to agree with you. Do you have any sense of when this might come, where it might start? I mean, do we look at Israel in the Middle East as so many people believe? Is there a way that people can know the time is drawing near?
 
 [00:57:39] Elizabeth Clare Prophet:  
-I think the time is drawing near, and I think while this time is drawing near, the most important means we have of change is transmutation by the violet flame of the Holy Spirit. And if you'd like, I'll be happy to give you an example.
+I think the time is drawing near, and I think while this time is drawing near, the most important means we have of change is transmutation by the violet flame of the Holy Spirit. And if you'd like, I'll be happy to give you an example of what a violet flame decree is about.
 
 [00:57:55] Art Bell:  
-Please. What
-
-[00:57:55] Elizabeth Clare Prophet:  
-What a violet flame decree is about?
+Please.
 
 [00:57:57] Art Bell:  
 Yes, please do.
