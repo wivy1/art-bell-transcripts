@@ -949,11 +949,8 @@ Sure.
 [01:39:52] Stanton Friedman:  
 In the Los Angeles Herald Express, full width headline: Army finds flying saucer. It was all over the place in evening papers. And I stress the evening because of the timing of the press release, July eighth, nineteen forty seven. The cover story went out five hours later from Fort Worth, Texas, from General Ramy. Next day's papers said, Ramy empties Roswell saucer, and that was the end until I got involved more than thirty years later. So, Major Marcel never sought attention. He talked to people who contacted him. I gave his name and number to several media people, did some television interviews, all that sort of thing, but he did not seek attention. And a noisy negativeist in England said Major Marcel sold his story to the National Enquirer,
 
-[01:40:43] Art Bell:  
-Which
-
-[01:40:44] Stanton Friedman:  
-Is hardball. There was an article in the Enquirer, 1980, after Bill Moore and I had talked to over 60 people, the Air Force, the villain in the piece, if you will, which has been playing hardball about Roswell the last couple of years after totally ignoring it for 40 some years, tells us that the story came to light when a tabloid, the National Enquirer, carried an article saying that Major Marcel was claiming that he recovered wreckage of a flying saucer in 1947. Also Also in 1978, a UFO researcher, Stanton Friedman, they can't say nuclear physicist,
+[01:40:43] Stanton Friedman:  
+Which is hogwash! There was an article in the Enquirer, 1980, after Bill Moore and I had talked to over 60 people, the Air Force, the villain in the piece, if you will, which has been playing hardball about Roswell the last couple of years after totally ignoring it for 40 some years, tells us that the story came to light when a tabloid, the National Enquirer, carried an article saying that Major Marcel was claiming that he recovered wreckage of a flying saucer in 1947. Also Also in 1978, a UFO researcher, Stanton Friedman, they can't say nuclear physicist,
 
 [01:41:21] Art Bell:  
 You
@@ -1319,12 +1316,9 @@ Relatively large feet, and crouched down, and the girls scream, and one of them 
 I understand.
 
 [02:11:02] Stanton Friedman:  
-They go screaming on home, and their mother, their people in the neighborhood hear them, and there's some other people who see the being, and the mother calls the fire department, and they come on out, and eventually capture the being. And we have other stories: a story in the morning, story in the afternoon, and stories about a saucer sighting in the neighborhood. If you walk, I say saucer. It's the shape of a submarine. We might call it cigar shape. Who
+They go screaming on home, and their mother, their people in the neighborhood hear them, and there's some other people who see the being, and the mother calls the fire department, and they come on out, and eventually capture the being. And we have other stories: a story in the morning, story in the afternoon, and stories about a saucer sighting in the neighborhood. If you walk, I say saucer. It's the shape of a submarine. We might call it cigar shape. Who knows?
 
 [02:11:35] Art Bell:  
-Knows?
-
-[02:11:35] Unknown Speaker 4:  
 Right.
 
 [02:11:35] Stanton Friedman:  
