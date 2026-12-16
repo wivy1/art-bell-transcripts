@@ -1078,10 +1078,16 @@ You think so?
 Yes.
 
 [02:07:27] Art Bell:  
-You're one of my listeners, JC. I doubt you miss a word. Excuse
+You're one of my listeners, JC. I doubt you miss a word.
 
 [02:07:32] Caller 13 (J.C.):  
-Me, sir. I doubt you miss a word. I have to listen and pray against you. And the fact that you snuck back into the country, you're right. It was worthy of a military maneuver. I'll give you the day you won the day that day, sneaking back across the border like that against my wishes. Yes, came
+Excuse me, sir.
+
+[02:07:33] Art Bell:  
+I doubt you miss a word.
+
+[02:07:34] Caller 13 (J.C.):  
+I have to listen and pray against you. And the fact that you snuck back into the country, you're right. It was worthy of a military maneuver. I'll give you the day you won the day that day, sneaking back across the border like that against my wishes. Yes, came
 
 [02:07:47] Art Bell:  
 In utterly legally. I had to disappoint you
