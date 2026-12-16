@@ -162,7 +162,7 @@ We felt the true issues were not being expressed, and that the truth was not for
 Okay, let's focus on Nikola Tesla for now, if we could, and we'll get to the rest of this. First of all, who was Nikola Tesla?
 
 [00:20:49] J.W. McGinnis:  
-Well, first off, and I always get questions about this: His lineage is always questioned. Was he Croatian or was he Serbian? The man was a Serbian. His father was a Serbian priest. His mother was a Serbian woman. Her name was Mandić, and these are facts. However, those people that are Croatian can claim him, because in the village in which he was born in Sirmia, in an area that at the time was known as the Austro-Hungarian Empire, when it later became a federation that was known as Yugoslavia, the area where Tesla was born did indeed wind up into the geographical bounds of Croatia.
+Well, first off, and I always get questions about this: His lineage is always questioned. Was he Croatian or was he Serbian? The man was a Serbian. His father was a Serbian priest. His mother was a Serbian woman. Her name was Mandić, and these are facts. However, those people that are Croatian can claim him, because in the village in which he was born in Smiljan, in an area that at the time was known as the Austro-Hungarian Empire, when it later became a federation that was known as Yugoslavia, the area where Tesla was born did indeed wind up into the geographical bounds of Croatia.
 
 It's enormously important that people know that Tesla is beloved by everybody in that part of the world, and it's surprising. Excuse me, it's surprising sometimes when we see all of these violent outbreaks taking place from a land that produced such a great inventor and great humanitarian as Nikola Tesla.
 
