@@ -1685,7 +1685,7 @@ No, no, no. Hold on, caller. Let him answer number one. Go ahead.
 Okay. So number one, the Doppler shift is really it's an interesting thing. It's a good question because the Doppler shift is really a different thing than the dilation we're talking about. And it's it takes usually it takes students a while to sort that out. And I'm not sure how many people really ever sort it out. It's one of those things that kind of takes you have to fiddle with it a while. But what because the way you can see it though in a little bit is that in sound like with the train going by you hear that as the train is coming towards you the whistle gets goes higher in pitch and as it goes away from you it goes lower in pitch. That's the Doppler effect that you're referring to. That happens as well, but on top of it, there's the time dilation. So then your second question?
 
 [02:20:23] Caller 12 (Mark):  
-Well, the second question is-is the proportionality of it? Say, for instance, if an object is traveling at two-thirds the velocity of light, it's would the molecular motion, would at least for instance, would the molecular motion be slowed down to one-third normalcy, and would the mass increase threefold? Is that how-
+Well, the second question is the proportionality of it? Say, for instance, if an object is traveling at two-thirds the velocity of light, it's would the molecular motion, would at least for instance, would the molecular motion be slowed down to one-third normalcy, and would the mass increase threefold? Is that how-
 
 [02:20:41] Anthony Rizzi:  
 You're going two-thirds of the speed of light? Is your question?
