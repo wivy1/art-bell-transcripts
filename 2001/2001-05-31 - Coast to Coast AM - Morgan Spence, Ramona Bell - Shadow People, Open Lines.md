@@ -869,10 +869,10 @@ Right, exactly. And so I'm definitely convinced that just because something is a
 So you don't think they're demons?
 
 [01:14:41] Morgan Spence:  
-I don't think so. I believe maybe some of them could be, but again, I try to stay away from absolutes because that's when you start to confuse yourself and maybe even get a little neurotic. But I don't believe that all of them are demons, and I'm not sure that even a significant percentage between your voice,
+I don't think so. I believe maybe some of them could be, but again, I try to stay away from absolutes because that's when you start to confuse yourself and maybe even get a little neurotic. But I don't believe that all of them are demons, and I'm not sure that even a significant percentage of them are demons.
 
 [01:15:00] Art Bell:  
-You're probably unconvinced there really are even demons, as in the biblical sense.
+If I read between your voice, you're probably unconvinced there really are even demons, as in the biblical sense.
 
 [01:15:10] Morgan Spence:  
 Well, I don't know. I probably not in a literal sense, but it's been presented through the religious texts.
