@@ -1665,10 +1665,7 @@ Well, I think really we still have a very nebulous date. Dr. Robert Schoch from 
 How much older?
 
 [01:29:07] Caroline Davies:  
-I could say anything from maybe ten thousand years older to
-
-[01:29:13] Art Bell:  
-Beyond.
+I could say anything from maybe ten thousand years older to beyond.
 
 [01:29:14] Caroline Davies:  
 My particular feeling about this subject is that over the past maybe five to ten years, there have been areas in different parts of the world where anthropologists, geologists, and other disciplines besides archaeologists have and Egyptologists have have been going and discovering that we have actually miscalculated a lot of our history and put dates on things that weren't really accurate. And I have a feeling, maybe you know, any time from the next year to three or four, that there will be so much that's come forward in the public eye of realization that we have been miscalculating our history and who we are.
@@ -1703,14 +1700,8 @@ If you were forced to lean toward one of the above, which would you lean towards
 [01:32:46] Caroline Davies:  
 Okay, I would lean toward Zecharia Sitchin's idea of the Anunnaki, of the you know combinations of beings and the genetic work that was going on at that time.
 
-[01:33:02] Unknown Speaker 6:  
-It's
-
-[01:33:03] Art Bell:  
-A
-
-[01:33:03] Caroline Davies:  
-Real wild guess, Art. I mean, don't.
+[01:33:02] Caroline Davies:  
+It's a real wild guess, Art. I mean, don't...
 
 [01:33:05] Art Bell:  
 Oh, that's fine. I live in the world of wild guesses. All right. If that's the case, then the next big question is: What is the purpose of the Sphinx of the pyramids? And if you lean in that direction, then what would you guess for with regard to a purpose?
@@ -1748,7 +1739,7 @@ And
 [01:36:58] Caroline Davies:  
 That I would do that. So basically, I stayed with the Sphinx Project for just about three years, and I left the team in post production. And once I moved on from that, although John and I still, you know, we're still doing photographic work and when we can help each other, we do. I, while I was in Egypt, I decided that I was, I felt that there was a connection in with Britain as well with the ancient stones. I mean, that's one example of changing my life. I think on a spiritual level, that it was a grounding platform for me. I think that very often with people who have a spiritual bent or ilk, well, often talk about going to Egypt and having what they call ascending initiations.
 
-[01:37:41] Unknown Speaker 7:  
+[01:37:41] Unknown Speaker 6:  
 Yes.
 
 [01:37:41] Caroline Davies:  
@@ -1784,7 +1775,7 @@ That's fascinating. I, I have, you know, I don't discount this at all. I have ta
 [01:39:42] Caroline Davies:  
 I must say, it was a very kind experience for me. and numerous other people I've seen have had visions, have had out-of-body experiences. I have seen, in very short periods of time, actually the toughest of the toughest people that you could possibly imagine go in there and come out in tears.
 
-[01:40:02] Unknown Speaker 8:  
+[01:40:02] Unknown Speaker 7:  
 That's
 
 [01:40:03] Caroline Davies:  
@@ -2102,10 +2093,10 @@ I was a sailor, I was born upon the tide. the sea, I did a bite. I sailed a scho
 [02:03:25] Music:  
 I
 
-[02:03:29] Unknown Speaker 9:  
+[02:03:29] Unknown Speaker 8:  
 Was a dam builder across a river deep and wide, where steel and water did collide. A place called Boulder on the wild Colorado. This is CBC. They've buried me in that gray tomb that knows no sound, but I'm still around.
 
-[02:04:01] Unknown Speaker 10:  
+[02:04:01] Unknown Speaker 9:  
 Hello.
 
 [02:04:02] Ross Mitchell:  
@@ -2381,7 +2372,7 @@ Yeah.
 [02:21:38] Art Bell:  
 About the way they are proceeding to be shortly opening all of this. Do you share that?
 
-[02:21:45] Unknown Speaker 11:  
+[02:21:45] Unknown Speaker 10:  
 Not,
 
 [02:21:45] Caroline Davies:  
@@ -2468,7 +2459,7 @@ Yes.
 [02:26:56] Caroline Davies:  
 Oh, yeah. And we had him restructure the face from what is left now, and it's certainly not the same face that has been attributed to the building of this thing, which is the Pharaoh Chephren.
 
-[02:27:09] Unknown Speaker 12:  
+[02:27:09] Unknown Speaker 11:  
 Right.
 
 [02:27:10] Caroline Davies:  
@@ -3002,7 +2993,7 @@ I do. I do. Really? Of course I do.
 [02:50:38] Art Bell:  
 Really?
 
-[02:50:39] Unknown Speaker 13:  
+[02:50:39] Unknown Speaker 12:  
 You know. So.
 
 [02:50:40] Art Bell:  
@@ -3032,7 +3023,7 @@ I promise that I will use common sense and I will not lie to the American public
 [02:51:27] Art Bell:  
 Well, that's a hell of a promise.
 
-[02:51:29] Unknown Speaker 13:  
+[02:51:29] Unknown Speaker 12:  
 Yeah, isn't it, Dole?
 
 [02:51:30] Art Bell:  
@@ -3167,7 +3158,7 @@ It seems like your show would have more on reincarnation.
 [02:55:39] Art Bell:  
 Do
 
-[02:55:39] Unknown Speaker 14:  
+[02:55:39] Unknown Speaker 13:  
 You ever
 
 [02:55:40] Caller 47 (John):  
@@ -3242,7 +3233,7 @@ Mm-hmm. That's what it sounds like to me.
 [02:59:18] Art Bell:  
 Well, at this point, though, it's a simple disciplinary thing. I mean, the school has a policy. A six-year-old kissed kissed a six-year-old on the cheek, and sexual harassment.
 
-[02:59:31] Unknown Speaker 15:  
+[02:59:31] Unknown Speaker 14:  
 God,
 
 [02:59:33] Caller 48 (Keith):  
@@ -3269,7 +3260,7 @@ Mm.
 [02:59:58] Art Bell:  
 I mean, there are certain changes that look. We're talking about six years old here. We're not talking about ten or eleven or twelve or thirteen, where you might even expect prematurely some of these changes to begin to occur. But a six-year-old, and I think any reasonable person would understand that there is not the slightest, not even the slightest sexual connotation in a little peck on a cheek of one six-year-old to another. I'm telling you, this is a very, very serious deterioration socially. And if we've come to this, then trust me, we are near the end of the line. mean the end of the line.
 
-[03:01:30] Unknown Speaker 7:  
+[03:01:30] Unknown Speaker 6:  
 Art Bell is taking calls
 
 [03:01:46] Ross Mitchell:  
@@ -3278,7 +3269,7 @@ On the Wildcard Line at 702-727-1295. That's 702-727-1295. First time callers ca
 [03:02:09] Art Bell:  
 Olds.
 
-[03:02:10] Unknown Speaker 7:  
+[03:02:10] Unknown Speaker 6:  
 Good
 
 [03:02:13] Art Bell:  
@@ -3296,7 +3287,7 @@ Yeah.
 [03:03:24] Caller 49:  
 How's this going to affect the nursery rhymes in the future? How about something like this? Oh no. Georgie Porgie, pudding pie, kissed the girls and made them seek legal representation in a class-action sexual harassment lawsuit.
 
-[03:03:40] Unknown Speaker 16:  
+[03:03:40] Unknown Speaker 15:  
 Oh my God.
 
 [03:03:44] Art Bell:  
