@@ -690,10 +690,10 @@ Why don't we make it twenty twelve? That's when the Mayans feel the please. Twen
 Twelve. You got it. Twenty twenty twelve. All right. I'm willing to bet you a thousand dollars that there will be an earthquake greater than seven zero in California, or the Western U S. Before
 
 [00:49:34] Bruce Goldberg:  
-There are no laws against betting on the radio. Off, but you're on. I
+There are no laws against betting on the radio. Off, but you're on.
 
 [00:49:36] Art Bell:  
-Don't really care.
+I don't really care.
 
 [00:49:37] Bruce Goldberg:  
 You're on.
