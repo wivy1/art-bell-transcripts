@@ -998,10 +998,13 @@ Yeah. Yeah. Yeah. Wow. Yeah. Yeah.
 Yeah.
 
 [01:09:31] Unknown Speaker 10 (recording):  
-Yeah. Wow. Yeah. Yeah. Yeah. Yeah. Wow. Normal sounds
+Yeah. Wow. Yeah. Yeah. Yeah. Yeah.
+
+[01:09:32] Brendan Cook (recording):  
+Wow.
 
 [01:09:37] Art Bell:  
-Like the person says wow or somebody says wow right after the yeses.
+It almost sounds like the person says wow or somebody says wow right after the yeses.
 
 [01:09:42] Brendan Cook:  
 Yeah, that was me that said wow.
