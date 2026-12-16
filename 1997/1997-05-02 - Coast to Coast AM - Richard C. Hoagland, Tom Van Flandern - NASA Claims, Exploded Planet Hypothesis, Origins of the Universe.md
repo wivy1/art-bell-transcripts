@@ -1031,7 +1031,7 @@ And not other large satellites in orbit.
 Correct.
 
 [01:35:31] Tom Van Flandern:  
-However, he's not appreciating the contrast problems when observing inside the coma of a comet. There is so much light flooding the the whole area that there's very little contrast there, and the camera was tuned into the nucleus of the comet. Now, if you had a satellite, let's see, the nucleus of Halley was about let's say ten kilometers diameter. He had a satellite one kilometer in diameter. be one tenth the diameter of the big big nucleus. One one hundredth of the brightness. That's five magnitudes fainter. There's no way in the world that the spacecraft would have been able to see that object in that coma, and that's that's as big as the satellite
+However, he's not appreciating the contrast problems when observing inside the coma of a comet. There is so much light flooding the the whole area that there's very little contrast there, and the camera was tuned into the nucleus of the comet. Now, if you had a satellite, let's see, the nucleus of Halley was about let's say ten kilometers diameter. He had a satellite one kilometer in diameter. be one tenth the diameter of the big big nucleus. 1/100 of the brightness. That's five magnitudes fainter. There's no way in the world that the spacecraft would have been able to see that object in that coma, and that's that's as big as the satellite
 
 [01:36:19] Art Bell:  
 Of asteroid Ida.
