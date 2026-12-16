@@ -610,10 +610,10 @@ A hug.
 There was no physical feeling to this, but it was definitely a powerful hug. And then, in an instant, it was gone. I spent the rest of the night wondering exactly what had happened. The next day, while I was sleeping, my mother-in-law called Uncle Harold, her 90-year-old brother-in-law who lived across town, to see how he was doing. There was no answer, so she took a key to his house and went over to check on him. When she got there, she could see him sitting in his easy chair, but there was no response to her knock, so she let herself in. The best guess was that he had died at the exact time that I had received my visitation the night before. It was after I got up and told them of my experience the previous night, and they informed me of Uncle Harold's demise. That led to some interesting conversations.
 
 [00:34:33] Art Bell:  
-Thought I bet, no doubt in your mind about where that hug came from, right?
+I bet. No doubt in your mind about where that hug came from, right?
 
 [00:34:39] Caller 6 (Ivy):  
-Find me.
+Pardon me?
 
 [00:34:39] Art Bell:  
 No doubt in your mind about where that hug came from.
