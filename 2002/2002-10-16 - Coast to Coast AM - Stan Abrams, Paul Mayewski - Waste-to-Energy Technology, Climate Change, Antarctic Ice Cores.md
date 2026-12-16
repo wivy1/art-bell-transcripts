@@ -53,7 +53,7 @@ Not if they're in large piles, and you've seen them around the country, and that
 We do have millions of tires and millions of tires.
 
 [00:11:12] Stan Abrams:  
-We have approximately two to three billion tires stored on site in those countries.
+We have approximately 2 to 3 billion tires stored on site in the country right now.
 
 [00:11:17] Art Bell:  
 Holy mackerel!
@@ -62,7 +62,7 @@ Holy mackerel!
 And we create another 250 million tires every year.
 
 [00:11:22] Art Bell:  
-We have hit me with that again. That's with a B. Did you say three billion?
+We have hit me with that again. That's with a B. Did you say 3 billion?
 
 [00:11:27] Stan Abrams:  
 That's correct. And then we have an additional 250 million tires being added to the waste stream every year.
@@ -119,7 +119,7 @@ And we will recover the sulfur, and in what we call SO3, which is we take that o
 Holy mackerel!
 
 [00:14:03] Stan Abrams:  
-All right. Then we will also strip the gas stream, and we'll make carbon black, which is the basic pure carbon. We get 93% pure carbon out of our process without doing anything. That carbon black is used for many things, many household things. Besides being able to sell it back into the tire industry, and if we were to sell it back into the tire industry, we could make another four and a half million new tires. But instead of doing that, we would rather sell it and purify it and sell it for water filters for your house.
+All right. Then we will also strip the gas stream, and we'll make carbon black, which is the basic pure carbon. We get 93% pure carbon out of our process without doing anything. That carbon black is used for many things, many household things. Besides being able to sell it back into the tire industry, and if we were to sell it back into the tire industry, we could make another 4.5 million new tires. But instead of doing that, we would rather sell it and purify it and sell it for water filters for your house.
 
 [00:14:41] Art Bell:  
 Oh yes, carbon black. And
@@ -461,7 +461,7 @@ Sure. We're dealing with waste streams, and we're dealing with solid waste, and 
 So what? What's the big deal there?
 
 [00:35:17] Stan Abrams:  
-Well, we have to reach out into to burn 20 million tires, and Nevada produces about two and a half million a year. That means we're going to be bringing 20 million tires into the state of Nevada to do this.
+Well, we have to reach out into to burn 20 million tires, and Nevada produces about 2.5 million a year. That means we're going to be bringing 20 million tires into the state of Nevada to do this.
 
 [00:35:28] Art Bell:  
 Fine, truckers will love you.
