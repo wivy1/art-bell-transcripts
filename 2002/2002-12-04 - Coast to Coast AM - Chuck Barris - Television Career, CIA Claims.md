@@ -1841,7 +1841,13 @@ I always thought that that fans like yourself who were really loyal to our progr
 Well West of the Rockies. You're on the air with Chuck Barris. Hello.
 
 [02:04:35] Caller 7:  
-Yeah, hi, gentlemen. Hello. I'm probably a little bit odd too for having to bring this one up. It's okay. My girlfriend and I laughed so hard last time. Art asked Chuck, "Well, I think what the most embarrassing time in his experience on the Newlywed Game was. I think something to do with having to change the format of the cards after that, and maybe it had to do with whoopee and where whoopee was the most weirdest place.
+Yeah, hi, gentlemen. Hello. I'm probably a little bit odd too for having to bring this one up.
+
+[02:04:40] Art Bell:  
+It's okay.
+
+[02:04:41] Caller 7:  
+My girlfriend and I laughed so hard last time. Art asked Chuck, "Well, I think what the most embarrassing time in his experience on the Newlywed Game was. I think something to do with having to change the format of the cards after that, and maybe it had to do with whoopee and where whoopee was the most weirdest place.
 
 [02:05:02] Art Bell:  
 Oh yes, yes, yes.
@@ -1853,7 +1859,13 @@ Do we hear that one one more time, just for old times' sake?
 Not on this show, you.
 
 [02:05:08] Caller 7:  
-Oh, Art, please, no. Well, just ask a little bit of it, or
+Oh, Art, please.
+
+[02:05:09] Art Bell:  
+No.
+
+[02:05:10] Caller 7:  
+Well, just ask a little bit of it, or
 
 [02:05:12] Art Bell:  
 All right, all right, all right, all right, all right. Right. You know, I think probably most people by now know what it is. It was actually revealed on national television here. I don't know. Last several months, somebody did it. Do you recall who that was, Chuck?
