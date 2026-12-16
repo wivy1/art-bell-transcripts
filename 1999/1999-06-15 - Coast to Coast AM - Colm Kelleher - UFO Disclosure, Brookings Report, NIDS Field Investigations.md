@@ -1193,7 +1193,7 @@ Yes, sir.
 If you're sightless, and this has occurred to you, and you've been near one of these portholes, without the visual aspect of it, then what? What is the- How would you describe what you felt or what senses?
 
 [01:48:20] Caller 3 (Dan):  
-Okay. Well, see, I can- I- I've used since I was very, very young, three-dimensional imagery. I could sit down at the typewriter, Art, for example, and if I wanted you to build something, I could write it out. So I have in my own sense, I have a very holographic oriented mind. I'm a sculptor and musician, so I'm used to working with shapes and contours and energy in motion.
+Okay. Well, see, I can- I've used since I was very, very young, three-dimensional imagery. I could sit down at the typewriter, Art, for example, and if I wanted you to build something, I could write it out. So I have in my own sense, I have a very holographic oriented mind. I'm a sculptor and musician, so I'm used to working with shapes and contours and energy in motion.
 
 [01:48:50] Art Bell:  
 Okay, then what did you sense?
