@@ -1470,7 +1470,7 @@ Furthermore, his wife did not want him to call me at all, and I could hear her i
 Let me play devil's advocate for a second. This whole thing, Richard, NASA has had a series of disasters on Mars, or at least well, two. Well, there have been a series of disasters, not just ours, but Russian as well. A lot of disasters on Mars. In fact, this last one was bad enough that rumblings are going on in Congress about, well, gee, maybe this isn't such a better, faster, cheaper program after all. Maybe we better rethink everything in the budget and all.
 
 [02:17:08] Richard C. Hoagland:  
-I wish she was still with us because what I wanted to announce earlier is that tonight during the presidential debate, during the Republican the anchor for WMUR, which is the New Hampshire station.
+I wish she was still with us because what I wanted to announce earlier is that tonight during the presidential debate, during the Republican debate, the anchor for WMUR, which is the New Hampshire station.
 
 [02:17:17] Art Bell:  
 Yes,
