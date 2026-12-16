@@ -692,10 +692,10 @@ Not only was the United States and the Soviet Union racing each other to the moo
 I think there were amateur radio operators that tracked the communications.
 
 [01:45:25] Caller 5 (Mike):  
-There were, and how many optical telescopes were capable of seeing what was going on?
+There were.
 
 [01:45:32] Art Bell:  
-I'm not sure, Doctor.
+And how many optical telescopes were capable of seeing what was going on? I'm not sure, Doctor.
 
 [01:45:33] Stephen Rorke:  
 I'm not sure about that either, but I do know that Rene proposes the argument in his book that satellites could well have delivered fraudulent pings signals. Likewise, this could have been entirely robotic, thereby not risking the embarrassment of dead astronauts floating in a can, to the utter embarrassment of the United States, thereby giving supremacy to the Russians in the public mind.
