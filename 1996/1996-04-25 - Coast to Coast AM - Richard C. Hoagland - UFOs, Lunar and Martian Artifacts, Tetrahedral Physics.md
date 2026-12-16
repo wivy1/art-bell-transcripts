@@ -1845,13 +1845,13 @@ Let me ask you: I've received these supposed artifacts from Roswell, Richard. If
 No,
 
 [02:02:47] Art Bell:  
-You don't. No, no, I
+You don't?
 
 [02:02:49] Richard C. Hoagland:  
-Think that the
+No, no, I think that...
 
 [02:02:50] Art Bell:  
-Question just went down the tubes.
+The question just went down the tubes.
 
 [02:02:51] Richard C. Hoagland:  
 No, I think that the steady state universe of people like Fred Hoyle and others is much more elegant and much more in keeping with the kind of unlimited possibilities that hyperdimensional physics is showing us than a limited universe that had a beginning and a middle and an end.
