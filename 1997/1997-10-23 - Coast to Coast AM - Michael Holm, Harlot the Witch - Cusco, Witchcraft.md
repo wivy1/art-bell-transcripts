@@ -14,7 +14,7 @@ Hi, Art. I'm very happy to be with you tonight and say hello to all the listener
 Well, there are millions of people out there, Michael, who have come to know and love your music. I am one of those millions, and I guess the first thing I would like to ask you, Michael, is how you developed and even conceived of the project for Apurimac 3. How did you come up with this music?
 
 [00:03:02] Michael Holm:  
-You know, Art. We all the time Kristian Schultze and my partner in Cusco, and I. We all the time try to first give ourselves a story, a theme. Then we go into the stories around, and then out of that we create music. Means regarding Apurimac Three, we read a lot the North American Indians. I visit all those places from Sedona to Towers to try to understand that the American Indians are not only plain Indians. That there are many, many tribes with huge diversity of culture. With all this in mind, and reading and listening to stories, then it creates at the end those melodies, like on Apurimac 3.
+You know, Art. We all the time Kristian Schultze, my partner in Cusco, and I. We all the time try to first give ourselves a story, a theme. Then we go into the stories around, and then out of that we create music. Means regarding Apurimac Three, we read a lot the North American Indians. I visit all those places from Sedona to Towers to try to understand that the American Indians are not only plain Indians. That there are many, many tribes with huge diversity of culture. With all this in mind, and reading and listening to stories, then it creates at the end those melodies, like on Apurimac 3.
 
 [00:04:07] Art Bell:  
 And you forgot just one place. You also came to Pahrump, Nevada.
