@@ -1242,11 +1242,8 @@ Even before.
 [01:19:40] Stanton Friedman:  
 Yeah, nineteen forty-six when Jimmy Doolittle talked to the Swedish Defense Department. Nobody's seen a report of that about all the sightings, over a thousand sightings of what they called ghost rockets before flying saucer.
 
-[01:19:52] Unknown Speaker 6:  
-Well,
-
 [01:19:52] H. Paul Shuch:  
-From where I sit, Stan, in the shadow of WABC seven seventy, one of our network affiliates at the SETI League office, from where I sit, I see that an awful lot of misinformation has been presented. Oh yes, governance and that misinformation could very well be for the purposes of throwing us off the track. Now, yes,
+Well, from where I sit, Stan, in the shadow of WABC seven seventy, one of our network affiliates at the SETI League office, from where I sit, I see that an awful lot of misinformation has been presented. Oh yes, governance and that misinformation could very well be for the purposes of throwing us off the track. Now, yes,
 
 [01:20:09] Art Bell:  
 But doctor, you just said what we don't know.
@@ -1759,7 +1756,7 @@ Well, if this government that you both admit lies like a bandit and watches us a
 [01:57:51] H. Paul Shuch:  
 Well, that's the beauty of amateur radio. Many of our members are hams. Have you ever tried to stop a ham radio signal from propagating around the world? It can't be done.
 
-[01:57:59] Unknown Speaker 7:  
+[01:57:59] Unknown Speaker 6:  
 Well,
 
 [01:58:00] Stanton Friedman:  
@@ -1858,7 +1855,7 @@ Now, to do that, you would ideally have a satellite dish, maybe one of the big C
 [02:02:07] H. Paul Shuch:  
 Well, that's what our hundred and fifteen stations around the world are using right now: converted backyard satellite TV dishes in the three to five meter diameter range, that's ten to fifteen feet or so. You add some electronics, which we help our members to construct, and we identify sources. Right. Our SETI League tech manual gives you a lot of this information, and there's detailed construction information in my new hypertext book, *Tune In The Universe!*, which is available through the non-profit SETI League and also linked from the Art Bell website.
 
-[02:02:40] Unknown Speaker 8:  
+[02:02:40] Unknown Speaker 7:  
 Huh.
 
 [02:02:41] H. Paul Shuch:  
@@ -2080,7 +2077,7 @@ I don't think the planet looks upon George Bush as the the spokesman for planet 
 [02:20:52] H. Paul Shuch:  
 Or even the son of a bush.
 
-[02:20:53] Unknown Speaker 9:  
+[02:20:53] Unknown Speaker 8:  
 Well,
 
 [02:20:53] Art Bell:  
@@ -2330,7 +2327,7 @@ I don't think we qualify for the cosmic kindergarten yet. Frankly, not even a co
 [02:41:01] H. Paul Shuch:  
 On the other hand, we have to consider the possibility: what if we do the research and do it well and come up empty, come up completely dry for generations? We do our best science, and what if we did come to the conclusion that we are alone? I don't believe so, but if that happened, that would profoundly influence us too. Because if we are the only game in town, we better take care of our local neighborhood. Well, okay,
 
-[02:41:22] Unknown Speaker 10:  
+[02:41:22] Unknown Speaker 9:  
 All right.
 
 [02:41:23] Art Bell:  
