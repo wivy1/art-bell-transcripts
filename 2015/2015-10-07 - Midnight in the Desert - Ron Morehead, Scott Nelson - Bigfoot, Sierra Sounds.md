@@ -283,7 +283,7 @@ Yes, I am.
 [00:33:09] Art Bell:  
 Okay, Scott, unfortunately, is in a room full of big servers making noise in the background. So we actually made him take his sock off and put it over the phone. And so if you hear him shifting around like backing away from the phone a lot, well, you judge for yourself what that might mean. All right, guys. So we actually have Bigfoot sounds. All kidding aside, you don't often get a crypto linguist on the air along with a Bigfoot researcher with sounds to actually talk about them. That's pretty cool. I would obviously like to play one. I guess we would call this number one, and if that's okay with you, that's exactly what I'm going to do. And I may play it actually twice, just so we or even more than that, you never know. Let's play it once and then we will talk about it. So, here it comes. I think. Ready?
 
-[00:35:12] Warren Johnson:  
+[00:35:12] Warren Johnson (recording):  
 That's not nice.
 
 [00:35:22] Art Bell:  
@@ -424,7 +424,7 @@ Sure.
 [00:41:17] Art Bell:  
 Possibly in a minor dispute. So I'll put it that way. Okay, here we go.
 
-[00:42:32] Warren Johnson:  
+[00:42:32] Warren Johnson (recording):  
 That's not nice.
 
 [00:42:43] Art Bell:  
@@ -1329,7 +1329,7 @@ Oh yeah. Okay, we'll go with that one. I should have given you more like this. I
 [01:48:45] Art Bell:  
 I guess you should have. This was so impressive. Listen carefully, folks.
 
-[01:49:56] Warren Johnson:  
+[01:49:56] Warren Johnson (recording):  
 That's not nice.
 
 [01:50:08] Art Bell:  
