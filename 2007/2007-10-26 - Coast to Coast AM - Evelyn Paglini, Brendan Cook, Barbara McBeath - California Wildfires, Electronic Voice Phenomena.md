@@ -2299,10 +2299,10 @@ And what's so great about it is that he had he he saw it visually,
 Also. I can't think of another time that's happened where we visually see something or have some kind of experience like that, and also record something at the same time.
 
 [02:11:34] Art Bell:  
-Wow! So again, you ask, is anyone here? you hear I'm Gabe, and now are you looking in the mirror as you as you? Yeah, I'm
+Wow! So again, you ask, is anyone here? you hear I'm Gabe, and now are you looking in the mirror as you as you?
 
 [02:11:45] Brendan Cook:  
-Actually I'm looking in the mirror.
+Yeah, I'm actually, I'm looking in the mirror.
 
 [02:11:47] Art Bell:  
 So you you see the child say I'm Gabe, or actually see him say I'm Gabe?
