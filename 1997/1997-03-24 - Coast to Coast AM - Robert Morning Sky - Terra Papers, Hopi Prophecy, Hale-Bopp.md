@@ -2041,7 +2041,7 @@ Ah, you know what? You're not the only one. Since he was on the air, and since t
 Huh.
 
 [03:04:26] Art Bell:  
-Linda Moulton Howe said, " You know, I once had an alien described to me that was like a gray, except it had kind of pinkish skin. She said I was afraid to say anything about it publicly, and we'll get her to talk about it this Sunday. But a lot of people have apparently seen something like that, but haven't talked about it because the conventional wisdom, if there is such a thing, is that they're grays.
+Linda Moulton Howe said, "You know, I once had an alien described to me that was like a gray, except it had kind of pinkish skin." She said, "I was afraid to say anything about it publicly," and we'll get her to talk about it this Sunday. But a lot of people have apparently seen something like that, but haven't talked about it because the conventional wisdom, if there is such a thing, is that they're grays.
 
 [03:04:53] Caller 30 (Ronnie):  
 Right. Well, I mean, I was at work and me and some friends of mine were just looking through a magazine and the guy comes says, " Hey, look at this!" And we were like, " What the hell is it?" And then we, I mean, it was, it looked like a creature, but it looked humanoid. But but it's crazy, and we were just freaked out by it that they were putting in a basically a magazine.
