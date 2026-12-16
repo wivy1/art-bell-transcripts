@@ -257,7 +257,7 @@ So there's some kind of material there, then.
 Yeah, it's five marks. You know, looks like. Well, it looks brownish, sort of. I'm looking at them now, in fact.
 
 [00:11:00] Stephanie:  
-They're like pointy. You know, on the wall. I don't know. I don't know if it's the the blood or the creatures that my cat scratched. You know, I don't. I don't know. I don't know what's going on.
+They're like pointy. You know, on the wall. I don't know. I don't know if it's the the blood of the creatures that my cat scratched. You know, I don't. I don't know. I don't know what's going on.
 
 [00:11:09] Art Bell:  
 Normally, you see. Normally, I would beg you for photographs, of course. but you mentioned in your email that your computer is launched, I guess, huh?
