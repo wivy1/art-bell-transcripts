@@ -1262,10 +1262,10 @@ Well, okay.
 Well, that was part of the reason I actually did it.
 
 [01:16:26] Jim Bell:  
-But a city could do it. You know, a big entity can do it.
+But a city could do it.
 
-[01:16:31] Art Bell:  
-Very green things, and end up making money, and making money is the only way that all of this is ever going to come to pass. Otherwise, it is nothing but a pipe dream. There are still things that stand in the way of doing this, even if you do make money doing it, and those things are in the political world. We're going to ask a little bit about that, and more about what Jim says can be done. If it's real, it's important. His book is free, so go to his website and make you know decide for yourself. A lot of people are looking for answers. Jim Bell claims to have one of them. So, whatever else you think, do go to his website. `www.jimbell.com`. Download his book, and see for yourself if he's right. If he is, well, that means a lot. We certainly need people like Jim. With what we're facing, we need people like Jim. And I'm curious, Jim. All things said, won't be no country music, won't be no rock and roll. What they really mean is that, you know, we're
+[01:16:28] Art Bell:  
+You know, a big entity can do it, very green things, and end up making money, and making money is the only way that all of this is ever going to come to pass. Otherwise, it is nothing but a pipe dream. There are still things that stand in the way of doing this, even if you do make money doing it, and those things are in the political world. We're going to ask a little bit about that, and more about what Jim says can be done. If it's real, it's important. His book is free, so go to his website and make you know decide for yourself. A lot of people are looking for answers. Jim Bell claims to have one of them. So, whatever else you think, do go to his website. `www.jimbell.com`. Download his book, and see for yourself if he's right. If he is, well, that means a lot. We certainly need people like Jim. With what we're facing, we need people like Jim. And I'm curious, Jim. All things said, won't be no country music, won't be no rock and roll. What they really mean is that, you know, we're
 
 [01:17:57] Jim Bell:  
 We're toast.
