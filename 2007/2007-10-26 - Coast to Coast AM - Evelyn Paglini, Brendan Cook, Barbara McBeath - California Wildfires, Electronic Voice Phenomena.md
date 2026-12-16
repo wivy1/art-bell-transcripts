@@ -829,7 +829,7 @@ All right, here we go.
 [01:00:34] Barbara McBeath (recording):  
 If you can speak, will you speak so I can hear you?
 
-[01:00:39] Unknown Speaker 3:  
+[01:00:39] Unknown Speaker 3 (recording):  
 [unclear] [unclear] [unclear]
 
 [01:00:47] Art Bell:  
@@ -844,7 +844,7 @@ All right. One more time.
 [01:01:00] Barbara McBeath (recording):  
 If you can speak, will you speak so I can hear you?
 
-[01:01:06] Unknown Speaker 3:  
+[01:01:06] Unknown Speaker 3 (recording):  
 [unclear] [unclear] [unclear]
 
 [01:01:13] Art Bell:  
@@ -886,13 +886,13 @@ No, no. I mean, it did at the time, but I believe what was going on at the time 
 [01:02:44] Art Bell:  
 All right. Well, here it is.
 
-[01:02:45] Unknown Speaker 4:  
+[01:02:45] Unknown Speaker 4 (recording):  
 Are you alone?
 
 [01:02:52] Brendan Cook (recording):  
 It's acting weird.
 
-[01:02:54] Unknown Speaker 4:  
+[01:02:54] Unknown Speaker 4 (recording):  
 Are you alone? Are you alone?
 
 [01:02:59] Art Bell:  
@@ -934,13 +934,13 @@ Yes. Sometimes.
 [01:04:21] Art Bell:  
 I mean, this one, for example, it sounded like this was just a woman, you know, in range of the mic. Let let me do it one more time. Here it is one one more time.
 
-[01:04:31] Unknown Speaker 4:  
+[01:04:31] Unknown Speaker 4 (recording):  
 Are you alone?
 
 [01:04:37] Brendan Cook (recording):  
 It's acting weird.
 
-[01:04:39] Unknown Speaker 4:  
+[01:04:39] Unknown Speaker 4 (recording):  
 Are you alone? Are you alone?
 
 [01:04:43] Art Bell:  
