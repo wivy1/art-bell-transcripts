@@ -2063,10 +2063,10 @@ Yes, and when might they do the images that we're interested in?
 Well, that depends on the orbit, and we - you know - they're not going to make special plans to go over Cydonia unless they have a secret agenda to do that. So, in the normal state of affairs, it takes about a month to fly over any particular spot on Mars from the orbit they're going to be in,
 
 [02:06:00] Art Bell:  
-And the flow of information - how is it going to be
+And the flow of information - how is it going to be?
 
 [02:06:04] Richard C. Hoagland:  
-Supposed to be fairly real time?
+It's supposed to be fairly real time.
 
 [02:06:07] Art Bell:  
 Fairly real time.
