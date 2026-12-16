@@ -53,10 +53,10 @@ Is that how it began?
 And basically, I was just curious about this hole on my property. Is you know, and I knew with your big audience that somebody might be able to return some information to me. You know, I tried to do a little research on the depth, the various holes, and so forth, and mines, and all of those sort of things. And well, all right, and so it's basically picking your audience's brain is what I was doing at the time.
 
 [00:03:04] Art Bell:  
-Well, we were picking yours. It's the damnedest story I ever heard. Let's radio. You have time. Let's tell a lot of the audience. You know, would not have been around then, and would not have ever heard this story. And I've never heard one like it in my life. So, if you would.
+Well, we were picking yours. It's the damnedest story I ever heard. Let's radio. You have time. Let's tell. A lot of the audience, you know, would not have been around then, and would not have ever heard this story. And I've never heard one like it in my life. So, if you would.
 
 [00:03:20] Mel Waters:  
-Oh sure, I'll recap.
+Oh sure, I'll recap for you.
 
 [00:03:24] Art Bell:  
 Especially after all these years, it'll be good to see if your story now fits your story then.
@@ -134,7 +134,7 @@ With like a big stake bed truck full of tires that he used to dump in there, and
 Oh well, yeah, yeah, it does because they have these big yards where they have these tire fires by mistake. Haha.
 
 [00:06:28] Mel Waters:  
-Well, I don't know. He'd pick them up from you know wherever had them. You know, if they were too bald to be used as retreads or whatever, this guy little Mexican guy would pick them up and bring them over. And he must have dumped like thousands and thousands of tires
+Well, I don't know. He'd pick them up from you know wherever had them. You know, if they were too bald to be used as retreads or whatever, this guy little Mexican guy would pick them up and bring them over. And he must have dumped like thousands and thousands of tires in there.
 
 [00:06:43] Art Bell:  
 Now let's describe the hole. Was a hole just a hole in the ground, or was it a well?
@@ -302,7 +302,7 @@ And the reason I had the lifesavers at the end is that if I hit water, it was ol
 Well, sure.
 
 [00:13:10] Mel Waters:  
-Yeah. See, we used to do that when we go.
+Yeah. See, we used to do that when we go fishing.
 
 [00:13:12] Art Bell:  
 Yeah. In other words, it would be so far down.
@@ -401,7 +401,7 @@ Oh, I got down exactly at the point that I'd given up putting line in there, and
 80,000 feet
 
 [00:20:04] Mel Waters:  
-Zero, and I don't know that translates to like what fifteen miles worth of line.
+Zero, and I don't know that translates to like what 15 miles worth of line.
 
 [00:20:10] Art Bell:  
 Oh my God.
@@ -425,7 +425,7 @@ No, no, no. There were lifesavers at the end of it for sure because I just let t
 And how far down again? I'm sorry. One more time.
 
 [00:20:53] Mel Waters:  
-80,000.
+80,000 feet.
 
 [00:20:54] Art Bell:  
 80,000 feet.
@@ -440,7 +440,7 @@ God, you must have been going out to buy fishing line.
 Oh yeah, well I would buy it in like the if you ever go. I don't know if you're a fisherman, Art, but
 
 [00:21:12] Art Bell:  
-No, I'm not. That's why I'm struggling a little.
+No, I'm not. That's why I'm struggling a little bit.
 
 [00:21:14] Mel Waters:  
 If you go to a professional fishing store where you know fishermen buy their stuff, they sell the line in well, they have the line there in huge bolts. You know, these things are like about a foot across, and they're big old things there, and they will fill each fisherman's reel from that.
@@ -452,7 +452,7 @@ Ah, got you.
 You know, so-
 
 [00:21:37] Art Bell:  
-You bought the whole.
+You bought the whole thing?
 
 [00:21:37] Mel Waters:  
 I would buy a bolt of line. Is what I did. I said I'm going to need this much here, you know, and I figure I'll get a good deal on the line by the whole darn thing. That was my way of doing that.
@@ -476,7 +476,7 @@ How could there be a hole? I mean, even if you had hit bottom,
 Yeah.
 
 [00:23:10] Art Bell:  
-At 80,000 feet, how could there be?
+At 80,000 feet, how could there be a hole?
 
 [00:23:11] Mel Waters:  
 Let's say it stopped running at 50,000 feet, you know. I would, you know, if the line stopped running at 50,000 feet, you know, and I got a reading there, 50,000 feet, and it stopped.
@@ -1694,7 +1694,7 @@ Any of the people from back then that had to do with you and the hole.
 That's right. The Hungarian man. I'm very, very, very anxious to get hold of, and I do believe he would get in touch with me.
 
 [01:09:46] Art Bell:  
-Well, Mel, I'm so sorry all this has happened to you. We're running out of time here, but I'm you will never know how sorry I am that all this has happened to you. And
+Well, Mel, I'm so sorry all this has happened to you. We're running out of time here, but you will never know how sorry I am that all this has happened to you. And
 
 [01:09:54] Mel Waters:  
 I'm gonna move along here.
@@ -1712,10 +1712,10 @@ Oh, listen.
 And if my wife is listening, ex-wife is listening. Hey, you owe me.
 
 [01:10:12] Art Bell:  
-All right, that's Mel Waters at home, H-O-M-E, dot com. You'll probably hear from the media, too. Listen, buddy. Hold-
+All right, that's Mel Waters at home, H-O-M-E, dot com. You'll probably hear from the media, too. Listen, buddy. Hold on.
 
 [01:10:19] Mel Waters:  
-On your website there. I want those people to get hold of me.
+Look on your website there. I want those people to get hold of me.
 
 [01:10:23] Art Bell:  
 Hold on to your front teeth, Mel.
