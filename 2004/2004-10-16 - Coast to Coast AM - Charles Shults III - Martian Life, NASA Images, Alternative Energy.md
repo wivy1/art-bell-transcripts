@@ -1705,7 +1705,13 @@ And you know those rock guys, they like to go out and tap, tap, tap, and sniff a
 They yeah, they name them after cartoon characters.
 
 [02:41:44] Caller 14:  
-Yeah, it's so endearing. And you know that antenna that you've got, Art. That's a tremendous induction area. It gets inducing currents throughout its entire circumference.
+Yeah.
+
+[02:41:46] Art Bell:  
+It's so endearing.
+
+[02:41:47] Caller 14:  
+And you know that antenna that you've got, Art. That's a tremendous induction area. It gets inducing currents throughout its entire circumference.
 
 [02:41:56] Art Bell:  
 It is. It is something to behold. It really is. All right, thank you very much, caller, and take care. First time caller line, you're on the air with Sir Charles Shults. Hello.
@@ -1729,7 +1735,13 @@ My thought is that this microwave energy would be great to generate hydrogen to 
 No, that's BPL's job.
 
 [02:42:31] Caller 15 (Tom):  
-Right. I heard that story. Yeah, through the transmission lines. My two questions are this: one, would space junk or space dust upset the Mylar? Is there a safe place out there to put it that isn't full of junk? And my second question is about recently. Oh, you're breaking up. Recently, there's been talk about a space ladder from Earth to space. Would that be a elevator? Elevator. That's what I mean.
+Right. I heard that story. Yeah, through the transmission lines. My two questions are this: one, would space junk or space dust upset the Mylar? Is there a safe place out there to put it that isn't full of junk? And my second question is about recently.
+
+[02:42:49] Art Bell:  
+Oh, you're breaking up.
+
+[02:42:51] Caller 15 (Tom):  
+Recently, there's been talk about a space ladder from Earth to space. Would that be a elevator? Elevator. That's what I mean.
 
 [02:42:59] Art Bell:  
 Yes.
