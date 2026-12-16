@@ -118,13 +118,7 @@ Well, with China and India now, it's up to $55 a barrel. There's no such thing a
 Yeah, yeah, but you know, everybody's heard this. They're they're intentionally holding back oil to drive the price up, and then they're coming back to say that we need to stock our military surplus and reserves and all this and that.
 
 [00:29:59] Art Bell:  
-Okay, so
-
-[00:29:59] Caller 2 (Robert):  
-You don't
-
-[00:30:00] Art Bell:  
-Believe you don't believe that the crisis is real at all.
+Okay, so you don't believe, you don't believe that the crisis is real at all.
 
 [00:30:04] Caller 2 (Robert):  
 The crisis is in the White House. If we were to have accidentally a Democrat in the president, there would be lawsuits and people in prison, like Enron. There would be people in jail right now. Gas would be there'd be a lawsuit settled, and the gas price would be adjusted to about 59¢ a gallon to compensate from the.
