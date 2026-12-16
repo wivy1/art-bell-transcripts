@@ -537,7 +537,7 @@ That's good. Hi, Art. How are you? I have not spoken for a while. It's good to t
 Good to speak with you as well. All right. Well,
 
 [00:51:00] Peter Ward:  
-Illogical, and I always trip over it too.
+It's paleontological, and I always trip over it too.
 
 [00:51:03] Art Bell:  
 All right. Well, it's good to have you. I guess you're pretty much up on the breaking news from Hawaii.
