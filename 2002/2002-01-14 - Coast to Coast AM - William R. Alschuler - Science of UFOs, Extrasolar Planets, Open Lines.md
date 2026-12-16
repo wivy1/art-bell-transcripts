@@ -1070,7 +1070,7 @@ Well, there are actually hundreds of star systems that are hundreds of stars tha
 So, so within 30 or 40 light years, there would be that that much.
 
 [01:08:49] William R. Alschuler:  
-Yeah, some of those planets are around stars which are further away than that. The group of stars we've been looking at go out further, 30 to 40 light years, and the technique works further out than that. But one light years out might be, or 200 light years might be the limit. And within that sphere, there are many stars, many of which have planets. So there could potentially be an audience out there.
+Yeah, some of those planets are around stars which are further away than that. The group of stars we've been looking at go out further, 30 to 40 light years, and the technique works further out than that. But 150 light years out might be, or 200 light years might be the limit. And within that sphere, there are many stars, many of which have planets. So there could potentially be an audience out there.
 
 [01:09:10] Art Bell:  
 Huh?
