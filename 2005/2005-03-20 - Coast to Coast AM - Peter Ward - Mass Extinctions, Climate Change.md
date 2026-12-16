@@ -1179,13 +1179,10 @@ Okay. At what point, you had, Professor?
 Yeah, it's probably not realistic. I too probably do wish that we could do that, but it's not going to happen. So, given the fact that probably in our hearts we agree that it's not going to happen, what will?
 
 [01:21:46] Peter Ward:  
-Probably nothing then. Well,
-
-[01:21:48] Unknown Speaker 9:  
-Yeah,
+Probably nothing then.
 
 [01:21:48] Art Bell:  
-I've got that, but I mean, you know, China is going to progress as China is progressing, and they they're on their way to two cars in every every garage. It's going to be not that many years if you were to. When was last time? Have you ever been to China?
+Well, yeah, I've got that, but I mean, you know, China is going to progress as China is progressing, and they they're on their way to two cars in every every garage. It's going to be not that many years if you were to. When was last time? Have you ever been to China?
 
 [01:22:03] Peter Ward:  
 Yeah, I have.
@@ -1544,7 +1541,7 @@ Far more related, I think, to just really crappy. Well, you know what we did is 
 [01:48:01] Art Bell:  
 Well, I just certainly learned something. I seem to recall in the Dust Bowl the people wishing, praying, dancing for rain, as though there had not been rain in a very in a very great amount of time. I mean, it's certainly portrayed in the media as a climate event of some sort that there just was no rain. Peter, hold it right there. I mean, I'm learning something this night. How about the rest of you? Did you know that the the Great Dust Bowl event was not a climate thing? I certainly didn't. I always thought that was exactly what it was-not poor mom and pop farming. This is the first time I've ever heard anything like that. But then again, that's what this program is for-learning things you didn't know. Peter Ward is my guest. I'm Art Bell. Oh yeah.
 
-[01:50:04] Unknown Speaker 10:  
+[01:50:04] Unknown Speaker 9:  
 Talk
 
 [01:50:28] Ross Mitchell:  
@@ -1727,7 +1724,7 @@ Totally. And so the next morning, Tehran's gone, and somebody says, " George, I'
 [01:59:09] Art Bell:  
 Well, look, if it was Tehran that was vaporized, I absolutely guarantee you that George Bush would be blamed, and it would not matter if it was a rock from space.
 
-[01:59:19] Unknown Speaker 11:  
+[01:59:19] Unknown Speaker 10:  
 Yep,
 
 [01:59:20] Art Bell:  
@@ -2052,10 +2049,10 @@ That's pretty self evident."
 Okay, Wildcard Line, you're on the air with Peter Ward. Hello.
 
 [02:16:52] Caller 12 (Erica):  
-Hello. Hi. Hi. This is Erica from Colorado, and I was wondering. I I heard a long time ago that on May 5th, the year 2005, all the poles on all the planets in our solar system are going to be aligned, and I was wondering if I'm not sure if he's the right person to ask, but I was wondering if he's ever heard anything like that? Oh,
+Hello. Hi. Hi. This is Erica from Colorado, and I was wondering. I I heard a long time ago that on May 5th, the year 2005, all the poles on all the planets in our solar system are going to be aligned, and I was wondering if I'm not sure if he's the right person to ask, but I was wondering if he's ever heard anything like that?
 
 [02:17:15] Art Bell:  
-He's absolutely the right person to ask. Yes, oh yes, Peter. It's true. What the fifth of May? In what year, dear? This
+Oh, he's absolutely the right person to ask. Yes, oh yes, Peter. It's true. What the fifth of May? In what year, dear? This
 
 [02:17:25] Caller 12 (Erica):  
 This year.
@@ -2225,7 +2222,7 @@ Where are-
 [02:26:05] Caller 14 (Paul):  
 How are you? This is Paul from Big Ditch, California. That's in Spanish. That's Arroyo Grande.
 
-[02:26:11] Unknown Speaker 12:  
+[02:26:11] Unknown Speaker 11:  
 Okay.
 
 [02:26:12] Caller 14 (Paul):  
@@ -2282,7 +2279,7 @@ Hmm.
 [02:28:47] Peter Ward:  
 And we've just come through the ten thousand. Well, actually, I'm sorry, wrong. Ninety thousand years of cold and ten thousand warm. We've just had ten thousand warm since the last glaciation, so we should expect to dip now into a new glaciation that should last about ninety thousand years.
 
-[02:29:01] Unknown Speaker 13:  
+[02:29:01] Unknown Speaker 12:  
 That's
 
 [02:29:02] Peter Ward:  
@@ -2309,7 +2306,7 @@ They do, but volcanoes again-the heat flow from the Earth is pretty constant ove
 [02:30:23] Art Bell:  
 All right, hold it right there. Peter Ward is my guest. Fascinating stuff. I'm sure you have questions, judging from the way the phones are ringing. You obviously do. From the High Desert, in the nighttime where we do all our business, this is Coast to Coast AM. I'm Art Bell.
 
-[02:31:04] Unknown Speaker 12:  
+[02:31:04] Unknown Speaker 11:  
 Well,
 
 [02:32:49] Art Bell:  
@@ -2459,7 +2456,7 @@ A phone.
 [02:45:23] Art Bell:  
 A phone. You're going to have to yell at us because you're not very loud.
 
-[02:45:26] Unknown Speaker 14:  
+[02:45:26] Unknown Speaker 13:  
 Okay.
 
 [02:45:27] Caller 18 (Patrick):  
@@ -2513,7 +2510,7 @@ Oh yes, and the reason we're not being hit is because of Jupiter. And one of the
 [02:48:02] Art Bell:  
 People may remember the how many objects hit Jupiter just not very long ago. It was what thirteen or something.
 
-[02:48:12] Unknown Speaker 15:  
+[02:48:12] Unknown Speaker 14:  
 Yeah,
 
 [02:48:12] Art Bell:  
