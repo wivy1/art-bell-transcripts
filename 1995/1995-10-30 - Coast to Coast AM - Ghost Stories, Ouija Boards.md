@@ -2683,19 +2683,19 @@ Yeah. Quickly, I got a couple real short things, and then I got a story.
 All right.
 
 [02:41:45] Caller 27:  
-I think God has sent a sign. It's that scream that you are playing. That is a Sasquatch. In Australia, they call the Sasquatch a Yowie, and here in Alaska, they don't call the Sasquatch, but they call it Harry Man.
+I think God has sent a sign. It's that scream that you are playing. That is a Sasquatch. In Australia, they call the Sasquatch a Yowie, and here in Alaska, they don't call the Sasquatch, but they call it Hairy Man.
 
 [02:42:00] Art Bell:  
 What?
 
 [02:42:01] Caller 27:  
-Harry man.
+Hairy Man.
 
 [02:42:02] Art Bell:  
-Harry man. Well, okay.
+Hairy Man. Well, okay.
 
 [02:42:03] Caller 27:  
-Harry man, and they've got a good article in the Alaska Magazine, which I should I should put in a envelope and send it to.
+Hairy Man, and they've got a good article in the Alaska Magazine, which I should I should put in a envelope and send it to.
 
 [02:42:11] Art Bell:  
 I would I would very much enjoy that.
