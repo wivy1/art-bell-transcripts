@@ -1343,10 +1343,10 @@ Right. Other people had seen them. His mother had. Other neighbors had.
 So, so you? How old were you?
 
 [01:15:11] Caller 14 (Dan Doty):  
-At the time, 25. 25.
+At the time, 25.
 
 [01:15:14] Art Bell:  
-And your buddy?
+25. And your buddy?
 
 [01:15:15] Caller 14 (Dan Doty):  
 Around 30.
