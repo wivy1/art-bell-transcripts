@@ -473,13 +473,13 @@ Yes, uh huh. Brendan and Jenny had gone downstairs and was recording on Brendan'
 [00:53:13] Art Bell:  
 To cause her pain. All right, we're going to hold that. No, no, let's go ahead and do it right now. Here we go.
 
-[00:53:20] Brendan Cook:  
+[00:53:20] Brendan Cook (recording):  
 Did you scratch that lady? Why would you do that?
 
 [00:53:34] Art Bell:  
 You know, clearly that said, or fairly clearly, anyway, to cause her pain. That is nasty. That is scary. That is everything that I said. That it was, in my opinion. Here it is, one more time. Come on, one more time.
 
-[00:53:52] Brendan Cook:  
+[00:53:52] Brendan Cook (recording):  
 Did you scratch that lady? Why would you do that?
 
 [00:54:05] Art Bell:  
@@ -599,7 +599,7 @@ Yes, that's correct. This one is one of my favorites. You're going to hear Brend
 [01:04:09] Art Bell:  
 Huh. All right, here we go. Oh my god! Oh my god! That one is really something. So here we have Brendan clearly not just falling, but falling down some stairs in a mausoleum. You hear him say, you can hear him say, "Damn it!" And that's the least of what I would have said. And then you can so clearly hear this woman's voice asking if he's okay one more time.
 
-[01:04:50] Brendan Cook:  
+[01:04:50] Brendan Cook (recording):  
 Damn it!
 
 [01:04:58] Art Bell:  
@@ -1057,22 +1057,22 @@ Yes.
 [01:37:57] Art Bell:  
 Well, that's strange. Let's listen.
 
-[01:38:00] Barbara McBeath:  
+[01:38:00] Barbara McBeath (recording):  
 Can you tell me who you are? My name is Barbara, and this is Brendan.
 
 [01:38:06] Unknown Speaker 4:  
 Three.
 
-[01:38:09] Brendan Cook:  
+[01:38:09] Brendan Cook (recording):  
 How old are you?
 
 [01:38:18] Art Bell:  
 Oh, that is strange. And again, folks, listen to the way it comes down. The answer is given before the question. Listen carefully.
 
-[01:38:28] Barbara McBeath:  
+[01:38:28] Barbara McBeath (recording):  
 Can you show me who you are? My name is Barbara, and this is Brendan.
 
-[01:38:37] Brendan Cook:  
+[01:38:37] Brendan Cook (recording):  
 How old are you?
 
 [01:38:49] Art Bell:  
@@ -1114,19 +1114,19 @@ On this is one of the incredible experiences that one of the members had. It was
 [01:42:06] Art Bell:  
 Wow! All right, here we go.
 
-[01:42:09] Brendan Cook:  
+[01:42:09] Brendan Cook (recording):  
 Is anyone here? No way.
 
 [01:42:26] Art Bell:  
 Wow.
 
-[01:42:28] Brendan Cook:  
+[01:42:28] Brendan Cook (recording):  
 No way. No way.
 
 [01:42:36] Art Bell:  
 Oh my God! That is so clear, so clear, so obviously a child. We will play this one more time. Listen very carefully.
 
-[01:42:47] Brendan Cook:  
+[01:42:47] Brendan Cook (recording):  
 Is anyone here? No way. No way. No way.
 
 [01:43:04] Art Bell:  
@@ -1312,7 +1312,7 @@ Brendan, you'll hear him. He dropped his recorder as he's walking in, and he say
 [01:53:13] Art Bell:  
 Oh, here we go.
 
-[01:53:15] Brendan Cook:  
+[01:53:15] Brendan Cook (recording):  
 Oh, I can't do this.
 
 [01:53:20] Art Bell:  
@@ -1336,7 +1336,7 @@ So the clarity is very, very good, and it picks up very good. You know, almost t
 [01:53:59] Art Bell:  
 And here it is again.
 
-[01:54:00] Brendan Cook:  
+[01:54:00] Brendan Cook (recording):  
 Oh, I can't be good.
 
 [01:54:05] Unknown Speaker 8:  
@@ -1393,7 +1393,7 @@ All right, on this one, we recorded a voice that says, "I will kill you, bastard
 [02:00:04] Art Bell:  
 Here we go.
 
-[02:00:08] Brendan Cook:  
+[02:00:08] Brendan Cook (recording):  
 Okay, I'm going to see how much time is on the laptop.
 
 [02:00:20] Art Bell:  
@@ -1405,7 +1405,7 @@ Well, we've recorded several things that sound threatening. There's no denying t
 [02:00:44] Art Bell:  
 I would certainly put this in the threatening category. Here it is again.
 
-[02:00:50] Brendan Cook:  
+[02:00:50] Brendan Cook (recording):  
 Okay, I'm going to see how much time is on the laptop.
 
 [02:01:04] Art Bell:  
@@ -1423,7 +1423,7 @@ Yes, and we bring food offerings also when we go to locations.
 [02:01:55] Art Bell:  
 But what does food have to do with a spirit that no longer has a body? All right, here it comes, number seventeen.
 
-[02:02:01] Brendan Cook:  
+[02:02:01] Brendan Cook (recording):  
 Hey, Lee. Lee.
 
 [02:02:17] Art Bell:  
@@ -1453,7 +1453,7 @@ Okay, on this one, you're going to hear Brendan say, "Okay, this is our second r
 [02:03:01] Art Bell:  
 Great. Here we go.
 
-[02:03:03] Brendan Cook:  
+[02:03:03] Brendan Cook (recording):  
 Okay, this is our second recording from. We are now getting ready to leave.
 
 [02:03:11] Unknown Speaker 9:  
@@ -1462,7 +1462,7 @@ It's dead. It's dead. It's dead.
 [02:03:21] Art Bell:  
 It's dead. I think it's saying it's dead. One more time.
 
-[02:03:25] Brendan Cook:  
+[02:03:25] Brendan Cook (recording):  
 Okay, this is our second recording from. We are now getting ready to leave.
 
 [02:03:33] Unknown Speaker 9:  
@@ -1495,7 +1495,7 @@ On this one, you'll hear Brendan say, "Hello, is anyone here?" And I believe thi
 [02:04:18] Art Bell:  
 I don't like that. Here we go.
 
-[02:04:21] Brendan Cook:  
+[02:04:21] Brendan Cook (recording):  
 Hello, is anyone here?
 
 [02:04:29] Art Bell:  
@@ -1513,7 +1513,7 @@ Cold.
 [02:05:04] Art Bell:  
 Oh God. Against my better judgment, I will do that one again. Here we go.
 
-[02:05:10] Brendan Cook:  
+[02:05:10] Brendan Cook (recording):  
 Hello. Is anyone here?
 
 [02:05:39] Art Bell:  
