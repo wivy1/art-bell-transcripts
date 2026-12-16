@@ -286,7 +286,13 @@ We're going around in crazy circles here, so we try a legal ploy. It's been done
 Wow.
 
 [00:32:15] Stanton Friedman:  
-The judge was so impressed that he found in their favor they should not release the documents, saying that the public interest in disclosure is far outweighed by the potential danger to the security of the United States. That is incredible. Should this information be released now?
+The judge was so impressed that he found in their favor they should not release the documents, saying that the public interest in disclosure is far outweighed by the potential danger to the security of the United States.
+
+[00:32:29] Art Bell:  
+That is incredible.
+
+[00:32:30] Stanton Friedman:  
+Should this information be released now?
 
 [00:32:33] Art Bell:  
 Did he put that? Did he put that on paper?
@@ -434,7 +440,7 @@ And as a matter of fact, if anybody knew my number in advance, and if anybody wa
 
 We know that there are hundreds of people involved. There are actually two crashes. One near Corona. One out in the Plains of St. Augustine, which is roughly 160 miles west, out in the middle of nowhere, frankly.
 
-All right. If anybody wants to reach me, they can call me. And I'm not people. What do you think about your number? World, you know there are a lot of nuts out there. I don't hear from lots of nuts. I get wrong numbers occasionally.
+All right. If anybody wants to reach me, they can call me. And I'm not… people say, "What do you give out your number for? Don't you know there are a lot of nuts out there?" I don't hear from lots of nuts. I get wrong numbers occasionally.
 
 [00:51:45] Art Bell:  
 At your own risk, go right ahead.
@@ -803,7 +809,7 @@ Well, it's a major part of the story simply because there have been over the yea
 I know, and you should be intimately familiar with him, Stan. I will raise the name of Gerald Anderson, the primary new witness in your book, Crash at Corona, a person who you based a great deal of your book on concerning the Roswell crash, and who turns out to be basically bogus.
 
 [01:22:49] Stanton Friedman:  
-Not quite, George. That's a long story, and I don't know whether you've seen the papers I've written about. In effect, the crash without Gerald Anderson, and wasn't the crash at Corona? I mean, well, okay, that's part of the book, but it's the other crash that he was concerned with.
+Not quite, George. That's a long story, and I don't know whether you've seen the papers I've written about. In effect, the crash without Gerald Anderson, and it wasn't the crash at Corona. I mean, well, okay, that's the title of the book, but it's the other crash that he was concerned with.
 
 [01:23:04] George Knapp:  
 I gave you a plug there, by the way.
@@ -1000,8 +1006,11 @@ I at best put it in my gray basket. The world isn't black or white in my viewpoi
 [01:35:31] Art Bell:  
 But, you see the face in Mars picture from the Weekly?
 
-[01:35:34] Stanton Friedman:  
-Yeah, yeah, there's a good. How about the Hillary Clinton holding an alien baby too?
+[01:35:34] Art Bell:  
+Yeah, yeah, there's a good example.
+
+[01:35:36] Stanton Friedman:  
+How about the Hillary Clinton holding an alien baby too?
 
 [01:35:39] Art Bell:  
 Yeah, that was good.
@@ -1244,7 +1253,7 @@ Yeah, and also that all you got to do is accelerate protons. Well, that's a big 
 All right, we've hardly got any time left, and too many people who want to talk to you. Very quickly, line three, you're on the air with Stanton Friedman.
 
 [01:45:42] Caller 14:  
-My opinion of Art Bell, and I'll just.
+I'm thinking of Al Bielek. How did it work?
 
 [01:45:45] Art Bell:  
 Right, thank you. That was it.
@@ -1274,7 +1283,7 @@ So hopefully someday you'll come back and we'll do it again. All right. I'm curi
 Sure. I agreed to meet him four years ago. He wasn't there.
 
 [01:46:29] Art Bell:  
-Mm-hmm. Well, maybe we can get that on Stanton Friedman. Thank you.
+Mm-hmm. Well, maybe we can get that on. Stanton Friedman, thank you.
 
 [01:46:34] Stanton Friedman:  
 Thank you.
