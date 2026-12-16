@@ -808,10 +808,10 @@ Bad deal.
 [00:59:04] Art Bell:  
 Bad deal.
 
-[00:59:05] Wayne Green:  
+[00:59:05] Art Bell:  
 Yeah, I've had a bunch of them.
 
-[00:59:07] Art Bell:  
+[00:59:07] Wayne Green:  
 Yeah, I did too.
 
 [00:59:08] Wayne Green:  
