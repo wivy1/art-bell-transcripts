@@ -814,11 +814,8 @@ Well, sir, as you well know, I've been in that bucket here recently too, and the
 [01:17:41] Elizabeth Clare Prophet:  
 Do I see that? I've seen it for years.
 
-[01:17:43] Art Bell:  
-Seen it for
-
 [01:17:44] Elizabeth Clare Prophet:  
-Years.
+Seen it for years.
 
 [01:17:45] Art Bell:  
 Yeah,
