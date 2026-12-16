@@ -3039,13 +3039,13 @@ Well, you can, Art. You can just call, establish it, and it will be done.
 I shall do it, my friend.
 
 [03:03:35] Malachi Martin:  
-And I want to thank you. And Art, I keep you in my prayers in a good, benign sense of the word. Not that I'm praying for you as a sinner. I'm praying for you as a as a brother and as a fellow traveler on this, on this, you know, Christians used to speak about being in via, being on the road, and those who are dead are in termino, in the they've reached the end. But we are in via, you and I, and as long as we're associated, you have my blessing and my prayers and my goodwill.
+And I want to thank you. And Art, I keep you in my prayers in a good, benign sense of the word. Not that I'm praying for you as a sinner. I'm praying for you as a as a brother and as a fellow traveler on this, on this, you know, Christians used to speak about being in via, being on the road, and those who are dead are in termino. They've reached the end. But we are in via, you and I, and as long as we're associated, you have my blessing and my prayers and my goodwill.
 
 [03:04:02] Art Bell:  
 Doctor, thank you.
 
 [03:04:03] Malachi Martin:  
-God bless you all.
+God bless you, Art.
 
 [03:04:04] Art Bell:  
 Good night. That's Dr. Malachi Martin, and obviously he will be back again. Thank you all very much to obtain a copy of this program or any other program we do with a guest. 24 hours a day, you may call 1-800-917-4278. That's 1-800-917-4278. From the High Desert, I'm Art Bell. Good night, all.
