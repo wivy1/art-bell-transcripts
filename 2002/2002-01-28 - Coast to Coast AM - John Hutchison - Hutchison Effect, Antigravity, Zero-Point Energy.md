@@ -1498,7 +1498,7 @@ Yes,
 Air pulling kind of experiments.
 
 [01:22:32] Art Bell:  
-All right, east to the Rockies. You're on the air with John Hutchison. Hello.
+All right, east of the Rockies. You're on the air with John Hutchison. Hello.
 
 [01:22:36] Caller 3:  
 Good morning.
