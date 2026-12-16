@@ -681,10 +681,10 @@ Okay. And the government wants to avoid things like that because it takes too mu
 That's right,
 
 [01:37:36] Courtney Brown:  
-And it's just too difficult to explain. And the government says, " I just can't explain." Well, that's why I
+And it's just too difficult to explain. And the government says, " I just can't explain."
 
 [01:37:40] Art Bell:  
-Hate TV.
+Well, that's why I hate TV.
 
 [01:37:41] Courtney Brown:  
 So, well, basically, that's the problem. So, the government is the government has eradicated these types of controversies. The third reason for this is that the government is now backpedaling a lot with regard to this program. They're acknowledging the existence of the unit, but they are very concerned about what happened to the members of the unit. The unit was supposed to be very highly classified,
