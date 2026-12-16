@@ -708,7 +708,7 @@ I'm going to read you a little note I pulled here. Scientists have long question
 Uh huh.
 
 [00:53:34] Lori Toye:  
-They've estimated that the tide was higher than thirteen thousand feet above normal because because it pulled all the water to the equator. When this moon crashed into the Earth, the oceans receded to the poles and raised the ancient plateau city twelve thousand five hundred feet, and formed Lake Titicaca.
+They've estimated that the tide was higher than 13,000 feet above normal because because it pulled all the water to the equator. When this moon crashed into the Earth, the oceans receded to the poles and raised the ancient plateau city 12,500 feet, and formed Lake Titicaca.
 
 [00:53:55] Art Bell:  
 Do you believe we will have a polar shift?
@@ -945,13 +945,13 @@ Good morning, Mr. Bell.
 Okay, you already called, sir. You're allowed one call on the on the wild card line. You're on the air.
 
 [01:03:26] Caller 5:  
-Hello. Yes, KSMN Santa Maria.
+Hello. Yes, KSMA, Santa Maria.
 
 [01:03:28] Art Bell:  
 Santa Maria, yes, sir.
 
 [01:03:29] Caller 5:  
-Yes, I agree with your earth changes that you're talking about. However, I think a lot of the stuff, the philosophy you're talking about, is a bunch of New Age garbage. And what is this golden age you are talking about?
+Yes, I agree with your earth changes that you're talking about. However, I think a lot of the stuff, the philosophy you're talking about, is a bunch of New Age garbage. And what is this golden age you are talking about? How will it come about?
 
 [01:03:46] Art Bell:  
 All right, that's a good question. The golden age and these golden age cities, Lori. What are they?
@@ -1276,7 +1276,7 @@ We are creating. We are creating through our choices.
 [01:24:30] Caller 12:  
 Lori, what I've learned and studied is that New Age is based on the self. The Bible is a standard that will give you truth from above. Okay.
 
-Simply, what I know about a prophetess and what I've studied, as is the Christian, is that a prophetess or a prophet is accurate a hundred percent of the time. If you're wrong one percent, you're not a prophet.
+Simply, what I know about a prophetess and what I've studied, as is the Christian, is that a prophetess or a prophet is accurate 100% of the time. If you're wrong 1%, you're not a prophet.
 
 [01:24:51] Lori Toye:  
 Well, that's news to me. That's news to me, and
@@ -1565,7 +1565,7 @@ We're all needed.
 All right. On the toll-free line, you're on the air. Hello.
 
 [01:37:53] Caller 16:  
-Yes, I'm calling from KFB, St. Louis. I'm sort of like you are. I think I'm searching for something, but I'm not sure that this was it. For example, when you had Neil Chase on, he would answer. You'd ask a question, he had an answer. It was a clear, concise answer that we can understand. Somehow, I'm not really hearing any answers to any of the questions, even the simple one like, "What are these Golden Age cities?" And I, I want something to grasp onto, but I'm not hearing it here. Instead, I think I'm hearing Tammy Faye Bakker, and and I, I think I'm hearing a, you know, I think it's just rhetoric. I think I'm hearing, "Send me your money, and I'll get along fine." But it's not answering my questions.
+Yes, I'm calling from KSD, St. Louis. I'm sort of like you are. I think I'm searching for something, but I'm not sure that this was it. For example, when you had Neil Chase on, he would answer. You'd ask a question, he had an answer. It was a clear, concise answer that we can understand. Somehow, I'm not really hearing any answers to any of the questions, even the simple one like, "What are these Golden Age cities?" And I, I want something to grasp onto, but I'm not hearing it here. Instead, I think I'm hearing Tammy Faye Bakker, and and I, I think I'm hearing a, you know, I think it's just rhetoric. I think I'm hearing, "Send me your money, and I'll get along fine." But it's not answering my questions.
 
 [01:38:41] Art Bell:  
 All right, let's ask that specific question. What are these Golden Age cities, Lori?
@@ -1648,7 +1648,7 @@ And you know, I think you're bringing up something really good because I I do qu
 Yeah. In other words, I keep hoping Ed McMahon's going to show up at my door, and I keep sending it in hopefully, but Ed hasn't been there yet.
 
 [01:42:37] Lori Toye:  
-Right. Exactly. Right. In fact, before we even release the map, I a good two months alone debating about the ramification of doing this.
+Right. Exactly. Right. In fact, before we even release the map, I spent a good two months alone debating about the ramification of doing this.
 
 Of course, I was encouraged by a lot of friends to put the information out. I had already been invited to go and give lectures, and they were free lectures, you know, around the states with the material. People had such a desire to hear the information and correlate it with other information that they had been getting too.
 
