@@ -44,7 +44,7 @@ Yeah, he still, he still pops up, doesn't it?
 Yeah, he sells. I think he's selling Doritos with the, the ex-governor of Texas.
 
 [00:04:28] Michael H. Brown:  
-Instead of selling of the things that we're sold here.
+Instead of selling some of the things that we're sold here.
 
 [00:04:33] Art Bell:  
 All right, Michael. Let's - instead of reading, I've got sort of a bio on you here, but I thought I would let you tell us what you have done and how you have come to The Final Hour. In other words, what is your history? You were a journalist, right?
@@ -276,7 +276,7 @@ Do you think it would be easier, or is it as easy to accept that there is a God 
 [00:27:16] Michael H. Brown:  
 God is more subtle than the devil is. The devil kind of comes crashing around.
 
-I think all we have to do is look around us right now in American society to see to see the footprints of of old Slufoot. I mean, not not to be facetious about this, but there are a lot of manifestations right now. You turn on MTV, and it's like peering into a witch's coven. I mean, there's there's satanic symbology throughout our musical culture right now, and and witchcraft rites, and there's there's a lot of stuff going on everywhere. Whether it's the crime rate, the criminal justice system, which is turning out to be very interesting right now, isn't it? And-
+I think all we have to do is look around us right now in American society to see to see the footprints of old Slewfoot. I mean, not not to be facetious about this, but there are a lot of manifestations right now. You turn on MTV, and it's like peering into a witch's coven. I mean, there's there's satanic symbology throughout our musical culture right now, and and witchcraft rites, and there's there's a lot of stuff going on everywhere. Whether it's the crime rate, the criminal justice system, which is turning out to be very interesting right now, isn't it? And-
 
 [00:27:57] Art Bell:  
 Oh, yes.
