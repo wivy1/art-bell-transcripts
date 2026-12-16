@@ -1435,10 +1435,13 @@ I've always liked the Flying Saucer Review. I don't know if it's still published
 
 There are a lot of good publications, but what I prefer to read is the older books out of the '30s, '40s, and '50s, and some of the old newspaper articles. I've got about a half a dozen very interesting newspaper articles that go back a hundred years, and those are the things that I find to be tremendously interesting. The UFO phenomenon has not changed in the 20th century from what it was or has been in the past, in my opinion.
 
-But there are a great many good publications. CUFOS. I forgot to mention them. An excellent organization. I just got a call from Mark Rodeghier, who's the head of it. He and I are going to be in touch here soon. They have an excellent publication, very factual. Their organization is excellent. MUFON has some good ones too. I recommend people look into becoming members of MUFON, which is based in Texas.
+But there are a great many good publications. CUFOS. I forgot to mention them. An excellent organization. I just got a call from Mark Rodeghier, who's the head of it. He and I are going to be in touch here soon. They have an excellent publication, very factual. Their organization is excellent. MUFON has some good ones too. I recommend people look into becoming members of MUFON, which is based in Texas. There are a lot of good sources.
 
 [01:37:50] Art Bell:  
-All right, there are a lot of good sources. All right, here's a good question for you. With all of these increasing numbers of sightings, with all of the media attention, is there some sort of critical mass point, do you suppose, where there'll be a general realization that all of this actually is going on? A critical mass.
+All right.
+
+[01:37:51] Art Bell:  
+All right, here's a good question for you. With all of these increasing numbers of sightings, with all of the media attention, is there some sort of critical mass point, do you suppose, where there'll be a general realization that all of this actually is going on? A critical mass.
 
 [01:38:10] Peter Davenport:  
 You know, that's another good question. Some people are sending us some good questions. I am confused by the press.
