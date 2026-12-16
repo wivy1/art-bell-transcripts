@@ -818,10 +818,10 @@ Was a pun.
 At the end of the tunnel, there is life on Mars, says Sir Arthur C. Clarke. This nation could do it in a heartbeat.
 
 [00:46:40] Art Bell:  
-Well, you've got to have the public support to spend that kind of money, and to get the public support, you would need
+Well, you've got to have the public support to spend that kind of money.
 
 [00:46:48] Richard C. Hoagland:  
-A careful campaign,
+And to get the public support, you would need a careful campaign,
 
 [00:46:49] Art Bell:  
 Yeah,
