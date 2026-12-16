@@ -82,14 +82,23 @@ Where?
 [00:26:42] Elaine (radio drama recording):  
 Over there, right over there. Where are you going, David?
 
-[00:26:45] Radio Drama Male Voice (recording):  
-Over to that archway, just to let you know that nothing's here. You see, Elaine, nothing's wrong, nothing at all. Are you satisfied that there's no one else here but us?
+[00:26:45] David (radio drama recording):  
+Over to that archway, just to let you know that nothing's here.
+
+[00:26:48] Brian (radio drama recording):  
+You see, Elaine, nothing's wrong, nothing at all.
+
+[00:26:51] David (radio drama recording):  
+Are you satisfied that there's no one else here but us?
 
 [00:26:54] Radio Drama Female Voice (recording):  
 Yes. Oh, I'm sorry. I just thought that I leave the overhead lights on. I'm sorry. I thought. Put them back on, David, please.
 
-[00:27:01] Radio Drama Male Voice (recording):  
-All right, Elaine. Look, what's bothering you, sis?
+[00:27:01] David (radio drama recording):  
+All right, Elaine.
+
+[00:27:03] Brian (radio drama recording):  
+Look, what's bothering you, sis?
 
 [00:27:05] Elaine (radio drama recording):  
 I don't know. It's just that I don't know.
@@ -133,7 +142,7 @@ Oh, I don't have that good an imagination, Brian.
 [00:27:56] David (radio drama recording):  
 How long have you seen this thing, Elaine?
 
-[00:27:58] Radio Drama Female Voice (recording):  
+[00:27:58] Elaine (radio drama recording):  
 Well, it started about six weeks ago. You were in Detroit on business, Brian. Mom and Dad were on vacation. I was in the house by myself in the library. There was only one light on. I sat in the chair beneath it reading. Several times I thought that something was watching me. I felt there was someone in the room with me, standing right in back of me. Every so often I glanced back over my shoulder, but there seemed to be nothing there. And then, then I thought I heard someone whispering. I wasn't sure, but when I heard it again, I got up and I looked all over the house. Oh, I'm not easily frightened, you know that. But, but out in the hallway, it was almost entirely black. Luckily, I was near a light switch. I looked back over my shoulder, and I saw this huge, hulking shape for the first time. And I heard a voice, rather the whisper of a voice. I couldn't distinguish the words, but that dark shape seemed to be moving towards me. My hand was on the light switch, and I turned it on. In a minute the light flooded the hallway. The shape was gone. There was nothing there. I was alone again. As long as there's light, I know it can't hurt me. I know it can't reach me.
 
 [00:29:35] Brian (radio drama recording):  
@@ -172,8 +181,50 @@ Oh yes, bring him in. May go now.
 [00:30:48] Radio Drama Female Voice (recording):  
 Yes, Doctor.
 
-[00:30:49] Radio Drama Male Voice (recording):  
-Mr. Drake. Yes. Sit down, please, in that chair over there. Thank you, sir. Now, what is the nature of your visit to me? I understand, Doctor Mercedes, that you have a great knowledge of the supernatural manifestations which have occurred on the earth. Great knowledge, Mr. Drake? No, hardly that. I have only scratched the surface in my years of study. Perhaps I can help you, and again, perhaps I cannot. Well, may I tell you the story? By all means, my good sir. All right. Now, this didn't happen to me, Doctor, but to my fiancée. It seems that about six weeks ago, when she was alone, when the light was on, the dark form disappeared. That's the story, sir. As much of it as I can remember. I see. It's a strange tale to tell. I'm fully aware of that, Doctor Lucilius. You say she seemed to hear whispered voices? Yes, that's what she says. I see. A moment, please. I have a book in my file. Yes, yes, yes. This is the one. Yes. Perhaps I may be able to help you. After all, let me see. This is a very ancient book, Mister Drake. I seem to remember. Yes. Here is an account of a happening such as you relate, and we shall live on the earth,
+[00:30:49] Dr. Hesselius (radio drama recording):  
+Mr. Drake.
+
+[00:30:50] David (radio drama recording):  
+Yes.
+
+[00:30:50] Dr. Hesselius (radio drama recording):  
+Sit down, please, in that chair over there.
+
+[00:30:54] David (radio drama recording):  
+Thank you, sir.
+
+[00:30:55] Dr. Hesselius (radio drama recording):  
+Now, what is the nature of your visit to me?
+
+[00:30:58] David (radio drama recording):  
+I understand, Doctor Mercedes, that you have a great knowledge of the supernatural manifestations which have occurred on the earth.
+
+[00:31:04] Dr. Hesselius (radio drama recording):  
+Great knowledge, Mr. Drake? No, hardly that. I have only scratched the surface in my years of study. Perhaps I can help you, and again, perhaps I cannot.
+
+[00:31:14] David (radio drama recording):  
+Well, may I tell you the story?
+
+[00:31:15] Dr. Hesselius (radio drama recording):  
+By all means, my good sir.
+
+[00:31:17] David (radio drama recording):  
+All right. Now, this didn't happen to me, Doctor, but to my fiancée. It seems that about six weeks ago, when she was alone, when the light was on, the dark form disappeared. That's the story, sir. As much of it as I can remember.
+
+[00:31:36] Dr. Hesselius (radio drama recording):  
+I see. It's a strange tale to tell.
+
+[00:31:39] David (radio drama recording):  
+I'm fully aware of that, Doctor Lucilius.
+
+[00:31:41] Dr. Hesselius (radio drama recording):  
+You say she seemed to hear whispered voices?
+
+[00:31:44] David (radio drama recording):  
+Yes, that's what she says.
+
+[00:31:45] Dr. Hesselius (radio drama recording):  
+I see. A moment, please. I have a book in my file. Yes, yes, yes. This is the one. Yes. Perhaps I may be able to help you. After all, let me see. This is a very ancient book, Mister Drake. I seem to remember. Yes. Here is an account of a happening such as you relate, and we shall live on the earth,
 
 [00:32:13] Radio Drama Second Male Voice (recording):  
 And they shall not see us. Yes, it has been foretold by the ruler of the darkness. They who live by day, retire to sleep by night, shall never know that we walk with them, that we watch them, that we wait for our chance. Only in the night will they see us, for in the daylight we are not seen. Only in the night, when the darkness grows together and the forms of the shadow people are shaped from the blackness, they will know us. They will know that we are their companions, for we are the shadow people.
