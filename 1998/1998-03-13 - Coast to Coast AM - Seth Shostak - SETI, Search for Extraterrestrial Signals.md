@@ -1796,7 +1796,7 @@ Of course, or a millisecond before. So this is where you either embrace the conc
 That's right. That's right.
 
 [02:13:01] Art Bell:  
-Okay. Art, I know we are listening. Seth and his colleagues are listening. But does Seth know whether we are actually sending any signals out, trying to contact anybody from Tom in Austin, Texas?
+Okay. "Art, I know we are listening. Seth and his colleagues are listening. But does Seth know whether we are actually sending any signals out, trying to contact anybody?" From Tom in Austin, Texas.
 
 [02:13:18] Seth Shostak:  
 Well, that's a good question from Tom. Actually, we don't broadcast deliberately into space. Actually, now of course, you know the TV stations do, but that's not a very easily found signal. You need a big antenna to get that at the other end. Plus, there's
