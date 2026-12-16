@@ -636,7 +636,7 @@ Art Bell, toll-free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East 
 [00:40:27] Art Bell:  
 This is the CBC Radio Network and my guest is Richard C. Hoagland. He was the science advisor to Walter Cronkite. He was advisor to NASA. He has spoken in front of the UN, and he's got a lot to say about Mars and the Moon. And we'll get back to him in just a moment.
 
-You're listening to another cut from the Cusco album that I am now beginning to fall in love with. It's also on their second Apurimac album. Cusco probably accounts for about 70 of my bumper music. I would say I love them.
+You're listening to another cut from the Cusco album that I am now beginning to fall in love with. It's also on their second Apurimac album. Cusco probably accounts for about 70% of my bumper music. I would say I love them.
 
 Now back to Richard C. Hoagland. Richard,
 
