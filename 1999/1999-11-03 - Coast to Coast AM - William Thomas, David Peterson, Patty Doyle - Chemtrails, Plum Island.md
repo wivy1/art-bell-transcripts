@@ -1402,9 +1402,3 @@ Good night, Art.
 
 [02:14:49] Art Bell:  
 And from the high desert, that in fact is it. Good night to you all. See you tomorrow night. It's going to be an interesting program tomorrow night. I think you're going to enjoy it. So. be here from the high desert, cow.
-
-[02:19:56] Unknown Speaker 5:  
-Oh. Oh.
-
-[02:23:01] Unknown Speaker 2:  
-Oh. Oh.
