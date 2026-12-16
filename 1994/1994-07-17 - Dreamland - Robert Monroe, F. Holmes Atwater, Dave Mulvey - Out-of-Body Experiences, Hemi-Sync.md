@@ -1207,7 +1207,7 @@ Or all during the week, as far as that's concerned.
 One more time, sir. Give us your address, please.
 
 [01:32:13] Robert Monroe:  
-Is I'll real simple. The Monroe Institute, Faber, Virginia, F like like the pencil, you know, F-A-B-E-R, Virginia, 22938.
+I'll make it real simple. The Monroe Institute, Faber, Virginia, F like like the pencil, you know, F-A-B-E-R, Virginia, 22938.
 
 [01:32:26] Art Bell:  
 Sir,
