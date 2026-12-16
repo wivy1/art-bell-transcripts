@@ -2430,10 +2430,10 @@ I don't know why we're not using it. I mean, it's my understanding, unless Willi
 Well, the reason we may not be, and I get, I don't know, but I'm, I'm curious as to what the emissions of that stuff will be. Again, we're, we're regulated to the point now that we have to have highly refined gasoline, and this stuff just may not be refined to the point. You may actually have more emissions coming out of the.
 
 [02:44:45] Art Bell:  
-I don't think that's true. I can't say. I
+I don't think that's true. I can't say.
 
 [02:44:47] Peter Ward:  
-Don't know one way or the other.
+I don't know one way or the other.
 
 [02:44:49] Art Bell:  
 I can't say it for an actual fact, but I had a number of people send me graphs showing the emissions to be much less troublesome.
