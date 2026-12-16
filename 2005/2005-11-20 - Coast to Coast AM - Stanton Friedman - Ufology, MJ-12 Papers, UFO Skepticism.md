@@ -1615,7 +1615,7 @@ Very careful. And remember that a significant percentage, 20% or more, of the pe
 That's right.
 
 [02:04:38] Stanton Friedman:  
-You throw out the stuff that's irrelevant to what you're looking at. Are there phony reports of abductions? Of course. Look, every police force will tell you they get confessions from people who couldn't possibly have committed the crime. You know, but that's the price you pay. I asked an RCMP officer here in Fredericton, we're the provincial capital. I said, "Look, when you have a high-profile case, say a murder, and you ask for help from the public, do you get a lot of response?" He says, "Oh, yes, we get hundreds of calls." "What percentage of those are useful?" I asked. "Oh, two or three percent," he said. "But that's how we solve most crimes."
+You throw out the stuff that's irrelevant to what you're looking at. Are there phony reports of abductions? Of course. Look, every police force will tell you they get confessions from people who couldn't possibly have committed the crime. You know, but that's the price you pay. I asked an RCMP officer here in Fredericton, we're the provincial capital. I said, "Look, when you have a high-profile case, say a murder, and you ask for help from the public, do you get a lot of response?" He says, "Oh, yes, we get hundreds of calls." "What percentage of those are useful?" I asked. "Oh, 2% or 3%," he said. "But that's how we solve most crimes."
 
 [02:05:17] Art Bell:  
 Well, that's true.
