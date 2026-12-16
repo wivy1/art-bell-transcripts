@@ -2049,10 +2049,10 @@ Well, we don't have a lot of time, so hit us with what's important.
 [02:08:38] David John Oates:  
 Okay. Well, this is okay. We got this.
 
-[02:08:39] Art Bell:  
+[02:08:39] Art Bell (recording):  
 Are we going to make it through it? I remember the last program. You said finally, you understood the nature of the discontinuity that that you saw.
 
-[02:08:50] Ed Dames:  
+[02:08:50] Ed Dames (recording):  
 That was the solar event that we're perceiving in the future that annihilates a lot of life on Earth. Yes.
 
 [02:08:58] David John Oates:  
@@ -2067,13 +2067,13 @@ Okay. Never a loss at the soul. Yes, I certainly hear it, David. But again, it's
 [02:10:05] David John Oates:  
 Okay, all right, we're going to pick this up. Is this one here? He's talking about a volcanic eruption,
 
-[02:10:12] Ed Dames:  
+[02:10:12] Ed Dames (recording):  
 The next type of event, for instance, the next volcanic eruption in North America.
 
-[02:10:18] Art Bell:  
+[02:10:18] Art Bell (recording):  
 Yes,
 
-[02:10:19] Ed Dames:  
+[02:10:19] Ed Dames (recording):  
 That limits the geographical area to North America, and we know that when we perceive, let's say, Mammoth Mountain blowing its top, that that is the next volcanic eruption.
 
 [02:10:34] David John Oates:  
