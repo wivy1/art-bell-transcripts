@@ -1279,13 +1279,13 @@ Yes, yes, yes.
 That's because there they didn't have enough separation in the frequencies. So if there was another planet or star with the same frequency that you were tuning to, we would all be entangled together in that moment. But the universe didn't create planets and stars the same size. In fact, every star NASA measures-they're never the same. They're all different, and when I scale them, they all sound different because the numbers are all different.
 
 [01:41:53] Art Bell:  
-And if they relate to the size and mass, then yes, of course they're different. They would have.
+And if they relate to the size and mass, then yes, of course they're different. They would have to.
 
 [01:41:57] David B. Sereda:  
 They're all different.
 
 [01:41:58] Art Bell:  
-Yeah, they would have.
+Yeah, they would have to.
 
 [01:41:58] David B. Sereda:  
 And that sets their own unique frequency apart from every single other star out there.
