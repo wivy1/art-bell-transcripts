@@ -1738,7 +1738,10 @@ Yeah,
 This set of photographs. Okay, I think you know that's pretty supportable. What you're saying there is pretty supportable. I mean, the evidence is staring at it.
 
 [02:05:34] Richard C. Hoagland:  
-See, if that's right, if that's right, Art, it is the single most critical observation to date of Hale-Bopp and all of comets in all of history. Except that it does not necessarily support the idea of intelligent direction.
+See, if that's right, if that's right, Art, it is the single most critical observation to date of Hale-Bopp and all of comets in all of history.
+
+[02:05:42] Art Bell:  
+Except that it does not necessarily support the idea of intelligent direction.
 
 [02:05:48] Richard C. Hoagland:  
 No, no, no, no, no, not at all. No, no. But what it does support is that the comet formation process is not as NASA and the astronomical community have sincerely believed up till now that in fact, if all these objects are whirling around each other and are drifting apart, not because they're torn from one solid object by massive tidal forces, you know.
