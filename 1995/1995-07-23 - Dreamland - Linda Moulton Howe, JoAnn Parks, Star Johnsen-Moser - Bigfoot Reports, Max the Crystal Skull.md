@@ -598,7 +598,7 @@ Exactly. Yes, if we focus on love and oneness, then that's what we are creating 
 I appreciate. Okay, I appreciate.
 
 [00:45:43] Star Johnsen-Moser:  
-That's what I and fear, and that's what we're going to create. Thoughts are things.
+That's what I believe. But if we focus on negativity and fear, then that's what we're going to create. Thoughts are things.
 
 [00:45:49] Art Bell:  
 Yes, yes, yes, Star. But a pragmatic, cold view. What's going on around us right now, societally, economically, politically, boy, you name it, it's a mess and arguably getting messier. Earthquake activity, strange weather, all the rest of it, seems to be intensifying. If the future is nothing but a bunch of multidimensional mansions and all looks cool, then why are we in this mess?
