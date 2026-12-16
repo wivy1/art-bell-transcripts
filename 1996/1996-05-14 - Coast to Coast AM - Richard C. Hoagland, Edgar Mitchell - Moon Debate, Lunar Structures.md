@@ -446,10 +446,10 @@ All right,
 There are anomalies. I'm sure that you can find anomalies.
 
 [00:52:05] Richard C. Hoagland:  
-By the way, anomalies is a nice catch-all phrase. I know it. If we're not looking at physical structure, and we're not looking at optical effects in the film, all right, and we've got four years. I think that's what
+By the way, anomalies is a nice catch-all phrase. I know it. If we're not looking at physical structure, and we're not looking at optical effects in the film, all right, and we've got four years.
 
 [00:52:18] Edgar Mitchell:  
-You're looking at is optical.
+I think that's what you're looking at is optical.
 
 [00:52:19] Richard C. Hoagland:  
 Well, but wait a minute. We've had four years of a lot of people, a lot of photographic experts that have looked at this film. We had eight scientists standing with us on the day as of the National Press Club in Washington. People who don't want to look silly and get egg on their face, who did not commit to go in public and talk about this without a lot of soul searching and a lot of looking at this data. You mean we're all mistaking this? We're you're the only one that can be right about this, and we all.
