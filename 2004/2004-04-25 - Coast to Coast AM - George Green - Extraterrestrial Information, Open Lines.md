@@ -2879,7 +2879,10 @@ Yeah, it was more all over the place.
 Connect to the other, and I really tried, but you know, after a certain point, why you have to say.
 
 [02:46:11] Caller 37 (Ryan):  
-Yeah, let him go. That was good. Yeah, that was good. Yeah.
+Yeah, let him go. That was good.
+
+[02:46:12] Art Bell:  
+Yeah, that was good. Yeah.
 
 [02:46:14] Art Bell:  
 All right. All right. Thank you very much, and take care. West of the Rockies, you're on the air. Hello. Hello.
