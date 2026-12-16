@@ -799,11 +799,8 @@ Yeah, there's two from this one.
 [00:57:55] Art Bell:  
 Oh, and then we go to a mausoleum. I see. There you go. Okay, so two at the Brewery Lodge. This was just a lodge, or was it actually a brewery?
 
-[00:58:04] Brendan Cook:  
-No, it
-
 [00:58:05] Barbara McBeath:  
-Was a brewery at one time originally.
+No, it was a brewery at one time originally.
 
 [00:58:09] Art Bell:  
 Okay.
