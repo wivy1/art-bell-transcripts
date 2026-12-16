@@ -1273,11 +1273,8 @@ So I don't just dismiss all of this out of hand. But do you? Is it your view tha
 [01:58:30] James McCanney:  
 Well, for example, the the 3,600 year time frame that people keep quoting is actually related to the Venus event, which was you know what Velikovsky was talking about. And if if it became the planet Venus, then it's not out there to come back again. So true that you know a lot of people mix stuff together is what I'm saying, not realizing that they're contradicting themselves in doing so. So, but it does appear from old you know the Sumerian, the the Egyptian, obviously when Solon went back and talked to the Egyptians from Greece, they told him, yeah, this happened to us, and it's a major catastrophe. It comes from outside,
 
-[01:59:19] Art Bell:  
-And
-
 [01:59:19] James McCanney:  
-The Hopi Indians from your area world talk about that. In fact, I was listening to Robert Ghost Wolf one night. You were talking with him, and of course, being a comet guy, I was listening, and he's talking about the seven levels of Earth change, and
+And the Hopi Indians from your area of the world talk about that. In fact, I was listening to Robert Ghost Wolf one night. You were talking with him, and of course, being a comet guy, I was listening, and he's talking about the seven levels of Earth change, and
 
 [01:59:37] Art Bell:  
 Yes,
