@@ -647,7 +647,7 @@ A very crude enhancement. This is nowhere near what we're going to finally get. 
 What is it you think we're seeing?
 
 [01:32:30] Richard C. Hoagland:  
-Having a clue. It just doesn't belong down on Mars.
+I haven't a clue. It just doesn't belong down on Mars.
 
 [01:32:35] Art Bell:  
 It doesn't belong on Mars.
