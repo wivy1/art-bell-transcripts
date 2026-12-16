@@ -988,16 +988,16 @@ Okay, here it comes.
 [01:09:16] Jenny (recording):  
 Do you see light?
 
-[01:09:21] Unknown Speaker 5:  
+[01:09:21] Unknown Speaker 5 (recording):  
 Yeah. Yeah.
 
-[01:09:27] Unknown Speaker 9:  
+[01:09:27] Unknown Speaker 9 (recording):  
 Yeah. Yeah. Yeah. Wow. Yeah. Yeah.
 
-[01:09:30] Unknown Speaker 5:  
+[01:09:30] Unknown Speaker 5 (recording):  
 Yeah.
 
-[01:09:31] Unknown Speaker 10:  
+[01:09:31] Unknown Speaker 10 (recording):  
 Yeah. Wow. Yeah. Yeah. Yeah. Yeah. Wow. Normal sounds
 
 [01:09:37] Art Bell:  
