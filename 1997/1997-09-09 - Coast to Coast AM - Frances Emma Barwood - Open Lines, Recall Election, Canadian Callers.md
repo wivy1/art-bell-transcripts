@@ -1298,7 +1298,7 @@ I'm calling from Halifax.
 Oh, Halifax!
 
 [01:45:55] Caller 20 (Lloyd Brown):  
-Halifax, Nova.
+Halifax, Nova Scotia.
 
 [01:45:57] Art Bell:  
 Do you know you are my first caller from Nova Scotia?
