@@ -66,7 +66,7 @@ It opened in 1926 by Monsieur Baraize during the excavation of the site, and I h
 And you will not hide it, huh?
 
 [00:42:46] Zahi Hawass (recording):  
-How? How would I? And why would I?
+How? How would I hide it? And why would I hide it?
 
 [00:42:49] Art Bell (recording):  
 They think maybe you'll sneak it out in the middle of the night, but you won't, will you?
