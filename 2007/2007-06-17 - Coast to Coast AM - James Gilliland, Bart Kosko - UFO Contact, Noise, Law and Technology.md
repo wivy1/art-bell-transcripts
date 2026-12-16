@@ -1351,7 +1351,10 @@ I have heard about this on paranormal type experiments.
 Well, I guess they've got a computer or had a computer at Princeton. I think they still have it, and then they have a lot of eggs. Now these are computers scattered around the world geographically, spitting out random numbers, and when when the computers suddenly become non-random, that's reported back to the computer at Princeton. All these little eggs, and they've noticed that for years now, during large events like 9/11, for example, there was a big giant spike about 30 minutes prior to the event itself. Now, I guess they're pretty far along in proving that this really is so for large events, and and and they can't figure out why these spikes are coming outside. In other words, you would imagine, for example, with 9/11, once it happened, you'd get a giant spike, but the spike came before it. And many other events.
 
 [02:26:52] Bart Kosko:  
-When you have doubt in the law, a standard response is to say, " Show me the case law." Here, to a statistician, you say, "Show me the chi-square test." There are ways for testing for randomness. I literally teach those, and just taught them this past spring. And if that, what you said is the case, it shouldn't be that hard to show that it differs from uniform probability or pure randomness. I have not seen that, but I would like to look into it.
+When you have doubt in the law, a standard response is to say, " Show me the case law." Here, to a statistician, you say, "Show me the chi-square test." There are ways for testing for randomness. I literally teach those, and just taught them this past spring. And if that, what you said is the case, it shouldn't be that hard to show that it differs from uniform probability or pure randomness. I have not seen that, but I would like to.
+
+[02:27:16] Art Bell:  
+Look into it.
 
 [02:27:17] Art Bell:  
 It's fascinating. Okay. Bart in Lancaster, Pennsylvania. You're on the air with Bart Kosko.
