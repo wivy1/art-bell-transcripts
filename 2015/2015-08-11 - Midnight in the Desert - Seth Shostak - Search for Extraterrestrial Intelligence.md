@@ -1340,7 +1340,7 @@ Art, if I can say, somebody sent me a link to a BBC article on those 47-year-old
 Oh, yes,
 
 [01:35:50] Seth Shostak:  
-That were supposedly picked up, according the article, using the Arecibo Observatory in Puerto Rico, and the BBC was happy about this because indeed the tapes were gone and this sort of thing, and they could get Doctor Who back into their archive. However, it's maybe worth noting that this article was published on the first of April.
+That were supposedly picked up, according to the article, using the Arecibo Observatory in Puerto Rico, and the BBC was happy about this because indeed the tapes were gone and this sort of thing, and they could get Doctor Who back into their archive. However, it's maybe worth noting that this article was published on the first of April.
 
 [01:36:12] Art Bell:  
 Okay. First of April. Well, I bet that's a bad day for you all around, isn't it? Let's go back for a second to protocols. You said you wrote the protocols. Okay. But
