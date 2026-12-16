@@ -1114,16 +1114,16 @@ None.
 Well, oh, none. None.
 
 [01:22:37] Art Bell:  
-Oh, see how people are
+Oh.
 
 [01:22:40] Sean David Morton:  
-On this program when I predicted the Northridge quake months in advance, right?
+See how people are on this program when I predicted the Northridge quake months in advance, right?
 
 [01:22:43] Art Bell:  
-And I, right?
+Right?
 
 [01:22:44] Sean David Morton:  
-I gave exact epicenters and magnitudes of the Northridge, you know, over and or the stock market or when it was going to go up and down, and you know, over and over and over again. And it's just, you know, the detractors are people that aren't paying attention. I'm the first one to admit in my newsletter on this program when I've been wrong, always.
+And I gave exact epicenters and magnitudes of the Northridge, you know, over and or the stock market or when it was going to go up and down, and you know, over and over and over again. And it's just, you know, the detractors are people that aren't paying attention. I'm the first one to admit in my newsletter on this program when I've been wrong, always.
 
 [01:22:59] Art Bell:  
 You also have a lot of people who love you, so it's not just detractors. No, a lot of people dearly love you, but just acknowledging there are, you know, really active detractors out there.
