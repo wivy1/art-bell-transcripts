@@ -407,7 +407,7 @@ In previous missions to Jupiter, for example, and so on, where they had photogra
 
 In the case of the Mars Observer, they changed the procedure. They farmed out the camera to a private contractor under what is called a principal investigator contract. Now these principal investigator contracts have clauses in them that allow the investigator to retain the data for personal use, if it were, for long periods of time before releasing it to the public. This is supposed to be to pay them back for the effort and time they took to develop their experiment.
 
-Now in the case of the Mars Observer, the time period was six months. If the photographs, the Mars Observer mission was two years long, if the photographs of the Cydonia objects were made during that mission, say almost two years into the mission, then the public might have had to wait as long as two years and six months to even see the photographs, much less know where they've taken photographs of these particular objects.
+Now in the case of the Mars Observer, the time period was six months. If the photographs, the Mars Observer mission was two years long, if the photographs of the Cydonia objects were made during that mission, say almost two years into the mission, then the public might have had to wait as long as two years and six months to even see the photographs, much less know whether they'd taken photographs of these particular objects.
 
 Now, toward the very end, when the Mars Observer was about to go into orbit, there was a lot of clamor. People were saying, " We want photos." So they said, " We're willing to give you public photos. You can come to one of three locations in the United States, and we'll set up a kiosk. And we'll one of them was Houston, I believe, and then you can sit there and wait and hope that we might put some photos of the Cydonian area on the screen. But you won't know whether we're going to do that, anyway. This was a kind of a joke, but it was an effort to sound as though they were going to disseminate the information to the public.
 
@@ -477,7 +477,7 @@ Excellent. Excellent. All right. Well, we're still at NASA, I suppose, and I gue
 [00:55:03] Stanley McDaniel:  
 I don't know the details of that, but I can say that apparently it was to save money because private contractor would develop the experiment, construct the hardware, and place that hardware on the spacecraft.
 
-And of course, the information gathered from these experiments, all that will eventually be made available to the American public, the only problem is that when you're talking about photographing these controversial objects, where NASA has behaved in such a very questionable manner, it raises the specter that during the six-month period in which the public has no idea what's going on with these photos, those changes might be made in them, and or that they be lost, or for that matter, we don't even know whether they would photograph the objects. So, in particular, the private contractor for the photographs is an especially problematic thing.
+And of course, the information gathered from these experiments, all that will eventually be made available to the American public, the only problem is that when you're talking about photographing these controversial objects, where NASA has behaved in such a very questionable manner, it raises the specter that during the six-month period in which the public has no idea what's going on with these photos, that changes might be made in them, or that they'd be lost, or for that matter, we don't even know whether they would photograph the objects. So, in particular, the private contractor for the photographs is an especially problematic thing.
 
 Now, I have put in my report a set of recommendations. One of which is that in any future private contractor arrangement, the Martian object would be exempt from what they call the proprietary period. In other words, let the private contractor do what he wants with other images, but every image that comes in from that area where the face is located should be exempt from the proprietary six-month period.
 
@@ -564,7 +564,7 @@ All right. Let's talk a little bit about SETI, the search for extraterrestrial i
 I, as far as a particular radio telescope project that we identified as SETI, went I imagine the science was quite sound, but the problem with the whole SETI endeavor was is that it did not include the concept of looking on other planets in the solar system. It under, went under the assumption that the only messages we would get from anybody would be from radio waves coming from distant stars, and as a result, the effort was directed only at receiving radio signals and not at looking at anything on the surface of other planets.
 
 [01:04:21] Art Bell:  
-Well, you're really suggesting that the possible evidence is hiding and if not in plain sight, right there on Mars.
+Well, you're really suggesting that the possible evidence is hiding, in effect, in plain sight, right there on Mars.
 
 [01:04:28] Stanley McDaniel:  
 That's correct. Now there's one other very important aspect, though, and that is that the people interpreting the messages and looking for the kind of message you would get are almost all from one very limited range of science: anthropologists, archaeologists, psychologists, sociologists. None of those people are involved as far as interpreting messages. And in the case of the objects on Mars, the criticisms have come from NASA geologists and astronomers, but they cannot recognize possible information that would be of an archaeological nature, for instance.
@@ -712,7 +712,7 @@ It was a success. Richard C. Hoagland felt that it would not be, and I really sh
 Yeah, yeah, that's true. They have to go through many tests.
 
 [01:19:10] Art Bell:  
-So, it in so far as the installation went, it I guess is a success. Would Hubble have any application at all for looking at anything as close as Mars?
+So, insofar as the installation went, it, I guess, is a success. Would Hubble have any application at all for looking at anything as close as Mars?
 
 [01:19:23] Stanley McDaniel:  
 I have heard that that is more difficult for the Hubble. I have to beg off there, and that I don't know the details. Richard C. Hoagland does know, and I'm sure many others do. But I don't know, except that I have heard that for some reason, looking at nearby planets is less desirable for that instrument.
