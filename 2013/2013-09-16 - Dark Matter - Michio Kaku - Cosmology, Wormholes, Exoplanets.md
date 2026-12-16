@@ -710,7 +710,7 @@ This is a matter of scientific debate.
 And we're mostly in it.
 
 [01:38:49] Michio Kaku:  
-Well, a few years ago, the thinking was that we were maybe a few degrees outside. The paper was just published saying that no, no, no, we are smack in the middle. So it goes back and forth, but it's a decidable question. You know, the more data we get from W one hundred and four, the more data we'll be able to analyze. And there could be others. There could be other gamma ray bursts.
+Well, a few years ago, the thinking was that we were maybe a few degrees outside. The paper was just published saying that no, no, no, we are smack in the middle. So it goes back and forth, but it's a decidable question. You know, the more data we get from WR104, the more data we'll be able to analyze. And there could be others. There could be other gamma ray bursts.
 
 [01:39:10] Art Bell:  
 Let's talk about the upside of this. Let's say it's already happened, and that I don't know next year, this gamma ray burst hits us. No warning.
