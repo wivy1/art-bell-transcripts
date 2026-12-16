@@ -2554,19 +2554,19 @@ Yeah.
 [03:00:02] Art Bell:  
 Okay. Dark Matter, you're on the air with GIS. Hello. Hello.
 
-[03:00:09] Caller 3 (Renessa):  
+[03:00:09] Caller 3 (Ernesto):  
 Hello.
 
 [03:00:10] Art Bell:  
 Yes.
 
-[03:00:11] Caller 3 (Renessa):  
-Oh, hello. Yes, this is I'm Renessa. Nice to meet you, Roswell and everything. Thank you. What I wanted to say was I actually had an experience that one of those rare ones with my sister. So it was verified, you know, and it was actually it was you could say an EVP except we did not record it, and instead we heard it live in the room. It was really odd. She had some loud music on electronic music.
+[03:00:11] Caller 3 (Ernesto):  
+Oh, hello. Yes, I'm Ernesto. Nice to meet you, Roswell and everything. Thank you. What I wanted to say was I actually had an experience that one of those rare ones with my sister. So it was verified, you know, and it was actually it was you could say an EVP except we did not record it, and instead we heard it live in the room. It was really odd. She had some loud music on electronic music.
 
 [03:00:41] Art Bell:  
 You wait a minute. You heard it live in the room.
 
-[03:00:44] Caller 3 (Renessa):  
+[03:00:44] Caller 3 (Ernesto):  
 Yes, a voice, and which is very rare.
 
 Yes, and what is really interesting is it sounded very much like your demonic samples. It was really interesting when you said that and you played some of those. And what happened was it sounded like a very large whisper.
@@ -2574,13 +2574,13 @@ Yes, and what is really interesting is it sounded very much like your demonic sa
 [03:01:01] Art Bell:  
 I have to excuse me, sir. I'm not an I'm not an expert on cell phones, but you sound a little demonic yourself right now. Oh, connection. I
 
-[03:01:10] Caller 3 (Renessa):  
+[03:01:10] Caller 3 (Ernesto):  
 Forgot the voice. Hello.
 
 [03:01:14] Art Bell:  
 Yes.
 
-[03:01:14] Caller 3 (Renessa):  
+[03:01:14] Caller 3 (Ernesto):  
 Hello. I'm so sorry about, but it's from Bluetooth. Okay. And. Sorry. And so what happened was I had said some remark, and that was very strange because also it was in a way responding to my remark, it was something like we had just moved into that new house, and I had said, " Oh, maybe things will be okay now." And at that moment, I was looking out a window, and a voice, very large whisper that was demonic a bit, said, " What makes you think you're okay?" Like that. And at the beginning, part of that sense happened. I thought it was my sister, so I was turning back toward her, but I thought it was so odd. And as I looked at her, I noticed she was turning toward me in the same way, with the same look on her face. Like, what is that? And it was between us. So we even tested it after that, and she kept replaying the same song five seconds, ten seconds before, but it never had a voice. It was really strange.
 
 [03:02:20] Art Bell:  
