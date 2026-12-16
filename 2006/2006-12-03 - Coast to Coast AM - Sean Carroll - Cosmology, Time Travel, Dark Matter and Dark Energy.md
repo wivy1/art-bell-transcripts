@@ -420,10 +420,10 @@ Yeah.
 But but here's my question: We all know about the massive black holes that astronomers think they have identified. Could there be a scale of black holes? In other words, could there be a black hole? I don't know a tenth the size of our Earth, for example. Could there be varying black holes? A smaller, relatively smaller black hole, and is it possible that these black holes are not in absolutely fixed orbits? In other words, could there be marauding black holes?
 
 [00:57:08] Sean Carroll:  
-That's a good question, and part of me wants to say it's certainly possible. It is certainly possible if you don't tell me how many of them there are. It's certainly possible that our galaxy there's a handful of of black holes the size the mass of the Earth going through. And you know how would we know? We would never know. It wouldn't be any different as far as we're concerned from a bunch of planets the size of the Earth going around. Because like
+That's a good question, and part of me wants to say it's certainly possible. It is certainly possible if you don't tell me how many of them there are. It's certainly possible that our galaxy there's a handful of of black holes the size the mass of the Earth going through. And you know how would we know? We would never know. It wouldn't be any different as far as we're concerned from a bunch of planets the size of the Earth going around. Because like I said-
 
 [00:57:33] Art Bell:  
-I said, unless one ran. Well, I guess what I'm asking is if one of these marauding black holes, should they exist, were to collide with the Earth or another planet similar in size to ours,
+Unless one ran. Well, I guess what I'm asking is if one of these marauding black holes, should they exist, were to collide with the Earth or another planet similar in size to ours,
 
 [00:57:44] Sean Carroll:  
 Right?
