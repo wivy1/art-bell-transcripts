@@ -431,10 +431,10 @@ That's exactly. So what I began to think about in a nutshell was that this polar
 Yes.
 
 [00:49:57] Jan Lamprecht:  
-So you begin to realize that all cartography is controlled by the military, and so they can put things on a map or take things off a map.
+So you begin to realize that all cartography is controlled by the military, and so they can put things on a map or take things off a map. They don't want you to know about it.
 
 [00:50:06] Art Bell:  
-They don't want you to know about it. They can also have things removed from satellite photographs, and oh, they can do all kinds of
+They can also have things removed from satellite photographs, and oh, they can do all kinds of things.
 
 [00:50:14] Jan Lamprecht:  
 Now, I mean, as a computer programmer, I'm very suspicious of satellite photographs because they're all digital, and digital things can you can have a filter applied to it. Filter being a computer program that is set up to look for certain things and remove them. And they have these filters on photographs that come from satellite. In fact, in my book, I make an interesting point. Carl Sagan said that once he viewed a photograph of Phobos, the moon of Mars, and it looked like it had a hole through it, or there was a hole there was an area that looked very bizarre. And then he applied a filter to it, and then this thing went away. Now you wonder to yourself, okay, maybe in that case there wasn't anything suspicious. But you wonder to yourself if on normal satellite photographs, you know, before a company, even a private company, launches a satellite, how do you know that there isn't a procedure in place where before the satellite is launched, the military comes along or there's some government rule which says you will comply to this and this and this, or you will put this chip in there or whatever.
