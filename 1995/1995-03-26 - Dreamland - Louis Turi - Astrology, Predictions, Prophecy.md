@@ -741,7 +741,7 @@ That's right.
 [00:45:25] Art Bell:  
 All right, doctor. Hold on. We'll be right back to you. This is Dreamland.
 
-You interested in past lives? What about future lives? Dr. Turi, about something that I like to ask people like Dr. Turi about. Dr. Turi. Somebody once told me, a friend of mine, that when you die, going to the light is a trick, and that instead you should go to the darkness. That has bothered me for a long time, Doctor.
+You interested in past lives? What about future lives? I want to talk to Dr. Turi about something that I like to ask people like Dr. Turi about. Dr. Turi. Somebody once told me, a friend of mine, that when you die, going to the light is a trick, and that instead you should go to the darkness. That has bothered me for a long time, Doctor.
 
 [00:46:06] Louis Turi:  
 Well, I think it would bother me too. I would hate to go the wrong direction.
@@ -1665,4 +1665,4 @@ God bless you all. Dr. Turi, thank you. Bye-bye. And good evening, and to all of
 
 If you would like a copy of this program, the one you just heard, with a great deal of information in it, you can get it by calling now or twenty-four hours a day, 1-800-917-4278. That line's open now. 1-800-917-4278.
 
-Behalf of all those who bring you Dreamland, thank you. See you next week. Good night.
+On behalf of all those who bring you Dreamland, thank you. See you next week. Good night.
