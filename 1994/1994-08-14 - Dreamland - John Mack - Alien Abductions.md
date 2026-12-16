@@ -442,10 +442,16 @@ Yeah, the first two chapters are overviews of the the phenomenon as I and others
 And the last chapter is kind of a blue-sky look at what the whole thing might mean, what its implications are for psychology, for the human future, for ecology, for our spiritual development, that kind of thing. Which is not, not factual necessarily, but derived from the cases themselves.
 
 [00:47:49] Art Bell:  
-All right. Who publishes? Scribner's. And where can folks get it?
+All right. Who publishes?
+
+[00:47:50] John Mack:  
+Scribner's.
+
+[00:47:52] Art Bell:  
+And where can folks get it?
 
 [00:47:54] John Mack:  
-Well, I hope they can get it any bookstore in their town. If they if they can't, I hope they'll tell their book dealers to get it.
+Well, I hope they can get it in any bookstore in their town. If they if they can't, I hope they'll tell their book dealers to get it.
 
 [00:48:00] Art Bell:  
 But it's fairly widely available.
@@ -642,7 +648,7 @@ All right. The single most weird. The weirdest, the weirdest aspect or strangest
 [01:00:37] John Mack:  
 Well, I think it's the capacity of these beings, whatever they are, to create all kinds of confusing theatrical elements. And as people describe on the ship, suddenly a part of the ship will turn into a theater or a forest, or they'll find themselves walking down long corridors.
 
-And that, that there's some, that there, there are the, the capacity of the, of this intelligence, whatever it is, to, to manufacture experiences for people, which we cannot tell whether they in what dimension they are, what reality they are. And there's the the the inside of a ship can turn into something much larger, much smaller. Is it that it's the the degree to which this seems to be able to play with space, time, physical reality that that I find extraordinary.
+And that, that there's some, that there, there are the, the capacity of the, of this intelligence, whatever it is, to, to manufacture experiences for people, which we cannot tell whether they in what dimension they are, what reality they are. And there's the the the inside of a ship can turn into something much larger, much smaller. It's the the degree to which this seems to be able to play with space, time, physical reality that that I find extraordinary.
 
 [01:01:41] Art Bell:  
 Doctor Mack, this may be off-topic, or there may be a relationship. A lot of people doing research into near-death experiences. A lot of testimony from physicians saying, "Well, look, this whole story about going down a long, dark corridor toward a point of light and all the rest of it is easily explainable. As the brain dies, the synapses start dying from the outside toward the center, and therefore the light is toward the center." And they try to explain in that manner.
