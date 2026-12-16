@@ -3314,16 +3314,22 @@ Push old ladies downstairs
 And stuff. Yeah,
 
 [04:26:30] Art Bell:  
-Right. All right, Damien. Well,
+Right. All right, Damien. Well, you never know. We just might meet. That's that's true. You're not in New York City, are you?
 
-[04:26:32] Caller 29 (Damien):  
-You never know. We just might meet. That's that's true. You're not New York City, are you? I'm in Massachusetts. Massachusetts. Well, I'm going to be in New York City pretty soon. Well, I'm moving to New York City pretty soon. Ah, Damien. I was supposed to already meet. As a matter of fact. All right. Later. Oh, what's that song you played? Do you
+[04:26:36] Caller 29 (Damien):  
+I'm in Massachusetts.
 
-[04:26:49] Art Bell:  
-Remember
+[04:26:38] Art Bell:  
+Massachusetts. Well, I'm going to be in New York City pretty soon.
+
+[04:26:40] Caller 29 (Damien):  
+Well, I'm moving to New York City pretty soon. Ah, Damien. I was supposed to already meet. As a matter of fact. All right. Later. Oh, what's that song you played? Do you remember it?
 
 [04:26:52] Art Bell:  
-It? Can you name that song? True love.
+Can you name that song?
+
+[04:26:53] Caller 29 (Damien):  
+True love.
 
 [04:26:54] Caller 29 (Damien):  
 Let me see. It is.
