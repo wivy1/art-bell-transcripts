@@ -307,13 +307,13 @@ Agreement.
 [00:27:42] David John Oates:  
 The yeah, the agreement about this historic balanced budget that they had finally passed. So let's. I have three fairly good reversals on this. All right. Then let us begin.
 
-[00:27:54] Bill Clinton:  
+[00:27:54] Bill Clinton (recording):  
 The budget agreement that we announced today would not be possible had it not been for the tough vote taken in 1993. Okay,
 
 [00:28:03] David John Oates:  
 We're going to run this reversal. I'm going to start off by telling some people. I mean, I don't mind not telling, you know, and seeing if people can hear it by themselves. But let's just lead into it slowly. All right. This first reversal says we had to sign it.
 
-[00:28:18] Bill Clinton:  
+[00:28:18] Bill Clinton (recording):  
 We had to sign it.
 
 [00:28:20] Art Bell:  
@@ -346,13 +346,13 @@ Sure.
 [00:29:28] David John Oates:  
 All right. So here's the second reversal in the budget address.
 
-[00:29:32] Bill Clinton:  
+[00:29:32] Bill Clinton (recording):  
 By investing fully $24 billion, we will be able to provide quality medical care for these children, everything from regular checkups to major surgery.
 
 [00:29:41] David John Oates:  
 And this one says, "See the fake. Look it up."
 
-[00:29:46] Bill Clinton:  
+[00:29:46] Bill Clinton (recording):  
 See the fake. Look it up.
 
 [00:29:48] David John Oates:  
@@ -804,13 +804,13 @@ A gracious goodbye to an outgoing administration.
 [01:02:08] David John Oates:  
 And backwards he says, " You're fired."
 
-[01:02:13] Unknown Speaker 1:  
+[01:02:13] Unknown Speaker 1 (recording):  
 You're fired. You're fired.
 
 [01:02:14] David John Oates:  
 Hey, old pilot. Ha, ha, ha. Old pilot. Just a classic example. And I've actually got a little audio trick on there. So I'm going to run it forwards again, and then play it backwards, and I've got the reversal repeating over and over again.
 
-[01:02:25] Unknown Speaker 1:  
+[01:02:25] Unknown Speaker 1 (recording):  
 Today, our nation bids a gracious goodbye to outgoing administration. The old timers, the old timers, the old timers.
 
 [01:02:42] David John Oates:  
