@@ -2293,8 +2293,11 @@ Hello.
 [02:22:34] Caller 12 (Kenny):  
 This is Kenny from Canada. My question is, have you ever or ever considered doing a recording with a fresh death, someone on a deathbed?
 
+[02:22:45] Art Bell:  
+Oh, yes.
+
 [02:22:45] Brendan Cook:  
-Oh, yes, you know we have, and it's I mean it's been brought up to us before, but that really runs into the question of the morality thing, the
+You know we have, and it's I mean it's been brought up to us before, but that really runs into the question of the morality thing, the
 
 [02:22:57] Barbara McBeath:  
 Ethics.
