@@ -124,13 +124,13 @@ What's that again? Was amazing. Sure, I'm sure it is amazing. Yeah. And they wer
 [00:53:02] George Meek (recording):  
 You perhaps noted that Dr. Mueller turned aside from the microphone to talk with another spirit person standing in the lab. William was unable to see him visually, or clairvoyantly, or to hear him clairaudiently. The spirit who told Dr. Mueller his name was Nathaniel, seemingly, could not talk through Spiricom. With Dr. Mueller as intermediary, William and Nathaniel discussed boyhood activities, including pranks in which they had both participated more than half a century ago. The contacts with Dr. Mueller were sporadic. Days and even weeks would pass with no contact, even though William left the electronic equipment turned on. Then Dr. Mueller would pay an unexpected visit, like this one.
 
-[00:54:02] Tape recording:  
+[00:54:02] William O'Neill (recording):  
 Coffee. I'm sorry, doctor.
 
 [00:54:15] George Meek (recording):  
 Then, equally frustrating, there would be a totally unexplained termination of contact in the midst of a very useful conversation. Here is an example.
 
-[00:54:35] Tape recording:  
+[00:54:35] William O'Neill (recording):  
 I understand. Well, a lot of things I don't understand. Without the suggestion, doctor. boy.
 
 [00:54:47] George Meek (recording):  
