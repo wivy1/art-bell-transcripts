@@ -254,7 +254,7 @@ I know there is.
 So just a wonderful report, and your plug. Go ahead and plug your website one last time.
 
 [00:41:12] Linda Moulton Howe:  
-Thank you. It is `www.earth`. cover a wide range of subjects that aren't in depth on the Six O'clock News, and you can write me your questions and comments to `earthfiles@earthfiles.com`.
+Thank you. It is `www.earthfiles.com`. I cover a wide range of subjects that aren't in depth on the Six O'clock News, and you can write me your questions and comments to `earthfiles@earthfiles.com`.
 
 [00:41:28] Art Bell:  
 All right, good deal, Linda. Bless you. Thank you as always, and good night.
