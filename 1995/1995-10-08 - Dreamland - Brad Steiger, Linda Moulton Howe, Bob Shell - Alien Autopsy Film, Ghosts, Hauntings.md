@@ -398,10 +398,10 @@ And you know, I have the most beautiful imitation rose sitting in front of me, b
 And so that's how strongly you feel about it. You would just say you haven't been there. It is real.
 
 [00:31:45] Brad Steiger:  
-Well, I think you understand. I've really stopped arguing with people at this point because
+Well, I think you understand. I've really stopped arguing with people at this point.
 
 [00:31:52] Art Bell:  
-There's no point.
+Because there's no point.
 
 [00:31:52] Brad Steiger:  
 There's no point. I have had, you know, I certainly am a human being who enjoys. I don't like to say I told you so, and I try not to. But I've had over the years are so many people laugh at me because I talk about UFOs, laugh at me because I talk about ghosts.
