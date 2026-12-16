@@ -664,7 +664,7 @@ What happens if the first of January gets here and nothing happens? We were wond
 How would you like to look and feel ten years younger in ten weeks? Now there is proof that aging can be slowed down and even reversed. You've heard me talk several times about the incredible age-reversing benefits of HGH, human growth hormone. Well, according to many scientific studies, higher HGH levels can help you look and feel younger. That's why I'm taking Ultimate HGH, a natural formula without hormones, designed to boost your body's own production of HGH. If your goal is to help improve energy, stamina, lose unwanted fat, diminish wrinkles, enhance memory, immune function, and vision, then Ultimate HGH is for you too. When you order two bottles of Ultimate HGH, you'll get a third bottle absolutely free. That's only $33 a month, a tremendous savings off the typical $100 a month for comparable products. Plus you receive a free audio cassette tape on the incredible benefits of HGH. So, call Great American Products now at 1-800-557-4627. That's 1-800-557-4627. One more time, 1-800-557-4627.
 
 [01:00:53] Art Bell:  
-The book is the Silent Invasion, or simply Silent Invasion, actually. The shocking discoveries of a UFO researcher, and these involve sightings in New York. You may have heard of the Pine Bush area of New York. Very very active. Well, Dr. Ellen, is it Crystal or Cristal?
+The book is the *Silent Invasion*, or simply *Silent Invasion*, actually: *The Shocking Discoveries of a UFO Researcher*. And these involve sightings in New York. You may have heard of the Pine Bush area of New York. Very very active. Well, Dr. Ellen, is it Crystal or Cristal?
 
 [01:01:25] Ellen Crystall:  
 Crystal.
