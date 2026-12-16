@@ -439,7 +439,7 @@ She knew something was the matter when she saw that blaze over that hill. So we 
 [00:41:39] Art Bell:  
 And well, that's usually a key to hey, we're in trouble there when you see the entire hillside on fire behind your orange or something against the night sky. That's even the most primitive creatures know what that means. But humans do have precognitive experiences, and maybe even parrots. I thought this story from the BBC about N'kisi, the parrot, was outstanding. I mean, a parrot who thinks in the past, the present, and the future can construct sentences, if not small paragraphs, and responds, and has a sense of humor. Now, think about what that means. If birds, and they're not exactly the top or the mammal chain, right? Have that sort of intelligence, or is it just that one parrot?
 
-[00:42:38] Audio clip:  
+[00:42:38] Art Bell:  
 Get that stupid, stinking human hand off me!
 
 [00:42:45] Art Bell:  
