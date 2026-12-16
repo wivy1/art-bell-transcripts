@@ -485,7 +485,7 @@ Yeah. How about that? Well. You know, I want see the science involved in drawing
 Yeah, they probably have a chapter in their little handbook about how to debunk even the most obvious and real cases of UFO or saucer sightings.
 
 [00:32:14] Kenny Young:  
-When we get into the when we get into the details of this, we're going to see that the twinkling star scenario is viable here. Not in every case, but as things later progress, I can see where that explanation can be you know.
+When we get into the details of this, we're going to see that the twinkling star scenario is viable here. Not in every case, but as things later progress, I can see where that explanation can be you know.
 
 [00:32:33] Art Bell:  
 Well, all right. That that will be then as a result of your audiotapes because it sure as hell wasn't the result of Confirmation. Now, in Confirmation, if you weren't laughing when you heard the fellow talk about star as an explanation, then you weren't watching. You weren't listening.
@@ -764,7 +764,7 @@ Yes, Art.
 God, Kenny, this is great. She was really getting carried away with herself, there, wasn't she?
 
 [00:40:00] Kenny Young:  
-Oh, sure, but that's part of the that's part of the enjoyment of hearing the.
+Oh, sure, but that's part of the enjoyment of hearing the.
 
 [00:40:03] Art Bell:  
 Oh, it really is. There are some difficult to hear areas. What's happening, of course, is the audio has been recorded several times and is compressed anyway, so you've got to listen carefully, folks. But I got a lot out of that, Kenny. That lady was really entertained, wasn't she?
@@ -3263,7 +3263,7 @@ Yeah.
 She said it was in my backyard. It was in the field, and she was having a fit about it. Would you please get away from here, please?
 
 [02:13:36] Unknown Speaker 20 (recording):  
-No. Anyhow, she's telling them, and they said, " Well, is that what you saw?" She turns around and looks at us. She goes, " You know, she goes, that's a planet. She goes, that's not what we saw.
+No. Anyhow, she's telling them, and they said, " Well, is that what you saw?" She turns around and looks at us. She goes, you know, she goes, "That's a planet." She goes, "That's not what we saw."
 
 [02:13:47] Unknown Speaker 1 (recording):  
 This thing was red and Toby said it was right near the ground. He said, " Lit up the sky."
@@ -3626,7 +3626,7 @@ Well, that's the point. I see that you spent a lot of time on this radio station
 You have a good point. It's really a good point. Yeah, even though it's tempting for me,
 
 [02:29:35] Caller 8:  
-It's nice if you went there in suit. A lot of people who were probably disbelievers will look at you go, " Well, he looks
+It's nice if you went there in suit. A lot of people who were probably disbelievers will look at you go, "Well, he looks"
 
 [02:29:39] Art Bell:  
 No, I'm not going in a suit. No way,
@@ -3878,7 +3878,7 @@ Huh.
 Remarkable stuff.
 
 [02:36:50] Kenny Young:  
-It was quite a night. I've wondered where was I on that night, and questioned, you know, what you know, what was I doing that night?
+It was quite a night. I've wondered where was I on that night, and questioned, you know, what was I doing that night?
 
 [02:36:58] Caller 11:  
 Yeah, I wonder where I was that night. If I'd looked to the north, maybe I would have seen the whole thing.
