@@ -854,7 +854,13 @@ I'll be honest, Mark.
 Mark. I'm Art.
 
 [01:27:58] Michael Horn:  
-Art. That's right. I get all excited about this stuff. I have not yet finished researching everything. To the best of my knowledge, what I found so far, the closest thing I can say to that is he was given dates for things which I will get to that were missed in some cases by four to five days at least, according to the searches I did on the internet as to when these things. But that's as much of a miss as you've seen so far. Yeah, maybe a week. Maybe there was a week.
+Art. That's right. I get all excited about this stuff. I have not yet finished researching everything. To the best of my knowledge, what I found so far, the closest thing I can say to that is he was given dates for things which I will get to that were missed in some cases by four to five days at least, according to the searches I did on the internet as to when these things.
+
+[01:28:19] Art Bell:  
+But that's as much of a miss as you've seen?
+
+[01:28:22] Michael Horn:  
+So far, yeah. Maybe a week. Maybe there was a week.
 
 [01:28:26] Art Bell:  
 Wow.
