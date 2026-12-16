@@ -1212,10 +1212,10 @@ Okay. You're, you're. Listen, I'm, I'm going to pass. You're breaking up on us. 
 Hi, Art. This is Mike in Utah, and you're coming on real strong on my XM radio. Excellent. Great. Yeah, I've got a two quick scenarios run by you and James about what I call the ET or alien agenda. Let's assume that there's different ET races visiting the Earth, as James has said, and in the past they've advised our different governments of With different technologies and so forth, but let's say there's one group advising the U.S. government, a different ET group advising the French and the Germans, and so forth and so on. Say the nuclear powers, and they're putting us to work against each other here for their own purposes to implement a one-world government. Whichever human group wins that one-world government, then that ET group, in effect, becomes rulers of the Earth, and the rest of them take off. Now that's scenario number one. Now scenario number two is the same thing, same basic.
 
 [02:28:14] Art Bell:  
-Well, hold on. Scenario number one is interesting enough. Let's stop there and ask. Well, we got to
+Well, hold on. Scenario number one is interesting enough. Let's stop there and ask.
 
 [02:28:20] Caller 13 (Mike):  
-Get number two in here because it's.
+Well, we got to get number two in here because it's...
 
 [02:28:22] Art Bell:  
 All right. Well, hold on to number two. Okay. Okay. Nick, what about number one? There, are they working us against each other, nation against nation, and see who wins.
