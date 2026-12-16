@@ -143,10 +143,10 @@ Hi, Daniel.
 The ET's left us a book that predicts the future. It's called the Bible. A book of Daniel chapter fourteen talks about the robbers. In the Hebrew, the word sounds like pirates, which is skull and bones. Talks about a vision, which is PNAK, the people for a new American century. In verse eighteen, it says that the war is going to escalate. Now, the Bush will stay in office a little longer. Nah, that's what it says in verse.
 
 [00:35:32] Art Bell:  
-Look at anything. He's, you know, if it was possible, I think that America would have him go out early, and Obama. And then it says he'll
+Look at anything. He's, you know, if it was possible, I think that America would have him go out early, and Obama.
 
 [00:35:39] Caller 5 (Daniel):  
-Retreat to the Crawford compound, which is called the fort of his own land. Says he'll stumble and fall, and then we'll go into hiding. Then a razor of taxes, Barack Obama, take over the White House, but he'll have a very short presidency before he's replaced by the antichrist, Bill Clinton. Daniel chapter eleven.
+And then it says he'll retreat to the Crawford compound, which is called the fort of his own land. Says he'll stumble and fall, and then we'll go into hiding. Then a razor of taxes, Barack Obama, take over the White House, but he'll have a very short presidency before he's replaced by the antichrist, Bill Clinton. Daniel chapter eleven.
 
 [00:36:01] Art Bell:  
 Bill Clinton is the Antichrist. Oh, I think if we could get. Never mind. Let's just keep going. Let's. Richard, just over the hill from me in Las Vegas. Richard, you're on the air.
