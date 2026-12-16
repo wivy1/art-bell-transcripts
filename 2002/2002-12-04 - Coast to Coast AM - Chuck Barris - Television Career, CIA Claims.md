@@ -452,10 +452,10 @@ Right.
 All right. Well, you and I have a whole lot to talk about, Chuck. What a life you've had. I mean, what a life you've had. How in the world did you come to produce things that, for their time, I mean, for today, of course, they're nothing. Look at things that go on today on TV. But at the time, the Dating Game and the Newlywed Game, those kind of things. They especially the Dating Game and the Gong- The outrageous, totally, absolutely, blinking outrageous. And so how did that come to be?
 
 [00:26:31] Chuck Barris:  
-Well, you know, it's amazing that they were considered outrageous when you think about what's going on today. But they were, and I think the whole situation was that my programs starting with a Dating Game were spontaneous. I mean, there weren't any answers. There weren't any correct answers. It wasn't a question and answer show. It wasn't a stunt show. Everything was spontaneous, and that was brand new. And know that happened on the Newlywed Game, and everything else I ever did was a show that didn't have, you know, that couldn't be scripted. And so when you had a show that wasn't scripted, anything could happen. In those days, you know, in those days things happened, and they were you know really scurrilous at the time. And I bet
+Well, you know, it's amazing that they were considered outrageous when you think about what's going on today. But they were, and I think the whole situation was that my programs starting with a Dating Game were spontaneous. I mean, there weren't any answers. There weren't any correct answers. It wasn't a question and answer show. It wasn't a stunt show. Everything was spontaneous, and that was brand new. And know that happened on the Newlywed Game, and everything else I ever did was a show that didn't have, you know, that couldn't be scripted. And so when you had a show that wasn't scripted, anything could happen. In those days, you know, in those days things happened, and they were you know really scurrilous at the time.
 
 [00:27:21] Art Bell:  
-A lot of it didn't make it on the screen either.
+And I bet a lot of it didn't make it on the screen either.
 
 [00:27:23] Chuck Barris:  
 Well, you know, the first five shows I did were unairable, which was amazing. That was the first five dating shows.
