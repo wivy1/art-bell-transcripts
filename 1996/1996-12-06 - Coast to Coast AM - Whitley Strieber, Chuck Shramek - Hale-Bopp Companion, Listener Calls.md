@@ -340,13 +340,7 @@ Well, first of all, I want to apologize for the oh wow, I had the opportunity to
 Now there are a lot of people out there who say, " Who knows what the hell was thinking?" But do you have anything? Do you do? What do you think this thing is?
 
 [00:16:59] Art Bell:  
-All right, that's a straight out question, Whitley.
-
-[00:17:02] Whitley Strieber:  
-Okay, you think
-
-[00:17:02] Art Bell:  
-It is
+All right, that's a straight-out question. Whitley, what do you think it is?
 
 [00:17:02] Whitley Strieber:  
 Hunches? That's what I can give you at this point. I cannot tell you what it is. I cannot make any definitive statements. Definitive statements. What do you think? Obviously, I have a hunch that this does have something to do with the whole gamut of strange things that we have been observing over the past fifty years, from UFOs to close encounters to crop circles and any number of other different anomalous things that appear to be an attempt on the part of of an intelligence that is very very different from ours in many respects to communicate with us and to make our make us aware of its presence.
