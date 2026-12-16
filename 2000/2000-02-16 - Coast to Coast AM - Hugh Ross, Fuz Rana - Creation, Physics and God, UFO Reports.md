@@ -418,10 +418,10 @@ And we have with us this night the internationally known organization called Rea
 Bipedal primates,
 
 [00:41:16] Hugh Ross:  
-Yes,
+Yes, but not human beings.
 
-[00:41:16] Art Bell:  
-But not human beings. Not human beings.
+[00:41:18] Art Bell:  
+Not human beings.
 
 [00:41:19] Fuz Rana:  
 Yes, something that I think is a common misperception is that paleoanthropologists use the term " human" in a very different sense than you and I would use the term " human." When they refer to humans, they're not only talking about the australopithecines, but also the more primitive bipedal Homo primates. Wherein you and I use the term " human," we are thinking about modern humans, if you will, Homo sapiens sapiens. And so, oftentimes, when one picks up a magazine article or a newspaper article, and you read about the latest discovery that paleontologists have made regarding humans at 2.5 million years ago, what they really are talking about is an Australopithecine find, more than likely.
