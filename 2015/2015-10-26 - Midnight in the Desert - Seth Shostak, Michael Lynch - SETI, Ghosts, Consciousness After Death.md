@@ -862,7 +862,7 @@ Go, yeah.
 Have you looked into that? His work.
 
 [01:13:49] Michael Lynch:  
-I have looked into that. I cannot find what he finds, but this is an oddity. I don't know much time we've got. I'll just throw this out real quick. There is a ghost walk in St. Charles. The gentleman who gives the tour is a very good friend of mine, and he goes from site to site and talks about ghosts that may inhabit this place.
+I have looked into that. I cannot find what he finds, but this is an oddity. I don't know how much time we've got. I'll just throw this out real quick. There is a ghost walk in St. Charles. The gentleman who gives the tour is a very good friend of mine, and he goes from site to site and talks about ghosts that may inhabit this place.
 
 [01:14:10] Art Bell:  
 Yes.
