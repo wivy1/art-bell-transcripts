@@ -122,10 +122,10 @@ And it will happen here, and we'll make sure that it happens exclusively here fi
 You know, I will. Thank you. Part of the program.
 
 [00:11:11] Kraig Kitchin:  
-Yeah,
+Yeah, that was a very big part.
 
 [00:11:11] Art Bell:  
-That was a very big part. Also, another big thing that seems to be happening is, and I think this is wonderful, that Premiere is going to start Coast seven days a week live.
+Also, another big thing that seems to be happening is, and I think this is wonderful, that Premiere is going to start Coast seven days a week live.
 
 [00:11:26] Kraig Kitchin:  
 Won't that be good?
