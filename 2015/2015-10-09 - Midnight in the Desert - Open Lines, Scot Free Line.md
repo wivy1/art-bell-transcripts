@@ -929,10 +929,10 @@ Okay. Well, we were hanging out in the garage, and
 I do that a lot. Just hang out in the garage.
 
 [01:00:07] Caller 12 (Victor):  
-Yeah, we were just drinking some beer, you know, hanging out. And my cousins had like a '90s black Caravan, and it turned on like all of a sudden. And we went outside and went to go check it out. And it turned
+Yeah, we were just drinking some beer, you know, hanging out. And my cousins had like a '90s black Caravan, and it turned on like all of a sudden. And we went outside and went to go check it out. And…
 
 [01:00:21] Art Bell:  
-On all by itself, like Christine.
+It turned on all by itself, like Christine.
 
 [01:00:24] Caller 12 (Victor):  
 Yeah, and they don't have an automatic starter or anything.
