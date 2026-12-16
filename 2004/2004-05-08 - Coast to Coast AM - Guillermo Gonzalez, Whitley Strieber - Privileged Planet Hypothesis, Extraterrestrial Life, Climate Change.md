@@ -1252,7 +1252,7 @@ Yeah, I'm not a big fan of CSICOP and the Skeptical Inquirer. I tend to I used t
 Okay, is there anything else that we should be getting in here before we go to some phone calls with respect to what you believe and your book?
 
 [01:45:40] Guillermo Gonzalez:  
-Well, there's I mean, there's lots of examples we can go into. Maybe better if we can have the callers. They just bring out some of the details.
+Well, there's I mean, there's lots of examples we can go into. Maybe better if we can have the callers. They just bring out some of the details of the book.
 
 [01:45:50] Art Bell:  
 Well, they'll bring out lots of things. All right. In fact, very likely you'll be challenged on. I would think a number of scores.
