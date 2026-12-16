@@ -993,7 +993,7 @@ Well, you know, it did sound like a woman, perhaps of middle age, to me. You kno
 Yes, and she her voice to me has kind of a educated elegance about it, or something. I don't. It doesn't sound like a she. She sounds quite elegant to me.
 
 [01:21:39] Art Bell:  
-Yeah, I agree with that. Listen one more time, folks. It's a White Knight. Oh, that's not a white night. What am I doing? Let me get it back here. That would have been some good bumper music. In fact, here's what I'm trying to get to right now. It does say it's a White Knight. I believe. It's a White Knight. Knight is not as clear as it might be, but that is what it seems to be saying.
+Yeah, I agree with that. Listen one more time, folks. It's a White Knight. Oh, that's not a white night. What am I doing? Let me get it back here. That would have been some good bumper music. In fact, here's what I'm trying to get to right now. It does say "It's a White Knight," I believe. "It's a White Knight." Knight is not as clear as it might be, but that is what it seems to be saying.
 
 [01:22:12] Brendan Cook:  
 Yes.
@@ -1071,7 +1071,7 @@ Ah, that's interesting. All I have listed is just the first part. Her question. 
 Yeah, yeah, and we had to rush and make the set list for you so we could get it out on.
 
 [01:28:49] Art Bell:  
-All right, all right. So let's all listen very carefully. You're listening for a child's voice after.
+All right, all right. So let's all listen very carefully. You're listening for a child's voice after her.
 
 [01:28:54] EVP recording:  
 Everybody here, will you please talk to him?
