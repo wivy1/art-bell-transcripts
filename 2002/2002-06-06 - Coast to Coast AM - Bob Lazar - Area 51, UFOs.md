@@ -1250,7 +1250,7 @@ That's some interview.
 Yeah, it was pretty intimidating. You know, it was an uncomfortable interview.
 
 [01:07:48] Art Bell:  
-Do you recall the any of the key questions I asked you? I was an hour and a half. My God.
+Do you recall the any of the key questions I asked you? That was an hour and a half. My God.
 
 [01:07:53] Bob Lazar:  
 Not for that, because I did go back for another one.
