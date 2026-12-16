@@ -1408,7 +1408,7 @@ I interviewed Edgar Cayce Jr.
 Yeah, I've been on a couple of shows with them. Very interesting person. Has no psychic ability at all, but his father's got it all.
 
 [01:39:55] Art Bell:  
-Yeah, his ability as a psychic is a brick. So it's apparently not genetic, huh?
+Well, he's about as psychic as a brick. So it's apparently not genetic, huh?
 
 [01:39:59] Joseph DeLouise:  
 Not with him. A real nice guy, and you know.
@@ -1696,7 +1696,7 @@ So you think a lot of poverty, even homelessness,
 Right? Absolutely,
 
 [01:56:14] Art Bell:  
-Is all their own
+Is all their own doing?
 
 [01:56:15] Joseph DeLouise:  
 Right, I feel that, but there are people out there that need the help, and a lot of people, of course, drink or drugs and everything else, and that's an escape. They can't stand reality. Of course, you know, there are excuses. They had a bad life, or this or that, but that's an escape. The same thing with gambling. People gamble. They win. They gamble more. It's all an escape.
