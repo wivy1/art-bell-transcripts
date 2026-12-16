@@ -2447,10 +2447,16 @@ Boy, those were egotistical suckers, weren't they?
 Yeah, but that's how the
 
 [02:42:44] Art Bell:  
-Messing with the calendar like that, but what about the year part of it? That's really important, right?
+Messing with the calendar like that, but what about the year part of it? That's really important.
 
 [02:42:49] Caller 11 (Starwalker):  
-But that's how the Latin calendar, the Latin-based names of the months, still held. Being September being Sept seven, October Oct eight, right? Your caller was interesting. I had a similar experience. I was heavily into the occult and had a conversion experience myself. And I want to throw you a little curveball on that because I, to my knowledge, just hasn't been mentioned when possession has been talked about on your show. Malachi Martin mentioned the experience of being perfectly possessed. Yes, the higher order, the Adeptus spirits, are actually religious spirits. The higher you go in the hierarchy of the deceptive spirits, the more they mimic the true spirits. So the common you know impression of demons and possessing spirits being really like Darth Vader is very misleading because the higher order spirits appear as religious spirits.
+Right, but that's how the Latin calendar, the Latin-based names of the months, still held. Being September being Sept seven, October Oct eight.
+
+[02:42:58] Art Bell:  
+Right.
+
+[02:43:00] Caller 11 (Starwalker):  
+Your caller was interesting. I had a similar experience. I was heavily into the occult and had a conversion experience myself. And I want to throw you a little curveball on that because I, to my knowledge, just hasn't been mentioned when possession has been talked about on your show. Malachi Martin mentioned the experience of being perfectly possessed. Yes, the higher order, the Adeptus spirits, are actually religious spirits. The higher you go in the hierarchy of the deceptive spirits, the more they mimic the true spirits. So the common you know impression of demons and possessing spirits being really like Darth Vader is very misleading because the higher order spirits appear as religious spirits.
 
 [02:43:51] Art Bell:  
 We are going to replay this Sunday a program with Malachi Martin that a lot of people have never heard. One in which Ed Dames came on with Malachi Martin.
