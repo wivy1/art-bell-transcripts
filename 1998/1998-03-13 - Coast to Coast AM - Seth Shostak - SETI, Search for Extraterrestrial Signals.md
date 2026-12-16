@@ -1888,8 +1888,11 @@ Well, we'll put it to very good use.
 [02:18:27] Art Bell:  
 First time caller line. You're on the air.
 
+[02:18:29] Art Bell:  
+Hi.
+
 [02:18:31] Caller 9 (Steve):  
-Hi. Good morning, Art. This is Steve in Juneau, Alaska.
+Good morning, Art. This is Steve in Juneau, Alaska.
 
 [02:18:33] Art Bell:  
 Juneau, Alaska, capital of Alaska.
