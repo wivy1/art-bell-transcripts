@@ -847,7 +847,10 @@ I think the earliest evidence that I have that I can say hand on heart is a pret
 Right, I can see that. I can see it being old. The second question, sir, thanks, is in the ones that you have determined personally to not be man-made. Do you ever discover any mistakes or irregularities among the geometry?
 
 [02:26:23] Art Bell:  
-Okay, that is very interesting. Or are they absolutely perfect?
+Okay, that is very interesting.
+
+[02:26:25] Caller 13:  
+Or are they absolutely perfect?
 
 [02:26:29] Freddy Silva:  
 Actually, no, they're not totally perfect. In fact, the genuine circles are never true circles. They are always slightly elliptical, which poses a real problem for hoaxers because you need to put a stake in the middle of the ground and make a you know draw a line, a radius to which to get a perfect circle. The problem is that with the genuine circles, the center is always off-center, and the actual circle is slightly elliptical. And just like a Greek column on a temple, the further away you look from it, the more circular it becomes. As in terms of mistakes. I wouldn't call them mistakes, but there are. There is always one element inside the genuine ones, and I'll use the Barbury Castle tetrahedron as the most famous example of this, where one of the actual arms of the tetrahedron that subtends all the circles and rings of this design is slightly bent. To which all the naysayers were saying, " Well, obviously it's man-made. They made an error." Well, going back to the work of Colette Dowell and Percy and Myers, they actually took the ground surveys, which at the time were being done meticulously by a man called John Langrish, and they discovered that that mistake actually revealed a strategic angle of energy upwelling. And what I mean by that -
