@@ -1293,7 +1293,7 @@ Yes.
 [01:44:31] David John Oates:  
 Okay. Here he's talking about a light cutting torch that was in the Roswell file.
 
-[01:44:36] Linda Moulton Howe:  
+[01:44:36] Linda Moulton Howe (recording):  
 That I realized that the light beam cutting torch.
 
 [01:44:40] David John Oates:  
@@ -1308,19 +1308,19 @@ Oh, okay. You want to play? I don't have reverse.
 [01:44:46] Art Bell:  
 No, no, no. I'm just.
 
-[01:44:46] Linda Moulton Howe:  
+[01:44:46] Linda Moulton Howe (recording):  
 I realized that the light beam cutting torch I thought was in the Roswell file was actually a surgical implement, just like a scalpel that was being used by the aliens in medical experiments on our livestock. Unquote. I would like now to turn the phone back to Colonel Corso to describe his first handling of this device.
 
 [01:45:07] David John Oates:  
 And he's Corso now.
 
-[01:45:08] Philip J. Corso:  
+[01:45:08] Philip J. Corso (recording):  
 Well, my first handling was, I had another device that was similar to this, and of course, like a human doesn't know any better, I figured the batteries are dead.
 
 [01:45:18] David John Oates:  
 And he obviously did have a light cutting torch. Reversal simply says it severs your muscles.
 
-[01:45:24] Philip J. Corso:  
+[01:45:24] Philip J. Corso (recording):  
 Severs muscles. Severs muscles.
 
 [01:45:27] David John Oates:  
@@ -1332,7 +1332,7 @@ I heard severs and muscles. I wasn't as sure about your.
 [01:45:32] David John Oates:  
 Okay, let me run a little bit slower.
 
-[01:45:34] Philip J. Corso:  
+[01:45:34] Philip J. Corso (recording):  
 Severs muscles.
 
 [01:45:36] David John Oates:  
@@ -1350,13 +1350,13 @@ Just. Well, I start thinking about animal mutilations when you play something li
 [01:45:57] David John Oates:  
 Right. Oh, I can understand why. This next reversal is also about the light cutting torch. It's a very amusing one. I don't really know what it means.
 
-[01:46:04] Philip J. Corso:  
+[01:46:04] Philip J. Corso (recording):  
 That particular thing, I thought. I thought it. The batter was dead in that also. I took a dive down the Belvoir.
 
 [01:46:13] David John Oates:  
 Quite amusing reversal. Poor sore hand that had to grab it.
 
-[01:46:19] Philip J. Corso:  
+[01:46:19] Philip J. Corso (recording):  
 Poor sore hand that had to grab it. Poor sore hand that had to grab it.
 
 [01:46:22] David John Oates:  
@@ -1374,13 +1374,13 @@ Oh, remarkable.
 [01:46:43] David John Oates:  
 Yeah. Okay. Here we have another one. He's talking about he's some of the work they did with German scientists.
 
-[01:46:52] Philip J. Corso:  
+[01:46:52] Philip J. Corso (recording):  
 Now I discussed the same problem with all my German scientists. They claim that the Russians did get some German scientists, but not of the caliber that we had.
 
 [01:47:02] David John Oates:  
 And reversal. I think he's repeating an old story from the past. It says, " Said NASA might damage."
 
-[01:47:10] Philip J. Corso:  
+[01:47:10] Philip J. Corso (recording):  
 Says NASA might damage. Says NASA might damage.
 
 [01:47:14] David John Oates:  
@@ -1575,19 +1575,19 @@ Well, I'm glad we were able to do it, David. Let us try by the top of the hour. 
 [02:03:43] David John Oates:  
 Okay. Well, let me just pick out the highlights. Then there's, I've got about 20 more reversals. Just going to pick out some highlights. All right. Okay. We've got 10 minutes left. And here he is talking about this is one all cued up. This is Trudeau was fired earlier in his career.
 
-[02:03:58] Philip J. Corso:  
+[02:03:58] Philip J. Corso (recording):  
 We already put an effect, and then he had his heart attack, and it went sort of downhill. CIA opposed it, then State Department opposed it, and I found out later that they used deceptive methods to oppose it.
 
 [02:04:11] David John Oates:  
 And he's talking about the CIA. He says backwards, it's often mopy business. A bit of a metaphor there, but dirty business is the essence of it.
 
-[02:04:20] Philip J. Corso:  
+[02:04:20] Philip J. Corso (recording):  
 It's often mopy business. It's often mopy business.
 
 [02:04:24] David John Oates:  
 I mean, speaks for itself.
 
-[02:04:25] Philip J. Corso:  
+[02:04:25] Philip J. Corso (recording):  
 It's often mopy business.
 
 [02:04:27] Art Bell:  
@@ -1659,7 +1659,7 @@ All right. Anything else on the colonel? We should hear.
 [02:07:31] David John Oates:  
 Okay. Yeah. This is. Yeah. Let me. Let me. Let me just do a couple more here.
 
-[02:07:37] Philip J. Corso:  
+[02:07:37] Philip J. Corso (recording):  
 And then when I became the missile commander at the range in New Mexico, I start picking up these objects traveling three and four thousand miles an hour. And I start checking out. And our headquarters didn't want to be informed, so I didn't say much.
 
 [02:07:51] David John Oates:  
@@ -1695,7 +1695,7 @@ No, no, no, no. Go ahead with another one. We've got time before the top of the 
 [02:08:42] David John Oates:  
 Right. Okay, then let's look at or let's look at this one here. We're just going to load this one up, and once again, people can go to my website. And half the reversals are up now. I didn't have time to put the rest up. They'll be up by Monday. All right. Mark
 
-[02:08:59] Philip J. Corso:  
+[02:08:59] Philip J. Corso (recording):  
 On that. We always we used to discuss if they fight a war against us, are they going to fight on our level or their level?
 
 [02:09:06] David John Oates:  
