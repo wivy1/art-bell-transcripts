@@ -248,10 +248,10 @@ We'll get to see Kevin. All right.
 Right.
 
 [00:17:56] Art Bell:  
-How how did you feel about television, Kevin? I
+How how did you feel about television, Kevin?
 
 [00:18:00] Kevin Randle:  
-Think it's a wonderful medium and it's probably here to stay.
+I think it's a wonderful medium and it's probably here to stay.
 
 [00:18:06] Art Bell:  
 I've got an interesting list before me, and this this question will go to both of you. This is a list compiled by MUFON down in Texas and Walt Andrus, I believe, and it is a list of UFO bodies or ET bodies allegedly in the possession of the U.S. government. And let me tell you, it's one long list: four at Roswell, twelve at Aztec, New Mexico, sixteen at Ely, Nevada, three at Albuquerque. I could go on and on and on. There's probably about twenty more listings here, totaling God knows how many bodies. I would say probably fifty or sixty bodies in totality. Do either one of you, or both of you, believe that there are bodies and that we are in possession of them?
