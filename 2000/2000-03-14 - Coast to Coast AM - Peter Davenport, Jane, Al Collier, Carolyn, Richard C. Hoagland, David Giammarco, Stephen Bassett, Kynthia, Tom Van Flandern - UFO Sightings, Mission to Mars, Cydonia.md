@@ -724,8 +724,8 @@ Yeah, I mean in the interview, and it was very strange. I mean, he really seemed
 [00:57:42] Richard C. Hoagland:  
 Remember the Colonel Art with time compression?
 
-[00:57:45] David Giammarco:  
-Yes,
+[00:57:45] Art Bell:  
+Yes.
 
 [00:57:46] Richard C. Hoagland:  
 It kind of comes off that way. It's like this is so outrageous. I mean, to say that the government is not involved in cover-ups is like saying that Bill Clinton doesn't dye his hair. I mean, it just you know there's no way a person can say that with a straight face. Yet you're saying, David, that Musgrave kept repeating it over and over again.
