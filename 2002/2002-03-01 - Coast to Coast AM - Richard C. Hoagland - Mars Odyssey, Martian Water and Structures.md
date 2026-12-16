@@ -1415,7 +1415,7 @@ I think we're looking at buried remains of a huge ancient Martian city. Remember
 These are interesting photos, folks. These just- when did we get these? Today. Today.
 
 [01:42:53] Richard C. Hoagland:  
-At two o'clock Eastern Time. And Phil Christensen, remember, he's the guy who said a few weeks ago that Cydonia was now at the top of the list of the thickest targets.
+At two o'clock Eastern Time. And Phil Christensen, remember, he's the guy who said a few weeks ago that Cydonia was now at the top of the list of the THEMIS targets.
 
 [01:43:06] Art Bell:  
 Yeah, this doesn't look natural.
