@@ -1717,7 +1717,13 @@ Yes, sir.
 I want to ask you: Do you feel that a few select people know the answer to when the end times are going to be?
 
 [01:53:12] Art Bell:  
-Oh, I thought in the Bible it said no man shall know. But what about it, Father? Well, I didn't quite get the question. Oh, oh! The question was simple. It was, do you feel that there are a few select men on earth that know when the last days will be?
+Oh, I thought in the Bible it said no man shall know. But what about it, Father?
+
+[01:53:19] Rama P. Coomaraswamy:  
+Well, I didn't quite get the question.
+
+[01:53:21] Art Bell:  
+Oh, oh! The question was simple. It was, do you feel that there are a few select men on earth that know when the last days will be?
 
 [01:53:31] Rama P. Coomaraswamy:  
 Well, I can tell you that the the old church forbids anyone to give a date to that, because I think simply on practical grounds they got tired of people saying the world's going to end on such and such a time, and the world went on existing after that time.
