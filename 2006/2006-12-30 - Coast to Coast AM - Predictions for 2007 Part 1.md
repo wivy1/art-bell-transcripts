@@ -1922,7 +1922,7 @@ Yes, that's exactly right. And I thought about it a long time. But there was
 [02:23:05] Art Bell:  
 All right.
 
-Let me tell you. Let me tell you how close you were. All right. All right. Once we got the okay, we got the visa and the immigration all done. We called. No, actually, we went to Philippine Airlines, and we tried to book a flight in January, the first part of January. We actually thought it would be more intelligent to do that, and we went to the office. and Guess what? There were all the flights in into the middle of January coming back from the Philippines were full, and the reason for that is so many Filipinos who live elsewhere, mostly here in the U.S., go to visit their families for the holiday season, including Christmas and the New Year. And then, of course, as soon as New Year's is over, they fly home. So the only thing we could get was December twenty sixth.
+Let me tell you. Let me tell you how close you were. All right. All right. Once we got the okay, we got the visa and the immigration all done. We called. No, actually, we went to Philippine Airlines, and we tried to book a flight in January, the first part of January. We actually thought it would be more intelligent to do that, and we went to the office, and guess what? All the flights into the middle of January coming back from the Philippines were full, and the reason for that is so many Filipinos who live elsewhere, mostly here in the U.S., go to visit their families for the holiday season, including Christmas and the New Year. And then, of course, as soon as New Year's is over, they fly home. So the only thing we could get was December twenty sixth.
 
 [02:24:00] Caller 46 (Mike):  
 Well, at any rate, welcome back.
