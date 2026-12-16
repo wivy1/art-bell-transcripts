@@ -581,7 +581,7 @@ Have they made any comment about them, the symbols or the carvings?
 Greek-like inscriptions.
 
 [00:48:26] Linda Moulton Howe:  
-Greek-like.
+Greek-like?
 
 [00:48:29] Paul Weinzweig:  
 Well, not hieroglyphic type inscriptions.
@@ -614,7 +614,7 @@ Hi, Linda.
 Hello, I'm so so happy to meet you on the phone.
 
 [00:48:59] Paulina Zelitsky:  
-Yes, thank you. I was overhearing my husband, and I don't want you to make any bad mistakes, like saying Greek. Okay. All right. Because it's not Greek. It has a certain tendency in writing, but it's not Greek. We don't know what it is. And our Academy of Sciences are deciphering.
+Yes, thank you. I was overhearing my husband, and I don't want you to make any bad mistakes, like saying Greek. Okay. All right. Because it's not Greek. It has the same tendency in writing, but it's not Greek. We don't know what it is. And our Academy of Sciences are deciphering it.
 
 [00:49:26] Linda Moulton Howe:  
 Right, it has some resemblances in lettering to Greek, but it is not Greek. It is not Greek, and there are some like pictographs that would fall into the hieroglyphic category as well.
