@@ -985,10 +985,10 @@ Yeah, I can't agree. That's clearly the case if one accepts the notion that ther
 Right.
 
 [00:57:09] Stanton Friedman:  
-I just got some new data on our my favorite pair of sunlike stars, Zeta One and Zeta Two Reticuli. Yeah. I
+I just got some new data on our my favorite pair of sunlike stars, Zeta One and Zeta Two Reticuli.
 
 [00:57:16] H. Paul Shuch:  
-Wonder why those are your favorites, Stan.
+Yeah, I wonder why those are your favorites, Stan.
 
 [00:57:18] Stanton Friedman:  
 Well, for an obvious reason, and I think that if the SETI people were looking, and I've just I've been trying to find if they've done any looking. It's not published yet. Any if they have, these two stars are not only just down the street, thirty nine light years away according to the latest data, but they're both sunlike stars, and they're an eighth of a light year apart. So they're thirty five times closer to each other than our star, the sun, is to the nearest other star, Alpha Centauri.
@@ -1413,10 +1413,10 @@ You're scattered all over my affiliates, aren't you? You and your family.
 Well, you know it's a big world out there, Art, and you're all over it.
 
 [01:31:12] Art Bell:  
-Your seeds, actually, Doctor. In
+Your seeds, actually, Doctor.
 
 [01:31:15] H. Paul Shuch:  
-Fact, my extraterrestrial descendants.
+In fact, my extraterrestrial descendants.
 
 [01:31:18] Art Bell:  
 Well, Doctor, look, Stan obviously believes that two, at least, perhaps two craft crashed at Roswell, and bodies were recovered. Now, are you willing to go that far?
