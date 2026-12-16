@@ -525,31 +525,31 @@ I think I get the picture, Graham. Hold on, we'll be right back to you. My guest
 [01:18:34] Announcer:  
 Bizarre stories are the order of the day on Art Bell's Coast to Coast AM. This caller says his elderly sister is being visited by extraterrestrials.
 
-[01:18:43] Caller 1:  
+[01:18:43] Caller 1 (recording):  
 It started one night about two months ago. She got in bed and something grabbed her by the foot.
 
-[01:18:49] Art Bell:  
+[01:18:49] Art Bell (recording):  
 I hate these kinds of stories.
 
-[01:18:51] Caller 1:  
+[01:18:51] Caller 1 (recording):  
 Yeah. She pulled her foot back and they grabbed her foot again and stuck a needle in it.
 
-[01:18:56] Art Bell:  
+[01:18:56] Art Bell (recording):  
 I really hate those stories.
 
-[01:18:58] Caller 1:  
+[01:18:58] Caller 1 (recording):  
 Yeah, and they pulled the covers back and sprayed the back of her head and stuck a needle in her head.
 
 [01:19:04] Announcer:  
 Then she ran to get her brother to help.
 
-[01:19:07] Caller 1:  
+[01:19:07] Caller 1 (recording):  
 He thought she was imagining it, so he went and laid on her bed. And they sat on his feet.
 
-[01:19:12] Art Bell:  
+[01:19:12] Art Bell (recording):  
 They sat on his feet.
 
-[01:19:14] Caller 1:  
+[01:19:14] Caller 1 (recording):  
 Yep. So he kicked them off, but they don't seem to bother him as much. She's kind of gotten used to them now. They put a probe up her nose, but they've gotten to where they'll sleep on the bed with her.
 
 [01:19:25] Announcer:  
