@@ -2748,4 +2748,4 @@ Yeah. Thanks, Ed. Good night.
 Good night.
 
 [03:23:07] Art Bell:  
-That's it, folks. If you'd like a copy of this program, and I imagine many of you will. is a five-hour program. You can order it beginning now by calling one eight hundred nine one seven four two seven eight. That's one eight hundred nine one seven four two seven eight. We will be back tomorrow night at the same time, same station, and all of that. A lot to think about. Good night.
+That's it, folks. If you'd like a copy of this program, and I imagine many of you will. is a five-hour program. You can order it beginning now by calling 1-800-917-4278. That's 1-800-917-4278. We will be back tomorrow night at the same time, same station, and all of that. A lot to think about. Good night.
