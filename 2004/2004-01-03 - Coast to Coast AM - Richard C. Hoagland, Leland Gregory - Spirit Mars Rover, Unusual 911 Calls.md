@@ -2893,34 +2893,34 @@ Okay, you know I can. Computer tech calls.
 [01:57:10] Art Bell:  
 I I can understand being upset about computers. Probably in life, there's very little that can frustrate you as much as a computer. Here we here we go.
 
-[01:57:24] Unknown Speaker 16:  
+[01:57:24] Unknown Speaker 16 (recording):  
 Technical support. I can do anything for you that a supervisor can do. I'm telling you that there's no one here who can help you.
 
 [01:57:33] Tech support caller 19 (recording):  
 I have to find the place.
 
-[01:57:33] Unknown Speaker 16:  
+[01:57:33] Unknown Speaker 16 (recording):  
 No, sir. You may not talk with the supervisor.
 
-[01:57:36] Unknown Speaker 16:  
+[01:57:36] Unknown Speaker 16 (recording):  
 I can give you the number for the customer assistance center if you wish to file a complaint.
 
 [01:57:39] Tech support caller 19 (recording):  
 I do wish to file a complaint.
 
-[01:57:43] Unknown Speaker 16:  
+[01:57:43] Unknown Speaker 16 (recording):  
 Okay. Their number is one eight hundred two three three three.
 
 [01:57:48] Tech support caller 19 (recording):  
 And I will file a complaint.
 
-[01:57:51] Unknown Speaker 16:  
+[01:57:51] Unknown Speaker 16 (recording):  
 Okay, you're more than welcome to do that. I believe anyone you talk to will tell you that if you need help with software that makes you have to call a technician.
 
 [01:57:59] Tech support caller 19 (recording):  
 Don't talk to me like some stupid idiot. I know what I'm talking about, and you don't know what you're talking about.
 
-[01:58:06] Unknown Speaker 16:  
+[01:58:06] Unknown Speaker 16 (recording):  
 Okay, sir.
 
 [01:58:06] Tech support caller 19 (recording):  
@@ -2929,19 +2929,19 @@ Well.
 [01:58:09] Tech support caller 19 (recording):  
 I just try to be nice to people. You shouldn't be nasty. You should be cooperative.
 
-[01:58:13] Unknown Speaker 16:  
+[01:58:13] Unknown Speaker 16 (recording):  
 I can't help you if I don't know how, sir.
 
 [01:58:15] Tech support caller 19 (recording):  
 Listen, don't talk to me that way. I'm a human being. I'm a person, and you don't have a right to talk condescending to me. And don't talk down to me. Who the hell do you think you are? I asked to speak to your
 
-[01:58:27] Unknown Speaker 16:  
+[01:58:27] Unknown Speaker 16 (recording):  
 Sir.
 
 [01:58:30] Tech support caller 19 (recording):  
 Supervisor. I don't have to tell you why I want to talk to your supervisor. Who the hell do you think you are? You've got so many orders.
 
-[01:58:40] Unknown Speaker 16:  
+[01:58:40] Unknown Speaker 16 (recording):  
 Well, I apologize if I upset you, sir.
 
 [01:58:43] Tech support caller 19 (recording):  
@@ -2953,13 +2953,13 @@ Yeah. You see, that is probably somebody who just installed a new operating syst
 [01:58:50] Tech support caller 20 (recording):  
 It was fine. And then I put.
 
-[01:58:54] Unknown Speaker 17:  
+[01:58:54] Unknown Speaker 17 (recording):  
 Hey, ma'am, it's okay.
 
 [01:58:55] Tech support caller 20 (recording):  
 No, it's not. I just failed my midterm because of the stupid machine. God, into a life saver. I was in a stupid mood, letting people hear this.
 
-[01:58:59] Unknown Speaker 17:  
+[01:58:59] Unknown Speaker 17 (recording):  
 Okay.
 
 [01:59:01] Tech support caller 20 (recording):  
@@ -2971,61 +2971,61 @@ Okay. No, wait a minute. This one does require your understanding what you're he
 [01:59:36] Tech support caller 20 (recording):  
 Now it's fine. And then I put.
 
-[01:59:41] Unknown Speaker 17:  
+[01:59:41] Unknown Speaker 17 (recording):  
 Hey, ma'am, it's okay.
 
 [01:59:42] Tech support caller 20 (recording):  
 No, it's not because I just failed my midterm because of stupid me. God, into a life saver. I was a stupid me letting people use it. Okay, I can't get my comp my computer to print anything but this one stupid paper. I can't find it. I don't know where it is, it's not on my computer, and I can't get my computer to show What?
 
-[02:00:03] Unknown Speaker 17:  
+[02:00:03] Unknown Speaker 17 (recording):  
 If you want me to help you, you're gonna have to.
 
 [02:00:26] Art Bell:  
 You see, funny, but I I really do feel her pain.
 
-[02:00:35] Unknown Speaker 18:  
+[02:00:35] Unknown Speaker 18 (recording):  
 Technical support.
 
 [02:00:36] Tech support caller 21 (recording):  
 Excuse me. Printer problem.
 
-[02:00:40] Unknown Speaker 18:  
+[02:00:40] Unknown Speaker 18 (recording):  
 No, it's not part of the computer. Are you not sure what a paperclip is? No. This is the fifth time you know why you have the computer. Okay, it's not. It's not a part of your computer. It's just an office supply, a little metal rod, a little piece of metal that you use to hold two pieces of paper together.
 
 [02:00:59] Tech support caller 21 (recording):  
 Let me see. Because it can eat a lot of paper.
 
-[02:01:07] Unknown Speaker 18:  
+[02:01:07] Unknown Speaker 18 (recording):  
 Okay. No, it's it it's not part of a part of the computer. No, it's just something that you would have laying around the house that you you take a stack of papers and use a paperclip to hold three or four pieces of paper together. Mhm. Do you know what I'm talking about?
 
 [02:01:22] Tech support caller 21 (recording):  
 Like a bed, but bed. Like a bed paper?
 
-[02:01:28] Unknown Speaker 18:  
+[02:01:28] Unknown Speaker 18 (recording):  
 No. This is a. Do you know? It's a piece of it's a piece of wire metal. No. Okay, it's something that you could put. You see the small hole next to the CD slot?
 
 [02:01:41] Tech support caller 21 (recording):  
 Yes, no hole.
 
-[02:01:42] Unknown Speaker 18:  
+[02:01:42] Unknown Speaker 18 (recording):  
 Okay, it's a piece of metal that you could stick into that hole to push a button that is inside of that hole.
 
 [02:01:53] Tech support caller 21 (recording):  
 Do you think the CD is not come out because something is not working well?
 
-[02:01:57] Unknown Speaker 18:  
+[02:01:57] Unknown Speaker 18 (recording):  
 No, it's probably fine, but if you you need to get the CD out in order for the computer to come back up.
 
 [02:02:03] Tech support caller 21 (recording):  
 Okay. Yeah. I don't have this kind of paper.
 
-[02:02:08] Unknown Speaker 18:  
+[02:02:08] Unknown Speaker 18 (recording):  
 Okay, it's a paper clip.
 
 [02:02:11] Tech support caller 21 (recording):  
 Is there is there is it?
 
-[02:02:13] Unknown Speaker 18:  
+[02:02:13] Unknown Speaker 18 (recording):  
 Okay. You
 
 [02:03:20] Ross Mitchell:  
@@ -3064,25 +3064,25 @@ You. You'll get a earful now.
 [02:05:54] Art Bell:  
 Yeah. Here it comes.
 
-[02:05:58] Unknown Speaker 19:  
+[02:05:58] Unknown Speaker 19 (recording):  
 Thank you for calling SST Towing. Let me help you.
 
 [02:05:59] Phone caller 22 (recording):  
 I just picked up my ' 92 Accord from your lot, and there is a huge turd in the back seat.
 
-[02:06:06] Unknown Speaker 19:  
+[02:06:06] Unknown Speaker 19 (recording):  
 A huge turd?
 
 [02:06:07] Phone caller 22 (recording):  
 Yes.
 
-[02:06:09] Unknown Speaker 19:  
+[02:06:09] Unknown Speaker 19 (recording):  
 And there's there's what in the back seat?
 
 [02:06:10] Phone caller 22 (recording):  
 A a turd, a piece of a big ass human turd in the back seat of my car.
 
-[02:06:16] Unknown Speaker 19:  
+[02:06:16] Unknown Speaker 19 (recording):  
 Ma'am, I assure you, our guys did not take a dump in your car. If you want to bring that car back, and we'll take a look at it.
 
 [02:06:23] Phone caller 22 (recording):  
@@ -3091,79 +3091,79 @@ You oh you want to take a look at it?
 [02:06:37] Art Bell:  
 All right. Well, for some reason we lost the audio on that, so we're going to have to try it again. I have no idea what just occurred. Let's let's try this again.
 
-[02:06:48] Unknown Speaker 19:  
+[02:06:48] Unknown Speaker 19 (recording):  
 Thank you for calling SST Towing. How may I help you?
 
 [02:06:50] Phone caller 22 (recording):  
 I just picked up my ninety two Accord from your lot, and there is a huge turd in the back seat.
 
-[02:06:56] Unknown Speaker 19:  
+[02:06:56] Unknown Speaker 19 (recording):  
 A huge turd?
 
 [02:06:57] Phone caller 22 (recording):  
 Yes.
 
-[02:06:59] Unknown Speaker 19:  
+[02:06:59] Unknown Speaker 19 (recording):  
 And there's there's what in the back seat?
 
 [02:07:01] Phone caller 22 (recording):  
 A a turd, a piece of a big ass human turd in the back seat of my car.
 
-[02:07:07] Unknown Speaker 19:  
+[02:07:07] Unknown Speaker 19 (recording):  
 Ma'am, I assure you, our guys did not take a dump in your car. If you want to bring that car back, and we'll take a look at it.
 
 [02:07:13] Phone caller 22 (recording):  
 You oh you want to take a look at it? My car is hot. It's that big ass turd in the back seat.
 
-[02:07:18] Unknown Speaker 19:  
+[02:07:18] Unknown Speaker 19 (recording):  
 Okay, what would you like me to do?
 
 [02:07:20] Phone caller 22 (recording):  
 I said okay. How about I go to your house and pitch a loaf on your couch? How about that?
 
-[02:07:24] Unknown Speaker 19:  
+[02:07:24] Unknown Speaker 19 (recording):  
 Ma'am, what would you like me to do to fix the situation?
 
 [02:07:27] Phone caller 22 (recording):  
 I want somebody to come over here, get this my backseat.
 
-[02:07:31] Unknown Speaker 19:  
+[02:07:31] Unknown Speaker 19 (recording):  
 That's not going to happen.
 
 [02:07:33] Phone caller 22 (recording):  
 What do you mean it's not going to happen?
 
-[02:07:34] Unknown Speaker 19:  
+[02:07:34] Unknown Speaker 19 (recording):  
 You can bring the car here and we can take a look at it.
 
 [02:07:36] Phone caller 22 (recording):  
 I am. I'm gonna bring it back there. You know what I'm gonna do? I'm gonna take a dump in every last car you got there. I'm gonna pee on your counter. I'm gonna do it all to show you how it feels. Okay. You know what? You sound like a big burly man. It probably came out your ass.
 
-[02:07:52] Unknown Speaker 19:  
+[02:07:52] Unknown Speaker 19 (recording):  
 Oh yeah, I don't make it a habit of going out and taking a dump in the car.
 
 [02:07:56] Phone caller 22 (recording):  
 How much do you weigh?
 
-[02:07:58] Unknown Speaker 19:  
+[02:07:58] Unknown Speaker 19 (recording):  
 About 400 pounds.
 
 [02:07:59] Phone caller 22 (recording):  
 That's your turd.
 
-[02:08:00] Unknown Speaker 19:  
+[02:08:00] Unknown Speaker 19 (recording):  
 That's my turd.
 
 [02:08:01] Phone caller 22 (recording):  
 Yes.
 
-[02:08:02] Unknown Speaker 19:  
+[02:08:02] Unknown Speaker 19 (recording):  
 That came up from a 400 pound man.
 
 [02:08:03] Phone caller 22 (recording):  
 This is a 400 pound man. Either that or gorilla. Okay. I'm driving this car right to my lawyer's office, and I'm gonna let the whole world see. You're gonna be on the news this evening, buddy. I'm get seven on my side. Watch, you gonna be on the news.
 
-[02:08:18] Unknown Speaker 19:  
+[02:08:18] Unknown Speaker 19 (recording):  
 Can you describe the the piece of ? I mean, what's it look like?
 
 [02:08:22] Phone caller 22 (recording):  
@@ -3175,61 +3175,61 @@ He's got around the speakerphone now.
 [02:08:26] Phone caller 22 (recording):  
 Hell, you was kind of asking me what color. I tell you what, it smells ungodly. That's what it smells like. Smells like you sold your ass to the devil. That came from the pits of hell.
 
-[02:08:37] Unknown Speaker 19:  
+[02:08:37] Unknown Speaker 19 (recording):  
 Well, how big is it? How long is it?
 
 [02:08:39] Phone caller 22 (recording):  
 It's about as long as my arm. I don't think it's fun. Why y'all? This is not fun. I got a damn two by four in my back seat. You know, I think this. I think this some racial shit too. That's what this is. Little kids are running away from it. Oh my! I'm glad y'all find this funny. Okay. You're probably on the steering wheel too, don't you? Oh, all right, all right.
 
-[02:09:11] Unknown Speaker 19:  
+[02:09:11] Unknown Speaker 19 (recording):  
 How long does it look like it's been sitting there?
 
 [02:09:13] Phone caller 22 (recording):  
 Steve! right.
 
-[02:09:14] Unknown Speaker 19:  
+[02:09:14] Unknown Speaker 19 (recording):  
 How how long does it look like it's been sitting there?
 
 [02:09:14] Phone caller 22 (recording):  
 Steve is coming off of it, okay. Steve, Steve is coming off of it.
 
-[02:09:21] Unknown Speaker 19:  
+[02:09:21] Unknown Speaker 19 (recording):  
 Yes. He's gonna be there that long now,
 
 [02:09:28] Phone caller 22 (recording):  
 Huh? I am taking this. It's a fresh turn.
 
-[02:09:32] Unknown Speaker 19:  
+[02:09:32] Unknown Speaker 19 (recording):  
 Okay. What you need to do is you need to bring that turn back, and we'll match it up. We got to line up. We'll match it up with the with the other turns that we have.
 
 [02:09:42] Phone caller 22 (recording):  
 Well, what you need to do is learn how to use a toilet.
 
-[02:09:46] Unknown Speaker 19:  
+[02:09:46] Unknown Speaker 19 (recording):  
 Say you're not going to bring the shirt back to me.
 
 [02:09:48] Phone caller 22 (recording):  
 No, you know what?
 
-[02:09:49] Unknown Speaker 19:  
+[02:09:49] Unknown Speaker 19 (recording):  
 This a sample.
 
 [02:09:50] Phone caller 22 (recording):  
 No, I'm starting to like it.
 
-[02:09:54] Unknown Speaker 19:  
+[02:09:54] Unknown Speaker 19 (recording):  
 Gonna keep it as a fact.
 
 [02:09:55] Phone caller 22 (recording):  
 I'm going to keep it because it's a nice look. You know what? It's a nice conversation piece.
 
-[02:10:00] Unknown Speaker 19:  
+[02:10:00] Unknown Speaker 19 (recording):  
 Okay, cool.
 
 [02:10:01] Phone caller 22 (recording):  
 Okay. Thanks, man.
 
-[02:10:02] Unknown Speaker 19:  
+[02:10:02] Unknown Speaker 19 (recording):  
 Ah, thanks, boss.
 
 [02:10:05] Art Bell:  
@@ -4076,69 +4076,69 @@ What?
 [02:37:52] 911 caller 27 (recording):  
 This isn't really an emergency, but it is sort of one to this little old lady. I've been terribly upset, and I thought the only thing I could do-I don't think of sleep pills and all of that-I went out and bought myself a couple of small bottles of beer. I thought that would relax me.
 
-[02:38:08] Unknown Speaker 26:  
+[02:38:08] Unknown Speaker 26 (recording):  
 What's the problem?
 
 [02:38:10] 911 caller 27 (recording):  
 The problem is I can't open the bottle. Could you send a man over, and I'll be downstairs and have him open the bottle.
 
-[02:38:17] Unknown Speaker 26:  
+[02:38:17] Unknown Speaker 26 (recording):  
 Okay, now wait a minute. Okay, wait a minute. Am I correct that you can't sleep? So you went out and bought two bottles of beer and you want a policeman to come by and open them for you?
 
 [02:38:28] 911 caller 27 (recording):  
 Yes, please, because I don't have any equipment here that seems to handle that kind of a top, and I I have never gone in. I think I had a ketchup bottle once and a neighbor broke the top off. Oh,
 
-[02:38:41] Unknown Speaker 26:  
+[02:38:41] Unknown Speaker 26 (recording):  
 Well, listen, I'm going to get you someone out there to open those beer bottles. Well, you just stay in your apartment, then, and I'll send him up to the apartment. What's your phone number?
 
 [02:38:50] 911 caller 27 (recording):  
 Well, I take a look at it. It's a new one and I don't remember it very well. Well, if I can hardly see it, it's all blotted and blurred. It looks like a I can't see it without a magnifying.
 
-[02:39:02] Unknown Speaker 26:  
+[02:39:02] Unknown Speaker 26 (recording):  
 Okay, you can't see it without a magnifying glass. That's okay that I don't know your phone number now.
 
 [02:39:08] 911 caller 27 (recording):  
 Well, it looks like it. It's it has been put in by the operator or the one that put the phone in, and it's down below and that is was it. And then they put another one on the top and it's sort of overblurred. I'm sorry, Paul.
 
-[02:39:22] Unknown Speaker 26:  
+[02:39:22] Unknown Speaker 26 (recording):  
 That's okay. I'll just get it.
 
 [02:39:25] 911 caller 27 (recording):  
 I'm cold sober and I.
 
-[02:39:27] Unknown Speaker 26:  
+[02:39:27] Unknown Speaker 26 (recording):  
 I know you are.
 
 [02:39:28] 911 caller 27 (recording):  
 Yeah, and I don't have any any bad intent or anything. I just want to be able to go to sleep.
 
-[02:39:34] Unknown Speaker 26:  
+[02:39:34] Unknown Speaker 26 (recording):  
 I know. Well, we'll get you in and out there. Don't open that beer bottle.
 
 [02:39:37] 911 caller 27 (recording):  
 Thank you.
 
-[02:39:38] Unknown Speaker 26:  
+[02:39:38] Unknown Speaker 26 (recording):  
 You're welcome. Uh-huh.
 
 [02:39:39] 911 caller 27 (recording):  
 Shall I hang up?
 
-[02:39:40] Unknown Speaker 26:  
+[02:39:40] Unknown Speaker 26 (recording):  
 Yes.
 
 [02:39:40] 911 caller 27 (recording):  
 Okay. Okay.
 
-[02:39:41] Unknown Speaker 26:  
+[02:39:41] Unknown Speaker 26 (recording):  
 Bye-bye.
 
-[02:39:45] Unknown Speaker 27:  
+[02:39:45] Unknown Speaker 27 (recording):  
 Affirmative.
 
 Who are you calling? To affirmative. It's the elderly female. The female
 
-[02:39:51] Unknown Speaker 27:  
+[02:39:51] Unknown Speaker 27 (recording):  
 What? Charlie. She has been okay. Per the lieutenant, we prefer not to give the code out on there. Okay.
 
 [02:40:05] Leland Gregory:  
