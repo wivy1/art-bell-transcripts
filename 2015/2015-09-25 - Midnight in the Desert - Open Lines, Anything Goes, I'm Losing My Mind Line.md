@@ -1913,7 +1913,7 @@ Oh yeah, and I'm really looking forward to that.
 So am I. They should have me on.
 
 [01:37:53] Caller 23 (Amy):  
-I think so. Anyway, I'm Dyna X on BellGab, and I do the Art's Charts. Well, you have Art's Parts, and you got Art's Tarts tonight, and now you have Art's Charts. I keep track of your bumpers.
+I think so. Anyway, I'm Dyna-X on BellGab, and I do the Art's Charts. Well, you have Art's Parts, and you got Art's Tarts tonight, and now you have Art's Charts. I keep track of your bumpers.
 
 [01:38:08] Art Bell:  
 You know that actually changed my entire mood when I saw that.
