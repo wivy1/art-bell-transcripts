@@ -2087,16 +2087,16 @@ Kept their license.
 Yeah, that really is a big victory, actually.
 
 [02:08:13] George Carlin:  
-Yeah, and it's funny they'll just carve. See, they'll just define it any way they want to get what they need, what they think they need. But it's so absurd. I mean, I just read Newsweek, and it's got a story about John McCain, and it says how he said " f blank blank blank why blank blank blank." Now there it is in plain black and white. They didn't say the two words, but it's clear what they meant, and every reader was intended to know what they meant. Of
+Yeah, and it's funny they'll just carve. See, they'll just define it any way they want to get what they need, what they think they need. But it's so absurd. I mean, I just read Newsweek, and it's got a story about John McCain, and it says how he said " f blank blank blank why blank blank blank." Now there it is in plain black and white. They didn't say the two words, but it's clear what they meant, and every reader was intended to know what they meant.
 
 [02:08:38] Art Bell:  
-Course.
+Of course.
 
 [02:08:38] George Carlin:  
 So apparently, knowing what he said wouldn't hurt you or corrupt you morally.
 
 [02:08:43] Art Bell:  
-But but actually hearing
+But but actually hearing it.
 
 [02:08:44] George Carlin:  
 It. But to print the actual letters would somehow violate something. This is how how simple minded and how thin this philosophy is of censoring. And other places probably wouldn't say the " f blank blank blank." They just say blank or expletive, and there's no real standard for this. It's all haphazard, and it's all based on religious fear, guilt, and superstition.
