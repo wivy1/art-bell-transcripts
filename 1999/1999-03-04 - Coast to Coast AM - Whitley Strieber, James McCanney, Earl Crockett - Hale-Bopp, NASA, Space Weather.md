@@ -554,7 +554,13 @@ Explain this one, Hurricane Gilbert. Remember Hurricane Gilbert? Had it was I be
 Oh yeah,
 
 [00:31:53] Whitley Strieber:  
-Went all the way up into the stratosphere, farther than any storm cells they had ever seen. It was an extremely unusual situation. What does that mean? Does that have anything to do with what you're talking about?
+Went all the way up into the stratosphere, farther than any storm cells they had ever seen. It was an extremely unusual situation.
+
+[00:32:01] Art Bell:  
+What does that mean?
+
+[00:32:02] Whitley Strieber:  
+Does that have anything to do with what you're talking about?
 
 [00:32:04] James McCanney:  
 Well, the fact is that the sun has pumped up electrically, and that filters down through our five layers of magnetic field, and it's pumping up our ionosphere to level above normal, and
