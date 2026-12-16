@@ -1750,7 +1750,7 @@ Probably could have landed, physically landed, anywhere where the elevation was 
 [02:29:43] David John Oates:  
 And now we have a future tense reversal that says, "I will share the lie." I will share the lie. I will share the lie. Okay. I will share the lie. A little bit fast. But so that's Matthew Golombek back again, the project scientist. Right, and it's a you know it's a future tense projection. I will share or continue to agree to or be a part of the lie, whatever the lie is. And I've got some other reversals here that are just amazing. And let me and this the next few I'm going to need help with on these. I don't even pretend to know what some of these mean. Here is one talking about. Let's just talk about the airbag detracting the airbag.
 
-[02:30:32] NASA briefing (recording):  
+[02:30:32] Donna Shirley (recording):  
 Try to deploy the rover ramps, but the rover team and the pedal team, the mechanical team, and the airbag team have looked at it very very carefully, and they've concluded that the safe thing to do is to attempt this additional retraction now.
 
 [02:30:48] David John Oates:  
@@ -1768,7 +1768,7 @@ Yes.
 [02:31:54] David John Oates:  
 Okay, we'll do it one more time. Let me go brain, let me. What brain? I mean, what is she talking about? I have no idea. I have no idea either. Let me play you one more reversal about the brain. This is a word I've never ever heard before on any of the Mars that I've done. So let's run this one
 
-[02:32:19] NASA briefing (recording):  
+[02:32:19] Donna Shirley (recording):  
 As well. There may be some rocks that are entrained in the airbag, and we may pull them in if they're free. But that doesn't represent a problem for us.
 
 [02:32:27] David John Oates:  
@@ -1825,7 +1825,7 @@ All right. Well, why don't you go and do those, and then I've got a thought.
 [02:36:36] David John Oates:  
 Okay. All right. Here we go. I'm talking about. Here is Jacob. Jacob. I can't even pronounce his last name. The Mars manager talking about the reason why they didn't deploy the rear ramp. I
 
-[02:36:51] NASA briefing (recording):  
+[02:36:51] Jacob Matijevic (recording):  
 Should tell you activity that was conducted tonight. That was the reason why we didn't deploy the rear ramp. Otherwise, the images that we did get of the rear,
 
 [02:37:00] David John Oates:  
