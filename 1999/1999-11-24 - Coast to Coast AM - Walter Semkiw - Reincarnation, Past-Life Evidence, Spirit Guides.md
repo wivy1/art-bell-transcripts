@@ -776,13 +776,7 @@ I'll give you. Later on, I can give you a specific example.
 You looking forward to another life with your ex?
 
 [01:01:58] Walter Semkiw:  
-Oh, I mean, I
-
-[01:02:01] Art Bell:  
-Still
-
-[01:02:01] Walter Semkiw:  
-Love her in many ways.
+Oh, I mean, I still love her in many ways.
 
 [01:02:03] Art Bell:  
 I see. Okay. Well. All right.
