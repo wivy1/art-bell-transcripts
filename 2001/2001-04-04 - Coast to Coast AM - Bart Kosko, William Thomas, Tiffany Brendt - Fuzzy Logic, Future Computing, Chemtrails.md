@@ -1253,10 +1253,10 @@ The bifurcation of consciousness. It's a real issue that we'll have to face some
 That's right.
 
 [01:08:04] Bart Kosko:  
-The cheapest computer has a backup, and so as you back up, would you like just to back up your last year or two of brain thought? Something you don't know.
+The cheapest computer has a backup, and so as you back up, would you like just to back up your last year or two of brain thought?
 
 [01:08:12] Art Bell:  
-I probably wouldn't go for the last year or two, but there would be segments. Yes, I pick out segments and I'd say let's have.
+I don't know. I probably wouldn't go for the last year or two, but there would be segments. Yes, I pick out segments and I'd say let's have a look at it.
 
 [01:08:17] Bart Kosko:  
 Wouldn't it be fun just to relive the best moments and the worst moments of your life in very vivid will?
