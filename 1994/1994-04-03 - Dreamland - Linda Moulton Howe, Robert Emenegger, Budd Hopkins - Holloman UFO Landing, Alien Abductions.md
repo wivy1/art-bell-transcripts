@@ -1441,7 +1441,13 @@ All right. Well, that has to be the end of that too. Thank you very much, caller
 Thank you.
 
 [01:46:22] Art Bell:  
-And Bud, we're going to have to take a break here at the bottom of the hour. Do you have any quick comments on what he said? No. We'll be when we come back. All right, very good. We'll do that indeed at that time. You're listening to the CBC Radio Network. Want to remind everybody, for copies of this program, you can call at any time, 24 hours a day. Area code 503-664-7966, 503-664-7966. Sorry to make it. Where are you?
+And Bud, we're going to have to take a break here at the bottom of the hour. Do you have any quick comments on what he said?
+
+[01:46:27] Budd Hopkins:  
+No. We'll be when we come back.
+
+[01:46:30] Art Bell:  
+All right, very good. We'll do that indeed at that time. You're listening to the CBC Radio Network. Want to remind everybody, for copies of this program, you can call at any time, 24 hours a day. Area code 503-664-7966, 503-664-7966. Sorry to make it. Where are you?
 
 [01:46:58] Caller 15:  
 I'm in Gig Harbor.
