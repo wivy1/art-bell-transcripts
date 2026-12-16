@@ -280,7 +280,7 @@ Go find the political stuff, the very clear political stuff for me. My favorite 
 [00:22:54] David John Oates:  
 Okay, this is a classic one. This is Bill Clinton's inauguration and his first term. It's not Bill Clinton talking, but it's you know it's someone. It's just the announcer, and the particular thing is notice carefully what he says about the outgoing Bush administration.
 
-[00:23:37] Announcer (recording):  
+[00:23:37] Wendell Ford (recording):  
 Warmly welcomes in a new one as William Jefferson Clinton takes office as the forty-second president of the United States.
 
 [00:23:38] David John Oates:  
@@ -292,7 +292,7 @@ Oh no, we are gracious goodbye.
 [00:23:43] David John Oates:  
 Let me just run that that key section again.
 
-[00:23:47] Announcer (recording):  
+[00:23:47] Wendell Ford (recording):  
 A gracious goodbye to an outgoing administration.
 
 [00:23:51] David John Oates:  
@@ -304,7 +304,7 @@ All right, what David's doing is he's reversing these at three speeds. The first
 [00:24:19] David John Oates:  
 Right, and I've just got a little amusing thing at the end. I've got some echo on the your fire just for effect. So let's just run this.
 
-[00:24:27] Announcer (recording):  
+[00:24:27] Wendell Ford (recording):  
 Today our nation bids a gracious goodbye to an outgoing administration.
 
 [00:24:39] David John Oates:  
