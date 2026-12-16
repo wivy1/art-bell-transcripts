@@ -1028,7 +1028,7 @@ And met with Linda Moulton Howe at Kirtland Air Force Base. His name is Falcon. 
 Incredible. Hold on just a moment. We'll be right back to you. Doctor Rod Lewis is with us. He's our guest. We'll be right back.
 
 [01:44:07] Art Bell:  
-Top of the morning, everybody. We're interviewing Dr. Rod Lewis, director of the Network for Scientific Intelligence, and the editor and publisher of NSI's periodicals, the CE Chronicles. He's responding in part to an interview we did last hour, subject remote viewing, and we are continuing along with that. Now we may get the phone lines open this half hour, coming up shortly. All right, back now to Dr. Rod Lewis. Dr. Lewis, are you there?
+Top of the morning, everybody. We're interviewing Dr. Rod Lewis, director of the Network for Scientific Intelligence, and the editor and publisher of NSI's periodical, the *CE Chronicles*. He's responding in part to an interview we did last hour, subject remote viewing, and we are continuing along with that. Now we may get the phone lines open this half hour, coming up shortly. All right, back now to Dr. Rod Lewis. Dr. Lewis, are you there?
 
 [01:44:42] Dr. Rod Lewis:  
 Yes, I am.
