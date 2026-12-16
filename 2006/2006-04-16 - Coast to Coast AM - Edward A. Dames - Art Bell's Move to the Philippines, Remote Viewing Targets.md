@@ -1010,10 +1010,10 @@ There's more to it than that.
 Well, that's that's quite enough. You're sticking your neck out pretty far on that. X marks the spot, huh? So, what about the timeline part of this? I mean, suppose you get a big crowd out there waiting, and
 
 [01:19:15] Edward A. Dames:  
-Well, actually, we don't have that down. We just have the next down, and you can average if one averages the the time, the average time between one circle and another. It's usually no more than in North America. It's usually no more than let's say weeks or a month. Now, many times there are crop circles formed, but the farmers don't want their their crops trampled down, so they they never say anything about
+Well, actually, we don't have that down. We just have the next down, and you can average if one averages the the time, the average time between one circle and another. It's usually no more than in North America. It's usually no more than let's say weeks or a month. Now, many times there are crop circles formed, but the farmers don't want their their crops trampled down, so they they never say anything about that.
 
 [01:19:38] Art Bell:  
-That. That's right. Yes, I do.
+That's right. Yes, I do.
 
 [01:19:40] Edward A. Dames:  
 And other times the crops aren't just simply not found. The circles are not found. But let me let me give you my my modus modus operandi behind this. It's really important, instead of just for a cute, entertaining thing.
@@ -2225,7 +2225,7 @@ Very true.
 [02:25:17] Art Bell:  
 All right, thank you very much for the call.
 
-[02:25:18] Unknown Speaker 2:  
+[02:25:18] Edward A. Dames:  
 It's a brave new world.
 
 [02:25:20] Art Bell:  
