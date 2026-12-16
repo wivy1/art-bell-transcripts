@@ -890,7 +890,10 @@ Dan thought you should.
 Dannion said, " He said Robert, it's time to come out with this." And when he was in Egypt, and he called me back, and I think that's when he contacted you. And then he got the affirmations that he needed from Zahi, who's probably looking for me at this very moment,
 
 [01:14:12] Art Bell:  
-Figuring that you're a thief that I took
+Figuring that you're a thief.
+
+[01:14:14] Robert Ghost Wolf:  
+That I took this stuff from Egypt.
 
 [01:14:15] Robert Ghost Wolf:  
 Yeah, yeah.
