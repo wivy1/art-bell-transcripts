@@ -561,58 +561,58 @@ Good night, Tom. There you have it, folks. There's the experience of one man in 
 
 And so, before I said what I said last week, Amateur Radio Newsline, which is an interesting organization that does you know reports of interest to amateur radio operators, and then it's played back on repeaters and on the air in various places, they called me and they interviewed me. Usually, it's the other way around. I'm usually giving interviews. In this case, they interviewed me on the subject of BPL, this horrid onrushing phantasm of, in my opinion, noise-making technology. Anyway, they interviewed me, and so I thought it might be interesting to play that interview for you. Here it is in its entirety.
 
-[00:30:09] Newsline Announcer:  
+[00:30:09] Newsline Announcer (recording):  
 Amateur Radio Newsline Report Number 1389, with the release date of Friday, March 26, 2004. To follow in five, four, three, two, one. The following is a QST. A popular talk show host says no to BPL, and React gives its support to the Amber Alert system. Find out the details on Amateur Radio Newsline Report Number 1389 coming your way right now
 
-[00:30:34] Jeff Clark:  
+[00:30:34] Jeff Clark (recording):  
 From around the world. This is Newsline, Amateur Radio's independent on-the-air news and bulletin service. Now from Charleston, West Virginia, with Jim Damron, N8TMW. I'm Jeff Clark K8JAC. Well, if it did not know before, a large portion of the American public is now keenly aware of the danger that broadband over power line internet access poses to the nation's emergency communications infrastructure. And you can thank radio talk show host Art Bell W6OBB and ARRL president Jim Haynie, W5JBP for bringing much of it to everyone's attention. Amateur Radio Newsline's Mark Abramowicz, NT3V had an opportunity to speak with the internationally famous radio talker and has the rest of the story.
 
-[00:31:18] Mark Abramowicz:  
+[00:31:18] Mark Abramowicz (recording):  
 From the high desert of the Great American Southwest, a call to arms has been sounded. From his home base in Pahrump, Nevada, W6 Oscar Bravo Bravo, better known to millions of commercial radio listeners is Art Bell has called on America to stand up and fight what he charges is the greatest threat to the nation's security. Broadband over power line, Bell charges BPL will cripple the nation's emergency communications backbone, striking at the heart of homeland security. Bell picked up the charge against BPL during his radio show broadcast Saturday, March 20th, in which he introduced ARRL president Jim Haynie, W5 Juliet Bravo Papa to his audience. Haynie and Bell pointed out the BPL interference threat extends far beyond the amateur bands. Both Haynie and Bell warn that many police and fire companies, federal disaster agencies, and the FBI and military would be rendered helpless if BPL is rolled out across the nation. Bell says he's especially worried about the potential of another major attack against the United States and what BPL would do to our nation's ability to communicate.
 
-[00:32:21] Art Bell:  
+[00:32:21] Art Bell (recording):  
 Emergency communications, my God! Aircraft, amateur radio, FEMA, any other emergency agencies that are going to have to rely on HF communications. We certainly can't depend on satellites. As a matter of fact, if we should get into a conflict, some sort of major conflict, the satellites will be the very first thing that will go. And minus satellites for communications, we're dependent on the good old-fashioned shortwave bands, VHF, UHF, the whole schmear, to keep our nation talking. And in a time of national emergency, we need to be able to talk to each other.
 
-[00:33:02] Mark Abramowicz:  
+[00:33:02] Mark Abramowicz (recording):  
 Bell says he's appalled at the behavior of the Federal Communications Commission. He says they're acting like cheerleaders instead of regulators. He charges corporate greed is driving BPL and ignoring the studies showing the technology, as proposed on the HF bands, won't work without causing massive interference.
 
-[00:33:18] Art Bell:  
+[00:33:18] Art Bell (recording):  
 I've always had the deepest respect for the Federal Communications Commission. However, I think that in recent years there have been a lot of changes at the FCC that include the fact that there aren't so many engineers at the commission any longer, but there are a lot of bureaucrats.
 
-[00:33:36] Mark Abramowicz:  
+[00:33:36] Mark Abramowicz (recording):  
 Bell says he believed after reading the Federal Emergency Management Agency's assessment of BPL that the findings would have been enough to shut it down.
 
-[00:33:43] Art Bell:  
+[00:33:43] Art Bell (recording):  
 The FEMA filing was very strong. They essentially said, "Look, our receivers and transmitters are not going to be able to function with BPL in place." And they specified the power levels they would have to go to continue to communicate. And suggested the taxpayers can't, wouldn't be able to afford such changes. So with that kind of filing, frankly, when it came out, I thought BPL was dead. Boy, was I wrong!
 
-[00:34:12] Mark Abramowicz:  
+[00:34:12] Mark Abramowicz (recording):  
 After doing more research, Bell says he decided to take the case to his listeners, and he says the only way to do it is to point out the risk to their safety.
 
-[00:34:19] Art Bell:  
+[00:34:19] Art Bell (recording):  
 I don't think we're going to combat it by saying save ham radio. The public doesn't care enough, and I'm sorry to have to say that, but that's what I believe. I love ham radio. It's been my life. I've been ham since I was 12, but the greater, larger American public just doesn't care enough about ham radio. And if they think they can, you know, plug in their computer to the wall and have instant internet, that's a more attractive idea to them than the guy down the block with a tower in the air.
 
-[00:34:48] Mark Abramowicz:  
+[00:34:48] Mark Abramowicz (recording):  
 Bell says his mission is clear.
 
-[00:34:50] Art Bell:  
+[00:34:50] Art Bell (recording):  
 Do a radio program on 500 radio stations nationwide, including the top 50 markets in the U.S. And I'm going to do everything I can to drive this home as hard as I can that communications, and certainly ham radio, is part of that emergency communications chain. There's no question about that. But emergency communications across the board are threatened by BPL.
 
-[00:35:14] Mark Abramowicz:  
+[00:35:14] Mark Abramowicz (recording):  
 Bell says all hams need to wake up and heed his call to action.
 
-[00:35:18] Art Bell:  
+[00:35:18] Art Bell (recording):  
 We have to get to the larger media in America, and as hams, we have to make the general public underline the word general public aware that our emergency communications are threatened. The American public remembers 9/11. The American public knows what the continuing threat is. We've declared war against terrorism, and why would we want to turn around and cripple our effective ability to wage war? And that's exactly what BPL is going to do.
 
-[00:35:54] Mark Abramowicz:  
+[00:35:54] Mark Abramowicz (recording):  
 Bell says if energized with information about BPL's risk to national security, millions of Americans can quickly become allies.
 
-[00:36:02] Art Bell:  
+[00:36:02] Art Bell (recording):  
 We need to get the word out to the general public and begin to have them write to their congressman, their senator, and that's the only approach that I see at this point with a juggernaut that is presently underway from the Federal Communications Commission and the industry. The only way we're going to stop it is to make the general public aware of the threat.
 
-[00:36:21] Mark Abramowicz:  
+[00:36:21] Mark Abramowicz (recording):  
 Bell says there are other issues, including interference to TV channels two through six, residual noise to the AM radio bands, and virtual loss of CB bands used by the many truckers who listen to his show. He says there are also privacy issues, especially the potential of the government and large companies to track people and their habits and choices on a BPL system. For the Amateur Radio Newsline, I'm Mark Abramowicz, NT3V in Philadelphia.
 
-[00:36:47] Jeff Clark:  
+[00:36:47] Jeff Clark (recording):  
 Bell currently hosts the weekend edition of Coast to Coast AM. He also indicates that his presentation on Saturday, March the 20th, was only round one. He's lining up other guests to talk about the BPL issues in the near future. To find out when, keep checking the show's website at `www.coasttocoastam.com`.
 
 [00:37:04] Art Bell:  
