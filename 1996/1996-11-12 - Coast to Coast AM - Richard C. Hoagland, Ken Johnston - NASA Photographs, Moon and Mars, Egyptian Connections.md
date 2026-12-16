@@ -702,10 +702,10 @@ And it looks as if, and that's what Ken provided as provided and will do across 
 The masons. All right, hold it right there, gentlemen. Also, if anybody saw the CNN piece that aired about twelve o five central time on Richard C. Hoagland, I would appreciate it. Facts outlining exactly what they said. My fax number is seven o two seven two seven eight four nine nine. We'll be right back with the brotherhood.
 
 [01:26:03] Richard C. Hoagland:  
-We have made a stunning major political breakthrough. Is that we now can discuss things that are not interpretive. They don't require a scientific discipline. they don't require the ability to see structures on the moon or on Mars. I
+We have made a stunning major political breakthrough. Is that we now can discuss things that are not interpretive. They don't require a scientific discipline. they don't require the ability to see structures on the moon or on Mars.
 
 [01:26:21] Art Bell:  
-Understand where you're going and why you're going. Yes.
+I understand where you're going and why you're going. Yes.
 
 [01:26:23] Richard C. Hoagland:  
 Yeah. What they what we now have is an unequivocal, undebatable set of historical reference points. I.e., when we landed various places, we have an undeniable roster of people who participated in these events. We have a pattern to these events, which is straight out of the most ancient traditions on this planet, i.e., ancient Egypt. And we have a brotherhood of identified fraternal members, orders, people who are, you know, in in the family, so to speak, Who are identified as belonging to an organization that has maintained these Egyptian traditions, going back as Ken said. Now the current research extends it back to the so-called sons or followers of Horus themselves. We've got all the pieces of the puzzle, and we now know that people like Buzz Aldrin was and is a 32nd degree Mason. That he was frenetic about losing his Masonic ring before his flight. We know in his own words he conducted a ceremony 33 minutes after landing, while Isis, i.e. Osiris, was 19.5 degrees above the eastern horizon. to someone or something there in the lunar module with Neil Armstrong on the moon. We know he took the flag of the what is it? Southern. Give me the title, Ken. Right, it's the Supreme Council of the 33rd degree of the Southern Jurisdiction of
@@ -880,13 +880,10 @@ No, it's not hearsay. It's not hearsay.
 It's
 
 [01:40:45] Art Bell:  
-It's eyewitness evidence. It's first person caller. At least give it that. He's saying here's what occurred. I
-
-[01:40:53] Caller 1:  
-Have
+It's eyewitness evidence. It's first person caller. At least give it that. He's saying here's what occurred.
 
 [01:40:53] Richard C. Hoagland:  
-The tape of the first interview. They've never come and done a follow up story. Okay, so Pat Robertson has passed around memos saying that we will never darken their door again. This reporter was forbidden from coming to Goddard to NASA to cover our presentation there. Now, this is one individual. I'm not saying that Pat Robertson speaks for Christians. I'm just Pat Robertson as an influential person who ran for president has a political perspective, which may or may not be theologically influenced, and he doesn't like this data.
+I have the tape of the first interview. They've never come and done a follow up story. Okay, so Pat Robertson has passed around memos saying that we will never darken their door again. This reporter was forbidden from coming to Goddard to NASA to cover our presentation there. Now, this is one individual. I'm not saying that Pat Robertson speaks for Christians. I'm just saying that Pat Robertson, as an influential person who ran for president has a political perspective, which may or may not be theologically influenced, and he doesn't like this data.
 
 [01:41:22] Caller 1:  
 Wait a minute. Let me speak for myself then, as a born again Christian. Well, that's it. That's different. Okay, I, I am not afraid of any discovery that you supposedly have. You come on this program, you come with conjecture, as even Art has said. I want the evidence. I'm not afraid. I'm not living in 1500s or the 1400s where we thought we were the center of the universe and the sun revolved around us. I'm not afraid to know what you consider to be the truth. Good. I'm very glad you understand. Let me ask you questions. Let me ask a couple questions. Have you read? Have you read Monuments? I have read monuments, but let me ask you this question: Why don't you come on this program with some something more than conjecture, some proof? You're out there in the wind, coming with all this this this whatever you want to call it theory, these conspiracy issues about Kennedy and stuff that he's gone because he may have had the truth or been on to it. Come on. His father was a bootlegger who was involved in in illegal transportation of alcohol, and and he built an empire that was not based on based on corruption. And and you're gonna is that what you're trying to say the Mason Masonry movement is about? I didn't say it. Well, you said that Kennedy disappeared because he was on to something. He was on to the great discovery, and he was trying to rebuild what was lost in ancient Egypt. Have Have you been following the
