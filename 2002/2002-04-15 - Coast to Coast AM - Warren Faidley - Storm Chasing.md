@@ -2867,10 +2867,10 @@ If it's over water, it could be a blue tornado.
 Well, yeah, land water spouts. I you know I've got pictures here of them over water, and they are actually kind of blue. But that may just be the background and the contrast that makes them look that way.
 
 [03:50:36] Art Bell:  
-It could be. Listen, what a pleasure it has been to have you on the program. Everybody should go visit your website. Tell them what it
+It could be. Listen, what a pleasure it has been to have you on the program. Everybody should go visit your website. Tell them what it is.
 
 [03:50:45] Warren Faidley:  
-Is. `www.stormchaser.com`. Really, real easy to remember.
+`www.stormchaser.com`. Really, real easy to remember.
 
 [03:50:48] Art Bell:  
 It sure is, and it's a wonderful website to explore. And you're going to end up bookmarking part of it, Warren. Thank you for being here. Good luck, and listen, listen. Since you've got a cell phone, one of these when you're out there and you're really into something hot. Let's arrange a way for you to get through to me.
