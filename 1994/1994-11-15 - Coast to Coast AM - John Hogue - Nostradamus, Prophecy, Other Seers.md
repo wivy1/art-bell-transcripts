@@ -192,7 +192,7 @@ John, can you hold through the break here? Stand by. We'll be right back to you,
 [00:28:26] Art Bell:  
 My guest is John Hogue. He is none other than the world's leading expert on Nostradamus, on prophets in general, and he'll be back in just a moment. And I know John's listening right now, so I've already got a fax. By the way, if you want to send a faxed question in, you can begin those now. And this is the question, and I'll let John think about it as we take care of the commercial continuity here.
 
-I purchased John Hogue's 1987 book entitled Nostradamus and the Millennium back in 1988. I'd like to know what revisions the author would incorporate in a new book on the interpretations of Nostradamus's predictions in the seven years since this book was published. That's from AP in San Diego, and we'll get the answer to all that, AP, in just a moment.
+"I purchased John Hogue's 1987 book entitled Nostradamus and the Millennium back in 1988. I'd like to know what revisions the author would incorporate in a new book on the interpretations of Nostradamus's predictions in the seven years since this book was published." That's from AP in San Diego, and we'll get the answer to all that, AP, in just a moment.
 
 [00:31:44] Art Bell:  
 All right, as we begin this half hour, John, welcome back. Now, to the question with regard to your book and the seven years since you've written it, would you would you change anything?
