@@ -778,10 +778,10 @@ Priests. That's a wow because, Father, it just seems as though You know, in in b
 Well, I think it's a fact that the majority of priests, even traditional priests, know very little about the field, and I think, in a certain sense, want to keep away from it because you know it can be a little scary to deal with these things,
 
 [00:52:31] Art Bell:  
-Very scary, but but but still, it's so I don't know. In some way, intimately involved, you know. I just, I guess, I don't get it. I, I don't get
+Very scary, but but but still, it's so I don't know. In some way, intimately involved, you know. I just, I guess, I don't get it. I, I don't get it.
 
 [00:52:47] Rama P. Coomaraswamy:  
-It. I agree with you, but you know, there's so much for a priest to learn in the seminary that it's very easy for a certain area to be neglected, and this is one that often is. And I think your comments are very appropriate. Well,
+I agree with you, but you know, there's so much for a priest to learn in the seminary that it's very easy for a certain area to be neglected, and this is one that often is. And I think your comments are very appropriate. Well,
 
 [00:53:02] Art Bell:  
 I'm going to ask stupid questions, Father. I'm not a Catholic, so I'm probably going to ask stupid questions. But that did amaze me that that in seminary you would not cover that which you're trying to stay away from, that which essentially is the enemy, that which-that just astounds me. That's all.
