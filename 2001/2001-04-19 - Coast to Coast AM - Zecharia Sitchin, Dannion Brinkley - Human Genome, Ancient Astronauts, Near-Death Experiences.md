@@ -1694,7 +1694,7 @@ And then I could feel all the anguish.
 And you what you was that the first physical conscious?
 
 [02:02:03] Dannion Brinkley:  
-Once I saw my body because it was covered in a sheet. Then boom! I just read the paperwork that was at my feet. It was in a darkened room. I began to feel the feelings of my mom and my dad, Sandy, my brother, the people who had gathered because you know I was going to die. Nobody taking that much electricity. They didn't know what to do. I was paralyzed. I was in more pain. I didn't, you know. I mean, I went on like this for days, Art. It wasn't you know just twenty minutes. So yeah,
+Once I saw my body because it was covered in a sheet. Then boom! I just read the paperwork that was at my feet. It was in a darkened room. I began to feel the feelings of my mom and my dad, Sandy, my brother, the people who had gathered because you know I was going to die. Nobody taking that much electricity. They didn't know what to do. I was paralyzed. I was in more pain. I didn't, you know. I mean, I went on like this for days, Art. It wasn't, you know, just twenty-eight minutes. So yeah,
 
 [02:02:34] Art Bell:  
 I hear you. So back in the body.
