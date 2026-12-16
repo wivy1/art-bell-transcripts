@@ -476,10 +476,10 @@ Oh, but wait! No, the signal coming from that satellite would be coming at rough
 Light and gravity both would take eight minutes to arrive at the satellite, and so we would have basically no notice at all.
 
 [00:53:41] Art Bell:  
-Not even enough time to go. Oh, damn.
+Not even enough time to go, "Oh, damn."
 
 [00:53:44] Michio Kaku:  
-Nope. Something. Not even enough time for that.
+Nope. Not even enough time for that.
 
 [00:53:49] Art Bell:  
 All right, we're going to talk a fair amount tonight, I guess, about Einstein. Your book is about Einstein.
