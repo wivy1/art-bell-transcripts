@@ -1370,7 +1370,7 @@ Oh, I want to add something about the diamonds too.
 Okay, because I just looked it up at the break, and the company there are two companies. One is Gemesis in Florida, and the other is Apollo on the Northeast coast, as I mentioned. And they are cranking out this stuff right now. This summer, they started manufacturing these diamonds, and it is a process where you have intense heat and energy put around a sliver of diamond, and then they throw in carbon, and you end up with a much larger diamond. And what the Russians did was to make the process low energy consumption and therefore very cheap. And they brought the stuff, the machines from Russia, over to Florida, and they computerized them, and they're now cranking these things out. So
 
 [02:17:54] Art Bell:  
-It's happening right now. That's some news. Let me tell you, I've got a fast blast from Bob Donahue in Indianapolis, Indiana, and you know what he says? I'm a funeral director, Art, and I just heard about a company that creates diamonds out of family members of cremains, ashes. At this year's funeral directors convention, it's a new thing to market cremation and memorialize your loved one. You turn them into a diamond.
+It's happening right now. That's some news. Let me tell you, I've got a fast blast from Bob Donahue in Indianapolis, Indiana, and you know what he says? "I'm a funeral director, Art, and I just heard about a company that creates diamonds out of family members of cremains, ashes. At this year's funeral directors convention, it's a new thing to market cremation and memorialize your loved one. You turn them into a diamond."
 
 I don't know whether to laugh or cry.
 
