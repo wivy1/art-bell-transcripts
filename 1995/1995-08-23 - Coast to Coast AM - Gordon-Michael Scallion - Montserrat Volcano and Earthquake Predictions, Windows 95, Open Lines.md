@@ -605,7 +605,7 @@ Hey, great. Hey, I just wanted to make a comment to you. Been trying to get thro
 Yes, sir.
 
 [01:11:52] Caller 11 (Aaron):  
-And on your newsletter, I'm just kind of curious if it's at all conceivable to put in Braille for the people. I mean, I'm sure the sightless people won't literally get their hands.
+And on your newsletter, I'm just kind of curious if it's at all conceivable to put in Braille for the people. I mean, I'm sure the sightless people can literally get their hands on it.
 
 [01:12:04] Art Bell:  
 All right, I've already talked to the network about this, and I I think no, it is not conceivable to put it in Braille. But what we are going to do is to issue an audio tape version of the newsletter.
