@@ -1636,7 +1636,7 @@ No, that's. I mean. I mean, we have spent easily, as we mentioned before, too mu
 Right.
 
 [01:52:25] Brendan Cook:  
-We were spending four or five hundred dollars a month in bandwidth trying to put this stuff out there.
+We were spending $400 or $500 a month in bandwidth trying to put this stuff out there.
 
 [01:52:29] Art Bell:  
 I believe it.
