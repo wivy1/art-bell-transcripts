@@ -647,7 +647,7 @@ Fish, kelp, everything, and
 All of that came true.
 
 [00:39:40] Caller 11 (Darren):  
-Yes, above our table and only our table and the entire restaurant was a sea turtle painted on
+Yes, above our table and only our table in the entire restaurant was a sea turtle painted on the ceiling.
 
 [00:39:44] Art Bell:  
 All right, my friend.
