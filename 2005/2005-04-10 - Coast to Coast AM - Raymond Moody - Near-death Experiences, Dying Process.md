@@ -553,7 +553,7 @@ Well, as a matter of fact, yes, and within two weeks, Art, I can I can sit here 
 Yeah, I would have thought the opposite. I would have thought they'd have made the life of a young medical student who believed this kind of thing totally miserable.
 
 [01:13:22] Raymond Moody:  
-Well, you know, like I said, that's that's a better story. But the fact is, is quite otherwise. The matter of fact, just very shortly after I got to medical school, Claude Star Wright, who was one of my hematology professors, as I recall, he was the first one to telephone me and came over to my house to see me and talk about this because, you know, a lot of physicians were were seeing this right after Life After Life was published in 1975. I started getting letters from all over the country from physicians who had been finding this among their own patients. So,
+Well, you know, like I said, that's that's a better story. But the fact is, is quite otherwise. The matter of fact, just very shortly after I got to medical school, Claude-Starr Wright, who was one of my hematology professors, as I recall, he was the first one to telephone me and came over to my house to see me and talk about this because, you know, a lot of physicians were were seeing this right after Life After Life was published in 1975. I started getting letters from all over the country from physicians who had been finding this among their own patients. So,
 
 [01:14:04] Art Bell:  
 Sure,
