@@ -1924,10 +1924,10 @@ You said, you'd get
 Up walking around the room, acting out this dream.
 
 [01:54:55] Art Bell:  
-So then laughing is a physical activity that falls outside the realm, right? No,
+So then laughing is a physical activity that falls outside the realm, right?
 
 [01:55:03] Katia Romanoff:  
-I've always seen laughter in dreams and in sleep labs. Laughter would occur in one of the other stages of dreaming, not REM sleep.
+No, I've always seen laughter in dreams and in sleep labs. Laughter would occur in one of the other stages of dreaming, not REM sleep.
 
 [01:55:13] Art Bell:  
 Not REM sleep.
