@@ -472,7 +472,7 @@ Hi, there. This is Jeff in Mendocino, California, listening on KKOH 780 AM.
 Yes, sir.
 
 [02:03:00] Caller 1 (Jeff):  
-And after listening to let's see, Michio the other night, and actually an Art Bell Somewhere in Time from KKOX last night, along with tonight's program, there was an individual that Ian talked to last night who indicated that there was a clock that stopped at 8:15 two days before August 6 bombing at 8:15, and the rest of the clock stopped. So my question is, based on The Last Train from Hiroshima, the author of that book that was on with Ian last night, his comment in the other programs, could there have been such an explosion from that nuclear blast in Hiroshima that actually threw time into reverse gear, stopping that clock two days before the actual blast happened in our normal time frame?
+And after listening to let's see, Michio the other night, and actually an Art Bell Somewhere in Time from KKOH last night, along with tonight's program, there was an individual that Ian talked to last night who indicated that there was a clock that stopped at 8:15 two days before August 6 bombing at 8:15, and the rest of the clock stopped. So my question is, based on The Last Train from Hiroshima, the author of that book that was on with Ian last night, his comment in the other programs, could there have been such an explosion from that nuclear blast in Hiroshima that actually threw time into reverse gear, stopping that clock two days before the actual blast happened in our normal time frame?
 
 [02:03:55] Art Bell:  
 Okay.
