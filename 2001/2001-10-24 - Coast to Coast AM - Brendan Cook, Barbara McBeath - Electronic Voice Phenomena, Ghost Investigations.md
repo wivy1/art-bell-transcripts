@@ -1409,7 +1409,7 @@ Very strange quality to them.
 Very strange quality. Yes. Does that indicate to you all that it's hard to get through to the other side?
 
 [01:14:53] Barbara McBeath:  
-Yes, I've always related it to it sounding like someone speaking underwater. I think that it takes a very large amount of energy on their part to come through, and I think that's why one reason why we just get short little sentences instead of big long conversations with them.
+Yes, I've always related it to it sounding like someone speaking underwater. I think that it takes a very large amount of energy on their part to come through, and I think that's one reason why we just get short little sentences instead of big long conversations with them.
 
 [01:15:12] Art Bell:  
 Well, eventually, cell phones that sound very much at times like these voices will also improve and get clearer, so we can all have hope. What comes next?
@@ -1478,7 +1478,7 @@ Every day. Every day. Yeah. Every day. Every day.
 What do you think the implications are? In other words, if eventually this is taken up like crazy and people actually prove to themselves there is another side, another dimension, heaven or hell or whatever it is that we're communicating with here, what are the implications of that?
 
 [01:18:36] Brendan Cook:  
-Well, first of all, to get to the first part of that, and this something you may not be aware of, is ghost investigating, ghost hunting is actually becoming one of the largest hobbies in the U.S. right now.
+Well, first of all, to get to the first part of that, and it's something you may not be aware of, is ghost investigating, ghost hunting is actually becoming one of the largest hobbies in the U.S. right now.
 
 [01:18:51] Art Bell:  
 I'm not surprised.
@@ -1985,7 +1985,7 @@ I wouldn't imagine. I wouldn't imagine a ghost would look like that. I mean, I d
 Well, some of the ones we just heard sound like they'd look like that. All right, we'll break here at the bottom of the hour. You're listening to Electronic Voice Phenomena from the good people at GIS. I'm Art Bell.
 
 [01:50:51] Art Bell:  
-You are listening to Electronic Voice Phenomena, i.e. voices from the other side. Now you're free not believe that and think this is all hokey and a bunch of baloney, but it's done with rigorous control, tapes that have never had anything recorded on them, normal tape recorders with an external microphone to prevent machine noise, that sort of thing. Several tape recorders are carried by members of the GIS. The two members we have here, Brendan Cook and Barbara McBeath, and we'll get back to them in just a moment in much more electronic voice phenomena.
+You are listening to Electronic Voice Phenomena, i.e. voices from the other side. Now you're free not to believe that and think this is all hokey and a bunch of baloney, but it's done with rigorous control, tapes that have never had anything recorded on them, normal tape recorders with an external microphone to prevent machine noise, that sort of thing. Several tape recorders are carried by members of the GIS. The two members we have here, Brendan Cook and Barbara McBeath, and we'll get back to them in just a moment in much more electronic voice phenomena.
 
 [01:51:56] Art Bell:  
 Trudy in Sacramento, California, brings up an interesting point. She says, "I don't feel these are good voice clips. They just leave one confused about what's going on with the other side." Research and communication is still going on from the other side, so she firmly believes that. But she doesn't like the tone of these recordings because she says it confuses people about the other side. Well, we're not really here to, in my opinion, give you fluff. I mean, we're here to give you what it is they get, and this is what they're getting. I mean, if you listen to them, if anything, they argue the opposite argument that I do, and that apparently Trudy does too. They argue that these are not really evil spirits at all. However, I don't believe that. Some of these sound pretty evil to me. But you know, it does. I suppose it could confuse somebody about the nature of death and of life, or you know, continued consciousness following death. It could confuse people, couldn't it? Have you thought of that?
@@ -2246,10 +2246,10 @@ And another time at a place called Fort Douglas in Salt Lake City, Utah, where a
 What percentage of the time, you two, and I hate to pummel you with so many questions, but what percentage of the time are is whatever said responsive to something that you have said or thought versus whatever said having nothing to do or no context with regard to what you've said.
 
 [02:04:37] Brendan Cook:  
-You know, it'd probably be 30, 40 percent of the time it might be responding to a question or something that we've asked. You know,
+You know, it'd probably be 30, 40% of the time it might be responding to a question or something that we've asked. You know,
 
 [02:04:48] Art Bell:  
-But the rest of the time, 70 percent or so has no apparent connection to what you're saying.
+But the rest of the time, 70% or so has no apparent connection to what you're saying.
 
 [02:04:53] Brendan Cook:  
 Well, in a way, it does because it interacts with what we're doing amongst ourselves. We may not even be referring to them at the time we're doing an investigation. It'll break in with what we're talking about.
@@ -2828,7 +2828,7 @@ All right. Thank you very much. What do you two want? I mean, you're not selling
 Ah, really? What we want from all of this, you know, is for one and thanks to you to be able to present this to people and show them that this is a real phenomenon that's taking place. And like we said before, for the people who think this is something they want to do, for them to go out and try it. And other than that, you know, it's really a re-education thing because people automatically have a preconceived notion of what a ghost is, thanks to Hollywood, and you know it isn't that. Not all hauntings take place on Indian burial grounds. Right. Not everything is a poltergeist. You know, it's really quite different from what Hollywood portrays it as. So really, all we want is for people to listen to these voices, check out our website. We will never charge for anything. Never charge for access to the website. There's really no point to it.
 
 [02:40:59] Art Bell:  
-How often has somebody sent you one of theirs that that you have embraced and said, "Oh my, listen to that." I know we've played a few of them on the air. Does it happen frequently now that you're on the air and have a lot of exposure?
+How often has somebody sent you one of theirs that you have embraced and said, "Oh my, listen to that"? I know we've played a few of them on the air. Does it happen frequently now that you're on the air and have a lot of exposure?
 
 [02:41:16] Brendan Cook:  
 Yes, it does. It does happen quite frequently, but there's other times we get people that email us and they tell us they don't know how to send a WAV file, and so we'll have to step by step go through it with them to tell them how to do it, and then by that time they can actually send us one.
