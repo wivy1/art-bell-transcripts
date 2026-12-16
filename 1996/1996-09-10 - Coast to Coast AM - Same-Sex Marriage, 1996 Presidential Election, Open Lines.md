@@ -982,7 +982,7 @@ Good morning, Art.
 Good morning to you. You
 
 [01:17:55] Caller 15:  
-Know, from Pasadena, KBC.
+Know, from Pasadena, KABC.
 
 [01:17:57] Art Bell:  
 Yes.
@@ -1999,16 +1999,16 @@ Art.
 Yes.
 
 [02:45:18] Caller 29 (John):  
-Holy moly! I can't believe it. This is John from Juno calling.
+Holy moly! I can't believe it. This is John from Juneau calling.
 
 [02:45:22] Art Bell:  
-Juno, Alaska, K.
+Juneau, Alaska, K.
 
 [02:45:24] Caller 29 (John):  
 KJ or KINY. KINY in
 
 [02:45:26] Art Bell:  
-Juno. Yes, sir.
+Juneau. Yes, sir.
 
 [02:45:28] Caller 29 (John):  
 Yeah. Well, I would just like to say, the this is America, and America was founded on a Judeo-Christian ethic, and.
