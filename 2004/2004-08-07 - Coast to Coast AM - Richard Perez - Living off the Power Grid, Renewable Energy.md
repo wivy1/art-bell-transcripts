@@ -1281,7 +1281,7 @@ Well, the grid needs your help. I'm serious. It does. We now have 38 states with
 That's fair.
 
 [01:24:34] Richard Perez:  
-That is extremely fair. And the point here is that I'm off grid by six miles. I mean, I asked the power company how much to run the lines in? I had to do it. I knew I couldn't afford it, but I had to ask, and they said, "Oh, about two hundred." This was in the mid-'70s.
+That is extremely fair. And the point here is that I'm off grid by six miles. I mean, I asked the power company how much to run the lines in? I had to do it. I knew I couldn't afford it, but I had to ask, and they said, "Oh, about $200,000." This was in the mid-'70s.
 
 [01:24:53] Art Bell:  
 Yeah.
