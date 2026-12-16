@@ -807,10 +807,10 @@ Patrick, I'm sorry.
 Where are you, sir?
 
 [01:15:02] Caller 8 (Owen):  
-This is Owen, from Prince of
+This is Owen from Princeton, Minnesota.
 
 [01:15:04] Art Bell:  
-Minnesota. Okay.
+Okay.
 
 [01:15:04] Caller 8 (Owen):  
 And I want to tell Patrick that he should fight for this money till the end, because it sounds like he's got three different legal claims to it. You know, I'd have a lot more fun with ninety-five thousand maxes than a lot of the people. You know, if he wants a good time, fight this thing, get a good lawyer, because you know. All
