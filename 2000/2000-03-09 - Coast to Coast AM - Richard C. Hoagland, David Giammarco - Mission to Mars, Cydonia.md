@@ -367,7 +367,13 @@ Okay.
 It was the process of getting to the ending that I think put off a number of critics.
 
 [00:22:06] Richard C. Hoagland:  
-Which is the same reaction to 2001. Yeah, a lot of times slow. They said it was boring. They said there wasn't enough dialogue. There was some character development. And it all depends on what era you are. I mean, this film is making a statement about an extraordinary mystery that's lingered now for over a generation, which is non-trivial. Is the human race alone? Has someone been next door and has tinkered with us?
+Which is the same reaction to 2001.
+
+[00:22:08] Art Bell:  
+Yeah, a lot of times. They said it was slow.
+
+[00:22:10] Richard C. Hoagland:  
+They said it was boring. They said there wasn't enough dialogue. There was some character development. And it all depends on what era you are. I mean, this film is making a statement about an extraordinary mystery that's lingered now for over a generation, which is non-trivial. Is the human race alone? Has someone been next door and has tinkered with us?
 
 [00:22:28] Art Bell:  
 Of course.
