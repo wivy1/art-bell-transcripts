@@ -407,7 +407,7 @@ Correct.
 They created her home in sort of a big soundstage, I guess. Mm-hmm. And that did not really occur.
 
 [00:47:25] Barry Taff:  
-No, that would have cost a fortune. And you know, what's interesting, what I wanted to say just from the last segment, very quickly, was that I believe that if we or any researchers had all the money they wanted, billions and billions of dollars, and all the time they wanted, I think what we'd end up with is knowing what the phenomena isn't. I don't think our technology is sufficiently developed or adequately developed to really put a handle on this. I think we're still investigating the effect of an unknown cause that operates through mechanisms we have the foggiest notion of.
+No, that would have cost a fortune. And you know, what's interesting, what I wanted to say just from the last segment, very quickly, was that I believe that if we or any researchers had all the money they wanted, billions and billions of dollars, and all the time they wanted, I think what we'd end up with is knowing what the phenomena isn't. I don't think our technology is sufficiently developed or adequately developed to really put a handle on this. I think we're still investigating the effect of an unknown cause that operates through mechanisms we haven't the foggiest notion of.
 
 [00:47:56] Art Bell:  
 Do you think there ever will come a day? This is speculation, of course. When we will figure it out,
