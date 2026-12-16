@@ -335,10 +335,10 @@ I guess that's fair.
 Yeah, but listen, I wanted to reiterate. I made a prediction on your show on New Year's Eve about losing communication temporarily with satellites disappearing. It's going to happen. I think between May fifteenth and May seventeenth, maybe even May sixteenth.
 
 [00:30:27] Art Bell:  
-And you think this will be due to what? Some sort of
+And you think this will be due to what? Some sort of solar activity?
 
 [00:30:30] Caller 6 (Blair):  
-Solar activity? Solar activities, and and I think Doctor McCanney talked about some comet fragments coming back. You know, coming through here, but also we got a big mess up there. I think pretty soon we're going to have to organize our, you know, putting up our satellites and stuff because we might just have some basic collisions. You know, you're right.
+Solar activities, and and I think Doctor McCanney talked about some comet fragments coming back. You know, coming through here, but also we got a big mess up there. I think pretty soon we're going to have to organize our, you know, putting up our satellites and stuff because we might just have some basic collisions. You know, you're right.
 
 [00:30:48] Art Bell:  
 You're right about that. It is trash alley up there.
