@@ -2704,13 +2704,7 @@ Sometimes a smart man. Sometimes a total bum, though, huh?
 But tonight, I must disagree with you, sir.
 
 [02:22:36] Art Bell:  
-Well, see,
-
-[02:22:36] Caller 16:  
-I knew it
-
-[02:22:37] Art Bell:  
-Was coming.
+Well, see, I knew it was coming.
 
 [02:22:37] Caller 16:  
 All right. You have a minute to discuss this.
