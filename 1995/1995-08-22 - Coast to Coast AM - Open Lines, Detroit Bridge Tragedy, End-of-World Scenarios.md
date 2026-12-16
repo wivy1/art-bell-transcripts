@@ -1870,7 +1870,7 @@ Yeah, hey, Art. Hello. Yeah.
 Where are you?
 
 [02:11:24] Caller 28:  
-Pleasantdale, Nebraska.
+Pleasant Dale, Nebraska.
 
 [02:11:27] Art Bell:  
 Okay, glad to have you.
