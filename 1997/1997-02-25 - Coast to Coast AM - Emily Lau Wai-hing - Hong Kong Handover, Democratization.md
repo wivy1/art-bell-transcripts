@@ -137,13 +137,10 @@ Well, because the National People's Congress has decided to take back some of ou
 So report the news, but no more editorial policy.
 
 [00:20:03] Emily Lau Wai-hing:  
-Something like that,
-
-[00:20:04] Art Bell:  
-I guess. I mean,
+Something like that, I guess.
 
 [00:20:05] Emily Lau Wai-hing:  
-How do you draw the line between reporting and advocacy? I mean, the mind boggles.
+I mean, how do you draw the line between reporting and advocacy? I mean, the mind boggles.
 
 [00:20:09] Art Bell:  
 And how do you squash assembly in a place like Hong Kong, which is nothing but one giant assembly of the people. Anyhow,
