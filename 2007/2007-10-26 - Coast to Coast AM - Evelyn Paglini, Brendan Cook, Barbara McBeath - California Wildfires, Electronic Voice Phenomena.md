@@ -749,7 +749,7 @@ Is it your view? And I'll ask you both this: that when people die, they know the
 I do not believe that many people realize they are dead when they die. Just because of people that I have spoken to that have died, clinically been pronounced dead, and have been revived back, they said that they did not realize they had died.
 
 [00:55:56] Art Bell:  
-All right, I want to add to this that you can supplement what you're going to hear tonight by going to the website, which is, I believe, Ghostpix dot com.
+All right, I want to add to this that you can supplement what you're going to hear tonight by going to the website, which is, I believe, `ghostpix.com`.
 
 [00:56:06] Brendan Cook:  
 Correct. Correct. Yes.
@@ -1373,7 +1373,7 @@ We ask.
 Yeah, either we ask, or it goes back to what I was saying. We get enough reports. In the case of Deer Lodge and Rawlins, we get enough reports from people saying there's things going on here. We need to we need to check it out.
 
 [01:25:20] Art Bell:  
-Yeah, but I'm trying to figure. I mean, how do you go to some administrator somewhere and say, " Hi, we're from the Ghost Investigators Society, and we want to take these recorders into your prison.
+Yeah, but I'm trying to figure out. I mean, how do you go to some administrator somewhere and say, "Hi, we're from the Ghost Investigators Society, and we want to take these recorders into your prison"?
 
 [01:25:31] Brendan Cook:  
 Well, in the case of Deer Lodge, they actually contacted us, so that that wasn't a problem.
@@ -2161,7 +2161,7 @@ That is, and unfortunately, that really is the nature with a lot of these voices
 And
 
 [02:05:32] Barbara McBeath:  
-There's sometimes we don't agree. All five of us won't can't agree on what a voice is saying.
+There's sometimes we don't agree. All five of us can't agree on what a voice is saying.
 
 [02:05:38] Art Bell:  
 And so, how then does whatever it is that gets put on paper get put there?
@@ -2535,7 +2535,7 @@ Questionable.
 It. I just who
 
 [02:21:19] Art Bell:  
-Knows. Okay, Ronnie and Hershey, Pennsylvania. You're on with GIS.
+Knows. Okay, Ronnie in Hershey, Pennsylvania. You're on with GIS.
 
 [02:21:23] Caller 13 (Ronnie):  
 Hi, Art. I have a couple questions. My name is is Ronnie, and I was wondering whether these voices and sounds are from another dimension in space and time. You know, when a spirit passes over, if if they don't go all the way, then they get stuck in this new this dimension. Like I believe in fifth, like other dimensions, like the fifth dimension, and it could be.
