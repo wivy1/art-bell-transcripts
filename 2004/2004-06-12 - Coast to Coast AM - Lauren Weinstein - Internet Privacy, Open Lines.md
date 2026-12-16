@@ -1997,4 +1997,10 @@ Well, you sure have been of great value on this program this morning, and we're 
 It's been a pleasure. Thank you, sir.
 
 [02:51:39] Art Bell:  
-Good night. Good night, Lauren Weinstein. You can read more on his website. We've got a link on `coasttocoastam.com`. Everybody, y'all, have a good night, and I'll see you later on this night from the High Desert. Ciao.
+Good night.
+
+[02:51:40] Lauren Weinstein:  
+Good night.
+
+[02:51:40] Art Bell:  
+Lauren Weinstein. You can read more on his website. We've got a link on `coasttocoastam.com`. Everybody, y'all, have a good night, and I'll see you later on this night from the High Desert. Ciao.
