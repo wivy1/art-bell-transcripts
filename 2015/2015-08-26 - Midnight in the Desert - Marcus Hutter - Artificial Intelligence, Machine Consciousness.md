@@ -116,7 +116,7 @@ Yeah, well, that's the digital Gaia hypothesis. We can separate it from Google. 
 Oh yes.
 
 [00:14:08] Marcus Hutter:  
-Lots of services and virtual agents doing all kinds of jobs in the background autonomously. Of course, much of it is triggered by the user input. But even if all users would stop, you know, a lots of these processes would run out. And the digital Gaia hypothesis is that if you have a structure which is complicated enough, such as the internet, you know, maybe a little bit more, maybe another tenfold increase in computing power or something, then suddenly it will awake. You know, maybe it comes up with a sentence. You know, I'm thinking, therefore I am, or something like that.
+Lots of services and virtual agents doing all kinds of jobs in the background autonomously. Of course, much of it is triggered by the user input. But even if all users would stop, you know, a lots of these processes would run out. And the digital Gaia hypothesis is that if you have a structure which is complicated enough, such as the internet, you know, maybe a little bit more, maybe another tenfold increase in computing power or something, then suddenly it will awake. You know, maybe it comes up with a sentence, you know, "I'm thinking, therefore I am," or something like that.
 
 [00:14:44] Art Bell:  
 Can you envision that? Is that possible?
@@ -908,7 +908,7 @@ I must admit, I don't see any connection between the expansion of the universe, 
 Yes.
 
 [01:43:28] Marcus Hutter:  
-And the measurement process in quantum mechanics is related to consciousness, but I think these are interesting speculations. I mean, there are a lot of speculations out there. What the measurement process means, how quantum gravity could work, what consciousness is, and I also believe that these are some of the more interesting speculations, actually. But I think they are pure speculations.
+And the mystery of the measurement process in quantum mechanics is related to consciousness, but I think these are interesting speculations. I mean, there are a lot of speculations out there. What the measurement process means, how quantum gravity could work, what consciousness is, and I also believe that these are some of the more interesting speculations, actually. But I think they are pure speculations.
 
 [01:43:57] Art Bell:  
 How many years do you think we are away from what we really could call AI, or as you would define AI now? How many years are we from it?
@@ -947,7 +947,7 @@ Yes, yeah. So Shannon actually in the 1940s, yeah, estimated how well humans can
 Great, thanks very much.
 
 [01:47:21] Art Bell:  
-All right, thank you. And my goodness, let's go to the phones and say, Gardnerville. I believe you're on the air. You will. You will be. Want to get this up? Hi, I'm sorry. Go ahead.
+All right, thank you. And my goodness, let's go to the phones and say, Gardnerville. I believe you're on the air. You will. You will be when I get this up. Hi, I'm sorry. Go ahead.
 
 [01:47:36] Caller 5:  
 I have a few questions, and I'm what I'm worried about is, you know, once the robots are made, and who will the robots end up being programmed by? Like for instance, the physicists usually create a lot of good ideas, and then in time, like the government military take over, and then they use it against the enemy or us, and like the robot could actually end up being a killing machine. It's always ends up to be who the programmer ends up being, and if there's a lot of robots, eventually, how will we know what is going to be programmed to do?
