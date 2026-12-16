@@ -29,7 +29,7 @@ That's not quite out yet.
 Not quite out. Was really new then, huh?
 
 [00:04:20] Brad Steiger:  
-Right. And we should also just one little thing because some of your people are saying, "Hey, I bought Guardian Angels and Spirit Guides three years ago. This is now the mass market little paperback size is coming out now. So that's so.
+Right. And we should also just one little thing because some of your people are saying, "Hey, I bought Guardian Angels and Spirit Guides three years ago." This is now the mass market. The little paperback size is coming out now. So that's so.
 
 [00:04:33] Art Bell:  
 So it was originally a hardback.
@@ -826,7 +826,7 @@ And what were the comments of the observers seeing all this?
 Totally blew their minds.
 
 [01:23:41] Art Bell:  
-Better do it. So you're saying, but I don't know if I think it's the same realm sort of, but I'm not quite sure that leaving your body and reading a label on the other side of the earth is quite the same as your soul projecting itself toward eternity. I'm not sure it's the same.
+I bet it did. So you're saying, but I don't know if I think it's the same realm sort of, but I'm not quite sure that leaving your body and reading a label on the other side of the earth is quite the same as your soul projecting itself toward eternity. I'm not sure it's the same.
 
 [01:24:04] Brad Steiger:  
 But you can make a turn, and that's where you can head. You can visit.
