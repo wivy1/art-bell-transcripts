@@ -503,7 +503,7 @@ Do you think you went too far?
 No, no. This has to be told now. See, you have good friends like Michio Kaku out there who says there is no ESP; it's all some kind of mistake. And on the other hand, we're providing information to the CIA and the DIA for two decades. One day it would be fun to be on your show with Professor Kaku and talk about the data.
 
 [00:58:33] Art Bell:  
-Yeah, you know it's interesting. I got an email from somebody who knew you were going to be on and writes, "Hello, Mr. Bell. I've been a long time listener. It's really nice to hear your voice again on the weekends. George Noory is doing an excellent job as well. Since you have a physicist, Russell Targ, on your show tonight, I thought perhaps you could get his views on the sudden interest by mainstream science on the whole cold fusion debate again. Apparently, the Department of Energy is going to review its original 1989 conclusions, and it may be real. Since you're a physicist, why? I wonder if you've heard anything about that at all.
+Yeah, you know it's interesting. I got an email from somebody who knew you were going to be on and writes, "Hello, Mr. Bell. I've been a long time listener. It's really nice to hear your voice again on the weekends. George Noory is doing an excellent job as well. Since you have a physicist, Russell Targ, on your show tonight, I thought perhaps you could get his views on the sudden interest by mainstream science on the whole cold fusion debate again. Apparently, the Department of Energy is going to review its original 1989 conclusions, and it may be real." Since you're a physicist, why? I wonder if you've heard anything about that at all.
 
 [00:59:17] Russell Targ:  
 Yes.
