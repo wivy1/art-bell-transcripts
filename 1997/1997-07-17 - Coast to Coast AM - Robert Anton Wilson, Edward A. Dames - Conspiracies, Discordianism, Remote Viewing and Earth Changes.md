@@ -947,7 +947,7 @@ Hi, Art.
 Where are you?
 
 [01:09:22] Caller 9 (Andrew):  
-Ah, this is Andrew in Chabot, Wisconsin.
+Ah, this is Andrew in Sheboygan, Wisconsin.
 
 [01:09:24] Art Bell:  
 All right.
