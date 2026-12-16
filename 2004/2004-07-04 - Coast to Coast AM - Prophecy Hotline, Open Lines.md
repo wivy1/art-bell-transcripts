@@ -2761,7 +2761,7 @@ Well, I had a lady who called me once who said that she had a little fairy that 
 Really? Well, you know, it's nothing that I've ever been able to see with the naked eye.
 
 [02:40:08] Art Bell:  
-I'm really serious about this, and you know, she said you could even feel little fairy feet.
+I'm really serious about this, and you know, she said you could even feel little fairy feet on her hand.
 
 [02:40:13] Caller 41 (Debbie):  
 Well, we could see them; they would like dance around our feet. You know, on you could see them on the monitor.
