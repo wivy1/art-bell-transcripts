@@ -2647,13 +2647,7 @@ Well, good.
 Something you you play my favorite song early on the evening. That nothing but heartache. I love that song. I didn't. I thought I was the only one.
 
 [02:47:41] Art Bell:  
-You just can't believe it. I mean, you just can't believe it. No, you're
-
-[02:47:44] Caller 13:  
-Not the
-
-[02:47:45] Art Bell:  
-Only one. I am getting a million. I'm getting a million faxes about that.
+You just can't believe it. I mean, you just can't believe it. No, you're not the only one. I am getting a million. I'm getting a million faxes about that.
 
 [02:47:50] Caller 13:  
 I thought I was the only one. No,
