@@ -1723,7 +1723,7 @@ Yeah, that's my prediction.
 Number ninety-five. Thank you, my friend. That's that's right in line with what we've been getting. The sun is alive. The sun is a an entity of some sort. It could be so. I mean, who are we to say that it is not so? Simply because we don't recognize life doesn't mean there is not life. Yes, I know it's very hot. All right, let's go west of the Rockies to Nightwing from Coastriders.
 
 [02:00:45] Caller 44 (Nightwing):  
-Oh, hi, Art, and the Stanley Coast riders, and others.
+Oh, hi, Art, and the Streamlink Coast Riders, and others.
 
 [02:00:49] Art Bell:  
 Yes, sir.
