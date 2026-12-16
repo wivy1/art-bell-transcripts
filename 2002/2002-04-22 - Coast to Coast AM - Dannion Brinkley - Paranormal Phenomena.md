@@ -2424,7 +2424,7 @@ Lawmakers on Capitol Hill have offered a wide range of suggestions to end the Is
 [02:54:43] Jason Walker:  
 President Bush observing the 32nd anniversary of Earth Day in upstate New York,
 
-[02:54:48] George W. Bush (recording):  
+[02:54:48] George W. Bush:  
 And our duties as Americans to do everything we can to promote the spirit of Earth Day. We have a duty in our country to make sure our land is preserved, our air is clean, our water is pure, our parks are accessible and open and well preserved.
 
 [02:55:06] Jason Walker:  
@@ -2436,7 +2436,7 @@ The top cop in L.A. is stepping down.
 [02:56:32] Leslie Lacey:  
 Chief Bernard Parks says after 37 years as a police officer, he's throwing in the towel.
 
-[02:56:37] Bernard Parks (recording):  
+[02:56:37] Bernard Parks:  
 It is my intention to retire from the Los Angeles Police Department next week, and I will then proceed in my second phase of my public service life.
 
 [02:56:44] Leslie Lacey:  
@@ -3395,25 +3395,25 @@ Military weather control, the Indiana Hum, Planet X, Earth changes, underground 
 [03:52:48] Unknown Speaker 16:  
 One thing's for certain, anything can happen on Coast to Coast AM. No ands, ifs, or buts about it.
 
-[03:52:57] Caller 27 (recording):  
+[03:52:57] Caller 27:  
 I'm with the society that it's not the Masons. It's an offshoot called the Mystical Order of the Declawed Gerbil.
 
-[03:53:05] Art Bell (recording):  
+[03:53:05] Art Bell:  
 And you lying sucker, the Mystical Order of the Declawed Gerbil, my eye! I don't believe it for a second.
 
-[03:53:13] Caller 27 (recording):  
+[03:53:13] Caller 27:  
 Oh really?
 
-[03:53:15] Art Bell (recording):  
+[03:53:15] Art Bell:  
 Gerbil. Declawed gerbil. There's no such thing.
 
-[03:53:18] Caller 27 (recording):  
+[03:53:18] Caller 27:  
 Oh yeah, we. It's a it's a rigorous process to get in.
 
-[03:53:22] Art Bell (recording):  
+[03:53:22] Art Bell:  
 Yeah, I'm sure it is, and I'm sure a lot of your members end up in the hospital too. Goodbye. You're out of here. This order of the declawed gerbil, my butt.
 
-[03:53:34] Art Bell (recording):  
+[03:53:34] Art Bell:  
 That. That I
 
 [03:54:00] Unknown Speaker 17:  
