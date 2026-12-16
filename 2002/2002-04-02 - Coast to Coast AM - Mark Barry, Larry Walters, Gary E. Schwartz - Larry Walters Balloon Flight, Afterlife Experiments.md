@@ -257,6 +257,7 @@ Yeah, I think privately they snickered about it, and you know, only did what the
 [00:18:07] Art Bell (recording):  
 All right. So coming up after the break, at the bottom of the hour, you're going to hear what nobody else has ever heard-the actual voice of Larry Walters and his girlfriend and others as he did what he said he was going to do up in a lawn chair. I'm Art Bell. This is Coast to Coast AM.
 
+[00:18:27] Art Bell:  
 Well, all right. So we're back live, and if that was part number one, part number two is the compelling, incredible, actual evidence-the audio evidence of this flight-and you're going to want to listen very carefully to the wife, who is, you know, like totally freaking out, even though she helped plan this for Larry. Now I should also tell you I'm working on a guest right now, who makes some pretty wild claims. He claims, now he's got this contraption, that I'm not sure about yet. I'm not sure about it at all. Using a Briggs and Stratton engine, and he apparently doesn't have a large enough engine to power a man. But he claims that just a little bit bigger Briggs and Stratton engine, and this device would provide personal flight. You know, like a it would be a backpack kind of deal. And you know me, I'm absolutely riveted, fascinated with all of this sort of thing, and so I may pursue him as a guest. I'm not sure yet. I may pursue him as a guest. At any rate, I will continue to pursue these stories. And if you have not yet turned on your tape recorder, you should have. You know, for the background that I just gave you in the first segment, then you're going to want to get it on during the break because I'm telling you folks, this audio is just it's beyond anything you've ever heard in your whole life. So, crank out a tape recorder, and you'll have a little bit of history by the time the hour is over. At any rate, this half hour is over, and when we get back, we'll go right into the audio of what Larry Walters did-the actual communications by radio, of course.
 
 [00:21:56] Ross Mitchell (recording):  
@@ -731,7 +732,10 @@ Question. How was his landing, by the way?
 Like I said, it was pretty nominal. He came down in that guy's backyard and landed pretty safely. And you know, when they interviewed him later, they said, "Larry, why'd you do it?" He said, "You know, a man's got to do what a man's got to do."
 
 [00:41:55] Art Bell (recording):  
-Well, there you've got it. That's the story of Larry Walters. That's the actual audio. Pretty historical, in my opinion. Pretty historical stuff. And I think Larry Walters is absolutely a hero in my book. My kind of guy. We'll be right back with Dr. Gary Schwartz.
+Well, there you've got it. That's the story of Larry Walters. That's the actual audio. Pretty historical, in my opinion. Pretty historical stuff. And I think Larry Walters is absolutely a hero in my book. My kind of guy.
+
+[00:42:15] Art Bell:  
+We'll be right back with Dr. Gary Schwartz.
 
 [00:43:57] Ross Mitchell:  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. And the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
