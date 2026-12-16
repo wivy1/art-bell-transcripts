@@ -20,145 +20,145 @@ Well, after that report last week, I received a phone call from a family in Denv
 [00:02:25] Art Bell:  
 All right, here it comes from Linda Moulton Howe in Philadelphia, Pennsylvania. Here comes the roof.
 
-[00:02:31] Unknown Speaker 1:  
+[00:02:31] Unknown Speaker 1 (recording):  
 The morning that this happened, we had been seeing them every Friday morning, and it had probably happened two weeks, two weeks in a row that we had seen them, and we were- we homeschool our children, and we were sitting down doing school and we heard helicopter. So it was- the sky was clear blue, but there was snow on the ground.
 
-[00:02:59] Linda Moulton Howe:  
+[00:02:59] Linda Moulton Howe (recording):  
 Right.
 
-[00:03:00] Unknown Speaker 1:  
+[00:03:00] Unknown Speaker 1 (recording):  
 So we went out. We had a sliding glass back door, and we went out and stood on the back porch, and we were searching the sky for the helicopter.
 
-[00:03:09] Linda Moulton Howe:  
+[00:03:09] Linda Moulton Howe (recording):  
 Right.
 
-[00:03:11] Unknown Speaker 1:  
+[00:03:11] Unknown Speaker 1 (recording):  
 And we saw one, and then in the distance, so that it appeared very small, like a fly.
 
-[00:03:20] Linda Moulton Howe:  
+[00:03:20] Linda Moulton Howe (recording):  
 Right.
 
-[00:03:21] Unknown Speaker 1:  
+[00:03:21] Unknown Speaker 1 (recording):  
 We thought there was another one.
 
-[00:03:25] Linda Moulton Howe:  
+[00:03:25] Linda Moulton Howe (recording):  
 So two black helicopters coming towards you.
 
-[00:03:27] Unknown Speaker 1:  
+[00:03:27] Unknown Speaker 1 (recording):  
 Yeah.
 
-[00:03:29] Linda Moulton Howe:  
+[00:03:29] Linda Moulton Howe (recording):  
 And you-
 
-[00:03:29] Unknown Speaker 1:  
+[00:03:29] Unknown Speaker 1 (recording):  
 No, we didn't know for sure that the other one was a black helicopter, but this one was close. We saw it was definitely black. It flew right over the house.
 
-[00:03:42] Linda Moulton Howe:  
+[00:03:42] Linda Moulton Howe (recording):  
 And you and your children both were watching it. So there are three of you watching.
 
-[00:03:46] Unknown Speaker 1:  
+[00:03:46] Unknown Speaker 1 (recording):  
 Uh-huh.
 
-[00:03:46] Linda Moulton Howe:  
+[00:03:46] Linda Moulton Howe (recording):  
 And when it flew over the house, what happened next?
 
-[00:03:51] Unknown Speaker 1:  
+[00:03:51] Unknown Speaker 1 (recording):  
 It disappeared.
 
-[00:03:52] Linda Moulton Howe:  
+[00:03:52] Linda Moulton Howe (recording):  
 Okay. Now tell me what you mean.
 
-[00:03:57] Unknown Speaker 1:  
+[00:03:57] Unknown Speaker 1 (recording):  
 We were watching it. It was going up. At the- it- I couldn't see it. At the same time that I couldn't see it, I couldn't hear it. It didn't fly below the tree line. It was just not there.
 
-[00:04:21] Linda Moulton Howe:  
+[00:04:21] Linda Moulton Howe (recording):  
 Okay. So you- but were your eyes on it the whole time?
 
-[00:04:25] Unknown Speaker 1:  
+[00:04:25] Unknown Speaker 1 (recording):  
 Yes. I- the kids and I, we were standing out there,
 
-[00:04:30] Linda Moulton Howe:  
+[00:04:30] Linda Moulton Howe (recording):  
 And-
 
-[00:04:30] Unknown Speaker 1:  
+[00:04:30] Unknown Speaker 1 (recording):  
 I said, you know, I could have blinked.
 
-[00:04:33] Linda Moulton Howe:  
+[00:04:33] Linda Moulton Howe (recording):  
 And, and the, the kids simultaneously saw the same thing happen.
 
-[00:04:41] Unknown Speaker 1:  
+[00:04:41] Unknown Speaker 1 (recording):  
 Yes, they- "Mom, where'd it go?"
 
-[00:04:45] Linda Moulton Howe:  
+[00:04:45] Linda Moulton Howe (recording):  
 Huh. So it's flying along and it's making noise, and you all three see it, and then in a microsecond, you don't hear anything or see anything.
 
-[00:04:56] Unknown Speaker 1:  
+[00:04:56] Unknown Speaker 1 (recording):  
 Right.
 
-[00:04:57] Linda Moulton Howe:  
+[00:04:57] Linda Moulton Howe (recording):  
 Now, what about the second helicopter?
 
-[00:05:03] Unknown Speaker 1:  
+[00:05:03] Unknown Speaker 1 (recording):  
 Probably the kids could tell you more about the second one. I was, I was quite flipped out about the helicopter just disappearing.
 
-[00:05:12] Linda Moulton Howe:  
+[00:05:12] Linda Moulton Howe (recording):  
 Right.
 
-[00:05:13] Unknown Speaker 1:  
+[00:05:13] Unknown Speaker 1 (recording):  
 I kept- I went and got binoculars. Did a lot of visual scanning. Just, there was nothing.
 
-[00:05:24] Linda Moulton Howe:  
+[00:05:24] Linda Moulton Howe (recording):  
 Well, is either of your children there that I could talk? Hello. What, what is your name?
 
-[00:05:33] Daniel:  
+[00:05:33] Daniel (recording):  
 Daniel.
 
-[00:05:34] Linda Moulton Howe:  
+[00:05:34] Linda Moulton Howe (recording):  
 Daniel, how old are you?
 
-[00:05:36] Daniel:  
+[00:05:36] Daniel (recording):  
 Eleven.
 
-[00:05:37] Linda Moulton Howe:  
+[00:05:37] Linda Moulton Howe (recording):  
 Have you ever seen anything like that before?
 
-[00:05:39] Daniel:  
+[00:05:39] Daniel (recording):  
 No. Just on Star Trek.
 
-[00:05:42] Linda Moulton Howe:  
+[00:05:42] Linda Moulton Howe (recording):  
 Okay, just on Star Trek. Now, did you turn around to look at the second helicopter?
 
-[00:05:48] Daniel:  
+[00:05:48] Daniel (recording):  
 Yeah.
 
-[00:05:49] Linda Moulton Howe:  
+[00:05:49] Linda Moulton Howe (recording):  
 What happened now?
 
-[00:05:51] Daniel:  
+[00:05:51] Daniel (recording):  
 It just appeared just like the first one.
 
-[00:05:53] Linda Moulton Howe:  
+[00:05:53] Linda Moulton Howe (recording):  
 Okay, tell me. You're looking at the second helicopter, and tell me what's, what's happening while you're watching it.
 
-[00:05:59] Daniel:  
+[00:05:59] Daniel (recording):  
 Fly straight over us and then goes towards where the trees are.
 
-[00:06:05] Linda Moulton Howe:  
+[00:06:05] Linda Moulton Howe (recording):  
 Right.
 
-[00:06:06] Daniel:  
+[00:06:06] Daniel (recording):  
 And then south, and then in a few seconds it just disappears.
 
-[00:06:14] Linda Moulton Howe:  
+[00:06:14] Linda Moulton Howe (recording):  
 Well, what, what were you thinking at that point, seeing two helicopters having disappeared?
 
-[00:06:24] Daniel:  
+[00:06:24] Daniel (recording):  
 I was thinking that, "Yeesh, wonder if- what next, disappearing bicycles?"
 
-[00:06:34] Linda Moulton Howe:  
+[00:06:34] Linda Moulton Howe (recording):  
 Did it scare you?
 
-[00:06:40] Daniel:  
+[00:06:40] Daniel (recording):  
 No. Surprised me though.
 
 [00:06:45] Art Bell:  
