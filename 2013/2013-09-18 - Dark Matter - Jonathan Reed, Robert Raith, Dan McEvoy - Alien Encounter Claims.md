@@ -2026,7 +2026,13 @@ Play it.
 Part of it. Okay, it's a little difficult to hear, but you'll hear me in the background.
 
 [02:41:29] Art Bell:  
-Go for it. I do. Wow. All right. That's actually his. All right. That you know that almost sounds like a Geiger counter, a click, kind of clicking sounds.
+Go for it. I do. Wow. All right.
+
+[02:41:46] Jonathan Reed:  
+That's actually his.
+
+[02:41:47] Art Bell:  
+All right. That you know that almost sounds like a Geiger counter, a click, kind of clicking sounds.
 
 [02:41:51] Jonathan Reed:  
 Well, when you listen to it in its entirety, you can actually hear him become more excited at one point and less excited at another. When I hand him a cup of water, he takes it from me and actually throws it at the empty cup at me to test me to watch my reaction. Now, this isn't something that a non-intelligent being would do.
