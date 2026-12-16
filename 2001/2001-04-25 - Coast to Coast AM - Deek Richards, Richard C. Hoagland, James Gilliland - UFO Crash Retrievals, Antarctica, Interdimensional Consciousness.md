@@ -2279,10 +2279,10 @@ No.
 On the tape.
 
 [01:48:35] James Gilliland:  
-Mm-hmm. I
+Mm-hmm. I haven't filmed that.
 
 [01:48:36] Art Bell:  
-Haven't tell more. That's what I remember you said. No, I remember you said I'm seeing it just as a bright light in the viewfinder, but with my left eye,
+That's what I remember you said. No, I remember you said I'm seeing it just as a bright light in the viewfinder, but with my left eye,
 
 [01:48:46] James Gilliland:  
 Yes,
