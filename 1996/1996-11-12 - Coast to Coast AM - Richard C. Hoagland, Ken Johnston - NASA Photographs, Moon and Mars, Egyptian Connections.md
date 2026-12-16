@@ -924,7 +924,7 @@ Caller. Hold on for a second. Respond to what Ken Johnston said. He was a guy on
 [01:44:47] Caller 1:  
 I mean, I wanted to respond to that destroying of the photographs. An agency had a big misunderstanding about that. What he said is that he was told to destroy the extraneous copies of photographs. He kept. He said he kept the master set of copies and all the ones that were working copies that were no longer needed, he was told to destroy. Now, what's wrong with that? That's perfectly natural for anybody.
 
-[01:45:10] Art Bell:  
+[01:45:10] Richard C. Hoagland:  
 Well, I'm not going to put you in touch with any library.
 
 [01:45:13] Art Bell:  
