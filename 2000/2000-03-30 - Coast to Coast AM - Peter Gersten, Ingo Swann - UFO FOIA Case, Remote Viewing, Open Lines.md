@@ -2762,7 +2762,13 @@ Yes.
 But I never knew the name of the book or the author, and I can't find it.
 
 [03:07:13] Art Bell:  
-I think if you do a search on the web about Amityville, you'll find it very quickly. But you don't have a name. No, I can't give it to you offhand. It may have been was it the Warrens, family named the Warrens that might be, or it's another case. I may have them confused. At any rate, my last information on that house was that it was vacant. So what I would suggest to you is go to the internet, go to one of the search engines, you know Netscape, Infoseek, whatever, and enter Amityville and see what you come up with. And I'm sure that you will find what you're seeking. First time caller line, you're on the air.
+I think if you do a search on the web about Amityville, you'll find it very quickly.
+
+[03:07:18] Caller 8:  
+But you don't have a name.
+
+[03:07:20] Art Bell:  
+No, I can't give it to you offhand. It may have been was it the Warrens, family named the Warrens that might be, or it's another case. I may have them confused. At any rate, my last information on that house was that it was vacant. So what I would suggest to you is go to the internet, go to one of the search engines, you know Netscape, Infoseek, whatever, and enter Amityville and see what you come up with. And I'm sure that you will find what you're seeking. First time caller line, you're on the air.
 
 [03:07:57] Caller 9:  
 Hi.
