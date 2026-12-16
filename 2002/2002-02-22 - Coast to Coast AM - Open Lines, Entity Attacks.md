@@ -2577,7 +2577,13 @@ And we both, at the same time, were looking ahead of us, and we both went. What 
 Ah, here we go. I've been getting. I've been getting these emails lately about these black beams of light.
 
 [02:17:34] Caller 27 (Blair):  
-And you know how a searchlight those ones they put out in front of movie theaters and stuff look. Yes, yes, of course, yes. It was like that, except it was black. Black did not change in its thickness. It did not spread.
+And you know how a searchlight those ones they put out in front of movie theaters and stuff look.
+
+[02:17:39] Art Bell:  
+Yes, yes, of course, yes.
+
+[02:17:40] Caller 27 (Blair):  
+It was like that, except it was black. Black did not change in its thickness. It did not spread.
 
 [02:17:46] Art Bell:  
 Yeah, I know. Listen, we're really onto something here. I've had gazillion emails on the subject since it was first brought up. Now there's you. I've had fast blasting on it, and we're onto something new. Something's going on. These beams.
