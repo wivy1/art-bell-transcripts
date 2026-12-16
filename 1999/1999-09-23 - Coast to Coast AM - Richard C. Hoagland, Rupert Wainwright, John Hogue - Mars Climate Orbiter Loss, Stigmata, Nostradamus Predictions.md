@@ -453,10 +453,16 @@ Stop for a second. Scotty is on his way to Los Angeles. Oh, good. Otherwise, we 
 And on `enterprisemission.com` so that you just click on our site and you'll go right to that.
 
 [00:35:06] Art Bell:  
-It's not there yet. So right now, if you want to send the email, it's `www.universalpictures.com`. Yep. Yep, and when it asks you what movie, you type in the Face on Mars. Type in the Face on Mars.
+It's not there yet. So right now, if you want to send the email, it's `www.universalpictures.com`. Yep. Yep, and when it asks you what movie, you type in the Face on Mars.
 
-[00:35:21] Richard C. Hoagland:  
-Face on Mars. Then when I ask for comment, you know, let them know what you think. I don't want to dictate what you say, but we I think this would be an incredible political leverage to finally blow the doors wide open.
+[00:35:20] Richard C. Hoagland:  
+Type in the Face on Mars.
+
+[00:35:21] Art Bell:  
+Face on Mars.
+
+[00:35:22] Richard C. Hoagland:  
+Then when I ask for comment, you know, let them know what you think. I don't want to dictate what you say, but we I think this would be an incredible political leverage to finally blow the doors wide open.
 
 [00:35:32] Art Bell:  
 I agree.
@@ -579,7 +585,7 @@ Well, I've got to admit, Richard, one thing: it's very difficult to swallow the 
 Well, remember, we have a 30-year track record of knowing they're really, really good.
 
 [00:40:55] Art Bell:  
-Well, that's what they were. That's what they were claiming when Cassini came by.
+Well, that's what they were claiming when Cassini came by.
 
 [00:40:59] Richard C. Hoagland:  
 The same kind of-
