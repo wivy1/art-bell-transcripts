@@ -1041,10 +1041,10 @@ In what sense? Sorry.
 Well, in other words, Kobe had earthquake hot news in Japan, so they might be likely to run a story of the sort that you've been talking about tonight. but in the normal everyday, if you were to try to file that same story today, it probably wouldn't get attention. But it wouldn't get run, would it?
 
 [01:52:40] Peter Hadfield:  
-Well, I mean, you mean if we're looking back on the Kobe
+Well, I mean, you mean if we're looking back on the Kobe earthquake?
 
 [01:52:43] Art Bell:  
-Earthquake? Yeah, absolutely.
+Yeah, absolutely.
 
 [01:52:43] Peter Hadfield:  
 Yeah. Oh, yeah. I think there's a tendency once these things are done to forget about that. We we did have a big sort of anniversary here, of course, in Japan, looking at the Kobe earthquake. But I think when I spoke to various editors, I don't think we did anything on this as an anniversary piece.
