@@ -560,13 +560,13 @@ Indeed. Ah, all right. Well, that's an amazing story, Whit. And the second you g
 No, no, don't worry. I won't. I won't scoop you, Art. Mine's a weekly show. Yours is. Yours is much more hot news oriented.
 
 [00:42:15] Art Bell:  
-Five nights a week. So yeah, if something really does break, you know to give me a call right away. Absolutely. All right. Listen, I don't know whether we talked about it. I can't remember now, but I don't think we did since the Larsen B ice shelf broke off and
+Five nights a week. So yeah, if something really does break, you know to give me a call right away. Absolutely. All right. Listen, I don't know whether we talked about it. I can't remember now, but I don't think we did since the Larsen B ice shelf broke off and...
 
 [00:42:30] Whitley Strieber:  
-No, we haven't talked
+No, we haven't talked about it.
 
 [00:42:31] Art Bell:  
-Into a gazillion pieces. It just shattered, boom, like that.
+...into a gazillion pieces. It just shattered, boom, like that.
 
 [00:42:35] Whitley Strieber:  
 You know, we have a structure just that's similar to what happened. Prepare to before a superstorm scenario in the Midwest and East Coast right now, I know because you're going to see a massive drop in temperatures in the Midwest in just the next couple of days.
