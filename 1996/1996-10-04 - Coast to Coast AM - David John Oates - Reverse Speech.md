@@ -65,19 +65,13 @@ Oh, what an interesting question! You know, I don't totally have the answer to t
 Fascinating, and and and and we need to get into a little bit of when there is reverse speech, as you listen, first of all, I guess everybody ought to know. You don't mess with it. You don't add echo or manipulate what what you're doing. You're simply taking regular speech and at the same speed,
 
 [00:10:43] David John Oates:  
-Literally running it
+Literally running it backwards.
 
 [00:10:45] Art Bell:  
-Backwards. Literally
-
-[00:10:46] David John Oates:  
-Running it
-
-[00:10:46] Art Bell:  
-Backwards. And the
+Literally running it backwards.
 
 [00:10:47] David John Oates:  
-Point of that, if I was to process the sound, I actually tend to lose the reversals.
+And the point of that, if I was to process the sound, I actually tend to lose the reversals.
 
 [00:10:53] Art Bell:  
 Is that right?
