@@ -2103,7 +2103,7 @@ Well, and just the fact of having a name. I mean, that's that's the first time i
 [02:00:10] Art Bell:  
 Really?
 
-[02:00:12] Brendan Cook:  
+[02:00:12] Barbara McBeath:  
 And it's mentioned twice.
 
 [02:00:14] Art Bell:  
