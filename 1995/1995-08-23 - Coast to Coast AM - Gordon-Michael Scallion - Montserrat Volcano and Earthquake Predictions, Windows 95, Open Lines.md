@@ -1898,7 +1898,10 @@ So I remember I mentioned Edgar Cayce and discussions about Pelée.
 Yes.
 
 [02:29:36] Caller 33 (Dan):  
-And then I was just kind of completely blown out of the water when he brought up Vesuvius and Etna, because I know those are two very famous long active volcanoes in the Mediterranean. Mm-hmm. And I absolutely, you know, I'm no 100% Caribbean expert either, but I don't. Well,
+And then I was just kind of completely blown out of the water when he brought up Vesuvius and Etna, because I know those are two very famous long active volcanoes in the Mediterranean. Mm-hmm.
+
+[02:29:48] Art Bell:  
+And I absolutely, you know, I'm no 100% Caribbean expert either, but I don't. Well,
 
 [02:29:54] Art Bell:  
 He mentioned. He mentioned. Excuse me. He he mentioned the adjacency to to Martinique, and I I I know exactly where Martinique is. I was there three years ago, so I I promise you that's in the Caribbean.
