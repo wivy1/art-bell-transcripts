@@ -1863,10 +1863,10 @@ Find out more about tonight's guest. Log on to `coasttocoastam.com`. Art Bell, c
 From the high desert in the middle of the night. Indeed, that would be us. Richard Perez from Home Power Magazine is my guest. We're going to tell you, by the way, how to get Home Power Magazine. That's only fair. Coming up in a little bit, and that could save you an awful lot of money. Richard Perez coming right up. I understand that I'm asking the impossible, and it is the impossible. But you know, somehow or another, what we're talking about is so important-the conservation of energy, the correct use of energy, and the harvesting of the natural energy that we're not harvesting is so damned important that I wish it could be separated from politics. Now, you know, in the course of the interview, it's already very apparent. Richard Perez is not a Bush guy at all, not even close. The problem, of course, with expressing publicly your political views is that you know about half the country goes, ah, he's a Bush basher, click, and you know the radio's off or they've stopped listening the moment they detect their favorite guy getting you know or they think he's getting bashed. If there was some way, Richard, to separate the politics from just the cold, hard facts of energy diminishing, energy availability, and ultimately a crisis and what's coming. I mean, all of that is just a fact that's ahead of us, Richard. And but you can't sell. You can't. You can't take it away from politics, can you?
 
 [02:13:11] Richard Perez:  
-No, you really can't. I mean, it is a fact. Oil is finite. It is a fact that we've already used most of it up, and that it's become very dear. It is a fact that burning coal in our power plants is the number one air polluter in America. You know, these are all facts. The politics is
+No, you really can't. I mean, it is a fact. Oil is finite. It is a fact that we've already used most of it up, and that it's become very dear. It is a fact that burning coal in our power plants is the number one air polluter in America. You know, these are all facts.
 
 [02:13:41] Art Bell:  
-Intrinsically tied into it.
+The politics is intrinsically tied into it.
 
 [02:13:44] Richard Perez:  
 Yes, it's interwoven into it. It's the reason why we're not doing something else. It's a reason why the oil industry gets you know $1.8 billion a year in subsidies, but there's only $24 million allocated for renewable energy.
