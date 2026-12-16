@@ -2095,7 +2095,7 @@ I believe was the last solar minimum we had when the rains come, and they seem t
 Well, I've long correlated solar activity in my mind with earthquake activity, but that's just been me. I've kind of watched that, so we all come up with our little favorites.
 
 [02:18:18] Caller 22:  
-Yeah, there's good evidence for that. In fact, there's a book done by a fellow called our manic sun, and he uses the evidence from SOHO satellite, which a lot of scientists ignore today, but strong evidence for it controlling our weather.
+Yeah, there's good evidence for that. In fact, there's a book done by a fellow, called *Our Manic Sun*, and he uses the evidence from SOHO satellite, which a lot of scientists ignore today, but strong evidence for it controlling our weather.
 
 [02:18:34] Art Bell:  
 Oh yeah,
