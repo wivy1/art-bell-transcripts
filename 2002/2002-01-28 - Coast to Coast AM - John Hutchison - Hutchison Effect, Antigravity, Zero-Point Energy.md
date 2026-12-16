@@ -2241,7 +2241,7 @@ Well, I thank you, Art, for having me on your wonderful show. I always like it.
 Take care and good night.
 
 [01:50:59] John Hutchison:  
-Good night. you.
+Good night. Thank you.
 
 [01:51:00] Art Bell:  
-From the High Desert, I'm Art Bell. Tada!
+From the High Desert, I'm Art Bell. Ta-ta.
