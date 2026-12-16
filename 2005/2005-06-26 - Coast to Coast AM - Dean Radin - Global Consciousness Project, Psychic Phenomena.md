@@ -1595,10 +1595,10 @@ Ah.
 `GotPsi.org`.
 
 [01:49:53] Art Bell:  
-G-O-T-P-S-I dot org. Okay.
+G-O-T-P-S-I dot org.
 
 [01:49:56] Dean Radin:  
-This is hosted by the Boundary Institute, which I co-founded with Richard Shoup back in 2000. And this was originally designed as a suite of simple games that are all valid psi testing games. One of which is a simple card test. You have to choose which one of the five cards that appears on the screen do you think that the computer will then select? So it's a precognition test.
+Okay. This is hosted by the Boundary Institute, which I co-founded with Richard Shoup back in 2000. And this was originally designed as a suite of simple games that are all valid psi testing games. One of which is a simple card test. You have to choose which one of the five cards that appears on the screen do you think that the computer will then select? So it's a precognition test.
 
 [01:50:24] Art Bell:  
 Right.
