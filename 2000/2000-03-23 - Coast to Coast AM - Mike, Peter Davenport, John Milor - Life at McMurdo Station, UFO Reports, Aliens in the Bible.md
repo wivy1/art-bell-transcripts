@@ -1814,7 +1814,7 @@ Yes, Mr. Bell.
 Yes.
 
 [02:18:36] Caller 4 (Charlene):  
-This is Charlene, Alabama.
+This is Charlene from Alabama.
 
 [02:18:38] Art Bell:  
 Charlene, you're gonna have to lay into that phone and yell at me.
