@@ -25,7 +25,13 @@ And here is somebody who's been a faithful listener and is going to take me to t
 Simply, very simply, I am cynical for a really really really good reason, because I have been given lots of reason to be cynical. Our government lies to us on a rather consistent basis. However, I stand by my other statement. Now I've been around the world. The world, a few times actually, into a lot of different countries, and I'm telling you what we have got is by far and away the best, far and away the best. He has it as good as we do. Nobody, but that doesn't mean that I do not even within this greatest system in the world become cynical about our government and some social practices that we now have in this modern day and age. I'm very cynical, but make no mistake about it. I still think we're the best there is. There is nothing better, as the old saying goes. We're not perfect, but we're the best thing going. Something like that. Anyway, open lines this hour, next hour. John Hogue is going to be here, and John is a Nostradamus expert in the period of Nostradamus. Thousand predictions for 2000. I think that might be the title of his book. I was supposed to get the book here, but they sent it to the network, so my network has the book. I don't, but that will not matter. A thousand predictions for the year 2000, or for 2000. I guess the next thousand years. So all of that should be good. West of the Rockies, you're on the air. Hi.
 
 [00:18:46] Caller 1 (Fritz):  
-Hello there, Art. Hello there, oh Fritz. That's Fritz. Yes. Well, we're going to have predictions again, and we have been talking. I mean, your show has been talking about earth changes quite a bit, especially with Floyd and the earthquake in Taiwan.
+Hello there, Art.
+
+[00:18:47] Art Bell:  
+Hello there. Oh, Fritz!
+
+[00:18:48] Caller 1 (Fritz):  
+That's Fritz. Yes. Well, we're going to have predictions again, and we have been talking. I mean, your show has been talking about earth changes quite a bit, especially with Floyd and the earthquake in Taiwan.
 
 [00:18:59] Art Bell:  
 That's right. That's right. Yes.
