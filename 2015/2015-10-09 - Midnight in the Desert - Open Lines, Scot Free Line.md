@@ -1942,7 +1942,7 @@ I don't have to take that kind of abuse.
 [01:46:18] Art Bell:  
 Say goodbye, J.C. Say goodbye, America. Good night, America. Ah, he's gone. So, what do you all think?
 
-[01:47:53] Richard Dolan:  
+[01:47:53] Richard Dolan (recording):  
 Hello, I'm Richard Dolan. Please join us at the Greater New England UFO Conference on Friday and Saturday, October 16th and 17th, at Leominster City Hall Auditorium in Leominster, Massachusetts. Other speakers: Marc D'Antonio, Rey Hernandez, Paul and Ben Eno, Jan Harzan, Roxie Zwicker, and more. Admission is $25 for adults, $10 for age 12 and under. Visit the website at `www.newenglandufo.com`.
 
 [01:49:20] Ross Mitchell:  
