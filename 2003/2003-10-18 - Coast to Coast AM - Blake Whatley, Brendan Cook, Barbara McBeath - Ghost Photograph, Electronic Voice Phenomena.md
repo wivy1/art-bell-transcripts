@@ -676,7 +676,7 @@ And I also can hear another. It sounds like a young little child in between her 
 [01:16:13] Art Bell:  
 Oh. Oh really? Let me listen again, by all means.
 
-[01:16:17] EVP recording:  
+[01:16:17] Brendan Cook (recording):  
 Give me a few pictures of that towards the mirror, but also all that.
 
 [01:16:43] Art Bell:  
