@@ -2530,7 +2530,13 @@ I would love to have Willie Nelson on again. Thank you. You're on the air. Hello
 Please have someone make your books into an audio book on Audible, please.
 
 [02:18:11] Art Bell:  
-It's already been done. I've got an audio book. You didn't know that? On Audible? An Audible audio book. Well, what other kind of audio book would there be? You're on the air. Hello. Hello. Hello. Going once. Going twice. Oops! Too late. Gotta be fast. Come on, folks. This is fast blast. So you gotta get right on it. You're on the air. Hello.
+It's already been done. I've got an audio book. You didn't know that?
+
+[02:18:15] Caller 66:  
+On Audible?
+
+[02:18:16] Art Bell:  
+An Audible audio book. Well, what other kind of audio book would there be? You're on the air. Hello. Hello. Hello. Going once. Going twice. Oops! Too late. Gotta be fast. Come on, folks. This is fast blast. So you gotta get right on it. You're on the air. Hello.
 
 [02:18:34] Caller 67:  
 Art.
