@@ -846,7 +846,7 @@ Rendlesham Forest. My guest is John Burroughs, and it seems to me, you know, I w
 Well, okay. There's a couple of things to consider. Number one, I went back out there on the third night on my own. I was off duty. Hypnosis is what that came out.
 
 [01:18:07] Art Bell:  
-Right, right, right. And Elizabeth writes; she sends me a computer message here, wormhole message, saying I'm getting lost. Did he finish describing what happened as perceived under hypnosis? I'm not sure we did really. You said some of it, but is there more?
+Right, right, right. And Elizabeth writes; she sends me a computer message here, wormhole message, saying, "I'm getting lost. Did he finish describing what happened as perceived under hypnosis?" I'm not sure we did really. You said some of it, but is there more?
 
 [01:18:25] John Burroughs:  
 Just basically that. Definitely, there was an interaction that it was communicating with us, and
