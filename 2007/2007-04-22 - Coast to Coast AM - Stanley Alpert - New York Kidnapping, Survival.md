@@ -454,7 +454,7 @@ All right, thanks.
 You're very welcome. And we continue to get rave reviews on Pizza Punch. People are ordering more, and I guess that's the best review of all, right? When people come back for more, incredible. Wildcard line, you're on the air. Hi.
 
 [00:38:39] Caller 12 (John):  
-Hi, Art. This is John calling from Sellersburg, Pennsylvania.
+Hi, Art. This is John calling from Saylorsburg, Pennsylvania.
 
 [00:38:42] Art Bell:  
 Hey, John.
