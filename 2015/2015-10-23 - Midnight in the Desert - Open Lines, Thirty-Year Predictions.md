@@ -1336,7 +1336,7 @@ Yes, your name.
 Oh.
 
 [01:22:00] Art Bell:  
-Oh. She hung up. Maybe it was just the fact that I said your name. I have to give my name. Oh no! I'm hanging up. I tried. You know, I couldn't get the spelling. I couldn't pronounce it. It was only her first name. Really, nothing to worry about, frankly. My name. Oh no! Hang up. Let's try another one. Lino, I believe it is Lino or Lino.
+Oh. She hung up. Maybe it was just the fact that I said your name. "I have to give my name. Oh no! I'm hanging up." I tried. You know, I couldn't get the spelling. I couldn't pronounce it. It was only her first name. Really, nothing to worry about, frankly. My name. Oh no! Hang up. Let's try another one. Lino, I believe it is Lino or Lino.
 
 [01:22:29] Caller 17 (Lino):  
 Yeah, you got it right the first time, Art. How you doing?
