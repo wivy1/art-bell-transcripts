@@ -259,7 +259,13 @@ Well, I think they meditate.
 I might even. I thought they even see rods. You know. You know what rods?
 
 [00:10:57] Caller 4:  
-Yeah, those that rod thing. I always wondered about that. Don't you think that's possible? I think it's possible that they want to see things and they just get tired of not seeing anything. They just pounce on it.
+Yeah, those that rod thing. I always wondered about that.
+
+[00:11:00] Art Bell:  
+Don't you think that's possible?
+
+[00:11:01] Caller 4:  
+I think it's possible that they want to see things and they just get tired of not seeing anything. They just pounce on it.
 
 [00:11:06] Art Bell:  
 And so they make them up.
