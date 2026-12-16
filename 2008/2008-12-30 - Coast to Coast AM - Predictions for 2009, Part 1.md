@@ -1519,7 +1519,7 @@ Yes.
 Okay. There was a rumor that the Chrysler and GM financial arms were going to merge, but that the talks for the you know the bigger part was were off.
 
 [01:34:28] Caller 28 (Joe):  
-Yeah. Well, I think they're going the financial and the automaker, and I think they're all going to put the whole kitchen cupboard in there.
+Yeah. Well, I think they're going the financial and the automaker, and I think they're all going to put the whole kit and caboodle in there.
 
 [01:34:37] Art Bell:  
 Okay, and you think that'll happen? I'm sorry, by when?
