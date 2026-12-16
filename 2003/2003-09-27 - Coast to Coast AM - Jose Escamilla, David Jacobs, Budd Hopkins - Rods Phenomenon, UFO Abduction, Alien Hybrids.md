@@ -74,13 +74,13 @@ Effect shot under a light,
 Right?
 
 [00:12:50] Jose Escamilla:  
-And man, you could run your hand in front of the camera and it'll look like a freaking rod, because it's not going to capture the true essence of what's happening in front of the lens. Now, one thing that this guy Brian, whatever his name is, you know, he claims, well, we're not debunkers and this, that, and the other. Well, that's fine, but you know, he never contacted me.
+And man, you could run your hand in front of the camera and it'll look like a freaking rod, because it's not going to capture the true essence of what's happening in front of the lens. Now, one thing that this guy Brian, whatever his name is, you know, he claims, well, we're not debunkers and this, that, and the other. Well, that's fine, but you know, he never contacted me...
 
 [00:13:08] Art Bell:  
 Well, I,
 
 [00:13:08] Jose Escamilla:  
-You know, sit down and look at the evidence that we have. We have other stuff too.
+You know, to sit down and look at the evidence that we have. We have other stuff too.
 
 [00:13:12] Art Bell:  
 I think to be fair, you know what I did? I went back to the mother website and I looked, and they're not debunkers. I mean, they're really more ufologists, frankly, than they are debunkers.
