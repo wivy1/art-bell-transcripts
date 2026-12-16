@@ -1187,7 +1187,7 @@ Now, do you realize, caller, that you're talking to somebody in the SETI project
 Absolutely. And here's the link, or here's the comparison. Okay. Can I ask you, Seth, how much dollars have been spent on the SETI program, and engage you in a response as to why some of those dollars aren't directly going into programs such as Steven Greer's?
 
 [01:32:06] Seth Shostak:  
-Well, I can tell you. Well, the amount of money that we spend, we're by far the biggest of the SETI experiments going on now, and it's between four and five million dollars a year. That's what it costs. You have a couple of dozen people, engineers, scientists. You've got this expensive telescope. You've got some sophisticated equipment.
+Well, I can tell you. Well, the amount of money that we spend, we're by far the biggest of the SETI experiments going on now, and it's between $4 million and $5 million a year. That's what it costs. You have a couple of dozen people, engineers, scientists. You've got this expensive telescope. You've got some sophisticated equipment.
 
 [01:32:26] Caller 1 (Jonathan):  
 And how many field investigation teams do you think that would fund for one year? And how many points of the planet could be covered?
