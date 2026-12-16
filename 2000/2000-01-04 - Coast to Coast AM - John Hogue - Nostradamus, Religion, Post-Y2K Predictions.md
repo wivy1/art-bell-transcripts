@@ -1474,10 +1474,7 @@ I don't want to be there. So get back to that place where I'm standing naked wit
 Well, you may get your wish.
 
 [02:21:47] Caller 6 (Josh):  
-Wait,
-
-[02:21:47] Art Bell:  
-I hope so.
+Wait, I hope so.
 
 [02:21:50] Caller 6 (Josh):  
 Hold on, Art. Well, what I wanted to say is, I understand. I agree with you on this whole thing because, well, for one thing, I've actually seen. I admit I've seen a couple visions. I have seen a whole bunch of visions over my life and youth, specifically involving this end of the world scenario. And the most reoccurring thing in the visions is the cause is simple stupidity.
