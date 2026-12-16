@@ -224,7 +224,7 @@ That's right. Just like Skip Sudduth, the actor who used to be on Third Watch. T
 All right. Oh, I'll be darned. All right, Mark. If you would, what are your conditions right now?
 
 [00:22:10] Mark Sudduth:  
-Right now, we had a wind gust to 63 miles per hour here in Gulfport, down at the Erie Pier, right on the Gulf of Mexico. The air pressure is 1,001.8 millibars, and the air temperature is 76.7 with light rain. We can't get any more detail than that.
+Right now, we had a wind gust to 63 miles per hour here in Gulfport, down at the Urie Pier, right on the Gulf of Mexico. The air pressure is 1,001.8 millibars, and the air temperature is 76.7 with light rain. We can't get any more detail than that.
 
 [00:22:28] Art Bell:  
 Okay, no, that's very good, very good indeed.
