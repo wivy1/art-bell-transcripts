@@ -2833,8 +2833,11 @@ Yeah, this is Jimmy from Bakersfield.
 [02:01:42] Art Bell:  
 Jimmy. Yeah. Oh, you're right there. You're in the same town as Dallas.
 
-[02:01:46] Caller 10 (Jimmy):  
-Yeah, Jimmy. How are you? Hi. How you doing? Good. Well, I have a plan, but before that, I heard the noise from the hole a few minutes ago.
+[02:01:46] Dallas Thompson:  
+Yeah, Jimmy. How are you?
+
+[02:01:47] Caller 10 (Jimmy):  
+Hi. How you doing? Good. Well, I have a plan, but before that, I heard the noise from the hole a few minutes ago.
 
 [02:01:53] Art Bell:  
 Yes.
