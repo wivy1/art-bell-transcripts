@@ -481,8 +481,11 @@ Yes.
 [01:01:36] Art Bell:  
 Clearly a child's voice. Very troubling. Really troubling. One more time. Here it is. Listen carefully.
 
-[01:01:44] EVP recording:  
-Can you tell me who you are? My name is Barbara and this is Brendan. How old are you?
+[01:01:44] Barbara McBeath (recording):  
+Can you tell me who you are? My name is Barbara and this is Brendan.
+
+[01:01:53] Brendan Cook (recording):  
+How old are you?
 
 [01:02:01] Art Bell:  
 Do they read minds?
