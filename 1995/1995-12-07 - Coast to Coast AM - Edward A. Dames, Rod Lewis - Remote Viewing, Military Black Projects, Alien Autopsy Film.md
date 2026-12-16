@@ -1022,7 +1022,7 @@ Which is Owl, Dale Graf, which is Raven, Jack Verona, which we don't know what h
 Mm-hmm.
 
 [01:42:00] Dr. Rod Lewis:  
-And met with Linda Moulton Howe at Kirtland Air Force Base. His name is Falcon. Christopher Green is Blue Jay. Robert Collins is Condor. Ernie Kellerhouse is Hawk. Scott C B Jones is Chickadee, and Bill Moore we don't know his name either. And John Alexander is Pelican. And John Alexander, by the way, is also on the board of Cytech, along with General Albert Stubblebine, who is the former head of Incom.
+And met with Linda Moulton Howe at Kirtland Air Force Base. His name is Falcon. Christopher Green is Blue Jay. Robert Collins is Condor. Ernie Kellerhouse is Hawk. Scott C B Jones is Chickadee, and Bill Moore we don't know his name either. And John Alexander is Pelican. And John Alexander, by the way, is also on the board of Psi Tech, along with General Albert Stubblebine, who is the former head of INSCOM.
 
 [01:42:26] Art Bell:  
 Incredible. Hold on just a moment. We'll be right back to you. Doctor Rod Lewis is with us. He's our guest. We'll be right back.
