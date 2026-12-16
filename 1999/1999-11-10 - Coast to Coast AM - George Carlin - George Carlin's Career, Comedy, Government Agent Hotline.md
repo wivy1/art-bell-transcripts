@@ -1882,13 +1882,13 @@ All right, first-time caller line, you're on the air with George Carlin. Hello.
 [02:00:34] Caller 7 (Zan):  
 Yeah. Hello, George. How are you? I have two questions, if I may.
 
-[02:00:37] Art Bell:  
+[02:00:37] George Carlin:  
 What's your name, sir?
 
 [02:00:39] Caller 7 (Zan):  
 Where Where am I? Los Angeles.
 
-[02:00:40] Art Bell:  
+[02:00:40] George Carlin:  
 Oh, I mean your name, sir.
 
 [02:00:41] Caller 7 (Zan):  
