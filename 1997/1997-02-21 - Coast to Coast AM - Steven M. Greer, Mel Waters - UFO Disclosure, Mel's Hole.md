@@ -2868,7 +2868,7 @@ Yeah, that that's that's true.
 All right, east of the Rockies, you're on the air with Mel.
 
 [02:39:23] Caller 35:  
-Hi, WKY, Sarasota. Sarasota, Florida. Let me say, let's throw Mike from Las Vegas down the hole.
+Hi, WKXY, Sarasota. Sarasota, Florida. Let me say, let's throw Mike from Las Vegas down the hole.
 
 [02:39:29] Art Bell:  
 Really?
