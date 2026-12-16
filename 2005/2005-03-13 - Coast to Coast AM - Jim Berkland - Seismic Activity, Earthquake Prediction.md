@@ -1729,7 +1729,13 @@ Well, but you know what happened?
 What?
 
 [02:10:12] Jim Berkland:  
-They said they lost that tape. They lost the tape. It was mailed all the way from Menlo Park to Palo Alto, you know, which have you can spit across the boundary.
+They said they lost that tape.
+
+[02:10:14] Art Bell:  
+They lost the tape.
+
+[02:10:14] Jim Berkland:  
+It was mailed all the way from Menlo Park to Palo Alto, you know, which have you can spit across the boundary.
 
 [02:10:20] Art Bell:  
 Well, maybe they had to send it to Rosemary.
