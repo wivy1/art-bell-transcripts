@@ -350,7 +350,7 @@ Oh, by far.
 So that's how big a deal it is that we're talking about here. I mean, everything, literally, your lifestyle, your life, the life of those people in the world, all of it rests on the ability of this world to figure out a way to stop doing some of what we're doing right now and find a new way to do it, or else.
 
 [00:36:11] David Wilcock:  
-Hypothetically, let's say that part of the reason, or maybe the main reason, for the extinguishing of these free energy scientists, of which I'm aware of more examples than I've given, has to do with money. Well, the bottom line is that how can you make money when there's nobody there? How can you make money when the world itself has been irreversibly damaged by the continuing abuse of these fossil fuels? If there's any truth to the idea of peak oil, then we don't really have much more, and that's why gas is two dollars a gallon right now.
+Hypothetically, let's say that part of the reason, or maybe the main reason, for the extinguishing of these free energy scientists, of which I'm aware of more examples than I've given, has to do with money. Well, the bottom line is that how can you make money when there's nobody there? How can you make money when the world itself has been irreversibly damaged by the continuing abuse of these fossil fuels? If there's any truth to the idea of peak oil, then we don't really have much more, and that's why gas is $2 a gallon right now.
 
 [00:36:47] Art Bell:  
 Actually, hit three bucks a gallon in Santa Barbara, $3.09 or something horrible like that in Santa Barbara. I knew we'd hit $3 gas, and
