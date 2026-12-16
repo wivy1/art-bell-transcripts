@@ -104,7 +104,7 @@ Well, thank you. It's great to be here.
 Hey, good to talk to you. I wanted to talk about the last show. Well, the second to last show you did, which was spectacular, with the the UFO affidavit, and it's just very interesting to me that when something like that comes out, the government has no comment on it at all. Because I followed it for a couple of days after, and I thought an affidavit like this has to have some kind of reaction.
 
 [00:25:51] Art Bell:  
-Well, I would take the same thing, but the lack of reaction from the government is not a surprise. However, listen, I'll agree with you. I guess that a dying declaration carries a lot of weight. I mean, when somebody is, you know, their last few moments on Earth, they're very unlikely to tell a lie, and the law recognizes that in terms of giving more weight to a dying declaration,
+Well, I would think the same thing, but the lack of reaction from the government is not a surprise. However, listen, I'll agree with you. I guess that a dying declaration carries a lot of weight. I mean, when somebody is, you know, their last few moments on Earth, they're very unlikely to tell a lie, and the law recognizes that in terms of giving more weight to a dying declaration,
 
 [00:26:16] Caller 2:  
 Right? And the best part about it is, I think that that the lack of reaction basically proves it to be true.
@@ -133,7 +133,7 @@ Now he is it a he or she?
 [00:27:14] Caller 3 (J.C.):  
 It's a he. Excuse me.
 
-The Lord's a man. Everyone knows the Lord.
+The Lord's a man. Everyone knows that the Lord's a man.
 
 [00:27:19] Art Bell:  
 You said she. You really slipped up, buddy. You said she.
