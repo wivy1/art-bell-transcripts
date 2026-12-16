@@ -1759,7 +1759,7 @@ No, he can't. He's scared, and why wouldn't he be? You're Art Bell, and he's not
 [01:54:53] Art Bell:  
 Right? Yeah. Well, I hear that he's crowd funded his way to the star system Tumerik, where he'll probably attempt a landing on the planet.
 
-[01:55:03] Caller 21 (Michael):  
+[01:55:03] Art Bell:  
 At 11:11, I'm sure.
 
 [01:55:04] Art Bell:  
@@ -2400,10 +2400,10 @@ Well, that certainly, through the ages, has motivated many people to go on many 
 The reason that I called you is because my son wants to arrange a live communication from 2060 to you from Mars.
 
 [02:24:58] Art Bell:  
-Oh, good lord, yes. Good lord, yes.
+Oh, good lord, yes. Good lord, yes. And here's what I would suggest.
 
 [02:25:01] Caller 23 (Frank):  
-And here's what I would suggest. In preparation, and it will take some time to arrange this, but there is a very good reason that he feels very strongly that this needs to occur.
+In preparation, and it will take some time to arrange this, but there is a very good reason that he feels very strongly that this needs to occur.
 
 [02:25:16] Art Bell:  
 I'm with him,
