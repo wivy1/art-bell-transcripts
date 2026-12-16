@@ -1923,10 +1923,10 @@ Yeah. No doubt.
 J. Allen Hynek's book, UFO Report. He was a leading astronomer on the Project Blue Book. Used to call UFO enthusiasts crackpots. He became convinced by the body of evidence, all you got to do is look. You say you got an open mind, Peter. Just look, check it out.
 
 [02:48:51] Peter Ward:  
-I got an open mind, but here I'll reply to that. Just it just strikes me, Paul Allen in Seattle has now given I think 24 million bucks to SETI. Now if we were being visited, SETI wouldn't have to do what SETI's doing. They could save all the money. I mean, it'd be over, wouldn't it? Why would you have to go look?
+I got an open mind, but here I'll reply to that. Just it just strikes me, Paul Allen in Seattle has now given I think 24 million bucks to SETI. Now if we were being visited, SETI wouldn't have to do what SETI's doing. They could save all the money. I mean, it'd be over, wouldn't it?
 
 [02:49:09] Art Bell:  
-They of course say that themselves. Ah. And as result of that hypothesis, they actually scoff at such suggestions. It's pretty much of a well, show us. And you know that's a fair position to take. I mean, they too will say, well, I've got an open mind, but I really don't see the evidence, and despite this last caller's claim about documents, and I'm certainly as well familiar with any of them as most of them as anybody. It's not irrefutable evidence, not yet. I don't think it's close. I've had sightings myself, Peter. So I'm, you know, I'm teetering in a strange place here, but it's still not, in my mind, irrefutable. But it's close. It's close for people like that caller.
+Why would you have to go look? They of course say that themselves. Ah. And as result of that hypothesis, they actually scoff at such suggestions. It's pretty much of a well, show us. And you know that's a fair position to take. I mean, they too will say, well, I've got an open mind, but I really don't see the evidence, and despite this last caller's claim about documents, and I'm certainly as well familiar with any of them as most of them as anybody. It's not irrefutable evidence, not yet. I don't think it's close. I've had sightings myself, Peter. So I'm, you know, I'm teetering in a strange place here, but it's still not, in my mind, irrefutable. But it's close. It's close for people like that caller.
 
 [02:50:03] Peter Ward:  
 Well, there's room to hope.
