@@ -711,7 +711,7 @@ Oh, she can. So, so during the break, you think Sherry can get it on?
 Sure, sure.
 
 [01:13:52] Art Bell:  
-All right then. This one is also going to absolutely blow your mind. Here's what was sent with it. It says this photograph was taken by a 19-year-old serviceman out of an airplane window on Easter morning of 1963. His only intention was to capture sunrise beyond Mount Fuji. When the roll of film was developed, he was astonished to discover what appears to be Christ with arms outstretched, plainly visible, plainly visible.
+All right then. This one is also going to absolutely blow your mind. Here's what was sent with it. It says, "This photograph was taken by a 19-year-old serviceman out of an airplane window on Easter morning of 1963. His only intention was to capture sunrise beyond Mount Fuji. When the roll of film was developed, he was astonished to discover what appears to be Christ with arms outstretched, plainly visible, plainly visible."
 
 [01:14:29] Brad Steiger:  
 I've seen that.
@@ -723,7 +723,7 @@ Have you?
 Yeah, it's really remarkable.
 
 [01:14:32] Art Bell:  
-He kept the photograph to himself, not knowing what to do with it. Upon his release from the service, he gave it to our maternal grandfather, who kept it in an envelope, a cigar box, with his personal and sentimental belongings for the rest of his life. Upon his passing, the angel photograph was discovered there. It's our hope that it serves to bring joy and a reminder that we are not alone; that miracles do indeed happen to everyone who sees it. The photograph is the property and treasure of the Dennis family of Mammoth Lakes, California.
+"He kept the photograph to himself, not knowing what to do with it. Upon his release from the service, he gave it to our maternal grandfather, who kept it in an envelope, a cigar box, with his personal and sentimental belongings for the rest of his life. Upon his passing, the angel photograph was discovered there. It's our hope that it serves to bring joy and a reminder that we are not alone; that miracles do indeed happen to everyone who sees it. The photograph is the property and treasure of the Dennis family of Mammoth Lakes, California."
 
 [01:15:07] Brad Steiger:  
 Well, maybe I spoke too soon because the one I saw was given to me by someone I believe in Spokane from their family. I mean, you know, after all, many people receive miracles.
