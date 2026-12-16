@@ -312,7 +312,7 @@ Yeah, that's my friend Joey Diaz has a he's got a quote that you can't really sa
 Okay,
 
 [00:28:29] Joe Rogan:  
-But it's either blue cheese with wings or then something explicit. But that's Joey Diaz. If you don't know, he is he's the funniest person. I believe the funniest person that's ever lived.
+But it's either blue cheese with wings or then something explicit. But that's Joey Diaz. If you don't know who he is, he's the funniest person. I believe the funniest person that's ever lived.
 
 [00:28:40] Art Bell:  
 When you do a podcast show, do you need somebody to bounce off of? I mean, do you do it absolutely by yourself, or do you have somebody?
