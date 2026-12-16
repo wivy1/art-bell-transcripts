@@ -735,13 +735,13 @@ Don't change the past.
 Well,
 
 [01:29:18] Lynne McTaggart:  
-But that is affecting the past. The future goes back and fixes the
+But that is affecting the past. The future goes back and fixes the present, changes the present.
 
 [01:29:22] Art Bell:  
-Present, changes the present.
+Changes the present.
 
 [01:29:25] Lynne McTaggart:  
-Changes the present. Yeah, that's what a lot of people are talking about. A lot of scientists have now evidence to show, in a sense, the past, our past and our present, are shaking hands with each other all the time. The future is constantly affecting. Future conditions are constantly affecting the present.
+Yeah, that's what a lot of people are talking about. A lot of scientists have now evidence to show, in a sense, the past, our past and our present, are shaking hands with each other all the time. The future is constantly affecting. Future conditions are constantly affecting the present.
 
 [01:29:48] Art Bell:  
 This is such exciting research, Lynne. Where do we go from here with it? Where does the research go?
