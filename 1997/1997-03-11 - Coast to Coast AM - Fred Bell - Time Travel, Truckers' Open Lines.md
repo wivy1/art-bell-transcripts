@@ -2632,10 +2632,10 @@ Well, I would.
 Well, that's all right.
 
 [02:24:45] Caller 20:  
-Give us tapes to listen to with the company that I've got three trucks. Most of my drivers listen to you. We talk about it when we're together, and we turn the TV off and listen to you when we're alone most of the time. And I don't know. I feel more informed that
+Give us tapes to listen to with the company that I've got three trucks. Most of my drivers listen to you. We talk about it when we're together, and we turn the TV off and listen to you when we're alone most of the time. And I don't know. I feel more informed that way.
 
 [02:25:04] Art Bell:  
-Way. All right, my friend. Thank you so very much. I really appreciate it. You're beginning to get the idea. Wildcard line, you're on the air. Good morning.
+All right, my friend. Thank you so very much. I really appreciate it. You're beginning to get the idea. Wildcard line, you're on the air. Good morning.
 
 [02:25:11] Caller 21 (Lonnie):  
 Well, good morning, Art Bell.
