@@ -1869,10 +1869,10 @@ Well, I'll tell you again. The course, the mind development course that I have, 
 Thank you.
 
 [02:32:26] Art Bell:  
-We got to go. Thank you. Have a wonderful night, Evelyn. Talk to you next time.
+We got to go. Thank you. Have a wonderful night, Evelyn.
 
 [02:32:30] Evelyn Paglini:  
-Thank you so much. Bye-bye.
+Talk to you next time. Thank you so much. Bye-bye.
 
 [02:32:31] Art Bell:  
 That, ladies and gentlemen, is Evelyn Paglini from the High Desert. Tomorrow night, Ed Dames. You remember about the bees, right? Good night from the High Desert.
