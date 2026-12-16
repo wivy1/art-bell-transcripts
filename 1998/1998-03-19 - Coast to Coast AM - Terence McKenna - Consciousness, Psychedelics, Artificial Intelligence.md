@@ -1760,10 +1760,10 @@ Well, ibogaine was made was put in that Schedule One in that week of hysteria ba
 The answer, Terence, is they're McKenna is their chicken. Now we're out of time. I want to ask you one quick question. One of our network employees just came back from Hawaii, Honolulu, and elsewhere, and said the island is like a crispy critter. It's so dry. It's they. She had never seen Hawaii in the state it's in right now. Is that true?
 
 [04:51:21] Terence McKenna:  
-Yeah, the way the El Nino works is these huge storms in California. That's all our winter water, and we until a week ago had not seen them since before Halloween. Wow. Now we're getting weak rain occasionally, but people who didn't store water are in trouble, and the coffee people are screaming. Boy,
+Yeah, the way the El Nino works is these huge storms in California. That's all our winter water, and we until a week ago had not seen them since before Halloween. Wow. Now we're getting weak rain occasionally, but people who didn't store water are in trouble, and the coffee people are screaming.
 
 [04:51:47] Art Bell:  
-That's almost impossible to imagine. Recalling the Hawaii that I saw when I was living on Maui. Listen, that's it. We've gone through all the hours, Terence, and once again you have been ever so gracious. What a wonderful interview! And aside from a few interruptions, your new phone system in the wilderness is working just spiffy. Terence, gotta say good night.
+Boy, that's almost impossible to imagine, recalling the Hawaii that I saw when I was living on Maui. Listen, that's it. We've gone through all the hours, Terence, and once again you have been ever so gracious. What a wonderful interview! And aside from a few interruptions, your new phone system in the wilderness is working just spiffy. Terence, gotta say good night.
 
 [04:52:09] Terence McKenna:  
 It's a great pleasure to talk to you, Art.
