@@ -29,10 +29,10 @@ Well, it depends where you're positioned, I suppose. I mean, there are people th
 Well, Professor, your academic credentials in a big crisis for you were challenged by Harvard, and I talked to I said a few minutes ago on the telephone, just before we got on the air, that I had spoken to your lawyer, and he said, "What lawyer?" And I said, "Well, the man who helped you or represented you when you were in that crisis, and his name is Danny Sheehan."
 
 [00:07:28] John Mack:  
-You're talking about
+Danny Sheehan, you're talking about...
 
 [00:07:29] Art Bell:  
-And Danny Sheehan,
+Yeah, Danny Sheehan, right.
 
 [00:07:30] John Mack:  
 No. I mean, when I was thinking about like now, you know, lawyer. This was a few years back that he and I worked together on that, on my case, as they say.
@@ -203,7 +203,10 @@ Well, what would you imagine the question to be tried?
 What's going on? I see. I don't think there should. I personally don't think there should be a good guy and a bad guy in this. I don't think it should become some adversarial thing between sort of the prosecutors and the government cover up. I don't think it's about that. I think it's not about anybody's doing anything bad. I think it. They're people that that in the scientific community that ought to be questioned. They're people in government. They're people in the religious community. People in psychology, psychiatry. In other words, it would. My idea of this would be to get the truth. It was to get to the bottom of what is really. Of course, the UFO community is crucial here. What is really going on? What do we know? How can we find out? It wouldn't be like this. Some bad guys covering things up. See, I think that's the wrong approach. I think that that that. I mean, I support full disclosure, and I support people that you know, like Steven Greer, that are trying to get as much knowledge through the government as possible. I think that's a good. Those are very good things to do. I just think this that the ring of trial tribunal should not convey that what he's trying to do is to put some person or some group on trial.
 
 [00:41:51] Art Bell:  
-No, no, no, no. But rather have an open forum that would create a way of bringing witnesses forward to get at the real facts of this whole UFO encounter.
+No, no, no, no.
+
+[00:41:52] John Mack:  
+But rather have an open forum that would create a way of bringing witnesses forward to get at the real facts of this whole UFO encounter.
 
 [00:42:07] Art Bell:  
 Yes, but obviously for balance and for consideration of the federal judges, there would have to be one side which would be presenting the, I suppose, skeptical side, huh?
