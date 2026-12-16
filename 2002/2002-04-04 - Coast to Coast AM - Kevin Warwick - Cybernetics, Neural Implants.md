@@ -1481,10 +1481,10 @@ There's a million plugs. You just can't do it.
 Yeah, you might be able to pull one individual plug somewhere, but that's it. You've just- there's just one thing. There are millions upon millions of other plugs that you've got no opportunity- So, and that's true for every- No, I think there's no way of switching the internet off realistically.
 
 [01:52:22] Art Bell:  
-Well, they're beginning- they're going down the road now of these new computers, these- oh, what do they call them? These, not
+Well, they're beginning- they're going down the road now of these new computers, these- oh, what do they call them? These,
 
 [01:52:34] Kevin Warwick:  
-Supercomputers.
+Not supercomputers.
 
 [01:52:35] Art Bell:  
 No, no, no, no. These are little tiny things that are going to be the future of computers, and it won't come to me at the moment what they are.
