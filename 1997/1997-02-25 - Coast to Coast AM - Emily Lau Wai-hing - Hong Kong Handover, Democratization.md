@@ -1199,10 +1199,10 @@ Yeah, yeah, don't give out the number. However, you have so for all of Anchorage
 Right? Right.
 
 [02:07:07] Art Bell:  
-Well, there must be more. Anything else
+Well, there must be more than one number.
 
 [02:07:08] Caller 13 (Nelson):  
-Is a surcharge that's anywhere between two and six dollars an hour.
+Anything else is a surcharge that's anywhere between two and six dollars an hour.
 
 [02:07:13] Art Bell:  
 Uh huh.
