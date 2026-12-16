@@ -493,7 +493,7 @@ All right, fire away.
 [00:43:15] David John Oates:  
 That is what we'll do. And I picked up the tape about ten minutes into the interview. I was on a time crunch. I just come back from vacation, and I really went straight to the heart of the matter. So this is the first forward transcript I picked
 
-[00:43:30] Kent:  
+[00:43:30] Kent (recording):  
 Put the cap onto the Federal Express cylinder, seal it, take it down to the lady where the Federal Express machine is, and then she fills out the labels, puts them on there, and puts them into the outbound box for Federal Express.
 
 [00:43:42] Art Bell:  
@@ -508,7 +508,7 @@ And that's right. Right.
 [00:43:49] David John Oates:  
 Okay. Now the first reversal, it's not so much what it told me. It was as you probably know, reversals are generally complementary. By complementary, I mean they relate to the forward dialogue. They either confirm or deny what the man is saying forwards. Now the first thing about those Kent reversals is that the reversal itself was not totally related to what he was saying forwards. It was more of a commentary of thought that he was thinking at the time. The first one says, " We deal with the snide bigot."
 
-[00:44:20] Kent:  
+[00:44:20] Kent (recording):  
 You deal with a snide bigot.
 
 [00:44:24] David John Oates:  
@@ -520,7 +520,7 @@ Yeah, very clearly. We deal with a snide bigot. Sure.
 [00:44:28] David John Oates:  
 And we do it again.
 
-[00:44:29] Kent:  
+[00:44:29] Kent (recording):  
 You deal with a snide bigot.
 
 [00:44:30] Art Bell:  
@@ -571,7 +571,7 @@ All right. Let me, if you wouldn't mind, David. I want to hear that one more tim
 [00:45:48] David John Oates:  
 Okay, here it comes now.
 
-[00:45:50] Kent:  
+[00:45:50] Kent (recording):  
 We deal with a snide bigot.
 
 [00:45:52] Art Bell:  
@@ -580,7 +580,7 @@ Okay, that's quite clear. We deal with a snide bigot. All right, got it.
 [00:45:56] David John Oates:  
 Do it again.
 
-[00:45:58] Kent:  
+[00:45:58] Kent (recording):  
 We deal with a snide bigot.
 
 [00:45:59] Art Bell:  
@@ -646,7 +646,7 @@ Right.
 [00:48:21] David John Oates:  
 And here we go.
 
-[00:48:22] Kent:  
+[00:48:22] Kent (recording):  
 Sitting there drinking some hot chocolate there when the maintenance tech guy walked in. You know we always we've always seen each other in halls and whatever. You know we've always give the guy greeting of the day. You know and sure everything.
 
 [00:48:36] David John Oates:  
@@ -703,7 +703,7 @@ There's been a whole lot going on in the background. Believe me. Anyway, proceed
 [00:50:57] David John Oates:  
 And once again, I'm pleased I did not know, because we've got completely independent corroborative information. Okay, so here we go. We continue up. He's picking up the picture.
 
-[00:51:07] Kent:  
+[00:51:07] Kent (recording):  
 So I went over to pick up that picture. I set it down on the table, and I had to unroll that so I could put that picture back in there.
 
 [00:51:18] David John Oates:  
@@ -775,7 +775,7 @@ Huh? Okay. I think that's David's Aussie accent. Let's see.
 [00:53:41] David John Oates:  
 Let's flat it down.
 
-[00:53:43] Kent:  
+[00:53:43] Kent (recording):  
 The baggy shore and the baggy earth.
 
 [00:53:47] Art Bell:  
@@ -787,7 +787,7 @@ It sounds like the Bagish warned the baggy earth. Something like that.
 [00:53:52] Art Bell:  
 The baggy shore and the baggy earth. Yeah, I agree.
 
-[00:53:54] Kent:  
+[00:53:54] Kent (recording):  
 The baggy shore and the baggy earth.
 
 [00:53:57] Richard C. Hoagland:  
@@ -814,7 +814,7 @@ All right, well let us continue.
 [00:55:31] David John Oates:  
 Okay, all right. We are looking now at this one here.
 
-[00:55:36] Kent:  
+[00:55:36] Kent (recording):  
 One of the walls has been knocked out. Like, say, if you went inside and had a sledgehammer or something and was knocking out the wall, there was like a rock of, you know, there was rocks that was coming out from that wall.
 
 [00:55:51] David John Oates:  
@@ -838,7 +838,7 @@ All right, David. Do you have the one before that when you just played, yeah, th
 [00:57:04] David John Oates:  
 Okay, well I didn't play that one because there was a word I was unsure of. But maybe if someone can listen to the reversal, they can pick that word out. I actually think it's a he's mentioning someone's name. So let's run that. I'm picking and choosing what I play, Richard.
 
-[00:57:23] Kent:  
+[00:57:23] Kent (recording):  
 One of the photographs that we looked at was okay. Now picture World War II. Okay, picture the bombed out cities of Germany.
 
 [00:57:31] David John Oates:  
@@ -865,7 +865,7 @@ All right. Now just with one more before the bottom of the hour here.
 [00:58:57] David John Oates:  
 Okay. All right. Let's go.
 
-[00:59:01] Kent:  
+[00:59:01] Kent (recording):  
 And you know he's given us a few unpleasant subtleties there as he's putting the photographs back in between the cardboard, and he immediately rushes out there with him.
 
 [00:59:15] David John Oates:  
@@ -883,7 +883,7 @@ Once again, here I am. Well, all right. Back now to Richard C. Hoagland and Davi
 [01:02:05] David John Oates:  
 Ah, yes, I do. Here it is.
 
-[01:02:06] Kent:  
+[01:02:06] Kent (recording):  
 Handle Houston.
 
 [01:02:08] Art Bell:  
@@ -946,7 +946,7 @@ Okay, all right. We're going into this. This one is a significant reversal. I'm 
 [01:04:06] Art Bell:  
 Right,
 
-[01:04:07] Kent:  
+[01:04:07] Kent (recording):  
 Because one of the bigwigs down here didn't like me looking at them pictures.
 
 [01:04:11] David John Oates:  
@@ -982,7 +982,7 @@ And I heard this reversal. The reversal itself doesn't make much sense to me, bu
 [01:05:44] Art Bell:  
 All right, let's hear it.
 
-[01:05:45] Kent:  
+[01:05:45] Kent (recording):  
 Yes, I did. Yes, I yes I did. And he said it doesn't matter. You should have just put the picture back in there. We don't need. We don't. He said, " No, not him." Now the other bigwig that I heard down there in the cafeteria, we don't need the American public looking at these pictures.
 
 [01:06:04] David John Oates:  
@@ -1015,7 +1015,7 @@ Would make sense. So this tells us that he's not an outsider, not somebody just 
 [01:08:00] David John Oates:  
 Right. Oh yeah. But well, by the time this stage came along, Richard, I was absolutely convinced. You know, and like I say, I've still only analyzed half this tape, and we'll have the whole story. Well, as much as I can get out by Saturday night in San Diego. All He also says in reverse names, many names, and I've still got to pull all these together. This is my preliminary analysis, and for that reason, it's a goldmine because names they do occur in reverse, but they are rare. And but he's got at least a half a dozen, and here's one. Here's one other name.
 
-[01:08:35] Kent:  
+[01:08:35] Kent (recording):  
 Because I was the one that put the label on myself, and it was going to Langley. It was going to Langley.
 
 [01:08:42] David John Oates:  
@@ -1051,10 +1051,10 @@ And he's confirming the hidden agenda by some group in this agency.
 [01:09:51] David John Oates:  
 Right. Okay. Now here we have a reversal about you, Art. Here we go.
 
-[01:09:56] Kent:  
+[01:09:56] Kent (recording):  
 I got the perfect guy you need to talk to, and I says, Well, who's that? He says, I don't really want to talk to anybody, and he says, You need to talk to Art Bell. And so he started going into this elaborate thing about your show and what it consists of and what it's you know what you talk about.
 
-[01:10:14] Art Bell:  
+[01:10:14] Art Bell (recording):  
 Please be sure and thank him for me.
 
 [01:10:16] David John Oates:  
@@ -1072,10 +1072,10 @@ Okay.
 [01:11:24] David John Oates:  
 Mm-hmm. Do it again. Reverse speech. And it's almost like, well, he will buy this story, if that makes sense. Okay, and I've just got one other reversal I want to play. Great. And that is another name is mentioned here. Very significant reversal. You don't even have this one on your script, Richard. I found this one just before we went to air. Okay. Here we go.
 
-[01:11:53] Kent:  
+[01:11:53] Kent (recording):  
 And I noticed that the phone had been moved. I mean, it wasn't in the same place. I mean, well, I could just tell that by just looking at the circle underneath the phone, where there's where the phone used to be.
 
-[01:12:02] Art Bell:  
+[01:12:02] Art Bell (recording):  
 I understand.
 
 [01:12:03] David John Oates:  
