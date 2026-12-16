@@ -933,7 +933,7 @@ Stand by, because I have several things to say to you, which otherwise I would h
 [01:00:24] Art Bell:  
 And I understand there is a birthday greeting here from the man that you just heard from Ross Mitchell. So if it's here, here it is.
 
-[01:00:34] Ross Mitchell:  
+[01:00:34] Ross Mitchell (recording):  
 Happy birthday, Art. This is your offstage announcer, Ross Mitchell, reminding you that old people like to give good advice and solace for no longer being able to provide bad examples.
 
 [01:00:43] Art Bell:  
@@ -1759,7 +1759,7 @@ Yeah, I suppose so.
 [01:40:12] Art Bell:  
 All right, I got to run. Thank you very much for the call, and good luck with whatever direction you morph.
 
-[01:41:05] Ross Mitchell:  
+[01:41:05] Ross Mitchell (recording):  
 Happy, happy birthday, Art! This is your offstage announcer, Ross Mitchell, and I just hope I look as distinguished as you do when I reach your age. By the way, the Smithsonian was wondering if you could send them some baby pictures for a display they're planning on the evolution of the talk show host. Art, here's to many more years of stimulating talk radio, continued success, and rapid growth of the Art Bell show. And as you paddle up the river of life in your leaky Kentucky, remember, Art, growing old is like being increasingly penalized for a crime you did not commit. Or as George Orwell said, at fifty, every man has the face he deserves.
 
 [01:41:43] Art Bell:  
