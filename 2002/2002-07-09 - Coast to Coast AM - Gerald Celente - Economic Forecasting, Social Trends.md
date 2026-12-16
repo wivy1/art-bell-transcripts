@@ -2137,10 +2137,10 @@ You know, it's stupid. It's right. I mean, you can't. So there are a lot of peop
 Yep. All right, Gerald. I very very very much appreciate your being here tonight. We're out of show, out of time. Your new book, What Zizi Gave Homeboy,
 
 [02:48:04] Gerald Celente:  
-Honey Boy,
+Honeyboy. Honeyboy from the South Bronx.
 
 [02:48:04] Art Bell:  
-Homeboy from the South Bronx. That's right. True story about love, wisdom, and the soul of America. Honey Boy. Well, Honey Boy, gotta go, and we'll do this again because it's been a blast.
+That's right. True story about love, wisdom, and the soul of America. Honey Boy. Well, Honey Boy, gotta go, and we'll do this again because it's been a blast.
 
 [02:48:15] Gerald Celente:  
 Thank you so much.
