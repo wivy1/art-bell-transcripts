@@ -698,7 +698,7 @@ Thank you.
 God, it's great to have you, George. You're not on a what kind of phone are you on now?
 
 [00:47:59] George Lutz:  
-I'm on a line.
+I'm on a hard line.
 
 [00:48:00] Art Bell:  
 Oh, you're on a hard line. Okay, good.
