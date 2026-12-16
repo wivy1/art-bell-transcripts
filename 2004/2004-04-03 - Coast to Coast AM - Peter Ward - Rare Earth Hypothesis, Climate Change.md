@@ -1437,7 +1437,13 @@ Hello.
 Yep.
 
 [02:21:28] Caller 10:  
-Yeah, I, well, I basically I wanted to say that you know it would seem to me that there could at least be some form of life, even if it's not you know technologically advanced life. Okay, you agree in various places, you know, in other solar systems, even if the planets in those solar systems have very hostile environments. I'd certainly like to see what's underneath the ice floes of Europa, given that it is covered seems to be covered in water, and you know may in fact, well, we don't know for sure, but you know there's some sort of a possibility that there could be life under underneath the
+Yeah, I, well, I basically I wanted to say that you know it would seem to me that there could at least be some form of life, even if it's not you know technologically advanced life.
+
+[02:21:38] Art Bell:  
+Okay, you agree.
+
+[02:21:39] Caller 10:  
+I mean, in various places, you know, in other solar systems, even if the planets in those solar systems have very hostile environments. I'd certainly like to see what's underneath the ice floes of Europa, given that it is covered seems to be covered in water, and you know may in fact, well, we don't know for sure, but you know there's some sort of a possibility that there could be life under underneath the
 
 [02:22:04] Art Bell:  
 Yes.
