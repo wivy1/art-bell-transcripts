@@ -1507,10 +1507,10 @@ I told you. What do you want me to do? Repeat it for the fifth time?
 No. And if you feel that we've covered as much as we can cover,
 
 [01:35:37] Courtney Brown:  
-I really think we have. It's time to replay the show.
+I really think we have.
 
 [01:35:40] Art Bell:  
-All right.
+It's time to replay the show. All right.
 
 [01:35:40] Courtney Brown:  
 And let all the audience know, I take responsibility for being stupid enough to come on the show and talk about somebody else's data. I was duped. I shouldn't have done that. But let everyone know, I am not backing away from the remote viewing data. The remote viewing data is a separate issue, and whoever wanted to get me tried to get me because of that remote viewing data, and your listeners should put two and two together and look at those sessions again.
