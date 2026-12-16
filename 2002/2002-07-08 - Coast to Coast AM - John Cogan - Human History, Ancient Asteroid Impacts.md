@@ -482,7 +482,13 @@ Yeah, that is enormous.
 And the ocean temperature went up also, but that wasn't in the ice core. Too, the carbon dioxide content of the atmosphere increased by almost three times. And the question there is, what's the source of it? Where did it come from? The ice age was cold and dry and deficient in carbon dioxide. Well, it came from the magma that exploded, and it came from the oceans. The ninety-five percent of the carbon dioxide-no
 
 [00:55:46] Art Bell:  
-Single volcanic or even multiple volcanic activity could account for that. Otherwise, could it? In other words, right now, for example, if several of the world's biggest volcanoes let loose fully, even fully, we would experience some change in temperature. But I want remember Pinatubo when it went. That's right. There was only a very tiny, tiny change in temperature. So something that would change a twenty-degree Fahrenheit, virtually overnight. That would have to be enormously more catastrophic than volcanoes. And the only thing I can think of would be what you're talking about.
+Single volcanic or even multiple volcanic activity could account for that. Otherwise, could it? In other words, right now, for example, if several of the world's biggest volcanoes let loose fully, even fully, we would experience some change in temperature. But I want remember Pinatubo when it went.
+
+[00:56:07] John Cogan:  
+That's right.
+
+[00:56:08] Art Bell:  
+There was only a very tiny, tiny change in temperature. So something that would change a twenty-degree Fahrenheit, virtually overnight. That would have to be enormously more catastrophic than volcanoes. And the only thing I can think of would be what you're talking about.
 
 [00:56:23] John Cogan:  
 That's right. The authors of the book are four PhDs from Australia, and they use exclamation points. And I've never seen those in a scientific paper before. The third thing that the core shows is volcanic ash, lots of it. And then four, the last thing the core shows is sea salt. Now, if you take Greenland and the pack ice that covered half the oceans of the world, went way down. It was thousands of miles away from any open water, and here's copious sea salts in this core. So we have all four of these things, and then the question is, what kind of an event could possibly produce these four things instantaneously, all at once?
