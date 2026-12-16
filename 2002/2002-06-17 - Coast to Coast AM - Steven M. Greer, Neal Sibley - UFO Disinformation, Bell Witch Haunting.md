@@ -1477,10 +1477,10 @@ No, no, wait, but this was okay. So this was the man who eventually did marry Be
 Right? Right. This. I should have told you this. The spirit wanted wanted Betsy to marry this person, if
 
 [01:55:29] Art Bell:  
-Not got it. Oh, oh! Now it comes together. In other words, the spirit had in mind who Betsy was going to marry. Right, because they wanted this information to
+Not got it. Oh, oh! Now it comes together. In other words, the spirit had in mind who Betsy was going to marry.
 
-[01:55:38] Neal Sibley:  
-Be revealed.
+[01:55:37] Neal Sibley:  
+Right, because they wanted this information to be revealed.
 
 [01:55:39] Art Bell:  
 Oh, I've got you. Okay, starting to
@@ -2226,25 +2226,16 @@ Yes.
 Have you, you know, there's a lot of people, Neal, who would not speak of this. In fact, there was a gap in in the Bell situation, where it was not spoken of, right?
 
 [02:40:41] Neal Sibley:  
-That's
+That's correct.
 
 [02:40:41] Art Bell:  
-Correct. Even even within their family. So, what makes you think, and have you investigated the current descendants?
+Even even within their family. So, what makes you think, and have you investigated the current descendants?
 
-[02:40:50] Neal Sibley:  
-I
-
-[02:40:53] Art Bell:  
-Mean, as in, maybe you
-
-[02:40:54] Neal Sibley:  
-Need to
-
-[02:40:54] Art Bell:  
-Do that. Get away from me! I'm real serious about that,
+[02:40:50] Art Bell:  
+I mean, as in, maybe you need to do that. Get away from me! I'm real serious about that, Neal.
 
 [02:40:59] Neal Sibley:  
-Neal. Well, you can understand why they. Here was the problem. Once you can imagine the wild stories that were reported in the newspaper that weren't accurate.
+Well, you can understand why they. Here was the problem. Once you can imagine the wild stories that were reported in the newspaper that weren't accurate.
 
 [02:41:09] Caller 3:  
 Yeah.
