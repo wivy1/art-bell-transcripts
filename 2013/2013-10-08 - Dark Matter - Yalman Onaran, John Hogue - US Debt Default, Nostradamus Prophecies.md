@@ -601,10 +601,10 @@ Can you give me actual predictions, John?
 Well, the for one thing, I don't think we're going to do a lot of reforming, and I think that we are probably heading for a the bubble bursting in China in the year of the horse, which is next.
 
 [02:00:37] Art Bell:  
-The bubble bursting in China. Describe what you mean by that. The
+The bubble bursting in China. Describe what you mean by that.
 
 [02:00:40] John Hogue:  
-Realtor, the real housing bubble will burst in China.
+The realtor, the real housing bubble will burst in China.
 
 [02:00:44] Art Bell:  
 Okay.
@@ -1191,11 +1191,8 @@ Anything else, caller?
 [02:38:41] Caller 8 (Derek):  
 Right, just like, just like we don't exactly have a republic right now, but exactly think we are a republic.
 
-[02:38:47] Unknown Speaker 5:  
-Yes,
-
 [02:38:47] Caller 8 (Derek):  
-My second question is, you know, somebody I think tried to ask you a question similar before, but the way I would like to put it is, what what percentage of your prophecies is from discernment and research, and what percentage is from divination, meditation, or visions?
+Yes, my second question is, you know, somebody I think tried to ask you a question similar before, but the way I would like to put it is, what what percentage of your prophecies is from discernment and research, and what percentage is from divination, meditation, or visions?
 
 [02:39:09] John Hogue:  
 Great question. A lot of what I do is collecting knowledge and seeing, like, okay, here's knowledge that gives me five pathways that this thing in the present can go to, and then what becomes divination is that I choose which of the five is what we're going to take. But it is based a little on both when I do that. The other thing is just subjective. Yeah, I can't explain why I wrote in 1983 an article that when Reagan was running for a second term, I wrote in the article that he'd be a two-term president, followed by Bush, senior, as a single-term president, and then there'd be a two-term Democrat in 1992. At that point, I didn't know who it was. Now, you know why that comes out of my mouth, and and and it comes out with a certain ease and a certain quality that makes me respect it, because that's usually when it's very effortless. That's usually when it's got something going.
@@ -1286,7 +1283,7 @@ Hello, my name is Dan. I'm from Saint Paul, Minnesota.
 [02:46:55] Art Bell:  
 Okay.
 
-[02:46:57] Unknown Speaker 6:  
+[02:46:57] Unknown Speaker 5:  
 Hi,
 
 [02:46:57] Caller 11 (Dan):  
@@ -1438,7 +1435,7 @@ That is because of a very interesting thing that I'm studying that deals with co
 [02:55:02] Art Bell:  
 Hogue, hello. Hello. Hi.
 
-[02:55:06] Unknown Speaker 7:  
+[02:55:06] Unknown Speaker 6:  
 Hi.
 
 [02:55:07] Art Bell:  
@@ -1480,7 +1477,7 @@ Hey, how's it going, guys? Well, my question was. My question is, it was the las
 [02:58:28] John Hogue:  
 Well, Art wanted a simple yes or no from me, but actually I was going to actually expose a mistake of mine in predictions that we had on this show. But now that you've re asked the question, I can talk about something I got wrong. Okay. I said that, and may I mean maybe I won't get it wrong, but we're getting very close. I said that some of our on on his show long ago, I said that around the middle of this decade we would probably find that the planets that we're looking at with our new telescopes will see artificial light or something in evidence in the spectrum that shows a civilization is existing in a nearby world, and that is how we will come to understand that there is extraterrestrial life, and it will become a mainstream understanding. Now we're getting really close to me being wrong on that.
 
-[02:59:14] Unknown Speaker 8:  
+[02:59:14] Unknown Speaker 7:  
 Okay.
 
 [02:59:16] Art Bell:  
