@@ -232,7 +232,7 @@ Exactly, and that's what you know keeps me going is wondering what tomorrow is g
 Have you seen it?
 
 [00:31:44] Todd Robbins:  
-I haven't. I but I'm going to. I'm going to take a look at that as soon as we finish here tonight.
+I haven't. I but I'm going to take a look at that as soon as we finish here tonight.
 
 [00:31:49] Art Bell:  
 Okay. So you don't have a computer in front of you right now.
@@ -866,7 +866,7 @@ Oh yeah, I've done a number of strange things throughout my career.
 Okay, well, have you encountered things in your career that you could not explain?
 
 [01:17:39] Todd Robbins:  
-Yeah, there's all sorts of strange coincidences. There's the one that perhaps is just a coincidence, perhaps. And I'm not. It's not. I'm not terribly proud about this, but I'll make this. I'll make this rather quick here. I have done a lot of entertaining through the years-traditional magic, walk around at corporate events-and it's all it's a challenge, especially in New York here, because you'll you know I will go in and to an event and I'll have a deck of cards in my hand. I'll walk up to a group of people, corporate event, and say, " Good evening, I'm Todd Robbins. I've been invited here to add a little fun to the evening. May I do something for you?" And they'll look at you and go, "No."
+Yeah, there's all sorts of strange coincidences. There's the one that perhaps is just a coincidence, perhaps. And I'm not. It's not. I'm not terribly proud about this, but I'll make this rather quick here. I have done a lot of entertaining through the years-traditional magic, walk around at corporate events-and it's all it's a challenge, especially in New York here, because you'll you know I will go in and to an event and I'll have a deck of cards in my hand. I'll walk up to a group of people, corporate event, and say, " Good evening, I'm Todd Robbins. I've been invited here to add a little fun to the evening. May I do something for you?" And they'll look at you and go, "No."
 
 [01:18:33] Art Bell:  
 Yeah.
@@ -983,7 +983,7 @@ Right? Well, a lot of these things are like your eating a light bulb. You can't 
 Yeah,
 
 [01:26:33] Art Bell:  
-I the range of comments is astounding. Astounding. Worst thing you ever did, Art, turning off your show, first time ever. WTF? Then that's awesome, Radio Gold. Oh my God, that's so not okay. And you know it goes on and on and on. It's either Radio Gold, God, that was great, or you know I'm going to turn you off, and too late, buddy. You can't unhear that, or if you go to the website, you can't unsee it once you've seen it. So,
+I the range of comments is astounding. Astounding. "Worst thing you ever did, Art, turning off your show, first time ever. WTF?" Then "That's awesome, Radio Gold." "Oh my God, that's so not okay." And you know it goes on and on and on. It's either "Radio Gold, God, that was great," or, you know, "I'm going to turn you off," and too late, buddy. You can't unhear that, or if you go to the website, you can't unsee it once you've seen it. So,
 
 [01:27:05] Todd Robbins:  
 What you said about pickles early on, you know, at the top of the show, it said, you know, if you know, tune in tomorrow night, and you know, there'll be something different. I guarantee it's a ever changing landscape.
