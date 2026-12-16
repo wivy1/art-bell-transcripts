@@ -2018,7 +2018,7 @@ Yes.
 My question was, since Aboriginal tribes were pretty much around long before the white man, wouldn't they have a higher instance of that in possibilities? I mean, it's just a possibility. I know that.
 
 [02:22:09] David Darling:  
-But yeah, the Aboriginal is about all kinds of interesting legends about sky gods. You know, they're a really fascinating culture from that point.
+But yeah, the Aborigines have all kinds of interesting legends about sky gods. You know, they're a really fascinating culture from that point of view.
 
 [02:22:17] Art Bell:  
 They sure do.
