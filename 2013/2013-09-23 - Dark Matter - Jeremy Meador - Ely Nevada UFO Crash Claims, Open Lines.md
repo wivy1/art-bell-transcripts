@@ -506,10 +506,10 @@ All right.
 So it took me probably about three or four trips before they opened up to me and started telling me because the first couple times I went up there, I was told there was no stories available that no one had seen anything. But once I started telling them about my grandmother lived up there and I visit there all the time and showed them I was serious about the whole incident, they started opening up to me about all this.
 
 [00:59:00] Art Bell:  
-That's remarkable. Remarkable. You have
+That's remarkable. Remarkable.
 
 [00:59:02] Jeremy Meador:  
-To go to all the small towns up there too to get information.
+We have to go to all the small towns up there too to get information.
 
 [00:59:06] Art Bell:  
 So there were okay. If there were people actually climbing on a UFO or what was left of it after the crash, then there must have been some descriptions of, I don't know, its shape, its size, its texture, its whatever.
