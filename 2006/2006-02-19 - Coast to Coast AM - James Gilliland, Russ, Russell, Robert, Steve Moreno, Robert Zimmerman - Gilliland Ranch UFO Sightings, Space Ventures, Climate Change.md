@@ -737,7 +737,7 @@ Well, it depends. You also have to then start analyzing what are the specific co
 Well,
 
 [00:52:14] Robert Zimmerman:  
-You know, I will say this: if I would have been in Russia, for example,
+No, I will say this. I lived in Russia, for example.
 
 [00:52:17] Art Bell:  
 Nobody said that.
