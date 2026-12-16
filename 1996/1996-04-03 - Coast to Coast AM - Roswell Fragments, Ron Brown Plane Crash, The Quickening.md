@@ -1017,7 +1017,7 @@ He said he was staying there for eight dollars a day.
 I'm living in Lincoln, Nebraska, for under three.
 
 [01:22:06] Art Bell:  
-For under three? Sure. Three dollars a day. Let's see. That'd be about ninety dollars a month. Where in the world do you find a place for ninety dollars a month?
+For under three? Sure. $3 a day. Let's see. That'd be about $90 a month. Where in the world do you find a place for $90 a month?
 
 [01:22:16] Caller 16:  
 Well, finding a place to live ain't nothing. It's all the extras, you know.
