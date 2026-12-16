@@ -847,16 +847,13 @@ Yeah, actually, you know, everybody has a piece of the puzzle, but for various r
 In the middle of all of it, aren't you?
 
 [01:51:15] James Gilliland:  
-Yeah, and some are just observing. You know, they're just kind of watching, like historians or you know archaeologists or whatever, to see where we're
+Yeah, and some are just observing. You know, they're just kind of watching, like historians or you know archaeologists or whatever, to see where we're going.
 
 [01:51:24] Art Bell:  
-Going. Have you had any luck at all getting Peter Davenport there?
+Have you had any luck at all getting Peter Davenport there?
 
 [01:51:27] James Gilliland:  
-No, never have, and we pretty much gave up on that
-
-[01:51:32] Art Bell:  
-One.
+No, never have, and we pretty much gave up on that one.
 
 [01:51:33] James Gilliland:  
 You know, we've opened the door for him quite a few times to come up and see for himself, and and you know offered the evidence to him, but you know there are a lot of armchair investigators that won't come up and check out what's going on here, or look at the evidence. But they seem to all have an opinion on what's going on here. And you know, Einstein made it pretty clear. You know, he said condemnation without investigation is the height of ignorance. And you know, people need to come up and do their own investigation.
