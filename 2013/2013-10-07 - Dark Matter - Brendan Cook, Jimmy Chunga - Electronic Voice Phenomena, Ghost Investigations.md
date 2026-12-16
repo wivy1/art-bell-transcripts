@@ -620,13 +620,13 @@ About two weeks ago. and you actually hear the owner of the mausoleum, his wife,
 Okay.
 
 [00:58:04] Brendan Cook:  
-So you hear that woman say that poor girl is going to be terrified, and then an EVP says, " Ben, come over here." And the EVP is almost androgynous; it's-it's not
+So you hear that woman say that poor girl is going to be terrified, and then an EVP says, " Ben, come over here." And the EVP is almost androgynous.
 
 [00:58:18] Jimmy Chunga:  
-Male or female. We can't
+It's-it's not male or female. We can't really tell.
 
 [00:58:19] Brendan Cook:  
-Really tell. Yeah, to me, it doesn't even sound male or female. It just sounds like a voice. And here's the contextual thing we were talking about, Ben, which we talked about earlier in the show, Ben Hansen from Syfy's Fact or Faked, was about to show up at this investigation. He hadn't come yet.
+Yeah, to me, it doesn't even sound male or female. It just sounds like a voice. And here's the contextual thing we were talking about, Ben, which we talked about earlier in the show, Ben Hansen from Syfy's Fact or Faked, was about to show up at this investigation. He hadn't come yet.
 
 [00:58:40] Art Bell:  
 Oh, is he?
