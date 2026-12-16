@@ -711,11 +711,8 @@ Oh, bad.
 [00:46:17] Michelle LaVigne:  
 I was screened by my the MUFON director of my state. I was screened by one of John's associates three times, with tape, which were all taped and sent to John, and eventually, I had an interview with John. And during that interview was when he decided that we should probably work on a regression. He had asked me to bring a list of maybe three or four questions that I had that he could probably hit on during the regression, and I brought him a list of fifty-one. So
 
-[00:46:48] Unknown Speaker 7:  
-I
-
 [00:46:49] Michelle LaVigne:  
-Was a little anxious at that time. But I'd like to go back to your question about how do I know that I'm not crazy? Sure. There are there are physical things that happen dramatically. Wake up in someone else's clothing. I've had times where I've gone to bed. It is a joke in my family. I write my name whenever I have a nice nightgown that I want to keep. I write my name on the tag. You know, I know it sounds silly, but I have had times where I have gone to bed in my clothing that I've owned and woken up the next morning with something that I've never seen in my life.
+I was a little anxious at that time. But I'd like to go back to your question about how do I know that I'm not crazy? Sure. There are there are physical things that happen dramatically. Wake up in someone else's clothing. I've had times where I've gone to bed. It is a joke in my family. I write my name whenever I have a nice nightgown that I want to keep. I write my name on the tag. You know, I know it sounds silly, but I have had times where I have gone to bed in my clothing that I've owned and woken up the next morning with something that I've never seen in my life.
 
 [00:47:21] Art Bell:  
 Be very disturbing.
