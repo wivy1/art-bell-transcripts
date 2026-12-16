@@ -1825,10 +1825,10 @@ Your mom also saw this.
 No, actually not, mom. She's the one that got me addicted to you. Say hi, mom.
 
 [02:09:32] Art Bell:  
-Yeah, hi,
+Yeah, hi, Mom.
 
 [02:09:33] Caller 16 (Debra):  
-Mom. what she pointed out is that I guess I was saying black and white feathers, but it's actually specifically black feathers and white feathers.
+What she pointed out is that I guess I was saying black and white feathers, but it's actually specifically black feathers and white feathers.
 
 [02:09:43] Art Bell:  
 Gotcha.
