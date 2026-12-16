@@ -1224,7 +1224,7 @@ I know that's what was actually suggested by the scientists when they were asked
 Probably not.
 
 [01:39:36] Art Bell:  
-Probably,
+Probably not.
 
 [01:39:36] Charles Seife:  
 Although I mean, you often see projects first-first real displays and in almost commercial senses, like the Russians had this enormous banner called Znamya, where they tried to illuminate, use a space mirror to illuminate, make a large spot on Earth of light.
