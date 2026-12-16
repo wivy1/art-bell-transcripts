@@ -1145,16 +1145,16 @@ No.
 No, I worship Bast. She's the Egyptian goddess of pleasure, and she manifests as a black cat.
 
 [01:22:26] Caller 6 (Larry):  
-Okay, I'm having a problem with the duality between your masonry and and witchcraft, I don't I don't get how those two go together. Really, I
+Okay, I'm having a problem with the duality between your masonry and and witchcraft, I don't I don't get how those two go together. Really,
 
 [01:22:37] Debbie Anderson:  
-Apologize. I I don't have a problem with them. Why caller? Why do you have you witches who are also masons?
+I apologize. I I don't have a problem with them. As a matter of fact, I have quite a few witches who are also Masons.
 
 [01:22:45] Art Bell:  
-Why do you have a problem with the caller? Where where? Well,
+Why do you have a problem with it, caller? Where where?
 
 [01:22:48] Caller 6 (Larry):  
-It may it may be that I just don't know enough about it. But the things that I have heard about it, when I also heard, I I didn't think women could get be masons.
+Well, it may it may be that I just don't know enough about it. But the things that I have heard about it, when I also heard, I I didn't think women could get be masons.
 
 [01:23:00] Debbie Anderson:  
 That is true for the two predominant orders of Freemasonry in the United States, one being Free and Accepted Masonry, the second is Prince Hall Masonry. I am a member of the order Le Droit Humain, the American Federation. This is an order that came out of France, and was and also had a lot of has a lot of adherents in in England. But we are co equal with men in in my order. There is no difference, man or woman, religion or not religion. We're all Freemasons and brothers and sisters together.
