@@ -716,13 +716,13 @@ Well, you know, actually, I think Mars-the conditions right for life-died too so
 So you're really almost a firm believer then, aren't you?
 
 [00:39:18] Jesse Marcel Jr.:  
-I am absolutely a firm
+I am absolutely a firm believer.
 
 [00:39:24] Art Bell:  
-Believer. how do you now remember your dad as just a a very good father and family man?
+How do you now remember your dad as just a a very good father and family man?
 
 [00:39:30] Jesse Marcel Jr.:  
-Well, you know, as time goes on, you tend to remember the good things and forget the bad things. And yes, I remember him very warmly now, and certainly misses the presence.
+Well, you know, as time goes on, you tend to remember the good things and forget the bad things. And yes, I remember him very warmly now, and I certainly miss his presence.
 
 [00:39:42] Art Bell:  
 Yes, indeed. Well, it's been can't
