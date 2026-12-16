@@ -1288,7 +1288,7 @@ Well, the evolution in this process comes from the fact, and this is an unfortun
 They absolutely did. Hold on, hold on, Howard. We're at the bottom of this hour. He's absolutely right. I mean, we are doing, and I am too. We are doing right what we've always done in all the world's histories, from the tribes to the cities, to the nation states, to the approaching the one worldness or whatever it is that's coming. It's still Howard
 
 [02:00:08] Ross Mitchell:  
-First time callers may reach Art at one seven seven five seven two seven twelve twenty two, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:00:38] Art Bell:  
 Seventy virgins. I can't get over that. That really does paint a very different picture. See, not much has changed at all. We're still the same. Swords, crusades, right? Crusades.
