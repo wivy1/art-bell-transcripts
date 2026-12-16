@@ -792,13 +792,13 @@ So do I. And then there's one other Clinton one I like about kissing.
 [01:01:20] David John Oates:  
 Okay, we can do both of those. Okay, here's George Bush. This is actually the inauguration of Bill Clinton, and so the commentator is introducing well, just saying goodbye to George Bush. Here we go.
 
-[01:01:33] Unknown Speaker 1:  
+[01:01:33] Wendell Ford (recording):  
 Today our nation bids a gracious goodbye to an outgoing administration and warmly welcomes in a new one as William Jefferson Clinton takes office as the forty-second president of the United States.
 
 [01:01:58] David John Oates:  
 Okay, very diplomatic. The reversal occurs in this forward section.
 
-[01:02:04] Unknown Speaker 1:  
+[01:02:04] Wendell Ford (recording):  
 A gracious goodbye to an outgoing administration.
 
 [01:02:08] David John Oates:  
