@@ -1075,7 +1075,7 @@ Right. you know, going a half tone up, a half tone down from it. but really, I d
 Theory, but it's something that you do. You get obsessed with these little things. You want to find out, you know.
 
 [01:10:36] Art Bell:  
-All right, all right. Let's let's go west to the Rockies. You're on the air with Michelle LaVigne. Hello.
+All right, all right. Let's let's go west of the Rockies. You're on the air with Michelle LaVigne. Hello.
 
 [01:10:41] Caller 5:  
 Oh, hello. Good evening, Mr. Bell, and to you and your guest.
