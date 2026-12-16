@@ -1027,10 +1027,10 @@ Art.
 Yes.
 
 [01:34:10] Caller 1 (Adam):  
-I don't want to give you a mental hernia, but just to get off the subject of sex, you mentioned there seemed to be something invading our airspace during the Mars landing. I had a regular RCA receiver, and strangely enough, I received strange soul reception. It possibly is some invasion from outer space headed towards Area 51.
+I don't want to give you a mental hernia, but just to get off the subject of sex, you mentioned there seemed to be something invading our airspace. During the Mars landing, I had a regular RCA receiver, and strangely enough, I received strange soul reception. It possibly is some invasion from outer space headed towards Area 51.
 
 [01:34:39] Art Bell:  
-What are you talking?
+What are you talking about?
 
 [01:34:42] Caller 1 (Adam):  
 It just was a- one of my cliched mind-boggler.
