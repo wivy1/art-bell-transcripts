@@ -1697,7 +1697,7 @@ Well, I don't know what that is, but I have heard about it from my good friend J
 Oh no, sir, have
 
 [01:38:55] Wayne Green:  
-No. Well, he was the editor of Analog Science Faction Fact and Fiction magazine for many many years, and he would tell me about these amazing things that were had been tested and proven, but which had not appeared
+No. Well, he was the editor of Analog Science Fact and Fiction magazine for many many years, and he would tell me about these amazing things that were had been tested and proven, but which had not appeared
 
 [01:39:13] Caller 1:  
 On the
