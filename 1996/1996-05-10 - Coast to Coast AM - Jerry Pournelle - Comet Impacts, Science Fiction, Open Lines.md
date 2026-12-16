@@ -413,7 +413,7 @@ Why have the aliens not got here? And the problem is that on any set of rational
 Perhaps they have been.
 
 [00:37:41] Jerry Pournelle:  
-Yeah, well, that's that's yeah. Bob Basard says, " Well, yes, they they've been here, and we're them."
+Yeah, well, that's that's yeah. Bob Bussard says, " Well, yes, they they've been here, and we're them."
 
 [00:37:49] Jerry Pournelle:  
 That people didn't actually evolve on this planet; that we were put here by something. The the DNA evidence is becoming clearer and clearer that that's probably not true.
@@ -422,7 +422,7 @@ That people didn't actually evolve on this planet; that we were put here by some
 Well, there is quite a bit of mounting evidence that that man has been here, or some form of man has been here before.
 
 [00:38:04] Jerry Pournelle:  
-Yeah, that and that's kind of Bob Basard's argument. That's one problem. Another one is that I wrote a series called Janissaries, which is being reissued from Bantam Books, by the way. Isaac Asimov once said that there is no possible explanation for the notion that alien beings powerful enough to get here across interstellar distances, if they wanted to remain hidden from us, they could remain hidden from us. There is no explanation for why we would see them at all if they didn't want us to.
+Yeah, that and that's kind of Bob Bussard's argument. That's one problem. Another one is that I wrote a series called Janissaries, which is being reissued from Bantam Books, by the way. Isaac Asimov once said that there is no possible explanation for the notion that alien beings powerful enough to get here across interstellar distances, if they wanted to remain hidden from us, they could remain hidden from us. There is no explanation for why we would see them at all if they didn't want us to.
 
 [00:38:41] Art Bell:  
 Right.
