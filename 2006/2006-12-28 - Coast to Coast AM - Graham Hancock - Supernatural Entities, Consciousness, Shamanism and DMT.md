@@ -47,7 +47,7 @@ You got it, man. Have a great new year, buddy.
 All right, you too. Take care. That that's pretty cool. That was right over the hill, of course, in Las Vegas, east of the Rockies. You are on the air.
 
 [00:19:44] Caller 2 (Matt):  
-Hello, Out of Talk. This is this is Matt in Michigan, Flint, Michigan, to be exact, where it's exactly 31 degrees with about a 20 mile an hour wind. And so I I somewhat empathize with
+Hello, Art of Talk. This is this is Matt in Michigan, Flint, Michigan, to be exact, where it's exactly 31 degrees with about a 20 mile an hour wind. And so I I somewhat empathize with
 
 [00:20:00] Art Bell:  
 That's cold. That's cold, but it's not as cold as I'm telling you, man. It is in a 55 mile an hour wind. You get down to freezing, and it feels like sub zero out there.
