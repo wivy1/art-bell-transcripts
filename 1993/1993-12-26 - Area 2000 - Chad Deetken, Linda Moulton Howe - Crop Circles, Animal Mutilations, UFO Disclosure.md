@@ -407,7 +407,7 @@ Very still prior to the occurrence, they hear the noise.
 In the desert, which is where I am, very much in the desert. Chad, we have these mini tornadoes. One did a little damage out near my home recently. They're not really tornadoes, as we understand them. They're certainly not spawned by a storm, but they are created through some sort of meteorological condition or swirling of winds, or I don't know precisely what does it, Chad. But have you looked into that?
 
 [00:56:16] Chad Deetken:  
-Absolutely. Yes, we've looked into that. All sorts of meteorological conditions in England, in particular, because of the rain and the stiff winds they get occasionally, and the rolling hills which catch it catches the wind at odd angles. There's a lot of damage to the fields. I've seen fields that were up to 75 damage, flattened or mostly flattened.
+Absolutely. Yes, we've looked into that. All sorts of meteorological conditions in England, in particular, because of the rain and the stiff winds they get occasionally, and the rolling hills which catch it catches the wind at odd angles. There's a lot of damage to the fields. I've seen fields that were up to 75% damaged, flattened or mostly flattened.
 
 The crop circles bear no resemblance whatsoever to any kind of wind damage that anybody has ever seen. They are like cookie cutter, stamped out, very very clean, clear, defined edges. Whereas wind damage is just what you would expect, undefined, usually very lengthy corridors where the wind touches down and then picks up again.
 
