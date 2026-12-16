@@ -261,7 +261,7 @@ Yeah. Bye bye.
 [00:22:55] Art Bell:  
 All right, that's that's Linda Moulton Howe, and consistently fascinating reports. And now Marc Davenport. He is a lifelong student of UFO phenomena, has researched UFOs and abductions intensively for 20 years. He studied chemical engineering at the University of Missouri at Rolla, worked as a manufacturing engineer for a number of years before becoming a full-time freelance writer in 1985.
 
-He is the author of several books, including Visitors from Time, which we will discuss extensively this morning. The Secret of the UFOs, which is the first in-depth analysis of evidence that UFOs warp space-time. His articles have appeared in several popular magazines, including Analog Science Fiction, Science Fact, UFO Universe, and UFO Magazine. He lectures on and debates the subject of UFOs and abductions, edits works by other ufologists, and has appeared on numerous radio and television programs. Editor and co-founder.
+He is the author of several books, including *Visitors from Time* (which we will discuss extensively this morning): *The Secret of the UFOs*, which is the first in-depth analysis of evidence that UFOs warp space-time. His articles have appeared in several popular magazines, including Analog Science Fiction, Science Fact, UFO Universe, and UFO Magazine. He lectures on and debates the subject of UFOs and abductions, edits works by other ufologists, and has appeared on numerous radio and television programs. Editor and co-founder.
 
 [00:24:04] Unknown Speaker 2:  
 From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas. For the entire Western United States. This is the Talk of the West KDWN.
