@@ -1019,10 +1019,7 @@ He comes along and says, " She conned me out of my car." That sentence, while ex
 Given,
 
 [00:55:32] Clif High:  
-And we can go on and we can say ultimately get it up to the point where George says some expletive jacked my car from
-
-[00:55:40] Art Bell:  
-Me.
+And we can go on and we can say ultimately get it up to the point where George says some expletive jacked my car from me.
 
 [00:55:41] Clif High:  
 Now each of those has time quantities because the verbs being used con, stole, and jacked have are an attempt over time to express a different concept in our language. In other words, it's not your father's English anymore. We can no longer speak in the terms that our parents used because it doesn't express for us the immediacy, the emotionalism of the world in which we live in. To say nothing of the fact that technology has changed and new words must come into being. We further must apply to those new words as well as old words, new meaning.
