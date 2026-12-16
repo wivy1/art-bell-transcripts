@@ -596,16 +596,19 @@ Doctor, welcome.
 Good evening, evening and happy Turkey Day to everybody.
 
 [00:51:47] Art Bell:  
-Well, pretty nearly here on the West Coast. Yes, indeed. By
+Well, pretty nearly here on the West Coast. Yes, indeed.
 
 [00:51:52] Walter Semkiw:  
-The way, Art, it's
-
-[00:51:53] Walter Semkiw:  
-Pronounced Semq.
+By the way, Art, it's pronounced Semq.
 
 [00:51:55] Art Bell:  
-Semq. That's best. I said Siskew, didn't I?
+Semq.
+
+[00:51:55] Walter Semkiw:  
+That's better.
+
+[00:51:56] Art Bell:  
+I said Siskew, didn't I?
 
 [00:51:59] Walter Semkiw:  
 You did.
@@ -614,10 +617,10 @@ You did.
 Doctor, you have a little hum on your phone. Are you on a portable?
 
 [00:52:01] Walter Semkiw:  
-No, I'm
+No, I'm not.
 
 [00:52:02] Art Bell:  
-Not. Are you near a light or something?
+Are you near a light or something?
 
 [00:52:05] Walter Semkiw:  
 Yeah, let me try this.
@@ -632,10 +635,7 @@ Yeah, I don't think I can get rid of it.
 Oh really? Maybe you have another line or something, or another phone you could pick up at the bottom of the hour.
 
 [00:52:20] Walter Semkiw:  
-I'll
-
-[00:52:21] Walter Semkiw:  
-See.
+I'll see.
 
 [00:52:21] Art Bell:  
 Okay. These are pretty amazing claims for a physician to be making.
