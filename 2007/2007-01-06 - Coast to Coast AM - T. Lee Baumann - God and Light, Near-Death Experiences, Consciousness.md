@@ -550,7 +550,7 @@ Is that you're telling me that's what the experiment proved that it traveled in 
 Exactly, exactly. And you know the first experiment, the double slit experiment, was so. I mean, the results were so unpredictable that the physicists then developed a whole series of experiments afterwards.
 
 [00:59:07] Art Bell:  
-All right, we'll talk about we'll talk about all that in a moment. We're hard up against a break here. Dr. Lee Baumann is my guest.
+All right, we'll talk about all that in a moment. We're hard up against a break here. Dr. Lee Baumann is my guest.
 
 Good morning, or whatever. I'm Art Bell. Hi, everybody. Dr. Lee Baumann is my guest, and Tom Mary from Greeley, Colorado, says, " Isn't it true that as one approaches the speed of light, time slows down, and as it reaches, it, it, it, time actually stops as you as you get to the speed of light, time virtually stops." It's a question for Dr. Baumann in a moment. Dr. Baumann, okay. I'm struggling a little bit to understand this. It does seem as though as one approaches the speed of light, it slows down. That is, time slows down, and perhaps even stops as you get to the speed of light, yes,
 
@@ -1024,7 +1024,7 @@ Yes,
 And it gives you, of course, since you're writing science fiction, it gives you a little bit of latitude playing areas that you're not quite certain of.
 
 [01:50:43] T. Lee Baumann:  
-Oh, it does, and I find it I find it so easy to write when you're writing science fiction because all of a sudden you don't have to give justification for anything. That's right. However, having said that, at the same time, I want my novel to be scientifically accurate, and I have actually had a couple of university professors-one physics and one biology-who have actually donated their time and and effort to be able to review some of the areas to make sure that they are scientifically factual. So it's been a whole new avenue for me, which I am just thoroughly enjoying.
+Oh, it does, and I find it so easy to write when you're writing science fiction because all of a sudden you don't have to give justification for anything. That's right. However, having said that, at the same time, I want my novel to be scientifically accurate, and I have actually had a couple of university professors-one physics and one biology-who have actually donated their time and and effort to be able to review some of the areas to make sure that they are scientifically factual. So it's been a whole new avenue for me, which I am just thoroughly enjoying.
 
 [01:51:27] Art Bell:  
 Well, those are exactly the kind of books that I love, so I'll look forward to reading it.
