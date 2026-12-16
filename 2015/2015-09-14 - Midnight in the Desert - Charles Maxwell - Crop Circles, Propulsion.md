@@ -959,13 +959,19 @@ Absolutely, of course, yeah. And the other thing, you know, is that we have to d
 Well, you must have thought about all this before spending all that money. Now you've got a video. Is that for sale? You're selling the video, or just available?
 
 [01:30:12] Charles Maxwell:  
-The film, you mean? A Field Full of Secrets. Yes, yes. Actually, it's available on Netflix right now. It's also on iTunes, Amazon Instant, Hulu, Vudu, on various of those pay systems. And I think that's the easiest way to find it if you do want to give it a try and see what we got up to.
+The film, you mean? A Field Full of Secrets.
+
+[01:30:14] Art Bell:  
+Yes, yes.
+
+[01:30:14] Charles Maxwell:  
+Actually, it's available on Netflix right now. It's also on iTunes, Amazon Instant, Hulu, Vudu, on various of those pay systems. And I think that's the easiest way to find it if you do want to give it a try and see what we got up to.
 
 [01:30:34] Art Bell:  
-All right. Well, I hope they do. I think that we pretty well wound through your story, Charles. So I'm going to thank you, tell you that it was a wonderful night. I wish you all the luck in the world, one of these is going to work out, buddy. One of these days, somebody's going to come up with it, and if they don't, we're stuck on this planet. So,
+All right. Well, I hope they do. I think that we pretty well wound through your story, Charles. So I'm going to thank you, tell you that it was a wonderful night. I wish you all the luck in the world, one of these is going to work out, buddy. One of these days, somebody's going to come up with it, and if they don't, we're stuck on this planet.
 
 [01:30:55] Charles Maxwell:  
-Thank you very much. Oh, it's been a pleasure,
+So, thank you very much. Oh, it's been a pleasure,
 
 [01:30:56] Art Bell:  
 Charles Maxwell. Thank you. So, what we will do is take a break, and when we come back, we'll do open lines, absolute open lines. I'm not even going to suggest a topic. I'm just I'm going to take one hour of solid open lines on the phone or from Skype. Either way, come get it. Whatever you want to talk about, fair game. So here we go. We'll start with Billy on Skype. Hello, Billy. Hello, Billy. Hello. Yes, I can. You sound like you're in a cave, Billy. Hello, Billy. Billy, Billy is gone. What a shame. Okay, let's go to the phone and say hello. You're on the air.
