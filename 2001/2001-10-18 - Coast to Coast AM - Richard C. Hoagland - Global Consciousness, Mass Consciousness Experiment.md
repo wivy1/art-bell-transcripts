@@ -40,7 +40,7 @@ Hi, Art.
 Hello, sir. How are you?
 
 [00:30:52] Caller 1 (Sean):  
-I'm doing all right. I'm out here in Elkhorn, Alabama.
+I'm doing all right. I'm out here in Elkmont, Alabama.
 
 [00:30:55] Art Bell:  
 Alabama. Okay. What's your first name?
