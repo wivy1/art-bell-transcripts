@@ -391,10 +391,10 @@ Yes.
 And I found something very strange happened.
 
 [00:33:40] Art Bell:  
-Let me give you a little drop. That's the storm.
+Let me give you a little drop. That's the storm. That kind of storm.
 
 [00:33:45] Caller 9:  
-Kind of storm. Anyway, and I saw this face in the sky. It was very, very weird. It looked. I,
+Anyway, and I saw this face in the sky. It was very, very weird. It looked. I,
 
 [00:33:52] Art Bell:  
 I, you know, this is already a paranormal story.
@@ -1831,10 +1831,10 @@ That was just pure trash.
 Trash! Ah ha ha ha! You got them! You got them! You got them! I don't know how you did it, sir. Fish stories rarely survive, but this one-and you nailed them solid, bringing the average up for the caller. Thank you.
 
 [01:24:17] Caller 33 (Dave):  
-Thank you.
+Thank you. Bye bye.
 
 [01:24:18] Art Bell:  
-Bye bye. Bye bye. Now there you have a creative mind. There you have somebody who knows how to tell a lie the way it ought to be told. Sure did take those folks in hook, line, and sinker, didn't it? Sorry for the pun. First-time caller line. You're on the air.
+Bye bye. Now there you have a creative mind. There you have somebody who knows how to tell a lie the way it ought to be told. Sure did take those folks in hook, line, and sinker, didn't it? Sorry for the pun. First-time caller line. You're on the air.
 
 [01:24:38] Caller 38 (Checkmate):  
 Hello. My name is Checkmate.
@@ -2809,7 +2809,7 @@ No, the $250,000 question.
 Oh.
 
 [01:57:52] Caller 64 (Keith):  
-I had right on the notes. Do Androids Dream of Electric Sheep? Was based on what movie? Blade Runner. That was my favorite movie. I had a preview of the 500,000, but I just walked away. Here's the catch.
+I had right on the notes. *Do Androids Dream of Electric Sheep?* was based on what movie? *Blade Runner*. That was my favorite movie. I had a preview of the $500,000, but I just walked away. Here's the catch.
 
 [01:58:05] Art Bell:  
 You walked away with 250 grand.
@@ -4321,10 +4321,10 @@ Do you believe it?
 Well. Don't know drawers.
 
 [02:45:47] Art Bell:  
-Yeah, drawers.
+Yeah, drawers. Do you believe it?
 
-[02:45:49] Caller 87:  
-You believe it? It's a kind of a bad way to wrap things up, but reality's a cold slap in the face sometimes, I guess.
+[02:45:51] Caller 87:  
+It's a kind of a bad way to wrap things up, but reality's a cold slap in the face sometimes, I guess.
 
 [02:45:59] Art Bell:  
 Yes, it is. It's a cold slap, all right. The answer is it was true. A little slow on the uptake there. That was about an hour ago. First time caller line, you're on the air. Hello. Hello. Going once. Going twice. Gone. Wildcard line, you're on the air.
