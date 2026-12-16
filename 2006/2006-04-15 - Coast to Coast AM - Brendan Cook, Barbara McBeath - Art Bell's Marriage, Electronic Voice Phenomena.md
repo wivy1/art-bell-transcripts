@@ -406,7 +406,7 @@ Big concern are what's going to happen to KNYE.
 Oh, very good question. Thank you for asking. KNYE will continue. What I've done is I found a new manager, and I've got a person lined up to take care of the technical aspects of the radio station. So KNYE will continue without missing a beat.
 
 [00:36:21] Caller 10:  
-Well, I mean, the big it's just a big shock here. I'm calling from Merova, California.
+Well, I mean, the big it's just a big shock here. I'm calling from Monrovia, California.
 
 [00:36:27] Art Bell:  
 Right.
