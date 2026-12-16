@@ -481,13 +481,13 @@ Hot, really hot, too hot. This guy is cranky and he wants to go home now.
 [00:58:16] Russ Rothman:  
 And Israel remains tense after receiving threats of more terrorist bombings. The nation was on a heightened alert today after a demand was made for the release of all Palestinian prisoners. This is USA Radio News. Professional baseball's Hall of Fame got new inductees today in Cooperstown, New York. Two of the four were posthumous awards. Joanne Fox, the widow of former White Sox second baseman Nellie Fox, thanked the fans of her late husband.
 
-[00:59:13] Joanne Fox:  
+[00:59:13] Joanne Fox (recording):  
 I wish to thank Nellie's fans throughout the country who passionately believe Nellie deserved the baseball's highest honor, to be inducted into national into the National Baseball Hall of Fame.
 
 [00:59:25] Russ Rothman:  
 Stella Wells, the daughter of the late Willie Wells, a shortstop for 20 seasons in the Negro Leagues, thanked the writers.
 
-[00:59:31] Stella Wells:  
+[00:59:31] Stella Wells (recording):  
 I never dreamed I would have this opportunity to the privilege of being here today to honor and recognize of my father as a member of the Baseball Hall of Fame. Give me and my family and friends great pride and joy.
 
 [00:59:45] Russ Rothman:  
