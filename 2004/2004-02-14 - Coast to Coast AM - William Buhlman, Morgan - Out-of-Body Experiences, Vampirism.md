@@ -1608,7 +1608,7 @@ Yes.
 And I thought maybe a couple hundred people would respond, and lo and behold, I had over sixteen thousand people responded in in the last few years.
 
 [00:56:26] Art Bell:  
-So this is on your website. The survey can be taken.
+So this is on your website. The survey can be taken on your website?
 
 [00:56:30] William Buhlman:  
 Yes, I invite all the listeners out there to come to come to my web website and participate in the survey. It only takes a minute.
