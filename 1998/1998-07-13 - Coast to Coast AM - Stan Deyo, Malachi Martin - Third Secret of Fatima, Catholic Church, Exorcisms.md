@@ -1232,8 +1232,11 @@ No, no, no, don't be sorry at all. I wish to God you hadn't got to push.
 [02:06:14] Art Bell:  
 Okay, West of the Rockies, you're on the air with Father Malachi Martin. Good morning.
 
-[02:06:17] Caller 6 (Joseph):  
-Hi, good morning. This is Joseph from Hawaii.
+[02:06:17] Art Bell:  
+Hi, good morning.
+
+[02:06:18] Caller 6 (Joseph):  
+This is Joseph from Hawaii.
 
 [02:06:19] Art Bell:  
 Yes, sir.
