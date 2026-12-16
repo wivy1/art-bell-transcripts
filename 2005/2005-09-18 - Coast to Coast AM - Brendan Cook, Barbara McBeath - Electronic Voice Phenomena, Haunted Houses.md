@@ -1621,7 +1621,7 @@ All right. Now this was obviously also in the Exchange Building, and I'm actuall
 [02:02:22] Art Bell:  
 Oh, you guys are centered on that drowning clip, aren't you? All right, all right. Here we go. You're listening for my chest hurts. Let's see.
 
-[02:02:29] EVP recording:  
+[02:02:29] Brendan Cook (recording):  
 Wonder if we can put that.
 
 [02:02:37] Art Bell:  
