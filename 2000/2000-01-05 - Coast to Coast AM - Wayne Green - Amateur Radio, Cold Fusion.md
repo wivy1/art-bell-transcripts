@@ -2450,10 +2450,10 @@ Toby has moved. I understand to Texas.
 Yes. Well, then he was going up north. Him and his boats. We tease him about his boats, you know. If you've stayed with the guys, but anyway, boy, it's glad to get in.
 
 [02:32:34] Art Bell:  
-Have you talked to Toby since? What do you mean up north? What do you mean by north? Well, he
+Have you talked to Toby since? What do you mean up north? What do you mean by north? 
 
 [02:32:37] Caller 25:  
-Was going to Washington too. Besides the Conroe, Texas thing,
+Well, he was going to Washington too. Besides the Conroe, Texas thing,
 
 [02:32:42] Art Bell:  
 Is he on the air now?
