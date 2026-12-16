@@ -1499,7 +1499,7 @@ Right, but also on the question of time machines, you know, time
 Travel,
 
 [02:48:42] Michio Kaku:  
-Time travel, right? That used to be considered ridiculous and beyond the pale, but that's not true anymore. And as I documented in my book Hyperspace, and also again in Vision, there are whole groups of physicists now, not just isolated pockets, but whole groups of physicists that are pursuing the paradoxes and what it would take to design a machine that would then take you back into the past. And Scientific American, Physical Review, many magazines now have published scores of articles on these things. And even Stephen Hawking, my friend, Stephen Hawking, last year made the announcement that he also believes that time travel is possible.
+Time travel, right? That used to be considered ridiculous and beyond the pale, but that's not true anymore. And as I documented in my book *Hyperspace*, and also again in *Visions*, there are whole groups of physicists now, not just isolated pockets, but whole groups of physicists that are pursuing the paradoxes and what it would take to design a machine that would then take you back into the past. And Scientific American, Physical Review, many magazines now have published scores of articles on these things. And even Stephen Hawking, my friend, Stephen Hawking, last year made the announcement that he also believes that time travel is possible.
 
 [02:49:19] Art Bell:  
 Yes.
