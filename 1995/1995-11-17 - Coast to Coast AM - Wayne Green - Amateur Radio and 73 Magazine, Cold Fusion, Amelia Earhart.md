@@ -297,11 +297,8 @@ Well, I have never been a fan of Morse code either, but for a different reason. 
 [00:15:05] Art Bell:  
 We're going to get a lot of static here. There's a lot of old timers who, you know, to them, CW is a religion. CW means code.
 
-[00:15:11] Unknown Speaker 3:  
-Exactly.
-
-[00:15:12] Wayne Green:  
-And any time you get into a religious argument, that's all you can say is there's much to be said on both sides.
+[00:15:11] Wayne Green:  
+Exactly. And any time you get into a religious argument, that's all you can say is there's much to be said on both sides.
 
 [00:15:19] Art Bell:  
 Well, bottom line is that's right. Bottom line is you don't object to elimination of the of of code as as a requirement to at least get into some level of ham radio.
@@ -354,10 +351,10 @@ Well, I respond to that and say, well, when these people come on the air, it's h
 [00:18:35] Art Bell:  
 It is true. Wayne, hold that thought for a moment. We've got a break here at the bottom of the air, and we'll be right back. Relax, get a cup of tea or coffee or something, and we'll be right back to you, Wayne Green, publisher of 73 magazine, non-trivial guy. We'll be right back.
 
-[00:19:53] Unknown Speaker 4:  
+[00:19:53] Unknown Speaker 3:  
 Get
 
-[00:19:59] Unknown Speaker 5:  
+[00:19:59] Unknown Speaker 4:  
 It Art
 
 [00:20:44] Ross Mitchell:  
@@ -1083,13 +1080,10 @@ And the people should know seventy five meters is sort of a regional band, thoug
 And well, it does. And I heard my own signals.
 
 [01:14:10] Art Bell:  
-Wow. All right. That's
-
-[01:14:12] Unknown Speaker 6:  
-What
+Wow. All right.
 
 [01:14:12] Wayne Green:  
-You're hearing.
+That's what you're hearing.
 
 [01:14:13] Art Bell:  
 All right. Look, I would like to take if we could, some calls. West of the Rockies, you're on the air with Wayne Green. Where are you calling from, please?
@@ -1388,7 +1382,7 @@ And also the specification for this anti-AIDS apparatus that he mentioned.
 [01:27:21] Art Bell:  
 Mm-hmm. Well, I don't know if it's anti-anti-AIDS. I don't know if you'd call it that, or or maybe
 
-[01:27:27] Unknown Speaker 7:  
+[01:27:27] Unknown Speaker 5:  
 anti-AIDS
 
 [01:27:28] Wayne Green:  
@@ -1433,11 +1427,8 @@ Yes, sir.
 [01:28:20] Caller 4 (Eric):  
 And I was just gonna to chime in and and and say when other hams and we get this satellite. system hooked up over here, so we were playing around on it and stuff. And we got some other people, non-hams, over here, and they were just absolutely fascinated that we can send a signal up on a satellite and talk on it. And these people were just tripping out, and they thought it was so great, and they got interested in it and stuff.
 
-[01:28:50] Unknown Speaker 8:  
-Oh
-
 [01:28:50] Wayne Green:  
-Heck, we've got over two dozen satellites up there just for ham radio.
+Oh, heck, we've got over two dozen satellites up there just for ham radio.
 
 [01:28:55] Art Bell:  
 We we do, but Wayne, that brings up a really important question. It seems to me, now I don't want to get too technical for people, but a typical television satellite, you know, that brings HBO and all the rest of it, we got a lot of them up there now, have an incredible amount of spectrum. available, unbelievable amounts of spectrum, and ham radio could literally leave the shortwave bands altogether if we had one or a series of geosynchronous satellites, and we don't. And why don't we?
@@ -1610,7 +1601,7 @@ Well, I'm into an awful lot of different things.
 [01:36:17] Art Bell:  
 That must be it. West of the Rockies, you're on the air with Wayne Green.
 
-[01:36:20] Unknown Speaker 9:  
+[01:36:20] Unknown Speaker 6:  
 Hi.
 
 [01:36:21] Caller 8 (Jake):  
@@ -1708,7 +1699,7 @@ That's me.
 [01:41:02] Caller 10 (Dave):  
 Why do Why do you think some hams don't want to reveal their addresses for QSL reports? That's that's
 
-[01:41:09] Unknown Speaker 10:  
+[01:41:09] Unknown Speaker 7:  
 Arisphone address.
 
 [01:41:11] Wayne Green:  
@@ -1738,7 +1729,7 @@ Can be done. The sunspot cycle has not been friendly of late.
 [01:42:03] Wayne Green:  
 Oh no, it's improving. The first sunspots of the new cycle have started, and then radio conditions are going to be improving.
 
-[01:42:11] Unknown Speaker 5:  
+[01:42:11] Unknown Speaker 4:  
 I
 
 [01:42:11] Wayne Green:  
@@ -1876,11 +1867,8 @@ Okay, good. Wildcard line, you're on the air with Wayne Green. Hello.
 [01:47:31] Caller 16 (Elizabeth):  
 Hi Wayne. This is Elizabeth in Vancouver, Washington. You were talking about transmutation of particles and what is inertia and gravity. Are you by any chance working on ether theory?
 
-[01:47:43] Unknown Speaker 11:  
-Well,
-
-[01:47:44] Wayne Green:  
-Of course that is also. Yes, we're working with that with regard to the, I guess you'd call it zero, zero-point energy. There's a lot of controversy about that, and we just don't know whether ether is full of energy or not.
+[01:47:43] Wayne Green:  
+Well, of course that is also. Yes, we're working with that with regard to the, I guess you'd call it zero, zero-point energy. There's a lot of controversy about that, and we just don't know whether ether is full of energy or not.
 
 [01:48:07] Caller 16 (Elizabeth):  
 Well, I'm really interested in that right now myself, and I'm working with someone on that. But one last point on what went wrong with America: Are you aware that the American Association of Pediatric Physicians published an article on the fact that breastfeeding creates rich dense dendrites at the you know in the cerebrum, and bottle feeding on cow's milk leaves very few twigs on our neural branches.
@@ -1898,7 +1886,7 @@ Hi, Wayne. Just I'd like to mention a call to you, K6MYC. You familiar with that
 Sure.
 
 [01:49:09] Caller 17:  
-Well, I'm is XYL.
+Well, I'm his XYL.
 
 [01:49:10] Wayne Green:  
 Oh, okay.
@@ -1910,13 +1898,10 @@ And I'm currently the owner of an antenna manufacturing company here in Fresno.
 Right.
 
 [01:49:17] Caller 17:  
-And we've been Mike.
-
-[01:49:17] Unknown Speaker 12:  
-Mike
+And we've been…
 
 [01:49:18] Wayne Green:  
-Stoll.
+Mike Staal.
 
 [01:49:19] Caller 17:  
 Right.
@@ -2020,7 +2005,7 @@ Right. Well, that's what they signed at the end of the messages out west in the 
 [01:52:08] Art Bell:  
 Maybe that's and that comes from the gun, huh? That's right. As in goodbye, see you later.
 
-[01:52:13] Unknown Speaker 13:  
+[01:52:13] Unknown Speaker 8:  
 No,
 
 [01:52:14] Wayne Green:  
