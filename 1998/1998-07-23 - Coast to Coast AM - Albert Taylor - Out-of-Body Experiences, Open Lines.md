@@ -3104,7 +3104,7 @@ I know how exhilarating it is, and I'm really happy for you. I've wanted to tell
 Not a bit.
 
 [03:12:52] Caller 44:  
-Yeah, you got to experience it before.
+Yeah, you got to experience it before you really know what it is.
 
 [03:12:55] Art Bell:  
 This was completely spontaneous, unexpected, unplanned for. I won't say unwelcome. It was very welcome, but boy, what a surprise! Holy mackerel!
