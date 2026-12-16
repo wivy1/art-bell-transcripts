@@ -571,25 +571,25 @@ Let me play a short cut. Cut. This is the gentleman from Memphis, Tennessee, who
 [00:52:20] Memphis witness (recording):  
 5 p.m. I was going to work.
 
-[00:52:23] Peter Davenport:  
+[00:52:23] Peter Davenport (recording):  
 Huh.
 
 [00:52:24] Memphis witness (recording):  
 Anyway, I was going west on Goodman Road. I saw this orange red fireball just going right under it. Looked like it's going, I don't know, probably a thousand miles an hour, not real, real, real fast, but pretty good speed. And it had a at the top of it, it had a real, real bright white light. I mean, real bright white light. This ain't like it. This everything around it was brightened because of that white light at the front of it.
 
-[00:52:57] Peter Davenport:  
+[00:52:57] Peter Davenport (recording):  
 Huh.
 
 [00:52:58] Memphis witness (recording):  
 And then they had a pretty good sized tail on the end of it, and it was going like say from the south to the north, and it was wasn't going at a downward angle. It was sort of going at an upward angle when I saw it, and as it was going sort of away from me, the light just seemed like it dimmed out. The white light dimmed out, and I could tell also that it wasn't bright around it like it was, but it was still there because I could see it.
 
-[00:53:35] Peter Davenport:  
+[00:53:35] Peter Davenport (recording):  
 Huh.
 
 [00:53:35] Memphis witness (recording):  
 And then suddenly the light it slowed down. The light then come back on again, got real real bright, and then it left.
 
-[00:53:45] Peter Davenport:  
+[00:53:45] Peter Davenport (recording):  
 Wow.
 
 [00:53:46] Memphis witness (recording):  
