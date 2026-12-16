@@ -954,7 +954,7 @@ Well, I mean that's that's a different issue. I mean, of course, you know, but I
 Yeah, let's not even get into that. Yeah, it's not your area of expertise. But what he did ask you was how far you got into investigation of the Phoenix.
 
 [01:57:16] David B. Sereda:  
-Oh, very, very deeply. I mean, I spent time in Phoenix. I've seen the Phoenix Lights film several times. I've interviewed. I mean, I know Wayne Ketai, the producer of the film. I know other people in Phoenix who are seeing UFOs. Some of the footage out of Phoenix, I'm not that impressed with. There's a lot of hills in Phoenix, and so at nighttime you you can you can get something that appears to be a light hovering above the flat general plane, and really it's just a light on a hillside. But there's there is a lot of UFO activity that's genuine that's occurring in the Phoenix area. it's a hot spot. It's an area that that needs to be studied.
+Oh, very, very deeply. I mean, I spent time in Phoenix. I've seen the Phoenix Lights film several times. I've interviewed. I mean, I know Lynne Kitei, the producer of the film. I know other people in Phoenix who are seeing UFOs. Some of the footage out of Phoenix, I'm not that impressed with. There's a lot of hills in Phoenix, and so at nighttime you you can you can get something that appears to be a light hovering above the flat general plane, and really it's just a light on a hillside. But there's there is a lot of UFO activity that's genuine that's occurring in the Phoenix area. it's a hot spot. It's an area that that needs to be studied.
 
 [01:57:48] Art Bell:  
 Do you have any idea why it's a hot spot?
