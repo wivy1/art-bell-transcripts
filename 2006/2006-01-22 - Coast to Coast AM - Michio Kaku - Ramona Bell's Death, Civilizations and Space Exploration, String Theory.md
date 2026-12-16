@@ -1104,10 +1104,10 @@ I'm not clear how the DNA transports memory.
 The DNA does not, but you would send binary code through the wormhole, which encodes the personalities, memories of everyone in the previous civilization.
 
 [01:59:41] Art Bell:  
-Oh my God! So and all you believe that, for example, a planet full of people, however many there would be at that time, could be reduced to
+Oh my God! So and all you believe that, for example, a planet full of people, however many there would be at that time, could be reduced to memories and molecules?
 
 [01:59:52] Michio Kaku:  
-Memories and molecules. That's right.
+That's right.
 
 [01:59:54] Art Bell:  
 Memories and molecules.
