@@ -819,10 +819,10 @@ I have no idea how to answer that question.
 [01:41:40] Caller 5 (Cheryl):  
 Yeah, I just was wondering.
 
-[01:41:42] Art Bell:  
+[01:41:42] Whitley Strieber:  
 All I can say, my reaction to this, I thought I'd better win, because we've worked awfully hard down here for that to happen.
 
-[01:41:52] Whitley Strieber:  
+[01:41:52] Art Bell:  
 Yeah, I suppose that's true. I'm very interested in the whole concept of angels. And of course a lot of people think that angels are all fluttery little beings with wings and they go around doing nothing but good.
 
 [01:42:14] Art Bell:  
