@@ -1949,7 +1949,7 @@ This is a black and white. Remember.
 Mm-hmm.
 
 [01:22:21] Richard C. Hoagland:  
-You cannot look at multispectrals in black and white. That's why there's a seven thousand dollar commercial program to look at these images the right way.
+You cannot look at multispectrals in black and white. That's why there's a $7,000 commercial program to look at these images the right way.
 
 [01:22:28] Art Bell:  
 All right. If this B-A-M-F, whoever he is, wants to supply phone number. Now would be the time to do it. And if you don't, then we'll presume you don't want to defend yourself. Nor do you wish the truth to get out beyond the limits of somebody's chat room somewhere.
@@ -2960,7 +2960,7 @@ Yeah. Well, the question is, is are we only recapitulating what we used to do a 
 So maybe they all lived at malls.
 
 [02:15:25] Richard C. Hoagland:  
-My point is that the data itself is internally consistent. Now, does this prove it a hundred percent? No, because there's never a hundred percent in life. But I would almost, at this point, invoke Occam's razor, which is more likely that we're looking at real, separate, disparate data sets that are converging on the same awesome truth.
+My point is that the data itself is internally consistent. Now, does this prove it 100%? No, because there's never 100% in life. But I would almost, at this point, invoke Occam's razor, which is more likely that we're looking at real, separate, disparate data sets that are converging on the same awesome truth.
 
 [02:15:45] Art Bell:  
 Richard, I'm giving you.
