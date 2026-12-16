@@ -92,13 +92,7 @@ Ten inches long and one and a half inches wide.
 That's right.
 
 [00:10:32] Linda Moulton Howe:  
-On that and on what we're calling the little vent were granules that were different. These turned out to be ten percent manganese, ten percent iron, and eighty percent aluminum. I'm talking now only in little granules that seemed to somehow be attached or also embedded. Now, what they are, or what they mean, or whether they are something that was picked up over time, the source said that he's had these since 1974, and they were tarnished and they may have been exposed to other things. That part's hard to know. Well, the a question still hanging is, even if they are all aluminum on the outside? Could there be any structural detail on the inside? Well, tonight, just before we went on the air, the scientist called me. He was in the lab. He had, with your permission, Art, he had cut into one of the little five squares
-
-[00:11:32] Art Bell:  
-That we
-
-[00:11:33] Linda Moulton Howe:  
-Talked about.
+On that and on what we're calling the little vent were granules that were different. These turned out to be ten percent manganese, ten percent iron, and eighty percent aluminum. I'm talking now only in little granules that seemed to somehow be attached or also embedded. Now, what they are, or what they mean, or whether they are something that was picked up over time, the source said that he's had these since 1974, and they were tarnished and they may have been exposed to other things. That part's hard to know. Well, the a question still hanging is, even if they are all aluminum on the outside? Could there be any structural detail on the inside? Well, tonight, just before we went on the air, the scientist called me. He was in the lab. He had, with your permission, Art, he had cut into one of the little five squares that we talked about.
 
 [00:11:33] Art Bell:  
 Yes.
