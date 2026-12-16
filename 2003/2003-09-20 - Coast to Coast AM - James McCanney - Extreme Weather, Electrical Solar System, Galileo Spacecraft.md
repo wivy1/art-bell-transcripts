@@ -282,7 +282,7 @@ I'd love to see her get on the air. I have to force her on the air. We do a litt
 Speaking of your radio station, you don't stream.
 
 [00:39:10] Art Bell:  
-No, we don't stream. Well, you know, there's good reason for that, and and and I'm glad you asked the question because I can answer this for everybody. Do you know? And I I don't have the exact figures with me, but you play music like for our audience here in in Pahrump, right? And we pay BMI and ASCAP and whoever that other one is. You know, we pay for that. But if you stream, then you have to pay like two or three hundred percent more. It's incredible, and so that stops the streaming. Believe me, it stops it. That's why so many stations stop their streaming because of those charges.
+No, we don't stream. Well, you know, there's good reason for that, and and and I'm glad you asked the question because I can answer this for everybody. Do you know? And I I don't have the exact figures with me, but you play music like for our audience here in in Pahrump, right? And we pay BMI and ASCAP and whoever that other one is. You know, we pay for that. But if you stream, then you have to pay like 200% or 300% more. It's incredible, and so that stops the streaming. Believe me, it stops it. That's why so many stations stop their streaming because of those charges.
 
 [00:39:48] Caller 5 (Max):  
 Okay.
