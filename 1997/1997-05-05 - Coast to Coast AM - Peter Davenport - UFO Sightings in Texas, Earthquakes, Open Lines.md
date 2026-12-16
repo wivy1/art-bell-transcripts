@@ -2021,58 +2021,58 @@ Well, because because Limbaugh is on like across the country, and I was going to
 [02:07:13] Art Bell:  
 Oh, I see. Oh, I wouldn't have any idea what we're opposite of. No, as a matter of fact, it was not. It was an FM-er, which means it was music. Oh, all right, all right. Hey, cool, man. See ya. See ya. Rush Limbaugh's a great guy, but We have been replacing him and beating him in almost every market across the entire country. But you know he's in reruns at this time of night. And why would you want to listen to what happened yesterday when you can listen to what's going on today? And at any rate, we're not even in competition with Rush. He does an entirely different thing than we do. So there, it's really, it's not a competitive thing, not with Rush. There are a few other late night talk shows, but I think actually we are the largest live overnight show in America. Isn't that amazing? See, these are the things that I'd rather not think about. except when people get me thinking about them, because it actually starts to make me nervous, and I don't want to be nervous. West of the Rockies, you're on the air. Hello.
 
-[02:08:24] Caller 40:  
+[02:08:24] Caller 40 (She Eagle Light):  
 Hi. Hi. My goodness, I don't believe this.
 
 [02:08:27] Art Bell:  
 Well,
 
-[02:08:28] Caller 40:  
+[02:08:28] Caller 40 (She Eagle Light):  
 This is She Eagle Light in Monterey, California.
 
 [02:08:32] Art Bell:  
 Welcome.
 
-[02:08:33] Caller 40:  
+[02:08:33] Caller 40 (She Eagle Light):  
 Welcome. Yes, I stay up late at night for you. And I can tell you one man that made love to a woman that he didn't like.
 
 [02:08:44] Art Bell:  
 That he didn't like.
 
-[02:08:45] Caller 40:  
+[02:08:45] Caller 40 (She Eagle Light):  
 That was my ex-husband.
 
 [02:08:47] Art Bell:  
 Your ex-husband.
 
-[02:08:48] Caller 40:  
+[02:08:48] Caller 40 (She Eagle Light):  
 Yes.
 
 [02:08:48] Art Bell:  
 Well,
 
-[02:08:49] Caller 40:  
+[02:08:49] Caller 40 (She Eagle Light):  
 That's as 25 years ago. Thank
 
 [02:08:51] Art Bell:  
 God. This little CNN factoid did not specify whether these were married men, husbands, or single men, or anything else. It simply said, at one time or another in their life, fifty-eight percent of all men admit that they made love to a woman they actively disliked.
 
-[02:09:07] Caller 40:  
+[02:09:07] Caller 40 (She Eagle Light):  
 Well, anyway, the other thing I have to tell you: after I listen to you till four in the morning, go to sleep for a while, then I go out in the world, I feel like a stranger in a strange land. Nobody knows what the hell I am talking about.
 
-[02:09:25] Caller 40:  
+[02:09:25] Caller 40 (She Eagle Light):  
 But I've gotten several people listen to you.
 
 [02:09:27] Art Bell:  
 Is that right?
 
-[02:09:28] Caller 40:  
+[02:09:28] Caller 40 (She Eagle Light):  
 And the other one is: do you know about Marilyn Ferguson? Who wrote a book thirty years ago called *Aquarian Conspiracy*.
 
 [02:09:37] Art Bell:  
 The Aquarian Conspiracy.
 
-[02:09:39] Caller 40:  
+[02:09:39] Caller 40 (She Eagle Light):  
 And she's probably still around. She's a scientist-type lady. But I want to read you something that was in here. It says, " Direct experience of a larger reality demands that we change our lives." This transformation, with its acceleration of connections and insights, can be a frightening period.
 
 [02:10:03] Art Bell:  
