@@ -867,7 +867,7 @@ Okay, welcome.
 Good morning to you both, and I have two quick questions. One: When do you see the end or the completion of this polar magnetic change?
 
 [02:03:51] Gordon-Michael Scallion:  
-Okay, the window is three years, which would be through the ninety-one, where the three shifts that I have seen will have completed this cycle. However, the changes continue on into the year 2012. Then my visions have shown me that the Earth is settled down. In other words, the climate, the ecosystem, everything becomes established after the year 2012. But we will see changes, and even though the climate may change in some areas, and it looks like it's permanent, it will change and change.
+Okay, the window is three years, which would be through the ninety-one, where the three shifts that I have seen will have completed this cycle. However, the changes continue on into the year 2012. Then my visions have shown me that the Earth is settled down. In other words, the climate, the ecosystem, everything becomes established after the year 2012. But we will see changes, and even though the climate may change in some areas, and it looks like it's permanent, it will change and change until the year 2012.
 
 [02:04:33] Caller 3:  
 This magnetic shift affecting the computers in the future?
