@@ -1138,7 +1138,13 @@ Everybody starts out thinking they're going to be married forever, right? Always
 My bet is that the reason that we're we know who we were before is we don't have that kind of karmic thing to work out.
 
 [01:41:42] Art Bell:  
-Well, that may be entirely possible. But you're right. Time will tell. Time will tell, indeed. But yeah, I believe that you can feel these things. I believe in that. So, so, what is your does your wife to be? I presume share your views of the way all this works.
+Well, that may be entirely possible.
+
+[01:41:44] Walter Semkiw:  
+But you're right. Time will tell.
+
+[01:41:45] Art Bell:  
+Time will tell, indeed. But yeah, I believe that you can feel these things. I believe in that. So, so, what is your does your wife to be? I presume share your views of the way all this works.
 
 [01:42:03] Walter Semkiw:  
 Yeah, she eats it up. I mean, she, and that's interesting too. So I mean, it's like some people. When you talk about this, this kind of information, it really kind of freaks them out. And there are some people where I can just talk about this a little bit, and and they just can't listen. You know, it's like too threatening, or too weird, or whatever. But it's with this woman Nadia. I mean, it's like we talk, and it's like we're on the same wavelength.
