@@ -3470,13 +3470,25 @@ I can always hope.
 Although blondes, I heard they're going extinct, but that was actually a joke. East of the Rockies, you're on the air with Dallas Thompson. Hello.
 
 [02:20:52] Caller 13:  
-Hi there, Art and Dallas. Hello there. I'm in Oswego, Kansas, and I just wanted to throw something out and then give my question. Okay. In the 1920s, we had an Arctic explorer here. I forgot his name, though. But I don't know if you've ever read Max McCoy's book, Indiana Jones and the Hollow Earth.
+Hi there, Art and Dallas.
+
+[02:20:53] Dallas Thompson:  
+Hello there.
+
+[02:20:54] Caller 13:  
+I'm in Oswego, Kansas, and I just wanted to throw something out and then give my question.
+
+[02:20:59] Dallas Thompson:  
+Okay.
+
+[02:21:00] Caller 13:  
+In the 1920s, we had an Arctic explorer here. I forgot his name, though. But I don't know if you've ever read Max McCoy's book, Indiana Jones and the Hollow Earth.
 
 [02:21:09] Dallas Thompson:  
 Yes, matter of fact, I have that link on my Hollow Earth website. Yeah. I hope they make a Hollow Earth movie. That'd be awesome.
 
 [02:21:15] Caller 13:  
-He wrote about us. We go in this Arctic explorer, and that's why I was interested in tonight's program.
+He wrote about Oswego and this Arctic explorer, and that's why I was interested in tonight's program.
 
 [02:21:21] Dallas Thompson:  
 Yep, I am very familiar with it.
