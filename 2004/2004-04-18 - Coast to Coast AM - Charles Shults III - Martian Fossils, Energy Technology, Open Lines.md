@@ -2198,7 +2198,13 @@ Oh yeah, and that's why the Brookings document is accurate, and that's why that,
 Yeah, I know. There's plenty to argue both ways. I'm just saying that you know people interpret and take to heart different parts of the document.
 
 [02:47:02] Caller 15 (Jeff):  
-Well, I've never actually met very many people who interpret for themselves. Most people interpret from what they've been told. So, and we just wanted to pass that along. And I've you know we spend many nights you know doing this as well as you know looking out there into the universe. When you look out there with a telescope, I know, and you know do some photography, and it's just so massive. How there couldn't be anything else out there alive that God has also created. It's not possible. It's not included, but it's not excluded either.
+Well, I've never actually met very many people who interpret for themselves. Most people interpret from what they've been told. So, and we just wanted to pass that along. And I've you know we spend many nights you know doing this as well as you know looking out there into the universe. When you look out there with a telescope, I know, and you know do some photography, and it's just so massive. How there couldn't be anything else out there alive that God has also created.
+
+[02:47:32] Art Bell:  
+It's not possible.
+
+[02:47:33] Caller 15 (Jeff):  
+It's not included, but it's not excluded either.
 
 [02:47:36] Art Bell:  
 Well, I, you know, okay, I yes, I live out here in the desert where we do a lot of that. You know, the air here is thin, in the sense of you know to begin with we're at about 2,600 feet, not that high, but the air is very dry, and that's what I really mean by thin. And so it's wonderful for astronomy out here, and such a simple act. You can take a pair of a second or third generation night vision outside and point that at the sky, and you'll get dizzy quickly, realizing how many stars you're seeing. It'll give you a nice broad field of vision, unlike specifically a telescope, for example, which has a very narrow field of vision, even when looking out, you and of course it magnifies light, so you see millions more stars than you would see otherwise, and it's truly awe-inspiring. Definitely awe-inspiring. West of the Rockies, you're on the air. Hi.
