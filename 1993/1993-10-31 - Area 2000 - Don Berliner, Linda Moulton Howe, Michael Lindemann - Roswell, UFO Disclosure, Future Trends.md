@@ -263,7 +263,7 @@ All right, Linda, thank you. This is one hour, and at just one moment, Don Berli
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [00:26:03] Art Bell:  
-Good evening, everybody. You're listening to Area 2000. I'm Art Bell, and now Don Berliner, a staff writer for the National Investigations Committee on Aerial Phenomena between 1965 and eight, a member of the Executive Committee and National Board of the Fund for UFO Research since 1987. He wrote, or co-wrote, I guess, or wrote " Crash at Corona," published by Paragon House in 1992.
+Good evening, everybody. You're listening to Area 2000. I'm Art Bell, and now Don Berliner, a staff writer for the National Investigations Committee on Aerial Phenomena between 1965 and eight, a member of the Executive Committee and National Board of the Fund for UFO Research since 1987. He wrote, or co-wrote, I guess, or wrote "Crash at Corona," published by Paragon House in 1992.
 
 He is a full-time, self-employed aviation and science writer since 1969, with 20 books, hundreds of magazine articles published on American and European aviation history, sporting aviation, space, and science. And Don Berliner comes to us from Alexandria, Virginia. So to the state of Virginia we go, Mr. Berliner. Good evening.
 
@@ -326,7 +326,7 @@ I'll see what I can do.
 [00:32:03] Don Berliner:  
 Okay. But back to this idea of comparing the early days with today. I don't see much in the way of similarity, frankly. There was far more public interest in the subject many many years ago. It was on the front pages. It was on the radio, on television when television became common.
 
-Today, most of the coverage we see is unfortunately under the heading of entertainment, because there is not all that much breaking news on the subject. Gradual trends, gradual development, but hardly any spectacular sightings. But produce news coverage that warranted coverage, and so with abductions, so emotional and so personal that they're very difficult to cover, and so the public isn't aware of a tremendous detail on these. And so,
+Today, most of the coverage we see is unfortunately under the heading of entertainment, because there is not all that much breaking news on the subject. Gradual trends, gradual development, but hardly any spectacular sightings that produce news coverage, that warrant news coverage. And so with abductions, they're so complicated, and they are so emotional and so personal that they're very difficult to cover, and so the public isn't aware of a tremendous detail on these. And so,
 
 [00:33:15] Art Bell:  
 All right, let's go backwards. You wrote the book Crash Corona. Tell me a little bit about that crash. What impresses you so much and everybody else about it, and what's new in terms of people coming forward?
@@ -548,7 +548,7 @@ Good question. Maybe a listener knows something.
 Perhaps so. So at any rate, given all the evidence that you've studied and all your study, you are absolutely convinced this is real.
 
 [00:51:34] Don Berliner:  
-Well, they say almost a hundred percent convinced. A hundred percent only when I have a piece of the thing in my hand. But short of that, yeah, yeah.
+Well, they say almost 100% convinced. 100% only when I have a piece of the thing in my hand. But short of that, yeah, yeah.
 
 [00:51:46] Art Bell:  
 What about a modern piece of evidence? Something a little more modern. What about all the sightings, for example, in Florida? Is there anything of modern significance? The abduction phenomenon. Somebody you may have talked to that would be of great modern significance. What would you cite as the best current evidence?
@@ -860,7 +860,7 @@ Yeah, but it could also be very difficult to prove that it was a fraud. This is 
 But what is your view?
 
 [01:16:07] Don Berliner:  
-That it's almost certainly genuine. It may have been jimmyed up. There may be have been some cutting and pasting involved. It's certainly incomplete, but either it's genuine or it is so close to the real thing that you could hardly tell the two of them apart because it makes sense.
+That it's almost certainly genuine. It may have been jimmied up. There may have been some cutting and pasting involved. It's certainly incomplete, but either it's genuine or it is so close to the real thing that you could hardly tell the two of them apart because it makes sense.
 
 It fits what reasonably would have been done, and there's no way to prove at this stage of the game, at least, that it's genuine, because the few people who would know are not going to talk, and so far, no one's proven that it's that it's a hoax.
 
@@ -880,7 +880,7 @@ Well, when they answer, he works one for one, and he's got about 200 people that
 It's a mouthful, isn't it?
 
 [01:18:04] Caller 7:  
-Yeah, and he's doing a lot with them. And they, people ask questions, say, " What are you doing with us?" and so on.
+Yeah, and he's doing a lot with them. And they, people ask questions, say, "What are you doing with us?" and so on.
 
 [01:18:13] Don Berliner:  
 Oh well.
@@ -1250,7 +1250,7 @@ Bye. That was another report. They're just- they're constant, Don.
 Yeah.
 
 [01:36:39] Art Bell:  
-Reports just keep coming, and as you have suggested, the number of reports, even if you dismiss some percentage of them, is very strong evidence when taken in whole.
+Reports just keep coming, and as you have suggested, the number of reports, even if you dismiss some percentage of them, is very strong evidence when taken in total.
 
 [01:36:51] Don Berliner:  
 Yeah, especially when you face up to the fact that the great majority of sightings are never reported. We're just getting a few percent of the total.
