@@ -92,7 +92,7 @@ Right.
 Is there any attachment between what is buried under these headstones?
 
 [00:06:54] James Van Praagh:  
-No, but let me just go back real quickly. So I tell you real quick, funny things in my book. I note this in my book. One of my earliest childhood experiences about this stuff. I cut school with some friends of mine when I was about eight years old, and we went to a graveyard and we're sitting there having lunch. And so these two little kids, all three of us, saw these two little kids playing. A little girl, a little boy, about five and six years of age, and they were playing around the gravestone, a little bit away. And we looked at them, and I walked over. We said, "Look to see them." We walked over there, and they kind of disappeared. That we can find them, and we looked on the gravestone, and it was a little boy and girl, brother and sister, that died two years earlier, and they were buried there, and that was the very first experience I had with
+No, but let me just go back real quickly. So I tell you real quick, funny things in my book. I note this in my book. One of my earliest childhood experiences about this stuff. I cut school with some friends of mine when I was about eight years old, and we went to a graveyard and we're sitting there having lunch. And so these two little kids, all three of us, saw these two little kids playing. A little girl, a little boy, about five and six years of age, and they were playing around the gravestone, a little bit away. And we looked at them, and I walked over. We said, "Look to see them." We walked over there, and they kind of disappeared. We couldn't find them, and we looked on the gravestone, and it was a little boy and girl, brother and sister, that died two years earlier, and they were buried there, and that was the very first experience I had with
 
 [00:07:35] Art Bell:  
 Well, okay. See, that implies there's some sort of connection. I don't want to think that somehow. Many of us are when we die not buried but cremated or something else. So, is there a connection between our bodies and our afterlife? There is a connection.
@@ -245,7 +245,13 @@ Yeah, I don't know whether I could handle that or not. James, hold on. We're at 
 Yes, it is.
 
 [00:18:57] Art Bell:  
-And I certainly believe it. Thank you. All right, somebody sends the following facts. It's a good one. Given that you can only transform energy, James, and not destroy it, what do you understand the different and various forms of energy to be? Are there states or forms of energy which cannot be changed, or once changed, cannot be unchanged? What exactly is so special about our human form of energy?
+And I certainly believe it.
+
+[00:19:00] James Van Praagh:  
+Thank you.
+
+[00:19:00] Art Bell:  
+All right, somebody sends the following facts. It's a good one. Given that you can only transform energy, James, and not destroy it, what do you understand the different and various forms of energy to be? Are there states or forms of energy which cannot be changed, or once changed, cannot be unchanged? What exactly is so special about our human form of energy?
 
 [00:19:26] James Van Praagh:  
 Wow, well, there's a lot of many questions there, aren't there? Yes, there are. So I can only say what I know, and I'm not a scientist, but I will. Well, I my belief is that there are different forms of energy, and what is energy? What is energy? First of all, it's basically energy is or molecules that are vibrating or moving at a certain rate of speed. That's energy. I believe there's various frequencies, which means that the molecules move or vibrate at a much quicker space rate, rather or a much slower rate. Okay. I believe our physical world will vibrate at a certain level. I do believe there are levels lower than ours or slower than ours, and I believe there are those that are faster, and I believe there are some other dimensions, even like we talked earlier, and even I know on your show you often talk about other life systems, other life forms, so forth.
@@ -1040,7 +1046,7 @@ And making a good you know good salary. Anyone would love that job. And I did re
 Yeah,
 
 [01:11:17] James Van Praagh:  
-Just a position. So, I they said to me, you know, if you will work with us full time, we'll assure you that you will always be working. You will never be out of work, and that was right. And it builds up to a three-year waiting list.
+Juxtaposition. So, I they said to me, you know, if you will work with us full time, we'll assure you that you will always be working. You will never be out of work, and that was right. And it builds up to a three-year waiting list.
 
 [01:11:31] Art Bell:  
 But anyway, did you say a three-year waiting?
@@ -1223,7 +1229,7 @@ I've read a lot of people on my website.
 James, you've got a website.
 
 [01:20:12] James Van Praagh:  
-VanPraagh dot com.
+`vanpraagh.com`.
 
 [01:20:14] Art Bell:  
 Ah, James.
@@ -1346,7 +1352,7 @@ It's very hard not to do that. Of course, with you, you still have a natural gri
 Thank you.
 
 [01:24:10] Art Bell:  
-Thank you. And I want to tell everybody my webmaster, who is fast, Keith Rowland, who you ought to vote for, by the way, for the Webbys. Now has a link up to `JamesVanPraagh.com`. So if you go to my website, you just go on down to James Van Praagh's name, click on it, and over you go to his website, where apparently there is a chat room where I'm sure by now many are gathering.
+Thank you. And I want to tell everybody my webmaster, who is fast, Keith Rowland, who you ought to vote for, by the way, for the Webbys. Now has a link up to `jamesvanpraagh.com`. So if you go to my website, you just go on down to James Van Praagh's name, click on it, and over you go to his website, where apparently there is a chat room where I'm sure by now many are gathering.
 
 [01:24:33] James Van Praagh:  
 Gosh.
@@ -1487,10 +1493,10 @@ Everyone's wondering about that, and they also wonder, can spirits see them havi
 So not sex in the same physical sense we understand it here.
 
 [01:30:24] James Van Praagh:  
-That's right. That's right. It's a joining of oneness with. It's almost like positive negative come together.
+That's right. That's right. It's a joining of oneness with. It's almost like positive and negative come together.
 
 [01:30:31] Art Bell:  
-It's more like a spark mind meld.
+It's more like a Spock mind meld.
 
 [01:30:33] James Van Praagh:  
 Right. There was exactly there was a movie Cocoon. Remember Cocoon?
@@ -1708,7 +1714,7 @@ Ah, that's a good question. Do you, James, understand truly what hell is?
 [01:37:47] James Van Praagh:  
 As far as what?
 
-[01:37:49] Caller 7:  
+[01:37:49] Art Bell:  
 Well, what hell is? I mean, for those who have irredeemably damned their souls by some action.
 
 [01:37:57] James Van Praagh:  
@@ -1978,8 +1984,17 @@ Oh my God,
 [01:51:33] James Van Praagh:  
 Bury them and put leaves on top and boulders. I stopped doing that, but that was that, and I stopped doing it. I couldn't take it. It was too much for me. There was one situation I did a reading with, which was very very interesting. There was a someone that came to me, and it was the lady and her husband died. Now I didn't know this, but he came through. I said, "You think this was a suicide?" And he says, "It was not a suicide." And she was shocked. And said, "What are you talking about?" I said, "Well, your husband is talking to me that there were two men responsible for his death." And I said, "He's talking about diamonds, and there was a fight about diamonds, and you found him in a field, didn't you?" She says, "Yes." And there was a gun. Yes. What happened was this man, as we found out, was working. He worked in a jewelry exchange, and two coworkers were in some kind of a cahoots, and they killed him. Wow. Made it look like a suicide, and it's the information that was gathered from that. The police listened to it, and they were able to apprehend the two men and announce serving jail time.
 
-[01:52:39] Art Bell:  
-That isn't that wild. So the answer is yes. Yeah. Yeah. Wow. West of the Rockies, you're on there with James Van Praagh. Hello.
+[01:52:39] James Van Praagh:  
+So isn't that wild?
+
+[01:52:40] Art Bell:  
+So the answer is yes.
+
+[01:52:42] James Van Praagh:  
+Yeah.
+
+[01:52:42] Art Bell:  
+Yeah. Wow. West of the Rockies, you're on there with James Van Praagh. Hello.
 
 [01:52:47] Caller 11 (Jim):  
 Ah, great show. Jim, Farmington, New Mexico.
@@ -2246,7 +2261,7 @@ Hi, Art. How are you, and James? Hi. I'm Bob from Denver, and a couple of times 
 I'm sure that's the case many times, James, that people receive a message or hear something from somebody who has passed, and they think they're losing their mind.
 
 [02:05:32] James Van Praagh:  
-Because they rely so heavily on this earth, they rely so heavily on the rational mind and rational conditions, you know, the conditioned mind, black and white. Yet they don't, they're not aware of these other sensations that they get. See, which is really the truth, which is really yes, the spirit.
+Because they rely so heavily on this earth, they rely so heavily on the rational mind and rational conditions, you know, the conditioned mind, black and white. Yet they don't, they're not aware of these other sensations that they get. See, which is really the truth, which is really the essence of the spirit.
 
 [02:05:50] Art Bell:  
 So you would counsel people who receive such a message, don't worry, you're not losing your mind.
