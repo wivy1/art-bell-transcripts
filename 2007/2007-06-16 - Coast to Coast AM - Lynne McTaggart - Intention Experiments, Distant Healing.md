@@ -590,7 +590,7 @@ Well, when in looking at when I finished my book, The Field, there was a lot of 
 I'd I'd like to know that myself. Have you tried the train experiment?
 
 [00:47:32] Lynne McTaggart:  
-No, yet we're going to start with the ground floor, Art.
+No, not yet. We're going to start with the ground floor, Art.
 
 [00:47:35] Art Bell:  
 But good for you.
