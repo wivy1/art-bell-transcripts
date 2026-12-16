@@ -1984,10 +1984,10 @@ NIDS is particularly interested in physical evidence. Lloyd, have you approached
 No, I have not approached them. They have not approached me. Again, with the policy that we've tried to keep to of trying to stay away from organizations like that. Why? And well, again, there might be overtone that they are they are manipulating or would manipulate the data. If they're going to put that much money into it, they may be willing to put more money into it to manipulate the data. And just as a policy, oh, I
 
 [02:39:57] Art Bell:  
-I think that's a very unfair
+I think that's a very unfair allegation. Well, you don't know that to be true at all.
 
-[02:39:58] Lloyd Pye:  
-Allegation. Well, you don't know that to be true at all. It may be. I'm not I'm not saying that it's not. I'm not saying anything, and I'm not casting aspersions on them at all. I'm saying that when I look at what the critics are going to do to us, that's I'm trying to avert that as much as possible.
+[02:40:00] Lloyd Pye:  
+It may be. I'm not I'm not saying that it's not. I'm not saying anything, and I'm not casting aspersions on them at all. I'm saying that when I look at what the critics are going to do to us, that's I'm trying to avert that as much as possible.
 
 [02:40:11] Art Bell:  
 Yeah, but NIDS is a very legitimate upscale organization that provides scientists and scientific inquiry, and I can't I can't understand why you would turn up your nose at that.
