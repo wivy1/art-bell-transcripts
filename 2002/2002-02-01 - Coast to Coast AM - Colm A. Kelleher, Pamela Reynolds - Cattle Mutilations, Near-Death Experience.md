@@ -2087,7 +2087,7 @@ And it's not. But again, I can't say that's purely psychic phenomenon because th
 You have an IQ of 160.
 
 [01:57:54] Pamela Reynolds (recording):  
-60, yes. And by the way, it's my doctor would have you know that I still have that IQ after this surgical process, as well as perfect pitch. And I can tell you, if I take a Benadryl, it take or shouldn't say that a cold preparation.
+160, yes. And by the way, it's my doctor would have you know that I still have that IQ after this surgical process, as well as perfect pitch. And I can tell you, if I take a Benadryl, it take or shouldn't say that a cold preparation.
 
 [01:58:11] Art Bell (recording):  
 You can say that. Sorry, you can say cold.
