@@ -473,7 +473,7 @@ I didn't know they had fudged until about a year and a half after they did the e
 That's a hell of an accusation to make that MIT would fudge the data.
 
 [01:06:33] Eugene Mallove:  
-One person did it on the team. Sixteen co-authors of the paper. On the facts are very simple. We've published this extensively, and all the details are there in the issue of Infinite Energy. It's a 55-page report which I wrote with original source materials that shows that in 1989, after the they pretty much had done a PR hatchet job on Pons and Fleischmann with press conferences of their own and so forth. That is MIT people and hot fusion did. They had positive data and graphs showing excess heat on July 10th, 1989. Absolutely no doubt about it. The data was shifted. On the 13th, it was made to look like there was no excess heat. Now, by the way, we do not need these MIT results, of course, to substantiate cold fusion.
+One person did it on the team. Sixteen co-authors of the paper. On the facts are very simple. We've published this extensively, and all the details are there in the 1999 10th anniversary issue of Infinite Energy. It's a 55-page report which I wrote with original source materials that shows that in 1989, after the they pretty much had done a PR hatchet job on Pons and Fleischmann with press conferences of their own and so forth. That is MIT people and hot fusion did. They had positive data and graphs showing excess heat on July 10th, 1989. Absolutely no doubt about it. The data was shifted. On the 13th, it was made to look like there was no excess heat. Now, by the way, we do not need these MIT results, of course, to substantiate cold fusion.
 
 [01:07:25] Richard C. Hoagland:  
 No, the issue.
