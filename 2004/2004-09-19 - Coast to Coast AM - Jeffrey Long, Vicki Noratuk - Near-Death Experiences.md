@@ -218,7 +218,7 @@ And to give his wife a message of some kind. So he gets home, and about ten minu
 Delivering the message
 
 [00:27:18] Caller 5 (Mark):  
-Coming in on the yeah coming in on the answering machine. Exact same thing he said about 250 minutes earlier.
+Coming in on the yeah coming in on the answering machine. Exact same thing he said about 50 minutes earlier.
 
 [00:27:24] Art Bell:  
 Yeah, that's pretty cool. That would I don't know what that would be. I really now there are let me take a stab at it. All right, trying to explain it the old-fashioned way, there are a number of services that will, if they cannot get through, in other words, you leave a message, and if it cannot be delivered, oh no! Wait a minute. It was his answering machine. He was actually talking to his hand. No, that doesn't work. Well, that's certifiably weird. West of the Rockies, you're on the air. Hello.
