@@ -1464,11 +1464,8 @@ That's something that nobody ever says.
 [01:37:47] Caller 22 (Norm):  
 It's absolutely true. I've been listening to you since the days of KDWN, when the toilet overflowed and you were getting all that water down into the studio.
 
-[01:38:00] Art Bell:  
-And
-
 [01:38:01] Caller 22 (Norm):  
-I remember the glue on the lip.
+And I remember the glue on the lip.
 
 [01:38:05] Art Bell:  
 Yeah, you've been there. You've been there a while.
@@ -1500,11 +1497,8 @@ Well, well, you could look at it a different way. If you had an opportunity to s
 [01:39:20] Caller 22 (Norm):  
 If there was an angel standing by my right side, maybe I'd stay there to see it be opened.
 
-[01:39:27] Art Bell:  
-But
-
 [01:39:28] Caller 22 (Norm):  
-I do believe Israel will find it this coming year.
+But I do believe Israel will find it this coming year.
 
 [01:39:31] Art Bell:  
 It is possible,
