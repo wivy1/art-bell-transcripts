@@ -104,7 +104,7 @@ Yeah, exactly. It could be it could be infinite possibilities. I have some notio
 Yes, yes. If we make it,
 
 [00:12:45] Arnold Leibovit:  
-We make it, well, look, that's what the time machine's about. I mean, that's what the that's what the story is about. The story says something happens.
+We make it, well, look, that's what the time machine's about. I mean, that's what the story is about. The story says something happens.
 
 [00:12:55] Art Bell:  
 Now you know, I I did get to see an HBO production of how you know you know the making of The Time Machine. I did see that, and some of the special effects are awesome. But you know, the one thing that I thought really was cool, and since they said it there, we can say it here. They used the dress shop.
