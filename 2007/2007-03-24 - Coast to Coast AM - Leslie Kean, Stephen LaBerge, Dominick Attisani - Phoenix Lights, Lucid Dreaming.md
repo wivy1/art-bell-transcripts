@@ -1017,13 +1017,13 @@ Where I started out at the very beginning with I from the waking state. Sometime
 Well, that must have been very satisfying.
 
 [01:56:19] Stephen LaBerge:  
-It was. It answered the question of
+It was. It answered the question of the ultimate for me.
 
 [01:56:21] Art Bell:  
-Sure,
+Sure.
 
 [01:56:21] Stephen LaBerge:  
-The ultimate for me. But you know that's not the answer for Art. You know, and for the rest of the listeners. You know, it you've got it's the opportunity of having a lucid dream where you can say, let me be guided to whatever I need to know to the vision of God of the meaning of life. However, you would put it in your own terms, because it's your personal symbolism. It's your dream. So, but the idea is you can make more of your dreams than you ordinarily do. That most people just their dreams are like an extension of their waking life because they implicitly think they're awake and they don't really make use of the opportunities. So we're living very in only partial life somehow, and we could live much more deeply. And the lucid dream gives us a kind of inspiration for what that would be like.
+But you know that's not the answer for Art. You know, and for the rest of the listeners. You know, it you've got it's the opportunity of having a lucid dream where you can say, let me be guided to whatever I need to know to the vision of God of the meaning of life. However, you would put it in your own terms, because it's your personal symbolism. It's your dream. So, but the idea is you can make more of your dreams than you ordinarily do. That most people just their dreams are like an extension of their waking life because they implicitly think they're awake and they don't really make use of the opportunities. So we're living very in only partial life somehow, and we could live much more deeply. And the lucid dream gives us a kind of inspiration for what that would be like.
 
 [01:57:19] Art Bell:  
 Gentlemen, what about precognitive dreams? Dreams you will hear from callers who will say that they dream about things that will then occur, will then happen.
