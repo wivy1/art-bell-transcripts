@@ -677,7 +677,7 @@ That's fine.
 My question for Doctor Darling was, what was his thoughts on fast radio bursts? I think the last one happened Australia in May 2010- 2014, I'm sorry.
 
 [01:27:46] Art Bell:  
-I- I missed it. Fast what?
+I missed it. Fast what?
 
 [01:27:49] Caller 5 (Timothy):  
 Fast radio bursts. Radio signals heard from space. The last one was May 2014.
@@ -896,7 +896,7 @@ Well, it's fair to say I think we know where most of the large pieces of space j
 Yes.
 
 [01:42:33] David Darling:  
-If a bright object is seen reentering the Earth's atmosphere, well, it could be artificial or it could be a it could be a meteorite. I don't know about this. It's hard to comment on something when I don't know the details, but if something has been seen coming down, it doesn't have to be artificial. Of course, meteorites fall to the earth all the time, so we have to know what it was.
+If a bright object is seen reentering the Earth's atmosphere, well, it could be artificial or it could be a meteorite. I don't know about this. It's hard to comment on something when I don't know the details, but if something has been seen coming down, it doesn't have to be artificial. Of course, meteorites fall to the earth all the time, so we have to know what it was.
 
 [01:42:53] Art Bell:  
 Right.
