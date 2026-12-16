@@ -1348,7 +1348,7 @@ I knew what I was being fired for because one of the big wigs down here didn't l
 Had you explained to him how the accident had occurred?
 
 [01:55:15] Kent:  
-Yes, I did. Yes, I yes I did, and he said it doesn't matter. You should just put the picture back in there. We don't need. We don't. He said, "No, not him." Now the other bigwig that I heard down there in the cafeteria, we don't need the American public looking at these pictures.
+Yes, I did. Yes, I yes I did, and he said it doesn't matter. You should have just put the picture back in there. We don't need. We don't. He said, "No, not him." Now the other bigwig that I heard down there in the cafeteria, we don't need the American public looking at these pictures.
 
 [01:55:32] Art Bell:  
 Kent, where were these photographs going?
