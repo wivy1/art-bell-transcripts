@@ -1088,7 +1088,7 @@ Okay, this is something my audience has asked, and I've never had the proper ans
 It's just too bright.
 
 [01:48:13] Art Bell:  
-It's too bright.
+It's too bright?
 
 [01:48:14] Richard Massey:  
 It's too bright. Yeah, this is a really sensitive instrument. I've taken a telescope and accidentally pointed it at a at a planet before that I didn't notice was in front. And if you take take a an exposure of any sort of sort of magnitude of any sort of length, then with these very very sensitive instruments, you just end up completely burning out everything. Everything appears just just whited out, and the moon is incredibly bright by Hubble standards.
