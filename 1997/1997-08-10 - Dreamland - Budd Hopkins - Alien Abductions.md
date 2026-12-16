@@ -197,7 +197,7 @@ Okay, Kal, I was really, really angry at you last night. My anger is somewhat ab
 Yes, everything I said about Mr. Art Bell was completely untrue and false. I retract everything entirely, and further apologize to not only Mr. Bell but the CBC Radio Network and the affiliates mentioned: KFYI in Phoenix, KOMO, and KVI in Seattle.
 
 [00:27:41] Art Bell:  
-So your words about me and allegedly said were totally false.
+So your words about me and what I allegedly said were totally false.
 
 [00:27:50] Kal Korff:  
 Yes, there's no evidence at all. None of it held up, and you deserve an apology, Mr. Bell.
