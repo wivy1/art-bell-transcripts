@@ -383,7 +383,7 @@ So up to now, I had never heard of these subjects, and they had been sort of in 
 Now I lived in the same world. And I think most of us who are old enough did. There was never a day when you doubted what NASA said. If they said it was like gold.
 
 [00:45:33] David Livingston:  
-Not one ounce of critical thinking about it. It was just accept it. So right after we got through watching the videos, the mail came, and in the mail was a letter from Golden Gate that said, " Guess what, David? You have three months to produce a dissertation proposal, or you're out of the doctoral program. So I had completed my doctoral studies classes a long time before, but I had lost interest in the program. I had a son that was born with cystic fibrosis, and there were just a lot of other matters on my mind. And writing a dissertation about returns on investment and whatever it might be just was of no interest to me. And thank God it worked out that way.
+Not one ounce of critical thinking about it. It was just accept it. So right after we got through watching the videos, the mail came, and in the mail was a letter from Golden Gate that said, " Guess what, David? You have three months to produce a dissertation proposal, or you're out of the doctoral program." So I had completed my doctoral studies classes a long time before, but I had lost interest in the program. I had a son that was born with cystic fibrosis, and there were just a lot of other matters on my mind. And writing a dissertation about returns on investment and whatever it might be just was of no interest to me. And thank God it worked out that way.
 
 [00:46:14] Art Bell:  
 So what did you do?
@@ -2000,7 +2000,7 @@ And then he proceeded over the next half hour to lay out exactly how you could t
 To the moon
 
 [02:51:00] Richard C. Hoagland:  
-And take it to the moon and bring it home safely. You can land it, but you could go into low lunar orbit. It could be filled with tourists. They could be pointing their Nikons and their Digicons and whatever down and photographing. Guess what, Art? On the lunar surface, the artifacts, the structures, the ancient remains. This is why NASA doesn't want you up there because once you're in orbit, you're halfway to anywhere.
+And take it to the moon and bring it home safely. You couldn't land it, but you could go into low lunar orbit. It could be filled with tourists. They could be pointing their Nikons and their Digicons and whatever down and photographing. Guess what, Art? On the lunar surface, the artifacts, the structures, the ancient remains. This is why NASA doesn't want you up there because once you're in orbit, you're halfway to anywhere.
 
 [02:51:28] Art Bell:  
 Out of curiosity, Richard, did he speculate on how much it would cost to outfit the shuttle to do a trip around the moon or two or three?
