@@ -34,121 +34,121 @@ And that is your own assessment?
 [00:04:25] Linda Moulton Howe:  
 Well, as you look at that image, and so does she, and so does this story as we unfold this further, that there are more things besides this side scan? But it's the first time in seeing it. You are looking at an image that sort of reinforces what she had originally said in the spring. Now, on December 21st, a few days ago, one of those sonar images was released by the Prensa Latina press in Cuba. The article was entitled "Geology or Archaeology? Which is it?" Referring to the structures in the sonar images. This article described Paulina Zelitsky's efforts over the past year to get sonar and videotape images by a remotely operated vehicle known as an ROV. Prensa Latina also interviewed Dr. Gabino La Rosa. He's an archaeologist with the Cuban National Museum of Sciences, who has been studying the ADC sonar and videotape images taken this July. And in this latest article, he suggests that the megalithic structures could be natural rock or natural rock used for construction by an intelligent civilization, or artificial structures created by intelligence. But only one week before this article, another controversial story had appeared on December 14th in Prensa Latina and on the internet, which announced that archaeologist Dr. Gabino La Rosa calls for prudence. This was the word used about possible discovery of a submerged city in the western waters of Cuba. The article's implication was that this might not be much of a discovery of this now famous megalithic underwater site, and that set off a small firestorm of protest on that island, including scientists at the museum. Now, here is Paulina Zelitsky a couple of days ago talking to me about both the controversy of what Prensa Latina did and what the current status is now of her own research. Okay.
 
-[00:06:52] Paulina Zelitsky:  
+[00:06:52] Paulina Zelitsky (recording):  
 This article was written by a person who never met or spoke to any of the people involved, to any of the scientists involved. So this person, I believe it's a woman, she called me later on after a big apology. This person didn't have real access to any of the information. She just interpreted it herself as she wanted. Yeah, and that.
 
-[00:07:18] Linda Moulton Howe:  
+[00:07:18] Linda Moulton Howe (recording):  
 And that's why Dr. La Rosa got so upset.
 
-[00:07:22] Paulina Zelitsky:  
+[00:07:22] Paulina Zelitsky (recording):  
 And Dr. La Rosa got upset, and other people, apparently, upset as well, you know, because they asked Prensa Latina to reconsider.
 
-[00:07:36] Linda Moulton Howe:  
+[00:07:36] Linda Moulton Howe (recording):  
 Did Dr. Gabino La Rosa has he seen the videotape that you have showing one of the stones that appear to have the carved ovals in them?
 
-[00:07:50] Paulina Zelitsky:  
+[00:07:50] Paulina Zelitsky (recording):  
 Yes, he did. He studied videotapes.
 
-[00:07:54] Linda Moulton Howe:  
+[00:07:54] Linda Moulton Howe (recording):  
 And what was his reaction?
 
-[00:07:57] Paulina Zelitsky:  
+[00:07:57] Paulina Zelitsky (recording):  
 It appears to him that they are artificial because they are completely smooth, flattened and smoothed, and constructed in different shapes. And they're blocks over the blocks. Has nature done something like that? It could have been, but it's hard to explain how nature would work this way. Plus, the inscriptions that he apparently sees-it's hard to read them because of the visibility is poor under the water. At these depths, it's always poor. And we have a lot of currents. It's hard to read them, and we need additional investigations in order to take many more data.
 
-[00:08:48] Linda Moulton Howe:  
+[00:08:48] Linda Moulton Howe (recording):  
 Right. And I was curious if he could see the cross, oval, the ovals of the cross that we had talked about.
 
-[00:08:57] Paulina Zelitsky:  
+[00:08:57] Paulina Zelitsky (recording):  
 Yes. Yes. Actually, Cuban television now broadcasting. They are showing and describing close.
 
-[00:09:04] Linda Moulton Howe:  
+[00:09:04] Linda Moulton Howe (recording):  
 Now, do they have videotape from you to show?
 
-[00:09:09] Paulina Zelitsky:  
+[00:09:09] Paulina Zelitsky (recording):  
 Plus sonar data. Videotape and sonar data. Yes, it's a side-scan sonar of high resolution, like video, but made acoustically.
 
-[00:09:19] Linda Moulton Howe:  
+[00:09:19] Linda Moulton Howe (recording):  
 But have you then released some of that July 2001 videotape for broadcast?
 
-[00:09:29] Paulina Zelitsky:  
+[00:09:29] Paulina Zelitsky (recording):  
 And Academy of Sciences asked for few photographs, few pictures that I had to release, but of course I selected those pictures that present evidence
 
-[00:09:39] Linda Moulton Howe:  
+[00:09:39] Linda Moulton Howe (recording):  
 In the Prensa Latina, December 21st, by Manuel Vasquez, there is an image. It says that this is from the original in the year 2000 underwater.
 
-[00:09:54] Paulina Zelitsky:  
+[00:09:54] Paulina Zelitsky (recording):  
 Yeah, that's correct. That's one of the images. We have, of course, many of those images, and Museum of Natural Sciences published number of those images. And Museum of Natural Sciences is alleging that it is impossible to explain by nature, naturally, how these structures could be aligned such way.
 
-[00:10:26] Linda Moulton Howe:  
+[00:10:26] Linda Moulton Howe (recording):  
 It definitely looks like a street between buildings, doesn't it?
 
-[00:10:31] Paulina Zelitsky:  
+[00:10:31] Paulina Zelitsky (recording):  
 Yeah.
 
-[00:10:32] Linda Moulton Howe:  
+[00:10:32] Linda Moulton Howe (recording):  
 Okay. And the one of you sitting at the computer, what is the image on the computer?
 
-[00:10:40] Paulina Zelitsky:  
+[00:10:40] Paulina Zelitsky (recording):  
 Oh, that is image of one of the pyramidal shape.
 
-[00:10:43] Linda Moulton Howe:  
+[00:10:43] Linda Moulton Howe (recording):  
 Was this taken in 2000 or 2001?
 
-[00:10:46] Paulina Zelitsky:  
+[00:10:46] Paulina Zelitsky (recording):  
 It's taken in 2001 because this is video. Video was taken in 2001, and sonar images were taken in 2000.
 
-[00:10:58] Linda Moulton Howe:  
+[00:10:58] Linda Moulton Howe (recording):  
 Okay, so the pyramid is a video frame.
 
-[00:11:03] Paulina Zelitsky:  
+[00:11:03] Paulina Zelitsky (recording):  
 Yes, the pyramid is video frame. But what is very important is to point out that we haven't made definite conclusions because we don't have sufficient data. We have number of hypotheses. And very strong hypothesis. One of the hypotheses that is very strong in our opinion is that these structures are natural, but reshaped and accommodated by intelligent beings.
 
-[00:11:30] Linda Moulton Howe:  
+[00:11:30] Linda Moulton Howe (recording):  
 Dr. La Rosa himself feels that he's looking at data that certainly suggests artificial structure?
 
-[00:11:39] Paulina Zelitsky:  
+[00:11:39] Paulina Zelitsky (recording):  
 Yes, he does because granite is not natural to the area,
 
-[00:11:46] Linda Moulton Howe:  
+[00:11:46] Linda Moulton Howe (recording):  
 And granite has definitely been confirmed?
 
-[00:11:50] Paulina Zelitsky:  
+[00:11:50] Paulina Zelitsky (recording):  
 Well, it's a white. We couldn't take the sample because to take the sample you have to drill into granite, very difficult, but we are building a robot that is walking on the bottom, and this robot will have all stability required in order to drill for samples, in order to cut, in order to remove. It will be first in the world a robot that is built for deep water archaeology. All kinds of difficult, hard tasks for deep water archaeology robot is designed to work at the depths of 2,000 meters.
 
-[00:12:41] Linda Moulton Howe:  
+[00:12:41] Linda Moulton Howe (recording):  
 This is exciting, and if I understood, you mean it will be mechanically able to sort of roll along the bottom where these structures are?
 
-[00:12:52] Paulina Zelitsky:  
+[00:12:52] Paulina Zelitsky (recording):  
 Actually, it will walk as insect. It looks like insect, as a scorpion, because it has manipulator, ten meter, ten meter long.
 
-[00:13:03] Linda Moulton Howe:  
+[00:13:03] Linda Moulton Howe (recording):  
 And at the end, is there a camera as well as the ability to drill?
 
-[00:13:09] Paulina Zelitsky:  
+[00:13:09] Paulina Zelitsky (recording):  
 Yes, at the end there is a cameras and lights, and in total there are three cameras on this robot and many lights, and it has ability to drill, to cut, to remove, to excavate.
 
-[00:13:28] Linda Moulton Howe:  
+[00:13:28] Linda Moulton Howe (recording):  
 And when will this robot be down at the site? Do you think this summer? And will National Geographic be involved at all?
 
-[00:13:38] Paulina Zelitsky:  
+[00:13:38] Paulina Zelitsky (recording):  
 Well, they expressed their interest for many years now to partner with us in this project. But there are some governmental and political complications. You have to remember that we're in Cuba. We're working in Cuban territorial waters.
 
-[00:13:59] Linda Moulton Howe:  
+[00:13:59] Linda Moulton Howe (recording):  
 So right now, you and your husband and your company ADC will be the sole controllers and distributors of the information.
 
-[00:14:14] Paulina Zelitsky:  
+[00:14:14] Paulina Zelitsky (recording):  
 Yes, because we are a Canadian company who is working under license, under legal licensing in Cuba, and we are working jointly with numerous Cuban organizations.
 
-[00:14:28] Linda Moulton Howe:  
+[00:14:28] Linda Moulton Howe (recording):  
 And finally, is ADC working with any other companies in any other countries to help finance all of this exploration?
 
-[00:14:42] Paulina Zelitsky:  
+[00:14:42] Paulina Zelitsky (recording):  
 Nobody is helping us to finance. No institutions are helping us to finance. It's completely private initiative. It's very difficult, but we will welcome any private or institutional groups to participate with us, if they can contribute, the thing is we need them to contribute. We don't just want free passengers, you know.
 
-[00:15:10] Linda Moulton Howe:  
+[00:15:10] Linda Moulton Howe (recording):  
 Right.
 
-[00:15:12] Paulina Zelitsky:  
+[00:15:12] Paulina Zelitsky (recording):  
 We need. We have very hard time to get financing and to provide equipment and knowledge for our expedition. So those that want to participate with us would need to contribute as well.
 
 [00:15:31] Linda Moulton Howe:  
