@@ -1812,7 +1812,7 @@ Yep.
 [02:37:17] Art Bell:  
 All right. We're going to hear from Dean Harrison now, and we're going to follow that with Neil Black, a schoolteacher who actually saw this Yowie creature. So first, Dean Harrison. Here's Dean.
 
-[02:37:31] Dean Harrison:  
+[02:37:31] Dean Harrison (recording):  
 The favorite means of death of animals by the Yowie: decapitation, a quick break of the neck, and bodily dismemberment. All those things don't sit very well with me.
 
 [02:37:42] Unknown Speaker 15:  
@@ -1821,7 +1821,7 @@ I was told we have kangaroos, wallabies, wombats, everything, but what I heard b
 [02:38:09] Art Bell:  
 All right, now, now we've got a school teacher who actually saw what he's just talking about. The Yowie.
 
-[02:38:15] Neil Black:  
+[02:38:15] Neil Black (recording):  
 It stood up directly in front of me. It was about six foot. It was standing outside. It reached across through the bush at me and roared in my face. It then took off through the bush at rather high speed, pushing everything out of its road like a mechanical backhoe. I suppose the best way to describe it. It pushed everything out of the road and roared as it went.
 
 [02:38:35] Art Bell:  
