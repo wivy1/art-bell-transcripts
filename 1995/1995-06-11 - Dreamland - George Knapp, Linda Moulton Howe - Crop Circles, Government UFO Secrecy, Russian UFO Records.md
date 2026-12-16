@@ -28,163 +28,163 @@ All right.
 [00:06:43] Art Bell:  
 That report now from Linda Moulton Howe.
 
-[00:06:50] Tom Blower:  
+[00:06:50] Tom Blower (recording):  
 Was a bright, a very bright green light. It was big. You know, like the traffic light, you see. Right. It was that kind of green, very bright, and it's sort of dancing around in the sky. And at one point, there was like several like white bits dropping off it. You know, like it looked like sparks.
 
-[00:07:12] Linda Moulton Howe:  
+[00:07:12] Linda Moulton Howe (recording):  
 White sparks.
 
-[00:07:13] Tom Blower:  
+[00:07:13] Tom Blower (recording):  
 Yeah.
 
-[00:07:13] Linda Moulton Howe:  
+[00:07:13] Linda Moulton Howe (recording):  
 Coming off of the green color of a spotlight, and how big? And if you put your hand out at an arm's length distance and you compare to the size of this green light, how would you compare it, say, to your fingernail or the end of your finger?
 
-[00:07:28] Tom Blower:  
+[00:07:28] Tom Blower (recording):  
 Oh, it was like it was of yeah, like a golf ball.
 
-[00:07:34] Linda Moulton Howe:  
+[00:07:34] Linda Moulton Howe (recording):  
 Like a moving golf ball.
 
-[00:07:36] Tom Blower:  
+[00:07:36] Tom Blower (recording):  
 Yeah, that sort of size. Okay. It was big.
 
-[00:07:39] Linda Moulton Howe:  
+[00:07:39] Linda Moulton Howe (recording):  
 All right. And how did it move in the sky? In the sky?
 
-[00:07:43] Tom Blower:  
+[00:07:43] Tom Blower (recording):  
 It was just dancing around. It happened so quickly; it's difficult to sort of say exactly how. But it was making erratic maneuvers. I think is the best way to describe it.
 
-[00:07:53] Linda Moulton Howe:  
+[00:07:53] Linda Moulton Howe (recording):  
 Erratic.
 
-[00:07:54] Tom Blower:  
+[00:07:54] Tom Blower (recording):  
 Yeah.
 
-[00:07:55] Linda Moulton Howe:  
+[00:07:55] Linda Moulton Howe (recording):  
 Did it go both forward and backward and up and down, or did it?
 
-[00:07:59] Tom Blower:  
+[00:07:59] Tom Blower (recording):  
 Yeah. Yeah. It was like going all over the place, you know.
 
-[00:08:02] Linda Moulton Howe:  
+[00:08:02] Linda Moulton Howe (recording):  
 And it was in what area?
 
-[00:08:05] Tom Blower:  
+[00:08:05] Tom Blower (recording):  
 It was over Westfield. You know, Eastfield.
 
-[00:08:08] Linda Moulton Howe:  
+[00:08:08] Linda Moulton Howe (recording):  
 Yes.
 
-[00:08:09] Tom Blower:  
+[00:08:09] Tom Blower (recording):  
 Well, the hill that - the field that's on the opposite side of the road to that.
 
-[00:08:13] Linda Moulton Howe:  
+[00:08:13] Linda Moulton Howe (recording):  
 Right.
 
-[00:08:13] Tom Blower:  
+[00:08:13] Tom Blower (recording):  
 Donalton Priory, that's Westfield, and then you've got Woodborough behind it. It was over Westfield actually.
 
-[00:08:22] Linda Moulton Howe:  
+[00:08:22] Linda Moulton Howe (recording):  
 And you saw this for about how long?
 
-[00:08:25] Tom Blower:  
+[00:08:25] Tom Blower (recording):  
 Three minutes.
 
-[00:08:27] Linda Moulton Howe:  
+[00:08:27] Linda Moulton Howe (recording):  
 It's a long time.
 
-[00:08:28] Tom Blower:  
+[00:08:28] Tom Blower (recording):  
 Oh, two minutes, two minutes, two, two or three minutes. What were you doing?
 
-[00:08:31] Linda Moulton Howe:  
+[00:08:31] Linda Moulton Howe (recording):  
 Quite a while.
 
-[00:08:32] Tom Blower:  
+[00:08:32] Tom Blower (recording):  
 Yeah. I think it's between about two or three minutes.
 
-[00:08:35] Linda Moulton Howe:  
+[00:08:35] Linda Moulton Howe (recording):  
 Okay, and was it moving close to the top of the of the wheat?
 
-[00:08:40] Tom Blower:  
+[00:08:40] Tom Blower (recording):  
 Oh no, it was quite high up in the field. It was, you know, it was, it was over the field, but it was quite high up in the air.
 
-[00:08:47] Linda Moulton Howe:  
+[00:08:47] Linda Moulton Howe (recording):  
 All right. And in terms of that field, it is planted with wheat this year. Westfield is planted with wheat.
 
-[00:08:56] Tom Blower:  
+[00:08:56] Tom Blower (recording):  
 No, Westfield was planted with rape, I believe.
 
-[00:08:59] Linda Moulton Howe:  
+[00:08:59] Linda Moulton Howe (recording):  
 Oh, with - okay.
 
-[00:09:01] Tom Blower:  
+[00:09:01] Tom Blower (recording):  
 Yeah. Yeah. There was actually a circle in there at the time.
 
-[00:09:05] Linda Moulton Howe:  
+[00:09:05] Linda Moulton Howe (recording):  
 There was a circle.
 
-[00:09:07] Tom Blower:  
+[00:09:07] Tom Blower (recording):  
 Yeah, which had been made some weeks before. It was quite a scruffy one.
 
-[00:09:12] Linda Moulton Howe:  
+[00:09:12] Linda Moulton Howe (recording):  
 You know.
 
-[00:09:13] Tom Blower:  
+[00:09:13] Tom Blower (recording):  
 And it was general. It was generally considered to be a hoax.
 
-[00:09:17] Linda Moulton Howe:  
+[00:09:17] Linda Moulton Howe (recording):  
 Okay. Right. Right. But just if that was Friday, then somewhere over Saturday and Sunday, at some point near Avebury, the Catherine's Wheel was formed, and you guys were in there on Monday. What was your reaction to the Catherine's Wheel when you saw it?
 
-[00:09:35] Tom Blower:  
+[00:09:35] Tom Blower (recording):  
 When I pulled up and I got on top of that old van, I've got a Ford van. I got up on top of it and had a look, so I had a pretty good view of it, and it looked - it looked good. It looked really neat.
 
-[00:09:48] Linda Moulton Howe:  
+[00:09:48] Linda Moulton Howe (recording):  
 And it was flat.
 
-[00:09:49] Tom Blower:  
+[00:09:49] Tom Blower (recording):  
 Eh?
 
-[00:09:51] Linda Moulton Howe:  
+[00:09:51] Linda Moulton Howe (recording):  
 It was very flat.
 
-[00:09:53] Tom Blower:  
+[00:09:53] Tom Blower (recording):  
 What, you mean the lake?
 
-[00:09:54] Linda Moulton Howe:  
+[00:09:54] Linda Moulton Howe (recording):  
 Yeah.
 
-[00:09:56] Tom Blower:  
+[00:09:56] Tom Blower (recording):  
 Yeah, pretty flat, but there was standing crop there as well, you know.
 
-[00:10:00] Linda Moulton Howe:  
+[00:10:00] Linda Moulton Howe (recording):  
 Now I understand that the weather was terrible in England.
 
-[00:10:06] Tom Blower:  
+[00:10:06] Tom Blower (recording):  
 Yeah, yeah.
 
-[00:10:06] Linda Moulton Howe:  
+[00:10:06] Linda Moulton Howe (recording):  
 It was very wet, and it was rainy and it was windy. When you looked at what you were seeing in the Catherine's Wheel, given rainy, windy weather, what were your reactions to that?
 
-[00:10:19] Tom Blower:  
+[00:10:19] Tom Blower (recording):  
 Well, it was just - it was as good as anything I'd ever seen, you know.
 
-[00:10:26] Linda Moulton Howe:  
+[00:10:26] Linda Moulton Howe (recording):  
 And did did that seem like that it would be possible? Wouldn't you think that the wind and the rain would have blown everything apart?
 
-[00:10:36] Tom Blower:  
+[00:10:36] Tom Blower (recording):  
 Well, I don't know. I couldn't really say on that one. I mean, I would have thought that it would have been difficult to have made it in those conditions because it was raining quite heavily.
 
-[00:10:45] Linda Moulton Howe:  
+[00:10:45] Linda Moulton Howe (recording):  
 Right.
 
-[00:10:45] Tom Blower:  
+[00:10:45] Tom Blower (recording):  
 You know.
 
-[00:10:46] Linda Moulton Howe:  
+[00:10:46] Linda Moulton Howe (recording):  
 And that's what I was trying to get at. That it sounds like it's a remarkable formation, especially in the light of such terrible weather.
 
-[00:10:54] Tom Blower:  
+[00:10:54] Tom Blower (recording):  
 Oh yeah, yeah, yeah, absolutely.
 
 [00:10:59] Art Bell:  
