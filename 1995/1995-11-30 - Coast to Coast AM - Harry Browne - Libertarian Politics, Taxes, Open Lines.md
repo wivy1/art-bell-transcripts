@@ -28,11 +28,8 @@ I I have got to ask because I have written one book. I'm never going to do it ag
 [00:05:16] Harry Browne:  
 Well, when you said that nine books, you have to remember that's over 25 years,
 
-[00:05:20] Art Bell:  
-And
-
 [00:05:20] Harry Browne:  
-I went through the same agony with each one of them that you went through with yours. Oh, when you finish a book, you don't feel like you'll ever do it again.
+And I went through the same agony with each one of them that you went through with yours. Oh, when you finish a book, you don't feel like you'll ever do it again.
 
 [00:05:27] Art Bell:  
 That's right. That's exactly right. But you did.
