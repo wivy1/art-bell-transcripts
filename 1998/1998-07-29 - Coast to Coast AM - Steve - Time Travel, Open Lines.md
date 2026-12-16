@@ -71,7 +71,7 @@ Are you in fact Peter? Do you claim to be a time traveler?
 I wouldn't use those words, for the reason that the language doesn't really fit. That makes an assumption that time is a linear function, and in fact, time is a tapestry. And
 
 [00:20:35] Art Bell:  
-What do you mean? What do you mean by a tapestry? I understand linear time. I sit here and I watch my clock tick off the seconds, and it does so in a perfectly linear fashion from day to day, and week to week, and month to month, and year to year. So, what do you mean when you say it is not linear?
+What do you mean by a tapestry? I understand linear time. I sit here and I watch my clock tick off the seconds, and it does so in a perfectly linear fashion from day to day, and week to week, and month to month, and year to year. So, what do you mean when you say it is not linear?
 
 [00:20:55] Caller 2 (Peter):  
 Time has many dimensions of its own, and anybody who's read a lot of science fiction would talk about parallel universes and alternate realities. The nature of time has more to do with weaving, weaving patterns.
@@ -221,7 +221,7 @@ Actually, my time traveler line.
 Oh, your time traveler line.
 
 [00:29:00] Art Bell:  
-Yes. Oh. Oh. You sound like you're you sound like you're a traveler, but you sound like you might be on the highway.
+Yes. Oh. Oh. You sound like you're a traveler, but you sound like you might be on the highway.
 
 [00:29:10] Caller 4:  
 Oh, I got a machine that you have to push buttons and change levers. But unfortunately, the only time to travel is over the road. All right, Art.
@@ -587,7 +587,7 @@ Yes.
 And pretty, pretty interesting article.
 
 [00:54:17] Art Bell:  
-But you keep referring to current. You keep referring to current articles.
+But you keep referring to current articles.
 
 [00:54:21] Caller 7 (Nightcloud):  
 Yes, sir.
