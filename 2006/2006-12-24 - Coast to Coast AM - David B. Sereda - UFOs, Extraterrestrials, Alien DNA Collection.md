@@ -604,10 +604,10 @@ I don't know if you if you listen to the likes of Dr. Kaku, then a Type Three ci
 Yeah,
 
 [01:25:26] Art Bell:  
-To create a planet like the one we walk upon right now,
+To create a planet like the one we walk upon right now, right?
 
 [01:25:30] David B. Sereda:  
-Right? Well, creating a planet does to me doesn't make you the Big G. You have to build to create universes. I mean, a whole universe to be the Big G of everything. That makes you still a demigod, a god or goddess of enormous power to create a planet like the one we're on now, or to even terraform a planet, like to be able to come along with technology and make Mars, you know, have an atmosphere and grow plants and food and and all these things that we need for organic life. I mean, that would make you a demigod for sure.
+Well, creating a planet, to me, doesn't make you the Big G. You have to be able to create universes. I mean, a whole universe to be the Big G of everything. That makes you still a demigod, a god or goddess of enormous power to create a planet like the one we're on now, or to even terraform a planet, like to be able to come along with technology and make Mars, you know, have an atmosphere and grow plants and food and and all these things that we need for organic life. I mean, that would make you a demigod for sure.
 
 [01:26:02] Art Bell:  
 Well, I know you've said here NASA has gone searching to find other intelligent life in the universe and possible new home planet for humanity, and so far not a single one. And I might add, SETI has had no signals that they've told us about, and so in other words, we've had no contact. We can't find anything that resembles Earth out there just yet. And is there a possibility that they have, in fact, found something and have not told us?
