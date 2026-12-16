@@ -3038,7 +3038,7 @@ Thank you, and good night. That's prediction number ninety-six. Let's go east to
 Hey, Art. This is Joey listening to you at a great radio station in Pahrump, Nevada, called KNYE.
 
 [02:23:05] Art Bell:  
-Ah, right here in Pahrump, Nevada, indeed. Ninety-five point one.
+Ah, right here in Pahrump, Nevada, indeed. 95.1.
 
 [02:23:09] Caller 53 (Joey):  
 You betcha. Have you heard of that station?
