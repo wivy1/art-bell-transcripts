@@ -902,7 +902,7 @@ Are there legends in Spanish about humans that can become creatures?
 Oh yes, it's a it's something that's like like she said the tribes don't talk about it because come to you. A lot of it is sorcery, they say, but a lot, like I said, I've had a lot of families. I've been interviewing family members about it. Some don't want to talk about it, or they'll tell me it, but they don't want to do it on camera. But I have had some stories on camera. Then telling about it in Spanish, and it goes pre prehistoric times.
 
 [01:37:10] Linda S. Godfrey:  
-So yeah, it's very very widespread. I know another. I think Central American name. I can't remember exactly which country, but it's known as the Lobizan is another is another term, and it's quite widespread. All right, all over North and South America.
+So yeah, it's very very widespread. I know another. I think Central American name. I can't remember exactly which country, but it's known as the lobizón is another is another term, and it's quite widespread. All right, all over North and South America.
 
 [01:37:30] Art Bell:  
 In New Zealand says, " Art, no, that's a wrong one. Gary in Czechoslovakia, my goodness, he says, ' I'm Hopi on my father's side. The spirit world is not paranormal. It is simple reality. It is the norm that, for some reason, modern people simply cannot understand.' I've been close to the spirits my whole life. It's just real."
