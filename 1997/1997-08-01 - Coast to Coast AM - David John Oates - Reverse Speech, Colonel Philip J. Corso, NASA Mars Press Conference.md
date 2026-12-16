@@ -2473,13 +2473,13 @@ Oh, sure.
 [02:49:56] David John Oates:  
 Extremely congruent man. A very congruent reversals. What you see is what you get. And here he is talking about abortion.
 
-[02:50:07] Steve Forbes:  
+[02:50:07] Steve Forbes (recording):  
 I want abortions to disappear in America. I feel they're a tragedy. I think we can get a consensus today on banning them in late pregnancy.
 
 [02:50:15] David John Oates:  
 An obvious contextual relationship here. He's saying he's almost exactly the same thing backwards as forwards. He says her crime will rape the citizens. Showed them her crime, meaning the abortion. It's raping, forcibly intruding, and the citizens showed them. That's a consensus he discussed forwards.
 
-[02:50:32] Steve Forbes:  
+[02:50:32] Steve Forbes (recording):  
 Parliamentary citizens, shortman. Parliamentary citizens, shortman.
 
 [02:50:38] David John Oates:  
