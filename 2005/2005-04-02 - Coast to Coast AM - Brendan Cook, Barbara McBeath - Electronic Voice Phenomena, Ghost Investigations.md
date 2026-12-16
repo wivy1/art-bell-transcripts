@@ -577,10 +577,10 @@ Web server administration.
 Good. So there you have it. That's what you do in in real life, and these jobs support the work of the GIS. I assume along with the other members, correct?
 
 [00:58:45] Barbara McBeath:  
-Correct. Everybody has their own job, but I
+Correct. Everybody has their own job, but
 
 [00:58:49] Brendan Cook:  
-Mean we've you know we've talked about this, and we basically we work to support this.
+I mean we've you know we've talked about this, and we basically we work to support this.
 
 [00:58:54] Art Bell:  
 All right. Here's another sort of thing that a caller threw up, and I want to address it with you, and that is, do you have a religious bias? In other words, everybody's looking for. Well, why might Brendan and Barbara do this? Maybe they've got some sort of religious bias, and they're trying to convince the world that heaven and God await on the other side.
