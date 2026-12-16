@@ -1492,7 +1492,7 @@ Nope.
 All right. Well, then here are some of them. First time caller line. You're on the air with John Cogan.
 
 [02:14:13] Caller 12:  
-Hi. Good
+Hi. Good evening.
 
 [02:14:15] Art Bell:  
 Yes, good evening. Hi. Sorry. You're the gentleman who fast blasted me and said he's out to lunch, basically.
