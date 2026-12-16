@@ -955,229 +955,229 @@ Well, yeah, but if you put sideburns on her and make her take that stance, there
 [01:17:19] Art Bell:  
 None that I see. Thanks very much for the call. Yeah, I'm not doing anything on Elvis. And I've had a lot of people come to me that do Elvis. You know, I won't mention the groups that are big time. And I just I've never really been interested in this whole Elvis thing. Elvis was cool. There were a bunch of songs he did I like, but I don't understand the hysteria behind it. Particularly the Elvis is still alive thing. No, he's not. He's dead as a doornail, and he's so. That's my view, and I just I don't jump on it when it comes along. Every year, west of the Rockies, you're on the air.
 
-[01:18:09] Caller 12:  
+[01:18:09] Caller 12 (Mr. Fidget):  
 Hello, on the air. Yes, this is the founder, Mister Fidget.
 
 [01:18:14] Art Bell:  
 Oh my God,
 
-[01:18:15] Caller 12:  
+[01:18:15] Caller 12 (Mr. Fidget):  
 How are you? I told you I could get through every day if need be,
 
 [01:18:18] Art Bell:  
 But I. You know what really is. You know how many emails I had as a result of you and your stupid fidgets.
 
-[01:18:23] Caller 12:  
+[01:18:23] Caller 12 (Mr. Fidget):  
 It's frightening, isn't it?
 
 [01:18:24] Art Bell:  
 It is frightening. I had emails from overseas about fidgets. I had emails from Sweden and Germany about fidgets.
 
-[01:18:32] Caller 12:  
+[01:18:32] Caller 12 (Mr. Fidget):  
 Well, let me tell you, Art. I FedEx or pardon me, postal overnighted the package to you with five of the most amazing objects you will ever set eyes on.
 
 [01:18:40] Art Bell:  
 Well, I'm glad that you're not sending it UPS.
 
-[01:18:43] Caller 12:  
+[01:18:43] Caller 12 (Mr. Fidget):  
 No, as a matter of fact, the line at the post office was about forty-five minutes long.
 
 [01:18:47] Art Bell:  
 Oh my! You sent me five fidgets.
 
-[01:18:50] Caller 12:  
+[01:18:50] Caller 12 (Mr. Fidget):  
 I sent you five different models, of which, if you are to show one on the internet through your camera, there, I'd prefer you just show the simplest one and keep the other ones in your treasure trove.
 
 [01:19:00] Art Bell:  
 Really?
 
-[01:19:01] Caller 12:  
+[01:19:01] Caller 12 (Mr. Fidget):  
 Indeed. And.
 
 [01:19:02] Art Bell:  
 Everybody should know that fidgets are a unique little item that allows one to travel in time.
 
-[01:19:08] Caller 12:  
+[01:19:08] Caller 12 (Mr. Fidget):  
 Yes. Indeed, forward and potentially backwards. Although I've never met anybody that could give me conclusive evidence, but there have been many claims, as you've heard on the air.
 
 [01:19:17] Art Bell:  
 I bet I had a hundred emails on fidgets.
 
-[01:19:20] Caller 12:  
+[01:19:20] Caller 12 (Mr. Fidget):  
 Wow! I'm stoked.
 
 [01:19:22] Art Bell:  
 Now what is the history of fidgets? Why is it that so many people knew what you were talking about.
 
-[01:19:31] Caller 12:  
+[01:19:31] Caller 12 (Mr. Fidget):  
 Well, what happened? And I mean, I told the story in brief the other night, and I, you know, don't expect you to give me that much time again. Although I would be happy to be a guest at some point. It was a fluke accident. My bike chain broke. I put the new chain on. I had a couple extra links because the chain was too long. I put the links in my pocket. I went to a meeting. I sat in the meeting. I was bored. I pulled the three links of chain out of my pocket and started playing with them, examining Einstein's law of cause and effect. And then I attached them on both sides of a one-inch keyring, and it created this device that just goes back and forth through the hoop, and it's like the ultimate hoop jumping device. And immediately, within seconds of putting it together, the guy next to me in the meeting said, " Hey, what do you got there?" And I handed it to him, and he said, " Hey, this is great. I'm trying to quit smoking. Can I have this, please? I said sure, so I gave it to him, and my life has been a blur ever since then, Mister Bell. How long ago was that? That was six years.
 
 [01:20:23] Art Bell:  
 Six years ago. Yep. Well, fidgets have literally made it across the face of the globe since then.
 
-[01:20:30] Caller 12:  
+[01:20:30] Caller 12 (Mr. Fidget):  
 Absolutely, yeah. Any time I meet an international traveler, if I can't convince them to make a donation to my cause for a fidget, I will absolutely give them one for free, because this is a thing that does not care where you come from or what language you speak, and we need more things like that. We need things where people have something simple and common, as opposed to something that's, as you were saying, elitist and you know, pretentious. You know, just like you know, if in order to be successful, you have to have a Mercedes Benz. Your deal gets you there, and the joy of life is the journey, not the destination. Because as soon as you get to the destination, you have to pick another journey, buddy. Right?
 
 [01:21:06] Art Bell:  
 I couldn't agree more. I couldn't agree more. But do you expect to become possibly rich because of fidgets? Is there a market in fidgets? Or
 
-[01:21:15] Caller 12:  
+[01:21:15] Caller 12 (Mr. Fidget):  
 Well, I've sold every one I've ever made, Art. I've got a few in my pocket right now, and I anticipate those going as soon as I run into people who know who I am and what I'm doing. But I'm not in it for the financial gain. I mentioned this, although I mean, I want to make a living, and I want to have money, and I want to be wealthy.
 
 [01:21:36] Art Bell:  
 And well, have fidgets supported you?
 
-[01:21:39] Caller 12:  
+[01:21:39] Caller 12 (Mr. Fidget):  
 Absolutely, yes. And one thing, this is kind of a neat way to look at it. I think I am going to create a for-profit company art that makes and sells fidgets. Except I'm not going to have anything to do with it because I'm a creative genius type, as people say. I mean, that's not my own appraisal. That's what other people say, and I have no choice but to fall into that role. So I'm going to let the widget manufacturing go to the person who can make a reasonable way to do it. In the meantime,
 
 [01:22:05] Art Bell:  
 You just said widget. Right. Was that Freud? That was a Freudian slip.
 
-[01:22:11] Caller 12:  
+[01:22:11] Caller 12 (Mr. Fidget):  
 Here's the deal, Art. Somebody has a trademark on the name fidget, F I G I T, and it's not me. And I didn't call it a fidget first. The guy handed it to called it a fidget.
 
 [01:22:21] Art Bell:  
 Well, no. Wait a minute. No. Wait a minute. No. If you invented the fidget, how could somebody else trademark the name?
 
-[01:22:27] Caller 12:  
+[01:22:27] Caller 12 (Mr. Fidget):  
 No, it's another different type of toy. It's a little color changing plastic disc. It's a different, you know, with the oil in there, and you press on it changes color.
 
 [01:22:35] Art Bell:  
 So you're not going to be able to legally call it a fidget. Well, you're going to have to call it a. You're going to call it a gadget.
 
-[01:22:41] Caller 12:  
+[01:22:41] Caller 12 (Mr. Fidget):  
 Here's what I call it. I included also a comic book for you of the history of how the invention of the fidget happened. Okay. And I prefer you didn't put that on the internet unless we discuss it. But it says pretty much what happened there. And all of the aliens in this whole comic book that you'll see there are fictitious to the best of my nature or knowledge. There are aliens that like serve as the mentor explaining the fidget, like we're on a guided tour. Because surely, if there's a more intelligent life in the universe, they have to understand fidgets, you know, I mean, because they're made out of certain.
 
 [01:23:17] Art Bell:  
 Yeah, well, I will. I'm. I guess then, within a day or two, have my fidget, and I will.
 
-[01:23:24] Caller 12:  
+[01:23:24] Caller 12 (Mr. Fidget):  
 Tomorrow by two o'clock, you will have your fidget, and I. I sent it so that you won't have to sign for the package. They'll just put it in your PO box, and I and you'll have it. One other thing I wanted to say, which is an answer to a question that you asked me, is about the money aspect. Is that I'm going to create a nonprofit foundation called Cyclical Process Technology. CPT is
 
 [01:23:45] Art Bell:  
 Plug plug.
 
-[01:23:45] Caller 12:  
+[01:23:45] Caller 12 (Mr. Fidget):  
 I'm sorry. Well, it's not an intentional plug. It's the only way that it's going to work in my life.
 
 [01:23:49] Art Bell:  
 I found it very intentional.
 
-[01:23:51] Caller 12:  
+[01:23:51] Caller 12 (Mr. Fidget):  
 As you know, it's more than any one person could do because you've gotten the faxes and emails that they've never been able to find me. Okay, so CPT is going to create a forum on the web where people can go in and put their ideas, uses, methods, skills, and techniques on the web.
 
 [01:24:05] Art Bell:  
 CPT dot com, no doubt.
 
-[01:24:07] Caller 12:  
+[01:24:07] Caller 12 (Mr. Fidget):  
 Yes, cyclical process technology, and then each time you go in and you read a use or method or skill or technique, you'll be able to evaluate it on a true, false, or neutral basis. And over a period of years, the truth about fidgets will emerge through a group consensus. You see, because I can't define it, I just discovered it. When I when I'm done on this planet, they're going to be around for another thousand years. You think what I say really is that going to be taken that seriously? When it knows what you know, the little recycling emblem: reduce, reuse, recycle.
 
 [01:24:37] Art Bell:  
 Yes.
 
-[01:24:37] Caller 12:  
+[01:24:37] Caller 12 (Mr. Fidget):  
 Okay, that's our only icon of cyclical process that I'm aware of. We clearly need some more. Clearly, the trees operate in a spring, summer, winter, fall cycle. The moon goes around in a cycle. The sun goes around in a cycle.
 
 [01:24:49] Art Bell:  
 Well, you know me. I'll try it. So if I'm not here tomorrow night,
 
-[01:24:53] Caller 12:  
+[01:24:53] Caller 12 (Mr. Fidget):  
 I was thinking as I was listening to your show tonight that this was a historic night because this would be the last night
 
 [01:24:58] Art Bell:  
 That the last broadcast.
 
-[01:24:59] Caller 12:  
+[01:24:59] Caller 12 (Mr. Fidget):  
 The last broadcast that Art did not know what a fidget was exactly,
 
 [01:25:03] Art Bell:  
 Or maybe even just the last broadcast period.
 
-[01:25:06] Caller 12:  
+[01:25:06] Caller 12 (Mr. Fidget):  
 Well, I wouldn't expect that. I was reading your earnings report there in the New York Times the other day. It looks like
 
 [01:25:13] Art Bell:  
 No, you weren't.
 
-[01:25:14] Caller 12:  
+[01:25:14] Caller 12 (Mr. Fidget):  
 Yes, I did.
 
 [01:25:15] Art Bell:  
 No, you didn't.
 
-[01:25:16] Caller 12:  
+[01:25:16] Caller 12 (Mr. Fidget):  
 Yesterday, not you.
 
 [01:25:18] Art Bell:  
 No, no. BBC's earnings report. No, you're wrong.
 
-[01:25:22] Caller 12:  
+[01:25:22] Caller 12 (Mr. Fidget):  
 Well, what was that?
 
 [01:25:23] Art Bell:  
 You want to know the truth?
 
-[01:25:24] Caller 12:  
+[01:25:24] Caller 12 (Mr. Fidget):  
 Yeah.
 
 [01:25:25] Art Bell:  
 Chancellor Broadcasting is Chancellor Evergreen.
 
-[01:25:28] Caller 12:  
+[01:25:28] Caller 12 (Mr. Fidget):  
 Oh,
 
 [01:25:29] Art Bell:  
 They are not the same. They're a publicly traded company. We are not them. They are not us.
 
-[01:25:34] Caller 12:  
+[01:25:34] Caller 12 (Mr. Fidget):  
 Okay. Well,
 
 [01:25:34] Art Bell:  
 You should. We are. Thank you for being
 
-[01:25:36] Caller 12:  
+[01:25:36] Caller 12 (Mr. Fidget):  
 Mistaken.
 
 [01:25:37] Art Bell:  
 We are a different Chancellor Broadcasting.
 
-[01:25:39] Caller 12:  
+[01:25:39] Caller 12 (Mr. Fidget):  
 All right. Well, I love your show, Art, and I love your matter of fact manner of dealing with people, and I appreciate the fact that you've given me this time again, and I just want to find a forum that works for people to discuss and deal with these objects, and I come from a severely traumatic background. No need to go into that. But the reality is, at this point, it's more than any one person can do, and until people step up to the plate and recognize that I've discovered something, I'm not an inventor, Art Bell. I am a discoverer. I have discovered something that people overlook. I understand.
 
 [01:26:07] Art Bell:  
 I need to know something.
 
-[01:26:09] Caller 12:  
+[01:26:09] Caller 12 (Mr. Fidget):  
 Yes, sir.
 
 [01:26:09] Art Bell:  
 Now, obviously, I'm going to probably play with the most expensive version of the fidget. All right.
 
-[01:26:14] Caller 12:  
+[01:26:14] Caller 12 (Mr. Fidget):  
 I didn't send you most expensive, but I sent you rare and fine ones.
 
 [01:26:17] Art Bell:  
 You didn't send me the best fidget.
 
-[01:26:19] Caller 12:  
+[01:26:19] Caller 12 (Mr. Fidget):  
 Well, now it's a matter of opinion until you see them. Well, I mean,
 
 [01:26:23] Art Bell:  
 I'm going to take I'm going to take the fanciest model that you sent, and I'm going to try to go some time. In other words, I'm going to try to move in time.
 
-[01:26:33] Caller 12:  
+[01:26:33] Caller 12 (Mr. Fidget):  
 Okay.
 
 [01:26:33] Art Bell:  
 I'm going to try it.
 
-[01:26:34] Caller 12:  
+[01:26:34] Caller 12 (Mr. Fidget):  
 I sent you a custom built one that has incremental coverings on the ring, and you'll see what I mean.
 
 [01:26:41] Art Bell:  
 All right, listen, I gotta go.
 
-[01:26:43] Caller 12:  
+[01:26:43] Caller 12 (Mr. Fidget):  
 Art Bell has been a pleasure. God bless you. Take care. Bye bye.
 
 [01:26:46] Art Bell:  
