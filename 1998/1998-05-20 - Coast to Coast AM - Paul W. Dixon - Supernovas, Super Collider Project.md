@@ -617,7 +617,7 @@ As we look at these little tiny things, sorry to interrupt these, quarks or what
 Well, the understanding in physics then is that there is this very large potential barrier between our continuum and the other space. So if we break or puncture this potential barrier, then we would release this energy on Earth. So that I think in everyday language this would be a side effect. The experiment, so they're looking for one thing, and then they would discover this other energy.
 
 [00:50:21] Art Bell:  
-Not frequently occurs in science.
+That frequently occurs in science.
 
 [00:50:23] Paul W. Dixon:  
 Yes, it's again this oversight in their equations. And
