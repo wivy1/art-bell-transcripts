@@ -2001,7 +2001,7 @@ Well,
 On this particular day, I was very tired, and it was late in the day. And I remember looking across this this sort of willow flat, if I could call it that. In fact, that's what the name of this place is, Willow Flat. And I remember thinking to myself, Where did the prehistoric people? Where did the Native Americans live? And of course, my inner archaeologist clicks on. I start scanning the valley, and I saw it. I saw this wonderful mound that was close to the stream, perfect place for camp, you know. And as I'm,
 
 [02:10:35] Art Bell:  
-first-time callers, area code seven seven five seven two seven one two two two,
+first-time callers, area code 775-727-1222,
 
 [02:10:41] Hank Wesselman:  
 Have my eyes kind of like Brigadoon appearing out of the mist. I can see the lodges. I can see the Indians. I can see the children playing in the. Let's
