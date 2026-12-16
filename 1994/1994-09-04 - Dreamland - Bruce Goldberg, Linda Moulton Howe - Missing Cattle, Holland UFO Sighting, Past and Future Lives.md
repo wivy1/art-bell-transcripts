@@ -184,10 +184,10 @@ I would really appreciate that.
 And then you might be able to use it further.
 
 [00:13:32] Art Bell:  
-You can depend on that. All
+You can depend on that.
 
 [00:13:33] Linda Moulton Howe:  
-Right.
+All right.
 
 [00:13:35] Art Bell:  
 Yeah, I would very much appreciate a copy of that. And Linda, one more, one more item. Gee, that was exciting. The other item is that tape which I had sent to you.
