@@ -889,7 +889,7 @@ Yeah. Hey, happy birthday!
 Thank you.
 
 [00:58:08] Caller 13 (JV):  
-JV calling from Chula Vista, listening on KOGO AM six hundred.
+JV calling from Chula Vista, listening on KOGO AM 600.
 
 [00:58:12] Art Bell:  
 Yes, sir.
@@ -2459,13 +2459,13 @@ Happy birthday, Art Bell.
 Thank you.
 
 [02:12:19] Caller 34:  
-It's been a great day for both of us. I've been listening to you for years, and I've been calling you from Mexico, Pedro Cano, Cano Bay, Mexico, and Billings, Montana.
+It's been a great day for both of us. I've been listening to you for years, and I've been calling you from Mexico, Pedro Cano, Kino Bay, Mexico, and Billings, Montana.
 
 [02:12:30] Art Bell:  
 You call me from Mexico?
 
 [02:12:31] Caller 34:  
-Yep. Old Mexico. Several years ago, when you first nobody knew who you were yet. You came on after Harvey on KDWN, and I used to sit in my pickup and listen to you on our fishing village down there at Keno Bay.
+Yep. Old Mexico. Several years ago, when you first nobody knew who you were yet. You came on after Harvey on KDWN, and I used to sit in my pickup and listen to you on our fishing village down there at Kino Bay.
 
 [02:12:45] Art Bell:  
 Wow!
