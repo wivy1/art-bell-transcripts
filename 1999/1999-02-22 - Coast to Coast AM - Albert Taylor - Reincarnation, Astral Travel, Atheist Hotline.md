@@ -1492,13 +1492,13 @@ That's a good question. I'm not pretending I would even begin to know.
 Oh.
 
 [01:13:01] Albert Taylor:  
-Not even. You know, because you have out of body experiences doesn't mean you become super knowledgeable about every kind of thing that there is going on. Is non physical. To me, where this is just a little window that I'm getting some understanding about. It doesn't mean that now I have all the answers. I wouldn't even pretend to say that. I'm just trying to share some things that have happened to me that I found out that are happening to other people. There's still a lot of things that I don't know about it that I'm definitely willing to explore and find out.
+Not even. You know, because you have out of body experiences doesn't mean you become super knowledgeable about every kind of thing that there is going on. Is non physical. To me, this is just a little window that I'm getting some understanding about. It doesn't mean that now I have all the answers. I wouldn't even pretend to say that. I'm just trying to share some things that have happened to me that I found out that are happening to other people. There's still a lot of things that I don't know about it that I'm definitely willing to explore and find out.
 
 [01:13:34] Art Bell:  
 Although you have said, and many people have said, that OBEs can travel through not just space, but time as well. In other words, you can literally travel through time to another era, another complete time, and observe what's going on.
 
 [01:13:52] Albert Taylor:  
-Right, but that I don't that doesn't necessarily tell you who the creator or who created the creator is. There was a creator of the creator. You know, it will tell you that I have a consciousness that seems to go out and retrieve information that from another source other than physically, and bring it back and actually retain it, and then later on I've gone out and verified it. That's something that that opens the door to questions beyond just being animal man.
+Right, but that I don't that doesn't necessarily tell you who the creator or who created the creator is, if there was a creator of the creator. You know, it will tell you that I have a consciousness that seems to go out and retrieve information that from another source other than physically, and bring it back and actually retain it, and then later on I've gone out and verified it. That's something that that opens the door to questions beyond just being animal man.
 
 [01:14:19] Art Bell:  
 Okay, then let's turn the question on the caller. Caller, if you were able to experience something like that, you were able to leave your body, go somewhere else or into another time, see something, and then later verify that what you saw was accurate. How would that affect you?
