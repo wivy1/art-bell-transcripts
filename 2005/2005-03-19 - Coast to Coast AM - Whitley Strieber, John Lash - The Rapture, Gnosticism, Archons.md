@@ -1123,13 +1123,13 @@ Well, we have to be very careful about writing that off. I totally agree with yo
 Same end effect, John. They they get it.
 
 [01:48:34] John Lash:  
-Possibly the same end effect. You could you could well be right on
+Possibly the same end effect. You could you could well be right on that.
 
 [01:48:39] Art Bell:  
-That. All right. It's
+All right.
 
 [01:48:39] John Lash:  
-Very important to realize that it didn't happen because they overpowered us. If it happens, it will happen because we abdicate our own proper powers and capacities to them.
+It's very important to realize that it didn't happen because they overpowered us. If it happens, it will happen because we abdicate our own proper powers and capacities to them.
 
 [01:48:51] Art Bell:  
 Well, gee, that's a totally
