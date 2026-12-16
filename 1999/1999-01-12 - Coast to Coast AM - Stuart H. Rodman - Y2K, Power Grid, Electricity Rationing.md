@@ -273,7 +273,7 @@ And it's not just one time, but it's happened several times, and the most recent
 The power up here rarely ever goes off. It's really rock solid, stable.
 
 [00:23:06] Art Bell:  
-I have found that making statements like the one you just did almost inevitably brings on a
+I have found that making statements like the one you just did almost inevitably brings on a power failure.
 
 [00:23:15] Caller 2 (Eric):  
 Well, well, in the past history, that's been the case. Now, of course, there will always be exceptions. Like one from major windstorm one time knocked out a lot of towers, and it was when the jet stream came down on deck.
