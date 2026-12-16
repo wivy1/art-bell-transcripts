@@ -391,7 +391,7 @@ So they couldn't pick it up on TCAS.
 [00:34:43] Unknown Speaker 3 (recording):  
 No, huh?
 
-[00:34:43] Peter Davenport:  
+[00:34:43] Peter Davenport (recording):  
 That suggests either the object didn't have a transponder or it was turned off. I gather is that the case? Well, I would guess so. I would, yeah, that's what I would presume. I presume he checked radar. Was any?
 
 [00:34:52] Recorded Kansas City Center Controller:  
