@@ -410,10 +410,10 @@ I'm in Baton Rouge, Louisiana.
 Baton Rouge, Louisiana. All right. We've been honored to have a number of theoretical physicists on the show. I assume you're familiar with Dr. Kaku.
 
 [00:47:23] Anthony Rizzi:  
-Oh, sure am.
+Oh, sure am. String theory.
 
-[00:47:24] Art Bell:  
-String theory. Well, string theory indeed. Well, there's a good question. How do you feel about string theory?
+[00:47:26] Art Bell:  
+Well, string theory indeed. Well, there's a good question. How do you feel about string theory?
 
 [00:47:34] Anthony Rizzi:  
 Well, you know, I think string theory is a very, very important contribution. It really is the first time where we think we have some kind of handle mathematically on the different physical phenomena in the universe. Although, you know, I think it's easy to say too much about it because of the fact that we don't have any data to support it yet, and we don't even understand the theory as a theory yet. And I'm sure that Dr. Kaku would admit that as well. We're in the process of understanding it, and in fact, it predicts a whole set of particles called supersymmetric particles that none of which have been found. And people that support string theory like to say that you know there's the particles that we know of, and then there's the other particles that we don't know of, the supersymmetric particles. And they say, look, we found half of them.
