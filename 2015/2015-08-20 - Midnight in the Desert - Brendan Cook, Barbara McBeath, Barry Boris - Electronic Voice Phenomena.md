@@ -529,8 +529,11 @@ This was done in a private residence.
 [00:29:52] Art Bell:  
 All right. Well, don't name it. Don't name it again, folks, This is not a profit-making organization. These people do it as a hobby. Hobby, if you will. Think of that, a hobby. Let me see if I can play this.
 
+[00:30:05] Barry Boris (recording):  
+I hope there's no bodies down there.
+
 [00:30:05] EVP recording:  
-I hope there's no bodies down there. Talk to the dead.
+Talk to the dead.
 
 [00:30:11] Art Bell:  
 Okay, did I get that? Did I really get that? Did I hear that?
@@ -559,14 +562,20 @@ Yeah. Yeah, yeah. So it was a funeral home. We were about ready to walk in. Barr
 [00:31:18] Art Bell:  
 All right, everybody, listen very closely for this and what he just said. Here we go.
 
+[00:31:23] Barry Boris (recording):  
+I hope there's no bodies down there.
+
 [00:31:23] EVP recording:  
-I hope there's no bodies down there. Talk to the dead.
+Talk to the dead.
 
 [00:31:26] Art Bell:  
 Oh man, I heard it that time. All right, I'm going to attempt to give it to you one more time here. Here we go. Listen very carefully.
 
+[00:31:34] Barry Boris (recording):  
+I hope there's no bodies down there.
+
 [00:31:34] EVP recording:  
-I hope there's no bodies down there. Talk to the dead.
+Talk to the dead.
 
 [00:31:39] Art Bell:  
 I don't like that one already.
@@ -583,8 +592,11 @@ Yeah, and I'm going to do it one more time too. And again, the ghost voice says?
 [00:32:11] Art Bell:  
 Listen very carefully, folks.
 
+[00:32:13] Barry Boris (recording):  
+I hope there's no bodies down there.
+
 [00:32:13] EVP recording:  
-I hope there's no bodies down there. Talk to the dead.
+Talk to the dead.
 
 [00:32:17] Art Bell:  
 Oh my god, that's awful. I mean, it's great. Don't get me wrong, it's great. It's great EVP, but it's an awful EVP at the same time. It's kind of like okay, talk to the dead.
