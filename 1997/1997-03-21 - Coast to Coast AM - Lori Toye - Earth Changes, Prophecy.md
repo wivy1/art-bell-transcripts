@@ -2057,10 +2057,10 @@ I'm in. Excuse me. I'm in the Greater Cleveland area, right on Lake Erie.
 Uh huh.
 
 [02:47:13] Caller 22:  
-And I have lived in El Paso, and I have family down there. And I have to say, about 20 years ago, 25 years ago, a woman who is somewhat of a prophetess in this area, had said to me that she saw me in New Mexico, and I thought, oh, you're you know out of your tree. But I have great strength within me drawing me towards New Mexico or back to El Paso, Texas. So, could you give me a little information
+And I have lived in El Paso, and I have family down there. And I have to say, about 20 years ago, 25 years ago, a woman who is somewhat of a prophetess in this area, had said to me that she saw me in New Mexico, and I thought, oh, you're you know out of your tree. But I have great strength within me drawing me towards New Mexico or back to El Paso, Texas. So, could you give me a little information on this?
 
 [02:47:39] Art Bell:  
-On this? Well, why don't we try it this way? Is she better off in Cleveland or New Mexico?
+Well, why don't we try it this way? Is she better off in Cleveland or New Mexico?
 
 [02:47:46] Lori Toye:  
 Definitely consider New Mexico, and I would tend more towards the Albuquerque side of it.
