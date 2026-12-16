@@ -1552,7 +1552,7 @@ Well, of course.
 East of the Rockies, you're on the air with John Lash. Hello.
 
 [02:23:01] Caller 3 (Al):  
-This is East Rockies.
+Is this East of the Rockies?
 
 [02:23:02] Art Bell:  
 Yeah, that's right.
