@@ -350,7 +350,7 @@ And now, if you sort of understand or believe the relation between compression a
 What would win the prize?
 
 [00:41:46] Marcus Hutter:  
-Ah, so if you beat the existing record at the moment we are at sixteen megabyte, if you beat the existing record by one percent, you get one percent of the prize, which is fifty thousand euro. If you beat it by ten percent, so your compressed file size is ten percent shorter, you get ten percent of the fifty thousand euro, and so on.
+Ah, so if you beat the existing record at the moment we are at 16 MB, if you beat the existing record by 1%, you get 1% of the prize, which is €50,000. If you beat it by 10%, so your compressed file size is 10% shorter, you get 10% of the €50,000, and so on.
 
 [00:42:08] Art Bell:  
 Wow! I take it nobody has yet collected.
@@ -362,7 +362,7 @@ No, that's not true.
 Oh.
 
 [00:42:14] Marcus Hutter:  
-So there have been several entrant- entries, and there was one Russian guy who won three times in a row over a couple of years. Each time, three percent of the prize, and so there was progress. So about ten percent or so, we could improve over the state of the art until since we started the contest in 2006, and now it has stalled a little bit. It seems to be very hard to beat this Russian guy.
+So there have been several entrant- entries, and there was one Russian guy who won three times in a row over a couple of years. Each time, 3% of the prize, and so there was progress. So about 10% or so, we could improve over the state of the art until since we started the contest in 2006, and now it has stalled a little bit. It seems to be very hard to beat this Russian guy.
 
 [00:42:47] Art Bell:  
 All right. You mentioned earlier a little Japanese model that people actually became emotionally attached to. When you get the opportunity, there is a British television series called Humans about very, very, very human-like artificially intelligent beings. And I need not give you the plot, but it is very interesting. And they are striving to get a little bit of code that will tip them over the edge to become sentient, to become self-aware.
