@@ -1031,7 +1031,7 @@ It was in August, September of '96, so we're coming up to five-year anniversary.
 It was a big secret for a long time, wasn't it?
 
 [01:24:06] Colm A. Kelleher:  
-It was a big secret, and one of the reasons that we wanted to keep it low key was because there had been a tendency for people to start camping out with picnic hampers and this kind of thing in the area just to see if they could see a UFO. But as time went on, you know, those people became less and less. But right now we have we've documented approximately between seventy and eighty separate incidents on that ranch.
+It was a big secret, and one of the reasons that we wanted to keep it low key was because there had been a tendency for people to start camping out with picnic hampers and this kind of thing in the area just to see if they could see a UFO. But as time went on, you know, those people became less and less. But right now we've documented approximately between 70 and 80 separate incidents on that ranch.
 
 [01:24:37] Art Bell:  
 Wow!
@@ -1332,10 +1332,10 @@ That's very sweet. Thank you.
 Okay, thank you. Goodbye.
 
 [02:15:47] Art Bell:  
-Goodbye. Take care. First time caller line, you are on the air.
+Goodbye. Take care. First time caller line, you are on the air. Hello.
 
 [02:15:51] Caller 2:  
-Hello, Mr. Bell.
+Mr. Bell?
 
 [02:15:53] Art Bell:  
 Yes, sir.
@@ -1419,7 +1419,7 @@ I just I'm was at work here, and my wife had called and told me she heard on the
 Oh yes.
 
 [02:22:31] Caller 3 (Mark):  
-I didn't get a chance to hear it, and I figured I'd better go to the quickest source to find out the information.
+And I didn't get a chance to hear it, and I figured I'd better go to the quickest source to find out the information. Carteret?
 
 [02:22:37] Art Bell:  
 Carteret, New Jersey, July 17th, and people were pulling off the freeway to see this incredible display of lights in a V-type formation. There were people at the police department in Carteret. There were people pulling off the freeway. It just went on and on, seen by zillions of people, and that's it. I mean, it was a V-type formation of lights, and you know, it hit a lot of people really hard. So there's a major sighting in New Jersey,
@@ -1737,10 +1737,10 @@ Yeah.
 And I understand that. I think that we'll get to it eventually.
 
 [02:34:22] Caller 7:  
-Yeah, that's something I'd really like to hear about.
+Yeah, that's something I'd really like to hear about, actually.
 
 [02:34:25] Art Bell:  
-Actually, and if he gives me the word, even now, anytime, I will turn all of that over to Robert W. Morgan. Yeah, and away we go.
+And if he gives me the word, even now, anytime, I will turn all of that over to Robert W. Morgan. Yeah, and away we go.
 
 [02:34:33] Caller 7:  
 Right on, right on.
@@ -1791,7 +1791,7 @@ And how do you fight the fear that comes with all this?
 Well, I don't know. Fear is a big controlling mechanism for human beings, and fear and anger both mask careful and reasoned investigation. And so, I guess you would do best by trying to control your fear and looking at these things straight on. I, you know, it's hard to give advice in this area. I know it's easy to say don't be fearful, and I'd be the first one. Believe me, when the monster is banging in the basement, I don't go down there. You know, not that I have a basement, mind you, but if I did, I wouldn't go down there like they do in the movies. So, I'm the last person to really be preaching about this.
 
 [02:36:51] Caller 8 (Maria):  
-Well, it would be really interesting if you invite J.K. Rowling, the author of Harry Potter, who is have written also a textbook on magical creatures and where to find them.
+Well, it would be really interesting if you invite J.K. Rowling, the author of Harry Potter, who have written also a textbook on magical creatures and where to find them.
 
 [02:37:02] Art Bell:  
 Love to have him. And in fact, I'm thinking of doing a show on dragons.
@@ -1803,7 +1803,7 @@ Uh huh.
 Uh huh. Dragons are big now.
 
 [02:37:07] Caller 8 (Maria):  
-Would be very interesting. I've got the other thing I wanted to ask you is, have you considered also having Daniel Quinn, the author of The Story of B and Ishmael and My Ishmael, a very interesting author who writes a lot about in line of what's going on in the show, the Antichrist, and the show that you did on the Bible Code and what is all coming to? Where are we going as a planet?
+It would be very interesting. I've got the other thing I wanted to ask you is, have you considered also having Daniel Quinn, the author of The Story of B and Ishmael and My Ishmael, a very interesting author who writes a lot about in line of what's going on in the show, the Antichrist, and the show that you did on the Bible Code and what is all coming to? Where are we going as a planet?
 
 [02:37:36] Art Bell:  
 All right. Well, here's the deal. If you will send me some contact information for the authors, people ask me all the time to we have this person on or that person. If you will assist me in some way, email me. You can email me at `artbell@mindspring.com`. That's my email address: `artbell@mindspring.com` or `artbell@aol.com`. And do your best to provide some sort of contact information for the guests that you want. I will proceed from there and do what I can. I am open, as you well know, to anything under the sun or moon. Wildcard line, you're on the air. Good morning.
@@ -2049,13 +2049,13 @@ There's so many questions. Actually, I'm trying to narrow it down in my mind. Ok
 Yes.
 
 [02:46:21] Caller 11:  
-Okay. Have you ever had anybody call in and talk about those with you? Because we've had some experiences out here over Montecchia having a lenticular cloud that hung out for about four days.
+Okay. Have you ever had anybody call in and talk about those with you? Because we've had some experiences out here over Mauna Kea having a lenticular cloud that hung out for about four days.
 
 [02:46:32] Art Bell:  
 Well, I would think there would be very strange meteorological conditions there, wouldn't you?
 
 [02:46:39] Caller 11:  
-I really can't explain it. I mean, I know in the newspaper they had some scientific explanations for it, but as far as like just my personal experience with this lenticular cloud, I mean, at the time I was viewing it over days, I didn't know it was called a lenticular cloud, but it looked exactly the same shape as what you would think a UFO would look like.
+I really can't explain it. I mean, I know in the newspaper they had some scientific explanations for it, but as far as like just my personal experience with this lenticular cloud, I mean, at the time I was viewing it for days, I didn't know it was called a lenticular cloud, but it looked exactly the same shape as what you would think a UFO would look like, right?
 
 [02:47:01] Art Bell:  
 Sure, we get them out here too.
@@ -2653,7 +2653,7 @@ I'm confused. I don't. Yeah, yeah. You know, I have to keep a little name tag wi
 Uh huh.
 
 [03:07:44] Caller 16:  
-Like, oh, I work for this station over here. Bring it back. Leave me in the prize closet. You know.
+I'm like, "Oh, I work for this station over here." Bring it back. Leave me in the prize closet. You know.
 
 [03:07:51] Art Bell:  
 What do you do for that station?
@@ -2731,7 +2731,7 @@ I am in Cedar Rapids, Iowa.
 Okay.
 
 [03:09:01] Caller 17 (Chris):  
-Name is Chris.
+My name is Chris.
 
 [03:09:02] Art Bell:  
 Yes, Chris.
