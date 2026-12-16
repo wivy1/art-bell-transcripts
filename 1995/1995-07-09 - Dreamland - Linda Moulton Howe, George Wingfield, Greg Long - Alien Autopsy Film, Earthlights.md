@@ -713,7 +713,7 @@ But the work has to be done in terms of going into the seismic database and look
 [01:19:17] Art Bell:  
 All right, good. Thank you. Greg Long is my guest. He'll be back in just a moment.
 
-Next week on Dreamland, Doctor James Lewis, author of the New Encyclopedia of afterlife beliefs and phenomena, that should be very interesting. Next week on Dreamland.
+Next week on Dreamland, Doctor James Lewis, author of the new *Encyclopedia of Afterlife Beliefs and Phenomena*, that should be very interesting. Next week on Dreamland.
 
 Don't forget our bulletin board number, area code seven zero two seven two seven one seven zero nine. Twenty four hours a day.
 
