@@ -1157,7 +1157,7 @@ New York City,
 Absolutely, because the not so much Manhattan, but Brooklyn is at jeopardy. If a storm like this were to strike New York or and Long Island, that area would be terribly damaged. Category five. This is, I believe, only the fourth category five that has actually made landfall in the United States. The last one of any significance. The last category five was Hurricane Andrew.
 
 [01:40:25] Art Bell:  
-I don't know that that's going to be the case, Whitley. They did lower it to a four. It's at one.
+I don't know that that's going to be the case, Whitley. They did lower it to a four. It's at one-
 
 [01:40:30] Whitley Strieber:  
 Let's see what happens after in the morning.
@@ -2603,7 +2603,7 @@ I'm Ted here in Butte La Rose, Louisiana, on the Atchafalaya River, which is the
 Okay.
 
 [03:07:47] Caller 26 (Ted):  
-And when you buy property here in Louisiana, one of the first things that you have to go in front of a lawyer for one thing, and one of the first things they look right at you and they say, now you understand that before we let New Orleans flood, we will flood the entire west, you know, rest of the state, and so you shake your head in agreement. Obviously, if you want to live here and you want to own something, and so you know what's going to happen to New Orleans. It looks like I'm sitting here watching it now. Is that they're going to get the backflow? They're going to get the backhand of this. Thank goodness. And it's actually going to push water out of Lake Pontchartrain over into New Orleans. If people can understand, if you took a saucer or took a bowl and filled your bathtub up to the edge of that bowl,
+And when you buy property here in Louisiana, one of the first things that you have to go in front of a lawyer for one thing, and one of the first things they look right at you and they say, now you understand that before we let New Orleans flood, we will flood the entire west, you know, rest of the state, and so you shake your head in agreement. Obviously, if you want to live here and you want to own something, and so, you know, what's going to happen to New Orleans, it looks like I'm sitting here watching it now, is that they're going to get the backflow. They're going to get the backhand of this. Thank goodness. And it's actually going to push water out of Lake Pontchartrain over into New Orleans. If people can understand, if you took a saucer or took a bowl and filled your bathtub up to the edge of that bowl,
 
 [03:08:40] Art Bell:  
 Yes.
