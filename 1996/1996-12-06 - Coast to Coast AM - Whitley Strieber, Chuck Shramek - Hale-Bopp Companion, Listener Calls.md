@@ -517,10 +517,10 @@ Yeah, well, the last the last best one was 1950 Worlds in Collision.
 Yes,
 
 [00:32:53] Caller 4 (Mark):  
-And he discusses he researched this time frame of 1500 BC where there was worldwide catastrophes. That's when Moses led the Hebrews out of Egypt. And an unknown story. I mean, a thing that's really been kept quiet is like eight out of ten Hebrews died, and the rabbis sort of kept that quiet. You know, they didn't want the the sword of God destroyed. Eight out of. Well, it's also
+And he discusses he researched this time frame of 1500 BC where there was worldwide catastrophes. That's when Moses led the Hebrews out of Egypt. And an unknown story. I mean, a thing that's really been kept quiet is like eight out of ten Hebrews died, and the rabbis sort of kept that quiet. You know, they didn't want the the sword of God destroyed. Eight out of. Well-
 
 [00:33:19] Whitley Strieber:  
-The time when the Minoan civilization was destroyed by a catastrophe.
+It's also the time when the Minoan civilization was destroyed by a catastrophe.
 
 [00:33:25] Caller 4 (Mark):  
 But anyway, and Mr. Sitchin discusses the Book of Job, which states the arrival of Nibiru from Sagittarius, which Hale-Bopp came from Sagittarius.
