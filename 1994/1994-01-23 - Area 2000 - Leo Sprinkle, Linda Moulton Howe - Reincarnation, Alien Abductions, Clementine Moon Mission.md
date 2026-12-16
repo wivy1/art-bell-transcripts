@@ -383,7 +383,7 @@ I think so. Now, many people I talk with are not so sure. They may be frightened
 
 For example, one young man during hypnosis session, helping him to explore his memory of an encounter, he felt like he'd been taken aboard a craft, examined, and felt very apprehensive and groaning and moaning during the session.
 
-When he returned to normal state, his eyes were wide open and he was aghast. He said, " Leo, do you think this is war?" And I said, " No, I don't think so. I think it's worse. Said worse. I said yes. I think it's education.
+When he returned to normal state, his eyes were wide open and he was aghast. He said, "Leo, do you think this is war?" And I said, "No, I don't think so. I think it's worse." Said, "Worse?" I said, "Yes. I think it's education."
 
 I will believe that UFO phenomena are being presented to us as a puzzle, so that each individual feels initiated and society feels stimulated, because we don't know what it means, and so we have to kind of band together in our fear and our doubt.
 
