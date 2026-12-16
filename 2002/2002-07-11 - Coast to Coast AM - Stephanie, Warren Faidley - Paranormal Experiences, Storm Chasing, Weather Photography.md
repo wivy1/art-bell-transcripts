@@ -710,7 +710,7 @@ Wow. I don't. I don't like computers.
 You don't, huh?
 
 [00:28:58] Caller 6 (Joe):  
-No, I can't see as you know.
+No, I can't see it. You know what I mean?
 
 [00:28:59] Art Bell:  
 Well, you know, the problem with computers is they don't care whether you like them or not.
