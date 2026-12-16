@@ -829,7 +829,7 @@ Very true. It was out at Bethpage, Long Island, where Grumman was.
 Exactly, you did. Everything was exactly what duplicate. And what you said is true. It was done here on Earth, and they did fake the video. One of the things that can prove.
 
 [01:11:00] Richard C. Hoagland:  
-Well, tell, believe me, we had a budget of several million dollars for these shots back then. That was
+Well, tell, believe me, we had a budget of several million dollars for these shots back then. That was a lot of money.
 
 [01:11:05] James Collier:  
 Why didn't you tell us that?
