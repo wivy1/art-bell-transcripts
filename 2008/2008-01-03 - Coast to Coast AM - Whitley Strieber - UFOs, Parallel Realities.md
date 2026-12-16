@@ -837,7 +837,13 @@ Right, right away.
 Yeah, there was no sense of going to sleep or anything. Now that said, I would never assert this because it's not fair to people. I can't prove it. I don't have any videotape of going to different universes. I don't have any. I didn't bring back anything strange from anywhere physical. But what I can say is this is what I perceived. What actually happened, Art? Heaven only knows. Goodness, it could have even been stranger than it seemed. For all we know.
 
 [01:26:15] Art Bell:  
-Wow. All right. Yeah, there we are. That's pretty much the telling of it. Or is there anything we miss that's important?
+Wow. All right. Yeah.
+
+[01:26:20] Whitley Strieber:  
+There we are.
+
+[01:26:23] Art Bell:  
+That's pretty much the telling of it. Or is there anything we miss that's important?
 
 [01:26:29] Whitley Strieber:  
 Well, I don't think that. I will tell you, I want to tell you another incident.
