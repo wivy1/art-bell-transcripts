@@ -1355,13 +1355,13 @@ Yeah, and the first 100 of them, as a matter of fact, they asked me to autograph
 Really?
 
 [02:07:25] Robert W. Morgan:  
-Yes, and they're in production now, and they can be had. If they go to `ArtistFirst.com`. They are our fulfillment agent.
+Yes, and they're in production now, and they can be had. If they go to `artistfirst.com`. They are our fulfillment agent.
 
 [02:07:37] Art Bell:  
 ArtistFirst?
 
 [02:07:39] Robert W. Morgan:  
-`ArtistFirst.com`, if they are on the web.
+`artistfirst.com`, if they are on the web.
 
 [02:07:42] Art Bell:  
 Okay. How much?
@@ -1406,7 +1406,7 @@ He wouldn't let you sing.
 He wouldn't let me.
 
 [02:09:59] Art Bell:  
-All right. Well, that'll add to the attraction of the buy, I guess. I don't sing either, Robert. I just don't do that. If you really want to meet Bigfoot, the website is `ArtistFirst.com`. `ArtistFirst.com`.
+All right. Well, that'll add to the attraction of the buy, I guess. I don't sing either, Robert. I just don't do that. If you really want to meet Bigfoot, the website is `artistfirst.com`. `artistfirst.com`.
 
 [02:10:13] Robert W. Morgan:  
 And if they want to visit me, it's `trueseekers.org`.
@@ -1655,7 +1655,7 @@ Yes, I in fact I was going to call you and ask you to be a guest.
 Ah, now like I'm not on the radio enough, huh?
 
 [02:36:14] Robert W. Morgan:  
-Why, when you're not doing anything else? Yes, as a matter of fact, the `ArtistFirst.com` people contacted me, and it was after we did the Bugs show because I when I tell you I had over nearly 400, 386 emails.
+Why, when you're not doing anything else? Yes, as a matter of fact, the `artistfirst.com` people contacted me, and it was after we did the Bugs show because I when I tell you I had over nearly 400, 386 emails.
 
 [02:36:29] Art Bell:  
 Uh-huh.
