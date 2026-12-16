@@ -515,7 +515,7 @@ Yes.
 What made you decide to do that?
 
 [00:59:21] Brendan Cook:  
-Well, they these two women they emailed us oh about two month and a half, two months ago. Yes. And the email was just it was so frantic. I could just tell that these people. I mean, they had an actual problem that they didn't know what was going on and they were worried about it.
+Well, they these two women they emailed us oh about a month and a half, two months ago. Yes. And the email was just it was so frantic. I could just tell that these people. I mean, they had an actual problem that they didn't know what was going on and they were worried about it.
 
 [00:59:41] Art Bell:  
 Oh.
