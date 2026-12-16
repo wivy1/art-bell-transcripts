@@ -2181,10 +2181,10 @@ Why? What made you think you were damaged? What was different?
 I don't know. I just I had the sense that I was never quite the same.
 
 [02:49:30] Katia Romanoff:  
-Was it guilty? Were you feeling guilty
+Was it guilty? Were you feeling guilt or fear?
 
 [02:49:32] Art Bell:  
-Or fear? No, no, no. That that that I damaged my brain in some way by doing this. That and really, that kind of deprivation probably is harmful. Now I have no idea whether it really
+No, no, no. That that that I damaged my brain in some way by doing this. That and really, that kind of deprivation probably is harmful. Now I have no idea whether it really
 
 [02:49:45] Katia Romanoff:  
 Shamans have been doing that
