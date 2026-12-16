@@ -862,13 +862,13 @@ So my primary motive was to study what is called the epistemology of this topic.
 [01:32:28] Art Bell:  
 All right, let's see what we've got here. Wildcard line two. Good evening. You're on the air with Professor McDaniel.
 
-[01:32:35] Caller 2:  
+[01:32:35] Caller 2 (Radio Free America):  
 Yes, Radio Free America.
 
 [01:32:37] Art Bell:  
 Yes, sir.
 
-[01:32:38] Caller 2:  
+[01:32:38] Caller 2 (Radio Free America):  
 I'm. I would like to ask Doctor McDaniel a question. In if taxpayers' money is being used to finance all this, and all of a sudden it's being hijacked by private investors, wouldn't that tend to reflect badly on our government, namely that the elected officials aren't representing the people of the United States?
 
 [01:33:05] Art Bell:  
