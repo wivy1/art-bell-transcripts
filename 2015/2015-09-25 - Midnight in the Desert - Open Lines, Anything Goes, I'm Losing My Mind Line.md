@@ -1903,10 +1903,10 @@ Pretty amazing.
 Pretty amazing.
 
 [01:37:39] Caller 23 (Amy):  
-And my whole life is like the X Files. That's just the beginning. But
+And my whole life is like the X-Files. That's just the beginning. But
 
 [01:37:43] Art Bell:  
-Hey, you know the X Files. You know the X Files is coming back, right?
+Hey, you know the X-Files. You know the X-Files is coming back, right?
 
 [01:37:46] Caller 23 (Amy):  
 Oh yeah, and I'm really looking forward to that.
