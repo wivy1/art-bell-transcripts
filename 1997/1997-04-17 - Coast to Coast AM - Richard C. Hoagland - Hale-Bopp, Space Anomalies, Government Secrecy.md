@@ -119,7 +119,7 @@ Boy, I wonder what they're worried about. Richard, hold on. We're at the bottom 
 I'm Art Bell, and this is CBC.
 
 [00:15:22] Ross Mitchell:  
-Seven two seven one two nine five. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
+727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
 
 [00:15:39] Ross Mitchell:  
 Now here again, Art Bell.
