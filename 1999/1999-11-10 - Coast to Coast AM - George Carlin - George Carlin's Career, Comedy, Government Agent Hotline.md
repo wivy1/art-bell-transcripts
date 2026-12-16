@@ -2120,10 +2120,10 @@ Well, you're very good at behaving yourself, aren't you? In other words, you can
 No,
 
 [02:09:57] George Carlin:  
-I did a show on H-I'm sorry, on PBS. I did 45 episodes. I followed. I took the place of Ringo Starr. In that respect, I'm kind of the anti-Pete Best. A very inside rock joke. I'm the anti-Pete Best, but I played a character called Mr. Conductor, and it was a sweet, sweet, well-produced and well-written children's show. It was not a kind of a garbage show, and I took a lot of pride in that. I did it because it gave me a chance to act a little in in a manner where other people might not see that side of me, you know. This this thing I do is all about self-expression, you know, kind of like exposing yourself to people and showing who you are. And this gave me a chance to show that I have another side, that I have another quality to me that perhaps they didn't they didn't think about. Oh, you obviously
+I did a show on H-I'm sorry, on PBS. I did 45 episodes. I followed. I took the place of Ringo Starr. In that respect, I'm kind of the anti-Pete Best. A very inside rock joke. I'm the anti-Pete Best, but I played a character called Mr. Conductor, and it was a sweet, sweet, well-produced and well-written children's show. It was not a kind of a garbage show, and I took a lot of pride in that. I did it because it gave me a chance to act a little in in a manner where other people might not see that side of me, you know. This this thing I do is all about self-expression, you know, kind of like exposing yourself to people and showing who you are. And this gave me a chance to show that I have another side, that I have another quality to me that perhaps they didn't they didn't think about.
 
 [02:10:48] Art Bell:  
-Do.
+Oh, you obviously do.
 
 [02:10:49] George Carlin:  
 Sure, we all do. We all have many facets, and that's what I tell sometimes. That when I did that show, people would say, " Well, well, how can you do that?" And I'd say, " Well, use it as a learning tool for your child to show them that people have more than one facet. People are not all monochromatic; they have different aspects to them. And I have this aspect as well as the one you know, the profane one.
