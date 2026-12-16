@@ -572,7 +572,7 @@ Yeah, it was tragic. So, so what they did, they were trying everything to try to
 Cheetos, huh?
 
 [00:38:40] Caller 7:  
-Cheetos, that's the
+Cheetos, that's the best thing.
 
 [00:38:41] Art Bell:  
 Well. I am okay. I get it, but I thank you very much. I am convinced. My mouse, Abby Normal, is not in the house. There is no way that a mouse could not smell peanut butter, probably five rooms away. So that little guy, little gal, I do believe came to me, wanted to see me, wanted to see a human, saw me, and left. It can-that's the only explanation, right? Because how could she not have eaten the peanut butter overnight? Simple as that. Let's go to our first-time caller line. How about there? Hello, you're on the air. Going once.
