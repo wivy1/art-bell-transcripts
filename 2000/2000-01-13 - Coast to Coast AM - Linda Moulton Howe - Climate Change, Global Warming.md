@@ -281,11 +281,8 @@ Just an idea. I find it intriguing.
 [00:32:03] Art Bell:  
 Yeah, messed around with chromosome 21 when they meant to get 22.
 
-[00:32:07] Unknown Speaker 2:  
-I
-
-[00:32:08] Art Bell:  
-Appreciate the call, sir.
+[00:32:07] Art Bell:  
+I appreciate the call, sir.
 
 [00:32:09] Caller 2 (Larry):  
 Thank you.
@@ -531,7 +528,7 @@ And that's been the politically acceptable point of view of the media and so man
 [01:02:21] Art Bell:  
 Yeah, but what it does is it makes them angry. Not only that, but you say past the political discussion stage. Listen to the presidential debates. When have they brought up this subject so far? Not
 
-[01:02:32] Unknown Speaker 3:  
+[01:02:32] Unknown Speaker 2:  
 Yes.
 
 [01:02:32] Linda Moulton Howe:  
@@ -1231,7 +1228,7 @@ Yeah.
 [02:06:36] Caller 11 (Steve):  
 He actually came by. He lives about a about a block off Times Square.
 
-[02:06:40] Unknown Speaker 4:  
+[02:06:40] Unknown Speaker 3:  
 Mm-hmm.
 
 [02:06:40] Caller 11 (Steve):  
@@ -1246,7 +1243,7 @@ Well, that's going to be a very rare item because, of course, Whitley and myself
 [02:06:59] Caller 11 (Steve):  
 Yep. Something I would have really loved to see y'all do when you were up there, and I guess it'd probably be a long time before you're back in New York. But I watch IMUS most of the time on MSNBC in the morning.
 
-[02:07:08] Unknown Speaker 5:  
+[02:07:08] Unknown Speaker 4:  
 Right.
 
 [02:07:09] Caller 11 (Steve):  
