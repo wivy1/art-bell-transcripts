@@ -248,10 +248,10 @@ I quite agree with you. Let's go to the phones as promised. First time caller li
 Good morning. This is Glen calling from Denver, Colorado.
 
 [00:44:27] Art Bell:  
-Denver. Yes,
+Denver.
 
 [00:44:28] Caller 1 (Glen):  
-I'm listening to you on 630 AM here.
+Yes, I'm listening to you on 630 AM here.
 
 [00:44:30] Art Bell:  
 Yes, sir. Okay. How? You have a question for Graham? Go ahead.
