@@ -1242,10 +1242,10 @@ Yeah, it sounds like an incredible science fiction movie, you know. But no, I do
 I hope you're right. On the international line, you're on the air with James Gilliland. Where are you calling from, please?
 
 [02:30:32] Caller 14 (Logan):  
-Montego Bay,
+Montego Bay, Jamaica.
 
 [02:30:33] Art Bell:  
-Jamaica. Jamaica.
+Jamaica?
 
 [02:30:34] Caller 14 (Logan):  
 Yes.
