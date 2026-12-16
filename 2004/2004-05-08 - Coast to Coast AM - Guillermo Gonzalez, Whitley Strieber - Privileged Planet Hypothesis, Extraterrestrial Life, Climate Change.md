@@ -902,7 +902,7 @@ Well, that could be the explanation. Again, we say that we can't say for sure ju
 Well, I thought for a moment perhaps you were going to say I have no particular religious views, in which I'd have asked you then what in the world do you hang on to if you think we may be well may well be alone and you don't have God, then you have well. I don't know what you have. I would have asked, but you have God. You are religious.
 
 [01:18:12] Guillermo Gonzalez:  
-That's right. Yeah. If you don't have God and you're like Peter Ward, for example, who is an atheist, then there's nothing else to hang on to. Frankly, it's a pretty lonely place, and it's a pretty depressing thought. Alone in the universe, and there's no purpose to the.
+That's right. Yeah. If you don't have God and you're like Peter Ward, for example, who is an atheist, then there's nothing else to hang on to. Frankly, it's a pretty lonely place, and it's a pretty depressing thought. Alone in the universe, and there's no purpose to the universe.
 
 [01:18:29] Art Bell:  
 But as long as God's there for you, then alone or not, it all makes sense, and you have lots to hang on to.
