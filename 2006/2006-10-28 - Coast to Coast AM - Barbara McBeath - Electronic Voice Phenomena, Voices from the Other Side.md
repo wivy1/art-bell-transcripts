@@ -1820,10 +1820,10 @@ Okay, well, listen. Good luck, and please let us know.
 Thank you so much.
 
 [02:27:26] Art Bell:  
-Right, right. Please let us know how you do. Wildcard line, you're on the air with Barbara. Charlie in Crystal River, Florida, or California, Florida.
+Right, right. Please let us know how you do. Wildcard line, you're on the air with Barbara. Charlie in Crystal River, Florida, or California.
 
 [02:27:35] Caller 17 (Charlie):  
-Hello, Art. Hello, Barbara.
+Florida. Hello, Art. Hello, Barbara.
 
 [02:27:38] Barbara McBeath:  
 Hello.
