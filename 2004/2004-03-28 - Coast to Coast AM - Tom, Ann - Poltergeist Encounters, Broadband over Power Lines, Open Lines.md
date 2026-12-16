@@ -2419,7 +2419,13 @@ Yeah, and he was telling how it was put together and held together, and the info
 All right. Well, I think it's fair to say that someone at some time did have knowledge that has either been lost, or has all this time been hidden away from the rest of us. That things were done that were literally impossible. I mean, simply impossible. The Coral Castle in Florida is a very good example of that. In more modern times, that occasionally this power is stumbled upon, perhaps by somebody like the man who built the Coral Castle. And that might not surprise, or perhaps should not surprise us, that there were things that once were and were quite powerful and have been forgotten or hidden away from us. Certainly. Hi there. You're on the air, Coast to Coast AM with Art Bell. Hello. Hello. Hello. Yes, hello. Hello. You're on the air. This is your moment. So.
 
 [02:20:14] Caller 24:  
-Who or what runs the universe? Who or what is there a plan behind the daisy, the hummingbird, the whale, the world? Who created the eye in primeval darkness? I was, you know, I've been listening on a phone. I've been on a phone since the last three, four calls.
+Who or what runs the universe?
+
+[02:20:16] Art Bell:  
+Who or what?
+
+[02:20:17] Caller 24:  
+Is there a plan behind the daisy, the hummingbird, the whale, the world? Who created the eye in primeval darkness? I was, you know, I've been listening on a phone. I've been on a phone since the last three, four calls.
 
 [02:20:26] Art Bell:  
 Well, who are you talking? Who are you? Excuse, tell me, who are you talking to when I picked up the line here?
