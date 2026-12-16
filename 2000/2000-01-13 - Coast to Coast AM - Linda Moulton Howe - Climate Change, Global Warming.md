@@ -955,7 +955,7 @@ And yes, and as the West Antarctic Ice Shelf is more fragile, if that ice starts
 [01:45:30] Art Bell:  
 I'm glad to clarify that, sir.
 
-[01:45:31] Art Bell:  
+[01:45:31] Caller 5:  
 Thank you very much.
 
 [01:45:32] Art Bell:  
@@ -1682,7 +1682,10 @@ Mathematically, that's not correct at this moment.
 Well, yeah, but it will. When the population doubles, you'll be right.
 
 [02:27:15] Art Bell:  
-Yes, that's right. But at this time in the future. But I wanted to ask you.
+Yes, that's right.
+
+[02:27:17] Caller 17:  
+But at this time in the future. But I wanted to ask you.
 
 [02:27:21] Art Bell:  
 I personally considered it a big honor to live to the year 2000. Well,
