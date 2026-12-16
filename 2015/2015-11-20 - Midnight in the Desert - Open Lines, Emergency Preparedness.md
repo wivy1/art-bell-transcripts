@@ -1987,16 +1987,25 @@ He down the whole big pot, just like it was cold water.
 Oh man, what a story!
 
 [02:10:41] Caller 25 (Jerry):  
-I ran out there. I was going to ask him if he's going to pay for that coffee. Then I realized, what am I doing? That's right. I went back inside. I was scared. And Art, I called my mom. You called your mom. I called my mom. She came down there. We started reading the Bible and praying all night long till the sun came up. Really? Yes. Well,
+I ran out there. I was going to ask him if he's going to pay for that coffee. Then I realized, what am I doing?
+
+[02:10:49] Art Bell:  
+That's right.
+
+[02:10:50] Caller 25 (Jerry):  
+I went back inside. I was scared. And Art, I called my mom.
+
+[02:10:57] Art Bell:  
+You called your mom?
+
+[02:10:58] Caller 25 (Jerry):  
+I called my mom. She came down there. We started reading the Bible and praying all night long till the sun came up. Really? Yes.
 
 [02:11:08] Art Bell:  
-I guess most people do that.
+Well, I guess most people do that.
 
-[02:11:09] Caller 25 (Jerry):  
-They'd
-
-[02:11:10] Art Bell:  
-Call mom. Why not?
+[02:11:09] Art Bell:  
+They'd call mom. Why not?
 
 [02:11:14] Caller 25 (Jerry):  
 Yeah,
