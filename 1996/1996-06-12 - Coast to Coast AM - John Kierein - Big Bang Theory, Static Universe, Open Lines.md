@@ -2627,14 +2627,8 @@ And you push push seven for rock and roll.
 [02:50:50] Art Bell:  
 Right. Anything else?
 
-[02:50:54] Caller 41 (Dan):  
-I
-
-[02:50:54] Unknown Speaker 23:  
-Mean,
-
 [02:50:55] Art Bell:  
-After all this time, surely you must have more.
+I mean, after all this time, surely you must have more.
 
 [02:50:57] Caller 41 (Dan):  
 Oh, a whole bunch of stuff, but you know, I don't like to get off the wall too many places.
@@ -2675,7 +2669,7 @@ I don't know.
 [02:51:41] Caller 41 (Dan):  
 Yeah. Well, I'm glad that he missed a few on the. The.
 
-[02:51:44] Unknown Speaker 24:  
+[02:51:44] Unknown Speaker 23:  
 Didn't.
 
 [02:51:45] Caller 41 (Dan):  
@@ -2747,7 +2741,7 @@ The rubber tires of the years, Draf Pro
 [02:53:10] Art Bell:  
 Would would
 
-[02:53:10] Unknown Speaker 25:  
+[02:53:10] Unknown Speaker 24:  
 Run
 
 [02:53:11] Caller 42:  
