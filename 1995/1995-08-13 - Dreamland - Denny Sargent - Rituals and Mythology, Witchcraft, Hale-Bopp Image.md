@@ -10,7 +10,7 @@ From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate 
 [00:00:34] Art Bell:  
 It absolutely is, and I want to repeat this announcement. It's a really a big one. We have a new image of the Hale-Bopp comet, and I want to thank Paul again in Houston for getting it to me. Thank you, Paul. The image was obtained so that you know from Kitt Peak using a Steward Observatory 90-inch telescope. A Loral 2K times 2K CCD was exposed for 30 seconds while the telescope tracked Hale-Bopp. It is a very serious image, and we want to give credit properly to Dave Harvey and Steward Observatory.
 
-This image is now on our bulletin board, and you can get to it by calling area code 702. If you have a computer now, 702-727-1709, 702-727-1709. If you have a computer, it's called Comet One dot GIF.
+This image is now on our bulletin board, and you can get to it by calling area code 702. If you have a computer now, 702-727-1709, 702-727-1709. If you have a computer, it's called `comet1.gif`.
 
 Now, if you don't have a computer, it is I. I can tell you because I sent it personally by computer to the publisher, who will have it in the next newsletter. Along, I might add, with the image of the crystal skull, Max, and a photograph of my studio, the one from which I'm transmitting at this very moment.
 
