@@ -74,7 +74,7 @@ With a two-mile-wide eye, and then it buried itself over the Yucatan after going
 What happened?
 
 [00:11:52] Mark Sudduth:  
-Southwest Florida coast will get storm surge.
+Even southwest Florida coast will get storm surge.
 
 [00:11:54] Art Bell:  
 Yeah, Mark, if you can, what happened to this hurricane to cause it to suddenly grow like this? Was it the warm waters of the Gulf? I mean, they just didn't expect it to be a three. They were forecasting originally one, maybe right two at the most, and here it is three already.
