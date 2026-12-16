@@ -855,11 +855,8 @@ Mean, I know. Do we get a good? Do we get a good look during this two-hour speci
 [01:51:57] Peter von Puttkamer:  
 Absolutely, yeah.
 
-[01:51:57] Art Bell:  
-We do
-
 [01:51:58] Peter von Puttkamer:  
-Shots the heck out of it. We got a lot of great shots of it, and I mean, it's first of all, I want to say that inside these caves, you know, some of these rooms we're in are the size of cathedrals. I mean, they're massively huge, and you know, we had to haul our lights in there and light this up so you could see it.
+She shot the heck out of it. We got a lot of great shots of it, and I mean, it's first of all, I want to say that inside these caves, you know, some of these rooms we're in are the size of cathedrals. I mean, they're massively huge, and you know, we had to haul our lights in there and light this up so you could see it.
 
 [01:52:20] Art Bell:  
 Yeah, I'm sure it was a logistical nightmare. All of that wasn't it?
@@ -868,10 +865,10 @@ Yeah, I'm sure it was a logistical nightmare. All of that wasn't it?
 Yes, absolutely. And we made another discovery, which was quite fascinating, is that we sent one of our cameramen, who who was a ex Czech Army guy, who I had no hesitation in, and said, " Nash, go down that hole, follow that caver down that hole." And and so they're crawling on their hands and knees through miles of tunnels. And in this cave, the ceiling, if you so much as tap it with your head, pieces of the ceiling flake off and fall down all around you.
 
 [01:53:00] Art Bell:  
-Not my kind of place. So
+Not my kind of place.
 
 [01:53:01] Peter von Puttkamer:  
-They're crawling on their hands and their belly, and we filmed all of this, and they find a long lost animal down there, a skeleton of a mammal that likely wandered in there. It could have been ten thousand years ago. I mean, we we don't know, but it it was another interesting discovery because no one has ever found the remains of a larger mammal on top of the mountain before.
+So they're crawling on their hands and their belly, and we filmed all of this, and they find a long lost animal down there, a skeleton of a mammal that likely wandered in there. It could have been ten thousand years ago. I mean, we we don't know, but it it was another interesting discovery because no one has ever found the remains of a larger mammal on top of the mountain before.
 
 [01:53:36] Art Bell:  
 Peter, because you because you did not have, I presume you did not have collection permits.
@@ -907,10 +904,10 @@ Ah no. And what'll happen to you? What'll happen to you there is the the Pemón 
 All right, and I'm sure that of course you're going in and out of customs and that those sort of thing as well. So
 
 [01:56:13] Peter von Puttkamer:  
-Well, some I
+Well, some
 
 [01:56:13] Art Bell:  
-Guess you'd be discouraged from it.
+I guess you'd be discouraged from it.
 
 [01:56:15] Peter von Puttkamer:  
 Some of the other types of adventures. I mean, we just talk about the animals and the perils of the trip, but you know, some of the other things you encounter you don't expect. You know, we come into this jungle camp, and here's this. You know, you've always got to be careful in South America. You know, and here's this bar. You know, outdoor bar, and there's a beautiful woman behind the counter, and there's like six soldiers with Uzi sitting at the counter, and I'm already telling my crew, " Okay, guys, hands off the bar girl, because we could get into serious trouble here." And and and then we find out that she's married to this guy who's like for the Foreign Legion? He's a professional mercenary, been all over the world, killed at least two or three hundred people in the course of his career as a soldier.
