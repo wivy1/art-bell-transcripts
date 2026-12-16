@@ -569,7 +569,13 @@ Well, all right then, let me try it out on you. This is it. This is what. In oth
 You know something, Art? You know, separating the wheat from the tares. It's like you're going to be on one side or the other, and what side that is, I can't explain what the sides are. But as humans, we are either going to take that next step, or you're not. And the ones who don't want to take that next next step, see ya. I don't know how we separate everybody, but it's going to be a separation of those who really want to reach out and involve themselves in creating something better than what we have here, or those who just want the status quo. And I'm not with the status quo. I know there's something more, and I'm going to keep on reaching. And I want to thank you for enabling me to know that there are others doing the same thing. So keep on doing it, brother. And I hope you were back full time. I love George, but I'd love to hear you at least two nights a week.
 
 [00:51:29] Art Bell:  
-I appreciate the words, sir. Thank you very much, and take care. So you'll either be among the saved or the eaten. East of the Rockies, you're on the air. Hello.
+I appreciate the words, sir.
+
+[00:51:31] Caller 2 (Lido):  
+Thank you very much, and take care.
+
+[00:51:34] Art Bell:  
+So you'll either be among the saved or the eaten. East of the Rockies, you're on the air. Hello.
 
 [00:51:41] Caller 3:  
 Well, it figures, Mr. Bell. No, just just a little tribute to J.C. there. Hey, I
