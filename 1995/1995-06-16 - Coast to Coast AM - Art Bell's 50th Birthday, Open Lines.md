@@ -1032,13 +1032,13 @@ Hi, honey. This is-
 [01:06:07] Art Bell:  
 No, no, no, no, no, no, no, no, no, no. That's my mom. I already did that. Where's Maria? Oh, here's Maria. It's great to even hear my mom's voice again. Play that one again. So this had something to do with Maria Muldaur, I think.
 
-[01:06:25] Maria Muldaur:  
+[01:06:25] Maria Muldaur (recording):  
 Happy birthday to you. Happy birthday to you. Happy fiftieth birthday to you, Art Bell. Happy birthday many more. All right, this is Maria Muldaur calling you from the Oasis, wishing you the happiest fiftieth birthday.
 
 [01:06:53] Art Bell:  
 Oh.
 
-[01:06:55] Maria Muldaur:  
+[01:06:55] Maria Muldaur (recording):  
 Meet me at midnight.
 
 [01:06:57] Art Bell:  
@@ -1418,103 +1418,103 @@ Good morning. It would appear I have made it. 50, still kicking. Going into the 
 [01:23:23] Alan Corbeth:  
 Hold it, hold it, hold it, hold it.
 
-[01:23:32] Alan Corbeth:  
+[01:23:32] Alan Corbeth (recording):  
 Hey, Art, you didn't think we were going to let the big five zero slide by unnoticed, did you? Well, it ain't going unnoticed. This is Alan Corbeth, president of Chancellor Broadcasting. I want you to know, big guy, now that you reached the big five zero, and I'm speaking from someone who experienced the same sensation approximately three weeks ago. I want you to know that all of us here are wishing you the very, very happiest of birthdays, a very, very successful fiftieth year. All the best to you. And people are just so excited over here at the network that everybody wants to get their two cents in here. And I've invited oh, just several of your closest personal friends.
 
 [01:24:19] Unknown Speaker 2:  
 Well, it just wouldn't be prudent to miss this opportunity to wish you a very happy birthday from George and Barbara. You're a great guy, Art.
 
-[01:24:31] Beth Butler:  
+[01:24:31] Beth Butler (recording):  
 Hey, Art. I think it's just nifty that you're fifty. This is Beth Butler in Affiliate Relations.
 
-[01:24:35] Kathy Price:  
+[01:24:35] Kathy Price (recording):  
 Hi, Art. Happy birthday. This is Kathy Price in Customer Service, who helps all your customers with their tape orders. Wanted to let you know that I'm so happy you have Gordon-Michael Scallion on so often.
 
-[01:24:45] Corky:  
+[01:24:45] Corky (recording):  
 Happy birthday, Art! This is Corky. I hope the next fifty are as great as your first fifty.
 
-[01:24:50] Sherman Simmons:  
+[01:24:50] Sherman Simmons (recording):  
 Happy birthday, Art! From Sherman Simmons at the flagship station.
 
-[01:24:54] Christine Wallace:  
+[01:24:54] Christine Wallace (recording):  
 Happy birthday, Art Bell! From Christine Wallace and Kathy's assistant, wishing you all the best. From a little man with a big heart.
 
-[01:25:01] Ross:  
+[01:25:01] Ross (recording):  
 This is Ross saying, "Have a birthday, Art!"
 
-[01:25:03] Tim Caswell:  
+[01:25:03] Tim Caswell (recording):  
 Happy five oh, Art! From Tim Caswell in Affiliate Relations.
 
-[01:25:06] Brian Saylor:  
+[01:25:06] Brian Saylor (recording):  
 Happy birthday, Art! Here's Brian Saylor from Engineering. We keep you on the bird.
 
-[01:25:11] Miley Reed:  
+[01:25:11] Miley Reed (recording):  
 Hi, Art! This is Miley Reed. You know that gal that's supposed to fax your logs every night. Have a really nice fiftieth birthday.
 
-[01:25:19] Steve Burgess:  
+[01:25:19] Steve Burgess (recording):  
 Hey, Art! Have a fantastic fiftieth birthday. This is Steve Burgess in Affiliate Relations, keeping you coast to coast.
 
-[01:25:25] Jennifer:  
+[01:25:25] Jennifer (recording):  
 Happy birthday, Art! This is Jennifer with the flagship station.
 
-[01:25:28] Julian Hudson:  
+[01:25:28] Julian Hudson (recording):  
 Happy birthday, Art! Julian Hudson, Director of Affiliate Relations, 200 affiliates just around the corner.
 
 [01:25:32] Unknown Speaker 3:  
 Happy
 
-[01:25:44] Board Operator:  
+[01:25:44] Board Operator (recording):  
 Happy birthday, Art! From Verland Beard, board op. What's that lights in the sky? Hey, who you guys? Hey, wait, who you?
 
-[01:25:52] Jim Oaks:  
+[01:25:52] Jim Oaks (recording):  
 Happy birthday, Art! This is Jim Oaks, copywriter. You know you don't look a day over 49.
 
-[01:25:58] Ann Fredenberg:  
+[01:25:58] Ann Fredenberg (recording):  
 Yo, baby, Art! This is Ann Fredenberg, the better half. Hey, happy birthday from all the sales staff from the flagship station.
 
-[01:26:06] Roy Masters:  
+[01:26:06] Roy Masters (recording):  
 Happy birthday, Art Olvin, from Roy Masters.
 
-[01:26:09] Kathy Parra:  
+[01:26:09] Kathy Parra (recording):  
 From your flagship station, this is Kathy Parra, Promotions Director. Art, happy happy birthday! We love you.
 
-[01:26:15] Yutta Stensgard:  
+[01:26:15] Yutta Stensgard (recording):  
 Til lykke med de halvfredsår. Jeg håber du får rødgrønt man flyver på dagen. Jeg elsker din sexers stemme. Og når kommer du at se art? Hi, Art, it's Yutta, your favorite sales director. That meant happy 50 years old, and the rest I can't tell you.
 
-[01:26:33] KOPE Morning Crew:  
+[01:26:33] KOPE Morning Crew (recording):  
 Speaking of the Quickening, Art, happy 50th birthday from the morning crew here at KOPE, Talk Radio Network Chancellor Broadcasting. Yeah, we'll use your name. We appreciated filling in for you, even if it took all three of us to fill your shoes. Call us anytime you need us.
 
 [01:26:47] Unknown Speaker 4:  
 Art, you are the greatest. You have reached me in a place where others have failed to reach me. Yes, it's true. I listen to you from my little inner space.
 
-[01:27:05] David Masters:  
+[01:27:05] David Masters (recording):  
 Art, you're the best man. Happy birthday from David Masters.
 
 [01:27:08] Unknown Speaker 5:  
 Ah, yes, Art Bell. Happy birthday, fifty years old. Art, you're fifty years old. I even talked to Ramona, and guess what? She told me you're not as good as you once were, but you're as good once as you ever were. The regular guy says, "Happy birthday."
 
-[01:27:20] Stephanie Smith:  
+[01:27:20] Stephanie Smith (recording):  
 Hey, Art, fifty, sexy. Isn't that what they call an oxymoron? Well, I guess when I'm fifty, I'll look at it differently too. Happy birthday, Art. Stephanie Smith.
 
-[01:27:29] Roger Hogel:  
+[01:27:29] Roger Hogel (recording):  
 Happy birthday, Art. Yeah, yeah, yeah. Love your show, Art. Yeah, yeah, yeah. I'm the guy that listens to it nine thousand times, pulls out all the commercials, so we can sell the show again. I better love it. Happy birthday, Art, from Roger Hogel, your unsung hero.
 
-[01:27:46] DeLani Conrad:  
+[01:27:46] DeLani Conrad (recording):  
 Art, in commemoration of your birthday, I'm doing something I would never ever do before-sitting behind a microphone. But because it's your birthday, happy birthday from DeLani Conrad, technical director.
 
-[01:27:57] Alex:  
+[01:27:57] Alex (recording):  
 Hey Art, happy birthday. This is Alex, KB7HCO, 73s, and by the way, I'm glad you made it to thirty-five.
 
 [01:28:05] Daniel:  
 It's okay. Fifty doesn't mean anything. It just means that you've lived an entire half of a century. Happy fiftieth birthday from Daniel Newbordoff.
 
-[01:28:12] Omar:  
+[01:28:12] Omar (recording):  
 Hi Art, this is Omar over at CBC. I'm the guy who cuts all your promos. Happy fiftieth birthday.
 
-[01:28:17] Little Tony Howell:  
+[01:28:17] Little Tony Howell (recording):  
 Hey Art, this is LTH, better known as Little Tony Howell. If you have any problems with this production, call Alan. It's his fault. No, I produced it, and well, since you're listening to this, I'd like to play you a compilation of all of my best commercials. Nah, just kidding. Have a happy birthday.
 
-[01:28:38] Chancellor Broadcasting Staff:  
+[01:28:38] Chancellor Broadcasting Staff (recording):  
 Happy birthday, dear Art. Happy birthday to you.
 
 [01:28:50] Art Bell:  
@@ -1895,7 +1895,7 @@ I try to think of it that way. Indeed. I understand. That was very kind, sir. Th
 
 I was a very intemperate, very-I have a lack of patience. I have a very strong drive for a lot of things, and I have a very big lack of patience with those who don't share that drive with me. And so I'm-I'm not, you know, I tended to be a very non-tolerant person. Not exactly a Barbra Streisand, but you know, close. And I think that's one of the reasons, her politics aside, I always admired her. She is such a driven, focused, and I'm sure a lot of people would say very bad-tempered kind of woman. But she knows what she wants, and she goes, and she gets it. And I'm kind of that way too. And when you're younger, you're not very tolerant of people who get in your way. All right, now here is yet another birthday greeting. I have no idea what it's going to be. We'll see.
 
-[01:50:17] Art Bell (son):  
+[01:50:17] Art Bell (son) (recording):  
 Happy birthday, Dad! This is your son Art. Just wishing you a perfect fiftieth birthday.
 
 [01:50:22] Art Bell:  
@@ -3016,7 +3016,7 @@ There is one more thing that I find absolutely irresistible not to repeat. Those
 [02:33:27] Art Bell:  
 You know I like that, right? Well. Somehow, I don't know how my ingenious woman of a wife, wife of a woman, got hold of Maria Muldaur, and Maria Muldaur sang happy birthday to me. I couldn't believe it. I was so honored. Here she is. This, this is Maria Muldaur. Check it out.
 
-[02:33:54] Maria Muldaur:  
+[02:33:54] Maria Muldaur (recording):  
 Happy birthday to you. Happy birthday to you. Happy fiftieth birthday to you, Art Bell. Happy birthday to you and many more. Art, this is Maria Muldaur calling you from the Oasis, wishing you the happiest fiftieth birthday. Meet me at midnight.
 
 [02:34:35] Art Bell:  
