@@ -367,10 +367,10 @@ The weather is absolutely wonderful today. I think it's going to go up into the 
 Oh, really? Yeah. Usually, when people in London say it's wonderful, that means it's foggy, and that's wonderful weather. Ah, the 80s. All right. Anyway, great to have you on the program. I guess the place to begin is with your book and telling us what it means. What does it mean?
 
 [00:47:22] Adair Butchins:  
-Well, the
+Well, *The Numinous Legacy*.
 
 [00:47:24] Art Bell:  
-*Numinous Legacy*. Where did the title come from?
+Where did the title come from?
 
 [00:47:27] Adair Butchins:  
 Well, numinous, I've got in my glossary, means awe-inspiring or a sense of the divine. And the book is basically about how modern cosmology affects religion, and all religions, but particularly the three monotheistic religions. That these are the three religions we know best. That's Judaism, which is the oldest, Christianity, and Islam.
