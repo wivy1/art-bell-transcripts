@@ -374,7 +374,7 @@ Little scary, huh?
 Yes.
 
 [00:29:49] Art Bell:  
-All right. Thank you very, very much. That is prediction number seven, and these are all so far quite good. Exactly what I had in mind. Predictions, and again, you know, California falling into the ocean is okay, and I suppose the Pope dying-we get that every year-and other, you know, aliens taking over the world. All of these things are okay, but they're not really likely. And the ones we're getting so far, I think, have a fairly decent chance of coming true. And again, try and go down into your psychic center and really see or feel, however it is. You, I am interested, by the way, in how people get or come up with their predictions. Wildcard line three, you are on the air. Hello.
+All right. Thank you very, very much. That is prediction number 7, and these are all so far quite good. Exactly what I had in mind. Predictions, and again, you know, California falling into the ocean is okay, and I suppose the Pope dying-we get that every year-and other, you know, aliens taking over the world. All of these things are okay, but they're not really likely. And the ones we're getting so far, I think, have a fairly decent chance of coming true. And again, try and go down into your psychic center and really see or feel, however it is. You, I am interested, by the way, in how people get or come up with their predictions. Wildcard line three, you are on the air. Hello.
 
 [00:30:38] Caller 8 (Louis):  
 Hi, Art. This is Louis in Colorado.
@@ -473,7 +473,7 @@ Hi, this is Bill, Salinas.
 Salinas, California. Yes.
 
 [00:32:48] Caller 9 (Bill):  
-Okay, honored to speak to you finally. You know, long time listener, been listening since 2000.
+Okay, honored to speak to you finally. You know, long time listener, been listening to you since 2000.
 
 [00:32:53] Art Bell:  
 Great to have you.
@@ -700,7 +700,7 @@ What number was your prediction last year?
 I'm not sure. The number, John, from Long Island. I talked about the UFOs, and not only going to double, but actually triple.
 
 [00:42:59] Art Bell:  
-That's right. UFOs will triple. That was prediction number five, John.
+That's right. UFOs will triple. That was prediction number 5, John.
 
 [00:43:04] Caller 12 (John):  
 Yeah, I called you in February just to. You said I already, you know, it actually was a ding already.
@@ -727,7 +727,7 @@ I think it's going to be some really big hits coming up here soon.
 Might I ask why?
 
 [00:44:04] Caller 12 (John):  
-Well, as I can see, the world is getting worse and worse. The wars are getting a lot of just more bad karma. A lot of bad things are going on, and we're being visited, being viewed, and just seeing what's going. No, they're checking us out, basically to see what's going on, progress or whatever, aggression, whatever's going on. So I just believe just the world's going apart. The worse it gets, there's going to be more sightings.
+Well, as I can see, the world is getting worse and worse. The wars are getting a lot of just more bad karma. A lot of bad things are going on, and we're being visited, being viewed, and just seeing what's going on. They're checking us out, basically to see what's going on, progress or whatever, aggression, whatever's going on. So I just believe just the world's going apart. The worse it gets, there's going to be more sightings.
 
 [00:44:27] Art Bell:  
 John, if you were an alien and you had I don't know, millennia, thousands of years, millions of years, of technological advance over our society, and you were viewing our world right now, looking at everything that's going on, what would you conclude?
@@ -847,7 +847,7 @@ Okay. Okay. This is a prediction of a vision that came to me while I was awake a
 It will be number fifteen.
 
 [00:51:18] Caller 15 (Leonard):  
-Fifteen. Okay. What I'm wanting to call it or label it as this as a voice recognition translator. It'll about the size of a harmonica, but instead of blowing into it, you speak into it, and the sound that comes out the other side is whatever language you want to be heard in. There'll be buttons on this device selecting whatever French, whatever-and
+Fifteen. Okay. What I'm wanting to call it or label it as this as a voice recognition translator. It'll about the size of a harmonica, but instead of blowing into it, you speak into it, and the sound that comes out the other side is whatever language you want to be heard in. There'll be buttons on this device selecting whatever language, Spanish, French, whatever-and
 
 [00:51:47] Art Bell:  
 I could sure use one of those.
@@ -1188,7 +1188,7 @@ Curiosity, sir, is this a repetitive dream? Do you have this dream over and over
 You know, actually, I do, and this is the straight-up honest truth. Before I took my little trip this evening, I always take a little nap, and I had another dream about trains. And the one I was on, we stopped and got off, and here comes one just flying by us right up the center of town, and it just crashes everywhere. And yes, this is a dream I just-I've had this. It's been going on a year now, just all the time about trains, and don't have any past bad experiences with trains, but it's just one of those weird things.
 
 [01:18:09] Art Bell:  
-Okay, it is so recorded as number twenty three. I have always enjoyed trains. I once took a train from Vancouver, British Columbia, all the way to Niagara Falls, went over the Canadian Rockies. What an incredible trip that was! From the high desert and the great American Southwest. I'm Art Bell. Indeed, here I am, happily converting number twenty eight, which I had a question mark by regarding the owner of the Yankees turning over the team into a ding ding ding ding ding. Eric in Gulf Breeze, Florida, says regarding the Yankees' prediction, former owner George Steinbrenner passed ownership of the New York Yankees to his two sons, Hank and Hal, in October of 2007. That is a ding, ding, ding. Happy to convert it, at least taking the first part of these predictions to a slightly better place than we had had. If you have a prediction, we stand ready to receive it and number it and hold it for a year in the Bell family vault, and we'll get back to all of that in a moment. You know, I just don't understand. I every time I put a picture up, every time I'm on the air, you know, proud daddy puts a picture of Asia up, and people say they have a hard time finding it. It's not hard at all. Just go to the `coasttocoastam.com` website, and right on the front page at the very top, you'll see a thing that says Art's Webcam, and that's what you click on. Now, sometimes it may be that your cache, the cache in your computer, is not updated, and so you won't see the little link. And so, if you don't know how to erase your cache, that would be the solution. Then I guess you're out of luck, and that may be what it is. That may be why people have a difficult time finding it-that they're just seeing their own cache from some earlier time. West of the Rockies, you're on the air, and I hope with a prediction for '08.
+Okay, it is so recorded as number 23. I have always enjoyed trains. I once took a train from Vancouver, British Columbia, all the way to Niagara Falls, went over the Canadian Rockies. What an incredible trip that was! From the high desert and the great American Southwest. I'm Art Bell. Indeed, here I am, happily converting number twenty eight, which I had a question mark by regarding the owner of the Yankees turning over the team into a ding ding ding ding ding. Eric in Gulf Breeze, Florida, says regarding the Yankees' prediction, former owner George Steinbrenner passed ownership of the New York Yankees to his two sons, Hank and Hal, in October of 2007. That is a ding, ding, ding. Happy to convert it, at least taking the first part of these predictions to a slightly better place than we had had. If you have a prediction, we stand ready to receive it and number it and hold it for a year in the Bell family vault, and we'll get back to all of that in a moment. You know, I just don't understand. I every time I put a picture up, every time I'm on the air, you know, proud daddy puts a picture of Asia up, and people say they have a hard time finding it. It's not hard at all. Just go to the `coasttocoastam.com` website, and right on the front page at the very top, you'll see a thing that says Art's Webcam, and that's what you click on. Now, sometimes it may be that your cache, the cache in your computer, is not updated, and so you won't see the little link. And so, if you don't know how to erase your cache, that would be the solution. Then I guess you're out of luck, and that may be what it is. That may be why people have a difficult time finding it-that they're just seeing their own cache from some earlier time. West of the Rockies, you're on the air, and I hope with a prediction for '08.
 
 [01:19:59] Caller 25:  
 Yes, sir. I have a prediction for Air Force One. Don't know what's going to happen, but for some reason, it's going to disappear. If it be physically or in some other realm,
@@ -1206,7 +1206,7 @@ Well, a crash wouldn't be disappearing.
 Exactly. No, sir. Not in. When I say disappear, I don't mean to disappear as in vanish from sight, but either they will revoke having Air Force One as a 747 and discontinue flying the president in that manner, or, God forbid, something else happen.
 
 [01:20:55] Art Bell:  
-All right, that'll be recorded as prediction number twenty-four.
+All right, that'll be recorded as prediction number 24.
 
 [01:21:00] Caller 25:  
 Thank you much. Pleasure talking with you.
@@ -1942,7 +1942,7 @@ Okay, all right. Well, I'll accept that. Thank you. I don't see how that can be 
 Yes, this is the Cebu girl's husband.
 
 [01:50:39] Art Bell:  
-The Cebu girls, a lot of girls from Cebu,
+The Cebu girl's husband. A lot of girls from Cebu.
 
 [01:50:42] Caller 38 (Laird):  
 And my name is Laird.
@@ -2590,7 +2590,7 @@ Well, you always run into that. I appreciate the call, and I will so record. The
 This is Olin in Culver City, California.
 
 [02:15:24] Art Bell:  
-I remember you, Olin. We don't have a lot of time. It'll be prediction number fifty.
+I remember you, Olin. We don't have a lot of time. It'll be prediction number 50.
 
 [02:15:29] Caller 52 (Olin):  
 I predict that the California state budget will run out of money to give out welfare checks. This is because of the subprime mortgage loans foreclosing the home building industry and increasing hordes of illegal aliens are breaking the welfare budget. Forty-one percent of the illegal aliens are getting welfare.
@@ -2622,7 +2622,7 @@ See, this doesn't sound like this is coming from your psychic center. It sounds 
 Well, I am a fan, but I've had this feeling that they're going to make it. I don't think they're going to win it, but I think they're going to make it.
 
 [02:19:45] Art Bell:  
-Okay, I will then put it down as prediction number fifty-two that the Cubs make the World Series. But that was kind of edgy, right on the edge. Please, folks, your psychic center. East of the Rockies, you're on the air. Good morning.
+Okay, I will then put it down as prediction number 52 that the Cubs make the World Series. But that was kind of edgy, right on the edge. Please, folks, your psychic center. East of the Rockies, you're on the air. Good morning.
 
 [02:20:03] Caller 54 (Neil):  
 Hello, hello, Art.
@@ -2976,4 +2976,4 @@ Well, our cruise ships get close. I took a cruise down into the Caribbean, came 
 I understand it. I appreciate it, and have all the best for the new year to you and your great family.
 
 [02:34:56] Art Bell:  
-Take care, my friend. That was prediction number fifty-eight. If you didn't get through, ah, not to worry. Tomorrow night we will continue for prediction or with predictions for the year 2008. In the meantime, a year ahead. Happy New Year, all. See you tomorrow night.
+Take care, my friend. That was prediction number 58. If you didn't get through, ah, not to worry. Tomorrow night we will continue for prediction or with predictions for the year 2008. In the meantime, a year ahead. Happy New Year, all. See you tomorrow night.
