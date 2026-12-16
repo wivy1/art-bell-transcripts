@@ -1118,13 +1118,13 @@ Right.
 And then you announced it after the fact because you didn't want to announce before the fact for whatever reasons those were. But it's you know it's ludicrous to imagine that this this planning group does things by accident. I mean that's that's just out of the question. They plan it, they they map it out. It's just when they disclose it is really the issue, and that's that's been our objection all along that they don't properly disclose, and when they do, they don't give the whole story, and the evidence is in.
 
 [02:46:33] Art Bell:  
-All right, doctor. Well, we have come to the end of the program. Amazing,
+All right, doctor. Well, we have come to the end of the program.
 
 [02:46:37] Nicholas J. Begich:  
-We did five hours. It went by
+Amazing. We did five hours. It went by in a hurry.
 
 [02:46:40] Art Bell:  
-In a hurry. Whoosh, just like that. There are so many questions and so many angles to this that you could probably do 25 hours on it. At any rate, it has been a pleasure, pleasure having you here, and I wish you luck in the continuing fight and be safe.
+Whoosh, just like that. There are so many questions and so many angles to this that you could probably do 25 hours on it. At any rate, it has been a pleasure, pleasure having you here, and I wish you luck in the continuing fight and be safe.
 
 [02:46:55] Nicholas J. Begich:  
 Thank you very much for all your support,
