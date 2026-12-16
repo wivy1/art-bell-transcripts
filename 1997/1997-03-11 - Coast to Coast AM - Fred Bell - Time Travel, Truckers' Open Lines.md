@@ -2617,10 +2617,10 @@ How are you? Where are you? Oklahoma. Oklahoma, somewhere, huh?
 Yeah, south of Oklahoma City.
 
 [02:24:29] Art Bell:  
-All right. Well, what do you know about what truckers listen to? I
+All right. Well, what do you know about what truckers listen to?
 
 [02:24:34] Caller 20:  
-Don't like the stereotype. Don't fit it. Don't listen to country crap.
+I don't like the stereotype. Don't fit it. Don't listen to country crap.
 
 [02:24:40] Art Bell:  
 Well, now I wouldn't say country crap.
