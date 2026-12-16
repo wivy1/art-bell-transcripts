@@ -1264,14 +1264,14 @@ Just sort of, out.
 [01:33:17] Vicki Noratuk:  
 Yeah, it was just like it was like. Well, this is the end. It was. It sort of reminded me of toast popping out of a toaster.
 
-[01:33:23] Art Bell:  
+[01:33:23] Vicki Noratuk:  
 Like,
 
 [01:33:25] Vicki Noratuk:  
-Well, this is the end for you.
+Well, this is the end for you. Yes.
 
 [01:33:26] Art Bell:  
-Yes. Uh huh. So you popped out,
+Uh huh. So you popped out,
 
 [01:33:29] Vicki Noratuk:  
 And I ended up in this area where there was. I landed on some huge flowers, and I was worried about hurting them. But it was communicated to me mentally, I guess you could say, that I didn't hurt them, and they instantly sprang back.
