@@ -50,7 +50,7 @@ Cool. In the place he's never done research there. This area is very, is an area
 Does Mr. Oliveira speak English?
 
 [00:09:11] Felipe Castello Bronco:  
-No, he does. He's a man of a simple background.
+No, he doesn't. He's a man of a simple background.
 
 [00:09:16] Linda Moulton Howe:  
 What kind of background?
