@@ -1199,7 +1199,13 @@ Well, I think it's a combination of the above. I think they may have abandoned u
 Or that is, if they have even attempted to communicate. In other words, isn't it possible that a life form would exist that would have and could evolve even technically and have absolutely no interest because of the way they're made up?
 
 [01:50:56] Michio Kaku:  
-Yeah, because we're so arrogant to believe that anyone who's out there is going to come to us, visit us, and give us trinkets and beads? Right. They take us to our leader. That's right. Yes. I don't do that to ants, so why should they do it to us? Right. So we're so arrogant to believe that they're going to go out of their way, go out of their way to visit us, make contact, and give us all sorts of energy and power and medicine and stuff like that.
+Yeah, because we're so arrogant to believe that anyone who's out there is going to come to us, visit us, and give us trinkets and beads? Right. They take us to our leader.
+
+[01:51:04] Art Bell:  
+That's right.
+
+[01:51:05] Michio Kaku:  
+Yes. I don't do that to ants, so why should they do it to us? Right. So we're so arrogant to believe that they're going to go out of their way, go out of their way to visit us, make contact, and give us all sorts of energy and power and medicine and stuff like that.
 
 [01:51:18] Art Bell:  
 No, but then on the other hand, Professor, I was out in the middle of the street yesterday with my wife, and we were watching this ant carry this long stick about three times bigger than he was. He was carrying this stick for whatever reason across the road, and we just stood there and watched the ant.
