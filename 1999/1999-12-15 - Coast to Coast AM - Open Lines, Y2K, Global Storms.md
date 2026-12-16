@@ -1483,10 +1483,10 @@ And I wanted also say to my fellow brothers in blue, good luck New Year's Eve. I
 You too, huh?
 
 [01:45:54] Caller 17 (Sean):  
-Yes, indeed. Has
+Yes, indeed.
 
 [01:45:55] Art Bell:  
-There actually been a directive indicating that everybody's got to be on duty?
+Has there actually been a directive indicating that everybody's got to be on duty?
 
 [01:46:01] Caller 17 (Sean):  
 My particular department, no. They seem to be taking a actually a pretty laid back approach, which I don't understand. I've tried and tried and tried to talk to them about it, but they don't want to hear what I have to say. So we'll just experience this on our own. I know for a fact, though, that other departments are indeed taking it very seriously, and I'm glad to see that.
