@@ -1120,11 +1120,8 @@ You do.
 [01:02:36] James Van Praagh:  
 And I think you are, and I am, and everybody is.
 
-[01:02:38] Art Bell:  
-I think we're all
-
-[01:02:40] James Van Praagh:  
-Part of that God.
+[01:02:38] James Van Praagh:  
+I think we're all part of that God.
 
 [01:02:41] Art Bell:  
 All right, but no more a direct genetic match.
