@@ -1743,10 +1743,10 @@ In other words, how it gets up there to do the damage?
 Yeah, do the damage. Yeah.
 
 [02:41:19] Art Bell:  
-All right, Peter. CFCs. Something that supposedly humanity has a little victory here. In other words, they've begun to see some of them claim a turnaround, and that the ozone is healed to some degree. You think that's bunk? Do you think the whole thing is bunk? Do you think CFCs never get there? What?
+All right, Peter. CFCs. Something that supposedly humanity has a little victory here. In other words, they've begun to see some of them claim a turnaround, and that the ozone is healed to some degree. You think that's bunk? Do you think the whole thing is bunk? Do you think CFCs never get there?
 
 [02:41:38] Peter Ward:  
-Well, I think to get there, I don't know the physics well enough to understand how they do get there. I'm just thinking if it's a pretty heavy molecule, there's a lot of updraft that takes an awful lot of stuff higher up. But it is the single most hopeful sign, and I think it's also an indication that we can do something about carbon dioxide. Because you're right, Art. The hole in the ozone is getting smaller. This is a small victory. It's an important victory, as much for understanding and dealing with other gases as it is ozone.
+What? Well, I think they get there. I don't know the physics well enough to understand how they do get there. I'm just thinking if it's a pretty heavy molecule, there's a lot of updraft that takes an awful lot of stuff higher up. But it is the single most hopeful sign, and I think it's also an indication that we can do something about carbon dioxide. Because you're right, Art. The hole in the ozone is getting smaller. This is a small victory. It's an important victory, as much for understanding and dealing with other gases as it is ozone.
 
 [02:42:07] Art Bell:  
 Carbon dioxide doesn't seem so simple a problem, though, does it?
