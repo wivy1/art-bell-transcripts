@@ -341,7 +341,7 @@ It's a little daunting. In fact, you can look at it as completely daunting. In o
 Right, it could be. But I like to think of, you know, this basically boils down to the question of whether the world and the cosmos and life is is malevolent or benevolent, or let's say, is God a wrathful deity or is is God? You know, it's those two kind of things.
 
 [00:43:12] Art Bell:  
-Well, maybe the creator is neither one. Maybe the whole process of creation and destruction is simply a process, neither good nor bad, but a process. I a cold way of looking at it, huh?
+Well, maybe the creator is neither one. Maybe the whole process of creation and destruction is simply a process, neither good nor bad, but a process. I guess that's a little cold. That's kind of a cold way of looking at it, huh?
 
 [00:43:33] John Major Jenkins:  
 Well, I have some more to say about the Maya interpretation of that.
