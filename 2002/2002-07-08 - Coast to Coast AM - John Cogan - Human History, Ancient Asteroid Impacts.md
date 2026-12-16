@@ -1024,7 +1024,7 @@ And the thing is that it's warmed up there,
 Oh
 
 [01:40:29] John Cogan:  
-Yeah, and now it's a fine habitat for some of these obnoxious insects like that and so on. Now Alaska has clean air, as opposed to Southern California, and I would expect that global warming was caused by human beings. That Southern California would have more evidence of global warming than Alaska, which is a lot cleaner. But it seems like it's the other way around. Alaska has experienced tremendous warming, and it's evident in the glaciers that are shrinking, and it's evident in the obnoxious insects that are showing up.
+Yeah, and now it's a fine habitat for some of these obnoxious insects like that and so on. Now Alaska has clean air, as opposed to Southern California, and I would expect if global warming was caused by human beings, that Southern California would have more evidence of global warming than Alaska, which is a lot cleaner. But it seems like it's the other way around. Alaska has experienced tremendous warming, and it's evident in the glaciers that are shrinking, and it's evident in the obnoxious insects that are showing up.
 
 [01:41:04] Art Bell:  
 That's because the ice in in that part of Alaska that you're talking about is very tenuous. Anyway, in other words, it it exists at a very small temperature margin, and you just fool with it by a degree or a portion of a degree or a few degrees, whatever science says. It doesn't take much. And instead of ice, you have no ice.
