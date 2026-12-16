@@ -806,7 +806,7 @@ I bet he would. Actually, he's he's a very nice man.
 Yes, he is.
 
 [01:43:26] Denny Sargent:  
-So I just want to mention one other thing. There's. It's got three 300 photos in it.
+So I just want to mention one other thing. There's. It's got 300 photos in it.
 
 [01:43:31] Art Bell:  
 Yes.
