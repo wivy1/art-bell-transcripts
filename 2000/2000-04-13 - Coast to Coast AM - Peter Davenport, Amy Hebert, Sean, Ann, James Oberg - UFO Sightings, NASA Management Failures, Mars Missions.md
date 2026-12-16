@@ -1115,10 +1115,10 @@ In our job, Philip, nature won't let you get away with that. There's a famous bu
 You have that right.
 
 [01:25:07] Art Bell:  
-Yeah, Mother Nature.
+Yeah, Mother Nature. You were talking about that earlier. I think she is married to Murphy.
 
 [01:25:08] James Oberg:  
-You were talking about that earlier. I think she is married to Murphy. Well, that's it, and you can fake it. There are a lot of fields you can fake it in or make excuses in. People, I think, love aerospace for the reason is that when you succeed, you have faced the harshest judge in the universe, and if you've come out with your tail still intact, You have done something remarkable, and other people, other men and women in the field, recognize this and they respect each other for their successes because nothing is promised, and you can't BS your way through it.
+Well, that's it, and you can fake it. There are a lot of fields you can fake it in or make excuses in. People, I think, love aerospace for the reason is that when you succeed, you have faced the harshest judge in the universe, and if you've come out with your tail still intact, You have done something remarkable, and other people, other men and women in the field, recognize this and they respect each other for their successes because nothing is promised, and you can't BS your way through it.
 
 [01:25:45] Art Bell:  
 So you, Philip. Yes, I'm sorry, James. You generally agree with what Philip is saying.
