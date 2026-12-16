@@ -2492,19 +2492,28 @@ Not looking for anything back. They're just voice mail. Real quick, takes about 
 Well, this thing was looking for an answer of some kind. And
 
 [02:08:29] Caller 23:  
-And I'm
+And I'm listening to it on your web page, and it sounds the same.
+
+[02:08:34] Art Bell:  
+I'm sorry?
+
+[02:08:35] Caller 23:  
+I was listening to it on on the web page that you have on the internet.
 
 [02:08:39] Art Bell:  
-Listening to the on your on your web
+Listening to what?
+
+[02:08:40] Caller 23:  
+Oh, the sound. It was digitized.
+
+[02:08:42] Art Bell:  
+No, they've got it up there?
 
 [02:08:43] Caller 23:  
-Page, and it sounds the same. I'm sorry. I was listening to it on on the
-
-[02:08:44] Unknown Speaker 22:  
-Web page that you have on the internet. Listening to what? Oh, the sound. It was digitized. No, they've
+Yeah.
 
 [02:08:44] Art Bell:  
-Got it up there. Yeah. I'll be damned. I didn't know that.
+I'll be damned. I didn't know that.
 
 [02:08:45] Caller 23:  
 They're quick.
@@ -2524,7 +2533,7 @@ Like that.
 [02:09:09] Art Bell:  
 All right, sir. Thank you very much. My I know my modem does not sound like that. No modem sounds like that. It may be that an alarm system look sounds like that, but modems are very distinctive. Slower speed modems with what appears to sound like a single tone, a very different sound for the higher speed modems. It's also not a fax tone. We'll be back.
 
-[02:09:51] Unknown Speaker 23:  
+[02:09:51] Unknown Speaker 22:  
 Dinard.
 
 [02:10:41] Art Bell:  
@@ -2557,7 +2566,7 @@ Yes.
 [02:15:01] Art Bell:  
 It's Art. It's Art Bell, Post Office Box, four seven five five.
 
-[02:15:09] Unknown Speaker 24:  
+[02:15:09] Unknown Speaker 23:  
 Yes.
 
 [02:15:09] Art Bell:  
@@ -2608,7 +2617,7 @@ How you doing, it?
 [02:17:44] Caller 25 (Ed):  
 Okay, a couple of very diverse questions. First, Jackie Gleason, the late comedian.
 
-[02:17:51] Unknown Speaker 25:  
+[02:17:51] Unknown Speaker 24:  
 Yes.
 
 [02:17:52] Art Bell:  
@@ -2635,7 +2644,7 @@ Suppose that would be Tesla, California, right?
 [02:18:32] Caller 25 (Ed):  
 Yes, that's it. Was near Livermore, California.
 
-[02:18:36] Unknown Speaker 26:  
+[02:18:36] Unknown Speaker 25:  
 Huh.
 
 [02:18:37] Caller 25 (Ed):  
@@ -2773,7 +2782,7 @@ Yes, but
 [02:25:00] Caller 28:  
 Even
 
-[02:25:01] Unknown Speaker 27:  
+[02:25:01] Unknown Speaker 26:  
 Yes,
 
 [02:25:01] Caller 28:  
@@ -2869,7 +2878,7 @@ So it is not unreasonable to believe that there would be a creature that would s
 [02:27:14] Caller 28:  
 Well, yeah, that's true, and a lot do. But why would it suddenly appear now? You know,
 
-[02:27:18] Unknown Speaker 28:  
+[02:27:18] Unknown Speaker 27:  
 I mean. Well, I don't know.
 
 [02:27:20] Art Bell:  
@@ -2947,7 +2956,7 @@ Right. Well, yeah,
 [02:29:22] Art Bell:  
 I guess
 
-[02:29:22] Unknown Speaker 29:  
+[02:29:22] Unknown Speaker 28:  
 The
 
 [02:29:23] Caller 29:  
@@ -2980,7 +2989,7 @@ Right, and number two, and I'll hang up and listen to you. I was told to ask wha
 [02:29:52] Art Bell:  
 Well, it is very interesting, and that's a very difficult question. But I'll try and answer it in a nutshell. Arts parts were sent anonymously from Charleston, South Carolina, by a man who claims his father was on the retrieval team at Roswell, New Mexico, and he claims these parts are from a crashed extraterrestrial vehicle of some kind. We received them better than a half year ago, and we have been testing them all over the country in labs all over the country. We have a lot of anomalous results. As a matter of fact, right now we have got a video that you can get just by going up to my website. It will run on any 486 computer with a math co processor. You can download it. You can see the tests that were run at Redstone Arsenal down in Alabama, and they are completely anomalous, absolutely fascinating. We've had them at Carnegie in Washington. We've talked to rare metals manufacturers, and so far nobody knows what we've got. That's what we affectionately call art's parts. We'll be right back.
 
-[02:31:38] Unknown Speaker 30:  
+[02:31:38] Unknown Speaker 29:  
 Jesse Marcel
 
 [02:32:28] Art Bell:  
