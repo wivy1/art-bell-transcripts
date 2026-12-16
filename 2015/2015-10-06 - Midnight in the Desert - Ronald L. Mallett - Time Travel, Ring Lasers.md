@@ -270,7 +270,7 @@ Pretty much the same.
 Really? Well, okay.
 
 [00:45:21] Ronald L. Mallett:  
-Yeah, I mean, you know, really. I mean, the thing is, is that there's a probability that when you calculate, and it depends on what it is that you're talking about, the probability of, yeah, something strange could happen, but the probability of it is so low that they're not even thinking about it. Really, I mean, they're what they're hoping is that when they get the experiments, you know, seriously going again. That they might see evidence for these strings or these, you know, counterpart particles, these supersymmetric particles. I mean, that's what they're really, you know, interested in, and they're hoping that they'll be able to get the money and continue to have the money. It costs about a billion dollars a year to keep running that thing.
+Yeah, I mean, you know, really. I mean, the thing is, is that there's a probability that when you calculate, and it depends on what it is that you're talking about, the probability of, yeah, something strange could happen, but the probability of it is so low that they're not even thinking about it. Really, I mean, they're what they're hoping is that when they get the experiments, you know, seriously going again. That they might see evidence for these strings or these, you know, counterpart particles, these supersymmetric particles. I mean, that's what they're really, you know, interested in, and they're hoping that they'll be able to get the money and continue to have the money. It costs about $1 billion a year to keep running that thing.
 
 [00:46:06] Art Bell:  
 Oh yeah. Well, you know, when scientists have a choice to either push a button or not push a button.
@@ -448,7 +448,7 @@ But he's a part. He's a laser physicist. His name is Chandra Roychoudhuri.
 Yes.
 
 [01:07:06] Ronald L. Mallett:  
-And he's a research professor at UConn. And he became interested in my work and in and experimentally verifying my work. But just to do the feasibility study is going to cost a quarter of a million dollars, and that may sound like a lot, but it's actually you know minor when it comes to scientific experiments. And what we're looking at is trying to get the funding just to do that. And what happens is, is that people are dismayed because they think that well, this is going to lead immediately to a time machine. It's not. That's not the way real science happens.
+And he's a research professor at UConn. And he became interested in my work and in and experimentally verifying my work. But just to do the feasibility study is going to cost $250,000, and that may sound like a lot, but it's actually you know minor when it comes to scientific experiments. And what we're looking at is trying to get the funding just to do that. And what happens is, is that people are dismayed because they think that well, this is going to lead immediately to a time machine. It's not. That's not the way real science happens.
 
 [01:07:40] Art Bell:  
 Well, that would not dismay me. I would be very excited about that. I would love to see that happen. And I should add that, since we're talking dollars here, yes, billion dollars is a lot of money. But I just read an article indicating the United States plans to spend a trillion dollars on updating our nuclear arms. So it's all relative, if you'll excuse the pun.
@@ -1274,7 +1274,7 @@ Yeah, it's the equation says two separate things. It's not just simply the energ
 And he's going to need how much money to begin to prove application?
 
 [02:18:36] Ronald L. Mallett:  
-As I said, we have to have at least a quarter of a million dollars for the feasibility study, and then that will determine exactly how much we need for the actual experiments.
+As I said, we have to have at least $250,000 for the feasibility study, and then that will determine exactly how much we need for the actual experiments.
 
 [02:18:46] Art Bell:  
 Well, that seems within reason. Hi there, you're on the air with Professor Mallett.
