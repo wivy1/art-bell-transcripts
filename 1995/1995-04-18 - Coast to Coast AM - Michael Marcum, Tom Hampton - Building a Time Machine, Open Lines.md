@@ -3089,7 +3089,7 @@ I am not necessarily a Greenpeaceer.
 Well, you sound like a Greenpeaceer.
 
 [02:17:21] Caller 27:  
-I am. I see someone that that typifies somebody like me as a Greenpeaceer.
+I am not. I see someone that that typifies somebody like me as a Greenpeaceer.
 
 [02:17:27] Art Bell:  
 A tree hugger.
@@ -3751,7 +3751,7 @@ Yeah. I don't know how long you've been, but when we got home here, you were, an
 Oh, he hasn't been on this morning, has he?
 
 [02:42:29] Caller 34:  
-Oh, no, I don't think so. And Charlie, and, and Leonard, and, you know, it's just fun to hear them, even though I don't always agree with what they say. I think Leonard has things pretty right because I think he reads his Bible a lot, and too screwed up by-
+Oh, no, I don't think so. And Charlie, and, and Leonard, and, you know, it's just fun to hear them, even though I don't always agree with what they say. I think Leonard has things pretty right because I think he reads his Bible a lot, and isn't too screwed up by-
 
 [02:42:47] Art Bell:  
 Well, he, he occasionally may go off the extremist edge a little bit.
