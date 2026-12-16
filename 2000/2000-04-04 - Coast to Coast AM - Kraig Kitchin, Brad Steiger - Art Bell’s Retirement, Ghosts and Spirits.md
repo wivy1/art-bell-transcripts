@@ -1349,7 +1349,10 @@ No, you present an interesting philosophical observation that doesn't. I find it
 They need not be non-sentient beings; they just don't necessarily have to be fully human beings. You know, they perform a role like a classroom. They fill a role for us to learn in.
 
 [01:43:50] Brad Steiger:  
-That's closer to what I'm talking about, and you know, that's closer. Your other observation, I suppose, in a sense, you know, they're the extras in a movie.
+That's closer to what I'm talking about, and you know, that's closer. Your other observation, I suppose, in a sense, you know.
+
+[01:43:58] Caller 6:  
+They're the extras in a movie.
 
 [01:43:59] Caller 6:  
 There you go; they're the extras,
