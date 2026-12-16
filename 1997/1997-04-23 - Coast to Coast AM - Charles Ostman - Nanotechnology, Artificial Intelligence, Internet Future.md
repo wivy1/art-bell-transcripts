@@ -1327,7 +1327,7 @@ Much better.
 That's great. Well, I wonder if we could use the nanotechnology to help clean up the mess we've already made, like little critters that could munch up oil spills?
 
 [01:45:46] Charles Ostman:  
-Absolutely, thank you. That's a very good question. And in fact, I have a. I should. I've got to confess to Ark if he warned me about this. I've got a whole bunch of friends out there who are listening right now. Many of them are serious web developers. For instance, I let me just throw a plug in. Long time friend of mine, a guy by the name of Bruce Neimer, started a thing called the Biota Project, of which I'm a member. We're actually growing plants online. We have this entire environment. In fact, it's going to be this huge trade show called Sea Grass, and you'll be able to
+Absolutely, thank you. That's a very good question. And in fact, I have a. I should. I've got to confess to Ark if he warned me about this. I've got a whole bunch of friends out there who are listening right now. Many of them are serious web developers. For instance, I let me just throw a plug in. Long time friend of mine, a guy by the name of Bruce Damer, started a thing called the Biota Project, of which I'm a member. We're actually growing plants online. We have this entire environment. In fact, it's going to be this huge trade show called Sea Grass, and you'll be able to
 
 [01:46:10] Art Bell:  
 See. Wait a minute. Wait a minute. You're growing plants online.
