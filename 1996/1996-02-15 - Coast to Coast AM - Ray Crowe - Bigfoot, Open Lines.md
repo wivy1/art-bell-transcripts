@@ -1709,10 +1709,10 @@ You're conservative.
 Yeah.
 
 [02:29:31] Caller 20 (Mike):  
-Okay. I'm
+Okay.
 
 [02:29:31] Art Bell:  
-Not a staunch Republican. As a matter of fact, if you want to know the truth, I consider there to be so little difference at the presidential level between Republicans and Democrats that that's as far as I'm willing to go. I'm a staunch economic conservative. I'm a social mixture. Right. Okay.
+I'm not a staunch Republican. As a matter of fact, if you want to know the truth, I consider there to be so little difference at the presidential level between Republicans and Democrats that that's as far as I'm willing to go. I'm a staunch economic conservative. I'm a social mixture. Right. Okay.
 
 [02:29:50] Caller 20 (Mike):  
 I understand. But you know, the president is really just a figurehead. I mean, he can veto things, but the Congress and is said overridden by two-thirds margin. It doesn't matter if he says no or not.
