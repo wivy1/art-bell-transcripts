@@ -22,61 +22,61 @@ Most of us have only seen the satellite photographs of this monstrous black, hor
 [00:04:36] Linda Moulton Howe:  
 That's right. By the middle of March, NASA satellite images clearly showed dark waters that at one point span an estimated 100 miles. You can see one of the NASA satellite images of this dark water, taken March 21st at my website `www.earthfiles.com`, along with images that have now been taken of some of the dead and dying coral and sponges in the area that this dark water passed through. Fishermen also noted that dead plants from the ocean floor seemed to rise up and follow the movement of the dark water through Florida Bay and the Keys. Fish seemed to turn away from the dark currents, and eventually scientists discovered that coral and sponges had died in certain channels where the dark waters had been. This past week, on March 28th, members of the scientific community met at the Florida Marine Research Institute in St. Petersburg to review data from some water samples that they had collected up to that point, and many more have been collected. And later on in the next half hour, I will be bringing a report hot off the presses that I got just about an hour ago. But on Thursday, their consensus was this: quote, "Discolored water is most likely due to a non-red tide algal bloom of coastal marine origin. The presence of a large amount of algae in the water can potentially cause problems for bottom organisms as the bloom decays." Unquote. The discolored area is now still observable in a region about 30 by 10 miles, and divers will be going down over the next couple of weeks into the dark waters to take more water samples. After this meeting, I interviewed Dr. Brian Keller, science coordinator for the Florida Keys National Marine Sanctuary in Marathon, Florida. The sanctuary is funded by NOAA, even though no single organism has been identified as the cause of the massive dark waters. Dr. Keller has a theory that the organism responsible is a species of diatom, which is a microscopic type of algae that gives off a kind of gold brown color. First, I asked Dr. Keller about the fishermen's first reports.
 
-[00:07:09] Brian Keller:  
+[00:07:09] Brian Keller (recording):  
 The observations that were coming in from commercial fishermen were water conditions unlike anything that they had ever seen in their time on the water. Dark appearing water, no sheen characteristic of an oil spill, no strong aroma that would be characteristic of red tide. At night, both boat propellers caused phosphorescence. There were sightings of large numbers of comb jellies in the water that can cause phosphorescence, as well as some of the types of phytoplankton can cause phosphorescence at night. They said they were seeing something like they had never seen before, a dark mass of water that fishes appeared to be avoiding, and that the fishes in the water appeared to be behaving unusually. They talked about stringy masses in the water column that could have been type of cyanobacteria that can form stringy looking growth forms in the water column. They collected water samples that have been sent to the Florida Marine Research Institute for analysis. Some of those samples have fairly large numbers of diatoms in them. More recent samples collected by the Mote Marine Laboratory just north of an area called Sugarloaf. Many of those samples had medium to high concentrations of a particular type of diatom. And so our thinking is that this may be a particularly massive and persistent bloom of algae.
 
-[00:09:13] Linda Moulton Howe:  
+[00:09:13] Linda Moulton Howe (recording):  
 And why blackness, and why such an unprecedented appearance to the fishermen?
 
-[00:09:20] Brian Keller:  
+[00:09:20] Brian Keller (recording):  
 Well, the blackness is apparent only in satellite imagery, and people on the water in what appears to be black in the satellite imagery appears a brownish, greenish brown there at the water surface. So we have some kind of a disconnect between the satellite imagery and the actual appearance of the water, which is more of a dark color, it's not black to the eye up close. And what's unusual is the size and persistence. And we can only speculate that there was more than the usual influx of nutrients that fed this bloom and enabled it to grow to such a massive size and to last as long as it has.
 
-[00:10:14] Linda Moulton Howe:  
+[00:10:14] Linda Moulton Howe (recording):  
 And those nutrients would fall into the category largely of fertilizers and pesticides.
 
-[00:10:20] Brian Keller:  
+[00:10:20] Brian Keller (recording):  
 Well, these actually come out of the system naturally. Part of the geology in that part of Florida, we have a shift from sediments the normal types of sands that are silica sands, into Florida Bay, which is all carbonate sands, and so the Shark River outfall can bring with it naturally occurring silicate. The agricultural areas are a long distance away from that part of Florida, and pass through a lot of wetlands vegetation. And the studies in the Everglades indicate that the agricultural nutrients pretty rapidly get taken up by the wetlands vegetation in what are called water conservation areas. And so it's unlikely that agricultural nutrients are going all the way across to the southwest coast of Florida.
 
-[00:11:14] Linda Moulton Howe:  
+[00:11:14] Linda Moulton Howe (recording):  
 And so you would say, right now, as an educated guess, that whatever fed this diatom bloom was some natural relationship between the silica and the other kind of sandy floor in those two waters.
 
-[00:11:34] Brian Keller:  
+[00:11:34] Brian Keller (recording):  
 That's correct, and we've had a very wet what normally would be our dry season from November until about April. We've had a very wet dry season that may be linked with what we think is a forthcoming El Nino event, and that could explain why more than the usual outflow came from Shark River, bringing these nutrients to feed the diatom bloom. But that's just a guess.
 
-[00:12:02] Linda Moulton Howe:  
+[00:12:02] Linda Moulton Howe (recording):  
 Is it definite that it is the diatoms that are causing the blackness from the satellite, or could there be something else there mixed with the diatoms?
 
-[00:12:16] Brian Keller:  
+[00:12:16] Brian Keller (recording):  
 Again, looking at the water up close, it does not appear black. And but what can happen in these blooms is that there can be shifts in the types of algae that dominate the blooms, so that one type of algae will bloom and then die off and provide nutrients that feed yet another bloom, and that may have been the sequence in this case. In early January, Florida International University conducted one of its four time a year surveys out through the sanctuary waters out onto the southwest Florida shelf, and they saw a low salinity between the 10th and 13th of January, right in the area of the mouth of the Shark River that supports the notion of an outflow at that time. They saw an area of concentration of chlorophyll a, which is a photosynthetic pigment utilized by these algae, and they saw the highest concentrations of chlorophyll a that they've ever measured in these waters since 1995. They also saw a very high concentration of oxygen, which also supports the idea that this was a dense bloom of algae that generate large amounts of oxygen when they're photosynthesizing during the daytime. This was definitely not a dead zone. This was a very full of life zone at that time. And now two months later in March, we're seeing signs down here in the sanctuary that we still have large numbers of diatoms, but we're seeing dead diatoms, the skeletal material they leave behind. So it appears that the bloom is starting to age and dissipate.
 
-[00:14:14] Linda Moulton Howe:  
+[00:14:14] Linda Moulton Howe (recording):  
 Now there were reports that sponges and corals in a channel off of Key West were found dead at the height of the fishermen reporting the dark water.
 
-[00:14:26] Brian Keller:  
+[00:14:26] Brian Keller (recording):  
 Oh, that's correct. Those observations were made about a week ago by a very experienced diver who's an excellent natural history observer, and we have scientists from Marine Lab are going to that same site today to collect tissue samples for analysis, get some photographs and some video of what the community looks like, and possibly get some more quantitative data on what's happening there.
 
-[00:14:56] Linda Moulton Howe:  
+[00:14:56] Linda Moulton Howe (recording):  
 If the answer to all of this dark water is a diatom, why would a diatom, which is a plant, have the ability to kill sponges and corals?
 
-[00:15:09] Brian Keller:  
+[00:15:09] Brian Keller (recording):  
 Well, we're not sure that there is that linkage. We're not sure whether it's something associated with the bloom other than the diatom that is causing this effect. We had a massive sponge die-off in Florida Bay in the early 1990s that was associated with a different kind of algal bloom, with a cyanobacterial bloom. And there can be a combination of toxic effects. A lot of these microscopic plants carry nasty chemicals to try to prevent animals from eating them. There can also be physical clogging of filter feeders by huge quantities of these microscopic particles that can clog up the filtering apparatus of things like sponges. So we're not sure what's causing the die-offs that we've seen near Key West associated with this bloom, and we're hoping that the tissue samples that are being collected today and probably more in the future will give us some insight into what caused those die-offs.
 
-[00:16:16] Linda Moulton Howe:  
+[00:16:16] Linda Moulton Howe (recording):  
 Now, what is the current status from pilots or fishermen as we begin April in terms of how much of this discoloration is still being seen in the waters?
 
-[00:16:29] Brian Keller:  
+[00:16:29] Brian Keller (recording):  
 Well, we had another vessel from NOAA's Atlantic Oceanographic and Meteorological Laboratory in the vicinity of the bloom on Friday, and it did a cruise track along what's called the backcountry, which would be the northern edge of the Keys that are characterized by a lot of shallow water areas. And they saw these bloom conditions from an island known as Big Pine west to Key West, and that would cover a distance of approximately 30 miles. And they estimated that it extended approximately 10 miles to the north. This very brownish green water.
 
-[00:17:13] Linda Moulton Howe:  
+[00:17:13] Linda Moulton Howe (recording):  
 So it is still covering a large area.
 
-[00:17:15] Brian Keller:  
+[00:17:15] Brian Keller (recording):  
 That's correct. The underwater visibility is typically less than two feet in this kind of pea soupy appearing water. The divers that I've spoken to have experienced no adverse effects other than the limited visibility in the water. Again, there are areas where the bottom community appeared healthy and okay despite being immersed in this what appears to be very concentrated plankton bloom.
 
-[00:17:49] Linda Moulton Howe:  
+[00:17:49] Linda Moulton Howe (recording):  
 What is it about a bloom of something like a plant that naturally exists in the ocean that can become so dense that it can cause destruction of coral and destruction of sponges, and what makes that become a potential threat in the future?
 
-[00:18:14] Brian Keller:  
+[00:18:14] Brian Keller (recording):  
 A general issue in that regard for any such phenomenon is how much is due to human related causes and how much is truly natural. And in this particular bloom, I'm not sure that we're going to be able to develop a good answer for that.
 
 [00:18:35] Art Bell:  
@@ -103,37 +103,37 @@ That's right. And she was writing a report that will be put up at their website 
 [00:25:50] Art Bell:  
 Should be interesting.
 
-[00:25:54] Beverly Roberts:  
+[00:25:54] Beverly Roberts (recording):  
 It looks like we may have had over 30 samples. Some of those are clumped fairly close together, and that is over a period of time from March 8 to March 30th.
 
-[00:26:09] Linda Moulton Howe:  
+[00:26:09] Linda Moulton Howe (recording):  
 And of those, what seems to be the most dominant organism, plant, or otherwise that you found?
 
-[00:26:17] Beverly Roberts:  
+[00:26:17] Beverly Roberts (recording):  
 There isn't one.
 
-[00:26:18] Linda Moulton Howe:  
+[00:26:18] Linda Moulton Howe (recording):  
 There isn't a single dominant one.
 
-[00:26:22] Beverly Roberts:  
+[00:26:22] Beverly Roberts (recording):  
 Not really.
 
 [00:26:23] Art Bell:  
 What?
 
-[00:26:24] Beverly Roberts:  
+[00:26:24] Beverly Roberts (recording):  
 That's what I'm saying about our samples are giving us quite varied results in terms of phytoplankton. Samples collected from March 28 through the 30th in areas just north of the Keys indicate that a Florida red tide organism Karenia brevis is still present and apparently a very patchy distribution throughout that area. We have observations that the discoloration and actual textural variations along the surface are quite different within just a few nautical miles of one position and another recorded position, and we may not have good resolution of the what's causing this discoloration at this time, certainly and possibly for some time to come.
 
-[00:27:23] Linda Moulton Howe:  
+[00:27:23] Linda Moulton Howe (recording):  
 What about the issue of a diatom being present?
 
-[00:27:28] Beverly Roberts:  
+[00:27:28] Beverly Roberts (recording):  
 Diatoms are still being observed in the samples that are coming in. Not the same species in all occasions, and not always the dominant species. Diatoms are a typical component of along the West Florida Shelf, so it's not surprising to find them. I'm certain that they are part of the overall event that is being observed in Southwest Florida.
 
-[00:28:03] Linda Moulton Howe:  
+[00:28:03] Linda Moulton Howe (recording):  
 But that it is not clear right now what the mass of darkness that has been observed since January was specifically produced by.
 
-[00:28:16] Beverly Roberts:  
+[00:28:16] Beverly Roberts (recording):  
 It's uncertain what is the major component of the discoloration that's been reported since January. Our sampling at this point seems to indicate that there may be various causes involved with the entire area.
 
 [00:28:38] Linda Moulton Howe:  
