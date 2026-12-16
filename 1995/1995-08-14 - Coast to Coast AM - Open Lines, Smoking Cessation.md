@@ -34,7 +34,13 @@ The O.J. Simpson trial, the Fuhrman tapes. This is it, folks. It may be the bigg
 Art, regarding the execution story, is our government great or what? Signed, Pat. Yeah, I don't understand that, but oh well. Art, I think a winning ticket in '96 would be Buchanan and Alan Keyes, or maybe Buchanan and Linda Smith. I think the definition of an illegal drug ought to be, quote, "A substance one takes that can affect the person to the extent that he or she may harm another." End quote. Drug usage has gone way up since Clinton got into office. Now he only goes after cigarettes. Makes me wonder what the administration personnel smoke. Regards, Vince. And finally, Carson from Houston says, Art, don't you feel that terrorist actions are possibly encouraged, tolerated, or even committed by those in this country in order to impose tyrannical restrictions on our freedoms. Well, no, I don't. Actually, Carson, no, I don't. I think they are a threat to our freedom, but I don't think they're being encouraged in order to remove our freedom. I think that's going to be the end effect, though. And away we go west to the Rockies. You're on the air. Hi.
 
 [00:23:06] Caller 1 (Pete):  
-Hi there, Mr. Bell. Bing dong. This is Pete in Portland, Portland, Oregon. Yes. Where we conjugate our Latin. No more. No mo, no moths.
+Hi there, Mr. Bell. Bing dong. This is Pete in Portland, Portland, Oregon.
+
+[00:23:11] Art Bell:  
+Yes.
+
+[00:23:12] Caller 1 (Pete):  
+Where we conjugate our Latin. No more. No mo, no moths.
 
 [00:23:17] Caller 1 (Pete):  
 I've had enough of baseball already. Well, I thought that debate night was great. Is there some way you can work that into a regular thing?
