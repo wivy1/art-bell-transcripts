@@ -38,7 +38,7 @@ Wow!
 And then and
 
 [00:03:11] Art Bell:  
-So there's been a thing of throwing stuff down this hole for a long.
+So there's been a thing of throwing stuff down this hole for a long time.
 
 [00:03:14] Mel Waters:  
 Oh yeah, it's been going on, you know, for as long as the hole has been there, I assume.
