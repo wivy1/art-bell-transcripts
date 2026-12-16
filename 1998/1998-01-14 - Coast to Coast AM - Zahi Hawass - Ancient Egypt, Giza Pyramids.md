@@ -1013,7 +1013,13 @@ Yes.
 The front foot. Yes. I a little while back, I heard in the news that they were going to look for something under there.
 
 [01:20:59] Art Bell:  
-Well, that's we've been talking about that. We've been talking about this. It is, of course, the big controversy, and it's going to be, I guess, the big point of discussion on this cruise. Now, I am going to try and moderate, so I did not try and get too confrontational with you this morning, Doctor. But I am looking forward to moderating a very controversial time indeed, and I hope that nobody gets thrown into the sea.
+Well, that's we've been talking about that.
+
+[01:21:01] Zahi Hawass:  
+We've been talking about this.
+
+[01:21:04] Art Bell:  
+It is, of course, the big controversy, and it's going to be, I guess, the big point of discussion on this cruise. Now, I am going to try and moderate, so I did not try and get too confrontational with you this morning, Doctor. But I am looking forward to moderating a very controversial time indeed, and I hope that nobody gets thrown into the sea.
 
 [01:21:33] Zahi Hawass:  
 No, I believe it's going to be very interesting. But the most important thing that the truth, at least the people who will attend the conference, will hear by sight, and they will see most of our or all. I can't really talk about all the discovery that they made at Giza, but I mean the interesting stuff that they found that can help them in understanding more about the Giza plateau. And we hope, as I said from the beginning, that next year we hope that to make this debate in Egypt and people that can come by and see the pyramids and the Sphinx and the excavations.
