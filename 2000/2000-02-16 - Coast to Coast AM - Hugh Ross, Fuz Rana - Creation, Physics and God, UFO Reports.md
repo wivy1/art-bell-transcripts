@@ -1565,10 +1565,10 @@ In fact, molecules are impossible unless you live in a universe described by thr
 Of space.
 
 [02:38:29] Caller 11:  
-Okay, I have a theory called dialectical checks and balance, and you know, one thing happens as a result of another. So that if there's molecular expansion, that there has to be creation outside of a because one thing happens as a result of another. You know, I'm not denying
+Okay, I have a theory called dialectical checks and balance, and you know, one thing happens as a result of another. So that if there's molecular expansion, that there has to be creation outside of a because one thing happens as a result of another. You know,
 
 [02:38:50] Hugh Ross:  
-That there's creation beyond the ten spacetime dimensions. I'm simply saying that it's not molecular. It's not like atoms and molecules or planets and stars because those kinds of entities do require three very large, rapidly expanding dimensions of space. Otherwise, you get unstable orbits.
+I'm not denying that there's creation beyond the ten spacetime dimensions. I'm simply saying that it's not molecular. It's not like atoms and molecules or planets and stars because those kinds of entities do require three very large, rapidly expanding dimensions of space. Otherwise, you get unstable orbits.
 
 [02:39:11] Art Bell:  
 Aha, that would be true. Gentlemen, we are just about out of time, and I want to be able to roll over again for people who would like information. There is your website. We presently have a link, but if you would please give the website address again.
