@@ -1173,13 +1173,13 @@ Well put. I think maybe you touched on a way to explain all these things. I thin
 It's this quantum thing, I think, where two objects at different locales doesn't matter how far apart they are experience the same cellular change. It's really weird, and nobody knows how it happens. Does it have Spindrift? Well,
 
 [02:01:53] Bill Sweet:  
-Superluminal. Yeah, this is going to hopefully sort of something superluminal. Where they think that this idea that thought is and prayer and actions of no non locality are faster than the speed of light.
+Superluminal. Yeah, this is going to hopefully sort of something superluminal. Where they think that this idea that thought is and prayer and actions of no non locality are faster than the speed of life.
 
 [02:02:04] Art Bell:  
 Right.
 
 [02:02:04] Bill Sweet:  
-Speed of light. Well, speed of light. I think that was a good slip. Speed the faster than the speed of light. I think I'll keep that.
+Speed of life. Well, speed of life. I think that was a good slip. Speed the faster than the speed of life. I think I'll keep that.
 
 [02:02:10] Art Bell:  
 Okay.
