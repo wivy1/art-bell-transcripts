@@ -4629,16 +4629,16 @@ You
 Do. And on average, it might even be colder. But I have seen it just about well between now and about the middle of February, it can get down to fifty below in Anchorage. I've
 
 [05:19:03] Caller 44 (Bill):  
-Seen that. Well, it hasn't the last fifteen twenty years. I've lived in Anchorage since '67. February is the coldest. It's I can remember back in all the early '80s. It got down to twenty-five below in Anchorage. I remember fifty-four degrees below. Now I was outside of Anchorage, but why? Yes, not not that far out. Just on the. You were at Eagle at Eagle River or down in Gerwood, yes, you get. Yeah, well, that's not that's not very far out of town. No. All right. Well, listen. Do you have a prediction for us? I predict that your listening audience will double within the next year. Listening, that's that would be really something. I'm not sure there's that
+Seen that. Well, it hasn't the last fifteen twenty years. I've lived in Anchorage since '67. February is the coldest. It's I can remember back in all the early '80s. It got down to twenty-five below in Anchorage. I remember fifty-four degrees below. Now I was outside of Anchorage, but why? Yes, not not that far out. Just on the. You were at Eagle at Eagle River or down in Gerwood, yes, you get. Yeah, well, that's not that's not very far out of town. No.
 
-[05:19:47] Art Bell:  
-Many people
+[05:19:35] Art Bell:  
+All right. Well, listen. Do you have a prediction for us?
 
-[05:19:47] Caller 44 (Bill):  
-In the
+[05:19:38] Caller 44 (Bill):  
+I predict that your listening audience will double within the next year.
 
-[05:19:47] Art Bell:  
-World.
+[05:19:43] Art Bell:  
+Listening, that's that would be really something. I'm not sure there's that many people in the world.
 
 [05:19:49] Caller 44 (Bill):  
 Oh well. You produce a show that is right on, and really makes people think and question. It does do that. I hear a
@@ -4668,16 +4668,7 @@ Well, I'm. I tell you, two o'clock is a cutoff, Tom. For for the game. Oh, okay.
 Internet service provider will be Kmart when they offer it for
 
 [05:21:42] Art Bell:  
-Free. You
-
-[05:21:43] Art Bell:  
-Think they're going
-
-[05:21:44] Caller 45 (Tom):  
-To
-
-[05:21:44] Art Bell:  
-Do that?
+Free. You think they're going to do that?
 
 [05:21:45] Caller 45 (Tom):  
 Are. As a matter of fact, I know they're going to do it, and I think they're going to do very well. Believe it or not, it's going to be called BlueLight dot com.
@@ -4689,13 +4680,7 @@ You know what? I think there's going to be a lot of that, a lot of free service.
 Yeah, and I'm sure you have to answer questionnaires.
 
 [05:22:03] Art Bell:  
-Yeah. So you want
-
-[05:22:04] Caller 45 (Tom):  
-To
-
-[05:22:04] Art Bell:  
-Try this, huh?
+Yeah. So you want to try this, huh?
 
 [05:22:06] Caller 45 (Tom):  
 Yeah. I got one more thing want to tell you. I know you play that song Highwayman when Willie Nelson was on.
@@ -4740,13 +4725,7 @@ We're not done yet.
 You haven't won.
 
 [05:23:05] Art Bell:  
-You've got to get all the way through the CD
-
-[05:23:07] Caller 45 (Tom):  
-To
-
-[05:23:07] Art Bell:  
-Make it. Go ahead. All right, here we go. Oh, guys, it could be billion things. Let me see.
+You've got to get all the way through the CD to make it. Go ahead. All right, here we go. Oh, guys, it could be billion things. Let me see.
 
 [05:23:26] Art Bell:  
 Let me give it to you again. Let me give it to you. All right, that's a pretty big piece there. Okay, I want to say it's a little too fast, but is it like Bobby's girl? I want to be Bobby's girl. No, you know what it is. No. Do you? It was sung by. I'll give you a hint. It was sung by twins.
