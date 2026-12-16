@@ -1473,7 +1473,7 @@ Your
 Turn your radio off, please.
 
 [01:49:58] Caller 25:  
-Okay. I was just wondering if you had ever heard of a book called Angels Don't Play This Harp,
+Okay. I was just wondering if you had ever heard of a book called Angels Don't Play This HAARP,
 
 [01:50:06] Art Bell:  
 Authored by Doctor Nick Begich.
