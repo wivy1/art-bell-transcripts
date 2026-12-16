@@ -1534,13 +1534,13 @@ A film of sorts, and it's not like a film with actors and plot. It's more like s
 About a year. So that's what we can look for. So in other words, you don't really have anything you're selling.
 
 [02:39:03] Charles Ostman:  
-No, I publish a lot of articles. The one commercial plug, and I thank you for the opportunity. As a senior fellow for the Institute for Global Futures, we do provide strategic research. We publish newsletters. We publish reports, somewhat in the same way that maybe Gartner Group or Andersen Consulting and people without ill do what they do. We do what we do, and it was actually founded by Dr. James Canton, who in fact served on one of President Carter's Science Advisory Boards.
+No, I publish a lot of articles. The one commercial plug, and I thank you for the opportunity. As a senior fellow for the Institute for Global Futures, we do provide strategic research. We publish newsletters. We publish reports, somewhat in the same way that maybe Gartner Group or Andersen Consulting and people of that ilk do what they do. We do what we do, and it was actually founded by Dr. James Canton, who in fact served on one of President Carter's Science Advisory Boards.
 
 [02:39:29] Art Bell:  
 Okay, can they find their way to this through your website?
 
 [02:39:31] Charles Ostman:  
-Yes, there actually is a link in there. Now I have to apologize because of the biota server crash, a bunch of the pages got sort of scrambled, and we at the last nanosecond of the word sort of put all the pages back up on different servers. So there might be a couple of gaps in there, but there should be a reference for the Institute for Global Futures. It's here in San Francisco. There's a phone number. There's a website, and you're very welcome.
+Yes, there actually is a link in there. Now I have to apologize because of the biota server crash, a bunch of the pages got sort of scrambled, and we at the last nanosecond, as it were, sort of put all the pages back up on different servers. So there might be a couple of gaps in there, but there should be a reference for the Institute for Global Futures. It's here in San Francisco. There's a phone number. There's a website, and you're very welcome.
 
 [02:39:50] Art Bell:  
 All right, that's all on the website. It's linked on my website. Just go go to my website `www.artbell.com`. Look for the name Charles Ostman, and click, and you're on your way. Charles, it has been such a pleasure having you on the show.
