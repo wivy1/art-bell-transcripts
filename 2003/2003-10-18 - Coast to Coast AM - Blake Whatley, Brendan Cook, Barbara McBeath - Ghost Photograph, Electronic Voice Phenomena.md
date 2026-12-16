@@ -1147,7 +1147,7 @@ See it? Oh, now it changes. See it?
 [01:42:11] Art Bell:  
 Do you hear the acoustics in that, you all? Yes. Well, it's well, maybe it's wonderful. I don't know, but it's as though to achieve. I'm trying to think about this. To achieve that, it would have to be allowed. However,
 
-[01:42:32] Brendan Cook:  
+[01:42:32] Barbara McBeath:  
 We didn't hear it.
 
 [01:42:33] Art Bell:  
