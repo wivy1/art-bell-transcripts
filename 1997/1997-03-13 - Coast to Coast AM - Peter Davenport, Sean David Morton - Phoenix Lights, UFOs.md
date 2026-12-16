@@ -1211,19 +1211,22 @@ Oh, it's pretty good. Good, just getting a little colder again. this is a questi
 One of the reasons why in the Old Testament they were called prophets is because the word prophet actually meant teacher or singer of righteousness. The reason for that was because they the prophets used to have a backup band. And in the Middle East, these literally have sort of singers and dancers and people hitting timpani instruments as the the laws and the words were actually being actually being spoken. The reason prophets predicted the future the way that they did was because they were trying to teach the laws of creation, very much like I was talking about with the that everything was in multiplicatives of seven. You were supposed to do certain things, and and a prophet actually was predicting the future by telling people that if you don't if you if you do A B and C, then then X Y Z is going to follow. Does that make sense?
 
 [02:42:45] Art Bell:  
-I I oh okay I'm
+I, I...
 
 [02:42:47] Sean David Morton:  
-Sorry.
+Oh, okay, I'm sorry.
 
 [02:42:47] Art Bell:  
 No, he's he's here.
 
 [02:42:48] Sean David Morton:  
-Does it? I might have cut him off there. No, no, no, no. I'm
+Does it? I might have cut him off there.
+
+[02:42:50] Art Bell:  
+No, no, no, no.
 
 [02:42:51] Caller 4 (Jim):  
-Here. I'm just listening.
+I'm here. I'm just listening.
 
 [02:42:52] Sean David Morton:  
 Okay, the point behind prophecy was to show them that if you disobeyed the laws of creation, if you disobeyed certain moral laws and codes, that there were inevitable results. That they were in essence talking about the laws laws of karma, and that they could predict what was going to going to occur in the future by by showing people what had happened in the past. And of course, the the best example of this was Jonah, who went into the the city of Nineveh, which was which was doomed by Yahweh. And specifically, Jonah then preached to the people, and the people changed their ways and repented and and prayed and meditated, and and the city was not destroyed. and of course Jonah was made. He was made like the king of the town because people listened to what it is he had to say. Now the the forbidden knowledge that I think you're talking about is like I I used to do personal psychic readings for people, and I don't do them anymore. Specifically because I I do think that that that's the kind of knowledge. You know, it all gets obsessed with people that all they want to know about is is sex and money. I used to work on a psychic hotline for a while, and that's all anybody recalled about was sex and money. And I got so sick of talking about it because I was having visions that had more to do with the planets and more to do with with all of mankind in general. That I got tired of dealing with the petty trivia of what was going on. So I mean, I I do wrestle it as far far as forbidden knowledge goes, but at the same time, I also think that by biblically every single one of the prophets gave warnings of various things that were going to happen. One so that the faithful, the faithful could prepare, and another one so maybe those that were sort of on the edge might listen and change their ways and possibly avert the catastrophe.
