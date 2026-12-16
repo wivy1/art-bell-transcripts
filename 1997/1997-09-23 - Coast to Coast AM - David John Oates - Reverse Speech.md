@@ -584,7 +584,7 @@ Well, our world lives. We live in a world of illusions and lies and half truths 
 Well, you might want to check into what occurred to most of those fine men who signed the Declaration of Independence.
 
 [00:38:21] David John Oates:  
-Right, I know exactly what you're going to say, and that may be so, but I don't intend to stop. I mean, we've talked about this before, you know, and if a house fire is going to stop me, I don't know what else will. Will at this stage.
+Right, I know exactly what you're going to say, and that may be so, but I don't intend to stop. I mean, we've talked about this before, you know, and if a house fire isn't going to stop me, I don't know what else will. Will at this stage.
 
 [00:38:37] Art Bell:  
 Now, you did, of course, reverse the famous Area 51 caller who knocked my butt off the air.
