@@ -1579,10 +1579,10 @@ Very Aussie.
 Where are you?
 
 [01:44:17] Caller 4 (Will):  
-Newcastle in Australia,
+Newcastle in Australia, East Coast.
 
 [01:44:19] Art Bell:  
-East Coast. Good to have you.
+Good to have you.
 
 [01:44:21] Caller 4 (Will):  
 Yeah, good to be on. I've followed you for years and years, and yeah, great to get through.
