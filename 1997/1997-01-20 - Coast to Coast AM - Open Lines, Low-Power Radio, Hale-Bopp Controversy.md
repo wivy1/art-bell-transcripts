@@ -4002,7 +4002,13 @@ I've been listening too long, so I kind of need you to explain to me what exactl
 If you will tune in on the thirtieth, Ed Dames will do that for you, dear. But I certainly don't have time to do it right now. West of the Rockies, you're on the air. Hello.
 
 [03:12:38] Caller 56:  
-Hello. Hi. Hi. Yeah.
+Hello.
+
+[03:12:39] Art Bell:  
+Hi.
+
+[03:12:40] Caller 56:  
+Hi. Yeah.
 
 [03:12:44] Art Bell:  
 Yes, sir.
