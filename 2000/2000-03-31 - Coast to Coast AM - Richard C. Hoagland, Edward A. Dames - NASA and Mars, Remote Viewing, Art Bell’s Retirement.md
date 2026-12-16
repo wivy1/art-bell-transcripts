@@ -1278,19 +1278,19 @@ It's a two part answer. They're naturals. People have natural ability if they le
 [02:30:33] Art Bell:  
 All right, wildcard line, you're on the air with Major Ed Dames. Good morning.
 
-[02:30:37] Caller 13 (Tim):  
+[02:30:37] Caller 13 (Missing Learjet Tim):  
 Hey, good morning. It's Missing Learjet Tim from Cold Lake, Alberta. How you doing?
 
 [02:30:41] Art Bell:  
 Just fine, sir.
 
-[02:30:42] Caller 13 (Tim):  
+[02:30:42] Caller 13 (Missing Learjet Tim):  
 Hey, Ed, quick question here. We're just about at the top of the hour. That's good to hear you, boys. Yeah, yeah, good, good to talk to you. The, was talking to Ingo Swann. Where actually it was the questions and answers after he was on last night, and it's raining calves and cows. What's your take on that?
 
 [02:31:01] Art Bell:  
 What?
 
-[02:31:02] Caller 13 (Tim):  
+[02:31:02] Caller 13 (Missing Learjet Tim):  
 It's raining. All these cow mutilations are falling out of the skies. They're landing in trees.
 
 [02:31:08] Art Bell:  
