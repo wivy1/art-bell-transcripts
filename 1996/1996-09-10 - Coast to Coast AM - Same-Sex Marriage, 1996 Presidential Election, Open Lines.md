@@ -1119,19 +1119,19 @@ Okay,
 [01:33:51] Art Bell:  
 Thank you. Take care. Poor Bob Dole is not going to be allowed to use the Soul Man Dole Man song anymore. The Soul Man people are facing, or telling Bob Dole, he faces legal action if he continues to use that song. So they're probably not Republicans, I guess. So we can talk about whatever you wish. I'm having a terrible, terrible time talking about this gay marriage business. I got a fax from Sean, which is classic in Yucca Valley. It has to be a classic, he says. Hi, Art, Ross Perot, with his refusal to spend his own money, and now his choice of little-known economist Pat Choate as VP, has managed now to snatch political oblivion from the jaws of borderline viability. And I love that statement. The crop circle, which was said to be captured forming in nine seconds flat on videotape, is now on my web page in the form of a diagram of where the lights were, the crop circle itself, and all of the details on my web page now. In addition, the world or the shape of the world. You remember that thing I read that everybody loved so much. If there were a hundred people representing the world, that also is on my web page because so many people asked for it. So that too is there tonight, along with that newspaper article written by me, written by me. Ha ha! About me. You're going to love that. You've got to take a look at that. There is a new Courtney Brown website. The jump point to that for Thursday's show. You might want to take a look also on my web page. All of that is up there for you tonight, right now. It is www.artbell.com. com. Back to the phones west of the Rockies. You're on the air.
 
-[01:36:05] Caller 17:  
-Hi. Hi, Arbelle, the Italian stallion.
+[01:36:05] Caller 17 (Italian Stallion):  
+Hi. Hi, Art Bell, the Italian Stallion.
 
 [01:36:07] Art Bell:  
 Yes, sir.
 
-[01:36:07] Caller 17:  
+[01:36:07] Caller 17 (Italian Stallion):  
 The thing on the homo, the gay thing.
 
 [01:36:11] Art Bell:  
 Yes.
 
-[01:36:12] Caller 17:  
+[01:36:12] Caller 17 (Italian Stallion):  
 What is the percentage? Isn't it really low in the America? Isn't it like what of the American population? What is it? Three percent.
 
 [01:36:21] Art Bell:  
@@ -1140,55 +1140,55 @@ Well, they say two or three million gays.
 [01:36:23] Art Bell:  
 They say ten percent. And
 
-[01:36:25] Caller 17:  
+[01:36:25] Caller 17 (Italian Stallion):  
 Yeah, ten percent. Because I believe the heterosexuals, you know, there's a whole lot more of those, and seems like to me a majority would rule, wouldn't it? Or
 
 [01:36:34] Art Bell:  
 No.
 
-[01:36:36] Caller 17:  
+[01:36:36] Caller 17 (Italian Stallion):  
 And not only that.
 
 [01:36:37] Art Bell:  
 No, no, no, no. I mean, where do you get baloney like that? Well, I don't. No, hold it, hold it, hold it, hold it, hold it, hold it. Stop. Pause. That's not a good argument. I mean, if that argument works, then there are probably a lot more Catholics than other religions around, so the Catholics ought to rule. Or there are there are more people who are not Nazis than are Nazis, so then the Nazis ought not be allowed to march. Or we could go on and on and on. America is not about that. America is about a is is about freedom, supposedly.
 
-[01:37:12] Caller 17:  
+[01:37:12] Caller 17 (Italian Stallion):  
 Well, it's freedom, but marriage really was drawn up from the Bible and wasn't it? I mean,
 
 [01:37:17] Art Bell:  
 Well, that's a different argument. Yeah, that's a different argument.
 
-[01:37:20] Caller 17:  
+[01:37:20] Caller 17 (Italian Stallion):  
 I mean, husband means house, been to protect, provide, and and you know protect your wife and do everything in harmony. But you know, far I think, it's a threat to creation. It's a health issue.
 
 [01:37:35] Art Bell:  
 Creation?
 
-[01:37:36] Caller 17:  
+[01:37:36] Caller 17 (Italian Stallion):  
 Yep. It's a if everyone started doing what everybody and teaching, you know, daddy does this, sleeps with daddy. I mean, books are coming all out like that. I mean, it's going to really ruin our societies. I mean, I'm not bashing them, but I, you know, I respect them. I'm friends with them, and you know, I have a lot of friends that are that way. But far as you know, marriage-that's that's a whole different. Most people, according to Doctor D. James Kennedy, I mean, most gay people go back to heterosexual. Eighty percent of them go back to the other way.
 
 [01:38:10] Art Bell:  
 No, that's absolutely wrong.
 
-[01:38:12] Caller 17:  
+[01:38:12] Caller 17 (Italian Stallion):  
 Oh, that you know, that's what you know.
 
 [01:38:14] Art Bell:  
 No, that's absolutely
 
-[01:38:15] Caller 17:  
+[01:38:15] Caller 17 (Italian Stallion):  
 Wrong. The survey showed it. I mean,
 
 [01:38:16] Art Bell:  
 What survey?
 
-[01:38:19] Caller 17:  
+[01:38:19] Caller 17 (Italian Stallion):  
 The Christians people did a survey on
 
 [01:38:21] Art Bell:  
 That. Christian people did a survey. Well, they're wrong. Well, the doctor D J's garbage. I don't. I don't. I'm telling you, it's garbage.
 
-[01:38:28] Caller 17:  
+[01:38:28] Caller 17 (Italian Stallion):  
 But I mean, garbage. The practice. I mean, look at it. The help. Look, if they would have brought the health issue up,
 
 [01:38:33] Art Bell:  
