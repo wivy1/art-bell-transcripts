@@ -380,10 +380,22 @@ A break. There is one other somewhat negative possibility, though, Professor, an
 Yeah. The other flip side of this is that perhaps Type Zero civilizations are common like us, but they never make it to Type One. They self destruct. So when we have starships and visit these planets one day, we may see atmospheres that are radioactive, atmospheres that are super hot, atmospheres with germs in them, because they had warfare and they polluted their planet, and perhaps that's a warning that we are now on the verge of becoming Type One. We're making the historic transition, the first time in civilization, from one type to another type, and we may not make it.
 
 [01:04:59] Art Bell:  
-I, you know, at best, you're giving us fifty-fifty to make it to Type One now, and that's pretty good compared to what you were giving. Oh yeah, one in a hundred, right?
+I, you know, at best, you're giving us fifty-fifty to make it to Type One now, and that's pretty good compared to what you were giving.
 
-[01:05:10] Michio Kaku:  
-One in a hundred. So we certainly made progress, but I don't know. I mean, on a good day, I'm with you, fifty-fifty. On a bad day, no way. Yeah, but you know, look at the spread of democracy. I mean, you know, when I open the newspaper, I can't believe what's happening. People taking to the streets. I mean, people taking control over their own future. You know, I mean, this was unheard of during the Cold War. During the Cold War, the world was frozen solid. During the Cold War, right?
+[01:05:07] Michio Kaku:  
+Oh yeah.
+
+[01:05:08] Art Bell:  
+One in a hundred.
+
+[01:05:09] Michio Kaku:  
+Right.
+
+[01:05:10] Art Bell:  
+One in a hundred. So we certainly made progress, but I don't know. I mean, on a good day, I'm with you, fifty-fifty. On a bad day, no way.
+
+[01:05:19] Michio Kaku:  
+Yeah, but you know, look at the spread of democracy. I mean, you know, when I open the newspaper, I can't believe what's happening. People taking to the streets. I mean, people taking control over their own future. You know, I mean, this was unheard of during the Cold War. During the Cold War, the world was frozen solid. During the Cold War, right?
 
 [01:05:39] Art Bell:  
 It's true. We're a solid notch above that.
