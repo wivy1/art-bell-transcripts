@@ -546,10 +546,10 @@ Absolutely.
 I mean, not only for EVP, but you can document all the everything that we're doing that night. Everything. I mean, it just kind of all culminates into one little machine.
 
 [00:57:55] Art Bell:  
-Do you guys have other regular, everyday jobs? Yes, we
+Do you guys have other regular, everyday jobs?
 
 [00:58:00] Barbara McBeath:  
-Have to support this somehow.
+Yes, we have to support this somehow.
 
 [00:58:03] Art Bell:  
 Exactly. What kind of work do you do? I don't want to know where or anything, but what type work do you do in the in real life?
