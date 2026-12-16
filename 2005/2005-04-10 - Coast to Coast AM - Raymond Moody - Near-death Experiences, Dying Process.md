@@ -253,7 +253,7 @@ About the guns. You know, if they try to take our guns away, I've never committe
 Right. Well, you and many others, sir, that's right. I I know, and I don't think the American government is dumb enough to try to tell Americans to give up their guns. You might be able to get away with that in in Australia. You might be able to get away with that in other more socialist countries, but not here. Not Americans. No way. Now I know that it's occurred in in certain specific areas, New York City, for example, the San Francisco Bay Area, California, in general, some certain areas, but other than that, I think that any order for Americans to give up their guns would be met with walls of lead. First-time caller line, you're on the air. Hello.
 
 [00:36:21] Caller 9 (Courtney):  
-Yes. Hello, Art. Yes. Oh yeah. Thanks for taking my call. And Courtney in Mitchell, South Dakota, listening on 1490 KORN.
+Yes. Hello, Art. Yes. Oh yeah. Thanks for taking my call. I'm Courtney in Mitchell, South Dakota, listening on 1490 KORN.
 
 [00:36:30] Art Bell:  
 Happy to have you. What's up?
