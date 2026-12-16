@@ -1849,7 +1849,13 @@ I have had that dream before, but not recently.
 Okay, you mentioned the moon and this thing that was on the moon. It was shown to me that the moon was hollow, and so whatever it is that you were saying that you were shown in the spirit, I don't think it's on the surface. I think it's hollow.
 
 [02:27:29] Art Bell:  
-Did you know that the that NASA actually did some experiments with detonations of some sort on the moon and got all this ringing that was really weird? That they are you serious? Oh, I'm always serious about this sort of thing. Yes, they got a they could not explain.
+Did you know that the that NASA actually did some experiments with detonations of some sort on the moon and got all this ringing that was really weird? That they...
+
+[02:27:40] Caller 14:  
+Are you serious?
+
+[02:27:42] Art Bell:  
+Oh, I'm always serious about this sort of thing. Yes, they got a ringing they could not explain.
 
 [02:27:47] Caller 14:  
 Oh my God! And I was told in this dream because I was shown the moon and I was shown two halves of it. Now I don't know what this means, but I was told in the dream that the moon is split up in equal lateral eclipses. Whatever that means.
