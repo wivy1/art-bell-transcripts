@@ -2270,10 +2270,19 @@ Now if there weren't people out there screaming that a big problem was on the wa
 Well, I think probably the same thing happened in China and Russia and every place else where they didn't do anything. It worked.
 
 [02:37:01] Art Bell:  
-Well, you know, their computers are pretty backward compared to what we've got here, and I guess you can say that Y2K was a non-event. And certainly, in some respects, it was. But it would have been an event in this country, believe me, had they not spent the money. So, I guess you could say Gary should call and apologize for scaring people, but if it hadn't been for the Gary Norths, the Ed Yourdons, and frankly, people even at the Senate level, you may recall, screaming and yelling about what was coming if we don't move fast, something would have occurred. So there's several ways of looking at it, and I really don't think Gary feels apologetic about warning people about what would have happened. He was on that very early. West of the Rockies, you're on the air. Hi.
+Well, you know, their computers are pretty backward compared to what we've got here, and I guess you can say that Y2K was a non-event. And certainly, in some respects, it was. But it would have been an event in this country, believe me, had they not spent the money. So, I guess you could say Gary should call and apologize for scaring people, but if it hadn't been for the Gary Norths, the Ed Yourdons, and frankly, people even at the Senate level, you may recall, screaming and yelling about what was coming if we don't move fast, something would have occurred. So there's several ways of looking at it, and I really don't think Gary feels apologetic about warning people about what would have happened. He was on that very early. West of the Rockies, you're on the air.
 
-[02:38:02] Caller 10:  
-Hi. Hello. I was thinking about what you said about looking for a sign.
+[02:38:02] Peter Davenport:  
+Hi.
+
+[02:38:03] Caller 10:  
+Hi.
+
+[02:38:04] Art Bell:  
+Hello.
+
+[02:38:06] Caller 10:  
+I was thinking about what you said about looking for a sign.
 
 [02:38:10] Art Bell:  
 Yes.
