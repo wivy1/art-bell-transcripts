@@ -1400,7 +1400,7 @@ I mean, look at all the expats down there.
 Oh yeah.
 
 [01:55:19] Gerald Celente:  
-And by the way, when you're talking about Europe, let's look again at what's really going on economically and why we're saying there's going to be a great recession coming up. Two years ago, I was when I was in Europe. It was getting eighty-six cost me 86¢ to buy one euro. What does it cost today? About $1.25 to buy one euro. Who would have? I wouldn't have thought this would have happened. Matter of fact, we didn't forecast it. We had no idea that they would bring interest rates down to 45-year lows. Again, cheap dollars equals high gold. And matter of fact, there's a story that just moved over the wire a little while ago. The former prime minister or president of Malaysia had issued a statement saying that the Saudis and OPEC should peg their price of the oil. This is big news to gold, not dollars.
+And by the way, when you're talking about Europe, let's look again at what's really going on economically and why we're saying there's going to be a great recession coming up. Two years ago, I was when I was in Europe. I was getting 86, cost me 86¢ to buy one euro. What does it cost today? About $1.25 to buy one euro. Who would have? I wouldn't have thought this would have happened. Matter of fact, we didn't forecast it. We had no idea that they would bring interest rates down to 45-year lows. Again, cheap dollars equals high gold. And matter of fact, there's a story that just moved over the wire a little while ago. The former prime minister or president of Malaysia had issued a statement saying that the Saudis and OPEC should peg their price of the oil. This is big news to gold, not dollars.
 
 [01:56:19] Art Bell:  
 Wow.
@@ -1436,7 +1436,7 @@ Excuse me.
 Could it come to that?
 
 [01:56:49] Gerald Celente:  
-Yes. It could. Really, I don't know, but yes, it could if there is a big enough fallout. This, this, this. Look, the only reason gold prices pulled back from their fourth $430 high that they just hit recently is the G7 and the European Union are scrambling to prop up the dollar. You know, you go back. I've been following gold, by the way. This is how I got in the business since the mid-1970s when Jimmy Carter was president. I used to be a lobbyist down in Washington, and he and I was following the Iran. You know, I knew the history of Iran. You know how they had the SAVAK, the secret police, and the Shah. You know what a miserable cat this guy was.
+Yes. It could. Really, I don't know, but yes, it could if there is a big enough fallout. This, this, this. Look, the only reason gold prices pulled back from their $430 high that they just hit recently is the G7 and the European Union are scrambling to prop up the dollar. You know, you go back. I've been following gold, by the way. This is how I got in the business since the mid-1970s when Jimmy Carter was president. I used to be a lobbyist down in Washington, and he and I was following the Iran. You know, I knew the history of Iran. You know how they had the SAVAK, the secret police, and the Shah. You know what a miserable cat this guy was.
 
 [01:57:34] Art Bell:  
 You were a wait a minute. You were a lobbyist.
