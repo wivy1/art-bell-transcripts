@@ -1698,73 +1698,73 @@ Well, thanks for taking my call.
 [02:22:06] Art Bell:  
 You bet. Thanks for making it. Good to hear from the state of Maine, west of the Rockies. You're on the air. Good morning.
 
-[02:22:12] Caller 2 (Armadias):  
+[02:22:12] Caller 2 (Amadeus):  
 Yes. Good evening, Art.
 
 [02:22:13] Art Bell:  
 Hi.
 
-[02:22:14] Caller 2 (Armadias):  
-I'm a second time caller. My name is Armadias. Armadias.
+[02:22:14] Caller 2 (Amadeus):  
+I'm a second time caller. My name is Amadeus. Amadeus.
 
 [02:22:18] Art Bell:  
-Armadias. Armadias. Ama. Ama. A M A. Okay, I've got it now. Armadias.
+Armadias. Armadias. Ama. Ama. A M A. Okay, I've got it now. Amadeus.
 
-[02:22:24] Caller 2 (Armadias):  
+[02:22:24] Caller 2 (Amadeus):  
 You got it. I wanted to ask you if you are aware that at one time Nikola Tesla paid for Marconi to come over to the United States when he was doing a lot of experimentations in wireless transmission.
 
 [02:22:39] Art Bell:  
 Yes, I had heard that.
 
-[02:22:41] Caller 2 (Armadias):  
+[02:22:41] Caller 2 (Amadeus):  
 Yeah, and he put Marconi up, and Marconi took a lot of research notes from Nikola Tesla, and basically it was Nikola Tesla who invented the radio wireless transmissions, and Marconi took his ideas, brought them back to Europe, and patented that, patented them.
 
 [02:22:58] Art Bell:  
 I know. I know the whole controversy.
 
-[02:23:01] Caller 2 (Armadias):  
+[02:23:01] Caller 2 (Amadeus):  
 Yeah, it's not a controversy. It's documented.
 
 [02:23:03] Art Bell:  
 Well, it is a controversy, though. I mean, there are people who disagree with the stolen idea part of it.
 
-[02:23:13] Caller 2 (Armadias):  
+[02:23:13] Caller 2 (Amadeus):  
 Well, Nikola Tesla had nothing for money, and he also didn't care who got credit for what. All he cared about was for the sure that creations would be for the betterment of humanity,
 
 [02:23:22] Art Bell:  
 The science, yes,
 
-[02:23:23] Caller 2 (Armadias):  
+[02:23:23] Caller 2 (Amadeus):  
 Yeah, and for the betterment of humanity in general, not just science.
 
 [02:23:26] Art Bell:  
 Well, we have no way of, I have no way of absolutely knowing. Certainly Marconi made great contributions.
 
-[02:23:36] Caller 2 (Armadias):  
+[02:23:36] Caller 2 (Amadeus):  
 Yes,
 
 [02:23:36] Art Bell:  
 There's no question about it. I mean, for example, sir, right now in America, we are the innovators. We are still the innovators in a lot of electronic advances, and you know, the Japanese frequently take that which we invent and they make practical use of it and market it. So there's genius in all kinds of categories.
 
-[02:24:02] Caller 2 (Armadias):  
+[02:24:02] Caller 2 (Amadeus):  
 Yeah, I had never heard of Nikola Tesla until I stumbled in a bookstore out here in Los. I'm calling from Beverly Hills.
 
 [02:24:10] Art Bell:  
 Right.
 
-[02:24:11] Caller 2 (Armadias):  
+[02:24:11] Caller 2 (Amadeus):  
 Los Angeles is a bookstore called the Bodhi Tree, and I stumbled upon these books on Nikola Tesla, all of these biographies, and he also has a very small.
 
 [02:24:22] Art Bell:  
 Oh, he's a fascinating guy. The only problem with Tesla is that there has grown a legend around Tesla, and it's getting rather difficult to separate reality from myth. You know, in other words, there was a lot. There's a lot over the years that has built up around Tesla that may not be true.
 
-[02:24:46] Caller 2 (Armadias):  
+[02:24:46] Caller 2 (Amadeus):  
 Well, you have to read his autobiography, which
 
 [02:24:49] Art Bell:  
 I've read it. I've read it. Oh, you did? Oh, sure. I've read a lot of books on Tesla, and he's incredibly impressive. Some of the things attributed to him, I think, are more myth than reality. That doesn't mean that he is not one of the world's greatest men, because he is.
 
-[02:25:06] Caller 2 (Armadias):  
+[02:25:06] Caller 2 (Amadeus):  
 Was. I'm glad to hear you say that because I was only taught about Edison in school. I never even heard about Nikola Tesla, and when I started to read the information, I just couldn't believe what I was reading. Well, I realized that that electromagnetical energy was present everywhere in the universe that God created. A perpetual motion machine.
 
 [02:25:25] Art Bell:  
