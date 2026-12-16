@@ -688,11 +688,8 @@ Eagle.
 [00:59:52] Art Bell:  
 Oh, eagle. Eagle. Yes.
 
-[00:59:54] Thunder Strikes:  
-Where
-
 [00:59:54] Art Bell:  
-The eagle, right?
+We're the eagle, right?
 
 [00:59:55] Thunder Strikes:  
 And
