@@ -213,7 +213,7 @@ Okay.
 It's a pretty wild place. It's actually to this day there's about a sixty to a hundred concrete igloo-like structures where they stored the explosives and these hazardous chemicals. But by the 1960s, this was a hangout for the local teenagers. So they were basically just cruising through this area one night, November 15, 1966, and suddenly near an old abandoned building known as the power plant, they saw this figure. And the description was, you know, six and a half, seven feet tall, giant bat-like wings coming out of his shoulders, and the giant red eyes. And of course, they saw this thing, and they were utterly terrified. They took off back towards town, and to their horror and chagrin, the Mothman actually took off straight off the ground, and that's significant, like a helicopter, and chased them all the way back to the town of Point Pleasant. It disappeared out of town, and they were so terrified that they went to the local sheriff's office and burst in and filed a report. And the sheriff, who was on duty, Deputy Dennis Hareford, was he actually knew the couple, the two young couples. Point Pleasant is a very small town, of course. Everyone knows everyone, and he knew them to be, you know, fairly upstanding and honest citizens, and thought that they were basically scared witless. So he, so they returned to the scene. They didn't see the Mothman, but they heard some strange noises, and you know that was it. That that kind of started the whole movement. The next night, there were hundreds of people out at the TNT area looking for Mothman, and another woman named Marcella Bennett, who was visiting some friends nearby the TNT area, claimed that the Mothman actually rose up behind her car when she got out of her car, causing her to collapse in a trance-like state and fall on top of her infant child. So those are the kind of the two seminal sightings of the Mothman that started the entire affair,
 
 [00:39:03] Art Bell:  
-Would the description? Do we see? Let's see. Is this Mothman? We've got a couple of drawings. I know on the site, and God, they're ugly. If you go to `ArtBell.com` and click on my guest information, we've got a couple of things here. I'm trying to figure out how such a creature. I mean, most everything we know that has wings takes gathering a little forward speed to get off the ground. They can't go straight up, or can they?
+Would the description? Do we see? Let's see. Is this Mothman? We've got a couple of drawings. I know on the site, and God, they're ugly. If you go to `artbell.com` and click on my guest information, we've got a couple of things here. I'm trying to figure out how such a creature. I mean, most everything we know that has wings takes gathering a little forward speed to get off the ground. They can't go straight up, or can they?
 
 [00:39:41] Ken Gerhard:  
 No, you're absolutely right. You have certain laws of physics and inertia and momentum and so forth that all flying creatures born on this earth typically have some type of forward thrust or movement.
@@ -282,7 +282,7 @@ Okay, we'll take a look. That's interesting. I'd like to see that for sure.
 Well, when you said harbinger, I couldn't resist. I've wondered for a long time what that is. All right, so I know you've got specific stories you can tell us about things that have affected people that you really think, you know, are real, really happened. Things that really happened. Any cases, and we've got the time. So if you've got some good cases, lay them on us.
 
 [00:49:15] Ken Gerhard:  
-Well, there's some classic cases out that are pretty creepy and honestly very frightening. For example, in 1956, at a place called Falls City, Nebraska, a gentleman, a farmer who used a pseudonym, John Hanks, when he actually reported the event. Obviously, didn't want to be exposed. But according to this gentleman, this farmer, he encountered a being while working out in his field one day, and this thing basically overflew him at a height of about 15 feet. And the description is pretty chilling. He said that this figure who had a human like form would have been about nine feet tall.
+Well, there's some classic cases, Art, that are pretty creepy and honestly very frightening. For example, in 1956, at a place called Falls City, Nebraska, a gentleman, a farmer who used a pseudonym, John Hanks, when he actually reported the event. Obviously, didn't want to be exposed. But according to this gentleman, this farmer, he encountered a being while working out in his field one day, and this thing basically overflew him at a height of about 15 feet. And the description is pretty chilling. He said that this figure who had a human like form would have been about nine feet tall.
 
 [00:49:53] Art Bell:  
 Wow.
@@ -340,7 +340,7 @@ Well, that's one of the questions I get asked the most because there seem to be 
 Right.
 
 [00:57:28] Ken Gerhard:  
-So it's a vampire-like creature, and of course, the initial descriptions that came out of Puerto Rico and other Latin American countries described this kind of a gargoyle-type creature, bipedal with reptilian quality and giant eyes. Right.
+So it's a vampire-like creature, and of course, the initial descriptions that came out of Puerto Rico and other Latin American countries describe this kind of a gargoyle-type creature, bipedal with a reptilian quality and giant eyes. Right.
 
 [00:57:43] Art Bell:  
 Right.
@@ -480,7 +480,7 @@ I'd just like to give a quick shout out to the people I'm listening to with over
 Slash X?
 
 [01:20:37] Caller 1:  
-Indeed. You'd rather- it's better you didn't. I have a comment and a question for your guest. Comment first in regards to why seems to be a lot of flying creature sightings or a lot of these sort of cryptozoological sightings in general in South America. Mexico is probably because you see, if you look at anthropologically, a lot of these places were sort of, dare I say, paganistic Catholics. Like if you look over in the Philippines, they were colonized by the Spanish.
+Indeed. You'd rather- it's better you didn't. I have a comment and a question for your guest. Comment first in regards to why it seems to be a lot of flying creature sightings or a lot of these sort of cryptozoological sightings in general in South America. Mexico is probably because you see, if you look at it anthropologically, a lot of these places were sort of, dare I say, paganistic Catholics. Like if you look over in the Philippines, they were colonized by the Spanish.
 
 [01:21:16] Art Bell:  
 True.
@@ -648,7 +648,7 @@ I wanted to share a quick story that I'm going to start out an experience I had 
 Okay, by all means.
 
 [01:36:42] Caller 4:  
-This happened approximately seven years ago, I was in my backyard with a group of friends, and my friend noticed at first how off in the distance in the sky, but very far away, towards we could barely see it. It appeared to be a human shape, but with something on its back, almost like a box type thing, and it was just like floating up in the air and like tumbling in the air, and we couldn't really tell what it was.
+This happened approximately seven years ago, I was in my backyard with a group of friends, and my friend noticed it first, off in the distance in the sky, but very far away, towards we could barely see it. It appeared to be a human shape, but with something on its back, almost like a box type thing, and it was just like floating up in the air and like tumbling in the air, and then we couldn't really tell what it was.
 
 [01:37:14] Art Bell:  
 Okay.
@@ -1170,7 +1170,7 @@ And it had like these very large yellow glowing eyes, and it had the two things 
 Any comments?
 
 [02:15:33] Ken Gerhard:  
-That is pretty remarkable. Well, you know, the first thing that kind of springs to mind is, you know, you said you're in Pennsylvania, and of course they have the great legends and sightings of something known as the Jersey Devil, which is primarily reported down in southern New Jersey, but there are some crossover accounts from Pennsylvania. Now, did you say you said this creature also had wings? Did you say
+That is pretty remarkable. Well, you know, the first thing that kind of springs to mind is, you know, you said you're in Pennsylvania, and of course they have the great legends and sightings of something known as the Jersey Devil, which is primarily reported down in southern New Jersey, but there are some crossover accounts from Pennsylvania. Now, did you say you said this creature also had wings? Did you say that?
 
 [02:15:57] Art Bell:  
 Actually, unless I'm mistaken, this caller is coming from Trenton, New Jersey, right?
@@ -1230,7 +1230,7 @@ Well, it also reminds me of something known as the Goat Man, and the Goat Man is
 Okay, let's go here on the phone. You're on the air.
 
 [02:18:13] Caller 14:  
-Hey, how you doing, gentlemen?
+Hey, how are you doing, gentlemen?
 
 [02:18:14] Art Bell:  
 Very well.
