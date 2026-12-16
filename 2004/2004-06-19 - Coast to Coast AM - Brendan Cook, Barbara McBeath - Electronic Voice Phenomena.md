@@ -1526,8 +1526,17 @@ Okay, we were in the same cemetery. The mosquitoes were so bad we just decided t
 [01:56:24] Art Bell:  
 All right, let's see what we've got.
 
+[01:56:26] Barbara McBeath (recording):  
+You don't have to worry about the rear.
+
+[01:56:26] Brendan Cook (recording):  
+All right.
+
+[01:56:26] Barbara McBeath (recording):  
+I'm watching your back.
+
 [01:56:26] EVP recording:  
-You don't have to worry about the rear. All right, I'm watching your back. Oh yeah. Oh yeah. Oh yeah. Oh yeah. Oh yeah.
+Oh yeah. Oh yeah. Oh yeah. Oh yeah. Oh yeah.
 
 [01:56:42] Art Bell:  
 Well, that's in a that's in their car. See, so I don't know. We've got two things going on here. One, we've got spirits that apparently want to stay by their graves or their place of resting. Ah, but on the other hand, they're getting in the car and they're going home with you sometimes, and certainly in the car at this moment, I would say, right?
@@ -1538,8 +1547,14 @@ Yes.
 [01:57:11] Art Bell:  
 Ah. Okay. One more time.
 
-[01:57:18] EVP recording:  
-You don't have to worry about the rear. All right. I'm watching your back.
+[01:57:18] Barbara McBeath (recording):  
+You don't have to worry about the rear.
+
+[01:57:18] Brendan Cook (recording):  
+All right.
+
+[01:57:18] Barbara McBeath (recording):  
+I'm watching your back.
 
 [01:57:32] Art Bell:  
 That's very clear. When you do the two replays, in other words, you give me everything in context on tape first, and then you replay what was said by the entity, and you appear to increase the volume. Is that all you do?
