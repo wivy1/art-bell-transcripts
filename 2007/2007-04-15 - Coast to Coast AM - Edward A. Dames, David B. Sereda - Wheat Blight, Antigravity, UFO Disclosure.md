@@ -1092,7 +1092,7 @@ Yeah, I have that in my film. And the interesting thing about that saucer is it'
 David, we are out of time. What about your film? When is it available? Are all four parts now available, or what?
 
 [02:35:53] David B. Sereda:  
-All four parts are being delivered this week to the duplicating house, so we're taking orders now. We should start shipping in a couple of weeks. So `fromheretoandromeda.com` is where you can order the film. And it's four hours long. There's a lot of material here. It's all shot in high definition. It's beautiful quality. Lots of graphics and incredible interviews. Robert Thurman, Tibetan Book of the Dead translator for the Dalai Lama, is in the film. David Phelps, professor of psychology at Santa Monica College, Boyd Bushman.
+All four parts are being delivered this week to the duplicating house, so we're taking orders now. We should start shipping in a couple of weeks. So `fromheretoandromeda.com` is where you can order the film. And it's four hours long. There's a lot of material here. It's all shot in high definition. It's beautiful quality. Lots of graphics and incredible interviews. Robert Thurman, Tibetan Book of the Dead translator for the Dalai Lama, is in the film. David Phillips, professor of psychology at Santa Monica College, Boyd Bushman.
 
 [02:36:24] Art Bell:  
 All right, we've got to hold it there, David. Thank you, my friend. All right, incredible program. Good night.
