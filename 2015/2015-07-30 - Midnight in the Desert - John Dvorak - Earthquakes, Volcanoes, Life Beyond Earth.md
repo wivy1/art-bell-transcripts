@@ -193,7 +193,7 @@ Is that good or bad? Well, I mean, it's good immediately, as of the now.
 It's all in one's perspective about good or bad. It's nature. And my philosophy is, I accept nature on its terms, because I really don't have a choice. First of all.
 
 [00:17:15] Art Bell:  
-Okay, well, let me reframe the question. It's been quiet. It's been so silent. But somehow, under the ground, I have this mental picture of two things pressed up against each other, trying to move, trying harder to move, trying harder to move, and they've been trying for a while now. And then when they do move, they're really going to boogie.
+Okay, well, let me reframe the question. It's been quiescent. It's been so silent. But somehow, under the ground, I have this mental picture of two things pressed up against each other, trying to move, trying harder to move, trying harder to move, and they've been trying for a while now. And then when they do move, they're really going to boogie.
 
 [00:17:36] John Dvorak:  
 Well, that's right. And the two things which are pushing against each other, I think most people are familiar with the tectonic plates.
@@ -223,7 +223,7 @@ Well, you may go ahead.
 From about 1840, you know, when the first records are kept. So, from about 1840 to 1906, there were about 15 magnitude five and a half or larger earthquakes in California. That's 15 over a period of about 70 years. The next 70 years, there was only one, and in the last 35 years, I think there's been five, and so it was really quiet throughout most of the 20th century. And we are getting an increase of magnitude five and a half and larger earthquakes, but we still aren't up to the sevens and eights.
 
 [00:19:27] Art Bell:  
-And even worse, I guess is it Oh, before again the movie. Is it? What is the largest earthquake possible?
+And even worse, I guess. Is it possible? Oh, again, the movie. Is it? What is the largest earthquake possible?
 
 [00:19:36] John Dvorak:  
 Well, the largest one on the planet would be somewhere in the mid-nines, like what happened in Japan,
@@ -963,7 +963,7 @@ It's it certainly is on my list of favorite planets. But you hit it on the head.
 Huh.
 
 [01:05:14] John Dvorak:  
-Or even on the interior, the sun. We know a surprisingly great detail of what's happening inside the sun. The other thing is the most geologically active part of planet Earth is not on the surface. It's thousands of miles beneath our feet. The Earth is like an onion. There's a core, and that's mostly made out of iron and nickel. There's an inner core that's solid, an outer core that's liquid, and then as you learn in grade school, the mantle that's made out of a what we call just a rocky material. And actually, the most geologically active part, that is where most of the chemical changes are occurring are actually between the core and the mantle. It's not on the surface.
+Or even on the interior of the sun. We know a surprisingly great detail of what's happening inside the sun. The other thing is the most geologically active part of planet Earth is not on the surface. It's thousands of miles beneath our feet. The Earth is like an onion. There's a core, and that's mostly made out of iron and nickel. There's an inner core that's solid, an outer core that's liquid, and then as you learn in grade school, the mantle that's made out of a what we call just a rocky material. And actually, the most geologically active part, that is where most of the chemical changes are occurring are actually between the core and the mantle. It's not on the surface.
 
 [01:06:06] Art Bell:  
 And what's going on between the core and the mantle?
@@ -975,7 +975,7 @@ Well, it's the chemistry. The core right there is very hot liquid iron nickel.
 Do we really know all this for sure? I mean, iron and then okay.
 
 [01:06:22] John Dvorak:  
-There, there's it's clear that for a variety of reasons, we not only know it's iron and nickel, we also know it has a very small amount of sulfur in it. And escapes me what else, but we're very sure it's iron nickel.
+There, there's it's clear that for a variety of reasons, we not only know it's iron and nickel, we also know it has a very small amount of sulfur in it. And it escapes me what else, but we're very sure it's iron nickel.
 
 [01:06:38] Art Bell:  
 Okay, well it's not because we've been there because we haven't. So it must be instrumentation or magnetic measurements or what?
@@ -1128,7 +1128,7 @@ So, you know, you kind of explained the dynamics going on below our feet, but th
 Oh, there are many things. There are many things which we don't understand. Many things that are inconsistent that we're desperately trying to figure out.
 
 [01:16:04] Art Bell:  
-Okay. One other area that I want to get to. You know, we're going to eventually take calls here, but you are a scientist, and God, I love science. I absolutely love science. I understand that I can talk to you if I wish about the multiverse or the multiverse. Do you? Can we?
+Okay. One other area that I want to get to. You know, we're going to eventually take calls here, but you are a scientist, and God, I love science. I absolutely love science. I understand that I can talk to you if I wish about the multiverse or the multiverse theory. Can we?
 
 [01:16:24] John Dvorak:  
 Oh, sure. It'll be the big discovery of the 21st century.
@@ -1167,7 +1167,7 @@ Okay. Well, one of the most spectacular things we saw was the breakup of a comet
 Wow.
 
 [01:17:58] John Dvorak:  
-We saw a star flare in a nursery where stars are being born. We saw one flareup one night, and of course we look at like in the Andromeda galaxy, and we're able to see clusters of stars that sit there, and we and though we haven't seen it, we certainly have a lot of evidence of the gigantic black hole that sits right at the heart of the Milky Way.
+We saw a star flare up in a nursery where stars are being born. We saw one flareup one night, and of course we look at like in the Andromeda galaxy, and we're able to see clusters of stars that sit there, and we and though we haven't seen it, we certainly have a lot of evidence of the gigantic black hole that sits right at the heart of the Milky Way.
 
 [01:18:27] Art Bell:  
 I worry a bit about black holes.
@@ -1203,7 +1203,7 @@ And so you really wouldn't know what's going on here.
 So, you might actually not in, I guess in the physical sense you would die, right? You would die.
 
 [01:19:40] John Dvorak:  
-Oh well, yes. I mean our bodies, our atoms, and that's what happens to atoms. They break up and transmute and so forth.
+Oh well, yes. I mean our bodies are atoms, and that's what happens to atoms. They break up and transmute and so forth.
 
 [01:19:50] Art Bell:  
 All right, hold it right there, doctor. We'll be right back. This is Midnight in the Desert. I'm Art Bell.
@@ -1296,7 +1296,7 @@ Well, the big bang comes after.
 Really?
 
 [01:31:21] John Dvorak:  
-Yeah. What you and I know is the big bang is sort of the coasting that goes on after inflation. Exactly, what powers inflation isn't clear either, because we're getting down to where general relativity and quantum physics have to meet, and we still don't understand what those the way to put those together. As Brian Greene at Columbia University has said many times, the physicists have been playing a con game to everybody for 100 years.
+Yeah. What you and I know as the big bang is sort of the coasting that goes on after inflation. Exactly, what powers inflation isn't clear either, because we're getting down to where general relativity and quantum physics have to meet, and we still don't understand what those the way to put those together. As Brian Greene at Columbia University has said many times, the physicists have been playing a con game to everybody for 100 years.
 
 [01:31:55] Art Bell:  
 Really?
@@ -1398,7 +1398,7 @@ There's faith, and people. These are different components of culture that people
 Sure, sure there are. And there's it's interesting actually that the current pope seems to be kind of moving religion, perhaps more toward science ever so small steps at a time, and science sometimes moves toward you know the theory of how it all began, not in seven days, but nobody knows. I mean, there is that instant one second before the Big Bang, we have no idea what happened, right? Or do we?
 
 [01:38:32] John Dvorak:  
-Well, that's right. We have to- I forget what it is. We go down to ten to the minus twenty seconds and we know the physics to that point, but not before. One thing that has to be said is that as you establish truth in science that has changed over time. What was considered a way of getting scientific truth a hundred years ago is not the way that scientific truth is established today. So science the way we do it and the way we accept research and truth has changed over time.
+Well, that's right. We have to- I forget what it is. We go down to 10 to the minus 20 seconds and we know the physics to that point, but not before. One thing that has to be said is that as you establish truth in science that has changed over time. What was considered a way of getting scientific truth a hundred years ago is not the way that scientific truth is established today. So science the way we do it and the way we accept research and truth has changed over time.
 
 [01:39:05] Art Bell:  
 All right.
@@ -1896,7 +1896,7 @@ And they, I was well, it's loud to me every night.
 So you let me think they were birds this whole time.
 
 [02:11:04] John Dvorak:  
-You know, when you mentioned that the sun was going down, and I thought they were birds. Later on the show, as it got darker, I said, "No, those are frogs." And usually, I have a couple in the house, I don't have any in the house tonight. Those are all outside.
+You know, when you mentioned that the sun was going down, and I thought they were birds. Later on the show, as it got darker, I said, "No, those are frogs." And usually, I have a couple in the house, but I don't have any in the house tonight. Those are all outside.
 
 [02:11:19] Art Bell:  
 Okay. Frogs. Caller.
@@ -2318,7 +2318,7 @@ Well, I've enjoyed this greatly.
 Well, thank you. Is there a website, or can people look you up and find out more?
 
 [02:35:09] John Dvorak:  
-Ah, not yet. I'm going to. I'll have a website come up in about a month, because I just completed two books, and we'll describe that. One is about earthquakes, the other is about volcanoes.
+Ah, not yet. I'm going to. I'll have a website come up in about a month, because I just completed two books, and it'll describe that. One is about earthquakes, the other is about volcanoes.
 
 [02:35:21] Art Bell:  
 What is the name of your next book?
