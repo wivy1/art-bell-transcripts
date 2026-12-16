@@ -1670,7 +1670,7 @@ All right, tell us about that, please. But please don't quote from the Bible. Bu
 [02:38:07] Caller 6:  
 Well, his argument is basically against the Bible, so I'm wondering why.
 
-[02:38:11] Art Bell:  
+[02:38:11] Matthew Alper:  
 Well, it's against every Bible. It's not just the Christian Bible.
 
 [02:38:15] Matthew Alper:  
