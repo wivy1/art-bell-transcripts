@@ -1629,13 +1629,19 @@ So I have titled my talk very provocatively. For certain people, the Gods of Cyd
 The Gods of Cydonia,
 
 [02:26:56] Michael Heiser:  
-And that is an updated title too. The couple weeks,
+And that is an updated title too. The last couple of weeks.
 
 [02:27:01] Art Bell:  
-You just threw that in to totally plaster somebody. Oh my! Well, all right. It has been a pleasure having you both on. All right, you too. Good night.
+You just threw that in to totally plaster somebody. Oh my! Well, all right. It has been a pleasure having you both on. All right, you two. Good night.
 
 [02:27:12] Michael Heiser:  
-Good night, Mr. Bell. Thank you.
+Good night.
+
+[02:27:13] Richard C. Hoagland:  
+Good night, Mr. Bell.
+
+[02:27:14] Michael Heiser:  
+Thank you, Art.
 
 [02:27:15] Art Bell:  
 Yes. Good night. Well, what an intriguing, intriguing night, and a little taste of what I guess they're going to try to do. It's probably the question to be answered, and that is, of course, how the religious world-not just the Christians, but the entire religious world-would handle the news of, and I mean the hard news of an ET presence, and perhaps something even a little further that has to do with our roots and our beginnings, and all of that. Indeed, and a very non-trivial question.
