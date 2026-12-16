@@ -928,7 +928,7 @@ Now that's got to be a little painful.
 It really is. I'll have Alzheimer's one day because I won't have any more memory space left.
 
 [01:01:02] Art Bell:  
-Yeah, like Kelly in the old Married with Children, where one more bit of one more bit of information in this side of the brain, and something falls out on the other.
+Yeah, like Kelly in the old Married with Children, where one more bit of information in this side of the brain, and something falls out on the other.
 
 [01:01:13] Caller 15:  
 Oh yeah, that's hysterical. Yep, that's my brain. It is. It's bad. I can recall conversations from texts with my husband from five or six years ago, and he looks at me and goes, "I don't even remember that happening."
@@ -2191,7 +2191,7 @@ But this story-it happened to me when I was a teenager, and while sleeping one n
 Really? And how did you die?
 
 [02:02:58] Caller 32 (George):  
-In the dream began with me standing at the end of a at the end of a ship's plank, and I could see who I assume was the leader of the ship.
+In the dream began with me standing at the end of a ship's plank, and I could see who I assume was the leader of the ship.
 
 [02:03:13] Art Bell:  
 Oh man, you were made to walk the plank.
