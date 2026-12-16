@@ -14,7 +14,13 @@ Yeah. Yeah. This is Arnold from St. Paul.
 Hello, Arnold.
 
 [00:13:32] Caller 1 (Arnold):  
-Yeah, I wanted to ask a couple questions. First, the response on the thing about Japan. The reason why they're sending that up there is no doubt because they're tired of getting lies from the United States. They're trying to get what? They're tired of getting lies.
+Yeah, I wanted to ask a couple questions. First, the response on the thing about Japan. The reason why they're sending that up there is no doubt because they're tired of getting lies from the United States.
+
+[00:13:44] Art Bell:  
+They're trying to get what?
+
+[00:13:45] Caller 1 (Arnold):  
+They're tired of getting lies.
 
 [00:13:47] Art Bell:  
 Lies from the U.S. You mean from NASA?
