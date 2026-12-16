@@ -1060,13 +1060,13 @@ It sounds like you know how children sound when they're screaming, playing, runn
 [01:12:08] Art Bell:  
 All right, let's take a listen. Here we go.
 
-[01:12:11] Roger:  
+[01:12:11] Roger (recording):  
 Welcome anyone here to the hospital. We're back.
 
 [01:12:22] Art Bell:  
 Oh boy, that does sound like kids screaming, doesn't it? Particularly in context with, almost more when it's in context with what's being said than when you hear it individually. Let's hear it again.
 
-[01:12:37] Roger:  
+[01:12:37] Roger (recording):  
 Welcome anyone here to the hospital. We're back.
 
 [01:12:50] Art Bell:  
