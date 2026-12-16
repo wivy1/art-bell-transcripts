@@ -1817,7 +1817,7 @@ Yeah, we've never had anything really negative happen. I mean, you know, the wor
 Uh-huh. All right, we've got two more. We've got to do a lot of people want to talk to you, so let's do them. Number fifteen.
 
 [02:13:11] Barbara McBeath:  
-Okay, this one. The voice is going to be the very first thing you hear. It's a male voice, and it sounds like it says, "It's so cold." And then you will hear Brendan say, "See, I know Leanna was saying there was basins in some of the rooms, and that was the only thing she could think of that would have water.
+Okay, this one. The voice is going to be the very first thing you hear. It's a male voice, and it sounds like it says, "It's so cold." And then you will hear Brendan say, "See, I know Leanna was saying there was basins in some of the rooms, and that was the only thing she could think of that would have water."
 
 [02:13:33] Art Bell:  
 Okay, but the voice from the other side is saying it's so cold.
