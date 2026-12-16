@@ -2402,10 +2402,10 @@ Cassidy, Sean Cassidy. Anyway, what the story was about was that a rock star was
 So the rock star represented Earth, yes. And if he didn't defend us well, we would be wiped.
 
 [02:27:29] Caller 36 (Chris):  
-That's correct. And great. Against them was the Lord of Time, Melchizedek. Okay, and
+That's correct. And great. Against them was the Lord of Time, Melchizedek.
 
 [02:27:38] Art Bell:  
-Listen, I have a break coming up, so the Lord of Time says I've got to stop here. Do you want to hold?
+Okay, and listen, I have a break coming up, so the Lord of Time says I've got to stop here. Do you want to hold?
 
 [02:27:44] Caller 36 (Chris):  
 Sure.
