@@ -367,7 +367,7 @@ That would be us, all right. Coming up, all the way from Great Britain is Rupert
 Us.
 
 [00:46:38] Art Bell:  
-Well, his books are " The Presence of the Past," " Dogs That Know When Their Owners Are Coming Home." We sure have talked about that one, huh? And the sense of being stared at-an entire book about the sense of being stared at-and I think that's where I want to begin. Rupert, welcome to the program.
+Well, his books are " The Presence of the Past," " Dogs That Know When Their Owners Are Coming Home." We sure have talked about that one, huh? And *The Sense of Being Stared At*-an entire book about the sense of being stared at-and I think that's where I want to begin. Rupert, welcome to the program.
 
 [00:46:57] Rupert Sheldrake:  
 Hello.
