@@ -88,13 +88,13 @@ And because it's so extensive, covering kilometers, does it seem more likely to 
 Yeah, we think so. Yeah, and we're operating on that premise. Yeah,
 
 [00:12:37] Linda Moulton Howe (recording):  
-And that those pyramidal shapes on the side scan sonar are pretty much the shapes are pretty clear, aren't they? At least shapes are.
+And that those pyramidal shapes on the side scan sonar are pretty much the shapes are pretty clear, aren't they? At least shapes are clear.
 
 [00:12:50] Paul Weinzweig (recording):  
 Well, I wouldn't necessarily call them pyramids. I would just say that there are geometries and symmetries that suggest man-made structures.
 
 [00:13:03] Linda Moulton Howe (recording):  
-And the videotape will be conclusive, or the video images will be.
+And the videotape will be conclusive, or the video images will be conclusive.
 
 [00:13:07] Paul Weinzweig (recording):  
 Well, I think it would be for us, yes.
@@ -400,7 +400,7 @@ I have a little hum.
 I can hear a little hum on your phone.
 
 [00:50:53] Stephan A. Schwartz:  
-What could I?
+What could I do?
 
 [00:50:53] Art Bell:  
 Now I hear a lot of hum.
@@ -798,7 +798,7 @@ We will get a feedback presentation, and is something that has high numinosity, 
 And
 
 [01:23:27] Stephan A. Schwartz:  
-Yes, I think this could be worked out. Actually, it's quite an intriguing idea as a matter of.
+Yes, I think this could be worked out. Actually, it's quite an intriguing idea as a matter of fact.
 
 [01:23:30] Art Bell:  
 My poor email. I see it coming.
@@ -1160,7 +1160,7 @@ Last but not least, I don't know if you're familiar with the writings of H.P. Lo
 To some degree, yes.
 
 [02:09:44] Caller 1 (Stephan):  
-I just reading a short story of this a few weeks ago, and just rang a bell story about sunken city and elder gods dwelling at the bottom of the ocean, and all sorts of nasty things ensuing. I thought, you know, well, is this thing 2,200 feet under the water for a reason? And are we better off? We should leave it.
+I just reading a short story of his a few weeks ago, and just rang a bell story about sunken city and elder gods dwelling at the bottom of the ocean, and all sorts of nasty things ensuing. I thought, you know, well, is this thing 2,200 feet under the water for a reason? And are we better off? We should leave it.
 
 [02:10:07] Art Bell:  
 There are some things better not known, right?
@@ -1310,7 +1310,13 @@ Hi, Art. How are you doing?
 I'm fine. Where are you?
 
 [02:16:33] Caller 3:  
-I'm in Hollywood. Hollywood, California. Yes, sir. Yes, sir. Okay. Okay. I've been trying to get in touch with you, and about two weeks ago, when you were talking about the shadow people and everything.
+I'm in Hollywood.
+
+[02:16:35] Art Bell:  
+Hollywood, California.
+
+[02:16:37] Caller 3:  
+Yes, sir. Yes, sir. Okay. Okay. I've been trying to get in touch with you, and about two weeks ago, when you were talking about the shadow people and everything.
 
 [02:16:48] Art Bell:  
 Yes.
@@ -1484,7 +1490,7 @@ We still have missing people.
 Why do we still have missing people? Because we have many more missing people than we do remote viewers.
 
 [02:23:59] Caller 6:  
-Right, but the few remote viewers that we have wouldn't be millionaires if they're, you know, looking around for people.
+Right, but the few remote viewers that we have, wouldn't they be millionaires if they're, you know, looking around for people?
 
 [02:24:09] Art Bell:  
 I don't know if that's the way they tried to make their money. I'm sure they could do it, and they do look at murders and they do look at missing people. But look at the number of murders and missing people versus the number of remote viewers. It's ridiculous. They wouldn't stand a chance. So if your question was why do we have missing people, the answer is obvious. West of the Rockies, you're on the air. Hello.
@@ -2033,10 +2039,10 @@ Well, that's probably why it probably got dismissed in my mind if they were dest
 Yeah,
 
 [02:51:06] Art Bell:  
-But I don't even remember the taking, so that shows you how much I remember of it. Wow.
+But I don't even remember the taking, so that shows you how much I remember of it.
 
 [02:51:10] Caller 17:  
-Okay. Well, I just listened to it just yesterday.
+Wow. Okay. Well, I just listened to it just yesterday.
 
 [02:51:12] Art Bell:  
 Okay.
