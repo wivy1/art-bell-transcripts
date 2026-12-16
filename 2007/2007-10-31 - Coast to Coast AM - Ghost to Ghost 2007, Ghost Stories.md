@@ -1554,223 +1554,223 @@ Yeah.
 [02:20:07] Art Bell:  
 All right. Okay. Thank you very much. As I would do. You see, the lines are just chock full. Hundreds, thousands of people trying to call with ghost stories. Now, what do you make of that? So many people have seen so much. There's got to be something to it. East of the Rockies, you're on the air.
 
-[02:20:26] Caller 36:  
+[02:20:26] Caller 32:  
 Yeah, Art.
 
 [02:20:27] Art Bell:  
 Yes, sir.
 
-[02:20:28] Caller 36:  
+[02:20:28] Caller 32:  
 Yeah. Hey, we must have hung up on the phone, or something happened. I called earlier about my uncle passing away and all that.
 
 [02:20:37] Art Bell:  
 Okay.
 
-[02:20:38] Caller 36:  
+[02:20:38] Caller 32:  
 Well,
 
 [02:20:40] Art Bell:  
 Did we not get the end of the story, or what?
 
-[02:20:43] Caller 36:  
+[02:20:43] Caller 32:  
 Yeah, I wanted to tell you the end of the story. Well, well, the beginning of the story was that my brother and I were my uncle passed away, and we had to fly down to Indiana. And my uncle showed up in our bedroom. We heard him walking on our floor.
 
 [02:21:02] Art Bell:  
 Yeah, I recall.
 
-[02:21:04] Caller 36:  
+[02:21:04] Caller 32:  
 Okay. Well, anyway, to finish up the story, as my dad went downstairs and because he heard some ruckus going down there in the kitchen.
 
 [02:21:13] Art Bell:  
 Right.
 
-[02:21:14] Caller 36:  
+[02:21:14] Caller 32:  
 And the pots and pans were laying all over the floor, and my dad had seen some, you know, something, you know, go down the stairway, and then the pots and pans were all over the floor, and then later my dad told me that told us, you know, he saw Uncle and then my dad just passed away here a few years ago, and in my dream, and this is real weird, my dream, and I got two other brothers. We all had the same dream, and that night, then my dad passed away, and we dreamed that dad was up in heaven, and there was a big crowd below him, you know, thousands and thousands of people, and my uncle was up there to greet him, and my dad just looked so great, and he just had the biggest smile on his face, and he just twitched his eyes and nodded his head like.
 
 [02:22:20] Art Bell:  
 Okay, well, listen, we've got to hold it right there. I appreciate the recall, and I do recall that story, and so I guess the dream was sort of the end of that. Wild Card Line, you're on the air.
 
-[02:22:32] Caller 37 (Robert):  
+[02:22:32] Caller 36 (Robert):  
 Hi, Art. This is Robert calling from Little Rock. How you doing tonight?
 
 [02:22:35] Art Bell:  
 Hey, Robert.
 
-[02:22:36] Caller 37 (Robert):  
+[02:22:36] Caller 36 (Robert):  
 About ten years ago, I was in my apartment, and I was reading a book. Well, it was The Exorcist by William Peter Blatty, and it was around midnight on a Saturday night, and I had I have I had like a collection of comic book action figures, just kind of lined up on a shelf, you know, like Superman and Batman and so on. And one of them was Morbius, the Living Vampire, which is a good guy in the Marvel Comics Storylines, but he's a pretty sinister-looking character, and they were way up on a shelf above a set of dresser drawers. And so I'm reading the book, and it's midnight, and you know the room doesn't shake, a truck doesn't drive by, there wasn't like a gust of wind or anything, but the Morbius figure, and only that figure, plopped off the shelf and landed into an open drawer of underwear. At the time, it was, it's funny, you know, it's kind of weird, but you know, I don't know if maybe somebody was, you know, like if the spirits were trying to say anything about me, or you know, trying to be funny, but you know, at the time at twelve in the morning, especially when you're reading The Exorcist, it's a little creepy.
 
 [02:24:10] Art Bell:  
 Maybe Morbius just had a big fetish.
 
-[02:24:13] Caller 37 (Robert):  
+[02:24:13] Caller 36 (Robert):  
 Yeah, I guess.
 
 [02:24:15] Art Bell:  
 Thanks. Thanks. Anything more to it?
 
-[02:24:18] Caller 37 (Robert):  
+[02:24:18] Caller 36 (Robert):  
 No, that was
 
 [02:24:18] Art Bell:  
 It. That was it.
 
-[02:24:19] Caller 37 (Robert):  
+[02:24:19] Caller 36 (Robert):  
 Kind of weird.
 
 [02:24:20] Art Bell:  
 Okay, thank you very much for the call. And Wildcard Line, you're on the air.
 
-[02:24:24] Caller 38 (Andrew):  
+[02:24:24] Caller 37 (Andrew):  
 Hey, Art.
 
 [02:24:25] Art Bell:  
 Hello. Turn your radio off, please.
 
-[02:24:27] Caller 38 (Andrew):  
+[02:24:27] Caller 37 (Andrew):  
 Sorry about that. This is Andrew in Las Vegas.
 
 [02:24:29] Art Bell:  
 Yes, sir.
 
-[02:24:30] Caller 38 (Andrew):  
+[02:24:30] Caller 37 (Andrew):  
 Yeah, I was just I got this great story I got to tell you. We used to live in this old house. It's about fifty years old here in Las Vegas. And one night, my dad's like, " So, there's this guy Art Bell. He's doing this show called Coast to Coast, and you're doing Ghost to Ghost tonight. So it's the first time I ever listened to your show, and so it's about one o'clock in the morning. I got up to turn off the radio. I had a remote, so I clicked it. The radio turned off. Then turned right back on. Then clicked it again. Turned off. Turned right back on. This went on for a couple minutes. I went to the radio, pulled it out of the wall, and the other room, the radio turned on and dialed into Ghost to Ghost.
 
 [02:25:11] Art Bell:  
 That is the power of this program, sir.
 
-[02:25:13] Caller 38 (Andrew):  
+[02:25:13] Caller 37 (Andrew):  
 Yeah. So I was waiting to tell you that.
 
 [02:25:16] Art Bell:  
 That's a true
 
-[02:25:16] Caller 38 (Andrew):  
+[02:25:16] Caller 37 (Andrew):  
 Story. True story. And the next morning, I went in and I had that radio set to FM, and you guys are on AM, and it was changed to AM. So it really happened. So and it was off too.
 
 [02:25:28] Art Bell:  
 That's the power. I appreciate the call, sir. Thank you. Yes, indeed. The power. Wildcard line, you're on the air. Good morning.
 
-[02:25:36] Caller 39 (Alex):  
+[02:25:36] Caller 38 (Alex):  
 Morning, sir. How are you?
 
 [02:25:37] Art Bell:  
 I'm fine. Turn your radio off, please.
 
-[02:25:40] Caller 39 (Alex):  
+[02:25:40] Caller 38 (Alex):  
 Yeah. It's off.
 
 [02:25:42] Art Bell:  
 Okay.
 
-[02:25:43] Caller 39 (Alex):  
+[02:25:43] Caller 38 (Alex):  
 Hi, I'm Alex from Connecticut, and the story isn't actually about me, but I worked as an EMT, and I had a partner who. Grandmother lived in Waterbury, Connecticut, and there was one room in her house where everybody in his family, if they ever slept in there, had horrible nightmares, could never sleep, always had a problem, and his whole entire family kept saying he saw some guy walking around his grandmother's house. He'd never seen it. Whenever he stayed at her house and stayed in that room, got the best night's sleep of anywhere he ever slept. Slept like a rock. Well, one day he's at his house, a few towns away, and he's sleeping, and he in his dream, he wakes up and he sees this man, like turn of the century, turn of the century clothing, like a long waistcoat, top hat, and he's in his grandmother's house and sees this guy walking up the stairs to his grandmother's upstairs to his grandmother's bedrooms. She gets up and follows this guy, and as soon as he gets to the top of the stairs, hears this blood curdling scream and just bright white light, and he wakes up instantaneously. Well, the next day he's talking to his family, and none of his family ever told him what this guy looked like before, but some reason the family is just talking about what this ghost in his grandmother's house looks like, and turns out it looks exactly like this guy that he saw in his dream. Top of that, his grandmother had her bedroom remodeled. This room that everybody always had problems in, she had to stay in that room while her bedroom was being remodeled. Stayed there for a couple months while her bedroom was being remodeled, and she kept getting all these ailments while she was in that room, including at one point in time she got that flesh-eating bacteria. Oh my god! And was being treated, and started to get better, and then she goes sleeping in the room again, and it get worse again. As soon as she moved back into her bedroom after was remodeled, she never had any more problems.
 
 [02:27:44] Art Bell:  
 Boy, that's fascinating. I wonder if there really can be places that are bad, just literally bad places where not only do you not get a good night's sleep, but you get sick. Wildcard line, you're on the air.
 
-[02:27:59] Caller 40 (Jared):  
+[02:27:59] Caller 39 (Jared):  
 Oh, Art,
 
 [02:28:00] Art Bell:  
 Hello. Yes, sir.
 
-[02:28:02] Caller 40 (Jared):  
+[02:28:02] Caller 39 (Jared):  
 This is Jared. I'm right now. I'm just east of Dallas, and or Houston actually. And I thought I know you hate cell phones, but this one's about a cat, and I knew you'd enjoy this one. I lived in a 31 foot Bozaro trailer, and I had a cat. Live by myself in Bellingham, Washington, and I'd come home after work, and after locking my door, and the door would be open, and the cat would be out, and this went on for days. And I'd go on for a weekend. I'd come home, and I'll be darned if that door would be open. Nothing would be missing or stolen, but the cat would be out.
 
 [02:28:45] Art Bell:  
 So
 
-[02:28:46] Caller 40 (Jared):  
+[02:28:46] Caller 39 (Jared):  
 I figured, well, maybe that crazy cat is opening the door from the inside by getting up on the couch. So I fixed it so it absolutely could not do that. Well, I came home one night after work, and the door was closed. So I was thrilled about that, you know, because nothing like coming home and finding your darned house open for the world to get into. And but the cat was gone, and I was thinking, well, where in the world did that cat go? Well, those old travel trailers, they have a rear bathroom, and so you go to the bathroom, and there's twin beds on either side. I don't know if you know that kind of trailer, but there's these big drawers that pull out for your clothes and whatnot.
 
 [02:29:28] Art Bell:  
 And
 
-[02:29:29] Caller 40 (Jared):  
+[02:29:29] Caller 39 (Jared):  
 So anyway, so I'm looking for the cat, and I you know how you call a cat, you know. I hear this real faint meow sound, and I'm thinking, well, where in the world? And it sounds like it's coming down from underneath the trailer. So I go outside and get on my hands and knees, look into the trailer. Well, there's no cat there. And I go inside and I look into the couch and hear this faint meow noise. And so anyway, so I'm crawling on my hands and knees, if you can imagine, going from one end of that trailer to the other on the inside, and I finally get to where the twin beds are, and I hear this faint miaul sound. Well, I pull this drawer. Now there's some cavities underneath these beds. One side has a big water tank, and the other side has this hollow cavity where the fender well is. There is absolutely no way anything can get back in there. But here, I pull this big drawer out with all my clothes and everything. That's the only access point to that cavity back there, and that cat was back there, and it shot out of there like a shot, and it ran out the door, and it was gone for two days. But there was no way that cat could have got back in there. You have to physically pull this big giant drawer full of clothes out in order for any to get access back to that cavity back there, and that cat was back there.
 
 [02:30:52] Art Bell:  
 No, maybe that cat had powers that we can only wonder about. Cats are very strange, mystical creatures. It was once said, I believe, that the Egyptians worshipped cats, and cats have never forgotten that wild card line. You're on the air.
 
-[02:31:09] Caller 41:  
+[02:31:09] Caller 40:  
 Hi, Art. Thanks for having me on the program.
 
 [02:31:11] Art Bell:  
 Sure.
 
-[02:31:12] Caller 41:  
+[02:31:12] Caller 40:  
 My problem is that I'm possessed by three ghosts.
 
 [02:31:15] Art Bell:  
 You are possessed by three ghosts.
 
-[02:31:18] Caller 41:  
+[02:31:18] Caller 40:  
 Yes, I know who they are. They're famous people.
 
 [02:31:22] Art Bell:  
 And how do you know that?
 
-[02:31:25] Caller 41:  
+[02:31:25] Caller 40:  
 Because they told me. I called them. Really. I made a mistake.
 
 [02:31:31] Art Bell:  
 You, in other words, you called these three famous ghosts to you.
 
-[02:31:36] Caller 41:  
+[02:31:36] Caller 40:  
 Yes.
 
 [02:31:37] Art Bell:  
 Big mistake.
 
-[02:31:39] Caller 41:  
+[02:31:39] Caller 40:  
 Yes. They're evil witches.
 
 [02:31:43] Art Bell:  
 Really?
 
-[02:31:45] Caller 41:  
+[02:31:45] Caller 40:  
 Yes.
 
 [02:31:47] Art Bell:  
 And so, what are you going to do?
 
-[02:31:50] Caller 41:  
+[02:31:50] Caller 40:  
 Well, I know how to kill them.
 
 [02:31:53] Art Bell:  
 Or exorcise them.
 
-[02:31:56] Caller 41:  
+[02:31:56] Caller 40:  
 Well, I want to kill their ghost. What I want to do.
 
 [02:31:59] Art Bell:  
 How do you kill a ghost?
 
-[02:32:03] Caller 41:  
+[02:32:03] Caller 40:  
 Well, their names are Carlos Castaneda, Carol Tiggs, and Nuri Alexander. If everyone joins together and trying to bash them, we could win. Kill these predators.
 
 [02:32:18] Art Bell:  
 Gee whiz. Why do you think you? Well, you already told me. You called them. Why? Out of curiosity, why did you do that?
 
-[02:32:26] Caller 41:  
+[02:32:26] Caller 40:  
 Well, he's famous for his books, and he promised to help everybody who tried to approach him in going to the other world. But turns out they were predators. They were tricking everybody.
 
 [02:32:42] Art Bell:  
 You might want to see an exorcist. Actually, first time caller line. You're on the air.
 
-[02:32:47] Caller 42:  
+[02:32:47] Caller 41:  
 Hey, Art. I'm in. All right. Great. How you doing tonight?
 
 [02:32:50] Art Bell:  
 I'm just fine, sir. Don't have a lot of time here, so wait
 
-[02:32:53] Caller 42:  
+[02:32:53] Caller 41:  
 On us. Here we go. This is it. Okay. Wow. Okay. I'm escorting my this girlfriend of mine. She's a friend, and her boyfriend just died, and so we get there. I knew the guy, but not very well, so I leave her alone for a moment with you know there at the gravesite with the boyfriend, and I'm walking, and I come across this dug up grave that someone's going to be laid down to rest tomorrow, the next day. So I, crazy as it was, I was in my early twenties. I go, wow, you know, how would it feel to just lay down in something like this? So I jump in, you know, I jump in this thing right, and oh boy, and so that night, I'm in bed and this lady appears right, and she goes, you know, I really don't appreciate you laying where I'm going to be laid to rest, you know. In other words,
 
 [02:33:57] Art Bell:  
 Yes.
 
-[02:33:58] Caller 42:  
+[02:33:58] Caller 41:  
 Boy, oh boy, it scared me every day like that. I mean, it was something else. It was boy, you know. I guess I'm getting some payback because the thing is, after she was visiting her boyfriend, she and it was this was as it was getting dark too. You know, it was just getting starting to get dark when we went. Anyway, she starts to look for me right, and I hear her calling me, and I go, oh my gosh, what am I going to do, you know? And so I come up out of this hole, you know the hole there, and boy, she was scared to death. She saw me coming out of that hole, and it was something else. The boy, she turned really white. I felt so bad. She was so mad at me after that.
 
 [02:34:47] Art Bell:  
