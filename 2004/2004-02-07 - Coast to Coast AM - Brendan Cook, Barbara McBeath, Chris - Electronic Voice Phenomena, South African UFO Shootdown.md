@@ -1135,8 +1135,11 @@ And you hear her say, "I might want to put this up on the stairs," and then a wo
 [01:09:14] Art Bell:  
 Ah, okay.
 
+[01:09:15] Barbara McBeath (recording):  
+I might want to put it up on the stairs.
+
 [01:09:15] EVP Recording:  
-I might want to put it up on the stairs. Yep. To Evanston, move up there.
+Yep. To Evanston, move up there.
 
 [01:09:32] Art Bell:  
 That's pretty good. I hear the same thing, and I don't think it's just because you suggested it to me. To Evanston, move up there, is what it says. Any idea what she's referring to at all?
@@ -1177,8 +1180,11 @@ But other than that, I mean, we don't slow them down. We don't do anything like 
 [01:10:29] Art Bell:  
 One more time.
 
+[01:10:30] Barbara McBeath (recording):  
+I might want to put up on the stairs.
+
 [01:10:30] EVP Recording:  
-I might want to put up on the stairs. Oh well.
+Oh well.
 
 [01:10:45] Art Bell:  
 That is very odd, and it's very female, and but not necessarily related at all to what you were saying or doing or anything else, right? Correct. Correct. It must make you wonder sometimes if you're not just sort of tapping in on a conversation on the other side, some ongoing conversation, some little piece of it somehow comes wafting through.
@@ -1207,8 +1213,17 @@ And all of a sudden, it just like it just went. It died. Died. You know, for no 
 [01:12:21] Art Bell:  
 Lori pet the echoplasm. All right. Let's see if we hear that.
 
+[01:12:27] Brendan Cook (recording):  
+That was weird.
+
 [01:12:27] EVP Recording:  
-That was weird. Yeah. It would have just gone out suddenly. You didn't touch it, right? Huh. Lori pet the echoplasm. Ooh. Lori pet the echoplasm. Lori pet.
+Yeah.
+
+[01:12:27] Brendan Cook (recording):  
+It would have just gone out suddenly. You didn't touch it, right? Huh.
+
+[01:12:27] EVP Recording:  
+Lori pet the echoplasm. Ooh. Lori pet the echoplasm. Lori pet.
 
 [01:12:44] Art Bell:  
 Oh, see now that's pretty good. I like that one. Lori pet the echoplasma. Maybe echoplasmas are little creatures that run around on the other side.
@@ -1234,8 +1249,23 @@ I recorded a child's voice after I'd seen him in the mirror. Now that voice is u
 [01:13:22] Art Bell:  
 How interesting! One more time with feeling.
 
+[01:13:25] Brendan Cook (recording):  
+That was weird.
+
 [01:13:25] EVP Recording:  
-That was weird. Yeah. That would have just gone out suddenly. You didn't touch it, right? Uh huh. Huh. Lori pet the echoplasm. Lori pet the echoplasm. Lori pet the echoplasm.
+Yeah.
+
+[01:13:25] Brendan Cook (recording):  
+That would have just gone out suddenly. You didn't touch it, right?
+
+[01:13:25] EVP Recording:  
+Uh huh.
+
+[01:13:25] Brendan Cook (recording):  
+Huh.
+
+[01:13:25] EVP Recording:  
+Lori pet the echoplasm. Lori pet the echoplasm. Lori pet the echoplasm.
 
 [01:13:46] Art Bell:  
 The power of suggestion. Now, you know, you've told me that that should sound like Lori pet the echoplasm, but it does. It, you know, I wonder if I would have heard that without your suggestion. It sure, Lori, it sounds like Lori pet the echoplasm. So, I don't know. Sometimes, and that's the other thing that I get fast blasted and emailed about that, you know, there is the power of suggestion here that you're telling people what they will hear based on what you think it said, and I know you sit around as kind of a committee and decide what it is that was said. But I'm not sure how strong the power of suggestion is.
@@ -1459,7 +1489,7 @@ And I went in there, and as after she says this, as I'm walking away into that r
 [01:29:23] Art Bell:  
 All right, here we go.
 
-[01:29:28] EVP Recording:  
+[01:29:28] Barbara McBeath (recording):  
 Go in that room and see what kind of lead we pick up in that office that we use in the hall.
 
 [01:29:38] Art Bell:  
@@ -1477,8 +1507,11 @@ And we never allow children to be at an investigation with us.
 [01:30:05] Art Bell:  
 Well, I can fully understand that. One more time.
 
+[01:30:09] Barbara McBeath (recording):  
+Go in that room and see what kind of lead we pick up in that office that's in the hall.
+
 [01:30:09] EVP Recording:  
-Go in that room and see what kind of lead we pick up in that office that's in the hall. Hey, buddy.
+Hey, buddy.
 
 [01:30:17] Art Bell:  
 Child, child.
