@@ -13,31 +13,31 @@ Now, the next story, the story you're about to hear is, it's just amazing. It's 
 
 Now, when I say little, I'm talking about a 40-watt ham transmitter. Now, that's the same amount of power as a 40-watt electric bulb would give you. And here she is now. At this point, after tracking her for nearly 30 days, this morning, early in the early hours of this morning, I located Susan on ham radio, with her little 40-watt transmitter in her sailboat, probably about 200 miles from Hilo, Hawaii. That's where she's going to be stopping for a while. Hilo, Hawaii. Now, her call letters. My affiliate's going to love this in L.A. This 72-year-old lady's ham call letters are W7KFI Marine Mobile, W7KFI Marine Mobile. So, here's the deal. Susan and I managed to contact Susan, as I said in the early morning hours of this morning, and I recorded it for you, or at least a little piece of it. So, you know, in view of the fact that this is any time any 72-year-old lady gets out in the middle of the Pacific, that's big news by herself. So from that point of view, it's a pretty good story. Another is she has no other communications, just this little 40-watt output transmitter. And what you're about to hear is Susan Meckley, having made it away, most of the way toward Hawaii across the gigantic Pacific Ocean. Listen carefully. Here we go.
 
-[00:08:05] Susan Meckley:  
+[00:08:05] Susan Meckley (recording):  
 Well, let's see. I'm a 72-year-old great-grandmother. Been a lifelong ambition to take a boat and sail off into the Pacific, and I found that at this age I could no longer safely handle my 46-foot sailboat offshore. It just was too much boat for me, so I traded down to a 32-foot. And although this is like a little toy with not that much room on it, I can handle it. So I left Oakland, California, a couple of years ago, sailed down, spent two years cruising in Mexico all over, and now I have left Mexico, Puerto Vallarta, actually, and heading for Hilo. And I am told that if you do a circumnavigation, the Panama or Mexican mainland to Hilo is the longest open water passage. So far, it's been, I think, 31 or 32 days. I should be there in another two, two and a half days.
 
-[00:09:14] Art Bell:  
+[00:09:14] Art Bell (recording):  
 So, in other words, you're about 200 miles from Hilo, Hawaii.
 
-[00:09:17] Susan Meckley:  
+[00:09:17] Susan Meckley (recording):  
 Ah, that's right. Yeah, I'm on the 19th parallel. I'm just a little bit north of Hilo, so although I'm heading west, I've got a little bit of south component into it. I need a little bit of southing so that I can actually hit the harbor.
 
-[00:09:35] Art Bell:  
+[00:09:35] Art Bell (recording):  
 Okay. Well, how have sea conditions been? Have you run into any rough seas while you've been out there?
 
-[00:09:41] Susan Meckley:  
+[00:09:41] Susan Meckley (recording):  
 Well, the swells, the biggest swells I've run into have been those long rolling Pacific swells, maybe 18 to 20 feet. They didn't bother me. What gets me are the wind waves on top of the swells, and they get very confused. There have been a few times with say 25, 30-knot winds and 18- to 20-foot seas at night when it's been very, very frightening. The thing is, at night you cannot see the water. It's pitch black. The boat is bouncing around. The wind is shrieking through the rigging, and somewhere in the distance you can hear somebody screaming, " What the heck am I doing here?"
 
-[00:10:26] Art Bell:  
+[00:10:26] Art Bell (recording):  
 I'm sure that's right. Wow, that's quite an undertaking for somebody of your age, Susan. Why did you decide to do it? I mean, you had to know you'd be risking your life.
 
-[00:10:37] Susan Meckley:  
+[00:10:37] Susan Meckley (recording):  
 Well, The way I figured, I've done an awful lot of my life, far more than most people ever dream of doing, and most people never get to live their dream. And I don't know what I did correct in my life, but here I am, I'm living my dream, and I don't think it's all that dangerous. There are very few boats out here. You don't see. You hardly ever see anyone. I haven't seen another boat on radar, which is 24 miles for the last four or five days. The boat sails itself. I hooked up Martha. Martha is my wind vane, and Martha has been steering without a complaint all the way from Puerto Vallarta to here. So raise the sails, hook up your wind vane, and lean back.
 
-[00:11:32] Art Bell:  
+[00:11:32] Art Bell (recording):  
 All right, W7KFI Maritime Mobile, about 200 miles from Hawaii. This is W6OBB in Pahrump, Nevada. Very good. I'm glad I got a chance to chat with you, and I am recording this. So I guess you're looking forward to a shower and a good meal when you get to the islands, and then your plans are to stay there for some period of time. And then are you going to take off again, or have you rethought that, Susan? Over.
 
-[00:11:59] Susan Meckley:  
+[00:11:59] Susan Meckley (recording):  
 Well, I have rethought it, or as I said, re-thunk it. However, I'll probably spend a month or two months. I really can't say how long I'll be there, because Hawaii, I may stay there for quite a while. But by August first, I want to have left Hawaii and be heading for the Marshall Islands, about my next stop, and I expect six to eight months there, doing scuba diving and just laying back in a hammock and watching the world go by. From the Marshalls, I'm going to work my way down through the North Cooks. Then I've been talking to a man, the ham radio operator in the South Cooks. I'm going to go by and see him, and then on to American Samoa, and Apia, Samoa, I'm told, is a very nice place to live. And just working my way around, looking for a spot to live. If I don't find one in the islands, I'll end up back over in Phuket in Thailand. Over.
 
 [00:13:04] Art Bell:  
