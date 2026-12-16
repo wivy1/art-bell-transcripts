@@ -302,7 +302,7 @@ All right. Something can be deep, something can be wide, something can be high.
 Right.
 
 [00:18:17] Richard C. Hoagland:  
-Well, suppose there are unseen dimensions which cannot be seen with our current senses, but in fact can be modeled mathematically, and if you come up with the right amount of technology, might be detected with some kind of instrument, just as we can detect ghost particles at the subatomic level that you cannot hear, see, or taste or touch. That's what hyperdimensional physics is. It is a physics of the unseen, but not the unavailable or the uneffectable.
+Well, suppose there are unseen dimensions which cannot be seen with our current senses, but in fact can be modeled mathematically, and if you come up with the right amount of technology, might be detected with some kind of instrument, just as we can detect ghost particles at the subatomic level that you cannot hear, see, or taste or touch. That's what hyperdimensional physics is. It is a physics of the unseen, but not the unavailable or the unaffectable.
 
 [00:18:45] Art Bell:  
 In other words, proven by the end result of the mathematics.
