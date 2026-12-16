@@ -1978,7 +1978,7 @@ Of course not.
 But if you can't, most people who can avoid the R avoid the R.
 
 [02:35:18] Art Bell:  
-So that was once true and is not true now.
+So that was once true and is not true now?
 
 [02:35:21] Stephen Simon:  
 Yes, that's correct.
