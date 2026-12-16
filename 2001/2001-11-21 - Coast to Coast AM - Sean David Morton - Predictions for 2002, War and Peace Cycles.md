@@ -1795,7 +1795,7 @@ All right, here's the plug for the newsletter. It's really easy. You guys want t
 There you go. East of the Rockies, you're on the air with Sean David Morton. Hi, where are you, please?
 
 [02:24:44] Caller 14:  
-In St. Mary, Michigan.
+In Sault Ste. Marie, Michigan.
 
 [02:24:46] Art Bell:  
 Okay.
@@ -1876,10 +1876,10 @@ Hi, how are you?
 Okay, sir, where are you?
 
 [02:30:30] Caller 16:  
-Good. I'm in Urbana, California.
+Good. I'm in Yorba Linda, California.
 
 [02:30:31] Sean David Morton:  
-Hey, homeboy, Urbana.
+Hey, homeboy, Yorba Linda.
 
 [02:30:33] Caller 16:  
 Yeah, that's right. We met years ago at in Costa Mesa at some meetings, and I up on 17th Street.
