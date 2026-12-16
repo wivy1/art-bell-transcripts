@@ -372,7 +372,7 @@ Right,
 And we figured, well, you know, put two and two together, use magnetic tape, and there you go.
 
 [00:48:09] Art Bell:  
-So, in other words, it would be the tape head itself, perhaps, or even the microphone in some way affected. Although that certainly be true now with the shift to do digital. What about? I don't know, a couple years ago.
+So, in other words, it would be the tape head itself, perhaps, or even the microphone in some way affected. Although that could certainly be true now with the shift to digital. What, about, I don't know, a couple years ago?
 
 [00:48:24] Brendan Cook:  
 Yeah, I'd say it was over a year and a half ago now.
