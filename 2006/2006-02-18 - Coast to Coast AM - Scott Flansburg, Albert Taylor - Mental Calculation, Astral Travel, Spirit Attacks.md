@@ -2308,10 +2308,10 @@ Yeah, and the very, very first time it was what I would call a lucid dream, and 
 Yes,
 
 [02:09:01] Caller 5:  
-Consciousness of going to sleep and being awake, like
+Consciousness of going to sleep and being awake.
 
 [02:09:05] Art Bell:  
-You're going into a vortex.
+Like you're going into a vortex.
 
 [02:09:06] Caller 5:  
 Yeah, just I don't see it.
