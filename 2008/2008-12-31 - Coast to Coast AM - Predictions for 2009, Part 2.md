@@ -3086,7 +3086,7 @@ So it kind of made sense to me. All right, thank you very very much for the call
 You betcha! Happy New Year.
 
 [02:24:32] Art Bell:  
-Take care. Well, I hope it's going to be a happy. I hope it's going to be a happy one. A wild card line. You're on the air.
+Take care. Well, I hope it's going to be a happy one. A wild card line. You're on the air.
 
 [02:24:39] Caller 54 (Catherine):  
 Oh hi, Art.
@@ -3167,7 +3167,7 @@ Would I be suspicious? I would try to understand. I think that that's always the
 Well, one thing that I guess I could say is that the older people certainly have screwed it up. We have screwed up the world.
 
 [02:27:55] Caller 54 (Catherine):  
-Well, yes, yes, and I don't think we have a lot of connection these days with-I hate to use the phrase-the younger generation. But you know, I-I don't know that we connect with them as well as we should in a meaningful level.
+Well, yes, yes, and I don't think we have a lot of connection these days with-I hate to use the phrase-the younger generation. But you know, I don't know that we connect with them as well as we should in a meaningful level.
 
 [02:28:14] Art Bell:  
 I wonder what they could call it. I mean, it's not like skull and crossbones stuff like that. That's for older people. Maybe they call it smooth skin and skateboards or something. I don't know. Smooth skin and skateboards. All right. Well, listen, it's a fascinating prediction, anyway, Catherine. Thank you very much.
