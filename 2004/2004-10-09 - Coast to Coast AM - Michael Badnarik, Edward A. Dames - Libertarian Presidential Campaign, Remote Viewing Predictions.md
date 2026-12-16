@@ -44,7 +44,7 @@ Absolutely.
 So this was a full downtown arrest. Did they know? They were aware, weren't they? Who they were cuffing?
 
 [00:08:54] Michael Badnarik:  
-Well, they were eventually, and it should have caused them some suspicious And then they had five or six different television cameras there. I was, you know, catching a small sun tan there late at night with all the lights and cameras.
+Well, they were eventually, and it should have caused them some suspicion when they had five or six different television cameras there. I was, you know, catching a small sun tan there late at night with all the lights and cameras.
 
 [00:09:10] Art Bell:  
 Yeah, I'm sure. So you were arrested for what? Should I assume trespassing?
