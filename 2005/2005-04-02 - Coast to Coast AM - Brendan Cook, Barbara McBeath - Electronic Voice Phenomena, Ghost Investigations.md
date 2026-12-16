@@ -1879,10 +1879,10 @@ Be
 Careful. Again.
 
 [02:24:19] Unknown Speaker 4 (recording):  
-Please come and talk with us. Be careful. Be careful. Be careful. I
+Please come and talk with us. Be careful. Be careful. Be careful.
 
 [02:24:34] Art Bell:  
-Heard something like thumping or making a noise in with that. Yeah,
+I heard something like thumping or making a noise in with that. Yeah,
 
 [02:24:39] Brendan Cook:  
 That was Barbara walking.
