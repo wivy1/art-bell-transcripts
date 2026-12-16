@@ -1204,10 +1204,10 @@ Hi, this is a call from Houston.
 Well, hello, Houston.
 
 [01:10:59] Caller 19:  
-And I need to ask you
+And I need to ask you something.
 
 [01:11:00] Art Bell:  
-Something. Okay.
+Okay.
 
 [01:11:03] Caller 19:  
 You know, all the talk about Hale Bop.
@@ -2505,13 +2505,13 @@ I can't. I found it.
 940\.
 
 [01:51:08] Caller 37:  
-Yeah, and he's like counting down, and then he says things in between. You know what
+Yeah, and he's like counting down, and then he says things in between. You know what I'm talking about?
 
 [01:51:13] Art Bell:  
-I'm talking about? Oh yeah.
+Oh yeah.
 
 [01:51:15] Caller 37:  
-Has it been counting down for
+Has it been counting down for a long time?
 
 [01:51:16] Art Bell:  
 Messages, sir, to humanity?
