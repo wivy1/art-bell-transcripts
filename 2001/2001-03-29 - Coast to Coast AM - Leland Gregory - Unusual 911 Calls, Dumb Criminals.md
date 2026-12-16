@@ -2606,7 +2606,7 @@ No, I'm not. It really happened. They thought it was a real. Yeah, it's over the
 It figures.
 
 [02:32:36] Caller 3 (Dale):  
-And Leon Baloom, the owner of KGBC here, requested that the morning host stop playing the CD.
+And Leon Blum, the owner of KGBC here, requested that the morning host stop playing the CD.
 
 [02:32:43] Art Bell:  
 Well, you know what? I'll tell you what. People will do anything. Frequently, I have prophets on my radio program, right?
