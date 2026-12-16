@@ -1040,7 +1040,7 @@ We're putting onto them, right? Like you just said, you know, they feel, they se
 But you can get messages from them after their
 
 [00:58:02] James Van Praagh:  
-You bet because their energy. Energy cannot be killed. Energy cannot die.
+You bet, because they're energy. Energy cannot be killed. Energy cannot die.
 
 [00:58:06] Art Bell:  
 And so, how do these messages manifest themselves versus a human communication?
@@ -1049,7 +1049,7 @@ And so, how do these messages manifest themselves versus a human communication?
 Okay, I on my TV show Beyond, there was a man that came in the show. All I knew about him was he lost a dog. I didn't know what the dog was about. I sat with him, and a German Shepherd came, and this was a canine. He was his partner, police partner, and the dog came through with thoughts of vision, like I would see. For instance, he showed me a cage, and then he showed me this man lying in the cage next to him. So I said to the man, "The dog is showing me a picture of you when he was when he when you were lying in the cage with him when he was a puppy. Does that make sense to you?" And I said, "Yes, that's right." The dog then portrayed to me, or sent to me in some way, a magnet, a picture of him as in a magnet, and the man in his police car. And I said this: "The dog is showing me you have a magnet of him as picture, and you just put it on your police car." And the man said, "Yes, I did that yesterday." The dog was giving me this information. The dog was giving me human information.
 
 [00:59:02] Art Bell:  
-Okay, that's what I was getting at. It comes to you just the way a message from a human being departed human.
+Okay, that's what I was getting at. It comes to you just the way a message from a human being, a departed human, does.
 
 [00:59:08] James Van Praagh:  
 Of course, if he listen, if he sent it in another way, I wouldn't be able to pick it up because I'm human. So we'd have to send it in a way that I would be able to digest it, understand it, comprehend it. But I do tell you, Art. I will tell you this: when I receive messages from animals, it comes with an energy of clear purity of love. I can only tell you that the love that they have for this person that took care of them, and there's a sense of an appreciation and a love. And it's very interesting because the difference between animals and humans, the humans come with the egos and the dislikes and all the crap that they did, that they didn't do, that they're sorry for, forgive me. The animals seem to be pure consciousness.
