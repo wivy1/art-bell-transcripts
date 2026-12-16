@@ -2306,7 +2306,19 @@ How do you do?
 I do okay.
 
 [02:24:45] Caller 19:  
-Wonderful. This happened back when I had first gotten married back in 1976 to my first wife, and we had gotten up and routinely, you know, it was my turn to make the coffee. I guess so. I got it. I had one of those, you know, those old G percolators. Sure. You know, I had one of those. You know how it is when you want to stand one of them things on end outside of itself. You know, the basket and all that. You betcha. Practically difficult. Okay. Yep. So, hence the story. I had gotten up. It was my turn to make it, et cetera. And I took the guts out and cleaned them and so forth, and set them aside, all in the rack to dry, while I went and proceeded to clean the pot itself. So I got the pot cleaned out and rinsed out, and I filled it full of cold water. And I grabbed the coffee, and I went over to, you know, pick up the basket and stem and so forth, and they were gone. Gone. Right. They weren't. Were no longer in the, you know, the drainer basket.
+Wonderful. This happened back when I had first gotten married back in 1976 to my first wife, and we had gotten up and routinely, you know, it was my turn to make the coffee. I guess so. I got it. I had one of those, you know, those old G percolators. Sure. You know.
+
+[02:25:08] Art Bell:  
+I had one of those.
+
+[02:25:10] Caller 19:  
+You know how it is when you want to stand one of them things on end outside of itself. You know, the basket and all that. You betcha. Practically difficult. Okay. Yep. So, hence the story. I had gotten up. It was my turn to make it, et cetera. And I took the guts out and cleaned them and so forth, and set them aside, all in the rack to dry, while I went and proceeded to clean the pot itself. So I got the pot cleaned out and rinsed out, and I filled it full of cold water. And I grabbed the coffee, and I went over to, you know, pick up the basket and stem and so forth, and they were gone.
+
+[02:25:51] Art Bell:  
+Gone.
+
+[02:25:52] Caller 19:  
+Right. They weren't. Were no longer in the, you know, the drainer basket.
 
 [02:25:56] Art Bell:  
 Yes.
