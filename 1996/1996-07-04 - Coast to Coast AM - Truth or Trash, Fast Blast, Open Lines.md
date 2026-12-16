@@ -2119,7 +2119,7 @@ Yeah
 You go for that one all right thank you he says it is the truth wild card line you're on the air Ron's story truth or trash
 
 [01:35:56] Caller 63 (Brian):  
-This is Brian from Atchley Oklahoma I say it is truth
+This is Brian from Achille, Oklahoma. I say it is truth
 
 [01:35:59] Art Bell:  
 Truth you like that one, huh?
