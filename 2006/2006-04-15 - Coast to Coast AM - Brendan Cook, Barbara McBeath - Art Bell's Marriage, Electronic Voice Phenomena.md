@@ -1852,7 +1852,16 @@ Yes,
 I like having that physical tape.
 
 [01:48:26] Art Bell:  
-Do you? Oh yes. You're still hanging on to that. Oh yeah.
+Do you?
+
+[01:48:26] Barbara McBeath:  
+Oh yes.
+
+[01:48:27] Art Bell:  
+You're still hanging on to that.
+
+[01:48:28] Barbara McBeath:  
+Oh yeah.
 
 [01:48:29] Barbara McBeath:  
 You know. Well, my age is showing.
