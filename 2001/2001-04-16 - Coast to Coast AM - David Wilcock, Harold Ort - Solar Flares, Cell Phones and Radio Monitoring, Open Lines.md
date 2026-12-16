@@ -3671,7 +3671,7 @@ Ah, good to talk to you.
 Where are you?
 
 [03:28:53] Caller 23:  
-I'm calling out of Nashville on WCN.
+I'm calling out of Nashville on WTN.
 
 [03:28:56] Art Bell:  
 And on a cell phone too again, huh?
