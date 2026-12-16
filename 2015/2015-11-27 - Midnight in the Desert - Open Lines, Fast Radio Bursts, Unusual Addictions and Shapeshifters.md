@@ -2161,10 +2161,10 @@ Oh, so I was wondering if maybe you thought your stalker was that stupid, or may
 Ah, no, it's not a trap.
 
 [01:49:12] Caller 24 (Amanda):  
-Okay. I thought maybe
+Okay.
 
 [01:49:13] Art Bell:  
-You know maybe people hate me would like to express it, so why not?
+I thought maybe, you know, maybe people hate me would like to express it, so why not?
 
 [01:49:17] Caller 24 (Amanda):  
 Well, I think a lot of people hate your stalker, so you know we can goad him to maybe revealing himself. We'll go get him.
