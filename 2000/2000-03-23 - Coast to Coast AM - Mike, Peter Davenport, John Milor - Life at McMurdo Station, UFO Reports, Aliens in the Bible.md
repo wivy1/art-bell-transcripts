@@ -1805,7 +1805,13 @@ Well, that you just answered your question.
 Okay. All right. I wanted to know then.
 
 [02:18:06] Art Bell:  
-All right, take care. Thank you very much, my friend. Right. One of the neatest trips I ever had was on the Canadian National Railroad. If you ever get a chance to do it, God, it's incredible. And I went from Vancouver to virtually Niagara Falls, Canadian side, and it was up, it was right up through the Canadian Rockies, and oh my, what a trip by rail! First time caller line, you're on the air. Hi.
+All right, take care.
+
+[02:18:06] Caller 3 (Mike):  
+Thank you very much, my friend. Right.
+
+[02:18:08] Art Bell:  
+One of the neatest trips I ever had was on the Canadian National Railroad. If you ever get a chance to do it, God, it's incredible. And I went from Vancouver to virtually Niagara Falls, Canadian side, and it was up, it was right up through the Canadian Rockies, and oh my, what a trip by rail! First time caller line, you're on the air. Hi.
 
 [02:18:34] Caller 4 (Charlene):  
 Yes, Mr. Bell.
