@@ -1133,7 +1133,7 @@ Wrong. Bet the farm. Well, look, I I fail to understand how you can believe in a
 Right? So you know the thing of the thing we we I think that we we make a mistake on if we compare the non-physical reality with the physical. We figure every these are the things we have in the physical world, so it must be cross the board. Well, the thing is, is that so far, everything that we've created here is is especially the negative things. None of that exists on the other side at all. There is so much peace. There's so much love. There's there's no manipulation. There's no control. I
 
 [01:24:34] Art Bell:  
-I interviewed a really interesting psychic named Beverly Jaggers, and she has done what I always ask: if you can travel with your soul, you and I have talked about it. You travel in time, forward in time, behind in time,
+I interviewed a really interesting psychic named Beverly Jaegers, and she has done what I always ask: if you can travel with your soul, you and I have talked about it. You travel in time, forward in time, behind in time,
 
 [01:24:48] Albert Taylor:  
 Right,
