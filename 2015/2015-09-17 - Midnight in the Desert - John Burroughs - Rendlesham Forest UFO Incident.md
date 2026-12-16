@@ -1363,67 +1363,67 @@ No, no, go right ahead.
 [02:04:41] Art Bell:  
 Okay, good. This would be John under hypnosis. It's wild. Listen.
 
-[02:04:49] John Burroughs:  
+[02:04:49] John Burroughs (recording):  
 We started being nervous. You know, like going, what are we getting into? I don't know what's going on. We don't know. The radio keeps coming back. They can't reach us for a while. We can't reach them. We're getting real nervous. We're getting scared. We can't get on the radio. We can't go much farther if they don't hear us on the radio. No one- because we don't like what's going on. Sergeant Penniston, Sergeant Penniston, what do you think? I don't know. I don't know. I don't know. Stop. Stop. Right now. Stop right now. Let's try to reach him on the radio. Okay. We've got him. We've got him. Yeah. It's still there. It seems to be in the clearing. It seems to be in that clearing up ahead. Can we go far- farther? Yes. Yes. Go on farther. Find out what's going on. Find out what's going on. Let's go, guys. Look! Look! Look at that! There it is. Hit the ground! Hit the ground! I run. I run. We dive. I dive. Shoot, John! Shoot! Shoot! I can't. I can't. I don't have my gun.
 
 [02:05:50] Unknown Speaker 1:  
 Who's telling you to shoot?
 
-[02:05:51] John Burroughs:  
+[02:05:51] John Burroughs (recording):  
 Sergeant Penniston. I don't have my gun. I don't have my gun. They told me not to bring it. Yes, they did. They told you at the last minute to bring it.
 
 [02:05:58] Unknown Speaker 1:  
 Describe what it is he wants you to shoot at.
 
-[02:06:00] John Burroughs:  
+[02:06:00] John Burroughs (recording):  
 Light, light. A weird oval-shaped light. It's hovering, it's hovering, it's hovering, it's strobing.
 
 [02:06:10] Unknown Speaker 1:  
 Flashing back and forth, flashing on and off?
 
-[02:06:12] John Burroughs:  
+[02:06:12] John Burroughs (recording):  
 The white, it's white, but there's lights below it, there's little lights below it, there's the orange lights, there's the red lights, it's like sun, it's like the sun, but it's not shaped like the sun, it's like an oval-shaped thing, and it's pulsating, it's pulsating.
 
 [02:06:27] Unknown Speaker 1:  
 How far away is it?
 
-[02:06:28] John Burroughs:  
+[02:06:28] John Burroughs (recording):  
 Ten feet. Maybe fifteen.
 
 [02:06:30] Unknown Speaker 1:  
 How big is it now?
 
-[02:06:32] John Burroughs:  
+[02:06:32] John Burroughs (recording):  
 I don't know. It keeps changing, it keeps changing.
 
 [02:06:36] Unknown Speaker 1:  
 Changing the color?
 
-[02:06:37] John Burroughs:  
+[02:06:37] John Burroughs (recording):  
 The lights are pulsating. It's hard to judge, it's hard to judge. It's there, it's there. Now it's moving back, it's moving back, it's moving back.
 
 [02:06:43] Unknown Speaker 1:  
 Away from you?
 
-[02:06:44] John Burroughs:  
+[02:06:44] John Burroughs (recording):  
 It's moving away. It's moving. It's up. It's up in the air. It's up in the air.
 
 [02:06:47] Unknown Speaker 1:  
 How high?
 
-[02:06:47] John Burroughs:  
+[02:06:47] John Burroughs (recording):  
 It's moving back. It's moving back. It's up through the trees. It's moving back. It's moving. Not in the distance, but it's there. It's down low again. How did it get through the trees? I don't know. I don't know. Well, we'll follow. Call 'em, call 'em, tell him, tell him, tell him. We're gonna follow. We gotta follow. I can't reach him on the radio. The hell with the radio. Put it down. We don't need it. Put it in your ho- Put it in your pocket. Let's go. Let's go. We don't care what they say. We gotta find out. Something's there. We gotta find out. Let's go. Spread out. Spread out more. Okay. Let's go. Okay. Move. Move. Okay. Be careful. Be careful.
 
 [02:07:15] Art Bell:  
 Wow.
 
-[02:07:15] John Burroughs:  
+[02:07:15] John Burroughs (recording):  
 I feel weird. I feel. I feel. I feel. I feel tingling. I feel tingling. We all feel tingling. We all. We all gotta know. We gotta know. We gotta know. Is it a UFO, John? I don't know. I don't know. What is a UFO? What is it? I don't know. It's not real. It's lights. It's not an object. It does not appear to be a solid, total object. It just appears like it could be an object because it gives the impression of an object. But it's mostly light. It's all light. It seems like light to me.
 
 [02:07:44] Unknown Speaker 1:  
 A shape made of light?
 
-[02:07:46] John Burroughs:  
+[02:07:46] John Burroughs (recording):  
 Yes, A shape made of light.
 
 [02:07:48] Art Bell:  
