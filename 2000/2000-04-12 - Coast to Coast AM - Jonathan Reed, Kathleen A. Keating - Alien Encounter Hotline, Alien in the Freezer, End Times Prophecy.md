@@ -2903,4 +2903,4 @@ Good night, Kathleen.
 God bless. Bye bye.
 
 [02:47:06] Art Bell:  
-All right, folks, that's it. That's all the time we've got this night. Now tomorrow, we'll twist you back around again. James Oberg recently had a remarkable United Press International story about NASA, who was in fact at NASA Mission Control for I don't know twenty years, a long time, and has a lot to say about NASA, is going to be here. That's going to be a very important program. James Oberg tomorrow night, right here. For now, from the High Desert, I'm Art Bell. Good night.
+All right, folks, that's it. That's all the time we've got this night. Now tomorrow, we'll twist you back around again. James Oberg, who recently had a remarkable United Press International story about NASA, who was in fact at NASA Mission Control for I don't know twenty years, a long time, and has a lot to say about NASA, is going to be here. That's going to be a very important program. James Oberg tomorrow night, right here. For now, from the High Desert, I'm Art Bell. Good night.
