@@ -530,10 +530,10 @@ Basically, it was just one simple word that said "he." That's it. He. He.
 All right. So these two Wiccan ladies had been living here for some time. They felt they had a problem in their house, and so they called you.
 
 [01:00:56] Brendan Cook:  
-Oh yeah, and you could. You'll actually hear these women talk in these clips, and you can tell they sound scared. I mean, and they told us. We ask people when we do these interviews. You know, is this something that bothers you? Does it scare you?
+Oh yeah, and you could. You'll actually hear these women talk in these clips, and you can tell they sound scared. I mean, and they told us. We ask people when we do these interviews. You know, is this something that bothers you? Does it scare you? And they were really almost terrified.
 
 [01:01:09] Art Bell:  
-And they were really almost terrified. They were terrified. All right. Well, I can hear a lot of Christians going, "Yep." Well, what a surprise there! Look what they're talking with.
+They were terrified. All right. Well, I can hear a lot of Christians going, "Yep." Well, what a surprise there! Look what they're talking with.
 
 [01:01:19] Barbara McBeath:  
 And it was surprising to me that they really didn't realize what they were involved in.
