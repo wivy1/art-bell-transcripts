@@ -714,7 +714,10 @@ About two thirds, maybe even closer to three quarters.
 Wow.
 
 [01:08:54] James Howard Kunstler:  
-We use about 20 million barrels a day, and that means every five days we use 100 million barrels a day. Every five days,
+We use about 20 million barrels a day, and that means every five days we use 100 million barrels a day.
+
+[01:09:03] Art Bell:  
+Every five days,
 
 [01:09:04] Art Bell:  
 And two-thirds or better imported.
@@ -723,7 +726,7 @@ And two-thirds or better imported.
 Yeah, we use about every 50 days. We use 1,000 million barrels. That's a billion barrels.
 
 [01:09:16] Art Bell:  
-Million barrels,
+A billion barrels.
 
 [01:09:17] James Howard Kunstler:  
 And every 350 days, we use 7 billion barrels of oil. The United States has remaining about 28 billion barrels of crude, of conventional crude oil, and so if you do the math, you'll see that we don't have a whole lot based on the fact that we use about 7 billion barrels a year. There's about 28 billion in the ground
