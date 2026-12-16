@@ -1342,8 +1342,11 @@ Call Art Bell, toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255.
 [01:34:01] Art Bell:  
 It is. I love doing that. Confusing my board ops.
 
-[01:34:04] Edgar Mitchell:  
-It's double bumping. This is Cusco. C U S C O. It is a group that I've been using actually as bumper music now for years. Can you believe it's been years?  Now, Doctor Edgar Mitchell, in Florida, back once again, Doctor. Gee, it's great having you here. It's nice to talk with you.
+[01:34:04] Art Bell:  
+It's double bumping. This is Cusco. C U S C O. It is a group that I've been using actually as bumper music now for years. Can you believe it's been years?  Now, Doctor Edgar Mitchell, in Florida, back once again, Doctor. Gee, it's great having you here.
+
+[01:36:23] Edgar Mitchell:  
+It's nice to talk with you.
 
 [01:36:23] Art Bell:  
 Enjoying it. I've never. I'm. I always wanted to talk to somebody who went to the moon and walked on the moon, and it's exciting to me. I wish. I guess I will never. That's one thing I will never get to do. And
