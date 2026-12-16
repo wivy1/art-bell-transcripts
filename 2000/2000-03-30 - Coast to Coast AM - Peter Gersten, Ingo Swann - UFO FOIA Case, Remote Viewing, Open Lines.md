@@ -2669,7 +2669,10 @@ Yes, sir.
 By the way, I destroyed you guys by accident yesterday. I said Houston was hit with tornadoes. It was Fort Worth.
 
 [03:03:27] Caller 6 (Doug):  
-Fort Worth. I used to live up there pretty close.
+Fort Worth.
+
+[03:03:28] Art Bell:  
+I used to live up there pretty close.
 
 [03:03:29] Art Bell:  
 I said Houston just because it got mixed up in my mind because that's where my affiliate is, KTRH.
