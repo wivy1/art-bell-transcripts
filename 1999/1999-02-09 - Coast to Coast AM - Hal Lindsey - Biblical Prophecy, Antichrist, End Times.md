@@ -2272,8 +2272,11 @@ I don't know about that.
 [02:10:40] Caller 10 (Karen):  
 In preparation for Christ to be born and for John the Baptist to be born, there were certain things that were prepared, and I believe the Essenes were the ones who did this. Who's going to prepare the way for what's coming now? Do you have any idea?
 
+[02:10:56] Art Bell:  
+No?
+
 [02:10:59] Hal Lindsey:  
-No. I don't believe it was the Essenes personally. I believe the prophets prepared the way for him, but who's going to prepare the way for who now? For the Antichrist to come, or what?
+I don't believe it was the Essenes personally. I believe the prophets prepared the way for him, but who's going to prepare the way for who now? For the Antichrist to come, or what?
 
 [02:11:10] Caller 10 (Karen):  
 For Christ, and if it if the Essenes are like the lowest order, they were really the eyes of the Jewish sect, you know.
