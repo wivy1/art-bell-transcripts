@@ -2229,13 +2229,7 @@ The long-term ramifications of building up a world economy that depends on this 
 Well, let's take what you've said. We're not long-term thinkers, and I don't know how we change that. Our CEOs can't think past the next quarter. Our politicians, most part, can't think past four years max. So, how do we develop long long-term thinking?
 
 [02:20:35] Caller 25 (Sean):  
-Ah, well, honestly, I it's at the point now. I don't know if we have enough time left to be able to develop long-term thinking. It's
-
-[02:20:45] Art Bell:  
-Not
-
-[02:20:46] Caller 25 (Sean):  
-Just our cars that depend on gas or the lights. I mean, the food supply itself.
+Ah, well, honestly, I it's at the point now. I don't know if we have enough time left to be able to develop long-term thinking. It's not just our cars that depend on gas or the lights. I mean, the food supply itself.
 
 [02:20:52] Art Bell:  
 I know.
@@ -2244,22 +2238,16 @@ I know.
 And you know, the only reason we have six billion plus people on the planet is because of power that we get from oil to be able to transport foods quickly to keep them cold to keep them from spoiling.
 
 [02:21:06] Art Bell:  
-Dead right. And
+Dead right.
 
 [02:21:07] Caller 25 (Sean):  
-At any given time in this country, we've only got about what three days worth of food on reserve.
+And at any given time in this country, we've only got about what three days worth of food on reserve.
 
 [02:21:13] Art Bell:  
 Something like that.
 
 [02:21:14] Caller 25 (Sean):  
-And you know, I I think that the crisis is real,
-
-[02:21:22] Art Bell:  
-And
-
-[02:21:23] Caller 25 (Sean):  
-It's not looking good because I don't see any people in the world just quietly going back into the the stone age.
+And you know, I I think that the crisis is real, and it's not looking good because I don't see any people in the world just quietly going back into the the stone age.
 
 [02:21:32] Art Bell:  
 I don't either.
