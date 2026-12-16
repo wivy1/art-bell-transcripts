@@ -89,10 +89,10 @@ It meant something, and I missed the repeat.
 In other words, this guest, whoever it was, said it meant something.
 
 [00:13:49] Caller 1 (Jeremy):  
-Yeah, about the individual that you could go and and and turn them on and off as you just walk by
+Yeah, about the individual that you could go and and and turn them on and off as you just walk by them?
 
 [00:13:55] Art Bell:  
-Them. I'm afraid that I missed the program, so I'm just not. There's no way I can help you. No,
+I'm afraid that I missed the program, so I'm just not. There's no way I can help you. No,
 
 [00:14:02] Caller 1 (Jeremy):  
 It was with you.
