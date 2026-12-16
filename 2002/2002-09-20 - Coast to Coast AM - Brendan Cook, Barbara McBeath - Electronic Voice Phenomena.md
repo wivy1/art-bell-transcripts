@@ -1865,10 +1865,10 @@ Yes.
 So long. Again, this comes pretty close to the interactive contemporary statement. I mean, you're going to get in the car. That's goodbye time, and so long.
 
 [01:59:44] Brendan Cook:  
-That's correct. And you know, to me, that's one of the most fascinating aspects of EVP. To me, that's
+That's correct. And you know, to me, that's one of the most fascinating aspects of EVP.
 
 [01:59:50] Art Bell:  
-The most worrisome aspects of EVP.
+To me, that's the most worrisome aspects of EVP.
 
 [01:59:54] Brendan Cook:  
 Oh, I mean, that's all on your own personal.
