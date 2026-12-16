@@ -1598,10 +1598,10 @@ It's up to the moms out there. When you go in and little Johnny's four feet in t
 That's right.
 
 [02:09:46] Art Bell:  
-Grab your iPhone.
+Grab your iPhone. And tell him no, don't, don't do that.
 
 [02:09:47] Dean Radin:  
-And tell him no, don't, don't do that. Tell him okay, that's fine to do. Just wait, and I'm going to take a video.
+Tell him okay, that's fine to do. Just wait, and I'm going to take a video.
 
 [02:09:52] Art Bell:  
 Yeah, I'm- You know what this caller says though is very interesting. I kind of have those recollections myself, vague, vague recollections of being able to fly a little and levitate, and isn't that weird? Caller, thank you.
