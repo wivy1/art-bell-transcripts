@@ -2418,8 +2418,8 @@ News.
 [02:54:00] Jason Walker:  
 I'm Jason Walker. White House discouraging attempts by lawmakers to get into the Middle East conflict.
 
-[02:54:10] John Decker:  
-Lawmakers on Capitol Hill have offered a wide range of suggestions to end the Israeli-Palestinian stalemate, including a bill by Senators Mitch McConnell and Dianne Feinstein to impose sanctions on Yasser Arafat. And Congresswoman Lois Capps and Jim Leach have circulated a letter asking the president to consider sending former presidents Bush, Carter, and Clinton to the region to continue peace efforts. But the Bush administration, through a spokesman, said it does not believe legislation targeting the Middle East will help matters at all. John Decker, USA Radio News, Washington.
+[02:54:10] Jon Decker:  
+Lawmakers on Capitol Hill have offered a wide range of suggestions to end the Israeli-Palestinian stalemate, including a bill by Senators Mitch McConnell and Dianne Feinstein to impose sanctions on Yasser Arafat. And Congresswoman Lois Capps and Jim Leach have circulated a letter asking the president to consider sending former presidents Bush, Carter, and Clinton to the region to continue peace efforts. But the Bush administration, through a spokesman, said it does not believe legislation targeting the Middle East will help matters at all. Jon Decker, USA Radio News, Washington.
 
 [02:54:43] Jason Walker:  
 President Bush observing the 32nd anniversary of Earth Day in upstate New York,
@@ -3446,8 +3446,8 @@ In the early 70s, she was pornography's biggest star. Years later, she became a 
 [03:58:00] Jason Walker:  
 Some fine tuning on a key issue on Capitol Hill.
 
-[03:58:03] John Decker:  
-Republicans and Democrats in the Senate are down to working out the details on an agreement on health care for workers laid off because of foreign trade. That's an issue that Democrats say must be part of any legislation granting President Bush trade promotion authority. The president has repeatedly urged Congress to act on trade promotion authority or fast track, which gives him the power to negotiate trade agreements that Congress can accept or reject but cannot amend. The trade bill could reach the Senate floor as early as this week, John Decker, USA Radio News, Washington.
+[03:58:03] Jon Decker:  
+Republicans and Democrats in the Senate are down to working out the details on an agreement on health care for workers laid off because of foreign trade. That's an issue that Democrats say must be part of any legislation granting President Bush trade promotion authority. The president has repeatedly urged Congress to act on trade promotion authority or fast track, which gives him the power to negotiate trade agreements that Congress can accept or reject but cannot amend. The trade bill could reach the Senate floor as early as this week, Jon Decker, USA Radio News, Washington.
 
 [03:58:33] Jason Walker:  
 Incredibly, a five-year-old girl has been caught at JFK Airport with more than a kilo of heroin. It's the second time in less than a month that a child has been stopped in New York acting as a mule for a drug trafficker. Customs agents say the child was traveling by herself on a flight from Bogota, Colombia. Jason Walker with news on the USA Radio Network.
