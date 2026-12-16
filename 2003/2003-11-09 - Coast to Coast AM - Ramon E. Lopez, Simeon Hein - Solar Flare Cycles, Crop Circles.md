@@ -1677,10 +1677,10 @@ Well, now, pulverizing is not socially acceptable.
 Oh please! I mean, we have the right to disagree without pulverizing each other. I'm not civilized people here. Now let's not start burning witches at the stake because I don't agree with some of the fundamentalist researchers. I mean, I'm entitled to my point of view.
 
 [02:14:25] Art Bell:  
-Wait a minute. Yes, you are.
+Wait a minute.
 
 [02:14:27] Caller 1:  
-And I apologize for using that.
+Yes, you are, and I apologize for using that.
 
 [02:14:29] Art Bell:  
 Fundamentalist researchers. That's interesting. An interesting phrase, I must say. Caller, can you hold a second?
