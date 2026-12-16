@@ -805,10 +805,10 @@ Yeah, I was going to say that's kind of good and bad. I mean, don't you come out
 Oh, absolutely. That's the word I was going to use, Art. It's very draining, and people don't realize that because we're using all our energy, our psychic energy, to pull in this this higher vibration frequency, which is really about connecting. We're raising our vibration to the point where where we can bring in such a spirit, and it is very, very draining for us.
 
 [01:04:34] Art Bell:  
-What do you say to fundamentalist Christians who would say to you, " You are false prophets. Any prophet that is not accurate 100 of the time-you've heard it a million times, I'm sure-is a false prophet."
+What do you say to fundamentalist Christians who would say to you, " You are false prophets. Any prophet that is not accurate 100% of the time-you've heard it a million times, I'm sure-is a false prophet."
 
 [01:04:47] Unknown Speaker 10:  
-Well, we're not here to convince anyone. I don't think any prophet is 100 accurate. We've been told by three very well-known psychics that we were Nostradamus, and so if you know, I have a tendency to believe that. I do believe that many of his prophecies are still correct. I think his prediction for the end of the world in 3037 is probably the closest prediction of all that have been made.
+Well, we're not here to convince anyone. I don't think any prophet is 100% accurate. We've been told by three very well-known psychics that we were Nostradamus, and so if you know, I have a tendency to believe that. I do believe that many of his prophecies are still correct. I think his prediction for the end of the world in 3037 is probably the closest prediction of all that have been made.
 
 [01:05:18] Art Bell:  
 All right, ladies, hold tight. We'll be right back and we'll go to the phones. I'm Art Bell.
