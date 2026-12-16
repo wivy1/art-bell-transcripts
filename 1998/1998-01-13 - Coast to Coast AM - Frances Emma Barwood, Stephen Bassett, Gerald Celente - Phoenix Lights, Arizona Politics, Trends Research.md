@@ -605,7 +605,13 @@ To talk to these governments about taking on these austerity measures.
 Well, it's a national defense issue in a way.
 
 [01:14:46] Gerald Celente:  
-Yeah, I guess so. So yes, they are going to also try to export their way out of this. It's going to cause a deflationary cycle to take hold, and it's also going to mean more lost jobs for the American worker, and it's already happening. We're in downsizing too. Look what's happened just in the last couple of weeks. Oh, and Corning announcing that they're laying off 9% of their workforce. Kodak, Polaroid, Kimberly-Clark, Hasbro, Polaroid. Who else? All of these earnings warnings as well. Exactly. Boeing. There's another one. They're going to be laying off an estimated 12,500 workers by June.
+Yeah, I guess so. So yes, they are going to also try to export their way out of this. It's going to cause a deflationary cycle to take hold, and it's also going to mean more lost jobs for the American worker, and it's already happening. We're in downsizing too. Look what's happened just in the last couple of weeks. Oh, and Corning announcing that they're laying off 9% of their workforce. Kodak, Polaroid, Kimberly-Clark, Hasbro, Polaroid. Who else?
+
+[01:15:22] Art Bell:  
+All of these earnings warnings as well.
+
+[01:15:24] Gerald Celente:  
+Exactly. Boeing. There's another one. They're going to be laying off an estimated 12,500 workers by June.
 
 [01:15:32] Art Bell:  
 Wow, that's a lot.
