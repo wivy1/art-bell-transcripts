@@ -3263,7 +3263,7 @@ All right.
 And the phone number is one eight hundred nine zero five eight three six seven. And operators are standing by. The book price is nineteen ninety five plus shipping and handling.
 
 [03:36:02] Art Bell:  
-All right, one eight hundred nine zero five eight three six seven, nineteen dollars and ninety five cents, and it is it is the story that you've heard here and a lot more.
+All right, one eight hundred nine zero five eight three six seven, $19.95, and it is it is the story that you've heard here and a lot more.
 
 [03:36:14] Jonathan Reed:  
 And we will we will be speaking at the international UFO conference in March in Laughlin, Nevada.
