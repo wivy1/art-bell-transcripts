@@ -1279,10 +1279,10 @@ I think that what's so difficult to fathom for me and others is that it's such a
 Kind of a cosmic blink of the eye. Really, our existence-just very short time.
 
 [02:00:51] Edward A. Dames:  
-I think the Hopis are right. Many cultures are right. This is the end of the fourth world, beginning of a new and younger world. And this will be what I have done is remote view what will presage and announce this the Earth turning because I'd like to know when this is going to happen. So would I.
+I think the Hopis are right. Many cultures are right. This is the end of the fourth world, beginning of a new and younger world. And this will be what I have done is remote view what will presage and announce this the Earth turning because I'd like to know when this is going to happen.
 
 [02:01:08] Art Bell:  
-So would I. And what will presage?
+So would I. So would I. And what will presage it?
 
 [02:01:10] Edward A. Dames:  
 Extreme weather events, violent, violent weather events. Very very.
@@ -1342,10 +1342,10 @@ The end of time in terms of the Mayan calendar or whatever.
 Oh, is that what you're going to call it? The end of time? You do have I written down here and something you sent me the end of time and I went huh, the end of time.
 
 [02:03:57] Edward A. Dames:  
-Yeah, I like that term because I used to think the Mayan calendar you know just ran out of room at around 2012 or so and just stopped there. But now I realize that was very very incorrect. That literally for them the end of one era, the end of the tulpa, and the beginning of the next, and it's right about now. What I think is so interesting is that we're born into this time where it's happening. That is fascinating. I mean, lots of as I've said before, lots of opportunity for character development. Well, right again, not
+Yeah, I like that term because I used to think the Mayan calendar you know just ran out of room at around 2012 or so and just stopped there. But now I realize that was very very incorrect. That literally for them the end of one era, the end of the tulpa, and the beginning of the next, and it's right about now. What I think is so interesting is that we're born into this time where it's happening. That is fascinating. I mean, lots of as I've said before, lots of opportunity for character development.
 
 [02:04:29] Art Bell:  
-Not pick on your timeline problem again, but I mean, how can you know for sure? Do you know for sure, Ed?
+Well, right now, not, not to pick on your timeline problem again, but I mean, how can you know for sure? Do you know for sure, Ed?
 
 [02:04:36] Edward A. Dames:  
 Yes.
