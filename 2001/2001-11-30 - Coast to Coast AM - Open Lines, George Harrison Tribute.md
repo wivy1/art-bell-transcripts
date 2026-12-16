@@ -1213,10 +1213,10 @@ Yeah, I love nature. Got to be outside.
 Uh-huh. Well, be careful. The Bobbitt monster's out there.
 
 [01:22:10] Caller 20:  
-The next time, Dan and I, anyways, we're standing out there, and it was in the middle of the woods in Barrington, New Hampshire, and we're in the swamp. And the next thing you know, we're standing in the woods, and across the swamp, we hear heard a crash into the ice, and we heard a squeal like I've never. I could actually make it almost exactly, and it freaks me out every time I hear myself do the squeal. The-
+The next time, Dan and I, anyways, we're standing out there, and it was in the middle of the woods in Barrington, New Hampshire, and we're in the swamp. And the next thing you know, we're standing in the woods, and across the swamp, we hear heard a crash into the ice, and we heard a squeal like I've never. I could actually make it almost exactly, and it freaks me out every time I hear myself do the squeal.
 
 [01:22:33] Art Bell:  
-Sound.
+The sound?
 
 [01:22:34] Caller 20:  
 The sound of whatever it was, and it just started coming at us.
