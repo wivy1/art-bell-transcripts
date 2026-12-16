@@ -1943,7 +1943,7 @@ Okay, so this is at the same house, and it's just me asking. You know, after thi
 [02:14:17] Art Bell:  
 All right, here it comes.
 
-[02:14:19] Brendan Cook:  
+[02:14:19] Brendan Cook (recording):  
 Did you scratch that lady? Why was that? What'd you do?
 
 [02:14:32] Art Bell:  
@@ -1953,11 +1953,12 @@ Interesting to cause her pain. Not perfectly clear, but clear enough. Yeah,
 It is. It's muffled, but I mean, it's pretty syllabically. It's pretty pretty clear.
 
 [02:14:47] Art Bell:  
-And that and you think that's an old man? It does kind of sound like an old man. One more time. Yeah,
+And that and you think that's an old man? It does kind of sound like an old man. One more time.
 
 [02:14:51] Brendan Cook:  
-It sounds like.
+Yeah, it sounds like an old man.
 
+[02:14:52] Brendan Cook (recording):  
 Did you scratch that lady? Why was that? What'd you do?
 
 [02:15:04] Art Bell:  
@@ -2080,7 +2081,7 @@ And again, because you know there there is something very very dark, both Brenda
 [02:26:45] Art Bell:  
 All right, here it comes.
 
-[02:26:46] Brendan Cook:  
+[02:26:46] Brendan Cook (recording):  
 I'm going to walk down and try and find Brian. So let me look here. Timestamp is eight twenty three. So at 8:23, I am now leaving.
 
 [02:27:05] Unknown Speaker 22:  
@@ -2110,7 +2111,7 @@ But see, that's Brendan. Where Brendan says, " that's interesting." That's the s
 [02:28:14] Art Bell:  
 I understand.
 
-[02:28:16] Brendan Cook:  
+[02:28:16] Brendan Cook (recording):  
 I'm gonna walk down try and find Brian. So let me look here. Timestamp is eight twenty-three. So at eight twenty-three, I am now leaving.
 
 [02:28:37] Unknown Speaker 22:  
