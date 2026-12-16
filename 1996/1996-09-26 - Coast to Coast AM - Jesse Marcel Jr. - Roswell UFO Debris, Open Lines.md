@@ -203,7 +203,7 @@ No. Not a balloon. No.
 Not a balloon.
 
 [00:12:15] Jesse Marcel Jr.:  
-One thing too that really strikes home with that is that I saw pictures of my dad in General Ramsey's office at Fort Worth with some debris that they said came from the Roswell crash site.
+One thing too that really strikes home with that is that I saw pictures of my dad in General Ramey's office at Fort Worth with some debris that they said came from the Roswell crash site.
 
 [00:12:27] Art Bell:  
 Yeah, that that was a famous shot they made him take, right?
@@ -476,7 +476,7 @@ From gathering
 Them up.
 
 [00:25:58] Jesse Marcel Jr.:  
-As a matter of fact, about that time, approximately, we had laid a concrete slab in back of the kitchen door to mount a Benex washing machine. Oh no! And we thought that well, you know, if this happened before we laid that slab, there might be some of this underneath the slab, but I later talked to my dad. He said, " No, we laid this slab after this happened." So, means that's what
+As a matter of fact, about that time, approximately, we had laid a concrete slab in back of the kitchen door to mount a Bendix washing machine. Oh no! And we thought that well, you know, if this happened before we laid that slab, there might be some of this underneath the slab, but I later talked to my dad. He said, " No, we laid this slab after this happened." So, means that's what
 
 [00:26:21] Art Bell:  
 Buried like Jimmy Hoffa. Yeah. So that that was done afterward. Could could there be? Do you think there could be something left under that slab or around that slab?
@@ -2993,7 +2993,7 @@ Well, it is very interesting, and that's a very difficult question. But I'll try
 Jesse Marcel
 
 [02:32:28] Art Bell:  
-Open lines this evening. Tomorrow night, Zecharia Sitchin, followed by Graham Hancock and Robert Bavel, and maybe more. And I don't want to give anything away right now. I just want to tell you that there is a gargantuan struggle going on regarding what's going to occur at Giza in December, and it's like I want to tell you more, but I know better. It would be a disservice right now to a number of individuals were I to open my mouth. And I'm dying to say what I want to say, but I guess 24 hours we can wait 24 hours.
+Open lines this evening. Tomorrow night, Zecharia Sitchin, followed by Graham Hancock and Robert Bauval, and maybe more. And I don't want to give anything away right now. I just want to tell you that there is a gargantuan struggle going on regarding what's going to occur at Giza in December, and it's like I want to tell you more, but I know better. It would be a disservice right now to a number of individuals were I to open my mouth. And I'm dying to say what I want to say, but I guess 24 hours we can wait 24 hours.
 
 [02:34:09] Art Bell:  
 Boy, I hope you are going to come along on this next cruise. You know how cool cruises are. Instead of, you know, going to this many places, you would normally have to get on an airplane and pack and unpack and pack and unpack and go into hotels, and it's horrible, horrible. horrible. Even though you're seeing exotic locations and having a blast, this packing, unpacking business is horrible. With a cruise, you have your own room, cabin, and it's home. And so the ship docks, and you take the minimum amount of stuff you want to have a good time that day, and you go ashore, and you have fun. You have great fun, and then you come home, and all your things are in the cabin. So if you have never been on a cruise, I urge you to consider this next one that we're going on. It's going to be incredible, really incredible, and it's an easy way to go as compared to the alternative. West of the Rockies, you're on the air. Hello.
