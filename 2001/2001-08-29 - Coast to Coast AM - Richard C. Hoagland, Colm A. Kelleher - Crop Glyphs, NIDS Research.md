@@ -1131,7 +1131,7 @@ Yeah, because the person that we have on the line can take those numbers of the 
 Okay, in fact, I'll have them contact you personally. That'd be great to know if you heard of anything. And thank you very much.
 
 [01:47:37] Art Bell:  
-All right, sir. Thank you very much. That's exactly the kind of thing that you're looking for.
+All right, sir. Thank you very much. That's exactly the kind of thing that you're looking for, isn't it?
 
 [01:47:41] Colm Kelleher:  
 Yes, exactly.
