@@ -28,7 +28,7 @@ It's true. It's true.
 Okay. So
 
 [00:10:55] Todd Robbins:  
-Let me just say that it's an honor to be on with you because you're a true original. But I have to say it is one of the greatest honors in my life that the fact that you find what I do weird. You that have encountered everything and have met everyone and have been to four corners of our world and found all the strange things. To think what I do is unusual, I find that a high honor, high praise indeed.
+Let me just say that it's an honor to be on with you because you're a true original. But I have to say it is one of the greatest honors of my life that the fact that you find what I do weird. You that have encountered everything and have met everyone and have been to the four corners of our world and found all the strange things. To think what I do is unusual, I find that a high honor, high praise indeed.
 
 [00:11:24] Art Bell:  
 Well, then definitely feel honored because I mean what you do is weird. A lot of it is just you know really really interesting and right down sort of the path that I travel on a nightly basis. But yeah, some of what you do is weird, Todd. You got to admit.
@@ -156,7 +156,7 @@ Well, it's magicians and their guests. You have to know a magician member to get
 Because one would assume that secrets are being revealed.
 
 [00:22:15] Todd Robbins:  
-Not so much. I mean, there are magicians that kind of get together in session, which means they'll sit off in the corner and they'll do card tricks for each other and show it, but they don't normally reveal it to the laity, to the general public, because really all magicians have is their secrets of how they create their illusion.
+Not so much. I mean, there are magicians that kind of get together in session, which means they'll sit off in the corner and they'll do card tricks for each other and show it, but they don't normally reveal it to the laity, to the general public, because really all magicians have is their secrets of how they create their illusions.
 
 [00:22:33] Art Bell:  
 Yes, sir. What was the recent movie about magicians? The Illusionist, I believe, wasn't it?
@@ -174,7 +174,7 @@ Yes, because, like I say, it is that wall that they insist upon putting up. And 
 Okay, so I've got to ask you then about the TV shows that have been on that specialize in doing nothing other than exposing how a magician does what he does. How do you feel about those? I imagine not well.
 
 [00:23:27] Todd Robbins:  
-Well, you know, I don't really I don't think it has any impact because the fact is that people don't have a real good reference point for it. They I look at those things. I know exactly what's going on, the mechanism behind it. But people forget details, and it's often kind of disappointing. And the fact is that when the Masked Magician special came about about fifteen years ago, everyone was like, " Oh my goodness, this is the worst thing. It's going to bring magic to, and no one's going to want to see magic." And then the irony of it is, first one got great ratings, the second one got lesser ratings, the third one got far fewer ratings. Before you know it, was all gone because people really don't want to know. They like a mystery.
+Well, you know, I don't really I don't think it has any impact because the fact is that people don't have a real good reference point for it. They I look at those things. I know exactly what's going on, the mechanism behind it. But people forget details, and it's often kind of disappointing. And the fact is that when the Masked Magician special came about about fifteen years ago, everyone was like, " Oh my goodness, this is the worst thing. It's going to bring magic to, and no one's going to want to see magic." And then the irony of it is, the first one got great ratings, the second one got lesser ratings, the third one got far fewer ratings. Before you know it, was all gone because people really don't want to know. They like a mystery.
 
 [00:24:10] Art Bell:  
 Oh, you're right about that. They like a mystery. One real quick question for you: Is there any such thing as real magic?
@@ -226,7 +226,7 @@ Yeah,
 I really do. But I still have hopes and some understanding that a lot of it, really, I mean, it is real to the degree that you said that we don't understand it. I've had things happen in my personal life completely beyond, you know, any random chance for happening. They were real. Not many of them, just a few, but enough to know that there's substance here somewhere.
 
 [00:31:15] Todd Robbins:  
-Exactly, and that's what you know keeps me going is wondering what tomorrow is going to bring, what new discoveries and advancements. You know what you were talking about at the top of the show about you know discovering something that looks like a dome on Mars. Let's find out more about that. There'll be plenty of people who will give you answer, and you go, okay. And why do you think that? Well, let's find out more. Let's investigate. Let's go further with this.
+Exactly, and that's what you know keeps me going is wondering what tomorrow is going to bring, what new discoveries and advancements. You know what you were talking about at the top of the show about you know discovering something that looks like a dome on Mars. Let's find out more about that. There'll be plenty of people who will give you an answer, and you go, okay. And why do you think that? Well, let's find out more. Let's investigate. Let's go further with this.
 
 [00:31:42] Art Bell:  
 Have you seen it?
@@ -872,7 +872,7 @@ Yeah, there's all sorts of strange coincidences. There's the one that perhaps is
 Yeah.
 
 [01:18:34] Todd Robbins:  
-And I will say, well, I'll tell you what, I'm going to do something anyway, and if you don't like it, I'll refund your misery. This one event was many many years ago, it was for a financial firm. I don't want to mention which one. It was for a financial firm, and I knew I should- was in trouble when I walked into the room, and there were three hundred men and twenty women, and these guys were all bros. They were smoking cigars because they part of the entertainment at this holiday event was they had a cigar roller, and they're smoking their cigars and they're talking, and they're just jocks. And I go up to a group and I say, " Good evening, I'm Todd Robbins, and I've been invited here to add a little magic to the evening. May I do something for you?" And one of the guys, the alpha male of this group, says, " Yeah," and he grabbed the deck out of my hands. He said, " Yeah, I want to see a card trick. Here, Jimmy," and he turned to his friend and said, " Take a card." And Jimmy took a card. He said, " Show it, everyone, but don't show it to this." And I won't say what the name he called me.
+And I will say, well, I'll tell you what, I'm going to do something anyway, and if you don't like it, I'll refund your misery. This one event was many many years ago, it was for a financial firm. I don't want to mention which one. It was for a financial firm, and I knew I should- was in trouble when I walked into the room, and there were three hundred men and twenty women, and these guys were all bros. They were smoking cigars because they part of the entertainment at this holiday event was they had a cigar roller, and they're smoking their cigars and they're talking, and they're just jocks. And I go up to a group and I say, " Good evening, I'm Todd Robbins, and I've been invited here to add a little magic to the evening. May I do something for you?" And one of the guys, the alpha male of this group, says, " Yeah," and he grabbed the deck out of my hands. He said, " Yeah, I want to see a card trick. Here, Jimmy," and he turned to his friend and said, " Take a card." And Jimmy took a card. He said, " Show it to everyone, but don't show it to this." And I won't say what the name he called me.
 
 [01:19:35] Art Bell:  
 Not a nice name.
@@ -1232,7 +1232,7 @@ Hi, this is Kevin. I have a real quick story to share, and then a question for y
 All right, go ahead.
 
 [01:44:38] Caller 3 (Kevin):  
-This is back whenever I was about ten years old. We were at a party for a friend, and my cousin was with me. He was about nineteen, and they had a magician doing card tricks, you know, standard pick a card that kind of stuff. And I don't. Whenever he came to us, he didn't have us pick a card. He just kind of said, " Think about a card, right?" So I thought, I'll pick something weird, like you know, four of spades, something not very common, you know, not ace of spades or whatever. I didn't know what my cousin picked, and you know, he shuffled and he's talking and you know, going through all that, and then he hands us each a card, and he says, " Turn them over at the same time." I turn mine over, and it's you know, it's the card that I thought of, and my cousin, when I see his, I'm just thinking like that can't be real because it was the information card that they handed out on like the Bicycle decks, you know, the little, that, and I thought that was just bizarre, and I can't think of how that could have been a trick. We never touch the card. He never asks us anything besides think of a card, and my question is, have you ever encountered something like that where you can't even conceive of the trick? Like it just has to be something weird.
+This is back whenever I was about ten years old. We were at a party for a friend, and my cousin was with me. He was about nineteen, and they had a magician doing card tricks, you know, standard pick a card that kind of stuff. And I don't. Whenever he came to us, he didn't have us pick a card. He just kind of said, " Think about a card, right?" So I thought, I'll pick something weird, like you know, four of spades, something not very common, you know, not ace of spades or whatever. I didn't know what my cousin picked, and you know, he shuffled and he's talking and you know, going through all that, and then he hands us each a card, and he says, " Turn them over at the same time." I turn mine over, and it's you know, it's the card that I thought of, and my cousin, when I see his, I'm just thinking like that can't be real because it was the information card that they handed out on like the Bicycle decks, you know, the little, that, and I thought that was just bizarre, and I can't think of how that could have been a trick. We never touched the card. He never asked us anything besides think of a card, and my question is, have you ever encountered something like that where you can't even conceive of the trick? Like it just has to be something weird.
 
 [01:45:48] Todd Robbins:  
 Yeah, yeah. There's a card guy in Sweden named Lennart Green who worked as a night watchman. He's a doctor, and he worked as a night watchman in an insane asylum, and would be there all night long with all the patients having been medicated. He had nothing to do except watch the monitors, making sure nothing was happening, and he would spend six hours a day or night practicing card tricks. And he can do things. He does a thing called the laser count, which he will take a little laser pointer and put a little spot on the table, and he will deal cards. He will deal cards into that little spot, and they will vanish right before your eyes. It's the most amazing thing I've ever seen.
@@ -1854,7 +1854,7 @@ Yeah, you know, there's never enough time and enough money to do everything exac
 All right, somebody else on Skype. Hello?
 
 [02:20:07] Caller 9 (Michael):  
-Hey Art, it's Michael from New Jersey. How you doing tonight?
+Hey Art, it's Michael from New Jersey. How are you doing tonight?
 
 [02:20:11] Art Bell:  
 Doing fine, Michael. What's up?
