@@ -974,10 +974,7 @@ Oh my God! I wonder if that's what's waiting for us or coming toward us now.
 Well, the weatherman,
 
 [00:50:32] Art Bell:  
-Because as I mentioned, my immediate neighbor here, a fellow named Dave, part of his roof is gone, and I mean it's gone down to where you can see the insulation
-
-[00:50:40] Caller 16 (Bill):  
-Flapping up.
+Because as I mentioned, my immediate neighbor here, a fellow named Dave, part of his roof is gone, and I mean it's gone down to where you can see the insulation flapping up.
 
 [00:50:40] Art Bell:  
 Oh yeah. And if it rains, that's not going to be good at all.
