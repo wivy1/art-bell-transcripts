@@ -305,19 +305,13 @@ It's true.
 And you don't want to have your head in the ground, but you you need to be realistic. So you do have to check and see what's happening in the world. But I think what I'm suggesting is that really it's wonderful and terrible all at the same time. And a lot of it is where we put our attention. I mean, here in the United States, everybody has their problems, but we don't have the problems that they have in Bosnia or many other parts of other third world countries. So everything is sort of relative. And I think personal action is required so that you know the good of one becomes good of all.
 
 [00:36:04] Art Bell:  
-Well,
-
-[00:36:05] Moira Timms:  
-Personal
-
-[00:36:05] Art Bell:  
-Action. Personal action on what level?
+Well, personal action. Personal action on what level?
 
 [00:36:08] Moira Timms:  
 Excuse me.
 
 [00:36:08] Art Bell:  
-Personal action, Moira, on what level? In other words,
+Personal action, Moira, on what level? In other words, what?
 
 [00:36:11] Moira Timms:  
 Well, any level that draws your interest and your passion, I would think. In the back of my book, for instance, I have a section. I mean, I'm calling it the 12-step program to personal and planetary health, and I'm listing areas where people can plug in and make a difference. I think that individuals tend to feel disempowered. You see, they say, " Well, what can I do? I'm just an individual. These huge forces are in motion. The government's, you know, not serving us the way it should. All of this and all this conspiracy stuff.
