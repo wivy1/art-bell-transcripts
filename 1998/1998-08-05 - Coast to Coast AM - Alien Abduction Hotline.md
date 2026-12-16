@@ -432,7 +432,7 @@ There really are no serious sanctions which we can use against him, short of mil
 [00:44:01] Dorothy McIntyre:  
 Professor Phillips directs the university's War and Ethics Program. Iraq's weapons of mass destruction and the ongoing sanctions will be the topic at Thursday's meeting of the U.N. Security Council. In just a few hours, Monica Lewinsky goes before a federal grand jury to testify about her relationship with President Clinton. As far as Mr. Clinton's testimony coming up the week from Monday,
 
-[00:44:20] Barry Toiv:  
+[00:44:20] Barry Toiv (recording):  
 He will testify truthfully and completely, and I have no way of elaborating on his words.
 
 [00:44:25] Dorothy McIntyre:  
@@ -1260,7 +1260,7 @@ I want us to drive the agenda of this country until the last hour of the last da
 [01:43:20] Dorothy McIntyre:  
 Mr. Clinton helped raise more than $1 million at last night's dinner. Money's on the minds of a lot of folks now that Wall Street has rebounded from Tuesday's big drop, closing up Wednesday with a nearly sixty-point gain. Mary Farrell is an analyst with PaineWebber in New York.
 
-[01:43:34] Mary Farrell:  
+[01:43:34] Mary Farrell (recording):  
 For individual investors, it's not market timing; it's time in the market. The longer term your time frame, the better off you are.
 
 [01:43:41] Dorothy McIntyre:  
