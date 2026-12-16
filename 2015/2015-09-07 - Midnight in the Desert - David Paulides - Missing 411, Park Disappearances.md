@@ -995,7 +995,7 @@ I have never, and I would never do that.
 Oh
 
 [01:44:21] David Paulides:  
-No! Law enforcement people and search and rescue people don't need help. And I think that the the the general mentality is is that the reason they're there is they they know a lot more than you. And at the early signs of a disappearance, Art, it's really hard to tell what the true facts are. Sometimes it takes weeks. Sometimes it takes months. Sometimes it takes the family reaching out to me to say, " Hey, somebody told us about you. These are the facts. Does it fit?" So, no, I would never ever do that because I know the response I'd get.
+No! Law enforcement people and search and rescue people don't need help. And I think that the general mentality is is that the reason they're there is they they know a lot more than you. And at the early signs of a disappearance, Art, it's really hard to tell what the true facts are. Sometimes it takes weeks. Sometimes it takes months. Sometimes it takes the family reaching out to me to say, " Hey, somebody told us about you. These are the facts. Does it fit?" So, no, I would never ever do that because I know the response I'd get.
 
 [01:45:02] Art Bell:  
 Okay. Whoever is next, it's your turn on the phone with David. Hi.
