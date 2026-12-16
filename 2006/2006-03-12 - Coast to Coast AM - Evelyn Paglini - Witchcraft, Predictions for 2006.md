@@ -1001,7 +1001,7 @@ And they are heavily in debt, borrowing equity from their home and living off th
 That's right.
 
 [01:03:36] Evelyn Paglini:  
-They are the ones that are going to be really getting squeezed. Why? One, not only the interest rate hikes, but oil prices will continue to climb. Look for seventy dollars a barrel by the end of the year. Now, do you remember when I said about an interruption of oil, and it happened?
+They are the ones that are going to be really getting squeezed. Why? One, not only the interest rate hikes, but oil prices will continue to climb. Look for $70 a barrel by the end of the year. Now, do you remember when I said about an interruption of oil, and it happened?
 
 [01:03:58] Art Bell:  
 I do, yes.
