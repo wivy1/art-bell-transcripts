@@ -227,9 +227,9 @@ However, he does think that children spontaneously recall other lifetimes, and h
 Well, that that would make sense, wouldn't it? Since it would be a fresher memory, if you could say that.
 
 [00:23:42] Leo Sprinkle:  
-Be especially between two and five, six those years where children are less constricted in terms of what they distinguish between something that's happening inside or outside. So they seem to be much more willing to talk about those experiences.
+It would be, especially between two and five, six, those years where children are less constricted in terms of what they distinguish between something that's happening inside or outside. So they seem to be much more willing to talk about those experiences.
 
-A nice little book by Peterson called " The Secret Life of Kids" describes the paranormal psychic experiences of youngsters and how parents and teachers can help them deal with these experiences.
+A nice little book by Peterson called "The Secret Life of Kids" describes the paranormal psychic experiences of youngsters and how parents and teachers can help them deal with these experiences.
 
 [00:24:13] Art Bell:  
 All right, Doctor, hold for just one second while we ID the station here. You're listening to Doctor Leo Sprinkle. This, of course, is Area 2000, 8:30 Pacific Time.
@@ -307,7 +307,7 @@ Yes, indeed, Belva. There seems to be a lot of studies going on, and of course, 
 Is there any documentation that you're aware of people who are able to affect any sort of material object, or actually do something-the old mind over matter business.
 
 [00:31:36] Leo Sprinkle:  
-Yeah, there's some studies. Some some parapsychologists claim that the PK, the psychokinetic effect, is not as strong in the mediums today as it used to be in Hume and some of the others who were able to produce ectoplasm or levitation or other things that were noted by many people around them.
+Yeah, there's some studies. Some some parapsychologists claim that the PK, the psychokinetic effect, is not as strong in the mediums today as it used to be in Home and some of the others who were able to produce ectoplasm or levitation or other things that were noted by many people around them.
 
 I have seen. I've watched a woman who was working with Charles Honorton when he was still alive, and she was able mentally to move an object along a platform, you know, along along like a desk or a piece of wood. Yes, it took a lot of energy, and she got tired of the. It's just like an athlete, and I have to practice several hours a day.
 
@@ -1042,7 +1042,7 @@ I see them often out there. No, I'm not out there very often. But a lot of peopl
 There are a lot of reports in the Southwest USA. Whether that's because there's more activity out there, whether it's because the sighting conditions are better, that's hard to know. But yes, there are many people in Nevada who report UFO sightings.
 
 [01:36:30] Caller 2:  
-I see. I was wondering because me and my mother watch you listen to your show very often, and we seem to see every now and then a weird object in the sky above, and it does come to display a. spacecraft of some kind, but we can't really see if it's a UFO or or or one of our ships. Sometimes.
+I see. I was wondering because me and my mother watch you listen to your show very often, and we seem to see every now and then a weird object in the sky above, and it does come to display a. spacecraft of some kind, but we can't really see if it's a UFO or one of our ships. Sometimes.
 
 [01:36:52] Art Bell:  
 All right, thank you, Colin. It is true, Doctor. Here in the desert, we have a very, very high count of sightings. I mean, we just have all kinds of sightings.
@@ -1170,7 +1170,7 @@ All right, thank you, caller. Listen on the air.
 [01:42:48] Leo Sprinkle:  
 Thank you. I have an opinion. I don't know whether it's the correct opinion. It may well be that that the French and the U.S. and Belgium and other governments are are doing this.
 
-However, it's puzzling to me when I talk with a person like Ida Kannenberg. She's written a book, UFOs and the Psychic Factor, another book, Alien Book of Truth. She had her UFO experience in 1940, and this was somewhat before it was popular to talk about flying saucers.
+However, it's puzzling to me when I talk with a person like Ida Kannenberg. She's written a book, UFOs and the Psychic Factor, another book, The Alien Book of Truth. She had her UFO experience in 1940, and this was somewhat before it was popular to talk about flying saucers.
 
 So I find the people who claim that the German rockets and the other World War II events are what caused people to socially and culturally become influenced into thinking that flying saucers and UFOs are extraterrestrial.
 
