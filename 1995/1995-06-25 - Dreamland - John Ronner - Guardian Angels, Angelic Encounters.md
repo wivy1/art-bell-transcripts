@@ -402,7 +402,7 @@ Yeah, I'm glad you brought that up because I forgot to touch on that. Right, the
 
 In a typical angel-in-disguise story, you might find yourself broken down on a deserted road. The helper tends to appear out of nowhere at a critical moment. You didn't notice him coming, and then disappear again at another critical moment. You when your attention is diverted. Once the assistance is rendered, another little key feature of this, which happened in this incident, is other people never see the helper, just the person who needs to see him. It's a it's a widespread it's reported on a widespread level there, and it's the skeptics have a hard time with this one, but it's pretty common out there, and it's I guess to get a handle on this, it's very much.
 
-It reminds me of the old TV series "Highway to Heaven" with the late actor Michael Landon playing the angel Jonathan Smith, who looked like a human being, tended to hang back and let people solve their own problems. He would be the catalyst for change, but not would not take drastic action himself.
+It reminds me of the old TV series "Highway to Heaven" with the late actor Michael Landon playing the angel Jonathan Smith, who looked like a human being, tended to hang back and let people solve their own problems. He would be the catalyst for change, but would not take drastic action himself.
 
 [00:45:23] Art Bell:  
 All right, here's another fax. This might be a skeptic from Honolulu, Jeffrey. He says, "Art, John said that we have to look at quote them end quote to be real. I don't see you on the radio, and yet I believe you are real. If angels are so real, why hide? I would like to get some help. I need help, and they hide from me." That's from Jeffrey.
