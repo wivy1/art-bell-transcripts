@@ -1262,10 +1262,10 @@ No, no, no, no, no. If you were to put a curse on somebody,
 Yeah.
 
 [01:17:20] Art Bell:  
-There is popular legend that there's karma, right? And and so you would
+There is popular legend that there's karma, right?
 
 [01:17:25] Evelyn Paglini:  
-Pay the price.
+And and so you would pay the price.
 
 [01:17:25] Art Bell:  
 That's my question, young.
