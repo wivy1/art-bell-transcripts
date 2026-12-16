@@ -1216,7 +1216,7 @@ That you're rebelling from nothing like that.
 No, I wasn't even rebelling. I if anything, I was just very curious, and I wanted to get to the bottom of you know, is there life? Really, for me, it was like, is there life after death? I remember when I first conceived as a child of my own mortality-that like I'm gonna die-it shook me to the bone. I couldn't, you know, I hyperventilated in front of my mother for ten minutes. I couldn't catch my breath.
 
 [01:57:16] Art Bell:  
-Do you honestly believe, Matthew, that you've given your nemesis, the paranormal, a fair study before rejecting?
+Do you honestly believe, Matthew, that you've given your nemesis, the paranormal, a fair study before rejecting it?
 
 [01:57:26] Matthew Alper:  
 Well, it was one of the first things I did study. I would think so. It was a curiosity to me as a kid. It's like, wow, is it possible that like you know we can read each other's minds or I can levitate things? Yes. This was the most immediate fascination because it didn't even entail needing God to help me. I might have had powers built within me to do these wonderful magical things, and as I explored them, I just found that not one of them held through, and I never saw one validated case of someone who could do any of these things. Now, I wanted to point out, like before, you brought up this, you know, people who claim that there are experiments done that suggest that people have been healed from those who, you know, as an example of, let's say, a paranormal force.
