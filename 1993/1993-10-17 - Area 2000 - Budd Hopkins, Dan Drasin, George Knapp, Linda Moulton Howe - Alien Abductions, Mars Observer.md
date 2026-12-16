@@ -63,7 +63,7 @@ Right.
 [00:07:59] George Knapp:  
 A few weeks ago we hinted on this program that we might have some definitive evidence concerning the Bob Lazar Area 51 alien technology story. Well, this week that evidence was made public for the first time during this library lecture, and this will mark the first time it's been broadcast anywhere. In a nutshell, this is it, Art. A few months ago, a company in California purchased some photos taken by a Soviet satellite in the summer of 1988. This is just a little bit before Bob Lazar started working, allegedly started working at S4 Papoose. Photos in question were targeted at Groom and Papoose Lakes here in Nevada. Bob Lazar said he saw flying saucers, alien technology stored and tested at Papoose Lake. A story which no one will confirm, and which, as you know, a lot of people refuse to believe.
 
-Well, this photo, as amazing as it might sound, apparently caught a large metallic disc-shaped craft flying above Papoose Lake. Have seen this thing? Some former NASA imagery specialists have seen it. They have analyzed it. It is a big, fat, flying saucer on film above the area where Lazar said they were being flown.
+Well, this photo, as amazing as it might sound, apparently caught a large metallic disc-shaped craft flying above Papoose Lake. I've seen this thing. Some former NASA imagery specialists have seen it. They have analyzed it. It is a big, fat, flying saucer on film above the area where Lazar said they were being flown.
 
 [00:09:07] Art Bell:  
 Wow, that really does earn a wow. Do you have a copy of it, George?
