@@ -627,10 +627,10 @@ Is there anything that the two of you think that you've learned about the nature
 I believe that these voices that we record. I mean, you can hear the personality in them. You can hear the emotion that they that they display, and I think that you know, however you act in life is how you're going to act on the other side. And I mean, obviously there are a lot of loving and caring and nice people in the world now, and the majority of them so,
 
 [01:01:34] Art Bell:  
-And a lot of grumpy SOBs. There are
+And a lot of grumpy SOBs.
 
-[01:01:37] Brendan Cook:  
-A lot of,
+[01:01:37] Barbara McBeath:  
+There are a lot of people.
 
 [01:01:37] Art Bell:  
 And they end up they end up the same way on the other side. Now that means that your personality, that which is you, is carried forth.
