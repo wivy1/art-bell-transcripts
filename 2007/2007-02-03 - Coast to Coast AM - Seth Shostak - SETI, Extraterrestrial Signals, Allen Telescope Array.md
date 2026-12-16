@@ -1481,7 +1481,7 @@ Seth, Einstein also said something about spooky action at a distance.
 Yeah, he was talking about quantum mechanics. He didn't like it.
 
 [02:15:04] Art Bell:  
-Yeah, he didn't like it. Yeah, yeah, that's right. He didn't. He didn't like it, but it nevertheless appears to be true.
+Yeah, he didn't like it. Yeah, yeah, that's right. He didn't. He didn't like it, but it nevertheless appears to be true, doesn't it?
 
 [02:15:11] Seth Shostak:  
 It is. Yes.
