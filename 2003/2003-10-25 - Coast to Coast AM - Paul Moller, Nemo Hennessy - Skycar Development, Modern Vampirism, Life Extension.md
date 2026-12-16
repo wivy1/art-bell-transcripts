@@ -515,7 +515,7 @@ Sure. You imagine yourself to be thought of in the sense of the Wright brothers 
 Well, I wouldn't put myself there yet. I would think that if we're successful in the next year, and I and I'm very optimistic, we will. We certainly will introduce a new introduce, and that's what I'm you know we won't provide at this point, but we will introduce a new type of technology that when people realize can be done, that we may have another you know bubble technological bubble, and at least this time it'll have some real you know real material behind it,
 
 [00:54:37] Art Bell:  
-Some substance, huh? Well, so you really think that by spring, I'll be watching Dan Rather or CNN or whatever newscast, and I'm going to see a Skycar hovering above a lake.
+Some substance, huh? Well, so you really think that by spring, I'll be watching Dan Rather or CNN or whatever newscast, and I'm going to see a Skycar hovering above a lake?
 
 [00:54:48] Paul Moller:  
 Oh yes, I mean actually, we've seen it on Peter Jennings already. He showed one of our earlier flights. So we've been on the national television and even on CNN a couple times. So we've had pretty dramatic coverage of some of the previous flights.
