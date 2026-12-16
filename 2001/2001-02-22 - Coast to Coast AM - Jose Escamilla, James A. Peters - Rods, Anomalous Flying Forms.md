@@ -1103,7 +1103,13 @@ Under let you let me see this one more time here. Underneath him, huh?
 Uh huh. And you see where the emblem is for the Channel Thirteen News? Right around there, it makes a U turn and goes back where it came from. But you have to see the picture. The guy and the camera is tilting straight down. Everything's a blur in the background. Both the rod and you know the jumper are in focus. But the thing is, the guy's going straight down. The rod is falling straight down with him, yet traveling in a path makes a U turn and goes back.
 
 [01:15:58] Art Bell:  
-Okay, there is no creature in the world that can do that. To you, what does that? What kind of interaction does that mean? The rod is doing? Is it being? Is it being playful? Is it just being curious that something else is moving very fast in this case?
+Okay.
+
+[01:15:58] Jose Escamilla:  
+There is no creature in the world that can do that.
+
+[01:16:00] Art Bell:  
+To you, what does that? What kind of interaction does that mean? The rod is doing? Is it being? Is it being playful? Is it just being curious that something else is moving very fast in this case?
 
 [01:16:12] Jose Escamilla:  
 I think it's probably showing off for the cameras and saying, "Look what I can do!" Ah, I'm serious. That's the most incredible shot ever of a rod.
