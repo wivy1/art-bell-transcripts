@@ -104,10 +104,10 @@ That's correct. And so upstairs, as it was approaching the atmosphere.
 There you are. So not only did we fail with the main unit, but the other two are also dead as doorknobs. Now, what are the odds of that?
 
 [00:08:27] Richard C. Hoagland:  
-Well, I'm I guess I'm Johnist, but when I was listening to John Brandenburg the other night talk on your show about people at JPL telling him that they didn't really want to find anything because it would kind of upset the apple cart.
+Well, I'm I guess I'm jaundiced, but when I was listening to John Brandenburg the other night talk on your show about people at JPL telling him that they didn't really want to find anything because it would kind of upset the apple cart.
 
 [00:08:41] Art Bell:  
-I figure use that straight up in bed.
+I figure you sat straight up in bed.
 
 [00:08:43] Richard C. Hoagland:  
 Well, it's nothing we don't know.
