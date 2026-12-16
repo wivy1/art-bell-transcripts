@@ -718,10 +718,10 @@ And that book is called The Conscious Universe. Its author, Dean Radin. In a mom
 Thanks very much, Art.
 
 [00:51:01] Art Bell:  
-Do you carry a now that it's published? Do you carry a copy of this book around just in case you get on a train and run into a couple like that?
+Do you carry a now that it's published? Do you carry a copy of this book around just in case you get on a train and run into a couple like that now?
 
 [00:51:09] Dean Radin:  
-Now, I don't. But after listening to you read the preface, I think what I should do is have you read the entire book, and then I'll have an audio version that I can give to people.
+I don't. But after listening to you read the preface, I think what I should do is have you read the entire book, and then I'll have an audio version that I can give to people.
 
 [00:51:20] Art Bell:  
 Yeah, I've done a couple of those. They're kind of fun, actually. It's that's a great preface, just a great, great preface. And you know, here, this program is such a mixture of people. I mean, there are the believers, the devotees, and then there is a very large core group of skeptics as well that listen to this program. I'm not sure why. I guess they want to hear how wild it can get, or that they want to be able to chuckle and know what's going on in the other camp. I don't know why they listen, but they are very skeptical, and they are out there listening tonight.
