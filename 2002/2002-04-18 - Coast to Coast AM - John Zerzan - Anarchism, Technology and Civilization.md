@@ -1190,10 +1190,10 @@ Well, it's another collection. Actually, none of these, virtually none of them, 
 But how did you write them? Did you scribble them while a candle burned in the background and in a little hut somewhere in Idaho? In a cave, right? With just a piece of carbon in a rock.
 
 [02:09:25] John Zerzan:  
-Well, no, I don't have a word processor, but I have running water and a number of things like that.
+Well, no, I don't have a word processor, but I have running water and a number of things like that, actually.
 
 [02:09:33] Art Bell:  
-Actually, running water.
+Running water?
 
 [02:09:35] John Zerzan:  
 Yeah, hot water too.
