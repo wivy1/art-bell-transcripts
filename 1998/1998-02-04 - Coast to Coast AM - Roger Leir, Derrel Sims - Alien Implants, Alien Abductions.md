@@ -389,7 +389,7 @@ Well, let's call it, for lack of a better term, a scientific curiosity. You know
 But I mean, this really is this is your field of expertise. So I mean, if an object is within somebody in their foot, wherever there absolutely must be a point of entry. If this object is a foreign object, alien or otherwise, there's got to be a place where it went in.
 
 [00:32:58] Roger Leir:  
-Well, phrase from John Maxwell, abduction. I guess we have to deal with alternate realities. If we accept these as truths, then we are dealing with alternate realities. And if there is such a thing as a being who can certainly materialize in your room at night, come through a wall, ceiling, or solid objects, then I would suppose that it's not really much of a feat to disassociate living matter.
+Well, to borrow a phrase from John Mack's book, *Abduction*, I guess we have to deal with alternate realities. If we accept these as truths, then we are dealing with alternate realities. And if there is such a thing as a being who can certainly materialize in your room at night, come through a wall, ceiling, or solid objects, then I would suppose that it's not really much of a feat to disassociate living matter.
 
 [00:33:31] Art Bell:  
 Well, no offense at all to the people who tell the abduction stories, but they are stories, and here we are dealing with physical evidence.
