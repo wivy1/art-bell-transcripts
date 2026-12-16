@@ -1404,7 +1404,7 @@ Well, actually, this cosmic background radiation, which comes from all parts of 
 So wait a minute. I need to understand this. You're saying there is something beyond that 15 billion year mark. There is radiation. There's
 
 [01:55:04] Charles Seife:  
-There is radiation that 13.7 billion years ago is when the Big Bang was, and about 300,000 to 400,000 years after that, for the for those 300,000 to 400,000 years, the universe was a seething ball of plasma that was just glowing, and that glow is what the cosmic background radiation is. After about 370,000 light years after the Big Bang, the plasma cooled, condensed, and that light flowed free, and in all directions of the sky, the entire universe was this ball of glowing plasma, and from every point in the universe.
+There is radiation that 13.7 billion years ago is when the Big Bang was, and about 300,000 to 400,000 years after that, for the for those 300,000 to 400,000 years, the universe was a seething ball of plasma that was just glowing, and that glow is what the cosmic background radiation is. After about 370,000 years after the Big Bang, the plasma cooled, condensed, and that light flowed free, and in all directions of the sky, the entire universe was this ball of glowing plasma, and from every point in the universe.
 
 [01:55:46] Art Bell:  
 You mean almost like somebody said, "Let there be light."
