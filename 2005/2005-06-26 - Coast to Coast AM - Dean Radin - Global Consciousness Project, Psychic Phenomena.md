@@ -590,7 +590,7 @@ Final thing: see if you can get Rollye James in occasionally on the weekends.
 Oh well, that was only the second thing. You said three.
 
 [00:38:03] Caller 14:  
-First that I love the show. Second, third-
+First that I love the show. Second, third, Rollye James.
 
 [00:38:07] Art Bell:  
 Yeah.
