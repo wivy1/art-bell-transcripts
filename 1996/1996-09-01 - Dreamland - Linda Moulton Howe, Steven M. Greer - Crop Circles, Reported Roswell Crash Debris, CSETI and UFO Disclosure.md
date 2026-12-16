@@ -152,10 +152,10 @@ Yes. The first two to appear, one is a little smaller than the other. The larger
 And so now the question is, what are these objects? And if they are the objects that have been making the formations for the last seven, eight, nine, maybe ten years, in fact, are they someone's technology, or are they in fact some kind of non-human intelligence interaction with these formations?
 
 [00:12:25] Colin Andrews:  
-Well, that that's right. I mean, I think if we can confirm fairly urgently, fairly soon, the authenticity of this footage, this is going to open up a huge can of worms because I have already established that there was a major NATO military exercise in that area that night. There was a military presence that general area that night? And of course, people are already beginning to wonder. Well, you know, are these fears some part of our our technology? And are the military directly involved? Well, if they are, there's something here new for sure. Right. Right. Advanced technology, regardless of
+Well, that that's right. I mean, I think if we can confirm fairly urgently, fairly soon, the authenticity of this footage, this is going to open up a huge can of worms because I have already established that there was a major NATO military exercise in that area that night. There was a military presence that general area that night? And of course, people are already beginning to wonder. Well, you know, are these fears some part of our our technology? And are the military directly involved? Well, if they are, there's something here new for sure. Right. Right.
 
 [00:13:03] Linda Moulton Howe:  
-Whether it's human made or other intelligence made.
+Advanced technology, regardless of whether it's human made or other intelligence made.
 
 [00:13:09] Colin Andrews:  
 That's right. I have engaged an agency in England at a personal cost to investigate the cameraman, and I'm saying that publicly, of course, for the first time. But I think that's a responsible thing to do. And beyond that, you know, I would want to engage the very best people in the world to analyze this footage, as far as the man is as far as the man is concerned, I think we need to be a little more satisfied as to what motive might be and what he's up to, basically. Well,
