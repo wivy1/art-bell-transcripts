@@ -82,88 +82,88 @@ Well, now switching gears to unusual phenomena and unidentified sky objects, I t
 [00:18:51] Art Bell:  
 All right. Now, this is a minister you're going to hear from.
 
-[00:18:54] Larry Riesel:  
+[00:18:54] Larry Riesel (recording):  
 Well, as we're sitting there facing to the west, then it would be more to our southwest, probably about 10 to 15 miles away from us. We watched this orange object come up over these bluffs, these mesas, probably about oh 50 feet above these bluffs, and then wink out. And then again, about another 15 minutes, did it again. And it would be it hang there stationary for a while. It was kind of looked like a molten orange liquid. And as when it went down again, you could see an arc of orange light behind one of the mazes of the bluff.
 
-[00:19:39] Linda Moulton Howe:  
+[00:19:39] Linda Moulton Howe (recording):  
 And it just repeated this half a dozen times.
 
-[00:19:43] Larry Riesel:  
+[00:19:43] Larry Riesel (recording):  
 Right, about the span of forty minutes.
 
-[00:19:45] Linda Moulton Howe:  
+[00:19:45] Linda Moulton Howe (recording):  
 And when you looked at this object through binoculars, what did you see?
 
-[00:19:51] Larry Riesel:  
+[00:19:51] Larry Riesel (recording):  
 Nice round, circular object, kind of a molten orange, with a little bit of reddish color to it.
 
-[00:19:59] Linda Moulton Howe:  
+[00:19:59] Linda Moulton Howe (recording):  
 And when you say molten, I think of lava. Right. Do you mean that it had a kind of motion to it? Yeah. So that the whatever the surface of this orange glowing was, it did appear to have some kind of flowing motion. Right, which people have described in other sightings as well.
 
-[00:20:20] Nona:  
+[00:20:20] Nona (recording):  
 It was the slow, like you know, a lava lamp. No lava lamp. Well, it was so brilliant, and it just kind of looked like that, but it was quick. It was thick. I don't know how.
 
-[00:20:32] Linda Moulton Howe:  
+[00:20:32] Linda Moulton Howe (recording):  
 Mhm.
 
-[00:20:32] Nona:  
+[00:20:32] Nona (recording):  
 The whole, whatever that was, it was thick, and very brilliant, orangey red.
 
-[00:20:39] Linda Moulton Howe:  
+[00:20:39] Linda Moulton Howe (recording):  
 Mhm.
 
-[00:20:40] Nona:  
+[00:20:40] Nona (recording):  
 A very interesting thing, because it was so thick, and then the light when it went up the second or third time, it didn't make it. This is what I call it. But there was still a glow.
 
-[00:20:54] Linda Moulton Howe:  
+[00:20:54] Linda Moulton Howe (recording):  
 Mhm.
 
-[00:20:54] Nona:  
+[00:20:54] Nona (recording):  
 In the sky.
 
-[00:20:56] Linda Moulton Howe:  
+[00:20:56] Linda Moulton Howe (recording):  
 Mhm.
 
-[00:20:57] Nona:  
+[00:20:57] Nona (recording):  
 And it just looked like it was having trouble getting airborne to me, and then suddenly, and then it was up. It was there.
 
-[00:21:05] Linda Moulton Howe:  
+[00:21:05] Linda Moulton Howe (recording):  
 It went up.
 
-[00:21:06] Nona:  
+[00:21:06] Nona (recording):  
 Yeah, it got from zero. I mean, to that. I don't. Of course, I don't know. It's just one of those strange things that we don't know anything about.
 
-[00:21:15] Larry Riesel:  
+[00:21:15] Larry Riesel (recording):  
 And the orange object winks out, and the next thing I know, it's probably twenty thousand feet in the air because it looks about the size to be a passenger jet, the light. And now it's two lights together, extremely bright, almost like two stars together, and it's wobbling back and forth. And we watch this for another ten or fifteen minutes or more, and it finally kind of disappears and winks out. But it went from that really round, circular light, and then it went from what 200 to 300 feet off the ground to around 20,000 feet without going in between.
 
-[00:22:05] Linda Moulton Howe:  
+[00:22:05] Linda Moulton Howe (recording):  
 Well, from your sky watches the last couple of years, what was the other most astonishing thing you've seen?
 
-[00:22:13] Nona:  
+[00:22:13] Nona (recording):  
 Same area, okay. You just have to see the area to know it's very remote. It was one of these orange globes that we see. Only it was to me it was not round. These orange globes that we see so near prominent around here. This was more oval shaped, and it wasn't this orange; it was just a light, and it had no nothing. I mean, it there was no things on it, you know, no no lights. I think it was just a glow. But the thing that when it looked like these little twinkling lights just flew out of it was coming out, and they were going in direction, if I remember correctly. Okay, they came out the south door. Okay, we'll call it like the thing had a door on it. Came out of the south door, circled around, and went to the north. All these little lights, and I don't know how many. I didn't count them.
 
-[00:23:01] Linda Moulton Howe:  
+[00:23:01] Linda Moulton Howe (recording):  
 But more than half a dozen.
 
-[00:23:03] Nona:  
+[00:23:03] Nona (recording):  
 Oh yeah, yeah, a lot.
 
-[00:23:06] Linda Moulton Howe:  
+[00:23:06] Linda Moulton Howe (recording):  
 Yeah. And what happened to the orange glowing thing after the little twinkly lights?
 
-[00:23:13] Nona:  
+[00:23:13] Nona (recording):  
 After a while, it blinked out.
 
-[00:23:15] Linda Moulton Howe:  
+[00:23:15] Linda Moulton Howe (recording):  
 Have there been any reports of any unusual animal deaths?
 
-[00:23:18] Larry Riesel:  
+[00:23:18] Larry Riesel (recording):  
 I talked to an auctioneer and a land broker. This has been a couple, oh, well, about a month ago, at an auction. And I had we got to talking about Bible prophecies and different things like that. And I asked if anybody talked to him about cattle mutilations, and he said some ranchers had talked to him about it, but he wouldn't give out any names or anything like that because no one wanted to talk about it.
 
-[00:23:43] Linda Moulton Howe:  
+[00:23:43] Linda Moulton Howe (recording):  
 Implying that there have been some.
 
-[00:23:45] Larry Riesel:  
+[00:23:45] Larry Riesel (recording):  
 There had been along the Arkansas Valley or Arkansas River here in the valley, somewhere between here and Fowler, and the area. But he wouldn't elaborate on it. He just said, " Well, he said, you know, they just don't want to talk about it." Because I'll just tell you that I have heard it.
 
 [00:24:02] Linda Moulton Howe:  
