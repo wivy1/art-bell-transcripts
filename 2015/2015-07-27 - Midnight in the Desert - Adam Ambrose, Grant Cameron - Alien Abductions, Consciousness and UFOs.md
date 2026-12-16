@@ -707,7 +707,7 @@ It's on. It's on. Sure, it's on the Diane Rehm website. We have it, yes.
 God, I would love to hear that. I would love to hear it.
 
 [01:11:24] Grant Cameron:  
-In fact, you interviewed me when we it happened.
+In fact, you interviewed me when we were talking about it.
 
 [01:11:27] Art Bell:  
 We could have. We could have. Too bad. I guess you didn't get an opportunity to do a follow up, did you?
