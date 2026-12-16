@@ -1578,571 +1578,571 @@ Good morning. This is a little bit of new bumper music that I thought you might 
 [02:14:05] Art Bell:  
 From the high desert. She has a haunting voice, doesn't she? Kind of reminiscent of the early Stevie Nicks, I think. That's brand new, and I'm not even tell you what it is just yet. I've got something very serious coming up for you in a moment, so stay right where you are. Well, now I've seen it all. Technology-they're on the web now at `www.play.com`. That's P-L-A-Y dot com. Well, all right. In the last hour, for those of you who did not get here, Linda Moulton Howe interviewed Dr. Mark Carlotto doing the photograph enhancement work from the photographs taken by Dr. Malin. Dr. Carlotto was lamenting the fact that they were taken at a 45. In other words, the face on Mars was taken at roughly a 45 degree angle from the spacecraft to the face, he was lamenting, of course, the haze that Dr. Malin now admits was in that photograph as well. The obvious wish would be that they had taken a photograph of the face from a spot directly above the face, so that we might duplicate what we had previously, so many years ago, 22 years ago, with the Viking images, and judge whether or not we had the same thing. Well, what if we do have those photographs? I received a detailed three-page fax from, I will call him Kent for now, in Ohio earlier today. Linda Moulton Howe has also talked to Kent at my behest and feels that what he has to say is solid as a rock. Kent was a Jet Propulsion Laboratory employee who was just fired. He's on the line now. Kent, welcome to the program.
 
-[02:16:08] Kent:  
+[02:16:08] Kent (recording):  
 Hi, Art.
 
-[02:16:08] Art Bell:  
+[02:16:08] Art Bell (recording):  
 Hi. I think we should begin this story by finding out how you came to be employed by JPL. Apparently, you were in the what branch of the military were you in?
 
-[02:16:21] Kent:  
+[02:16:21] Kent (recording):  
 I was in the Army.
 
-[02:16:22] Art Bell:  
+[02:16:22] Art Bell (recording):  
 The Army.
 
-[02:16:23] Kent:  
+[02:16:23] Kent (recording):  
 And I was stationed over there in Germany for four and a half years.
 
-[02:16:29] Art Bell:  
+[02:16:29] Art Bell (recording):  
 Yes, sir.
 
-[02:16:29] Kent:  
+[02:16:29] Kent (recording):  
 And while I was there, I was supposed to I had gone through the series of clicks and checks to get a security clearance. I had a secret or better,
 
-[02:16:41] Art Bell:  
+[02:16:41] Art Bell (recording):  
 Secret or better security clearance. And the reason for that,
 
-[02:16:44] Kent:  
+[02:16:44] Kent (recording):  
 Ah, the reason for that was is that I was a driver there for 37 Transportation Group, right there in Kaiserslautern and right there at Kleber Kaserne.
 
-[02:16:53] Art Bell:  
+[02:16:53] Art Bell (recording):  
 Okay,
 
-[02:16:53] Kent:  
+[02:16:53] Kent (recording):  
 And I was there during the very early '80s during the Pershing II missile buildups. And anybody that hauled the missiles had to have a secret clearance.
 
-[02:17:05] Art Bell:  
+[02:17:05] Art Bell (recording):  
 That makes sense. You haul Pershings, you better have a clearance.
 
-[02:17:08] Kent:  
+[02:17:08] Kent (recording):  
 Yes, sir.
 
-[02:17:09] Art Bell:  
+[02:17:09] Art Bell (recording):  
 So you did that. You were in the military for how long?
 
-[02:17:12] Kent:  
+[02:17:12] Kent (recording):  
 Total of six years.
 
-[02:17:13] Art Bell:  
+[02:17:13] Art Bell (recording):  
 Six years. All right. And how long ago did you get out, by the way?
 
-[02:17:16] Kent:  
+[02:17:16] Kent (recording):  
 I got out in April of ' 85.
 
-[02:17:19] Art Bell:  
+[02:17:19] Art Bell (recording):  
 April of '85. All right. What did you do after you got out?
 
-[02:17:24] Kent:  
+[02:17:24] Kent (recording):  
 Well, I got out and I got a driving job there for Brock's Transport there out of Los Angeles. I had originally at ETS out of the Army up there at Fort Lewis. I was up there with the 109th MI Battalion.
 
-[02:17:39] Art Bell:  
+[02:17:39] Art Bell (recording):  
 Yes, sir.
 
-[02:17:40] Kent:  
+[02:17:40] Kent (recording):  
 And I certainly enjoyed the Northwest and everything else. And I wasn't married and single and everything, and had a little bit of money in the bank and had bought a vehicle. So I just traveled down I-5 and kind of picked up stakes down there in Southern California for a little while and got my chauffeur's license and went to work for Brock's Transport, which was a coast-to-coast produce carrier or whatnot, you know they were common carrier.
 
-[02:18:05] Art Bell:  
+[02:18:05] Art Bell (recording):  
 And how long were you there?
 
-[02:18:07] Kent:  
+[02:18:07] Kent (recording):  
 I was approximately employed there for until '92.
 
-[02:18:11] Art Bell:  
+[02:18:11] Art Bell (recording):  
 Until '92, right? Then what?
 
-[02:18:13] Kent:  
+[02:18:13] Kent (recording):  
 And then I didn't really like being over the road all that much, and so I went ahead and I got a courier job right there in the Los Angeles area. I worked for a courier company, Al De Bezusa, and then through that courier company there was I heard of an opening there at the JPL, and I went ahead and
 
-[02:18:35] Art Bell:  
+[02:18:35] Art Bell (recording):  
 That's the Jet Propulsion Laboratory in Pasadena.
 
-[02:18:37] Kent:  
+[02:18:37] Kent (recording):  
 Yes, sir. That's the Jet Propulsion Laboratory in Pasadena, California.
 
-[02:18:40] Art Bell:  
+[02:18:40] Art Bell (recording):  
 Okay, so you were a courier applying to JPL to do what?
 
-[02:18:44] Kent:  
+[02:18:44] Kent (recording):  
 I was basically applying there to be a gopher.
 
-[02:18:49] Art Bell:  
+[02:18:49] Art Bell (recording):  
 Go for this. Go for that.
 
-[02:18:50] Kent:  
+[02:18:50] Kent (recording):  
 Yes, sir.
 
-[02:18:51] Art Bell:  
+[02:18:51] Art Bell (recording):  
 Go for coffee. Go for.
 
-[02:18:52] Kent:  
+[02:18:52] Kent (recording):  
 Yes. Well, I didn't really do do the coffee bit. I was basically your usual errand boy. I didn't bring Chinese takeout or anything, and but I was your basic errand boy there. I ran errands for the upper mucky mucks and the big wigs and just basic every everyday stuff.
 
-[02:19:13] Art Bell:  
+[02:19:13] Art Bell (recording):  
 All right, you were employed by JPL as of about what date?
 
-[02:19:17] Kent:  
+[02:19:17] Kent (recording):  
 June 13th of '97.
 
-[02:19:19] Art Bell:  
+[02:19:19] Art Bell (recording):  
 And apparently they liked the fact that you were ex military. You'd been a courier. Ah, yes. You had a secret clearance or better, and they liked all of that you.
 
-[02:19:30] Kent:  
+[02:19:30] Kent (recording):  
 Yes, a gentleman by the name of Mister Skyler hired me down there, and he had made the comment. He said that they like the fact that I had a secret or better security clearance there in the military, and I had just made a quick statement, you know, a gopher. What's he need to? Well, he says you might be handling some sensitive documents here and there. I said, okay, no problem.
 
-[02:19:55] Art Bell:  
+[02:19:55] Art Bell (recording):  
 How long were you an employee of JPL?
 
-[02:19:57] Kent:  
+[02:19:57] Kent (recording):  
 How long was I employed there?
 
-[02:19:59] Art Bell:  
+[02:19:59] Art Bell (recording):  
 Yes, sir.
 
-[02:19:59] Kent:  
+[02:19:59] Kent (recording):  
 I was employed there for approximately ten months.
 
-[02:20:03] Art Bell:  
+[02:20:03] Art Bell (recording):  
 Ten months. All right. Something obviously got in the way of continued employment at JPL. So, I guess it's time for you to tell that story. You were given something for Federal Express. Is is that right?
 
-[02:20:24] Kent:  
+[02:20:24] Kent (recording):  
 Yes. One of my duties was to Federal Express out photographs. And the day in question, I had I was given a when they give us photographs, they're in between two thin sheets of cardboard.
 
-[02:20:41] Art Bell:  
+[02:20:41] Art Bell (recording):  
 Makes sense, right?
 
-[02:20:43] Kent:  
+[02:20:43] Kent (recording):  
 And they roll them up very very loosely there. And my job is to take the photographs and put them into the Federal Express cylinders. Put the cap onto the Federal Express cylinder, seal it, take it down to the lady where the Federal Express machine is, and then she fills out the labels, puts them on there, and puts them into the outbound box for Federal Express.
 
-[02:21:05] Art Bell:  
+[02:21:05] Art Bell (recording):  
 Sure, makes sense.
 
-[02:21:05] Kent:  
+[02:21:05] Kent (recording):  
 Well, the day in question, there was I was given these photographs.
 
-[02:21:10] Art Bell:  
+[02:21:10] Art Bell (recording):  
 What was the day in question, by the way?
 
-[02:21:13] Kent:  
+[02:21:13] Kent (recording):  
 April 14th.
 
-[02:21:13] Art Bell:  
+[02:21:13] Art Bell (recording):  
 April 14th of this year. In other words, just a few days ago.
 
-[02:21:18] Kent:  
+[02:21:18] Kent (recording):  
 Yes.
 
-[02:21:18] Art Bell:  
+[02:21:18] Art Bell (recording):  
 Okay.
 
-[02:21:19] Kent:  
+[02:21:19] Kent (recording):  
 And after receiving the photographs, I immediately went over to the Federal Express supply closet, which there's other people that have access there, and we were allowed to photograph cylinders. So then I called Federal Express to, and a lady answered the phone, and I told her that I needed some FedEx supplies to include some photo cylinders. And she had courier would bring them by, and so then I didn't have much to do until FedEx got there. So I went into the break room. I like sitting there by one by the window there at the back table. And anyway, I was sitting there drinking some hot chocolate there when the maintenance tech guy walked in. You know, we always we've always seen each other in halls and whatever. You know, we've always give the guy greeting of the day, you know, and everything. And so we didn't really know each other, but you know, we've seen each other before. So he comes into the break room and he says, " You're taking break a little early," and I told him I was waiting on FedEx. So he had gone to the coffee machine and got himself a cup of coffee, and he was right-handed, and the photographs in question were right there on the side of the table. And now
 
-[02:22:42] Art Bell:  
+[02:22:42] Art Bell (recording):  
 These are the photographs that were in your possession to be turning over to FedEx.
 
-[02:22:45] Kent:  
+[02:22:45] Kent (recording):  
 Yes, and I set them down onto the table so I could hold so I could eat my crackers and hold my book.
 
-[02:22:53] Art Bell:  
+[02:22:53] Art Bell (recording):  
 I understand. Okay.
 
-[02:22:55] Kent:  
+[02:22:55] Kent (recording):  
 And I set them down right there at the edge of the table, and the gentleman had come and sat down there to you know we were talking, and he had sat down, and he's right-handed, and his cup when he sat down it on when he sat down the coffee cup onto the table.
 
-[02:23:16] Art Bell:  
+[02:23:16] Art Bell (recording):  
 Right.
 
-[02:23:17] Kent:  
+[02:23:17] Kent (recording):  
 The photographs rolled off the table, kind of at a diagonal area, and one of the photographs had completely come out of the between the two cardboard sheets.
 
-[02:23:32] Art Bell:  
+[02:23:32] Art Bell (recording):  
 Mm-hmm.
 
-[02:23:32] Kent:  
+[02:23:32] Kent (recording):  
 And he looks down there and says, "Hey, look! It's a picture of a mask down there."
 
-[02:23:37] Art Bell:  
+[02:23:37] Art Bell (recording):  
 A mask.
 
-[02:23:38] Kent:  
+[02:23:38] Kent (recording):  
 A mask.
 
-[02:23:41] Art Bell:  
+[02:23:41] Art Bell (recording):  
 Uh-huh.
 
-[02:23:42] Kent:  
+[02:23:42] Kent (recording):  
 And so I bent over to pick up that picture. I set it down on the table, and I had to unroll that so I could put that picture back in there.
 
-[02:23:52] Art Bell:  
+[02:23:52] Art Bell (recording):  
 Right.
 
-[02:23:52] Kent:  
+[02:23:52] Kent (recording):  
 There was a total of nine photographs in there.
 
-[02:23:55] Art Bell:  
+[02:23:55] Art Bell (recording):  
 Nine photographs.
 
-[02:23:56] Kent:  
+[02:23:56] Kent (recording):  
 Nine photographs. Two were of masks, and others were of structures.
 
-[02:24:01] Art Bell:  
+[02:24:01] Art Bell (recording):  
 When you say a mask, what do you mean?
 
-[02:24:06] Kent:  
+[02:24:06] Kent (recording):  
 Well, it was a full it was a full aerial shot of a face. And the
 
-[02:24:13] Art Bell:  
+[02:24:13] Art Bell (recording):  
 Excuse me, oh excuse me, Kent, the face on Mars.
 
-[02:24:19] Kent:  
+[02:24:19] Kent (recording):  
 Ah yes. It was face on Mars.
 
-[02:24:22] Art Bell:  
+[02:24:22] Art Bell (recording):  
 Were there dates on these photographs?
 
-[02:24:24] Kent:  
+[02:24:24] Kent (recording):  
 Yes, there were dates on there were dates on the photographs.
 
-[02:24:27] Art Bell:  
+[02:24:27] Art Bell (recording):  
 What were the dates?
 
-[02:24:28] Kent:  
+[02:24:28] Kent (recording):  
 All right, the one was dated April 2nd, and then there was another one there of the other mask, which was dated April 2nd as well.
 
-[02:24:37] Art Bell:  
+[02:24:37] Art Bell (recording):  
 April 2nd. April 2nd. And now this was. Let us be sure what we're talking about. A picture what you call the mask, the face on Mars, obviously, taken from what angle?
 
-[02:24:51] Kent:  
+[02:24:51] Kent (recording):  
 Well, it was a it was almost a direct overlook. Was almost a direct overlook. The face was just to the side of the center of the picture itself, and
 
-[02:25:03] Art Bell:  
+[02:25:03] Art Bell (recording):  
 Not at a 45-degree angle.
 
-[02:25:06] Kent:  
+[02:25:06] Kent (recording):  
 No, no, no, not at a 45-degree angle. I mean, was it? If you looked at this picture, I mean, you know, you put a mask down on a sandbox, and you take a picture of it, and maybe you're just off center just a little bit. You take a picture of this, and there it is.
 
-[02:25:23] Art Bell:  
+[02:25:23] Art Bell (recording):  
 And there it was, huh? In great relief. In other words, you could see it quite clearly.
 
-[02:25:28] Kent:  
+[02:25:28] Kent (recording):  
 Oh yes, definite mean there was a picture. You know, Frankenstein's head is very, very flat, and then there was like a headdress right there, and then you come down, you got the eyebrows there, and then you got two eye sockets there, you got the nose, you got the two holes there where the nostrils go, and then you got the mouth, and it was a there was a I'd say a mediocre chin on it, and then high cheekbones,
 
-[02:25:58] Art Bell:  
+[02:25:58] Art Bell (recording):  
 And two photographs of the face.
 
-[02:26:01] Kent:  
+[02:26:01] Kent (recording):  
 Yes, but one was you know looked like it was taken right there in broad daylight, and it was copper colored.
 
-[02:26:10] Art Bell:  
+[02:26:10] Art Bell (recording):  
 You weren't. In other words, when you say broad daylight, when you look down at the face, and I've seen many pictures of the face on Mars Viking and the new images and the sun was directly into the features.
 
-[02:26:26] Kent:  
+[02:26:26] Kent (recording):  
 Yes, it was. It was. It was totally defined. There was no shadows in the eye sockets.
 
-[02:26:32] Art Bell:  
+[02:26:32] Art Bell (recording):  
 Oh my! All right, and the other photographs.
 
-[02:26:35] Kent:  
+[02:26:35] Kent (recording):  
 All right, the other photographs were one of the photographs that we looked at was okay. Now picture World War II. Okay, picture the bombed out cities of Germany.
 
-[02:26:47] Art Bell:  
+[02:26:47] Art Bell (recording):  
 Yes, sir.
 
-[02:26:48] Kent:  
+[02:26:48] Kent (recording):  
 You know the buildings that are all bombed out.
 
-[02:26:50] Art Bell:  
+[02:26:50] Art Bell (recording):  
 Right.
 
-[02:26:51] Kent:  
+[02:26:51] Kent (recording):  
 And there was a structure on there that had no roof on it whatsoever. Okay, it was kind of oblong shaped.
 
-[02:26:58] Art Bell:  
+[02:26:58] Art Bell (recording):  
 You're saying it was a building minus a roof?
 
-[02:27:02] Kent:  
+[02:27:02] Kent (recording):  
 Yes, and there was one of the walls had been knocked out. Like say, if you went inside and had a sledgehammer or something and was knocking out the wall, there was like a rock of you know there was rocks that was coming out from that wall.
 
-[02:27:19] Art Bell:  
+[02:27:19] Art Bell (recording):  
 My God.
 
-[02:27:20] Kent:  
+[02:27:20] Kent (recording):  
 That were laid down and they were screwed out all over the place.
 
-[02:27:23] Art Bell:  
+[02:27:23] Art Bell (recording):  
 All right. So it was not there was nothing ambiguous about it. In other words, you know that you were looking at a structure minus a roof and part of a of one wall.
 
-[02:27:32] Kent:  
+[02:27:32] Kent (recording):  
 Oh yeah, that's a no brainer. Okay. And then a few of the other photographs had had what looks like pyramidal structures. The maintenance tech guy made even a comment. He says, you know, if you look at these pictures real good, it looks like they took pictures of Egypt. And I looked at it. And I says, "Well, Egypt's not red, is it?" And so, and at that time, I didn't know what I was looking at. And about that time, you know, when we're looking at the pictures, I heard, "And oh my God!" And there was one of the bigwigs. He was standing right there in the doorway. And then he said, "Oh my God!" Again. And now we were like five or six paces away from the doorway.
 
-[02:28:29] Art Bell:  
+[02:28:29] Art Bell (recording):  
 And he was out the door.
 
-[02:28:30] Kent:  
+[02:28:30] Kent (recording):  
 He was at the doorway to the break room, and this, you know, a good sized man would take five or six steps to get to where we are. It took him three steps to get there, and you know, he's given us a few unpleasant subtleties there as he's putting the photographs back in between the back in between the cardboard, and he immediately rushes out there with them, and so then a couple of minutes had gone by. The maintenance tech had told me that he didn't mean to get me in trouble, you know. I said, well, he didn't get me in trouble, you know, and anything else, and so he had to go back to work, and then about two or so minutes later, there's a lady that walked in and she told me to report up to Mr. Skyler's office immediately.
 
-[02:29:22] Art Bell:  
+[02:29:22] Art Bell (recording):  
 Uh-huh.
 
-[02:29:23] Kent:  
+[02:29:23] Kent (recording):  
 So I had gone up to Mr. Skyler's office and he started really chewing my butt big time. And then he says, "What blank are you looking at pictures from Mars?" I didn't know I was looking at Mars pictures.
 
-[02:29:38] Art Bell:  
+[02:29:38] Art Bell (recording):  
 Oh, he said Mars. He said Mars.
 
-[02:29:41] Kent:  
+[02:29:41] Kent (recording):  
 Yes, he said Mars.
 
-[02:29:41] Art Bell:  
+[02:29:41] Art Bell (recording):  
 All right.
 
-[02:29:41] Kent:  
+[02:29:41] Kent (recording):  
 Maybe it slipped out. I don't know. But he said, "Well, you go on back and do what you're going to do." And then about quarter to two that afternoon, he calls me back up to his office there and he tells me to clean my stuff out. And he said that your services are no longer needed here. I said okay. I gave him a little, few little rebuttals there, and he says, "No, I don't want to hear it." He says, "Your duties were perfectly clear."
 
-[02:30:09] Art Bell:  
+[02:30:09] Art Bell (recording):  
 Did he say why you were being terminated?
 
-[02:30:13] Kent:  
+[02:30:13] Kent (recording):  
 Because of unsatisfactory job or job related issues.
 
-[02:30:19] Art Bell:  
+[02:30:19] Art Bell (recording):  
 So it wasn't.
 
-[02:30:19] Kent:  
+[02:30:19] Kent (recording):  
 I knew what I was being fired for because one of the big wigs down here didn't like me looking at them pictures.
 
-[02:30:27] Art Bell:  
+[02:30:27] Art Bell (recording):  
 Had you explained to him how the accident had occurred?
 
-[02:30:31] Kent:  
+[02:30:31] Kent (recording):  
 Yes, I did. Yes, I yes I did, and he said it doesn't matter. You should have just put the picture back in there. We don't need. We don't. He said, "No, not him." Now the other bigwig that I heard down there in the cafeteria, we don't need the American public looking at these pictures,
 
-[02:30:48] Art Bell:  
+[02:30:48] Art Bell (recording):  
 Kent. Where were these photographs going?
 
-[02:30:53] Kent:  
+[02:30:53] Kent (recording):  
 A lot of the photographs were being sent to Washington D.C. Some of the cylinders were being sent to the United Nations. There was even one cylinder that I know of for a fact that was because I was the one that that put the label on myself, and it was going to Langley.
 
-[02:31:13] Art Bell:  
+[02:31:13] Art Bell (recording):  
 The CIA.
 
-[02:31:15] Kent:  
+[02:31:15] Kent (recording):  
 Ah well, yeah, obviously.
 
-[02:31:17] Art Bell:  
+[02:31:17] Art Bell (recording):  
 So now you obviously now know exactly what those photographs were. You know why you were fired.
 
-[02:31:25] Kent:  
+[02:31:25] Kent (recording):  
 Yes.
 
-[02:31:25] Art Bell:  
+[02:31:25] Art Bell (recording):  
 And you understand the implications of what you're saying?
 
-[02:31:28] Kent:  
+[02:31:28] Kent (recording):  
 Ah, yes, I
 
-[02:31:30] Art Bell:  
+[02:31:30] Art Bell (recording):  
 What made you decide to get hold of me?
 
-[02:31:33] Kent:  
+[02:31:33] Kent (recording):  
 Well, immediately after I got fired, I went. I went home and my neighbor there. He works for Wells Fargo and he's got a night job. And so I, you know, we gave the greeting of the day. You know, he says, "Yeah, you're home early, ain't you?" I says, "Yeah." So I went upstairs and I made coffee and I told. I sat down there and I told him the whole story. And then he's just sitting there with his mouth open. He says, "I got the perfect guy you need to talk to." And I says, "Well, who's that?" I says, "I don't really want to talk to anybody." And he says, "You need to talk to Art Bell." And so he started going into this elaborate thing about your show and what it consists of and what it's you know what you talk about.
 
-[02:32:21] Art Bell:  
+[02:32:21] Art Bell (recording):  
 Please be sure and thank him for me.
 
-[02:32:24] Kent:  
+[02:32:24] Kent (recording):  
 I will definitely do that. And then I was talking to some other people, and they told me definitely to do that. So he gave me your fax number and along with your other phone number to call. And so I just decided I'd go ahead and fax because there's more anonymity in faxing.
 
-[02:32:42] Art Bell:  
+[02:32:42] Art Bell (recording):  
 And are you worried about your own safety?
 
-[02:32:45] Kent:  
+[02:32:45] Kent (recording):  
 Not really, because I was you know I'm I was in the army, you know, and I took you know self defense courses and stuff. But as far as my safety from our a little bit because of the simple fact is that after that day, you know, he had left and gone to work, and I went ahead and gone out that night. You know, I'm I like to eat out a lot, and so I came back to my apartment and I went upstairs, and you know, I'm a single guy and I'm a lousy housekeeper.
 
-[02:33:19] Art Bell:  
+[02:33:19] Art Bell (recording):  
 Kent, on that note, hold on, we'll come back to you after the break. My guest is Kent. I've got his last name, by the way, and a lot of other details, which at this moment I'm not giving out. We'll ask him if he wants to give them. At this point, he might as well, I suppose. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:33:44] Ross Mitchell:  
 Call Art Bell in the Kingdom of Nye on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
-[02:34:40] Art Bell:  
+[02:34:40] Art Bell (recording):  
 Good morning, everybody. My guest is Kent. He was until just a few days ago a Jet Propulsion Laboratory employee in Pasadena. He saw some photographs that we all wish we could see. Kent, are you there?
 
-[02:34:58] Kent:  
+[02:34:58] Kent (recording):  
 Yes, sir.
 
-[02:34:58] Art Bell:  
+[02:34:58] Art Bell (recording):  
 That's okay. The military is still with you. I can tell. I'm just Art. Kent, you understand, don't you, the implications of what you're saying?
 
-[02:35:09] Kent:  
+[02:35:09] Kent (recording):  
 Yes, I yes I do, and I like I was saying before we went to the break, there I went up. I went back upstairs, and I'm not the best housekeeper, and I just have just an ordinary telephone, one of them fancy things, and I noticed, you know, I went to go over there to call mom, and I noticed my phone had been moved because I don't dust. Well, I do dust, but it's dust just piles up around there.
 
-[02:35:42] Art Bell:  
+[02:35:42] Art Bell (recording):  
 I understand.
 
-[02:35:43] Kent:  
+[02:35:43] Kent (recording):  
 And I noticed that the phone had been moved. I mean, it wasn't in the same place. I mean, well, I could just tell that by just looking at the circle underneath the phone where the phone used to be.
 
-[02:35:52] Art Bell:  
+[02:35:52] Art Bell (recording):  
 I understand.
 
-[02:35:53] Kent:  
+[02:35:53] Kent (recording):  
 And I.
 
-[02:35:54] Art Bell:  
+[02:35:54] Art Bell (recording):  
 And you live alone, right?
 
-[02:35:56] Kent:  
+[02:35:56] Kent (recording):  
 Yes, I do.
 
-[02:35:57] Art Bell:  
+[02:35:57] Art Bell (recording):  
 Okay.
 
-[02:35:58] Kent:  
+[02:35:58] Kent (recording):  
 And I'm a confirmed bachelor, and so I immediately got suspicious, and I started looking around at other things right around in my immediate surrounding right there around the couch, and I noticed the lamp had been moved, and I said, wait a minute, here something ain't right, and I took the cover off the receiver of the phone there, and there was this little there was this little black look like a little microchip in there, and I immediately had hung up the phone, I unplugged it from the wall socket there too, and I packed up my bag and I jumped in my pickup and went down to the airport and flew out here to see an army buddy of mine, and
 
-[02:36:44] Art Bell:  
+[02:36:44] Art Bell (recording):  
 And that's how you left the house.
 
-[02:36:45] Kent:  
+[02:36:45] Kent (recording):  
 Yeah, that's how I left. That's how I left the house. I didn't. I didn't want to have anything to do with these. I. I was all the way on the plane. I was sitting there thinking. I. I said, you know, who did I talk to? Who did I tell? You know, I mean, I didn't. I mean, is this thing that big that I'm? You know, that people are going to be looking at me.
 
-[02:37:05] Art Bell:  
+[02:37:05] Art Bell (recording):  
 Apparently, this is the 18th of April. This occurred in the what? In the afternoon of the 14th of April.
 
-[02:37:13] Kent:  
+[02:37:13] Kent (recording):  
 When I left.
 
-[02:37:14] Art Bell:  
+[02:37:14] Art Bell (recording):  
 Yep. Well, when you got fired.
 
-[02:37:16] Kent:  
+[02:37:16] Kent (recording):  
 Oh yes, I got fired at quarter to two.
 
-[02:37:19] Art Bell:  
+[02:37:19] Art Bell (recording):  
 Quarter to two.
 
-[02:37:19] Kent:  
+[02:37:19] Kent (recording):  
 Yes, I specifically remember because I was I looked at Mister Skyler's digital clock and it said 13:45 when I walked out of the office.
 
-[02:37:30] Art Bell:  
+[02:37:30] Art Bell (recording):  
 A couple of details. This is so important, Kent. The photographs you say in your fax detail we didn't cover were in color.
 
-[02:37:41] Kent:  
+[02:37:41] Kent (recording):  
 Yes, they were. Yes, they were copper in color, and there was some other landscaping by it there that were different shades of copper color. I call it copper. I mean, somebody might call it rust or something like that.
 
-[02:37:53] Art Bell:  
+[02:37:53] Art Bell (recording):  
 And reddish.
 
-[02:37:55] Kent:  
+[02:37:55] Kent (recording):  
 Yes. Yes. Definitely. Definitely. And they were. I mean, they were high resolution photographs. I mean, you could plainly see that they were. You know, that they were taken like if you took a picture of a of the Washington Monument with a 35 millimeter camera. That's how clear is plainly taken over an aerial from an aerial shot,
 
-[02:38:22] Art Bell:  
+[02:38:22] Art Bell (recording):  
 And this official clearly said, "We don't need the American people to see these."
 
-[02:38:29] Kent:  
+[02:38:29] Kent (recording):  
 Yeah, one of the upper Muckymucks, the suit guy, when they were in the break room, boy, you wouldn't believe the stuff they talked about in there. But he had plainly said, quote, he said, "We don't need the American, we don't need these pictures to get out to the American public."
 
-[02:38:52] Art Bell:  
+[02:38:52] Art Bell (recording):  
 So, what are you going to do now, Kent?
 
-[02:38:56] Kent:  
+[02:38:56] Kent (recording):  
 I'm going to go someplace where I know that I'll be safe. My backyard, so to speak, place where I grew up, and it's a big country. And at least up there, at least I'll know where I'm at, and I'll know that I'm going to be okay up there anyway.
 
-[02:39:15] Art Bell:  
+[02:39:15] Art Bell (recording):  
 All right. You during the months that you were at JPL, you must have made some friends, some acquaintances.
 
-[02:39:23] Kent:  
+[02:39:23] Kent (recording):  
 Yes, I did.
 
-[02:39:23] Art Bell:  
+[02:39:23] Art Bell (recording):  
 People you worked with, that sort of thing.
 
-[02:39:26] Kent:  
+[02:39:26] Kent (recording):  
 Yeah, but mostly I was. I basically kept myself. I did my job. I kept my mouth shut, just like I was told to do.
 
-[02:39:34] Art Bell:  
+[02:39:34] Art Bell (recording):  
 And where I was going with that was: is there anybody you can think of, Kent, that you might prevail upon to back story up to themselves. Tell what they know.
 
-[02:39:50] Kent:  
+[02:39:50] Kent (recording):  
 The maintenance tech. I don't think it'd be nice for me to give his name out over.
 
-[02:39:57] Art Bell:  
+[02:39:57] Art Bell (recording):  
 No, no, no! Don't do that. But I mean, if you were to try and contact him privately yourself, I mean, this is. We all want to believe Kent that our American government is leveling with us. There are many people who have suspicions that for some time, particularly NASA, has not been leveling with us. You would seem to have evidence of that being true.
 
-[02:40:22] Kent:  
+[02:40:22] Kent (recording):  
 Can I tell you something?
 
-[02:40:24] Art Bell:  
+[02:40:24] Art Bell (recording):  
 Sure,
 
-[02:40:28] Kent:  
+[02:40:28] Kent (recording):  
 Here, back in July of last year, there was I mean things were really busy around there. I mean they were right there around 24 hours around the clock, and we were rather and I had come in and I was on I had got sent out on a courier, and I had come back and I immediately went into the break room, and there was two gentlemen sitting there and they were looking at a another photograph just like the ones that I had rolled up, and they were looking at a some kind of a some kind of a halfway structure or something that had crumbled down, myself personally that that was taken by the Sojourner, and they were plainly looking at something. And I was over there at the coffee machine, and I was just glancing over their shoulder just briefly to look. And it was a perfectly defined, like a broken down, great big giant brick structure, is what it was. And then they were trying to define it. He's and then one of the gentlemen says, "Are you going to release this?" He says, "There ain't no way. I'm releasing this. I'm not taking any heat on this." He says. So you know, I put some of these conversations together, and you just remember certain things
 
-[02:42:00] Art Bell:  
+[02:42:00] Art Bell (recording):  
 Right. Anything else you can think of that you heard while you were there of that same sort?
 
-[02:42:10] Kent:  
+[02:42:10] Kent (recording):  
 No, but there was a lot of there was a lot of excitement there, preluding to March 31st. And I know this because I had gotten called in to do some special things on Saturday, which doesn't normally happen for me. I'm a Monday through Friday type of guy, and they asked me if I would work on Saturday. I said sure, no problem. And they were really getting excited about this, and they were talking about the about a probe up there on you know up there on Mars right now, and one of the things that they were discussing was that any of the high resolution photographs come back. I mean, and one of the guys was saying he says, well, we can milk up the photographs any way we want to. What they said was, is milk them up. I don't know what they meant by that. I was assuming my own personal assumption that they were that they can mess them up or whatever, however they were going to do that. And I was sitting there just wondering why they were going to do something like that, you know, milk up a photograph or something.
 
-[02:43:22] Art Bell:  
+[02:43:22] Art Bell (recording):  
 All right, Kent, do you want to give your last name or hold that out?
 
-[02:43:26] Kent:  
+[02:43:26] Kent (recording):  
 I would rather not right now, Mister Bell.
 
-[02:43:29] Art Bell:  
+[02:43:29] Art Bell (recording):  
 All right, here's what I want you to do.
 
-[02:43:31] Kent:  
+[02:43:31] Kent (recording):  
 Yes.
 
-[02:43:31] Art Bell:  
+[02:43:31] Art Bell (recording):  
 Find a way to keep in touch with me. Well, wherever you go from there, find a way to keep in touch with me. Number one, number you know my fax number.
 
-[02:43:41] Kent:  
+[02:43:41] Kent (recording):  
 Yes.
 
-[02:43:41] Art Bell:  
+[02:43:41] Art Bell (recording):  
 So you know how to get through that way.
 
-[02:43:45] Kent:  
+[02:43:45] Kent (recording):  
 Yes.
 
-[02:43:45] Art Bell:  
+[02:43:45] Art Bell (recording):  
 Try and contact this other person. See if he's willing to come forward. Tell him what you know and see if he will then sort of jump on the bandwagon with you.
 
-[02:43:56] Kent:  
+[02:43:56] Kent (recording):  
 Yes,
 
-[02:43:57] Art Bell:  
+[02:43:57] Art Bell (recording):  
 That would definitely help. But your story comes out quite straight to me, Kent.
 
-[02:44:02] Kent:  
+[02:44:02] Kent (recording):  
 Did you ever, did you ever feel like the loneliest guy on the island?
 
-[02:44:07] Art Bell:  
+[02:44:07] Art Bell (recording):  
 I've had those moments, Kent. Listen, I thank you for doing all this. The American people can sit out and out there now and judge for themselves.
 
-[02:44:15] Kent:  
+[02:44:15] Kent (recording):  
 Would you do me a favor, please?
 
-[02:44:17] Art Bell:  
+[02:44:17] Art Bell (recording):  
 I'm listening.
 
-[02:44:18] Kent:  
+[02:44:18] Kent (recording):  
 Would you thank Linda Howe for me?
 
-[02:44:21] Art Bell:  
+[02:44:21] Art Bell (recording):  
 I sure will.
 
-[02:44:21] Kent:  
+[02:44:21] Kent (recording):  
 And thank you, Mister Bell.
 
-[02:44:25] Art Bell:  
+[02:44:25] Art Bell (recording):  
 Take care, Kent.
 
-[02:44:26] Kent:  
+[02:44:26] Kent (recording):  
 Yes, sir.
 
 [02:44:27] Art Bell:  
