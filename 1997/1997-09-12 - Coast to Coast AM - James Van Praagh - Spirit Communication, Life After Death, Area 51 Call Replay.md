@@ -9,40 +9,40 @@ From the high desert and the great American Southwest, I bid you all good evenin
 
 So if you didn't hear the last hour, that is the explanation that was given to us by GE Americom, that the satellite actually lost what they call Earth track. And I went into the other room and looked at my transmitter, and it looked dead. And it looked dead. Under normal circumstances, you would not imagine the problem to be the satellite in space. You would imagine the problem to be the transmitter, and to all appearances the transmitter was dead as a doornail. But it wasn't the transmitter. It was the fact that the transmitter didn't have a satellite to talk to. It was one of the more incredible nights in radio history. As a matter of fact, James Van Praagh's online. He'll get to hear it. Coming up in a moment.
 
-[00:03:45] Art Bell:  
+[00:03:45] Art Bell (recording):  
 On my Area 51 line, you're on the air. Hello.
 
-[00:03:51] Caller 1:  
+[00:03:51] Caller 1 (recording):  
 Hello, Art.
 
-[00:03:52] Art Bell:  
+[00:03:52] Art Bell (recording):  
 Yes.
 
-[00:03:52] Caller 1:  
+[00:03:52] Caller 1 (recording):  
 Hi. I don't have a whole lot of time.
 
-[00:03:58] Art Bell:  
+[00:03:58] Art Bell (recording):  
 Well, look. Let's begin by finding out whether you're using this line properly or not.
 
-[00:04:03] Caller 1:  
+[00:04:03] Caller 1 (recording):  
 Area 51.
 
-[00:04:05] Art Bell:  
+[00:04:05] Art Bell (recording):  
 Yeah, that's right. Were you an employee or are you now?
 
-[00:04:07] Caller 1:  
+[00:04:07] Caller 1 (recording):  
 I, a former employee. Former employee. I was let go on a medical discharge about a week ago, and I've kind of been running across the country. Oh man, I don't know where to start. They're going to they'll triangulate on this position really really soon.
 
-[00:04:30] Art Bell:  
+[00:04:30] Art Bell (recording):  
 So you can't spend a lot of time on the phone. So give us something quick.
 
-[00:04:33] Caller 1:  
+[00:04:33] Caller 1 (recording):  
 Okay. Okay. What we're thinking of as aliens are they're extra dimensional beings that an earlier precursor of the space program made contact with. They are not what they claim to be. They have infiltrated a lot of aspects of the military establishment, particularly the Area 51. The disasters that are coming. They the military. I'm sorry. The government knows about them, and there's a lot of safe areas in this world that they could begin moving the population to now. Art.
 
-[00:05:30] Art Bell:  
+[00:05:30] Art Bell (recording):  
 But they're not doing. They're not doing anything.
 
-[00:05:32] Caller 1:  
+[00:05:32] Caller 1 (recording):  
 They are not. They want the major population centers wiped out, so that the few that are left will be more easily controllable.
 
 [00:05:48] Art Bell:  
