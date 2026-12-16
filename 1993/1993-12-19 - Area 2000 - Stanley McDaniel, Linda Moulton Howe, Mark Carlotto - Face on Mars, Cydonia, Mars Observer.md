@@ -295,7 +295,7 @@ Well, yes, especially gaseous. By the way, yes.
 There's no way to estimate the age at this point of the objects, is there?
 
 [00:31:53] Stanley McDaniel:  
-No, there is a one hypothesis, which is Richard C. Hoagland's, and he hasn't put it forward as anything absolutely proven. But there does seem to be a sighting line from one of the objects nearby to the face, which would align with a solar sunrise about 330 million years ago, and if that wasn't an intentional alignment or a sighting of some sort, then that might be a possible dating.
+No, there is a one hypothesis, which is Richard C. Hoagland's, and he hasn't put it forward as anything absolutely proven. But there does seem to be a sighting line from one of the objects nearby to the face, which would align with a solstice sunrise about 330 million years ago, and if that was an intentional alignment for a sighting of some sort, then that might be a possible dating.
 
 Vincent DiPietro and Gregory Molenaar and Dr. John Brandenburg, who are another group of researchers, feel that that is not likely, and they believe the objects are in the order of many, many more millions of years old than that.
 
