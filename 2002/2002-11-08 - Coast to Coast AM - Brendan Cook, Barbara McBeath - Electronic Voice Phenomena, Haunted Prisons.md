@@ -464,7 +464,13 @@ Yes, we did.
 Yeah, I've got that whole story here. What was that, Associated Press or what?
 
 [00:48:14] Brendan Cook:  
-Actually, it was Denver Post, and it did go over. Denver Post, the Associated Press.
+Actually, it was Denver Post, and it did go over the-
+
+[00:48:16] Art Bell:  
+The Denver Post, all right.
+
+[00:48:17] Brendan Cook:  
+The Associated Press.
 
 [00:48:19] Art Bell:  
 It's a long story, actually.
