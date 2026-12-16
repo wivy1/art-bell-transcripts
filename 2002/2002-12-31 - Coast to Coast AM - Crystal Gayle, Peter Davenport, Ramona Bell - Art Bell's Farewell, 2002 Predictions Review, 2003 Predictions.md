@@ -272,7 +272,7 @@ I don't think so either. And it is the ultimate question, ultimate scientific qu
 Very quickly,
 
 [00:41:49] Peter Davenport:  
-How many of you think there's intelligent life here? About sixty percent of them said yes. Even he agreed with that.
+How many of you think there's intelligent life here? About 60% of them said yes. Even he agreed with that.
 
 [00:41:55] Art Bell:  
 Well, that's quite an admission for Seth. Listen, brother, I want to thank you for calling in.
@@ -812,7 +812,7 @@ All right. Thank you very much. You see, we were about to be read a large script
 Well, I'm from Fairbanks, Alaska. My name is Malia, and my family and I predict that gold prices will go up to $400.
 
 [01:23:09] Art Bell:  
-Gold to four hundred bucks, huh?
+Gold to 400 bucks, huh?
 
 [01:23:11] Caller 13 (Malia):  
 Uh-huh.
