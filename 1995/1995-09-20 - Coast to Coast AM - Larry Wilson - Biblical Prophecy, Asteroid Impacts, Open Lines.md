@@ -1156,7 +1156,7 @@ Yeah.
 Second of all, concerning all of these things, when I listen to your show, I hear all of this end-times predictions, but not very many people say what is to be our response when we hear all of this. And I think what God is trying to get us as a people to do is to get down to our knees, get down to business with Him, and prepare our prepare our own hearts and our our houses for what's coming in the future, and the Bible also. You said you were having trouble with. Excuse me, I'm nervous. I can't believe I got through. The Bible is very clear that all sin and falling short is the grace of God.
 
 [01:18:12] Art Bell:  
-All right, all right. This is beginning to. Thank you very much for the call, sir. But we're we're really getting a little too close to actual preaching here, and I don't want to do that. And I'm I've got to take off, Larry. But again, you've got a book. It's called Warning Revelation, is about to be fulfilled, and you're willing to give it to people.
+All right, all right. This is beginning to. Thank you very much for the call, sir. But we're we're really getting a little too close to actual preaching here, and I don't want to do that. And I'm I've got to take off, Larry. But again, you've got a book. It's called *Warning! Revelation Is About to Be Fulfilled*, and you're willing to give it to people.
 
 [01:18:35] Larry Wilson:  
 That's right. Yes.
