@@ -1064,10 +1064,10 @@ Yeah, the IRS.
 Yeah, they're pretty scary.
 
 [01:34:07] Todd Robbins:  
-Yeah, their power is really frightening. There are people out there that will use, well, they will use fear, and they will use influence, and they will use whatever they can to manipulate, and that's those are the things that frighten me, and we see so much of it going on in the political realm these days, and people that just you. I made a joke on Facebook, and that I said, " Okay, all right, enough of this. Let's bring out the real candidates for the presidency. Come on, okay, enough of the jokes. Let's find. Let's bring out the real-" Yeah, and-
+Yeah, their power is really frightening. There are people out there that will use, well, they will use fear, and they will use influence, and they will use whatever they can to manipulate, and that's those are the things that frighten me, and we see so much of it going on in the political realm these days, and people that just you. I made a joke on Facebook, and that I said, " Okay, all right, enough of this. Let's bring out the real candidates for the presidency. Come on, okay, enough of the jokes. Let's find. Let's bring out the real-"
 
 [01:34:53] Art Bell:  
-How did that go over?
+Yeah, and how did that go over?
 
 [01:34:54] Todd Robbins:  
 Yeah, well, people, you know, they laughed about that, but it's kind of sad that you know it's not about leading a country. It's more about appealing to people to get the vote, enough votes to get in office.
