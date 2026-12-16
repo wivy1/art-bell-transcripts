@@ -1282,10 +1282,7 @@ Fish? Yeah.
 You heard about that?
 
 [01:39:41] Dorian Weisel:  
-No, I haven't.
-
-[01:39:42] Art Bell:  
-But that makes sense.
+No, I haven't, but that makes sense.
 
 [01:39:43] Art Bell:  
 A tropical fish. have been going north for some reason into cooler waters where they would not normally go,
