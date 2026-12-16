@@ -716,7 +716,13 @@ Well, as you know, we had a big collider planned for Texas, right?
 We did, the Superconducting Super Collider.
 
 [01:02:33] Art Bell:  
-Yes, and it would have been a better machine. It went up in smoke, more or less.
+Yes, and-
+
+[01:02:34] Lisa Randall:  
+It would have been a better machine.
+
+[01:02:35] Art Bell:  
+It went up in smoke, more or less.
 
 [01:02:38] Lisa Randall:  
 Down in the dust, whatever.
