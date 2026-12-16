@@ -423,10 +423,10 @@ No, I think the universe is ruled by love. We're okay.
 [01:10:25] Leo Ashcraft:  
 Dark Matter News. I'm Leo Ashcraft. The crowded field of competitors for the Republican presidential nomination has shrunk by one. Wisconsin Governor Scott Walker suspended his campaign Monday. Walker, who failed to catch on in the early jockeying for the top GOP prize, told a news conference that he felt he could better lead by stepping aside. Walker urged others to quit as well, saying it was necessary to clear the field so someone can emerge to take down front-runner Donald Trump. Scientists at the U.S. Geological Survey Hawaiian Volcano Observatory have elevated the volcano alert for Mauna Loa from normal to advisory on a color scale that essentially means moving from green to yellow. The change indicates that the volcano is showing signs of unrest that are above known background levels, but it does not mean that a Mauna Loa eruption is imminent or certain. According to the USGS, they say over the past year they've been locating on average about 150 earthquakes per month. Normally, fewer than 40 earthquakes a month are reported. They say it's possible that the increased level of activity at Mauna Loa could continue for many months or years without leading to an eruption. But they also say it's possible that the current unrest could be a precursor to the next eruption of Mauna Loa. Mauna Loa's most recent eruption, which began on March 25, 1984, and lasted just over three weeks, was preceded by up to three years of increased earthquake activity. Still, compared to pre-1984 activity, the energy released by recent quakes remains comparatively-
 
-[01:12:00] Unknown Speaker 1:  
+[01:12:00] Chris Hadfield (recording):  
 First recording from space station.
 
-[01:12:03] Unknown Speaker 2:  
+[01:12:03] Unknown Speaker 1:  
 Ten, nine.
 
 [01:12:05] Chris Hadfield (recording):  
@@ -438,10 +438,10 @@ For over 30 years, the space shuttle earned its place in history.
 [01:12:10] Chris Hadfield (recording):  
 The whalers and the explorers and the merchant traders that were sailing all around the world.
 
-[01:12:14] Unknown Speaker 2:  
+[01:12:14] Unknown Speaker 1:  
 Seven, six.
 
-[01:12:16] Unknown Speaker 3:  
+[01:12:16] Unknown Speaker 2:  
 Discovery, you have a go for... start on time.
 
 [01:12:17] Rob Navias (recording):  
