@@ -574,7 +574,7 @@ I can. They're exquisitely beautiful. Very.
 You sound. Wait. Wait a minute. You sound like you might be on a. Are you on some kind of speakerphone now?
 
 [01:24:05] James Gilliland:  
-No, I'm just a little bit away from it because I have.
+No, I'm just a little bit away from it because I have a lot of people.
 
 [01:24:07] Art Bell:  
 Okay. Yeah. Stay close to the phone.
