@@ -1364,37 +1364,37 @@ Sure did.
 [02:08:59] Art Bell:  
 All righty, appreciate your call, sir. Thank you. There are a lot of people that I disagree with radically that I still want to interview. Does that surprise you? Shock you? Do you think that is wrong? There are a lot of people I disagree with that I want to try to understand, and he's one of them. I've got a whole list of people that I would love to interview. Louis Farrakhan is, is but one of them. West of the Rockies, you're on the air.
 
-[02:09:32] Caller 25 (Quadrifonic Ross):  
-Hi, how you doing, Art? This is Quadrifonic Ross from Phoenix. How are you doing tonight?
+[02:09:32] Caller 25 (Quadraphonic Ross):  
+Hi, how you doing, Art? This is Quadraphonic Ross from Phoenix. How are you doing tonight?
 
 [02:09:39] Art Bell:  
 Quite a handle.
 
-[02:09:40] Caller 25 (Quadrifonic Ross):  
+[02:09:40] Caller 25 (Quadraphonic Ross):  
 Yeah. Say the Format for the Monday night Roswell showing.
 
 [02:09:52] Art Bell:  
 Yes,
 
-[02:09:52] Caller 25 (Quadrifonic Ross):  
+[02:09:52] Caller 25 (Quadraphonic Ross):  
 Is do you know what the format on that's going to be? Is that going to be a documentary?
 
 [02:09:58] Art Bell:  
 No, no, and I don't know. And I think it's you know they're not telling. And I think it's very critical. I would I would advise them, not that they're going to listen to me, to try to be neutral, to try to make it simply a presentation of here it is, you decide for yourself. Maybe have a sit down discussion afterward with some scientists or pathologists or various sorts of people. And I hope they don't whoop it up. I hope they don't laugh at it, chuckle at it. I hope they just as as they do in England, present it and allow people to decide for themselves. That's what I hope.
 
-[02:10:36] Caller 25 (Quadrifonic Ross):  
+[02:10:36] Caller 25 (Quadraphonic Ross):  
 Is is it going to be a BBC production?
 
 [02:10:39] Art Bell:  
 No, it'll be well. Of course, the BBC has their own thing, but it's going to be done by Fox.
 
-[02:10:47] Caller 25 (Quadrifonic Ross):  
+[02:10:47] Caller 25 (Quadraphonic Ross):  
 Okay,
 
 [02:10:48] Art Bell:  
 Fox Network. So, we'll see how they handle it.
 
-[02:10:51] Caller 25 (Quadrifonic Ross):  
+[02:10:51] Caller 25 (Quadraphonic Ross):  
 I'm with you. I hope they treat it with some respect.
 
 [02:10:55] Art Bell:  
