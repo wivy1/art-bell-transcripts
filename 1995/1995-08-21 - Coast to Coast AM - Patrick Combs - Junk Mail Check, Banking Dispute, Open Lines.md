@@ -2164,10 +2164,10 @@ Well, good morning to you.
 Oh, good morning. You know, I didn't get to call you and say congratulations that you have two radio stations.
 
 [02:30:11] Art Bell:  
-Oh. You
+Oh.
 
 [02:30:12] Caller 25:  
-Know what? I was going to let you publish my picture.
+You know what? I was going to let you publish my picture.
 
 [02:30:15] Art Bell:  
 Well, you know what? It's too late now.
@@ -2176,10 +2176,10 @@ Well, you know what? It's too late now.
 You threw them out, huh?
 
 [02:30:19] Art Bell:  
-No, I didn't say I threw them out. But we already went through the photograph thing with the publisher. And for your
+No, I didn't say I threw them out. But we already went through the photograph thing with the publisher.
 
 [02:30:25] Caller 25:  
-Newsletter?
+And for your newsletter?
 
 [02:30:26] Art Bell:  
 No, oh no, no, no, no, for my book.
