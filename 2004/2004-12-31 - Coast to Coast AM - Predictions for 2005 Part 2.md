@@ -765,7 +765,10 @@ Okay. Yes?
 And in gleaning the information, we go to a source to get information. Although this wasn't remote viewed, I'm also a healer and trained in other modalities.
 
 [00:47:28] Art Bell (recording):  
-All right, we don't have a lot of time here, so be real quick.
+All right, we don't have a lot of time here, so...
+
+[00:47:29] Caller 10 (David) (recording):  
+I'll be real quick.
 
 [00:47:32] Caller 10 (David) (recording):  
 The same source that gave me the information asked me not to reveal it, so I had to swap to another prediction that other people have been experiencing that have been emailing George in regards to tsunami.
