@@ -870,7 +870,7 @@ It's beyond the scope of my expertise to answer the question. I'm sorry. You kno
 No, I'm glad that you're really not actually ranging out of your field, and I appreciate that. West of the Rockies, you're on the air with Dr. Nick Begich. Hello.
 
 [02:24:55] Caller 9 (Magic Christian):  
-All right. Yes, a magic Christian from Ventura, California.
+Art. Mitch, the Magic Christian from Ventura, California?
 
 [02:24:58] Art Bell:  
 Yes.
