@@ -1445,7 +1445,7 @@ Well, I do know that Antarctica is that there is land underneath there in the pr
 Well, they have found vegetation in the digestive systems of woolly mammoths that are frozen, so we know that the woolly mammoth didn't run all the way to the Antarctic to freeze itself and be evidence, false evidence of what once was there.
 
 [02:04:33] Lori Toye:  
-That's right, and I do know that one interesting prophecy. It's not Antarctica, but it's very similar. Is Greenland? In the prophecies, they say that they, we will find some very interesting things underneath the ice. I would imagine maybe that's going to be some lost civilizations or remnants of lost civilizations.
+That's right, and I do know that one interesting prophecy (it's not Antarctica, but it's very similar) is Greenland. In the prophecies, they say that they, we will find some very interesting things underneath the ice. I would imagine maybe that's going to be some lost civilizations or remnants of lost civilizations.
 
 [02:04:52] Art Bell:  
 Now, when these dreams first came to you,
