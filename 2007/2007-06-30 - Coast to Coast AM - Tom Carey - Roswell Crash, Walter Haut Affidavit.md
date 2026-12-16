@@ -890,7 +890,7 @@ Yes. I can I just say something about to end at the story about the firemen.
 You certainly may.
 
 [01:41:36] Tom Carey:  
-The there was some when that story first came out. There was a controversy over whether fire trucks went out the outside the city limits of Roswell, and so about two years ago, I interviewed the sons of former fire chief, Rue Chrisman, was the fire chief. He had he had two sons that I interviewed, and what it was, they both said that it wasn't a full fledged fire wagon that went out. It was the what they call a tanker, which is basically a pickup with a large tank on the back filled with water.
+The there was some when that story first came out. There was a controversy over whether fire trucks went out the outside the city limits of Roswell, and so about two years ago, I interviewed the sons of the former fire chief. Rue Chrisman was the fire chief. He had he had two sons that I interviewed, and what it was, they both said that it wasn't a full fledged fire wagon that went out. It was the what they call a tanker, which is basically a pickup with a large tank on the back filled with water.
 
 [01:42:19] Art Bell:  
 Right,
