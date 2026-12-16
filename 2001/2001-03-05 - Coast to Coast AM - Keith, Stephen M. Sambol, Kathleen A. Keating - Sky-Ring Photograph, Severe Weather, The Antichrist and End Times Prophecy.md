@@ -3161,7 +3161,7 @@ Be happy to.
 All right, east of the Rockies, you're on the air with Kathleen Keating. Hi.
 
 [02:55:27] Caller 18 (David):  
-Good morning, Art. Good morning, Kathleen. Listening to you on the new 97.1 in St. Louis. This is David in Whitehall, Illinois.
+Good morning, Art. Good morning, Kathleen. Listening to you on the new 97.1 in St. Louis. This is David in White Hall, Illinois.
 
 [02:55:35] Art Bell:  
 Yes, we are now on FM in St. Louis.
