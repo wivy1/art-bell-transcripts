@@ -2042,7 +2042,7 @@ All right. Good night. Take care. And yes, the solar situation is really, really
 You know who that is, right?
 
 [03:27:01] Art Bell:  
-Is Crystal Gayle, and this is how we closed the show.
+This is Crystal Gayle, and this is how we close the show.
 
 [03:27:13] Art Bell:  
-A sweetheart! She gave this to me, came out to Nevada, and actually handed me the song and said, " Art, this is for you." We'll do this again tomorrow night. Until then, I see that I've survived it. Good night, everybody, and thank you for being here.
+What a sweetheart! She gave this to me, came out to Nevada, and actually handed me the song and said, " Art, this is for you." We'll do this again tomorrow night. Until then, I see that I've survived it. Good night, everybody, and thank you for being here.
