@@ -3143,7 +3143,7 @@ Good. I'm in KCMO, where all the fire engines and the police cars carry the call
 Ah, they sure do. Did
 
 [02:09:29] Caller 40:  
-You? You know, I just got done reading your book, and I saw that you used to be an engineer at Coody.
+You? You know, I just got done reading your book, and I saw that you used to be an engineer at KUDE.
 
 [02:09:37] Art Bell:  
 Ah, that's right.
