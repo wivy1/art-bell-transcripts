@@ -3040,7 +3040,7 @@ I'm David, sitting in a control room in wonderful Upland, California, listening 
 Okay.
 
 [02:20:47] Caller 49 (David):  
-And I'm kind of weird predicament.
+And I've got a kind of weird predicament.
 
 [02:20:50] Art Bell:  
 Yeah.
