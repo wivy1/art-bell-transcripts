@@ -21,7 +21,7 @@ Thank you very much, Art. You're wonderful.
 Oh, it's good. It's great to have you on finally.
 
 [00:06:17] Dannion Brinkley:  
-You know, and I couldn't. I don't think that there's anything left for me to talk about. You just did the whole the whole conversation so eloquently.
+You know, and I couldn't. I don't think that there's anything left for me to talk about. You just did the whole conversation so eloquently.
 
 [00:06:24] Art Bell:  
 Oh, you're going to fill in all the blank spots.
@@ -69,7 +69,7 @@ Marine Corps.
 So you got out of the Marine Corps. huh. After Nam, you got out of the Marine Corps. I did the same thing. Mine was Air Force, but you know, after after my time, four years. Thank you. Goodbye.
 
 [00:09:32] Dannion Brinkley:  
-Well, I stayed. I mean, I just went to work doing the same things, but on the outside, because then it was contracts. When you look at what a description of me would be now, would be plausible deniability, My existence, by you know, like I say, military intelligence is an oxymoron. But my my particular, if I had to describe it, it would be plausible, not deniability, that you could have someone who knew how to do it to do it, yet you could never take any responsibility for it. I think that what we let happen to us, Art, and I know you know this is true because we're in the same age group. That what we let happen is for one day, because we, a lot of people didn't want to really look at it. We chose to let lying, cheating, stealing, murder become ways in which we operated our government, our way of life is true. That way has created a moral decay in this country that's really unfortunate because we let our that it was that instead of facing it and dealing with it and dealing with it and we chose to do the clandestine world which builds whole empires. I mean, you know, I lived in that from from the time I was 19 years old. I was 25 years old, and I still have knowledge and stuff of being around a lot of of things that go on in that world.
+Well, I stayed. I mean, I just went to work doing the same things, but on the outside, because then it was contracts. When you look at what a description of me would be now, would be plausible deniability, My existence, by you know, like I say, military intelligence is an oxymoron. But my my particular, if I had to describe it, it would be plausible, not deniability, that you could have someone who knew how to do it to do it, yet you could never take any responsibility for it. I think that what we let happen to us, Art, and I know you know this is true because we're in the same age group. That what we let happen is for one day, because we, a lot of people didn't want to really look at it. We chose to let lying, cheating, stealing, murder become ways in which we operated our government, our way of life is true. That way has created a moral decay in this country that's really unfortunate because we let our that it was that instead of facing it and dealing with it and dealing with it and we chose to do the clandestine world which builds whole empires. I mean, you know, I lived in that from from the time I was 19 years old until I was 25 years old, and I still have knowledge and stuff of being around a lot of of things that go on in that world.
 
 [00:11:02] Art Bell:  
 Dannion, without you having to say anything, you know, looking at what Hazel O'Leary has admitted we've done to our own people, or looking at Nightline and the other programs that have recently come forward and said, " Guess what, folks? We've been doing remote viewing officially part of the U.S. government for 20 years now."
@@ -108,7 +108,7 @@ Sure. Yeah.
 Okay. So here you are.
 
 [00:14:01] Dannion Brinkley:  
-So here I am home in this quiet life, and I'm talking to a friend because I restored antique cars. I would restore cars, and like everybody in the South, you know, we mess with cars. I would restore cars, sure. And I was. I found a 1932 LaSalle, which was with teardrop, which was the magnificent car, and I could put it back together really easily. Was all the parts were there and everything. Right. And this friend was supposed to help me fix the garage once I took the car out. Typical afternoon. Just some guy. I just happened to live in that clandestine world. I go to call him on the telephone, and it's like thunder and lightning, like anybody else's life. Any just a normal guy, you know. All of a sudden, I hear a thunder, and I said, " Tommy, I have to get off the phone." And he says, " Well, why?" And I said, " It's what thunder and lightning." He said, " Well, Mr. Macho, you know what's the big deal? I said. Then I'm thinking. I said, Well, Mom never said talk on the telephone with a thundering lightning. Like, what did he say? Mom was right. Yeah. I mean, you know, don't do it. The next thing he says, Oh, listen to Mister Tough Guy. The next thing that happens is lightning strikes next to the telephone line. It follows down the line. I'm hit in the neck by the lightning. It runs down my spine. It welds the nails of the heels of my shoes to the nails in the floor. It throws me in the air. It suspends me in the air and it slams me back down on the bed and bends the bed frame. I never heard of the near death experience. I wouldn't have believed it if someone had come and told it to me, I didn't live in that world. I didn't think in that kind of stuff, and I didn't, you know, I didn't even think about death except that I lived around it all the time. It could have been my time, but I wasn't into religion. I didn't have a whole bunch of preconceived notions about it. And all of a sudden, I'm on fire and I'm burning, and I do not know where I am.
+So here I am home in this quiet life, and I'm talking to a friend because I restored antique cars. I would restore cars, and like everybody in the South, you know, we mess with cars. I would restore cars, sure. And I was. I found a 1932 LaSalle, which was with teardrop, which was the magnificent car, and I could put it back together really easily. Was all the parts were there and everything. Right. And this friend was supposed to help me fix the garage once I took the car out. Typical afternoon. Just some guy. I just happened to live in that clandestine world. I go to call him on the telephone, and it's like thunder and lightning, like anybody else's life. Any just a normal guy, you know. All of a sudden, I hear a thunder, and I said, " Tommy, I have to get off the phone." And he says, " Well, why?" And I said, " It's what thunder and lightning." He said, "Well, Mr. Macho, you know what's the big deal?" I said. Then I'm thinking. I said, Well, Mom never said talk on the telephone with a thundering lightning. Like, what did he say? Mom was right. Yeah. I mean, you know, don't do it. The next thing he says, Oh, listen to Mister Tough Guy. The next thing that happens is lightning strikes next to the telephone line. It follows down the line. I'm hit in the neck by the lightning. It runs down my spine. It welds the nails of the heels of my shoes to the nails in the floor. It throws me in the air. It suspends me in the air and it slams me back down on the bed and bends the bed frame. I never heard of the near death experience. I wouldn't have believed it if someone had come and told it to me, I didn't live in that world. I didn't think in that kind of stuff, and I didn't, you know, I didn't even think about death except that I lived around it all the time. It could have been my time, but I wasn't into religion. I didn't have a whole bunch of preconceived notions about it. And all of a sudden, I'm on fire and I'm burning, and I do not know where I am.
 
 [00:16:06] Art Bell:  
 Were you conscious?
@@ -251,7 +251,13 @@ And then radiating in hues, colors, that this emanated colors from the inner par
 This being, as you saw it outlined, or even radiating, would you have? Did you see what you would describe as a human form, a vaguely human form? Or so you
 
 [00:28:14] Dannion Brinkley:  
-Don't think in those times? You don't think in those times? No, you're you're living in the spirits in the spiritual dimension. Then you are back home where you came from. You begin to automatically acclimate toward it. Tim, twenty years later.
+So you don't think in those terms.
+
+[00:28:15] Art Bell:  
+You don't think in those terms?
+
+[00:28:16] Dannion Brinkley:  
+No, you're you're living in the spirits in the spiritual dimension. Then you are back home where you came from. You begin to automatically acclimate toward it. I'm twenty years later.
 
 [00:28:27] Art Bell:  
 Okay, but you saw the physical form of your own hand.
@@ -813,7 +819,7 @@ Thank you for having me on.
 I squeezed pretty hard, but the
 
 [01:35:37] Dannion Brinkley:  
-And thank all those people for allowing me into their lives. And I also would recommend everybody. I mean, it's amazing. I love your sponsors. I would recommend everybody listening to pay attention to commodities. I mean, just for me, I'm not a financial advisor, and I'm not going to pretend to be one. But I would write for this kid. I would write for this kid. If everyone's out there listening, who thinks I have any sense at all? Look at commodities and be an expert in it. Because when paper doesn't have a value, when paper no longer has a value, where we live today, and the new money and the new currency is being issued, in our everyday lives, in our everyday lives, it's going to come to that, isn't it? Oh, absolutely! It's coming. It's already come to that. It's just the realization of it. If I'm right, from looking at how the predictions are, what's happening in Japan now will just roll across Europe and into America, and we're literally in a depression. Which for some people, it's the greatest moment they can have. For for people who are not really paying attention to their spiritual selves and their their mental unfoldment and what's trying to keep in control this massive explosion of spiritual growth, which is making us like when you said us the people who are fifty years old ten thousand a day are turning fifty years old. This impact, this impact is the greatest impact in the history. Million Americans and I think from nineteen forty, eighty one or two million Americans, they can speak with a voice concerning death, concerning issues, the quality of life, and they must understand that it's not their responsibility as spiritual beings, not just as citizens or patriots. They must, and when they look at it, look at I mean I know I'm saying buy my books, but when you look at it.
+And thank all those people for allowing me into their lives. And I also would recommend everybody. I mean, it's amazing. I love your sponsors. I would recommend everybody listening to pay attention to commodities. I mean, just for me, I'm not a financial advisor, and I'm not going to pretend to be one. But I would write for this kid. I would write for this kid. If everyone's out there listening, who thinks I have any sense at all? Look at commodities and be an expert in it. Because when paper doesn't have a value, when paper no longer has a value, where we live today, and the new money and the new currency is being issued, in our everyday lives, in our everyday lives, it's going to come to that, isn't it? Oh, absolutely! It's coming. It's already come to that. It's just the realization of it. If I'm right, from looking at how the predictions are, what's happening in Japan now will just roll across Europe and into America, and we're literally in a depression. Which for some people, it's the greatest moment they can have. For for people who are not really paying attention to their spiritual selves and their their mental unfoldment and what's trying to keep in control this massive explosion of spiritual growth, which is making us like when you said us the people who are fifty years old 10,000 a day are turning fifty years old. This impact, this impact is the greatest impact in the history. Million Americans and I think from nineteen forty, eighty one or two million Americans, they can speak with a voice concerning death, concerning issues, the quality of life, and they must understand that that's their responsibility as spiritual beings, not just as citizens or patriots. They must, and when they look at it, look at I mean I know I'm saying buy my books, but when you look at it.
 
 [01:37:31] Art Bell:  
 Yeah, let's do that for a second. I mean, in a hard way. I've been meaning to do that. Two things are coming up. One is you're going to Las Vegas. I know you are, right?
@@ -960,7 +966,7 @@ Hi, brother.
 Hi. Yes. Good evening, both you gentlemen. You know, I, on the other hand, really feel that I can understand what you're saying because it resonates from a kind of non-theistic point of view, and it does. It also resonates with with the Tibetan take on death, and they've sort of developed a science of dying even since the eighth century with the Tibetan Book of the Dead and so on. And you you really do agree from what you've been saying on on two very important points. One is that what you experience at the time of death is whether it be peaceful or wrathful is yourself.
 
 [01:49:03] Dannion Brinkley:  
-Yes, the mind aware. But you know people feel this enormous amount of love and that's how they describe it. What they don't really really realize is they're feeling themselves for the first time. Yeah, I mean, about seventy or eighty years.
+Yes, the mind aware. But you know people feel this enormous amount of love and that's how they describe it. What they don't really really realize is they're feeling themselves for the first time, you know, in about 70 or 80 years.
 
 [01:49:15] Caller 4 (Jack):  
 Yes, and another thing that that you are in agreement with this book from the eighth century is is that the mind does not die. And and I have one simple question to ask you, basically, and what will help or me.
@@ -1015,14 +1021,14 @@ Where where are you, sir?
 [01:55:30] Caller 5:  
 I'm calling from Ohio.
 
-[01:55:33] Unknown Speaker 1:  
-WJR country from Detroit, I
+[01:55:33] Art Bell:  
+WJR country from Detroit, I bet.
 
-[01:55:35] Dannion Brinkley:  
-Bet. Right.
+[01:55:35] Art Bell:  
+Right. Okay.
 
 [01:55:36] Unknown Speaker 1:  
-Okay. Right.
+Right.
 
 [01:55:37] Caller 5:  
 Hello, Dannion. I really enjoyed watching your movie on TV.
