@@ -148,7 +148,13 @@ At least we didn't. At least we didn't kill you.
 Yes, yes. But I kept listening, and suddenly something about your voice was very calming, relaxing, and just to hear you laugh was just a delight. And I stayed listening till midnight at when it was going to switch over to 2000, and somehow when your voice came on the air, I knew everything was going to be all right because Art Bell was talking. So everything was fine.
 
 [00:10:41] Art Bell:  
-You know, a lot of people say, "Boy, you really screwed up that millennium thing, didn't you?" Well, no, not really, because industry spent millions and millions of dollars preparing for it, and that's why there was no disaster.
+You know, a lot of people say, "Boy, you really screwed up that millennium thing, didn't you?" Well, no, not really.
+
+[00:10:47] Caller 2 (Michael):  
+No.
+
+[00:10:48] Art Bell:  
+Because industry spent millions and millions of dollars preparing for it, and that's why there was no disaster.
 
 [00:10:56] Caller 2 (Michael):  
 Exactly, exactly. Kind of makes you wonder why they didn't do things earlier, but maybe it takes something like that to kind of shake people up.
