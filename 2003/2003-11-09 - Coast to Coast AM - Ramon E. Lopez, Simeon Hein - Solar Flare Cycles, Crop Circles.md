@@ -403,16 +403,16 @@ It's logarithmic.
 Yeah. So an X28 is you know 2.8 times more powerful than an X10. Right. So it's not. Yeah, it's no, I said that wrong. I gave you a linear scale. No, it is logarithmic. So yes.
 
 [00:39:04] Art Bell:  
-Okay. The X28
+Okay.
 
 [00:39:05] Ramon E. Lopez:  
-Is a lot bigger than the X10.
+The X28 is a lot bigger than the X10.
 
 [00:39:07] Art Bell:  
 Okay. Why did they presume that the that an X20, let's say, would be the biggest amount of energy release they would ever see from the sun? Because obviously you've got to have you know you set up your scale as well. There's the biggest thing that could ever happen. But whoops, something bigger happened.
 
 [00:39:27] Ramon E. Lopez:  
-Well, they hadn't actually set an upper limit to the scale. What they had set is an upper limit to the detectors and figuring that well we hadn't seen anything bigger than this and so it was probably not and that was not correct. The previous record wasn't X20 flare.
+Well, they hadn't actually set an upper limit to the scale. What they had set is an upper limit to the detectors and figuring that well we hadn't seen anything bigger than this and so it was probably not and that was not correct. The previous record was an X20 flare.
 
 [00:39:47] Art Bell:  
 So what do you think they're recalibrating to right now?
