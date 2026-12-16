@@ -1686,7 +1686,13 @@ I'm doing much better.
 Good.
 
 [01:43:51] Caller 8 (Scott):  
-I was just wondering, as far as cavemen and as far as their sense of spirituality, cavemen. Cavemen. Do you think that the cold temperatures had anything to do with the? I know that being in the womb is a very warm and comfortable feeling, and how does this relate to cavemen? Well, it seems to me that if you're cold and you're always trying to survive, that yes, there begins to be a point where you want to become warm again, and by doing so,
+I was just wondering, as far as cavemen and as far as their sense of spirituality, cavemen. Cavemen. Do you think that the cold temperatures had anything to do with the? I know that being in the womb is a very warm and comfortable feeling.
+
+[01:44:14] Art Bell:  
+And how does this relate to cavemen?
+
+[01:44:16] Caller 8 (Scott):  
+Well, it seems to me that if you're cold and you're always trying to survive, that yes, there begins to be a point where you want to become warm again, and by doing so,
 
 [01:44:30] Art Bell:  
 Do you have any idea what he's talking about, Albert?
