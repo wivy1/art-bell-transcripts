@@ -691,7 +691,7 @@ Yes.
 [01:08:08] Art Bell:  
 Got it. All right. I want to do that last one again. It is. It is so clear. It's as Christian tore her clothes. Now listen carefully.
 
-[01:08:17] EVP recording:  
+[01:08:17] Brendan Cook (recording):  
 Still had that plugged in there for a second.
 
 [01:08:20] Art Bell:  
