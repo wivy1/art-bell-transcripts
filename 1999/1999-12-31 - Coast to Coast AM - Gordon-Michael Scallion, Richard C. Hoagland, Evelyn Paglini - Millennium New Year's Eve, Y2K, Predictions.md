@@ -4521,28 +4521,40 @@ No, no problem. Well, I know, but I was beginning to see my hundred fluttering a
 Hi, Arts.
 
 [05:08:05] Art Bell:  
-Hi. Happy New Year. Happy New Year to you as
+Hi. Happy New Year. Happy New Year to you as well.
 
 [05:08:06] Caller 43:  
-Well. I have some news and a prediction.
+I have some news and a prediction.
 
 [05:08:10] Art Bell:  
-News, huh?
+News, huh? Okay, what is the news?
 
 [05:08:10] Caller 43:  
-Okay, what is the news? First news, I'm in Santa Maria, Texas, which is Ah, you're in what? Where? What town? Santa Maria. Santa Maria. Okay. Yeah, it's right by Brownsville, Texas. Yeah, which is way
+First news, I'm in Santa Maria, Texas, which is
+
+[05:08:15] Art Bell:  
+Ah, you're in what? Where? What town?
+
+[05:08:17] Caller 43:  
+Santa Maria.
+
+[05:08:18] Art Bell:  
+Santa Maria. Okay.
+
+[05:08:19] Caller 43:  
+Yeah, it's right by Brownsville, Texas.
 
 [05:08:21] Art Bell:  
-Down there. Yeah,
+Yeah, which is way down there.
 
 [05:08:24] Caller 43:  
-I spent my my New Year's at my cousin's house, and
+Yeah, I spent my my New Year's at my cousin's house, and we had several things happen.
 
 [05:08:29] Art Bell:  
-We had several things happen. Like what? First
+Like what?
 
 [05:08:30] Caller 43:  
-Of all, when the clocks for 12, all the cell phones were using one cell phone, and it went out, and none of the cell phones found their work. Really? They they all stopped working. They can't call each. The home phones work, but the cell phones don't work. You can't call through them, and they can't call each other. Well, sounds like the cell phone company has little work to do. What is
+First of all, when the clocks for 12, all the cell phones were using one cell phone, and it went out, and none of the cell phones found their work. Really? They they all stopped working. They can't call each. The home phones work, but the cell phones don't work. You can't call through them, and they can't call each other. Well, sounds like the cell phone company has little work to do. What is
 
 [05:08:54] Art Bell:  
 Your prediction? Because I
