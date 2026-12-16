@@ -849,34 +849,34 @@ Okay.
 [01:16:03] Art Bell:  
 Here we go.
 
-[01:16:04] Mrs. Higginbotham:  
+[01:16:04] Mrs. Higginbotham (recording):  
 I seen this thing going across the top of the bushes, and the only way I can describe it is that it was like the Mobil horse, the sign of the Mobil horse.
 
-[01:16:16] Randy Higginbotham:  
+[01:16:16] Randy Higginbotham (recording):  
 Yeah, it sounds like a woman screaming, but real loud. If you can picture amplification, you know, loudest scream you ever heard, maybe ten times more or even fifteen times more, where it would wake you up out of a dead sleep, and it would just scream bloody murder, and I'm telling you, you had to hear it to believe actually how loud it would be.
 
 [01:16:37] Art Bell:  
 All right, that that's the first cut, and that's about the Jersey Devil, and this one too, Laura Luder, I believe it is, followed by a couple of authors on the Jersey Devil.
 
-[01:16:48] Laura Luder:  
+[01:16:48] Laura Luder (recording):  
 There's just the immense curiosity that builds up behind this legend. How can it be a hoax when all of this stuff has happened? How could all of these people have seen it? Is it really the Thirteenth Child? Is it a biological creature we haven't found yet? What is it?
 
-[01:17:05] Unknown Speaker 6:  
+[01:17:05] Unknown Speaker 6 (recording):  
 The Jersey Devil has been called the official state demon of the state of New Jersey. All states have state birds, butterflies, fish, but New Jersey is the only one with a demon.
 
-[01:17:16] Unknown Speaker 7:  
+[01:17:16] Unknown Speaker 7 (recording):  
 The Jersey Devil has a number of forms. Quite a few monsters just have maybe one form that they're known for, but the Jersey Devil has been anything from a demonic type of shape. One of its most common features, kind of gargoyle looking, with a horse-like head, bat wings. Put that all together, it makes it a kind of a different, unexplained monster.
 
 [01:17:38] Art Bell:  
 And then finally, on the scream of the Jersey Devil.
 
-[01:17:43] Unknown Speaker 8:  
+[01:17:43] Unknown Speaker 8 (recording):  
 Yeah, we're all in. Yeah, I'm good. All right, let's keep going. Mary, Lori, hear something?
 
-[01:17:51] Unknown Speaker 9:  
+[01:17:51] Unknown Speaker 9 (recording):  
 Yeah, I do.
 
-[01:17:53] Unknown Speaker 10:  
+[01:17:53] Unknown Speaker 10 (recording):  
 We we've come across the Jersey Devil screech a couple times collectively, the people in the group, and it sounded like machinery and a woman and an animal all combined.
 
 It sent chills up my spine.
@@ -1121,7 +1121,7 @@ Yes.
 [01:37:45] Art Bell:  
 Okay. Here's a police officer in the United Kingdom, whose name is a police constable Dave Toon.
 
-[01:37:54] Dave Toon:  
+[01:37:54] Dave Toon (recording):  
 When I lowered the binoculars and turned to my right, about ten yards to my right was this big black cat, and I could see that it was about the size of a small fox, certainly two to three times bigger than a household cat. It turned, looked at me, and then ran off. But as it ran, it ran in a loping sort of movement, keeping its head very, very still and very low to the ground, which again is reminiscent of large black cats, such as panthers and that type of animal.
 
 [01:38:24] Art Bell:  
