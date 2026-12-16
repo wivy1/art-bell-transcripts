@@ -1486,10 +1486,10 @@ Damn right.
 Absolutely, it is something which I have been already accused of the whole manner of strange things, and maybe being from Britain, I can look at it in a slightly more dispassionate way. It is not part of my political history. Maybe I can look at it from a purely scientific point of view.
 
 [01:42:05] Art Bell:  
-All right. Well, yes, but while you've done pretty well with the rems, you're going to have to get beyond that to convince me that we didn't go to the moon. I mean, I just trotted out. What is the other?
+All right. Well, yes, but while you've done pretty well with the rems, you're going to have to get beyond that to convince me that we didn't go to the moon. I mean, I just trotted out. What is the evidence?
 
 [01:42:14] Marcus Allen:  
-Okay. Okay. What is the evidence? Yes. That we went to the moon. What is the evidence, and who presents it?
+Okay. Okay. What is the evidence that we went to the moon? What is the evidence, and who presents it?
 
 [01:42:19] Art Bell:  
 Or that we didn't go?
