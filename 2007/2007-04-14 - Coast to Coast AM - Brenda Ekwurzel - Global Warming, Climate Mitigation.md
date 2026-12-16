@@ -280,10 +280,10 @@ Do you believe in her view, or because I keep hearing all the different views an
 I think it's happening.
 
 [00:32:52] Caller 10 (Stephanie):  
-You think it's happening, but I mean, like the I've heard the you know the icebergs are melting, The different, you know, the bees. Which one, you know, the different. The volcanoes. They're the different. I'm not.
+You think it's happening, but I mean, like the I've heard the you know the icebergs are melting, The different, you know, the bees. Which one, you know, the different. The volcanoes. They're the different. I'm not sure.
 
 [00:33:11] Art Bell:  
-The whole North Pole is melting, hon. It's not.
+The whole North Pole is melting, honest.
 
 [00:33:14] Caller 10 (Stephanie):  
 Is it? Are we doing it, or is it is the Earth doing it? You know, is it a combination of both?
