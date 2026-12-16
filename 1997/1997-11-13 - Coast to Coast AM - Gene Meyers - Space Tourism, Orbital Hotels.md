@@ -2027,10 +2027,16 @@ Or are they just? It just to me, it was the missing link in this idea. The engin
 All right, east of the Rockies, you're on the air with Gene Meyers and Art Bell. Hi.
 
 [03:21:20] Caller 20:  
-Hi, Art. I just called up to see if I could be the last caller on your show. Sorry.
+Hi, Art. I just called up to see if I could be the last caller on your show.
 
-[03:21:24] Art Bell:  
-Okay. Well, you weren't. You missed it. West of the Rockies, you're on the air with Gene Meyers and Art Bell. Hi.
+[03:21:23] Art Bell:  
+Sorry.
+
+[03:21:24] Caller 20:  
+Okay.
+
+[03:21:25] Art Bell:  
+Well, you weren't. You missed it. West of the Rockies, you're on the air with Gene Meyers and Art Bell. Hi.
 
 [03:21:32] Caller 21:  
 Hi.
