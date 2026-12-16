@@ -1457,7 +1457,7 @@ The first is in reference. I hope he will elaborate more upon the incredible wor
 All right. Well, sounds like you'll get agreement here, Bob.
 
 [01:57:56] Robert O. Dean:  
-Well, it's not only interesting to hear that caller because he's obviously somebody who's done his homework. I spoke to Zecharia about four weeks ago up in Phoenix, and he flatly tells me that the Anunnaki are back. He believes that they have reactivated their bases on Mars, and as a matter of fact, the Russian Phobos mission actually photographed an active facility up there that came across in the infrared very clearly. It's obviously generating a lot of heat, and it's under the Zecharia is convinced it is the Anunnaki again. You know there was also convinced that the Anunnaki are probably the ones that look very much like us, not the lizards.
+Well, it's not only interesting to hear that caller because he's obviously somebody who's done his homework. I spoke to Zecharia about four weeks ago up in Phoenix, and he flatly tells me that the Anunnaki are back. He believes that they have reactivated their bases on Mars, and as a matter of fact, the Russian Phobos mission actually photographed an active facility up there that came across in the infrared very clearly. It's obviously generating a lot of heat, and it's under the surface. Zecharia is convinced it is the Anunnaki again. You know there was also convinced that the Anunnaki are probably the ones that look very much like us, not the lizards.
 
 [01:58:42] Art Bell:  
 There was also, Bob, a photograph taken at the very last second before destruction of a Russian probe to Mars of a gigantic craft. I mean, this thing snapped it just before there was either a collision or it was destroyed or whatever. A Russian probe.
