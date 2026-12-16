@@ -326,9 +326,12 @@ Well, as you mentioned, just the just being able to, you know, in effect, you co
 Oh yes. And I suppose you could have special observation decks.
 
 [00:49:54] Gene Meyers:  
-Right. The central column that I was talking about, that sort of goes through the wheel like an axle does. Right. That would be made up of two external tanks, sort of butted up against each other, and it would be divided into floors. And at the two or at one of the ends, you could have a clear, very large clear observation dome. People would- they have contoured chairs in this one design that the Hawaiian guys came up with. It would be like spacewalking without of the bulky suit.
+Right. The central column that I was talking about, that sort of goes through the wheel like an axle does. Right. That would be made up of two external tanks, sort of butted up against each other, and it would be divided into floors. And at the two or at one of the ends, you could have a clear, very large clear observation dome. People would- they have contoured chairs in this one design that the Hawaiian guys came up with.
 
-[00:50:27] Art Bell:  
+[00:50:23] Art Bell:  
+It would be like spacewalking without the bulky suit.
+
+[00:50:27] Gene Meyers:  
 Right, right.
 
 [00:50:28] Gene Meyers:  
