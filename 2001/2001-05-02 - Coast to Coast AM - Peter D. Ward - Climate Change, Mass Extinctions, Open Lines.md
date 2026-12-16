@@ -683,7 +683,7 @@ Yeah, I think things that can get through really bad times will survive. The tro
 So life would continue even another catastrophic event of even that magnitude. Life would continue at some level, and eventually, no doubt, if you believe in evolution, crawl back up on land and begin again.
 
 [01:12:19] Peter D. Ward:  
-Oh yeah, and I think it would be very difficult. Even these almost say planet sterilizing impact events, which there have been a handful in the last 500 billion years, things survive, things get through. There's always little refuges, but we are the meteor now, and this is more than just metaphor in the sense that we so affect ecological habitats that we're pretty pervasive. We're like a big impact.
+Oh yeah, and I think it would be very difficult. Even these almost say planet sterilizing impact events, which there have been a handful in the last 500 million years, things survive, things get through. There's always little refuges, but we are the meteor now, and this is more than just metaphor in the sense that we so affect ecological habitats that we're pretty pervasive. We're like a big impact.
 
 [01:12:45] Art Bell:  
 Well, you can't even rule out the rock scenario. I think we've identified one out of ten Earth-crossing asteroids.
