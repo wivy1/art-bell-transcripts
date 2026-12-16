@@ -2956,7 +2956,7 @@ Yes, I do. Oh, I'm talking to Art Bell. Wow, that's so cool.
 Well, it's only all right. It's not that big a deal. Really, it isn't. It's just me. Okay, so.
 
 [02:17:55] Caller 47 (Britta):  
-I know it is.
+No, it is.
 
 [02:17:55] Art Bell:  
 All right, good.
