@@ -767,10 +767,10 @@ If you were to tell me that, I'd say it'd cost two billion dollars if I do it. Y
 All right. So assuming you could avoid all
 
 [00:59:25] Jerry Pournelle:  
-Of that, I could do it for about two billion.
+Of that, I could do it for about $2 billion.
 
 [00:59:26] Art Bell:  
-Two billion.
+$2 billion.
 
 [00:59:27] Jerry Pournelle:  
 Now, if you were to tell the Air Force to do it, and you say, " But do it black," which is to say you're not hampered by the Armed Services Procurement Regulations, just go to a skunk works and get it done. The Air Force had won about four because their red tape is just they just they have more than I do. They have more of an overhead than I do.
@@ -779,7 +779,7 @@ Now, if you were to tell the Air Force to do it, and you say, " But do it black,
 Cost overruns,
 
 [00:59:47] Jerry Pournelle:  
-Though. Now we would still have. You understand that we would both be hiring the same people to do the job. If you were to advertise in Commerce Daily and say, given all of the The restrictions, but the the Air Force wants you to put a lunar colony up. What will you bid? And the major aerospace companies bid. The bids would come in at about eight billion.
+Though. Now we would still have. You understand that we would both be hiring the same people to do the job. If you were to advertise in Commerce Daily and say, given all of the The restrictions, but the the Air Force wants you to put a lunar colony up. What will you bid? And the major aerospace companies bid. The bids would come in at about $8 billion.
 
 [01:00:11] Art Bell:  
 Why would we want to have a lunar colony?
@@ -791,13 +791,13 @@ Well, just just I'm just trying to get across the.
 No, I understand. What would be a good?
 
 [01:00:19] Jerry Pournelle:  
-NASA has already said that if they do it, they want eighty billion.
+NASA has already said that if they do it, they want $80 billion.
 
 [01:00:24] Art Bell:  
-Eighty billion. So
+$80 billion. So
 
 [01:00:26] Jerry Pournelle:  
-Do you see what I'm getting at? That the the the the difference in cost is depending on who does it. As to why it would be a good idea for the United States, I'm not sure it would. That the government ought to do it. I'm not. I'm not at all sure. If we really wanted a lunar colony, by the way, I tell you the exact way to do it. The Congress should just say that we determine that it is in the national interest to have an American colony on the moon, and the first American company that puts fifty Americans on the moon and keeps them there alive and well for two years in a day is to get the sum of a five billion dollar tax free prize, and no other public money shall be spent on this venture.
+Do you see what I'm getting at? That the the the the difference in cost is depending on who does it. As to why it would be a good idea for the United States, I'm not sure it would. That the government ought to do it. I'm not. I'm not at all sure. If we really wanted a lunar colony, by the way, I tell you the exact way to do it. The Congress should just say that we determine that it is in the national interest to have an American colony on the moon, and the first American company that puts fifty Americans on the moon and keeps them there alive and well for two years in a day is to get the sum of a $5 billion tax-free prize, and no other public money shall be spent on this venture.
 
 [01:01:08] Art Bell:  
 A new space race. All right, Doctor, hold on. We'll be right back to you. Doctor Jerry Pournelle is my guest. You're listening to the American CBC Radio Network. Good morning, everybody. My guest is Doctor Jerry Pournelle. He, along with Larry Niven, wrote, I think, one of the world's most famous science fiction novels, Lucifer's Hammer. He'll be back in a moment. Back to Los Angeles and Doctor Jerry Pournelle. Doctor, a couple of questions for you by fax. One is, what advice would you give to a young aspiring science fiction writer in Oklahoma City.
