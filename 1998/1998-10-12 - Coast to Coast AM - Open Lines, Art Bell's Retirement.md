@@ -840,7 +840,7 @@ Right, that's right.
 So-
 
 [00:51:28] Art Bell:  
-And have you looking at the shell on the left while the shell on the right is-
+And have you looking at the shell on the left while the shell on the right is it?
 
 [00:51:32] Caller 9 (Stephen):  
 That's it. That's it.
