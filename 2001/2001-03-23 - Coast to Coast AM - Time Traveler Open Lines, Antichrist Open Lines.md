@@ -2743,13 +2743,16 @@ I don't want your real name. I just want to know if you are, as advertised, the 
 Bell, if I wanted to shock the world and your audience, I could do that tonight. I know that you cut me off years ago.
 
 [02:11:24] Art Bell:  
-What could you do to prove who I am? Yeah.
+What could you do?
 
-[02:11:28] Caller 20 (Astor):  
-Well,
+[02:11:25] Caller 20 (Astor):  
+To prove who I am?
+
+[02:11:27] Art Bell:  
+Yeah.
 
 [02:11:28] Art Bell:  
-Somebody earlier tonight said they would. Publicly, they said this. They said they would move a mountain. Now, can you top that? They said they'd move a mountain.
+Well, somebody earlier tonight said they would. Publicly, they said this. They said they would move a mountain. Now, can you top that? They said they'd move a mountain.
 
 [02:11:36] Caller 20 (Astor):  
 I'll put it this way: the power I have is the Earth's power. That's why it's all screwed up. Power of the Earth. I have the power of the Earth in my mind to screw it up. I can also use that frequency to screw up the minds of men. They can go chaotic nuts. I actually told.
