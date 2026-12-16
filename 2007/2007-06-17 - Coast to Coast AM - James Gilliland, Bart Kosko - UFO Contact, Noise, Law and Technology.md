@@ -377,7 +377,13 @@ From the High Desert. We'll be right back. Well, yes, it is. Hi, everybody. Comi
 Hi, Art. Happy birthday.
 
 [00:42:01] Art Bell:  
-Oh, thank you, thank you, indeed. And Father's Day. And Father's Day. Yes, yes. Every few years, Father's Day rolls around on June seventeenth, Sunday, as the day I was born, and this is one of those. Anyway, it's great to have you back, and and very interesting topic. Noise. I I lived, as you know, for eight months in the Philippines, and in the Philippines, Bart, noise is part of the culture, and I mean very seriously. So every little store has speakers out blasting at ear-splitting levels. I mean, it's just part of the culture. And when I brought Airyn to America, the first thing that hit her, as the noise hit me when I got there, was the amazing by contrast silence. It was bothersome.
+Oh, thank you, thank you, indeed.
+
+[00:42:03] Bart Kosko:  
+Happy Father's Day.
+
+[00:42:04] Art Bell:  
+And Father's Day. Yes, yes. Every few years, Father's Day rolls around on June seventeenth, Sunday, as the day I was born, and this is one of those. Anyway, it's great to have you back, and and very interesting topic. Noise. I I lived, as you know, for eight months in the Philippines, and in the Philippines, Bart, noise is part of the culture, and I mean very seriously. So every little store has speakers out blasting at ear-splitting levels. I mean, it's just part of the culture. And when I brought Airyn to America, the first thing that hit her, as the noise hit me when I got there, was the amazing by contrast silence. It was bothersome.
 
 [00:42:54] Bart Kosko:  
 Well, enjoy it while it lasts, Art, because I think you've got a taste of things to come. Those those stereo systems are becoming more frequent, more powerful, and it's not going to go in the other direction.
