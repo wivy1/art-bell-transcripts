@@ -28,7 +28,7 @@ Wait a minute. Wait a minute. You're calling the "I made a deal with the devil" 
 Oh, okay. I can't say it here then.
 
 [00:10:04] Art Bell:  
-No, you can't. Not unless you made it. Did you? You sound like you might made a deal. Did you?
+No, you can't. Not unless you made it. Did you? You sound like you might have made a deal. Did you?
 
 [00:10:10] Caller 1:  
 No, no. I.
