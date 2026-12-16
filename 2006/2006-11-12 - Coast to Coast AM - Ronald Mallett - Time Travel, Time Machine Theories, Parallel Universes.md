@@ -720,7 +720,7 @@ Well, you're quite right. The thing is that at least in so far as I can see from
 Okay, well, you've written a book, Professor, simply called Time Travel. Now, has it been out long enough for your colleagues, for other theoretical physicists, to have reviewed it? And if so, what kind of feedback have you received?
 
 [01:48:39] Ronald Mallett:  
-Right. Well, my book. Thank you for mentioning my book, Time Traveler. In fact, for the right "Time Traveler" is right. It's the name of the book, and the subtitle of it is "The Scientist's Personal Mission to Make Time Travel Reality." So that gives you an idea of what the content of the book is. But "Time Traveler" is it's just coming out. I mean, this week is when it's official release date, and it will be available this week in all bookstores, and it can be ordered on `Amazon.com`. So it's just getting out there.
+Right. Well, my book. Thank you for mentioning my book, Time Traveler. In fact, for the right "Time Traveler" is right. It's the name of the book, and the subtitle of it is "A Scientist's Personal Mission to Make Time Travel a Reality." So that gives you an idea of what the content of the book is. But "Time Traveler" is it's just coming out. I mean, this week is when it's official release date, and it will be available this week in all bookstores, and it can be ordered on `Amazon.com`. So it's just getting out there.
 
 [01:49:15] Art Bell:  
 All right, even at that though, Professor, I'm sure that at some earlier stage, before you went to publication, you must have handed this to a few other colleagues somewhere or another and said, "Read this and tell me what you think."
