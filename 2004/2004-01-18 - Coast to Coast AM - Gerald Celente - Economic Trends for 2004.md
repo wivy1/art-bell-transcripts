@@ -1952,10 +1952,16 @@ You should be on the internet. Well, there are those rumors, so you don't.
 No, I just don't know. If the rumors are there, you know, I wouldn't put. I don't. I don't doubt anything. I nothing surprises me. You know, I wouldn't call it a conspiracy theorist or anything else because there's going to be a real problem here. Again, all you have to do is look at the numbers and what's going on in society about the economy, the United States is really, really in debt. The dollar is sinking like a tank.
 
 [02:26:22] Art Bell:  
-All right, international line, you're on the air with Gerald Celente. Hello. Hello. Hello. Yes, hello. Hello. Hello.
+All right, international line, you're on the air with Gerald Celente. Hello. Hello.
 
 [02:26:33] Caller 11:  
-Are you guys there?
+Hello?
+
+[02:26:33] Art Bell:  
+Yes, hello.
+
+[02:26:33] Caller 11:  
+Hello? Hello? Are you guys there?
 
 [02:26:34] Art Bell:  
 Ah, well, mostly.
