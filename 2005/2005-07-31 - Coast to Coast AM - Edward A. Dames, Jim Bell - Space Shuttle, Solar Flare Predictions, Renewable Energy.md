@@ -2456,7 +2456,7 @@ Well, I mean, in a way, you know, if you just look at it from a selfish perspect
 Well, I think Jim, when we finally get millionaire people like you, then we'll really be there. In the meantime, you're like starving artists.
 
 [02:24:39] Jim Bell:  
-Well, I'm not starving at all. Matter of fact, I got a little.
+Well, I'm not starving at all. Matter of fact, I got a little bit of a break.
 
 [02:24:42] Art Bell:  
 Well, no, I got the three meals a day. All right, Wildcard Line, you're on the air with Jim Bell. Hello.
