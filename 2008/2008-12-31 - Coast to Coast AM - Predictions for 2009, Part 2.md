@@ -2347,7 +2347,7 @@ It this kind of divine essence was used at the creation of the universe.
 All right, what you're saying is fascinating, but I'm going to hold it there because we're doing predictions. It's number 83. So, the Ark of the Covenant may be found in the year 2009. It contains, according to that caller, a consciousness. That's pretty cool stuff. Oh, West of the Rockies, you're on the air.
 
 [01:47:40] Caller 40 (Deb Deb):  
-Hey there, Art. How are you doing? It's Deb. Deb from used to be from Oakland, now from El Sobrante, California.
+Hey there, Art. How are you doing? It's Deb Deb from, used to be from Oakland, now from El Sobrante, California.
 
 [01:47:46] Art Bell:  
 How do you? How's the move?
