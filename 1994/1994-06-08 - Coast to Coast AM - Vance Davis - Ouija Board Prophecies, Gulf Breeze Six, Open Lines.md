@@ -292,13 +292,7 @@ And why. Why are they contacting us? Why were they talking to us? And we were ba
 That's interesting.
 
 [00:12:53] Vance Davis:  
-We were praying about things.
-
-[00:12:55] Art Bell:  
-Surprised you
-
-[00:12:56] Vance Davis:  
-Weren't listening. I guess
+We were praying about things and we weren't listening, I guess.
 
 [00:12:57] Art Bell:  
 I'm surprised you didn't get a flippant. Well, you called us.
