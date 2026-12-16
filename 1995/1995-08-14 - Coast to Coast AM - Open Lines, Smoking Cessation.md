@@ -2530,10 +2530,10 @@ Just for the fun of it, let's say they managed to get their tax two bucks a pack
 Okay.
 
 [02:20:58] Art Bell:  
-And all of a sudden the government was making a ton of money from cigarettes. All
+And all of a sudden the government was making a ton of money from cigarettes. 
 
 [02:21:03] Caller 37 (Jim):  
-Right.
+All right.
 
 [02:21:04] Art Bell:  
 Would he have come out the way he did the other day?
