@@ -178,7 +178,7 @@ Yes, and they would hide the evidence. Frankly, the capture team did for a numbe
 Now let me understand: just let their air out, drop to the bottom, and die.
 
 [00:24:56] Randall L. Eaton:  
-Sink to the bottom; they're dead. Bingo. And so clearly they were not being forced underwater. Clearly they were not punctured. Clearly they're not wounded. Clearly this was a volitional thing. They made the decision. You know, I'm out of here. Now some other orcas obviously didn't do that. Some of those other orcas were eventually put into that same steel capture cage, lifted up out of the water, not released, but put onto a boat and not taken to a plane.
+Sink to the bottom; they're dead. Bingo. And so clearly they were not being forced underwater. Clearly they were not punctured. Clearly they're not wounded. Clearly this was a volitional thing. They made the decision. You know, I'm out of here. Now some other orcas obviously didn't do that. Some of those other orcas were eventually put into that same steel capture cage, lifted up out of the water, not released, but put onto a boat and taken to a plane.
 
 [00:25:23] Art Bell:  
 Do you have any idea numerically or percentage wise how many?
