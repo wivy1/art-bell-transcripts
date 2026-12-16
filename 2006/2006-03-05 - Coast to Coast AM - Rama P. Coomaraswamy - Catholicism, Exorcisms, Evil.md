@@ -1979,11 +1979,8 @@ Born again,
 [02:05:02] Caller 21 (Patrick):  
 Reincarnated means to come back in the flesh,
 
-[02:05:05] Art Bell:  
-And
-
 [02:05:06] Caller 21 (Patrick):  
-We know that Jesus is due back in the flesh. In fact, the sign is that He is already here. The first time Jesus came, the blood of the infants showed that He was already here, getting ready to restore me. That's right in the New American Bible in Matthew two sixteen.
+And we know that Jesus is due back in the flesh. In fact, the sign is that He is already here. The first time Jesus came, the blood of the infants showed that He was already here, getting ready to restore me. That's right in the New American Bible in Matthew two sixteen.
 
 [02:05:25] Art Bell:  
 All right, sir. Thank you very much, Father.
