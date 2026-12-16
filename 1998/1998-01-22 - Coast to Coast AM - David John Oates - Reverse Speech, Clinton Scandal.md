@@ -503,7 +503,7 @@ Yes. Uh huh.
 That's his voice over the top of it. I see. Let's just. But I wanted to play. It's such a significant reversal. Let's just do it again. Sure. Do that one more time. No winning. No winning. No winning. Winning a lover. Okay. Now the next reversal. Button your seatbelt for this one. Okay. This gets pretty down and nasty and dirty. I can play it on the air. Doesn't use any of the standard illegal words, but it's really a very a trashy reversal that occurs straight afterwards. The reversal, winning a lover. Bearing in mind the allegations of Paula Jones about him demanding oral sex. Let's run up forward.
 
 [00:29:47] Bill Clinton (recording):  
-It's very difficult, you know. One of the things that that people learn is you charge people with all kinds of things. It's almost impossible to prove your innocence. Innocence about what?
+It's very difficult, you know. One of the things that that people learn is you can charge people with all kinds of things. It's almost impossible to prove your innocence. Innocence about what?
 
 [00:29:57] David John Oates:  
 And backwards he says, make her swallow, you trash, and easy roll. Now is that a roll in the hay, as in lay, or this is something easy? Just swallow, please. I don't know. So here it is: make her swallow, you trash, and easy roll. Make her swallow, you trash, and easy roll. Make her swallow, you trash, and easy roll. You hearing that one? Okay.
@@ -654,8 +654,11 @@ Interesting. It had a little bit of that ethereal sound to it.
 [00:41:07] David John Oates:  
 Yes, it did. Yes, and I'm going to play you the some other reversals now. I didn't play in the beginning. I put. I personally think they're quite clear, but they've got that classic ethereal sound to them. It's all right with me. Need to get used to. Okay.
 
-[00:41:23] Bill Clinton (recording):  
-Sexual relationship with this young lady? There is not a sexual relationship that is accurate. We are doing our best to cooperate here, but we don't know much yet.
+[00:41:23] Jim Lehrer (recording):  
+Sexual relationship with this young lady?
+
+[00:41:25] Bill Clinton (recording):  
+There is not a sexual relationship. That is accurate. We are doing our best to cooperate here, but we don't know much yet.
 
 [00:41:31] David John Oates:  
 Okay. Now, very interesting. The reversal occurred immediately afterwards. Have you ever had a sexual relationship with this woman? The very first word you hear in the reversal is a very clear yes. And then he says, "And I'm so within." And the within gets to what I said earlier about the about his withdrawing inside of himself. Right. He's disassociating from reality here. Right. Classic ethereal sound. This one, yes, and I'm so within. Just I'm so within.
@@ -720,8 +723,17 @@ Just identify for me. This is a very clear one. Identify for me where you pick t
 [00:44:06] David John Oates:  
 Okay.
 
+[00:44:07] Jim Lehrer (recording):  
+Sexual relationship with this young lady?
+
 [00:44:07] Bill Clinton (recording):  
-Sexual relationship with this young lady. There is not a sexual relationship that is accurate. I think if that is accurate, there is not a sexual relation that is accurate. That is accurate.
+There is not a sexual relationship. That is accurate.
+
+[00:44:12] David John Oates:  
+I think if that is accurate, there is not a sexual relation that is accurate.
+
+[00:44:15] Art Bell:  
+That is accurate.
 
 [00:44:17] David John Oates:  
 Yep. Okay. That's where it was. And that results in. And yes, Mick, I lost it. You know, he'd lost control. You know, he did something.
@@ -769,7 +781,7 @@ And you're suggesting that in reverse he is more or less abandoning.
 And that's essentially all I've. Oh, yeah, and that's essentially all I've got on Clinton at this current time. So let me go back over some of the history here and some other reversals I've found on him in the past. Right. This was a rather amusing one. He's giving a speech. His eyes glance downward momentarily, and actually on the videotape, this looks quite amusing. There is a an attractive woman sitting in the front row.
 
 [00:47:17] Bill Clinton (recording):  
-Battling discrimination against mental illness, caring for children and veterans who suffer from a terrible disease,
+Battling discrimination against mental illness, caring for children of veterans who suffer from a terrible disease,
 
 [00:47:25] David John Oates:  
 And backwards he says, "See his little breast." See his little breast. See his little breasts. See his little breast. And once more. See his little breast. Okay, and here's an interesting reversal that I found on him right when he ran, when he won re-election, and I'm just hoping I've got it on this system. This has all happened so fast.
