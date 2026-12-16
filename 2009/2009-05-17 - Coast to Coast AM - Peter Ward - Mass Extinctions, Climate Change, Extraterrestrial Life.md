@@ -257,13 +257,10 @@ Well, all right. Let's talk about silanes. If it turned out to be silica-based l
 Ah, there's a good question. Would it be glass-like because it's silica, or would it have? Would it be prickly? I imagine still it might still look just like our common bacteria. That microbes seem to rule the earth. Perhaps they rule outer space as well. But no one, no one has yet done any sort of biomechanical analysis of what carbon silica life would be like. Fascinating question.
 
 [00:48:07] Art Bell:  
-Ah. All right, so you could, I guess, whatever you could come up with in your imagination is a possibility.
-
-[00:48:20] Peter Ward:  
-Is equally possible, yes.
+Ah. All right, so you could, I guess, whatever you could come up with in your imagination is a possibility, is equally possible, yes?
 
 [00:48:21] Art Bell:  
-In other words, anything.
+In other words, anything?
 
 [00:48:23] Peter Ward:  
 No, I think there's still going to be laws, and there will do everything's ruled by chemistry. Now the question is, it's so cold. Would that life, because chemical reactions are so slow in the cold, would that life be moving so slowly that we fast life wouldn't even know it's alive? I mean, you're talking about. Ah. Do you see a big tree grow? You know, maybe the trees are moving at different speeds than we are, and it's just that this could be like millennial life with an atom moving here and atom moving there over millennia, and we just would miss it entirely.
