@@ -2151,10 +2151,10 @@ Would ah perspective, huh? huh? You know, perspective. That's right. In other wo
 And he shouldn't turn his back, right?
 
 [01:49:40] Art Bell:  
-Ah, definitely. First time caller line, you're on the air with Ma Bell. Hello. Yeah,
+Ah, definitely. First time caller line, you're on the air with Ma Bell.
 
-[01:49:47] Caller 23:  
-Ma Bell. How you doing?
+[01:49:45] Caller 23:  
+Hello. Yeah, Ma Bell. How you doing?
 
 [01:49:48] Jane Bell:  
 Fine, fine.
@@ -2790,13 +2790,16 @@ Yes, hello. Turn your radio off, please.
 Yes, Sir. I did. First time call. Wow, you're really fast tonight.
 
 [02:06:25] Art Bell:  
-Oh, I'm trying. Hi
+Oh, I'm trying.
 
 [02:06:26] Caller 35:  
-To my Ma Bell there.
+Hi to my Ma Bell there.
 
-[02:06:28] Art Bell:  
-Hi. Where are you?
+[02:06:28] Jane Bell:  
+Hi.
+
+[02:06:29] Art Bell:  
+Where are you?
 
 [02:06:30] Caller 35:  
 I'm in Milwaukee, Wisconsin. I just got through. I run Chicago every night. It's 23 below here.
@@ -3438,7 +3441,13 @@ Good morning, Art. Hi. My name is Reggie. I'm calling from San Francisco Bay Are
 All right.
 
 [02:25:46] Caller 44 (Reggie):  
-I just wanted to say that I think-this is to Mom Bell-I think your son is a wonderful gift to our country. Thank you. I'm glad his his work is going so well and progress and all that kind of stuff.
+I just wanted to say that I think-this is to Mom Bell-I think your son is a wonderful gift to our country.
+
+[02:25:54] Jane Bell:  
+Thank you.
+
+[02:25:56] Caller 44 (Reggie):  
+I'm glad his his work is going so well and progress and all that kind of stuff.
 
 [02:26:01] Jane Bell:  
 You're very generous to say that.
