@@ -2122,7 +2122,7 @@ Yeah, I'm. I live in Akron.
 Yes, sir.
 
 [01:51:33] Caller 8 (Jay):  
-Listening to you on a WTM.
+Listening to you on WTAM.
 
 [01:51:35] Art Bell:  
 What happened to you?
