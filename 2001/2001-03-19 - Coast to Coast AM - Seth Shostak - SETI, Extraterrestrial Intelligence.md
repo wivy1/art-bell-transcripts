@@ -985,10 +985,16 @@ Yeah, well, but then you got to have a radio link to that thing orbiting the moo
 And there you have it.
 
 [01:03:56] Seth Shostak:  
-Yeah, then you have an antenna that just relays that data back to Earth. So, he found a crater. It's called Saha, S-A-H-A, Saha crater, just on the just beyond the edge of the Moon. And he says that's the place to build this telescope. How much better would that be? Well, you know, it's hard to sort of quantify that, but if you
+Yeah, then you have an antenna that just relays that data back to Earth. So, he found a crater. It's called Saha, S-A-H-A, Saha crater, just on the just beyond the edge of the Moon. And he says that's the place to build this telescope.
+
+[01:04:06] Art Bell:  
+How much better would that be?
+
+[01:04:08] Seth Shostak:  
+Well, you know, it's hard to sort of quantify that.
 
 [01:04:14] Art Bell:  
-Erased all of the interference generated, Earth generated interference, you're no longer encumbered by atmosphere or ionosphere or anything. I mean, it's all gone. All you're hearing is what's out there.
+But if you erased all of the interference generated, Earth generated interference, you're no longer encumbered by atmosphere or ionosphere or anything. I mean, it's all gone. All you're hearing is what's out there.
 
 [01:04:29] Seth Shostak:  
 Yep, yep, that's absolutely right. And you know this interference problem, it's pretty awful now, and it's getting worse. Getting worse. Every month down at Arecibo, you talk to the astronomers that sit around down there, and they'll tell you, every month they can see the interference getting worse. So it's probably going to come a point, and nobody knows quite when it'll be. But there's going to be some point when the interference is so bad you really can't do the experiment anymore. I'd hate to see that happen. I'm not sure it will happen, but it may happen. And it's certainly true that you could do a heck of a lot better if you could get to the far side of the moon. And you know there've even been some investigations. There's a fellow in Italy who has you know works for the Italian Space Agency, a very clever guy who has sort of worked out well. What's the cheapest way to put a telescope on the moon? I mean, you could send big rockets and have you know a bunch of construction guys go down there and bolt it all together, but that's quite costly. Maybe the thing to do is have it all bolted together before you know before on the rocket that's going to the moon. Forget the construction crew. Don't send any people. Just send the rocket and the bolted together thing and drop it via tethers down into this crater and you know just sort of lay the whole thing out from the air.
