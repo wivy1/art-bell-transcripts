@@ -1300,7 +1300,7 @@ Exactly.
 All right. Well, thank you very much. And then a major event between now and 2045. that will modify, and you know that's kind of interesting in a lot of ways because there are a number of remote viewers who have suggested that they have this barrier where some major event, and some have even suggested of biblical proportions, will occur that will modify humanity in such a way that it's so unrecognizable that they actually can't read what's going on. So that's the sort of thing that he alluded to right there. Wildcard line, you're on the air. Hello.
 
 [01:31:14] Caller 16 (Barbara):  
-Hi, Art. Hello, Barbara. Listening to you on KNYE in Peru. How
+Hi, Art. Hello, Barbara. Listening to you on KNYE in Pahrump. How
 
 [01:31:20] Art Bell:  
 About that? All right for you, Barbara. Hey.
@@ -1768,7 +1768,7 @@ Bette Davis, yeah. So, I went home and I called this person on the phone and I s
 And that was your trip on the ship?
 
 [01:52:25] Caller 19 (Steve):  
-No, no, I need to verify it.
+No, no, I didn't get that far yet.
 
 [01:52:27] Art Bell:  
 Well, we don't have any more time, so I mean, you've taken us there as far as you can get us in this call. I'm afraid the, I guess, the ship trip will have to wait. Bette Davis, eyes, wild card line. You're on the air. Hello. Hello.
