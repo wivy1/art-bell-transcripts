@@ -1927,10 +1927,10 @@ I acquired what is it, seventeen hundred and forty arcades or something like tha
 Well, wait a minute. Acres spelled backward. When you get a document with acres spelled backward on it, doesn't it worry you?
 
 [02:27:11] Caller 17:  
-I well work
+I, well-
 
 [02:27:12] Charles Proser:  
-In the mirror.
+Work in the mirror?
 
 [02:27:13] Caller 17:  
 The area M three is quadrant lot number 187. Okay, it's approximately 1,777.58 acres.
