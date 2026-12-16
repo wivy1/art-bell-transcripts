@@ -22,9 +22,7 @@ Thank you.
 Let's see if we can get your associate as well. And I see that we just, I think, lost Dr. Ross. Yes, we did. So, Doctor Rana, are you there?
 
 [00:04:34] Fuz Rana:  
-I'm
-
-There.
+I'm there.
 
 [00:04:36] Art Bell:  
 We just lost Doctor Ross, and we're going to have to call him back.
