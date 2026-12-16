@@ -170,7 +170,7 @@ Yeah,
 Have been known to claim that they absolutely made themselves invisible. The enemy shooting everything in sight walked right past them in plain sight, and they weren't seen. And it may be, thank you, it may be that the human brain, under certain extreme conditions, is capable of almost anything, including invisibility. In other words, you you could be in such a an adrenaline driven state that if some sort of paranormal something were possible, that would be the moment. You could sure do it. You would be pouring every ounce of your adrenaline-driven brain into thinking yourself not to be seen, and you never know. Maybe occasionally it actually works. West of the Rockies, you're on the air. Good morning.
 
 [00:33:15] Caller 4 (Kathleen):  
-Good morning, Art. This is Kathleen in Cortland, Idaho.
+Good morning, Art. This is Kathleen in Coeur d'Alene, Idaho.
 
 [00:33:18] Art Bell:  
 Hello. Hello there.
