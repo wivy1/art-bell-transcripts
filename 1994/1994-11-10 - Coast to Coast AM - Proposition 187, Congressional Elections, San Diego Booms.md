@@ -2172,7 +2172,10 @@ Oh, yes.
 Why doesn't somebody just call the Bureau of Engraving? I think they're a branch of the Treasury, and just get the straight scoop.
 
 [02:11:21] Art Bell:  
-That's a good idea. I'm all for that.
+That's a good idea.
+
+[02:11:22] Caller 38 (Larry):  
+I'm all for that.
 
 [02:11:26] Caller 38 (Larry):  
 That was pretty much pretty much the only point I wanted to make.
