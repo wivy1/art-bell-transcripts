@@ -860,10 +860,10 @@ But I got down to take a picture of it, and I didn't see it for a while. And eve
 It's on your back.
 
 [00:55:46] Brendan Cook:  
-Yeah. Huh. And as I got up, I saw it blink out of the corner of my eye and snapped a picture of it. And we do have the picture posted on the website. So if they want to see the picture of this,
+Yeah. Huh. And as I got up, I saw it blink out of the corner of my eye and snapped a picture of it. And we do have the picture posted on the website.
 
-[00:55:59] Art Bell:  
-It's on your website, which we have a link to. All right, and then you.
+[00:55:56] Art Bell:  
+So if they want to see the picture of this, it's on your website, which we have a link to. All right, and then you recorded...
 
 [00:56:03] Barbara McBeath:  
 But anyway, we were talking about this experience, and I recorded this voice, a woman's voice, that said "Iban," and I don't know if she's referring to the ghost light, that because that's what we were talking about. I believe that she was saying who it was that we saw.
