@@ -866,7 +866,7 @@ KOMO Seattle. Fisher Broadcasting. The news now on KOMO News Talk 1000, Seattle'
 [01:50:52] Dorothy McIntyre:  
 ABC News. I'm Dorothy McIntyre. Remembering those who died in the Gulf War. It has been eight years since the Gulf War ended. There was a ceremony Sunday at Arlington National Cemetery to honor the more than 400 Americans who were killed in the war. Retired General Norman Schwarzkopf and Kuwait's ambassador to the U.S. attended the ceremony. American officials are denying a charge by Iraq that Sunday's U.S. airstrike damaged a pipeline in northern Iraq and halted the flow of oil. Iraqi officials say the strike hit a pumping station, killing an Iraqi and seriously wounding two others. Some senators on Capitol Hill say they're ready to let the Independent Counsel Law die when it expires June 30th. Democrat Christopher Dodd of Connecticut says certain investigations should be carried out by the Justice Department rather than an Independent Counsel.
 
-[01:51:42] Christopher Dodd:  
+[01:51:42] Christopher Dodd (recording):  
 This law just is not working. We ought to give it a decent burial. Its intentions were good, its authors were honorable, but the law just doesn't work.
 
 [01:51:50] Dorothy McIntyre:  
