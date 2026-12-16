@@ -4213,7 +4213,7 @@ East of the Rockies, you're on the air.
 Why does someone as intelligent, perceptive, and literate as Charlie Liberal spend so much time calling a show like this?
 
 [02:44:26] Art Bell:  
-Well, I don't know. Why do you? This is Wery. He doesn't know what to say or hangs up. What's it going to be? West of the Rockies, you're on the air. Hello.
+Well, I don't know. Why do you? This is where he doesn't know what to say or hangs up. What's it going to be? West of the Rockies, you're on the air. Hello.
 
 [02:44:40] Caller 247:  
 Ah, good evening, товарищ. It's good to speak to you. Three quick thoughts. Number one, good capitalist welcoming for new sponsor. Absolutely stinky meat plants. Number two, a political thought, which is not likely to happen, but would be nice. Mr. Doll, you are now out of U.S. Senate after 30 years of absolute uselessness. As president, I would like to say that if you will agree not to run, I too shall not run, and we will throw open parties for new membership.
