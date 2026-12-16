@@ -1417,7 +1417,7 @@ Did you?
 Did you? But you reminded me. I asked approach control if they saw something on the radar that proceeded north at a high rate of speed, and they reported negative. And I have another question for you, Bud. Sure, very quickly. Do you recall back in the fifties and into the sixties, there was the Air Force had an operation called Operation Blue Book. It was supposedly the big government collection of data on UFOs.
 
 [01:45:16] Budd Hopkins:  
-It was called Project Book, and it was very little actually. It was billed as big, but it was little. But go ahead.
+It was called Project Blue Book, and it was very little actually. It was billed as big, but it was little. But go ahead.
 
 [01:45:21] Caller 14:  
 Well, was that ever declassified? Have you ever had access to the?
