@@ -1427,7 +1427,7 @@ This is Shane in Memphis, Tennessee.
 Yes, sir.
 
 [02:37:26] Caller 11 (Shane):  
-And I was wondering, he things tonight. I'm not really sure what a Native American is, but does the Native Americans' beliefs go with the Bible's beliefs?
+And I was wondering, he talked about the Bible and things tonight. I'm not really sure what a Native American is, but does the Native Americans' beliefs go with the Bible's beliefs?
 
 [02:37:40] Robert Ghost Wolf:  
 In some aspects, yes. Yeah. I mean, when we're talking about the universal prophecies, yes. When we're talking about history of the Earth, in some ways, yes. But what we have to understand that the problem I feel this is my personal view, and there may be some that share it and some that argue with it is that which Bible do we read? There's so many different versions of the Bible, and if we go back to the Bible that was written before 1939, there's a whole part of the Bible, the Apocrypha, which explains the bridging between the Old Testament and the Testament-that whole piece of information has been removed from contemporary Bibles. I think that's what I would say about the Bible.
