@@ -61,10 +61,10 @@ Some people have indicated that non-abductees are expendable. They will be elimi
 Americans are not going to like them.
 
 [00:07:42] David Jacobs:  
-I don't think anybody's going to like this. I think that this is. I tend, in my more lucid moments, I tend to think that we're looking at a catastrophe in the making, and I'm not an alarmist type person. I never have been. In fact, quite the
+I don't think anybody's going to like this. I think that this is. I tend, in my more lucid moments, I tend to think that we're looking at a catastrophe in the making, and I'm not an alarmist type person. I never have been.
 
 [00:07:56] Art Bell:  
-Opposite.
+In fact, quite the opposite.
 
 [00:07:57] David Jacobs:  
 Right. Well, when I take a step back and listen to myself talk, I can't imagine that I'm saying these things. Of course, the whole thing sounds crazy anyway. But I've got to go where the evidence leads me, you know. And as an academic, you just you have to filter out everything else that will make sense until you come to that. Won't make sense rather until you come to something that does make sense. And even though it's it sounds nonsensical on the surface.
