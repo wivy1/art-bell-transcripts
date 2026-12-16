@@ -463,13 +463,7 @@ I know. I wish I did too. But I have an appointment in the morning, and it's get
 All right, Doctor. I appreciate your being here, and there's going to be a lot of comment this morning about what you have said. Again, we've got a link on the website, and I will get the information, your address and phone number, out again. All right.
 
 [01:21:39] Steven Greer:  
-Thank you very much. And if folks have that information about individuals who are witnesses that could join with us.
-
-[01:21:46] Art Bell:  
-We'll get that number out. Have them give us a ring.
-
-[01:21:48] Steven Greer:  
-I'll do it.
+Thank you very much. And if folks have that information about individuals who are witnesses that could join with us, we'll get that number out. Have them give us a ring.
 
 [01:21:48] Art Bell:  
-We're out of time, but we'll do it again, Doctor. Thank you. All right. Thank you, Doctor Steven Greer. That is Steven Greer. I'm Art Bell.
+I'll do it. We're out of time, but we'll do it again, Doctor. Thank you. All right. Thank you, Doctor Steven Greer. That is Steven Greer. I'm Art Bell.
