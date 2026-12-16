@@ -291,7 +291,7 @@ That's correct.
 Okay.
 
 [00:30:16] David Pares:  
-All right. Well, a typical flight that he would do is about two hundred and ten miles from West Palm Beach down to Andros, and when he left at three o'clock in the afternoon, with all the alterations in his flight path, ended up going about two hundred and fifty miles. However, the typical flight would take seventy-five minutes, and his flight on that day, and four December nineteen seventy, took forty-seven minutes, so there was a twenty-eight minute delta time difference.
+All right. Well, a typical flight that he would do is about two hundred and ten miles from West Palm Beach down to Andros, and when he left at three o'clock in the afternoon, with all the alterations in his flight path, ended up going about two hundred and fifty miles. However, the typical flight would take 75 minutes, and his flight on that day, 4 December 1970, took 47 minutes, so there was a 28-minute delta time difference.
 
 [00:30:48] Art Bell:  
 Right,
