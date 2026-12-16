@@ -19,7 +19,7 @@ Hi, hi, Art. I'm in Denver actually tonight.
 Denver, okay.
 
 [00:05:59] Whitley Strieber:  
-Yeah, I'll be signing books tomorrow night at the Boulder Book Store in Boulder at 7:30.
+Yeah, I'll be signing books tomorrow night at the Boulder Bookstore in Boulder at 7:30.
 
 [00:06:05] Art Bell:  
 7:30 p.m.
@@ -40,10 +40,10 @@ You're on an author tour, which means that you're here and there and everywhere.
 Yes. Monday, I'm going to be in. Let's see, San Francisco. I think I'm going to be at Booksmith at like seven in the evening also. And I'm going to be oh I'm going to be on Politically Incorrect later in the week, which should be quite incorrect. Interesting to do that.
 
 [00:06:45] Art Bell:  
-Ah, you're something else. You actually, you love doing this, don't you? Well,
+Ah, you're something else. You actually, you love doing this, don't you?
 
 [00:06:50] Whitley Strieber:  
-I do actually. I don't do it often. You know, I well, I do it once a year. I go out on author tour, and I have this time I have fiction. It's a sequel to The Hunger.
+Well, I do actually. I don't do it often. You know, I well, I do it once a year. I go out on author tour, and I have this time I have fiction. It's a sequel to The Hunger.
 
 [00:07:01] Art Bell:  
 Oh yeah, oh yeah. What's it called?
@@ -136,10 +136,10 @@ Right.
 It watches the flow of the Gulf Stream. It watches water temperature off the Grand Banks. The reason it does these things is that these are, and it watches a few other things too, is that these are key early indicators. If temperatures at the North Pole go way high, and the ice begins to melt, you can expect to see sudden cooling of water in the northern, way up in the North Atlantic, which may mean that the Gulf Stream is stopped flowing, that's the trigger. I don't think my instinct is, and of course I'm not a scientist. It's not going to happen tomorrow, but we're moving in that direction, and maybe a little faster than I think that you and I would have thought a year ago when we were working on the book.
 
 [00:13:48] Art Bell:  
-Most people say, "Well, okay, fine. What does that mean for me in Iowa or in New York or L.A. or wherever they are in the world?" If things go wrong in the Arctic or down at the Antarctic, if ice shelves break off, if ponds or frozen lakes are seeing being seen by people are coming back from the Arctic as not so frozen anymore, that sort of thing. What does it mean?
+Most people say, "Well, okay, fine. What does that mean for me in Iowa or in New York or L.A. or wherever they are in the world?" If things go wrong in the Arctic or down at the Antarctic, if ice shelves break off, if ponds or frozen lakes are being seen by people who are coming back from the Arctic as not so frozen anymore, that sort of thing. What does it mean?
 
 [00:14:13] Whitley Strieber:  
-Well, let's go back ancient Egypt to talk about what it means.
+Well, let's go back to ancient Egypt to talk about what it means.
 
 [00:14:18] Art Bell:  
 Okay.
@@ -172,7 +172,7 @@ That's what Ronald Reagan said.
 Well, he wasn't wrong either. I mean, this is a darn good study. It's a really important study, and there's another thing, and that is, and this is why this shouldn't even be part of politics. It's not. It's nothing to do with politics. It happens all the time. It's part of the way the Earth works. It's happened. I think we found 11 instances during our when we were doing the research on our book where this had happened before. It happened as recently as 14,000 years ago.
 
 [00:17:09] Art Bell:  
-But everything, Whitley, that is political and that affects our let me put it this way, everything that affects our lives in such a profound way is inherently political.
+But everything, Whitley, that is political and that affects our- let me put it this way: everything that affects our lives in such a profound way is inherently political.
 
 [00:17:20] Whitley Strieber:  
 Yeah, well that's true. But instead of making it into these agendas and basically just debating about it, we ought to just accept. Yes, it's part of nature. Yes, we can plan for it. And yes, without a whole lot of effort, we can probably make ourselves reasonably safe from it.
@@ -346,7 +346,7 @@ So in other words, science may pull our fat out of the fire, maybe.
 Well, you know, I think it will. I think that we have a will to survive, and we will figure this thing out once we get past the blaming each other for global warming and realizing it's here and we're here. We're going to decide, well, let's do something about it, and then I think we will.
 
 [00:33:39] Art Bell:  
-Yeah, I'm all for that. I've been saying on the air that I think it's not an issue worth arguing about any more. Period. It's occurring; it's happening right now, and we have better figure out how to handle it. At least that's my attitude.
+Yeah, I'm all for that. I've been saying on the air that I think it's not an issue worth arguing about any more. Period. It's occurring; it's happening right now, and we had better figure out how to handle it. At least that's my attitude.
 
 [00:33:51] Whitley Strieber:  
 You know, when I put out a newsletter every week or so, and I put out a global warming special a couple of weeks ago.
@@ -439,7 +439,7 @@ The next five years, I think that we are going to see. I do not agree that we wi
 Well, we shall continue to report on this, despite what people may scream and yell at us. Whitley, again, you're on an author tour right now, and I want to get that in again later. Today, you're going to be where, where, and when?
 
 [00:41:40] Whitley Strieber:  
-Well, I'm going to be at the Boulder Book Store at 7:30 in the evening tomorrow, or to now it's today, in Boulder, Colorado. Then on Monday, I'm going to be at Booksmith in San Francisco at seven, and then on Thursday, I'm going to be at Brentano's Century City in L.A. Also at seven, and that night I'm going to be on Politically Incorrect, which I'm really looking forward to because I love that show and it's probably going to be a lot of fun.
+Well, I'm going to be at the Boulder Bookstore at 7:30 in the evening tomorrow, or to now it's today, in Boulder, Colorado. Then on Monday, I'm going to be at Booksmith in San Francisco at seven, and then on Thursday, I'm going to be at Brentano's Century City in L.A. Also at seven, and that night I'm going to be on Politically Incorrect, which I'm really looking forward to because I love that show and it's probably going to be a lot of fun.
 
 [00:42:09] Art Bell:  
 What are you going to be talking about?
@@ -1345,7 +1345,7 @@ Yes.
 Okay, so you remember the world before there were computers?
 
 [02:23:50] Caller 2 (John):  
-Yes.
+Yes, I did.
 
 [02:23:50] Stephan A. Schwartz:  
 I mean, if you were twenty years old, then you that probably wouldn't be true, right? But you remember what it was like when people didn't have computers. Well, I mean, the head of IBM computer at one point is on record as saying he couldn't imagine more than 15, there would have to be more than 15 computers, and yet look at how that revolution took place. And yes, there are disruptions that occurred as a result of it, but it took place over time, and it's still taking place. And the same thing is going to be true of energy. We don't need to be afraid of this.
@@ -1438,7 +1438,7 @@ Oh, I do.
 Your information agrees with that.
 
 [02:31:14] Art Bell:  
-Oh yes, 300 feet maybe, but 2,200 feet is just geologically not.
+Oh yes, 300 feet maybe, but 2,200 feet is just geologically not possible.
 
 [02:31:22] Stephan A. Schwartz:  
 Yeah, you're talking about major subsidence there.
