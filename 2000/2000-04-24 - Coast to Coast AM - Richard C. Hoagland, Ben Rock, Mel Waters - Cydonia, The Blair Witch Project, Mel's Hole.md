@@ -251,7 +251,7 @@ There you go. There you go. But the whale bone's been there like for a hundred y
 You know, so I mean, that you know, was a town. You know.
 
 [00:10:54] Art Bell:  
-So that hole was probably there long,
+So that hole was probably there long before that.
 
 [00:10:56] Mel Waters:  
 Way before that. And other people held the property, and you know, I don't know what point did you know the rockery get built around it, but it's kind of nice. You know, it looks nice.
