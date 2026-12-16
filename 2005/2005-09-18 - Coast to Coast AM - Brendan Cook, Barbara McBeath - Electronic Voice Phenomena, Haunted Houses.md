@@ -670,7 +670,7 @@ Yes.
 [01:07:04] Art Bell:  
 All right, let's rock. Here we go.
 
-[01:07:08] EVP recording:  
+[01:07:08] Brendan Cook (recording):  
 Still had that plugged in there for a second.
 
 [01:07:12] Art Bell:  
@@ -889,13 +889,13 @@ And you hear me say, "Is anyone down here?" And then this makes no sense, really
 [01:19:51] Art Bell:  
 I want to feed bugs. Ah, okay.
 
-[01:19:56] EVP recording:  
+[01:19:56] Brendan Cook (recording):  
 Is anyone down here.
 
 [01:19:59] Art Bell:  
 Well, that's one of those that I'm not sure that's what I hear, and I don't know if it's as clear to me as that. One more time.
 
-[01:20:19] EVP recording:  
+[01:20:19] Brendan Cook (recording):  
 Is anyone down here?
 
 [01:20:22] Art Bell:  
@@ -1027,8 +1027,11 @@ Okay. On this next one, we are still in the Wiccan house. You will hear Brendan 
 [01:25:40] Art Bell:  
 Huh? Okay, here we go.
 
-[01:25:43] EVP recording:  
-I tell you what, it is hot in this house. She didn't put it down. Huh.
+[01:25:43] Brendan Cook (recording):  
+I tell you what, it is hot in this house.
+
+[01:25:45] EVP recording:  
+She didn't put it down. Huh.
 
 [01:25:48] Art Bell:  
 She didn't put it down. She didn't put it down. Again, that one's a little hard, isn't it?
@@ -1660,7 +1663,7 @@ On this next one, you will hear Brendan say, "We are we're at the Exchange Build
 [02:05:09] Art Bell:  
 Here we go.
 
-[02:05:10] EVP recording:  
+[02:05:10] Brendan Cook (recording):  
 We're at the Exchange Building, and we're looking to see if there is any go into a water basin or anything like that.
 
 [02:05:24] Art Bell:  
