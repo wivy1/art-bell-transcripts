@@ -1281,7 +1281,7 @@ All right, Dannion, thank you.
 Hey, thank you, Art. I love you very much, and the listening audience, please tell everybody about Art Bell. Good night, Art.
 
 [01:56:05] Art Bell:  
-Dannion Brinkley, that's it, everybody. We're out of time. If you'd like a copy of tonight's show, and this really ought to be one that you should want to archive. Please call one eight hundred nine one seven four two seven eight. Let me give that again: one eight hundred nine one seven four two seven eight, forty two seventy eight. To get my book, The Art of Talk, it's one eight hundred eight six four seven nine nine one. That's one eight hundred eight six four seven nine nine one. Till next week from the High Desert. Good night.
+Dannion Brinkley, that's it, everybody. We're out of time. If you'd like a copy of tonight's show, and this really ought to be one that you should want to archive. Please call 1-800-917-4278. Let me give that again: 1-800-917-4278, forty two seventy eight. To get my book, The Art of Talk, it's 1-800-864-7991. That's 1-800-864-7991. Till next week from the High Desert. Good night.
 
 [01:56:45] Announcer:  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
