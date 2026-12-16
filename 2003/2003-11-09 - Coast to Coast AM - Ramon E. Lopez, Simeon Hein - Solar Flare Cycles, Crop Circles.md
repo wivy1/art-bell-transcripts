@@ -331,10 +331,10 @@ Well, right, exactly. Now, Professor, another interesting thing happened. As I s
 Exactly. You see, there's storming going on, but as you say, it's on the other side of the sun, and we know that stuff is blowing off in the other direction.
 
 [00:33:41] Art Bell:  
-Yes,
+Yes.
 
 [00:33:42] Ramon E. Lopez:  
-Have to wait to see what happens in the in a couple of weeks.
+We have to wait to see what happens in the in a couple of weeks.
 
 [00:33:45] Art Bell:  
 Unusual, Professor, when you take the sun as a whole, that these monstrous spots would congregate kind of in one area and then be so quiescent on the other side? Isn't that strange?
