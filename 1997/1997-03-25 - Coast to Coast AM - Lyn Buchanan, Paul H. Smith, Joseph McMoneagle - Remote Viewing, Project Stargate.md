@@ -668,10 +668,10 @@ That's what I thought.
 All right.
 
 [01:16:31] Joseph McMoneagle:  
-This is Joe. Can I just throw in a comment? I I don't want you know people read detail out of this, and a lot of misconceptions grow from it. I I was a member of the project until its termination in November. Albeit, I was working on the science and research side of
+This is Joe. Can I just throw in a comment? I I don't want you know people read detail out of this, and a lot of misconceptions grow from it. I I was a member of the project until its termination in November. Albeit, I was working on the science and research side of it.
 
 [01:16:51] Art Bell:  
-It. Were you surprised at its termination?
+Were you surprised at its termination?
 
 [01:16:56] Joseph McMoneagle:  
 This is Joe again. yes, I was. in fact, the A.I.R. report supports the the realization that there probably is something to remote viewing, and it probably that psychic functioning does exist, and it and it is probably of some Their actual comment with regard to the unit was that they found that there was not sufficient evidence that it was supporting intelligence. However, historically, that's not a reality. The actual project was literally approved on a year-to-year basis, based on what it was doing in terms of support to intelligence, the intelligence community at large, and based on those findings by oversight committees during that entire 19-year period or 18-year period, it was approved based on the effectiveness.
