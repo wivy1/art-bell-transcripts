@@ -277,8 +277,11 @@ Yes, okay, now back to one thing. Can you tell me when you actually report? How 
 [00:29:43] Kal Korff:  
 Jim, there's more than one answer to that because there's a wide variety of pictures. Again, let me finish and please interrupt me.
 
-[00:29:49] Jim Dilettoso:  
-I'm trying not to interrupt you. I mean, can you tell me, Jim? Jim, hardware, you use where and what software? That's very simple.
+[00:29:49] Kal Korff:  
+I'm trying not to interrupt you.
+
+[00:29:51] Jim Dilettoso:  
+I mean, can you tell me what hardware you use where and what software? That's very simple.
 
 [00:29:56] Kal Korff:  
 Excuse me, Art. I'm trying not to interrupt him, and I can't really hear him when he's interrupting me because I can't talk and listen at the same time.
@@ -743,10 +746,10 @@ Please, Jim.
 Jim, please don't. All right, Jim, give me a chance to respond. Please, don't. Yeah, thank you, Art. You know, whatever Tony Ortega wrote and what those people said about you, Jim, I had nothing to do with that. Okay, in fact, I was shocked to find out that Ken Dinwiddie of De Anza Systems even went on record because he had turned down numerous interviews, and I was shocked to find out that he validated what I had quoted in my book about you.
 
 [01:13:31] Jim Dilettoso:  
-Why were you shocked, Jim?
+Why were you shocked?
 
 [01:13:33] Kal Korff:  
-Let me finish. I am all for the scientific study of UFO reports. Okay, I'm for that. I have seen something that I still can't explain. I'm fairly familiar with a lot of what flies in the air, and I'm still stumped years later. And you know, I'm trying to get to the truth, and that's why I want to. You know, I'm not going to go ahead and write another Meier book. I'm going to go ahead and try to focus my efforts, working with a small group of people, to go ahead and try to put pressure on the government through the media and in correspondence with them to say, hey, you've you all the records are not declassified on UFOs. Can we, you know, reach some compromise and try to go ahead and get that information. The CIA, for example.
+Jim, let me finish. I am all for the scientific study of UFO reports. Okay, I'm for that. I have seen something that I still can't explain. I'm fairly familiar with a lot of what flies in the air, and I'm still stumped years later. And you know, I'm trying to get to the truth, and that's why I want to. You know, I'm not going to go ahead and write another Meier book. I'm going to go ahead and try to focus my efforts, working with a small group of people, to go ahead and try to put pressure on the government through the media and in correspondence with them to say, hey, you've you all the records are not declassified on UFOs. Can we, you know, reach some compromise and try to go ahead and get that information. The CIA, for example.
 
 [01:14:20] Jim Dilettoso:  
 But how get you lying on other Jim?
@@ -1394,13 +1397,16 @@ Relevant according to what you said?
 With regard to what? If you're going to read one whatever not the whole thing isn't that selective choice of data. The bottom line is, did you say it or not? That Jim made this up. I quoted him accurately. Ortega checked it, and that was in the article.
 
 [01:53:27] Jim Dilettoso:  
-You provoked locals Erskine and Motzer to seek out local media when none of the primary media, from the television to the primary newsprint, would take the story. And finally, Tony Ortega at the New Times bit and did this story due to your provoking.
+You provoked locals Erskine and Motzer to seek out local media when none of the primary media, from the television to the primary newsprint, would take the story. And finally, Tony Ortega at the New Times bit and did this story due to your provoking story that you extracted.
 
 [01:53:47] Kal Korff:  
-No, Jim, you need to
+No, Jim, you need to…
 
 [01:53:48] Jim Dilettoso:  
-Ask the story that you extracted. Tell, we can prove this. Jim, you need to ask what you have extracted and you claimed things different. I invite the readers.
+Kal, we can prove this.
+
+[01:53:52] Kal Korff:  
+Jim, I will read what you have extracted, and you claim things different. I invite the readers.
 
 [01:53:59] Art Bell:  
 Look, what we can do here is indeed, Jim. You can read the words, and Kal can say these are my words, or I deny those are my words. It's that easy.
@@ -2420,7 +2426,7 @@ Good night. Thank you. All right, that's it. We'll end it there. Hard nights, lo
 From east of the Rockies, call at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code seven zero two seven two seven twelve twenty two, and you may fax Art at area code seven zero two seven two seven eight four nine nine. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:53:16] Art Bell:  
-Once again, here I am. Rough night at the salt mines, huh? Well, all right. Now that the debate is complete, I can give you the figures from the website, and I will indeed do that. During the course of the debate, a total of at this moment, anyway, 2,141 people voted. The categories were Dilettoso winning, Dilettoso leading, even, Korff leading, and Korff winning. And the way it came out is only 6 percent of the people at this moment thought Dilettoso 1% thought he was leading. 7% thought it was even. 7% thought Korff was leading, and a whopping 78 percent thought that Korff won the debate for a debate consensus of 85 percent, which is staggering, on the side of Kal Korff. And that's how it has come out to this hour. West of the Rockies, you are on the air. Good morning.
+Once again, here I am. Rough night at the salt mines, huh? Well, all right. Now that the debate is complete, I can give you the figures from the website, and I will indeed do that. During the course of the debate, a total of at this moment, anyway, 2,141 people voted. The categories were Dilettoso winning, Dilettoso leading, even, Korff leading, and Korff winning. And the way it came out is only 6% of the people at this moment thought Dilettoso won. Only 1% thought he was leading. 7% thought it was even. 7% thought Korff was leading, and a whopping 78 percent thought that Korff won the debate for a debate consensus of 85 percent, which is staggering, on the side of Kal Korff. And that's how it has come out to this hour. West of the Rockies, you are on the air. Good morning.
 
 [02:57:28] Caller 1:  
 Yeah, good morning, Art Bell.
