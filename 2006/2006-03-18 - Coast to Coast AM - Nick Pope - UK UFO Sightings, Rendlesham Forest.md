@@ -1834,7 +1834,7 @@ Good morning, gentlemen.
 Morning.
 
 [02:00:03] Caller 10 (Bob):  
-Yes, this is Bob from Sherman Oaks, California, and I've been researching UFO phenomena for over 25 years. And, Casey is going to tell you that I'm actually a strong supporter in the government keeping UFO phenomena away from the general public, classifying it because.
+Yes, this is Bob from Sherman Oaks, California, and I've been researching UFO phenomena for over 25 years. And a case I was going to tell you about. I'm actually a strong supporter in the government keeping UFO phenomena away from the general public, classifying it because.
 
 [02:00:23] Art Bell:  
 Because.
