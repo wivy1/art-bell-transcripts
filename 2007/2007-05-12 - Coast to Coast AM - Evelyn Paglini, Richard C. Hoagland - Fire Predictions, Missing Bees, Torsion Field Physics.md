@@ -1340,10 +1340,10 @@ Radiation? Yes,
 Radiation. Yes. That was that huge horn at Holmdel, New Jersey. The honeycombs are like little horn antennas, and depending upon the size, and we're talking here tenths of a millimeter difference between the big ones and the small ones. That tells us how tuned this background frequency is, and how little it takes to go from where they're happy to where they're disappeared, where they're gone.
 
 [02:00:54] Art Bell:  
-Right, right, right. But what bothers me, Richard? Right, but what bothers me is that for 200 years we've been doing this, and physics
+Right, right, right. But what bothers me, Richard? Right, but what bothers me is that for 200 years we've been doing this.
 
 [02:01:02] Richard C. Hoagland:  
-Didn't change.
+Because the physics didn't change.
 
 [02:01:03] Art Bell:  
 And it has just recently changed.
