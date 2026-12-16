@@ -173,13 +173,13 @@ Definitely warmed more towards the pole. Yes, it has.
 How come?
 
 [00:19:16] Roy Spencer:  
-Well, we don't know. Some people think they know. I guess someday I'm what I've got. I've had this idea rolling around in my head. I think someday I'm gonna I'm gonna make Jim Hansen a bet, like maybe a thousand dollars.
+Well, we don't know. Some people think they know. I guess someday I'm what I've got. I've had this idea rolling around in my head. I think someday I'm gonna I'm gonna make Jim Hansen a bet, like maybe $1,000.
 
 [00:19:46] Art Bell:  
 Once again, Dr. Roy Spencer, Doctor, how big a wager would you make that, and what what would be the terms if you could set it up?
 
 [00:19:54] Roy Spencer:  
-Well, the thing I'd been kicking around in my head is a bet of a thousand dollars on whether the year 2015 is warmer or colder than the year 2005 was. Can't go too far out in the future because you know Jim's getting close to retirement, and you know I'm not as close as he is, but it won't be that much longer. You know.
+Well, the thing I'd been kicking around in my head is a bet of $1,000 on whether the year 2015 is warmer or colder than the year 2005 was. Can't go too far out in the future because you know Jim's getting close to retirement, and you know I'm not as close as he is, but it won't be that much longer. You know.
 
 [00:20:20] Art Bell:  
 Huh. So you're looking to enrich your retirement a little bit.
