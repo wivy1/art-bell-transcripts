@@ -2452,7 +2452,7 @@ Hi. Good evening, everybody. Good evening.
 Evening.
 
 [03:13:18] Caller 20 (Dale):  
-I like your program. Just been listening to it ever since I've been on the air.
+I like your program. Just been listening to it ever since it's been on the air.
 
 [03:13:23] Art Bell:  
 Thank you.
