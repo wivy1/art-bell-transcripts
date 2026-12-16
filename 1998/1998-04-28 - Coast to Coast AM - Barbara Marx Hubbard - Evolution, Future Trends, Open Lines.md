@@ -980,7 +980,13 @@ Yes, Barbara. Thank you. You're one of the spirits that's touching my heart. Con
 Well, an awful lot of Native Americans are building casinos as fast as they can.
 
 [01:26:03] Caller 5:  
-That has nothing to do with the Earth. No, it has to do with they're simply individuals, Art. Consider this: a warrior becomes a hunter looking for flowers, and if that can be a reality for the minds of humanity, then I do believe we still have a chance. I don't want to give in totally to the devastation that mankind has caused. I think that we do have alternatives that we haven't explored yet.
+That has nothing to do with the Earth.
+
+[01:26:06] Art Bell:  
+No, it has to do with it.
+
+[01:26:10] Caller 5:  
+They're simply individuals, Art. Consider this: a warrior becomes a hunter looking for flowers, and if that can be a reality for the minds of humanity, then I do believe we still have a chance. I don't want to give in totally to the devastation that mankind has caused. I think that we do have alternatives that we haven't explored yet.
 
 [01:26:38] Art Bell:  
 Well, then you surely agree with Barbara. And frankly, I'm happy to hear an optimist on the air, and I'm glad you're here, Barbara. I don't know that I agree with you, but I'm very pleased to have you here.
