@@ -185,7 +185,13 @@ That's right.
 Now, what do you make of crop circles? Fractal messages? What?
 
 [00:30:29] Jim Marrs:  
-Well, in my book, I cite a remote viewing study of crop circles, and it's pretty interesting. Here's some food for thought. Yes, they're messages, but the reason we can't read them is because they're not for traveling through perhaps other dimensions, other times. And when they pop into our particular plane of existence, and they can see the guidepost that says turn left, or keep going, or you're okay, or stop here, do not enter, or whatever, then they know what to do, and they move on. And then within months, that particular sign is you know when the crop dies or is harvested, then it's gone away, and there's no danger of a paradox being created.
+Well, in my book, I cite a remote viewing study of crop circles, and it's pretty interesting.
+
+[00:30:37] Art Bell:  
+Here's some food for thought.
+
+[00:30:38] Jim Marrs:  
+Yes, they're messages, but the reason we can't read them is because they're not for us. They are transitory messages left as guidepost for UFOs and people traveling through perhaps other dimensions, other times. And when they pop into our particular plane of existence, and they can see the guidepost that says turn left, or keep going, or you're okay, or stop here, do not enter, or whatever, then they know what to do, and they move on. And then within months, that particular sign is you know when the crop dies or is harvested, then it's gone away, and there's no danger of a paradox being created.
 
 [00:31:19] Art Bell:  
 Wow, is that an interesting thought?
