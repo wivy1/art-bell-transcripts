@@ -791,7 +791,13 @@ Right.
 Now the first thing that's going to occur to you is what happened to that because it's like four miles deep from the continents to the bottom of the ocean. So you kind of go, what happened to that? Didn't it all start kind of smooth? But you peel it off, you know, and you look at it. Now you got an apple, and on one side it's got this big red area that's you know the skin there, and the rest of it's gone. Okay. Now what science says, or geology says, is you kind of make this irregular cut across the middle because you have to explain how Antarctica got there, and you have to explain why North America and Eurasia seem to kind of fit together around Greenland. So what you do is you take the top piece and you push it up to the top to the North Pole, then you take the bottom piece and you push it down to the South Pole, and in between you have this blank space that's about two thousand miles wide. And then scientists said, well, that's the Tethys Sea. See, there was this big giant sea in between the northern continents and the southern continents. That's what they say happened. And then, what happened is those that top island, the bottom island, broke up, and they kind of drifted to their, you know, to around the Earth, kind of drifted laterally around the Earth, and then they started to come together, and they're going to crash, in the future, they're going to crash together. That's what scientists are saying. Well, if you look at a map, and you look at Central America and you look at the Mediterranean, you're going to say, when you look at it, it kind of looks like they're pulling apart. Kind of looks like that because they.
 
 [02:00:03] Art Bell:  
-It does look that way, yes. It really does look that way. But again, you know what I say? It should be able to be measured, Neal. We should have some way of measuring this and see.
+It does look that way, yes.
+
+[02:00:05] Neal Adams:  
+It really does look that way.
+
+[02:00:06] Art Bell:  
+But again, you know what I say? It should be able to be measured, Neal. We should have some way of measuring this and see.
 
 [02:00:14] Neal Adams:  
 Well, you know what? It's not, and there's no evidence of a Tethys Sea. But you know what? For Antarctica to be there, there has to be one. But it's not there. There is no quote subduction zone where the Tethys Sea is coming together. Doesn't exist. It's a lie. Geez, I don't like to be that definite about things, but that one, that one, I can tell you, that's a lie. But what? Here's an interesting example of this. Okay, there's a dinosaur called the Pterocarossaurus. Pterocarossaurus used to be found in France. What's interesting about the Pterocarossaurus is that it only lived between 88 million years ago and 93 million years ago. 88, 93. About five million years didn't exist before then, didn't exist after then, according to the fossil record.
