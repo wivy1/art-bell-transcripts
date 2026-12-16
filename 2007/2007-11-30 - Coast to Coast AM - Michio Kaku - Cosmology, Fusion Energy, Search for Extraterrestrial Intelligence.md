@@ -163,37 +163,37 @@ Yeah, I should really should have. But yeah, it was really amazing. It was so st
 [00:29:34] Art Bell:  
 Well, they're up there. I've had my own personal sighting, as most of you well know, and so they certainly are there. Great, big, gigantic triangular craft that are powered by well, we don't know, do we? Something that apparently defies gravity because there's no sound, there's no apparent propulsion system, nor are they going fast enough to traditionally, at least temporarily, escape gravity with the aerodynamic principles we're all well aware of. So, what the hell are they? On the wild card line, you are on the air. Hello.
 
-[00:30:14] Caller 4 (Mary):  
+[00:30:14] Caller 4 (Mary Michael):  
 Hello, Ard.
 
 [00:30:15] Art Bell:  
 Yes.
 
-[00:30:15] Caller 4 (Mary):  
+[00:30:15] Caller 4 (Mary Michael):  
 This is Mary Michael Sampson from Salt Lake.
 
 [00:30:19] Art Bell:  
 Okay, you're not allowed to actually give your full name.
 
-[00:30:22] Caller 4 (Mary):  
+[00:30:22] Caller 4 (Mary Michael):  
 Oh, I'm sorry.
 
 [00:30:23] Art Bell:  
 So let's begin again. And your name is Mary.
 
-[00:30:27] Caller 4 (Mary):  
+[00:30:27] Caller 4 (Mary Michael):  
 Yes.
 
 [00:30:27] Art Bell:  
 Okay, Mary, what's up?
 
-[00:30:29] Caller 4 (Mary):  
+[00:30:29] Caller 4 (Mary Michael):  
 I just wanted. I don't know if you know Jeffrey Seelman or not.
 
 [00:30:33] Art Bell:  
 I do.
 
-[00:30:33] Caller 4 (Mary):  
+[00:30:33] Caller 4 (Mary Michael):  
 He's been on the program for about the last five years. He's an exorcist and a healer and a friend of mine. And he is in the hospital, and he may die, and I just wondered if perhaps the people on this program might say a prayer for him. That's all. Of
 
 [00:30:51] Art Bell:  
