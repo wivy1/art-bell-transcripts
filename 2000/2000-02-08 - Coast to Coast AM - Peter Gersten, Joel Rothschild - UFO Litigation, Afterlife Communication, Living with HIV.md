@@ -1376,16 +1376,10 @@ Sure,
 You're right. I mean, you're absolutely 100 right. That's how I I learned to listen to the message.
 
 [01:56:40] Art Bell:  
-You're so
-
-[01:56:40] Joel Rothschild:  
-Fortunate.
-
-[01:56:41] Art Bell:  
-I mean, I can't
+You're so fortunate.
 
 [01:56:41] Joel Rothschild:  
-Believe that you got that.
+I mean, I can't believe that you got that.
 
 [01:56:42] Art Bell:  
 So many of us, you know, we want to know, we want to believe, and that's why I have people like you on the radio, because I haven't met that same kind of concrete proof that you have. I wish I felt it. I wish I was as confident. Well,
@@ -1966,7 +1960,7 @@ Is it everywhere? All right.
 I've been positive for 14 years. So reading your book, well, it was just helpful on all kinds of levels. And I listened to Art Bell. I've been listening to him for years because I like the. I like that he asks the tough questions and he and he takes a. A detached stance and allows us to come to our own conclusions, and I felt from reading your book, you wrote it in that sort of an intelligent way where you didn't say, " I know this for sure." This is just just-I'm putting this out there. You decide. And it was an amazing book to read. I've been giving it to my friends. We've sort of been talking about it and calling up other people and talking to them about it because it really transcends gayness or straightness. It's about love. The message was about love, you know, and that it that it lives on. And art's always talking about that. And I think it's true.
 
 [02:37:03] Joel Rothschild:  
-In writing it, it was that Viktor Frankl thing again. I just wanted to-I didn't want to. I did want to be emotional about the experiences, and I didn't want to editorialize. I just wanted to present them as they happened.
+In writing it, it was that Viktor Frankl thing again. I just wanted to- I didn't want to be emotional about the experiences, and I didn't want to editorialize. I just wanted to present them as they happened.
 
 [02:37:16] Caller 14:  
 And I felt you. I thought this guy really wrote from the heart because when I was reading the words,
