@@ -467,7 +467,13 @@ We did.
 In the seventies, I was the general manager.
 
 [00:53:13] Art Bell:  
-This Man, right? Oh God, hi Hank.
+This would be Hank Mann.
+
+[00:53:15] Caller 8 (Hank):  
+Right.
+
+[00:53:16] Art Bell:  
+Oh, God. Hi, Hank.
 
 [00:53:17] Caller 8 (Hank):  
 Well, you sure brought up some names, evoked some names with Jean Shadlock and Steve London and Charlie Gray.
@@ -551,7 +557,7 @@ Thank you, my friend.
 You've always been a humanitarian. One of the things I admired about you is the way you dealt with people and like somebody asked you the other night on your show, they want to know how do you learn all the things you learn and how do you know all the things you know. You continue to amaze me after twenty some years of knowing you and I listen to you every single day and I just day is not complete without the Art Bell show.
 
 [00:56:58] Art Bell:  
-Thank you, Hank. Good luck to you, my friend. Take care. That was the manager at that time, of KENI in Anchorage, Hank, man. I had finally decided, and I'll never forget this, Hank. Remember, I had finally decided I was going to return to the Lower Forty Eight. This was after about three years in Anchorage, and I did it just as the ratings came in, and I was doing the morning show, and the ratings were just absolutely through the roof. And I had my car packed up, and I was all set to go. And it was a you know we had a party. It was a nice goodbye and everything. But Hank sat there with the ratings in his hand behind his manager's desk, and I forget what they were, but they were astronomical for my program. And Hank was saying, " Aren't what would it take to keep you here?" And I said, " More money than Midnight Sun Broadcasting, which at that time is what it was, has or something to that effect." In other words, I was ready to go. I was packed, and there was nothing that was going to keep me there. But I had wonderful years, and it was certainly wonderful seeing Alaska again. And Hank and everybody else, I can tell you, though Anchorage has grown, it's still every bit Alaska. In other words, a kind of place that words will not properly describe. Wonderful. East of the Rockies, you're on the air.
+Thank you, Hank. Good luck to you, my friend. Take care. That was the manager at that time of KENI in Anchorage, Hank Mann. I had finally decided, and I'll never forget this, Hank. Remember, I had finally decided I was going to return to the Lower Forty Eight. This was after about three years in Anchorage, and I did it just as the ratings came in, and I was doing the morning show, and the ratings were just absolutely through the roof. And I had my car packed up, and I was all set to go. And it was a you know we had a party. It was a nice goodbye and everything. But Hank sat there with the ratings in his hand behind his manager's desk, and I forget what they were, but they were astronomical for my program. And Hank was saying, " Aren't what would it take to keep you here?" And I said, " More money than Midnight Sun Broadcasting, which at that time is what it was, has or something to that effect." In other words, I was ready to go. I was packed, and there was nothing that was going to keep me there. But I had wonderful years, and it was certainly wonderful seeing Alaska again. And Hank and everybody else, I can tell you, though Anchorage has grown, it's still every bit Alaska. In other words, a kind of place that words will not properly describe. Wonderful. East of the Rockies, you're on the air.
 
 [00:58:29] Caller 9 (Jack):  
 Hi. Hello. This is Jack in Charleston,
