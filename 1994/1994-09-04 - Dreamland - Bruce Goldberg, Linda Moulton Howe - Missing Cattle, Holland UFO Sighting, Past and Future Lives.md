@@ -1132,10 +1132,10 @@ Hello.
 Hello.
 
 [01:42:07] Caller 10 (Ron):  
-My name's Ron from Maui Island, KVI Country. Maui
+My name's Ron from Maury Island, KVI country.
 
 [01:42:12] Art Bell:  
-Island. All right.
+Maury Island. All right.
 
 [01:42:12] Caller 10 (Ron):  
 I'd like to tell Doctor Goldberg an experience I had in 1976. Sure. I was in Bisbee, Arizona, and this was late at night, around 11 o'clock, and I was on my way home. I was living in a teepee up in the Zacatecas Canyon. All right. There.
