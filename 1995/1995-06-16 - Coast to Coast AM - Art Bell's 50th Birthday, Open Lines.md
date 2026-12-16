@@ -889,7 +889,7 @@ Yeah. Hey, happy birthday!
 Thank you.
 
 [00:58:08] Caller 13 (JV):  
-JV calling from Chula Vista, listening on KGO AM six hundred.
+JV calling from Chula Vista, listening on KOGO AM six hundred.
 
 [00:58:12] Art Bell:  
 Yes, sir.
