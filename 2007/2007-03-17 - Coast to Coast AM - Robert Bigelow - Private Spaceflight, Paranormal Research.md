@@ -561,7 +561,7 @@ All right.
 Absolutely.
 
 [01:03:49] Art Bell:  
-In addition to that, aside from a possible little gray face or something like that, the STS cameras have, on occasion, caught things that are very, very curious. I mean, things that just almost can't be. They've caught objects apparently shooting at other objects. They've caught all kinds of things, Bob. And you're going to have cameras focused in the same area. So if you catch something like that, you'll make that available.
+In addition to that, aside from a possible little gray face or something like that, the STS cameras have, on occasion, caught things that are very, very curious. I mean, things that just almost can't be. They've caught objects apparently shooting at other objects. They've caught all kinds of things, Bob. And you're going to have cameras focused in the same area. So if you catch something like that, you'll make that available, won't you?
 
 [01:04:16] Robert Bigelow:  
 Absolutely, absolutely. If we see something crossing in a certain direction and makes a right angle turn, that is anomalous.
