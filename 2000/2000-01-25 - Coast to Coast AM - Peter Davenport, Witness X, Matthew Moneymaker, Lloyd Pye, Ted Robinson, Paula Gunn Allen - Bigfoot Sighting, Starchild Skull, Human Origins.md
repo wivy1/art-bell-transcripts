@@ -575,10 +575,10 @@ Okay.
 And I explained to him I was trying to reach our witness, and he knew him well, and said he could help, and was very helpful, in fact. But we talked about the witness, and he said the official reported to me this afternoon that he knew the moment he laid eyes on the witness yesterday morning after the incident that there was something wrong with him, something wrong in the sense that he had experienced a shock, trauma. Just looked different.
 
 [00:40:32] Art Bell:  
-Trauma. He
+Trauma.
 
 [00:40:32] Peter Davenport:  
-Acted different.
+He acted different.
 
 [00:40:33] Art Bell:  
 No, I understand. That's trauma.
