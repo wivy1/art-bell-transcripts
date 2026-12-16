@@ -106,34 +106,34 @@ Well, yes, and it goes on. This tape has many of the eyewitnesses, and now I'm g
 [00:09:09] Art Bell:  
 Wow. All right, go ahead. Once again with our new audio system. I think it's coming. Coming up in. Yeah,
 
-[00:09:22] Recorded radar operator:  
+[00:09:22] Jack Bushong (recording):  
 I've never seen. Now I'm getting multiple returns.
 
 [00:09:29] Recorded dispatcher:  
 One of the people that called that I had happened to talk to said it looked like a bunch of cylinder-shaped objects.
 
-[00:09:34] Recorded radar operator:  
+[00:09:34] Jack Bushong (recording):  
 Well, oh my God, what is this?
 
 [00:09:35] Recorded dispatcher:  
 They were going together and coming apart.
 
-[00:09:36] Recorded radar operator:  
+[00:09:36] Jack Bushong (recording):  
 Yeah, well, it's there's three. Now the lengthwise. Now I'm getting three of them.
 
-[00:09:43] Recorded radar operator:  
+[00:09:43] Jack Bushong (recording):  
 And I'm getting a third one now. And they're about, they're separated by about, looks like about five thousand feet in height, and about maybe...
 
 [00:10:06] Recorded dispatcher:  
 An officer just sent me a message here. He says...
 
-[00:10:09] Recorded radar operator:  
+[00:10:09] Jack Bushong (recording):  
 About maybe they're separated by about fifty kilometers. And they're, they're very, they're very strong returns. I'm getting a real... they're spiking, so there's something pretty, something pretty solid. No precipitation or anything, especially up at that height.
 
 [00:10:34] Recorded dispatcher:  
 Yeah. An officer in Holland City just sent me a message. He says, you know, can we identify anything further? He says it looks like three to four of them.
 
-[00:10:42] Recorded radar operator:  
+[00:10:42] Jack Bushong (recording):  
 I'm seeing three. I'm seeing three, and they're separated by... It looks like a triangle on my scope. I'm looking one around down by, let's see, I'm seeing one down near South Haven. I'm seeing another one over Lake Michigan about northwest of Benton Harbor, and another one over, well, west of or east of Benton Harbor, which would be near, looks like Decatur. I'm seeing three of those. They're very strong. I'm getting another one down in Berrien County. These are huge returns. I've never seen anything like this, not even when I'm doing storms. These aren't storms. They're like, they're just popping up all over the place. This is strange.
 
 [00:11:29] Recorded dispatcher:  
