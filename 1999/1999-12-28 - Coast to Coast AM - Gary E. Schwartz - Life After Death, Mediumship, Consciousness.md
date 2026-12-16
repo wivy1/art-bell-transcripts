@@ -884,7 +884,7 @@ Absolutely. So this particular kind of work, by itself, is not definitive. In fa
 Right?
 
 [01:32:22] Gary E. Schwartz:  
-That's how you go about actually coming to some sort of more definitive statement. So, getting back to your question about well, how would you know, for example, that there's more than just the living person having an effect? There are two ways to do that. Number one is you could see to what extent Elaine herself could actually consciously do this. So you test her ability to affect the clock compared with her husband's ability to affect the clock.
+That's how you go about actually coming to some sort of more definitive statement. So, getting back to your question about well, how would you know, for example, that there's more than just the living person having an effect? There are two ways to do that. Number one is you could see to what extent Elayne herself could actually consciously do this. So you test her ability to affect the clock compared with her husband's ability to affect the clock.
 
 [01:32:47] Art Bell:  
 Bingo.
