@@ -1205,4 +1205,13 @@ And that caller, I think, was right on the money.
 Oh, definitely.
 
 [01:57:48] Art Bell:  
-So listen, all I can do is say thank you. I'm sorry we didn't have more time. We'll do this again in detail. All right. I've enjoyed it all. Thank you very much. Take care, Steven Jacobson, folks. Mind control. And I assume that for most of you who were listening, the same light bulb began to go off. Well, with radio we do have a lot of time, so we'll do it again with Steven. I'm Art Bell from the High Desert, an area near Dreamland. Good night. This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
+So listen, all I can do is say thank you. I'm sorry we didn't have more time. We'll do this again in detail. All right.
+
+[01:57:56] Steven Jacobson:  
+I've enjoyed it all. Thank you very much.
+
+[01:57:58] Art Bell:  
+Take care, Steven Jacobson, folks. Mind control. And I assume that for most of you who were listening, the same light bulb began to go off. Well, with radio we do have a lot of time, so we'll do it again with Steven. I'm Art Bell from the High Desert, an area near Dreamland. Good night.
+
+[01:58:24] Art Bell:  
+This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
