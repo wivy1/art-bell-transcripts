@@ -1413,7 +1413,7 @@ Oh, you think so?
 I would say so.
 
 [01:52:54] Art Bell:  
-Well, I don't know. I guess the verdict is in, actually.
+Well, I don't know. I guess the verdict is in, actually, isn't it?
 
 [01:52:57] Matthew Alper:  
 The verdict is in.
