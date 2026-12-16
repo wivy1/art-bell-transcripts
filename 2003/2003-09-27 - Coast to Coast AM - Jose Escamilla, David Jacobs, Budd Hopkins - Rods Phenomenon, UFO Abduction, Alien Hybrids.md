@@ -428,7 +428,10 @@ Huh. I suppose to conduct a successful abduction, one has to know something abou
 Well, yes, and and of course, people are are abducted throughout the course of their lives from infancy on, as Budd actually first discovered many years ago, and and so therefore when when hybrids deal with them, they deal with them for long periods of time.
 
 [00:49:47] Art Bell:  
-A hybrid. Let's define a hybrid. When you two say hybrids, what do you mean? Either one of you. Budd, why don't you take that?
+A hybrid. Let's define a hybrid. When you two say hybrids, what do you mean? Either one of you.
+
+[00:49:54] David Jacobs:  
+Budd, why don't you take that?
 
 [00:49:55] Budd Hopkins:  
 Well, in one case, for instance, that I go into, we have a man who looks very human. In this particular case, when you make mean hybrid or transgenic being as if there's been some genes moved from one species to another, what you're really dealing with is a being that may pass totally as a human. In one of the cases I mentioned, the man seemed to be a man in his fifties, able to drive a car, speak normally, and so forth, and yet actually led this young woman to an abduction, drove her, as it were, into a field in New Jersey where the UFO met, and this alien being, I mean this hybrid being, was able to read her mind, control her very much like the gray aliens do, control her actions, and actually then bring her right to the aliens for an abduction. And yet he looked as if he were a man in his fifties who even wore glasses. I drove a car, so we have this very very strange mix of very human features and.
