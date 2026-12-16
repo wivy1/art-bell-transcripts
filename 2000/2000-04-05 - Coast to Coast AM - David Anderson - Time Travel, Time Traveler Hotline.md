@@ -2072,7 +2072,13 @@ Mark, keep us up to date. All right, thank you. All right, I've got one for you.
 You would have my personal belief is a dead body. I'd say the alternative would be to go back before that person died, then pick them up, and then take them into the past to give them more time. But not with. I think again. I think what all the relativistic effects that have ever been tested since the 1960s all show that that type of effect wouldn't happen. A dead body taken back would be dead. But if you went back before the death, picked up that person, and took them back, then you would have obviously give them perhaps more time, depending on why they died.
 
 [02:20:00] Art Bell:  
-Or moving toward one of your hoped for applications, you might move back in time and find the person had a weakened artery wall that was about to kill them, and or did kill them in a certain time and move back and after the autopsy go back and medically repair that before the horrible accident. A lot of interesting possibilities. Absolutely right. West of the Rockies, you're on the air with Doctor David Anderson. Hello.
+Or moving toward one of your hoped for applications, you might move back in time and find the person had a weakened artery wall that was about to kill them, and or did kill them in a certain time and move back and after the autopsy go back and medically repair that before the horrible accident.
+
+[02:20:29] David Anderson:  
+A lot of interesting possibilities. Absolutely right.
+
+[02:20:32] Art Bell:  
+West of the Rockies, you're on the air with Doctor David Anderson. Hello.
 
 [02:20:37] Caller 9:  
 Hello, Senator Bell and Doctor Anderson.
