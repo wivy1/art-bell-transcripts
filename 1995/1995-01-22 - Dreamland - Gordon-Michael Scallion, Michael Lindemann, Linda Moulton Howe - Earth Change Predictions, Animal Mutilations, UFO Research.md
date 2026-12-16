@@ -1019,10 +1019,10 @@ Hi.
 Where Where are you, sir?
 
 [01:43:52] Caller 2:  
-I'm in Kemah,
+I'm in Kemp, Ohio.
 
 [01:43:53] Art Bell:  
-Howe. Okay.
+Okay.
 
 [01:43:54] Caller 2:  
 And I just wanted to know, basically, the the abduction theory.
