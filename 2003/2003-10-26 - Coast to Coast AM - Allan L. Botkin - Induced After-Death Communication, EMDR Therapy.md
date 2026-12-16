@@ -1277,10 +1277,10 @@ Take care.
 Bye bye.
 
 [01:38:58] Art Bell:  
-So there you are, and you were right. You said that it relates to the specific incident or person, but not beyond that, which is what it doesn't say.
+So there you are, and you were right. You said that it relates to the specific incident or person, but not beyond that, which is it doesn't generalize to other incidents.
 
 [01:39:07] Allan L. Botkin:  
-It doesn't generalize to other incidents, right? Because it's like if a person has one ADC to frame it in those terms, and a loss creates that profound sense of disconnection. When you get have an induced after death communication and reconnect, all right, that resolves that sadness or that loss and all the attendant guilt and anger and so on, but that reconnection does not generalize to other disconnections.
+Right. Because it's like if a person has one ADC to frame it in those terms, and a loss creates that profound sense of disconnection. When you get have an induced after death communication and reconnect, all right, that resolves that sadness or that loss and all the attendant guilt and anger and so on, but that reconnection does not generalize to other disconnections.
 
 [01:39:46] Art Bell:  
 Well, let me try one on you here
