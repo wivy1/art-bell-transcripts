@@ -1193,7 +1193,7 @@ Ooh, yes. A little bit. Yeah. A little wee bit. Yes.
 Okay. Well, in Nostradamus, he predicts that there will be three antichrists. Okay. Now, two of them have obviously come. The first one being
 
 [02:58:10] Art Bell:  
-Obviously, I know Hitler will be named, no doubt, as one, right?
+What do you mean, obviously? I know Hitler will be named, no doubt, as one, right?
 
 [02:58:13] Caller 4 (Matt):  
 Well, hindsight being 20/20, not Napoleon is considered the first. The third one, considered by most people who study Nostradamus, think that the third one's name is an anagram: Mabus, spelled M-A-B-U-S.
