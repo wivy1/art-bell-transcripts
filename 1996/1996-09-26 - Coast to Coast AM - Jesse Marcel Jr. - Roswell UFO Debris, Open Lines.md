@@ -323,10 +323,10 @@ Over the next few days, well, let's see. This occurred in July, so you weren't i
 Correct.
 
 [00:18:34] Art Bell:  
-Had the story ballooned and was it big by the time you did get back to school that
+Had the story ballooned and was it big by the time you did get back to school that year?
 
 [00:18:40] Jesse Marcel Jr.:  
-Year? No, I think it had been pretty well buried by that time.
+No, I think it had been pretty well buried by that time.
 
 [00:18:44] Art Bell:  
 Buried by that time. When when did the interest or the rush of interest come back, and people began trying to interview your father in the press? You know, trying to get as much as they could from your father.
@@ -1157,10 +1157,10 @@ Not particularly?
 To tell you the truth.
 
 [01:12:50] Caller 6 (Rick):  
-Well, yeah, you know, but I guess the book never got a chance to be classified as fiction or
+Well, yeah, you know, but I guess the book never got a chance to be classified as fiction or not.
 
 [01:12:58] Art Bell:  
-Not. How do you view it?
+How do you view it?
 
 [01:13:01] Caller 6 (Rick):  
 Well, I don't know. I think maybe that it's not real.
