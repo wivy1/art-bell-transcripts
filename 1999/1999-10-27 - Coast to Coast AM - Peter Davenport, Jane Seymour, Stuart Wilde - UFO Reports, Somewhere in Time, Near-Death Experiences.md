@@ -17,10 +17,10 @@ Thank you, Art. Nice to be back as always. Yeah, we have a really interesting re
 All right.
 
 [00:06:45] Peter Davenport:  
-But here's the first report we had yesterday morning. On
+But here's the first report we had yesterday morning.
 
 [00:06:48] Aviation Professional (recording):  
-2:45 in the or it was 2:45 in the morning, Tuesday morning, October 26th, and a couple of sightings from some air carrier pilots at 37,000 feet. And they've been instructed to call you in the next few days, and I'm sure they will. One of them, both crew members saw the lights, three lights, and they were at their altitude, 37,000 feet, and they were coming at the aircraft and made a hard left turn. The object made a hard left turn. And was about 30 miles south and saw the same thing. And hopefully they'll give you a call and give you their descriptions. There was a halo effect around the lights, also.
+On 2:45 in the or it was 2:45 in the morning, Tuesday morning, October 26th, and a couple of sightings from some air carrier pilots at 37,000 feet. And they've been instructed to call you in the next few days, and I'm sure they will. One of them, both crew members saw the lights, three lights, and they were at their altitude, 37,000 feet, and they were coming at the aircraft and made a hard left turn. The object made a hard left turn. And was about 30 miles south and saw the same thing. And hopefully they'll give you a call and give you their descriptions. There was a halo effect around the lights, also.
 
 [00:07:35] Art Bell:  
 All right. For the sake of the audience, obviously little snippets were missing from that, and folks, what we've done is eliminate the cities in question because we still, at this point, don't want it known until there's further investigation, precisely where it occurred.
