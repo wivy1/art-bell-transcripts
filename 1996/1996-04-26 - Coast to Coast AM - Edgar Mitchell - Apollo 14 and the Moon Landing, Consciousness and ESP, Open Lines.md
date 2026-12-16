@@ -1157,7 +1157,7 @@ No, that's that is the wormholes or tunneling tunneling approach. Now this is go
 All right. One of the things that Richard C. Hoagland may not be so far out on, and that you may wish to comment on, is he talks about a new type of physics that seems to sound a lot like what Tesla worked on, that that seems to relate to something you've talked about, this zero point energy.
 
 [01:16:37] Edgar Mitchell:  
-Yeah, well, let's not give Hoagland credit for that. It's sure it's closer, much closer to Tesla's work. But a number of physicists, including Helmut Putz, who were close to Tom Bearden, others have been working with zero point field concepts. And I was just discussing what I was just discussing comes out of zero point field work. That the zero point field is the underlying quantum field of quantum fluctuations that supports all matter, and in space you'd call it the the. Why am I blocking? It's space energy.
+Yeah, well, let's not give Hoagland credit for that. It's sure it's closer, much closer to Tesla's work. But a number of physicists, including Harold Puthoff, whom I'm very close to, Tom Bearden, and others have been working with zero point field concepts. And I was just discussing what I was just discussing comes out of zero point field work. That the zero point field is the underlying quantum field of quantum fluctuations that supports all matter, and in space you'd call it the the. Why am I blocking? It's space energy.
 
 [01:17:17] Art Bell:  
 It's energy that's all around us,
