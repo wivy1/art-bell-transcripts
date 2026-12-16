@@ -647,7 +647,7 @@ Right, and you know we did a simple test that we kind of talked about in the las
 How frequently does that occur?
 
 [00:49:52] Seth Shostak:  
-Well, every couple of days, you get a source that you know passes a lot of the tests, and in fact, it kind of sets the threshold, the sensitivity for the experiment, because if it was too much more often than that, you'd probably go batty. So you know you kind of crank up the sensitivity till it beeps at you that often, but it happens every couple of days, and then what the telescope does is it the source. In other words, you're pointing at some star system, right? Some nearby star, fifty light years away. Right.
+Well, every couple of days, you get a source that you know passes a lot of the tests, and in fact, it kind of sets the threshold, the sensitivity for the experiment, because if it was too much more often than that, you'd probably go batty. So you know you kind of crank up the sensitivity till it beeps at you that often, but it happens every couple of days, and then what the telescope does is it moves off the source. In other words, you're pointing at some star system, right? Some nearby star, fifty light years away. Right.
 
 [00:50:21] Art Bell:  
 Right.
