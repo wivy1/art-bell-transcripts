@@ -1819,7 +1819,13 @@ Oh, that's a good question. Well, I'm
 A I'm a positive thinker, so naturally, I'm thinking that the fact that you and I and are and the people who called in tonight have the ability to be here tonight and and say what we're thinking and to have it being heard by millions of people all over the world. To me, that's a positive sign because if enough of us get out there thinking and talking positively, then you know the Berlin Wall fell. So, what's next?
 
 [01:30:58] Art Bell:  
-What I find is that the older I get, the easier it seems like it is for me to say what I really feel, without caring. In other words, just to say what I feel, and and and and that's kind of recent for me. Like in the last decade or something, I sort of began to change and not care, and and so I just started saying exactly what I felt without regard for the consequences. And I'm sure you've become a little. You ever listen to Barry Goldwater? Sure, I'm a big Barry Goldwater fan. Yeah, so am I. And I, I, he says so much of exactly what's on his mind that I think the press is getting afraid to go to him anymore.
+What I find is that the older I get, the easier it seems like it is for me to say what I really feel, without caring. In other words, just to say what I feel, and and and and that's kind of recent for me. Like in the last decade or something, I sort of began to change and not care, and and so I just started saying exactly what I felt without regard for the consequences. And I'm sure you've become a little. You ever listen to Barry Goldwater?
+
+[01:31:28] Willie Nelson:  
+Sure, I'm a big Barry Goldwater fan.
+
+[01:31:30] Art Bell:  
+Yeah, so am I. And I, I, he says so much of exactly what's on his mind that I think the press is getting afraid to go to him anymore.
 
 [01:31:40] Willie Nelson:  
 Well, you know, we've had a few guys around. All politicians haven't been bad. I think I like. Well, I like Barry Goldwater and I like Jimmy Carter and I like Harry Truman. I mean, these were some and Lyndon Johnson. I like these guys who would stand up and and say, " Wait a minute, you know, this is the way it is."
