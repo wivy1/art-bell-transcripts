@@ -2588,7 +2588,19 @@ Kind of like the buddy system when you go swimming.
 Well, it's not really the buddy system when you go swimming. I'm with a corporation who is who has developed time travel, and time travel right now is still not really a real popular thing. And in about 120, 150 years, what we're going to find time travel is going to be for vacations. People want to go back and see the eras of their history buffs, or if they want to see dinosaurs or elephants, we don't have elephants anymore.
 
 [02:41:06] Art Bell:  
-So what you're asking is, you have lost your companion. Right. Right. And I guess you can't exactly put a lost time traveler on a milk carton. You got it. I really don't know how I can help you though, because
+So what you're asking is, you have lost your companion.
+
+[02:41:11] Caller 26:  
+Right. Right.
+
+[02:41:13] Art Bell:  
+And I guess you can't exactly put a lost time traveler on a milk carton.
+
+[02:41:18] Caller 26:  
+You got it.
+
+[02:41:19] Art Bell:  
+I really don't know how I can help you though, because
 
 [02:41:23] Caller 26:  
 The way that you can help me is this. Let me explain something to you. In our time, first of all, we have everything is perfectly engineered with regard to genetics. We have occasionally some slip ups where we have some illnesses that we are obligated to fix. Yeah. So we go back into time where these illnesses were prevalent, and we're able to talk to the genetic engineers that are. I mean, obviously they don't know that we're time travelers unless the person. He did on your show. I mean, we can't make predictions. I mean, if I were to tell you what the stock market could do or what was going to do in the next three months, people would be could be jumping out of windows. Now, I'm not going to be. We can't. We can't discuss future things.
