@@ -297,19 +297,19 @@ His job.
 Yeah.
 
 [00:26:08] Peter Davenport:  
-He is an investigator, and he said, "Look, I've got 30 years plus in this business, I do not. If I go on a program,
+He is an investigator, and he said, "Look, I've got 30 years plus in this business, I do not. If I go on a program,"
 
 [00:26:19] Art Bell:  
 Yeah.
 
 [00:26:19] Peter Davenport:  
-Like Coast to Coast, people will recognize my voice.
+"Like Coast to Coast, people will recognize my voice."
 
 [00:26:23] Art Bell:  
 No question about it.
 
 [00:26:24] Peter Davenport:  
-I cannot do it. He said. Okay. But we've never had a higher, more qualified observer than this gentleman in Fort Myers, Florida. On the fourth of January, he saw a disc, Art. If our listeners would like to see it, our trusty webmaster just got images that the witness provided to us up on our homepage.
+"I cannot do it," he said. Okay. But we've never had a higher, more qualified observer than this gentleman in Fort Myers, Florida. On the fourth of January, he saw a disc, Art. If our listeners would like to see it, our trusty webmaster just got images that the witness provided to us up on our homepage.
 
 [00:26:46] Art Bell:  
 Oh, oh, really? You want to rattle off your homepage? I'm sure we've got a link, but
