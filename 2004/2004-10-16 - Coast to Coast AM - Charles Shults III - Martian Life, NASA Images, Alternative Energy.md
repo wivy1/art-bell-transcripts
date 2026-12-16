@@ -122,13 +122,13 @@ What I'm calling about is the high price of gasoline. I'm a small businessman. Y
 Yes, sir.
 
 [00:29:32] Caller 4 (Barry):  
-And I'm here in Pennsylvania. I think I'm buying it cheap. It's a dollar ninety nine a gallon.
+And I'm here in Pennsylvania. I think I'm buying it cheap. It's $1.99 a gallon.
 
 [00:29:36] Art Bell:  
 Oh, that is cheap.
 
 [00:29:37] Caller 4 (Barry):  
-I mean, I was looking out in California. I see it's two forty five, and you know, I don't hear these presidential candidates talking very much about it.
+I mean, I was looking out in California. I see it's $2.45, and you know, I don't hear these presidential candidates talking very much about it.
 
 [00:29:47] Art Bell:  
 Yeah, I know. I know. Well, number one, they can't do much about it. So there's no point in talking about it. They really can't do much about it. I think that the price of gasoline on the spot market, you know, per barrel, is out of control of the President of the United States. They can release strategic reserves if it gets really bad, but other than that, and that is sort of working at the margins of being able to affect anything, they really can't affect it.
@@ -1364,7 +1364,7 @@ Would you have you heard anything about this type of technology or anyone that i
 I know that they have a number of large scale wind farms and turbines, and I know they also have a number of test pilot situations for solar in the deserts that use turbines as generators. The wind farms seem to do well in certain areas and not very well in others, and a lot of them economically have been on a losing basis. If you lose the government subsidies that keep them running, they tend to go out of business rather rapidly. As far as doing the same thing with a solar collector in a desert, that can be done on a short term basis. The only problem is storing the power. It has to be used now because there really aren't very good storage methods for it.
 
 [02:18:30] Art Bell:  
-Well, the implication of what you said, when government money is removed, they dry up and blow away. No pun intended. That means they're not economical. And you know, I had heard that wind generation was probably the cheapest at somewhere down around I can't remember six cents, seven cents a kilowatt hour, something like that.
+Well, the implication of what you said, when government money is removed, they dry up and blow away. No pun intended. That means they're not economical. And you know, I had heard that wind generation was probably the cheapest at somewhere down around I can't remember $0.06, $0.07 a kilowatt hour, something like that.
 
 [02:18:50] Charles Shults III:  
 That may be correct, and now that the oil prices have gone up, it might be more economical to run wind generators. But You know, there's another source of power that we aren't tapping, and it has a lot of potential. And that would be wave generators that use the differences in tides and waves. Now, those sorts of systems could be put offshore, and as the height of the water changes, as the waves move over,
