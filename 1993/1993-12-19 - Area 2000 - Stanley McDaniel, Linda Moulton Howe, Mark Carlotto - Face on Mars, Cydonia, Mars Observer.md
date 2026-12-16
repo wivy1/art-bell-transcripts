@@ -139,7 +139,7 @@ Thank you very much.
 That's quite a background you've got.
 
 [00:18:59] Stanley McDaniel:  
-When did you read the whole thing?
+You read the whole thing?
 
 [00:19:02] Art Bell:  
 I did. It is fascinating what you've done, and I've had many people talk about it. One of the recent guests we had that covered quite a bit of your report and speaks about it is Richard Hoagland, and I wonder if you're familiar with Mr. Hoagland.
