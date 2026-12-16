@@ -452,10 +452,10 @@ I don't know. It'd be interesting to sit and hypothetically discuss what percent
 Oh, I'm sure that there's a lot, but
 
 [00:43:38] Art Bell:  
-Ten, twenty percent. What do you think?
+Ten, twenty percent.
 
 [00:43:39] Barbara McBeath:  
-I I have no idea of the percentage, but
+What do you think? I I have no idea of the percentage, but
 
 [00:43:42] Art Bell:  
 Thirty thirty percent, one third, maybe.
