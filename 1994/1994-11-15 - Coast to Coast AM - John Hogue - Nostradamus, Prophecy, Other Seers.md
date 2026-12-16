@@ -1106,7 +1106,7 @@ Now, Mars can be quite negative if it's the god of war. That's the lower vibrato
 Yes,
 
 [02:39:18] John Hogue:  
-You embrace the world as one divine thing of either lower energies or higher energies in the play of the divine. So that's the Hermetic point of view. So before and after Mars rules. In fact, that was even something David McCallum said so well in Shakespearean Styles in Ancient Prophecies Part One. Mars rules.
+You embrace the world as one divine thing of either lower energies or higher energies in the play of the divine. So that's the Hermetic point of view. So before and after Mars rules. In fact, that was even something David McCallum said so well in his Shakespearean style in Ancient Prophecies Part One: "Mars rules."
 
 You know, well, and what they didn't do in the show is - which is one of the few criticisms I have of the show - is that they don't they don't really spend enough time giving you both sides of the prophetic angle.
 
