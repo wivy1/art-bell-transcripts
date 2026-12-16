@@ -767,10 +767,10 @@ Art, let me stop you there. On his website, Malin insists that the Cydonia regio
 Well, I, God, you know, Richard, in what I believe, and you know, when it comes to this level of conspiracy,
 
 [00:54:01] Richard C. Hoagland:  
-But you see, it doesn't take a level. But
+But you see, it doesn't take a level.
 
 [00:54:03] Art Bell:  
-You've cheated me back again.
+But you've teetered me back again.
 
 [00:54:06] Richard C. Hoagland:  
 All it takes is apathy on the part of most people. Jim eloquently, you know, labeled the giggle factor. My problem today, when I was discussing with people at Time and Newsweek and the Washington Post and you know National Public Radio and many others, is I can't seem to get over the idea. Come on, you don't take this seriously. It's like we're holding ourselves to two different standards. We hold the president of the United States for possibly having an affair to one level, and we hold NASA, who's spending 150 million of our money and who could make a discovery that would change the course of all future history to come to a totally different standard. In fact, we're not holding to any standard.
