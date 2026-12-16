@@ -410,10 +410,10 @@ It's extraordinary. That that is both of those are hyper technological materials
 Do you do you think that we understand enough about them to know whether? I mean, so many people are saying that. Oh, you know, we're going to get in big trouble. Some horrible thing is going to get ready to happen. Something plowing into our planet, or the destruction by our own hand, or something. And they will step in, and save our butts. They will save us.
 
 [00:36:44] Whitley Strieber:  
-I no idea whether they would do that, or if they could, or if. See, there's another possibility. What if they're like from a what the scientists call a brane world, a B-R-A-N-E brane world, a parallel world, a universe? They are believed to exist physically right here, all around us. If they are penetrating from some other reality like that, it might explain why they're sort of part of our reality and then not part of it at the same time. And they may not be able to. They may be of limited power. Maybe if they come here from Mars, they have limited ability to do so, which is why they show up in larger numbers when Mars is close. because it's easier.
+I have no idea whether they would do that, or if they could, or if. See, there's another possibility. What if they're like from a what the scientists call a brane world, a B-R-A-N-E brane world, a parallel world, a universe? They are believed to exist physically right here, all around us. If they are penetrating from some other reality like that, it might explain why they're sort of part of our reality and then not part of it at the same time. And they may not be able to. They may be of limited power. Maybe if they come here from Mars, they have limited ability to do so, which is why they show up in larger numbers when Mars is close.
 
 [00:37:32] Art Bell:  
-Or, or they could be from our own future,
+Because it's easier. Or, or they could be from our own future,
 
 [00:37:37] Whitley Strieber:  
 Or from our own planet.
