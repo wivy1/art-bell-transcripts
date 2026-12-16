@@ -160,7 +160,7 @@ How many? I'm trying to get an idea. How many layers of coils do you have? There
 No, there's two. There's two over 2,000-foot wires, one seven feet below the other, supported by a total of 13 75-foot towers, one 100-foot tower, and then down beneath all of this is four-foot-wide metal mesh which has been welded together that runs over 2,000 feet. So it's immense. There's no question about that.
 
 [00:30:44] Caller 3 (Dave):  
-Sounds pretty awesome. I was thinking that maybe the metal in the ground might be acting like I know when you have a transformer, whenever you take the metal inside out of the transformer, you increase it.
+Sounds pretty awesome. I was thinking that maybe the metal in the ground might be acting like, I don't know, when you have a transformer, whenever you take the metal inside out of the transformer, you increase it.
 
 [00:30:55] Art Bell:  
 Oh, that's exactly right. I mean that's that's what this fellow up at the lab in Washington was telling me that it it is forming some kind of earth transformer. Now this is exactly the kind of thing that Tesla was working on. Now as you know, when he died, they took all his materials and they're all classified and secret right now. And for some reason, on very large loops, as I was saying earlier in the program, there's no real history. You can't read about them. They they wrote about other different type antennas, but not loops. And maybe there's a reason for that.
