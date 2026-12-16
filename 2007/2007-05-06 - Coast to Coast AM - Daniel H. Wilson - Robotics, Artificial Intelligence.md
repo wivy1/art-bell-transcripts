@@ -1196,7 +1196,13 @@ Here I am. My guest is Dr. Daniel H. Wilson. Now he is an expert in artificial i
 Interesting. I was thinking about unconditional love, Doctor. Just before we go to the phones, I truly believe my cats unconditionally love me. I really do believe that. Now, some of that may be me projecting what I think, based on I don't know their instinctual reactions. So, a lot of it may be me projecting. But I truly believe they love me. So, it couldn't be that hard down the road to produce an artificial intelligence that probably can go past what my cats-the emotion my cats are able to produce-or my, what would be the right word, my projection of that. Yes, so that wouldn't be so hard, would it?
 
 [02:00:16] Daniel H. Wilson:  
-Yeah, you know, I think that it's there. You could do it, but I wouldn't over-I wouldn't underestimate how easy it is for the cat to do that. Cats are pretty complicated. Yes, they are. So it would be pretty tough to duplicate the abilities of a cat with a robot, even just those abilities. But you know, they actually showed that the Paro robot, when people had it, they gave it to elderly occupants at a nursing home, right? And they were given this robot, and they actually showed that they had higher reports of happiness, lower blood pressure, things like that. They had real physiological effects. So whether or not people say they're in love with it, whether or not it instills all these feelings, the bottom line really is whether it helps you or not. And in that case, it does help those residents there.
+Yeah, you know, I think that it's there. You could do it, but I wouldn't over-I wouldn't underestimate how easy it is for the cat to do that. Cats are pretty complicated.
+
+[02:00:30] Art Bell:  
+Yes, they are.
+
+[02:00:31] Daniel H. Wilson:  
+So it would be pretty tough to duplicate the abilities of a cat with a robot, even just those abilities. But you know, they actually showed that the Paro robot, when people had it, they gave it to elderly occupants at a nursing home, right? And they were given this robot, and they actually showed that they had higher reports of happiness, lower blood pressure, things like that. They had real physiological effects. So whether or not people say they're in love with it, whether or not it instills all these feelings, the bottom line really is whether it helps you or not. And in that case, it does help those residents there.
 
 [02:01:15] Art Bell:  
 Well, then, if they really got cooking on this, if DARPA really put some money behind it, which they're unlikely to, we really probably. Oh, look, I'm going to go to the lines. Don in Omaha, Nebraska, you're on with Doctor Wilson.
