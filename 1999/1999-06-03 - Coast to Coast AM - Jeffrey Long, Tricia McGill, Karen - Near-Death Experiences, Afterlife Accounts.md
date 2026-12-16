@@ -1604,6 +1604,9 @@ Does an atheist get up there and go, "Damn"?
 [01:28:46] Karen:  
 I would assume so.
 
+[01:28:47] Art Bell:  
+I would assume.
+
 [01:28:48] Art Bell:  
 I see.
 
