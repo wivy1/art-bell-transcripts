@@ -529,7 +529,7 @@ So that is what I-that is where I have arrived after six years of study with thi
 Well, a lot of the audience is going to mix this up with religion, and I'm not sure that they're wrong because religion, most of it, preaches roughly the same thing: love, not hatred. And and so, do you do you view it the same way?
 
 [00:38:38] Lori Toye:  
-Well, Chris, I view it.
+Well, of course, I view it.
 
 [00:38:40] Art Bell:  
 You're you're coming at this from sort of a new age perspective.
