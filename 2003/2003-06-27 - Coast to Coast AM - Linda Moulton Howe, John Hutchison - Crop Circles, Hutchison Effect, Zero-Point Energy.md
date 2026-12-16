@@ -224,10 +224,10 @@ Yeah.
 Right. Yeah. And a lot of minds concentrating on the same thing. And I'm just grasping the some possibility here that might account for these things.
 
 [00:37:27] Linda Moulton Howe:  
-Well, I'm curious what you think. people are so afraid of when it comes to crop formations.
+Well, I'm curious what you think people are so afraid of when it comes to crop formations.
 
 [00:37:34] Art Bell:  
-They don't understand things we don't understand. We are afraid of.
+They don't understand them. Things we don't understand, we are afraid of.
 
 [00:37:39] Linda Moulton Howe:  
 But you can be provoked by mystery and excited by mystery.
