@@ -167,7 +167,7 @@ Yeah. Do it once more. Did you hear that?
 Ah, I did. But what is that supposed to mean? That must be metaphoric.
 
 [00:06:49] David John Oates:  
-It's well, I've never heard rubber duck in reverse before. And what he says straight after that is nearly cry. And he's got this. I, I'm assuring this is a real childish like nature. He's really taken this very hard. And I it just it struck me as just being so amusing. I wanted to play it. It's a metaphoric reversal of a childlike nature. Okay. Let me run it once more. Yeah,
+It's well, I've never heard rubber duck in reverse before. And what he says straight after that is nearly cry. And he's got this. I, I'm assuming this is a real childish like nature. He's really taken this very hard. And I it just it struck me as just being so amusing. I wanted to play it. It's a metaphoric reversal of a childlike nature. Okay. Let me run it once more. Yeah,
 
 [00:07:19] Mike Tyson (recording):  
 I am rubber duck.
