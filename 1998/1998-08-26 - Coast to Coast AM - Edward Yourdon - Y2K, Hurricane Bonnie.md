@@ -830,7 +830,13 @@ If a fire breaks out of my house, can I assume that the police department or the
 If I have a heart attack, can I assume the ambulance will be there?
 
 [01:32:59] Edward Yourdon:  
-Now we know that even with normal emergencies like this hurricane in North Carolina, it often takes two or three days or a week or so for FEMA or some of the national emergency centers to show up. One of the other things that you really have to keep in mind about this whole year 2000 problem is that it's pervasive. Our emergency response and disaster relief organizations and so on are all predicated on single point failures. You know, there's only one hurricane that we have to deal with right now. So FEMA can rush down to North Carolina. Well, not only FEMA, but you know, volunteer organization, Red Cross, country will pitch in and help. That's part of our culture. If a hurricane hits every town at the same time, you got a different situation.
+Now we know that even with normal emergencies like this hurricane in North Carolina, it often takes two or three days or a week or so for FEMA or some of the national emergency centers to show up. One of the other things that you really have to keep in mind about this whole year 2000 problem is that it's pervasive. Our emergency response and disaster relief organizations and so on are all predicated on single point failures. You know, there's only one hurricane that we have to deal with right now.
+
+[01:33:31] Art Bell:  
+So FEMA can help. FEMA can rush down to North Carolina.
+
+[01:33:34] Edward Yourdon:  
+Well, not only FEMA, but you know, volunteer organization, Red Cross, country will pitch in and help. That's part of our culture. If a hurricane hits every town at the same time, you got a different situation.
 
 [01:33:45] Art Bell:  
 That's for damn sure. All right. Before I get to my other government question, well, really, this is what about our military now? We live in really strange times. Terrorism, the big, the bad thing waiting on the horizon for us. People threatening to attack us, and all the rest of it. Our military. How's our military doing on Y2K missiles, ICBMs, cruise missiles? Blah blah blah. Right on down the line. Pretty computer dependent. Our military, our defense, right?
