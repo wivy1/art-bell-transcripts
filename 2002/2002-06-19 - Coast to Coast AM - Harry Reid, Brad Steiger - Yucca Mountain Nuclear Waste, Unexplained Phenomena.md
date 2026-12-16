@@ -545,16 +545,10 @@ Well, you remember that got a lot of criticism because it showed several hominid
 Almost everybody in the audience has read Genesis, and that would seem to instruct the manner in which all of this happened, and not nearly so long ago as you're talking about now. When you are confronted with people who say, " No, no, no, look, read the Bible-it's a-it's all there for you-and that tells you exactly how it's happened that we are here, and there was nothing before that. There wasn't anything. There wasn't light. There wasn't time, space, planets, doing anything until God moved His hand. You know, there wasn't anything at all. And this argues with all of that. I mean, it really does. There's no way around.
 
 [00:52:41] Brad Steiger:  
-No, no, it doesn't. Because that's Adamic civilization. That's the Adamic world, and and I'm perfectly comfortable with that. That's the world of Adam. That's who we are. But as I say, the rabbinical text has always inspired me. Worlds upon worlds there were before Adam was. So here again, our Adamic world. I can be very comfortable with the creationists say, and I got some fabulous photographs from the creationists and some of the research and discoveries that they have made. I can be comfortable saying that
-
-[00:53:17] Art Bell:  
-They have made some amazing
-
-[00:53:19] Brad Steiger:  
-Discoveries. They have
+No, no, it doesn't. Because that's Adamic civilization. That's the Adamic world, and and I'm perfectly comfortable with that. That's the world of Adam. That's who we are. But as I say, the rabbinical text has always inspired me. Worlds upon worlds there were before Adam was. So here again, our Adamic world. I can be very comfortable with the creationists say, and I got some fabulous photographs from the creationists and some of the research and discoveries that they have made. I can be comfortable saying that they have made some amazing discoveries.
 
 [00:53:19] Art Bell:  
-Indeed. You know, I've seen them too. I've seen some of these sort of graphs that are that are inexplicable. So they have science on their side as well.
+They have indeed. You know, I've seen them too. I've seen some of these sort of graphs that are that are inexplicable. So they have science on their side as well.
 
 [00:53:27] Brad Steiger:  
 Yes, yes. Dr. Clifford Burdick, before he passed away in Tucson, sent me some incredible photographs of these giant humanoid footprints in the same strata as the great reptiles. Now, here again, that knocks people right off their seats. You know, what are we talking, Alley Oop and the and Dinny the Dinosaur? You know,
