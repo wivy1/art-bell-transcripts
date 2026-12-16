@@ -40,13 +40,13 @@ Okay, from NASA.
 [00:04:42] Paul Newman (recording):  
 The reason that we now have large ozone losses is, of course, because in the '60s and the '70s and the '80s we were producing a lot of CFCs. So the CFC growth rate was fairly fast, and the time it takes for it to come out of the atmosphere is very, very long. So what you're going to have is you're going to have ozone losses as the CFCs built up over the last two decades. We guaranteed that we were going to have ozone losses well into the middle of the next century. Now, this year in particular was bad for a couple of reasons. First of all, as I mentioned, there's a lot of chlorine up there in the stratosphere. In fact, there's a lot of chlorine down here in the lower atmosphere, and we're breathing those CFCs right now. But because you have a lot of chlorine up there, that chlorine gets broken down into forms that are fairly ozone benign. What happens is when those benign forms of chlorine come in contact with polar stratospheric clouds, these very beautiful clouds we see up there in the Arctic, they get converted into a chlorine form that's very reactive and can destroy ozone very fast. Now the second ingredient here, of course, we have all the chlorine we need. But the second ingredient is that it has to get very cold to form these polar stratospheric clouds. Once you form the polar stratospheric clouds, then you put the chlorine into a reactive form that can destroy ozone rapidly. And that's the difference between what we saw in the past and what we now see. In the past, there wasn't much; there were polar stratospheric clouds, but there was no chlorine. Now we have both polar stratospheric clouds and a lot of chlorine, so we get a lot of reactive ozone or reactive chlorine that destroys ozone very rapidly.
 
-[00:06:38] Linda Moulton Howe:  
+[00:06:38] Linda Moulton Howe (recording):  
 Now we've set side to this is computer model that projected that with global warming, a warming at the lower altitudes in the atmosphere, that there could be a consequential increasing cold in the higher stratosphere.
 
 [00:06:54] Paul Newman (recording):  
 The GISS model is is forecasted colder temperatures because of greenhouse gas changes. So, we're beginning to be a bit more worried that in fact the reason that we're having these colder winters is because of increased greenhouse gases. So we don't have a one-to-one connection between those two things. What's happening is yes, ironically, the greenhouse gas changes will warm the surface and they will cool the stratosphere. Because the stratosphere gets colder, you get more polar stratospheric clouds, which means you convert the benign form of chlorine into a highly reactive form of chlorine, which then destroys ozone very rapidly. So the connection is it's the greenhouse gases that are creating more polar stratospheric clouds, which then causes more ozone loss.
 
-[00:07:56] Linda Moulton Howe:  
+[00:07:56] Linda Moulton Howe (recording):  
 And in the most accurate computer models that you're working with now, what are the implications for the next, say, 20 years if ozone loss over the Arctic and the Antarctic continue to be severe?
 
 [00:08:12] Paul Newman (recording):  
@@ -58,13 +58,13 @@ And skin cancer.
 [00:08:58] Paul Newman (recording):  
 Skin cancers are directly related to your total amount of solar exposure, and so a considerable increase in UV radiation means more skin cancer if people don't change their behavior. Don't get those sunburns. Wear your sunscreen and wear your hat. That's the best guidance I can give everybody.
 
-[00:09:19] Linda Moulton Howe:  
+[00:09:19] Linda Moulton Howe (recording):  
 Right. Well, what kind of reduction in ozone over the United States are we experiencing now?
 
 [00:09:28] Paul Newman (recording):  
 Well, if you go back into the 1970s and look at the levels that we had back then, there's been about something like a 10 percent, some eight to 10 percent reduction in ozone over the United States during the springtime, which is quite a bit of reduction, and it's a thing to worry about.
 
-[00:09:49] Linda Moulton Howe:  
+[00:09:49] Linda Moulton Howe (recording):  
 But do we have any idea in computer models how much loss of ozone would it take before we would have a serious and immediate consequence on surface life?
 
 [00:10:03] Paul Newman (recording):  
@@ -76,19 +76,19 @@ Oh my God!
 [00:10:30] Paul Newman (recording):  
 So, I mean, but that was a case of the ozone hole drifting fairly far north, away from Antarctica, and had very low ozone levels and a very high sun.
 
-[00:10:46] Linda Moulton Howe:  
+[00:10:46] Linda Moulton Howe (recording):  
 But your point is that in that condition, a person on the ground gets second-degree burns over their entire body within five minutes.
 
 [00:10:55] Paul Newman (recording):  
 Well, of the exposed parts of the body.
 
-[00:10:57] Linda Moulton Howe:  
+[00:10:57] Linda Moulton Howe (recording):  
 How far into this 21st century will we continue to go with a lot of ozone loss before we're not having such huge holes again?
 
 [00:11:06] Paul Newman (recording):  
 Yeah. Well, the ozone hole will begin to go away sometime, as I mentioned earlier, sometime in the middle of the next century, 2050, 2070 or so.
 
-[00:11:19] Linda Moulton Howe:  
+[00:11:19] Linda Moulton Howe (recording):  
 Actually, we won't have big losses over the Arctic and the Antarctic by then if everything continues to heal as it is now.
 
 [00:11:28] Paul Newman (recording):  
@@ -100,7 +100,7 @@ Global warming.
 [00:11:43] Paul Newman (recording):  
 That's right.
 
-[00:11:44] Linda Moulton Howe:  
+[00:11:44] Linda Moulton Howe (recording):  
 So in summary, we are in a time in which the Arctic and the Antarctic holes could actually continue to be worse over the next few years before they get better, depending upon what does happen with global warming and its relationship to ozone deterioration, but that in approximately 50 or 60 years, if all else continues to heal in the ozone, we could be back to early 1970 levels.
 
 [00:12:14] Paul Newman (recording):  
@@ -112,7 +112,7 @@ In addition to global warming making the stratosphere colder and ozone holes big
 [00:13:45] Sydney Levitus (recording):  
 Well, one of the major surprises that of the total increase of heat content over the last 40 years, half of it is coming from depths below 300 meters or approximately 1,000 feet. This was really unexpected that these changes from the from this region of the ocean would be so large, and it really changes our thinking. We have to now consider the deep ocean to be much more active on periods of 40 years or so than we had ever previously thought. Another surprise was just the extreme state in which the North Atlantic has gone into during the past several years, particularly in 1998. There was a warming in the subtropical North Atlantic that really exceeded anything we expected based on all the historical data we had. So, you know, we know the atmosphere has become extremely warm, and parts of the ocean have also become extremely warm. And this was the degree to which became warm in the North Atlantic really surprised us.
 
-[00:14:59] Linda Moulton Howe:  
+[00:14:59] Linda Moulton Howe (recording):  
 And the implications of this would be in relationship to the whole question: Are we in a serious global warming that's related to greenhouse gases? What does this new data say about that question?
 
 [00:15:13] Sydney Levitus (recording):  
@@ -139,13 +139,13 @@ And that the missing heat is trapped in the ocean.
 [00:27:30] Sydney Levitus (recording):  
 It's there in the oceans, but it's quite possible the oceans are starting to give some of that up. This has been happening in the northern North Atlantic since 1971, but it's very difficult for us separate out natural variability from what we call human-induced or anthropogenic effects.
 
-[00:27:52] Linda Moulton Howe:  
+[00:27:52] Linda Moulton Howe (recording):  
 But isn't this new data that you have gathered in the last seven years really piling up on the side that something really outside of statistical abnormalities in the Earth changes is beginning to happen? If a thousand feet down the oceans have warmed up almost half a degree.
 
 [00:28:13] Sydney Levitus (recording):  
 Well, that's a very good point, and the evidence is pointing towards, in my view, towards human-induced effects. But we have acquired these data, publish these results, and we will be doing much more work with these data in order to sort out the effects of natural variability versus human induced changes. And personally, I believe that we're seeing human induced changes in the atmosphere and the ocean. But I'm being somewhat conservative because I think we need more time to examine the data. We need to keep building better databases. But I don't believe the results are going to change. I think we're going to see there is a preponderance of evidence now that we're seeing a human induced warming.
 
-[00:29:12] Linda Moulton Howe:  
+[00:29:12] Linda Moulton Howe (recording):  
 Would the recent breakoff on the Ross Ice Shelf in the Antarctic. It was a huge block of ice, twice the size of the state of Delaware. Would that be related in any way to ocean warming?
 
 [00:29:28] Sydney Levitus (recording):  
@@ -157,7 +157,7 @@ Islands are going under in the Pacific.
 [00:30:45] Sydney Levitus (recording):  
 Yeah, yeah, and in some coastal areas, the subsidence. There's not only sea level rising, but in some areas like the northeast part of North America, the land is sinking. It's still showing changes due to the melting away of the continental ice caps that were at a maximum 18,000 years ago. So locally, you can have not only changes due to global sea level rise, but another sea level rise due to land subsidence.
 
-[00:31:21] Linda Moulton Howe:  
+[00:31:21] Linda Moulton Howe (recording):  
 You've got two things going on: land could be sinking while the oceans are rising.
 
 [00:31:25] Sydney Levitus (recording):  
@@ -293,7 +293,7 @@ Hi, Art. Yeah, when I was talking with Dr. Shindell, who is an associate researc
 [01:01:06] Drew Shindell (recording):  
 As we see a trend towards colder and colder stratospheres, we expect, and we seem to be seeing over the past two decades or so, a trend towards increasing westerly winds near the surface in the winter time. And what this, what effect this has, is it actually to during the winter warmer temperatures over the continent because the oceans are relatively warm compared to the land. And as we get increasing westerly winds, you get warm air from the Pacific blowing over North America, and warm air from the Atlantic blowing over Eurasia. So we actually expect a continued trend towards warmer and warmer temperatures over the continent during the winter time, and that's actually been kind of what we've been seeing. So during the 1990s, we've seen you know there's still a lot of variability. Occasionally we'll get a lot of snow, but typically winters have been very very warm. And for the lower forty-eight states in the U.S., we've had three of the warmest winters on record, including the warmest winter on record during the 1990s. So it looks like we could expect, as the stratosphere continues to cool from global warming, more and more of this, and we'll have more and more years with less snow and warmer temperatures during the winter.
 
-[01:02:41] Linda Moulton Howe:  
+[01:02:41] Linda Moulton Howe (recording):  
 Is there any hypothesis that eventually, with this disparity in temperature between the stratosphere and the lower latitudes that are warmer, that it could actually kick in to gear some kind of an effort to balance out the stratosphere and the lower, causing some huge abrupt change in global weather.
 
 [01:03:06] Drew Shindell (recording):  
@@ -301,7 +301,7 @@ Well, I'm not sure that the atmosphere would respond in that way, or that anybod
 
 But one thing that's quite interesting is with this increase in westerly winds at the surface, you tend to bring colder air coming off of North America into the North Atlantic, and you tend to speed up the strength of the ocean gyre in the Arctic Ocean. So this is a circular circumpolar circulation that flows around the Arctic Ocean counterclockwise and is driven by the westerly winds. So if you speed up the westerly winds, the circulation increases, and what this does is it tends to increase the flow of Arctic ice out in between Greenland and Scandinavia, which is really the only big outlet out of the Arctic Ocean, and this tends to bring fresh water into the North Atlantic. This is also something that's been very striking in observations over the past several decades. Is from submarine measurements from the '50s and more recently in the '90s. If we compare those two, it looks like we've lost about 40 percent of the Arctic ice. So a huge change in the amount of ice that's still present in the Arctic Ocean. But as this comes out into the North Atlantic, it can change ocean circulation, and the ocean circulation has a really profound effect on climate. All you have to do is look at something like the difference between the climate in New York City and the climate in southern Italy, which is about the same latitude, and Europe is much, much warmer because ocean circulation brings up a lot of heat to the northern latitudes. And the same thing if you look at the western coast of the United States. New York is about the same latitude as the Oregon California border. It certainly doesn't get nearly the cold weather that New York does. And this is again, it's related to the ocean circulation. So if we can shut off the ocean circulation in to some extent by bringing out a lot of fresh ice, fresh water ice from the Arctic, we could have a profound effect on climate. And without the ocean circulation, again, if you just look at things at the same latitude, Moscow is about the same latitude as Scotland, and Moscow certainly has much more severe winters. So if we shut off this ocean, this warming Western Europe, we expect that that could plunge into a really, really cold time, and the same type of thing could happen in the western part of North America, with Seattle suddenly starting to look like other cities at the same latitude. Like Buffalo. Right, and even quite a bit farther north than Buffalo, so it could get really cold if something like that were to happen. Again, it's a little bit counterintuitive when we think of global warming as making everything warmer. But the ocean circulation plays just has such enormous power that if we change that to some extent, we can throw everything off. And while the whole planet may be getting warmer by half a degree, if suddenly the ocean circulation changes temperatures by 20 degrees, then global warming becomes actually a small worry. These type of things, these big circulation changes, could just have a huge impact.
 
-[01:07:18] Linda Moulton Howe:  
+[01:07:18] Linda Moulton Howe (recording):  
 Yeah, because if Europe and the Western United States suddenly got very cold within a few years, it would affect growing seasons and the economy and everything very rapidly.
 
 [01:07:30] Drew Shindell (recording):  
