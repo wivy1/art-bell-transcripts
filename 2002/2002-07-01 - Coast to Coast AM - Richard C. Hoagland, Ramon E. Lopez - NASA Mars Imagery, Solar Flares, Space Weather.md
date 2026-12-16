@@ -1328,10 +1328,10 @@ That is right. That is where people will start to look for space weather as ther
 How frequently does that happen now?
 
 [01:41:40] Ramon E. Lopez:  
-I'm not really sure. And do they
+I'm not really sure.
 
 [01:41:42] Art Bell:  
-Actually tell the people that's the reason?
+And do they actually tell the people that's the reason?
 
 [01:41:45] Ramon E. Lopez:  
 No, they don't tell them that. They say that they give them some other reason.
