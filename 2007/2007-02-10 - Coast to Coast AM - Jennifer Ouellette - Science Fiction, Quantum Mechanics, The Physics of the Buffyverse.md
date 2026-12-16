@@ -377,7 +377,7 @@ In that case, he wouldn't be. Did he really retire?
 Yes,
 
 [00:35:17] Art Bell:  
-Phil Hendrie retired. I had no idea.
+Phil Hendrie retired? I had no idea.
 
 [00:35:20] Caller 7:  
 Yeah, he the Premiere wouldn't give him the money that he wanted, and he tried to go into television, and I don't think that's working for him. But maybe he'll come back. He called George one night. George had Richard C. Hoagland on.
@@ -1003,7 +1003,7 @@ Okay. I'll.
 When we're talking about probabilities and odds, that's the kind of probabilities we're talking about. So I'm not losing a lot of sleep over the mini black hole.
 
 [01:22:53] Art Bell:  
-All right. Well, I, maybe I saw The Stand too recently. Have you?
+All right. Well, I, maybe I saw The Stand too recently. Have you seen that?
 
 [01:22:57] Jennifer Ouellette:  
 I'm not familiar with The Stand. Everyone I know raves about it.
