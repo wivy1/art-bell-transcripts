@@ -317,7 +317,7 @@ Well, not. I mean, there's many things that have not been on television, and it'
 Oh, that's [unclear]. Amazing. I know why.
 
 [00:30:00] Mark Burnett:  
-Well, because we have a very wide, even that our ratings are not as high, our viewership numbers are greater. We tend to have children, parents, and grandparents communally around the same television. It's a communal appointment television experience.
+Well, because we have a very wide, even though our ratings are not as high, our viewership numbers are greater. We tend to have children, parents, and grandparents communally around the same television. It's a communal appointment television experience.
 
 [00:30:16] Art Bell:  
 Right, right.
