@@ -529,7 +529,13 @@ It was a document in regards to that Alex Pezarro, George Hathaway, Norman Hatha
 Okay.
 
 [00:28:37] John Hutchison:  
-This is a four-page document witnessed by an attorney. And after that, I moved from that location in Lynn Valley to yet another location, and the U.S. government then got involved. The U.S. government? Oh yeah, they got involved at that time. Colonel John B. Alexander was part of the team.
+This is a four-page document witnessed by an attorney. And after that, I moved from that location in Lynn Valley to yet another location, and the U.S. government then got involved.
+
+[00:28:52] Art Bell:  
+The U.S. government?
+
+[00:28:54] John Hutchison:  
+Oh yeah, they got involved at that time. Colonel John B. Alexander was part of the team.
 
 [00:29:03] Art Bell:  
 Oh, I am a friend of Colonel Alexander.
