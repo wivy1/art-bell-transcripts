@@ -265,7 +265,7 @@ Yeah. Well, exactly. I've got two basic questions.
 Sure.
 
 [00:23:49] Caller 1 (Jeff):  
-One. One's just a personal thing. I mean, since I talked to you, I don't remember if you remember if you remember what I talked about. But I asked you about one of the main characters, J.T. Walsh, and you told me how long he was so I expect he will not be one of the people. That's anyway. Second question: What about Sci-Fi Channel?
+One. One's just a personal thing. I mean, since I talked to you, I don't remember if you remember if you remember what I talked about. But I asked you about one of the main characters, J.T. Walsh, and you told me how long he was on, so I expect he will not be one of the people. That's anyway. Second question: What about Sci-Fi Channel?
 
 [00:24:06] Bryce Zabel:  
 Well, Sci-Fi Channel is an excellent idea, and in fact, USA, which is the parent company of the Sci-Fi Channel, was very interested in Dark Skies from the beginning. And we had a meeting a couple of months ago with them about them purchasing Dark Skies as their first original TV series. And the only problem with that right now is, as I understand it, there's kind of a lawsuit going on as to whether they're in business with Paramount or Universal. It's very complicated. I don't quite understand it, but the checkbooks aren't out. And the other problem is the Sci-Fi Channel doesn't have a lot of money for their original programming, so a deal needs to be struck. But people are talking about it. In fact, you'll notice that the Sci-Fi Channel address is one of the ones we're putting out because I think a couple of thousand letters sitting on their desks may cause them to get their checkbooks out and write one. Well,
