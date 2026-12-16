@@ -870,23 +870,14 @@ Now. No, I mean about your regressions, your stories. Did you get the impression
 [00:58:42] Michelle LaVigne:  
 Oh yeah, and and through the regression and and I keep in touch with John to this day. I attend his support group meetings. I work with Pierre. I send them an awful lot of referrals. I speak to them on the phone often. I went to their Christmas party. He really doesn't treat me like I'm a crackpot. He treats me with respect. He asked me he when he has different things. As a matter of fact, the film of some interviews he did in South Africa, he asked me to view them. I have to qualify that by saying not just me. There were several people there,
 
-[00:59:11] Caller 1 (Bonnie):  
-But
-
 [00:59:11] Michelle LaVigne:  
-I I feel that John has always treated me with respect, and that if I were a crackpot, in John's eyes, that he probably would have let me go the way of several other people who have come into
-
-[00:59:23] Michelle LaVigne:  
-His company.
+But I I feel that John has always treated me with respect, and that if I were a crackpot, in John's eyes, that he probably would have let me go the way of several other people who have come into his company.
 
 [00:59:24] Art Bell:  
 You know, I'm sure. All right, with that in mind.
 
-[00:59:26] Unknown Speaker 13:  
-But
-
 [00:59:26] Michelle LaVigne:  
-I really, honestly, at this point, I, I'm so beyond the point of worrying if people think I'm a crackpot or not.
+But I really, honestly, at this point, I, I'm so beyond the point of worrying if people think I'm a crackpot or not.
 
 [00:59:34] Art Bell:  
 I understand.
@@ -996,7 +987,7 @@ Far as the gender makeup goes, yes, I've taught classes with mixed genders in th
 [01:04:33] Art Bell:  
 Okay.
 
-[01:04:34] Unknown Speaker 14:  
+[01:04:34] Unknown Speaker 13:  
 I've
 
 [01:04:35] Michelle LaVigne:  
@@ -1071,7 +1062,7 @@ Right. I'm sure.
 [01:09:41] Michelle LaVigne:  
 I probably couldn't hum the A above high C very very well. When I had been doing it, I have a piano. When I had been doing it, I practiced for several days against the piano. As a matter of fact, when when I actually was trying it and it didn't work, I changed the key, the pitch of the key, a couple of times in case I am stone, yeah, stone deaf or something or tone
 
-[01:10:02] Unknown Speaker 15:  
+[01:10:02] Unknown Speaker 14:  
 Stone
 
 [01:10:02] Art Bell:  
@@ -1344,7 +1335,7 @@ Huh. Is impregnation always? Do you think an antiseptic sort of medical procedur
 [01:25:44] Michelle LaVigne:  
 Well, first off, I'd like to separate the nakedness from the sex, okay? Because there is sex involved in some of the procedures. Often, abductees have their clothes removed, but it's not like orgy time, okay? It doesn't really connect. I mean, if you're naked and scared, you're not going to be
 
-[01:26:03] Unknown Speaker 16:  
+[01:26:03] Unknown Speaker 15:  
 Naked
 
 [01:26:04] Art Bell:  
@@ -1455,7 +1446,7 @@ In other
 [01:29:39] Caller 9 (Larry):  
 Words,
 
-[01:29:39] Unknown Speaker 17:  
+[01:29:39] Unknown Speaker 16:  
 In other words,
 
 [01:29:39] Art Bell:  
@@ -1539,7 +1530,7 @@ Oh, that was a great one. Yes, of course I do. In other words, Michelle, are we 
 [01:31:47] Michelle LaVigne:  
 Well, if you believe what they're telling you, if you believe what they're telling a lot of abductees, then the answer to that would be yes. Basically, the way it was laid out to me is that only things that are eternal are real, and I don't mean just linearly in time eternal, but I mean things that are that are well. Basically, if it has even even linear sense, if it has an ending in any direction, then it has a beginning in that same direction.
 
-[01:32:14] Unknown Speaker 18:  
+[01:32:14] Unknown Speaker 17:  
 Isn't
 
 [01:32:18] Michelle LaVigne:  
@@ -1560,7 +1551,7 @@ Good evening, Arthur.
 [01:33:32] Art Bell:  
 Good evening to you. Where are you,
 
-[01:33:33] Unknown Speaker 19:  
+[01:33:33] Unknown Speaker 18:  
 Michelle?
 
 [01:33:35] Caller 11 (Mitch, the Magic Christian):  
@@ -1711,5 +1702,5 @@ Thank you, Art. Bye, bye.
 [01:39:54] Art Bell:  
 Take care. That's it, folks. We are out of time. Again, my special edition book, one eight hundred eight six four seven nine nine one, from an area near Dreamland in the Pacific Southwest. I'm Art Bell. Actually, the High Desert. Good night. This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. mapped yet. Things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for
 
-[01:40:38] Unknown Speaker 20:  
+[01:40:38] Unknown Speaker 19:  
 Dreamland.
