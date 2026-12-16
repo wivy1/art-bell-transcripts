@@ -1107,7 +1107,13 @@ Time is endless.
 All right, time is endless. Thank you. First time caller line, you're on the air with Richard C. Hoagland. Hi.
 
 [01:54:52] Caller 7 (Diane):  
-Hi, this is Diane from California. Hello. Hi. I.
+Hi, this is Diane from California.
+
+[01:54:54] Art Bell:  
+Hello.
+
+[01:54:55] Caller 7 (Diane):  
+Hi. I.
 
 [01:54:59] Art Bell:  
 Turn your radio off, please.
