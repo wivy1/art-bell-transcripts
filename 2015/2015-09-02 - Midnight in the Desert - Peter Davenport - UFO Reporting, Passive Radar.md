@@ -296,10 +296,10 @@ Well, I have not, but the first invention for passive radar was by a British cit
 Okay, well, what we're doing over mountains here is called knife edge refraction. It's a very interesting phenomena, but it exhibits in its use not only reliability, but exactly what I just told you. So we can actually tell you virtually what kind of aircraft is taking off from McCarran. So it does work, folks. I would love to see a practical application set up of what you're talking about, Peter, and see if it really works.
 
 [00:42:43] Peter Davenport:  
-Yeah, well, we've put together an engineering team, and I guess I'm going to share on this program something I've not shared ever before on a broadcast program. I
+Yeah, well, we've put together an engineering team, and I guess I'm going to share on this program something I've not shared ever before on a broadcast program.
 
 [00:42:56] Art Bell:  
-Like that.
+I like that.
 
 [00:42:56] Peter Davenport:  
 A year and a half ago, February second of 2014, I sent a letter to Dr. Jill Tarter at SETI.
