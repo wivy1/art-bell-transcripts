@@ -1961,7 +1961,10 @@ I was wondering, did anyone ever elaborate on the non-canonized books of the Bib
 We have about five people so far. Yes,
 
 [02:36:02] Caller 16:  
-I'm sorry, I turned off the radio. Oh, that's all right.
+I'm sorry, I turned off the radio.
+
+[02:36:04] Art Bell:  
+Oh, that's all right.
 
 [02:36:05] Art Bell:  
 Yeah, that's all right.
