@@ -3055,10 +3055,10 @@ Yeah.
 I had a prediction I was going to make about terrorist activity this month, and I'm a remote viewer trained by Art by Ed Dames.
 
 [02:20:59] Art Bell:  
-Yeah, terrorism in December, you mean, or no?
+Yeah, terrorism in December, you mean, or-
 
 [02:21:02] Caller 49 (David):  
-In January.
+No, in January.
 
 [02:21:04] Art Bell:  
 In January, okay, yes.
