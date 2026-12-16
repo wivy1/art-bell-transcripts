@@ -1612,7 +1612,13 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295, the fir
 Bruce in Winnipeg asks a pretty good question. Now, I've looked at the electronic end of it, and I find no holes. Nothing wrong with this. Too much right with it. But Bruce says, " Hey, there's no proof. Anyone with a tape recorder and too much time on their hands could easily fabricate these recordings. " And that's a very good. Actually, it's the only question. I don't see any technical holes at all. I really don't. So, yes, I suppose they could be fabricated, but for what reason? You know, these two don't. They don't sell anything. That's a problem. They don't. They've been going for years and years, and they're doing it. I, in my opinion, and I've interviewed the fire atom here, just because they're absolutely fascinated with it. Not for, you know, 35 minutes in the sun in front of the public. They don't seem to be doing it for that. They don't have that in them. If you listen carefully to their voices, they're not. That's not what they're all about. I, I'm sorry, but I don't think they're fabricated. We will, nevertheless, ask about that in a moment. A great deal of this is very troubling, and I'll tell you the truth. Ramona told me she said, you know, after that child, I turned it off. I do understand. This is very troubling, and if you're shooting down the highway in an 18-wheeler or something in the middle of the darkness out there and listening to this, frankly, I might not blame you for turning it off either. It's pretty creepy, and since I don't see any electronic holes in the process of what they're doing, the only other possible hole would be what Bruce here suggests-that the whole thing would be fabricated. That you guys are setting this up. How do you respond to that allegation?
 
 [01:51:24] Brendan Cook:  
-Oh, there's a few ways we could do that. First of all, we're not the only ones to do this. Quite true. Been around as we mentioned before for over 60 years. There are groups all over the world who are doing this and getting just as many results as we do. And
+Oh, there's a few ways we could do that. First of all, we're not the only ones to do this.
+
+[01:51:32] Art Bell:  
+Quite true.
+
+[01:51:32] Brendan Cook:  
+This has been around, as we mentioned before, for over 60 years. There are groups all over the world who are doing this and getting just as many results as we do. And
 
 [01:51:43] Art Bell:  
 Oh, it's always asked about groups in Germany. When they do it in Germany, do they get, for the most part, German?
