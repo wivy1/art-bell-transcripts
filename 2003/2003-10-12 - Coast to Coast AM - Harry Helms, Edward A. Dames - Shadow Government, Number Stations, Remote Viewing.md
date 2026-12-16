@@ -948,10 +948,10 @@ And that has been a passion of mine. And the-the fortunate thing about my work i
 Well, there's a lot of subjects I cover on this program that I can't tell you whether true or false or upside down or what. But with regard to UFOs, well, hell, Ed, once you've seen one good and close up, then there's not a lot of wonder. Well, there's a lot of wondering to do, but there's not any wondering about whether they're real anymore because you know they're real and I do. So,
 
 [01:09:51] Edward A. Dames:  
-Well, once we know they're real, that we want the next thing. We want contact. Let's you know. Let's not pussyfoot around here.
+Well, once we know they're real, that we want the next thing. We want contact. Let's you know. Let's not pussyfoot around here. You and I both would love to have contact.
 
-[01:09:57] Art Bell:  
-You and I both would love to have contact. What you mean, we tanto? I thought this one over, and maybe, and maybe not, because I'm not so sure they're friendly. But that's a that's another topic. We'll get to that topic. Right now, let's stick with what we've got here. Right now, information on us has been gathered for thousands of years. I presume that these sightings that we have in our skies are part of that process.
+[01:09:59] Art Bell:  
+What do you mean we, Tonto? I thought this one over, and maybe, and maybe not, because I'm not so sure they're friendly. But that's a that's another topic. We'll get to that topic. Right now, let's stick with what we've got here. Right now, information on us has been gathered for thousands of years. I presume that these sightings that we have in our skies are part of that process.
 
 [01:10:22] Edward A. Dames:  
 I'm not information material. I'm not considering the agency out there, which I think are progenitors, actually, but I'm wondering why they monkey with us. I think we really are the planet of the apes, and and that we are dealing, as far as my team is concerned, with with an intelligence that's far superior to us. You know, hundreds of thousands, if not millions, of years ahead technologically speaking.
