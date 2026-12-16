@@ -1183,10 +1183,10 @@ Right. And this, of course, is the driving force under Vatican II, the Second Va
 Wow.
 
 [01:20:50] Rama P. Coomaraswamy:  
-And this, I go into, as I say, in considerable detail in the destruction of the Christian tradition, giving you just an example. They have virtually destroyed the apostolic succession and the making of bishops, which, of course, means that the priests in the new church are not priests. I
+And this, I go into, as I say, in considerable detail in the destruction of the Christian tradition, giving you just an example. They have virtually destroyed the apostolic succession and the making of bishops, which, of course, means that the priests in the new church are not priests.
 
 [01:21:19] Art Bell:  
-Think you're in big trouble.
+I think you're in big trouble.
 
 [01:21:20] Rama P. Coomaraswamy:  
 I probably am. But as far as I'm concerned, they're simply not priests. And right, I think that this has a lot to do with the increase of evil, because
