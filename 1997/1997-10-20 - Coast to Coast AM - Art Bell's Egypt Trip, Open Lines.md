@@ -42,13 +42,13 @@ When I was in Egypt, I first met with Doctor Zahi Hawass. Doctor Hawass is the d
 
 Now I'm going to let you hear a couple of things. It's really a shame, and I only very occasionally wish I had television because I have video to go with what you're about to hear. What I did was dub the following down from my video camcorder. So let me sort of give you an idea of what you're going to hear. The first is yesterday. You may recall I told you there was a five-ton piece of granite that I saw one man, one man with a sledgehammer, break very precisely in half. I mean it was unbelievable. A guy took a sledgehammer and went to work on a five-ton piece of a granite, pure granite, and split that sucker right in half, like he had, you know, like a knife going through butter. It was amazing. Now I've got the audio from that, and then Zahi comments afterwards. You guys, listen, you know, listen very carefully. But here is just a few days ago, in Egypt. Here's a man going to work on a five-ton piece of granite. Listen carefully to the following. Oh my gosh. He's pounding away on that granite. I didn't think he was going to do it. He's getting ready to split that. Then you'll hear Zahi one.
 
-[00:37:13] Zahi Hawass:  
+[00:37:13] Zahi Hawass (recording):  
 Wow! Wow! That's exactly what they want to show to you. Wow! People always say how the Egyptians can cut stone.
 
 [00:37:27] Art Bell (recording):  
 Yes.
 
-[00:37:28] Zahi Hawass:  
+[00:37:28] Zahi Hawass (recording):  
 That's exactly what they just are the descendants of the ancient Egyptians, and this I tell people if you want to understand how the pyramid was built, come to me and I will show you how it's built. This man cut five tons and it's done in two minutes. How they hold it, we have the same method of the ancient Egyptians to move the stone, and it's you know we have many things to do.
 
 [00:37:55] Art Bell:  
@@ -59,49 +59,49 @@ Now, what I'm going to play for you when we come back from the break is the actu
 [00:41:22] Art Bell:  
 Anyway, that was it. That was Zahi directly in front of me, and you could hear me huffing and puffing. That was a real, a very serious climb. But as Zahi climbed in front of me, he was getting very annoyed, very annoyed with the people in front of him. So I thought I would play that little audio clip, and here is one more. This particular clip, again with everybody huffing and puffing as we're marching all over the place, is right at the side of the Sphinx. At the side of the Sphinx, there is a large hole, which has gone down X number of meters, the Bauval and Hancock. In fact, you will hear Zahi mention Bauval and Hancock, who think that Zahi is hiding something, and he mentions Bauval and Hancock, and this claim says there's absolutely, absolutely nothing down here. So here's that audio clip.
 
-[00:42:19] Zahi Hawass:  
+[00:42:19] Zahi Hawass (recording):  
 It opened in 1926 by Monsieur Baraize during the excavation of the site, and I have a slide and a photograph showing people inside the site. Then about a few months ago, a year ago, I announced that we're going to open this up. Then Hancock and Bauval and just look everywhere, they're looking to open because they're going to find something and will hide it. There's nothing there because it has been opened before. It was intact.
 
 [00:42:44] Art Bell (recording):  
 And you will not hide it, huh?
 
-[00:42:46] Zahi Hawass:  
+[00:42:46] Zahi Hawass (recording):  
 How? How would I? And why would I?
 
 [00:42:49] Art Bell (recording):  
 They think maybe you'll sneak it out in the middle of the night, but you won't, will you?
 
-[00:42:54] Zahi Hawass:  
+[00:42:54] Zahi Hawass (recording):  
 What? Give me one reason. But why, if you discover something here, you'll hide it? If you discover something here, all your gold is in there.
 
 [00:43:02] Art Bell (recording):  
 No.
 
-[00:43:04] Zahi Hawass:  
+[00:43:04] Zahi Hawass (recording):  
 What they say doesn't make any sense. Why do you hide it? Why? It would be something to the whole world. There is no reason. You're keeping it here to expose it to the world. They expect it. Yeah.
 
 [00:43:16] Art Bell (recording):  
 What do you think might be down there?
 
-[00:43:19] Zahi Hawass:  
+[00:43:19] Zahi Hawass (recording):  
 In my opinion.
 
 [00:43:20] Art Bell (recording):  
 Your opinion.
 
-[00:43:20] Zahi Hawass:  
+[00:43:20] Zahi Hawass (recording):  
 The mystery of nothing. But to give the people that we hope that something can be done, just to give the people hope.
 
 [00:43:27] Art Bell (recording):  
 Could be true.
 
-[00:43:28] Zahi Hawass:  
+[00:43:28] Zahi Hawass (recording):  
 The people needs hope. But in my opinion, for someone who has studied every piece of sand in this area, I know there is nothing in this except a desert. This is what we do. There is no one single artifact or a piece of sand has been found in the plateau to prove the existence of Atlantis.
 
 [00:43:46] Art Bell (recording):  
 Nothing. That's true. Of Atlantis.
 
-[00:43:47] Zahi Hawass:  
+[00:43:47] Zahi Hawass (recording):  
 All that is covered that you will see up from this moment to the end of your trip is something that's really covered every day. Yeah.
 
 [00:43:57] Art Bell:  
@@ -110,7 +110,7 @@ All right. Well, there you were. That was Zahi at the side of the Sphinx, sugges
 [00:44:36] Art Bell (recording):  
 Well, hello there, everybody. This is Art Bell, and I'm speaking to you from Giza in Egypt, live. It's about 9:35 in the morning here. The sky is blue, and Zahi Hawass is with me. We're talking on a Magellan satellite phone, and I think that this is the first time in history there has ever been a live broadcast from Giza, so I'm very honored to be doing this. And we've been watching the digging going on, and we just watched Zahi Hawass, just Dr. Hawass, just showed us how one man working alone was able to break a block in I would guess about four minutes. And I've got some video of that, which I will bring back with me. It is the most amazing thing you ever saw. So we have come from Athens, Greece, now to where we are at the base of the Great Pyramid. And as I said, I'm with Zahi Hawass. I wanted to say hello to my American audience and tell them what we're up to. This is amazing technology. The telephone that I'm speaking to you on is made by Magellan and it's about the size of a regular telephone or maybe a laptop computer. So we are in the middle of some of the oldest objects in the entire world, using some of the newest technology in the entire world. And I would like to let Zahi Hawass, Dr. Hawass, say hello to my American audience. So here is Dr. Hawass.
 
-[00:46:09] Zahi Hawass:  
+[00:46:09] Zahi Hawass (recording):  
 Hello everybody. I'm very glad to have Art with me here today. And I'm taking him by myself. He's going to enter inside the Great Pyramid, and is going to see with me all the discoveries that we made around the pyramid. And I'm very glad that we'll go back to all of you and tell you what we are doing here. We are guarding these monuments, and we are sure, want to be sure, that everything is safe, the Sphinx and the Great Pyramid is safe because we always believe that this does not belong to Egypt only, but belongs to everyone. I'm glad to talk to all of you. Goodbye.
 
 [00:46:50] Art Bell (recording):  
