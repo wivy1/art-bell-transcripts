@@ -1262,7 +1262,7 @@ Thank you.
 All right, listen. What else would you like to cover before we do that? Before we open lines, I'd love to give the audience a shot at you.
 
 [01:34:32] Edward A. Dames:  
-Oh, great! Well, they can give me their best shot, but before they do, I'd like to I'd like to briefly discuss what we're doing with our international flagship project, the the recovery of L'Oiseau blanc, the White Bird aircraft. This is our flagship project because it it is of interest, great deal of interest to the Europeans, particularly the French, who lost two heroic, heroic airmen when they tried to beat Charles Lindbergh's transatlantic flight and win the Orteig Prize. Mr. Raymond Orteig, in 1927, actually 1926, I believe, offered twenty five thousand dollars to the first person or crew that could make a Paris New York flight or vice versa,
+Oh, great! Well, they can give me their best shot, but before they do, I'd like to I'd like to briefly discuss what we're doing with our international flagship project, the the recovery of L'Oiseau blanc, the White Bird aircraft. This is our flagship project because it it is of interest, great deal of interest to the Europeans, particularly the French, who lost two heroic, heroic airmen when they tried to beat Charles Lindbergh's transatlantic flight and win the Orteig Prize. Mr. Raymond Orteig, in 1927, actually 1926, I believe, offered $25,000 to the first person or crew that could make a Paris New York flight or vice versa,
 
 [01:35:18] Art Bell:  
 Right?
