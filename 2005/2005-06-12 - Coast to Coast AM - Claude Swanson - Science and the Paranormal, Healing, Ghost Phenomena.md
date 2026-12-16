@@ -1039,7 +1039,7 @@ Exactly.
 Absolutely impossible, but correct. And so there is communication taking place. Now that's a crude word, I know.
 
 [01:06:29] Claude Swanson:  
-What's so strange about this form of communication is that it penetrates all barriers, all kinds of shielding. It does not weaken with distance. It can travel. And let me read a quick little quote here from Robert Jahn, who was a former head of the engineering department at Princeton, ran - runs the PEAR lab along with Brenda Dunne at Princeton, that has been one of the pioneering labs in doing research in this area. And his conclusion is all forces known to physics, like gravity, for example, diminish with distance, and no forces in physics operate freely across time like this, meaning the paranormal. It's as if consciousness is somehow able to direct its influence directly across space and time.
+What's so strange about this form of communication is that it penetrates all barriers, all kinds of shielding. It does not weaken with distance. It can travel. And let me read a quick little quote here from Robert Jahn, who was a former head of the engineering department at Princeton, ran - runs the PEAR lab along with Brenda Dunne at Princeton, that has been one of the pioneering labs in doing research in this area. And his conclusion is: "All forces known to physics, like gravity, for example, diminish with distance, and no forces in physics operate freely across time like this," meaning the paranormal. "It's as if consciousness is somehow able to direct its influence directly across space and time."
 
 [01:07:12] Art Bell:  
 That's right.
