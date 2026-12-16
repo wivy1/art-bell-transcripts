@@ -1848,7 +1848,7 @@ I tell you, they would ask me to watch personally. I have been asked to watch pe
 Why not?
 
 [02:28:34] Michael Glickman:  
-I've taken the results of the studied them after the event, but I will not grace them with my presence because I think they are deceivers. I mean, I saw this famous one that so moved Simeon at Cherhill, the eleventh hole, and it's junk. It's a piece of design.
+I've taken the results of the event and studied them after the event, but I will not grace them with my presence because I think they are deceivers. I mean, I saw this famous one that so moved Simeon at Cherhill, the eleventh hole, and it's junk. It's a piece of design.
 
 [02:28:57] Simeon Hein:  
 The Circular magazine called it one of the great circles of all time, and I know local-
