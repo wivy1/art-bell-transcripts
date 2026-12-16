@@ -1160,7 +1160,7 @@ So, if Yellowstone went, would you be concerned in New York?
 Well, definitely. First of all, the volcanic ash is going to go hundreds, thousands of miles, and of course there's going to be mass evacuations. People going to spontaneously get in their SUV and get out of the path as fast as they can. And we're going to be affected all the way in New York, definitely.
 
 [02:25:01] Art Bell:  
-I wouldn't be ideally situated here in Parum, Nevada, would I?
+I wouldn't be ideally situated here in Pahrump, Nevada, would I?
 
 [02:25:05] Michio Kaku:  
 Well, it depends on which way the wind blows. But yeah, there could be a lot of chaos in the very heartland of America.
@@ -1289,7 +1289,7 @@ Mister Bell. It's good to hear you back on the radio.
 Oh.
 
 [02:35:41] Caller 4:  
-I am sitting on Highway 285 between Von, New Mexico, heading to Roswell, New Mexico, on the side of the road, and I had to stop to make sure I didn't lose connection.
+I am sitting on Highway 285 between Vaughn, New Mexico, heading to Roswell, New Mexico, on the side of the road, and I had to stop to make sure I didn't lose connection.
 
 [02:35:53] Art Bell:  
 My God, I thought you were someone else. Okay, welcome to the program, and if you have a question, fire away.
