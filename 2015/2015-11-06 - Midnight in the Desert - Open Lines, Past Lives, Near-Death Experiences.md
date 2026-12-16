@@ -53,7 +53,7 @@ Well, it's in regards to last night's show.
 Yes.
 
 [00:13:45] Caller 1:  
-I actually had a question, and I don't know if it's something that you would be willing to answer, but I was wondering if you think that past lives influence your future present life, and if there's signs, like how can you tell if it does?
+I actually had a question, and I don't know if it's something that you would be willing to answer, but I was wondering if you think that past lives influence your future or present life, and if there's signs, like how can you tell if it does?
 
 [00:14:00] Art Bell:  
 Okay. Well, obviously, I'm not the expert, but I think that's what it's all about, hon. That.
@@ -95,7 +95,7 @@ Other than I do like cats, but not as one.
 Yeah. And it's not like when you see one, you anyway. Go ahead.
 
 [00:14:54] Caller 1:  
-No, no, no, no. My husband, he was dying to say hello. If do you mind if I put him on?
+No, no, no, no. My husband, he was dying to say hello. Do you mind if I put him on?
 
 [00:15:00] Art Bell:  
 I don't know. Does he sound pretty good?
@@ -428,7 +428,7 @@ Ah, hello there, Art.
 Undead Quake Guy. How did you come up with a name like that?
 
 [00:32:41] Caller 6 (Undead Quake Guy):  
-Ah, well, it's a bit of moniker that the village up here in Canada gave me. To be honest, I'm extremely talented at an old game called Quake on the PC, and well, it was Halloween, and so I decided to change its undead. Frankly, I've just been asleep for too long, and I forgot to change it.
+Ah, well, it's a bit of moniker that the village up here in Canada gave me. To be honest, I'm extremely talented at an old game called Quake on the PC, and well, it was Halloween, and so I decided to change it to Undead. Frankly, I've just been asleep for too long, and I forgot to change it.
 
 [00:33:00] Art Bell:  
 Well, it makes you distinctive, that's for sure. My daughter was watching Pixels earlier, and I was watching guys play Donkey Kong.
@@ -440,7 +440,7 @@ Ah, yes, a classic, an absolute classic.
 Yes.
 
 [00:33:15] Caller 6 (Undead Quake Guy):  
-I was calling in for two quick things. Wanted to have a little bit discussion about the megastructure.
+I was calling in for two quick things. Wanted to have a little bit of discussion about the megastructure.
 
 [00:33:21] Art Bell:  
 Yes.
@@ -638,7 +638,7 @@ Sorry about that confusion.
 That's what Bluetooth does to a phone, folks. All right, back to matters of love.
 
 [00:41:30] Caller 8 (Jonathan):  
-Okay. That yeah, that's a good learning for me. Yeah, if you empathize with someone, whether it's the empathy of friendship or romantic love, especially when you're a child, sometimes the distinctions between your ego, who you are, and who they are, can be dissolved. You know, especially if the love is really strong, you really identify with that person. So why couldn't it be possible that you know, whether psychically or through remote viewing, that people are doing that? That these people are empathizing with a person in the past, or like you said, there were some people who were parallel, who were living at the same time as them, that you are deeply empathizing with. But it doesn't necessarily follow from that that you are that person. Excuse me.
+Okay. That yeah, that's a good learning for me. Yeah, if you empathize with someone, whether it's the empathy of friendship or romantic love, especially when you're a child, sometimes the distinctions between your ego, who you are, and who they are, can be dissolved. You know, especially if the love is really strong, you really identify with that person. So why couldn't it be possible that you know, whether psychically or through remote viewing, that people are doing, that if people are empathizing with a person in the past, or like you said, there were some people who were parallel, who were living at the same time as them, that you are deeply empathizing with. But it doesn't necessarily follow from that that you are that person. Excuse me.
 
 [00:42:25] Art Bell:  
 Well, yes, I do. Interesting. You know, the program last night really brought all kinds of questions to my mind. We're not done with that man by a long, long shot. I mean, there are so, so many questions. Skype brings somebody named Action.
@@ -1722,7 +1722,7 @@ One of the yeah, and he was the band leader, or he played in the band. I wasn't 
 Kind of like he'd seen you many many times before,
 
 [01:32:39] Caller 24 (Sheila):  
-Correct? And we were there was a respect in his greeting, okay? And I knew that we were on the big band circuit, whatever that was. I knew they were even Chicago. We had been in. We started out in Florida. We went to where was it in the South? Not New Orleans, somewhere in there. And then it came up to Kansas City, Chicago, and we were heading to L.A. At the time, I had a friend who was kind of a older. Well, she was an older lady, and her husband had been a band leader for MGM Grand.
+Correct? And we were there was a respect in his greeting, okay? And I knew that we were on the big band circuit, whatever that was. I knew they were in Chicago. We had been in. We started out in Florida. We went to where was it in the South? Not New Orleans, somewhere in there. And then it came up to Kansas City, Chicago, and we were heading to L.A. At the time, I had a friend who was kind of a older. Well, she was an older lady, and her husband had been a band leader for MGM Grand.
 
 [01:33:21] Art Bell:  
 Okay.
@@ -2454,13 +2454,13 @@ Yes, can you hear me, Art?
 I hear you, sir.
 
 [02:12:49] Caller 38:  
-It was a I guess about eight months ago. I had a strange dream, and in this dream, I was in what I think was a museum, and I saw a whole bunch of I think it was a museum or something built out of someone's home, and I saw a lot of well, I think were African artifacts.
+It was a I guess about eight months ago. I had a strange dream, and in this dream, I was in what I think was a museum, and I saw a whole bunch of I think it was a museum or something built out of someone's home, and I saw a lot of what I think were African artifacts.
 
 [02:13:23] Art Bell:  
 Okay.
 
 [02:13:23] Caller 38:  
-And someone handed me a business card, and on this card was a name that was spelled O N E S I L E, and I'm not quite sure how that's pronounced. And I remember what the building sort of looked like. Not sure what the you know where it was, but after I woke up from that dream, I googled that name, and it's a first name actually, and it appears to be French. And the thing is, is that I found several spellings of that name, including O N E S I L E, as well as O N O N A Z.
+And someone handed me a business card, and on this card was a name that was spelled O N E S I L E, and I'm not quite sure how that's pronounced. And I remember what the building sort of looked like. I'm not sure where it was, but after I woke up from that dream, I googled that name, and it's a first name actually, and it appears to be French. And the thing is, is that I found several spellings of that name, including O N E S I L E, as well as O N O N A Z.
 
 [02:14:32] Art Bell:  
 Okay, sir, where are we going with this?
@@ -2478,7 +2478,7 @@ I had it was something I'd seen in a dream, or heard in a dream that I'd never h
 And when you checked it out,
 
 [02:15:07] Caller 38:  
-So and when I checked it out, I found on `Ancestry.com`, I found I guess it's pronounced Onesile or Onesilé, and I'm not sure what that's all about, but it is in fact it's something I'd only I've only heard for the first time before.
+So and when I checked it out, I found on `ancestry.com`, I found I guess it's pronounced Onesile or Onesilé, and I'm not sure what that's all about, but it is in fact it's something I'd only I've only heard for the first time before.
 
 [02:15:36] Art Bell:  
 I'm afraid I'm all lost.
@@ -2499,7 +2499,7 @@ Got that?
 And I've never heard it in real life. I did not even know it was a name.
 
 [02:15:58] Art Bell:  
-Okay. Now you went to `Ancestry.com` and you found somebody in your family with that name. Is that what you're saying?
+Okay. Now you went to `ancestry.com` and you found somebody in your family with that name. Is that what you're saying?
 
 [02:16:03] Caller 38:  
 Not in my family.
@@ -2523,10 +2523,10 @@ Right, got it.
 Okay. First, I want to compliment you. You're one of the very few hosts that actually say or say your piece about global warming, and I'm very proud of that. I'm very proud of you. Very few people, as you know, conservative talk radio, that this is all a myth. So I applaud.
 
 [02:17:09] Art Bell:  
-Well, that's because most of talk radio is right wing politically.
+Well, that's because most of talk radio is right wing politically. You're kidding me.
 
 [02:17:14] Caller 39 (Joe):  
-Kidding me? I never thought.
+I never thought.
 
 [02:17:16] Art Bell:  
 Come on.
