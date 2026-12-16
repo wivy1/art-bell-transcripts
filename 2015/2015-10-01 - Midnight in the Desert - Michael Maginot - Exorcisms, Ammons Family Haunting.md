@@ -583,7 +583,7 @@ All right, Father, hold it there. It's a natural break point, I guess, or maybe 
 [01:15:19] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. Canadians have created a giant wall that sucks carbon dioxide straight out of the air. Created by the Canadian company Carbon Engineering, this wall could be built to draw carbon dioxide straight out of the air and convert it into fuel.
 
-[01:15:35] Unknown Speaker 1:  
+[01:15:35] Geoffrey Holmes (recording):  
 We're capturing CO2 with it right now, and by the time we get to the outlet here, where these fans pull the air through the contactor, over 80 percent of the CO2 has been removed. We're trapping over 100 kilos of CO2 here every day, and that CO2 gets absorbed into our solution and forms a type of carbonate salt.
 
 [01:15:54] Leo Ashcraft:  
