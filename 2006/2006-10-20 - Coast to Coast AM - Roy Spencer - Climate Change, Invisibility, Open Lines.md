@@ -1937,7 +1937,10 @@ Just great, sir.
 That's great. I've listened to you since, shoot, '91. I think.
 
 [02:15:48] Art Bell:  
-Gosh, I wish people'd stop saying that. I listened to you when I since I've been a baby,
+Gosh, I wish people'd stop saying that.
+
+[02:15:50] Caller 26 (Dan):  
+I listened to you when I since I've been a baby,
 
 [02:15:52] Caller 26 (Dan):  
 And every show has been so interesting. I mean, it's kept me up half the night for years. But I had a question about. I think his name was Oates. He had reverse speech. The guy used to.
