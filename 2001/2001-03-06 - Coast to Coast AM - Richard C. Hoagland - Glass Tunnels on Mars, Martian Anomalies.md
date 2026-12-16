@@ -512,7 +512,7 @@ Oh man, I'm not sure I can make that big a leap. It does. There's certainly you'
 But if you're looking at this as a transportation network, and the reason I was
 
 [00:31:57] Art Bell:  
-You would imagine that, Richard.
+You think you could imagine that, Richard?
 
 [00:31:59] Richard C. Hoagland:  
 Well, but wait, wait, wait, wait, wait. At Cydonia, now we don't have this image up, but if you go to our web and look, you will find it. When Malin took the close-ups of the fort, remember those back last May when he dumped all those new images out?
