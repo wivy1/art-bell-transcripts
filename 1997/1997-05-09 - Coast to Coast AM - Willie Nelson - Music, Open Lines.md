@@ -2776,7 +2776,7 @@ Oh yeah, but anyway, it's kind of funny. The whole thing is, you know, I'm in th
 Yeah, I mean that is a pretty good question. It seems like you're two very, very, very, very different people. So how'd that happen?
 
 [02:08:50] Willie Nelson:  
-I was in London, and I was listening to the radio at about three and four in the morning, and in London at that time, you could only get a couple of stations, and there was a BBC and then there was a BBC and but that was about it. But I heard this guy singing, and I told Connie, I was married to Connie at the time, and I said, Connie, a great singer, and she said, Yeah. And so the next day, she went down and picked up his album because the guy said, Julio Iglesias. I thought I had discovered somebody. I didn't realize the guy had already sold a hundred million albums. But so I call my manager, Mark Rockwell, and I said, See if you can find out anything about Julio Iglesias and if he wants to do a song with me.
+I was in London, and I was listening to the radio at about three and four in the morning, and in London at that time, you could only get a couple of stations, and there was a BBC and then there was a BBC and but that was about it. But I heard this guy singing, and I told Connie, I was married to Connie at the time, and I said, Connie, a great singer, and she said, Yeah. And so the next day, she went down and picked up his album because the guy said, Julio Iglesias. I thought I had discovered somebody. I didn't realize the guy had already sold a hundred million albums. But so I call my manager, Mark Rothbaum, and I said, See if you can find out anything about Julio Iglesias and if he wants to do a song with me.
 
 [02:09:41] Art Bell:  
 Huh.
