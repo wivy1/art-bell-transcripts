@@ -1771,11 +1771,14 @@ No, if it's close by, we'll always go back.
 [01:55:36] Art Bell:  
 Really? Haven't you ever worried that such a decision you could live or die to, you know, regret?
 
-[01:55:45] Brendan Cook:  
-Well, it hasn't happened yet. So, and we've been on plenty investigations where we've been told to get out, and we still go back and have been fine. So, I think
+[01:55:45] Barbara McBeath:  
+Well, it hasn't happened yet. So,
+
+[01:55:47] Brendan Cook:  
+And we've been on plenty investigations where we've been told to get out, and we still go back and have been fine. So,
 
 [01:55:55] Barbara McBeath:  
-People's fear is what would injure them worse than any typical ghost activity.
+I think people's fear is what would injure them worse than any typical ghost activity.
 
 [01:56:04] Art Bell:  
 To you, maybe typical ghost activity, not to me. I mean, when you
