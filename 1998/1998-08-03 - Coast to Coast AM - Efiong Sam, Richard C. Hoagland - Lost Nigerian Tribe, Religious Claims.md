@@ -239,7 +239,7 @@ I'm in southeast Idaho.
 All right.
 
 [00:36:39] Caller 4:  
-Listening to KBNU, I should be anyway, but I'm listening to Kanzz tonight.
+Listening to KBNU, I should be anyway, but I'm listening to KNZZ tonight.
 
 [00:36:44] Art Bell:  
 All right.
@@ -533,7 +533,7 @@ He is among his chosen people. These people, the Calabar people in Nigeria, thes
 What is the name of this tribe?
 
 [00:59:24] Efiong Sam:  
-These tribes comprise of the Calaba, the Calabarians.
+These tribes comprise of the Calabar, the Calabarians.
 
 [00:59:33] Art Bell:  
 Calabarians.
@@ -629,10 +629,10 @@ Ooh, people get so angry. You should read some of the facts I have here. Present
 We are talking now about two tribes, lost tribes. I believe we're talking about lost tribes of Israel, the Canaanites and the Edomites. I believe my guest is Nigerian Efiong Sam, and he says, God is here on Earth and now alive, and he is in one of these tribes. Is he in the Calabarians or the Edomites?
 
 [01:08:26] Efiong Sam:  
-Oh, he's at Calaba.
+Oh, he's at Calabar.
 
 [01:08:29] Art Bell:  
-Oh, Calaba, right?
+Oh, Calabar, right?
 
 [01:08:30] Efiong Sam:  
 The people at the Edomites who are up north a little bit.
