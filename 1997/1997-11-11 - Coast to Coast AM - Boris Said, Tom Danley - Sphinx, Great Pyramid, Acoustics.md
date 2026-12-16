@@ -2072,7 +2072,13 @@ Hi, Art. This is Mike in KF Country.
 Yes, sir.
 
 [03:25:46] Caller 21 (Mike):  
-It seems like years ago. I remember hearing Dr. Gene Scott mention that at the bottom of the descending passageway in the Great Pyramid, there was a bottomless pit that they'd never found the bottom to. Not that I know of. I was wondering if your guest would have any clues to that.
+It seems like years ago. I remember hearing Dr. Gene Scott mention that at the bottom of the descending passageway in the Great Pyramid, there was a bottomless pit that they'd never found the bottom to.
+
+[03:25:59] Art Bell:  
+Not that I know of.
+
+[03:26:00] Caller 21 (Mike):  
+I was wondering if your guest would have any clues to that.
 
 [03:26:04] Art Bell:  
 All right, I don't know anything about a bottomless pit, Boris.
