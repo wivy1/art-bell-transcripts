@@ -916,10 +916,10 @@ Along comes the friendly garden snake who enlightens her. Mm-hmm. And when the o
 He ratted her out.
 
 [01:30:03] Caller 10 (Deborah):  
-Of course,
+Of course, he ratted her out.
 
 [01:30:03] Art Bell:  
-He ratted her out. But at that time, there was no other choice. I mean, she was the only one there. What did he have to rat out?
+But at that time, there was no other choice. I mean, she was the only one there. What did he have to rat out?
 
 [01:30:11] Caller 10 (Deborah):  
 Well,
