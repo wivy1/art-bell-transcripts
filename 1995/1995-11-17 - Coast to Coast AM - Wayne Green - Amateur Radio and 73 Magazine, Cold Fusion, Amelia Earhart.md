@@ -367,19 +367,13 @@ Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295.
 Wayne Green, publisher of 73 magazine, not QST. Boy, that was mean. Is my guest, and he's kind of a wild man. We'll get back to him in just moment. In just a moment, you'll understand how truly cruel I was to Wayne with that open that I gave him, that introduction I gave him, because I want to ask him, Wayne, what are the current classes of ham licenses that you can get?
 
 [00:21:39] Wayne Green:  
-Well, we start off with the novice license, which is dirt simple to get, and the technician license, and that is a no-code license. The novice license requires you to be able to demonstrate that you can copy code at five words a minute,
-
-[00:21:56] Art Bell:  
-Which is about
-
-[00:21:56] Wayne Green:  
-So pathetically slow.
+Well, we start off with the novice license, which is dirt simple to get, and the technician license, and that is a no-code license. The novice license requires you to be able to demonstrate that you can copy code at five words a minute, which is about so pathetically slow.
 
 [00:21:58] Art Bell:  
-Yeah, I
+Yeah.
 
 [00:21:58] Wayne Green:  
-Have a booklet that I put out on how to learn the code so that you can pass the test in one hour.
+I have a booklet that I put out on how to learn the code so that you can pass the test in one hour.
 
 [00:22:05] Art Bell:  
 Literally, as soon as you memorize it, you can pass it.
