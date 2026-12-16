@@ -1011,7 +1011,7 @@ Hey, Art, it's been a long time getting a hold of you. It's like winning the lot
 Good to have you.
 
 [02:01:03] Caller 22 (Mark):  
-Yeah, you know, I've got a best day and worst day story, but I'd like to say that the story about your dad that you told is is the best story I've heard. And I've been with you since back in Kope FM when I think you had about a hundred stations, and every time a new one came on, you'd talk about it.
+Yeah, you know, I've got a best day and worst day story, but I'd like to say that the story about your dad that you told is is the best story I've heard. And I've been with you since back in KOPE-FM when I think you had about a hundred stations, and every time a new one came on, you'd talk about it.
 
 [02:01:24] Art Bell:  
 You betcha.
