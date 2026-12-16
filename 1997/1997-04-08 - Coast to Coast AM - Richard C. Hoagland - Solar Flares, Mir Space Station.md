@@ -311,13 +311,7 @@ I think the folks in the know know exactly how harmful, and they're not telling 
 It absolutely was amazing. I mean, at eighteen past the hour, they forecast twenty-four hours ahead, and it's my understanding this is due to hit tomorrow, right?
 
 [00:15:42] Richard C. Hoagland:  
-That's right. But
-
-[00:15:42] Art Bell:  
-I
-
-[00:15:42] Richard C. Hoagland:  
-Was in radio.
+That's right. But when I was in radio.
 
 [00:15:43] Art Bell:  
 Not a not a word about it.
