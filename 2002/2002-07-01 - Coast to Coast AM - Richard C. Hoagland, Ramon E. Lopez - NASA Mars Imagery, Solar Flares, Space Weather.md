@@ -1199,10 +1199,10 @@ Yeah, so one of the three guys might have died in two weeks. The other two would
 So it was a little bit of the roll of the dice.
 
 [01:31:09] Ramon E. Lopez:  
-It was, and NASA didn't realize it until they looked at this August 1972 flare. We got a whole chapter on that in our book, *Storms from the Sun*. On that. What
+It was, and NASA didn't realize it until they looked at this August 1972 flare. We got a whole chapter on that in our book, *Storms from the Sun*. On that.
 
 [01:31:19] Art Bell:  
-Made you? What made you decide to write this book anyway?
+What made you? What made you decide to write this book anyway?
 
 [01:31:23] Ramon E. Lopez:  
 Well, I have always been interested in communicating this kind of science to the public at large. there's a tremendous fascination with space, and that's how I got into this business. I mean, I was a kid when the Apollo missions were going on, and and the moon landings made a huge impact on me, and that's why I went into space science. I think it's the responsibility of scientists to communicate to the public because people want to know.
