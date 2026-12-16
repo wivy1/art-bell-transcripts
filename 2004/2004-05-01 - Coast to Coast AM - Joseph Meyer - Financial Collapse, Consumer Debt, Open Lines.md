@@ -572,7 +572,7 @@ Yes.
 Okay. Well, how does this end? I mean, it can't have a happy ending, can it? Because it just, it seems like this cannot continue to be supported.
 
 [00:50:35] Joseph Meyer:  
-No, it cannot be continued to be supported. And I think when you take a look at the average debt load that is out there per household, and that's if you would include in it the mortgage, and if you would include in it certainly other debts, it's about 18,700 per household.
+No, it cannot be continued to be supported. And I think when you take a look at the average debt load that is out there per household, and that's if you would include in it the mortgage, and if you would include in it certainly other debts, it's about $18,700 per household.
 
 [00:50:57] Art Bell:  
 Wow, that's a lot of debt.
