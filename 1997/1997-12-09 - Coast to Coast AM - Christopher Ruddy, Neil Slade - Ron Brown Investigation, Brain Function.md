@@ -1715,7 +1715,13 @@ Yes, I know. I don't. When you break it down to the level of this caller, though
 Yeah, I don't necessarily buy that he's using a higher brain function to cause the other person to lose. You know, if you see it that way, well, you know, okay.
 
 [02:01:27] Art Bell:  
-All right, caller, thank you. I think you made a very good point. I'm buying off on about 80% of what you're saying, Neil. And the only place that I sort of have a problem is that I think it is a power. I think it's every as real as can be. But I do believe that it can be used for purposes that are not as high and moral and ethical as you would hope. Okay. Well, we can agree to disagree. Yep. Wildcard line, you're on the air with Neil Slade. Hello.
+All right, caller, thank you. I think you made a very good point. I'm buying off on about 80% of what you're saying, Neil. And the only place that I sort of have a problem is that I think it is a power. I think it's every as real as can be. But I do believe that it can be used for purposes that are not as high and moral and ethical as you would hope.
+
+[02:01:52] Neil Slade:  
+Okay. Well, we can agree to disagree.
+
+[02:01:55] Art Bell:  
+Yep. Wildcard line, you're on the air with Neil Slade. Hello.
 
 [02:01:58] Caller 2:  
 Hello, Art. Hello, Mr. Slade. Hello. I do. I have a comment and a question, and I'm the one that was in Reno, Art. I saw that.
