@@ -2792,7 +2792,7 @@ This is Pat calling from Farmington, New Mexico.
 Farmington, New Mexico.
 
 [02:38:58] Caller 46 (Pat):  
-Yes, we're listening to you on 1390 K K M.
+Yes, we're listening to you on 1390 KENN.
 
 [02:39:00] Art Bell:  
 All right. Well, listen. What I'd like to give you more time, sir, but the program is ending. And do you know how to do the honors?
