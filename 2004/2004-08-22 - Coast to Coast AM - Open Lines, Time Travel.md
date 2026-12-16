@@ -1513,10 +1513,10 @@ I believe he talked to a George Noory. I believe that was his name.
 That's the information I have. Yes.
 
 [02:06:17] Caller 22:  
-And they told him to go to a public library, try to get in contact. I kind of dissuaded him from that. I said we don't need to do that. Like I said, this is something I think that the people need to know about, and it's come help high time that we all realize that there's life out there elsewhere, a lot of good, and you-
+And they told him to go to a public library, try to get in contact. I kind of dissuaded him from that. I said we don't need to do that. Like I said, this is something I think that the people need to know about, and it's come help high time that we all realize that there's life out there elsewhere, a lot of good.
 
 [02:06:48] Art Bell:  
-Are guarding it.
+And you are guarding it.
 
 [02:06:50] Caller 22:  
 Well, I'm in command of this whole facility.
