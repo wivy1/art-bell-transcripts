@@ -1846,55 +1846,55 @@ Now what? Wait, wait, before you cut up.
 [02:00:53] Art Bell:  
 Call toll free 1-800-618-8255. Now, now you just hit a bunch of touch tones, and I can't let you do that. Well, now he hung up. You can't hit touch tones when you're on the air. Not allowed. West of the Rockies, you're on the air. Hello.
 
-[02:01:10] Caller 24:  
-Hey, Art. This is the Italian style. Long time no hear from you.
+[02:01:10] Caller 24 (Italian Stallion):  
+Hey, Art. This is the Italian Stallion. Long time no hear from you.
 
 [02:01:14] Art Bell:  
 Well, a long time no hear from you, actually.
 
-[02:01:16] Caller 24:  
+[02:01:16] Caller 24 (Italian Stallion):  
 Alrighty. Yeah, I was gonna tell you, you know, this technology thing and all that.
 
 [02:01:22] Art Bell:  
 Yes.
 
-[02:01:23] Caller 24:  
+[02:01:23] Caller 24 (Italian Stallion):  
 Yes. I think what's really ruining, I think at the acceleration where, you know, the technology seems like it's like the quaking. It's accelerating faster and faster.
 
 [02:01:35] Art Bell:  
 Yes.
 
-[02:01:36] Caller 24:  
+[02:01:36] Caller 24 (Italian Stallion):  
 And the amount of technology being presented to us, eventually, I don't think we'll be able to accept. And
 
 [02:01:43] Art Bell:  
 Well, at some point there may be trouble in River City. And the question is, if there is some sort of revolution, anti-technological revolution or catastrophe that occurs, what do you think will come out on the other end?
 
-[02:02:00] Caller 24:  
+[02:02:00] Caller 24 (Italian Stallion):  
 I I really think on the other end.
 
 [02:02:04] Art Bell:  
 Yeah. In other words, it's not going to be the end. There will be survivors of whatever occurs. And so, what kind of system? What kind of government? What kind of structure, social social or economic, will we have on the other side?
 
-[02:02:18] Caller 24:  
+[02:02:18] Caller 24 (Italian Stallion):  
 I believe if when that happens, I believe that's going to be the thousand-year peace that Nostradamus talked about. Because computers, as it is, what scares me about computers, and my aim at computers is that the way we can, there's theft and our ICBMs and and billions of dollars are being stolen through computers and computers. I think are our disaster. I really, I hate computers. I hate people that use them.
 
 [02:02:46] Art Bell:  
 Really,
 
-[02:02:46] Caller 24:  
+[02:02:46] Caller 24 (Italian Stallion):  
 I really believe that computers are are are disasters.
 
 [02:02:52] Art Bell:  
 Why?
 
-[02:02:53] Caller 24:  
+[02:02:53] Caller 24 (Italian Stallion):  
 Because of the way they're all tied into the whole world and how people get on the internet and now you're seeing kids get into this pornography, and
 
 [02:03:02] Art Bell:  
 Do you think the internet is evil?
 
-[02:03:03] Caller 24:  
+[02:03:03] Caller 24 (Italian Stallion):  
 Yes, I do believe. I believe it's evil in its own way. But other than that, you have a good one, Art, and it's good. Good talking to you.
 
 [02:03:14] Art Bell:  
