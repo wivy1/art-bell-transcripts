@@ -376,7 +376,13 @@ What kind of doctor are you?
 I am internal medicine and geriatrics.
 
 [00:42:35] Art Bell:  
-Okay, a medical doctor. Yeah, well, quite clearly. And you've been a doctor for how long?
+Okay.
+
+[00:42:36] T. Lee Baumann:  
+A medical doctor.
+
+[00:42:37] Art Bell:  
+Yeah, well, quite clearly. And you've been a doctor for how long?
 
 [00:42:43] T. Lee Baumann:  
 Oh, let's see. I graduated from medical school in 1976.
