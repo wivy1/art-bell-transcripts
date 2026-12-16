@@ -1811,10 +1811,10 @@ It is, and so you get droughts in some areas and drenched in others.
 There were two other things. I'd heard you talk about chemtrails and contrails for a long time. My girlfriend and I went to Michigan to visit her family. On the way back, we were passing through Cincinnati, Ohio, where Wright-Patterson is
 
 [02:34:30] Art Bell:  
-Right, it's
+Right.
 
 [02:34:32] Caller 19 (Ron):  
-Just about sundown, and I'm looking out of the car window to the west, right, watching this beautiful sunset.
+It's just about sundown, and I'm looking out of the car window to the west, right, watching this beautiful sunset.
 
 [02:34:37] Caller 19 (Ron):  
 And I started looking, and I noticed that some of the clouds were picking up sunlight and reflecting it, and giving a prismatic effect more so than others.
