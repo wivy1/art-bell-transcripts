@@ -1885,7 +1885,7 @@ This was not the condenser mic. This was just a standard external mic that we us
 Everybody left the building. You just left it there for what hours?
 
 [01:47:31] Brendan Cook:  
-Now, actually, we had been outside for I believe forty forty five minutes, and then came in. We were looking around the premises of the building while I was recording in that room. So,
+Now, actually, we had been outside for, I believe, 40, 45 minutes, and then came in. We were looking around the premises of the building while I was recording in that room. So,
 
 [01:47:41] Art Bell:  
 Yeah. Grabbed the laptop, and I guess went home.
