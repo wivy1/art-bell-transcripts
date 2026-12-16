@@ -2146,7 +2146,13 @@ Ah.
 There's just enough planets out there. There's so many planets.
 
 [02:37:02] Art Bell:  
-I know. I. That's why I think my email. They keep telling me I'm a lotto winner. So it must be, huh?
+I know. I.
+
+[02:37:02] Michael Shermer:  
+That's why I think.
+
+[02:37:03] Art Bell:  
+In my email, they keep telling me I'm a lotto winner. So it must be, huh?
 
 [02:37:08] Michael Shermer:  
 There you go.
