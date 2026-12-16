@@ -1109,10 +1109,10 @@ What material did you give them to analyze? Yes.
 Gave them the two photos that were available on the web.
 
 [00:53:17] Art Bell:  
-Do you know who put those up? I did.
+Do you know who put those up?
 
 [00:53:20] Earl Crockett:  
-Yes. Yeah.
+I did. Yes. Yeah.
 
 [00:53:21] Art Bell:  
 I did. I put those photos up. I took the one that Dr. Hainaut sent me, and I took the one provided by Courtney Brown. And we don't know anything about that because he won't tell us. And it seemed rather painfully obvious that in the photograph by Dr. Hainaut, there was nothing behind Hale-Bopp. All the other stars matched perfectly. It was taken obviously from that telescope.
