@@ -8,7 +8,7 @@
 From the High Desert and the Great American Southwest. Good evening or good morning, wherever you may be across this great land of ours, stretching from the Hawaiian and Tahitian island chains out west eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. And in a moment, we're going to tell you a ghost story. There are two gentlemen in West Virginia who are going to tell you what's going on back there right now. Not something that happened in the past. Something going on right now. So all of that directly ahead, and then we'll talk about dreams a little bit later. Because as you know, I've been having some pretty weird ones. We've got a lot to do tonight. So in a moment, we get underway in West Virginia.
 
 [00:01:51] Art Bell:  
-All right, now we're about to go to West Virginia because I received the following, in part, the following email. "My friend Lawrence has an entity or entities now in his house. They touch him. They create chaos at night, but not every night. I've had personally," that's a writer of these facts, "three experiences with it or them myself while watching TV, playing cards, and the first time I visited his house. We're old friends. We go back to grade school together. Only recently got together for motorcycle rides on Sundays," and so without taking you through this secondhand, which you know, there's much more obviously in the email. I called these two gentlemen, and here they are. And I want to be sure it's okay to use your last names before I use them. I have Lawrence with me. Good, good morning, Lawrence.
+All right, now we're about to go to West Virginia because I received the following, in part, the following email. "My friend Lawrence has an entity or entities now in his house. They touch him. They create chaos at night, but not every night. I've had personally," that's a writer of this fax, "three experiences with it or them myself while watching TV, playing cards, and the first time I visited his house. We're old friends. We go back to grade school together. Only recently got together for motorcycle rides on Sundays," and so without taking you through this secondhand, which you know, there's much more obviously in the email. I called these two gentlemen, and here they are. And I want to be sure it's okay to use your last names before I use them. I have Lawrence with me. Good, good morning, Lawrence.
 
 [00:02:52] Lawrence Notts:  
 Yeah, that'll be fine.
@@ -80,7 +80,7 @@ Yes, sir. And
 I sold the timber off of
 
 [00:04:30] Art Bell:  
-Oh, you. So, in other words, you you still own the property, but you allowed them to cut the timber.
+Oh, you. So, in other words, you still own the property, but you allowed them to cut the timber.
 
 [00:04:34] Lawrence Notts:  
 Right.
@@ -338,10 +338,10 @@ Right?
 Then you've got a legitimate shot.
 
 [00:13:28] Sonny Nestor:  
-Right. The next one that he showed me was you had to look very closely, but the the thing was moving over across him, and he was talking.
+Right. The next one that he showed me was you had to look very closely, but the thing was moving over across him, and he was talking.
 
 [00:13:37] Art Bell:  
-Wait a minute! Wait a minute! The entity was
+Wait a minute! Wait a minute! The entity was moving?
 
 [00:13:40] Sonny Nestor:  
 Well, whatever you call it, because it was fuzzy on the film, moving across. And this this man is I've known him for a long time.
@@ -1256,13 +1256,10 @@ I could be wrong, but I think it was around that time. And so, to keep these spi
 Right,
 
 [01:11:32] Lauri Quinn Loewenberg:  
-And she just continued to build and build and build this house with stairs that led nowhere, doorways that would open into nothing.
+And she just continued to build and build and build this house with stairs that led nowhere, doorways that would open into nothing for the rest of her life.
 
 [01:11:39] Art Bell:  
 What was the idea?
-
-[01:11:40] Lauri Quinn Loewenberg:  
-The rest of her life.
 
 [01:11:41] Art Bell:  
 What was the idea? Why was she do why doorways and to nowhere halls to nowhere?
@@ -1394,7 +1391,7 @@ Right. They'll keep coming until they get your attention fully.
 Right.
 
 [01:19:44] Katia Romanoff:  
-Have you dealt with ghosts? Are you telling us?
+Have you dealt with ghosts? Are you telling us that?
 
 [01:19:46] Art Bell:  
 No. I well, I have. I have one situation, and it's interesting. You should mention it. I interviewed this woman. I I don't know if we talked about this on the program. I interviewed a witch. No, she wasn't a witch. That's not fair. The witches will get angry at me. She she was a satanist.
@@ -2038,7 +2035,7 @@ Yeah.
 It would be nice if you could remember the dream, and and deal with it. But it's okay if you don't, because you'll get the same message in another form. That's the beauty of dreams. If you don't get it the first time, it'll come again and again, just like recurring nightmares and recurring dreams. that means we haven't gotten the message.
 
 [02:00:03] Art Bell:  
-Gotcha. All right. Well, anyway, the heck with me. That's enough. That that that I I wanted to get that out, because I guess I wanted to see if other people were experiencing it. I wanted to run it by the two of you. What I want to do next is allow the audience to get in here and say what they want to say. And so that's what we'll do. As he grabs some more dream bummer music, irresistible.
+Gotcha. All right. Well, anyway, the heck with me. That's enough. I wanted to get that out, because I guess I wanted to see if other people were experiencing it. I wanted to run it by the two of you. What I want to do next is allow the audience to get in here and say what they want to say. And so that's what we'll do. As he grabs some more dream bummer music, irresistible.
 
 [02:02:20] Art Bell:  
 Good morning, everybody. We're headed toward open lines in a moment, and I've got some pretty interesting stuff for you. Well, you know, to me that sax has always been like a bit of soul, so I always let it go. Anyway, I do have some interesting items for you, and then open lines directly ahead. Stay right there. All right, I've got a number of comments, and then we're going to open the lines here, and here they come. Number one, I have not, for a long time, paid attention to the political world, and I still don't very much, for a lot of reasons. I used to be a registered. At one time, I was a registered Republican, and I get fed up with them, and so I became something else. I became libertarian, and that's to me the sign of a free thinker, and so it doesn't mean. Some people seem to think it means that I would go out and always vote for the Libertarian candidate. Well, that's bunk. And if that's what the Libertarians think, then they enlisted the wrong guy, or the wrong guy enlisted. Depending on how you want to look at it, my vote will go for the person that I think I have a chance of believing, and that that could be anybody, any party. And as I look at the landscape right now, I like Senator McCain. George Bush W gives me the creepies when I look at him. I get the creeps. I really like McCain. McCain's like a real guy to me. I guess he was a POW, as most of you know. And I don't know. When I listen to him, I just it sounds like the real thing to me. And when I listen to George W., it sounds like his dad to me. And sketchy as that is, those are my feelings about the political situation going on right now. Of course, McCain had a surprise and very big victory in New Hampshire, and now they're really scrapping down in South Carolina. So that's going to be the news through the weekend. Primary coming on Saturday, and it's going to be big news. It'd be interesting to see what occurs. I just wanted to say to those who know that I'm libertarian, if you think that means that I automatically vote that way, you're crazy, and I don't think that's really true of any party affiliation. You know, at least not for me. For some people, I guess when they join a party, they automatically pull the ballot for, you know, the person in that party. That that's not me. Never has been. Never will be. Now, check this out. Associated Press, tonight. Flaw found in Mars lander's design. Pasadena. A flaw in the design of NASA's Mars Polar Lander could have caused its engines cut off prematurely, while the 165 million dollar spacecraft was descending to the surface, said the engineers on Thursday. The glitch is the latest of several possibilities under investigation into why the spacecraft was not made has not made contact since December third. It was supposed to have gently landed. You'll recall to begin a 90 day mission to study Mars climate history. Other scenarios include the possibility that the spacecraft landed on some steep side of a canyon and toppled over, or the radios broke down. You know they don't know. But the late news is that the signals they thought they were getting from the lander have now been apparently ruled out by NASA as lander signals, and it was kind of interesting because you may recall Ed Dames said the lander burned up in the atmosphere, and even on the day that the story came in where they thought they had signals from the lander, Ed Dames said no, no. Remember what I said? It burned up in the atmosphere. Well, guess what? Now it looks like that's an equal possibility at the very least that it may have fallen into a canyon and can't get up. Although that would not account for the lack, of course, of the UHF signals. So the highest likelihood it seems to me now is that it did in fact burn up in the atmosphere. Now, the following is from is just hours old. You may have heard the reference Dr. Katia and Lauri made to our sun. The following is from Space Science News, February 18th. So you can check it out yourself. Subject: A coronal mass ejection heads for Earth. Space Science News for February 18th, 2000. Here comes the sun. A full halo-that's in quotes-full halo coronal mass ejection left the sun yesterday. apparently headed directly for Earth. When the leading edge of the disturbance reaches our planet, February 19th or 20th, it may trigger aurora and other geomagnetic activity. And then they go on to point to the full story. We'll try and get this up for you on the website. I'll pass this link on to Keith here shortly, and we'll get it up on the website. But if true, that certainly is very interesting. So is this, and I talked to Richard Hoagland about this earlier in the day. Reuters News: Sinking water levels have apparently revealed a granite sarcophagus of the ancient Egyptian god Osiris in a 30-meter deep tomb at the Giza pyramids. That, folks, is a quote from Zahi Hawass himself. Osiris, of course, one of the most important gods of ancient Egypt, who, according to mythology, was murdered by his wicked brother Seth. He was buried by Isis, his sister wife, and brought back to life as judge of the dead and ruler of the underworld. Dr. Hawass said the sarcophagus, which he dated 500 B.C. in the New Kingdom was surrounded by the remains of four pillars built in the shape of a hieroglyph called the House of Osiris. The excavation unearthed 3,000-year-old bones and pottery found in the underground water, he said. He said, quote, "I never excavated this shaft because it was always full of water. But when the water went down about a year ago, we began the adventure," he told Reuters. After dirt and most of the remaining water was cleared from the shaft located between the Sphinx and the pyramid, archaeologists found three underground levels with the submerged Osiris sarcophagus at the lowest. "Many people believed there were tunnels going to the Sphinx and another leading to the Great Pyramid, but only when we sent (get this, folks) a young boy into a tunnel in the west wall of the tomb shaft did we find this exciting discovery," according to Dr. Zahi Hawass. And then here's one more item that I really had to get on the air this morning. This is dated February 16th, Auckland, New Zealand, and you can find it if you want on Yahoo News. The headline is, " Global Sea Level Rise to Flood Parts of Tuvalu This Weekend." That's Tuvalu, T-U-V-A-L-U. Check this out. Global warming and the associated sea level rise will threaten residents of Tuvalu this weekend with tides. These are tides now, folks. Forecast to be higher than most of the islands they live on, according to a climate expert Wednesday. Homes, offices, the airport there, all expected to be flooded, underwater. So, what they're saying, scientists are saying, spring tides have been getting steadily higher, causing serious problems. But this month, they will get the highest ever. The island, home to about eleven thousand, the groundwater already has become undrinkable thanks to seawater intrusion. But according to one resident who says it's very hard to live here right now, shortly it apparently is going to be impossible to live there. Now, if global warming had any validity, depending on whether you want to believe in global warming or reject it and just believe in big cycles, when islands begin to disappear under the water, inhabited islands begin to disappear under the water. Then you've got to imagine something real is going on. Has nothing to do with storms or anything else. Simply consistently raising higher and higher tides. Now I will leave it to you because obviously the scientists have no clue, except they feel global warming. That's what they say, and I know a lot of you, for political reasons or reasons of whatever belief, reject the whole concept, which is fine. But you're going to have to make up a good reason for islands beginning to disappear. People who are going to have to begin evacuating islands because they're going to be gone under the water. Just something for you to ponder. First-time caller line, you're on the air. Hi.
@@ -2092,19 +2089,16 @@ Sage advice or sage sage.
 No sage as far as
 
 [02:15:05] Art Bell:  
-Sage plant.
-
-[02:15:05] Unknown Speaker 9:  
-Sage plant,
+Sage plant. Sage plant, huh?
 
 [02:15:05] Caller 1:  
-Huh? Yes.
+Yes.
 
 [02:15:06] Art Bell:  
-All right. Well,
+All right.
 
 [02:15:07] Caller 1:  
-That does help.
+Well, that does help.
 
 [02:15:08] Art Bell:  
 Let's consider that. Pass on then. I think sage wisdom is a good idea too, and the wisdom might be to get the hell out. It is really easy advice to dispense, as you know. We dispassionately, to some degree at least, sit here and we're not in his shoes, in his house, on his land. And so it's easy to say, and for him, understandably, I mean, after all, his mother left, his fiance left, and he's lost a lot of the people, friends that he knew, who will not come round anymore. So I don't know. People make their choices, I guess. You know, wild card line. You're on the air. Hi.
@@ -2196,7 +2190,7 @@ Yeah.
 [02:18:31] Caller 2 (Missing Learjet Tim):  
 Anyways, it was a beautiful summer's day in the middle of the winter, and they had an easy goal. And the guy in charge of the camp decided that it was time to move the camp because it's all about working together and doing what you're told.
 
-[02:18:47] Unknown Speaker 10:  
+[02:18:47] Unknown Speaker 9:  
 Yeah.
 
 [02:18:48] Caller 2 (Missing Learjet Tim):  
@@ -2269,10 +2263,10 @@ Well, no, we were going to the hunting lodge there. Yeah. Driving down the road 
 There may be your basic problem right there.
 
 [02:26:44] Caller 3 (Wolfe):  
-Well, and he thinks of himself as a bit of an armchair, I guess, psychiatrist or whatever. Anyways, he he said, " Will you ever try astral projection?" And I go, " Well, what's that? How do you do it?" So he described, you know, what you do. You know, you leave your body. I go, well, okay. He says, basically, he says, you concentrate, you build a television set in your mind, and you fill in the television screen with what you see in front of you, and then you push yourself into it. Really?
+Well, and he thinks of himself as a bit of an armchair, I guess, psychiatrist or whatever. Anyways, he he said, " Will you ever try astral projection?" And I go, " Well, what's that? How do you do it?" So he described, you know, what you do. You know, you leave your body. I go, well, okay. He says, basically, he says, you concentrate, you build a television set in your mind, and you fill in the television screen with what you see in front of you, and then you push yourself into it.
 
 [02:27:20] Art Bell:  
-And so you riding along, thought, ah, what the heck, and tried it.
+Really? And so you riding along, thought, ah, what the heck, and tried it.
 
 [02:27:25] Caller 3 (Wolfe):  
 Exactly. I do the old Canadian thing. I put the old tube over my head. I concentrate better over my eyes. And I build, you know, the screen of the this old, you know, dash on the truck there.
@@ -2286,7 +2280,7 @@ And the road and everything. And I go, okay, I'm all set.
 [02:27:43] Caller 3 (Wolfe):  
 And then he says, okay, yourself into it." So I pushed. I pushed in. Push forward. It's not working, right? Obviously. So I go, " Okay, well, I'll try pushing back." So next thing you know, what? Pow! I'm out of my body. I'm in the back of the bed of the truck. I go.
 
-[02:28:03] Unknown Speaker 11:  
+[02:28:03] Unknown Speaker 10:  
 Okay. All right.
 
 [02:28:06] Art Bell:  
@@ -2377,10 +2371,10 @@ No, no, no, no. Like I'm going down the road, and I'm just sitting out there in 
 Yeah, exactly. All right, so.
 
 [02:31:09] Caller 3 (Wolfe):  
-I you know I don't have anybody to talk to. I'm just by myself here alone. I
+I you know I don't have anybody to talk to. I'm just by myself here alone.
 
 [02:31:13] Art Bell:  
-Got you. So you're
+I got you. So you're
 
 [02:31:14] Caller 3 (Wolfe):  
 So I wait and I wait, and like I said, everything came back into focus. It was sort of like if you can imagine a good analogy, be like coming out of hyperspace in Star Wars.
@@ -2394,11 +2388,8 @@ Suddenly, you know what I mean?
 [02:31:28] Art Bell:  
 Yes.
 
-[02:31:29] Caller 3 (Wolfe):  
-So
-
 [02:31:30] Art Bell:  
-How did you get back to your body?
+So how did you get back to your body?
 
 [02:31:32] Caller 3 (Wolfe):  
 Well, I figure, okay, everything's cool. All right. Oh, I went down the road a few more miles, and I figure, okay, well, maybe I should start hitting back. So I call it, I call it relaxing. Is that what you do? What that's right?
@@ -2506,7 +2497,7 @@ Oh, let me turn my radio down.
 Okay.
 
 [02:36:54] Caller 5:  
-Okay. Hey, you mentioned about the that event on the sun. I'm not by my computer now. I was there earlier in the evening. You're saying this occurred on the 17th.
+Okay. Hey, you mentioned about the that event on the sun. I'm not by my computer now. I was there earlier in the evening. You're saying this occurred on the 17th?
 
 [02:37:02] Art Bell:  
 The 18th.
@@ -2524,7 +2515,7 @@ Right, because that obviously, when that thing occurred, that X-ray flux, which 
 First blast, yeah,
 
 [02:37:36] Caller 5:  
-Yeah, that thing must have just jumped. You know, you do you remember when the you had that article you were discussing about in May when the solar wind went to minus like ninety eight percent? It dropped.
+Yeah, that thing must have just jumped. You know, you do you remember when the you had that article you were discussing about in May when the solar wind went to minus like 98%? It dropped.
 
 [02:37:47] Art Bell:  
 It almost stopped cold, actually.
@@ -2596,10 +2587,10 @@ Listen, what's your experience? Is it bleed through from somebody else's dream, 
 You think so?
 
 [02:39:55] Caller 6:  
-Yeah, it's probably another member of your soul group, and what's happening is your psyche's reaching out to them for additional psychic energy. So, if it's a contemporary process, you should try to seek that person out so you can pull your psychic energy. In fact, the process is actually called dream sharing, and a lot of the indigenous peoples engage in.
+Yeah, it's probably another member of your soul group, and what's happening is your psyche's reaching out to them for additional psychic energy. So, if it's a contemporary process, you should try to seek that person out so you can pull your psychic energy. In fact, the process is actually called dream sharing, and a lot of the indigenous peoples engage in that.
 
 [02:40:13] Art Bell:  
-There are so many details. Checking this out, I mean, really checking it out. If necessary, getting on a plane and going to check it out would be something I could do, now I haven't decided it's something I'm gonna do.
+There are so many details that checking this out, I mean, really checking it out. If necessary, getting on a plane and going to check it out would be something I could do, now I haven't decided it's something I'm gonna do.
 
 [02:40:26] Caller 6:  
 Uh huh. Well, I would just follow, you know, your feeling about it, your intuition, and if it feels like something you think you should do, it may be happening for a person here. I mean, a purpose. You've got a lot of things going on in your life. You've got a lot of pressures and all, and
@@ -2709,11 +2700,8 @@ Listen, file this report for me right now. Tell everybody good night.
 [02:42:42] Caller 7 (Mike):  
 Yeah, good night, America, and the rest of the world.
 
-[02:42:44] Art Bell:  
-Watch
-
 [02:42:45] Caller 7 (Mike):  
-Out for those blacked out stars.
+Watch out for those blacked out stars.
 
 [02:42:49] Art Bell:  
 Indeed, watch out. All right, folks, for me for this week, that's it. I'm Art Bell from the High Desert, where it's been raining and will again soon, and the sun's coming. Good night.
