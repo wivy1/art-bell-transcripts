@@ -2040,7 +2040,7 @@ Okay, west of the Rockies, you're on the air with James McCanney. Hello.
 Hi, Art. Jeff from San Bernardino, from the land of KFI, the land of KNR. Glad your back is back, and therefore so are you.
 
 [02:42:59] Art Bell:  
-Yes, well, it's wonderful, isn't it? That because KFI, as program director, I'll make a okay, I as program director, encouraged me to do this. They are now, of course, kind of show throughout the weekend.
+Yes, well, it's wonderful, isn't it? That because KFI, as program director, I'll make a okay, I as program director, encouraged me to do this. They are now, of course, carrying the show throughout the weekend.
 
 [02:43:12] Caller 12 (Jeff):  
 Hooray!
