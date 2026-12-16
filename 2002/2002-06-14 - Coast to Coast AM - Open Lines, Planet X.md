@@ -1427,10 +1427,10 @@ At that point, there would be no United States to win or take all?
 Well, well, really. So, you think the the whole concept of our government, which is thought to be so good, would just go right out the door right away?
 
 [01:33:23] Caller 22 (Steve):  
-Well, it's already doing that under peace time. So, what makes you think it wouldn't under a crisis? You know, I have a suggestion. I
+Well, it's already doing that under peace time. So, what makes you think it wouldn't under a crisis? You know, I have a suggestion.
 
 [01:33:29] Art Bell:  
-Have no good argument. I have no good argument for that.
+I have no good argument. I have no good argument for that.
 
 [01:33:32] Caller 22 (Steve):  
 Yeah, I have a suggestion for a show on another open lines. Oh, yeah. We can revisit Y two K, and everybody can look at their local news and their international CNN news and find out what really happened. Because when I read CNN on January second, I find that they're reporting that there were a dozen nuclear power plants that had to shut down worldwide on Y2K night. Yeah, well, there was an emergency. Oh, yeah,
