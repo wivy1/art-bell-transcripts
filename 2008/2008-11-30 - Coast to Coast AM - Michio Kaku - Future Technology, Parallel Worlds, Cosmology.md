@@ -1103,7 +1103,7 @@ Permanently indoors someplace, right? It may come to that again on a scale of mi
 All right, we'll be right back. Here I am, my guest, of course, Professor Michio Kaku, one of the brightest minds in the world right now. His latest book is Physics of the Impossible, and it really is a fascinating read. I've got it right in front of me. Actually, I've been through it now twice. Dr. Kaku, back in a flash. All right, once again, Professor Kaku, and let's go all the way to Walter, all the way to Shenzhen, China, and Walter. Walter, are you really in China?
 
 [02:18:41] Caller 10 (Walter):  
-Yeah, I teach English here in China, which is right across the border from Hong Kong, literally the subways connect to Hong Kong.
+Yeah, I teach English here in Shenzhen, which is right across the border from Hong Kong, literally the subways connect to Hong Kong.
 
 [02:18:48] Art Bell:  
 Been there, I know where it is, and I bet it's really grown since I was there. It's been about oh eight or nine years.
