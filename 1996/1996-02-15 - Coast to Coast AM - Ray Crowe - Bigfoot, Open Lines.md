@@ -1314,10 +1314,10 @@ With you. Then, then I think then Pat Buchanan has no chance because they are go
 All right, but but let me put this plug in for Pat though. On that note, the fact that that Pratt came to came to Buchanan and asked for relief from his position only for a period of time so he could straighten this out and then come back. I heard other people say, "Hey, Pat should have just fired the guy out of hand right now. Get rid of him. It's over with. Let's move on." But see, this is one thing about Pat. I think that I think one of the strongest things he has going for him is that he is an honest guy. And he said tonight, or he said it
 
 [02:10:00] Art Bell:  
-Was, sir. He said it was lies. Pat said what was said about Pratt was lies. And if Pat really felt that, then Pat shouldn't have let Pratt go. Pat should have stood by what he said yesterday. He believes and kept him right there and fought for
+Was, sir. He said it was lies. Pat said what was said about Pratt was lies. And if Pat really felt that, then Pat shouldn't have let Pratt go. Pat should have stood by what he said yesterday. He believes and kept him right there and fought for him.
 
 [02:10:17] Caller 13 (Mark):  
-Him. Well, he did say tonight, though. He said, "Look, he said Larry was standing up for me back in '92, and a lot of other people wouldn't." And he says, "And I'm standing up for him right now." Now, I, you know, maybe well, those
+Well, he did say tonight, though. He said, "Look, he said Larry was standing up for me back in '92, and a lot of other people wouldn't." And he says, "And I'm standing up for him right now." Now, I, you know, maybe well, those
 
 [02:10:29] Art Bell:  
 Are words. Those are words. But the fact is, they
