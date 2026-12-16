@@ -662,7 +662,13 @@ That poor girl's gonna be terrified.
 Boy, it is pretty weird to imagine that's a voice from the other side, and it was pretty loud too. And also, it had a kind of a hollow sound, like you would imagine an audio audio would have in a mausoleum.
 
 [01:01:29] Brendan Cook:  
-It does. There's a bit of an echo. Here's the other thing. You know, we talked about the spirit box and all that earlier.
+It does.
+
+[01:01:30] Jimmy Chunga:  
+There's a bit of an echo.
+
+[01:01:31] Brendan Cook:  
+Here's the other thing. You know, we talked about the spirit box and all that earlier.
 
 [01:01:36] Art Bell:  
 Right.
