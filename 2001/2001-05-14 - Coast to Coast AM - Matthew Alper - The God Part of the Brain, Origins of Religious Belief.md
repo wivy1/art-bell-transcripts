@@ -332,7 +332,7 @@ Or expose them to anything and see where that's affected in the brain. All of a 
 Aside from a damaged person, Mike in Memphis, Tennessee asks a pretty interesting question: If we are, in effect, all hardwired in our brains, how do you explain the people who do not believe in God or an afterlife, and yet the rest of their family does?
 
 [00:45:41] Matthew Alper:  
-Well, it's a very good question. Yes, why? It's why included in my book a chapter called Why Are They Atheists?
+Well, it's a very good question. Yes, why? It's why I included in my book a chapter called "Why Are There Atheists?"
 
 [00:45:47] Art Bell:  
 Right.
