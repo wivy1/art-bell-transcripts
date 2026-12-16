@@ -1262,10 +1262,10 @@ They were threatened with death, boiled in oil by the authorities in order to ex
 All right, caller, thank you. Look, Whitley, here's what I want to say before you respond to that. Why Fatima? Why messages that are held in secret and read by popes, and the word has to leak out? If God wants us to know something really serious is going on. Well, why not make us all aware of it in in a way that God only God could?
 
 [02:01:37] Whitley Strieber:  
-I agree completely. But but if mankind is here to make a choice, a free choice, then the the the question has to remain open.
+I agree completely. But but if mankind is here to make a choice, a free choice, then the the the question has to remain open. Well, otherwise we can't make a free choice.
 
 [02:01:52] Art Bell:  
-Well, otherwise we can't make a free choice. Fine, then then why Fatima? On the other side of the coin, why Fatima? In other words, why influence us at all if we are to be allowed to be our the guides of our own destiny? Then why try and influence us with little hints hither and yon? Either you know, I'm giving you questions that I know you.
+Fine, then then why Fatima? On the other side of the coin, why Fatima? In other words, why influence us at all if we are to be allowed to be our the guides of our own destiny? Then why try and influence us with little hints hither and yon? Either you know, I'm giving you questions that I know you.
 
 [02:02:16] Whitley Strieber:  
 No, I agree with you completely.
