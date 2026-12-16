@@ -424,115 +424,115 @@ All right, thank you.
 [01:32:09] Art Bell:  
 I can tell you what's not being reported. One of the things, anyway, because I had to come straight over my head, it definitely was defying gravity. Now I wonder just what kind of field you've got to generate to take a craft at least 150 feet from one point of a triangle to another and have it defy gravity. What kind of field do you generate to do that? Well, I guess we all wish we knew that, huh? Wildcard Line, you're on the air. Hi.
 
-[01:32:37] Caller 2 (Bob):  
+[01:32:37] Caller 2 (Hollywood Bob):  
 Hello, is that me?
 
 [01:32:38] Art Bell:  
 That's you.
 
-[01:32:40] Caller 2 (Bob):  
+[01:32:40] Caller 2 (Hollywood Bob):  
 Hey, it's Hollywood Bob. I've talked to you a few times. Anyway, welcome back.
 
 [01:32:43] Art Bell:  
 Thank you. Listening, no doubt, on the mighty KFI in Los Angeles.
 
-[01:32:46] Caller 2 (Bob):  
+[01:32:46] Caller 2 (Hollywood Bob):  
 Yep, it's for you. Wave it in. Yeah.
 
 [01:32:50] Art Bell:  
 Oh, that's a monster. You can hear that thing just about anywhere.
 
-[01:32:54] Caller 2 (Bob):  
+[01:32:54] Caller 2 (Hollywood Bob):  
 It sounds great. It's really great.
 
 [01:32:56] Art Bell:  
 Anyway.
 
-[01:32:56] Caller 2 (Bob):  
+[01:32:56] Caller 2 (Hollywood Bob):  
 And you know, it's a really weird thing. I think I know your last caller. I think his name is George. I don't think he said his name. Is the ham operator? Did he say what his name was?
 
 [01:33:03] Art Bell:  
 No.
 
-[01:33:04] Caller 2 (Bob):  
+[01:33:04] Caller 2 (Hollywood Bob):  
 Okay, I think it was George.
 
 [01:33:05] Art Bell:  
 No, George.
 
-[01:33:06] Caller 2 (Bob):  
+[01:33:06] Caller 2 (Hollywood Bob):  
 I work on his repeater, and I'm Robert or Bob, basically.
 
 [01:33:10] Art Bell:  
 It's an awfully small world, then.
 
-[01:33:12] Caller 2 (Bob):  
+[01:33:12] Caller 2 (Hollywood Bob):  
 It's very eerie. Because he works in a radio studio, from what I what he told me. He works in a radio studio. Yes. Yeah. Anyway, about electromagnetic fields and stuff. Back to that. Are you're familiar with the John Hutchison effect of anti gravity using pulse microwave? No. Well, actually, they showed on television. Here, I have a copy of the tape. You should actually acquire one of these tapes.
 
 [01:33:35] Art Bell:  
 Anti gravity using pulse microwave.
 
-[01:33:38] Caller 2 (Bob):  
+[01:33:38] Caller 2 (Hollywood Bob):  
 Yeah, it's the same thing as they're working on anti gravity. What they use is a magnetic field that circles itself and it pulses it, and he actually points this microwave antenna at an object and it will float in the air, and he has it on videotape. That that
 
 [01:33:53] Art Bell:  
 I've got to see.
 
-[01:33:55] Caller 2 (Bob):  
+[01:33:55] Caller 2 (Hollywood Bob):  
 Yeah.
 
 [01:33:56] Art Bell:  
 Oh no, no, wait a minute. Now wait a minute. Was this done over in Scandinavia somewhere?
 
-[01:34:02] Caller 2 (Bob):  
+[01:34:02] Caller 2 (Hollywood Bob):  
 No, no, I think it's done near somewhere near Canada, I believe.
 
 [01:34:06] Art Bell:  
 I may have seen the photographs you're talking about. Yeah. And it appeared to be hovering. It certainly was hovering in midair. They had an object hovering in midair inside a chamber. Is that the one?
 
-[01:34:18] Caller 2 (Bob):  
+[01:34:18] Caller 2 (Hollywood Bob):  
 Yeah. Even ice cream melts upside down. Did you see that?
 
 [01:34:22] Art Bell:  
 Ah, ice cream melts. Why wouldn't ice cream melt upside down normally?
 
-[01:34:28] Caller 2 (Bob):  
+[01:34:28] Caller 2 (Hollywood Bob):  
 Well, well, the ice cream is melted. Usually drips down when there's gravity. When there isn't any gravity.
 
 [01:34:32] Art Bell:  
 Oh, you're saying it drips up?
 
-[01:34:33] Caller 2 (Bob):  
+[01:34:33] Caller 2 (Hollywood Bob):  
 Yeah, it's floating in the air. So I like to see someone try to do that. All right. We could all take a camera turned upside down and watch it the other way around and make it look like it's going the wrong direction, but making ice cream go all different directions-that's a little different.
 
 [01:34:47] Art Bell:  
 Yeah, that's pretty weird. I don't know how long a trip it is from that to a full size craft. Probably a little work to do yet.
 
-[01:34:55] Caller 2 (Bob):  
+[01:34:55] Caller 2 (Hollywood Bob):  
 Yeah, I'm sure those crafts. It's weird. They work on electromagnetic, and people see weird things around, you know, the UFOs or whatever.
 
 [01:35:02] Art Bell:  
 Yeah, I think the best question is the one asked a little while ago: What has not been reported? How far has the research gone that they haven't talked about yet in the press? And the answer to that must be a long way.
 
-[01:35:14] Caller 2 (Bob):  
+[01:35:14] Caller 2 (Hollywood Bob):  
 Yeah, it's strange. Those crafts emit light too, as well. If you've seen it, the light is probably a byproduct of the craft because what they're doing is they're surrounding themselves in a light field, and these vehicles actually have been seen penetrating solid matter. I talked to one of your CI individuals I was on last time, and he got real scared when I brought that up. And you said, is that possible?
 
 [01:35:37] Art Bell:  
 You said penetrate craft penetrating solid matter, like going into mountains, that sort of thing. Right.
 
-[01:35:43] Caller 2 (Bob):  
+[01:35:43] Caller 2 (Hollywood Bob):  
 The craft that was trying to take the one in Roswell, it was halfway embedded in some rock in the ground. And you remember the Philadelphia experiment? People were embedded in metal.
 
 [01:35:52] Art Bell:  
 That's right. That's right. That's exactly right.
 
-[01:35:55] Caller 2 (Bob):  
+[01:35:55] Caller 2 (Hollywood Bob):  
 Exactly. So when you pulse microwaves at a certain frequency and put a, it's like an orbiting field around it.
 
 [01:36:01] Art Bell:  
 Yes.
 
-[01:36:01] Caller 2 (Bob):  
+[01:36:01] Caller 2 (Hollywood Bob):  
 What happens is it separates matter and makes it so you can actually penetrate things.
 
 [01:36:06] Art Bell:  
