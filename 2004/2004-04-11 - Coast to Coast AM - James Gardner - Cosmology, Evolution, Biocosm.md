@@ -1352,7 +1352,7 @@ Very interesting. I have a lot of folks who love the science, the edgy science o
 You want to try to answer that one now?
 
 [01:50:11] James Gardner:  
-I guess basically what I said before, which is that I'm intent upon exploring this as a scientific hypothesis, and that means using the methods of science, sticking within the framework of science. Because I think there's something terribly exciting from purely a scientific perspective to be learned here. This is the this is what you know. This is what Brian Greene, the physicist and superstring theory, he calls it the deepest problem in all of science. Why is the universe life friendly? And I'm determined to push the frontier and try to explore that.
+I guess basically what I said before, which is that I'm intent upon exploring this as a scientific hypothesis, and that means using the methods of science, sticking within the framework of science. Because I think there's something terribly exciting from purely a scientific perspective to be learned here. This is the this is what you know. This is what Brian Greene, the physicist and superstring theory, he calls it the deepest problem in all of science: Why is the universe life-friendly? And I'm determined to push the frontier and try to explore that.
 
 [01:50:48] Art Bell:  
 James, do you think we have immortal souls?
@@ -2168,7 +2168,7 @@ But you only apparently believe that that intelligence will spring from our own 
 Yeah, I think that we're an essential element in the process, but I don't think that I don't think this is the first time around.
 
 [02:42:27] Art Bell:  
-Right. Why do you not think that that will be visited by the originators?
+Right. Why do you not think that we'll be visited by the originators?
 
 [02:42:36] James Gardner:  
 That's possible, but it's also possible that.
