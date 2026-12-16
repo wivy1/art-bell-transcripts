@@ -52,7 +52,7 @@ And in the most accurate computer models that you're working with now, what are 
 [00:08:12] Paul Newman (recording):  
 Well, I mean the implications is that that in the end, what happens to low ozone air is it gets mixed across the northern hemisphere. So mid latitudes, if we have a severe Arctic loss, that low ozone air gets mixed down into the mid latitudes, and it will reduce the amount of ozone in the mid latitudes where we live. And that means that you'll get a slightly increased ultraviolet radiation at the surface. And of course, increased ultraviolet radiation means things like more sun or more severe sunburns, or sunburns take a shorter time to occur, and all the health consequences of increased ultraviolet radiation at the surface. That's what we're principally worried about.
 
-[00:08:56] Linda Moulton Howe:  
+[00:08:56] Linda Moulton Howe (recording):  
 And skin cancer.
 
 [00:08:58] Paul Newman (recording):  
@@ -94,7 +94,7 @@ Actually, we won't have big losses over the Arctic and the Antarctic by then if 
 [00:11:28] Paul Newman (recording):  
 That's right. Now the worry about the Arctic is that the actual recovery of ozone in the Arctic will be delayed by greenhouse-
 
-[00:11:42] Linda Moulton Howe:  
+[00:11:42] Linda Moulton Howe (recording):  
 Global warming.
 
 [00:11:43] Paul Newman (recording):  
