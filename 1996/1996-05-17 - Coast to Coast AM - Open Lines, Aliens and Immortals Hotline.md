@@ -1634,58 +1634,58 @@ Okay. Thanks.
 [01:31:11] Art Bell:  
 All right. Yeah, coming right up. All right, everybody. If you now have a cat on your lap, remove it. Trust me. Trust me. You don't want a cat on your lap when I play this. This sound is guaranteed to absolutely drive any cat totally insane. I believe this. I'm just my own belief. I believe this to be the sound of a cat getting its tail stepped on. At least that's what it sounds like to me. And it's it must be real because this this sound this sound really does freak out cats. I guess they all know it. The dreaded foot on the tail, you know that. I think they all fear. Anyway, they know that sound. I mean, they know that feeling. And so I'm now going to play the cat sound. If you wish, turn your radio up and observe your cat at a safe distance. That's my advice to you. now there of course there's the occasional cat that's lazy as hell and doesn't care, but I assure you the majority of cats go crackers when they hear this. Now what did your cat do? I'll repeat it here in a little while just in case you missed it. But it's you know the people I really feel sorry for, the ones that are listening in bed. You know you know cats love to get get on bed and sleep with you down toward the bottom, and that that sound drives a cat insane, absolutely insane. I've got computers all over the house, and I put that sound. You know, I put it's a wave, and I put it in so that when I go into Windows, it makes that sound, or when I exit Windows, it makes that sound. And I've got, of course, three cats in my household, and they all are slowly becoming, by the day, more neurotic. All right, on my A and E line, you're on the air. Hello.
 
-[01:33:23] Caller 24 (Darvros):  
+[01:33:23] Caller 24 (Davros):  
 Hello, Art Bell.
 
-[01:33:25] Caller 24 (Darvros):  
-This is Darvros from the planet Scaro.
+[01:33:25] Caller 24 (Davros):  
+This is Davros from the planet Skaro.
 
 [01:33:28] Art Bell:  
-Scaro.
+Skaro.
 
-[01:33:29] Caller 24 (Darvros):  
-Scaro.
+[01:33:29] Caller 24 (Davros):  
+Skaro.
 
 [01:33:30] Art Bell:  
 I've got to learn to say it correctly. The planet name, one more time.
 
-[01:33:33] Caller 24 (Darvros):  
-Scaro.
+[01:33:33] Caller 24 (Davros):  
+Skaro.
 
 [01:33:34] Art Bell:  
 Where would that be, roughly?
 
-[01:33:36] Caller 24 (Darvros):  
+[01:33:36] Caller 24 (Davros):  
 It is near Gallifrey.
 
 [01:33:39] Art Bell:  
 That place is it?
 
-[01:33:40] Caller 24 (Darvros):  
+[01:33:40] Caller 24 (Davros):  
 Yes, that place.
 
 [01:33:41] Art Bell:  
 Ah, what? What are you doing here on Earth?
 
-[01:33:44] Caller 24 (Darvros):  
+[01:33:44] Caller 24 (Davros):  
 We are here to establish bases in our battle with the villains, and we shall seek, locate, and exterminate any who interfere with us.
 
 [01:33:54] Art Bell:  
 Isn't that a little warlike?
 
-[01:33:56] Caller 24 (Darvros):  
+[01:33:56] Caller 24 (Davros):  
 Sure enough.
 
 [01:33:57] Art Bell:  
 Somehow, when many of us here on Earth think of you people from elsewhere, we think of you as having transcended our warlike tendencies. Not true, huh?
 
-[01:34:08] Caller 24 (Darvros):  
+[01:34:08] Caller 24 (Davros):  
 Not true. Not true at all. There are plenty of us around, and we are going to be the masters of the universe and take over everything.
 
 [01:34:18] Art Bell:  
 And what will we then be to you?
 
-[01:34:20] Caller 24 (Darvros):  
+[01:34:20] Caller 24 (Davros):  
 Serfs.
 
 [01:34:22] Art Bell:  
