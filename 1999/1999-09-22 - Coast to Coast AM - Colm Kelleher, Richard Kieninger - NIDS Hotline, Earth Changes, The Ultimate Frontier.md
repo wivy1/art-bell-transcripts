@@ -686,8 +686,11 @@ Uh-huh.
 [01:13:58] Richard Kieninger:  
 But and there's only maybe about I think about 1,700 supporters. So, you know, it's a pretty small kind of thing. I mean, that's it's pretty hard to believe.
 
-[01:14:08] Art Bell:  
-I find it hard to believe that such major changes can occur. But, well, again, my question: If May fifth comes and goes, and these things don't occur, or there are not signs of them occurring, how will that affect what you believe?
+[01:14:08] Richard Kieninger:  
+I find it hard to believe that such major changes can occur.
+
+[01:14:14] Art Bell:  
+But, well, again, my question: If May fifth comes and goes, and these things don't occur, or there are not signs of them occurring, how will that affect what you believe?
 
 [01:14:27] Richard Kieninger:  
 Then we didn't need the life raft.
