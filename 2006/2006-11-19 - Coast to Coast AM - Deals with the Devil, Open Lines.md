@@ -1952,7 +1952,7 @@ Is this just now occurring to you, or have you been thinking about this for a lo
 Have been thinking about it. I've been pondering it, and you know, it's
 
 [02:27:06] Art Bell:  
-Not like buying a used car, Vince. I mean, you don't want to make a quick decision on something like this.
+It's not like buying a used car, Vince. I mean, you don't want to make a quick decision on something like this.
 
 [02:27:11] Caller 24 (Vincent):  
 No, I understand that. I have been thinking about it for quite a while.
