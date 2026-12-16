@@ -365,10 +365,10 @@ Okay, well that's fine. You may want to look into it. It's a pretty strange stor
 Sounds interesting. Wow.
 
 [00:35:53] Art Bell:  
-It is. Yes. Is
+It is. Yes.
 
 [00:35:54] Jerry Pournelle:  
-This something more solid than Bigfoot? I mean.
+Is this something more solid than Bigfoot? I mean.
 
 [00:35:57] Art Bell:  
 Oh yes, oh yes. Nobody, nobody has yet caught one, but many, many, many, many hundreds of animals have now been hit.
