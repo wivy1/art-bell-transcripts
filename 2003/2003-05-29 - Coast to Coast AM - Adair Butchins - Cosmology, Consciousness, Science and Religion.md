@@ -475,7 +475,7 @@ So if there is enough matter density in the universe, then space will take the f
 Okay, so the universe then is feedback, and feedback by its nature is infinite.
 
 [00:55:00] Adair Butchins:  
-Well, is that what I'm coming to?
+Well, this is what I'm coming to.
 
 [00:55:02] Art Bell:  
 Is that fair?
