@@ -2499,16 +2499,16 @@ Yeah, I mean, only yeah, I mean, the premiums for that would be insane.
 Everybody has to remember. Everybody knew what Mike was doing. He had been arrested. He had been in jail. He had collected this equipment. Then he had collected donations and money from broadcasting that we did. He had the warehouse, we know about that, and he had the resources to build the stuff he talked about. So we know an awful lot. Granted, there's some we don't know, but we know that much. William, on Skype, you're on the air.
 
 [02:45:16] Caller 16 (William):  
-Roswell Zirkel.
+Roswells, Art Bell.
 
 [02:45:19] Art Bell:  
 Beg pardon?
 
 [02:45:21] Caller 16 (William):  
-Roswell Zirkel.
+Roswells, Art Bell.
 
 [02:45:22] Art Bell:  
-Well, Roswell's right back to you. Thank you.
+Well, Roswells right back to you. Thank you.
 
 [02:45:25] Caller 16 (William):  
 Thank you, sir. Mike, I've got a question for you. Okay. You said when you put your when you put your small animals through, they wound up either east or west. Yep. Was it always the same direction, or was it one or the other?
