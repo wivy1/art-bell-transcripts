@@ -1379,19 +1379,19 @@ Okay, number three. Number three has to do with remote influencing. What is the 
 [01:55:57] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. Yellowstone's ground is so hot right now that the asphalt during the day is turning to soupy mess, according to a park spokesman. Don't stand on the road; your shoes might melt, according to Yellowstone National Park spokesman Dan Hottle. A section of the ground near Old Faithful Geyser became superheated back in June, turning the roadway asphalt to a soupy mess. But rest assured, according to Hottle, there's nothing to worry about. The supervolcano is not going to blow. Park visitors have been warned to stay away from the melting road surface. The road has since been resurfaced. Police are raising alarms about online privacy after they say a hacker sent a 27-year-old Toronto woman intimate photos of herself and her boyfriend watching Netflix from the previous night.
 
-[01:56:46] Unknown Speaker 2:  
+[01:56:46] Davis Carr (recording):  
 It freaks me out. And I know people who actually have put tape over their camera lens on their laptop.
 
 [01:56:52] Leo Ashcraft:  
 Ontario's former privacy commissioner, who now runs the Privacy and Big Data Institute at Ryerson University, calls this case an invasion of privacy and a violation of property rights.
 
-[01:57:03] Unknown Speaker 3:  
+[01:57:03] Ann Cavoukian (recording):  
 Their computer was basically accessed completely inappropriately in an unauthorized manner, and then to add insult to injury, the webcam was used to capture them in very intimate moments.
 
 [01:57:15] Leo Ashcraft:  
 Constable Scott Mills says the best thing you can do is close your laptop after you've used it. Don't just kind of fall asleep with your laptop open and put it over to the side. He said more awareness could help. It's definitely possible that your webcam can get hacked.
 
-[01:57:29] Unknown Speaker 4:  
+[01:57:29] Unknown Speaker 2:  
 Any device that has a webcam, whether it's a laptop, a tablet, or a smartphone, make sure that it has security software on it and that it is constantly being maintained. The reason being, that's how the malware gets onto your system. That's how the hackers are able to take control remotely of your device.
 
 [01:57:46] Leo Ashcraft:  
