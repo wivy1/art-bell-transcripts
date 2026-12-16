@@ -79,13 +79,13 @@ That's right. Well, you know, entrepreneurs do that. anyway, that got me started
 [00:04:44] Art Bell:  
 Right.
 
-Oh, all right. What I guess I would like to do, because we have an audience made up mostly of non-hams, well, we better
+Oh, all right. What I guess I would like to do, because we have an audience made up mostly of non-hams...
 
 [00:04:51] Wayne Green:  
-Tell them what it's about.
+Well, we better tell them what it's about.
 
 [00:04:52] Art Bell:  
-We better tell them what ham radios. If you, when you stand up in front of an audience and address an audience of people who are not hams, and you want to entrance them, you want to interest them, you want to get them going, and tell them why it would be good to pursue a ham license, how do you do it?
+We better tell them what ham radio is about. If you, when you stand up in front of an audience and address an audience of people who are not hams, and you want to entrance them, you want to interest them, you want to get them going, and tell them why it would be good to pursue a ham license, how do you do it?
 
 [00:05:09] Wayne Green:  
 Well, there are several aspects to that. First of all, I try to explain that amateur radio is really a whole bunch of hobbies held together by a license issued by the federal government to use radio frequencies, use our radio spectrum, and amateurs have a whole bunch of different ham bands that we can use, going through from very low frequencies right on up until the micro microwaves. So there is a whole bunch of things we can do with this hobby.
