@@ -1842,7 +1842,7 @@ Yeah.
 [01:29:34] David John Oates:  
 Okay, so there we have a little quick chat, and I want to play a small snippet on me again, sir. My fondest dreams is to see AJ face to face and play him these speech reversals. Okay, and backwards I say, gives him the the ultimate. I'm actually talking to myself. I'm actually using myself in a third person, but gives him the ultimate. That is my fondest dream. Okay. All right. Here it is. It gives me the alphabet.
 
-[01:30:05] Unknown Speaker 3:  
+[01:30:05] Unknown Speaker 3 (recording):  
 Oh. It gives me the alphabet. It gives me the alphabet.
 
 [01:30:10] Art Bell:  
