@@ -376,7 +376,7 @@ Did you ever during this whole process, doubt your own sanity?
 [00:49:33] Betty Andreasson Luca:  
 Yes, yes, very often, Art, because it was so fantastic what I I was going through, and in the very beginning I was very fearful of it. And one of the investigators came to me and said I I wanted to stop because it it seemed like science fiction, and he pleaded with me not to stop because he wasn't supposed to say anything, but much of what I was experiencing was happening to people worldwide, and I had no knowledge of the UFO phenomena at the time.
 
-[00:50:11] Betty Andreasson Luca:  
+[00:50:11] Art Bell:  
 Well, being a devout Christian, I would have guessed that you would have run to your church. Did you do that? Well,
 
 [00:50:16] Betty Andreasson Luca:  
