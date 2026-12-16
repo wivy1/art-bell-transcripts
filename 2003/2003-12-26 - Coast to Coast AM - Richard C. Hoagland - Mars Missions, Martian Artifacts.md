@@ -1865,7 +1865,7 @@ Yes.
 Imagine if the autonomous systems he's creating could be incorporated into a rover, which could be landed at Cydonia, and could literally find the libraries. Plug into the crystals or the CDs or whatever matrix that this data is recorded, and it will likely be underground. Because if you look at the close-ups now we're getting of that area of the D&M, there's an incredible pattern which indicates we're looking at a surface porous structure that is hiding a lot of stuff beneath.
 
 [01:55:52] Art Bell:  
-All of it survived. It had to be underground.
+Well, if it survived, it had to be underground.
 
 [01:55:54] Richard C. Hoagland:  
 The stuff beneath will have survived. The planet is a literal museum, Art. It's kind of like a planetary Smithsonian, because there is no oxygen. There's no oxidation. There's no corrosion. The air is CO2. I mean, the Constitution is protected in a glass case in Washington with CO2.
