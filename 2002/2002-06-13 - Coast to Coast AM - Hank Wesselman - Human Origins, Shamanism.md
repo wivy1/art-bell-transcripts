@@ -1459,9 +1459,9 @@ Really,
 Very good way. And in fact, since that time, I've looked through my anthropology books, and I have found this same silhouette in rock art all over the world, in Barrier Canyon in Utah, in Ontario, in Arizona, in Africa, you see the same tall, sort of humanoid figure. Looks kind of like a guy in a black trench coat, but without any features whatsoever.
 
 [01:32:30] Art Bell:  
-Oh brother, oh brother. Yep. You are describing what thousands of people have now described to me. We got off on this kick. Somebody sent in an email and said, " I'll tell you exactly what he said because it's going to drive." I think with what you're talking about, he said, " You know, Art, for years I've seen what appear to be creatures, but I only catch a tiny glimpse of them in my peripheral vision. You know, I catch the movement, I see the movement, and it began that way. But Art, you know, something's changing because now I'm beginning to see these almost featureless human creatures, just like you described, Professor. But now I can see them straight on.
+Oh brother, oh brother. Yep. You are describing what thousands of people have now described to me. We got off on this kick. Somebody sent in an email and said, I'll tell you exactly what he said because it's going to jive, I think, with what you're talking about. He said, "You know, Art, for years I've seen what appear to be creatures, but I only catch a tiny glimpse of them in my peripheral vision. You know, I catch the movement, I see the movement, and it began that way. But Art, you know, something's changing because now I'm beginning to see these almost featureless human creatures, just like you described, Professor. But now I can see them straight on."
 
-[01:33:14] Hank Wesselman:  
+[01:33:14] Art Bell:  
 That's it.
 
 [01:33:15] Art Bell:  
