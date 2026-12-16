@@ -998,7 +998,7 @@ I am in agreement with that. I figure somebody named Crypto Lord is like really 
 Yeah, remember I emailed you that time about Windows 10. In fact, I've got a good story about Windows 10 for you. Have you ever did you put 10 on your computers yet?
 
 [01:15:26] Art Bell:  
-No, I have not. I have not. I'm not buying into it. I'll tell you why. I had this giant message inviting me once again to Windows 10, telling me that there could be no file left behind or something enticing like that, and I thought cool. And then there was a little thing that said check your system next to it. See if there might be any files left behind." And sure enough, it gave me a little list of files that would be left behind. You get that?
+No, I have not. I have not. I'm not buying into it. I'll tell you why. I had this giant message inviting me once again to Windows 10, telling me that there could be no file left behind or something enticing like that, and I thought cool. And then there was a little thing that said "Check your system" next to it. See if there might be any files left behind. And sure enough, it gave me a little list of files that would be left behind. You get that?
 
 [01:15:58] Caller 13 (Crypto Lord):  
 Uh huh.
