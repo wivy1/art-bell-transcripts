@@ -1019,7 +1019,7 @@ Yes.
 And you think it's a- I guess I'm going to ask you now: Are we evolving into more access, or are we devolving into less access of that area?
 
 [00:57:38] Neil Slade:  
-I don't know. What do you?
+I don't know. What do you think?
 
 [00:57:39] Art Bell:  
 I'm not asking about Neil Slade because I, you know, you know a lot about this. I'm asking about the general population of the world.
