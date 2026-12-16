@@ -1743,10 +1743,10 @@ I wish that our company had policies like that, but you know, the SETI Institute
 I know you. I'm sure they don't tell you anything like that. But if you were to suddenly embrace something like that, I think the drumming ceremony would be underway. That's well, yeah.
 
 [03:08:57] Seth Shostak:  
-I don't think we can afford any ceremonies, but maybe.
+I don't think we can afford any ceremonies, but maybe a pink slip.
 
 [03:08:59] Art Bell:  
-A pink slip. Maybe a pink slip. Hello there. You're on the air on Dark Matter.
+Maybe a pink slip. Hello there. You're on the air on Dark Matter.
 
 [03:09:07] Caller 14:  
 Hello, Google Roswells, Art. How are you?
