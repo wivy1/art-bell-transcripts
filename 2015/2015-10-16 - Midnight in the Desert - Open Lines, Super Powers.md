@@ -1180,7 +1180,7 @@ Sure.
 With the radio and the being on the internet, how do you track ratings and stuff like that?
 
 [01:13:09] Art Bell:  
-It is an interesting question. There are many ways to track. And one of them, of course, is raw numbers that you get from a server, or you know the master servers that send the program out. That's one way. With radio, they have a new system now that is run by Nielsen. Used to be Arbitron, but Nielsen has now taken over. So you have to get those figures, and then of course you've got a lot of people these days, sir, that don't listen live. They want it when they want it, and that means usually the next day. So you have this massive number of people who want to become what we call time travelers, and you know they pay like eight bucks a month, $7.99, I believe, and they can listen to the show any old time they want. So you're asking a complicated question.
+It is an interesting question. There are many ways to track. And one of them, of course, is raw numbers that you get from a server, or you know the master servers that send the program out. That's one way. With radio, they have a new system now that is run by Nielsen. Used to be Arbitron, but Nielsen has now taken over. So you have to get those figures, and then of course you've got a lot of people these days, sir, that don't listen live. They want it when they want it, and that means usually the next day. So you have this massive number of people who want to become what we call time travelers, and you know they pay like $8 a month, $7.99, I believe, and they can listen to the show any old time they want. So you're asking a complicated question.
 
 [01:14:00] Caller 19:  
 Yeah, I kind of figured. Yeah. So what are your numbers?
