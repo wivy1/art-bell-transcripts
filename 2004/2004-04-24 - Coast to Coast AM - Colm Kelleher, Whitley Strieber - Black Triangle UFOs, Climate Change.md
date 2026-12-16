@@ -54,7 +54,7 @@ Yeah, until people look up and notice that the clouds are getting kind of dark. 
 A couple. I'll tell you something, Whitley. As you know, I'm a ham operator. The static was absolutely unmanageable. We took a look at the lightning map and some of the forecasts, and you're right about supercells. They were actually across most of Texas and Oklahoma, and oh my God, Whitley, it was a terror. What was going on there? Just a terror.
 
 [00:10:28] Whitley Strieber:  
-We were up all night. My wife and I, all night, but until three o'clock in the morning, because- just because of the continuous lightning and the racket of the storms that were taking place here in San Antonio.
+We were up all night. My wife and I, not all night, but until three o'clock in the morning, because- just because of the continuous lightning and the racket of the storms that were taking place here in San Antonio.
 
 [00:10:39] Art Bell:  
 Well, you know, it's fair to say. I mean, in spring there are always storms and tornadoes in the Midwest. I mean, that happens; it just happens. However, the ferocity and frequency of these is obviously increasing. The changes are obviously occurring. So,
