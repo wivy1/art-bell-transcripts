@@ -1250,7 +1250,7 @@ Okay, my question for your guest and what a wonderful show this has been, and th
 Uh huh. A really good question, actually. So see, it was worth getting through. Ralph, is it possible? What a good question! If you've made a deal with the devil, and oh, I don't know, you're beginning to reap the benefits. Whether that would be the woman of your dreams or the riches that you dreamed of, or I don't know, whatever the deal you made, can you revoke the deal?
 
 [02:10:04] Ralph Sarchie:  
-Most certainly, with the intention. You need to have the intention. And if you saw the first episode of the Demon Files, that's exactly what happened. The girl made a pact with the devil when she was thirteen. After I did the investigation and did the interview, I asked her, " Do you feel that you made a mistake?" And she says, " Oh yeah." And I says, " Do you feel if you could would you take those words back, and she said, " Yeah." And I said, " Okay, we're going to help you with that. We have prayers for that."
+Most certainly, with the intention. You need to have the intention. And if you saw the first episode of the Demon Files, that's exactly what happened. The girl made a pact with the devil when she was thirteen. After I did the investigation and did the interview, I asked her, " Do you feel that you made a mistake?" And she says, " Oh yeah." And I says, "Do you feel if you could would you take those words back?" And she said, "Yeah." And I said, " Okay, we're going to help you with that. We have prayers for that."
 
 [02:10:35] Art Bell:  
 Wow. Wow. I, you know, I would have said, I didn't think that a person could revoke such a deal.
