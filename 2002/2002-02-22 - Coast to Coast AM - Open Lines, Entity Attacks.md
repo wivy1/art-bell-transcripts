@@ -347,43 +347,43 @@ Now in Germany and South America, which will attempt?
 [00:43:53] Dannion Brinkley (recording):  
 No, won't attempt, Art.
 
-[00:43:55] Art Bell:  
+[00:43:55] Art Bell (recording):  
 To communicate with the other side.
 
 [00:43:56] Dannion Brinkley (recording):  
 Yeah, it'll do it. It was in a vision. It'll do it.
 
-[00:44:01] Art Bell:  
+[00:44:01] Art Bell (recording):  
 Do you the toughest things with visions, with remote viewing, with prophecy of the Scallion kind, with Ed Dames, all of them? It's timelines. That's the toughest part of it. Not that it's going to happen, but when will it happen? Seems to be the toughest of all.
 
 [00:44:21] Dannion Brinkley (recording):  
 Well, because we have so much free will and we have movement and we are really powerful. We collectively, as a consciousness, you know. But the spiritual beings that we all are down here, we have power. We can affect things and change and shift things. But you know, mine is watching. It's been pretty tight, aren't? You know, I missed them, but it was only my ability to interpret it in 1975 because it only happened once.
 
-[00:44:45] Art Bell:  
+[00:44:45] Art Bell (recording):  
 Is there any way that you know of, Dannion, to get information on progress being made in Germany or South America or wherever somebody's working on something?
 
 [00:44:54] Dannion Brinkley (recording):  
 Oh yeah, I talked to him. I went out.
 
-[00:44:57] Art Bell:  
+[00:44:57] Art Bell (recording):  
 What do you know?
 
 [00:44:58] Dannion Brinkley (recording):  
 It'll be in the next year. It will be completely possible. The device that Cayce talked about and you know Tesla talked about it. What's happened to me are you know all this, but for those who are listening, I'm a very curious person after three near death experiences, and I look for ways that will help people better achieve the fact that they should not be afraid of dying because I'm not afraid of it and I've been through every phase of it. And once you have that place, you can see how to care about the people around you and how you do your great spiritual work. But you could also have freedom to not penalize and torture yourself over things that you think you've done that's so evil, but you really didn't do as bad as you thought.
 
-[00:45:40] Art Bell:  
+[00:45:40] Art Bell (recording):  
 Yeah, I had Professor John Mack on last night. He's a great guy. Yeah, he's a great guy, and he said, you know, after these experiences, one thing that we psychiatrists have thoroughly noted is that people absolutely lose their fear of dying. And I think I brought up your name, and he cited you as a prime example.
 
 [00:46:01] Dannion Brinkley (recording):  
 Because John knows me, we've you know what? Everybody, well, you laugh, Art. People know I stand for what I stand for, and no matter how crazy I appear to be, I'm very methodical about achieving this. I have before me, right in front of me, a grant proposal, an RFA grant proposal, Art, to the National Institute for Health for a two-year project and a budget of $200,000 to take the centers that I wrote about in my books and what they told me to do. That I have the a grant proposal in front of me now to go to the National Institute for Health in combination with the Veterans Administration to fund and finance the study of the centers with Larry Dossey as the lead prime researcher and Beverly Rubik and a couple of other and the ex head of the National Institute for Health Wayne Jonas on a board of review of this study. Wow. I mean, here it is. Here's all 260 pages filled out and ready.
 
-[00:47:03] Art Bell:  
+[00:47:03] Art Bell (recording):  
 So I know you're pursuing exactly what you were told to pursue. I remember one day being with you, Dan, in a quiet moment. We were talking about some of your IRS difficulties, and one of the funniest things I think I ever heard you say was, you know, you said, "Well, what the hell are they going to do to me? Kill me? I mean, kill me? I'll tell the IRS I welcome death."
 
 [00:47:27] Dannion Brinkley (recording):  
 Yeah, but I'm not. Don't be afraid.
 
-[00:47:29] Art Bell:  
+[00:47:29] Art Bell (recording):  
 Yeah, that's right. Takes a lot of fear away, doesn't it?
 
 [00:47:31] Dannion Brinkley (recording):  
