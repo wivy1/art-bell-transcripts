@@ -20,7 +20,7 @@ Now, one interesting note is May 31st through and that June 3rd, 4th period, the
 
 Now, exactly the same date that the strange barley, we'll call them down plants because they aren't exactly formations as in England, were found in Maryland. On that same day in Sussex, England, northeast of Alfriston, a 250-foot-long formation was found, extremely neatly cut into barley in Sussex. And this was referred to as looking like the Catherine's Wheel, a symbol related to an alleged saint going back to 400 A.D. who was heard on a wheel that had scythes coming out in four positions around it, and the woman apparently, in touching this wheel, she was supposed to have been hurt on this wheel. When she touched the wheel, it broke apart, and later the church declared her as a saint. Well, it's been known as Catherine's Wheel since that period of time, and this formation in Sussex on June 1 looks like a Catherine's Wheel for whatever reasons.
 
-Now, the very next night on June 2, Tom and Kerry Blower of Glen England had traveled over to Knap Hill in Wiltshire, spelled exactly like George Knapp's last name, K N A P P. They were camped out on Knap Hill in Wiltshire, looking toward what is now the famous Woodborough Hill, where many of us have watched in the night for any objects in the sky. Most of us have never seen anything, but on June 2, just a few days ago, Tom and Carrie Blower did see something unusual in the sky that reminded them of a white amber object that they videotaped two years ago, and their tape was also included in the Sightings program. Now I'm going to play for you an excerpt of this eyewitness testimony on June 2 from Tom Blower, and then I'll tell you something more. All right.
+Now, the very next night on June 2, Tom and Kerry Blower of Glen England had traveled over to Knap Hill in Wiltshire, spelled exactly like George Knapp's last name, K N A P P. They were camped out on Knap Hill in Wiltshire, looking toward what is now the famous Woodborough Hill, where many of us have watched in the night for any objects in the sky. Most of us have never seen anything, but on June 2, just a few days ago, Tom and Kerry Blower did see something unusual in the sky that reminded them of a white amber object that they videotaped two years ago, and their tape was also included in the Sightings program. Now I'm going to play for you an excerpt of this eyewitness testimony on June 2 from Tom Blower, and then I'll tell you something more. All right.
 
 [00:06:42] Unknown Speaker 1:  
 All right.
@@ -71,7 +71,7 @@ Yeah. Yeah. It was like going all over the place, you know.
 And it was in what area?
 
 [00:08:05] Tom Blower (recording):  
-It was over Westfield. You know, Eastfield.
+It was over West Field. You know, East Field.
 
 [00:08:08] Linda Moulton Howe (recording):  
 Yes.
@@ -83,7 +83,7 @@ Well, the hill that - the field that's on the opposite side of the road to that.
 Right.
 
 [00:08:13] Tom Blower (recording):  
-Donalton Priory, that's Westfield, and then you've got Woodborough behind it. It was over Westfield actually.
+Donalton Priory, that's West Field, and then you've got Woodborough behind it. It was over West Field actually.
 
 [00:08:22] Linda Moulton Howe (recording):  
 And you saw this for about how long?
@@ -110,10 +110,10 @@ Okay, and was it moving close to the top of the of the wheat?
 Oh no, it was quite high up in the field. It was, you know, it was, it was over the field, but it was quite high up in the air.
 
 [00:08:47] Linda Moulton Howe (recording):  
-All right. And in terms of that field, it is planted with wheat this year. Westfield is planted with wheat.
+All right. And in terms of that field, it is planted with wheat this year. West Field is planted with wheat.
 
 [00:08:56] Tom Blower (recording):  
-No, Westfield was planted with rape, I believe.
+No, West Field was planted with rape, I believe.
 
 [00:08:59] Linda Moulton Howe (recording):  
 Oh, with - okay.
