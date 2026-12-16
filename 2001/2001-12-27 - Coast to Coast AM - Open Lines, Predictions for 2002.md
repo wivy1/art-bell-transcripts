@@ -982,7 +982,7 @@ Sure.
 Wait. Do you know more than you're telling us right now?
 
 [01:14:42] Caller 17 (Joe):  
-No, sir. No, no, no. Absolutely not. This is strictly off the cuff. You know, it's more by feeling than by nothing that any sort of discovery. But it is informed a little bit, Art, by some experience in the field and the very fact that you know discoveries have been becoming more frequent because the technology is getting so good now to detect these things. You know, CCD detectors.
+No, sir. No, no, no. Absolutely not. This is strictly off the cuff. You know, it's more by feeling than by any sort of discovery. But it is informed a little bit, Art, by some experience in the field and the very fact that you know discoveries have been becoming more frequent because the technology is getting so good now to detect these things. You know, CCD detectors.
 
 [01:15:07] Art Bell:  
 Sure, sure, sure.
