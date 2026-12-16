@@ -1416,13 +1416,13 @@ Well, a slow moving semi truck.
 Okay, well.
 
 [02:08:24] Caller 12:  
-I just wanted to ask you a quick question. I the other day I was listening. I'm a I'm a ham, and I heard you on twenty nine six. Oh,
+I just wanted to ask you a quick question. I the other day I was listening. I'm a I'm a ham, and I heard you on 29.6.
 
 [02:08:33] Art Bell:  
-You heard
+Oh, you heard me?
 
 [02:08:34] Caller 12:  
-Me? Yes. I actually didn't hear you. I heard somebody talking to you.
+Yes. I actually didn't hear you. I heard somebody talking to you.
 
 [02:08:38] Art Bell:  
 I see. And
@@ -1834,13 +1834,13 @@ Wants to mess with, but your last caller about healing. I, I'm not a healer or a
 And well, it may come to that someday, but we're still pretty far away from that because, despite all the discussion, for example, on this show and other open-minded forums, we're still a long ways away.
 
 [02:26:22] Caller 19 (Christopher):  
-Oh, I don't think so. I think I think that's I think it's getting pretty clear, pretty quick with the diseases we're getting. That for
+Oh, I don't think so. I think I think that's I think it's getting pretty clear, pretty quick with the diseases we're getting. That
 
 [02:26:31] Art Bell:  
-A lot of people it is, but I'm talking about the medical scientific establishment that would that would have to be responsible for implementing this. I
+For a lot of people it is, but I'm talking about the medical scientific establishment that would that would have to be responsible for implementing this.
 
 [02:26:39] Caller 19 (Christopher):  
-Think the mainstream is going more spiritual now.
+I think the mainstream is going more spiritual now.
 
 [02:26:42] Art Bell:  
 It is. Oh, that is definitely the direction. There's no question about it. But I'm afraid that the establishment, the the current establishment in science and medicine, is even though they may have a program in a college, Even though Duke may be doing studies, and even though in 75% of the higher institutions of learning in medicine, there may be some sort of attention paid to this, it's still, believe me, on the back burner compared to where it needs to be, based on what we think it can do. West of the Rockies, you're on the air. Hi.
