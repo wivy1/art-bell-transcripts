@@ -1625,7 +1625,7 @@ Last night I was listening to this young gentleman on your show talking about be
 Was the night before. Yeah,
 
 [01:15:00] Caller 15 (Mel):  
-And Illinois,
+An envoy.
 
 [01:15:01] Art Bell:  
 And he was a copy editor for the Los Angeles Times.
