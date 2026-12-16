@@ -2371,19 +2371,43 @@ Yeah, in the pituitary, and I wonder if it would not be statistically better to 
 In a petri dish. Well, that's something I guess they could work on. In other words, to watch the behavior of bacteria. Although I would think the magnetite would be more apparent or more influenced in the larger developed mammals, wouldn't you? East of the Rockies, you're on the air.
 
 [02:20:00] Caller 31 (Steve):  
-Hello. Hello. Art Bell.
+Hello.
+
+[02:20:00] Art Bell:  
+Hello.
+
+[02:20:01] Caller 31 (Steve):  
+Art Bell?
 
 [02:20:02] Art Bell:  
 Yep.
 
 [02:20:03] Caller 31 (Steve):  
-Wow, I got through. I can't
+Wow, I got through. I can't believe it.
 
 [02:20:04] Art Bell:  
-Believe it. Yes,
+Yes, you have.
 
 [02:20:05] Caller 31 (Steve):  
-You have. This is Steve calling from Clearwater, Florida. Yes, sir. Listening to you on WLS in Chicago. Yes, sir. I got one of those round antenna things at Radio Shack that I can pick you up. That's quite a reach, isn't it? Well, you sound so different on the phone.
+This is Steve calling from Clearwater, Florida.
+
+[02:20:07] Art Bell:  
+Yes, sir.
+
+[02:20:07] Caller 31 (Steve):  
+Listening to you on WLS in Chicago.
+
+[02:20:10] Art Bell:  
+Yes, sir.
+
+[02:20:11] Caller 31 (Steve):  
+I got one of those round antenna things at Radio Shack that I can pick you up.
+
+[02:20:15] Art Bell:  
+That's quite a reach, isn't it?
+
+[02:20:17] Caller 31 (Steve):  
+Well, you sound so different on the phone.
 
 [02:20:19] Art Bell:  
 I know that's what everybody says.
