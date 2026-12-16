@@ -1911,7 +1911,7 @@ Hi there.
 [02:51:14] Caller 6:  
 I sent you a fax a long time ago from Guntersville, Alabama.
 
-[02:51:17] Art Bell:  
+[02:51:17] Stewart Best:  
 Yes, ma'am.
 
 [02:51:18] Caller 6:  
