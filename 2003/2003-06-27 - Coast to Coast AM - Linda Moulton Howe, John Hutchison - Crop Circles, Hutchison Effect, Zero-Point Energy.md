@@ -64,31 +64,31 @@ I mean, I just realized I slaughtered that. I looked down at the spelling of it.
 [00:13:11] Linda Moulton Howe:  
 Okay. And they said they were absolutely. These young men were astonished to see a sphere of light appear and send a thin beam down into the crop. And one of the teenagers had one of these new cell phones. I've got a photograph of it in tonight's report about Italy, so people can see this new cell phone that has this little-it's like a built-in camera-and he took two frames. Well, Adriano Forgione, he's editor of *Hera* magazine in Rome, and he's a very good friend of Montegranaro's mayor. And the mayor called him up and told him that he knew that there was this young man who had gotten this photograph or a couple of them. So the editor, Adriano Forgione, called this young man and went to see him, saw the images in the phone's little viewer, and got one of the images and sent me the one that I now have posted at the top of `earthfiles.com` on the top of the headlines page, and it's also in tonight's report that you can get to by clicking on click on this report for the Italian report. And this week, I talked with Adriano about the sphere of light emitting this beam, and what crop formations were discovered afterward.
 
-[00:14:37] Adriano Forgione:  
+[00:14:37] Adriano Forgione (recording):  
 They saw this ball of light glowing in the ground, and he create what they told me. This ball of light created this light beam to the ground, but no crop was formed. Was formed. Nothing was happened on the ground. Only this light beam, and he did two pictures. He gave me only one, but I saw this picture on his phone, and it's impossible to make a fake with phone. I can tell you. So for me, it's an original witness.
 
-[00:15:15] Linda Moulton Howe:  
+[00:15:15] Linda Moulton Howe (recording):  
 Yes, and there certainly have been a lot of descriptions around the world of people seeing spheres of light that have extended beams out from spheres to other spheres or down to the ground like this photograph. And then that next morning in Montegranaro, there are
 
-[00:15:31] Adriano Forgione:  
+[00:15:31] Adriano Forgione (recording):  
 The three. We found the formation. Yeah, three circles.
 
-[00:15:35] Linda Moulton Howe:  
+[00:15:35] Linda Moulton Howe (recording):  
 And then that night in Montegranaro, that night of June 8. June
 
-[00:15:39] Adriano Forgione:  
+[00:15:39] Adriano Forgione (recording):  
 8, there was sightings of the some blue and white balls of light in the sky. There was a scramble for military jets, and in the morning of nine of June, there was a crop, a single circle in a crop field in Potenza Picena.
 
-[00:15:59] Linda Moulton Howe:  
+[00:15:59] Linda Moulton Howe (recording):  
 And that Potenza Picena circle was in the area where people had seen those blue and white lights, and the jet was scrambled.
 
-[00:16:08] Adriano Forgione:  
+[00:16:08] Adriano Forgione (recording):  
 Yes, yes, it's the same place. Some militars that was gone inside the circle, also carabinieri and police.
 
-[00:16:14] Linda Moulton Howe:  
+[00:16:14] Linda Moulton Howe (recording):  
 The police went inside of the Potenza Picena circle.
 
-[00:16:18] Adriano Forgione:  
+[00:16:18] Adriano Forgione (recording):  
 Yes, yes. In the night, there was helicopters, there was jets, and the people saw these lights.
 
 [00:16:27] Linda Moulton Howe:  
@@ -106,25 +106,25 @@ Linda, this photograph appears to show what you might as well call a plasma ball
 [00:18:19] Linda Moulton Howe:  
 Yeah, and what exactly are these lights? These mysterious lights that in some countries they were referred to as plasmas. Well, this week I talked with Andreas Müller, who produces the International Crop Circle Archive and contributes to the excellent German website `invisiblecircle.com`. At the bottom of my reports tonight, I have all of the links to all of the great websites, including this wonderful German website. And Andreas has been doing a lot of the surveys in the fields now for five or six years. He's very familiar. He sees and meets a lot of people, and he told me that there has been an extraordinary eyewitness in Germany this year who wants to remain anonymous, doesn't want publicity. But Andreas told me what happened.
 
-[00:19:15] Andreas Müller:  
+[00:19:15] Andreas Müller (recording):  
 The interesting thing is that he saw or he described the very same thing that we had described by an eyewitness from 1997, and it was that of. Unnatural. What he saw this light phenomenon coming out of the ground, and it was behind a tree.
 
-[00:19:37] Linda Moulton Howe:  
+[00:19:37] Linda Moulton Howe (recording):  
 What description did he make of the light in terms of its size and the color?
 
-[00:19:41] Andreas Müller:  
+[00:19:41] Andreas Müller (recording):  
 It was orange, and it was. He said that it looked like somehow, like as if a car was stuck into the ground and the headlights were beaming up into the sky. But this was in a complete rural area. He went there, and there was later nothing. You know, there was no car parking, or there are no disco beamers or anything. So it was in the complete nowhere.
 
-[00:20:07] Linda Moulton Howe:  
+[00:20:07] Linda Moulton Howe (recording):  
 So these were beams of orange light.
 
-[00:20:10] Andreas Müller:  
+[00:20:10] Andreas Müller (recording):  
 Yes.
 
-[00:20:11] Linda Moulton Howe:  
+[00:20:11] Linda Moulton Howe (recording):  
 And then the next day, how far away was the crop formation found?
 
-[00:20:16] Andreas Müller:  
+[00:20:16] Andreas Müller (recording):  
 The formation was exactly in the area where the light came from, but because the trees were in between him and the lights, he's not 100 percent sure that this came from the very same spot. But it was in 97 very similar. There was also a bunch of trees in between, but it is like yeah, one can say was it was very at least very close to the spot where the new formation had formed.
 
 [00:20:45] Linda Moulton Howe:  
@@ -169,46 +169,46 @@ Right, but Gog and Magog specifically linked to war, and July twenty fifth, two 
 [00:29:47] Art Bell:  
 Okay, good.
 
-[00:29:49] Linda Moulton Howe:  
+[00:29:49] Linda Moulton Howe (recording):  
 Anything in the Sussex area of people seeing mysterious lights?
 
-[00:29:54] Andy Thomas:  
+[00:29:54] Andy Thomas (recording):  
 Not this year, but in previous years we have had reports. Now the something formation we had this year was on exactly the same spot as we had a formation the year before, and the formation we had last year. There were two sort of children who claim, and we, you know, they didn't appear to be making this up or making us for a ride. It's been pretty serious. But it was a boy and his stepsister, or half-sister, I should say. They were aged about twelve or so, and they say that on the night that formation appeared, they were actually woken up by a bright light over the field coming through the curtains. Now that field is surrounded on you know three sides by houses. Now first of all, there's definitely no way, given that there are street lamps illuminating that field, pretty obviously. There's no way you would crunch about in that field and make a formation there because it's just in too obvious a place, but they claimed they saw this very bright light. And when they looked through the curtains to see what it was, there was this bright radiance, you know, literally over the area where the formation was then found the next day. There's other instances of that. I mean, in back in 1995, we had a formation at a place called Upper Beeding, and the farmer's father actually looked out of his window in the early hours of the morning and saw these lights weaving about in the field. And then they suddenly came together in a cluster and then shot off into the air. And the lights had you know just vanished, headed off towards the coast. And the next morning, there was the formation at exactly the spot we saw this. Now, the more people began to ask him about this account, he sort of became more and more uncomfortable about it, and then in the end refused to talk any further about it, but you know that must be an interesting incident of you know somebody connected with the farm actually seeing these lights. And but back in 1996 we had a formation just a single circle at a place called Mannings Heath. Now we contacted the farmer and he was very dubious about letting us in to survey it. But in the end he did and he accompanied us in. And as we were looking at the formation and he realised that we were you know serious about looking at it and you know investigating it, he then began to tell us some interesting stories. And then he, the farmer, having been very cynical and sceptical at the beginning, then began to tell us about all the balls of light he had seen hovering over his fields. So I think there's more sightings of this kind of stuff out there than we know. Often people will not talk about it publicly because they fear to be ridiculed,
 
 [00:32:20] Linda Moulton Howe:  
 And not only ridicule, but a lot of people are actually afraid of the lights or the sounds that they hear coming from some of the fields. And this would take us now to Belgium, and the very interesting conversation that I had today with Chris Osterlink. He is a researcher there, and he went out to see the farmer, and is the only person I know who did and went to this particular beautiful formation that is so similar to the Gog Magog from England. And now let's hear what Chris Osterlink learned about this Belgium formation.
 
-[00:33:05] Chris:  
+[00:33:05] Chris (recording):  
 I talked to the farmer who owns the field and went as one of the first people, of course, into the field after the report came from the person driving by, and he testified that when he first arrived, the crop was laid down, but a little bit higher as it is now. What he first saw, I could say, he saw two things. The first thing he saw, well, actually, was quite amazed. But the first thing he saw was that the crop was laid very neatly, and it was laid a bit off ground. It was not flat close to the ground. was a bit off ground. The second thing he told me that got his attention was the absolute perfection of the lines of the rays. He said it was very perfect.
 
-[00:33:58] Linda Moulton Howe:  
+[00:33:58] Linda Moulton Howe (recording):  
 Did the farmer hear any of the strange humming sounds?
 
-[00:34:03] Chris:  
+[00:34:03] Chris (recording):  
 No, the farmer himself he didn't hear any of that. But people from the neighborhood, what the neighbors heard was during the nights of Saturday upon Sunday, was at the least to say a strange sound, a continuous sound. It was, as they explained, a sound that frightened them. They were not used to it, and a few of the neighbors, actually the ones that journalists talked to, they didn't want to come out of their houses. They were so afraid of the sound, and that was quite unfortunate. But because if they went out, they might have seen something that could have helped us out about the origin of the crop circle. But it was a very unusual sound, and it lasted for quite a while. And it was quite a mechanical sound, as they described it. So, but it remains a mystery what the origin of that sound was, because no one did actually go out to see.
 
-[00:35:03] Linda Moulton Howe:  
+[00:35:03] Linda Moulton Howe (recording):  
 And when they described this mechanical sound that scared them, did anybody demonstrate for you what the sound was like?
 
-[00:35:12] Chris:  
+[00:35:12] Chris (recording):  
 Well, they didn't demonstrate me, but they demonstrated to the journalist, and he wrote it down. But I cannot recall at the moment. I should look it up. But it was some kind of murmur, like humming. I cannot describe. Yeah. Too hard for me.
 
-[00:35:31] Linda Moulton Howe:  
+[00:35:31] Linda Moulton Howe (recording):  
 A humming sound is what the reporter says.
 
-[00:35:34] Chris:  
+[00:35:34] Chris (recording):  
 Yeah, it's like a humming sound. Yes, the neighbors around the field is still one kilometer from the field actually, so it was a very natural setting. When the crops circle was.
 
-[00:35:46] Linda Moulton Howe:  
+[00:35:46] Linda Moulton Howe (recording):  
 So do I understand that the nearest people were one kilometer from the pattern?
 
-[00:35:52] Chris:  
+[00:35:52] Chris (recording):  
 Yeah.
 
-[00:35:52] Linda Moulton Howe:  
+[00:35:52] Linda Moulton Howe (recording):  
 And that means that whatever the sound was, it was very loud.
 
-[00:35:57] Chris:  
+[00:35:57] Chris (recording):  
 It was. It must have been quite loud. Yeah.
 
 [00:36:01] Linda Moulton Howe:  
@@ -238,37 +238,37 @@ Some, and a whole lot of other people, they're onto the coffee table, Linda. You
 [00:38:09] Linda Moulton Howe:  
 Yeah, I guess you're right because I have a little segment from this farmer Todd Young, who his is the first and I think the only farm, at least reported publicly in the United States ever, to get a truly a kind of fractal. It's sort of a budding fractal. It is not the drama of England, but he was so upset by the number of people who wanted to call him up and come see it that he just went out and cut it out. But I did get to talk with him, and I did get a series of beautiful photographs that were taken by Caleigh Catt. She's a teenage daughter of one of his friends, and I have them in the `earthfiles.com` report that was filed on June 18th, and you can find that at Earth Files on the Headlines page. It has a hot link, and you can click and see. That's Ogbourne St. George. Sorry, the fractal formation that I did, Todd Young, was before then. But it's they're all there at the Headlines page. And now, let's just hear from an American farmer who cut it down.
 
-[00:39:27] Todd Young:  
+[00:39:27] Todd Young (recording):  
 I did see it from the air. I thought it was extraordinary, and really didn't know what to think. I've heard of crop circles, but this was the first one I ever did see.
 
-[00:39:39] Linda Moulton Howe:  
+[00:39:39] Linda Moulton Howe (recording):  
 And I believe that in one of the Baxter Bulletin issues, it quoted you as saying that it was eerie, and I wondered if you could explain that.
 
-[00:39:50] Todd Young:  
+[00:39:50] Todd Young (recording):  
 Yeah, I mean, when you see something in your field that doesn't belong, and I have control of everything that is in my field for the most part, you know, it's odd, odd seeing what Mother Nature or something else or somebody else did in your field.
 
-[00:40:10] Linda Moulton Howe:  
+[00:40:10] Linda Moulton Howe (recording):  
 Right, and could you just describe for like the radio audience exactly what you're looking at when you're seeing this formation from the air?
 
-[00:40:21] Todd Young:  
+[00:40:21] Todd Young (recording):  
 Okay, there is ten circles. The biggest being in the center, which is 47 feet wide. The outer three. the pyramid type situation. The next size is a twenty twenty eight feet circle on times three around it. The next one are I believe they are seventeen feet. Then the smallest circles are nine feet.
 
-[00:40:54] Linda Moulton Howe:  
+[00:40:54] Linda Moulton Howe (recording):  
 And there were then nine in three arms, as you've just described, around the one large central circle.
 
-[00:41:03] Todd Young:  
+[00:41:03] Todd Young (recording):  
 Right.
 
-[00:41:03] Linda Moulton Howe:  
+[00:41:03] Linda Moulton Howe (recording):  
 And those three arms were equally distributed around that circle.
 
-[00:41:07] Todd Young:  
+[00:41:07] Todd Young (recording):  
 Yes, ma'am.
 
-[00:41:09] Linda Moulton Howe:  
+[00:41:09] Linda Moulton Howe (recording):  
 When you walked into the circles on the ground the very first time, did you get down and look at any of the stems to see how they were bent down to the ground?
 
-[00:41:21] Todd Young:  
+[00:41:21] Todd Young (recording):  
 Yes, I did. I obviously I was very skeptical at first and looked at the center point of each circle and looking for something like a stake drove into the ground or something disturbed in the very center of the soil and did not find anything.
 
 [00:41:42] Linda Moulton Howe:  
