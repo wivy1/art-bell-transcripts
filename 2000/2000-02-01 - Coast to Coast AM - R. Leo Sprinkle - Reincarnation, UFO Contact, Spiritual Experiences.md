@@ -1537,10 +1537,10 @@ Well, that.
 So if you're bored now, just you know, get around to a new way of thinking and wait a while, and you'll be you'll have the surprise of your life.
 
 [02:14:12] Caller 13:  
-Okay, could I just say one thing before you hang up? The thing is, is that I would totally be open to it, and I am open to it, and I would, I would, if I could, meet an alien and and converse and and go forward with that. I'm totally ready to do that. But I think I wonder sometimes if we as a society are not addicted to being excited and to hoping for these types of possibilities. Of
+Okay, could I just say one thing before you hang up? The thing is, is that I would totally be open to it, and I am open to it, and I would, I would, if I could, meet an alien and and converse and and go forward with that. I'm totally ready to do that. But I think I wonder sometimes if we as a society are not addicted to being excited and to hoping for these types of possibilities.
 
 [02:14:37] Art Bell:  
-Course, we are.
+Of course, we are.
 
 [02:14:38] Caller 13:  
 Right. And it seems that more that that may be the more simple answer that that we are actually trying to strive to be excited and to get away from being so bored. And it's not necessarily real experience. It's more for our own self. Oh,
