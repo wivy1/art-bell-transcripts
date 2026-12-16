@@ -1599,10 +1599,10 @@ Why you're so hard to hear, you're going to have to yell, sir, yell at
 Us. Okay, I'm sorry. I'm saying that that unfortunately, sometimes for for citizens of the United States, you don't have the advantage of being able to see the big picture. That's not necessarily your fault. Like I say, the the advantage that other Canada, Mexico has, Europeans have, and Asians have. And I'm not calling because I'm anti-American at all. That's not the point. I don't think that's what the other caller was trying to get across, but but I do think that that it's a problem for the entire.
 
 [01:48:04] Art Bell:  
-All right, I'll tell you what. I'm at a break point. Would would you do me a favor and hold on there in Canada? Can you hold on? I
+All right, I'll tell you what. I'm at a break point. Would would you do me a favor and hold on there in Canada? Can you hold on?
 
 [01:48:13] Caller 20:  
-Can do that.
+I can do that.
 
 [01:48:13] Art Bell:  
 All right, good. Hold on. Yeah, baby. From the high desert, this is coast to coast AM. Don't you give up, baby?
