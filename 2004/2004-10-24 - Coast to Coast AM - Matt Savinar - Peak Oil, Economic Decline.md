@@ -635,7 +635,7 @@ What would that make the price of a gallon of gas? About seven
 Dollars a gallon.
 
 [00:54:07] Art Bell:  
-Seven dollars a gallon.
+$7 a gallon.
 
 [00:54:08] Matt Savinar:  
 Just to give your listeners an idea of how devastating 180-plus oil would go would be to the U.S. economy. One of Osama bin Laden's goals was to have oil at $200 a barrel. So that's how devastating. That's how much it would. It's going to hurt us.
@@ -671,7 +671,7 @@ Wow.
 Yeah.
 
 [00:55:25] Art Bell:  
-That eliminates a lot of things I can say to you. For the average person who owns a car and commutes maybe an hour to work or 45 minutes to work, like down in the LA area? I'm trying to think myself, but at some three, four, five, six, seven dollars a gallon, somewhere in that range, there's a break point for them where they virtually can't afford to go to work.
+That eliminates a lot of things I can say to you. For the average person who owns a car and commutes maybe an hour to work or 45 minutes to work, like down in the LA area? I'm trying to think myself, but at some $3, $4, $5, $6, $7 a gallon, somewhere in that range, there's a break point for them where they virtually can't afford to go to work.
 
 [00:55:49] Matt Savinar:  
 Yeah. Well, also, what people have to understand here, you'll get a lot of folks who will just in their mind they'll calculate, okay, well, if oil goes to $3 or $4 a gallon, how much more will I have to spend per month or per week, and can I afford that? And that's really only doing the actual situation is far worse because the higher the price of oil goes, it puts a drag on the entire economy. So if oil goes to $3 or $4 a gallon, it's not just a matter of the individual driver having to spend more; they may not have a job because whatever job they are driving to was probably in some way dependent on oil.
