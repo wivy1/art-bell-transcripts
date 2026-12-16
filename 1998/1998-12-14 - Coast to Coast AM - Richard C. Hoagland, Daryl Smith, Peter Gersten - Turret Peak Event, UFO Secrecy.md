@@ -1079,10 +1079,10 @@ Yes.
 Well, today I got an email from an individual who signs his name and underneath his name on an email he puts NASA some subcontractor. So I assume he speaks and is a representative of NASA. Not only that, on the distribution list of his emails is the NASA administrator, and he emailed me today, threatening, and I think he might even said he already had done that, downloaded the CAUS website, and was going to submit what I had written on there and posted on that to the Bar Association of Arizona to have me declared incompetent to practice law based on what's on my website.
 
 [01:06:30] Art Bell:  
-Oh, my goodness!
+Oh, my goodness! And this is NASA talking.
 
 [01:06:30] Peter Gersten:  
-And this is NASA talking. This is two evidence where he signs his name as a NASA subcontractor, and also on the distribution list of the emails that he sent this to me is the administrator of NASA,
+This is two evidence where he signs his name as a NASA subcontractor, and also on the distribution list of the emails that he sent this to me is the administrator of NASA,
 
 [01:06:44] Art Bell:  
 Goldin.
