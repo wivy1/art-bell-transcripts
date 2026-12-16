@@ -190,207 +190,207 @@ Art Bell is taking calls on the wild card line at seven o two seven two seven on
 [00:21:40] Art Bell:  
 And now comes Steve Forbes. He is editor-in-chief of *Forbes*, the nation's leading business magazine. He, of course, was a candidate for the Republican presidential nomination in 1996. He is now honorary chairman of Americans for Hope, Growth and Opportunity. I've heard that somewhere before. A new national issues advocacy organization promoting issues like the flat tax, a new social security system for younger Americans, and medical savings accounts. And we're going to get to all of that. Steve Forbes, welcome to the program.
 
-[00:22:18] Steve Forbes:  
+[00:22:18] Steve Forbes (recording):  
 Good morning. How are you?
 
-[00:22:19] Art Bell:  
+[00:22:19] Art Bell (recording):  
 I am very well, sir. It's an honor to have you here.
 
-[00:22:22] Steve Forbes:  
+[00:22:22] Steve Forbes (recording):  
 A great pleasure to be with you.
 
-[00:22:24] Art Bell:  
+[00:22:24] Art Bell (recording):  
 Thank you. I'm a moderately successful talk show host, and I have started to make a little bit of money. and this question will serve, I think, for many in the audience. I've watched the market over the last year, and it has been amazing, absolutely amazing. And I have a financial advisor. My financial advisor comes to my home and tries to convince me why I should put money into the market. Says, " Oh, look, no matter what happens, in the long run, the market is going to make you money, no matter what." And I say, " But I think there's this big correction coming. I think it's oversold." And and we argue back and forth. What do you think, Mr. Forbes?
 
-[00:23:06] Steve Forbes:  
+[00:23:06] Steve Forbes (recording):  
 Well, the market certainly has reached extraordinary heights in the last two years. There's never been anything like it in the last 50 years, and so your caution is understandable. Your advisor is right that if you are around for enough years, even if you get a correction, you're going to do fine. The problem with market timing is not just getting out of the market. The problem is when you get back in.
 
-[00:23:28] Art Bell:  
+[00:23:28] Art Bell (recording):  
 Yeah.
 
-[00:23:29] Steve Forbes:  
+[00:23:29] Steve Forbes (recording):  
 So you might be cautious about going into it, keep some of your powder dry, but recognize that there are going to be roller coasters. I remember from the mid ' 60s through the late ' 70s, this market went nowhere.
 
-[00:23:41] Art Bell:  
+[00:23:41] Art Bell (recording):  
 That that that's right. What I'm afraid of is though, I mean, if there's a better time to get in, it's after the correction, not just before it. That's the argument I keep making to her.
 
-[00:23:53] Steve Forbes:  
+[00:23:53] Steve Forbes (recording):  
 That's right, and of course the art of the action is when is the correction and when is the correction over? One of one of the great traps is what they call a bear market trap. You know, the market takes a dip. You think, oh, that's it. You get in, and then it takes an even bigger dip. So, I think the key is just put a little bit in each month, keep some of the powder dry, and then if it goes up, terrific. You never lose money with a profit.
 
-[00:24:22] Art Bell:  
+[00:24:22] Art Bell (recording):  
 Well, you sound just like my advisor.
 
-[00:24:24] Art Bell:  
+[00:24:24] Art Bell (recording):  
 There is a big move in Washington now. Republican move primarily for a balanced budget, constitutional amendment actually for a balanced budget. The president promises to fight this with every fiber of his being, and I wonder if you think it really does have a chance this time around, or is it just going to be another big fight?
 
-[00:24:47] Steve Forbes:  
+[00:24:47] Steve Forbes (recording):  
 I think it's going to be at the end of the day a frustrating fight. I don't think it's going to make it this time, but I do hope that the advocates of the balanced budget amendment put with it something that I think would help attract support, certainly from the American public, and that is couple it with something they proposed last year, and that is a tax limitation amendment. That if you have this balanced budget amendment, you want to be sure that the Washington politicians don't use it as an excuse to raise your taxes. So have a provision in there that you need three fifths or two thirds of a vote of Congress to raise your taxes. That way, if they have the balanced budget amendment, they're going to look at the spending side rather than trying to take more money out of your pocket.
 
-[00:25:30] Art Bell:  
+[00:25:30] Art Bell (recording):  
 Where would the Social Security business come into play here? In other words, presently we're using those funds in effect to mask the size of the deficit.
 
-[00:25:40] Steve Forbes:  
+[00:25:40] Steve Forbes (recording):  
 You bet.
 
 Well, this this is where they have to be very careful on how they do what they call the enabling legislation. That is translating an amendment into real law, because as you know, Washington the way it keeps its books is way that is a way that no private corporation would be allowed to do. They take those Social Security monies, and if they have a surplus, which with the baby boomer generation you have it for a few years, and they immediately go out and spend it and give the trust fund these IOUs with interest rates that are below market, the subsidy of the debt. That's why the national debt always goes up more than the budget deficit by a factor of almost two to one. Because that that money is borrowed, that is not real revenues. So they counted as revenues and then they counted as borrowings. It's a wacky way to do it.
 
-[00:26:34] Art Bell:  
+[00:26:34] Art Bell (recording):  
 Do you
 
-[00:26:34] Steve Forbes:  
+[00:26:34] Steve Forbes (recording):  
 Give very misleading way.
 
-[00:26:36] Art Bell:  
+[00:26:36] Art Bell (recording):  
 Do you give the president any credit for reducing the size of the yearly deficit?
 
-[00:26:42] Steve Forbes:  
+[00:26:42] Steve Forbes (recording):  
 No, I think a couple of things have happened. One is in the early years of his presidency, you had the wind down of the S&L bailout. The sale of assets started to come in, so that helped. And then the Republicans capturing Congress in ' 94 changed the whole game. He stopped talking about big spending programs and started to pretend that he was a balanced budget man himself. And if you notice, Art, since 1994, that's when the huge rise in the market began.
 
-[00:27:12] Art Bell:  
+[00:27:12] Art Bell (recording):  
 Well, that that is true. That's absolutely true.
 
-[00:27:15] Steve Forbes:  
+[00:27:15] Steve Forbes (recording):  
 And and so you couple that, as a matter of fact, that Clinton had not increased taxes in ' 93, not to mention what the Republicans did in 1990. This economy would be much larger today, and the deficit would be much smaller.
 
-[00:27:31] Art Bell:  
+[00:27:31] Art Bell (recording):  
 The president will give his State of the Union address tonight. I am told that one of the things he will propose is a 98 billion dollar tax cut for American families. And the Republicans initially seemed to say, hey, right on, but now they're sort of beginning to hedge a little bit on it. How do you react to such a proposal?
 
-[00:27:53] Steve Forbes:  
+[00:27:53] Steve Forbes (recording):  
 Well, you always have to read the fine print with this president, and there are a lot of small tax increases apparently that they're going to propose, tens of billions of dollars worth, and also too we do need a cut in the capital gains tax if we're to have this economy continue to grow and create new jobs.
 
-[00:28:13] Art Bell:  
+[00:28:13] Art Bell (recording):  
 All right. Well, in that category, he is apparently going to propose up to a five hundred thousand dollar one time capital gains tax cut for the sale of a house.
 
-[00:28:22] Steve Forbes:  
+[00:28:22] Steve Forbes (recording):  
 That's typical of Washington. They take your money and then they dole it out to you, some of it, in little dribs and drabs here and there, they play like giving you an allowance or Santa Claus. But remember, those so-called targeted tax cuts, so that is from your money. They take a dollar from you, give you back fifty cents in various credits, and you're supposed to be happy with that. So we do need a genuine tax cut, but they love telling you where you can spend your money, how much of it you can take out. Give it back to us. We'll handle it.
 
-[00:28:58] Art Bell:  
+[00:28:58] Art Bell (recording):  
 This president is a true expert at that, isn't he?
 
-[00:29:03] Steve Forbes:  
+[00:29:03] Steve Forbes (recording):  
 He really is. He is very good at small things. I wouldn't be surprised if tonight he proposed a law that bans doctor offices, doctors' offices from having old magazines. He's very good at that.
 
-[00:29:16] Art Bell:  
+[00:29:16] Art Bell (recording):  
 Yeah, everybody will stand up and clap. The Consumer Price Index. Now, there's talk of a bipartisan blue ribbon panel to get together and consider if the Consumer Price Index is wrong and if there needs to be an adjustment. Something that over what a decade could produce a trillion dollars for the for the government. Is this just some big ripoff, or is is it genuine? Should there really be an adjustment to the CPI?
 
-[00:29:46] Steve Forbes:  
+[00:29:46] Steve Forbes (recording):  
 Well, you have some many fine scholars and experts say that there are flaws in the way they calculate it now. But I think that on Social Security, we should keep our eye on the really big issue instead of going for a one-time fix, which we've done for the last 30 years, which always leads to higher taxes and fewer benefits, why not go for the real ultimate answer, and that is keep the current system for those who are on it. You don't want to scare people who are on the system, or you'll never get real reform for younger people. But while we still have time, start a new system, phase in a new system for younger people. Where part, the bulk of their payroll tax, instead of going to Washington, would go directly to their own special individual retirement account. They couldn't touch it till a certain age, but would belong to them. They'd get quarterly or monthly statements, and that way, even if they just put it in bank savings accounts, they will be infinitely better off when they retire than they're going to be under the current Social Security system.
 
-[00:30:49] Art Bell:  
+[00:30:49] Art Bell (recording):  
 Ah, but we've got a very big, expensive government to run, and without that money for them to steal, excuse me, borrow, they're going to have to make some mighty big adjustments back there.
 
-[00:31:00] Steve Forbes:  
+[00:31:00] Steve Forbes (recording):  
 No, as a matter of fact, if you look at the real financial situation in Washington, you look at the Social Security system, and they have a real unfunded liability of about eight to ten trillion dollars. The debt is there. The obligation is there. Washington, for years, has pretended that it wasn't there. So you can make a transition, combining the current surpluses we're going to get from the baby boom generation. surpluses they've run up in the last eight or ten years turn those IOUs, phase them in into real assets that you can sell, and then you, if you need to borrow money, it's going to be infinitely less during this transition than that eight or ten trillion dollars, and then you pay the bonds off when you have the new system. There are a number of proposals, that variations of that, it's eminently workable, but the real objection in Washington is they fear a loss of power. They want to control it,
 
-[00:32:04] Art Bell:  
+[00:32:04] Art Bell (recording):  
 Mr. Forbes. I've been watching the national debt and I watch that clock like a hawk, and I know that in some number of years ahead, the interest on the national debt is going to literally consume every dime we might have otherwise spent for somebody's social program. When will that crunch point probably be? I know they can play games with smoke and mirrors and all the rest of it and avoid it for a while, but at some point it's going to catch up with us. How far away is that point?
 
-[00:32:32] Steve Forbes:  
+[00:32:32] Steve Forbes (recording):  
 Well, it's probably several years away. Right now, if we stopped increasing the national debt, we could cope with what we have today. But you're right, the trend is the real frightening thing.
 
-[00:32:43] Art Bell:  
+[00:32:43] Art Bell (recording):  
 Exactly.
 
-[00:32:44] Steve Forbes:  
+[00:32:44] Steve Forbes (recording):  
 And fortunately, I think we're now at last, despite this president, starting to do something about it. This Republican Congress that everyone criticized actually did some good on the spending side. New agricultural program, the welfare reform bill. it made some a little bit of progress. So the turnaround has started, but what we genuinely need is real reform. First on the tax side, we have a horror system today. As you know, last Friday the IRS announced that that four billion dollars they spent for modern computer system is now wasted, gone.
 
-[00:33:19] Art Bell:  
+[00:33:19] Art Bell (recording):  
 Yes,
 
-[00:33:19] Steve Forbes:  
+[00:33:19] Steve Forbes (recording):  
 Yes, doesn't work. And they say, well, we'll have to start over again. Why not start over again with the tax code? Junk it, make it simple. Compliance alone with a simple tax, a flat tax, where you can fill it out on a postcard, would generate enormous new revenues.
 
-[00:33:36] Art Bell:  
+[00:33:36] Art Bell (recording):  
 Would it really work?
 
-[00:33:37] Steve Forbes:  
+[00:33:37] Steve Forbes (recording):  
 Oh, absolutely. In the real world, it does. When you lower the tax burden on people, people are able to do more, and the economy prospers, and the government ends up with more revenues. In Washington, what they fear is not a loss of revenue, despite what they say.
 
-[00:33:53] Art Bell:  
+[00:33:53] Art Bell (recording):  
 Loss of power.
 
-[00:33:54] Steve Forbes:  
+[00:33:54] Steve Forbes (recording):  
 What they really fear is the loss of power.
 
-[00:33:56] Art Bell:  
+[00:33:56] Art Bell (recording):  
 Sure, the ability to manipulate socially or whatever with the tax code.
 
-[00:34:01] Steve Forbes:  
+[00:34:01] Steve Forbes (recording):  
 As somebody said, tax credits and tax loopholes are to a politician what cocktails are to an alcoholic.
 
-[00:34:12] Art Bell:  
+[00:34:12] Art Bell (recording):  
 Is there any practical way to force them to do what they should do, but probably won't?
 
-[00:34:19] Steve Forbes:  
+[00:34:19] Steve Forbes (recording):  
 I think ultimately it's going to have to be public opinion. If you change that tax code, make it simple. We have now seven and a half million words in the tax code, ten times the size of the Bible. If you make those kind of changes and take their power away, you change the whole dynamic, and then we can start to make some real reforms.
 
-[00:34:42] Art Bell:  
+[00:34:42] Art Bell (recording):  
 All right, the 105th Congress is probably going to be fighting about the constitutional amendment and a lot of other things that, as you suggest, will probably end up being frustrating and going nowhere. What should the 105th Congress be doing now?
 
-[00:34:57] Steve Forbes:  
+[00:34:57] Steve Forbes (recording):  
 They should be doing several things. One is set the foundation for genuine tax reform. Try to get, as a beginning, a genuine cut in things like the capital gains tax, but make it clear that they're setting the foundation that if the voters want, the foundation will be there to junk this complex, corrupting tax code and replace it with something that people can actually understand, including the tax collectors, genuine social security reform, genuine Medicare reform, such as medical savings accounts, which, if done right, would give people more control, better coverage at less cost. We've tried a variation of that at *Forbes* magazine for five years, and our costs per person are less today than they were five years ago. Not one of our people is on managed care. Three thousand other employers have tried it. The United Mine Workers have tried it. It works. Consumerism works. Give people control, and they will do a better job than the bureaucracies.
 
-[00:35:57] Art Bell:  
+[00:35:57] Art Bell (recording):  
 You just went through a presidential campaign, in which because of your fortunate situation you were able to generally fund as you needed to, I guess. But the other two major parties, both are now under investigation. The Democrats, perhaps to a greater degree, and the Republicans to a lesser degree, I think. Fred Thompson's getting all set up to investigate everything. The question is, campaign finance, of course, and I'm sure you you must have some views on this. We're going to go through literal hell politically this year on this subject. What would you do?
 
-[00:36:36] Steve Forbes:  
+[00:36:36] Steve Forbes (recording):  
 I think the key is to recognize that the so-called reforms they put in 20 years ago, again trying to micromanage everything, is one reason why we have the mess today. I believe that they should raise significantly caps on individual contributions, as long as there's prompt and full disclosure. If you make a major contribution to a candidate, it's public knowledge within 48 hours. There's no reason why that can't be done, and let the voters decide if the candidate has sold his soul to an individual or to a special interest group.
 
-[00:37:10] Art Bell:  
+[00:37:10] Art Bell (recording):  
 So you're on the side then of campaign donations really being a First Amendment issue. In other words, money for supporting a candidate who has a particular point of view that you share is a First Amendment right.
 
-[00:37:25] Steve Forbes:  
+[00:37:25] Steve Forbes (recording):  
 It's getting giving people the means to get their message out. The key is though full disclosure. Right now, with the system they have, you have massive amounts, even if they obey the law of hypocrisy. They have these so-called independent committees. Right now, they can make expenditures, raise money, and that's not publicly disclosed. So I believe in full public disclosure. If you set up the committee, everyone should see where you're getting the money from, where the money is going. I mean, the unions poured millions in some of these congressional and senate races, and we still don't know where that money came from.
 
-[00:38:04] Art Bell:  
+[00:38:04] Art Bell (recording):  
 All right. Well, it's going to be an interesting year, and there are a lot of investigations, not just campaign finance, but of course all the Gates. And I'm not even going to bother going through them. I'm just going to ask you whether, in your view, any of these investigations ultimately will really go anywhere, or will the people with the power protect themselves?
 
-[00:38:24] Steve Forbes:  
+[00:38:24] Steve Forbes (recording):  
 Well, they're certainly going to try to protect themselves. You see it with this White House, where Clinton can show himself to be a great master, great wonk, and great detail. Suddenly, they have these huge memory lapses on certain things. You're going to see a lot of that. But I think there will be. I think some of this is going to hurt. It is going to stick, and that may, funny enough, if the opposition and pro-growth Democrats play their cards right, might force the president to do some reforms that he might not do otherwise, including the tax
 
-[00:39:01] Art Bell:  
+[00:39:01] Art Bell (recording):  
 Words, somebody may actually have to pay for mistakes that were made.
 
-[00:39:06] Steve Forbes:  
+[00:39:06] Steve Forbes (recording):  
 Revolutionary, isn't it?
 
-[00:39:08] Art Bell:  
+[00:39:08] Art Bell (recording):  
 Yes, revolutionary. The president will also, I'm told, propose tonight college tuition tax credits of fifteen hundred dollars, ten thousand dollar tax deduction, that sort of thing. He's going to concentrate a lot on the area of education. Do you applaud that, or think that it's a a ruse?
 
-[00:39:28] Steve Forbes:  
+[00:39:28] Steve Forbes (recording):  
 Well, unfortunately, again, it gets back to this idea: they take your money and then they find a way to pretend to give it back to you, and you applaud that they're being so nice and considerate of some of the expenses you face in trying to raise a family, get your kids educated. I think the key thing is. on that kind of tax credit. Why not first let people keep more of what they earn, and then they do have programs now. We can get grants, you can get loans if those need beefing up to help some people. Fine, do that. But trying to use the tax code, they'll do it in ways where a lot of people won't get what they've been promised. It'll increase the power of the bureaucracy, and we're not going to end up getting as much as we think we're going to get. It's the typical Washington game: make it sound nice, make it sound like they're doing something in an area that people really feel there's a need in, but it's always less than meets the eye.
 
-[00:40:24] Art Bell:  
+[00:40:24] Art Bell (recording):  
 Well, Mr. Forbes, that was your message. How do we get that message? Empowerment by actually returning the money to the people or letting them keep it-better said. How do we get that message to resonate with the American people and then translate it into votes for somebody like yourself, who would actually get it done?
 
-[00:40:41] Steve Forbes:  
+[00:40:41] Steve Forbes (recording):  
 I think the key is persistence. Doing what you're doing, this new organization that you mentioned, that I'm starting to promote issues like the flat tax and a new system for younger people, final control of the schools. There are a number of organizations out there working on some of these issues, and we just have to keep hammering away. When people, one of the things I discovered in the campaign was that people were genuinely interested in major reforms, even if they didn't agree with what you proposed. They wanted a real discussion on it, a chance to ask real questions on People do go beyond sound bites if they think there's something worth talking about.
 
-[00:41:21] Art Bell:  
+[00:41:21] Art Bell (recording):  
 But those are the people that are engaged, and what I don't, what I haven't figured out is how to engage those who just frankly don't care or who have given up. And there's got to be some way to engage those people. If you could do that, then you'd really be on the way.
 
-[00:41:36] Steve Forbes:  
+[00:41:36] Steve Forbes (recording):  
 I think persistence is the key. You keep hammering away on the message, and then people, more and more people, say, Hey, let's make this happen. If you look at the history of some of the great changes we've had in our country in the past, starting with our own independence, you recognize that it took years of work, grassroots work, to get the message out there, and then it begins to take hold. But the key is not to give up on it. The key is to be persistent, find ways to persuade people, try to find new ways to engage people, and eventually, if it's right, it will come to pass.
 
-[00:42:10] Art Bell:  
+[00:42:10] Art Bell (recording):  
 Mr. Forbes, you mentioned persistence. When the next opportunity comes to run for president, do you intend to be persistent?
 
-[00:42:18] Steve Forbes:  
+[00:42:18] Steve Forbes (recording):  
 Well, one way or the other, it's much too early to tell even who the players are going to be. But one way or the other, I will remain engaged. And one of the things I hope that this new organization I'm starting will achieve, help achieve, working with others, is that regardless of who emerges, we're going to help set an agenda that they will respond to, have to respond to, because of public support. So we will get some of these reforms.
 
-[00:42:43] Art Bell:  
+[00:42:43] Art Bell (recording):  
 All right. As a final question. Looking at the market this year, you gave me some generally good advice. It sounded like my financial advisor. But what do you believe will occur to the market this year?
 
-[00:42:57] Steve Forbes:  
+[00:42:57] Steve Forbes (recording):  
 I don't think much is going to. I don't think the market is going to be much higher at the end of the year than it was at the beginning of the year. There are going to be some ups and downs. The key to keep your eye on is what this Congress does. If they do something good on the tax front, if they keep the administration from going crazy on new regulations, then I think we have some hope. But if they give up on a real tax bill, if they don't, if they retreat, if they started to do last year on some of these regulations, then this economy is going to really slow.
 
-[00:43:30] Art Bell:  
+[00:43:30] Art Bell (recording):  
 Well, I'll cross my fingers, and I'm sure you will, Mr. Forbes. It has been a distinct pleasure and honor to have you on the program, short as it has been. Let us do it again sometime.
 
-[00:43:39] Steve Forbes:  
+[00:43:39] Steve Forbes (recording):  
 I look forward to it.
 
-[00:43:40] Art Bell:  
+[00:43:40] Art Bell (recording):  
 Oh, thank you so much.
 
 [00:43:42] Art Bell:  
