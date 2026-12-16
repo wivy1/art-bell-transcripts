@@ -202,7 +202,7 @@ Yeah, hello, Art.
 Hi.
 
 [00:33:46] Caller 4 (Dennis):  
-This is Dennis. Call listening to 550 KFYI Phoenix.
+This is Dennis listening to 550 KFYI Phoenix.
 
 [00:33:50] Art Bell:  
 Yes, sir.
