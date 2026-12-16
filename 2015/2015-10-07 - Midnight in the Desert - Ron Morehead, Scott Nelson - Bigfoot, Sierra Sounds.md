@@ -1152,7 +1152,7 @@ I wasn't thinking about it at the time, or I might not have done what I did. But
 [01:33:03] Art Bell:  
 All right, Vocal Exchange Two. Here it comes. I think.
 
-[01:33:17] Unknown Speaker 1:  
+[01:33:17] Unknown Speaker 1 (recording):  
 We sure know what it is.
 
 [01:34:13] Ron Morehead:  
@@ -1191,7 +1191,7 @@ Yeah. Oh, absolutely. It's communicating, yeah.
 [01:35:16] Art Bell:  
 All right, we're going to do this one again. Listen very carefully, everybody, and you can tell which one is Ron very easily.
 
-[01:35:34] Unknown Speaker 1:  
+[01:35:34] Unknown Speaker 1 (recording):  
 We sure know what it is.
 
 [01:36:34] Art Bell:  
@@ -1305,7 +1305,7 @@ The nature of language would say that if that species wide, if one clan has lang
 [01:43:22] Art Bell:  
 Okay. All right, gentlemen, hold tight. Here we go. One more time.
 
-[01:43:48] Unknown Speaker 1:  
+[01:43:48] Unknown Speaker 1 (recording):  
 Right there, just seen him go right through there.
 
 [01:43:54] Art Bell:  
