@@ -1968,10 +1968,10 @@ You ever come to any senses of what it might mean to you, or?
 Not even close.
 
 [02:34:10] Caller 21 (Stan):  
-Well, yeah, a caller's talking about the pyramids. You don't have any urges of going back there again, do
+Well, yeah, a caller's talking about the pyramids. You don't have any urges of going back there again, do you?
 
 [02:34:15] Art Bell:  
-You? No.
+No.
 
 [02:34:15] Caller 21 (Stan):  
 You don't.
