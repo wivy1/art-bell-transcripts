@@ -815,10 +815,10 @@ All right. Did this thing just suddenly disappear? Did it suddenly take off? Wha
 Well, it it it was going very slow with absolutely no noise. Right on it. Yeah, no, we couldn't hear anything. Yeah, unlike like an airplane that we would hear, like normally hear, right, or a jet or something. Yeah. So we were out there somewhere, you know, between three and five minutes watching it. And again, I'm not more than a mile and a half from that mountain that it came over. So it was, it and it passed our house, and we kept we could see it. It was so huge, and we're looking at planes. I mean, that's what was weird. You could see jets just around in the normal pattern around Phoenix. That, by the way, I went out later and I could cover with my thumb just to give you an idea. And and and these are low jets, ready to make the circle to go land at Sky Harbor. And we kept watching it. Approximately, I would guess down to McDowell, which is two miles away from me. And then we were just so fascinated. And all of a sudden, we saw it just jet off. I mean, jet south, just like just.
 
 [00:58:17] Art Bell:  
-All right. Now you see that's very important. So you actually saw motion. You saw it take off, just like that. Oh my
+All right. Now you see that's very important. So you actually saw motion. You saw it take off, just like that.
 
 [00:58:26] Sue Watson:  
-Gosh! Yes.
+Oh my gosh! Yes.
 
 [00:58:28] Art Bell:  
 All right. You see, almost
@@ -1406,13 +1406,13 @@ Right? In any of the examinations you did, Jim, were you able to determine form 
 Well, one thing that I had to keep quiet about was the fact that Dr. Lynne existed and that she had film.
 
 [01:43:32] Art Bell:  
-Yeah, she obviously wasn't ready to come
+Yeah, she obviously wasn't ready to come forward.
 
 [01:43:34] Jim Dilettoso:  
-Forward. Right. And
+Right.
 
 [01:43:35] Art Bell:  
-Actually, I've never heard of her until tonight.
+And actually, I've never heard of her until tonight.
 
 [01:43:37] Jim Dilettoso:  
 Yeah. Well, there were two things going on at the same time right then. One, we were doing a project with TRW concerning spectrum analysis and spectral analysis software. Right. Shouldn't have been using it to test these kind of things. Oh. About it.
@@ -1478,10 +1478,10 @@ The Maryland National Guard was already landed at 8:30 at Davis-Monthan Air Forc
 There were actually. I think this whole thing was kind of split into two segments. One that occurred around 8:30 local time, and another that occurred around ten. Is that right, Peter?
 
 [01:47:18] Peter Davenport:  
-There were events all during that time, but there were clusters of events, and I think you have it right. Are a lot of early ones, and then later quarter of
+There were events all during that time, but there were clusters of events, and I think you have it right. Are a lot of early ones, and then later quarter of ten or so.
 
 [01:47:27] Jim Dilettoso:  
-Ten or so. Yes, which Michael Tanner has precisely clustered into a taxonomy that reveals that it wasn't one formation or one large ship with orbs breaking away from it. They were separate command and control objects going on.
+Yes, which Michael Tanner has precisely clustered into a taxonomy that reveals that it wasn't one formation or one large ship with orbs breaking away from it. They were separate command and control objects going on.
 
 [01:47:44] Art Bell:  
 In military, we call that a cluster flight.
