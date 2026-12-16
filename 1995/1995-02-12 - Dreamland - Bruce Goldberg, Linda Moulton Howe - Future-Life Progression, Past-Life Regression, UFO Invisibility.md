@@ -483,7 +483,7 @@ Having said that, though.
 [00:49:54] Bruce Goldberg:  
 All right. Having said that, the the dream himself- If the dream, if he was, if the dream convinced him one way or another, that's one thing. If the dream upset him, see the lie detector or polygraph, which of course is not admissible, only detects emotional spikes in your system. When you lie, you're supposed to have worry about it and get stressed, and the BMR, the basic metabolic rate, and the heart rate and the pulse rate supposed to go up, and that's what the lie detector is measuring. That's all it measures.
 
-John Jonesy was infamous for being able to take lie detector tests when it wasn't possible and pass them. That's true. It's quite true. And he and he asked an FBI agent. I'll tell you about that. They, I have former agents who worked with me who told me that, and I've also read reports on that. He was, he was, he had no, no super ego, no soul, literally. He could just simply lie like a trooper. Didn't think it was lying, or didn't. He could just simply get away with it.
+John Dillinger was infamous for being able to take lie detector tests when it wasn't possible and pass them. That's true. It's quite true. And he and he asked an FBI agent. I'll tell you about that. They, I have former agents who worked with me who told me that, and I've also read reports on that. He was, he was, he had no, no super ego, no soul, literally. He could just simply lie like a trooper. Didn't think it was lying, or didn't. He could just simply get away with it.
 
 So, if anything, if he dreamt about his old TV series being canceled, you know, anything that would upset him, then that would make the lie detector, of course, the spike and jump and make him sound like he was lying.
 
