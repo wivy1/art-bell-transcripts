@@ -108,7 +108,7 @@ Okay. Yeah, I mean, I figured you guys had your disagreements.
 All right. I've never interviewed Alex, so we don't have disagreements per se, because we have never spoken. However, I know without question what his position is. What I am going to do is I'm going to hold a discussion with all of you on 9/11. That I'm going to do. I'm not going to bring any of the so-called experts on on either side of the question. I'm going to, I guess, kind of do a giant poll and discussion with the audience, and we're going to find out how many people. Now I know that given that opportunity, all of the 9/11 conspiracy groups will gather their forces together and try and flood the lines. But there are millions of people out there, so what we'll have is an open discussion one of these days. I promised it a couple of weeks ago on 9/11. I'm not afraid of it. I just don't. I don't happen to believe it, but I think there are a sufficient number of people out there that do believe in it now to warrant a discussion about it. In terms of having an advocate for either side on the air, I don't. I don't think I'm going to do that. Hi there, on a wild card line, you are on the air.
 
 [00:18:30] Caller 4 (Walter):  
-Hello, Art. This is Walter. This is Walter from of an Eatontown, Washington.
+Hello, Art. This is Walter. This is Walter from up in Eatonville, Washington.
 
 [00:18:35] Art Bell:  
 Yes.
