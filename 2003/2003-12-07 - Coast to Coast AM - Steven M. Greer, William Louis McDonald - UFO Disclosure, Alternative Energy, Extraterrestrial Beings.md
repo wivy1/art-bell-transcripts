@@ -1697,7 +1697,7 @@ Can I thank a few people?
 Well, you can, and I would. If you've got a book you want to promote, do it. If you've got a website, do it.
 
 [02:48:56] William Louis McDonald:  
-Okay. First of all, I want to thank Stephanie for helping us out this week. Thank you, Stephanie. Worked. She's a producer over at the office.
+Okay. First of all, I want to thank Stephanie for helping us out this week. Thank you, Stephanie. She really worked. She's a producer over at the office.
 
 [02:49:07] Art Bell:  
 Oh, I know.
