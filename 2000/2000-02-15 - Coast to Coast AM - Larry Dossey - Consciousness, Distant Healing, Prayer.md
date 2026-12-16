@@ -1664,7 +1664,13 @@ Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of t
 Ah, good morning. Memories, huh? Memories from the last millennium. Good morning, everybody. I'm Art Bell, and this is Open Lines on Coast to Coast AM. All right, here we go again. Open lines. First time caller line. You're on the air. Good morning.
 
 [02:21:53] Caller 17 (Jasmine):  
-Hi. Hi. This is Jasmine from Iowa.
+Hi.
+
+[02:21:54] Art Bell:  
+Hi.
+
+[02:21:54] Caller 17 (Jasmine):  
+This is Jasmine from Iowa.
 
 [02:21:57] Art Bell:  
 Jasmine, that's a nice name.
