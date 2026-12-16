@@ -1537,14 +1537,11 @@ As the fortune teller told you, you're entering this new phase, and you the barr
 [01:33:19] Art Bell:  
 I'm not happy about this.
 
-[01:33:21] Katia Romanoff:  
-I'm
-
 [01:33:22] Art Bell:  
-Serious. I'm not happy about this.
+I'm serious. I'm not happy about this.
 
 [01:33:24] Katia Romanoff:  
-You're not happy.
+You're not happy?
 
 [01:33:25] Art Bell:  
 No, I'm not. I'm not happy. No.
