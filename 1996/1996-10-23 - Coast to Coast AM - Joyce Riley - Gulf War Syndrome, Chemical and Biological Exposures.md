@@ -1022,7 +1022,7 @@ That is correct. At every garden reserve unit on Saturdays now, at those UTA mee
 All right, Wildcard Line, you're on the air with Joyce Riley. Hello.
 
 [01:33:23] Caller 7 (Joe):  
-Yeah, this is Joe calling you for me. It's Los Angeles from KABC AM Radio.
+Yeah, this is Joe calling you from East Los Angeles from KABC AM Radio.
 
 [01:33:28] Art Bell:  
 Yes, hi Joe.
