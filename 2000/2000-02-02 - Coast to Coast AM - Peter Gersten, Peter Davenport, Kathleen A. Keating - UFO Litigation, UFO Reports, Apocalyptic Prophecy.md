@@ -2717,13 +2717,10 @@ It is, and you know, Julia said they went down into the earth.
 Yes.
 
 [02:40:43] Kathleen A. Keating:  
-Most theologians believe hell is in the center,
+Most theologians believe hell is in the center.
 
-[02:40:46] Art Bell:  
-And that's where the
-
-[02:40:47] Kathleen A. Keating:  
-Ships are going. So.
+[02:40:46] Kathleen A. Keating:  
+And that's where the ships are going. So.
 
 [02:40:50] Art Bell:  
 All right, wild card line, you're on the air. Hello.
