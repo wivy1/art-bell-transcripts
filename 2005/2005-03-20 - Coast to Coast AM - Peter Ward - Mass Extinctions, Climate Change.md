@@ -1044,10 +1044,10 @@ But doggone, you know, Peter, I've been hearing these news stories about coral r
 Well, the problem is too that if you get past a certain temperature range, they do die.
 
 [01:12:17] Art Bell:  
-Yes, I
+Yes.
 
 [01:12:18] Peter Ward:  
-Mean they have a pretty critical temperature threshold, and what we're doing now is again the temperature rises are are historic, and the rate at which it seems to be going up-and this is what spooks me again-is looking at past some of the past mass extinctions. There are about fifteen past mass extinctions, and we can only find one of them that's been caused by asteroid impact, and the other fourteen all seem to be related to rapid rise in carbon dioxide.
+I mean, they have a pretty critical temperature threshold, and what we're doing now is again the temperature rises are are historic, and the rate at which it seems to be going up-and this is what spooks me again-is looking at past some of the past mass extinctions. There are about fifteen past mass extinctions, and we can only find one of them that's been caused by asteroid impact, and the other fourteen all seem to be related to rapid rise in carbon dioxide.
 
 [01:12:47] Art Bell:  
 Do you project this scenario to the universe in general? In other words, when we're talking about the possibility of alien or intelligent life evolving on another planet somewhere, do you think it unlikely because they go through exactly the same cycles that you're talking to us about us going through right now? In other words, if if in another hundred years it's going to look as you've suggested in two hundred years, who knows? I mean, I can see that after a while we wouldn't have the ability to contact anybody else, much less the will. We'd be might not even be here. So, is that what happens on planet after planet after planet? These cycles that eradicate life, generally.
@@ -1140,10 +1140,10 @@ I remember when there was a water crisis, and I won't even say where it doesn't 
 Well, that seems to be what the solution is out here, and the West is the most liberal of the states. So I was quite surprised Oregon would take that measure, but it was it was disconcerting, put it that way.
 
 [01:19:50] Art Bell:  
-We're talking about money here, Peter. Yeah,
+We're talking about money here, Peter.
 
 [01:19:52] Peter Ward:  
-We are.
+Yeah, we are.
 
 [01:19:53] Art Bell:  
 And in fact, with the entire process that you and I are talking about, you know, the changeover and using so much less and all the rest-it's all money, Peter. And always follow the money. And so the possibility of doing what you're suggesting we would have to do to stop our otherwise probable future-it ain't going to happen.
@@ -2273,11 +2273,8 @@ Hmm.
 [02:28:47] Peter Ward:  
 And we've just come through the ten thousand. Well, actually, I'm sorry, wrong. Ninety thousand years of cold and ten thousand warm. We've just had ten thousand warm since the last glaciation, so we should expect to dip now into a new glaciation that should last about ninety thousand years.
 
-[02:29:01] Unknown Speaker 10:  
-That's
-
-[02:29:02] Peter Ward:  
-Not going to happen. I mean, the CO two we're pumping in now is going to make sure we don't go into a new glaciation. So, in some respect, actually, this we are saving ourselves from glaciation, but it's not not a fifty thousand year cycle. Actually,
+[02:29:01] Peter Ward:  
+That's not going to happen. I mean, the CO two we're pumping in now is going to make sure we don't go into a new glaciation. So, in some respect, actually, this we are saving ourselves from glaciation, but it's not not a fifty thousand year cycle. Actually,
 
 [02:29:16] Art Bell:  
 Is is it as he suggested, sinusoidal? So, so it's. I mean, can we
@@ -2462,7 +2459,7 @@ A phone.
 [02:45:23] Art Bell:  
 A phone. You're going to have to yell at us because you're not very loud.
 
-[02:45:26] Unknown Speaker 11:  
+[02:45:26] Unknown Speaker 10:  
 Okay.
 
 [02:45:27] Caller 18 (Patrick):  
@@ -2516,7 +2513,7 @@ Oh yes, and the reason we're not being hit is because of Jupiter. And one of the
 [02:48:02] Art Bell:  
 People may remember the how many objects hit Jupiter just not very long ago. It was what thirteen or something.
 
-[02:48:12] Unknown Speaker 12:  
+[02:48:12] Unknown Speaker 11:  
 Yeah,
 
 [02:48:12] Art Bell:  
