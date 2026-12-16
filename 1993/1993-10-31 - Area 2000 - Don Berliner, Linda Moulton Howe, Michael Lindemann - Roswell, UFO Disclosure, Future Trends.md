@@ -1038,10 +1038,10 @@ All right.
 I have a series of two questions here. My first question has two parts. And in contact with aliens, whether it be through direct contact in a civilized or peaceful manner, could they possibly be considered our friends? And second, the second part of that question: in contact with aliens in a traumatic or frightening experience, such as an abduction or a possible biological testing, could they be considered our enemies? And the second question: Do all supposed aliens, in all documented cases or reported cases for that matter, look like the traditional big head, big eyes, human-like body, or are there other types that are out there?
 
 [01:25:45] Art Bell:  
-All right, those are a couple of good questions. On the matter of their being friends or enemies?
+All right, those are a couple of good questions.
 
 [01:25:51] Don Berliner:  
-They seem to control contact or meetings or communication. And the feeling that abductees come away with is that they're neither friends nor enemies. They treat humans like laboratory animals. They have no apparent feeling toward them one way or the other. They're using them for something, and sending them back where they came from. So I don't know that you could call them friends or enemies.
+On the matter of their being friends or enemies, they seem to control contact or meetings or communication. And the feeling that abductees come away with is that they're neither friends nor enemies. They treat humans like laboratory animals. They have no apparent feeling toward them one way or the other. They're using them for something, and sending them back where they came from. So I don't know that you could call them friends or enemies.
 
 As far as the type, the most common type is the little big-headed gray fellers, but there are other types described frequently. Some that look pretty much like humans, some that are kind of halfway between the human types and the little gray guys, and occasionally something else, some really weird ones.
 
