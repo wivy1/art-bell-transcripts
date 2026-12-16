@@ -1003,15 +1003,33 @@ I'm in Phoenix, Arizona.
 Okay.
 
 [01:50:07] Caller 4:  
-Yeah, I want to agree with Hoagland. I believe that the government does hide things that they think that, or edit material that they don't want common people to know. But on another topic, let me stop you there. Okay. Under a constitutional republic, are you willing to to stand for that? No, I don't feel that they should hide any information or edit material that is other than the truth. I think that we need to decide on that. Yeah, but you
+Yeah, I want to agree with Hoagland. I believe that the government does hide things that they think that, or edit material that they don't want common people to know. But on another topic...
+
+[01:50:24] Richard C. Hoagland:  
+Let me stop you there.
+
+[01:50:25] Caller 4:  
+Okay.
+
+[01:50:26] Richard C. Hoagland:  
+Under a constitutional republic, are you willing to to stand for that?
+
+[01:50:31] Caller 4:  
+No, I don't feel that they should hide any information or edit material that is other than the truth. I think that we need to decide on that.
 
 [01:50:44] Richard C. Hoagland:  
-Can't decide unless you know it, right? Yeah, that's true. What we're trying to do in this process is to unravel the skeins and the threads of deception. And there has been one heck of a grand deception going on here for over a generation, and get at the truth, whatever the truth is.
+Yeah, but you can't decide unless you know it, right?
 
-And we have bits and pieces of it, but we certainly don't have a complete picture yet. But we will if we continue this
+[01:50:45] Caller 4:  
+Yeah, that's true.
 
-[01:51:05] Caller 4:  
-Process with a little help from our friends. We will. Yeah, and I'm looking forward to looking at the material on the on the Enterprise, and can't wait to see that.
+[01:50:46] Richard C. Hoagland:  
+What we're trying to do in this process is to unravel the skeins and the threads of deception. And there has been one heck of a grand deception going on here for over a generation, and get at the truth, whatever the truth is.
+
+And we have bits and pieces of it, but we certainly don't have a complete picture yet. But we will if we continue this process with a little help from our friends. We will.
+
+[01:51:08] Caller 4:  
+Yeah, and I'm looking forward to looking at the material on the on the Enterprise, and can't wait to see that.
 
 [01:51:15] Richard C. Hoagland:  
 It will be probably posted by Keith Willing tomorrow night. Alrighty. Alright, good.
