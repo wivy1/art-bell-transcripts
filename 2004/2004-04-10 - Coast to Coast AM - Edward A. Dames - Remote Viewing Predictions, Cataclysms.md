@@ -1336,8 +1336,11 @@ Well, happy to give you plugs. The latest CD. When is this going to be? Is this 
 [02:02:27] Edward A. Dames:  
 The Killshot will be available in a month, and that's a small, inexpensive CD. It just covers everything we covered tonight, and with the actual remote viewing sessions and examples, and then the new streamlined remote viewing home study course. That's a four pack CD. That'll be out in two months, and that's worthwhile for those you who don't want to learn it in person at one of my workshops.
 
-[02:02:54] Art Bell:  
-Do you want an order line? I'll go right ahead, Ed.
+[02:02:55] Edward A. Dames:  
+Do you want an order line?
+
+[02:02:57] Art Bell:  
+Yeah, go right ahead, Ed.
 
 [02:02:59] Edward A. Dames:  
 Okay, for to sign up for a workshop, I teach these personally, and or to order any of the educational products that I that I've created is the order line is 1-866-607-8439. That's a toll free number.
