@@ -1269,7 +1269,7 @@ Yes, yes. I, you know, that we've gone round and round about this, and we, I tal
 I haven't. No, I haven't.
 
 [01:44:38] Art Bell:  
-Okay, these are people who take recording tape, or now they're into the digital world, and they go to certain places and they create intent to get messages from the dead. And, Dianne, they do, and I, I've heard them. I've played them on the air. This is this voice phenomena. I'm sure you've heard of it.
+Okay, these are people who take recording tape, or now they're into the digital world, and they go to certain places and they create intent to get messages from the dead. And, Dianne, they do, and I've heard them. I've played them on the air. This is this voice phenomena. I'm sure you've heard of it.
 
 [01:45:04] Dianne Arcangel:  
 Yes.
