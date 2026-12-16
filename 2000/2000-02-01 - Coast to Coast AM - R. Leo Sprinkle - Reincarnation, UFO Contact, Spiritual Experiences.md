@@ -29,10 +29,10 @@ Well, I started surveys in 1961 and 62 at the University of North Dakota, and th
 40 years, wow. I, you know, if memory serves me, which it does less and less lately, I think that you, I interviewed you on a program called Area 2000 in Las Vegas a long time ago.
 
 [00:04:32] R. Leo Sprinkle:  
-Your your memory may be correct, but mine is such that I can't really confirm it. I I don't recall.
+Your memory may be correct, but mine is such that I can't really confirm it. I don't recall.
 
 [00:04:38] Art Bell:  
-Well, it happens to us. But yeah, I think we did talk once before. But this will be just like a whole new talk. When I when I last talked to you, I was speaking purely as a. I don't know. Uninitiated. Un. I was not initiated into the reality of what is. And since that time, I've had two experiences with craft that were impossible, close experiences. And the conclusion I came to after seeing what I saw Was that either we have technology that's so far ahead of anything we can even imagine, no anti-gravity, all the rest of it, or it's from elsewhere, or elsewhere? I don't know, but that's you can only come to those conclusions. It boils down to that. This thing was 150 feet above me, a triangle. Could throw a rock at the damn thing. I was with my wife, came over silently, not making a sound. A gigantic thing, you know. Stars went away, moon went away. Really a close encounter. It changes you.
+Well, it happens to us. But yeah, I think we did talk once before. But this will be just like a whole new talk. When I when I last talked to you, I was speaking purely as a. I don't know. Uninitiated. Un. I was not initiated into the reality of what is. And since that time, I've had two experiences with craft that were impossible, close experiences. And the conclusion I came to after seeing what I saw Was that either we have technology that's so far ahead of anything we can even imagine, you know, anti-gravity, all the rest of it, or it's from elsewhere, or elsewhere? I don't know, but that's you can only come to those conclusions. It boils down to that. This thing was 150 feet above me, a triangle. Could throw a rock at the damn thing. I was with my wife, came over silently, not making a sound. A gigantic thing, you know. Stars went away, moon went away. Really a close encounter. It changes you.
 
 [00:05:47] R. Leo Sprinkle:  
 Yes, indeed.
@@ -80,7 +80,7 @@ So you you don't question the fact of a cover-up? You you believe that factions 
 One young man asked me, said Leo, do you think there's a cover-up? And I said, yes, I think there's evidence for a cover-up at the ET level. I think there's evidence for cover-up at the governmental level. But I said, I know damn well there's cover-up at the personal level. And he looked at me kind of strangely because he just got to tell me, Leo, don't tell anybody about my sighting. So I said, if we don't talk about our personal sightings, then how can we expect people in governmental circles to talk about what they know. So I, I know a lot of people want it to come from the top down, but I think the push is from the bottom up. I think as we, as a humanity, become more and more aware, then we will almost automatically give encouragement to the authorities to release information.
 
 [00:11:36] Art Bell:  
-Academically, just toying with the idea for a moment, if if there is a cover up, let us assume for the sake of this discussion there is. Do you think that it is a widespread piece of information within our government or tightly held, even from presidents? What have you? What do you think about that?
+Academically, just toying with the idea for a moment, if there is a cover up, let us assume for the sake of this discussion there is. Do you think that it is a widespread piece of information within our government or tightly held, even from presidents? What have you? What do you think about that?
 
 [00:11:59] R. Leo Sprinkle:  
 I don't know myself, but people I trust, who are closer to the, the compartmentalization, claim that it's much more like a shadow government or much more like
@@ -149,7 +149,7 @@ You're welcome, call me Leo, if you wish. But yes, indeed, it seems as if the qu
 Or is it the security of their secret from us? All right, Leo, hold on. Somehow, somebody with a doctorate deserves a professor title, and he does. So I'll see what I can do. I don't know. That's pretty informal. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:19:30] Ross Mitchell:  
-Want to take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two. The Wildcard line is open at one seven seven five seven two seven twelve ninety five. And to reach Art on the toll free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Want to take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:20:18] Art Bell:  
 Professor Leo Sprinkle is here. He's been around a long, long time investigating kinds of things that we talk about on this program. He knew Doctor Sagan, and I am going to ask him about Doctor Sagan in a moment. Somebody who was on, I guess, boards with him. So we'll ask about Doctor Sagan because he's a pretty interesting topic. All right, back now to Professor Leo Sprinkle, and welcome back. Here we are again. You served on some committees, I guess, with Doctor Sagan, Carl Sagan.
@@ -320,7 +320,7 @@ Doctor, hold on. We'll be right back. We're going to break here at the top of th
 Our.
 
 [00:39:45] Ross Mitchell:  
-Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two. The wild card line is open at one seven seven five seven two seven twelve ninety five. And to call Art on the toll free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:40:21] Art Bell:  
 You know the the movie we were talking about that I have so much respect for. That was for Carl Sagan's Contact. That's where that bumper came from. Remember that in the movie? Want to take a ride? I couldn't resist. Professor Leo Sprinkle, we'll be right back. Once again, Professor Leo Sprinkle, Doctor, did you get a chance to see the Sixth Sense?
@@ -516,7 +516,7 @@ That it seems as if some questions, you know, for example, a person could ask hi
 That's an interesting idea. Now, now, just during the course of our conversation here, my wife brought in two little plates. One plate has an orange on it, unpeeled, and the other has a chocolate chip cookie. I'm telling you right now that my arm keeps drifting toward the chocolate chip cookie and voluntarily rises over the over the orange. Hold on, out there, we'll be right back. This is true. See him? I'm holding him up to the camera. about you? How do you do with the test? We'll be right back.
 
 [01:00:34] Ross Mitchell:  
-Have them dial eight hundred eight nine three zero nine zero three. That's eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Have them dial 800-893-0903. That's 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:00:47] Art Bell:  
 Been around before. That's the that's the premiere tune about reincarnation. Any idea who sings that? It's quite a distinguished group, and it's not a very well-known song either. It's "Highwayman" by the Highwaymen, who happen to be Waylon Jennings, Willie Nelson, Johnny Cash, Kris Kristofferson. We'll be right back. All right, just a quick note for Gwen, who sent me a photograph, and all of you, please. Gwen, you sent me a photograph, and you ask, " do I see the angels? Do I see the Native Americans? When I see Gwen, you see when you send a photograph by fax, what you get on the other end is a black blob of nothing. So it turns out being a waste of not only paper but toner as well. Just get a black blob, that's all. So if you're going to send a photograph like that, don't do it by fax. Send it by in email, you know, a scanned copy of it or something. This you ought to see. I just get these black blobs, not even a hint of a photograph here. Just a quick instruction for you all in case you were thinking of sending it. Don't send it that way. Send it as an attachment in email. Now, back to Professor Leo Sprinkle, and Professor, somebody sends in two really good questions about past lives. Tough questions. If reincarnation was real, one question: one, why can't we remember our lives, life, life to life, so that we can improve and our karma, have better karma? If we can't remember and learn from something consciously, then reincarnation is pointless. People can only remember, and he puts that in quotes, their past lives when involved in such highly suspect practices as past life regression.
@@ -663,13 +663,13 @@ Got
 A heartache.
 
 [01:18:45] Ross Mitchell:  
-Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code seven seven five seven two seven twelve twenty two, or call the wildcard line at seven seven five seven two seven twelve ninety five to talk with Art on the toll free international line. Call your AT&T operator and then dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell.
+Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295 to talk with Art on the toll free international line. Call your AT&T operator and then dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:19:20] Art Bell:  
-You know there's a lot of energy in this record, and I think that's what I like about it. Doctor Leo Sprinkle, you should have been paying attention to those phone numbers because we are going to get working over the phone lines and let you ask whatever question you want. Coming up in a moment. Here's something to think about. I kind of like this, Art. I've always wondered if the Greys are friendly, sane beings or evil, insane beings. I think you may have stumbled on the perfect litmus test for them: Ramona's cookies versus orange test. Would they choose the cookie or the orange? If they go for the cookie, we're okay. But if they go for the orange, we're in trouble, right, Art? I don't know. By the way, man, who wrote that fax to me about the Greys being friendly sane beings or evil insane beings, he finishes up by saying, " You know, Art, I don't think I want to be in a federation of beings that can pass up a chocolate chip cookie for an orange." Welcome back. After we're about to go to the phones, but here's one other really really interesting fax. Responding to the first fax I had to the person who says that he can't remember his past lives and hence they don't exist, can he remember what he did on January 4th two years before? No, make that after he was born. The answer is obviously no. So does that part of his life not exist? In other words, how much can we really remember, even in this life, let alone what happened a few a really good point. Good
+You know there's a lot of energy in this record, and I think that's what I like about it. Doctor Leo Sprinkle, you should have been paying attention to those phone numbers because we are going to get working over the phone lines and let you ask whatever question you want. Coming up in a moment. Here's something to think about. "I kind of like this, Art. I've always wondered if the Greys are friendly, sane beings or evil, insane beings. I think you may have stumbled on the perfect litmus test for them: Ramona's cookies versus orange test. Would they choose the cookie or the orange? If they go for the cookie, we're okay. But if they go for the orange, we're in trouble, right, Art?" I don't know. By the way, man, who wrote that fax to me about the Greys being friendly sane beings or evil insane beings, he finishes up by saying, "You know, Art, I don't think I want to be in a federation of beings that can pass up a chocolate chip cookie for an orange." Welcome back, Doctor. We're about to go to the phones, but here's one other really really interesting fax. Responding to the first fax I had to the person who says that he can't remember his past lives and hence they don't exist, can he remember what he did on January 4th two years before? No, make that after he was born. The answer is obviously no. So does that part of his life not exist? In other words, how much can we really remember, even in this life, let alone what happened a few centuries ago? That's a really good point.
 
 [01:21:01] R. Leo Sprinkle:  
-Point.
+Good point.
 
 [01:21:04] Art Bell:  
 So we don't remember in the first year or two. That's we were alive, but we have no memories of it, not at all. And so
@@ -824,10 +824,10 @@ Better, yes.
 Hi, this is Wayne from Portland calling.
 
 [01:28:18] Art Bell:  
-Yes, sir. And
+Yes, sir.
 
 [01:28:19] Caller 2 (Wayne):  
-I had a comment for you, Art, and then a question for the Doctor.
+And I had a comment for you, Art, and then a question for the Doctor.
 
 [01:28:22] Art Bell:  
 Sure.
@@ -989,10 +989,10 @@ And it may be both, right?
 Okay. One other really big topic I want to cover with you. We've got one more segment to go, Dr. Leo Sprinkle, Professor Sprinkle, is my guest. He's an old hand at this, perhaps researching longer or as long as anybody alive right now in these areas. So, kind of an interesting guy, to say the least. From the High Desert, I'm Art Bell. This is Coast to Coast AM, moving through the nighttime like a freight train. We'll be right back.
 
 [01:39:06] Art Bell:  
-This is for the fellow who called during the break, who's been rocking his brain for the name of the song. That's the name of it, " Ready for the Times to Get Better" by the Angelic Crystal Gayle. And by the way, Crystal's going to be on the show pretty soon. I talked. Actually, I got a got a fax from her manager, and she said the next time she's on West, she's indicated a desire to be on the program. So I'm looking forward to that. Absolute angel, no question about it.
+This is for the fellow who called during the break, who's been racking his brain for the name of the song. That's the name of it, "Ready for the Times to Get Better" by the Angelic Crystal Gayle. And by the way, Crystal's going to be on the show pretty soon. I talked. Actually, I got a got a fax from her manager, and she said the next time she's out West, she's indicated a desire to be on the program. So I'm looking forward to that. Absolute angel, no question about it.
 
 [01:39:42] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First-time callers may reach Art at one seven seven five seven two seven twelve twenty two, and the wildcard line is open at one seven seven five seven two seven twelve ninety five. To reach Art on the toll-free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is coast to coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell from the Kingdom of Nye.
 
 [01:40:17] Art Bell:  
 Professor Leo Sprinkle is my guest, and he'll be right back. Yeah, once again, back to Professor Leo Sprinkle, and Leo, let me ask you this: Assume there is a federation, which I know you believe there is, of peoples that have contacted each other out there. It seems reasonable and even logical. Right now, I mean, there are many views of what's going on on Earth that you can take, but one, there's one big one going on now. We seem to be undergoing a climate change, a serious one too, at the moment. Forty percent of the Arctic ice is gone. We found out that was secret they held during the Cold War. The Antarctic is beginning to break up. I've got another story on. In fact, this morning, big chunks of the Antarctic are going away, and Glaciers are in serious retreat, and there's a lot of environmental trouble going on on Earth. I wonder if membership in that club, you know, whether the invite doesn't come until you pass the test, which is surviving, I suppose, in an industrial age, or you know, getting past it. What do you think?
@@ -1255,7 +1255,7 @@ And also a book, King of Travelers, by Ed Martin, about Jesus' last years in Ind
 Good night.
 
 [01:59:58] Ross Mitchell:  
-Wanna take a ride? call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two. The Wild Card line is open at one seven seven five seven two seven twelve ninety five. And to reach Art on the toll free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is coast to coast AM with Art Bell on the Premiere Radio Networks.
+Wanna take a ride? call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:00:34] Art Bell:  
 It is indeed. Good morning, everybody. A little while ago, we were talking about our earliest memories, and I said I remember when I was in diapers, and I do. And what I remember about them they didn't absorb worth a damn. I mean, once you fouled yourself, you were walking with it until Mom got around to you, and that's what I remember about diapers. How about the rest of you? Remember that that early in your life? About my first memory, damn diapers. Before they had the cloth ones, which I guess needs me. Anyway, we're headed toward open lines. That's coming up next. Stay planted. Yeah, I think the following has to be recognized. This is from Peter in Milwaukee. Says, you know, "Hi Art, about Mission to Mars, the movie coming up. They have a website. I missed the commercial since I didn't watch the Super Bowl. And if you go to their website, it says you'll never see their commercial again, except on that website where you can see it as many times as you want, unless of course you have web TV, like I do. Some of these sites require Flash or other downloads. But anyway, not the reason for the fax. The reason is on their website they list links. I raced over, expecting to find Richard C. Hoagland's site and even Dr. Mark Carlotto's excellent site. And guess what? All the links, and there are quite a number of them, are to NASA's sites. What the hell is this all about? It is Richard C. Hoagland who's done the most to create interest in Cydonia, tirelessly working on it and writing the best book on it, and he is ignored. NASA, which has been poo-pooing it, gets the linkages. Is Richard going to let this sit, or do we do some faxing, emailing? They have supplied an email number on their site to get at least his site listed on the Mars sites. Related question: How much direct input did Richard have on the movie script, ideas, so forth?" I don't know. We'll ask Richard, but he certainly called our attention to it the other night when he was on. And I think this faxer is dead right. NASA has done nothing but officially poo-poo the whole Sidonia thing. Again and again and again, they've laughed it off and joked about it and been a little cruel at times. And yet they've been the consultants and get all the links on the website from the movie, about where, Sidonia, the old trick of light and shadows plays, right? I think the faxer has got a pretty good point. West of the Rockies, you're on the air. Hello.
@@ -1309,10 +1309,10 @@ And were you aware of what happened to our national security? They told the mili
 What happened to them, sir?
 
 [02:05:38] Caller 7 (Rob):  
-You didn't hear
+You didn't hear what happened.
 
 [02:05:39] Art Bell:  
-What happened. What happened?
+What happened?
 
 [02:05:40] Caller 7 (Rob):  
 They came down to visit Washington to speak with our government because they don't like them taking pictures of Cydonia. They lifted up a ten foot cement wall that shoots out the ground from the White House and threw their car twenty feet, nearly killed them. Both of them, both of the military defense from Japan, were in hospital. I don't know if one of them died or not, but they're critically injured.
@@ -1387,10 +1387,10 @@ I just had a question. I just noticed you don't go out there as much as you usua
 Go out there?
 
 [02:09:11] Caller 10:  
-Yeah, on the line. Yeah, on the radio. What
+Yeah, on the line. Yeah, on the radio.
 
 [02:09:13] Art Bell:  
-Do you mean?
+What do you mean?
 
 [02:09:14] Caller 10:  
 Well, because like Friday you wasn't in, and Monday.
@@ -1435,10 +1435,10 @@ I know, but if you would have heard the way Fox handled it, it was a joke. But t
 Going to have to put up with that for a while. Yeah, we're going to have to put up with that for a while. Anybody who listened to those police officers on my program knows damn well it was nothing to laugh at.
 
 [02:10:25] Caller 11:  
-Well, the thing that really got me though is that when they showed the story originally, they gave it a lot of validity. Two nights later, they had specialists on that said it was Venus. I called the station and let. It sounds like
+Well, the thing that really got me though is that when they showed the story originally, they gave it a lot of validity. Two nights later, they had specialists on that said it was Venus. I called the station and let him have it.
 
 [02:10:43] Art Bell:  
-You know we could make a good song, Venus at Treetop Level.
+It sounds like, you know, we could make a good song, Venus at Treetop Level.
 
 [02:10:47] Caller 11:  
 Yeah, exactly. Where they also had one of the officers on.
@@ -1714,10 +1714,10 @@ Yeah, we've had double whammies with the
 I know
 
 [02:22:49] Caller 16 (James):  
-Hurricanes and now the snowstorm. I
+Hurricanes and now the snowstorm. I know.
 
 [02:22:51] Art Bell:  
-Know it's like what is it? Bad weather. Turn your radio off there. First of all, that's important.
+It's like, what is it? Bad weather. Turn your radio off there. First of all, that's important.
 
 [02:22:56] Caller 16 (James):  
 It's muted down. Muted all the way down. Down.
@@ -1797,10 +1797,10 @@ I got him on.
 We have had him on. Yes. What do you think, possibly, to get him on back on again?
 
 [02:27:15] Art Bell:  
-Certainly
+Certainly possible.
 
 [02:27:16] Caller 18:  
-Possible. Okay, I'm calling from United States. I live in United States, actually. I'm calling from Canada.
+Okay, I'm calling from United States. I live in United States, actually. I'm calling from Canada.
 
 [02:27:22] Art Bell:  
 Yes. I guess I guess that on the international line.
