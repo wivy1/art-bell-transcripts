@@ -294,7 +294,7 @@ It there would be nothing. Which-
 Dot, dot, dot, there would be nothing. So how did it even in fact occur without a conscious direction?
 
 [01:04:09] Robert Lanza:  
-And you're exactly it. And if there's nothing, then there was nothing there to observe it. And so you're getting into this sort of circular words. Our languages in our science are very primitive tools. So what happens is that in physics they say that everything exists in this probability state, and it's not until you observe it that anything, at any point in the universe or any place in the universe, could exist, and that applies in whether it's just after the instant of the Big Bang, if you want to talk about it that way, or in the future or the present, or whether it's on the moon or here on Earth, everything, even according to even the experiments in the micro world, their probability states, and not until the observer is involved, and again, that's because reality is a process that involves our consciousness. They're not there, but anything that is is part of that spatial temporal logic, indeed, would only exist, you know, obviously through the process of consciousness. I know this is-
+And you're exactly it. And if there's nothing, then there was nothing there to observe it. And so you're getting into this sort of circular words. Our languages in our science are very primitive tools. So what happens is that in physics they say that everything exists in this probability state, and it's not until you observe it that anything, at any point in the universe or any place in the universe, could exist, and that applies in whether it's just after the instant of the Big Bang, if you want to talk about it that way, or in the future or the present, or whether it's on the moon or here on Earth, everything, even according to even the experiments in the micro world, they're probability states, and not until the observer is involved, and again, that's because reality is a process that involves our consciousness. They're not there, but anything that is is part of that spatial temporal logic, indeed, would only exist, you know, obviously through the process of consciousness. I know this is-
 
 [01:05:13] Art Bell:  
 You know, it's okay. I'm with you until we begin talking about that Big Bang and how did the Big Bang even occur without conscious observation?
@@ -342,7 +342,7 @@ Well, again, you know, I'm schooled in you know all the dogma of science, so you
 Well, doctor, considering your background, even the small what you call the small step you've taken is a gigantic step, and I imagine it's caused all kinds of controversy. In other words, I would think that a lot of the people in the hard sciences are pounding on you for what you're saying in this book.
 
 [01:11:51] Robert Lanza:  
-Absolutely, the problem too that makes it doubly difficult is that every time they criticize the idea, they're criticizing it from within the old paradigm, which of course makes no sense, and what and so they'll actually say something to me that actually is has nothing to do whatsoever with the way it's being presented in this new system. So I think this is nothing new. Anytime you have a new world view, I think it was actually Arthur Schopenhauer once was famous for having said that I'm trying to think of the exact quote. It was something about all truths go through three phases. First, they're ridiculed, then they're violently opposed, and then they're accepted as self-evidence. And I think anytime you introduce any new idea, they're going to go through that phase. And I think I've gotten the ridicule, and you know, and now violently opposed, and the next thing you know is that once people start to realize that you know you can put the clock better together better this way, that then they'll say, oh, well, that's self-evident. You know, we've known about this; people have been saying this for thousands of years, and this is the problem. You can get accused of pseudoscience if you're too far apart from the existing science, and on the other hand, if you're not sufficiently different, then they'll just say it's old news. So you're sort of caught between a rock and a hard place.
+Absolutely, the problem too that makes it doubly difficult is that every time they criticize the idea, they're criticizing it from within the old paradigm, which of course makes no sense, and what and so they'll actually say something to me that actually is has nothing to do whatsoever with the way it's being presented in this new system. So I think this is nothing new. Anytime you have a new world view, I think it was actually Arthur Schopenhauer once was famous for having said that I'm trying to think of the exact quote. It was something about all truths go through three phases. First, they're ridiculed, then they're violently opposed, and then they're accepted as self-evident. And I think anytime you introduce any new idea, they're going to go through that phase. And I think I've gotten the ridicule, and you know, and now violently opposed, and the next thing you know is that once people start to realize that you know you can put the clock better together better this way, that then they'll say, oh, well, that's self-evident. You know, we've known about this; people have been saying this for thousands of years, and this is the problem. You can get accused of pseudoscience if you're too far apart from the existing science, and on the other hand, if you're not sufficiently different, then they'll just say it's old news. So you're sort of caught between a rock and a hard place.
 
 [01:13:16] Art Bell:  
 Well, you jumped in between the rock and the hard place by writing this book. Did you think long and hard before you wrote this?
@@ -559,7 +559,7 @@ Hello, Art.
 Hi.
 
 [01:46:27] Caller 4:  
-It's nice talking with you, and it's so exciting. You wonderful guest tonight, and you know we know who was there before the Big Bang. God was there, you know.
+It's nice talking with you, and it's so exciting. You have a wonderful guest tonight, and you know we know who was there before the Big Bang. God was there, you know.
 
 [01:46:38] Art Bell:  
 I guess that's what I was driving. Yeah, I was driving at that. I mean, there has to be there has to be a consciousness. He said it again and again and again. Without consciousness, there is nothing. Well, there was nothing, and then there was something. So there had to be a consciousness involved. Now, whose would that be?
@@ -613,7 +613,7 @@ For me too. But just can't we wait till these next few years come into existence
 She is just wonderful. She couldn't be better. She takes the opportunity when I'm on the air. It is after. You've got to remember, it's afternoon here. Hi. To go to the mall. That's right. That's exactly where she goes shopping. And my young youngest, you know, three-year-old. She wants. She decided she wants a yellow dress today. So they're off buying a yellow dress.
 
 [01:50:05] Caller 4:  
-Oh, it's awesome! I have a three-year-old granddaughter, so I've been going along with you as you've been going along, and it's so exciting to hear about the family. And thank goodness she came along and I know it's all meant to be. And so, thank you so much. It's so awesome to hear your voice and to have you with us again and been with you since I think the beginning. I got my nurse's license in Vegas. I think I heard you on the phone in 1973 talking about bodies found at you know in the desert and so we go back a long way. We were in the war together, Art. You just didn't know.
+Oh, it's awesome! I have a three-year-old granddaughter, so I've been going along with you as you've been going along, and it's so exciting to hear about the family. And thank goodness she came along and I know it's all meant to be. And so, thank you so much. It's so awesome to hear your voice and to have you with us again and I've been with you since, I think, the beginning. I got my nurse's license in Vegas. I think I heard you on the phone in 1973 talking about bodies found at you know in the desert and so we go back a long way. We were in the war together, Art. You just didn't know.
 
 [01:50:49] Art Bell:  
 All right. Well, listen, thank you very much. Thank you for the call. Yes, yeah, those were the days of course in Las Vegas when all those lumps you saw out there in the desert-not all of them were just lumps. A lot of them contained bodies, and you know those were the days in Las Vegas where it was run in a different, oh, dare I say, more efficient way. I guess I-I really shouldn't dare to say that, but a lot of people know that's true. I mean, the mob ran Las Vegas, and it was-I guess I better be careful here-but it was run rather efficiently. East of the Rockies, you're on the air. Hello. Hello. Yes, sir.
@@ -667,7 +667,7 @@ Okay. All right. It's great to hear your voice. I'm really glad to see you appea
 I'm listening.
 
 [01:54:35] Caller 6:  
-There's a book called Consciousness Speaks. It answers a lot of the questions you were asking, but from a philosophical instead of a scientific one.
+There's a book called Consciousness Speaks. It answers a lot of the questions you were asking, but from a philosophical viewpoint instead of a scientific one.
 
 [01:54:47] Art Bell:  
 Who wrote it?
@@ -725,7 +725,7 @@ Yeah. Hello.
 Hi.
 
 [02:04:08] Caller 8:  
-I didn't know it was me, or if it was me or not.
+I didn't know if it was me or not.
 
 [02:04:11] Art Bell:  
 Only you know that for sure. But it sounds like you. Where are you calling from?
@@ -881,7 +881,7 @@ And you know the reason I call like the guy kind of stole my thunder, right? Bec
 Well, I but I do think they fall. That's the thing I mentioned, and you can verify it yourself. Take a little walk in the forest; you will see many fallen trees. The fact that you weren't there to see them, apparently, they still fell.
 
 [02:15:03] Caller 12:  
-Yeah. Well, I mean, I don't necessarily agree with them, but that seemed to be kind of the crux of his argument.
+Yeah. Well, I mean, I don't necessarily agree with him, but that seemed to be kind of the crux of his argument.
 
 [02:15:08] Art Bell:  
 Ah, clearly it was. Yes.
@@ -929,7 +929,7 @@ Am I on?
 It's you. Yes,
 
 [02:22:06] Caller 14:  
-Outstanding. First time caller, this first time I've actually gotten through.
+Outstanding. First time caller, this is the first time I've actually gotten through.
 
 [02:22:11] Art Bell:  
 All right, where are you?
@@ -986,7 +986,7 @@ Okay, all right. Yes, he's referring, of course, to the infamous now emails. I t
 Hello, Art. This is Downtown Dave. I used to call you quite a bit from Anchorage, Alaska, but now I live in Washington. Art, I just want to tell you how much I miss you and how much I appreciated you over the years. You're like an old friend. And my question is, is tonight your happiness level? It seemed like around 1997 there was a lot of bad stuff going on, and now your life has changed quite radically. Could you comment on where you're at when it comes to being happy, and also any benefits or challenges you have with the new wife that you got? Because I really admire you for that. God bless you, Art. God bless you, brother.
 
 [02:26:57] Art Bell:  
-Okay. Thank you very much. Oh, I don't know. My happiness level is high. Things are going well in life, and challenges. Challenges. Well, I'm keeping up with my young wife, and that's a challenge. My daughter is a challenge and a joy. My general happiness level. I, you know, I can't spend a lot of time on this, but it's high. I'm very happy indeed. Very happy with my life, and very happy to be where I am right now. And I think my happiness level went up several notches when I was able to get my antenna up. No, I'm happy. We've got a remarkable life here, and I would live. I really would love sometime to talk about what it's like to live in an exotic country like the Philippines, and just chat with you about it. There are so many differences that I wouldn't even know where to begin. It's if you've ever come to the Far East, and not many Americans do. They just don't come to the Far East. They tend to go on vacation in Europe or you know wherever, but very rarely do they come to the Far East. And Southeast Asia is an amazing part of the world. It is so very different that I would need a full program to explain it to you to discuss it with you. It's an amazing part of the world, simply amazing. So, I'll leave it at that for now because it was just not enough time. But I let me express the opinion that again, I would like the time to discuss it with you. Wildcard line, you're on the air. Good morning.
+Okay. Thank you very much. Oh, I don't know. My happiness level is high. Things are going well in life, and challenges. Challenges. Well, I'm keeping up with my young wife, and that's a challenge. My daughter is a challenge and a joy. My general happiness level. I, you know, I can't spend a lot of time on this, but it's high. I'm very happy indeed. Very happy with my life, and very happy to be where I am right now. And I think my happiness level went up several notches when I was able to get my antenna up. No, I'm happy. We've got a remarkable life here, and I would live. I really would love sometime to talk about what it's like to live in an exotic country like the Philippines, and just chat with you about it. There are so many differences that I wouldn't even know where to begin. It's if you've ever come to the Far East, and not many Americans do. They just don't come to the Far East. They tend to go on vacation in Europe or you know wherever, but very rarely do they come to the Far East. And Southeast Asia is an amazing part of the world. It is so very different that I would need a full program to explain it to you to discuss it with you. It's an amazing part of the world, simply amazing. So, I'll leave it at that for now because there's just not enough time. But I let me express the opinion that again, I would like the time to discuss it with you. Wildcard line, you're on the air. Good morning.
 
 [02:28:44] Caller 17:  
 Hello.
