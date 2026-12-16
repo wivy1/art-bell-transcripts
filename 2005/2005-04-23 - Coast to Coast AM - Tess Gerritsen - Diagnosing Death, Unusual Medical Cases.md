@@ -360,13 +360,10 @@ DJ?
 Billy.
 
 [00:38:20] Art Bell:  
-DJs
+DJs play records, sir.
 
 [00:38:21] Caller 8:  
 What's the other-
-
-[00:38:21] Art Bell:  
-Play records, sir.
 
 [00:38:22] Caller 8:  
 Who?
@@ -374,14 +371,14 @@ Who?
 [00:38:23] Art Bell:  
 They spin plastic.
 
-[00:38:24] Caller 8:  
-George.
+[00:38:24] Art Bell:  
+George?
 
 [00:38:24] Art Bell:  
 Vinyl.
 
 [00:38:25] Caller 8:  
-His name is George.
+His name is George?
 
 [00:38:26] Art Bell:  
 Yes, Noory.
