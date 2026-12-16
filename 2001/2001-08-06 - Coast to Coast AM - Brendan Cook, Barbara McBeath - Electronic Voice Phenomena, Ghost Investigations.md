@@ -2129,7 +2129,13 @@ My name is Jack O.
 Oh no, wait a minute. You say number fourteen?
 
 [02:16:48] Caller 9 (Karen):  
-Yeah, the question mark. But we weren't sure of what it said. Right. My name is Jack.
+Yeah.
+
+[02:16:48] Barbara McBeath:  
+The question mark. But we weren't sure of what it said.
+
+[02:16:51] Caller 9 (Karen):  
+Right. My name is Jack.
 
 [02:16:53] Art Bell:  
 All right, everybody, listening. It does kind of sound like that, doesn't it?
