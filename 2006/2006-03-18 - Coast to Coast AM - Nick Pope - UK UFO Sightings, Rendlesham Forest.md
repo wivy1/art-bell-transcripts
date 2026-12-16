@@ -1914,14 +1914,8 @@ Yeah.
 [02:04:20] Caller 11:  
 The one I saw was up in Franconia Notch, up in New Hampshire, back in 1994 in October. was up there looking at the Milky Way. You can actually read a book up in Franconia Notch by the Milky Way. That's how bright it is. The stars are at night, and it was a totally you know cold, clear night. And this craft, it blotted out the stars. There were no running lights.
 
-[02:04:51] Nick Pope:  
-It
-
-[02:04:52] Unknown Speaker 11:  
-Was
-
 [02:04:52] Caller 11:  
-Easily 300 feet on the side, equilateral triangle, and it appeared to have some type of hemispheric dome on its belly. But the curious thing about this, and I really appreciate talking to somebody who's actually an official with some government About this, and and has and you mentioned that you saw one,
+It was easily 300 feet on the side, equilateral triangle, and it appeared to have some type of hemispheric dome on its belly. But the curious thing about this, and I really appreciate talking to somebody who's actually an official with some government About this, and and has and you mentioned that you saw one,
 
 [02:05:18] Art Bell:  
 And and your question, sir, is
@@ -1989,7 +1983,7 @@ And it has affected me. There's no way not to be affected once you've actually s
 [02:08:25] Nick Pope:  
 That's certainly what I understand from from my dealings with witnesses. But I'm conscious I haven't answered your caller's original question, which is about the the lights and the potential engines, power source, or whatever.
 
-[02:08:39] Unknown Speaker 12:  
+[02:08:39] Unknown Speaker 11:  
 Right.
 
 [02:08:39] Nick Pope:  
