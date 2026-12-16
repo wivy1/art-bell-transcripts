@@ -1941,7 +1941,7 @@ Hi.
 What is your name and where are you?
 
 [02:16:31] Caller 13 (Ian):  
-I this is Ian. I'm Silver Spring, Maryland.
+Hi, this is Ian. I'm Silver Spring, Maryland.
 
 [02:16:35] Art Bell:  
 Okay, Ian, welcome. What's your question?
