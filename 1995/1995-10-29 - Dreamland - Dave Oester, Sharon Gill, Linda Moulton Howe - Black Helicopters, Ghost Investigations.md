@@ -654,7 +654,7 @@ Yes. When we got into it, first. Is now the idea of writing about ghosts and, an
 Right.
 
 [00:51:22] Dave Oester:  
-Or you're sick. You know something obviously that may be induced because of, of health or, or medication. But those stories that where the individuals were not on medication, they were not ill, they were no sane. Started to repeat themselves over and over again. So you got develop a point of a common thread started running through all the stories, and that common thread kept saying, they're real.
+Or you're sick. You know something obviously that may be induced because of, of health or, or medication. But those stories that where the individuals were not on medication, they were not ill, they were sane, started to repeat themselves over and over again. So you got develop a point of a common thread started running through all the stories, and that common thread kept saying, they're real.
 
 [00:51:47] Art Bell:  
 All right. You mentioned a pimp and a couple of prostitutes. Here in the state of Nevada, where I live, prostitution is a legal business in many counties. My county happens to be one of them. My county, Nye County, and there are two houses here which I won't even bother to name, but they have been haunted for many years by a ghost named Harold. And why? Why do you suppose either one of you who wants to answer this that this kind of business? I hope, I hope that isn't coming toward you. That this kind of business seems to draw that kind of entity to it. What, what is it about that business? Any ideas?
