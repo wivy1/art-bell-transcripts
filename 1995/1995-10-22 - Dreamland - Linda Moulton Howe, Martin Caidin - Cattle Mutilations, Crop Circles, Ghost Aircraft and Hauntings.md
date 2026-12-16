@@ -1224,10 +1224,10 @@ Cape Coral. All right. Welcome.
 Hey Art, I wonder if you guys could tell me anything about the Philadelphia Experiment.
 
 [01:49:41] Art Bell:  
-I will indeed ask. I
+I will indeed ask.
 
 [01:49:43] Martin Caidin:  
-Do not have any faith in the reports on the Philadelphia Experiment.
+I do not have any faith in the reports on the Philadelphia Experiment.
 
 [01:49:47] Art Bell:  
 That's your straight answer.
