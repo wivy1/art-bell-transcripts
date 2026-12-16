@@ -835,7 +835,7 @@ Yes. Yes.
 Now this was in collaboration with a researcher in the paranormal, especially a Bigfoot named Peter Gutilla. So he was able to find all this data and send it over to me, and I looked at the you know the tables of geomagnetic activity. A physicist's friend wrote computer software to analyze all this, and so we got a very significant effect that links ESP, precognition, UFOs, all these with other dimensions, and that. But that's why time is, shall I say, subjective. It's not. It doesn't stay put.
 
 [01:02:40] Art Bell:  
-Well, for us in this dimension, time is precisely linear. In other words, I can sit here and watch the clock ticking my life away. But I, I'm very much open to the possibility that there is there are other dimensions. In fact, theoretical physicists in this country now, some of the best minds, are beginning to suggest there are dimensions, perhaps as many as ten or twelve or more.
+Well, for us in this dimension, time is precisely linear. In other words, I can sit here and watch the clock ticking my life away. But I'm very much open to the possibility that there is there are other dimensions. In fact, theoretical physicists in this country now, some of the best minds, are beginning to suggest there are dimensions, perhaps as many as ten or twelve or more.
 
 [01:03:09] Alan Vaughan:  
 Oh yeah, there was a recent article in Scientific American about that. Well, also that even that there is a another universe, a ten-dimensional universe, is out there.
@@ -904,7 +904,7 @@ If it were me, you know, and you know, after all these years of experience, I th
 Well, yeah, if it were to happen again, I might. I just bought a new car too. Yeah, God, that would make me sick. I've got this new Firebird Trans Am. I love it. Anyway-
 
 [01:12:58] Alan Vaughan:  
-Well, but it shows, but it shows, Art, that you've got this capability.
+Well, but it shows, Art, that you've got this capability.
 
 [01:13:02] Art Bell:  
 But it's never happened before. It's never happened.
@@ -2254,7 +2254,7 @@ Oh well, I burned that Ouija board. I do not urge. I urge people not to touch th
 They scare the hell out of me.
 
 [02:52:28] Alan Vaughan:  
-I got possessed by a spirit later, and the spirit stayed in my head for about 24 hours. Just scared the hell out of me. For one thing, I didn't believe in spirits. I didn't know what to do, and finally, my higher self made contact with me and gave me the message. Each of us has a spirit while living. To meddle with the spirits of the dead can lead to possession. And as soon as that was said, I wrote it out, and I felt this incredible energy rising up my body, and it came up to my head and it pushed this possessing entity out of my head, and I could feel the energy rising above my head though. And the person who was with me said, " Oh, your face was so white a moment ago, and now it's and ruddy, you know, healthy looking, and this experience of extreme well-being came over me. I never felt so good before.
+I got possessed by a spirit later, and the spirit stayed in my head for about 24 hours. Just scared the hell out of me. For one thing, I didn't believe in spirits. I didn't know what to do, and finally, my higher self made contact with me and gave me the message. Each of us has a spirit while living. To meddle with the spirits of the dead can lead to possession. And as soon as that was said, I wrote it out, and I felt this incredible energy rising up my body, and it came up to my head and it pushed this possessing entity out of my head, and I could feel the energy rising above my head though. And the person who was with me said, " Oh, your face was so white a moment ago, and now it's so flushed and ruddy, you know, healthy looking," and this experience of extreme well-being came over me. I never felt so good before.
 
 [02:53:23] Art Bell:  
 Do you believe?
