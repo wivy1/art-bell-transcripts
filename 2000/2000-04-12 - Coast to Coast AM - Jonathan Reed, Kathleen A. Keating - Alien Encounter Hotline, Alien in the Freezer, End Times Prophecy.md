@@ -1184,7 +1184,13 @@ Or thought.
 Or thought.
 
 [01:07:09] Art Bell:  
-So. You know, like Jimmy Carter. Jimmy Carter was right.
+So.
+
+[01:07:09] Kathleen Keating:  
+You know, like Jimmy Carter.
+
+[01:07:11] Art Bell:  
+Jimmy Carter was right.
 
 [01:07:12] Kathleen Keating:  
 Yeah, yeah. You are going to pay for that, and we're going to see ourselves the way God sees us in this warning that is coming up.
