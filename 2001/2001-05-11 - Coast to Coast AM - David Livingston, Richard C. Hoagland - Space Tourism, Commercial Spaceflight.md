@@ -320,7 +320,7 @@ Yo, can you hear me, Art?
 Ah, yes, I hear you and me and your truck.
 
 [00:38:23] Caller 8 (Jeff):  
-Yeah, I understand. I'm going down the road. I'll try to keep you as close as I can. My name is Jeff. I live in Dunawick, Missouri. But anyway, I was calling. Remember the military guy reported picking up the triangular shape shift?
+Yeah, I understand. I'm going down the road. I'll try to keep you as close as I can. My name is Jeff. I live in Duenweg, Missouri. But anyway, I was calling. Remember the military guy reported picking up the triangular shape shift?
 
 [00:38:35] Art Bell:  
 Yes.
