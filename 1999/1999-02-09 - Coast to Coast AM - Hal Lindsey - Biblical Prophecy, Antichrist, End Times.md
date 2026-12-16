@@ -1853,7 +1853,13 @@ Okay. Well, thank you very much.
 Okay, thank you for calling. Thank you. It would be indeed. East of the Rockies. Good morning. You're on the air with Hal Lindsey.
 
 [01:53:21] Caller 7:  
-Hello. Hello. Yeah. Hi. I'm sorry. I'm calling from Dallas, Texas.
+Hello.
+
+[01:53:22] Art Bell:  
+Hello.
+
+[01:53:22] Caller 7:  
+Yeah. Hi. I'm sorry. I'm calling from Dallas, Texas.
 
 [01:53:25] Art Bell:  
 Dallas. All right.
@@ -2440,13 +2446,13 @@ Where are you, sir?
 [02:22:46] Caller 12 (Wayne):  
 Good morning, Hal. Vancouver, Washington.
 
-[02:22:49] Art Bell:  
+[02:22:49] Hal Lindsey:  
 All right.
 
 [02:22:49] Caller 12 (Wayne):  
 My name's Wayne.
 
-[02:22:50] Art Bell:  
+[02:22:50] Hal Lindsey:  
 Yes, Wayne.
 
 [02:22:51] Caller 12 (Wayne):  
