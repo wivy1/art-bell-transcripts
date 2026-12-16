@@ -572,7 +572,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 Yeah, and everyday people is really what it's all about. I mean, the larger global picture of our running out of energy. You know, there's no, simply no question about it. We're going to run out of energy, and it's going to get real expensive before we do run out of energy. Real expensive. There's going to be wars and all kinds of things fought about it. But in the meantime, you know, I'd really kind of like to concentrate on everyday people. By that, I mean, how's your power bill every month, huh? Gas prices are once again soaring, and your electric bill every month is getting out of control. It certainly is here and everywhere else. It's getting out of control, and people are getting shocked. I mean, it's a real shock to open that bill sometimes. Now, there are ways that you can stop that and at least you know cut it way, way, way down. And that's what I hope we can talk about some tonight because I know the global crisis, but you know eyes glaze over a little bit and people go, you know, right, it's going to be awful. G R, poor kids. In the meantime, you've got to pay a big electric bill and it's going to get a lot bigger and a big gas bill and all the rest of it. And there are ways right now that you can change that. And that's what this book really is all about: Energy Efficiency Manual. I want to know how to change that now. And even though I'm perhaps stupidly off the grid, I know how much it costs, and it's nice to be off the grid. Still, I know that I'm an energy pig, and I've got computers everywhere and lights, and I've got a washer and a dryer that's ten years old, and a refrigerator that's just as old. And you know, I know there are new ways to do things, and you just have no idea how much energy you're using when your wife goes and turns on that dryer. I mean, there's all there's twenty, thirty, forty amps suddenly going out the door, real quick. I mean, big time electricity. There are ways to change things in your home right now and cut your electric bill way down, and so you can be ahead of the game. And I want to talk a little bit about that. My guest is Donald Wulfinghoff, and he'll be right. Earlier today, I went out to my solar wind room, you know where the electronic controls are, and I look and one I've got a pair of dual Trace inverters, really nice, big, gigantic inverters, and one's drawing 39 amps, and the other's drawing 37. And I asked my wife, "What are we doing?" And she said, "Well, I'm drying some clothes." Oh my God, that uses a lot of electricity. I'm really very interested in what we can all do in our homes to cut our electric bills. Don,
 
 [01:03:11] Donald Wulfinghoff:  
-Well, there's lots of things we can do. Fortunately, let's. It's a good news, bad news situation. The good news is that you probably can reduce energy consumption in buildings. That's both residential and commercial buildings to about ten to twenty percent on average of what we presently use.
+Well, there's lots of things we can do. Fortunately, let's. It's a good news, bad news situation. The good news is that you probably can reduce energy consumption in buildings. That's both residential and commercial buildings to about 10% to 20% on average of what we presently use.
 
 [01:03:33] Art Bell:  
 Oh my God!
@@ -581,10 +581,10 @@ Oh my God!
 Yeah,
 
 [01:03:35] Art Bell:  
-You mean down ten or twenty percent, or do you mean down to ten or twenty percent of present?
+You mean down 10% or 20%, or do you mean down to 10% or 20% of present?
 
 [01:03:40] Donald Wulfinghoff:  
-Down to ten or twenty percent.
+Down to 10% or 20%.
 
 [01:03:42] Art Bell:  
 Holy moly! Yeah, that's real serious.
@@ -926,7 +926,7 @@ That's right.
 What else? What else can we do? You said you started to say, if you know, I was going to build a new house.
 
 [01:22:10] Donald Wulfinghoff:  
-Well, I said earlier that you could build a house that would use ten to twenty percent of conventional energy consumption. So let's do it, and we'll notice that none of the following involves new technology. As you said, insulation, that's the single most important thing you can do. Now, about twenty years ago, there was a concept out called the super insulated house, and I just hated that term because there was nothing new about it. It's just that instead of having walls that are two-by-fours,
+Well, I said earlier that you could build a house that would use 10% to 20% of conventional energy consumption. So let's do it, and we'll notice that none of the following involves new technology. As you said, insulation, that's the single most important thing you can do. Now, about twenty years ago, there was a concept out called the super insulated house, and I just hated that term because there was nothing new about it. It's just that instead of having walls that are two-by-fours,
 
 [01:22:38] Art Bell:  
 Right?
@@ -1691,7 +1691,7 @@ The so he ginned up an energy plan. In fact, I have a copy on my desk right here
 Yeah.
 
 [02:15:22] Donald Wulfinghoff:  
-The plan seriously underestimates the potential of conservation, as I said earlier, in the buildings sector, which is roughly more, which is slightly more than one third of our total energy consumption. You can probably, with good construction, reduce energy consumption to about ten to twenty percent of what it currently is if you do it right. Isn't recognized at all. In addition, the Bush energy plan lacks an emphasis on achieving efficiency now. It continues to call for developments that are in the future.
+The plan seriously underestimates the potential of conservation, as I said earlier, in the buildings sector, which is roughly more, which is slightly more than one third of our total energy consumption. You can probably, with good construction, reduce energy consumption to about 10% to 20% of what it currently is if you do it right. Isn't recognized at all. In addition, the Bush energy plan lacks an emphasis on achieving efficiency now. It continues to call for developments that are in the future.
 
 [02:15:58] Art Bell:  
 Well, then why aren't you in front of a Senate subcommittee somewhere, huh?
@@ -1721,7 +1721,7 @@ That answer is we have to start on conservation. There are two things: conservat
 Well, actually, my question was where is that point of no return? Now, obviously, you couldn't answer that precisely, and I understand that, but somewhere between now and when it gets either too expensive or there's too little oil left, there is going to be that point where, if we haven't proceeded as you suggest we need to do right now, it's going to be too late, and we're going to have an economic train wreck, a big time one.
 
 [02:21:54] Donald Wulfinghoff:  
-The best answer I can give you is that it's going to occur sometime between tomorrow morning and the year 2050. And I know you'd like a more firm answer. Now, something we have to understand: there is quite a dispute among two camps. You have the one camp, which you might call the Julian Simon camp, the economist Julian Simon, who says no need to worry. We will continue to adapt, and the cavalry will always arrive in the nick of time because the market will respond to need. You have a different camp, which we might call the oh, shucks, I forget his name, but the Paul Ehrlich camp, who's been predicting doom and gloom for a long time, and he's been proven wrong. So people say, well, gee, Julian Simon has been proven right, Paul Ehrlich has been proven wrong, so we don't need to worry. The fact is, they're both right. There is tremendous elasticity in the energy market. If prices rose or scarcities occurred, we would conserve. There's a certain amount of conserving ability right now that we have. We wouldn't drive as much. We would be more careful about turning off lights. That sort of thing. We wouldn't leave the windows open when we air condition the house. That flexibility is maybe somewhere around 10 to 20 percent of our current energy consumption, I would say. But beyond that, we have to make serious changes. We can no longer, starting now, build buildings the way that we used to. We just can't do that anymore. Now, when will the crunch come?
+The best answer I can give you is that it's going to occur sometime between tomorrow morning and the year 2050. And I know you'd like a more firm answer. Now, something we have to understand: there is quite a dispute among two camps. You have the one camp, which you might call the Julian Simon camp, the economist Julian Simon, who says no need to worry. We will continue to adapt, and the cavalry will always arrive in the nick of time because the market will respond to need. You have a different camp, which we might call the oh, shucks, I forget his name, but the Paul Ehrlich camp, who's been predicting doom and gloom for a long time, and he's been proven wrong. So people say, well, gee, Julian Simon has been proven right, Paul Ehrlich has been proven wrong, so we don't need to worry. The fact is, they're both right. There is tremendous elasticity in the energy market. If prices rose or scarcities occurred, we would conserve. There's a certain amount of conserving ability right now that we have. We wouldn't drive as much. We would be more careful about turning off lights. That sort of thing. We wouldn't leave the windows open when we air condition the house. That flexibility is maybe somewhere around 10% to 20% of our current energy consumption, I would say. But beyond that, we have to make serious changes. We can no longer, starting now, build buildings the way that we used to. We just can't do that anymore. Now, when will the crunch come?
 
 [02:23:44] Art Bell:  
 Yeah.
