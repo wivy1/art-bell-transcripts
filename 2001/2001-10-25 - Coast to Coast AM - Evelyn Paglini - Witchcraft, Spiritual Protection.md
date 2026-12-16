@@ -1208,7 +1208,13 @@ Yeah, all right. Let's. I want to talk about the power a little bit.
 Let's do it
 
 [01:21:14] Art Bell:  
-Because this is where all the arguments come from. You know, all the people who are going to write me nasty emails and write you nasty emails are going to talk about where the power comes from, and that you know, I really did feel that. Anyway, they're going to talk about it being evil, or they're going to think that it's evil, and anything that doesn't come with verses from the Bible and or Christian song or prayer is evil, and they really they certainly believe that, and I don't know that they ought not believe that. I mean, they're certainly entitled to that belief. So talk to me about the power. Where does this power come from?
+Because this is where all the arguments come from. You know, all the people who are going to write me nasty emails and write you nasty emails are going to talk about where the power comes from, and that you know, I really did feel that. Anyway, they're going to talk about it being evil, or they're going to think that it's evil, and anything that doesn't come with verses from the Bible and or Christian song or prayer is evil, and they really they certainly believe that, and I don't know that they ought not believe that. I mean,
+
+[01:21:54] Evelyn Paglini:  
+They're certainly entitled to that belief.
+
+[01:21:56] Art Bell:  
+So talk to me about the power. Where does this power come from?
 
 [01:21:59] Evelyn Paglini:  
 Power comes from the source that created us all, which we call God. It is the manifestation, and then the direction of that manifestation that you human beings must take responsibility for.
