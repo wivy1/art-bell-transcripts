@@ -447,11 +447,23 @@ AP Network News. I'm Mark Hamrick. A spacewalk outside shuttle Endeavour is well
 [00:54:20] Bob Moon:  
 Well, it may be one of the prettiest pieces of space junk ever seen as they work to replace the big power panels on the Hubble Space Telescope. Endeavour's fix-it crew disconnected one of the solar sails and pushed it overboard. Spacewalker Kathy Thornton, riding on the end of the shuttle's robot arm, held the big power panel above her head and then simply let go.
 
-[00:54:37] Unknown Speaker 3:  
-You ready? Oh, I'm ready. Okay. They say you got to go for release. Expect twenty pull-ups on the arm. Hey, Maria. Is going to be twenty pulses on the heart rate for a shut burn.
+[00:54:37] Thomas Akers (recording):  
+You ready?
+
+[00:54:37] Kathryn Thornton (recording):  
+Oh, I'm ready.
+
+[00:54:38] Thomas Akers (recording):  
+Okay. They say you got to go for release.
+
+[00:54:40] Unknown Speaker 3:  
+Expect twenty pulses on the arm. Hey, Maria. Is going to be twenty pulses on the heart rate for a shut burn.
+
+[00:54:48] Unknown Speaker 3:  
+Okay.
 
 [00:54:49] Bob Moon:  
-Okay. As Commander Dick Covey fired the shuttle's jets in a separation burn, the panel started twisting end over end, and now TV pictures from space show it soaring through against the backdrop of the ocean, looking something like a bird flying over the sea. Bob Moon, AP Network News, live at the Kennedy Space Center.
+As Commander Dick Covey fired the shuttle's jets in a separation burn, the panel started twisting end over end, and now TV pictures from space show it soaring through against the backdrop of the ocean, looking something like a bird flying over the sea. Bob Moon, AP Network News, live at the Kennedy Space Center.
 
 [00:55:06] Mark Hamrick:  
 Published report says the U.S. and Russian militaries are discussing a proposal.
