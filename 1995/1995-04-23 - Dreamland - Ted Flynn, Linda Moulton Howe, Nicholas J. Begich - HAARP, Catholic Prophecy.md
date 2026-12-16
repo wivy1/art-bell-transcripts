@@ -328,7 +328,7 @@ Just in the last day or two, I think, there wasn't.
 That's that's right, Ted. You pick the day. You pick the day, and it's becoming more violent. It's becoming a more hard, a more difficult to understand. I call it the quickening. Events appear worldwide to be accelerating at a very rapid pace. Ted, accelerating, quickening, if you will, and I take it that's right, right in line with what you see coming.
 
 [00:33:15] Ted Flynn:  
-It's impossible right now for us to process. For instance, we're a generation that has images flash to us: the movies, the fast, the action, fast. And it's the MTV generation which is being even duplicated on the network type things of constant action.
+It's impossible right now for us to process. For instance, we're a generation that has images flash to us: the movies are fast, the action's fast. And it's the MTV generation which is being even duplicated on the network type things of constant action.
 
 It's impossible for our mind to even begin to process what's happening, you know. Unless we see the news in Rwanda, but you know we can't know. But it's happening at a breakneck speed. It's virtually impossible to begin to even process of how quick this is all happening, and what is in the social realm, the political, the economic, the religious, et cetera, et cetera.
 
@@ -785,7 +785,7 @@ Yeah, as a matter of fact, the the odd things are going to increase. We're going
 And that was?
 
 [01:13:05] Ted Flynn:  
-And that said that all would come to completion, including the great tribulation in these next ten years. And it's called the name of the message, which is actually several pages. It's called "These Ten Years." All that I have prophesied since La Salette will come to completion, including the great tribulation.
+And that said that all would come to completion, including the great tribulation in these next ten years. And it's called the name of the message, which is actually several pages. It's called "These Ten Years." "All that I have prophesied since La Salette will come to completion, including the great tribulation."
 
 So we're looking, you know, to where it has been said that these next ten years from 1988 to '98, of which we don't speculate, but has been given that they're going to be very, very tumultuous, catastrophic, and some fairly severe events. That I personally think the the extraordinary will become ordinary, and literally almost everything you've played on your news tonight has been along that vein.
 
