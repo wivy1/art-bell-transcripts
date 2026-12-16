@@ -860,13 +860,10 @@ Oh,
 Now that's hardly able to breathe.
 
 [01:24:13] Art Bell:  
-Hard to
+Hard to believe.
 
 [01:24:14] James McCanney:  
-Believe. That's hard to
-
-[01:24:14] Art Bell:  
-Believe.
+That's hard to believe.
 
 [01:24:14] James McCanney:  
 Yeah, you you can't breathe at that pressure. You know, I mean, talk about having a bad hair day.
