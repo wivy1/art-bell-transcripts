@@ -2005,31 +2005,31 @@ Sorry for walking over where you were planted.
 [02:36:27] Art Bell:  
 Why do that? That's exactly what it sounded like. Why do that? To me, why do that? And I guess as you listen to all voices, the phrasing is important. Why? Why do that? Why do that? It came just that way, didn't it? All right, here come the phone calls. First-time caller line, you're on the air with GIS. Good morning.
 
-[02:36:51] Caller 6 (Weiss):  
-Yeah, this is Weiss in Jonesboro.
+[02:36:51] Caller 6 (Lace):  
+Yeah, this is Lace in Jonesboro.
 
 [02:36:53] Art Bell:  
 Yes, sir.
 
-[02:36:54] Caller 6 (Weiss):  
+[02:36:54] Caller 6 (Lace):  
 Yeah, like I said, the one you played earlier tonight-I think it was the third or fourth one-where you said you thought it might be a foreign language.
 
 [02:36:59] Barbara McBeath:  
 Yes.
 
-[02:37:00] Caller 6 (Weiss):  
+[02:37:00] Caller 6 (Lace):  
 Yeah. That-I mean, my Latin's a little fuzzy, but it sounded like they might have said "el cuati," which to me sounds like a conjugation of a Latin word, which means "those who talk" or " one who talks."
 
 [02:37:14] Art Bell:  
 Really?
 
-[02:37:16] Caller 6 (Weiss):  
+[02:37:16] Caller 6 (Lace):  
 That-that-that's. It seems to me that that-that's the. I know it has to do with talking because I know, like, a "nulo" placeholder means "I can't say anything."
 
 [02:37:24] Art Bell:  
 There you go, folks.
 
-[02:37:25] Caller 6 (Weiss):  
+[02:37:25] Caller 6 (Lace):  
 To talk. I believe "el cuati" would be like a group of people who talk.
 
 [02:37:32] Barbara McBeath:  
