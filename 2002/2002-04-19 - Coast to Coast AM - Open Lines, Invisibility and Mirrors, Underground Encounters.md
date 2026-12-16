@@ -2425,13 +2425,13 @@ You, how old are
 You? I'm 32 now.
 
 [02:36:27] Art Bell:  
-How long ago did
+How long ago did this occur?
 
 [02:36:29] Caller 28 (Jeremy):  
-This occur? I'd have to say about 15 years ago, or more, maybe 17 years ago. But you remember
+I'd have to say about 15 years ago, or more, maybe 17 years ago.
 
 [02:36:34] Art Bell:  
-It vividly.
+But you remember it vividly.
 
 [02:36:35] Caller 28 (Jeremy):  
 Oh, completely. I
@@ -3182,7 +3182,13 @@ No, no. Because initially, when we were in this business, you know, we were basi
 Yes, but you have each other.
 
 [03:21:55] Caller 31 (Mark):  
-We got some some sketches that this individual did. The lieutenant commander did for his own. Do you have those? He has those. I can get those as well if you'd like.
+We got some some sketches that this individual did. The lieutenant commander did for his own.
+
+[03:22:02] Art Bell:  
+Do you have those?
+
+[03:22:04] Caller 31 (Mark):  
+He has those. I can get those as well if you'd like.
 
 [03:22:06] Art Bell:  
 I would like.
