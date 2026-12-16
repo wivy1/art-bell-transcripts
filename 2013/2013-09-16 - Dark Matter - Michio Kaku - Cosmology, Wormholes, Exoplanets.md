@@ -515,7 +515,7 @@ Near zero.
 All right. Okay, Large Hadron Collider, but maybe the next collider or the one after it. In other words, at some point, as we progress and we always progress, isn't it possible that some little thing, some little collision, will have some really big effect, some big creative effect.
 
 [01:21:47] Michio Kaku:  
-Well, I think with nuclear energy, there is definitely that possibility because you know you have a hundred tons of nuclear waste stored in one small compartment. However, there is talk about the next generation beyond the Large Hadron Collider. The Japanese government wants to stimulate its more abundant economy. It has $10 billion to throw around, and they want to back the ILC, the International Linear Collider, and that's picking up a lot of steam now because the Japanese government is pushing it. It's a prestige project, generate a lot of prestige for Japan, stimulate the economy because it is pork barrel, and it's to create the next generation of particles beyond the Large Hadron Collider, specifically dark matter.
+Well, I think with nuclear energy, there is definitely that possibility because you know you have a hundred tons of nuclear waste stored in one small compartment. However, there is talk about the next generation beyond the Large Hadron Collider. The Japanese government wants to stimulate its moribund economy. It has $10 billion to throw around, and they want to back the ILC, the International Linear Collider, and that's picking up a lot of steam now because the Japanese government is pushing it. It's a prestige project, generate a lot of prestige for Japan, stimulate the economy because it is pork barrel, and it's to create the next generation of particles beyond the Large Hadron Collider, specifically dark matter.
 
 [01:22:30] Art Bell:  
 How big?
@@ -527,10 +527,10 @@ Well, it's going to be miles long. We have a linear collider outside San Francis
 So for people who are not collider familiar, most of this, what's the deal? The bigger the collider, miles and miles long, the faster the acceleration, the bigger the collision. What's the deal?
 
 [01:23:14] Michio Kaku:  
-Yeah, exactly right. You got it. The bigger they are, the faster they go, the more energy you get in the collision, and then you're going backwards in time. It's a time machine because you're recreating matter that didn't exist since 13.7 billion years, since the beginning of the universe. That was the Big Bang. So we're recreating on a tiny, microscopic scale matter that didn't exist for 13.7 billion years since the beginning of the universe. So what we want to do is to figure out, you know, why the universe banged. What set off the universe? What was the match that set off the Big Bang? That's
+Yeah, exactly right. You got it. The bigger they are, the faster they go, the more energy you get in the collision, and then you're going backwards in time. It's a time machine because you're recreating matter that didn't exist since 13.7 billion years, since the beginning of the universe. That was the Big Bang. So we're recreating on a tiny, microscopic scale matter that didn't exist for 13.7 billion years since the beginning of the universe. So what we want to do is to figure out, you know, why the universe banged. What set off the universe? What was the match that set off the Big Bang?
 
 [01:23:54] Art Bell:  
-Really meeting up with God, isn't it?
+That's really meeting up with God, isn't it?
 
 [01:23:56] Michio Kaku:  
 Ah, well, that's why they call it the God particle. We are talking about the ultimate questions: Why are we here? Why does the universe exist the way it does? That's what the Higgs boson does. The Higgs boson, we think, is part of the fuse, the match that lit the Big Bang, and that's why we call it the God particle. I tell you, man, this is deep stuff.
