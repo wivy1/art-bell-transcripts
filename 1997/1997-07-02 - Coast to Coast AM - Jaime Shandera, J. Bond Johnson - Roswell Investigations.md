@@ -1766,7 +1766,10 @@ Right, well you know most of the people they don't understand any of it. They do
 Yes, I know. Everybody throws rocks at everybody. I know.
 
 [03:10:41] Jaime Shandera:  
-And so how does you know? It's really a shame because there is enough rocks being launched from outside the community for the community not to be doing itself in.
+And so how does you know?
+
+[03:10:41] Art Bell:  
+It's really a shame because there is enough rocks being launched from outside the community for the community not to be doing itself in.
 
 [03:10:50] Art Bell:  
 West of the Rockies, you're on the air with Jaime Shandera. Hi.
