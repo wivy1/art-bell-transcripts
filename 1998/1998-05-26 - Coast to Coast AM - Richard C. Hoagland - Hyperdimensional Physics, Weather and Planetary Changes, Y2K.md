@@ -1292,16 +1292,10 @@ Ah, but it's not energy in the sense that we know energy.
 No, it's your hyperdimensional energy, right?
 
 [01:37:46] Richard C. Hoagland:  
-Exactly, and that's where you get pretty exotic. And remember Arthur Clarke: any sufficiently advanced technology,
-
-[01:37:52] Art Bell:  
-Magic is
-
-[01:37:53] Richard C. Hoagland:  
-Indistinguishable from
+Exactly, and that's where you get pretty exotic. And remember Arthur Clarke: any sufficiently advanced technology is indistinguishable from magic.
 
 [01:37:54] Art Bell:  
-Magic. All right, I know, but what people really want to know-I mean, you covered it pretty quickly. You said things are going to get worse before they get better. Yep. How much worse, and for how long?
+All right, I know, but what people really want to know-I mean, you covered it pretty quickly. You said things are going to get worse before they get better. Yep. How much worse, and for how long?
 
 [01:38:04] Richard C. Hoagland:  
 We're talking probably a thousand, two thousand years.
