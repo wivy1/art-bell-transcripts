@@ -1447,10 +1447,10 @@ Something about Coast.
 Yes, and Art. Yes, I have to say that Coast to Coast AM has been a as was mentioned earlier in the program. The Coast to Coast AM has been an inspiration to some people. It was a very big inspiration to me in a certain way. That I had a few problems before I started listening to Coast to Coast AM. I had a bad bout of insomnia, and also I had a point in my life where I didn't know what I wanted to do. And after I started listening to Coast to Coast AM, for some reason, I started sleeping a lot better than it than I did before. And beforehand, I didn't know what I wanted to get into.
 
 [02:28:44] Art Bell:  
-Well, I hope that it means we put you in a better mental place, and not just put you to sleep as we're-
+Well, I hope that it means we put you in a better mental place, and not just put you to sleep, as it were.
 
-[02:28:51] Whitley Strieber:  
-Yeah, what's up?
+[02:28:51] Caller 13 (Kevin):  
+Yeah, let's hope.
 
 [02:28:52] Art Bell:  
 All right, Kathy in Indianapolis, you're on with Whitley Strieber and Art Bell. Good morning.
