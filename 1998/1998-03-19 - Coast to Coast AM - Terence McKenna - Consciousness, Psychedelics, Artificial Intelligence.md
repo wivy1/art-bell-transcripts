@@ -1718,7 +1718,7 @@ I don't know. You know, intuition is intuition, and noise is noise, and it's a v
 Right, west of the Rockies, you're on the air with the Answer Man, Terence McKenna.
 
 [04:47:20] Caller 19 (Phil):  
-Hi, Terence, this is Phil. Something to 610 KONA. I heard you last 23rd May last year, and do you have an information letter available to those without computers? Do you have anything new published in the last year? And have you had any new revelations in the past year?
+Hi, Terence, this is Phil listening to 610 KONA. I heard you last 23rd May last year, and do you have an information letter available to those without computers? Do you have anything new published in the last year? And have you had any new revelations in the past year?
 
 [04:47:40] Art Bell:  
 All right, well, a lot of past year there. Do you share through any other medium other than the internet, Terence?
