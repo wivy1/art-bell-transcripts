@@ -301,17 +301,14 @@ Right.
 [00:25:18] Harold Levison:  
 But I think that the this fingerprinting that they've been able to do on these rocks is very convincing. These isotope ratios are exactly what we see on Mars, and so I don't see really any scientific conclusion other than it came from Mars. There's one exception to that. It's an interesting story. Okay. Okay. The place where it doesn't match what normally we see on Mars is in carbon, and this was noticed a couple years ago by a group at the University of Arizona that this rock looked like every other Martian meteorite except for the carbon, and they were sort of scratching their head about that, but they actually pointed out that the way you could change the carbon fingerprint is by life.
 
-[00:26:14] Art Bell:  
-Life
-
-[00:26:15] Harold Levison:  
-Can change that ratio.
+[00:26:14] Harold Levison:  
+Life can change that ratio.
 
 [00:26:18] Art Bell:  
-All right. So this
+All right.
 
 [00:26:20] Harold Levison:  
-Idea has been around for a while. It's just not. I mean, it never really was put forth in such a coherent way as they've done in this paper, in the Science paper. But there were sort of inklings that date back a couple years that this rock may be special.
+So this idea has been around for a while. It's just not. I mean, it never really was put forth in such a coherent way as they've done in this paper, in the Science paper. But there were sort of inklings that date back a couple years that this rock may be special.
 
 [00:26:36] Art Bell:  
 Okay. What is to say that life at a higher form than microbial? All those millions-is it millions of years ago?
