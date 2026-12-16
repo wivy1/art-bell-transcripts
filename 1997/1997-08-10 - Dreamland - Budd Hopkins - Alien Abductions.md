@@ -386,7 +386,13 @@ And this has to do with what we were talking about earlier with witness intimida
 Yes, indeed.
 
 [00:59:24] Budd Hopkins:  
-Ah, so they want the story out, but this is only where the whole thing begins. I meanwhile received another letter from a woman who told me about her car stopping, the engine dying, and this is what happened to the political figures as they were driving down South Street at 3 a.m. Heading to this helicopter pad, their car stopped. Their car's engine stopped. This is a an electromagnetic effect which seems to be deliberate. All right, and so now you've got another letter from Zavialo. Another letter from a woman on the Brooklyn Bridge. Her car stopped. She, the engine died. The lights went out. She was terrified that she was going to be rear-ended. This is a very conservative, very nice woman, and I had the most interesting time with her as she drew for me what she saw. She made sketches, described everything in exactly the same details that I had gotten from these government people.
+Ah, so they want the story out, but this is only where the whole thing begins. I meanwhile received another letter from a woman who told me about her car stopping, the engine dying, and this is what happened to the political figures as they were driving down South Street at 3 a.m. Heading to this helicopter pad, their car stopped. Their car's engine stopped. This is a an electromagnetic effect which seems to be deliberate.
+
+[00:59:52] Art Bell:  
+All right, and so now you've got another letter from somebody else.
+
+[00:59:55] Budd Hopkins:  
+Another letter from a woman on the Brooklyn Bridge. Her car stopped. She, the engine died. The lights went out. She was terrified that she was going to be rear-ended. This is a very conservative, very nice woman, and I had the most interesting time with her as she drew for me what she saw. She made sketches, described everything in exactly the same details that I had gotten from these government people.
 
 [01:00:23] Art Bell:  
 Did they do the same? Did they supply you with sketches at any point?
