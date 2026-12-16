@@ -1946,10 +1946,10 @@ Just fine.
 And doctor, great to talk to you. Listen, I wanted to ask you: Did you see the movie *Mission to Mars*?
 
 [02:43:55] Michio Kaku:  
-I did
+I did. The movie, yes.
 
 [02:43:56] Caller 13:  
-The movie. Yes. What did you think of the explanation of what happened to Mars in that movie?
+What did you think of the explanation of what happened to Mars in that movie?
 
 [02:44:02] Michio Kaku:  
 Well, that movie was based on a germ of truth, and that is that some scientists believe that we are the Martians, that the Martians are us, that Mars was tropical when the Earth was still molten. Mars, being farther out from the sun, cooled first, and so Mars had a longer period of time before the Earth, when it had oceans, it had a tropical environment, it had you know maybe half a billion years, let's say, to form DNA, and maybe DNA formed on Mars first, and then there was a seeding effect, maybe by meteorites, who knows, but Mars seeded the Earth with DNA. So there is a scientific thinking that perhaps life on Earth came from outer space, and Mars could be a likely candidate because there is an interplanetary ping pong going on between Earth and Mars.
