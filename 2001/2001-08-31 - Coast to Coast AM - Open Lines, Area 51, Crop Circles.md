@@ -1726,7 +1726,7 @@ Of course, I mean, you're right.
 It makes it harder for me to consider.
 
 [01:31:22] Art Bell:  
-Oh, you're absolutely right. I couldn't agree with you more, and I think that is depended upon. That's depended upon that there be reasonable doubt, no matter how good the claim, no matter how many scientists come out and say could have been made, on the ground could have been done. Everybody will always have a doubt because of the guys with the boards and chains who claim they could do this. I think it would be a wonderful idea to give some graduate students a copy of this particular glyph and simply take the best and brightest and let them try and reproduce that in the overnight hours. I'll bet you it wouldn't happen in a million years. I'd love to see that tried. I thought that was a wonderful suggestion. East of the Rockies, you're on the air. Yes.
+Oh, you're absolutely right. I couldn't agree with you more, and I think that is depended upon. That's depended upon that there be reasonable doubt, no matter how good the claim, no matter how many scientists come out and say it couldn't have been made on the ground, couldn't have been done. Everybody will always have a doubt because of the guys with the boards and chains who claim they could do this. I think it would be a wonderful idea to give some graduate students a copy of this particular glyph and simply take the best and brightest and let them try and reproduce that in the overnight hours. I'll bet you it wouldn't happen in a million years. I'd love to see that tried. I thought that was a wonderful suggestion. East of the Rockies, you're on the air. Yes.
 
 [01:32:14] Caller 24 (Steve):  
 Hi, Art. Hello. This is Steve from Western Pennsylvania.
