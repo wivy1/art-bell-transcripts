@@ -1118,7 +1118,10 @@ No, I can't. Not in the U.S. You know, we had it in our state legislature, and t
 Really,
 
 [01:50:54] Nicholas J. Begich:  
-And as long as ARCO would have waived at that time their privacy restrictions, he would have talked openly, and it would have put everyone on the spot about how open this project was, and you know that follow-on hearing didn't happen. But you know, as you said earlier, maybe we can get Dr. Eastlund on, and we can have that one on the.
+And as long as ARCO would have waived at that time their privacy restrictions, he would have talked openly, and it would have put everyone on the spot about how open this project was, and you know that follow-on hearing didn't happen.
+
+[01:51:05] Art Bell:  
+But you know, as you said earlier, maybe we can get Dr. Eastlund on, and we can have that one on the.
 
 [01:51:10] Art Bell:  
 It would be wonderful to have him on the radio and just sort of take hours and see if we can unwind him a little bit.
