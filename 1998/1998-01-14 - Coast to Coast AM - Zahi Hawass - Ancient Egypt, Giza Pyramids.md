@@ -53,7 +53,13 @@ You're fifty. Well, you ran around the Giza like a little child, and I panted an
 Fair, of course.
 
 [00:04:48] Art Bell:  
-So there could be something there that I would have certainly missed. I am sure of that. Ah. All right. In Graham Hancock's book, Zahi Hawass was quoted as saying that the Sphinx is the soul of Egypt. Doctor Hawass is portrayed as a man who derides the Edgar Cayce prophecies regarding the Sphinx. Wouldn't it be in his interest to find nothing that would prove the Egyptians did not build the Sphinx.
+So there could be something there that I would have certainly missed?
+
+[00:04:51] Zahi Hawass:  
+I am sure of that.
+
+[00:04:53] Art Bell:  
+Ah. All right. In Graham Hancock's book, Zahi Hawass was quoted as saying that the Sphinx is the soul of Egypt. Doctor Hawass is portrayed as a man who derides the Edgar Cayce prophecies regarding the Sphinx. Wouldn't it be in his interest to find nothing that would prove the Egyptians did not build the Sphinx.
 
 [00:05:20] Zahi Hawass:  
 Oh, do you mean that maybe something like this would be found?
@@ -964,8 +970,8 @@ Oh, you are? I lived seven years there.
 [01:18:31] Caller 6 (Mike):  
 Oh, that's very well. I would like to ask you. Do you believe? I have one question. Do you believe the people that built the pyramids are from Earth? And if there's any scientific proof to prove either way,
 
-[01:18:43] Art Bell:  
-You know, we talked about this. The program.
+[01:18:43] Zahi Hawass:  
+You know, we talked about this the whole program.
 
 [01:18:45] Zahi Hawass:  
 There is no evidence until this moment that has been found to prove the connections of the pyramids with anything except the pharaohs.
