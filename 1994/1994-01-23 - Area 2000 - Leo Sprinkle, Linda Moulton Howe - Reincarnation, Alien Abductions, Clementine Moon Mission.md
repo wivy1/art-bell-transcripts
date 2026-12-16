@@ -732,7 +732,7 @@ You know, I don't know if you've seen the book Jonathan Livingston Seagull.
 Oh yeah.
 
 [01:09:07] Leo Sprinkle:  
-But the author says that he heard a voice and he wrote down the story and he sold it for a million dollars. That's the American way.
+But the author says that he heard a voice and he wrote down the story and he sold it for $1 million. That's the American way.
 
 [01:09:14] Art Bell:  
 It sure is.
