@@ -905,7 +905,7 @@ Don't you think, Romeo? Banged up hard in the big city. It takes a long way home
 One more time, here I am, along with Harry Browne, who would be Libertarian candidate for president may well be so. If you've been curious about libertarianism, its beliefs, Harry's beliefs, and that's an interesting question: whether there's any delta between his core beliefs and that of the libertarian the party itself. And we'll ask that question in just a moment. I'm Art Bell, and this, of course, is Coast to Coast AM. All right, let's try a couple of quick questions, Harry. If you do differ anywhere at all with the the general Libertarian Party platform, are there any areas you could tell us you is a delta.
 
 [01:44:16] Harry Browne:  
-I don't believe so. I've been a libertarian for, I guess, thirty-five or forty years, and probably an individualist all my life. And when I first decided to run as a libertarian in nineteen ninety-four, made the decision. Then I read the Libertarian Party platform, and I was very, very pleased to see how much I agreed in all respects. And the other two gentlemen who are running are very fine libertarians. Also, they're named Rick Tomkins and Irwin Schiff.
+I don't believe so. I've been a libertarian for, I guess, thirty-five or forty years, and probably an individualist all my life. And when I first decided to run as a libertarian in nineteen ninety-four, made the decision. Then I read the Libertarian Party platform, and I was very, very pleased to see how much I agreed in all respects. And the other two gentlemen who are running are very fine libertarians. Also, they're named Rick Tompkins and Irwin Schiff.
 
 [01:44:44] Art Bell:  
 Yes,
@@ -1450,7 +1450,7 @@ Finished his book.
 What? What, what is that?
 
 [02:23:53] Caller 14:  
-And that is the scam, the hoax, the evil philosophy of evolutionism being passed off as science without allowing any competition at all in it in the schools throughout the land, whereas all of the great founding fathers of our sciences, from Leonardo da Vinci, Galileo, Sir Isaac Newton, the greatest of all probably, Kepler, Johann Kepler, 115 or 20 others, including Vernor von Braun and Jastrow of the space agency, these are all creationists men. And why we can allow this evil scam to really, I think it, I agree with Doctor Henry Morris, Art, who says, the quote, "Evolutionism is the basis of all harmful philosophies and evil practices in the world today."
+And that is the scam, the hoax, the evil philosophy of evolutionism being passed off as science without allowing any competition at all in it in the schools throughout the land, whereas all of the great founding fathers of our sciences, from Leonardo da Vinci, Galileo, Sir Isaac Newton, the greatest of all probably, Kepler, Johann Kepler, 115 or 20 others, including Wernher von Braun and Jastrow of the space agency, these are all creationists men. And why we can allow this evil scam to really, I think it, I agree with Doctor Henry Morris, Art, who says, the quote, "Evolutionism is the basis of all harmful philosophies and evil practices in the world today."
 
 [02:24:41] Art Bell:  
 All right, sir.
