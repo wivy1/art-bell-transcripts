@@ -3455,7 +3455,13 @@ They didn't put it in the post office.
 No. Price on her head or anything. No, but she was told by some police official that she'd best get out of Arkansas.
 
 [02:27:09] Art Bell:  
-Well, they're telling me I'd better get out of Pahrump, you know. Who? Well, them. The people on my paranoid line. People who fax me. All right. Thank you very much for the call. As a matter of fact, here's another one, Art. I know that you are out to get me. Leave me alone. Signed, Shane. Okay, no sweat, Shane. Dear Art, I've got a friend who's trying to get the gas station to take out the microphone from his car radiator, and the TV repair shop to remove the government camera from his TV. I believe him when he says he is not paranoid. After all, it was his radio that told him about the problem that he is having. Fine, Desert Dan. Well, let's go back to the paranoid line. You're on the air. Hello.
+Well, they're telling me I'd better get out of Pahrump, you know.
+
+[02:27:12] Caller 45 (Dick):  
+Who?
+
+[02:27:13] Art Bell:  
+Well, them. The people on my paranoid line. People who fax me. All right. Thank you very much for the call. As a matter of fact, here's another one, Art. I know that you are out to get me. Leave me alone. Signed, Shane. Okay, no sweat, Shane. Dear Art, I've got a friend who's trying to get the gas station to take out the microphone from his car radiator, and the TV repair shop to remove the government camera from his TV. I believe him when he says he is not paranoid. After all, it was his radio that told him about the problem that he is having. Fine, Desert Dan. Well, let's go back to the paranoid line. You're on the air. Hello.
 
 [02:27:55] Caller 46:  
 Hi, Art.
