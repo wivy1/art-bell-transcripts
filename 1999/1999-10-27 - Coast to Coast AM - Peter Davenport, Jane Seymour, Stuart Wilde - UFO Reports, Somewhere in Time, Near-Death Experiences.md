@@ -833,10 +833,10 @@ Dangerous.
 Yeah, I would think they're extremely dangerous, but you can do it naturally, and if you can treat if you can teach yourself to entrance yourself and not fall asleep, and we all entrance ourselves every night.
 
 [01:26:16] Art Bell:  
-Well, you're really talking now about simulation of an NDE, or are you talking about an OBE, or are they
+Well, you're really talking now about simulation of an NDE, or are you talking about an OBE, or are they talking about an NDE now, a near death experience?
 
 [01:26:22] Stuart Wilde:  
-Talking about an NDE now, a near death experience? But you're entranced, your body's catatonic, you cannot feel it, but you can actually see the near death tube. And when I started to see that near death tube, I discovered that at the bottom of the tube there's a singularity. And just to explain that, a singularity is an area of extreme gravity. So, like for example, Hawkins would talk about the singularity inside a black hole. Yes.
+But you're entranced, your body's catatonic, you cannot feel it, but you can actually see the near death tube. And when I started to see that near death tube, I discovered that at the bottom of the tube there's a singularity. And just to explain that, a singularity is an area of extreme gravity. So, like for example, Hawkins would talk about the singularity inside a black hole. Yes.
 
 [01:26:49] Art Bell:  
 Oh yes.
