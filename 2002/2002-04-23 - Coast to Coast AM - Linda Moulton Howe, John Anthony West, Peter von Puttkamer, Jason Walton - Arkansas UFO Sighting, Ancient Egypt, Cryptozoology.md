@@ -998,49 +998,49 @@ Okay, just a second.
 [01:26:08] Art Bell:  
 Yes, turn your radio off.
 
-[01:26:09] Caller 11:  
+[01:26:09] Caller 10:  
 Who's this?
 
 [01:26:11] Art Bell:  
 What's your best guess?
 
-[01:26:12] Caller 11:  
+[01:26:12] Caller 10:  
 Are you Art Bell?
 
 [01:26:13] Art Bell:  
 No, I'm Harry. Turn off the radio. West of the Rockies, you're on the air. Hi.
 
-[01:26:21] Caller 12:  
+[01:26:21] Caller 11:  
 Hi.
 
 [01:26:21] Art Bell:  
 Hello.
 
-[01:26:23] Caller 12:  
+[01:26:23] Caller 11:  
 Who am I calling?
 
 [01:26:23] Art Bell:  
 Well, now with regard to who you're calling, you would know more about that than I would.
 
-[01:26:28] Caller 12:  
+[01:26:28] Caller 11:  
 I'm trying to reach Art Bell.
 
 [01:26:29] Art Bell:  
 Uh huh. Who do you think you've reached?
 
-[01:26:32] Caller 12:  
+[01:26:32] Caller 11:  
 Oh, I have no idea.
 
 [01:26:35] Art Bell:  
 Well, you wanted what kind of pizza?
 
-[01:26:36] Caller 12:  
+[01:26:36] Caller 11:  
 Oh, I don't want any pizza.
 
 [01:26:39] Art Bell:  
 No. You did order one, anchovies, right?
 
-[01:26:43] Caller 12:  
+[01:26:43] Caller 11:  
 No, no anchovies. I can't stand anchovies.
 
 [01:26:46] Programme announcer:  
@@ -1049,7 +1049,7 @@ Coast to Coast AM with Art Bell. Be sure to turn your radio off. Know who you're
 [01:26:52] Art Bell:  
 Are you sure you're canceling this order then?
 
-[01:26:57] Caller 12:  
+[01:26:57] Caller 11:  
 No pizza.
 
 [01:26:57] Art Bell:  
@@ -2013,49 +2013,49 @@ Now to reserve your copy of the April issue of the one and only After Dark newsl
 
 Coast to Coast AM with Art Bell. If it's important to you, it's important to him. You must really like enclosed spaces.
 
-[02:52:54] Caller 13:  
+[02:52:54] Caller 12:  
 Well, some. I was thinking if you could build your own coffin and get used to it.
 
 [02:53:00] Art Bell:  
 People, they don't think about these things, but yeah, you could go out and buy a coffin and just sort of try to get used to it.
 
-[02:53:05] Caller 13:  
+[02:53:05] Caller 12:  
 Sleeping.
 
 [02:53:06] Art Bell:  
 Oh, that's right. You know, spend a little recreational time in your coffin.
 
-[02:53:10] Caller 13:  
+[02:53:10] Caller 12:  
 Put the door down.
 
 [02:53:10] Art Bell:  
 You know, when you have the urge. Every now.
 
-[02:53:12] Caller 13:  
+[02:53:12] Caller 12:  
 Yeah, but see, I want sound in there.
 
 [02:53:14] Art Bell:  
 Coffins are generally quiet.
 
-[02:53:16] Caller 13:  
+[02:53:16] Caller 12:  
 Well, but that doesn't go together, so I decided to be cremated instead because it's too quiet.
 
 [02:53:22] Art Bell:  
 Well, there's a kind of sound with cremation too.
 
-[02:53:24] Caller 13:  
+[02:53:24] Caller 12:  
 You mean like the sizzle,
 
 [02:53:26] Art Bell:  
 Like the frying? Like
 
-[02:53:27] Caller 13:  
+[02:53:27] Caller 12:  
 Listen. I don't know if I like that sound.
 
 [02:53:34] Art Bell:  
 Well, well, you'll find out. I guess it'll last.
 
-[02:53:38] Caller 13:  
+[02:53:38] Caller 12:  
 Look, you know how they cook you for several hours. I might get used to it
 
 [02:54:03] Jason Walker:  
@@ -2194,30 +2194,30 @@ Oh, there's a documentary being made as we speak about this cloning, and it's an
 [03:13:52] Art Bell:  
 All right. Look, we're going to go and take some phone calls now, and let's see what's out there. But that one, I'm not so sure of at all. First time caller line, you're on the air with Peter. Hello.
 
-[03:14:03] Caller 14:  
+[03:14:03] Caller 13:  
 Hello.
 
 Hi, Art.
 
-[03:14:04] Caller 14:  
+[03:14:04] Caller 13:  
 Hello, Art. Hi, Peter.
 
 [03:14:05] Peter von Puttkamer:  
 Hi there.
 
-[03:14:06] Caller 14:  
+[03:14:06] Caller 13:  
 I've been listening to Art Show for a long time, and that gives me the opportunity to hear different sounds that are emitted by different creatures.
 
 [03:14:15] Art Bell:  
 Yes,
 
-[03:14:16] Caller 14:  
+[03:14:16] Caller 13:  
 And connecting the dot, it seems to me, and I have that question: How do you? What do you think about it? Is that to me, some of these creatures are definitely genetically engineered by aliens, and I say this because of the metallic and machine quality, like of the scream or the sounds they make, and also the energy they have, and you know, in opposition with real Earth monsters that I know exist too, who you can feel have a natural quality to them of the Earth. I don't know how to explain this very well, but
 
 [03:14:54] Art Bell:  
 No, I think you're doing very well. In other words, you're saying that the sound that some of these monsters make is not one of native Earth.
 
-[03:15:03] Caller 14:  
+[03:15:03] Caller 13:  
 No.
 
 [03:15:03] Art Bell:  
@@ -2259,25 +2259,25 @@ Yeah, well, that was certainly one of the theories.
 [03:16:18] Art Bell:  
 Wildcard line, you're on the air with Peter. Good morning.
 
-[03:16:23] Caller 15 (Scott):  
+[03:16:23] Caller 14 (Scott):  
 Good morning, gentlemen.
 
 [03:16:24] Art Bell:  
 Hi,
 
-[03:16:25] Caller 15 (Scott):  
+[03:16:25] Caller 14 (Scott):  
 Scott from your San Francisco.
 
 [03:16:26] Art Bell:  
 Yes, sir.
 
-[03:16:27] Caller 15 (Scott):  
+[03:16:27] Caller 14 (Scott):  
 Back in the '50s when I several of the bull sessions that we were involved in. We had this Texan there, and he was telling us all these fantastic stories, including some about pterodactyls down the Big Bend area. And I kind of passed them off and filed them for future reference, laughingly, until a couple of the people who were related to exozoology on your show happened to mention Texas sightings of pterodactyls.
 
 [03:17:02] Art Bell:  
 Yes.
 
-[03:17:06] Caller 15 (Scott):  
+[03:17:06] Caller 14 (Scott):  
 Ah, I'll grant you, there's an awful lot about places we don't know, and even here in the San Francisco Bay Area, I know for doggone sure there are places in Santa Cruz Mountains where a man has never put his foot.
 
 [03:17:18] Art Bell:  
@@ -2337,25 +2337,25 @@ Okay.
 [03:19:07] Art Bell:  
 All right, east of the Rockies, you're on the air with Peter von Puttkamer. Hi.
 
-[03:19:13] Caller 16:  
+[03:19:13] Caller 15:  
 Good morning, Art.
 
 [03:19:14] Art Bell:  
 Good morning, sir.
 
-[03:19:15] Caller 16:  
+[03:19:15] Caller 15:  
 Good morning, Peter.
 
 [03:19:16] Art Bell:  
 Where are you?
 
-[03:19:18] Caller 16:  
+[03:19:18] Caller 15:  
 I'm in Denver.
 
 [03:19:19] Art Bell:  
 Denver, okay.
 
-[03:19:20] Caller 16:  
+[03:19:20] Caller 15:  
 My question for Peter is this: Have you ever run across a claim of someone who has had an encounter with Bigfoot of having speaking to it, or having any type of conversation, or it was just sightings.
 
 [03:19:38] Peter von Puttkamer:  
@@ -2394,25 +2394,25 @@ Okay.
 [03:20:38] Art Bell:  
 They're astounding. So, you know, I West of the Rockies, you're on the air with Peter. Good morning.
 
-[03:20:44] Caller 17:  
+[03:20:44] Caller 16:  
 Hello, Art. Hello.
 
 [03:20:46] Art Bell:  
 Where are you, sir?
 
-[03:20:46] Caller 17:  
+[03:20:46] Caller 16:  
 I'm in Tucson.
 
 [03:20:48] Art Bell:  
 Okay.
 
-[03:20:48] Caller 17:  
+[03:20:48] Caller 16:  
 Yeah, reference Sasquatch and chupacabra.
 
 [03:20:54] Art Bell:  
 Chupacabra, yes.
 
-[03:20:54] Caller 17:  
+[03:20:54] Caller 16:  
 Chupacabra. I have a comment, maybe a question. Where is sasquatch, I believe, is a primate who has learned to use the underground for his survival. And chupacabra, I believe, is an animal from the underground worlds who has learned to use the surface for maybe some of his survival reference food.
 
 Yeah. That's a comment. And the question is, has chupacabra been described as reptilian at all? Thinking of the draconian races.
@@ -2525,55 +2525,55 @@ Okay, just a second.
 [03:26:07] Art Bell:  
 Yes, turn your radio off.
 
-[03:26:08] Caller 11:  
+[03:26:08] Caller 10:  
 Who is this?
 
 [03:26:10] Art Bell:  
 What's your best guess?
 
-[03:26:11] Caller 11:  
+[03:26:11] Caller 10:  
 Are you Art Bell?
 
 [03:26:12] Art Bell:  
 No, I'm Harry. Turn off the radio. West of the Rockies, you're on the air. Hi.
 
-[03:26:20] Caller 12:  
+[03:26:20] Caller 11:  
 Hi.
 
 [03:26:20] Art Bell:  
 Hello.
 
-[03:26:20] Caller 12:  
+[03:26:20] Caller 11:  
 Who am I calling?
 
 [03:26:22] Art Bell:  
 Well, now with regard to who you're calling, you would know more about that than I would.
 
-[03:26:29] Caller 12:  
+[03:26:29] Caller 11:  
 I was trying to reach Art Bell.
 
 [03:26:29] Art Bell:  
 Uh huh. Who do you think you've reached?
 
-[03:26:30] Caller 12:  
+[03:26:30] Caller 11:  
 I have no idea.
 
 [03:26:33] Art Bell:  
 So who? Well, you wanted what kind of pizza?
 
-[03:26:35] Caller 12:  
+[03:26:35] Caller 11:  
 Oh, I don't want any pizza.
 
 [03:26:38] Art Bell:  
 No
 
-[03:26:38] Caller 12:  
+[03:26:38] Caller 11:  
 Thanks.
 
 [03:26:38] Art Bell:  
 You did order one, anchovies, right?
 
-[03:26:41] Caller 12:  
+[03:26:41] Caller 11:  
 No, no anchovies. I can't stand anchovies.
 
 [03:26:45] Programme announcer:  
@@ -2582,7 +2582,7 @@ Coast to Coast AM with Art Bell. Be sure to turn your radio off. Know who you're
 [03:26:51] Art Bell:  
 Are you sure you're canceling this order then?
 
-[03:26:56] Caller 12:  
+[03:26:56] Caller 11:  
 No pizza.
 
 [03:26:58] Art Bell:  
@@ -2888,31 +2888,31 @@ Military weather control, the Indiana Hum, Planet X, Earth changes, underground 
 
 West of the Rockies, you're on the air. Hello.
 
-[03:53:18] Caller 18:  
+[03:53:18] Caller 17:  
 Who is this?
 
 [03:53:20] Art Bell:  
 Who do you think it might be?
 
-[03:53:21] Caller 18:  
+[03:53:21] Caller 17:  
 I don't know.
 
 [03:53:22] Art Bell:  
 Let's try it differently. So let's try a different approach. Who were you trying to reach?
 
-[03:53:29] Caller 18:  
+[03:53:29] Caller 17:  
 Art Bell.
 
 [03:53:30] Art Bell:  
 That's me.
 
-[03:53:31] Caller 18:  
+[03:53:31] Caller 17:  
 No, it's not.
 
 [03:53:32] Art Bell:  
 Oh well. So you think I'm just kidding you?
 
-[03:53:36] Caller 18:  
+[03:53:36] Caller 17:  
 Yeah.
 
 [03:53:37] Art Bell:  
