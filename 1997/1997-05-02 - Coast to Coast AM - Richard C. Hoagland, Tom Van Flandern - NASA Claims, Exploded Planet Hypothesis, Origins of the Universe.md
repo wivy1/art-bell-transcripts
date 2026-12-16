@@ -675,10 +675,10 @@ All right. Whether or not these objects are what you think they may be, or what 
 You want the long or the short answer?
 
 [01:09:59] Art Bell:  
-I want the answer, whatever it
+I want the answer, whatever it is.
 
 [01:10:02] Richard C. Hoagland:  
-Is. It's not accurate.
+It's not accurate.
 
 [01:10:03] Art Bell:  
 It's not accurate.
