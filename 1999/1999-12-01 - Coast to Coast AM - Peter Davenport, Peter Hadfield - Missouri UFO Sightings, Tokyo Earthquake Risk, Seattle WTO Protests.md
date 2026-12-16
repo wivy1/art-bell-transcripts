@@ -1410,7 +1410,7 @@ Halloween. I was driving east out of Oklahoma City, about 150 miles through the 
 Sure.
 
 [02:27:03] Caller 8:  
-So I got I'm on a cell phone now. I called 911. I think it was point seven or whatever it was seven seven over there in Oklahoma. They gave me a county sheriff. I had to sit and wait till he showed up. His first question is why don't you have your triangle down? Really? Oh yeah. Oh it gets better. And I told he said what happened. They examined, took pictures of the truck. And he had my driver's license, so he called called in a DMB before my driver's license.
+So I got I'm on a cell phone now. I called 911. I think it was point seven or whatever it was seven seven over there in Oklahoma. They gave me a county sheriff. I had to sit and wait till he showed up. His first question is why don't you have your triangle down? Really? Oh yeah. Oh it gets better. And I told he said what happened. They examined, took pictures of the truck. And he had my driver's license, so he called called in a DMV report on my driver's license.
 
 [02:27:35] Art Bell:  
 Right.
