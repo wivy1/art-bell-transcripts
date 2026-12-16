@@ -1506,7 +1506,7 @@ Oh, I didn't know what when their book came out, Betty and Barney Hill.
 It was after '63.
 
 [01:46:45] Caller 20 (Sunshine):  
-Oh, I see. Okay, my mistake. But anyway, they did allude to the time travel too, or the time span too, I believe. And they, I mean, they were in there for some time, and yet when they came out, it was lost to them.
+Oh, I see. Okay, my mistake. But anyway, they did allude to the time travel too, or the time span too, I believe, didn't they? I mean, they were in there for some time, and yet when they came out, it was lost to them.
 
 [01:46:57] John Lear:  
 Yeah, they had that same experience.
