@@ -1426,7 +1426,7 @@ No, but how much influence do the natives have on present day politics in Americ
 Well, you're not talking politics though. You were talking about genetics and religiosity. I'm saying I've got some Native in me. Like, it's that's not Quaker blood that makes me religious. Like-
 
 [02:19:44] Matthew Alper:  
-I don't really. I don't. Because you're trying to simplify the point. These are statistical mechanics. You can't apply them to any one individual. When you do scientific studies that involve statistical mechanics, you're talking about like 83 of a population. Now you could have one person say that's absurd. I don't like vanilla, and yet this study says 83 of my I don't like vanilla. Neither do my friends. So this study's dumb. You can't point in statistical mechanics. You can't point to your experience. Your friends' experience, Joey's experience up the block.
+I don't really. I don't. Because you're trying to simplify the point. These are statistical mechanics. You can't apply them to any one individual. When you do scientific studies that involve statistical mechanics, you're talking about like 83% of a population. Now you could have one person say that's absurd. I don't like vanilla, and yet this study says 83% of my- I don't like vanilla. Neither do my friends. So this study's dumb. You can't point in statistical mechanics. You can't point to your experience. Your friends' experience, Joey's experience up the block.
 
 [02:20:19] Art Bell:  
 These are religious experiences. You know that's what you said about that. Hold on, that's what you said about the prayer study.
