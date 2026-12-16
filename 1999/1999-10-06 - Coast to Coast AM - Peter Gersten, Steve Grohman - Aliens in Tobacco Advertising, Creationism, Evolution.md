@@ -1103,7 +1103,7 @@ And if humans were in our lifetime to begin to be born without an appendix, that
 Oh, not necessarily. There are people that are born without appendix. There are people that are born without heads. I mean, you know, they don't.
 
 [01:26:44] Art Bell:  
-But I mean, as a natural course of events, well, more and more babies began to be born without an appendix.
+But I mean, as a natural course of events, if more and more babies began to be born without an appendix.
 
 [01:26:51] Steve Grohman:  
 Well, it could happen, sure, but that doesn't.
