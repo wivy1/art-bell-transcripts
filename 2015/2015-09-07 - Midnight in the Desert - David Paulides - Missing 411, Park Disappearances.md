@@ -106,10 +106,10 @@ And knowing a little bit about the law, that's an inappropriate question to ask 
 Right.
 
 [00:12:16] David Paulides:  
-And he says, " Well, we don't have any lists." And I said, " Well, what do you mean you don't have any lists?" And he says, " We don't keep track of missing people inside our parks." And I said, " How can that be?" And he says, " Nope, we don't have any lists." Well, at the time, I was a published author, so I said, " Okay, I want an author's exemption because I'm published. I want the the list." And he says, " Well, we'll have to get back to you
+And he says, " Well, we don't have any lists." And I said, " Well, what do you mean you don't have any lists?" And he says, " We don't keep track of missing people inside our parks." And I said, " How can that be?" And he says, " Nope, we don't have any lists." Well, at the time, I was a published author, so I said, " Okay, I want an author's exemption because I'm published. I want the the list." And he says, "Well, we'll have to get back to you."
 
 [00:12:40] Art Bell:  
-With with a list that they don't have."
+With with a list that they don't have.
 
 [00:12:44] David Paulides:  
 Well, I'm asking him to do the job now.
