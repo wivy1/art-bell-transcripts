@@ -2015,7 +2015,7 @@ Yeah, that was that came out of the left side on that one.
 Well, no, look, that was Ed Dames.
 
 [02:18:58] Stephan A. Schwartz:  
-Oh, tell me the story. Yeah, you were going to tell me what happened.
+Oh, tell me the story. Yeah, you were going to tell me what happened to him.
 
 [02:19:00] Art Bell:  
 And Ed Dames told me ahead of time he was going to remote view Lucifer.
