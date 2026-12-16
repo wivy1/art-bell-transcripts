@@ -263,10 +263,10 @@ Yep. Good to have you on the program.
 Good to be speaking with you this evening. I wanted to congratulate you first on your award.
 
 [00:20:52] Art Bell:  
-Oh, thank you.
+Oh, thank you. Thank you.
 
 [00:20:53] Elton Elliott:  
-Thank you. And I have I many many many times driving long distances late at night. I have listened to your show.
+And I have I many many many times driving long distances late at night. I have listened to your show.
 
 [00:21:02] Art Bell:  
 Yes, the keeper, the keeper of the night. I guess we are.
@@ -278,7 +278,7 @@ Yes, absolutely. Well, it's kept me from falling asleep. So
 That's done that for me too. So far, anyway. All right. I thought the back of your book did a good job of explaining what it can be on the plus side and what it can be on the negative side. So why don't you go ahead and sort of lay this out or expand on what is on the back of your book here? What is nanotechnology for those who are new to it? I guess we better begin at the beginning.
 
 [00:21:38] Elton Elliott:  
-I will begin at the beginning, and what I'm going to do is I'm going to read a direct by the name of Eric Drexler, and he's not not just an author; he's also a scientist.
+I will begin at the beginning, and what I'm going to do is I'm going to read a direct quote from an author by the name of Eric Drexler, and he's not not just an author; he's also a scientist.
 
 [00:21:54] Art Bell:  
 All right.
