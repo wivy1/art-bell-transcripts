@@ -1912,7 +1912,7 @@ I'm out of Hillsboro, Missouri.
 Hillsboro, Missouri. All right.
 
 [02:20:24] Caller 23 (Herr Wilhelm):  
-I'm listening on KJC. KDCF is it? KDCI. Anyway, the solar station.
+I'm listening on KJC. KDCF is it? KDCI. Anyway, De Soto station.
 
 [02:20:32] Art Bell:  
 Okay.
