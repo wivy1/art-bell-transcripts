@@ -46,7 +46,7 @@ This is Ben calling from Provo.
 Yes, sir.
 
 [00:23:55] Caller 1 (Ben):  
-I just got a question about radio. Okay. If you would, I've been listening to you for about half a year now, and ever since I've started, I've had to pick through a couple different stations. I pick up usually with KCR,
+I just got a question about radio. Okay. If you would, I've been listening to you for about half a year now, and ever since I've started, I've had to pick through a couple different stations. I pick up usually with KCNR,
 
 [00:24:09] Art Bell:  
 Right?
@@ -1129,7 +1129,7 @@ Good morning, Mr. Bell.
 Hi.
 
 [00:59:44] Caller 15:  
-First of all, I travel to Chicago regularly. I'm from Central Illinois, and I have the blessing of listening to you both on 55 KSD and 970 WMY.
+First of all, I travel to Chicago regularly. I'm from Central Illinois, and I have the blessing of listening to you both on 55 KSD and 970 WMAY.
 
 [00:59:53] Art Bell:  
 All right.
