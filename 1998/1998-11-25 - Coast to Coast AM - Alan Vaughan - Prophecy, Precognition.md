@@ -1323,8 +1323,8 @@ Well, the big problem, of course, is repeatability. The scientists they want rep
 [01:45:20] Alan Vaughan:  
 Yeah. Well,
 
-[01:45:21] Art Bell:  
-Let's see if we can prove.
+[01:45:21] Alan Vaughan:  
+Let's see if we can prove it.
 
 [01:45:22] Alan Vaughan:  
 I recall now some scientists, earthquake scientists, felt confident finally that oh, if a certain area earthquake would repeat every 16 years, so they said, " Oh, yeah." They cleared out the area. Nothing happened.
