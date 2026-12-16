@@ -1069,13 +1069,13 @@ Meanwhile, the Senate rejecting the president's plans for drilling in a wildlife
 [01:57:57] Jason Walker:  
 President Bush says fewer Americans today are on welfare.
 
-[01:58:02] George W. Bush:  
+[01:58:02] George W. Bush (recording):  
 The real success is not found in numbers, not found in the number of caseloads cut. That's just a statistic. The real success is found in the number of lives which have been changed and changed for the better.
 
 [01:58:15] Jason Walker:  
 And he says if you run a business, you have a strong responsibility.
 
-[01:58:20] George W. Bush:  
+[01:58:20] George W. Bush (recording):  
 Part of that responsibility is to give back, and one way you can give back is to help hire people coming off welfare. I urge people, I urge businesses to join the welfare to work partnership.
 
 [01:58:32] Jason Walker:  
