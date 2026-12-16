@@ -958,7 +958,7 @@ Right.
 Then you have an extra validation here.
 
 [00:41:09] David John Oates:  
-Oh right, and you know, you yourself have commented on this unique tonal shift that the reversals have. You can hear it all entirely,
+Oh right, and you know, you yourself have commented on this unique tonal shift that the reversals have. You can hear it auditorily.
 
 [00:41:18] Art Bell:  
 Particularly with infants, which I love. They are my favorite.
