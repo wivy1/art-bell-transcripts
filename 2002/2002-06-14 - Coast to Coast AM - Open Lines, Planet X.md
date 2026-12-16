@@ -2885,13 +2885,7 @@ Yes, sir.
 If you've listened to the majority of the program tonight. Oh,
 
 [02:43:19] Caller 40:  
-I listen to you all the time,
-
-[02:43:21] Art Bell:  
-And I read every
-
-[02:43:21] Caller 40:  
-Book I can.
+I listen to you all the time, and I read every book I can.
 
 [02:43:22] Art Bell:  
 Okay. Well, then, having listened to the majority of the program, how can you be so hopeful?
