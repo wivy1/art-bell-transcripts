@@ -1022,7 +1022,7 @@ Well, I actually asked the president of the company a couple of days ago, and he
 Oh, baby!
 
 [01:30:16] Douglas Mulhall:  
-So, and also, Art, I just wanted to reconfirm the Canadian announcement, and I'm reading from a Canadian newspaper here. With minor fine tuning, the new plastic is expected to convert 30 percent of solar energy into electricity, a fivefold improvement over current nanoengineered solar cells. So, I said three to seven. I was in the middle.
+So, and also, Art, I just wanted to reconfirm the Canadian announcement, and I'm reading from a Canadian newspaper here: "With minor fine tuning, the new plastic is expected to convert 30 percent of solar energy into electricity, a fivefold improvement over current nanoengineered solar cells." So, I said three to seven. I was in the middle.
 
 [01:30:37] Art Bell:  
 Holy mackerel! That's gigantic. That's gigantic. You combine that with the small cost, and oh my goodness, that's going to change the world.
