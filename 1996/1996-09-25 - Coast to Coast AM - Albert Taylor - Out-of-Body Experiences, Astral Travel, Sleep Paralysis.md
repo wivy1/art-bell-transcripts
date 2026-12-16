@@ -981,23 +981,17 @@ Would you?
 [01:35:54] Albert Taylor:  
 Would I view my own death?
 
-[01:35:55] Art Bell:  
-You
-
 [01:35:56] Albert Taylor:  
-Know, I'm not afraid of death, so that really doesn't bother me. I just don't want to die in a horrible way, because I know that death is just a transition. I know that I will be consciously awake and aware, even more so than I am now. So that doesn't scare me as far as death is concerned. I don't want to be mutilated and die in a horrible car accident.
+You know, I'm not afraid of death, so that really doesn't bother me. I just don't want to die in a horrible way, because I know that death is just a transition. I know that I will be consciously awake and aware, even more so than I am now. So that doesn't scare me as far as death is concerned. I don't want to be mutilated and die in a horrible car accident.
 
 [01:36:15] Art Bell:  
 Naturally,
 
 [01:36:16] Albert Taylor:  
-No, but it doesn't. It doesn't scare me at all. As a matter of fact, I was sitting in an Ayens meeting recently, and there were a bunch of you know these people who've had near death experience who are psychic, and they were saying there's going to be volcanic eruptions, there's going to be tidal waves, earthquakes, and all that. And I raised my hand and I said, " Excuse me, can I say something?" And they said, " Sure, Al." And I said, " You know, the worst thing that could possibly ever happen to us is that we all end up in a permanent out of body state, and that's not really that bad. So that's how I look at it. Doesn't
-
-[01:36:49] Art Bell:  
-Matter
+No, but it doesn't. It doesn't scare me at all. As a matter of fact, I was sitting in an IANDS meeting recently, and there were a bunch of you know these people who've had near death experience who are psychic, and they were saying there's going to be volcanic eruptions, there's going to be tidal waves, earthquakes, and all that. And I raised my hand and I said, " Excuse me, can I say something?" And they said, " Sure, Al." And I said, " You know, the worst thing that could possibly ever happen to us is that we all end up in a permanent out of body state, and that's not really that bad. So that's how I look at it.
 
 [01:36:49] Albert Taylor:  
-What happens, you're still going to survive.
+Doesn't matter what happens, you're still going to survive.
 
 [01:36:51] Art Bell:  
 No, I I do understand what you're saying, but there are a lot of people out there who, nevertheless, will look at it in in a different way, in not as quite an esoteric manner. Well, they don't have the knowledge you have right now.
