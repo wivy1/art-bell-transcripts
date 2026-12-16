@@ -470,7 +470,7 @@ Oh, absolutely, absolutely. I mean, the human animal is the only one that's take
 So you actually can put yourself inside, for example, a dog and feel yourself rolling along a couple of feet off the ground, smelling a pine cone or whatever else a dog might smell. So you actually know how a dog feels and what it senses.
 
 [00:55:17] Amelia Kinkade:  
-And what we call just called the body scan is being able to go into the body and slowly feeling your way through every organ, every muscle, so that you can discover what's going on physically inside this animal. There's no other way to find out whether it's a psychological problem or a health problem.
+And what we call Gestalt, the body scan, is being able to go into the body and slowly feeling your way through every organ, every muscle, so that you can discover what's going on physically inside this animal. There's no other way to find out whether it's a psychological problem or a health problem.
 
 [00:55:39] Art Bell:  
 Well, right. How's your batting average?
