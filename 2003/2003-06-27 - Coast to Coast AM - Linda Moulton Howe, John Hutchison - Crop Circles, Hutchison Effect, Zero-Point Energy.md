@@ -2298,7 +2298,7 @@ Solid stuff. All with the top U.S. scientists and also with a battery, little ce
 Okay. All right. I got you. Wild card line. You're on the air with with John Hutchison. Hi.
 
 [02:19:20] Caller 2:  
-Hi there, Bill.
+Hi there, Art Bell.
 
 [02:19:21] Art Bell:  
 Hello.
