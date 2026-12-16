@@ -85,45 +85,45 @@ We have taken, we've had a lot of reports from Northern California in past years
 [00:10:34] Art Bell:  
 Go.
 
-[00:10:37] Unknown Speaker 1:  
+[00:10:37] Unknown Speaker 1 (recording):  
 7:30. I heard a horrendous noise of some sort, like something low going over the house, and I didn't know if a branch fell off, which kicked up a storm. And I ran out. It was crystal clear, dark sky with no clouds, or fog, or any haze.
 
-[00:10:58] Peter Davenport:  
+[00:10:58] Peter Davenport (recording):  
 Okay.
 
-[00:10:59] Unknown Speaker 1:  
+[00:10:59] Unknown Speaker 1 (recording):  
 And the skies, the field, was bright stars. And I looked to the west, and heading was huge craft. Certainly not an airplane of any kind, because I'm a pilot and I would recognize this immediately. It was diamond-shaped, elongated diamond. It was black, but it had lights all around. But in the center, it had a circular, like a starburst, and it was continuous. And it had a deep, humming, roaring noise. It wasn't silent. It was heading directly west toward the Pacific. It was spectacular.
 
 I called my son out, and he saw it too.
 
-[00:11:40] Peter Davenport:  
+[00:11:40] Peter Davenport (recording):  
 How long did you see it? Do you estimate, please?
 
-[00:11:42] Unknown Speaker 1:  
+[00:11:42] Unknown Speaker 1 (recording):  
 Three minutes. I ran in to look for your telephone number.
 
-[00:11:46] Peter Davenport:  
+[00:11:46] Peter Davenport (recording):  
 If you were to put the object that you saw tonight at its largest, right next to the disk of a full moon, which would appear to be larger, please.
 
-[00:11:56] Unknown Speaker 1:  
+[00:11:56] Unknown Speaker 1 (recording):  
 Go
 
-[00:11:57] Peter Davenport:  
+[00:11:57] Peter Davenport (recording):  
 On. Okay, it was larger than the full moon. You were saying about Beale Air Force Base?
 
-[00:12:01] Unknown Speaker 1:  
+[00:12:01] Unknown Speaker 1 (recording):  
 Yes, that that's I've never been in there, but there's a huge air force base. But I can't imagine any West Coast airfield that I know of having room enough for this thing to come down. It would have to go way out in the desert someplace to find a space to sit down. It was huge.
 
-[00:12:17] Peter Davenport:  
+[00:12:17] Peter Davenport (recording):  
 Okay, and any distinctive color to it that you can identify?
 
-[00:12:22] Unknown Speaker 1:  
+[00:12:22] Unknown Speaker 1 (recording):  
 Being a dark night and with no moon, I could see was black, and the lights weren't colored. That starburst in the center of it looked like sparklers going off. It was white light, all white light. If it had any colored lights, they weren't point of view.
 
-[00:12:40] Peter Davenport:  
+[00:12:40] Peter Davenport (recording):  
 And where are you located, please, relative to Chico?
 
-[00:12:43] Unknown Speaker 1:  
+[00:12:43] Unknown Speaker 1 (recording):  
 Paradise, California, about 15 to 18 miles east in the foothills of the Sierra Nevada mountains.
 
 [00:12:50] Peter Davenport:  
