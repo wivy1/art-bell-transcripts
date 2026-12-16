@@ -1274,7 +1274,7 @@ Once again, here I am, and we will ask Dr. Taff in a moment about his book. And 
 Yeah, pleasure to be here.
 
 [02:31:49] Art Bell:  
-Here's somebody who expresses my feelings. Hello, Art. I hope you're feeling better. I am, thank you. In response to the pet ghost situation, I live in an old Victorian house in Alameda, California. I have several spirits with whom I coexist peacefully. One of my spirits is a Maine Coon cat named Taylor. He lived here in the flesh until '94, when he died a few months before his owner, who passed away in June of '94. She's here too. Her name is Sharon. Many times I've seen Taylor's huge, fluffy self, though somewhat transparent. He's also rubbed against my leg, and I have not only felt it but seen my trouser leg move. I love my spirits, and they love me. They are very protective. Sandra in Alameda.
+Here's somebody who expresses my feelings. "Hello, Art. I hope you're feeling better." I am, thank you. "In response to the pet ghost situation, I live in an old Victorian house in Alameda, California. I have several spirits with whom I coexist peacefully. One of my spirits is a Maine Coon cat named Taylor. He lived here in the flesh until '94, when he died a few months before his owner, who passed away in June of '94. She's here too. Her name is Sharon. Many times I've seen Taylor's huge, fluffy self, though somewhat transparent. He's also rubbed against my leg, and I have not only felt it but seen my trouser leg move. I love my spirits, and they love me. They are very protective. Sandra in Alameda."
 
 [02:32:42] Barry Taff:  
 Well, certainly a fresh look and attitude towards this phenomena. That's for sure.
@@ -1517,7 +1517,7 @@ Well, it's almost like
 It's almost like a religion.
 
 [02:47:46] Barry Taff:  
-Well, they say that if there were such things as ghosts or aliens, it would have to be manifestations of God or the devil. And since there is no such thing as God or the devil, there are no there is no phenomena. So again, it's faulty logic. Their reasoning isn't very clear, but you know, it's hard. Really, I don't waste a lot of my time and energy dealing with you know debunkers or these hardcore skeptics or people that have no open mind. In other words, their mind's made up. They don't want to deal with the facts because, you know, I mean, one debunker I was talking to on one show I was on, TV show, you know, he said, no matter what evidence you bring me or brought me, no matter what I observed, I know this phenomenon doesn't exist. And go, then why are you here? You're not here to debate it. You're here to tell everyone that you don't believe.
+Well, they say that if there were such things as ghosts or aliens, it would have to be manifestations of God or the devil. And since there is no such thing as God or the devil, there are no there is no phenomena. So again, it's faulty logic. Their reasoning isn't very clear, but you know, it's hard. Really, I don't waste a lot of my time and energy dealing with you know debunkers or these hardcore skeptics or people that have no open mind. In other words, their mind's made up. They don't want to deal with the facts because, you know, I mean, one debunker I was talking to on one show I was on, TV show, you know, he said, "No matter what evidence you bring me or brought me, no matter what I observed, I know this phenomenon doesn't exist." And go, "Then why are you here? You're not here to debate it. You're here to tell everyone that you don't believe."
 
 [02:48:30] Art Bell:  
 Was that Phil? Was that Phil Klass?
