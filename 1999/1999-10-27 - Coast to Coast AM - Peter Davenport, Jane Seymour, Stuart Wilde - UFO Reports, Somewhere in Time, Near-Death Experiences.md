@@ -86,7 +86,7 @@ Yeah, both headed eastbound towards the east coast, different destinations, hund
 So that thing was really moving.
 
 [00:12:49] Peter Davenport:  
-It must have been. The interesting thing, this gentleman, I asked him whether, and you heard this in his statement. I asked him whether he could cover it with his thumbnail held at arm's length, and he said no way. He said it was as big as my fist held at arm's length. That is ten degrees of arc subtended, and the object appeared to be large to the crews of both aircraft. So it was at least forty or fifty miles from each aircraft, and it appeared large, and it covered about twenty degrees, maybe thirty degrees from their vantage point, about one minute.
+It must have been. The interesting thing, this gentleman, I asked him whether, and you heard this in his statement. I asked him whether he could cover it with his thumbnail held at arm's length, and he said no way. He said it was as big as my fist held at arm's length. That is ten degrees of arc subtended, and the object appeared to be large to the crews of both aircraft. So it was at least 40 or 50 miles from each aircraft, and it appeared large, and it covered about 20 degrees, maybe 30 degrees from their vantage point, about one minute.
 
 [00:13:30] Art Bell:  
 Why, it's not that frequently you get two commercial crews reporting something as serious as that. People better sit back and think about what's going on here. I said this to you, I think, earlier today, and you said the amount of reports I'm getting. You said, Art, I think these may be the last days, is of what I think you said, Peter.
@@ -209,7 +209,7 @@ And we were so moved by it, and were so in love that we're making the trip to th
 So I'm so envious. You know, I was intending to go this year, and I had all the plans ready to go. And then, of course, at the last minute, I had to do a CBS movie, and of course they didn't want to wait till that Somewhere in Time weekend is over. They wanted it now.
 
 [00:29:14] Art Bell (recording):  
-Of course.
+Of course not.
 
 [00:29:14] Jane Seymour (recording):  
 So I didn't have any you know any choice really because I have to work when I get the work.
@@ -269,7 +269,13 @@ I'm going to be blessed with seeing it on the big screen at the hotel for the fi
 Oh wow, that has to be amazing. I think I've only ever seen it once on the big screen.
 
 [00:33:41] Art Bell (recording):  
-Were you aware that in the book from which the movie came, Bid Time Return, they used in the book the Hotel del Coronado, which was amazing to me. I picked up the book the other day and began to read it, and I said, "Wow, a different hotel all altogether."
+Were you aware that in the book from which the movie came, Bid Time Return, they used in the book the Hotel del Coronado?
+
+[00:33:41] Jane Seymour (recording):  
+Right.
+
+[00:33:41] Art Bell (recording):  
+Which was amazing to me. I picked up the book the other day and began to read it, and I said, "Wow, a different hotel altogether."
 
 [00:33:56] Jane Seymour (recording):  
 Absolutely, I think the reason that they changed was because when you see the setting of Mackinac Island, you'll see it's just a, I mean, time stops still there. It's just an amazing place. You're on an island and it's isolated, and they've really protected that island.
@@ -311,10 +317,10 @@ Quite right. What was the chemistry like between the two of you during that movi
 I think you know one day a book will have to be written on that. Those of us who were there know it was. There was a magic, and there has always been a magic. Chris and I, you know, we were really totally overcome by this movie, and a very long-term, wonderful love we really had for each other, and still do have. And it's wonderful because our spouse is a very understanding and happy about this. So, you know, it's he's just a very special person, and something magical happened, and he just we felt very strongly about each other.
 
 [00:37:26] Art Bell (recording):  
-Jane, when you read the part of Eliza McKenna, did you know right-
+Jane, when you read the part of Elise McKenna, did you know right away?
 
 [00:37:30] Jane Seymour (recording):  
-Oh yes, and I read it. I just said I have to play this role, and I was so superstitious about not getting it that on the day that I went in for the final interview and I actually met Chris, I got into my car and a girl that I barely even knew, a sort of semi-girlfriend, said, "I'm turning forty and I'm freaking out. Will you please take me far, far away so I can go on a beach and?" And so I went off to this faraway beach. I don't even know where I was. I was in Kanuakada all day. By the time I got back, the phones have been ringing off the hook. Everyone's trying to leave messages to tell me that I'd got this part, and I'd completely forgotten because you know I'd decided to dedicate the rest of the day to helping this girl get through what she thought was going to be a big trauma for her.
+Oh yes, and I read it. I just said, "I have to play this role," and I was so superstitious about not getting it that on the day that I went in for the final interview and I actually met Chris, I got into my car and a girl that I barely even knew, a sort of semi-girlfriend, said, "I'm turning forty and I'm freaking out. Will you please take me far, far away so I can go on a beach?" And so I went off to this faraway beach. I don't even know where I was. I was in Kanuakada all day. By the time I got back, the phones have been ringing off the hook. Everyone's trying to leave messages to tell me that I'd got this part, and I'd completely forgotten because you know I'd decided to dedicate the rest of the day to helping this girl get through what she thought was going to be a big trauma for her.
 
 [00:38:11] Art Bell (recording):  
 Well, you know, it going back to if it were released today, I would love to see it re-released because there are so many people who would benefit from the love in that movie.
@@ -410,7 +416,7 @@ You know, I first heard the name Stuart Wilde when somebody called me one day an
 Well, I want to thank Stuart Wilde for the indulgence. He's a teacher's teacher. He's a maverick, so I can identify with him. He's written 20 books. One of them is The Quickening, and as I mentioned at the top of the hour, I began to get a lot of calls saying, "Hey, you stole his book title! You stole The Quickening!" And of course, people, a lot of people don't realize that there are only so many book titles. And actually, I did not. I sort of thought about it on the air when events caught up with me, and that's how I named that book. And then later found out Stuart Wilde had also written a book called The Quickening, but he indeed has. He's here to talk about all kinds of things, many spiritual. He will address the UFO alien abduction question. I'm still not over the two airline crews on the heavies that saw this incredible triangular object. It's getting pretty strange out there. Peter on the phone earlier today told me, "All right, you know, it's like the last days." That's from Peter Davenport. Here is Stuart Wilde. Stuart, welcome to the program.
 
 [00:56:33] Stuart Wilde:  
-Thank you very much, Ross.
+Thank you very much, sir.
 
 [00:56:34] Art Bell:  
 You have written 20 books.
@@ -428,7 +434,7 @@ I don't know. I just write quick.
 Stuart, what do you know about? I'm just going to jump right into this because I know we're going to cover a lot of ground this morning. But you have really looked into this whole UFO alien abduction business from your perspective. By the way, you're Australian, but you're not you're English, and you're not exactly fully English. What are you?
 
 [00:57:09] Stuart Wilde:  
-Half English, half Sicilian, and I live half in Australia and half in Europe.
+I'm half English, half Sicilian, and I live half in Australia and half in Europe.
 
 [00:57:14] Art Bell:  
 You're really half and half.
@@ -638,10 +644,10 @@ No, you didn't, Art. You know, and if I borrowed somebody else's title, well, I'
 You know, maybe we're going to talk a little bit about The Quickening. Yeah, I have not read your version.
 
 [01:13:45] Stuart Wilde:  
-Yeah, and I haven't read yours. I tried to figure out how to get it, but I didn't know where to actually go for it.
+Yeah, and I haven't read yours. I tried to figure out how to get it, but I didn't know where to actually go for it, you know?
 
 [01:13:50] Art Bell:  
-You know, `Amazon.com`.
+`Amazon.com`.
 
 [01:13:51] Stuart Wilde:  
 All right, okay. So next time I'm back home, I'll order it.
@@ -1514,7 +1520,13 @@ Yeah, I mean, I would say dream on. You know, I mean, it's very real. It's very 
 Actually, that's exactly the way they feel, and they say so unabashedly. And I understand. West of the Rockies, you're on the air with Stuart Wilde. Hello.
 
 [02:25:25] Caller 4:  
-Hello. Hi there. Hi, Stuart. Your show is wonderful. I'm so so fascinated listening to you and listening to everybody calling in. My question is rather a personal one. I've been meditating quite a lot in the last, God, ever since I was maybe five or six years old. It's always come naturally to me. And as I got older, I took some classes in trance work and in you know deeper meditation techniques. And I had some extremely frightening experiences, mostly on my own actually. And they would happen before I'd go to bed. And it would be, I would be half awake and half asleep, but totally aware of my consciousness. And I would get this intense, almost painful sound in my ears, almost like a jet propeller trying to take off from my head.
+Hello.
+
+[02:25:25] Art Bell:  
+Hi there.
+
+[02:25:25] Caller 4:  
+Hi, Stuart. Your show is wonderful. I'm so so fascinated listening to you and listening to everybody calling in. My question is rather a personal one. I've been meditating quite a lot in the last, God, ever since I was maybe five or six years old. It's always come naturally to me. And as I got older, I took some classes in trance work and in you know deeper meditation techniques. And I had some extremely frightening experiences, mostly on my own actually. And they would happen before I'd go to bed. And it would be, I would be half awake and half asleep, but totally aware of my consciousness. And I would get this intense, almost painful sound in my ears, almost like a jet propeller trying to take off from my head.
 
 [02:26:26] Stuart Wilde:  
 Right.
@@ -1568,10 +1580,10 @@ Well, he says if you're not afraid, you can't be hurt.
 So you can't. And the name of the game is to step forward and go bug off, you know. And they'll pop like a soap bubble.
 
 [02:28:15] Art Bell:  
-You know. I have a question for you. You're in America now, where the Art Bell program thrives, and this kind of information flows. And The X-Files is a big hit, and all of this is going on, and we're having all of these sightings, and you know people are just sort of into all of this now because it's happening. But what about the more reserved British now?
+You know. I have a question for you. You're in America now, where the Art Bell program thrives, and this kind of information flows. And The X-Files is a big hit, and all of this is going on, and we're having all of these sightings, and you know people are just sort of into all of this now because it's happening. But what about the more reserved British?
 
 [02:28:41] Stuart Wilde:  
-It's not so open there because you know first of all the talk shows there are there's fewer shows and there's less of it. But then again the British have had this like thousand year history of believing in the fairy kingdoms the druids they believe in UFOs. We've had our own sort of Roswell type incidents there, and then there's this massive underground network in England in and around the Crop Circle. So the average person in England they're not as aware as the Americans, and then the other people that are aware are very aware.
+Now, it's not so open there because you know first of all the talk shows there are there's fewer shows and there's less of it. But then again the British have had this like thousand year history of believing in the fairy kingdoms the druids they believe in UFOs. We've had our own sort of Roswell type incidents there, and then there's this massive underground network in England in and around the Crop Circle. So the average person in England they're not as aware as the Americans, and then the other people that are aware are very aware.
 
 [02:29:11] Art Bell:  
 What do you think would happen if this program were aired in Britain?
@@ -1637,7 +1649,7 @@ I believe he stems from a sister society, or maybe from the society of the Theos
 Are you a member of a secret society?
 
 [02:31:13] Stuart Wilde:  
-I'm not a member of a secret society. I'm a very old society, and I'm not a member of the Theosophists. Though I do respect that organization, and I have read the works of Blavatsky.
+I'm not a member of a secret society. I have my own society, and I'm not a member of the Theosophists. Though I do respect that organization, and I have read the works of Blavatsky.
 
 [02:31:23] Art Bell:  
 Well, that's kind of like saying you took a big long draw, but you didn't inhale. You respect them.
