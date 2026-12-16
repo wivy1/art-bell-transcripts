@@ -422,16 +422,16 @@ Recall
 That was not live. That was a minute old by the time you got to see it.
 
 [00:41:55] Art Bell:  
-Now, why would they do
+Now, why would they do that?
 
 [00:41:57] Richard C. Hoagland:  
-That? I know, I know. Well, let's not. No, I mean that's a good
+I know, I know. Well, let's not say that.
 
 [00:41:59] Art Bell:  
-Question. Why? Why? Why the delay? Let's let's answer that. There
+No, I mean, that's a good question. Why? Why? Why the delay? Let's let's answer that.
 
 [00:42:02] Richard C. Hoagland:  
-Is no answer. If you can get NASA to give us a good answer, then you're a better man than I, Gungadim.
+There is no answer. If you can get NASA to give us a good answer, then you're a better man than I, Gungadim.
 
 [00:42:07] Art Bell:  
 Well, at least you know when you're watching the NFL. Are they afraid
