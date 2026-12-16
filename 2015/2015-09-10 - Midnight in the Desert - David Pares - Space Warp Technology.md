@@ -171,7 +171,7 @@ I have I teach between seven to nine courses every semester.
 Wow, busy
 
 [00:21:24] David Pares:  
-Like seventy five semester hours.
+Like 75 semester hours a year.
 
 [00:21:26] Art Bell:  
 Yeah, so okay, here's what I'm wondering: How does somebody in your position, who is not afraid to talk about the sighting that you just explained to us, and moreover now runs MUFON, how does he deal with his colleagues? How does that work out? Is it? Is it? I mean, do people sort of chuckle at you, or?
