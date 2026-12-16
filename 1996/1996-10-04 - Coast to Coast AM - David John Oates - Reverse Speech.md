@@ -967,10 +967,10 @@ How
 Much is your book?
 
 [00:57:55] David John Oates:  
-It comes with an old, the audio cassette tape, and it's selling for twenty seven ninety five.
+It comes with an old, the audio cassette tape, and it's selling for $27.95.
 
 [00:58:01] Art Bell:  
-Twenty seven ninety five with
+$27.95 with
 
 [00:58:03] David John Oates:  
 With the tape included. All right. There's also a four tape series that you can buy separate to that. That's full of reversals of politicians and celeb celebrities, media, news, etc. And you can buy all of this from my publisher. And let me give you that number. This is only for the book and the tape.
@@ -1069,10 +1069,10 @@ And and and the incoming administration that that was almost like the Neil Armst
 Man. Absolutely correct. I've got listen, you know, I've got things that the Jay Leno show and Saturday Night Live would eat up. These things are so hilarious. Sometimes they have you rolling in rolling in the aisles. So we're back on to Bill Clinton again, okay?
 
 [01:01:22] Art Bell:  
-Ah, sure, and and we will give equal time. We've got Bob Doll here somewhere, I'm sure. Yes,
+Ah, sure, and and we will give equal time. We've got Bob Dole here somewhere, I'm sure. Yes,
 
 [01:01:26] David John Oates:  
-Right. Well, look, I'll do two more on Clinton, and then we'll move on to Bob Doll.
+Right. Well, look, I'll do two more on Clinton, and then we'll move on to Bob Dole.
 
 [01:01:29] Art Bell:  
 Oh, good. All Fine.
@@ -1368,7 +1368,7 @@ My entire theory is that the process of spoken communication is twofold, as the 
 Sure.
 
 [01:11:40] David John Oates:  
-Okay. So here, and I'm just learning up another example now, and this is this is Bob Doll commenting commenting on Bill Clinton's tax policy.
+Okay. So here, and I'm just learning up another example now, and this is this is Bob Dole commenting commenting on Bill Clinton's tax policy.
 
 [01:11:51] Unknown Speaker 11:  
 Now we have a Republican Congress, but we have a president who's vetoed balanced budgets and submitted budgets for death as far as the eye can see.
