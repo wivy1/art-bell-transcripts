@@ -882,10 +882,7 @@ And those energies consist of particles with nutational rates the same as the at
 I understand that concept.
 
 [01:34:32] Richard Kieninger:  
-Okay, it would be pretty tough to pray to God if God happens to be a few hundred thousand light years away, and you had to wait for the
-
-[01:34:40] Art Bell:  
-Speed of light to get your request over there.
+Okay, it would be pretty tough to pray to God if God happens to be a few hundred thousand light years away, and you had to wait for the speed of light to get your request over there.
 
 [01:34:43] Richard Kieninger:  
 Okay,
