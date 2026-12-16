@@ -280,7 +280,13 @@ Yes.
 So I still remember this day he had this purple sweatshirt on, and a pair of blue jeans, and he wasn't wearing shoes. He was walking in a pair of socks, and he was kind of walking sort of forward on his toes. That's the way he used to walk through the house.
 
 [00:17:10] Art Bell:  
-And you're telling me that your dad was not dead. Your dad was still alive, right?
+And you're telling me that your dad was not dead.
+
+[00:17:15] Caller 3 (John):  
+Absolutely not.
+
+[00:17:15] Art Bell:  
+Your dad was still alive, right?
 
 [00:17:17] Caller 3 (John):  
 Right.
@@ -628,7 +634,7 @@ Right.
 And the tail goes up, and all of a sudden the girl darts back, screaming, turned completely white, and the girlfriend next to her does the same thing. As it turned out, when she had reached over to scratch the cat, she had actually gone through the cat.
 
 [00:33:56] Art Bell:  
-Her hand went through.
+Her hand went through the cat.
 
 [00:33:57] Caller 7 (Dave):  
 Her hand went through the cat.
