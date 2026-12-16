@@ -1544,7 +1544,7 @@ Yeah, but I I have heard of people who have who have looked at. In fact, there w
 Human behavior and human
 
 [01:59:49] Ramon E. Lopez:  
-Behavior or whatever. The the most famous correlation with the sunspot cycle was the the level of Lake Lake in Tanzania, and for a couple of decades, the data were very clear. I mean, it was very closely tied to the sunspot cycle, and so the researchers published a paper saying, you know, we've got 20 some years of data, and this looks really good. And people looked at it and said, yeah, this looks really good. And shortly after that paper was published, the correlation went away. Even though for 20 years it had been in cycle, in phase, at a very high confidence level, it just went away. Something else was happening.
+Behavior or whatever. The the most famous correlation with the sunspot cycle was the level of lake in Tanzania, and for a couple of decades, the data were very clear. I mean, it was very closely tied to the sunspot cycle, and so the researchers published a paper saying, you know, we've got 20 some years of data, and this looks really good. And people looked at it and said, yeah, this looks really good. And shortly after that paper was published, the correlation went away. Even though for 20 years it had been in cycle, in phase, at a very high confidence level, it just went away. Something else was happening.
 
 [02:00:35] Art Bell:  
 Well, maybe there is a relationship between the sun cycle, for example, or what the sun's doing, and the stock market. In which case, the Enron and WorldCom execs could point to the sun as
