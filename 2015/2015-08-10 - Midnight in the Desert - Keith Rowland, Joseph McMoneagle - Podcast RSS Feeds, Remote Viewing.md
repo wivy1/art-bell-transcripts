@@ -327,7 +327,7 @@ Okay, so hit, hit, hit. Obviously, you just described the impossible, virtually.
 Right. And I was as surprised as everybody else when we drove over there to see what my target was.
 
 [00:29:56] Art Bell:  
-So it wasn't like picking one out of four. You know, I'll take three, and maybe being lucky. This is describing in detail where somebody in a secret envelope has gone, a target.
+So it wasn't like picking one out of four. You know, "I'll take three and maybe be lucky." This is describing in detail where somebody in a secret envelope has gone, a target.
 
 [00:30:09] Joseph McMoneagle:  
 Right, right. And they had approximately 75, 50 to 75 locations in the San Francisco Bay Area, all within an hour's drive of the radio physics lab at SRI.
