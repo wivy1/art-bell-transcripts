@@ -345,7 +345,7 @@ Chance. An 80 percent chance. That was the last I heard today at the five o'cloc
 Well, tell me something. Tell me something. Have you been following the predictions made by Scallion? Have you heard any of those on my program?
 
 [00:49:53] Caller 7:  
-Not, not, not, not really. I haven't really been following up, but the last I did hear on our local news station here on WSDA Radio, which you aired, yes, every night,
+Not, not, not, not really. I haven't really been following up, but the last I did hear on our local news station here on WSTA Radio, which you aired, yes, every night,
 
 [00:50:06] Art Bell:  
 Yes,
