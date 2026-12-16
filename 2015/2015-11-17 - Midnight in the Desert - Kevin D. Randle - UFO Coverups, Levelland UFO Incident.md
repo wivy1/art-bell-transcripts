@@ -688,7 +688,7 @@ I would say this: that
 Especially these days-
 
 [01:24:53] Kevin D. Randle:  
-Required to investigate UFO sightings.
+The Air Force is required to investigate UFO sightings.
 
 [01:24:56] Art Bell:  
 Yes,
