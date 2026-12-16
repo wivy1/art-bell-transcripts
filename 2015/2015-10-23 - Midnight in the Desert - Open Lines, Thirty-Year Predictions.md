@@ -1208,7 +1208,7 @@ We're all thinking at the same time.
 Well, that's just confusing. So much thought going on at once, and so little action.
 
 [01:11:47] Caller 14 (Kurt):  
-Well, I just think that everybody in the whole universe
+Well, I just think that everybody in the whole universe is thinking at the same time.
 
 [01:11:50] Art Bell:  
 So little productivity. Come on now, predict for me what you really think it's going to be like in 30 years,
