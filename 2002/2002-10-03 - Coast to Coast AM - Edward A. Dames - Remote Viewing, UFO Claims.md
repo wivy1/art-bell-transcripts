@@ -91,82 +91,82 @@ Yes. Oh, I'm sorry. I just thought that I leave the overhead lights on. I'm sorr
 [00:27:01] Radio Drama Male Voice (recording):  
 All right, Elaine. Look, what's bothering you, sis?
 
-[00:27:05] Radio Drama Female Voice (recording):  
+[00:27:05] Elaine (radio drama recording):  
 I don't know. It's just that I don't know.
 
-[00:27:09] Radio Drama Male Voice (recording):  
+[00:27:09] David (radio drama recording):  
 Tell us about it, Elaine. Tell us what's bothering you.
 
-[00:27:12] Radio Drama Female Voice (recording):  
+[00:27:12] Elaine (radio drama recording):  
 You promise that you won't laugh at me?
 
-[00:27:15] Radio Drama Male Voice (recording):  
+[00:27:15] David (radio drama recording):  
 Of course not,
 
-[00:27:16] Radio Drama Female Voice (recording):  
+[00:27:16] Elaine (radio drama recording):  
 Brian.
 
-[00:27:17] Radio Drama Male Voice (recording):  
+[00:27:17] Brian (radio drama recording):  
 Elaine, I'm your brother. If something's troubling you, I'd like to know about it.
 
-[00:27:21] Radio Drama Female Voice (recording):  
+[00:27:21] Elaine (radio drama recording):  
 All right then. The reason I was so upset was the fact that I saw someone or something standing in that archway.
 
-[00:27:30] Radio Drama Male Voice (recording):  
+[00:27:30] Brian (radio drama recording):  
 But Elaine, David showed you that there was no one else in here. When the lights were put on, you saw for yourself that we were alone.
 
-[00:27:36] Radio Drama Female Voice (recording):  
+[00:27:36] Elaine (radio drama recording):  
 I'm not talking about something you can see in the light, Brian. I'm not talking about a human being.
 
-[00:27:42] Radio Drama Male Voice (recording):  
+[00:27:42] Brian (radio drama recording):  
 Then what's it all about, Elaine?
 
-[00:27:44] Radio Drama Female Voice (recording):  
+[00:27:44] Elaine (radio drama recording):  
 The darkness, I saw something that can't be seen in a lighted area, and I've seen it several times before.
 
-[00:27:52] Radio Drama Male Voice (recording):  
+[00:27:52] Brian (radio drama recording):  
 You sure you're not imagining this, Elaine?
 
-[00:27:54] Radio Drama Female Voice (recording):  
+[00:27:54] Elaine (radio drama recording):  
 Oh, I don't have that good an imagination, Brian.
 
-[00:27:56] Radio Drama Male Voice (recording):  
+[00:27:56] David (radio drama recording):  
 How long have you seen this thing, Elaine?
 
 [00:27:58] Radio Drama Female Voice (recording):  
 Well, it started about six weeks ago. You were in Detroit on business, Brian. Mom and Dad were on vacation. I was in the house by myself in the library. There was only one light on. I sat in the chair beneath it reading. Several times I thought that something was watching me. I felt there was someone in the room with me, standing right in back of me. Every so often I glanced back over my shoulder, but there seemed to be nothing there. And then, then I thought I heard someone whispering. I wasn't sure, but when I heard it again, I got up and I looked all over the house. Oh, I'm not easily frightened, you know that. But, but out in the hallway, it was almost entirely black. Luckily, I was near a light switch. I looked back over my shoulder, and I saw this huge, hulking shape for the first time. And I heard a voice, rather the whisper of a voice. I couldn't distinguish the words, but that dark shape seemed to be moving towards me. My hand was on the light switch, and I turned it on. In a minute the light flooded the hallway. The shape was gone. There was nothing there. I was alone again. As long as there's light, I know it can't hurt me. I know it can't reach me.
 
-[00:29:35] Radio Drama Male Voice (recording):  
+[00:29:35] Brian (radio drama recording):  
 You might have imagined it, you know.
 
-[00:29:37] Radio Drama Female Voice (recording):  
+[00:29:37] Elaine (radio drama recording):  
 Of course, that's possible, but I'm sure I didn't. It was so real, so real that shape in the darkness. It was the very essence of evil itself.
 
-[00:29:51] Radio Drama Male Voice (recording):  
-There was an old man I knew of, a doctor Hasidius. I'd heard that he knew quite a good deal about the supposed supernatural manifestations which had taken place in the world. I went to him to see if he knew anything that might explain the events of the story Elaine had told us. It'll love us.
+[00:29:51] David (radio drama recording):  
+There was an old man I knew of, a doctor Hesselius. I'd heard that he knew quite a good deal about the supposed supernatural manifestations which had taken place in the world. I went to him to see if he knew anything that might explain the events of the story Elaine had told us. It'll love us.
 
 [00:30:18] Radio Drama Female Voice (recording):  
 Yes, my good sir. What do you wish?
 
-[00:30:21] Radio Drama Male Voice (recording):  
-I have an appointment with Doctor Ascelius.
+[00:30:21] David (radio drama recording):  
+I have an appointment with Doctor Hesselius.
 
 [00:30:23] Radio Drama Female Voice (recording):  
 Oh yes, if he mentioned something about it, you are Mr. Drake.
 
-[00:30:27] Radio Drama Male Voice (recording):  
+[00:30:27] David (radio drama recording):  
 Yes.
 
 [00:30:27] Radio Drama Female Voice (recording):  
 If you'll come inside.
 
-[00:30:29] Radio Drama Male Voice (recording):  
+[00:30:29] David (radio drama recording):  
 Thank you.
 
 [00:30:32] Radio Drama Female Voice (recording):  
-Doctor Ascelius is in the study. Please come with me. Doctor, a visitor for you.
+Doctor Hesselius is in the study. Please come with me. Doctor, a visitor for you.
 
-[00:30:40] Radio Drama Male Voice (recording):  
+[00:30:40] Dr. Hesselius (radio drama recording):  
 Oh yes, bring him in. May go now.
 
 [00:30:48] Radio Drama Female Voice (recording):  
