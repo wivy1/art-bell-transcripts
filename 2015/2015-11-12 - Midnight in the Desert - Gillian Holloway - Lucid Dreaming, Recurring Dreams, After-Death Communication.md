@@ -657,7 +657,7 @@ Holy moly! I- you went on with the dream as a dead person.
 Oh yeah.
 
 [00:47:41] Art Bell:  
-What? Looking back at your body.
+What? Looking back at your body?
 
 [00:47:43] Gillian Holloway:  
 Oh well, you know, it's just. I mean, the presumption in the dream is that when we die, we pop out of our body anyway, and you're kind of your spirit self going through the next part of the dream and talking to people about, well, I died, but it really wasn't that big of a deal, and he was carrying on with the adventure.
