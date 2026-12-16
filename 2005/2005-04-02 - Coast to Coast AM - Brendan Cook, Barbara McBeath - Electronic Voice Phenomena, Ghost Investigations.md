@@ -966,19 +966,19 @@ To. It's interesting. This lady, you can hear almost an English accent. I mean, 
 [01:22:25] Art Bell:  
 Really? Okay, here it comes.
 
-[01:22:27] Unknown Speaker 4:  
+[01:22:27] Unknown Speaker 4 (recording):  
 That one place I have not been to, Northern California. I would not mind that at all.
 
-[01:22:32] Unknown Speaker 5:  
+[01:22:32] Unknown Speaker 5 (recording):  
 This room. This room. This room.
 
 [01:22:42] Art Bell:  
 All right. I I could quite yes, an English accent. I think that's right. I hope that I'm not falling victim to suggestion. In other words, Brendan and Barbara are telling us what we're going to hear. Now, this is done in the interest of time, but there is always the possibility of of suggestion of the you know that they're telling me I'm going to hear a woman's voice that it's going to seem like it has an English accent. But if we were to do it any other way, it would we just would never get through all of these. Nor if I keep talking all the time. Here it is one more time.
 
-[01:23:20] Unknown Speaker 4:  
+[01:23:20] Unknown Speaker 4 (recording):  
 I said one place I have not been to Northern California. I would not mind that at all.
 
-[01:23:27] Unknown Speaker 5:  
+[01:23:27] Unknown Speaker 5 (recording):  
 Let's go. Let's go. Let's go.
 
 [01:23:35] Art Bell:  
@@ -1749,10 +1749,10 @@ Yes.
 [02:19:02] Art Bell:  
 Oh, okay. You agree with that? I thought you were saying it was a man's voice. No, it's a woman's voice. He's cut off. Let's one more time.
 
-[02:19:09] Unknown Speaker 4:  
+[02:19:09] Unknown Speaker 4 (recording):  
 You're in the bank. You're in customer service.
 
-[02:19:15] Unknown Speaker 5:  
+[02:19:15] Unknown Speaker 5 (recording):  
 You enter. You enter. You enter.
 
 [02:19:24] Art Bell:  
@@ -1869,10 +1869,10 @@ Okay. This another child.
 [02:24:01] Art Bell:  
 Oh, again! All right.
 
-[02:24:04] Unknown Speaker 4:  
+[02:24:04] Unknown Speaker 4 (recording):  
 Please come and talk with us. Be careful. Be careful.
 
-[02:24:10] Unknown Speaker 5:  
+[02:24:10] Unknown Speaker 5 (recording):  
 Be
 
 [02:24:13] Unknown Speaker 12:  
@@ -1926,7 +1926,7 @@ To me, this child sounds like the same child in track seven.
 [02:26:24] Art Bell:  
 All right. Oh, really? Okay. Here we go.
 
-[02:26:36] Unknown Speaker 5:  
+[02:26:36] Unknown Speaker 5 (recording):  
 Hey, Lee. Wait.
 
 [02:26:44] Art Bell:  
@@ -2028,7 +2028,7 @@ Hello.
 [02:30:21] Brendan Cook (recording):  
 Okay.
 
-[02:30:21] Unknown Speaker 13:  
+[02:30:21] Unknown Speaker 13 (recording):  
 I'm working.
 
 [02:30:22] Unknown Speaker 13:  
@@ -2042,7 +2042,7 @@ Huh.
 
 I'm working.
 
-[02:30:25] Unknown Speaker 13:  
+[02:30:25] Unknown Speaker 13 (recording):  
 I'm working.
 
 [02:30:29] Art Bell:  
@@ -2069,13 +2069,13 @@ Hello.
 [02:30:42] Brendan Cook (recording):  
 Okay.
 
-[02:30:43] Unknown Speaker 13:  
+[02:30:43] Unknown Speaker 13 (recording):  
 I'm working.
 
 [02:30:46] Brendan Cook (recording):  
 Thank you.
 
-[02:30:48] Unknown Speaker 5:  
+[02:30:48] Unknown Speaker 5 (recording):  
 I'm working. I'm working.
 
 [02:30:54] Art Bell:  
@@ -2431,10 +2431,10 @@ Here, yes.
 [02:47:59] Unknown Speaker 17:  
 Yes.
 
-[02:48:00] Unknown Speaker 4:  
+[02:48:00] Unknown Speaker 4 (recording):  
 Say something. Just talk. Hello. Do it again. Hello.
 
-[02:48:06] Unknown Speaker 5:  
+[02:48:06] Unknown Speaker 5 (recording):  
 Okay.
 
 [02:48:09] Unknown Speaker 4:  
