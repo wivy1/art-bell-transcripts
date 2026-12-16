@@ -2474,19 +2474,19 @@ So.
 [02:28:06] Art Bell:  
 All right, sir. Thank you. I don't know when it is designed. When it finally comes down, I do not know. Yeah, that's that's what Arthur C. Clarke. Remember two thousand one. Remember that something wonderful west of the Rockies. You're on the air. Hi.
 
-[02:28:25] Caller 48:  
-Yes, it's the Italian style from the mighty eleven ninety K K
+[02:28:25] Caller 48 (Italian Stallion):  
+Yes, it's the Italian Stallion from the mighty 1190 KEX.
 
 [02:28:29] Art Bell:  
-X Portland, yes
+KEX, Portland, yes.
 
-[02:28:30] Caller 48:  
-Sir. Yeah, I wanted to give you the Italian stallions analogy on the quickening.
+[02:28:30] Caller 48 (Italian Stallion):  
+Sir. Yeah, I wanted to give you the Italian Stallion's analogy on the quickening.
 
 [02:28:35] Art Bell:  
 Yes.
 
-[02:28:36] Caller 48:  
+[02:28:36] Caller 48 (Italian Stallion):  
 This is just one concept. I remember twenty. I'm about thirty six years old, and about twenty seven years ago, I used to go skateboarding with all the teenagers and kids and stuff, and we used to go down hills and everything. And we were lucky if we'd dodge a bump or make it down the hill, all right. But now, when I see teenage kids, they're more or less taking their skateboards and jumping seven feet walls, and I've literally sat back and watched kids break their legs or crack their skulls open, and and now they just want to batter themselves and and break their necks. So that's just one concept that how things are accelerating.
 
 [02:29:16] Art Bell:  
