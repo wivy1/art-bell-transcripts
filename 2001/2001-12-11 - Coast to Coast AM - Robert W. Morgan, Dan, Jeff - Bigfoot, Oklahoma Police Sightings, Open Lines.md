@@ -65,7 +65,7 @@ Or before we get officially that they're around us and we're not supposed to eve
 Oh, well, that could be. They could be around us. There is a large group of people. There are many who believe that they are here now, that they are all among us right now. Now, I don't know if I'm one of those people. Well, I might be. And as far as when we will be first officially visited, I don't know. I really don't know. However, if you take the crop circles in Great Britain, the most recent ones, the face, the glyph, into consideration, then it might be getting pretty close, because it's gone from a sort of with crop circles a sort of hey guess what this is folks, to more of a here's what this is folks, and I suppose the next step, obviously, from there would be some sort of presence or arrival. East of the Rockies, you're on the air. Top of the morning to you. Yes.
 
 [00:26:23] Caller 2:  
-Hey, I was want to ask you if anybody out there, any of the experts on Champ, Lake Champlain, if there's any kind of a pattern for him when he shows up in the summertime, because my family and I would like to go, you know, just a camp, stay like.
+Hey, I want to ask you if anybody out there, any of the experts on Champ, Lake Champlain, if there's any kind of a pattern for him when he shows up in the summertime, because my family and I would like to go, you know, just a camp, stay like.
 
 [00:26:40] Art Bell:  
 When who shows up, sir?
@@ -77,7 +77,7 @@ Champ, the lake monster.
 Well, I'm not intimately familiar with Champ. So, is there a schedule for Champ?
 
 [00:26:50] Caller 2:  
-It seems like in the summertime there's a there's more sightings, and I was kind of curious this past summer if there was any kind of any of your listeners, sir.
+It seems like in the summertime there's more sightings, and I was kind of curious this past summer if there was any kind of any of your listeners, sir.
 
 [00:26:59] Art Bell:  
 I'm not even familiar with Champ. What does Champ look like?
@@ -158,10 +158,10 @@ Yes, Bob.
 When you and Linda and the other people start talking about that city off the coast of Cuba, I broke out my Reader's Digest Great World Atlas. Yeah. And I was starting to look at Cuba, and then my eyes passed up to the page previous to that on Mexico and the Yucatan Peninsula, and something struck my eye. About 50 miles off the coast of Mexico in the Yucatan Peninsula, there's a perfect circle, a 375 mile diameter circle, that's centered about 93 degrees and 40 minutes west latitude, and about 21 degrees and 30 minutes north latitude. Now, at one time, they had postulated that about 50 million years ago, a huge meteor struck the Earth, and that's made that circle.
 
 [00:30:55] Art Bell:  
-Yes, right.
+Made that circle, yes.
 
 [00:30:56] Caller 3 (Bob):  
-That's possibly what sunk, you know, or the dinosaurs. Now, if you look at the Gulf of Mexico, I don't think the Gulf of Mexico was there at that time, because if you track, if the meteor struck there, and you track it, the Gulf of Mexico to the northeast,
+Right, that's possibly what sunk, you know, or the dinosaurs. Now, if you look at the Gulf of Mexico, I don't think the Gulf of Mexico was there at that time, because if you track, if the meteor struck there, and you track it, the Gulf of Mexico to the northeast,
 
 [00:31:15] Art Bell:  
 Yes,
@@ -521,7 +521,7 @@ Yep, and you factor in things like Indian legends, and recent sightings, and jus
 Sure.
 
 [01:02:26] Robert W. Morgan:  
-So the president called me. It got in the newspapers because one of the guys had a big mouth. And I was just doing it for myself. I hadn't, I had never, I didn't even think the public would have any interest at all. Well, indeed they did. And Bill Graffey was the president of Ivan Tors at the time. He called me, said I like to have lunch with you. So I went up and like a dummy I went up and sure you know sat down and talked to him. And the more things went, of course, then the National Wildlife Federation called me, and everything is history from that point.
+So the president called me. It got in the newspapers because one of the guys had a big mouth. And I was just doing it for myself. I hadn't, I had never, I didn't even think the public would have any interest at all. Well, indeed they did. And Bill Graffey was the president of Ivan Tors at the time. He called me, said, "I'd like to have lunch with you." So I went up and like a dummy I went up and sure you know sat down and talked to him. And the more things went, of course, then the National Wildlife Federation called me, and everything is history from that point.
 
 [01:02:58] Art Bell:  
 Well, during any one of these expeditions, did you find what you were looking for?
@@ -665,7 +665,7 @@ Really big, and we're talking less than a distance of twenty feet.
 Ah, yeah, yeah. You were really close. Right up on top of it.
 
 [01:15:11] Dan:  
-It came down the hill and literally came all the it came all the way down the hill and approached us. You know, basically was watching us. I think it was just watching us,
+It came down the hill and literally came all the way down the hill and approached us. You know, basically was watching us. I think it was just watching us,
 
 [01:15:23] Art Bell:  
 Just watching. And could you see any facial features at all?
@@ -743,7 +743,7 @@ Yes, I did. I reported it with David Wilbanks on online, and he's at `SouthernBi
 Oh, you have casted prints?
 
 [01:18:38] Dan:  
-Yes, we've been back since then. Once after I after that second encounter with Jeff, I came home and I started looking online. I started looking at Bigfoot, you know. I didn't because this is something I had. This was all new to me. I'd heard about Bigfoot, you know. I'm only 32 years old, but you know Bigfoot. You don't hear about it every day. And I started looking online, and I ran across Southern Bigfoot, and they're based out of Oklahoma. And I contacted David Wilbanks, and he was real receptive. He came right up here, and the first day we went out there, we casted two tracks, two really great tracks.
+Yes, we've been back since then. Once after I after that second encounter with Jeff, I came home and I started looking online. I started looking at Bigfoot, you know. I didn't- because this is something I hadn't- this was all new to me. I'd heard about Bigfoot, you know. I'm only 32 years old, but you know Bigfoot. You don't hear about it every day. And I started looking online, and I ran across Southern Bigfoot, and they're based out of Oklahoma. And I contacted David Wilbanks, and he was real receptive. He came right up here, and the first day we went out there, we casted two tracks, two really great tracks.
 
 [01:19:16] Art Bell:  
 How big?
@@ -998,7 +998,7 @@ At the face, no, no, I didn't. In fact, the first thing that crossed my mind whe
 Yeah,
 
 [01:33:07] Jeff:  
-And I was headed to the truck, and I was leaving with whether Dan was coming with me or not.
+And I was headed to the truck, and I was leaving whether Dan was coming with me or not.
 
 [01:33:12] Art Bell:  
 Oh, really?
