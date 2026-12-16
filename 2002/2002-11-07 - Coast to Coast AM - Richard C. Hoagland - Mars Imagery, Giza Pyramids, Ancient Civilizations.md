@@ -3123,25 +3123,25 @@ We'll never get to see those pictures. Something will happen.
 [02:38:59] Art Bell:  
 East of the Rockies, you're on the air with Richard C. Hoagland. Hello.
 
-[02:39:02] Caller 14 (Gary):  
+[02:39:02] Caller 14 (Gary, Mars Revealer):  
 Yes. How you doing, Art?
 
 [02:39:03] Art Bell:  
 Okay, sir.
 
-[02:39:04] Caller 14 (Gary):  
+[02:39:04] Caller 14 (Gary, Mars Revealer):  
 Hey, Rich. How you doing?
 
 [02:39:05] Richard C. Hoagland:  
 Hi, Gary.
 
-[02:39:07] Caller 14 (Gary):  
+[02:39:07] Caller 14 (Gary, Mars Revealer):  
 Mars Revealer here in Central East Florida, home of the Martian Revelation. Hey, Richard.
 
 [02:39:13] Richard C. Hoagland:  
 Yes, sir.
 
-[02:39:14] Caller 14 (Gary):  
+[02:39:14] Caller 14 (Gary, Mars Revealer):  
 I got a question for you. During that infrared image, right now, being what it shows, like you said, they're still showing a lot of things. Even though a lot of noise, incredible things. Could it be more in the realms like going up to where I have proposed about artscapes?
 
 [02:39:31] Richard C. Hoagland:  
@@ -3171,13 +3171,13 @@ That's a good point.
 [02:40:10] Richard C. Hoagland:  
 And John McCain is a friend of everyone out there. He's the one who went to bat for us, you know, a couple years ago to get all those images out of Malin's secret archives. We need the resources, as in any political campaign, to go to Washington to brief Senator McCain or go to Arizona, whichever is closer. In other words, we've got to think of this now as a political. We're within sight of the goal. We've got to cross the goal line, and we need the help of everybody to do it because we've got the goods. Indeed. We have the goods tonight.
 
-[02:40:41] Caller 14 (Gary):  
+[02:40:41] Caller 14 (Gary, Mars Revealer):  
 Indeed, and the Martian revelation, you know, here in Central East Florida, is you know here to help do that. And thank you, Richard, for your support. And Art, it's certainly nice talking to you again.
 
 [02:40:53] Art Bell:  
 Good to talk to you, sir.
 
-[02:40:54] Caller 14 (Gary):  
+[02:40:54] Caller 14 (Gary, Mars Revealer):  
 And by the way, people, Keith Laney will be on my show this weekend. And like you said, Art, we're rocking, man, and we're gonna rock this boat. And we're not gonna let them tip us over, ain't that right, Rich?
 
 [02:41:04] Richard C. Hoagland:  
