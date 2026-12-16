@@ -325,7 +325,7 @@ They told you what? The truth.
 Yeah.
 
 [00:33:39] Art Bell:  
-How do you know it was the truth? No, no. Be fair with me here. I mean, there are really serious secrets, how could you possibly know it's the truth?
+How do you know it was the truth? No, no. Be fair with me here. I mean, if there are really serious secrets, how could you possibly know it's the truth?
 
 [00:33:50] Caller 2:  
 Because they wouldn't tell me if they couldn't. Ah. They would not tell me.
