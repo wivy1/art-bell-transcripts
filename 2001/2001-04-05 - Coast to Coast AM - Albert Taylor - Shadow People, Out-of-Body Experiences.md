@@ -1692,7 +1692,7 @@ I was just wondering, as far as cavemen and as far as their sense of spiritualit
 Do you have any idea what he's talking about, Albert?
 
 [01:44:31] Albert Taylor:  
-I think I do, but
+I think I do, but I'm not sure.
 
 [01:44:32] Art Bell:  
 I'm going to hold him over because it's a mystery to me. So stay right there. This is Coast to Coast AM.
