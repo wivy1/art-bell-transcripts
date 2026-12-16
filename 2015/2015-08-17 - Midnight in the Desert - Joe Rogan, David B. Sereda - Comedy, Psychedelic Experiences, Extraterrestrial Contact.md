@@ -1304,7 +1304,7 @@ And in the middle of the night, I hear an audible voice-not my mind talking to i
 Thought you were going to say it was Frank Sinatra from the other side. No, huh?
 
 [01:44:04] David B. Sereda:  
-It didn't sound like Frank Sinatra, and that would have been nice. And so, what I did the next day was like, "Oh my God, I'm going to record all these questions. Like, where have you been? How come you appeared to me as a kid in 1968 with a flying saucer. Why did you make that contact and then ignore me the rest of my life? I'm recording these in Pro Tools with a good microphone, and I send the questions out through the Pleiadian harmonics. And holy cow, it's like I opened up a paranormal wormhole in Sedona, and it lasted a long time.
+It didn't sound like Frank Sinatra, and that would have been nice. And so, what I did the next day was like, "Oh my God, I'm going to record all these questions. Like, where have you been? How come you appeared to me as a kid in 1968 with a flying saucer. Why did you make that contact and then ignore me the rest of my life?" I'm recording these in Pro Tools with a good microphone, and I send the questions out through the Pleiadian harmonics. And holy cow, it's like I opened up a paranormal wormhole in Sedona, and it lasted a long time.
 
 [01:44:35] Art Bell:  
 Okay, well, I can't confirm or deny. You know, there's certain aspects of what you say, David, that I understand, and then you make a leap, then I don't understand. And I
