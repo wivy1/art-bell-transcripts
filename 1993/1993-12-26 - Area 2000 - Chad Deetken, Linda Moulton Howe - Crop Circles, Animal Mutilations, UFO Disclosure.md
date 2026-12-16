@@ -920,7 +920,7 @@ And you had said once before that there's been other studies on this. What actua
 [01:33:02] Chad Deetken:  
 Yeah, there was a couple of cases where the it almost looked like writing. These were crop formations. We at least that's what we call them, but they look more like hieroglyphic writing.
 
-And one was supposedly translated by a fellow in California, Eric Beckhold, and the translation was so odd that I hesitate to repeat it. It said that fill up your. It said fill up your wells. There was a drought coming.
+And one was supposedly translated by a fellow in California, Erik Beckjord, and the translation was so odd that I hesitate to repeat it. It said that fill up your. It said fill up your wells. There was a drought coming.
 
 [01:33:34] Art Bell:  
 Huh. That's interesting. Actually, that would be relevant for a farmer, I suppose.
