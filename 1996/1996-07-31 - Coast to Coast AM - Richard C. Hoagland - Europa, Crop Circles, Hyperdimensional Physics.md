@@ -434,7 +434,11 @@ Yeah.
 [00:28:10] Richard C. Hoagland:  
 Spinning at 70 rpm. Now the mass of the turntable was a few grams. All right. Right. Because you didn't want a big mass system because while playing Decca records required a small mass system to maintain stability.
 
-So how did the grass grow? Ah, let me tell you how the grass grew, and of course not over the cespitake. What he found was that when he had the grass growing over a non-rotating record changer, it grew at a certain rate. The control growing over a spinning system, same lighting, same watering, same food, same everything, grew faster, higher, quicker.
+[00:28:23] Art Bell:  
+So how did the grass grow?
+
+[00:28:25] Richard C. Hoagland:  
+Ah, let me tell you how the grass grew, and of course not over the septic tank. What he found was that when he had the grass growing over a non-rotating record changer, it grew at a certain rate. The control growing over a spinning system, same lighting, same watering, same food, same everything, grew faster, higher, quicker.
 
 [00:28:47] Art Bell:  
 Faster and higher grew grew in the vertical.
