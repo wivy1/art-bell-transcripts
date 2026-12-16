@@ -1626,7 +1626,7 @@ Hello, Art.
 Hello.
 
 [01:30:43] Caller 2:  
-Hello, Art and Beverly. Thanks. Thanks for doing this. I was listening to you earlier tonight. You were talking about the truck drivers and the fuel prices and all that, and I'm one of those guys who's barely making it. I just wondered if you had any more insight, or Beverly has any insight into what she thinks the government's going to do about that. I've got three trucks, and one of them is parked right now, and the other two are on the way to being parked because, well, I can't make it, and drivers that are driving for me can't make it. You know, it's pretty scary. You know, looking at an overall implication in the whole economy, and
+Hello, Art and Beverly. Thanks. Thanks for doing this. I was listening to you earlier tonight. You were talking about the truck drivers and the fuel prices and all that, and I'm one of those guys who's barely making it. I just wondered if you had any more insight, or if Beverly has any insight into what she thinks the government's going to do about that. I've got three trucks, and one of them is parked right now, and the other two are on the way to being parked because, well, I can't make it, and drivers that are driving for me can't make it. You know, it's pretty scary. You know, looking at an overall implication in the whole economy, and
 
 [01:31:20] Art Bell:  
 I agree
@@ -1635,7 +1635,7 @@ I agree
 With you. Kind of ties in with kind of ties in with the cataclysmic effects. You know, this the
 
 [01:31:29] Art Bell:  
-White couldn't agree more, sir. I agree. Thank you. He's a truck driver. Right now, they're demonstrating in Washington and everywhere else, lining their trucks up. Our nation's economy is dependent on trucking. Flat statement. That's all there is to it. And the price right now of oil is actually putting the trucks out of service.
+No, I couldn't agree more, sir. I agree. Thank you. He's a truck driver. Right now, they're demonstrating in Washington and everywhere else, lining their trucks up. Our nation's economy is dependent on trucking. Flat statement. That's all there is to it. And the price right now of oil is actually putting the trucks out of service.
 
 [01:31:49] Beverly Jaegers:  
 Mm-hmm.
