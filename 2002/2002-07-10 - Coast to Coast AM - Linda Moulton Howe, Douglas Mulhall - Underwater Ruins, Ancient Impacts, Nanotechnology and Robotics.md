@@ -698,7 +698,7 @@ Sure. Gray goo is simply a machine getting out of hand and treating every carbon
 Using everything in its path to replicate.
 
 [01:43:47] Douglas Mulhall:  
-Using everything in his path to replicate and ultimately converting everything on Earth to gray goo. and it was brought up as long as 15 years ago by Eric Drexler in his his books that he has so with such great foresight written about nanotechnology, for which he was roundly criticized for so many years, and now of course is being proven right. So yes, and there's been a huge discussion about it. For example, Bill Joy, who is the founder of the Unix language and a co-founder of Sun Microsystems, has made a very public and very helpful argument about these the dangers associated with this. You wrote a piece in Wired magazine that you know about. You know Why the Future Doesn't Need Us.
+Using everything in his path to replicate and ultimately converting everything on Earth to gray goo. and it was brought up as long as 15 years ago by Eric Drexler in his his books that he has so with such great foresight written about nanotechnology, for which he was roundly criticized for so many years, and now of course is being proven right. So yes, and there's been a huge discussion about it. For example, Bill Joy, who is the founder of the Unix language and a co-founder of Sun Microsystems, has made a very public and very helpful argument about these the dangers associated with this. He wrote a piece in Wired magazine that you know about. You know Why the Future Doesn't Need Us.
 
 [01:44:39] Art Bell:  
 All right. Okay. And help me out here. Suppose a scientist develops this self-replicating machine. He drops the test tube.
