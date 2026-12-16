@@ -1822,10 +1822,16 @@ Following you? Oh, follow. Okay, you're you know you're one of many, many who ac
 It's protection. And excuse me, there was a UFO over Phoenix the day my father was injured. I've just had UFOs, and then on October 6, 1985, after coming from the World Trade Centers in Japan and making a speech, I was up at the city towers on Laguna Mountain, and what came down to meet me, and I know now that I have been getting information from the what the fire department here calls the mothership, the Holy City. Revelations 21 came down and crystallized. I was with someone. Those towers, the city towers, there are three big bubbles, as Stan probably knows, turned colors, and this bright cobalt blue light was bouncing around in the cloud. And as it came closer to the earth, it crystallized into the holy city as John describes in Revelation 21.
 
 [02:16:49] Art Bell:  
-All right, and that's where we're going to have to hold it. So, Stanton, I don't know what to do with stories like that. How do you validate anything?
+All right, and that's where we're going to have to hold it. So, Stanton,
 
-[02:16:58] Stanton Friedman:  
-Well, I mean, you've got to deal with that. Hey, it's part of the landscape.
+[02:16:54] Stanton Friedman:  
+I don't know what to do with stories like that. How do you validate anything?
+
+[02:16:58] Art Bell:  
+Well, I mean, you've got to deal with that.
+
+[02:17:00] Stanton Friedman:  
+Hey, it's part of the landscape.
 
 [02:17:02] Art Bell:  
 It's part of the landscape. How big a part of the landscape?
