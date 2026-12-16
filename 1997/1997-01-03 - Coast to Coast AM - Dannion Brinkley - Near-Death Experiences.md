@@ -2484,13 +2484,7 @@ Baby boomers.
 Yeah, but Dannion, they're part of the middle class. When I say middle class, I mean economic middle class. There are many more in this nation that are in the middle economically and socially than are on the fringes. That is to say, steeped in poverty, or on the other end, stinking rich.
 
 [03:22:20] Dannion Brinkley:  
-Yeah, it
-
-[03:22:20] Art Bell:  
-Was only one
-
-[03:22:21] Dannion Brinkley:  
-Percent the stinking rich,
+Yeah, it was only 1%, the stinking rich.
 
 [03:22:22] Art Bell:  
 But yeah,
