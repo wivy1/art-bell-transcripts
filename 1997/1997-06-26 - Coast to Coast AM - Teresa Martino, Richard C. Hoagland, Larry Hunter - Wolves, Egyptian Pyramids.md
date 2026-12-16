@@ -1316,7 +1316,7 @@ All right, the cat box is an area of the website where we put cat pictures. And 
 That's true.
 
 [01:45:24] Art Bell:  
-All right, the audience needs to understand that you and I have been sitting on information for a couple of months now that we could not quite confirm sufficiently to go public with it. Yep. And what Larry has done is to give us bring back. As a matter of fact, he's just back from Egypt today, actually yesterday now, with the evidence that is is going to allow us to go to pub go public with what you're about to hear.
+All right, the audience needs to understand that you and I have been sitting on information for a couple of months now that we could not quite confirm sufficiently to go public with it. Yep. And what Larry has done is to give us bring back. As a matter of fact, he's just back from Egypt today, actually yesterday now, with the evidence that is going to allow us to go to pub go public with what you're about to hear.
 
 [01:45:50] Richard C. Hoagland:  
 So why do we bring him on and then I'll kind of go through the rest of the story? Sure. I won't do what I normally do is make everybody wait till the very very.
