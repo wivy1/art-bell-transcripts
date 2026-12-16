@@ -1675,7 +1675,7 @@ Friend of mine, by the way, harkening back to dream diaries.
 Yeah.
 
 [02:16:49] Art Bell:  
-Just he lives down near you. His name is Darrell, and he writes, Art, If I maintained a dream diary, I'd move to Cleveland. Really, he's having dreams.
+Just he lives down near you. His name is Darrell, and he writes, "Art, if I maintained a dream diary, I'd move to Cleveland." Really, he's having dreams.
 
 [02:17:02] Alan Vaughan:  
 Dreams about Cleveland, maybe.
@@ -1903,7 +1903,7 @@ Yes. See, these stories do
 Well. That you know, she was able to get the money out.
 
 [02:31:22] Art Bell:  
-I've got you. Now, these stories do impress me. No question about it. That's something you can put your hand on and understand. Hold on, doctor. Very nice fax from somebody from South Africa. Hi there, Art. My name is Christian. I live in a farm in South Africa, Stellenbosch, it looks like, about forty-five minutes from Cape Town. I see you're wearing your Cape Town T-shirt. Yes, he says. You're always welcome back in the Cape. Come visit again. Regards, Christian. So they're listening to us down in South Africa. Nice to know. And good morning to you. I'm Art Bell. Phone calls coming up next.
+I've got you. Now, these stories do impress me. No question about it. That's something you can put your hand on and understand. Hold on, doctor. Very nice fax from somebody from South Africa. "Hi there, Art. My name is Christian. I live in a farm in South Africa, Stellenbosch, it looks like, about forty-five minutes from Cape Town. I see you're wearing your Cape Town T-shirt." Yes, he says. "You're always welcome back in the Cape. Come visit again. Regards, Christian." So they're listening to us down in South Africa. Nice to know. And good morning to you. I'm Art Bell. Phone calls coming up next.
 
 [02:33:22] Art Bell:  
 Good morning, everybody. And I guess Happy Thanksgiving, huh? Listen, we're about to start taking calls for Dr. Vaughan, and of course, all the lines are already jammed and have been for hours now. So, if you want to get through, I would say persevere, and there's a pretty good chance you will. So, phone calls and conversation with Dr. Vaughan, who documentably is the most accurate predictor, intuitive prophet, if you will, in the world.
