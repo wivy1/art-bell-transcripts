@@ -1370,7 +1370,7 @@ I want just one other quick item. Going back to Father Martin, I think of Father
 I wish the very best to him. I'm sorry to hear he had a stroke.
 
 [01:30:04] Art Bell:  
-We had such a serious discussion one night about people that he referred to as perfectly possessed by the devil. And when he said perfectly possessed, he meant people that we revere, people that are successful in business, particularly very successful people who are- politically have had great success, perhaps perfectly possessed by the devil. In other words, they have made a kind of a silent pact with Satan, in which they are receiving whatever they wanted in this life. And he said, when you pass them on the street, you know it." What do you make of that?
+We had such a serious discussion one night about people that he referred to as perfectly possessed by the devil. And when he said perfectly possessed, he meant people that we revere, people that are successful in business, particularly very successful people who are- politically have had great success, perhaps perfectly possessed by the devil. In other words, they have made a kind of a silent pact with Satan, in which they are receiving whatever they wanted in this life. And he said, "When you pass them on the street, you know it." What do you make of that?
 
 [01:30:51] Hal Lindsey:  
 Well, you know, as I wrote about this in my latest book, Planet Earth: The Final Chapter, I give a vivid description in there about the Antichrist and his situation. But I also mention that you know, there's this is something that does happen today.
