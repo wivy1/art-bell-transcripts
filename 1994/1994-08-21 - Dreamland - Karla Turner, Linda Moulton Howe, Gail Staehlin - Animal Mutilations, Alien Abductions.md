@@ -26,169 +26,169 @@ And tonight I talked with Albuquerque investigator Gail Staehlin, who spent this
 [00:02:44] Art Bell:  
 All right, very good. Once again, this is our new sound system.
 
-[00:02:48] Gail Staehlin:  
+[00:02:48] Gail Staehlin (recording):  
 This bull was laying north of the water towers, I'd say maybe a mile. So we walked to the site. It was by a little pond, and it was laying on its left side. The rectum looked like it had been cored out. The, the edges was, well, it was kind of- It looked like it had been singed in a way.
 
-[00:03:12] Linda Moulton Howe:  
+[00:03:12] Linda Moulton Howe (recording):  
 Was it darkened and smooth?
 
-[00:03:13] Gail Staehlin:  
+[00:03:13] Gail Staehlin (recording):  
 Yes, it was darkened. So we went ahead, took samples of that area. We opened up the mouth and noticed that half of the tongue was missing. So we took samples of that.
 
-[00:03:26] Linda Moulton Howe:  
+[00:03:26] Linda Moulton Howe (recording):  
 And how was that cut?
 
-[00:03:27] Gail Staehlin:  
+[00:03:27] Gail Staehlin (recording):  
 Just in a straight cut.
 
-[00:03:30] Linda Moulton Howe:  
+[00:03:30] Linda Moulton Howe (recording):  
 Vertical?
 
-[00:03:30] Gail Staehlin:  
+[00:03:30] Gail Staehlin (recording):  
 Yeah, straight across.
 
-[00:03:31] Linda Moulton Howe:  
+[00:03:31] Linda Moulton Howe (recording):  
 And very- was it very smooth or ity?
 
-[00:03:33] Gail Staehlin:  
+[00:03:33] Gail Staehlin (recording):  
 It was pretty smooth. It didn't look like the buzzards had been on it or anything because the mouth was closed. But the tongue was definitely removed, part of it. I would say this, this bull was maybe eight- eight hundred and fifty pounds. Um, the penis was gone.
 
-[00:03:55] Linda Moulton Howe:  
+[00:03:55] Linda Moulton Howe (recording):  
 And how was that removed?
 
-[00:03:57] Gail Staehlin:  
+[00:03:57] Gail Staehlin (recording):  
 Uh, it, it looked like it had been cored out, also.
 
-[00:04:01] Linda Moulton Howe:  
+[00:04:01] Linda Moulton Howe (recording):  
 Meaning, was it hide-deep or deeper?
 
-[00:04:03] Gail Staehlin:  
+[00:04:03] Gail Staehlin (recording):  
 Oh, it was deeper. It was deeper than just hide-deep.
 
-[00:04:07] Linda Moulton Howe:  
+[00:04:07] Linda Moulton Howe (recording):  
 Was it deeper? Like, describe the kind of hole.
 
-[00:04:11] Gail Staehlin:  
+[00:04:11] Gail Staehlin (recording):  
 I would say it was maybe eight inches round. It was just a hole. Just a hole where it had been removed.
 
-[00:04:22] Linda Moulton Howe:  
+[00:04:22] Linda Moulton Howe (recording):  
 And what could you see in the hole in the cavity of the body?
 
-[00:04:25] Gail Staehlin:  
+[00:04:25] Gail Staehlin (recording):  
 Well, nothing really. I mean, you could tell that it was gone. You rib cage, I guess, was there. Some type of a bone. I know the hip bone was exposed. The buzzards seemed to have been kicking at that because it was torn tissue.
 
-[00:04:44] Linda Moulton Howe:  
+[00:04:44] Linda Moulton Howe (recording):  
 Mm-hmm.
 
-[00:04:44] Gail Staehlin:  
+[00:04:44] Gail Staehlin (recording):  
 You know, the hide was torn.
 
-[00:04:46] Linda Moulton Howe:  
+[00:04:46] Linda Moulton Howe (recording):  
 Mm-hmm.
 
-[00:04:47] Gail Staehlin:  
+[00:04:47] Gail Staehlin (recording):  
 Around the hip, that-
 
-[00:04:48] Linda Moulton Howe:  
+[00:04:48] Linda Moulton Howe (recording):  
 What that appeared to be after these other excisions, after the fact?
 
-[00:04:54] Gail Staehlin:  
+[00:04:54] Gail Staehlin (recording):  
 Oh, yeah.
 
-[00:04:56] Linda Moulton Howe:  
+[00:04:56] Linda Moulton Howe (recording):  
 And, and was the- were all the excisions in the rectal area and the anal area, were they dry? Was there fluid?
 
-[00:05:03] Gail Staehlin:  
+[00:05:03] Gail Staehlin (recording):  
 They were dry. They were pretty well dry. It wasn't real moist until we cut into it.
 
-[00:05:10] Linda Moulton Howe:  
+[00:05:10] Linda Moulton Howe (recording):  
 Mm-hmm.
 
-[00:05:10] Gail Staehlin:  
+[00:05:10] Gail Staehlin (recording):  
 And the blood inside was a real watery- it looked like real watery-down blood. It wasn't real thick.
 
-[00:05:18] Linda Moulton Howe:  
+[00:05:18] Linda Moulton Howe (recording):  
 Okay, and so you were trying to get some lung tissue and some internal tissue?
 
-[00:05:26] Gail Staehlin:  
+[00:05:26] Gail Staehlin (recording):  
 Right, we were trying to get lung samples. The heart was real mushy.
 
-[00:05:32] Linda Moulton Howe:  
+[00:05:32] Linda Moulton Howe (recording):  
 Was only the heart mushy?
 
-[00:05:35] Gail Staehlin:  
+[00:05:35] Gail Staehlin (recording):  
 No, there was other- the liver was kind of mushy, but the heart was just- oh, it, it looked bad. But the lungs were pretty clear. I didn't see any marbling in the lungs.
 
-[00:05:49] Linda Moulton Howe:  
+[00:05:49] Linda Moulton Howe (recording):  
 Which may have been- if there had been marbling, it could have suggested pneumonia.
 
-[00:05:54] Gail Staehlin:  
+[00:05:54] Gail Staehlin (recording):  
 Right, we didn't see that, but we went ahead and took samples of it anyway.
 
-[00:05:58] Linda Moulton Howe:  
+[00:05:58] Linda Moulton Howe (recording):  
 And what about the ear, the eye?
 
-[00:06:00] Gail Staehlin:  
+[00:06:00] Gail Staehlin (recording):  
 Okay, the ears were intact. The eye was gone, but I- it looked like buzzards had been picking at it. You know, so I couldn't really tell if the eye was missing due to, you know, anything other than the buzzards.
 
-[00:06:16] Linda Moulton Howe:  
+[00:06:16] Linda Moulton Howe (recording):  
 You know, now was this the animal where there was a report from a neighbor of a large black helicopter over the animal?
 
-[00:06:24] Gail Staehlin:  
+[00:06:24] Gail Staehlin (recording):  
 Not that I know. I, I didn't see the neighbors.
 
-[00:06:29] Linda Moulton Howe:  
+[00:06:29] Linda Moulton Howe (recording):  
 Okay,
 
-[00:06:30] Gail Staehlin:  
+[00:06:30] Gail Staehlin (recording):  
 That must have been two that, you know, this week. So I really don't know which one this is because I didn't see the one earlier in the week.
 
-[00:06:37] Linda Moulton Howe:  
+[00:06:37] Linda Moulton Howe (recording):  
 Then it was the one on Wednesday because I talked with Eli about it and there was a-
 
-[00:06:41] Gail Staehlin:  
+[00:06:41] Gail Staehlin (recording):  
 Okay, this was the Wednesday bull.
 
-[00:06:43] Linda Moulton Howe:  
+[00:06:43] Linda Moulton Howe (recording):  
 Okay, and this was- there was a large black helicopter that was seen right over the area.
 
-[00:06:48] Gail Staehlin:  
+[00:06:48] Gail Staehlin (recording):  
 Right, right. And a lot of the townspeople have seen it. They've seen this helicopter. They're quite aware of the helicopter activity going on. And they also say, "Gee, you know, anytime we see the helicopters, we know Eli's going to have another one."
 
-[00:07:08] Linda Moulton Howe:  
+[00:07:08] Linda Moulton Howe (recording):  
 Anything special about this particular helicopter?
 
-[00:07:13] Gail Staehlin:  
+[00:07:13] Gail Staehlin (recording):  
 I have been told that it's a bell-shaped helicopter. The front of it, the front end of it, is glass. So it's probably an older one.
 
-[00:07:20] Linda Moulton Howe:  
+[00:07:20] Linda Moulton Howe (recording):  
 A bell-shaped helicopter? How would you explain a bell-shaped helicopter?
 
-[00:07:25] Gail Staehlin:  
+[00:07:25] Gail Staehlin (recording):  
 Oh, that's why the people up- the people up there say it is. Two people told me that, that it was a bell shape.
 
-[00:07:35] Linda Moulton Howe:  
+[00:07:35] Linda Moulton Howe (recording):  
 Do they actually hear the sound of the helicopter associated with it?
 
-[00:07:39] Gail Staehlin:  
+[00:07:39] Gail Staehlin (recording):  
 I asked them and they said yes, that they did hear it.
 
-[00:07:43] Linda Moulton Howe:  
+[00:07:43] Linda Moulton Howe (recording):  
 And then we get back to the question of whether this is something that is government monitoring frequencies that might be associated with whatever the phenomenon is involved with mutilations, or is it something else altogether?
 
-[00:07:56] Gail Staehlin:  
+[00:07:56] Gail Staehlin (recording):  
 Right. You know, I, I have no idea. The people are very concerned, very, very concerned. There's been a lot of media coverage up there. I think they're getting tired of it, but they're concerned. They're glad that we're there to help. They really appreciate it.
 
-[00:08:13] Linda Moulton Howe:  
+[00:08:13] Linda Moulton Howe (recording):  
 Has anybody in the area ever, in the last month or two or three, reported any unusual, strange moving lights or beams of light in that area?
 
-[00:08:28] Gail Staehlin:  
+[00:08:28] Gail Staehlin (recording):  
 Eli's ranch hand said that he saw something on the other side of the mountains on the Cimarron side that looked like an orange basketball in the sky.
 
-[00:08:42] Linda Moulton Howe:  
+[00:08:42] Linda Moulton Howe (recording):  
 When was this?
 
-[00:08:42] Gail Staehlin:  
+[00:08:42] Gail Staehlin (recording):  
 This was back in May when we went out in May.
 
 [00:08:48] Linda Moulton Howe:  
