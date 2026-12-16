@@ -58,46 +58,46 @@ And he talked to me yesterday about several of the surprises they have so far, a
 
 And as the interview begins, Dr. Ingersoll is discussing that, that very fact, which currently is one of the biggest puzzles so far at the end of this impact, because it might not have been a comet at all. It may have been a broken-up asteroid. This is Dr. Andrew Ingersoll, planetary scientist from Caltech.
 
-[00:06:31] Andrew Ingersoll:  
+[00:06:31] Andrew Ingersoll (recording):  
 So I think the big thing we've learned is that there's not a lot of oxygen, either dredged up from Jupiter or else brought in with the comet.
 
-[00:06:42] Linda Moulton Howe:  
+[00:06:42] Linda Moulton Howe (recording):  
 Is that, that there was no signs of water?
 
-[00:06:44] Andrew Ingersoll:  
+[00:06:44] Andrew Ingersoll (recording):  
 Very little indication of water, because in this hydrogen-rich environment the oxygen you expect to be tied up with hydrogen in the form of water.
 
 Comets are made out of ices, and Jupiter is thought to have water clouds deep down. That kind of result is already pretty firm, and I think over the next few weeks we're going to firm it up some more and discover... People may discover traces of oxygen, but I think the lack of oxygen is so pronounced that we, we can say we already know that it's already a big mystery.
 
 Now, if your question is how long will it take us to figure out the mystery? That might take a little longer.
 
-[00:07:27] Linda Moulton Howe:  
+[00:07:27] Linda Moulton Howe (recording):  
 Well, isn't the implication of the mystery that the comet itself may not have been an icy snowball, but it must be made of something else completely different?
 
-[00:07:36] Andrew Ingersoll:  
+[00:07:36] Andrew Ingersoll (recording):  
 That, that's certainly part of it. The comet really couldn't have been what we normally think of as a comet. It might have been a rocky asteroid, in fact. The latest results suggest that it might be just that. The latest results show that there's metal in the comet that are now seen in Jupiter's atmosphere.
 
-[00:08:00] Andrew Ingersoll:  
+[00:08:00] Andrew Ingersoll (recording):  
 Like magnesium and silicon. And you can get metals if you vaporize a rock and break the molecules of silicon dioxide and so on up into their constituent pieces.
 
 The one implication is that the comet wasn't a comet at all, but a rocky object like an asteroid. The other implication is that the comet didn't go deep enough to dredge up water from Jupiter's interior.
 
-[00:08:34] Linda Moulton Howe:  
+[00:08:34] Linda Moulton Howe (recording):  
 Meaning that it may have been vaporized on the surface.
 
-[00:08:37] Andrew Ingersoll:  
+[00:08:37] Andrew Ingersoll (recording):  
 Well, yeah, if you can speak of its surface, but...
 
-[00:08:40] Linda Moulton Howe:  
+[00:08:40] Linda Moulton Howe (recording):  
 Or the upper atmosphere?
 
-[00:08:42] Andrew Ingersoll:  
+[00:08:42] Andrew Ingersoll (recording):  
 The upper atmosphere. Yeah, from the tops of the clouds that we normally see to the zone where the water is, it's about a hundred kilometers, and it's quite possible that the comet burned up before it got down that far.
 
-[00:08:57] Linda Moulton Howe:  
+[00:08:57] Linda Moulton Howe (recording):  
 If Jupiter had no water molecules in the atmosphere at all, therefore no oxygen, what would that say to you?
 
-[00:09:07] Andrew Ingersoll:  
+[00:09:07] Andrew Ingersoll (recording):  
 Well, that would be just one of the most upsetting things to our current understanding of how the solar system formed. And of course, we, we all have open minds to that possibility that, that Jupiter just has no water, it has no oxygen. But it's probably the last thing we're going to give up, based with a lot of the latest data.
 
 [00:09:31] Linda Moulton Howe:  
