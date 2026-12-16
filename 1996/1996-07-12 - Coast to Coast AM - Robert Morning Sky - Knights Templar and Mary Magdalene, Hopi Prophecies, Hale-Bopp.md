@@ -1878,17 +1878,26 @@ Oh yeah, oh I I definitely agree. It's, I mean it's just common sense I believe,
 [02:35:31] Art Bell:  
 I'm sorry you did too. It was it was a very significant program, as by the way this has been East of the Rockies. You're on the air with Robert Morning Sky.
 
-[02:35:41] Caller 39:  
-Hi, hi, Robert. I'm from St. Paul.
+[02:35:41] Robert Morning Sky:  
+Hi.
+
+[02:35:42] Caller 39:  
+Hi, Robert. I'm from St. Paul.
 
 [02:35:44] Art Bell:  
 Ah, yes, sir.
 
 [02:35:45] Caller 39:  
-Ah, you were talking about the theory of Christ escaping to India earlier. Yes, and I was wondering how much is written about his time there, as far as the theorists go. my understanding
+Ah, you were talking about the theory of Christ escaping to India earlier.
 
-[02:36:03] Robert Morning Sky:  
-There are several writings, and I writings I mean books. Apparently, there was a teacher in India, subsequent to the time or just after the time of the crucifixion, known as Issa I S S A, and apparently this was a teacher, a healer, someone who attended a mystery school, and it is remarkably close this individual to the persona of Jesus as portrayed in the Bible in the New Testament, and so.
+[02:35:53] Robert Morning Sky:  
+Yes.
+
+[02:35:55] Caller 39:  
+And I was wondering how much is written about his time there, as far as the theorists go.
+
+[02:36:01] Robert Morning Sky:  
+My understanding. There are several writings, and I writings I mean books. Apparently, there was a teacher in India, subsequent to the time or just after the time of the crucifixion, known as Issa I S S A, and apparently this was a teacher, a healer, someone who attended a mystery school, and it is remarkably close this individual to the persona of Jesus as portrayed in the Bible in the New Testament, and so.
 
 [02:36:33] Caller 39:  
 And does he say anything about Christ's relationship with Buddhism when he was there?
