@@ -686,7 +686,7 @@ What is happening to Doctor Anderson? Have you got involved with his
 No, listen. No, well, we're trying. We have tried. We had numbers. We had websites. We had, and I'm telling you, man, just.
 
 [00:27:54] Caller 6 (Joe):  
-Well, the reason that I ask is maybe you can have this professor on, this guy from from Italy who built this as a time machine. Because if this thing works, maybe the Air Air Force or Area 51, which I hope you do more programs on, knows about this and they're doing some work down there. Maybe we can get a picture of Doctor Anderson or Madman or what happened to them. Now, my question is on KNYE. Can you tell us more about your radio station? Because I spoke with Will. I speak with him occasionally, and he says they have failures over their computers. Do you have failures? I mean, you record all your shows. Do you put them on analog or digital?
+Well, the reason that I ask is maybe you can have this professor on, this guy from from Italy who built this other time machine. Because if this thing works, maybe the Air Air Force or Area 51, which I hope you do more programs on, knows about this and they're doing some work down there. Maybe we can get a picture of Doctor Anderson or Madman or what happened to them. Now, my question is on KNYE. Can you tell us more about your radio station? Because I spoke with Will. I speak with him occasionally, and he says they have failures over their computers. Do you have failures? I mean, you record all your shows. Do you put them on analog or digital?
 
 [00:28:24] Art Bell:  
 We do not have failures. No, no.
