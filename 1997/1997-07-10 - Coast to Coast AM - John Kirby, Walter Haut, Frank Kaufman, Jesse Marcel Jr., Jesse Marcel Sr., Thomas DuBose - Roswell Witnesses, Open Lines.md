@@ -599,13 +599,13 @@ So something was definitely crash. It was unusual. Now, Art, you just interviewe
 Yes.
 
 [00:57:53] John Kirby:  
-And one thing that's interesting is two years ago Frank told the story that Corso collaborated in his book. Corso indicated that when he analyzed the craft, it looked like there was light amplification technology on it.
+And one thing that's interesting is two years ago Frank told the story that Corso corroborated in his book. Corso indicated that when he analyzed the craft, it looked like there was light amplification technology on it.
 
 [00:58:06] Art Bell:  
 Yes.
 
 [00:58:07] John Kirby:  
-Well, when I talked with Frank, unfortunately I don't have this on Mike, but he'll tell other parts of the story. When he I asked him whether he looked in the craft and could describe the craft, he said that he looked in momentarily and saw through the canopy of the craft as if it was daylight, even though it was nighttime outside, implying there was light amplification going through the canopy.
+Well, when I talked with Frank, unfortunately I don't have this on mic, but he'll tell other parts of the story. When he I asked him whether he looked in the craft and could describe the craft, he said that he looked in momentarily and saw through the canopy of the craft as if it was daylight, even though it was nighttime outside, implying there was light amplification going through the canopy.
 
 [00:58:27] Art Bell:  
 Uh huh.
