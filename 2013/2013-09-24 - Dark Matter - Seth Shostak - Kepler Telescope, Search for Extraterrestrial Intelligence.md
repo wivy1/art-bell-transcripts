@@ -1230,7 +1230,7 @@ Yeah, it is a good question, and there's no good answer to it. I mean, you know,
 Certainly, though, his question has a lot of merit, doesn't it? Because they could be so far advanced that the signal would be all around us, and we just simply haven't learned to recognize it. It could be even signals of gravity. I mean, who knows? Or some interdimensional thing. Now I'm really getting out there.
 
 [02:20:02] Seth Shostak:  
-Yeah, well, I don't know about interdimensional. I don't know what that means. But gravity waves, gravity waves do exist, as far as we
+Yeah, well, I don't know about interdimensional. I don't know what that means. But gravity waves, gravity waves do exist, as far as we know.
 
 [02:20:08] Art Bell:  
 Right.
