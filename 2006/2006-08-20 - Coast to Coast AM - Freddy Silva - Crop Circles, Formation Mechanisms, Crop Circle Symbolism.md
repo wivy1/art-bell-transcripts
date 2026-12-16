@@ -973,7 +973,7 @@ It's a good question. There's a few reasons for it, and it's mostly to do with t
 All right, Freddy, we don't have a lot of time. Let's try one more wildcard line. You're on the air with Freddy Silva. Hi.
 
 [02:39:14] Caller 19:  
-Good morning, Art and Freddy from Northern New York. Hi. My question, sir, is it possible? Earlier in your show, you spoke of these crop circles being created by benevolent Watchers. Is it possible that maybe they're pointing us in something we direly need in this day and age? Alternative energy.
+Good morning, Art and Freddy, from Northern New York. Hi. My question, sir, is it possible? Earlier in your show, you spoke of these crop circles being created by benevolent Watchers. Is it possible that maybe they're pointing us in something we direly need in this day and age? Alternative energy.
 
 [02:39:39] Freddy Silva:  
 Yeah, it seems to be the way because Isabel's channeling also mentioned the fact that by 2007, people would be used, and I mean that in a nice way, to unravel the technical information of the crop circles to develop energy devices which were based on the illusion of time, the manipulation of gravity and magnetism, and that appears to be what's happening with people quietly beavering away to find out this information. So yes, I do believe that that is part of the actual message behind them and what they're actually trying to do for us.
@@ -982,7 +982,7 @@ Yeah, it seems to be the way because Isabel's channeling also mentioned the fact
 All right, Freddy, you have been a joy to have on the program. I really have enjoyed having you this evening. It's been a hell of a program, really. I hope your book does well. I hope people go to your website and grab that up, and they get the DVD with it. That's of course `cropcirclesecrets.org`. That's `cropcirclesecrets.org`. Correct?
 
 [02:40:36] Freddy Silva:  
-Absolutely, and thank you, Art, as well for bringing all this information to the light. It's you doing a wonderful service to humanity.
+Absolutely, and thank you, Art, as well for bringing all this information to the light. You're doing a wonderful service to humanity.
 
 [02:40:44] Art Bell:  
 Thank you, my friend, and good night.
