@@ -1028,7 +1028,7 @@ Well, the first modern experiment was done almost exactly 40 years ago by by Fra
 Oh sure.
 
 [01:14:43] Seth Shostak:  
-You put them all together and it wouldn't equal the power of what you got there now. Well, the same is true with SETI. The experiment we're running here is really you know it just blows away all the previous experiments put together. And five years from now, I'll be able to make the same statement that the experiment we're running there. Jen. Will will be better than all the previous ones. So, it it keeps getting better in some sense. And within five, ten years, we hope to build a telescope that can be used twenty four hours a day, seven days a week for this. That will look not at a thousand nearby stars like we're trying to do now, but to look at a hundred thousand or maybe a million nearby stars.
+You put them all together and it wouldn't equal the power of what you got there now. Well, the same is true with SETI. The experiment we're running here is really you know it just blows away all the previous experiments put together. And five years from now, I'll be able to make the same statement that the experiment we're running there. Jen. Will will be better than all the previous ones. So, it it keeps getting better in some sense. And within five, ten years, we hope to build a telescope that can be used twenty four hours a day, seven days a week for this. That will look not at 1,000 nearby stars like we're trying to do now, but it'll look at 100,000 or maybe 1 million nearby stars.
 
 [01:15:21] Art Bell:  
 Wow.
@@ -1985,7 +1985,7 @@ Right.
 Okay. Or half a day.
 
 [02:14:15] Art Bell:  
-Half a day. Another telescope was down that you would try to call, so you couldn't get a confirmation.
+Half a day. Another telescope was down that you had tried to call, so you couldn't get a confirmation?
 
 [02:14:21] Seth Shostak:  
 Well, it's a telescope we normally use. We always use two telescopes for our observations. We're using this one here in Puerto Rico. What you can't see on the webcam is our other telescope in Jodrell Bank, England.
