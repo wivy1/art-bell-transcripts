@@ -1213,7 +1213,7 @@ That's right, of course. But but in saying you seem to be saying that that free 
 [01:20:40] Lori Toye:  
 That's right. You know, I just pulled up a quote here, and I think it's very appropriate for the moment. This comes from the Mother as she goes by from the Sri Aurobindo Ashram in Pondicherry, India.
 
-She says there would no longer be any limits to the possibilities, to the unexpected, the marvelous, and one could hope for the most splendid, the most delightful things from the sovereignly free will, playing eternally with all the elements and creating, creating unceasingly a new world, which logically would have absolutely nothing to do with the preceding one. Don't you think it would be charming? We have had enough of the world as it is.
+She says, "There would no longer be any limits to the possibilities, to the unexpected, the marvelous, and one could hope for the most splendid, the most delightful things from the sovereignly free will, playing eternally with all the elements and creating, creating unceasingly a new world, which logically would have absolutely nothing to do with the preceding one. Don't you think it would be charming? We have had enough of the world as it is."
 
 [01:21:21] Art Bell:  
 I do, but Lori, when I look around, I'm sorry. I guess I'm a hard bitten realist. It looks to me as though a lot of the free will that's being exercised in America right now is being exercised irresponsibly, and I don't see the positive things that you see, and I'm happy that you see them. But I and I wish I could see them, and I know there are some of them out there, but the hard bitten part of me says it's a damn mess right now, and and it's getting worse and not better.
