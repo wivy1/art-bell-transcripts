@@ -230,10 +230,10 @@ Okay, Richard. Let me understand. Let everybody understand. Image four is very i
 Yes.
 
 [00:14:22] Art Bell:  
-The image in the center. Crop glyph.
+The image in the center.
 
 [00:14:23] Richard C. Hoagland:  
-It's not a circle.
+Crop glyph. It's not a circle.
 
 [00:14:25] Art Bell:  
 Come on. Well, okay. I guess we can't avoid calling them that when they're in crops. Crop glyph, then. The image in the center
@@ -248,10 +248,10 @@ Holy crap. Here five days
 Later.
 
 [00:14:41] Art Bell:  
-I just can't say the other thing. So holy crap. Richard, obviously, it's going to
+I just can't say the other thing. So holy crap. Richard, obviously...
 
 [00:14:47] Richard C. Hoagland:  
-Get better.
+It's going to get better.
 
 [00:14:48] Art Bell:  
 Okay. All right.
