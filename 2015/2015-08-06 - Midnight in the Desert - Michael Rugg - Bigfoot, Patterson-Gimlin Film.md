@@ -502,10 +502,10 @@ Ah, well, that's another interesting question. That's the one that people always
 Yes, yes.
 
 [00:46:18] Michael Rugg:  
-If you saw one of those in the forest today, you would probably report a Bigfoot event. So
+If you saw one of those in the forest today, you would probably report a Bigfoot event.
 
 [00:46:24] Art Bell:  
-What I'm saying is, at my age, I might just, you know, keel over. But yes.
+So what I'm saying is, at my age, I might just, you know, keel over. But yes.
 
 [00:46:30] Michael Rugg:  
 So, in other words, there's plenty of bones in the fossil record indicating the existence of large bipedal primates, and other than the fact that a lot of these giant skeletons have been hidden away on purpose, we would have more examples of giants.
