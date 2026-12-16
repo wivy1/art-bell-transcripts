@@ -1813,7 +1813,7 @@ Correct.
 Okay. All right. We've got yet another one. This is Brendan. I guess this is you, huh?
 
 [01:28:50] Brendan Cook:  
-Yes, actually, it is. And what you're going to hear is me just saying, " Okay, let's go see if Barb's upstairs." This was actually in that mausoleum that we do quite well. We did quite a bit of recording in. We don't so much anymore because we can't really get access. But I, you know, I'm downstairs with it. Might have been my wife at the time. Again, this may have been 15 years ago.
+Yes, actually, it is. And what you're going to hear is me just saying, " Okay, let's go see if Barb's upstairs." This was actually in that mausoleum that we do quite well. We did quite a bit of recording in. We don't so much anymore because we can't really get access. But I, you know, I'm downstairs with... it might have been my wife at the time. Again, this may have been 15 years ago.
 
 [01:29:14] Art Bell:  
 Okay.
