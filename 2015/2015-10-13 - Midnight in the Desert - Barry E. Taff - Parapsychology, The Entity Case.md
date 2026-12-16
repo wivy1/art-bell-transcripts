@@ -1048,7 +1048,7 @@ Yes, sir.
 Yeah. Anyway, there's evidence for this cloud theory that you may have of human intelligence in the. There was a woman who died recently in India who was a mathematician who did what the 23rd root of a 201-digit number in 50 seconds, and it took UNIVAC 62 seconds. And the only way this would be possible would be if this problem had been solved somewhere, and that there's like a library of all these things somewhere in space. You know what I mean?
 
 [01:50:07] Barry E. Taff:  
-Well, they used to call that the Akashic Records long ago, and now I mean I would describe it as holographic spacetime where information is equally distributed anywhere. Everything is everywhere informationally speaking. By the way, Mister Vance, did were you ever the West Coast editor of Popular Photography?
+Well, they used to call that the Akashic Records long ago, and now I mean I would describe it as holographic spacetime where information is equally distributed anywhere. Everything is everywhere informationally speaking. By the way, Mister Vance, were you ever the West Coast editor of Popular Photography?
 
 [01:50:25] Caller 7 (Adrian Vance):  
 Yes, I was.
