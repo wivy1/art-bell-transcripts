@@ -2080,19 +2080,13 @@ I'll bet Nick has seen the video, haven't you, Nick? I bet
 He has.
 
 [02:14:08] Nick Pope:  
-Now, is is this? There are two videos that people often mention. One is where you actually see a formation appear, and I think most of the reports that I've heard suggest that that is a fake. But the one-do you mean the one with the little ball of light moving quite fast and very low through the fields, and then coming close to a tractor? Is that the one? Absolutely, that is the
+Now, is is this? There are two videos that people often mention. One is where you actually see a formation appear, and I think most of the reports that I've heard suggest that that is a fake. But the one-do you mean the one with the little ball of light moving quite fast and very low through the fields, and then coming close to a tractor? Is that the one?
 
 [02:14:35] Caller 13:  
-One
-
-[02:14:35] Nick Pope:  
-I
-
-[02:14:35] Caller 13:  
-Had
+Absolutely, that is the one I had in mind.
 
 [02:14:36] Art Bell:  
-In mind. That's the one.
+That's the one.
 
 [02:14:36] Nick Pope:  
 Yes, now that is an intriguing piece of film footage, not least because I believe that Colin Andrews subsequently tracked down the driver of the tractor, who, quite independently from the people taking the film, was able to corroborate the story.
