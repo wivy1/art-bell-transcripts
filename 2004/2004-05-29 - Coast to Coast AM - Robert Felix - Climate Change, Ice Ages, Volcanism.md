@@ -1433,7 +1433,7 @@ Well, let me read something to you. That's the very first part of my book, and t
 Yeah.
 
 [02:12:11] Robert Felix:  
-A long time ago, the universe was made of ice. This is an ancient Scandinavian legend. Then one day the ice began to melt and a mist rose into the sky. Out of the mist came a giant made of frost, and the earth and the heavens were made from his body. That is how the world began, and that is how the world will end. Not by fire, but by ice. The seas will freeze, and winters will never end. That's the ancient, you know. And when you think about it, you think back to Noah's flood, or you think forward to one. But what was happening in the north during Noah's flood? It had to have been snowing.
+"A long time ago, the universe was made of ice." This is an ancient Scandinavian legend. "Then one day the ice began to melt and a mist rose into the sky. Out of the mist came a giant made of frost, and the earth and the heavens were made from his body. That is how the world began, and that is how the world will end. Not by fire, but by ice. The seas will freeze, and winters will never end." That's the ancient, you know. And when you think about it, you think back to Noah's flood, or you think forward to one. But what was happening in the north during Noah's flood? It had to have been snowing.
 
 [02:12:55] Art Bell:  
 That's a good question.
