@@ -1944,8 +1944,11 @@ I don't like that one. Okay. All right. Let's keep going. Let's do one more. We'
 [01:36:51] Barry Boris:  
 Which one are we doing?
 
-[01:36:52] Art Bell:  
-The second to the last one. Yeah.
+[01:36:52] Barbara McBeath:  
+The second to the last one.
+
+[01:36:53] Art Bell:  
+Yeah.
 
 [01:36:54] Barry Boris:  
 Okay. We're leaving a local funeral home, and Brendan says, " I can hear from back here." I think he heard something audibly. And this recording comes on and says, " We're not done." It's a woman's voice.
