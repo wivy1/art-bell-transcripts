@@ -3721,10 +3721,10 @@ I don't know. Well, yes, I do know why that is. The scope is rather narrow, and 
 Mm-hmm. I have a pair of 16 by 70 Fujinons, and you can get the whole comet and the whole field.
 
 [02:42:37] Art Bell:  
-Right. Very impressive. It's
+Right. Very impressive.
 
 [02:42:38] Caller 56 (Steve):  
-Really really nice. Say, I just wanted to let you know that I'm still working with Richard Hoagland.
+It's really really nice. Say, I just wanted to let you know that I'm still working with Richard Hoagland.
 
 [02:42:43] Art Bell:  
 I imagine that,
