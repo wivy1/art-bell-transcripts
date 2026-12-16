@@ -3330,7 +3330,7 @@ Yeah. Good morning, Art.
 Good morning, sir.
 
 [02:47:45] Caller 42 (Charlie):  
-Just heard all the truckers reporting. I used to drive truck too, and when I was driving truck, if you would have been on the air, I would have had you tuned in. I'm Charlie. I'm calling from Medford, Oregon, and I listen to you on one hundred thousand watt K O P E one zero three point five out of Medford here.
+Just heard all the truckers reporting. I used to drive truck too, and when I was driving truck, if you would have been on the air, I would have had you tuned in. I'm Charlie. I'm calling from Medford, Oregon, and I listen to you on 100,000-watt KOPE 103.5 out of Medford here.
 
 [02:48:00] Art Bell:  
 The big one, the anchor.
@@ -3926,7 +3926,7 @@ Straight straight across over towards Sydney, which would include Adelaide and M
 Well, join the crowd. I think it's worldwide. How do you manage to hear us? I take it you listen on the internet.
 
 [03:09:19] Caller 52 (Mark):  
-I listen on the internet. When I was doing some work for a company up in Hawaii, I picked you up off of the the Honolulu station. Got totally addicted, and since then I've just been plugging in every every day actually to listen to you. Or if I have to miss it, I pull it down off the the internet archives. I only wish, and this is for the wonderful people at Audionet. Please put the Art Bell show on a twenty-eight-eight stream feed instead of a fourteen-four because sometimes it gets a little echoey, echoey, echoey down here.
+I listen on the internet. When I was doing some work for a company up in Hawaii, I picked you up off of the the Honolulu station. Got totally addicted, and since then I've just been plugging in every every day actually to listen to you. Or if I have to miss it, I pull it down off the the internet archives. I only wish, and this is for the wonderful people at AudioNet. Please put the Art Bell show on a 28.8 stream feed instead of a 14.4 because sometimes it gets a little echoey, echoey, echoey down here.
 
 [03:09:57] Art Bell:  
 I know. Well, I'm sure they're listening in Dallas. They're good people. They're very good people, and they do a lot of work.
