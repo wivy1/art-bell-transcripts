@@ -2267,7 +2267,7 @@ Yeah, they did that in the winter time.
 But it doesn't melt ice.
 
 [01:51:05] Mel Waters:  
-It melts the ice. I'm. It came up there. It was. We looked in the bucket. We had ice cubes in there.
+It didn't melt the ice. I'm. It came up there. It was. We looked in the bucket. We had ice cubes in there.
 
 [01:51:15] Art Bell:  
 Did anything come back up with the ice cubes.
@@ -3026,7 +3026,7 @@ All right, well,
 Hold no fear.
 
 [02:24:25] Art Bell:  
-Hold it, hold it right there, Mel. Here's this thing on the ground now. I'm moving around much, but carefully studying each and every one of them, who by now retreated to a safe distance. That's where we'll pick up when we get back. I'm Art Bell.
+Hold it, hold it right there, Mel. Here's this thing on the ground now. Not moving around much, but carefully studying each and every one of them, who by now retreated to a safe distance. That's where we'll pick up when we get back. I'm Art Bell.
 
 [02:24:59] Ross Mitchell:  
 Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. On the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
