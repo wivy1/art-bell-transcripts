@@ -290,7 +290,13 @@ I have not. No. No. Nope.
 Well, that would be a really great show.
 
 [00:29:06] Art Bell:  
-Ah, it would be a tremendous show. No question about it. Ah. Okay. Well, that's about all I want to know. All right. Thank you very much. Did Tom Clancy buy a sports team? Did he buy the Vikings or something? I understand Tom Clancy. Now that's somebody I've been trying to interview for a while. Might have purchased a sports team. Wow. True or false? West of the Rockies, you're on the air. Hi.
+Ah, it would be a tremendous show. No question about it. Ah.
+
+[00:29:11] Caller 6 (Tim):  
+Okay. Well, that's about all I want to know.
+
+[00:29:12] Art Bell:  
+All right. Thank you very much. Did Tom Clancy buy a sports team? Did he buy the Vikings or something? I understand Tom Clancy. Now that's somebody I've been trying to interview for a while. Might have purchased a sports team. Wow. True or false? West of the Rockies, you're on the air. Hi.
 
 [00:29:31] Caller 7:  
 Hi, Art. How are you? Okay. Long time no speak. Anyhow, I'm calling you from Honolulu. I've called you before. Yes. And you wouldn't believe what they were talking about this morning. I had to let you know they're talking about an idea of having daylight savings time over here
@@ -437,7 +443,13 @@ It was a oh yeah definitely. And I'm trying to think. Well, they're building it 
 That's it. All right. Thank you very much. Somehow, I don't think if it really was Judgment Day that such bunkers would prevent judgment. Do you? I don't think so. Sure, they'd whisk the president and Congress and all down into these deep bunkers, but I don't think Judgment respects any amount of concrete and steel reinforcement at all. East of the Rockies, you are on the air.
 
 [00:37:08] Caller 10 (Jerry):  
-Hi, Art. Jerry from Minneapolis. Yes, sir. Hey, two of the affiliates here in town at ten o'clock news reported that Tom Clancy has just about definitively completed an agreement to purchase the Vikings. That's what I heard. It's amazing because this name has come out of the blue. The Vikings have been for sale for about six months, but nobody has mentioned Tom Clancy.
+Hi, Art. Jerry from Minneapolis. Yes, sir. Hey, two of the affiliates here in town at ten o'clock news reported that Tom Clancy has just about definitively completed an agreement to purchase the Vikings.
+
+[00:37:20] Art Bell:  
+That's what I heard.
+
+[00:37:21] Caller 10 (Jerry):  
+It's amazing because this name has come out of the blue. The Vikings have been for sale for about six months, but nobody has mentioned Tom Clancy.
 
 [00:37:29] Art Bell:  
 Well, I think it's cool.
