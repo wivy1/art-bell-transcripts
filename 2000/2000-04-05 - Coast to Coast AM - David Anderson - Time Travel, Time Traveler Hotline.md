@@ -878,7 +878,13 @@ Whoa, whoa, okay, slow down. So, you had an anomaly in one satellite or a conste
 No, it was basically a number of different space-based satellite systems. They were drifting each year. You know, we predicted, and we had many models available to us where we thought the satellites would be
 
 [00:41:49] Art Bell:  
-Should be, could be, yes, based on all kinds of factors: gravity, the orbit, a million different factors, I suppose, huh?
+Should be.
+
+[00:41:50] David Anderson:  
+Could be, yes.
+
+[00:41:51] Art Bell:  
+Based on all kinds of factors: gravity, the orbit, a million different factors, I suppose, huh?
 
 [00:42:00] David Anderson:  
 Absolutely, absolutely. But what was the confusing issue to everybody was the satellites were not where they were predicted to be, and it turned out the bottom line was that it was due to the results of what's called frame dragging, a prediction that comes out of Einstein's general theory of relativity.
@@ -2272,8 +2278,11 @@ I'm trying to remember the name of it myself now. I just read it.
 [02:33:39] David Anderson:  
 Oh, you know what? I think I have it sitting here, and
 
-[02:33:45] Art Bell:  
-Oh, I should know that. My wife is yelling it from the other room, and I can't hear it. She'll come in here and tell me in a second. It's important.
+[02:33:45] David Anderson:  
+Oh, I should know that.
+
+[02:33:48] Art Bell:  
+My wife is yelling it from the other room, and I can't hear it. She'll come in here and tell me in a second. It's important.
 
 [02:33:53] David Anderson:  
 Oh, Timeline.
