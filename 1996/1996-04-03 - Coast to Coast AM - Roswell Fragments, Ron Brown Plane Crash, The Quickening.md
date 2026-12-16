@@ -998,7 +998,7 @@ Okay, well, you're getting in pretty good down here in Belize, and it's nice to 
 Thank you very much, and and good day to you. Take care. That's a Belize, and you can go consult your local map and find out where that is. Well, there you go. All right, looks like we're cooking here. If you're in a foreign country, Belize or the Philippines or wherever you are, all you do is dial your AT&T USA direct access number, then eight hundred eight nine three zero nine zero three. That's your AT and T USA direct access number. Then eight hundred eight nine three zero nine zero three. We have the first true toll-free international line ever installed in America. First time caller line, you're on the air. Hi.
 
 [01:21:23] Caller 15 (Bowman):  
-All right, Bowman from Como Country delivering my newspaper. How are you?
+All right, Bowman from KOMO Country delivering my newspaper. How are you?
 
 [01:21:28] Art Bell:  
 I'm just fine. Oh, what happened to you? He dropped off. He was on cellular, and that that is a an occasional difficulty, unfortunately, with cellular phones. They just dump you like a bad dream. East of the Rockies. You're on the air. Hello. Hello there. Hey. Hey. Turn your radio off. It's off. Good. You're on. Say,
@@ -2317,7 +2317,7 @@ Thank you. Take care. I just, you know, it's a random thing, folks. So I really 
 First-time caller line, you're on the air. Hello.
 
 [02:43:04] Caller 15 (Bowman):  
-Okay, Art. Bowman again, out in Como Country. Sorry about the cellular glitch before.
+Okay, Art. Bowman again, out in KOMO Country. Sorry about the cellular glitch before.
 
 [02:43:08] Unknown Speaker 6:  
 Okay.
