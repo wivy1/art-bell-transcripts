@@ -1419,7 +1419,7 @@ Hi.
 [02:28:59] Caller 20 (Alan):  
 Got a little quick conversion thing I do that you might find handy if they use Celsius there in the Philippines. But when they have Celsius temperature, what I do is I just add a zero to it, then take the number and subtract it. In other words, let's say it's like twenty degrees Celsius. So I add a zero, that becomes two hundred, and then I subtract the twenty, which becomes one eighty. Divide that by five, and then take the sum and add thirty-two, and boom, you got sixty-eight.
 
-[02:29:25] Art Bell:  
+[02:29:25] Scott Flansburg:  
 Wow, that's a lot of work.
 
 [02:29:26] Caller 20 (Alan):  
