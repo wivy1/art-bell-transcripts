@@ -392,13 +392,13 @@ By the way, I spoke briefly with Seth Shostak about a half hour before showtime.
 Yes.
 
 [00:16:13] Art Bell:  
-And he said all kinds of email running around SETI today about this. Some of it somewhat comical, he said. Now, I'll tell you. I'll tell you what Seth said, and maybe you'd want to try and answer it.
+And he said all kinds of email running around SETI today about this. Some of it somewhat comical, he said. Now, I'll tell you what Seth said, and maybe you'd want to try and answer it.
 
 [00:16:27] Richard C. Hoagland:  
 Okay.
 
 [00:16:28] Art Bell:  
-He said, look, why would they answer with a crop circle? Why would they answer by tampering with our crops? A signal that we would send out such a strong signal near the hydrogen frequency. Why answer in crops? Now, bear in mind, Seth has not had an opportunity to personally see this yet because, of course, it'll blow you away, and he is going to see it by the time he's on Monday in the first hour. He's a skeptical guy, and that's fine. And his big question was, why answer in crops?
+He said, "Look, why would they answer with a crop circle? Why would they answer by tampering with our crops? A signal that we would send out such a strong signal near the hydrogen frequency. Why answer in crops?" Now, bear in mind, Seth has not had an opportunity to personally see this yet because, of course, it'll blow you away, and he is going to see it by the time he's on Monday in the first hour. He's a skeptical guy, and that's fine. And his big question was, why answer in crops?
 
 [00:17:03] Richard C. Hoagland:  
 Well, why not? I mean, the whole SETI idea that you send a radio signal out and maybe get a message back is terrestrial. It's our idea of how ET would phone home, but that doesn't mean it's their idea. I years ago had an idea myself regarding why the crops, why the glyphs in the crops, and it goes back to something that Marshall McLuhan said. Remember Marshall McLuhan, the big media guy who was the philosopher in Canada who was commenting about television and radio and hot and cold media and how people relate to information more through one than the other. And I mean that's why you're such a success on radio because it's the medium of imagination, and you cannot separate, he said, the medium from the message. So I started thinking, why would you know E.T.s or aliens or extraterrestrials deliver information in crop fields? Well, one thing about crops is their biology. They're living organisms, and so are we.
