@@ -833,10 +833,7 @@ People need to fax Dan Goldin. The buck stops at the administrator's desk, and i
 Very quickly,
 
 [00:58:26] Richard C. Hoagland:  
-The Titanic. Fax him three five one zero two zero two three five eight two eight one zero and don't forget to send copies to Copple and Holloman because unless there are witnesses, the faxes may disappear like the
-
-[00:58:43] Art Bell:  
-Missing scan lines.
+The Titanic. Fax him three five one zero two zero two three five eight two eight one zero and don't forget to send copies to Copple and Holloman because unless there are witnesses, the faxes may disappear like the missing scan lines.
 
 [00:58:44] Jim Berkland:  
 I had a hundred, a thousand letters in my support after the county tried to fire me for predicting the World Series quake. I went to see where they were and they showed me three. The others had gone into the round file.
