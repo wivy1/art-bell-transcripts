@@ -1799,7 +1799,13 @@ Oh, well, you imagine that thought travels outside the physical brain at all, ev
 No, I mean I'm talking about the nerve impulses in your brain. Again, I'm just speaking here in terms of the physics.
 
 [02:14:58] Art Bell:  
-Oh, well, you know what she was talking about, though. She was sure, sure, and you just don't buy into that one at all, do you? As a physicist,
+Oh, well, you know what she was talking about, though.
+
+[02:15:00] J. Richard Gott III:  
+Oh, sure, sure.
+
+[02:15:01] Art Bell:  
+And you just don't buy into that one at all, do you? As a physicist,
 
 [02:15:04] J. Richard Gott III:  
 Well, yeah, I mean, it's a question of beyond physics.
