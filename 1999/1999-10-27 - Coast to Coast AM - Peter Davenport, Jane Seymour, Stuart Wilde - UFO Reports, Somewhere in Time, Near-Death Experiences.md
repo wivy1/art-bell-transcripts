@@ -166,232 +166,232 @@ Good night. All right. Well, folks, you think about it. What you just heard was 
 [00:23:13] Art Bell:  
 Welcome everybody. In a moment, an interview coming up with none other than Jane Seymour, co-star of the Somewhere in Time movie that I'm going to go pay tribute to in Mackinac Island tomorrow morning. Tomorrow, actually. So Jane Seymour, just around. Oh, by the way, if you'll check my website right now and my webcam, you'll see the picture of Jane Seymour that in that movie made Christopher Reeves and nearly anybody else who looks at it fall very much in love with her. That's on my webcam right now. We'll be right back.
 
-[00:26:22] Art Bell:  
+[00:26:22] Art Bell (recording):  
 Jane Seymour, hi. Hi, you don't know me, but I love you. I'm going back now to a line in the movie that I'm calling to talk to you about Somewhere in Time.
 
-[00:26:46] Jane Seymour:  
+[00:26:46] Jane Seymour (recording):  
 Right.
 
-[00:26:46] Art Bell:  
+[00:26:46] Art Bell (recording):  
 And I remember Christopher Reeves sitting there, standing there, actually, and practicing lines that he was going to use on you when he finally met you. You've had so many successes, Emmys, Golden Globes. Of course, your incredible series, Dr. Quinn, so many successes, and yet I call you tonight to talk about Somewhere in Time.
 
-[00:27:11] Jane Seymour:  
+[00:27:11] Jane Seymour (recording):  
 Yeah.
 
-[00:27:11] Art Bell:  
+[00:27:11] Art Bell (recording):  
 I don't know how you feel about that movie, but I must tell you, I believe in the concept of soulmates. Do you?
 
-[00:27:18] Jane Seymour:  
+[00:27:18] Jane Seymour (recording):  
 I absolutely do, and you know when we were making that movie, it was a magic that happened to everybody. It was an extraordinary movie. It only cost about $2 million to make.
 
-[00:27:28] Art Bell:  
+[00:27:28] Art Bell (recording):  
 Oh my!
 
-[00:27:29] Jane Seymour:  
+[00:27:29] Jane Seymour (recording):  
 It was never properly released because Universal had The Blues Brothers, $40 million movie coming out the same week, and they sort of didn't even notice we existed. And there was an actor strike that time, and we weren't allowed. Chris and I were not allowed to publicize the movie, and we were just so frustrated because we loved this movie, and I conned my friend John Barry into doing the music for nothing, and subsequently, you know, he would own the rights afterwards. And of course, he made more money, I think, from that ultimately than any of the other things. So it was sort of a labour of love, and it was a very special movie when we made it. There were no cars allowed on the island, so we were all issued with bicycles. And
 
-[00:28:09] Art Bell:  
+[00:28:09] Art Bell (recording):  
 I think that remains the case today.
 
-[00:28:11] Jane Seymour:  
+[00:28:11] Jane Seymour (recording):  
 I believe so. But it was just there was something special about the making of it, and the whole crew. In fact, probably one of my closest friends in the world today is one of the associate producers from that movie. So a lot of us have really kept in touch, and I'm still, of course, very much in touch with Christopher Reeve, and it's just so wonderful to both Chris and I to realise that something that touched our hearts has touched so many people's hearts.
 
-[00:28:36] Art Bell:  
+[00:28:36] Art Bell (recording):  
 And so much later. In other words, when it came out, it wasn't that big. And today, let me tell you, when I met my wife, it's the first movie that I sat her down and that we watched together.
 
-[00:28:48] Jane Seymour:  
+[00:28:48] Jane Seymour (recording):  
 Ah.
 
-[00:28:49] Art Bell:  
+[00:28:49] Art Bell (recording):  
 And we were so moved by it, and were so in love that we're making the trip to the Grand Hotel, Mackinac. As a matter of fact, we're leaving in the morning on a jet plane.
 
-[00:28:59] Jane Seymour:  
+[00:28:59] Jane Seymour (recording):  
 So I'm so envious. You know, I was intending to go this year, and I had all the plans ready to go. And then, of course, at the last minute, I had to do a CBS movie, and of course they didn't want to wait till that Somewhere in Time weekend is over. They wanted it now.
 
-[00:29:14] Art Bell:  
+[00:29:14] Art Bell (recording):  
 Of course.
 
-[00:29:14] Jane Seymour:  
+[00:29:14] Jane Seymour (recording):  
 So I didn't have any you know any choice really because I have to work when I get the work.
 
-[00:29:19] Art Bell:  
+[00:29:19] Art Bell (recording):  
 In my studio, directly behind me right now, I have a picture and have had for a long time of Elise, and I have never in my life, Jane, seen a more beautiful, classic, fall in love with instantly face. Wow. It's just it's absolutely lovely lovely as are you now. Oh, when you did that movie, I talked to Stephen Simon. I've interviewed him a couple of times now, and he told me a really interesting story about your coming in costume. Did you really do that?
 
-[00:29:55] Jane Seymour:  
+[00:29:55] Jane Seymour (recording):  
 Well, you know what I used to do is people. I used to go in for interviews and things, and people would say, "Well, you know, we can see how you look, but could you play such and such?" And so, long time ago, I thought the smart thing to do would be to show up, not looking like I was in costume, but wearing sorry, wearing clothes that were as close to the character as I could get away with, whilst still pretending to be in street clothes. So that's what I did.
 
-[00:30:17] Art Bell:  
+[00:30:17] Art Bell (recording):  
 Well, when you walked in the room, Stephen said, everybody looked at everybody and said, "That's the end of that. It's her. She's won." Now, I also believe that love. I've been kind of toying with the idea of time travel all my life. It has fascinated with me, been a fascination with me, and I think love is the one thing that actually might do it if anything ever does, because it's got to be the strongest force on earth.
 
-[00:30:45] Jane Seymour:  
+[00:30:45] Jane Seymour (recording):  
 I would agree with that, and you know I think there are so many things we really don't understand. I mean, we know there are so many parts of our brain and of our psyche and of our souls that we can't pinpoint down. That I think it's entirely possible, and I especially believe that we want to believe that love transcends time and place.
 
-[00:31:06] Art Bell:  
+[00:31:06] Art Bell (recording):  
 That's right.
 
-[00:31:06] Jane Seymour:  
+[00:31:06] Jane Seymour (recording):  
 And I know in my heart, for example, my father passed on many years ago. I feel he's right there with me. I mean, every day I find myself at one point thinking of him and kind of almost asking him, what do you think, you know? And my love for him has never dwindled, despite the fact that he isn't here in body anymore.
 
-[00:31:24] Art Bell:  
+[00:31:24] Art Bell (recording):  
 No, but you can feel him there, can't you?
 
-[00:31:25] Jane Seymour:  
+[00:31:25] Jane Seymour (recording):  
 I feel him there. I mean, he definitely inspired Dr. Quinn for me for seven years. I mean, every day I'd walk on that set and I felt he was right there. And I thought, what a coincidence that his passion for medicine, for history of medicine, should you know suddenly turn into this amazing series that was so wonderful for me for so many years.
 
-[00:31:44] Art Bell:  
+[00:31:44] Art Bell (recording):  
 I would lay a wager with anybody that if Somewhere in Time were released today, it would be a smash hit, huge hit.
 
-[00:31:54] Jane Seymour:  
+[00:31:54] Jane Seymour (recording):  
 Well, you know, I went to Universal and I said, "Are you crazy? You're going to make some good money here." And I think they did their research and they found that they probably could. But what they wanted to do was to try and see if we could come up with a sequel. And I don't know how they can come up with a sequel. I think what they would do that would be much better would be to re-release the original and really do a campaign around it because it's never really been given the opportunity in this country of being shown as a feature.
 
-[00:32:20] Art Bell:  
+[00:32:20] Art Bell (recording):  
 Oh, quite right. I keep telling people.
 
-[00:32:22] Jane Seymour:  
+[00:32:22] Jane Seymour (recording):  
 And I think there's a lot of people who've seen it, you know, hundreds of times that would enjoy the experience of going and watching it. In the same way that, you know, in a different way, people like going to see the Rocky Horror Picture Show or a Star Wars movie or something. But this is the ultimate romantic movie, and people I know watch it 15, 20 times, you know, and they really enjoy the experience of sitting there and taking it in. It's not a question of well, I've seen that, you know, I know the story.
 
-[00:32:49] Art Bell:  
+[00:32:49] Art Bell (recording):  
 I have seen it that many times. I really have. What was it like? I've never been to Mackinac Island, nor have I been to the Grand Hotel. What's it like there?
 
-[00:32:58] Jane Seymour:  
+[00:32:58] Jane Seymour (recording):  
 It's quite beautiful. Of course, I haven't been there in 20 years, but I'm told now that it's even more extraordinary than when I was there. Of course, you know Chris and I weren't able to stay at the Grand Hotel because there was no room there. We had to stay in some other, not particularly nice little hotel down the road. So we just got to film there, but it is a spectacular hotel. I'm told it's almost like a shrine to Somewhere in Time now. They have they play the movie there all the time, and they have gift shops with things to do with Somewhere in Time.
 
-[00:33:28] Art Bell:  
+[00:33:28] Art Bell (recording):  
 Oh yes.
 
-[00:33:29] Jane Seymour:  
+[00:33:29] Jane Seymour (recording):  
 It's really become quite a little mecca, I think.
 
-[00:33:31] Art Bell:  
+[00:33:31] Art Bell (recording):  
 I'm going to be blessed with seeing it on the big screen at the hotel for the first time.
 
-[00:33:35] Jane Seymour:  
+[00:33:35] Jane Seymour (recording):  
 Oh wow, that has to be amazing. I think I've only ever seen it once on the big screen.
 
-[00:33:41] Art Bell:  
+[00:33:41] Art Bell (recording):  
 Were you aware that in the book from which the movie came, Bid Time Return, they used in the book the Hotel del Coronado, which was amazing to me. I picked up the book the other day and began to read it, and I said, "Wow, a different hotel all altogether."
 
-[00:33:56] Jane Seymour:  
+[00:33:56] Jane Seymour (recording):  
 Absolutely, I think the reason that they changed was because when you see the setting of Mackinac Island, you'll see it's just a, I mean, time stops still there. It's just an amazing place. You're on an island and it's isolated, and they've really protected that island.
 
-[00:34:14] Art Bell:  
+[00:34:14] Art Bell (recording):  
 So you have stayed in touch with Christopher.
 
-[00:34:17] Jane Seymour:  
+[00:34:17] Jane Seymour (recording):  
 Yes, I actually spoke to him about four days ago.
 
-[00:34:19] Art Bell:  
+[00:34:19] Art Bell (recording):  
 How is he?
 
-[00:34:20] Jane Seymour:  
+[00:34:20] Jane Seymour (recording):  
 He's doing great. He's very excited about the progress that they're having with the American Paralysis Association, which he's now he his foundation has merged. They've got. I mean, they're going to be starting human trials, I believe, this year.
 
-[00:34:36] Art Bell:  
+[00:34:36] Art Bell (recording):  
 So he continues for spinal regeneration in his lifetime.
 
-[00:34:40] Jane Seymour:  
+[00:34:40] Jane Seymour (recording):  
 Oh yeah, I mean they're starting this year. It's amazing. I mean the big push right now, he said, is it's a question of how much money they can raise. The more money they can raise, the sooner they can find a cure to this, because they have the scientists, they have the experiments, they have the people who are willing to be the guinea pigs, and you know they've proven it in laboratory testing with animals that it does work, and so now it's a question of doing it on human beings.
 
-[00:35:05] Art Bell:  
+[00:35:05] Art Bell (recording):  
 It's odd when I look at Christopher today. He doesn't look. He his face. He still looks like the same Christopher, and if he were to be back on his feet, I don't know that I'd see the difference.
 
-[00:35:20] Jane Seymour:  
+[00:35:20] Jane Seymour (recording):  
 No, I mean he looks amazing, and what's amazing about him, though, is he's just inspirational. And I had a conversation with him once about, you know, obviously no one would ever choose to have this horrible thing happen to him the way that it did. But of all the people in the world that I know, he is able now to do more with his life in a funny way than he would have done if this had never happened to him. I mean, he really is changing. He's changing history in terms of medical research, and because no one had ever considered it was possible to do anything for the spine, it was one area that they'd all given up on, and he is the one that's made that happen. He's changing the world for people who have disabilities, he's really fighting in government for rights for people, and he's become an extraordinary activist. And he really also, I think, has become an inspiration for everyone in the world. That when you think things are tough for you, you just you think about the fact that he not only is it tough for him just to survive moment by moment, but he is going out of his way with what energy he has to help other people, and it makes you realise that that really is probably the key to happiness. Is that when you can do something for someone else, it takes it away from, you know, from whatever you feel is not right about your life.
 
-[00:36:35] Art Bell:  
+[00:36:35] Art Bell (recording):  
 Quite right. What was the chemistry like between the two of you during that movie? It was such a romantic movie.
 
-[00:36:43] Jane Seymour:  
+[00:36:43] Jane Seymour (recording):  
 I think you know one day a book will have to be written on that. Those of us who were there know it was. There was a magic, and there has always been a magic. Chris and I, you know, we were really totally overcome by this movie, and a very long-term, wonderful love we really had for each other, and still do have. And it's wonderful because our spouse is a very understanding and happy about this. So, you know, it's he's just a very special person, and something magical happened, and he just we felt very strongly about each other.
 
-[00:37:26] Art Bell:  
+[00:37:26] Art Bell (recording):  
 Jane, when you read the part of Eliza McKenna, did you know right-
 
-[00:37:30] Jane Seymour:  
+[00:37:30] Jane Seymour (recording):  
 Oh yes, and I read it. I just said I have to play this role, and I was so superstitious about not getting it that on the day that I went in for the final interview and I actually met Chris, I got into my car and a girl that I barely even knew, a sort of semi-girlfriend, said, "I'm turning forty and I'm freaking out. Will you please take me far, far away so I can go on a beach and?" And so I went off to this faraway beach. I don't even know where I was. I was in Kanuakada all day. By the time I got back, the phones have been ringing off the hook. Everyone's trying to leave messages to tell me that I'd got this part, and I'd completely forgotten because you know I'd decided to dedicate the rest of the day to helping this girl get through what she thought was going to be a big trauma for her.
 
-[00:38:11] Art Bell:  
+[00:38:11] Art Bell (recording):  
 Well, you know, it going back to if it were released today, I would love to see it re-released because there are so many people who would benefit from the love in that movie.
 
-[00:38:22] Jane Seymour:  
+[00:38:22] Jane Seymour (recording):  
 I think it would be great, you know, we're out with the internet and everything. If people got together and made a campaign to ask Universal to re-release it, maybe it would happen. I mean, amazing things were happening with John Quinn, but I think it's that's one that I think is really worth. If people really feel that strongly about it, and I don't think you're alone. I know for one, General Colin Powell, it's his favourite movie of all time.
 
-[00:38:45] Art Bell:  
+[00:38:45] Art Bell (recording):  
 Well, you know, I think you're right. There really could not be a sequel to it. It is what it is, and it would never be improved on.
 
-[00:38:53] Jane Seymour:  
+[00:38:53] Jane Seymour (recording):  
 And you know, when I watched Titanic, and you know, in the hugeness, I mean, the extraordinariness of Titanic, I kept thinking to myself that Somewhere in Time was, in some ways, even more moving, and yet it was a small movie. But there was something really that the same magic that Titanic had, Somewhere in Time has.
 
-[00:39:12] Art Bell:  
+[00:39:12] Art Bell (recording):  
 Plus.
 
-[00:39:13] Jane Seymour:  
+[00:39:13] Jane Seymour (recording):  
 Plus.
 
-[00:39:14] Art Bell:  
+[00:39:14] Art Bell (recording):  
 Plus. I have no movie.
 
-[00:39:15] Jane Seymour:  
+[00:39:15] Jane Seymour (recording):  
 It just needs a big ship.
 
-[00:39:16] Art Bell:  
+[00:39:16] Art Bell (recording):  
 And I'm a big movie fan, Jane. But that movie, nothing has ever moved me like that movie, and I can't even really explain it. It's just it's something to my very core that was affected. So.
 
-[00:39:29] Jane Seymour:  
+[00:39:29] Jane Seymour (recording):  
 I'll tell you something very interesting. Piece of trivia that you probably don't know is that when it came out in the Far East, in Hong Kong specifically, they were going to play it for two weeks, and it played for over a year to packed houses.
 
-[00:39:41] Art Bell:  
+[00:39:41] Art Bell (recording):  
 Wow.
 
-[00:39:42] Jane Seymour:  
+[00:39:42] Jane Seymour (recording):  
 And Sir Run Run Shaw, who owns the theatre chain out there, said I didn't understand why. So he invited me out, and I met him, and he wanted to see, you know, was it me? What? Why was this film doing so well? And in the history of Chinese cinema, never since Gone with the Wind had anything played so consistently. And he took it off, and when it was still playing to packed houses, and put it back on again six months later, and it packed them out again. So he said never they've never had a film that did that.
 
-[00:40:09] Art Bell:  
+[00:40:09] Art Bell (recording):  
 That's remarkable.
 
-[00:40:10] Jane Seymour:  
+[00:40:10] Jane Seymour (recording):  
 Yeah.
 
-[00:40:10] Art Bell:  
+[00:40:10] Art Bell (recording):  
 You're remarkable. You have a very very busy schedule, don't you, of shooting?
 
-[00:40:16] Jane Seymour:  
+[00:40:16] Jane Seymour (recording):  
 Yeah. Right now it's pretty crazy. We're doing a movie for CBS called Murder in the Mirror, and I'm in every shot, and James is directing it and producing with Larry Thompson, and I'm filming every day for 18 days.
 
-[00:40:32] Art Bell:  
+[00:40:32] Art Bell (recording):  
 I've done radio now for a decade, but that's like it's like falling off. You know, it's water off a duck's back. Nothing to me. But television. Oh, I've done it a couple of times, and oh my, that's a lot of work.
 
-[00:40:46] Jane Seymour:  
+[00:40:46] Jane Seymour (recording):  
 It's much harder and faster work than doing features. It's because you have to come up with the same quality and material in 18 days as opposed to two or three months. So I think when people come and watch us do it, they have no idea how hard and how fast everybody works on a television movie.
 
-[00:41:05] Art Bell:  
+[00:41:05] Art Bell (recording):  
 That's right. I interviewed Chris Carter last night, and he said he went and started one of his own series. And when he went in, he said, "You know, I'm paying you all much too much." And when he left, he said, "I'm not paying you anywhere nearly enough."
 
-[00:41:20] Jane Seymour:  
+[00:41:20] Jane Seymour (recording):  
 Right. So amazing, amazing how hard the work is. We just James and I also just finished a wonderful movie that I think you and I think everyone who loved Somewhere in Time will love, and it's called Enslavement, the true life story of Fanny Kemble. And we just had a test screening for it in its very rough form on Monday, and it scored extraordinarily high. So I think there's a chance that it will be put out now as a feature film.
 
-[00:41:44] Art Bell:  
+[00:41:44] Art Bell (recording):  
 I'll look for it when-
 
-[00:41:45] Jane Seymour:  
+[00:41:45] Jane Seymour (recording):  
 And then hopefully, and we're waiting to hear now, and then it will definitely be on Showtime afterwards.
 
-[00:41:51] Art Bell:  
+[00:41:51] Art Bell (recording):  
 On Showtime, right? Well, I'm not going to miss it as I don't miss a thing you do, Jane. I know you're busy, and I want to thank you. But one thing, there are a lot of people from all over the country and beyond getting ready to converge in the morning and Friday on Mackinac Island, and so you might have a word or two for them.
 
-[00:42:11] Jane Seymour:  
+[00:42:11] Jane Seymour (recording):  
 Well, I really wish I could be with all of them. I am so upset that I didn't get to make it this year. I've sent a brief video message, so hopefully they'll put that up on the screen for everybody. And I will be there. I will find a way to get there one of these years. And I just thank you all for being supporters of Somewhere in Time. And let's see if we can't get it re-released as a feature because that would be so exciting for people to see it and to share it with this generation.
 
-[00:42:39] Art Bell:  
+[00:42:39] Art Bell (recording):  
 Yes, Jane. Thank you so much.
 
-[00:42:40] Jane Seymour:  
+[00:42:40] Jane Seymour (recording):  
 Okay.
 
-[00:42:41] Art Bell:  
+[00:42:41] Art Bell (recording):  
 Good night.
 
-[00:42:41] Jane Seymour:  
+[00:42:41] Jane Seymour (recording):  
 Good night,
 
 [00:42:42] Art Bell:  
