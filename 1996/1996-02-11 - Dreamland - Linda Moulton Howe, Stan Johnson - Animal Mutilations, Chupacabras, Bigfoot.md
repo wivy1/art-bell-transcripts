@@ -727,7 +727,7 @@ I of course I do.
 Okay, there's the Red Rock Canyon. There's the vortex right there.
 
 [00:35:42] Art Bell:  
-All right. What I listen to this. This is what somebody just faxed in, Stan. Dear Art, I can't believe what you just read for the introduction of Stan Johnson about Bigfoot Sasquatch asking him to tell their story. What story? Bigfoot is no more related to aliens than a gorilla. The common belief among Bigfoot researchers is that Bigfoot is a descendant of Gigantopithecus, a prehistoric ape. Your guest does nothing but cause people to laugh at real researchers. Sasquatch means wild man of the woods, not large gentle beings. I have no idea where your guest gets his info information from. Maybe the national tabloid papers. What do you say to that?
+All right. What I listen to this. This is what somebody just faxed in, Stan: "Dear Art, I can't believe what you just read for the introduction of Stan Johnson about Bigfoot Sasquatch asking him to tell their story. What story? Bigfoot is no more related to aliens than a gorilla. The common belief among Bigfoot researchers is that Bigfoot is a descendant of Gigantopithecus, a prehistoric ape. Your guest does nothing but cause people to laugh at real researchers. Sasquatch means wild man of the woods, not large gentle beings. I have no idea where your guest gets his info information from. Maybe the national tabloid papers." What do you say to that?
 
 [00:36:22] Stan Johnson:  
 Because I hate the tabloid papers. That's what I'm trying to do. Prove that they're not, and I will prove it sooner or later if they'll take that reward out so that they can come out and have their pictures took.
