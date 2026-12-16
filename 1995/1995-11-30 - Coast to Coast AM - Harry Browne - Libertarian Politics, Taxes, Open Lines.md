@@ -83,10 +83,10 @@ Get rid of federal welfare. Now-
 Right.
 
 [00:11:43] Harry Browne:  
-I'm running for president, not for alderman or state legislature. Would you
+I'm running for president, not for alderman or state legislature.
 
 [00:11:49] Art Bell:  
-See any federal money go back to the states for the purpose of welfare, if DC type welfare?
+Would you see any federal money go back to the states for the purpose of welfare, D.C.-type welfare?
 
 [00:11:55] Harry Browne:  
 No. See, the difference between the Republicans and Democrats is the Democrats want the present system with some improvements. The Republicans want to take the money from the people in the states and then dole it back to the states as though they were children on an allowance. What I want to do is to get the federal government out of it completely, so that the money doesn't even go to Washington in the first place. Then let each state decide what it wants to do about it. And I would bet if you did that, you would find that most states would get out of the welfare business entirely, and we would be back to where we were in the 1950s when the word welfare wasn't even used. You're 12 years younger than I am, so you may not remember that before the 1960s we didn't even use the word welfare. We talked about charity occasionally, and there were service clubs and churches that took care of indigent people. But the idea of a permanent welfare class didn't exist, and so we never even discussed welfare. It was when the federal government moved in in the 1960s that welfare became a national scandal. So the first step is to get the federal government completely out of it.
@@ -1411,10 +1411,10 @@ No, I disagree with that.
 Which one would you think?
 
 [02:22:46] Art Bell:  
-He's too isolationist for me. Oh
+He's too isolationist for me.
 
 [02:22:48] Caller 14:  
-My goodness, he's not isolationist.
+Oh, my goodness, he's not isolationist.
 
 [02:22:51] Art Bell:  
 Oh yes, he is.
@@ -1612,13 +1612,13 @@ It's to the west. I'm sorry, to the east, kind of to the north, and and it defin
 Venus,
 
 [02:34:41] Caller 17:  
-Excuse
+Excuse me?
 
 [02:34:42] Art Bell:  
-Me. You are seeing Venus. That
+You are seeing Venus.
 
 [02:34:43] Caller 17:  
-Is Venus.
+That is Venus?
 
 [02:34:44] Art Bell:  
 Yes, and and it is not actually moving. However, listen to me now.
