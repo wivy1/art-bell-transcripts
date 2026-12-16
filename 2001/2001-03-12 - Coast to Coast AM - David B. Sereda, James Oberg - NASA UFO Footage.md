@@ -549,7 +549,10 @@ Comets are enormous balls of ice that that travel at huge elliptical orbits arou
 They refreeze. That's right.
 
 [00:55:46] David B. Sereda:  
-So the theory is, and I ran this by Dr. Nuth. I said, could these water balls be droppings from the passing of the recent comet Hale-Bopp? And he said, no, because they've been observing these things constantly since 1985, whether a comet was passing or not. And he disagreed with Lou Frank's water hypothesis based on the fact that water could not survive getting this close to the sun in such small pockets. Which I don't know if I believe that.
+So the theory is, and I ran this by Dr. Nuth. I said, could these water balls be droppings from the passing of the recent comet Hale-Bopp? And he said, no, because they've been observing these things constantly since 1985, whether a comet was passing or not. And he disagreed with Lou Frank's water hypothesis based on the fact that water could not survive getting this close to the sun in such small pockets.
+
+[00:56:14] Art Bell:  
+Which I don't know if I believe that.
 
 [00:56:15] Art Bell:  
 I mean, it might as a as you. That's pretty good size. You're talking.
