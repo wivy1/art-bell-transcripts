@@ -1060,10 +1060,10 @@ Well, if we could measure it, then we'd know if the love that this homosexual ge
 Well, if we could measure it and be sure it was the same, then I think you would have an argument against it being evil.
 
 [01:09:43] Art Bell:  
-Aha. I don't
+Aha.
 
 [01:09:47] Rama P. Coomaraswamy:  
-Know how you go about measuring love.
+I don't know how you go about measuring love.
 
 [01:09:49] Art Bell:  
 Oh, I don't either. I don't either. There was a a movie which gave me a great line, and I will usually line somebody up for the the duck shoot by asking them. You know, when we're talking about matters of faith and things like that, I will ask them, " Do you love your mother?" Well, of course, the answer is yes, and then I I respond by prove it. Prove it. Well, you can't prove you love because you you just can't.
