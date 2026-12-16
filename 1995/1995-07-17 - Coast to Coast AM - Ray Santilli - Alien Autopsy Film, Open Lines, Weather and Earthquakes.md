@@ -1047,7 +1047,7 @@ You're still setting me up for a terrible ordeal, and well, I really did. I went
 Right.
 
 [01:15:35] Art Bell:  
-All right. So thousands come in. Right. I go to the radio station and I say, "Help!" And they say, "Why? You opened your big mouth," and they were right. I did, so you're on your own, buddy. And I was, and I was licking and a-licking and a-licking and, and kicking myself in the pants the whole time. So I don't do it anymore.
+All right. So thousands come in. Right. I go to the radio station and I say, "Help!" And they say, "Why? You opened your big mouth," and they were right. I did. "So you're on your own, buddy." And I was, and I was licking and a-licking and a-licking and, and kicking myself in the pants the whole time. So I don't do it anymore.
 
 And I, you know, I wouldn't charge $5. Then you know what I'd get? I'd get a bunch of messages saying, "Boy, are you ugly? The biggest waste of $5 I ever made." Do I need that kind of heartache?
 
