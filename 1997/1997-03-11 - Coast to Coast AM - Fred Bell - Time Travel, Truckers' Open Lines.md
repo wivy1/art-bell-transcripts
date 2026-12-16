@@ -1569,10 +1569,10 @@ Well, two hours.
 Well, that's not very much time.
 
 [01:34:34] Art Bell:  
-Well, it's a sample. In other words, I want to think about it
+Well, it's a sample. In other words, I want to think about it now.
 
 [01:34:38] Caller 8:  
-Now. Okay, I'll let you do that.
+Okay, I'll let you do that.
 
 [01:34:40] Art Bell:  
 Thank you.
@@ -2230,10 +2230,10 @@ Right.
 And one of the things that he mentioned was his definition of God, and I heard you refer that. I didn't hear him when he was on your show.
 
 [02:06:36] Art Bell:  
-It's the best I've ever heard. It
+It's the best I've ever heard.
 
 [02:06:37] Caller 15:  
-Was sure interesting. I don't know if it was the same thing I heard, but wow.
+It was sure interesting. I don't know if it was the same thing I heard, but wow.
 
 [02:06:41] Art Bell:  
 Well, all right. Let's see if it is. He essentially said that God was a lonely entity, and that in that loneliness, he finally, in effect, blew himself up, creating all that is now, and the souls, and that we are, in essence, God parts.
