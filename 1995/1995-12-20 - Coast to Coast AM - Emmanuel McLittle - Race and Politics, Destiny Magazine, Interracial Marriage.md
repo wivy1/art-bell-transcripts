@@ -63,7 +63,13 @@ A good job.
 Yeah, pretty good job. He was not around psychologically. Provided little support in terms of growing, wondering, and developing young men. Six of my brothers, and as I said earlier, I found frequent and comfortable escape watching things like Bonanza on TV that took me to another place, and and I think that was the genesis of my later years finding particular enjoyment, not doing some of the things that some of my friends would do. I enjoyed a ride eighty miles away into the country, and I enjoyed the hills and the quiet and the cow poop and the sense of serenity that I found, and it never left me. And when I was able to decide what I was going to do in terms of where I was going to live, I found a place called Selma, Oregon, that provides a similar scenery and a similar feel to what I found very comfortable at six years old.
 
 [00:08:19] Art Bell:  
-When when you were watching Bonanza? Yes. Yeah, I guess it is like country actually.
+When when you were watching Bonanza?
+
+[00:08:21] Emmanuel McLittle:  
+Yes.
+
+[00:08:22] Art Bell:  
+Yeah, I guess it is like country actually.
 
 [00:08:24] Emmanuel McLittle:  
 Yes.
@@ -176,7 +182,7 @@ Is to know what the right amount of payback is?
 All right, we will talk about reparations and payback and that kind of thing when we come back in just a moment. Emmanuel McLittle is my guest. There'll be more.
 
 [00:22:47] Art Bell:  
-My guest is Emmanuel McLittle. He is the editor in chief of Destiny Magazine, aptly named, I guess. Came from the inner city area of Detroit, and we're not going to open the phones yet. But when we do, you know what I think I'm going to do? I'm going to restrict my East of the Rockies line to the inner city area of Detroit that might be very interesting. So if that's where you are when we open the lines, everybody else hold off. And on our east of the Rockies line, I want to hear from nobody but inner city Detroit people. Hello there, we're talking to you. The number is 1-800-825-5033. That's 1-800-825-5033. A spark, something in Emmanuel that lifted him up by bootstraps. That's something well-worn phrase, I suppose, and made him decide, " I'm out of here. I'm into a different life. I'm going to educate myself. Up, up and out, as it were. We're going to explore that and some other very interesting race-related issues with Emmanuel. There's a lot of interesting stuff coming up. In the most immediate reparations, we'll talk about that and his attitude about them compared to Minister Farrakhan's, for example.
+My guest is Emmanuel McLittle. He is the editor in chief of Destiny Magazine, aptly named, I guess. Came from the inner city area of Detroit, and we're not going to open the phones yet. But when we do, you know what I think I'm going to do? I'm going to restrict my East of the Rockies line to the inner city area of Detroit that might be very interesting. So if that's where you are when we open the lines, everybody else hold off. And on our east of the Rockies line, I want to hear from nobody but inner city Detroit people. Hello there, we're talking to you. The number is 1-800-825-5033. That's 1-800-825-5033. A spark, something in Emmanuel that lifted him up by bootstraps. That's something well-worn phrase, I suppose, and made him decide, " I'm out of here. I'm into a different life. I'm going to educate myself." Up, up and out, as it were. We're going to explore that and some other very interesting race-related issues with Emmanuel. There's a lot of interesting stuff coming up. In the most immediate reparations, we'll talk about that and his attitude about them compared to Minister Farrakhan's, for example.
 
 [00:24:54] Art Bell:  
 Back now to Emmanuel McLittle, who publishes, editor-in-chief, in fact, of Destiny magazine.
@@ -227,7 +233,7 @@ I have experience.
 Yeah, but you don't understand. They'd be coming at you. I do understand from that place of anger. They'd be saying, " Well, he's a black man, maybe only in skin color. Only he's a white man now in his head."
 
 [00:29:40] Emmanuel McLittle:  
-But if I would, but if I would allow that kind of criticism to put a boulder in the road of my dreams, I would be back there with them, slapping backs and playing gin rummy. But I'm not, you see, and I say it out of no anger and malice whatsoever.
+But if I would allow that kind of criticism to put a boulder in the road of my dreams, I would be back there with them, slapping backs and playing gin rummy. But I'm not, you see, and I say it out of no anger and malice whatsoever.
 
 [00:30:01] Art Bell:  
 You're not in favor of mixed marriage, are you?
@@ -919,10 +925,10 @@ Or I,
 Or I. I'll even requalify that. What did I say that led you to believe that?
 
 [01:18:51] Emmanuel McLittle:  
-Well, what I've been hearing is challenges to the decisions that I've made, and the seeking for contrast. And I say to you, well, you're going to be shocked. Well, Emmanuel,
+Well, what I've been hearing is challenges to the decisions that I've made, and the seeking for contrast. And I say to you, well, you're going to be shocked.
 
 [01:19:06] Art Bell:  
-If you would like, if you would like me to seek out and find people who just agree with you, I can do that.
+Well, Emmanuel, if you would like, if you would like me to seek out and find people who just agree with you, I can do that.
 
 [01:19:11] Emmanuel McLittle:  
 No,
@@ -2295,7 +2301,7 @@ Well, it would be nice if the if the mentality that split our families and destr
 Correct. So, is it a generational change, not a two-year change?
 
 [02:43:57] Emmanuel McLittle:  
-No, no, it's twenty-five year change. But I don't think right. If there is a pot that you and I put our money in, you and I ought to agree mostly on where we ought to spend it. And too many people. If there is anything close to freedom in America, it has to be connected with what we do with our money. And too many people who put their money in this pot don't want it to go to where it's going. And eventually, those people have as much right to withdraw their money from where it's being used as those people who believe they have a right to receive it.
+No, no, it's 25-year change. But I don't think that's right. If there is a pot that you and I put our money in, you and I ought to agree mostly on where we ought to spend it. And too many people. If there is anything close to freedom in America, it has to be connected with what we do with our money. And too many people who put their money in this pot don't want it to go to where it's going. And eventually, those people have as much right to withdraw their money from where it's being used as those people who believe they have a right to receive it.
 
 [02:44:41] Art Bell:  
 All right, west of the Rockies, you're on the air with Emmanuel McLittle. Hi.
