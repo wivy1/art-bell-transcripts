@@ -2170,31 +2170,31 @@ Oh yes, it's incredibly tantalizing.
 [02:45:54] Art Bell:  
 East of the Rockies, you're on the air. Hello, hello there. East-
 
-[02:46:00] Caller 24 (Zelber):  
+[02:46:00] Caller 24 (Elbert):  
 Hello?
 
 [02:46:00] Art Bell:  
 East- Yes, sir. You are there.
 
-[02:46:02] Caller 24 (Zelber):  
-This is Zelber. How you doing?
+[02:46:02] Caller 24 (Elbert):  
+This is Elbert. How you doing?
 
 [02:46:03] Art Bell:  
 Okay,
 
-[02:46:04] Caller 24 (Zelber):  
+[02:46:04] Caller 24 (Elbert):  
 Am I on the air?
 
 [02:46:05] Art Bell:  
 Yes.
 
-[02:46:06] Caller 24 (Zelber):  
+[02:46:06] Caller 24 (Elbert):  
 Okay, I have a question. I was I want to have a question. I'm calling from Cleveland, WTAM 1100, Cleveland, Ohio.
 
 [02:46:12] Art Bell:  
 Yes, sir.
 
-[02:46:12] Caller 24 (Zelber):  
+[02:46:12] Caller 24 (Elbert):  
 And I have a question for your guest. Is there a possibility that we could use the moon to protect us, a base on there to divert an asteroid from hitting our Earth?
 
 [02:46:22] Art Bell:  
