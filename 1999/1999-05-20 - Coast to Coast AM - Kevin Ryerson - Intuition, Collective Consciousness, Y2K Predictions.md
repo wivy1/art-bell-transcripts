@@ -484,8 +484,11 @@ Hello.
 [01:05:42] Art Bell:  
 Hello.
 
-[01:05:42] Caller 1 (David):  
-Yes. Hello. Good evening, Mr. Ryerson. Art Bell.
+[01:05:42] Art Bell:  
+Yes, hello.
+
+[01:05:43] Caller 1 (David):  
+Good evening, Mr. Ryerson and Art Bell.
 
 [01:05:45] Art Bell:  
 Yes, sir.
