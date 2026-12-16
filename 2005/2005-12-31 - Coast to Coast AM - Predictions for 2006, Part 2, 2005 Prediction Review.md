@@ -3130,7 +3130,13 @@ It's killing me.
 Yeah.
 
 [02:15:23] Art Bell:  
-It's killing me. I've got a high definition video camera that I love. Yeah, the Sony. Yes. Uh huh.
+It's killing me. I've got a high definition video camera that I love.
+
+[02:15:28] Caller 60 (Wayne):  
+Yeah, the Sony.
+
+[02:15:29] Art Bell:  
+Yes. Uh huh.
 
 [02:15:30] Caller 60 (Wayne):  
 I was thinking I'd get one of those. What are they like? Are they nice?
