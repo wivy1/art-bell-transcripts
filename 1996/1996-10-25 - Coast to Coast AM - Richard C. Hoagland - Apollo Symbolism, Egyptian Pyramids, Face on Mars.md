@@ -680,10 +680,10 @@ Look, I'm already very, very.
 Yeah. Let's tell them what's going on. All right. There's a rumor floating around on the internet. I can certainly do it this way, which says that Zahi Hawass has been removed from Giza. That in fact Zahi Hawass is now in a different part of Egypt, and this rumor goes on. I've received it from at least ten different people trying to confirm it. That the Fox News group camera crew, along with what's his name, Richard
 
 [00:46:35] Richard C. Hoagland:  
-Borisai,
+Boris Said,
 
 [00:46:36] Art Bell:  
-Borisai, who I spoke to, is now in Egypt. That with Zahihalas out of the way, says this information, the University of Florida project is going to proceed. The opening is scheduled, will proceed. Now that may be only a rumor, and I've had I don't know how many people all week long working on trying to confirm this, and they've been unable to. And that goes for you too, correct?
+Boris Said, who I spoke to, is now in Egypt. That with Zahi Hawass out of the way, says this information, the University of Florida project is going to proceed. The opening is scheduled, will proceed. Now that may be only a rumor, and I've had I don't know how many people all week long working on trying to confirm this, and they've been unable to. And that goes for you too, correct?
 
 [00:47:01] Richard C. Hoagland:  
 Yep.
@@ -1415,7 +1415,7 @@ You begin to get the picture?
 I do.
 
 [01:37:25] Richard C. Hoagland:  
-So when I told Boris, my dear friend Boris Said, and John, not John, Joe Shore, that the fix was in because I showed them this data. You know they're on their own tonight, and they have not called me from Egypt, and it's because they are involved in something so much bigger than they ever imagined they'd be involved
+So when I told Boris, my dear friend Boris Said, and John, not John, Joe Schor, that the fix was in because I showed them this data. You know they're on their own tonight, and they have not called me from Egypt, and it's because they are involved in something so much bigger than they ever imagined they'd be involved
 
 [01:37:46] Art Bell:  
 In. Is it true that Boras Said? Can you confirm that he is in Egypt now with a with a Fox Television camera?
