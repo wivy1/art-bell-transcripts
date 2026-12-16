@@ -5354,10 +5354,10 @@ Yes, PO Box four seven five five.
 Four seven five five.
 
 [03:29:29] Art Bell:  
-Pahrump, Nevada. That's B A H R U M P Nevada. Zip code eight nine zero four one. Eight
+Pahrump, Nevada. That's P-A-H-R-U-M-P, Nevada. ZIP code 89041.
 
 [03:29:35] Caller 75:  
-Nine zero four one.
+89041.
 
 [03:29:38] Art Bell:  
 Dash.
