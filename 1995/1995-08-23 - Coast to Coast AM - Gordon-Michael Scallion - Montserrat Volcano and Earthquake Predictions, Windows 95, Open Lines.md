@@ -1973,7 +1973,7 @@ So you think you-
 Ah, good morning. From the high desert, I'm Art Bell, and it's good to be here. I'm tempted. I'm so tempted. I've got a Windows 95 line open. Windows 95 only. On my Windows 95 line, you're on the air.
 
 [02:34:49] Caller 35 (Jim):  
-Good morning, Art. This is Jim in San Francisco. KFPO.
+Good morning, Art. This is Jim in San Francisco. KSFO.
 
 [02:34:52] Art Bell:  
 Hi, Jim. How you doing?
