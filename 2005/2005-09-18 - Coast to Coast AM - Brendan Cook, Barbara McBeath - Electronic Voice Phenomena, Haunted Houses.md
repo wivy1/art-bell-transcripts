@@ -590,7 +590,7 @@ No, there was four members of the GIS and the two ladies.
 It ran away. That's of course another very troubling thing about EVP in general. There are so many children's voices by, in just sheer numbers. Well, what are the numbers, folks? What percentage of EVPs are or appear to be children?
 
 [01:04:03] Barbara McBeath:  
-I would say that at least eighty percent that we get are children.
+I would say that at least 80% that we get are children.
 
 [01:04:07] Art Bell:  
 Yeah,
@@ -1703,7 +1703,7 @@ I also thought that there was a possibility that there was two voices in that.
 Oh, I hadn't thought about that. These are all different ways to look at these sounds. That one was not clear to me, but again, there was more to it than just "you hate me." I don't know if that's right at all, but hey, I understand. You guys have to assign something to them when you bring them to the table for the radio program. So there you are. Frequently after these shows, do you get a lot of emails with people saying, "No, no, no," it said, "It said so and so."
 
 [02:07:09] Brendan Cook:  
-Yes, that is probably seventy percent of our email.
+Yes, that is probably 70% of our email.
 
 [02:07:12] Art Bell:  
 I bet you, because I get a lot in fast blast here. As we go along, people are saying, "Oh no, no, no!" Here's what it said, and they got something completely different out of it.
@@ -1904,7 +1904,7 @@ And that's true. Yes, definitely.
 A big, big question that we've had. I mean, how many, how often do you get these? What we call in radio doubles.
 
 [02:16:39] Brendan Cook:  
-You know, I it's hard. I would say probably fifty percent, but
+You know, I it's hard. I would say probably 50%, but
 
 [02:16:48] Art Bell:  
 See that really goes then to the theory that it's not a contemporary interaction, but it's just a sort of a glimpse at two worlds, and you're catching little bits of what's coming from another world, and half the time, by your own admission, it collides with something you're saying
