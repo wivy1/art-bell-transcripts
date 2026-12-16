@@ -1273,7 +1273,7 @@ Certainly possible.
 Yeah, somewhere in between that area.
 
 [01:06:08] Art Bell:  
-All right, I've got it down, and I particularly appreciate the fact that you're listening to our hometown station here. That'd be the one that Ramona and myself own, called KNYE. And by the way, for those who are always wondering, KNY or KNYE stands for Nye County, which is the I think the second or third largest county in the U.S. and the one in which we have KNYE. International line, you're on the air. Hi.
+All right, I've got it down, and I particularly appreciate the fact that you're listening to our hometown station here. That'd be the one that Ramona and myself own, called KNYE. And by the way, for those who are always wondering, K-Nye, or KNYE, stands for Nye County, which is the I think the second or third largest county in the U.S. and the one in which we have KNYE. International line, you're on the air. Hi.
 
 [01:06:36] Caller 26:  
 Yeah. Good. Good morning.
