@@ -457,13 +457,13 @@ Okay.
 [01:09:13] Boyd Bushman (recording):  
 Possibly because you because I knew you were coming, I again called a friend of mine who was a Navy doctor during the same time period we're talking about. Slightly after that, and he all of a sudden was healing a pilot, a person who had been pilot, and he began to tell him a story, and he basically said, "One day I was up in one of the faster airplanes that we had, and I had something that was a spherical object that was ahead of me, and I called back and I said, Are there any friendlies over here? He actually took off from a Texas location. He had headed off that way and towards New Mexico, and he said they said, Well, no, there's no friendlies here. And said not only that, but he's accelerating away from me, and yet I have the fastest airplane that's been designed. And therefore it can't be one of us. Well, and he said, Well, they said, Well, you have the weapon on board. It was a new design, and he said, "Go on ahead and shoot it down," and so he did.
 
-[01:10:34] David B. Sereda:  
+[01:10:34] David B. Sereda (recording):  
 He shot down the Roswell craft. You know who did it?
 
 [01:10:39] Boyd Bushman (recording):  
 He said, "Don't tell, don't give the people my name, nor, nor, nor." And you know the nor, nor, you certainly. He shot it down. He's a very dear. The doc.
 
-[01:10:49] David B. Sereda:  
+[01:10:49] David B. Sereda (recording):  
 With what kind of a weapon?
 
 [01:10:51] Boyd Bushman (recording):  
