@@ -736,25 +736,25 @@ This was recorded by Jenny, and you will hear Jenny say, " We had a person there
 [00:59:54] Art Bell:  
 Oh, by an old woman yet, huh? All right, here we go.
 
-[00:59:57] Jenny:  
+[00:59:57] Jenny (recording):  
 Can we go [unclear: look for that grave]?
 
-[00:59:59] Unknown Speaker 5:  
+[00:59:59] Unknown Speaker 5 (recording):  
 Yeah.
 
-[01:00:02] Unknown Speaker 6:  
+[01:00:02] Unknown Speaker 6 (recording):  
 [unclear] [unclear] [unclear]
 
 [01:00:07] Art Bell:  
 Oh God, that does that does sound like a decrepit old voice. I'm doing these twice. They're doing them three times, and I'm doing them twice just because I want to hear myself. Listen.
 
-[01:00:18] Jenny:  
+[01:00:18] Jenny (recording):  
 Can we go [unclear: look for that grave]?
 
-[01:00:20] Unknown Speaker 5:  
+[01:00:20] Unknown Speaker 5 (recording):  
 Yeah.
 
-[01:00:22] Unknown Speaker 6:  
+[01:00:22] Unknown Speaker 6 (recording):  
 [unclear] [unclear] [unclear]
 
 [01:00:27] Art Bell:  
@@ -1495,7 +1495,7 @@ Hit him in the hide.
 [01:36:31] Art Bell:  
 All right, here it comes.
 
-[01:36:33] Roger:  
+[01:36:33] Roger (recording):  
 Room for you guys to make claim.
 
 [01:36:41] Art Bell:  
@@ -1609,13 +1609,13 @@ This was recorded by Roger in the prison. Oh, excuse me. This was recorded at th
 [01:41:56] Art Bell:  
 My quarters, as in my place, right? Okay.
 
-[01:41:59] Barry:  
+[01:41:59] Barry (recording):  
 Can we go down can go down there?
 
 [01:42:08] Art Bell:  
 Yeah. Oh yeah, that's a that's very very clear.
 
-[01:42:10] Barry:  
+[01:42:10] Barry (recording):  
 Can we can go down there?
 
 [01:42:20] Roger:  
