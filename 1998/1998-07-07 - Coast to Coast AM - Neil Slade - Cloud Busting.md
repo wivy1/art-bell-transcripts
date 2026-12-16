@@ -1865,7 +1865,7 @@ Yes,
 We have heavy coverage there. How do they participate?
 
 [02:10:52] Neil Slade:  
-They will do exactly the same things. Okay, they will have to turn towards Florida because they are in Florida. Okay, they just need to visualize it. They need to remind themselves, and this is
+They will do exactly the same things. Okay, they won't have to turn towards Florida because they are in Florida. Okay, they just need to visualize it. They need to remind themselves, and this is
 
 [02:11:05] Art Bell:  
 Well. Yeah, but they're in Northeast Florida. So what I'm saying is, if they're actually in the hardly affected area right now, do they concentrate more or less vertically?
