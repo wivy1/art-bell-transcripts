@@ -1862,10 +1862,10 @@ And I made him really mad because I was yelling or something, and he said, "I kn
 You know that's not all that bad, actually.
 
 [02:17:28] Dannion Brinkley:  
-Well, but you know, this shows that I irritate the life out of my friends, and I don't really mean to. But in the course of bringing this center into play, in the end of life, I could find that place that could make a difference in end of life care. Now the centers came from a spiritual world, and I brought it back, and I've been saying this over and over. My father will back it up, and everybody who knows me is the same stuff I've talked about. Yeah,
+Well, but you know, this shows that I irritate the life out of my friends, and I don't really mean to. But in the course of bringing this center into play, in the end of life, I could find that place that could make a difference in end of life care. Now the centers came from a spiritual world, and I brought it back, and I've been saying this over and over. My father will back it up, and everybody who knows me is the same stuff I've talked about.
 
 [02:17:55] Art Bell:  
-With a big exasperated sigh, I'm sure.
+Yeah, with a big exasperated sigh, I'm sure.
 
 [02:17:58] Dannion Brinkley:  
 Oh God, even you! Look how often you have to hear it.
