@@ -625,8 +625,11 @@ Well, you certainly would think, with the history of that Japan has at the end o
 [01:02:44] Peter Hadfield:  
 Certainly. Yeah.
 
-[01:02:45] Art Bell:  
-Well, I remember well because I was up all night reporting on it myself, and trying to get information was extremely difficult. And what were they telling you?
+[01:02:45] Peter Hadfield:  
+Well, I remember well because I was up all night reporting on it myself, and trying to get information was extremely difficult.
+
+[01:02:54] Art Bell:  
+And what were they telling you?
 
 [01:02:56] Peter Hadfield:  
 Well, we were getting this in dribs and drabs. You know, it was coming in bits and pieces at first. That there was an accident, but there was nothing to worry about. That it had all calmed down. And I forget the chronology now. I started. I was reporting on this from three o'clock in the afternoon when it first started, right through till eight o'clock the following morning. And I got an hour's break, and then I was. I kept going till noon, and and so the whole kind of chronology has blurred in my mind. But I do remember that nothing was really taken seriously until the evening, at about nine o'clock in the evening, eight hours after the accident happened, when the prime minister admitted, " Yeah, we have a problem," and they decided to call for American help. And but prior to that, they had been saying that the whole thing was under control, and the you know they were going to put this thing out very soon.
