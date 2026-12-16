@@ -757,13 +757,13 @@ Oh, Hello, Art.
 How are you?
 
 [00:46:31] Caller 4:  
-Very good. Yeah, I'm calling from Talmadge, Ohio.
+Very good. Yeah, I'm calling from Tallmadge, Ohio.
 
 [00:46:35] Art Bell:  
-Oh, Talmadge, Ohio.
+Oh, Tallmadge, Ohio.
 
 [00:46:37] Caller 4:  
-Talmadge, Ohio. Yeah, little suburb between Cleveland and somewhere else.
+Tallmadge, Ohio. Yeah, little suburb between Cleveland and somewhere else.
 
 [00:46:42] Art Bell:  
 Oh, very good. Cleveland and the cows. All right.
