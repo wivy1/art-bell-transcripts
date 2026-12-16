@@ -356,7 +356,7 @@ You know, they could have more than we have, and we probably will see this happe
 Okay, listen, we're out of time. We'll do a whole show in the near future. You've got something you want to plug? Do it quick.
 
 [00:39:49] James Gilliland:  
-Well, I want people to check out `www.eceti.org`. Check out the Science, Spirit, and Mind Conference, the World Transformation Conference. It's on July 6th through 8th, and also too to check out the trailer of the new movie Contact Has Begun with James Gilliland. His story, and it's a wonderful new film that's going to be hitting theaters soon, and it's going to be out in DVD.
+Well, I want people to check out `www.eceti.org`. Check out the Science, Spirit, and Mind Conference, the World Transformation Conference. It's on July 6th through 8th, and also too to check out the trailer of the new movie *Contact Has Begun... with James Gilliland, His Story*, and it's a wonderful new film that's going to be hitting theaters soon, and it's going to be out in DVD.
 
 [00:40:15] Art Bell:  
 Okay, buddy.
