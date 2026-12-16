@@ -616,28 +616,28 @@ Yeah, I heard that.
 [00:37:32] Caller 9 (Kate):  
 I'll continue. So, did you really see something?
 
-[00:37:36] Kreskin:  
+[00:37:36] Kreskin (recording):  
 It's all in your mind. No. And actually, what we were doing-were you at the?
 
-[00:37:41] Caller 9 (Kate):  
+[00:37:41] Caller 9 (Kate) (recording):  
 I was there.
 
-[00:37:43] Kreskin:  
+[00:37:43] Kreskin (recording):  
 When I said that we were, I was showing a technique that could be used by enemies. Enemies. It had nothing to do with physical. It had to do with.
 
-[00:37:52] Caller 9 (Kate):  
+[00:37:52] Caller 9 (Kate) (recording):  
 Doesn't make you feel bad at all that a lady just spent $600 to come down here from Seattle, Washington, on her own money.
 
-[00:37:58] Kreskin:  
+[00:37:58] Kreskin (recording):  
 Why did they want to do that?
 
-[00:38:00] Caller 9 (Kate):  
+[00:38:00] Caller 9 (Kate) (recording):  
 No, no. But you made the people believe that it would be able to be seen anywhere
 
-[00:38:04] Kreskin:  
+[00:38:04] Kreskin (recording):  
 Inside the tunnel.
 
-[00:38:05] Caller 9 (Kate):  
+[00:38:05] Caller 9 (Kate) (recording):  
 Yes, you did. I heard you say that, sir. I was there Monday, May. How's that?
 
 [00:38:09] Art Bell:  
