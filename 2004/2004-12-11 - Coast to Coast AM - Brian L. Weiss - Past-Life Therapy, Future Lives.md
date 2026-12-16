@@ -1225,7 +1225,7 @@ I think so. And we also have free will. We can accelerate that. We can bring it 
 Uh huh. Well, I guess it's going to happen one way or the other, right? So -
 
 [02:03:43] Brian L. Weiss:  
-I think so. I don't want this to sound like fact. This is just my research in giving with individuals and with several thousand people, progressing them in groups and giving them questionnaires. But just the sheer consensus is telling me that we're headed in that direction.
+I think so. I don't want this to sound like fact. This is just my research with individuals and with several thousand people, progressing them in groups and giving them questionnaires. But just the sheer consensus is telling me that we're headed in that direction.
 
 [02:04:02] Art Bell:  
 Well, in a sense, when you take somebody to a future life, and I'm curious how you do that, but when you take somebody to a future life, gee, you're sort of traveling in - you are time traveling.
@@ -1522,7 +1522,7 @@ Morning.
 Yes, I have a question. It kind of has to deal with me, but have you ever had the phenomena of somebody looping through and having knowing of like the future from six months to maybe like you'll get an accident or you'll know what's going to happen, and they loop through and they like they've been through this whole process once?
 
 [02:36:30] Brian L. Weiss:  
-I've had people having precognitive dreams and precognitive flashes where they see things or know things that are going to happen in the future six months a year. Often they're accidents or things like that. It's kind of an early warning system or early detection doesn't cause it. I'm not sure what you mean by looping through.
+I've had people having precognitive dreams and precognitive flashes where they see things or know things that are going to happen in the future, six months, a year. Often they're accidents or things like that. It's kind of an early warning system or early detection. It doesn't cause it. I'm not sure what you mean by looping through.
 
 [02:36:49] Caller 14:  
 Well, my looping is by going through my whole life more than one time. This, like talking to you right now, or watching the TV, or you know things like that. Like I've been, I've had a couple of inventions. I've been like the DLP lighting system and TV screens, and also the three screens in churches. I started all that stuff years ago, and I just have these intuitions, but I also have this real strong feeling that I've been through this whole thing more than once, exactly as it is.
