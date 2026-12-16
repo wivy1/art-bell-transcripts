@@ -2611,14 +2611,11 @@ Okay, a couple of very diverse questions. First, Jackie Gleason, the late comedi
 [02:17:51] Unknown Speaker 24:  
 Yes.
 
-[02:17:52] Art Bell:  
-He
-
 [02:17:53] Caller 25 (Ed):  
-Was very interested in UFOs, and I wonder if you ever heard the story that he actually saw the bodies of ETs.
+He was very interested in UFOs, and I wonder if you ever heard the story that he actually saw the bodies of ETs.
 
 [02:18:00] Art Bell:  
-That rumor floating around.
+There is that rumor floating around.
 
 [02:18:02] Caller 25 (Ed):  
 Yeah, he was a friend of President Nixon, and he asked Nixon to see the bodies. And I I just heard vaguely a little bit about, and I wonder, you know. No,
