@@ -628,7 +628,7 @@ I think it really just started from a quest for the truth, just wanting to know 
 Oh yes.
 
 [00:40:38] Claude Swanson:  
-Where he would go into you know the basement of a shielded room at Stanford, and in his mind could go out and examine secret Russian facilities and draw detailed sketches. And I said, wait a minute, this is impossible by our current science. But what I was hearing was I couldn't dismiss the information, so I knew that there was something that my education had overlooked.
+Where he would go into you know the basement of a shielded room at Stanford, and in his mind could go out and examine secret Russian facilities and draw detailed sketches. And I said, "Wait a minute, this is impossible by our current science." But what I was hearing was I couldn't dismiss the information, so I knew that there was something that my education had overlooked.
 
 [00:41:03] Art Bell:  
 Well, I would assume the first thing you did was verify that this really was being done. Did you do that?
