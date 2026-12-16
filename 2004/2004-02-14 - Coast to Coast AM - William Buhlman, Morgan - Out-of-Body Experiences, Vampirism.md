@@ -3271,7 +3271,7 @@ I think it would. I think there'd be all kinds of benefits, but I couldn't. I ha
 They wouldn't go for it.
 
 [02:44:56] William Buhlman:  
-It's weird because there is a very narrow minded on this whole subject. You know, it's the old. It's still the old philosophy. If you can't, you know, see it and feel it,
+It's weird because there is a very narrow-minded take on this whole subject. You know, it's the old. It's still the old philosophy. If you can't, you know, see it and feel it,
 
 [02:45:06] Caller 15:  
 Yeah,
