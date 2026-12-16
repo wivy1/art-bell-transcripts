@@ -1934,7 +1934,7 @@ From the area of 51, this is Dark Matter with Art Bell. To join the show, please
 We are doing unscreened open lines, which means exactly what it sounds like. They're just ringing, and I'm just picking them up like this. You're on the air. This is Dark Matter. Hi. No, just Art Bell.
 
 [03:22:15] Caller 19:  
-This is Art Bell.
+This is Art Bell?
 
 [03:22:18] Art Bell:  
 It is.
