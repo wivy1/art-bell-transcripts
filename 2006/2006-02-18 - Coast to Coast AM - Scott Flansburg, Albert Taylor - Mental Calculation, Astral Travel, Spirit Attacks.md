@@ -2695,7 +2695,7 @@ So when you're in that state of consciousness, that's when they can reach us, an
 Albert, we're out of time, buddy. We are out of time. What a program! We're going to do this again, of course. In the meantime, you would like people to go to your website, right?
 
 [02:28:27] Albert Taylor:  
-Right. Yes. It's `www.T-H-E-P-R-I` dot com, `thepri.com`. That's our paranormal website and of course they can always go to `alberttaylor.com`.
+Right. Yes. It's www dot T-H-E-P-R-I dot com, `thepri.com`. That's our paranormal website and of course they can always go to `alberttaylor.com`.
 
 [02:28:40] Art Bell:  
 Okay, got it. Take care. Have a good night.
