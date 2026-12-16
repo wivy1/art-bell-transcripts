@@ -2472,37 +2472,37 @@ I do not know the technology. It's not. It's an extremely simple procedure to do
 [01:53:35] Art Bell:  
 Yeah, that's exactly what I thought. I'll tell you what I want to do. I want to thank you for the call. I want to play that segment for my audience. It occurred not very long ago, and you'll hear. Listen to the tone of this guy's voice. Listen very carefully to the tone of his voice, and then at the end of the call, we went off. I mean, we went off the air. 400 affiliates gone, like that. That's the truth. At the end of this call, and you tell me about that timing. Now listen very carefully. Up at the network, go ahead and roll that call. On my Area 51 line, you're on the air. Hello.
 
-[01:54:16] Caller 21:  
+[01:54:16] Caller 21 (recording, aired 1997-09-11):  
 Hello, Art.
 
-[01:54:17] Art Bell:  
+[01:54:17] Art Bell (recording, aired 1997-09-11):  
 Yes.
 
-[01:54:17] Caller 21:  
+[01:54:17] Caller 21 (recording, aired 1997-09-11):  
 Hi. I don't have a whole lot of time.
 
-[01:54:23] Art Bell:  
+[01:54:23] Art Bell (recording, aired 1997-09-11):  
 Well, look. Let's begin by finding out whether you're using this line properly or not.
 
-[01:54:29] Caller 21:  
+[01:54:29] Caller 21 (recording, aired 1997-09-11):  
 Area 51.
 
-[01:54:30] Art Bell:  
+[01:54:30] Art Bell (recording, aired 1997-09-11):  
 Yeah, that's right. Were you an employee or are you now?
 
-[01:54:32] Caller 21:  
+[01:54:32] Caller 21 (recording, aired 1997-09-11):  
 I a former employee. Former employee. I was let go on a medical discharge about a week ago, and I've kind of been running across the country. Oh man, I don't know where to start. They're-they're-they're going to-they'll triangulate on this position really, really soon.
 
-[01:54:55] Art Bell:  
+[01:54:55] Art Bell (recording, aired 1997-09-11):  
 So you can't spend a lot of time on the phone. So give us something quick.
 
-[01:54:58] Caller 21:  
+[01:54:58] Caller 21 (recording, aired 1997-09-11):  
 Okay. Okay. What we're thinking of as aliens are they're extra dimensional beings that an earlier precursor of the space program made contact with. They are not what they claim to be. They have infiltrated a lot of aspects of the military establishment, particularly the Area 51, the disasters that are coming. They, the military. I'm sorry, the government knows about them, and there's a lot of safe areas in this world that they could begin moving the population to now. Art,
 
-[01:55:55] Art Bell:  
+[01:55:55] Art Bell (recording, aired 1997-09-11):  
 But they're not doing. They're not doing anything.
 
-[01:55:57] Caller 21:  
+[01:55:57] Caller 21 (recording, aired 1997-09-11):  
 They are not. They want the major population centers wiped out, so that the few that are left will be more easily controllable.
 
 [01:56:13] Art Bell:  
