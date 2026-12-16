@@ -2306,7 +2306,7 @@ That's great. I just wanted to give a plug to your new YouTube channel.
 Oh. I do have a new. The things you're going to see on that channel, I'm telling you. I hope you don't blush.
 
 [01:56:11] Caller 29 (Jazmunda):  
-It's `YouTube.com/c/ArtBell`. ArtBell51.
+It's `youtube.com/c/ArtBell51`.
 
 [01:56:17] Art Bell:  
 You think people really going to remember that?
