@@ -712,10 +712,10 @@ The Pope hit the right note when he said that there really has to be a regenerat
 [00:57:02] Jason Walker:  
 Officials have been negotiating for an end to the standoff at the Church of the Nativity. Both sides say progress has been made. Governors of western states asking the federal government for more money to help fight wildfires this year. More than eight and a half million acres burned two years ago, costing taxpayers more than a billion. Citing homesickness for Texas, White House counselor Karen Hughes stepping down. She has worked for President Bush since his days as governor. This is USA Radio News.
 
-A Democratic lawmaker is seeking to overturn his conviction on corruption and bribery charges. USA's John Decker explains.
+A Democratic lawmaker is seeking to overturn his conviction on corruption and bribery charges. USA's Jon Decker explains.
 
-[00:58:08] John Decker:  
-Ohio Congressman James Traficant was convicted April 11th of taking bribes and kickbacks from businessmen and his own staff. But in a motion filed late Monday in U.S. District Court, Traficant said the verdict should be overturned and a new trial convened because of errors by a U.S. District Judge. The judge prevented several of Traficant's witnesses from testifying because they were providing secondhand accounts. Traficant also said the judge violated his rights when she asked him in front of the jury whether he would take the stand, which he didn't. Sentencing for Traficant is scheduled for June 27th. John Decker, USA Radio News, Washington.
+[00:58:08] Jon Decker:  
+Ohio Congressman James Traficant was convicted April 11th of taking bribes and kickbacks from businessmen and his own staff. But in a motion filed late Monday in U.S. District Court, Traficant said the verdict should be overturned and a new trial convened because of errors by a U.S. District Judge. The judge prevented several of Traficant's witnesses from testifying because they were providing secondhand accounts. Traficant also said the judge violated his rights when she asked him in front of the jury whether he would take the stand, which he didn't. Sentencing for Traficant is scheduled for June 27th. Jon Decker, USA Radio News, Washington.
 
 [00:58:43] Jason Walker:  
 Another losing day on Wall Street Tuesday. The Dow was off 47 points. Active trading on the tech side. The Nasdaq fell 28 points. Jason Walker with news on the USA Radio Network.
@@ -1335,10 +1335,10 @@ You take it into a confined area, a shopping mall, or take it into a stadium or 
 [01:55:16] Jason Walker:  
 Israel says it will not allow a United Nations fact-finding team into the Jenin refugee camp in the West Bank unless it includes military and terrorism experts. This is USA Radio News.
 
-Republicans are accusing the Democrats of stealing one of their party slogans. More on that story from USA's John Decker.
+Republicans are accusing the Democrats of stealing one of their party slogans. More on that story from USA's Jon Decker.
 
-[01:56:37] John Decker:  
-At his weekly news conference, House Majority Leader Dick Armey showed up with photographs dating back to 1999 that showed his party using the slogan "Securing America's Future" to promote its agenda on matters from tax relief to education. Armey noted that Democrats had started using the same slogan as they opposed the Republican proposals and promote election year measures of their own. Armey and other Republicans plan an event Wednesday to make the case again that the catchy line is a GOP slogan. John Decker, USA Radio News, Washington.
+[01:56:37] Jon Decker:  
+At his weekly news conference, House Majority Leader Dick Armey showed up with photographs dating back to 1999 that showed his party using the slogan "Securing America's Future" to promote its agenda on matters from tax relief to education. Armey noted that Democrats had started using the same slogan as they opposed the Republican proposals and promote election year measures of their own. Armey and other Republicans plan an event Wednesday to make the case again that the catchy line is a GOP slogan. Jon Decker, USA Radio News, Washington.
 
 [01:57:09] Jason Walker:  
 Experts say this could be one of the worst fire seasons in years. Already this season, 283 wildfires have burned more than 7,000 acres in Colorado alone, and other Western states, including Utah and Montana, now reporting similar figures. This is USA Radio News.
@@ -2947,10 +2947,10 @@ United Airlines is the first U.S. airline to take the step of training its pilot
 [03:57:07] Jason Walker:  
 Possible trouble for Boeing, the company facing fines from the FAA for using substandard parts on certain aircraft. Struggling economy now beginning to take its toll on AOL Time Warner. The company's quarterly loss expected to exceed fifty-three billion dollars. This is USA Radio News.
 
-U.S. and EU officials locking horns over global warming. That story from USA's John Decker.
+U.S. and EU officials locking horns over global warming. That story from USA's Jon Decker.
 
-[03:58:06] John Decker:  
-Despite the wide disagreement on both sides, the U.S. and the European Union did agree to try to create working groups by June that would discuss areas of common interest, including renewable fuels. Along with China, the U.S. is one of the world's largest emitter of so-called greenhouse gases, mostly from utilities and factories. Last year, the Bush administration announced the U.S. would not participate in the Kyoto Treaty, an international attempt to limit greenhouse gases. The president said the treaty would be costly to the American economy, a position which angered the EU. John Decker, USA Radio News, Washington.
+[03:58:06] Jon Decker:  
+Despite the wide disagreement on both sides, the U.S. and the European Union did agree to try to create working groups by June that would discuss areas of common interest, including renewable fuels. Along with China, the U.S. is one of the world's largest emitter of so-called greenhouse gases, mostly from utilities and factories. Last year, the Bush administration announced the U.S. would not participate in the Kyoto Treaty, an international attempt to limit greenhouse gases. The president said the treaty would be costly to the American economy, a position which angered the EU. Jon Decker, USA Radio News, Washington.
 
 [03:58:41] Jason Walker:  
 President Bush losing a top member of his team. Advisor Karen Hughes says she and her family are homesick and they plan to soon return to Austin, Texas. Jason Walker with news on the USA Radio Network.
