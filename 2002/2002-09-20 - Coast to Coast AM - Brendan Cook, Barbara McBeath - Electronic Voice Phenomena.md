@@ -829,13 +829,13 @@ He has visually seen a small child and also a man in the house. And in fact, his
 [00:58:11] Art Bell:  
 All right, here it comes. You're going to hear Brendan's voice first. Will you talk with me? And then you will hear something from the other side.
 
-[00:58:19] EVP recording:  
+[00:58:19] Brendan Cook (recording):  
 Will you talk with me?
 
 [00:58:29] Art Bell:  
 Now, to me, that clearly sounds like father. I mean, that's not real hard to make out. I'll do it again so everybody can hear it. But it sounds very clearly like father to me. Listen very carefully now, folks.
 
-[00:58:44] EVP recording:  
+[00:58:44] Brendan Cook (recording):  
 Will you talk with me?
 
 [00:58:53] Art Bell:  
@@ -1951,7 +1951,7 @@ Yeah, I hear choo choo, but Barbara hears big deal.
 [02:07:19] Art Bell:  
 Let's see what we hear
 
-[02:07:20] EVP recording:  
+[02:07:20] Brendan Cook (recording):  
 About every cemetery in northern Utah.
 
 [02:07:30] Art Bell:  
@@ -1963,7 +1963,7 @@ I think it's he's saying big deal.
 [02:07:35] Art Bell:  
 Big deal. Let me try listening for it that way.
 
-[02:07:37] EVP recording:  
+[02:07:37] Brendan Cook (recording):  
 About every cemetery in northern Utah.
 
 [02:07:45] Art Bell:  
