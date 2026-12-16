@@ -32,7 +32,7 @@ It is very difficult, Art, because you now are experiencing what for the last 16
 All right, how much can you how much can you tell us about the scientist? He's well credentialed, who examined this possible wreckage.
 
 [00:02:06] Linda Moulton Howe:  
-Yes, and he is in a major Western university. He has been helping me and several other investigators in several aspects of the phenomena for about seven years. His work is extremely good, well done, and he has been looking at the alleged Roswell UFO crash artifacts that you received last month.
+Yes, and he is in a major Midwestern university. He has been helping me and several other investigators in several aspects of the phenomena for about seven years. His work is extremely good, well done, and he has been looking at the alleged Roswell UFO crash artifacts that you received last month.
 
 [00:02:30] Art Bell:  
 All right, can you can you before we get to that, tell us what kind of tests were done on the material?
@@ -157,13 +157,13 @@ And that's what it has to get on the inside to cut through a whole piece. Right.
 [00:19:46] Unknown Speaker 3:  
 The
 
-[00:19:50] Unknown Speaker 4:  
+[00:19:50] Charlie Maak:  
 The means by which it was punched, the tooling would have to be in order to hold up to the same volume of material punched out, which of course is not unusual. Okay. It would not be that way.
 
 [00:20:08] Linda Moulton Howe:  
 So it is not normal for scrap aluminum punch-out material that's thrown away to end up looking identical, being exactly the same size and weighing exactly the same.
 
-[00:20:25] Unknown Speaker 5:  
+[00:20:25] Unknown Speaker 4:  
 Right.
 
 [00:20:27] Linda Moulton Howe:  
