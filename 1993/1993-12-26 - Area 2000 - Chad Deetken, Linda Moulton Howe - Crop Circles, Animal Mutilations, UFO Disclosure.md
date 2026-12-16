@@ -784,7 +784,7 @@ Well, the comment I'd like to make is, um, is that, uh, you know, the eyewitness
 You see a relationship there. All right, caller, thank you, Chad. What about that? There is a connection between the two phenomena. A kind of a very still atmosphere just before the event.
 
 [01:24:43] Chad Deetken:  
-Yes, exactly, and looking at all the facts, are most of us would have to say that the UFO connection is probably the strongest, even though we don't have any absolute evidence. Nothing points to more to anything else like UFOs.
+Yes, exactly, and looking at all the facts, Art, most of us would have to say that the UFO connection is probably the strongest, even though we don't have any absolute evidence. Nothing points more to anything else like UFOs.
 
 [01:25:02] Art Bell:  
 So while it is a loose connection, according to your own words earlier, it is nevertheless the best connection.
