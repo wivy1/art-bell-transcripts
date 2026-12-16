@@ -2487,7 +2487,7 @@ You're breaking up.
 And say I was listening. Dead air.
 
 [02:19:45] Art Bell:  
-No buffered air. Actually, you're breaking up a little bit, but again, it's-it's really good to have you on the air. And how much power does your station run?
+No buffered air. Actually, you're breaking up a little bit, but again, it's really good to have you on the air. And how much power does your station run?
 
 [02:19:56] Caller 35:  
 We are out of Lebanon, Tennessee.
