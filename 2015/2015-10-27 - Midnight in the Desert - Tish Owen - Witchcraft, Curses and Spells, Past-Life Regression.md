@@ -684,10 +684,10 @@ Yeah, we had a permit for it.
 A lot of people have disappeared in national parks, you know that.
 
 [00:41:30] Tish Owen:  
-Well, it was a Nashville park. It-
+Well, it was a Nashville park. It wasn't a national…
 
 [00:41:32] Art Bell:  
-Was a Nashville park, okay.
+It was a Nashville park, okay.
 
 [00:41:34] Tish Owen:  
 Yeah, and so it was. So we scared the rangers, and they came locked and loaded. So it was a rather interesting evening.
