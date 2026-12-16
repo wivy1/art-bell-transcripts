@@ -164,7 +164,7 @@ Yeah, I should really should have. But yeah, it was really amazing. It was so st
 Well, they're up there. I've had my own personal sighting, as most of you well know, and so they certainly are there. Great, big, gigantic triangular craft that are powered by well, we don't know, do we? Something that apparently defies gravity because there's no sound, there's no apparent propulsion system, nor are they going fast enough to traditionally, at least temporarily, escape gravity with the aerodynamic principles we're all well aware of. So, what the hell are they? On the wild card line, you are on the air. Hello.
 
 [00:30:14] Caller 4 (Mary Michael):  
-Hello, Ard.
+Hello, Art.
 
 [00:30:15] Art Bell:  
 Yes.
