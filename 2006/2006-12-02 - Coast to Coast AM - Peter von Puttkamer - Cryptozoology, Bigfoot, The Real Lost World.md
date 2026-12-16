@@ -598,11 +598,8 @@ All right, you you look. You just said something. We have to follow up right awa
 [01:29:48] Peter von Puttkamer:  
 Well, we of course you know as we as I said we we were we're looking for very very huge creatures as were the original explorers. I mean, they went there. Yes, they went there to gather plants. They went there to mark the boundaries. But they also were looking and expecting dinosaur-like creatures when they got to the top. When we got to the top, what we found was one of the most amazing landscapes on the planet. It was described by the explorers as a fantasy land. It's like a set from Star Trek. There's windswept geological formations that look like predatory dinosaurs, among other things, incredible creatures and shapes, and as you even as you you scale, and all the time as you're climbing up, the Indians are telling you, you know, if you're if you're talking, I'm a director and I'm yelling at my crew or something, and and they're going, you know, the the native people are getting upset because you're upsetting the spirits on this mountain, and they don't. And
 
-[01:31:03] Unknown Speaker 2:  
-And
-
-[01:31:04] Art Bell:  
-Again, so the audience understands. Yeah. When you say the top, you're talking about an elevation of nine thousand plus feet.
+[01:31:03] Art Bell:  
+And again, so the audience understands. Yeah. When you say the top, you're talking about an elevation of nine thousand plus feet.
 
 [01:31:11] Peter von Puttkamer:  
 That's right.
@@ -762,7 +759,7 @@ And what we figured out, and Hazel figured out, is that what we're seeing are th
 [01:45:58] Art Bell:  
 No, that's weird.
 
-[01:45:59] Unknown Speaker 3:  
+[01:45:59] Art Bell:  
 Growing,
 
 [01:46:01] Art Bell:  
