@@ -296,10 +296,10 @@ We waited for about three minutes outside, just watching and waiting and shaking
 Boy, I hear that. Listen, what was it like between the two of you? I really like to ask this because my wife and I went through it. And so, what was it like between the two of you after all this happened? Obviously, at some point you went back inside and you sat down and talked about it.
 
 [00:12:28] Debby:  
-Well, we first off, we're going. We were. We were still standing outside, and we kept asking, " What do we do?
+Well, we first off, we're going. We were. We were still standing outside, and we kept asking, "What do we do?"
 
 [00:12:35] Jen:  
-What are we going to do?" And we kept saying over and over again, " Oh my gosh! Oh my gosh!" That was our most common statement between the two of us, and commenting on what is it trying to eliminate the possibilities of searchlight, of airplanes, of everything else as they kept flying over.
+"What are we going to do?" And we kept saying over and over again, " Oh my gosh! Oh my gosh!" That was our most common statement between the two of us, and commenting on what is it trying to eliminate the possibilities of searchlight, of airplanes, of everything else as they kept flying over.
 
 [00:13:00] Art Bell:  
 It's good that you sat there and went through that deductive reasoning.
@@ -1292,7 +1292,7 @@ Set, and I'm being honest, and set on the bed. Yes. No, when somebody sits on th
 Yes, yes,
 
 [01:15:46] Caller 8:  
-I scream, and it wasn't like a girl scream. I yelled Angie, and I guess a minute or two after I yelled that two or three times, she come rushing in and opened the door, and she's like, " What's the matter with you?" And I said, " Somebody just whispered John in my ear, and that was her dad's name." Okay, all that was just that was the biggest thing that happened to me. And then after that night, I also started seeing the little shadows on the my days off when I'd be up late at night from working third, and I couldn't sleep at night. I'd constantly see him. Weird things were happening. The microwave oven in the kitchen would start would come on and start running for no reason. And you know my father would say, " Oh well, it's just microwave it. Who knows? Electrical problems could cause that, or whatever. Nobody wanted to listen to us, and it would get cold, and I started seeing the shadows. The kids kept complaining of it. We Angie had said that the bed would tremble on her. I felt it several times. This all went on for almost a year without stopping. To the point where we had a friend over who was staying with us at the time. She went back to where she was living because she said she couldn't sleep there because she said she'd have too many bad dreams and weird things happen to her at night that she couldn't explain. Like you know, like somebody was watching her.
+I scream, and it wasn't like a girl scream. I yelled Angie, and I guess a minute or two after I yelled that two or three times, she come rushing in and opened the door, and she's like, " What's the matter with you?" And I said, " Somebody just whispered John in my ear, and that was her dad's name." Okay, all that was just that was the biggest thing that happened to me. And then after that night, I also started seeing the little shadows on the my days off when I'd be up late at night from working third, and I couldn't sleep at night. I'd constantly see him. Weird things were happening. The microwave oven in the kitchen would start would come on and start running for no reason. And you know my father would say, "Oh well, it's just microwave it. Who knows? Electrical problems could cause that, or whatever." Nobody wanted to listen to us, and it would get cold, and I started seeing the shadows. The kids kept complaining of it. We Angie had said that the bed would tremble on her. I felt it several times. This all went on for almost a year without stopping. To the point where we had a friend over who was staying with us at the time. She went back to where she was living because she said she couldn't sleep there because she said she'd have too many bad dreams and weird things happen to her at night that she couldn't explain. Like you know, like somebody was watching her.
 
 [01:17:01] Art Bell:  
 We're coming up on a break here.
