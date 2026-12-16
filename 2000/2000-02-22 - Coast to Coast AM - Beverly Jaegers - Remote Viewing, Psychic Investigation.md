@@ -1686,10 +1686,13 @@ Where are you now, by the way?
 Oh, I'm calling from Decatur, Illinois.
 
 [01:33:04] Art Bell:  
-Decatur, Illinois. All
+Decatur, Illinois.
+
+[01:33:05] Beverly Jaegers:  
+All right.
 
 [01:33:06] Caller 3:  
-Right. Really, the question I wanted to ask is: Has she ever looked at the beginning of the universe? Because they always talk about the Big Bang, and has she ever looked at the subatomic structure of matter or the time-space fabric? Because Miki Okaku and people like them working on matrix theory-they're always-they don't have a clue of how to proceed.
+Really, the question I wanted to ask is: Has she ever looked at the beginning of the universe? Because they always talk about the Big Bang, and has she ever looked at the subatomic structure of matter or the time-space fabric? Because Miki Okaku and people like them working on matrix theory-they're always-they don't have a clue of how to proceed.
 
 [01:33:24] Art Bell:  
 All right. Well, boy, that's a lot of questions. A lot of questions. Let's let's let's move up to the first thing you asked about: UFOs, crop circles, all these enigmas that are out there must be fascinating targets for somebody like yourself.
