@@ -1073,7 +1073,7 @@ Well, I think it's science that we don't understand, and we're dealing with some
 Well, it's never stopped us in the past.
 
 [01:46:53] Dr. Rod Lewis:  
-Well, it never has, and unfortunately, we pay a very high price for for that type of that error that people tend to engage in. But but what I wanted to read again was another quote from the article that we did called " The Aviary of the Aquarium: Eschatology." And this was something a letter that researcher by the name of Ray Bochet
+Well, it never has, and unfortunately, we pay a very high price for for that type of that error that people tend to engage in. But but what I wanted to read again was another quote from the article that we did called "The Aviary, the Aquarium, and Eschatology." And this was something a letter that researcher by the name of Ray Boeche
 
 [01:47:14] Art Bell:  
 Mm-hmm.
