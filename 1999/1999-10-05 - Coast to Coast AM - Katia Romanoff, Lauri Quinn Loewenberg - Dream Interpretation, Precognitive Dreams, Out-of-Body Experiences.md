@@ -555,10 +555,10 @@ In the morning, and then that afternoon he dies. House plants, clocks ticking, d
 Being blown out.
 
 [01:03:46] Katia Romanoff:  
-Yes, candles being blown out.
+Yes.
 
 [01:03:48] Art Bell:  
-As in snuffed out.
+Candles being blown out. As in snuffed out.
 
 [01:03:49] Katia Romanoff:  
 Yeah, see, it's very symbolic.
