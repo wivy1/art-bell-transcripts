@@ -730,13 +730,13 @@ The pressure is still on the dikes and the levees. Things could change rapidly i
 [00:55:03] ABC News anchor:  
 While the Mississippi River crested in Davenport, Iowa, officials boiled over at the remarks of FEMA director Joe Allbaugh, who wondered if U.S. taxpayers really should pay for the flood damage that he says could have been prevented with a flood wall. Says Davenport mayor Phil Yerington, he is outraged at those comments.
 
-[00:55:18] Phil Yerington:  
+[00:55:18] Phil Yerington (recording):  
 We're not opposed to any type of flood control or flood protection, including a seawall, but we want somebody to come in and let us know that it's going to work. A lot of our problem is backup water through sewers and through the streets, and putting up a flood wall may not be the best spending of federal tax dollars.
 
 [00:55:36] ABC News anchor:  
 They're resting now, with the rescue plane's engine still running, as they sit at the South Pole, where the rescue crew will take off in the morning if all is well, and they will airlift a seriously ill American doctor who needs hospital surgery from the South Pole to the coast. Says ABC's Joe Goldman.
 
-[00:55:51] ABC News correspondent:  
+[00:55:51] Joe Goldman (ABC News):  
 The plane will make its way back to the outer edge of the Antarctic Peninsula, in the Rothera Base, which is a ten-hour flight, and from there, there's another plane waiting if they choose to relay to the other plane and go the next six hours for the final leg to get to the mainland at Punta Arenas in the very southern part of Chile.
 
 [00:56:14] ABC News anchor:  
