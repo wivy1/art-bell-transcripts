@@ -341,10 +341,10 @@ Yeah, it seems like a lot of people are saying a lot of the similar things.
 That's right.
 
 [00:25:11] Caller 5 (Bob):  
-And I'm just wondering. He had one point here. With I remember hearing it very shortly on your show once about the Tesla. What is a Tesla? Is that like a weather? Is that a hypothesis? Well, there is not a Tesla.
+And I'm just wondering. He had one point here. With I remember hearing it very shortly on your show once about the Tesla. What is a Tesla? Is that like a weather? Is that a hypothesis?
 
 [00:25:22] Art Bell:  
-There was a man named Tesla who invented many things, and probably has a reputation that has grown past reality, kind of like the old gunfighters in the West. But Tesla was a very real person, and when Tesla died, the government rushed in and confiscated all his working records. Oh yes, Tesla was a genius, my friend. Now he may not be as much of a genius as the myth would suggest he might have been. You know, they had him creating earthquakes and doing all kinds of things, and I don't know that he actually did that. Nor do I know that he did not. West of the Rockies, you're on the air.
+Well, there is not a Tesla. There was a man named Tesla who invented many things, and probably has a reputation that has grown past reality, kind of like the old gunfighters in the West. But Tesla was a very real person, and when Tesla died, the government rushed in and confiscated all his working records. Oh yes, Tesla was a genius, my friend. Now he may not be as much of a genius as the myth would suggest he might have been. You know, they had him creating earthquakes and doing all kinds of things, and I don't know that he actually did that. Nor do I know that he did not. West of the Rockies, you're on the air.
 
 [00:26:08] Caller 6 (Barry):  
 Hi, this is Barry in Phoenix.
