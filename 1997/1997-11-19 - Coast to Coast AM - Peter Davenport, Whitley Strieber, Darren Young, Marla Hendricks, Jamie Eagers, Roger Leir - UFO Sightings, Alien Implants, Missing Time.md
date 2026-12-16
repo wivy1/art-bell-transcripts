@@ -1709,7 +1709,7 @@ To get out of it?
 Yeah,
 
 [03:29:51] Art Bell:  
-I hear more people wanting to get out of it, but inevitably, when we do these programs, I get a lot of calls from people. I've never been able to cozy up to that idea myself, but there are a lot of people who apparently want it, who aren't afraid of it.
+I hear more people wanting to get out of it, but inevitably, when we do these programs, I get a lot of calls from people: "I want to have it. I want to have an experience." And I've never been able to cozy up to that idea myself, but there are a lot of people who apparently want it, who aren't afraid of it.
 
 [03:30:08] Whitley Strieber:  
 Well, I've always thought you know I know a lot of people who'd be willing to trade. Let me figure out how to.
