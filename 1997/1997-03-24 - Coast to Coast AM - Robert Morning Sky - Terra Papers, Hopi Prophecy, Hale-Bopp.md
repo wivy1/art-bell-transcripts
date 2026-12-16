@@ -2206,7 +2206,19 @@ Art Bell.
 No, that's the program. What station do you listen to?
 
 [03:10:44] Caller 34 (Wayne):  
-It's something like KABC. K O K O H K O G K K O H. Yeah. That's Reno. Yes, Reno. Right. Okay.
+It's something like KABC. K O K O H K O G.
+
+[03:10:58] Art Bell:  
+KKOH?
+
+[03:11:00] Caller 34 (Wayne):  
+Yeah.
+
+[03:11:01] Art Bell:  
+That's Reno.
+
+[03:11:02] Caller 34 (Wayne):  
+Yeah, it's Reno, right. Okay.
 
 [03:11:05] Art Bell:  
 See, you could do it. But anyway, what about Mel's Hole?
