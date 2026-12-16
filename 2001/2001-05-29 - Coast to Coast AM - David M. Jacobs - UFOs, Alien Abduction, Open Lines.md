@@ -1898,10 +1898,10 @@ All right, I've got it. I appreciate the call. Thank you. Fascinating. West of t
 Hi, hi. I'm Lynn from a small town in Alaska.
 
 [02:39:30] Art Bell:  
-From a small town in
+From a small town in Alaska?
 
 [02:39:32] Caller 13 (Lynn):  
-Alaska. Okay, let's put it that way. It's a small town.
+Okay, let's put it that way. It's a small town.
 
 [02:39:35] Art Bell:  
 That's fine.
@@ -1916,16 +1916,16 @@ Okay.
 I'll just start at the beginning. It started. I started remembering this like about four years ago.
 
 [02:39:43] Art Bell:  
-Remembering.
+Remembering?
 
 [02:39:44] Caller 13 (Lynn):  
-Remembering. A potential abduction, but all the it was a series of events that happened to me when I was 18. I lived in Northern California. I was going to school actually in Chico, and I had my first sighting when I was 18.
+Remembering a potential abduction, but all the it was a series of events that happened to me when I was 18. I lived in Northern California. I was going to school actually in Chico, and I had my first sighting when I was 18.
 
 [02:40:00] Art Bell:  
 This was in '76, right?
 
 [02:40:02] Caller 13 (Lynn):  
-And my little nervous, and it was you know your typical bright light that did the maneuvers that were impossible, and then just sped off.
+And I'm a little nervous, and it was you know your typical bright light that did the maneuvers that were impossible, and then just sped off.
 
 [02:40:14] Art Bell:  
 Uh-huh.
