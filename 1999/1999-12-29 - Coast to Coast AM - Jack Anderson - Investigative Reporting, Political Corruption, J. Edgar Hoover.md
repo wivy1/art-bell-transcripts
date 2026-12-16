@@ -293,7 +293,10 @@ Well, you're about to meet a legend. Jack Anderson, columnist Jack Anderson, is 
 I listen to the build up with grateful embarrassment, but I've heard just as terrible things about you.
 
 [00:43:45] Art Bell:  
-Thank you. Thank you. Yes, it's a strange thing being in public light with things that are said about you and people that come after you and stuff like that. It yeah. Really, you step on the toes of a man like J. Edgar Hoover.
+Thank you. Thank you. Yes, it's a strange thing being in public light with things that are said about you and people that come after you and stuff like that. It yeah.
+
+[00:44:00] Jack Anderson:  
+Really, you step on the toes of a man like J. Edgar Hoover.
 
 [00:44:05] Jack Anderson:  
 Yes. And at the time that I trampled on his toes, he was God. He was deity.
@@ -344,13 +347,13 @@ Well, he was afraid of that. Let me say this, Art, because I didn't mean to jump
 Yes, yes, you did.
 
 [00:48:27] Jack Anderson:  
-Well, I did, and I did because Art he started out to be a great man. He took a bunch of misfits and welded them into the most formidable law enforcement agency in our government and probably in the world. He great credit for that. But he went too far. One of the things when
+Well, I did, and I didn't. Because, Art, he started out to be a great man. He took a bunch of misfits and welded them into the most formidable law enforcement agency in our government and probably in the world. He deserves great credit for that. But he went too far.
 
-[00:48:53] Art Bell:  
-In other words,
+[00:48:50] Art Bell:  
+One of the things when?
 
 [00:48:53] Jack Anderson:  
-Well, my first tangle with him was over the mafia. He said there was no mafia. He denied that it existed. I had evidence that it did exist. I went out to prove it, and I talked to I think over half of the mafia Godfathers. I met them in their lair.
+In other words, well, my first tangle with him was over the mafia. He said there was no mafia. He denied that it existed. I had evidence that it did exist. I went out to prove it, and I talked to I think over half of the mafia Godfathers. I met them in their lair.
 
 [00:49:21] Art Bell:  
 May I ask you this? Why would he say there is no mafia? Why would he even say that?
