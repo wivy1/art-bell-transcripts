@@ -1194,19 +1194,19 @@ I'm not breaking down molecular. I'm getting the data. A particular, say, an ora
 Yes.
 
 [01:12:22] Jan Newcombe Hodges:  
-All right. I have an analogy that that I use a lot in my lectures. I have a football stadium, and I bring in fifty thousand people, and they watch this football game. I put a microphone over that stadium,
+All right. I have an analogy that that I use a lot in my lectures. I have a football stadium, and I bring in 50,000 people, and they watch this football game. I put a microphone over that stadium,
 
 [01:12:36] Art Bell:  
 Right?
 
 [01:12:36] Jan Newcombe Hodges:  
-And I record the entire the din of that crowd. Tuesday night, cloudless, sixty-two degrees.
+And I record the entire the din of that crowd. Tuesday night, cloudless, 62 degrees.
 
 [01:12:43] Art Bell:  
 Right.
 
 [01:12:43] Jan Newcombe Hodges:  
-All the conditions are are controlled. I then, from that combined signal, get one signature, one frequency. The next night, I bring in fifty thousand more people, some maybe more women, maybe more children, exact same conditions, and I put the microphone. I check it again. Both of those signatures are going to be different. Okay.
+All the conditions are are controlled. I then, from that combined signal, get one signature, one frequency. The next night, I bring in 50,000 more people, some maybe more women, maybe more children, exact same conditions, and I put the microphone. I check it again. Both of those signatures are going to be different. Okay.
 
 [01:13:06] Art Bell:  
 Yes.
