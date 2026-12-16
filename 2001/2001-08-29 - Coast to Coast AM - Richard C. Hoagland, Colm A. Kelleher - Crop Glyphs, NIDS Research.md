@@ -484,10 +484,16 @@ Yeah.
 And you know, we did a very extensive analysis on an animal from Utah there, last couple of years ago, it was in the thousands of dollar range because we actually ended up using nine separate laboratories around the country for different sets of tests, everything from veterinary pathology analysis to chemical analysis, biological analysis, the kind of gas chromatography that I just described, so as well as pregnancy tests and blood tests, elemental analysis of the blood. So we really pull out all the stops.
 
 [00:53:03] Art Bell:  
-What were the high points? I mean, what did you find, if anything, in that Utah animal?
+What were the high points? I mean, what did you find, if anything?
+
+[00:53:07] Colm Kelleher:  
+In that Utah animal?
+
+[00:53:08] Art Bell:  
+Yeah.
 
 [00:53:08] Colm Kelleher:  
-Yeah. Well, the first thing we found was that there was a bluish gel on the eye of the animal, which we had analyzed, and we found two separate compounds in there, which were indicative that the substance had been added to the animal. In other words, did not come from the animal.
+Well, the first thing we found was that there was a bluish gel on the eye of the animal, which we had analyzed, and we found two separate compounds in there, which were indicative that the substance had been added to the animal. In other words, did not come from the animal.
 
 [00:53:28] Art Bell:  
 Wow.
