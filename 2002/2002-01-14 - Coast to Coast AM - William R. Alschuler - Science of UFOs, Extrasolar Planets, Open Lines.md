@@ -992,7 +992,7 @@ Or, for all I know, they're not going to say even they can't talk about it. They
 That's exactly right.
 
 [01:04:41] William R. Alschuler:  
-I can't tell what they're not going to tell me.
+I can't tell what they're not going to tell me or talk about.
 
 [01:04:44] Art Bell:  
 Quite right. Do you what? What is your view? I mean, there's a million UFO stories out there. There's a million abduction stories out there. On my program, I hear most of them, or a lot of them, anyway. And there are many who believe that we either have been or are being visited now. What's your view of that?
