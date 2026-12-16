@@ -591,7 +591,13 @@ He didn't have a hard rifle, and he told me this story from the time I was a kid
 Yeah, it's interesting. They seem to come in groups, don't they?
 
 [01:32:46] Caller 3 (Paul):  
-Well, yes, they do. But Ken, you know, with so many sightings like this, you must have some insight into are these transdimensional or are they some prehistoric carryover we just haven't cornered? It's a big Earth.
+Well, yes, they do.
+
+[01:32:50] Art Bell:  
+But Ken, you know, with so many sightings like this, you must have some insight into are these transdimensional or are they some prehistoric carryover we just haven't cornered?
+
+[01:33:05] Caller 3 (Paul):  
+It's a big Earth.
 
 [01:33:06] Art Bell:  
 It is, Ken. It's a fair question. I know you can't really answer it, but do you have any clues?
