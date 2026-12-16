@@ -1421,7 +1421,7 @@ Hold it, hold it, hold it, hold it.
 [01:23:32] Alan Corbeth (recording):  
 Hey, Art, you didn't think we were going to let the big five zero slide by unnoticed, did you? Well, it ain't going unnoticed. This is Alan Corbeth, president of Chancellor Broadcasting. I want you to know, big guy, now that you reached the big five zero, and I'm speaking from someone who experienced the same sensation approximately three weeks ago. I want you to know that all of us here are wishing you the very, very happiest of birthdays, a very, very successful fiftieth year. All the best to you. And people are just so excited over here at the network that everybody wants to get their two cents in here. And I've invited oh, just several of your closest personal friends.
 
-[01:24:19] Unknown Speaker 2:  
+[01:24:19] Unknown Speaker 2 (recording):  
 Well, it just wouldn't be prudent to miss this opportunity to wish you a very happy birthday from George and Barbara. You're a great guy, Art.
 
 [01:24:31] Beth Butler (recording):  
@@ -1460,7 +1460,7 @@ Happy birthday, Art! This is Jennifer with the flagship station.
 [01:25:28] Julian Hudson (recording):  
 Happy birthday, Art! Julian Hudson, Director of Affiliate Relations, 200 affiliates just around the corner.
 
-[01:25:32] Unknown Speaker 3:  
+[01:25:32] Unknown Speaker 3 (recording):  
 Happy
 
 [01:25:44] Board Operator (recording):  
@@ -1484,13 +1484,13 @@ Til lykke med de halvfredsår. Jeg håber du får rødgrønt man flyver på dage
 [01:26:33] KOPE Morning Crew (recording):  
 Speaking of the Quickening, Art, happy 50th birthday from the morning crew here at KOPE, Talk Radio Network Chancellor Broadcasting. Yeah, we'll use your name. We appreciated filling in for you, even if it took all three of us to fill your shoes. Call us anytime you need us.
 
-[01:26:47] Unknown Speaker 4:  
+[01:26:47] Unknown Speaker 4 (recording):  
 Art, you are the greatest. You have reached me in a place where others have failed to reach me. Yes, it's true. I listen to you from my little inner space.
 
 [01:27:05] David Masters (recording):  
 Art, you're the best man. Happy birthday from David Masters.
 
-[01:27:08] Unknown Speaker 5:  
+[01:27:08] Unknown Speaker 5 (recording):  
 Ah, yes, Art Bell. Happy birthday, fifty years old. Art, you're fifty years old. I even talked to Ramona, and guess what? She told me you're not as good as you once were, but you're as good once as you ever were. The regular guy says, "Happy birthday."
 
 [01:27:20] Stephanie Smith (recording):  
