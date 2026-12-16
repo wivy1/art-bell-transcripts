@@ -2071,10 +2071,10 @@ In hospitals.
 In the medical world.
 
 [01:36:27] Caller 35 (Susan):  
-In hospitals. Yeah, now some people are coming up with teams of professional people that where they have interpreters in Spanish, French, Vietnamese, etc. What whatever the majority you know predominates in that area,
+In hospitals. Yeah, now some people are coming up with teams of professional people that where they have interpreters in Spanish, French, Vietnamese, etc. What, whatever the majority, you know, predominates in that area, what language is spoken in that area.
 
 [01:36:43] Art Bell:  
-What language is second language, by the way?
+What is your second language, by the way?
 
 [01:36:48] Caller 35 (Susan):  
 I speak Spanish, French, Italian, and Portuguese, but I only interpret Spanish, English, English, Spanish.
