@@ -803,7 +803,7 @@ Well, I'm not sure.
 Why don't they ask for best guess?
 
 [00:57:36] J. Richard Gott III:  
-Yes. Well, I guess I'd err on the side of optimism and say yes at 200,000 years. If you ask me about if you ask me about a further time in the future, though, like you know, 7.8 million years in the future, then
+Yes. Well, I guess I'd err on the side of optimism and say yes at 200,000 years. If you ask me about a further time in the future, though, like you know, 7.8 million years in the future, then
 
 [00:57:52] Art Bell:  
 You're not so sure.
@@ -1175,7 +1175,7 @@ That's right. That's right.
 To which theory do you prefer to subscribe?
 
 [01:24:36] J. Richard Gott III:  
-Well, I would say that I tend to be I tend to be on the conservative side there, and I like the idea that one has one self-consistent picture because Kip Thorne and his associates did a lot of experiments with imagining trying to produce paradoxes billiard balls going back in the past and hit each other knocking each other out of the way of wormhole and they were always able to find a self-consistent solution so that that didn't have any paradoxes in it. However, I would say that this is an unsettled question and that many of the people who are at the forefront of looking at the understanding quantum mechanics do take the many worlds theory of quantum mechanics quite seriously. So I would not come down hard.
+Well, I would say that I tend to be on the conservative side there, and I like the idea that one has one self-consistent picture because Kip Thorne and his associates did a lot of experiments with imagining trying to produce paradoxes billiard balls going back in the past and hit each other knocking each other out of the way of wormhole and they were always able to find a self-consistent solution so that that didn't have any paradoxes in it. However, I would say that this is an unsettled question and that many of the people who are at the forefront of looking at the understanding quantum mechanics do take the many worlds theory of quantum mechanics quite seriously. So I would not come down hard.
 
 [01:25:31] Art Bell:  
 It is a growing theory in acceptance, isn't it?
