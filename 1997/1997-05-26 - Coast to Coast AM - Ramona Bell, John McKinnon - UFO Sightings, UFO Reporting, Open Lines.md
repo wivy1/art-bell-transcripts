@@ -566,7 +566,19 @@ Right.
 And then this what appeared to me to be just a silver round thing, maybe I don't know from the distance, maybe the size of a football field. Take off. I stood for a few moments, and then we looked back at the jet, and there was a second one there.
 
 [00:38:55] Art Bell:  
-Yeah, we didn't see a second one. Yeah, it was like was hiding behind the jet. Yeah, we didn't see that. Fine. Ah, we did not see that. Yeah, we stood and watched the jet for quite a while.
+Yeah, we didn't see a second one.
+
+[00:38:56] Caller 10:  
+Yeah, it was like was hiding behind the jet.
+
+[00:38:59] Art Bell:  
+Yeah, we didn't see that. Fine. Ah, we did not see that.
+
+[00:39:02] Caller 10:  
+Yeah.
+
+[00:39:02] Art Bell:  
+We stood and watched the jet for quite a while.
 
 [00:39:05] Caller 10:  
 Yeah, it was going, but the cylinder, like I said, with the distance it was, we figured. Me and Larry decided it had to be the size of a football field, and it was kind of round in shape and silver.
