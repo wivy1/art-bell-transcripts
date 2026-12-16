@@ -1433,7 +1433,7 @@ Thank you. Amen.
 Did you feel? Did you feel conscious in the way that you feel conscious right now, was it the same kind of consciousness, or a greater consciousness, or
 
 [01:11:21] Pamela Reynolds:  
-Yes, it was a heightened consciousness, Art. It was very heightened. I have never experienced anything before since like that. It was absolute, total, and complete focus. My eyesight was more clear. My hearing was more acute. I was just.
+Yes, it was a heightened consciousness, Art. It was very heightened. I have never experienced anything before or since like that. It was absolute, total, and complete focus. My eyesight was more clear. My hearing was more acute. I was just.
 
 [01:11:39] Art Bell:  
 And pain.
@@ -2630,7 +2630,7 @@ I think she went to well. You know, we say that that she went some. We don't. We
 No, no. It's listen. We'll cut it off there, but it's a very good point. In other words, we tromping around Earth doing whatever we do every day, we think of this as reality, but the sense that I got from listening to you, Pam, was that there was a much greater reality, a much heightened sense of consciousness and reality where you were than here?
 
 [02:10:37] Pamela Reynolds:  
-Precisely. A lot. It's a lot more increased. But I got the feeling coming back into the body, and being there a day or two that 99% of the people around we were asleep, and the rest of us were in a profound state of shock from what we were seeing. People sort of just like slumber.
+Precisely. A lot. It's a lot more increased. But I got the feeling coming back into the body, and being there a day or two that 99% of the people around me were asleep, and the rest of us were in a profound state of shock from what we were seeing. People sort of just like slumber.
 
 [02:11:00] Art Bell:  
 People sort of like but walking around like robots in a
