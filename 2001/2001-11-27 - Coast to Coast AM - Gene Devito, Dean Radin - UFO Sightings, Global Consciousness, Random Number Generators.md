@@ -932,7 +932,13 @@ Yes.
 Do you dismiss it, or do you think it might fit in to what we're talking about?
 
 [00:55:36] Dean Radin:  
-Well, I have a very liberal approach to anomalies of all types, so I hardly ever dismiss anything out of hand. If I have the time, I like to look at as much of the raw data as I can get a hold of, or I listen to colleagues of mine who have done that. In the case of cloud busting, I know there's a lot of legend and lore about such things, and I've seen some data. And I guess I can get to the point where my interest is piqued, and I'd be willing to look in more detail at such things. But how to make the connection between cloud busting and informational twists, because now cloud busting is a gigantic effect, the macroscopic effect. But it could be that the actual seed to begin the cloud busting itself could be microscopic. So I'm not saying I believe in it yet, but I'm saying that there may be a plausible connection. There could be a relationship. There, it could start with a very microscopic effect.
+Well, I have a very liberal approach to anomalies of all types, so I hardly ever dismiss anything out of hand. If I have the time, I like to look at as much of the raw data as I can get a hold of, or I listen to colleagues of mine who have done that. In the case of cloud busting, I know there's a lot of legend and lore about such things, and I've seen some data. And I guess I can get to the point where my interest is piqued, and I'd be willing to look in more detail at such things. But how to make the connection between cloud busting and informational twists, because now cloud busting is a gigantic effect, the macroscopic effect. But it could be that the actual seed to begin the cloud busting itself could be microscopic. So I'm not saying I believe in it yet, but I'm saying that there may be a plausible connection.
+
+[00:56:33] Art Bell:  
+There could be a relationship.
+
+[00:56:34] Dean Radin:  
+There, it could start with a very microscopic effect.
 
 [00:56:37] Art Bell:  
 All right, Doctor. Is there any significant evidence that the power or the ability of thousands or even millions of minds concentrating on some specific effect would have more ability to create a non-randomness or affect information systems than a single mind?
