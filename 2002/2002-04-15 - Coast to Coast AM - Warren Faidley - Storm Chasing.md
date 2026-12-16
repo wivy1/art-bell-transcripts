@@ -1757,7 +1757,7 @@ Well, I'm going to go to my experience here over the last say month. A lot of ti
 Well, it's very, it's still, it's very difficult to forecast, and it's not because of negligence with the tools that the forecasters have, and I think the technology they do the best they can with what they have. But you know, weather is fickle; it's really bizarre. You just never know from one day to the next what's going to happen, and you know, you do the best you can, but there's no foolproof method yet within really a few hours to forecast. Of course, with Doppler radar, which is one of the greatest, in my opinion, tools that the Weather Service has nowadays, you can you know dissect a storm and tell if it has tornadic potential, sometimes an hour in advance when the storm first.
 
 [02:18:53] Art Bell:  
-Okay, listen, I don't want to crash your site, but I'm on your site right now, `StormChaser.com`. We've got a link up under your name on my website right now, `ArtBell.com`. If people want to follow it, `StormChaser.com` is the website. And I'm looking at a photograph, this month's amazing storm chasing weather picture, courtesy of StormChaser picture of the month homepage. Okay, well, here's this tornado. My God, it looks like it actually looks like. I'm curious. Are you looking at the photograph?
+Okay, listen, I don't want to crash your site, but I'm on your site right now, `stormchaser.com`. We've got a link up under your name on my website right now, `ArtBell.com`. If people want to follow it, `stormchaser.com` is the website. And I'm looking at a photograph, this month's amazing storm chasing weather picture, courtesy of StormChaser picture of the month homepage. Okay, well, here's this tornado. My God, it looks like it actually looks like. I'm curious. Are you looking at the photograph?
 
 [02:19:25] Warren Faidley:  
 I think I remember which one it is, even though it's this late.
@@ -1862,7 +1862,7 @@ And
 Yeah, well, we heard the 90s in Minnesota. So, in other words, all of that heat is about to meet up with something.
 
 [02:34:08] Warren Faidley:  
-Absolutely, the moisture up there and the heat and those the winds are going to come together tomorrow. And if you live up in that portion of the country, you'll want to really watch the weather tomorrow. The forecasting again, that's very rare. They issue these, and I saw the red come up on the screen. Or, matter of fact, if you go to my, we were talking about the `StormChaser.com` on the left hand side. There's actually a little graphic there from the SPC, and you can click on there; it'll give you all the
+Absolutely, the moisture up there and the heat and those the winds are going to come together tomorrow. And if you live up in that portion of the country, you'll want to really watch the weather tomorrow. The forecasting again, that's very rare. They issue these, and I saw the red come up on the screen. Or, matter of fact, if you go to my, we were talking about the `stormchaser.com` on the left hand side. There's actually a little graphic there from the SPC, and you can click on there; it'll give you all the
 
 [02:34:32] Art Bell:  
 All the dates. Where is it? I'm on your page.
@@ -2081,7 +2081,7 @@ You have a crew that goes with you, or
 I have a volunteer crew. As a matter of fact, a lot of them live right there in Las Vegas. One of them lives up in my lead partner, and chasing lives up. Him and his wife live up in Ely.
 
 [02:48:11] Art Bell:  
-Ah, you've got a wonderful URL. I mean, it's a wonderful URL, and I understand somebody tried to hijack this from you recently. `StormChaser.com`. That's a hot URL.
+Ah, you've got a wonderful URL. I mean, it's a wonderful URL, and I understand somebody tried to hijack this from you recently. `stormchaser.com`. That's a hot URL.
 
 [02:48:22] Warren Faidley:  
 Well, they didn't try to hijack that. There was a gentleman that was a fan. I have a service mark on StormChaser, which only applies to service. It has not. It's not a trademark. Not a copyright. It doesn't affect the average person using the term, unless for a very specific business, which you know 99 percent of the people. Well, some guy got the idea he would trademark my name.
@@ -2873,7 +2873,7 @@ Well, yeah, land water spouts. I you know I've got pictures here of them over wa
 It could be. Listen, what a pleasure it has been to have you on the program. Everybody should go visit your website. Tell them what it
 
 [03:50:45] Warren Faidley:  
-Is. `www.StormChaser.com`. Really, real easy to remember.
+Is. `www.stormchaser.com`. Really, real easy to remember.
 
 [03:50:48] Art Bell:  
 It sure is, and it's a wonderful website to explore. And you're going to end up bookmarking part of it, Warren. Thank you for being here. Good luck, and listen, listen. Since you've got a cell phone, one of these when you're out there and you're really into something hot. Let's arrange a way for you to get through to me.
