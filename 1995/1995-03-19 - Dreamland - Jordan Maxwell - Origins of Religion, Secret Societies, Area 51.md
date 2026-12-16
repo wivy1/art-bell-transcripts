@@ -376,10 +376,10 @@ The presumption being that mankind could not have, with technology at the time, 
 [00:38:35] Jordan Maxwell:  
 I, I tend to find that that's probably about right in my opinion. I think that the people who built the pyramid, the people who built that pyramid, if they were people at all, had cosmic companionship in their in their work. I mean, they said they did.
 
-All of the ancient cults and societies, all the way back to Babylon, I have always talked about the influence of the gods on on on their, you know, on their work, and that-
+All of the ancient cults and societies, all the way back to Babylon, I have always talked about the influence of the gods on on on their, you know, on their work.
 
 [00:39:03] Art Bell:  
-Secrets then were imparted that the Masons or Masonry today retains.
+And that secrets then were imparted that the Masons or Masonry today retains?
 
 [00:39:07] Jordan Maxwell:  
 Yes, yes, and I think that that is quite true. And even the architecture today, which is used, architects will tell you that there is, you know, going back to the Middle Ages, there were the trades, the architectural trades, and they were called Masonic orders, and from that we get our modern-day unions and the idea of protecting the crafts. They call it craft masonry. We have something called statecraft.
