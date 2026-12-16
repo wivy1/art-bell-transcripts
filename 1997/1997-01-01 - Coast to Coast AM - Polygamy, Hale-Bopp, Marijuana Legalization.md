@@ -3176,7 +3176,7 @@ And they're going to carry you clear up to six o'clock in the morning, and then 
 So. Now that's cool.
 
 [02:08:42] Caller 42:  
-Yeah, we won't have to strain to hear you. Anyhow, I since I have been able to hear you, I don't know if you plowed this ground or not, but you were talking about polygamy.
+Yeah, we won't have to strain to hear you. Anyhow, I since I haven't been able to hear you, I don't know if you plowed this ground or not, but you were talking about polygamy.
 
 [02:08:49] Art Bell:  
 Oh yes.
