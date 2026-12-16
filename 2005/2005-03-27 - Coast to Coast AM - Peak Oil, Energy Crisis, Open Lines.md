@@ -954,10 +954,10 @@ Your name is Sla.
 Yes, Sla.
 
 [01:14:28] Art Bell:  
-That's a very unusual name. It's
+That's a very unusual name.
 
 [01:14:29] Caller 13 (Sla):  
-West African.
+It's West African.
 
 [01:14:30] Art Bell:  
 Okay.
