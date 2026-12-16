@@ -37,10 +37,10 @@ Boy, though, I tell you, with your track record, it just-it wouldn't make-it doe
 We're thinking about it.
 
 [00:07:16] Art Bell:  
-You're thinking about it. Did the first one? It made 185 million. That's a lot of money, but they don't say how much you spent on it.
+You're thinking about it. Did the first one? It made $185 million. That's a lot of money, but they don't say how much you spent on it.
 
 [00:07:26] Chris Carter:  
-The I think the total cost of and everything involved in that, was something like sixty-three or four or five million.
+The I think the total cost of and everything involved in that, was something like $63 million or $64 million or $65 million.
 
 [00:07:39] Art Bell:  
 Oh, well, then there'll be another one.
