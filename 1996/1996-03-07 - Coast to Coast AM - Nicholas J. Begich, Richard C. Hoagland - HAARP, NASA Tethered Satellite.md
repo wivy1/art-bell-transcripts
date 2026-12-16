@@ -666,7 +666,7 @@ HAARP comes in and the French nuclear tests because the way you tweak the spider
 All right, Richard, hold it there. Dr. Begich, I want to give you an opportunity to give out the number up in Alaska, where people can get your materials or contact you.
 
 [01:43:01] Nicholas J. Begich:  
-Okay, we have two things now. We have our first copy of our newsletter, which is 68-page summary of different sciences, new sciences, and it's 19.95 a year. And we also have our book, *Angels Don't Play This HAARP: Advances in Tesla Technology*, which is 14.95 and a dollar fifty postage. And that can be obtained by calling nine zero seven two four nine nine one one one.
+Okay, we have two things now. We have our first copy of our newsletter, which is 68-page summary of different sciences, new sciences, and it's $19.95 a year. And we also have our book, *Angels Don't Play This HAARP: Advances in Tesla Technology*, which is $14.95 and $1.50 postage. And that can be obtained by calling nine zero seven two four nine nine one one one.
 
 [01:43:29] Art Bell:  
 Okay, we've got to be careful with that number. It's very close to an emergency number up there. Nine zero seven two four nine nine one one one. And Richard C. Hoagland's fax number is two zero one two seven one one seven zero three. And we're looking for a volunteer. We're looking for information, of course, but we're also looking for a volunteer to put together the materials Richard has to be uploaded to the World Wide Web. And I, do you have a link to our web page, Doctor?
