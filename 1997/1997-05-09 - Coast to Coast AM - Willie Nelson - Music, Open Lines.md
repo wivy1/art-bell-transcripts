@@ -649,13 +649,13 @@ It's Big Brother looking after us,
 You know. Yeah. You ever wonder what it's going to be like, you know, for your children, for the next generation, generation after that, what this country, what the world is going to be like?
 
 [00:48:30] Willie Nelson:  
-Well, I think I know how some people would like for it to
+Well, I think I know how some people would like for it to be.
 
 [00:48:36] Art Bell:  
-Be. Yeah, me too.
+Yeah, me too.
 
 [00:48:37] Willie Nelson:  
-But I don't think that everybody's going to lay down and roll over and let that happen. Fortunate.
+But I don't think that everybody's going to lay down and roll over and let that happen. Fortunately.
 
 [00:48:44] Art Bell:  
 But it seems like some things are headed to this one-world type deal, no matter what we do. I mean, it's headed in that direction.
@@ -1197,7 +1197,7 @@ Comode is a household word. Well,
 Yeah, oh Willie.
 
 [01:06:49] Willie Nelson:  
-But everything is relative. You know, there's. I used to have this saying: of all the people who don't like me, just think of the millions who've never heard of them.
+But everything is relative. You know, there's. I used to have this saying: of all the people who don't like me, just think of the millions who've never heard of me.
 
 [01:07:02] Art Bell:  
 How do you handle it mentally? Once, once you got to the point where I mean, there was a breakout in your career. All of a sudden, you know, you were known nationally. I mean, everybody began to know you, and it's a pressure, isn't it?
@@ -1365,22 +1365,16 @@ See there, you are, Willie. That's that's what I mean. When I said it's like you
 Well,
 
 [01:13:11] Willie Nelson:  
-I agree with you. I don't think you're supposed to think about it. We've got
-
-[01:13:14] Caller 8 (Tony):  
-A
-
-[01:13:15] Willie Nelson:  
-Saying that we like to use out here. Is fortunately we're not in control.
+I agree with you. I don't think you're supposed to think about it. We've got a saying that we like to use out here. Is fortunately we're not in control.
 
 [01:13:19] Caller 8 (Tony):  
 You.
 
 [01:13:20] Caller 8 (Tony):  
-Oh. And I
+Oh.
 
 [01:13:22] Willie Nelson:  
-Hang on to that one with both hands.
+And I hang on to that one with both hands.
 
 [01:13:24] Art Bell:  
 Yeah, I hear you. your sister. She's you're pretty close to your sister.
