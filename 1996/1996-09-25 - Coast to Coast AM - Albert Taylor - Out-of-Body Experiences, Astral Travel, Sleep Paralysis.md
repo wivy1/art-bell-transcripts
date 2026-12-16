@@ -1135,7 +1135,7 @@ Out of ten times, eight out of ten, pretty much successful. And even sometimes i
 Have you been off planet?
 
 [01:47:45] Albert Taylor:  
-Yes. Oh, yeah. I mean, I describe it in my book, and like I said, there's no there's no limitations. You can go up into space if you want, like Shirley McLean did in her movie at the end of her movie, Out on a Limb.
+Yes. Oh, yeah. I mean, I describe it in my book, and like I said, there's no there's no limitations. You can go up into space if you want, like Shirley MacLaine did in her movie at the end of her movie, Out on a Limb.
 
 [01:47:57] Art Bell:  
 I remember.
