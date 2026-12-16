@@ -2022,13 +2022,7 @@ Now I want to draw a timeline for you. Tuesday morning this week, 1:17 a.m. Mile
 Close Encounters of the Third.
 
 [02:22:16] Caller 8:  
-Yes, Sir. When they left the railway crossing,
-
-[02:22:19] Art Bell:  
-All the gauges
-
-[02:22:20] Caller 8:  
-In my truck went dead for about a second and a half.
+Yes, Sir. When they left the railway crossing, all the gauges in my truck went dead for about a second and a half.
 
 [02:22:24] Art Bell:  
 You got a diesel, right?
