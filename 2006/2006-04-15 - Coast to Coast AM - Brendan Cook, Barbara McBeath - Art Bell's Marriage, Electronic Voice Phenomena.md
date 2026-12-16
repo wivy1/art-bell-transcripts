@@ -2544,7 +2544,7 @@ Thank you. It's
 [02:19:13] Caller 16:  
 Good to have your guests on tonight. It's a really good program. I I I had an experience with EVPs without a tape recorder, like you said, they might be audible somewhere away from a tape recorder. Well, I had a ghost speak to me for many years. The past seven years, I've had a woman that lives in my house. She speaks to me all the time. She's she's a ghost. I mean, she won't respond to anything I say to her or anything like that. But I can I can hear her talking.
 
-[02:19:39] Unknown Speaker 16:  
+[02:19:39] Barbara McBeath:  
 You hear her audibly?
 
 [02:19:42] Caller 16:  
@@ -2562,11 +2562,11 @@ It takes you by surprise when you hear them, doesn't it?
 [02:20:00] Caller 16:  
 It used to, but I mean, it now it just really it's just I mean they're not they're not have anything to do with me, so I'm really just ignore them, you know. You
 
-[02:20:12] Unknown Speaker 17:  
-Should try
+[02:20:12] Barbara McBeath:  
+Should try to record.
 
 [02:20:12] Art Bell:  
-To record. Yeah, you should try to record. I was. I
+Yeah, you should try to record. I was. I
 
 [02:20:14] Caller 16:  
 Definitely could.
@@ -2574,17 +2574,17 @@ Definitely could.
 [02:20:16] Art Bell:  
 Well, definitely do. All right. If you're hearing it out loud, then you're going to get some really, really, really good EVPs, and you can send them on to Brendan Cook and Barbara McBeath on their website `ghostpix.com`. Funny that you would you would pick ghost picks. You know, in other words, obvious reference to photographs.
 
-[02:20:37] Unknown Speaker 16:  
+[02:20:37] Barbara McBeath:  
 No, was pick out what you want to go to.
 
 [02:20:40] Art Bell:  
 Ah.
 
-[02:20:42] Unknown Speaker 16:  
-Pictures, videos, or EVP. Okay,
+[02:20:42] Barbara McBeath:  
+Pictures, videos, or EVP.
 
 [02:20:44] Art Bell:  
-I might have opted for something a little more directly meaningful: `ghostvoices.com` or something. Probably, probably already taken. Oh yeah. First time caller line. You're on the air with the EVP folks.
+Okay, I might have opted for something a little more directly meaningful: `ghostvoices.com` or something. Probably, probably already taken. Oh yeah. First time caller line. You're on the air with the EVP folks.
 
 [02:20:58] Caller 17:  
 Hello.
@@ -2598,7 +2598,7 @@ Hey, I was wondering if anybody has ever heard of like, they look if a little li
 [02:21:12] Art Bell:  
 All right. Well, all right. I see what he's saying.
 
-[02:21:16] Unknown Speaker 18:  
+[02:21:16] Barbara McBeath:  
 I couldn't understand.
 
 [02:21:17] Art Bell:  
@@ -2742,7 +2742,7 @@ That's correct.
 [02:27:29] Art Bell:  
 Okay, folks. Again, it's been an honor to have you on the program. I really buy into all this, and you have a good night.
 
-[02:27:36] Unknown Speaker 19:  
+[02:27:36] Unknown Speaker 16:  
 Thank you. Thank you.
 
 [02:27:37] Art Bell:  
