@@ -705,7 +705,7 @@ Yeah.
 To do any sort of scaling exercise, you'd have to look at weather now compared with the weather a hundred years ago. So then you say, well, are the winds much stronger now compared with what they were a hundred years ago? And the answer is not noticeably. You know, are hurricanes more intense now than they were a hundred years ago? And the answer is not noticeably.
 
 [01:23:58] Linda Moulton Howe:  
-And, Art, a sign of the times on January seventh, two thousand, the Waukegan News Sun in Illinois had this headline: " Quote, Nicor buys insurance against warm weather." Nycor is a natural gas company headquartered in West Chicago. The story went on: " Quote, for the first time, Nycor said it has purchased a weather insurance policy designed to protect the company from losses in the event of unusually warm weather. The one-year policy, which became effective January first, will pay Nycor when the weather is more than six point five percent warmer than normal.
+And, Art, a sign of the times on January seventh, two thousand, the Waukegan News Sun in Illinois had this headline: " Quote, Nicor buys insurance against warm weather." Nycor is a natural gas company headquartered in West Chicago. The story went on: " Quote, for the first time, Nycor said it has purchased a weather insurance policy designed to protect the company from losses in the event of unusually warm weather. The one-year policy, which became effective January first, will pay Nycor when the weather is more than 6.5% warmer than normal.
 
 [01:24:39] Art Bell:  
 Wow.
