@@ -769,8 +769,11 @@ Well, in this clip, you're going to hear GIS member Roger say it's just a great 
 [01:06:43] Art Bell:  
 Here we go.
 
-[01:06:44] EVP recording:  
-It's First off, to show you guys, I'm completely dead. I'm completely dead. I'm completely dead.
+[01:06:44] Roger (recording):  
+It's First off, to show you guys,
+
+[01:06:47] EVP recording:  
+I'm completely dead. I'm completely dead. I'm completely dead.
 
 [01:07:04] Art Bell:  
 That's what's being said there. Does that sound like an old woman's voice? Listen again.
