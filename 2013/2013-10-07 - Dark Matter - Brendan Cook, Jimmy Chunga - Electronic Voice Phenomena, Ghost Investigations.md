@@ -323,7 +323,10 @@ And we used this device, and the voice was saying - because we were all kind of 
 Yeah, we had about seven, eight people there.
 
 [00:39:14] Brendan Cook:  
-Yeah, exactly. Which is more than we normally have, and the voice just simply said, " Be quiet." That was it. I mean, on on this device, it just said, " Be quiet." And it's again, it's a contextual thing. You know, if it was random, I could understand that, but when it's contextual like that, and it has to do with what you're dealing with, and you know what's happening, that's
+Yeah, exactly. Which is more than we normally have, and the voice just simply said, " Be quiet." That was it. I mean, on on this device, it just said, " Be quiet." And it's again, it's a contextual thing. You know, if it was random, I could understand that.
+
+[00:39:32] Jimmy Chunga:  
+But when it's contextual like that, and it has to do with what you're dealing with, and you know what's happening, that's
 
 [00:39:40] Jimmy Chunga:  
 Art, Brendan was very, as you know, you've had Brendan on, Brendan and Barbara for years. Brendan is very skeptical. When I was learning, when I was learning how to do this, I trained primarily under Barbara.
