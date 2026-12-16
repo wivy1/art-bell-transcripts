@@ -2239,7 +2239,7 @@ Well, all right, look.
 Holding on to something without proof.
 
 [01:46:35] Art Bell:  
-Look, all right, I'm, I'm, I'm going to hold that one right there. It seems to me that we're, we're not having productive arguments because the Big Bang theory, the Big Bang, we know it occurred, right? We hear the echoes of it. Scientists can find that, so we know it occurred. But scientists have no clue whatsoever what happened with regard to the Big Bang itself as it occurred or just prior to it occurring. We don't know. So, atheist friend, hold it right there. We'll find somebody eventually. I guarantee. Tennessee, maybe. Hello.
+Look, all right, I'm going to hold that one right there. It seems to me that we're, we're not having productive arguments because the Big Bang theory, the Big Bang, we know it occurred, right? We hear the echoes of it. Scientists can find that, so we know it occurred. But scientists have no clue whatsoever what happened with regard to the Big Bang itself as it occurred or just prior to it occurring. We don't know. So, atheist friend, hold it right there. We'll find somebody eventually. I guarantee. Tennessee, maybe. Hello.
 
 [01:47:11] Caller 28 (Candlelight LM):  
 Hi, Art. This is Timothy. I'm calling from Hendersonville, Tennessee.
