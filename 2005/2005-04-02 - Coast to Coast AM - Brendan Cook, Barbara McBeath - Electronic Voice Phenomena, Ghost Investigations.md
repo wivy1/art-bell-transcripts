@@ -1131,19 +1131,19 @@ And Roger answers, " Yep." And then this voice-it sounds to me like it's a kind 
 [01:32:36] Art Bell:  
 Let's take a listen. He cut. What did he cut? All right, here we go.
 
-[01:32:40] Jenny:  
+[01:32:40] Jenny (recording):  
 Did you hear about that girl in
 
-[01:32:41] Jenny:  
+[01:32:41] Jenny (recording):  
 Texas? That Walmart girl.
 
 [01:32:45] Art Bell:  
 Yeah. Hardly. I'm not. That one's hard to hear. Again, supposedly he's saying he cut. What did he cut? Now these these are only the guesses of the GIS about what's being said. And you're welcome to make your own. But again, what you're listening for is he cut. What did he cut? If you don't think it's that, what do you think it is?
 
-[01:33:16] Jenny:  
+[01:33:16] Jenny (recording):  
 Did you hear about that girl in Texas? That Walmart girl.
 
-[01:33:20] Unknown Speaker 4:  
+[01:33:20] Unknown Speaker 4 (recording):  
 Yeah. Yeah.
 
 [01:33:27] Art Bell:  
@@ -1800,25 +1800,25 @@ All right. Now, this one, I had set the laptop up again to record, and I was act
 [02:21:29] Art Bell:  
 Really? Here we go.
 
-[02:21:30] Brendan Cook:  
+[02:21:30] Brendan Cook (recording):  
 Yeah. When you go in that room, that laptop's
 
-[02:21:33] Brendan Cook:  
+[02:21:33] Brendan Cook (recording):  
 Sitting on the shelf, so be careful. The mic's kind of sticking out of that little wooden thing, also.
 
 [02:21:39] Art Bell:  
 Oh. All right, no question about it. That was a child's voice, and I guess we're going to have to talk about that again. A lot of recordings of children-very disturbing, but but it's what it is.
 
-[02:22:00] Brendan Cook:  
+[02:22:00] Brendan Cook (recording):  
 Yeah, when you go in that room, that laptop sitting on the shelf. So be careful. The mic's kind of sticking out of that little
 
-[02:22:06] Brendan Cook:  
+[02:22:06] Brendan Cook (recording):  
 Wooden thing,
 
-[02:22:14] Brendan Cook:  
+[02:22:14] Brendan Cook (recording):  
 Also.
 
-[02:22:17] Unknown Speaker 5:  
+[02:22:17] Unknown Speaker 5 (recording):  
 I'm
 
 [02:22:21] Art Bell:  
@@ -1878,7 +1878,7 @@ Be
 [02:24:13] Unknown Speaker 12:  
 Careful. Again.
 
-[02:24:19] Unknown Speaker 4:  
+[02:24:19] Unknown Speaker 4 (recording):  
 Please come and talk with us. Be careful. Be careful. Be careful. I
 
 [02:24:34] Art Bell:  
@@ -1968,7 +1968,7 @@ I don't
 [02:28:28] Art Bell:  
 Know. Let's play it and see.
 
-[02:28:30] Unknown Speaker 4:  
+[02:28:30] Unknown Speaker 4 (recording):  
 Right, let's go. Walls.
 
 [02:28:46] Art Bell:  
@@ -1995,7 +1995,7 @@ It will be for us.
 [02:29:05] Art Bell:  
 Really? All right. I'm listening again. We all are. See what you all think.
 
-[02:29:11] Unknown Speaker 4:  
+[02:29:11] Unknown Speaker 4 (recording):  
 All right, let's go.
 
 [02:29:25] Art Bell:  
@@ -2031,13 +2031,13 @@ Okay.
 [02:30:21] Unknown Speaker 13 (recording):  
 I'm working.
 
-[02:30:22] Unknown Speaker 13:  
+[02:30:22] Unknown Speaker 13 (recording):  
 Uh huh.
 
 [02:30:22] Brendan Cook (recording):  
 Thank you.
 
-[02:30:23] Unknown Speaker 13:  
+[02:30:23] Unknown Speaker 13 (recording):  
 Huh.
 
 I'm working.
@@ -2437,7 +2437,7 @@ Say something. Just talk. Hello. Do it again. Hello.
 [02:48:06] Unknown Speaker 5 (recording):  
 Okay.
 
-[02:48:09] Unknown Speaker 4:  
+[02:48:09] Unknown Speaker 4 (recording):  
 Thank you. Okay. Okay.
 
 [02:48:18] Caller 13 (Laurie):  
