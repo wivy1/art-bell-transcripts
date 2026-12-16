@@ -74,7 +74,7 @@ That's right, and Origen of Alexandria, and and many very sharp people were not 
 Elizabeth, what do you consider to be the best evidence for reincarnation? Regressive hypnosis, that sort of thing. What is the best evidence?
 
 [00:09:32] Elizabeth Clare Prophet:  
-I think the best evidence comes to us when when God sends an angel to us because we are ready to receive an understanding that we've had our recent past life, and that angel opens that past life to us and says, " Oh, okay. These are the good things you did in that life, and you've made a lot of progress in your field, etc., etc. But these are the other things, the negatives that are not so good. So the angel comes to warn you: get on the track of love because love is the fulfilling of the whole law, and move on with your life.
+I think the best evidence comes to us when when God sends an angel to us because we are ready to receive an understanding that we've had our recent past life, and that angel opens that past life to us and says, "Oh, okay. These are the good things you did in that life, and you've made a lot of progress in your field, etc., etc. But these are the other things, the negatives that are not so good." So the angel comes to warn you: get on the track of love because love is the fulfilling of the whole law, and move on with your life.
 
 [00:10:10] Art Bell:  
 Well, I believe that.
@@ -251,7 +251,7 @@ No.
 He talked about the various planes as well, and I was I was just wondering if if if you would, but apparently not.
 
 [00:28:51] Elizabeth Clare Prophet:  
-I should I should get a hold of that book. But getting back to these these individuals in this mansion.
+I should get a hold of that book. But getting back to these these individuals in this mansion.
 
 [00:28:58] Art Bell:  
 Yes.
