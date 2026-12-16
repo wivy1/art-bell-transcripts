@@ -1391,7 +1391,7 @@ Sure.
 To the point where they may not pay crucial attention to the physics of what's powering those spaceships, or what's powering the planet or the solar system, and the other physically based events that we have discussed on the show in previous weeks and months and years.
 
 [01:35:56] Art Bell:  
-All right, well hold it right there. We'll come back to you after the break. When we do come back, what I want to ask you about is the science of tetrahedral physics. In other words, if tetrahedral physics is a science, one that can be proven-that is the nature of science, right? Things you can repeat and prove, and the numbers and the mathematics are irrefutable. Then why are more scientists not looking at these numbers and simply confirming them? So mull that one over, and we will. We'll be back to you in a moment, Richard. You're listening to the American CBC Radio Network. Don't forget, internationally, get the USA Direct Access number or the AT and T operator, and then call us at eight hundred eight nine three zero nine zero three.
+All right, well hold it right there. We'll come back to you after the break. When we do come back, what I want to ask you about is the science of tetrahedral physics. In other words, if tetrahedral physics is a science, one that can be proven-that is the nature of science, right? Things you can repeat and prove, and the numbers and the mathematics are irrefutable. Then why are more scientists not looking at these numbers and simply confirming them? So mull that one over, and we will. We'll be back to you in a moment, Richard. You're listening to the American CBC Radio Network. Don't forget, internationally, get the USA Direct Access number or the AT and T operator, and then call us at 800-893-0903.
 
 [01:37:03] Art Bell:  
 To Richard C. Hoagland, are you there, Richard?
@@ -2346,7 +2346,7 @@ Come on, wake up out there! Don't touch that dial. Art Bell is taking
 Taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:35:38] Art Bell:  
-Once again, here I am reminding you. At any point outside the U.S., Canada, and Mexico, you can call us toll free internationally by getting hold of your AT and T Direct Access number or the AT and T operator, and then calling eight hundred eight nine three zero nine zero three. That's eight hundred eight nine three zero nine zero three. Now back to Richard C. Hoagland. Hi,
+Once again, here I am reminding you. At any point outside the U.S., Canada, and Mexico, you can call us toll free internationally by getting hold of your AT and T Direct Access number or the AT and T operator, and then calling 800-893-0903. That's eight hundred eight nine three zero nine zero three. Now back to Richard C. Hoagland. Hi,
 
 [02:36:04] Richard C. Hoagland:  
 Hi there.
