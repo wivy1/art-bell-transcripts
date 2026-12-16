@@ -1856,7 +1856,7 @@ A view?
 A moonscape view?
 
 [01:38:25] Richard C. Hoagland:  
-A room with a view? A room with a view? You know, choice real estate. We cannot apply conventional terrestrial late 20th century economics to this. If there's one thing I can say with absolute certainty, and I believe there's not very many things I can say with certainty other than this stuff is real, I can't. I can't say this. We're talking about high-rise structures, right?
+A room with a view? A room with a view? You know, choice real estate. We cannot apply conventional terrestrial late 20th century economics to this. If there's one thing I can say with absolute certainty, and I believe there's not very many things I can say with certainty other than this stuff is real, I can say this. We're talking about high-rise structures, right?
 
 [01:38:47] Art Bell:  
 Right.
