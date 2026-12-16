@@ -890,7 +890,7 @@ Yeah, because EMFs also are harmful, and I don't know if you've read much about 
 I've heard that from a lot of people.
 
 [00:58:43] Wayne Green:  
-Right. Well, there's several. There's there's a couple of really good books out on that, and of course, as I say, I recommend. Oh, one of the best books that I read recently is called " Maximize Immunity" by Doctor Bruno Combi, and a French doctor, and he has changed my way of eating completely. So, but there are a whole bunch of these books, and I've got a, as I say, a list of forty nine books that I recommend, and some of them are exciting. For instance, I have one book that explains how you can communicate with animals, and I don't mean just simple communication. I mean in depth.
+Right. Well, there's several. There's there's a couple of really good books out on that, and of course, as I say, I recommend. Oh, one of the best books that I read recently is called " Maximize Immunity" by Doctor Bruno Comby, and a French doctor, and he has changed my way of eating completely. So, but there are a whole bunch of these books, and I've got a, as I say, a list of forty nine books that I recommend, and some of them are exciting. For instance, I have one book that explains how you can communicate with animals, and I don't mean just simple communication. I mean in depth.
 
 [00:59:25] Art Bell:  
 Really?
@@ -1931,7 +1931,7 @@ Yeah, we've known Mike for years.
 I know he mentioned. In fact, he wanted me to call. He's kind of got a. He's sick tonight, so he couldn't get on here.
 
 [01:49:28] Wayne Green:  
-Well, feed him right. He won't get sick if you if you read Maximize Immunity by Doctor Bruno Combi. He will never be sick again.
+Well, feed him right. He won't get sick if you if you read Maximize Immunity by Doctor Bruno Comby. He will never be sick again.
 
 [01:49:36] Caller 17:  
 Well, I'll have I have your all your numbers here, so I'll give you a call and get a list of your books.
