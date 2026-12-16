@@ -1181,7 +1181,7 @@ From ABC News.
 [01:53:43] Gil Fox:  
 I'm Gil Fox. He's been judged not guilty, but President Clinton says he is sorry for what he did.
 
-[01:53:50] Bill Clinton:  
+[01:53:50] Bill Clinton (recording):  
 I want to say again to the American people how profoundly sorry I am for what I said and did to trigger these events and the great burden they have imposed on the Congress and on the American people.
 
 [01:54:06] Gil Fox:  
