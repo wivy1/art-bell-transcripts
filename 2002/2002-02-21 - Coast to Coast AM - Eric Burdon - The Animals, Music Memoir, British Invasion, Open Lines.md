@@ -1646,7 +1646,7 @@ No, we're talking about Presley a while ago, and this record, sort of different 
 All right. Well, once again, back to Eric Burdon. Eric, the House of the Rising Sun. I did want to ask you quickly about that. Did you ever get down to the real House of the Rising Sun in New Orleans?
 
 [02:09:46] Eric Burdon:  
-Yeah, I found eventually located what I believed to be the original house, Rising Sun. It's owned by a very well-known attorney in New Orleans, and it's located on St. Louis Street, and has been carefully restored to its pristine original state. And I was lucky enough to be invited there to dinner one night, and to my surprise, the gathering of people there were basically comprised of about 40 Catholic nuns, two high-ranking police officers, and a couple of high court judges.
+Yeah, I found, eventually located what I believed to be the original House of the Rising Sun. It's owned by a very well-known attorney in New Orleans, and it's located on St. Louis Street, and has been carefully restored to its pristine original state. And I was lucky enough to be invited there to dinner one night, and to my surprise, the gathering of people there were basically comprised of about 40 Catholic nuns, two high-ranking police officers, and a couple of high court judges.
 
 [02:10:36] Art Bell:  
 Oh my!
