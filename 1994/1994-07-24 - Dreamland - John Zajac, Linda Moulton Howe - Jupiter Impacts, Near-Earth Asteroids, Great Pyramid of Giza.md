@@ -467,7 +467,7 @@ From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell.
 Now again, here I am, Dreamland on a Sunday evenings. John Zajac is my guest, and we'll get back to him in just a moment. And John, here's a quick question for you. In by fax from Albuquerque. "A quick question for your guest. What is your best guess as to when this dark body, the one you referred to, will again pay us a visit?" John?
 
 [00:42:58] John Zajac:  
-Well, that dark body probably is due for, well, another couple of million years.
+Well, that dark body probably isn't due for, well, another couple of million years.
 
 [00:43:03] Art Bell:  
 Oh, good.
