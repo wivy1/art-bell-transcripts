@@ -317,7 +317,7 @@ No, no. But what is interesting is we did, you know, obviously after we heard th
 Oh really?
 
 [00:47:08] Barbara McBeath:  
-We audibly heard him the second.
+We audibly heard him the second time.
 
 [00:47:10] Art Bell:  
 Boy, Barbara, I can barely hear you.
@@ -326,10 +326,16 @@ Boy, Barbara, I can barely hear you.
 I said we audibly heard him when we went back the second time.
 
 [00:47:18] Art Bell:  
-You did.
+You did?
 
 [00:47:18] Barbara McBeath:  
-We heard there was three of us that heard him out loud. He was pretty loud. We could not make out what it said. And in fact, when I first heard it, I thought the lady that owned the building had her child there or something. And I had said to Roger, I hope she doesn't have children here. And then you know I went and sought her out and found out that she did not have children there. She won't bring her children.
+We heard... there was three of us that heard him.
+
+[00:47:21] Art Bell:  
+Out loud?
+
+[00:47:23] Barbara McBeath:  
+He was pretty loud. We could not make out what it said. And in fact, when I first heard it, I thought the lady that owned the building had her child there or something. And I had said to Roger, I hope she doesn't have children here. And then you know I went and sought her out and found out that she did not have children there. She won't bring her children.
 
 [00:47:51] Art Bell:  
 Okay, we've always talked about people with EVP, and I've got a question. Corey from Minneapolis emailed me and said, "Hey, Art, I'm not sure whether you take. Of course, I take questions from my guests, but he wants to know whether you all have ever picked up the sound of an animal or any animal sounds at all, or what you thought were animal sounds from the other side.
