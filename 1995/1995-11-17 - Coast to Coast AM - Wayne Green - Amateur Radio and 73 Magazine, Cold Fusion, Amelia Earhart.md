@@ -14,7 +14,7 @@ It is. Good morning, everybody. I'm Art Bell from the High Desert to the Nation.
 All the way from New Hampshire, getting up early, the great grandfather of ham radio, a man who probably sent the first signals with sparks, a man who has been a supporter and honorary member of the American Radio Relay League Board of Directors nearly since day one, owner and publisher of QST magazine. It's Wayne Green.
 
 [00:01:32] Wayne Green:  
-That?
+QST? What's that?
 
 [00:01:36] Art Bell:  
 How you doing, Wayne?
