@@ -1944,13 +1944,13 @@ But he was quite a bit further down that road, huh?
 Right. And so I don't know why he objects to the fact that we are. are called Father God. True, it is true that God is a father, but we are, as it were, designated in the function of priest, and so the assumption is that we are living our lives based on the teaching of the father.
 
 [02:04:07] Art Bell:  
-Well, maybe you just should have said we're we're fathers with a small F or something. I don't
+Well, maybe you just should have said we're we're fathers with a small F or something. I don't know.
 
-[02:04:10] Rama P. Coomaraswamy:  
-Know. Yes,
+[02:04:11] Rama P. Coomaraswamy:  
+Yes, I think that would be fine.
 
-[02:04:11] Art Bell:  
-I think that would be fine. First time caller line, you're on the air with Father Coomaraswamy.
+[02:04:12] Art Bell:  
+First time caller line, you're on the air with Father Coomaraswamy.
 
 [02:04:16] Caller 21 (Patrick):  
 Okay, Patrick from Apopka Beach.
