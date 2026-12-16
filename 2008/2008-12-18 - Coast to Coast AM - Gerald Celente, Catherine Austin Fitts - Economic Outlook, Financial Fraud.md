@@ -579,7 +579,7 @@ Well, let me be a tough guy, and let me go back to basics.
 Get as tough as you want.
 
 [01:18:37] Catherine Austin Fitts:  
-Okay, so the court. I was at a dinner party up in Washington at the end of 2007, and the fellow next to me worked at the General Accounting Office. It's now General Accountability Office (GAO) is terribly depressed. I said, "What's the matter?" He said, "I just saw the most recent community surveys from the Census Department, and they're reporting that the average American watches 8.5 hours a day of television."
+Okay, so the court. I was at a dinner party up in Washington at the end of 2007, and the fellow next to me worked at the General Accounting Office (it's now General Accountability Office, GAO) and is terribly depressed. I said, "What's the matter?" He said, "I just saw the most recent community surveys from the Census Department, and they're reporting that the average American watches 8.5 hours a day of television."
 
 [01:19:05] Art Bell:  
 Right.
