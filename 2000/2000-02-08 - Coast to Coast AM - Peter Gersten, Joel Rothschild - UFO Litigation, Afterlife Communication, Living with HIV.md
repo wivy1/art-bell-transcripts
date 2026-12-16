@@ -945,14 +945,12 @@ Right. No, and these are the things that happen
 To
 
 [01:27:07] Joel Rothschild:  
-Me, and that's the nice thing about my book. Signals is that forget about all the hatred and and the the crap like that. Faxes. I'm getting people coming forward and telling me that they were embarrassed to tell these stories. This guy at the book signing said he he never told anyone the story. He did, and it's amazing how many people I'm getting twenty thirty emails a day. People telling me similar things that have happened. Are you
+Me, and that's the nice thing about my book. Signals is that forget about all the hatred and and the the crap like that. Faxes. I'm getting people coming forward and telling me that they were embarrassed to tell these stories. This guy at the book signing said he he never told anyone the story. He did, and it's amazing how many people I'm getting twenty thirty emails a day. People telling me similar things that have happened.
 
 [01:27:30] Art Bell:  
-Willing to accept email? I guess I better ask you
+Are you willing to accept email? I guess I better ask you that.
 
 [01:27:32] Joel Rothschild:  
-That.
-
 Oh yeah.
 
 [01:27:33] Art Bell:  
