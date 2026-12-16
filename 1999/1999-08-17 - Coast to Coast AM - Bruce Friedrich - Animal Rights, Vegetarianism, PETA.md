@@ -35,7 +35,7 @@ How you doing?
 [00:24:20] Art Bell:  
 Extinguish your radio, please.
 
-[00:24:21] Caller 1:  
+[00:24:21] Art Bell:  
 Thank you.
 
 [00:24:22] Art Bell:  
