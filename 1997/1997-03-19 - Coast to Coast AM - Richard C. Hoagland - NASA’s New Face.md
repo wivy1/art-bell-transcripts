@@ -764,10 +764,10 @@ Okay.
 Well, I
 
 [01:08:10] Richard C. Hoagland:  
-Don't know what to say. I mean, so we've got astronauts reporting. Was that a flash? The light flashed by me. There it is again. I thought I must be seeing things. I mean, there's no way to know what they were looking at. We don't have
+Don't know what to say. I mean, so we've got astronauts reporting. Was that a flash? The light flashed by me. There it is again. I thought I must be seeing things. I mean, there's no way to know what they were looking at. We don't have video.
 
 [01:08:20] Art Bell:  
-Video. Well, if you read into the second page, yeah, that's right. We don't have video.
+Well, if you read into the second page, yeah, that's right. We don't have video.
 
 [01:08:23] Richard C. Hoagland:  
 But we do have video of STS-48. That's right. Apparently, there's another example that was shown where we have video of things equally as impressive as STS-48. And I don't remember which mission, but we, you know, I just think we'd get into shuttle missions
