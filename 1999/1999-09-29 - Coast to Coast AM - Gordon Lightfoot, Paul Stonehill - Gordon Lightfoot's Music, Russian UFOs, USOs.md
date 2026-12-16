@@ -113,7 +113,7 @@ So the melody came first, the inspiration for the melody first, and then later t
 Usually, yeah, usually it's that way.
 
 [00:11:07] Art Bell:  
-Spiritual again. Here's a fax I want to read you from somebody that I think you may understand. It says, "I too am an avid fan of Gordon Lightfoot, Art, and I've been for many years. His appearance on your show next week will be very special for my wife and myself. Not only because we love his music, but also because of the following reason. My wife's brother was struck with multiple sclerosis in 1971. By 75, the disease had progressed to the point of total confinement. Betty loved music, so I introduced him to the music of Gordon Lightfoot. He loved all of it from the first time he heard it. But there was one song that he especially loved. That song was 'The Watchman's Gone.' Art, I swear to you, the following is true. Jimmy ended up in the hospital with complications. Was in very bad shape. Went into a coma. Hung on for a few days. While we were there, I walked out of his room and into a lounge area just for a moment to have a cup of coffee. It's about three in the morning. The lounge was empty. There was soft music being played. As I sat there, amazingly, Gordon Lightfoot's 'The Watchman's Gone' came on. After listening to it, went back to Jimmy's room to give someone else a break, and found that Jimmy had just passed on."
+Spiritual again. Here's a fax I want to read you from somebody that I think you may understand. It says, "I too am an avid fan of Gordon Lightfoot, Art, and I've been for many years. His appearance on your show next week will be very special for my wife and myself. Not only because we love his music, but also because of the following reason. My wife's brother was struck with multiple sclerosis in 1971. By 75, the disease had progressed to the point of total confinement. He loved music, so I introduced him to the music of Gordon Lightfoot. He loved all of it from the first time he heard it. But there was one song that he especially loved. That song was 'The Watchman's Gone.' Art, I swear to you, the following is true. Jimmy ended up in the hospital with complications. Was in very bad shape. Went into a coma. Hung on for a few days. While we were there, I walked out of his room and into a lounge area just for a moment to have a cup of coffee. It's about three in the morning. The lounge was empty. There was soft music being played. As I sat there, amazingly, Gordon Lightfoot's 'The Watchman's Gone' came on. After listening to it, went back to Jimmy's room to give someone else a break, and found that Jimmy had just passed on."
 
 [00:12:24] Gordon Lightfoot:  
 Oh my goodness! Yeah. Oh, oh dear.
@@ -1204,7 +1204,13 @@ Art. My name is Paul. I'm from Pomona.
 Hi, Paul.
 
 [01:58:37] Caller 1 (Paul):  
-First time caller. Yes, and I enjoy your show. Thank you. Very interesting. You have a very interesting show. Anyway, my question is this. Now, first, I've got to premise it first. That first off, I believe UFOs is a real phenomenon. Matter of fact, it's a scientific term. The government does, in fact, admit to UFOs, but they don't admit to them being extraterrestrial. All right, that's at least to my understanding. Now, my question is this. Now, premising that UFOs are not extraterrestrial, why is it important to you personally, Paul, that they are extraterrestrial? Why would you? Why would it be important?
+First time caller. Yes, and I enjoy your show.
+
+[01:58:41] Art Bell:  
+Thank you.
+
+[01:58:41] Caller 1 (Paul):  
+Very interesting. You have a very interesting show. Anyway, my question is this. Now, first, I've got to premise it first. That first off, I believe UFOs is a real phenomenon. Matter of fact, it's a scientific term. The government does, in fact, admit to UFOs, but they don't admit to them being extraterrestrial. All right, that's at least to my understanding. Now, my question is this. Now, premising that UFOs are not extraterrestrial, why is it important to you personally, Paul, that they are extraterrestrial? Why would you? Why would it be important?
 
 [01:59:18] Paul Stonehill:  
 It's not, as I mentioned. It's in case of Tunguska phenomenon. I do think, in my opinion, that it was an extraterrestrial object. But generally, based on my research, maybe my interest in this whole research, I tend to believe that there is something at the bottom of the oceans that is trying to interact with us, or to at least to study us.
@@ -1555,10 +1561,10 @@ Obviously you do. We'll leave it there. West of the Rockies, you're on the air w
 Good morning, Paul. Good morning, Art.
 
 [02:20:17] Art Bell:  
-Hi, I can barely hear you, sir. You're gonna have to yell at us. Okay.
+Hi, I can barely hear you, sir. You're gonna have to yell at us.
 
 [02:20:20] Caller 7 (Bud Z. Green):  
-Hey, Art, can I use my nickname?
+Okay. Hey, Art, can I use my nickname?
 
 [02:20:23] Art Bell:  
 Ah, I don't know. What is it?
