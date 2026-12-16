@@ -1496,19 +1496,13 @@ Okay, I have one more question for you, Elaine. At any time when you've had a cl
 Yeah, yeah, yeah. And when we first met, or when we first had that face-to-face encounter, he tried to talk to me the night before. I mean, the night after that.
 
 [01:57:13] Art Bell:  
-In what way? In what way? He mentioned telepathy. You're talking about vocal sounds,
+In what way? In what way? He mentioned telepathy. You're talking about vocal sounds, or
 
 [01:57:20] Elaine:  
-Or yeah,
+Yeah.
 
 [01:57:20] Art Bell:  
-Vocal
-
-[01:57:21] Elaine:  
-Sounds
-
-[01:57:21] Art Bell:  
-Out loud. Then, okay,
+Vocal sounds out loud. Then, okay,
 
 [01:57:23] Elaine:  
 It was kind of a chirping, bird-type sound, and it had a lot of feeling in it. I could feel what he was feeling, so it may have been both telepathy and voice type. And then again, at the side of the house one night, about maybe a month or so later, he was next to the house, and I could hear him trying to get my attention, but I just didn't have the courage to go out there and try to talk to him.
