@@ -979,8 +979,11 @@ Okay. And one other question: Did you ever live in New York City at the very ear
 [02:30:16] Dean Koontz:  
 I used to be in New York a lot. I lived in Pennsylvania. I never lived in the city itself.
 
-[02:30:22] Art Bell:  
-Okay. Thank you. All right, Dean. Are you good to go for another hour of questions?
+[02:30:22] Caller 3 (Catherine):  
+Okay. Thank you.
+
+[02:30:23] Art Bell:  
+All right, Dean. Are you good to go for another hour of questions?
 
 [02:30:26] Dean Koontz:  
 As long as you want me, there, Art.
