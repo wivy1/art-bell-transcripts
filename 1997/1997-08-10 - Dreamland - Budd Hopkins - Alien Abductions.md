@@ -29,19 +29,19 @@ Well, we probably sat there, well, probably it seemed like forever, but probably
 Okay. And in those five minutes, did anybody in the group try to go closer?
 
 [00:07:39] Steve Goodbread:  
-No, I couldn't get anybody to get out of the van. I didn't have the camera with me. And a few that were there had a camera. And I tried to get them to open the door and step out and get a photograph. They wouldn't do it. And then when I went over to my door, they all screamed at me, don't open the door, don't open the door. They were all terrified, I guess.  But nobody. We would have had to cross the canal. There was no where we were. There was no bridge. There was nothing. No way to cross. There wouldn't have been any way to get any closer. And nor the you know when you see something you don't know what it is,
+No, I couldn't get anybody to get out of the van. I didn't have the camera with me. And a few that were there had a camera. And I tried to get them to open the door and step out and get a photograph. They wouldn't do it. And then when I went over to my door, they all screamed at me, don't open the door, don't open the door. They were all terrified, I guess.  But nobody. We would have had to cross the canal. There was no where we were. There was no bridge. There was nothing. No way to cross. There wouldn't have been any way to get any closer. And nor the you know when you see something you don't know what it is, the best thing to do is not to go closer.
 
 [00:08:14] Linda Moulton Howe:  
-Best been in this country for 42 years of your life. Intuitively, at your gut level, did you feel that you were looking at something that was some sort of a separate kind of creature?
+Well, you've been in this country for 42 years of your life. Intuitively, at your gut level, did you feel that you were looking at something that was some sort of a separate kind of creature?
 
 [00:08:26] Steve Goodbread:  
 I, when I was initially sitting there, I was in awe of what was over there. I, you know, I didn't think about it being something phony. It didn't appear to be phony. It appeared to be something over there, unique, and something I couldn't explain. And I was, you know, I was just as much in awe as everybody else. I was kind of peeking over there, trying to figure out what it was. And you know, I guess if I would have thought about it being somebody over there trying to play a prank, I might have tried to get over there and stop it. You know, because I'm not, I don't want my tour operation to get into any type of deal like that. Nor do I want anybody else down there playing jokes on us that are going down there. But, you know, my intuition was that it was real.
 
 [00:09:09] Linda Moulton Howe:  
-Okay. Whatever it was. Another tour guide, Dow Rowland of Everglade Day Safari, had four adults and two boys in his van when they saw a primate
+Okay. Whatever it was. Another tour guide, Dow Rowland of Everglade Day Safari, had four adults and two boys in his van when they saw a primate creature three times. Dow Rowland.
 
 [00:09:16] Dow Rowland:  
-We turned and looked the direction he was looking, and about a hundred yards up the road, at the edge of the brush out near outside what it looked like.
+Eight-year-old shouts, "Bigfoot! Bigfoot!" I guess he'd seen on TV or something. Anyhow, we turned and looked the direction he was looking, and about a hundred yards up the road, at the edge of the brush out near outside was Bigfoot, and that's what it looked like.
 
 [00:09:45] Linda Moulton Howe:  
 What were you seeing in terms of height and color and so forth?
