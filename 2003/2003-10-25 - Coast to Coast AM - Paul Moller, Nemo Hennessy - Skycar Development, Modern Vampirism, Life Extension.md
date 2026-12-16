@@ -2162,7 +2162,7 @@ Yes.
 And the wings represent flight, freedom, rising above the current human condition. And the moon behind is a reminder of the night side. The ancient city of Ur in Sumeria was dedicated to the moon god. Our priesthood is the priesthood of Ur.
 
 [02:45:51] Art Bell:  
-We're doing this interview, and you know what? I don't even know where you, what part of the country are you?
+We're doing this interview, and you know what? I don't even know where you, what part of the country are you in?
 
 [02:45:55] Nemo Hennessy:  
 Oh, I'm in Washington State.
@@ -2516,7 +2516,7 @@ So how about that?
 All right. First of all, I am a member, also of the Church of Satan, which I became familiar with about oh, I guess that was about fifteen years ago.
 
 [03:11:21] Art Bell:  
-You are you did tell me that?
+You are? You didn't tell me that.
 
 [03:11:22] Nemo Hennessy:  
 Oh well, it's not a problem.
