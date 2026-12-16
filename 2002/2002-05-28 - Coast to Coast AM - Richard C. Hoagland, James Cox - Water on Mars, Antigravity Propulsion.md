@@ -2558,7 +2558,13 @@ I am in Pullman, Washington.
 Okay.
 
 [02:09:23] Caller 3:  
-With WSU, Washington State University. Yes, sir. I am just amazed by this gentleman, Mr. Cox. I am genuinely impressed.
+With WSU, Washington State University.
+
+[02:09:27] Art Bell:  
+Yes, sir.
+
+[02:09:28] Caller 3:  
+I am just amazed by this gentleman, Mr. Cox. I am genuinely impressed.
 
 [02:09:33] James Cox:  
 Well, thank you very much. At least there's one person out there.
