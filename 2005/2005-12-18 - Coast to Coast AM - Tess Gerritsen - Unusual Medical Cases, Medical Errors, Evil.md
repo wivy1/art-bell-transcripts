@@ -1591,7 +1591,13 @@ But I still say the odds against say three generations of one particular horribl
 Yeah, it's true. You know, I think that what you need to do is look at serial killers who did not raise their own children and see if their kids ended up bad, despite the fact they had no contact with dear old dad.
 
 [01:58:45] Art Bell:  
-If it proves out that it is genetic, what would you do? And there becomes a test for it, which inevitably there would, because once we've already unraveled the genome, and now we're looking at these smaller pieces, parts, right within the genome, and eventually, perhaps, we'll discover it is a genetic thing. And then what?
+If it proves out that it is genetic.
+
+[01:58:48] Tess Gerritsen:  
+What would you do?
+
+[01:58:49] Art Bell:  
+And there becomes a test for it, which inevitably there would, because once we've already unraveled the genome, and now we're looking at these smaller pieces, parts, right within the genome, and eventually, perhaps, we'll discover it is a genetic thing. And then what?
 
 [01:59:05] Tess Gerritsen:  
 That's a good question. What does society do with it? You know, do you punish somebody before they've done anything wrong? Do you change? You know, take away their civil liberties.
