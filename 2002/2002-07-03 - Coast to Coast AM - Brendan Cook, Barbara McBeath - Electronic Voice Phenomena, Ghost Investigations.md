@@ -617,10 +617,10 @@ Barbara,
 Oh, I want to be buried.
 
 [00:53:35] Art Bell:  
-Buried,
+Buried, huh?
 
 [00:53:36] Barbara McBeath:  
-Huh? Yeah.
+Yeah.
 
 [00:53:37] Art Bell:  
 I guess because it just sounds like such a lonely little trek to be making around your own gravesite.
