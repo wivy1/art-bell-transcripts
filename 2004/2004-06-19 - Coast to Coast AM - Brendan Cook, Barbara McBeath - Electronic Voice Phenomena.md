@@ -842,7 +842,7 @@ And Brendan had gone downstairs to make sure nobody else was down there. And bec
 [01:12:21] Art Bell:  
 All right. Here we go. Listen carefully.
 
-[01:12:24] EVP recording:  
+[01:12:24] Brendan Cook (recording):  
 Is anyone else down here?
 
 [01:12:36] Art Bell:  
@@ -884,7 +884,7 @@ Yeah.
 [01:13:53] Art Bell:  
 All right. It sounded like I need more. I listen to that. Let's play it again. Here you go again, folks. Is this or is this not a child's voice?
 
-[01:14:03] EVP recording:  
+[01:14:03] Brendan Cook (recording):  
 Does anyone else down
 
 [01:14:14] Art Bell:  
@@ -1178,7 +1178,7 @@ He was talking about me. They didn't know where I was, and it sounds like a chil
 [01:32:08] Art Bell:  
 Can't see. All right, here we go.
 
-[01:32:09] EVP recording:  
+[01:32:09] Brendan Cook (recording):  
 All right, let's see if Brendan
 
 [01:32:25] Art Bell:  
@@ -1310,13 +1310,13 @@ And we kind of got off the subject of ghosts, and we started talking about somet
 [01:39:50] Art Bell:  
 Here we go.
 
-[01:39:52] EVP recording:  
+[01:39:52] Brendan Cook (recording):  
 Kids just went nuts and started breaking all the cars and lighting them on fire.
 
 [01:40:07] Art Bell:  
 Oh. All that one's really something. Let's do that one again right away. Again, you're hearing Brendan's voice, just talking about some kids who are breaking into cars and then lighting them on fire. But the voice, listen to the voice.
 
-[01:40:23] EVP recording:  
+[01:40:23] Brendan Cook (recording):  
 Kids just went nuts and started breaking all the cars and lighting them on
 
 [01:40:38] Art Bell:  
@@ -1364,13 +1364,13 @@ On this one, it's in the same theater, and you'll hear Brendan say, "I can hear 
 [01:43:32] Art Bell:  
 We're not done. Here we go.
 
-[01:43:33] EVP recording:  
+[01:43:33] Brendan Cook (recording):  
 I hear it from back here.
 
 [01:43:43] Art Bell:  
 Here it comes. Here it comes. Here it comes. That's very, very, very clear. Her voice is. There's no question about what she's saying. We're not done. Is indeed what she's saying. Listen,
 
-[01:43:55] EVP recording:  
+[01:43:55] Brendan Cook (recording):  
 I'm here from back here.
 
 [01:44:06] Art Bell:  
@@ -1454,13 +1454,13 @@ And after that, after she says that, you're gonna hear, it sounds like a young g
 [01:52:32] Art Bell:  
 Yeah, it's an important distinction. Let's see what everyone hears.
 
-[01:52:35] EVP recording:  
+[01:52:35] Barbara McBeath (recording):  
 If anyone's in the car, please get out.
 
 [01:52:50] Art Bell:  
 I'm not sure. I don't know what I hear. I'm going to have to try it again. I don't know that I hear that. Let me let, let's try it again.
 
-[01:52:58] EVP recording:  
+[01:52:58] Barbara McBeath (recording):  
 If anyone's in the car, please get out.
 
 [01:53:06] Art Bell:  
@@ -1748,7 +1748,7 @@ Yes.
 [02:05:52] Art Bell:  
 Uh-huh. Let's listen to this.
 
-[02:05:56] EVP recording:  
+[02:05:56] Barbara McBeath (recording):  
 Where's the little, where's the little pin that was
 
 [02:06:20] Art Bell:  
@@ -1760,8 +1760,17 @@ Yes.
 [02:06:26] Art Bell:  
 Oh, Barbara. Mark, you know, I think I agree with Brendan. Geez, one more time.
 
-[02:06:36] EVP recording:  
-Where's the little Where's the little pin that was in it? It's in it. In what? In
+[02:06:36] Barbara McBeath (recording):  
+Where's the little Where's the little pin that was in it?
+
+[02:06:36] Brendan Cook (recording):  
+It's in it.
+
+[02:06:36] Barbara McBeath (recording):  
+In what?
+
+[02:06:36] Brendan Cook (recording):  
+In
 
 [02:07:02] Art Bell:  
 Oh, good lord! How did you react when you heard that one, Barbara?
@@ -2036,8 +2045,17 @@ My digital recorder. And you'll hear me ask, "It's the stop when I do no," and B
 [02:23:17] Art Bell:  
 Oh, really? Okay, here we go.
 
+[02:23:20] Barbara McBeath (recording):  
+Is the stop one I do? No.
+
+[02:23:20] Brendan Cook (recording):  
+It stops. It stops it.
+
+[02:23:20] Barbara McBeath (recording):  
+Oh.
+
 [02:23:20] EVP recording:  
-Is the stop one I do? No. It stops. It stops it. Oh. No. No. No. No.
+No. No. No. No.
 
 [02:23:38] Art Bell:  
 I don't know what it's talking about. Maybe it's referring to the button.
@@ -2048,8 +2066,17 @@ I don't know.
 [02:23:45] Art Bell:  
 Well, I mean that if it's contextual, then that's what you were talking about, right? If you push this or push that, right? Yes. So maybe it was referring to that. I mean, listen again; it's in context.
 
+[02:23:58] Barbara McBeath (recording):  
+Is the stop one I do? No.
+
+[02:23:58] Brendan Cook (recording):  
+It stops. It stops. It.
+
+[02:23:58] Barbara McBeath (recording):  
+Oh.
+
 [02:23:58] EVP recording:  
-Is the stop one I do? No. It stops. It stops. It. Oh. No. No. No. No. No.
+No. No. No. No. No.
 
 [02:24:14] Art Bell:  
 There you go. There are some who will say, "Well, could that be Barb's voice?"
@@ -2084,8 +2111,11 @@ But it sounds like someone saying, "There's no one to help him."
 [02:25:33] Art Bell:  
 Make up your own minds, folks. Here it is.
 
+[02:25:40] Brendan Cook (recording):  
+John, there's a lot of dust in here. There's definitely a lot of dust in here.
+
 [02:25:40] EVP recording:  
-John, there's a lot of dust in here. There's definitely a lot of dust in here. There's no one important. There's no one important. There's no one important.
+There's no one important. There's no one important. There's no one important.
 
 [02:25:58] Art Bell:  
 Oh, now that's very interesting. That is hard to discern the sex of the voice that we're hearing. I agree with that. There's no one to help him. Meaning what? The dust? Is it in context or is this just a grab out of the ether? Listen carefully, it is very interesting. Dust? I think there's a lot of dust in here. I think there's definitely a lot of dust in here. There's no one in the building. There's no one in the building. Again, the same monotone in there again. That's all right.
@@ -2185,13 +2215,13 @@ All right, on this one, you're going to hear me saying we were talking about a g
 [02:34:39] Art Bell:  
 We can talk. Here we go. Oh no, no, no, we don't go there. That was kind of a good place to go, but it wasn't the place that we're about to go. It helps to have the right CD and the right player. Sorry about that. All right, coming up number 17, and again, you'll hear something that says apparently we can talk. Listen.
 
-[02:35:04] EVP recording:  
+[02:35:04] Barbara McBeath (recording):  
 You can tell he's real draggy and quiet, and it hurts him
 
 [02:35:22] Art Bell:  
 There was almost some inflection in that voice if you listen carefully. We can talk. There's almost inflection there. Listen.
 
-[02:35:36] EVP recording:  
+[02:35:36] Barbara McBeath (recording):  
 I can tell it's so raggy and quiet and hard.
 
 [02:35:43] Art Bell:  
@@ -2209,13 +2239,13 @@ Yeah. No. Okay. Now, how's this for irony? We were in Barbara's library, myself 
 [02:36:48] Art Bell:  
 Okay, here we go.
 
-[02:36:50] EVP recording:  
+[02:36:50] Brendan Cook (recording):  
 Select microphone. We got a feed on it.
 
 [02:36:58] Art Bell:  
 Oh God. Clearly saying I'll get the key back. I suppose you know it could be something else, and it could be the psychological suggestion that we've been told by these two what they think it says. But I mean, it does say that, doesn't it? Listen again.
 
-[02:37:22] EVP recording:  
+[02:37:22] Brendan Cook (recording):  
 Select microphone. We got a feed on
 
 [02:37:29] Art Bell:  
@@ -2341,14 +2371,20 @@ All right. Well, on this one, this also was recorded in Barbara's house at the t
 [02:42:19] Art Bell:  
 Huh? Indicating somebody has a sense of humor or understands humor on the other side. Maybe here we go.
 
-[02:42:29] EVP recording:  
-Would you say again? This is the very beginning.
+[02:42:29] Roger McBeath (recording):  
+Would you say again?
+
+[02:42:29] Brendan Cook (recording):  
+This is the very beginning.
 
 [02:42:40] Art Bell:  
 I'm trying to make out for sure what was said there. That sounds like a, I think a relatively young woman. Here you go.
 
-[02:42:49] EVP recording:  
-Was he here then? This is the very beginning.
+[02:42:49] Roger McBeath (recording):  
+Was he here then?
+
+[02:42:49] Brendan Cook (recording):  
+This is the very beginning.
 
 [02:42:58] Art Bell:  
 Sounds like a relatively young woman, I would say.
