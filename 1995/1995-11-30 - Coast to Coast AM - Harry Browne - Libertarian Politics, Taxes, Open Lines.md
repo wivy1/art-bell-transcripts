@@ -932,10 +932,10 @@ You remember that moment when they took the the Network guy into the big the big
 Well, I appreciate the the faxer's concern for my health and my welfare, and believe me, I do not have a death wish. I will take care of myself. And
 
 [01:46:06] Art Bell:  
-But you are tampering with the basic forces of nature here. Well, I'm
+But you are tampering with the basic forces of nature here.
 
 [01:46:10] Harry Browne:  
-Tampering with the basic forces of politics. I'm trying to restore the basic forces of nature.
+Well, I'm tampering with the basic forces of politics. I'm trying to restore the basic forces of nature.
 
 [01:46:16] Art Bell:  
 Good, good line, good line, Harry. West of the Rockies, you're on the air with Harry Browne. Hello.
