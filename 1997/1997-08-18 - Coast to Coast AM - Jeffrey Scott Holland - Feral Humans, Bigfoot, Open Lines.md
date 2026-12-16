@@ -27,7 +27,19 @@ First, let me talk to you about Valdada. What I'm going to do is take their comm
 Good morning.
 
 [00:25:33] Art Bell:  
-Hi. Hi. Good guess. I'm the only one here. Oh, good. So when I answer the phone, that means it's me.
+Hi.
+
+[00:25:33] Caller 1:  
+Hi.
+
+[00:25:34] Art Bell:  
+Good guess. I'm the only one here.
+
+[00:25:36] Caller 1:  
+Oh, good.
+
+[00:25:36] Art Bell:  
+So when I answer the phone, that means it's me.
 
 [00:25:39] Caller 1:  
 Oh, okay. Good. I just wonder. I want to ask you if you can give us it on Mister Fidget and the fidgets you got.
