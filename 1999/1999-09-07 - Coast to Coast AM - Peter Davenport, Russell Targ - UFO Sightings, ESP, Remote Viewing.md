@@ -105,7 +105,7 @@ And let me just play the cut of what this pilot reported to us was reported on t
 [00:17:45] Portland Pilot (recording):  
 Well, we just watched the local news here tonight in Portland, and they just reported to us that there were a bunch of sightings of the Russian space junk reentering the atmosphere last night. There were tons of people that sighted this and reported it, and that's what the official explanation of that was. So this contradicts the fact that they said this happened a week ago.
 
-[00:18:06] Peter Davenport:  
+[00:18:06] Peter Davenport (recording):  
 Yeah. So you're reporting on the seventh of September that the news just reported that there were sightings Monday night, the sixth of September, of alleged Russian booster space junk?
 
 [00:18:18] Portland Pilot (recording):  
