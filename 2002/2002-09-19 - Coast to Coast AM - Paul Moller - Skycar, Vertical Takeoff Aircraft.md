@@ -722,10 +722,10 @@ Sure. In that case, you would just get into there. You just code in a number two
 And I'm going to be there in 15 minutes.
 
 [01:19:09] Paul Moller:  
-That's correct. And it's going to land itself.
+That's correct. And it's going to land itself. It's going to take off, and it's going to land itself.
 
 [01:19:13] Art Bell:  
-It's going to take off, and it's going to land itself. I notice you have windows. I'm looking at the front of the 400 right now, and you've got a nice window just like you would have in a sports car. Say, is that a wraparound window? Can you?
+I notice you have windows. I'm looking at the front of the 400 right now, and you've got a nice window just like you would have in a sports car. Say, is that a wraparound window? Can you?
 
 [01:19:24] Paul Moller:  
 It is for the moment, but when we pressurize, which we were doing, we will have to do for higher altitude. We'll have to break that up into sections. Right now, it's one single piece, but you'll still have good visibility.
