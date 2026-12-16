@@ -1344,7 +1344,7 @@ Who believes that a cycle of civilization is coming to a close.
 Mm-hmm.
 
 [01:42:14] Caller 6:  
-And you are familiar with the Hopi prophecies of a [unclear: def] purification.
+And you are familiar with the Hopi prophecies of a day of purification.
 
 [01:42:19] Brad Steiger:  
 Most certainly.
