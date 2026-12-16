@@ -1099,7 +1099,7 @@ All right,
 It's not clear how it's related, though. That's you know, I think that's a discussion that would take place over many years as to exactly how you could build bridges between the fields I'm talking about and quantum theory.
 
 [02:17:02] Art Bell:  
-All right, I you know I want to get phone calls, but also Eric in Columbia, Maryland writes fast blast. Actually, Rupert has written a great deal about birds and magnetic fields and sunspot activity on migration patterns. He does not think magnetic fields explain bird migration, and you may wish to ask him about this in light of recent stories of birds getting lost. And there have been some intriguing, kind of scary stories about migratory birds seemingly losing track, Professor, of where they're going. I don't know if you've been in touch with those stories, but
+All right, I you know I want to get phone calls, but also Eric in Columbia, Maryland writes fast blast: "Actually, Rupert has written a great deal about birds and magnetic fields and sunspot activity on migration patterns. He does not think magnetic fields explain bird migration, and you may wish to ask him about this in light of recent stories of birds getting lost." And there have been some intriguing, kind of scary stories about migratory birds seemingly losing track, Professor, of where they're going. I don't know if you've been in touch with those stories, but
 
 [02:17:46] Rupert Sheldrake:  
 Yeah, I've followed some of them, and also ones of pigeons on pigeon races getting lost.
