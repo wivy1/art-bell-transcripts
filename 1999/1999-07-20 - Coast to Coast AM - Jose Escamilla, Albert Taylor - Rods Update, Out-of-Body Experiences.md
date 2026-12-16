@@ -1645,13 +1645,10 @@ She's not here to answer.
 Oh, because if she stopped- if her heart stopped functioning, of course that's a physical abnormality that brought on a near-death experience, but I have-
 
 [01:59:18] Art Bell:  
-But could there be spontaneous
+But could there be spontaneous OBEs?
 
 [01:59:21] Albert Taylor:  
 Yes.
-
-[01:59:21] Art Bell:  
-OBEs?
 
 [01:59:22] Albert Taylor:  
 Yes, and it's rare, but I have heard of people having problems staying in the physical form or in the body, and it happens spontaneous, but it's extremely rare. But it does happen.
