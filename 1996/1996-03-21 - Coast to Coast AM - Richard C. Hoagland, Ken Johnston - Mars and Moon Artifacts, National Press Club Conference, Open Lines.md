@@ -868,7 +868,13 @@ See, this is the kind of thing that it seems to me they cannot ignore. Now, duri
 No, not really. It's not that much.
 
 [01:10:18] Art Bell:  
-Whatever, ten million. Ten million. All right, ten million dollars, and and yet here's Richard C. Hoagland at a press conference with people like Ken Johnston and engineers and others, and they ignore it.
+Whatever, ten million.
+
+[01:10:19] Richard C. Hoagland:  
+It's more like ten million.
+
+[01:10:20] Art Bell:  
+All right, ten million dollars, and and yet here's Richard C. Hoagland at a press conference with people like Ken Johnston and engineers and others, and they ignore it.
 
 [01:10:32] Richard C. Hoagland:  
 Well, what I said, I believe, in response was that the whole premise of SETI is that there are mathematical symbols that would be coming in on radio. There be there be coded signals that would differentiate between background radio static and radio telescope and an actual ET signal, you know, toward directed toward the Earth. And what we have found in the NASA data is is geometric mathematical coded data, not in a radio way, but in in in in pictures and photographs. And we actually have found that same data on the moon in terms of the Clementine data, which we do not have time to get into tonight. The whole point of this press conference is there's a whole there's a whole perspective on the NASA experience that has been restricted from those outside of the agency,
