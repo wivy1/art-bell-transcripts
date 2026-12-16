@@ -1072,7 +1072,13 @@ Thank you.
 And actually, I can answer that last caller's question. I can. I think it's the listeners that have done it, and the fact that they can open their minds up and think out of the box is what's kept this program alive.
 
 [02:26:01] Art Bell:  
-Well, that and of course there's nothing else like it on the air now, is there? And that's it. Most of the rest of the programs, as you go across the dial, are politics and politics and politics and politics, and you would think that's the only thing you can talk about on talk radio is politics.
+Well, that and of course there's nothing else like it on the air now, is there?
+
+[02:26:06] Caller 15 (Mike):  
+And that's it.
+
+[02:26:07] Art Bell:  
+Most of the rest of the programs, as you go across the dial, are politics and politics and politics and politics, and you would think that's the only thing you can talk about on talk radio is politics.
 
 [02:26:18] Caller 15 (Mike):  
 Well, and when you're talking politics, you're pretty much stuck in a box.
