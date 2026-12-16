@@ -616,7 +616,7 @@ Let me tell you a pretty interesting story. I just received an award. You know t
 Yeah.
 
 [01:11:19] Art Bell:  
-Okay. Well, I received something called " I'm looking at it now." Their Snuffed Candle Award.
+Okay. Well, I received something called, I'm looking at it now, their Snuffed Candle Award.
 
 [01:11:23] Budd Hopkins:  
 Yes, I've heard of this.
