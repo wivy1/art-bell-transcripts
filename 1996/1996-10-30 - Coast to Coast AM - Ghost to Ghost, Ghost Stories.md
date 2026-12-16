@@ -507,7 +507,7 @@ Yeah.
 [00:32:24] Caller 6 (Tony):  
 And we're getting concerned. Maybe we should get up and go. You know, maybe he's going to kick us out of the park if it's the park ranger, which we weren't sure of. When it got to the bottom of the hill, the dogs were still barking, needless to say. And when this guy got, well, we thought it was a guy, got to the bottom of the hill, the light went off. Then it came back on.
 
-And we figured, what's he doing? He's trying to scare us out of the park or something, you know, just playing games. Then it started to generally go back up from where it came. I noticed something strange about this light, though, when it came back on. It was going back up the hill, same kind of way it came down. It was pointed towards us because when getting elliptic, you know, was pure round. It wasn't elliptical.
+And we figured, what's he doing? He's trying to scare us out of the park or something, you know, just playing games. Then it started to generally go back up from where it came. I noticed something strange about this light, though, when it came back on. It was going back up the hill, same kind of way it came down. It was pointed towards us because it wasn't getting elliptical, you know, it was pure round. It wasn't elliptical.
 
 [00:33:09] Art Bell:  
 I understand.
