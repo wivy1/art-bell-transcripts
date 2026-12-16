@@ -1958,7 +1958,13 @@ Oh, I think someday you know you could have lasers or some type of energy that c
 Absolutely,
 
 [02:38:59] Warren Faidley:  
-But you know the problem with that is, is anytime you monkey with something like a thunderstorm, there is the other danger of unleashing even greater potential, making it worse, making it worse. And there was a few years ago, there was a situation where a company did some cloud seeding, and the storm went on to produce severe weather. I don't remember the specifics, but there were people at the time blaming the people who cloud seeded, saying, "Well, that you know it cloud seeding produces more rain." If you're not familiar with it, that's what they do. But the storm went on to become more severe. Now it may have been come, it may have been more severe even without the cloud seeding. But you have to be very careful because once you start,
+But you know the problem with that is, is anytime you monkey with something like a thunderstorm, there is the other danger of unleashing even greater potential.
+
+[02:39:11] Art Bell:  
+Making it worse.
+
+[02:39:12] Warren Faidley:  
+Making it worse. And there was a few years ago, there was a situation where a company did some cloud seeding, and the storm went on to produce severe weather. I don't remember the specifics, but there were people at the time blaming the people who cloud seeded, saying, "Well, that you know it cloud seeding produces more rain." If you're not familiar with it, that's what they do. But the storm went on to become more severe. Now it may have been come, it may have been more severe even without the cloud seeding. But you have to be very careful because once you start,
 
 [02:39:41] Art Bell:  
 So that probably discourages those kinds of efforts.
