@@ -3062,10 +3062,10 @@ Calling from the year 2018. Actually, I just got off from talking to you in like
 Yes, old radio. I guess that's what we would be to you, huh?
 
 [03:02:11] Caller 31 (Bob):  
-Oh yeah, and classic stuff too. I mean,
+Oh yeah, and classic stuff too. I mean, in fact, I just read a book the other day.
 
 [03:02:15] Art Bell:  
-Give us an idea of what radio is like if you even have it.
+Maybe you could give us an idea of what radio is like if you even have it.
 
 [03:02:22] Caller 31 (Bob):  
 Yeah, I mean it's different. It's basically mainly satellite. It's not really the same band, although you know there's a big shortwave underground movement that you know a lot of people a lot of people have like old I can't shortwave transceivers.
