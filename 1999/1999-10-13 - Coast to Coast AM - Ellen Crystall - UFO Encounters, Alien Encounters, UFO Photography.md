@@ -3676,7 +3676,13 @@ Hello. I want to talk to Art.
 That would be me. Turn your radio off and proceed.
 
 [04:14:05] Caller 20:  
-Okay. Thank you. Turn your radio off. Hi, Art. Yes. I'm calling from Burnaby, B.C.
+Okay. Thank you.
+
+[04:14:07] Art Bell:  
+Turn your radio off.
+
+[04:14:08] Caller 20:  
+Hi, Art. Yes. I'm calling from Burnaby, B.C.
 
 [04:14:10] Art Bell:  
 Yes, sir.
