@@ -2266,7 +2266,7 @@ This is Dale calling from Aberdeen, Washington.
 Yes, Dale.
 
 [02:01:23] Caller 33 (Dale):  
-Listening to KRXO.
+Listening to KXRO.
 
 [02:01:25] Art Bell:  
 Yes, sir.
