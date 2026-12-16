@@ -963,7 +963,13 @@ Now the personal computer allows us guys to be equal to them guys because we can
 All right, we're not going to have time for this. We're approaching the top of the hour, so we've got a couple of things to do, and when we come back, we will talk in detail about your prediction and why you're saying this will happen. So, Richard, stay right where you are. We will return. All right. Okay. All right. We'll be back. There's a lot to hear, and it's coming up next. You're listening to the CBC Radio Network. I'm Art Bell.
 
 [01:20:57] Chancellor Broadcasting Staff:  
-A few of us at the network just want to dedicate this little song to you on this special day. Happy birthday to you! Happy birthday to you! Shh. Happy birthday, Art Bell. Happy birthday to you. Arthur, this is Steve Burgess from Affiliate Relations, and for me and all the rest of the staff here, we want to wish you a very happy birthday. Brian Saylor, Holly Marple, Arthur, Tim Austin, happy birthday to you, big guy. John Newman, Lisa Lyon, Alex Joy, Karen Eddings, Bob Just, and Fredenberg, Thomas West. Donna, customer service. Mike Stafford. Stephanie Smith. Vicky Eastwood. Jose Corona. Omar Corona. Marcelo Corona. Miley Reed. And here's one you haven't heard. Verlin Beard. Kathy Pear. Jennifer Bates. Jim Oaks. Yutta Stensgaard. Julian Hudson. Summer Thompson. Roger Daniels. Valerie Knight. Marvin Pangburn. You're the Sims God. David Shortreed. Alan Masters. Delaney Conrad.
+A few of us at the network just want to dedicate this little song to you on this special day. Happy birthday to you! Happy birthday to you! Shh. Happy birthday, Art Bell. Happy birthday to you.
+
+[01:21:26] Steve Burgess (recording):  
+Arthur, this is Steve Burgess from Affiliate Relations, and for me and all the rest of the staff here, we want to wish you a very happy birthday.
+
+[01:21:26] Chancellor Broadcasting Staff:  
+Brian Saylor, Holly Marple, Arthur, Tim Austin, happy birthday to you, big guy. John Newman, Lisa Lyon, Alex Joy, Karen Eddings, Bob Just, and Fredenberg, Thomas West. Donna, customer service. Mike Stafford. Stephanie Smith. Vicky Eastwood. Jose Corona. Omar Corona. Marcelo Corona. Miley Reed. And here's one you haven't heard. Verlin Beard. Kathy Pear. Jennifer Bates. Jim Oaks. Yutta Stensgaard. Julian Hudson. Summer Thompson. Roger Daniels. Valerie Knight. Marvin Pangburn. You're the Sims God. David Shortreed. Alan Masters. Delaney Conrad.
 
 [01:22:14] Alan Corbeth:  
 Hey Art, happy birthday to you. Just to show you how sophomoric the staff can be. This is what they actually wanted me to recite to you, a poem. Excuse me. Roses are red. Violets are blue. Some folks are young, but you're 52. Diligently worked on by the staff of your network here. Never mind, you and I share that esteemed age, and it's a real good one. Arthur, from me, Alan Corbeth, president of Chancellor Broadcasting and Talk Radio Network. Happy birthday to you, and many, many, many more. All the best, buddy.
@@ -990,10 +996,10 @@ Hi, Art. Happy 52nd and a hundred more. Love you, Linda.
 Hello, Art. It's Brian Jennings, the Super Talk Radio Consultant Inc. Guy, and just happy birthday. Many, many, many great wishes to you because I've known you for a number of years. We've put you on over 20 stations that I consult and work with in their programming departments. And frankly, if I had 120 stations, I would put you on all of them. You're terrific. You really lit up the night, so to speak, coast to coast. Happy birthday. Take care now.
 
 [01:25:05] Caller 3 (Stan and Holly):  
-Hi, old artichoke from the sunny shores of far west Australia. This is your older Texan friend and his lady wishing you well for your 52nd birthday. We tried to arrange an earthquake for you, but well, we could only arrange some bad weather. Sorry. Anyway, from Stan and Holly, happy birthday. Live long and prosper.
+Hi, old artichoke from the sunny shores of far west Australia. This is your older Texan friend and his lady wishing you well for your 52nd birthday. We tried to arrange an earthquake for you, but well, we could only arrange some bad weather. Sorry. Anyway, from Stan and Holly, happy birthday.
 
 [01:25:23] Michael Holm:  
-Michael Holm from Cusco, and I just wanted to wish my good friend Art Bell a very happy birthday, and I hope all his wishes come true.
+Live long and prosper. Michael Holm from Cusco, and I just wanted to wish my good friend Art Bell a very happy birthday, and I hope all his wishes come true.
 
 [01:25:33] Brad Steiger:  
 Art, it's Brad Steiger. Happy birthday, and just remember, buddy, you're not getting older, you're getting better.
