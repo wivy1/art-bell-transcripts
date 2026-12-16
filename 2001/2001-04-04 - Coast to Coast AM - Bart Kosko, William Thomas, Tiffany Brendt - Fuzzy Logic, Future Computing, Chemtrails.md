@@ -325,277 +325,277 @@ Okay.
 [00:24:02] Art Bell:  
 Here we go, folks. Tape preparation sounds.
 
-[00:24:11] Tiffany Brendt:  
+[00:24:11] Tiffany Brendt (recording):  
 For the record, you work at a metropolitan area airport in air traffic control. In fact, you are a federal employee. Is that correct?
 
 [00:24:18] Deep Sky (recording):  
 Yes.
 
-[00:24:19] Tiffany Brendt:  
+[00:24:19] Tiffany Brendt (recording):  
 And I am the journalist and radio personality that spoke with you via phone on Monday, March 12th, 2001.
 
 [00:24:24] Deep Sky (recording):  
 Yes.
 
-[00:24:25] Tiffany Brendt:  
+[00:24:25] Tiffany Brendt (recording):  
 Well, I would like to reconstruct our conversation of March 12th, 2001, as near to the original as possible, with the exceptions of anything that might identify you, and the addition of a few questions that have since arisen in my mind. Is this agreeable to you?
 
 [00:24:38] Deep Sky (recording):  
 Yes.
 
-[00:24:39] Tiffany Brendt:  
+[00:24:39] Tiffany Brendt (recording):  
 At approximately 12:55 p.m. on Monday, March 12th, 2001, I called your airport's air traffic control tower and I spoke directly with you. Correct?
 
 [00:24:48] Deep Sky (recording):  
 Yes.
 
-[00:24:49] Tiffany Brendt:  
+[00:24:49] Tiffany Brendt (recording):  
 I gave you my exact location, which you recognized, and informed you of what seemed to me to be an unusual amount of air traffic visible in our area. In fact, I told you that we were witnessing over thirty jets in less than an hour, mostly flying northeast to southwest, over 30,000 feet. Did I not?
 
 [00:25:05] Deep Sky (recording):  
 Yes.
 
-[00:25:06] Tiffany Brendt:  
+[00:25:06] Tiffany Brendt (recording):  
 And what do you remember as your answer?
 
 [00:25:08] Deep Sky (recording):  
 I have relatives in that area, so I knew where you were calling from and what should be visible to you.
 
-[00:25:13] Tiffany Brendt:  
+[00:25:13] Tiffany Brendt (recording):  
 Do you remember telling me in that time span that you had nine jets in or out of your airspace?
 
 [00:25:17] Deep Sky (recording):  
 Yes.
 
-[00:25:18] Tiffany Brendt:  
+[00:25:18] Tiffany Brendt (recording):  
 Did I ask if you could see all the traffic on your screens that we were witnessing?
 
 [00:25:22] Deep Sky (recording):  
 Yes, and I told you that we own everything to 10,000 feet; that we filter everything else out. We could see it if we chose to, but we don't unless we have something of our own coming in at that altitude.
 
-[00:25:32] Tiffany Brendt:  
+[00:25:32] Tiffany Brendt (recording):  
 And what altitude is that?
 
 [00:25:33] Deep Sky (recording):  
 Over 30,000 feet.
 
-[00:25:34] Tiffany Brendt:  
+[00:25:34] Tiffany Brendt (recording):  
 And what do you remember telling me of international air traffic that would be visible to us if any?
 
 [00:25:39] Deep Sky (recording):  
 I said that there is an increase of international flights on Monday, especially in the afternoon, and that you might be seeing international flights coming into Boston or New York.
 
-[00:25:48] Tiffany Brendt:  
+[00:25:48] Tiffany Brendt (recording):  
 Did you ask me if I'm usually in this area during the week or just a visitor?
 
 [00:25:53] Deep Sky (recording):  
 Yes, I thought that you might not be used to the normal amount of air traffic that we have here during the week.
 
-[00:25:57] Tiffany Brendt:  
+[00:25:57] Tiffany Brendt (recording):  
 And I told you that I am here every day during the week and sometimes on weekends.
 
 [00:26:01] Deep Sky (recording):  
 Yes.
 
-[00:26:01] Tiffany Brendt:  
+[00:26:01] Tiffany Brendt (recording):  
 So I am used to normal air traffic. Did I insist that this was not normal? That what we were seeing was considerably more air traffic than I can remember seeing here, even in the summer?
 
 [00:26:11] Deep Sky (recording):  
 Yes.
 
-[00:26:14] Tiffany Brendt:  
+[00:26:14] Tiffany Brendt (recording):  
 Didn't I ask how it was that we could see so many jets, and whose air traffic was it? If not yours, that is, if you filter out most everything over 10,000 feet.
 
 [00:26:23] Deep Sky (recording):  
 Yes, and I told you that Boston Center is in Nashua, New Hampshire, also Kennebunk VOR.
 
-[00:26:29] Tiffany Brendt:  
+[00:26:29] Tiffany Brendt (recording):  
 Boston Center being another air traffic control center in the Northeast.
 
 [00:26:33] Deep Sky (recording):  
 Yes, the one that handles a good deal of traffic, including international flights.
 
-[00:26:36] Tiffany Brendt:  
+[00:26:36] Tiffany Brendt (recording):  
 And what is Kennebunk VOR?
 
 [00:26:38] Deep Sky (recording):  
 It's a major navigational aid to international air traffic in the Northeast.
 
-[00:26:42] Tiffany Brendt:  
+[00:26:42] Tiffany Brendt (recording):  
 At this point, did I mention that my partner was outside the building, still counting several more jets in the air at the same time as we spoke?
 
 [00:26:49] Deep Sky (recording):  
 Yes.
 
-[00:26:50] Tiffany Brendt:  
+[00:26:50] Tiffany Brendt (recording):  
 And what was your answer to that?
 
 [00:26:51] Deep Sky (recording):  
 I said that that amount of air traffic in such a short span of time was unusual, even though you would see more international air traffic in the afternoon.
 
-[00:26:59] Tiffany Brendt:  
+[00:26:59] Tiffany Brendt (recording):  
 Did you mention to me that you had to reroute some air traffic?
 
 [00:27:02] Deep Sky (recording):  
 Yes.
 
-[00:27:03] Tiffany Brendt:  
+[00:27:03] Tiffany Brendt (recording):  
 And why was that?
 
 [00:27:04] Deep Sky (recording):  
 We had to bring in a couple in lower. That is, we had two from the northeast that had to come in under their usual altitude. They had to come in at 10,000 feet or under. We had Boston Center take one.
 
-[00:27:13] Tiffany Brendt:  
+[00:27:13] Tiffany Brendt (recording):  
 So, if I'm hearing this correctly, on March 12th, 2001, you had a reason not to filter out everything over 30,000 feet.
 
 [00:27:20] Deep Sky (recording):  
 Yes.
 
-[00:27:21] Tiffany Brendt:  
+[00:27:21] Tiffany Brendt (recording):  
 So you did see some, and I quote, " step up activity" yourself.
 
 [00:27:25] Deep Sky (recording):  
 Yes.
 
-[00:27:26] Tiffany Brendt:  
+[00:27:26] Tiffany Brendt (recording):  
 Didn't you question that?
 
 [00:27:28] Deep Sky (recording):  
 No.
 
-[00:27:28] Tiffany Brendt:  
+[00:27:28] Tiffany Brendt (recording):  
 Well, why not?
 
 [00:27:29] Deep Sky (recording):  
 Because I had an explanation for that.
 
-[00:27:31] Tiffany Brendt:  
+[00:27:31] Tiffany Brendt (recording):  
 Did someone ask you to reroute your traffic?
 
 [00:27:33] Deep Sky (recording):  
 Yes.
 
-[00:27:34] Tiffany Brendt:  
+[00:27:34] Tiffany Brendt (recording):  
 Who?
 
 [00:27:35] Deep Sky (recording):  
 I can tell you that I received a call telling me what I had to do.
 
-[00:27:38] Tiffany Brendt:  
+[00:27:38] Tiffany Brendt (recording):  
 You mean reroute air traffic?
 
 [00:27:40] Deep Sky (recording):  
 Yes.
 
-[00:27:40] Tiffany Brendt:  
+[00:27:40] Tiffany Brendt (recording):  
 You can't tell me who.
 
 [00:27:41] Deep Sky (recording):  
 No.
 
-[00:27:42] Tiffany Brendt:  
+[00:27:42] Tiffany Brendt (recording):  
 Will you tell me why?
 
 [00:27:44] Deep Sky (recording):  
 You are sure you'll keep my name and where I work out of it.
 
-[00:27:47] Tiffany Brendt:  
+[00:27:47] Tiffany Brendt (recording):  
 Well, you work at a major metropolitan airport in the Northeast in air traffic control. You did agree to allow me to say that.
 
 [00:27:53] Deep Sky (recording):  
 Yes.
 
-[00:27:54] Tiffany Brendt:  
+[00:27:54] Tiffany Brendt (recording):  
 And I gave you my word that that is all I will say.
 
 [00:27:56] Deep Sky (recording):  
 Okay.
 
-[00:27:57] Tiffany Brendt:  
+[00:27:57] Tiffany Brendt (recording):  
 So, will you tell me why you were told to reroute your air traffic?
 
 [00:28:01] Deep Sky (recording):  
 I was told that there was a military exercise in the area.
 
-[00:28:04] Tiffany Brendt:  
+[00:28:04] Tiffany Brendt (recording):  
 And did you tell me the military exercise combined with your traffic and international traffic is probably why I was seeing stepped up activity?
 
 [00:28:12] Deep Sky (recording):  
 Yes.
 
-[00:28:12] Tiffany Brendt:  
+[00:28:12] Tiffany Brendt (recording):  
 And you used the phrase " stepped up."
 
 [00:28:14] Deep Sky (recording):  
 Yes, I probably did.
 
-[00:28:15] Tiffany Brendt:  
+[00:28:15] Tiffany Brendt (recording):  
 Did you say, of course, they wouldn't give you any of the particulars, and that you don't ask; you just do your job?
 
 [00:28:20] Deep Sky (recording):  
 Yes, something like that.
 
-[00:28:21] Tiffany Brendt:  
+[00:28:21] Tiffany Brendt (recording):  
 Well, since Monday the twelfth, have we spoken?
 
 [00:28:24] Deep Sky (recording):  
 Yes, a couple of times.
 
-[00:28:25] Tiffany Brendt:  
+[00:28:25] Tiffany Brendt (recording):  
 To set up this interview?
 
 [00:28:26] Deep Sky (recording):  
 Yes.
 
-[00:28:27] Tiffany Brendt:  
+[00:28:27] Tiffany Brendt (recording):  
 Did I ask if you happen to notice an increase in air traffic on the twelfth.
 
 [00:28:31] Deep Sky (recording):  
 Yes.
 
-[00:28:32] Tiffany Brendt:  
+[00:28:32] Tiffany Brendt (recording):  
 And you said
 
 [00:28:33] Deep Sky (recording):  
 I did notice a little more than usual. Yes.
 
-[00:28:36] Tiffany Brendt:  
+[00:28:36] Tiffany Brendt (recording):  
 In the last couple of years, can you recall any other times when you were asked to reroute air traffic?
 
 [00:28:41] Deep Sky (recording):  
 Just a couple of times, maybe as much as four times.
 
-[00:28:44] Tiffany Brendt:  
+[00:28:44] Tiffany Brendt (recording):  
 Were you asked to reroute air traffic yesterday or today?
 
 [00:28:46] Deep Sky (recording):  
 Yes.
 
-[00:28:47] Tiffany Brendt:  
+[00:28:47] Tiffany Brendt (recording):  
 Both days.
 
 [00:28:48] Deep Sky (recording):  
 Well, I'd rather not say both days, but yes, I was.
 
-[00:28:51] Tiffany Brendt:  
+[00:28:51] Tiffany Brendt (recording):  
 For the same reason as Monday.
 
 [00:28:53] Deep Sky (recording):  
 I have to be careful of my job. I have a family to support.
 
-[00:28:55] Tiffany Brendt:  
+[00:28:55] Tiffany Brendt (recording):  
 I understand. You have helped me tremendously, and I won't do anything or add anything to the information that you have given me here in this interview today. I will not do anything to compromise the promise of anonymity that I gave you. But will you answer that one last question?
 
 [00:29:09] Deep Sky (recording):  
 About?
 
-[00:29:10] Tiffany Brendt:  
+[00:29:10] Tiffany Brendt (recording):  
 Were you asked to reroute air traffic Tuesday and today for the same reason as Monday, the twelfth of March.
 
 [00:29:17] Deep Sky (recording):  
 Yes.
 
-[00:29:18] Tiffany Brendt:  
+[00:29:18] Tiffany Brendt (recording):  
 Thank you again for granting me this interview.
 
 [00:29:21] Art Bell:  
@@ -625,265 +625,265 @@ Okay, we'll go.
 [00:30:04] Art Bell:  
 Go to the second critical tape. Same man. Second interview, folks. Here we go. Go ahead, Tiffany. Go ahead and put it on.
 
-[00:30:13] Tiffany Brendt:  
+[00:30:13] Tiffany Brendt (recording):  
 Once again, it's April third, and this is a follow up to the interview of March 21st, 2001, with my Deep Sky source. We've spoken with each other via phone, and we've met before, correct?
 
 [00:30:23] Deep Sky (recording):  
 Yes.
 
-[00:30:24] Tiffany Brendt:  
+[00:30:24] Tiffany Brendt (recording):  
 When I called you to set up this follow up interview, did you tell me about a trip you made on March 26th, 2001, to my area?
 
 [00:30:31] Deep Sky (recording):  
 Yes.
 
-[00:30:32] Tiffany Brendt:  
+[00:30:32] Tiffany Brendt (recording):  
 Would you tell me about that trip? Why you made it and what you observed?
 
 [00:30:35] Deep Sky (recording):  
 I wanted to see for myself what air traffic would be visible to you on any given Monday from noon to one p.m.
 
-[00:30:42] Tiffany Brendt:  
+[00:30:42] Tiffany Brendt (recording):  
 And what did you observe?
 
 [00:30:43] Deep Sky (recording):  
 I saw one jet flying at approximately 31,000 feet, traveling east to southwest. I also saw two smaller aircraft at much lower altitudes.
 
-[00:30:53] Tiffany Brendt:  
+[00:30:53] Tiffany Brendt (recording):  
 Did you mention something about traffic that might be visible to me from our local jetport?
 
 [00:30:57] Deep Sky (recording):  
 Yes.
 
-[00:30:58] Tiffany Brendt:  
+[00:30:58] Tiffany Brendt (recording):  
 And how much traffic would be visible to me of the nine jets in or out of that jetport on March twelfth?
 
 [00:31:03] Deep Sky (recording):  
 Possibly one or two of those jets.
 
-[00:31:05] Tiffany Brendt:  
+[00:31:05] Tiffany Brendt (recording):  
 Would any international traffic be visible to me?
 
 [00:31:08] Deep Sky (recording):  
 Yes, but a small amount.
 
-[00:31:09] Tiffany Brendt:  
+[00:31:09] Tiffany Brendt (recording):  
 Not the number of jets that I have witnessed on March 12th, 2001.
 
 [00:31:13] Deep Sky (recording):  
 No.
 
-[00:31:13] Tiffany Brendt:  
+[00:31:13] Tiffany Brendt (recording):  
 Which you told me were probably a combination of the military exercise and international traffic.
 
 [00:31:18] Deep Sky (recording):  
 Yes.
 
-[00:31:18] Tiffany Brendt:  
+[00:31:18] Tiffany Brendt (recording):  
 And that was thirty plus jets in forty-five minutes from 12:10 p.m. to 12:55 p.m.
 
 [00:31:23] Deep Sky (recording):  
 That is what you reported to me. Yes.
 
-[00:31:26] Tiffany Brendt:  
+[00:31:26] Tiffany Brendt (recording):  
 But you've since proven to yourself that I wouldn't see much international traffic.
 
 [00:31:29] Deep Sky (recording):  
 Yes.
 
-[00:31:30] Tiffany Brendt:  
+[00:31:30] Tiffany Brendt (recording):  
 You also saw a lot of activity on your screen on the twelfth. You told me you witnessed stepped up activity on the twelfth, the twentieth, and the twenty first of March.
 
 [00:31:38] Deep Sky (recording):  
 Yes.
 
-[00:31:39] Tiffany Brendt:  
+[00:31:39] Tiffany Brendt (recording):  
 And this was due to military exercises.
 
 [00:31:41] Deep Sky (recording):  
 Yes.
 
-[00:31:42] Tiffany Brendt:  
+[00:31:42] Tiffany Brendt (recording):  
 Was there considerably more traffic on the twelfth than there was on the twentieth or the twenty first?
 
 [00:31:47] Deep Sky (recording):  
 Yes.
 
-[00:31:47] Tiffany Brendt:  
+[00:31:47] Tiffany Brendt (recording):  
 And would I be able to witness this activity from my location?
 
 [00:31:51] Deep Sky (recording):  
 Yes.
 
-[00:31:51] Tiffany Brendt:  
+[00:31:51] Tiffany Brendt (recording):  
 Is it customary to reroute air traffic for military exercises from your tower? That is, does this occur on a regular basis?
 
 [00:31:59] Deep Sky (recording):  
 No, not really, not from my airspace. No.
 
-[00:32:02] Tiffany Brendt:  
+[00:32:02] Tiffany Brendt (recording):  
 But it might be from other areas.
 
 [00:32:04] Deep Sky (recording):  
 That is possible. Yes.
 
-[00:32:05] Tiffany Brendt:  
+[00:32:05] Tiffany Brendt (recording):  
 Well, is there a reason why you're so worried about your identity? Worried enough to have me alter your voice on the tape?
 
 [00:32:10] Deep Sky (recording):  
 Yes.
 
-[00:32:11] Tiffany Brendt:  
+[00:32:11] Tiffany Brendt (recording):  
 And why is that?
 
 [00:32:13] Deep Sky (recording):  
 I don't know how much I can tell you that you can record.
 
-[00:32:16] Tiffany Brendt:  
+[00:32:16] Tiffany Brendt (recording):  
 You mean this might compromise your identity?
 
 [00:32:18] Deep Sky (recording):  
 It could.
 
-[00:32:18] Tiffany Brendt:  
+[00:32:18] Tiffany Brendt (recording):  
 Oh, I'll let that one go. Did you witness any radar anomalies due to the exercise? That is, was it degraded or maybe enhanced during the operation on March 12?
 
 [00:32:30] Deep Sky (recording):  
 Somewhat degraded, yes.
 
-[00:32:32] Tiffany Brendt:  
+[00:32:32] Tiffany Brendt (recording):  
 Was radar painting any or any kind of clutter or cloud in a clear sky?
 
 [00:32:38] Deep Sky (recording):  
 Yes, there was what you might call a haze.
 
-[00:32:41] Tiffany Brendt:  
+[00:32:41] Tiffany Brendt (recording):  
 Would this affect flight safety?
 
 [00:32:43] Deep Sky (recording):  
 That would depend on the density.
 
-[00:32:45] Tiffany Brendt:  
+[00:32:45] Tiffany Brendt (recording):  
 Was safety affected on March 12th, 20th, or 21st, 2001?
 
 [00:32:49] Deep Sky (recording):  
 Not from my perspective, no.
 
-[00:32:52] Tiffany Brendt:  
+[00:32:52] Tiffany Brendt (recording):  
 Did your orders to reroute air traffic come from military personnel?
 
 [00:32:56] Deep Sky (recording):  
 No.
 
-[00:32:56] Tiffany Brendt:  
+[00:32:56] Tiffany Brendt (recording):  
 Did they come from a higher civil authority?
 
 [00:32:58] Deep Sky (recording):  
 Yes, but I can't tell you who, so please don't ask.
 
-[00:33:01] Tiffany Brendt:  
+[00:33:01] Tiffany Brendt (recording):  
 Are you aware of this happening in any other air traffic regions?
 
 [00:33:04] Deep Sky (recording):  
 Yes.
 
-[00:33:05] Tiffany Brendt:  
+[00:33:05] Tiffany Brendt (recording):  
 On the same dates.
 
 [00:33:07] Deep Sky (recording):  
 Yes, and other dates as well.
 
-[00:33:08] Tiffany Brendt:  
+[00:33:08] Tiffany Brendt (recording):  
 Many regions.
 
 [00:33:09] Deep Sky (recording):  
 I wouldn't say many. No.
 
-[00:33:11] Tiffany Brendt:  
+[00:33:11] Tiffany Brendt (recording):  
 Some regions.
 
 [00:33:12] Deep Sky (recording):  
 Yes.
 
-[00:33:13] Tiffany Brendt:  
+[00:33:13] Tiffany Brendt (recording):  
 What regions?
 
 [00:33:15] Deep Sky (recording):  
 Well, one was south of my location.
 
-[00:33:16] Tiffany Brendt:  
+[00:33:16] Tiffany Brendt (recording):  
 Will you tell me where?
 
 [00:33:17] Deep Sky (recording):  
 I'd rather not.
 
-[00:33:20] Tiffany Brendt:  
+[00:33:20] Tiffany Brendt (recording):  
 Were you told the type of aircraft that was involved in the military exercise?
 
 [00:33:23] Deep Sky (recording):  
 Yes.
 
-[00:33:24] Tiffany Brendt:  
+[00:33:24] Tiffany Brendt (recording):  
 Were they tanker type aircraft?
 
 [00:33:26] Deep Sky (recording):  
 Yes.
 
-[00:33:27] Tiffany Brendt:  
+[00:33:27] Tiffany Brendt (recording):  
 Where did they originate?
 
 [00:33:29] Deep Sky (recording):  
 I really can't disclose that information. It might identify me.
 
-[00:33:33] Tiffany Brendt:  
+[00:33:33] Tiffany Brendt (recording):  
 Okay. To your knowledge, did any aircraft cross into Canadian airspace?
 
 [00:33:37] Deep Sky (recording):  
 That was what was indicated on my equipment. Yes.
 
-[00:33:39] Tiffany Brendt:  
+[00:33:39] Tiffany Brendt (recording):  
 On March twelfth.
 
 [00:33:41] Deep Sky (recording):  
 Yes.
 
-[00:33:41] Tiffany Brendt:  
+[00:33:41] Tiffany Brendt (recording):  
 Do you know or were you told the nature of the operation?
 
 [00:33:45] Deep Sky (recording):  
 Only after the fact.
 
-[00:33:46] Tiffany Brendt:  
+[00:33:46] Tiffany Brendt (recording):  
 When?
 
 [00:33:47] Deep Sky (recording):  
 On the 22nd
 
-[00:33:47] Tiffany Brendt:  
+[00:33:47] Tiffany Brendt (recording):  
 Of March.
 
 [00:33:48] Deep Sky (recording):  
 Yes.
 
-[00:33:49] Tiffany Brendt:  
+[00:33:49] Tiffany Brendt (recording):  
 Was this a radar experiment?
 
 [00:33:51] Deep Sky (recording):  
 Not that I was told.
 
-[00:33:52] Tiffany Brendt:  
+[00:33:52] Tiffany Brendt (recording):  
 Was this a weather modification experiment?
 
 [00:33:55] Deep Sky (recording):  
 That approximates what I was subsequently told. Yes.
 
-[00:33:58] Tiffany Brendt:  
+[00:33:58] Tiffany Brendt (recording):  
 Will you elaborate on that?
 
 [00:33:59] Deep Sky (recording):  
 I'd rather not know.
 
-[00:34:01] Tiffany Brendt:  
+[00:34:01] Tiffany Brendt (recording):  
 Okay. Well, thank you again for agreeing to this interview, and as I promised, I will not disclose your identity for any reason.
 
 [00:34:08] Art Bell:  
