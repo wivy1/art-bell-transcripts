@@ -1683,10 +1683,10 @@ You want the bad one? All right. Dear Art, Dorian is full of crap. Hey. Wait wai
 I listen to your show enough to know that one. Okay. Well, hi, Steve. Thanks for the fax.
 
 [02:08:40] Art Bell:  
-What is your general response? I mean, my
+What is your general response? I mean-
 
 [02:08:43] Dorian Weisel:  
-General response is I I appreciate the quality of my life as opposed to the quantity of my life.
+My general response is I I appreciate the quality of my life as opposed to the quantity of my life.
 
 [02:08:51] Art Bell:  
 All right. And then this. Hi, Art. Great show as always. I live in Medford, Oregon. Listen on the mighty Kope, of course. Short while ago, your guest mentioned something about magma being on the move in the Southern Oregon area, and that was rather unusual. A year or two ago, we had a couple of pretty good-sized earthquakes, which were centered in the Klamath Falls area, about 60 miles east of here. Needless to say, since we're not exactly a hot spot of earthquake activity, it really shook people up. No pun intended. Would you please ask your guest to go into a little more detail about the goings on in our neck of the woods?
