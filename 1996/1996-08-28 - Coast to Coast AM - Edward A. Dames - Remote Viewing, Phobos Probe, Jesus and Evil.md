@@ -497,10 +497,10 @@ Perhaps it may have been in the past. If we would have had the prescience and th
 You have any idea when we pass the point of no return?
 
 [00:47:55] Edward A. Dames:  
-I think that ecologically speaking, probably around 2012 is the the drop dead date where there's there's there is no that's the point of no
+I think that ecologically speaking, probably around 2012 is the the drop dead date where there's there's there is no that's the point of no return.
 
 [00:48:09] Art Bell:  
-Return. East of the Rockies, you're on the air with Major Ed Dames.
+East of the Rockies, you're on the air with Major Ed Dames.
 
 [00:48:12] Caller 3 (Mark):  
 Hello. Hello. Good morning, Art.
