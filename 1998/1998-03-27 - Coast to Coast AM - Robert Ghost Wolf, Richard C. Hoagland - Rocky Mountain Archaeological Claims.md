@@ -745,7 +745,13 @@ Good morning, Richard.
 How are you? I can barely hear you.
 
 [01:31:14] Art Bell:  
-I can barely. Robert, can you hear me? Yeah, that's better. Now I. I just speak louder. Okay, that's better. Thank you. Just you got to speak right into the phone.
+I can barely. Robert, can you hear me? Yeah, that's better. Now I-
+
+[01:31:17] Robert Ghost Wolf:  
+I'll just speak louder.
+
+[01:31:18] Art Bell:  
+Okay, that's better. Thank you. Just you got to speak right into the phone.
 
 [01:31:23] Richard C. Hoagland:  
 These are amazing.
