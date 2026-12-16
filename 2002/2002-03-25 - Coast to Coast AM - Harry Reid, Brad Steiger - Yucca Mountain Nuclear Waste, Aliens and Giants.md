@@ -1964,7 +1964,13 @@ We aren't over already?
 We are. It's a superb program. Thank you and thank you so much.
 
 [02:45:40] Brad Steiger:  
-Thank you, my friend. I enjoyed it as always. Good night. Good night.
+Thank you, my friend. I enjoyed it as always.
+
+[02:45:43] Art Bell:  
+Good night.
+
+[02:45:43] Brad Steiger:  
+Good night.
 
 [02:45:44] Art Bell:  
 All right, listen, everybody. I have never in my life seen anything like this. Man sent me. This is amazing. You've got to see this on my website right now at `artbell.com`. This is a machine that the man who made the Coral Castle constructed. It's clearly rotational and electromagnetic in nature. And I want all of you to take a look at this and comment to me in email or otherwise. Yes, sir. I want the rest of the photographs. Best ones I've ever seen, and I've never seen one of this. It's awesome. From the high desert, I'm Art Bell. Good night.
