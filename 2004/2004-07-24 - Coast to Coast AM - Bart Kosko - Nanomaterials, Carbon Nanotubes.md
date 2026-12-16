@@ -608,7 +608,7 @@ Now it's another issue whether the executive branch will be making law, but in f
 Why has it caught fire so suddenly and dramatically, Professor? Why?
 
 [01:11:09] Bart Kosko:  
-On the one hand, as you say, everyone sees the incoming to classical Moore's law principles for silicon chips. In other words, the estimates, even in the year 2010, that chip foundries will cost 20, 30, 50 billion dollars. I mean, that becomes infeasible even for very large corporations. So you just can't keep speeding up the horse and buggy. In some sense, you have to change vehicles.
+On the one hand, as you say, everyone sees the incoming to classical Moore's law principles for silicon chips. In other words, the estimates, even in the year 2010, that chip foundries will cost $20 billion, $30 billion, $50 billion. I mean, that becomes infeasible even for very large corporations. So you just can't keep speeding up the horse and buggy. In some sense, you have to change vehicles.
 
 [01:11:29] Art Bell:  
 Professor, do you know, if it should be mathematically easy to calculate if you keep doubling from where we are every 18 months?
