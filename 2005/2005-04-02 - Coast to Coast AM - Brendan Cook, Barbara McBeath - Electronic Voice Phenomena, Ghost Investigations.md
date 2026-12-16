@@ -2258,10 +2258,10 @@ To them. Sure. West of the Rockies, you're on the air with the GIS. Hi.
 Yes. Hi. It's great to speak with you, Art.
 
 [02:42:26] Art Bell:  
-You're hard to hear, hon. You're going to have. Yeah. Can you hear
+You're hard to hear, hon. You're going to have. Yeah.
 
 [02:42:29] Caller 10:  
-Me now?
+Can you hear me now?
 
 [02:42:29] Art Bell:  
 That's much better.
