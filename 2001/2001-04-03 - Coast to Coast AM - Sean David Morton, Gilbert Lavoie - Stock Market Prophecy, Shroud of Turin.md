@@ -284,7 +284,7 @@ A researcher by the name of Baima Bollone in Italy has typed the blood. He state
 Wow, type AB blood. Well, then I one other question. This may be out of your field, but if you can get,
 
 [01:07:23] Gilbert Lavoie:  
-I tell you, I don't know.
+I'll tell you if I don't know.
 
 [01:07:24] Art Bell:  
 So
