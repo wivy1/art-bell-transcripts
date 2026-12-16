@@ -491,7 +491,7 @@ How far ahead is that? Because right now the signs, I mean, the canaries are dro
 Yeah, I realize the canaries are dropping like flies. I realize that we've got global warming and there's chunks of ice, like you know, melting and breaking.
 
 [00:26:07] Art Bell:  
-Right. So so so then, when does it get better?
+Right. So then, when does it get better?
 
 [00:26:11] Caller 3:  
 The better part is around the corner, and I would say maybe in ten years, what I saw was something that flashed upon me.
