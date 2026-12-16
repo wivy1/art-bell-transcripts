@@ -83,7 +83,7 @@ It does.
 Yeah.
 
 [00:08:23] Art Bell:  
-So, so then, how long would somebody who had a pretty wild dream be in real time seen to be in that dream?
+So, so then, how long would somebody who had a pretty wild dream in real time seem to be in that dream?
 
 [00:08:32] Charles T. Tart:  
 Well, if you look at these stage one rapid eye movement brainwave periods, they happen roughly every 90 minutes after you fall asleep. The first one may be five to ten minutes. They get progressively longer till the last one may be thirty or forty minutes, something like that. Sometimes people feel as if the dream took a lot longer, but if you try to get a very specific description from them of exactly what they experienced and acted it out, you'll probably find it was about the length of that stage one period. But there were gaps in there where they feel like a long time passed, but they can't actually recall any specifics.
@@ -146,7 +146,7 @@ You can wake up laughing.
 Oh yeah. But what would cause a nightmare versus say a good dream or funny dream or flying dream or a cool dream?
 
 [00:12:42] Charles T. Tart:  
-If you want to talk about the content of dreams, you can only answer that question in terms of a particular individual and their particular mind. Ah, you know, we don't look at that way. We want the universal codebook. You know, where if you dream about a cat, it means so and so. But research has shown pretty conclusively there's no universal symbolism like that.
+If you want to talk about the content of dreams, you can only answer that question in terms of a particular individual and their particular mind. Ah, you know, we don't like it that way. We want the universal codebook. You know, where if you dream about a cat, it means so and so. But research has shown pretty conclusively there's no universal symbolism like that.
 
 [00:13:00] Art Bell:  
 So then, dream interpreters-you're not a fan?
@@ -236,7 +236,7 @@ Ah, you set the schedule ahead of time before you start the experiment. We say w
 So do I. I have one here.
 
 [00:16:41] Charles T. Tart:  
-Yeah, I mean here you've got something. Let's say it flashes a green light and a red light, and it's set up with the equivalent of electronic coin flippers. So these things flash on and off, and about fifty percent of the time each one lights. And somebody says make the green one come on more. You get effects, you know. You get sort of fifty percent. You get fifty to forty-eight something.
+Yeah, I mean here you've got something. Let's say it flashes a green light and a red light, and it's set up with the equivalent of electronic coin flippers. So these things flash on and off, and about fifty percent of the time each one lights. And somebody says make the green one come on more. You get effects, you know. You get, instead of 50%, you get 52–48, something.
 
 [00:16:59] Art Bell:  
 Oh, I'll tell you about the one I've got in a minute. We're at the bottom of the hour, and we'll be right back. Dr. Charles Tart is my guest, and we are going to talk of many things that many people laugh at, but he doesn't. Telepathy, clairvoyance, precognition, psychokinesis-the ability to move things with your mind, affect things with your mind. Did you know we have those abilities? We do. I wonder if they're newly acquired or very old. This is Coast to Coast. Well, all right. Once again, here is Doctor Charles Tart. Doctor, I have something called Shape Changer. I imagine you know what it is. It's a software program.
@@ -269,7 +269,7 @@ Well, it is now.
 I wanted something with massive numbers of random number generators all operating in some kind of parallel circuit, because I think the mind would be more likely to have an effect on that than on something.
 
 [00:19:17] Art Bell:  
-Now, at the end of the two or three minutes, a score is rendered, a score from zero to a hundred, and here's what I found, Doctor. If I would start the program running and just leave the room, go do something else, and come back. The score would inevitably be thirteen, fifteen, seventeen, twenty at the best. If I sit there and concentrate throughout the entire time period, I can cause the score to consistently be seventy, eighty, even ninety percent.
+Now, at the end of the two or three minutes, a score is rendered, a score from 0 to 100, and here's what I found, Doctor. If I would start the program running and just leave the room, go do something else, and come back. The score would inevitably be 13, 15, 17, 20 at the best. If I sit there and concentrate throughout the entire time period, I can cause the score to consistently be 70%, 80%, even 90%.
 
 [00:19:49] Charles T. Tart:  
 Oh, that's excellent.
@@ -281,7 +281,7 @@ Now, isn't that amazing?
 Yeah.
 
 [00:19:53] Art Bell:  
-We had this. Some people would download it and play with it for a while. I don't think it's up there right now, but we had this software program. It is astounding. It's just astounding.
+We had this, so people could download it and play with it for a while. I don't think it's up there right now, but we had this software program. It is astounding. It's just astounding.
 
 [00:20:03] Charles T. Tart:  
 That means your mind is somehow influencing a microprocessor sitting there generating randomness.
@@ -344,7 +344,7 @@ Yeah. Some of the one of the experiments I did the name you couldn't pronounce w
 And so everybody knows why I didn't tackle it.
 
 [00:22:53] Charles T. Tart:  
-It's A N D R I J A P U H A I C H.
+It's A-N-D-R-I-J-A P-U-H-A-R-I-C-H.
 
 [00:22:59] Art Bell:  
 Right, Andrija Puharich wouldn't even try it.
@@ -512,7 +512,7 @@ I thought it was sort of silly. I mean, they could have written me for a reprint
 Uh-huh. So they just came to collect information.
 
 [00:32:51] Charles T. Tart:  
-And there were a couple of people who came in and turned on their tape recorder. You know, the way they sat, the way they acted, they were obviously bored stiff and there on assignment.
+And there were a couple of people who came in and turned on their tape recorder. You know, the way they sat, the way they acted, they were obviously bored stiff at their own assignment.
 
 [00:32:58] Art Bell:  
 I see.
@@ -611,10 +611,10 @@ Unless of course you're stuck on bad luck, in which case you're very good at bei
 Intuition is a really kind of vague word. I mean, it means you get the answer and you can't trace the step by which you got it. So sometimes it could mean unconscious thinking, and other times it's another word for some kind of telepathy or extrasensory perception. Intuition is a more acceptable word than ESP for a lot of people.
 
 [00:40:38] Art Bell:  
-Well, intuition is the way many of us, me included, make a lot of decisions. I make a lot of decisions, believe me, based on intuition. Oh yeah. And many times it runs contrary to what would seem to be the appropriate, the proper decision, or the money making decision, or whatever. I don't make it on the basis. I make it on the basis of something inside that simply says, do this. This is what you got to do.
+Well, intuition is the way many of us, me included, make a lot of decisions. I make a lot of decisions, believe me, based on intuition. Oh yeah. And many times it runs contrary to what would seem to be the appropriate, the proper decision, or the money making decision, or whatever. I don't make it on the basis. I make it on the basis of something inside that simply says, "Do this. This is what you got to do."
 
 [00:41:06] Charles T. Tart:  
-Well, intuition can be really valuable that way if it's used with ESP. Let me tell you an interesting study that was done several times by a parapsychologist named Douglas Dean. He would go to conventions of chief executive officers of major corporations, and after a speech on ESP, he'd give them the test of precognition, where they really have to be able to predict the future. This was random number generated by a computer. Later, he found that people who scored more successfully on this were people whose companies had doubled their net worth in the last five years. You do. Now think about it.
+Well, intuition can be really valuable that way if it's used with ESP. Let me tell you an interesting study that was done several times by a parapsychologist named Douglas Dean. He would go to conventions of chief executive officers of major corporations, and after a speech on ESP, he'd give them the test of precognition, where they really have to be able to predict the future. This was a random number generated by a computer later. He found that people who scored more successfully on this were people whose companies had doubled their net worth in the last five years. You do. Now think about it.
 
 [00:41:38] Art Bell:  
 I am. That's-
