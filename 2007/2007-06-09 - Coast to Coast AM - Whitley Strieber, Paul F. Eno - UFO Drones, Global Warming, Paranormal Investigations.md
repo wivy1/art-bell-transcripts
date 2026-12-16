@@ -356,10 +356,10 @@ And it's a good thing you used to staying up all night.
 You know, now that you've said that, she's she. That's when she wakes up at night. Now, Airyn and I used to spend. You know, we go to bed typically at four or five in the morning, and that's exactly how she's behaving. So it's good for us, I guess.
 
 [00:42:24] Paul F. Eno:  
-Well, she'll either be your successor or mine. I'm not sure which. In any case, well, I started out as a seminary student, of course, in 1970, and from the very first hour of my very first case, I began to question the traditional, you know, 19th century understanding of what ghosts are. You know, spirits of the dead exist in a spirit world separated from ours by a veil of some kind. You know that from day one, it just didn't hold up. Now, you may wonder, first of all, why not only one seminary student, me, but five others were out looking for ghosts in the first place-not the usual activity you think for students for the
+Well, she'll either be your successor or mine. I'm not sure which. In any case, well, I started out as a seminary student, of course, in 1970, and from the very first hour of my very first case, I began to question the traditional, you know, 19th century understanding of what ghosts are. You know, spirits of the dead exist in a spirit world separated from ours by a veil of some kind. You know that from day one, it just didn't hold up. Now, you may wonder, first of all, why not only one seminary student, me, but five others were out looking for ghosts in the first place-not the usual activity you think for students for the first time.
 
 [00:43:01] Art Bell:  
-Very much wonder about that, Paul, because I thought the traditional religious belief was kind of like this: that we die and then we're dead until you know, until resurrection time or what have you. But but don't most traditional religious beliefs not embrace ghosts at all?
+I very much wonder about that, Paul, because I thought the traditional religious belief was kind of like this: that we die and then we're dead until you know, until resurrection time or what have you. But but don't most traditional religious beliefs not embrace ghosts at all?
 
 [00:43:23] Paul F. Eno:  
 Well, that depends on the religion, and in the case of Roman Catholicism, there was and is a doctrine known as purgatory, and I'm sure most people are familiar with that. What do with Roman Catholicism? My theory, you know, strange as it may seem now, was that these ghosts, which obviously were present in every culture and every time, and well known to to human, you know, to humans throughout history, were in fact souls in purgatory. That's the theory I started with, and that's why a bunch of us were out without the knowledge or approval of our church superiors, I might add, in the woods of Northwest Connecticut, Northeast Connecticut, I should say, in 1971, doing these things. So, but as I say, from day one, it just it just didn't add up. The phenomena that we encountered seemed to demonstrate the presence of people who showed no sign whatsoever of being dead at all. Never mind of being in purgatory. You know, for example, on that first night, we stood there and we heard. And this place is all overgrown woods. It had been an abandoned settlement many, many, many years before it had been occupied. But there was a brook, and there were the sounds of children laughing and running up and down this brook. We couldn't see them, and they were running or moving in such a way that seemed extremely quick, unnaturally rapid. The sounds would not record. We had recording equipment because this is the '70s, the seat of the pants here. No cell phones, no you know Gauss meters and this sort of thing. But we had recording instruments.
@@ -623,10 +623,10 @@ Well, even the terms like " were" and " are" don't have much meaning in the mult
 I was about to bring that up. I was going to say under some circumstances, somebody might say " extraterrestrial," and that word would just be fine.
 
 [01:12:51] Paul F. Eno:  
-Well, I suppose it would. We're trained through science and science fiction, certainly, to think of aliens as being from other planets, but I think they're from other universes. But
+Well, I suppose it would. We're trained through science and science fiction, certainly, to think of aliens as being from other planets, but I think they're from other universes.
 
 [01:13:00] Art Bell:  
-Without question, I mean, you saw things flying across the room. You saw it with your own eyes.
+But without question, I mean, you saw things flying across the room. You saw it with your own eyes.
 
 [01:13:04] Paul F. Eno:  
 By them, oh yeah, this is all in the presence of witnesses, and the little girl, and you know, the whole schmear. It's all, you know, it's in my nineteen ninety eight book. It's all in there, including the copies of the police reports.
