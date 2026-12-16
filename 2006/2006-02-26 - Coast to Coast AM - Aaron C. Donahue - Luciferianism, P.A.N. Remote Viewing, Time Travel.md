@@ -1670,16 +1670,10 @@ I'm on my way, sir. I guarantee you, I'm on my way. I'm going to be the first to
 I understand. It must be very difficult. Let me ask you one further question, if I may. I'm fascinated with dinosaurs. Could you comment on dinosaurs?
 
 [02:04:20] Aaron C. Donahue:  
-Yes, and the one thing I want to say, by the way, that's odd. You would say that. Are you,
+Yes, and the one thing I want to say, by the way, that's odd. You would say that. Are you, sir? Are you psychic? Do you have an innate ability?
 
-[02:04:23] Art Bell:  
-Sir? Are
-
-[02:04:24] Aaron C. Donahue:  
-You
-
-[02:04:24] Art Bell:  
-Psychic? Do you have an innate ability? No, because he's already gone. So dinosaurs out of the blue.
+[02:04:25] Art Bell:  
+No, because he's already gone. So dinosaurs out of the blue.
 
 [02:04:29] Aaron C. Donahue:  
 I was just thinking the same thing. They connected with me. How odd that! It's very odd. Really? Well, now the thing about the dinosaur is this: I really wanted to tell people, and I forgot to say that during the show. So, thank you, sir. Which was, look, when you're looking at all this extinction that happened at the end of the Crustation Period and so on, there are species that survived immense, immense changes on the Earth through the end of the Crustation Period. Through all, it survived. Those same species are dying today. So, if you want to put things into perspectives, how different the planet is today in terms of echo death and destruction because of man-made conditions. It could be nothing else. You have species that survived amazing calamity at the end of the Crustation Period that are now going extinct. Okay,
