@@ -1988,7 +1988,7 @@ Well, I try, but certainly I've only been thinking about this since 1997, so tha
 Very quickly, from west of the Rockies, you're on the air with Wil McCarthy. Hello.
 
 [02:47:48] Caller 8 (Charles):  
-Hello, Bill.
+Hello, Art Bell.
 
 [02:47:48] Art Bell:  
 Hi.
@@ -2027,7 +2027,7 @@ Thank you, and I hope everybody goes and gets *Hacking Matter* at Amazon or wher
 Thank you.
 
 [02:49:18] Art Bell:  
-Take care, and for all the rest of you, I want to thank you all. It has been an incredible pleasure sitting back in the seat once again. I will now retreat to the world of my little FM station that I love so much here in Pahrump, Nevada, KNYE. Now Ramona and myself will be doing a program later locally. That's a blast called Radio. In the meantime, for tonight's national scene, that's it, folks. Thank you. Until next time. Good night.
+Take care, and for all the rest of you, I want to thank you all. It has been an incredible pleasure sitting back in the seat once again. I will now retreat to the world of my little FM station that I love so much here in Pahrump, Nevada, KNYE. Now Ramona and myself will be doing a program later locally. That's a blast called Tradio. In the meantime, for tonight's national scene, that's it, folks. Thank you. Until next time. Good night.
 
 [02:49:56] Art Bell:  
 This is Crystal Gayle. Nine
