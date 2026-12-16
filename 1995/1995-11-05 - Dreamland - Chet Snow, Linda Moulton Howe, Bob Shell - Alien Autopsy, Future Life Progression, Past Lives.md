@@ -1036,7 +1036,7 @@ Right.
 [01:28:00] Chet Snow:  
 And anyone who wants information, please send me a self-addressed stamp envelope. I'll send you information about these topics and also about our association of past life therapists around the United States.
 
-Plus, I have a new prophecy video which will be coming out in December. And anyone interested in that, please also send me a self-addressed stamp envelope, and I will send you information as soon as we have it. I don't have a price list on the video, but for the book and the tape, the two of them together, twenty-eight dollars. Give you take a couple dollars off. Individually, the book is eighteen. "Mass Dreams of the Future" and the tape "Transformational Journeys," which goes into all of these meditation techniques and includes a future progression experience that you can do in your own home for twelve dollars. All to box 1738, Sedona, Arizona, 86339, and make checks payable to Doctor Chet, C-H-E-T, Snow, just like what you ski on.
+Plus, I have a new prophecy video which will be coming out in December. And anyone interested in that, please also send me a self-addressed stamp envelope, and I will send you information as soon as we have it. I don't have a price list on the video, but for the book and the tape, the two of them together, $28. Give you take a couple dollars off. Individually, the book is $18. "Mass Dreams of the Future" and the tape "Transformational Journeys," which goes into all of these meditation techniques and includes a future progression experience that you can do in your own home for $12. All to box 1738, Sedona, Arizona, 86339, and make checks payable to Doctor Chet, C-H-E-T, Snow, just like what you ski on.
 
 [01:29:02] Art Bell:  
 All right. All right.
