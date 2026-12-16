@@ -565,7 +565,7 @@ Would you think that if that was the scenario, that if you'll excuse the express
 I think it may be one of those ironic accidents. And again, I'm theorizing. You're talking theory. I'm going to talk theory back, but I'm not going to talk any theory that goes greatly against the data as I know it.
 
 [00:41:44] Art Bell:  
-All right. Well, that's fair enough. All right. We are at the top of the hour, so hold your response if you would, please. We'll be back to Dr. Karla Turner, who's coming to us from Rule, Arkansas, and we'll talk more about abductions next. This is Dreamland.
+All right. Well, that's fair enough. All right. We are at the top of the hour, so hold your response if you would, please. We'll be back to Dr. Karla Turner, who's coming to us from rural Arkansas, and we'll talk more about abductions next. This is Dreamland.
 
 [00:41:59] Karla Turner:  
 That's just not fitting. The boxes are very limited. One thing we have to be committed to is, I think, researching the widest possible body of data, instead of being very selective because of personal biases or personal preconceptions about what we're going to consider. But the problem is, when you put it in the box, you don't have a good fit. If, if what's going on here were known to someone, it would be worth the rest of the world's attention, certainly, to know what the answers might be. I don't have any.
