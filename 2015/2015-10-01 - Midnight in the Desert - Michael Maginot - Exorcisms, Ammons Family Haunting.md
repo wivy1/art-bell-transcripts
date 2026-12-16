@@ -303,7 +303,7 @@ Ammons.
 Ammons. Okay, Ammons family. That's a long A. Okay, Ammons family, and they wanted your help. And why did they want your help? What was going on?
 
 [00:48:03] Michael Maginot:  
-Yeah, I kind of got involved in all this by accident. There, I cover for the Catholic priest chaplain who works in the two Methodist hospitals in our area-one in Gary, one in Merrillville, next door-and his days off are Friday and Saturday. And so, I so I usually get called in for emergencies,
+Yeah, I kind of got involved in all this by accident. There, I cover for the Catholic priest chaplain who works in the two Methodist hospitals in our area-one in Gary, one in Merrillville, next door-and his days off are Friday and Saturday. And so I usually get called in for emergencies,
 
 [00:48:30] Art Bell:  
 Right?
