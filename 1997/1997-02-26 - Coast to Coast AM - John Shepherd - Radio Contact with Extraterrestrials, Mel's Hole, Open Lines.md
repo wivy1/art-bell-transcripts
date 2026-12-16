@@ -1496,7 +1496,7 @@ Imagine after that you'd keep your flashlight in your pocket.
 Well, it'd teach you a lesson.
 
 [02:15:58] Art Bell:  
-Yes, it would. All right. Well, good luck to you. Remember the deformed frogs, folks. This is from the Saint Petersburg Times. It's entitled " Deformed Bugs Found in Dirty River." Fish are not the only funny-looking critters here. A pair of Florida A&M University researchers have found now deformed bugs in the North Florida stream, polluted for decades by the Buckeye Florida pulp mill. The bugs, sow bugs, and mayflies, have enlarged or extra structures on their gills. Oh my! Deformed bugs. I wonder how long it's going to take for this to move its way up the food chain. West to the Rockies, you're on the air. Hi.
+Yes, it would. All right. Well, good luck to you. Remember the deformed frogs, folks. This is from the Saint Petersburg Times. It's entitled " Deformed Bugs Found in Dirty River." Fish are not the only funny-looking critters here. A pair of Florida A&M University researchers have found now deformed bugs in the North Florida stream, polluted for decades by the Buckeye Florida pulp mill. The bugs, sow bugs, and mayflies, have enlarged or extra structures on their gills. Oh my! Deformed bugs. I wonder how long it's going to take for this to move its way up the food chain. West of the Rockies, you're on the air. Hi.
 
 [02:17:03] Caller 17 (Dan):  
 Hi, Art. This is Dan in Salem, Oregon.
