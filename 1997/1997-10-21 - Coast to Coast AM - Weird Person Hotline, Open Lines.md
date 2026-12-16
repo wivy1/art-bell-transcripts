@@ -34,7 +34,7 @@ How? How would I hide it? And why would I hide it?
 They think maybe you'll sneak it out in the middle of the night, but you won't, will you?
 
 [00:27:01] Zahi Hawass (recording):  
-Come on, give me one reason. If we discover something here, you'll hide it. If we discover something here, all your gold is in there.
+Come on, give me one reason. If we discover something here, you'll hide it. If you discover something here, all your gold is in there.
 
 [00:27:10] Art Bell (recording):  
 No.
@@ -64,7 +64,7 @@ The people needs hope. But in my opinion, for someone who I studied every piece 
 Nothing. That's true. Of Atlantis.
 
 [00:27:58] Zahi Hawass (recording):  
-All the discoveries that you will see from this moment to the end of your trip, it's nothing that we recover every day.
+All the discoveries that you will see from this moment to the end of your trip, it's something that we recover every day.
 
 [00:28:05] Art Bell:  
 All right. Well, there you were. That was Zahi at the side of the Sphinx, suggesting there had been nothing found, and certainly nothing found to prove the existence of Atlantis. And he made reference to Bauval and Hancock. So I've got many, many more like that, but I will not play them for you now. I just wanted to give you a kind of a taste of what the sound was like, and of course I have a videotape, and I have video to go with all of this, and it makes a lot more sense when you're able to see the video. And this is the one time I wish this was TV, and not radio. I've got a lot of very good and interesting video. East of the Rockies, you're on the air. Good morning. Hello.
