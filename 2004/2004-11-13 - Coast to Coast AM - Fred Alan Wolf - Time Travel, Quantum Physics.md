@@ -730,7 +730,7 @@ You would get younger, and you would open the door and walk out.
 Walk out younger.
 
 [01:15:51] Art Bell:  
-Walk out younger, and into a potentially completely different world. You would have no-
+Walk out younger, and into a potentially completely different world. You would have no money.
 
 [01:15:56] Fred Alan Wolf:  
 The world you walk out of. See the people outside the sphere would just be saying, "What's going on inside the sphere? What's Fred doing in there?"
