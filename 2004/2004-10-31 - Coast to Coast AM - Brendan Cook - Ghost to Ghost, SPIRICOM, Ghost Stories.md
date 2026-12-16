@@ -1520,7 +1520,13 @@ And so then I came to dog was whimpering and sniffing at me.
 Well, hey, I'm with you. I'd faint too. I'd faint dead out.
 
 [02:27:16] Caller 19 (Sandy):  
-Yes, I did. Yeah. And I when I woke up, there were a few strands of hair in my hand. Oh my god! And so for a minute there, I wanted to throw them away. You know, to just throw them out and get rid of it right away. At the very least. But I thought, you know, I'm going to put them on the nightstand, and so I did. And I sat up in bed for long, long time. Finally, the dog fell asleep, and she seemed pretty calm. And so I went back to sleep. Fortunately, and so I woke up in the next morning, and I remembered what had happened. And I looked over to the dresser where I'd put the hairs, and they were gone. But I was so very terrified.
+Yes, I did. Yeah. And I when I woke up, there were a few strands of hair in my hand. Oh my god! And so for a minute there, I wanted to throw them away. You know, to just throw them out and get rid of it right away.
+
+[02:27:33] Art Bell:  
+At the very least.
+
+[02:27:35] Caller 19 (Sandy):  
+But I thought, you know, I'm going to put them on the nightstand, and so I did. And I sat up in bed for long, long time. Finally, the dog fell asleep, and she seemed pretty calm. And so I went back to sleep. Fortunately, and so I woke up in the next morning, and I remembered what had happened. And I looked over to the dresser where I'd put the hairs, and they were gone. But I was so very terrified.
 
 [02:28:09] Art Bell:  
 Oh my God! Well, that's that qualifies as one of the worst I've heard. Thank you very much. Take care. Oh, now that's bad. That's really bad. You grab at a ghost's hair, and you grab it by the hair, and the head comes off in your hand. And then the head wakes up, and then our caller faints, and I don't blame our caller a bit. Good morning, you're on the air, Ghost to Ghost AM. I'm with Art Bell. Hi.
