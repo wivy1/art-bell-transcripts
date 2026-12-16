@@ -620,7 +620,7 @@ Certainly the idea is a really good one. I think there's a lot to be done in spa
 Yeah. It's it. What is the current? Do you have any idea what the current projected cost when we're done will be?
 
 [01:28:00] John C. Mankins:  
-It's in the many tens of billions ultimately. I don't remember precisely whether or not it's you know $35 or $45 billion, but it's some very very large number.
+It's in the many tens of billions ultimately. I don't remember precisely whether or not it's you know $35 billion or $45 billion, but it's some very very large number.
 
 [01:28:15] Art Bell:  
 The reason it's such a very very very large number is because it costs so very much to put a pound into space, right?
@@ -644,7 +644,7 @@ If you add in the launch cost, then that number goes up. But your point is well 
 Right, isn't that kind of the key to almost everything we want to do? Not just the space station, but whether we want to put solar power in space or whatever else we want to do, we've got to be able to find a way to get per pound down to something reasonable, don't we?
 
 [01:28:58] John C. Mankins:  
-Yeah, absolutely. Although I will say I'm a little bit of an iconoclast on this. In that I think that the cost of the hardware is as important as the cost of launch. A lot of people believe the cost of launch is the only thing that matters. But if the hardware is costing you twenty or thirty thousand dollars a kilogram, and the launches costing you twenty or ten or twenty thousand dollars a kilogram-they're both really important.
+Yeah, absolutely. Although I will say I'm a little bit of an iconoclast on this. In that I think that the cost of the hardware is as important as the cost of launch. A lot of people believe the cost of launch is the only thing that matters. But if the hardware is costing you $20,000 or $30,000 a kilogram, and the launches costing you twenty or- $10,000 or $20,000 a kilogram-they're both really important.
 
 [01:29:24] Art Bell:  
 Sure.
