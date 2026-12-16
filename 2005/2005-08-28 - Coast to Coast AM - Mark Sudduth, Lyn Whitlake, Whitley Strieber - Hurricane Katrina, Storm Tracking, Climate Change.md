@@ -1736,7 +1736,7 @@ I'm in Baker, Louisiana.
 Baker,
 
 [02:18:10] Caller 8 (Evie):  
-Not too far, about an hour away. And we're getting some rain, but not a lot. But basically, I haven't been able to listen to the show. I've been on the phone with friends, and my friends are just flipping out, and it's starting to just sink in because we're not really accept because we're all from New Orleans, and we're all it's not really sinking in completely, and we just go to extremes. We're like, oh my god, the city's really gone, and then the next thing is, oh, maybe it'll be okay.
+Not too far, about an hour away. And we're getting some rain, but not a lot. But basically, I haven't been able to listen to the show. I've been on the phone with friends, and my friends are just flipping out, and it's starting to just sink in because we're not really accept because we're all from New Orleans, and we're all it's not really sinking in completely, and we just go to extremes. We're like, oh my god, the city's going to be gone, and then the next thing is, oh, maybe it'll be okay.
 
 [02:18:36] Art Bell:  
 Did you evacuate from New Orleans to Baker?
