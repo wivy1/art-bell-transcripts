@@ -781,7 +781,7 @@ East of the Rockies, you're on the air with Al Taylor and Art Bell. Are you an a
 Oh yes.
 
 [00:47:56] Art Bell:  
-You oh yes. Oh, where are you?
+Oh, yes. Oh, where are you?
 
 [00:48:00] Caller 1:  
 In Tennessee.
