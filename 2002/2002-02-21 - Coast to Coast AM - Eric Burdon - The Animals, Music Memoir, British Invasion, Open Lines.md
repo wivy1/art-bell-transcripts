@@ -443,13 +443,13 @@ Well,
 I was wondering when you're gonna when you might start marketing that stuff so the rest of us can try it.
 
 [00:32:44] Art Bell:  
-Oh, I don't know. You know, we just it's one of those things that's been sort of on the back burner. It's an incredible. We discovered it in France, little Italian restaurant in Paris. My wife and I. My wife is really really good at deciding what's in things, and they had the ingredients of this in the bottle, and she just sat there and slowly identified the ingredients. Came back home, made it. By God, she nailed it right on the head. It's the most incredible stuff on a pizza you've ever tasted. We took it. We made some just for fun and took it to a local pizza parlor, and they went berserk over it, totally berserk. And then we sort of just backed away for a while. We've had so much other stuff going on in our life that we haven't pursued it. But that doesn't mean we won't someday. So the answer is, I don't know right now. I can't. I can't tell you. We've got so much else going on that it'd be hard to fit in. But maybe we'll get there.
+Oh, I don't know. You know, we just it's one of those things that's been sort of on the back burner. It's an incredible. We discovered it in France, little Italian restaurant in Paris. My wife and I. My wife is really really good at deciding what's in things, and they had the ingredients of this in the bottle, and she just sat there and slowly identified the ingredients. Came back home, made it. By God, she nailed it right on the head. It's the most incredible stuff on a pizza you've ever tasted. We took it. We made some just for fun and took it to a local pizza parlor, and they went berserk over it, totally berserk. And then we sort of just backed away for a while. We've had so much other stuff going on in our life that we haven't pursued it. But that doesn't mean we won't someday. So the answer is, I don't know right now. I can't tell you. We've got so much else going on that it'd be hard to fit in. But maybe we'll get there.
 
 [00:33:40] Caller 7:  
 Yeah, because I love pizza, and I and ever since I heard you talking about that sauce, man. I've been dying to try it. Have a good night, Art.
 
 [00:33:49] Art Bell:  
-All right, you too, sir. Take care. Yes. Well, we called it Pizza Punch because it's got a little punch to it. You know, it's kind of hot stuff. But boy, does it set a pizza off! It was really weird to find. What a weird place to find something like that. You know, you're in the outskirts of Paris, and here you get hungry. You know, you're walking along, doing a lot of walking in Paris, and come upon this little tiny Italian restaurant, and this fellow has this incredible stuff. Brings out this bottle. You know, plain cheese pizza, and brings out this bottle, and you put it on, and you go, "Oh my God! Oh, is this good? And then you sit there looking at the bottle, which you can see through, and you can see the various ingredients that are in it. And I never would have been able to pick them out, but my wife is great at that sort of thing. So I don't know. It's one of those things that you know about, and you'll maybe do something about someday, maybe. East of the Rockies, you're on the air. Good morning.
+All right, you too, sir. Take care. Yes. Well, we called it Pizza Punch because it's got a little punch to it. You know, it's kind of hot stuff. But boy, does it set a pizza off! It was really weird to find. What a weird place to find something like that. You know, you're in the outskirts of Paris, and here you get hungry. You know, you're walking along, doing a lot of walking in Paris, and come upon this little tiny Italian restaurant, and this fellow has this incredible stuff. Brings out this bottle. You know, plain cheese pizza, and brings out this bottle, and you put it on, and you go, "Oh my God! Oh, is this good?" And then you sit there looking at the bottle, which you can see through, and you can see the various ingredients that are in it. And I never would have been able to pick them out, but my wife is great at that sort of thing. So I don't know. It's one of those things that you know about, and you'll maybe do something about someday, maybe. East of the Rockies, you're on the air. Good morning.
 
 [00:34:50] Caller 8:  
 Hi. How are you?
@@ -1865,13 +1865,13 @@ I believe that's true, yes, sir. But you know, there was so much light around th
 Mike and Major. My last thing here really quickly is that I've definitely experienced Jimi's spirit before, and I don't do drugs at all. Over the last years, I've had some really more vivid and real than this world with Jimi. And my question to you is: Do you ever have you experienced Jimi's spirit being with you or coming to you and being connected with you?
 
 [02:22:02] Eric Burdon:  
-I've lived with it on a day-to-day basis. He died. Well, not since the day he died, but the first day I ever saw him play.
+I've lived with it on a day-to-day basis since the day he died. Well, not since the day he died, but since the first day I ever saw him play.
 
 [02:22:11] Caller 14 (Brian):  
 Wow,
 
 [02:22:13] Eric Burdon:  
-Is just there all the time.
+He's just there all the time.
 
 [02:22:16] Caller 14 (Brian):  
 Amazing. Well, I'd ask him tonight if he would help me get online to speak with you. So I want to say, sing on, brother, play on, drummer.
