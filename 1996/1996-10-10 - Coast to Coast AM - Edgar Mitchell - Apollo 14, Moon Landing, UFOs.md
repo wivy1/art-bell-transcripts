@@ -245,7 +245,7 @@ I don't understand that.
 That's a toughie.
 
 [00:19:50] Art Bell:  
-All right, I want to talk a little bit about the speed of light, but we're here at the bottom of the hour, doctor. So hang tight. We'll be back to you. Doctor Edgar Mitchell, Apollo 14 astronaut, a man who walked on the moon, is my guest, and I do want to know more about the speed of light. By the way, late word: Madman Markham is okay. Mike Murphy at KCMO found him for me. Sent me facts earlier today. Said the thing about the cap wasn't true. Don't know how that got in the paper. but he's okay, and the experiment continues. So I have not missed it, and Madman's still out there. We'll be right back.
+All right, I want to talk a little bit about the speed of light, but we're here at the bottom of the hour, doctor. So hang tight. We'll be back to you. Doctor Edgar Mitchell, Apollo 14 astronaut, a man who walked on the moon, is my guest, and I do want to know more about the speed of light. By the way, late word: Madman Marcum is okay. Mike Murphy at KCMO found him for me. Sent me facts earlier today. Said the thing about the cap wasn't true. Don't know how that got in the paper. but he's okay, and the experiment continues. So I have not missed it, and Madman's still out there. We'll be right back.
 
 [00:20:53] Ross Mitchell:  
 Call Art Bell toll-free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
