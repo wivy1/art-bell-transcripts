@@ -2692,8 +2692,11 @@ And yet, but we have scientific proof.
 [02:11:47] Art Bell:  
 Okay. Well, I might have said before time existed. Okay. Wildcard line, you're on the air with Wayne Green and Art Bell.
 
+[02:11:56] Art Bell:  
+Hello.
+
 [02:11:57] Caller 8:  
-Hello. Hello. Hello, Wayne.
+Hello. Hello, Wayne.
 
 [02:11:59] Art Bell:  
 Hi.
@@ -2810,10 +2813,19 @@ Okay. I'll look forward to that.
 It's incredible. They came over here and recorded, and they went on to Grand Ole Opry, and well, they're just an amazing group.
 
 [02:21:19] Art Bell:  
-Indeed. First time caller line. You're on the air with Wayne Green. Hello.
+Indeed. First time caller line. You're on the air with Wayne Green.
+
+[02:21:29] Wayne Green:  
+Hello.
 
 [02:21:30] Caller 9 (Debbie):  
-Yes. Hello, Art. Hello, Wayne. Hi. Hi, I'm Debbie, and I'm calling from the state of Washington. First, before I get to Wayne, I have a real quick comment and real quick suggestion for Art. The comment is, we came up through Mexico a couple weeks ago through Nogales and through Needles, California, on our way back to the state of Washington, and the Mojave Desert is green. For people who don't believe you, it is the most bizarre.
+Yes. Hello, Art. Hello, Wayne.
+
+[02:21:32] Wayne Green:  
+Hi.
+
+[02:21:33] Caller 9 (Debbie):  
+Hi, I'm Debbie, and I'm calling from the state of Washington. First, before I get to Wayne, I have a real quick comment and real quick suggestion for Art. The comment is, we came up through Mexico a couple weeks ago through Nogales and through Needles, California, on our way back to the state of Washington, and the Mojave Desert is green. For people who don't believe you, it is the most bizarre.
 
 [02:21:57] Art Bell:  
 I've been telling them.
