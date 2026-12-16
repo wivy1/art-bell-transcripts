@@ -469,10 +469,13 @@ Oh yeah, it's the whole feeling I had when I did this tape. And you think that s
 Only once before as an experiment. We looked at Venus, which of course is very close to the sun, and it just wasn't deemed that important. And also, as had been alluded to,
 
 [00:55:54] David John Oates:  
-And a very bizarre reversal. There's ships in Eden, buildings, and Americans there. Very precise statement. There's ships in Eden. There'll be Americans there. And once more. There's ships in Eden. There'll be Americans there. And I think that one's fairly clear too. The Americans got a slight tonal glitch on it, but still, what's Eden? Buildings and Americans? Where? It's like that. I don't claim to have the answers to a lot of these, but clearly there's a lot of there's a lot going on that we don't know anything a about. And let's look at another classic one. This is he's talking about the probability of life exists. Certainly, if you do
+And a very bizarre reversal. There's ships in Eden, buildings, and Americans there. Very precise statement. There's ships in Eden. There'll be Americans there. And once more. There's ships in Eden. There'll be Americans there. And I think that one's fairly clear too. The Americans got a slight tonal glitch on it, but still, what's Eden? Buildings and Americans? Where? It's like that. I don't claim to have the answers to a lot of these, but clearly there's a lot of there's a lot going on that we don't know anything a about. And let's look at another classic one. This is he's talking about the probability of life exists.
 
 [00:56:40] NASA Guest (recording):  
-The math, the probability is very high, almost 100 that there is life out there, and a very good chance that there's intelligent life somewhere out there. That's quite a statement to make.
+Certainly, if you do the math, the probability is very high, almost 100%, that there is life out there, and a very good chance that there's intelligent life somewhere out there.
+
+[00:56:49] Art Bell:  
+That's quite a statement to make.
 
 [00:56:51] David John Oates:  
 And that we have a very simple reversal. Just simply says there is life, myriad life, myriad life. Sorry.
