@@ -1424,12 +1424,12 @@ Okay, and
 And
 
 [01:37:48] Art Bell:  
-Mr. It was a
+Mr.
 
 [01:37:49] Richard C. Hoagland:  
-Week ago to this morning. All right, it was last Thursday morning.
+It was a week ago to this morning. All right, it was last Thursday morning.
 
-[01:37:53] Art Bell:  
+[01:37:53] Caller 3 (Aaron):  
 Correct.
 
 [01:37:54] Caller 3 (Aaron):  
