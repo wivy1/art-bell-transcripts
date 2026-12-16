@@ -2390,13 +2390,13 @@ Yes, of course it's true that there will always be people willing to develop wea
 [02:43:42] Art Bell:  
 Really? Well, I think again, in closing here because we are closing, we're running out of time. You both have a very great deal of area of agreement, not too much disagreement. You're both great guys, and I want to thank you both for being here tonight.
 
-[02:43:56] H. Paul Shuch:  
+[02:43:56] Stanton Friedman:  
 My pleasure.
 
 [02:43:57] Art Bell:  
 Good night, gentlemen.
 
-[02:43:58] Unknown Speaker 11:  
+[02:43:58] H. Paul Shuch:  
 Good night. Thanks.
 
 [02:43:59] Art Bell:  
