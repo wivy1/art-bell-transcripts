@@ -1660,11 +1660,8 @@ And a brand new, never recorded upon tape,
 [01:48:33] Barbara McBeath:  
 Fresh batteries,
 
-[01:48:35] Art Bell:  
-And a
-
 [01:48:35] Barbara McBeath:  
-Desire.
+And a desire.
 
 [01:48:36] Art Bell:  
 And a desire, and would you recommend that they go to a space? I mean, graveyards, for example, is that?
