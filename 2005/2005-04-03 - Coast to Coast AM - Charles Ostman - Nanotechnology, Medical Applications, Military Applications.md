@@ -1107,10 +1107,10 @@ Oh yes.
 How cool is it? I mean, I imagine you're looking at something solid. Somebody throws a wall switch, an electric current flows, and boom, it becomes completely. Clearly,
 
 [01:23:22] Charles Ostman:  
-Like a window, exactly. It's quite something. I kind of. Where did
+Like a window, exactly. It's quite something. I kind of.
 
 [01:23:26] Art Bell:  
-You see that?
+Where did you see that?
 
 [01:23:27] Charles Ostman:  
 Oh heavens! Actually, there was a demonstration of that at the NextFest conference, which was here in San Francisco last year. But it's been around for a couple of years.
