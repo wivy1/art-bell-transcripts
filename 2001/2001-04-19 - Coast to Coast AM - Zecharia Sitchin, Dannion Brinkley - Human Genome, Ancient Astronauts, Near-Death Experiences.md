@@ -2408,7 +2408,7 @@ Now I'm trying to watch that international line as carefully as I can. I can't a
 Yes, and Art, I would support.
 
 [02:50:48] Art Bell:  
-You never heard that before, haven't you, Dan? Hey, Dan, you're back.
+You've heard that before, haven't you, Dan? Hey, Dan, you're back.
 
 [02:50:51] Dannion Brinkley:  
 I support that last commercial that you just did about gold.
@@ -2939,7 +2939,7 @@ Right?
 There were a lot of them that had dates, and they've seen to the point like that. Some of the stuff was going to happen in the 90s, and it never came. Is it timeline? Is it like a timeline blur or something? There.
 
 [03:15:53] Dannion Brinkley:  
-Well, you know what? I keep sticking to the ones that didn't happen, which is probably you know when I look at it, it's like 15.
+Well, you know what? I keep sticking to the ones that didn't happen, which is probably you know when I look at it, it's like 15%.
 
 [03:16:02] Caller 10:  
 I'm not trying to nail you or anything.
