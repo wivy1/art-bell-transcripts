@@ -1678,7 +1678,7 @@ Except that we were there when the picture was taken. Well, and we and you know 
 Excuse me, Doctor. It was examined by by who?
 
 [02:17:56] Barry Taff:  
-The West Coast editor of Popular Photography, Mr. advanced examined our negative,
+The West Coast editor of Popular Photography, Mr. Vance examined our negative,
 
 [02:18:01] Art Bell:  
 And
