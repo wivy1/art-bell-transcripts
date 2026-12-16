@@ -1434,7 +1434,7 @@ Yeah, you can get it through `Borders.com`, `Amazon.com`. It'd be better for us 
 Oh, I'm not sure I've got a link to that. `www.plutoproject.com`.
 
 [02:06:58] Walter Semkiw:  
-Yeah, P-L-U-T-O-P-R-O-J-E-C-T. One word, `plutoproject.com`. Okay. And it's very col it's a very colorful website, and there's there's pages about the past lives and about the astrology stuff, and people can get a preview of the book on the website. And then also we have a toll-free 800 number, which is 888-22 Pluto. P-L-U-T-O.
+Yeah, P-L-U-T-O-P-R-O-J-E-C-T. One word, `plutoproject.com`. Okay. And it's very col it's a very colorful website, and there's there's pages about the past lives and about the astrology stuff, and people can get a preview of the book on the website. And then also we have a toll-free 800 number, which is 888-22-PLUTO. P-L-U-T-O.
 
 [02:07:29] Art Bell:  
 Okay. Do it again. One eight eight eight eight
@@ -1518,10 +1518,10 @@ Sure.
 It's about understanding people through the planetary archetypes of astrology, and you don't even have to have a natal horoscope to use that. And it talks about the the transits. And I got a boost from James Van Praagh. Actually, I didn't finish that story, but the young man who suicided and was getting a message through to his mother through James Van Praagh said that what she should do is go to an astrologer and see what she's going through astrologically. That she was going through a period of transformation that began with his death. And basically, what I think the spirit was saying is check out your transits, which is what the book is about. And then it does talk about. It gives all the information, the bottom lines on reincarnation and destiny and free will, and goes into the explanation of web consciousness and ego consciousness,
 
 [02:15:04] Walter Semkiw:  
-And you can get it through our website, which is `www.plutoproject.com`, or our toll-free
+And you can get it through our website, which is `www.plutoproject.com`, or our toll-free number, which is 888-22-PLUTO.
 
 [02:15:13] Art Bell:  
-Number, which is 888-22 Pluto. That's a eight eight eight toll-free number, eight eight eight two two Pluto. Right, P L U D O. All right.
+That's a 888 toll-free number, 888-22-PLUTO. Right, P-L-U-T-O. All right.
 
 [02:15:23] Walter Semkiw:  
 I wanted to just also follow up on a couple of points from the last segment. Somebody asked about animals, and there's a quote here from another one of the church fathers. His name was Synesius, and he was a bishop. And again, to be a church father, that's kind of like the Christian Hall of Fame. Well, there's this quote from him, and he lived from 370 to 430 AD. Philosophy speaks of souls being prepared by a course of transmigrations.
@@ -1754,7 +1754,7 @@ Yeah, and and the real, I mean, the real truth is real simple.
 Exactly. Another way to say it. All right, well, doctor, you have given fifteen and a little more, as promised, and I I want to thank you for being on the program. If you'd like to get any contact information out one more time, you're welcome to do that.
 
 [02:27:33] Walter Semkiw:  
-Okay. Well, our website is PlutoProject dot com. We have a toll free phone number which is one eight eight eight two two Pluto P L U T The book is called Astrology for Regular People. It has all this reincarnation stuff in it, plus astrology stuff. And you can get it through our website, which for our project financially it would be the most beneficial. But you can also get it at bookstores. Most bookstores at this point in time probably don't stock it, so people would have to order it through the bookstore.
+Okay. Well, our website is PlutoProject dot com. We have a toll free phone number which is 1-888-22-PLUTO, P-L-U-T-O. The book is called Astrology for Regular People. It has all this reincarnation stuff in it, plus astrology stuff. And you can get it through our website, which for our project financially it would be the most beneficial. But you can also get it at bookstores. Most bookstores at this point in time probably don't stock it, so people would have to order it through the bookstore.
 
 [02:28:11] Art Bell:  
 But they generally go to their computer and bring it up and get it.
