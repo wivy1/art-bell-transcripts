@@ -164,97 +164,103 @@ Flashbacks.
 Yeah, yeah, and they last for a long time. But there were also flashes ahead, and you mentioned when you talked to me earlier today about one you had. But here's a couple that I had. This is February 26th from Jeannie and Malti just returned to the vet with Mountain Man her dog a clean belly health his depression is not related to anything physical now I have to clean my bird cages tonight and I'm dreading it all of them are cranky and I'm not looking forward to getting bitten I'm experiencing right ear pain as I post right now and have had strange pains on the top of my head intermittently today I don't usually get headaches on the top of my head and every time I think it's going to really develop into something it goes away I honestly have a feeling something local is brewing and then the next day from Georgia Digital Dave the biggest something just hit me that I've ever experienced it lasted at least sixty maybe ninety seconds and happened at o four o one Eastern Standard Time in all seriousness I could barely move while it was happening I'm sending out an alert because if it is a quake, it's a really bad one, and I got about ten responses to that by other people.
 
 [00:12:05] Art Bell:  
-Now, I have no idea what to attribute this predictive capability to. I don't have the slightest idea, but we are creatures like the ones that run around before earthquakes. You know, the little four legged ones. Electromagnetic. Yeah, we're creatures too. Electrom. That's right. Coming back to that again. I've got something I want you to hear. So just take a listen to this. This was on my show, February 12th of 2001. In other words, well, what the hell's today? Let's see. Today is going into March first. And springtime approaches. So this wasn't right on the money, but this was as close you're going to want to get. This is a caller to my show. This is why we took predictions on the air only. It was a caller to my show, 2/12 of '01. Listen to this. On West of the Rockies, you're on the air.
+Now, I have no idea what to attribute this predictive capability to. I don't have the slightest idea, but we are creatures like the ones that run around before earthquakes. You know, the little four legged ones. Electromagnetic. Yeah, we're creatures too. Electrom. That's right. Coming back to that again. I've got something I want you to hear. So just take a listen to this. This was on my show, February 12th of 2001. In other words, well, what the hell's today? Let's see. Today is going into March first. And springtime approaches. So this wasn't right on the money, but this was as close you're going to want to get. This is a caller to my show. This is why we took predictions on the air only. It was a caller to my show, 2/12 of '01. Listen to this.
 
-[00:13:01] Caller 1 (Reba):  
+[00:12:59] Art Bell (recording):  
+On West of the Rockies, you're on the air.
+
+[00:13:01] Caller 1 (Reba) (recording):  
 Hello. Yeah. Hi, Art. Hi. This is Reba calling from Colville.
 
-[00:13:04] Art Bell:  
+[00:13:04] Art Bell (recording):  
 Hello, Reba.
 
-[00:13:04] Caller 1 (Reba):  
+[00:13:04] Caller 1 (Reba) (recording):  
 And I'm calling because my prediction is something that I've seen for the last seventeen years, and that is that there will be a devastating earthquake. I know it will be Seattle area, but I believe it will be the entire West Coast and this spring, and it will be on a in the morning on a bright, beautiful, sunshiny day.
 
-[00:13:26] Art Bell:  
+[00:13:26] Art Bell (recording):  
 Wow. Anything that would be in the Seattle area and would affect the entire West. Well, I don't know how much of Seattle would be left.
 
-[00:13:35] Caller 1 (Reba):  
+[00:13:35] Caller 1 (Reba) (recording):  
 I don't know either, but it's very alarming, and that's why I moved all the way to Colville.
 
-[00:13:40] Art Bell:  
+[00:13:40] Art Bell (recording):  
 Colville, huh?
 
-[00:13:41] Caller 1 (Reba):  
+[00:13:41] Caller 1 (Reba) (recording):  
 Yep.
 
-[00:13:41] Art Bell:  
+[00:13:41] Art Bell (recording):  
 And you think you would escape there?
 
-[00:13:43] Caller 1 (Reba):  
+[00:13:43] Caller 1 (Reba) (recording):  
 And I'm all the way up on the 3,500 foot level.
 
-[00:13:45] Art Bell:  
+[00:13:45] Art Bell (recording):  
 So you honestly made a decision to leave the Seattle area because you were worried about an earthquake?
 
-[00:13:51] Caller 1 (Reba):  
+[00:13:51] Caller 1 (Reba) (recording):  
 I saw it vividly. I saw what happened to my mobile home where I was living.
 
-[00:13:56] Art Bell:  
+[00:13:56] Art Bell (recording):  
 What did happen to it?
 
-[00:14:00] Caller 1 (Reba):  
+[00:14:00] Caller 1 (Reba) (recording):  
 It was destroyed. It was destroyed.
 
-[00:14:02] Art Bell:  
+[00:14:02] Art Bell (recording):  
 And far more mobile pieces.
 
-[00:14:03] Caller 1 (Reba):  
+[00:14:03] Caller 1 (Reba) (recording):  
 There wasn't. It was flat. I mean, it went downhill and it was flat. And the funny thing was that when they my mobile home from the foundation,
 
-[00:14:17] Art Bell:  
+[00:14:17] Art Bell (recording):  
 Yes.
 
-[00:14:17] Caller 1 (Reba):  
+[00:14:17] Caller 1 (Reba) (recording):  
 That very night, there was a five-point quake in Auburn, and my mobile home slid back and forth on the bricks, you know, the big the bricks that are underneath it.
 
-[00:14:31] Art Bell:  
+[00:14:31] Art Bell (recording):  
 Yes, yes, yes.
 
-[00:14:31] Caller 1 (Reba):  
+[00:14:31] Caller 1 (Reba) (recording):  
 Scared the living daylights out of us so bad we didn't spend the night in the house. And but no, that is what I saw, and I've seen it over and over, and every time I see it, every year that goes by, it's like I'm closer to the leaf on the alder trees, and it's like I couldn't be any closer now than if I became the leaf. So, and I do believe that it's possible that Popo is involved in this. All I know is that what is it? We will feel it all the way over here.
 
-[00:15:04] Art Bell:  
+[00:15:04] Art Bell (recording):  
 Well, that might be enough for me.
 
-[00:15:07] Caller 1 (Reba):  
+[00:15:07] Caller 1 (Reba) (recording):  
 So,
 
-[00:15:07] Art Bell:  
+[00:15:07] Art Bell (recording):  
 I think I'd probably.
 
-[00:15:09] Caller 1 (Reba):  
+[00:15:09] Caller 1 (Reba) (recording):  
 It was serious. Yeah, it was serious enough that I that yes, I moved here five years ago, and I couldn't get out fast enough, and I made sure that I was up at the thirty five hundred foot level when I moved.
 
-[00:15:22] Art Bell:  
+[00:15:22] Art Bell (recording):  
 And you now believe it to be very close.
 
-[00:15:23] Caller 1 (Reba):  
+[00:15:23] Caller 1 (Reba) (recording):  
 Oh, oh yes, oh yes.
 
-[00:15:28] Art Bell:  
+[00:15:28] Art Bell (recording):  
 Well, I'm sure all the people listening in Seattle are real happy to hear this.
 
-[00:15:32] Caller 1 (Reba):  
+[00:15:32] Caller 1 (Reba) (recording):  
 Well, I should think to be forewarned is to be forearmed.
 
-[00:15:36] Art Bell:  
+[00:15:36] Art Bell (recording):  
 It is, it is. But I mean, if you have you know a house you paid a lot of money for and have a big mortgage on, and a job, and the kids are in school and you're really involved in your community. It's not necessarily something you want to hear, but fair enough.
 
-[00:15:52] Caller 1 (Reba):  
+[00:15:52] Caller 1 (Reba) (recording):  
 Oh, I believe that the kids will be out of school by the time this happens, or at least I hope so. I do hope so, and I hope people take it serious.
 
-[00:16:04] Art Bell:  
-All right, sleepless, I'm sure in Seattle. Thank you. All right, there it was. How do you account for predictions like that?
+[00:16:04] Art Bell (recording):  
+All right, sleepless, I'm sure in Seattle. Thank you.
+
+[00:16:07] Art Bell:  
+All right, there it was. How do you account for predictions like that?
 
 [00:16:12] Jim Berkland:  
 Twenty years ago, I'd have said, "Oh, that's just coincidence." But I have become a believer. There are such things as psychic people. I've seen a number of these psychic predictions come true, and okay, that was so close.
