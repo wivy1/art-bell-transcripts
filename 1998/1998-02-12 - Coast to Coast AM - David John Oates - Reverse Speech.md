@@ -1021,7 +1021,7 @@ Yeah, yeah, yeah. Okay, here we go,
 [01:05:18] David John Oates:  
 And we're going to run that one now.
 
-[01:05:20] Debate Questioner (recording):  
+[01:05:20] Jim Lehrer (recording):  
 The senator mentioned trial lawyers and campaign. That means campaign financing. How do you personally avoid being unduly influenced by people who give you money or give you services in your campaigns?
 
 [01:05:35] Paula Jones's Attorney (recording):  
@@ -1267,7 +1267,7 @@ And I do appreciate your commentary beforehand because that gives me chance to p
 [01:15:00] Art Bell:  
 Right.
 
-[01:15:00] NASA Spokesman (recording):  
+[01:15:00] Don Savage (recording):  
 Shortly after it got there, when the mapping began that year, Viking Orbiter One sent back the picture, and somebody noticed it on there, and it was kind of a neat thing.
 
 [01:15:13] David John Oates:  
@@ -1285,8 +1285,8 @@ We shall go ahead and hit us with one more from the NASA guys.
 [01:15:42] David John Oates:  
 Okay, they're talking about research projects to fund, but talking about the Hubble spacecraft in this one.
 
-[01:15:47] NASA Spokesman (recording):  
-The selection of Hubble telescope Hubble is made by committees, peer review committees of other astronomers who come to Baltimore, meet at the institute. They sort through the proposals, make their recommendations to our director.
+[01:15:47] Ray Villard (recording):  
+The selection on who gets to use Hubble is made by committees, peer review committees of other astronomers who come to Baltimore, meet at the institute. They sort through the proposals, make their recommendations to our director.
 
 [01:16:00] David John Oates:  
 And I get a lot of requests for this one. Russell says, " What's locked up with their starship? This needs to be known." Okay, what's locked up with their starship? This needs to be known.
