@@ -1011,10 +1011,10 @@ Back now to Albert Taylor. Once you get them started, it's hard to get them stop
 The first I've never heard that. Well, I guess it could be.
 
 [01:53:00] Art Bell:  
-You don't have to answer that.
+You don't have to answer that. I wouldn't answer that.
 
 [01:53:02] Albert Taylor:  
-I wouldn't answer that. I'd like to.
+I'd like to.
 
 [01:53:04] Art Bell:  
 Really? Go ahead.
@@ -1403,7 +1403,19 @@ Oh, very much so.
 See, see, that is part of the awakening. You are waking up to the spiritual power. I'm going to quote Dannion: "Powerful, powerful spiritual being that you truly are." I think that is totally wonderful.
 
 [02:20:59] Art Bell:  
-Well, lucky you. Explore it and let us know how you do. Definitely. It sounds like he was on the right track. He's on his way. Wildcard line, you're on the air with Albert Taylor. Hi.
+Well, lucky you. Explore it and let us know how you do.
+
+[02:21:03] Caller 4:  
+Definitely.
+
+[02:21:03] Art Bell:  
+It sounds like he was on the right track.
+
+[02:21:05] Albert Taylor:  
+He's on his way.
+
+[02:21:06] Art Bell:  
+Wildcard line, you're on the air with Albert Taylor. Hi.
 
 [02:21:09] Caller 5 (Chris):  
 Good evening. This is Chris in Houston.
