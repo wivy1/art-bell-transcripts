@@ -1634,7 +1634,13 @@ Which is more consistent than the best natural psychics who have ever lived, I m
 And every remote viewer that I have spoken to has said virtually the same thing. Thank you very much, sir. Again, going back to the sun, I just got this, just in: potential magnitude of middle latitude auroral activity is moderate to high. Potential duration of the activity: main belt 12 to 18 hours, minor belt 24 hours. Estimated optimum observing conditions near local midnight. Expected lunar interference nil to low after about 3 a.m. local time. We're really getting slammed, and that means that down in the middle part of the country, middle latitudes, we're going to see displays like we've never seen before. Boy, are we getting slammed! Wildcard line. You're on the air with Major Ed Dames.
 
 [02:03:22] Caller 7 (Ron):  
-Hello, hello, hello, Art.
+Hello.
+
+[02:03:23] Art Bell:  
+Hello.
+
+[02:03:23] Caller 7 (Ron):  
+Hello, Art.
 
 [02:03:25] Art Bell:  
 Yes, yes.
