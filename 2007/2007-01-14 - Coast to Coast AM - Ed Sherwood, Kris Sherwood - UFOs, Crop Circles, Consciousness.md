@@ -1518,10 +1518,10 @@ I was wondering if you were aware of a UFO being on the movie Jaws,
 No.
 
 [02:32:19] Caller 26 (James):  
-Well, it's there. In during what
+Well, it's there.
 
 [02:32:25] Art Bell:  
-Part? Because I've got a copy.
+And during what part? Because I've got a copy.
 
 [02:32:27] Caller 26 (James):  
 Well, good. our driver is on top of the boat and it's kind of like dark, and he's looking through this thing that he brought, a bag or something, for a gun.
