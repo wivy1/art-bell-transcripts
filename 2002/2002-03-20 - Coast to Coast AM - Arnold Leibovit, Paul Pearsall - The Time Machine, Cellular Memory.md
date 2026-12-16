@@ -1276,13 +1276,10 @@ But that's a that's that's a transference of some kind of consciousness we're ta
 I think you're absolutely right.
 
 [01:34:52] Paul Pearsall:  
-I'm glad you said it, not me.
-
-[01:34:54] Art Bell:  
-But I think that's where the research is heading.
+I'm glad you said it, not me, but I think that's where the research is heading, Art.
 
 [01:34:57] Paul Pearsall:  
-Art, we've always put consciousness in the brain, sort of.
+We've always put consciousness in the brain, sort of.
 
 [01:35:02] Art Bell:  
 Of course,
