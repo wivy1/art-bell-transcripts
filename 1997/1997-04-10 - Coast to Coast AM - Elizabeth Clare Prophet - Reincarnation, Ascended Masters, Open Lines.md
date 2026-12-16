@@ -68,7 +68,7 @@ Absolutely, control. Constantine thought it would be a good idea to consolidate 
 So you in no way deny Jesus. You simply deny the accuracy of his teachings. Well, I think it was no, that's wrong. I'm sorry. The way they were passed on.
 
 [00:09:02] Elizabeth Clare Prophet:  
-That's right, and origin of Alexandria, and and many very sharp people were not able to undo this. So Nicaea led inevitably to the rejection of reincarnation, since reincarnation goes along with the idea that salvation is a matter of individual effort rather than status in the church.
+That's right, and Origen of Alexandria, and and many very sharp people were not able to undo this. So Nicaea led inevitably to the rejection of reincarnation, since reincarnation goes along with the idea that salvation is a matter of individual effort rather than status in the church.
 
 [00:09:22] Art Bell:  
 Elizabeth, what do you consider to be the best evidence for reincarnation? Regressive hypnosis, that sort of thing. What is the best evidence?
@@ -716,7 +716,7 @@ Hasn't incarnated before, versus someone who's been here thousands of years?
 Yeah, sure. Have I been around a lot of times previously, or am I relatively new at all this? What? How would you know?
 
 [01:09:46] Elizabeth Clare Prophet:  
-Well there are certain indicators that you see. First of all, the first root races, as they are called, never did sin, so they were on the planet fourteen thousand years each, each a series of fourteen thousand years, and they fulfilled their reason for being on planet Earth, and they moved on. Then came the fourth and fifth and sixth root races, and they got embired with the fallen angels, and the war that happened between Mars and Naldic, and the planet Earth, and these individuals have occupied Earth since that time, and this is why we have good and evil, because the the bad intentions of many visitors who have come to planet have played themselves out over many centuries, and therefore we are in the grips of fallen angels and aliens who move against our children, who who are tools for drugs for tearing civilization down, for causing the burdens in people's bodies that have to do with why they're mentally ill, while that while why they are physically ill.
+Well there are certain indicators that you see. First of all, the first root races, as they are called, never did sin, so they were on the planet fourteen thousand years each, each a series of fourteen thousand years, and they fulfilled their reason for being on planet Earth, and they moved on. Then came the fourth and fifth and sixth root races, and they got embired with the fallen angels, and the war that happened between Mars and Maldek, and the planet Earth, and these individuals have occupied Earth since that time, and this is why we have good and evil, because the the bad intentions of many visitors who have come to planet have played themselves out over many centuries, and therefore we are in the grips of fallen angels and aliens who move against our children, who who are tools for drugs for tearing civilization down, for causing the burdens in people's bodies that have to do with why they're mentally ill, while that while why they are physically ill.
 
 [01:10:57] Art Bell:  
 Mm-hmm. Ah, but again, an individual-is there a way that a listener, for example, can discern whether they're a newbie or whether they've been around for a long time? Is there some way to discern that individually?
