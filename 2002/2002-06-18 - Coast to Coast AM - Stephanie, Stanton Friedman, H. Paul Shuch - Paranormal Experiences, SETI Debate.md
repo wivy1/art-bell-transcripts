@@ -1781,10 +1781,10 @@ Would it be?
 I wouldn't object to that.
 
 [01:58:34] Art Bell:  
-Would it be a waste of U.S. government money? Well,
+Would it be a waste of U.S. government money, Stan?
 
 [01:58:38] H. Paul Shuch:  
-Congress certainly thought so, and that's why they canceled the NASA SETI program. Yes, I'd like to see a return of government funding to SETI. On the other hand, SETI is doing pretty well, privatized, and maybe it's a good thing because, after all, the minute governments get involved in science, it-
+Well, Congress certainly thought so, and that's why they canceled the NASA SETI program. Yes, I'd like to see a return of government funding to SETI. On the other hand, SETI is doing pretty well, privatized, and maybe it's a good thing because, after all, the minute governments get involved in science, it-
 
 [01:58:53] Art Bell:  
 Okay, well-
