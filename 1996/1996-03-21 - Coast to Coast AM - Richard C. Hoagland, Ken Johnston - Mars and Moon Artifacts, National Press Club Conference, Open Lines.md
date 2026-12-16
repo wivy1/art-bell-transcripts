@@ -1245,7 +1245,7 @@ Indeed,
 And he made the statement that that recent work with radiometric and radioceramic dating has been showing that maybe the millions of years are only thousands of years because of errors in the method, many many errors and assumptions and errors in the method. And that statement was made on the special, and it kind of was passed off. That was toward the end, but then another statement was made by a scientist, as you recall, who said he's convinced that mankind has amnesia. Okay, now we've been I've been hearing people talk about that maybe there's been many cycles of high tech and low tech over the years, but we don't have any proof of that. The biblical model actually states that before the flood, and civilization was very far advanced. In the beginning, man was created in the image of God, et cetera, et cetera, and all the evidence we're finding in the geological record shows not only do dinosaurs and man live together, which is is corresponded with biblical model, because they were all created together in the beginning, but also that what we're finding in the geological record, both in arid climates in rocks, fossils, and also though under the ice in areas, are large trees and plants that some of which are the same species of those we have today, but are anywhere from five to fifty times larger than they are today.
 
 [01:52:24] Art Bell:  
-Well, all I can say is man and dinosaur were created together, and there's evidence that
+Well, all I can say is if man and dinosaur were created together, and there's evidence that
 
 [01:52:28] Caller 2:  
 Oh, it's all over the
