@@ -1585,7 +1585,7 @@ Friday,
 Bernadette, how you doing?
 
 [02:23:57] Caller 19 (Bernadette):  
-I, I'm good. How are you?
+I'm good. How are you?
 
 [02:24:00] Art Bell:  
 Great.
