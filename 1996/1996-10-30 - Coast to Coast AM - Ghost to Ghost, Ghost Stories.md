@@ -2334,10 +2334,16 @@ I believe that animals can sense them.
 Right, and I'll tell you what. None of us, the rest of that night, got any sleep whatsoever. And within, I think the next day or so, I don't remember exactly how many days it was, but I'm pretty sure it was like the next day when my dad got home. We called the priest and had a priest come over and bless the house and everything. And ever since that time, we've never felt, you know, never had any problems with it.
 
 [02:04:44] Art Bell:  
-Well, it works, and thank you. Things do haunt places. There is no question about it. Personally, I never liked closets. I still don't. When I was young, well, I really don't want to relate all of the story. Suffice it to say that as an adult, I don't go to sleep with open closets. I close them. I'd really rather not relate the experience that has me doing this, but I close closets. I will absolutely, even if I'm on the edge of sleep and I detect there is an open closet, I will. I guarantee you. I guarantee you go and close it first. Get up and go close it. First time caller line, you're on the air. Good morning. Hello.
+Well, it works, and thank you. Things do haunt places. There is no question about it. Personally, I never liked closets. I still don't. When I was young, well, I really don't want to relate all of the story. Suffice it to say that as an adult, I don't go to sleep with open closets. I close them. I'd really rather not relate the experience that has me doing this, but I close closets. I will absolutely, even if I'm on the edge of sleep and I detect there is an open closet, I will. I guarantee you. I guarantee you go and close it first. Get up and go close it. First time caller line, you're on the air. Good morning.
+
+[02:05:33] Caller 27 (Heather):  
+Hello.
+
+[02:05:34] Art Bell:  
+Hello.
 
 [02:05:35] Caller 27 (Heather):  
-Hello. Hi. Yes, this is Heather in San Clemente.
+Hi. Yes, this is Heather in San Clemente.
 
 [02:05:37] Art Bell:  
 Hi, Heather.
