@@ -697,9 +697,12 @@ Again, that brings me back to, and I hate to bring up Brookings, but the Brookin
 Oh, now there's an idea that maybe there would be a specific piece of the information content, in fact, that the first message would contain, that the people who receive that message would say, not let's hide it because we want to hide the fact that there's aliens, but they would learn something specific that they would say, this is knowledge that the general public shouldn't have.
 
 [01:58:28] Art Bell:  
-Well, exactly. There you go.
+Well, exactly.
 
-[01:58:31] David Grinspoon:  
+[01:58:30] David Grinspoon:  
+There you go.
+
+[01:58:31] Art Bell:  
 I like that. Okay. Well,
 
 [01:58:33] Art Bell:  
@@ -718,13 +721,13 @@ No. No. I don't think I would want to hide that. I think that you're right. It w
 Professor, hold tight.
 
 [01:59:21] David Grinspoon:  
-It would be more upsetting than just contact by itself. But I-
+It would be more upsetting than just contact by itself. But I still don't think that everyone-
 
 [01:59:23] Art Bell:  
 That's right, Professor. Hold on.
 
 [01:59:25] David Grinspoon:  
-Should hide it.
+should hide it.
 
 [01:59:26] Art Bell:  
 Right, we're at another break point, which is right now from Manila. I'm Art Bell. Well, here I am. I just learned something interesting. Our guest was only scheduled for the- In fact, it was supposed to be the end of it. I guess this hour, so we're going to go to open lines here shortly. It's fine by me. We'll talk about anything you want. In fact, I look forward to open lines. So we will. I'll tell you what. Let's just bring Professor Grinspoon back right now and say, Professor, I didn't realize you had only been scheduled for the first three hours of the program, so that's fine. It's been a pleasure having you on the show, and I hope you can come back and spend more time with us.
