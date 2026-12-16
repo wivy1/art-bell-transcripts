@@ -2514,10 +2514,10 @@ East of the Rockies, you're on the air. Hello.
 Oh, hello, Art, and happy birthday from your Houston audience, even though you're not on the air here right now. This is Karen in Houston, 730
 
 [02:14:40] Art Bell:  
-KTRA. How are you doing? All very well. You're
+KTRA. How are you doing? All very well.
 
 [02:14:42] Caller 35 (Karen):  
-Holding up well.
+You're holding up well?
 
 [02:14:43] Art Bell:  
 Oh yes.
@@ -2529,7 +2529,7 @@ This too shall pass.
 Yeah, I'm sure it will.
 
 [02:14:48] Caller 35 (Karen):  
-Right, and I and I know this is a big one for you and for Monet, and she's right there with you on this one. I can tell.
+Right, and I and I know this is a big one for you and for Mona, and she's right there with you on this one. I can tell.
 
 [02:14:54] Art Bell:  
 You're right,
