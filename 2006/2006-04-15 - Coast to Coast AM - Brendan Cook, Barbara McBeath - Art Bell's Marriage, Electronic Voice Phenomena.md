@@ -1251,11 +1251,8 @@ All right. Let's see if that's what we think. Wait a minute. We won't find out t
 [01:18:36] Brendan Cook (recording):  
 Is anybody here? Tell us your name.
 
-[01:18:43] Unknown Speaker 5:  
-Yeah.
-
-[01:18:44] Art Bell:  
-Yeah. Yeah. I hear it. All right. Well, I wonder how all of you did with that out in the radio audience. I was able to quite clearly. Of course, I'm wearing headphones, and I guess I've got a little bit of advantage. I've got the volume way up with headphones, so listen carefully.
+[01:18:43] Art Bell:  
+Yeah. Yeah. Yeah. I hear it. All right. Well, I wonder how all of you did with that out in the radio audience. I was able to quite clearly. Of course, I'm wearing headphones, and I guess I've got a little bit of advantage. I've got the volume way up with headphones, so listen carefully.
 
 [01:19:05] Brendan Cook (recording):  
 Is anybody here? Tell us your name.
@@ -1521,7 +1518,7 @@ Oh, that's an awfully good question. And is there much to suggest in all of your
 [01:30:52] Brendan Cook:  
 Yeah, there was there was a lady that said, " I'm completely dead."
 
-[01:30:56] Unknown Speaker 6:  
+[01:30:56] Unknown Speaker 5:  
 Dead.
 
 [01:30:56] Art Bell:  
@@ -1596,7 +1593,7 @@ All right. Now this one, this gives you a comparison. This was actually recorded
 [01:35:24] Art Bell:  
 Okay, let's see.
 
-[01:35:25] Unknown Speaker 7:  
+[01:35:25] Unknown Speaker 6:  
 No, no,
 
 [01:35:32] Art Bell:  
@@ -1737,7 +1734,7 @@ All right, what I'll do is set this down in here. We'll move it.
 [01:44:11] Brendan Cook (recording):  
 Actually, we've already done it. Stop this, save the file, and start all over again.
 
-[01:44:15] Unknown Speaker 8 (recording):  
+[01:44:15] Unknown Speaker 7 (recording):  
 Wow.
 
 [01:44:25] Art Bell:  
@@ -1752,7 +1749,7 @@ All right. What I'll do is set this down here. We'll move it.
 [01:44:45] Brendan Cook (recording):  
 Actually, you want to be over. You don't stop this. Take the thalamus parallel
 
-[01:44:48] Unknown Speaker 8 (recording):  
+[01:44:48] Unknown Speaker 7 (recording):  
 Again. Okay. Ah, I'll
 
 [01:44:54] Art Bell:  
@@ -1941,7 +1938,7 @@ But this is a loop, right? So it's got to be the same. In other words, the first
 [01:54:06] Brendan Cook (recording):  
 Hello, is anyone here?
 
-[01:54:25] Unknown Speaker 9:  
+[01:54:25] Art Bell:  
 Wow.
 
 [01:54:37] Art Bell:  
@@ -2049,13 +2046,13 @@ And then I say, " Well, probably not," and then you're going to hear a woman in 
 [01:57:39] Art Bell:  
 Here we go.
 
-[01:57:46] Unknown Speaker 8:  
+[01:57:46] Unknown Speaker 7:  
 Oh.
 
 [01:57:47] Building owner (recording):  
 I don't think you can do it while you're still recording that, do you?
 
-[01:57:55] Unknown Speaker 10 (recording):  
+[01:57:55] Brendan Cook (recording):  
 Probably not.
 
 [01:58:04] Art Bell:  
@@ -2178,11 +2175,11 @@ Is your thing recording?
 [02:04:50] Building owner (recording):  
 Not yet.
 
-[02:04:53] Art Bell:  
-Oh,
+[02:04:53] Brendan Cook (recording):  
+Oh, God.
 
-[02:04:53] Unknown Speaker 11:  
-God. You
+[02:04:53] Unknown Speaker 8 (recording):  
+You
 
 [02:04:59] Art Bell:  
 See, this is where I'd be retiring from the EVP business. You're gonna die. Now, when a voice from another dimension or the other side tells you you're gonna die, it is time to retire. Is there any question in your mind about what was said there?
@@ -2208,7 +2205,7 @@ Not yet.
 [02:05:37] Brendan Cook (recording):  
 Oh, okay.
 
-[02:05:38] Unknown Speaker 11 (recording):  
+[02:05:38] Unknown Speaker 8 (recording):  
 Oh
 
 [02:05:47] Art Bell:  
@@ -2247,7 +2244,7 @@ That this is bad. It's dead. In insert of a. I don't know. There's emotion behin
 [02:07:14] Brendan Cook (recording):  
 Okay, this is our second recording from. We are now getting ready to leave. It's
 
-[02:07:25] Unknown Speaker 12 (recording):  
+[02:07:25] Unknown Speaker 9 (recording):  
 Dead.
 
 [02:07:26] Unknown Speaker 4 (recording):  
@@ -2349,7 +2346,7 @@ Well, it could be. I mean, Meek was using a sort of a a soup of tones right yeah
 [02:12:08] Brendan Cook:  
 It and we've never really gone to that point I guess really because we've got such great results not doing it
 
-[02:12:16] Unknown Speaker 13:  
+[02:12:16] Unknown Speaker 10:  
 Yeah
 
 [02:12:17] Art Bell:  
@@ -2364,7 +2361,7 @@ Okay sir
 [02:12:23] Caller 13:  
 Hey I wanted to ask them have they ever like thought about putting you know taking the voices and interpreting them really interesting like to the concept of the information that was gathered about a certain place like the children voices that was all in one spot right
 
-[02:12:41] Unknown Speaker 14:  
+[02:12:41] Unknown Speaker 11:  
 Yeah
 
 [02:12:42] Caller 13:  
@@ -2385,7 +2382,7 @@ Well, really, I'm not really quite sure what it is. I mean, I believe in and stu
 [02:14:02] Art Bell:  
 It. All right, very good. Thank you. You two, do you ever get voices of people who have, in your opinion, committed suicide?
 
-[02:14:12] Unknown Speaker 15:  
+[02:14:12] Unknown Speaker 12:  
 Yes.
 
 [02:14:13] Art Bell:  
@@ -2745,7 +2742,7 @@ That's correct.
 [02:27:29] Art Bell:  
 Okay, folks. Again, it's been an honor to have you on the program. I really buy into all this, and you have a good night.
 
-[02:27:36] Unknown Speaker 16:  
+[02:27:36] Unknown Speaker 13:  
 Thank you. Thank you.
 
 [02:27:37] Art Bell:  
