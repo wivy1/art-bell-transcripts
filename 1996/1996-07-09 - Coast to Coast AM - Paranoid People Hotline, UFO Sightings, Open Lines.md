@@ -288,10 +288,10 @@ I'm one of those clowns that didn't turn the radio down yet. I'm sorry.
 It's all right.
 
 [00:33:05] Caller 4:  
-I just had to comment about the chupacabra last. I believe it's tomorrow night. It's six and eleven on the news on a Mexican station here in Los Angeles. It's Telemundo. Yeah, that's the one. Yes, oh, that one too. Okay. See, I know
+I just had to comment about the chupacabra last. I believe it's tomorrow night. It's six and eleven on the news on a Mexican station here in Los Angeles. It's Telemundo. Yeah, that's the one. Yes, oh, that one too. Okay.
 
 [00:33:21] Art Bell:  
-All about it. Telemundo. You can get it on satellite if you've got dish system or whatever. And there's going to be a big report showing, even if you don't speak Spanish.
+See, I know all about it. Telemundo. You can get it on satellite if you've got dish system or whatever. And there's going to be a big report showing, even if you don't speak Spanish.
 
 [00:33:30] Caller 4:  
 Right, right. Because they showed pictures of the thing, and it was like really awesome. I just wanted to hit you with that.
