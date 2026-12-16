@@ -2678,7 +2678,7 @@ Well, one thing's for sure: we live in a country where there's a billion digital
 They will know when it doesn't fit. It'll be that obvious. It's geometric patterns. It's squares embedded in squares. It's visit the site, visit my site, and the site is weatherwars.info, and you'll begin to see some of what I'm seeing, and then apply that. When you're doing the quick walk from the front door to the car, take an extra 15 seconds and just look around.
 
 [02:54:07] Art Bell:  
-All right, that's weatherwars.`info.com`?
+All right, that's `weatherwars.info.com`?
 
 [02:54:09] Scott Stevens:  
 No, no dot com, just dot info.
