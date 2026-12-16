@@ -1463,10 +1463,10 @@ I've heard that Masons worship Satan. Is that true?
 I can't answer that.
 
 [01:46:49] Caller 3 (Mike):  
-Oh, you are you
+Oh, you are.
 
 [01:46:51] Art Bell:  
-Wanted an honest answer, right?
+You wanted an honest answer, right?
 
 [01:46:53] Caller 3 (Mike):  
 Yes.
