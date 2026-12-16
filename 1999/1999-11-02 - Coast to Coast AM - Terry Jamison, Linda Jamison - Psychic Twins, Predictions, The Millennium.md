@@ -200,10 +200,10 @@ Also, Zena, where are you?
 I'm in Colorado, Denver.
 
 [00:32:03] Art Bell:  
-And what what time was
+And what what time was it?
 
 [00:32:04] Caller 3 (Bobby):  
-It? Oh, it was about ten o'clock, about three weeks ago.
+Oh, it was about ten o'clock, about three weeks ago.
 
 [00:32:09] Art Bell:  
 Okay, and it just sped across the sky or what?
