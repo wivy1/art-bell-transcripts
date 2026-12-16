@@ -551,7 +551,7 @@ For all these years of doing this program, I've heard these rumors approaching t
 Thank you very much.
 
 [00:45:47] Art Bell:  
-Really, is an honor to have you here. I mean, I really have. I've heard people quoting your work and all, you know, talking about you for years and years and years, and so it's great to actually talk to the person finally who did the research. And that's kind of, I guess, what I'd like to hear about first: how all of this began for you. And I'm sure you've told this probably a million times. You're getting tired of it, but you know, you got to know when you're doing an interview like this. You got to know how did it begin?
+It really is an honor to have you here. I mean, I really have. I've heard people quoting your work and all, you know, talking about you for years and years and years, and so it's great to actually talk to the person finally who did the research. And that's kind of, I guess, what I'd like to hear about first: how all of this began for you. And I'm sure you've told this probably a million times. You're getting tired of it, but you know, you got to know when you're doing an interview like this. You got to know how did it begin?
 
 [00:46:16] Cleve Backster:  
 Actually, it began back in New York City, and in laboratory I had there, I had only two plants in this laboratory. I had a Dracaena cane plant, that's one of those with the long trunk and long leaves, and a rubber plant, and it occurred to me one night because I worked very much late at night in polygraph research. I wonder how long it takes water to get from the root area of that dracaena all the way up through that trunk and down into those long leaves. So I figured, well, you know, I've got polygraph equipment all over the place. It was a school we were running back then. And the galvanic skin response section of the polygraph is supposed to measure resistance changes.
@@ -572,7 +572,7 @@ And I should be able to get a tracing that showed me the rate of climb.
 You would find, in other words, you were looking for less resistance as the water made its way up.
 
 [00:47:25] Cleve Backster:  
-Yes, the contaminated water would be a better conductor and make the leaf better.
+Yes, the contaminated water would be a better conductor and make the leaf better conductor.
 
 [00:47:29] Art Bell:  
 Absolutely, yeah. And is that what you got?
