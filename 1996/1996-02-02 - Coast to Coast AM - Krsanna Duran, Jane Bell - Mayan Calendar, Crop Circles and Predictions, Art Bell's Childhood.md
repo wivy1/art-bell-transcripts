@@ -1706,13 +1706,13 @@ Things to worry about.
 Yeah, things to worry about. Yeah. Yeah.
 
 [01:34:47] Art Bell:  
-And as we speak, by the way, Long Island's getting clobbered. So, in fact, the whole Northeast is. Yeah. I don't know. I think Brokaw was right tonight. They're running out of words to describe this winter. Now, you've been through a lot of winters, right? I mean, you lived in the Northeast all your life. Right. I abandoned the Northeast, as you know, as soon as I could. Well, I know you love
+And as we speak, by the way, Long Island's getting clobbered. So, in fact, the whole Northeast is. Yeah. I don't know. I think Brokaw was right tonight. They're running out of words to describe this winter. Now, you've been through a lot of winters, right? I mean, you lived in the Northeast all your life. Right. I abandoned the Northeast, as you know, as soon as I could.
 
 [01:35:07] Jane Bell:  
-Warm weather, and I don't
+Well, I know you love warm weather, and I don't blame you.
 
 [01:35:08] Art Bell:  
-Blame you. I do. Yes. And so, is this is this winter substantially worse than others you've seen? Do you think the weather is changing? Put you on the spot here.
+I do. Yes. And so, is this is this winter substantially worse than others you've seen? Do you think the weather is changing? Put you on the spot here.
 
 [01:35:22] Jane Bell:  
 I think I think what you talk about the Quickening is here. I mean I think the weather is weird all over the country. It's the floods, the the fires, the the snows, the blizzards. We went through a blizzard just recently.
