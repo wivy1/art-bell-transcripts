@@ -2309,10 +2309,22 @@ This thing that I'm 43 years of age. I'm an old guy, and like from Canada, you h
 Really?
 
 [03:10:13] Caller 25 (Tim):  
-Yeah, yeah, really. And it's a funny thing because last Christmas, Christmas before, two years ago, back home with my mom, I said, "Hey, Mom, did I ever fall off my bicycle or anything like stupid like that?" Sure. And she said, "Oh no, no, you didn't, because I've never been in anyways, I had the family look at the back of my head, and I have a-it's a really bad scar, and it hasn't been detected till, as I said, till your hair fell out. Until it fell out. Makes sense. 43 years of age. Yep. And I had a crew cut until I was about seven years of age, like you could see the back of my head, and no one noticed anything like that. And it wasn't there. It was not there.
+Yeah, yeah, really. And it's a funny thing because last Christmas, Christmas before, two years ago, back home with my mom, I said, "Hey, Mom, did I ever fall off my bicycle or anything like stupid like that?" Sure. And she said, "Oh no, no, you didn't, because I've never been in anyways, I had the family look at the back of my head, and I have a-it's a really bad scar, and it hasn't been detected till, as I said.
+
+[03:10:38] Art Bell:  
+Till your hair fell out.
+
+[03:10:40] Caller 25 (Tim):  
+Until it fell out. Makes sense.
+
+[03:10:41] Art Bell:  
+43 years of age.
+
+[03:10:42] Caller 25 (Tim):  
+Yep. And I had a crew cut until I was about seven years of age, like you could see the back of my head, and no one noticed anything like that. And it wasn't there. It was not there.
 
 [03:10:51] Art Bell:  
-Well, you know what I would recommend to you? I don't go see a doctor. Yeah, absolutely. I'm serious, and get an MRI and see if you've got something in there.
+Well, you know what I would recommend to you? Go see a doctor. Yeah, absolutely. I'm serious, and get an MRI and see if you've got something in there.
 
 [03:11:00] Caller 25 (Tim):  
 Art, Art, Art! Come on, come on. It's not going to happen.
