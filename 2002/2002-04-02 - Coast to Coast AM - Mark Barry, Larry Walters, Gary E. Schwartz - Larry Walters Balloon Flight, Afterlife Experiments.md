@@ -1621,7 +1621,13 @@ Still, when you're dealing with this-
 No, a chance would be.
 
 [01:42:58] Art Bell:  
-Yeah, when you're dealing with the things of the names and initials and everything, it's going to be less than 5 percent. The numbers would be off the chart.
+Yeah, when you're dealing with the things of the names and initials and everything.
+
+[01:43:02] Gary E. Schwartz:  
+It's going to be less than 5 percent.
+
+[01:43:03] Art Bell:  
+The numbers would be off the chart.
 
 [01:43:04] Gary E. Schwartz:  
 Yeah, the p-values are in the billions or trillions in terms of this occurring by chance.
