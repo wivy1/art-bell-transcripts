@@ -3999,7 +3999,7 @@ Radio talk show junkie. Whoa, you sound just like Art Bell. Let me turn my radio
 [02:38:37] Art Bell:  
 Thank you. Wild card line, you're on the air. First-time caller line, you're on the air.
 
-[02:38:44] Caller 215:  
+[02:38:44] Caller 215 (Mister Pater):  
 Yeah, Mister Bell, this is Mister Pater from Alliance Nebraska. You get my eyes wide open, big guy.
 
 [02:38:49] Art Bell:  
