@@ -781,7 +781,7 @@ It's like saying three hundred.
 Okay.
 
 [00:55:45] Richard C. Hoagland:  
-So we have a real overlap. In other words, these are not like looking at a terrestrial calendar. The distances and the time estimates are so vast that fifty thousand years out of three hundred is almost like hitting it right on the mark.
+So we have a real overlap. In other words, these are not like looking at a terrestrial calendar. The distances and the time estimates are so vast that 50,000 years out of 300,000 is almost like hitting it right on the mark.
 
 [00:56:00] Art Bell:  
 The most startling photograph up here, folks, is number one, and it's got a picture of Cairo, downtown Cairo, from the air, and it's got a picture of Mars from the air, actually from the vacuum above Mars.
