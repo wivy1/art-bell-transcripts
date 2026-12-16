@@ -1177,7 +1177,7 @@ All right, let me play for you, Doctor Smith. As he described this critical phot
 [01:50:37] Art Bell:  
 All right, go right ahead. Okay. Richard, we're not hearing that.
 
-[01:50:47] Peter Smith:  
+[01:50:47] Peter Smith (recording):  
 This is a close-up of the hill, the northern hill of the Twin Peaks, and you can see in this view an enhanced super resolution taken with something like twenty-five frames that have been shifted slightly one to the next, so that we can actually get sub-pixel resolution. Now this has been done by a very competent team from the Ames Research Center, headed by Dr. Carol Stoker, who is one of our participating scientists, and several members of her team have been very industrious in applying algorithms to help us get a little better resolution where we really want it. And in this picture, you can see that the hill has almost a prow like a ship. There's a bright rock here. I assume it's a rock. It looks like it'd be a rock to be in that position, and one back here at the back end of the hill. I say the back end because the water would have flown past this from left to right, and layering that we could just barely make out in the previous pictures. And unfortunately, the rest of the layers are just below the frame. We may have to go back and take another picture of this and use this wonderful technique to for the detail.
 
 [01:52:02] Art Bell:  
