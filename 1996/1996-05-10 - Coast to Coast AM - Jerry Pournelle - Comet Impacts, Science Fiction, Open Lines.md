@@ -26,7 +26,7 @@ Hi there.
 Haven't been on this show in years.
 
 [00:21:15] Art Bell:  
-In years, huh? When you say this show, I guess you used to be on with Ray Bream on KABC in L.A.
+In years, huh? When you say this show, I guess you used to be on with Ray Briem on KABC in L.A.
 
 [00:21:22] Jerry Pournelle:  
 Yes, right. Yeah, it's sort of the Insomniacs hour on Friday nights particularly.
