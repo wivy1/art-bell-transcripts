@@ -699,7 +699,7 @@ Truth. All right, juror two, Tom.
 I'm going to go with truth.
 
 [00:30:45] Art Bell:  
-Also go with truth, juror three, Howard.
+You also go with truth. Juror three, Howard.
 
 [00:30:49] Caller 10 (Big Howard):  
 I go with trash.
@@ -750,13 +750,13 @@ So I get ready to smoke my pipe. I keep all my pipe stuff in a little box. I ope
 No, I know I've done it myself.
 
 [00:33:13] Caller 16 (Jereen):  
-I take everything out of the room. There's literally furniture. There's lamps, core everything. There's nothing in the room. I'm now I'm standing in the other room. My roommate never got out of his chair. He was watching a ball game.
+I take everything out of the room. There's literally furniture. There are lamps, everything. There's nothing in the room. I'm now I'm standing in the other room. My roommate never got out of his chair. He was watching a ball game.
 
 [00:33:24] Art Bell:  
 Probably thought you lost your mind.
 
 [00:33:27] Caller 16 (Jereen):  
-Exactly. And I'm saying, man, it's got to be here. It's got to be. What's the deal? He's like, oh, you left it someplace. You know, you took it somewhere, whatever. I walk back in the room, and there's my tamp in the middle of the floor.
+Exactly. And I'm saying, man, it's got to be here. It's got to be here. What's the deal? He's like, oh, you left it someplace. You know, you took it somewhere or whatever. I walk back in the room, and there's my tamp in the middle of the floor.
 
 [00:33:38] Art Bell:  
 And you think that it was placed there by?
@@ -1389,7 +1389,7 @@ That's my story. To this day, I don't know what caused it.
 All right, Sharon. Sharon, do you think that's truth or trash? Sharon, where is Sharon? Guess we lost Sharon.
 
 [00:53:53] Caller 21 (Sharon):  
-Here.
+I'm here.
 
 [00:53:54] Art Bell:  
 Oh, you are there. Well, you got to be there, Sharon, when we call you.
@@ -1434,7 +1434,7 @@ Yeah.
 Absolutely and completely true.
 
 [00:54:42] Art Bell:  
-You got him. All right. Congratulations. You got that's amazing. Okay, well maybe this jury is just not made up of what the other jury was. Let me bring the jury back. Somebody's got an awful lot of noise in the background. Who's that?
+You got them. All right. Congratulations. You got that's amazing. Okay, well maybe this jury is just not made up of what the other jury was. Let me bring the jury back. Somebody's got an awful lot of noise in the background. Who's that?
 
 [00:54:57] Caller 21 (Sharon):  
 That must be me, Art.
@@ -1632,7 +1632,7 @@ I'm going to give him the benefit of the doubt and say that it's true, just beca
 Whatever it was, it was big. That's for sure. Yes. All right, Ed.
 
 [01:01:30] Caller 24 (Ed):  
-Going to go with trash. There was a lot of hesitation in his voice as he was telling the story, so it was either he was making it up as he was going, or it was nervousness.
+I'm going to go with trash. There was a lot of hesitation in his voice as he was telling the story, so it was either he was making it up as he was going, or it was nervousness.
 
 [01:01:38] Art Bell:  
 So we have a split jury. I guess under normal circumstances, you have to let people like that go. However, let's bring him back and find out is it truth or is it trash?
@@ -2631,7 +2631,7 @@ True story. Pretty scary. All right, Diane.
 I have to agree with everyone else. I think it's a true story.
 
 [01:31:43] Art Bell:  
-True story. Guys really buy into this stuff. Right, Ed?
+True story. You guys really buy into this stuff. All right, Ed?
 
 [01:31:47] Caller 24 (Ed):  
 I'm going to say it's a true story, but most likely a defective item.
@@ -2733,7 +2733,7 @@ I think that's the only thing that's going to help you. All right, let me find o
 That's correct, Art.
 
 [01:36:29] Art Bell:  
-Okay. All right. So let's do it one more time. Sharon, blue orb story. What do you think?
+Okay. All right. So let's do it one at a time. Sharon, blue orb story. What do you think?
 
 [01:36:35] Caller 21 (Sharon):  
 Frank, is it? Well, you're well spoken, well told. I'm going to say it's true.
@@ -2979,7 +2979,7 @@ Well, that's all right. You know, you're allowed to lie. That's the whole point 
 I thought I'd spring it on you guys, and I was three quarters of the way successful.
 
 [01:44:57] Art Bell:  
-You were. Thank you very much. We're going to break here, and then we'll come back to our jury and our stories. You know, I actually thought that one. I could kind of see that happen. Anyway, this is Midnight in the Desert. Stay right there.
+You were. Thank you very much. We're going to break here, and then we'll come back to our jury and our stories. You know, I actually bought that one. I could kind of see that happen. Anyway, this is Midnight in the Desert. Stay right there.
 
 [01:45:43] Ross Mitchell:  
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
@@ -3674,7 +3674,7 @@ Yes, I do, Art.
 Go ahead.
 
 [02:09:38] Caller 48 (Richard):  
-First of all, can I just say before I start my story to my stepkids and to my grandchildren in Texas. I love you, and can I also say everyone at BellGab, I love you too.
+First of all, can I just say before I start my story to my stepkids and to my grandchildren in Texas. I love you, and can I also say to everyone at BellGab, I love you too.
 
 [02:09:52] Art Bell:  
 Okay. Where are you, by the way?
