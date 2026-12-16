@@ -1976,7 +1976,7 @@ Might not sound that great.
 Well. Sounds terrible. Actually, it sounded terrible.
 
 [02:05:14] Caller 19 (Israel):  
-Yeah, I know it's not terrible.
+Yeah, I know it sounded terrible.
 
 [02:05:16] Art Bell:  
 So it was hard to decipher.
