@@ -209,7 +209,7 @@ And it was doing great and doing all its neat stuff and programming itself and n
 It had to know where it was.
 
 [00:20:35] Richard C. Hoagland:  
-Exactly, and then they missed taking the pictures. Well, the reason we don't know pictures is because they saw something they don't want us to see. And it's time the American people say enough is enough. Well, in the next half hour, I'm going to tell you what you can do tonight and tomorrow morning that can help put a stop to this nonsense once and for all. We have got a major new plan to unveil tonight, and the coincidence of me being here in Los Angeles at Paul Davids' house, working on this, as this faux pas happens on global television, is pretty astonishing.
+Exactly, and then they missed taking the pictures. Well, the reason we got no pictures is because they saw something they don't want us to see. And it's time the American people say enough is enough. Well, in the next half hour, I'm going to tell you what you can do tonight and tomorrow morning that can help put a stop to this nonsense once and for all. We have got a major new plan to unveil tonight, and the coincidence of me being here in Los Angeles at Paul Davids' house, working on this, as this faux pas happens on global television, is pretty astonishing.
 
 [00:21:10] Art Bell:  
 It is astonishing, Richard. I have no words. Hold on, I really have no words. Huh? Or do I? In other words, what's the difference between the hand of man and software? They seem to want to delineate here. It was the hand of man that wrote the software, like an airplane flight taking off and landing, or taking off and entering a satisfactory orbit, are the two most critical parts of any mission of sort we're conducting, and how could they have let it go wrong?
