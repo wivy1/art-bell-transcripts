@@ -326,7 +326,7 @@ Was that Sean or was that someone else? That could have been Ed Dames.
 It could have been Ed Dames. Although I think perhaps Sean had something similar to say. But as my I was having a conversation.
 
 [00:24:46] Art Bell:  
-Much did you bet on the game?
+Well, how much did you bet on the game?
 
 [00:24:48] Caller 6:  
 Oh, I didn't bet anything.
