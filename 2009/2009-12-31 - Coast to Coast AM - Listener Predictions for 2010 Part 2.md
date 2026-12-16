@@ -1461,10 +1461,10 @@ Okay, well, I've had some, you know, in technology and everything, but I think I
 So, I'm what I'm going to write down here is I mean that you just gave me a lot.
 
 [01:41:41] Caller 32 (Chris):  
-I gave you way too much. I should have.
+I gave you way too much.
 
 [01:41:43] Art Bell:  
-Yeah, I'm simply going to put down a rise in religion.
+I should have given you a lot of money. Yeah, I'm simply going to put down a rise in religion.
 
 [01:41:48] Caller 32 (Chris):  
 Yeah.
