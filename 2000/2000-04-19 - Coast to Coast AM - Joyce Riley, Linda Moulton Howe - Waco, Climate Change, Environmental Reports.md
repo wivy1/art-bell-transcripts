@@ -133,7 +133,7 @@ Yeah, Art. Before the break, I asked Sydney Levitus, who's director of the Deep 
 [00:27:01] Sydney Levitus (recording):  
 Results confirm that a lot of heating has occurred during the last 40 years, and in fact, quantitatively, the increase we see is consistent with the predictions made by the climate models, and so it lends strong support to the case that's been made that we're going to see an increase in atmospheric temperatures due to increasing greenhouse gases.
 
-[00:27:26] Linda Moulton Howe:  
+[00:27:26] Linda Moulton Howe (recording):  
 And that the missing heat is trapped in the ocean.
 
 [00:27:30] Sydney Levitus (recording):  
@@ -151,7 +151,7 @@ Would the recent breakoff on the Ross Ice Shelf in the Antarctic. It was a huge 
 [00:29:28] Sydney Levitus (recording):  
 It will be. It's related to warming of the atmosphere and ocean. Probably, the parts of the Antarctic have been warming, and they have been warming for quite a long time, even before the buildup of carbon dioxide in the atmosphere. And so that's what I mean when I say there's natural variability. Also, where the Earth is still coming out of the last Ice Age, which reached its peak in 18,000 years ago, and so it's probably due to both, but certainly if the atmosphere continues to warm, we may see increased breakoff of ice masses from the Antarctic, as well as melting, perhaps in part of the Greenland ice sheet. I think the some of the more recent findings are that the West Antarctic ice sheet is much more stable than it, than previously thought, but that the Greenland ice sheet is less stable than previously thought. So there is really no question that sea level has risen even in the past century. I think it's on the order of about a foot or about six inches to a foot. We know the sea level rise is occurring. We have very good evidence of it.
 
-[00:30:42] Linda Moulton Howe:  
+[00:30:42] Linda Moulton Howe (recording):  
 Islands are going under in the Pacific.
 
 [00:30:45] Sydney Levitus (recording):  
