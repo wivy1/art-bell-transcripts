@@ -1555,11 +1555,14 @@ And you never know what a Russian might eat, right?
 [01:44:48] Robert Zimmerman:  
 Which is silliness. It's absolute silliness. And I know for a fact, I know that the astronauts don't say this publicly, and of course they will always deny it. But you don't think the Russians are kind? They'll let them have some of those leaves and salad. Why not?
 
-[01:45:03] Art Bell:  
-It's good relations. I don't know what to say. I had no idea this was going on up there, and God knows what it could lead to. I mean, eventually some grumpy astronaut or cosmonaut drawing a chalk line right down the middle, forbidding the other side to step across.
+[01:45:03] Robert Zimmerman:  
+It's good relations.
+
+[01:45:06] Art Bell:  
+I don't know what to say. I had no idea this was going on up there, and God knows what it could lead to. I mean, eventually some grumpy astronaut or cosmonaut drawing a chalk line right down the middle, forbidding the other side to step across.
 
 [01:45:21] Robert Zimmerman:  
-Well, actually, it sounds like that. Not likely to happen is that the astronauts themselves on both sides will team up and tell the people on Earth to go away, because the biggest cultural divide actually isn't between the Russians and the Americans. The biggest cultural divide is between the people in space and the people on the ground, because it's very hard to understand the alien environment of weightlessness.
+Well, actually, it sounds like that. What's likely to happen is that the astronauts themselves on both sides will team up and tell the people on Earth to go away, because the biggest cultural divide actually isn't between the Russians and the Americans. The biggest cultural divide is between the people in space and the people on the ground, because it's very hard to understand the alien environment of weightlessness.
 
 [01:45:45] Art Bell:  
 Do they learn to hate their masters?
