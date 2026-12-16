@@ -44,7 +44,7 @@ Well, there is some discrepancy between the eyewitnesses about the size, but if 
 Uh huh. That's big.
 
 [00:06:19] Colm Kelleher:  
-Triangular, possibly just arrowhead shape. We think it may have made a slight detour to the northwest very briefly around Shiloh, but then it regained its southwesterly direction to Milstead, Illinois, and just just after Milstead, it seems to have gained altitude to about ten thousand feet. And all of these are approximate.
+Triangular, possibly just arrowhead shape. We think it may have made a slight detour to the northwest very briefly around Shiloh, but then it regained its southwesterly direction to Millstadt, Illinois, and just just after Millstadt, it seems to have gained altitude to about ten thousand feet. And all of these are approximate.
 
 [00:06:44] Art Bell:  
 Sure.
