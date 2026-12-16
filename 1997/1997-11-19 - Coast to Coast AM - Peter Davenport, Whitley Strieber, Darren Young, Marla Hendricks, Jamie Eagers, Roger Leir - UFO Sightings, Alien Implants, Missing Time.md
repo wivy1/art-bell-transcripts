@@ -862,8 +862,11 @@ Do you have any memory of this conversation at all, either of you?
 [01:34:19] Jamie Eagers:  
 I remember talking about. I remember laughing because I couldn't believe. I just remember laughing that that why did I say that and it did that. But I ever remember her taking a video camera of it, I don't ever.
 
-[01:34:31] Art Bell:  
-No video. No video. But yeah, there it is.
+[01:34:31] Whitley Strieber:  
+No video.
+
+[01:34:32] Art Bell:  
+No video. But yeah, there it is.
 
 [01:34:34] Marla Hendricks:  
 Four of us. One of us would remember.
