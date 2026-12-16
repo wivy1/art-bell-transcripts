@@ -442,7 +442,7 @@ I had I had a caller in the last hour who screamed toward the end of his call so
 Yes, there are drugs that can do it. I mean, but but still, the real difficulty, I think, is what is the relationship between the mind and the body? And I just I am very comfortable with saying I don't know until we solve that one. I think that this is all going to remain a question mark. I mean, I'm not putting down the people who do these kinds of various various kinds of experiments where they induce these experiences. Well,
 
 [00:55:20] Art Bell:  
-None of it invalidates anyway. My my friend, the doctor, had one more thing to say to me. He said, " Of all the people that I've had contact with as a physician who had this experience. One thing I can tell you for sure, it had a profound and lasting effect. It changed their lives.
+None of it invalidates anyway. My my friend, the doctor, had one more thing to say to me. He said, " Of all the people that I've had contact with as a physician who had this experience. One thing I can tell you for sure, it had a profound and lasting effect. It changed their lives."
 
 [00:55:41] Raymond Moody:  
 There you go, and that's the most intriguing part of this to me. I mean, it's really fascinating to to see this how this this experience continues to unfold in their lives, even decades and decades later.
