@@ -1510,8 +1510,11 @@ Well, we are right now wanting to cut it off at 150 people because we have a ver
 [02:04:07] Art Bell:  
 Boy, I wish I had the time. I could come visit my mom and have a paranormal weekend at the same time. All right. Here we go. First time caller line. You're on the air with Joshua P. Warren. Hi.
 
+[02:04:20] Art Bell:  
+Hello.
+
 [02:04:20] Caller 7:  
-Hello. Hello. Mr. Warren, Mr. Bell, an absolute pleasure to speak to you.
+Hello. Mr. Warren, Mr. Bell, an absolute pleasure to speak to you.
 
 [02:04:24] Art Bell:  
 Thank you. Where are you?
