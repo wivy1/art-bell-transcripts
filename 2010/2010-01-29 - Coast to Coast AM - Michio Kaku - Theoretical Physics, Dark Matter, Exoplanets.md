@@ -70,7 +70,7 @@ Yeah, I've been there. In fact, three years ago, I took a film crew from BBC Tel
 Did they? Didn't they actually start work on it?
 
 [00:15:26] Michio Kaku:  
-Yeah, they allocated a billion dollars to dig a big, a gigantic hole, and then they canceled it. Congress canceled the machine, and then they gave us a second billion dollars to fill up the hole. That's two billion dollars to dig a hole and fill it up. That's Congress for you.
+Yeah, they allocated $1 billion to dig a big, a gigantic hole, and then they canceled it. Congress canceled the machine, and then they gave us a second billion dollars to fill up the hole. That's $2 billion to dig a hole and fill it up. That's Congress for you.
 
 [00:15:42] Art Bell:  
 It's America for you. We dig a hole and then another billion to fill it back up again.
