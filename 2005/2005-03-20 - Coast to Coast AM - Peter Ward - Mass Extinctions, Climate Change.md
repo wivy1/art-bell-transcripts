@@ -1203,7 +1203,7 @@ Well, the scariest point, as you well know, is that if it isn't gasoline that re
 That'd be right.
 
 [01:23:33] Peter Ward:  
-And the scary part I saw was that the San Joaquin Valley, for instance, is going to have a whole lot more salt injected into it, and that's kind of the California breadbasket. I saw one estimate that something like twenty to thirty percent of the Earth's crops are formed or at least grown in deltas, and the deltas of the world are going to suffer the most of sea level rise. So if we have even a couple of meters sea level rise, we're going to lose an awful lot of crop-growing area.
+And the scary part I saw was that the San Joaquin Valley, for instance, is going to have a whole lot more salt injected into it, and that's kind of the California breadbasket. I saw one estimate that something like 20% to 30% of the Earth's crops are formed or at least grown in deltas, and the deltas of the world are going to suffer the most of sea level rise. So if we have even a couple of meters sea level rise, we're going to lose an awful lot of crop-growing area.
 
 [01:24:01] Art Bell:  
 A lot of these dire predictions, Peter, come from computer modeling, right?
