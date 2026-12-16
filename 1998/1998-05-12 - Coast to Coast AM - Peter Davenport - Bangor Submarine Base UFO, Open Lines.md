@@ -2195,10 +2195,10 @@ When have you been seeing them?
 Oh, last week was incredible.
 
 [02:11:05] Art Bell:  
-That I knew it. I knew. I
+That I knew it.
 
 [02:11:07] Caller 23:  
-Have never seen one. We still get enough darkness here.
+I knew it. I have never seen one. We still get enough darkness here.
 
 [02:11:09] Art Bell:  
 I knew it. I knew it. And I'm hoping that the activity resumes because by Friday I'll be on my way to Ketchikan, and Ketchikan ought to be an ideal place. I headed south toward Vancouver. From there, should be ideal for observing northern lights.
