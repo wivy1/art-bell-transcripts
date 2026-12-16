@@ -1166,7 +1166,7 @@ Hi, this is Steve in Western Massachusetts.
 Okay.
 
 [01:32:55] Caller 2 (Steve):  
-Just a couple of things. I'm glad about the WABC fire. You finally got the jewel in your career.
+Just a couple of things. I'm glad about the WABC for you. You finally got the jewel in your career.
 
 [01:33:01] Art Bell:  
 Ah, thank you. We're so proud, very proud of that.
