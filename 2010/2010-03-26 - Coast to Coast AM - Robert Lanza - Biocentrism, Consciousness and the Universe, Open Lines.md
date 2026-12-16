@@ -479,7 +479,10 @@ That all falls apart at the Big Bang, right?
 Well, actually, if you put consciousness the way I see it, and some of the things I've read is, if you have consciousness as the fundamental reality, and this physical frame as like a virtual reality frame. Then we are the observer, and we're just consciousness shifting our perspective as to what's physical and what's not. So when he was talking about when we go to sleep and we start dreaming, you know that seems very physical to us and very real. And then when we wake up, we our consciousness just shifts back over to this reality or dimension, and this seems physical to us. But I think where the these physicists get stumbled up is they're trying to study consciousness, which is totally subjective, as an objective thing, and they're trying to apply these physical rules in this reality to something that exists outside of our reality. So it doesn't apply. It has to be done from within. He has to go study consciousness from within himself, and that's where Einstein and a lot of these guys, I think, they just. And Hawking, they don't do that. They just try to map it through, you know, our physical laws, and I don't think it can apply to consciousness. It's not.
 
 [01:31:46] Art Bell:  
-Okay. Well, here's where I was going with it. If nothing exists until observed, then when you do get to the Big Bang, you have to maintain that there was consciousness present, and gee, now, whose consciousness would that be? One second before the Big Bang, could that be a creator?
+Okay. Well, here's where I was going with it. If nothing exists until observed, then when you do get to the Big Bang, you have to maintain that there was consciousness present, and gee, now, whose consciousness would that be one second before the Big Bang?
+
+[01:32:09] Caller 1:  
+Could that be a creator?
 
 [01:32:13] Caller 1:  
 Well, there's definitely a. I think the system of consciousness is the creative system that's evolving, and it just consciousness comes in many different forms. Like you know, like he was talking about pigeons and lower animals having more of a group style consciousness, and not the same kind of awareness as a human being.
