@@ -3426,7 +3426,10 @@ Yeah, I don't either. I appreciate the call, but if it drives up my driveway, I'
 Yep.
 
 [02:37:50] Art Bell:  
-The exact things. It's like it's made to order or something. East of the Rockies, you're on the air with Alex Heard and Art Bell. Hi.
+The exact things. It's like it's made to order or something. East of the Rockies, you're on the air with Alex Heard and Art Bell.
+
+[02:37:57] Alex Heard:  
+Hi.
 
 [02:37:57] Caller 14 (Dave):  
 Yeah, Art. My name is Dave. Calling you from Central Illinois. The first I've listened to you for a couple of years. This is the first time I've ever been able to get through to you.
