@@ -32,10 +32,7 @@ Second, I wanted to explain what you were saying about the leap year.
 Can can you can you explain it in a way it makes sense?
 
 [00:14:38] Caller 1:  
-Yes, I'll give you a very simple explanation without telling you about Pope Gregory and the
-
-[00:14:44] Art Bell:  
-Like.
+Yes, I'll give you a very simple explanation without telling you about Pope Gregory and the like.
 
 [00:14:44] Unknown Speaker 1:  
 Okay.
