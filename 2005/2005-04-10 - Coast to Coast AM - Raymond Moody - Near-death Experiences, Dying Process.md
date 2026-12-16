@@ -1278,7 +1278,7 @@ It's me.
 You?
 
 [02:41:37] Caller 16 (James):  
-Okay, this is James from Cowling, Georgia.
+Okay, this is James from Calhoun, Georgia.
 
 [02:41:39] Art Bell:  
 Yes, sir.
