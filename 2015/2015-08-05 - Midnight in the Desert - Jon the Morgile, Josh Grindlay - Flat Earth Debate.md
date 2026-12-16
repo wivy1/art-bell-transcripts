@@ -2167,16 +2167,16 @@ Be prepared to grab a lawn chair or a warm blanket and look up. It's time for th
 
 If you've ever dreamed of cruising around town on a floating skateboard like Marty McFly does in the classic 80s flick Back to the Future Part II, then you could soon be in luck. A pair of innovators is trying to make the futuristic fantasy of riding a hoverboard into a reality. Husband and wife design team Jill and Greg Henderson launched a Kickstarter campaign for their Hendo hoverboard, a levitating skateboard that could hit hover parks as early as October of this year.
 
-[02:16:41] Marty McFly:  
+[02:16:41] Michael J. Fox (film clip, as Marty McFly):  
 Hey hey hey hey hey hey hey stop! Little girl, little girl, stop! Look, I need to borrow your hoverboard.
 
 [02:16:48] Leo Ashcraft:  
 The Kickstarter campaign, which ended in December of last year, was a resounding success. It brought in well over its initial goal of $250,000 in its first week, and before the campaign ended, the project had already raised nearly $500,000. But with all this hype, there comes an important question: How in the world does this thing work? The basic premise behind the technology is something called magnetic field architecture. MFA is Henderson's term for what others may call magnetic levitation or Maglev, which is already used to power superfast hovering trains in Japan, China and South Korea. These trains use magnets to create lift and thrust, and can travel at blistering paces because there is no friction between the train's wheels and the axles and the rails. But the technology behind the Hendo hoverboard is different from other applications of Maglev. The most obvious difference is that unlike a train, the board doesn't follow a track. Instead, it hovers freely on top of a surface plated in copper.
 
-[02:17:46] Unknown Speaker 1:  
+[02:17:46] Ricky Dean Logan (film clip, as Data):  
 Hey, McFly, you bojo! Those boards don't work on water.
 
-[02:17:50] Unknown Speaker 2:  
+[02:17:50] Jason Scott Lee (film clip, as Whitey):  
 Unless you've got power.
 
 [02:17:53] Leo Ashcraft:  
@@ -2449,7 +2449,7 @@ You did not.
 [02:33:25] Art Bell:  
 This is J.C.? No.
 
-[02:33:28] Unknown Speaker 3:  
+[02:33:28] Unknown Speaker 1:  
 AM 640. AM 640.
 
 [02:33:30] Art Bell:  
