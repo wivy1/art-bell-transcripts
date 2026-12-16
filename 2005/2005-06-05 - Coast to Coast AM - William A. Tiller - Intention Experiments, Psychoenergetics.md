@@ -1811,10 +1811,16 @@ I guess there's that, but still, when you get down to the true, honest to God, s
 Yes.
 
 [01:56:36] Art Bell:  
-It demands.
+It demands...
 
 [01:56:37] William A. Tiller:  
-No, I agree. The data that we now have, it's in these books, will slowly make a change. There's no doubt of it in my mind. It just occurs more slowly than I would like.
+No, I agree.
+
+[01:56:39] Art Bell:  
+The data that we now have that's in these books will slowly make a change.
+
+[01:56:45] William A. Tiller:  
+There's no doubt of it in my mind. It just occurs more slowly than I would like.
 
 [01:56:51] Art Bell:  
 Well, you've filled in a few blanks for me about some of it that I certainly didn't know. I certainly didn't know about the through the Earth part, that it
