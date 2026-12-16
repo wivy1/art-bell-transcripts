@@ -1606,7 +1606,7 @@ All right, thank you. I've got a couple things to say about that. I did see the 
 Wildcard line, you're on the air. Hi,
 
 [02:13:14] Caller 17 (Charlie):  
-Charlie, Lebanon, California.
+Charlie Liberal, California.
 
 [02:13:17] Art Bell:  
 Mm-hmm.
