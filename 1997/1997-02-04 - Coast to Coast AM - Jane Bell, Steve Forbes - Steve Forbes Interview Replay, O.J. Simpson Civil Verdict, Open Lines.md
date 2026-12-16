@@ -4329,7 +4329,7 @@ Thank you very much. I like your show.
 Right. Thank you. And as I said, maybe something is chewing its way to the surface in Denver. East of the Rockies, you're on the air.
 
 [02:58:05] Caller 69:  
-Hi. Hi. Yeah, I think you're right. Oh, this is WDKX, Arkansas. I think someplace there's a time traveler who thinks his car's been stolen. Don't you?
+Hi. Hi. Yeah, I think you're right. Oh, this is WKXY, Sarasota. I think someplace there's a time traveler who thinks his car's been stolen. Don't you?
 
 [02:58:16] Art Bell:  
 Oh well, who knows?
