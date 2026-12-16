@@ -1321,13 +1321,10 @@ No, it's actually.
 Oh well, it's it isn't it the night after midnight.
 
 [00:56:16] Art Bell:  
-No. Well, actually, yes. It is now the ninth. That's right. It
-
-[00:56:21] Caller 3:  
-Happened
+No. Well, actually, yes. It is now the ninth. That's right.
 
 [00:56:21] Vance Davis:  
-Before that.
+It happened before that.
 
 [00:56:22] Caller 3:  
 And South America is east of Eastern Standard Time. It six and a half hours ago. I don't know. Might have been.
