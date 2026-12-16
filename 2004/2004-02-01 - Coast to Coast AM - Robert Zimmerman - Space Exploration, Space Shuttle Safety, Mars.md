@@ -1277,7 +1277,13 @@ To enjoy it.
 Maybe some of my audience will comment on whether they would actually move to Mars. I'd love to hear those answers. Oh, listen, the Hubble Space Telescope-did it take the last of the good pictures that you could get out there? I mean, now we're going to abandon the Hubble, right? And did we get all the shots we wanted?
 
 [01:16:24] Robert Zimmerman:  
-No, no. You know, this is one of those great fallacies. I've been upset about Hubble getting abandoned now for about seven years because the scientific community, I think they're kind of hypocritical right now. Scientific community made a decision in 1996 that after the 2004 repair mission, which was the one that got canceled, they were going to abandon Hubble. They were going to just basically let it die. They were no more maintenance. They made that decision themselves. Well, my question was: Have we taken enough pictures? Cancel one maintenance mission wasn't that significant a difference to Hubble's fate? It's going to now be in orbit until it fails.
+No, no. You know, this is one of those great fallacies. I've been upset about Hubble getting abandoned now for about seven years because the scientific community, I think they're kind of hypocritical right now. Scientific community made a decision in 1996 that after the 2004 repair mission, which was the one that got canceled, they were going to abandon Hubble. They were going to just basically let it die. They were no more maintenance. They made that decision themselves.
+
+[01:16:53] Art Bell:  
+Well, my question was: Have we taken enough pictures?
+
+[01:16:55] Robert Zimmerman:  
+Cancel one maintenance mission wasn't that significant a difference to Hubble's fate? It's going to now be in orbit until it fails.
 
 [01:17:03] Art Bell:  
 Well, all right. My initial question remains: Have we taken all the good pictures there are to take?
