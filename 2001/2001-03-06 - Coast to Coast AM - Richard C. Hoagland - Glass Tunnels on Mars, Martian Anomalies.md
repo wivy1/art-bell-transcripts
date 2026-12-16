@@ -184,8 +184,11 @@ Large. That's the key. Large forms of life. Now, I thought originally, well, he'
 [00:16:58] Richard C. Hoagland:  
 Now, when we come back, we're going to kind of parse what he said because Arthur is a very sharp guy. He's also a wordsmith like you and I. He knows how to use the English language, so he's saying exactly what he means. But what he means is extraordinary at several different levels. It's not just a simple statement. I mean, imagine this: if he is saying there are large forms of life on Mars, does he mean large forms of life there now?
 
-[00:17:28] Art Bell:  
-Well, he didn't say fossils. He didn't quantify that one.
+[00:17:28] Richard C. Hoagland:  
+Well, he didn't say fossils.
+
+[00:17:30] Art Bell:  
+He didn't quantify that one.
 
 [00:17:31] Richard C. Hoagland:  
 Former.
@@ -1193,7 +1196,7 @@ Some comments are part of the plan.
 Richard, Bill in Hawaii, beautiful place, asks: the tubes that you're referring to really do look exceptionally cool. However, couldn't they? You said glass. Couldn't they as easily be ice with that kind of reflectivity?
 
 [01:10:30] Richard C. Hoagland:  
-Well, the problem with ice is you have to look at where they're located. They're at about forty degrees north latitude, just about the same latitude as Cydonia. And in the summer, the temperatures on the ground get well above the freezing point: fifty, sixty, seventy degrees. Not ice would melt, and there's no way you could get ice to reform on those spars. In other words, if there's not something laterally that you know makes a coherent tube,
+Well, the problem with ice is you have to look at where they're located. They're at about forty degrees north latitude, just about the same latitude as Cydonia. And in the summer, the temperatures on the ground get well above the freezing point: fifty, sixty, seventy degrees. And the ice would melt, and there's no way you could get ice to reform on those spars. In other words, if there's not something laterally that you know makes a coherent tube,
 
 [01:10:56] Art Bell:  
 Yes,
