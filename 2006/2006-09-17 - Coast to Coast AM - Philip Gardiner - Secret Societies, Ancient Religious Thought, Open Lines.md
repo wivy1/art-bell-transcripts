@@ -895,7 +895,7 @@ This is from a Gnostic society, and that you know, to basically ask for peer pre
 Sure, go ahead.
 
 [01:36:47] Philip Gardiner:  
-They said Gnosis is a refreshing creation of true spiritual teaching, as well as being a damn good read. Gardiner possesses that rare ability to weave history, mythology, and spiritual tradition into writing that is both understandable and enjoyable. And that was exactly what I was trying to do-to make it understandable for ordinary people.
+They said, "Gnosis is a refreshing creation of true spiritual teaching, as well as being a damn good read. Gardiner possesses that rare ability to weave history, mythology, and spiritual tradition into writing that is both understandable and enjoyable." And that was exactly what I was trying to do-to make it understandable for ordinary people.
 
 [01:37:08] Art Bell:  
 Who wrote the review?
