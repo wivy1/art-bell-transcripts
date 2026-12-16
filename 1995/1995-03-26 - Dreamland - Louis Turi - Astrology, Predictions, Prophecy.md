@@ -794,10 +794,10 @@ If there is really something to all of these psychic predictions, Doctor, why do
 [00:48:12] Louis Turi:  
 Well, that's a very good question. First of all, first of all, you have to see the source of the information, the person that gives you this information. Now, is he live on TV giving data of earthquake and it happened? For example, is he sold his magazine and his books sold all over the world like it happened to me, or did I fell out of a roof and then start to give direction and make maps of the world?
 
-You have to understand. You have to be practical when it comes to this world. There is such a little education for the general mass out there. The mass is gullible. The mass is fearful, and this is obviously how religion-
+You have to understand. You have to be practical when it comes to this world. There is such a little education for the general mass out there. The mass is gullible. The mass is fearful, and this is obviously how religion- and it feeds it.
 
 [00:48:48] Art Bell:  
-And it feeds it, yes, Doctor. All right, hold on. I do, yes. Hold on. We're at the top of the hour. You're listening to CBC.
+Yes, Doctor. All right, hold on. I do, yes. Hold on. We're at the top of the hour. You're listening to CBC.
 
 [00:48:58] Unknown Speaker 3:  
 Now, as a public service, Talk 102 presents this radio quiz. Many stations.
