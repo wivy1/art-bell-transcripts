@@ -332,7 +332,7 @@ And this is what he saw. Here we go. About 38 seconds.
 [00:23:37] Art Bell:  
 All right.
 
-[00:23:38] Unknown Speaker 1:  
+[00:23:38] Unknown Speaker 1 (recording):  
 On Monday, May the 10th, at 12:15 p.m. High noon, I was walking to give a final at the college where I teach, and directly above my head was a disc-shaped object traveling to the northeast, highly reflective, and approximately half the size of an MD-11 airplane. And an MD-11 airplane landing at the airport in Memphis flew about 200 yards over it.
 
 [00:24:14] Peter Davenport:  
