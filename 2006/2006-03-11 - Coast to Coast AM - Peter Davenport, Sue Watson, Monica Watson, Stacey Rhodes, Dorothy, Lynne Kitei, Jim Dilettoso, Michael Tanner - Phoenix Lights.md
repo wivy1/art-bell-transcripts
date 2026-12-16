@@ -1268,7 +1268,7 @@ They can send it to the National UFO Reporting Center, or NUFORC is the short fo
 All right. I hope they do it because it really is that important. And now we're going to move kind of into another segment of the program, still sticking with the whole Phoenix Lights thing, but into the the area where we're going to talk to some experts about it. We have a doctor, physician, Dr. Lynne Kitei, and perhaps you can tell me something about her, Peter.
 
 [01:25:13] Peter Davenport:  
-That's right. She has been one of the most remarkable investigators of the Phoenix Lights case. And before we go to Lynne or Dr. Lynne, as she likes to be called, I'd just like to say that there are many, many other very good investigators in the Phoenix light spray. People like Bill Hamilton, who wrote a very nice book, did was very very energetic in collecting information. Tom King, Tom Taylor, Richard Motzer, even Francis Barwood should be mentioned in this respect.
+That's right. She has been one of the most remarkable investigators of the Phoenix Lights case. And before we go to Lynne or Dr. Lynne, as she likes to be called, I'd just like to say that there are many, many other very good investigators in the Phoenix Lights fray. People like Bill Hamilton, who wrote a very nice book, did was very very energetic in collecting information. Tom King, Tom Taylor, Richard Motzer, even Frances Barwood should be mentioned in this respect.
 
 [01:25:46] Art Bell:  
 Yes,
