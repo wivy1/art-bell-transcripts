@@ -491,1160 +491,1160 @@ No, as you see, when they get more and more clear, it's really evident what's ha
 [01:20:06] Art Bell:  
 All right, hold it, hold it right there. We're at the end of the hour. We'll come back and do a little more of this, and then move on to the moon, if you will. My guest is Dr. Stephen Rorke. We're talking about Spiricom, and he's probably blowing the whole thing wide open. I'm Art Bell. Once again, Richard C. Hoagland. Here he is, Richard.
 
-[01:20:40] Richard C. Hoagland:  
+[01:20:40] Richard C. Hoagland (recording):  
 Hi there.
 
-[01:20:40] Art Bell:  
+[01:20:40] Art Bell (recording):  
 Hi. And let us now add to the mix Mike Heiser. Mike, are you there?
 
-[01:20:46] Michael Heiser:  
+[01:20:46] Michael Heiser (recording):  
 I'm here. Hello, Art. Hi, Richard.
 
-[01:20:48] Richard C. Hoagland:  
+[01:20:48] Richard C. Hoagland (recording):  
 Hi, Mike.
 
-[01:20:49] Art Bell:  
+[01:20:49] Art Bell (recording):  
 Oh, good. All right, Mike, you're going to have to be very careful to kind of breathe away from the phone, otherwise it kind of comes through like a- so anyway, here we gather to sort of give people, I guess, a little bit of a preview of God, Man, and ET. Is that fair?
 
-[01:21:10] Michael Heiser:  
+[01:21:10] Michael Heiser (recording):  
 I would say that's fair.
 
-[01:21:13] Art Bell:  
+[01:21:13] Art Bell (recording):  
 Now, when you all do this conference, you're going to have members of the clergy available there to be part of it.
 
-[01:21:23] Michael Heiser:  
+[01:21:23] Michael Heiser (recording):  
 Well, there's one. I think Hugh Ross is technically a clergyman right now, but he would be the only one I think that's.
 
-[01:21:32] Art Bell:  
+[01:21:32] Art Bell (recording):  
 Well, he'll do. He'll fit. Believe me, he'll fit. He'll be your guy.
 
-[01:21:37] Michael Heiser:  
+[01:21:37] Michael Heiser (recording):  
 Well, you have to realize we have we actually have quite a mix here. It's kind of an interesting setup. You know, this all started actually by this was initiated by a listener of yours.
 
-[01:21:51] Art Bell:  
+[01:21:51] Art Bell (recording):  
 Oh, yeah,
 
-[01:21:53] Michael Heiser:  
+[01:21:53] Michael Heiser (recording):  
 Yeah, two years ago actually, someone at the University of Wisconsin, the Parkside campus, heard our show, the one I did with you almost two years ago now, and she told me when I heard that show, I said if I'm ever the head of this organization that I'm in now, I'm going to invite you know Mike Heiser to campus, and lo and behold, she became head of something called the Parkside Adult Student Alliance, and six or seven months ago, she sent me an email and invited me, and I thought that was great, you know, I accepted, but in the meantime, Richard and I started. We met over email, started corresponding a lot, and wound up in Roswell. And we're sitting there at dinner, the last night of Ancient Days, and Richard said, "Boy, wouldn't it be nice if we had a sort of a university context to sort of take this show on the road?" And I thought of that. I thought of her right away. So when I came back from Roswell, I got an email from her and actually called her on the phone. And her name's Donna. And I said, "Well, Donna, you know, I'd love to come. It's a wonderful offer, but what would you say to this idea?" And I said, "What if we could get Richard Hoagland here and a few other people?" And here's the issue, you know, the whole thing about intersecting a religion with these questions, and she just went for it immediately.
 
-[01:23:17] Art Bell:  
+[01:23:17] Art Bell (recording):  
 Well, she's a very smart lady, Mike. Because this is, I think, the central core issue. We were discussing prior to your arrival the possibility that we've already been to Mars, for example. Not suggesting we have evidence that we have, but just you know, perhaps, perhaps so, and done in a clandestine way. Now, why, and why don't we know about it? Well, because of this very reason we're about to discuss. I think it's a central core question that's going to be have to be answered and resolved. But look, Mike, let me ask you just straight out: Do you think that there exists evidence of extraterrestrial presence, whether it's abductions or crop formations or other hard physical evidence, or maybe crashed aliens' bodies we still have from Roswell. In other words, do you think extraterrestrial presence is a reality?
 
-[01:24:21] Michael Heiser:  
+[01:24:21] Michael Heiser (recording):  
 Well, the way I would answer that is, I think that what Richard is doing is the best, most scientific way to go at that issue. I know to the Coast audience, Richard C. Hoagland and Mike Heiser, we seem like the odd couple.
 
-[01:24:37] Art Bell:  
+[01:24:37] Art Bell (recording):  
 Then that's a no, isn't it? I mean, is that a no?
 
-[01:24:40] Michael Heiser:  
+[01:24:40] Michael Heiser (recording):  
 It's an "I'm not sure."
 
-[01:24:42] Art Bell:  
+[01:24:42] Art Bell (recording):  
 It's okay. That's
 
-[01:24:43] Michael Heiser:  
+[01:24:43] Michael Heiser (recording):  
 I need to be. I need to be persuaded, but I think it would be really neat.
 
-[01:24:46] Art Bell:  
+[01:24:46] Art Bell (recording):  
 All right, then let me try this approach.
 
-[01:24:48] Richard C. Hoagland:  
+[01:24:48] Richard C. Hoagland (recording):  
 Can I interrupt for a sec?
 
-[01:24:50] Art Bell:  
+[01:24:50] Art Bell (recording):  
 Well, you may. Hold on one second, Richard. With what you know about religion, you've studied it. You write. You translate. You must know, Mike, the deep, deep, deep trouble that religion would be in if ET presence was a reality. Don't you? Do you agree with that or not?
 
-[01:25:12] Michael Heiser:  
+[01:25:12] Michael Heiser (recording):  
 Well, I think it depends on a couple things. I think it depends. I don't want this to sound superficial, but it might. But that's not the intention. I think it depends on how it's packaged and what the claims actually are. I mean, to me, theologically, and I, you know, this isn't new with me. I mean, this goes all the way back into the Middle Ages. The idea that there could be other worlds and other inhabitants of those worlds is an old question that, you know, the church was divided on. But the mere fact that it was divided means that a lot of people within the church had no problem with it, and there have been some significant theologians along the way that said, "Wow, this would be neat. You know, this is this would be great."
 
-[01:25:55] Art Bell:  
+[01:25:55] Art Bell (recording):  
 Well, I don't know a lot of them that say it would be neat, but I do know a lot of them who get really angry. They send me emails, and oh boy, I'm telling you, we are toying with concepts given directly by Lucifer.
 
-[01:26:09] Michael Heiser:  
+[01:26:09] Michael Heiser (recording):  
 All right. Well, here, like I've always come on the show and called myself the equal opportunity offenders. So here we go. That's because I agree with you, and I do think that the scenario painted in Brookings is real.
 
-[01:26:24] Art Bell:  
+[01:26:24] Art Bell (recording):  
 Me too.
 
-[01:26:24] Michael Heiser:  
+[01:26:24] Michael Heiser (recording):  
 Okay, but I think it's because again, I said how it's packaged, and let's divide that into points A and B. Part of the problem with the need for packaging, even bringing that up, is that people, in my estimation, have a superficial knowledge. Religious people have a superficial knowledge of theology and the Bible. I mean, they don't really read very far into it and actually think very broadly.
 
-[01:26:50] Art Bell:  
+[01:26:50] Art Bell (recording):  
 But we're not talking about how well you wish they were educated. You're we have to talk about what they do know,
 
-[01:26:56] Michael Heiser:  
+[01:26:56] Michael Heiser (recording):  
 Right? And that's point B, and that's why I do think that Brookings does paint a realistic scenario, and what it's going to take is it's going to take, you know, the whole, the real crux of the issue, for many people, and I'm going to put Christian, Muslim, Jew here into one category, and educated and non-educated into one category. The real crux of the issue is this issue of human origins. Now, that question is actually separable from the question of is there intelligent extraterrestrial life. I mean, we tend to connect them, but there's no necessary logical connection.
 
-[01:27:34] Richard C. Hoagland:  
+[01:27:34] Richard C. Hoagland (recording):  
 Well, let me interrupt.
 
-[01:27:35] Art Bell:  
+[01:27:35] Art Bell (recording):  
 Yeah, go ahead, Richard. Your time.
 
-[01:27:38] Richard C. Hoagland:  
+[01:27:38] Richard C. Hoagland (recording):  
 If you claim that we're doing the most scientific stuff in this area, the central thing we have been looking at for 20 years on Mars is an effigy, a statue, a memorial, an icon, which is human or humanoid in a place where it has no business being. This is why the mainstream crowd, from planetologists to beyond biologists, basically have given a short shrift because, by everything that they think they know about independent evolution of life, finding a human face on another planet, even the one next door, is impossible. Period.
 
-[01:28:19] Art Bell:  
+[01:28:19] Art Bell (recording):  
 Mike, this is real trouble for you.
 
-[01:28:21] Richard C. Hoagland:  
+[01:28:21] Richard C. Hoagland (recording):  
 Which means,
 
-[01:28:22] Art Bell:  
+[01:28:22] Art Bell (recording):  
 I mean,
 
-[01:28:22] Michael Heiser:  
+[01:28:22] Michael Heiser (recording):  
 I don't think so.
 
-[01:28:23] Art Bell:  
+[01:28:23] Art Bell (recording):  
 In having these things separated, yes, it is too. It is.
 
-[01:28:26] Richard C. Hoagland:  
+[01:28:26] Richard C. Hoagland (recording):  
 Which means, if you can, if you extend the logic, If it isn't independent, if the face on Mars is not the Martians, if it really refers to the human species on this planet,
 
-[01:28:39] Art Bell:  
+[01:28:39] Art Bell (recording):  
 Here it comes.
 
-[01:28:39] Richard C. Hoagland:  
+[01:28:39] Richard C. Hoagland (recording):  
 It says, big letters, Hollywood sign size, intervention by someone, some alien presence, and that's the third rail of the theological debate.
 
-[01:28:53] Art Bell:  
+[01:28:53] Art Bell (recording):  
 There you are, Mike.
 
-[01:28:54] Michael Heiser:  
+[01:28:54] Michael Heiser (recording):  
 All right. Well, there's a large difference between human and humanoid. Richard, you use both terms
 
-[01:29:00] Richard C. Hoagland:  
+[01:29:00] Richard C. Hoagland (recording):  
 Because if you actually look at the numbers and the biology people and their independent evolutionary statistics, even humanoid is impossible unless it's related.
 
-[01:29:12] Michael Heiser:  
+[01:29:12] Michael Heiser (recording):  
 Well, that would be like saying. I mean, to me, that's a logical jump. That would be like saying because
 
-[01:29:16] Richard C. Hoagland:  
+[01:29:16] Richard C. Hoagland (recording):  
 That's where they are. You were saying where theologians are. That's where they are.
 
-[01:29:22] Michael Heiser:  
+[01:29:22] Michael Heiser (recording):  
 Oh yeah, looks humanoid. I would agree that I would agree that a number of people make that connection.
 
-[01:29:27] Richard C. Hoagland:  
+[01:29:27] Richard C. Hoagland (recording):  
 Well, I'm talking fairly like George Gaylord Simpson, who was a huge big biologist back in the '50s and '60s at Harvard. He basically coined the phrase: "If you threw the dice again, you might get intelligence, but it wouldn't look anything like us." And that has been the canonical standard. Finding a human face on Mars means it's humanity somewhere involved, and that would be the theological no-no. A la Mister Bell.
 
-[01:29:54] Michael Heiser:  
+[01:29:54] Michael Heiser (recording):  
 Right. It would. It would be that's accurately stated. It would be the theological no-no. But what I'm saying is there's a logical disconnect there.
 
-[01:30:01] Art Bell:  
+[01:30:01] Art Bell (recording):  
 Well, disconnect.
 
-[01:30:03] Michael Heiser:  
+[01:30:03] Michael Heiser (recording):  
 Let me just give you the disconnect.
 
-[01:30:05] Art Bell:  
+[01:30:05] Art Bell (recording):  
 Yep.
 
-[01:30:05] Michael Heiser:  
+[01:30:05] Michael Heiser (recording):  
 We resemble apes. Does that mean they created us or we created them?
 
-[01:30:09] Richard C. Hoagland:  
+[01:30:09] Richard C. Hoagland (recording):  
 No, we're related. We're part of the same family. We're genetically related.
 
-[01:30:13] Michael Heiser:  
+[01:30:13] Michael Heiser (recording):  
 But see, that's a whole different question.
 
-[01:30:14] Richard C. Hoagland:  
+[01:30:14] Richard C. Hoagland (recording):  
 No, it isn't. Yeah, yeah. We evolved from, or they evolved from, that kind of relatedness.
 
-[01:30:20] Art Bell:  
+[01:30:20] Art Bell (recording):  
 I thought we evolved from.
 
-[01:30:22] Richard C. Hoagland:  
+[01:30:22] Richard C. Hoagland (recording):  
 Well, but I'm saying if you didn't know, if you didn't have a genetic all of these, if we're
 
-[01:30:25] Michael Heiser:  
+[01:30:25] Michael Heiser (recording):  
 If we're all related. Mm-hmm. And again, I don't see a theological problem with that either. If we're all related,
 
-[01:30:32] Art Bell:  
+[01:30:32] Art Bell (recording):  
 Hold on now, hold on, you guys, one at a time.
 
-[01:30:35] Michael Heiser:  
+[01:30:35] Michael Heiser (recording):  
 Okay. If we're all related, then that speaks to common origin, which I don't in a theistic model, and again, theologians have been here and done that, in a theistic model, that's what you would expect. You would expect God to have created both, and you would expect there to be similarity. You would expect there to be relationship. You know, the using the family metaphor. Again, you know, this is nothing new in the realm of theology, but the jump that's being made is the displacement of a common creator for both, in sort of from like an umbrella creation to a sort of lineal. I create you, then you create something else, and then he creates something else. That's where the logical disconnect is.
 
-[01:31:21] Art Bell:  
+[01:31:21] Art Bell (recording):  
 Okay, well, I'm but here's see where I've got a problem. If there's a relationship, then what about that whole big important part of Genesis, where you know the world got created and then man, then Adam and Eve, and then all the you know it's so specific in the way it all occurred that if it turns out we were seeded from Mars, that's a really big problem.
 
-[01:31:43] Michael Heiser:  
+[01:31:43] Michael Heiser (recording):  
 Well, let me put it this way: it looks specific.
 
-[01:31:47] Art Bell:  
+[01:31:47] Art Bell (recording):  
 Yeah.
 
-[01:31:48] Michael Heiser:  
+[01:31:48] Michael Heiser (recording):  
 Okay, but there are lots of ways.
 
-[01:31:50] Art Bell:  
+[01:31:50] Art Bell (recording):  
 You're going to tell me it's metaphorical?
 
-[01:31:52] Michael Heiser:  
+[01:31:52] Michael Heiser (recording):  
 No, no, not at all. There are lots of ways within. I mean, I'm a text person. Okay.
 
-[01:31:59] Art Bell:  
+[01:31:59] Art Bell (recording):  
 Yes.
 
-[01:31:59] Michael Heiser:  
+[01:31:59] Michael Heiser (recording):  
 But the question I ask myself, you know, in this issue or whatever issue, is what can the text sustain? What does the text allow? There are lots of ways, you know, to look at Genesis, and not see grammatically. I'm not just making it up. I'm saying grammatically that there is a lineal progression from a specific point in time. My own view, actually, is that Genesis 1:1 does not speak of the original creation event. I think it refers to a subsequent creation event, to the original, you know, point of origin, big bang, whatever you want to call it.
 
-[01:32:37] Art Bell:  
+[01:32:37] Art Bell (recording):  
 Yeah.
 
-[01:32:39] Michael Heiser:  
+[01:32:39] Michael Heiser (recording):  
 Grammatically, you can have great stretches of time in which, okay, and again, this is all theoretical. I wasn't there, so I don't know. In which you have lots of things happening. So again, the only people.
 
-[01:32:53] Art Bell:  
+[01:32:53] Art Bell (recording):  
 I'm not sure what you just said. I mean, okay. What I'm saying is, see, I'm with literal people.
 
-[01:32:56] Michael Heiser:  
+[01:32:56] Michael Heiser (recording):  
 Let me illustrate it. Let me illustrate it with the first verse of the Bible.
 
-[01:33:00] Art Bell:  
+[01:33:00] Art Bell (recording):  
 Day by day, it said what he did.
 
-[01:33:02] Michael Heiser:  
+[01:33:02] Michael Heiser (recording):  
 Okay, let me illustrate it with the first verse. Says in the beginning, God created. Now, in Hebrew, the very first word of the Bible is bereshit. Okay, that word does not have the word the in Hebrew in it. So you should translate the verse without using the word the, which is really difficult. What it means is it's indefinite. It is an indefinite time. Okay, the verse could be translated like this.
 
-[01:33:34] Art Bell:  
+[01:33:34] Art Bell (recording):  
 But Mike, Mike, Mike, Mike, Mike, Mike. I understand technically how you can go and make this case, but my point is, and we already talked about this, that isn't what people believe, Mike. What people believe is written quite clearly, and they take it quite literally
 
-[01:33:51] Richard C. Hoagland:  
+[01:33:51] Richard C. Hoagland (recording):  
 In the King James version.
 
-[01:33:52] Art Bell:  
+[01:33:52] Art Bell (recording):  
 You better believe it.
 
-[01:33:54] Michael Heiser:  
+[01:33:54] Michael Heiser (recording):  
 So that's part of the problem.
 
-[01:33:54] Richard C. Hoagland:  
+[01:33:54] Richard C. Hoagland (recording):  
 So we're talking about a political reality as opposed to a an academic or scholarly reality.
 
-[01:34:00] Art Bell:  
+[01:34:00] Art Bell (recording):  
 Yes, yes, and
 
-[01:34:02] Richard C. Hoagland:  
+[01:34:02] Richard C. Hoagland (recording):  
 Who is the guy here on the panel who has done more politics on this than anybody else over the last twenty years? One of my most interesting and surprising results, data folks, real data, is when I was asked to do a piece on CBN, Christian Broadcasting Network, for Pat Robertson. This was back. Oh, I'm trying to remember. It was right after Monuments was published, which means it would have been in the summer fall of '87, spring of '88, somewhere around there.
 
-[01:34:33] Michael Heiser:  
+[01:34:33] Michael Heiser (recording):  
 Yeah.
 
-[01:34:34] Richard C. Hoagland:  
+[01:34:34] Richard C. Hoagland (recording):  
 The other thing that happened is that I got called before you and I hitched up. Art, I got called by Christian radio networks, including one very bright guy out there in Southern California. And what astonished me, I had been on Good Morning America. I'd been on what's the one on ABC? Not that's Good Morning America. I'd been on with Charlie. I'd been on
 
-[01:34:59] Art Bell:  
+[01:34:59] Art Bell (recording):  
 Yes,
 
-[01:35:00] Richard C. Hoagland:  
+[01:35:00] Richard C. Hoagland (recording):  
 Yeah, all the mainstream shows. The most penetrating, the most careful, thoughtful presentation of our data, and I've got the tape to date. Then was done by CBN by the Christian Broadcasting Network, by Pat Robertson, 700 Club.
 
-[01:35:19] Michael Heiser:  
+[01:35:19] Michael Heiser (recording):  
 What do you make of that, Art?
 
-[01:35:20] Richard C. Hoagland:  
+[01:35:20] Richard C. Hoagland (recording):  
 I was astonished at how thoughtful and how probing and how big they thought, and how they weren't afraid to ask the unthinkable questions that the mainstream guys, like my old friend Morton Dean, he just snickered and giggled when I was on Good Morning America. You know, when I worked with him at CBS, and he couldn't look me in the eye.
 
-[01:35:39] Art Bell:  
+[01:35:39] Art Bell (recording):  
 Well, they snicker and giggle a lot on those morning shows,
 
-[01:35:42] Richard C. Hoagland:  
+[01:35:42] Richard C. Hoagland (recording):  
 But not on CBN. And then the radio experience-I was invited back several times. I found listeners. Now we're talking about the rank and file, the people that you're so worried about, the people who would tune in. And this was Christian. This was steeped in fundamental Christianity.
 
-[01:35:58] Art Bell:  
+[01:35:58] Art Bell (recording):  
 Yes.
 
-[01:35:59] Richard C. Hoagland:  
+[01:35:59] Richard C. Hoagland (recording):  
 These people again asked really good questions, and wherever I wanted to go in terms of speculating or posing of this or looking at it like a that,
 
-[01:36:10] Art Bell:  
+[01:36:10] Art Bell (recording):  
 Yes,
 
-[01:36:10] Richard C. Hoagland:  
+[01:36:10] Richard C. Hoagland (recording):  
 They would follow. And there didn't seem to be the castigation and the shame on you for thinking those outrageous.
 
-[01:36:18] Art Bell:  
+[01:36:18] Art Bell (recording):  
 Okay, but Richard, Did you-
 
-[01:36:20] Richard C. Hoagland:  
+[01:36:20] Richard C. Hoagland (recording):  
 Data. We must factor that into this equation.
 
-[01:36:22] Art Bell:  
+[01:36:22] Art Bell (recording):  
 Okay, but fine. But did you really talk about the possibility that everything that they believe to be true? Sorry, Mike, because that's what they believe to be true is wrong. Did you hit him in the nose with that?
 
-[01:36:36] Richard C. Hoagland:  
+[01:36:36] Richard C. Hoagland (recording):  
 All right. How well do you know me? What do you think?
 
-[01:36:40] Art Bell:  
+[01:36:40] Art Bell (recording):  
 I don't really know.
 
-[01:36:41] Richard C. Hoagland:  
+[01:36:41] Richard C. Hoagland (recording):  
 Would I pull? Would I pull my punches if I could support it
 
-[01:36:44] Art Bell:  
+[01:36:44] Art Bell (recording):  
 In front of a bunch of fundamentalists, I'd sure pull one of mine.
 
-[01:36:48] Richard C. Hoagland:  
+[01:36:48] Richard C. Hoagland (recording):  
 Well, I didn't.
 
-[01:36:49] Art Bell:  
+[01:36:49] Art Bell (recording):  
 You didn't.
 
-[01:36:50] Richard C. Hoagland:  
+[01:36:50] Richard C. Hoagland (recording):  
 No, and I was invited back.
 
-[01:36:51] Art Bell:  
+[01:36:51] Art Bell (recording):  
 You hit him right in the nose with, "Look, everything you believe may be incorrect,
 
-[01:36:56] Richard C. Hoagland:  
+[01:36:56] Richard C. Hoagland (recording):  
 Incorrectly interpreted." That was my out. That we're not talking about there not being God and there not being a plan. We're just talking that we're not smart enough to really have figured it out yet, and we need more data, and that data is on Mars.
 
-[01:37:14] Michael Heiser:  
+[01:37:14] Michael Heiser (recording):  
 See, Art, the purpose of the conference is to do just what Richard described. Okay, in front of people, it is to confront the church with, you know, what I think is good work that needs to be pursued and followed, and we all know that you know, Richard's work is going to get criticized. It's been criticized. People don't like it, whatever. But it's something that I think should be looked at. And on the other hand, just as Richard's trying to you know educate, we'll just say the lay naturalist or materialist public, even though his audience is much wider than that, as he just described. I'm what I'm saying to the church side of this is look, you know, you need to think more broadly than
 
-[01:38:15] Art Bell:  
+[01:38:15] Art Bell (recording):  
 By the way, Mike, I don't mean to cut you short on your interpretations of why the you know what's written in Genesis may have an alternative meaning. I simply think if this panel God, Man, and E T is to be effective, it has to deal with what people believe, and probably won't have a chance to teach them something else. And Richard R G in Rockville, Maryland says, "Why is CBN receptive to Richard H? Because they put a human face on God and Satan. Why not Mars too?" In other words, it's still they're still just saying, sure, God could do something of that magnitude. That's man, know, and they're pretty, pretty.
 
-[01:39:02] Richard C. Hoagland:  
+[01:39:02] Richard C. Hoagland (recording):  
 But isn't that what we've been saying for a while now? That the data indicates that Cydonia and Mars is somehow part of the family, the human family. And this is what, with all this evidence. See, look, when Mike and I met and actually did this panel at Roswell, it was clear to me from the discussions we had with the religious and theological people that we met there, some pretty neat people, that this is an issue whose time has come. In fact, it's well overdue. We have now assembled a body of evidence, apart from the whole ET UFO question, which stands still. We've got official government imagery, which even blows Art Bell's mind.
 
-[01:39:48] Art Bell:  
+[01:39:48] Art Bell (recording):  
 Yeah, all of that. All of that's true, but the issue.
 
-[01:39:51] Richard C. Hoagland:  
+[01:39:51] Richard C. Hoagland (recording):  
 So we put it together and we present it to these people, and we say, okay, given that this is testable, given that this is the information we've assembled in 20 years and the research that's been done, our conclusion is probably that it's real. What do you make of it? And when will we discuss the implications? And what Mike and I are hoping, and I'll lay out tonight exactly for the country what we're hoping. It's basically a grassroots campaign to put this question front and center, whose time has come. If this is real, what the heck does it mean?
 
-[01:40:31] Art Bell:  
+[01:40:31] Art Bell (recording):  
 Well, all right, I can play a part here, Richard. Very easily. You say I look at this. You put all of this in front of me, and as a fundamentalist, what do I think? I think it's the devil's work. I think you're being led down the path. You're being lied to because that is what Lucifer does. That's what he does, and you're going to be led down the path into worshiping false gods. You're led away from God's path. It's the devil's work.
 
-[01:40:58] Michael Heiser:  
+[01:40:58] Michael Heiser (recording):  
 You know what, Art? You when we when you came back on the air, you were expressed a little concern about us using the conference time to teach people something different. That isn't actually what's going to take place at the conference.
 
-[01:41:10] Art Bell:  
+[01:41:10] Art Bell (recording):  
 Well, no, I was just saying that we
 
-[01:41:12] Michael Heiser:  
+[01:41:12] Michael Heiser (recording):  
 We have an old Earth creationist. We have a young Earth creationist. I'm actually both, and we have Richard.
 
-[01:41:18] Art Bell:  
+[01:41:18] Art Bell (recording):  
 How can you be both?
 
-[01:41:19] Michael Heiser:  
+[01:41:19] Michael Heiser (recording):  
 It's real simple.
 
-[01:41:20] Art Bell:  
+[01:41:20] Art Bell (recording):  
 Either man and the
 
-[01:41:22] Michael Heiser:  
+[01:41:22] Michael Heiser (recording):  
 No. There's a prior creation in Genesis 1:1. I can justify that grammatically. After which there was a recreation in literal twenty four hour days. I think I don't. I'm amazed that the people, especially grammarians, people who do Hebrew, just haven't seen.
 
-[01:41:38] Art Bell:  
+[01:41:38] Art Bell (recording):  
 Boy, talk about having your cake and eating it too.
 
-[01:41:42] Michael Heiser:  
+[01:41:42] Michael Heiser (recording):  
 No, it's
 
-[01:41:43] Art Bell:  
+[01:41:43] Art Bell (recording):  
 Ah yeah yeah. In other words, we were here with the dinosaurs, Mike. We were here with the dinosaurs created. Boom, just down there like that.
 
-[01:41:50] Michael Heiser:  
+[01:41:50] Michael Heiser (recording):  
 No,
 
-[01:41:51] Art Bell:  
+[01:41:51] Art Bell (recording):  
 Six thousand years ago, Mike. Honest to God,
 
-[01:41:54] Michael Heiser:  
+[01:41:54] Michael Heiser (recording):  
 We don't care. We don't care about the people who will not go beyond the English Bible. Who will not think outside?
 
-[01:42:02] Art Bell:  
+[01:42:02] Art Bell (recording):  
 You have to take them into consideration. They might even be close to the majority in this country. You guys, if you could only be in my seat when we do some of the programs we do and get some of the emails that I get, you'd have a better understanding.
 
-[01:42:17] Michael Heiser:  
+[01:42:17] Michael Heiser (recording):  
 I've heard a lot of the shows. I'm a. I have my Art Bell hat here. I have my Art Bell mug. I'm a dedicated listener.
 
-[01:42:25] Richard C. Hoagland:  
+[01:42:25] Richard C. Hoagland (recording):  
 Art, I get a lot of emails.
 
-[01:42:27] Art Bell:  
+[01:42:27] Art Bell (recording):  
 That's true.
 
-[01:42:28] Richard C. Hoagland:  
+[01:42:28] Richard C. Hoagland (recording):  
 I get a lot of faxes, particularly after we do a show, of very dedicated, serious, honest folks trying to convert me.
 
-[01:42:37] Art Bell:  
+[01:42:37] Art Bell (recording):  
 Well, of course. Okay. Why do you two think the Brookings Institution concluded that it would be basically a social disaster if ET, if contact was made, if it was imminent, if it was
 
-[01:42:51] Michael Heiser:  
+[01:42:51] Michael Heiser (recording):  
 Forty years ago.
 
-[01:42:52] Art Bell:  
+[01:42:52] Art Bell (recording):  
 So what?
 
-[01:42:53] Michael Heiser:  
+[01:42:53] Michael Heiser (recording):  
 We're not saying, you know. Well, I'll speak for myself. I think Richard would agree, but we're not saying that the group that would be upset by this has gone away. What we are saying is that it's smaller.
 
-[01:43:07] Art Bell:  
+[01:43:07] Art Bell (recording):  
 What about the fundamentalist outlook has changed forty years ago to now?
 
-[01:43:13] Michael Heiser:  
+[01:43:13] Michael Heiser (recording):  
 I would say very little.
 
-[01:43:14] Art Bell:  
+[01:43:14] Art Bell (recording):  
 Damn right, very little. And so, what would be changed?
 
-[01:43:19] Michael Heiser:  
+[01:43:19] Michael Heiser (recording):  
 I think you're overestimating the percentage of the Christian world that is fundamentalist. I mean, I live.
 
-[01:43:26] Art Bell:  
+[01:43:26] Art Bell (recording):  
 You're underestimating them.
 
-[01:43:28] Michael Heiser:  
+[01:43:28] Michael Heiser (recording):  
 No, I live in this world, and even within Christianity, fundamentalism. I mean, if it's defined historically, is a very small percentage of the evangelical, the believing Christian world.
 
-[01:43:43] Art Bell:  
+[01:43:43] Art Bell (recording):  
 Well, they sure like to write email.
 
-[01:43:45] Richard C. Hoagland:  
+[01:43:45] Richard C. Hoagland (recording):  
 See, to me, this is the fun and important part of this. We're all basically speaking, kind of theoretically. I Art has one database, which is the email that he gets. But most people, Art, you will agree, who write email, particularly nasty, negative email, are predisposed against what they're writing about. You get far less positive, supportive email than you get, you know, hoots and catcalls if they think you've done something wrong. I was on CBN. I have been asked on Christian radio many times. The response I got, my database is that the people who are interested who show up are very curious and very open and are willing to see where this leads.
 
-[01:44:32] Art Bell:  
+[01:44:32] Art Bell (recording):  
 But you know, Richard, see this person is right. Why CBN receptive to Richard? Because they put a human face on God and Satan. Why not Mars too? So from their perspective, they allow you to fit in only as far as they want you to fit in, Richard. If it's a human face, it's because they're human centric and humans are the only thing. And if it's on Mars, it's because God put the human face there as a dedication to the work He did here on Earth.
 
-[01:45:00] Richard C. Hoagland:  
+[01:45:00] Richard C. Hoagland (recording):  
 And how is
 
-[01:45:00] Richard C. Hoagland:  
+[01:45:00] Richard C. Hoagland (recording):  
 Which is the only work he did,
 
-[01:45:02] Richard C. Hoagland:  
+[01:45:02] Richard C. Hoagland (recording):  
 And how is this any different than the Saganites, those people who think we're unique, or the nearest ETs are light years away and can never come here because they don't know how to build spaceships,
 
-[01:45:14] Michael Heiser:  
+[01:45:14] Michael Heiser (recording):  
 Or anybody who just would oppose even looking at religion.
 
-[01:45:18] Richard C. Hoagland:  
+[01:45:18] Richard C. Hoagland (recording):  
 I have found that the most religious, dogmatic, knee jerk reaction to use the common cliches have come not from religious people, but from sectarians, from so called scientists. Or
 
-[01:45:33] Michael Heiser:  
+[01:45:33] Michael Heiser (recording):  
 I would agree with that, by the way.
 
-[01:45:34] Richard C. Hoagland:  
+[01:45:34] Richard C. Hoagland (recording):  
 You know, those are the people who are dogmatic and fundamentalist.
 
-[01:45:37] Art Bell:  
+[01:45:37] Art Bell (recording):  
 That was another finding of the Brookings report, was it not? Didn't it say that the group most threatened would be the scientists?
 
-[01:45:44] Richard C. Hoagland:  
+[01:45:44] Richard C. Hoagland (recording):  
 Yes, yes, sir. Well, I feel, and Mike and I put this together because it's time to again test the model.
 
-[01:45:52] Art Bell:  
+[01:45:52] Art Bell (recording):  
 Well, Mike ought to know something about this. The way people are when they write something, they put their careers on the line. Scientists do that; they write papers, publish or perish, right? They write papers saying it's this way, and if it's some other way, they're in deep doo doo, right?
 
-[01:46:10] Richard C. Hoagland:  
+[01:46:10] Richard C. Hoagland (recording):  
 Given that we've got a scientifically defensible data set, the stuff from NASA, this extraordinary stuff on Mars that screams for answers, and given that the centerpiece of it looks hauntingly like us, and by both the religious perspective and the scientific perspective in the 21st century, it shouldn't be there. We thought it would be a heck of a thing to get a discussion going around, and this is going to be a test model.
 
-[01:46:42] Art Bell:  
+[01:46:42] Art Bell (recording):  
 Well, it may be the first year, really, because until this gets settled or dealt with in some way or another, it potentially is stopping everything. Richard, missions to Mars and a lot of other things that I can think about.
 
-[01:47:00] Michael Heiser:  
+[01:47:00] Michael Heiser (recording):  
 I think you know another thing we're trying to offer, just from my perspective, is that look, we're not we don't want to create the impression that Richard and I or anybody else agree in toto. We do agree, I think in principle that hey we want to know we want the truth to be known, the people do have a right to know. From my side, it's I'm thinking. Look, you know this can theism can bear the weight of this. All right, it's on the one hand you're correct, Art, that there will be a lot of people who will not bother to think. Well, welcome to the world of theology. I mean, this is just the way it is. You know, Richard's accustomed to uphill battles, trying to get people to think about these things. You know, in his line of
 
-[01:47:49] Richard C. Hoagland:  
+[01:47:49] Richard C. Hoagland (recording):  
 Not just the world of theology, Mike, it's the world.
 
-[01:47:52] Michael Heiser:  
+[01:47:52] Michael Heiser (recording):  
 Yeah,
 
-[01:47:53] Richard C. Hoagland:  
+[01:47:53] Richard C. Hoagland (recording):  
 Most people would prefer not to think. What makes this audience and Art different? What he's created with this venue is an audience of people from sea to shining sea who stay up night to think, to think about the unthinkable.
 
-[01:48:07] Art Bell:  
+[01:48:07] Art Bell (recording):  
 Yes, yes, and many of them. Many of them, when I take the positions I'm taking, and I am taking a position here because I want you guys to know what you're up against. So I'm taking a pretty rough position, but a lot of people just go berserk out there and they say, "Oh no, I'm as Christian as you can get. I have no problem with this at all." Well, I do have a very open-minded audience, Richard. You're right, but it's atypical. It's not the general population, and it's sure as heck not the Bible Belt.
 
-[01:48:41] Richard C. Hoagland:  
+[01:48:41] Richard C. Hoagland (recording):  
 Look, given my proclivities for the political side of this, which I came into the hard way, because initially I thought it would just be science, it would just be data, it would just be testing it, and I found there's this huge impediment-the elephant in the room, the 800 pound elephant that nobody wants to talk about. Although I think elephants weigh a bit more than that. It's this whatever the agenda is to keep it down on the farm. I think it goes back to Brookings. The difference between me and Mike is that Mike, I think, believes that Brookings was an honest effort to assess the state of the country in the 50s on these issues.
 
-[01:49:21] Art Bell:  
+[01:49:21] Art Bell (recording):  
 You don't, and you don't think so.
 
-[01:49:22] Richard C. Hoagland:  
+[01:49:22] Richard C. Hoagland (recording):  
 I think it was a politically spun document to seal the deal before any real evidence was in. I think that the fix was in before Brookings was ever written.
 
-[01:49:33] Art Bell:  
+[01:49:33] Art Bell (recording):  
 For those who are not familiar with Brookings, would somebody, Richard, why don't you do it? Just give a very brief.
 
-[01:49:40] Richard C. Hoagland:  
+[01:49:40] Richard C. Hoagland (recording):  
 Brookings basically was this NASA study commissioned in 1959, just as NASA was being formed.
 
-[01:49:46] Art Bell:  
+[01:49:46] Art Bell (recording):  
 Yes.
 
-[01:49:47] Richard C. Hoagland:  
+[01:49:47] Richard C. Hoagland (recording):  
 Of the Brookings Institution, the most famed think tank in Washington.
 
-[01:49:51] Art Bell:  
+[01:49:51] Art Bell (recording):  
 Yes.
 
-[01:49:52] Richard C. Hoagland:  
+[01:49:52] Richard C. Hoagland (recording):  
 To basically study the impact of the space program on all different facets of American society.
 
-[01:49:58] Art Bell:  
+[01:49:58] Art Bell (recording):  
 A few what ifs.
 
-[01:49:59] Richard C. Hoagland:  
+[01:49:59] Richard C. Hoagland (recording):  
 Meteorology, meteorological satellites, seeding of hurricanes, urban development as monitored by satellites from space, Teflon, new materials, new energy sources-the whole gamut. It's a 400 page book, which I've got one copy of.
 
-[01:50:18] Art Bell:  
+[01:50:18] Art Bell (recording):  
 But as part of it,
 
-[01:50:20] Richard C. Hoagland:  
+[01:50:20] Richard C. Hoagland (recording):  
 As part of it, there's a section on NASA and the subject of extraterrestrial life, and it did two things that were stunning. It predicted that NASA in the next 20 years, which remember from 59, 69, that's 79. I'm he's 79, would find evidence of ruins elsewhere in the solar system, either on the Moon, Mars, or Venus. It didn't say may. It said would, and then it said that the implications of this were that serious consideration should be given to the role of the discovering scientists in making this information known, I believe that Stanley Kubrick and Arthur Clarke's film 2001 was written as a response to Brookings.
 
-[01:51:13] Art Bell:  
+[01:51:13] Art Bell (recording):  
 Well, I'm not sure if you covered this well enough. Exactly, I mean it predicted that it would have extremely serious impact on.
 
-[01:51:24] Richard C. Hoagland:  
+[01:51:24] Richard C. Hoagland (recording):  
 Oh yeah, the bottom line was that civilization could be destroyed.
 
-[01:51:28] Art Bell:  
+[01:51:28] Art Bell (recording):  
 Thank you. I mean, you don't want to leave these things out.
 
-[01:51:31] Richard C. Hoagland:  
+[01:51:31] Richard C. Hoagland (recording):  
 If this information was improperly handled, and by improperly, they then question the role of scientists who are involved in discovery in making it public.
 
-[01:51:41] Art Bell:  
+[01:51:41] Art Bell (recording):  
 And yes,
 
-[01:51:43] Richard C. Hoagland:  
+[01:51:43] Richard C. Hoagland (recording):  
 Which is an official public document through NASA, which questions whether something will be ever made public.
 
-[01:51:49] Art Bell:  
+[01:51:49] Art Bell (recording):  
 So, did it suggest that such a discovery would perhaps better not be made public?
 
-[01:51:55] Richard C. Hoagland:  
+[01:51:55] Richard C. Hoagland (recording):  
 Yes, it did. Yes, it did.
 
-[01:51:57] Art Bell:  
+[01:51:57] Art Bell (recording):  
 So, it set a kind of a policy
 
-[01:52:00] Richard C. Hoagland:  
+[01:52:00] Richard C. Hoagland (recording):  
 Role of several groups in society.
 
-[01:52:03] Art Bell:  
+[01:52:03] Art Bell (recording):  
 Okay, so it's
 
-[01:52:03] Richard C. Hoagland:  
+[01:52:03] Richard C. Hoagland (recording):  
 Religiously minded people.
 
-[01:52:06] Art Bell:  
+[01:52:06] Art Bell (recording):  
 It set a kind of a policy baseline, right? Which says you're not going to.
 
-[01:52:11] Richard C. Hoagland:  
+[01:52:11] Richard C. Hoagland (recording):  
 Yeah. Which we can't find, but if you look at the shape of what's happened on the Cydonia question for the last twenty, thirty years since 1976, it has all the hallmarks of a Brookings response, namely: keep it covered, keep it secret, keep it dissembled, keep it deflected. Don't deal with it seriously, so the culture never has to grapple with the fundamental question.
 
-[01:52:37] Art Bell:  
+[01:52:37] Art Bell (recording):  
 Well, speaking of fundamentals, I asked, "Do you think fundamentalism has changed much in, say, 40 years since Brookings?" No, it hasn't.
 
-[01:52:46] Michael Heiser:  
+[01:52:46] Michael Heiser (recording):  
 But it's still it's a marginalized thing within the Christian world. It's a very small percentage.
 
-[01:52:54] Art Bell:  
+[01:52:54] Art Bell (recording):  
 Well, you know,
 
-[01:52:57] Michael Heiser:  
+[01:52:57] Michael Heiser (recording):  
 We're not shooting for the periphery. We're shooting for the middle.
 
-[01:53:00] Richard C. Hoagland:  
+[01:53:00] Richard C. Hoagland (recording):  
 You want the main. You want the Episcopalians. You want the Methodists. You want the Baptists. You want the Catholics. You don't need the so called marginal groups at the edges of the bell curve.
 
-[01:53:13] Art Bell:  
+[01:53:13] Art Bell (recording):  
 Well, even small
 
-[01:53:15] Richard C. Hoagland:  
+[01:53:15] Richard C. Hoagland (recording):  
 Like what happened in Waco with what's his name?
 
-[01:53:18] Art Bell:  
+[01:53:18] Art Bell (recording):  
 Yeah, well, also small marginalized groups of fundamentalists can do a lot of things, like knock down buildings in New York City.
 
-[01:53:25] Richard C. Hoagland:  
+[01:53:25] Richard C. Hoagland (recording):  
 Well, what's interesting is that the Brookings report was far more worried in its handling of theology and a theological response to this by Buddhists than they were of American fundamentalist Christians.
 
-[01:53:42] Art Bell:  
+[01:53:42] Art Bell (recording):  
 Is that right?
 
-[01:53:43] Richard C. Hoagland:  
+[01:53:43] Richard C. Hoagland (recording):  
 Yes.
 
-[01:53:43] Art Bell:  
+[01:53:43] Art Bell (recording):  
 Now that that alone will generate a reason for people to come back. Once again, Richard C. Hoagland and Mike Heiser. I'm Art Bell. All right, Richard, you mentioned Buddhists.
 
-[01:54:08] Richard C. Hoagland:  
+[01:54:08] Richard C. Hoagland (recording):  
 I have got Brookings. I went to my vast library and found my Brookings document. I am sitting here, open to page 225. This is a fascinating paragraph, Art,
 
-[01:54:20] Art Bell:  
+[01:54:20] Art Bell (recording):  
 And it says?
 
-[01:54:21] Richard C. Hoagland:  
+[01:54:21] Richard C. Hoagland (recording):  
 It says, "The fundamentalist and anti-science sects are growing apace around the world." Remember, this was written in 1959.
 
-[01:54:30] Art Bell:  
+[01:54:30] Art Bell (recording):  
 Yeah,
 
-[01:54:31] Richard C. Hoagland:  
+[01:54:31] Richard C. Hoagland (recording):  
 And as missionary enterprises may have schools and a good deal of literature attached to them, one of the important things is that where they are active, they appeal to the illiterate and semi-illiterate, including as missions the preachers as well as the congregation, and can pile up a very influential following in terms of numbers. See where they're coming from.
 
-[01:54:57] Art Bell:  
+[01:54:57] Art Bell (recording):  
 I know that if someone actually said that on this program, they'd get a lot of really nasty email.
 
-[01:55:02] Richard C. Hoagland:  
+[01:55:02] Richard C. Hoagland (recording):  
 This is a government document circa 1959. Let me emphasize that. Here's the part that's really intriguing for them, meaning these fundamentalist anti-science sects used by NASA.
 
-[01:55:14] Art Bell:  
+[01:55:14] Art Bell (recording):  
 Yes,
 
-[01:55:14] Richard C. Hoagland:  
+[01:55:14] Richard C. Hoagland (recording):  
 The discovery of other life, rather than any other space product, would be electrifying, since the main ones among these sects are broadly international in their scope and are in some places a news source, the principal distributors of mass media materials, an important source of value interpretation, a central social institution, an educational institution, and so on. Some scattered studies need to be made both in their home centers and churches and their missions in relation to attitudes about space activities and extraterrestrial life.
 
-[01:56:01] Art Bell:  
+[01:56:01] Art Bell (recording):  
 Now,
 
-[01:56:02] Richard C. Hoagland:  
+[01:56:02] Richard C. Hoagland (recording):  
 Additionally, we're not get to the good part.
 
-[01:56:05] Art Bell:  
+[01:56:05] Art Bell (recording):  
 Okay.
 
-[01:56:05] Richard C. Hoagland:  
+[01:56:05] Richard C. Hoagland (recording):  
 Additionally, because of the international effects of space activities, and in the event of its happening of the discovery of extraterrestrial life, even though space activities are not internationalized, it is very important to take account of other major religions. So, for example, Buddhist priests are heavily politically engaged in Sri Lanka. So too in Burma, many politically active men, including U Nu, I think he was a member of the UN, are professionally active Buddhists. The Burmese convoked the sixth great Buddhist Council, which brought together a huge international group of Buddhist lay and ecclesiastical leaders, and it seems likely that at least in the case of Theravada Buddhism, with the wide participation of modern educated, politically active men, Buddhist beliefs and principles are being reinterpreted. We need, and we do not have, good observations or interpretive statements about the possible repercussions of space activities, etc., for these Buddhists.
 
-[01:57:19] Art Bell:  
+[01:57:19] Art Bell (recording):  
 Well, that's saying they don't know. It didn't say they were astonished. Well, they didn't say it would go further; it'd be worse than
 
-[01:57:25] Richard C. Hoagland:  
+[01:57:25] Richard C. Hoagland (recording):  
 What they were worried about was political activism.
 
-[01:57:28] Art Bell:  
+[01:57:28] Art Bell (recording):  
 Yeah. Okay. Well,
 
-[01:57:29] Richard C. Hoagland:  
+[01:57:29] Richard C. Hoagland (recording):  
 They were most concerned not about domestic American fundamental political activism, but in this context of '59, they were worried about Buddhists as an example of a coherent religious political response in the international community. Now let me leapfrog here. When they wrote this, remember how they said that the these missions overseas were the centers of education, publications, literacy, etc.
 
-[01:57:59] Art Bell:  
+[01:57:59] Art Bell (recording):  
 Yes, yes.
 
-[01:58:00] Richard C. Hoagland:  
+[01:58:00] Richard C. Hoagland (recording):  
 We now live in the internet, satellite television era. So the fears that they had that the fundamentalist anti science doctrine, as they saw it, would have a monopoly on their followers, on their parishioners, no longer obtains. There is a wide spectrum of communications now to these people, the same people we want to talk to. And what Mike and I are trying to do with this first conference is to get a groundswell going so people will engage in the conversation, and frankly, I think there's going to be an extraordinary conversation to engage in.
 
-[01:58:36] Art Bell:  
+[01:58:36] Art Bell (recording):  
 Lou in Phoenix, Arizona says, "Hey, Art, you know you missed the biggest fundamentalist threat. What will the Muslims do? This would drive them insane. They'd want to start a jihad against the rest of the galaxy."
 
-[01:58:47] Richard C. Hoagland:  
+[01:58:47] Richard C. Hoagland (recording):  
 Absolutely wrong.
 
-[01:58:49] Michael Heiser:  
+[01:58:49] Michael Heiser (recording):  
 Not so.
 
-[01:58:50] Richard C. Hoagland:  
+[01:58:50] Richard C. Hoagland (recording):  
 Absolutely, Mike, you want to tell them why?
 
-[01:58:52] Michael Heiser:  
+[01:58:52] Michael Heiser (recording):  
 The Koran, of all the three major book religions-Judaism, Christianity, and Islam-the Koran is probably the clearest in allowing for other worlds.
 
-[01:59:02] Richard C. Hoagland:  
+[01:59:02] Richard C. Hoagland (recording):  
 It allows for ETs, Art, right in the Koran.
 
-[01:59:05] Art Bell:  
+[01:59:05] Art Bell (recording):  
 All right. Well, then Lou's wrong.
 
-[01:59:07] Richard C. Hoagland:  
+[01:59:07] Richard C. Hoagland (recording):  
 Well, he's looking at the terrorist spin doctoring of a tiny, tiny percentage of the Muslims of the world.
 
-[01:59:16] Art Bell:  
+[01:59:16] Art Bell (recording):  
 Well, again,
 
-[01:59:17] Richard C. Hoagland:  
+[01:59:17] Richard C. Hoagland (recording):  
 That would be like taking out a tiny percentage of fundamentalist Christians and making them the problem.
 
-[01:59:22] Art Bell:  
+[01:59:22] Art Bell (recording):  
 Right. Well, you're saying you keep saying of every religion that the only problems are going to be a tiny, tiny percentage. But gosh darn it, you guys! I'm telling you right now, this tiny percentage. First of all, I'm not so sure it's so tiny, and secondly, they're definitely not quiet. They are the most aggressive, verbose, active people that you're ever going to want to meet your whole life, and you can't trivial, you can't marginalize these people. I'm telling you right now,
 
-[01:59:57] Richard C. Hoagland:  
+[01:59:57] Richard C. Hoagland (recording):  
 We're not marginalizing. We're talking to them.
 
-[01:59:59] Art Bell:  
+[01:59:59] Art Bell (recording):  
 Well, but by your very statements about how small their numbers are, and I'm not even sure you're right about that.
 
-[02:00:07] Michael Heiser:  
+[02:00:07] Michael Heiser (recording):  
 Well, I'm quite confident in that. I mean, that is the environment I initially, religiously speaking, came from. When I and when I use the word marginalized, I'm referring to their numbers. I'm not referring to them as people or anything like that. I mean, my concern is with the broader evangelical world. Okay, they're going to the resistance is going to be there if, as I said, it depending on how it's packaged. The Christian community, the academic Christian community, and there is a very large, active academic Christian community within the evangelical spectrum has always adapted to things like this. Let me just give you an example: the whole quantum model, the whole quantum physics thing. Initially, when that came out, it was like, "Oh, this is just the boogeyman. This is just a tremendous threat." I mean, once people started thinking about it, they realized, "Wow, you know, this can really give us a lot of insight onto a number of theological issues." And once again, and I think the ET thing-if Richard's right-I mean, if this actually pans out in a reality someday, once again, I think theism can sustain this. It sustained many things. You know, from a theistic perspective, we believe that God is the creator. He knows how the universe ticks. We discover it, and we go on.
 
-[02:01:41] Art Bell:  
+[02:01:41] Art Bell (recording):  
 Well, a lot of this, though, gentlemen, is going to depend on how this occurs. And many qualified guests have said to me, "Okay, Art, fine. If we get a signal from 10,000 light years away, and that's announced to the world, the world will handle that reasonably well. Yes, there'll be a lot of speculation and nervousness and all that, but it'll be handled pretty well because it's 10,000 light years away, and we'll just have lots of questions about it, like we do about religion anyway. Now, however, if there is something really traumatic, like a real-time landing in Atlanta, for example, I mean, you know, something really serious, and we're presented with the fact, for example, that we've been authored and tampered with for some time now, and that our genetic fathers just walked down that corrugated, unknown metallic thing there from the saucer, and these are our fathers, these are our creators. That would not be handled so well."
 
-[02:02:49] Michael Heiser:  
+[02:02:49] Michael Heiser (recording):  
 Well, the first question a thinking Christian is going to ask is, how do we know that? How do you prove that? And what I usually get is, oh, well, there's the genetic similarity. Oh, well, there's a visual similarity. Oh, well, there's this. Oh, well, there's well. Hey, we got that on the planet Earth. And again, there's a logical disconnect to it. So long as there's a genetic, if there's a genetic similarity, that doesn't mean that that one species created another.
 
-[02:03:17] Richard C. Hoagland:  
+[02:03:17] Richard C. Hoagland (recording):  
 Let me.
 
-[02:03:17] Michael Heiser:  
+[02:03:17] Michael Heiser (recording):  
 There is a significant disconnect here, but I again I have to agree with you, Art, that people aren't gonna. I understand what you're saying. That a lot of people aren't going to even ask the question: Is there a disconnect? They're going to just react.
 
-[02:03:30] Art Bell:  
+[02:03:30] Art Bell (recording):  
 Now I don't minimize what you guys are doing because it is my belief that the Brookings report governs what we do now. It governs what we're not told right now. It certainly allows for secrecy and top secrecy and levels a million times above that of things that we're never going to know about. It laid the groundwork for that. It was the baseline for all of that, and they like to keep secrets anyway, so they just will cite that forevermore, and maybe they're not wrong.
 
-[02:04:04] Richard C. Hoagland:  
+[02:04:04] Richard C. Hoagland (recording):  
 Just below the religious paragraph I read before,
 
-[02:04:07] Art Bell:  
+[02:04:07] Art Bell (recording):  
 Yes,
 
-[02:04:08] Richard C. Hoagland:  
+[02:04:08] Richard C. Hoagland (recording):  
 There's another line that I really had not read until this moment carefully,
 
-[02:04:13] Art Bell:  
+[02:04:13] Art Bell (recording):  
 And it says?
 
-[02:04:14] Richard C. Hoagland:  
+[02:04:14] Richard C. Hoagland (recording):  
 Well, remember my spin on this is that Brookings is a political document designed to keep the in crowd in line. It's designed to keep honest scientists and bureaucrats and civil servants
 
-[02:04:27] Art Bell:  
+[02:04:27] Art Bell (recording):  
 Yes
 
-[02:04:28] Richard C. Hoagland:  
+[02:04:28] Richard C. Hoagland (recording):  
 From blowing the whistle by laying out that the stakes are all of civilization and you know cats and dogs living together and all the other terrible things that could happen versus keeping the secret careful until the appropriate time and they decide the appropriate time. Listen to this line: If plant life or some subhuman intelligence were found on Mars or Venus, for example, there is on the face of it, there is on the face of it, no good reason to suppose these discoveries, after the original novelty had been exploited to the fullest and worn off, would result in substantial changes in perspectives or philosophy in large parts of the American public, at least any more than let us say, did the discovery of the coelacanth or the panda.
 
-[02:05:27] Art Bell:  
+[02:05:27] Art Bell (recording):  
 I wonder how they reached that conclusion.
 
-[02:05:31] Richard C. Hoagland:  
+[02:05:31] Richard C. Hoagland (recording):  
 Well, one wonders a lot about this document because all the supporting studies they call for.
 
-[02:05:36] Art Bell:  
+[02:05:36] Art Bell (recording):  
 Well, one does more than wonder about it. It said some things about fundamentalists, Richard, that were just downright insulting.
 
-[02:05:43] Richard C. Hoagland:  
+[02:05:43] Richard C. Hoagland (recording):  
 Yeah, but think of the.
 
-[02:05:44] Art Bell:  
+[02:05:44] Art Bell (recording):  
 I mean, fundamentalist does not automatically, unless you're an intellectual stuck way up there somewhere, kind of person. It called them sort of backwoodsy and not too intelligent, and I forget what it was they said in there, but wasn't good.
 
-[02:06:01] Richard C. Hoagland:  
+[02:06:01] Richard C. Hoagland (recording):  
 Remember the culture of the 1950s? What was happening in the South?
 
-[02:06:05] Art Bell:  
+[02:06:05] Art Bell (recording):  
 Yes,
 
-[02:06:06] Richard C. Hoagland:  
+[02:06:06] Richard C. Hoagland (recording):  
 We were lynching human beings.
 
-[02:06:08] Art Bell:  
+[02:06:08] Art Bell (recording):  
 Oh yes,
 
-[02:06:09] Richard C. Hoagland:  
+[02:06:09] Richard C. Hoagland (recording):  
 People were running around in sheets. We just defeated a guy over on the other side of the world that slaughtered six million of a particular race.
 
-[02:06:17] Art Bell:  
+[02:06:17] Art Bell (recording):  
 That's right.
 
-[02:06:18] Richard C. Hoagland:  
+[02:06:18] Richard C. Hoagland (recording):  
 So we've come light years. I really agree with Mike. We are not the culture that spawned this document, regardless of its honesty, and we need to engage in the conversation now, not tomorrow, not next week, but now.
 
-[02:06:35] Art Bell:  
+[02:06:35] Art Bell (recording):  
 But you see, I don't about. Yeah, but their basic conclusions were as true today as they were then. And I don't say that when I refer to that, I refer to the fact that society couldn't handle it any better today than it could then. I don't see what's changed that's going to allow that. Nothing's changed.
 
-[02:06:53] Richard C. Hoagland:  
+[02:06:53] Richard C. Hoagland (recording):  
 Look, I have always argued from the moment I got into this and realized that these ruins on Mars could be real, might be real, possibly could be real, that the safest way to back down from the Brookings position,
 
-[02:07:07] Art Bell:  
+[02:07:07] Art Bell (recording):  
 Yes,
 
-[02:07:08] Richard C. Hoagland:  
+[02:07:08] Richard C. Hoagland (recording):  
 To educate the middle of the bell curve, was to start dealing with the most unthreatening aspect, which to me is ruins lying on another world, not guys landing on the White House lawn, but ruins, boys and girls, libraries, technology wonders, medical advances.
 
-[02:07:29] Art Bell:  
+[02:07:29] Art Bell (recording):  
 Yep.
 
-[02:07:29] Richard C. Hoagland:  
+[02:07:29] Richard C. Hoagland (recording):  
 Do you realize that if we sent an expedition, even a robotic expedition that could bring samples back, and we went into laboratories at Cydonia, and simply took the bottles off the shelf and sent them home, we might find the most astonishing cures for the top fifty diseases of humankind in the world. Particularly if those folks were related and more advanced than us, the benefits so far outweigh not knowing, and if the impediment to not knowing is a political hangup.
 
-[02:08:03] Art Bell:  
+[02:08:03] Art Bell (recording):  
 Okay, you know what else we might find out, Richard. I mean, I'm glad you said that. But suppose, for example, we found out that what killed Mars and killed all the previous residents of Mars is soon going to kill us. That might be something that you might not want to put on tomorrow's daily news headline.
 
-[02:08:25] Richard C. Hoagland:  
+[02:08:25] Richard C. Hoagland (recording):  
 Unless there's something you can do about it.
 
-[02:08:27] Art Bell:  
+[02:08:27] Art Bell (recording):  
 Unless there's something you can do about it.
 
-[02:08:29] Richard C. Hoagland:  
+[02:08:29] Richard C. Hoagland (recording):  
 And I have argued strongly based on the physics. Remember, that's all their whole show-the hyperdimensional model-that what we are being shown, even in the layout of what they built, is an extraordinary, empowering science of energy, information, and new physics that allows us to do almost magical things.
 
-[02:08:49] Art Bell:  
+[02:08:49] Art Bell (recording):  
 One might ask, though, that if all that's true, then how come they're dead?
 
-[02:08:54] Richard C. Hoagland:  
+[02:08:54] Richard C. Hoagland (recording):  
 Ah, because in the theological plan.
 
-[02:08:59] Art Bell:  
+[02:08:59] Art Bell (recording):  
 Yes.
 
-[02:09:00] Richard C. Hoagland:  
+[02:09:00] Richard C. Hoagland (recording):  
 In the flaw of the human condition, there is the awful, awful conundrum that men and women, for reasons that border on the insane, in fact they are insane, go to war with each other again and again and again. Who is to say, in terms of Mike's perspective of the gap between Genesis 1 and Genesis 1:1, that somewhere in that gap Mars falls, and it in fact is after a fall. It's after a decrease of enlightenment. It's after a proximity to the Godhead, and that our problems can be looked at from a totally new perspective totally new solutions based on greater insight, if we only encompass the insight,
 
-[02:09:51] Michael Heiser:  
+[02:09:51] Michael Heiser (recording):  
 We should bring in Dave Flynn's work here.
 
-[02:09:55] Richard C. Hoagland:  
+[02:09:55] Richard C. Hoagland (recording):  
 Well, do we want to really give it away? Because that's a really cool.
 
-[02:09:58] Art Bell:  
+[02:09:58] Art Bell (recording):  
 Oh yeah, we do want to give away. Let me. What is it? What is it?
 
-[02:10:01] Michael Heiser:  
+[02:10:01] Michael Heiser (recording):  
 Well, what is desperate?
 
-[02:10:03] Richard C. Hoagland:  
+[02:10:03] Richard C. Hoagland (recording):  
 Go ahead.
 
-[02:10:03] Art Bell:  
+[02:10:03] Art Bell (recording):  
 No, we want to give anything away on the show. So,
 
-[02:10:07] Michael Heiser:  
+[02:10:07] Michael Heiser (recording):  
 What Dave is doing is exploring you know Mars Cydonia connections in old world mythology, and I'll just leave it at this. Yes, he would say that what Richard just said about the fall of Mars, so on and so forth, that ancient mythology and megalithic structures on Earth actually reflect a belief that that happened.
 
-[02:10:34] Art Bell:  
+[02:10:34] Art Bell (recording):  
 Really,
 
-[02:10:35] Michael Heiser:  
+[02:10:35] Michael Heiser (recording):  
 We'll just leave it there.
 
-[02:10:36] Richard C. Hoagland:  
+[02:10:36] Richard C. Hoagland (recording):  
 Remember, I have a section in Monuments, or I have a section called the search for the terrestrial connection.
 
-[02:10:42] Art Bell:  
+[02:10:42] Art Bell (recording):  
 Yes.
 
-[02:10:43] Richard C. Hoagland:  
+[02:10:43] Richard C. Hoagland (recording):  
 What Flynn has done, and he's really done a hell of a good job, and I don't say that about a lot of people because you know I'm really, really, really persnickety about good research. But David Flynn has done some really cool stuff, and he's on the panel. What he has done is a solid documentation of the Mars Echo in terrestrial mythology, ranging from the Christian fundamental story laid out in Genesis,
 
-[02:11:13] Art Bell:  
+[02:11:13] Art Bell (recording):  
 Yes,
 
-[02:11:14] Richard C. Hoagland:  
+[02:11:14] Richard C. Hoagland (recording):  
 All the way through the Middle Eastern, Sumerian, Assyrian, Babylonian, etc., and he's got the most astonishing surprise.
 
-[02:11:36] Art Bell:  
+[02:11:36] Art Bell (recording):  
 Once again, Richard C. Hoagland and Mike Heiser. Richard, if and Mike, if Brookings, just for the sake of discussion, if Brookings was right then, and they're right now, and you wanted to change that, how would you do it?
 
-[02:11:55] Richard C. Hoagland:  
+[02:11:55] Richard C. Hoagland (recording):  
 Mike, you want me to do something, or you want to do it?
 
-[02:11:57] Michael Heiser:  
+[02:11:57] Michael Heiser (recording):  
 Well, I'll speak for the Christian community.
 
-[02:12:01] Art Bell:  
+[02:12:01] Art Bell (recording):  
 Sure,
 
-[02:12:02] Michael Heiser:  
+[02:12:02] Michael Heiser (recording):  
 I think that the Christian community needs to be exposed again to what Richard's doing, and I don't want to misrepresent Dr. Ross or the Paul Nelson, our other speaker. I mean, they're going to be skeptical about extraterrestrial life and from a scientific perspective. But if Richard's model is correct, especially the hyperdimensional, the mathematics, and all that, that screams intelligent design, and the church needs to be confronted with that, with reality. If this is reality, the church needs to be confronted with that, and I think slowly it will acclimate. It will. It will. The mind will become open. God will come out of the box as God has done many times within the church, and people will start to think about it and see, theologians, pastors, whatnot, will start wrestling with this and articulating for the laity that theism can sustain this, and this is you know just one of those things. It's exciting, it means something, but theism can sustain this. So I think it's just a gradual educational process and thinking through the issues. But again, there are some you know non-negotiables. The whole creative aspect.
 
-[02:13:20] Art Bell:  
+[02:13:20] Art Bell (recording):  
 Yes, it's the non-negotiables.
 
-[02:13:22] Michael Heiser:  
+[02:13:22] Michael Heiser (recording):  
 That doesn't the fact that there is a non-negotiable does not damage the pursuit of what Richard is trying to do. In other words, does everyone have to agree 100% with Richard Hoagland to say yes?
 
-[02:13:37] Art Bell:  
+[02:13:37] Art Bell (recording):  
 No, but
 
-[02:13:39] Art Bell:  
+[02:13:39] Art Bell (recording):  
 No,
 
-[02:13:39] Michael Heiser:  
+[02:13:39] Michael Heiser (recording):  
 They're onto something, and this matters.
 
-[02:13:42] Art Bell:  
+[02:13:42] Art Bell (recording):  
 But the larger issue here is not whether Richard is precisely right or wrong. It's even a larger issue. It's well, there probably are aliens, and if their presence, if
 
-[02:13:55] Michael Heiser:  
+[02:13:55] Michael Heiser (recording):  
 It didn't bother Aquinas, it shouldn't bother us. People just need to go back. They need to start thinking about their theology again.
 
-[02:14:05] Art Bell:  
+[02:14:05] Art Bell (recording):  
 But what if? You know, I mean, the panel has to deal with what if we run head on into a non-negotiable.
 
-[02:14:15] Michael Heiser:  
+[02:14:15] Michael Heiser (recording):  
 If it didn't bother Aquinas, you know, I'll give you another name: C.S. Lewis. Very common name, very familiar across Christian, non-Christian perspectives. He actually wrote a trilogy:
 
-[02:14:27] Richard C. Hoagland:  
+[02:14:27] Richard C. Hoagland (recording):  
 Perelandra, Out of the Silent Planet.
 
-[02:14:28] Michael Heiser:  
+[02:14:28] Michael Heiser (recording):  
 Out of the Silent Planet, That Hideous Strength, where he dealt with this. I mean, this is old stuff that Christian theologians have tackled.
 
-[02:14:34] Art Bell:  
+[02:14:34] Art Bell (recording):  
 Is our-
 
-[02:14:36] Art Bell:  
+[02:14:36] Art Bell (recording):  
 Is our origin negotiable?
 
-[02:14:40] Michael Heiser:  
+[02:14:40] Michael Heiser (recording):  
 Well, theism is not negotiable. Okay, as far as what God did, when He did it, how He did it, the mechanism-these are all the things that, in you know, within the scientific and the philosophical world as we know it now, you know, quantum physics, all these other different views. This is why there is diversity even within the Christian community, on this issue, the non-negotiable is theism, that God created, the mechanism of creation. Some Christians embrace evolution.
 
-[02:15:10] Art Bell:  
+[02:15:10] Art Bell (recording):  
 So that's more the more or less a no, right?
 
-[02:15:13] Michael Heiser:  
+[02:15:13] Michael Heiser (recording):  
 Excuse me again.
 
-[02:15:14] Art Bell:  
+[02:15:14] Art Bell (recording):  
 I mean, it's a non-negotiable.
 
-[02:15:17] Michael Heiser:  
+[02:15:17] Michael Heiser (recording):  
 As far as God,
 
-[02:15:18] Art Bell:  
+[02:15:18] Art Bell (recording):  
 As far as our creation, yes, our creation is concerned, that's not negotiable. So that if we were to go to
 
-[02:15:25] Michael Heiser:  
+[02:15:25] Michael Heiser (recording):  
 The mechanism is negotiable.
 
-[02:15:27] Art Bell:  
+[02:15:27] Art Bell (recording):  
 The mechanism is so. So you think it's how negotiable? Let's see. Let's see how negotiable you think it is. If we went to Mars, and we found out that indeed that it had been populated, and there was substantial, extremely strong evidence that we are Martians, for example, is it that negotiable?
 
-[02:15:49] Michael Heiser:  
+[02:15:49] Michael Heiser (recording):  
 Hey, what does the phrase "we are Martians" mean? That we're common ancestry?
 
-[02:15:52] Art Bell:  
+[02:15:52] Art Bell (recording):  
 It means that we
 
-[02:15:54] Michael Heiser:  
+[02:15:54] Michael Heiser (recording):  
 We both descended from the same creator.
 
-[02:15:56] Art Bell:  
+[02:15:56] Art Bell (recording):  
 No, not necessarily. What it means is that we came from Mars. We came from Mars. Mars was dying
 
-[02:16:04] Michael Heiser:  
+[02:16:04] Michael Heiser (recording):  
 Somehow. You haven't answered the question of how we came from Mars.
 
-[02:16:10] Richard C. Hoagland:  
+[02:16:10] Richard C. Hoagland (recording):  
 Now all you've done with that question, all you've done with that question, is to move the who is the human species back one planet. It's the same question, the mechanism, which has historically been with us. It's just been moved one planet over.
 
-[02:16:24] Art Bell:  
+[02:16:24] Art Bell (recording):  
 Well,
 
-[02:16:25] Richard C. Hoagland:  
+[02:16:25] Richard C. Hoagland (recording):  
 So we had a migration. So we had a California Gold Rush to Earth. That doesn't change the fundamentals. What does change the fundamentals?
 
-[02:16:34] Art Bell:  
+[02:16:34] Art Bell (recording):  
 But it said something about Earth being created.
 
-[02:16:36] Richard C. Hoagland:  
+[02:16:36] Richard C. Hoagland (recording):  
 Yeah, but Earth is an ill-defined term.
 
-[02:16:39] Michael Heiser:  
+[02:16:39] Michael Heiser (recording):  
 And Genesis says that God created everything in the heavenly host. I mean, you have to realize that again. This is not a road that theology has not been down. The laity doesn't realize that because the laity, quite frankly, is complacent. And the negative way of saying that is they're smug. They're theologically smug. And I just think that if this is reality, and again, I'm not omniscient. I don't know if Richard's right. I look at his what he's doing as a credible attempt to try to establish this. You know, I'm not going to compare him. You the people I don't think are credible that you know I've dealt with before, but this is not a road that theology has not been down. And if he's right, this is part of general revelation. It's part of the creation. It's part of what God did, and we need to understand it.
 
-[02:17:30] Richard C. Hoagland:  
+[02:17:30] Richard C. Hoagland (recording):  
 You want to hear something really freaky, gentlemen? When Mike and I planned this, you know, and discussed it, and he finally got the go ahead from the university, I had no idea that the lead story in this month's Atlantic Monthly, which is a main mainstream publication,
 
-[02:17:46] Art Bell:  
+[02:17:46] Art Bell (recording):  
 Indeed,
 
-[02:17:47] Richard C. Hoagland:  
+[02:17:47] Richard C. Hoagland (recording):  
 They bill themselves as the smartest magazine on the rack.
 
-[02:17:49] Art Bell:  
+[02:17:49] Art Bell (recording):  
 Yes,
 
-[02:17:50] Richard C. Hoagland:  
+[02:17:50] Richard C. Hoagland (recording):  
 Is an article by Paul Davies. Now, Mr. Davies, Dr. Davies is professor of natural philosophy at the Australian Centre for Astrobiology at Macquarie University in Sydney. He's written something like 25 books. Anyway, his lead article in the Atlantic Monthly was "ET and God: Could Earthly Religions Survive the Discovery of Life Elsewhere in the Universe?" And what fascinated me by the article, which of course I carefully saved as part of my arsenal when I go up against Mister Ross and others,
 
-[02:18:25] Art Bell:  
+[02:18:25] Art Bell (recording):  
 Yes,
 
-[02:18:25] Richard C. Hoagland:  
+[02:18:25] Richard C. Hoagland (recording):  
 Are the number of mainstream theologians who, as Mike has been saying all night, have grappled with this successfully and want to know.
 
-[02:18:37] Art Bell:  
+[02:18:37] Art Bell (recording):  
 If all of this is true, then Brookings was wrong then and is wrong now, because I don't think that much has changed.
 
-[02:18:46] Michael Heiser:  
+[02:18:46] Michael Heiser (recording):  
 It's a matter of degree. I mean, Brookings it's not an either or. This is the either or fallacy. Either Brookings is right or it's wrong. Why can't the answer be yes? Okay, yeah, there are people who would react the way Brookings does. I mean, that is a no brainer. I mean, it's just they're going to be that way.
 
-[02:19:03] Richard C. Hoagland:  
+[02:19:03] Richard C. Hoagland (recording):  
 Or the question is how much. If the world hasn't changed since 1950, what the heck are we doing here?
 
-[02:19:10] Art Bell:  
+[02:19:10] Art Bell (recording):  
 If you're if you are our government, or you know, it's hard to be that. But if you're somebody very high up in government, and you're reading the Brookings report, and you're considering what your policy is going to be, or in fact, maybe is
 
-[02:19:27] Richard C. Hoagland:  
+[02:19:27] Richard C. Hoagland (recording):  
 Now you're getting close to what I think is the real issue.
 
-[02:19:30] Art Bell:  
+[02:19:30] Art Bell (recording):  
 Well, sure.
 
-[02:19:30] Richard C. Hoagland:  
+[02:19:30] Richard C. Hoagland (recording):  
 I read you that paragraph so that you could all out there listen to the overwhelming political fears inspired by Brookings. They're not concerned about Christians believing this or believing that. They're concerned about fundamentally religious people of many different stripes enacting their beliefs at the ballot box.
 
-[02:19:52] Art Bell:  
+[02:19:52] Art Bell (recording):  
 Let me tell you something, brother. In our Constitution, religion and the state are separated. But in reality, in politics, there is nothing at all separated.
 
-[02:20:03] Richard C. Hoagland:  
+[02:20:03] Richard C. Hoagland (recording):  
 Well, and politicians have to act all the time with religious belief in mind.
 
-[02:20:09] Art Bell:  
+[02:20:09] Art Bell (recording):  
 Oh, you bet.
 
-[02:20:10] Richard C. Hoagland:  
+[02:20:10] Richard C. Hoagland (recording):  
 What Brookings did not forecast, which I found interesting in hindsight, is the rise of the fundamentalist Christian political perspective in the central mainstream American body politic, particularly in the 1980 election?
 
-[02:20:25] Art Bell:  
+[02:20:25] Art Bell (recording):  
 Yeah,
 
-[02:20:26] Richard C. Hoagland:  
+[02:20:26] Richard C. Hoagland (recording):  
 Fundamentalist Christians helped Ronald Reagan get elected.
 
-[02:20:29] Art Bell:  
+[02:20:29] Art Bell (recording):  
 You betcha.
 
-[02:20:30] Richard C. Hoagland:  
+[02:20:30] Richard C. Hoagland (recording):  
 They then helped George Bush get elected.
 
-[02:20:32] Art Bell:  
+[02:20:32] Art Bell (recording):  
 You betcha.
 
-[02:20:33] Richard C. Hoagland:  
+[02:20:33] Richard C. Hoagland (recording):  
 They did not help Bill Clinton get elected.
 
-[02:20:35] Art Bell:  
+[02:20:35] Art Bell (recording):  
 Right.
 
-[02:20:36] Richard C. Hoagland:  
+[02:20:36] Richard C. Hoagland (recording):  
 They were incredibly, shall we say, put off by Mr. Clinton. Part of the backlash, part of the political war that we have, which is called the cultural divide, and people like Bill Bennett is between the state of values as held by that constituency versus what they perceive to be the liberals, the Hollywood left, et cetera, et cetera. You're seeing it again reflected in the last tortured days of the California recall campaign. That divide on cultural values, I have believed for quite a while, is politically what's holding up the train here, and the only way to get past this station is to directly confront it. Show mainstream Christians this is not against their religion, and in fact, it could enhance their religion. But we're not going to know unless we go.
 
-[02:21:30] Art Bell:  
+[02:21:30] Art Bell (recording):  
 So you're going to try and demonstrate this, in essence, to the political powers that be that they need not be afraid of this. It's going to be your goal, right?
 
-[02:21:40] Richard C. Hoagland:  
+[02:21:40] Richard C. Hoagland (recording):  
 That's our goal, and what will be the criteria of success will be if other universities pick up on this conference, if they invite us to take this show on the road to Georgetown, to UCLA, to Podunk, U, and Iowa, wherever we will know we've got something by the tail that the interest of the body politic is bigger than the fear.
 
-[02:22:03] Art Bell:  
+[02:22:03] Art Bell (recording):  
 Well, I certainly agree that is your goal. I'm just thinking though that you're going to run into a brick wall, and you know I could be wrong. It, I could be, but I don't think I.
 
-[02:22:17] Richard C. Hoagland:  
+[02:22:17] Richard C. Hoagland (recording):  
 Hey, you've got a front row seat, my friend.
 
-[02:22:19] Michael Heiser:  
+[02:22:19] Michael Heiser (recording):  
 You know, Art. One of the things you know, Richard has had a lot of experience, like he said with CBN and so on and so forth. But one of the things that I think that Richard took from Roswell, and he's alluded to it tonight, is again being in this environment where you have you know Christians discussing these issues and seeing the openness.
 
-[02:22:41] Richard C. Hoagland:  
+[02:22:41] Richard C. Hoagland (recording):  
 Do you have that email handy from what's his name, Mike?
 
-[02:22:46] Michael Heiser:  
+[02:22:46] Michael Heiser (recording):  
 Which you have to give me the contents.
 
-[02:22:48] Richard C. Hoagland:  
+[02:22:48] Richard C. Hoagland (recording):  
 One of our panelists in Roswell wrote this really affirming post conference email.
 
-[02:22:55] Michael Heiser:  
+[02:22:55] Michael Heiser (recording):  
 Well, that was Chris.
 
-[02:22:56] Richard C. Hoagland:  
+[02:22:56] Richard C. Hoagland (recording):  
 Okay.
 
-[02:22:56] Michael Heiser:  
+[02:22:56] Michael Heiser (recording):  
 Yeah, I bet I have it somewhere.
 
-[02:22:58] Richard C. Hoagland:  
+[02:22:58] Richard C. Hoagland (recording):  
 If you could quickly find it, because that would tell Art a lot about how the straws are blowing in the wind.
 
-[02:23:03] Michael Heiser:  
+[02:23:03] Michael Heiser (recording):  
 Well, I'd like to invite Art to the next one, AOD 2004. I know Art doesn't.
 
-[02:23:08] Art Bell:  
+[02:23:08] Art Bell (recording):  
 You might not
 
-[02:23:08] Michael Heiser:  
+[02:23:08] Michael Heiser (recording):  
 Do too many things, but you're.
 
-[02:23:10] Art Bell:  
+[02:23:10] Art Bell (recording):  
 I don't, but you might not want to have me there because I really do have certain beliefs that
 
-[02:23:16] Michael Heiser:  
+[02:23:16] Michael Heiser (recording):  
 Art. We had Richard Hoagland there. Let that sink in. You know, and along those lines, what we wanted to show.
 
-[02:23:27] Richard C. Hoagland:  
+[02:23:27] Richard C. Hoagland (recording):  
 The only ungodly thing, Art, is they made me get up at seven o'clock Sunday morning. As I said, I've never been anywhere on a Sunday morning talking about God for many years.
 
-[02:23:37] Michael Heiser:  
+[02:23:37] Michael Heiser (recording):  
 Well, we wanted to show. Look, it's not the Christians who are who have this interest that are shutting the you know the non you know Christians out or the non you know evangelicals or whatever label you want. It's it usually works the other way around. I mean, we don't get invited to a lot of things. I've said before on the air, and I'll say it again because and I'll stand by it. Coast to Coast is one of the few shows that even have me on. Hey, it is the other side that tends to be close-minded, and I appreciated what Richard said earlier about there is a significant section of Christianity that's used to thinking cosmically, you know, the big picture kind of thing. That's the so I would I'm inviting you right now, Art. I mean, come to 2004, be a spectator, be a speaker. I think you'll be surprised.
 
-[02:24:26] Art Bell:  
+[02:24:26] Art Bell (recording):  
 But I'm telling you that even though this and we covered this earlier, it's a very open-minded audience, probably ten twenty times more open-minded than the average audience for you know a talk radio program. But even this audience has a high percentage of people who would just utterly. I can't even. If you could sit in my seat and read the emails, you would know these people believe what you're discussing is absolutely the work of the devil.
 
-[02:24:58] Richard C. Hoagland:  
+[02:24:58] Richard C. Hoagland (recording):  
 That's why we're devoting three hours to an interchange, questions and answers, panelists responding. I think a lot of that that you see in your email, Art, if I may be so bold,
 
-[02:25:08] Art Bell:  
+[02:25:08] Art Bell (recording):  
 From this open-minded audience,
 
-[02:25:10] Richard C. Hoagland:  
+[02:25:10] Richard C. Hoagland (recording):  
 Is from the perspective of frustration. There's a conversation they have not been even invited to join, and what we're trying to do is invite people to join a crucial conversation, which I think is the imperative of the entire species. It's got to be thrashed out. It has to be thrashed out before we know before officialdom deigns to tell us, and the upside could be that if we get a groundswell going here of people who are thinking on their feet about these cosmological and theological issues, and we can create a political visibility for that, it could help advance the day when they'll finally get around to telling us.
 
-[02:25:50] Art Bell:  
+[02:25:50] Art Bell (recording):  
 These people would say to you, though, I don't go anywhere to negotiate my faith.
 
-[02:25:57] Richard C. Hoagland:  
+[02:25:57] Richard C. Hoagland (recording):  
 But no one's asking anyone to negotiate their faith. I don't think they need to go any further than their Bible.
 
-[02:26:02] Art Bell:  
+[02:26:02] Art Bell (recording):  
 I understand. I'm just telling you how hard a mission you have in front of you. Not that you're not used to hard.
 
-[02:26:11] Michael Heiser:  
+[02:26:11] Michael Heiser (recording):  
 Richard's used to uphill battles.
 
-[02:26:14] Richard C. Hoagland:  
+[02:26:14] Richard C. Hoagland (recording):  
 That's been thrown at us for the questions we have raised.
 
-[02:26:19] Art Bell:  
+[02:26:19] Art Bell (recording):  
 Yes,
 
-[02:26:19] Richard C. Hoagland:  
+[02:26:19] Richard C. Hoagland (recording):  
 It's time we raise serious questions, so we get serious answers from serious people.
 
-[02:26:25] Art Bell:  
+[02:26:25] Art Bell (recording):  
 Well, one thing it will not be is boring. I guarantee you that.
 
-[02:26:30] Richard C. Hoagland:  
+[02:26:30] Richard C. Hoagland (recording):  
 Well, I am preparing a special paper. I've never done this before in this because I've never had. It has not been the time for the critical mass that I think we've now achieved.
 
-[02:26:39] Art Bell:  
+[02:26:39] Art Bell (recording):  
 Yes.
 
-[02:26:40] Richard C. Hoagland:  
+[02:26:40] Richard C. Hoagland (recording):  
 So I have titled my talk very provocatively. For certain people, the Gods of Cydonia, knowing that I see you didn't look at my page, and we shall go from there.
 
-[02:26:54] Art Bell:  
+[02:26:54] Art Bell (recording):  
 The Gods of Cydonia,
 
-[02:26:56] Michael Heiser:  
+[02:26:56] Michael Heiser (recording):  
 And that is an updated title too. The last couple of weeks.
 
-[02:27:01] Art Bell:  
+[02:27:01] Art Bell (recording):  
 You just threw that in to totally plaster somebody. Oh my! Well, all right. It has been a pleasure having you both on. All right, you two. Good night.
 
-[02:27:12] Michael Heiser:  
+[02:27:12] Michael Heiser (recording):  
 Good night.
 
-[02:27:13] Richard C. Hoagland:  
+[02:27:13] Richard C. Hoagland (recording):  
 Good night, Mr. Bell.
 
-[02:27:14] Michael Heiser:  
+[02:27:14] Michael Heiser (recording):  
 Thank you, Art.
 
-[02:27:15] Art Bell:  
+[02:27:15] Art Bell (recording):  
 Yes. Good night. Well, what an intriguing, intriguing night, and a little taste of what I guess they're going to try to do. It's probably the question to be answered, and that is, of course, how the religious world-not just the Christians, but the entire religious world-would handle the news of, and I mean the hard news of an ET presence, and perhaps something even a little further that has to do with our roots and our beginnings, and all of that. Indeed, and a very non-trivial question.
