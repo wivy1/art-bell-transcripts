@@ -73,7 +73,7 @@ All right.
 Mankind is warned to prepare for discovery of life in space. Brookings Institution report says Earth civilization might topple if faced by a race of superior beings.
 
 [00:08:51] Richard C. Hoagland:  
-Dateline Washington, December fourteenth, UPI. Discovery of life on other worlds could cause Earth civilization to collapse. a federal report said today, and then there is about eight or nine column inches, including a very telling paragraph. Evidence of such existence, quote, might also be found in artifacts left on the moon or other planets. And the report said, so this is up now in living black and white, including next to it. There's an ad for men's Santa socks, one dollar, merriest one dollar Christmas gift in town. This this is hearkening back to the good old days, the 1960s.
+Dateline Washington, December fourteenth, UPI. Discovery of life on other worlds could cause Earth civilization to collapse. a federal report said today, and then there is about eight or nine column inches, including a very telling paragraph. Evidence of such existence, quote, "might also be found in artifacts left on the moon or other planets," it, the report said. So this is up now in living black and white, including next to it. There's an ad for men's Santa socks, one dollar, merriest one dollar Christmas gift in town. This this is hearkening back to the good old days, the 1960s.
 
 [00:09:37] Art Bell:  
 So let's get this straight. There was a story in 1960, New
