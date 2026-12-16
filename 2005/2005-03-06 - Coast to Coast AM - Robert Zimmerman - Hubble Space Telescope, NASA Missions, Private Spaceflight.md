@@ -803,7 +803,7 @@ I know they've come a very long way, more than the American people know. I'm fri
 Oh well, you know, you actually might have more information than me. I do know this that they're serious and they're not alone in this. You know, I've seen in looked into Elon Musk's Falcon rocket. This is the guy who did PayPal and sold it to eBay for billion plus, and he's now going into the rocket industry. And in the next year, he wants to capture the rocket industry back from the Russians.
 
 [00:53:46] Art Bell:  
-Then there's Gene Myers, Space Island Group.
+Then there's Gene Meyers, Space Island Group.
 
 [00:53:49] Robert Zimmerman:  
 Yes,
