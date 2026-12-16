@@ -214,7 +214,7 @@ You know, the the thing that made me wonder about it is describing that it left 
 [00:23:50] Art Bell:  
 Well, it would be it would be kind of thing you'd write. Yeah. Alarming rate. All right, Bryce, stand by because here is what we ran for so long here on the network, actually, I think it was about a three-week run in advertising the beginning of Dark Skies. Listen,
 
-[00:24:06] Unknown Speaker 1:  
+[00:24:06] Unknown Speaker 1 (recording):  
 Okay, you want to know the truth, not the lies the government's been feeding us. I know this is gonna sound crazy, but look, I've said too much. Who knows who's listening in? We need to talk. All right, we're on a secured line. Now, 50 years ago, a UFO crashed in the desert of New Mexico, and since that day, every major moment in human history has been influenced. It sounds crazy. Look around you. They're walking among us everywhere. Call them aliens. Call them anything you like. Just don't ignore this warning. On Saturday, September 21st, NBC will expose the world to the truth with its new series, Dark Skies. I know you think it's just a TV show, but it's the only way to get the word out. The government's tried to suppress this, but on Saturday, September 21st, NBC opens this top-secret file on Dark Skies. It's the truth, disguised as a television program. Okay, that's Dark Skies. Saturday, September 21st, NBC. Oh yeah, there's one more thing. Hey, I thought this was a secure.
 
 [00:25:06] Art Bell:  
