@@ -291,7 +291,7 @@ The downtown. This is KDWN, Las Vegas.
 [00:34:09] Shawn Anderson:  
 AP Network News. I'm Shawn Anderson. President Clinton has returned to the U.S. from his eight-day, six-nation European trip. His last stop was in Geneva, where he had extended talks with Syrian President Hafez Assad. Assad says he's offering Israel what he calls normal, peaceful relations in exchange for land. President Clinton is praising Assad for his overture.
 
-[00:34:32] Bill Clinton:  
+[00:34:32] Bill Clinton (recording):  
 Crucial decisions will have to be made by Syria and Israel if this common objective is to be achieved.
 
 That is why President Assad has called for a peace of the brave, and it is why I join him now in endorsing that appeal.
