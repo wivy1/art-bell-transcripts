@@ -2441,10 +2441,10 @@ Yes, and Mr. Dean, I have seen a lot of your stuff on TV, and as just you're a v
 Okay, all right, thank you. The four species, Robert.
 
 [02:22:09] Robert O. Dean:  
-Yeah, well, the four different groups that they knew about when they published the assessment in 1964, was all four of them were humanoid, but one of the four was totally human, and that was the thing that bothered the generals and the admirals more than anything else. They had seen them. They had gotten out of their ships and they had talked to people. They had invited people aboard for a ride. They even had photographs of some of them. These guys were so human that they could sit next to you in a theater or a restaurant, and you
+Yeah, well, the four different groups that they knew about when they published the assessment in 1964, was all four of them were humanoid, but one of the four was totally human, and that was the thing that bothered the generals and the admirals more than anything else. They had seen them. They had gotten out of their ships and they had talked to people. They had invited people aboard for a ride. They even had photographs of some of them. These guys were so human that they could sit next to you in a theater or a restaurant.
 
 [02:22:41] Art Bell:  
-Wouldn't know.
+And you wouldn't know.
 
 [02:22:41] Robert O. Dean:  
 You wouldn't know the difference, and that bothered the military guys because you know, being primarily paranoid as we were all trained to be, the idea that somebody could from another planet could be walking up and down the halls of SHAPE, or walking up and down the halls of the Pentagon, that blew them out of the water. This one group looked totally like we are, and I think that's the group, in my opinion, that's probably involved in trying to keep us alive. I think that group is the group that would like to kind of make us, at least hopefully, see us survive. What was the other question?
