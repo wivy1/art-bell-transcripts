@@ -158,7 +158,13 @@ It isn't.
 Well, no. Well,
 
 [00:20:14] Whitley Strieber:  
-It's easy stuff. If we all did it, if Blair, Bush, the president, the I don't know what's happening in France right now. I think the prime minister just got arrested. So say the president of France, Berlusconi, the chancellor of Germany, Putin, and if they all got together, what all stood up and said, do these ten things voluntarily, everybody.
+It's easy stuff. If we all did it, if Blair, Bush, the president, the I don't know what's happening in France right now. I think the prime minister just got arrested. So say the president of France, Berlusconi, the chancellor of Germany, Putin.
+
+[00:20:34] Art Bell:  
+And if they all got together, what?
+
+[00:20:35] Whitley Strieber:  
+If they all stood up and said, "Do these ten things voluntarily, everybody."
 
 [00:20:42] Art Bell:  
 Yes,
