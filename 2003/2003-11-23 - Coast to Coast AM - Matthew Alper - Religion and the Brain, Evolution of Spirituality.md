@@ -1462,7 +1462,7 @@ No, hold on, Matthew. Hold on. I have interviewed, and the U.S. government had a
 Yeah, and they canceled it because they got no results from it.
 
 [02:20:32] Art Bell:  
-Wouldn't you say 20 years would be a while to be at it if you had no results? I don't.
+Wouldn't you say 20 years would be a while to be at it if you had no results? I don't know.
 
 [02:20:36] Matthew Alper:  
 Well, wouldn't you say? Wouldn't you say if they had? Wouldn't you say if they had any results, it would have gone now 30 or 40 years? Well, why would they? Why would they cancel a program like that that would have any results? If there's a chance.
