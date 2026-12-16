@@ -47,13 +47,7 @@ Yeah,
 Yeah. So you went obviously bounded out of bed. I'm sure. Were you in bed at that point?
 
 [00:04:06] Jesse Marcel Jr.:  
-Oh yeah, it
-
-[00:04:07] Art Bell:  
-Must
-
-[00:04:07] Jesse Marcel Jr.:  
-Been one or two o'clock in the morning, and certainly very late. I've been asleep for several hours.
+Oh yeah, it must have been one or two o'clock in the morning, and certainly very late. I've been asleep for several hours.
 
 [00:04:13] Art Bell:  
 Oh, so no doubt you bounded out of bed and went to take a look at what was downstairs. What had he done? Just
