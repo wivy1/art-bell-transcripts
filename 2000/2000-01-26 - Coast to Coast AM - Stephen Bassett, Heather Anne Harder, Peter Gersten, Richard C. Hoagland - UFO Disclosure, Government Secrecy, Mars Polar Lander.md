@@ -2216,10 +2216,10 @@ In the next few weeks, we're going to lay out what we think has been the scenari
 All right, east of the Rockies, you're on the air with Richard C. Hoagland. Hello,
 
 [02:57:05] Caller 6 (John Vincent Sanders):  
-Yeah, hi, Art. I'm calling from New York, listening to WPHT in Philadelphia.
+Yeah, hi, Art. I'm calling from New York, listening to WPHT.
 
 [02:57:08] Art Bell:  
-Yes,
+In Philadelphia, yes.
 
 [02:57:09] Caller 6 (John Vincent Sanders):  
 Yes, sir. Richard, it's great pleasure to speak with you again. This is John Vincent Sanders.
