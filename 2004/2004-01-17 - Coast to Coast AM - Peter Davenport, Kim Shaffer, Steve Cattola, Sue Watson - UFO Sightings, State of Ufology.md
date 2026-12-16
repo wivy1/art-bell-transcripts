@@ -1911,37 +1911,37 @@ Well, based on the laws of physics that we know today, of course, a hundred year
 [02:44:19] Art Bell:  
 Well, I'll say not. I mean, I'll say it again. I think that history, somewhere down the line, a few hundred years, will look back at say 1900 and say there must have been an obelisk somewhere there. Someone went and touched something because that hundred years was just out of control. Either that, or it'll just keep going like it is now. West of the Rockies, you're on the air with Peter Davenport. Not a lot of time. Hello.
 
-[02:44:44] Caller 9 (Danielle):  
+[02:44:44] Caller 9 (Danielle, Lady of Knik):  
 Well, hey, Art, save dessert for last. Long time. This is Danielle, Lady of Knik.
 
 [02:44:51] Art Bell:  
 Yes.
 
-[02:44:51] Caller 9 (Danielle):  
+[02:44:51] Caller 9 (Danielle, Lady of Knik):  
 And Mr. Davenport, I'd like to make a couple of feedback to you and then ask you a question.
 
 [02:44:58] Peter Davenport:  
 Oh, please do.
 
-[02:44:59] Caller 9 (Danielle):  
+[02:44:59] Caller 9 (Danielle, Lady of Knik):  
 Okay, first of all, on the subject of soul, when God made the animals, He called them forth. But when He made man, it was in His image, and He breathed it.
 
 [02:45:08] Peter Davenport:  
 Okay,
 
-[02:45:09] Caller 9 (Danielle):  
+[02:45:09] Caller 9 (Danielle, Lady of Knik):  
 The breath of God is soul. Number one.
 
 [02:45:11] Peter Davenport:  
 Okay.
 
-[02:45:11] Caller 9 (Danielle):  
+[02:45:11] Caller 9 (Danielle, Lady of Knik):  
 Number two. As for Mars, I think where the Hebrews talk about, like the angels left their dwelling place, and Mars represents the planet of war. Maybe. What I want to ask you is this: I've noticed like, on the anniversary of Waco this year, on April the 19th. Okay, it starts February the 28th. It goes to April the 19th, and we have had like on the seventh anniversary, they had that earthquake in Seattle. Starbucks went in, and this April the nineteenth is going to be the tenth anniversary. In '97, we had Hale-Bopp. Hale-Bopp's a messenger, of precursor of coming events, and from '97 to three years, we had 2001, right? We had the World Trade Towers, and then now we've gone to where we're going into this anniversary.
 
 [02:46:10] Art Bell:  
 Okay, not a lot of time, so your overall.
 
-[02:46:12] Caller 9 (Danielle):  
+[02:46:12] Caller 9 (Danielle, Lady of Knik):  
 Okay, so my question is: with these dates, have you noticed any kind of increase of reports?
 
 [02:46:18] Art Bell:  
