@@ -652,7 +652,7 @@ They have to maintain control.
 And you think they will not do that?
 
 [01:15:51] Emily Lau Wai-hing:  
-I would not do what?
+Will not do what?
 
 [01:15:52] Art Bell:  
 Open the borders.
