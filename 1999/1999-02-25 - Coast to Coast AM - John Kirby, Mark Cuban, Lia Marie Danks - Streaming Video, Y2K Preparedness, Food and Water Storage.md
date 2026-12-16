@@ -109,7 +109,7 @@ Okay, about three years ago, a professor at the college in the town that I live,
 Oh yes,
 
 [00:11:28] Lia Marie Danks:  
-When it was you know very early on. And I studied history for about 35 years. It's kind of the link that Gary and I found. He's a doctor of history. And you know, when you do that, you start seeing larger the larger picture, and how down through the centuries humanity's always gone right up to the edge, and fallen over sometimes. And so, when I saw what Ed Yourdon was showing in this, the possibilities, I began to be concerned, but at that time, this was nearly three years ago. Nobody else was concerned.
+When it was you know very early on. And I studied history for about 35 years. It's kind of the link that Gary and I found. He's a doctor of history. And you know, when you do that, you start seeing the larger picture, and how down through the centuries humanity's always gone right up to the edge, and fallen over sometimes. And so, when I saw what Ed Yourdon was showing in this, the possibilities, I began to be concerned, but at that time, this was nearly three years ago. Nobody else was concerned.
 
 [00:12:05] Art Bell:  
 Well, all right. I've had Ed Yourdon on, and I asked him the same scale question that I just asked you, and he said, " Well, if Gary is a nine, then I forget what he said. I'm about a seven or something like that." And so, again, asking you just on your own personal knowledge, where are you in that scale?
@@ -1543,7 +1543,7 @@ Do you cover the subject of weapons in your?
 Actually, I chickened out on that one.
 
 [01:23:50] Art Bell:  
-Did you? I don't. I don't blame you. I really don't blame you.
+Did you? I don't blame you. I really don't blame you.
 
 [01:23:53] Lia Marie Danks:  
 Yeah, I covers personal safety for people who want to, you know, do the nonviolent attitude aspect, but I did not go into weapons because I figured that people who are going to do weapons already know pretty much about them.
@@ -2295,7 +2295,7 @@ Good morning, everybody. Lia Danks is here. And this, of course, is Neil Diamond
 Yes.
 
 [01:59:54] Art Bell:  
-Here's a fax, and you know I probably shouldn't read this, but I'm going to read it anyway, because it says a lot, and because I guess I'm getting to the point in my career where I don't give a damn anymore. But here it is. It says Art Bell. Here's my input on the Y2K situation. You have stored food and I don't. My kids are hungry. I must warn you: don't sleep. Catch my drift. Signed, anonymous.
+Here's a fax, and you know I probably shouldn't read this, but I'm going to read it anyway, because it says a lot, and because I guess I'm getting to the point in my career where I don't give a damn anymore. But here it is. It says, "Art Bell. Here's my input on the Y2K situation. You have stored food and I don't. My kids are hungry. I must warn you: don't sleep. Catch my drift." Signed, anonymous.
 
 [02:00:29] Lia Marie Danks:  
 You want me to comment on that, right?
