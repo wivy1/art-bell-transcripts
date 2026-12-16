@@ -2223,7 +2223,7 @@ Hey, how's it going, Art?
 It's going real well.
 
 [03:03:22] Caller 31 (Nate):  
-Marvellous, simply marvellous. Oh, the name's Nate. Most people just call me Rumblestrips MacGyver, but I have an interesting couple stories for you if you get a minute.
+Marvellous, simply marvellous. Oh, the name's Nate. Most people just call me Rumble Strips MacGyver, but I have an interesting couple stories for you if you get a minute.
 
 [03:03:31] Art Bell:  
 I do.
