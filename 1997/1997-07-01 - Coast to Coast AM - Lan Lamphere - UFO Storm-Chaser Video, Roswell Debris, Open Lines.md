@@ -473,7 +473,7 @@ That's right.
 I think I get the picture. Thank you very much, eyelash bugs. I really don't want to see an eyelash bug. I'm sure they exist, just as in high school, you recall in biology, you looked at pond scum, or even water that comes from the tap, and the things that crawl in there, available to be seen under a common microscope. You don't want to see, because after you do, you don't want to drink water. So it's better not to see them. They are there, though. Should we try to talk to them? East of the Rockies, you're on the air. Hi.
 
 [00:29:12] Caller 7 (Kent):  
-Hi, Art. This is Kent from McKinney, Iowa. I was just wondering. Any more information on Mel's hole? Have you ever heard anything more about it?
+Hi, Art. This is Kent from Ankeny, Iowa. I was just wondering. Any more information on Mel's hole? Have you ever heard anything more about it?
 
 [00:29:21] Art Bell:  
 Not particularly. And people ask me that all the time. Strange Universe reran the show on it here the other day. Yeah. And no, as far as I know, Mel is sipping martinis somewhere in Australia. Oh, I'll be having fun. Probably.
