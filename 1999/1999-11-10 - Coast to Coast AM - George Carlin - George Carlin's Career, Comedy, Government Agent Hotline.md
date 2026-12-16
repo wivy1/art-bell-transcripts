@@ -1826,10 +1826,10 @@ I'm now 62. I'll be 63 in May.
 You know, I have the world's experts at longevity on the program, doctors, and they are telling me honestly, if you can hang on for another thirty years, there's every probability we can give you immortality.
 
 [01:58:37] George Carlin:  
-Well, I know about some of those projections. I don't know them in such a detailed fashion as I'm sure you do. But you're kind of
+Well, I know about some of those projections. I don't know them in such a detailed fashion as I'm sure you do.
 
 [01:58:44] Art Bell:  
-On the edge here.
+But you're kind of on the edge here.
 
 [01:58:45] George Carlin:  
 It's funny that you say thirty years because I have predicted for myself to live to ninety-four.
