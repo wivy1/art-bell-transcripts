@@ -1087,11 +1087,8 @@ Oh yes.
 [01:17:18] Dean Radin:  
 Because you know, you're like holding an impossible object, and I had tried and I was- wasn't able to do it. And I'm going back on the plane, going home, and I'm trying to bend a spoon. And suddenly I get a moment of horror, which made me understand something about what's going on here. The horror was, I'm trying to bend a spoon in my hand. If I'm successful, does that mean that the wing of the plane is going to fall off?
 
-[01:17:43] Art Bell:  
-No,
-
 [01:17:45] Dean Radin:  
-I don't know anything about what just happened.
+No, I don't know anything about what just happened.
 
 [01:17:47] Art Bell:  
 Yes.
