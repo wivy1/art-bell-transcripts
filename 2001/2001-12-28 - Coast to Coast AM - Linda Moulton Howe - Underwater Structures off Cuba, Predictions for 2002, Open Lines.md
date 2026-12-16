@@ -26,7 +26,7 @@ And if you go to my website `earthfiles.com` right now, the top headline and als
 Right.
 
 [00:04:03] Linda Moulton Howe:  
-This is the first time that I've had a chance to see one of her original Explorar side scan, and you have to admit when you look at it that you're looking at a lot of 90-degree angles in what look like structures. So that is there,
+This is the first time that I've had a chance to see one of her original EXPLORAMAR side scan, and you have to admit when you look at it that you're looking at a lot of 90-degree angles in what look like structures. So that is there,
 
 [00:04:22] Art Bell:  
 And that is your own assessment?
@@ -65,7 +65,7 @@ Yes. Yes. Actually, Cuban television now broadcasting. They are showing and desc
 Now, do they have videotape from you to show?
 
 [00:09:09] Paulina Zelitsky:  
-Last one or data, videotape and one or data. Yes, it's a type scanner of high resolution, like video, but made acoustically.
+Plus sonar data. Videotape and sonar data. Yes, it's a side-scan sonar of high resolution, like video, but made acoustically.
 
 [00:09:19] Linda Moulton Howe:  
 But have you then released some of that July 2001 videotape for broadcast?
