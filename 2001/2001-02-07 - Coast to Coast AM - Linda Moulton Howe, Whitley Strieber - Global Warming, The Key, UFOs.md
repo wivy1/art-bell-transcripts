@@ -448,7 +448,13 @@ Yeah, I do, but I'm not completely sure exactly who he is.
 He's just written a book on near-death experiences, and doctors like this doctor know about NDEs. He's documented children, he's got tapes, he's got all kinds of things. And he said, this mainstream doctor said to me earlier today, we're going to be able to talk to the dead.
 
 [00:55:15] Whitley Strieber:  
-Well, that would dovetail with what this man said to me. Now, incidentally, the book is not available in stores. I need to make sure people understand that you can't go out and buy it in a store. It is available in two ways over my website, `unknowncountry.com`, or by calling 1-800-898-0284. $19.95 plus $4 shipping and handling. Why isn't it in the bookstores? I published it myself under Walker & Collier, my company, and I did that because every editor I took it to had things that he wanted to change in the man's conversation. Change, and I can't.
+Well, that would dovetail with what this man said to me. Now, incidentally, the book is not available in stores. I need to make sure people understand that you can't go out and buy it in a store. It is available in two ways over my website, `unknowncountry.com`, or by calling 1-800-898-0284. $19.95 plus $4 shipping and handling.
+
+[00:55:40] Art Bell:  
+Why isn't it in the bookstores?
+
+[00:55:43] Whitley Strieber:  
+I published it myself under Walker & Collier, my company, and I did that because every editor I took it to had things that he wanted to change in the man's conversation. Change, and I can't.
 
 [00:55:58] Art Bell:  
 Well, this is not. You've written novels. This is not a novel.
