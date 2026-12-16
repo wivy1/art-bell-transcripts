@@ -609,7 +609,7 @@ Right.
 So the other thing that he did after talking to him, he called someone he knew at a major observatory, and if this man said he confirmed it, then nobody would question it. And he did that. So he woke up the next morning, you know, having some immortality. A comet named after him.
 
 [01:05:12] Art Bell:  
-A comet named after- big, big deal.
+A comet named after him. Big, big deal.
 
 [01:05:14] Earl Crockett:  
 So what we're saying about this orbit that right now is that if this comet- when this comet could react with the solar capacitor in such a way to grow a large plasma tail, which would slow it down. If it slows down, it will change the orbit. In other words, is the orbit being predicted now, or on a straight speed basis, come in and go out at a certain orbit? But if it slows down, it'll bend back in. Now we don't know. Nobody knows. Nobody, even NASA knows, how it's going to react.
