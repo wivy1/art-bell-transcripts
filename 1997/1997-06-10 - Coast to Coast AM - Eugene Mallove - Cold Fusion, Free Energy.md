@@ -235,55 +235,55 @@ You're all familiar, I presume, with Joyce Riley. Joyce Riley is a nurse who's b
 
 Now, I want her now to tell you exactly what occurred between her and Michael Reagan. Michael Reagan contacted you, Joyce.
 
-[00:43:45] Joyce Riley:  
+[00:43:45] Joyce Riley (recording):  
 I was with him at the National Association of Radio Talk Show Host Convention in Houston. I was there, present there.
 
-[00:43:51] Art Bell:  
+[00:43:51] Art Bell (recording):  
 Right.
 
-[00:43:52] Joyce Riley:  
+[00:43:52] Joyce Riley (recording):  
 I handed him a news release that said biological weapons used in the Persian Gulf. The disease is communicable.
 
-[00:43:59] Art Bell:  
+[00:43:59] Art Bell (recording):  
 Right.
 
-[00:44:00] Joyce Riley:  
+[00:44:00] Joyce Riley (recording):  
 I handed that to him when we were having our picture taken, and I simply said, "Our troops are not just sick; they're dying, Michael." And I need to get this word out. I need America to know about this.
 
-[00:44:11] Art Bell:  
+[00:44:11] Art Bell (recording):  
 Uh-huh.
 
-[00:44:11] Joyce Riley:  
+[00:44:11] Joyce Riley (recording):  
 And he said, "That's horrendous. You mean communic? It's a communicable disease." And I said yes. You mean these men are really sick? This is really that bad? I said yes, it is. And he said, "Well, I want to have this on my show." I said, "Certainly, no problem." He said, "Will you be on my show?" And I said, "Yes." So his producer called me the next day or two days later and asked me to fax the hard copies of the documents supporting what I said.
 
-[00:44:35] Art Bell:  
+[00:44:35] Art Bell (recording):  
 In other words, Michael Reagan wanted proof what you were saying really was true before he was going to put you on the air.
 
-[00:44:40] Joyce Riley:  
+[00:44:40] Joyce Riley (recording):  
 That's correct.
 
-[00:44:41] Art Bell:  
+[00:44:41] Art Bell (recording):  
 Okay, so you faxed documents.
 
-[00:44:43] Joyce Riley:  
+[00:44:43] Joyce Riley (recording):  
 That's correct. I faxed about thirty pages to him, to which they were very comfortable with the information, and his producer called me back to schedule a time and asked me, "I just have one question for you: How far back does this trading with Saddam Hussein go in the sharing of biological weapons? And I said 1982, and she said, "Well, I guess you know that we can't have you on the show since it goes into the Reagan administration." And I was shocked, and I said, "But the issue is so much more important than who was in power at the time. The issue is we've got sick Gulf War veterans." Well, subsequent to that time, of course, I have not been invited on the show. However, he did recently have on a man named Michael Fumento. Michael Fumento has written an article for Reason Magazine and the American Spectator called "Gulf Lore Syndrome," saying that the disease is not real. This is all hysteria, and that this is a big joke by the media played on the Gulf War veterans.
 
-[00:45:48] Art Bell:  
+[00:45:48] Art Bell (recording):  
 Oh my God!
 
-[00:45:49] Joyce Riley:  
+[00:45:49] Joyce Riley (recording):  
 That these men are not sick, and if they would just get a life and a psychiatrist, they would understand that they have a mental problem, not an illness.
 
-[00:45:57] Art Bell:  
+[00:45:57] Art Bell (recording):  
 And Michael Reagan had that person on.
 
-[00:45:59] Joyce Riley:  
+[00:45:59] Joyce Riley (recording):  
 Yes, he did.
 
-[00:46:00] Art Bell:  
+[00:46:00] Art Bell (recording):  
 And Michael Reagan told Michael Reagan's producer told you they would not have you on the moment they discovered it went back to the Reagan administration days.
 
-[00:46:07] Joyce Riley:  
+[00:46:07] Joyce Riley (recording):  
 Absolutely correct. That's correct. Now the interesting thing is, and I quote a book called The Killing Winds: Since the Reagan administration took office in 1980, budgets for both biological and chemical weapons skyrocketed. Now understand they were illegal at that time in 1969, so that in 1980 we shouldn't have been doing this. Our budget in 1969 for biological and chemical weapons was $19.4 million. When Reagan was in power in 1987, our defense warfare budget was $71.2 million. That was for a so-called defensive program. So I think the issue is that we did the majority of our buildup and trading with all of these unstable third-world countries during that time. And I think that's the issue. You know, my statement to Mr. Reagan is, I respect you. I respect your program. I have no problem with him personally, other than it's about time that we get past the issue of who did what to whom and treat these Gulf War veterans. They're dying. They're sick. They're having deformed children, and all the while being told they have a mental problem. We've got to forget everything else and realize this is a national military genocide. And I don't know how much more plainly to say it.
 
 [00:47:35] Art Bell:  
