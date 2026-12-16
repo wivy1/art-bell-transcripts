@@ -268,7 +268,7 @@ Good evening, everybody. You're listening to Area 2000. I'm Art Bell, and now Do
 He is a full-time, self-employed aviation and science writer since 1969, with 20 books, hundreds of magazine articles published on American and European aviation history, sporting aviation, space, and science. And Don Berliner comes to us from Alexandria, Virginia. So to the state of Virginia we go, Mr. Berliner. Good evening.
 
 [00:27:04] Don Berliner:  
-Ah, good evening, Kiyo.
+Ah, good evening to you, Art.
 
 [00:27:06] Art Bell:  
 Ah, welcome to the program. I this is all the information that I have on you, but I guess you wrote Crash at Corona, correct?
@@ -1483,7 +1483,7 @@ I don't know anything about it.
 All right, Don. It has been a very good interview, and again, I enjoy your caution on all of these things, and I share it. Is there anything you'd like to tell everybody out there? Do you have any con, for example? Do you want to be contacted by anybody for any reason?
 
 [01:46:07] Don Berliner:  
-Well, if people want to contact the things for you if they're- if they're interested in what we're up to and like to participate in any way, they're welcome to write to us at post office box 277 Mount Rainier, Maryland. That's R A I N I E R, Maryland. 20712, and we'll send you information, and go from there.
+Well, if people want to contact the FUFOR if they're- if they're interested in what we're up to and like to participate in any way, they're welcome to write to us at post office box 277 Mount Rainier, Maryland. That's R A I N I E R, Maryland. 20712, and we'll send you information, and go from there.
 
 [01:46:38] Art Bell:  
 All right, lots of people left on the lines, but not lots of time. So Don, I'm going to simply say thank you. Thank you very much for the interview, and I'm not going to have a chance to get your fax number off the air here. Somebody else steps right in, but I will contact you, Don, and get your fax number. I'd be glad to send you this Associated Press story.
