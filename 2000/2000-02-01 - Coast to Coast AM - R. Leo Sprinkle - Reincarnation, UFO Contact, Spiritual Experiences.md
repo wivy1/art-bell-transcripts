@@ -1333,7 +1333,7 @@ They came down to visit Washington to speak with our government because they don
 Are you sure of that?
 
 [02:06:01] Caller 7 (Rob):  
-It was on the news. On it was on KFWN News ninety eight when they went to the Washington D.C.
+It was on the news. On it was on KFWB News 98 when they went to the Washington D.C.
 
 [02:06:07] Unknown Speaker 8:  
 Boy,
