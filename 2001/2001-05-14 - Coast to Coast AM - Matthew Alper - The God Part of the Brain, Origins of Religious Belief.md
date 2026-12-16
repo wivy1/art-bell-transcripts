@@ -964,8 +964,11 @@ Well, if you're an when you're one or the other, but it's hard to be both.
 [01:53:43] Caller 5 (Margaret):  
 No, in point of fact, it's not. I'm an atheist because I don't think there is a God. I'm an agnostic because I recognize there's a chance I'm wrong. I'm just being honest about it.
 
-[01:53:59] Art Bell:  
-Then I don't think I'm wrong. Then I think you're an agnostic by definition.
+[01:53:59] Matthew Alper:  
+Then I don't think I'm wrong.
+
+[01:54:00] Art Bell:  
+Then I think you're an agnostic by definition.
 
 [01:54:02] Caller 5 (Margaret):  
 And I think I'm an atheist by definition, and an agnostic by definition.
