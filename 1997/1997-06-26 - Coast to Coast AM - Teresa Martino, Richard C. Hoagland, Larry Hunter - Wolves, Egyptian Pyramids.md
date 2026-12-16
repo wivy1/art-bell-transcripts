@@ -1988,7 +1988,13 @@ And I should FedEx delivery to me, and I will scan them and get them to Keith. S
 Seventeen, he said.
 
 [02:43:09] Richard C. Hoagland:  
-Yeah, walked in the door and called me and said, I'm back. And then he told me what he had done with the general, with the police, with his editor friend of this major Cairo newspaper. And I knew that it was going to hit the fan this morning. And so we had to get it on the air before exactly.
+Yeah, walked in the door and called me and said, I'm back. And then he told me what he had done with the general, with the police, with his editor friend of this major Cairo newspaper. And I knew that it was going to hit the fan this morning.
+
+[02:43:24] Art Bell:  
+And so we had to get it on the air before…
+
+[02:43:26] Richard C. Hoagland:  
+Exactly.
 
 [02:43:27] Art Bell:  
 Yeah.
@@ -2081,7 +2087,10 @@ Well, let's just say this.
 Well, I know you may want to, but I've got a lot on the line.
 
 [02:48:58] Art Bell:  
-All right, Larry. Let me just. It's my job to ask. Well, but it's mine to be doing a perfectly good job of asking.
+All right, Larry. Let me just. It's my job to ask.
+
+[02:49:00] Richard C. Hoagland:  
+Well, but Art is doing a perfectly good job of asking.
 
 [02:49:03] Richard C. Hoagland:  
 Larry, let me see if I can bridge the gap here and not reveal sources. From Larry's contacts, it is clear to me if those contacts are truthful and can be believed, and with 18 years of developing relationships, there's a certain monicum of trust.
