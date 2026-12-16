@@ -293,7 +293,13 @@ Hello, hi, Art.
 Hi,
 
 [00:18:26] Caller 5 (Joey):  
-This is Joey. I tell you that I have lost my sight within the last three years, and dreaming is one of the most true connections in the feeling of disconnection because I see so very well now in my dreams. Do you? Yeah, and I'm able to recall my dreams just by clearing my mind and letting that feeling come back, and there seems to be some kind of feeling of just pleasantry, and then the feeling and the imagery all develops. It's so amazing that I've been able to do. I've actually been able to go out and surf because I had many, many visual, full color, brilliant colored dreams, and I finally just got up one morning and said, "I have to go to the beach." And well, my mom and dad said, "No, don't go out there." But I called a friend, and she came over, and we ended up paddling out and had a wonderful time. And I was told in one of my living beyond sight loss is that that is a very, very highly skilled thing that Olympic trainers do-that they visualize and basically dream everything mentally to really establish that programming.
+This is Joey. I tell you that I have lost my sight within the last three years, and dreaming is one of the most true connections in the feeling of disconnection because I see so very well now in my dreams.
+
+[00:18:43] Art Bell:  
+Do you?
+
+[00:18:43] Caller 5 (Joey):  
+Yeah, and I'm able to recall my dreams just by clearing my mind and letting that feeling come back, and there seems to be some kind of feeling of just pleasantry, and then the feeling and the imagery all develops. It's so amazing that I've been able to do. I've actually been able to go out and surf because I had many, many visual, full color, brilliant colored dreams, and I finally just got up one morning and said, "I have to go to the beach." And well, my mom and dad said, "No, don't go out there." But I called a friend, and she came over, and we ended up paddling out and had a wonderful time. And I was told in one of my living beyond sight loss is that that is a very, very highly skilled thing that Olympic trainers do-that they visualize and basically dream everything mentally to really establish that programming.
 
 [00:19:46] Art Bell:  
 How old are you now?
