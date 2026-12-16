@@ -1144,37 +1144,37 @@ Or water, yeah.
 [01:24:02] Art Bell:  
 Maybe water. Okay. Virginia, all the way to the state of Virginia. It's midnight for you, and you're on with Seth.
 
-[01:24:10] Caller 8 (Plasma):  
-Seth, this is Plasma in Richmond, Virginia. I'm listening on shortwave on the 5085 kilohertz, and I've got a question for you. I saw a UK Mirror reporter ask you an article that was published kind of worldwide on August 4th about this creature, alleged creature, crab creature on Mars, and you kind of dispensed with that very abruptly, according to what she reported. I don't know if you recorded correctly as being this pareidolia thing, and you know that's sort of a reptilian brain thing. Now, there's four images that were taken by the rover, and they were taken on Sol 710, which was on August 5, 2014, over a year ago. It was widely reported to be taken in July. I think that caused a lot of confusion. So, about 372 days ago, rover's driving by this cliff face, and it's taking photos, and it caught four photos of this object, which was widely reported as a crab. In reality, I've done some analysis, and I can assure you, I'm not, you know, seeing things that aren't there. I'm doing a exobio analysis, a reverse engineering of exobio engineering, to try to see exactly what this creature is composed of, and I found that it has fifty ball joints and sockets in its limbs. It's got ten limbs, and they're bifurcated like legs at the knee that split out into two lower leg segments with opposable.
+[01:24:10] Caller 8 (Plasmon Polariton):  
+Seth, this is Plasmon in Richmond, Virginia. I'm listening on shortwave on the 5085 kilohertz, and I've got a question for you. I saw a UK Mirror reporter ask you an article that was published kind of worldwide on August 4th about this creature, alleged creature, crab creature on Mars, and you kind of dispensed with that very abruptly, according to what she reported. I don't know if you recorded correctly as being this pareidolia thing, and you know that's sort of a reptilian brain thing. Now, there's four images that were taken by the rover, and they were taken on Sol 710, which was on August 5, 2014, over a year ago. It was widely reported to be taken in July. I think that caused a lot of confusion. So, about 372 days ago, rover's driving by this cliff face, and it's taking photos, and it caught four photos of this object, which was widely reported as a crab. In reality, I've done some analysis, and I can assure you, I'm not, you know, seeing things that aren't there. I'm doing a exobio analysis, a reverse engineering of exobio engineering, to try to see exactly what this creature is composed of, and I found that it has fifty ball joints and sockets in its limbs. It's got ten limbs, and they're bifurcated like legs at the knee that split out into two lower leg segments with opposable.
 
 [01:25:42] Art Bell:  
 My goodness.
 
-[01:25:44] Caller 8 (Plasma):  
+[01:25:44] Caller 8 (Plasmon Polariton):  
 Yeah, this is very detailed analysis.
 
 [01:25:46] Art Bell:  
 It really is.
 
-[01:25:47] Caller 8 (Plasma):  
+[01:25:47] Caller 8 (Plasmon Polariton):  
 It's really there in seven in four different pictures. That's on the raw data, and I'd like you know to dispense with the idea that this might just be somebody conjuring up an image in their reptilian brain because it's real.
 
 [01:26:00] Art Bell:  
 Okay.
 
-[01:26:00] Caller 8 (Plasma):  
+[01:26:00] Caller 8 (Plasmon Polariton):  
 It's in all four im-
 
 [01:26:01] Art Bell:  
 Have you presented this to Richard C. Hoagland?
 
-[01:26:05] Caller 8 (Plasma):  
+[01:26:05] Caller 8 (Plasmon Polariton):  
 I wouldn't really want to do that without further analysis. What I'm trying to do is put together a multi-layered image showing all the different body parts and how they fit together.
 
 [01:26:18] Art Bell:  
 All right. Well, when you get that, send it to me immediately.
 
-[01:26:24] Caller 8 (Plasma):  
+[01:26:24] Caller 8 (Plasmon Polariton):  
 This thing has to have about two and a half times the limb motor function control, and therefore, it's got to be probably more intelligent than a human in terms of its motor control loops in its brain. And if you're looking for intelligence, I'd be happy to give you any data that I might have and let you look at it because I think this is really important.
 
 [01:26:44] Art Bell:  
@@ -1183,25 +1183,25 @@ Send it to me. I'm serious. Be my guest. Send it to me. It's hard for Seth to co
 [01:26:50] Seth Shostak:  
 Yeah. Well, I did comment on the crab. It's always good to talk to a fellow Virginian. I have to say, but you know, what I saw the crab photo, the whole body of data, and no pun intended there. The whole body of data was a you know a few hundred pixels, right? So how you can do all this analysis about how many ball joints it has and so forth. But let me put it to you this way: as you know, I've seen photos on Mars where there was one, but today about you know some little woman standing there on Mars. You know, I think that these are all the same phenomena. I really do think they're pareidolia. But if you were to see something that looked like I don't know what a carburetor lying on the surface of Mars, you say, well, that's pretty unusual carburetor. But would you believe that if somebody claimed I found a carburetor sitting on Mars, you'd say, you know, you're just seeing things in the rocks. It's like looking in the clouds, and you're seeing things that look familiar to you. Okay, and
 
-[01:27:44] Caller 8 (Plasma):  
+[01:27:44] Caller 8 (Plasmon Polariton):  
 But I agree with you about the woman's image. What that looks like to me is very thin layers of dry ice that's sublimated so thin it looks just like that kind of thing.
 
 [01:27:54] Art Bell:  
 Caller, with the number of pixels that he mentioned, the resolution. How can you possibly be coming up with this analysis?
 
-[01:28:02] Caller 8 (Plasma):  
+[01:28:02] Caller 8 (Plasmon Polariton):  
 Well, I have actually many more pixels than that. These are very high resolution pictures taken with the Mastcam, and the data is in there. I've been able to tease it out and look at it at very very many different layers.
 
 [01:28:16] Art Bell:  
 Yeah, yeah, yeah. But when you go too deep with not enough pixels, you're the one who gets teased.
 
-[01:28:24] Caller 8 (Plasma):  
+[01:28:24] Caller 8 (Plasmon Polariton):  
 Yeah, but there is enough pixels, and we've been able to look at the ball joints themselves, how they're configured, and this is not imaginary. This thing is braced.
 
 [01:28:35] Art Bell:  
 All right, send it to me. Send it to me. Send it to me. Okay,
 
-[01:28:39] Caller 8 (Plasma):  
+[01:28:39] Caller 8 (Plasmon Polariton):  
 I will promise to send it to you, and I'll send it to Seth as well.
 
 [01:28:42] Art Bell:  
