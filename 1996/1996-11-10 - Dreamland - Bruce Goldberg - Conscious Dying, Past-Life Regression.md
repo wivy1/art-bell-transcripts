@@ -138,10 +138,10 @@ Not a given that you can do this by just experiencing the normal, even relativel
 Understood.
 
 [00:11:20] Bruce Goldberg:  
-One of the characteristics and reasons for the paralysis is you're describing, and it's really that's not a good term. Really, I understand it's descriptive. It's really like when people enter into a medium level of hypnosis, very often they'll feel numbness, like like their hand fell asleep or their foot fell
+One of the characteristics and reasons for the paralysis is you're describing, and it's really that's not a good term. Really, I understand it's descriptive. It's really like when people enter into a medium level of hypnosis, very often they'll feel numbness, like like their hand fell asleep or their foot fell asleep.
 
 [00:11:34] Art Bell:  
-Asleep. Yes.
+Yes.
 
 [00:11:35] Bruce Goldberg:  
 Now that can be interpreted in a very deep level trance as being paralysis. In reality, of course, they can move. They just don't choose to move, therefore they don't move. And of course, if you ask them afterwards, they would say, " Well, I felt I was paralyzed."
@@ -258,7 +258,7 @@ I want you to know that I have nothing to do with Dr. Kavorkian in this techniqu
 By
 
 [00:21:00] Bruce Goldberg:  
-The way, for the benefit of your listeners, they may have seen the first televised example of an actual age regression to a near death experience if they saw the Richard Base Show on September twelfth.
+The way, for the benefit of your listeners, they may have seen the first televised example of an actual age regression to a near death experience if they saw the Richard Bey Show on September twelfth.
 
 [00:21:10] Art Bell:  
 All right.
