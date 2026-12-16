@@ -11,10 +11,10 @@ From the High Desert and the Great American Southwest. Good evening or good morn
 All right, now we're about to go to West Virginia because I received the following, in part, the following email. My friend Lawrence has an entity or entities now in his house. They touch him. They create chaos at night, but not every night. I've had personally, that's a writer of these facts, three experiences with it or them myself while watching TV, playing cards, and the first time I visited his house. We're old friends. We go back to grade school together. Only recently got together for motorcycle rides on Sundays, and so without taking you through this secondhand, which you know, there's much more obviously in the email. I called these two gentlemen, and here they are. And I want to be sure it's okay to use your last names before I use them. I have Lawrence with me. Good, good morning, Lawrence.
 
 [00:02:52] Lawrence Notts:  
-Yeah, that'll be fine. Okay,
+Yeah, that'll be fine.
 
 [00:02:54] Art Bell:  
-Your name then is Lawrence Notts, right?
+Okay, your name then is Lawrence Notts, right?
 
 [00:02:56] Lawrence Notts:  
 Right.
