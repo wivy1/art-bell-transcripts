@@ -1314,7 +1314,13 @@ Oh no, I didn't want to hear that.
 How old are you?
 
 [01:48:22] Caller 1 (Sarah):  
-I'm 24. 24. And you know, if I could just ask a few other quick questions, occurrences. I mean, I've also this. I don't know if this sounds strange at all, but I have felt breathing in my face before. It's been a couple years since this has happened.
+I'm 24.
+
+[01:48:23] Art Bell:  
+24.
+
+[01:48:24] Caller 1 (Sarah):  
+And you know, if I could just ask a few other quick questions, occurrences. I mean, I've also this. I don't know if this sounds strange at all, but I have felt breathing in my face before. It's been a couple years since this has happened.
 
 [01:48:36] Art Bell:  
 Breathing in your face?
