@@ -2001,13 +2001,13 @@ Hello.
 Yes. Hello.
 
 [02:11:14] Caller 14 (Roy):  
-Hi. This is Roy. Currently in San Antonio. Thank you, Art. And the first time I've had my radio shut off to Art Bell is now because you requested me to. And James, what I was hoping to ask was, there's rumors that are saying that NASA has been going to the Hopi Indians, asking them what the heck is going on with the weather changes. Are you able to verify or confirm that? That's
+Hi. This is Roy. Currently in San Antonio. Thank you, Art. And the first time I've had my radio shut off to Art Bell is now because you requested me to. And James, what I was hoping to ask was, there's rumors that are saying that NASA has been going to the Hopi Indians, asking them what the heck is going on with the weather changes. Are you able to verify or confirm that?
 
 [02:11:41] Art Bell:  
-True. That's true. Is that
+That's true. That's true.
 
-[02:11:43] Caller 14 (Roy):  
-True, Art?
+[02:11:43] James McCanney:  
+Is that really true, Art?
 
 [02:11:44] Art Bell:  
 Well, no, no. I'm not saying it is true that it's done. It's true that the rumors are out there big time.
