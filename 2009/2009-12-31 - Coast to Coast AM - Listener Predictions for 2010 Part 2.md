@@ -1712,7 +1712,7 @@ And listening to
 KNYE.
 
 [01:59:43] Art Bell:  
-Okay, there you go. KNYE.
+Okay, there you go. K-N-Y-E.
 
 [01:59:47] Caller 39 (John):  
 Yeah.
