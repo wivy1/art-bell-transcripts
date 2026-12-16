@@ -1296,7 +1296,7 @@ I know they're real.
 Fine. Let's hear about them. What have you seen around crop circles, man-made or otherwise?
 
 [01:39:16] Simeon Hein:  
-Okay. Let's go back to 1999 when we were just learning that humans could even make some of this, and I didn't believe it back in '99, but I learned about it in 2000. We visited a formation called the Devil's Den Formation. People that are familiar with crop circles will know this formation. It happened near a dolmen that's called, you know, the Devil's Den because Christians named it that way. It was a pagan, a Celtic burial mound. I went in there. I was actually with Masamaki, the crop circle researcher from Japan. All of our batteries failed at the same time.
+Okay. Let's go back to 1999 when we were just learning that humans could even make some of this, and I didn't believe it back in '99, but I learned about it in 2000. We visited a formation called the Devil's Den Formation. People that are familiar with crop circles will know this formation. It happened near a dolmen that's called, you know, the Devil's Den because Christians named it that way. It was a pagan, a Celtic burial mound. I went in there. I was actually with Masao Maki, the crop circle researcher from Japan. All of our batteries failed at the same time.
 
 [01:39:44] Art Bell:  
 Oh yes.
@@ -1869,7 +1869,13 @@ And I know people that live near your area who told me as soon as they saw it, t
 No, it's not very logical. But I mean, after 14 years of assiduous study, I have yet to have this position shaken.
 
 [02:29:49] Art Bell:  
-All right, listen, we're coming down here, Michael. Michael, point one not made about this. Michael, hold on.
+All right, listen, we're coming down here, Michael. Michael,
+
+[02:29:53] Michael Glickman:  
+As I say, point one that I made about this.
+
+[02:29:56] Art Bell:  
+Michael, hold on.
 
 [02:29:57] Michael Glickman:  
 In a way more.
