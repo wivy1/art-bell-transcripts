@@ -1236,8 +1236,14 @@ No, they don't. But now there's all the ways to get that information, and the su
 [01:38:56] Art Bell:  
 All right. I want to bring on some callers. So come on, callers. East of the Rockies, you're on the air with Robert Zimmerman. Good morning.
 
+[01:39:03] Caller 1:  
+Hello?
+
+[01:39:04] Art Bell:  
+Hello.
+
 [01:39:04] Caller 1:  
-Hello. Hello. Hey, how you doing?
+Hey, how you doing?
 
 [01:39:05] Art Bell:  
 Okay.
