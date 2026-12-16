@@ -424,14 +424,17 @@ The Hanta virus. There was there was another problem that that aggravated the th
 [00:42:55] Art Bell:  
 All right, Wildcard Line, you're on the air with Major Ed Dames.
 
+[00:42:59] Art Bell:  
+Hi.
+
 [00:42:59] Caller 2 (Rick):  
-Hi. Hi.
+Hi.
 
 [00:43:00] Art Bell:  
-Where are you,
+Where are you?
 
 [00:43:01] Caller 2 (Rick):  
-Rick, in Pacific Grove, California?
+Rick in Pacific Grove, California.
 
 [00:43:02] Art Bell:  
 Yes, sir.
