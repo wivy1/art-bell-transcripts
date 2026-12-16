@@ -422,10 +422,10 @@ Yes, they are.
 That cancel noise, whether it's aircraft noise or I don't know, a lot of background talking and yelling in bands or whatever. How well do they work?
 
 [00:47:05] Bart Kosko:  
-They work well if the background noise doesn't change too fast. I have a class where we teach this. It's called adaptive signal processing, and I discuss this in chapter five of the book. It's based on something called LMS or the least mean square algorithm, and as long as you can take a measurement and get a reference measurement of what the noise is, then you can build a model to add in the negative. So it's in effect, in
+They work well if the background noise doesn't change too fast. I have a class where we teach this. It's called adaptive signal processing, and I discuss this in chapter five of the book. It's based on something called LMS or the least mean square algorithm, and as long as you can take a measurement and get a reference measurement of what the noise is, then you can build a model to add in the negative. So it's in effect,
 
 [00:47:28] Art Bell:  
-Other words, cancel it,
+In other words, cancel it,
 
 [00:47:29] Bart Kosko:  
 Which cancels exactly. So you can have waves. One wave, the peak comes in at the trough of the other. If you do a lot of that, though, there's still a background hum. So on an airplane, it's very effective because you get a good sense of the the changes in the engine noise. And a helicopter, it's tougher. I had a student did a project on that recently, and there's so many different kinds of rotor noise and other noise. And the helicopter is more difficult. Had other students go to the Harbor Freeway, which is right next to USC, stand over it on a bridge and take measurements during rush hour, and the bulk of the noise you can cancel. It'll gonna have this humming sound, but when there's an impulse of noise, a car honking or something else making a lot of noise, an engine backfiring, that you can't cancel, and it'll come through.
