@@ -185,7 +185,7 @@ This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home
 Very quick update. Art just heard on KOMO-TV that the sonic boom was an SR-71 Blackbird coming into the Pacific Northwest and landing at Oak Harbor Naval Air Station. That's from a listener quoting KOMO. Now take a listen to this. Coming up, a fascinating interview. We'll be right back.
 
 [00:21:16] Ross Mitchell:  
-Art Bell is taking calls on the wild card line at seven o two seven two seven one two nine five. That's seven o two seven two seven one two nine five. First time callers can reach Art Bell at seven o two seven two seven one two two two. Seven o two seven two seven one two two two. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:21:40] Art Bell:  
 And now comes Steve Forbes. He is editor-in-chief of *Forbes*, the nation's leading business magazine. He, of course, was a candidate for the Republican presidential nomination in 1996. He is now honorary chairman of Americans for Hope, Growth and Opportunity. I've heard that somewhere before. A new national issues advocacy organization promoting issues like the flat tax, a new social security system for younger Americans, and medical savings accounts. And we're going to get to all of that. Steve Forbes, welcome to the program.
