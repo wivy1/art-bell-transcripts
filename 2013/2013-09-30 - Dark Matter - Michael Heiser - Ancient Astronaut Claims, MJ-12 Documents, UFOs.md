@@ -1319,7 +1319,7 @@ You bet.
 Me too.
 
 [03:08:02] Art Bell:  
-Take care. Here's somebody, Shep, who says, " Mike, Mike says that a lot of people's path to belief makes no sense, but faith is itself, by definition, a path to belief that does not make sense. Isn't his fundamentalism caught up in the same problem?
+Take care. Here's somebody, Shep, who says, " Mike, Mike says that a lot of people's path to belief makes no sense, but faith is itself, by definition, a path to belief that does not make sense. Isn't his fundamentalism caught up in the same problem?"
 
 [03:08:19] Michael Heiser:  
 Well, first, I'm not a fundamentalist. The people who fired me from my last teaching job would certainly say I'm not. So I'm not in that camp, and I think that's the same question that the the previous caller just asked.
