@@ -142,7 +142,7 @@ Thank you, and my best to Ray Fowler.
 [00:15:32] Art Bell:  
 Thank you, and Ray Fowler indeed coming right up. Raymond E. Fowler was born in Salem, Massachusetts, and received a BA degree from Gordon College of Liberal Arts. Aspera, in flight service with the USAF Security Service, and with GTE Strategic Systems Division, he retired early as a task manager and senior planner involved with major weapons systems development.
 
-He is quite a contributor to ufology. He's respected by UFO researchers throughout the world. His investigative reports have been published in congressional hearings, military publications, newspapers, magazines, and professional journals in the USA and abroad. The USAF UFO Project's chief scientific consultant, Dr. J. Allen Hynek, has called Raymond Fowler, quote, an outstanding UFO investigator, I know of none who is more dedicated, trustworthy, or persevering.
+He is quite a contributor to ufology. He's respected by UFO researchers throughout the world. His investigative reports have been published in congressional hearings, military publications, newspapers, magazines, and professional journals in the USA and abroad. The USAF UFO Project's chief scientific consultant, Dr. J. Allen Hynek, has called Raymond Fowler, quote, "an outstanding UFO investigator. I know of none who is more dedicated, trustworthy, or persevering."
 
 Ray currently serves as National Director of Investigations on the board of directors for the Mutual UFO Network, an international group Investigating UFOs. He has appeared on over 200 radio and television shows around the United States since 1963. He is a three-times published author. He is director of his own planetarium and observatory, and a very popular speaker. And this morning, or this evening rather, he will speak with you here all the way from Massachusetts, is Ray Fowler. Good evening, Ray. Are you there?
 
@@ -397,7 +397,7 @@ Yeah, and I, I think that, uh, it's possible [unclear: over] the Andreasson Affa
 What's your feeling about that aspect of it, the out of body?
 
 [00:50:24] Raymond Fowler:  
-The aspect is that I've come across so many cases, including the one that Linda Moulton Howe was talking about, involving an out of the body experience abduction and the physical body being left behind. I've come across so many of those that I'm saying that my next, well, I'm working on it now book and will deal with this particular aspect.
+The aspect is that I've come across so many cases, including the one that Linda Moulton Howe was talking about, involving an out of the body experience abduction and the physical body being left behind. I've come across so many of those that I'm saying that my next, well, I'm working on it now, book will deal with this particular aspect.
 
 I think that you can't ignore these things. See, what a report written by an investigator usually reflects that investigator’s, unfortunately, because no one's completely objective, his or her's own world view.
 
