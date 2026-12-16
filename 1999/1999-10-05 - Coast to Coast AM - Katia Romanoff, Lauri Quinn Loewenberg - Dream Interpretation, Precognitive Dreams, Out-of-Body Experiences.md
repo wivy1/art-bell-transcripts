@@ -1950,7 +1950,10 @@ And this is while you were under the gas?
 Yeah. Yeah, and it was extremely vivid, vivid, and little guys chopping up our entire world with pickaxes. Now, what possible good could that be?
 
 [02:30:37] Lauri Quinn Loewenberg:  
-Well, now you're not actually in the normal, natural Dream state. So the question is, under the influence of a drug,
+Well, now you're not actually in the normal, natural Dream state.
+
+[02:30:45] Art Bell:  
+So the question is, under the influence of a drug...
 
 [02:30:48] Art Bell:  
 That's the question. Do we dream differently when under the influence of drugs?
