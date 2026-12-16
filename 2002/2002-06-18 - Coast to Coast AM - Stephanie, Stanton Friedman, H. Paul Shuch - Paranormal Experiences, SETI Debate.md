@@ -658,10 +658,10 @@ Well, you know, I hate to be the bearer of bad news. What I would recommend you 
 Okay.
 
 [00:31:53] Art Bell:  
-Okay. All
+Okay.
 
 [00:31:53] Caller 4 (Colin):  
-Right, sir. Well, thank you, and have a good evening.
+All right, sir. Well, thank you, and have a good evening.
 
 [00:31:56] Art Bell:  
 You have one yourself. Yeah. You know that hit me right between the eyes, as it did a zillion other people. I mean, this is pretty fresh in everybody's mind. What Gordon said about the New Madrid fault. Now there will be others. I say, as little controversy about what fault line it's on, but according to CNN, it was New Madrid, east of the Rockies. You're on the air. Good morning. Hello. Hi. Turn your radio off, please. Sure. It's always number one. Where are you calling from? How you doing?
