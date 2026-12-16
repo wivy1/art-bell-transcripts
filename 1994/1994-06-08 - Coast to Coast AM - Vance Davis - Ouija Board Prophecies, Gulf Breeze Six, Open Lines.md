@@ -214,7 +214,7 @@ And never once an interesting side of this. When we've had Catholic Church offic
 Not one
 
 [00:10:19] Vance Davis:  
-Of eight sessions. Not one miss. Not miss. One misspelled word.
+Out of eight sessions, not one misspelled word.
 
 [00:10:22] Art Bell:  
 Are you much at spelling?
@@ -1512,7 +1512,7 @@ Right. Well, I know the government does dabble in it. Yes.
 All right. Listen on the air. We're coming to a break time. Stay right there, Vance. Suppose the government already knew from other sources that these things were predicted to occur, and suppose all you did, Vance and your friends, was confirm what they had already heard. They'd let you go, wouldn't they?
 
 [01:03:01] Art Bell:  
-Welcome back to the best talk radio in the night time. Following the past, wherever the past may go, I'm Art Bell. Back to Vance Davis in just a second. All right, now back to Vance. Vance, are you still there?
+Welcome back to the best talk radio in the night time. Following the path, wherever the path may go, I'm Art Bell. Back to Vance Davis in just a second. All right, now back to Vance. Vance, are you still there?
 
 [01:03:24] Vance Davis:  
 I'm still with you, Art.
@@ -1994,6 +1994,9 @@ All right, caller, we're short on time, and we're going to have to go. Any final
 
 [01:21:24] Caller 11:  
 No, no. Those are the questions I had. I guess we missed the first half of it or the first hour of the show.
+
+[01:21:30] Art Bell:  
+Well, you'll get it at 4 a.m. Pacific.
 
 [01:21:32] Caller 11:  
 You bet. Thank you very much.
