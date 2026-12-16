@@ -283,19 +283,19 @@ All right.
 [00:26:19] John Kirby:  
 And the first conversation, the first question was, how did you end up at Roswell Army Airfield, and how did you become the public relations officer?
 
-[00:26:29] Walter Haut:  
+[00:26:29] Walter Haut (recording):  
 All right. Well, take you back a long way. Out of high school, I went to work for our Donley and Sons Company. Stayed with them for a little while, and I worked for Western Electric. And then I went into the military, became an aviation cadet, spent a year playing that game, and got my commission. And after my commission, I also went through navigation school during that period of time. Came around to El Mexico and went to Bombardier school. After that, I was assigned to a crew and we did a lot of different things, getting ready to go overseas. Went overseas as on Saipan for almost a year, flew 35 missions against Japan. I received a Distinguished Flying Cross, four Air Medals, Purple Heart. After that was over, I came back to the states and figured, well, the rest of my life would be spent nice and peacefully. And I wasn't back in the states for About a couple of months, and I went back to Quadra Line. I dropped the blast gauge instruments into the atomic explosion on Able Day. Came back to Roswell, or other, you know. Came back to Roswell. I liked it here. Resigned my regular commission, and have been here ever since. I was an insurance agent, a real estate broker, art dealer, just a little bit of everything. Had a lot of fun doing most of it, and retired a number of years ago, and just do what I want now.
 
 [00:28:26] John Kirby:  
 Now, after you came back to Roswell and worked at the base, what was your role there?
 
-[00:28:31] Walter Haut:  
+[00:28:31] Walter Haut (recording):  
 I well, I was a bombardier navigator by profession, but I my additional duty, which is what I spent most of my time as, was a public relations officer for the base.
 
 [00:28:44] John Kirby:  
 Now, how did you become a public relations officer? Did you happen to know the base commander, or what was the process by which you got that job?
 
-[00:28:51] Walter Haut:  
+[00:28:51] Walter Haut (recording):  
 When we were on Quad Line, I got a call to report to Colonel Blanchard. I went in to see him, and he said, " Art, what do you know about public relations?" I said, " Nothing, sir." He said, " Well, Lord, you're the public relations officer for the air attack unit."
 
 [00:29:07] John Kirby:  
@@ -331,13 +331,13 @@ No, and he was certainly not a professional PR guy. I was in the Air Force, John
 [00:29:51] John Kirby:  
 Yeah, I didn't know that story until he told it that way. Let's talk about another aspect. Some people say that Walter might have gone off half cocked and just put out this press release on his own, but I asked him about that. Asked him about his autonomy and what his ability was to do things like that, and where he got the authorization to put that message out. Here's his response.
 
-[00:30:13] Walter Haut:  
+[00:30:13] Walter Haut (recording):  
 In general, I could do just about anything I wanted. Colonel Blanchard had been a public relations officer when he got out of the point. That was an additional duty that he had picked up, and was very, very sympathetic to the duties of a public relations officer. You had to play everything by ear. You didn't know what was going to happen. Who downtown would be unhappy about something that some airman did, who wanted to put together a parade. I shouldn't say a parade, a float for the parade. A lot of speaking engagements in the surrounding area. It was just basically a pretty much of a full time job.
 
 [00:31:05] John Kirby:  
 Then the next question that really comes to mind is Roswell was a special army base. I asked him about Roswell because, of course, it was the only base that had the atomic bomb back at the time. And here's what he talked about Roswell. Now, Walter, the Roswell Army Airfield was a special type of base. Can you talk about what types of activities went on there back in 1947?
 
-[00:31:26] Walter Haut:  
+[00:31:26] Walter Haut (recording):  
 Well, there was a lot of training going only group capable of carrying and dropping an atomic weapon. In essence, we didn't do anything phenomenal other than practice and fly our missions and take care of the normal business. It was no different than any other group function. Just the fact that we were handling a little bit different type of armament.
 
 [00:32:03] John Kirby:  
@@ -352,13 +352,13 @@ So the next question was, I asked him how did this whole thing happen. Asked him
 [00:32:23] Art Bell:  
 Okay.
 
-[00:32:26] Walter Haut:  
+[00:32:26] Walter Haut (recording):  
 Well, it was a very very simple thing. I got a call from Colonel Blanchard and I can't give you an exact time because I don't remember. It was somewhere probably between 10 and 10:30 in the morning. I went up to his office. I'd been called up there. I think the base adjutant called me, and he, after I gave him a highball and all that, said I've got a press release. I want you to take to town and deliver to all the news media.
 
 [00:33:02] John Kirby:  
 Now, did you write that or did he write that? Did he give you a draft?
 
-[00:33:05] Walter Haut:  
+[00:33:05] Walter Haut (recording):  
 He gave me a draft of it, and I had to just fill in a few things. I it was no great, fantastic thing. It was a very, very simple press release, very short and to the point. Here we are, and that was it. I brought it to the local newspapers, the radio station, and came home and had lunch. Went back to the base, and the phones were ringing off the hook. I shouldn't say phones. The phone was ringing off the hook. I answered the telephone continually until oh, I would guess it was around four o'clock. It started tapering off by four thirty. I thought I could get out of there, and I came home and had dinner.
 
 [00:34:05] John Kirby:  
@@ -394,13 +394,13 @@ Well, it's like carrying a lipstick of dynamite to me. And even, but in retrospe
 [00:35:50] John Kirby:  
 Exactly. Well, I wanted to find out whether he knew anything other than what he had written in the press release, and so here's the next question: Basically, were you privy to any other additional information, or were in any private meetings to talk about this, or see any exotic materials or bodies? Here's his response.
 
-[00:36:08] Walter Haut:  
+[00:36:08] Walter Haut (recording):  
 I was not privy to any of that information. Just the information that Blanchard gave me to put in a press release.
 
 [00:36:15] John Kirby:  
 So, did you ever see any debris or bodies associated with this particular incident?
 
-[00:36:20] Walter Haut:  
+[00:36:20] Walter Haut (recording):  
 No, sir, I did not. As a matter of fact, at the time, even with that press release, there was no mention of bodies to me.
 
 [00:36:31] John Kirby:  
@@ -412,19 +412,19 @@ Right.
 [00:36:59] John Kirby:  
 Do you remember any increased activity at the time, for example, an unusual number of incoming or outgoing flights or dignitaries?
 
-[00:37:06] Walter Haut:  
+[00:37:06] Walter Haut (recording):  
 Not really. To me, so many of those things happen on the flight line. If people were coming in the town or were flying in, that was done on the flight line, and my office was quite a distance from it. If it was of any import, I was told about it, and I'd go out with the cameraman and we'd take pictures and do all those things. In essence, I didn't get a lot of that information. If they wanted to publicize, they let me know. If they wanted to keep it quiet, they didn't say anything to me.
 
 [00:37:44] John Kirby:  
 Do you remember anything happening over the next couple of days as fallout to the event, or did pretty much end on that particular day?
 
-[00:37:50] Walter Haut:  
+[00:37:50] Walter Haut (recording):  
 Well, I think the only thing that happened beyond that was General Ramey putting out his press release to the effect that it was not a flying disc; it was a weather balloon.
 
 [00:38:06] John Kirby:  
 Now, were you involved in that release at all?
 
-[00:38:07] Walter Haut:  
+[00:38:07] Walter Haut (recording):  
 No, sir. That came directly from him.
 
 [00:38:12] John Kirby:  
@@ -442,7 +442,7 @@ Sure.
 [00:39:10] John Kirby:  
 So I asked Walter whether there was any transfers out of the base as he recalled. Some witnesses have alleged that after the event, folks that were at the base who might have been a participant in the event were scattered to avoid having a lot of people at Roswell that remember their particular incident. Do you recall any large amount of transfers out of the base after July 1947?
 
-[00:39:32] Walter Haut:  
+[00:39:32] Walter Haut (recording):  
 No, I do not. If there were large numbers of them, I think I would have known about it, and it might have stuck in my mind, but There were so many other things going on. I was running around in circles.
 
 [00:39:55] John Kirby:  
@@ -451,7 +451,7 @@ So, but he also indicated that if a if something like this happened, it wouldn't
 [00:40:14] Art Bell:  
 Right.
 
-[00:40:14] Walter Haut:  
+[00:40:14] Walter Haut (recording):  
 I think, if you want my opinion, I think this was just part of a well orchestrated plan. Civilians had seen this material. Military people had seen the material. What better way to cover it up than to have the local commander said, " We've got a flying saucer in our possession." It was found on a ranch out here, and the next day the general said, " Oh, they were wrong. That was not a flying saucer. That was a weather balloon, a new type of weather balloon." You got to take yourself back to 1947. A difference in just about everything. When the commander said that this is what happened, that's what happened. You didn't say, " Oh, I don't think so," or anything of the sort.
 
 [00:41:11] John Kirby:  
@@ -529,7 +529,7 @@ Sure.
 [00:50:22] John Kirby:  
 And so there was a huge staff. Apparently, they were trying to protect the secrets and rightfully so. So he was one of that one of members of that staff. So once again, Frank claims that he went up to clean up the impact site. So let's talk to Frank just on tape here. And the first thing I did was ask him about his background.
 
-[00:50:42] Frank Kaufman:  
+[00:50:42] Frank Kaufman (recording):  
 Well, I was assigned to a special unit at Roswell Army Airfield in 1947. I was a civilian at the time. I got out of from my military service in and then I was, all might call reinstated. Back into service only as a civilian, doing the same assignment, same work.
 
 [00:51:12] Art Bell:  
@@ -538,7 +538,7 @@ There you go.
 [00:51:13] John Kirby:  
 Wasn't that unusual to get reclassified as a civilian and still maintain your operations at the base?
 
-[00:51:18] Frank Kaufman:  
+[00:51:18] Frank Kaufman (recording):  
 No, it was not. Because I was up for separation. To be discharged. I could have reenlisted, but I chose not to, and so I remained as a civilian.
 
 [00:51:38] John Kirby:  
@@ -556,7 +556,7 @@ Yes.
 [00:52:11] John Kirby:  
 So I asked Frank what he thought of those people.
 
-[00:52:16] Frank Kaufman:  
+[00:52:16] Frank Kaufman (recording):  
 Well, they were fine people, very very thorough, particularly Jesse Marcel, Major. He was the base intelligence officer, and of course Blanchard was the base commander of the 509th. Thorough people, very experienced people.
 
 [00:52:36] Art Bell:  
@@ -565,19 +565,19 @@ I think this is the important thing, John, that people understand. The 509th was
 [00:53:13] John Kirby:  
 You would certainly think so. The way the story goes, Art is Frank was at Roswell, but remember the articles I read at the beginning of the show. In case some people didn't get it, there was a lot of sightings about a week before the Roswell case all over the country. Yes, and it turns out that many of these sightings were going on near military bases. One was at White Sands, New Mexico, and so they asked Frank to go out and look at the radar at White Sands and report back to Roswell what he saw because there was apparently a very good radar station at White Sands. So I asked him what he was doing at White Sands and to tell the story.
 
-[00:53:49] Frank Kaufman:  
+[00:53:49] Frank Kaufman (recording):  
 Well, yeah, the sightings or the blips on the radar actually was noted latter part of June. Well, he was about mid-June and up till July. And it was in July that we were called from Roswell Field to White Sands to view the blips because we had radar, experienced radar people in giving us a radar reading.
 
 [00:54:29] John Kirby:  
 Why were you personally selected to go to White Sands?
 
-[00:54:33] Frank Kaufman:  
+[00:54:33] Frank Kaufman (recording):  
 Because I was part of this unit, special unit.
 
 [00:54:37] John Kirby:  
 And the mission of that special unit was what?
 
-[00:54:41] Frank Kaufman:  
+[00:54:41] Frank Kaufman (recording):  
 Oh, doing investigative work and so on. You see, this base here, you know, was one of the hottest bases in the world, and you had the Norton Bomb Site, you had 509. There was Los Alamos, and you had activities going on at White Sands and Holloman Air Force Base. So, it was we were involved in those security reasons or security activities, I should say.
 
 [00:55:09] John Kirby:  
@@ -589,7 +589,7 @@ Oh, of course.
 [00:55:14] John Kirby:  
 And so, what happened after that was he saw the blip disappear on the radar screen, which alerted people that a craft had possibly crashed. So, here's a continuation of the story.
 
-[00:55:27] Frank Kaufman:  
+[00:55:27] Frank Kaufman (recording):  
 Well, this one particular night. A severe thunderstorm in this entire area, and we were in White Sands watching the radar screen, and we noticed that the radar screen just the blips got wider and more pronounced, and then the screen lit up, and our radar man told us that he thought that possibly something went down. He wasn't sure where, but east of White Sands, and of course, as you know, radar was limited in those days. I mean, it wasn't sophisticated as it was today, but he estimated something went down just east and then the radar screen just went back to normal. So we were ordered back to Roswell, and on our way back to Roswell, we were in constant radio communication. Well, people driving on U.S. Highway 285 north going south noticed this orange ball falling towards Earth, and it was common in those days to call the base and notify them that possibly a plane went down. That that was a common practice during those days, and when we got back to Roswell, we were told that that this flame or ball was seen about forty, forty-five miles north of Roswell, and that's how we knew just where the impact site was. Well, we sent out the MPs first. Now this was a special unit of MPs. These fellows were highly trained, and they located the area for us. So when we got there, when we had these portable searchlights, and we noticed a craft embedded in an arroyo, a craft of unknown origin. We knew it wasn't a plane, it wasn't a balloon, and it wasn't than anything that we've seen before.
 
 [00:57:48] John Kirby:  
@@ -613,19 +613,19 @@ Uh huh.
 [00:58:28] John Kirby:  
 And that's exactly what Corso reported as technology that was dispersed from the Roswell crash into industry. So I thought that was pretty interesting. Well, let's ask Frank what the craft was like as best he can remember. Right. Can you describe the craft in as much detail as you remember, Frank?
 
-[00:58:47] Frank Kaufman:  
+[00:58:47] Frank Kaufman (recording):  
 Well, as much as I can remember, the craft was about oh maybe twenty twenty four feet twenty twenty four feet in length, by twelve fourteen feet in width, and approximately six feet in height. Ah. It wasn't round with a dome type. It was almost like a V shape, or well, similar to a stealth bomber. And that that order of design. There was a glow still around the craft itself, but it diminished quite rapidly by the time we got there. And one the chemical boys, I imagine they were examining it, I guess, for about forty five minutes, if I can remember it, before we were allowed to get close to it.
 
 [00:59:41] John Kirby:  
 Did you have the opportunity to look inside the craft, and did you see anything?
 
-[00:59:45] Frank Kaufman:  
+[00:59:45] Frank Kaufman (recording):  
 Well, very briefly, I got I looked inside, and I noted that there was one body was thrown up against the awaya, one body was half in the craft. Half in the craft, half out. It was split at the seam, and then we, one of the one of our people noticed that deterioration was setting in on the skin. So we ordered body bags and had them removed and sent to the base hospital.
 
 [01:00:20] John Kirby:  
 In Colonel Corso's book, he mentions that one of the creatures was shot. Do you agree with that?
 
-[01:00:28] Frank Kaufman:  
+[01:00:28] Frank Kaufman (recording):  
 No, Corso wasn't there. So no, I don't. I don't agree with that. Wasn't shot.
 
 [01:00:39] John Kirby:  
@@ -655,19 +655,19 @@ Exactly.
 [01:01:18] John Kirby:  
 So, here's a short answer from Frank about that. Have you had the opportunity to look at the old Alien autopsy film, which showed control panels with hand indentations.
 
-[01:01:31] Frank Kaufman:  
+[01:01:31] Frank Kaufman (recording):  
 Right, you mean the Santilli films?
 
 [01:01:33] John Kirby:  
 Yes, that's correct.
 
-[01:01:34] Frank Kaufman:  
+[01:01:34] Frank Kaufman (recording):  
 Yeah, that's a hoax.
 
 [01:01:35] John Kirby:  
 Okay, so you did not see any control panels inside the craft that looked like the things. Nothing like that.
 
-[01:01:42] Frank Kaufman:  
+[01:01:42] Frank Kaufman (recording):  
 No, nothing like that. But these were good-looking people, John. They, I would say, they're probably five three, five four in height, maybe five five. Ash-colored skin, eyes not as large or grotesque as you see today. And small ears, small nose. Really, good-looking people.
 
 [01:02:14] John Kirby:  
@@ -739,37 +739,37 @@ Back now to Portland and John Kirby, and coming up the Marcels. John,
 [01:07:35] John Kirby:  
 That's right, Art. Let me just set the stage for a moment. When the crash occurred, Jesse Marcel Sr., a major, went up to retrieve the debris and brought that back to the Roswell base. But on the way back, he stopped and showed it to his wife and his son. And so, although Jesse Marcel Sr., the major, has passed away, Jesse Marcel Jr., the son who looked at the debris and handled it, is still alive. Now, there's been a lot of claims over the last couple of years that this thing was really a mogul balloon, or was per the Air Force report, dummies. And so, I specifically talked to Jesse about what he thought in terms of this being mogul or this being actually something that was more exotic than that. So, we can hear some of his comments. First of all, I asked him what his background was, what he was doing in '47, and what he's doing right now. Here somewhere. Oops, someplace here. Oh, here we go. Sorry.
 
-[01:08:37] Jesse Marcel Jr.:  
+[01:08:37] Jesse Marcel Jr. (recording):  
 Well, in 1940, I was going to school at Roswell. I think it was the St. Peter's School there in Roswell, in grade school. And of course, my dad was the Air Force intelligence officer at the Roswell Army Airfield.
 
 [01:08:53] John Kirby:  
 And today, you're a physician.
 
-[01:08:55] Jesse Marcel Jr.:  
+[01:08:55] Jesse Marcel Jr. (recording):  
 Right. I have a practice of medicine and actually specializing in ear, nose, and throat disease here in Helena, Montana, where I've been for the last 26 years.
 
 [01:09:06] John Kirby:  
 Now you were down in Roswell for the 50th anniversary celebration. What were your thoughts about that?
 
-[01:09:11] Jesse Marcel Jr.:  
+[01:09:11] Jesse Marcel Jr. (recording):  
 Well, we just got back today, as a matter of fact. It was a quiet a carnival here, which was I guess was good for the Roswell Chamber of Commerce.
 
 [01:09:21] John Kirby:  
 Great comment, because it was good for the Roswell Chamber of Commerce. Sure, you've heard some of the stories, but no. The big thing is what did he do back in 1947? Right. I specifically asked to tell the story as best he could about what happened when his dad brought the debris home, and so this is what he told me.
 
-[01:09:41] Jesse Marcel Jr.:  
+[01:09:41] Jesse Marcel Jr. (recording):  
 Yep. Well, you know, as my as you know, my dad was a base intelligence officer, and as such, it was his job to investigate unusual events, you know, aircraft accidents things of this nature. And it wasn't too unusual for him to fill a house for a period of time. And that night in particular, I remember he woke my mother and myself up very excited because he found you know he was out to recover some debris from the desert out of Roswell, and he thought this was unusual enough that he wanted us to see it. So he then woke us up, and I think he said something like words like flags also, although I'm not sure about that. But I think that was the meaning he was getting to us.
 
 [01:10:22] John Kirby:  
 Can you describe what you saw?
 
-[01:10:24] Jesse Marcel Jr.:  
+[01:10:24] Jesse Marcel Jr. (recording):  
 Well, when I well, mother, I got up in the kitchen. There was a lot of debris on the floor, and there are some metal foils, some metal structural members like I-beams, and some black plastic like bakelite at that time. And I do remember the first thing he wanted us to do was to look for any electronic components such as vacuum tubes or resistors, condensers, when, if there was anything like that.
 
 [01:10:52] John Kirby:  
 How much debris did you see?
 
-[01:10:54] Jesse Marcel Jr.:  
+[01:10:54] Jesse Marcel Jr. (recording):  
 Well, enough to cover a eight by ten foot floor, and I think there's still more in the car that he had not brought in.
 
 [01:11:02] John Kirby:  
@@ -781,43 +781,43 @@ That is a lot of debris to have hauled home.
 [01:11:09] John Kirby:  
 Yeah, in fact, they brought it back in an old car, and they I think they had a car and perhaps a truck, but I think Jesse Senior was driving a car. So as you heard Jesse Junior said that he thought more debris was still outside in the car. So it wasn't a trivial amount of stuff. So you know one of the questions is what was the debris like? Is it similar to a Mogul balloon? Could you bend it? What did it seem like? And so this is what his answer was to that.
 
-[01:11:35] Jesse Marcel Jr.:  
+[01:11:35] Jesse Marcel Jr. (recording):  
 You know I handled it, I picked it up, but I didn't try to bend it or stress it in any way. I just handled it and just looked at it, and to me it just looked like some foil-like material, but not reinforced foil with paper or any other backing, but just a plain foil.
 
 [01:11:51] John Kirby:  
 Was it flexible at all, as far as you could tell?
 
-[01:11:53] Jesse Marcel Jr.:  
+[01:11:53] Jesse Marcel Jr. (recording):  
 You know I think it would have been. Had I tried to bend it looked like it would have been. Any rate, so.
 
 [01:11:59] John Kirby:  
 Now you also saw what look like eye beams. Can you describe those?
 
-[01:12:02] Jesse Marcel Jr.:  
+[01:12:02] Jesse Marcel Jr. (recording):  
 Well, that was the most peculiar part of this whole thing. There were some metal eye beams. They're a quarter of an inch or three eighths of an inch in width and about 12 to 18 inches long. And when you looked at the inner surface with the through the light over your left shoulder, it looked like there was some form of writing along the inner surface of this. And it was kind of a purple, violet metallic hue. And I know my first impression was some sort of hieroglyphic type symbols, but looking at it a little closer, they weren't really hieroglyphics, but just like hieroglyphics.
 
 [01:12:39] John Kirby:  
 You know, the strange thing about this, Art, is a recent report suggested that if this really was a mogul balloon. When they looked back at some of the Mogul debris or Mogul structure, there was tape on it which had some flowers. Now, why in the world they would put flowery tape on a Mogul device back in 1947, I'm not sure. But they said that perhaps what happened was this tape had flowers on it. It was laying in the moist air, and so the flowers blended through the tape and actually became embedded on the material. And so he was looking at material that looked like it was embossed, but it was really not. So, I asked Jesse what he really thought about that possibility.
 
-[01:13:19] Jesse Marcel Jr.:  
+[01:13:19] Jesse Marcel Jr. (recording):  
 I don't think there's anything like that. I when I went down to Roswell, I went by Socorro, New Mexico, to talk to Professor Moore, who was one of the project people on Mogul. He was kind enough to bring a radar target from a mogul balloon to my motel room, where I examined it and had a question very specifically about the tape with the flowers or whatever is on it. And what he described was far different from what I saw. That the tape where these flowers were imprinted were much too wide, maybe an inch or more wide, whereas the figures I saw were much smaller than that. You know, like a quarter of an inch. And I don't think these were rubbed off on the inside surface of that metal beam either.
 
 [01:14:01] John Kirby:  
 Now, were these silver-colored beams, or were they more of a balsa wood type?
 
-[01:14:05] Jesse Marcel Jr.:  
+[01:14:05] Jesse Marcel Jr. (recording):  
 Well, they were light like balsa wood, but I don't call them. I recall them as being metal. You know, I built a lot of balsa wood projects. You know, stick models at that time, but so I think I would recognize balsa wood, but my impression was metal, not balsa wood.
 
 [01:14:22] John Kirby:  
 So one of the other things that they claimed in terms of the mogul balloon, a mogul, if I understand correctly, had it was a balloon with rubber on the interior with a silver coating, right? And you know that could explain why it might have been resilient. You could squeeze it and it would pop back. So I asked Jesse Marcel Jr. about that. One of the unique things about the mogul balloon construction, as I recall, is it was foil on a rubberized backing, which might have given it some strange resilient characteristics. Did it look anything like that? As far as you can recall,
 
-[01:14:54] Jesse Marcel Jr.:  
+[01:14:54] Jesse Marcel Jr. (recording):  
 Well, you know, I asked Dr. Moore about the foil because the foil I saw was not backed with or reinforced in any way, shape, or form. Now the foil he showed me with the current, with that mobile target they had there, was paper backed. And he did say that the foil was paper backed. There was other foil that was not paper backed, but he did have some sort of structural rigidity to it. But the foil I saw did not have anything like that. Not no reinforcement at all.
 
 [01:15:23] John Kirby:  
 A while back, there was a film released from Ray Santilli showing wreckage from the Roswell crash. Supposedly, did the wreckage that you saw look anything like the wreckage shown in the footage?
 
-[01:15:33] Jesse Marcel Jr.:  
+[01:15:33] Jesse Marcel Jr. (recording):  
 No, I can't say it did at all. You know, there's no no comparison of the items they showed in the film was much too big, and the letters looked different too.
 
 [01:15:44] John Kirby:  
@@ -841,7 +841,7 @@ All right.
 [01:16:21] John Kirby:  
 Can you describe any of the characters in more detail? I think you mentioned flowers were there geometrical shapes as well.
 
-[01:16:26] Jesse Marcel Jr.:  
+[01:16:26] Jesse Marcel Jr. (recording):  
 Yeah, you know, I didn't see flowers, but these were more like geometric shapes, like truncated pyramids. The one I remember in particular looked like a ball on top of a pyramid that was truncated, so like a seal balancing a ball on its nose. That's the reason I recall that one.
 
 [01:16:48] John Kirby:  
@@ -850,13 +850,13 @@ And you know, Art. It seems like there are so many people saying they were sworn
 [01:17:07] Art Bell:  
 Right.
 
-[01:17:11] Jesse Marcel Jr.:  
+[01:17:11] Jesse Marcel Jr. (recording):  
 Well, what happened is that night. You know, we packaged the debris back up and put in the car, and he drove off. And I didn't see him for a while, maybe not the next day or maybe the day after that. I'm not sure. But when he came in, he was quite clear that we were not to talk about this any longer.
 
 [01:17:28] John Kirby:  
 Now, in the Roswell film, it showed that you had a piece of debris which you had to give back. Is that true?
 
-[01:17:33] Jesse Marcel Jr.:  
+[01:17:33] Jesse Marcel Jr. (recording):  
 Not true. So didn't keep any of it.
 
 [01:17:38] John Kirby:  
@@ -874,13 +874,13 @@ Sure.
 [01:17:55] John Kirby:  
 I asked him what happened afterward to his dad. Here's what he said: How do you think that affected your dad and affected your dad's career?
 
-[01:18:02] Jesse Marcel Jr.:  
+[01:18:02] Jesse Marcel Jr. (recording):  
 Well, you know, I don't think it affected him or his career very much. You know, as far as that not being able to tell the difference between a radar balloon and a self flanking sensor, he did have training in radar school, which I'm sure he recognized the different types of radar targets. The Roland target is for sure, which is what the mobile balloon carried. So he did not confuse what he saw with a radar target, and I can tell you right now, what I saw was not a radar target either, because I you know enough about that to tell that. And but as far as causing problems for his career, it did not cause any problems for the career because actually he was promoted a short time after that.
 
 [01:18:43] John Kirby:  
 Did he ever give you any more details about the crash or the debris afterwards?
 
-[01:18:47] Jesse Marcel Jr.:  
+[01:18:47] Jesse Marcel Jr. (recording):  
 Well, we oh years later we briefly discussed it, and I that's after he'd come back from a trip out there to the head to one of the stations there in New Orleans, and I asked him, " Was there any debris left?" He said, " No, they vacuumed the whole head up," as you know. And we briefly described what we recall seeing as the oh what the metal looked like, the beams, and what the writing looked like, and we all kind of coincided what we recall.
 
 [01:19:17] John Kirby:  
@@ -907,7 +907,7 @@ It's curious. I don't know why, but when after Jesse Senior got back from Roswel
 [01:20:58] Art Bell:  
 All right, let's give it a try.
 
-[01:21:01] Jesse Marcel Sr.:  
+[01:21:01] Jesse Marcel Sr. (recording):  
 Finally got back home. How you got to Roswell? Rough. Oh man, tired. I'm happy to be back home. I guarantee you. Yeah. It's a, it's quite an ordeal. Yeah, but this is three days of it. And besides, the second day I spent all day looking for that ranch where we found that stuff. Huh. We finally located. It was too late to take pictures, so we had to drive all the way back into Roswell. And the next morning we took off and went out there and they got their pictures. But the only thing we ran into high winds.
 
 [01:21:35] Jesse Marcel Jr. (recording):  
