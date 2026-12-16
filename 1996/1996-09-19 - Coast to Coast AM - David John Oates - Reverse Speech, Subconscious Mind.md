@@ -403,7 +403,7 @@ In this next example.
 [00:28:29] Art Bell:  
 Okay, here we go.
 
-[00:28:30] Unknown Speaker 3:  
+[00:28:30] Unknown Speaker 3 (recording):  
 The worst thing you can have that you can ever have is have your argument tape. I I would say anybody out there that's married or in a relationship, just turn a tape recorder on the next time you have an argument and play it back. You will
 
 [00:28:43] Art Bell:  
@@ -415,19 +415,19 @@ Yeah, right. I'll just play that one more section forwards again because that's 
 [00:28:55] Art Bell:  
 You. All right.
 
-[00:28:57] Unknown Speaker 3:  
+[00:28:57] Unknown Speaker 3 (recording):  
 Turn a tape recorder on the next time you have an argument and play it back. You will not believe that was you.
 
 [00:29:02] David John Oates:  
 And backwards he says, I skinned them all.
 
-[00:29:07] Unknown Speaker 3:  
+[00:29:07] Unknown Speaker 3 (recording):  
 I skinned them all. I skinned them all. I skinned them all.
 
 [00:29:12] David John Oates:  
 And what I and what I want to do now is just play it forwards and backwards, forwards and backwards at at the precise point where the reversal occurs. In essence, all we just turn a tape recorder on next time, and that is the exact word that caused that speech reversal to occur. So here it is: forwards, backwards, forwards, backwards.
 
-[00:29:33] Unknown Speaker 3:  
+[00:29:33] Unknown Speaker 3 (recording):  
 Just turn the tape recorder on the next time. Now it's getting tomorrow. Just turn the tape recorder on the next time. Now it's getting tomorrow.
 
 [00:29:42] David John Oates:  
