@@ -1045,7 +1045,7 @@ That's an odd juxtaposition, but thanks a lot. I've been trying, you know, as I 
 People do that. All right. Well, listen. Remember, beginning this coming Sunday, Dreamland on KABC.
 
 [01:15:31] Caller 16 (Max):  
-Oh, but also people from Norms were saying they get it on their stations. I've had no problem here in Santa Monica getting on KBEG from Las Vegas. KBEG. I've been transist already. I have to kind of like you know turn around a bit, but you get it no problem.
+Oh, but also people from Norms were saying they get it on their stations. I've had no problem here in Santa Monica getting on KVEG from Las Vegas. KVEG. I've been transist already. I have to kind of like you know turn around a bit, but you get it no problem.
 
 [01:15:45] Art Bell:  
 Well, I'm glad it filled the bill. Hey, thanks,
