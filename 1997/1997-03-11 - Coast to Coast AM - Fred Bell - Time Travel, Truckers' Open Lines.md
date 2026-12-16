@@ -4401,13 +4401,13 @@ But let me tell you one thing. I'll give you my opinion about Mister Bell. I thi
 [03:23:40] Art Bell:  
 I am still considering Doctor Bell. I thought he was fascinating, and and so I'm sorry I can't be. You know, I'm thinking it over, so I can't be pinned down more than that right now. But I will render up to you my opinion. I am very thoughtful about Doctor Bell, and I do not dismiss him easily. And we may have him back. You know, it's one of those things that you listen and you digest and you you try and decide not easily. West of the Rockies, you're on the air. Hi.
 
-[03:24:20] Caller 61:  
-Hi, are this the Italian Stallion?
+[03:24:20] Caller 61 (Italian Stallion):  
+Hi. This is the Italian Stallion.
 
 [03:24:22] Art Bell:  
 Yes, sir.
 
-[03:24:22] Caller 61:  
+[03:24:22] Caller 61 (Italian Stallion):  
 I just want to compliment you on that rerun show, John Zajac. On Sunday, yes. He was right on with a lot of stuff, but I think a real interesting show would be on insects because insects will be here when we all die, and they'll be here long after the world has come to an end. They tell us when.
 
 [03:24:42] Art Bell:  
