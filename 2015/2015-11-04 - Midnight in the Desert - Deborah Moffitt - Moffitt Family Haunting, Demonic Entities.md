@@ -1454,7 +1454,7 @@ Yeah, I wanted people to see it. I wanted people to realize that you know this h
 A dead. Okay, your books are A Deadly Haunting and Unwelcomed.
 
 [01:27:01] Deborah Moffitt:  
-The Deadly Haunting is the fiction version. It's based on the true story, but it's more fictionalized. But 95% of it's accurate.
+*A Deadly Haunting* is the fiction version. It's based on the true story, but it's more fictionalized. But 95% of it's accurate.
 
 [01:27:08] Art Bell:  
 Okay,
