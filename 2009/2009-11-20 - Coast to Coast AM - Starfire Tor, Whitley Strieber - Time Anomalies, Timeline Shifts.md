@@ -121,7 +121,7 @@ It certainly has been. We talk on the phone every now and then.
 Oh yeah.
 
 [00:29:31] Art Bell:  
-It's been a while on the air. Now, I didn't know you were involved with Starfire at all. Actually, until yesterday, that's how out of the loop I guess I am. But you, you've actually had experience in this area, right?
+It's been a while on the air. Now, I didn't know you were involved with Starfire at all. Actually, until yesterday, that's how out of the loop I guess I am. But you've actually had experience in this area, right?
 
 [00:29:49] Whitley Strieber:  
 Well, I'm gonna. Yes, I have. And the interesting thing about knowing Starfire is this: that before we knew her, Anne and I had never been conscious of anything like this. If they these experiences, and a little while later, I'm going to tell you a doozy. They happen actually probably a lot. Starfire could tell you how often. But once you're around her and she's, you listen to her explaining this stuff, you begin to notice them. And we had a couple that I talked about with George the other night, and one I didn't mention to him happened right at the same period, right after we had met Starfire and really gotten into this a little bit and gotten to thinking about it. And that was we were walking home, and it was a perfectly normal afternoon, and we knew where we were. There was no secret. We were crossing a street, we were about three blocks from home, and we were in the middle of the street. I just looked up and down the street, and then suddenly we were in front of our building, in front of our condo, with absolutely no. It was just astonishing.
