@@ -1162,8 +1162,11 @@ Thing that got me was I thought he said at first that the progressive jackpot wa
 [00:55:35] Art Bell:  
 No, no, no, he said I believe he said $72,000. Isn't that right, Roger?
 
-[00:55:40] Unknown Speaker 2:  
-Yep, that's right. So he said he said that both at the same time.
+[00:55:40] Caller 25 (Roger):  
+Yep, that's right.
+
+[00:55:41] Unknown Speaker 2:  
+So he said he said that both at the same time.
 
 [00:55:44] Art Bell:  
 So okay, so they thought they caught you misstating a figure. I say all right, well that's two for trash. Wild card line, you're on the air. Roger's story of riches in Vegas, truth or trash. Hello there. No, east of the Rockies, you're on the air. What do you think of Roger's story?
