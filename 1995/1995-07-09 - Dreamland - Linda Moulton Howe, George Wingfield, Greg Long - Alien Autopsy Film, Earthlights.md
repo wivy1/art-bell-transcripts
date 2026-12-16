@@ -41,8 +41,11 @@ Now, having set this up and that these black and white photos in the film are ex
 [00:06:41] Unknown Speaker 1:  
 Hi, George.
 
+[00:06:42] Art Bell:  
+Hi, George.
+
 [00:06:43] Linda Moulton Howe:  
-Hi, George. What would you right now say is the very best argument for the veracity of this film, given the fact that Congressman Schiff and possibly other congressmen have been being shown this Ray Santilli film as recently as the last two weeks in Washington?
+What would you right now say is the very best argument for the veracity of this film, given the fact that Congressman Schiff and possibly other congressmen have been being shown this Ray Santilli film as recently as the last two weeks in Washington?
 
 [00:07:02] George Wingfield:  
 Well, there are several things about this film which are very curious indeed, and we have to consider very carefully. When the autopsy sequence was screened on May 5 in London, Ray Santilli invited one of England's leading pathologists to view this and give an opinion on what he saw. People have denigrated Ray Santilli at the event. Charlotte Ford, only emerged later. They'd invited the pathologist along, and this doesn't strike me as being the action of a guilty man. He's trying to put across a scam.
