@@ -124,7 +124,13 @@ And viewers.
 Yeah, there
 
 [00:13:22] Art Bell:  
-You are. All right, Linda, wonderful, a wonderful, right on the money report, and boy, there's a lot to think about out there. Good. Thank you, Linda. Thank you, Art. Take care. That is, of course, Linda Moulton Howe, and generally, I think she is. She hates me to say this, but she is the the leading investigative journalist. We'll put it that way, into crop circles and animal mutilations. All right. Because Hawaii and Doctor Brian O'Leary, Doctor, are you there?
+You are. All right, Linda, wonderful, a wonderful, right on the money report, and boy, there's a lot to think about out there. Good. Thank you, Linda.
+
+[00:13:30] Linda Moulton Howe:  
+Thank you, Art.
+
+[00:13:31] Art Bell:  
+Take care. That is, of course, Linda Moulton Howe, and generally, I think she is. She hates me to say this, but she is the the leading investigative journalist. We'll put it that way, into crop circles and animal mutilations. All right. Because Hawaii and Doctor Brian O'Leary, Doctor, are you there?
 
 [00:13:52] Dr. Brian O'Leary:  
 Yes, hi Art. How are you doing? I
