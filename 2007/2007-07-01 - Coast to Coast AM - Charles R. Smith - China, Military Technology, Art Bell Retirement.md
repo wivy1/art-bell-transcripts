@@ -1460,7 +1460,7 @@ Hello.
 Hi.
 
 [02:27:40] Caller 22 (Michael):  
-I listen to Coast to Coast AM on KNYE, broadcasting from on ninety five point one FM,
+I listen to Coast to Coast AM on KNYE, broadcasting from Pahrump on 95.1 FM.
 
 [02:27:47] Art Bell:  
 And so it shall continue.
