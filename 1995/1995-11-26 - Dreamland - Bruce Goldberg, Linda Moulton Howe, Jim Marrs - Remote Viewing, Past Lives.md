@@ -254,17 +254,14 @@ Well, I'll tell you what
 
 I think they are. In in just to sum it up quickly, there are some of them are from elsewhere, some of them are born and raised here but essentially from non-human of non-human origin. Some of them are from our future, human and non-human. Some of them are from our past, human and non-human. Our own dead are involved in this and are actively participating.
 
-[00:26:55] Art Bell:  
-What's happening is huge. It's massive. What would you say to the average person if they are on the edge of or beginning to experience an encounter? Would you say, A, embrace it and go with it, or B, run like hell?
+[00:26:55] Whitley Strieber:  
+What's happening is huge. It's massive.
+
+[00:26:58] Art Bell:  
+What would you say to the average person if they are on the edge of or beginning to experience an encounter? Would you say, A, embrace it and go with it, or B, run like hell?
 
 [00:27:13] Whitley Strieber:  
-Neither. I would say, take
-
-[00:27:15] Whitley Strieber:  
-What you can
-
-[00:27:16] Whitley Strieber:  
-From it, but be cautious and be wise. Because if you embrace this totally, you're making yourself out to be a fool. If you run from it, you're wasting it. So go for it.
+Neither. I would say, take what you can from it, but be cautious and be wise. Because if you embrace this totally, you're making yourself out to be a fool. If you run from it, you're wasting it. So go for it.
 
 [00:27:33] Art Bell:  
 Take what you can from it. Be careful. Take each wary step. One
