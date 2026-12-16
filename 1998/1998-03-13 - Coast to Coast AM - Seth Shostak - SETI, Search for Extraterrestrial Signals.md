@@ -2201,13 +2201,13 @@ Well, thank you, Lynette, and good night. East of the Rockies, without a whole l
 I'm calling from Georgia. Hi, Art. I recently read a book called The Sirius Mystery by Robert Temple. I think his name was. I was wondering if the doctor had ever read that book and what he thought about it.
 
 [02:44:35] Seth Shostak:  
-Well, I haven't, Art.
+Well, I haven't, Art, so give me a one-sentence synopsis.
 
-[02:44:36] Art Bell:  
-So give me a one sentence synopsis.
+[02:44:38] Art Bell:  
+Yeah.
 
-[02:44:38] Caller 14:  
-Yeah. He just talks about the star system Sirius and about an African tribe that knew about the dark companion like thousands of years ago.
+[02:44:40] Caller 14:  
+He just talks about the star system Sirius and about an African tribe that knew about the dark companion like thousands of years ago.
 
 [02:44:50] Art Bell:  
 The Sitchin thing, I think, is what he's talking about, and that postulates that there is a rogue planet that every so often ten or twelve thousand years or whatever it is, returns, bringing with it great changes and disasters here on Earth and all the rest of it. And there are people that have theorized that there may be such a planet on a very long return cycle.
