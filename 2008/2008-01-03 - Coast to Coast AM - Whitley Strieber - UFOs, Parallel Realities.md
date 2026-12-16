@@ -869,10 +869,10 @@ Well, you know, about to ask that, have you ever been concerned that you might a
 Absolutely. I have many times. I think of that all the time. In fact, Art, I normally wake up about 4:30 every morning, but and I have since I had the first close encounter experience in 1985, with in a state of shock. I go I wake up. I feel like something is about to go wrong, and I wake up suddenly. And yes, I have felt often, and I have been very obsessed with the possibility of people getting caught up in this and never coming back. Never really found a case. I found a couple of hints. There were hints here and there in the Communion letters, the letters we received, and there were a few cases that came up that are reflected in fictionally in my book, The Grays. That you know, there's I sort of I created a situation in The Grays where a woman is taken, but she eventually gets back. And I've often wondered, are there cases where people disappear and never come back?
 
 [01:32:00] Art Bell:  
-Well, of course there are a lot of cases of people disappearing.
+Well, of course there are.
 
 [01:32:03] Whitley Strieber:  
-That happens all the time. It happens to the point where the police are not really very good about investigating cases of adult disappearance, especially if there's family trouble and so forth, but you think about here, and this is a very highly organized society. In Europe, it's highly organized. Most of the world aren't. It's not organized. People just disappear all the time.
+There are a lot of cases of people disappearing. That happens all the time. It happens to the point where the police are not really very good about investigating cases of adult disappearance, especially if there's family trouble and so forth, but you think about here, and this is a very highly organized society. In Europe, it's highly organized. Most of the world aren't. It's not organized. People just disappear all the time.
 
 [01:32:29] Art Bell:  
 Oh, absolutely correct.
