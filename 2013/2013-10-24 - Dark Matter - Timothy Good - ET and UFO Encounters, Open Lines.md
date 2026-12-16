@@ -221,7 +221,7 @@ Could be.
 And how could you not test it further?
 
 [00:38:43] Timothy Good:  
-There's just something about these guys that I've encountered about their sort of demeanor and the presence. There's something. There's just something different about these people.
+It could be, but there's just something about these guys that I've encountered about their sort of demeanor and the presence. There's something. There's just something different about these people.
 
 [00:38:56] Art Bell:  
 For me, where are you from? How did you get here? Why are you here?
