@@ -359,7 +359,13 @@ Well, they still get to call me names, but that's all right. I don't care. I wil
 Thank you.
 
 [00:27:09] Art Bell:  
-Thank you, and I will ask Gary about that, of course. On my international line, you are on the air. Good morning. Hello. Hello there.
+Thank you, and I will ask Gary about that, of course. On my international line, you are on the air.
+
+[00:27:14] Caller 2:  
+Good morning. Hello?
+
+[00:27:16] Art Bell:  
+Hello there.
 
 [00:27:17] Caller 2:  
 Is this Art?
