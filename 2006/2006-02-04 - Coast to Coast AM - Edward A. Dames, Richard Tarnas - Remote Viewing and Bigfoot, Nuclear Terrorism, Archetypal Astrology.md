@@ -665,7 +665,7 @@ You don't start off with very difficult questions, do you?
 No, I don't. I just you'll have to put up with me. I'm pretty directed when I'm interested in something, and you know, I mean, I read this and it says study of consciousness, and so it's a damn good question, and I know it's probably not answerable. So just you know, do the best you can.
 
 [00:39:29] Richard Tarnas:  
-Well, I think first of all, if consciousness is a mystery, it's something that we all are experience in our every moment. It's the what we're embedded in, in a sense. Nothing that we believe exists exists outside of the medium. Everything that we experience is experienced through the medium of consciousness. So it's a kind of oceanic realm that we're just immersed in all the time. It's kind of like consciousness is the we're the fish in the ocean in the same sense that human beings are in consciousness.
+Well, I think first of all, if consciousness is a mystery, it's something that we all experience in every moment. It's the what we're embedded in, in a sense. Nothing that we believe exists exists outside of the medium. Everything that we experience is experienced through the medium of consciousness. So it's a kind of oceanic realm that we're just immersed in all the time. It's kind of like consciousness is the we're the fish in the ocean in the same sense that human beings are in consciousness.
 
 [00:40:18] Art Bell:  
 I have five cats, kitty cats. Are they conscious?
