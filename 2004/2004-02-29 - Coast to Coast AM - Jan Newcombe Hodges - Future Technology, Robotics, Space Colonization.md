@@ -441,13 +441,16 @@ Surprise, surprise. That's how we do it here. We don't screen. We just, bim, swi
 My name's Trinity, and I am gay, and I've been listening. So I thought maybe you might have some questions for me.
 
 [00:37:12] Art Bell:  
-Trinity said, "
+Trinity, Trinity.
 
-[00:37:13] Art Bell:  
-Trinity, Trinity,
+[00:37:13] Caller 11 (Trinity):  
+Trinity.
+
+[00:37:14] Art Bell:  
+Trinity.
 
 [00:37:14] Caller 11 (Trinity):  
-Trinity." Yes.
+Yes.
 
 [00:37:15] Art Bell:  
 Get into that phone and yell at us.
