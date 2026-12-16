@@ -1199,7 +1199,10 @@ Sure.
 And we know that if you put two poles together, sometimes they'll push away. Sometimes they will attract each other. Now, if you hold them very close in your hands, it works fine. Well, what happens if you stand on one side of the room and you put the magnet on the other side and you rotate it around? They'll have no effect on the magnet on the other side. What happens if you take one magnet and put it in Los Angeles and one in New York? Obviously, it's not going to have any effect. Now, if you could build magnets that were you know extremely powerful, is it possible? Yes, it's possible within the laws of physics, but it's very impractical. Then you take the same time. So that's magnetism. Well, what about electricity or electric fields? When the first radio came, it was a simple spark that would transmit energy only a few feet. Could you do the same thing and use just an electric field to send a signal from Los Angeles to New York? The answer is yes, but it would take a massive amount of energy. But what we know today,
 
 [01:18:13] Art Bell:  
-You mean an electric field? You mean an, for example, the old spark generator? Exactly. They were gigantic electric fields, very wasteful, very broad, very powerful. They would do the job, but not really very well.
+You mean an electric field? You mean an, for example, the old spark generator?
+
+[01:18:18] David Anderson:  
+Exactly. They were gigantic electric fields, very wasteful, very broad, very powerful. They would do the job, but not really very well.
 
 [01:18:27] David Anderson:  
 Not really very well. But as soon as, but when it was discovered that there was a coupling between an electric field and a magnetic field, what we call electromagnetic waves, which are your listeners, many of them are tuning into if they're not getting a real audio feed off your website. Once we discovered that, now I can take in my hand a small battery, a single nine volt battery, put it in my hand, and power a transmitter that can send electromagnetic waves millions of miles into space.
