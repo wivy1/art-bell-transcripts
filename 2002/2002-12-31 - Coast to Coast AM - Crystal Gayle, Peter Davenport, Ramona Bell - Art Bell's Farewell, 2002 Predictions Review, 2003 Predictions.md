@@ -107,7 +107,7 @@ Super.
 And I hope it does in your area too.
 
 [00:28:06] Art Bell:  
-Okay. Good night, Crystal, and a goodbye. Just good night, and thank you so much.
+Okay. Good night, Crystal. Not goodbye. Just good night, and thank you so much.
 
 [00:28:11] Crystal Gayle:  
 Oh, good night to you.
