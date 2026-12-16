@@ -477,11 +477,14 @@ Thank you, Art.
 [00:41:22] Art Bell:  
 You're very, very welcome.
 
-[00:41:23] Unknown Speaker 2:  
+[00:41:23] Barbara McBeath:  
 Congratulations.
 
 [00:41:25] Art Bell:  
-Oh, thank you. Did you have a chance to zip up to the website and see the beautiful?
+Oh, thank you. Did you have a chance to zip up to the website and see this?
+
+[00:41:29] Unknown Speaker 2:  
+She's beautiful.
 
 [00:41:30] Brendan Cook:  
 She sure did.
@@ -493,7 +496,7 @@ Oh, so you have seen her?
 Yes.
 
 [00:41:34] Brendan Cook:  
-Barbara, actually, I got here late to Barbara's house and walked in the door, and Barbara's like, " You'll never guess what, Art? Art got married." Are you serious? And she's like, " Here, look."
+Barbara, actually, I got here late to Barbara's house and walked in the door, and Barbara's like, " You'll never guess what, Art? Art got married." I was like, "Are you serious?" And she's like, " Here, look."
 
 [00:41:44] Art Bell:  
 Oh,
