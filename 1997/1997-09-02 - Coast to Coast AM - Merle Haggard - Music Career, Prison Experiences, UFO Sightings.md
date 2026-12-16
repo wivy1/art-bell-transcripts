@@ -857,10 +857,22 @@ I didn't like that, and I wanted when I went into the music business and started
 Twenty four years.
 
 [01:35:57] Merle Haggard:  
-With our own sound, and we're still together with we still have not they've not missed paychecks since 1965, and I'm really proud of the band. We have a great man, and we play everything. We play everything from blues to rock and roll to jazz and to uh country and pop. We play all sorts of music. We play Louisiana Cajun music. We call it Paul Cajun. We play reggae. We do it all, whatever is necessary. I'm intrigued by reggae music. I think it's great. This is Bob Marley.  Are you a fan of... Have you heard? I think his name is Bob Marley. He's a big star guy in Jamaica.
+With our own sound, and we're still together with we still have not they've not missed paychecks since 1965, and I'm really proud of the band. We have a great band, and we play everything. We play everything from blues to rock and roll to jazz and to uh country and pop. We play all sorts of music. We play Louisiana Cajun music. We call it Paul Cajun. We play reggae. We do it all, whatever is necessary.
+
+[01:36:37] Art Bell:  
+I'm intrigued by reggae music.
+
+[01:36:40] Merle Haggard:  
+I think it's great. This is Bob Marley.  Are you a fan of... Have you heard? I think his name is Bob Marley. He's a big star guy in Jamaica.
 
 [01:36:53] Art Bell:  
-No, I don't know the name, but I. I'll get you. I'll get your tape. I'd love to hear it. All right, hang tight. We're at the bottom of the hour, and I've got a good question for you when we come back. From the high desert where the weather is weird, this is Coast to Coast AM. Back now to Merle Haggard. Merle, I'm going to ask you a real direct question. You by now you probably made a lot of money. So you must be rich.
+No, I don't know the name, but I've heard.
+
+[01:36:56] Merle Haggard:  
+I'll get you… I'll get you a tape.
+
+[01:36:57] Art Bell:  
+I'd love to hear it. All right, hang tight. We're at the bottom of the hour, and I've got a good question for you when we come back. From the high desert where the weather is weird, this is Coast to Coast AM. Back now to Merle Haggard. Merle, I'm going to ask you a real direct question. You by now you probably made a lot of money. So you must be rich.
 
 [01:37:37] Merle Haggard:  
 Well, now let me say this to you. I've made a lot of money. I've spent a lot of money. I've invested in a resort in Northern California that cost me about fourteen million dollars.
