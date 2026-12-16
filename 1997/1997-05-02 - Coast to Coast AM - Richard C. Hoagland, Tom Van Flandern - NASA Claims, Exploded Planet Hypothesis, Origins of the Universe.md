@@ -2617,13 +2617,13 @@ Most interesting data.
 There have been some remarkable, remarkable photographs. One of the best I've ever seen, Richard. I've got up on my website. It was somebody in Alaska who took a picture of Hale-Bopp with the Northern Lights. To be honest, absolutely blazing away up there.
 
 [03:12:46] Richard C. Hoagland:  
-Well, look at the close-ups from Francois Chollet at Pic du Midi on the JPL Hale-Bopp site. Okay, stunning close-ups of the nucleus and what's around it.
+Well, look at the close-ups from François Colas at Pic du Midi on the JPL Hale-Bopp site. Okay, stunning close-ups of the nucleus and what's around it.
 
 [03:12:59] Art Bell:  
 Well, listen, we apparently. Is that music again? Is that telling us something? It's telling us we've done it again. It was it was really a flyby night, no question about it. Yep. All right, look, we've got to get together again one night and devote a night to just you know what we just did for the last hour because it's a lot of fun and you get a lot of information out that way too. Absolutely. So we'll do that. And
 
 [03:13:22] Richard C. Hoagland:  
-Let me make one thing. I want to thank everybody out there who takes the time and trouble to write or fax NASA and and John Holliman, and we've got lots of good reason to do it.
+Let me make one thing. I want to thank everybody out there who takes the time and trouble to write or fax NASA and Ted Koppel and John Holliman, and we've got lots of good reason to do it.
 
 [03:13:35] Art Bell:  
 It is working, Richard. Get up! It is working. Tell them good night.
