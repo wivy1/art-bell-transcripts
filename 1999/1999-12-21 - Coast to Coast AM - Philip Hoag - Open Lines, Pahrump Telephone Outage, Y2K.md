@@ -368,10 +368,22 @@ No, this is I think two years ago. Two years ago. Is this time of year
 Oh man, it's a north wind and it is wicked. And I it's coming from the north. Yeah, that's right. I've got a feeling that it may have blown over some sort of microwave connection, or you know, I'm just guessing. But we have no. Have you tried to call anybody out long distance, even in Las Vegas?
 
 [00:24:19] Caller 5 (Dave):  
-Yeah, I get my cell phone. My cell phone works. Yeah, cell phones are working for some reason. But that's all right now. I've been people have been calling me, and I've been passing through and messages today. Have you? Yeah, you know, I sure miss you guys. You supply Joe's pizza with that oil. You remember that olive oil? That was good.
+Yeah, I get my cell phone. My cell phone works.
+
+[00:24:21] Art Bell:  
+Yeah, cell phones are working for some reason.
+
+[00:24:23] Caller 5 (Dave):  
+But that's all right now. I've been people have been calling me, and I've been passing through and messages today.
+
+[00:24:30] Art Bell:  
+Have you?
+
+[00:24:30] Caller 5 (Dave):  
+Yeah, you know, I sure miss you guys. You supply Joe's pizza with that oil. You remember that olive oil?
 
 [00:24:38] Art Bell:  
-No, this is a story that the rest of the country has not heard of. My wife and I went to France. And when we were in Paris, we went to this little tiny Italian restaurant, and they brought out a cheese pizza, and I thought, man, how bland a cheese pizza! And then the guy brings out this bottle full of all zillions of different things, and he puts it on the table. And I tried some of it. I put it on the pizza, and I went, "Wow, this is really good!" And so while we were sitting there in the restaurant in Paris, we, my wife, sort of started writing down she could recognize each ingredient floating in the bottle that made this incredible topping for a pizza. And when we got home, she managed to duplicate the recipe, and that's what we took down to Joe's Pizza, which of course is now closed.
+That was good. No, this is a story that the rest of the country has not heard of. My wife and I went to France. And when we were in Paris, we went to this little tiny Italian restaurant, and they brought out a cheese pizza, and I thought, man, how bland a cheese pizza! And then the guy brings out this bottle full of all zillions of different things, and he puts it on the table. And I tried some of it. I put it on the pizza, and I went, "Wow, this is really good!" And so while we were sitting there in the restaurant in Paris, we, my wife, sort of started writing down she could recognize each ingredient floating in the bottle that made this incredible topping for a pizza. And when we got home, she managed to duplicate the recipe, and that's what we took down to Joe's Pizza, which of course is now closed.
 
 [00:25:33] Caller 5 (Dave):  
 Yeah,
@@ -440,7 +452,19 @@ Yes, sir.
 I see.
 
 [00:27:23] Caller 6:  
-Yeah, I tell you what's interesting. In the audience is going to love this. We had a list out. We have our chat list, kind of a mailing list out here of Y2K readiness. Oh yes. And it, you know, everybody went offline and it went crazy, and everybody was going nuts because all the folks couldn't get online. Yeah, I guess most of the dial-up services are down. Yeah, well, for some reason, we're getting mail in now, but for this isn't a little taste of Y2K. This is a big gulp of it. The cell phones are working.
+Yeah, I tell you what's interesting. In the audience is going to love this. We had a list out. We have our chat list, kind of a mailing list out here of Y2K readiness.
+
+[00:27:32] Art Bell:  
+Oh yes.
+
+[00:27:32] Caller 6:  
+And it, you know, everybody went offline and it went crazy, and everybody was going nuts because all the folks couldn't get online.
+
+[00:27:38] Art Bell:  
+Yeah, I guess most of the dial-up services are down.
+
+[00:27:41] Caller 6:  
+Yeah, well, for some reason, we're getting mail in now, but for this isn't a little taste of Y2K. This is a big gulp of it. The cell phones are working.
 
 [00:27:51] Art Bell:  
 A friend of mine went up to the winery and had dinner, and tried to pay for it with a credit card, and that's when we found out that nothing was working.
@@ -542,7 +566,13 @@ So the switch is a- it's a fair sized machine that's in here. That's a computer,
 Have you ever seen it? I too noticed that in the last couple of days, for very very short periods, it would go out. But not more than about 30 minutes at the longest. It's been out since about 5:30 tonight now.
 
 [00:33:39] Caller 7 (Roger):  
-So yeah, I'm. You know, it sounds like there's been some kind of you know major interruption for in and outbound traffic. Now, I we haven't received any out of town calls this evening. You're not going to. Yeah. Well, sometimes you can get it one way. You know, you'll have transmission one direction and not the other. Oh. So you could be receiving calls from out of town, but then isolated getting dialing your calls long distance. Mm-hmm.
+So yeah, I'm. You know, it sounds like there's been some kind of you know major interruption for in and outbound traffic. Now, I we haven't received any out of town calls this evening.
+
+[00:33:52] Art Bell:  
+You're not going to.
+
+[00:33:55] Caller 7 (Roger):  
+Yeah. Well, sometimes you can get it one way. You know, you'll have transmission one direction and not the other. Oh. So you could be receiving calls from out of town, but then isolated getting dialing your calls long distance. Mm-hmm.
 
 [00:34:09] Art Bell:  
 Well, I sure appreciate the information, and I guess we can all take this as a little taste for of Y2K. That's the other thing, of course. I'm wondering about you. Don't suppose, do you?
