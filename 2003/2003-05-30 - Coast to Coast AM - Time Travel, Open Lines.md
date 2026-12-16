@@ -2714,10 +2714,16 @@ That's as good a way to put it as any. I can imagine that there might be reasons
 That could also explain déjà vu.
 
 [02:40:33] Art Bell:  
-It sure could. Good then.
+It sure could, couldn't it?
 
 [02:40:34] Caller 28 (Mark):  
-And how come the UFOs just seem to disappear? Yes. Appear across the sky.
+And how come the UFOs just seem to disappear?
+
+[02:40:38] Art Bell:  
+Yes.
+
+[02:40:38] Caller 28 (Mark):  
+Appear across the sky.
 
 [02:40:39] Art Bell:  
 Yes, and they do that, as in really disappearing to our point of view, anyway. Yeah, you're right. Very good thought, sir.
