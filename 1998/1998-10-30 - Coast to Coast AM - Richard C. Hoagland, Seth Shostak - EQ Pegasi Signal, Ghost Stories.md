@@ -644,7 +644,7 @@ It is 4.5. Okay, well, now at 1453 megahertz, which is where he's tuning on the 
 Yes, it is.
 
 [01:01:36] Seth Shostak:  
-When we were looking at the EQ Peg about four weeks ago with the Arecibo telescope, and by the way, we didn't find the signal; we found interference. We had a beam there because our telescope was so much bigger. That's only - that's about three arcminutes on the sky. So that's about one one-hundredth the size of the full moon, not 35 full moons. That's you know a difference of 3,000, 4,000.
+When we were looking at the EQ Peg about four weeks ago with the Arecibo telescope, and by the way, we didn't find the signal; we found interference. We had a beam there because our telescope was so much bigger. That's only - that's about three arcminutes on the sky. So that's about 1/100 the size of the full moon, not 35 full moons. That's you know a difference of 3,000, 4,000.
 
 [01:01:59] Art Bell:  
 Much- Yeah, very narrow.
