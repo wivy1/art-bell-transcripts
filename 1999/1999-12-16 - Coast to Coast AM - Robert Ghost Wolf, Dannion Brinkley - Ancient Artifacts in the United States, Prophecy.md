@@ -488,7 +488,7 @@ Through the Eye of the Shaman. I have a copy of it here. By the way, it's beauti
 And that's now available. And the new one that's coming, that's going out now, is " Days of Destiny," which " Days of Destiny," which tells about this site and all of these prophecies that have to do with this particular time, and the importance of activating these ancient sites at this time because they were here for a specific purpose, and the purpose was to protect us against what is
 
 [00:36:22] Art Bell:  
-We've been through this with the Hopi. Yep, you brought me the Hopi. We talked to them. They seem to have a somewhat different view. They said you might a you might change it a little, but it's underway and it stop it. Yeah, it cannot be stopped. All right. That said, listen, you don't do promos well. There's a toll free number for these new publications, so let's get that out.
+We've been through this with the Hopi. Yep, you brought me the Hopi. We talked to them. They seem to have a somewhat different view. They said you might a you might change it a little, but it's underway and you can't stop it. Yeah, it cannot be stopped. All right. That said, listen, you don't do promos well. There's a toll free number for these new publications, so let's get that out.
 
 [00:36:54] Robert Ghost Wolf:  
 It's a the numbers 1-800. Oh God, I love it so much. 646, 646-7770, and they can order right now.
