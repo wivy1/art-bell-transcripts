@@ -212,7 +212,13 @@ Not yet.
 Okay, when we come back, we'll tell the audience the rest of the story. Phillip Krapf is my guest. I'm Art Bell, and this is Coast to Coast AM. Ghosts, goblins, aliens, little green guys, blah blah.
 
 [00:26:26] Phillip H. Krapf:  
-I don't know more than one or two people that I knew who believed in that kind of stuff. I know I did not believe in it. Not believe? No, skeptic. Absolutely.
+I don't know more than one or two people that I knew who believed in that kind of stuff. I know I did not believe in it.
+
+[00:26:37] Art Bell:  
+Not a believer?
+
+[00:26:37] Phillip H. Krapf:  
+No, skeptic. Absolutely.
 
 [00:26:41] Art Bell:  
 During those years, I take the Los Angeles Times didn't do a lot of stories on that sort of thing.
@@ -221,7 +227,7 @@ During those years, I take the Los Angeles Times didn't do a lot of stories on t
 I don't think much of the mainstream media did any of those types of stories.
 
 [00:26:59] Art Bell:  
-Are today still a skeptic?
+Are you today still a skeptic?
 
 [00:27:06] Phillip H. Krapf:  
 No.
@@ -308,10 +314,10 @@ The light. And so I, well, okay, let's find out what's going on here. Sure. Jump
 As in a beam, Phillip?
 
 [00:29:48] Phillip H. Krapf:  
-Yes, it was. It was at first kind of a floodlight fashion. It was kind of filling the room, and then it focused into a beam, focused upon me, and this was as you went.
+Yes, it was. It was at first kind of a floodlight fashion. It was kind of filling the room, and then it focused into a beam, focused upon me.
 
 [00:30:01] Art Bell:  
-You were standing. In other words, you wanted to turn the light.
+And this was as you went. You were standing. In other words, you wanted to turn the light.
 
 [00:30:04] Phillip H. Krapf:  
 I was standing. I started to take a couple of steps towards the wall switch.
@@ -326,7 +332,13 @@ Turn on the to turn on the lamp.
 Did you make it?
 
 [00:30:11] Phillip H. Krapf:  
-No. No. I got a couple of steps, and all of a sudden there was. I just didn't feel any weight upon my feet, and next thing I know, I was being drawn up, and it only lasted a couple of seconds.
+No.
+
+[00:30:12] Art Bell:  
+No.
+
+[00:30:12] Phillip H. Krapf:  
+I got a couple of steps, and all of a sudden there was. I just didn't feel any weight upon my feet, and next thing I know, I was being drawn up, and it only lasted a couple of seconds.
 
 [00:30:25] Art Bell:  
 Did you actually have the sensation of being drawn up? In other words, we hear various stories. There are actually eyewitnesses in New York City to a very famous abduction. UN employees, diplomats, and their drivers saw somebody literally taken right through a wall. Now, do you have any idea of how you went through whatever you went through to get where you were going?
