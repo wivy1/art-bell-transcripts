@@ -1253,7 +1253,7 @@ Ron and I, and we are finding some pretty astonishing things. That now that we'v
 Other areas on Mars, not Cydonia,
 
 [02:20:58] Richard C. Hoagland:  
-That have very artificial-looking archeology-type structures, which Ron and I have been scratching our heads over because you found them on Earth. I mean, he was talking about
+That have very artificial-looking archeology-type structures, which Ron and I have been scratching our heads over because if you found them on Earth. I mean, he was talking about
 
 [02:21:08] Art Bell:  
 No, it would make sense, Richard, that there would be other areas that would have been affected by a civilization. We've got to take a break here. We'll be right back from the High Desert. This is Coast to Coast AM, a watershed program. Stay right there.
