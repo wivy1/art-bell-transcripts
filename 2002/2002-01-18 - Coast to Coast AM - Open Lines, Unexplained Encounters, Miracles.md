@@ -2146,7 +2146,7 @@ Well, long story short, he is opposed to it, but he does have a very political b
 You know, cloning is probably going on right now. In all likelihood, human cloning. It's probably already occurred.
 
 [02:25:06] Caller 39 (Stephen):  
-The other tidbit I needed to bring up. I remember quite a while back when the Van's Hall released their most recent album. You've mentioned something about actually having the band's vocalist on your show, and you were quite interested in what the band, not only their background, but their interest in mysticism among other things. Did you ever have any success in contacting their people?
+The other tidbit I needed to bring up. I remember quite a while back when the band Tool released their most recent album. You've mentioned something about actually having the band's vocalist on your show, and you were quite interested in what the band, not only their background, but their interest in mysticism among other things. Did you ever have any success in contacting their people?
 
 [02:25:31] Art Bell:  
 Yes.
