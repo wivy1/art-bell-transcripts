@@ -2018,7 +2018,13 @@ Yes, exactly. They're going to be ghost stories everywhere. You can't throw a ro
 Okay, great.
 
 [02:09:52] Art Bell:  
-Have a great night, sir. Thank you, sir. Billy, Billy, it's your turn. Hello. Hello, Billy. Going once. Going twice. And oh, Billy. No, he's not there. He's not ready. On the phone, you're on the air. Hi.
+Have a great night, sir.
+
+[02:09:53] Patrick Burns:  
+Thank you, sir.
+
+[02:09:56] Art Bell:  
+Billy, Billy, it's your turn. Hello. Hello, Billy. Going once. Going twice. And oh, Billy. No, he's not there. He's not ready. On the phone, you're on the air. Hi.
 
 [02:10:13] Caller 9:  
 Hello. How you doing?
