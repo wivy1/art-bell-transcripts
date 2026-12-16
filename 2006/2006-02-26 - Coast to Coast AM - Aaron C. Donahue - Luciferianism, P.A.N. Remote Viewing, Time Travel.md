@@ -1748,10 +1748,10 @@ What's your point?
 I, in fact, before I call, I came to this conclusion after I called and as I was listening.
 
 [02:08:36] Aaron C. Donahue:  
-Yeah, so
+Yeah, so you made your decision before you called.
 
 [02:08:36] Caller 13:  
-You made your decision before you called. I came with the question.
+I came with the question.
 
 [02:08:38] Aaron C. Donahue:  
 Thank you, caller. Next.
