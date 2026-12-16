@@ -488,16 +488,10 @@ Okay, if it's an unnatural structure, and we can agree, and and you and I are ob
 That's right.
 
 [00:54:10] Richard C. Hoagland:  
-All right. How did get there? Well, I mean, are you
+All right. How did it get there? Well, I mean,
 
 [00:54:13] Edgar Mitchell:  
-Claiming
-
-[00:54:13] Richard C. Hoagland:  
-It's
-
-[00:54:13] Edgar Mitchell:  
-Unnatural?
+Aren't you claiming it's unnatural?
 
 [00:54:15] Richard C. Hoagland:  
 At based on what we looked at, four years of data from manned unmanned missions, I would be hard pressed to explain this as anything now but an an unnatural set. Okay, then you've
@@ -509,7 +503,7 @@ Jumped right into it. Don't gloss it over. If you're having to claim it's unnatu
 Well, no,
 
 [00:54:35] Edgar Mitchell:  
-I would say it has to be natural. As a use Occam's razor, you must approach it with a more simple explanation if possible. And if that doesn't work, go to your unnatural. But why?
+I would say it has to be natural. As a use Occam's razor, you must approach it with a more simple explanation if possible. And if that doesn't work, go to your unnatural. But let's look at natural explanations.
 
 [00:54:49] Richard C. Hoagland:  
 Why is unnatural versus natural a simpler explanation? In your own book, Ed, and I'm sitting here, by the way, fascinated by your book, and I heartily recommend it, The Way of the Explorer. All right, with Dwight Williams. Let's mention your other author, okay?
