@@ -866,10 +866,10 @@ Hi. Hi. I have a question for George, and I have. I'd like to just tell Art that
 I. I live there. All right, turn your radio off, sir.
 
 [01:10:20] Caller 7:  
-Turn your radio
+Turn your radio down.
 
 [01:10:20] Art Bell:  
-Down. No, turn it off. Ah. Otherwise, it'll confuse you.
+No, turn it off. Ah. Otherwise, it'll confuse you.
 
 [01:10:24] Caller 7:  
 Okay, Mr. Bell.
