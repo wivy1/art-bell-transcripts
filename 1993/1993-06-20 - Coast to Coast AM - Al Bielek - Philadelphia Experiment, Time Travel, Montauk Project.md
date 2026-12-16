@@ -781,7 +781,7 @@ That's right. That was not intended. It was not part of the original experiment 
 Holy smokes! Out of state, you're on the air in Las Vegas with Al Bielek. Where are you calling from, please?
 
 [01:30:41] Caller 2:  
-I'm calling from Little Rock, California.
+I'm calling from Littlerock, California.
 
 [01:30:43] Art Bell:  
 Okay, go ahead.
