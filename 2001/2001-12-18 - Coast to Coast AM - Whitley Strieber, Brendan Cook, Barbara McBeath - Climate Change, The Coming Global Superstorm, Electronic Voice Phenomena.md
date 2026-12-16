@@ -1589,8 +1589,11 @@ Yeah, I've had lots of those. What should people do? Fine, go to a cemetery, for
 [01:59:36] Barbara McBeath:  
 I talk to the air.
 
-[01:59:38] Brendan Cook:  
-You just talk to the air. It takes a little getting used to.
+[01:59:38] Art Bell:  
+You just talk to the air.
+
+[01:59:40] Brendan Cook:  
+It takes a little getting used to.
 
 [01:59:42] Barbara McBeath:  
 And you know, and you don't have to go out at night if there's city ordinances, or if a person is afraid, they should never go by themselves. They should take at least somebody with them, and just take a stroll through the cemetery. They're very peaceful during the day, and because many of these voices that we have played on the shows have been recorded during the day,
@@ -1605,7 +1608,7 @@ Doesn't have to be at night. We just go out at night because it's more quiet.
 Well, I probably wouldn't be inclined mostly to go out at night.
 
 [02:00:22] Barbara McBeath:  
-And you know, and people that aren't really into this, I can see where they would be afraid of it, and so they can, if they want to try it, they can do it in the daylight. Well, there aren't have to be at night.
+And you know, and people that aren't really into this, I can see where they would be afraid of it, and so they can, if they want to try it, they can do it in the daylight. It doesn't have to be at night.
 
 [02:00:36] Art Bell:  
 Okay, well, there are a lot of people who think that you're taking a risk, that you're opening a door, that what you're doing is the equivalent of sitting down to play with a Ouija board.
