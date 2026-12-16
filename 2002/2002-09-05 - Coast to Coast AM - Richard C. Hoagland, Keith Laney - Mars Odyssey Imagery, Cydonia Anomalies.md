@@ -2018,10 +2018,10 @@ Yes.
 This was created. The image Keith got is a copy of an image created from the spacecraft data files, which are called P and M files, and it was made according to our Unix expert. We have one of those. His name is Holger Isenberg in Dortmund, Germany. He actually is getting a degree in computer science and engineering, and he works as a Unix administrator in Dortmund at the university. So here's an expert in Unix systems. He's the one who told us when we sent him the image.
 
 [01:29:59] Art Bell:  
-Okay. All right. So, all right. Okay. This image is made on an
+Okay. All right. So, all right. Okay.
 
 [01:30:02] Richard C. Hoagland:  
-Old government system.
+This image is made on an old government system.
 
 [01:30:05] Art Bell:  
 Fine. Let me concede, it came from NASA or it came from the government.
