@@ -386,7 +386,7 @@ Now, I've got the kind of mind like yours, Art. I don't shut up when I've got a 
 We go,
 
 [00:40:39] Brad Steiger:  
-And it turns. It stops in the hallway, moves into the bedroom, and then zink. Here is the tall, hooded being again. So I say, not tonight. Tonight, you know, there is no way you're putting the whammy on me. You know, I'm going to have some answers here, and of course, just like that, once again, because I jumped up again. You know, I was ready to grab him and shake him.
+And it turns. It stops in the hallway, moves into the bedroom, and then zink. Here is the tall, hooded being again. So I say, now tonight, tonight, you know, there is no way you're putting the whammy on me. You know, I'm going to have some answers here, and of course, just like that, once again, because I jumped up again. You know, I was ready to grab him and shake him.
 
 [00:41:06] Art Bell:  
 Yeah,
