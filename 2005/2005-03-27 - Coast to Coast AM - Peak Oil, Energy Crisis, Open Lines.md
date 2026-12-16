@@ -1257,10 +1257,10 @@ Right.
 That merchandiser will buy it from there, import it with subsidized cheap petroleum products, and bypass the local farmer.
 
 [01:33:18] Art Bell:  
-Mm-hmm. So about this crisis, you think it's real? I
+Mm-hmm. So about this crisis, you think it's real?
 
 [01:33:23] Caller 16 (Stephanie):  
-Definitely do.
+I definitely do.
 
 [01:33:23] Art Bell:  
 You do. At what pump price? I'm assuming that you have a car or vehicles and and do buy gas occasionally.
@@ -2620,13 +2620,7 @@ Well, the technology. I mean, we got to look at this now. I mean, the changes ha
 Seems like it ought to be underway right now, doesn't it?
 
 [02:42:29] Caller 31:  
-Yeah, I'm glad that you
-
-[02:42:30] Art Bell:  
-Actually have the
-
-[02:42:30] Caller 31:  
-Show. This is really, this is very important.
+Yeah, I'm glad that you actually have the show. This is really, this is very important.
 
 [02:42:32] Art Bell:  
 I think it is important too. And yes, we should be doing all of this stuff now. But even that said, all it's going to do, I think, you know, if this article is and other articles like it are correct, it's going to push the date of the real reckoning a few years away. So I'm not saying we shouldn't be doing it. We should, but it might only be pushing it a few more years away. We really need more than just sort of what we can do right now. I mean, we can do solar panels. We can do wind power. We can do ocean power. We can build more dams. We can do more even nuclear plants.
