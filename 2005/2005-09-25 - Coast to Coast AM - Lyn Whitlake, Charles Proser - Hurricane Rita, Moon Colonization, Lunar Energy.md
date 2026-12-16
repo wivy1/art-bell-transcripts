@@ -433,7 +433,7 @@ That's correct.
 So we're going to see a as the ice is melting, and it is, and they've shown that in satellite photos.
 
 [00:42:52] Art Bell:  
-Have you seen the satellite photographs? Yeah. Chip of the North Pole, for example.
+Have you seen the satellite photographs, Chip, of the North Pole, for example?
 
 [00:42:57] Charles Proser:  
 North Pole and the South Pole.
@@ -1294,13 +1294,13 @@ That's a great question. I think that we have an antagonistic view of things now
 Why not?
 
 [01:47:18] Charles Proser:  
-I all I can tell you is the Sierra Club had a big convention a couple weeks ago. I offered to go up there and have my documentary available, and the answer I got back was no, we don't want you there.
+I all I can tell you is the Sierra Club had a big convention a couple weeks ago. I offered to go up there and have my documentary available, and the answer I got back was, "No, we don't want you there."
 
 [01:47:34] Art Bell:  
 Isn't that interesting?
 
 [01:47:35] Charles Proser:  
-We have to fix stuff on Earth before we can go to space.
+"We have to fix stuff on Earth before we can go to space."
 
 [01:47:39] Art Bell:  
 So they're unwilling to even consider the presentation.
