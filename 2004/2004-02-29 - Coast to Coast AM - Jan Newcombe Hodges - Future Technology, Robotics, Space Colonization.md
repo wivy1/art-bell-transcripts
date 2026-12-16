@@ -3260,10 +3260,7 @@ I'm looking up. Thank you.
 God bless you. Take care. All right, we we don't want to have more time. Gosh. Tamashii, right? A Primer for Tomorrow. Your book, you will personally autograph.
 
 [02:51:20] Jan Newcombe Hodges:  
-Yes, I will personally autograph
-
-[02:51:22] Jan Newcombe Hodges:  
-8 million copies.
+Yes, I will personally autograph 8 million copies.
 
 [02:51:23] Art Bell:  
 And all they have to do is go to your website, which is
