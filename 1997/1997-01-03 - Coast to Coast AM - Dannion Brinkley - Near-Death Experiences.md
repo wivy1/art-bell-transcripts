@@ -2121,7 +2121,7 @@ Good morning, gentlemen.
 Good morning, sir.
 
 [02:59:09] Caller 13 (Will):  
-This is Will listening to WDDY, Madison, Wisconsin.
+This is Will listening to WTDY, Madison, Wisconsin.
 
 [02:59:13] Art Bell:  
 All right,
