@@ -77,7 +77,7 @@ He was there at the meeting.
 He was at the meeting, yes. What I said was that I saw myself in a position to provide information I thought would be important for Doctor Schor in his investigations, because of the high-level connections between this government, the American government, and Egypt that can be proven now through the NASA connection, up to and including certain NASA personnel that were pivotally important. You know, there there is a there's a key Egyptian whose name I don't really want to mention a lot tonight, who shows up
 
 [00:15:43] Graham Hancock:  
-For you to share that with the public, Richard.
+Well, let's share that with the public, Richard.
 
 [00:15:45] Richard C. Hoagland:  
 Well, because I don't.
@@ -137,7 +137,7 @@ I'm here. Yes, of course I'm here.
 And hence the reason why we sided with you in London and Leeds, Richard, is very much your long-standing campaign to have the matter concerning the Cydonian enigma, the Mars monuments issue, brought to the public in an open way. We believe that you and us stand for the same thing, and at this stage, I think that we hope that you'll support this openness.
 
 [00:24:19] Richard C. Hoagland:  
-Well, I do support. I'm very, I'm very, very pleased that that you've have discussed carte blanche statement by Joe Schor to let us know what went on. Let me let me let me carry on with with. Let me make a couple of points.
+Well, I do support. I'm very, I'm very, very pleased that that you have this carte blanche statement by Joe Schor to let us know what went on. Let me let me let me carry on with with. Let me make a couple of points.
 
 [00:24:33] Robert Bauval:  
 You must have discussed.
