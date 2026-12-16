@@ -51,7 +51,7 @@ All right. So the title, though, Brotherhood of the Screaming Abyss. How'd you c
 Where did that come from?
 
 [00:12:42] Art Bell:  
-Well, I don't know. It says book. What it says here at the bottom: "Book Brotherhood of the Screaming Abyss." My life with Terence McKenna.
+Well, I don't know. It says book. What it says here at the bottom: Book, *Brotherhood of the Screaming Abyss: My Life with Terence McKenna*.
 
 [00:12:50] Dennis McKenna:  
 Yes, that's right. Well, the title is kind of tongue-in-cheek, Art, in some ways. When we were very young, when we were about twenty, we got into some pretty interesting, delusional, maybe or conceptual places that led us to trips off to the Amazon in 1981 and 1971 in search of this legendary drug oo-koo-hé, and the reasons behind that are more complex. But to the question, our band of explorers. It wasn't just Terence and myself. There were other people involved, but our band of people that went down there we called ourselves the Brotherhood of the Screaming Abyss.
