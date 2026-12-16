@@ -2409,7 +2409,13 @@ And here's what I would suggest. In preparation, and it will take some time to a
 I'm with him,
 
 [02:25:16] Caller 23 (Frank):  
-And he's potentially could get into some trouble. In fact, you know, I don't want that. But it's for the good.
+And he's potentially could get into some trouble. In fact, you know,
+
+[02:25:23] Art Bell:  
+I don't want that.
+
+[02:25:25] Caller 23 (Frank):  
+But it's for the good.
 
 [02:25:28] Art Bell:  
 All right, let's do this. Let us set up something by email. I'm Art Bell at `artbell.com`, and we can set up whatever you want.
