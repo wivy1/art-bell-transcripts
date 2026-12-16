@@ -407,7 +407,7 @@ Yes, thank you. That's one of the things I was hoping for, and my email address 
 Right, and Linda, our other guest, John Anthony West, has provided a link which we've got up on the website right now, which gives you a virtual tour of Egypt. I mean, it's awesome. So, audience, I'd again see that too.
 
 [00:33:27] Linda Moulton Howe:  
-Yes, that is an amazing website, and John also has a website for his research and his communication, which is `www.jawest`.
+Yes, that is an amazing website, and John also has a website for his research and his communication, which is `www.jawest.com`.
 
 [00:33:37] Art Bell:  
 We've got a link for that. We've got a link for that also.
