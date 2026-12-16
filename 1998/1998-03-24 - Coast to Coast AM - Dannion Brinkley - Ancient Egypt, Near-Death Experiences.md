@@ -245,10 +245,16 @@ We know they're not. We not only, but you know what, Art? What is so great about
 Brought some. I've got one ton or more limestone rock, and he said, "Here, Art, is how the pyramids were built." And he showed this guy tap tap tap tap tap, crack crack crack crack, and before you know it, this giant limestone cracks precisely in half, and each side falls on the ground, and you go, "Oh my God!" But then, and so then he stands there and says, "And this, Art, is how Egyptians built the pyramid. I mean, with all the Prina Hazayas, with all the pride and the pomposity, he's an amazing man. I'm telling you, Dannion, this is not a man who could face the prospect that all he knows is wrong.
 
 [00:22:48] Dannion Brinkley:  
-Well, that can be said about a lot of us, aren't?
+Well, that can be said about a lot of us, Art.
 
 [00:22:51] Art Bell:  
-That's well, yes. You know that can be said about a lot of us. You know about the Brookings report, right?
+That's well, yes.
+
+[00:22:53] Dannion Brinkley:  
+You know, that can be said about a lot of us.
+
+[00:22:55] Art Bell:  
+You know about the Brookings report, right?
 
 [00:22:58] Dannion Brinkley:  
 No, no.
