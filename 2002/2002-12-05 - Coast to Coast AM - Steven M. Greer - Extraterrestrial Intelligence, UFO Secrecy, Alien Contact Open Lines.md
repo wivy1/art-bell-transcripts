@@ -1428,7 +1428,7 @@ But
 Again, the question is, friend or foe?
 
 [01:53:05] Caller 12 (Karen):  
-Well, they were definitely always telling the truth to me, always warning me about situations and people. I would say, if they always told the truth, which they did, they were but they were also not of the gray. I was always taught that the grays were not good.
+Well, they were definitely always telling the truth to me, always warning me about situations and people. I would say, if they always told the truth, which they did, they were friend. But they were also not of the gray. I was always taught that the grays were not good.
 
 [01:53:22] Art Bell:  
 Not our friends. All right. Well, thank you very much. Well, all right. So, friend, you know that sounds almost more like a sort of a guardian angel, sort of light story to me. And I'm not sure I would even put that in the classification of alien. Well, I would put that in a sort of a, you know, again, Stanton's gray box. I think that's got to go in the gray box. East of the Rockies, you're on the air. Hello. Hello there. East of the Rockies, you're on the air. Now or never.
