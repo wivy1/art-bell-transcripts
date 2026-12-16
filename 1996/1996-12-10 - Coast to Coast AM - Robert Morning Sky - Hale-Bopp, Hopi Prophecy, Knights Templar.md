@@ -883,10 +883,8 @@ All right,
 [02:07:30] Caller 7 (Alan):  
 And my name is Alan. And he kind of lost me. He talked about a snail and the number seven, and that was one of my questions: where the snail and the seven were.
 
-Seven
-
 [02:07:44] Art Bell:  
-Seasons, sir. Probably hunting seasons or equating to years.
+Seven seasons, sir. Probably hunting seasons or equating to years.
 
 [02:07:49] Caller 7 (Alan):  
 He talked about the crop circles and the snail.
@@ -1071,10 +1069,10 @@ Yes, sir, they are. They're here to my home, my office, in my house.
 You're going to be busy.
 
 [02:24:50] Robert Morning Sky:  
-Well, I hope, sir. I I really hope that's the case because I really think it's a significant time. And in these last couple moments, Art, again to you and Mr. Shramek, thank you for for starting the the new examination of the comet Hale-Bopp. Thank you for being such a demented renegade. It has been an honor for me to speak to you these many times. And keep going, guy. You've got a feather in the making there. Yeah,
+Well, I hope, sir. I I really hope that's the case because I really think it's a significant time. And in these last couple moments, Art, again to you and Mr. Shramek, thank you for for starting the the new examination of the comet Hale-Bopp. Thank you for being such a demented renegade. It has been an honor for me to speak to you these many times. And keep going, guy. You've got a feather in the making there.
 
 [02:25:15] Art Bell:  
-That's me, a demented renegade. And I, but again, I say, you know, if you don't do something different, then it's not possible to discern the difference between yourself and anybody else because everybody else out there is following right along in certain prescribed footsteps. Now you've really had your neck out for a long time, and there've been a lot of people who've taken a chop at it. Are you going to remain low profile? Are you going to not be making many appearances as you have not been?
+Yeah, that's me, a demented renegade. And I, but again, I say, you know, if you don't do something different, then it's not possible to discern the difference between yourself and anybody else because everybody else out there is following right along in certain prescribed footsteps. Now you've really had your neck out for a long time, and there've been a lot of people who've taken a chop at it. Are you going to remain low profile? Are you going to not be making many appearances as you have not been?
 
 [02:25:46] Robert Morning Sky:  
 I will probably be very, very, very, very picky about what I'm going to do. Time again did not permit. We are about to begin a series of new workshops in January and February, one a month, in which we're going to present not just the prophecies, but we're going to talk about the world's oldest religion. We're going to talk about God help me for saying the words the mother goddess religion. And I can only sum it up in this regard: I really do believe that the future of mankind lies in the hands of womankind, and that the comet Hale-Bopp, the events that are about to occur, must have the full participation and have women at the helm, but they must be supported by the men of the planet.
