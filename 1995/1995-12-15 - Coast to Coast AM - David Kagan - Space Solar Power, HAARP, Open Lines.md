@@ -4,11 +4,8 @@
 **Guest:** David Kagan  
 **Topics:** Space Solar Power, HAARP, Open Lines  
 
-[00:00:00] Unknown Speaker 1:  
-Welcome to
-
 [00:00:08] Ross Mitchell:  
-Art Bell, Somewhere in Time tonight, featuring Coast to Coast AM from December fifteenth, nineteen ninety five.
+Welcome to Art Bell, Somewhere in Time tonight, featuring Coast to Coast AM from December fifteenth, nineteen ninety five.
 
 [00:00:14] Art Bell:  
 From the High Desert and the Great American Southwest, I bid you all good evening and good morning, respectively, across these time zones stretching from the Tahitian and Hawaiian Islands
