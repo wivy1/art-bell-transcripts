@@ -2094,13 +2094,13 @@ Yes. Well, he. Well, what he said was this: When Caiaphas, a Jew, I said to him,
 Yes.
 
 [02:32:33] Malachi Martin:  
-And he said, " Yes, I am the Son of God, and you will see the Son of Man meeting himself,
+And he said, " Yes, I am the Son of God, and you will see the Son of Man (meaning himself),
 
 [02:32:40] Caller 7 (Beverly):  
 Yeah,
 
 [02:32:40] Malachi Martin:  
-Returning on the clouds of heaven." That's referring to he was telling Caiaphas, " Look, you know from the Bible, from your Bible, from the Book of Daniel, you know well the Son of Man comes in judgment on the nations. I'm telling you, I'm that man.
+Returning on the clouds of heaven." That's referring to he was telling Caiaphas, " Look, you know from the Bible, from your Bible, from the Book of Daniel, you know well the Son of Man comes in judgment on the nations. I'm telling you, I'm that man."
 
 [02:32:55] Caller 7 (Beverly):  
 Yes.
