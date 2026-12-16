@@ -520,241 +520,241 @@ So at this point, we'll just go ahead and pick it up as the tapes begin.
 [00:34:49] Art Bell:  
 All right. Here we go.
 
-[00:34:53] Unknown Speaker 1:  
+[00:34:53] Unknown Speaker 1 (recording):  
 County Dispatch, may I help you?
 
-[00:34:54] Unknown Speaker 2:  
+[00:34:54] Unknown Speaker 2 (recording):  
 Yeah. Did you get any reports of any objects in the air about fifteen minutes ago?
 
-[00:35:00] Unknown Speaker 1:  
+[00:35:00] Unknown Speaker 1 (recording):  
 Yeah, somebody called in, but I'm not. I really don't know what that would be.
 
-[00:35:06] Unknown Speaker 2:  
+[00:35:06] Unknown Speaker 2 (recording):  
 I don't know either, but it was very strange.
 
-[00:35:06] Unknown Speaker 1:  
+[00:35:06] Unknown Speaker 1 (recording):  
 Okay.
 
-[00:35:06] Unknown Speaker 2:  
+[00:35:06] Unknown Speaker 2 (recording):  
 Looks like the back end of like one of them fighter planes. You know, like the flame coming out the back.
 
-[00:35:17] Unknown Speaker 1:  
+[00:35:17] Unknown Speaker 1 (recording):  
 Okay, was it just like moving at a slow rate of speed?
 
-[00:35:19] Unknown Speaker 2:  
+[00:35:19] Unknown Speaker 2 (recording):  
 It wasn't a slow rate, it was a fast rate, but it was coming down.
 
-[00:35:22] Unknown Speaker 1:  
+[00:35:22] Unknown Speaker 1 (recording):  
 It was coming down.
 
-[00:35:25] Unknown Speaker 2:  
+[00:35:25] Unknown Speaker 2 (recording):  
 Yeah.
 
-[00:35:25] Unknown Speaker 1:  
+[00:35:25] Unknown Speaker 1 (recording):  
 Like straight down or at an angle?
 
-[00:35:28] Unknown Speaker 2:  
+[00:35:28] Unknown Speaker 2 (recording):  
 Like an angle.
 
-[00:35:29] Unknown Speaker 1:  
+[00:35:29] Unknown Speaker 1 (recording):  
 At an angle. Okay.
 
-[00:35:32] Unknown Speaker 2:  
+[00:35:32] Unknown Speaker 2 (recording):  
 It was a real big one, though, in the back.
 
-[00:35:34] Unknown Speaker 1:  
+[00:35:34] Unknown Speaker 1 (recording):  
 Okay.
 
-[00:35:34] Unknown Speaker 2:  
+[00:35:34] Unknown Speaker 2 (recording):  
 Flames.
 
-[00:35:35] Unknown Speaker 1:  
+[00:35:35] Unknown Speaker 1 (recording):  
 All right. I'll tell you what. We'll check with the airbase in Vienna and see if they have any report of anything in the area.
 
-[00:35:40] Unknown Speaker 2:  
+[00:35:40] Unknown Speaker 2 (recording):  
 Yeah. Okay. Thank you.
 
-[00:35:44] Unknown Speaker 1:  
+[00:35:44] Unknown Speaker 1 (recording):  
 Okay. Bye. 996. 996. Report by CC. Actually, two calls in of a vehicle in the sky, unknown object above Sampson Drive. Have you noticed anything?
 
-[00:36:05] Unknown Speaker 3:  
+[00:36:05] Unknown Speaker 3 (recording):  
 No, really?
 
-[00:36:08] Unknown Speaker 1:  
+[00:36:08] Unknown Speaker 1 (recording):  
 That's affirmative, sir.
 
-[00:36:11] Unknown Speaker 3:  
+[00:36:11] Unknown Speaker 3 (recording):  
 What's the location?
 
-[00:36:13] Unknown Speaker 1:  
+[00:36:13] Unknown Speaker 1 (recording):  
 The area of Sampson Drive.
 
-[00:36:17] Unknown Speaker 3:  
+[00:36:17] Unknown Speaker 3 (recording):  
 What's the sign?
 
-[00:36:20] Unknown Speaker 1:  
+[00:36:20] Unknown Speaker 1 (recording):  
 Sir, he just advised in the air, in the sky. He didn't advise direction.
 
-[00:36:26] Unknown Speaker 4:  
+[00:36:26] Unknown Speaker 4 (recording):  
 9-9-8.
 
-[00:36:27] Unknown Speaker 1:  
+[00:36:27] Unknown Speaker 1 (recording):  
 998, go ahead.
 
-[00:36:29] Unknown Speaker 4:  
+[00:36:29] Unknown Speaker 4 (recording):  
 Did he give you a description on the object?
 
-[00:36:37] Unknown Speaker 1:  
+[00:36:37] Unknown Speaker 1 (recording):  
 Call public service, sir. I'll give you further.
 
-[00:36:41] Unknown Speaker 4:  
+[00:36:41] Unknown Speaker 4 (recording):  
 Okay.
 
-[00:36:51] Unknown Speaker 1:  
+[00:36:51] Unknown Speaker 1 (recording):  
 County Dispatch.
 
-[00:36:52] Unknown Speaker 5:  
+[00:36:52] Unknown Speaker 5 (recording):  
 Okay.
 
-[00:36:53] Unknown Speaker 1:  
+[00:36:53] Unknown Speaker 1 (recording):  
 Bob, I swear to God, four calls in on an unidentified object over Liberty.
 
-[00:36:59] Unknown Speaker 5:  
+[00:36:59] Unknown Speaker 5 (recording):  
 Four calls.
 
-[00:37:00] Unknown Speaker 1:  
+[00:37:00] Unknown Speaker 1 (recording):  
 Four calls on an unidentified flying object.
 
-[00:37:03] Unknown Speaker 5:  
+[00:37:03] Unknown Speaker 5 (recording):  
 Come on down, take a look. All right, we'll check it out.
 
-[00:37:06] Unknown Speaker 1:  
+[00:37:06] Unknown Speaker 1 (recording):  
 You want me to call the air base and see if there's anything in the area?
 
-[00:37:10] Unknown Speaker 5:  
+[00:37:10] Unknown Speaker 5 (recording):  
 We'll take a look.
 
-[00:37:11] Unknown Speaker 1:  
+[00:37:11] Unknown Speaker 1 (recording):  
 I swear to God, you want to hear the call?
 
-[00:37:18] Unknown Speaker 5:  
+[00:37:18] Unknown Speaker 5 (recording):  
 Come out here, too.
 
-[00:37:18] Unknown Speaker 1:  
+[00:37:18] Unknown Speaker 1 (recording):  
 You want to hear the call? Wait a minute, I'll let you hear the call. Stay on?
 
-[00:37:20] Unknown Speaker 5:  
+[00:37:20] Unknown Speaker 5 (recording):  
 Ah, I believe you.
 
-[00:37:20] Unknown Speaker 1:  
+[00:37:20] Unknown Speaker 1 (recording):  
 No, I swear to God, listen.
 
-[00:37:21] Unknown Speaker 5:  
+[00:37:21] Unknown Speaker 5 (recording):  
 Okay.
 
-[00:37:21] Unknown Speaker 1:  
+[00:37:21] Unknown Speaker 1 (recording):  
 Wait a minute.
 
-[00:37:28] Unknown Speaker 5:  
+[00:37:28] Unknown Speaker 5 (recording):  
 Listen to this one.
 
-[00:37:29] Unknown Speaker 1:  
+[00:37:29] Unknown Speaker 1 (recording):  
 What's that?
 
-[00:37:30] Unknown Speaker 5:  
+[00:37:30] Unknown Speaker 5 (recording):  
 Um, Margarita. Yeah, I know it's going to start coming off, but...
 
-[00:37:34] Unknown Speaker 1:  
+[00:37:34] Unknown Speaker 1 (recording):  
 Listen to this one. Here. Here.
 
-[00:37:37] Unknown Speaker 2:  
+[00:37:37] Unknown Speaker 2 (recording):  
 Any objects in the air about 15 minutes ago?
 
-[00:37:40] Unknown Speaker 1:  
+[00:37:40] Unknown Speaker 1 (recording):  
 Mmm. You know, somebody called me in, but I'm... I really don't know what that would be.
 
-[00:37:46] Unknown Speaker 2:  
+[00:37:46] Unknown Speaker 2 (recording):  
 I don't know either, but it was very strange.
 
-[00:37:49] Unknown Speaker 1:  
+[00:37:49] Unknown Speaker 1 (recording):  
 Okay.
 
-[00:37:50] Unknown Speaker 2:  
+[00:37:50] Unknown Speaker 2 (recording):  
 Looked like the back end of a, like one of them fighter planes.
 
-[00:37:56] Unknown Speaker 1:  
+[00:37:56] Unknown Speaker 1 (recording):  
 Okay. Was it just like moving at a slow rate of speed?
 
-[00:37:58] Unknown Speaker 5:  
+[00:37:58] Unknown Speaker 5 (recording):  
 Why don't you call the air base and see if they got-
 
-[00:38:00] Unknown Speaker 1:  
+[00:38:00] Unknown Speaker 1 (recording):  
 I'm stroking the hell out of this guy. Was it moving at slower speed? Did it dip directly down? I'm gonna start a freaking panic. You guys got freaking UFOs over there?
 
-[00:38:12] Unknown Speaker 5:  
+[00:38:12] Unknown Speaker 5 (recording):  
 Yeah, ask them if they got any, uh... Spock's in town.
 
-[00:38:15] Unknown Speaker 1:  
+[00:38:15] Unknown Speaker 1 (recording):  
 Huh?
 
-[00:38:16] Unknown Speaker 5:  
+[00:38:16] Unknown Speaker 5 (recording):  
 Ask them if Spock is in town.
 
-[00:38:19] Unknown Speaker 1:  
+[00:38:19] Unknown Speaker 1 (recording):  
 If Doc is in town?
 
-[00:38:20] Unknown Speaker 5:  
+[00:38:20] Unknown Speaker 5 (recording):  
 Spock.
 
-[00:38:21] Unknown Speaker 1:  
+[00:38:21] Unknown Speaker 1 (recording):  
 Spock! Oh, you mean like Generations, Star Trek thing?
 
-[00:38:24] Unknown Speaker 5:  
+[00:38:24] Unknown Speaker 5 (recording):  
 That's it.
 
-[00:38:24] Unknown Speaker 1:  
+[00:38:24] Unknown Speaker 1 (recording):  
 Smartass. I'll tell them they're filming the sequel right here in Liberty. Okay.
 
-[00:38:33] Unknown Speaker 5:  
+[00:38:33] Unknown Speaker 5 (recording):  
 All right, let me know.
 
-[00:38:34] Unknown Speaker 1:  
+[00:38:34] Unknown Speaker 1 (recording):  
 You let me know. That's a lot of shit if you get a bucket. Who am I gonna call? Liberty?
 
-[00:38:39] Unknown Speaker 5:  
+[00:38:39] Unknown Speaker 5 (recording):  
 He'll beam Toby up.
 
-[00:38:41] Unknown Speaker 1:  
+[00:38:41] Unknown Speaker 1 (recording):  
 Beam Toby up? They'd spit his ass so fast out of that freaking machine. Swear to God, this is our fourth or fifth call on it.
 
-[00:38:50] Unknown Speaker 5:  
+[00:38:50] Unknown Speaker 5 (recording):  
 All right.
 
-[00:38:51] Unknown Speaker 1:  
+[00:38:51] Unknown Speaker 1 (recording):  
 All right, bye-bye.
 
-[00:39:00] Unknown Speaker 4:  
+[00:39:00] Unknown Speaker 4 (recording):  
 993\.
 
-[00:39:05] Unknown Speaker 1:  
+[00:39:05] Unknown Speaker 1 (recording):  
 998, go ahead.
 
-[00:39:06] Unknown Speaker 4:  
+[00:39:06] Unknown Speaker 4 (recording):  
 I'll be in the area in about just 30 seconds here. Is there one particular block that's going over one area of the Sampson Road or drive?
 
-[00:39:22] Unknown Speaker 1:  
+[00:39:22] Unknown Speaker 1 (recording):  
 Okay, to our knowledge we've had four different calls and this particular one came over Sampson.
 
-[00:39:30] Unknown Speaker 4:  
+[00:39:30] Unknown Speaker 4 (recording):  
 Okay, different areas on Sampson itself.
 
-[00:39:34] Unknown Speaker 1:  
+[00:39:34] Unknown Speaker 1 (recording):  
 Yes, they just said in the sky? That's all we have in the sky.
 
-[00:39:38] Unknown Speaker 4:  
+[00:39:38] Unknown Speaker 4 (recording):  
 Okay. I'm in the area.
 
-[00:39:40] Unknown Speaker 1:  
+[00:39:40] Unknown Speaker 1 (recording):  
 I'm in the area. Checking for an object in the sky. Copy at thirty after.
 
 [00:39:52] Kenny Young:  
@@ -853,313 +853,313 @@ We're going to get into some more calls. I think that that will discuss even str
 [00:46:40] Art Bell:  
 Go, Kenny.
 
-[00:46:43] Unknown Speaker 6:  
+[00:46:43] Unknown Speaker 6 (recording):  
 That's- County dispatch, can I help you?
 
 [00:46:47] Stacey Adger (recording):  
 Hi, dear. This is Stacy from Thirty Three. This is going to sound really dumb. I hear Liberty Police are in an area that I got a call about a little bit ago. A woman called, claims she saw something in the-
 
-[00:46:59] Unknown Speaker 6:  
+[00:46:59] Unknown Speaker 6 (recording):  
 Yeah.
 
 [00:46:59] Stacey Adger (recording):  
 Sky.
 
-[00:47:00] Unknown Speaker 6:  
+[00:47:00] Unknown Speaker 6 (recording):  
 Yeah, you called me a little while ago.
 
 [00:47:01] Stacey Adger (recording):  
 Okay. I hear they're out there, and they've got another call.
 
-[00:47:05] Unknown Speaker 6:  
+[00:47:05] Unknown Speaker 6 (recording):  
 Yeah, we finally got one on it somewhere.
 
 [00:47:09] Stacey Adger (recording):  
 What the woman told me was on Sampson Drive, like midway in the block. There's a vacant lot or something.
 
-[00:47:16] Unknown Speaker 6:  
+[00:47:16] Unknown Speaker 6 (recording):  
 Hold on, I'll let you talk to the Liberty Dispatcher.
 
 [00:47:19] Stacey Adger (recording):  
 Okay.
 
-[00:47:27] Unknown Speaker 1:  
+[00:47:27] Unknown Speaker 1 (recording):  
 County Dispatch, may I help you?
 
 [00:47:27] Stacey Adger (recording):  
 Hi, dear. This is Stacy from 33.
 
-[00:47:30] Unknown Speaker 1:  
+[00:47:30] Unknown Speaker 1 (recording):  
 Hi, Stacy, how are you?
 
 [00:47:31] Stacey Adger (recording):  
 I think I got one of you.
 
-[00:47:33] Unknown Speaker 1:  
+[00:47:33] Unknown Speaker 1 (recording):  
 Did you really?
 
 [00:47:34] Stacey Adger (recording):  
 This woman was almost...
 
-[00:47:36] Unknown Speaker 1:  
+[00:47:36] Unknown Speaker 1 (recording):  
 I'm sorry.
 
 [00:47:38] Stacey Adger (recording):  
 She saw something. She told me that the area was like Sampson Drive. There's a vacant field midway through the block.
 
-[00:47:47] Unknown Speaker 1:  
+[00:47:47] Unknown Speaker 1 (recording):  
 They're telling me this too, but I mean, it's I mean it's probably some weather balloon or something. You know what I mean? They're checking the area, but I really these UFO calls are getting out of hand.
 
 [00:47:58] Stacey Adger (recording):  
 I don't know what it is.
 
-[00:47:59] Unknown Speaker 1:  
+[00:47:59] Unknown Speaker 1 (recording):  
 If it was, what the hell would they come to Liberty for? There's no intelligent life in Liberty. Come on now. We're telling everybody they're doing a sequel to the what's that new Star Trek movie, Generation?
 
 [00:48:15] Stacey Adger (recording):  
 Bluish green, no noise,
 
-[00:48:16] Unknown Speaker 1:  
+[00:48:16] Unknown Speaker 1 (recording):  
 No noise.
 
 [00:48:17] Stacey Adger (recording):  
 It was low flying and took off.
 
-[00:48:19] Unknown Speaker 1:  
+[00:48:19] Unknown Speaker 1 (recording):  
 Oh come on!
 
 [00:48:22] Stacey Adger (recording):  
 Fifth Avenue.
 
-[00:48:23] Unknown Speaker 1:  
+[00:48:23] Unknown Speaker 1 (recording):  
 It's driving up Fifth Avenue Extension. Now there'll be. Oh Christ!
 
 [00:48:27] Stacey Adger (recording):  
 What? What? It came down and just swooped over it with a big glowing object.
 
-[00:48:34] Unknown Speaker 1:  
+[00:48:34] Unknown Speaker 1 (recording):  
 Well, we got four calls on it. The last guy said it was a fighter plane. So you tell me that I would do like a big, big news story on the water in Liberty and the effects on the people because these people are clearly afflicted. But I appreciate the tip. I'll let them know some more on it. I just I dispatched it because God only knows my luck. It would land here, abduct some people, and I would be in trouble for not dispatching.
 
 [00:48:59] Stacey Adger (recording):  
 I was impressed because I heard the way you dispatched it, and I said she's trying real hard not to break.
 
-[00:49:07] Unknown Speaker 1:  
+[00:49:07] Unknown Speaker 1 (recording):  
 I'm working with the biggest jokers on the force tonight, so it's real hard not to.
 
 [00:49:12] Stacey Adger (recording):  
 You lucky girl.
 
-[00:49:12] Unknown Speaker 1:  
+[00:49:12] Unknown Speaker 1 (recording):  
 Well, if we do run into a UFO, I swear I will call you personally.
 
 [00:49:17] Stacey Adger (recording):  
 Okay.
 
-[00:49:18] Unknown Speaker 1:  
+[00:49:18] Unknown Speaker 1 (recording):  
 We'll give you an exclusive.
 
 [00:49:19] Stacey Adger (recording):  
 Okay.
 
-[00:49:20] Unknown Speaker 1:  
+[00:49:20] Unknown Speaker 1 (recording):  
 Bye bye.
 
 [00:49:20] Stacey Adger (recording):  
 Bye bye.
 
-[00:49:21] Unknown Speaker 6:  
+[00:49:21] Unknown Speaker 6 (recording):  
 South County Dispatch.
 
-[00:49:29] Unknown Speaker 7:  
+[00:49:29] Unknown Speaker 7 (recording):  
 Is this Liberty Police?
 
-[00:49:31] Unknown Speaker 6:  
+[00:49:31] Unknown Speaker 6 (recording):  
 Pardon me?
 
-[00:49:32] Unknown Speaker 7:  
+[00:49:32] Unknown Speaker 7 (recording):  
 Am I calling Liberty Police?
 
-[00:49:34] Unknown Speaker 6:  
+[00:49:34] Unknown Speaker 6 (recording):  
 What do you need, ma'am?
 
-[00:49:35] Unknown Speaker 7:  
+[00:49:35] Unknown Speaker 7 (recording):  
 Oh, I wonder, did you have any, um, anyone call you about a strange plane or airplane or something in the air?
 
-[00:49:45] Unknown Speaker 6:  
+[00:49:45] Unknown Speaker 6 (recording):  
 Yeah, they're checking it out.
 
-[00:49:46] Unknown Speaker 7:  
+[00:49:46] Unknown Speaker 7 (recording):  
 Yeah, I just saw it on Sampson Road.
 
-[00:49:50] Unknown Speaker 6:  
+[00:49:50] Unknown Speaker 6 (recording):  
 Where?
 
-[00:49:50] Unknown Speaker 7:  
+[00:49:50] Unknown Speaker 7 (recording):  
 On Sampson Drive.
 
-[00:49:54] Unknown Speaker 6:  
+[00:49:54] Unknown Speaker 6 (recording):  
 Oh, okay.
 
-[00:49:55] Unknown Speaker 7:  
+[00:49:55] Unknown Speaker 7 (recording):  
 I was coming down Sampson Drive. It was almost, it looked like it was, I don't know what it was. It was a flying saucer or what it was. It wasn't an airplane.
 
-[00:50:04] Unknown Speaker 6:  
+[00:50:04] Unknown Speaker 6 (recording):  
 Mm.
 
-[00:50:06] Unknown Speaker 7:  
+[00:50:06] Unknown Speaker 7 (recording):  
 It was not an airplane. It was down awfully low.
 
-[00:50:08] Unknown Speaker 6:  
+[00:50:08] Unknown Speaker 6 (recording):  
 Are you the same lady that call Channel Thirty Three?
 
-[00:50:12] Unknown Speaker 7:  
+[00:50:12] Unknown Speaker 7 (recording):  
 No.
 
-[00:50:13] Unknown Speaker 6:  
+[00:50:13] Unknown Speaker 6 (recording):  
 Okay. All right.
 
-[00:50:16] Unknown Speaker 7:  
+[00:50:16] Unknown Speaker 7 (recording):  
 You must have had calls, other calls than what it has.
 
-[00:50:19] Unknown Speaker 6:  
+[00:50:19] Unknown Speaker 6 (recording):  
 Yeah, not many, a couple.
 
-[00:50:20] Unknown Speaker 7:  
+[00:50:20] Unknown Speaker 7 (recording):  
 Yeah. All right, thank you.
 
-[00:50:23] Unknown Speaker 6:  
+[00:50:23] Unknown Speaker 6 (recording):  
 What did it look like, ma'am?
 
-[00:50:27] Unknown Speaker 7:  
+[00:50:27] Unknown Speaker 7 (recording):  
 It was like a, almost like an iridescent color. It was like a bluish purple. You know, it was like a long streak. You know, like it had, it almost was like a, it had fire coming out of the back of it.
 
-[00:50:41] Unknown Speaker 6:  
+[00:50:41] Unknown Speaker 6 (recording):  
 Okay.
 
-[00:50:43] Unknown Speaker 7:  
+[00:50:43] Unknown Speaker 7 (recording):  
 You know, maybe it was, I don't know what it could have been if it wasn't, I know it wasn't an airplane.
 
-[00:50:47] Unknown Speaker 6:  
+[00:50:47] Unknown Speaker 6 (recording):  
 Okay, ma'am, I'll let them know.
 
-[00:50:48] Unknown Speaker 7:  
+[00:50:48] Unknown Speaker 7 (recording):  
 All right.
 
-[00:50:49] Unknown Speaker 6:  
+[00:50:49] Unknown Speaker 6 (recording):  
 All right, ma'am.
 
-[00:50:57] Unknown Speaker 4:  
+[00:50:57] Unknown Speaker 4 (recording):  
 998 to radio.
 
-[00:50:59] Unknown Speaker 1:  
+[00:50:59] Unknown Speaker 1 (recording):  
 998, go ahead.
 
-[00:51:01] Unknown Speaker 4:  
+[00:51:01] Unknown Speaker 4 (recording):  
 Okay, a CC stopped me, said it appeared to be hovering about 50 feet off the ground heading towards Sodom Hutchings. I'm going to be checking that area. It's supposed to be a large object with a lot of lights on it.
 
-[00:51:15] Unknown Speaker 1:  
+[00:51:15] Unknown Speaker 1 (recording):  
 Sir, I have another report at Sampson Drive and also we've been advised by caller to the media. Media informed us it was a red, it was a blue-green object hovering, no noise. It was in the area of Fifth Avenue Extension.
 
-[00:51:32] Unknown Speaker 4:  
+[00:51:32] Unknown Speaker 4 (recording):  
 I'll go that. That Fifth Avenue Extension just came in?
 
-[00:51:36] Unknown Speaker 1:  
+[00:51:36] Unknown Speaker 1 (recording):  
 This is just in now.
 
-[00:51:46] Unknown Speaker 4:  
+[00:51:46] Unknown Speaker 4 (recording):  
 98
 
-[00:51:48] Unknown Speaker 1:  
+[00:51:48] Unknown Speaker 1 (recording):  
 998, go ahead.
 
-[00:51:48] Unknown Speaker 4:  
+[00:51:48] Unknown Speaker 4 (recording):  
 I see some lights over one block from me, I'm gonna try to get over there, I gotta go down the street here. A large object, whatever it is
 
-[00:51:58] Unknown Speaker 1:  
+[00:51:58] Unknown Speaker 1 (recording):  
 996, are you in the area? 925, do you want to head over to that area?
 
-[00:52:12] Unknown Speaker 8:  
+[00:52:12] Unknown Speaker 8 (recording):  
 Copy.
 
-[00:52:14] Unknown Speaker 1:  
+[00:52:14] Unknown Speaker 1 (recording):  
 Repeat your traffic.
 
-[00:52:17] Unknown Speaker 8:  
+[00:52:17] Unknown Speaker 8 (recording):  
 Copy, I'm en route.
 
-[00:52:23] Unknown Speaker 3:  
+[00:52:23] Unknown Speaker 3 (recording):  
 Where do you see it, SS?
 
-[00:52:26] Unknown Speaker 4:  
+[00:52:26] Unknown Speaker 4 (recording):  
 I just got a glimpse of it. I can see... I'm on Sampson right now.  I can see it heading by 5th Avenue on the other side. I can see some lights up in that area.
 
-[00:52:37] Unknown Speaker 3:  
+[00:52:37] Unknown Speaker 3 (recording):  
 Alright.
 
-[00:52:39] Unknown Speaker 8:  
+[00:52:39] Unknown Speaker 8 (recording):  
 925 to 998.
 
-[00:52:46] Unknown Speaker 4:  
+[00:52:46] Unknown Speaker 4 (recording):  
 Go ahead.
 
-[00:52:46] Unknown Speaker 8:  
+[00:52:46] Unknown Speaker 8 (recording):  
 Should I set my phaser for stun?
 
-[00:52:51] Unknown Speaker 4:  
+[00:52:51] Unknown Speaker 4 (recording):  
 Yeah, go ahead and do that.
 
-[00:53:04] Unknown Speaker 1:  
+[00:53:04] Unknown Speaker 1 (recording):  
 96, can you repeat your traffic?
 
-[00:53:07] Unknown Speaker 3:  
+[00:53:07] Unknown Speaker 3 (recording):  
 Area of Fifth Avenue Extension.
 
-[00:53:10] Unknown Speaker 1:  
+[00:53:10] Unknown Speaker 1 (recording):  
 Copy, area of Fifth Avenue Extension.
 
-[00:53:18] Unknown Speaker 3:  
+[00:53:18] Unknown Speaker 3 (recording):  
 I don't see anything.
 
-[00:53:21] Unknown Speaker 1:  
+[00:53:21] Unknown Speaker 1 (recording):  
 996, do you advise that you don't see anything?
 
-[00:53:24] Unknown Speaker 4:  
+[00:53:24] Unknown Speaker 4 (recording):  
 It was like a red pulsating light.
 
-[00:53:28] Unknown Speaker 1:  
+[00:53:28] Unknown Speaker 1 (recording):  
 Okay, radio it was advised it would be blue and green.
 
-[00:53:32] Unknown Speaker 4:  
+[00:53:32] Unknown Speaker 4 (recording):  
 I saw it was red. It was like a pulsating light. It looked like it was the bottom of the airplane, but it was real big.
 
-[00:53:40] Unknown Speaker 1:  
+[00:53:40] Unknown Speaker 1 (recording):  
 Okay, we're trying to contact the airbase this time. Standby.
 
-[00:53:47] Unknown Speaker 4:  
+[00:53:47] Unknown Speaker 4 (recording):  
 See if there's a number for the tower.
 
-[00:53:52] Unknown Speaker 1:  
+[00:53:52] Unknown Speaker 1 (recording):  
 Copy.
 
-[00:53:58] Unknown Speaker 3:  
+[00:53:58] Unknown Speaker 3 (recording):  
 Maybe it's a flying Christmas tree.
 
-[00:54:02] Unknown Speaker 4:  
+[00:54:02] Unknown Speaker 4 (recording):  
 Yeah, Santa and his eight tiny reindeer.
 
-[00:54:08] Unknown Speaker 1:  
+[00:54:08] Unknown Speaker 1 (recording):  
 Eight tiny green men.
 
-[00:54:15] Unknown Speaker 3:  
+[00:54:15] Unknown Speaker 3 (recording):  
 Any more calls on it?
 
-[00:54:17] Unknown Speaker 1:  
+[00:54:17] Unknown Speaker 1 (recording):  
 Thank you. Last one in was when I advised last. How'd you know that?
 
-[00:54:33] Unknown Speaker 9:  
+[00:54:33] Unknown Speaker 9 (recording):  
 Right here, look.
 
-[00:54:33] Unknown Speaker 1:  
+[00:54:33] Unknown Speaker 1 (recording):  
 Good for you, girlfriend. You're good, girlfriend. This is all we're gonna have all night long. Use a directory.
 
 [00:55:06] Kenny Young:  
@@ -1237,217 +1237,217 @@ Okay, here we go.
 [01:01:55] Art Bell:  
 All right.
 
-[01:02:05] Unknown Speaker 10:  
+[01:02:05] Unknown Speaker 10 (recording):  
 Youngstown Air Traffic Control Tower.
 
 [01:02:07] Royanne (recording):  
 Yes, sir. This is Royanne from Liberty Township Police Department. Youngstown, Ohio. We have reported some flying object in our jurisdiction in our area above the Sampson Drive to Fifth Avenue extension area. I could not give you any kind of traffic, you know, direction that would help you know that area. Do you know of anything that should be in our airspace this time, close to the ground? This is not a prank call. I swear, you can call me back and verify.
 
-[01:02:33] Unknown Speaker 10:  
+[01:02:33] Unknown Speaker 10 (recording):  
 Look at the radar scope, and I go 60 miles diameter of Youngstown, and there is nothing out there.
 
 [01:02:38] Royanne (recording):  
 Oh shit!
 
-[01:02:38] Unknown Speaker 10:  
+[01:02:38] Unknown Speaker 10 (recording):  
 Not even anything else high.
 
 [01:02:43] Royanne (recording):  
 We've got five, five accounts, five calls in on this.
 
-[01:02:45] Unknown Speaker 10:  
+[01:02:45] Unknown Speaker 10 (recording):  
 Yeah.
 
 [01:02:46] Royanne (recording):  
 Something flying in our area that's low to the ground. Would you be able to monitor like a Cessna or something with a light on it?
 
-[01:02:52] Unknown Speaker 10:  
+[01:02:52] Unknown Speaker 10 (recording):  
 Well, if it was- Do you mean visibly?
 
 [01:02:56] Royanne (recording):  
 No. With the radar.
 
-[01:02:59] Unknown Speaker 10:  
+[01:02:59] Unknown Speaker 10 (recording):  
 Oh, with the radar, it depends on how high it is, where they are.
 
 [01:03:08] Royanne (recording):  
 Okay, now I gotta go over here and tell them something, and I don't want to say you couldn't find anything. Is there any like clause I might use, and it like personal aircraft or something that might be used at night or something?
 
-[01:03:19] Unknown Speaker 10:  
+[01:03:19] Unknown Speaker 10 (recording):  
 Could be, you know, just could be anything. As far as any kind of helicopter traffic, anything down low, they don't have any kind of requirements to.
 
 [01:03:28] Royanne (recording):  
 It made no noise.
 
-[01:03:28] Unknown Speaker 10:  
+[01:03:28] Unknown Speaker 10 (recording):  
 Unless they're coming into the airport.
 
 [01:03:31] Royanne (recording):  
 Okay, so you have no communications with helicopters. It could be something like that.
 
-[01:03:36] Unknown Speaker 10:  
+[01:03:36] Unknown Speaker 10 (recording):  
 That could be helicopters. The helicopters particularly.
 
 [01:03:39] Royanne (recording):  
 All right, I'm buying this 100%.
 
-[01:03:42] Unknown Speaker 10:  
+[01:03:42] Unknown Speaker 10 (recording):  
 Are you know, is that location anywhere near a hospital?
 
 [01:03:46] Royanne (recording):  
 We are close to a hospital, but the location is away from. As low as they said it was to the ground, it would be approximately five miles away from the hospital. We're closer to that end of town. Is closer like out towards the Vienna line, Vienna Airbase area, and that's what I thought maybe it was related to.
 
-[01:04:03] Unknown Speaker 10:  
+[01:04:03] Unknown Speaker 10 (recording):  
 Yeah, we haven't had anything go on. You know, nothing come from that direction.
 
 [01:04:10] Royanne (recording):  
 Okay.
 
-[01:04:11] Unknown Speaker 10:  
+[01:04:11] Unknown Speaker 10 (recording):  
 Been here for half an hour.
 
 [01:04:12] Royanne (recording):  
 I'm gonna.
 
-[01:04:12] Unknown Speaker 10:  
+[01:04:12] Unknown Speaker 10 (recording):  
 Like this. Guys just go out here northbound, climbed up high, and nothing's going on over there.
 
 [01:04:18] Royanne (recording):  
 Okay, I am gonna advise you of this. You could take it and file it under G into your garbage can if you want to. We've got accounts of this. Hold one second for me. I've got four to six calls. Hold on one second. Okay, at this time I've had four to six calls come in about a lit object, well lit object, blue green lights hovering above the area of Sampson Drive and Fifth Avenue. The object was low to the ground, did not make any noise, hovered there for some time, then continued moving down the Fifth Avenue extension. Slowed. My unit was out. He caught something he thought was red. Somebody described it as the end of a fighter pilot plane. I don't know what the hell kind of lines of continuity they're drawing here. I don't see any, but this is what I was advised of. So I wanted to call.
 
-[01:05:29] Unknown Speaker 10:  
+[01:05:29] Unknown Speaker 10 (recording):  
 Okay, well, you know, we don't. We I have a. If I was downstairs in the radar room, I would have a binder with some phone numbers to have some eight hundred numbers as far as unidentified flying object reports and things like that. If you wish, you can. Well, you know, during business hours. I like I said, I don't know. No, I don't see anything out there. Nothing on the radar scope. Haven't seen anything, and you know, we don't really do anything with the information.
 
 [01:05:53] Royanne (recording):  
 Okay, I just I thought I'd pass along in case somebody was maybe flying without permission and you know night flying or something like that. I didn't know what was going on, but as long as I've done my job, passing along, and I don't want to sound like a crackpot, but that's what we've got in so far. Okay, thank you. Bye.
 
-[01:06:17] Unknown Speaker 4:  
+[01:06:17] Unknown Speaker 4 (recording):  
 Nine ninety eight radio.
 
-[01:06:19] Unknown Speaker 1:  
+[01:06:19] Unknown Speaker 1 (recording):  
 Nine ninety eight.
 
-[01:06:21] Unknown Speaker 4:  
+[01:06:21] Unknown Speaker 4 (recording):  
 I'm clear. I don't see anything right now. What I saw, I have no idea what I saw. It just might have been just a light up in the sky. I don't know. Be in service.
 
-[01:06:31] Unknown Speaker 1:  
+[01:06:31] Unknown Speaker 1 (recording):  
 Copy.
 
-[01:06:35] Unknown Speaker 8:  
+[01:06:35] Unknown Speaker 8 (recording):  
 925\.
 
-[01:06:36] Unknown Speaker 1:  
+[01:06:36] Unknown Speaker 1 (recording):  
 9 25, go ahead.
 
-[01:06:39] Unknown Speaker 8:  
+[01:06:39] Unknown Speaker 8 (recording):  
 Maybe you want to advise the surrounding jurisdictions to stop and interrogate if they come across that.
 
-[01:06:48] Unknown Speaker 1:  
+[01:06:48] Unknown Speaker 1 (recording):  
 Copy.
 
-[01:07:01] Unknown Speaker 6:  
+[01:07:01] Unknown Speaker 6 (recording):  
 County dispatch.
 
-[01:07:02] Unknown Speaker 11:  
+[01:07:02] Unknown Speaker 11 (recording):  
 Hi. Is that a Hutchings Road and Sampson Drive out in Liberty?
 
-[01:07:10] Unknown Speaker 6:  
+[01:07:10] Unknown Speaker 6 (recording):  
 Yes, ma'am.
 
-[01:07:12] Unknown Speaker 11:  
+[01:07:12] Unknown Speaker 11 (recording):  
 I wonder if they... I heard on the scanner where they were looking for that big blue.
 
-[01:07:17] Unknown Speaker 6:  
+[01:07:17] Unknown Speaker 6 (recording):  
 Right ma'am.
 
-[01:07:18] Unknown Speaker 11:  
+[01:07:18] Unknown Speaker 11 (recording):  
 Yeah. Did they find anything yet?
 
-[01:07:18] Unknown Speaker 6:  
+[01:07:18] Unknown Speaker 6 (recording):  
 Ah, not yet. The dispatcher for Liberty Township right now. She's speaking with the air base to see if they have possibly something in the area at this time.
 
-[01:07:29] Unknown Speaker 11:  
+[01:07:29] Unknown Speaker 11 (recording):  
 Oh, I see. Yeah, I heard on scanner. I thought it was one of the flying saucers. It wasn't very far from the ground.
 
-[01:07:37] Unknown Speaker 6:  
+[01:07:37] Unknown Speaker 6 (recording):  
 Well, that's why she contacted them in case
 
-[01:07:38] Unknown Speaker 11:  
+[01:07:38] Unknown Speaker 11 (recording):  
 Is the news media in on that.
 
-[01:07:41] Unknown Speaker 6:  
+[01:07:41] Unknown Speaker 6 (recording):  
 I beg your pardon?
 
-[01:07:42] Unknown Speaker 11:  
+[01:07:42] Unknown Speaker 11 (recording):  
 Did they call the news on that?
 
-[01:07:44] Unknown Speaker 6:  
+[01:07:44] Unknown Speaker 6 (recording):  
 I have no idea.
 
-[01:07:46] Unknown Speaker 11:  
+[01:07:46] Unknown Speaker 11 (recording):  
 I'll call her and ask them if they did. But they think it might be from the airbase.
 
-[01:07:51] Unknown Speaker 6:  
+[01:07:51] Unknown Speaker 6 (recording):  
 Great. That's why I said the Liberty dispatch is on the phone right now, speaking with the airbase.
 
-[01:07:56] Unknown Speaker 11:  
+[01:07:56] Unknown Speaker 11 (recording):  
 They think that's where it's from.
 
-[01:07:59] Unknown Speaker 6:  
+[01:07:59] Unknown Speaker 6 (recording):  
 Yes.
 
-[01:07:59] Unknown Speaker 11:  
+[01:07:59] Unknown Speaker 11 (recording):  
 All right. Well, thank you.
 
-[01:08:00] Unknown Speaker 6:  
+[01:08:00] Unknown Speaker 6 (recording):  
 Okay. Bye bye.
 
-[01:08:10] Unknown Speaker 1:  
+[01:08:10] Unknown Speaker 1 (recording):  
 We've contacted the FAA administration in Warren. They've advised nothing on the radar scope in a 60- mile radius of Youngstown. They did advise they have no communication with any helicopters or any private owned vehicles, air vehicles.
 
-[01:08:34] Unknown Speaker 4:  
+[01:08:34] Unknown Speaker 4 (recording):  
 98, they're not aware of anything then, right?
 
-[01:08:38] Unknown Speaker 1:  
+[01:08:38] Unknown Speaker 1 (recording):  
 Negative. He checked the radar and he advised negative, nothing on radar within 60 mile radius of the Youngstown area. Again, he did verify they have no contact with any helicopter or private owned vehicles that might be in the area. We are continually getting calls on this. So-
 
-[01:09:00] Unknown Speaker 3:  
+[01:09:00] Unknown Speaker 3 (recording):  
 What's the area?
 
-[01:09:02] Unknown Speaker 1:  
+[01:09:02] Unknown Speaker 1 (recording):  
 Still Sampson Fifth Avenue.
 
-[01:09:05] Unknown Speaker 4:  
+[01:09:05] Unknown Speaker 4 (recording):  
 We're right there. I don't see anything up in the air now. How long ago did these calls come in?
 
-[01:09:12] Unknown Speaker 1:  
+[01:09:12] Unknown Speaker 1 (recording):  
 It's just in within two.
 
-[01:09:15] Unknown Speaker 3:  
+[01:09:15] Unknown Speaker 3 (recording):  
 Who's there, radio?
 
-[01:09:19] Unknown Speaker 4:  
+[01:09:19] Unknown Speaker 4 (recording):  
 9-8, radio.
 
-[01:09:22] Unknown Speaker 1:  
+[01:09:22] Unknown Speaker 1 (recording):  
 Go ahead.
 
-[01:09:23] Unknown Speaker 4:  
+[01:09:23] Unknown Speaker 4 (recording):  
 If you get any more calls, try to get an address. I'd like to speak to the people making the calls, please.
 
-[01:09:29] Unknown Speaker 1:  
+[01:09:29] Unknown Speaker 1 (recording):  
 Copy.
 
-[01:09:39] Unknown Speaker 4:  
+[01:09:39] Unknown Speaker 4 (recording):  
 998 to radio.
 
-[01:09:43] Unknown Speaker 1:  
+[01:09:43] Unknown Speaker 1 (recording):  
 998, go ahead.
 
-[01:09:45] Unknown Speaker 4:  
+[01:09:45] Unknown Speaker 4 (recording):  
 I'll be out of service for a few minutes. I have to gather my thoughts.
 
-[01:09:51] Unknown Speaker 1:  
+[01:09:51] Unknown Speaker 1 (recording):  
 Happy gathering, fifty-eight.
 
 [01:09:59] Kenny Young:  
@@ -1780,580 +1780,580 @@ So let's just go ahead and take off from there.
 [01:23:24] Art Bell:  
 Fire away.
 
-[01:23:28] Unknown Speaker 4:  
+[01:23:28] Unknown Speaker 4 (recording):  
 Back to UFO. I saw it.
 
-[01:23:36] Unknown Speaker 1:  
+[01:23:36] Unknown Speaker 1 (recording):  
 Did you really?
 
-[01:23:38] Unknown Speaker 4:  
+[01:23:38] Unknown Speaker 4 (recording):  
 But it was red, I don't know. You people say it's blue.
 
-[01:23:39] Unknown Speaker 1:  
+[01:23:39] Unknown Speaker 1 (recording):  
 Right.
 
-[01:23:39] Unknown Speaker 4:  
+[01:23:39] Unknown Speaker 4 (recording):  
 I pull up to this.
 
-[01:23:40] Unknown Speaker 1:  
+[01:23:40] Unknown Speaker 1 (recording):  
 The county just saw it too.
 
-[01:23:40] Unknown Speaker 4:  
+[01:23:40] Unknown Speaker 4 (recording):  
 He flagged me down. He goes. Hey, this thing's hovering right, right over Sodom Hutchings. It just came over my house. Right. I said, Are you serious? Oh yeah. Right. Then you tell me you got a report of it on Fifth Avenue Extension, right?
 
-[01:23:49] Unknown Speaker 1:  
+[01:23:49] Unknown Speaker 1 (recording):  
 Yeah.
 
-[01:23:49] Unknown Speaker 4:  
+[01:23:49] Unknown Speaker 4 (recording):  
 Right by Connie Metzinger's house, and I looked towards Fifth Avenue Extension.
 
-[01:23:54] Unknown Speaker 1:  
+[01:23:54] Unknown Speaker 1 (recording):  
 Huh.
 
-[01:23:55] Unknown Speaker 4:  
+[01:23:55] Unknown Speaker 4 (recording):  
 You could see a red glow up in the sky. It was huge. It was like huge.
 
-[01:23:59] Unknown Speaker 1:  
+[01:23:59] Unknown Speaker 1 (recording):  
 See, but they're telling me blue green because the media call. This woman was crying hysterically. She's like, Oh my god! And she's screaming. And they're like, Oh god! They call me, and I'm laughing it off because I can't, you know, I'm not going to cause a panic. We don't know if they're for something. No, because Toby, I swear to God, we got seven to eight calls on this UFO.
 
-[01:24:21] Unknown Speaker 4:  
+[01:24:21] Unknown Speaker 4 (recording):  
 Wow, what they're doing, they're scanning us.
 
-[01:24:23] Unknown Speaker 1:  
+[01:24:23] Unknown Speaker 1 (recording):  
 No, I'm telling you what, they were coming in at the same time. They were coming at the same time.
 
-[01:24:29] Unknown Speaker 4:  
+[01:24:29] Unknown Speaker 4 (recording):  
 Well, anyway, I see this-
 
-[01:24:29] Unknown Speaker 1:  
+[01:24:29] Unknown Speaker 1 (recording):  
 And the county saw it. Somebody from the county saw it.
 
-[01:24:32] Unknown Speaker 4:  
+[01:24:32] Unknown Speaker 4 (recording):  
 Really?
 
-[01:24:33] Unknown Speaker 1:  
+[01:24:33] Unknown Speaker 1 (recording):  
 I think Pete Lusick saw it because he came across his channel. He goes, " See that big freaking thing in the sky with the lights." And at first we thought they were making fun of us, but they went to another channel to do it because they didn't want to be on their main.
 
-[01:24:45] Unknown Speaker 4:  
+[01:24:45] Unknown Speaker 4 (recording):  
 Well, with me, I saw this big red sun glow in the sky.
 
-[01:24:48] Unknown Speaker 1:  
+[01:24:48] Unknown Speaker 1 (recording):  
 Well, that's what the guy said. He said it looked like fighter pilot lights in the back of the tail of a bomber.
 
-[01:24:52] Unknown Speaker 4:  
+[01:24:52] Unknown Speaker 4 (recording):  
 Yeah, that's what it looked.
 
-[01:24:53] Unknown Speaker 1:  
+[01:24:53] Unknown Speaker 1 (recording):  
 And I said, you know, I said, well, maybe it's a weather balloon. Well, I called up and Toby, I swear to you, I was laughing it off, and I thought, well, he's going to say weather balloon or something, but he says, no, I don't. He says we have nothing because we have, and he's giving, he's trying to give me numbers to report it, and I'm taking, I'm saying no, I don't want any numbers. He's going well. He goes, you know, I don't have anything in a 60-mile radius of Youngstown. He goes, I'm looking at the radar right now.
 
-[01:25:19] Unknown Speaker 4:  
+[01:25:19] Unknown Speaker 4 (recording):  
 Well, this thing wasn't more than about 50 feet off the ground.
 
-[01:25:21] Unknown Speaker 1:  
+[01:25:21] Unknown Speaker 1 (recording):  
 Well, that's what I told him. I said this is low to the ground. I said you might not pick it up. I said, you know, I said he goes, well, maybe it's a helicopter. I said, well, I heard from four people something that low to the ground would be making a hell of a noise.
 
-[01:25:32] Unknown Speaker 4:  
+[01:25:32] Unknown Speaker 4 (recording):  
 This thing wasn't making no noise.
 
-[01:25:35] Unknown Speaker 1:  
+[01:25:35] Unknown Speaker 1 (recording):  
 I know.
 
-[01:25:35] Unknown Speaker 4:  
+[01:25:35] Unknown Speaker 4 (recording):  
 Because I rolled down when I called the glove. I rolled down my window. I didn't hear a sound. The only thing I heard was my car.
 
-[01:25:42] Unknown Speaker 1:  
+[01:25:42] Unknown Speaker 1 (recording):  
 Well, what was? What was? Was it moving or was it just?
 
-[01:25:45] Unknown Speaker 4:  
+[01:25:45] Unknown Speaker 4 (recording):  
 Yeah, it was glowing. It was moving. You could see it like up in the air, glowing and getting further away from me. That's why I had to go all the way down Overbrook and cut over to get on Fifth Avenue. But as soon as I turned on Fifth Avenue, I didn't see it.
 
-[01:26:00] Unknown Speaker 1:  
+[01:26:00] Unknown Speaker 1 (recording):  
 Did Bob see it?
 
-[01:26:01] Unknown Speaker 4:  
+[01:26:01] Unknown Speaker 4 (recording):  
 No.
 
-[01:26:01] Unknown Speaker 1:  
+[01:26:01] Unknown Speaker 1 (recording):  
 Did Steve see it?
 
-[01:26:01] Unknown Speaker 4:  
+[01:26:01] Unknown Speaker 4 (recording):  
 No. I'm the only one that saw it.
 
-[01:26:04] Unknown Speaker 1:  
+[01:26:04] Unknown Speaker 1 (recording):  
 Well, there was about ten other people in Liberty who were just swearing up and down. They saw a UFO.
 
-[01:26:07] Unknown Speaker 4:  
+[01:26:07] Unknown Speaker 4 (recording):  
 I heard the police.
 
-[01:26:08] Unknown Speaker 1:  
+[01:26:08] Unknown Speaker 1 (recording):  
 Oh, they'll have a ball with it because I mean they called already. Well, what did they? Did you guys locate anything? Yeah. Well, they're like, you know, they're like. People are serious. They're very upset. I'm like, well, it's got to be a weather balloon or something. And I knew it wasn't a weather balloon because it, you know,
 
-[01:26:24] Unknown Speaker 4:  
+[01:26:24] Unknown Speaker 4 (recording):  
 Well, FAA would know about it. Faust said it was green and blue lights.
 
-[01:26:28] Unknown Speaker 1:  
+[01:26:28] Unknown Speaker 1 (recording):  
 Green? Well, no, the media said it was green and blue lights. I had a man who said it's huge and it doesn't make any noise.
 
-[01:26:35] Unknown Speaker 4:  
+[01:26:35] Unknown Speaker 4 (recording):  
 That's what I saw.
 
-[01:26:37] Unknown Speaker 1:  
+[01:26:37] Unknown Speaker 1 (recording):  
 And I said, well, I said, could it be like a weather balloon? He goes, no. He goes, these lights are incredibly bright. He goes, and this thing is just. He goes, and this thing's just hovering. It's not moving. And I said, well, maybe it's a private plane or something.
 
-[01:26:50] Unknown Speaker 4:  
+[01:26:50] Unknown Speaker 4 (recording):  
 This thing, whatever it was, lit up. I mean, literally lit up. You could stand. If you were underneath it, you could see. It would be like daylight, but red light.
 
-[01:26:59] Unknown Speaker 1:  
+[01:26:59] Unknown Speaker 1 (recording):  
 Well, I logged it. I knew this is coming back up. I knew everybody and their brother is going to be calling tomorrow. And I'm like, I logged it.
 
-[01:27:07] Unknown Speaker 4:  
+[01:27:07] Unknown Speaker 4 (recording):  
 And I saw it. Oh my god.
 
-[01:27:09] Unknown Speaker 1:  
+[01:27:09] Unknown Speaker 1 (recording):  
 No, I didn't log. You saw it. They're going to be pulling that tape. We're all going to get our asses shucked. You watch, federal government will come on here and go, okay, we're going, oh, little green man, Santa Claus, flying Christmas tree, all this shit on the channel. We're all going to get our asses in a grinder. Maybe I want to. So I don't know. If it was a UFO, it's logged, you know. But I mean, you saw it.
 
-[01:27:31] Unknown Speaker 4:  
+[01:27:31] Unknown Speaker 4 (recording):  
 Well, I.
 
-[01:27:32] Unknown Speaker 1:  
+[01:27:32] Unknown Speaker 1 (recording):  
 Well, what did you think it was? What did you really think it was?
 
-[01:27:36] Unknown Speaker 4:  
+[01:27:36] Unknown Speaker 4 (recording):  
 I don't know. Didn't you hear me? I came across it. So whatever it is, it's big.
 
-[01:27:41] Unknown Speaker 1:  
+[01:27:41] Unknown Speaker 1 (recording):  
 I mean, you know what? I know you play. You knew you joke around. That's what I said.
 
-[01:27:46] Unknown Speaker 4:  
+[01:27:46] Unknown Speaker 4 (recording):  
 I wasn't joking. I was not joking.
 
-[01:27:48] Unknown Speaker 1:  
+[01:27:48] Unknown Speaker 1 (recording):  
 Why? For a minute it didn't sound like you were. I mean, you were laughing, and then all of a sudden you weren't laughing, and I thought, well, maybe he's trying to make me like think there's really this UFO there, and I was like, oh.
 
-[01:27:58] Unknown Speaker 4:  
+[01:27:58] Unknown Speaker 4 (recording):  
 No, I wasn't joking. I saw the light. I saw a large red light.
 
-[01:28:03] Unknown Speaker 1:  
+[01:28:03] Unknown Speaker 1 (recording):  
 Hold on one second, Howland guy thinks I'm a UFO expert. He wants to talk to me. You want me to let you go?
 
-[01:28:11] Unknown Speaker 4:  
+[01:28:11] Unknown Speaker 4 (recording):  
 Yeah, all right. I'll talk to you.
 
-[01:28:12] Unknown Speaker 1:  
+[01:28:12] Unknown Speaker 1 (recording):  
 Okay, sweetheart. Take care. Bye bye. Dispatch, may I help you?
 
-[01:28:18] Unknown Speaker 12:  
+[01:28:18] Unknown Speaker 12 (recording):  
 Yeah, it's Howland 433.
 
-[01:28:19] Unknown Speaker 1:  
+[01:28:19] Unknown Speaker 1 (recording):  
 Hey, 433.
 
-[01:28:20] Unknown Speaker 12:  
+[01:28:20] Unknown Speaker 12 (recording):  
 How you doing?
 
-[01:28:21] Unknown Speaker 1:  
+[01:28:21] Unknown Speaker 1 (recording):  
 Yeah, pretty good.
 
-[01:28:23] Unknown Speaker 12:  
+[01:28:23] Unknown Speaker 12 (recording):  
 Liberty was spotting earlier.
 
-[01:28:25] Unknown Speaker 1:  
+[01:28:25] Unknown Speaker 1 (recording):  
 Oh, cut it out.
 
-[01:28:27] Unknown Speaker 12:  
+[01:28:27] Unknown Speaker 12 (recording):  
 No, I'm serious.
 
-[01:28:27] Unknown Speaker 1:  
+[01:28:27] Unknown Speaker 1 (recording):  
 You saw it?
 
-[01:28:27] Unknown Speaker 12:  
+[01:28:27] Unknown Speaker 12 (recording):  
 We've been watching it for about 10 minutes now.
 
-[01:28:29] Unknown Speaker 1:  
+[01:28:29] Unknown Speaker 1 (recording):  
 Your ass!
 
-[01:28:30] Unknown Speaker 12:  
+[01:28:30] Unknown Speaker 12 (recording):  
 No, I'm serious.
 
-[01:28:31] Unknown Speaker 1:  
+[01:28:31] Unknown Speaker 1 (recording):  
 Man!
 
-[01:28:32] Unknown Speaker 12:  
+[01:28:32] Unknown Speaker 12 (recording):  
 Go straight out your door.
 
-[01:28:34] Unknown Speaker 1:  
+[01:28:34] Unknown Speaker 1 (recording):  
 Hold on, Rick.
 
-[01:28:34] Unknown Speaker 12:  
+[01:28:34] Unknown Speaker 12 (recording):  
 I'm on Henn Hyde.
 
-[01:28:35] Unknown Speaker 1:  
+[01:28:35] Unknown Speaker 1 (recording):  
 Where is it at?
 
-[01:28:36] Unknown Speaker 12:  
+[01:28:36] Unknown Speaker 12 (recording):  
 I'm on Henn Hyde, okay?
 
-[01:28:39] Unknown Speaker 1:  
+[01:28:39] Unknown Speaker 1 (recording):  
 Come get me. I wanna go see this. Is it outside? Can I, like, see it from here?
 
-[01:28:40] Unknown Speaker 12:  
+[01:28:40] Unknown Speaker 12 (recording):  
 Oh, you'll see it. I can't believe it.
 
-[01:28:41] Unknown Speaker 1:  
+[01:28:41] Unknown Speaker 1 (recording):  
 Here, plug into me. All right, I'm gonna go look at it now.
 
-[01:28:44] Unknown Speaker 12:  
+[01:28:44] Unknown Speaker 12 (recording):  
 All right, if you're up high enough, it's straight east of you.
 
-[01:28:47] Unknown Speaker 1:  
+[01:28:47] Unknown Speaker 1 (recording):  
 It's east of me.
 
-[01:28:49] Unknown Speaker 12:  
+[01:28:49] Unknown Speaker 12 (recording):  
 Straight east of you. Look straight up.
 
-[01:28:50] Unknown Speaker 1:  
+[01:28:50] Unknown Speaker 1 (recording):  
 Which way are you going to?
 
-[01:28:52] Unknown Speaker 12:  
+[01:28:52] Unknown Speaker 12 (recording):  
 Okay, you know where King-Graves is across from the hospital?
 
-[01:28:55] Unknown Speaker 1:  
+[01:28:55] Unknown Speaker 1 (recording):  
 Plug in for me. I'm gonna go out. Liberty. Get Howland in Liberty. I'm gonna run out. Stay on the phone.
 
-[01:29:02] Unknown Speaker 12:  
+[01:29:02] Unknown Speaker 12 (recording):  
 Okay.
 
-[01:29:02] Unknown Speaker 1:  
+[01:29:02] Unknown Speaker 1 (recording):  
 Okay. I'm coming back. I'll tell you if I see it.
 
-[01:29:02] Unknown Speaker 12:  
+[01:29:02] Unknown Speaker 12 (recording):  
 Okay.
 
-[01:29:02] Unknown Speaker 1:  
+[01:29:02] Unknown Speaker 1 (recording):  
 Okay. Wow.
 
-[01:29:06] Unknown Speaker 3:  
+[01:29:06] Unknown Speaker 3 (recording):  
 All right.
 
-[01:29:07] Unknown Speaker 12:  
+[01:29:07] Unknown Speaker 12 (recording):  
 Hey Mikey, do you got a copy? See it? That thing hasn't moved in 10 minutes. Start south off King-Graves if you're on Henn Hyde. Come on down, you'll see me park. I've been watching this thing through my binoculars. I can't quite make it out. It changes colors from white to red to green. You know, those are colors of planes. But this sucker has not moved. It hasn't gone any direction since I've been watching it. It's good ten minutes.
 
-[01:29:44] Unknown Speaker 3:  
+[01:29:44] Unknown Speaker 3 (recording):  
 It's an alien. It's an alien.
 
-[01:29:48] Unknown Speaker 12:  
+[01:29:48] Unknown Speaker 12 (recording):  
 Yeah, it's an alien, all right.
 
-[01:29:49] Unknown Speaker 3:  
+[01:29:49] Unknown Speaker 3 (recording):  
 Prove it.
 
-[01:29:52] Unknown Speaker 12:  
+[01:29:52] Unknown Speaker 12 (recording):  
 Hello.
 
-[01:29:53] Unknown Speaker 6:  
+[01:29:53] Unknown Speaker 6 (recording):  
 She went outside. She'll be back in there.
 
-[01:29:56] Unknown Speaker 12:  
+[01:29:56] Unknown Speaker 12 (recording):  
 Okay. I couldn't believe it. I was just cutting by my house and I looked over, know, laughing. We think it because we had one two weeks ago. And I looked over and I said, " Oh, here's a plane coming in to land." You know, because I'm used to seeing those. This thing has not moved in ten minutes. And it's too bright and too low and it changes colors to be a star.
 
-[01:30:14] Unknown Speaker 6:  
+[01:30:14] Unknown Speaker 6 (recording):  
 It's an alien that came down to steal our Christmas present.
 
-[01:30:17] Unknown Speaker 12:  
+[01:30:17] Unknown Speaker 12 (recording):  
 Yeah, I wish. Hang on a second.
 
-[01:30:19] Unknown Speaker 6:  
+[01:30:19] Unknown Speaker 6 (recording):  
 It's Santa Claus.
 
-[01:30:20] Unknown Speaker 12:  
+[01:30:20] Unknown Speaker 12 (recording):  
 Go ahead, 429.
 
-[01:30:20] Unknown Speaker 13:  
+[01:30:20] Unknown Speaker 13 (recording):  
 Where you at?
 
-[01:30:22] Unknown Speaker 12:  
+[01:30:22] Unknown Speaker 12 (recording):  
 You see my car down on Henn Hyde, about half to a quarter of a mile, somewhere in there, down from King-Graves.
 
-[01:30:31] Unknown Speaker 13:  
+[01:30:31] Unknown Speaker 13 (recording):  
 Howdy, Walt. Okay, you got a pretty good view out here on King-Graves. How much it?
 
-[01:30:46] Unknown Speaker 12:  
+[01:30:46] Unknown Speaker 12 (recording):  
 I mean, I got a perfect view where I'm at. I just can't quite make it out through my binoculars.
 
-[01:30:51] Unknown Speaker 1:  
+[01:30:51] Unknown Speaker 1 (recording):  
 I got me my headset.
 
-[01:30:55] Unknown Speaker 13:  
+[01:30:55] Unknown Speaker 13 (recording):  
 Can you go to 14?
 
-[01:30:56] Unknown Speaker 12:  
+[01:30:56] Unknown Speaker 12 (recording):  
 Right, I'm on public service too, so hang on. I'm trying to juggle mics. Okay, I'm on fourteen. You got copies?
 
-[01:31:04] Unknown Speaker 13:  
+[01:31:04] Unknown Speaker 13 (recording):  
 Yeah. Looks like I'm getting pretty close here, but I can't really judge how far out it is, you know.
 
-[01:31:18] Unknown Speaker 12:  
+[01:31:18] Unknown Speaker 12 (recording):  
 Oh, I've been stationary since I called you. You know, however long it took you to come from over on the west side, that bugger has not moved.
 
-[01:31:27] Unknown Speaker 13:  
+[01:31:27] Unknown Speaker 13 (recording):  
 Yeah, well, my I'm like, uh, I'm going over 11 right now, and it looks like I'm starting to maybe get next to it here. But it's going out a good ways.
 
-[01:31:38] Unknown Speaker 12:  
+[01:31:38] Unknown Speaker 12 (recording):  
 It? No, see it down over here just above the trees?
 
-[01:31:41] Unknown Speaker 3:  
+[01:31:41] Unknown Speaker 3 (recording):  
 Yeah. Yeah.
 
-[01:31:42] Unknown Speaker 12:  
+[01:31:42] Unknown Speaker 12 (recording):  
 Okay, has it moved any?
 
-[01:31:44] Unknown Speaker 3:  
+[01:31:44] Unknown Speaker 3 (recording):  
 It looked like it might have flickered a little in that, because it's moving slightly.
 
-[01:31:50] Unknown Speaker 13:  
+[01:31:50] Unknown Speaker 13 (recording):  
 It's a little bit moving.
 
-[01:31:59] Unknown Speaker 12:  
+[01:31:59] Unknown Speaker 12 (recording):  
 Okay, Mikey's up here with me now. He's looking through the binocs. It looks like it might have moved just slightly because it moved from one side of a tree to another, but it's still visible right here where we're at.
 
-[01:32:15] Unknown Speaker 1:  
+[01:32:15] Unknown Speaker 1 (recording):  
 So over Route 11. Route 11.
 
-[01:32:19] Unknown Speaker 13:  
+[01:32:19] Unknown Speaker 13 (recording):  
 Ridge already. Ridge at the air base.
 
-[01:32:22] Unknown Speaker 12:  
+[01:32:22] Unknown Speaker 12 (recording):  
 Did you say you were at Ridge at the air base? Okay, it should be south of you, right?
 
-[01:32:26] Unknown Speaker 1:  
+[01:32:26] Unknown Speaker 1 (recording):  
 Yes, sir.
 
-[01:32:29] Unknown Speaker 3:  
+[01:32:29] Unknown Speaker 3 (recording):  
 Look like it's going circles.
 
-[01:32:34] Unknown Speaker 12:  
+[01:32:34] Unknown Speaker 12 (recording):  
 Look like it's doing circles.
 
-[01:32:35] Unknown Speaker 3:  
+[01:32:35] Unknown Speaker 3 (recording):  
 Yeah.
 
-[01:32:35] Unknown Speaker 1:  
+[01:32:35] Unknown Speaker 1 (recording):  
 What area? This is the movement. What area is it in?
 
-[01:32:38] Unknown Speaker 12:  
+[01:32:38] Unknown Speaker 12 (recording):  
 Huh?
 
-[01:32:38] Unknown Speaker 1:  
+[01:32:38] Unknown Speaker 1 (recording):  
 What area?
 
-[01:32:40] Unknown Speaker 12:  
+[01:32:40] Unknown Speaker 12 (recording):  
 Hang on one second. Dave, Davey, what area do you think it's in now? Hang on a second. Okay, you're at where I'm at. I'm about half a mile south of King-Graves on Henn Hyde.
 
-[01:32:58] Unknown Speaker 1:  
+[01:32:58] Unknown Speaker 1 (recording):  
 Henn Hyde, half a mile south of King-Graves
 
-[01:33:01] Unknown Speaker 12:  
+[01:33:01] Unknown Speaker 12 (recording):  
 It's still a little bit south of me, so where are you at as far as on Ridge Road?
 
-[01:33:07] Unknown Speaker 1:  
+[01:33:07] Unknown Speaker 1 (recording):  
 You guys have to take pee tests at all in Howland? Because we went outside, we didn't see anything.
 
-[01:33:11] Unknown Speaker 13:  
+[01:33:11] Unknown Speaker 13 (recording):  
 I don't really-
 
-[01:33:16] Unknown Speaker 12:  
+[01:33:16] Unknown Speaker 12 (recording):  
 Hang on.
 
-[01:33:17] Unknown Speaker 13:  
+[01:33:17] Unknown Speaker 13 (recording):  
 I think it's coming up on me.
 
-[01:33:18] Unknown Speaker 1:  
+[01:33:18] Unknown Speaker 1 (recording):  
 They all see it. We were all out tonight, we didn't see it.
 
-[01:33:23] Unknown Speaker 12:  
+[01:33:23] Unknown Speaker 12 (recording):  
 Okay, well, we're on Henn Hyde north of Cane, okay? There's a brand-new house under construction, and we're watching it right through the empty field.
 
-[01:33:29] Unknown Speaker 1:  
+[01:33:29] Unknown Speaker 1 (recording):  
 You're seeing it through the field?
 
-[01:33:34] Unknown Speaker 12:  
+[01:33:34] Unknown Speaker 12 (recording):  
 Yeah, we're seeing. All our cars are parked out of.
 
-[01:33:36] Unknown Speaker 1:  
+[01:33:36] Unknown Speaker 1 (recording):  
 How big is it? What color is it? Because I got three hundred feet.
 
-[01:33:38] Unknown Speaker 12:  
+[01:33:38] Unknown Speaker 12 (recording):  
 It changes from like a whitest red to pulsating greenish lavender.
 
-[01:33:43] Unknown Speaker 1:  
+[01:33:43] Unknown Speaker 1 (recording):  
 Did you see any red? It was a whole red light. He said it looked like.
 
-[01:33:46] Unknown Speaker 12:  
+[01:33:46] Unknown Speaker 12 (recording):  
 Well, from the distance, I mean, I can't tell. My binoculars are a cheap set of binoculars. I thought I saw some red. Let me check with Dave from his angle. Do you see red and green on it? Hey, Dave. From your angle,
 
-[01:33:58] Unknown Speaker 1:  
+[01:33:58] Unknown Speaker 1 (recording):  
 I'll call the airport.
 
-[01:33:59] Unknown Speaker 12:  
+[01:33:59] Unknown Speaker 12 (recording):  
 Do you see a pulsating red and green?
 
-[01:34:02] Unknown Speaker 1:  
+[01:34:02] Unknown Speaker 1 (recording):  
 I'm telling you, we went outside. We didn't see anything.
 
-[01:34:06] Unknown Speaker 12:  
+[01:34:06] Unknown Speaker 12 (recording):  
 Yeah, let's.
 
-[01:34:07] Unknown Speaker 1:  
+[01:34:07] Unknown Speaker 1 (recording):  
 I'm calling the airbase again. Okay. Hold on. Just stay on the line.
 
-[01:34:11] Unknown Speaker 12:  
+[01:34:11] Unknown Speaker 12 (recording):  
 I'd gladly come down and pick you up in the car and bring you.
 
-[01:34:14] Unknown Speaker 1:  
+[01:34:14] Unknown Speaker 1 (recording):  
 I want to see it. Come get me.
 
-[01:34:15] Unknown Speaker 12:  
+[01:34:15] Unknown Speaker 12 (recording):  
 All right.
 
-[01:34:16] Unknown Speaker 1:  
+[01:34:16] Unknown Speaker 1 (recording):  
 Come get me. I'll be outside.
 
-[01:34:18] Unknown Speaker 12:  
+[01:34:18] Unknown Speaker 12 (recording):  
 Okay.
 
-[01:34:18] Unknown Speaker 1:  
+[01:34:18] Unknown Speaker 1 (recording):  
 All right. I need a break. He's gonna take me to see it. I don't believe this. Where's the number I had?
 
-[01:35:00] Unknown Speaker 10:  
+[01:35:00] Unknown Speaker 10 (recording):  
 Youngstown Air Traffic Control Tower.
 
 [01:35:02] Royanne (recording):  
 Yes, sir. This is Royanne again from the center here in the 911 center. I called you about Liberty Township. The darn thing is in Howland Township now, and it's hovering over a site. You show anything at all on your radar screen in the Warren area?
 
-[01:35:16] Unknown Speaker 10:  
+[01:35:16] Unknown Speaker 10 (recording):  
 In Howland Township.
 
 [01:35:18] Royanne (recording):  
 Howland Township.
 
-[01:35:18] Unknown Speaker 10:  
+[01:35:18] Unknown Speaker 10 (recording):  
 That's hovering where?
 
 [01:35:19] Royanne (recording):  
 Hovering over a Henn Hyde in Howland Township. About five minutes here from the center.
 
-[01:35:27] Unknown Speaker 10:  
+[01:35:27] Unknown Speaker 10 (recording):  
 What?
 
 [01:35:28] Royanne (recording):  
 They're seeing this. They're watching this thing. It goes 50 feet from the ground. There's blue and green lights. Some people say they see a red holding light. Hovers about 50 feet from the ground with no noise. We've had this all night.
 
-[01:35:39] Unknown Speaker 10:  
+[01:35:39] Unknown Speaker 10 (recording):  
 Looking to the west. Why? Yeah, I don't see anything. I'm 70 feet in the air.
 
 [01:35:44] Royanne (recording):  
 I'm going up to look for this right now. My unit's coming up there. Tell me when he's out here.
 
-[01:35:48] Unknown Speaker 10:  
+[01:35:48] Unknown Speaker 10 (recording):  
 Okay. Yeah, let me get a pair of binoculars. Let me call you back.
 
 [01:35:52] Royanne (recording):  
 Can you check that? Let me give you a number to contact. 675-2549.
 
-[01:35:57] Unknown Speaker 10:  
+[01:35:57] Unknown Speaker 10 (recording):  
 Okay.
 
 [01:35:57] Royanne (recording):  
 All right.
 
-[01:35:58] Unknown Speaker 10:  
+[01:35:58] Unknown Speaker 10 (recording):  
 All right.
 
 [01:35:58] Royanne (recording):  
 I'm going to look at it now myself.
 
-[01:35:59] Unknown Speaker 10:  
+[01:35:59] Unknown Speaker 10 (recording):  
 All right.
 
 [01:36:00] Royanne (recording):  
 All right. Bye-bye.
 
-[01:36:05] Unknown Speaker 14:  
+[01:36:05] Unknown Speaker 14 (recording):  
 County dispatch.
 
-[01:36:06] Unknown Speaker 15:  
+[01:36:06] Unknown Speaker 15 (recording):  
 Is that a UFO they're looking for?
 
-[01:36:08] Unknown Speaker 14:  
+[01:36:08] Unknown Speaker 14 (recording):  
 Huh?
 
-[01:36:09] Unknown Speaker 15:  
+[01:36:09] Unknown Speaker 15 (recording):  
 Is that a UFO they're looking for?
 
-[01:36:10] Unknown Speaker 14:  
+[01:36:10] Unknown Speaker 14 (recording):  
 Who's this?
 
-[01:36:10] Unknown Speaker 15:  
+[01:36:10] Unknown Speaker 15 (recording):  
 This is Milt down at the jail.
 
-[01:36:12] Unknown Speaker 14:  
+[01:36:12] Unknown Speaker 14 (recording):  
 Oh yeah.
 
-[01:36:13] Unknown Speaker 15:  
+[01:36:13] Unknown Speaker 15 (recording):  
 Uh-huh.
 
-[01:36:13] Unknown Speaker 14:  
+[01:36:13] Unknown Speaker 14 (recording):  
 Yeah, seriously, we got like eight calls on it earlier.
 
-[01:36:17] Unknown Speaker 15:  
+[01:36:17] Unknown Speaker 15 (recording):  
 You gotta be shitting.
 
-[01:36:18] Unknown Speaker 14:  
+[01:36:18] Unknown Speaker 14 (recording):  
 No, but hey, Leslie, would you believe Leslie if she said yes?
 
-[01:36:22] Unknown Speaker 15:  
+[01:36:22] Unknown Speaker 15 (recording):  
 No.
 
-[01:36:22] Unknown Speaker 14:  
+[01:36:22] Unknown Speaker 14 (recording):  
 Isn't that the UFO that we got like eight calls on earlier today, and they're looking again? Leslie said yes. It is.
 
-[01:36:29] Unknown Speaker 15:  
+[01:36:29] Unknown Speaker 15 (recording):  
 Be shitting me.
 
-[01:36:29] Unknown Speaker 14:  
+[01:36:29] Unknown Speaker 14 (recording):  
 Yeah, we got calls earlier tonight on it, and a couple different people, officers said they saw it, and one of the Howland officers just said he saw it at King-Graves and Henn Hyde, hovering there for like ten minutes. So who knows? That's pretty messed up. We got reports on some last night. We got them reports on them tonight. So okey-dokey. All quiet over there tonight?
 
-[01:36:59] Unknown Speaker 15:  
+[01:36:59] Unknown Speaker 15 (recording):  
 Yeah.
 
-[01:37:00] Unknown Speaker 14:  
+[01:37:00] Unknown Speaker 14 (recording):  
 See, you need to be over here where the interesting things happen.
 
-[01:37:03] Unknown Speaker 15:  
+[01:37:03] Unknown Speaker 15 (recording):  
 Really? I'm gonna go outside and take a look around.
 
-[01:37:05] Unknown Speaker 14:  
+[01:37:05] Unknown Speaker 14 (recording):  
 Yeah, we well we went out from here and couldn't see it, but it's hard because there's a lot of lights, you know. I guess one of the Howland officers said it was like an area of Henn Hyde and King-Graves so hovering there for like ten minutes. A big blue. What was it supposed to be, Rick? Blue and green? Let me see what color it was, hon. Rick, what was it supposed to be? Blue and green? It's supposed to be blue and green, I guess.
 
-[01:37:29] Unknown Speaker 15:  
+[01:37:29] Unknown Speaker 15 (recording):  
 Yeah,
 
-[01:37:29] Unknown Speaker 14:  
+[01:37:29] Unknown Speaker 14 (recording):  
 So we called out to the air base earlier, and they said that they hadn't had anything on their radar. But if it's in the area of Henn Hyde and King-Graves, it would have to be showing up on their radar. You know, if there was something there.
 
-[01:37:50] Unknown Speaker 15:  
+[01:37:50] Unknown Speaker 15 (recording):  
 Do they have any fighter jets out there?
 
-[01:37:52] Unknown Speaker 14:  
+[01:37:52] Unknown Speaker 14 (recording):  
 Did you hear what they just said? Somebody just said something. I don't know what they said.
 
-[01:38:00] Unknown Speaker 15:  
+[01:38:00] Unknown Speaker 15 (recording):  
 There, I'll let you go.
 
-[01:38:02] Unknown Speaker 14:  
+[01:38:02] Unknown Speaker 14 (recording):  
 All righty. If I find out anything else, I'll call and let you know.
 
-[01:38:06] Unknown Speaker 15:  
+[01:38:06] Unknown Speaker 15 (recording):  
 All right. Bye.
 
 [01:38:10] Kenny Young:  
@@ -2419,367 +2419,367 @@ Okay. You got it. Containing a lot of noise that we'll get from the radio traffi
 [01:41:30] Art Bell:  
 All right.
 
-[01:41:30] Unknown Speaker 12:  
+[01:41:30] Unknown Speaker 12 (recording):  
 433, 429.
 
-[01:41:36] Unknown Speaker 13:  
+[01:41:36] Unknown Speaker 13 (recording):  
 Go ahead.
 
-[01:41:38] Unknown Speaker 12:  
+[01:41:38] Unknown Speaker 12 (recording):  
 Okay, has it moved any from where you're at. I'm running down to pick up another person.
 
-[01:41:44] Unknown Speaker 13:  
+[01:41:44] Unknown Speaker 13 (recording):  
 Negative. I'm out of the airbase here. We're standing here watching.
 
-[01:41:46] Unknown Speaker 12:  
+[01:41:46] Unknown Speaker 12 (recording):  
 Keep a visual on it. Let me know because I want people to pick it up, but I'm about thirty seconds away from picking them up.
 
-[01:41:52] Unknown Speaker 13:  
+[01:41:52] Unknown Speaker 13 (recording):  
 Okay. Looks like it's just sitting here.
 
-[01:41:59] Unknown Speaker 12:  
+[01:41:59] Unknown Speaker 12 (recording):  
 Okay. 433, subject's en route.
 
-[01:42:01] Unknown Speaker 14:  
+[01:42:01] Unknown Speaker 14 (recording):  
 Where is he?
 
-[01:42:02] Unknown Speaker 12:  
+[01:42:02] Unknown Speaker 12 (recording):  
 30 seconds.
 
-[01:42:10] Unknown Speaker 3:  
+[01:42:10] Unknown Speaker 3 (recording):  
 See it right there?
 
-[01:42:15] Unknown Speaker 12:  
+[01:42:15] Unknown Speaker 12 (recording):  
 429, that's still there. I'll be back in here in about 20 seconds.
 
-[01:42:20] Unknown Speaker 13:  
+[01:42:20] Unknown Speaker 13 (recording):  
 Affirmative.
 
-[01:42:24] Unknown Speaker 3:  
+[01:42:24] Unknown Speaker 3 (recording):  
 Okay, I got a visual on it.
 
-[01:42:31] Unknown Speaker 1:  
+[01:42:31] Unknown Speaker 1 (recording):  
 998\.
 
-[01:42:34] Unknown Speaker 13:  
+[01:42:34] Unknown Speaker 13 (recording):  
 Are you coming out this way? I'm running up old 82, running east on old 82, because I got a visual on it down here by the S curve. Okay.
 
-[01:42:57] Unknown Speaker 3:  
+[01:42:57] Unknown Speaker 3 (recording):  
 Okay, I can see a large red, blue, and green light up in the sky. It's east. I'm on Liberty. It's going east. Stand by. All right, we'll see if we can get a better location. On Ravine. This thing's like going so fast, there's no way to keep up with it.
 
-[01:43:23] Unknown Speaker 4:  
+[01:43:23] Unknown Speaker 4 (recording):  
 998 radio.
 
-[01:43:26] Unknown Speaker 1:  
+[01:43:26] Unknown Speaker 1 (recording):  
 Go ahead.
 
-[01:43:34] Unknown Speaker 3:  
+[01:43:34] Unknown Speaker 3 (recording):  
 When I pulled on Liberty, you could see it's in the distance. As I got closer, it was stationary and it started moving.
 
-[01:43:47] Unknown Speaker 11:  
+[01:43:47] Unknown Speaker 11 (recording):  
 Which Liberty?
 
-[01:43:50] Unknown Speaker 3:  
+[01:43:50] Unknown Speaker 3 (recording):  
 Liberty off of Belmont. I don't see it now. I'm down on Logan now. Let's go in that direction.
 
-[01:44:08] Unknown Speaker 12:  
+[01:44:08] Unknown Speaker 12 (recording):  
 Okay, 429, it's south of Old 82. I'm moving east now on it.
 
-[01:44:19] Unknown Speaker 13:  
+[01:44:19] Unknown Speaker 13 (recording):  
 Okay, I'm still stationary up here at the air base. I don't see anything else as far as movement other than pulsating.
 
-[01:44:32] Unknown Speaker 12:  
+[01:44:32] Unknown Speaker 12 (recording):  
 Yeah, that's about all it's doing.
 
-[01:44:43] Unknown Speaker 11:  
+[01:44:43] Unknown Speaker 11 (recording):  
 I don't see it.
 
-[01:44:49] Unknown Speaker 4:  
+[01:44:49] Unknown Speaker 4 (recording):  
 48, call the Air Force base, see what they have going on.
 
-[01:44:55] Unknown Speaker 12:  
+[01:44:55] Unknown Speaker 12 (recording):  
 Okay, 429, I'm coming up to Belmont, and it's still south of me. I'd say it's southeast.
 
-[01:45:11] Unknown Speaker 13:  
+[01:45:11] Unknown Speaker 13 (recording):  
 That's affirmative. I was just looking at it through the binoculars. It looks like it has something protruding out there on top of it.
 
-[01:45:22] Unknown Speaker 12:  
+[01:45:22] Unknown Speaker 12 (recording):  
 Okay, I'm looking through the binoculars on my side, correct, I couldn't quite make it out. I'm gonna try to stop on Belmont and see if I can't get a better look at it.
 
-[01:45:33] Unknown Speaker 13:  
+[01:45:33] Unknown Speaker 13 (recording):  
 Okay, does it seem like you're any closer to it
 
-[01:45:34] Unknown Speaker 12:  
+[01:45:34] Unknown Speaker 12 (recording):  
 Yeah, definitely closer than your location, because it's still south of me. Southeast, southeast of Old 82.
 
-[01:45:43] Unknown Speaker 13:  
+[01:45:43] Unknown Speaker 13 (recording):  
 Okay. Okay.
 
-[01:45:50] Unknown Speaker 3:  
+[01:45:50] Unknown Speaker 3 (recording):  
 See it? Affirmative, it's almost over the tracks now. Heading into Hubbard now. See it now?
 
-[01:46:25] Unknown Speaker 11:  
+[01:46:25] Unknown Speaker 11 (recording):  
 Okay. It looks like it's flickering more now, and it looks like it's running a little east of me now. I'm going to head east on Old 82 from the center.
 
-[01:46:34] Unknown Speaker 13:  
+[01:46:34] Unknown Speaker 13 (recording):  
 Okay, I've got a pretty good view over here. Something like maybe a couple trees or clouds from my location, but I'm going to head east on it while it's just slightly north of us.
 
-[01:46:49] Unknown Speaker 12:  
+[01:46:49] Unknown Speaker 12 (recording):  
 Okay, I heard Liberty had some traffic too in regards to that.
 
-[01:46:58] Unknown Speaker 13:  
+[01:46:58] Unknown Speaker 13 (recording):  
 Well, we know they definitely saw something, because I know we're definitely seeing it.
 
-[01:47:03] Unknown Speaker 12:  
+[01:47:03] Unknown Speaker 12 (recording):  
 No, it's extremely bright. I mean, it's really bright.
 
-[01:47:16] Unknown Speaker 3:  
+[01:47:16] Unknown Speaker 3 (recording):  
 That's fine. I understand. Really 999, this thing is going pretty good, it's all the way into Liberty now, or into Hubbard now, out of the center.
 
-[01:47:25] Unknown Speaker 11:  
+[01:47:25] Unknown Speaker 11 (recording):  
 999, I saw it real briefly.
 
-[01:47:38] Unknown Speaker 4:  
+[01:47:38] Unknown Speaker 4 (recording):  
 998 to radio.
 
-[01:47:41] Unknown Speaker 1:  
+[01:47:41] Unknown Speaker 1 (recording):  
 998\.
 
-[01:47:44] Unknown Speaker 4:  
+[01:47:44] Unknown Speaker 4 (recording):  
 Howland reporting sighting?
 
-[01:47:46] Unknown Speaker 1:  
+[01:47:46] Unknown Speaker 1 (recording):  
 That's affirmative.
 
-[01:48:00] Unknown Speaker 16:  
+[01:48:00] Unknown Speaker 16 (recording):  
 Hey, Walter. Chasing back north. I want to see this thing.
 
-[01:48:04] Unknown Speaker 12:  
+[01:48:04] Unknown Speaker 12 (recording):  
 Well, Frank, from how it's glowing and how far it's visible, you should be able to see it.
 
-[01:48:10] Unknown Speaker 16:  
+[01:48:10] Unknown Speaker 16 (recording):  
 I'm going to head out to 305 and see if I can get a glimpse of it from there.
 
-[01:48:19] Unknown Speaker 12:  
+[01:48:19] Unknown Speaker 12 (recording):  
 Okay.
 
-[01:48:28] Unknown Speaker 17:  
+[01:48:28] Unknown Speaker 17 (recording):  
 2223 to Control.
 
-[01:48:35] Unknown Speaker 14:  
+[01:48:35] Unknown Speaker 14 (recording):  
 2223, go ahead.
 
-[01:48:36] Unknown Speaker 17:  
+[01:48:36] Unknown Speaker 17 (recording):  
 Okay, I got a visual on both of them. I'm sure you know what I'm talking about.
 
-[01:48:46] Unknown Speaker 14:  
+[01:48:46] Unknown Speaker 14 (recording):  
 10-4, we have multiple departments right now that have sightings on it.
 
-[01:48:50] Unknown Speaker 17:  
+[01:48:50] Unknown Speaker 17 (recording):  
 Okay, I got them both. I'm in the area of the county home. I got Howland, looks like it's in the area of Warner Road. And I got Liberty's, it looks like it's down near Hubbard.
 
-[01:49:04] Unknown Speaker 14:  
+[01:49:04] Unknown Speaker 14 (recording):  
 10-4, if you see it any closer and can identify it, let us know.
 
-[01:49:12] Unknown Speaker 17:  
+[01:49:12] Unknown Speaker 17 (recording):  
 Affirmative.
 
-[01:49:23] Unknown Speaker 13:  
+[01:49:23] Unknown Speaker 13 (recording):  
 Go ahead.
 
-[01:49:24] Unknown Speaker 12:  
+[01:49:24] Unknown Speaker 12 (recording):  
 We're now past 84 Lumber, still eastbound, and still just south east of our location.
 
-[01:49:36] Unknown Speaker 13:  
+[01:49:36] Unknown Speaker 13 (recording):  
 Okay, it doesn't seem like it moved at all from where I'm at here.
 
-[01:49:41] Unknown Speaker 12:  
+[01:49:41] Unknown Speaker 12 (recording):  
 Okay, are you out there by yourself or you got somebody there that's documenting in the observation also?
 
-[01:49:48] Unknown Speaker 13:  
+[01:49:48] Unknown Speaker 13 (recording):  
 Yeah, I'm at the air base. I had the security guard out here. He doesn't know what to make of it either.
 
-[01:49:55] Unknown Speaker 12:  
+[01:49:55] Unknown Speaker 12 (recording):  
 Do you want me to get a visual on it?
 
-[01:49:59] Unknown Speaker 13:  
+[01:49:59] Unknown Speaker 13 (recording):  
 Oh, yeah, we can see it from right here.
 
-[01:50:06] Unknown Speaker 12:  
+[01:50:06] Unknown Speaker 12 (recording):  
 433, control.
 
-[01:50:08] Unknown Speaker 14:  
+[01:50:08] Unknown Speaker 14 (recording):  
 433\.
 
-[01:50:10] Unknown Speaker 12:  
+[01:50:10] Unknown Speaker 12 (recording):  
 Yeah, ask the Liberty dispatcher the outcome of the FAA inquiry.
 
-[01:50:19] Unknown Speaker 14:  
+[01:50:19] Unknown Speaker 14 (recording):  
 Last check at radar at the airport. They're advising they have nothing on their screens. Okay. They're probably not going to tell us if there's anything anyway if it's anything to do with the military Another Hangar Seven happening here in Trumbull County.
 
-[01:50:47] Unknown Speaker 1:  
+[01:50:47] Unknown Speaker 1 (recording):  
 It's in Brookfield now.
 
-[01:51:00] Unknown Speaker 4:  
+[01:51:00] Unknown Speaker 4 (recording):  
 998 to radio.
 
-[01:51:02] Unknown Speaker 1:  
+[01:51:02] Unknown Speaker 1 (recording):  
 998\.
 
-[01:51:03] Unknown Speaker 4:  
+[01:51:03] Unknown Speaker 4 (recording):  
 We can see it from 62. It's a large light. I don't know if it's changing color. I can see red in it. It just seems to be hovering right now.
 
-[01:51:23] Unknown Speaker 17:  
+[01:51:23] Unknown Speaker 17 (recording):  
 2223 to Control. 10-41, I'm at the home. I'm gonna go up in that tower.
 
-[01:51:39] Unknown Speaker 13:  
+[01:51:39] Unknown Speaker 13 (recording):  
 433\.
 
-[01:51:43] Unknown Speaker 12:  
+[01:51:43] Unknown Speaker 12 (recording):  
 Go ahead. Are you hearing from any of the Liberty units or maybe Youngstown?
 
-[01:51:50] Unknown Speaker 14:  
+[01:51:50] Unknown Speaker 14 (recording):  
 Every agency in the county has got a visual on it that I can hear. Right now, control is copying that it's somewhere in Brookfield Township, east of 84 Lumber on Warren-Sharon Road. Got a unit at the old county home on Route 7 in Brookfield. Has a visual on it at this time. Looks like it's going southeast.
 
-[01:52:17] Unknown Speaker 12:  
+[01:52:17] Unknown Speaker 12 (recording):  
 I just pulled off almost to Brookfield Center, to do a binocular observation. There's definitely a structure there. 429 saw, I guess, an upper structure off the main front of the lighting.
 
-[01:52:33] Unknown Speaker 13:  
+[01:52:33] Unknown Speaker 13 (recording):  
 Yeah, right. It almost looks like a little parachute hanging from it.
 
-[01:52:38] Unknown Speaker 12:  
+[01:52:38] Unknown Speaker 12 (recording):  
 Right, yeah. Something with a different color lighting to it.
 
-[01:52:41] Unknown Speaker 13:  
+[01:52:41] Unknown Speaker 13 (recording):  
 Yeah, right. 433, have you been looking at this thing through your binoculars?
 
-[01:52:55] Unknown Speaker 12:  
+[01:52:55] Unknown Speaker 12 (recording):  
 Well, I've been trying to run as far east to get as close and get a good, clear visual through my own binoculars, and I just stopped, like I said, at Brookfield Center. We got a halfway decent look at that object that you described on top of it.
 
-[01:53:12] Unknown Speaker 13:  
+[01:53:12] Unknown Speaker 13 (recording):  
 Yes, okay.
 
-[01:53:15] Unknown Speaker 12:  
+[01:53:15] Unknown Speaker 12 (recording):  
 I'm running over towards New 82 to see if I can't go over that way, because I heard some traffic about the old home.
 
-[01:53:23] Unknown Speaker 13:  
+[01:53:23] Unknown Speaker 13 (recording):  
 Okay. Yeah, we can go on vacay. This is Santa.
 
-[01:53:46] Unknown Speaker 17:  
+[01:53:46] Unknown Speaker 17 (recording):  
 22-23 control.
 
-[01:53:55] Unknown Speaker 3:  
+[01:53:55] Unknown Speaker 3 (recording):  
 What unit is that UFO?
 
-[01:53:57] Unknown Speaker 11:  
+[01:53:57] Unknown Speaker 11 (recording):  
 I believe a lot of these UFOs avoid Cortland.
 
-[01:54:05] Unknown Speaker 14:  
+[01:54:05] Unknown Speaker 14 (recording):  
 It's another agency in the county.
 
-[01:54:11] Unknown Speaker 17:  
+[01:54:11] Unknown Speaker 17 (recording):  
 Okay, is anybody close to that thing?
 
-[01:54:19] Unknown Speaker 14:  
+[01:54:19] Unknown Speaker 14 (recording):  
 Last seen, it was southeast from 84 Lumber in that area.
 
-[01:54:33] Unknown Speaker 13:  
+[01:54:33] Unknown Speaker 13 (recording):  
 429 to 488. If you come up on 46, you should be able to see it without any problems. All right, pick it up on North River Road.
 
-[01:54:44] Unknown Speaker 16:  
+[01:54:44] Unknown Speaker 16 (recording):  
 I'm at 305 and 11, sitting on the overpass. I don't see anything.
 
-[01:54:54] Unknown Speaker 11:  
+[01:54:54] Unknown Speaker 11 (recording):  
 I'm at Tower Ridge. How high up are we talking here above the horizon?
 
-[01:55:01] Unknown Speaker 13:  
+[01:55:01] Unknown Speaker 13 (recording):  
 Not very far. If you're in a tree line, we'll probably block your view.
 
-[01:55:08] Unknown Speaker 16:  
+[01:55:08] Unknown Speaker 16 (recording):  
 Okay, well I'll be able to see it from 11 if I go south on 11.
 
-[01:55:14] Unknown Speaker 13:  
+[01:55:14] Unknown Speaker 13 (recording):  
 Yeah, you should be able to.
 
-[01:55:19] Unknown Speaker 16:  
+[01:55:19] Unknown Speaker 16 (recording):  
 We're in area 82 or King Graves or where?
 
-[01:55:29] Unknown Speaker 13:  
+[01:55:29] Unknown Speaker 13 (recording):  
 Yeah, just look, uh, towards King-Graves. Uh, right, um, aim yourself right towards the, uh, air base.
 
-[01:55:41] Unknown Speaker 16:  
+[01:55:41] Unknown Speaker 16 (recording):  
 Alright, I'll take a shot down 11.
 
-[01:55:47] Unknown Speaker 3:  
+[01:55:47] Unknown Speaker 3 (recording):  
 Repeat. What was your last location that you saw it? Where is it at right now?
 
-[01:56:13] Unknown Speaker 11:  
+[01:56:13] Unknown Speaker 11 (recording):  
 Hey, I don't know what this is. It's some large light in the sky. It seems to be changing colors once in a while. We'll try to signal it. Let's head back. Brookfield, wherever it is, I don't know. It's pretty far from us.
 
-[01:56:32] Unknown Speaker 14:  
+[01:56:32] Unknown Speaker 14 (recording):  
 10-4, 4-6-9.
 
-[01:56:39] Unknown Speaker 16:  
+[01:56:39] Unknown Speaker 16 (recording):  
 Hey, are we going to have this white light over top of the airbase?
 
-[01:56:43] Unknown Speaker 13:  
+[01:56:43] Unknown Speaker 13 (recording):  
 Yeah, that's probably it.
 
-[01:56:52] Unknown Speaker 16:  
+[01:56:52] Unknown Speaker 16 (recording):  
 That light isn't pulsating right here. It just looks like a star or something up there.
 
-[01:57:04] Unknown Speaker 13:  
+[01:57:04] Unknown Speaker 13 (recording):  
 Ah- How far are you from the air base?
 
-[01:57:07] Unknown Speaker 16:  
+[01:57:07] Unknown Speaker 16 (recording):  
 Probably along with the air base on 11. It's kind of like southeast of there. It looks to be rather high though, not just over the tree line.
 
-[01:57:19] Unknown Speaker 13:  
+[01:57:19] Unknown Speaker 13 (recording):  
 Well, it's not much probably.
 
-[01:57:29] Unknown Speaker 16:  
+[01:57:29] Unknown Speaker 16 (recording):  
 Oh, well, I don't have any way to get there.
 
-[01:57:32] Unknown Speaker 13:  
+[01:57:32] Unknown Speaker 13 (recording):  
 Oh, okay.
 
-[01:57:41] Unknown Speaker 16:  
+[01:57:41] Unknown Speaker 16 (recording):  
 Hear from Wally, or did he get teed off?
 
-[01:57:44] Unknown Speaker 13:  
+[01:57:44] Unknown Speaker 13 (recording):  
 I don't know, I haven't heard.
 
-[01:57:52] Unknown Speaker 12:  
+[01:57:52] Unknown Speaker 12 (recording):  
 Do you have any visual on it at all from your vantage point?
 
-[01:57:55] Unknown Speaker 16:  
+[01:57:55] Unknown Speaker 16 (recording):  
 I went down to 82, the crossover north of 82 on 11, and the only thing I see is a white star out there. The man and I were talking about it, it looks like either Jupiter or Sirius, the star, one of the two. Nothing moving, nothing pulsating.
 
-[01:58:10] Unknown Speaker 13:  
+[01:58:10] Unknown Speaker 13 (recording):  
 Okay.
 
-[01:58:14] Unknown Speaker 16:  
+[01:58:14] Unknown Speaker 16 (recording):  
 Might try getting a little more rest during the day.
 
-[01:58:24] Unknown Speaker 13:  
+[01:58:24] Unknown Speaker 13 (recording):  
 Right.
 
-[01:58:32] Unknown Speaker 12:  
+[01:58:32] Unknown Speaker 12 (recording):  
 And after a decade of midnights, they're probably gonna recommend going to another shift.
 
-[01:58:37] Unknown Speaker 16:  
+[01:58:37] Unknown Speaker 16 (recording):  
 I was going to say, there goes a claim for shift rotation for administration.
 
-[01:58:43] Unknown Speaker 12:  
+[01:58:43] Unknown Speaker 12 (recording):  
 That's for sure.
 
-[01:58:48] Unknown Speaker 11:  
+[01:58:48] Unknown Speaker 11 (recording):  
 Unless I'm looking at the wrong thing, Walt, I didn't see anything except the white light is kind of southeast of the airport.
 
-[01:58:57] Unknown Speaker 12:  
+[01:58:57] Unknown Speaker 12 (recording):  
 Okay.
 
-[01:59:02] Unknown Speaker 16:  
+[01:59:02] Unknown Speaker 16 (recording):  
 Keep driving, Walt. You'll find something.
 
 [01:59:08] Kenny Young:  
@@ -2881,454 +2881,454 @@ All right.
 [02:05:34] Kenny Young:  
 So here we go. I'll play this segment.
 
-[02:05:39] Unknown Speaker 18:  
+[02:05:39] Unknown Speaker 18 (recording):  
 Dispatch. Yeah.
 
-[02:05:41] Unknown Speaker 19:  
+[02:05:41] Unknown Speaker 19 (recording):  
 All right. I talked to these guys. Everything's all right. They're going to go back to where they came from.
 
-[02:05:46] Unknown Speaker 18:  
+[02:05:46] Unknown Speaker 18 (recording):  
 Who? Oh.
 
-[02:05:47] Unknown Speaker 19:  
+[02:05:47] Unknown Speaker 19 (recording):  
 I can see them.
 
-[02:05:48] Unknown Speaker 18:  
+[02:05:48] Unknown Speaker 18 (recording):  
 Did you see anything?
 
-[02:05:49] Unknown Speaker 19:  
+[02:05:49] Unknown Speaker 19 (recording):  
 I got them right here. I'm looking at them.
 
-[02:05:51] Unknown Speaker 18:  
+[02:05:51] Unknown Speaker 18 (recording):  
 What the hell is it?
 
-[02:05:52] Unknown Speaker 19:  
+[02:05:52] Unknown Speaker 19 (recording):  
 Hold on a second. I got to turn my lights on before I get rear-ended.
 
-[02:05:54] Unknown Speaker 18:  
+[02:05:54] Unknown Speaker 18 (recording):  
 Roger.
 
-[02:05:59] Unknown Speaker 19:  
+[02:05:59] Unknown Speaker 19 (recording):  
 I can see them from Warner Road. They're sitting stationary. I got three of them.
 
-[02:06:07] Unknown Speaker 18:  
+[02:06:07] Unknown Speaker 18 (recording):  
 Huh?
 
-[02:06:07] Unknown Speaker 19:  
+[02:06:07] Unknown Speaker 19 (recording):  
 One is over. Well, there. And then there's two kind of close together.
 
-[02:06:10] Unknown Speaker 18:  
+[02:06:10] Unknown Speaker 18 (recording):  
 What do they look like?
 
-[02:06:12] Unknown Speaker 19:  
+[02:06:12] Unknown Speaker 19 (recording):  
 Well, I'd like to say that they're just like flickering stars.
 
-[02:06:15] Unknown Speaker 18:  
+[02:06:15] Unknown Speaker 18 (recording):  
 Huh?
 
-[02:06:16] Unknown Speaker 19:  
+[02:06:16] Unknown Speaker 19 (recording):  
 Except I've got four discernible colors.
 
-[02:06:17] Unknown Speaker 18:  
+[02:06:17] Unknown Speaker 18 (recording):  
 Huh?
 
-[02:06:18] Unknown Speaker 19:  
+[02:06:18] Unknown Speaker 19 (recording):  
 I got red, yellow, green, and blue. And the one just was like flashes. So if they're those planets those guys were talking about, then they're planets with Christmas lights on.
 
-[02:06:28] Unknown Speaker 18:  
+[02:06:28] Unknown Speaker 18 (recording):  
 You can see them?
 
-[02:06:29] Unknown Speaker 19:  
+[02:06:29] Unknown Speaker 19 (recording):  
 I can see them. Not like clear day. I don't see any wings or anything.
 
-[02:06:33] Unknown Speaker 18:  
+[02:06:33] Unknown Speaker 18 (recording):  
 Christmas lights.
 
-[02:06:34] Unknown Speaker 19:  
+[02:06:34] Unknown Speaker 19 (recording):  
 Yeah.
 
-[02:06:35] Unknown Speaker 18:  
+[02:06:35] Unknown Speaker 18 (recording):  
 Unreal.
 
-[02:06:35] Unknown Speaker 19:  
+[02:06:35] Unknown Speaker 19 (recording):  
 Hold on a second.
 
-[02:06:37] Unknown Speaker 18:  
+[02:06:37] Unknown Speaker 18 (recording):  
 Unreal. What are you doing?
 
-[02:06:41] Unknown Speaker 19:  
+[02:06:41] Unknown Speaker 19 (recording):  
 That's what I mean. I mean, I can without my binoculars, I can see red, yellow, green, and blue. I mean, way over there, they got to be way over in Cortland.
 
-[02:06:50] Unknown Speaker 18:  
+[02:06:50] Unknown Speaker 18 (recording):  
 No. Did you hear Cortland on the air?
 
-[02:06:52] Unknown Speaker 19:  
+[02:06:52] Unknown Speaker 19 (recording):  
 Yeah.
 
-[02:06:52] Unknown Speaker 18:  
+[02:06:52] Unknown Speaker 18 (recording):  
 Even UFOs won't come to Cortland.
 
-[02:06:55] Unknown Speaker 19:  
+[02:06:55] Unknown Speaker 19 (recording):  
 I can't believe it.
 
-[02:06:56] Unknown Speaker 18:  
+[02:06:56] Unknown Speaker 18 (recording):  
 He's killing me. So you're having it like that? You're having the experience?
 
-[02:07:00] Unknown Speaker 19:  
+[02:07:00] Unknown Speaker 19 (recording):  
 No, because I can't see. I mean, they look-they're so far away, they look like stars.
 
-[02:07:04] Unknown Speaker 18:  
+[02:07:04] Unknown Speaker 18 (recording):  
 Mm-hmm.
 
-[02:07:05] Unknown Speaker 19:  
+[02:07:05] Unknown Speaker 19 (recording):  
 They're just like.
 
-[02:07:06] Unknown Speaker 18:  
+[02:07:06] Unknown Speaker 18 (recording):  
 Well, the first calls we got from Liberty were they were like 50 feet above the ground.
 
-[02:07:10] Unknown Speaker 19:  
+[02:07:10] Unknown Speaker 19 (recording):  
 Yeah. Well, they could be on their way home.
 
-[02:07:12] Unknown Speaker 18:  
+[02:07:12] Unknown Speaker 18 (recording):  
 All right. I think everyone else in this county should go home.
 
-[02:07:17] Unknown Speaker 19:  
+[02:07:17] Unknown Speaker 19 (recording):  
 Yeah, I'm already through. This is weird. I had a bead on them from on the from the tower. They were they got to be going away because they were closer than this. Now I'm looking at it. Oh my God!
 
-[02:07:32] Unknown Speaker 18:  
+[02:07:32] Unknown Speaker 18 (recording):  
 What?
 
-[02:07:32] Unknown Speaker 19:  
+[02:07:32] Unknown Speaker 19 (recording):  
 I'm just. This is, and they're not a plane because here goes a plane, and I can see the plane and the blinking red. And the fact that there's another plane.
 
-[02:07:42] Unknown Speaker 18:  
+[02:07:42] Unknown Speaker 18 (recording):  
 I think they're scrambling planes out of Satcom One to go check them out.
 
-[02:07:46] Unknown Speaker 19:  
+[02:07:46] Unknown Speaker 19 (recording):  
 Wait a minute.
 
-[02:07:47] Unknown Speaker 18:  
+[02:07:47] Unknown Speaker 18 (recording):  
 What?
 
-[02:07:49] Unknown Speaker 19:  
+[02:07:49] Unknown Speaker 19 (recording):  
 Oh my God! I hope that's a plane. Oh Jesus Christ! Please be a plane. Oh please.
 
-[02:07:57] Unknown Speaker 18:  
+[02:07:57] Unknown Speaker 18 (recording):  
 What?
 
-[02:07:57] Unknown Speaker 19:  
+[02:07:57] Unknown Speaker 19 (recording):  
 I ain't ready for this shit. Hold on. Little bitch, where'd you go? That's a plane. Oh thank God. Well, I get nervous when they're coming right at me. There's three planes. I'll tell you what, they're flying from the Air Force Base.
 
-[02:08:18] Unknown Speaker 18:  
+[02:08:18] Unknown Speaker 18 (recording):  
 Really?
 
-[02:08:19] Unknown Speaker 19:  
+[02:08:19] Unknown Speaker 19 (recording):  
 Something's got to be.
 
-[02:08:20] Unknown Speaker 18:  
+[02:08:20] Unknown Speaker 18 (recording):  
 Oh really?
 
-[02:08:20] Unknown Speaker 19:  
+[02:08:20] Unknown Speaker 19 (recording):  
 Hold on, I'm about to get you rolled again.
 
-[02:08:23] Unknown Speaker 18:  
+[02:08:23] Unknown Speaker 18 (recording):  
 Where are you?
 
-[02:08:25] Unknown Speaker 19:  
+[02:08:25] Unknown Speaker 19 (recording):  
 Right here.
 
-[02:08:26] Unknown Speaker 18:  
+[02:08:26] Unknown Speaker 18 (recording):  
 Where are you?
 
-[02:08:28] Unknown Speaker 19:  
+[02:08:28] Unknown Speaker 19 (recording):  
 Warner Road, south of Merwin Chase. Four up there now. There's four planes.
 
-[02:08:37] Unknown Speaker 18:  
+[02:08:37] Unknown Speaker 18 (recording):  
 Oh, okay.
 
-[02:08:38] Unknown Speaker 19:  
+[02:08:38] Unknown Speaker 19 (recording):  
 What the? No, I mean the other things are still there. But these are like. Nah, yeah, you.
 
-[02:08:42] Unknown Speaker 18:  
+[02:08:42] Unknown Speaker 18 (recording):  
 Yeah. Oh, you feel.
 
-[02:08:43] Unknown Speaker 19:  
+[02:08:43] Unknown Speaker 19 (recording):  
 Alright, what are we doing with this now, Pete?
 
-[02:08:47] Unknown Speaker 18:  
+[02:08:47] Unknown Speaker 18 (recording):  
 I have no idea.
 
-[02:08:49] Unknown Speaker 19:  
+[02:08:49] Unknown Speaker 19 (recording):  
 Well, you know what? I can tell it's not in our airspace, so it ain't our call.
 
-[02:08:52] Unknown Speaker 18:  
+[02:08:52] Unknown Speaker 18 (recording):  
 Okay.
 
-[02:08:54] Unknown Speaker 19:  
+[02:08:54] Unknown Speaker 19 (recording):  
 Bye.
 
-[02:08:59] Unknown Speaker 4:  
+[02:08:59] Unknown Speaker 4 (recording):  
 998 to radio.
 
-[02:09:02] Unknown Speaker 1:  
+[02:09:02] Unknown Speaker 1 (recording):  
 Go ahead.
 
-[02:09:04] Unknown Speaker 4:  
+[02:09:04] Unknown Speaker 4 (recording):  
 The Air Force base never get back to you about what this possibly could be?
 
-[02:09:09] Unknown Speaker 1:  
+[02:09:09] Unknown Speaker 1 (recording):  
 Negative, they advised did not show up on the radar.
 
-[02:09:13] Unknown Speaker 8:  
+[02:09:13] Unknown Speaker 8 (recording):  
 25\.
 
-[02:09:16] Unknown Speaker 1:  
+[02:09:16] Unknown Speaker 1 (recording):  
 25, go.
 
-[02:09:18] Unknown Speaker 8:  
+[02:09:18] Unknown Speaker 8 (recording):  
 Have you had a public service up to this from down in Florida?
 
-[02:09:22] Unknown Speaker 1:  
+[02:09:22] Unknown Speaker 1 (recording):  
 Negative, so we'll check for one.
 
-[02:09:24] Unknown Speaker 8:  
+[02:09:24] Unknown Speaker 8 (recording):  
 Copy.
 
-[02:09:38] Unknown Speaker 4:  
+[02:09:38] Unknown Speaker 4 (recording):  
 98\.
 
-[02:09:40] Unknown Speaker 1:  
+[02:09:40] Unknown Speaker 1 (recording):  
 Go ahead.
 
-[02:09:43] Unknown Speaker 4:  
+[02:09:43] Unknown Speaker 4 (recording):  
 Reports from all these local police departments, right?
 
-[02:09:47] Unknown Speaker 1:  
+[02:09:47] Unknown Speaker 1 (recording):  
 That's affirmative, they're all recorded. 98, one party advised this may be some kind of celestial planet showing during meteor shower.
 
-[02:10:04] Unknown Speaker 4:  
+[02:10:04] Unknown Speaker 4 (recording):  
 Okay. Just earlier, when we had that earlier call, what I saw was not a planet. It was close to the tree lines, and it gave off a big red light. It was almost like it was daylight, but red outside.
 
-[02:10:23] Unknown Speaker 1:  
+[02:10:23] Unknown Speaker 1 (recording):  
 Copy. We'll document that, 5:49.
 
-[02:10:30] Unknown Speaker 18:  
+[02:10:30] Unknown Speaker 18 (recording):  
 County Dispatch.
 
-[02:10:30] Unknown Speaker 19:  
+[02:10:30] Unknown Speaker 19 (recording):  
 Pete, Nick.
 
-[02:10:31] Unknown Speaker 18:  
+[02:10:31] Unknown Speaker 18 (recording):  
 Yeah.
 
-[02:10:31] Unknown Speaker 19:  
+[02:10:31] Unknown Speaker 19 (recording):  
 Hey-
 
-[02:10:31] Unknown Speaker 18:  
+[02:10:31] Unknown Speaker 18 (recording):  
 Hold on.
 
-[02:10:36] Unknown Speaker 1:  
+[02:10:36] Unknown Speaker 1 (recording):  
 Planet showing during a meteor shower.
 
-[02:10:39] Unknown Speaker 19:  
+[02:10:39] Unknown Speaker 19 (recording):  
 Yeah, I bet it is.
 
-[02:10:41] Unknown Speaker 18:  
+[02:10:41] Unknown Speaker 18 (recording):  
 Anyway.
 
-[02:10:42] Unknown Speaker 19:  
+[02:10:42] Unknown Speaker 19 (recording):  
 Hey, that thing with the Air Force base and the radar? Do you remember ours last year? That we called the Air Force base and they said no, there's nothing going on. But then I don't know who did it. They decided they called the National Weather thing, and the weather had it on their radar.
 
-[02:11:04] Unknown Speaker 18:  
+[02:11:04] Unknown Speaker 18 (recording):  
 Don't ask me.
 
-[02:11:05] Unknown Speaker 19:  
+[02:11:05] Unknown Speaker 19 (recording):  
 Well, you know what I was just thinking. Have you like, who's ever like running the show out there? Who's like really into this?
 
-[02:11:11] Unknown Speaker 18:  
+[02:11:11] Unknown Speaker 18 (recording):  
 No.
 
-[02:11:13] Unknown Speaker 19:  
+[02:11:13] Unknown Speaker 19 (recording):  
 Maybe nobody is.
 
-[02:11:13] Unknown Speaker 18:  
+[02:11:13] Unknown Speaker 18 (recording):  
 Who's ever running the show out here is laughing at all you guys out there.
 
-[02:11:16] Unknown Speaker 19:  
+[02:11:16] Unknown Speaker 19 (recording):  
 But that's because they're in a closed building and we're out here looking at this.
 
-[02:11:21] Unknown Speaker 18:  
+[02:11:21] Unknown Speaker 18 (recording):  
 Okay.
 
-[02:11:21] Unknown Speaker 19:  
+[02:11:21] Unknown Speaker 19 (recording):  
 Okay. But no, what I'm wondering is maybe somebody might want to give the national weather people a call because they're not going to classify shit. They'll call and say, " Yo, we saw smoke," like they did last year. Hey, Pete, if you saw this, yeah, you'd be doing it too, bro. I'm serious.
 
-[02:11:37] Unknown Speaker 18:  
+[02:11:37] Unknown Speaker 18 (recording):  
 But Jack said it's Venus.
 
-[02:11:40] Unknown Speaker 19:  
+[02:11:40] Unknown Speaker 19 (recording):  
 Okay, well then there's six of them. Yeah, there's a. She's right about that meteor shower thing because when I was standing when I got off the phone with you in five minutes in this little space that I'm watching, there were six of them, whatever you call them, shooting star things. There's six of them, so they're there.
 
-[02:12:01] Unknown Speaker 18:  
+[02:12:01] Unknown Speaker 18 (recording):  
 I just wish it was cloudy.
 
-[02:12:06] Unknown Speaker 19:  
+[02:12:06] Unknown Speaker 19 (recording):  
 What was Liberty chasing then?
 
-[02:12:08] Unknown Speaker 18:  
+[02:12:08] Unknown Speaker 18 (recording):  
 I have no idea.
 
-[02:12:09] Unknown Speaker 19:  
+[02:12:09] Unknown Speaker 19 (recording):  
 Last time I heard, Venus really didn't, wasn't wanted anywhere, so had no reason to run from the police.
 
-[02:12:15] Unknown Speaker 18:  
+[02:12:15] Unknown Speaker 18 (recording):  
 Negative fifteen.
 
-[02:12:16] Unknown Speaker 19:  
+[02:12:16] Unknown Speaker 19 (recording):  
 Negative. So who's on Venus?
 
-[02:12:19] Unknown Speaker 18:  
+[02:12:19] Unknown Speaker 18 (recording):  
 Just like my little get a registration when you can.
 
-[02:12:22] Unknown Speaker 19:  
+[02:12:22] Unknown Speaker 19 (recording):  
 Yeah, get a registration when you can. I'll tell you what, I couldn't see him well enough from the radar tower. I climbed up there. Then the fact that my legs went numb. It's a bit too nippy to be climbing up that thing.
 
-[02:12:34] Unknown Speaker 18:  
+[02:12:34] Unknown Speaker 18 (recording):  
 It's a little chilly.
 
-[02:12:35] Unknown Speaker 19:  
+[02:12:35] Unknown Speaker 19 (recording):  
 I went up three flights and I thought, well, you know, it's a bit like Star Trek. I don't like it this much.
 
-[02:12:41] Unknown Speaker 18:  
+[02:12:41] Unknown Speaker 18 (recording):  
 Thank God.
 
-[02:12:42] Unknown Speaker 19:  
+[02:12:42] Unknown Speaker 19 (recording):  
 And I went back down.
 
-[02:12:42] Unknown Speaker 18:  
+[02:12:42] Unknown Speaker 18 (recording):  
 I think it's the Enterprise.
 
-[02:12:45] Unknown Speaker 19:  
+[02:12:45] Unknown Speaker 19 (recording):  
 Oh, well.
 
-[02:12:45] Unknown Speaker 18:  
+[02:12:45] Unknown Speaker 18 (recording):  
 All right, man.
 
-[02:12:46] Unknown Speaker 19:  
+[02:12:46] Unknown Speaker 19 (recording):  
 Hey, have fun. Ciao.
 
-[02:12:53] Unknown Speaker 1:  
+[02:12:53] Unknown Speaker 1 (recording):  
 County Dispatch, may I help you?
 
-[02:12:54] Unknown Speaker 20:  
+[02:12:54] Unknown Speaker 20 (recording):  
 Yes, okay, see if you can hear me?
 
-[02:12:56] Unknown Speaker 1:  
+[02:12:56] Unknown Speaker 1 (recording):  
 Hi, how you doing?
 
-[02:12:57] Unknown Speaker 20:  
+[02:12:57] Unknown Speaker 20 (recording):  
 How you doing?
 
-[02:12:58] Unknown Speaker 1:  
+[02:12:58] Unknown Speaker 1 (recording):  
 Okay.
 
-[02:12:58] Unknown Speaker 20:  
+[02:12:58] Unknown Speaker 20 (recording):  
 Hey, I got to look through this thing at a telescope.
 
-[02:13:01] Unknown Speaker 1:  
+[02:13:01] Unknown Speaker 1 (recording):  
 Okay.
 
-[02:13:01] Unknown Speaker 20:  
+[02:13:01] Unknown Speaker 20 (recording):  
 Okay, what we were looking at is a planet.
 
-[02:13:04] Unknown Speaker 1:  
+[02:13:04] Unknown Speaker 1 (recording):  
 Oh, really?
 
-[02:13:05] Unknown Speaker 20:  
+[02:13:05] Unknown Speaker 20 (recording):  
 Yeah, but, ironically, Oh. While everybody else was watching it, a couple of Niles guys had a night vision scope. Some lady who says she lives in Liberty came up to them. They're down here on the Strip.
 
-[02:13:17] Unknown Speaker 1:  
+[02:13:17] Unknown Speaker 1 (recording):  
 Okay.
 
-[02:13:18] Unknown Speaker 20:  
+[02:13:18] Unknown Speaker 20 (recording):  
 And asked them, Are you guys tracking the UFO? And they looked at her and thought she was joking. She says dead ass serious. She says the thing was in her backyard.
 
-[02:13:28] Unknown Speaker 1:  
+[02:13:28] Unknown Speaker 1 (recording):  
 I'm telling you. I told you that woman said she was in her backyard.
 
-[02:13:30] Unknown Speaker 20:  
+[02:13:30] Unknown Speaker 20 (recording):  
 Yeah.
 
-[02:13:31] Unknown Speaker 1:  
+[02:13:31] Unknown Speaker 1 (recording):  
 She said it was in my backyard. It was in the field, and she was having a fit about it. Would you please get away from here, please?
 
-[02:13:36] Unknown Speaker 20:  
+[02:13:36] Unknown Speaker 20 (recording):  
 No. Anyhow, she's telling them, and they said, " Well, is that what you saw?" She turns around and looks at us. She goes, " You know, she goes, that's a planet. She goes, that's not what we saw.
 
-[02:13:47] Unknown Speaker 1:  
+[02:13:47] Unknown Speaker 1 (recording):  
 This thing was red and Toby said it was right near the ground. He said, " Lit up the sky."
 
-[02:13:53] Unknown Speaker 20:  
+[02:13:53] Unknown Speaker 20 (recording):  
 Ah, okay.
 
-[02:13:55] Unknown Speaker 1:  
+[02:13:55] Unknown Speaker 1 (recording):  
 And I'm like, well, it was pretty far away from all of us. You know, we really can't make a good determination, but there's that chance, you know.
 
-[02:14:05] Unknown Speaker 20:  
+[02:14:05] Unknown Speaker 20 (recording):  
 Well, for about the last 35 minutes, we've been tracking this with a telescope, and it's moving in a set arc, you know, which would be with the rotation.
 
-[02:14:12] Unknown Speaker 1:  
+[02:14:12] Unknown Speaker 1 (recording):  
 Okay.
 
-[02:14:13] Unknown Speaker 20:  
+[02:14:13] Unknown Speaker 20 (recording):  
 It's a planet. Which one? God only knows. But it's a planet, not a star.
 
-[02:14:18] Unknown Speaker 1:  
+[02:14:18] Unknown Speaker 1 (recording):  
 Oh, we were all excited.
 
-[02:14:19] Unknown Speaker 20:  
+[02:14:19] Unknown Speaker 20 (recording):  
 Oh, I know, I was too.
 
-[02:14:21] Unknown Speaker 1:  
+[02:14:21] Unknown Speaker 1 (recording):  
 I think that was something.
 
-[02:14:23] Unknown Speaker 20:  
+[02:14:23] Unknown Speaker 20 (recording):  
 But definitely something else. You know, whatever. You know, I don't dispute what the lady's saying. But just that was funny that somebody came all the way down into Niles either on her way to work or whatever.
 
-[02:14:35] Unknown Speaker 1:  
+[02:14:35] Unknown Speaker 1 (recording):  
 Yeah,
 
-[02:14:36] Unknown Speaker 20:  
+[02:14:36] Unknown Speaker 20 (recording):  
 Said what are you looking at now? That's not what I saw.
 
-[02:14:38] Unknown Speaker 1:  
+[02:14:38] Unknown Speaker 1 (recording):  
 No, so he said you know it was there was no way that he said that did not look what he you know looked like what he saw. I do not know you know if it was the distance or what the situation was. But if that's a planet, that's a planet. It's pretty damn low. But
 
-[02:14:56] Unknown Speaker 20:  
+[02:14:56] Unknown Speaker 20 (recording):  
 Oh yeah, well like I said, it was lower when we first saw it, and like I said, we've been sitting down here on the strip, just you know, everybody sitting still, not moving, and we every so often we had to adjust the telescope, so it's moving, but it's arcing in a set pattern, so it looks like it's stationary. Other than it's a little higher than, you know, like where I'm at right now, I can see it where before I know I wouldn't see because I'm down here at the corners, you know, that's even lower than the center, and I can see it now. So, oh well.
 
-[02:15:28] Unknown Speaker 1:  
+[02:15:28] Unknown Speaker 1 (recording):  
 Okay. Alrighty. Thanks for calling.
 
-[02:15:30] Unknown Speaker 20:  
+[02:15:30] Unknown Speaker 20 (recording):  
 Very many more calls on it.
 
-[02:15:32] Unknown Speaker 1:  
+[02:15:32] Unknown Speaker 1 (recording):  
 No, nothing else.
 
-[02:15:34] Unknown Speaker 20:  
+[02:15:34] Unknown Speaker 20 (recording):  
 We'll probably all have a lot of answers today.
 
-[02:15:36] Unknown Speaker 1:  
+[02:15:36] Unknown Speaker 1 (recording):  
 I'll tell you what. Enough for me.
 
-[02:15:40] Unknown Speaker 20:  
+[02:15:40] Unknown Speaker 20 (recording):  
 Ah.
 
-[02:15:40] Unknown Speaker 1:  
+[02:15:40] Unknown Speaker 1 (recording):  
 Thanks for calling.
 
-[02:15:41] Unknown Speaker 20:  
+[02:15:41] Unknown Speaker 20 (recording):  
 Ah, you take care.
 
 [02:15:45] Kenny Young:  
