@@ -575,7 +575,7 @@ All right, KVEG.
 I have no idea what station it is.
 
 [00:57:21] Art Bell:  
-It's eight four zero on the dial. You you better get used to it. Eight four zero KVEG.
+It's 840 on the dial. You you better get used to it. 840 KVEG.
 
 [00:57:27] Caller 10:  
 Right on. Are you familiar with the forecasted map where most of the Western United States is underwater, and Phoenix is a major seaport?
@@ -1290,10 +1290,10 @@ I was surprised at getting it. I just dialed. I
 See.
 
 [01:44:44] Caller 23:  
-Pamela, I'm listening to you on KGO, even though I get you on KABC
+Pamela, I'm listening to you on KOGO, even though I get you on KABC also.
 
 [01:44:50] Art Bell:  
-Also. Okay, well, I'm glad you've got us.
+Okay, well, I'm glad you've got us.
 
 [01:44:52] Caller 23:  
 Thank you very much.
@@ -2563,33 +2563,25 @@ I'm in beautiful Kent, Washington. Kent. All right. Yes, sir. Art, I'm going to 
 Yes, sir.
 
 [02:40:37] Caller 40:  
-How am I going to be able to pick you
+How am I going to be able to pick you up?
 
 [02:40:39] Art Bell:  
-Up? Oh, you'll be able to hear us.
+Oh, you'll be able to hear us.
 
 [02:40:42] Caller 40:  
 Kenai.
 
-K E N
-
 [02:40:43] Art Bell:  
-I in Anchorage, KFAR in Fairbanks, K I N Y in Juneau. Bottom
+KENI in Anchorage, KFAR in Fairbanks, KINY in Juneau.
 
 [02:40:52] Caller 40:  
-Of
-
-[02:40:53] Art Bell:  
-A steel boat
-
-[02:40:53] Caller 40:  
-With a lot of steel.
+Bottom of a steel boat with a lot of steel.
 
 [02:40:54] Art Bell:  
-KEX in Portland. KPNW in Eugene. KOMO in Seattle. Excellent. KGA in Spokane. Want to
+KEX in Portland. KPNW in Eugene. KOMO in Seattle. Excellent. KGA in Spokane.
 
 [02:41:08] Caller 40:  
-Make sure they all went up that far.
+Want to make sure they all went up that far.
 
 [02:41:10] Art Bell:  
 You tune around, huh?
