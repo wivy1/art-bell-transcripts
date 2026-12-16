@@ -2401,7 +2401,19 @@ Listening to KFI AM 640. More stimulating talk with Art Bell.
 Listen, it just blankets not only Southern California but the whole Southwest.
 
 [02:39:25] Caller 42 (Jerry):  
-I'm surprised you don't get calls from like you know east of the Rockies listening to KFI. Yeah, they're everywhere, and you just blow us all the way out here. Well, thank you. Now I don't. Okay, here's what I'm calling you about. I've got a little pig here. If I can get her, she passed out over the commercial break. She did. She had some good food and she falls she's kind of a narcoleptic pig here if I can get her to- Her name's Hannah. Hannah the pig, Texas pig that's relocated to California. Come on, baby. Can you hear it all, baby? She's trying to- she's trying to eat the phone, actually. Okay, can- okay, well, she says- sometimes she says- she only says one thing. One time she said, I thought she said, "19.5," and we were going to call her Hoagland, but she- you know, but she- come on, baby, come on- but she says one thing, and if I can- hopefully. This is so embarrassing. I've heard everyone tonight try to get their animals to talk.
+I'm surprised you don't get calls from like you know east of the Rockies listening to KFI. Yeah, they're everywhere, and you just blow us all the way out here.
+
+[02:39:34] Art Bell:  
+Well, thank you.
+
+[02:39:35] Caller 42 (Jerry):  
+Now I don't. Okay, here's what I'm calling you about. I've got a little pig here. If I can get her, she passed out over the commercial break.
+
+[02:39:43] Art Bell:  
+She did.
+
+[02:39:45] Caller 42 (Jerry):  
+She had some good food and she falls she's kind of a narcoleptic pig here if I can get her to- Her name's Hannah. Hannah the pig, Texas pig that's relocated to California. Come on, baby. Can you hear it all, baby? She's trying to- she's trying to eat the phone, actually. Okay, can- okay, well, she says- sometimes she says- she only says one thing. One time she said, I thought she said, "19.5," and we were going to call her Hoagland, but she- you know, but she- come on, baby, come on- but she says one thing, and if I can- hopefully. This is so embarrassing. I've heard everyone tonight try to get their animals to talk.
 
 [02:40:22] Art Bell:  
 And naturally your pig won't. Now, hold on. Now, do you really think that I believe your pig says 19.5? No.
