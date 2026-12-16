@@ -1646,7 +1646,7 @@ Give it again.
 P O Box two five one one Payson, Arizona, eight five five four one.
 
 [02:17:32] Art Bell:  
-All right. This will give you some idea of the reach. A fax from David in New Zealand. All right, I can't get through on the international line right now. Please ask Lori about New Zealand.
+All right. This will give you some idea of the reach. A fax from David in New Zealand. “Art, I can't get through on the international line right now. Please ask Lori about New Zealand.”
 
 [02:17:44] Lori Toye:  
 New Zealand. Let me pull up my map.
