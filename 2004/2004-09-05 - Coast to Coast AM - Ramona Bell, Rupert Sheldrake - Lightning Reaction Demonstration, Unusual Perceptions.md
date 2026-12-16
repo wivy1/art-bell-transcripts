@@ -523,7 +523,7 @@ The way you detect quantum fields is through quantum effects. The way you detect
 But you don't think this is quantum related, you know that?
 
 [01:00:31] Rupert Sheldrake:  
-Well, I think it's quantum related, but this is. I mean, you're going right to the heart of this. I must say, you're. No, you're asking almost difficult questions.
+Well, I think it's quantum related, but this is. I mean, you're going right to the heart of this. I must say, you're. No, you're asking all the most difficult questions.
 
 [01:00:40] Art Bell:  
 Well, I yes, that's what I do.
