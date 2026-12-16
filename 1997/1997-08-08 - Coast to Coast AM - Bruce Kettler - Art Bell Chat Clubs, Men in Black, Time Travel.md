@@ -206,85 +206,85 @@ Okay, you're doing a great job, and I know I'm personally responsible for at lea
 [00:24:03] Art Bell:  
 Yes, sir. Indeed, WLS, World's Largest Store, and you do now have Dreamland. And by Zve. Speaking of Dreamland, coming up this week on Dreamland is Budd Hopkins, author of Witnessed, Missing Time, and Intruders. Budd Hopkins, who is at his retreat, I guess I won't say where because people will go bug him, but he's going to be on Dreamland this Sunday. A first-time caller line, actually my combination line. You claim to be a man in black. Is that correct?
 
-[00:24:43] Caller 3:  
+[00:24:43] Caller 3 (the auditor):  
 Yes, it is. You can call me the auditor.
 
 [00:24:46] Art Bell:  
 The, I don't know if I like the sound of that. The auditor. The auditor. All right. What is? If you could give us a brief description, of like a job description. What is it that a man in black does?
 
-[00:25:05] Caller 3:  
+[00:25:05] Caller 3 (the auditor):  
 Well, he looks around the field and sees how things are going, and then he reports back to the hierarchy how it's working out. We here. Now that's for me as an auditor. As an
 
 [00:25:18] Art Bell:  
 Auditor.
 
-[00:25:19] Caller 3:  
+[00:25:19] Caller 3 (the auditor):  
 Those that you saw in the movie, which was a hoot and a. I didn't see the movie. Okay, you didn't see it. That was a joke. That was propaganda.
 
 [00:25:26] Art Bell:  
 I understand. But you're telling us there is no question about it. There are real Men in Black.
 
-[00:25:32] Caller 3:  
+[00:25:32] Caller 3 (the auditor):  
 I can only assume so from the casebook of Men in Black and the author you had on the other night.
 
 [00:25:38] Art Bell:  
 Now wait a minute. I thought you just said you were a Man in Black.
 
-[00:25:41] Caller 3:  
+[00:25:41] Caller 3 (the auditor):  
 Yes, I am Men in Black, but I'm a human one, and they are not.
 
 [00:25:46] Art Bell:  
 So you are. Well, when you say you are the auditor.
 
-[00:25:51] Caller 3:  
+[00:25:51] Caller 3 (the auditor):  
 Yes.
 
 [00:25:52] Art Bell:  
 You.
 
-[00:25:54] Caller 3:  
+[00:25:54] Caller 3 (the auditor):  
 What. I tell the hierarchy whether or not their functions are functioning correctly and whether they need to be updated or not. All right. They do need to be updated.
 
 [00:26:02] Art Bell:  
 I see. So the Men in Black are not human. We frequently hear they don't have lips, for example.
 
-[00:26:09] Caller 3:  
+[00:26:09] Caller 3 (the auditor):  
 Right.
 
 [00:26:10] Art Bell:  
 And they are a biological combination, biological
 
-[00:26:15] Caller 3:  
+[00:26:15] Caller 3 (the auditor):  
 Exactly
 
 [00:26:17] Art Bell:  
 Robot type things.
 
-[00:26:18] Caller 3:  
+[00:26:18] Caller 3 (the auditor):  
 Yes, let's use the analogy of insects. They would be pupae drones who have had some samples of human genetic material impressed upon them for the temporary purpose of executing certain missions for the hierarchy.
 
 [00:26:33] Art Bell:  
 Mm-hmm. And as auditor, you simply keep track of what they're doing, their job, whether they're doing it properly, whether they're functioning properly.
 
-[00:26:44] Caller 3:  
+[00:26:44] Caller 3 (the auditor):  
 Yes, and whether society at large is is glomming onto their onto what they're doing.
 
 [00:26:51] Art Bell:  
 Well, the mere fact that I'm opening a line for Men in Black, obviously.
 
-[00:26:56] Caller 3:  
+[00:26:56] Caller 3 (the auditor):  
 Yes, obviously, they need updating. They become so rickety and archaic, their files are so full of holes that they need a new paradigm.
 
 [00:27:05] Art Bell:  
 So occasionally, a man in black just like poops out and falls over, or what?
 
-[00:27:10] Caller 3:  
+[00:27:10] Caller 3 (the auditor):  
 Well, look at the description of them. As you said, you gave the physical description. They look like they were just minted out of hatched out of an egg or something. Yes. They wear old, archaic clothes. Right. They speak in stilted, archaic language. They drive old cars and so forth. They're out of date.
 
 [00:27:29] Art Bell:  
 So they're kind of like Commodore computers, the old Commodore 64.
 
-[00:27:35] Caller 3:  
+[00:27:35] Caller 3 (the auditor):  
 Yes, I have one too, the Executive 64, the portable model.
 
 [00:27:38] Art Bell:  
