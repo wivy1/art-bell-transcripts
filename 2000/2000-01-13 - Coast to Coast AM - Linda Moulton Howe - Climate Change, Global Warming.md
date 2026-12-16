@@ -1575,10 +1575,10 @@ Okay, it's Missing Learjet Tim from Canada's premier F-18 fighter base, Cold Lak
 Yes, sir.
 
 [02:17:42] Caller 16 (Missing Learjet Tim):  
-I need new. I need new label or something. I don't know. This is getting worn out, isn't it? I
+I need new. I need new label or something. I don't know. This is getting worn out, isn't it?
 
-[02:17:46] Art Bell:  
-Don't know.
+[02:17:46] Caller 16 (Missing Learjet Tim):  
+I don't know.
 
 [02:17:46] Caller 16 (Missing Learjet Tim):  
 I don't know. Hey, your poster is in the mail. Now, listen, you have a spot on your wall in the radio room, don't you? Left, just one spot.
