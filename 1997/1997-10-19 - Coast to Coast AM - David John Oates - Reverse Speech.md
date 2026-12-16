@@ -593,7 +593,7 @@ Oh yes.
 Now let's run this forward.
 
 [00:23:55] Bill Clinton (recording):  
-The health of our people, and especially the health of our children, must be in our thinking, in our vision, and in our efforts. That's why a year ago I worked with the FDA and we launched.
+The health of our people, and especially the health of our children, must be paramount in our thinking, in our vision, and in our efforts. That's why a year ago I worked with the FDA and we launched.
 
 [00:24:09] David John Oates:  
 Now, before I play the reversal, one of the things about reverse speech is the reverse speech is complementary to the forward dialogue. By complementary, I mean there is this direct contextual relationship. And when he talks about the FDA, he says in reverse, they pay for dope. And there's my stutter. They pay for
