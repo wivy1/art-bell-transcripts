@@ -1598,7 +1598,13 @@ It does well. I think that some of the conventional wisdom is not science. I thi
 Okay, yeah, I guess I've got that. East of the Rockies, you're on the air with Robert Felix. Hello.
 
 [02:19:31] Caller 10 (Tish):  
-Hi. Hi. Tish Ganser calling.
+Hi.
+
+[02:19:31] Art Bell:  
+Hi.
+
+[02:19:32] Caller 10 (Tish):  
+Tish Ganser calling.
 
 [02:19:34] Art Bell:  
 Ah, welcome.
