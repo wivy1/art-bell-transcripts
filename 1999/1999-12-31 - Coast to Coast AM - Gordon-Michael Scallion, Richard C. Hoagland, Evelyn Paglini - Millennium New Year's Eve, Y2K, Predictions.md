@@ -358,13 +358,13 @@ Forty
 [00:50:01] Unknown Speaker 7:  
 KXNT. Please listen to this important message.
 
-AMA forty KXNT North Las Vegas, where we not only bring you the best local news, we bring you the world. CBS News.
+AM 840 KXNT North Las Vegas, where we not only bring you the best local news, we bring you the world. CBS News.
 
 [00:50:11] Dan Raviv:  
-I'm Dan Raviv, live in Times Square, New York. One hour to go. Y2K means Year 2000. So far, no major Y2K problems. The new year begins here and all over the East Coast in 60 minutes, and an estimated million and a half people are here in Times Square to cheer the moment. As a matter of fact, CBS News correspondent Lumiliano, they've been cheering all day, right? Ah,
+I'm Dan Raviv, live in Times Square, New York. One hour to go. Y2K means Year 2000. So far, no major Y2K problems. The new year begins here and all over the East Coast in 60 minutes, and an estimated million and a half people are here in Times Square to cheer the moment. As a matter of fact, CBS News correspondent Lou Miliano, they've been cheering all day, right? Ah,
 
 [00:50:38] Lou Miliano:  
-Wigs of pencil, a sea of colorful bouncing balloons, as yet another cheering countdown and another exploding cheer for the arrival of the new year. This time, including the Caribbean islands, the latest of hourly warmups for the Times Square climax, coming less than an hour from now. The glittering ball drop and an incredible fireworks display for this the party of the century. Now let's go to the mall in Washington, and CBS News correspondent Peter Maer. And
+Wigs of tinsel, a sea of colorful bouncing balloons, as yet another cheering countdown and another exploding cheer for the arrival of the new year. This time, including the Caribbean islands, the latest of hourly warmups for the Times Square climax, coming less than an hour from now. The glittering ball drop and an incredible fireworks display for this the party of the century. Now let's go to the mall in Washington, and CBS News correspondent Peter Maer. And
 
 [00:51:03] Peter Maer:  
 With less than an hour until 2000, a huge crowd has packed the mall. First Lady Hillary Clinton pointed to the statue of Abraham Lincoln and said, " This crowd is celebrating on sacred ground."
