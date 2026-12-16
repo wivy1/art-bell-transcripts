@@ -1310,7 +1310,7 @@ It's hard for me to say. I think the problem here, once again, is that you're se
 Well, how do those computers deal with anything before that period?
 
 [02:12:28] Edward Yourdon:  
-The programs, you know, can be programmed to deal with earlier dates. But when you boot up the hardware, as far as the hardware is concerned, you know, the current date, today's date, has got to be something after and that's going to, I think, continue to be a problem.
+The programs, you know, can be programmed to deal with earlier dates. But when you boot up the hardware, as far as the hardware is concerned, you know, the current date, today's date, has got to be something after 1980 and that's going to, I think, continue to be a problem.
 
 [02:12:48] Caller 4 (Harry):  
 Okay, well, I'm going to take that remote viewing course from Colonel Dames and get busy on the problem.
