@@ -2705,7 +2705,7 @@ Okay, thank you. Bye, bye.
 Bye, bye. Don't forget tomorrow night, folks. The real Amityville Horror story, the real one with George Lutz, who really was there. Want to hear some? You're going to be here tomorrow night. In the meantime, you all have a wonderful weekend, and I'll see you on the next. Crystal Gayle is this young lady's name.
 
 [02:54:15] Art Bell:  
-Is the name of the song.
+Midnight in the Desert is the name of the song.
 
 [02:54:19] Art Bell:  
 Night all.
