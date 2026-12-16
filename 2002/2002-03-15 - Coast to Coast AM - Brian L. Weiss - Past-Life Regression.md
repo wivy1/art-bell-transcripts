@@ -525,7 +525,13 @@ But if they're having fun, I mean, if they're having fun,
 That's you're exactly right.
 
 [01:01:29] Art Bell:  
-That's it. If they're having fun, they'll keep doing it. I see.
+That's it.
+
+[01:01:30] Brian L. Weiss:  
+If they're having fun, they'll keep doing it.
+
+[01:01:32] Art Bell:  
+I see.
 
 [01:01:32] Brian L. Weiss:  
 If they want to stop it, they stop it. They are always in control. So I was working with Catherine. She agreed to let me do this hypnosis, and I explained what it was. And she went back into her childhood and did find serious trauma that I felt could explain her symptoms in the current time. This was not a past life. This was childhood. But her symptoms remain severe. The next week, I told her, while she was in a deep hypnotic state, to go back to the time where her symptoms first began. I thought she'd go back even earlier in her childhood, but she went back about 4,000 years.
