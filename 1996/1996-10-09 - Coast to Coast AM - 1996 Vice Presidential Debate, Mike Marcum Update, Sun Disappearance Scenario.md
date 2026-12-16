@@ -1111,13 +1111,13 @@ Hello there. This is Michael calling from Denver, listening to Real Talk 630 KHO
 That's a way to promo your station.
 
 [01:26:22] Caller 16 (Michael):  
-Yeah, you're going to have to do some new cuts for those folks. They've taken all the stations JCore here in Denver, like KOA was News Radio 85 for years. Now they're calling them News Radio 850.
+Yeah, you're going to have to do some new cuts for those folks. They've taken all the stations Jacor here in Denver, like KOA was News Radio 85 for years. Now they're calling them News Radio 850.
 
 [01:26:32] Art Bell:  
 Well,
 
 [01:26:33] Caller 16 (Michael):  
-JCore
+Jacor
 
 [01:26:34] Art Bell:  
 Eats radio stations like my cat eats shredded steak.
