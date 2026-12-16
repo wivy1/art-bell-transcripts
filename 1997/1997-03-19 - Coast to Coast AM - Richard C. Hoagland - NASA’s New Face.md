@@ -1378,7 +1378,7 @@ Precisely.
 But why would you do this, Richard?
 
 [01:47:02] Richard C. Hoagland:  
-Because you are attempting to alert. Again, this is a model. Not saying this is what's going on. It also depends who you are, what your agenda is. But let's assume that your agenda is to enlighten. Your agenda is to inform, but your agenda is to enlighten and inform, kind of in the mode of the prime directive, a la Star Trek, where you cannot interfere, but you can sure damn well lay down clues and hope to God that somebody's bright enough to figure them out and put them all together. Which now, if that's what's going on, leads us in the possible direction of who might be doing this.
+Because you are attempting to alert. Again, this is a model. I'm not saying this is what's going on. It also depends who you are, what your agenda is. But let's assume that your agenda is to enlighten. Your agenda is to inform, but your agenda is to enlighten and inform, kind of in the mode of the prime directive, a la Star Trek, where you cannot interfere, but you can sure damn well lay down clues and hope to God that somebody's bright enough to figure them out and put them all together. Which now, if that's what's going on, leads us in the possible direction of who might be doing this.
 
 [01:47:45] Art Bell:  
 All right, that's where we're going to hold it right now. We're at the bottom of the hour, and bless Keith's heart, my webmaster Keith Rowland. He has found the frog which learned to fly. The information just passed on to Richard C. Hoagland, and if you'll go to my website right now, you can go see it for yourself. Con, I've been looking for this story ever
