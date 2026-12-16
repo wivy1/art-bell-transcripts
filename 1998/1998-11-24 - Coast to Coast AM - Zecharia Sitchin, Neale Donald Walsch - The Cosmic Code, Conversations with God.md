@@ -409,13 +409,13 @@ Well, why is life such a struggle? Why - what have I done to deserve a life of s
 Well, hopefully, God didn't say life's a bitch, then you die.
 
 [01:00:53] Neale Donald Walsch:  
-No, the answer that I got was life does not have you know life does not have to be a struggle. As I'm repeating this by the way now to you, it almost sounds sophomoric, but and perhaps to some ears it is sophomoric. But boy, that point in my life, it opened a window onto a new understanding of how life operates. The answer I got was life doesn't have to be a struggle, but you are certainly making it a struggle. And I said, well, how what am I doing wrong? Somebody just give me the rules. Tell me the rules.
+No, the answer that I got was "life does not have you know life does not have to be a struggle." As I'm repeating this by the way now to you, it almost sounds sophomoric, but and perhaps to some ears it is sophomoric. But boy, at that point in my life, it opened a window onto a new understanding of how life operates. The answer I got was "life doesn't have to be a struggle, but you are certainly making it a struggle." And I said, well, how what am I doing wrong? Somebody just give me the rules. Tell me the rules.
 
 [01:01:23] Art Bell:  
 Gotcha.
 
 [01:01:23] Neale Donald Walsch:  
-And I was given a whole string of them. Your thoughts precede your reality. As you think, so shall it be. If you want to change your life, change your mind. I said, "Great, this sounds like Dale Carnegie and Norman Vincent Peale from 1947."
+And I was given a whole string of them. "Your thoughts precede your reality. As you think, so shall it be. If you want to change your life, change your mind." I said, "Great, this sounds like Dale Carnegie and Norman Vincent Peale from 1947."
 
 [01:01:37] Art Bell:  
 It does a little, yes.
@@ -493,7 +493,7 @@ And they sound almost trite, almost naive, and almost simplistic. But here they 
 Let's take each one of those on. We are all one. We are all one, as in a collective consciousness, Neale.
 
 [01:10:48] Neale Donald Walsch:  
-Yes, that's a very good way. That's a very good layman's way of describing it. That we all cut. We all are a collective consciousness, individuated life forms, springing from having been given birth by, and representing, or re-presenting the one being that is all there is. And so yes, we are all part of a, for lack of a more elegant word, a collective being that individuates itself as Art Bell and Neale Donald Walsch and all the rest of us. And when we get that, we are more than our brother's keeper. It goes way beyond. You are your brother's keeper. It goes straight to you are your brother. There's no separation between you, and all separation between living beings is purely imagined. It's a useful imagining. It's a useful tool through which we might have our individuated experience for purposes that are outlined in the books and in many other esoteric writings. I might add, but nevertheless, it is a tool and an imagining, and has nothing to do with ultimate reality.
+Yes, that's a very good way. That's a very good layman's way of describing it. That we all- we all are a collective consciousness, individuated life forms, springing from having been given birth by, and representing, or re-presenting the one being that is all there is. And so yes, we are all part of a, for lack of a more elegant word, a collective being that individuates itself as Art Bell and Neale Donald Walsch and all the rest of us. And when we get that, we are more than our brother's keeper. It goes way beyond. You are your brother's keeper. It goes straight to you are your brother. There's no separation between you, and all separation between living beings is purely imagined. It's a useful imagining. It's a useful tool through which we might have our individuated experience for purposes that are outlined in the books and in many other esoteric writings. I might add, but nevertheless, it is a tool and an imagining, and has nothing to do with ultimate reality.
 
 [01:11:53] Art Bell:  
 So then, there's probably even less than six degrees of separation between us.
@@ -514,7 +514,7 @@ Yeah.
 Yes.
 
 [01:12:05] Art Bell:  
-Which basically - the basic premise of which is that there is very little difference between anybody, very few degrees of separation between anybody. How we consider Art Bell and Neale Walsch and Tom Brokaw, and there's very little difference, frankly, between any of us.
+Which basically - the basic premise of which is that there is very little difference between anybody, very few degrees of separation between anybody. We consider Art Bell and Neale Walsch and Tom Brokaw, and there's very little difference, frankly, between any of us.
 
 [01:12:22] Neale Donald Walsch:  
 That - I have found that to be true when my eyes were open to it. And when one begins to function that way, not merely think about that as a concept but allow it to be a functioning reality, one's whole life changes. I mean, I find myself it's as bad as I was years ago in the way I treated people, can't talk to people that way anymore like that. I mean, I'm ashamed that I once did because I realize that I'm talking to myself. That's just me out there. There's no one else in the room.
@@ -892,7 +892,7 @@ And we finished that at 6:05, and at seven o'clock on the news, they announced s
 Right.
 
 [02:04:53] Neale Donald Walsch:  
-And you know, so I have to tell you that these things don't surprise me. Now, the question, of course, the key question is the one you've asked: what to do with this? The fear that you and I have the same kind. We've all faced anyone who's had these results has faced that fear, and yet I'm told in the Conversations with God, it is exactly that fear. It is exactly that pulling back from our own magnificence manifested in our reality, which keeps the world where it now is.
+And you know, so I have to tell you that these things don't surprise me. Now, the question, of course, the key question is the one you've asked: what to do with this? The fear that you and I have had the same kind of- we've all faced- anyone who's had these results has faced that fear, and yet I'm told in the Conversations with God, it is exactly that fear. It is exactly that pulling back from our own magnificence manifested in our reality, which keeps the world where it now is.
 
 [02:05:23] Art Bell:  
 That may well be true, but I would ask this, and here I will describe my fear in context of your experiment. Let's say what you did worked. We pulled back from the brink. We did not hit Saddam. So now months go by, and Saddam continues secretly to develop horrible biological or chemical or even God help us nuclear weapons. And so what you did changed an outcome temporarily, kind of a little burp in time, if you will.
@@ -1030,7 +1030,7 @@ At the very least. All right, Neale, hold on. We'll be right back. I am going to
 Back now to my guest Neale Donald Walsch, and Neale, Debbie writes the following: "Art, would you please ask Neale about reincarnation? Has he asked God about reincarnation?"
 
 [02:16:06] Neale Donald Walsch:  
-The answer is yes, and I was told that there's - the only mystery is why anyone would doubt that reincarnation is in fact what's so. We - all of life. There is no - first of all, death does not exist, not in the way we have defined it, in the way we have announced it, in the way we imagined it, and so in fact it isn't even a question of being reborn in the classic sense, but merely a question of us, of the spirit of who we are, the essence of who we are, taking on a different life form, and we have done that many times. In fact, I was told outright in the dialogue that I had come back here many, many, many, many times to remember more and more of what I needed to remember in order to move forward with the process of life, which we call evolution. And so the answer, the straightforward answer to Debbie is yes. I asked the question, and the answer I got was very direct. No question about it.
+The answer is yes, and I was told that there's - "the only mystery is why anyone would doubt that reincarnation is in fact what's so." We - all of life. There is no - first of all, death does not exist, not in the way we have defined it, in the way we have announced it, in the way we imagined it, and so in fact it isn't even a question of being reborn in the classic sense, but merely a question of us, of the spirit of who we are, the essence of who we are, taking on a different life form, and we have done that many times. In fact, I was told outright in the dialogue that I had come back here many, many, many, many times to remember more and more of what I needed to remember in order to move forward with the process of life, which we call evolution. And so the answer, the straightforward answer to Debbie is yes. I asked the question, and the answer I got was very direct. No question about it.
 
 [02:17:10] Art Bell:  
 Good enough. Wildcard line, you're on the air with Neale Donald Walsch. Hi.
@@ -1469,7 +1469,7 @@ I know.
 Last week they played the Chargers. They were winning. The Chargers had one of the worst records in the league. The last seconds-
 
 [02:51:02] Art Bell:  
-Ended up beating them by one point, 38-
+Ended up beating them by 1 point. 38-
 
 [02:51:04] Caller 15 (Andy):  
 That's right.
