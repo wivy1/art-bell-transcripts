@@ -206,7 +206,7 @@ Yes, sir. I am. I've been listening to you since way back when we both didn't ha
 Wow. Way back. Are you listening on radio or the internet?
 
 [00:19:21] Caller 3 (Eric):  
-I am listening to on through Dark Matter on the TuneIn Radio app.
+I am listening through Dark Matter on the TuneIn Radio app.
 
 [00:19:27] Art Bell:  
 Okay.
