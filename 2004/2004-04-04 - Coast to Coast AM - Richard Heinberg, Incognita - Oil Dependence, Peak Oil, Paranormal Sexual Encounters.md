@@ -1523,7 +1523,13 @@ I know.
 And it still weighed like 3,200 pounds.
 
 [02:17:51] Art Bell:  
-But again, the government. Thank you, caller. You're a good caller. The government is us. They're not really much different. They represent us and what we want.
+But again, the government. Thank you, caller. You're a good caller. The government is us.
+
+[02:17:58] Richard Heinberg:  
+They're not really much different.
+
+[02:17:59] Art Bell:  
+They represent us and what we want.
 
 [02:18:02] Richard Heinberg:  
 Right.
