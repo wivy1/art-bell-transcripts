@@ -1259,10 +1259,10 @@ Okay, so you say there. How many of the remote viewers were there?
 In this case, there was one remote viewer, one outbound experimenter, and five judges.
 
 [00:51:13] Art Bell:  
-And five judges. And so the
+And five judges.
 
 [00:51:14] Marilyn Schlitz:  
-Judges' job was to see how close the remote viewer's impressions match.
+And so the judges' job was to see how close the remote viewer's impressions matched.
 
 [00:51:18] Art Bell:  
 Yeah, you kept saying we, so I thought perhaps it was another remote viewer, but in this case you were the remote viewer.
