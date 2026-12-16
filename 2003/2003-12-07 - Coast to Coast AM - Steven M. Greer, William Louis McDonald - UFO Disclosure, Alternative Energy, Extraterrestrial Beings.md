@@ -242,7 +242,13 @@ All right. So, Dr. Greer, thank you for being here.
 Thank you.
 
 [00:42:32] Art Bell:  
-Hot stuff. Good night, my friend. Good night. Yeah, hot stuff. All right. Lies on lies on lies that stretch from here to the moon.
+Hot stuff. Good night, my friend.
+
+[00:42:34] Steven Greer:  
+Good night.
+
+[00:42:36] Art Bell:  
+Yeah, hot stuff. All right. Lies on lies on lies that stretch from here to the moon.
 
 [00:44:21] Ross Mitchell:  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
