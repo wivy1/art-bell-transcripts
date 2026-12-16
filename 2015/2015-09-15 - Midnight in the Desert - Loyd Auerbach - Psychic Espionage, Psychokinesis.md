@@ -902,10 +902,10 @@ Oh yes.
 Can really generate a lot of income for people too.
 
 [01:20:52] Art Bell:  
-Well, actually, the Y2K thing was real. I mean, there were a lot of computers that would have been in trouble if we hadn't warned. Anyway-
+Well, actually, the Y2K thing was real. I mean, there were a lot of computers that would have been in trouble if we hadn't warned.
 
 [01:21:00] Loyd Auerbach:  
-We did a lot of stuff there that was potentially real. It may or may not. We don't actually don't even actually know what would have happened if we hadn't done anything, except that stuff would have happened. We just don't know what would have happened.
+Anyway, we did a lot of stuff there that was potentially real. It may or may not. We don't actually don't even actually know what would have happened if we hadn't done anything, except that stuff would have happened. We just don't know what would have happened.
 
 [01:21:12] Art Bell:  
 That's right. I hear something in the background. Is that a kitty cat or is that a child?
