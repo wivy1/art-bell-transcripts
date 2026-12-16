@@ -13,25 +13,25 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 [00:20:36] Art Bell:  
 Oh, and by the way, coming at the top of the hour, we've got a really interesting guest. His name is Donald Wulfinghoff. I get why I get some names. Donald Wulfinghoff, I believe, is correct, and he has written a book. He spent, in fact, twenty years writing this book, and this is the Bible. It is worldwide considered to be the Bible, I guess, of the ways to save energy, energy savings, and oh my God! As in fact, if you look at my web picture tonight, I'm holding the book up. It says easy to use for everyone, complete, up to date, quick payback. In other words, all these things you can do to save energy. And this is a pretty cool book. It's like I've heard it's a $200 book, and I believe it. This is it's gigantic. It's twenty years to write this. Took the guy twenty years to write it. He's going to be on tonight, and I am very interested in this sort of thing in terms of my own home and what I can do to save energy. So, you know, if you're interested in that, and if you're not, you better be, because we got trouble coming in that area. Go take a look at my web. Just even if you're not going to consider buying it, look, take, trust me, take a look at my webcam picture, and you will. This thing weighs about, oh man, must weigh 15 pounds, and it is monstrous. So he's been, you know, worldwide. This book is regarded as the Bible of how to save energy. So that'll be coming up at the top of the hour. All right, back into the night. Open lines this night, folks. There is just one more thing. This is kind of an interesting story headline. Scientists find new predator insects. New. This is a new insect, folks. Scientists have discovered, indeed, a new order of insects, the first in nearly a century. This is an entire new order of insects, and it's in Africa. They've got it in some museums now in Europe. Researchers later discovered an actual living population of the insects in the southwest African nation of Namibia. In fact, all of this has been being reported this week in the journal Science. The insects described as a predator that resembles a mix between a stick insect and a praying mantis were placed in a new category. I don't care to try and pronounce. The scientist said these creatures are some of the last witnesses of the time when Africa and America were part of the same land mass. Isn't that interesting? The insects are just under an inch long, and two of the examples under study in laboratories came from tropical Africa. An additional example was found encased in amber from Europe's Baltic region. So, can you imagine that this insect, I guess, never went away, or either that, or you might speculate it has come back. Either way, pretty interesting stuff. Huh. First time caller line, you're on the air. Good morning.
 
-[00:24:14] Caller 1:  
-Hey, artist buddy, I'm over here in a middle of nowhere, Iowa.
+[00:24:14] Caller 1 (Buddy):  
+Hey, Art, it's Buddy. I'm over here in a middle of nowhere, Iowa.
 
 [00:24:19] Art Bell:  
 Okay. On a cell phone to boot, huh?
 
-[00:24:21] Caller 1:  
+[00:24:21] Caller 1 (Buddy):  
 Yes, sir.
 
 [00:24:22] Art Bell:  
 Okay.
 
-[00:24:23] Caller 1:  
+[00:24:23] Caller 1 (Buddy):  
 I was just you know wanted to throw something out as a possibility. You know, last night y'all were talking about how things are happening more and more and more. You know, these bad things that are going on. Could that be a function of the fact that we're more and more interconnected? You know, 50 years ago.
 
 [00:24:37] Art Bell:  
 Yes, it could be. I haven't. I absolutely have not given up on that. There's a number of people who have that exact theory, sir, and it may it could be true. Who knows?
 
-[00:24:48] Caller 1:  
+[00:24:48] Caller 1 (Buddy):  
 Yeah, that's all I had. I was just curious about that.
 
 [00:24:50] Art Bell:  
