@@ -1951,7 +1951,7 @@ Oh, I'm sure.
 I'm a very thoughtful guy. I really am trying to be as objective as possible when I write stuff up. And so, if they read my books, especially Leaving Earth, the last one, they'll get a real sense of where I stand on all issues. And it's not partisan. I just like to find out what happened or what we know, and then go from there. That's where going. So I'd like people. People should try to take a look at Leaving Earth. They'd get a sense of at least where I stand on a lot of issues.
 
 [02:28:36] Art Bell:  
-All right, Leaving Earth available. What, Amazon, that kind of -
+All right, Leaving Earth available. What, Amazon, that kind of stuff?
 
 [02:28:39] Robert Zimmerman:  
 Oh yeah, it's available everywhere. Bookstores, Amazon. It's by publishers Joseph Henry Press. They're doing the next book on Hubble, and it's worth reading because that book doesn't only cover the manned space exploration post-Apollo, but it covers how the United States and Russia changed over that period of time, and it how that change reflected in their space program.
