@@ -85,7 +85,13 @@ Yeah, I think that it's pretty safe prediction, and I think you're going to get 
 Well, thank you very much.
 
 [00:14:03] Art Bell:  
-Thank you, and take care. Yes. With the oil prices having gone through the roof the way they did, certainly was a very difficult year for our domestic car industry, and one wonders. We had the problem, of course, in the seventies, and U.S. automakers were very slow off the mark to get smaller cars on the market. In the moment, the oil prices dipped again; we went back to our old ways, and so that's why we're really in trouble right now. Certainly, one of the major reasons. While the Japanese continued to make smaller cars, of course, every time the oil prices go up, the small cars get to be worth more. Wildcard line, you're on the air. Hello,
+Thank you, and take care.
+
+[00:14:04] Caller 1 (Bud):  
+Yes.
+
+[00:14:06] Art Bell:  
+With the oil prices having gone through the roof the way they did, certainly was a very difficult year for our domestic car industry, and one wonders. We had the problem, of course, in the seventies, and U.S. automakers were very slow off the mark to get smaller cars on the market. And the moment the oil prices dipped again, we went back to our old ways, and so that's why we're really in trouble right now. Certainly, one of the major reasons. While the Japanese continued to make smaller cars, of course, every time the oil prices go up, the small cars get to be worth more. Wildcard line, you're on the air. Hello,
 
 [00:14:46] Caller 2 (Rick):  
 Hello, Art. This is Rick from Rio Linda by Sacramento, California.
