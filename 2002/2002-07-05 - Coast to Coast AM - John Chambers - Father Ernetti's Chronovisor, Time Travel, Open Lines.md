@@ -354,7 +354,10 @@ Yeah, yeah.
 When they hold news conferences and stuff.
 
 [00:51:43] John Chambers:  
-Yeah, there was a. It's a vast story. The Russian press reported a ten, fifteen years ago that there had been attempts to abduct Ernetti. Certain foreign governments. There's a awful lot of rumors, and it's just the more you get into it, on the one hand you keep wanting to dismiss it, on the other hand you cannot dismiss it. And Father Brune finally can't dismiss it. He says, Ernetti was too fine a man, he was too smart a man, he was too accomplished. Why would he make something of this scale up?
+Yeah, there was a. It's a vast story. The Russian press reported a ten, fifteen years ago that there had been attempts to abduct Ernetti. Certain foreign governments. There's a awful lot of rumors, and it's just the more you get into it, on the one hand you keep wanting to dismiss it, on the other hand you cannot dismiss it. And Father Brune finally can't dismiss it. He says, Ernetti was too fine a man, he was too smart a man, he was too accomplished.
+
+[00:52:11] Art Bell:  
+Why would he make something of this scale up?
 
 [00:52:14] Art Bell:  
 Yeah, why would he?
@@ -411,7 +414,13 @@ Quite sure all of this was very real.
 Well, he he doesn't know. I mean, here Brune is again. When you're talking about Father Brune, you're talking about a very very smart man, a very learned man, and and a priest who is who is loyal to the church. And he just makes he makes a gentle suggestion, but he does certainly feel strongly that the Catholic Church is is hushing up something.
 
 [00:55:16] Art Bell:  
-Gotcha, John. For our own good, for our own good, John. For our own good. We're going to be talking about John. Thank you so much for coming on the air with me.
+Gotcha, John.
+
+[00:55:17] John Chambers:  
+For our own good, for our own good.
+
+[00:55:18] Art Bell:  
+John, for our own good. We're going to be talking about it. John, thank you so much for coming on the air with me.
 
 [00:55:23] John Chambers:  
 My pleasure, Art.
@@ -2092,7 +2101,7 @@ That could be, sir. Listen, we are out of time. My program's ending. Nothing I c
 That's okay.
 
 [02:26:09] Art Bell:  
-I know. Listen, I appreciate your theory, and and and so from our neighbor to the north, you get to tell everybody good night tonight, all right?
+I know. Listen, I appreciate your theory, and so from our neighbor to the north, you get to tell everybody good night tonight, all right?
 
 [02:26:17] Caller 20 (Doug):  
 Okay, everyone have a good evening.
