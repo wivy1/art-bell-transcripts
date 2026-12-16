@@ -857,7 +857,7 @@ Well, many people, as you pointed out, already are saying that.
 Yes.
 
 [00:54:00] Art Bell:  
-The United States wants to remove some wording coming out. Let's see. Let me read you this. In BBC News, Richard Black reports the U.S. has proposed the following revisions: removing sentences that say climate change is speeding up and will seriously damage our common natural environment and severely weaken the global economy. Resolute action is urgently needed in order to reduce global greenhouse gas emissions. And quote: "We are deeply concerned about the latest findings confirmed by the Intergovernmental Panel on Climate Change." We want to remove all that wording, Doctor.
+The United States wants to remove some wording coming out. Let's see. Let me read you this. In BBC News, Richard Black reports the U.S. has proposed the following revisions: removing sentences that say "climate change is speeding up and will seriously damage our common natural environment and severely weaken the global economy. Resolute action is urgently needed in order to reduce global greenhouse gas emissions." And quote: "We are deeply concerned about the latest findings confirmed by the Intergovernmental Panel on Climate Change." We want to remove all that wording, Doctor.
 
 [00:54:40] Mark Eberhart:  
 Yeah, and that's a not just in that area, but that's a general assault on science that's been going on by the Bush administration since it, well, for the last seven years.
