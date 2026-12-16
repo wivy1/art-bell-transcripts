@@ -134,10 +134,10 @@ Yeah, that's right.
 Mysteries about Jupiter are still not all resolved. And at the end of September, there will be another major scientific meeting in Baltimore. There might be more to report then.
 
 [00:14:29] Art Bell:  
-All right. Well, it would be interesting to know A, how deep they really did go, and B, Richard Hoagland, who's been on the program, has, has speculated a number of times that the black spots were carbon, and they seem disinclined to be very interested in talking about the black spots. Have you noticed? Well,
+All right. Well, it would be interesting to know A, how deep they really did go, and B, Richard Hoagland, who's been on the program, has, has speculated a number of times that the black spots were carbon, and they seem disinclined to be very interested in talking about the black spots. Have you noticed?
 
 [00:14:46] Linda Moulton Howe:  
-He said that they have found some odd elements like lithium and some other really odd ones, which they're going to have more papers presented in September. But in terms of the identity of the black material, at least according to Heidi, so far they do not know what it is.
+Well, he said that they have found some odd elements like lithium and some other really odd ones, which they're going to have more papers presented in September. But in terms of the identity of the black material, at least according to Heidi, so far they do not know what it is.
 
 [00:15:08] Art Bell:  
 All right, well, Linda, gee, a wonderful report, and I was hoping to get some follow up, and I hope there'll be more on the collisions. I've been fascinated by that.
