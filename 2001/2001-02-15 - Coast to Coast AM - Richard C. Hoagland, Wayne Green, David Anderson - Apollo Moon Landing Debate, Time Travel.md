@@ -211,7 +211,7 @@ Well, they didn't make much of a fuss over the lack of stars in any of the photo
 [00:10:40] Richard C. Hoagland:  
 Yeah, but Wayne, that is a ridiculous argument. Our case is to rest once and for all.
 
-[00:10:45] Wayne Green:  
+[00:10:45] Art Bell:  
 Yeah, well, put it to rest, Richard.
 
 [00:10:47] Richard C. Hoagland:  
@@ -266,7 +266,13 @@ What about you?
 What about the moon rocks? We did that on your program. Oh well, that's how we're called in.
 
 [00:12:18] Art Bell:  
-Who? So we left the stars now. Yeah, we're just with the stars. I mean, do you generally agree with that assessment of the way a camera would have operated? Certainly then, and even now.
+Who?
+
+[00:12:19] Richard C. Hoagland:  
+So we left the stars now?
+
+[00:12:20] Art Bell:  
+Yeah, we're just with the stars. I mean, do you generally agree with that assessment of the way a camera would have operated? Certainly then, and even now.
 
 [00:12:27] Wayne Green:  
 Well, the testimony that I've heard from the astronauts in near space say that the stars are incredibly bright once you're outside of our atmosphere.
@@ -289,8 +295,8 @@ All right, it's stupid argument. All right, let's move on to another one. What a
 [00:13:28] Richard C. Hoagland:  
 Well, remember Wayne? I was Walter Cronkite's science advisor. I watched. I lived every single microsecond of all these missions. I literally sat surrounded by forty-two, forty-five, a hundred monitors. I was, you know, there were my colleagues who said that I never goes home, and it was because it was the experience of a lifetime.
 
-[00:13:48] Wayne Green:  
-But you know, Richard, they made the same argument. You did. They said 99.9% of NASA would never have known.
+[00:13:48] Art Bell:  
+But you know, Richard, they made the same argument you did. They said 99.9% of NASA would never have known.
 
 [00:13:54] Richard C. Hoagland:  
 Yeah, but I'm not NASA, and it's now thirty years in hindsight. And I was there, and I'm here now, and I've looked and analyzed with a team of experts ranging from geologists to ex-NASA people to photographic people, and I can say absolutely we went to the moon. NASA covered up extraordinary discoveries, and this moon hoax nonsense is a blind alley. It is a wonderful diversion.
