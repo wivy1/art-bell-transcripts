@@ -1541,13 +1541,13 @@ Art Bell.
 That's me.
 
 [02:18:50] Caller 20 (Rand):  
-Hey,
+Hey, how you doing?
 
 [02:18:51] Art Bell:  
-How you doing?
+Okay.
 
 [02:18:53] Caller 20 (Rand):  
-Okay. Open line, isn't it?
+Open line, isn't it?
 
 [02:18:54] Art Bell:  
 It is.
