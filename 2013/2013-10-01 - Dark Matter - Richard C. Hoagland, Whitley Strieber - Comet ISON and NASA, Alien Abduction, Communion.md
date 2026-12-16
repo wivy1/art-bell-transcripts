@@ -239,10 +239,10 @@ Space program.
 Oh.
 
 [00:28:52] Richard C. Hoagland:  
-Okay.
+Okay. Run by folks that have been able to do that.
 
 [00:28:54] Art Bell:  
-Run by folks. Well, it would have been very expensive, and that might have something to do with why the government shut down and ran out of money on it.
+Well, it would have been very expensive, and that might have something to do with why the government shut down and ran out of money on it.
 
 [00:29:01] Richard C. Hoagland:  
 Well,
