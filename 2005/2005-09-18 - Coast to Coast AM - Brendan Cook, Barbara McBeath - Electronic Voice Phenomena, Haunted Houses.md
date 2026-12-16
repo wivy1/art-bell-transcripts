@@ -1544,10 +1544,10 @@ Exactly.
 You know, I look. I hate to come back to this, but the only explanation that's even possibly available to me at this point, and I know it sounds rude, is that you guys are faking this. If you're not faking this stuff, then, then, then this is real because, you know, I know you're careful. I know you take care with the machines you use, the electronic devices you use, all the rest of it. But this is just too damn good. Well, so it's either faked or it's a real McCoy. And
 
 [01:58:12] Brendan Cook:  
-You do have to ask that. I mean, I
+You do have to ask that.
 
 [01:58:14] Art Bell:  
-Am asking that.
+I mean, I am asking that.
 
 [01:58:15] Brendan Cook:  
 I mean, it's you know, as any serious skeptic, and I go into these just looking for any other explanation for what this could be. You know, we mentioned radio signals and all that.
