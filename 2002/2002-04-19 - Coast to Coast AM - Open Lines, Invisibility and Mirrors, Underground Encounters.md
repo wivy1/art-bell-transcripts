@@ -2392,22 +2392,22 @@ Definitely did not recognize them, and but they were there was something very, I
 It's a good guess.
 
 [02:34:26] Caller 28 (Jeremy):  
-These faces were very. There's something about them that, I mean, it almost looked there was a kind of an uncivilized look to some of these faces, and it just made me think of like, you know, like some pauper or a peasant from a thousand years ago, or and it would switch from male to female to like a totally uncivilized runt to some like Asian, you know, king or so. I mean, it was just everything totally all across the board, and it was like flip, flip, flip, flip, flip. I was staring into my eyes, and it was like the face around my eyes was just constantly changing, and I was completely, like I said, transfixed. I stopped and when my feet were too tired from standing there, I was I was pretty blown away by how long
+These faces were very. There's something about them that, I mean, it almost looked there was a kind of an uncivilized look to some of these faces, and it just made me think of like, you know, like some pauper or a peasant from a thousand years ago, or and it would switch from male to female to like a totally uncivilized runt to some like Asian, you know, king or so. I mean, it was just everything totally all across the board, and it was like flip, flip, flip, flip, flip. I was staring into my eyes, and it was like the face around my eyes was just constantly changing, and I was completely, like I said, transfixed. I stopped and when my feet were too tired from standing there, I was I was pretty blown away by it.
 
 [02:35:11] Art Bell:  
-Do you think you were standing there?
+How long do you think you were standing there?
 
 [02:35:13] Caller 28 (Jeremy):  
-I know like ten minutes, ten minutes straight of just standing and staring, and not doing anything else but staring. Because I had never seen anything like this before in my life. To that time, I mean, these were actual, true, like hallucinations. I
+I know like ten minutes, ten minutes straight of just standing and staring, and not doing anything else but staring. Because I had never seen anything like this before in my life. To that time, I mean, these were actual, true, like hallucinations.
 
 [02:35:27] Art Bell:  
-Hear you. So, for what it's worth, it was a darkened room, but with some natural light getting. Yeah, with
+I hear you. So, for what it's worth, it was a darkened room, but with some natural light getting.
 
 [02:35:33] Caller 28 (Jeremy):  
-Some natural. It was like a five o'clock light coming from outside one window. It's kind of a dark bluish light. It was really, you know, it wasn't completely dark. It's say maybe fifty percent dark. Would you
+Yeah, with some natural. It was like a five o'clock light coming from outside one window. It's kind of a dark bluish light. It was really, you know, it wasn't completely dark. It's say maybe fifty percent dark.
 
 [02:35:45] Art Bell:  
-Describe the experience as intriguing, desirable, frightening? What?
+Would you describe the experience as intriguing, desirable, frightening? What?
 
 [02:35:52] Caller 28 (Jeremy):  
 Didn't frighten me at all. It definitely intrigued me, and I didn't think there was anything necessarily to be afraid of. I just thought that I had kind of stumbled upon one of those random, rare physical moments where it's just like a key, and you're just unlocking something. Maybe you know something like a strange physical thing that you do that you would normally never do or not have a reason to do, and that somehow unlocks the veil, so to speak.
@@ -2419,10 +2419,10 @@ You sound very rational to me.
 Well, thank you.
 
 [02:36:24] Art Bell:  
-You, how old are
+You, how old are you?
 
 [02:36:26] Caller 28 (Jeremy):  
-You? I'm 32 now.
+I'm 32 now.
 
 [02:36:27] Art Bell:  
 How long ago did this occur?
@@ -2440,7 +2440,19 @@ Oh, completely. I
 Can remember. You don't think you've added drama to it or anything else? I mean, this is the way it happened.
 
 [02:36:41] Caller 28 (Jeremy):  
-No, no, not at all. It was. It was just. It was it was just an event in my life, like any other, except that it was very odd, and it was one that you know normal reality does can't explain under you know normal circumstances. Holy mackerel! So it was it was pretty it was definitely interesting. I had another quick story I had I just had to tell you about that's a little off the subject, but definitely in similar vein. It happened to my cousin. I'll make it quick. He he's a guitar player and a songwriter in Nashville, and when he he gets ideas, he'll pick up his acoustic guitar and play his little miniature cassette recorder, and just put it on his leg and strum a melody. Right. And he was just playing a song that he was coming up with, and he does this all the time. And and he he took a moment to put the guitar down before he stopped it, so there was a space at the end where it was completely blank, and he listened to himself playing. And as he got to the end of the guitar playing, just about to turn it off, and he heard a voice on the recorder. And it it was a a very it was it was kind of in the background. It was staticky, but he heard a like very irrational sounding voice say, " Get me out of here! Get me out of here! Get get me out of here!" You know, like completely freaked out, saying, " Get me out of here! Get me out of here!" And it completely freaked my cousin out. Yeah, I'm sure it did. Freaked everybody else out. He put it away for like a month, and then all of a sudden, about a month later, he pulled it out and started listening to it again. And he was really completely compelled to keep listening to it. He he was always listening to it. Finally, his wife got it and recorded over it because she said he was just getting a
+No, no, not at all. It was. It was just. It was it was just an event in my life, like any other, except that it was very odd, and it was one that you know normal reality does can't explain under you know normal circumstances.
+
+[02:36:55] Art Bell:  
+Holy mackerel!
+
+[02:36:56] Caller 28 (Jeremy):  
+So it was it was pretty it was definitely interesting. I had another quick story I had I just had to tell you about that's a little off the subject, but definitely in similar vein. It happened to my cousin. I'll make it quick. He he's a guitar player and a songwriter in Nashville, and when he he gets ideas, he'll pick up his acoustic guitar and play his little miniature cassette recorder, and just put it on his leg and strum a melody. Right. And he was just playing a song that he was coming up with, and he does this all the time. And and he he took a moment to put the guitar down before he stopped it, so there was a space at the end where it was completely blank, and he listened to himself playing. And as he got to the end of the guitar playing, just about to turn it off, and he heard a voice on the recorder. And it it was a a very it was it was kind of in the background. It was staticky, but he heard a like very irrational sounding voice say, " Get me out of here! Get me out of here! Get get me out of here!" You know, like completely freaked out, saying, " Get me out of here! Get me out of here!" And it completely freaked my cousin out.
+
+[02:37:58] Art Bell:  
+Yeah, I'm sure it did.
+
+[02:37:59] Caller 28 (Jeremy):  
+Freaked everybody else out. He put it away for like a month, and then all of a sudden, about a month later, he pulled it out and started listening to it again. And he was really completely compelled to keep listening to it. He he was always listening to it. Finally, his wife got it and recorded over it because she said he was just getting a
 
 [02:38:17] Art Bell:  
 Obsessive,
