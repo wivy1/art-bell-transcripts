@@ -701,7 +701,7 @@ We received it yesterday morning from one of our fishermen, John Price, who's in
 Jordan said it's been about a decade since he's seen a lobster this big. He plans to donate it to the Long Island Aquarium.
 
 [01:33:41] Stephen Jordan (recording):  
-It's almost like a dinosaur, you know. You don't want to. You like to see continue on. I think they would take good care of it.
+It's almost like a dinosaur, you know. You don't want to. You'd like to see it continue on. I think they would take good care of it.
 
 [01:33:46] Alisa Glasel (recording):  
 I think it's a nice thing for him to do that the kids get to see it.
@@ -716,7 +716,7 @@ The new movie Selfless, released this month, is a provocative psychological scie
 It'll take a few days, but it gets easier.
 
 [01:34:15] Ryan Reynolds (film clip, as young Damian):  
-How's that new body smell?
+It has that new body smell.
 
 [01:34:16] Matthew Goode (film clip, as Albright):  
 Death has some side effects.
