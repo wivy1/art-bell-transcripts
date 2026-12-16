@@ -1599,13 +1599,13 @@ Yeah, yeah, I was definitely unaware that's what was said.
 [02:06:18] Art Bell:  
 Let's see how clear it really was.
 
-[02:06:19] Brendan Cook:  
+[02:06:19] Brendan Cook (recording):  
 Okay, I'll go see how much time is on the laptop.
 
 [02:06:25] Art Bell:  
 All right, fine, fine. Now this this kind of thing is obviously disturbing, but remember, we're in a mental hospital, but yes, that was quite clear to me. I will kill you, bastards, and I would take such a thing seriously. One more time.
 
-[02:06:56] Brendan Cook:  
+[02:06:56] Brendan Cook (recording):  
 Okay, I'm going to see how much time is on the laptop.
 
 [02:07:00] Art Bell:  
