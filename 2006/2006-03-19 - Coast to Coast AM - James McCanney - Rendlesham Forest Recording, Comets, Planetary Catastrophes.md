@@ -492,7 +492,7 @@ One light to the front. One light to the left. Keep flashlights off. There's som
 [00:37:30] Rendlesham patrol recording:  
 And we're getting what kind of readings? Getting three good clicks on the meter. We're seeing strange lights in the sky.
 
-[00:37:36] Rendlesham patrol recording:  
+[00:37:36] Charles Halt (recording):  
 At 244, we're at the far side of farmer's the second farmer's field. And late sighting again, about 110 degrees. This looks like it's clear off to the coast. It's right on the horizon. Moves about a bit and flashes from time to time. Still steady, red in color. Also, after negative readings in the farmer's field, we're picking up the slight readings, four or five clicks now on the meter. 305. We see strange strobe-like flashes. They're sporadic, but there's definitely something there. Some kind of phenomenon. 305. At about 10 degrees, horizon directly north, we've got two strange objects, half-moon shape.
 
 [00:38:54] Art Bell:  
