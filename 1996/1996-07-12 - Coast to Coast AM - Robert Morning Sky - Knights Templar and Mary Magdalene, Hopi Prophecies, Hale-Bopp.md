@@ -433,7 +433,13 @@ I think so because I suppose
 The the question then is very philosophical. If if you if you drink some water, you know, did you drink it? Is it water? Is it real? I have faith that it's water and it's going to be healthy for me. All all I'm trying to say is that our research, my research, has shown this evidence. Now, whether one chooses to accept it or reject it, well, that's up to the audience.
 
 [00:50:49] Art Bell:  
-But I'm not asking about the audience. I'm asking I'm asking you. Do I believe Jesus did not die on the cross? That's right. That's right.
+But I'm not asking about the audience. I'm asking I'm asking you.
+
+[00:50:53] Robert Morning Sky:  
+Do I believe Jesus did not die on the cross?
+
+[00:50:56] Art Bell:  
+That's right. That's right.
 
 [00:50:56] Robert Morning Sky:  
 Yes, that's correct. But I don't accept that. I mean, I don't I don't see that as a faith. I suppose it may be an exercise in semantics, but I do not believe that he died on the cross. That's correct.
