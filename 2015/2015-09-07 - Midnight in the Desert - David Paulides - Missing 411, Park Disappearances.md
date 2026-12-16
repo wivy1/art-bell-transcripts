@@ -136,13 +136,13 @@ Oh, that's the million dollar question. And they said, well, that's their decisi
 Okay.
 
 [00:13:27] David Paulides:  
-And so, from that point, I said, " Okay, well, then tell me how much money it's going to cost me to get the list from Yosemite and from your entire system." She goes, " Okay, I'll get back to you." Another four, five weeks come by, she calls me back and she says, " Dave, well, the list from Yosemite is going to cost you thirty-four thousand dollars."
+And so, from that point, I said, " Okay, well, then tell me how much money it's going to cost me to get the list from Yosemite and from your entire system." She goes, " Okay, I'll get back to you." Another four, five weeks come by, she calls me back and she says, " Dave, well, the list from Yosemite is going to cost you $34,000."
 
 [00:13:47] Art Bell:  
 What?
 
 [00:13:47] David Paulides:  
-And the list from the entire system is going to be one point four million dollars.
+And the list from the entire system is going to be $1.4 million.
 
 [00:13:52] Art Bell:  
 What? What are they faxing it in gold? No, I already don't get this. Okay. and and and I'm sure you said, " Excuse me, how much and why?"
@@ -172,7 +172,7 @@ So they find value in that, but they don't find value in knowing where missing p
 I've got to back up and ask. I mean, it just blows my mind. How could the list cost that much? Surely you asked.
 
 [00:15:11] David Paulides:  
-Well, they told me that they it would take a supervisor earning sixty five dollars an hour going to each one of these locations, or them contracting it out at these various locations. Them going through their files and digging through their files, trying to find missing persons cases.
+Well, they told me that they it would take a supervisor earning $65 an hour going to each one of these locations, or them contracting it out at these various locations. Them going through their files and digging through their files, trying to find missing persons cases.
 
 [00:15:33] Art Bell:  
 Boy, that's just incredible. But okay, okay. So, did you finally secure a list or the list?
@@ -391,7 +391,7 @@ Well, no. I mean, we continue to file Freedom of Information Act requests for re
 Right.
 
 [00:39:35] David Paulides:  
-They classified me last year as what's called a commercial requester. I've never heard that before, and because of that, they quadrupled the fees that they would charge the normal public for anything I wanted. As an example, there was a incident where a park ranger disappeared in Rocky Mountain National Park. Disappeared for ten days, he was found dead. I made a request for that report. They said it was going to cost me seventy five hundred dollars.
+They classified me last year as what's called a commercial requester. I've never heard that before, and because of that, they quadrupled the fees that they would charge the normal public for anything I wanted. As an example, there was a incident where a park ranger disappeared in Rocky Mountain National Park. Disappeared for ten days, he was found dead. I made a request for that report. They said it was going to cost me $7,500.
 
 [00:40:03] Art Bell:  
 My God, what? Whatever happened to law enforcement cooperation?
