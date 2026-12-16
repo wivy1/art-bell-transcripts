@@ -2339,7 +2339,13 @@ It is so weird. It is so weird. It's such a weird thing. I feel for anybody that
 I understand. I I appreciate your call. I'll tell you something. I saw a movie, a number of years ago, a lot of years ago, called Johnny Got His Gun. If you ever get a chance to see that movie, if it can be rented, go rent it. It's probably the ultimate horror. It concerned-I'm trying to remember now. I think it was during the Civil War era. But it was a fellow who was wounded, shot almost critically, and went into a coma for all the world to see and know. He was in a coma. Only imagine the nightmare, the horror. He really wasn't in a coma. He could hear everything going on around him. He could hear the doctors and the nurses, and this went on for years. Could hear everybody around him, and it dealt with his inner feelings as he went through this and in the horror of that, to be there and to not be there. To the outside world, you're in an irreversible coma, alive and dead, but in fact, conscious enough so you're hearing everything, unable to move a muscle, unable to open your eyes, unable to communicate in any way with the outside world, and yet to be conscious and to hear what's going on. Imagine the horror of that. I think it was called Johnny Got His Gun. That just came to mind. A kind of a long-term sleep paralysis. Wildcard line, you're on the air. Going once, going twice, gone. First-time caller line, you're on the air. Good morning.
 
 [02:20:27] Caller 12:  
-Hi. Hi. Is this right there?
+Hi.
+
+[02:20:28] Art Bell:  
+Hi.
+
+[02:20:29] Caller 12:  
+Is this Art Bell?
 
 [02:20:30] Art Bell:  
 It is.
