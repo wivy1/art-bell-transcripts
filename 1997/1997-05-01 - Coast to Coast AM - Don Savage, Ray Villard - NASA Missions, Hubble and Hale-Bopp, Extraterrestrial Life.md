@@ -41,7 +41,7 @@ Okay, excellent. Gentlemen, first of all, welcome to the program. Glad to have y
 Well, let me start
 
 [00:06:52] Don Savage:  
-First. Thanks for having us on this morning. I'm Don Savage, and I am an employee of NASA and NASA headquarters in Washington. My job as a public affairs officer is to talk to members of the press and members of the public primarily about what NASA does. And I'll let Ray answer the question from its perspective.
+First. Thanks for having us on this morning. I'm Don Savage, and I am an employee of NASA and NASA headquarters in Washington. My job as a public affairs officer is to talk to members of the press and members of the public primarily about what NASA does. And I'll let Ray answer the question from his perspective.
 
 [00:07:14] Art Bell:  
 Okay, Ray.
