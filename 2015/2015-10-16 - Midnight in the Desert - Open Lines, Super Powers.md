@@ -1038,61 +1038,61 @@ We've never spoken, sir. But I've certainly, I've listened to you. I love radio,
 [01:04:33] Art Bell:  
 All right. Well, listen. Thank you so much for the call. I really do. All the way from Scotland. That is so cool. I love the fact that we can just go around the world, even if some of the accents are indiscernible to me. We've done it again. I'm sorry. Skype has stopped working. It says a problem caused program to stop working correctly. Windows will close the program and notify you if a solution is available. Well, what's happened is we're going to go ahead and close the program. I'm very sorry, those of you who were waiting. It'll work. I can reopen the program. What happens is that I don't think that Skype was made for talk show people. In other words, when you get forty or fifty people calling in at one time, it just sort of goes, "Okay, I give up." It's done this on virtually every open lines show that I've done, at some point or another. It just throws up its Skype hands and says, "This is not possible." Closing, and that's that. All right. Hello there. You are on the air from, I believe, Virginia.
 
-[01:05:47] Caller 17 (Plasma):  
-Yes, that's right. My name is Plasma in Polarrtown, and I've called you before. I'm actually a libertalian.
+[01:05:47] Caller 17 (Plasmon Polariton):  
+Yes, that's right. My name is Plasmon Polariton, and I've called you before. I'm actually a libertalian.
 
 [01:05:55] Art Bell:  
 Libertarian.
 
-[01:05:56] Caller 17 (Plasma):  
+[01:05:56] Caller 17 (Plasmon Polariton):  
 A libertalian. It's not a political thing. It's sort of a combination of smaller government and bigger universe.
 
 [01:06:05] Art Bell:  
 I like it. Actually,
 
-[01:06:08] Caller 17 (Plasma):  
+[01:06:08] Caller 17 (Plasmon Polariton):  
 I thought you would. I mean, I normally listen on WTWW shortwave, but tonight since I'm in the Pleiades star cluster, I'm using the Arecibo uplink and using the ALMA array of telescopes in the Atacama High Desert in Chile as the downlink.
 
 [01:06:24] Art Bell:  
 Wow.
 
-[01:06:26] Caller 17 (Plasma):  
+[01:06:26] Caller 17 (Plasmon Polariton):  
 And I think that that I had a hand in making ALMA happen. It uses a photonic local oscillator. It uses two lasers that have a difference frequency, and it can actually receive in the submillimeter band all the way up to 950 gigahertz, 0.95 terahertz. And I think that's the radio telescope that may be able to resolve the composition of what these gigantic things around that star are made of, because you can look at atomic structure and molecular structure.
 
 [01:07:00] Art Bell:  
 Well, we've got a satellite that can look, but it's out of order at the moment.
 
-[01:07:06] Caller 17 (Plasma):  
+[01:07:06] Caller 17 (Plasmon Polariton):  
 Yeah, the Kepler has lost its reaction control system, so it can't actually hold station beyond the stars very well.
 
 [01:07:15] Art Bell:  
 Well, my comment would be that it's a little disappointing. I mean, Kepler sees this amazing alien megastructure thing, and then goes out of order. So we're all left here going, "Oh, come on! Now what?"
 
-[01:07:30] Caller 17 (Plasma):  
+[01:07:30] Caller 17 (Plasmon Polariton):  
 Well, we've got the Very Large Array in the Plains of San Agustin in New Mexico, and we've got this ALMA thing up in the Chilean Desert, and they're very high resolution at those kind of sizes. And plus, we have all kinds of optical telescopes, some of which have.
 
 [01:07:47] Art Bell:  
 Well, yeah, but sir, this thing is 1,500 light years away. We've got to be out in space to look at it properly.
 
-[01:07:53] Caller 17 (Plasma):  
+[01:07:53] Caller 17 (Plasmon Polariton):  
 Well, that's the trick because the atmosphere will vary the intensity. You really need an outer space telescope. Maybe they can designate some Hubble Space Telescope time. It's got photometers on board that are pretty accurate. And while it's still got any life left in it, we should probably be trying to do that.
 
 [01:08:10] Art Bell:  
 What do you think? What do you think about a civilization that could do what they're suggesting this one has done all that way away. Should we ever be in contact with them or not?
 
-[01:08:23] Caller 17 (Plasma):  
+[01:08:23] Caller 17 (Plasmon Polariton):  
 I think we would want to observe very carefully what was going on as you said, 1,500 years ago. There may be some remote viewers who could come in and take a closer look, and not have to be limited by the speed of light.
 
 [01:08:38] Art Bell:  
 Aren't you a little bit? Aren't you a little bit concerned that they would be so far ahead of us that I don't know they would step on us like an anthill?
 
-[01:08:49] Caller 17 (Plasma):  
+[01:08:49] Caller 17 (Plasmon Polariton):  
 Right, that's a possibility if there's hostility. Of course, hopefully, if they're so far ahead of us, they've also given up on the idea of war as being a waste of time.
 
 [01:08:58] Art Bell:  
 Well, we don't have enough experience. I'm sorry, but we don't have enough experience yet with what happens to a warlike people. We are warlike people, and we have not yet mended our ways. In fact, we've got ourselves in so many wars that we can't even afford it.
 
-[01:09:17] Caller 17 (Plasma):  
+[01:09:17] Caller 17 (Plasmon Polariton):  
 Ronald Reagan said that if we had a perceived threat from external sources like this sort of civilization, it might make us rethink our warlike ways here.
 
 [01:09:26] Art Bell:  
