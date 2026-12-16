@@ -1217,7 +1217,7 @@ You do.
 Yeah. Let's see. Does that help?
 
 [01:33:43] Art Bell:  
-I know. I'm not hearing it here.
+I don't know. I'm not hearing it here.
 
 [01:33:48] Patrick Burns:  
 Okay, weird. Maybe it's on my end. It seems to be better now. Yeah, I've seen the Ghost Radar for many years, and it does have a spirit box function in it where it will randomly say words much like an Ovilus or a PX device will. It also has a radar sweep. Looks like a traditional radar screen, and every couple of minutes a little blip will appear on the radar. And of course, I tell people, you know, there's no radar sweep going on on this device. I don't think there's any capability that it could know where any sort of a magnetic disturbance or anomaly is occurring. Certainly, it wouldn't be able to range how far away that is.
@@ -1256,10 +1256,10 @@ Yeah, it's an interesting device. So I'll go ahead and play this for you here.
 All right. Our first recording outside the Mercer House at 10:14 p.m. March 28, 2015. Tommy. Have a message for us?
 
 [01:37:41] Art Bell:  
-Yeah, I hear it. It's not easy to hear. It comes at the very end of all that. When you ask about the message, whether there is a message for us, it says don't drink. It's hard. It's not easy to hear, but it's
+Yeah, I hear it. It's not easy to hear. It comes at the very end of all that. When you ask about the message, whether there is a message for us, it says don't drink. It's hard. It's not easy to hear.
 
 [01:37:54] Patrick Burns:  
-Not the best EVP I have. But it's I think it's, you know, not one of the better ones, but certainly.
+It's not the best EVP I have. But it's I think it's, you know, not one of the better ones, but certainly.
 
 [01:38:11] Art Bell:  
 Yep, got it. Don't drink. Good advice anyway.
