@@ -676,10 +676,10 @@ It is. Yeah, we have a suitably watery sun floating up above the London skyline 
 So, in other words, a typical London sun.
 
 [00:47:34] Nick Cook:  
-I'm afraid to say, wholly typical.
+I'm afraid to say, wholly typical, yeah.
 
 [00:47:36] Art Bell:  
-Yes. Yes. Here later today, we're expecting 50-mile-per-hour winds. So the weather is getting pretty wild, Nick. You know, I think it would be worth a few moments just talking about zero point itself. Now, at this point, zero point is don't want to say it's a myth. It's a hope. It's a dream. It's but we can't put our hands around it yet and start running the power plants from it yet, right?
+Yes. Here later today, we're expecting 50-mile-per-hour winds. So the weather is getting pretty wild, Nick. You know, I think it would be worth a few moments just talking about zero point itself. Now, at this point, zero point is really... I don't want to say it's a myth. It's a hope. It's a dream. It's but we can't put our hands around it yet and start running the power plants from it yet, right?
 
 [00:48:13] Nick Cook:  
 Right. That is true. I mean, I think it is more than safe to say that the idea that this zero point energy field exists and that it is teeming with subatomic particles that flash in and out of existence. I mean, that is the concept of zero point energy. That idea is pretty well rooted in science. The problem, of course, that we all face is coming up with an engineering solution to extract that energy from the vacuum of space in meaningful quantities, because that energy soaks everything. Of course, it is very difficult to get to. So, I think the concept that it is there is undisputable. It's the challenge from here on in lies in extracting it. Now,
