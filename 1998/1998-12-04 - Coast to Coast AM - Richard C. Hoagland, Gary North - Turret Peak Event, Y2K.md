@@ -1453,10 +1453,10 @@ The difficulty, Art, is when the phrase "the computer is down" refers to your he
 That's- here's somebody from Rochester, New York, who writes, "To the point tonight, you're interviewing Gary North again. One of his quote must do to keep my life as much like it is now mandates is to stock up on prescription medications. Clearly, this does make sense to a lot of listeners who value their current lifestyle. Unfortunately, there is a bit of a problem with the practical implementation of all this. Where and how, for example, do I go about obtaining an extra six months' supply of all the medicines that I and my family take every day? Your audience can't go directly to a pharmacy to order or purchase their supply, nor can they, with any expectation of success, go to their doctor and request a set of prescriptions for the upcoming Y2K survival needs." He makes a good point.
 
 [01:34:33] Gary North:  
-Excellent point.
+Excellent point. How the hell does he do it?
 
 [01:34:34] Art Bell:  
-How the hell does he do it? What does he do?
+What does he do?
 
 [01:34:37] Gary North:  
 There's no answer. So go to the next question. It's a brilliantly stated point for which there is no answer. If the system is down, if the computer is down, there's no answer for that question.
