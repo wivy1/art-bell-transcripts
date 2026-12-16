@@ -469,7 +469,7 @@ All right. Oh, absolutely.
 [00:30:13] David John Oates:  
 Yeah. One of the things you One of the things you see in reverse speech is is past conversations repeated. So, for example, if I'm telling you something I said to someone a week a week ago, the the unconscious mind accesses that event, and if what you're saying forwards is not what was actually said, the speech reversal will say, in essence, what the real conversation was. So, in light of that, this is OJ talking forwards about what a lovely, compassionate man he is towards Nicole.
 
-[00:30:48] O. J. Simpson:  
+[00:30:48] O. J. Simpson (recording):  
 I mean, she had some very emotional issues with the men that she was involved with. She came to me. I don't think a woman would do that if she felt that this person was insensitive or abusive, and certainly not jealous or or possessive.
 
 [00:31:05] David John Oates:  
@@ -661,7 +661,7 @@ Yes, that was quite clear.
 [00:37:58] David John Oates:  
 Yeah, that one's quite clear. Well, see, see, that one was live and on the spot too, you know. And some of the trouble with the O.J. Simpson ones is that he's on TV, and you know he's like most people who are on the media. They tend to be a little bit nervous, and they switch into left, to left brain. here is Lee Harvey Oswald, and here he is being interviewed on radio two weeks prior to the JFK assassination. Now this is actually quite a fascinating example. So let's, and then I've got one on him just after the assassination. All right. So here he is two weeks prior. First of all,
 
-[00:38:37] Lee Harvey Oswald:  
+[00:38:37] Lee Harvey Oswald (recording):  
 The fact that I did live for a time in the Soviet Union gives me excellent qualifications to repudiate charges that Cuba and the Fair Play for Cuba Committee is communist controlled. The Fair Play for Cuba Committee, as the name implies, is concerned primarily with Cuban-American relations.
 
 [00:38:55] Art Bell:  
