@@ -979,7 +979,7 @@ If anything physical happens, that's a plus.
 [01:15:48] Art Bell:  
 All right, here it is.
 
-[01:15:52] EVP recording:  
+[01:15:52] Jenny (recording):  
 This is where over here, Sir Roger, grab.
 
 [01:15:54] Art Bell:  
@@ -991,7 +991,7 @@ I need to stress. I mean, I'm sure you know I have before, but how the emotions 
 [01:16:33] Art Bell:  
 A man in the first show said, "All the voices that seem to get through are so emotive." They're so emotive. That's the right word. I mean, they're just full of emotion, and they're just pouring. Emotion is just pouring out of them. And if you listen carefully to that young girl's voice, there's emotion just pouring out of it. Listen.
 
-[01:16:55] EVP recording:  
+[01:16:55] Jenny (recording):  
 This is for over here. Hey, Roger, grab.
 
 [01:17:14] Art Bell:  
@@ -1792,8 +1792,11 @@ And in this one, you'll hear me say, "Parker, don't leave," because it was going
 [02:10:33] Art Bell:  
 Here we go.
 
-[02:10:35] EVP recording:  
-Parker, don't leave. Ha! Ha!
+[02:10:35] Barbara McBeath (recording):  
+Parker, don't leave.
+
+[02:10:37] EVP recording:  
+Ha! Ha!
 
 [02:10:43] Art Bell:  
 Almost, almost in some kind of. I can't quite discern the accent, but I, you know,
