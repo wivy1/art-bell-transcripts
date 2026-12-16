@@ -1107,7 +1107,7 @@ In the presence of Charles Seife this night, and Charles and I are going to have
 Yes.
 
 [01:31:37] Art Bell:  
-Yeah. You remember when the scientist was sitting in the seat and there were representatives of Earth, you know, government and everything, interviewing him, trying to determine if he was the right guy to go through the wormhole to meet with the aliens? And the last question, of course, was, "Well, will you? Do you believe in God? Will you carry the word of God and that we believe on Earth to these aliens?" And he sat there and said, "No." You know, so he couldn't take the ride. The ride was unavailable to him because he didn't believe in God. Most of the scientists that I interview on this program, in the end, Charles, they don't believe in God. Why do you think most scientists underline most, not all, don't send me emails? Most scientists don't believe in God.
+Yeah. You remember when the scientist was sitting in the seat and there were representatives of Earth, you know, government and everything, interviewing him, trying to determine if he was the right guy to go through the wormhole to meet with the aliens? And the last question, of course, was, "Well, will you? Do you believe in God? Will you carry the word of God and that we believe on Earth to these aliens?" And he sat there and said, "No." You know, so he couldn't take the ride. The ride was unavailable to him because he didn't believe in God. Most of the scientists that I interview on this program, in the end, Charles, they don't believe in God. Why do you think most scientists (underline most, not all, don't send me emails), most scientists don't believe in God?
 
 [01:32:21] Charles Seife:  
 Well, I think it has to do with the fact that science has a breadth; it has extreme power in a certain sphere. But as soon as you go outside that sphere, it loses its power. If you don't have experimental evidence or some way of examining a question, it is beyond what you can look at.
@@ -1884,7 +1884,7 @@ Morning. Now, he doesn't believe. He thinks there's a big bang. Well, explain co
 I think that's a no.
 
 [02:27:30] Caller 11 (Sandra):  
-No, and he doesn't believe in.
+No? And he doesn't believe in...
 
 [02:27:31] Art Bell:  
 Well, I don't want to answer for you, Charles, but you essentially did acknowledge earlier
