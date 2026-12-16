@@ -2066,13 +2066,10 @@ All right, number sixteen.
 Takes us back to This Is the Place State Park. Now again, you must remember this is a, a, a it's a Mormon run and funded state park. We used to go there quite frequently. We we don't go there anymore because Brendan went on national TV and said there was something demonic in there. So we haven't been back. Imagine that. But we we did get an awful lot of activity while we were there. This is Brendan saying, " I'm going to I'm going to walk down and try and find Brian, who was a GIS member." Says, " I'm going to walk down and try and find Brian. Let me look here. Timestamp is eight twenty three. So at eight twenty three, I am now leaving. So it's kind of a long, you know, so some a
 
 [02:26:16] Brendan Cook:  
-Tagging. I mean, we talked earlier about tagging audio
-
-[02:26:20] Caller 1:  
-And
+Tagging. I mean, we talked earlier about tagging audio and things like that.
 
 [02:26:20] Art Bell:  
-Absolutely,
+Absolutely.
 
 [02:26:21] Brendan Cook:  
 Yeah. So this is me tagging this.
@@ -2404,19 +2401,19 @@ Oh yeah, absolutely. Okay.
 [02:50:42] Art Bell:  
 Well then, here it comes. Dark Matter, you're on the air with GIS.
 
-[02:50:45] Caller 2 (Eddie):  
+[02:50:45] Caller 1 (Eddie):  
 Hey Art, this is Eddie in Arizona.
 
 [02:50:48] Art Bell:  
 Hello.
 
-[02:50:49] Caller 2 (Eddie):  
+[02:50:49] Caller 1 (Eddie):  
 Roswell from BellGab, sir.
 
 [02:50:51] Art Bell:  
 Thank you.
 
-[02:50:52] Caller 2 (Eddie):  
+[02:50:52] Caller 1 (Eddie):  
 I record music and record voices for a living. So I wanted to ask Your guests, how they explain how the EVPs take on the reverberation and the sound of the room, if the EVPs aren't actually being recorded or being heard by the human ear.
 
 [02:51:16] Jimmy Chunga:  
@@ -2431,13 +2428,13 @@ cathedral-like, you know.
 [02:52:04] Art Bell:  
 Yeah, but you know that implies, though, that that it was actual audio, that it was actually reverberating off the walls,
 
-[02:52:12] Caller 2 (Eddie):  
+[02:52:12] Caller 1 (Eddie):  
 And also, Art the recorders they record the same frequency that the human ears can hear. It's twenty hertz to twenty thousand megahertz or twenty megahertz, so the human ear can hear that, and so the recorders can hear that as well. Yeah,
 
 [02:52:27] Brendan Cook:  
 That's the point. It's how do you explain it?
 
-[02:52:30] Caller 2 (Eddie):  
+[02:52:30] Caller 1 (Eddie):  
 How can you not hear?
 
 [02:52:31] Brendan Cook:  
@@ -2455,7 +2452,7 @@ At this point, you don't even have to get a recorder. I mean, use your smartphon
 [02:52:55] Art Bell:  
 Okay. And even use your smartphone. I don't care. Although you probably need more volume to listen. Well, I guess with headphones it would be. Yeah, headphones.
 
-[02:53:02] Caller 2 (Eddie):  
+[02:53:02] Caller 1 (Eddie):  
 Yeah, yeah. That's that's how I've been listening to him, Art, and with the fidelity through Sirius. I mean, it's really uncanny how much you can pick up, especially the first three that you did. It sounded like the the EVP, the voice wasn't even taking on the reverb characteristics of the room at all. It sounded like they were in like a dark chamber, and you know the investigator's voice sounded like it was in like a plate or a hall in you know a much smaller room. Which I thought, well, how can that be? And then the later ones, you know, the last fifteen or so, you did the voice, the reverberation sounded almost exact
 
 [02:53:40] Brendan Cook:  
@@ -2466,19 +2463,19 @@ The ones that were played later were there were more traditional analog recordin
 
 But
 
-[02:54:00] Caller 2 (Eddie):  
+[02:54:00] Caller 1 (Eddie):  
 Again, that that offers no explanation whatsoever. So, do you guys believe that that you the the digital is better than the analog as far as recording EVPs, or have you have you noticed a difference, especially with the with the audio artifacts and things, especially with the digital stuff?
 
 [02:54:17] Jimmy Chunga:  
 Let me tell you this: I know people that will drop hundreds of dollars on really top-end digital recorders, and it's been our experience that you know the traditional cassette tapes and lower-end digital recorders tend to work better simply because they don't filter out as much white noise, so it allows us to kind of to differentiate a little bit easier, but again, that doesn't mean that the higher end stuff isn't going to pick things up. We use a very expensive condenser mic, and we get you know lots of data from it. So again, we can't really point to one thing that works better than another. They're just kind of different.
 
-[02:55:02] Caller 2 (Eddie):  
+[02:55:02] Caller 1 (Eddie):  
 Do you guys process the EVPs at all, or is there any type type of processing with the digital recorders as far as like bringing the noise levels down or any compression or things like that that might add artifacts?
 
 [02:55:15] Brendan Cook:  
 No, no. The only thing we do, I mean, we process as far as taking out any white noise that might be there. The mixer didn't, you know, take out.
 
-[02:55:26] Caller 2 (Eddie):  
+[02:55:26] Caller 1 (Eddie):  
 But what about the recorder? Your or as you're recording them?
 
 [02:55:31] Brendan Cook:  
@@ -2490,7 +2487,7 @@ Yeah. You know, I could actually hear the motor head in one of them.
 [02:55:44] Brendan Cook:  
 Exactly. Yeah.
 
-[02:55:45] Caller 2 (Eddie):  
+[02:55:45] Caller 1 (Eddie):  
 You could tell that was the older one. Yeah.
 
 [02:55:47] Art Bell:  
@@ -2532,13 +2529,13 @@ Hey, you want to know something too? I'm going to throw you kind of a curveball 
 [02:58:25] Art Bell:  
 All right, all right. Dark matter, you're on the air with the GIS. Hi.
 
-[02:58:30] Caller 3:  
+[02:58:30] Caller 2:  
 Yes, hello, Art. It's a great honor to speak with you and your guests. I want to reference a couple things from Whitley Strieber's book, *The Key*, in regards to the why the dead come through as children. The one thing, the one reference is the acts of life affect the appearance of the dead in every tiny detail. Everything is imprinted upon the soul.
 
 [02:58:56] Art Bell:  
 Okay, you don't have a very good connection. Say that again, please.
 
-[02:58:58] Caller 3:  
+[02:58:58] Caller 2:  
 I'm sorry. I'll say it a lot clearer. The acts of life affect the appearance of the dead in every tiny detail. Everything is imprinted upon the soul, often in surprising ways. Most dead appear as innocent children, longing for sensual hoping that the body will be sparked that system.
 
 [02:59:18] Art Bell:  
@@ -2556,19 +2553,19 @@ Yeah.
 [03:00:02] Art Bell:  
 Okay. Dark Matter, you're on the air with GIS. Hello. Hello.
 
-[03:00:09] Caller 4 (Renessa):  
+[03:00:09] Caller 3 (Renessa):  
 Hello.
 
 [03:00:10] Art Bell:  
 Yes.
 
-[03:00:11] Caller 4 (Renessa):  
+[03:00:11] Caller 3 (Renessa):  
 Oh, hello. Yes, this is I'm Renessa. Nice to meet you, Roswell and everything. Thank you. What I wanted to say was I actually had an experience that one of those rare ones with my sister. So it was verified, you know, and it was actually it was you could say an EVP except we did not record it, and instead we heard it live in the room. It was really odd. She had some loud music on electronic music.
 
 [03:00:41] Art Bell:  
 You wait a minute. You heard it live in the room.
 
-[03:00:44] Caller 4 (Renessa):  
+[03:00:44] Caller 3 (Renessa):  
 Yes, a voice, and which is very rare.
 
 Yes, and what is really interesting is it sounded very much like your demonic samples. It was really interesting when you said that and you played some of those. And what happened was it sounded like a very large whisper.
@@ -2576,13 +2573,13 @@ Yes, and what is really interesting is it sounded very much like your demonic sa
 [03:01:01] Art Bell:  
 I have to excuse me, sir. I'm not an I'm not an expert on cell phones, but you sound a little demonic yourself right now. Oh, connection. I
 
-[03:01:10] Caller 4 (Renessa):  
+[03:01:10] Caller 3 (Renessa):  
 Forgot the voice. Hello.
 
 [03:01:14] Art Bell:  
 Yes.
 
-[03:01:14] Caller 4 (Renessa):  
+[03:01:14] Caller 3 (Renessa):  
 Hello. I'm so sorry about, but it's from Bluetooth. Okay. And. Sorry. And so what happened was I had said some remark, and that was very strange because also it was in a way responding to my remark, it was something like we had just moved into that new house, and I had said, " Oh, maybe things will be okay now." And at that moment, I was looking out a window, and a voice, very large whisper that was demonic a bit, said, " What makes you think you're okay?" Like that. And at the beginning, part of that sense happened. I thought it was my sister, so I was turning back toward her, but I thought it was so odd. And as I looked at her, I noticed she was turning toward me in the same way, with the same look on her face. Like, what is that? And it was between us. So we even tested it after that, and she kept replaying the same song five seconds, ten seconds before, but it never had a voice. It was really strange.
 
 [03:02:20] Art Bell:  
@@ -2602,19 +2599,19 @@ Yeah. Oh, yeah. Yeah. A lot of not that rare. We've got well, they're not common
 [03:03:15] Art Bell:  
 Okay, Dark Matter, you're on the air with GIS. Hi.
 
-[03:03:17] Caller 5:  
+[03:03:17] Caller 4:  
 Hey, Art. How you doing?
 
 [03:03:19] Art Bell:  
 Okay.
 
-[03:03:21] Caller 5:  
+[03:03:21] Caller 4:  
 You hear me? Okay.
 
 [03:03:22] Art Bell:  
 Yeah, I hear you. Go ahead.
 
-[03:03:25] Caller 5:  
+[03:03:25] Caller 4:  
 Okay. This I have a question. I'm from California. I have a question for the guys. Back in the ' 70s, I used to see ghosts as a as an older kid. I'd say I was about 10 years old. I don't see them anymore, and I don't know the reasoning for it because I used to see them a lot. They always suffered. They always be interested in my younger brother in his crib, I'd always wake up and see him. They knew I was. They knew I could see him. They were always interested in him as a baby, but I don't see him or hear anything anymore. And you know, I'm just curious if if if it's something that you lose or what would be a reason of being able to see him at one time and never having that thing again.
 
 [03:04:08] Art Bell:  
@@ -2647,7 +2644,7 @@ You know one thing that I've worked really hard on, Art, is teaching Brendan. Yo
 [03:06:57] Art Bell:  
 We've got people to talk to. Dark matter, you're on the air with the GIS. Hi.
 
-[03:07:01] Caller 6:  
+[03:07:01] Caller 5:  
 Hello.
 
 [03:07:04] Unknown Speaker 26:  
@@ -2656,7 +2653,7 @@ Hello.
 [03:07:06] Art Bell:  
 Yes. Can you hear me? I hear you. Go ahead.
 
-[03:07:09] Caller 6:  
+[03:07:09] Caller 5:  
 Okay, so here's my question. I'm curious to know if, as a child, I had an entity in my home. I wasn't the only one who saw it. My mom had seen it. My family had seen it. I'm curious. Years later, having think that I have discovered who or what that might have been. Is it possible to have something like that attached to someone that you will meet in the future?
 
 [03:07:41] Brendan Cook:  
@@ -2668,19 +2665,19 @@ That's a that's a first. Yeah. I you know what we don't know.
 [03:07:54] Art Bell:  
 Right. Good answer. When you don't know, that's the best answer. It really isn't in this field. You just can't know. Yeah. Dark Matter. You're on the air.
 
-[03:08:03] Caller 7:  
+[03:08:03] Caller 6:  
 Hi Art.
 
 [03:08:04] Art Bell:  
 Hi.
 
-[03:08:05] Caller 7:  
+[03:08:05] Caller 6:  
 Say, thank you for such a great show. I I don't know whether to turn it off or or.
 
 [03:08:11] Art Bell:  
 I understand.
 
-[03:08:14] Caller 7:  
+[03:08:14] Caller 6:  
 One interesting, freaky, spooky show you guys have, and I think the two guests were going out to gather this stuff. And I got, I got two quick questions, and I'll hang up and listen. But have either one of you ever experienced before you heard the audio on it, either a a room temperature difference or some presence, you know, in in the room where you got recording? And have have you ever had anybody actually identify one of those voices, like the woman that got her neck broke?
 
 [03:08:45] Art Bell:  
@@ -2715,7 +2712,7 @@ Yeah, hot and cold, both directions, up and down.
 
 We found that usually the more dark and the more malevolent the entity is, the hotter it gets.
 
-[03:10:07] Caller 7:  
+[03:10:07] Caller 6:  
 Really?
 
 [03:10:07] Jimmy Chunga:  
@@ -2724,7 +2721,7 @@ Yeah, and the other way around. If it's a fairly benign entity and harmless, and
 [03:10:16] Art Bell:  
 Wow. Okay. Dark Matter, you're on the air with GIS. Hi. Hello. Hello. Yes.
 
-[03:10:25] Caller 8:  
+[03:10:25] Caller 7:  
 Yes. My question is, you guys are talking a lot of about like the EVPs and stuff like that. My question is like the physical. Like, have you guys had anything physically happen to you and Aiko? Yeah, like that.
 
 [03:10:42] Art Bell:  
@@ -2751,19 +2748,19 @@ You got it. You got it.
 [03:11:31] Art Bell:  
 All right, Dark Matter, you're on the air with GIS. Hello.
 
-[03:11:35] Caller 9:  
+[03:11:35] Caller 8:  
 Hi,
 
 [03:11:38] Art Bell:  
 Dark. Go ahead, sir.
 
-[03:11:39] Caller 9:  
+[03:11:39] Caller 8:  
 My question was: me and my wife were wondering if we went to cemetery where our friends have been buried, which they haven't passed away very long, if it would be a good idea to put a recorder out and try to get answers, or should we just let time pass and then go up?
 
 [03:11:56] Art Bell:  
 Well, I've got a question for you. If you got a response, would you want it?
 
-[03:12:04] Caller 9:  
+[03:12:04] Caller 8:  
 Yes and no.
 
 [03:12:06] Art Bell:  
@@ -2784,19 +2781,19 @@ You know, the great rule of thumb here is: if there is any doubt, there is no do
 [03:12:23] Art Bell:  
 No, I would agree with that. Hello there, you're on the air with GIS.
 
-[03:12:29] Caller 10 (Glenn):  
+[03:12:29] Caller 9 (Glenn):  
 Hello.
 
 [03:12:30] Art Bell:  
 Hello.
 
-[03:12:31] Caller 10 (Glenn):  
+[03:12:31] Caller 9 (Glenn):  
 Hi, Art. This is Glenn from San Francisco, seventy three s to you.
 
 [03:12:36] Art Bell:  
 Hey, Glenn.
 
-[03:12:37] Caller 10 (Glenn):  
+[03:12:37] Caller 9 (Glenn):  
 Hi. I was wondering if your guests had. Well, I have a few ideas about eliminating any RF or radio interference getting picked up by their audio recorders by using a small copper Faraday shield and placing it over their tape recorder, and that would almost give them some confidence as far as not having any RF signals getting picked up and only the audio from the
 
 [03:13:06] Art Bell:  
@@ -2811,7 +2808,7 @@ I would think I would certainly agree with him. If you had a Faraday shield arou
 [03:13:31] Jimmy Chunga:  
 Well, yeah, and again, if there was, if there was, I mean, if there's anything that's even, if there's a shred of doubt, then we debunk it. It's gone.
 
-[03:13:42] Caller 10 (Glenn):  
+[03:13:42] Caller 9 (Glenn):  
 Yeah.
 
 [03:13:43] Jimmy Chunga:  
@@ -2820,19 +2817,19 @@ You know, we're very, very critical of our own work. We're far more critical tha
 [03:13:56] Art Bell:  
 Well, I can see it could be done as sort of a safety factor, but again, having listened to what we heard tonight, there was no way that was radio. No way. You're on the air, Dark Matter with GIS. Hi.
 
-[03:14:12] Caller 11:  
+[03:14:12] Caller 10:  
 Hello.
 
 [03:14:13] Art Bell:  
 Hello.
 
-[03:14:14] Caller 11:  
+[03:14:14] Caller 10:  
 You hear me?
 
 [03:14:15] Art Bell:  
 I hear you.
 
-[03:14:16] Caller 11:  
+[03:14:16] Caller 10:  
 I had a question about one of your locations, and I don't know that this is something you can give out on the air. But by any chance, the stock exchange building that y'all visited is that by any chance the Fort Worth Stock Exchange in Texas?
 
 [03:14:32] Jimmy Chunga:  
@@ -2865,13 +2862,13 @@ Yeah, they do. And and you also get break-ins. You know, you know, not everybody
 [03:15:54] Art Bell:  
 Dark Matter, you're on the air with GIS. Hi.
 
-[03:15:57] Caller 12:  
+[03:15:57] Caller 11:  
 Hi. Would that be me?
 
 [03:15:58] Art Bell:  
 It would.
 
-[03:15:59] Caller 12:  
+[03:15:59] Caller 11:  
 Oh, great. Yeah, I just wanted to ask the guys while they were doing recording to these if they've ever felt a presence. The reason why I ask is just occasionally, sometimes I feel a presence around me, and it's kind of like a really eerie feeling. And I've been in places where I know people have passed away before, and and one time it was like I was at work and and I'm outside. It was like in the middle of the night, and I had this very eerie feeling, and felt like I had a finger run down my back. But oh yeah, it was a presence.
 
 [03:16:41] Brendan Cook:  
@@ -2883,19 +2880,19 @@ I can I can pick up you know we had a a bit of a problem with me about a year ag
 [03:17:58] Art Bell:  
 Dark Matter, your turn with GIS. Hi.
 
-[03:18:03] Caller 13:  
+[03:18:03] Caller 12:  
 Hello.
 
 [03:18:04] Art Bell:  
 Hello. Yes.
 
-[03:18:04] Caller 13:  
+[03:18:04] Caller 12:  
 Hi. Art Roswell.
 
 [03:18:07] Art Bell:  
 Yes.
 
-[03:18:07] Caller 13:  
+[03:18:07] Caller 12:  
 Okay. I have a nice story for you, and it was a good one. We, my husband passed away, and he and I made a vow that if we could, we would try to contact each other. And so, when he passed away, a few months went by. I never felt sad. I always just waited to see if he would come to me or somehow get in touch. And one day, my daughter and I, who I was not really tight with, we were sitting in the kitchen in a very quiet house, and we she got up and left the room, walked into the next room, and we heard this, ah, and I sat and looked around because I it sounded like it went through the whole house, or and that yet it was still right next to me, and I I turned around and looked in her direction in the next room and I said was that you, and she says I was hoping it was you, and and then we didn't we hardly talked about she still doesn't like to talk about it, but I felt that it was my husband, because he knew that I always wanted to be closer to my daughter, and maybe that time he took advantage that moment I don't know, but then my father passed away the same year, and they sent my mother to live with me, and she was in her nineties, and I are sitting at the kitchen table. Who I was never close with. My I was close with her, but we lived. She was on the west coast and I was on the east coast. And I, we were talking, and we heard the same. And we looked at each other. She had this this deer in the headlights look in her face. And I said, " Mom, relax. That's Bob, because he used to call her the Wicked Witch of the West, and as a joke. I mean, he he really cared about her. But but I said, Mom, that was Bobby. And he's letting us know that he's happy that you're here with me and everything's fine. But I will tell you that that sound went through the whole house again. and it was in my like he was right on my ear.
 
 [03:20:19] Jimmy Chunga:  
@@ -2913,13 +2910,13 @@ We're very serious. To call Art Bell, please manipulate your communication devic
 [03:22:29] Art Bell:  
 It is our pleasure to be here with you this evening, GIS, the Ghost Investigators Society, and it's been quite a night, gentlemen. Welcome back. We've got a very short amount of time, so I want to squeeze in people who've been waiting, if that's all right. Here they come. Sure. Dark Matter, you're on the air.
 
-[03:22:49] Caller 14 (Mark):  
+[03:22:49] Caller 13 (Mark):  
 Hi, this is Mark from Parma, Ohio. How you doing, Art?
 
 [03:22:52] Art Bell:  
 I'm just fine, Mark. How are you?
 
-[03:22:54] Caller 14 (Mark):  
+[03:22:54] Caller 13 (Mark):  
 I'm enjoying the show immensely, and currently I'm in Gary, Indiana, because I do drive a truck. And thanks for the shout out there for being driving an 18-wheeler. My comment was I was out in a log cabin with my wife, and we had built a fire out in the back, and I started taking pictures of the fire, and I had seen the movie White Noise," and I thought, wouldn't it be interesting if old Indian spirits would come through the fire and show their faces or something like that? So, since then, I've been taking lots of pictures of fire. Now, I can't say that I've ever seen any clear faces or anything like that. But I was just wondering if the guys had ever thought about trying something like that, like setting up a flame and using a camera with a high shutter speed to see if they can catch any still images.
 
 [03:23:40] Art Bell:  
@@ -2934,13 +2931,13 @@ I'm with no. I'm with you all the way. Yeah. To me, even though the the content 
 [03:24:58] Art Bell:  
 But I, you know, I'd say after listening to all this, if you're still skeptical, then you you weren't listening. Yeah. Hello there, you're on the air, Dark Matter with GIS.
 
-[03:25:11] Caller 15:  
+[03:25:11] Caller 14:  
 Hello, Art.
 
 [03:25:12] Art Bell:  
 Yes.
 
-[03:25:13] Caller 15:  
+[03:25:13] Caller 14:  
 Yeah, I got to start by saying I'm highly skeptical of ghosts and everything. But with that said, my fiance moved into my house here four months ago. My mother died last year. now she says that. Well, she was sitting on the computer one day and something blew in her face, and and that's happened on two occasions. But she come home from work one day and heard yelling inside the house, and as soon as she walked in, it stopped. But other times, she says she's actually talked to ghosts.
 
 [03:25:54] Art Bell:  
