@@ -680,7 +680,7 @@ But at the same time, the fuse box was torn out of the wall and thrown at her. S
 Well, they drove Noriega out with it, know.
 
 [01:09:01] Barry Taff:  
-And at one point, a full apparition formed-a body, a full, well, a full-bodied, a half-bodied apparition from the waist up. You see a large upper torso, arm, shoulders, neck, head of a very large-bodied man, but you could make out no salient characteristics in the face.
+And at one point, a full apparition formed-a body, a full, well, not full-bodied, a half-bodied apparition from the waist up. You see a large upper torso, arm, shoulders, neck, head of a very large-bodied man, but you could make out no salient characteristics in the face.
 
 [01:09:19] Art Bell:  
 You saw this.
