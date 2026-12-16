@@ -1619,7 +1619,13 @@ It is really weird. And one anchor, standing in front of one of those green scre
 Good morning.
 
 [02:13:01] Art Bell:  
-Yes, sir. How are you? I'm fine. What is your first name, and where are you?
+Yes, sir.
+
+[02:13:02] Caller 7 (Mario):  
+How are you?
+
+[02:13:03] Art Bell:  
+I'm fine. What is your first name, and where are you?
 
 [02:13:06] Caller 7 (Mario):  
 My name is Mario, and I'm in Welsh, Louisiana, right now.
