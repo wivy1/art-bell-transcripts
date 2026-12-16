@@ -1191,7 +1191,7 @@ Well, good, good for gone. Corpse moved. Coming back to the aliens for a moment,
 Yeah.
 
 [02:10:22] Art Bell:  
-Very interesting, and you know, it just occurred to me when somebody named Ira sent me a wormhole message that said, " isn't that what they did in Contact by using Ellie's father? Remember the end of Contact, the movie Contact.
+Very interesting, and you know, it just occurred to me when somebody named Ira sent me a wormhole message that said, "Isn't that what they did in Contact by using Ellie's father?" Remember the end of Contact, the movie Contact.
 
 [02:10:42] Whitley Strieber:  
 I'm working. I'm not remembering the movie. Oh, Carl Sagan.
