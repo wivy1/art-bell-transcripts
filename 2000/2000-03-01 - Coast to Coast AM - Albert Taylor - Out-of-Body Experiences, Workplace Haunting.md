@@ -620,10 +620,13 @@ Sure.
 That's what it sounds like. Except it's definitely controlled in each one of the the nozzles, which point out in in all different directions, so that it's capable of moving three dimensionally, fire depending on what the system is telling it to do. And all all three of the nozzles are nozzles are throttleable. It's really fascinating. I can't remember the name of the vehicle though. But you know, I I know you love this stuff, and I have tons and tons of stuff. So I'm just going to go through, and I'm going to get you a little care package, and I'm going to send it to you. Art. It's going to be some really nice stuff to look at.
 
 [00:51:02] Art Bell:  
-I'm worried enough with all the stuff I have around here, you know. And and my guest last hour, she's not even there. Her answering machine isn't there. Well, wherever they, when they come and get you, art, you know, I'll be there waiting for you because I'll probably be sitting in the cell too. We'll have company.
+I'm worried enough with all the stuff I have around here, you know. And and my guest last hour, she's not even there. Her answering machine isn't there.
+
+[00:51:11] Albert Taylor:  
+Well, wherever they, when they come and get you, Art, you know, I'll be there waiting for you because I'll probably be sitting in the cell too.
 
 [00:51:19] Art Bell:  
-Yeah. You know. All right. Well,
+We'll have company. Yeah. You know. All right. Well,
 
 [00:51:21] Albert Taylor:  
 I look. Whitley will be there too.
