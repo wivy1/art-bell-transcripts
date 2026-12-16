@@ -600,7 +600,7 @@ Bottom line is that we have a long-standing relationship, maybe even be genetica
 Oh, look, I can tell you this: if little guys landed and they claim to be our genetic parents, and it seemed to rule out the possibility of the creator as we understand and think of the creator, there would be an army of people with guns that would fill the little green guys so full of lead, you wouldn't be able to tell what they were anymore.
 
 [00:51:49] Michael Lindemann:  
-That's right, and I think the all indications are that the aliens are in no hurry to reveal themselves, and that that has been the only saving grace in our government's position. That that that it happens that there is a synchronicity. I dare say not an agreement. Some people say, oh, they're in cahoots. Well, I'm not at all sure about that.
+That's right, and I think the all indications are that the aliens are in no hurry to reveal themselves, and that that has been the only saving grace in our government's position, that it happens that there is a synchronicity. I dare say not an agreement. Some people say, oh, they're in cahoots. Well, I'm not at all sure about that.
 
 But let's say that there is a similarity of objective or a similarity of position in this one instance. The aliens see that they're that they're much better off not revealing themselves overtly, at least not in an organized way, and the and the government is in no hurry to bring this out as long as the aliens don't push the envelope.
 
@@ -726,9 +726,9 @@ Every one listening probably has their pet theory, but and some of those theorie
 Well, that that is the mission of disinformation, isn't it? In other words, they pile on. For example, with Kennedy, if somebody stepped forward in a press conference said, "Here's the absolute truth. Here it is, and it was the absolute truth." Kennedy said, "One more thing.
 
 [01:01:41] Michael Lindemann:  
-I was absolutely right." But the beauty of this information, it was Churchill put it like this: "When the truth isn't worth enough, you surrender to the king." A big man of words, Winston. Okay, the man, of course, as the leader of Britain during World War Two, knew that mistakes are made, and I think that those are exactly mistakes. Art, and they are mistakes with respect to the UFO question.
+I was absolutely right." But the beauty of this information, it was Churchill put it like this: "When the truth isn't worth enough, you surrender to the king." A big man of words, Winston. Okay, the man, of course, as the leader of Britain during World War Two, knew that mistakes are made, and I think that those are exactly the stakes, Art, and they are the stakes with respect to the UFO question.
 
-If indeed our supposition is correct, that UFOs have the capacity in their in their very existence to topple what we mean by test this reality. By God, those are high stakes. And yes, they will tell every kind of lie imaginable.
+If indeed our supposition is correct, that UFOs have the capacity in their in their very existence to topple what we mean by consensus reality. By God, those are high stakes. And yes, they will tell every kind of lie imaginable.
 
 [01:02:20] Art Bell:  
 Well, one way I think I would do it if I were in the disinformation game would be, Michael, I'd stage some incredibly seemingly viable incident, and I would let the world focus attention on it for a little while, and then I would show it to be a hoax. And then worldwide, people would throw up their hands and they'd say, "Boy, what a bunch of junk!" And they'd mentally dismiss it.
@@ -832,7 +832,7 @@ But I would not pin it on the government to say that they're the problem and the
 Well, they're certainly they're they're being reactive, Michael. But the present trends in society, particularly with violent crime, are horrendous, and the government's going to be forced to respond to that, and it's going to be with possibly in some occasions with some force. I mean, we could have cities out of control. You can imagine that. In fact, some of our inner cities right now, Michael, are almost out of control. They're sort of an anarchy or almost anarchy.
 
 [01:11:08] Michael Lindemann:  
-Oh, I agree with that. Now, the question is, you know, is is is the government to blame, or is there any way the government can actually respond? I happen to think the government does not have a lot of options, and actually they look very insecure and very inadequate to the task.
+Oh, I agree with that. Now, the question is, you know, is the government to blame, or is there any way the government can actually respond? I happen to think the government does not have a lot of options, and actually they look very insecure and very inadequate to the task.
 
 We are we're in for some very tough times here, Art. And yes, to some degree, the government will probably be tempted to crack down very, very hard.
 
@@ -1152,7 +1152,7 @@ In fact, I went looking for you when I went to the Union Plaza Hotel when I went
 Well, we're here. Trust me.
 
 [01:35:57] Caller 2:  
-I'm sure your your your guest is most astute and really quite a bit on the ball, but really doesn't matter if aliens are here or if they're not. What's the difference? If they're here, they're already having an influence. If they're not, then there is no influence for them to be had. So it all sounds like just a bunch of long-winded talking to me.
+I'm sure your guest is most astute and really quite a bit on the ball, but really doesn't matter if aliens are here or if they're not. What's the difference? If they're here, they're already having an influence. If they're not, then there is no influence for them to be had. So it all sounds like just a bunch of long-winded talking to me.
 
 [01:36:21] Michael Lindemann:  
 Well, it's nice that you think I'm astute, but long-winded. Okay, fine.
