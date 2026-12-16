@@ -3176,10 +3176,10 @@ Pretty well, thank you.
 And happy New Year.
 
 [04:22:13] Art Bell:  
-And the very same to
+And the very same to you.
 
 [04:22:14] Caller 28:  
-You. Thank you. I'm calling from like Tipp City, Ohio.
+Thank you. I'm calling from like Tipp City, Ohio.
 
 [04:22:17] Art Bell:  
 Okay.
