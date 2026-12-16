@@ -517,13 +517,13 @@ All right. So, but it's supposed to flee at the mention of Jesus Christ. Okay. W
 Well, it doesn't.
 
 [01:00:09] Neal Sibley:  
-It doesn't
+It doesn't make sense.
 
 [01:00:09] Art Bell:  
-Make sense. It will
+It doesn't.
 
 [01:00:10] Neal Sibley:  
-Before the night.
+And it will before the night...
 
 [01:00:11] Art Bell:  
 I mean, why, why, why do little children's lives get taken at two weeks, you know, by some kidnapper or parent who doesn't really want a child and they're tossed in trash cans? Why do those things happen? We ask that kind of question about God all the time. So.
@@ -1184,10 +1184,10 @@ No, no, no, no. The lights are not on the on the on the photograph. So I give th
 Really?
 
 [01:36:12] Neal Sibley:  
-Yeah. And it's exactly for
+Yeah. And it's exactly...
 
 [01:36:14] Art Bell:  
-Those of you cannot see it. It's a picture of a very green field, as you might imagine to find in Tennessee, and a big field, and then a farmhouse, and then there are these. You would not call these orbs. You know, people talk about orbs a lot these days and get a lot of photographs of these things. These are not orbs. These are actually, you know, something, Neal. This is closer to the kinds of lights that have been associated with the forming of crop circles, believe it or not, these as I've heard them described, that's what they look like to me.
+For those of you who cannot see it, it's a picture of a very green field, as you might imagine to find in Tennessee, and a big field, and then a farmhouse, and then there are these. You would not call these orbs. You know, people talk about orbs a lot these days and get a lot of photographs of these things. These are not orbs. These are actually, you know, something, Neal. This is closer to the kinds of lights that have been associated with the forming of crop circles, believe it or not, these as I've heard them described, that's what they look like to me.
 
 [01:36:52] Neal Sibley:  
 Well, these are reported now quite common today in this area. In other words, truckers at night, according to a newspaper article that was recently written, where they interviewed the people that on the farm are seeing these strange lights coming across the field. Oh, and I'm going to read you what the one of the sons of John Bell wrote in his 1846 manuscript. This is a quote: During the time, it was it was not uncommon to see lights like a candle or lamp, fleeting across the yard and through the field. Now they would describe them also about the size of a of a like a honeydew melon or something. Did people today describe them the size of a basketball,
