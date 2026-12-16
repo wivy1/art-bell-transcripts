@@ -107,7 +107,7 @@ Oh, that's remarkable!
 It certainly is, and this is literally reverse speech in action. This is exactly how it works. Let's do the very first one I ever played on your program when I very first went on, and that's the famous example of Neil Armstrong, of course, stepping onto the lunar surface. Yes. Yes. It's also the very first speech reversal that I ever found in human speech. Way back in 1983, when I first began working to this, so here we go.
 
 [00:08:10] Neil Armstrong (recording):  
-It's one small step for man. One, I am pleased to be inside.
+It's one small step for man. One giant leap for mankind.
 
 [00:08:19] David John Oates:  
 And backwards, he says, "Man will spacewalk." Man will spacewalk. And again. Man will spacewalk. You know, exceptionally clear.
