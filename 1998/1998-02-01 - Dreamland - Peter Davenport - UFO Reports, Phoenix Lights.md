@@ -10,13 +10,13 @@ Independent sources of information. He wrote a very, very nice article. He's an 
 [00:00:30] Florida Witness (recording):  
 I stopped and I went back there the next day and I didn't see any remains or anything, but it's still. I mean, I've never seen anything like it before.
 
-[00:00:38] Peter Davenport:  
+[00:00:38] Peter Davenport (recording):  
 Mm-hmm. And how long did it last? All told, do you estimate, please?
 
 [00:00:43] Florida Witness (recording):  
 About 15 or 20 seconds, I'd say.
 
-[00:00:46] Peter Davenport:  
+[00:00:46] Peter Davenport (recording):  
 Uh huh. And where were you at the time of the sighting, please?
 
 [00:00:49] Florida Witness (recording):  
