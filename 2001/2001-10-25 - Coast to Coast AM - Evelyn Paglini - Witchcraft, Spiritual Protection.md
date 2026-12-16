@@ -1268,10 +1268,10 @@ How about this then, when people call on the name of God to fulfill their prayer
 Mm-hmm. They too are going to get an answer, a response. They too will be given knowledge and a tool to use. Of course, knowledge is neutral. The tempter, the devil, is the one that says, "I can give you this, and now you can have power over others." Where in the light, it says, "I can give you this knowledge, and you can help save others." Your choice. Knowledge is knowledge.
 
 [01:24:35] Art Bell:  
-It always is your choice, right? Free will, that old free will thing, yeah. And that is
+It always is your choice, right? Free will, that old free will thing, yeah.
 
 [01:24:40] Evelyn Paglini:  
-Why we must keep our spirit.
+And that is why we must keep our spirit.
 
 [01:24:42] Art Bell:  
 But you do acknowledge, though, that those who call on the other guy can get power.
