@@ -732,7 +732,7 @@ Hi, Art.
 Hi.
 
 [00:46:47] Caller 10 (David) (recording):  
-Hi, it's David sitting in a control room in wonderful Upland, California, listening to you on 640 AM talk radio. More talk than human containers were able to have in one evening.
+Hi, it's David sitting in a control room in wonderful Upland, California, listening to you on 640 AM talk radio. More talk than human containers allowed to have in one evening.
 
 [00:46:56] Art Bell (recording):  
 Okay.
