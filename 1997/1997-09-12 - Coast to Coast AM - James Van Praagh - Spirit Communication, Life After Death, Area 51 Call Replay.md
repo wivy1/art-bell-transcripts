@@ -1289,7 +1289,7 @@ All right.
 [01:31:10] Caller 3 (Pat):  
 And I'm really shocked I got through. I've been trying to contact James.
 
-[01:31:15] Art Bell:  
+[01:31:15] James Van Praagh:  
 Well, if you died, it probably would have been easier to contact me than to be living.
 
 [01:31:19] Caller 3 (Pat):  
