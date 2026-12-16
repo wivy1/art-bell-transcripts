@@ -669,7 +669,7 @@ If we're all related. Mm-hmm. And again, I don't see a theological problem with 
 Hold on now, hold on, you guys, one at a time.
 
 [01:30:35] Michael Heiser (recording):  
-Okay. If we're all related, then that speaks to common origin, which I don't in a theistic model, and again, theologians have been here and done that, in a theistic model, that's what you would expect. You would expect God to have created both, and you would expect there to be similarity. You would expect there to be relationship. You know, the using the family metaphor. Again, you know, this is nothing new in the realm of theology, but the jump that's being made is the displacement of a common creator for both, in sort of from like an umbrella creation to a sort of lineal. I create you, then you create something else, and then he creates something else. That's where the logical disconnect is.
+Okay. If we're all related, then that speaks to common origin, which in a theistic model, and again, theologians have been here and done that, in a theistic model, that's what you would expect. You would expect God to have created both, and you would expect there to be similarity. You would expect there to be relationship. You know, the using the family metaphor. Again, you know, this is nothing new in the realm of theology, but the jump that's being made is the displacement of a common creator for both, in sort of from like an umbrella creation to a sort of lineal. I create you, then you create something else, and then he creates something else. That's where the logical disconnect is.
 
 [01:31:21] Art Bell (recording):  
 Okay, well, I'm but here's see where I've got a problem. If there's a relationship, then what about that whole big important part of Genesis, where you know the world got created and then man, then Adam and Eve, and then all the you know it's so specific in the way it all occurred that if it turns out we were seeded from Mars, that's a really big problem.
@@ -1431,10 +1431,10 @@ It means that we
 We both descended from the same creator.
 
 [02:15:56] Art Bell (recording):  
-No, not necessarily. What it means is that we came from Mars. We came from Mars. Mars was dying
+No, not necessarily. What it means is that we came from Mars. We came from Mars. Mars was dying somehow.
 
 [02:16:04] Michael Heiser (recording):  
-Somehow. You haven't answered the question of how we came from Mars.
+You haven't answered the question of how we came from Mars.
 
 [02:16:10] Richard C. Hoagland (recording):  
 Now all you've done with that question, all you've done with that question, is to move the who is the human species back one planet. It's the same question, the mechanism, which has historically been with us. It's just been moved one planet over.
