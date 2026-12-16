@@ -359,7 +359,13 @@ Hi, and Grandfather One and Two, in Phoenix, Arizona, and here is going to be, I
 [Speaking Hopi]
 
 [01:06:00] Grandfather 2:  
-The story about that is that we did we do know that we did have a brother who was set out, and he is out there, and with that brother and from the society of the One Horn Clan, they made a pact that that that the from the One Horn Clan and the society and brother had made that like a it's a law that of the pure purifying time would come and you know this was already done it was like a it had been already been done you know organized and it was you know established like a contract and that there the stories that there will be come a time that. Whoever is going to come and you know to what to purify the people and the I'm having a hard time here. The
+The story about that is that we did we do know that we did have a brother who was set out, and he is out there, and with that brother and from the society of the One Horn Clan, they made a pact that that that the from the One Horn Clan and the society and brother had made that like a it's a law that of the pure purifying time would come and you know this was already done it was like a it had been already been done you know organized and it was you know established.
+
+[01:07:10] Robert Ghost Wolf:  
+Like a contract.
+
+[01:07:12] Grandfather 2:  
+And that there the stories that there will be come a time that. Whoever is going to come and you know to what to purify the people and the I'm having a hard time here. The
 
 [01:08:01] Art Bell:  
 I understand it is hard to translate this.
