@@ -2114,16 +2114,19 @@ Yeah,
 That's all I'll say about it. It's horribly clear and horribly direct.
 
 [02:29:09] Brendan Cook:  
-I would say it's probably the fifth or sixth
+I would say it's probably the fifth or sixth voice that we have been told to get out.
 
 [02:29:13] Jimmy Chunga:  
-Voice that we have been told to get out. It happens, but imagine how many times Art you've left a building, and that has happened behind you, and have no idea. Yeah,
+It happens, but imagine how many times Art you've left a building, and that has happened behind you, and have no idea.
+
+[02:29:27] Brendan Cook:  
+Yeah.
 
 [02:29:28] Art Bell:  
 Of course.
 
 [02:29:29] Jimmy Chunga:  
-Or anyone else, you know, as you're driving across the country or whatever. How many?
+Or anyone else, you know, as you're driving across the country or whatever. How many times?
 
 [02:29:33] Art Bell:  
 I can only imagine the expression on Brendan's face when he found that later, much later.
