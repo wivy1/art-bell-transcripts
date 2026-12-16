@@ -941,10 +941,10 @@ Well, a lot of fundamentalists believe that.
 Yeah. Yeah, they existed about six thousand years ago. Is that fair or not?
 
 [01:10:34] Art Bell:  
-Well, it's we
+Well, it's
 
 [01:10:35] Caller 1:  
-Don't really know for sure, but
+We don't really know for sure, but
 
 [01:10:37] Art Bell:  
 It's what some fundamentalists believe.
