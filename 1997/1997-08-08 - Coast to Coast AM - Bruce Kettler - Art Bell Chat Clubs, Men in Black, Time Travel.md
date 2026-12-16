@@ -62,8 +62,17 @@ So I therefore restrict my normal first-time caller line, and I hereby make it a
 [00:11:32] Art Bell:  
 About two months ago, it was two months ago. CNN was here, and one night we did a show, or at least a portion of a show. Now it was pretty much a whole show, actually, on why people No longer trust their own government. It's a very, very serious and profoundly serious situation. And CNN was here filming, and they are taking parts of that. And I don't know what parts because you never, never, never know what television is going to do. I mean, they go away with hours of film and they reduce it down to minutes of film that consists of what they want. But we'll find out. It is on WTBS, and it conflicts with Dreamland. I can't believe that it conflicts with Dreamland. So I'm going to be seven o'clock Pacific time, 10 o'clock Eastern time. I will be on WTBS. The program is called Topics, and I don't know how much or how little they're going to use of what we did. If you were a caller, you might even hear yourself. It will be repeated at 11:50 p.m. Pacific time, or 8:50 in the East. No, the other way around, 2:50. So I would think the time to grab it for most of you would be, gee, an hour into Dreamland, 7 o'clock. And I will try and remind you of that as the night goes on. Check your TV guides for TBS. TBS, Mr. Ted Turner's broadcasting station, the Superstation, and I'm going to be surprised because I have no idea. I haven't seen it, and I don't know what they have done. But we'll find out. Seven o'clock Pacific. That means it's on opposite 60 Minutes and Dreamland. West of the Rockies, you're on the air.
 
-[00:13:54] Caller 1:  
-Hi. Hi. I'm calling from Laramie, Wyoming, which is right on top of the Rockies. Yes, indeed. Have you heard the latest hot air about UFOs from the CIA?
+[00:13:54] Art Bell:  
+Hi.
+
+[00:13:55] Caller 1:  
+Hi. I'm calling from Laramie, Wyoming, which is right on top of the Rockies.
+
+[00:14:02] Art Bell:  
+Yes, indeed.
+
+[00:14:04] Caller 1:  
+Have you heard the latest hot air about UFOs from the CIA?
 
 [00:14:09] Art Bell:  
 Oh yeah, sure. The CIA has said that during the 50s and 60s, roughly half at least of the sightings were due to U2s and a black Blackbird aircraft. Yes, I've heard it.
@@ -75,7 +84,7 @@ Yeah, I heard that and sort of chuckled.
 I'm not really impressed.
 
 [00:14:27] Caller 1:  
-And also, I wanted to let you and Linda Hound, know. Here at the University of Wyoming in June, the university reserves a whole week, sometimes two, on the study of UFOs and brings experts in.
+And also, I wanted to let you and Linda Howe know. Here at the University of Wyoming in June, the university reserves a whole week, sometimes two, on the study of UFOs and brings experts in.
 
 [00:14:42] Art Bell:  
 Well, that's interesting to hear about it at that kind of level.
