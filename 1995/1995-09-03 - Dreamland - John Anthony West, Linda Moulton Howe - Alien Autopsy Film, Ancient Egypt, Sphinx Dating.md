@@ -645,7 +645,7 @@ Yeah, that that you know as I said, I mean it it it it is it is in my in my unde
 But it has this profound effect. And when you go into that King's Chamber or any of the other chambers, and go quiet, you get into a meditative state. You can't do it when there's a whole bunch of people around. It's like listening to Bach when you're in the middle of the Super Bowl. When you go in there and you really listen, you get hit with something inexplicable, and almost everybody gets hit. I think the only way you don't get hit is if you're dead inside. If you're really dead, you probably do get hit. I think that's how what they were used for. But so yes, they're instruments, whether or not they're you know in the sense of our radio transmitter or something like that. Who knows? But they they certainly served some some kind of incredible technological function that we don't really understand. That we're just beginning to understand.
 
 [01:15:28] Art Bell:  
-All right, John, hold it right there. Now to my guest. We've only got about a minute before the bottom of the hour, so a quick question from somewhere out east to the Rockies. Where are you, sir?
+All right, John, hold it right there. Now to my guest. We've only got about a minute before the bottom of the hour, so a quick question from somewhere out east of the Rockies. Where are you, sir?
 
 [01:15:46] Caller 5 (Transformer):  
 Ah, yes, I'm in Montana.
