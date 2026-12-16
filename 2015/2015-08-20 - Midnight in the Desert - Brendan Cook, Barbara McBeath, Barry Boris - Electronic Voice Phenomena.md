@@ -111,7 +111,7 @@ No, demons are a whole different ball game.
 And one, I take it you care not to play.
 
 [00:08:49] Barbara McBeath:  
-No, I. You know why invite that kind of thing into your life? But ghosts are experienced by many people, sometimes over hundreds of years, and so, and they, they're very subtle. In fact, a lot of their activity you've got to watch for it; it can be missed.
+No, I. You know why invite that kind of thing into your life? But ghosts are experienced by many people, sometimes over hundreds of years, and so, and they're very subtle. In fact, a lot of their activity you've got to watch for it; it can be missed.
 
 [00:09:16] Art Bell:  
 What, in your view, or would you even like to take a guess? Either one of you causes what was a human being instead of going on to wherever it is we're supposed to go to become a ghost?
@@ -411,7 +411,7 @@ All right, this is all. I'm hearing this for the first time tonight, and it shou
 Oh yeah, absolutely. I mean,
 
 [00:22:04] Art Bell:  
-It just hit me. Just hit me when you said it. So that's we never brought this up before. This is brand new, everybody. So you can use your cell phone for EVPs. Oh wow, this is cool. This is Midnight in the Desert.
+It just hit me when you said it. So that's we never brought this up before. This is brand new, everybody. So you can use your cell phone for EVPs. Oh wow, this is cool. This is Midnight in the Desert.
 
 [00:22:23] Leo Ashcraft:  
 Dark Matter News. I'm Leo Ashcraft. A man was recording with his cell phone when lightning struck a Delta Air Lines plane, while it sat on the runway, the aircraft was awaiting clearance for takeoff. YouTube user Jack Perkins wasn't able to board his flight Tuesday because of horrible weather moving through the Hartsfield-Jackson Atlanta International Airport area. His intention was to share footage of the weather with his wife while waiting and recording. Jack captured a direct lightning strike on a 737. As incredible as the footage is, Delta spokesman Morgan Durrant said that the aircraft design allows lightning bolts to be safely directed. Fuselage structure and industrial grade insulation acts as a super conductive lightning rod that rechannels lightning around and away from customers and crew and out into the ground via the landing gear. Wow! You've got to take a look at this photo and the video at `darkmatternews.com`. Well, there's a home up for sale in Perryopolis, Pennsylvania. You could celebrate your purchase at this lovely four-bedroom Victorian with some fava beans and maybe a nice Chianti. The house that was used as the home of a psychotic killer, Buffalo Bill, in the 1991 film The Silence of the Lambs, is up for sale.
