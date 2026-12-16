@@ -632,7 +632,7 @@ Well, that's what Max Planck said, and he was probably right. You know, the olde
 I guess. All right. Are there any efforts underway to use psi to develop mind-activated technologies?
 
 [01:31:09] Dean Radin:  
-Well, so this is one way of that will finesse the scientific controversy. If somebody comes up with a gizmo and that you can control with your mind, then the game is over as far as people accepting this. And five years ago, there was nobody who was interested in this. I had been writing about this for many years and anticipating that someone would be doing it. We now have something like three patents and maybe a half a dozen patents pending, all having to do with the use of the mind in operating equipment.
+Well, so this is one way that will finesse the scientific controversy. If somebody comes up with a gizmo that you can control with your mind, then the game is over as far as people accepting this. And five years ago, there was nobody who was interested in this. I had been writing about this for many years and anticipating that someone would be doing it. We now have something like three patents and maybe a half a dozen patents pending, all having to do with the use of the mind in operating equipment.
 
 [01:31:48] Art Bell:  
 Dean, how do you get a patent like that rammed through? I mean, you know, they're on the edge of not being able to understand a lot of technological mainstream stuff now that's presented to them. I can only imagine walking into a patent office trying to talk to them about what you're trying to talk to them about.
