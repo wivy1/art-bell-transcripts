@@ -2417,13 +2417,16 @@ Okay, great. And I wanted to ask you, do pictures from newspapers turn out on fa
 Hardly ever. Okay. If you if you know what you're doing, and you go, you put it in light mode for transmit. You've got a real good chance. But if you let it go normally through, you generally get a black blob.
 
 [02:51:09] Caller 41:  
-Oh, okay. I wanted to just make one comment. I sure hope they use primer paint on the Space Needle. Would that be a good idea? You don't have to have the show done and make
+Oh, okay. I wanted to just make one comment. I sure hope they use primer paint on the Space Needle. Would that be a good idea? You know, after the show is done, then you'll make-
 
 [02:51:23] Art Bell:  
 Yeah yeah
 
+[02:51:25] Caller 41:  
+it back to normal.
+
 [02:51:25] Art Bell:  
-It back normal. No, you're absolutely right. Well, I, oh, you know what's funny? We were talking about the space needle and the company, the company that did this, put Wheel of Fortune on the Space Needle. They sent me a fax, and they said, "Yes, we did it, and it'll be undone here in a day or two, and then done into something else." So occasionally, I guess they just, you know, they do that with the space needle up there. They just sort of decorated one way or the other. And I, I don't know. I sort of thought of it as space needle sacrilege, but you know, it's Seattle, so I guess as long as it doesn't bother the people of Seattle, it should not bother me. It just, I don't know. I don't. They had everything but Vanna twirling on top. East of the Rockies, you're on the air. Hello.
+No, you're absolutely right. Well, I, oh, you know what's funny? We were talking about the space needle and the company, the company that did this, put Wheel of Fortune on the Space Needle. They sent me a fax, and they said, "Yes, we did it, and it'll be undone here in a day or two, and then done into something else." So occasionally, I guess they just, you know, they do that with the space needle up there. They just sort of decorated one way or the other. And I, I don't know. I sort of thought of it as space needle sacrilege, but you know, it's Seattle, so I guess as long as it doesn't bother the people of Seattle, it should not bother me. It just, I don't know. I don't. They had everything but Vanna twirling on top. East of the Rockies, you're on the air. Hello.
 
 [02:52:21] Caller 42 (Robert):  
 Hey, Art. This is Robert, murder capital of the world, New Orleans.
