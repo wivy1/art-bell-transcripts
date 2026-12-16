@@ -847,10 +847,10 @@ When I was doing research for my dissertation in Jim and Coral Lorenzen's APRO h
 So yeah, I get it. So you're still guessing around the '20s or the '30s, early 1900s.
 
 [01:46:39] David Jacobs:  
-And well, this event took place in 1917, and the guy who wrote just said he just thought that they'd like to know this was in the
+And well, this event took place in 1917, and the guy who wrote just said he just thought that they'd like to know this was in the early 1900s.
 
 [01:46:47] Art Bell:  
-Early 1900s, early 1900s.
+Early 1900s.
 
 [01:46:50] David Jacobs:  
 And then I met people who had a family history. Three generations of abductees were standing in front of me, is what it boiled down to, at a conference I was at, and they talked about their great-grandfather who had this unusual experience. It was a family story. He in some way found himself in a dark area, a cave. They thought, and so he ran out, and then he quote fainted in a field, and when he woke up, there was a giant rabbit staring into his eyes. And this is a family story. And then there was the 1896, 1897 mystery airship wave, which is somewhat correlated to that too. So that's why I say with not much certainty, but a little bit, we could say it might go back to the late 19th century, last quarter of the 19th century, and with more certainty to the teens, and with a lot more certainty to the '20s and '30s, and obviously to the '40s when everybody was starting to see UFOs all over the place. But and you have to remember though that the UFOs are basically their workshops; they're carrying aliens who are doing their work. It's- We used to think that they're visiting, that they're.
