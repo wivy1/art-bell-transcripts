@@ -1651,7 +1651,7 @@ About UFOs. Okay.
 Absolutely. Yeah. Go. Go. We don't have much time. Go. Read.
 
 [03:24:21] James Fox:  
-Yeah, I'm going to go as quickly as I can. I wasn't ready to share this with people until fairly recently, but I'm going to do it right now. And I just have to find it. Give me one second. I promise you, I'll get it there. This here it goes. This was a letter that he wrote Larry King about watching my film. I Know What I Saw. That's on the History Channel every now and again, and he said, "Dear Larry, with great curiosity, I watched the documentary you sent over and found it very compelling. Personally, I would like to think that we are not alone. And even though I have devoted a generous percentage of my movies to extraterrestrial related themes, I for one have never seen a UFO. That's so unfair! Exclamation point. I hope you will continue to pursue this topic on your program, and that someday our government will offer a total disclosure about what they know about unidentified flying objects and their true and natural origins. All my best."
+Yeah, I'm going to go as quickly as I can. I wasn't ready to share this with people until fairly recently, but I'm going to do it right now. And I just have to find it. Give me one second. I promise you, I'll get it there. This here it goes. This was a letter that he wrote Larry King about watching my film, *I Know What I Saw*, that's on the History Channel every now and again, and he said, "Dear Larry, with great curiosity, I watched the documentary you sent over and found it very compelling. Personally, I would like to think that we are not alone. And even though I have devoted a generous percentage of my movies to extraterrestrial related themes, I for one have never seen a UFO. That's so unfair! Exclamation point. I hope you will continue to pursue this topic on your program, and that someday our government will offer a total disclosure about what they know about unidentified flying objects and their true and natural origins. All my best."
 
 [03:25:24] Art Bell:  
 Steven Spielberg.
@@ -1699,7 +1699,10 @@ Okay, fine. So three monkeys. It's three monkeys and a negative lady. Tell Bob I
 Okay, plugged it is, James.
 
 [03:27:11] James Fox:  
-Hey, thank you so much for having me, Art. Welcome back. And if anybody out there has any evidence they'd like to share or discuss any cases, modern day cases, `701themovie.com`. It's been an honor. It's been an honor, Art. Thank you so much for having me on here.
+Hey, thank you so much for having me, Art. Welcome back. And if anybody out there has any evidence they'd like to share or discuss any cases, modern day cases, `701themovie.com`.
+
+[03:27:20] Tobias McGriff:  
+It's been an honor. It's been an honor, Art. Thank you so much for having me on here.
 
 [03:27:24] Art Bell:  
 It has been an honor indeed, and we'll do it again. So three monkeys and a negative lady say good night. See you all. See you later. Bye. Oh God, that was great. That wasn't Edna, was it? That's it, everybody. Have a grand night. We'll do this again tomorrow. It is Dark Matter in the nighttime, raging through the night. Good night, all.
