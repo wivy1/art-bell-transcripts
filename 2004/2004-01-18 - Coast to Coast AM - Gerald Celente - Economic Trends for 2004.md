@@ -1478,7 +1478,7 @@ You remember that?
 I do.
 
 [01:58:27] Gerald Celente:  
-Yes. And I said, you know, I get bleeped off the air if I said what I said out loud to myself.
+Yes. And I said, you know, I'd get bleeped off the air if I said what I said out loud to myself.
 
 [01:58:33] Art Bell:  
 Please don't.
