@@ -1869,7 +1869,7 @@ The alien. I've actually seen an alien like that, but it was actually in a dream
 Well, if I were you, I would seek out a clinical hypnotist and try and find out whether you actually dreamt that, or whether perhaps you had an experience that can only be accounted for through regressive hypnosis, sir. Thank you. That's from Western Australia, and I guess I had to give that number. I always forget to do it, don't I? You can reach us internationally, toll-free. The number is 800-893-0903. That's 800-893-0903. East of the Rockies, you're on the air.
 
 [02:17:26] Caller 5:  
-Yes, R K R N nine two zero Arkansas.
+Yes, KARN nine two zero Arkansas.
 
 [02:17:30] Art Bell:  
 Yes, sir.
