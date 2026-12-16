@@ -250,7 +250,7 @@ How is this going to happen?
 Well, I think that the markets are going to finally realize that a lot of the price right now is based on fear and fear only, and China's growth and India's growth, although.
 
 [00:19:27] Art Bell:  
-Well, that's what I would have said. China and India's growth. I mean, after all, oil is bought on a spot market. Some of it driven by fear. I'll give you that, but usually it settles back down to reality. So you're saying reality is way down around fifty bucks a barrel.
+Well, that's what I would have said. China and India's growth. I mean, after all, oil is bought on a spot market. Some of it driven by fear. I'll give you that, but usually it settles back down to reality. So you're saying reality is way down around $50 a barrel.
 
 [00:19:42] Caller 5 (Chris):  
 And the Chinese India's growth will be will still be considered a major factor, but that has been a feeding frenzy that has been overbought, and I truly believe that there'll be perhaps a couple of hints of some more major finds as well.
@@ -2697,7 +2697,7 @@ Of the U.S. dollar today.
 Wow!
 
 [02:23:50] Caller 55 (Jeff):  
-And I can tell you in one second here. I'm just looking at my. It is. Let's see. The U.S. dollar is worth almost ninety-eight cents now to the Canadian dollar. So the Canadian dollars were two cents more than the U.S. dollar.
+And I can tell you in one second here. I'm just looking at my. It is. Let's see. The U.S. dollar is worth almost 98 cents now to the Canadian dollar. So the Canadian dollars were two cents more than the U.S. dollar.
 
 [02:24:07] Art Bell:  
 Good Lord!
