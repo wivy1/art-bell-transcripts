@@ -452,7 +452,7 @@ Just a little longer?
 Probably maybe ten more minutes. I really don't. I it's conspiracy. Conspiracy. I really don't like this.
 
 [00:19:29] Art Bell:  
-All right, all right, all right, all right. Give me ten minutes. I'm happy, Lavater. Stand by, in this dimension. I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial. Can you imagine another time? Maybe another dimension, another world, another way things worked out in time. Really, really interesting stuff. Anyway, we're going to get back to our dimensional traveler in a moment. Thank you for waiting, caller. Is there a big? I mean, isn't dimensional travel a a type of time travel?
+All right, all right, all right, all right. Give me ten minutes. I'll be happy with that. Stand by, in this dimension. I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial. Can you imagine another time? Maybe another dimension, another world, another way things worked out in time. Really, really interesting stuff. Anyway, we're going to get back to our dimensional traveler in a moment. Thank you for waiting, caller. Is there a big? I mean, isn't dimensional travel a a type of time travel?
 
 [00:20:30] Caller 2 (Robert):  
 Not as far as our scientists can tell, no, not really. What happens is, I guess there are time is same. When I go back to my dimension, it's the same time as it is here.
@@ -703,10 +703,10 @@ Yeah. Hi, Art. Hello. I've been doing some dimensional traveling.
 Yourself?
 
 [00:29:08] Caller 5:  
-Huh. Yeah. So again,
+Huh. Yeah.
 
 [00:29:10] Art Bell:  
-Well, okay, then let me ask you like I did the first caller, who apparently had a prepaid phone card that ran out. Is is time linear in every dimension, as he suggested?
+So again, well, okay, then let me ask you like I did the first caller, who apparently had a prepaid phone card that ran out. Is is time linear in every dimension, as he suggested?
 
 [00:29:23] Caller 5:  
 Yeah, it is.
@@ -733,10 +733,10 @@ And it didn't match.
 Oh, brother! So in other words, you're saying you were tossed here by mistake?
 
 [00:29:56] Caller 5:  
-Well, we found out that there are so many multiple dimensions. It's almost impossible to get back to your own. You can get back to a similar one, but getting back to
+Well, we found out that there are so many multiple dimensions. It's almost impossible to get back to your own. You can get back to a similar one.
 
 [00:30:08] Art Bell:  
-Precisely where you were is almost not possible. So it's like you're stuck here. Then
+But getting back to precisely where you were is almost not possible. So it's like you're stuck here then.
 
 [00:30:12] Caller 5:  
 Very difficult.
