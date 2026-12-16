@@ -2060,7 +2060,7 @@ Between consciousness and matter.
 Oh, matter.
 
 [02:14:30] Dean Radin:  
-Yeah. I mean, it's a mind-matter interaction experiment.
+Yeah. I mean, it's a mind-matter interaction experiment on a large scale.
 
 [02:14:33] Caller 19 (John):  
 Okay. So, what now? What is the exact relationship between the number generators and the matter, or excuse me, the consciousness, the realm of consciousness?
