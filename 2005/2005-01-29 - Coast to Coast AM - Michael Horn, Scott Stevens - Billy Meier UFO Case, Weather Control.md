@@ -2509,8 +2509,8 @@ And so here we are. It's operational. We've got examples of it. The weather engi
 [02:44:32] Art Bell:  
 All right, you're on the air with Scott Stevens. Good morning.
 
-[02:44:36] Caller 10 (Jermaine):  
-Hello, there was that. This is Jermaine here in the Sunshine Coast in British Columbia. All right?
+[02:44:36] Caller 10 (Tremein):  
+Hello, there was that. This is Tremein here in the Sunshine Coast in British Columbia. All right?
 
 [02:44:41] Art Bell:  
 Yes.
@@ -2518,13 +2518,13 @@ Yes.
 [02:44:41] Scott Stevens:  
 Right.
 
-[02:44:41] Caller 10 (Jermaine):  
+[02:44:41] Caller 10 (Tremein):  
 Yeah. There was a question. Few calls back regarding the power. I'm surprised you didn't bring up HAARP at a billion watts at least.
 
 [02:44:49] Art Bell:  
 Well, of course, sir. We did bring up HAARP earlier in the program. You may have missed it.
 
-[02:44:54] Caller 10 (Jermaine):  
+[02:44:54] Caller 10 (Tremein):  
 No, well, no. I mean, you know, you had that call regarding the. You know, you were saying the energy had to come from outer space.
 
 [02:44:59] Art Bell:  
