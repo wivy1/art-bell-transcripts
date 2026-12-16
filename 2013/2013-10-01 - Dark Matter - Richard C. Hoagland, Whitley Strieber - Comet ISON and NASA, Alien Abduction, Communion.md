@@ -2061,7 +2061,7 @@ Everyone wants to make movies that feel like the real thing, but actually are fi
 But is there anything? And we've got very little time. But you know, I want to ask if there's anything you wanted to get in tonight that you didn't, or anything you want to add, or websites you want to plug, or books.
 
 [03:24:56] Whitley Strieber:  
-Yeah, I want to plug my my website, `unknowncountry.com`. It's among the coolest websites in the world. It has filled with all kinds of marvelously well done stories about all manner of edge subjects, and it's very credible. It was created by Ann Strieber, and she and Carrie Beeson are now the two news people. I'm on it a lot. My radio program Dreamland is on it. Your radio program originally, and
+Yeah, I want to plug my my website, `unknowncountry.com`. It's among the coolest websites in the world. It has filled with all kinds of marvelously well done stories about all manner of edge subjects, and it's very credible. It was created by Anne Strieber, and she and Carrie Beeson are now the two news people. I'm on it a lot. My radio program Dreamland is on it. Your radio program originally, and
 
 [03:25:27] Art Bell:  
 Well, yours now.
