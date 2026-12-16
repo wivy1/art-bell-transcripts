@@ -1289,10 +1289,10 @@ And so when the opportunity came to put together the psychics that went in and i
 Yeah, but there was obviously a lot wrong to fix, and that's what I want to know about. I mean, what the hell happened in that house to even bring the psychics on?
 
 [01:28:46] George Lutz:  
-What made us leave?
+What made us leave, in other words?
 
 [01:28:47] Art Bell:  
-In other words, well, or even to the point where the psychics came in. I mean, what began to happen in that house, George?
+Well, or even to the point where the psychics came in. I mean, what began to happen in that house, George?
 
 [01:28:54] George Lutz:  
 By the last week we were there, it was nightly occurrences of noises, the things like odors coming and going, or Kathy being touched from behind by some unseen person, or Missy talking to herself and asking questions like, telling us about her imaginary friend that wasn't so imaginary. It turns out,
