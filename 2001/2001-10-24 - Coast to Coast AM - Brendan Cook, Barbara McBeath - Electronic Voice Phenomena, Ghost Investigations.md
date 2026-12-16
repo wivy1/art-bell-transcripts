@@ -2164,8 +2164,11 @@ Yeah, like do you expect to record a child again?
 [01:59:36] Art Bell:  
 Right. Okay. Here it is, host.
 
+[01:59:39] Barbara McBeath (recording):  
+So I can't get a handle on why there's so many little children staying around.
+
 [01:59:39] EVP recording:  
-So I can't get a handle on why there's so many little children staying around. Yep. Do you expect to again?
+Yep. Do you expect to again?
 
 [01:59:55] Art Bell:  
 That's obviously an older man's voice.
