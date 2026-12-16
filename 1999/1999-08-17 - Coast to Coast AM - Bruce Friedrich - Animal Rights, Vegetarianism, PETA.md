@@ -1878,7 +1878,7 @@ Well, I'm all for working. This is where I'm in the center, and you're way out t
 It would be a huge step in the right direction, and that's where we spend the vast majority of our time and effort right now.
 
 [02:00:44] Art Bell:  
-But it wouldn't stop you.
+But it wouldn't stop you?
 
 [02:00:46] Bruce Friedrich:  
 No, we but we believe, and again, this goes back to the question of animal rights as opposed to animal welfare. We believe that animals are not here for human purposes. We believe that animals have interests in the same way that human beings have interests. But I'll tell you, the vast majority of our budget goes into trying to convince people to simply improve conditions for animals on farms, for animals who are raised for food, for animals who are raised for experimentation.
