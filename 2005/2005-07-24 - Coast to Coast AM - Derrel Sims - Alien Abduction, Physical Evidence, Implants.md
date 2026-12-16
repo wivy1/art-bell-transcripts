@@ -782,7 +782,7 @@ With an MRI, and they're sitting there stunned because it can't be there because
 Yeah.
 
 [00:55:56] Derrel Sims:  
-Obviously. And I said, " Well, what I don't have on there, and I didn't tell anybody in great detail, is the tales of what happened to me." And I only did that after he had revealed me what had happened to him.
+Obviously. And I said, " Well, what I don't have on there, and I didn't tell anybody in great detail, is the details of what happened to me." And I only did that after he had revealed to me what had happened to him.
 
 [00:56:07] Art Bell:  
 Right.
