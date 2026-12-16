@@ -1499,10 +1499,10 @@ I, when I was initially sitting there, I was in awe of what was over there. I, y
 Right.
 
 [01:56:50] Steve Goodbread:  
-And I was, you know, I was just as much in awe as everybody else. I was kind of peeking over there, trying to figure out what it was, and you know, I guess if I would have thought about it being somebody over there trying to play a prank, I might have tried to get over there and stop it, you know, because I'm not-I don't want my tour operation to get into any type of deal like that. Nor do I want anybody else down there playing jokes on us that are going down there. But now, my intuition was that it was real. Okay. Whatever it was.
+And I was, you know, I was just as much in awe as everybody else. I was kind of peeking over there, trying to figure out what it was, and you know, I guess if I would have thought about it being somebody over there trying to play a prank, I might have tried to get over there and stop it, you know, because I'm not-I don't want my tour operation to get into any type of deal like that. Nor do I want anybody else down there playing jokes on us that are going down there. But now, my intuition was that it was real.
 
 [01:57:18] Linda Moulton Howe:  
-Another tour guide, Dow Rowland of Everglade Day Safari, had four adults and two boys in his van when they saw a primate creature three times. Dow Rowland,
+Okay. Whatever it was. Another tour guide, Dow Rowland of Everglade Day Safari, had four adults and two boys in his van when they saw a primate creature three times. Dow Rowland,
 
 [01:57:30] Dow Rowland:  
 Eight-year-old shouts, " Bigfoot! Bigfoot!" I guess he'd seen on TV or something. Anyhow, we turned and looked in the direction he was looking, and about a hundred yards up the road, at the edge of the brush, out near outside next to the road was Bigfoot, and that's what it looked like.
