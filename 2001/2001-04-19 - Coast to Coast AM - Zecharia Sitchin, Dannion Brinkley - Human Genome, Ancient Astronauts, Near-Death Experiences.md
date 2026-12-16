@@ -2330,9 +2330,12 @@ Well, I'm disabled. I don't have the money to. I'm supposed to build a spiritual
 Dislike me, doesn't it? I was dead, completely paralyzed, and I had to build a spiritual retreat. Did you have a near death experience?
 
 [02:44:59] Caller 4:  
-Very similar. I had an enlightenment experience on November. Don't you just hate how they do that to us?
+Very similar. I had an enlightenment experience on November 20th.
 
-[02:45:07] Dannion Brinkley:  
+[02:45:03] Dannion Brinkley:  
+Don't you just hate how they do that to us?
+
+[02:45:07] Caller 4:  
 Don't you just hate it?
 
 [02:45:08] Caller 4:  
