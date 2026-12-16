@@ -2011,7 +2011,7 @@ Yeah, I have a prediction for the year 2004.
 Do you? Where are you?
 
 [01:40:24] Caller 28 (Michael):  
-I'm in the old California.
+I'm in Indio, California.
 
 [01:40:25] Art Bell:  
 All right. What do you think will happen this coming year?
