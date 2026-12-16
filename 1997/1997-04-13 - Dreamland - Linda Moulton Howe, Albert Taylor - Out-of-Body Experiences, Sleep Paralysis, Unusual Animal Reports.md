@@ -507,7 +507,7 @@ People who possess guns should be subjected to at least as much investigation, r
 [00:55:19] Unknown Speaker 1:  
 As far as non-violent crime that affects taxpayers, tomorrow the Attorney General is to say whether she'll appoint an independent investigator on campaign fundraising. A 21-year-old man has skillfully beaten all competitors, won big money and made history in Augusta, Georgia. Tiger Woods becomes the youngest and first Asian American and first African American to win a major golf tournament, the Masters. Woods tells CBS Sports black golfers like Lee Elders were on his mind.
 
-[00:55:43] Unknown Speaker 12:  
+[00:55:43] Unknown Speaker 12 (recording):  
 I was thinking about my family and what they've done for me and for the game of golf. And as coming up eighteen, I said a little prayer, said thanks, thanks to those guys.
 
 [00:55:53] Unknown Speaker 1:  
@@ -1276,7 +1276,7 @@ From ABC News.
 [01:52:06] Joe Vaughn:  
 I'm Joe Vaughn. To the gallery of American folk heroes, bigger than life figures like Pecos Bill, John Henry, and Paul Bunyan, you can add the smiling image of Tiger Woods. In his first appearance as a pro in the biggest of the major golf tournaments, the Masters, the 21 year old took on the world's top golfers in Augusta and beat them with a record breaking performance. He led by a record nine strokes going into Sunday's final round and won by twelve.
 
-[01:52:32] Tiger Woods:  
+[01:52:32] Tiger Woods (recording):  
 Today, my my whole mindset was never make a bogey. If I didn't make a bogey, they would have to play a great round or to beat me. And with that in mind, I'd stick to my guns, birdie the par fives, and then hopefully just make the putts when I need to for par.
 
 [01:52:46] Joe Vaughn:  
