@@ -2086,10 +2086,10 @@ It was very interesting.
 All right.
 
 [02:43:05] Caller 27 (Jack):  
-Well, I wish I had a computer, and it's like I like listening to you. You incite me a lot, and everything, but it
+Well, I wish I had a computer, and it's like I like listening to you. You incite me a lot, and everything, but-
 
 [02:43:10] Art Bell:  
-Will also be in our newsletter.
+It will also be in our newsletter.
 
 [02:43:12] Caller 27 (Jack):  
 Okay.
