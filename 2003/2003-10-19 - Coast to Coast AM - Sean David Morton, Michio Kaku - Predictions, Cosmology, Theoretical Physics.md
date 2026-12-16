@@ -344,7 +344,7 @@ Well, that's been, you know, my prediction from the get-go has been is that that
 So you see this recovery continuing through 2005.
 
 [00:39:40] Sean David Morton:  
-Yes, but it's going to be it's the last spurt. It's almost like a drug addict high, that because there's money being pumped into something, specifically, and I think it's one of the reasons why they're changing the money now to the peach twenty-dollar bills.
+Yes, but it's going to be it's the last spurt. It's almost like a drug addict high, that because there's money being pumped into something, specifically, and I think it's one of the reasons why they're changing the money now to the peach $20 bills.
 
 [00:39:55] Art Bell:  
 Oh, the new twenties.
@@ -362,7 +362,7 @@ You're going to see a hyperinflation of currency, by 2005, that is going to be c
 And of course, and out of curiosity, by its best moment in 2005, how high do you see it?
 
 [00:40:40] Sean David Morton:  
-I'll stick with my prediction that I've been making on the show from the beginning that I- that the low end by 2005, within about two years or so, I saw the market going to somewhere around 15,000 or so, between fourteen, just underneath 15,000. It's going to be the barrier, the same as 12,000 was, and at the high end.
+I'll stick with my prediction that I've been making on the show from the beginning that I- that the low end by 2005, within about two years or so, I saw the market going to somewhere around 15,000 or so, between 14,000 and just underneath 15,000. It's going to be the barrier, the same as 12,000 was, and at the high end.
 
 [00:40:59] Art Bell:  
 And will the Nasdaq track with it?
