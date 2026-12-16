@@ -296,7 +296,13 @@ Beautiful, beautiful.
 And so I'm looking at it that way. Yes, there are problems, but I'm not going to throw up my hands, and I don't think anybody else should. It's time to dig in, figure out how to deal with what's coming, and for God's sakes, quit saying it's not coming because it is.
 
 [00:38:36] Whitley Strieber:  
-Yeah, and and people say that because they think there's they think it's they they don't want to face it because they can't imagine what we might be able to do about it. I know, but boy, you know, take we we're taking the gloves off on global warming, and we will succeed because the despite the Chinese and the and the Indians, what we can do in the West is to we can we are the biggest emitters and so we can make the biggest dent and we can get it to the point where they have to come along
+Yeah, and and people say that because they think there's they think it's they they don't want to face it because they can't imagine what we might be able to do about it.
+
+[00:38:43] Art Bell:  
+I know.
+
+[00:38:44] Whitley Strieber:  
+But boy, you know, take we we're taking the gloves off on global warming, and we will succeed because the despite the Chinese and the and the Indians, what we can do in the West is to we can we are the biggest emitters and so we can make the biggest dent and we can get it to the point where they have to come along
 
 [00:39:08] Art Bell:  
 For another year or so. I understand China will pass us in about a year and and anyway, Whitley, I don't blame them. We industrialized, we made ourselves a good life. They're only trying to follow suit.
