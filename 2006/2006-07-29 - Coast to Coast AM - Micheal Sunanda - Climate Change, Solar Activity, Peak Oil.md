@@ -951,13 +951,13 @@ Hi, Art. How you doing?
 I'm doing well, indeed, sir.
 
 [02:02:46] Caller 15 (Will):  
-I'm Will, and I'm in Miami, and I'm very curious about that thing you were talking about earlier about Nelson Mandela. How you and very a bunch of your callers had thought that he had died. I'm curious because I the same thing happened to me with three other celebrities: Ricky Ricardo, Andre Segovia, and George C. Scott. Now, I actually saw it on a news report on television. Is that how you guys saw it?
+I'm Will, and I'm in Miami, and I'm very curious about that thing you were talking about earlier about Nelson Mandela. How you and very a bunch of your callers had thought that he had died. I'm curious because I the same thing happened to me with three other celebrities: Ricky Ricardo, Andrés Segovia, and George C. Scott. Now, I actually saw it on a news report on television. Is that how you guys saw it?
 
 [02:03:11] Art Bell:  
 I, you know what? I can't honestly tell you that I recall how I thought I knew that. It was probably from some report, or honest God, sir, I don't know. But here's here's what I think. I and this is a pretty wild stuff. But I think that occasionally there are little slips in time that as something becomes manipulated, and then and then people have vague memories of the way something was, except that it changed, and that's not a satisfactory way to answer your question. But something went back in time, or something affected the the time stream, and something changed, and then people remember something that actually in the present time line really did not happen. That's a confused way of trying to do you?
 
 [02:03:57] Caller 15 (Will):  
-Yeah, because I I saw news reports on all those three people that I told you about, and then a year or two later, Andrzej Segovia comes in concert to my town, and or I see another news report where the celebrity actually dies, and then it's confirmed. I'm talking about a span of like one or two years.
+Yeah, because I I saw news reports on all those three people that I told you about, and then a year or two later, Andrés Segovia comes in concert to my town, and or I see another news report where the celebrity actually dies, and then it's confirmed. I'm talking about a span of like one or two years.
 
 [02:04:18] Art Bell:  
 No, I know. I I know it.
