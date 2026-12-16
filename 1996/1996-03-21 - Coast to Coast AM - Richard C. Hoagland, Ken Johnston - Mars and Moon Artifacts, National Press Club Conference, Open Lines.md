@@ -390,11 +390,8 @@ Going to interject here.
 [00:36:44] Art Bell:  
 Sure,
 
-[00:36:45] Unknown Speaker 1:  
-That
-
 [00:36:46] Ken Johnston:  
-Was one of the questions a lot of people asked when they look at the pictures I had in my collection: is why is the sky absolutely totally black? And of course, the explanation I was given at the time was with all the brightness on the lunar surface and the the astronauts' white spacesuits that you had to step down the the focus on it, and not folks, but the
+That was one of the questions a lot of people asked when they look at the pictures I had in my collection: is why is the sky absolutely totally black? And of course, the explanation I was given at the time was with all the brightness on the lunar surface and the the astronauts' white spacesuits that you had to step down the the focus on it, and not the focus, but the
 
 [00:37:06] Art Bell:  
 f-stop,
@@ -466,7 +463,7 @@ No, and not even foreseen. Now here's where the hanky panky comes in. If we had 
 Right?
 
 [00:39:54] Richard C. Hoagland:  
-But the transparencies, it's my bet that we would have amazing detail in the sky you could look at by simply looking at a bright light. That these photographs were exposed to record the glittering glass domes and structures and and ruins that are sticking up above the horizon. That in fact that was why NASA went with a transparency film. That they had a special film built which had an ultraviolet sensitive layer that would record that information even better than conventional Ektachrome film. And that in the laboratory, by putting a filter in the optical enlarger, when you made your internegative, they could remove almost all trace of that offending detail. So, in essence, they had a almost foolproof scheme for taking pictures of real data on the moon and giving to the American people and the press and the world a false, distorted version of the moon that really is.
+But the transparencies, it's my bet that we would have amazing detail in the sky you could look at by simply looking at a bright light. That these photographs were exposed to record the glittering glass domes and structures and and ruins that are sticking up above the horizon. That in fact that was why NASA went with a transparency film. That they had a special film built which had an ultraviolet sensitive layer that would record that information even better than conventional Ektachrome X film. And that in the laboratory, by putting a filter in the optical enlarger, when you made your internegative, they could remove almost all trace of that offending detail. So, in essence, they had a almost foolproof scheme for taking pictures of real data on the moon and giving to the American people and the press and the world a false, distorted version of the moon that really is.
 
 [00:40:51] Art Bell:  
 All right. So, you had coverage by Telemundo worldwide.
@@ -907,7 +904,7 @@ You bet.
 Sara McClendon initially was not interested at all in coming. When my press people called her up, she says, " Mars, Mars. I don't know why I care about Mars. I care about people and stuff here on Earth." And she really was fighting. And and my press person put me on the phone on a conference call. In thirty seconds, Art, she agreed to come. She said, " This is the most important thing I can do." She came in a wheelchair this morning. She didn't wasn't feeling well. She was looking with an eagle eye at these pictures. She has now invited me to come back to Washington next week on the twenty seventh and present this data to her group of investigative reporters that she is schooling at the National Press Club, and she's even going to take me to dinner.
 
 [01:12:41] Art Bell:  
-Well, then maybe there has been something significant that
+Well, then maybe there has been something significant that has come from this.
 
 [01:12:45] Richard C. Hoagland:  
 There has been, and what I'm going to ask her to do is to basically, at the next press conference, put the question to Bill Clinton directly, Mr. President. Why don't you just open these files? You said in Belfast that the Air Force was telling you that UFOs don't exist, but you want to know. Here is data from a space program that you're now in charge of. It didn't happen on your watch.
@@ -1065,7 +1062,7 @@ All right, Ken. Any final words to everybody out there about your stepping forwa
 [01:20:25] Ken Johnston:  
 I guess I'd go back to the old adage.
 
-You know, the turtle has to stick his neck out if he's going to get anywhere. So it Kind of loans him out on the limb. I hope that somehow he'll come forward, and I know we're doing the right thing.
+You know, the turtle has to stick his neck out if he's going to get anywhere. So it's kind of lonesome out on the limb. I hope that someone else will come forward, and I know we're doing the right thing.
 
 [01:20:38] Art Bell:  
 Well, I I admire you both, Richard. I want to tell you I've got in my hands an Associated Press story that has now run on the wire. Guess where? In the Kickers section. As you might expect. So once again,
@@ -1083,7 +1080,7 @@ There were awful. There were it was it was it was a mob scene. There were, as I 
 Oh,
 
 [01:21:38] Richard C. Hoagland:  
-John Holliman is the science reporter, yes, space reporter for CNN.
+John Holliman is the science reporter, the space reporter for CNN.
 
 [01:21:42] Art Bell:  
 Yes, indeed.
@@ -1110,7 +1107,7 @@ So if people want to see this on CNN, you might just give John Holliman a call o
 Wonderful, Ken. You're a brave man, Richard. So are you. I want to thank you both for being here this morning.
 
 [01:23:08] Richard C. Hoagland:  
-We are too tired, man.
+We are two tired men.
 
 [01:23:09] Art Bell:  
 I know it's got to be what coming up on four o'clock in Washington,
