@@ -1056,7 +1056,7 @@ Yeah, Art. This is Stephen. I'm calling from Poughkeepsie, New York.
 Yes, sir.
 
 [02:13:22] Caller 19 (Stephen):  
-I wanted to talk to you about the future Fatima type miracle at Garabandal, Spain. The miracle will take place in either March, April, or May, on or between the eighth and the sixteenth. We do not know the year, but Conchita Gonzalez Kinni will announce the miracle eight days in advance. Padre Pio had had had a connection to the miracle.
+I wanted to talk to you about the future Fatima type miracle at Garabandal, Spain. The miracle will take place in either March, April, or May, on or between the eighth and the sixteenth. We do not know the year, but Conchita Gonzalez Keena will announce the miracle eight days in advance. Padre Pio had had had a connection to the miracle.
 
 [02:13:42] Art Bell:  
 Okay, hold it for a second. Just explain to me how you know this.
