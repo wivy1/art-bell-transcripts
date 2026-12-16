@@ -443,13 +443,13 @@ They laughed. Space tourism? Are you kidding? What are you talking about? I stud
 Sure.
 
 [00:52:59] David Livingston:  
-And he told me to call another professor at Golden Gate, Dr. Prudent, who's finance and marketing man. And upon Dr. Homan's recommendation, Dr. Prudent agreed to be on the committee. And he said, I don't know the first thing about space tourism, but it sounds interesting. So out of about 12 people altogether, I found two open-minded people willing to be on the committee that confessed they had no knowledge about it, never heard of it, never thought of it, but were willing to give me a chance. And then Dr. Lusignan from Stanford agreed to help me, and then he introduced me to some people at Boeing who eventually led me to Dr. Willenberg, who certainly was willing to join me. He's with Boeing Commercial Space Division in Southern California, and then I began the process of writing a proposal, which took me just about a year to do. So they kept extending me to do this.
+And he told me to call another professor at Golden Gate, Dr. Pruden, who's finance and marketing man. And upon Dr. Homan's recommendation, Dr. Pruden agreed to be on the committee. And he said, I don't know the first thing about space tourism, but it sounds interesting. So out of about 12 people altogether, I found two open-minded people willing to be on the committee that confessed they had no knowledge about it, never heard of it, never thought of it, but were willing to give me a chance. And then Dr. Lusignan from Stanford agreed to help me, and then he introduced me to some people at Boeing who eventually led me to Dr. Willenberg, who certainly was willing to join me. He's with Boeing Commercial Space Division in Southern California, and then I began the process of writing a proposal, which took me just about a year to do. So they kept extending me to do this.
 
 [00:53:51] Art Bell:  
 Uh huh.
 
 [00:53:52] David Livingston:  
-And at Golden Gate, I had to defend the proposal. I did not have to defend the dissertation when it was completed. And if the proposal were accepted, Then if the dissertation was ultimately accepted by my committee, then I had earned my degree. So, I had to defend the proposal. There were five or six professors there, including Dr. Holman, and I barely was accepted. I think I was accepted by just one vote. And
+And at Golden Gate, I had to defend the proposal. I did not have to defend the dissertation when it was completed. And if the proposal were accepted, Then if the dissertation was ultimately accepted by my committee, then I had earned my degree. So, I had to defend the proposal. There were five or six professors there, including Dr. Homan, and I barely was accepted. I think I was accepted by just one vote. And
 
 [00:54:18] Art Bell:  
 Well, how did you defend it?
