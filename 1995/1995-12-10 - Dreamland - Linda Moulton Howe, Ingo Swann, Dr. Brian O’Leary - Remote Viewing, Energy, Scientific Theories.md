@@ -273,28 +273,19 @@ Fascinating. that's a brave statement to make. A lot of people wouldn't make it.
 You know, obviously not. It's one of those situations. Art, you know, it's just like the UFO phenomenon itself. The more you look at it, the more you realize there's something to it, and most scientists, the people who call themselves scientists, are so smug as to sit in their armchairs and deny evidence that's very obvious.
 
 [00:24:55] Art Bell:  
-Well, you know, John, you
+Well, you know, John.
 
 [00:24:56] Dr. Brian O'Leary:  
-Have to go to some effort
-
-[00:24:57] Art Bell:  
-To
-
-[00:24:57] Dr. Brian O'Leary:  
-To observe
-
-[00:24:59] Art Bell:  
-It,
+You have to go to some effort to to observe it,
 
 [00:24:59] Dr. Brian O'Leary:  
 And in my case, to go all the way to India and see Sai Baba and be able to get in to see him personally, which was in itself a miracle.
 
 [00:25:06] Art Bell:  
-Well, you know, John Mac has spoken out at Harvard, and you know what happened to him
+Well, you know, John Mack has spoken out at Harvard, and you know what happened to him for that.
 
 [00:25:12] Dr. Brian O'Leary:  
-For that. Oh yes. Oh gosh, I tell you, I mean, I really feel for John. He's a good friend and close colleague, and I, you know, I was at Princeton before I started to come out of the closet in these matters. Fortunately, so I I didn't have to suffer the heat that John Mac has had to positive thing, of course, about staying is is that he can have a great deal of influence on on further directions of research, and his research is very valuable and important.
+Oh yes. Oh gosh, I tell you, I mean, I really feel for John. He's a good friend and close colleague, and I, you know, I was at Princeton before I started to come out of the closet in these matters. Fortunately, so I I didn't have to suffer the heat that John Mack has had to suffer. But the positive thing, of course, about staying is is that he can have a great deal of influence on on further directions of research, and his research is very valuable and important.
 
 [00:25:39] Art Bell:  
 All right, now I'm going to get into a very sensitive area with regard to remote viewing. I had Major Dames on the other night and interviewed him. I'm sure you're familiar with the name. Oh yes, SciTech. Yeah, that's SciTech. That's correct. And then I had another doctor on, following him. Both of them said the same thing. Major Dames only a very quick reference to it, but there have been experiment. There's been some experimentation with remote viewing, and those in it say they have contact with non-human intelligence. What do you know about that?
@@ -612,16 +603,16 @@ Off the cuff, no. My books do go into it, and I do have a bibliography and a set
 Okay.
 
 [01:05:59] Art Bell:  
-All right. Your
+All right. Your second?
 
 [01:06:00] Unknown Speaker 4:  
-Second. One more question, if it's okay.
+One more question, if it's okay.
 
 [01:06:03] Art Bell:  
-Yeah, go ahead. Okay. And
+Yeah, go ahead.
 
 [01:06:03] Unknown Speaker 4:  
-I listen to your program a lot. First of all, you got excellent taste in music. And a couple years ago, maybe about ten years ago, I I wrote a letter to NASA telling them that I have discovered a solar system, and between the Milky Way and Andromeda, and I told them what was there, how many planets were in that solar system, and five years later, that they write to me and tell me that they have found them.
+Okay. And I listen to your program a lot. First of all, you got excellent taste in music. And a couple years ago, maybe about ten years ago, I I wrote a letter to NASA telling them that I have discovered a solar system, and between the Milky Way and Andromeda, and I told them what was there, how many planets were in that solar system, and five years later, that they write to me and tell me that they have found them.
 
 [01:06:39] Art Bell:  
 Huh.
@@ -750,16 +741,10 @@ You enjoy that?
 Yeah, I'd be very pleased to.
 
 [01:16:55] Art Bell:  
-That'd be
+That'd be a fun session.
 
 [01:16:55] Dr. Brian O'Leary:  
-A. I don't
-
-[01:16:56] Art Bell:  
-Know whether he
-
-[01:16:56] Dr. Brian O'Leary:  
-Would be.
+I don't know whether he would be.
 
 [01:16:57] Art Bell:  
 Yeah, well, it'd be a fiery session. Be fun anyway. East of the Rockies, you're on the air with Doctor O'Leary. Hello.
@@ -946,44 +931,17 @@ This is Dave in Illinois.
 [01:29:49] Art Bell:  
 Hi, Dave.
 
-[01:29:50] Dr. Brian O'Leary:  
+[01:29:50] Caller 10 (Dave):  
 Hi, Art.
 
 [01:29:52] Caller 10 (Dave):  
-You
-
-[01:29:52] Dr. Brian O'Leary:  
-Did an interview roughly
-
-[01:29:54] Caller 10 (Dave):  
-A
-
-[01:29:54] Dr. Brian O'Leary:  
-Month ago with Wayne Green.
+You did an interview roughly a month ago with Wayne Green.
 
 [01:29:56] Caller 10 (Dave):  
-That's right. And
-
-[01:29:57] Dr. Brian O'Leary:  
-He seems to publicize
-
-[01:29:58] Caller 10 (Dave):  
-A
-
-[01:29:58] Dr. Brian O'Leary:  
-Lot of these things. I was wondering
-
-[01:29:59] Caller 10 (Dave):  
-If if there was any connection between your guest tonight and Wayne.
+That's right. And he seems to publicize a lot of these things. I was wondering if if there was any connection between your guest tonight and Wayne.
 
 [01:30:03] Art Bell:  
-Well, do you know
-
-[01:30:04] Dr. Brian O'Leary:  
-Of
-
-[01:30:04] Art Bell:  
-Wayne Green?
+Well, do you know of Wayne Green?
 
 [01:30:05] Dr. Brian O'Leary:  
 Yes, I know of him, and and we exchange our magazines, and I respect or not magazine, my books for his magazine and and his books, and and I respect his work a lot. I I think that we're all like pioneers, sometimes lonely, attempting to bring in a new paradigm. Because boy, do we ever need it. We need it for the earth, and as I said before, I you know I think Wayne's ideas are truly revolutionary, and a number of other people. The government, such as it is now, is not really helping us move into this new era. It needs vision and needs leadership, and we, at the very least, in terms of science and technology, need a free energy research and development laboratory.
