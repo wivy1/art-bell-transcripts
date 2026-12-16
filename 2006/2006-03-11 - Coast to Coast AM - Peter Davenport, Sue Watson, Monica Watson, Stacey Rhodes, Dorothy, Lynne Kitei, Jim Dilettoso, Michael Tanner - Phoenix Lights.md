@@ -71,7 +71,13 @@ Yes, Art. This is Marina here in town. In
 You mean in Pahrump?
 
 [00:21:44] Caller 2 (Marina):  
-Yes, in Pahrump? Listening. Listening to what? Oh, you want to new Ramona on KNYE.
+Yes, in Pahrump? Listening.
+
+[00:21:47] Art Bell:  
+Listening to what?
+
+[00:21:48] Caller 2 (Marina):  
+Oh, you want to know. Ramona on KNYE.
 
 [00:21:53] Art Bell:  
 KNYE. Thank you.
