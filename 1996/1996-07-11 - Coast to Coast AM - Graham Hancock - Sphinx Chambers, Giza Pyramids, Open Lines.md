@@ -1434,25 +1434,25 @@ Yeah.
 [02:24:08] Art Bell:  
 I appreciate your call. Thank you very much. First time caller line, you're on the air. Hi. Hello there. Going once, going twice. Okay. Are you there? Yeah. Go. Hi, you know this is. All right. Well, I don't know what that was, but I'm not listening. East of the Rockies, you're on the air.
 
-[02:24:30] Caller 23 (Kansas Corn Conservative):  
+[02:24:30] Caller 23 (Kansas Corn-servative):  
 Hello, Art Bell.
 
 [02:24:31] Art Bell:  
 Hi.
 
-[02:24:32] Caller 23 (Kansas Corn Conservative):  
-This is the Kansas Corn Conservative.
+[02:24:32] Caller 23 (Kansas Corn-servative):  
+This is the Kansas Corn-servative.
 
 [02:24:34] Art Bell:  
 Yes, sir.
 
-[02:24:35] Caller 23 (Kansas Corn Conservative):  
+[02:24:35] Caller 23 (Kansas Corn-servative):  
 Hey, I just listened to what you said about your wife getting gray hair.
 
 [02:24:38] Art Bell:  
 Yeah.
 
-[02:24:40] Caller 23 (Kansas Corn Conservative):  
+[02:24:40] Caller 23 (Kansas Corn-servative):  
 She doesn't have to. I started turning white when I was 23.
 
 [02:24:43] Art Bell:  
@@ -1460,49 +1460,49 @@ Yep.
 
 And now
 
-[02:24:44] Caller 23 (Kansas Corn Conservative):  
+[02:24:44] Caller 23 (Kansas Corn-servative):  
 I'm getting it back to its natural color, but I'm not dyeing it.
 
 [02:24:47] Art Bell:  
 How are you doing it?
 
-[02:24:48] Caller 23 (Kansas Corn Conservative):  
+[02:24:48] Caller 23 (Kansas Corn-servative):  
 It's a copper shortage.
 
 [02:24:50] Art Bell:  
 Ah, in other words, minerals.
 
-[02:24:52] Caller 23 (Kansas Corn Conservative):  
+[02:24:52] Caller 23 (Kansas Corn-servative):  
 You get it. I'm taking colloidal minerals that contain copper, and I'm beginning to grow dark hair again.
 
 [02:24:59] Art Bell:  
 Are you also taking colloidal silver?
 
-[02:25:03] Caller 23 (Kansas Corn Conservative):  
+[02:25:03] Caller 23 (Kansas Corn-servative):  
 Oh yes,
 
 [02:25:03] Art Bell:  
 Yes, yes. I've heard a lot of good things, but again, you know, take all the silver and copper you want. The time is going to come when your hair is going to get gray. I mean, the aging process is a degenerative process. It's not necessarily the end of everything. It's just eventually going to be the end of you, and it's not necessarily a horrible thing. It's just a natural thing. I mean, we grow older. That is the way.
 
-[02:25:28] Caller 23 (Kansas Corn Conservative):  
+[02:25:28] Caller 23 (Kansas Corn-servative):  
 What I originally called in for while Graham was there, I know we don't quote the Bible on a your show, but we can paraphrase it.
 
 [02:25:36] Art Bell:  
 Yes, you can.
 
-[02:25:37] Caller 23 (Kansas Corn Conservative):  
+[02:25:37] Caller 23 (Kansas Corn-servative):  
 There's a passage, I believe it's in Isaiah, that's rather interesting. It says, depending upon what translation you read, says there is a a pillar and a monument, or some of the others say an altar, to God Almighty in the center of and at the border of Egypt. Now, most people assume they're talking about a pillar on one border and a monument over in the center someplace. But interestingly enough, there's upper and lower Egypt, and the Great Pyramid of Giza sits right at the boundary between upper and lower Egypt. it also sits smack dab in the middle of both of them. So I think they're talking about one thing.
 
 [02:26:24] Art Bell:  
 One of the things that struck me during that whole interview was his belief in reincarnation, followed by his statement with regard to the way he feels about the Sphinx and the the whole Giza area, the pyramids, that it is in effect an alarm clock for mankind, that we are meant to be at about this time to to learn the knowledge that is within, but that when we do, it will reveal to us that we've been doing it all the wrong way.
 
-[02:27:03] Caller 23 (Kansas Corn Conservative):  
+[02:27:03] Caller 23 (Kansas Corn-servative):  
 Wouldn't wouldn't surprise me a bit.
 
 [02:27:05] Art Bell:  
 Yeah, it wouldn't surprise me a bit either. And not to glorify the guy who sat in that little cabin and blew people up who are involved in technology.
 
-[02:27:15] Caller 23 (Kansas Corn Conservative):  
+[02:27:15] Caller 23 (Kansas Corn-servative):  
 That's quite a cabin.
 
 [02:27:18] Art Bell:  
