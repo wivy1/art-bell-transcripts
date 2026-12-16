@@ -2334,7 +2334,7 @@ Six. I'm going to say six fifty. I think it's six fifty. Hold See, I've got so m
 Saint Petersburg, Florida.
 
 [02:03:54] Art Bell:  
-Saint Peo, oh, that's big one. WHNZ, five seven eight on the dial, ten thousand watts in Saint Petersburg. Now we ought to be able to hear them in Cuba.
+Saint Peo, oh, that's big one. WHNZ, 570 on the dial, ten thousand watts in Saint Petersburg. Now we ought to be able to hear them in Cuba.
 
 [02:04:06] Caller 11 (Mister Wee):  
 Outstanding. All right. I'm trying to be, I guess, an amateur astronomer, and my friends have told me that the Saturn telescopes are supposed to be the quality, and I'm not real familiar with different types there are. I'm looking at one that has a hundred, a one fourteen millimeters diameter mirror, a five by twenty four viewfinder.
