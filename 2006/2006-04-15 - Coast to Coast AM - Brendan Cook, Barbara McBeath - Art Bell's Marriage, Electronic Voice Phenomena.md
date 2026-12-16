@@ -1474,10 +1474,13 @@ Right, and we have been, you know, ever since we we actually posted all those re
 How would you feel if you were able to actually get into a a real time, responsive, long term conversation with somebody on the other side? How would you feel about that?
 
 [01:29:59] Barbara McBeath:  
-I would probably be ecstatic. Can't
+I would probably be ecstatic.
 
-[01:30:04] Art Bell:  
-Even imagine what you'd do, Barbara. Really?
+[01:30:03] Brendan Cook:  
+I can't even imagine what you'd do, Barbara.
+
+[01:30:06] Art Bell:  
+Really?
 
 [01:30:07] Barbara McBeath:  
 It'd be a dream come true.
