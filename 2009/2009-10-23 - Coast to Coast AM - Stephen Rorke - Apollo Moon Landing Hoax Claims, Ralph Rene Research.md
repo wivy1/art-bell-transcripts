@@ -301,7 +301,7 @@ All right, let's play it. That's track 15. Go.
 [01:02:55] Peter Jennings (recording):  
 We are going to take a closer look tonight at President Bush's plans for a new American adventure in space.
 
-[01:03:00] Unknown Speaker 1:  
+[01:03:00] Unknown Speaker 1 (recording):  
 Some of these things are not yet technologically possible. Nuclear rockets might take years of research yet, and nobody knows how to protect astronauts from the radiation that is found in deep space. Nobody knows how to protect astronauts from the radiation that is found in deep space.
 
 [01:03:14] Stephen Rorke:  
@@ -895,7 +895,7 @@ Well, we should, but again, there's that concession of the measurability problem
 [02:09:53] Art Bell:  
 Okay, well,
 
-[02:09:54] Unknown Speaker 2:  
+[02:09:54] Unknown Speaker 2 (recording):  
 Well, yes. I was just wondering if you could speak to how difficult it would be to shield a spacecraft or even a spacesuit against different types of radiation.
 
 [02:10:05] Eleanor Blakely (recording):  
