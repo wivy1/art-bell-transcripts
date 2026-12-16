@@ -221,10 +221,10 @@ It comes with a swivel base, not a tripod per se, because this thing is pretty d
 So I got a deck, a nice second story deck. If I'm looking to put it out there on the deck where I've got a very good view.
 
 [00:19:56] Art Bell:  
-Uh huh, no problem. Do they
+Uh huh, no problem.
 
 [00:19:57] Caller 4:  
-Have the accessories or something like that where you can get a very sturdy tripod?
+Do they have the accessories or something like that where you can get a very sturdy tripod?
 
 [00:20:02] Art Bell:  
 Of course they do. Call them. You know, I give the number. I'll call them up. Talk to them.
