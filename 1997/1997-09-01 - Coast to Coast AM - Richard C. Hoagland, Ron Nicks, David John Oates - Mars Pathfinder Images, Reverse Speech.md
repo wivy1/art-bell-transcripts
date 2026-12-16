@@ -479,10 +479,10 @@ Oh, God. Hi, Hank.
 Well, you sure brought up some names, evoked some names with Gene Shedlock and Steve London and Charlie Gray.
 
 [00:53:24] Art Bell:  
-I drove around Anchorage with Steve and Gene, and they're doing fine. And Charlie Gray is doing even better. I mean, this guy's seventy-six years old now, and he's still climbing the
+I drove around Anchorage with Steve and Gene, and they're doing fine. And Charlie Gray is doing even better. I mean, this guy's seventy-six years old now, and he's still climbing the towers.
 
 [00:53:37] Caller 8 (Hank Mann):  
-Towers. I can't believe it. I remember used to climb those towers and work out there in that sixty below zero weather for the Fur Rendezvous and the Midnight Sun Six Hundreds race up to Fairbanks.
+I can't believe it. I remember used to climb those towers and work out there in that sixty below zero weather for the Fur Rendezvous and the Midnight Sun Six Hundreds race up to Fairbanks.
 
 [00:53:46] Art Bell:  
 Yeah, I remember sitting out at the checkpoint shivering,
