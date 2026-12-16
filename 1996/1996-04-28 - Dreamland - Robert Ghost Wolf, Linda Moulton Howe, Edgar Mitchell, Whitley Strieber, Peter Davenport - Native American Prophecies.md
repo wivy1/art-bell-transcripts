@@ -116,7 +116,7 @@ And they can also, of course, go up to my worldwide web page and get more on you
 Right.
 
 [00:12:37] Art Bell:  
-All right. Now that's www. artbell. dot com. Easy to get to, of Linda's stuff will be right there. Okay, Linda.
+All right. Now that's www.artbell.com. Easy to get to, of Linda's stuff will be right there. Okay, Linda.
 
 [00:12:48] Linda Moulton Howe:  
 Yes, and Art, did you feel that Edgar Mitchell is perhaps the first of several people who have had some very serious experiences in the science world? Who maybe, out of their own frustrations, he may be one of one or two or three that are going to begin to talk now about some of this.
