@@ -1192,7 +1192,7 @@ How did you deal with that?
 How did I deal with that?
 
 [01:35:35] Art Bell:  
-Yeah, with that information. I mean, how do you reconcile that information with what we think we know about our spiritual side? Our spiritual side should have weight to it, right?
+Yeah, with that information. I mean, how do you reconcile that information with what we think we know about our spiritual side? Our spiritual side shouldn't have weight to it, right?
 
 [01:35:46] Carla Wills-Brandon:  
 I don't think we know. There was a recent repeat of that research, by the way.
