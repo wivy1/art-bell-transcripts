@@ -692,10 +692,10 @@ I'm a firefighter.
 Yes, sir.
 
 [00:57:39] Caller 1:  
-And just to verify the topic, I just caught your show. We are talking about paranormal activity.
+And just to verify the topic, I just caught your show. We are talking about paranormal activity?
 
 [00:57:44] Art Bell:  
-We are observed by people like yourself, you know, in official positions.
+We are. Observed by people like yourself, you know, in official positions.
 
 [00:57:49] Caller 1:  
 Okay. Just the other day, my fiance and I were home alone. It was late. Earlier in the day, I had been in the room, you know, watching television. Out of the corner of my eye, saw something just kind of enter my room. Just very quickly, it scared me. It's never happened to me before. And there was nothing there, of course. And I walked around and checked the house. No one was home. I didn't mention it, you know. It kind of freaked me out, but you know, it just kind of went away.
