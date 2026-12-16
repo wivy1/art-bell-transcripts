@@ -524,7 +524,7 @@ No, again, that's really outside my bailiwick too.
 Okay, on the toll free line, you're on the air with Dave Talbott.
 
 [01:03:32] Caller 4 (Fritz):  
-Good evening. This is Fritz von Phoenix. Hello there, Dave. Have you ever given thought how Velikovsky came up with his writing system here with Venus? Perhaps he was focused on by some outside intelligence. What do you think?
+Good evening. This is Fritz from Phoenix. Hello there, Dave. Have you ever given thought how Velikovsky came up with his writing system here with Venus? Perhaps he was focused on by some outside intelligence. What do you think?
 
 [01:03:49] Dave Talbott:  
 A great scholar. We we have to give him credit for that because he moved toward his thesis about the planet Venus through a series of steps. He was he was pursuing study of the time of Moses and became fascinated by the plagues of Egypt. And he concluded that there was a great natural event that occurred and could explain those plagues. And he began to look deeper, began to notice parallels in other lands, began to realize that there is a body in the sky.
