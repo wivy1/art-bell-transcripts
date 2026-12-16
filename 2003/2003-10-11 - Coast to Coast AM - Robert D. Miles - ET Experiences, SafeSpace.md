@@ -621,7 +621,7 @@ I agree. Yeah.
 So that. Agree more with. What was your state of mind during this? I mean, were you frightened? Were you intrigued? Were you what?
 
 [00:58:15] Robert D. Miles:  
-Well, first of all, I said, and I said it out loud. I must be hallucinating or dreaming. This can't be real. And she said, "Yes, it is."
+Well, first of all, I said, and I said it out loud, "I must be hallucinating or dreaming. This can't be real." And she said, "Yes, it is."
 
 [00:58:27] Art Bell:  
 Oh.
