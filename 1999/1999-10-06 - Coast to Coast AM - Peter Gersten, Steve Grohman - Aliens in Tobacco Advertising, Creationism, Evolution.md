@@ -439,7 +439,7 @@ Ah, I will do that. Okay. Good night, Peter.
 [00:35:30] Peter Gersten:  
 Good night.
 
-[00:35:35] Art Bell:  
+[00:35:35] Phil Hendrie (recording):  
 Well, this is Phil Hendrie, and I'll be right back with more.
 
 [00:36:32] Art Bell:  
