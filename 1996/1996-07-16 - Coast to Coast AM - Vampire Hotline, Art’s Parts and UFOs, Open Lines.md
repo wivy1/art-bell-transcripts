@@ -2583,19 +2583,19 @@ Oh, that's what I thought I heard you say. Well, anyways, it talks about it, and
 [02:37:09] Art Bell:  
 All right. Well, I thank you for that. No, we don't allow reading on the air, of scripture or really anything else. Actually, any reading on the air at all because it just doesn't work out. It just doesn't work out. So that's been one of the rules: no reading, no poetry. especially no singing. Oh boy, I've heard some horrible shows where people sing. I won't go into it. West of the Rockies, you're on the air. Hello.
 
-[02:37:43] Caller 34:  
-Hey, the Italian style in Portland, Oregon.
+[02:37:43] Caller 34 (Italian Stallion):  
+Hey, the Italian Stallion in Portland, Oregon.
 
 [02:37:45] Art Bell:  
 Top of the morning.
 
-[02:37:47] Caller 34:  
+[02:37:47] Caller 34 (Italian Stallion):  
 How you doing, Art?
 
 [02:37:47] Art Bell:  
 Just fine.
 
-[02:37:48] Caller 34:  
+[02:37:48] Caller 34 (Italian Stallion):  
 Hey, you know, speaking of Linda Muldaur, I had her husband, Geoff Muldaur.
 
 [02:37:54] Art Bell:  
@@ -2604,19 +2604,19 @@ That's Maria Muldaur.
 [02:37:55] Unknown Speaker 9:  
 Or
 
-[02:37:55] Caller 34:  
+[02:37:55] Caller 34 (Italian Stallion):  
 Maria, but Geoff Muldaur. That's her. I don't know if she's still with him, but he packed my club when he came down here in Portland.
 
 [02:38:02] Art Bell:  
 Oh,
 
-[02:38:03] Caller 34:  
+[02:38:03] Caller 34 (Italian Stallion):  
 He's really talented himself, too. I see. A lot of Portlanders really enjoyed him when he was here. Anyway, I wanted to mention another thing. I've never heard you talk about much about winter circles. I don't know much about that. I know you had a crop circle.
 
 [02:38:20] Art Bell:  
 No, I definitely have asked about that. Winter circles, whether you want to talk about the snow, or excuse me, or you want to talk about just in the dirt, both have occurred.
 
-[02:38:30] Caller 34:  
+[02:38:30] Caller 34 (Italian Stallion):  
 Yeah, like I've heard on this program where the winter circles occurred on like on a pond, on like a lake or some. Now that would be kind of hard to do on a lake or a pond, wouldn't it? Or
 
 [02:38:41] Art Bell:  
