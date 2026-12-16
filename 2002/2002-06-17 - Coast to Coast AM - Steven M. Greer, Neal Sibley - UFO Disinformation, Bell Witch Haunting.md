@@ -1277,10 +1277,10 @@ But that's not like the Bell Witch.
 Well, that's we're gonna we're gonna slowly get there.
 
 [01:41:54] Art Bell:  
-All right. I can't
+All right.
 
 [01:41:55] Neal Sibley:  
-Believe this is in your family history and you don't know this story.
+I can't believe this is in your family history and you don't know this story.
 
 [01:41:59] Art Bell:  
 Stop! Stop that, Neal. I'm serious. It's bad enough as it is talking about the Bell Witch on my birthday. It's bad enough. So is that
@@ -1630,10 +1630,10 @@ Bell. Bell,
 I mean it's mean, it's you know. I'm starting to see a trend here.
 
 [02:01:32] Art Bell:  
-Yeah, I know. So am I. And then, so as
+Yeah, I know. So am I. And then...
 
 [02:01:38] Neal Sibley:  
-I progress writing the script, I begin to things start getting stranger and stranger. Shall we say?
+So as I progress writing the script, I begin to things start getting stranger and stranger. Shall we say?
 
 [02:01:50] Art Bell:  
 No, specifically say. Since we're now getting to the first person stuff, in other words, stuff you experienced yourself.
