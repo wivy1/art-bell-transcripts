@@ -359,7 +359,7 @@ No.
 It's just one of those things. It's I just don't think it could be said, you know.
 
 [00:35:08] Art Bell:  
-No, I I I agree, but I mean, you know, the damage to her body was consistent with something like that.
+No, I agree, but I mean, you know, the damage to her body was consistent with something like that.
 
 [00:35:17] Elaine:  
 Well, yeah, as far as I could get out of it, because her husband said she had cuts and scratches all over and she was naked. Now he worked nights, and she wasn't crazy. She wouldn't go into the woods by herself at night and naked.
@@ -1172,7 +1172,7 @@ I mean, we yeah, we. I mean, we don't know anything about these beings or creatu
 All right. Well, let me ask you this: you you've been listening to her now, what for an hour and a half, something like that, a couple hours. You know, is it something you're buying into, or do you think she's got some reason to be hoaxing this, or what do you feel?
 
 [01:35:08] Caller 9 (Tom):  
-No, I I I absolutely believe her. I think she sounds extremely convincing. She she definitely believes what she's talking about, you know, whatever it is she's experiencing. I don't know if she knows for sure, you know, the definite if it's a bigfoot or not. I mean, it sounds like it could be, but I'm I definitely believe that she believes that this is happening. And be honest with you, out of all the bigfoot things I've heard on these shows, she sounds more convincing than some of the professionals that come on.
+No, I absolutely believe her. I think she sounds extremely convincing. She she definitely believes what she's talking about, you know, whatever it is she's experiencing. I don't know if she knows for sure, you know, the definite if it's a bigfoot or not. I mean, it sounds like it could be, but I'm I definitely believe that she believes that this is happening. And be honest with you, out of all the bigfoot things I've heard on these shows, she sounds more convincing than some of the professionals that come on.
 
 [01:35:41] Art Bell:  
 I've got to agree with you. I really have got to agree with you. I've heard a lot of pros on. This lady is so down to earth. you know, I've I've looked for holes in the story, and if you want to consider the shirt that the thing was wearing, a hole, I guess that would be one.
@@ -1598,7 +1598,7 @@ But something that I wanted to bring up, you know, there was some mention about 
 That's right.
 
 [02:04:25] Caller 17 (Aaron):  
-And could it be that it's above the the the 20k limit that humans hear, and they're they're able to pick it up just as dogs can pick up frequencies higher than we can.
+And could it be that it's above the 20k limit that humans hear, and they're they're able to pick it up just as dogs can pick up frequencies higher than we can.
 
 [02:04:36] Art Bell:  
 Of course, that could be true, sure.
