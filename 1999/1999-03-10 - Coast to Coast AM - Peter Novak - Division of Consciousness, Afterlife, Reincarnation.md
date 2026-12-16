@@ -747,10 +747,10 @@ Being very calm and peaceful.
 Absolutely.
 
 [01:12:12] Peter Novak:  
-And unperturbed and dispassionate.
+And unperturbed and dispassionate, even watching people trying to revive them in many cases, all kinds of things.
 
-[01:12:14] Art Bell:  
-Even watching people trying to revive them in many cases, all kinds of things. Oh yes.
+[01:12:19] Art Bell:  
+Oh yes.
 
 [01:12:19] Peter Novak:  
 Now this is, you know, this would be a very traumatic experience. You've gone through something physically traumatic, and something totally unprecedented has happened. You've left your body. This is not a time to be emotionally relaxed. This is the time to be, I mean, very passionately involved in what's going on. But people are
