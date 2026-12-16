@@ -215,7 +215,7 @@ Thank you, sir.
 Now, what is the nature of your visit to me?
 
 [00:30:58] David (radio drama recording):  
-I understand, Doctor Mercedes, that you have a great knowledge of the supernatural manifestations which have occurred on the earth.
+I understand, Doctor Hesselius, that you have a great knowledge of the supernatural manifestations which have occurred on the earth.
 
 [00:31:04] Dr. Hesselius (radio drama recording):  
 Great knowledge, Mr. Drake? No, hardly that. I have only scratched the surface in my years of study. Perhaps I can help you, and again, perhaps I cannot.
@@ -233,7 +233,7 @@ All right. Now, this didn't happen to me, Doctor, but to my fiancée. It seems t
 I see. It's a strange tale to tell.
 
 [00:31:39] David (radio drama recording):  
-I'm fully aware of that, Doctor Lucilius.
+I'm fully aware of that, Doctor Hesselius.
 
 [00:31:41] Dr. Hesselius (radio drama recording):  
 You say she seemed to hear whispered voices?
