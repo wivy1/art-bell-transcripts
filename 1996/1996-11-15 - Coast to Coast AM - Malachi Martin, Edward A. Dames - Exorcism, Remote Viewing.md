@@ -2294,10 +2294,10 @@ Hi. Hi, Art.
 I'm calling from New Orleans.
 
 [02:39:28] Art Bell:  
-Yes, sir. I'm
+Yes, sir.
 
 [02:39:29] Caller 11:  
-Not receiving you on the radio right now. How you doing, Father? I'd like to ask you a question.
+I'm not receiving you on the radio right now. How you doing, Father? I'd like to ask you a question.
 
 [02:39:34] Malachi Martin:  
 Sure.
