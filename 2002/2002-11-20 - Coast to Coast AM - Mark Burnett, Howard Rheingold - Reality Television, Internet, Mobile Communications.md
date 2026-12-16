@@ -83,7 +83,7 @@ Psychologically, but we do great testing, pre-Survivor, to make sure no one goes
 Yeah, but you test them to the point of starvation. You know, sometimes in the program, these people, even on Survivor, look like they're becoming severely malnourished.
 
 [00:10:28] Mark Burnett:  
-No, they are very malnourished, but you know people can deal with that, and you'll find, or so they say, you know, like a racehorse will go a hundred percent and run, run, run till it dies. Human beings will give up after five percent of their effort's been given. You know, you can do a lot more than you think and survive a fruise there. And so, no, we don't test people while they're starving, but we give them a test called the MMPI, which is the same as given to law enforcement, like federal officers.
+No, they are very malnourished, but you know people can deal with that, and you'll find, or so they say, you know, like a racehorse will go 100% and run, run, run till it dies. Human beings will give up after 5% of their effort's been given. You know, you can do a lot more than you think and survive a fruise there. And so, no, we don't test people while they're starving, but we give them a test called the MMPI, which is the same as given to law enforcement, like federal officers.
 
 [00:10:59] Art Bell:  
 Oh,
@@ -762,7 +762,7 @@ You think they'll do it even though they can get it for free?
 Oh yeah, I think there's already evidence that a great many people go out and buy CDs they wouldn't have bought otherwise because they can download the songs and try them out.
 
 [01:15:20] Art Bell:  
-But Howard, as things get faster, as you get more storage now, you know, you can go get an eighty gigabyte hard drive for nothing now, hundred and something bucks. That means that you can go on a certain newsgroup like overnight if you want to, and you download movies, Howard, entire motion pictures. Sometimes before they come out of Hollywood, they're available on the internet now.
+But Howard, as things get faster, as you get more storage now, you know, you can go get an 80-gigabyte hard drive for nothing now, hundred and something bucks. That means that you can go on a certain newsgroup like overnight if you want to, and you download movies, Howard, entire motion pictures. Sometimes before they come out of Hollywood, they're available on the internet now.
 
 [01:15:42] Howard Rheingold:  
 Absolutely, and you know, and before the internet, you could go to Hong Kong or Singapore, any number of places, and buy movies before they hit the movie houses.
