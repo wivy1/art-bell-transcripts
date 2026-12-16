@@ -791,7 +791,13 @@ So you're using this whole argument to suggest that redshift is not proper measu
 Could not be. May not be. Possibly not be. In other words, science has too many absolutes and not enough humility to say maybe we don't know everything. And that's what Tom and I and many others are trying to say to a whole series of problems of science now, starting with the ruins of Cydonia.
 
 [00:58:59] Art Bell:  
-Well, if you're saying that redshift may not be a measurement of distance, which I believe is what you're saying, that's what I'm saying. Then how come all the time when you talk to me about events that have occurred, you quote the program RedShift.
+Well, if you're saying that redshift may not be a measurement of distance, which I believe is what you're saying.
+
+[00:59:04] Richard C. Hoagland:  
+That's what I'm saying.
+
+[00:59:05] Art Bell:  
+Then how come all the time when you talk to me about events that have occurred, you quote the program RedShift?
 
 [00:59:14] Richard C. Hoagland:  
 Based that's a commercial program which happens to be useful in our immediate backyard?
