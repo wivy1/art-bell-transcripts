@@ -1379,7 +1379,13 @@ So the real answer is no.
 Not yet, not in the but I'm I wouldn't say the real answer is no. I think that our contribution to the ongoing process is passed down.
 
 [01:51:51] Art Bell:  
-Uh-huh. Well, that's still a very long way from continued consciousness after physical death, right? It is. Yes. Okay. Let's see what the audience has to say. First-time caller line, you're on the air with James Gardner. Hi.
+Uh-huh. Well, that's still a very long way from continued consciousness after physical death, right?
+
+[01:51:57] James Gardner:  
+It is.
+
+[01:51:57] Art Bell:  
+Yes. Okay. Let's see what the audience has to say. First-time caller line, you're on the air with James Gardner. Hi.
 
 [01:52:04] Caller 13 (Brian):  
 Do the wild thing at 775-727-1295.
