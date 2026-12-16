@@ -10,157 +10,157 @@ Welcome to Dreamland, a program dedicated to an examination of areas in the huma
 [00:02:56] Linda Moulton Howe:  
 Hi, Art. Hi. Well, the fish killed by the dinoflagellate organism that I've been reporting about this summer in North Carolina have now apparently extended to the Pocomoke River in Maryland. Which, if you recall, last week and the week before, when I was interviewing Dr. JoAnn Burkholder and others, they were afraid that this was going to happen. Millions of fish have been dying in North Carolina rivers over the last three weeks, and now last Wednesday and Thursday in Maryland, thousands of dead fish with bleeding round lesions were found along a five-mile stretch of the lower Pocomoke River near Shelltown, Maryland. Officials closed the Maryland waterway to swimmers and fishermen and have gathered fish and water samples to send to Dr. JoAnn Burkholder in North Carolina and another research lab in Florida. Ten people who recently swam or fished in the Pocomoke have reported flu-like symptoms and open lesions on their bodies. The Pfiesteria organism has also been identified in Virginia rivers, and officials in that state have been asked to close the extreme eastern side of the river near the Pocomoke Sound in Virginia. And I'm going to keep updating that story. But my feature story tonight is the mystery of a tall primate-looking creature reported by several people near Ochopee, Florida, in the Big Cypress National Preserve in the Everglades at the end half of July. This is in an area near Ochopee, Florida, in what is called the Big Cypress National Preserve. It's a big swampy area. As people who've been there know, and one witness who actually took a photograph of the Bigfoot creature was Vince Doerr. He is a respected fire chief in Ochopee. He's worked there for 20 years. Mr. Dore's photograph can be seen on the Naples Daily News internet website at `www.naplesnews.com`. It is a blowup from his long photograph. He did a zoom on this creature. Now, Mr. Doerr, like many other eyewitnesses, prefers to caution that the sighting could be someone dressed up in a gorilla costume. If you listen to what the eyewitnesses say, it's hard to imagine anyone being able to survive such a costume in 100 degree heat and three feet of swamp water all day with mosquitoes for several days in July. One of the tour guide eyewitnesses was Steve Goodbread, who works for Pelican Tours in the Everglades. Around the same day in July that Vince Doerr took his photograph, Steve had 12 tourists in his van on Turner River Road at about 2:15 in the afternoon when the tourists spotted a tall primate creature. This is Steve Goodbread.
 
-[00:05:55] Steve Goodbread:  
+[00:05:55] Steve Goodbread (recording):  
 The people that run the tours just happen to say, " Well, what's that? And I'm looking somewhere else. What does it look like? But I can't, and there's 12 sets of eyes looking all different directions. Right. That's what it was. It's something big and black. That's what's called a bear. We do have black bear down here, and that's what's called a black bear. They can be about 250 pounds and whatever. And a few seconds went by, and they're like, we got real hysterical. No, no, no. You know, what is that? What is that? This looks like a bear. So I kind of try to get a better look. But I was looking across the canal and through the bushes at this thing, where some of the other tour guides actually got to see it on their side of the road. Mm-hmm. They, I thought, it was not in clear view with me, and I couldn't really tell what it was. Big, black, seemed to be hairy, and it seemed to be found on its two legs. But I couldn't tell what size it was. I started looking through the trees. It appeared to be something around six foot tall. And I can probably say it definitely was not a bear. It didn't have movement like a bear.
 
-[00:07:04] Linda Moulton Howe:  
+[00:07:04] Linda Moulton Howe (recording):  
 How did it move?
 
-[00:07:07] Steve Goodbread:  
+[00:07:07] Steve Goodbread (recording):  
 More of a side to side. I couldn't see it really take steps or walk, but it was moving back and forth through the bushes. There was a little bit of a clearing where you could kind of make out   something a little bit. Most of the time it was behind enough bushes where I couldn't see the whole thing.
 
-[00:07:25] Linda Moulton Howe:  
+[00:07:25] Linda Moulton Howe (recording):  
 And how long was it in view?
 
-[00:07:26] Steve Goodbread:  
+[00:07:26] Steve Goodbread (recording):  
 Well, we probably sat there, well, probably it seemed like forever, but probably five minutes.
 
-[00:07:34] Linda Moulton Howe:  
+[00:07:34] Linda Moulton Howe (recording):  
 Okay. And in those five minutes, did anybody in the group try to go closer?
 
-[00:07:39] Steve Goodbread:  
+[00:07:39] Steve Goodbread (recording):  
 No, I couldn't get anybody to get out of the van. I didn't have the camera with me. And a few that were there had a camera. And I tried to get them to open the door and step out and get a photograph. They wouldn't do it. And then when I went over to my door, they all screamed at me, don't open the door, don't open the door. They were all terrified, I guess.  But nobody. We would have had to cross the canal. There was no where we were. There was no bridge. There was nothing. No way to cross. There wouldn't have been any way to get any closer. And nor the you know when you see something you don't know what it is, the best thing to do is not to go closer.
 
-[00:08:14] Linda Moulton Howe:  
+[00:08:14] Linda Moulton Howe (recording):  
 Well, you've been in this country for 42 years of your life. Intuitively, at your gut level, did you feel that you were looking at something that was some sort of a separate kind of creature?
 
-[00:08:26] Steve Goodbread:  
+[00:08:26] Steve Goodbread (recording):  
 I, when I was initially sitting there, I was in awe of what was over there. I, you know, I didn't think about it being something phony. It didn't appear to be phony. It appeared to be something over there, unique, and something I couldn't explain. And I was, you know, I was just as much in awe as everybody else. I was kind of peeking over there, trying to figure out what it was. And you know, I guess if I would have thought about it being somebody over there trying to play a prank, I might have tried to get over there and stop it. You know, because I'm not, I don't want my tour operation to get into any type of deal like that. Nor do I want anybody else down there playing jokes on us that are going down there. But, you know, my intuition was that it was real.
 
 [00:09:09] Linda Moulton Howe:  
 Okay. Whatever it was. Another tour guide, Dow Rowland of Everglade Day Safari, had four adults and two boys in his van when they saw a primate creature three times. Dow Rowland.
 
-[00:09:16] Dow Rowland:  
+[00:09:16] Dow Rowland (recording):  
 Eight-year-old shouts, "Bigfoot! Bigfoot!" I guess he'd seen on TV or something. Anyhow, we turned and looked the direction he was looking, and about a hundred yards up the road, at the edge of the brush out near outside was Bigfoot, and that's what it looked like.
 
-[00:09:45] Linda Moulton Howe:  
+[00:09:45] Linda Moulton Howe (recording):  
 What were you seeing in terms of height and color and so forth?
 
-[00:09:49] Dow Rowland:  
+[00:09:49] Dow Rowland (recording):  
 Well, it was very at that distance. It was very dark, hairy creature, around six feet tall.
 
-[00:09:57] Linda Moulton Howe:  
+[00:09:57] Linda Moulton Howe (recording):  
 Could it have been seven or eight feet tall? Okay. So from your perspective, it was about six feet tall, and was it standing, moving?
 
-[00:10:07] Dow Rowland:  
+[00:10:07] Dow Rowland (recording):  
 It was standing, looking in our direction, then it looked in the opposite direction, and it looked at us again, and then ran into the swamp.
 
-[00:10:18] Linda Moulton Howe:  
+[00:10:18] Linda Moulton Howe (recording):  
 And when it ran, how did it run?
 
-[00:10:18] Dow Rowland:  
+[00:10:18] Dow Rowland (recording):  
 Kind of loped or elongated.
 
-[00:10:21] Linda Moulton Howe:  
+[00:10:21] Linda Moulton Howe (recording):  
 And when it turned to you a couple of times, could you see anything about its eyes or facial features?
 
-[00:10:29] Dow Rowland:  
+[00:10:29] Dow Rowland (recording):  
 No. But we drove further up the road to get closer to it because by this time I wanted to be sure what I was looking at and the people did and so forth. So we drove on up about half the distance again and it came out again at about 150 feet. And this time I could see the face and the front of the body, the back, the hair was long, dark brown hair, very full hair on the head, the neck, the arms, even hanging down from the arms, and chest was covered with hair. The face seemed to be clear, and it looked like a gorilla.
 
-[00:11:11] Linda Moulton Howe:  
+[00:11:11] Linda Moulton Howe (recording):  
 And about how long do you think the seven of you got to see it total front?
 
-[00:11:18] Dow Rowland:  
+[00:11:18] Dow Rowland (recording):  
 Probably three or four seconds.
 
-[00:11:22] Linda Moulton Howe:  
+[00:11:22] Linda Moulton Howe (recording):  
 Well, that's a good long time. And then what did it do then?
 
-[00:11:27] Dow Rowland:  
+[00:11:27] Dow Rowland (recording):  
 It turned around and went back into the swamp.
 
-[00:11:30] Linda Moulton Howe:  
+[00:11:30] Linda Moulton Howe (recording):  
 And did you get out and look to see if there were tracks there?
 
-[00:11:35] Dow Rowland:  
+[00:11:35] Dow Rowland (recording):  
 I drove up to where it went into the swamp and took out my camera. By this time, I had forgot about the camera, looking at the creature, of course. When you're surprised like that, you don't do what you would expect you might do. Anyhow, I got out of the vehicle and went into the swamp where it had gone with my camera. I have a 300 millimeter lens on a Nikon, and I could see it. And I didn't see any tracks. It was real brushy. And I stood around in the swamp for a little bit, hoping to get a shot of it with the camera. And the mosquitoes were so bad, I just couldn't bear it until I got out of there. And got back in the van and waited a while nothing happened it didn't come back out and I drove off and I got up the road about a quarter of a mile, looked in the rearview mirror, and there it was again, standing alongside the road.
 
 [00:12:32] Linda Moulton Howe:  
 Then the end of July, David Shealy, owner of the Florida Panther Gift Shop in Big Cypress Trail Lakes Campground, found two large, thirteen and a half inch long primate-looking tracks made plaster of Paris casts of them, and he found a chunk of reddish brown hair on a tree. He talked about these discoveries on a Fort Myers, Florida radio station around July 29th. This is what David Shealy in Ochopee, Florida, said happened next.
 
-[00:12:59] David Shealy:  
+[00:12:59] David Shealy (recording):  
 I came home from a radio station, this one in Fort Myers, and it's about 9:30 at night. I'm sitting in my house. I get a knock on my door, and there's two guys standing there dressed in black, and it's dark, and they got on sunglasses. And I'm thinking, oh my God, what's going on? Normally out here, it's either a friend or somebody who's in trouble, but I knew this was different. They came in, asked my name, they came into my house, they pulled out some kind of ID, and they said they were there to get the tracks and the hair. Well, I had left the tracks in my truck, and it was raining, and I didn't tell them that. But they said, " Well, what about the hair?" Well, I look over at the table because the hair's sitting there in the open, and then they look over at it, and I said, " Well, it's right here." I mean, it was too late by then. And then the one pulls open his jacket. He grabs the hair out of my hand. Pulls open his jacket. When he opens his jacket, I notice he's got on a big, like a belt with all kinds of bullets and clips and stuff. I don't. I'm not saying he had bullets. I'm saying it looked like it. There were like cart, like canisters on his belt. Definitely armed in some way. He was equipped. I don't know if you'd call it armed or not. He was equipped.
 
-[00:14:18] Linda Moulton Howe:  
+[00:14:18] Linda Moulton Howe (recording):  
 And as he opened up his jacket and took the hair, what did he do with the hair?
 
-[00:14:23] David Shealy:  
+[00:14:23] David Shealy (recording):  
 About halfway from his waist, on his underarm, inside of his jacket, had a long slit, and it was like a pocket. And it kind of just fell open when he opened his jacket, and he stuck it right in that pocket.
 
-[00:14:38] Linda Moulton Howe:  
+[00:14:38] Linda Moulton Howe (recording):  
 Okay. And then what happened? What was said?
 
-[00:14:39] David Shealy:  
+[00:14:39] David Shealy (recording):  
 They said we're going to have this analyzed, and then we're going to come back and talk to you. And then they just turned around and walked out of my house.
 
-[00:14:49] Linda Moulton Howe:  
+[00:14:49] Linda Moulton Howe (recording):  
 Did you go to the door to see what kind of vehicle they might have gotten in?
 
-[00:14:53] David Shealy:  
+[00:14:53] David Shealy (recording):  
 I saw exactly what kind of car they were driving. After I heard them go out, I heard the car door close. I stuck my head out the door and looked, And it was a black Lexus or a Mercedes, kind of a sporty looking car. And what was unusual about it was it had like a long, like a CB whip, the kind of big antenna with a spring on it, attached to the bumper. And it was pulled over the cab of the car and looked appeared to be like tied on the front bumper or something.
 
-[00:15:24] Linda Moulton Howe:  
+[00:15:24] Linda Moulton Howe (recording):  
 Okay. Did the men who showed you the ID, when you looked at the ID, did you recognize any of the words on it in terms of an agency?
 
-[00:15:33] David Shealy:  
+[00:15:33] David Shealy (recording):  
 It all looked official to me. One of the one had like a badge in his wallet, and the other one had a card. And up in the left-hand top corner, there was a red square.
 
-[00:15:43] Linda Moulton Howe:  
+[00:15:43] Linda Moulton Howe (recording):  
 How big was the square?
 
-[00:15:44] David Shealy:  
+[00:15:44] David Shealy (recording):  
 I'm sorry, it wasn't the left-hand corner, it was the right-hand corner.
 
-[00:15:47] Linda Moulton Howe:  
+[00:15:47] Linda Moulton Howe (recording):  
 Okay, how big was the square, and what color would it be compared to something I might know?
 
-[00:15:53] David Shealy:  
+[00:15:53] David Shealy (recording):  
 Right red.
 
-[00:15:54] Linda Moulton Howe:  
+[00:15:54] Linda Moulton Howe (recording):  
 Like a tomato?
 
-[00:15:56] David Shealy:  
+[00:15:56] David Shealy (recording):  
 Yeah.
 
-[00:15:56] Linda Moulton Howe:  
+[00:15:56] Linda Moulton Howe (recording):  
 And how big would that red square be?
 
-[00:15:59] David Shealy:  
+[00:15:59] David Shealy (recording):  
 I would imagine it was anywhere, it was about a half an inch square.
 
-[00:16:04] Linda Moulton Howe:  
+[00:16:04] Linda Moulton Howe (recording):  
 One half inch square. Now, what else was on that car?
 
-[00:16:09] David Shealy:  
+[00:16:09] David Shealy (recording):  
 It was a picture. It was a picture of a guy, but the guy in the picture didn't have glasses. Mm. And it had some writing underneath of it. Some writing underneath of it, and there may have been some kind of seal, like kind of in it somehow. Some kind of like a seal with a picture kind of on the seal.
 
-[00:16:34] Linda Moulton Howe:  
+[00:16:34] Linda Moulton Howe (recording):  
 Did either one of them say to you as they showed you identification, we are from?
 
-[00:16:41] David Shealy:  
+[00:16:41] David Shealy (recording):  
 No, they said that they had questions they wanted to ask me. Well, that's not the end of it because about three days after that happened, they got all these helicopters flying around here at three o'clock in the morning over where the sightings were, and they hovered in one spot behind my campground for forty five minutes with their lights on the ground.
 
-[00:17:02] Linda Moulton Howe:  
+[00:17:02] Linda Moulton Howe (recording):  
 Would you please go back to the night of Friday, August first? Start with exactly what started, how it happened. Tell me everything that you saw and heard.
 
-[00:17:12] David Shealy:  
+[00:17:12] David Shealy (recording):  
 Twelve o'clock at night.
 
-[00:17:13] Linda Moulton Howe:  
+[00:17:13] Linda Moulton Howe (recording):  
 Midnight.
 
-[00:17:14] David Shealy:  
+[00:17:14] David Shealy (recording):  
 Midnight. I'm laying in bed, and I started hearing choppers at a distance. Well, that's not unusual, really, to hear a chopper, but it's unusual to hear one flying low. And I knew it was flying low because I could hear the blades ricocheting off of the swamp, like boom, boom, boom, boom, boom, boom, like that. So about two o'clock, I tried to go back to sleep, but it just kept getting louder and louder. Well, when I went and looked in my yard, I could see that it was probably between six or eight helicopters a mile and a half north of my campground, in the area where they had been having these sightings of this Bigfoot creature. So I watched for a little bit. I went back inside. All I could see were lights moving around, like spotlights, searchlights. So I lay back down, and they keep getting closer. And the next thing I know, they were north of me. Then they're down further in the swamp to the east of me. And at three o'clock, they were south of my place, about a mile and a half. And at that point, at three o'clock, when I walked out on my back porch and looked out there, all of a sudden they all came together, and they put their lights down on the ground and they hovered. And figured they had spotted something, but they hovered there. It was incredible. They hovered stationary for forty-five minutes.
 
 [00:18:54] Linda Moulton Howe:  
