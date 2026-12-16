@@ -3819,7 +3819,7 @@ My granddad fell to his knees, and we thought he just passed out or something. I
 Well, I'm not sure how many people could look the devil, you know Lucifer, in the eye, and live through it.
 
 [03:12:18] Caller 45 (Mike):  
-Well, it's he said it, showed him to the bone when he when he talked to him like that, but
+Well, it's he said it chilled him to the bone when he when he talked to him like that, but
 
 [03:12:24] Art Bell:  
 I'm sure it would. Look, the program is over, and you get the Halloween honors.
