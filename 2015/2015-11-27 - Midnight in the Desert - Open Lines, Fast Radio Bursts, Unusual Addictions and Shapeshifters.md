@@ -2054,7 +2054,7 @@ Oh, really? So, in other words, you look people up. You
 I find them. Right.
 
 [01:46:17] Art Bell:  
-Trace your lineage, and then you have a dream and meet them.
+You trace your lineage, and then you have a dream and meet them?
 
 [01:46:21] Caller 23 (Fontaine):  
 Yes. And sometimes we get along, and sometimes we don't.
@@ -2899,10 +2899,10 @@ I have the love of the Lord in my heart. How dare you, Mister Bell?
 Oh my God, it's you! It's you, isn't it?
 
 [02:17:22] Caller 45:  
-No, it is not.
+No, it is not I.
 
 [02:17:25] Art Bell:  
-I. Hello, you're on the air. Okay, that's not going to work. Hello, you're on the air.
+Hello, you're on the air. Okay, that's not going to work. Hello, you're on the air.
 
 [02:17:38] Caller 46:  
 The X-Files, I still want to believe.
