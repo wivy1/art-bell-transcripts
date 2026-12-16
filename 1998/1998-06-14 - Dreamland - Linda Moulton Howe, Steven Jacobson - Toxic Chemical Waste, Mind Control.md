@@ -16,103 +16,103 @@ Wow!
 [00:03:01] Linda Moulton Howe:  
 Yeah, it was the largest swarm of these flying insects there in more than 50 years. The government is trying to help farmers protect rice and other crops. Another record breaker is the global climate. Recently, the National Oceanic and Atmospheric Administration told the Clinton administration at a White House meeting that not only was 1997 the warmest year on record, but that global temperatures in the first five months of 1998 have been unprecedented. NOAA Administrator James Baker told Vice President Al Gore and other scientists and reporters that global warming could be making the impact of El Ninos more severe and could explain why the past six months have set temperature records worldwide. Baker said, "This wetter and warmer winter that we've just experienced gives us a glimpse of what we can expect in a greenhouse gas, globally warmed world." And now there is a cooling trend in the Pacific known as La Niña, the opposite of El Niño, which could also mean increases in rainfall on the west coast in coming months. Another environmental contaminant, toxic chemicals such as PCBs, have been measured in high quantities in the fatty tissue of seals in the Barents Sea above Norway, and in even higher concentrations in the polar bears who eat those seals. And this month, the Times of London newspaper reported that scientists at the Norwegian Polar Institute have found polar bear cubs with both male and female sex organs that might be linked to increased toxic chemical waste in the Arctic waters. Russia, for example, has reportedly continued to produce PCBs for its electrical transformer manufacturing, and those industrial waste runoffs into the sea waters. Friday, I talked with Dr. Andrew Derocher, a Canadian zoologist studying the Arctic polar bears, who found what he calls "pseudo hermaphroditic cubs." He uses "pseudo" because technically, a hermaphroditic condition means that both male and female genitalia are fully functioning, but in the female cubs so far, the male genitalia are not. Dr. Derocher.
 
-[00:05:25] Andrew Derocher:  
+[00:05:25] Andrew Derocher (recording):  
 Well, basically, what we have is we have normal or fairly normal female genitalia, and what we have is an expression of a male genitalia right in front of the female genitalia. So we have a female vagina with a very small penis in front of them, basically. And so what these findings were basically found during the course of a long-term population monitoring and ecology study.
 
-[00:05:51] Linda Moulton Howe:  
+[00:05:51] Linda Moulton Howe (recording):  
 Which started what year?
 
-[00:05:53] Andrew Derocher:  
+[00:05:53] Andrew Derocher (recording):  
 Well, it goes back and has a long history at the Polar Institute, polar bear research, starting in about 1970. But my involvement with it has been for the last three years now here in Norway.
 
-[00:06:04] Linda Moulton Howe:  
+[00:06:04] Linda Moulton Howe (recording):  
 And when were the first hermaphroditic polar bears discovered?
 
-[00:06:10] Andrew Derocher:  
+[00:06:10] Andrew Derocher (recording):  
 That was in 1996, and we were alerted to that when we were doing some standard capture work, and we caught a sibling yearlings, one-year-old cubs that were still with their mother, and we do a standard check of the sex on the cubs, and we rolled them over, and it was quite clear that there was something wrong with the first one, and I rolled over the second one, and it was quite clear that it was exactly the same as the sibling.
 
-[00:06:36] Linda Moulton Howe:  
+[00:06:36] Linda Moulton Howe (recording):  
 Meaning that it had this small penis as well as a vaginal opening.
 
-[00:06:42] Andrew Derocher:  
+[00:06:42] Andrew Derocher (recording):  
 That's correct. Yes.
 
-[00:06:43] Linda Moulton Howe:  
+[00:06:43] Linda Moulton Howe (recording):  
 And when you say it was clear that something was wrong, what did you mean?
 
-[00:06:47] Andrew Derocher:  
+[00:06:47] Andrew Derocher (recording):  
 Well, I've been working on polar bears for almost 14, 15 years now, and I had not ever seen anything like this before. I can recall one instance in the Canadian Arctic seeing something a little bit abnormal, but certainly when I was quite alerted to it when I realized that it was two siblings that had exactly the same sort of abnormality, and so that's when we started to think a bit more closely about following or checking the females that we captured a little bit more closely for abnormalities, and I guess now we have seven females that we've captured in the last three years that have shown some sort of abnormality.
 
-[00:07:28] Linda Moulton Howe:  
+[00:07:28] Linda Moulton Howe (recording):  
 How and why could this be happening?
 
-[00:07:31] Andrew Derocher:  
+[00:07:31] Andrew Derocher (recording):  
 Well, the big difficulty we've got is that we're not really sure why we're seeing these sorts of abnormalities. The we have two sort of hypotheses. One is that this is fairly natural occurrence in mammals in general, and it's I mean these type of disorders are found in humans, in laboratory animals, and domestic animals.
 
-[00:07:51] Linda Moulton Howe:  
+[00:07:51] Linda Moulton Howe (recording):  
 What are the conditions in which this can arise in nature in other situations?
 
-[00:07:56] Andrew Derocher:  
+[00:07:56] Andrew Derocher (recording):  
 Well, there's an effect called a freemartin effect, and this would be the sort of situation where you may have a litter of puppies, let's say, and maybe you have five male puppies and one female puppy, and when they're inside the mother, what you can get is some basically hormone flow from the male puppies into the females, into the single female in this example, and what happens is then the female can start to show some masculine traits. And that's
 
-[00:08:25] Linda Moulton Howe:  
+[00:08:25] Linda Moulton Howe (recording):  
 An in uterine condition.
 
-[00:08:27] Andrew Derocher:  
+[00:08:27] Andrew Derocher (recording):  
 That's correct. Yes, and that's called the freemartin effect. Now, the other way that this can happen is that if you have perhaps a tumor in the mother, so we can have maybe an adrenal or an ovarian tumor, and what happens is you can get excessive androgen secretion, so too much of the male hormones coming across to a female that's in utero.
 
-[00:08:50] Linda Moulton Howe:  
+[00:08:50] Linda Moulton Howe (recording):  
 Either of these hypotheses seem to apply, however, to these cases.
 
-[00:08:56] Andrew Derocher:  
+[00:08:56] Andrew Derocher (recording):  
 Well, I mean, it's hard to say. I mean, we don't know what we're looking at here, we don't have a lot of information yet on the bears. I mean, the third real hypothesis is that we could be looking at hormone disruption that's induced by toxic chemicals, and that one has some credence as well as the other two because we're talking about the polar bears in the Barents Sea, Svalbard area. And these bears have higher levels of PCBs, these polychlorinated biphenyls. They're toxic chemicals, and these bears in the Svalbard area have higher levels than anywhere else in the Arctic. And we have some indication that these toxic chemicals are having effects on other elements of the bear's physiology. So it's quite possible that it could be affecting the hormones during the development of bears. So that that is one of our concerns.
 
-[00:09:49] Linda Moulton Howe:  
+[00:09:49] Linda Moulton Howe (recording):  
 Yes, one of the quotes in the article is that researchers have been trying to determine if links exist between manufactured chemicals and sexual deformities and diseases in humans. Such a link could explain why the sperm counts of men in industrialized countries have fallen in the last five decades. Could you comment on that?
 
-[00:10:10] Andrew Derocher:  
+[00:10:10] Andrew Derocher (recording):  
 Well, I'm not an endocrinologist, and I'm not really an ecotoxicologist either. My specialty is population ecology, so I tend I would prefer not to comment on things outside of my expertise. Really,
 
-[00:10:24] Linda Moulton Howe:  
+[00:10:24] Linda Moulton Howe (recording):  
 Do you think that's a viable hypothesis? However, that chemical and toxic pollution could be affecting not only polar bears but human males.
 
-[00:10:34] Andrew Derocher:  
+[00:10:34] Andrew Derocher (recording):  
 I believe it's a workable hypothesis. I think there's some very good data to indicate that toxic chemicals in general are influencing the sexual and functional development of humans in general. I think that evidence is getting quite clear, and certainly the link if it's in wildlife and it's certainly in humans and certain populations of humans in the world right now are quite dependent on wild populations for food sources, and certainly those populations of humans are at quite high risk for interference from these sorts of pollutants
 
-[00:11:12] Linda Moulton Howe:  
+[00:11:12] Linda Moulton Howe (recording):  
 Because they're eating the meat that is affected and the animals they're eating by all the PCBs and pollutants.
 
-[00:11:19] Andrew Derocher:  
+[00:11:19] Andrew Derocher (recording):  
 Exactly. Yes, exactly. And so I mean, there is some great concerns, particularly in the Arctic, for some of the people that are quite heavily reliant on marine mammal populations.
 
-[00:11:30] Linda Moulton Howe:  
+[00:11:30] Linda Moulton Howe (recording):  
 And have you found the same kinds of sexual characteristic changes in other creatures in the sea besides the polar bears?
 
-[00:11:39] Andrew Derocher:  
+[00:11:39] Andrew Derocher (recording):  
 There's not a lot of information on wild populations relative to this type of effect, so it's a little bit hard to tell. Right now, we're into a state where we're trying to collect information from other researchers around the pole, trying to find out what they're seeing relative to their polar bear populations that they're studying.
 
-[00:11:59] Linda Moulton Howe:  
+[00:11:59] Linda Moulton Howe (recording):  
 Well, polar bear is quite a ways up the food chain, so that would suggest that the PCBs entering the polar bear are coming from what it's eating, correct?
 
-[00:12:09] Andrew Derocher:  
+[00:12:09] Andrew Derocher (recording):  
 Their major food sources are three different species of seals. They eat ring seals, bearded seals, and harp seals, or Greenland seals. So what happens is, yes, you're correct that the toxic chemicals are moving up through the food chain, and through a process of what we call biomagnification, the polar bears are certainly at the top of the peak of the hill, basically, and are collecting all these toxic chemicals. Now, the problem with a lot of these things, like these PCBs, they are what we call lipophilic, meaning that they love fat, or that they attach themselves to fat molecules. And what's particularly hard on polar bears is that when they catch a ring seal or a bearded seal, these animals can contain up to 30 to 50 percent of their body weight as fat, this thick blubber layer. And when a polar bear catches a seal, it usually eats just the fat off of the seal. So what happens is there's this really steep jump between ringed and bearded seals, which are feeding lower down in the food chain. All of a sudden, you jump into polar bears, which are eating these highly polluted fat tissues.
 
-[00:13:18] Linda Moulton Howe:  
+[00:13:18] Linda Moulton Howe (recording):  
 Now, in terms of how this would work in the biology of the bear, they take in the PCBs and it's affecting their entire system. Why would it specifically affect the sexual, physical, the anatomy of the bear?
 
-[00:13:38] Andrew Derocher:  
+[00:13:38] Andrew Derocher (recording):  
 Well, we're not really clear on why these particular defects have been found. We're not drawing a link necessarily directly to toxic chemicals. It's just one hypothesis. But I mean, sexual differentiation is is a finely controlled hormonal issue. So by just changing hormonal concentrations slightly, it's a very sensitive area of development. And similar changes have been seen in other species of fish, where you can change the sexual characteristics of sex by changing hormone concentrations. So that we're seeing much more changes, many more changes in the polar bears than just in sort of the external anatomy. We believe that there's probably, we know there are physiological changes in the bears in response to these chemicals. We're seeing changes in circulating hormone levels. We're seeing changes in vitamin levels, and we also have some pretty strong indications of impaired immune function in some of the polar bears as well.
 
-[00:14:41] Linda Moulton Howe:  
+[00:14:41] Linda Moulton Howe (recording):  
 And what is the next step? You're going to keep linking now with other scientists, and what are what is your outline for the next several months?
 
-[00:14:50] Andrew Derocher:  
+[00:14:50] Andrew Derocher (recording):  
 Well, what we're doing now is actually our major research focus is not actually on these sort of anatomical traits relative to toxic chemicals, but we're entering into more directed studies on the immune system function in polar bears, and here, what our particular concern is, is these sorts of abnormalities. It appears that the females can still reproduce and have young, so that doesn't seem to be a problem as we know it now. So, but what our concern is that perhaps these PCBs are affecting the immune system. So, basically, if an animal's immune system is is impaired, what can happen is a disease that they would maybe be exposed to normally, they all of a sudden become extremely vulnerable to. So it's a little bit like not being able to fight off the common cold all of a sudden. So these bears may be able to succumb to diseases that they'd normally be able to fight off, and so that's our sort of our more immediate concern is how the immune system of these bears is functioning under this sort of in this type of environment of toxic chemicals.
 
-[00:15:56] Linda Moulton Howe:  
+[00:15:56] Linda Moulton Howe (recording):  
 If there was an immune problem and the polar bears did begin to die of diseases that otherwise they could have fought off with a healthy immune system, and the polar bear population became smaller and smaller, what else might happen as a consequence of the decline of polar bears?
 
-[00:16:16] Andrew Derocher:  
+[00:16:16] Andrew Derocher (recording):  
 Because it's at the top of the food chain, it's unlikely that we'd see any large extinction ripple through the food chain. It may be just that you just get an area that doesn't have polar bears anymore. And for myself, having worked in the Arctic for a long time, I can't really imagine that it would feel like the Arctic anymore without polar bears.
 
 [00:16:36] Linda Moulton Howe:  
