@@ -29,67 +29,67 @@ This afternoon, I talked with longtime Roswell investigator and nuclear physicis
 [00:06:00] Art Bell:  
 Always good to have him on the show. Stanton Friedman, coming up next. Any moment, any moment. Here he comes.
 
-[00:06:10] Stanton Friedman:  
+[00:06:10] Stanton Friedman (recording):  
 It certainly leaves a big hole in the notion that we've been able to check all the record. There isn't anything there that clearly we, the GAO, was not able to look at those records.
 
-[00:06:24] Linda Moulton Howe:  
+[00:06:24] Linda Moulton Howe (recording):  
 Well, in that you, no one has been able to look at the records if they were all destroyed.
 
-[00:06:29] Stanton Friedman:  
+[00:06:29] Stanton Friedman (recording):  
 Right. Yep. Quotes from the report itself: from Roswell Army Air Field, outgoing messages from October 1946 through December 1949 were destroyed. The document disposition form did not properly indicate the authority under which the disposal action was taken.
 
-[00:06:47] Linda Moulton Howe:  
+[00:06:47] Linda Moulton Howe (recording):  
 So nobody knows who destroyed the records or what.
 
-[00:06:50] Stanton Friedman:  
+[00:06:50] Stanton Friedman (recording):  
 That's right.
 
-[00:06:51] Linda Moulton Howe:  
+[00:06:51] Linda Moulton Howe (recording):  
 No record of it whatsoever. That to me is one of the bigger questions of where did the - we'll call it the inner sanctum, the secret government. Where did it begin to form, and how did it assume this kind of authority even that far back, to the point of destroying records, just almost at its own command without any record whatsoever.
 
-[00:07:21] Stanton Friedman:  
+[00:07:21] Stanton Friedman (recording):  
 Well, remember that we're dealing with immediate post-Manhattan Project times. The government had already long since established, especially in New Mexico, procedures for dealing with highly classified matters, and that, you know, we're lucky that there's even reference to records of some sort on the Manhattan Project. Dr. Vannevar Bush, also involved in Majestic Twelve and other bazillion other things, noted in his oral history that that project, which in today's dollars would have cost about $20 billion, that during the life of that project there were weekly meetings between or of him, General Leslie Groves, Dr. Conant, and Secretary of War Stimson. There were no secretary, no agenda, no minutes. There weren't any records, and they ran that huge project that way. So, right, meaning
 
-[00:08:15] Linda Moulton Howe:  
+[00:08:15] Linda Moulton Howe (recording):  
 That they were covering up almost as an inner sanctum government right from the beginning of the Manhattan Project.
 
-[00:08:20] Stanton Friedman:  
+[00:08:20] Stanton Friedman (recording):  
 Oh yeah, no question about it. And Roosevelt trusted these people, rightly so, I might add. I mean, there's never been any indication that there was any reason that he shouldn't have trusted them. He was busy with a little war to run, a big war to run, and we were getting kicked around at the early part of the war, especially when the Manhattan Project started. So it's understandable. What I'm saying is that you have to think in terms of a 1947 context, in which
 
-[00:08:45] Linda Moulton Howe:  
+[00:08:45] Linda Moulton Howe (recording):  
 They had a precedent for the one of the most secret projects in U.S. history being totally covered up and run from the president's office. So continuing an alleged crashed disc and retrieval operation in the same manner would not be surprising.
 
-[00:09:02] Stanton Friedman:  
+[00:09:02] Stanton Friedman (recording):  
 No, especially in the same place. This was New Mexico, Los Alamos, Kirtland, Sandia, White Sands was - that's where the first atom bomb was tested on the grounds of White Sands. And I'll guarantee you, they didn't pass out notices to all the people in the neighborhood about the first atom bomb test. They put out a press release saying, "Unfortunately, an ammunition dump had blown up, but fortunately, nobody was injured."
 
-[00:09:25] Linda Moulton Howe:  
+[00:09:25] Linda Moulton Howe (recording):  
 Well, I have also read from your letter to Mr. Richard Davis, Director of the National Security Analysis Office (GAO). Just quoting from you, you said having been to fifteen different document archives over the years, you raise this question: Was any special compartmented information above top secret reviewed for the GAO report? And you continued: It would appear that at the NSA, CIA, and FBI offices, the only material reviewed was related to FOIA, which is Freedom of Information requests, which almost by definition would not have been above top secret.
 
-[00:10:06] Stanton Friedman:  
+[00:10:06] Stanton Friedman (recording):  
 Yes, we are. They referred to the one memo that does mention clearly the crash stuff from Roswell and the balloon, possible balloon explanation, but they say nothing about a two-day later document which has J. Edgar Hoover himself. The document came from the FBI. I don't think there's any question of its authenticity. J. Hoover saying we need access to recovered discs because in the - and I can't tell whether it's S.W. or L.A. - case, the Army wouldn't allow us access. Well, this is two days after the other memo about Roswell. Surely mention of recovered disc got to be worth a look,
 
-[00:10:51] Linda Moulton Howe:  
+[00:10:51] Linda Moulton Howe (recording):  
 Right? And the date on the Hoover memo again was
 
-[00:10:55] Stanton Friedman:  
+[00:10:55] Stanton Friedman (recording):  
 The 10th, I believe,
 
-[00:10:57] Linda Moulton Howe:  
+[00:10:57] Linda Moulton Howe (recording):  
 Of July. Yeah,
 
-[00:10:58] Stanton Friedman:  
+[00:10:58] Stanton Friedman (recording):  
 And I would have thought that that memo would have been pursued. Yeah, the Hoover
 
-[00:11:03] Linda Moulton Howe:  
+[00:11:03] Linda Moulton Howe (recording):  
 FBI.
 
-[00:11:05] Stanton Friedman:  
+[00:11:05] Stanton Friedman (recording):  
 I mean, the FBI. First of all, we're dealing with the head of the FBI. Right. For a lot of years. Second, we're dealing with an organization which has within its ranks people who are experts at handwriting analysis,
 
-[00:11:17] Linda Moulton Howe:  
+[00:11:17] Linda Moulton Howe (recording):  
 And the very fact that that memo would not have been followed up in this GAO request does automatically raise a red flag about other sensitive compartmentalized information being off limits.
 
-[00:11:31] Stanton Friedman:  
+[00:11:31] Stanton Friedman (recording):  
 Yeah, it certainly does. And so, you know, I think the GAO is to be commended. I know they got a lot of strife from the outside. Some of the press was giving them a hard time, and the nasty, noisy, negativeists, of course, gave them a hard time for wasting time, money, effort, energy on such nonsense. You know, so I give them credit for that. I certainly give Congressman Schiff credit for having the guts to pursue it in the first place and to persist in the second place, and for taking the trouble in his press release to call attention to something that could just as easily have been buried, you know, he could have taken the viewpoint that, well, they didn't find anything. Instead, these red flags - the fact that historic records for two years were destroyed and should not have been destroyed - yep, and so on.
 
 [00:12:23] Linda Moulton Howe:  
