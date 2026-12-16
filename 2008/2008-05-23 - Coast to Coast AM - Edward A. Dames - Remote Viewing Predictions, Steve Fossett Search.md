@@ -1533,7 +1533,7 @@ Yeah, that's fine. Well, I said it's a you know it's a synonym anyway. Intent, c
 If it's aligned, if it's congruent with a person's heart, if their head and their heart are congruent, if they really believe in what, and it's not, it's there's not a disconnect, then yeah, it's very real and very powerful, and the whole is greater than the sum of its parts.
 
 [02:26:57] Art Bell:  
-Okay, international line. Good morning. I'm not told where you're calling from. Where, Art? Indeed, are you?
+Okay, international line. Good morning. I'm not told where you're calling from. Where indeed are you?
 
 [02:27:03] Caller 16:  
 Is this me?
