@@ -527,7 +527,7 @@ There are places in our national landscape so scarred by freedom sacrifice that 
 [01:48:12] Jason Walker:  
 A federal appeals court says Elian Gonzalez must stay in the United States until a decision is made on whether he should get an asylum hearing. At ruling, setting off wild celebrations in Miami's Little Havana, the boy's great uncle Lazaro Gonzalez says the family still believes it will be able to keep the child here in America.
 
-[01:48:32] Gonzalez family spokesman:  
+[01:48:32] Lázaro González statement (news recording, with interpreter):  
 La familia los Gonzales, the Gonzalez family, continues to believe in the laws of the United States and we will continue to pray for that. Can come true for Elian.
 
 [01:48:45] Jason Walker:  
