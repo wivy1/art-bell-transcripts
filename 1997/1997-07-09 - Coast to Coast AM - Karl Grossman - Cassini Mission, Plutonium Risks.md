@@ -1790,7 +1790,7 @@ The like the phone stayed on even though you're on the cordless. So I'm wonderin
 Well, there's no way to tell.
 
 [02:09:14] Caller 18 (Dale):  
-Yeah, I just say I've been listening to your show ever since Madman Markham was on.
+Yeah, I just say I've been listening to your show ever since Madman Marcum was on.
 
 [02:09:18] Art Bell:  
 That's a long time ago now.
