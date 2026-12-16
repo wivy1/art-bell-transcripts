@@ -44,7 +44,7 @@ Wow.
 [00:04:03] Linda Moulton Howe:  
 Yeah, and in addition to the fact that what has just happened on Jupiter could happen in our lifetime or maybe in the next thousand years to this Earth with yet unknown consequences, as the violence has subsided on Jupiter, it has raised even more mysteries now, with scientists who have some really interesting questions to solve.
 
-And among those are what all the black stuff at the impact sites? It might be sulfur, but no one knows for certain. How long will these big dark bruises stay on Jupiter's face now? And the answer is maybe months, and that they will be visible for amateur telescope watchers. So anyone listening who still wants to see these dark spots on Jupiter's face, they are visible through amateur telescopes right now.
+And among those are: What is all the black stuff at the impact sites? It might be sulfur, but no one knows for certain. How long will these big dark bruises stay on Jupiter's face now? And the answer is maybe months, and that they will be visible for amateur telescope watchers. So anyone listening who still wants to see these dark spots on Jupiter's face, they are visible through amateur telescopes right now.
 
 [00:04:55] Art Bell:  
 Linda, one thing that a lot of people are asking, I'm asking in my own mind with regard to the dark spots. Richard C. Hoagland, incidentally, thinks they're carbon, but whatever they are, Jupiter has a very violent atmosphere, and it's, it's surprising that in effect they have not been quickly erased.
