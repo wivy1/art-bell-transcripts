@@ -2246,7 +2246,13 @@ What I had a question for you, Doctor Paglini, is I'm a gentleman that has gone 
 I had mentioned earlier to concentrate on the attributes and the qualities of the individual that you want to attract to you. Most people will say I want a specific height, weight, coloring, and they forget to come from the soul and the heart. So what you are attracting and manifesting is that what you are fearing. You're constantly
 
 [02:19:15] Art Bell:  
-A lot of people do that. A lot of people do that. They attract what they don't want or fear. Right. And they do it again and again and again.
+A lot of people do that, don't they? A lot of people do that. They attract what they don't want or fear.
+
+[02:19:20] Evelyn Paglini:  
+Right.
+
+[02:19:20] Art Bell:  
+And they do it again and again and again.
 
 [02:19:22] Evelyn Paglini:  
 So we have to break the cycle.
