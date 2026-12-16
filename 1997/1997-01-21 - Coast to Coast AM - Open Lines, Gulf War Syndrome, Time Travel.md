@@ -3343,7 +3343,7 @@ That you know, I've been sticking pretty close to everything that you've been ta
 Correct.
 
 [02:20:29] Caller 51:  
-And so I was thinking that do you think there's at all a possibility that the individuals, do you think there's at all a possibility that the individuals connected with all this information are being genuine and it's not a fraud, and yet it appears to be presented that way? And
+And so I was thinking that do you think there's at all a possibility that the individuals connected with all this information are being genuine and it's not a fraud, and yet it appears to be presented that way? And
 
 [02:20:50] Art Bell:  
 No, if you're asking my opinion, my opinion is there is a fraud,
