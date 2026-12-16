@@ -757,7 +757,7 @@ It's Randle, Kevin.
 Yeah. Okay, good. Tell everybody, Kevin, how they can get your book.
 
 [01:01:20] Kevin Randle:  
-Well, it's in the bookstores, of course. So get to the bookstore; you can do it that way. But it's also available through 1-800-462-6420, so they can call that that that toll free number.
+Well, it's in the bookstores, of course. So get to the bookstore; you can do it that way. But it's also available through 1-800-462-6420, so they can call that toll free number.
 
 [01:01:38] Art Bell:  
 Give us that number one more time, please.
@@ -802,7 +802,7 @@ Again, we just don't-
 He was asking you about the possibility of another craft or a small-
 
 [01:03:11] Kevin Randle:  
-Yes, yes, I know, and and and the thing is, we just don't have enough enough information. We've got a field of metallic debris. We've got a an area, an impact site where where craft and bodies were found. We don't know what else we picked up there. We we're basing it on the eyewitness testimony of the people who were involved, and until we can get better better data, it's very hard to guess exactly why we had such a large field of metallic debris.
+Yes, yes, I know, and the thing is, we just don't have enough enough information. We've got a field of metallic debris. We've got a an area, an impact site where where craft and bodies were found. We don't know what else we picked up there. We we're basing it on the eyewitness testimony of the people who were involved, and until we can get better better data, it's very hard to guess exactly why we had such a large field of metallic debris.
 
 [01:03:34] Unknown Speaker 6:  
 Mm-hmm.
@@ -1137,7 +1137,7 @@ Presently, or to be grammatically correct, at the present, we believe that all w
 All right, I've got a lot of faxes here. Here's one of them, Kevin. It's a two-part question. Two things bothered me about the testimony of Steve McKenzie. He said he was an intelligence officer, radar operator, and a key person to the crash site. From what I know of the military, people are pigeonholed into specific roles. How could McKenzie do all these things?
 
 [01:25:39] Kevin Randle:  
-Well, the the the reader has misunderstood, probably because we didn't make it clear. McKenzie was not a radar operator. He was an intelligence officer who had been sent to monitor the operation, monitor the radars at White Sands. All he was doing was watching what was going on. He was not a radar operator. But when you, when you move into the intelligence field, oftentimes people are put in a lot of different situations to monitor things and prepare reports.
+Well, the reader has misunderstood, probably because we didn't make it clear. McKenzie was not a radar operator. He was an intelligence officer who had been sent to monitor the operation, monitor the radars at White Sands. All he was doing was watching what was going on. He was not a radar operator. But when you, when you move into the intelligence field, oftentimes people are put in a lot of different situations to monitor things and prepare reports.
 
 But the idea that McKenzie wasn't, in fact, a radar operator is something that others have questioned us on, and so it's clear from the book that we made a mistake in not clarifying that he was not a radar operator per se.
 
@@ -1272,7 +1272,7 @@ All right, and this comes from Dan. I like this kind of question from Phoenix. A
 [01:35:22] Kevin Randle:  
 Well, first of all, we've already sort of done that. Clearly, stuff was missed because Bill Brazel found little bits and pieces of debris for the next couple of years, and and had a cigar box full of them that the military finally came and took away from him after after he mentioned that he had them.
 
-We performed what would be the first scientific expedition to the the debris field in 1989. We sunk more than 200 holes based on an archaeological grid system, searching for any kind of material. We dug up the yucca plants that looked like they were 40 years old to see if there was anything trapped in the the the root system. We looked at the sinkholes. We looked in the caves. We looked all over. We found nothing. Doesn't mean there's nothing there. No, you have to go look. We have attempted to do that, and we'd like to get back and do it again.
+We performed what would be the first scientific expedition to the the debris field in 1989. We sunk more than 200 holes based on an archaeological grid system, searching for any kind of material. We dug up the yucca plants that looked like they were 40 years old to see if there was anything trapped in the root system. We looked at the sinkholes. We looked in the caves. We looked all over. We found nothing. Doesn't mean there's nothing there. No, you have to go look. We have attempted to do that, and we'd like to get back and do it again.
 
 The one thing we have to remember is this is a working ranch. We had to dodge the cattle and the sheep that were on the ranch because it's a working ranch, and there's only certain times of the year we get access to the property to do so.
 
