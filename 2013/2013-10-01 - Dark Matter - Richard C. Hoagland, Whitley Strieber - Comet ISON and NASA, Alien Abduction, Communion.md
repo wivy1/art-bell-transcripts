@@ -275,19 +275,19 @@ Looks really corroded and beat up and.
 Although there is, of course, a shiny part of it, and that that's also very very hard to account for.
 
 [00:29:58] Richard C. Hoagland:  
-Well, when
+Well,
 
 [00:29:58] Art Bell:  
-You want to call it a rock.
+When you want to call it a rock.
 
 [00:30:00] Richard C. Hoagland:  
-Yeah, when you have a piece of metal in the desert and it gets sandblasted by by sandstorms, wind, it
+Yeah, when you have a piece of metal in the desert and it gets sandblasted by by sandstorms, wind,
 
 [00:30:05] Art Bell:  
-Might look like that. It gets
+It might look like that.
 
 [00:30:07] Richard C. Hoagland:  
-Shiny. Oh, absolutely! You know, just go to any desert and look at old beer cans or whatever. They don't have any labels anymore, Coke cans, but they're shiny as heck because the sand sandblasted them.
+It gets shiny. Oh, absolutely! You know, just go to any desert and look at old beer cans or whatever. They don't have any labels anymore, Coke cans, but they're shiny as heck because the sand sandblasted them.
 
 [00:30:17] Art Bell:  
 That's that's.
