@@ -455,7 +455,13 @@ No, they didn't.
 Well, that's what they say.
 
 [00:20:39] Richard C. Hoagland:  
-Yeah, but he's an agent. Come on, guys. I don't know that he's an agent. Makes it very interesting. What is Percy and his colleagues' agenda in writing that?
+Yeah, but he's an agent. Come on, guys.
+
+[00:20:42] Wayne Green:  
+I don't know that he's an agent.
+
+[00:20:43] Richard C. Hoagland:  
+Makes it very interesting. What is Percy and his colleagues' agenda in writing that?
 
 [00:20:47] Art Bell:  
 All right, gentlemen, hold on. We're at the bottom of the hour. We'll come back and we'll do more.
@@ -608,10 +614,10 @@ When you do a show that puts up fake straw men and doesn't destroy the mock argu
 No, I've heard that argument about the flag many times, but I've looked at the videos very carefully.
 
 [00:32:31] Richard C. Hoagland:  
-So have I.
+So have I. And I looked at the live stuff when it was being done.
 
 [00:32:32] Wayne Green:  
-And I looked at the live stuff when it was being done, and I didn't see any way that that flag could wave the way it did.
+And I didn't see any way that that flag could wave the way it did.
 
 [00:32:41] Art Bell:  
 Well, yeah, but Wayne, if there was a wire there and he was sitting one pole into another, essentially, there would have been motion. If it was a wire,
@@ -710,7 +716,10 @@ They said, according to the fellow from NASA, anybody who doesn't believe that w
 Yeah, he did say that,
 
 [00:36:53] Wayne Green:  
-And but that was his only answer. He didn't answer any of the other arguments. I think that you and Richard, I think you and Richard both agree.
+And but that was his only answer. He didn't answer any of the other arguments.
+
+[00:36:57] Art Bell:  
+I think that you and Richard, I think you and Richard both agree.
 
 [00:37:00] Richard C. Hoagland:  
 How do you explain away the fact that photographic film, certainly circa 1969, could not take short exposures showing the lunar surface well focused and well lit and show stars in the same frame? It just physically could not happen.
