@@ -173,7 +173,7 @@ My name is Linda.
 Linda.
 
 [00:25:09] Caller 4 (Linda):  
-And I'm in Peonia, Colorado.
+And I'm in Paonia, Colorado.
 
 [00:25:12] Art Bell:  
 All right.
