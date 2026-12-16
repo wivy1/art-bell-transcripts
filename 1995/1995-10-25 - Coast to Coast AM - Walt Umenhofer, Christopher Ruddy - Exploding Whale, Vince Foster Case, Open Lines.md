@@ -68,7 +68,7 @@ So I got the local air pollution guy, Vern Atkinson, and I had a realtor by the 
 Right.
 
 [00:10:13] Walt Umenhofer:  
-And we were, by the way, we're also trying to, we were going to promote a port revenue bond. That's the reason we were working through the port commissioner. So I said, " Well, where is he?" He says, " Well, he's out at the north jetty. There's a whale washed ashore out there." So when we got all the information, we said, " Well, what the hell, we're here. Let's go see the whale.
+And we were, by the way, we're also trying to, we were going to promote a port revenue bond. That's the reason we were working through the port commissioner. So I said, " Well, where is he?" He says, " Well, he's out at the north jetty. There's a whale washed ashore out there." So when we got all the information, we said, "Well, what the hell, we're here. Let's go see the whale."
 
 [00:10:31] Art Bell:  
 Well, sure. Why not?
