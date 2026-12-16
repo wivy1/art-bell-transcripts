@@ -698,7 +698,7 @@ And that's exactly right. They had to sign it.
 Oh, they had no choice. There was great political pressure, and then he continues on
 
 [00:29:13] Bill Clinton (recording):  
-By investing fully $4 billion, we will be able to provide quality medical care for these children, everything from regular checkups to major surgery.
+By investing fully $24 billion, we will be able to provide quality medical care for these children, everything from regular checkups to major surgery.
 
 [00:29:22] David John Oates:  
 And then he says, "See the fake, look it up."
