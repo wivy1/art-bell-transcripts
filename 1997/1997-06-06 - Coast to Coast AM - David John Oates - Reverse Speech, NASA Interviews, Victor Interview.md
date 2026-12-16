@@ -2243,4 +2243,19 @@ All right. On that note, we're going to have to end it, David. I want to thank y
 Thank you very much.
 
 [03:18:13] Art Bell:  
-You're going to have a very busy day, David. I suspect that. Be safe. And you too. Take care. All right, that's it, folks. We're out of time. From the High Desert, I'm Art Bell. Good night. The Talk Station, AM 1500, KSTP.
+You're going to have a very busy day, David.
+
+[03:18:16] David John Oates:  
+I suspect that.
+
+[03:18:18] Art Bell:  
+Be safe.
+
+[03:18:19] David John Oates:  
+And you too.
+
+[03:18:20] Art Bell:  
+Take care. All right, that's it, folks. We're out of time. From the High Desert, I'm Art Bell. Good night.
+
+[03:18:28] KSTP Announcer:  
+The Talk Station, AM 1500, KSTP.
