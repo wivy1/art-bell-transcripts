@@ -53,7 +53,13 @@ Actually, it's much that way. By the way, I think in broadcasting as well, peopl
 Right
 
 [00:12:08] Art Bell:  
-We tend to be type A's and burn quickly and have short lives right and we drop dead on the newsroom floor off too often yeah in my case why it's just a head a header right into my desk here you know with a very dramatic clunk on the air and that'd be about it right so I think you did make indeed a wise decision now there are some interesting things happening between what was your business and what is my business now broadcasting and television news and the various types of magazine shows that are on television and now even with newspapers around the country, things are changing, and the line between news and entertainment and information that may or may not be true is all beginning to get blurred. It's occurred most particularly in the last few years. Did you, prior to your retirement, begin to notice that?
+We tend to be type A's and burn quickly and have short lives.
+
+[00:12:12] Phillip H. Krapf:  
+Right, and we drop dead on the newsroom floor off too often.
+
+[00:12:15] Art Bell:  
+Yeah, in my case why it's just a head a header right into my desk here you know with a very dramatic clunk on the air and that'd be about it right so I think you did make indeed a wise decision now there are some interesting things happening between what was your business and what is my business now broadcasting and television news and the various types of magazine shows that are on television and now even with newspapers around the country, things are changing, and the line between news and entertainment and information that may or may not be true is all beginning to get blurred. It's occurred most particularly in the last few years. Did you, prior to your retirement, begin to notice that?
 
 [00:13:08] Phillip H. Krapf:  
 In my at the Los Angeles Times, I didn't really see too much of it. No, I've seen more of it since I've retired and it's been five years. I have seen it in television, but well,
@@ -152,7 +158,7 @@ Yeah, you're even seeing it. I think in the newspapers themselves. I think even 
 Well, you were once a cub reporter. If you were to advise somebody lusting for a journalistic career today, having made it to the top yourself, what would you say to them?
 
 [00:21:32] Phillip H. Krapf:  
-What would I say to someone who's lusting for it? There are. I don't know. All I know is that I heard that someone was telling me I went to a state college in Northridge, and I heard somebody told me that many of the journalism students out there hope to get careers in journalism, and a lot of them didn't even subscribe to a newspaper. You have to read. You have to read a newspaper. You have to get the language into your bones. You can't just pick it up on television. So read if you want to write you have to read.
+What would I say to someone who was lusting for a journalistic career? There are. I don't know. All I know is that I heard that someone was telling me I went to a state college in Northridge, and I heard somebody told me that many of the journalism students out there hope to get careers in journalism, and a lot of them didn't even subscribe to a newspaper. You have to read. You have to read a newspaper. You have to get the language into your bones. You can't just pick it up on television. So read if you want to write you have to read.
 
 [00:22:24] Art Bell:  
 I recall watching a movie, All the President's Men. I'm sure you saw that, right? A remarkable story of Woodward and Bernstein, right? And you know how it all came down. And there were constantly meetings in which they were trying to determine if a story that they were about to run would end up in some way causing the newspaper grief and financial judgments, and whether something could be said legally. Right? Does an editor, as you were at the L.A. Times, spend a lot of time doing that kind of work?
@@ -164,7 +170,7 @@ Well, that's pretty traditional in journalism. Where you have to have corroborat
 Well, the editor at the Post during the course of that made some rather, if they portrayed it correctly, some rather chancy, out on a limb kind of decisions. Would you have done that? I'm sure you asked yourself as you watched that movie.
 
 [00:24:02] Phillip H. Krapf:  
-I really wouldn't be presumptuous not to put myself in the place of Ben Bradlee.
+I really wouldn't be presumptuous enough to put myself in the place of Ben Bradlee.
 
 [00:24:10] Art Bell:  
 Right.
@@ -200,7 +206,7 @@ No, I don't think so.
 I don't think so either. I don't think so. I don't think so either. All right, bye bye. By the way, do you, from time to time, go back and visit your colleagues at the times?
 
 [00:25:21] Phillip H. Krapf:  
-No, I haven't. I haven't. When I first retired, I did. I was. I felt like I had been kind of thrown out of the family. When you leave a when you leave a job like that, a place like that, you better know who you are, and because it's almost like a it's almost like a death in the family. You often you find out you are no longer part of that family, and I admit I missed it, and I went back a couple of times, but I don't go back anymore. I haven't been back for all, see, probably almost four years.
+No, I haven't. I haven't. When I first retired, I did. I was. I felt like I had been kind of thrown out of the family. When you leave a when you leave a job like that, a place like that, you better know who you are, and because it's almost like a it's almost like a death in the family. All of a sudden, you find out you are no longer part of that family, and I admit I missed it, and I went back a couple of times, but I don't go back anymore. I haven't been back for all, see, probably almost four years.
 
 [00:25:50] Art Bell:  
 Phillip, a lot of times it is like a death in the family when people retire, particularly from that kind of a job. Right, it's they die. I mean, they just sort of roll over and die. Right, thankfully that has not happened to you, obviously.
@@ -290,7 +296,13 @@ Woke up. There was a bluish white light filling the room. I just thought I had f
 Where did the bluish white light appear to be coming from, or was it just sort of?
 
 [00:29:03] Phillip H. Krapf:  
-It was. It was just. It just filled the room. Filled the room. Just filled the room.
+It was. It was just. It just filled the room.
+
+[00:29:05] Art Bell:  
+Filled the room.
+
+[00:29:06] Phillip H. Krapf:  
+Just filled the room.
 
 [00:29:07] Art Bell:  
 That sounds like a movie.
@@ -1646,7 +1658,7 @@ Remember that. Well, that guy said that there's multidimensional beings that are
 Mm-hmm. Well, that's a worry for us all. In other words, that Phillip, what they told you was a great big setup. But again, all your instincts as a newspaperman tell you that they were what they seemed to be, right?
 
 [01:53:52] Phillip H. Krapf:  
-I took him at their word
+I took them at their word.
 
 [01:53:53] Art Bell:  
 Because that's that really is very very important when you're contemplating contact.
@@ -1742,4 +1754,4 @@ I'm so honored you decided to come on my program and tell all of this.
 It's been my pleasure.
 
 [01:57:00] Art Bell:  
-Thank you, my friend, and I hope you sell a gazillion books. I'm sure you will. Thank you very much, Phillip Krapf, my guest. Thank you very much, Phillip, and good night. And again, if you would like his book entitled "The Contact Has Begun," call 1-800-654-5126 or B. Dalton or whatever to get a copy of this program. Call 1-800-917-4278.
+Thank you, my friend, and I hope you sell a gazillion books. I'm sure you will. Thank you very much, Phillip Krapf, my guest. Thank you very much, Phillip, and good night. And again, if you would like his book entitled "The Contact Has Begun," call 1-800-654-5126 or B. Dalton or whatever. To get a copy of this program, call 1-800-917-4278.
