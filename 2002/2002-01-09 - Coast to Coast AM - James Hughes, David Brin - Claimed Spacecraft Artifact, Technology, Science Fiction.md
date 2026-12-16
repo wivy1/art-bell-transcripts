@@ -676,10 +676,10 @@ Okay. First of all, do you agree that everything is infinitely complex?
 Yes.
 
 [00:33:25] James Hughes:  
-Okay. Now, then, do you believe that all things have to eat, and that they have to absorb specialists, specialists, because their infinitely complex daily activities require special special know, and so therefore they have to eat. Everything
+Okay. Now, then, do you believe that all things have to eat, and that they have to absorb specialists, specialists, because their infinitely complex daily activities require special things, you know, and so therefore they have to eat. Everything has to eat.
 
 [00:33:49] Art Bell:  
-Has to eat. Everything has to eat. You mean like inanimate objects? They eat something. Well,
+Everything has to eat. You mean like inanimate objects? They eat something. Well,
 
 [00:33:53] James Hughes:  
 Yeah. There there are no inanimate objects. Everything is alive.
