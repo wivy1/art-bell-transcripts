@@ -397,8 +397,11 @@ Outstanding website, guy.
 [00:32:43] Art Bell:  
 Ah, it is something, isn't it? Well, that's the doings of Keith Rowland. I just contribute stuff.
 
-[00:32:49] Caller 7 (Cliff):  
-Where are you? This is Cliff, Clear Lake, California. Catch you on KKOH or KFRE in Fresno, depending on which way the wind blows.
+[00:32:49] Art Bell:  
+Where are you?
+
+[00:32:50] Caller 7 (Cliff):  
+This is Cliff, Clear Lake, California. Catch you on KKOH or KFRE in Fresno, depending on which way the wind blows.
 
 [00:32:58] Art Bell:  
 Yeah, isn't it fun? Anyway, what's up?
