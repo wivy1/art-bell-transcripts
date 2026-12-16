@@ -14,10 +14,10 @@ You are about to hear from one of the pioneers in ufology, contactee research, a
 Thank you, Art. Pleasure to be here.
 
 [00:03:42] Art Bell:  
-Well, been around doing this for a while, huh? For a
+Well, you've been around doing this for a while, huh?
 
 [00:03:47] R. Leo Sprinkle:  
-While, yes.
+For a while, yes.
 
 [00:03:48] Art Bell:  
 How long, actually?
