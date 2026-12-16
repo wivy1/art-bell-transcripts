@@ -957,7 +957,13 @@ Well, to me that makes them rather interpretive.
 Well, they're not interpretive. One.
 
 [01:29:02] Art Bell:  
-I'm sorry, Ellen. I'm just a lay type person who looks at a photograph and says, that looks like a UFO, a disc, or a UFO, or it doesn't. I mean, you know, it's not halfway there. It's not like if I close my eyes and I look at that shape, I might think it's this. You know.
+I'm sorry, Ellen. I'm just a lay type person who looks at a photograph and says, that looks like a UFO, a disc, or a UFO.
+
+[01:29:11] Ellen Crystall:  
+Or it doesn't.
+
+[01:29:12] Art Bell:  
+I mean, you know, it's not halfway there. It's not like if I close my eyes and I look at that shape, I might think it's this. You know.
 
 [01:29:19] Ellen Crystall:  
 All right. It would be if you take a photograph of a person from a distance in a forest.
