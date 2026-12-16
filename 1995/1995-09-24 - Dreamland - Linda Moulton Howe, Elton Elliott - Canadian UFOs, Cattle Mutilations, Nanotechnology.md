@@ -34,157 +34,157 @@ Yeah, maybe we are at that time finally. And as Ray Santilli said in the intervi
 [00:07:11] Art Bell:  
 All the way from Canada.
 
-[00:07:13] Unknown Speaker 1:  
+[00:07:13] Unknown Speaker 1 (recording):  
 I walked out there and checked my cows and got to the end of the corral, and then I heard something like a like a tractor, like a machine running, say about a half a mile away or a mile away, just a hum, a hum, eh? And I looking around and I spotted this thing down there in the field.
 
-[00:07:33] Linda Moulton Howe:  
+[00:07:33] Linda Moulton Howe (recording):  
 What did you see?
 
-[00:07:33] Unknown Speaker 1:  
+[00:07:33] Unknown Speaker 1 (recording):  
 It was about a quarter of mile away. It was kind of greenish, looked like in a saucer shape, and it was. It looked like it was sitting maybe about two feet off the ground. It wasn't really embedded into the into the grass and debris down there. It was just kind of maybe lifted up about three feet off the ground, something that. And I just stared at it, and of course the hair in the back of neck kind of stands up, and it gives you a funny feeling. And I had a flashlight. I never even lit the flashlight because I thought, well, I didn't want to be seen. I just wanted to watch. And then I made some kind of a remark like, " What in the hell do you bastards want?" or something like that from me, eh? You know, I said, real loud, eh? And I just watched it, and there was I seen two figures, two little figures come around on each side of it, like you know, from the glare from it from the machine, you could see these two figures in front. It was, you know, it was dark, eh? What
 
-[00:08:37] Linda Moulton Howe:  
+[00:08:37] Linda Moulton Howe (recording):  
 Did they look like?
 
-[00:08:39] Unknown Speaker 1:  
+[00:08:39] Unknown Speaker 1 (recording):  
 Oh, I don't know. They were about, I'd say maybe two and a half, three feet tall or something like that, and ah, they looked something like a half, half dinosaur and half man or something like. They kind of had long, skinny bodies and longer heads on them.
 
-[00:08:56] Linda Moulton Howe:  
+[00:08:56] Linda Moulton Howe (recording):  
 Okay, so something that was sort of lizard-like or reptilian-looking. looking.
 
-[00:09:00] Unknown Speaker 1:  
+[00:09:00] Unknown Speaker 1 (recording):  
 Yeah, something like that. I can recall. They, I didn't see no long tails on them or anything, but you know they were just, and they kind of just scurried around in front there for half a second and made themselves more or less visible to me. And all of a sudden the thing took off. Eh? I can't remember if I talked it before I seen them. I think I I seen them first before I said, " What the hell do you guys want from me?" You know.
 
-[00:09:25] Linda Moulton Howe:  
+[00:09:25] Linda Moulton Howe (recording):  
 Mhm.
 
-[00:09:26] Unknown Speaker 1:  
+[00:09:26] Unknown Speaker 1 (recording):  
 And then I then the thing just lifted up, kind of went into light, like changed into a light color, like you know, kind of an orangish yellow color.
 
-[00:09:36] Linda Moulton Howe:  
+[00:09:36] Linda Moulton Howe (recording):  
 So went from green to orangish yellow.
 
-[00:09:38] Unknown Speaker 1:  
+[00:09:38] Unknown Speaker 1 (recording):  
 Yep. And it just hovered above the trees there and just more or less fit in like a not like a star, but you know, like it was. You could tell it was different. It was just above the tree line, and I walked to the house here, and I woke up the family and said, " Look, you guys, see that light over there?" I said it was just on the ground over there. I said it was green. I said, " No, it's very yellow." And we watched it for a few minutes, and finally started to move a little bit. We went to bed.
 
-[00:10:08] Linda Moulton Howe:  
+[00:10:08] Linda Moulton Howe (recording):  
 After that, did you have any animal mutilations that spring?
 
-[00:10:15] Unknown Speaker 1:  
+[00:10:15] Unknown Speaker 1 (recording):  
 Yeah. In fact, I think we did. Down in another pasture, we had the kids and the wife went down to check the cows, and they said there was a calf there with the ears cut off.
 
-[00:10:26] Linda Moulton Howe:  
+[00:10:26] Linda Moulton Howe (recording):  
 Mm-hmm.
 
-[00:10:28] Unknown Speaker 1:  
+[00:10:28] Unknown Speaker 1 (recording):  
 Flush with the head.
 
-[00:10:29] Linda Moulton Howe:  
+[00:10:29] Linda Moulton Howe (recording):  
 And that was what month?
 
-[00:10:30] Unknown Speaker 1:  
+[00:10:30] Unknown Speaker 1 (recording):  
 That was in '94 of the summer, I guess.
 
-[00:10:33] Linda Moulton Howe:  
+[00:10:33] Linda Moulton Howe (recording):  
 Okay, so not maybe a month or two after the sighting
 
-[00:10:37] Unknown Speaker 1:  
+[00:10:37] Unknown Speaker 1 (recording):  
 In. Oh, probably two, three months after.
 
-[00:10:39] Linda Moulton Howe:  
+[00:10:39] Linda Moulton Howe (recording):  
 Okay.
 
-[00:10:40] Unknown Speaker 1:  
+[00:10:40] Unknown Speaker 1 (recording):  
 Yeah, the calf had the ears cut off.
 
-[00:10:42] Linda Moulton Howe:  
+[00:10:42] Linda Moulton Howe (recording):  
 Okay.
 
-[00:10:43] Unknown Speaker 1:  
+[00:10:43] Unknown Speaker 1 (recording):  
 When they went and seen it, and they come home and told me, and I said the next day, I said, " Well, let's go look." I said, " You know, it's awful odd." One or two days later, and then we couldn't find the calf at all. Couldn't find the calf at all, and we found the cow. Yeah, she was dead. A had been mutilated at the back end, and the face was done pretty good on her.
 
-[00:11:05] Linda Moulton Howe:  
+[00:11:05] Linda Moulton Howe (recording):  
 And then that was the mother of the calf that had disappeared.
 
-[00:11:09] Unknown Speaker 1:  
+[00:11:09] Unknown Speaker 1 (recording):  
 Yes.
 
-[00:11:10] Linda Moulton Howe:  
+[00:11:10] Linda Moulton Howe (recording):  
 And on the head, what was taken from the cow, the mother cow?
 
-[00:11:15] Unknown Speaker 1:  
+[00:11:15] Unknown Speaker 1 (recording):  
 The jaw, like all the meat back on the jaw and the back end of her.
 
-[00:11:21] Linda Moulton Howe:  
+[00:11:21] Linda Moulton Howe (recording):  
 How long have you been ranching and farming in this same farm area?
 
-[00:11:27] Unknown Speaker 1:  
+[00:11:27] Unknown Speaker 1 (recording):  
 Since about 1970 or 71.
 
-[00:11:30] Linda Moulton Howe:  
+[00:11:30] Linda Moulton Howe (recording):  
 Okay, so at least 25 years in the same farm.
 
-[00:11:33] Unknown Speaker 1:  
+[00:11:33] Unknown Speaker 1 (recording):  
 Yeah.
 
-[00:11:34] Linda Moulton Howe:  
+[00:11:34] Linda Moulton Howe (recording):  
 And over those 25 years, how many animals have you lost to this unusual death with excisions of tissue?
 
-[00:11:41] Unknown Speaker 1:  
+[00:11:41] Unknown Speaker 1 (recording):  
 Oh, we've got to be in the 20s somewhere. Well, we've the nearest we can figure it's been probably about. Well, we've had 12 this year, so I'd say probably near 20, 24 somewhere in that area over the years.
 
-[00:11:57] Linda Moulton Howe:  
+[00:11:57] Linda Moulton Howe (recording):  
 All right. And what's been the average value on the animals that you've lost this year? How much? How many dollars per animal?
 
-[00:12:04] Unknown Speaker 1:  
+[00:12:04] Unknown Speaker 1 (recording):  
 Oh, probably around the eight hundred dollar mark or something. So commercial cows, eh?
 
-[00:12:09] Linda Moulton Howe:  
+[00:12:09] Linda Moulton Howe (recording):  
 Right.
 
-[00:12:09] Unknown Speaker 1:  
+[00:12:09] Unknown Speaker 1 (recording):  
 Not purebred, or nothing, but it does hurt.
 
-[00:12:12] Linda Moulton Howe:  
+[00:12:12] Linda Moulton Howe (recording):  
 Yeah, that's about nine thousand six hundred, or almost ten thousand dollars in animals.
 
-[00:12:17] Unknown Speaker 1:  
+[00:12:17] Unknown Speaker 1 (recording):  
 In this summer, yeah.
 
-[00:12:20] Linda Moulton Howe:  
+[00:12:20] Linda Moulton Howe (recording):  
 Now, are you are you able to get any insurance money on these animals?
 
-[00:12:24] Unknown Speaker 1:  
+[00:12:24] Unknown Speaker 1 (recording):  
 Well, Linda, the problem we have here is the insurance policy reads if it's mutilated, they'll pay. But we can't find anybody that wants to come out and tell us it's mutilated, even though they can see it.
 
-[00:12:40] Linda Moulton Howe:  
+[00:12:40] Linda Moulton Howe (recording):  
 And what is it in terms of your own mind as you look at these twelve animals this year and the others in the past that makes them different from predator kills?
 
-[00:12:50] Unknown Speaker 1:  
+[00:12:50] Unknown Speaker 1 (recording):  
 What's the difference?
 
-[00:12:51] Linda Moulton Howe:  
+[00:12:51] Linda Moulton Howe (recording):  
 Yeah, from your point of view.
 
-[00:12:52] Unknown Speaker 1:  
+[00:12:52] Unknown Speaker 1 (recording):  
 Oh, there's there's no doubt. My mind, like a predator, will pull. These are real nice. These are cut so nice, carved away with a knife. For instance, like even after a few days, the hooves, the hooves on the cows, you know, they'll pull right off like they've been, you know, like just the same as if there's any horns on them. Mine never had no horns now, but two years ago I had one with horns. You could grab that horn and pull it right off, and all you had left was just the meaty part of the horn inside.
 
-[00:13:27] Linda Moulton Howe:  
+[00:13:27] Linda Moulton Howe (recording):  
 Right.
 
-[00:13:28] Unknown Speaker 1:  
+[00:13:28] Unknown Speaker 1 (recording):  
 Now this kind of rigamoros, but it takes time, like two or three years, on a normal basis. Like, you know, you can you can butcher a bull, you can kill a bull, take the head, and you'll never pull the horns off. It can hang hang there for years. You know what I mean?
 
-[00:13:44] Linda Moulton Howe:  
+[00:13:44] Linda Moulton Howe (recording):  
 Right.
 
-[00:13:46] Unknown Speaker 1:  
+[00:13:46] Unknown Speaker 1 (recording):  
 And whereas these here, you can grab and just pull the horn right off. Some form of energy has been exerted on these animals. And this is where our problem is coming in. If these guys would acknowledge it, that it's not predators,
 
-[00:14:00] Linda Moulton Howe:  
+[00:14:00] Linda Moulton Howe (recording):  
 You could get insurance.
 
-[00:14:01] Unknown Speaker 1:  
+[00:14:01] Unknown Speaker 1 (recording):  
 Yes. You know, we'd get something out of it. Like we we don't know what we're gonna do. Like we're gonna maybe, are we gonna sell the cow herd? Are we gonna have to move on? Something else because I mean the crop is there's no crop up here this year, so we're pretty well financially strapped right now.
 
 [00:14:21] Linda Moulton Howe:  
