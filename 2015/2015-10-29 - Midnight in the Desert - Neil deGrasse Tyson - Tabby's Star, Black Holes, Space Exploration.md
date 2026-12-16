@@ -156,7 +156,13 @@ So if it passes in front of the star and you're monitoring the intensity of the 
 We'll get to all of those, but you've got to admit, 22% occlusion is just incredible. I mean, 10%, 12%, 22%.
 
 [00:22:56] Neil deGrasse Tyson:  
-It's a mystery. It's a good one.
+It's a mystery.
+
+[00:22:57] Art Bell:  
+It's a good one.
+
+[00:22:57] Neil deGrasse Tyson:  
+There's plenty of mysteries!
 
 [00:22:59] Art Bell:  
 I mean, Venus would only dim it by what, 1%?
@@ -914,16 +920,16 @@ Professor? I've got a question for you.
 What's that?
 
 [01:50:53] Art Bell:  
-Who blew the bubble? Who?
+Who blew the bubble?
 
 [01:50:58] Neil deGrasse Tyson:  
-You mean who? You mean how does the bubble begin? Well, we're still trying to understand the multiverse, and but finish the point that maybe there's some other kind of entity that is comprised of multiple multiverses. That is an interesting. I mean, that's it is turtles all the way down. Yes, is an interesting question here, and so we don't. It is a frontier to pose and answer the question: What was around before the Big Bang, or how did it begin? That's a- We have top people working on that, and so we just don't know.
+Who? You mean who? You mean how does the bubble begin? Well, we're still trying to understand the multiverse, and but finish the point that maybe there's some other kind of entity that is comprised of multiple multiverses. That is an interesting. I mean, that's it is turtles all the way down. Yes, is an interesting question here, and so we don't. It is a frontier to pose and answer the question: What was around before the Big Bang, or how did it begin? That's a- We have top people working on that, and so we just don't know.
 
 [01:51:32] Art Bell:  
-We're close, aren't we? Who blew the bubble?
+We're close, aren't we?
 
 [01:51:35] Neil deGrasse Tyson:  
-We don't know, and who implies that it is a who?
+Who blew the bubble? We don't know, and who implies that it is a who?
 
 [01:51:38] Art Bell:  
 Well, I- that was a cute way.
