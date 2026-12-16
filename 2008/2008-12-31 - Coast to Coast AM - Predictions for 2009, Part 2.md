@@ -295,7 +295,7 @@ I think it's pretty centrally located in a few places. I think, like for example
 Well, they stopped, of course, rendering gold for currency a long time ago, like we did.
 
 [00:18:12] Caller 5:  
-Did you ever do any research into the what happened about 1937 during the Great Depression they had last time? The Bank of England had brought into the country when things were really horrid. Just to demonstrate the power they had, they brought in about 300 million worth of gold, and a short time thereafter, again to demonstrate their power, they pulled it out, and everything went back into the dumper again. Someone has all the gold someplace, somewhere. There are these huge, colossal reservoirs of gold that people are hoarding because
+Did you ever do any research into the what happened about 1937 during the Great Depression they had last time? The Bank of England had brought into the country when things were really horrid. Just to demonstrate the power they had, they brought in about $300 million worth of gold, and a short time thereafter, again to demonstrate their power, they pulled it out, and everything went back into the dumper again. Someone has all the gold someplace, somewhere. There are these huge, colossal reservoirs of gold that people are hoarding because
 
 [00:18:50] Art Bell:  
 We should find these people and we should take it back.
