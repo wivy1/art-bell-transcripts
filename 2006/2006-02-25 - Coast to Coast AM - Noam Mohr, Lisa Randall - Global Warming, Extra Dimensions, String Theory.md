@@ -1358,13 +1358,13 @@ Yeah.
 And what I'm really concerned about is the rate at which it is accelerating. I mean, it seems to be surprising, even the climate scientists who keep having to revise their forecasts of how quickly everything's progressing.
 
 [01:50:28] Lisa Randall:  
-I think that's right. I think the fact that these glaciers are really breaking off and melting is pretty strong evidence that dramatic phenomena happening.
+I think that's right. I think the fact that these glaciers are really breaking off and melting is pretty strong evidence that dramatic phenomena are happening.
 
 [01:50:37] Art Bell:  
-Well, I'm-
+Well, I'm not sure.
 
 [01:50:37] Lisa Randall:  
-Not- these things. Their feedback loops are such that once they start, they're hard to stop.
+These things. Their feedback loops are such that once they start, they're hard to stop.
 
 [01:50:42] Art Bell:  
 Feedback loops, yes.
