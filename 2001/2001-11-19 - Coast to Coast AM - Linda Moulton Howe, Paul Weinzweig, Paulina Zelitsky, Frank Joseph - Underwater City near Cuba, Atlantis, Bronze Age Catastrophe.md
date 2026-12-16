@@ -502,154 +502,154 @@ Right, and I've had an agreement with Mr. Weinzweig, her husband, in which I can
 [00:43:28] Art Bell:  
 Wow. Okay.
 
-[00:43:31] Linda Moulton Howe:  
+[00:43:31] Linda Moulton Howe (recording):  
 Is there anything that you can say on the record for radio this morning that I could do some kind of an update?
 
-[00:43:39] Paul Weinzweig:  
+[00:43:39] Paul Weinzweig (recording):  
 For the record, you can say that the Center for Marine Archaeology and Anthropology at the Cuban Academy of Sciences is currently analyzing video data, which we have on the from the perimeter of the site from megalithic stones. They're working on inscriptions that they have detected on these stones, and they are analyzing them at this time.
 
-[00:44:13] Linda Moulton Howe:  
+[00:44:13] Linda Moulton Howe (recording):  
 And what are the estimated sizes of these stones?
 
-[00:44:16] Paul Weinzweig:  
+[00:44:16] Paul Weinzweig (recording):  
 The estimated sizes of these stones, they're roughly, they could be roughly about two by five meters.
 
-[00:44:27] Linda Moulton Howe:  
+[00:44:27] Linda Moulton Howe (recording):  
 Two by five.
 
-[00:44:28] Paul Weinzweig:  
+[00:44:28] Paul Weinzweig (recording):  
 Very large stones. And you know, that's about six feet by you know, fifteen feet, sixteen feet, something like that.
 
-[00:44:38] Linda Moulton Howe:  
+[00:44:38] Linda Moulton Howe (recording):  
 And you mentioned possibly the same kind of look as the perimeter stones at Stonehenge, that kind of looking rectangular.
 
-[00:44:45] Paul Weinzweig:  
+[00:44:45] Paul Weinzweig (recording):  
 Yeah, this, yeah, the same kind of stone that you see in Easter Island, in Stonehenge, very large and smooth and light colored. That there no as I say there no relationship to the surrounding ecology, and also there's evidence of smooth cut and fit, smooth cut and fit. That is one on top of another, you know, as if it were the basis of a pyramid or a large building.
 
-[00:45:26] Linda Moulton Howe:  
+[00:45:26] Linda Moulton Howe (recording):  
 And on those stones, where are the possible inscriptions? Up, you know, like top or bottom or middle or.
 
-[00:45:35] Paul Weinzweig:  
+[00:45:35] Paul Weinzweig (recording):  
 Well, they're not any anywhere specific on the stones. The inscriptions there could be in the middle of the stones, various parts of the stones across. One thing we found, the anthropologist found, was an American cross. It's a Central American cross.
 
-[00:45:55] Linda Moulton Howe:  
+[00:45:55] Linda Moulton Howe (recording):  
 Is that where two lines are crossed perpendicular to each other? With anything special on the ends?
 
-[00:46:03] Paul Weinzweig:  
+[00:46:03] Paul Weinzweig (recording):  
 No, they're not. They're not two lines. They're two oval shapes crossing each other.
 
-[00:46:11] Linda Moulton Howe:  
+[00:46:11] Linda Moulton Howe (recording):  
 Two sort of long ovals crossing each other. The way a cross crosses.
 
-[00:46:16] Paul Weinzweig:  
+[00:46:16] Paul Weinzweig (recording):  
 Yeah, like a cross crosses. Only the shape, only not a single line. It's a flattened circle.
 
-[00:46:22] Linda Moulton Howe:  
+[00:46:22] Linda Moulton Howe (recording):  
 Do these so far, from what you've seen on the video, do they seem to be inscribed into the stone, like a quarter of an inch or a half an inch, or do you have any sense of how deep?
 
-[00:46:33] Paul Weinzweig:  
+[00:46:33] Paul Weinzweig (recording):  
 No, I can't. We can't. I can't tell really. We have. We don't. They're limited. Limited lighting and limited perspective as well because of the. We had technical problems with the ROV that we couldn't.
 
-[00:46:53] Linda Moulton Howe:  
+[00:46:53] Linda Moulton Howe (recording):  
 It's really dark at a half mile down, isn't it?
 
-[00:46:56] Paul Weinzweig:  
+[00:46:56] Paul Weinzweig (recording):  
 Well, there's no light at all. Yeah. Except what we provided.
 
-[00:46:59] Linda Moulton Howe:  
+[00:46:59] Linda Moulton Howe (recording):  
 And so that's you're limited in only what you can get in that light in front of you. And
 
-[00:47:05] Paul Weinzweig:  
+[00:47:05] Paul Weinzweig (recording):  
 Yeah, that's okay. We have good lighting now, and we have a low light camera to add to our two other two or three other cameras that we have there as well. Our Zoom camera. We have several cameras that work down there, and we have good lighting, so there's no reason. There was a lot of debris in the water at that time, created by a strong current or probably plankton.
 
-[00:47:32] Linda Moulton Howe:  
+[00:47:32] Linda Moulton Howe (recording):  
 When do you think you're going to be able to go down with all the cameras and everything functioning?
 
-[00:47:38] Paul Weinzweig:  
+[00:47:38] Paul Weinzweig (recording):  
 Well, hopefully, if we get all our systems back together again within the next two months, and we get a break in the weather.
 
-[00:47:52] Linda Moulton Howe:  
+[00:47:52] Linda Moulton Howe (recording):  
 And the museum that's doing trying to analyze these carved inscriptions on the stones you've seen so far, have you had any indication that they think it matches any known ancient script?
 
-[00:48:09] Paul Weinzweig:  
+[00:48:09] Paul Weinzweig (recording):  
 No, we don't have any conclusions yet. It's still in process. The analysis is still in process.
 
-[00:48:15] Linda Moulton Howe:  
+[00:48:15] Linda Moulton Howe (recording):  
 Have they made any comment about them, the symbols or the carvings?
 
-[00:48:24] Paul Weinzweig:  
+[00:48:24] Paul Weinzweig (recording):  
 Greek-like inscriptions.
 
-[00:48:26] Linda Moulton Howe:  
+[00:48:26] Linda Moulton Howe (recording):  
 Greek-like?
 
-[00:48:29] Paul Weinzweig:  
+[00:48:29] Paul Weinzweig (recording):  
 Well, not hieroglyphic type inscriptions.
 
-[00:48:31] Linda Moulton Howe:  
+[00:48:31] Linda Moulton Howe (recording):  
 Hieroglyphic meaning sort of like Egypt.
 
-[00:48:36] Paul Weinzweig:  
+[00:48:36] Paul Weinzweig (recording):  
 I said the lettering is Greek-like.
 
-[00:48:39] Linda Moulton Howe:  
+[00:48:39] Linda Moulton Howe (recording):  
 Okay, the lettering is Greek-like, but there's also
 
-[00:48:41] Paul Weinzweig:  
+[00:48:41] Paul Weinzweig (recording):  
 Hold on, just a minute, just a minute. Why don't you talk to my boss?
 
-[00:48:46] Linda Moulton Howe:  
+[00:48:46] Linda Moulton Howe (recording):  
 Oh, okay, I'd love to. Oh my,
 
-[00:48:48] Paul Weinzweig:  
+[00:48:48] Paul Weinzweig (recording):  
 Her name is Paulina Zelitsky.
 
-[00:48:50] Linda Moulton Howe:  
+[00:48:50] Linda Moulton Howe (recording):  
 All right.
 
-[00:48:52] Paulina Zelitsky:  
+[00:48:52] Paulina Zelitsky (recording):  
 Hi, Linda.
 
-[00:48:55] Linda Moulton Howe:  
+[00:48:55] Linda Moulton Howe (recording):  
 Hello, I'm so so happy to meet you on the phone.
 
-[00:48:59] Paulina Zelitsky:  
+[00:48:59] Paulina Zelitsky (recording):  
 Yes, thank you. I was overhearing my husband, and I don't want you to make any bad mistakes, like saying Greek. Okay. All right. Because it's not Greek. It has the same tendency in writing, but it's not Greek. We don't know what it is. And our Academy of Sciences are deciphering it.
 
-[00:49:26] Linda Moulton Howe:  
+[00:49:26] Linda Moulton Howe (recording):  
 Right, it has some resemblances in lettering to Greek, but it is not Greek. It is not Greek, and there are some like pictographs that would fall into the hieroglyphic category as well.
 
-[00:49:42] Paulina Zelitsky:  
+[00:49:42] Paulina Zelitsky (recording):  
 Yes, and symbol as well. There are different signs, more like of American nature. You know, similar signs that they found in Central America on pyramids and stone constr- delineations of the structures also suggest pyramidal type or American pyramidal type, not Egyptian pyramidal type.
 
-[00:50:13] Linda Moulton Howe:  
+[00:50:13] Linda Moulton Howe (recording):  
 Okay, and you mean by the glyphic symbols that would be found in Mesoamerican pyramids?
 
-[00:50:21] Paulina Zelitsky:  
+[00:50:21] Paulina Zelitsky (recording):  
 Mm-hmm.
 
-[00:50:23] Linda Moulton Howe:  
+[00:50:23] Linda Moulton Howe (recording):  
 And that's where that cross that's made of ovals crossing each other. That would be an example.
 
-[00:50:31] Paulina Zelitsky:  
+[00:50:31] Paulina Zelitsky (recording):  
 That's an example. That's correct. And this type of cross is called American cross. And we find the thousand Cuba in a variety of caves all around the island. They are very ancient. They are pre-Columbian, thousands of years before Columbus. And so, though, you know, Cuba has submerged three times. Cuba. History of formation of island.
 
-[00:50:58] Linda Moulton Howe:  
+[00:50:58] Linda Moulton Howe (recording):  
 Okay, so Cuba has gone under the water three times.
 
-[00:51:02] Paulina Zelitsky:  
+[00:51:02] Paulina Zelitsky (recording):  
 Yes,
 
-[00:51:03] Linda Moulton Howe:  
+[00:51:03] Linda Moulton Howe (recording):  
 And in caves under water around the island, the American cross has been found carved.
 
-[00:51:11] Paulina Zelitsky:  
+[00:51:11] Paulina Zelitsky (recording):  
 Yes, another symbol, the other cosmic type depiction. Yes, and you find it in Cuban caves around the island. Really, not only in the south, but also in the north. And those caves are underwater caves. Yes, and just one cave I know of, an Isle of Youth, is on land that has this type of symbol as well.
 
-[00:51:40] Linda Moulton Howe:  
+[00:51:40] Linda Moulton Howe (recording):  
 And when archaeologists have studied the carvings in the caves on Cuba. Have they been able to match those symbols and those glyphs to any other pre-existing known language?
 
-[00:51:56] Paulina Zelitsky:  
+[00:51:56] Paulina Zelitsky (recording):  
 They're trying to match it to Central American, but each is distinctive on its own, right? It's very difficult to say that Central American ancient symbology is identical to this. It's not identical. It's similar, but not identical.
 
 [00:52:20] Linda Moulton Howe:  
@@ -691,67 +691,67 @@ From Frank Joseph, because he has been editing Ancient American magazine for som
 [00:59:18] Art Bell:  
 All right, here we go.
 
-[00:59:21] Frank Joseph:  
+[00:59:21] Frank Joseph (recording):  
 The Luvians were a people who lived, who are about the same as the Trojans. They lived on what is now Turkey. They were either an ally of the Trojans, a close ally during the Trojan War and before, or else they were in fact Trojans. Some Luvian script supposedly has been found in Italy, and they think that that is an important link between the Etruscans and Asia Minor, or as now Turkey. And the Luvians were a what you call maritime people, very proficient at the sea.
 
-[01:00:03] Linda Moulton Howe:  
+[01:00:03] Linda Moulton Howe (recording):  
 And this crossed oval symbol of theirs, related to what is lettered as LU, is also goes across in all of the columns. In comparison to the other languages, where the symbols appears to mean star.
 
-[01:00:23] Frank Joseph:  
+[01:00:23] Frank Joseph (recording):  
 A star, yeah, but maybe. Well, that LU that's repeated. That's like they're identifying themselves. That you know this is the Luvian. We the VN. That's just an English convenience, but they might probably call themselves like the Lu if you were to pronounce it in their language. So it's very very interesting. That whole cultural context is Atlantean, because the Atlanteans were plugged into the Trojans. The Trojans themselves had a story of Atlantis. Their founder was Dardanus, who came from an Atlantis. Electra, when she was sinking into the sea, this is very complex, highly thinly woven stuff, you know.
 
-[01:01:06] Linda Moulton Howe:  
+[01:01:06] Linda Moulton Howe (recording):  
 Well, can you please share this story from the Trojan point of view about Atlantis?
 
-[01:01:11] Frank Joseph:  
+[01:01:11] Frank Joseph (recording):  
 The Trojans were a people who built their city around 3000 BC, and they chose that spot at the Dardanelles because it was a very valuable place for trade between the East and the West. You had access then to the Black Sea. Whoever controlled the Dardanelles could control trade, and so Troy over time became a very wealthy city. And the story of the myth of Dardanus is that he was born on an island far away to the west, and his mother was Electra, E-L-E-K-T-R-A, Electra. Her father was Atlas, the father, the name of the island that Atlantis was on. She was the daughter of Atlas and her mother was Pleione. I was getting really
 
-[01:02:19] Linda Moulton Howe:  
+[01:02:19] Linda Moulton Howe (recording):  
 Well. This is very similar to what Plato talks about.
 
-[01:02:23] Frank Joseph:  
+[01:02:23] Frank Joseph (recording):  
 And Pleione was the sea goddess who produced what is known as the Pleiades. And Pleiade means daughter of Atlas, which is Atlantis. That's what Atlantis means.
 
-[01:02:39] Linda Moulton Howe:  
+[01:02:39] Linda Moulton Howe (recording):  
 Pleiades means daughter of Atlas?
 
-[01:02:42] Frank Joseph:  
+[01:02:42] Frank Joseph (recording):  
 Pleiades means daughter of Atlas.
 
-[01:02:45] Linda Moulton Howe:  
+[01:02:45] Linda Moulton Howe (recording):  
 Wow.
 
-[01:02:47] Frank Joseph:  
+[01:02:47] Frank Joseph (recording):  
 Is a poetic way of saying that this is on Atlantis.
 
-[01:02:51] Linda Moulton Howe:  
+[01:02:51] Linda Moulton Howe (recording):  
 No, but the fact that there could have been an Atlantis that had bases that spread all the way from west of the Straits of Gibraltar, that might include the Azores, the Canary Islands, going across the Atlantic, is what begins to emerge as a greater truth than one single island.
 
-[01:03:14] Frank Joseph:  
+[01:03:14] Frank Joseph (recording):  
 Right. Now, the relationship between Atlantis and Troy is not the same as the relationship between, say, Atlantis and Yucatan, for example, where they had an allied kingdom. I mean, they really owned Yucatan, or they would own parts of Ireland and Spain. That was really plugged in tight to the Atlantean Empire.
 
-[01:03:34] Linda Moulton Howe:  
+[01:03:34] Linda Moulton Howe (recording):  
 How far back would you put this? Since Plato says going through Solon and in the Critias, 9,000 years prior to their discussion, and that would place it at about 11,500, wouldn't it?
 
-[01:03:48] Frank Joseph:  
+[01:03:48] Frank Joseph (recording):  
 No, no. I mean, that's another story altogether. But my colleagues and I have worked very hard, and since really since the 1980s, on the subject of the dates, and those dates are a mistake. That was a mistake in translation. The Greeks used a calendar very similar to ours. They used a solar calendar of about 365 days, a standard solar calendar. The Egyptians used a minimum of five different calendars, and they're including the solar calendar. Their priests and their holy places. Places where they had the story of Atlantis, which was at a holy place called the Temple of Neith in Saïs, Egypt. They used a lunar calendar. We conclude after all this that the priests at Saïs, when he said 9,000 years, he is talking about lunar years and not solar years. There is abundant evidence to show that's exactly what he was saying. And the Greeks, when they heard this, they thought, oh, years. They're thinking solar years. And so when Plato is all of the numerical values in the Critias and the Timaeus, especially the Critias, are totally inflated beyond reality. They do not work with the description that Plato gives. Plato describes a late Bronze Age citadel or city. There was a huge gap in knowledge between Plato's and Solon's time and what happened in Atlantis, because we now know that when the Bronze Age stopped suddenly around 1200 BC, that for the next 400 years at least there was a period of profound dark age. There was no more writing. There was no more building of cities. The population of the world had decreased phenomenally. There was widespread burning. The entire Black Forest of Germany was incinerated. Every, not virtually, but every known archaeological site in the Near East and Asia Minor were burned. It is now understood that there was a major catastrophe of which Atlantis was only a small part that whipped around the world in a band, literally from about Iceland to, oh, say the middle of North Africa. It whipped around the world. It affected North America. It went right through the Pacific. There was a symposium of archaeoastronomers back in 1997, not New Age people at all, in England, in which they found that there was probably the greatest, no, not probably, certainly, the greatest natural catastrophe human beings ever witnessed around 1200 BC, and that was when two or more comets, including Halley's comet, converged in the skies over Earth and showered the world with a barrage of asteroids and meteors that pushed human beings to the brink of extinction. And Atlantis was especially hard hit because there are two Swedish physicists, Larson and Fransson, who established in 1997 that several asteroids-now I'm talking about meteorites, asteroids-several asteroids collided in the eastern Atlantic, precisely in the location of Atlantis, and that is why we can explain why an island, the size of Atlantis, which was six thousand square miles, it was not a continent, but it was a big island. But it was destroyed. I mean, if you have an island out in the middle of the water and it's hit by several nuclear blasts at once, the chances of that thing being around are slim. Are not.
 
-[01:07:55] Linda Moulton Howe:  
+[01:07:55] Linda Moulton Howe (recording):  
 And what you mean is that the impact of these breaking or colliding asteroids would have been equivalent to atomic bomb forces hitting on the island.
 
-[01:08:05] Frank Joseph:  
+[01:08:05] Frank Joseph (recording):  
 Probably H-bomb forces.
 
-[01:08:07] Linda Moulton Howe:  
+[01:08:07] Linda Moulton Howe (recording):  
 Yeah.
 
-[01:08:08] Frank Joseph:  
+[01:08:08] Frank Joseph (recording):  
 And they didn't even have to hit the island. The island itself was part of the Mid-Atlantic Ridge, which is a very unstable area of the planet geologically, you could have an asteroid collision hundreds of miles away, but if it hit the Mid-Atlantic Ridge, that's the end of that island.
 
-[01:08:24] Linda Moulton Howe:  
+[01:08:24] Linda Moulton Howe (recording):  
 So the brief article that you have in the September-October issue of Ancient American about a Spanish oil research group being in the Azores and finding down 2,800 feet nine columns supporting some kind of a stone slab roof that it might literally connect to there having been some kind of structure there in this 1200 BC time frame.
 
-[01:08:54] Frank Joseph:  
+[01:08:54] Frank Joseph (recording):  
 Yeah, I think so. I think it's it works out real well. Unfortunately, I've not been able to verify that report any more than you've seen, but I would bet that it was part of the 1200 BC destruction because it was so massive at that time. We know, for example, that many parts of the world, like Britain and Germany, lost nine tenths of their human population all at once. So we're dealing with a massive, almost an extinction, human extinction in various parts of the world all at the same time, and I think that that's entirely possible. That would explain also perhaps how this structure that's now found off of Cuba is where it is. We understand that possibly it was part of a much larger complex. I'm beginning to think that what they're finding there was something much larger originally, and that what they're finding now is just really a small part, a remnant. It was perhaps on a kind of a shelf which sank vertically. That's not impossible. Things like that have known to happen before in the Atlantic, and that this part remained upright, and that's what they're finding.
 
 [01:10:08] Linda Moulton Howe:  
@@ -811,37 +811,37 @@ That the lowest that the oceans have been since the ice age is 400 feet below wh
 [01:18:08] Art Bell:  
 All right, here we go.
 
-[01:18:11] Frank Joseph:  
+[01:18:11] Frank Joseph (recording):  
 I haven't seen what they found down there. It sounds like if it's something that looks Greek but isn't Greek, my bet would be that it's Etruscan, and that I'm not saying that the site underwater is an Etruscan site. That's probably unlikely. The Etruscans did not build things that look like Teotihuacan. That's for sure. But the Etruscans, where did they get their written language? That's possible that what we're looking at in Etruscan is a variation of the Atlantean language. We don't know what the Atlantean written language looks like, but it appears to have been the precursor of not just Greek, but other written languages in other parts of the world. So it's possible that they, if they look to Etruscan, they might be able to find some similarities. That's not much of a help, though. Even if they identified as Etruscan, they won't be able to read it because the Etruscan written language has not yet been deciphered. They've gotten some names off of it and little snatches of things, but the language itself is still is really bizarre because it's a Greek-type written language, but the language itself is more like Turkish or something. It's really very perplexing. The Etruscans, however, are I say are far more directly connected with Atlantis because Plato, in his discussion of Atlantis, mentions the Etruscans specifically having been an outpost of Atlantis, that the Atlanteans came to Western Italy, and set up their state there, and intermarried with the people, and sort of created the what became known as the Etruscans.
 
-[01:19:42] Linda Moulton Howe:  
+[01:19:42] Linda Moulton Howe (recording):  
 Now, from the work you have done on Atlantis research, and I think it's fair to say you're convinced that Plato's description and Herodotus of this Atlantean civilization that it really did exist. What do you know about the Atlantean culture in that period of 3,000 to 1,200 BC, based on what you've studied?
 
-[01:20:08] Frank Joseph:  
+[01:20:08] Frank Joseph (recording):  
 What I can tell you is that the Atlanteans who developed on an island outside of the Straits of Gibraltar, developed an extremely powerful sea civilization, as it were. They were great seafarers. Plato describes the Atlanteans as great seafarers and great miners, and that works out extremely well with the copper mining that took place in North America. I'm not going to get into that, but there was a major copper mining enterprise, which involved a minimum of half a billion tons of raw copper being removed and disappearing during that time period. And I believe that the Atlanteans fit the bill for that.
 
-[01:20:49] Linda Moulton Howe:  
+[01:20:49] Linda Moulton Howe (recording):  
 And this was the 5,000 mines in the northern peninsula of Michigan that are each about 60 feet deep.
 
-[01:20:55] Frank Joseph:  
+[01:20:55] Frank Joseph (recording):  
 Well, the average depth is probably more like 20 feet deep for the pit mines, but there were many pit mines that were excavated through solid rock, sixty feet down. So whoever did that obviously had a technology far beyond anything that was known to the Native Americans at that time, who were not interested in anything more than float copper, copper they picked up off the ground. But this is, of course, one of the greats. I don't really hate to use the word conspiracy, but it certainly is suppressed evidence that American scholars have known about for more than a hundred years that there was a huge copper mining enterprise in Upper Michigan that lasted from 3000 BC to 1200 BC. Those magic dates again, in which a minimum, a bare minimum, of half a billion pounds of the world's highest grade copper was excavated and disappeared. Meanwhile, on the opposite side of the world, a bronze age erupts, and bronze is only made through high grade copper combined with zinc and tin. So I think that what Plato was talking about are these ancient copper miners who were able to mine through their tremendous technological development and ship this huge, this prodigious amount of raw copper to Europe, where they became the merchants, the brokers, the copper barons of the ancient world, and that's what made them so phenomenally wealthy and powerful.
 
-[01:22:17] Linda Moulton Howe:  
+[01:22:17] Linda Moulton Howe (recording):  
 Well, an interesting possible discovery in this under we'll call it underwater megalithic site that's under research is that in some of the sonar data, not the videotape, but the sonar data, there are some returns that suggest that there might be metal, like metal, on the tops of some of the objects. Would the use of metal, of sheeting on structures, be something that would be associated with the research on Atlantis?
 
-[01:22:53] Frank Joseph:  
+[01:22:53] Frank Joseph (recording):  
 Well, now we are getting really close to the Atlantean realm. Plato tells us that the Atlanteans, at the height of their prosperity, to show off their wealth, would actually sheet their walls, their outer walls of the city, with great sheets of what he called orichalcum. Orichalcum means nothing more than high-grade copper, which didn't exist in Europe in large numbers in North America. So here were people who used a design technique, an architectural technique of including sheets of precious metal in their walls. And now we're finding this supposedly at a site underwater off of Cuba. I would say now we're beginning to narrow in on a cultural commonality.
 
-[01:23:41] Linda Moulton Howe:  
+[01:23:41] Linda Moulton Howe (recording):  
 Frank, where do you think all of this is headed?
 
-[01:23:45] Frank Joseph:  
+[01:23:45] Frank Joseph (recording):  
 I know exactly where it's headed. Sometime this century, the greatest archaeological find in history is going to be made when identifiable remains of Atlantis are going to be found. And the beginnings of that started in 1968 when they found the Bimini Road or the Bimini Wall, whatever they referred to it as, it's still highly controversial. But was just the first. That says that place has been thoroughly established as artificial and man-made. The structure in Cuba may be part of that. It's very possible that's part of it. But they are they're breadcrumbs on the trail, and the final discovery of Atlantis is going to be made because the technology now for underwater research is developing at such an extent that it's turning the oceans transparent, and what's under the oceans, which actually is hidden under the silt and so on, and I think a lot of Atlantis is probably buried not only under the water but under the silt as well. And that discovery is going to be made. That's where it's heading. I think that hopefully in our lifetime, but I would say definitely in the 21st century, Atlantis will be found. I am really confident that that's going to happen.
 
-[01:24:53] Linda Moulton Howe:  
+[01:24:53] Linda Moulton Howe (recording):  
 What happens to the academic world then?
 
-[01:24:57] Frank Joseph:  
+[01:24:57] Frank Joseph (recording):  
 It stood on its ear because the academic world has been demanding for the last 100 years that anybody who believes in Atlantis is, how many believes in fantasy? They don't know what they're talking about. It's very unscientific. Beyond that, they say that of course civilization began just 5,000 years ago, very slowly in Mesopotamia between the Tigris and the Euphrates. Well, all that's going to be thrown out. We have to. We're going to be looking at something completely different now, and we have, in other words, all of the textbooks, our entire concept of where we came from is going to have to be changed. But
 
 [01:25:35] Linda Moulton Howe:  
