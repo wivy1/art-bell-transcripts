@@ -37,13 +37,13 @@ Well, stand by because I'm going to let our listeners hear a little bit to it ag
 Now, what I'm going to play now is from the '70s. After two people there saw long-haired primate-looking creatures over eight feet tall, associated with these sounds. Here they come.
 
 [00:02:24] Art Bell:  
-God, Linda! Linda, it I should have. I was grabbing for a tape as you were about to do that, and I didn't make it in time. That I tell you, that sound stands the hair on the back of my neck straight up. Todd, that's awful.
+God, Linda! Linda, it I should have. I was grabbing for a tape as you were about to do that, and I didn't make it in time. That I tell you, that sound stands the hair on the back of my neck straight up. God, that's awful.
 
 [00:02:37] Linda Moulton Howe:  
 I know it's really something, and I'll make you a dub. I promise.
 
 [00:02:40] Art Bell:  
-Oh, please, by all means, I want that sound. I mean, that's just. I'll use that on my Halloween show, Mike. God, that's awful.
+Oh, please, by all means, I want that sound. I mean, that's just. I'll use that on my Halloween show. My God, that's awful.
 
 [00:02:47] Linda Moulton Howe:  
 Well, after that broadcast, I receive a letter that you faxed from a 29-year-old woman in Forks, Washington, who wrote, and this is a quote:
