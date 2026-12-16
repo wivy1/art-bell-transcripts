@@ -548,7 +548,7 @@ What an adventure. And I, you know, the first hour I kind of laid it out. We're 
 Man, you know, I was just thinking of there's a very interesting take on the solar situation that that really comes so far out of left field that people are going to be very surprised to hear me talking about it.
 
 [00:46:30] Art Bell:  
-You mean you for even further out than the guy who was in charge of all this?
+You mean you're even further out than the guy who was in charge of all this?
 
 [00:46:35] Whitley Strieber:  
 In a way, but not in a good way, though.
