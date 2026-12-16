@@ -425,13 +425,7 @@ Absolutely.
 So you would be literally cutting their legs off.
 
 [00:55:57] Harry Browne:  
-Yes,
-
-[00:55:57] Art Bell:  
-The federal government has
-
-[00:55:59] Harry Browne:  
-No business deciding what's right.
+Yes, and the federal government has no business deciding what's right for them.
 
 [00:56:00] Art Bell:  
 And and you would have to get them to go along with that, Harry. How would you do that?
@@ -472,7 +466,7 @@ Well, how would you like to deal with a company that sold you an annuity and sen
 [00:59:59] Art Bell:  
 Oh, oh, something is happening our connection, Harry. Well, there you have it, ladies and gentlemen.
 
-[01:00:05] Caller 1 (Brett):  
+[01:00:05] Art Bell:  
 You heard it.
 
 [01:00:07] Art Bell:  
@@ -490,14 +484,11 @@ Art Bell somewhere in time on Premier Radio Networks. Tonight, an encore present
 [01:02:30] Art Bell:  
 Am. Well, actually, that was kind of cool. It was possible on our end to actually hear the deterioration in the phone line and hear the disconnect tones begin to plague us in the last few moments. Then finally, a crackling, distorted end as we lost Harry Browne. But we have him back, and he will be back in just a moment. Ah, the phone company. Now we are going to Bosnia. I don't want to. Harry Browne doesn't want to, most of you don't want to. Bill Clinton wants to, Bob Dole wants to. We don't, but we're going to go. It's obvious. In fact, really, there are they've already got troops on the ground, preparing the way for many more. The real news, if you're going to get it out of Bosnia, is not going to come from the American press. I guarantee that. I guarantee it. As a matter of fact, we had to wait till earlier today to finally get a poll, and the president's position, by the way, on Bosnia is deteriorating since the speech. ABC reported that last night. But the real news is going to come from Europe. It's going to come from the BBC, it's going to come from Radio Australia, it's going to come from all around the world. And if you want the real news, you've got to have short wave. Okay, Harry Browne. Hopefully you're there.
 
-[01:04:06] Caller 1 (Brett):  
-Yes,
-
 [01:04:06] Harry Browne:  
-I
+Yes, I am.
 
 [01:04:07] Art Bell:  
-Am. Are you here? Oh, good. All right. Boy, I'll tell you. As you pointed out to me when we reconnected, it was probably all the talk of social security that did it. Anyway, you're back, and here's a fax to the both of us. Arnt, love the show. This evening's guest, Harry Browne, is remarkably sensible on many issues, but each area requires massive change and reform, as Mr. Browne must know, with every major change, an adjustment period is needed. Specifically, what transitions do you see as being the most difficult, and what would you do to ease the pain of the transition? I mean, these are big changes you're talking
+Are you here? Oh, good. All right. Boy, I'll tell you. As you pointed out to me when we reconnected, it was probably all the talk of social security that did it. Anyway, you're back, and here's a fax to the both of us. Arnt, love the show. This evening's guest, Harry Browne, is remarkably sensible on many issues, but each area requires massive change and reform, as Mr. Browne must know, with every major change, an adjustment period is needed. Specifically, what transitions do you see as being the most difficult, and what would you do to ease the pain of the transition? I mean, these are big changes you're talking
 
 [01:04:46] Harry Browne:  
 About. Of course they are, but the fact of the matter is, if you ask the government to undertake a program of transition to phase out some federal function over a period of time, you are signing the death knell of freedom. What you are saying is the government is never going to get out because government does not extricate itself easily from things, and any government program to ease the transition from people for people off of welfare or from federal education to no federal aid to education and so on is just a government program, and a government program is not going to work any better than the government program we're trying to get rid of. So the only thing to do is to get the government out of it. But the thing that is lacking
