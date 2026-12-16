@@ -2138,10 +2138,10 @@ Minneapolis. All right, welcome. What's your first name?
 Craig.
 
 [02:43:01] Art Bell:  
-What can we help you with, Craig? Okay,
+What can we help you with, Craig?
 
 [02:43:03] Caller 2 (Craig):  
-I'll try to make this as quick as I can here. Basically, I'm first of all disappointed that you're not mentioning the name.
+Okay, I'll try to make this as quick as I can here. Basically, I'm first of all disappointed that you're not mentioning the name.
 
 [02:43:12] Art Bell:  
 All right. Now, now, if you push me into that, you'll get blown off the air.
@@ -2342,10 +2342,10 @@ This is Pete from Cleveland, Ohio.
 Cleveland. Okay. You're not very loud. You're going to have to yell into that phone for us.
 
 [02:51:58] Caller 3 (Pete):  
-Okay. Yeah. I wanted to talk about my OBE experience, and I had a question. All right.
+Okay. Yeah. I wanted to talk about my OBE experience, and I had a question.
 
 [02:52:01] Art Bell:  
-Fire away.
+All right, fire away.
 
 [02:52:01] Caller 3 (Pete):  
 Okay. Yeah. My OBE experience is kind of like yours. I had no sleep paralysis or humming. I was just floating above the telephone poles in the trees, and it was insane. It was really cool.
