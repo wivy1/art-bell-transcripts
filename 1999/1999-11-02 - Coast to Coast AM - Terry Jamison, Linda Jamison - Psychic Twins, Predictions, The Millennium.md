@@ -301,34 +301,16 @@ Yeah,
 And it was. You know, it's funny that you should mention that. Please tell me. Because I, I re, yes, I remember that. By God, I remember that, and I it registered in my mind. But I didn't think anything more about it, and I too was inside. It's funny you should mention that. Now all of a sudden it comes rushing back. I too saw that whatever it was.
 
 [00:35:45] Caller 4 (Ron):  
-You know, I mean this is this is
+You know, I mean this is this is unreal.
 
 [00:35:46] Art Bell:  
-Unreal. But I actually didn't
-
-[00:35:47] Caller 4 (Ron):  
-See it.
-
-[00:35:48] Art Bell:  
-I was inside as
-
-[00:35:49] Caller 4 (Ron):  
-Well. So exactly, you've got a
-
-[00:35:50] Art Bell:  
-Good point. What could have been? What could that have been?
+But I actually didn't see it. I was inside as well. So exactly, you've got a good point. What could have been? What could that have been?
 
 [00:35:53] Caller 4 (Ron):  
-I was open with some of your knowledge that maybe you and you know, I mean
+I was hoping with some of your knowledge that maybe you and you know, I mean, whatever it may be.
 
 [00:35:56] Art Bell:  
-Whatever
-
-[00:35:56] Caller 4 (Ron):  
-It
-
-[00:35:56] Art Bell:  
-May be. Absolutely not. No, but I remember it. So let's ask anybody else. That's all I can do. What we need is somebody who was outside. Yeah. All right. Thank you. That's somebody here in my valley. And and by God, I remember that now. And it's just one of those things that you sort of you said to yourself, " What the hell was that? It's way too cold to be lightning. We don't have any storms in the area. So what was that? I remember. I'm glad he mentioned that. Anybody else see it? And did anybody was anybody outside to see it? It may have been something that reentered above us. Or, who knows? But yes, my gosh, I remember now. Now that he mentions it, East of the Rockies, you're on the air.
+Absolutely not. No, but I remember it. So let's ask anybody else. That's all I can do. What we need is somebody who was outside. Yeah. All right. Thank you. That's somebody here in my valley. And and by God, I remember that now. And it's just one of those things that you sort of you said to yourself, " What the hell was that? It's way too cold to be lightning. We don't have any storms in the area. So what was that? I remember. I'm glad he mentioned that. Anybody else see it? And did anybody was anybody outside to see it? It may have been something that reentered above us. Or, who knows? But yes, my gosh, I remember now. Now that he mentions it, East of the Rockies, you're on the air.
 
 [00:36:50] Caller 5:  
 Hi. Good morning, Art.
