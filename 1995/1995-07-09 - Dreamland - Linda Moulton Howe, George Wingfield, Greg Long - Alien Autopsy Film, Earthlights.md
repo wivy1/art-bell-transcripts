@@ -495,7 +495,7 @@ But the answer to your caller's question about whether Bigfoot is or whether we 
 Ah,
 
 [01:02:55] Greg Long:  
-And has published a book called Bigfoot Prints and has done an excellent job in looking at plaster casts and hair samples and all the data that he has managed to gather over the last...
+And has published a book called *Big Footprints* and has done an excellent job in looking at plaster casts and hair samples and all the data that he has managed to gather over the last...
 
 [01:03:06] Art Bell:  
 Oh, he would be very interesting. Can you get me contact information for him?
