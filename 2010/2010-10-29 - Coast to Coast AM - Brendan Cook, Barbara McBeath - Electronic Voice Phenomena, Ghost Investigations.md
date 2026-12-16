@@ -349,10 +349,10 @@ Yeah, very, yeah, throaty.
 [00:32:28] Art Bell:  
 Bear in mind, folks, this used to be a hotel, so I guess somebody could sort of claim they were in their room. Okay, number two, fire away.
 
-[00:32:38] Brendan Cook:  
+[00:32:38] Brendan Cook (recording):  
 Let's keep talking, Barbara.
 
-[00:32:40] Barbara McBeath:  
+[00:32:40] Barbara McBeath (recording):  
 It hardly picked me up the first time I said anything.
 
 [00:32:43] Unknown Speaker 2:  
@@ -967,7 +967,7 @@ And then the EVP responds.
 [01:08:19] Art Bell:  
 Okay, and that's what we want the audience to listen for. This next one, we're just going to play it, and we're going to ask you to fast blast as quickly as you can what it is you hear. And so we'll get some responses from the audience, and we'll come back to it later. How about that? So this is number eight, and I would like your response, folks, to what you hear the voice say. Number eight, please.
 
-[01:08:49] Brendan Cook:  
+[01:08:49] Brendan Cook (recording):  
 Okay, let's go.
 
 [01:08:52] Unknown Speaker 8:  
@@ -976,7 +976,7 @@ Come back! Come back! Come back!
 [01:09:07] Art Bell:  
 All right, we can't have a discussion about this because that would give it all away. So instead, we're going to just play it again. But it's that last part, the EVP voice, and we want you to decide what is being said and fast blast that to me. So number eight, one more time.
 
-[01:09:30] Brendan Cook:  
+[01:09:30] Brendan Cook (recording):  
 Let's go!
 
 [01:09:36] Unknown Speaker 8:  
@@ -1231,7 +1231,7 @@ All right, Brendan was down in the basement of this museum by himself, and he's 
 [01:33:02] Art Bell:  
 Okay. Oh, listen very carefully. So, some sort of foreign language. Somebody might be able to help us out with number twelve. Here it is.
 
-[01:33:12] Brendan Cook:  
+[01:33:12] Brendan Cook (recording):  
 Okay. There is a odd humming in the background. The furnace. I've heard some banging. No big deal. That also comes from the furnace. Other than that, I haven't noticed anything weird. I can hear people walking around upstairs. That's no big deal. I am downstairs by myself. Anything weird? I can hear people walking around upstairs-that's no big deal. Thing weird. I can hear people walking around upstairs. That's no big deal.
 
 [01:33:57] Art Bell:  
@@ -1243,7 +1243,7 @@ We've actually had people say they think it's Polish?
 [01:34:32] Art Bell:  
 Polish. Well, maybe somebody out there will get it. Please, everybody, listen very carefully as we play number twelve one more time.
 
-[01:34:42] Brendan Cook:  
+[01:34:42] Brendan Cook (recording):  
 Okay, there is a odd humming in the background. The furnace. I've heard some banging. No big deal. That also comes from the furnace. Other than that, I haven't noticed anything weird. I can hear people walking around upstairs. That's no big deal. I am downstairs by myself. Nothing weird. I can hear people walking around upstairs. That's no big deal. Thing weird. I can hear people walking around upstairs. That's no big deal.
 
 [01:35:28] Art Bell:  
@@ -1356,7 +1356,7 @@ Settlement is that. Well, this park is. They've brought in a lot of old historic
 [01:45:07] Art Bell:  
 Number fourteen.
 
-[01:45:09] Brendan Cook:  
+[01:45:09] Brendan Cook (recording):  
 I'm going to walk down try and find Brian. So let me look here. Timestamp is 8:23. So at 8:23 I am now leaving.
 
 [01:45:38] Unknown Speaker 11:  
@@ -1371,7 +1371,7 @@ But you know us; we always go back to the location that we're told to get out of
 [01:46:13] Art Bell:  
 You know, I wouldn't. I'm being honest with you. I wouldn't. If I came home and I turned on my recorder even after the hours, and I heard that, would I go back? No, I would not. Anyway, let's do it again. Clear as it was, we'll do it again. Listen to the tone of the voice. What's being said is clear.
 
-[01:46:37] Brendan Cook:  
+[01:46:37] Brendan Cook (recording):  
 Trying to find Brian. So let me look here. Timestamp is 8:23. So at 8:23, I am now leaving.
 
 [01:47:04] Unknown Speaker 11:  
@@ -1624,7 +1624,7 @@ I wouldn't have a problem if I really knew of somebody that had that ability. Th
 Very, very interesting. So you're sort of a skeptic.
 
 [02:05:40] Barbara McBeath:  
-No, I believe that people have that ability, but I think they're very limited and very few people. And I'd really have to know for sure that, a hundred percent, that there would be no doubt about that ability for a person to be with -
+No, I believe that people have that ability, but I think they're very limited and very few people. And I'd really have to know for sure that, a hundred percent, that there would be no doubt about that ability for a person to be with you.
 
 [02:05:57] Art Bell:  
 Well, you're a skep- Yeah, you're a skeptic.
