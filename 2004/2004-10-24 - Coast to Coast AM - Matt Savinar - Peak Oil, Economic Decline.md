@@ -155,7 +155,7 @@ Meaning they'd probably be a shoe in, and so obviously they don't have control o
 Yeah. Two years ago, the Canadians were going to provide 62 can-do reactors to the Chinese. I think we ought to have our people with breeder reactors downwind from the east coast.
 
 [00:27:00] Art Bell:  
-Ask you a question, sir. If gasoline goes up into the five-dollar-a-gallon range, what do you think it would do to this country?
+Ask you a question, sir. If gasoline goes up into the $5-a-gallon range, what do you think it would do to this country?
 
 [00:27:08] Caller 2:  
 It would cause us to do what we needed to do for 30 years. In fact, you ought to put all of the factories in the United States on a 24/7 schedule, which would save a lot of energy, and put every house on fiber optics and the equivalent of co-generating rules. When there's a problem, you dump things.
@@ -872,7 +872,7 @@ Follows what's called a J curve.
 Certainly.
 
 [01:10:54] Matt Savinar:  
-And the last generation will have half, have fifty percent of the resources left, and that that last generation will consume every last bit of the resources, and in the population will crash by 95 to 99 percent. Now, if you look at the human population, it's followed a J curve.
+And the last generation will have half, have 50% of the resources left, and that that last generation will consume every last bit of the resources, and in the population will crash by 95 to 99 percent. Now, if you look at the human population, it's followed a J curve.
 
 [01:11:14] Art Bell:  
 You're saying 95 to 99 percent of the world's population will die.
@@ -1703,7 +1703,7 @@ Yes, Greg.
 I want to bring some attention to your the false premise of your guest. In the Sunday New York Times, dated September 5th of 2004, this sentence, and I will quote it: "From 1973 to 2003, after all, the amount of oil and gas needed to create a dollar of gross domestic product fell by half. We are much less addicted to the black stuff than yesterday's industrial economy." Your guest is just spewing out false notions from Iraq being a mess, which it is not.
 
 [02:19:47] Art Bell:  
-All right, hold it, bond market caller. Hold on a second. Let's kind of take them one at a time. The quote you just gave. You said we're using fifty percent. Requoted. Say it again, because I want Matt to challenge this. So.
+All right, hold it, bond market caller. Hold on a second. Let's kind of take them one at a time. The quote you just gave. You said we're using 50%. Requoted. Say it again, because I want Matt to challenge this. So.
 
 [02:20:02] Caller 12 (Greg):  
 Okay, from 1973 to 2003.
