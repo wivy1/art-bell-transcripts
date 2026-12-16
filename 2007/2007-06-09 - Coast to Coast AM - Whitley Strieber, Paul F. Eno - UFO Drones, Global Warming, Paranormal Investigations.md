@@ -1078,6 +1078,9 @@ Yeah, exactly. You have to believe it. Belief is the most belief and love are th
 Well, I think love is the biggest and most powerful force.
 
 [02:07:34] Paul F. Eno:  
+It sure is.
+
+[02:07:35] Art Bell:  
 Actually, it's a good thing for us.
 
 [02:07:36] Paul F. Eno:  
