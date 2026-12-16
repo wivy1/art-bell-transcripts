@@ -1615,73 +1615,73 @@ Hear you just fine.
 [02:27:19] Linda Moulton Howe:  
 I wanted you both to know that I have listened from the beginning. It has been a fascinating program, and as I was listening to Doctor Roger Leir and Bill Hamilton, whom I have talked with in some detail about both of those stories, I was thinking how interviews that I've done in the past begin to fit in more and more and strengthen these new reports and the new reports strengthen those in the past, such as Bill Hamilton's research with Bill Uhouse and Dr. Dan Burisch, and there is an increasing number of military, intelligence, and civilian accounts of these face-to-face experiences with what are described as either nonhumans or extraterrestrial biological entities in government documents. And it is as if we are in the presence of a pressure that is building from increasing facts. Bill Uhouse told Bill Hamilton that, in fact, he was part of a program that was a scientific exchange program with what he called the "Ebens, extraterrestrial biological entities," he said. That this program has been going on since he thought at least the mid-1960s, if not before, and that it involved what he said were EBE-1, EBE-2, and EBE-3. And Bill Uhouse told Bill Hamilton that supposedly it was the coming of EBE-3, who had two assistants that have different specialties or special knowledge, as we might think of specialties in science. And these were what Bill Uhouse understood to be the J-Rods, and that the J-Rods were housed one in Los Alamos, one in S-4 in the Papoose Mountain Range at Area 51, Nellis Air Force Base. Now, those are at least two that Bill Uhouse described. And right now, what I'd like to do, since it just so resonates and complements what we've heard tonight, but this was an interview that I did back in May of 1998. The man requested that I not give out his real name or where he really lived. He asked to be called Kewper, spelled K-E-W-P-E-R. He served as a first lieutenant with the United States Army Signal Corps, and he was the Central Intelligence Agency administrator, getting paychecks from both sides, the military and the CIA. He worked for a man who had been in the OSS during World War II, which was the Office of Strategic Services that became the Central Intelligence Agency in 1947. Kewper and his CIA boss and three others from a very special unit that were formed to study and analyze 16-millimeter film, photographs, and drawings from around the world of unidentified craft and beings in a particular base in the southeastern part of the United States, which remains sensitive to this day. In August of 1958, this group of five men traveled to the Papoose Mountain Range, S-4 near Groom Lake, the famous now Area 51 at Nellis Air Force Base, for a very special meeting with a Air Force Colonel who was only identified as Jim. And as we pick up for a brief excerpt from this interview, you will see how it resonates with what Bill Hamilton, Bill Uhouse, and Dan Burisch said about J- Okay.
 
-[02:31:34] Kewper:  
+[02:31:34] Kewper (recording):  
 He just mentioned that now we're going into the back out into the to the general office area and the other smaller hangar area and to see the being that extraterrestrial being that they had there at the time and then they had a special room for viewing that had one way windows in it this type of thing one way mirrors rather and we could look through the window into this small office and then the part of the being that was in there naturally was unable see us through the mirror because there was a mirror on his side.
 
-[02:32:21] Linda Moulton Howe:  
+[02:32:21] Linda Moulton Howe (recording):  
 Mm-hmm. And what happened?
 
-[02:32:23] Kewper:  
+[02:32:23] Kewper (recording):  
 The being was, I think, what they were, what the colonel called him was a gray. He was a gray. He had a large head and he had the bigger eyes, kind of slanted bigger eyes. He looked like he was wearing sunglasses because his eye lenses were real dark. And then, kind of a down the slim face down to a peaked chin with just a little nose area and tall, tiny slit of a mouth, and then just holes in the side of his head for ear openings.
 
-[02:33:00] Linda Moulton Howe:  
+[02:33:00] Linda Moulton Howe (recording):  
 About how tall?
 
-[02:33:02] Kewper:  
+[02:33:02] Kewper (recording):  
 Probably about five feet, something like that.
 
-[02:33:05] Linda Moulton Howe:  
+[02:33:05] Linda Moulton Howe (recording):  
 Could you see its feet? And was it wearing any clothes?
 
-[02:33:11] Kewper:  
+[02:33:11] Kewper (recording):  
 Yes, it had some. I would say classified as like civilian clothes on. And I never saw his feet, so I don't know if he had little shoes on or if he had his own feet or just what he.
 
-[02:33:28] Linda Moulton Howe:  
+[02:33:28] Linda Moulton Howe (recording):  
 And you couldn't see the feet because
 
-[02:33:29] Kewper:  
+[02:33:29] Kewper (recording):  
 No, never saw the feet either.
 
-[02:33:31] Linda Moulton Howe:  
+[02:33:31] Linda Moulton Howe (recording):  
 Because
 
-[02:33:32] Kewper:  
+[02:33:32] Kewper (recording):  
 Because he was behind this desk area, and all I could see was probably from just above his knees.
 
-[02:33:39] Linda Moulton Howe:  
+[02:33:39] Linda Moulton Howe (recording):  
 Okay, so the your boss and these three men go in the room, and you're watching them interact. How did they interact with this being?
 
-[02:33:48] Kewper:  
+[02:33:48] Kewper (recording):  
 Ah, they were questioning. They did ask my boss. Did ask him, what are you doing here, and why do you come here, and this type of thing? And the only answer that he had gotten was that we're not here to conquer the earth. We're not here to destroy anything. That we were here to add like knowledge to humans and so on and so forth, so they can gain more knowledge in different areas.
 
-[02:34:21] Linda Moulton Howe:  
+[02:34:21] Linda Moulton Howe (recording):  
 And did he describe to you how the being communicated back?
 
-[02:34:27] Kewper:  
+[02:34:27] Kewper (recording):  
 Just telepathically, that he heard what the being had said, not through his ears, but like in his mind.
 
-[02:34:36] Linda Moulton Howe:  
+[02:34:36] Linda Moulton Howe (recording):  
 Did somebody explain why this being was even being kept there?
 
-[02:34:41] Kewper:  
+[02:34:41] Kewper (recording):  
 No, they wouldn't tell us why he was kept there, how long he had been there, anything like that. They would not. I think one of the answers was we cannot talk about that. I believe was kind of the main answer. He did mention that a scientist working specifically with the aliens and to get you know further information from them, but that was not information that he felt that we needed. We just needed to be able to identify the alien if we saw photographs of something came in from overseas.
 
-[02:35:18] Linda Moulton Howe:  
+[02:35:18] Linda Moulton Howe (recording):  
 Was there any kind of a threat?
 
-[02:35:22] Kewper:  
+[02:35:22] Kewper (recording):  
 No, they didn't. They didn't really consider it as like a big threat. But there was always like we don't know for sure, but we don't think that they're going to be harmful to us. But we don't really know for sure. You know, we can't say for sure that they're not trying to invade or checking us all out, checking out our military because all the even at that time, what were the saucer sightings were always around classified areas and any military bases, this type of thing. So it looked almost like they were scouting. You know.
 
-[02:36:10] Linda Moulton Howe:  
+[02:36:10] Linda Moulton Howe (recording):  
 By the time that you left Army Signal Corps and the CIA in 1960, did you have any further debriefing about the beings and were they referred to as extraterrestrials?
 
-[02:36:28] Kewper:  
+[02:36:28] Kewper (recording):  
 Yes, they were referred to as extraterrestrials. They were most of the time they referred to the one out there as just gray, as being gray, a one as a gray, you know.
 
-[02:36:39] Linda Moulton Howe:  
+[02:36:39] Linda Moulton Howe (recording):  
 At the one at Area 51.
 
-[02:36:41] Kewper:  
+[02:36:41] Kewper (recording):  
 Yes, as a gray.
 
 [02:36:44] Linda Moulton Howe:  
