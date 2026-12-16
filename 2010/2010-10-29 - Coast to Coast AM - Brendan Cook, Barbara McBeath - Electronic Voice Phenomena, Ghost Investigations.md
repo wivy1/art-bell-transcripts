@@ -262,7 +262,7 @@ Alrighty. Now this first one, you're just going to hear me asking my standard qu
 [00:27:11] Art Bell:  
 Okay. All right. Here we go. Number one.
 
-[00:27:17] Brendan Cook:  
+[00:27:17] Brendan Cook (recording):  
 How old are you?
 
 [00:27:21] Unknown Speaker 1:  
@@ -277,7 +277,7 @@ Yes, correct. We play it once in the original context with you know if there's a
 [00:28:07] Art Bell:  
 Okay, he's so little, is what we think we're hearing. He's so is very clear. Little, I'm not sure about. So let's do number one again. Here we go.
 
-[00:28:21] Brendan Cook:  
+[00:28:21] Brendan Cook (recording):  
 How old are you?
 
 [00:28:25] Unknown Speaker 1:  
@@ -610,13 +610,13 @@ Exactly.
 [00:50:23] Art Bell:  
 Alrighty then, number four, please.
 
-[00:50:28] Barbara McBeath:  
+[00:50:28] Barbara McBeath (recording):  
 Is the man that wears the felt hat here?
 
 [00:50:33] Unknown Speaker 3:  
 Back.
 
-[00:50:34] Barbara McBeath:  
+[00:50:34] Barbara McBeath (recording):  
 Will you speak to us?
 
 [00:50:44] Unknown Speaker 3:  
@@ -625,13 +625,13 @@ Back. Back.
 [00:50:51] Art Bell:  
 I do hear. I hear his back. And again, I don't know. You know, to be fair, folks, I've got a list in front of me. You know, of what's going to be played and what's said, and I hit his back is what it sounds like. But I've been warned, I've been previewed. We'll do it one more time and see if that's really what you hear, folks. See if you really hear I hit his back. Go ahead, number four again.
 
-[00:51:21] Barbara McBeath:  
+[00:51:21] Barbara McBeath (recording):  
 Is the man that wears the felt hat here?
 
 [00:51:26] Unknown Speaker 3:  
 Back.
 
-[00:51:27] Barbara McBeath:  
+[00:51:27] Barbara McBeath (recording):  
 Will you speak to us?
 
 [00:51:37] Unknown Speaker 3:  
@@ -1039,7 +1039,7 @@ She doesn't forget about it.
 [01:12:23] Art Bell:  
 No, she doesn't. All right. We're going now to cemetery. Well, actually, a cemetery is where we'll go if we don't take a break. So take a break, and we'll be right back. All right. How cool is this? We did a test on number eight, and here are the results, everybody. I've just got one sort of a part of a page in front of me. Damien in Stanton, California, said number eight is come back. Doug in Chicago, Illinois, says I heard I'm back and or come back. Christina in Longview, Washington. Well, I know you asked for number eight, but I have to tell you I hear she talks about number seven and doesn't give us an answer at all. Lori C in Cedar Rapids, Iowa, says come back. Jesse in Clearwater, BC, Canada. Number eight says clearly come back, perfectly appropriate. Ezra in Austin, Texas. I think it said come back. Genesis in Palmdale, California. Come back or I'm back. Leanne in Silver Springs, Nevada, number eight. Come back, Doug in Elizabeth City, North Carolina. Come back, Doug in Florence, Oregon. Sounds like the EVP is saying come back to me, but come back. Amitz in Gardena, California. Sounds like come back. And James in Sacramento. I think the voice is saying come back. Ron in L.A., California. Come back. So there you've got it. I could read more, but don't need to. We all heard the same thing, and we're going to play it again because I want to talk a little bit about number eight. If you would cue up number eight and play it one more time for us. Number eight.
 
-[01:14:18] Brendan Cook:  
+[01:14:18] Brendan Cook (recording):  
 All right, let's go.
 
 [01:14:25] Unknown Speaker 8:  
@@ -1431,7 +1431,7 @@ Okay, this is in the same house. Barry experienced the same type of thing, noise
 [01:52:28] Art Bell:  
 Number sixteen, roll it.
 
-[01:52:31] Brendan Cook:  
+[01:52:31] Brendan Cook (recording):  
 Hello. Okay. Does nobody's radio work? Oh my!
 
 [01:52:41] Unknown Speaker 13:  
@@ -1446,7 +1446,7 @@ Not so much.
 [01:53:04] Art Bell:  
 I wouldn't be going back there. I just wouldn't do it. I'm going to play it again, number sixteen, one more time.
 
-[01:53:11] Brendan Cook:  
+[01:53:11] Brendan Cook (recording):  
 Hello. Okay. Does nobody's radio work? Oh my!
 
 [01:53:21] Unknown Speaker 13:  
@@ -1938,13 +1938,13 @@ Instead of I hit his back, I'm hidden in back.
 [02:25:26] Art Bell:  
 I'm hidden in back. Okay, caller, thank you very much. We're going to review that one right now. We're going to go back to number four. The question about the man wearing the felt hat. Number four, if you can.
 
-[02:25:42] Barbara McBeath:  
+[02:25:42] Barbara McBeath (recording):  
 Is the man that wears the felt hat here?
 
 [02:25:47] Unknown Speaker 3:  
 Back.
 
-[02:25:48] Barbara McBeath:  
+[02:25:48] Barbara McBeath (recording):  
 Will you speak to us?
 
 [02:25:58] Unknown Speaker 3:  
