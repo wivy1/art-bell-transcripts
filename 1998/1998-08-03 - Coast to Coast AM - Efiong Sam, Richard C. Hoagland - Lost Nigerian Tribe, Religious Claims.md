@@ -2228,7 +2228,7 @@ He would be denied as Christ was the first time.
 I think he would put out of business most of the people that would ask us to believe in him in the first place. I think that there is man has created God in his own image since time immemorial, and that.
 
 [02:41:51] Art Bell:  
-I thought God created man in his.
+I thought God created man in his own image.
 
 [02:41:52] Caller 20:  
 That's the other way around.
