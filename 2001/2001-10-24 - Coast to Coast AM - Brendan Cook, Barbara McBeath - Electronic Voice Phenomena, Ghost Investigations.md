@@ -1604,7 +1604,16 @@ Yes. And Barbara will actually, you can hear on this recording explaining that r
 All right, let's see if that's what we get.
 
 [01:25:03] Barbara McBeath (recording):  
-We must observe strict silence. Or is marching? No conversation allowed except by permission of the officer in charge. Or is marching? Or is marching?
+We must observe strict silence.
+
+[01:25:03] EVP recording:  
+Or is marching?
+
+[01:25:03] Barbara McBeath (recording):  
+No conversation allowed except by permission of the officer in charge.
+
+[01:25:03] EVP recording:  
+Or is marching? Or is marching?
 
 [01:25:20] Art Bell:  
 Ooh, that's really bizarre. That's really bizarre. That only came on one track, by the way. Most of these are on two tracks. That was only on one track.
@@ -2048,13 +2057,19 @@ Yes.
 Here we go. Listen for then she comes back.
 
 [01:56:16] EVP recording:  
-Yes, right, right there.
+Yes.
+
+[01:56:16] Jenny (recording):  
+Right, right there.
 
 [01:56:25] Art Bell:  
 Oh, that's at first I had a hard time hearing it, but then one more time.
 
 [01:56:32] EVP recording:  
-Yes, right, right there.
+Yes.
+
+[01:56:32] Jenny (recording):  
+Right, right there.
 
 [01:56:36] Art Bell:  
 Well, that's really clear, isn't it?
