@@ -359,7 +359,7 @@ Surface of this planet.
 Yes, and the answer is
 
 [00:31:13] Caller 6 (Commander Ashtar):  
-Well. The answer is first. I must point out that over 97 of the true history of the human race races who have lived on the surface of this planet for the past 663. point six billion years, and also the true history of the identity of each of the immortals who now live as members of the human race. Over ninety-seven percent of that truth has been completely lost to the human race for over six point four million years now. So you're you're
+Well. The answer is first. I must point out that over 97% of the true history of the human race races who have lived on the surface of this planet for the past 663.6 billion years, and also the true history of the identity of each of the immortals who now live as members of the human race. Over 97% of that truth has been completely lost to the human race for over 6.4 million years now. So you're you're
 
 [00:31:49] Art Bell:  
 You're you're immortal.
