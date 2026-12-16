@@ -344,7 +344,10 @@ Well, I would even agree with that. But I think that would then take the form of
 But actually, though, just the fact that you and I are even talking about this right now, are and and reaching you know millions of people with this message that may change things. People will start becoming aware at at all other levels of of just what is going on. I mean, sometimes it's small little baby steps, but maybe all those things will make a difference. You know, so I I think that's why we keep on going on, particularly with this type of work. You know, not everyone you know loves to hear you know when you when you work with prophecy. Not everyone loves to hear what's all going to go wrong.
 
 [00:41:01] Art Bell:  
-Oh, I know. People would rather hear what's going to go right. And I'll tell you, it's easier to say what's going to go right. It's harder to say what's going to go wrong. Takes you know, you have to be a stronger, more courageous individual.
+Oh, I know.
+
+[00:41:02] Lori Toye:  
+People would rather hear what's going to go right. And I'll tell you, it's easier to say what's going to go right. It's harder to say what's going to go wrong. Takes you know, you have to be a stronger, more courageous individual.
 
 [00:41:13] Art Bell:  
 If you don't say what's going to happen, what's going to go wrong, then you don't give people enough reason to think about why they should begin to modify.
