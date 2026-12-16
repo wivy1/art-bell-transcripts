@@ -1196,10 +1196,10 @@ There's a protection around this show, especially tonight. But that's going to. 
 Can use it.
 
 [01:43:05] R. Scott Lemriel:  
-It's going to go on from here for you
+It's going to go on from here for you after tonight.
 
 [01:43:07] Art Bell:  
-After tonight. Keep me in the treaty, please.
+Keep me in the treaty, please.
 
 [01:43:10] R. Scott Lemriel:  
 Because you need, you know, you need some help, and you're going to need help from off world. Because people on Earth, where are you going to turn to anybody on Earth that can really keep you from, you know, can oversee things that are about to be done or attempt to stop it before even know it happened.
