@@ -698,10 +698,10 @@ Yeah, for five years. That's why they want to speed it up to 2014. But that's ju
 Wasn't a matter of you know the ability to lift how much we could lift.
 
 [01:45:06] Michio Kaku:  
-That was part of it, but a lot of the heavy lifting could be done by unmanned rockets. You don't need pilots to lift a lot of that stuff into outer space. Scientists wanted a space plane, sort of like the old X fifteen, except you can go all the way into outer space, and you would get rapid access to outer space within matter of days. So as soon as you know that a satellite is in trouble, you boom, you know, you launch a space plane and up you go, and the heavy lifting would be done by heavy booster rockets that are unmanned. So that was what scientists wanted, but you know the Russians were building heavy lifters, and there was competition between the Russians and the United States. The Russians eventually built a carbon copy of the space shuttle called the Buran. It looked exactly like our space shuttle, and it fully was fully automatic. No pilots at all, totally automatic. You
+That was part of it, but a lot of the heavy lifting could be done by unmanned rockets. You don't need pilots to lift a lot of that stuff into outer space. Scientists wanted a space plane, sort of like the old X fifteen, except you can go all the way into outer space, and you would get rapid access to outer space within matter of days. So as soon as you know that a satellite is in trouble, you boom, you know, you launch a space plane and up you go, and the heavy lifting would be done by heavy booster rockets that are unmanned. So that was what scientists wanted, but you know the Russians were building heavy lifters, and there was competition between the Russians and the United States. The Russians eventually built a carbon copy of the space shuttle called the Buran. It looked exactly like our space shuttle, and it fully was fully automatic. No pilots at all, totally automatic.
 
 [01:45:59] Art Bell:  
-Don't remember that? It did look identical, as a matter of fact, to our space shuttle. That's right. It never flew, did it?
+You remember that? It did look identical, as a matter of fact, to our space shuttle. That's right. It never flew, did it?
 
 [01:46:05] Michio Kaku:  
 It flew once, and then it was mothballed as the Soviet Union broke up. But it just goes to show that we don't really need humans up there. The Buran was fully automatic, with no pilots whatsoever, and full a complete mission with no pilots on it. It was fully automatic.
