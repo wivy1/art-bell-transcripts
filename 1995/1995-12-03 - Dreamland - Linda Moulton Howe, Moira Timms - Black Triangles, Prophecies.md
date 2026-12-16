@@ -140,7 +140,7 @@ And thank you, I.
 Take care. That, of course, is Linda Moulton Howe, and in a moment, Moira Timms. Copies of Moira Timms' book. What does the future hold for us as we approach the new century? Are we on the brink of enlightenment or the eve of destruction? Prophets from Nostradamus to Edgar Cayce have made dramatic predictions about the period leading up to the year 2012. Predictions ranging from a cataclysmic shifting of the Earth's poles to the dawning of a new order of the ages. Many have seen the current decade as a time for purification, a healing crisis that will either lead to an entirely new phase of evolution or our annihilation? The outcome uncertain. This timely and important book synthesizes the major world prophecies, including including those of the Hopi, the Mayans, Babylonians, the Bible, Nostradamus, Edgar Cayce, and the Great Pyramid, into a compelling, unified theory with an inescapable message: the choices we collectively make today create our tomorrow. Positive changes in the mass consciousness and constructive actions can modify our planetary karma and avert catastrophe. Co-operated throughout, scientists, seismological, and environmental documentation beyond prophecies and predictions issues an urgent call to action that we cannot afford to ignore. So, a very important and timely interview coming up. Moira Timms, M.S., is the author of the best-selling "Beyond Prophecies and Predictions," Random House book, by the way. Prophecies and predictions, and the six o'clock bus. Find out about that. She is a researcher and an archaic futurist. That's interesting, specializing in the beginnings and endings of historical cycles. Her work blends Egyptian mysteries, prophecy, mythology, and science. As we approach the turn of the century. Moira's ability to synthesize diverse aspects into the big picture is a gift to empower your highest purpose. And here from Eugene, Oregon, she is. Hi, Moira.
 
 [00:22:43] Moira Timms:  
-Hello, Bob.
+Hello, Art.
 
 [00:22:44] Art Bell:  
 Ah, how are you?
@@ -152,13 +152,13 @@ Well, I'm fine. I was sorry to hear that news about the earthquake. That's reall
 Well, the 8.0 was startling. If the report of the 8.2 should be true, that's really startling.
 
 [00:22:58] Moira Timms:  
-Was this both? Were both of these events on
+Was this both? Were both of these events on CNN?
 
 [00:23:01] Art Bell:  
-CNN? Well, the facts, yes, yes. To answer your first question, the first event I personally saw on CNN, the 8.0 earthquake. The second facts arrived literally five minutes ago, and I have no way of confirming
+Well, the facts, yes, yes. To answer your first question, the first event I personally saw on CNN, the 8.0 earthquake. The second fax arrived literally five minutes ago, and I have no way of confirming it.
 
 [00:23:19] Moira Timms:  
-It. Yes, because sometimes different there's different earthquake centers all over the world that do monitor these things on the Richter scale, and so many times the same event will get reported from various sources, but with a slightly different Richter number.
+Yes, because sometimes different there's different earthquake centers all over the world that do monitor these things on the Richter scale, and so many times the same event will get reported from various sources, but with a slightly different Richter number.
 
 [00:23:36] Art Bell:  
 It is true, and we can hope that might be true in this case, Moira, because what would it generally mean? I know you're not a seismologist, but to have an 8.0 earthquake, which is very unusual to begin with, followed within hours, literally, by an 8.2, if that were true, what would that say?
