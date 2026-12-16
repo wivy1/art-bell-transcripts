@@ -578,7 +578,7 @@ All right, there are people like this out there, and somebody has written a pret
 Sure.
 
 [00:53:29] Art Bell:  
-The fax says this woman is a charlatan. She claims to be star seed, but she's a scam artist. No light worker would ever charge for those maps, like she is, and no light worker would say do not reproduce without permission. So in other words, he's taking you to task for charging for this map. And so, how do you answer that?
+The fax says, "This woman is a charlatan. She claims to be star seed, but she's a scam artist. No light worker would ever charge for those maps, like she is, and no light worker would say do not reproduce without permission." So in other words, he's taking you to task for charging for this map. And so, how do you answer that?
 
 [00:53:51] Lori Toye:  
 Well, if people want to, what we do is we have a free newsletter that people can get, and we try to give out as much free information as we possibly can. Also, if they do get on the web, the maps are downloaded there, so in fact anyone can print out their own copy if they just go on the web.
