@@ -332,7 +332,7 @@ And when I was getting to the area of what's called an epilogue in a book, where
 
 And I want to share with our listeners right now what I think is a very cogent and perceptive summary of the condition of our planet in relationship to this phenomenon. And this is from my friend Michael Lindemann.
 
-The inescapable profundity of the alien presence has become a source of social pathology in our time. As a culture, we have not yet learned how to tell the truth about something so huge, so strange, and so unexpected. Individuals who make an honest effort to deal with it often discover that their personal stability is at risk. Consequently, the alien presence requires us all to grow, to become stronger and clearer, and to help one another to find our way in a genuinely new world.
+"The inescapable profundity of the alien presence has become a source of social pathology in our time. As a culture, we have not yet learned how to tell the truth about something so huge, so strange, and so unexpected. Individuals who make an honest effort to deal with it often discover that their personal stability is at risk. Consequently, the alien presence requires us all to grow, to become stronger and clearer, and to help one another to find our way in a genuinely new world."
 
 [00:28:54] Art Bell:  
 You wrote? Well, that's wonderful.
@@ -1282,7 +1282,7 @@ Is it not possible that this story could unwind much the same way, and the foot 
 Yes, that is just possible. If there were any one case that could do it, Roswell would be it, no question. And I, I have great hope. Roswell could do it.
 
 [01:42:45] Art Bell:  
-I, way, I don't want to let this one get away. There were connections and stories about Bobby Ray Inman, who was appointed nominee to be the defense secretary, and comments he had made about flying saucers. And I'm curious how you view his very strange, very strange press conference dropping out.
+Oh, by the way, I don't want to let this one get away. There were connections and stories about Bobby Ray Inman, who was appointed nominee to be the defense secretary, and comments he had made about flying saucers. And I'm curious how you view his very strange, very strange press conference dropping out.
 
 [01:43:12] Michael Lindemann:  
 You know, it it's a mystery. What can I say? I thought his appointment was strange.
