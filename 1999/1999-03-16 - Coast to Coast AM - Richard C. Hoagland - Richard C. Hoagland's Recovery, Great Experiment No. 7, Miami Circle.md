@@ -515,10 +515,7 @@ And then they inject dye, and I'm lying there, kind of at an angle, 19.5, lookin
 Sure.
 
 [00:24:14] Richard C. Hoagland:  
-And the amount of constriction. And what was very interesting was just below where three main arteries come together in the heart, right where the-
-
-[00:24:23] Art Bell:  
-The juncture point is, anyway.
+And the amount of constriction. And what was very interesting was just below where three main arteries come together in the heart, right where the juncture point is, anyway.
 
 [00:24:25] Richard C. Hoagland:  
 I forget exactly what the name of the point is, but people can't see it on the web, so no point in describing it. Anyway, it's a critical, critical point. It was as if you had taken a wire cutters and crimped one of my arteries. It's like if you move that point a couple of millimeters up and to the left, it would have hit the major junction of all three of these arteries,
