@@ -2380,7 +2380,7 @@ And it doesn't. It doesn't work, and they get caught.
 Yes, and there's going to be some Deep Throat-esque sort of person. But now, of course, maybe this time it will be Pat Buchanan. I love you, Art. You're the best. You really are.
 
 [01:49:31] Art Bell:  
-You're okay too, Deb. Deb, thanks very much for the call.
+You're okay too, Deb Deb. Thanks very much for the call.
 
 [01:49:34] Caller 40 (Deb Deb):  
 Thanks. Bye bye.
