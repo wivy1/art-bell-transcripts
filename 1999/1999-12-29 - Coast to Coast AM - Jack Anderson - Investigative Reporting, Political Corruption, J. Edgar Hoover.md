@@ -308,7 +308,7 @@ Yeah, he was not human. He was the most powerful person in Washington. I was fly
 Sounds a true story.
 
 [00:44:48] Jack Anderson:  
-Yeah, and when I got back to the office from that flight, I called my staff together, and I said, I understand that if we write anything derogatory about Jack Anderson, we'll be destroyed. I think we're going to have to find out whether that's true, whether the top cop in America is that powerful. And I said the way we the way we're going to do it, we're going to do a burlesque of an FBI investigation. We're going to do an FBI investigation of Jack Anderson. No, I had my reporters follow him wherever he went. I had them interview his neighbors to find out what kind of neighbor he was, and I did a garbage profile.
+Yeah, and when I got back to the office from that flight, I called my staff together, and I said, I understand that if we write anything derogatory about J. Edgar Hoover, we'll be destroyed. I think we're going to have to find out whether that's true, whether the top cop in America is that powerful. And I said the way we the way we're going to do it, we're going to do a burlesque of an FBI investigation. We're going to do an FBI investigation of Jack Anderson. No, I had my reporters follow him wherever he went. I had them interview his neighbors to find out what kind of neighbor he was, and I did a garbage profile.
 
 [00:45:34] Art Bell:  
 You went through his garbage.
