@@ -408,7 +408,7 @@ Nobody's going to deny that. No scientist is going to deny that.
 Right, right.
 
 [00:31:34] Bruce Goldberg:  
-Now people say, oh well, you know, doctor, if you have a near death experience, you're just fantasizing some magical white light tunnel, and you've just read Ray Moody's book. If you have a hallucination, if you will, or a fantasy, guess what? You can't have a flat line. You understand? So the hallucination would spike the electroencephalogram. So we have documentation. Michael Sebaum is one example of some of his research where people have actually read the dials on the machine, if you will, during the emergency room, and they have read dials which, of course, are are timed and collated so that if there was a reading of 120 over 80 and it was 8:45 p.m., they could know that, and you could check that with the medical records. When they made those readings, they were flat lines.
+Now people say, oh well, you know, doctor, if you have a near death experience, you're just fantasizing some magical white light tunnel, and you've just read Ray Moody's book. If you have a hallucination, if you will, or a fantasy, guess what? You can't have a flat line. You understand? So the hallucination would spike the electroencephalogram. So we have documentation. Michael Sabom is one example of some of his research where people have actually read the dials on the machine, if you will, during the emergency room, and they have read dials which, of course, are are timed and collated so that if there was a reading of 120 over 80 and it was 8:45 p.m., they could know that, and you could check that with the medical records. When they made those readings, they were flat lines.
 
 [00:32:14] Art Bell:  
 Let me ask this. They couldn't have had an hallucination to do that. Our our brains are electrical things, right? Electrochemical, actually. Electrochemical, but definitely electrical,
@@ -810,7 +810,7 @@ All right.
 I am 68 years old now. When I was 29, I first started to leave my body, and nothing was ever written about it. And I tell my husband about it, and he'd say, " Keep your mouth shut. People think you're crazy." And then over the years, finally things was written about it. And one time, when my son-in-law was out at Lamor, he worked out there. He's in the Navy. He come in at night. That morning, I'd been out of my body that night, and I told him about the huge underground complex out there, and the silos and missiles. He looked at me, turned around, walked away, and never said a word. But I got confirmation of it about eight years ago.
 
 [00:54:59] Bruce Goldberg:  
-You you you were doing remote viewing, and actually in the old days, in those days, there was books written by Robert Kriwacki and several others, but they were pretty technical and pretty heavy. But you're right; most of the books weren't weren't out until the seventies or so on out of body experiences.
+You you you were doing remote viewing, and actually in the old days, in those days, there was books written by Robert Crookall and several others, but they were pretty technical and pretty heavy. But you're right; most of the books weren't weren't out until the seventies or so on out of body experiences.
 
 [00:55:12] Art Bell:  
 Oh.
@@ -1472,7 +1472,7 @@ Heard of that one particular part of the brain. You can bring an out of body exp
 You can.
 
 [01:21:54] Bruce Goldberg:  
-Yeah, of course you can. But the problem is that while the Penfield did that years ago in Canada, but the point here is that the reason why I don't like that is because A is artificial, and B, you can also bring upon seizure disorders. You can there's a lot of problems you can have medically that you don't need to do by just simply playing a tape or just by doing a meditation, which is no danger whatsoever. Right,
+Yeah, of course you can. But the problem is that Wilder Penfield did that years ago in Canada, but the point here is that the reason why I don't like that is because A is artificial, and B, you can also bring upon seizure disorders. You can there's a lot of problems you can have medically that you don't need to do by just simply playing a tape or just by doing a meditation, which is no danger whatsoever. Right,
 
 [01:22:10] Art Bell:  
 But why can you do that with electrical stimulation?
