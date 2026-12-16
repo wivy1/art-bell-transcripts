@@ -610,7 +610,7 @@ Yeah, but it's very peaceful, and it wasn't at all like after the criminal trial
 Very civil for a civil trial. Yes. All right. Thank you very much for the call. And on our international line, you're on the air. Good morning.
 
 [00:57:10] Caller 9 (Jessie):  
-Good morning, Art. This is Jessie from Clearwater, D.C.
+Good morning, Art. This is Jessie from Clearwater, B.C.
 
 [00:57:12] Art Bell:  
 How you doing?
