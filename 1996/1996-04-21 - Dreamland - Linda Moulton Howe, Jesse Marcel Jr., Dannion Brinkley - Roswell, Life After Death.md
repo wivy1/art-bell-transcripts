@@ -771,10 +771,10 @@ And just in 15,000 feet, the Andes mountains for 15 days.
 Yeah, it's like you're still at 15,000 feet, Dannion.
 
 [01:17:33] Dannion Brinkley:  
-Oh,
+Oh, you calm down.
 
 [01:17:33] Art Bell:  
-You calm down. No, no, no, no, no. I'm just noting it, and and maybe I ought to just ask you. You must have been spiritually renewed, or that's
+No, no, no, no, no. I'm just noting it, and and maybe I ought to just ask you. You must have been spiritually renewed, or that's
 
 [01:17:45] Dannion Brinkley:  
 Exactly what happens there.
