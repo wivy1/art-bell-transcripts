@@ -2123,37 +2123,37 @@ I see.
 [02:30:17] Art Bell:  
 First-time caller line, you're on the air with Emmanuel McLittle.
 
-[02:30:21] Caller 16 (Le France):  
-This is Le France from Austin.
+[02:30:21] Caller 16 (LaFrance):  
+This is LaFrance from Austin.
 
 [02:30:24] Art Bell:  
-Hello, Le France.
+Hello, LaFrance.
 
-[02:30:26] Caller 16 (Le France):  
+[02:30:26] Caller 16 (LaFrance):  
 Emmanuel McLittle, I think that you are you're right on the money with just about everything that that you said, and I think that you're beyond Art and his and and and the people that that are listening's heads.
 
 [02:30:41] Emmanuel McLittle:  
 No, not necessarily, my friend. There are many many people who understand.
 
-[02:30:47] Caller 16 (Le France):  
+[02:30:47] Caller 16 (LaFrance):  
 Yes,
 
 [02:30:47] Emmanuel McLittle:  
 It's a sort of a coded speech.
 
-[02:30:50] Caller 16 (Le France):  
+[02:30:50] Caller 16 (LaFrance):  
 Yes,
 
 [02:30:50] Emmanuel McLittle:  
 Called understanding, common sense that has been ripped from the psyche of most Americans. Not by somebody who did it by accident.
 
-[02:30:59] Caller 16 (Le France):  
+[02:30:59] Caller 16 (LaFrance):  
 I agree. I totally agree with what you're saying. And but I I well what what I have to contain myself with Art is that he tries to rip you apart only because only because he he disagrees and and it but it bothers him vehemently on perhaps something that he's dealing with himself
 
 [02:31:24] Emmanuel McLittle:  
 And this is the reason that even you when you make contact with people in your life that. disagree with you don't get too upset. You don't know the reasons that they disagree, and you don't know. For an example, if you sit down and talk to a white man, are you black?
 
-[02:31:42] Caller 16 (Le France):  
+[02:31:42] Caller 16 (LaFrance):  
 Yes, I am black.
 
 [02:31:43] Emmanuel McLittle:  
