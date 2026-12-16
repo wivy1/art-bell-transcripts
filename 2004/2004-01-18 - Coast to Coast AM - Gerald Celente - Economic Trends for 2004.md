@@ -1127,7 +1127,7 @@ That's right. I understand.
 All of a sudden, you're having it for dinner.
 
 [01:34:33] Art Bell:  
-Yes, yes, yes, yes. I understand. You just describe it to me.
+Yes, yes, yes, yes. I understand. You don't need to describe it to me.
 
 [01:34:35] Gerald Celente:  
 And they make a big deal. Oh, we're not going to do that one anymore.
