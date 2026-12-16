@@ -2346,13 +2346,13 @@ He had been experiencing quite a bit of activity in his house. It was quite unne
 [02:36:43] Art Bell:  
 Huh? So many times the answer comes before the question. That's really weird. Here you go.
 
-[02:36:51] Barbara McBeath:  
+[02:36:51] Barbara McBeath (recording):  
 Can you tell me who you are? My name is Barbara, and this is Brendan.
 
 [02:36:57] Art Bell:  
 Wow.
 
-[02:37:00] Brendan Cook:  
+[02:37:00] Brendan Cook (recording):  
 How old are you?
 
 [02:37:08] Art Bell:  
