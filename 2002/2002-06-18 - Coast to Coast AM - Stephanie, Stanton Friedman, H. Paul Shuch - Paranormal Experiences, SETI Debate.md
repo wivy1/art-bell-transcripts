@@ -17,10 +17,10 @@ Earlier, I got an email from a young lady, Stephanie, I won't give her last name
 Oh hi, Art. Thank you so much for allowing me to tell my story.
 
 [00:04:13] Art Bell:  
-Oh, you're very welcome, boy. Can I hear the New York in you? I
+Oh, you're very welcome, boy. Can I hear the New York in you?
 
 [00:04:17] Stephanie:  
-Know I have the Brooklyn accent. I was from Brooklyn and moved to Staten Island.
+I know. I have the Brooklyn accent. I was from Brooklyn and moved to Staten Island.
 
 [00:04:21] Art Bell:  
 So Stephanie, what what is going on there? I mean, I just read a little bit, but there's a. This has been going on how long?
@@ -65,7 +65,7 @@ And and then I had ran. I ran into my mother's bedroom, which was next door, and
 The writing went from your hand to her wall.
 
 [00:05:59] Stephanie:  
-Right. and then and she got a hurt that we both could not believe we had seen, and the name Andrew Brinkenham was written on the wall.
+Right. And she got out of her bed. We both could not believe what we had seen, and the name Anna Briganham was written on the wall.
 
 [00:06:05] Art Bell:  
 Oh my God! What did your mother say about this?
