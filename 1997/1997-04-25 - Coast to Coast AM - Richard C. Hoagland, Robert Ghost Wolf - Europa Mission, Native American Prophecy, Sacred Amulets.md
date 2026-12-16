@@ -1905,7 +1905,7 @@ Yes.
 All right. We have a full bank of lines. I would like to give you an opportunity, though, to once again give out the numbers, so people can get this incredible manuscript called Last Cry. It's going to be out eventually in paperback, but trust me, folks, the quality of Last Cry is what you really want. How do they get that?
 
 [04:06:24] Robert Ghost Wolf:  
-Well, they last. It's Last Cry, Native American Prophecies, Tales of the End Times, and they can get it through my website, which is www. wolf lodge. dot org. org. www. wolf lodge. dot org, or they can call five zero nine six two three two four nine six.
+Well, they last. It's *Last Cry: Native American Prophecies, Tales of the End Times*, and they can get it through my website, which is www. wolf lodge. dot org. org. www. wolf lodge. dot org, or they can call five zero nine six two three two four nine six.
 
 [04:06:45] Art Bell:  
 Do it again.
@@ -2542,7 +2542,7 @@ My question is, man. Okay. The quickening. The part I want to speak about the qu
 All right. Well, let's ask. Yeah. A lot of people talk about California cracking off, falling off, all the rest of it. Is there any a prophecy you know of that supports that, Robert?
 
 [04:50:14] Robert Ghost Wolf:  
-Well, I have quite a few in my book, but Last Cry. But basically, you know, just on a geophysical fact, the shoreline of California is moving northward. Everything from L.A. is moving up to Point Reyes, and and that fault line, that San Francisco, that that San Andreas fault line, goes right up to the San Juan Islands off Washington State. As a matter of fact, it ends right off Orcas Island out there. And the premonitions about it falling into the ocean, there's a strong possibility that could happen. I don't see catastrophic earth changes happening until after the year 2003, and I see a lot of warnings coming up, you're going to start to see volcanoes not acting singularly, but in in groups, especially around the Pacific Rim. But I think the main thing to be concerned about in San Francisco along the California coastline is the tsunamis. It's the tidal waves.
+Well, I have quite a few in my book, but let's try. But basically, you know, just on a geophysical fact, the shoreline of California is moving northward. Everything from L.A. is moving up to Point Reyes, and and that fault line, that San Francisco, that that San Andreas fault line, goes right up to the San Juan Islands off Washington State. As a matter of fact, it ends right off Orcas Island out there. And the premonitions about it falling into the ocean, there's a strong possibility that could happen. I don't see catastrophic earth changes happening until after the year 2003, and I see a lot of warnings coming up, you're going to start to see volcanoes not acting singularly, but in in groups, especially around the Pacific Rim. But I think the main thing to be concerned about in San Francisco along the California coastline is the tsunamis. It's the tidal waves.
 
 [04:51:14] Art Bell:  
 All right, we are coming to the end of the program. So Robert, one more time, give us clearly the numbers, the two numbers where people can get Last Cry.
