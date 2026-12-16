@@ -157,10 +157,10 @@ Well, you know, sleeping with sisters, of course. You know, when someone gets up
 Cozy.
 
 [00:30:56] Caller 2 (Mary Ann):  
-Yeah, we've, like I said, we've had many strange. May
+Yeah, we've, like I said, we've had many strange.
 
 [00:30:59] Art Bell:  
-I ask? Now, here's what I'm going to ask.
+May I ask? Now, here's what I'm going to ask.
 
 [00:31:00] Caller 2 (Mary Ann):  
 Okay.
