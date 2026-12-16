@@ -1216,7 +1216,7 @@ It's just kind of a town where it just gives you the shivers at times.
 Yes, it does that. All right, thank you very much for the call. A male witch, wow. The elementals, huh? And even a witch is given the shivers by Las Vegas, eh? West of the Rockies, you're on the air. Good morning.
 
 [01:43:22] Caller 11 (Samantha):  
-Yes, this is Samantha listening at KKOB on the West Coast, but I'm in Hayden, Arizona.
+Yes, this is Samantha listening to KKOB from New Mexico, but I'm in Hayden, Arizona.
 
 [01:43:27] Art Bell:  
 Ah, and your name is Samantha.
