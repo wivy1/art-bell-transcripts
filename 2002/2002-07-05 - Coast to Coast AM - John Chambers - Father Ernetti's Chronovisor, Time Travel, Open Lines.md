@@ -173,7 +173,7 @@ No.
 The H.G. Wells type machine where you actually physically go to the past. It is nevertheless a way of bringing the past or verifying the past. Yes. And so they went to look at the crucifixion of Christ and and reportedly got visual and sound reproduction of the crucifixion of Christ. Is that what you've heard?
 
 [00:35:59] John Chambers:  
-I know how probable that sounds. Ernetti claimed to have gone, well, I guess not seen and heard back. I guess maybe we can put it that way. And to the crucifixion and seen Christ dying on the cross and taken a photo. And at some point, that photo sort of-I don't-he didn't release the photo himself. Some point, it kind of got out. The press got a hold of it.
+I know how probable that sounds. Ernetti claimed to have gone back, well, I guess not. Seen and heard back, I guess maybe we can put it that way, to the crucifixion and seen Christ dying on the cross and taken a photo. And at some point, that photo sort of-I don't-he didn't release the photo himself. Some point, it kind of got out. The press got a hold of it.
 
 [00:36:20] Art Bell:  
 Where is that photo?
