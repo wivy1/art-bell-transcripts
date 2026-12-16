@@ -1486,7 +1486,7 @@ Which, of course, where we have maybe 24 hours' time, life as we know it. Anyway
 My co-author, Paul Perry, lives there. Very wonderful guy.
 
 [03:18:23] Caller 2 (John):  
-Ah, well, it's a nice place to live. I just wanted to ask you, either of you, actually, either both of you, whether you are familiar with the books of George Meek, "After We Die," what then? Followed books by John G. Fuller, goes to 29 mega cycles, wherein they attempt to use, or it's a combination of channeling and actual technical equipment to communicate with the dead, with some actual measurable results.
+Ah, well, it's a nice place to live. I just wanted to ask you, either of you, actually, either both of you, whether you are familiar with the books of George Meek, *After We Die, What Then?* Followed books by John G. Fuller, *Ghost of 29 Megacycles*, wherein they attempt to use, or it's a combination of channeling and actual technical equipment to communicate with the dead, with some actual measurable results.
 
 [03:18:51] Art Bell:  
 What did you say about 29 megahertz?
