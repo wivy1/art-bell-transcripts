@@ -1199,7 +1199,7 @@ It's Ryan. Wow.
 Ryan, I'm sorry.
 
 [02:25:12] Caller 33 (Ryan):  
-Yes, sir. No problem. I can't.
+Yes, sir. No problem. I can't believe I'm talking to you.
 
 [02:25:13] Art Bell:  
 They type Brian. So
