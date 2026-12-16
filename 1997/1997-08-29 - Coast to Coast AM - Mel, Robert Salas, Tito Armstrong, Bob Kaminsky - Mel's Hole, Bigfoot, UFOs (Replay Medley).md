@@ -392,7 +392,13 @@ That's what they said. Yeah, sixteen hundred forty feet. It says with current te
 Wow!
 
 [00:17:59] Art Bell:  
-Right, all right. Thank you very much for that information. So already, we now learn that you may have a Guinness qualifying hole there, no question about it. Gee. But I want to know. I inquiring minds want to know. I would think even if we just had somebody lowered past the 1,600 foot mark to see what's down there. That would be cool, but it wouldn't be me. You wouldn't do it.
+Right, all right. Thank you very much for that information. So already, we now learn that you may have a Guinness qualifying hole there, no question about it. Gee. But I want to know. I inquiring minds want to know. I would think even if we just had somebody lowered past the 1,600 foot mark to see what's down there.
+
+[00:18:21] Mel:  
+That would be cool, but it wouldn't be me.
+
+[00:18:24] Art Bell:  
+You wouldn't do it.
 
 [00:18:25] Mel:  
 I wouldn't go down in.
@@ -493,7 +499,7 @@ Yeah, I've got a pretty adventurous nature to me anyway. So this plus I have a v
 [00:20:04] Art Bell:  
 Well, nobody's saying there's anything supernatural about this, but.
 
-[00:20:07] Mel:  
+[00:20:07] Caller 5:  
 Well, the dog story would indicate something supernatural.
 
 [00:20:10] Art Bell:  
