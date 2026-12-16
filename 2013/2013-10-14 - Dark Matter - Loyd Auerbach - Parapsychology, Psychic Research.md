@@ -1237,7 +1237,7 @@ You know, most of the mediums and most communications that people have tend to f
 I mean, are we talking about well-groomed gated communities here, or what?
 
 [01:51:31] Loyd Auerbach:  
-Not. I've never heard well. No, I've never heard gated communities. But you know, the idea that people can kind of affect things in their immediate world is very much part of this, and that people who perhaps we would consider evil in this life have to face up to their sins over there. But that they do that, you know, not through punishment, but basically being confronted with their own sins. I think it's kind of like defending the movie, Defending Your Life,
+Not. I've never heard well. No, I've never heard gated communities. But you know, the idea that people can kind of affect things in their immediate world is very much part of this, and that people who perhaps we would consider evil in this life have to face up to their sins over there. But that they do that, you know, not through punishment, but basically being confronted with their own sins. I think it's kind of like defending... the movie, *Defending Your Life*, in that way.
 
 [01:51:58] Art Bell:  
 Sure,
