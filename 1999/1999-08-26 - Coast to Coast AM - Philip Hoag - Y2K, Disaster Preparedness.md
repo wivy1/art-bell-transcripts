@@ -1144,7 +1144,7 @@ It should be said.
 Right.
 
 [01:12:59] Art Bell:  
-I'm going to say it because I don't care if I get in trouble. I'm a licensed ham, so yes, I've got a lot of equipment here. I've got a 100-foot tower and thousands of pounds of steel above my head here, so I've got a pretty extensive setup. But you can buy a ham radio transceiver, and even if you don't have a license, boy, are they going to get me for this? You can buy it. I mean, it's like you can buy it, and you can't use it without a license. But on the other hand, everything's coming apart and you need to talk a long distance, that's what'll do it.
+I'm going to say it because I don't care if I get in trouble. I'm a licensed ham, so yes, I've got a lot of equipment here. I've got a 100-foot tower and thousands of pounds of steel above my head here, so I've got a pretty extensive setup. But you can buy a ham radio transceiver, and even if you don't have a license, boy, are they going to get me for this? You can buy it. I mean, it's like you can buy it, and you can't use it without a license. But on the other hand, if everything's coming apart and you need to talk a long distance, that's what'll do it.
 
 [01:13:35] Philip Hoag:  
 That's correct, and not only that, there are provisions in an emergency, as far as I understand,
