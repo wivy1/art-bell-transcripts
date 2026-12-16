@@ -1114,8 +1114,11 @@ No, no, nothing like that. Which is sad because I mean if that had happened, I m
 [01:30:28] Art Bell:  
 Yes, would it bother you to do the kind of work that was being done at Spiricom to be in a ongoing, full time? Would just absolutely rack your mind discussion with somebody on the other side. I mean, could you handle that?
 
-[01:30:46] Brendan Cook:  
-Oh yes, that would be wonderful. I think ultimately that's our goal. I mean, if we could ever get to the point that the technology is there to do that, I mean that's what we're working for.
+[01:30:46] Barbara McBeath:  
+Oh yes, that would be wonderful.
+
+[01:30:48] Brendan Cook:  
+I think ultimately that's our goal. I mean, if we could ever get to the point that the technology is there to do that, I mean that's what we're working for.
 
 [01:30:59] Art Bell:  
 Well, of course, with the right person and the right equipment, you can follow on the Meek trail and give it a try. I think it would be pretty scary stuff to do. Myself. Okay, the next one, number seven.
@@ -1991,7 +1994,10 @@ Okay, hold on, caller. Brendan?
 Yeah, yeah, we don't do it. There are groups out there that are working with things like that,
 
 [02:19:14] Art Bell:  
-And it should be added there are groups all over the world doing the same kind of thing. You two are right. Oh, there are.
+And it should be added there are groups all over the world doing the same kind of thing. You two are, right?
+
+[02:19:20] Brendan Cook:  
+Oh, there are.
 
 [02:19:21] Brendan Cook:  
 Yeah, there, and I mean, you know, there's some great groups out there that do some great work, especially in Germany. You've got you know the Atlantic Paranormal Society, the Sci Fi show. I mean, there are some really serious people out there.
