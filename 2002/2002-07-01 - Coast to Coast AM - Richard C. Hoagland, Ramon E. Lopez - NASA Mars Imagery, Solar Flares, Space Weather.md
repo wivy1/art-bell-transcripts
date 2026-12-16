@@ -2167,11 +2167,17 @@ Okay. West of the Rockies, you're on the air with Dr. Lopez. Hello.
 [02:44:56] Caller 6 (Dave):  
 Well, good evening.
 
-[02:44:57] Unknown Speaker 16:  
-Good
+[02:44:57] Art Bell:  
+Good evening.
 
 [02:44:58] Caller 6 (Dave):  
-Evening, Dave in Phoenix, KFYI five fifty. Yes, sir. You have a red star on that west of the line, but we missed a round. Doctor, when I was young, I remember reading about Velikovsky's, what was it, *Worlds in Collision*, where he postulated that Venus was captured as an outside body by our sun. Yes, and I've never heard the final vote on that. I know he even predicted the temperature that would be found on the surface, and I've never heard the scientific word on yea or nay and how close he was on the temperature prediction and so forth.
+Dave in Phoenix, KFYI five fifty.
+
+[02:45:00] Art Bell:  
+Yes, sir.
+
+[02:45:00] Caller 6 (Dave):  
+You have a red star on that west of the line, but we missed a round. Doctor, when I was young, I remember reading about Velikovsky's, what was it, *Worlds in Collision*, where he postulated that Venus was captured as an outside body by our sun. Yes, and I've never heard the final vote on that. I know he even predicted the temperature that would be found on the surface, and I've never heard the scientific word on yea or nay and how close he was on the temperature prediction and so forth.
 
 [02:45:36] Ramon E. Lopez:  
 Well, I don't know about his temperature prediction, but the view of the scientific community of of that whole idea is that it's wonderful science fiction. There's there's absolutely no support.
