@@ -505,7 +505,13 @@ Well, I've been a long time listener to you guys, and I love your program. I bou
 Oh yeah, be good for a long time. You know, listen, we were not officially connecting a food supply with Y two K, and I want to add before anybody calls up and says, " Wow, what a hoax, man! Y two K was such a hoax." No, the fact that everybody screamed and yelled about it is what got programmers to fix it so that the world didn't go to berserk. And so, what do they do? They say it was a big hoax.
 
 [00:43:51] Caller 7:  
-My brother was a programmer, and he advised me to you know prepare. Of course, and I just figure you know it's better to have it and not need it than need it and not have it. But you're still prepping. No, matter of fact, I've still got so much left of that that I purchased before. You know, I don't need anything else. I figure I'm ready for anything right now? I mean, I've been into the. I opened up a ten number ten can of that milk, and put it in the blender with some good water. Right, it's just like just like milk. It's great stuff. I you know, I figure you know you should be ready for anything. I mean, like EMP or if you needed it, if
+My brother was a programmer, and he advised me to you know prepare. Of course, and I just figure you know it's better to have it and not need it than need it and not have it.
+
+[00:44:02] Art Bell:  
+But you're still prepping?
+
+[00:44:05] Caller 7:  
+No, matter of fact, I've still got so much left of that that I purchased before. You know, I don't need anything else. I figure I'm ready for anything right now? I mean, I've been into the. I opened up a ten number ten can of that milk, and put it in the blender with some good water. Right, it's just like just like milk. It's great stuff. I you know, I figure you know you should be ready for anything. I mean, like EMP or if you needed it, if
 
 [00:44:42] Art Bell:  
 You needed it, nothing else would do.
