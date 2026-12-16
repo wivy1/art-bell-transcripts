@@ -845,7 +845,7 @@ Well, you know, it is an update that I put in Millennium Book of Prophecy before
 John, we could do hours and hours and hours, and we didn't have enough time. We're out of time. Quickly, the phone number to order your book, the Millennium Book of Prophecy, and as a matter of fact, your other book, Nostradamus: The Complete Prophecies. What number?
 
 [01:30:27] John Hogue:  
-One eight hundred two four three one four three eight.
+1-800-243-1438.
 
 [01:30:32] Art Bell:  
 All right, my friend, out of time. That's it. Networks have to operate by the clock. I'm sorry, we could use hours and hours. Thank you, John. It has been a pleasure.
