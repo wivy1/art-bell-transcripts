@@ -1001,13 +1001,13 @@ Sounds good right away. Get your hair back.
 It's amazing. My mom looks amazing. I'm like, mom, and you know, just the reunion was unbelievable.
 
 [01:09:07] Art Bell:  
-So you recognized her as mom, even though she was younger and more vibrant.
+So you recognized her as mom, even though she was younger and more vibrant. Wow.
 
 [01:09:13] Preston Dennett:  
-Wow. In fact, when you're out of body, sometimes there's these things called projections. You're making these things around you, your thoughts, and you're like, is this even a real person?
+In fact, when you're out of body, sometimes there's these things called projections. You're making these things around you, your thoughts, and you're like, is this even a real person?
 
 [01:09:23] Art Bell:  
-Okay, so there is a very good point. Do you think, Preston, it's possible that the living human mind is creating these?  What's the right word for it? Star Trek had a word for it, I think.
+Okay, so- You have to be a little bit careful. There is a very good point. Do you think, Preston, it's possible that the living human mind is creating these?  What's the right word for it? Star Trek had a word for it, I think.
 
 [01:09:56] Preston Dennett:  
 Materializations or
