@@ -90,7 +90,7 @@ That could only be achieved, of course, with the you know what, sir, a one world
 [00:17:42] Caller 3 (Bill):  
 Well, that would be a well. We're talking about God taking His people that He has created
 
-[00:17:49] Art Bell:  
+[00:17:49] Caller 3 (Bill):  
 And suddenly just
 
 [00:17:50] Caller 3 (Bill):  
