@@ -580,7 +580,13 @@ It is in the context of what Whitley and I were talking about. We were looking a
 Huh?
 
 [01:00:25] John Hogue:  
-And the thing that usually happens is if you look in the past and see what people have done in the past expecting their messiahs, they usually have a lot of expectations, which over sometimes centuries have been garnished and changed and made even stronger. And people are waiting for certain kind of person to appear, and historically speaking, the person who actually does appear, who later with hindsight seems to be the one that was foreseen, like a Jesus, like a Buddha, ends up. Most vast majority of people miss it. Just look back two thousand years ago. The vast majority of the people of the world miss Jesus. The people of his own nation, Israel, were expecting because of certain popular interpretations of the Book of Daniel that they were living in the times when the Messiah would come. But what they were expecting was a warrior, kind of a Jewish Alexander the Great, who would come and kick Roman butt and get them back to being established as the.
+And the thing that usually happens is if you look in the past and see what people have done in the past expecting their messiahs, they usually have a lot of expectations, which over sometimes centuries have been garnished and changed and made even stronger. And people are waiting for certain kind of person to appear, and historically speaking, the person who actually does appear, who later with hindsight seems to be the one that was foreseen, like a Jesus, like a Buddha, ends up. Most vast majority of people miss it. Just look back two thousand years ago.
+
+[01:01:02] Art Bell:  
+The vast majority of the people of the world miss Jesus.
+
+[01:01:05] John Hogue:  
+The people of his own nation, Israel, were expecting because of certain popular interpretations of the Book of Daniel that they were living in the times when the Messiah would come. But what they were expecting was a warrior, kind of a Jewish Alexander the Great, who would come and kick Roman butt and get them back to being established as the.
 
 [01:01:28] Art Bell:  
 Oh, Roman butt did get kicked. The Jews. Well, I mean, by the Savior.
