@@ -1658,10 +1658,16 @@ Okay.
 We must go. It has been a pleasure, and lines are still all stacked up. But we only have so much time. So, so I want to thank you. We will have you back again. We will. We have recorded your dates. Thank you. Believe me, we will be checking.
 
 [01:28:47] Louis Turi:  
-Thank you very much.
+Thank you very much. God bless you all.
 
 [01:28:48] Art Bell:  
-God bless you all. Dr. Turi, thank you. Bye-bye. And good evening, and to all of you, good evening.
+Dr. Turi, thank you.
+
+[01:28:50] Louis Turi:  
+Bye-bye.
+
+[01:28:51] Art Bell:  
+And good evening, and to all of you, good evening.
 
 If you would like a copy of this program, the one you just heard, with a great deal of information in it, you can get it by calling now or twenty-four hours a day, 1-800-917-4278. That line's open now. 1-800-917-4278.
 
