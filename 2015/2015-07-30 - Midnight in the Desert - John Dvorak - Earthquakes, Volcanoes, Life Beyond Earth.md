@@ -2276,7 +2276,7 @@ See, what I thought is that atom had moved away,
 Yes,
 
 [02:33:01] Art Bell:  
-And was now 13.7.
+And was now 13.7 billion.
 
 [02:33:03] John Dvorak:  
 No, that atom is 13.7 billion years ago for the light that I'm receiving tonight. But where is that atom now? Because see, it took time for that light to get to me.
