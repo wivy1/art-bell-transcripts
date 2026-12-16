@@ -131,7 +131,7 @@ Well, that's an easy answer: coffee. Next question. Okay.
 Gee, where to go from there? You threw everybody away. All right, you're the reason you're here. I mean, we're going to break tonight into two parts, I guess, because you wrote another book. Am I correct?
 
 [00:22:19] Matthew Alper:  
-Yes. Though you know we can sort of sum that one up more easily. You know, there's so much to cover. It took like eight of eight shows together, three to four hours each, to get through the God Part of the brain, so I'm all revved up and ready to tackle that one. But I'd be glad to discuss Icarus of Brooklyn, a spiritual quest gone wrong. The basically the prequel to God Part, how I came to writing this book, my own sort of spiritual journey gone awry.
+Yes. Though you know we can sort of sum that one up more easily. You know, there's so much to cover. It took like eight of eight shows together, three to four hours each, to get through the God Part of the brain, so I'm all revved up and ready to tackle that one. But I'd be glad to discuss *Icarus of Brooklyn: A Spiritual Quest Gone Wrong*. The basically the prequel to God Part, how I came to writing this book, my own sort of spiritual journey gone awry.
 
 [00:22:51] Art Bell:  
 All right. There's a couple of things I do want to cover before we get to that. One is you were a tutor in the Philippines. Where in the Philippines?
