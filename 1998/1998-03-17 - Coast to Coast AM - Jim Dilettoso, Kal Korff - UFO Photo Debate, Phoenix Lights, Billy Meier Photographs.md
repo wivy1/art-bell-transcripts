@@ -571,11 +571,14 @@ Don't you wish you had a camera back then? Wouldn't it be great if back then we 
 [00:50:20] Art Bell:  
 Oh, it can go 1024 by something or not.
 
-[00:50:23] Jim Dilettoso:  
+[00:50:23] Art Bell:  
 You can go way up.
 
-[00:50:25] Art Bell:  
-Across how many lines per inch is that? Well, I'm not exactly sure. It's you tell me, Jim. You're the expert.
+[00:50:25] Jim Dilettoso:  
+Across how many lines per inch is that?
+
+[00:50:27] Art Bell:  
+Well, I'm not exactly sure. It's you tell me, Jim. You're the expert.
 
 [00:50:31] Jim Dilettoso:  
 Well, the Snappy can go 1024 across the whole screen, but usually S-Video is 400 lines across the whole screen. But a Snappy would have been great. In any case, I just wondered, Kal, if you personally had ever tested any of the pictures, or whether Richard Haines, as you have said in the video, helped you sneak into NASA to test pictures, which he doesn't remember, or Bruce Maccabee, and who I have a high regard for, were the sole basis for your tests,
