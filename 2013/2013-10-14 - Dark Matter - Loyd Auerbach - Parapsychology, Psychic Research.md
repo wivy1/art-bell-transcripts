@@ -1566,7 +1566,7 @@ Why?
 Well, because there's so many other things impinging on us on our health, stress-wise, especially in the given work environment that most people have today.
 
 [02:22:09] Art Bell:  
-That's true. Boy, is that true? All right. By the way, from Keith Rowland, my website guy, he said first featured item on the homepage now is a Nina Tube YouTube video. He may find a better one soon, but it's up there right now. So if you want to, we referenced it earlier. If you want to see one of them, I guess he's found one. He'll find more. There are tons of them,
+That's true. Boy, is that true? All right. By the way, from Keith Rowland, my website guy, he said first featured item on the homepage now is a Nina YouTube video. He may find a better one soon, but it's up there right now. So if you want to, we referenced it earlier. If you want to see one of them, I guess he's found one. He'll find more. There are tons of them,
 
 [02:22:32] Loyd Auerbach:  
 Actually. Yeah.
