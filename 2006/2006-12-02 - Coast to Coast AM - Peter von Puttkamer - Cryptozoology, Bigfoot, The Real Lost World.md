@@ -465,7 +465,7 @@ Brave men. So across swamps, rivers, savanna, mountains, then finally caves that
 Boy, oh boy, oh boy, and and you filmed in there.
 
 [01:14:56] Peter von Puttkamer:  
-We did. Now, if you add to that that that the native people, the Imthern, Edward Imthern, and Harry Perkins reported in their journals, which I've read, creatures described to them by the Indians. The Indians feared Mount Roraima. They feared the sister mountain Auyán-tepui. Was considered the devil's mountain. There were spirits at the top. Roraima was spoken of in hushed tones. It was where the water, the mother of all waters, is the what Roraima means. And they didn't venture to the top. That's why so little was known about it. The Indians never went there because they feared what lay at the top. And so the explorers heard tales of water dragons, flying reptiles, bizarre turtle-like creatures, huge twenty feet across.
+We did. Now, if you add to that that that the native people, the im Thurn, Edward im Thurn, and Harry Perkins reported in their journals, which I've read, creatures described to them by the Indians. The Indians feared Mount Roraima. They feared the sister mountain Auyán-tepui. Was considered the devil's mountain. There were spirits at the top. Roraima was spoken of in hushed tones. It was where the water, the mother of all waters, is the what Roraima means. And they didn't venture to the top. That's why so little was known about it. The Indians never went there because they feared what lay at the top. And so the explorers heard tales of water dragons, flying reptiles, bizarre turtle-like creatures, huge twenty feet across.
 
 [01:15:55] Art Bell:  
 Some kind of dinosaurs.
@@ -949,10 +949,10 @@ That would be the end of you, Peter. Hold tight. We're here at the top there. Ho
 Peter, a couple of computer questions that I think are pretty good ones. Joe in Detroit, Michigan asks, " How much, roughly, just in ballpark figures, did the expedition cost? It must have been a lot."
 
 [02:02:29] Peter von Puttkamer:  
-It cost approximately seventy-five thousand dollars.
+It cost approximately $75,000.
 
 [02:02:37] Art Bell:  
-Seventy-five thousand. Okay. Well, actually, that's not as much as I might have imagined.
+$75,000. Okay. Well, actually, that's not as much as I might have imagined.
 
 [02:02:42] Peter von Puttkamer:  
 No. Now I'm saying, I mean, that's pretty well on the ground. I mean, if I'm if I would add in camera costs and all of that, it'd be significantly higher. Obviously, I mean, I don't really want to give you the whole budget of the film at this point, but suffice it to say, it would be hundreds of thousands of dollars.
