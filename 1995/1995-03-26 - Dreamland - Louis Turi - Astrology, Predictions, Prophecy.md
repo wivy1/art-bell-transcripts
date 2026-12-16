@@ -877,8 +877,14 @@ He does. It's true.
 [00:54:09] Caller 9:  
 Okay, and another one. How will O.J. Simpson be? Will he- will the jury- jury, guilty or not guilty?
 
-[00:54:17] Unknown Speaker 4:  
-Well, that- yeah, that's an interesting- that's a different question. Well, or is it? Is it not?
+[00:54:17] Art Bell:  
+Well, that- yeah, that's an interesting-
+
+[00:54:18] Louis Turi:  
+That's already been answered.
+
+[00:54:19] Art Bell:  
+That's a different question. Well, or is it? Is it not?
 
 [00:54:22] Art Bell:  
 Maybe it's not. In other words, you are predicting the jury will say he is guilty.
@@ -989,7 +995,7 @@ All right, but his question is with regard to the Tower of Babel. I believe he i
 [00:57:56] Louis Turi:  
 Right. Yes. What I'm trying to tell you, he will do anything that he can to be- to respect his destiny that was imposed by his stars at birth, and he is a negative spirit.
 
-[00:58:08] Unknown Speaker 5:  
+[00:58:08] Unknown Speaker 4:  
 Okay.
 
 [00:58:08] Louis Turi:  
