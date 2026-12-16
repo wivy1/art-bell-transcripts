@@ -2041,8 +2041,11 @@ I hear you.
 [02:10:20] Caller 9:  
 Hello. Okay, great. I'm sorry. I was wondering if your guest ever heard of a gentleman, actually a scientist by the name of Raudive, I believe I'm saying that correctly. He was the person that actually developed the first EVP.
 
-[02:10:38] Patrick Burns:  
-Actually, I don't know about that. Friedrich Jürgenson is the one who is traditionally credited as being the father of EVP.
+[02:10:38] Art Bell:  
+Actually, I don't know about that.
+
+[02:10:41] Patrick Burns:  
+Friedrich Jürgenson is the one who is traditionally credited as being the father of EVP.
 
 [02:10:47] Caller 9:  
 Well, Friedrich Jürgenson, he was a not a botanist, a person that used to record the bird songs. Is that correct?
@@ -2056,8 +2059,11 @@ Yeah, well, his one of his better friends was an engineer by name of Konstantin 
 [02:11:19] Art Bell:  
 I heard that Alexander Graham Bell experimented with it.
 
-[02:11:23] Caller 9:  
-Yeah, I've heard that rumor as well. Yeah, this is after that. This is a German fella, and he has a book out. I read it 20 years ago. It was a reference book that you can find in just about any university library, and it's actually called Breakthrough. Did we hear of it?
+[02:11:23] Patrick Burns:  
+Yeah, I've heard that rumor as well.
+
+[02:11:25] Caller 9:  
+Yeah, this is after that. This is a German fella, and he has a book out. I read it 20 years ago. It was a reference book that you can find in just about any university library, and it's actually called Breakthrough. Did we hear of it?
 
 [02:11:41] Art Bell:  
 I haven't heard of it, but okay, thank you for the info, and we'll sure look into it.
