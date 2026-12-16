@@ -2194,11 +2194,14 @@ Are you talking about the voice that said back near the car?
 [02:42:49] Caller 15:  
 Uh-huh. If it was planning to make him think something or interpret something to him,
 
-[02:43:00] Barbara McBeath:  
+[02:43:00] Brendan Cook:  
 It could be possible, or it also could be. And we found this on a lot of our EVP. Some almost frustration that they will say something to us, and almost like they get frustrated that we can't hear them at the time. And I personally believe that it was just trying to tell Roger that his drink and bug spray were back in back of the car on our back bumper.
 
-[02:43:27] Art Bell:  
-That's where they were sitting. So then, do you realize the value that seven or ten seconds would have between record and play?
+[02:43:27] Barbara McBeath:  
+That's where they were sitting.
+
+[02:43:28] Art Bell:  
+So then, do you realize the value that seven or ten seconds would have between record and play?
 
 [02:43:36] Barbara McBeath:  
 Oh yes.
