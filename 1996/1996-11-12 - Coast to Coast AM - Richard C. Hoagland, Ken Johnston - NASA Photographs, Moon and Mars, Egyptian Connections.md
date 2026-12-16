@@ -543,15 +543,12 @@ Yes.
 The fact that we have been missing the details of the story, you know, as Paul Harvey would say, one of your colleagues. The fact that in Genesis it isn't all of the story. There are. I used to always, when I was growing up, wonder why there wasn't a technical supplement to Genesis? For some reason, I really wanted to know the details of what happened in those seven days. That's obviously why I went on went on into the sciences because I liked the details. If in fact, as this drama unfolds, if we get new pictures that confirm, without screwy politics, that there are ruins on Mars and there are structures on the Moon, and the solar system has had extraordinary previous activity by intelligent beings, maybe us, maybe not us. To me, it only will add and enrich to the bare bones of the story that we have been given as to who we are and what we are all doing in this place. And the idea that truth can somehow conflict with truth, I find almost paradoxical and almost impossible. It's like, you know, believing six impossible things before breakfast. The fact that we would have details of who we are and how we got here-if you believe in God, if you believe in a creator-then those details cannot fly in the face of truth with a capital B. They simply can add to truth. It means we've been giving the Reader's Digest version of who we are, as opposed to the full version.
 
 [01:07:59] Art Bell:  
-Well, it is-it is a very liberal interpretation indeed to imagine that our creation was at the hands of a gray or a Martian or a very
-
-[01:08:13] Unknown Speaker 4:  
-Ancient.
+Well, it is-it is a very liberal interpretation indeed to imagine that our creation was at the hands of a gray or a Martian or a very ancient.
 
 [01:08:14] Richard C. Hoagland:  
 But art! You're buying the wisdom and the folklore and the stuff that's going on out there. No,
 
-[01:08:19] Unknown Speaker 5:  
+[01:08:19] Unknown Speaker 4:  
 No,
 
 [01:08:19] Richard C. Hoagland:  
@@ -840,7 +837,7 @@ Yes, sir.
 [01:37:45] Caller 1:  
 Yes, I'd like to say to Richard, first of all, I'm a part of the Christian Coalition. I get the literature. We are not against any exploration or any new discovery whatsoever. As a Christian, I myself believe that I'm not the only one in the universe. There could be civilizations all over. Show us the proof. Don't sit here and use the argument that there's a conspiracy going on to try to thwart new discovery and that it's the Christians. You got Jesse Jackson out there who who is trying to defund NASA because we've spent billions going after after something that we we don't have yet. We don't have a return. I know. Hang on a second. Hang on. I never said the Christian Coalition. You mentioned the Christian Coalition. You said that there's groups out there that don't want to know what's going on. Let us be clear that a columnist in Los Angeles.
 
-[01:38:40] Unknown Speaker 6:  
+[01:38:40] Unknown Speaker 5:  
 That's right. That's right.
 
 [01:38:41] Caller 1:  
@@ -876,7 +873,7 @@ And you're rejecting it. Not because there's no, you have no proof. This is just
 [01:40:42] Art Bell:  
 No, it's not hearsay. It's not hearsay.
 
-[01:40:45] Unknown Speaker 7:  
+[01:40:45] Unknown Speaker 6:  
 It's
 
 [01:40:45] Art Bell:  
@@ -1061,13 +1058,13 @@ And Mr. Hoagland, it's a pleasure to talk to you. I bought your tape, Evidence o
 [01:52:58] Art Bell:  
 Question, and I'm not going to let Richard answer it until we get back from break. It is really, really a good question. I wonder if Arthur C. Clarke is a Mason. We'll find out. All right, everybody. In some markets, we'll break away now. Other markets will continue. You've been listening to Richard C. Hoagland and earlier Ken Johnston as guests, and this is pretty dramatic stuff.
 
-[01:53:23] Unknown Speaker 8:  
+[01:53:23] Unknown Speaker 7:  
 I didn't hear that, man. Oh, it's been in the car for about an hour.
 
 [01:53:27] Art Bell:  
 I see.
 
-[01:53:28] Unknown Speaker 8:  
+[01:53:28] Unknown Speaker 7:  
 Well, if Mr. Hoagland would like to become a mason, and he can pass the credential investigation to become one, that's very, very simple.
 
 [01:53:36] Art Bell:  
@@ -1225,7 +1222,7 @@ Hi, Art. Richard, Steve from South Dakota.
 [01:59:31] Art Bell:  
 Yes, hi, Steve. How are you doing?
 
-[01:59:32] Unknown Speaker 9:  
+[01:59:32] Unknown Speaker 8:  
 I love your cartoon.
 
 [01:59:34] Richard C. Hoagland:  
@@ -1243,7 +1240,7 @@ All right. Okay. Thank you. I'm sure you feel fine tonight, Richard, but I'd lik
 [02:01:17] Art Bell:  
 Yes there is. Yes there is. And one generally generates the other. Thank you, my friend Richard. Hold tight. We'll be right back. You're listening to the CBC Radio Network. I'm Art Bell. And then we'll go into the stretch run here in just
 
-[02:01:47] Unknown Speaker 10:  
+[02:01:47] Unknown Speaker 9:  
 Is a friend
 
 [02:01:48] Richard C. Hoagland:  
@@ -1258,7 +1255,7 @@ In fact got a pretty good head on her shoulders, and she understands that there 
 [02:03:22] Art Bell:  
 Time. All right, caller.
 
-[02:03:25] Unknown Speaker 11:  
+[02:03:25] Unknown Speaker 10:  
 Well, okay, I understand. But NASA's agenda is to conceal this world leader that is about to come on the world.
 
 [02:03:33] Richard C. Hoagland:  
@@ -1319,13 +1316,13 @@ Okay. If it's a fluid flow, you'll get increased fluidity. Ah, so I got to elect
 Aspects are much more complicated, and it has to do with frequency. It's not a simple rotation; it has to do with frequencies.
 
 [02:08:28] Caller 12 (Chris):  
-Okay, but you're basically looking in the right direction. Okay. Right. Oh, and it's from a right-wing Christian perspective. Not that you say it contradicted the Bible. I don't think so. And it's just going right along with what the Bible says. You've got to re-read
+Okay, but you're basically looking in the right direction. Okay. Right. Oh, and it's from a right-wing Christian perspective. Not that you say it contradicted the Bible. I don't think so. And it's just going right along with what the Bible says.
 
 [02:08:45] Richard C. Hoagland:  
-Your Bible. Yeah, I
+You've got to re-read your Bible.
 
-[02:08:46] Unknown Speaker 12:  
-Know.
+[02:08:46] Caller 12 (Chris):  
+Yeah, I know.
 
 [02:08:46] Richard C. Hoagland:  
 You know, when when it talks about the Nephilim and there were giants in those days,
@@ -1342,7 +1339,7 @@ Well, that's what I'm saying. I'm saying that all you said tonight goes right al
 [02:09:01] Richard C. Hoagland:  
 See, in fact, I think the Bible is a lot more astonishing and amazing than most people believe because they've been listening to ministers as opposed to really, really getting into what the words are saying. And that's a very good point. Also, one of the other things I have for you on your video about the moon and the structure that was found on one of the moon photographs that led you to discover that there might have been hexagonal structures on the moon. Yes. Have you done any more research on that, and have you found out any more information? Bob Fiertek, one of the architects, has, and in this new video series, we're going to probably produce two or three videos from the filming we've been doing in the last couple of three months, starting with the press conference back in March. All that will be laid out with 3D computer graphics. There's some astonishing things to show you. because I was using the tetrahedral geometry, and I'm thinking about getting the Wallace patent for an anti-gravity device. And if I get it working, or I'll send you one. All right. And you can hook it up to your geo.
 
-[02:09:54] Unknown Speaker 13:  
+[02:09:54] Unknown Speaker 11:  
 I'll look forward to that. It'll be a beta test for
 
 [02:09:57] Art Bell:  
