@@ -911,14 +911,14 @@ But you know, Richard, see this person is right. Why CBN receptive to Richard? B
 [01:45:00] Richard C. Hoagland:  
 And how is
 
-[01:45:00] Art Bell:  
+[01:45:00] Richard C. Hoagland:  
 Which is the only work he did,
 
 [01:45:02] Richard C. Hoagland:  
 And how is this any different than the Saganites, those people who think we're unique, or the nearest ETs are light years away and can never come here because they don't know how to build spaceships,
 
 [01:45:14] Michael Heiser:  
-Or anybody who just would oppose even looking at-
+Or anybody who just would oppose even looking at religion.
 
 [01:45:18] Richard C. Hoagland:  
 I have found that the most religious, dogmatic, knee jerk reaction to use the common cliches have come not from religious people, but from sectarians, from so called scientists. Or
@@ -1377,13 +1377,10 @@ If it didn't bother Aquinas, you know, I'll give you another name: C.S. Lewis. V
 Perelandra, Out of the Silent Planet.
 
 [02:14:28] Michael Heiser:  
-Out of the Silent Planet, That Hideous Strength, where he dealt with this. I mean, this is old stuff.
+Out of the Silent Planet, That Hideous Strength, where he dealt with this. I mean, this is old stuff that Christian theologians have tackled.
 
 [02:14:34] Art Bell:  
 Is our-
-
-[02:14:35] Michael Heiser:  
-Christian theologians have tackled?
 
 [02:14:36] Art Bell:  
 Is our origin negotiable?
