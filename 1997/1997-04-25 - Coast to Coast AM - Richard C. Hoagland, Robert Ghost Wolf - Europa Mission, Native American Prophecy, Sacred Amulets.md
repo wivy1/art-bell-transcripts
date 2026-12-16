@@ -1233,7 +1233,13 @@ There was a story the day before yesterday that scared the heck out of me. Again
 [02:49:37] Robert Ghost Wolf:  
 Well, yeah, we're mutating, and again, we are responsible for a lot of those frequencies.
 
-There's a lot more connection between the way we think and the way we feel and the way the Earth reacts to us. We feel earthquakes. Oh yeah, and and and we're dealing with a population now where the youth of the world, for the most part, at least from what I've seen from America, is malaise is one word, but what I see is a feeling of hopelessness. It's like many of them sort of feel like, well, we're already dead. So what matters? It's like you know the world's going to end. We can't possibly afford to live in your society. There's no room in your society for us. Oh, I don't think the world is going to end, but I think that our place here on it is far more tenuous. The world, the world is definitely not going to end. Yes, we're in jeopardy, and and we're in jeopardy because of our own lack of wanting to understand. Let's go back to what Richard said in the beginning of your show. We we have to start caring. We have to start taking an active role. We have to start saying why. It's a very simple but powerful word. And when everybody starts saying why, someone's going to have to come up with an answer.
+There's a lot more connection between the way we think and the way we feel and the way the Earth reacts to us. We feel earthquakes. Oh yeah, and and and we're dealing with a population now where the youth of the world, for the most part, at least from what I've seen from America, is malaise is one word, but what I see is a feeling of hopelessness. It's like many of them sort of feel like, well, we're already dead. So what matters? It's like you know the world's going to end. We can't possibly afford to live in your society. There's no room in your society for us.
+
+[02:50:25] Art Bell:  
+Oh, I don't think the world is going to end, but I think that our place here on it is far more tenuous.
+
+[02:50:32] Robert Ghost Wolf:  
+The world, the world is definitely not going to end. Yes, we're in jeopardy, and and we're in jeopardy because of our own lack of wanting to understand. Let's go back to what Richard said in the beginning of your show. We we have to start caring. We have to start taking an active role. We have to start saying why. It's a very simple but powerful word. And when everybody starts saying why, someone's going to have to come up with an answer.
 
 [02:50:59] Art Bell:  
 Right.
