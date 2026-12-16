@@ -1208,7 +1208,7 @@ That's not going to happen either.
 Yeah.
 
 [01:17:55] Harold Ort:  
-You know, I mean, but it is all about money. But there's talk with NASA about beaming down. You know, you talk about that. I read an article recently. Beam it down, Scotty, from NASA. They're talking about these large solar arrays in orbit. Of course, it's away from the clouds, away from the atmospheric pollution. It gathers the solar energy, beams it down, microwave. They reconvert it to DC power, convert it over to AC, free, reusable energy for as long as the sun's around. Is that going to happen? I don't think so.
+You know, I mean, but it is all about money. But there's talk with NASA about beaming down. You know, you talk about that. I read an article recently, “Beam it Down, Scotty!” from NASA. They're talking about these large solar arrays in orbit. Of course, it's away from the clouds, away from the atmospheric pollution. It gathers the solar energy, beams it down, microwave. They reconvert it to DC power, convert it over to AC, free, reusable energy for as long as the sun's around. Is that going to happen? I don't think so.
 
 [01:18:24] Art Bell:  
 Well,
