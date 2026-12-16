@@ -83,7 +83,7 @@ But there is some good news about the poles, and I'll be discussing that also.
 All right, good. So it's a good news, bad news kind of night. You better listen closely now. It has to do with what's going on up north, and you might say, "What does that have to do with me?" Well, I'll let Linda answer that. Linda, somebody, say, down in Jersey City or in San Diego, might say, "Ah, so who cares if it gets warm up north?"
 
 [00:04:47] Linda Moulton Howe:  
-If they live near a coastline, they want to hear the scientist that I'm going to be interviewing.
+If they live near a coastline, they want to hear the scientists that I'm going to be interviewing.
 
 [00:04:53] Art Bell:  
 Okay.
@@ -212,7 +212,7 @@ I agree with you completely. We should, and I wish we would. But-
 Can scientists have an impact, for example, on administrations and policies?
 
 [00:13:57] Mark Meier (recording):  
-Yeah, I think you have to criticize scientists. They're generally pretty reticent, and they produce a result, and they understand that there's certain basic assumptions about it and errors in the measurements that they don't want to come out and be dogmatic. And the politician wants a soundbite, you know, a dogmatic statement. And so scientists have been not so very good in terms of letting the public know.
+Yeah, I think you have to criticize scientists. They're generally pretty reticent, and they produce a result, and they understand that there's certain basic assumptions about it and errors in the measurements. They don't want to come out and be dogmatic. And the politician wants a soundbite, you know, a dogmatic statement. And so scientists have been not so very good in terms of letting the public know.
 
 [00:14:25] Linda Moulton Howe (recording):  
 But if you were running the world today and you could make a benevolent and guiding policy statement,
@@ -245,7 +245,7 @@ And that frozen seawater can melt or freeze, and it won't directly affect sea le
 How about the ice above water level?
 
 [00:16:13] Linda Moulton Howe:  
-It is- No, anything that's floating in the water is like ice in your glass, but at the South-
+It is- No, anything that's floating in the water is like ice in your glass, but at the South Pole-
 
 [00:16:19] Art Bell:  
 I've got you. I've got you.
