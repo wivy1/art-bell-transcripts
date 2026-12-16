@@ -128,7 +128,7 @@ No.
 Is that true?
 
 [00:16:24] Barry Goldwater (recording):  
-I, I know that in at Wright-Patterson Air Force had, and I have to assume it's still there. Had a room, I think they called the Blue Room or the Green Room, in which was assembled all the information that the Air Force had put together on UFOs. So I called my friend Curt LeMay, and I said, "What about this, Curt? Can I see the stuff in there?" Or he cussed me out in every poor little word.
+I, I know that in at Wright-Patterson Air Force had, and I have to assume it's still there. Had a room, I think they called the Blue Room or the Green Room, in which was assembled all the information that the Air Force had put together on UFOs. So I called my friend Curt LeMay, and I said, "What about this, Curt? Can I see the stuff in there?" Or he cussed me out in every four-letter word.
 
 [00:17:05] Mike Murphy (recording):  
 Do you remember what he said?
