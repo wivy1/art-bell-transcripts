@@ -1376,7 +1376,7 @@ Oh, I love you, Bob. If they go to the website at `wacky911.com`, at the very bo
 Oh, I don't recommend that.
 
 [01:32:25] Leland Gregory:  
-But if they go to the `wacky911.com`, at the very bottom it says, for press information, `leland@wacky911.com`. Click on that. It's a direct email to me, and I will be glad to take your stories. I just put together a sequel to the book called What's the Number for 911 Again, and it is going to be released September 11th of this year, which of course September 11th is nine, one one, and it's National 911 Day, proposed and put into law by President Ronald Reagan.
+But if they go to the `wacky911.com`, at the very bottom it says, for press information, `leland@wacky911.com`. Click on that. It's a direct email to me, and I will be glad to take your stories. I just put together a sequel (to the book) called *What's the Number for 911 Again?*, and it is going to be released September 11th of this year, which of course September 11th is nine, one one, and it's National 911 Day, proposed and put into law by President Ronald Reagan.
 
 [01:32:59] Art Bell:  
 Great date.
