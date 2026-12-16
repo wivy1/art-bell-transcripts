@@ -722,7 +722,7 @@ Well, obviously, begin. Thank you. By contacting your state representatives, it'
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:07:35] Art Bell:  
-Hi, I'm Art Bell. Survey says people love it, and I think you will too. We don't do your cookie cutter style talk radio. We don't sit here and bash for hours on end. Instead, we explore interesting, intriguing, strange, even bizarre topics. I'll tell you what, it's a lot of fun. It's different, and it's right here in the middle of the night. Art Bell interviews Dr. John Holland, president of Hera Incorporated, on psychokinesis. That's this weekend on Dreamland. This is Art Bell. If you engage, only use a small portion of our brains. What makes us think we know it all? Just because we can't prove it yet does not mean it may not be so. Dreamland.
+Hi, I'm Art Bell. Survey says people love it, and I think you will too. We don't do your cookie cutter style talk radio. We don't sit here and bash for hours on end. Instead, we explore interesting, intriguing, strange, even bizarre topics. I'll tell you what, it's a lot of fun. It's different, and it's right here in the middle of the night. Art Bell interviews Dr. John Haaland, president of PEAR Incorporated, on psychokinesis. That's this weekend on Dreamland. This is Art Bell. If you engage, only use a small portion of our brains. What makes us think we know it all? Just because we can't prove it yet does not mean it may not be so. Dreamland.
 
 [01:08:40] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
