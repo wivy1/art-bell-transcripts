@@ -2432,16 +2432,16 @@ Yes.
 Our lady was talking about Hale-Bopp. She happened to mention there's things going on in the heavens, and the radio host mentions what she mentions a comet, and then she mentions about the possible companion. Right. The host says, " Well, where have you heard about this? What? Well, a lot of people are talking about." He proceeds to ask her, " Well, well, what astronomical authorities ever anything about this? What's your reference? And she goes, " Well, on the Art Bell show." And then, bam! He flipped her off the cyber stage. That was the end of her. He just got rid of her like that. I actually think a lot of the guys, like you said, they're really more upset you're cutting into their ratings.
 
 [02:47:30] Art Bell:  
-I
+I know.
 
 [02:47:31] Caller 33:  
-Know. Yeah, it was fun though. I mean, it was so funny the way he just clipped her right off the air. I really enjoyed it.
+Yeah, it was fun though. I mean, it was so funny the way he just clipped her right off the air. I really enjoyed it.
 
 [02:47:36] Art Bell:  
-All right. Well,
+All right. Well, thank you very much.
 
 [02:47:37] Caller 33:  
-Thank you very much. Thanks much.
+Thanks much.
 
 [02:47:38] Art Bell:  
 Right.
