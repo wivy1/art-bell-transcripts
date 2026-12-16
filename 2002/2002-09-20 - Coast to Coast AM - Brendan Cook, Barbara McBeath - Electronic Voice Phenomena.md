@@ -1901,10 +1901,10 @@ Well, you know, to be honest, I think you would in older cemeteries, and the rea
 Yes, I know. But if your other contention is that you're still conscious on the other side, you're still aware, you still have emotions and feelings and thoughts and awareness of self, then that's pretty frightening because even in the very old cemeteries, those entities are still there.
 
 [02:02:51] Brendan Cook:  
-Yes, I really don't believe they have that much of a concept of time. I mean, I and I've said that. Yeah, but
+Yes, I really don't believe they have that much of a concept of time. I mean, I and I've said that.
 
 [02:02:57] Art Bell:  
-What we do?
+Yeah, but we do.
 
 [02:02:59] Brendan Cook:  
 Well, we do yes, and that could frighten us.
