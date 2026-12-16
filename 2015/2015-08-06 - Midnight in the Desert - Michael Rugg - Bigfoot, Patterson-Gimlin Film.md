@@ -2132,9 +2132,12 @@ I'm doing great. Why? Let me turn this thing down.
 Down, down, down.
 
 [02:30:23] Caller 19 (Kurt):  
-Down, down, down. Okay, there we go.
+Down, down, down.
 
-[02:30:26] Art Bell:  
+[02:30:25] Art Bell:  
+Okay, there we go.
+
+[02:30:26] Caller 19 (Kurt):  
 There you are.
 
 [02:30:27] Caller 19 (Kurt):  
