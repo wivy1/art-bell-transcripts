@@ -659,7 +659,7 @@ We don't know how Stargate came about. Right. It happened. That happened in in p
 All right. Well, in the interest of stopping this, the reason I asked is because there was a movie, as you all well know, called Stargate, and I was wondering if your name might have been the genesis for that.
 
 [01:16:11] Paul H. Smith:  
-I seriously doubt it. Actually, there was a science. This is Paul again. A science fiction novel written by Andre Norton. Oh, probably 30 years ago, maybe called Stargate, that had to do with a a device that you could walk through and put you on another planet. That's right. And I suspect they may have got the name from that.
+I seriously doubt it. Actually, there was a science. This is Paul again. A science fiction novel written by Andre Norton. Oh, probably 30 years ago, maybe called *Star Gate*, that had to do with a a device that you could walk through and put you on another planet. That's right. And I suspect they may have got the name from that.
 
 [01:16:30] Art Bell:  
 That's what I thought.
