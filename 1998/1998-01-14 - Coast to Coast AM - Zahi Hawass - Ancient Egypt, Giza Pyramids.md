@@ -938,7 +938,7 @@ And it went up to a little doorway.
 Yes.
 
 [01:16:57] Caller 5 (Hank):  
-And I, there was ever an answer as to what's behind the doorway or what the shaft was. Is there any information that is known now that's further about what's up in that shaft or the purpose of that shaft.
+And I, there was never an answer as to what's behind the doorway or what the shaft was. Is there any information that is known now that's further about what's up in that shaft or the purpose of that shaft.
 
 [01:17:11] Art Bell:  
 Doctor?
