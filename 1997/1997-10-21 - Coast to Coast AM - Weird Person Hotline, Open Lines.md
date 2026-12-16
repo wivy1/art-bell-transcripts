@@ -28,7 +28,7 @@ It opened in 1926 by Monsieur Baraize during the restoration of the Sphinx, and 
 And you will not hide it, huh?
 
 [00:26:55] Zahi Hawass (recording):  
-How? How would hide it? And why would hide it?
+How? How would I hide it? And why would I hide it?
 
 [00:26:58] Art Bell (recording):  
 They think maybe you'll sneak it out in the middle of the night, but you won't, will you?
