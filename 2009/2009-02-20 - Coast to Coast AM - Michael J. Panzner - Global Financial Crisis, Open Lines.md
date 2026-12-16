@@ -649,10 +649,10 @@ Well, we're not in depression yet. I don't think.
 I think we are. But
 
 [01:31:38] Art Bell:  
-You think the-
+You think we are?
 
 [01:31:39] Michael J. Panzner:  
-IMF acknowledges that we are. So-
+The IMF acknowledges that we are. So-
 
 [01:31:41] Art Bell:  
 Okay, all right. So we're already there, but certainly not by some of the standards set by the Great Depression. We're not at 25% unemployment, are we?
