@@ -3095,13 +3095,13 @@ Right.
 Yeah.
 
 [02:22:10] Richard C. Hoagland:  
-And you know, there's a loop now. We can go further. We can tell now what happened after this incredible catastrophe. Okay. And you know, it's like, what would have happened? The waters would have been released from their tidal lock. Imagine oceans, two oceans sitting, like two huge circular swimming pools on opposite sides of the planet.
+And you know, there's a loop now. We can go further. We can tell now what happened after this incredible catastrophe. Okay. And you know, it's like, what would have happened? The waters would have been released from their tidal lock. Imagine oceans, two oceans sitting, like two huge circular swimming pools on opposite sides of the planet for hundreds of millions of years.
 
 [02:22:29] Art Bell:  
 Right.
 
 [02:22:30] Richard C. Hoagland:  
-For hundreds and millions of years, what happens with tides, Art, is that the whole planet gets deformed, like you're like squishing an egg.
+What happens with tides, Art, is that the whole planet gets deformed, like you're like squishing an egg.
 
 [02:22:37] Art Bell:  
 Sure.
