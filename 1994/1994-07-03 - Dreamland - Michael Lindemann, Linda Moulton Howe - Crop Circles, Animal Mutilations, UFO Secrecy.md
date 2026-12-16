@@ -42,7 +42,7 @@ Yeah, I have received a photograph of it, and from the Oregonian newspaper, it s
 
 And when you look at the picture, it is a flattened circle that is about 35 feet across, surrounded by a larger ring, and then in four different compass points (north, east, south, west) are four smaller circles placed at those compass points outside of the circle in the ring, and they were placed on the north side of a hill, just high enough to be seen from Highway US 26.
 
-And there was a point where the Washington County Sheriff's deputies were having quite a challenge trying to control traffic because literally hundreds of people were stopping with camcorders and cameras to take pictures of this formation. And there was one man, Chris Olman. He said, "How did they get the circle so precise in the dark? It would seem like you would need a light source." This is a quite a precise one, and we're now all waiting to see if anything more like this will occur in the United States.
+And there was a point where the Washington County Sheriff's deputies were having quite a challenge trying to control traffic because literally hundreds of people were stopping with camcorders and cameras to take pictures of this formation. And there was one man, Chris Ullman. He said, "How did they get the circle so precise in the dark? It would seem like you would need a light source." This is a quite a precise one, and we're now all waiting to see if anything more like this will occur in the United States.
 
 So, if there are any listeners in any area that have some access to going out to where there are any kind of food and cereal crop fields, we are now into that phase where we're trying to keep up with any formations that might be occurring someplace. And this particular one, whether it was made by a human or something else, was on the outskirts of Portland, Oregon.
 
@@ -199,7 +199,7 @@ He earned a BA degree in psychology from Antioch University, followed by two yea
 
 Since 1990, Michael Lindemann has earned national recognition for contribution to the studies of UFOs. He first examined the UFO controversy in 1989 from the angle of its possible connection to covert weapons development and social policy. Finding substantial evidence in support of UFO claims, he founded the Visitors Investigation Project to conduct and publish UFO research.
 
-Through the 2020 Group, Michael Lindemann consults to the entertainment industry, news media, business community, independent researchers, and private all aspects of the UFO subject, as well as other issues impacting the present and future conditions of human society. He's a dynamic public speaker. He's lectured and held seminars in just about every part of the United States, is a frequent guest on radio and TV of all sorts.
+Through the 2020 Group, Michael Lindemann consults to the entertainment industry, news media, business community, independent researchers, and private individuals on all aspects of the UFO subject, as well as other issues impacting the present and future conditions of human society. He's a dynamic public speaker. He's lectured and held seminars in just about every part of the United States, is a frequent guest on radio and TV of all sorts.
 
 So here from Santa Barbara, California, is Michael Lindemann. Michael, hi. Let's see. Let's try it again. Michael, how are you doing?
 
