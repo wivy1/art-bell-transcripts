@@ -839,10 +839,10 @@ Absolutely amazing. All right, here we go. Wildcard line, you're on the air with
 Hi.
 
 [01:40:16] Art Bell:  
-Hi. You made it. I
+Hi. You made it.
 
 [01:40:18] Caller 4 (Carol):  
-Wasn't sure I was on the wild card. I thought, oh, that's right, I am.
+I wasn't sure I was on the wild card. I thought, oh, that's right, I am.
 
 [01:40:21] Art Bell:  
 Yes, you are.
