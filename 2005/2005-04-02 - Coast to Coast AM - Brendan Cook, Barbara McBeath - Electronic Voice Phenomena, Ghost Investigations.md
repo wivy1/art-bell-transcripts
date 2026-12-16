@@ -420,7 +420,7 @@ Now you're on the one she was on.
 That's correct.
 
 [00:50:37] Art Bell:  
-We've got to teach Barbara to is this better? To project. I don't know, Barbara. Say a few words.
+We've got to teach Barbara to project. I don't know, Barbara. Say a few words.
 
 [00:50:44] Barbara McBeath:  
 Is this better?
