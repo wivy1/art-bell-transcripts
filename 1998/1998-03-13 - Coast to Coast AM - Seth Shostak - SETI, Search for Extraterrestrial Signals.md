@@ -1448,7 +1448,13 @@ I said two, so you're looking between roughly what one and three.
 One and three.
 
 [01:44:07] Art Bell:  
-One and three. You're right in the middle. Huh. All right. Very quickly, maybe we've got for one more before the bottom. They are east of the Rockies. You're on the air with Seth and Art.
+One and three.
+
+[01:44:08] Seth Shostak:  
+You're right in the middle.
+
+[01:44:09] Art Bell:  
+Huh. All right. Very quickly, maybe we've got for one more before the bottom. They are east of the Rockies. You're on the air with Seth and Art.
 
 [01:44:19] Caller 5:  
 Hi. Hi.
