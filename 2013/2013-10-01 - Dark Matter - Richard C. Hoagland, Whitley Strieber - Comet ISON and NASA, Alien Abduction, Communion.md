@@ -14,7 +14,7 @@ Greetings and welcome to Extra Terrestrial Radio. It's a pleasure to be here. I 
 Left channel, that's a left channel. Now you're rockin' in both channels. This is Dark Matter, I'm Art Bell. We'll be right back.
 
 [00:14:17] Ross Mitchell:  
-It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call one eight five five Real UFO. That's one eight five five seven three two five eight three six.
+It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:15:00] Art Bell:  
 That's a number, all right. I'm already getting all kinds of interesting information about Comet Ison from all kinds of people. Jim McCanny is sending me an awful lot on Ison. McCanny is suggesting that well, not all the information is being supplied by NASA about what Ison is doing. He thinks it's connected electrically to Mars, and of course, Richard C. Hoagland, I'm sure, thinks it's connected to Mars hyperdimensionally or something. We're going to do the first hour tonight with Richard C. Hoagland, assuming that we've made the right connections. Now we've got Possibly a miscommunication in in that area. Do we have Richard C. Hoagland on the line? He's calling in. I'm told right now. Okay. So what is it that Jim McCanny thinks? He thinks that information about Ison and the electrical activity as it attaches itself in some way to Mars is being hidden from us. You might make an interesting guess. It it developed a sunward spike, according to him. And I'm told that now we have Richard Richard C. Online. Little miscommunication there, Richard. Hello.
@@ -515,7 +515,7 @@ All right, Richard, hold it right there. Hold it. We've got to take a break. And
 Know
 
 [00:45:45] Ross Mitchell:  
-Area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL UFO. That's 1-855-732-5836.
+Area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:45:57] Art Bell:  
 All right, Richard C. Hoagland is here. Coming up, top of the hour is Whitley Strieber. So let's get directly back to Richard and say, Richard, I'm already on the next photograph. These series of photographs on `ArtBell.com`. It's the green. It's the green, and so tell me why this comet is turning green.
@@ -751,7 +751,7 @@ That night was ruined.
 I was going to say, hold on, Whitley. We do have a break here. We've got lots of time on satellite radio, but occasional breaks. Insect eyes. I don't like the sound of that. Big insect eyes and blue. Not a good color. I'm Art Bell and this is Dark Matter with Whitley Strieber.
 
 [01:10:29] Ross Mitchell:  
-Space, the new frontier for Art Bell's Dark Matter. To call the show, please dial one eight five five Real UFO. That's one eight five five seven three two five eight three six.
+Space, the new frontier for Art Bell's Dark Matter. To call the show, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:10:53] Art Bell:  
 You know the the music kind of sets it for me. I don't know about you, but it sure does me. It sets the mood, and I'm in the mood, all right. So we've got this insect like creature, bluish, above Whitley, who's in bed terrified, with a needle headed toward his head, I guess, and that's kind of where we left it. Whitley, I don't know how you tell this story without without breaking down. Honestly, I don't. But
@@ -954,7 +954,7 @@ It means this: the soul is real. There is an afterlife, and not only that, we ar
 All right, that's a big wow. Hold it right there. I'll do the break, and we'll come back. That's a good place to break, or a bad place, depending on how you look at it. Wow, there is an afterlife, but not the one we've been taught about. All right, the Senta Ally Bluetooth Speaker. Not an easy transition from Whitley. This is a remarkable product. It's hard to sell because it's hard to describe in a sense. It's about nine inches long, and there is a lot packed into that nine inches. It's just remarkable. It's a speaker, all right, and much more. But think of it as a speaker that will produce sound that is wonderful. If you're used to hearing, you know, your little cell phone or your tablet or whatever, pretty tinny audio, right? But you've got all your favorite music there. So if you don't have headphones on, how are you going to hear the music properly? This is the answer right here. the Senta Ally Bluetooth. That's right, Bluetooth speaker. When you get it, you can mate it up with whatever you want. Your cell phone, your tablet. It's even got a built-in FM radio, by the way. It's got rechargeable batteries. It will last about, get this, folks, ten hours. So you made it up with your cell phone, and all of a sudden, just like that, that fast, your favorite music is coming out of the Senta Ally, and it sounds like I don't know. It sounds like a big hi-fi stereo, and it's just this little thing that you can carry. In fact, it comes with a carrying case. So Bluetooth to anything you want. Built-in FM radio. That's just sort of a gigantic bonus, and it works wirelessly with whatever you've got, including a satellite radio. Anything else you can name that might have Bluetooth connectivity, and if it doesn't, there's a little one-eighth inch cord you can plug in from whatever it is, like a say a satellite radio, and then you're all set. You will get this, and you will show it to one of your friends, and I guarantee you. that friend will go. I want one, or I'm going to take that one, and I'll pay you for it. It's sixty nine dollars and ninety five cents. It's that good. The Senta Ally Bluetooth Speaker. You should call the C. Crane Company right this minute and order one. Trust me on this. You'll be the hit of any gathering you're around. You know, you show it to people, they go berserk. The number is one eight hundred five two two eight eight six three. I'm going to give you the number again and again. You can call it right now and order the Senta Ally Bluetooth Speaker. One eight hundred five two two eight eight six three. C. Crane Company. All right, with us tonight is Whitley Strieber, and his story is, you know, on the one hand, I want to say like no other, and and really it is like no other. Except Whitley's telling you, and I'm telling you, that many others have experienced some portion of or what he did. So it's not as uncommon as you think, but it is scary. This is Dark Matter.
 
 [01:40:00] Ross Mitchell:  
-Dark matter, much like Sirius XM, is all around you. To beam up with us, please dial one eight five five Real UFO. That's one eight five five seven three two five eight three six.
+Dark matter, much like Sirius XM, is all around you. To beam up with us, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:40:11] Art Bell:  
 No, don't call yet. Just make note of the number, and I'll let you know when we're going to go to the lines. My guest is Whitley Strieber, and I've got to tell you, I've sat and I've thought about this in the last few moments, and if what had happened to Whitley Happened to me. I'm. I'm not. I. I'm not at all sure that I would have come forward. I guess I would have gone to the doctor. I would have chased that guy, who we now learned had had actually died earlier. But maybe that's where I would have stopped. I. I don't know that I would have been going into the woods nightly. I don't know that I would have told a soul, save perhaps my wife. I really thought hard about this. I. I don't think that I would have told people this story. That takes a lot of courage, Whitley.
@@ -1140,7 +1140,7 @@ Doing
 Off me.
 
 [02:01:46] Ross Mitchell:  
-Take a ride? To call Dark Matter with Art Bell and be part of the Sirius XM's VLS Very Large Signal, please call one eight five five Real UFO. That's one eight five five seven three two five eight three six.
+Take a ride? To call Dark Matter with Art Bell and be part of the Sirius XM's VLS Very Large Signal, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:02:02] Art Bell:  
 Around and around. What's it going to be like next time? Some songs are just so right. Whitley, welcome back. Hello, Whitley.
@@ -1368,10 +1368,10 @@ A whining noise in the ear, and a ear turns gets hot and turns bright red.
 All right, hold tight, hold tight, stay right there. So, you know, the surgeon came on and told me all about it. That's pretty strong evidence in my mind, along with Doctor Roger Leir. I mean, very, very strong evidence. This is just strange stuff. But then again, this is dark matter.
 
 [02:29:34] Ross Mitchell:  
-It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call one eight five five Real UFO. That's one eight five five seven three two five eight three six. That's the
+It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836. That's the
 
 [02:29:57] Art Bell:  
-Number, and I'll tell you what. back in Washington D.C. Clear the lines. Let's take some calls. That'll take a few moments. We'll clear the lines. They'll begin to ring, and and I've got a couple of things I want to touch on with Whitley, and then we'll begin to take calls. What a story! If this doesn't get you and grip you, I don't know what will. The number to call is a simple one: eight five five real UFO. That's eight five five real UFO, or put the other way: one eight five five seven three two five eight three six. That's eight five five seven three two five eight three six. All right, Whitley. Here's what I want to raise with you. One criticism that people would have of you is that you've made a lot of money with this story. Now, it's true. I mean, you're a writer. You took off. You wrote Communion, a giant bestseller. You and I wrote a book. In other words, you've written and written about these experiences, and you've done very well by them. And that always makes people suspicious. My answer would be, what would you expect the guy to do? He's a writer. But why don't you go ahead and and tell us your take on that?
+Number, and I'll tell you what. back in Washington D.C. Clear the lines. Let's take some calls. That'll take a few moments. We'll clear the lines. They'll begin to ring, and and I've got a couple of things I want to touch on with Whitley, and then we'll begin to take calls. What a story! If this doesn't get you and grip you, I don't know what will. The number to call is a simple one: eight five five real UFO. That's eight five five real UFO, or put the other way: 1-855-732-5836. That's eight five five seven three two five eight three six. All right, Whitley. Here's what I want to raise with you. One criticism that people would have of you is that you've made a lot of money with this story. Now, it's true. I mean, you're a writer. You took off. You wrote Communion, a giant bestseller. You and I wrote a book. In other words, you've written and written about these experiences, and you've done very well by them. And that always makes people suspicious. My answer would be, what would you expect the guy to do? He's a writer. But why don't you go ahead and and tell us your take on that?
 
 [02:31:23] Whitley Strieber:  
 Well, first of all, the money illusion. Here's my take on that. Yes, I made a nice piece of money for Communion, but then there followed the many years, which you are aware of, of not making any money at all because once South Park's pilot came out, my sales ended because nobody wants to buy a book by a guy who is a laughing stock. Nobody. The result is my sales dropped the first year after it came out seventy percent. Now, by looking back, I'm down on an average book. I sell about three percent of what I sold in the before I wrote Communion, before I even published Communion.
@@ -1737,7 +1737,7 @@ Thrown.
 One
 
 [02:59:25] Ross Mitchell:  
-Part of Dark Matter this night, please direct your finger digits to dial one eight five five real UFO. That's one eight five five seven three two five eight three six.
+Part of Dark Matter this night, please direct your finger digits to dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:59:37] Art Bell:  
 That is the number. My guest is Whitley Strieber, and the story is very, very serious. We're going to continue to take calls. They're stacked like cordwood, and so Whitley, if you're there, we're going to go right back to the phones.
@@ -1977,7 +1977,7 @@ Sure.
 All right. I mean, Roger, hold tight. We're we're really burning time here. So stay right where you are, and we'll be right back. This is Dark Matter. Eight five five real UFO.
 
 [03:21:00] Ross Mitchell:  
-Ride? To initiate a dialogue sequence with Art Bell, please call one eight five five REAL UFO. That's one eight five five seven three two five eight three six.
+Ride? To initiate a dialogue sequence with Art Bell, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [03:21:19] Art Bell:  
 Whitley, welcome back. We Satellite Radio is wonderful. We have, I don't know if you've noticed, but by comparison, we have all this time to actually talk about what matters.
