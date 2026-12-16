@@ -1152,7 +1152,7 @@ Goofy. Yep. Yep. It's nonsense because any to begin with any planet that size yo
 So you would tell everybody, don't worry. There's no Planet X.
 
 [02:16:12] Seth Shostak:  
-Nope. There's no no not as it's defined in the okay.
+Nope. There's no no not as it's defined in the usual way. Okay.
 
 [02:16:16] Art Bell:  
 All right, all right. Dark Matter. You're on the air with Seth. Hello.
