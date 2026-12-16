@@ -2417,7 +2417,7 @@ But eventually, I learned to turn it around by myself, by copycatting what they 
 Yes.
 
 [02:22:17] Caller 12:  
-It would probably be more apropos on one of your ghost stories days, but a friend of mine, when we were in California, went to the Tohono Canyon.
+It would probably be more apropos on one of your ghost stories days, but a friend of mine, when we were in California, went to the Tujunga Canyon.
 
 [02:22:31] Art Bell:  
 Right.
