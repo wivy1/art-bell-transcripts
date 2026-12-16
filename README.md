@@ -1,6 +1,6 @@
 # Art Bell Transcripts
 
-This repository contains cleaned transcripts of [Art Bell](https://en.wikipedia.org/wiki/Art_Bell)'s radio broadcasts, covering 1514 Art-hosted episodes of [Coast to Coast AM](https://en.wikipedia.org/wiki/Coast_to_Coast_AM), Area 2000, [Dreamland](https://en.wikipedia.org/wiki/Coast_to_Coast_AM#Dreamland), [Dark Matter](https://en.wikipedia.org/wiki/Art_Bell%27s_Dark_Matter), and [Midnight in the Desert](https://en.wikipedia.org/wiki/Art_Bell#Midnight_in_the_Desert_radio_show) from the years 1992-2016.
+This repository contains cleaned transcripts of [Art Bell](https://en.wikipedia.org/wiki/Art_Bell)'s radio broadcasts, covering 1524 episodes of [Coast to Coast AM](https://en.wikipedia.org/wiki/Coast_to_Coast_AM), Area 2000, [Dreamland](https://en.wikipedia.org/wiki/Coast_to_Coast_AM#Dreamland), [Dark Matter](https://en.wikipedia.org/wiki/Art_Bell%27s_Dark_Matter), and [Midnight in the Desert](https://en.wikipedia.org/wiki/Art_Bell#Midnight_in_the_Desert_radio_show) from the years 1992-2016.
 
 ## Motivation
 
