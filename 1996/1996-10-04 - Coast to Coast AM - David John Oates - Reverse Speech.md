@@ -813,8 +813,8 @@ All right, let's let's hear some more on Mr. Clinton.
 [00:52:39] David John Oates:  
 Okay, here's Bill Clinton. The forwards he's talking about the criticisms he's getting from the Republicans about his policies. Okay. Oh yes.
 
-[00:52:49] Unknown Speaker 14:  
-There's a study, after study, after study saying that I have either done or worked very hard to do eighty percent of what I outlined in 1992. One book just came out and said it was over ninety percent. One scholar said I kept a higher percentage of my commitments in the last five presidents.
+[00:52:49] Bill Clinton (recording):  
+There's been study after study after study saying that I have either done or worked very hard to do eighty percent of what I outlined in 1992. One book just came out and said it was over ninety percent. One scholar said I kept a higher percentage of my commitments than the last five presidents.
 
 [00:53:06] David John Oates:  
 He's just had a whole lot of intensive quest questioning. Obviously, he doesn't like the criticisms thrown at him because reversal says I deserve Bob's silence. Now that's very significant. He uses the name Bob. Bob Dole. It's very common in reverse speech to hear names in reverse, and a lot of the work I've done with police. Well, some of the work I've done with police have actually had full names. I've accomplices in crime.
@@ -862,10 +862,10 @@ Course. Right, and that will tend to reduce reversals down. Okay, there's anothe
 Oh yes.
 
 [00:55:31] David John Oates:  
-Okay. There
+Okay.
 
-[00:55:33] Unknown Speaker 14:  
-Still has not been a single solitary shred of evidence of anything dishonest that I have done in my public life, not only as governor, or not as governor and as president.
+[00:55:33] Bill Clinton (recording):  
+There still has not been a single solitary shred of evidence of anything dishonest that I have done in my public life, not only as governor, or not as governor and as president.
 
 [00:55:46] David John Oates:  
 And backwards he says, denied the habits, and I said, damn you. Denied the habits, and I said, damn you.
@@ -1367,8 +1367,8 @@ Sure.
 [01:11:40] David John Oates:  
 Okay. So here, and I'm just learning up another example now, and this is this is Bob Dole commenting commenting on Bill Clinton's tax policy.
 
-[01:11:51] Unknown Speaker 11:  
-Now we have a Republican Congress, but we have a president who's vetoed balanced budgets and submitted budgets for death as far as the eye can see.
+[01:11:51] Bob Dole (recording):  
+Now we have a Republican Congress, but we have a president who's vetoed balanced budgets and submitted budgets with deficits as far as the eye can see.
 
 [01:12:00] David John Oates:  
 And backwards he says the the guys off his head, which is probably how a lot of people feel.
@@ -1393,13 +1393,10 @@ No, that's all right. I you know I bet that's exactly how he feels too. I'm
 Sure
 
 [01:12:22] David John Oates:  
-That's Exactly How he feels. Let me let me just run another one on dial with a similar sentiment to that. It's actually from the same speech, so he he's got these things running, and we're loading it up now. And here we are, forward.
+That's Exactly How he feels. Let me let me just run another one on Dole with a similar sentiment to that. It's actually from the same speech, so he he's got these things running, and we're loading it up now. And here we are, forward.
 
-[01:12:39] Unknown Speaker 23:  
-Bill
-
-[01:12:39] Unknown Speaker 11:  
-Clinton says that he and his party, and I use a quote, said we are unalterably opposed to our to our tax relief program. Frankly, I didn't think there was such a thing as a Clinton position that couldn't be altered.
+[01:12:39] Bob Dole (recording):  
+Bill Clinton says that he and his party, and I use a quote, said we are unalterably opposed to our to our tax relief program. Frankly, I didn't think there was such a thing as a Clinton position that couldn't be altered.
 
 [01:12:57] David John Oates:  
 Okay, that was he said. He needs his lesson real good.
@@ -1410,7 +1407,7 @@ Ah.
 [01:13:11] Art Bell:  
 He needs his lesson real good. He needs his lesson real good.
 
-[01:13:13] Unknown Speaker 24:  
+[01:13:13] Unknown Speaker 23:  
 There
 
 [01:13:13] David John Oates:  
@@ -1470,7 +1467,7 @@ And oh, I know, I know. Give us a few, if you wouldn't mind, a few O.J. Simpsons
 [01:16:43] David John Oates:  
 Ah, yes. Okay. You know what? I've got a slight problem with O.J. I'm, I'm, I'm. Well, no, not on radio. Don't. I've actually signed an exclusive television broadcast agreement for O.J. Simpson. Okay. All right. Well, there shortly. But now let me. But that's only for television. So let me just let me just play a couple.
 
-[01:17:03] Unknown Speaker 25:  
+[01:17:03] Unknown Speaker 24:  
 Okay.
 
 [01:17:03] Unknown Speaker 1:  
@@ -1539,7 +1536,7 @@ And backwards we hear what he really said to her, which is " Damn your lust, nev
 [01:19:37] Unknown Speaker 3:  
 Daniel lust never see lovers. God, that's clear. Daniel lust never see lovers. Daniel
 
-[01:19:47] Unknown Speaker 26:  
+[01:19:47] Unknown Speaker 25:  
 Lust
 
 [01:19:47] Art Bell:  
@@ -1644,7 +1641,7 @@ Okay.
 [01:22:45] Unknown Speaker 11:  
 We're just going to keep on going bigger and bigger
 
-[01:22:49] Unknown Speaker 27:  
+[01:22:49] Unknown Speaker 26:  
 And bigger, not to be big, but just to help
 
 [01:22:51] Unknown Speaker 11:  
@@ -1659,7 +1656,7 @@ I kind of like that forward, actually. I
 [01:23:01] David John Oates:  
 Know it's classic. And the backwards, he says, keep on stealing it. I have sinned.
 
-[01:23:07] Unknown Speaker 28:  
+[01:23:07] Unknown Speaker 27:  
 Oh
 
 [01:23:09] Unknown Speaker 3:  
@@ -1743,7 +1740,7 @@ Gotcha.
 [01:26:28] David John Oates:  
 Okay, so here's a here's another client talking about Wolf, and this is all in the same file, so I'm playing it two together. And this man has finished session work with with me. He's gone through all the trances, and he's talked about a new direction he has in his life. So I'll run it forward first.
 
-[01:26:47] Unknown Speaker 29:  
+[01:26:47] Unknown Speaker 28:  
 Just
 
 [01:26:48] Unknown Speaker 3:  
@@ -1761,7 +1758,7 @@ Okay. And backlessly says, I've got a new wolf with with in me. I've got a new w
 [01:27:10] Art Bell:  
 All right. All
 
-[01:27:13] Unknown Speaker 30:  
+[01:27:13] Unknown Speaker 29:  
 Right.
 
 [01:27:20] David John Oates:  
@@ -1851,7 +1848,7 @@ Okay. And and here's you commenting on OJ. Here's the next forward track on you.
 [01:30:28] Art Bell:  
 Get
 
-[01:30:30] Unknown Speaker 31:  
+[01:30:30] Unknown Speaker 30:  
 Off. May get off. May get
 
 [01:30:32] Art Bell:  
@@ -1896,7 +1893,7 @@ Being stripped bare.
 [01:31:03] David John Oates:  
 Right. Yeah, that's a very common feedback because that's what that is what reverse speech does. And one of the one of the great testers of reverse speech is for people to hear their own reversals because what you're hearing is the voice of your heart speaking, and it goes straight to your heart, and it it creates the it creates a very interesting effects. one of the I've worked with a couple of attorneys in depositions with with reverse speech, and one of the and when I have someone speech reversals, I've developed a technique called reversal speech feedback, where I build into the conversation people's speech reversals, and if I want to break someone down, all I need to do is say their reversals back to them, and if I can do it in such a way to build it in their conversation into my speech, then that has a powerful effect. And there was the one case I worked on with an attorney, and we were trying to break someone down, and she just did three minutes of reversal feedback, saying the own guy's reversals back to him, and he absolutely freaked out. He got totally angry, angry and upset. So in other words, tore the microphone off and stormed out of the interrogation.
 
-[01:32:28] Unknown Speaker 32:  
+[01:32:28] Unknown Speaker 31:  
 Oh,
 
 [01:32:28] Art Bell:  
@@ -1920,7 +1917,7 @@ Is
 [01:32:59] David John Oates:  
 Clear, quite clear. And let me run it backwards again. And this time, I've actually spliced the soundtrack and inserted the speech reversal. And you'll actually hear me finish my uncompleted sentence. And your R before I had a chance to complete it, she chips in and responds because she she's actually responding to the speech reversal. Okay. Here we go. How
 
-[01:33:24] Unknown Speaker 33:  
+[01:33:24] Unknown Speaker 32:  
 Long have you been since I
 
 [01:33:27] David John Oates:  
@@ -1978,7 +1975,7 @@ And you can see what happens there. Yes, quite clearly. Yeah, she responds to th
 [01:36:25] Art Bell:  
 Well, it is now going to.
 
-[01:36:27] Unknown Speaker 34:  
+[01:36:27] Unknown Speaker 33:  
 I'm
 
 [01:36:28] Art Bell:  
