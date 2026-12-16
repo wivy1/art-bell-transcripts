@@ -123,13 +123,13 @@ I'm from New York.
 True in New York.
 
 [00:26:48] Caller 2 (True):  
-All right, that's right. I actually had three questions and interests that I was going to see if you could just throw me quick answers to. You could even pick one that you just find most interesting.
+All right, that's right. I actually had three questions of interest that I was going to see if you could just throw me quick answers to. You could even pick one that you just find most interesting.
 
 [00:26:57] Art Bell:  
 Well, give them to me one at a time.
 
 [00:26:59] Caller 2 (True):  
-Yeah. Okay. Okay. I was gonna ask you, what do you think of the connections of the holy books of really all philosophy of religion, and then maybe being like a primitive form of alien contact to humans, and also.
+Yeah. Okay. Okay. I was gonna ask you, what do you think of the connections of the holy books of really all philosophy of religion, and them maybe being like a primitive form of alien contact to humans, and also.
 
 [00:27:13] Art Bell:  
 Well, now wait a minute. What do I think of the various holy books?
@@ -429,7 +429,7 @@ In 1985.
 '85. Ah, that's a long time ago. So you were young.
 
 [00:49:01] Peter Novak:  
-Yeah, I was. Really, my twenties.
+Yeah, I was in my twenties.
 
 [00:49:05] Art Bell:  
 Might we ask what happened?
@@ -537,7 +537,7 @@ Well, I think that the reincarnation scenario is related to the conscious mind. 
 Could I substitute the word soul for conscious, the consciousness?
 
 [00:57:19] Peter Novak:  
-Well, actually, I relate soul to the unconscious and spirit to the conscious.
+Well, actually, I relate soul to the unconscious and spirit to the conscious. As far as terminology goes.
 
 [00:57:25] Art Bell:  
 Oh, really? That's really something. That's a little confusing for me. And the one problem that I've always had with reincarnation is the fact that there is no continuation of consciousness.
@@ -1053,7 +1053,7 @@ Yes, it is.
 And so I have reviewed the research and the material and the data again and again and again, and still I have been hesitant. You know, when I first discovered this and I first came across this theory that seemed to put it all together, that makes sense, I thought I was going crazy. I thought, this isn't possible. This kind of answer, people are never going to find. No one's going to find this answer. That's a belief that a lot of people have today, and it's a belief that inside of me, I guess I had a little bit. I was very reluctant to even consider the fact that an answer that I would have found in any way. So I kept on looking and reviewing the research. But the fact is, is that the material out there, the afterlife reports, as well as the ancient traditions from religions, they all fit into this pattern. According to this one little idea that the conscious and the unconscious divide apart, it explains virtually all the evidence I have encountered.
 
 [01:33:04] Art Bell:  
-How do you think the traditional psychology you studied does psychology at Purdue? How do you think the traditional psychology community would react to your findings?
+How do you think the traditional psychology- you studied psychology at Purdue- how do you think the traditional psychology community would react to your findings?
 
 [01:33:16] Peter Novak:  
 Well, about fifty years ago, they would have been a lot more interested in them than they would be now, because for the last fifty years, thirty years anyway, the study of psychology has gone a lot more into trying to explain everything in terms of brain function, in terms of just a piece of meat.
@@ -1068,7 +1068,7 @@ But earlier than that, the origins of psychology with Freud and Jung, described 
 Yes.
 
 [01:33:54] Peter Novak:  
-You know, and they described when their research described the two halves of the mind that I'm interested in-the conscious and the unconscious. That was back what the first half of the century. Now that view of the nature of the mind got a big boost about 15 years ago with the book Right Brain Left Brain, which again supported the idea that there were two very different halves of the mind functioning in these ways. And then that view got another big boost just last year with the book Of Two Minds written by Fredric Schiffer, professor at Harvard, which again is talking about the mind having two, again it's supporting the traditional Freudian view of the mind with the conscious and unconscious.
+You know, and they described when their research described the two halves of the mind that I'm interested in-the conscious and the unconscious. That was back, what, in the first half of the century. Now that view of the nature of the mind got a big boost about 15 years ago with the book Right Brain Left Brain, which again supported the idea that there were two very different halves of the mind functioning in these ways. And then that view got another big boost just last year with the book Of Two Minds written by Fredric Schiffer, professor at Harvard, which again is talking about the mind having two, again it's supporting the traditional Freudian view of the mind with the conscious and unconscious.
 
 [01:34:50] Art Bell:  
 All right. When you go back, you've labeled Adam and Eve as sort of a allegorical thing, and creation. What is it you believe about creation? Let there be light. Any thoughts on that?
@@ -1089,10 +1089,10 @@ Hi, thanks.
 I want to give you an opportunity. We're going to go to the phones here in this segment, but I want to give you an opportunity to plug your book, The Division of Consciousness. Where is that book available?
 
 [01:39:58] Peter Novak:  
-It's available most of the big bookstores, you know, Barnes & Noble, Borders, that sort of thing, and of course you can get on the internet at `Amazon.com`.
+It's available most of the big bookstores, you know, Barnes & Noble, Borders, that sort of thing, and of course you can get on the internet at `amazon.com`.
 
 [01:40:09] Art Bell:  
-And I think we've got a link to that on my website, so they could go there. All right. Very good. So available nationally and `Amazon.com` through my website. Blah blah blah. So that's good. That's easy. First time caller line, you're on the air with Peter Novak. Good morning to you.
+And I think we've got a link to that on my website, so they could go there. All right. Very good. So available nationally and `amazon.com` through my website. Blah blah blah. So that's good. That's easy. First time caller line, you're on the air with Peter Novak. Good morning to you.
 
 [01:40:28] Caller 7 (Sunny):  
 Hello, Art.
@@ -1350,7 +1350,7 @@ I mean, if somebody wants to attack what you believe, then hey, no problem. If t
 True enough. True enough. Anyway, my question is for your guest: Why would they, so-called, I guess, recycle the conscious half instead of the subconscious? I mean, wouldn't there be, like, wouldn't it be better actually to, you know, recycle the subconscious?
 
 [01:51:41] Peter Novak:  
-Well, as far as being able retain, you know what you what you've done over the course of a life, yeah, sure, that would be better. I don't know that it's a matter. I don't know it's a matter of everything being designed this way. I'm pretty much convinced that the whole division and the loss of memory was a mistake. It's an error that has been introduced into a system that was working properly before that error occurred. I think that you know the whole biblical idea about history, about there being a fall from grace, and then Jesus came to correct it, and then at judgment day everything is going to get restored to the way it was before. I think that all fits into this. That at the fall from grace was when we first started doing this dividing, and you know things haven't been working right since.
+Well, as far as being able to retain, you know what you what you've done over the course of a life, yeah, sure, that would be better. I don't know that it's a matter. I don't know it's a matter of everything being designed this way. I'm pretty much convinced that the whole division and the loss of memory was a mistake. It's an error that has been introduced into a system that was working properly before that error occurred. I think that you know the whole biblical idea about history, about there being a fall from grace, and then Jesus came to correct it, and then at judgment day everything is going to get restored to the way it was before. I think that all fits into this. That at the fall from grace was when we first started doing this dividing, and you know things haven't been working right since.
 
 [01:52:40] Art Bell:  
 Well, all right.
@@ -1377,7 +1377,7 @@ A place where there is no time. Yes, I quite agree with you, and I think that Pe
 Yeah.
 
 [01:53:12] Peter Novak:  
-Both the conscious or both the soul and the spirit, you know, whether you're talking about the soul, the spirit, waiting in between lives, or the soul in its dream world, neither one seems to experience time the same way that we do, according to the reports.
+Both the conscious or both the soul and the spirit, you know, whether you're talking about the soul- the spirit waiting in between lives, or the soul in its dream world, neither one seems to experience time the same way that we do, according to the reports.
 
 [01:53:29] Caller 11:  
 Yeah, I think the unconscious, if that's eternal, that would be like the Akashic records that the Indians talk about. Yeah. Right.
@@ -1503,7 +1503,7 @@ Yes.
 And I was just wondering if I could. Well, you can't remember, so I guess I can't get the information.
 
 [02:01:51] Art Bell:  
-Things seen at the edge of vision. It's a line I used for Dreamland.
+"Things seen at the edge of vision." It's a line I used for Dreamland.
 
 [02:01:55] Caller 12:  
 That the things seen at the end of the edge of vision.
@@ -2337,7 +2337,7 @@ Well, when you listen to today's non-music noise,
 Oh yeah,
 
 [02:35:52] Art Bell:  
-What do you say to yourself? You say, Oh my God, what a bunch of crap! Who could listen to this? There's no melody.
+What do you say to yourself? You say, "Oh my God, what a bunch of crap! Who could listen to this? There's no melody."
 
 [02:35:57] Caller 22 (Don):  
 Most of it is
