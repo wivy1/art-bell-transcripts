@@ -1429,13 +1429,13 @@ Well, I think one could, but I would, and I would not. Thank you. Legal reasons
 To put my neck in the noose. Good for you. Wildcard line, you're on the air with Father Coomaraswamy.
 
 [01:36:52] Caller 12:  
-Hi, Father. I have a question for you. I have been fascinated by spirit releases and exorcisms for several years, over twenty now, and I have a question concerning women. Ah, I was raised a Catholic in a convent. I almost became a nun, and then I became a spiritual investigator and found out there was a whole lot out there I needed to know, and I went a route similar to yours-Buddhism, Hinduism-and I studied a lot of Judaism, Kabbalah, everything.
+Hi, Father. I have a question for you. I have been fascinated by spirit releasements and exorcisms for several years, over twenty now, and I have a question concerning women. Ah, I was raised a Catholic in a convent. I almost became a nun, and then I became a spiritual investigator and found out there was a whole lot out there I needed to know, and I went a route similar to yours-Buddhism, Hinduism-and I studied a lot of Judaism, Kabbalah, everything.
 
 [01:37:30] Art Bell:  
 And
 
 [01:37:31] Caller 12:  
-And I want to know what your feelings are about women that perform spirit releases or exorcisms. I have done these things in my lifetime because the Holy Spirit called me to do it, not because I sat out there and hung out a shingle, and it was ruthless.
+And I want to know what your feelings are about women that perform spirit releasements or exorcisms. I have done these things in my lifetime because the Holy Spirit called me to do it, not because I sat out there and hung out a shingle, and it was ruthless.
 
 [01:37:50] Art Bell:  
 All right, I've got it, and it's a very good question, Father. Women doing the kinds of things this woman has done-your position on that?
@@ -1543,7 +1543,7 @@ Yeah, but weren't they gospels and writings of disciples who knew Jesus Christ a
 Well, the problem was that there were heresies in those days, and they often would take a writing, say a writing attributed to one of the other apostles, and they would insert passages in it which were not acceptable, and so in order to be very careful to only have in the New Testament what was certain, they they would eliminate things that were questionable.
 
 [01:45:13] Art Bell:  
-Okay, Father Amy Melinda Wilson. you know what? I just read read her whole name, and so now I'm not going to be able to do the the the. Well, yes, I will. What the heck? Amy says the guest had me until he started talking about women in the roles. Women have been priests in shamanic religions for thousands of years, and even goddess female in many of them because she's the creator and giver of life. How dare him be so sexist?
+Okay, Father Amy Melinda Wilson. you know what? I just read read her whole name, and so now I'm not going to be able to do the the the. Well, yes, I will. What the heck? Amy says the guest had me until he started talking about women in the roles. Women have been priests in shamanic religions for thousands of years, and even God is female in many of them because she's the creator and giver of life. How dare him be so sexist?
 
 [01:45:48] Rama P. Coomaraswamy:  
 Well, first of all, I'm not sexist. I have the greatest respect for women, and I mean, I think they're absolutely wonderful. Even though I am a celibate Catholic priest, I happen to have been married for some almost getting on to 60 years, and not quite. And I have great great grandchildren, so I have nothing but the greatest respect for my wife. And I look back at my daughter in law and who has four children, and I am amazed at the virtues that she shows in the way of patience and and and love. I mean, this is a not a sexist attitude on my part.
