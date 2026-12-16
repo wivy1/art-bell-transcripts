@@ -2438,7 +2438,7 @@ Thank you.
 Yes, and Mr. Dean, I have seen a lot of your stuff on TV, and as just you're a very fascinating person, and thank the human race for having you around. My two questions are: I'll be really brief. My first question is: the four species that you read about when you were in NATO, what did they look like? And my second question is: the mountain you speak about in Alaska. I don't know if you're able to say this or not on the air, but where about is the location of that? And then that's it.
 
 [02:22:06] Art Bell:  
-Okay, all right, thank you. The four species, Robert.
+Okay, all right, thank you. The four species, Robert, what did they look like?
 
 [02:22:09] Robert O. Dean:  
 Yeah, well, the four different groups that they knew about when they published the assessment in 1964, was all four of them were humanoid, but one of the four was totally human, and that was the thing that bothered the generals and the admirals more than anything else. They had seen them. They had gotten out of their ships and they had talked to people. They had invited people aboard for a ride. They even had photographs of some of them. These guys were so human that they could sit next to you in a theater or a restaurant.
