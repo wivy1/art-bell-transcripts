@@ -701,7 +701,7 @@ Oh, you could not be more correct. I've spent a very great deal of time outside 
 Not a clue at all. Well, thank you, Art, and keep up the good work.
 
 [00:42:39] Art Bell:  
-Okay. Well, thank you very much for the call. And by the way, coming up in a moment, in a very few moments, is Robert Zimmerman, who wrote among other things, a book called Leaving Earth. Some we may have to do sooner or later. Some of us perhaps a little bit sooner. That's Robert Zimmerman and Leaving Earth. Space Stations, Rival Superpowers, and the Quest for Interplanetary Travel. Let's rock.
+Okay. Well, thank you very much for the call. And by the way, coming up in a moment, in a very few moments, is Robert Zimmerman, who wrote among other things, a book called Leaving Earth. Some we may have to do sooner or later. Some of us perhaps a little bit sooner. That's Robert Zimmerman and Leaving Earth: Space Stations, Rival Superpowers, and the Quest for Interplanetary Travel. Let's rock.
 
 [00:45:01] Ross Mitchell:  
 Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
