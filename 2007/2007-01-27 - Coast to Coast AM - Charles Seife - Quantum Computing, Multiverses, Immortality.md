@@ -1400,4 +1400,10 @@ It happened?
 It did happen. Except we watched the car coming to hit us. We called for God to put a wall up, and that car actually stopped one foot from us, and it went sideways. While there was a car in front of us on fire.
 
 [02:35:00] Art Bell:  
-All right, I've got to hold it there because we're utterly out of time. But Charles, that kind of thing really does happen. Charles, I darn it, we're out of time. We'll do another program. Thank you, thank you so much. I'm controlled by the clock. I got to go. Good night, Charles. Good night, everybody. Thank you for yet another absolutely wonderful show. And we'll hope this young lady, whose voice you're hearing right now, will get her magic blue bus back with Crystal's voice. Good night, all.
+All right, I've got to hold it there because we're utterly out of time. But Charles, that kind of thing really does happen. Charles, I darn it, we're out of time. We'll do another program. Thank you.
+
+[02:35:10] Charles Seife:  
+Thank you so much.
+
+[02:35:11] Art Bell:  
+I'm controlled by the clock. I got to go. Good night, Charles. Good night, everybody. Thank you for yet another absolutely wonderful show. And we'll hope this young lady, whose voice you're hearing right now, will get her magic blue bus back with Crystal's voice. Good night, all.
