@@ -339,7 +339,7 @@ Art. How you doing?
 Okay.
 
 [00:35:16] Caller 5 (Tracy):  
-Yeah, this is Tracy from Fairmount City, Illinois.
+Yeah, this is Tracy from Fairmont City, Illinois.
 
 [00:35:18] Art Bell:  
 Yes, sir.
