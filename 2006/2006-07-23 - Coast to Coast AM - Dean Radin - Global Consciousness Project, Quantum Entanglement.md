@@ -621,10 +621,10 @@ So we can separate then and look for what happens at the stroke of midnight in t
 Wow.
 
 [01:27:31] Dean Radin:  
-So, so that that suggests is that
+So, so that that suggests...
 
 [01:27:34] Art Bell:  
-Really true? You said basically most of the effect. I mean, that's very significant.
+Is that really true? You said basically most of the effect. I mean, that's very significant.
 
 [01:27:38] Dean Radin:  
 Yeah, yeah. I have a graph of that in in the book Entangled Minds.
