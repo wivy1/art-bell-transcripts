@@ -243,19 +243,19 @@ And now, what's really neat is we. You know, over the years, how many children's
 [00:37:25] Art Bell:  
 God. All right. Then all I'm going to do when I wanted to say, cut one. So
 
-[00:37:34] Unknown Speaker 2:  
+[00:37:34] Unknown Speaker 2 (recording):  
 If there is any children here, please speak loud and clear so they may I may understand. I will be exiting your gravesite.
 
-[00:37:47] Unknown Speaker 3:  
+[00:37:47] Unknown Speaker 3 (recording):  
 Mama, there's a man here. Mama, there's a man here. Mama, there's a man here.
 
 [00:37:57] Art Bell:  
 Oh my God, I will be exiting your gravesite. Now that's from the person who took the EVP. But then you hear the EVP saying, "Mama doesn't want you here." Oh my God, the children. All right, one more time. Let's do cut one.
 
-[00:38:13] Unknown Speaker 2:  
+[00:38:13] Unknown Speaker 2 (recording):  
 If there is any children here? Please speak loud and clear so they may, I may understand. I will be exiting your gravesite.
 
-[00:38:26] Unknown Speaker 3:  
+[00:38:26] Unknown Speaker 3 (recording):  
 Mama doesn't want you here. Mama doesn't want you here. Mama doesn't want you here.
 
 [00:38:34] Art Bell:  
@@ -270,7 +270,7 @@ Now another point. I don't hear the word "mama," and many times we don't agree o
 [00:39:22] Art Bell:  
 Really? I'm sorry, back there. I need cut one. One more time, please. I'm going to see what I hear. Cut one. Okay, hang in.
 
-[00:39:36] Unknown Speaker 2:  
+[00:39:36] Unknown Speaker 2 (recording):  
 If there's any children here, please speak loud and clear so they may I may understand. I will be exiting your group site.
 
 [00:39:48] Art Bell:  
@@ -313,10 +313,10 @@ Okay, this one that was sent to us was recorded at the site of a car accident th
 [00:43:01] Art Bell:  
 Okay, and sent to you. So here we go. Cut two.
 
-[00:43:05] Unknown Speaker 4:  
+[00:43:05] Unknown Speaker 4 (recording):  
 Hey, did you just stop and and go again?
 
-[00:43:23] Unknown Speaker 5:  
+[00:43:23] Unknown Speaker 5 (recording):  
 What's wrong? What's wrong? What's wrong?
 
 [00:43:25] Art Bell:  
@@ -361,10 +361,10 @@ All right. Now this was sent to us anonymously. The lady didn't want her name us
 [00:45:05] Art Bell:  
 Okay, let's listen very closely to cut three.
 
-[00:45:09] Unknown Speaker 6:  
+[00:45:09] Unknown Speaker 6 (recording):  
 Anybody want to talk to us?
 
-[00:45:17] Unknown Speaker 7:  
+[00:45:17] Unknown Speaker 7 (recording):  
 Love me. Love me. Love me.
 
 [00:45:23] Art Bell:  
@@ -378,10 +378,10 @@ You know, I assumed well maybe it's her grandmother until I listened to the clip
 [00:46:10] Art Bell:  
 It doesn't sound like grandma. Yeah. Let's listen again. So once again, listen for the lustful aspect of this. Cut three.
 
-[00:46:21] Unknown Speaker 6:  
+[00:46:21] Unknown Speaker 6 (recording):  
 Anybody want to talk to us?
 
-[00:46:27] Unknown Speaker 7:  
+[00:46:27] Unknown Speaker 7 (recording):  
 Love me.
 
 Love me, love me.
