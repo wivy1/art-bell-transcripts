@@ -2197,7 +2197,13 @@ Okay, here we go again. On the Antichrist line, you're on the air. Hello, my chi
 It is I.
 
 [01:48:15] Art Bell:  
-It is you, huh? It's really you, the one and only. How are we to know? How what can you tell us that will make us believe you are the one? You live now, and you are the one.
+It is you, huh? It's really you.
+
+[01:48:18] Caller 30:  
+The one and only.
+
+[01:48:20] Art Bell:  
+How are we to know? How what can you tell us that will make us believe you are the one? You live now, and you are the one.
 
 [01:48:29] Caller 30:  
 There is evil everywhere. For I am the one giving it out.
