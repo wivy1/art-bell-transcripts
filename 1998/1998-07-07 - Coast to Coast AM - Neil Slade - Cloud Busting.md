@@ -2255,7 +2255,13 @@ I had a question. I had this experience. I'm from Ohio.
 Yes, sir.
 
 [02:38:22] Caller 17:  
-Yeah, I had this experience. I was in school and I went to the vending machine to get something to eat. I know it sounds kind of silly, but I didn't put any money in it or type anything in, and wanted Funyuns. And it said dimes only, and I had dimes and some other miscellaneous change, and I was upset. And I looked up, and all of a sudden the spring just moved and dropped the Funyuns. I was like, Man, you're kidding! Fantastic.
+Yeah, I had this experience. I was in school and I went to the vending machine to get something to eat. I know it sounds kind of silly, but I didn't put any money in it or type anything in, and wanted Funyuns. And it said dimes only, and I had dimes and some other miscellaneous change, and I was upset. And I looked up, and all of a sudden the spring just moved and dropped the Funyuns. I was so amazed.
+
+[02:38:47] Art Bell:  
+You're kidding.
+
+[02:38:48] Caller 17:  
+No. That's fantastic.
 
 [02:38:49] Art Bell:  
 It is fantastic. That's an incredible story. That really happened.
