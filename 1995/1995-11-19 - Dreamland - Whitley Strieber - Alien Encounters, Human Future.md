@@ -280,10 +280,10 @@ We were old. Yeah, we were old. I mean, that doesn't necessarily mean that this 
 And
 
 [00:31:02] Whitley Strieber:  
-But now, in
+But now,
 
 [00:31:04] Art Bell:  
-Other words, in other words, you knew you were coming.
+In other words, in other words, you knew you were coming.
 
 [00:31:07] Whitley Strieber:  
 Yeah, sure. Yeah, I must have. My memory is changing, and it's beginning to feel like I have memories that are from the future. In other words, there's some kind of a link between myself then and myself now, and I'm beginning to pick things up. And I'll tell you what I think. Without, I can't unfortunately give you very exact predictions about earth changes and stuff because where I was standing, there weren't any. Obviously, I mean this place is still there, and I don't know yet. Maybe in a couple of months or six months' time, I'll have more. But it's like a channel's been opened up to the to the Whitley of that particular future.
