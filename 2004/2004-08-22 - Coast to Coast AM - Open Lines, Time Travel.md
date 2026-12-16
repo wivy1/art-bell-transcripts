@@ -1252,10 +1252,10 @@ So you played?
 I played and won $7,000.
 
 [01:54:18] Art Bell:  
-Oh my God! Now that's one hell of a story. That is
+Oh my God! Now that's one hell of a story.
 
 [01:54:22] Caller 18 (Chris):  
-A true story.
+That is a true story.
 
 [01:54:23] Art Bell:  
 You swear on TV Guide?
@@ -1489,7 +1489,13 @@ He was guarding a faculty.
 Let's just say he was guarding something that you guys are looking for, and he convinced me about two weeks ago to call in. I'm his commander. I'm post commander of this faculty, and took me a while to get on with you guys, but here I am.
 
 [02:04:24] Art Bell:  
-You keep saying faculty. Do you mean facility, if you will? Okay. And what is it that your facility does?
+You keep saying faculty. Do you mean facility?
+
+[02:04:28] Caller 22:  
+If you will.
+
+[02:04:30] Art Bell:  
+Okay. And what is it that your facility does?
 
 [02:04:34] Caller 22:  
 Well, let's just say I'm looking at something right now that wasn't made in this world.
