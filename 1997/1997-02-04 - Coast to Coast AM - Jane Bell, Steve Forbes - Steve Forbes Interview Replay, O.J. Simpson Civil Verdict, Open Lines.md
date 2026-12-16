@@ -2909,7 +2909,13 @@ Oh. I suppose once I started feeling the pain, I suppose I'd probably take it.
 All right. All right. A good, honest answer. Goodbye, clone. Hello, liver. First time caller line. You're on the air. Hello.
 
 [02:07:36] Caller 48 (Sam):  
-Yes. Hi. Hi. This is Sam. I'll give my name as Sam.
+Yes. Hi.
+
+[02:07:37] Art Bell:  
+Hi.
+
+[02:07:37] Caller 48 (Sam):  
+This is Sam. I'll give my name as Sam.
 
 [02:07:40] Art Bell:  
 Okay.
