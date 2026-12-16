@@ -440,7 +440,7 @@ Well, sure. And I figured I would be the one who'd get sued when they asked me i
 Yeah.
 
 [00:38:18] Joel Martin:  
-I said, Steve, this is not a joke. He said, I'm not joking. I'm serious. He said, Would you like to interview Bill Weber? And I said, Sure, I'd like to interview Bill Weber. I knew Bill Weber was in all the newspapers.
+I said, "Steve, this is not a joke." He said, "I'm not joking. I'm serious." He said, "Would you like to interview Bill Weber?" And I said, "Sure, I'd like to interview Bill Weber." I knew Bill Weber was in all the newspapers.
 
 [00:38:30] Art Bell:  
 Do you mean on the radio?
