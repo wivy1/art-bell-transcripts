@@ -1948,10 +1948,7 @@ Well, I'm wondering.
 But it often doesn't. In our silver forecasting experiments, we tended to use, or we always used, different target pairs for different people, because when you use the same target, if you ask a whole bunch of people, for example, what's the picture in the envelope, they may agree, or they may describe altogether some other picture. So you might get the most powerful psychic pulling the whole group to erroneously describe something that's an error. So it is not always so successful to have a group of people all working on the same target.
 
 [03:20:13] Art Bell:  
-But that would seem then not to be remote viewing at all, but
-
-[03:20:17] Russell Targ:  
-A mind-to-mind connection.
+But that would seem then not to be remote viewing at all, but a mind-to-mind connection.
 
 [03:20:18] Art Bell:  
 Absolutely.
