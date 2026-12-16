@@ -704,7 +704,7 @@ Was it? Okay, it was called "Phone Calls from the Dead," and it went along with 
 [01:06:41] Art Bell:  
 Okay. All right. Cut nine.
 
-[01:06:45] Unknown Speaker 16:  
+[01:06:45] Answering machine (recording):  
 Four, Wednesday, eight, twelve a.m.
 
 [01:06:52] Art Bell:  
@@ -722,7 +722,7 @@ No, no. I mean, had we been the ones that recorded that, maybe. But you know, th
 [01:07:41] Art Bell:  
 I understand. All right, cut nine. One more time.
 
-[01:07:47] Unknown Speaker 16:  
+[01:07:47] Answering machine (recording):  
 It's four. Wednesday, eight, twelve a.m.
 
 [01:07:54] Art Bell:  
