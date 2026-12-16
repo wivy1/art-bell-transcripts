@@ -1065,7 +1065,13 @@ Absolutely. You can email me at jpw. Those are my initials. Joshua P. Warren is 
 All right, international line, you are on the air with Joshua P. Warren. Hello,
 
 [02:31:44] Caller 21 (Jason):  
-Hello, hello there, Jason from Canada.
+Hello.
+
+[02:31:44] Art Bell:  
+Hello there.
+
+[02:31:45] Caller 21 (Jason):  
+Jason from Canada.
 
 [02:31:46] Art Bell:  
 Okay, kind of a bad cell phone there, buddy, but give it a shot.
