@@ -1699,7 +1699,10 @@ No, I don't. I don't generally allow verse reading on
 Your own time. Read it
 
 [01:39:25] Art Bell:  
-On my own time. Okay. Kind of spooky.
+On my own time. Okay.
+
+[01:39:26] Caller 19 (Juan):  
+Kind of spooky.
 
 [01:39:27] Caller 19 (Juan):  
 Also, you're a cat lover, right?
@@ -1731,10 +1734,10 @@ Hello. It's Michael calling you from Seattle. I'm actually a Portlander, and ple
 [01:40:01] Art Bell:  
 Good.
 
-[01:40:01] Caller 20 (Michael):  
+[01:40:01] Art Bell:  
 I'm glad you're back.
 
-[01:40:02] Art Bell:  
+[01:40:02] Caller 20 (Michael):  
 Well, thank you.
 
 [01:40:04] Caller 20 (Michael):  
