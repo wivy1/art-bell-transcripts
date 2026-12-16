@@ -1819,7 +1819,7 @@ Well, if it's a general sort of thing.
 Yeah, I just want to say, vote Connor for senior class president, since I'm running, and so I just want to say that to anyone who's listening.
 
 [01:31:42] Art Bell:  
-You called me up to give a. You're running for class president. No, I called senior class president, or no, somebody else is.
+You called me up to give a plug. You're running for class president. No, I called senior class president, or no, somebody else is.
 
 [01:31:50] Caller 14 (Connor):  
 No, that's me.
