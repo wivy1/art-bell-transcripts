@@ -21,161 +21,162 @@ However, at the urging of Professor Brown, and as a matter of fact, with a show 
 
 So let us first go back to November 14th, so we might properly recall some of the things said about this university astronomer and how sure everybody was at the time that this guy was for real. Now bear in mind that myself and Whitley had only the word of Professor Brown and Prudence Calabrese to go by. We did not know the name of this university professor, nor did we know the university. Later we found out, or we were given the name, I should say, of a university, but at the time we had only the word of Professor Brown and Prudence to go by, which was quite considerable when you consider Professor Brown is a tenured professor at Emory University and heads the Farsight Institute. That was quite considerable, along with the credentials of Prudence Calabrese. So, here is a little reminder of what occurred on November 14th when everybody was together. You're going to be hearing Prudence Calabrese.
 
+[00:07:26] Art Bell (recording):  
 You have had many hours of discussion with this professor, haven't you?
 
-[00:07:30] Prudence Calabrese:  
+[00:07:30] Prudence Calabrese (recording):  
 Yes, I have.
 
-[00:07:32] Art Bell:  
+[00:07:32] Art Bell (recording):  
 How convinced is he that this is not ambiguous?
 
-[00:07:38] Prudence Calabrese:  
+[00:07:38] Prudence Calabrese (recording):  
 He is very convinced. He's completely convinced. When we first started talking with him, he thought that there was the possibility that this was some type of artificial object, but he wasn't committing himself at that point. And then apparently, he received some confirmation from other people in his field that have seen the same thing, and one particular colleague of his who has detected radio signals from this object.
 
-[00:08:12] Art Bell:  
+[00:08:12] Art Bell (recording):  
 And this this colleague has a radio telescope?
 
-[00:08:16] Prudence Calabrese:  
+[00:08:16] Prudence Calabrese (recording):  
 That's correct.
 
-[00:08:17] Art Bell:  
+[00:08:17] Art Bell (recording):  
 This is not an amateur with a radio telescope. This is a professional.
 
-[00:08:21] Prudence Calabrese:  
+[00:08:21] Prudence Calabrese (recording):  
 No, this is a professional, another PhD in astrophysics who who does all sorts of radio astronomy.
 
-[00:08:27] Art Bell:  
+[00:08:27] Art Bell (recording):  
 Prudence Calabrese is the director of planetary education at the Farsight Institute. The responsibilities as director involve presenting information on the Farsight Institute website so others can see, examine, and discuss the remote viewing research that is conducted. She has a strong graduate background in physics with emphasis in magnetics, cyclotrons, and astrophysics. She is expected to receive her doctorate in physics in May of 1997.
 
 She will be talking this morning about the efforts of the Farsight Institute to obtain verifying and to some degree corroborating evidence of the remote viewing data that was obtained by the Farsight Institute using its professional remote viewing staff regarding the anomaly apparently accompanying the comet Hale-Bopp. Prudence Calabrese is as well a remote viewer trained by the Farsight Institute. Here she is, Prudence. Welcome to the program.
 
-[00:09:27] Prudence Calabrese:  
+[00:09:27] Prudence Calabrese (recording):  
 Hi, Art. Thanks very much.
 
-[00:09:29] Art Bell:  
+[00:09:29] Art Bell (recording):  
 Let me ask you, with all of your credentials, if we've got it right so far regarding the photographs from an astronomer at one of the top ten universities here in America, and the fact that there has been what appears to be an intelligent signal received from this object is that correct?
 
-[00:09:50] Prudence Calabrese:  
+[00:09:50] Prudence Calabrese (recording):  
 Absolutely, absolutely. What we did when we first heard about a possible anomaly with the Hale-Bopp comet, because of Chuck Shramek and his photographs,
 
-[00:10:03] Art Bell:  
+[00:10:03] Art Bell (recording):  
 Yes.
 
-[00:10:05] Prudence Calabrese:  
+[00:10:05] Prudence Calabrese (recording):  
 We targeted Hale-Bopp and found out through the remote viewing sessions that there apparently was some large object as a companion to Hale-Bopp. But we didn't stop there. We decided, as we always do with any professional session at the Farsight Institute, that we need to find cooperating- corroborating evidence. And as far as a large companion to Hale-Bopp, if it's there, someone somewhere must have seen it.
 
-[00:10:33] Art Bell:  
+[00:10:33] Art Bell (recording):  
 All right, this is where it begins to get very serious, because a lot of people in the audience will say, "Okay, remote viewing. Yes, the government did it. Yes, it's very interesting, but it's still off into the land in the public's, from a lot of the public's point of view, of psychic research. Now, when you begin to talk about corroborating evidence, then you're talking about a very, very serious revelation. Tell us, please, what you can about this professor.
 
-[00:11:03] Prudence Calabrese:  
+[00:11:03] Prudence Calabrese (recording):  
 Okay, this astronomer, he's an astrophysicist actually, and he has one of just impeccable credentials. He has taught at more than one of the top ten universities in the United States in the areas of physics, astrophysics, and astronomy. Now his specialty is in planetary science, which is the formation and the life of planets and planet-like material, of which comets is included in that. So he has the ideal specialty for an expert involved in this kind of discovery.
 
-[00:11:40] Art Bell:  
+[00:11:40] Art Bell (recording):  
 So he's the right guy.
 
-[00:11:41] Prudence Calabrese:  
+[00:11:41] Prudence Calabrese (recording):  
 Exactly, and he's been involved in successful efforts to discover planets around distant solar systems. He's a real pioneer in his field. He's a very brave and courageous person to have come forward at least to us at this point with this information.
 
-[00:11:57] Art Bell:  
+[00:11:57] Art Bell (recording):  
 How did that occur? Did you go to him? Did he come to you? Can you tell us how the contact occurred?
 
-[00:12:04] Prudence Calabrese:  
+[00:12:04] Prudence Calabrese (recording):  
 What we did after we did the Hale-Bopp remote viewing sessions, we started calling around all the astrophysicists and astronomers that we had some personal contact with, and we happened to run across this particular person, and he said, well, yes, there are some observed anomalies with Hale-Bopp, although I'm not exactly sure what these anomalies mean. He said that yes, there were some anomalies, and then later that same week he called us back and said, I have some photographs that show another object traveling with this comet.
 
-[00:12:50] Art Bell:  
+[00:12:50] Art Bell (recording):  
 All right, you've got those photographs.
 
-[00:12:52] Prudence Calabrese:  
+[00:12:52] Prudence Calabrese (recording):  
 That's right.
 
-[00:12:53] Art Bell:  
+[00:12:53] Art Bell (recording):  
 Dr. Brown's got them, and I've got them.
 
-[00:12:55] Prudence Calabrese:  
+[00:12:55] Prudence Calabrese (recording):  
 That's right.
 
-[00:12:56] Art Bell:  
+[00:12:56] Art Bell (recording):  
 In front of me.
 
-[00:12:57] Prudence Calabrese:  
+[00:12:57] Prudence Calabrese (recording):  
 That's right.
 
-[00:12:57] Art Bell:  
+[00:12:57] Art Bell (recording):  
 Now, the immediate audience reaction - we've got some people who've joined since midnight.
 
-[00:13:02] Prudence Calabrese:  
+[00:13:02] Prudence Calabrese (recording):  
 Right.
 
-[00:13:02] Art Bell:  
+[00:13:02] Art Bell (recording):  
 And we're going to describe this object, but they're going to say right away, "Well, then, why the hell don't you put these these photographs up on the web so we can all see them?" And I certainly wish I could. Please tell them why we can't.
 
-[00:13:14] Prudence Calabrese:  
+[00:13:14] Prudence Calabrese (recording):  
 Now, just the nature of the telescope involved in this particular series of photographs that we have, anyone with any types of astronomical training would be able to narrow it down to a few different observatories in the country, just because of the type of image.
 
-[00:13:35] Art Bell:  
+[00:13:35] Art Bell (recording):  
 In other words, it's too good.
 
-[00:13:37] Prudence Calabrese:  
+[00:13:37] Prudence Calabrese (recording):  
 It's too good, exactly, and it would then narrow down who this particular person is.
 
-[00:13:43] Art Bell:  
+[00:13:43] Art Bell (recording):  
 All right. Why does this person not yet wish to be known?
 
-[00:13:51] Prudence Calabrese:  
+[00:13:51] Prudence Calabrese (recording):  
 Well, he, as he conveyed to us, he is wanting to get as much data as possible, and he wants to have a completely irrefutable analysis before he comes forward to the public. He is concerned that if he comes forward at this point with these photographs and some other evidence that he has, that it won't be enough, and that he'll just be besieged, and his his whole career will be in turmoil, as as well as he kind of fears for the safety of his family and himself.
 
-[00:14:26] Art Bell:  
+[00:14:26] Art Bell (recording):  
 Of course.
 
-[00:14:27] Prudence Calabrese:  
+[00:14:27] Prudence Calabrese (recording):  
 So he wants to take some time and make sure he has everything lined up before he comes forward.
 
-[00:14:34] Art Bell:  
+[00:14:34] Art Bell (recording):  
 What are the moral imperatives? This is very serious information, Prudence, and what are the moral imperatives? Is this man's reputation more important than getting this out right away? I've got the photographs. You've got them. Professor Brown has got them. Just about everybody's got them, right? And and we're not releasing them, so we really need to address that. Where are the moral imperatives?
 
-[00:14:58] Prudence Calabrese:  
+[00:14:58] Prudence Calabrese (recording):  
 Well, it's always a tough call to make, and it's something that journalists, for example, have to do all the time because they have all sorts of sources that that are secret that they do not disclose because of what could potentially happen to the source. But sometimes a journalist will come up with a piece of information from a source that he or she doesn't want to disclose, and they feel that this information is so important that they need to put it out there right away.
 
-[00:15:29] Art Bell:  
+[00:15:29] Art Bell (recording):  
 No matter what, if within a reasonable time there is not a news conference, would you release these photos?
 
-[00:15:38] Prudence Calabrese:  
+[00:15:38] Prudence Calabrese (recording):  
 We have given this astronomer our word that we would not release the photos at this time. We will be in contact with him after this show, and we'll we'll check his reaction to all this and to see what kind of decisions he's come to, and then I guess we'll reevaluate.
 
-[00:15:58] Art Bell:  
+[00:15:58] Art Bell (recording):  
 Is there any possibility that this astronomer at this major university has made a mistake and it is a star?
 
-[00:16:09] Prudence Calabrese:  
+[00:16:09] Prudence Calabrese (recording):  
 It is just not possible. This object is is too large. If you look at the photographs, there are several large stars in the immediate vicinity.
 
-[00:16:19] Art Bell:  
+[00:16:19] Art Bell (recording):  
 Yes.
 
-[00:16:19] Prudence Calabrese:  
+[00:16:19] Prudence Calabrese (recording):  
 And those are all accounted for. If you look at any star catalog, star chart, star chart program, computer program, those bright stars would show up, but where this large object is, there just is no star of any magnitude that would even approach showing such a large luminous object.
 
-[00:16:40] Art Bell:  
+[00:16:40] Art Bell (recording):  
 All right, and so the audience understands it is not a single photograph. This man has taken how many over over many many hours in this particular series?
 
-[00:16:50] Prudence Calabrese:  
+[00:16:50] Prudence Calabrese (recording):  
 In this particular series, probably most. I don't know how many he's taken total. We have we have five clear shots, but I know that there were much more. Probably a couple hundred would be my guess.
 
-[00:17:05] Art Bell:  
+[00:17:05] Art Bell (recording):  
 A couple of hundred.
 
-[00:17:06] Prudence Calabrese:  
+[00:17:06] Prudence Calabrese (recording):  
 Right.
 
-[00:17:06] Art Bell:  
+[00:17:06] Art Bell (recording):  
 All right. You have had many hours of discussion with this professor, haven't you?
 
-[00:17:11] Prudence Calabrese:  
+[00:17:11] Prudence Calabrese (recording):  
 Yes, I have.
 
-[00:17:12] Art Bell:  
+[00:17:12] Art Bell (recording):  
 How convinced is he that this is not ambiguous?
 
-[00:17:18] Prudence Calabrese:  
+[00:17:18] Prudence Calabrese (recording):  
 He is very convinced. He's completely convinced.
 
 [00:17:22] Art Bell:  
