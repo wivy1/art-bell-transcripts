@@ -1046,7 +1046,7 @@ Oh, absolutely!
 Really?
 
 [01:51:09] Michael Drosnin:  
-First, he tried to bribe Lyndon Johnson to stop the bomb tests in Nevada. And here's how he put it to his aide: "I want you to try to determine who is the real, honest-to-God bad man at the White House, and please don't be frightened away by the enormity of the thought. I have done this kind of business with the president before."
+First, he tried to bribe Lyndon Johnson to stop the bomb tests in Nevada. And here's how he put it to his aide: "I want you to try to determine who is the real, honest-to-God bagman at the White House, and please don't be frightened away by the enormity of the thought. I have done this kind of business with the president before."
 
 [01:51:46] Art Bell:  
 Oh my God!
@@ -1466,7 +1466,7 @@ There is no record of anyone turning down his money. Let me put it that way.
 Did researching all of this in the end make you cynical? And if it didn't, how could it not? About I don't know about human beings. If everybody
 
 [02:07:52] Michael Drosnin:  
-Not about human beings, it made me certainly more cynical about the true nature of power in America. It made me- Howard, in his own way, revealed it by writing memos expressing himself so bluntly, of course he thought they would remain forever secret. But who else would say, "I want you to find the real, honest to God, bad man at the White House." I mean, no one else puts it that way, even if it's their goal. And I assure you, it is the goal of many wealthy.
+Not about human beings, it made me certainly more cynical about the true nature of power in America. It made me- Howard, in his own way, revealed it by writing memos expressing himself so bluntly, of course he thought they would remain forever secret. But who else would say, "I want you to find the real, honest to God, bagman at the White House." I mean, no one else puts it that way, even if it's their goal. And I assure you, it is the goal of many wealthy.
 
 [02:08:33] Art Bell:  
 It's as blunt as it gets.
