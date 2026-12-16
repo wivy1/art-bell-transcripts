@@ -1709,7 +1709,7 @@ Could not make out exactly what it looked like, except I saw he had a very he ha
 Lincoln?
 
 [01:51:07] James Van Praagh:  
-As in Abe Lincoln. I'm that Virgo mindset, skeptical. Come on, prove it. Prove it. Even me, of all people, which is very healthy, I think, with my work. And I said, "Prove it's you." He goes, "It is me. I'm here to tell you, you are going to continue helping to raise the consciousness of this planet." And this is back about way before September 11th. And I said, "Why me?" And he said, "You are going to be reaching many people." I said, "Prove it's you." And then I said to him, "Tomorrow is Monday. If you can, if I see any reference to Lincoln, I'll know it's really you." The next Monday morning, my editor sent me a part of my book, which is actually Heaven Earth List Book. The last part is a question and answers.
+As in Abe Lincoln. I'm that Virgo mindset, skeptical. Come on, prove it. Prove it. Even me, of all people, which is very healthy, I think, with my work. And I said, "Prove it's you." He goes, "It is me. I'm here to tell you, you are going to continue helping to raise the consciousness of this planet." And this is back about way before September 11th. And I said, "Why me?" And he said, "You are going to be reaching many people." I said, "Prove it's you." And then I said to him, "Tomorrow is Monday. If you can, if I see any reference to Lincoln, I'll know it's really you." The next Monday morning, my editor sent me a part of my book, which is actually *Heaven and Earth*, with this book. The last part is a question and answers.
 
 [01:51:47] Art Bell:  
 Yes.
