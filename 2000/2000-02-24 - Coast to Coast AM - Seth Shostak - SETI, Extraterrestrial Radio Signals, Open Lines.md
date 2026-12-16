@@ -2189,7 +2189,7 @@ Yeah. Yeah. That-that's ten percent of a large number is is still a large number
 It would.
 
 [02:26:56] Seth Shostak:  
-So the fact that ten percent of them are not explained, you know, you could say, " well, that that that somehow proves aliens, but I don't think it does. I think that maybe to just to be very succinct in an answer to Larry, I I personally don't think that the evidence is there that they're visiting us. But the advantage of this experiment is that we don't claim success yet. We haven't had success yet. But if we do claim success,
+So the fact that ten percent of them are not explained, you know, you could say, "Well, that that that somehow proves aliens," but I don't think it does. I think that maybe to just to be very succinct in an answer to Larry, I I personally don't think that the evidence is there that they're visiting us. But the advantage of this experiment is that we don't claim success yet. We haven't had success yet. But if we do claim success,
 
 [02:27:22] Art Bell:  
 It'll be the big one.
