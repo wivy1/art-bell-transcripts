@@ -1553,7 +1553,7 @@ Yes, and one of the things that Dan seemed to stress when I asked him was the co
 Then these two represented two possible doors, two possible futures for mankind. Is that fair?
 
 [02:22:42] Bill Hamilton:  
-They do occur. Both occur.
+They do occur. Both occur during this change post catastrophe.
 
 [02:22:45] Art Bell:  
 Both occur.
@@ -1564,8 +1564,6 @@ Ah,
 [02:22:47] Art Bell:  
 So that
 
-[02:22:47] Bill Hamilton:  
-During this change post catastrophe.
 
 [02:22:51] Art Bell:  
 Okay, so that tells us something then about the nature of time itself.
