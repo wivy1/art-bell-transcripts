@@ -1169,7 +1169,7 @@ And it's read by scientists.
 I understand. How? That's why I ask. How was that greeted? Was I mean? Was there great excitement? My God, they are here, or what?
 
 [02:02:27] Adair Butchins:  
-No, I don't think everybody just read it and said, " Oh, how interesting." And that was about it.
+No, I don't think. Everybody just read it and said, "Oh, how interesting." And that was about it.
 
 [02:02:33] Adair Butchins:  
 The paper investigates the different probabilities of the nature of this object.
