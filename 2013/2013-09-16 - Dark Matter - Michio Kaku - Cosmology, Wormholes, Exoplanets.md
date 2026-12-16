@@ -1490,10 +1490,10 @@ Hello, Art. How are you doing?
 Very well, sir. How are you?
 
 [02:56:47] Caller 9:  
-Well, I'm doing great. I'm thrilled to hear your voice on the air again, Art. Thank you.
+Well, I'm doing great. I'm thrilled to hear your voice on the air again, Art.
 
 [02:56:52] Art Bell:  
-Where are you, by the way?
+Thank you. Where are you, by the way?
 
 [02:56:53] Caller 9:  
 I am on the campus of the University of Delaware.
@@ -1613,10 +1613,10 @@ When I press the button, is there a little noise that is made so you know you're
 Yes, there is. It's a little. It's a little static.
 
 [03:06:28] Art Bell:  
-A little static. Yeah, it's like
+A little static.
 
 [03:06:29] Caller 12:  
-A little static and a ping, kind of, and you know you're on.
+Yeah, it's like a little static and a ping, kind of, and you know you're on.
 
 [03:06:33] Art Bell:  
 Static and a ping. Okay, that's what people can look for. Thank you. Right.
@@ -1976,13 +1976,13 @@ Hi, this is John calling from New York, Long Island, New York.
 Hey, John, how you doing?
 
 [03:23:24] Caller 20 (John):  
-How you doing, sir? I'm actually a first time listener. Okay,
+How you doing, sir? I'm actually a first time listener.
 
 [03:23:30] Art Bell:  
-That's okay because I'm almost like a first time host. Not
+Okay, that's okay because I'm almost like a first time host. Not quite.
 
 [03:23:32] Caller 20 (John):  
-Quite. Now your reputation precedes you. You're well known. A little bit. I did have a question for the professor earlier because both the gentleman was speaking about the lull in solar activity.
+Now your reputation precedes you. You're well known. A little bit. I did have a question for the professor earlier because both the gentleman was speaking about the lull in solar activity.
 
 [03:23:48] Art Bell:  
 Oh, I was. Well, I was complaining about it. To be honest, a lull is putting it mildly. You know, we've almost got a spotless sun up there. It's not entirely true. There's maybe two little tiny spots, and I think the solar flux index is like ninety-five or six or something awful like that.
