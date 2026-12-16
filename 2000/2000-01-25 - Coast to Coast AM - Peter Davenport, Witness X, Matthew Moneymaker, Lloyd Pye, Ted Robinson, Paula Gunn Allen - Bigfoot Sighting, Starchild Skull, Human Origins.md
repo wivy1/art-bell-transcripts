@@ -1052,10 +1052,16 @@ The teeth, the baby teeth, and because the suturing of the head was very good an
 Okay. Next thing is you would obviously attempt to do some sort of genetic testing,
 
 [01:16:02] Lloyd Pye:  
-Right? Well, this is where the rubber meets the road in something like this. We we have to have genetic testing now. You can you could make a tremendous case for this thing being not entirely human just off the physical deformities or the physical formations that it has. Was there recoverable genetic material? There there was indeed, but it was not to the degree that we had hoped for. We tested for there are two kinds of testing at the genetic level. There is forensic and there is diagnostic. Now forensic is very broad, very general, and much cheaper than is diagnostic. Diagnostic forensic is a look through a mic. Excuse me, a magnifying glass. Diagnostic is a look through a microscope, much more expensive, much more detailed. So we, because we have had a terrible time. I personally, I take this as my personal fault. I have been a terrible fundraiser for this. I have not done well at that, and so I did not get the money that we needed to do the diagnostic testing. So how much money
+Right? Well, this is where the rubber meets the road in something like this. We we have to have genetic testing now. You can you could make a tremendous case for this thing being not entirely human just off the physical deformities or the physical formations that it has.
+
+[01:16:20] Art Bell:  
+Was there recoverable genetic material?
+
+[01:16:24] Lloyd Pye:  
+There there was indeed, but it was not to the degree that we had hoped for. We tested for there are two kinds of testing at the genetic level. There is forensic and there is diagnostic. Now forensic is very broad, very general, and much cheaper than is diagnostic. Diagnostic forensic is a look through a mic. Excuse me, a magnifying glass. Diagnostic is a look through a microscope, much more expensive, much more detailed. So we, because we have had a terrible time. I personally, I take this as my personal fault. I have been a terrible fundraiser for this. I have not done well at that, and so I did not get the money that we needed to do the diagnostic testing.
 
 [01:17:08] Art Bell:  
-Do you need to do that?
+So how much money do you need to do that?
 
 [01:17:10] Lloyd Pye:  
 Well, to do the diagnostic, it would be in the range of twenty thousand dollars, probably to to do it right and to do it at the kind of lab level that we would need
