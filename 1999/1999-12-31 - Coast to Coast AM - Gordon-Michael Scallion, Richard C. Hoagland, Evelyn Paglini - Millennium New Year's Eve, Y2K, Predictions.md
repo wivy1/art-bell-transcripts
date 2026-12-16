@@ -5258,7 +5258,13 @@ Okay. First of
 All,
 
 [05:50:23] Caller 49:  
-I've got to tell you of some kind of freaky thing that happened here in Portland, Maine. White whales came into the harbor, and that's the first time in like. Are you saying this occurred when? This occurred the day before the time, time changeover to the new millennium. Really? White whales came into the harbor, and just at that same time, the whole street, this is towards the waterfront in Portland, Maine, dogs were Oh, that's really odd. That's yeah, that is strange. Something about your type of music that you listen to, and perhaps I'll talk to you off the air about it. You know, if we can go on hold or something. And I have a gentleman that's up here that's like the Bob Crane, only he's in music. He's been a disc jockey, and I won't mention his name or anything, but he can get you anything, either on vinyl or on. Oh,
+I've got to tell you of some kind of freaky thing that happened here in Portland, Maine. White whales came into the harbor, and that's the first time in like. Are you saying this occurred when? This occurred the day before the time, time changeover to the new millennium. Really? White whales came into the harbor, and just at that same time, the whole street, this is towards the waterfront in Portland, Maine, dogs were barking.
+
+[05:51:01] Art Bell:  
+Oh, that's really odd.
+
+[05:51:03] Caller 49:  
+That's yeah, that is strange. Something about your type of music that you listen to, and perhaps I'll talk to you off the air about it. You know, if we can go on hold or something. And I have a gentleman that's up here that's like the Bob Crane, only he's in music. He's been a disc jockey, and I won't mention his name or anything, but he can get you anything, either on vinyl or on. Oh,
 
 [05:51:36] Art Bell:  
 Listen! I have sources. You wouldn't believe that. Okay, I'm fixed up there.
