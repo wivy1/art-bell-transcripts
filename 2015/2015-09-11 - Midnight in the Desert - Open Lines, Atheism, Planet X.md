@@ -849,7 +849,7 @@ My name's Cody.
 Cody.
 
 [00:44:24] Caller 9:  
-Cody. Cody. You haven't addressed my my my question. If there's flooding underground, how do you expect to survive that?
+Cody. Cody. You haven't addressed my question. If there's flooding underground, how do you expect to survive that?
 
 [00:44:32] Caller 11 (Cody):  
 If there's flooding underground, as I've told you, I've got multiple options for survival. So if there's a flood, I've got the mountain. If there's asteroids that start pelting us, I've got a cave that I can.
