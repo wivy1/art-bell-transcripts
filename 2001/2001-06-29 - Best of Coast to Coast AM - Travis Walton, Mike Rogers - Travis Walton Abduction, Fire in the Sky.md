@@ -459,7 +459,7 @@ Ah, fairly. There, there wasn't, there wasn't a lot of people around, like in th
 And because you had been the crew chief, so in certain, they would imagine that you would act in. Who did call?
 
 [00:28:32] Mike Rogers:  
-Well, a guy who they even changed his name in the movie. His real name is Ken Peterson. In the movie, they called him something else. I don't remember right now whether it was.
+Well, a guy who they even changed his name in the movie. His real name is Ken Peterson. In the movie, they called him something else. I don't remember right now what it was.
 
 [00:28:42] Art Bell:  
 Had you had you guys made a decision, all of you, that you would call? I mean, you knew.
@@ -528,10 +528,10 @@ Oh,
 In reality, this stick to it is you know. Let's not have contention among us here, even though we have differences of opinion of what we should do and what we should say to the authorities. It was like, you know, Ken says I'm gonna I'm gonna call him, and I'm gonna tell him the whole truth here, and and I hope you guys don't don't you know, try to act differently because this is what we need to do. We need to tell the complete whole truth about this thing and just let the chips fall where where they may.
 
 [00:31:59] Art Bell:  
-Well, you had to know one of the places places those chips were gonna fall was in the murder column. In other words, they were gonna suspect this because of the nature of the story. Well, no way, not
+Well, you had to know one of the places places those chips were gonna fall was in the murder column. In other words, they were gonna suspect this because of the nature of the story. There was no way not to.
 
 [00:32:09] Mike Rogers:  
-The time. We you know I I really didn't have that in mind because we did not know what happened to Travis exactly, we had our own feelings about it, but we certainly didn't know that he was going to be gone, or you know, especially for as long as he was. I there was no way I could foresee the future at that point, and I wasn't concerned at that point with with the way it eventually turned out, the accusations of murder and everything. To me, it was just we shouldn't tell them the whole thing right now because they'd never believe it. I felt that they wouldn't even come and search for him if we told them about the U.F.O.
+At the time. We you know I I really didn't have that in mind because we did not know what happened to Travis exactly, we had our own feelings about it, but we certainly didn't know that he was going to be gone, or you know, especially for as long as he was. I there was no way I could foresee the future at that point, and I wasn't concerned at that point with with the way it eventually turned out, the accusations of murder and everything. To me, it was just we shouldn't tell them the whole thing right now because they'd never believe it. I felt that they wouldn't even come and search for him if we told them about the U.F.O.
 
 [00:32:45] Art Bell:  
 I know. I'm curious, Travis. I don't mean to leave you out, but this is the part where you're left out, Travis. When you hear all this now, you know about all that went on and what they thought and what they did. I know that after the whole thing, you felt, according to the movie, some some resentment that Mike and company didn't come, didn't stay there and and try to get you. That they took off. When you hear all of this now, from Mike and others, what goes through your mind? I mean, do you suddenly understand, or do you still feel any resentment?
@@ -2791,7 +2791,7 @@ And I have to say, well, I don't know what that would be, Mike, because you know
 [03:02:50] Mike Rogers:  
 Back in in the in the thickets where the trees had actually been thinned. That's another thing. See, if if this was natural in any way, it would either either occur because of the logging, which means that it would the growth rings would be wider for three to four years prior to 1975 when that logging actually occurred. Not in 1975.
 
-You know, but they were never thin. These trees in this opening were never thin. There, you know, there's no there was no stumps there to show that anything had been cut from away from it. There's no way that that they could have gotten any extra water drain off from the areas that were thin because these trees were almost exactly on top of the ridge, and there's just no explanation for it.
+You know, but they were never thinned. These trees in this opening were never thinned. There, you know, there's no there was no stumps there to show that anything had been cut from away from it. There's no way that that they could have gotten any extra water drain off from the areas that were thinned because these trees were almost exactly on top of the ridge, and there's just no explanation for it.
 
 [03:03:25] Travis Walton:  
 And you go out into the surrounding areas and take other trees, and they don't show this.
