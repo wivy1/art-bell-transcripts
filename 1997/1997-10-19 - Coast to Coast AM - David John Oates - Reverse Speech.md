@@ -299,12 +299,12 @@ She was under pressure. The royal family was under pressure to show that they ca
 Correct. Exactly. Right.
 
 [00:11:58] Queen Elizabeth II (recording):  
-We have all been trying in our different ways to cope. It is not easy to express the sense of loss, since the initial shock is often succeeded by a mixture of other feelings.
+We have all been trying in our different ways to cope. It is not easy to express a sense of loss, since the initial shock is often succeeded by a mixture of other feelings.
 
 [00:12:11] David John Oates:  
 A very strange reversal to start off with. It says she needs this.
 
-[00:12:15] Queen Elizabeth II (recording):  
+[00:12:15] Queen Elizabeth II (reversed recording):  
 Needs this. Needs this.
 
 [00:12:18] Art Bell:  
@@ -367,7 +367,7 @@ I, for one, believe there are lessons to be drawn from her life and from the ext
 [00:14:05] David John Oates:  
 And she says in reverse, "Sell her, feel it now."
 
-[00:14:10] Queen Elizabeth II (recording):  
+[00:14:10] Queen Elizabeth II (reversed recording):  
 Sell her, feel it now. Sell her, feel it now.
 
 [00:14:15] David John Oates:  
