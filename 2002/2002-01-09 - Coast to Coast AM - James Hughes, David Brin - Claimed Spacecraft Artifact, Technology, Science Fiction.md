@@ -2173,7 +2173,7 @@ All right. See if you can find any guns. There are no guns. Humans are just usin
 Hold it right there, David Brin is my guest. I'm Art Bell. This, of course, is Coast to Coast AM, raging through the nighttime, racing with the shadows.
 
 [02:13:39] Unknown Speaker 3:  
-New York Radio 630 WPRO Providence. Southern New England depends on
+News Talk Radio 630 WPRO Providence. Southern New England depends on
 
 [02:13:59] Unknown Speaker 4:  
 WPRO's exclusive AccuWeather forecast. Partly cloudy overnight, low 34. Thursday, breezy and mild with clouds and sunshine, high 52. Thursday night, mostly cloudy, low 34. Friday, cloudy to partly sunny and cooler, high high forty four. With WPRO's exclusive AccuWeather, I'm Reggie Luff.
