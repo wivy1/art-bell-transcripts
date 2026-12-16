@@ -1169,7 +1169,7 @@ I wonder if a creature like this would have enough intelligence, for example, to
 I mean, we yeah, we. I mean, we don't know anything about these beings or creatures, whatever you want to call them. I mean, they could, they could definitely sense things, for all we know.
 
 [01:34:55] Art Bell:  
-All right. Well, let me ask you this: you you've been listening to her now, what for an hour and a half, something like that, a couple hours. You know, is it something you're buying into, or do you think she's got some reason to be hoaxing this, or what do you feel?
+All right. Well, let me ask you this: you've been listening to her now, what for an hour and a half, something like that, a couple hours. You know, is it something you're buying into, or do you think she's got some reason to be hoaxing this, or what do you feel?
 
 [01:35:08] Caller 9 (Tom):  
 No, I absolutely believe her. I think she sounds extremely convincing. She she definitely believes what she's talking about, you know, whatever it is she's experiencing. I don't know if she knows for sure, you know, the definite if it's a bigfoot or not. I mean, it sounds like it could be, but I'm I definitely believe that she believes that this is happening. And be honest with you, out of all the bigfoot things I've heard on these shows, she sounds more convincing than some of the professionals that come on.
@@ -1256,7 +1256,7 @@ Yeah, I, you know, probably would have been a skeptic until about two months ago
 Okay, so you believe the story?
 
 [01:42:28] Caller 10 (Mike):  
-Oh, absolutely, absolutely. I would have been a skeptic until you know. I always enjoyed Bigfoot stories as a kid, but I never really held much credence to them. And after seeing a creature like that for real in the wild, there's no doubt. There's there's something out there. I don't know what it was. It it it looked like a primate, and I described it to you know my friends as more of an ape, and it ran on all fours. But you know it was definitely colored the same way and had the same long hair as in the picture, just you know the short hair on its rear end.
+Oh, absolutely, absolutely. I would have been a skeptic until you know. I always enjoyed Bigfoot stories as a kid, but I never really held much credence to them. And after seeing a creature like that for real in the wild, there's no doubt. There's there's something out there. I don't know what it was. It looked like a primate, and I described it to you know my friends as more of an ape, and it ran on all fours. But you know it was definitely colored the same way and had the same long hair as in the picture, just you know the short hair on its rear end.
 
 [01:43:05] Art Bell:  
 Okay. Thank you. I understand my producer has sent over to the website and now is posted not footprint pictures, but pictures of scat and living area, which is now on her guest page. So if you want to take a look at that, feel free, please. Let's try Brad on Skype. Hi, Brad.
