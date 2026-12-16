@@ -406,28 +406,28 @@ All right, I'm going to play a little bit of audio. But when the audio that I'm 
 [00:38:20] Elaine (recording):  
 Sierra, something's out here.
 
-[00:38:21] Unknown Speaker 2:  
+[00:38:21] Unknown Speaker 2 (recording):  
 I know. Oh God, get the camera. I got it. John,
 
-[00:38:31] Unknown Speaker 4:  
+[00:38:31] Unknown Speaker 4 (recording):  
 There's
 
-[00:38:32] Unknown Speaker 2:  
+[00:38:32] Unknown Speaker 2 (recording):  
 Something.
 
-[00:38:32] Unknown Speaker 4:  
+[00:38:32] Unknown Speaker 4 (recording):  
 Someone's alive. There's
 
-[00:38:33] Unknown Speaker 5:  
+[00:38:33] Unknown Speaker 5 (recording):  
 Something
 
-[00:38:33] Unknown Speaker 2:  
+[00:38:33] Unknown Speaker 2 (recording):  
 Out here. Oh God, listen.
 
-[00:38:37] Unknown Speaker 6:  
+[00:38:37] Unknown Speaker 6 (recording):  
 It's a Bigfoot out in my front yard. Ah. Oh my God. Oh, oh my God,
 
-[00:38:53] Unknown Speaker 2:  
+[00:38:53] Unknown Speaker 2 (recording):  
 It's scary. I got the green
 
 [00:38:59] Art Bell:  
@@ -1423,19 +1423,19 @@ So more people than not appeared be believing you, Elaine, and and I do too. Not
 [01:53:14] Elaine (recording):  
 Oh, Sierra, something's out here.
 
-[01:53:14] Unknown Speaker 3:  
+[01:53:14] Unknown Speaker 3 (recording):  
 I know.
 
-[01:53:29] Unknown Speaker 11:  
+[01:53:29] Unknown Speaker 11 (recording):  
 Oh
 
-[01:53:35] Unknown Speaker 8:  
+[01:53:35] Unknown Speaker 8 (recording):  
 God. Get the camera. I got it. John, something's alive. Oh
 
-[01:53:37] Unknown Speaker 12:  
+[01:53:37] Unknown Speaker 12 (recording):  
 God. Listen. It's
 
-[01:53:37] Unknown Speaker 11:  
+[01:53:37] Unknown Speaker 11 (recording):  
 A bigfoot out in my front yard. Ah. Oh my God. Oh, oh my
 
 [01:54:03] Art Bell:  
