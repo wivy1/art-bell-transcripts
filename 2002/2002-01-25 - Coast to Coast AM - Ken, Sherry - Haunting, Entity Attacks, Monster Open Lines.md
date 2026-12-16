@@ -1493,28 +1493,19 @@ I know the advisability of bringing. into the modern world an ancient animal tha
 Well,
 
 [01:22:37] Art Bell:  
-I don't know about.
+I don't know about that.
 
 [01:22:38] Caller 2 (Chuck):  
 Well, these mammoths, these mammoths were here yesterday. I mean, it was such a short period of time ago.
 
-[01:22:44] Art Bell:  
-Well, there
-
-[01:22:44] Unknown Speaker 13:  
-Are
-
 [01:22:44] Caller 2 (Chuck):  
-Legends of them. They were it's just
+Well, there are legends of them. It's just-
 
 [01:22:46] Art Bell:  
-Like fine yesterday.
-
-[01:22:48] Caller 2 (Chuck):  
-Well,
+They were fine yesterday.
 
 [01:22:48] Art Bell:  
-In years.
+Well, in years.
 
 [01:22:49] Caller 2 (Chuck):  
 Well, the the the paleontologists say twenty thousand years.
@@ -1534,7 +1525,7 @@ Wrong? Well, it could. It very well could. And you know, I believe that the reas
 [01:24:10] Art Bell:  
 Up. Still, doesn't it slightly give you the heebie-jeebies?
 
-[01:24:13] Unknown Speaker 14:  
+[01:24:13] Unknown Speaker 13:  
 It
 
 [01:24:14] Caller 2 (Chuck):  
@@ -1722,7 +1713,7 @@ Planetary lightning bolts and a tremendous electrical storm. Don't you got a hun
 [01:33:55] Art Bell:  
 Yes, there I do. Yes. Ooh, ooh, smoking. I will say great, just great. Planetary lightning bolts.
 
-[01:34:04] Unknown Speaker 15:  
+[01:34:04] Unknown Speaker 14:  
 Yeah,
 
 [01:34:04] Caller 4 (Dan):  
@@ -1803,7 +1794,7 @@ I went to college there for a whole semester there. I see. In in Mesa, and we ha
 [01:37:13] Art Bell:  
 Oh yes,
 
-[01:37:13] Unknown Speaker 16:  
+[01:37:13] Unknown Speaker 15:  
 Really cool,
 
 [01:37:14] Caller 5 (Jason):  
@@ -1899,7 +1890,7 @@ John, you've got a psychic vampire. You've got a witch, and that's a pretty smal
 [01:40:52] Caller 6 (Cat):  
 San Francisco area, you've got a lot of people.
 
-[01:40:54] Unknown Speaker 17:  
+[01:40:54] Unknown Speaker 16:  
 Well,
 
 [01:40:55] Art Bell:  
@@ -1917,7 +1908,7 @@ Apparently was attempting to deal with it, and apparently, well, hey, the other 
 [01:41:20] Art Bell:  
 You keep calling them your flock. Well, so she was virtually feeding on your flock.
 
-[01:41:26] Unknown Speaker 18:  
+[01:41:26] Unknown Speaker 17:  
 This
 
 [01:41:26] Caller 6 (Cat):  
@@ -2509,7 +2500,7 @@ Oh, that song has knocked me out since I've heard it again. Yes. By the way, be 
 [02:15:01] Caller 12 (Dave):  
 It's about thirty feet away. Is it?
 
-[02:15:03] Unknown Speaker 19:  
+[02:15:03] Unknown Speaker 18:  
 I
 
 [02:15:04] Art Bell:  
@@ -2521,7 +2512,7 @@ This better?
 [02:15:05] Art Bell:  
 No, don't do that.
 
-[02:15:07] Unknown Speaker 20:  
+[02:15:07] Unknown Speaker 19:  
 Okay,
 
 [02:15:07] Caller 12 (Dave):  
@@ -2796,7 +2787,7 @@ Of belief. Yeah, no, I
 [02:28:27] Art Bell:  
 Understand.
 
-[02:28:27] Unknown Speaker 21:  
+[02:28:27] Unknown Speaker 20:  
 You know,
 
 [02:28:28] Caller 13 (Shane):  
@@ -3181,7 +3172,7 @@ Well, my father's Native American, and we had polk fish every year until I was l
 [02:49:29] Art Bell:  
 Fish that
 
-[02:49:30] Unknown Speaker 22:  
+[02:49:30] Unknown Speaker 21:  
 Has
 
 [02:49:34] Caller 19:  
