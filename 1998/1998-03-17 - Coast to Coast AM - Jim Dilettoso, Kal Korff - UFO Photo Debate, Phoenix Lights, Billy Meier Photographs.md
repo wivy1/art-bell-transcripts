@@ -506,7 +506,7 @@ Okay, Art, let me tell you what Malin said, and he's quoted in the book.
 Have you talked to him?
 
 [00:46:46] Kal Korff:  
-Yes, a long time ago. It says here, and this is also in Light Years, by the way, so you might want to quote Light Years more accurately. Okay. It says here, the quote: the important thing would have been to have the original film. Without the very detailed information about the originals, there's almost nothing you can say. Then I, then according to Malin, he had requested from you, Jim, quote the stuff that actually went through the camera.
+Yes, a long time ago. It says here, and this is also in Light Years, by the way, so you might want to quote Light Years more accurately. Okay. It says here, the quote: "The important thing would have been to have the original film. Without the very detailed information about the originals, there's almost nothing you can say." Then I, then according to Malin, he had requested from you, Jim, quote, "the stuff that actually went through the camera."
 
 [00:47:12] Jim Dilettoso:  
 I don't own that, but Kal, you found hoax. You found it to be a hoax on the same thing that Dr. Malin could find no evidence of a hoax.
