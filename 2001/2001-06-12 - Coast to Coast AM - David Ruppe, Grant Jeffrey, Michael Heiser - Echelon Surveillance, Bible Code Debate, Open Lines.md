@@ -2287,7 +2287,7 @@ Hi.
 Hi.
 
 [04:14:12] Caller 15:  
-Is it? I'm now on the
+Is it? I'm now on the air?
 
 [04:14:15] Art Bell:  
 In all likelihood.
