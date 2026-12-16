@@ -160,7 +160,7 @@ Well, he was the leading figure in parapsychology in that era, I don't know, abo
 Oh yes, I'm familiar with that.
 
 [00:16:51] Robert Monroe:  
-Yeah. Anyway, so I left, and as I was going out the door, this research assistant, Dr. Lyons, opening the door to get me out, says, " Mr. Monroe," I says, " What?" He says, " Don't worry about it." I says, " What? Why?" He says, " I do it too." That was the first person I ever heard who had ever done anything like And then, following up that, mind you, now the fear had faded away, and was trying to do something about it. It was another question.
+Yeah. Anyway, so I left, and as I was going out the door, this research assistant, Dr. Lyons, opening the door to get me out, says, " Mr. Monroe," I says, " What?" He says, " Don't worry about it." I says, " What? Why?" He says, " I do it too." That was the first person I ever heard who had ever done anything like it. And then, following up that, mind you, now the fear had faded away, and I was trying to do something about it. It was another question.
 
 So I had another friend, a psychologist, named Foster Bradshaw, and I finally got the courage to talk to him about it. And he says, " Oh, that's nothing new." I says, " Well, I'm glad to hear that." He says, " There's a very easy way to handle it." I says, " What do you mean?" He says, " It's all you go over to India, that's it, and live with a in a ashram with a guru for about some time, and he'll tell you all to get it all fixed up in your mind."
 
@@ -168,7 +168,7 @@ So I had another friend, a psychologist, named Foster Bradshaw, and I finally go
 Uh huh.
 
 [00:17:56] Robert Monroe:  
-And I said, well, thinking about my business and my home and my wife and two children, and I said, "Well, how long would this take?" He says, " Well, that's not important. How long it takes was how long you think it'd take." He says, " Well, oh, maybe ten to fifteen to twenty years." And I had my usual run with him, and I said, " Well, Brad, what would you do?" Knowing that he has a wife who had two grand pianos, and that's why his industrial psychologist in New York maintains things like that. I says, " What would you do, Brad?" He looks at me with this lofty, all lofty smile and says, " It's not my problem. It's yours."
+And I said, well, thinking about my business and my home and my wife and two children, and I said, "Well, how long would this take?" He says, "Well, that's not important how long it takes." Well, I says, "How long do you think it would take?" He says, " Well, oh, maybe ten to fifteen to twenty years." And I had my usual run with him, and I said, " Well, Brad, what would you do?" Knowing that he has a wife who had two grand pianos, and that's why his industrial psychologist in New York maintains things like that. I says, " What would you do, Brad?" He looks at me with this lofty, all lofty smile and says, " It's not my problem. It's yours."
 
 [00:18:42] Art Bell:  
 Yeah, nice answer. How much experimentation had you begun to do with this? In other words, once you realized it wasn't going to kill you, as you continued to have these experiences, what did you try to do?
@@ -1189,7 +1189,7 @@ Absolutely, I think that's the point is that it's a terrible thing to fear it th
 Mr. Monroe, will we ever come to a full understanding of the process of life and process of death? Will we? Are we ever meant to know? Do you think?
 
 [01:31:26] Robert Monroe:  
-Absolutely. The point is, you see, you are growing a new personality, and there is this discriminated circuit that holds all this back, till your personality, your intellect, your intelligence self develops. And once that develops, then fine, it's all open. It's absurdly easy. That's what your Dreamland is, don't you say?
+Absolutely. The point is, you see, you are growing a new personality, and there is this discriminator circuit that holds all this back, till your personality, your intellect, your intelligence self develops. And once that develops, then fine, it's all open. It's absurdly easy. That's what your Dreamland is, don't you say?
 
 [01:31:50] Art Bell:  
 Yes, sir, I do.
