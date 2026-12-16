@@ -224,7 +224,7 @@ I do because I fielded so many of the responses that came in after that. Yeah, s
 Is going on?" Yeah. Well, the way you bury a signal is to mix it in with noise. A signal is only a signal if you recognize it is a signal. If you're communicating in code, that's why codes exist. Art during World War II, in an effort to foil the Japanese, the U.S. government, the army hired Navajo code talkers. Right. And because Navajo is not exactly a household language in Japan, our codes, unlike the Japanese code and unlike the Enigma code of the Germans, remained unbroken throughout the war.
 
 [00:29:04] Art Bell:  
-By the way, Richard, we are now on KTNN. It's a radio station in Window Rock, Arizona, of fifty thousand watts on watts on six sixty right, right. It's right in the middle of the Navajo capital, and
+By the way, Richard, we are now on KTNN. It's a radio station in Window Rock, Arizona, of 50,000 watts on 660. Right, right. It's right in the middle of the Navajo capital, and
 
 [00:29:24] Richard C. Hoagland:  
 Just east of the Barringer Crater.
