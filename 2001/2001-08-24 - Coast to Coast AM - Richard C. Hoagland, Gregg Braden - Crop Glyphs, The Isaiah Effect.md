@@ -197,7 +197,7 @@ Well, they achieved it by knowing what they're doing. This is a sophisticated te
 Oh yeah. By the way, we there wasn't very good news. Yeah, we'll get to that. We'll get to that. All right.
 
 [00:09:52] Richard C. Hoagland:  
-Anyway, so once you satisfy yourself that this is pretty damn interesting, then you go down to image number three. This is now the beginning of ground truth. These are images that came from the Crop Circle Connector. Wow. This was taken by Charles Mallet, who's one of the really nifty guys over there. Now this is looking right down the face from the forehead down toward the chin, and what do you see in the distance on the horizon at the edge of the field?
+Anyway, so once you satisfy yourself that this is pretty damn interesting, then you go down to image number three. This is now the beginning of ground truth. These are images that came from the Crop Circle Connector. Wow. This was taken by Charles Mallett, who's one of the really nifty guys over there. Now this is looking right down the face from the forehead down toward the chin, and what do you see in the distance on the horizon at the edge of the field?
 
 [00:10:16] Art Bell:  
 You see the big radio telescope.
@@ -2039,7 +2039,7 @@ Okay. The De La Warr technology. Once De La Warr passed away, it was confiscated
 Oh, it's running the same gamut as the Tesla.
 
 [02:46:50] Gregg Braden:  
-Sure. Tesla, Rife, Reich, Keeley-all these-they were all contemporaries, late 1800s, early 1900s, and the principles are based in radionics, and they have been duplicated many, many times.
+Sure. Tesla, Rife, Reich, Keely-all these-they were all contemporaries, late 1800s, early 1900s, and the principles are based in radionics, and they have been duplicated many, many times.
 
 [02:47:04] Art Bell:  
 Yeah. Well, if we could duplicate them now and apply today's technology to them, we could probably produce pictures that would scare you to death.
