@@ -815,7 +815,7 @@ Yes, yes, it would, and you know when I first began the books and giving the lec
 Right.
 
 [01:10:11] Dolores Cannon:  
-And that was scary, because I kept thinking the only way I could handle it was to step back and say it's an interesting story. If I don't get involved in the middle of it, but when it begins to come true, then it's a little closer to home. Then what do you do? You're no longer the reporter. That's objective.
+And that was scary, because I kept thinking the only way I could handle it was to step back and say it's an interesting story if I don't get involved in the middle of it. But when it begins to come true, then it's a little closer to home. Then what do you do? You're no longer the reporter. That's objective.
 
 [01:10:30] Art Bell:  
 I understand. I here's my analogy, and here's why I think that we're in for the worst of it. One of my favorite old movies, and I've used this a million times, is The High and Mighty with John Wayne. You're old enough; you remember that, right?
