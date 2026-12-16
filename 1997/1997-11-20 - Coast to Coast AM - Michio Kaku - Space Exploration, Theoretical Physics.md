@@ -710,7 +710,7 @@ It's hard to put a number, but you know, a gut feeling I would have is maybe you
 Would be possible that, in your opinion, that type zeros practically never make it to type ones without intervention?
 
 [01:15:55] Michio Kaku:  
-Well, I'm not sure about intervention. You know, in my book, Visions of I N, the last chapter talks about this transition. You know, because in the book I talk about DNA, I talk about computers, robots, artificial intelligence, and all the good things that could come out of technology.
+Well, I'm not sure about intervention. You know, in my book, *Visions*, in... the last chapter talks about this transition. You know, because in the book I talk about DNA, I talk about computers, robots, artificial intelligence, and all the good things that could come out of technology.
 
 [01:16:12] Art Bell:  
 Yes.
