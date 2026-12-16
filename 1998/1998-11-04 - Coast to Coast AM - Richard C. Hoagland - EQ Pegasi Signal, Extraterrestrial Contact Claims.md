@@ -1701,7 +1701,13 @@ And finally, I, you know, sat down and applied pen to paper, in this case you kn
 Yeah. Oh yes, absolutely. I mean, mathematicians have been emailing me saying there's a lot to this. Yes.
 
 [01:44:08] Richard C. Hoagland:  
-Okay. We are going to have to do the same thing for the Egyptian ritual NASA model, lay it out in quadruplicate with example after example after example. We have done a kind of a partial version of that in this website posting on Enterprise we put up a couple nights ago. You know, what if a phone call comes from Pegasus? Because what we really started looking at was not Pegasus. Before that broke, we were looking at SOHO and the Sun and the rather mysterious and bizarre events around the disappearance of the SOHO spacecraft. Because it's looking more and more like SOHO was deliberately murdered and then brought back to life. And this is evident from many particular, you know, convergent lines of data. Not the least of which is there is a post on the official NASA SOHO website saying they killed SOHO as a cartoon, and it's from South Park, one of your favorite shows, Art. "Oh my God! They killed Kenny," and in place of Kenny, they've got SOHO. And in the back row, you know, they got all the characters of the show, and I don't watch it, so you know, in the back row, they have two gray aliens standing there.
+Okay. We are going to have to do the same thing for the Egyptian ritual NASA model, lay it out in quadruplicate with example after example after example. We have done a kind of a partial version of that in this website posting on Enterprise we put up a couple nights ago. You know, what if a phone call comes from Pegasus? Because what we really started looking at was not Pegasus. Before that broke, we were looking at SOHO and the Sun and the rather mysterious and bizarre events around the disappearance of the SOHO spacecraft. Because it's looking more and more like SOHO was deliberately murdered and then brought back to life. And this is evident from many particular, you know, convergent lines of data. Not the least of which is there is a post on the official NASA SOHO website saying they killed SOHO as a cartoon, and it's from South Park, one of your favorite shows, Art.
+
+[01:45:08] Art Bell:  
+Oh my God! They killed Kenny!
+
+[01:45:10] Richard C. Hoagland:  
+And in place of Kenny, they've got SOHO. And in the back row, you know, they got all the characters of the show, and I don't watch it, so you know, in the back row, they have two gray aliens standing there.
 
 [01:45:23] Art Bell:  
 Richard, you've got to watch it. You've got to check out South Park. It's great.
