@@ -2782,7 +2782,13 @@ Yeah,
 You can imagine all kinds.
 
 [02:13:11] Caller 20 (Astor):  
-My daddy used to tell me he was a real, real bad person, and he used to I used to work real hard, and people didn't like well, like one guy was talking about the aura. I had a very powerful aura as a kid, and of course you did. And a lot of people, I was always fairing eyes to really,
+My daddy used to tell me he was a real, real bad person, and he used to I used to work real hard, and people didn't like well, like one guy was talking about the aura. I had a very powerful aura as a kid, and...
+
+[02:13:25] Art Bell:  
+Of course you did.
+
+[02:13:26] Caller 20 (Astor):  
+And a lot of people, I was always fairing eyes to really,
 
 [02:13:30] Art Bell:  
 You really didn't move over to the dark side until people started. It's like you're the Carrie of the negative side. I mean, they really laid it on you, huh?
