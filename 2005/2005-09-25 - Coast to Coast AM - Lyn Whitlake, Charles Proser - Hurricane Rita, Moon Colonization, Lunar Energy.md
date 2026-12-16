@@ -1720,7 +1720,13 @@ Yeah, but you know, imagine that all you have to lift is one sixth of your body 
 Olympic flying. International line. You're on the air with Chip Proser. Hello.
 
 [02:17:13] Caller 13 (Paul):  
-Good morning, Chip. Good morning, Art. Hi, Paul. Calling from Canada, long-time listener, first-time caller.
+Good morning, Chip. Good morning, Art.
+
+[02:17:16] Art Bell:  
+Hi.
+
+[02:17:17] Caller 13 (Paul):  
+Paul calling from Canada, long-time listener, first-time caller.
 
 [02:17:20] Art Bell:  
 Yes, sir.
