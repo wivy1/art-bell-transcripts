@@ -101,10 +101,10 @@ I'm right outside of Portland, KEX.
 Well, thank you for all that. What's on your mind?
 
 [00:26:13] Caller 2:  
-Well, boy, I tell you this, Gordon Michael Scallion, and and what's going on with the quickening and everything. I just have to be excited about it. All I know it's going to be some rough stuff that we're going to have to go through. But I believe that the change is imminent, and it's exactly what we need. I
+Well, boy, I tell you this, Gordon Michael Scallion, and and what's going on with the quickening and everything. I just have to be excited about it. All I know it's going to be some rough stuff that we're going to have to go through. But I believe that the change is imminent, and it's exactly what we need.
 
 [00:26:32] Art Bell:  
-Don't feel that way.
+I don't feel that way.
 
 [00:26:34] Caller 2:  
 You don't feel that way?
