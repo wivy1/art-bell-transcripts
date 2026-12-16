@@ -437,7 +437,13 @@ That would be devastating.
 Not just economically, but if you're in the middle of a major war and you're relying on high-tech weaponry that requires GPS. In other words, is anybody in charge anymore? Does anybody think anymore?
 
 [00:27:11] Art Bell:  
-I'm going to be really upset if I'm not on the air Monday night. Really upset. All right. So let's leave- well, let's go ahead and handle what you're about to bring up next, which is our friends over at NASA. Well, Hubble.
+I'm going to be really upset if I'm not on the air Monday night. Really upset. All right. So let's leave-
+
+[00:27:16] Richard C. Hoagland:  
+Well, let's go ahead and handle what you're about to bring up next, which is our friends over at NASA.
+
+[00:27:21] Art Bell:  
+Well, Hubble.
 
 [00:27:22] Richard C. Hoagland:  
 Yeah.
