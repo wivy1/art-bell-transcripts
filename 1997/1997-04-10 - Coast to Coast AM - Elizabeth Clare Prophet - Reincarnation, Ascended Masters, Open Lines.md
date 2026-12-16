@@ -235,11 +235,8 @@ Many divisions, yes. There are the very high levels of the heaven world are in t
 [00:28:33] Art Bell:  
 I interviewed the late Robert Monroe before he died. Have you read his his writings and?
 
-[00:28:41] Unknown Speaker 1:  
-No,
-
-[00:28:42] Elizabeth Clare Prophet:  
-I haven't.
+[00:28:41] Elizabeth Clare Prophet:  
+No, I haven't.
 
 [00:28:42] Art Bell:  
 You have not.
@@ -910,7 +907,7 @@ Uh huh. They're little. They're little germ carriers, Elizabeth. All right, stay
 [01:25:10] Art Bell:  
 It is a rare opportunity indeed. My guest is Elizabeth Clare Prophet. She's got a bit of a cold, but if you'll sit and listen with an open mind, you actually might hear something. I know there's a lot of seething going on out there because I know how people react to ideas that they do not agree with, but it is healthy, folks, to listen. Very healthy. All right, back now to a very rare opportunity to speak with Elizabeth Clare Prophet. Just a couple of more questions.
 
-[01:25:50] Unknown Speaker 2:  
+[01:25:50] Unknown Speaker 1:  
 Okay.
 
 [01:25:50] Art Bell:  
@@ -1006,7 +1003,7 @@ Right.
 [01:32:05] Elizabeth Clare Prophet:  
 They want to be able to protect their families and their homes, and they live all up and down the Paradise Valley in a long stretch of mileage, and most people in Montana, you will find, hunt.
 
-[01:32:19] Unknown Speaker 3:  
+[01:32:19] Unknown Speaker 2:  
 You bet.
 
 [01:32:20] Elizabeth Clare Prophet:  
@@ -1285,7 +1282,7 @@ Well, maybe you can answer your own question, sir. Why have you turned your back
 [01:49:52] Caller 10:  
 Well, I just felt that the the Catholic Church, so to speak, as an organization, was something hollow. Is there something wasn't true? Something was unfulfilling. Wasn't enough. There's more to it than what they had to offer. That's just was my feelings, and you know, I just pretty much trotted along, you know, and up till the last little while, I figured there must be more. You know, how do you get to a more spiritual feeling? What would you recommend?
 
-[01:50:26] Unknown Speaker 4:  
+[01:50:26] Unknown Speaker 3:  
 Well,
 
 [01:50:26] Caller 10:  
@@ -1513,7 +1510,7 @@ What that? She's
 [02:01:45] Art Bell:  
 Not here now.
 
-[02:01:45] Unknown Speaker 5:  
+[02:01:45] Unknown Speaker 4:  
 Oh,
 
 [02:01:47] Caller 15 (Tony):  
@@ -1672,7 +1669,7 @@ So you really got a pretty good look.
 [02:15:19] Caller 18 (Bob):  
 Oh yeah, we we spent a whole day at it. And children use the McGuffey readers. In the and we got to visit there. They are they don't eat much meat. All right. They but they make bread good heavy bread out of all.
 
-[02:15:39] Unknown Speaker 6:  
+[02:15:39] Unknown Speaker 5:  
 Well,
 
 [02:15:39] Art Bell:  
@@ -1747,7 +1744,7 @@ And and they paint her the same way every time.
 [02:21:27] Caller 20 (William):  
 Well, I'll tell you, I have a a group of friends out here. We're all in the church, and we listen to your show every night. And I think the thing we like about you too, and I think most of your callers could probably agree with this, is the quality of the heart. People can lie, but you know, when you get to a point, you can you can see through it.
 
-[02:21:47] Unknown Speaker 7:  
+[02:21:47] Unknown Speaker 6:  
 Yeah.
 
 [02:21:48] Caller 20 (William):  
@@ -1870,13 +1867,13 @@ Why do you think the locals, just because you lived near there, would think you 
 [02:30:44] Caller 22 (Louise):  
 Because we were from California, also,
 
-[02:30:47] Unknown Speaker 8:  
+[02:30:47] Unknown Speaker 7:  
 And she moved from California.
 
 [02:30:48] Art Bell:  
 Well, there's a lot of people that moved from California out to my state and Montana and Idaho and all kinds of spacier places.
 
-[02:30:57] Unknown Speaker 8:  
+[02:30:57] Unknown Speaker 7:  
 This is what occurred, and we saw the locals bankrupt at least a dozen businesses of people that came and moved from California and set up businesses there who were not associated with her, but the locals got became so paranoid that they felt that anybody from California.
 
 [02:31:17] Art Bell:  
