@@ -1433,10 +1433,7 @@ Krell.
 They had actually stumbled into what we're about to enter. I.e., they had, I wouldn't call it nanotech exactly, but they had developed this system, this gigantic machine, if you will, which was capable of rendering material things based on whatever you could think up in your mind. And of course, there was a collective intelligence involved, which made this whole entire enterprise possible.
 
 [01:40:19] Art Bell:  
-What is that called?
-
-[01:40:19] Art Bell:  
-The creation of material from literally as we see it, nothing.
+What is that called? The creation of material from literally as we see it, nothing.
 
 [01:40:23] Charles Ostman:  
 By today's standards, I would call it nanotechnology. Now, I don't know what the Krell called it back then, but the point I was trying to get.
