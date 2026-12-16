@@ -20,31 +20,25 @@ Hello.
 How are you?
 
 [00:12:42] Art Bell:  
-I'm rather well. Extinguish your radio promptly. I
+I'm rather well. Extinguish your radio promptly.
 
 [00:12:45] Caller 1 (Jeremy):  
-Will.
-
-[00:12:45] Art Bell:  
-Can
-
-[00:12:45] Caller 1 (Jeremy):  
-You hold on?
+I will. Can you hold on?
 
 [00:12:46] Art Bell:  
-Well, I suppose. Why not? Just
+Well, I suppose. Why not?
 
 [00:12:48] Caller 1 (Jeremy):  
-Like ten feet away. I'll be right back.
+Just like ten feet away. I'll be right back.
 
 [00:12:49] Art Bell:  
 Thanks. Supposed to have it close. Now, see, there's a lesson, folks. Have your radio close enough to you so that you can easily reach it. Okay. Very good.
 
 [00:12:57] Caller 1 (Jeremy):  
-Thanks very much, Mister Bell. You
+Thanks very much, Mister Bell.
 
 [00:12:58] Art Bell:  
-Bet.
+You bet.
 
 [00:12:59] Caller 1 (Jeremy):  
 I've appreciated your service over the years.
