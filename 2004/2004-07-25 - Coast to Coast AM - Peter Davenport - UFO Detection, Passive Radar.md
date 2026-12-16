@@ -401,7 +401,13 @@ No, I wouldn't say that. The first hour, I was commenting on that. We've talked 
 Yeah, that's a very good point. They're outside. They're looking. They're expecting something to hit, to take place in the night sky. So the conditions are good for a sighting of anything that might be anomalous.
 
 [00:49:48] Art Bell:  
-Of course, yes. Very good point. Also, a bad time to fly. I mean, if you are a UFO and you don't want to be spotted, a very bad time to fly. If you do want to be spotted, and that's something I'm sure we'll discuss whether or not they really want to be seen, then it'd be a great time to fly because everybody's looking up.
+Of course, yes.
+
+[00:49:49] Peter Davenport:  
+Very good point.
+
+[00:49:50] Art Bell:  
+Also, a bad time to fly. I mean, if you are a UFO and you don't want to be spotted, a very bad time to fly. If you do want to be spotted, and that's something I'm sure we'll discuss whether or not they really want to be seen, then it'd be a great time to fly because everybody's looking up.
 
 [00:50:05] Peter Davenport:  
 Absolutely. Yep. Something very similar happened just seven years ago. I remember the date. It was Friday, the Fourth of July, 1997. The first report we got that evening was from an FAA air traffic controller in Paducah, Illinois, just on the south side of the Ohio River. He said he was in the tower, he was on duty at Paducah Airport, looking north, and he saw a dramatic fireball come straight down in the northern sky from his vantage point, straight down in the night sky, and he braced himself for an explosion. In point of fact, that object appears to have leveled out when it got close to the ground, and it streaked across Illinois. It streaked across Missouri, where it is reported by many people to have stopped, and then it disappeared to wherever it was headed, but these events are taking place all the time. It is subject that you and I have discussed now for almost a decade. Is why is the press not covering these events? Why do they not touch the subject of ufology? That is even more interesting to me than the issue of UFOs themselves.
