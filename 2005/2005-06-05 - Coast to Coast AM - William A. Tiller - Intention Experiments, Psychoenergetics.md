@@ -1793,13 +1793,7 @@ No kidding.
 Yeah.
 
 [01:56:19] Art Bell:  
-Well, it you know again, it is
-
-[01:56:22] William A. Tiller:  
-It's what is
-
-[01:56:24] Art Bell:  
-It is as magic. So
+Well, it, you know, again, it is... It's what is. It is as magic. So...
 
 [01:56:25] William A. Tiller:  
 Yeah,
