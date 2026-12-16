@@ -1814,7 +1814,13 @@ Hot feet! First time caller line, you're on the air with Brad Steiger and Art Be
 Hello, Art and Brad. How are y'all tonight?
 
 [02:10:15] Art Bell:  
-Just fine. Where are you? Where are you?
+Just fine.
+
+[02:10:16] Brad Steiger:  
+Where are you?
+
+[02:10:16] Art Bell:  
+Where are you?
 
 [02:10:17] Caller 10 (Glenn):  
 This is Glenn, and I'm calling from Austin, Texas, on KJFK 98.9 FM.
