@@ -632,10 +632,16 @@ Well, I agree with you, and I too serve up apologies to the dog lovers. There ar
 Into what we're talking about. I mean, it seemed like a segue, but it wasn't.
 
 [01:14:36] Art Bell:  
-No, I'm going to try this, so I want to really understand it. You let your consciousness go down. You said into your heart.
+No, I'm going to try this, so I want to really understand it. You let your consciousness go down. You said-
 
-[01:14:43] Amelia Kinkade:  
-Yeah, into your heart. Getting and then silent, as quiet, as reverent as you possibly can. Then I reach out to God, Goddess, all that is, into the universe itself, with a sense of gratitude, knowing that we are all one, that the cells within the body of God should be able to communicate with each other, and they can. And then you reach out toward that animal, so it's heart, God, animal.
+[01:14:42] Amelia Kinkade:  
+Into your heart.
+
+[01:14:43] Art Bell:  
+Yeah, into your heart.
+
+[01:14:45] Amelia Kinkade:  
+Getting and then silent, as quiet, as reverent as you possibly can. Then I reach out to God, Goddess, all that is, into the universe itself, with a sense of gratitude, knowing that we are all one, that the cells within the body of God should be able to communicate with each other, and they can. And then you reach out toward that animal, so it's heart, God, animal.
 
 [01:15:13] Art Bell:  
 So at the point that you get yourself isolated, as it were, and all of the world around you has gone away, you can then reach out only with intent to a specific animal.
