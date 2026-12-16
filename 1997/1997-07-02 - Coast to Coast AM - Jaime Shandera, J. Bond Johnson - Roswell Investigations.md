@@ -482,10 +482,22 @@ Ah, well, what is the political advantage? Then we should ask ourselves to muddy
 Because there was so much. Because Roswell was only the tip of the iceberg. The problem is, it would be ludicrous to just keep Roswell hidden if that's all that ever happened. But it was only the beginning of a very long process of which the government ultimately painted themselves in a corner, 50 years ago. Ultimately, and the paint is still wet. They don't know how to get out of it. It's too big. The labyrinth is too heavy. There's too much critical information at stake, and they don't know how the public will ultimately react to all the things. It isn't a simple matter of oh, everybody will panic.
 
 [01:16:03] Art Bell:  
-All right, well we've got to imagine, Jaime, and Doctor, that after all these years, if it was as originally stated, a weather balloon, or even as later stated, a weather a balloon train, that by now, all of it could simply be declassified, and they could tell the story straight out.
+All right, well we've got to imagine, Jaime, and Doctor, that after all these years, if it was as originally stated, a weather balloon, or even as later stated, a weather a balloon train, that by now, all of it could simply be declassified, and they could tell the story straight out. And yet they still are not doing that, or not even close. Or if anything, maybe moving further away from the truth.
 
-[01:16:22] Jaime Shandera:  
-And yet they still are not doing that, or not even close. Or if anything, maybe moving further away from the truth, because it went into a heavy control situation, and all those files that the GAO couldn't find when Representative Schiff's investigation was instigated. Yes, what percentage of those files were missing? All of them. All of them. Nothing on Russell. Nothing at all. It just never happened. Nothing. Now that brings a bigger question mark than if they'd found a few files. They found a few simple files. It would have been kind of logical. But nobody even thought enough to put a few simple files in. He was so important. You wipe the slate clean. It all goes into a secret category.
+[01:16:30] Jaime Shandera:  
+Because it went into a heavy control situation, and all those files that the GAO couldn't find when Representative Schiff's investigation was instigated.
+
+[01:16:40] Art Bell:  
+Yes, what percentage of those files were missing?
+
+[01:16:43] Jaime Shandera:  
+All of them.
+
+[01:16:44] Art Bell:  
+All of them.
+
+[01:16:44] Jaime Shandera:  
+Nothing on Russell. Nothing at all. It just never happened. Nothing. Now that brings a bigger question mark than if they'd found a few files. They found a few simple files. It would have been kind of logical. But nobody even thought enough to put a few simple files in. He was so important. You wipe the slate clean. It all goes into a secret category.
 
 [01:17:04] Art Bell:  
 Well, yeah, if the people out there believe that all of the files would disappear, or conversely that there never were any files, and I think we better than that. With an incident of this magnitude, there would be many, many reports generated. There's no question about that. And if you don't believe that, I've got a bridge for you because I too was in the more modern Air Force, and everything was done agonizingly, repetitively, carefully, and everything is documented. Things you wouldn't even imagine need to be documented are documented.
