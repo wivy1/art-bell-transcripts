@@ -443,10 +443,10 @@ And
 It was just like hovering there, and we couldn't really see what it was coming from or anything. And then it just was gone.
 
 [00:36:40] Art Bell:  
-And that was like
+And that was it, like that?
 
 [00:36:41] Caller 7 (Eric):  
-That. And this this is a really tight valley going up.
+And this this is a really tight valley going up.
 
 [00:36:44] Art Bell:  
 You had no experience, like missing time or anything of that sort, right?
