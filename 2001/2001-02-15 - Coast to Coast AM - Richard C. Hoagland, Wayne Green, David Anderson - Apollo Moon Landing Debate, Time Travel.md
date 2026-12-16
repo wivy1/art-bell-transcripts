@@ -1682,7 +1682,13 @@ Okay,
 And I was able to see outside the field, what would I see? Would I see you moving very slowly, or would I see you moving very fast?
 
 [01:56:23] David Anderson:  
-Okay, if it depends on which way we accelerate the field. But in one case, yes, you would see the motion outside of the field being slower, like when we do the mechanical clock with the dropping metallic balls. Yes. And the other hand, you would see objects moving faster and people moving faster outside of the field.
+Okay, if it depends on which way we accelerate the field. But in one case, yes, you would see the motion outside of the field being slower, like when we do the mechanical clock with the dropping metallic balls.
+
+[01:56:34] Art Bell:  
+Yes.
+
+[01:56:35] David Anderson:  
+And the other hand, you would see objects moving faster and people moving faster outside of the field.
 
 [01:56:42] Art Bell:  
 Huh. Huh. Do you think? Do you think that's all? You really believe it's all within the realm of?
