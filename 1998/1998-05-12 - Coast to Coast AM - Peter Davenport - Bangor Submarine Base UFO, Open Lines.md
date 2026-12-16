@@ -2156,7 +2156,13 @@ I was in Germany, with the U.S. Armed Forces, in a place called the Black Forest
 Right.
 
 [02:10:16] Caller 22 (Marco):  
-And it was so dark, and this was about twelve thirty one o'clock in the morning that you couldn't see in front of your face, your hand. I looked up to the sky, and I see what was, not a UFO, not a satellite, not a plane, not a helicopter, but a star that just came straight down, stopped, and went the opposite direction and disappeared. It was not a star. I told somebody this, and they looked at me and thought I was crazy.
+And it was so dark, and this was about twelve thirty one o'clock in the morning that you couldn't see in front of your face, your hand. I looked up to the sky, and I see what was, not a UFO, not a satellite, not a plane, not a helicopter, but a star that just came straight down, stopped, and went the opposite direction and disappeared.
+
+[02:10:41] Art Bell:  
+It was not a star.
+
+[02:10:43] Caller 22 (Marco):  
+I told somebody this, and they looked at me and thought I was crazy.
 
 [02:10:46] Art Bell:  
 Stars, don't do that, sir. What you saw was not a star. I guarantee. International line, you're on the air. Hello.
