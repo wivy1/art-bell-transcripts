@@ -122,7 +122,7 @@ Yep, fifty-thousand-watt flamethrower. Mm-hmm. a couple weeks back, there you ha
 Probably The Coming Global Superstorm, actually.
 
 [00:24:35] Caller 2 (Colonel Luna):  
-Right. And you had mentioned something about, I believe, or your guest about NASA, and it reminded me of an article I had read a while back, and I went and researched that and pulled the book out. It's the Atlas on the Environment, and it's published by a Prentice Prentice Hall Press.
+Right. And you had mentioned something about, I believe, or your guest about NASA, and it reminded me of an article I had read a while back, and I went and researched that and pulled the book out. It's the Atlas on the Environment, and it's published by Prentice Hall Press.
 
 [00:24:56] Art Bell:  
 Yes, sir.
