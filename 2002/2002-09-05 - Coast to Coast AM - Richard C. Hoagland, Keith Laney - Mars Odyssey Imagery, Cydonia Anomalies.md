@@ -1439,13 +1439,13 @@ One at a time. Hold it, hold it, Keith. This is very important. What you're sayi
 Yeah. Well, I mean, actually, if they thought they were noise, if they thought they were noise, they would honestly be trying to find something to filter them off. But they're not.
 
 [00:59:54] Art Bell:  
-So you're not suggesting that they were going? Oh my God, it's a city. We've got to cover it up. How do we do that?
+So you're not suggesting that they were going, "Oh my God, it's a city. We've got to cover it up. How do we do that?"
 
 [01:00:01] Keith Laney:  
-I don't really think. I think maybe that's one reason why they came on the anomalous bulletin board because they saw what it was and went, "Oh my gosh."
+I don't really think so. I think maybe that's one reason why they came on the anomalous bulletin board because they saw what it was and went, "Oh my gosh."
 
 [01:00:08] Art Bell:  
-Well, then they were asking. They were then asking you to perform. Not and
+Well, then they were asking. They were then asking you to perform...
 
 [01:00:13] Keith Laney:  
 Not in so many words. Didn't ask me. I asked me what type of software I use to de-streak my MOC images because MOC images, when they come raw, are dirty.
