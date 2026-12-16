@@ -41,7 +41,7 @@ We mean, Larry, let's try it. That the North Atlantic's cod stocks have collapse
 I'm saying, how can you measure that unless you're using whatever kind of computer models that they're using? And of course, when you have a computer model, they're setting it up. They're putting the data in.
 
 [00:25:25] Art Bell:  
-Okay. How about this? Nineteen seventy-two thousand two, twelve percent of the Earth's forest cover is gone since then.
+Okay. How about this? 1970 to 2002, 12% of the Earth's forest cover is gone since then.
 
 [00:25:34] Caller 1 (Chris):  
 Again, no, no, no, no.
@@ -1504,7 +1504,7 @@ Well, I mean, I've looked at the supposed impact structure.
 You did say, give me in that fast blast. You said, give me a crater, and I might believe you.
 
 [02:14:30] Caller 12:  
-Yes, and I mean, if it was an impactor the size of the one that hit Chicxulub 64.5 one million years ago, you're looking at possibly a twenty twenty kilometer crater deep and a hundred and ten, hundred and twenty kilometer transient crater, and there's nothing of that size. Definitely nothing that deep. I mean, the average ocean depth there is about five thousand meters. So, and and you definitely won't have seafloor sediment that would cover up a crater that size. Also, I really can't believe that.
+Yes, and I mean, if it was an impactor the size of the one that hit Chicxulub 64.51 million years ago, you're looking at possibly a twenty twenty kilometer crater deep and a hundred and ten, hundred and twenty kilometer transient crater, and there's nothing of that size. Definitely nothing that deep. I mean, the average ocean depth there is about five thousand meters. So, and and you definitely won't have seafloor sediment that would cover up a crater that size. Also, I really can't believe that.
 
 [02:15:05] Art Bell:  
 Now, of course, he is saying it came in at an angle.
