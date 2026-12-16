@@ -1556,7 +1556,7 @@ Well, the name doesn't matter, but does the theory sound sound to you?
 If the mass was extremely large, then the theory is very it's consistent with Einstein's general theory of relativity. If the mass is small, then there would need to be something else going on for that type of time dilation to occur, or time variance to occur.
 
 [01:38:05] Art Bell:  
-All right, here's one. Hi, Art. I'm interested in time travel, but wonder how it can be determined that time warping is the real effect being achieved, and not some other effect that simulates time travel, can it absolutely be determined this is actual time acceleration or deceleration, for that matter?
+All right, here's one. "Hi, Art. I'm interested in time travel, but wonder how it can be determined that time warping is the real effect being achieved, and not some other effect that simulates time travel, can it absolutely be determined this is actual time acceleration or deceleration, for that matter?"
 
 [01:38:26] David Anderson:  
 Our experimentation is completely quantitative. Our reference implementation that we've used, like I said, we didn't do this just off of simply our tests with plant seedlings. We've used plant seedlings and germination cycles. We've used electrical clocks. We've used mechanical clocks, and we've accumulated the data. We've done the tests, and actually, that part of the testing is behind us. We have that part done.
