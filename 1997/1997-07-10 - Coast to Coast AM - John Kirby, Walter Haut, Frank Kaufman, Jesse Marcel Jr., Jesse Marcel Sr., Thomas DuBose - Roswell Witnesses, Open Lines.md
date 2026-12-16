@@ -908,7 +908,19 @@ It's curious. I don't know why, but when after Jesse Senior got back from Roswel
 All right, let's give it a try.
 
 [01:21:01] Jesse Marcel Sr.:  
-Finally got back home. How you got to Roswell? Rough. Oh man, tired. I'm happy to be back home. I guarantee you. Yeah. It's a, it's quite an ordeal. Yeah, but this is three days of it. And besides, the second day I spent all day looking for that ranch where we found that stuff. Huh. We finally located. It was too late to take pictures, so we had to drive all the way back into Roswell. And the next morning we took off and went out there and they got their pictures. But the only thing we ran into high winds. Yeah, that's what Mother was saying. We did find the place. They got the pictures. Of course, they couldn't take any sound there because too much wind for the microphones. Uh huh. So now gonna have to come back next week over here, and they'll have to dub the sound there. Yeah, electricity that easy. So the things went okay. So tired though. I tell you, I got fed up with it. Get rest. But I tell you what, I did. I got a chance to visit thirteen hundred West Seventh. Oh, you did. Not only externally but internally. I met the people who lived. I was going to say. I even got my pictures made out there. Offer. They even took pictures of the floor.
+Finally got back home. How you got to Roswell? Rough. Oh man, tired. I'm happy to be back home. I guarantee you. Yeah. It's a, it's quite an ordeal. Yeah, but this is three days of it. And besides, the second day I spent all day looking for that ranch where we found that stuff. Huh. We finally located. It was too late to take pictures, so we had to drive all the way back into Roswell. And the next morning we took off and went out there and they got their pictures. But the only thing we ran into high winds.
+
+[01:21:35] Jesse Marcel Jr. (recording):  
+Yeah, that's what Mother was saying.
+
+[01:21:38] Jesse Marcel Sr. (recording):  
+We did find the place. They got the pictures. Of course, they couldn't take any sound there because too much wind for the microphones. Uh huh. So now gonna have to come back next week over here, and they'll have to dub the sound there. Yeah, electricity that easy. So the things went okay. So tired though. I tell you, I got fed up with it. Get rest. But I tell you what, I did. I got a chance to visit thirteen hundred West Seventh.
+
+[01:22:04] Jesse Marcel Jr. (recording):  
+Oh, you did.
+
+[01:22:05] Jesse Marcel Sr. (recording):  
+Not only externally but internally. I met the people who lived. I was going to say. I even got my pictures made out there. Offer. They even took pictures of the floor.
 
 [01:22:16] John Kirby:  
 Well, you get the feel, Art. He's back there for the first time. Went back to his old house, and it's surprising that after all the years, he did not say anything about it to Jesse Jr. Until that particular call about twenty-five years later.
