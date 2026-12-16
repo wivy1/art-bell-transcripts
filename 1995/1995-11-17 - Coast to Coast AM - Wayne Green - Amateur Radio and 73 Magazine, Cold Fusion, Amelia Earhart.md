@@ -1425,7 +1425,7 @@ I haven't photocopied any more yet.
 I'm sure they have. West of the Rockies. You're on the air with Wayne Green. Hi.
 
 [01:28:15] Caller 4 (Eric):  
-Good morning, Art and Wayne. This is Eric in Fresno on KMG 580.
+Good morning, Art and Wayne. This is Eric in Fresno on KMJ 580.
 
 [01:28:19] Art Bell:  
 Yes, sir.
