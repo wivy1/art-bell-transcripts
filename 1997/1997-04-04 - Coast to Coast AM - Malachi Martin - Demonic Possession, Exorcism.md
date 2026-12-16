@@ -3056,22 +3056,22 @@ Well, since you've made it here, you may have a chance there. Continue. Continue
 The question I had was, I was reading the book of Job, and and it mentions a Leviathan.
 
 [03:21:09] Malachi Martin:  
-That's a
+That's a Leviathan.
 
 [03:21:10] Caller 16:  
-Leviathan. Yeah, is that like a parable, or is that like an actual creature? Is one question. Well, what the
+Yeah, is that like a parable, or is that like an actual creature? Is one question.
 
 [03:21:17] Malachi Martin:  
-Commentators normally say about that is that Leviathan in the book of Job refers to the rhinoceros in Egypt, in the River Nile.
+Well, what the commentators normally say about that is that Leviathan in the book of Job refers to the rhinoceros in Egypt, in the River Nile.
 
 [03:21:27] Caller 16:  
-I
+I see.
 
 [03:21:27] Malachi Martin:  
-See. And Leviathan does mean, just in Hebrew, it means a big, bulky, ungainly animal. Oh, I thought it was like
+And Leviathan does mean, just in Hebrew, it means a big, bulky, ungainly animal.
 
 [03:21:37] Caller 16:  
-A fire-breathing dragon.
+Oh, I thought it was like a fire-breathing dragon.
 
 [03:21:38] Malachi Martin:  
 Well, that's another interpretation on it. But commentators say that what the writer was talking about, he was a he was a South Semitic man writing this sometime about what, who about 400, 300 BC, writing this play about Job in three acts. By the way, there are three acts in the play in the book, but that he was drawing on sort of mythical mythologization of things like the storm and things like dragons resembling the rhinoceros.
