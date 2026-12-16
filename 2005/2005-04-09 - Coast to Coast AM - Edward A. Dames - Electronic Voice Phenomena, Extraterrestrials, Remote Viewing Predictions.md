@@ -2094,10 +2094,10 @@ All right, okay, right there.
 Got it. Go into my classroom, my online classroom, and look at the new students' work, and then you'll question both Joe and yourself. Take a look at the trained. These are new students who have walked in the door a while ago, a few weeks ago, who are now outperforming Joe McMoneagle, and then and then then the letter.
 
 [02:51:46] Art Bell:  
-Why do you think that Joe has that? It's ego.
+Why do you think that Joe has that?
 
 [02:51:50] Edward A. Dames:  
-It's all ego. I have one. He has one. But the problem is, Joe is a natural psychic. He does not know how to train people to do what he does, and therefore he cannot. So he knows nothing about training, and he would not let me teach him because of ego.
+It's ego. It's all ego. I have one. He has one. But the problem is, Joe is a natural psychic. He does not know how to train people to do what he does, and therefore he cannot. So he knows nothing about training, and he would not let me teach him because of ego.
 
 [02:52:05] Unknown Speaker 12:  
 Huh?
