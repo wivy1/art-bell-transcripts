@@ -985,10 +985,10 @@ Her, I'm telling you right now, it is not Edna.
 Well, if Edna would get on a motorcycle and go biking away with somebody, why wouldn't she put up a website and brag about it?
 
 [02:05:00] Caller 13 (J.C.):  
-I refuse to believe such insultation, and I am insulted that they would even insinuate such things that she's on the internet soliciting herself to other people. Now, listen, you listen, you've got people on here talking about talking to plants and and and and all kinds of things like that. That's and the. What's the matter? Wait a minute. What's the matter
+I refuse to believe such insultation, and I am insulted that they would even insinuate such things that she's on the internet soliciting herself to other people. Now, listen, you listen, you've got people on here talking about talking to plants and and and and all kinds of things like that. That's and the. What's the matter?
 
 [02:05:19] Art Bell:  
-With talking to a plant?
+Wait a minute. What's the matter with talking to a plant?
 
 [02:05:21] Caller 13 (J.C.):  
 Because well, first they're going to talk to it. They're probably smoking it. It's called Reefer Madness. A bunch of druggies is what you've got on here. And and I'm going to tell you another thing too. I've got my eye on your friend Tess Gerritsen and her new satanic book.
