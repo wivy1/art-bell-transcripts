@@ -1685,9 +1685,12 @@ And they're going to take these ice cores back and you know melt them down and s
 Exactly.
 
 [02:28:20] Caller 10:  
-But the funny thing is, is that while I was there, they had a VIP that was visiting McMurdo Sound and was coming to take a look at the ice core drilling machine spend a day there and then go off to the South Pole and spend a day and then come back and could you imagine who this VIP was?
+But the funny thing is, is that while I was there, they had a VIP that was visiting McMurdo Sound and was coming to take a look at the ice core drilling machine spend a day there and then go off to the South Pole and spend a day and then come back.
 
-[02:28:38] Art Bell:  
+[02:28:35] Art Bell:  
+And could you imagine who this VIP was?
+
+[02:28:38] Peter D. Ward:  
 It wasn't George Bush, was it?
 
 [02:28:42] Caller 10:  
