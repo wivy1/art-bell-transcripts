@@ -2233,8 +2233,12 @@ I understand. But I have a couple questions. One is I have a very frustrating si
 How would you get through?
 
 [02:04:37] Warren Faidley:  
-That's a really good question. And I'll tell you something. When I covered Hurricane Andrew, I believe was 1992. It's well, I went to Lafayette for that one.
+That's a really good question. And I'll tell you something. When I covered Hurricane Andrew, I believe it was 1992. It's
 
+[02:04:42] Caller 12:  
+Well, I went to Lafayette for that one.
+
+[02:04:44] Warren Faidley:  
 Yeah, you know that was the, in my opinion, the last great uncovered hurricane by the media. Up to that point, the media, you know, as Art pointed earlier, would send out one guy to stand there in the in the rain.
 
 [02:04:57] Art Bell:  
