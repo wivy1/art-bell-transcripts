@@ -969,11 +969,8 @@ Well, you don't sound like an Amanda.
 [00:52:15] Caller 8:  
 Doing today, Art?
 
-[00:52:17] Art Bell:  
-No,
-
 [00:52:17] Caller 8:  
-It's my. This is my.
+No, it's my wife. This is my.
 
 [00:52:19] Art Bell:  
 Amanda is your wife?
