@@ -969,7 +969,7 @@ Oh, very interesting book. You, everybody, should definitely read this book. It'
 In Los Angeles,
 
 [01:22:11] Caller 6:  
-Yes. Yes, and you were talking about the eruptions of Mount Pele and Mount Vesuvius.
+Yes. Yes, and you were talking about the eruptions of Mount Pelée and Mount Vesuvius.
 
 [01:22:15] Art Bell:  
 Yes.
@@ -981,13 +981,13 @@ I well, in here there was a gentleman back in 1954 who has spoken with this. He 
 Oh yes.
 
 [01:22:30] Caller 6:  
-And he had made a prediction in here. He said that there would be a major land change in Southern California, and he said that ninety days before this would occur, the volcanoes of Mount Pele and Mount Vesuvius would erupt.
+And he had made a prediction in here. He said that there would be a major land change in Southern California, and he said that ninety days before this would occur, the volcanoes of Mount Pelée and Mount Vesuvius would erupt.
 
 [01:22:44] Art Bell:  
 Are you sure you're not talking about Etna and Vesuvius?
 
 [01:22:48] Caller 6:  
-No, it says Mount Pele and Mount Vesuvius.
+No, it says Mount Pelée and Mount Vesuvius.
 
 [01:22:50] Chet Snow:  
 Well, let me jump in here because you don't need an alien to tell you this. Edgar Cayce made a public pronouncement to that effect as a prophecy in 1936.
