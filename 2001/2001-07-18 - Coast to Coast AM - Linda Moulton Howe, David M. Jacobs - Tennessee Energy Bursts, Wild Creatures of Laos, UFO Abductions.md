@@ -5,7 +5,7 @@
 **Topics:** Tennessee Energy Bursts, Wild Creatures of Laos, UFO Abductions  
 
 [00:00:00] Art Bell:  
-Now from Philadelphia, Pennsylvania comes Linda Moulton Howe. She is a crop circle investigator, actually investigator of all things kind of strange and unusual. That's Linda, and that's our Linda. She recently hopped off to Laos, something she probably should not have done. It's a very dangerous place, remains that, with a lot of- a pretty wild life, and a lot of landmines that were planted, frankly, by both sides and remain there. So it's a very dangerous place to go. Nevertheless, she went. She also is very much onto the story that we brought you last night about the incredible occurrences at the radio station in Tennessee, WJKM, in Hartsville, Tennessee. A remarkable with photographs of those birds that apparently were scorched out of midair. It's just a remarkable story. Here from Philadelphia is Linda Moulton Howe. Linda, hi.
+Now from Philadelphia, Pennsylvania comes Linda Moulton Howe. She is a crop circle investigator, actually investigator of all things kind of strange and unusual. That's Linda, and that's our Linda. She recently hopped off to Laos, something she probably should not have done. It's a very dangerous place, remains that, with a lot of- a pretty wild life, and a lot of landmines that were planted, frankly, by both sides and remain there. So it's a very dangerous place to go. Nevertheless, she went. She also is very much onto the story that we brought you last night about the incredible occurrences at the radio station in Tennessee, WJKM, in Hartsville, Tennessee. A remarkable story with photographs of those birds that apparently were scorched out of midair. It's just a remarkable story. Here from Philadelphia is Linda Moulton Howe. Linda, hi.
 
 [00:00:57] Linda Moulton Howe:  
 Art, hi there. And I do have some developing news today about that story. But first, I would like to let coasters here in Arizona know that I'll be in Phoenix Friday night, July 20th, day after tomorrow, to speak about my latest book, Mysterious Lights and Crop Circles. The location would be Vision Quest Bookstore at 2212 North Scottsdale Road, just south of Oak Street. I will have lots of color slides and video excerpts of mysterious lights, crop formations, and scientific research. The program by Mishka Productions begins at 7 p.m. and I would like to meet Coast listeners there. For tickets and information, I have a phone number that you can call for ticket information to this mysterious lights in circles presentation this Friday, day after tomorrow, July 20th, at the Vision Quest Bookstore. Sorry.
@@ -14,39 +14,39 @@ Art, hi there. And I do have some developing news today about that story. But fi
 Fire away. What is it?
 
 [00:01:49] Linda Moulton Howe:  
-And that number is 480-970-8543. Again, 480-970-8543. And come introduce yourself to me. Now I have updates on that strange Hartsville, Tennessee energy burst that damaged the transmitter, phone lines, computer equipment, and killed at least 60 birds at 10:45 a.m. on July 6th at Country Music Radio Station WJKM and the surrounding area. Today, I learned from Ted Randall that dead birds, burned wings were found all over Hartsville City Park, and that is a diameter of at least a mile. In fact, in the afternoon of that same day, power surges and dimming were reported at an insurance company more than a mile from WJKM.
+And that number is 480-970-8543. Again, 480-970-8543. And come introduce yourself to me. Now I have updates on that strange Hartsville, Tennessee energy burst that damaged the transmitter, phone lines, computer equipment, and killed at least 60 birds at 10:45 a.m. on July 6th at Country Music Radio Station WJKM and the surrounding area. Today, I learned from Ted Randall that dead birds with burned wings were found all over Hartsville City Park, and that is a diameter of at least a mile. In fact, in the afternoon of that same day, power surges and dimming were reported at an insurance company more than a mile from WJKM.
 
 [00:02:42] Art Bell:  
 Oh, no kidding.
 
 [00:02:43] Linda Moulton Howe:  
-Yes, and this afternoon, I talked with Ted Randall and Dave Fleury, owner of Dave's Covert Surveillance in Hartsville, who provides electronic camera and video security monitoring equipment for businesses. My news reports about the Hartsville phenomena are posted in the Environment section of my website `www.earthfiles.com`, along with several photographs of some of the many dead birds found scattered all over the large mile-long city park. On July 6 in the afternoon, Dave Fleury was in an insurance company mile away from WJKM. Later in the afternoon, when more electronic interference occurred.
+Yes, and this afternoon, I talked with Ted Randall and Dave Fluehe, owner of Dave's Covert Surveillance in Hartsville, who provides electronic camera and video security monitoring equipment for businesses. My news reports about the Hartsville phenomena are posted in the Environment section of my website `www.earthfiles.com`, along with several photographs of some of the many dead birds found scattered all over the large mile-long city park. On July 6 in the afternoon, Dave Fluehe was in an insurance company mile away from WJKM. Later in the afternoon, when more electronic interference occurred.
 
-[00:03:23] Dave Fleury:  
+[00:03:23] Dave Fluehe:  
 Again, huh? The only thing that I noticed was that the lights dimmed once. The computers kind of flickered, and says, "What world was that?" To one of the girls in there, and she says, "Oh, we've been having this problem all day." I don't really know what time it was. It was probably in the late afternoon, sometime when this happened. She mentioned something about that the electrician was already out here once, breaker box.
 
 [00:03:52] Linda Moulton Howe:  
 And this insurance company is how far from the radio station and the newspaper?
 
-[00:03:57] Dave Fleury:  
+[00:03:57] Dave Fluehe:  
 Would probably be willing to say maybe a mile
 
 [00:04:02] Linda Moulton Howe:  
 And a half?
 
-[00:04:03] Dave Fleury:  
+[00:04:03] Dave Fluehe:  
 A mile and a half.
 
 [00:04:04] Linda Moulton Howe:  
 Yeah, a mile and a half. And had they had any computer equipment actually go out?
 
-[00:04:08] Dave Fleury:  
+[00:04:08] Dave Fluehe:  
 No, it wasn't smoke. There was nothing there that was smoky. Just there was a real groaning sound like Ted had described. It was like a-
 
 [00:04:16] Linda Moulton Howe:  
 Oh, they had a morning impact out there as there had been at the radio station and the newspaper in the center of town, and then you're there in the afternoon, and you're experiencing firsthand seeing lights flicker.
 
-[00:04:28] Dave Fleury:  
+[00:04:28] Dave Fluehe:  
 And that's all. Hearing what the electrician say, they couldn't figure it out. It baffled the heck out of them.
 
 [00:04:32] Linda Moulton Howe:  
@@ -61,19 +61,19 @@ Did it burn those up?
 [00:04:55] Ted Randall:  
 No. I believe a lot of the energy entered through the antenna system, but there was. It's not just a cut and dry thing. In other words, you're not dealing with everything's properly grounded. I mean, Dave will account for that.
 
-[00:05:06] Dave Fleury:  
+[00:05:06] Dave Fluehe:  
 Yeah, yeah, it is. Everything is grounded and grounded and grounded and bypassed and grounded some more. You know. So it's not a lack of a ground. You know.
 
 [00:05:14] Ted Randall:  
 Yeah, I don't know either. It was also suggested by a, I guess, a physicist, that it was probably a lightning strike that would do this. And my comment was is that I mean I've dealt with lightning over and over again, putting stations back on the and repairing all sorts of damage from lightning. And I've seen dead animals and things around tower sites. Yeah, but there was no lightning on Friday. Well, they were talking about clear day, clear sky lightning, a phenomenon that takes place. But even then, these birds were from one end of city park to the other, which is how many square. I mean, we've got at least a mile in diameter.
 
-[00:05:53] Dave Fleury:  
+[00:05:53] Dave Fluehe:  
 Right. I actually picked up one of the dead birds of several days after I apparently this had happened. Ted had told me about it. I went down there and did some investigating, and it didn't look like a lot of the trees that had been burned looked like looked kind of like sunburn. Is what it looked like. It didn't look kind of like microwave radiation because I've done a lot of experimenting with that.
 
 [00:06:08] Linda Moulton Howe:  
 It did not look like microwave.
 
-[00:06:09] Dave Fleury:  
+[00:06:09] Dave Fluehe:  
 No, it did not look like microwave radiation. It looked like that there could be a possibility of electrostatic discharge. When I looked at the bird, it looked like it had been fried.
 
 [00:06:19] Linda Moulton Howe:  
@@ -82,19 +82,19 @@ Ted, this morning at 4 a.m. on you had another power surge at the radio station 
 [00:06:27] Ted Randall:  
 Right, and I'm just very curious. Did you lose power in Hartsville this morning, or do you not?
 
-[00:06:35] Dave Fleury:  
+[00:06:35] Dave Fluehe:  
 Yes, as a matter of fact, it did, and I called the sheriff's department on it. Knocked out all the cameras and had to reset my clock. It was about four, four thirty in the morning, and I called the sheriff's department. She said it only went off for a couple of seconds. Over here, it went off for about a minute.
 
 [00:06:46] Linda Moulton Howe:  
 And did anybody know of anything that occurred in-
 
-[00:06:49] Dave Fleury:  
+[00:06:49] Dave Fluehe:  
 No, sheriff's department didn't know either.
 
 [00:06:52] Ted Randall:  
 No, and I've not been able to get an answer that there was a gentleman from Tri County Electric out to the station today that said they're replacing all the wires, all the feed to City Park. And he couldn't tell me why they were doing that. And I asked him why it went out this morning at 4:30. And once again, he didn't know anything about it. We made the decision that we're moving all the computers and everything to Cedar Vine Manor, and we're gonna because we just we can't continue this. This morning we lost a couple of network cards, and we're down for a long period of time. Well, don't you know what that what it caused you there at the with your cameras and whatnot?
 
-[00:07:28] Dave Fleury:  
+[00:07:28] Dave Fluehe:  
 Oh yeah.
 
 [00:07:29] Ted Randall:  
@@ -179,7 +179,7 @@ And it happened at exactly 10:05 p.m. And that was as afternoon, Art.
 Holy smokes, Linda! I, you know, I'm not a physicist, but I don't look ball lightning or lightning itself would be more localized. It wouldn't cover a mile.
 
 [00:15:08] Linda Moulton Howe:  
-Yes, the size of this that has grown as they have examined the park area around the station. For people who might not be familiar with Hartsville, it covers many acres. This downtown Central Park and the radio station it covers five of the acres in the sort of in the center of the park. And at first they thought that the fried birds were confined around the perimeter of the station. In fact, they have found these birds from one end of the city park all the way to the other, covering a mile. And clearly now the Dave Fleury being in the insurance company in the afternoon when they were still experiencing power surges that the electrical people who were out there were completely baffled and could not explain. So far today, no one really has a complete, successful explanation for what has happened, and everyone agrees that if this is a natural phenomenon, let's say, it needs to be understood because if it had this effect on birds, what about the kids that might be playing in the jungle gym and the monkey bars? There's a big, elaborate kids' park right nearby.
+Yes, the size of this that has grown as they have examined the park area around the station. For people who might not be familiar with Hartsville, it covers many acres. This downtown Central Park and the radio station it covers five of the acres in the sort of in the center of the park. And at first they thought that the fried birds were confined around the perimeter of the station. In fact, they have found these birds from one end of the city park all the way to the other, covering a mile. And clearly now the Dave Fluehe being in the insurance company in the afternoon when they were still experiencing power surges that the electrical people who were out there were completely baffled and could not explain. So far today, no one really has a complete, successful explanation for what has happened, and everyone agrees that if this is a natural phenomenon, let's say, it needs to be understood because if it had this effect on birds, what about the kids that might be playing in the jungle gym and the monkey bars? There's a big, elaborate kids' park right nearby.
 
 [00:16:26] Art Bell:  
 Linda, hold on. We're going to take a break here at the bottom of the hour, and we'll be back.
