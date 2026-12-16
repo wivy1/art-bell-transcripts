@@ -845,7 +845,13 @@ Hi, Art. This is Barbara in Oregon.
 Barbara in Oregon.
 
 [01:40:05] Caller 3 (Barbara):  
-Hi, Dannion. Art, I want to thank you for being so open-minded and and and having people like Dannion on the on the on your show. Sure. Dannion, I'm. I've written to you. I'm one of the probably many people who've written to you after they seen you on TV, and and I went to buy *Saved by the Light*, and it was sold out when it first came out. The clerk at the store asked, " what's the big deal with this book. And it sold a lot of copies. It sold a couple million copies. Yeah, I, I just, I wanted to thank you. There's, there's something, but I have a question. That as a baby boomer, I was born in 1953, and as I look back over my life, and you know, everything from having to get in the hall for air raid drills when I was younger, and you know, moving through the 60s and the 70s, the whole thing, the rules changed, and they're about to change again. Drastically. Okay. My parents tried to pass on what they thought was a set of enduring rules to me, and it's never quite fit. About 10 years ago, I was. I was kind of shaken awake. I call it kind of being spiritually kicked in the behind, you know, to wake up.
+Hi, Dannion. Art, I want to thank you for being so open-minded and and and having people like Dannion on the on the on your show. Sure. Dannion, I'm. I've written to you. I'm one of the probably many people who've written to you after they seen you on TV, and and I went to buy *Saved by the Light*, and it was sold out when it first came out. The clerk at the store asked, "What's the big deal with this book?"
+
+[01:40:34] Dannion Brinkley:  
+And it sold a lot of copies. It sold a couple million copies.
+
+[01:40:38] Caller 3 (Barbara):  
+Yeah, I, I just, I wanted to thank you. There's, there's something, but I have a question. That as a baby boomer, I was born in 1953, and as I look back over my life, and you know, everything from having to get in the hall for air raid drills when I was younger, and you know, moving through the 60s and the 70s, the whole thing, the rules changed, and they're about to change again. Drastically. Okay. My parents tried to pass on what they thought was a set of enduring rules to me, and it's never quite fit. About 10 years ago, I was. I was kind of shaken awake. I call it kind of being spiritually kicked in the behind, you know, to wake up.
 
 [01:41:21] Dannion Brinkley:  
 Happens to a lot of us, honey. It took
