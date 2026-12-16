@@ -230,7 +230,7 @@ Yes. Good evening, Art.
 Good evening.
 
 [00:29:59] Caller 5 (George):  
-Pleasure talking with you. This is George listening to on WABC in New York.
+Pleasure talking with you. This is George listening to you on WABC in New York.
 
 [00:30:03] Art Bell:  
 Hi, George.
