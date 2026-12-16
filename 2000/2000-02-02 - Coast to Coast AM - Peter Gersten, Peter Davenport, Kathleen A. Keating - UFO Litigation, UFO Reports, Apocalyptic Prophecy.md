@@ -3435,10 +3435,10 @@ That's the whole idea.
 And I think that's the whole exactly the whole idea behind it. And so it's kind of like, okay, now I I understand it a little bit more. I mean, my husband totally believes in in this sort of thing and and reincarnation. I don't believe in reincarnation either. It doesn't square with the Catholic religion.
 
 [03:09:40] Art Bell:  
-And I'm sorry to have to break it off, but we are out of time, Kathleen. It has been amazing having you on tonight. Thanks for the
+And I'm sorry to have to break it off, but we are out of time, Kathleen. It has been amazing having you on tonight.
 
 [03:09:48] Kathleen A. Keating:  
-Chance, Art.
+Thanks for the chance, Art.
 
 [03:09:48] Art Bell:  
 I can say, and your book is called The Final Warning, and the phone number to get that at an incredibly, what, 50% discount? More than 50%?
