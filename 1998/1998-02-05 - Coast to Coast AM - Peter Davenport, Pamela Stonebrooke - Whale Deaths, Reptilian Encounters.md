@@ -1757,10 +1757,10 @@ I really am not aware of a tongue.
 But lizards have tongues.
 
 [01:55:13] Pamela Stonebrooke:  
-I guess so, but
+I guess so, but we didn't kiss. We did not kiss.
 
 [01:55:16] Art Bell:  
-I believe big four did kiss. Oh, no kissing.
+Oh, no kissing.
 
 [01:55:19] Pamela Stonebrooke:  
 He the only thing that the entity did was he did lean down by my neck, and that's the only.
