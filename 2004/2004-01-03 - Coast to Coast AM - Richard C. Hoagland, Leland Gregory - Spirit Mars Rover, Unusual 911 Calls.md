@@ -1021,19 +1021,19 @@ I'm ready for it. All right.
 [00:51:28] Unknown Speaker 3:  
 We're going to give that away. We're going to draw that on the 17th of March. But if you heard it, give us a buzz. Let's get eight callers in, shall we? Okay. Hello, Triple M. Yes, Howard. Hello. What's your name?
 
-[00:51:37] Caller 7 (Mark):  
+[00:51:37] Phone caller 7 (Mark) (recording):  
 Mark.
 
 [00:51:38] Unknown Speaker 3:  
 G'day, Mark. How you doing?
 
-[00:51:39] Caller 7 (Mark):  
+[00:51:39] Phone caller 7 (Mark) (recording):  
 Not too bad.
 
 [00:51:40] Unknown Speaker 3:  
 Mark, where are you from?
 
-[00:51:41] Caller 7 (Mark):  
+[00:51:41] Phone caller 7 (Mark) (recording):  
 Greenacre.
 
 [00:51:41] Unknown Speaker 3:  
@@ -1042,58 +1042,58 @@ Greenacre.
 [00:51:44] Unknown Speaker 3:  
 A little joke there, Mark.
 
-[00:51:47] Caller 7 (Mark):  
+[00:51:47] Phone caller 7 (Mark) (recording):  
 Yes, I know.
 
 [00:51:48] Unknown Speaker 3:  
 How you going?
 
-[00:51:49] Caller 7 (Mark):  
+[00:51:49] Phone caller 7 (Mark) (recording):  
 Not too well.
 
 [00:51:50] Unknown Speaker 3:  
 Now listen, Mark. Are you an AC/DC fan?
 
-[00:51:52] Caller 7 (Mark):  
+[00:51:52] Phone caller 7 (Mark) (recording):  
 Yes.
 
 [00:51:53] Unknown Speaker 3:  
 Do you have a motorcycle license?
 
-[00:51:55] Caller 7 (Mark):  
+[00:51:55] Phone caller 7 (Mark) (recording):  
 No, but I'll get one if I win it.
 
 [00:51:57] Unknown Speaker 3:  
 Okay.
 
-[00:51:57] Caller 7 (Mark):  
+[00:51:57] Phone caller 7 (Mark) (recording):  
 When I,
 
-[00:51:58] Caller 7 (Mark):  
+[00:51:58] Phone caller 7 (Mark) (recording):  
 I'm gonna win it.
 
 [00:51:59] Unknown Speaker 3:  
 You're gonna win. You're gonna win. I like that confidence. Well, okay. We've got to ask you a question, mate, before we can put you in the barrel.
 
-[00:52:04] Caller 7 (Mark):  
+[00:52:04] Phone caller 7 (Mark) (recording):  
 Yeah.
 
 [00:52:04] Unknown Speaker 3:  
 Okay. Spell AC/DC.
 
-[00:52:07] Caller 7 (Mark):  
+[00:52:07] Phone caller 7 (Mark) (recording):  
 A D.
 
 [00:52:08] Unknown Speaker 3:  
 Do you believe this?
 
-[00:52:11] Caller 7 (Mark):  
+[00:52:11] Phone caller 7 (Mark) (recording):  
 A C.
 
 [00:52:12] Unknown Speaker 3:  
 I'm gonna ask you again. How do you spell AC/DC?
 
-[00:52:17] Caller 7 (Mark):  
+[00:52:17] Phone caller 7 (Mark) (recording):  
 A D A C.
 
 [00:52:20] Unknown Speaker 3:  
@@ -1102,19 +1102,19 @@ Mark,
 [00:52:23] Unknown Speaker 3:  
 One more time, Mark. How do you spell AC/DC?
 
-[00:52:25] Caller 7 (Mark):  
+[00:52:25] Phone caller 7 (Mark) (recording):  
 I'll show you in a minute,
 
 [00:52:26] Unknown Speaker 3:  
 Mark. Just Mark, Mark, Mark.
 
-[00:52:30] Caller 7 (Mark):  
+[00:52:30] Phone caller 7 (Mark) (recording):  
 Yeah, yes.
 
 [00:52:31] Unknown Speaker 3:  
 Say A C. Spell A C. Spell A C D C.
 
-[00:52:34] Caller 7 (Mark):  
+[00:52:34] Phone caller 7 (Mark) (recording):  
 [unclear: I] spell A A A D D C. A A D A A. Oh, I'm getting this all wrong.
 
 [00:52:42] Unknown Speaker 3:  
@@ -1123,22 +1123,22 @@ You are, Mark. You are. You're getting it seriously wrong. Just tuned in. Mark i
 [00:52:49] Unknown Speaker 3:  
 Mark, we're going to give him a copy of ACDC's new album Stiff Upper Lip if he can spell ACDC. Mark, just spell ACDC.
 
-[00:52:56] Caller 7 (Mark):  
+[00:52:56] Phone caller 7 (Mark) (recording):  
 A D
 
-[00:52:57] Caller 7 (Mark):  
+[00:52:57] Phone caller 7 (Mark) (recording):  
 D.
 
 [00:52:57] Unknown Speaker 3:  
 Oh yeah, idiot! It's ACDC.
 
-[00:52:58] Caller 7 (Mark):  
+[00:52:58] Phone caller 7 (Mark) (recording):  
 A C A C D C. A C. A C.
 
 [00:53:03] Unknown Speaker 3:  
 Look, just have a sec. AC/DC. Just say that.
 
-[00:53:06] Caller 7 (Mark):  
+[00:53:06] Phone caller 7 (Mark) (recording):  
 A C D C.
 
 [00:53:08] Unknown Speaker 3:  
@@ -1147,16 +1147,16 @@ Yes.
 [00:53:09] Unknown Speaker 3:  
 Yes, Mark. It wasn't that hard. Okay, Mark. Not only that, we're going to give you a a copy of your favorite AC/DC album? Do you have a favourite copy?
 
-[00:53:17] Caller 7 (Mark):  
+[00:53:17] Phone caller 7 (Mark) (recording):  
 Ah, anything AC/DC is good. Oh,
 
-[00:53:21] Caller 7 (Mark):  
+[00:53:21] Phone caller 7 (Mark) (recording):  
 I'll get to write one of these.
 
 [00:53:23] Unknown Speaker 3:  
 Okay, how about we give you a copy of Back in Black, which is fantastic.
 
-[00:53:27] Caller 7 (Mark):  
+[00:53:27] Phone caller 7 (Mark) (recording):  
 Oh yeah!
 
 [00:53:28] Unknown Speaker 3:  
@@ -1339,91 +1339,91 @@ Here we go.
 [01:05:18] Unknown Speaker 4:  
 Hi, ma'am, can I help you?
 
-[01:05:20] Caller 8:  
+[01:05:20] 911 caller 8 (recording):  
 Yes. Would you tell me how to put batteries in my old fan here? It says I have a double A battery, but on here it says one double A plus, and then the bottom says plus double A one.
 
 [01:05:35] Unknown Speaker 4:  
 Okay.
 
-[01:05:36] Caller 8:  
+[01:05:36] 911 caller 8 (recording):  
 How do I how do I do that?
 
 [01:05:38] Unknown Speaker 4:  
 Did you open it up where the batteries go in?
 
-[01:05:40] Caller 8:  
+[01:05:40] 911 caller 8 (recording):  
 Yes.
 
 [01:05:40] Unknown Speaker 4:  
 Okay. Is there any directions as far as which one? Because you see where the plus is.
 
-[01:05:44] Caller 8:  
+[01:05:44] 911 caller 8 (recording):  
 I see where. it's a little round, little round wires.
 
 [01:05:50] Unknown Speaker 4:  
 Okay. Are you having trouble putting them in the right way?
 
-[01:05:54] Caller 8:  
+[01:05:54] 911 caller 8 (recording):  
 Yes, I am. I don't know how to put them in.
 
 [01:05:57] Unknown Speaker 4:  
 Okay. Well, why don't you try putting them in? make sure that the see the part where the bump is.
 
-[01:06:03] Caller 8:  
+[01:06:03] 911 caller 8 (recording):  
 Right.
 
 [01:06:03] Unknown Speaker 4:  
 That should be where it says plus.
 
-[01:06:05] Caller 8:  
+[01:06:05] 911 caller 8 (recording):  
 Right.
 
 [01:06:07] Unknown Speaker 4:  
 Yeah. So wherever it says plus, that should be where the bump is.
 
-[01:06:09] Caller 8:  
+[01:06:09] 911 caller 8 (recording):  
 Okay. And the top one says one double A plus.
 
 [01:06:16] Unknown Speaker 4:  
 Okay. Does it take one or two batteries?
 
-[01:06:18] Caller 8:  
+[01:06:18] 911 caller 8 (recording):  
 Two.
 
 [01:06:18] Unknown Speaker 4:  
 Two batteries?
 
-[01:06:19] Caller 8:  
+[01:06:19] 911 caller 8 (recording):  
 Yes. And the one at the bottom says plus double A one. And the battery has a plus on it, and the other battery has a plus on it.
 
 [01:06:30] Unknown Speaker 4:  
 Okay. Well, the plus is referring to the side of the battery, like the top part where the bump is.
 
-[01:06:36] Caller 8:  
+[01:06:36] 911 caller 8 (recording):  
 I see.
 
 [01:06:37] Unknown Speaker 4:  
 Okay. Put them in the same way. Put them in exactly the same way. If that doesn't work, take them out and switch them around and see if that works.
 
-[01:06:43] Caller 8:  
+[01:06:43] 911 caller 8 (recording):  
 Okay.
 
 [01:06:44] Unknown Speaker 4:  
 Okay.
 
-[01:06:44] Caller 8:  
+[01:06:44] 911 caller 8 (recording):  
 Thank Thank you, ma'am.
 
 [01:06:46] Unknown Speaker 4:  
 You're so welcome.
 
-[01:06:47] Caller 8:  
+[01:06:47] 911 caller 8 (recording):  
 God bless you.
 
 [01:06:48] Unknown Speaker 4:  
 Okay. God bless you too. Okay. Bye bye.
 
-[01:06:49] Caller 8:  
+[01:06:49] 911 caller 8 (recording):  
 Bye bye.
 
 [01:06:51] Art Bell:  
@@ -1486,25 +1486,25 @@ Really? Okay, let's let's let's take a listen.
 [01:09:54] Unknown Speaker 5:  
 Nine one one emergency.
 
-[01:09:55] Caller 9:  
+[01:09:55] 911 caller 9 (recording):  
 Okay, mostly you people are a bunch of bull . But if you'd like to do something that's really worthwhile, get it on to under the TV news stations at six o'clock and let the public know where in the hell all these butterflies came from today. Is that clear enough?
 
 [01:10:21] Unknown Speaker 5:  
 Butterflies?
 
-[01:10:22] Caller 9:  
+[01:10:22] 911 caller 9 (recording):  
 Yes. Where did they come from? Where did they come from?
 
 [01:10:28] Unknown Speaker 5:  
 Do you have a problem that police officers Doesn't can help you with, sir?
 
-[01:10:31] Caller 9:  
+[01:10:31] 911 caller 9 (recording):  
 What's that?
 
 [01:10:32] Unknown Speaker 5:  
 Do you have a problem that police officers can help you with?
 
-[01:10:36] Caller 9:  
+[01:10:36] 911 caller 9 (recording):  
 Yeah, well, no. I just want to know where all, and so does everybody else, where did all the butterflies come from today? Do you know little butterflies that fly through the air?
 
 [01:10:49] Unknown Speaker 5:  
@@ -1567,49 +1567,49 @@ I see. Here we go.
 [01:13:19] Unknown Speaker 6:  
 Nine one one. Dispatch.
 
-[01:13:21] Caller 10:  
+[01:13:21] 911 caller 10 (recording):  
 Oh, are you an officer?
 
 [01:13:24] Unknown Speaker 6:  
 I'm a dispatcher.
 
-[01:13:25] Caller 10:  
+[01:13:25] 911 caller 10 (recording):  
 Oh, how are you tonight?
 
 [01:13:26] Unknown Speaker 6:  
 I'm fine.
 
-[01:13:29] Caller 10:  
+[01:13:29] 911 caller 10 (recording):  
 Kid, don't laugh at me agree. if I ask you a question.
 
 [01:13:31] Unknown Speaker 6:  
 Okay.
 
-[01:13:33] Caller 10:  
+[01:13:33] 911 caller 10 (recording):  
 This is kind of stupid. But my friend wants to know if she could take one of the homeless men off the street and live with him, would it be against the law?
 
 [01:13:49] Unknown Speaker 6:  
 If it would be against the law?
 
-[01:13:50] Caller 10:  
+[01:13:50] 911 caller 10 (recording):  
 Uh-huh.
 
 [01:13:51] Unknown Speaker 6:  
 No, it's not.
 
-[01:13:52] Caller 10:  
+[01:13:52] 911 caller 10 (recording):  
 If they had sex, would it be against the law?
 
 [01:13:55] Unknown Speaker 6:  
 No. No.
 
-[01:13:56] Caller 10:  
+[01:13:56] 911 caller 10 (recording):  
 It wouldn't?
 
 [01:13:57] Unknown Speaker 6:  
 Uh-uh. Not if they both agree.
 
-[01:13:58] Caller 10:  
+[01:13:58] 911 caller 10 (recording):  
 Oh,
 
 [01:14:02] Art Bell:  
@@ -1669,25 +1669,25 @@ Yes,
 [01:15:00] Leland Gregory:  
 This man was pulled over for drunk driving, and was answering some routine questions. And he, I thought he gave such a clever answer to one of the questions that I thought your your your audience would like to hear it. Here we go.
 
-[01:15:13] Caller 11:  
+[01:15:13] Traffic stop participant 11 (recording):  
 Man, I didn't do nothing wrong.
 
 [01:15:14] Unknown Speaker 7:  
 Got your truck stuck out here in the field. You're out here driving the truck and you're drunk. All right, I'm asked to take a couple tests for me. Stand back here.
 
-[01:15:22] Caller 11:  
+[01:15:22] Traffic stop participant 11 (recording):  
 I can't.
 
 [01:15:24] Unknown Speaker 7:  
 You can't? Why not?
 
-[01:15:31] Caller 11:  
+[01:15:31] Traffic stop participant 11 (recording):  
 Well, one reason, I'm drunk, man.
 
 [01:15:34] Unknown Speaker 7:  
 You're drunk. What's your level of education?
 
-[01:15:36] Caller 11:  
+[01:15:36] Traffic stop participant 11 (recording):  
 I got 20 years of education. I graduated tenth grade twice.
 
 [01:15:49] Unknown Speaker 7:  
@@ -1696,13 +1696,13 @@ Okay.
 [01:15:52] Unknown Speaker 7:  
 You graduated tenth grade twice.
 
-[01:15:53] Caller 11:  
+[01:15:53] Traffic stop participant 11 (recording):  
 Yeah.
 
 [01:15:54] Unknown Speaker 7:  
 So you've got 20 years of education.
 
-[01:15:56] Caller 11:  
+[01:15:56] Traffic stop participant 11 (recording):  
 Yeah. Together, I'm drunker than a skunk.
 
 [01:16:00] Art Bell:  
@@ -1741,40 +1741,40 @@ I mean I'm sure the police officers have heard so much. You know, like you said,
 [01:17:26] Art Bell:  
 In fact, I'll do that one again. Hold on.
 
-[01:17:29] Caller 11:  
+[01:17:29] Traffic stop participant 11 (recording):  
 Man, I ain't doing nothing wrong.
 
 [01:17:31] Unknown Speaker 7:  
 Get your truck stuck out here in the field. You're out here driving the truck and you're drunk. All right, I'm asking you to take a couple tests for me. Stand back here.
 
-[01:17:39] Caller 11:  
+[01:17:39] Traffic stop participant 11 (recording):  
 I can't.
 
 [01:17:39] Unknown Speaker 7:  
 You can't? Why not?
 
-[01:17:44] Caller 11:  
+[01:17:44] Traffic stop participant 11 (recording):  
 Well, one reason I I'm drunk, man.
 
 [01:17:51] Unknown Speaker 7:  
 You're drunk. What's your level of education?
 
-[01:17:52] Caller 11:  
+[01:17:52] Traffic stop participant 11 (recording):  
 I got 20 years of education. I graduated grade twice.
 
 [01:18:08] Unknown Speaker 7:  
 Okay. You graduated tenth grade twice.
 
-[01:18:10] Caller 11:  
+[01:18:10] Traffic stop participant 11 (recording):  
 Yeah.
 
 [01:18:10] Unknown Speaker 7:  
 And so you've got 20 years of education.
 
-[01:18:12] Caller 11:  
+[01:18:12] Traffic stop participant 11 (recording):  
 Yeah.
 
-[01:18:14] Caller 11:  
+[01:18:14] Traffic stop participant 11 (recording):  
 I'm drunker than a skunk.
 
 [01:18:17] Leland Gregory:  
@@ -1879,13 +1879,13 @@ Top of the morning! We, as in the U.S., as in us, the United States, we're havin
 [01:25:22] Unknown Speaker 8:  
 I have to inform you that you're under arrest for possession of a large quantity of marijuana. While I was down in the trunk, I'll need you to wait in the squad car while we search for the rest of your vehicle. Three-speed.
 
-[01:25:36] Caller 12:  
+[01:25:36] Traffic stop participant 12 (recording):  
 God almighty! Oh, I can't believe it! Oh, no! No! No! No! God, I can't believe it! Oh, my God! Oh, my God! oh my god help me help me god help me oh my god
 
-[01:26:14] Caller 12:  
+[01:26:14] Traffic stop participant 12 (recording):  
 Yeah, it sure not. I know it. Ha ha ha ha!
 
-[01:26:55] Caller 12:  
+[01:26:55] Traffic stop participant 12 (recording):  
 Yelling at me.
 
 [01:26:55] Art Bell:  
@@ -1936,22 +1936,22 @@ Oh, is it? Oh yeah. All right, number six.
 [01:28:02] Unknown Speaker 9:  
 Can I explain it to you, sir? So you'll know what you need to do.
 
-[01:28:05] Caller 13:  
+[01:28:05] Traffic stop participant 13 (recording):  
 I know what I do. You're ripping me off, and I didn't deserve it because I didn't do nothing wrong. Your police set that pipeline driving right back forth to get someone in the forty miles of whatever frig it is. I never saw the sign. I saw it fifty five, and I was doing fifty seven. That's all I know. Now just give me the damn thing, and I'll look at the date. If I'm working, I'll pay the fine because I can't afford to take a day off. And if I'm not working, I plead not guilty because I know too well I'm not guilty. Just give me the damn thing. Let me get out of here.
 
 [01:28:31] Unknown Speaker 9:  
 Well, I need you to do a sign of the X so I can explain this to you.
 
-[01:28:38] Caller 13:  
+[01:28:38] Traffic stop participant 13 (recording):  
 Ain't no explaining. I got picked up for speeding before. You're guilty and you pay the fine and hope your insurance don't go up. And you try not to speed the next time.
 
-[01:28:48] Caller 13:  
+[01:28:48] Traffic stop participant 13 (recording):  
 And that's what I've been trying to do for four or five years, and it's worked damn good. Until I run into you, you.
 
 [01:28:53] Unknown Speaker 9:  
 So green copies for your record, sir.
 
-[01:28:55] Caller 13:  
+[01:28:55] Traffic stop participant 13 (recording):  
 I don't.
 
 [01:28:55] Unknown Speaker 9:  
@@ -1960,52 +1960,52 @@ All right.
 [01:28:57] Unknown Speaker 9:  
 Point copy needs to be mailed in within 20 days. Okay. Make sure you read these.
 
-[01:29:01] Caller 13:  
+[01:29:01] Traffic stop participant 13 (recording):  
 I can't read, and I put this stuff away. I get bills in the mail all the time. I don't even look at it. All right. Just tell me what I do. Lincoln Court.
 
 [01:29:08] Unknown Speaker 9:  
 No.
 
-[01:29:09] Caller 13:  
+[01:29:09] Traffic stop participant 13 (recording):  
 Where?
 
 [01:29:10] Unknown Speaker 9:  
 Read the instructions here. This says you have 20 days to respond to this summons. Read the back of this hard copy. This will explain how you can have a trial if you want one. On the back that will explain it. Attaches an envelope. Okay. Put a stamp on that. You mail that in. I'll tell you what to do.
 
-[01:29:26] Caller 13:  
+[01:29:26] Traffic stop participant 13 (recording):  
 I can forward the
 
 [01:29:27] Unknown Speaker 9:  
 Stamp. The fine's right here, sir. It's a hundred and thirty-seven dollars and fifty cents.
 
-[01:29:32] Caller 13:  
+[01:29:32] Traffic stop participant 13 (recording):  
 You're f**king crazy! I can't. You're crazy.
 
-[01:29:37] Caller 13:  
+[01:29:37] Traffic stop participant 13 (recording):  
 My wife took money out of her. Damn accountant. She's working to pay my insurance, so I wouldn't get picked up for. You're f**king crazy.
 
 [01:29:45] Unknown Speaker 9:  
 If you don't pick this up, sir, I'm going to summon you for littering.
 
-[01:29:48] Caller 13:  
+[01:29:48] Traffic stop participant 13 (recording):  
 I'll pick the f\*\*king a hundred. Are you f\*\*king crazy? I wasn't speeding. You damn
 
-[01:29:57] Caller 13:  
+[01:29:57] Traffic stop participant 13 (recording):  
 A hundred and some dollars?! Jesus f\*\*\*ing a\*\* Christ! I've never heard of a thing like that in my life! You f\*\*\*ing a\*\*hole! You f\*\*\*ing a\*\*hole! Let me get the f\*\*\* out of your f\*\*\*ing f\*\*\*ing damn miserable f\*\*\*ing... Jesus Christ!
 
 [01:30:15] Unknown Speaker 9:  
 We're giving you a warning on the failure to produce insurance. That's expired.
 
-[01:30:21] Caller 13:  
+[01:30:21] Traffic stop participant 13 (recording):  
 Didn't I give you another one?
 
 [01:30:22] Unknown Speaker 9:  
 No.
 
-[01:30:23] Caller 13:  
+[01:30:23] Traffic stop participant 13 (recording):  
 My wife told me it was expired today. She went paid her cashier and only got her hat. I'll have to plead guilty if I got to work because I can't take the board to take the day off. Damn fool! Now just give me the damn thing. Let me get out of here. I didn't do nothing wrong, and I know I did. Now let me get the out of here. I got to get. I ain't in no hurry, but I did want to get some pills for my dog.
 
-[01:30:44] Caller 13:  
+[01:30:44] Traffic stop participant 13 (recording):  
 Bye. Bye, bye, bye.
 
 [01:30:54] Art Bell:  
@@ -2068,31 +2068,31 @@ Here we go.
 [01:32:02] 911 dispatcher:  
 911 emergency.
 
-[01:32:04] Caller 14:  
+[01:32:04] 911 caller 14 (recording):  
 I look. My legs they itch so bad. I think I'm going to go crazy.
 
 [01:32:12] 911 dispatcher:  
 Okay, your legs itch very bad.
 
-[01:32:14] Caller 14:  
+[01:32:14] 911 caller 14 (recording):  
 Are you listening to me?
 
 [01:32:15] 911 dispatcher:  
 I sure am.
 
-[01:32:16] Caller 14:  
+[01:32:16] 911 caller 14 (recording):  
 Well, all right now. My legs are itching so bad.
 
 [01:32:20] 911 dispatcher:  
 Uh-huh.
 
-[01:32:21] Caller 14:  
+[01:32:21] 911 caller 14 (recording):  
 They're driving me crazy.
 
 [01:32:24] 911 dispatcher:  
 Okay, would you like to speak with the paramedics?
 
-[01:32:27] Caller 14:  
+[01:32:27] 911 caller 14 (recording):  
 I would like to speak to them, please. Thank you.
 
 [01:32:29] 911 dispatcher:  
@@ -2101,79 +2101,79 @@ Here, let me transfer you. Hold on, please.
 [01:32:33] Fire dispatcher:  
 Fire emergency.
 
-[01:32:35] Caller 14:  
+[01:32:35] 911 caller 14 (recording):  
 Hello, is this the medics?
 
 [01:32:37] Fire dispatcher:  
 This is the fire department.
 
-[01:32:39] Caller 14:  
+[01:32:39] 911 caller 14 (recording):  
 The fire department?
 
 [01:32:41] Fire dispatcher:  
 Uh-huh. What did you need?
 
-[01:32:42] Caller 14:  
+[01:32:42] 911 caller 14 (recording):  
 Well, I don't, I have no fire. I have no fire.
 
 [01:32:44] Fire dispatcher:  
 Okay, you need paramedics?
 
-[01:32:46] Caller 14:  
+[01:32:46] 911 caller 14 (recording):  
 Excuse me?
 
 [01:32:46] Fire dispatcher:  
 Do you need paramedics?
 
-[01:32:48] Caller 14:  
+[01:32:48] 911 caller 14 (recording):  
 Uh, I don't know whether I need paramedics. I don't know.
 
 [01:32:53] Fire dispatcher:  
 What's the problem?
 
-[01:32:54] Caller 14:  
+[01:32:54] 911 caller 14 (recording):  
 My legs, my legs are itching something terrible. It's been that way for two or three days now.
 
 [01:33:01] Fire dispatcher:  
 Okay, how is your breathing?
 
-[01:33:03] Caller 14:  
+[01:33:03] 911 caller 14 (recording):  
 My breathing is fine. It's just that my legs itch me something terrible.
 
 [01:33:08] Fire dispatcher:  
 Is there a rash on it?
 
-[01:33:09] Caller 14:  
+[01:33:09] 911 caller 14 (recording):  
 A rash? That's right. I've been to the doctor, and I have a rash on my legs. Do you understand?
 
 [01:33:19] Fire dispatcher:  
 Uh-huh.
 
-[01:33:20] Caller 14:  
+[01:33:20] 911 caller 14 (recording):  
 I'm not going crazy. I have all my marbles. Do you understand? Just my legs.
 
 [01:33:26] Fire dispatcher:  
 Is there any pain with that?
 
-[01:33:28] Caller 14:  
+[01:33:28] 911 caller 14 (recording):  
 Any pain?
 
 [01:33:29] Fire dispatcher:  
 Uh-huh.
 
-[01:33:30] Caller 14:  
+[01:33:30] 911 caller 14 (recording):  
 Just a very bad itch.
 
 [01:33:33] Fire dispatcher:  
 Okay. We'll be right there, okay?
 
-[01:33:35] Caller 14:  
+[01:33:35] 911 caller 14 (recording):  
 Now, look, I don't want to spend a lot of money on [unclear: bandages] and things like that, because it is so, my legs itch me very bad.
 
 [01:33:44] Fire dispatcher:  
 That's fine. You can tell the paramedics when they get there, okay?
 
-[01:33:48] Caller 14:  
+[01:33:48] 911 caller 14 (recording):  
 All right. Thank you.
 
 [01:33:48] Fire dispatcher:  
@@ -2248,13 +2248,13 @@ Here we go.
 [01:36:28] Unknown Speaker 11:  
 Under Florida law, you are required to take chemical or physical breath test to determine the alcoholic content of your blood and or breath.
 
-[01:36:37] Caller 15:  
+[01:36:37] Traffic stop participant 15 (recording):  
 Hey, my nuts itch. Can I scratch them real quick?
 
 [01:36:39] Unknown Speaker 11:  
 No, wait till we finish.
 
-[01:36:40] Caller 15:  
+[01:36:40] Traffic stop participant 15 (recording):  
 Damn, they itch.
 
 [01:36:42] Unknown Speaker 11:  
@@ -2263,64 +2263,64 @@ Just
 [01:36:44] Unknown Speaker 11:  
 Under Florida law, you are required to take a chemical or physical breath test to determine the alcohol content of your blood and/or a urine test to detect the presence of a chemical or controlled substance.
 
-[01:36:54] Caller 15:  
+[01:36:54] Traffic stop participant 15 (recording):  
 They itch.
 
 [01:36:54] Unknown Speaker 11:  
 Inspection forms.
 
-[01:36:54] Caller 15:  
+[01:36:54] Traffic stop participant 15 (recording):  
 No, no, no.
 
 [01:36:55] Unknown Speaker 11:  
 Do you understand? If you refuse to take chemical or physical breath test or the urine test, your driving privileges will be suspended for one year for a first refusal.
 
-[01:37:08] Caller 15:  
+[01:37:08] Traffic stop participant 15 (recording):  
 They itch.
 
 [01:37:12] Unknown Speaker 11:  
 All right, you're full stone. An eighteen months. An eighteen months if you have previously refused these tests. Additionally, your refusal is submitted into evidence against you in any criminal or administrative proceeding. Do you understand?
 
-[01:37:25] Caller 15:  
+[01:37:25] Traffic stop participant 15 (recording):  
 This ain't funny.
 
 [01:37:27] Unknown Speaker 11:  
 Okay, I'm going to interpret this as refusal.
 
-[01:37:30] Caller 15:  
+[01:37:30] Traffic stop participant 15 (recording):  
 No, my my.
 
 [01:37:33] Unknown Speaker 11:  
 Are you are you willing to submit to testing? You want to take the breath test, Mister?
 
-[01:37:37] Caller 15:  
+[01:37:37] Traffic stop participant 15 (recording):  
 No.
 
 [01:37:38] Unknown Speaker 11:  
 Okay. Okay. Sir, you want to forego the other?
 
-[01:37:41] Caller 15:  
+[01:37:41] Traffic stop participant 15 (recording):  
 Yes, I do.
 
-[01:37:42] Caller 15:  
+[01:37:42] Traffic stop participant 15 (recording):  
 Do you stretch my nuts?
 
 [01:37:43] Unknown Speaker 11:  
 No, no. Due to your combative nature, basically we're not going to do the.
 
-[01:37:49] Caller 15:  
+[01:37:49] Traffic stop participant 15 (recording):  
 Or stretch my nuts?
 
 [01:37:50] Unknown Speaker 11:  
 No, we're not going to do that.
 
-[01:37:52] Caller 15:  
+[01:37:52] Traffic stop participant 15 (recording):  
 Can I stretch my nuts?
 
 [01:37:53] Unknown Speaker 11:  
 Sure.
 
-[01:37:54] Caller 15:  
+[01:37:54] Traffic stop participant 15 (recording):  
 Oh my God, sir!
 
 [01:37:57] Unknown Speaker 11:  
@@ -2368,25 +2368,25 @@ Here it goes.
 [01:40:21] Unknown Speaker 12:  
 Now on emergency.
 
-[01:40:23] Caller 16:  
+[01:40:23] Phone caller 16 (recording):  
 Hello. Hello. Yeah. Oh. I'm I need a taxi cab. I'm with the carnival.
 
 [01:40:35] Unknown Speaker 12:  
 Sir, this is the 911 emergency line.
 
-[01:40:37] Caller 16:  
+[01:40:37] Phone caller 16 (recording):  
 Ma'am.
 
 [01:40:37] Unknown Speaker 12:  
 This is 911.
 
-[01:40:40] Caller 16:  
+[01:40:40] Phone caller 16 (recording):  
 But every time I call the operator, some I can't get no operator.
 
 [01:40:46] Unknown Speaker 12:  
 Sir, this is an emergency phone line. We can't call a taxi cab for you on this line.
 
-[01:40:49] Caller 16:  
+[01:40:49] Phone caller 16 (recording):  
 Well, what did that mean to the operator? To the police department. To the operator.
 
 [01:40:57] Art Bell:  
@@ -2479,37 +2479,37 @@ There we go.
 [01:47:07] Unknown Speaker 13:  
 Police on fire. Do you have an emergency?
 
-[01:47:11] Caller 17:  
+[01:47:11] 911 caller 17 (recording):  
 Oh, just someone stuck
 
 [01:47:13] Unknown Speaker 13:  
 In house?
 
-[01:47:28] Caller 17:  
+[01:47:28] 911 caller 17 (recording):  
 No, I don't. I'm calling from the house.
 
 [01:47:28] Unknown Speaker 13:  
 How are we gonna find you?
 
-[01:47:29] Caller 17:  
+[01:47:29] 911 caller 17 (recording):  
 I'm stuck in the window.
 
 [01:47:32] Unknown Speaker 13:  
 You're stuck in the window.
 
-[01:47:32] Caller 17:  
+[01:47:32] 911 caller 17 (recording):  
 Right.
 
 [01:47:33] Unknown Speaker 13:  
 I thought you said somebody was breaking in there.
 
-[01:47:37] Caller 17:  
+[01:47:37] 911 caller 17 (recording):  
 Right. I'm breaking in now.
 
 [01:47:38] Unknown Speaker 13:  
 You're breaking into your own house?
 
-[01:47:38] Caller 17:  
+[01:47:38] 911 caller 17 (recording):  
 No, I'm getting this away.
 
 [01:47:38] Art Bell:  
@@ -2530,43 +2530,43 @@ Okay. track eleven, it is. Here we go.
 [01:47:42] Unknown Speaker 14:  
 Nine one one.
 
-[01:47:42] Caller 18:  
+[01:47:42] 911 caller 18 (recording):  
 Got my son and she won't let go.
 
 [01:47:43] Unknown Speaker 14:  
 So is it a snake?
 
-[01:47:43] Caller 18:  
+[01:47:43] 911 caller 18 (recording):  
 Yes.
 
 [01:47:43] Unknown Speaker 14:  
 Okay, so it's a python and he's got a hold of the hand and it's around the rest of the.
 
-[01:47:45] Caller 18:  
+[01:47:45] 911 caller 18 (recording):  
 She's on his index finger.
 
 [01:47:48] Unknown Speaker 14:  
 Okay. She keeps wrapping around his arm and
 
-[01:47:50] Caller 18:  
+[01:47:50] 911 caller 18 (recording):  
 As soon as I get part of her off of him.
 
 [01:47:53] Unknown Speaker 14:  
 So you just need, do you need paramedics or just, just need some, some big strong men to help you?
 
-[01:47:58] Caller 18:  
+[01:47:58] 911 caller 18 (recording):  
 Big strong. I can't get her to release her hold.
 
 [01:48:01] Unknown Speaker 14:  
 Okay, okay, hang on just a minute. Okay. How how big is the snake?
 
-[01:48:05] Caller 18:  
+[01:48:05] 911 caller 18 (recording):  
 She's about five feet long.
 
 [01:48:07] Unknown Speaker 14:  
 Okay.
 
-[01:48:07] Caller 18:  
+[01:48:07] 911 caller 18 (recording):  
 What did you do? You just put your hand in there and she got you. You should know better than to try to get her when she's this bad.
 
 [01:48:16] Unknown Speaker 15:  
@@ -2575,7 +2575,7 @@ I can't. I don't know how.
 [01:48:18] Unknown Speaker 14:  
 Ma'am, is he just on the arm? The snake? It's not on any other part of his body.
 
-[01:48:21] Caller 18:  
+[01:48:21] 911 caller 18 (recording):  
 On his finger.
 
 [01:48:22] Unknown Speaker 14:  
@@ -2587,70 +2587,70 @@ She's swallowing my finger. Ah. Ah.
 [01:48:32] Unknown Speaker 14:  
 Is that him I can hear?
 
-[01:48:33] Caller 18:  
+[01:48:33] 911 caller 18 (recording):  
 Yeah.
 
-[01:48:35] Caller 18:  
+[01:48:35] 911 caller 18 (recording):  
 I told you we should sell her.
 
 [01:48:36] Unknown Speaker 15:  
 So funny.
 
-[01:48:37] Caller 18:  
+[01:48:37] 911 caller 18 (recording):  
 I'm not laughing. They're sending the paramedics to get her off of you.
 
 [01:48:43] Unknown Speaker 14:  
 Has it ate lately?
 
-[01:48:44] Caller 18:  
+[01:48:44] 911 caller 18 (recording):  
 Yeah. Yeah, he just fed her.
 
 [01:48:46] Unknown Speaker 14:  
 Oh.
 
-[01:48:46] Caller 18:  
+[01:48:46] 911 caller 18 (recording):  
 He ate just barely.
 
 [01:48:47] Unknown Speaker 14:  
 Ate.
 
-[01:48:47] Caller 18:  
+[01:48:47] 911 caller 18 (recording):  
 Yeah, and that's why because she's she won't eat. Oh.
 
 [01:48:52] Unknown Speaker 14:  
 She's only eating mice. Uh huh.
 
-[01:48:55] Caller 18:  
+[01:48:55] 911 caller 18 (recording):  
 She normally eats. She can eat five or six of them at a time.
 
 [01:48:58] Unknown Speaker 14:  
 Uh huh.
 
-[01:48:59] Caller 18:  
+[01:48:59] 911 caller 18 (recording):  
 And he only fed her one.
 
 [01:49:00] Unknown Speaker 14:  
 Oh. Also, she's still hungry.
 
-[01:49:02] Caller 18:  
+[01:49:02] 911 caller 18 (recording):  
 She's yes. She's very hungry. He stuck his hand in the tank and she reached up and got him.
 
 [01:49:08] Unknown Speaker 14:  
 Oh.
 
-[01:49:09] Caller 18:  
+[01:49:09] 911 caller 18 (recording):  
 You can't feed her just one mouse. Gotta wait until we've got more. She's released. She's off him. Yeah.
 
 [01:49:17] Unknown Speaker 14:  
 Oh, good. Okay, they should be getting real close.
 
-[01:49:21] Caller 18:  
+[01:49:21] 911 caller 18 (recording):  
 Yeah, they're here.
 
 [01:49:22] Unknown Speaker 14:  
 Okay, I'll go ahead and let you go.
 
-[01:49:24] Caller 18:  
+[01:49:24] 911 caller 18 (recording):  
 Okay. Thanks.
 
 [01:49:25] Unknown Speaker 14:  
@@ -2677,43 +2677,43 @@ Yeah, he's like, see, I think he's swallowing my finger.
 [01:49:53] Art Bell:  
 Swallowing my finger. All right, hold on a second. Let's listen one more time. I heard none of that. I was listening to the pain. Mom,
 
-[01:50:01] Caller 18:  
+[01:50:01] 911 caller 18 (recording):  
 Stop my son, and she won't let go.
 
 [01:50:03] Unknown Speaker 14:  
 So is it a snake?
 
-[01:50:05] Caller 18:  
+[01:50:05] 911 caller 18 (recording):  
 Yes.
 
 [01:50:05] Unknown Speaker 14:  
 Okay, so it's a python, and he's got a hold of the hand, and it's around the rest of the.
 
-[01:50:09] Caller 18:  
+[01:50:09] 911 caller 18 (recording):  
 She's on his index finger.
 
 [01:50:12] Unknown Speaker 14:  
 Okay, she keeps wrapping around his arm,
 
-[01:50:15] Caller 18:  
+[01:50:15] 911 caller 18 (recording):  
 As soon as I get part of her off of him,
 
 [01:50:17] Unknown Speaker 14:  
 So you just need you need paramedics, or just just need some some big strong men to help you out.
 
-[01:50:23] Caller 18:  
+[01:50:23] 911 caller 18 (recording):  
 I can't get her to release her hold.
 
 [01:50:25] Unknown Speaker 14:  
 Okay, okay, hang on just a minute. Okay. How big is the snake?
 
-[01:50:30] Caller 18:  
+[01:50:30] 911 caller 18 (recording):  
 She's about five feet long.
 
 [01:50:31] Unknown Speaker 14:  
 Okay.
 
-[01:50:31] Caller 18:  
+[01:50:31] 911 caller 18 (recording):  
 What did you do? You just put your hand in there, and she got you. You should know better than to try to get her when she's this bad.
 
 [01:50:39] Unknown Speaker 15:  
@@ -2722,7 +2722,7 @@ I I don't know how.
 [01:50:42] Unknown Speaker 14:  
 Ma'am, is he just on the arm? The snake? It's not on any other part of his body.
 
-[01:50:46] Caller 18:  
+[01:50:46] 911 caller 18 (recording):  
 On his finger.
 
 [01:50:47] Unknown Speaker 14:  
@@ -2755,31 +2755,31 @@ I, I will listen to this again because we got it kind of out of context. But why
 [01:51:49] Unknown Speaker 13:  
 Police and fire, do you have an emergency?
 
-[01:52:13] Caller 17:  
+[01:52:13] 911 caller 17 (recording):  
 I got someone stuck in his window. He's trying to break into some white house.
 
 [01:52:20] Unknown Speaker 13:  
 What's the address, sir? Do you know the address of the house?
 
-[01:52:22] Caller 17:  
+[01:52:22] 911 caller 17 (recording):  
 No, I don't. I'm calling some house.
 
 [01:52:22] Unknown Speaker 13:  
 How are we going to find you?
 
-[01:52:26] Caller 17:  
+[01:52:26] 911 caller 17 (recording):  
 I'm stuck in the window.
 
 [01:52:26] Unknown Speaker 13:  
 You're stuck in the window.
 
-[01:52:27] Caller 17:  
+[01:52:27] 911 caller 17 (recording):  
 Right.
 
 [01:52:28] Unknown Speaker 13:  
 I thought you said somebody was breaking in there.
 
-[01:52:29] Caller 17:  
+[01:52:29] 911 caller 17 (recording):  
 Right.
 
 [01:52:30] Art Bell:  
@@ -2896,7 +2896,7 @@ I I can understand being upset about computers. Probably in life, there's very l
 [01:57:24] Unknown Speaker 16:  
 Technical support. I can do anything for you that a supervisor can do. I'm telling you that there's no one here who can help you.
 
-[01:57:33] Caller 19:  
+[01:57:33] Tech support caller 19 (recording):  
 I have to find the place.
 
 [01:57:33] Unknown Speaker 16:  
@@ -2905,76 +2905,76 @@ No, sir. You may not talk with the supervisor.
 [01:57:36] Unknown Speaker 16:  
 I can give you the number for the customer assistance center if you wish to file a complaint.
 
-[01:57:39] Caller 19:  
+[01:57:39] Tech support caller 19 (recording):  
 I do wish to file a complaint.
 
 [01:57:43] Unknown Speaker 16:  
 Okay. Their number is one eight hundred two three three three.
 
-[01:57:48] Caller 19:  
+[01:57:48] Tech support caller 19 (recording):  
 And I will file a complaint.
 
 [01:57:51] Unknown Speaker 16:  
 Okay, you're more than welcome to do that. I believe anyone you talk to will tell you that if you need help with software that makes you have to call a technician.
 
-[01:57:59] Caller 19:  
+[01:57:59] Tech support caller 19 (recording):  
 Don't talk to me like some stupid idiot. I know what I'm talking about, and you don't know what you're talking about.
 
 [01:58:06] Unknown Speaker 16:  
 Okay, sir.
 
-[01:58:06] Caller 19:  
+[01:58:06] Tech support caller 19 (recording):  
 Well.
 
-[01:58:09] Caller 19:  
+[01:58:09] Tech support caller 19 (recording):  
 I just try to be nice to people. You shouldn't be nasty. You should be cooperative.
 
 [01:58:13] Unknown Speaker 16:  
 I can't help you if I don't know how, sir.
 
-[01:58:15] Caller 19:  
+[01:58:15] Tech support caller 19 (recording):  
 Listen, don't talk to me that way. I'm a human being. I'm a person, and you don't have a right to talk condescending to me. And don't talk down to me. Who the hell do you think you are? I asked to speak to your
 
 [01:58:27] Unknown Speaker 16:  
 Sir.
 
-[01:58:30] Caller 19:  
+[01:58:30] Tech support caller 19 (recording):  
 Supervisor. I don't have to tell you why I want to talk to your supervisor. Who the hell do you think you are? You've got so many orders.
 
 [01:58:40] Unknown Speaker 16:  
 Well, I apologize if I upset you, sir.
 
-[01:58:43] Caller 19:  
+[01:58:43] Tech support caller 19 (recording):  
 Well,
 
 [01:58:43] Art Bell:  
 Yeah. You see, that is probably somebody who just installed a new operating system.
 
-[01:58:50] Caller 20:  
+[01:58:50] Tech support caller 20 (recording):  
 It was fine. And then I put.
 
 [01:58:54] Unknown Speaker 17:  
 Hey, ma'am, it's okay.
 
-[01:58:55] Caller 20:  
+[01:58:55] Tech support caller 20 (recording):  
 No, it's not. I just failed my midterm because of the stupid machine. God, into a life saver. I was in a stupid mood, letting people hear this.
 
 [01:58:59] Unknown Speaker 17:  
 Okay.
 
-[01:59:01] Caller 20:  
+[01:59:01] Tech support caller 20 (recording):  
 I can't get my computer to put anything but this one stupid paper. I can't.
 
 [01:59:13] Art Bell:  
 Okay. No, wait a minute. This one does require your understanding what you're hearing. I can see. This is a computer tech call from this woman who's obviously very upset. Now you you might understand why when you find out she lost all of her data when her computer crashed. Now this is not so funny. I mean you could lose work that you've been working on for months or something like that. Here it is again.
 
-[01:59:36] Caller 20:  
+[01:59:36] Tech support caller 20 (recording):  
 Now it's fine. And then I put.
 
 [01:59:41] Unknown Speaker 17:  
 Hey, ma'am, it's okay.
 
-[01:59:42] Caller 20:  
+[01:59:42] Tech support caller 20 (recording):  
 No, it's not because I just failed my midterm because of stupid me. God, into a life saver. I was a stupid me letting people use it. Okay, I can't get my comp my computer to print anything but this one stupid paper. I can't find it. I don't know where it is, it's not on my computer, and I can't get my computer to show What?
 
 [02:00:03] Unknown Speaker 17:  
@@ -2986,43 +2986,43 @@ You see, funny, but I I really do feel her pain.
 [02:00:35] Unknown Speaker 18:  
 Technical support.
 
-[02:00:36] Caller 21:  
+[02:00:36] Tech support caller 21 (recording):  
 Excuse me. Printer problem.
 
 [02:00:40] Unknown Speaker 18:  
 No, it's not part of the computer. Are you not sure what a paperclip is? No. This is the fifth time you know why you have the computer. Okay, it's not. It's not a part of your computer. It's just an office supply, a little metal rod, a little piece of metal that you use to hold two pieces of paper together.
 
-[02:00:59] Caller 21:  
+[02:00:59] Tech support caller 21 (recording):  
 Let me see. Because it can eat a lot of paper.
 
 [02:01:07] Unknown Speaker 18:  
 Okay. No, it's it it's not part of a part of the computer. No, it's just something that you would have laying around the house that you you take a stack of papers and use a paperclip to hold three or four pieces of paper together. Mhm. Do you know what I'm talking about?
 
-[02:01:22] Caller 21:  
+[02:01:22] Tech support caller 21 (recording):  
 Like a bed, but bed. Like a bed paper?
 
 [02:01:28] Unknown Speaker 18:  
 No. This is a. Do you know? It's a piece of it's a piece of wire metal. No. Okay, it's something that you could put. You see the small hole next to the CD slot?
 
-[02:01:41] Caller 21:  
+[02:01:41] Tech support caller 21 (recording):  
 Yes, no hole.
 
 [02:01:42] Unknown Speaker 18:  
 Okay, it's a piece of metal that you could stick into that hole to push a button that is inside of that hole.
 
-[02:01:53] Caller 21:  
+[02:01:53] Tech support caller 21 (recording):  
 Do you think the CD is not come out because something is not working well?
 
 [02:01:57] Unknown Speaker 18:  
 No, it's probably fine, but if you you need to get the CD out in order for the computer to come back up.
 
-[02:02:03] Caller 21:  
+[02:02:03] Tech support caller 21 (recording):  
 Okay. Yeah. I don't have this kind of paper.
 
 [02:02:08] Unknown Speaker 18:  
 Okay, it's a paper clip.
 
-[02:02:11] Caller 21:  
+[02:02:11] Tech support caller 21 (recording):  
 Is there is there is it?
 
 [02:02:13] Unknown Speaker 18:  
@@ -3067,25 +3067,25 @@ Yeah. Here it comes.
 [02:05:58] Unknown Speaker 19:  
 Thank you for calling SST Towing. Let me help you.
 
-[02:05:59] Caller 22:  
+[02:05:59] Phone caller 22 (recording):  
 I just picked up my ' 92 Accord from your lot, and there is a huge turd in the back seat.
 
 [02:06:06] Unknown Speaker 19:  
 A huge turd?
 
-[02:06:07] Caller 22:  
+[02:06:07] Phone caller 22 (recording):  
 Yes.
 
 [02:06:09] Unknown Speaker 19:  
 And there's there's what in the back seat?
 
-[02:06:10] Caller 22:  
+[02:06:10] Phone caller 22 (recording):  
 A a turd, a piece of a big ass human turd in the back seat of my car.
 
 [02:06:16] Unknown Speaker 19:  
 Ma'am, I assure you, our guys did not take a dump in your car. If you want to bring that car back, and we'll take a look at it.
 
-[02:06:23] Caller 22:  
+[02:06:23] Phone caller 22 (recording):  
 You oh you want to take a look at it?
 
 [02:06:37] Art Bell:  
@@ -3094,139 +3094,139 @@ All right. Well, for some reason we lost the audio on that, so we're going to ha
 [02:06:48] Unknown Speaker 19:  
 Thank you for calling SST Towing. How may I help you?
 
-[02:06:50] Caller 22:  
+[02:06:50] Phone caller 22 (recording):  
 I just picked up my ninety two Accord from your lot, and there is a huge turd in the back seat.
 
 [02:06:56] Unknown Speaker 19:  
 A huge turd?
 
-[02:06:57] Caller 22:  
+[02:06:57] Phone caller 22 (recording):  
 Yes.
 
 [02:06:59] Unknown Speaker 19:  
 And there's there's what in the back seat?
 
-[02:07:01] Caller 22:  
+[02:07:01] Phone caller 22 (recording):  
 A a turd, a piece of a big ass human turd in the back seat of my car.
 
 [02:07:07] Unknown Speaker 19:  
 Ma'am, I assure you, our guys did not take a dump in your car. If you want to bring that car back, and we'll take a look at it.
 
-[02:07:13] Caller 22:  
+[02:07:13] Phone caller 22 (recording):  
 You oh you want to take a look at it? My car is hot. It's that big ass turd in the back seat.
 
 [02:07:18] Unknown Speaker 19:  
 Okay, what would you like me to do?
 
-[02:07:20] Caller 22:  
+[02:07:20] Phone caller 22 (recording):  
 I said okay. How about I go to your house and pitch a loaf on your couch? How about that?
 
 [02:07:24] Unknown Speaker 19:  
 Ma'am, what would you like me to do to fix the situation?
 
-[02:07:27] Caller 22:  
+[02:07:27] Phone caller 22 (recording):  
 I want somebody to come over here, get this my backseat.
 
 [02:07:31] Unknown Speaker 19:  
 That's not going to happen.
 
-[02:07:33] Caller 22:  
+[02:07:33] Phone caller 22 (recording):  
 What do you mean it's not going to happen?
 
 [02:07:34] Unknown Speaker 19:  
 You can bring the car here and we can take a look at it.
 
-[02:07:36] Caller 22:  
+[02:07:36] Phone caller 22 (recording):  
 I am. I'm gonna bring it back there. You know what I'm gonna do? I'm gonna take a dump in every last car you got there. I'm gonna pee on your counter. I'm gonna do it all to show you how it feels. Okay. You know what? You sound like a big burly man. It probably came out your ass.
 
 [02:07:52] Unknown Speaker 19:  
 Oh yeah, I don't make it a habit of going out and taking a dump in the car.
 
-[02:07:56] Caller 22:  
+[02:07:56] Phone caller 22 (recording):  
 How much do you weigh?
 
 [02:07:58] Unknown Speaker 19:  
 About 400 pounds.
 
-[02:07:59] Caller 22:  
+[02:07:59] Phone caller 22 (recording):  
 That's your turd.
 
 [02:08:00] Unknown Speaker 19:  
 That's my turd.
 
-[02:08:01] Caller 22:  
+[02:08:01] Phone caller 22 (recording):  
 Yes.
 
 [02:08:02] Unknown Speaker 19:  
 That came up from a 400 pound man.
 
-[02:08:03] Caller 22:  
+[02:08:03] Phone caller 22 (recording):  
 This is a 400 pound man. Either that or gorilla. Okay. I'm driving this car right to my lawyer's office, and I'm gonna let the whole world see. You're gonna be on the news this evening, buddy. I'm get seven on my side. Watch, you gonna be on the news.
 
 [02:08:18] Unknown Speaker 19:  
 Can you describe the the piece of ? I mean, what's it look like?
 
-[02:08:22] Caller 22:  
+[02:08:22] Phone caller 22 (recording):  
 You know what it is. It came out your ass.
 
 [02:08:25] Art Bell:  
 He's got around the speakerphone now.
 
-[02:08:26] Caller 22:  
+[02:08:26] Phone caller 22 (recording):  
 Hell, you was kind of asking me what color. I tell you what, it smells ungodly. That's what it smells like. Smells like you sold your ass to the devil. That came from the pits of hell.
 
 [02:08:37] Unknown Speaker 19:  
 Well, how big is it? How long is it?
 
-[02:08:39] Caller 22:  
+[02:08:39] Phone caller 22 (recording):  
 It's about as long as my arm. I don't think it's fun. Why y'all? This is not fun. I got a damn two by four in my back seat. You know, I think this. I think this some racial shit too. That's what this is. Little kids are running away from it. Oh my! I'm glad y'all find this funny. Okay. You're probably on the steering wheel too, don't you? Oh, all right, all right.
 
 [02:09:11] Unknown Speaker 19:  
 How long does it look like it's been sitting there?
 
-[02:09:13] Caller 22:  
+[02:09:13] Phone caller 22 (recording):  
 Steve! right.
 
 [02:09:14] Unknown Speaker 19:  
 How how long does it look like it's been sitting there?
 
-[02:09:14] Caller 22:  
+[02:09:14] Phone caller 22 (recording):  
 Steve is coming off of it, okay. Steve, Steve is coming off of it.
 
 [02:09:21] Unknown Speaker 19:  
 Yes. He's gonna be there that long now,
 
-[02:09:28] Caller 22:  
+[02:09:28] Phone caller 22 (recording):  
 Huh? I am taking this. It's a fresh turn.
 
 [02:09:32] Unknown Speaker 19:  
 Okay. What you need to do is you need to bring that turn back, and we'll match it up. We got to line up. We'll match it up with the with the other turns that we have.
 
-[02:09:42] Caller 22:  
+[02:09:42] Phone caller 22 (recording):  
 Well, what you need to do is learn how to use a toilet.
 
 [02:09:46] Unknown Speaker 19:  
 Say you're not going to bring the shirt back to me.
 
-[02:09:48] Caller 22:  
+[02:09:48] Phone caller 22 (recording):  
 No, you know what?
 
 [02:09:49] Unknown Speaker 19:  
 This a sample.
 
-[02:09:50] Caller 22:  
+[02:09:50] Phone caller 22 (recording):  
 No, I'm starting to like it.
 
 [02:09:54] Unknown Speaker 19:  
 Gonna keep it as a fact.
 
-[02:09:55] Caller 22:  
+[02:09:55] Phone caller 22 (recording):  
 I'm going to keep it because it's a nice look. You know what? It's a nice conversation piece.
 
 [02:10:00] Unknown Speaker 19:  
 Okay, cool.
 
-[02:10:01] Caller 22:  
+[02:10:01] Phone caller 22 (recording):  
 Okay. Thanks, man.
 
 [02:10:02] Unknown Speaker 19:  
@@ -3343,49 +3343,49 @@ All right, track eleven. Here we go. Time to rock. Classic, by the way, I might 
 [02:13:56] Unknown Speaker 21:  
 This is the ambulance emergency line. Do you have an emergency?
 
-[02:14:00] Caller 23 (Joe):  
+[02:14:00] 911 caller 23 (Joe) (recording):  
 I need a ambulance.
 
 [02:14:03] Unknown Speaker 21:  
 Who is it?
 
-[02:14:04] Caller 23 (Joe):  
+[02:14:04] 911 caller 23 (Joe) (recording):  
 Joe.
 
 [02:14:04] Unknown Speaker 21:  
 Okay. Oh, where do you need us?
 
-[02:14:06] Caller 23 (Joe):  
+[02:14:06] 911 caller 23 (Joe) (recording):  
 I'm in my phone booth.
 
 [02:14:07] Unknown Speaker 21:  
 Okay. What's the address there?
 
-[02:14:12] Caller 23 (Joe):  
+[02:14:12] 911 caller 23 (Joe) (recording):  
 Hold on.
 
 [02:14:12] Unknown Speaker 21:  
 Okay, Joe. I need a location. What street are you on?
 
-[02:14:15] Caller 23 (Joe):  
+[02:14:15] 911 caller 23 (Joe) (recording):  
 I'm in the motherf\*\*ing phone booth at the stop and go. Yeah, I'm in the. That's it. I'm in the motherf\*\*ing stop and go. On on Wayman. How's my motherf\*\*ing? How's my car in in something? At the motherf\*\*ing stop and go. Yo.
 
 [02:14:35] Unknown Speaker 21:  
 Uh huh. Hello.
 
-[02:14:37] Caller 23 (Joe):  
+[02:14:37] 911 caller 23 (Joe) (recording):  
 Let me see. I'm in the motherf\*\*ing phone booth. Let me tell you what. I'm in. I'm going down the motherf\*\*ing road, driving my car, minding my own damn business, and a motherf\*\*ing deer jumped out and hit my car.
 
 [02:14:54] Unknown Speaker 21:  
 Okay, sir, are you injured?
 
-[02:14:56] Caller 23 (Joe):  
+[02:14:56] 911 caller 23 (Joe) (recording):  
 Now, let me tell you. I get out and pick the motherf**ing deer up. I thought he was dead. I put the motherfucker deer in my back seat, and I'm driving down the motherfucking road, and minding my own business. The motherfucker woke up and bit me in the back of my damn neck. He bit me and then kicked the out of my car. I'm in the motherfucking phone booth. The deer bit me in the neck. A big motherfucking dog came up and bit me in the leg. I hit him with the motherfucking tire iron, and I stabbed him. I stabbed him with my knife. So I got a hurt leg, and the motherfucking deer bit me in the neck. And the deer and the dog won't let me out of my phone booth because he wants the deer. Now who gets the deer? Me or the dog?
 
 [02:15:40] Unknown Speaker 21:  
 Okay, sir, are you injured?
 
-[02:15:42] Caller 23 (Joe):  
+[02:15:42] 911 caller 23 (Joe) (recording):  
 Yeah, my motherfucker deer bit me in the neck. Hold on. The mo fucking dog is biting me. Hold on. Get out of here, mo. Hold on. The mo fucking dog is
 
 [02:15:57] Art Bell:  
@@ -3445,7 +3445,7 @@ Yeah, he's really gagged and he's trying to call 911. And it's it shouldn't be f
 [02:17:48] Unknown Speaker 22:  
 911\.
 
-[02:17:50] Caller 24:  
+[02:17:50] 911 caller 24 (recording):  
 I am a victim of a robbery. I am bound and gagged and tied up with extension cords. I need the police.
 
 [02:18:01] Unknown Speaker 22:  
@@ -3457,19 +3457,19 @@ Okay, he said that he's a victim of a robbery. He's been tied up and gagged.
 [02:18:06] Unknown Speaker 22:  
 Where is he at? Can you give us your address?
 
-[02:18:10] Caller 24:  
+[02:18:10] 911 caller 24 (recording):  
 Six hundred orange.
 
 [02:18:13] Unknown Speaker 22:  
 Six hundred what?
 
-[02:18:15] Caller 24:  
+[02:18:15] 911 caller 24 (recording):  
 Orange.
 
 [02:18:17] Unknown Speaker 22:  
 Walnut? Orange?
 
-[02:18:19] Caller 24:  
+[02:18:19] 911 caller 24 (recording):  
 No, olive.
 
 [02:18:21] Unknown Speaker 22:  
@@ -3481,13 +3481,13 @@ Okay, just a moment. Six hundred orange. I understand it. So six hundred olive. 
 [02:18:46] Unknown Speaker 22:  
 I can't figure out what he's saying. Is it Atlantic?
 
-[02:18:50] Caller 24:  
+[02:18:50] 911 caller 24 (recording):  
 Almond.
 
 [02:18:52] Unknown Speaker 22:  
 What's his name?
 
-[02:18:53] Caller 24:  
+[02:18:53] 911 caller 24 (recording):  
 Almond. A-L-M-O-N-D.
 
 [02:18:57] Unknown Speaker 22:  
@@ -3495,19 +3495,19 @@ Almond, right? 500 almond? Okay, that won't be necessary. You don't have to run 
 
 How long ago did this happen?
 
-[02:19:04] Caller 24:  
+[02:19:04] 911 caller 24 (recording):  
 Well, something very weird. He got something on his wrist.
 
 [02:19:07] Unknown Speaker 22:  
 Okay, listen to me. Listen to me. Do you live in a house or apartment there?
 
-[02:19:14] Caller 24:  
+[02:19:14] 911 caller 24 (recording):  
 An apartment.
 
 [02:19:18] Unknown Speaker 22:  
 What apartment do you live at?
 
-[02:19:21] Caller 24:  
+[02:19:21] 911 caller 24 (recording):  
 One two.
 
 [02:19:22] Unknown Speaker 22:  
@@ -3516,13 +3516,13 @@ One two. All right, one two. Oh, two. What apartment? Two. One two.
 [02:19:24] Unknown Speaker 22:  
 Okay. And what's his last name?
 
-[02:19:25] Caller 24:  
+[02:19:25] 911 caller 24 (recording):  
 M o m o.
 
 [02:19:27] Unknown Speaker 22:  
 Okay, so we're going to gonna send the police out, all right? Well, since you had called, we will. Okay, bye bye. Okay, bye bye. Let me go so I can send the police, all right?
 
-[02:19:42] Caller 24:  
+[02:19:42] 911 caller 24 (recording):  
 Oh, bye bye.
 
 [02:19:44] Leland Gregory:  
@@ -3705,103 +3705,103 @@ It's a little girl asking help with her math homework.
 [02:28:04] Art Bell:  
 Aww, it's cute. All right, here we go.
 
-[02:28:05] Caller 25:  
+[02:28:05] 911 caller 25 (recording):  
 I need some help.
 
 [02:28:07] Unknown Speaker 24:  
 What's the matter?
 
-[02:28:08] Caller 25:  
+[02:28:08] 911 caller 25 (recording):  
 With my math.
 
 [02:28:10] Unknown Speaker 24:  
 What's your math?
 
-[02:28:11] Caller 25:  
+[02:28:11] 911 caller 25 (recording):  
 No, it's my math. I have to do it. Will you help me?
 
 [02:28:16] Unknown Speaker 24:  
 Sure. Where do you live?
 
-[02:28:18] Caller 25:  
+[02:28:18] 911 caller 25 (recording):  
 No, it's my math.
 
 [02:28:18] Unknown Speaker 24:  
 Yeah, I know it. Where do you live, though?
 
-[02:28:23] Caller 25:  
+[02:28:23] 911 caller 25 (recording):  
 No, I want you to talk to me on the phone.
 
 [02:28:26] Unknown Speaker 24:  
 No, I can't do that. I can send someone else to help you. What kind of math do you have that you need help with?
 
-[02:28:35] Caller 25:  
+[02:28:35] 911 caller 25 (recording):  
 I have I have takeaways.
 
 [02:28:38] Unknown Speaker 24:  
 All you got to do is takeaways.
 
-[02:28:39] Caller 25:  
+[02:28:39] 911 caller 25 (recording):  
 Yeah.
 
 [02:28:39] Unknown Speaker 24:  
 All right. What's the problem?
 
-[02:28:43] Caller 25:  
+[02:28:43] 911 caller 25 (recording):  
 You have to help me with my math.
 
 [02:28:46] Unknown Speaker 24:  
 Okay. Tell me what the math is. Okay.
 
-[02:28:50] Caller 25:  
+[02:28:50] 911 caller 25 (recording):  
 Sixteen.
 
 [02:28:52] Unknown Speaker 24:  
 Yeah.
 
-[02:28:53] Caller 25:  
+[02:28:53] 911 caller 25 (recording):  
 Take away eight.
 
 [02:28:54] Unknown Speaker 24:  
 Uh huh.
 
-[02:28:55] Caller 25:  
+[02:28:55] 911 caller 25 (recording):  
 Guess what?
 
 [02:28:56] Unknown Speaker 24:  
 You tell me. How much do you think it is?
 
-[02:28:57] Caller 25:  
+[02:28:57] 911 caller 25 (recording):  
 I know one.
 
 [02:29:00] Unknown Speaker 24:  
 No. How old are you?
 
-[02:29:03] Caller 25:  
+[02:29:03] 911 caller 25 (recording):  
 I'm only four.
 
 [02:29:05] Unknown Speaker 24:  
 Four.
 
-[02:29:05] Caller 25:  
+[02:29:05] 911 caller 25 (recording):  
 Yeah.
 
 [02:29:06] Unknown Speaker 24:  
 Wow.
 
-[02:29:06] Caller 25:  
+[02:29:06] 911 caller 25 (recording):  
 Yeah.
 
 [02:29:06] Unknown Speaker 24:  
 What's another problem? That was a tough one.
 
-[02:29:15] Caller 25:  
+[02:29:15] 911 caller 25 (recording):  
 Oh here's one five take away five
 
 [02:29:18] Unknown Speaker 24:  
 Five take away five and how much do you think that is
 
-[02:29:23] Caller 25:  
+[02:29:23] 911 caller 25 (recording):  
 Five there's mom
 
 [02:29:38] Art Bell:  
@@ -3918,67 +3918,67 @@ Here we go.
 [02:33:25] Unknown Speaker 25:  
 Nine one one emergency.
 
-[02:33:27] Caller 26:  
+[02:33:27] 911 caller 26 (recording):  
 I don't know what some something is happening to me right now I don't know what is going on it's just it's hard I don't like it's hard to explain just things are just growing on out of my mouth and I am not calling if this is no joke.
 
 [02:33:47] Unknown Speaker 25:  
 Did you need the police or did you need an ambulance?
 
-[02:33:50] Caller 26:  
+[02:33:50] 911 caller 26 (recording):  
 I need the ambulance. I need to go to the hospital because something, things are just growing in my mouth.
 
 [02:33:57] Unknown Speaker 25:  
 Like what?
 
-[02:33:57] Caller 26:  
+[02:33:57] 911 caller 26 (recording):  
 I don't know what.
 
 [02:33:59] Unknown Speaker 25:  
 Yes, I don't want to connect ambulance.
 
-[02:34:08] Caller 26:  
+[02:34:08] 911 caller 26 (recording):  
 Yes, I don't know what is going on, but something is growing. Things are growing in my mouth.
 
 [02:34:16] Unknown Speaker 25:  
 Things are growing in your mouth.
 
-[02:34:25] Caller 26:  
+[02:34:25] 911 caller 26 (recording):  
 Yes, I don't know what is going on. I was in the things are growing in my mouth.
 
 [02:34:33] Unknown Speaker 25:  
 Things are growing in your mouth.
 
-[02:34:36] Caller 26:  
+[02:34:36] 911 caller 26 (recording):  
 Yes.
 
 [02:34:36] Unknown Speaker 25:  
 What kind of things are growing in your mouth?
 
-[02:34:40] Caller 26:  
+[02:34:40] 911 caller 26 (recording):  
 I don't know what they are. I can't see them.
 
 [02:34:44] Unknown Speaker 25:  
 Can you feel them?
 
-[02:34:44] Caller 26:  
+[02:34:44] 911 caller 26 (recording):  
 Feel them? Well, yes, I feel them in my mouth, but I don't know what they are.
 
 [02:34:48] Unknown Speaker 25:  
 What do they feel? Do they feel like trees or or just limbs or what?
 
-[02:34:53] Caller 26:  
+[02:34:53] 911 caller 26 (recording):  
 Like circles.
 
 [02:34:55] Unknown Speaker 25:  
 Like circles.
 
-[02:34:57] Caller 26:  
+[02:34:57] 911 caller 26 (recording):  
 Oh, like little balls or something. I don't know what they are.
 
 [02:35:09] Unknown Speaker 25:  
 Have you looked in the mirror?
 
-[02:35:10] Caller 26:  
+[02:35:10] 911 caller 26 (recording):  
 I'm afraid to.
 
 [02:35:11] Leland Gregory:  
@@ -4073,61 +4073,61 @@ All right, twelve it is. Here we go, ladies and gentlemen.
 [02:37:51] Leland Gregory:  
 What?
 
-[02:37:52] Caller 27:  
+[02:37:52] 911 caller 27 (recording):  
 This isn't really an emergency, but it is sort of one to this little old lady. I've been terribly upset, and I thought the only thing I could do-I don't think of sleep pills and all of that-I went out and bought myself a couple of small bottles of beer. I thought that would relax me.
 
 [02:38:08] Unknown Speaker 26:  
 What's the problem?
 
-[02:38:10] Caller 27:  
+[02:38:10] 911 caller 27 (recording):  
 The problem is I can't open the bottle. Could you send a man over, and I'll be downstairs and have him open the bottle.
 
 [02:38:17] Unknown Speaker 26:  
 Okay, now wait a minute. Okay, wait a minute. Am I correct that you can't sleep? So you went out and bought two bottles of beer and you want a policeman to come by and open them for you?
 
-[02:38:28] Caller 27:  
+[02:38:28] 911 caller 27 (recording):  
 Yes, please, because I don't have any equipment here that seems to handle that kind of a top, and I I have never gone in. I think I had a ketchup bottle once and a neighbor broke the top off. Oh,
 
 [02:38:41] Unknown Speaker 26:  
 Well, listen, I'm going to get you someone out there to open those beer bottles. Well, you just stay in your apartment, then, and I'll send him up to the apartment. What's your phone number?
 
-[02:38:50] Caller 27:  
+[02:38:50] 911 caller 27 (recording):  
 Well, I take a look at it. It's a new one and I don't remember it very well. Well, if I can hardly see it, it's all blotted and blurred. It looks like a I can't see it without a magnifying.
 
 [02:39:02] Unknown Speaker 26:  
 Okay, you can't see it without a magnifying glass. That's okay that I don't know your phone number now.
 
-[02:39:08] Caller 27:  
+[02:39:08] 911 caller 27 (recording):  
 Well, it looks like it. It's it has been put in by the operator or the one that put the phone in, and it's down below and that is was it. And then they put another one on the top and it's sort of overblurred. I'm sorry, Paul.
 
 [02:39:22] Unknown Speaker 26:  
 That's okay. I'll just get it.
 
-[02:39:25] Caller 27:  
+[02:39:25] 911 caller 27 (recording):  
 I'm cold sober and I.
 
 [02:39:27] Unknown Speaker 26:  
 I know you are.
 
-[02:39:28] Caller 27:  
+[02:39:28] 911 caller 27 (recording):  
 Yeah, and I don't have any any bad intent or anything. I just want to be able to go to sleep.
 
 [02:39:34] Unknown Speaker 26:  
 I know. Well, we'll get you in and out there. Don't open that beer bottle.
 
-[02:39:37] Caller 27:  
+[02:39:37] 911 caller 27 (recording):  
 Thank you.
 
 [02:39:38] Unknown Speaker 26:  
 You're welcome. Uh-huh.
 
-[02:39:39] Caller 27:  
+[02:39:39] 911 caller 27 (recording):  
 Shall I hang up?
 
 [02:39:40] Unknown Speaker 26:  
 Yes.
 
-[02:39:40] Caller 27:  
+[02:39:40] 911 caller 27 (recording):  
 Okay. Okay.
 
 [02:39:41] Unknown Speaker 26:  
