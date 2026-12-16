@@ -535,10 +535,10 @@ Well, everybody else, but I do think it sounds like the same man as the previous
 [00:45:41] Art Bell:  
 All right, I tell you what, I'm going to do. I'm going to bring up my fast blast. People who are near fast blast, do me a favor, and if you would please, as soon as you hear this, fast blast me what it is you're hearing, and we'll get at least a few, I suppose. And we're not going to tell you what we're hearing, so or what you should be hearing. So here we go. This is number three. Listen carefully.
 
-[00:46:09] Jenny:  
+[00:46:09] Jenny (recording):  
 Well, it turned on.
 
-[00:46:11] Brendan Cook:  
+[00:46:11] Brendan Cook (recording):  
 It's dead now.
 
 [00:46:20] Art Bell:  
@@ -550,10 +550,10 @@ Yeah, that one. It's really tough. Syllabically, it's even hard to make out what
 [00:47:02] Art Bell:  
 Bad test. Bad bad test. All right, cancel that idea for a test on this one. Anyway, we'll do it on one that is. I want to do it on one that's apparently clear. Okay. Okay. So, Because I have no idea. We're going to play it again right now. Listen very very carefully, everybody. See if you hear something. I don't. Go ahead.
 
-[00:47:24] Jenny:  
+[00:47:24] Jenny (recording):  
 Well, it turned on.
 
-[00:47:26] Brendan Cook:  
+[00:47:26] Brendan Cook (recording):  
 It's dead now.
 
 [00:47:44] Art Bell:  
