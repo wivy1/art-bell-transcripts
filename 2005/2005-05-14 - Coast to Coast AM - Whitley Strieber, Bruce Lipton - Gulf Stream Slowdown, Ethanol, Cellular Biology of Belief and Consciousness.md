@@ -213,10 +213,10 @@ Yes, I saw one of the very early ones to be sure.
 Right.
 
 [00:31:11] Art Bell:  
-But since then there's just been nothing but a wave of all of that triangular stuff. In the meantime, these lights. What you're going to see tomorrow night, folks. I mean, Whitley, it is good, clear, unambiguous video, and it's shot at a high some high bit rate or something or another. I don't know what the deal is.
+But since then there's just been nothing but a wave of all of that triangular stuff. In the meantime, these lights. What you're going to see tomorrow night, folks. I mean, Whitley, it is good, clear, unambiguous video, and it's shot at a high some high bit rate or something or another.
 
-[00:31:30] Whitley Strieber:  
-It's a real good. He's used a very, very good video camera, so you'd be able to tell a lot about these lights, and you know they don't drop away like flares at all.
+[00:31:29] Whitley Strieber:  
+I don't know what the deal is. It's a real good. He's used a very, very good video camera, so you'd be able to tell a lot about these lights, and you know they don't drop away like flares at all.
 
 [00:31:40] Art Bell:  
 Oh no.
