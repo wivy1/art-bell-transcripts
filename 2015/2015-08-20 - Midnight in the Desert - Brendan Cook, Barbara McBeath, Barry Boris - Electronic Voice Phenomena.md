@@ -416,7 +416,7 @@ It just hit me. Just hit me when you said it. So that's we never brought this up
 [00:22:23] Leo Ashcraft:  
 Dark Matter News. I'm Leo Ashcraft. A man was recording with his cell phone when lightning struck a Delta Air Lines plane, while it sat on the runway, the aircraft was awaiting clearance for takeoff. YouTube user Jack Perkins wasn't able to board his flight Tuesday because of horrible weather moving through the Hartsfield-Jackson Atlanta International Airport area. His intention was to share footage of the weather with his wife while waiting and recording. Jack captured a direct lightning strike on a 737. As incredible as the footage is, Delta spokesman Morgan Durrant said that the aircraft design allows lightning bolts to be safely directed. Fuselage structure and industrial grade insulation acts as a super conductive lightning rod that rechannels lightning around and away from customers and crew and out into the ground via the landing gear. Wow! You've got to take a look at this photo and the video at `darkmatternews.com`. Well, there's a home up for sale in Perryopolis, Pennsylvania. You could celebrate your purchase at this lovely four-bedroom Victorian with some fava beans and maybe a nice Chianti. The house that was used as the home of a psychotic killer, Buffalo Bill, in the 1991 film The Silence of the Lambs, is up for sale.
 
-[00:23:38] Hannibal Lecter:  
+[00:23:38] Hannibal Lecter (film recording):  
 A census taker once tried to test me. I ate his liver with some fava beans and a nice Chianti.
 
 [00:23:48] Leo Ashcraft:  
