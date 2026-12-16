@@ -661,7 +661,7 @@ Huh. The media is picking up a little bit better on this sort of thing. They've 
 I have not seen it.
 
 [01:03:06] Art Bell:  
-Oh, I -
+Oh, I love it.
 
 [01:03:07] Russell Targ:  
 But I certainly agree that the whole country is picking up on the importance and availability of remote viewing. When I was on your show a couple of years ago, I was very impressed that there were 60,000 sites on Google pertaining to remote viewing as a entity in quotation marks.
@@ -1594,7 +1594,7 @@ All right. Do you often run into people like me? And when I say that, I'm saying
 No. You're one of a kind. I never run into people like you.
 
 [02:38:45] Art Bell:  
-What I'm saying is, I don't know if I want to know the future. I don't know. I really don't know. I'm not so sure. I want to know the future. Now, there have got to be other people like me.
+What I'm saying is, I don't know if I want to know the future. I don't know. I really don't know. I'm not so sure I want to know the future. Now, there have got to be other people like me.
 
 [02:38:59] Russell Targ:  
 Well, when we first-
