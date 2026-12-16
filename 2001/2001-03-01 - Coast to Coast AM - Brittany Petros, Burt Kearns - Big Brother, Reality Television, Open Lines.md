@@ -1589,8 +1589,11 @@ It's on TV as well.
 [01:42:38] Art Bell:  
 I see.
 
-[01:42:39] Caller 1 (Melissa):  
-So in that sense, it's like Big Brother. And as for the cameras, they're everywhere.
+[01:42:39] Art Bell:  
+So in that sense, it's like Big Brother.
+
+[01:42:42] Caller 1 (Melissa):  
+And as for the cameras, they're everywhere.
 
 [01:42:44] Art Bell:  
 They're everywhere.
