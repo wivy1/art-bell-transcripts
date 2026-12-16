@@ -2476,7 +2476,13 @@ But you know, you've got to consider that what may not be disturbing for you fol
 I can't even imagine what would be disturbing. I can't. I really can't.
 
 [02:44:13] Brendan Cook:  
-The only thing I could see is maybe we do have a video of a walking woman, which was an apparition that passed in front of Barbara and one other investigator. It's an old school that we were investigating. Oh yes, that's really the only video I could think that somebody might call disturbing.
+The only thing I could see is maybe we do have a video of a walking woman, which was an apparition that passed in front of Barbara and one other investigator. It's an old school that we were investigating.
+
+[02:44:25] Art Bell:  
+Oh, yeah.
+
+[02:44:27] Brendan Cook:  
+That's really the only video I could think that somebody might call disturbing.
 
 [02:44:31] Art Bell:  
 Well, I mean, to a lot of people, seeing an apparition or hearing an apparition's voice is disturbing. I don't care what it says; they're just not used to it. I mean, you two are used to going after and hearing these sorts of things. Most people aren't. All right. Yes, number nineteen.
