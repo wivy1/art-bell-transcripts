@@ -393,7 +393,7 @@ Oh my goodness, Jon! All right, well you know that's a great place to break. No,
 [00:28:19] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. Scientists are working on what might be considered the option of last resort for global warming. Researcher Sudanshu Jain said it's an insurance policy. It's called the Marine Cloud Brightening Project, and it's designed to fight global warming by making clouds over the ocean thicker and brighter, so they reflect more sunlight and cool the planet. The Sunnyvale team has reached a milestone with a high-pressure nozzle that uses salt water and looks like a normal water spray. But it took scientists a year to come up with the exact rate, flow and pressure, so that the water droplets come out to the perfect size. Robert Wood, one of the top atmospheric scientists in the world, says we owe it to the future generations to study it now.
 
-[00:29:02] Robert Wood:  
+[00:29:02] Robert Wood (recording):  
 Now I don't think this should be a solution, but I think it's morally, for me, is appropriate to at least do the research to find out more about it.
 
 [00:29:11] Leo Ashcraft:  
