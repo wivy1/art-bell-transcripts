@@ -2189,7 +2189,7 @@ All right. Wildcard line, you're on the air with Dr. Albert Taylor.
 [02:30:46] Caller 15:  
 Hello, Albert. I have to agree with the last caller, and and I would take issue of your hospice activities and guiding people at the moment of death. Well, I'll tell you this: I have had the same experiences that that Art has had. I don't where I have had the paralysis, the buzz saw things every single time since I was born in 1958. I'm 41 and a half years old, and every single time that that has happened to me, and you have seen beings and I have, and the ones that I see are dressed in black robes, and I just have this funny feeling, just like Art does, that it's not quite a friendly place to go to. There are, as Father Malachi Martin says, there is a median world between this and the other side. I don't know where you're traveling, but have you ever seen these these beings?
 
-[02:31:42] Unknown Speaker 9:  
+[02:31:42] Albert Taylor:  
 I've been in my book.
 
 [02:31:43] Caller 15:  
@@ -2259,7 +2259,7 @@ If you've seen
 [02:38:00] Albert Taylor:  
 Them once, remember when I said I I had those fearful experiences in the beginning, and then I after a while, after I understood what was happening, I didn't.
 
-[02:38:08] Unknown Speaker 10:  
+[02:38:08] Unknown Speaker 9:  
 Right.
 
 [02:38:08] Albert Taylor:  
@@ -2405,7 +2405,7 @@ You would be snapped back right away.
 [02:45:12] Albert Taylor:  
 Right, it would be like crashing in from the ceiling. But you know, there's, I'm gonna, I can say this clearly, and and it's.
 
-[02:45:19] Unknown Speaker 11:  
+[02:45:19] Unknown Speaker 10:  
 Well,
 
 [02:45:19] Art Bell:  
@@ -2534,7 +2534,7 @@ Hello.
 [02:50:05] Caller 19:  
 My name? Well, I'm not going to say my name.
 
-[02:50:07] Unknown Speaker 12:  
+[02:50:07] Unknown Speaker 11:  
 Okay.
 
 [02:50:08] Art Bell:  
