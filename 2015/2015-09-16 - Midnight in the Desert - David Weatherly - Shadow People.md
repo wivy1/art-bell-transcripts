@@ -161,7 +161,7 @@ Dark Matter News. I'm Leo Ashcraft.
 [00:22:13] Unknown Speaker 1:  
 And 1985 is not his year, but Doctor Brown is about to change all that.
 
-[00:22:20] Unknown Speaker 2:  
+[00:22:20] Michael J. Fox (film clip, as Marty McFly):  
 Are you telling me you built a time machine out of a DeLorean?
 
 [00:22:24] Leo Ashcraft:  
