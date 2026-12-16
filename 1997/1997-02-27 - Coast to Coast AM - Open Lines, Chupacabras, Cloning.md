@@ -2642,7 +2642,7 @@ So
 The great Courtney Brown episode.
 
 [02:28:38] Caller 62:  
-Hurt my shoulder. I couldn't sleep, and I'm listening to on KHVH from the Honolulu because KKN and Kona goes in and out, and they don't carry the full five hours.
+Hurt my shoulder. I couldn't sleep, and I'm listening to on KHVH from the Honolulu because KKON in Kona goes in and out, and they don't carry the full five hours.
 
 [02:28:48] Art Bell:  
 I see.
