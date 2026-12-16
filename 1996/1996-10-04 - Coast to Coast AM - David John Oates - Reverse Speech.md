@@ -238,7 +238,7 @@ One small step for man, one giant leap for mankind.
 [00:22:55] David John Oates:  
 Okay, now I'll run it backwards at three speed and backwards he says, man will spacewalk. Here we go.
 
-[00:23:02] Unknown Speaker 2:  
+[00:23:02] Unknown Speaker 2 (recording):  
 Man will spacewalk.
 
 [00:23:10] Unknown Speaker 3:  
