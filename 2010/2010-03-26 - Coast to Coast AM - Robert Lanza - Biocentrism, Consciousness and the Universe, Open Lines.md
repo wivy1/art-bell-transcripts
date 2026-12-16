@@ -306,7 +306,7 @@ Well, again, this is it. The Big Bang no more occurs than anything else. So agai
 I'm not sure.
 
 [01:05:58] Robert Lanza:  
-Yeah, it's tough because
+Yeah, it's tough because I don't know.
 
 [01:05:59] Art Bell:  
 I'm not sure. In other words, nothing is until it is observed, and yet we know the Big Bang occurred.
