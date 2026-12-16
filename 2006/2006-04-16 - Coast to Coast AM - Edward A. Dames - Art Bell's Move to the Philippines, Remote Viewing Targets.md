@@ -1748,7 +1748,7 @@ I said whether or not that particular act makes money is totally irrelevant to m
 Well, but in the big picture, obviously, if you start nailing it, whether it's children or anything else, the money will come.
 
 [02:01:57] Edward A. Dames:  
-Of course, just like John Walsh gets paid,
+Of course, just like John Walsh gets paid quite well for it.
 
 [02:01:59] Art Bell:  
 Yeah, that's fair.
