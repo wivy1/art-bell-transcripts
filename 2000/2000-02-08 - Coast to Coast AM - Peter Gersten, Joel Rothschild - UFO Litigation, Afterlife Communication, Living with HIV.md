@@ -229,8 +229,12 @@ I think it definitely would be fun.
 And just to, if nothing else, to observe the expressions on their face as they realize they are under oath. I mean, that that to me would be fun. Now, I may be a little perverted, but that sounds like fun.
 
 [00:21:01] Peter Gersten:  
-Well, I heard it's more than a little. But in any event, I would videotape them. Well, would you be allowed to take those videotapes and do anything with them afterwards?
+Well, I heard it's more than a little. But in any event, I would videotape them.
 
+[00:21:08] Art Bell:  
+Well, would you be allowed to take those videotapes and do anything with them afterwards?
+
+[00:21:16] Peter Gersten:  
 I would assume so.
 
 [00:21:17] Peter Gersten:  
