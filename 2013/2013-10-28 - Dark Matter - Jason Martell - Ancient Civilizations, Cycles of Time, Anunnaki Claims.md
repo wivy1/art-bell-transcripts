@@ -408,7 +408,7 @@ That's a good point. They're almost like large cement blocks that came out of a 
 That's right.
 
 [01:04:10] Jason Martell:  
-We can use star charting and constellation software, Redshift, and various other programs so that you can say where the stars going to be above me tonight, or where were the stars above me at 10,500 BC.
+We can use star charting and constellation software, Redshift, and various other programs so that you can say, "Where are the stars going to be above me tonight, or where were the stars above me at 10,500 BC?"
 
 [01:04:24] Art Bell:  
 That's right.
@@ -435,7 +435,7 @@ Is a creature of that time holding up what you represent is a light bulb?
 Oh, creature! I mean, you know, it's a human, but yes.
 
 [01:05:04] Art Bell:  
-Well, I'm not sure what point of creation or evolution we're talking about, but okay, a human holding up a light bulb, and that would have been thousand plus years ago.
+Well, I'm not sure what point of creation or evolution we're talking about, but okay, a human holding up a light bulb, and that would have been 10,000 plus years ago.
 
 [01:05:17] Jason Martell:  
 I'm sorry. Well, no, forgive me. So the artifacts in Egypt, just when we go to one of the crypts in Dendera, these are wall reliefs that were done by the Egyptians, probably in let's say 3000 BC.
@@ -552,7 +552,7 @@ No, it doesn't. And you know, you're also familiar with the work who should be m
 Well, that's why I said to you earlier: isn't it possible that NASA is laying all this in front of us in plain sight? And when somebody finally says, "I've had it. This is not formed by wind or erosion or whatever. This is not a natural object." When somebody finally says that and really says it loudly, NASA will say, "Well, you know, we've been releasing the pictures all along. We're not surprised."
 
 [01:17:46] Jason Martell:  
-I guess I would agree with you there. I, you know, I've seen in my career being interested in these topics. I started out very motivated, fifteen, nineteen years ago in college, and no one would hear it. No one would even consider the idea that any of this was logical. That is changing now because of all the things that we're learning. That you know go into that pot and it gets stirred. So yeah, I think there is a desensitizing of the public going on. And if anyone hears stories like Gary McKinnon and others that you know sometimes tiptoe into areas that they're not supposed to or hack a computer at NASA, you know you do have to take these still with at least some realm of conjecture that it could be true. And you know NASA again is a public space agency, but from its inception, it's under the Department of Defense. You know, and anything they find that would be really cool, they're going to release it.
+I guess I would agree with you there. I, you know, I've seen in my career being interested in these topics. I started out very motivated, fifteen, nineteen years ago in college, and no one would hear it. No one would even consider the idea that any of this was logical. That is changing now because of all the things that we're learning. That you know go into that pot and it gets stirred. So yeah, I think there is a desensitizing of the public going on. And if anyone hears stories like Gary McKinnon and others that you know sometimes tiptoe into areas that they're not supposed to or hack a computer at NASA, you know you do have to take these still with at least some realm of conjecture that it could be true. And you know NASA again is a public space agency, but from its inception, it's under the Department of Defense. You know, and anything they find that would be really cool, they're not going to release it.
 
 [01:18:46] Art Bell:  
 NASA paid Brookings $50,000 in 1960 to look into the possible implications of discovering alien life in space and what it would mean to society. Right?
@@ -1635,7 +1635,7 @@ Totally understand.
 It's gone. I want to thank you for being here. Do you have any place you want to refer anybody to? I noticed you haven't written a book yet, so you haven't been.
 
 [03:09:09] Jason Martell:  
-I do have a book. It's called Knowledge Apocalypse. It's available on Amazon. Knowledge Apocalypse. My final note would just be that it was an honor to be on your show, and I hope to be back when I fill in on expeditions we're doing in twenty four two, twenty four two. Jeez, 2014. Teen, my God, I can't say that number.
+I do have a book. It's called Knowledge Apocalypse. It's available on Amazon. Knowledge Apocalypse. My final note would just be that it was an honor to be on your show, and I hope to be back when I fill you in on expeditions we're doing in twenty four two, twenty four two. Jeez, 2014. Teen, my God, I can't say that number.
 
 [03:09:27] Art Bell:  
 It's a long show.
