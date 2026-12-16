@@ -1901,4 +1901,10 @@ Jaime, it has been an honor to have you on the program.
 It's been my pleasure.
 
 [03:20:52] Art Bell:  
-And I think we've moved things ahead a notch or two, and we will continue to do that this week. And Jaime, when events dictate, please feel free to call me, and we'll have you back. All right, thank you so much. Good night. I am Art Bell from the High Desert. This is CBC. Good night.
+And I think we've moved things ahead a notch or two, and we will continue to do that this weekend. And Jaime, when events dictate, please feel free to call me, and we'll have you back.
+
+[03:21:03] Jaime Shandera:  
+All right, thank you so much.
+
+[03:21:04] Art Bell:  
+Good night. I am Art Bell from the High Desert. This is CBC. Good night.
