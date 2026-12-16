@@ -1156,31 +1156,10 @@ For reasons having nothing to do with Charles Shram making Saturn-like objects.
 Right, right, right, right. But I did. I asked Alan Hale about Van Flander's ideas, and he doesn't buy it.
 
 [01:38:14] Richard C. Hoagland:  
-Well, there is a picture on the web showing Hale-Bopp fragmenting into six separate objects
-
-[01:38:21] Art Bell:  
-That
-
-[01:38:22] Richard C. Hoagland:  
-Was taken in the last few
-
-[01:38:23] Art Bell:  
-Days. Ah, and I've got
-
-[01:38:27] Richard C. Hoagland:  
-Six sets of images of it, and
-
-[01:38:28] Art Bell:  
-We've done all the images.
-
-[01:38:29] Unknown Speaker 13:  
-It's
-
-[01:38:29] Richard C. Hoagland:  
-On
+Well, there is a picture on the web showing Hale-Bopp fragmenting into six separate objects that was taken in the last few days. Ah, and I've got six sets of images of it, and we've done all the images.
 
 [01:38:29] Art Bell:  
-Your website.
+It's on your website?
 
 [01:38:30] Richard C. Hoagland:  
 We haven't put it up yet.
@@ -1371,7 +1350,7 @@ Right. Exactly. All right. Furthermore,
 [01:46:17] Art Bell:  
 To send.
 
-[01:46:17] Unknown Speaker 14:  
+[01:46:17] Unknown Speaker 13:  
 Furthermore,
 
 [01:46:18] Richard C. Hoagland:  
@@ -1404,7 +1383,7 @@ Because you are attempting to alert. Again, this is a model. Not saying this is 
 [01:47:45] Art Bell:  
 All right, that's where we're going to hold it right now. We're at the bottom of the hour, and bless Keith's heart, my webmaster Keith Rowland. He has found the frog which learned to fly. The information just passed on to Richard C. Hoagland, and if you'll go to my website right now, you can go see it for yourself. Con, I've been looking for this story ever
 
-[01:48:14] Unknown Speaker 15:  
+[01:48:14] Unknown Speaker 14:  
 Since it ran. Seeing is believing.
 
 [01:48:14] Art Bell:  
@@ -1413,7 +1392,7 @@ They have a frog levitating. Now, how in God's name can magnetism levitate a bio
 [01:48:44] Unknown Speaker 5:  
 CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with
 
-[01:49:02] Unknown Speaker 16:  
+[01:49:02] Unknown Speaker 15:  
 Art Bell. Art Bell is
 
 [01:49:20] Ross Mitchell:  
@@ -1539,7 +1518,7 @@ Okay.
 [01:55:16] Richard C. Hoagland:  
 But many more images taken at Palomede in February and March clearly depict the phenomena described above. Signed, Carlos E. Hernandez. So, Keith, if you go to that website and put it up our and our website.
 
-[01:55:31] Unknown Speaker 17:  
+[01:55:31] Unknown Speaker 16:  
 He
 
 [01:55:31] Art Bell:  
@@ -1617,7 +1596,7 @@ Bart? Oh yes.
 [01:59:01] Richard C. Hoagland:  
 Well, that's implicit in this quote message, and again, it's just a model. So with that in the back of my mind, I'm looking at this prediction for the perihelion passage, the closest approach around the sun by the comet, by Hale and Bob themselves in their book, which they published about a year ago,
 
-[01:59:20] Unknown Speaker 18:  
+[01:59:20] Unknown Speaker 17:  
 Right?
 
 [01:59:22] Richard C. Hoagland:  
@@ -1641,7 +1620,7 @@ Where? Where?
 [02:00:27] Richard C. Hoagland:  
 Helsinki.
 
-[02:00:29] Unknown Speaker 19:  
+[02:00:29] Unknown Speaker 18:  
 Helsinki. Helsinki.
 
 [02:00:31] Richard C. Hoagland:  
@@ -1731,7 +1710,7 @@ Could then, could some of those fragments then be pulled out of their present co
 [02:04:37] Richard C. Hoagland:  
 Oh, they will. You know, they will slowly drift apart, and they may fragment into more fragments. Because remember what Tom's model is: that instead of dealing with one solid lump, a 25 mile chunk, yep, we're dealing with smaller chunks whirling around each other under mutual gravity, much like gnats around a lamp in the in the early evening. And that as these whirling fragments approach the sun, as their center of gravity approaches the sun's gravity, the the sun's gravity will predominate over the individual fragments' gravity to each other, so they will wander off on their own, on separate orbits, and they will eventually draw far enough apart so that even with a relatively small telescope, you'll see empty space between them, a la this set of photographs.
 
-[02:05:28] Unknown Speaker 20:  
+[02:05:28] Unknown Speaker 19:  
 Yeah,
 
 [02:05:28] Art Bell:  
@@ -2058,7 +2037,7 @@ Right. All right.
 [02:26:52] Richard C. Hoagland:  
 So remember our favorite place in the solar system that we have done a lot of hours on your show talking Tranquility Base on the Moon.
 
-[02:27:03] Unknown Speaker 21:  
+[02:27:03] Unknown Speaker 20:  
 That's right.
 
 [02:27:04] Richard C. Hoagland:  
@@ -2615,19 +2594,19 @@ N a v y. Right.
 [03:11:07] Art Bell:  
 And a. The. Why? All right. Hold on. Okay. We're. I'm going to try this.
 
-[03:11:13] Unknown Speaker 22:  
+[03:11:13] Unknown Speaker 21:  
 Thank you Company, and welcome to a whole new way of shopping for your family. Is
 
 [03:11:18] Art Bell:  
 That the one, Richard? Yep. Are you recording?
 
-[03:11:21] Unknown Speaker 22:  
+[03:11:21] Unknown Speaker 21:  
 Short sleeved plaid shirts for men are the item of the week. Just sixteen fifty, regularly nineteen fifty. Limited to supply on hand through March twentieth.
 
 [03:11:30] Art Bell:  
 I'm doing a commercial, Richard.
 
-[03:11:31] Unknown Speaker 23:  
+[03:11:31] Unknown Speaker 22:  
 For your nearest store locations and phone numbers, press one.
 
 [03:11:35] Art Bell:  
@@ -2657,7 +2636,7 @@ Okay.
 [03:12:13] Art Bell:  
 Yeah, I get the numbers.
 
-[03:12:14] Unknown Speaker 24:  
+[03:12:14] Unknown Speaker 23:  
 Okay.
 
 [03:12:15] Richard C. Hoagland:  
@@ -2742,36 +2721,24 @@ Blew up. Well, this is a model. It's not a fact. Yeah. It's
 Supposed to be Omega. Am I right?
 
 [03:19:10] Richard C. Hoagland:  
-Well, I mean, you can name anything. I mean, I
+Well, I mean, you can name anything.
 
 [03:19:12] Caller 2:  
-Mean,
-
-[03:19:12] Richard C. Hoagland:  
-Excuse
-
-[03:19:12] Caller 2:  
-Me, Alpha.
+I mean, I mean, excuse me, Alpha.
 
 [03:19:13] Richard C. Hoagland:  
-You can name anything,
-
-[03:19:15] Caller 2:  
-Anything. All right. What
-
-[03:19:15] Richard C. Hoagland:  
-Is
+You can name anything, anything. All right.
 
 [03:19:15] Art Bell:  
-Your question,
+What is your question, caller?
 
 [03:19:16] Caller 2:  
-Caller? Planets have harmonic sounds. Actually, you can you can hear them in space. Is that true?
+Planets have harmonic sounds. Actually, you can you can hear them in space. Is that true?
 
 [03:19:23] Richard C. Hoagland:  
 No, there. Look, there is a metaphor between sound and harmonics at the hyperdimensional level of the physics, there is a wave function associated with this this physics. So when you when in in New Age metaphysics, a lot of times sound is supplemented, is substituted for real wave functions, which are at the level of the ether.
 
-[03:19:48] Unknown Speaker 25:  
+[03:19:48] Unknown Speaker 24:  
 Right, right.
 
 [03:19:49] Richard C. Hoagland:  
@@ -2789,7 +2756,7 @@ Hi, hello, Mr. Hoagland. I'm interested in the issue of the timeline. You mentio
 [03:20:38] Richard C. Hoagland:  
 Julian was the Gregorian.
 
-[03:20:39] Unknown Speaker 26:  
+[03:20:39] Unknown Speaker 25:  
 Oh,
 
 [03:20:40] Caller 3:  
@@ -2804,13 +2771,13 @@ This equates into some months, years, and that we are not 1997, but the year 200
 [03:20:57] Richard C. Hoagland:  
 Yeah, there are people who have done it. I do not have access, at the top of my head, to that data, but it's easily accessible on the web.
 
-[03:21:05] Unknown Speaker 27:  
+[03:21:05] Unknown Speaker 26:  
 Thank you.
 
 [03:21:05] Richard C. Hoagland:  
 The beauty of the web.
 
-[03:21:07] Unknown Speaker 28:  
+[03:21:07] Unknown Speaker 27:  
 Thank you. Okay.
 
 [03:21:08] Art Bell:  
