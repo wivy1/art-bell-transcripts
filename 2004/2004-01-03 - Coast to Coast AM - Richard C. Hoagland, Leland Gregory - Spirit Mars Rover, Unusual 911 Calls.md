@@ -1018,52 +1018,52 @@ You ready for it?
 [00:51:27] Leland Gregory:  
 I'm ready for it. All right.
 
-[00:51:28] Unknown Speaker 3:  
+[00:51:28] Unknown Speaker 3 (recording):  
 We're going to give that away. We're going to draw that on the 17th of March. But if you heard it, give us a buzz. Let's get eight callers in, shall we? Okay. Hello, Triple M. Yes, Howard. Hello. What's your name?
 
 [00:51:37] Phone caller 7 (Mark) (recording):  
 Mark.
 
-[00:51:38] Unknown Speaker 3:  
+[00:51:38] Unknown Speaker 3 (recording):  
 G'day, Mark. How you doing?
 
 [00:51:39] Phone caller 7 (Mark) (recording):  
 Not too bad.
 
-[00:51:40] Unknown Speaker 3:  
+[00:51:40] Unknown Speaker 3 (recording):  
 Mark, where are you from?
 
 [00:51:41] Phone caller 7 (Mark) (recording):  
 Greenacre.
 
-[00:51:41] Unknown Speaker 3:  
+[00:51:41] Unknown Speaker 3 (recording):  
 Greenacre.
 
-[00:51:44] Unknown Speaker 3:  
+[00:51:44] Unknown Speaker 3 (recording):  
 A little joke there, Mark.
 
 [00:51:47] Phone caller 7 (Mark) (recording):  
 Yes, I know.
 
-[00:51:48] Unknown Speaker 3:  
+[00:51:48] Unknown Speaker 3 (recording):  
 How you going?
 
 [00:51:49] Phone caller 7 (Mark) (recording):  
 Not too well.
 
-[00:51:50] Unknown Speaker 3:  
+[00:51:50] Unknown Speaker 3 (recording):  
 Now listen, Mark. Are you an AC/DC fan?
 
 [00:51:52] Phone caller 7 (Mark) (recording):  
 Yes.
 
-[00:51:53] Unknown Speaker 3:  
+[00:51:53] Unknown Speaker 3 (recording):  
 Do you have a motorcycle license?
 
 [00:51:55] Phone caller 7 (Mark) (recording):  
 No, but I'll get one if I win it.
 
-[00:51:57] Unknown Speaker 3:  
+[00:51:57] Unknown Speaker 3 (recording):  
 Okay.
 
 [00:51:57] Phone caller 7 (Mark) (recording):  
@@ -1072,55 +1072,55 @@ When I,
 [00:51:58] Phone caller 7 (Mark) (recording):  
 I'm gonna win it.
 
-[00:51:59] Unknown Speaker 3:  
+[00:51:59] Unknown Speaker 3 (recording):  
 You're gonna win. You're gonna win. I like that confidence. Well, okay. We've got to ask you a question, mate, before we can put you in the barrel.
 
 [00:52:04] Phone caller 7 (Mark) (recording):  
 Yeah.
 
-[00:52:04] Unknown Speaker 3:  
+[00:52:04] Unknown Speaker 3 (recording):  
 Okay. Spell AC/DC.
 
 [00:52:07] Phone caller 7 (Mark) (recording):  
 A D.
 
-[00:52:08] Unknown Speaker 3:  
+[00:52:08] Unknown Speaker 3 (recording):  
 Do you believe this?
 
 [00:52:11] Phone caller 7 (Mark) (recording):  
 A C.
 
-[00:52:12] Unknown Speaker 3:  
+[00:52:12] Unknown Speaker 3 (recording):  
 I'm gonna ask you again. How do you spell AC/DC?
 
 [00:52:17] Phone caller 7 (Mark) (recording):  
 A D A C.
 
-[00:52:20] Unknown Speaker 3:  
+[00:52:20] Unknown Speaker 3 (recording):  
 Mark,
 
-[00:52:23] Unknown Speaker 3:  
+[00:52:23] Unknown Speaker 3 (recording):  
 One more time, Mark. How do you spell AC/DC?
 
 [00:52:25] Phone caller 7 (Mark) (recording):  
 I'll show you in a minute,
 
-[00:52:26] Unknown Speaker 3:  
+[00:52:26] Unknown Speaker 3 (recording):  
 Mark. Just Mark, Mark, Mark.
 
 [00:52:30] Phone caller 7 (Mark) (recording):  
 Yeah, yes.
 
-[00:52:31] Unknown Speaker 3:  
+[00:52:31] Unknown Speaker 3 (recording):  
 Say A C. Spell A C. Spell A C D C.
 
 [00:52:34] Phone caller 7 (Mark) (recording):  
 [unclear: I] spell A A A D D C. A A D A A. Oh, I'm getting this all wrong.
 
-[00:52:42] Unknown Speaker 3:  
+[00:52:42] Unknown Speaker 3 (recording):  
 You are, Mark. You are. You're getting it seriously wrong. Just tuned in. Mark is from Greenacre.
 
-[00:52:49] Unknown Speaker 3:  
+[00:52:49] Unknown Speaker 3 (recording):  
 Mark, we're going to give him a copy of ACDC's new album Stiff Upper Lip if he can spell ACDC. Mark, just spell ACDC.
 
 [00:52:56] Phone caller 7 (Mark) (recording):  
@@ -1129,22 +1129,22 @@ A D
 [00:52:57] Phone caller 7 (Mark) (recording):  
 D.
 
-[00:52:57] Unknown Speaker 3:  
+[00:52:57] Unknown Speaker 3 (recording):  
 Oh yeah, idiot! It's ACDC.
 
 [00:52:58] Phone caller 7 (Mark) (recording):  
 A C A C D C. A C. A C.
 
-[00:53:03] Unknown Speaker 3:  
+[00:53 (recording):03] Unknown Speaker 3:  
 Look, just have a sec. AC/DC. Just say that.
 
 [00:53:06] Phone caller 7 (Mark) (recording):  
 A C D C.
 
-[00:53:08] Unknown Speaker 3:  
+[00:53 (recording):08] Unknown Speaker 3:  
 Yes.
 
-[00:53:09] Unknown Speaker 3:  
+[00:53 (recording):09] Unknown Speaker 3:  
 Yes, Mark. It wasn't that hard. Okay, Mark. Not only that, we're going to give you a a copy of your favorite AC/DC album? Do you have a favourite copy?
 
 [00:53:17] Phone caller 7 (Mark) (recording):  
@@ -1153,16 +1153,16 @@ Ah, anything AC/DC is good. Oh,
 [00:53:21] Phone caller 7 (Mark) (recording):  
 I'll get to write one of these.
 
-[00:53:23] Unknown Speaker 3:  
+[00:53 (recording):23] Unknown Speaker 3:  
 Okay, how about we give you a copy of Back in Black, which is fantastic.
 
 [00:53:27] Phone caller 7 (Mark) (recording):  
 Oh yeah!
 
-[00:53:28] Unknown Speaker 3:  
+[00:53 (recording):28] Unknown Speaker 3:  
 We'll play an AC/DC track.
 
-[00:53:30] Unknown Speaker 3:  
+[00:53 (recording):30] Unknown Speaker 3:  
 All right, mate. Hey, cool. Okay, now Mark, you're in the draw for the Harley Davidson 883 Sportster. It's all thanks to AC/DC's new album, Stiff Upper Lip, and Fraser Motorcycles. We'll draw that on Friday, March 17. Mark, good luck. Oh, fun with dyslexia.
 
 [00:53:48] Art Bell:  
