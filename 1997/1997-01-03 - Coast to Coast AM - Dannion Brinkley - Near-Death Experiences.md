@@ -1456,13 +1456,7 @@ Yeah. Think of this art, and I'll do it again. You know, I'm better organized no
 Oh yes.
 
 [02:07:07] Dannion Brinkley:  
-In England, who had sent it
-
-[02:07:11] Art Bell:  
-To a friend in Scotland, who had sent it to a
-
-[02:07:11] Dannion Brinkley:  
-Friend in South Africa.
+In England, who had sent it to a friend in Scotland, who had sent it to a friend in South Africa.
 
 [02:07:14] Art Bell:  
 Yes.
