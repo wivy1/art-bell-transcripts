@@ -1278,7 +1278,7 @@ Yeah.
 How long have you been on having the show on?
 
 [01:37:03] Art Bell:  
-About a- about a decade.
+About a decade.
 
 [01:37:05] Caller 19 (Arthur):  
 About a decade. Yep. Because there used to be other shows on here. I've just started hearing your program over the last couple of weeks.
@@ -2099,7 +2099,7 @@ Last week there were a number of people who castigated me for driving a Geo Metr
 
 So comes this message across the internet from George. For several years, I've been watching the continual increase in our foreign trade deficit. What got my attention was the fuel shortage imposed by the Arab oil producers. Though fuel is now very cheap in the U.S., the supply is not secure. We are making it less secure by purchasing huge quantities of automobiles that, in actual practice, get less than 18 miles per gallon. The politicians that I've spoken with about this all want to continue with high-volume imports of petroleum, and they're apparently scared to death of gasoline taxes.
 
-This does not make sense in view of the very healthy subsidies benefiting private autos and trucks. Realizing that little will be done by our leaders to change this situation, I too purchased a Geo Metro that regularly gets 60 miles per gallon, easily breaks all speed limits, and is a far better automobile than most others. I heard you mention over KOH Reno that you owned one of these, and my estimate of your intelligence and powers of perception increased another notch. The three-cylinder engine in the Metro is elegantly designed, very durable, even at high speeds. You did not mention this factor. Several years ago, I bought a predecessor of it, the Sprint, which now has a hundred thousand miles on it. Still doesn't use oil, has all of its original power. Could find no indication in the instructions that there was any need to service the car, except for changing the oil, filling the gas tank, and replacing worn tires. So that is all I've got to say. The Metro is least trouble to own of any car I know of. Signed, G. W. H.
+This does not make sense in view of the very healthy subsidies benefiting private autos and trucks. Realizing that little will be done by our leaders to change this situation, I too purchased a Geo Metro that regularly gets 60 miles per gallon, easily breaks all speed limits, and is a far better automobile than most others. I heard you mention over KOH Reno that you owned one of these, and my estimate of your intelligence and powers of perception increased another notch. The three-cylinder engine in the Metro is elegantly designed, very durable, even at high speeds. You did not mention this factor. Several years ago, I bought a predecessor of it, the Sprint, which now has 100,000 miles on it. Still doesn't use oil, has all of its original power. Could find no indication in the instructions that there was any need to service the car, except for changing the oil, filling the gas tank, and replacing worn tires. So that is all I've got to say. The Metro is least trouble to own of any car I know of. Signed, G. W. H.
 
 I agree, and I don't care what people think of me. Even having achieved some degree of success now, I feel no burning need to take my, by the way, paid for Geo Metro, paid for, I said, and and and and and just sort of turn it away and and put some gas guzzling, large, heavy metallic machine out there that I won't drive anyway. Nah, not me. So take me to task if you want. Who cares?
 
@@ -2586,7 +2586,7 @@ I thought you said it was a lesbian bar.
 Well, it was both. We thought it was, but we found out once we got in there that it was kind of a both type thing, and that's why we went in numbers like that. We were, we were afraid to be approached.
 
 [02:41:01] Art Bell:  
-Why did you- why did you go there in the first place?
+Why did you go there in the first place?
 
 [02:41:05] Caller 38:  
 Well, because we were some girls that I work with, and they talked us into going to it just to see what it was like. They wanted to, you know, they wanted to show us their friends and whatnot. But we went there just to see what it was because they were asking us to go for weeks.
