@@ -1361,7 +1361,7 @@ Oh, it's because they've mastered a body of knowledge and are very comfortable w
 Oh, you're quite right about that.
 
 [02:18:03] Russell Targ:  
-I was on a panel with Michio Kaku, and he said he soon will be able to answer all questions. And I said, "Well, what we know is that remote viewers can look into the distance and into the future." And he said, "Well, consciousness isn't part of physics." And I said, "But a person can affect your heart rate, can slow down your heart rate, and that'll show up on a meter. Aren't physicists concerned with meter readings and how fast their heart is going?" And he said, "I don't know about that data, and I believe that."
+I was on a panel with Michio Kaku, and he said he soon will be able to answer all questions. And I said, "Well, what we know is that remote viewers can look into the distance and into the future." And he said, "Well, consciousness isn't part of physics." And I said, "But a person can affect your heart rate, can slow down your heart rate, and that'll show up on a meter. Aren't physicists concerned with meter readings and how fast their heart is going?" And he said, "I don't know about that data."
 
 [02:18:38] Art Bell:  
 You know, that's most interesting. I've asked the good doctor about, for example, the Princeton studies, and presented him with some other evidence, and that's exactly how he always answers me as well. I'm not aware of that data. I said, and this was oh just two weeks ago. I had Dr. Kaku on. I said, well, you know, you're going to get some people sending you some information on all of this, and you can bet his mailbox.
