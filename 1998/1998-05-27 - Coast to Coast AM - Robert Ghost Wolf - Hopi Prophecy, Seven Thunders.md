@@ -1184,7 +1184,13 @@ They're finding new forms of insect life. So this is now being documented from t
 All right, hold it right there. We're at the bottom of the hour. The prophecy is so much on top of us that last hour, Robert Ghost Wolf said there are elders who are going to actually be on my program. It is so close, so much on top of this, they have agreed to appear on the air. And believe me when I tell you, that's really unheard of. So that's ahead of us. Robert Ghost Wolf is here. This is Coast to Coast AM.
 
 [01:41:40] Art Bell:  
-Boy, I think those words fit right in. Good morning, everybody. Robert Ghost Wolf is here, and we are rolling through the Seven Thunders. This is Native American prophecy. What you are hearing is a kind of compilation of Native American prophecies from many tribes that was compared and compiled at a meeting we'll tell you about again in a moment. All right, back to Robert Ghost Wolf and the Seven Thunders, and these again were a kind of a, I guess, a consensus of many elders that met when and where again, Robert. This is in the Taos Mountains of New Mexico, back in the early '80s. Back in the early '80s. So this was actually, they then made these, came up with these combined prophecies as the first thunder was just about to occur.
+Boy, I think those words fit right in. Good morning, everybody. Robert Ghost Wolf is here, and we are rolling through the Seven Thunders. This is Native American prophecy. What you are hearing is a kind of compilation of Native American prophecies from many tribes that was compared and compiled at a meeting we'll tell you about again in a moment. All right, back to Robert Ghost Wolf and the Seven Thunders, and these again were a kind of a, I guess, a consensus of many elders that met when and where again, Robert?
+
+[01:42:25] Robert Ghost Wolf:  
+This is in the Taos Mountains of New Mexico, back in the early '80s.
+
+[01:42:30] Art Bell:  
+Back in the early '80s. So this was actually, they then made these, came up with these combined prophecies as the first thunder was just about to occur.
 
 [01:42:42] Robert Ghost Wolf:  
 They realized that the clock was ticking very fast and so they came out with the information amongst themselves back then. It's taken this long to put them all together and get them into written form. And if I may interject for a moment, because I am getting a strain on my website already, and we don't want to repeat ourselves and blow out the website, maybe I could give a phone number so people who want to get more of this information or get the books can get it.
