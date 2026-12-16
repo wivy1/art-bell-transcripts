@@ -1161,7 +1161,7 @@ I have a sad, sick propensity for enjoying practical jokes, though. Believe me, 
 Wildcard line, you're on the air.
 
 [01:44:08] Caller 11 (Charles):  
-Hi. Ah, totally liberal in California.
+Hi. Ah, Charlie, liberal in California.
 
 [01:44:13] Art Bell:  
 Yes.
