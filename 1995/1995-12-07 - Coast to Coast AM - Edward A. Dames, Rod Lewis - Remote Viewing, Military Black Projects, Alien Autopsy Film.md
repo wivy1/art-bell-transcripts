@@ -1947,22 +1947,10 @@ How is
 It spelled? And it comes from the root word eschaton, which just means the the end of time or the end. E S C. Yeah, E S C. C H A T O L O G Y. Eschatology.
 
 [02:40:24] Caller 20:  
-And
-
-[02:40:25] Dr. Rod Lewis:  
-It
-
-[02:40:25] Caller 20:  
-Means what?
+And it means what?
 
 [02:40:26] Dr. Rod Lewis:  
-It's just sort of a politically correct term for the end of the world,
-
-[02:40:30] Caller 20:  
-Or the
-
-[02:40:30] Dr. Rod Lewis:  
-End of times,
+It's just sort of a politically correct term for the end of the world, or the end of times.
 
 [02:40:31] Caller 20:  
 And it applies to both occult and science, or just one or the other.
