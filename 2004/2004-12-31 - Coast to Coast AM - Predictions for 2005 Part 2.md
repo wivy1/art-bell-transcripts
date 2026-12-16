@@ -722,61 +722,61 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 [00:45:23] Art Bell:  
 And that's music that'll get your blood going. I once got to introduce the Grass Roots on stage up in Anchorage, Alaska. Good morning, everybody. I'm Art Bell, and we're doing predictions for the year 2005, and I think we're doing very well so far. Again, we had a gigantic hit. We had a monstrous hit last year when somebody predicted tsunami, and sure enough. Now this is an ugly way to do this, but what I'm going to do is, I've got a computer here, and he gave me the link, so I'm going to save my network some trouble here, and I'm going to play part of this for you. It may be hard to hear the way I'm going to do it, but I'm going to give it a shot. I don't have a direct link, so I'm just going to hold my mic up near the speaker and play a little bit of this for you. This gentleman was kind of interesting. We were up against the clock as we so often are in talk radio, and it was like he couldn't make the prediction. He couldn't. He couldn't. This was in 2003. He couldn't. He couldn't get it out, or something was scaring him to say it. But it was tsunami, without question. This is the one, number 94. I'm going to take the mic off and hold it near the speaker and try and play this for you. I hope you can understand.
 
-[00:46:44] Art Bell:  
+[00:46:44] Art Bell (recording):  
 Wildcard line, you're on the air. Hello.
 
-[00:46:46] Caller 10 (David):  
+[00:46:46] Caller 10 (David) (recording):  
 Hi, Art.
 
-[00:46:46] Art Bell:  
+[00:46:46] Art Bell (recording):  
 Hi.
 
-[00:46:47] Caller 10 (David):  
+[00:46:47] Caller 10 (David) (recording):  
 Hi, it's David sitting in a control room in wonderful Upland, California, listening to you on 640 AM talk radio. More talk than human containers were able to have in one evening.
 
-[00:46:56] Art Bell:  
+[00:46:56] Art Bell (recording):  
 Okay.
 
-[00:46:57] Caller 10 (David):  
+[00:46:57] Caller 10 (David) (recording):  
 And I've got a kind of weird predicament.
 
-[00:47:00] Art Bell:  
+[00:47:00] Art Bell (recording):  
 Yeah.
 
-[00:47:01] Caller 10 (David):  
+[00:47:01] Caller 10 (David) (recording):  
 I had a prediction I was going to make about terrorist activity this month, and I'm a remote viewer trained by Art by Ed Dames.
 
-[00:47:10] Art Bell:  
+[00:47:10] Art Bell (recording):  
 Yeah. Terrorism in December, you mean, or-
 
-[00:47:12] Caller 10 (David):  
+[00:47:12] Caller 10 (David) (recording):  
 No, in-
 
-[00:47:13] Art Bell:  
+[00:47:13] Art Bell (recording):  
 January?
 
-[00:47:14] Caller 10 (David):  
+[00:47:14] Caller 10 (David) (recording):  
 In January.
 
-[00:47:14] Art Bell:  
+[00:47:14] Art Bell (recording):  
 Okay. Yes?
 
-[00:47:16] Caller 10 (David):  
+[00:47:16] Caller 10 (David) (recording):  
 And in gleaning the information, we go to a source to get information. Although this wasn't remote viewed, I'm also a healer and trained in other modalities.
 
-[00:47:28] Art Bell:  
+[00:47:28] Art Bell (recording):  
 All right, we don't have a lot of time here, so be real quick.
 
-[00:47:32] Caller 10 (David):  
+[00:47:32] Caller 10 (David) (recording):  
 The same source that gave me the information asked me not to reveal it, so I had to swap to another prediction that other people have been experiencing that have been emailing George in regards to tsunami.
 
-[00:47:44] Art Bell:  
+[00:47:44] Art Bell (recording):  
 It's like you're calling me up to tell me a prediction that you can't tell me about.
 
-[00:47:48] Caller 10 (David):  
+[00:47:48] Caller 10 (David) (recording):  
 So that's the weird predicament that I'm in, and I feel very awkward about it.
 
-[00:47:53] Art Bell:  
+[00:47:53] Art Bell (recording):  
 Very weird. You shouldn't have even told me that you can't tell me. But I'll put down tsunami anyway. Number 93, actually. A lot of people think tsunami. Is that correct? We shall see. From the high desert, I'm Art Bell.
 
 [00:48:10] Art Bell:  
