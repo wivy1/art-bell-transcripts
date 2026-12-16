@@ -14,7 +14,7 @@ Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East 
 I bid you good evening. As I mentioned a moment ago, I think we're going to first take a few calls from the Denver area, where a really truly terrifying fire is underway. 80,000 acres burned so far, and threatening populated areas at that. The smoke is being seen by satellite, states away, many states away. Coming right up. All right, straight to the lines. Want to take a couple calls here from Denver, Colorado, where this horrible thing is going on. First-time caller line, you're on the air. Hi.
 
 [00:18:03] Caller 1 (Heather):  
-Hi, Art. This is Heather from Denver, listening on KOA at 6:30 a.m.
+Hi, Art. This is Heather from Denver, listening on KHOW at 630 AM.
 
 [00:18:07] Art Bell:  
 Of course. How's it going there? I mean, what do you live in? What part?
