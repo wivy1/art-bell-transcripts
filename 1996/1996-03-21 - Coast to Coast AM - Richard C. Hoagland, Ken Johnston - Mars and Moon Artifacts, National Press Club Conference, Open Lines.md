@@ -363,8 +363,11 @@ I like to inject here. we put together the greatest minds and the brightest and 
 [00:34:55] Art Bell:  
 That's right. That's right. We went and we've done nothing since, and it's a puzzle to many people. I suppose you could suggest, well, we went to the moon, and this is the conventional wisdom, and didn't find anything, nothing special, rocks. That's about it, and so there was no reason to go back. I guess you do figure that is not.
 
+[00:35:19] Richard C. Hoagland:  
+I would not agree with that assessment.
+
 [00:35:19] Ken Johnston:  
-I would not agree with that assessment. Nor would I.
+Nor would I.
 
 [00:35:24] Art Bell:  
 So you had engineers. You had Ken, who was a photo documentation supervisor with all of the photographs, first generation copies, right? Ken coming through. You.
@@ -598,13 +601,10 @@ The astronauts' visors were gold, and Ken, correct me at any point where if I'm 
 Could it be?
 
 [00:52:41] Richard C. Hoagland:  
-No, and I'll tell you why, because we have photographs of the astronauts with those gold over visors raised up, looking at the moon directly with the unaided eye through the plastic visor. Right. Those were used when looking
+No, and I'll tell you why, because we have photographs of the astronauts with those gold over visors raised up, looking at the moon directly with the unaided eye through the plastic visor.
 
-[00:52:53] Unknown Speaker 4:  
-Directly
-
-[00:52:54] Ken Johnston:  
-In up sun, looking towards sun.
+[00:52:51] Ken Johnston:  
+Right. Those were used when looking directly in up sun, looking towards sun.
 
 [00:52:57] Richard C. Hoagland:  
 And because these things glow most brightly looking away from the sun, when you look at the Apollo fourteen panorama provided by Ken, you can see Shepard's shadow extending out, and the stuff in the sky, the crud, the glass, the domes, the the the the ruins are most brightly visible away from the sun, when you would put the visor up so you could see.
@@ -642,13 +642,13 @@ Right and you you could actually see some of these right there in fact that my w
 [00:54:17] Richard C. Hoagland:  
 There's something else all right
 
-[00:54:18] Unknown Speaker 5:  
+[00:54:18] Unknown Speaker 4:  
 Yes
 
 [00:54:20] Richard C. Hoagland:  
 Yes two years ago when Alan Bean and it's interesting that Alan Bean has has been picked you know obviously he's been picked because we cited him at the press conference this morning is one of the guys that we've got photographs up standing in front of these things we also have the lunar module parked right in front of one of these step tiered buttresses which is identical to the same kind of buttressing we see on the Apollo 14 data 122 miles away but at a greater distance. In other words, we got convergent data on two different data sets: the NASA film and the prints that Ken, you know, put away in the archive. And they're two different sources, and they're showing us the same stuff. That's called science. But let me get back to Bean. All right?
 
-[00:54:59] Unknown Speaker 6:  
+[00:54:59] Unknown Speaker 5:  
 Sure.
 
 [00:55:00] Richard C. Hoagland:  
@@ -823,15 +823,18 @@ Ken, hold it there for just one sec. We're at the bottom of the hour, and we'll 
 I bid you all good morning. Richard C. Hoagland's with us, a contractor to NASA, Ken Johnston. who took care of NASA's photo analysis, he was actually a photo documentation was actually a supervisor there, and we'll get back to them in just a moment. I've got a summary now of the news conference already on the internet. That didn't take very long, did it?
 
 [01:05:58] Art Bell:  
-From a transcript of the press conference at the press club in Washington D.C. Skipping down to our guest, Mr. Johnston. He's at the podium. He's giving his background. In 1966, he left the Marines and was a consultant and test pilot with Grumman. He amassed 3,000 hours as a pilot himself. He was test command pilot at the Johnson Space Center. Mr. Johnston is describing photos he saw while he was in charge of the photo archive at the Johnson Space Center. He is describing a viewing of one of the films taken by the astronauts on Apollo footage with plumage that was removed from this film within 24 hours mysteriously. He was a Johnson through all the missions. Mr. Johnston is showing letters verifying that he gave Hoagland the photos of Apollo 14 that he has here at the conference. Is that about accurate, sir? That's
+From a transcript of the press conference at the press club in Washington D.C. Skipping down to our guest, Mr. Johnston. He's at the podium. He's giving his background. In 1966, he left the Marines and was a consultant and test pilot with Grumman. He amassed 3,000 hours as a pilot himself. He was test command pilot at the Johnson Space Center. Mr. Johnston is describing photos he saw while he was in charge of the photo archive at the Johnson Space Center. He is describing a viewing of one of the films taken by the astronauts on Apollo footage with plumage that was removed from this film within 24 hours mysteriously. He was a Johnson through all the missions. Mr. Johnston is showing letters verifying that he gave Hoagland the photos of Apollo 14 that he has here at the conference. Is that about accurate, sir?
 
-[01:07:05] Richard C. Hoagland:  
-Very good. I'm surprised you got it that quick. Susan was very good.
+[01:07:05] Ken Johnston:  
+That's very good. I'm surprised you got it that quick.
+
+[01:07:07] Richard C. Hoagland:  
+Susan was very good.
 
 [01:07:09] Art Bell:  
 The
 
-[01:07:09] Unknown Speaker 7:  
+[01:07:09] Unknown Speaker 6:  
 Evidence
 
 [01:07:10] Richard C. Hoagland:  
@@ -913,19 +916,16 @@ There has been, and what I'm going to ask her to do is to basically, at the next
 You bet.
 
 [01:13:06] Richard C. Hoagland:  
-But you, with executive order, can give everyone clemency, no blame. Nobody's sitting in front of Senate hearings. Let's just find out what we really have, and let's move on. And Sara McClendon is the person I'm going to ask to do this, and with more, you know, education here in what she's seeing, I know that she's going to agree to do that. So we are making progress now. There's something else I got to tell Ken because we're on two different floors of this hotel overlooking the Capitol, and this happened before you know that we went on the air. So he he does not know this. We have a date, Ken, tomorrow afternoon between four and seven to meet with a major, the executive producer of one of the major television network news shows here in Washington, to discuss your being interviewed by a major network anchor regarding what we are talking about this evening. That
+But you, with executive order, can give everyone clemency, no blame. Nobody's sitting in front of Senate hearings. Let's just find out what we really have, and let's move on. And Sara McClendon is the person I'm going to ask to do this, and with more, you know, education here in what she's seeing, I know that she's going to agree to do that. So we are making progress now. There's something else I got to tell Ken because we're on two different floors of this hotel overlooking the Capitol, and this happened before you know that we went on the air. So he he does not know this. We have a date, Ken, tomorrow afternoon between four and seven to meet with a major, the executive producer of one of the major television network news shows here in Washington, to discuss your being interviewed by a major network anchor regarding what we are talking about this evening.
 
-[01:14:01] Art Bell:  
-Mean I'm going out on that limb a little further. So how do you react to that, Ken?
+[01:14:01] Ken Johnston:  
+Does that mean I'm going out on that limb a little further?
 
-[01:14:05] Ken Johnston:  
-As
-
-[01:14:05] Art Bell:  
-I was
+[01:14:03] Art Bell:  
+So how do you react to that, Ken?
 
 [01:14:05] Ken Johnston:  
-Saying, does that mean I'm going out on that limb a little bit further?
+As I was saying, does that mean I'm going out on that limb a little bit further?
 
 [01:14:08] Art Bell:  
 It sounds like it. And while while we're there, Ken, I want to get back to this. Would you like to make a plea for others like yourself, others that were involved in the program, to come
@@ -942,7 +942,7 @@ Will come forward
 [01:15:01] Richard C. Hoagland:  
 And do the same thing. All right, I want to make an announcement. We we announced at the Press Club that we have changed the name of the Mars Mission to the Enterprise Mission.
 
-[01:15:09] Unknown Speaker 8:  
+[01:15:09] Unknown Speaker 7:  
 All right.
 
 [01:15:10] Richard C. Hoagland:  
@@ -1050,7 +1050,7 @@ And this is part of the.
 [01:20:13] Richard C. Hoagland:  
 This is part of the
 
-[01:20:13] Unknown Speaker 9:  
+[01:20:13] Unknown Speaker 8:  
 Evidence. Yes,
 
 [01:20:14] Art Bell:  
