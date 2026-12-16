@@ -1196,7 +1196,19 @@ Well, no matter how long the physical life was. What did they say? And that's wh
 Okay, that's fair. Wildcard line, you're on the air with Lloyd Pye. Hi.
 
 [02:24:07] Caller 10 (Dan):  
-Yes. Hi, Art, and hi, Lloyd. This is Dan in Virginia. Hi. It's a fascinating program. Yes. It raises a lot of questions, and it answers a lot of things too. My understanding is that, I guess what I want to ask you was, at one time, man apparently had all the facilities to do great things, and then he got genetically manipulated. So my question is, what happened before the Sumerians, or were the Sumerians, you know, the ideal thing that man fully capable of doing.
+Yes. Hi, Art, and hi, Lloyd. This is Dan in Virginia.
+
+[02:24:11] Lloyd Pye:  
+Hi.
+
+[02:24:11] Caller 10 (Dan):  
+It's a fascinating program.
+
+[02:24:13] Art Bell:  
+Yes.
+
+[02:24:13] Caller 10 (Dan):  
+It raises a lot of questions, and it answers a lot of things too. My understanding is that, I guess what I want to ask you was, at one time, man apparently had all the facilities to do great things, and then he got genetically manipulated. So my question is, what happened before the Sumerians, or were the Sumerians, you know, the ideal thing that man fully capable of doing.
 
 [02:24:45] Art Bell:  
 All right. Well, in other words, were the Sumerians the first?
