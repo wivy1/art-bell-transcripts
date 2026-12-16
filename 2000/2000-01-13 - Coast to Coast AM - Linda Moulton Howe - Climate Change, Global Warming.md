@@ -1571,31 +1571,31 @@ I think the the majority of the weather modification technology has been occurri
 
 Seems interesting statement to make, huh? Wildcard line, you're on the air.
 
-[02:17:33] Caller 16 (Tim):  
+[02:17:33] Caller 16 (Missing Learjet Tim):  
 Hey, Art, how's it going?
 
 [02:17:34] Art Bell:  
 Okay, it's going.
 
-[02:17:36] Caller 16 (Tim):  
+[02:17:36] Caller 16 (Missing Learjet Tim):  
 Okay, it's Missing Learjet Tim from Canada's premier F-18 fighter base, Cold Lake, Alberta, Canada.
 
 [02:17:41] Art Bell:  
 Yes, sir.
 
-[02:17:42] Caller 16 (Tim):  
+[02:17:42] Caller 16 (Missing Learjet Tim):  
 I need new. I need new label or something. I don't know. This is getting worn out, isn't it? I
 
 [02:17:46] Art Bell:  
 Don't know.
 
-[02:17:46] Caller 16 (Tim):  
+[02:17:46] Caller 16 (Missing Learjet Tim):  
 I don't know. Hey, your poster is in the mail. Now, listen, you have a spot on your wall in the radio room, don't you? Left, just one spot.
 
 [02:17:55] Art Bell:  
 Actually, it's getting pretty cluttered in here.
 
-[02:17:58] Caller 16 (Tim):  
+[02:17:58] Caller 16 (Missing Learjet Tim):  
 It is. It's only it's about three feet by two. It is the ultimate alien poster. It it's absolutely fantastic. I'm looking at it here because I bought two.
 
 [02:18:07] Art Bell:  
@@ -1603,13 +1603,13 @@ It would have to be awfully damn good to replace the Raider cheerleaders poster 
 
 Now, if you can top that, send it.
 
-[02:18:17] Caller 16 (Tim):  
+[02:18:17] Caller 16 (Missing Learjet Tim):  
 It's you're going to have it either tomorrow or Monday. But it's an alien poster and it describes the only reason, the one and only reason they're here. And that is the well, they're only here for the beer.
 
 [02:18:31] Art Bell:  
 The beer?
 
-[02:18:32] Caller 16 (Tim):  
+[02:18:32] Caller 16 (Missing Learjet Tim):  
 Yeah. Wait, you're going to put this baby up and put it on the cam if if you've got a chance. But it's great. It's a fantastic picture.
 
 [02:18:40] Art Bell:  
