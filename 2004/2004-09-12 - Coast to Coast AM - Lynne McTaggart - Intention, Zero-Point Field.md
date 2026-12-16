@@ -631,7 +631,7 @@ Oh yeah, it's just electrical things are just efficient. The thing's been around
 You know, too bad indeed. All right, thank you very much. No, I'll look into that. That's pretty interesting. All right, I'm fascinated by vehicles that get extremely good mileage and cost very little to operate. It seems hard to believe. I mean, the laws of physics indicate that, you know, to get so much motion, it's going to cost you so much in electricity. To get x number of miles, it's going to cost you so much. Now, maybe he's correct about that cost, but it seems out of line on the low side. Maybe not. First time caller line, you're on the air. Hi.
 
 [00:38:52] Caller 13 (Rose):  
-Good evening. Good evening, Rose. I'm from Kenai, Alaska.
+Good evening. I'm Rose. I'm from Kenai, Alaska.
 
 [00:38:56] Art Bell:  
 Hi, Rose.
