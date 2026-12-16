@@ -754,10 +754,10 @@ Oh boy,
 Is that a coincidence? I don't think so.
 
 [01:10:52] Art Bell:  
-No, I don't think so
+No, I don't think so either.
 
 [01:10:53] Joel Rothschild:  
-Either. These things happen. These things happen for two years.
+These things happen. These things happen for two years.
 
 [01:10:57] Art Bell:  
 Two years.
