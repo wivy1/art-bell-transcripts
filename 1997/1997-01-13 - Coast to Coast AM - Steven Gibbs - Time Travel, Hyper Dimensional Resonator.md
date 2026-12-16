@@ -3022,10 +3022,22 @@ Gosh, is there a way that maybe you could? I could give you my number off there.
 Here. There's no way I can, you know, unless you catch me before or after the program.
 
 [02:40:07] Caller 23 (David):  
-Okay. So I I can't answer. Because I'd like to get his catalog. I understand. Okay. Worth a shot. Well, I guess that's the way to go is to
+Okay.
+
+[02:40:07] Art Bell:  
+So I I can't answer.
+
+[02:40:09] Caller 23 (David):  
+Because I'd like to get his catalog.
+
+[02:40:11] Art Bell:  
+I understand.
+
+[02:40:12] Caller 23 (David):  
+Okay. Worth a shot.
 
 [02:40:16] Art Bell:  
-Get his catalog, and I've been rummaging here looking for the pay. I've got about a million papers all over the place. I can't find.
+Well, I guess that's the way to go is to get his catalog, and I've been rummaging here looking for the pay. I've got about a million papers all over the place. I can't find.
 
 [02:40:22] Caller 23 (David):  
 I didn't hear him say anything on the on your talk show tonight.
