@@ -1930,10 +1930,10 @@ Okay, well that's a new one. I haven't heard that described before.
 Okay, well I should just clarify the situation. I haven't seen this this thing myself. I think I was describing an RAF officer at a base called RAF Shawbury, and he was relaying this to me. And then, of course, Art, you were saying about your own.
 
 [02:06:05] Art Bell:  
-Yeah, I take it you've never personally. I've
+Yeah, I take it you've never personally.
 
 [02:06:09] Nick Pope:  
-Never seen a UFO myself, sadly. Although I, I do live in hope. I think it's hugely unfair that all you guys have these fantastic sightings, and I got to run the, you know, the government's UFO project, and I haven't seen one.
+I've never seen a UFO myself, sadly. Although I, I do live in hope. I think it's hugely unfair that all you guys have these fantastic sightings, and I got to run the, you know, the government's UFO project, and I haven't seen one.
 
 [02:06:25] Art Bell:  
 I wonder. I wonder. I wonder, Nick, if you had seen one and you had become public about it, whether you would still have the job.
