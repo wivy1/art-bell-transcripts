@@ -2144,7 +2144,7 @@ Okay, Art, I'll let my server take the hit.
 Yeah, there you go.
 
 [02:34:37] Harry Helms:  
-The website they can reach me at is www. The dash shadow dash government. Dot com, and these dashes are hyphens between the words: the-shadow-government dot com.
+The website they can reach me at is `www.the-shadow-government.com`, and these dashes are hyphens between the words: `the-shadow-government.com`.
 
 [02:34:58] Art Bell:  
 Dot com. All right. Well, that's a web address. How about your email address?
