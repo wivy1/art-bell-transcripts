@@ -622,10 +622,10 @@ Only girls who had sung gospel when they were young could do this. That's all I'
 Back now to David Oates. David, let's do just a few more on NASA that you consider classic, and then we'll move on.
 
 [01:08:12] David John Oates:  
-Okay, we're still talking about the face on Mars. There's a two reversals in this section. One I didn't play last time, and I'll just lead into it. And he's just talking about the face on Mars feature that looks like a face. I believe is about a mile across. Okay. And it's
+Okay, we're still talking about the face on Mars. There's a two reversals in this section. One I didn't play last time, and I'll just lead into it. And he's just talking about the face on Mars.
 
-[01:08:29] Ray Villard (recording):  
-Way below Hubble's resolution. Where the resolution we have is good for sort of global monitoring of Mars and sort of looking at Mars as a weather satellite would look at Earth.
+[01:08:24] Ray Villard (recording):  
+Feature that looks like a face, I believe, is about a mile across. Okay. And it's way below Hubble's resolution. The resolution we have is good for sort of global monitoring of Mars and sort of looking at Mars as a weather satellite would look at Earth.
 
 [01:08:39] David John Oates:  
 And this is one of those reversals that I don't know what it means. It's like you know what's locked up with their starship. This one says we're riding a shielded vessel. We're one shielded vessel.
