@@ -2135,7 +2135,7 @@ It's not going to be pretty.
 No. West of the Rockies, you're on the air with Sean David Morton. Hi.
 
 [03:00:14] Caller 19 (Larry):  
-Hi, my name is Larry. I'm calling you out of Needle, Oregon. I listen to you on KPNW.
+Hi, my name is Larry. I'm calling you out of Veneta, Oregon. I listen to you on KPNW.
 
 [03:00:19] Art Bell:  
 Yes, sir.
