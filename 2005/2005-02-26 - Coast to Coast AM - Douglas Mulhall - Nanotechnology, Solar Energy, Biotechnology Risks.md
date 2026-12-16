@@ -1271,7 +1271,7 @@ Well, so I mean that is good news if it is sort of generally true. But
 Well, it is happening because look at the number of people that. Yeah, I mean it's not it's no longer the big companies that are employing everybody. Everybody's becoming a contractor. I mean that's where employment generation is happening in America today, and that's being enabled by these kinds of technologies.
 
 [01:45:31] Art Bell:  
-That's one of the things that people worry about. George, for example, Fast Blasts me here from Redwood City. Look, smaller, cheaper equals less jobs for more people, and so with nanotechnology, what about the job drain?
+That's one of the things that people worry about. George, for example, Fast Blasts me here from Redwood City. "Look, smaller, cheaper equals less jobs for more people," and so with nanotechnology, what about the job drain?
 
 [01:45:47] Douglas Mulhall:  
 Well, there's a couple of things.
