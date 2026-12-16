@@ -404,13 +404,13 @@ Thank you, Art. Good to be here.
 Great to have you. The first logical question for me to ask you is: Are they real, and are they really here?
 
 [00:40:10] Derrel Sims:  
-Well, I think if you mean by who they or the alleged alien, as people refer to them as, I often refer to them as the entities because I'm not really sure what an alien is.
+Well, I think if you mean by who they are, the alleged alien, as people refer to them as, I often refer to them as the entities because I'm not really sure what an alien is.
 
 [00:40:21] Art Bell:  
 That's fair.
 
 [00:40:21] Derrel Sims:  
-I just I believe that based on my personal experience as an abductee since 1952, I continue to be an abductee for 13 years. The events stopped violently when I was 17, and my events just stopped completely.
+I just I believe that based on my personal experience as an abductee since 1952, I continued to be an abductee for 13 years. The events stopped violently when I was 17, and my events just stopped completely.
 
 [00:40:38] Art Bell:  
 How do you have a violent stoppage?
@@ -428,7 +428,7 @@ It really was, Art. I never understood any of the events from childhood, just ot
 That's violent.
 
 [00:41:14] Derrel Sims:  
-My parents never woke up. They were in the next room. My sister never woke up. She was in another room. No one in the house was aware of anything. The five entities that showed up in my last event I had never seen before. I've never seen them, and after 38 years of investigations, I've never seen any of them in any drawings or any other text. I have met eight people who have.
+My parents never woke up. They were in the next room. My sister never woke up. She was in another room. No one in the house was aware of anything. The five entities that showed up in my last event I had never seen before. I've never seen them, and after 38 years of investigations, I've never seen any of them in any drawings or any other text. I have met eight people who have seen them.
 
 [00:41:42] Art Bell:  
 When did these entities you just talked about begin to visit you? This was not the first time, right?
@@ -452,7 +452,7 @@ I certainly don't. After 38 years, I'm still debating that. But the entity had l
 Yes.
 
 [00:42:53] Derrel Sims:  
-I was rather. I've been puzzled ever since the word because for two reasons. One is what in the world was the thing? I'd never seen anything like it. I'd never had a bad dream that I could remember. And got to remember this is 1952.
+I was rather. I've been puzzled in every sense of the word because for two reasons. One is what in the world was the thing? I'd never seen anything like it. I'd never had a bad dream that I could remember. And got to remember this is 1952.
 
 [00:43:05] Art Bell:  
 Yeah.
