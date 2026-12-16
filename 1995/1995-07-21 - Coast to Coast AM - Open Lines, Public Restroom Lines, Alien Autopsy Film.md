@@ -2190,7 +2190,10 @@ It's another opportunity for insurance companies: comprehensive coverage of kids
 [02:23:49] Caller 33 (Don):  
 Right, and I had a I had a something that happened to me in a men's room at a medical facility.
 
-I was just turning around from the urinal, and there was about a ten-year-old girl in there with her dad and her brother. And I tell you, that was kind of disheartening there. Yeah, that that might be something like that.
+I was just turning around from the urinal, and there was about a ten-year-old girl in there with her dad and her brother. And I tell you, that was kind of disheartening there.
+
+[02:24:08] Art Bell:  
+Yeah, that that might be something like that.
 
 [02:24:10] Art Bell:  
 Well, right, but that that occurs. That's disheartening, perhaps. But this new custom-that's why we're talking about this-because there is this threat now, not even so subtle, that women are going to begin actually invading men's rooms. In order to get what God knows what, probably an increase in facilities, whatever it is thereafter, they're going to invade men's rooms. Now that's not just unsettling. That's just uncivilized. And I, I don't know what I'd do if I saw some woman come bursting into a men's room.
