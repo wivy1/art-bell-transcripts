@@ -760,7 +760,13 @@ On the day of the half marathon, very very sunny, Roger followed me for about on
 So Roger was running for the sun.
 
 [01:05:14] Kevin Warwick:  
-Roger was running for the sun, trying to get six feet away from the sun, essentially, which he never was going to do. Which would have been a world first, I think. But no, it crashed into the curb, and that was the end. That we had students crying and things like that. Because Roger was essentially dead. Roger was dead, so we didn't get the world's first half marathon robot. After all, remains to be done. But we did get the world's first robot with an athletic injury. So,
+Roger was running for the sun, trying to get six feet away from the sun, essentially.
+
+[01:05:20] Art Bell:  
+Which he never was going to do.
+
+[01:05:21] Kevin Warwick:  
+Which would have been a world first, I think. But no, it crashed into the curb, and that was the end. That we had students crying and things like that. Because Roger was essentially dead. Roger was dead, so we didn't get the world's first half marathon robot. After all, remains to be done. But we did get the world's first robot with an athletic injury. So,
 
 [01:05:42] Art Bell:  
 Indeed, so well, yes. But now, if you translate those unintended consequences to hooking up a chip to your central nervous system.
