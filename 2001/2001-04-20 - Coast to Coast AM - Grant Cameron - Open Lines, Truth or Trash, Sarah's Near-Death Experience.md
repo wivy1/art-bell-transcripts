@@ -1394,10 +1394,10 @@ All right. Well, it takes a lot of guts, I think, especially publicly, to talk a
 Well, it really, absolutely, utterly changed my life forever, and it has been the pivotal event in my existence ever since then. And one of the reasons why I want to communicate it is so that I can move forward with this and join with other people in sort of celebrating this event, so that it no longer is something that is you know just my own, and you know it's just very it takes a lot of energy, and especially with something like this where you don't have any precedent in your existence for such a thing, how do you fit that back into an ordinary reality when you return to it?
 
 [01:29:40] Art Bell:  
-I don't know. I don't know either.
+I don't know.
 
 [01:29:41] Caller 6 (Sarah):  
-I haven't done a very good job with that.
+I don't know either. I haven't done a very good job with that.
 
 [01:29:43] Art Bell:  
 All right. Let's finish it. You came out of this second room where people were on a yellow floor, sort of.
@@ -1409,7 +1409,7 @@ Yes.
 In just sort of a horribly depressed state, and you sort of looked in that one and didn't spend much time. So let's.
 
 [01:30:00] Caller 6 (Sarah):  
-Just felt a great deal of compassion for these people again because it seemed again like they were choosing this state, like they didn't have any idea that this was not what they had to be at all. But unfortunately, they didn't have any idea of that. All they knew is that this is what it was, and just to see all these different human beings just passing each other by like ships in the night and having no idea that anybody else was there was just so isolating and lonely.
+No, I just felt a great deal of compassion for these people again because it seemed again like they were choosing this state, like they didn't have any idea that this was not what they had to be at all. But unfortunately, they didn't have any idea of that. All they knew is that this is what it was, and just to see all these different human beings just passing each other by like ships in the night and having no idea that anybody else was there was just so isolating and lonely.
 
 [01:30:29] Art Bell:  
 Were other than that, those creatures which more than noticed you came after you. Did anybody in any one of these rooms? Were they aware you were there? Do you think?
