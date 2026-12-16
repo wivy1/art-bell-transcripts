@@ -37,61 +37,61 @@ Okay, should be interesting.
 [00:08:24] Paul Weinzweig (recording):  
 Well, we have two interesting sonar images, and which we gathered last summer, and we're hoping to confirm any speculations about these images with video cameras in an ROV this summer.
 
-[00:08:40] Linda Moulton Howe:  
+[00:08:40] Linda Moulton Howe (recording):  
 Do you have any idea what month it might be?
 
 [00:08:45] Paul Weinzweig (recording):  
 Sometime this summer. No, I can't say exactly.
 
-[00:08:47] Linda Moulton Howe:  
+[00:08:47] Linda Moulton Howe (recording):  
 Would July itself be too early?
 
 [00:08:52] Paul Weinzweig (recording):  
 I don't want to say.
 
-[00:08:55] Linda Moulton Howe:  
+[00:08:55] Linda Moulton Howe (recording):  
 Okay, and in terms of the promotion for the Voyage to Atlantis movie, which was on Sunday, June 10th. They did discuss a little bit about Cuba, and on the ABC station, they said that it was, quote, most likely the site of an underground civilization such as Atlantis. And they are promoting that movie. What was your perspective on what ABC is doing with the movie and their comments and using a clip of?
 
 [00:09:33] Paul Weinzweig (recording):  
 Well, I haven't seen the film. I haven't seen the TV. Well, there's obviously a lot of interest in the subject. In ancient, there's a lot of interest in ancient civilizations the mysteries that surround them, and in the idea of Atlantis, which was supposedly an advanced civilization, which Mother Nature sent to the bottom of the ocean, and who knows, maybe Mother Nature will send a few more advanced civilizations to the bottom of the ocean.
 
-[00:10:08] Linda Moulton Howe:  
+[00:10:08] Linda Moulton Howe (recording):  
 And right now, though, you might be in a position to get down there and confirm the discovery of at least something that is structured.
 
 [00:10:21] Paul Weinzweig (recording):  
 That's right, exactly.
 
-[00:10:24] Linda Moulton Howe:  
+[00:10:24] Linda Moulton Howe (recording):  
 And in terms of those shapes of the pyramids and the rectangles, that Paulina Zelitsky discussed with Reuters, that they might fit with what was once upon a time the ancient culture on the Yucatan or something else.
 
 [00:10:43] Paul Weinzweig (recording):  
 Possibly, possibly. We're not. Nobody's seen these before, so it's very difficult to say what they are. But they're interesting.
 
-[00:10:58] Linda Moulton Howe:  
+[00:10:58] Linda Moulton Howe (recording):  
 What happened then in terms of the of Cuba and the legal issues of under ocean archaeology?
 
 [00:11:08] Paul Weinzweig (recording):  
 Well, I think it's you know it's in it's Cuban territorial waters. It belongs to Cuba if it's there, and it would also have a status at some point as a world heritage site, and Cuba is very respectful of these kinds of things, and there would be opportunities for scientists from around the world, I'm sure, to investigate further.
 
-[00:11:41] Linda Moulton Howe:  
+[00:11:41] Linda Moulton Howe (recording):  
 And when you put down those machines that can videotape underneath, will that then be conclusive? We'll know this summer.
 
 [00:11:55] Paul Weinzweig (recording):  
 Well, scientists are always saying we need to do more research, but I think video cameras will tell us pretty conclusively what whether it's some kind of weird geology and or formations from hot vents or something like that, or whether it's man-made.
 
-[00:12:22] Linda Moulton Howe:  
+[00:12:22] Linda Moulton Howe (recording):  
 And because it's so extensive, covering kilometers, does it seem more likely to you that it is archaeological?
 
 [00:12:32] Paul Weinzweig (recording):  
 Yeah, we think so. Yeah, and we're operating on that premise. Yeah,
 
-[00:12:37] Linda Moulton Howe:  
+[00:12:37] Linda Moulton Howe (recording):  
 And that those pyramidal shapes on the side scan sonar are pretty much the shapes are pretty clear, aren't they? At least shapes are.
 
 [00:12:50] Paul Weinzweig (recording):  
 Well, I wouldn't necessarily call them pyramids. I would just say that there are geometries and symmetries that suggest man-made structures.
 
-[00:13:03] Linda Moulton Howe:  
+[00:13:03] Linda Moulton Howe (recording):  
 And the videotape will be conclusive, or the video images will be.
 
 [00:13:07] Paul Weinzweig (recording):  
@@ -103,31 +103,31 @@ Yes. What do the side scans, sonar images show at 2,200 feet down off the wester
 [00:13:53] Frank Muller-Karger (recording):  
 It looks very interesting, and the fact that things have such sharp edges is very, very interesting, of course, and that's what is piquing so much interest.
 
-[00:14:05] Linda Moulton Howe:  
+[00:14:05] Linda Moulton Howe (recording):  
 What is that? What is unusual about seeing sharp images with using sonar?
 
 [00:14:11] Frank Muller-Karger (recording):  
 Well, there's not too many sharp edges that nature forms in such large scale, in and over such a wide area. You may have a couple of rocks that may look square, but if you have so many square things strewn about in a large area, it would be a very very unique geological formation, or it could be some man-made type of construction. Now that's the interesting part of it. In unless we go there and look, we won't know exactly what it is. So right now, all you can do is speculate, and I would not want to just say that these are man-made objects because I have no clue what they really are.
 
-[00:14:58] Linda Moulton Howe:  
+[00:14:58] Linda Moulton Howe (recording):  
 Could you, with your own eyes, make out pyramidal type shapes.
 
 [00:15:05] Frank Muller-Karger (recording):  
 There are triangular type shapes and other types of geometrical forms. But remember, the sonar is a it's just a tool, and it's not a perfect tool. So what you're looking at is if you imagine what you would see with radar. So if you have something that that has a face pointing toward you, it'll give you a reflection. But then you have a shadow behind it, and it depends on the angle that you're looking at. These shadows could be long or short. So shadows can be interpreted as angular features, and so that you have to. It's very hard to interpret what is a shadow and what is not a shadow, what is a strong reflection, what isn't, and it's the combination of these things that looks very interesting. So I, yeah, you do see things that are that have straight edges, and that that is a curious thing about it. There's very few things that have straight edges that are natural at those large scales.
 
-[00:16:06] Linda Moulton Howe:  
+[00:16:06] Linda Moulton Howe (recording):  
 Did you talk with Paulina Zelitsky and Paul Weinzweig specifically about the shapes on the sonar images that they showed you being possibly related to the whatever the ancient cultures were prior to the Mayan civilization?
 
 [00:16:25] Frank Muller-Karger (recording):  
 Well, it's sort of in a conversational form, not in any type of professional analysis form. We looked at the images. We were all very excited about what was apparent there. But it's we're all just standing in front of a picture and you know, like children, just speculating about what it may be without any clue as to what it really is. So that's why they're going back there.
 
-[00:16:52] Linda Moulton Howe:  
+[00:16:52] Linda Moulton Howe (recording):  
 And what was it? As you look at the sonar image, what was it that excited you?
 
 [00:16:58] Frank Muller-Karger (recording):  
 Well, the fact that you when you look at sonar images, it looks sort of smooth curves and shades here. That everything is sort of curvy and shades of curves. So it looks smooth. Okay. So when you look at these, you do see things very strong reflections and along straight edges, and there's a lot of those things, like you said, over a field of several kilometers, tens of square kilometers.
 
-[00:17:30] Linda Moulton Howe:  
+[00:17:30] Linda Moulton Howe (recording):  
 And that that these straight edges that are both rectangular and somewhat pyramidal with straight edges are all over that several kilometers area.
 
 [00:17:42] Frank Muller-Karger (recording):  
@@ -157,19 +157,19 @@ Yeah, thanks, Art. Just before the break, I was about to finish this famous quot
 [00:26:06] Michael Arbuthnot (recording):  
 Because there are all kinds of factors that play into it: depth, the water conditions, the movements of the ship. You can get similar readings from completely different types of materials underwater. It doesn't distinguish between something that is say made of metal versus something that's made of stone.
 
-[00:26:29] Linda Moulton Howe:  
+[00:26:29] Linda Moulton Howe (recording):  
 And so, even if you see something that you think stands out on side scan sonar, unless you can get down with video imaging cameras, you really don't know what you have.
 
 [00:26:41] Michael Arbuthnot (recording):  
 Absolutely, it can be very deceiving. I talked to you before a little bit about how at one point we thought we were looking at a cannon, and when we ended up diving the site, we saw that it was nothing more than some coral growth.
 
-[00:26:55] Linda Moulton Howe:  
+[00:26:55] Linda Moulton Howe (recording):  
 And if you took that same technology down 2,200 feet to that site off the western coast of Cuba. Would the image look any different in the side scan double frequency sonar that they're using?
 
 [00:27:10] Michael Arbuthnot (recording):  
 Well, probably not. I mean, it really kind of depends on what's down there. You know, if there's something more to reflect the sonar, then yeah, it's going to look different. You know, what we're looking at here is a site that's fairly flat. I don't think there was anything more than about two or three feet high sitting up off of the fairly flat sandy sea bottom. So, you know, according to certain initial reports from Cuba, there's all kinds of high relief, what they're calling structures. So, yeah, it would look different, but generally, double frequency side scan sonar is going to produce an image that's going to give you know, something generally similar to what we're seeing here.
 
-[00:27:55] Linda Moulton Howe:  
+[00:27:55] Linda Moulton Howe (recording):  
 So when you are using side scan sonar imagery, it is not like a photograph.
 
 [00:28:03] Michael Arbuthnot (recording):  
