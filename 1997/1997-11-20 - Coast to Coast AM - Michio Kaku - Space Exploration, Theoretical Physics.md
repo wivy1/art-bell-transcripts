@@ -917,10 +917,10 @@ Yes, I'm from Rhode Island, actually.
 Rhode Island, actually. All right, go ahead.
 
 [01:43:58] Caller 1:  
-Okay, I just wanted to compliment you on your show. Art, you have a great show, and I just discovered this a couple about a week and a half ago, and I haven't got much sleep since then. But I have three questions to ask. Basically, question number one would be, I'm wondering what the doctor's opinion is about the type of alien spacecraft that basically some of your guests have described, what they've seen, some of the technicians and whatnot that he's had on, for instance, like Bob Lazar. I don't know if you've ever had him on your show, but you have.
+Okay, I just wanted to compliment you on your show. Art, you have a great show, and I just discovered this a couple about a week and a half ago, and I haven't got much sleep since then. But I have three questions to ask. Basically, question number one would be, I'm wondering what the doctor's opinion is about the type of alien spacecraft that basically some of your guests have described, what they've seen, some of the technicians and whatnot that he's had on, for instance, like Bob Lazar. I don't know if you've ever had him on your show, but...
 
 [01:44:29] Art Bell:  
-Yes.
+I have, yes.
 
 [01:44:29] Caller 1:  
 You have, yes. Basically, the way they described the magnetic field propulsion system, yes. How and how the doctor would describe.
