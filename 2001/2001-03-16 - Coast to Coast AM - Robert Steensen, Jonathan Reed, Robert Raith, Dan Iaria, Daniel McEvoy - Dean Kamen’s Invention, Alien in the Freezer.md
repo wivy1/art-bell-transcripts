@@ -2473,8 +2473,11 @@ In one of his teeth in the front during one of his abductions by the dark side.
 [03:23:53] Art Bell:  
 Where is this now?
 
+[03:23:58] Jonathan Reed:  
+We've got it.
+
 [03:23:58] Daniel McEvoy:  
-We've got it. We have it.
+We have it.
 
 [03:23:58] Art Bell:  
 You got it.
