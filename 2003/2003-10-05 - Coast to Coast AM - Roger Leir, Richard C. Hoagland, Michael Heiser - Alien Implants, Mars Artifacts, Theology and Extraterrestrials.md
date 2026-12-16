@@ -2817,10 +2817,16 @@ That's a good deal. All right.
 There are links on Enterprise main page, and if you want an eight hundred number to get the videos, if you can't make it to Kenosha, it's one eight hundred three five zero four six three nine.
 
 [02:49:18] Art Bell:  
-All right, you too. Good night.
+All right, you two. Good night.
 
 [02:49:19] Michael Heiser:  
-Good night, Mr. Bell. Thank you.
+Good night.
+
+[02:49:20] Richard C. Hoagland:  
+Good night, Mr. Bell.
+
+[02:49:21] Michael Heiser:  
+Thank you.
 
 [02:49:22] Art Bell:  
 Yes, good night. Well, what an intriguing, intriguing night, and a little taste of what I guess they're going to try to do. It's probably the question to be answered, and that is, of course, how the religious world-not just the Christians, but the entire religious world-would handle the news of, and I mean the hard news of an ET presence, and perhaps something even a little further that has to do with our roots and our beginnings and all of that. Indeed, and a very non-trivial question. That's it for this weekend. It has been, as always, a great pleasure, my pleasure. From the High Desert, I'm Art Bell. Here's Crystal to take us out. Good night.
