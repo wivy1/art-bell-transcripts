@@ -402,16 +402,16 @@ I'm not familiar. Oh my God, it's a wonderful film. Anybody out there should wat
 Rice-eating
 
 [00:56:14] Art Bell:  
-Christians, and it turned out very tragically. It was just a wonderful movie. A
+Christians, and it turned out very tragically. It was just a wonderful movie.
 
 [00:56:22] Matthew Alper:  
-Reasonably common occurrence, I think.
+A reasonably common occurrence, I think.
 
 [00:56:25] Art Bell:  
-It does seem to be a reasonably common occurrence, but it goes to the very center of what you have talked about in your book, the God part of the brain. Oh, hey, by the way, I understand your book is now on `Amazon.com`, as
+It does seem to be a reasonably common occurrence, but it goes to the very center of what you have talked about in your book, the God part of the brain. Oh, hey, by the way, I understand your book is now on `Amazon.com`.
 
 [00:56:38] Matthew Alper:  
-Well as in Barnes and Noble.
+As well as in Barnes and Noble.
 
 [00:56:41] Art Bell:  
 Oh, really?
