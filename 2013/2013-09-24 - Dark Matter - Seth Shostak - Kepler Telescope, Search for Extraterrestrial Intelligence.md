@@ -1662,7 +1662,7 @@ Thank you, thank you.
 Yeah, that's a good question. You might actually I'm going to give you an answer here, but you might want to consider, for example, going to one of the websites. Well, for example, Astronomy Magazine or Sky and Telescope Magazine, because they're going to have a lot about where to look for Comet ISON. In fact, it's going to. It still requires a telescope right now. It's not bright enough to see without a small telescope. If you're an amateur astronomer, you can find it. But you know, in a month from now, you should be able to see it without the telescope. Certainly with a pair of binoculars, but even with your naked eye, I think that depends. But probably, and you should get up early, you know, before dawn, look for Mars in the sky. That'll be fairly bright, and it's pretty close to Mars, so that's your guidepost to finding ISON.
 
 [03:01:13] Art Bell:  
-Okay, I have a question about ISON. How big is ISON compared to other comets? Yeah, we know.
+Okay, I have a question about ISON. How big is ISON compared to other comets? Do we know?
 
 [03:01:23] Seth Shostak:  
 I don't know that we know. It's hard to judge, you know, the actual size because you can't actually see it, you can't sort of see a little rock in space unless you have a spacecraft that's gone up there and taken a look at it. So I don't think that you can tell except indirectly by looking at you know how much of a tail it has and you know how luminous it is and stuff like that. So
