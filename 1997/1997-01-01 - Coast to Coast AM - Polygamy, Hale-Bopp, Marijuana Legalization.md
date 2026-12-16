@@ -61,7 +61,13 @@ All right. Thanks a lot, Art.
 You bet. Sure. We'll throw that one out. Why would it be The ancients had multiple wives, and it was okay. But now we can't. I could understand a common sense explanation that one woman is clearly difficult enough, and trying to balance two or three or four in one household. Well, that doesn't make any common sense at all. None. So I'm not exactly sure. Not really sure what the answer to this is. I suppose society. as represented by our government, might feel that I I don't know I don't know. Wildcard line, you're on the air. Hello.
 
 [00:15:58] Caller 2 (Dana):  
-Hi, Art. Hi. This is Dana in Tennessee. Welcome. Friday night, your ten called and was talking about her new cat.
+Hi, Art. Hi. This is Dana in Tennessee.
+
+[00:16:01] Art Bell:  
+Welcome.
+
+[00:16:02] Caller 2 (Dana):  
+Friday night, your ten called and was talking about her new cat.
 
 [00:16:07] Art Bell:  
 Oh yes, yes,
