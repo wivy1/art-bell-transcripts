@@ -1576,7 +1576,7 @@ And anyway, right when I see that, he actually comes in on the tape and says, "E
 [01:54:30] Art Bell:  
 Really? Here we go.
 
-[01:54:33] EVP recording:  
+[01:54:33] Brendan Cook (recording):  
 Is anyone here?
 
 [01:55:04] Art Bell:  
@@ -1867,8 +1867,11 @@ And Jenny recorded this voice responding, "A perfect circle," which the infrared
 [02:13:44] Art Bell:  
 Oh my! Yes, it would be a perfect circle. Of course, the lens would be a perfect circle from the other side, right? Mm-hmm. Gotcha. Here it is.
 
-[02:13:54] EVP recording:  
-Come and see Brendan if it makes a difference with the infrared. You can hear how. You can hear how. You can hear how.
+[02:13:54] Barbara McBeath (recording):  
+Come and see Brendan if it makes a difference with the infrared.
+
+[02:13:59] EVP recording:  
+You can hear how. You can hear how. You can hear how.
 
 [02:14:05] Art Bell:  
 No question about it. That voice says a perfect circle, and that's a child's voice.
@@ -1975,7 +1978,7 @@ No, any mausoleum that that we've gone into has it's all marble, you know, and v
 [02:19:27] Art Bell:  
 That's just what it sounds like-a high ceiling marble room.
 
-[02:19:30] EVP recording:  
+[02:19:30] Jenny (recording):  
 Can you please show yourself to us? May we make a noise?
 
 [02:19:48] Barbara McBeath:  
