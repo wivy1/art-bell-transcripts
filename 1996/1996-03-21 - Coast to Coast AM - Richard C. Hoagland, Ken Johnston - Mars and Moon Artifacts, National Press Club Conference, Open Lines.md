@@ -910,7 +910,7 @@ You bet.
 But you, with executive order, can give everyone clemency, no blame. Nobody's sitting in front of Senate hearings. Let's just find out what we really have, and let's move on. And Sara McClendon is the person I'm going to ask to do this, and with more, you know, education here in what she's seeing, I know that she's going to agree to do that. So we are making progress now. There's something else I got to tell Ken because we're on two different floors of this hotel overlooking the Capitol, and this happened before you know that we went on the air. So he he does not know this. We have a date, Ken, tomorrow afternoon between four and seven to meet with a major, the executive producer of one of the major television network news shows here in Washington, to discuss your being interviewed by a major network anchor regarding what we are talking about this evening. That
 
 [01:14:01] Art Bell:  
-Mean I'm going out on that rim a little further. So how do you react to that, Ken?
+Mean I'm going out on that limb a little further. So how do you react to that, Ken?
 
 [01:14:05] Ken Johnston:  
 As
@@ -919,7 +919,7 @@ As
 I was
 
 [01:14:05] Ken Johnston:  
-Saying, does that mean I'm going out on that rim a little bit further?
+Saying, does that mean I'm going out on that limb a little bit further?
 
 [01:14:08] Art Bell:  
 It sounds like it. And while while we're there, Ken, I want to get back to this. Would you like to make a plea for others like yourself, others that were involved in the program, to come
