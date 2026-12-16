@@ -1461,7 +1461,7 @@ They bill themselves as the smartest magazine on the rack.
 Yes,
 
 [02:17:50] Richard C. Hoagland:  
-Is an article by Paul Davies. Now, Mr. Davies, Dr. Davies is professor of natural philosophy at the Australian Center for Astrobiology at Macquarie University in Sydney. He's written something like 25 books. Anyway, his lead article in the Atlantic Monthly was "ET and God: Could Earthly Religions Survive the Discovery of Life Elsewhere in the Universe?" And what fascinated me by the article, which of course I carefully saved as part of my arsenal when I go up against Mister Ross and others,
+Is an article by Paul Davies. Now, Mr. Davies, Dr. Davies is professor of natural philosophy at the Australian Centre for Astrobiology at Macquarie University in Sydney. He's written something like 25 books. Anyway, his lead article in the Atlantic Monthly was "ET and God: Could Earthly Religions Survive the Discovery of Life Elsewhere in the Universe?" And what fascinated me by the article, which of course I carefully saved as part of my arsenal when I go up against Mister Ross and others,
 
 [02:18:25] Art Bell:  
 Yes,
