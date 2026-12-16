@@ -20,7 +20,7 @@ Wanted to talk about you, talking about your ham radio and shortwave and everyth
 Yes, sir.
 
 [00:22:43] Caller 1 (Ken):  
-My grandfather, back in 1960s, late 60s, early 70s, got me into listening to ham radio, and then I bought one of those multi-band radios. Moved up to police scanners and all that, and now I live in Hawaii, Hawaii, on the very, very north point, and I tune in on AM radios, and I can go literally click by click and pick up a station from everywhere. I can pick you up on KFI from Los Angeles.
+My grandfather, back in 1960s, late 60s, early 70s, got me into listening to ham radio, and then I bought one of those multi-band radios. Moved up to police scanners and all that, and now I live in Kauai, Hawaii, on the very, very north point, and I tune in on AM radios, and I can go literally click by click and pick up a station from everywhere. I can pick you up on KFI from Los Angeles.
 
 [00:23:13] Art Bell:  
 Oh,
@@ -32,7 +32,7 @@ Not feeling. KOGO from San Diego.
 No kidding.
 
 [00:23:17] Caller 1 (Ken):  
-KHVH from Honolulu. KONG from Hawaii. Here and another station. I can't think of the name from up in Seattle. I can.
+KHVH from Honolulu. KONG from Kauai here, and another station. I can't think of the name from up in Seattle. I can.
 
 [00:23:26] Art Bell:  
 Hey, I'll tell you something. You might look for. Last week, I just heard, and it's amazing to me because I've always wanted it to be so. But we're carried by the Armed Forces Network now. That means that we're on the air in Iraq, Afghanistan, virtually around the world, and on five point seven something or another megahertz. We're also on shortwave, apparently. So you might look for us on the shortwave bands as well.
@@ -44,7 +44,7 @@ Seven. Wait, wait.
 Well, some somewhere I should have kept. I should have kept the exact frequency, but I just learned it was true, and I think that's really cool. I was wondering why I kept getting all these emails from Iraq.
 
 [00:24:11] Caller 1 (Ken):  
-Yeah, yeah, yeah. I can even pick up stations from the Philippines because, like you know, over here in Hawaii, there's a lot of Filipinos, so I understand. I don't understand it, but I recognize the language. I can pick up stations from the Philippines, the Japan, Mexico. It's incredible because you know we have such a flat ocean coming out here, and it just bounces out here.
+Yeah, yeah, yeah. I can even pick up stations from the Philippines because, like you know, over here in Kauai, there's a lot of Filipinos, so I understand. I don't understand it, but I recognize the language. I can pick up stations from the Philippines, the Japan, Mexico. It's incredible because you know we have such a flat ocean coming out here, and it just bounces out here.
 
 [00:24:32] Art Bell:  
 I'll tell you, kind of a cute little thing. I'm sure you can. You might look for one. They're on different frequencies here, as you know, in the U.S. Our AM stations are separated by 10 kilohertz. Oh, right. Here in the Philippines, we have one AM station on. Get this, six six six.
