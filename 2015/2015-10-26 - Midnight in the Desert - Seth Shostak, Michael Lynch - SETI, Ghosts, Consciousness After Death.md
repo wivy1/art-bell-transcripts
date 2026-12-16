@@ -256,10 +256,10 @@ Yes, it's time for the gathering gloom. Watch lights fade from every room.
 Yes, yes, yes, yes. It's great to have you. Have we ever talked before?
 
 [00:32:52] Michael Lynch:  
-We have not talked, but one time many years ago, you had a substitute, and I was on your program with the replacement, and we talked at that time. You were on vacation or something. I forgot what it was, but anyway, you had a substitute fill in, and that's when I was on your program. So I was lost in your Rolodex or your mainframe for many years until Heather found me and reactivated me. So I'm like the sleeper cell of the paranormal, you might say,
+We have not talked, but one time many years ago, you had a substitute, and I was on your program with the replacement, and we talked at that time. You were on vacation or something. I forgot what it was, but anyway, you had a substitute fill in, and that's when I was on your program. So I was lost in your Rolodex or your mainframe for many years until Heather found me and reactivated me. So I'm like the sleeper cell of the paranormal, you might say, something like that.
 
 [00:33:26] Art Bell:  
-Something like. Heather is quite a sweetie, isn't she?
+Heather is quite a sweetie, isn't she?
 
 [00:33:30] Michael Lynch:  
 She is wonderful. Give her a raise whenever you can. You know, like the rest of your staff. I think they're incredible, incredible staff.
