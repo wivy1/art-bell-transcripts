@@ -558,127 +558,127 @@ Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 eas
 [00:40:39] Art Bell:  
 It absolutely is. Good morning, everybody. I'm Art Bell. Well, as promised, I'm going to keep this audience updated on what is affectionately called Art's parts. There was some very important testing that Linda Moulton Howe and myself had to get done. There were only three or four locations in the whole U.S. where this testing could have been done, so we didn't want to open our mouths ahead of time. That testing is now complete. Not all testing is complete, but that phase of it is complete, and I'm going to repeat that a particular section or a report here in a few moments. So, if you are interested in those parts that are purported to be crash parts or debris from Roswell or a crash in New Mexico, stand by. That's coming up. All right. Now, so that you might be informed, so that you might know about this critical testing. Once again, as I mentioned, I kept my mouth shut about it until we got done with this phase of the testing for good reason. There were only about three or four places in the whole country that could have done the testing, and with some of the sort of what's the word for it? Dark background to some of what's been going on. We wanted to keep our mouths shut. I hope you understand. Here is Linda Moulton Howe's report on the most recent testing of Art's parts. Listen carefully. All right, on to the bismuth magnesium anomalous stuff.
 
-[00:42:21] Linda Moulton Howe:  
+[00:42:21] Linda Moulton Howe (recording):  
 Yep. Yesterday, I drove to Washington D.C. to the hallowed Carnegie Institute, where Dr. Erik Hauri, an ion microprobe specialist, agreed to analyze the magnesium isotopes as an independent contractor. We worked for several hours, and he prepared a written report, which he signed, but he would not agree to be interviewed for Dreamland, so I am going to summarize his findings.
 
-[00:42:50] Art Bell:  
+[00:42:50] Art Bell (recording):  
 All right.
 
-[00:42:51] Linda Moulton Howe:  
+[00:42:51] Linda Moulton Howe (recording):  
 The magnesium in the layered material is not radically different from a natural pure magnesium metal that he used as a baseline comparison. There are three magnesium isotopes we looked at: magnesium twenty-four, which usually makes up about eighty percent of normal magnesium metal, and magnesium twenty-five and twenty-six, which often are about ten percent each. Our sample had a little more magnesium twenty-five and twenty-six, but not outside the range of the baseline magnesium metal in terms of what would be normal variation.
 
-[00:43:28] Unknown Speaker 3:  
+[00:43:28] Unknown Speaker 3 (recording):  
 Mm-hmm.
 
-[00:43:29] Linda Moulton Howe:  
+[00:43:29] Linda Moulton Howe (recording):  
 But there was a striking anomaly, and that was in the testing. There was the amount of ions that were emitted by our layered sample. Dr. Erik Hauri stated in his report that the bismuth magnesium gave count rates of magnesium ions, which were sixty-five times more than the magnesium metal standard.
 
-[00:43:52] Art Bell:  
+[00:43:52] Art Bell (recording):  
 Really?
 
-[00:43:52] Linda Moulton Howe:  
+[00:43:52] Linda Moulton Howe (recording):  
 And as I sat there and watched, you could see a scope. You could actually see the ions as the he was using oxygen atoms that would go down and bombard the surface of our material, and then that would scatter up the ions, which this machine would measure. And you could actually see ions from his baseline metal and what it looked like as it changed to 24, 25, and 26, and then our sample, and it was a dramatic change.
 
-[00:44:21] Art Bell:  
+[00:44:21] Art Bell (recording):  
 And you're saying it's 65 times normal.
 
-[00:44:24] Linda Moulton Howe:  
+[00:44:24] Linda Moulton Howe (recording):  
 Yeah, 65 times more than was coming off of his baseline metal sample.
 
-[00:44:31] Art Bell:  
+[00:44:31] Art Bell (recording):  
 Okay.
 
-[00:44:31] Linda Moulton Howe:  
+[00:44:31] Linda Moulton Howe (recording):  
 Sample, and he gave three possible reasons why there might be so much more ion activity. First, we know there is about two and a half to three percent zinc mixed in with the magnesium layers, and zinc might act as a catalyst for the magnesium ionization in our sample, whereas there was no zinc in the baseline magnesium metal. Now, second, there might be yet some hidden oxygen in the magnesium layer, which could have been further excited by the oxygen electron beam used in the ion microprobe to bombard the magnesium surface in the analysis. However, none of the spectra that we have done has shown any oxygen at all. Third, Dr. Hauri said there might possibly be a distinctive arrangement of magnesium crystal structure related to how the material was constructed. This is a question we are going to try to study in future tests by the university scientists. Now, Dr. Hauri was also able to search for one of the very small one to four micron bismuth layers in our sample, which up to now the EDS and WDS studies had only shown bismuth and no other elements. But the highly sensitive ion microprobe showed a trace of a lead isotope, which Dr. Hauri said might be a naturally occurring trace element, since lead and bismuth are very similar in characteristics and terrestrial locations, or the lead might be a calculated alloy with the bismuth for yet unknown purposes.
 
-[00:46:02] Art Bell:  
+[00:46:02] Art Bell (recording):  
 All right, Linda, let me stop you.
 
-[00:46:03] Linda Moulton Howe:  
+[00:46:03] Linda Moulton Howe (recording):  
 Yeah.
 
-[00:46:04] Art Bell:  
+[00:46:04] Art Bell (recording):  
 Because I'm going to make you not stick your neck out, but be surprised at least on the air. Richard Hoagland, who is going to be my guest, the audience might want to note this coming Friday night, Saturday morning, and keeps up on things like this. I happened to talk to Richard Hoagland prior to airtime, and I read him this anomaly section.
 
-[00:46:27] Linda Moulton Howe:  
+[00:46:27] Linda Moulton Howe (recording):  
 Right.
 
-[00:46:28] Art Bell:  
+[00:46:28] Art Bell (recording):  
 The 65 times business,
 
-[00:46:31] Linda Moulton Howe:  
+[00:46:31] Linda Moulton Howe (recording):  
 Right?
 
-[00:46:31] Art Bell:  
+[00:46:31] Art Bell (recording):  
 About business,
 
-[00:46:32] Linda Moulton Howe:  
+[00:46:32] Linda Moulton Howe (recording):  
 Yeah.
 
-[00:46:33] Art Bell:  
+[00:46:33] Art Bell (recording):  
 The ion,
 
-[00:46:34] Linda Moulton Howe:  
+[00:46:34] Linda Moulton Howe (recording):  
 The ion, magnesium ion.
 
-[00:46:36] Art Bell:  
+[00:46:36] Art Bell (recording):  
 The ion radiation.
 
-[00:46:38] Linda Moulton Howe:  
+[00:46:38] Linda Moulton Howe (recording):  
 Of my, of the ion magnesium.
 
-[00:46:40] Art Bell:  
+[00:46:40] Art Bell (recording):  
 Yes, and Richard Hoagland said, " Art, quickly go investigate the crystalline structure." He said, " What you have is a diamagnetic material, and you might just find that if you put about a million volts to it, it's going to rise up off the kitchen table."
 
-[00:46:59] Linda Moulton Howe:  
+[00:46:59] Linda Moulton Howe (recording):  
 Which you and I have heard before from other sources.
 
-[00:47:03] Art Bell:  
+[00:47:03] Art Bell (recording):  
 That's right,
 
-[00:47:03] Linda Moulton Howe:  
+[00:47:03] Linda Moulton Howe (recording):  
 And it's very clear that we need people to try this, and I'm hoping in the next few weeks that we might actually get some feedback from a variety of people around the country who said they're going to try that.
 
-[00:47:14] Art Bell:  
+[00:47:14] Art Bell (recording):  
 This would be Tesla technology that would produce this kind of voltage.
 
-[00:47:18] Linda Moulton Howe:  
+[00:47:18] Linda Moulton Howe (recording):  
 Yeah, getting up to a million volts.
 
-[00:47:20] Art Bell:  
+[00:47:20] Art Bell (recording):  
 Right.
 
-[00:47:21] Linda Moulton Howe:  
+[00:47:21] Linda Moulton Howe (recording):  
 And well, so this is something coming in the future, but right now we have no data that would prove beyond doubt that the layered bismuth and magnesium zinc material is from an off planet intelligence or manufactured by non human beings, as described by an anonymous South Carolina source.
 
-[00:47:41] Art Bell:  
+[00:47:41] Art Bell (recording):  
 And we also have no proof that anybody on Earth has ever made it.
 
-[00:47:45] Linda Moulton Howe:  
+[00:47:45] Linda Moulton Howe (recording):  
 Okay, this has been one of my challenges as a journalist to research the civilian industrial community as well as others to see if I could find anyone anywhere who has actually layered bismuth and magnesium zinc alloy in these alternating layers and tell me what such a material might do, from actual hands-on experience. Well, one senior technician in an industrial research and development facility in Northwest Ohio named Nick Reiter has had approximately 13 years in industrial technology and about 11 years in vacuum technology of thin films as well as high-temperature chemistry. He's also been trying to find other research colleagues who might have some information about these layered elements. And this is what he told me. It is brief, but he gave me his permission to use this. This was just a couple of days ago.
 
-[00:48:37] Nick Reiter:  
+[00:48:37] Nick Reiter (recording):  
 Well, let's let's start and say that this was something that was accidentally grown. You know that it was something that was made here in a factory. Now, there are very large coaters, sputter and e-beam coaters that put thin films or layers on different parts, substrates, pieces of glass. But the enigma for me right now is if it is, you know, an industrial artifact, let's call it that. But if it is that, I still don't know where in the Dickens it would have come from because I've probed a few mechanical engineers, and I know from my own background that I've never heard of anyone using magnesium with bismuth.
 
-[00:49:24] Linda Moulton Howe:  
+[00:49:24] Linda Moulton Howe (recording):  
 That sounds like my montage over a month and a half ago.
 
-[00:49:28] Art Bell:  
+[00:49:28] Art Bell (recording):  
 Sure does. Exactly. So, So we have absolutely still not nary one person, rare metals scientists, labs, government labs. Nobody knows that this has ever been made, nor
 
-[00:49:42] Linda Moulton Howe:  
+[00:49:42] Linda Moulton Howe (recording):  
 What it does.
 
-[00:49:43] Art Bell:  
+[00:49:43] Art Bell (recording):  
 What it does.
 
-[00:49:44] Linda Moulton Howe:  
+[00:49:44] Linda Moulton Howe (recording):  
 That's right.
 
-[00:49:45] Art Bell:  
+[00:49:45] Art Bell (recording):  
 And so that's what we're left with.
 
-[00:49:47] Linda Moulton Howe:  
+[00:49:47] Linda Moulton Howe (recording):  
 And the mystery continues, and we're going to continue to do some more testing. And it may be in the end that we will learn a little bit more about this whole issue of diamagnetic, magnetic resisting material and applications that no one in the civilian world is aware of.
 
 [00:50:04] Art Bell:  
