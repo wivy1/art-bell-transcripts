@@ -1391,7 +1391,7 @@ Wow. Stars.
 Yeah, stars.
 
 [01:41:57] Art Bell:  
-And we now believe a common rather than uncommon thing. Is that correct?
+And we now believe that planets are a common rather than uncommon thing. Is that correct?
 
 [01:42:05] Seth Shostak:  
 Yeah, that's right. You know, common, of course, a relative term. But even in the limited searches that have been conducted so far, three percent or so of the stars looked at have planets. So if you say, well, maybe the real number is ten percent or something like that, that's still what is that? That's a thousand billion billion planetary systems in the universe. Wow. Just enough.
@@ -1811,7 +1811,7 @@ There's a lot of noise, and the TV signals, you know, go on and off. The station
 Why M13? They must have had some great, interesting suspicion about M13 as a prime candidate.
 
 [02:14:05] Seth Shostak:  
-Well, I suspect it was more just the fact that M13 has a lot of stars in it, and it was easily the Arecibo telescope could point at it. It about a third of a million stars in it, but it's darn far away. It's about twenty one thousand light years away, and you know just for comparison, that's what is that? That's
+Well, I suspect it was more just the fact that M13 has a lot of stars in it, and it was easily the Arecibo telescope could point at it. It has about a third of a million stars in it, but it's darn far away. It's about twenty one thousand light years away, and you know just for comparison, that's what is that? That's
 
 [02:14:26] Art Bell:  
 How long ago did we send it?
