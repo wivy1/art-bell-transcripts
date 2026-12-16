@@ -1385,10 +1385,10 @@ That came from a gal named Tara up in Oregon. I've got a computer in front of me
 I've been there, Art.
 
 [01:46:10] Art Bell:  
-Dan, can
+Dan.
 
 [01:46:11] Dannion Brinkley:  
-I ask you a question, Art?
+Can I ask you a question, Art?
 
 [01:46:12] Art Bell:  
 After I ask you one, if you had forgiven yourself,
