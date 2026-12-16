@@ -776,10 +776,16 @@ You and I both know Zahi. Could you describe for me his demeanor in losing the b
 Mad as hell. He's mad as hell. Hey, see, Art. We've always started with Zahi, you know. And even I have some suspicions about stuff because I know it. I've been going at 26 years, and I saw him fight. The president couldn't get it done. Somebody knows something, Art. And then all of a sudden, all those conspiracies and all that stuff that you and I worked really hard with Graham and Robert. Yep. Yeah. Stop being
 
 [01:03:45] Art Bell:  
-Or not. I guess we've got to give these photographs to Graham and Robert soon, if they don't already have them, as they haven't been consulted. Have they been yet? Nope. No. Nobody's. I can't even imagine what they're going to say. Well, we'll certainly give them
+Or not. I guess we've got to give these photographs to Graham and Robert soon, if they don't already have them, as they haven't been consulted. Have they been yet? Nope. No. Nobody's. I can't even imagine what they're going to say.
 
-[01:04:01] Dannion Brinkley:  
-A chance, but I'm going to verify two or three of the pieces. I'm going to make sure, just from my own way of looking at it, and verify it for myself using the great, the world's most famous archaeologist, Egyptologist, on the Giza Plateau. Another guy in Ireland. A couple of other people that Robert have.
+[01:04:00] Robert Ghost Wolf:  
+Well, we'll certainly give them a chance.
+
+[01:04:03] Dannion Brinkley:  
+But I'm going to verify two or three of the pieces.
+
+[01:04:06] Robert Ghost Wolf:  
+I'm going to make sure, just from my own way of looking at it, and verify it for myself using the great, the world's most famous archaeologist, Egyptologist, on the Giza Plateau. Another guy in Ireland. A couple of other people that Robert have.
 
 [01:04:23] Art Bell:  
 Can we also carbon date the adjacent ground?
