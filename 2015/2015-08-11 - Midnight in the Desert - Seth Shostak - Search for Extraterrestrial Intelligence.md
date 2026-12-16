@@ -1055,7 +1055,7 @@ It is off.
 Okay, excellent. Thank you. All right, it's midnight. You're on with Seth. Go ahead.
 
 [01:19:17] Caller 6 (Wade):  
-Hello, Art. How you doing? This is Wade. Ham radio operators around the world are listening to you this evening, and I've got a question about the reason you need high powered transmitters to listen. The spacecraft that just did the Pluto flyby has a maximum output of 12 watts. 12 watts is a lot of power, and it's got about a 30 dB gain antenna. That's one, and the other one it is called long path, and the signal does skip around the world. And a lot of times, I've been unable to work stations pointing my beam type antenna directly at them, but been able to operate with them through the long path.
+Hello, Art. How you doing? This is Wade. Ham radio operators around the world are listening to you this evening, and I've got a question about the reason you need high powered transmitters to listen. The spacecraft that just did the Pluto flyby has a maximum output of 12 watts. 12 watts isn't a lot of power, and it's got about a 30 dB gain antenna. That's one, and the other one it is called long path, and the signal does skip around the world. And a lot of times, I've been unable to work stations pointing my beam type antenna directly at them, but been able to operate with them through the long path.
 
 [01:19:53] Art Bell:  
 All right, opposite direction
@@ -1091,7 +1091,7 @@ Yes, sir. Art, how you doing tonight?
 Really well, thank you.
 
 [01:20:53] Caller 7 (James):  
-All right. Hey, since we're talking about outer space, and yeah, hopefully this question was asked earlier, but I saw something in the news about a live feed from the ISS, like a golden orange UFO, some type, and of course NASA cut the live feed. And I was just wondering if Seth, or you, had seen that or had any comment on.
+All right. Hey, since we're talking about outer space, and yeah, hopefully this question wasn't asked earlier, but I saw something in the news about a live feed from the ISS, like a golden orange UFO, some type, and of course NASA cut the live feed. And I was just wondering if Seth, or you, had seen that or had any comment on that.
 
 [01:21:17] Art Bell:  
 Let me explain that to Seth. Thank you for the call. Seth, again, this is the truth, or at least here's what I saw. They had a live feed from the ISS. It was just a static feed. You could see part of the little piece of the space station, and then beyond it, clearly, you could see objects leaving our atmosphere and going to space, two or three of them, and by the time about the third one came along, NASA cut the feed like that. Now, for some folks out there, Seth, that makes them really suspicious. Do you like to comment?
