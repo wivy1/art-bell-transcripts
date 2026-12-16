@@ -1637,10 +1637,13 @@ Hello. Oh, hi.
 Hi there. Where are you, preacher?
 
 [01:57:33] Caller 7:  
-I am in Chicago. Chicago. All right.
+I am in Chicago.
 
-[01:57:35] Unknown Speaker 6:  
-Right.
+[01:57:34] Art Bell:  
+Chicago.
+
+[01:57:35] Caller 7:  
+All right. Right.
 
 [01:57:35] Art Bell:  
 Okay.
@@ -1816,7 +1819,7 @@ I said hello.
 [02:04:27] Caller 9:  
 Oh, hi.
 
-[02:04:28] Unknown Speaker 7:  
+[02:04:28] Unknown Speaker 6:  
 How are you, ma'am?
 
 [02:04:28] Caller 9:  
@@ -1869,7 +1872,7 @@ You know how this energizes me.
 [02:09:28] Art Bell:  
 I do actually. All right, the book, folks. `Amazon.com` is where you get what 30% discount. It's called Soul Traveler. You can go look it up. It's linked on my website right now, or you can email Dr. Albert Taylor at Soul Traveler. That's S O L S O L, traveler, common spelling at aol dot com, soul traveler at aol dot com, or by all means, trust me when I tell you, get this book, and you will be able to do this. Now, may want to decide whether you want to do it beforehand. That's a decision that's all yours. But I'm telling you, it can be done, and I'm telling you, this book will teach you how to do it. It's up to you.
 
-[02:11:00] Unknown Speaker 8:  
+[02:11:00] Unknown Speaker 7:  
 We'll be right back.
 
 [02:12:27] Art Bell:  
@@ -2259,7 +2262,7 @@ If you've seen
 [02:38:00] Albert Taylor:  
 Them once, remember when I said I I had those fearful experiences in the beginning, and then I after a while, after I understood what was happening, I didn't.
 
-[02:38:08] Unknown Speaker 9:  
+[02:38:08] Unknown Speaker 8:  
 Right.
 
 [02:38:08] Albert Taylor:  
@@ -2405,7 +2408,7 @@ You would be snapped back right away.
 [02:45:12] Albert Taylor:  
 Right, it would be like crashing in from the ceiling. But you know, there's, I'm gonna, I can say this clearly, and and it's.
 
-[02:45:19] Unknown Speaker 10:  
+[02:45:19] Unknown Speaker 9:  
 Well,
 
 [02:45:19] Art Bell:  
@@ -2534,7 +2537,7 @@ Hello.
 [02:50:05] Caller 19:  
 My name? Well, I'm not going to say my name.
 
-[02:50:07] Unknown Speaker 11:  
+[02:50:07] Unknown Speaker 10:  
 Okay.
 
 [02:50:08] Art Bell:  
