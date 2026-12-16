@@ -694,7 +694,7 @@ So that's one thing that you have to say is a beautiful aspect of the theory of 
 Again, that brings me back to, and I hate to bring up Brookings, but the Brookings Institute at one time did a study that said they didn't think it would be a good idea to tell the world if there was contact, and certainly if that contact included information that we had been intentionally seeded, that would upset so many people that it would be better held secret. Now you said you didn't think-
 
 [01:58:05] David Grinspoon:  
-Oh, now there's an idea that maybe there would be a specific piece of the information content, in fact, that the first message would contain, that the people who receive that message would say, not let's hide it because we want to hide the fact that there's aliens, but they would learn something specific that they would say, this is knowledge that the general public shouldn't have.
+Oh, now there's an idea that maybe there would be a specific piece of the information content, in fact, that the first message would contain, that the people who receive that message would say, not "Let's hide it because we want to hide the fact that there's aliens," but they would learn something specific that they would say, "This is knowledge that the general public shouldn't have."
 
 [01:58:28] Art Bell:  
 Well, exactly.
