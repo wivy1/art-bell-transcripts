@@ -1037,10 +1037,13 @@ They know everything. So if she has information about them, that is would some b
 Well, when you say on both sides of her memory, what do you mean?
 
 [01:34:25] Derrel Sims:  
-By that I mean whenever she is going to she can't remember. I can't allow her to remember what's going to happen, because if she does that, they're going to catch that instantaneously. So that means they know there's a trap. That means
+By that I mean whenever she is going to she can't remember. I can't allow her to remember what's going to happen, because if she does that, they're going to catch that instantaneously.
+
+[01:34:36] Art Bell:  
+So that means they know there's a trap.
 
 [01:34:38] Art Bell:  
-No memory prior to the event and no memory after the event.
+That means no memory prior to the event and no memory after the event.
 
 [01:34:42] Derrel Sims:  
 Correct.
