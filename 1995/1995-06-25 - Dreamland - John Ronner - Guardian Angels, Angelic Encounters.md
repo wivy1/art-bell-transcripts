@@ -696,7 +696,7 @@ San Diego.
 San Diego.
 
 [01:14:06] Caller 2:  
-Yes. What part are you just studying angels, and what is your belief in a supreme being?
+Yes. What brought you to studying angels, and what is your belief in a supreme being?
 
 [01:14:12] John Ronner:  
 All right. That's a great question. I was I started out as an agnostic. I thought the physical was all there was. That the universe was an accidental machine. I guess I was kind of a child of that materialist thinking of the fifties and the sixties, which was so rampant, so strong. The idea that there's a logical, mechanical explanation for everything. If you just look slightly beneath the surface, but as a young man, I began to come to the conclusion that that's true. If you look superficially at things, there do seem to be mechanical explanations for many things. But if you look deeper, some of those mechanical explanations start falling apart. And we touched on a few things earlier in the program where I think materialism is running into trouble.
