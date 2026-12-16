@@ -1232,7 +1232,7 @@ But in either case, does hydrogen function as an energy source? It's a something
 Okay, so it's a storage medium. It's not an energy source in and of itself.
 
 [01:43:01] Donald Wulfinghoff:  
-That is correct. Now, why are we interested in doing that? The answer primarily is fuel cells. Fuel cells are a device that produces electricity directly from fuel at a substantially higher efficiency than do most electric generators. For example, a diesel engine or a steam turbine produces electricity with an efficiency of more or less thirty percent, fuel cells-the best ones-can do it at about forty percent, and for theoretical reasons, they offer even better efficiency in the future. So, the whole thing that drives the hydrogen economy is the possibility of using fuel cells as an efficient source of electricity.
+That is correct. Now, why are we interested in doing that? The answer primarily is fuel cells. Fuel cells are a device that produces electricity directly from fuel at a substantially higher efficiency than do most electric generators. For example, a diesel engine or a steam turbine produces electricity with an efficiency of more or less 30%, fuel cells-the best ones-can do it at about 40%, and for theoretical reasons, they offer even better efficiency in the future. So, the whole thing that drives the hydrogen economy is the possibility of using fuel cells as an efficient source of electricity.
 
 [01:43:52] Art Bell:  
 Good idea, bad idea.
