@@ -719,10 +719,10 @@ Okay.
 Between the lights, if that's what you're asking,
 
 [00:53:15] Art Bell:  
-That's what I'm asking. I
+That's what I'm asking.
 
 [00:53:16] Monica Watson:  
-Couldn't make out an exact shape. I could, the lights were definitely in some sort of form. I, I guess I've always described it as like a boomerang, like the shape of a boomerang.
+I couldn't make out an exact shape. I could, the lights were definitely in some sort of form. I, I guess I've always described it as like a boomerang, like the shape of a boomerang.
 
 [00:53:25] Art Bell:  
 If I might ask, how old are you, Monica?
@@ -1109,10 +1109,10 @@ No, I was amazed. I would have thought people would have been pulling over or ha
 That's bizarre.
 
 [01:11:15] Stacey Rhodes:  
-And another thing Sue had mentioned was, could you cover this object with a fist? I could not. If I laid on my back and opened a newspaper, I could not cover this object out. It completely engulfed my field of
+And another thing Sue had mentioned was, could you cover this object with a fist? I could not. If I laid on my back and opened a newspaper, I could not cover this object out. It completely engulfed my field of view.
 
 [01:11:30] Art Bell:  
-View. Yeah, that's the whole sky.
+Yeah, that's the whole sky.
 
 [01:11:32] Stacey Rhodes:  
 The whole sky, the entire sky. And I watched it as it came over the front tip. I watched as it blotted out the stars. Then I got to see the underneath of it for over a minute. I just sat and stared at this thing. And then directly as the back edge went over me, I sat up to turn around to see it, and there was nothing. I saw no gaseous fumes, no afterburners, And nothing.
