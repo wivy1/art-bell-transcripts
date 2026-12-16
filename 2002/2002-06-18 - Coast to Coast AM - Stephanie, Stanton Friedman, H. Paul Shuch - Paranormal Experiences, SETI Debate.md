@@ -2337,7 +2337,7 @@ All right.
 How about this one? I interview people like Dr. Michio Kaku, brilliant mind, and he says we're a Type Zero planet, and he postulates there are many, many, many, many Type Zero planets. And I don't have enough time to go through all the different types, but suffice it to say, to get from Type Zero to Type One, you have to survive the discovery and and and the use of element ninety two. And when I really pin him down, and I say, Professor, how many such civilizations do you think, percentage wise, survive that discovery and use, he would say, almost none.
 
 [02:42:03] H. Paul Shuch:  
-On the other hand, Michio knows that of the sample that we have at hand right now, 100 of them have survived that stage so far.
+On the other hand, Michio knows that of the sample that we have at hand right now, 100% of them have survived that stage so far.
 
 [02:42:11] Stanton Friedman:  
 So far, us. Yes.
