@@ -2069,7 +2069,7 @@ Just me listening to trash without this. Well, haven't heard anything about Chuc
 Oh, you know, you're right about that. I suppose we should have done that right at the very beginning of the show. Chuck, he's right.
 
 [02:14:53] Chuck Barris:  
-It's a quickie. I just was brought up Philadelphia, born and bred, raised there from you know zero about eighteen when I finished high. When I finished college, and I just left college and I went to work as a trainee at NBC, and I figured that's where the action was going to be in television. That was back in the '50s, and that was pretty true. And I just rose from there. You know, I just worked my way up from there. It was really simple. I had a great, great childhood. I mean, I was out in the suburbs, balling with Pennsylvanians.
+It's a quickie. I just was brought up Philadelphia, born and bred, raised there from you know zero about eighteen when I finished high. When I finished college, and I just left college and I went to work as a trainee at NBC, and I figured that's where the action was going to be in television. That was back in the '50s, and that was pretty true. And I just rose from there. You know, I just worked my way up from there. It was really simple. I had a great, great childhood. I mean, I was out in the suburbs, Bala Cynwyd, Pennsylvania.
 
 [02:15:27] Art Bell:  
 Is there anything though that is in was in your childhood? I mean, there usually is that launched you to do what you did.
