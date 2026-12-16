@@ -2858,7 +2858,13 @@ Well, I have to tell you, I've been better and I've been worse, but I've never b
 Okay, that's a good answer, and that's what I expected from you. That was the answer I expected, which is you know, cool.
 
 [02:19:08] Mr. Fidget:  
-Let me ask you a question, please do, since you've got your life experience, what gets you up out of bed in the morning? Why do you want to show up and live your life?
+Let me ask you a question.
+
+[02:19:09] Caller 20 (Zach):  
+Please do.
+
+[02:19:10] Mr. Fidget:  
+Since you've got your life experience, what gets you up out of bed in the morning? Why do you want to show up and live your life?
 
 [02:19:16] Caller 20 (Zach):  
 Okay, well, I live my life so one day I will be able to provide a very, I don't know, a, a, I live my life to make a lot of money. That's what I do.
