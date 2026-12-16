@@ -80,77 +80,77 @@ Now I'd like to share with you a portion of a conversation with farmer Dennis Cl
 
 Yeah. And the other one, how similar was the August 31st mutilation to this new young heifer this week?
 
-[00:08:41] Dennis Clayborn:  
+[00:08:41] Dennis Clayborn (recording):  
 The exact same mutilation. There was no difference.
 
-[00:08:42] Linda Moulton Howe:  
+[00:08:42] Linda Moulton Howe (recording):  
 Everything was the same?
 
-[00:08:44] Dennis Clayborn:  
+[00:08:44] Dennis Clayborn (recording):  
 Yeah, the cut might have been just a little rougher on the heifer than it was the cow, but not that much.
 
-[00:08:54] Linda Moulton Howe:  
+[00:08:54] Linda Moulton Howe (recording):  
 Mm-hmm. And what about the color of the tissue?
 
-[00:09:01] Dennis Clayborn:  
+[00:09:01] Dennis Clayborn (recording):  
 Well, you can see in the photos that we're sending you that the tissue was extremely white on the heifer.
 
-[00:09:09] Linda Moulton Howe:  
+[00:09:09] Linda Moulton Howe (recording):  
 Mm-hmm. As if there was no blood in the capillaries.
 
-[00:09:15] Dennis Clayborn:  
+[00:09:15] Dennis Clayborn (recording):  
 There wasn't no blood, nowhere.
 
-[00:09:17] Linda Moulton Howe:  
+[00:09:17] Linda Moulton Howe (recording):  
 Indeed. And you didn't see signs of struggle or tracks around this heifer in the grass this time?
 
-[00:09:27] Dennis Clayborn:  
+[00:09:27] Dennis Clayborn (recording):  
 [unclear] what?
 
-[00:09:28] Linda Moulton Howe:  
+[00:09:28] Linda Moulton Howe (recording):  
 Any signs of struggle or tracks around the heifer?
 
-[00:09:33] Dennis Clayborn:  
+[00:09:33] Dennis Clayborn (recording):  
 Not around the heifer. There's just that ring in the grass.
 
-[00:09:36] Linda Moulton Howe:  
+[00:09:36] Linda Moulton Howe (recording):  
 Right. The ring in the grass. Now I understand that you have seen helicopter activity in and around this pasture recently.
 
-[00:09:48] Dennis Clayborn:  
+[00:09:48] Dennis Clayborn (recording):  
 Yeah, about two, three months ago, or something like that.
 
 Couple months ago, I called the sheriff's department in, in the other county right across. We're right on the county line, and asked if they had anything on a helicopter going down. And they said, not at their knowledge. At that time, they didn't know anything about it.
 
 But you could set up there behind the barn, we're working cattle, and you could hear it running off in the distance, perfect.
 
-[00:10:14] Linda Moulton Howe:  
+[00:10:14] Linda Moulton Howe (recording):  
 So you could hear the sound of a helicopter?
 
-[00:10:16] Dennis Clayborn:  
+[00:10:16] Dennis Clayborn (recording):  
 Yep.
 
-[00:10:17] Linda Moulton Howe:  
+[00:10:17] Linda Moulton Howe (recording):  
 But you didn't see it?
 
-[00:10:18] Dennis Clayborn:  
+[00:10:18] Dennis Clayborn (recording):  
 Never did see it.
 
-[00:10:20] Linda Moulton Howe:  
+[00:10:20] Linda Moulton Howe (recording):  
 And did you ever hear the sound of a helicopter at night?
 
-[00:10:23] Dennis Clayborn:  
+[00:10:23] Dennis Clayborn (recording):  
 This was at night.
 
-[00:10:24] Linda Moulton Howe:  
+[00:10:24] Linda Moulton Howe (recording):  
 It was at night.
 
-[00:10:25] Dennis Clayborn:  
+[00:10:25] Dennis Clayborn (recording):  
 And every time we heard it was at night.
 
-[00:10:28] Linda Moulton Howe:  
+[00:10:28] Linda Moulton Howe (recording):  
 And no running lights? No running lights, no beam?
 
-[00:10:32] Dennis Clayborn:  
+[00:10:32] Dennis Clayborn (recording):  
 Nope.
 
 [00:10:33] Linda Moulton Howe:  
