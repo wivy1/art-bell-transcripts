@@ -1410,67 +1410,67 @@ Yeah.
 [01:05:39] Art Bell:  
 All right, my friend. Thank you very very much for calling. Feel free to call again. Going to the phone lines, anonymous. I believe it is. You're on the air. Hello, anonymous. This is your chance. Going once. Going twice. Hello. Going.
 
-[01:05:59] Caller 12:  
+[01:05:59] Caller 12 (Idaho):  
 Hi, this is Idaho.
 
 [01:06:03] Art Bell:  
 Idaho?
 
-[01:06:05] Caller 12:  
+[01:06:05] Caller 12 (Idaho):  
 Yes.
 
 [01:06:06] Art Bell:  
 Okay, you're on the air, Idaho.
 
-[01:06:09] Caller 12:  
+[01:06:09] Caller 12 (Idaho):  
 Okay. I've got a couple questions for you, and thank you for so much for getting back on the air. You know, you were my savior years ago.
 
 [01:06:24] Art Bell:  
 Thank you.
 
-[01:06:24] Caller 12:  
+[01:06:24] Caller 12 (Idaho):  
 When I used to deliver papers overnight, I just I couldn't have survived it. Where that was, well, thank you.
 
 [01:06:34] Art Bell:  
 Oh, you're welcome. You're welcome.
 
-[01:06:36] Caller 12:  
+[01:06:36] Caller 12 (Idaho):  
 That's not why I called. Okay. I live 22 miles from.
 
 [01:06:42] Art Bell:  
 You live 22 miles. Wait a minute! You broke up from where?
 
-[01:06:50] Caller 12:  
+[01:06:50] Caller 12 (Idaho):  
 West Yellowstone.
 
 [01:06:52] Art Bell:  
 Oh, West Yellowstone. Yes. Has the ground been shaking up there?
 
-[01:07:00] Caller 12:  
+[01:07:00] Caller 12 (Idaho):  
 Yes, it has been. No, I worry about that because if the worst should happen,
 
 [01:07:09] Art Bell:  
 Yes.
 
-[01:07:10] Caller 12:  
+[01:07:10] Caller 12 (Idaho):  
 I won't even know it.
 
 [01:07:12] Art Bell:  
 Well, there is that. I mean, being 22 miles. Yeah, being 22 miles from West Yellowstone, you're right. If the worst occurs and it's Yellowstone, then boy, you'll just be ash.
 
-[01:07:25] Caller 12:  
+[01:07:25] Caller 12 (Idaho):  
 Yeah. Yeah, and I don't worry about it. I love this country up here. It's just wonderful. I'm originally from Massachusetts and Western Massachusetts, that is, not to be confused with the eastern part of the state.
 
 [01:07:44] Art Bell:  
 Of course, not. Well, all right, sir. I hope that things go well for you, and that I don't see you falling near me somewhere as ash.
 
-[01:07:56] Caller 12:  
+[01:07:56] Caller 12 (Idaho):  
 No, no, no, and I like I say I don't worry about that. But I what I do like is the fishing here. I'm in Island Park, Idaho, and the fishing is just unbelievable here. It's what keeps my sanity right now. And anyway, you have a great night.
 
 [01:08:20] Art Bell:  
 You too.
 
-[01:08:21] Caller 12:  
+[01:08:21] Caller 12 (Idaho):  
 And I'm so glad to talk to you.
 
 [01:08:24] Art Bell:  
