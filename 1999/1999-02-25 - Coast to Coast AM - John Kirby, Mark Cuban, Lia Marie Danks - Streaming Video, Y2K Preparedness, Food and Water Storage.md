@@ -2532,7 +2532,13 @@ And the best way to figure that out is to go turn off your power for a while.
 Yeah.
 
 [02:09:49] Art Bell:  
-Yeah. And figure out what you can do. I said a few hours. You said a weekend. You're right. West of the Rockies, you're on the air with Lia and Art. Hello.
+Yeah.
+
+[02:09:49] Lia Marie Danks:  
+And figure out what you can do.
+
+[02:09:51] Art Bell:  
+I said a few hours. You said a weekend. You're right. West of the Rockies, you're on the air with Lia and Art. Hello.
 
 [02:09:57] Caller 11 (Rob Allen):  
 Yes, this is Rob from Phoenix.
