@@ -1189,7 +1189,7 @@ You know, that's a good question, and I know it's a question that's going to com
 Absolutely,
 
 [01:48:55] Loyd Auerbach:  
-Central question. You know, in fact, that's the question I was supposed to address in my lecture, my presentation at the end of everybody else's presentations. You know, I have an anthropology undergraduate, and I did a lot of cross cultural review of psychic experiences and such as part of that, and I continue to do that. And there are all sorts of afterlife beliefs, and you know, I'm kind of torn between the idea that we all create our own afterlife, kind of like what we saw in the movie What Dreams May Come, which was a much better book by the late Richard Matheson that we kind of create our own.
+Central question. You know, in fact, that's the question I was supposed to address in my lecture, my presentation at the end of everybody else's presentations. You know, I have an anthropology undergraduate, and I did a lot of cross cultural review of psychic experiences and such as part of that, and I continue to do that. And there are all sorts of afterlife beliefs, and you know, I'm kind of torn between the idea that we all create our own afterlife, kind of like what we saw in the movie *What Dreams May Come*, which was a much better book by the late Richard Matheson, that we kind of create our own.
 
 [01:49:33] Art Bell:  
 Book actually, great book.
