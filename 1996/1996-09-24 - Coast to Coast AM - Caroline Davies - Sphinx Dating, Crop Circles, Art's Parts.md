@@ -2564,43 +2564,43 @@ Yeah.
 [02:30:35] Art Bell:  
 Hi. Would you turn your radio off, please? Okay. Hold on. Okay. Well, I'll hold on for a moment. Everybody should be prepared to turn off their radio right away. Are you there?
 
-[02:30:47] Caller 36:  
-Not no
+[02:30:47] Caller 35:  
+Not no more.
 
 [02:30:48] Art Bell:  
-More. Okay, that's right. You're not west of the Rockies. You're on the air with Caroline Davies. Hi.
+Okay, that's right. You're not. West of the Rockies. You're on the air with Caroline Davies. Hi.
 
-[02:30:52] Caller 37:  
+[02:30:52] Caller 36:  
 Good evening, Art, and your guest, Caroline. Yes.
 
 [02:30:56] Caroline Davies:  
 Two
 
-[02:30:57] Caller 37:  
+[02:30:57] Caller 36:  
 Things. First of all, excuse me. Ten thousand five hundred years, or twelve thousand five hundred years ago, is the date of all the monuments according to the stars. Whether that's when they were built or that's some significance, I don't know. But that's the date of you know they all line up with the stars, including the Sphinx, is twelve thousand five hundred years ago. And second, was about the today. I heard something on the news. It was very interesting. I just caught the end of it, and it was something about something being 150,000 years older than they originally thought. That's right. And the archaeologists were in an uproar. That's
 
 [02:31:41] Art Bell:  
 Right.
 
-[02:31:42] Caller 37:  
+[02:31:42] Caller 36:  
 What was that?
 
 [02:31:43] Unknown Speaker 13:  
 Tells
 
-[02:31:44] Caller 37:  
+[02:31:44] Caller 36:  
 Me a lot about the archaeologists.
 
 [02:31:45] Art Bell:  
 It was in the Seattle Times, sir. It was about the age of man in Australia. They seem to have found evidence of modern man estimated to be about 176,000 years old.
 
-[02:31:56] Caller 37:  
+[02:31:56] Caller 36:  
 Why would they want to be in an uproar? Wouldn't that make them happy? Isn't that their job?
 
 [02:32:00] Art Bell:  
 No, they would be in an uproar, sir, because careers, entire paradigms. Wouldn't your career
 
-[02:32:07] Caller 37:  
+[02:32:07] Caller 36:  
 Parallel forward if you if you accepted this and said, "Look at people. Look at new discoveries. See, I'm not an idiot."
 
 [02:32:13] Art Bell:  
@@ -2609,7 +2609,7 @@ Well, well, yeah, but those who are threatened would squash you like a bug.
 [02:32:17] Caroline Davies:  
 Right, and it means change, and some people are are really happy with the status quo.
 
-[02:32:22] Caller 37:  
+[02:32:22] Caller 36:  
 Coward.
 
 [02:32:23] Art Bell:  
@@ -2633,25 +2633,25 @@ But but definitely.
 [02:33:15] Art Bell:  
 All right, wildcard line. You're on the air with Caroline Davies. Hi. Oh, good.
 
-[02:33:18] Caller 35:  
+[02:33:18] Caller 37:  
 I finally got through, Bob. What you're just talking about is absolutely true because I studied anthropology and astronomy after World War II, and all of this stuff was like back to Peking Man and all that kind of business. But Caroline, may I speak with you, please?
 
 [02:33:32] Caroline Davies:  
 Yes.
 
-[02:33:33] Caller 35:  
+[02:33:33] Caller 37:  
 I was on a cruise with my wife Taylor Caldwell in 1979, and we went to Giza, and of course she didn't come with me. And I started to climb up to the King's Chamber, and then I saw the tunnel open to the queen's chamber, so I snuck down and you know it's only about four feet high, and I just snuck in there, or sneaked in there to put it in better English. And I got there to the queen's chamber, and I went into my lion posture, which is what I do my meditation, and I left my body.
 
-[02:34:03] Caller 35:  
+[02:34:03] Caller 37:  
 And I don't know how long I was gone, but all I know is when I came back, I thought, gee, I gotta get out of here, and I literally floated back through the tunnel. And when I got there, they were locking the pyramid up because I felt I should get back to my wife.
 
-[02:34:16] Caller 35:  
+[02:34:16] Caller 37:  
 And my wife was a very spiritual person. She'd written a book about the Atlantis way back when she was twelve, and we're planning a trip to the pyramids. Arthur, why don't you come with us?
 
 [02:34:27] Art Bell:  
 Well, I'm going to the pyramids, sir, in October.
 
-[02:34:29] Caller 35:  
+[02:34:29] Caller 37:  
 Well, we're leaving in this October. We're leaving no December. We're leaving
 
 [02:34:33] Art Bell:  
