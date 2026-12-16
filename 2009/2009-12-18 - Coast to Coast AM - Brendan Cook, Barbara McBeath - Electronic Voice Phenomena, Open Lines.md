@@ -430,7 +430,7 @@ Yes, it does.
 [00:48:55] Art Bell:  
 Although I think probably most times people dismiss it and don't think of it as an EVP, just extraneous something or another. All right, cut four.
 
-[00:49:05] Unknown Speaker 8:  
+[00:49:05] Unknown Speaker 8 (recording):  
 Say goodbye.
 
 [00:49:11] Unknown Speaker 9:  
@@ -489,7 +489,7 @@ Yeah, you know the other side is supposed be, you know. I mean, the classic. You
 [00:53:47] Paulina (recording):  
 Are you ready to go to bed? Are you tired? Are you talking to us?
 
-[00:53:53] Unknown Speaker 10:  
+[00:53:53] Unknown Speaker 10 (recording):  
 Follow you. Follow you. Follow you.
 
 [00:53:56] Art Bell:  
@@ -516,7 +516,7 @@ Okay. Okay. Six.
 [00:54:48] Charles (recording):  
 Can you move the door?
 
-[00:54:51] Unknown Speaker 11:  
+[00:54:51] Unknown Speaker 11 (recording):  
 It's not Charles. It's not Charles. It's not Charles.
 
 [00:55:03] Art Bell:  
@@ -564,19 +564,19 @@ Okay, now this was recorded by a man named Dan from a Great Plains Paranormal Re
 [00:58:32] Art Bell:  
 Cut seven.
 
-[00:58:33] Unknown Speaker 12:  
+[00:58:33] Unknown Speaker 12 (recording):  
 Wants to talk to us, Billy.
 
-[00:58:41] Unknown Speaker 13:  
+[00:58:41] Unknown Speaker 13 (recording):  
 Who you are? Who you are?
 
 [00:58:50] Art Bell:  
 Clearly a child, and clearly saying, "Please talk to us." One more time. Cut seven.
 
-[00:58:58] Unknown Speaker 12:  
+[00:58:58] Unknown Speaker 12 (recording):  
 Wants to talk to us, Billy.
 
-[00:59:12] Unknown Speaker 13:  
+[00:59:12] Unknown Speaker 13 (recording):  
 Who
 
 [00:59:15] Art Bell:  
@@ -669,10 +669,10 @@ This was sent to us by the Historic Ghost Watch, and Ed says you're going to hea
 [01:04:56] Art Bell:  
 Talk to me longer. All right. Cut eight.
 
-[01:05:00] Unknown Speaker 14:  
+[01:05:00] Unknown Speaker 14 (recording):  
 Flash.
 
-[01:05:02] Unknown Speaker 15:  
+[01:05:02] Unknown Speaker 15 (recording):  
 Talk to me longer. Talk to me longer.
 
 Talk to me longer.
@@ -680,7 +680,7 @@ Talk to me longer.
 [01:05:11] Art Bell:  
 Yep. Yep. Talk to me longer. It's quite clear. Clear. Talk to me longer. We'll do it one way. I try to do each of these twice because I know people are listening very, very carefully. So here is number eight again. Please listen.
 
-[01:05:27] Unknown Speaker 14:  
+[01:05:27] Unknown Speaker 14 (recording):  
 What?
 
 [01:05:29] Art Bell:  
@@ -808,12 +808,12 @@ All right. This one was. This is the last one that we're using that was sent in 
 [01:12:04] Art Bell:  
 Oh, All right, cut ten.
 
-[01:12:08] Unknown Speaker 17:  
+[01:12:08] Unknown Speaker 17 (recording):  
 Can you hear the sign?
 
 Can you find this ten?
 
-[01:12:15] Unknown Speaker 18:  
+[01:12:15] Unknown Speaker 18 (recording):  
 Why? Why? Why? Why?
 
 [01:12:18] Art Bell:  
@@ -1304,13 +1304,13 @@ Okay, what was that? I know I'm not just magically picking stuff up here. Okay, 
 
 Seriously? I'm shutting this off. I'm great. Hopefully that wasn't worth anything.
 
-[01:48:04] Unknown Speaker 21:  
+[01:48:04] Unknown Speaker 21 (recording):  
 Hi.
 
 [01:48:06] Brendan Cook (recording):  
 Okay.
 
-[01:48:11] Unknown Speaker 21:  
+[01:48:11] Unknown Speaker 21 (recording):  
 Hi.
 
 Hi.
@@ -1361,13 +1361,13 @@ And if I have to walk ten houses down, I'm gonna be upset. Okay. I'm putting thi
 
 I'm great. Hopefully that wasn't worth anything.
 
-[01:51:53] Unknown Speaker 21:  
+[01:51:53] Unknown Speaker 21 (recording):  
 Hi, hi.
 
 [01:51:54] Brendan Cook (recording):  
 Okay.
 
-[01:51:58] Unknown Speaker 21:  
+[01:51:58] Unknown Speaker 21 (recording):  
 Hi, hi.
 
 Hi, hi.
@@ -1396,7 +1396,7 @@ All right, number eighteen.
 [01:52:55] Brendan Cook (recording):  
 Hello. Okay. Does nobody's radio work?
 
-[01:53:03] Unknown Speaker 23:  
+[01:53:03] Unknown Speaker 23 (recording):  
 Oh my!
 
 [01:53:08] Art Bell:  
