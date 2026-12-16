@@ -239,10 +239,10 @@ Hi. Can I say hi to someone on the internet?
 No, you're not supposed to. But if you do, it leaks out, and I can't do anything about it.
 
 [00:17:16] Caller 2 (Quincy):  
-Okay, well, anyway, I was just calling about the November seventh date. What what happened, or what was supposed
+Okay, well, anyway, I was just calling about the November seventh date. What what happened, or what was supposed to happen?
 
 [00:17:25] Art Bell:  
-To happen? We we died, Quincy. What happened is, some giant things impacted Earth, and we all died. Now, some extraterrestrial beings, knowing this was going to occur, have created something called the Matrix. Yes. And so, while we're all dead, we think we're alive, walking around just like we were before November seventh, when in fact we're all dead.
+We we died, Quincy. What happened is, some giant things impacted Earth, and we all died. Now, some extraterrestrial beings, knowing this was going to occur, have created something called the Matrix. Yes. And so, while we're all dead, we think we're alive, walking around just like we were before November seventh, when in fact we're all dead.
 
 [00:17:50] Caller 2 (Quincy):  
 Well, I feel pretty healthy for a dead guy, but I'll tell you. The
