@@ -2990,4 +2990,4 @@ Thank you, Mister Antichrist.
 You're welcome, Art.
 
 [03:19:23] Art Bell:  
-Good night. Well, there you heard it, straight from the devil's mouth, the Antichrist mouth. Good night, American. More ways than one. From the high desert, I'm Art Bell. Indeed. Good night, all.
+Good night. Well, there you heard it, straight from the devil's mouth, the Antichrist mouth. Good night, America. More ways than one. From the high desert, I'm Art Bell. Indeed. Good night, all.
