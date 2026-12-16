@@ -905,10 +905,10 @@ Well, that's sort of the million-dollar question.
 Yeah.
 
 [01:22:41] Paul Mayewski:  
-What controls El Niño and the El Niño pattern is usually something that recurs about every three to eight or ten years, and along with it go big changes in precipitation and temperature throughout much of the globe. I'm not involved in the prediction of El Niño, but the people who make El Niño predictions can see through changes in temperature and pressure over the ocean, particularly in the tropical Pacific. They can see one of these events coming and allow us to prepare ourselves several weeks, in some cases several months in advance. But exactly what causes these things is not understood. And one of the reasons it's not understood is because the pattern keeps changing. And what we're hoping is that with longer records, year by year records that go beyond what we have been able to measure in the climate system, which is only about a hundred years, that
+What controls El Niño and the El Niño pattern is usually something that recurs about every three to eight or ten years, and along with it go big changes in precipitation and temperature throughout much of the globe. I'm not involved in the prediction of El Niño, but the people who make El Niño predictions can see through changes in temperature and pressure over the ocean, particularly in the tropical Pacific. They can see one of these events coming and allow us to prepare ourselves several weeks, in some cases several months in advance. But exactly what causes these things is not understood. And one of the reasons it's not understood is because the pattern keeps changing. And what we're hoping is that with longer records, year by year records that go beyond what we have been able to measure in the climate system, which is only about a hundred years...
 
 [01:23:39] Art Bell:  
-You'll make sense of it.
+That you'll make sense of it?
 
 [01:23:40] Paul Mayewski:  
 That's what. That's certainly what we're striving towards. We would perhaps, if we found in a time period a thousand years ago when there were a couple of decades of more frequent El Niños, we would be able to find out what else was happening at that time in the climate system. But if you depend only on the observed record, the record of where there's stations that have recorded temperature and wind speed, etc. In the northern hemisphere, it only goes back a little over a hundred years, and in the southern hemisphere and throughout the oceans, it barely goes back a few decades. So you need longer records to see this.
