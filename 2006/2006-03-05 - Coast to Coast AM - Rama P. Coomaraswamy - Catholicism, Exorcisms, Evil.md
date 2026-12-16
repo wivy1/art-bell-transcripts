@@ -2046,7 +2046,13 @@ Twice. All right. Do you remain homosexual?
 No, no, no. I I've got a low voice. I'm a 75 year old old lady.
 
 [02:07:23] Art Bell:  
-Oh, I'm sorry. I thought I thought you said you were. I see. Okay. Yeah, that was my husband. Boy, did I.
+Oh, I'm sorry. I thought I thought you said you were. I see. Okay.
+
+[02:07:28] Caller 22:  
+Yeah, that was my husband.
+
+[02:07:29] Art Bell:  
+Boy, did I.
 
 [02:07:30] Caller 22:  
 That's okay, Art.
