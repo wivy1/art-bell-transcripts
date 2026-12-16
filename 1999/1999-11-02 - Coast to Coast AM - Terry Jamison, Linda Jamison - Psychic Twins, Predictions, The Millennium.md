@@ -2508,13 +2508,7 @@ I just wanted to suggest a potential show topic.
 Okay.
 
 [02:24:03] Caller 33 (Joe):  
-Well, I have a couple of friends. I've actually three old friends who just recently got really heavily involved in this group. It's basically I don't know if you know what it is. It's an offshoot of what was the Human Potential Movement in the '70s. It was big
-
-[02:24:16] Art Bell:  
-In
-
-[02:24:17] Caller 33 (Joe):  
-The '70s, '80s. Mmm. Groups like I don't know if I should name anything.
+Well, I have a couple of friends. I've actually three old friends who just recently got really heavily involved in this group. It's basically I don't know if you know what it is. It's an offshoot of what was the Human Potential Movement in the '70s. It was big in the '70s, '80s. Mmm. Groups like I don't know if I should name anything.
 
 [02:24:20] Art Bell:  
 Well. probably not. Probably not.
@@ -2826,13 +2820,7 @@ Yeah,
 And as W T A M in Cleveland, I think you're
 
 [02:41:52] Caller 40 (Mike):  
-Right. And then I
-
-[02:41:53] Art Bell:  
-Switch to
-
-[02:41:53] Caller 40 (Mike):  
-L S W L S in Chicago.
+Right. And then I switch to LS, WLS in Chicago.
 
 [02:41:55] Art Bell:  
 So you hop all around.
