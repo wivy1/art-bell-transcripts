@@ -989,7 +989,7 @@ Well, he's got a multitude of viruses that the medical community can't do anythi
 All right. Good.
 
 [01:34:04] Dannion Brinkley:  
-The first thing that I would do is there's the National Institute for Health Office of Alternative Medicine, who are doing research in those kinds of programs. You can call your congressman and get the NIH OAM. There is another place that you can look. That it's a it's a magazine by call Alternative Therapies. That the editor is Dr. Larry Dalsy, who is one of the best. And
+The first thing that I would do is there's the National Institute for Health Office of Alternative Medicine, who are doing research in those kinds of programs. You can call your congressman and get the NIH OAM. There is another place that you can look. That it's a it's a magazine by call Alternative Therapies. That the editor is Dr. Larry Dossey, who is one of the best. And
 
 [01:34:30] Art Bell:  
 Well, if my understanding of the Kennedy-Kassebaum bill is correct, then that you're going to be put in jail if you do it.
