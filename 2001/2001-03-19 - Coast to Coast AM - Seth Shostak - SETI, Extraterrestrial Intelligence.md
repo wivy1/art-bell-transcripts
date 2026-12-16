@@ -973,7 +973,13 @@ Yeah, yeah, but you know, if you had arrived on this planet two million years ag
 Well, then maybe eventually we'll hear it. And speaking of hearing it, there, you know, a lot of people say there's not good reason to go back to the moon. Even though I think that argument's falling apart with the water found on the moon and other questions about the moon. Wouldn't you just love to have a great big old dish on the other side of the moon that you could remotely control from here on Earth? Then you could do some serious listening, couldn't you?
 
 [01:02:38] Seth Shostak:  
-We could, yeah, absolutely. It's the best spot. I mean, they even have big craters up there where you could build an Arecibo-like thing. Well, I've seen drawings where they've people, you know, sort of filled in a whole slew of craters with antennas and just perfectly situated there. And in fact, there was a French astronomer, Jean Heidmann. He just died a couple of months ago, but he spent quite a bit of time looking over maps of the moon, trying to figure out well, which crater should we put a telescope in? I mean, very serious. And he found a telescope. Oh, sorry, he found a crater. Be better if he'd found a telescope. He found a crater just around the edge, one edge of the moon from here. Okay, you don't want to put all the way around the backside. I mean, that would work, but you've got to get the signals back to Earth somehow. It's no good having the telescope there. You got to get the information back to.
+We could, yeah, absolutely. It's the best spot.
+
+[01:02:38] Art Bell:  
+I mean, they even have big craters up there where you could build an Arecibo-like thing.
+
+[01:02:42] Seth Shostak:  
+Well, I've seen drawings where they've people, you know, sort of filled in a whole slew of craters with antennas and just perfectly situated there. And in fact, there was a French astronomer, Jean Heidmann. He just died a couple of months ago, but he spent quite a bit of time looking over maps of the moon, trying to figure out well, which crater should we put a telescope in? I mean, very serious. And he found a telescope. Oh, sorry, he found a crater. Be better if he'd found a telescope. He found a crater just around the edge, one edge of the moon from here. Okay, you don't want to put all the way around the backside. I mean, that would work, but you've got to get the signals back to Earth somehow. It's no good having the telescope there. You got to get the information back to.
 
 [01:03:30] Art Bell:  
 Oh, you just put something orbiting the moon.
