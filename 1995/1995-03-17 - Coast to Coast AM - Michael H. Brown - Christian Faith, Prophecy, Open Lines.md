@@ -1116,7 +1116,7 @@ It does, but as you mentioned, of course, it takes with it innocence -
 As all chastisement does.
 
 [01:44:17] Art Bell:  
-Here's the fax. My wife has been following the apparitions for some time now. She receives something called the Blue Letter. They reports on what Mary has revealed to the visionaries. Right. Since she began appearing, the message has been to pray, pray, pray, especially as a family. Let's see, as a family. I'm sorry. Recently, she revealed to the visionaries that people have been responding to her plea for prayer, praying, fasting, and penance, and have some in in in some way alleviated or decreased the degree of one of the seven secrets which have been revealed to the visionaries. So, I guess suggesting there has been progress.
+Here's the fax. My wife has been following the apparitions for some time now. She receives something called the Blue Letter that reports on what Mary has revealed to the visionaries. Right. Since she began appearing, the message has been to pray, pray, pray, especially as a family. Let's see, as a family. I'm sorry. Recently, she revealed to the visionaries that people have been responding to her plea for prayer, praying, fasting, and penance, and have some in in in some way alleviated or decreased the degree of one of the seven secrets which have been revealed to the visionaries. So, I guess suggesting there has been progress.
 
 [01:44:59] Michael H. Brown:  
 That's - I think that that's true to some regard. At least things have been postponed. Now that seventh secret at Medjugorje, was it the seventh or eighth that was lessened? There occurred - that's been reported now several years back. So again, pointing out that these can be conditional prophecies.
