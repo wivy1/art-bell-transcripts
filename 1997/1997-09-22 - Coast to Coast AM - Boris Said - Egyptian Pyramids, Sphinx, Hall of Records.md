@@ -338,10 +338,16 @@ And I went to the network, and one of the networks did in fact express some inte
 And when was this agreement entered into?
 
 [00:52:20] Boris Said:  
-In December of 1955. December
+In December of 1955.
 
 [00:52:22] Art Bell:  
-1995\. 95. Okay.
+December.
+
+[00:52:22] Boris Said:  
+1995\.
+
+[00:52:23] Art Bell:  
+95. Okay.
 
 [00:52:26] Boris Said:  
 So we then went back to Egypt in March with a full crew for I think almost five weeks, and we filmed some beautiful tombs on the West Bank, and we filmed in Luxor, and then we came down to the Giza Plateau, and Dr. Dobecki joined us, and there was a lot of ground penetrating radar and sonar exploration of the plateau. Dr. Schor had a five-year permit from the Egyptian government, renewable each year, and that was what he was operating under. And I had a permit to film his work, and he was paying the expenses at that point. Every time we needed more money, I would say, "Shall I raise some money?" And he would say, "No, I'll put it up." And so he became de facto the financial sponsor of the project.
@@ -1480,8 +1486,11 @@ With a black man, I believe he said, with an ankh in his hand.
 [02:22:50] Boris Said:  
 Right. My own feeling is that if Tom Danley is correct and the pyramid is a giant sonic device, that perhaps that door was there so that if the pharaoh had too much or not enough or whatever, you could shut the door and turn off the vibration.
 
-[02:23:04] Art Bell:  
-I mean that to me. That's an interesting theory, Boris.
+[02:23:04] Boris Said:  
+I mean, that, to me…
+
+[02:23:07] Art Bell:  
+That's an interesting theory, Boris.
 
 [02:23:09] Boris Said:  
 Well, you can't see through the shaft, right? The shaft's got a bend in it, so you can't see the stars anyway.
