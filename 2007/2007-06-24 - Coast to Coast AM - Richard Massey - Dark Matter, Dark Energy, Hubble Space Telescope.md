@@ -1430,7 +1430,7 @@ Thank you. We were talking about multiple universes and dimensions, and that's o
 Right. Yes, you're right. That's exactly what Hubble was was designed to do, and what Hubble Hubble's.
 
 [02:19:34] Caller 12 (Walt):  
-No, I'm talking about Edwin Hubble, the astronomer. This guy worked with him, and he's challenged that quasars and redshifts and controversies. I think that was a book he wrote. Can you add any light? Because it seems that it's very difficult if you have something that's far out in science to get through to other people. They seem closed off. Your community of fellow astronomers say, " Well, look, there's questions about the Big Bang. I mean, I'm not sure. Logically, it just doesn't seem right to me." And I I think people need to be more open to other ideas, and it seems like you guys crush any opposition to some idea. That
+No, I'm talking about Edwin Hubble, the astronomer. This guy worked with him, and he's challenged that. *Quasars and Redshifts and Controversies*, I think that was a book he wrote. Can you add any light? Because it seems that it's very difficult if you have something that's far out in science to get through to other people. They seem closed off. Your community of fellow astronomers say, " Well, look, there's questions about the Big Bang. I mean, I'm not sure. Logically, it just doesn't seem right to me." And I I think people need to be more open to other ideas, and it seems like you guys crush any opposition to some idea. That
 
 [02:20:23] Art Bell:  
 All right. Well, let's stick with the redshift for a moment. It's a very interesting question, Professor. There are challenges to redshift being a precise science for for distance.
