@@ -1140,25 +1140,25 @@ Okay.
 [01:24:52] Art Bell:  
 Take care. I don't know that to be true. As a matter of fact, a lot of science now says that the sun is not good for you. It will age you prematurely. It will give you some chance of cancer. Very serious kind of melanoma cancer, skin cancer. So I don't know. Longer life, shorter life. I don't know. I've not seen any studies that say that people that stay up all night have a shorter life. Maybe so. Who cares? Wild card line, you're on the air.
 
-[01:25:28] Caller 21 (Meister):  
+[01:25:28] Caller 21 (Rittmeister Gerhard):  
 Hey, Art.
 
 [01:25:29] Art Bell:  
 Hey, sir.
 
-[01:25:30] Caller 21 (Meister):  
-Meister Gerhard, conservative in California.
+[01:25:30] Caller 21 (Rittmeister Gerhard):  
+Rittmeister Gerhard, conservative in California.
 
 [01:25:33] Art Bell:  
-Yes, Meister.
+Yes, Rittmeister.
 
-[01:25:35] Caller 21 (Meister):  
+[01:25:35] Caller 21 (Rittmeister Gerhard):  
 I don't really care how bad Bob Dole looks. I'm going to vote for him anyway, even though the foreign policy seems to be identical with the Clintonista. Yes,
 
 [01:25:49] Art Bell:  
 It does.
 
-[01:25:50] Caller 21 (Meister):  
+[01:25:50] Caller 21 (Rittmeister Gerhard):  
 I mean, with Haiti, Bosnia, Somalia, all of these disasters, Dole went along with Clinton, and people like me were out there trying to say, " Look, the only way that the conservatives should go is Pat Buchanan," and you know as well as I do that Pat Buchanan would chew up and spit out into unequal little piles, Bill Clinton, and it would be a glory. It would be a pleasure to watch him do it. Now the Republican Party seems to be intent on doing what they did in 1976. You know what that was, and I'm kind of unhappy with that, really. But maybe something will happen between now and the convention.
 
 [01:26:40] Art Bell:  
