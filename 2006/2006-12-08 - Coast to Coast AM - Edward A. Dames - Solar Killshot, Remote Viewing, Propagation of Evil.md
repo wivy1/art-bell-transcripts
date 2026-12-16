@@ -339,7 +339,7 @@ Hey, great to talk with you, Art. How you doing?
 I'm fine, sir. And yourself?
 
 [00:47:49] Caller 1 (Truett):  
-Oh, I'm doing pretty good. Talking from K A R E N radio station in Little Rock. Appreciate you taking my call.
+Oh, I'm doing pretty good. Talking from KARN radio station in Little Rock. Appreciate you taking my call.
 
 [00:47:56] Art Bell:  
 Yes, sir.
