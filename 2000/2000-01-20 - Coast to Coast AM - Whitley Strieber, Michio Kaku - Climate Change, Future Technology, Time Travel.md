@@ -1087,22 +1087,16 @@ Oh, you mean the people who run our space program could get numbers wrong?
 That's right. They got the numbers wrong, and that's why the spurious results were being published showing that the Earth was cooling rather than heating up because the satellite itself was miscalibrated.
 
 [01:22:36] Art Bell:  
-It makes mistakes like
+They don't make mistakes like that.
 
 [01:22:37] Michio Kaku:  
-That. Right, but you're right about the other question. Yes, they do. You remember the
+Right, but you're right about the other question.
 
-[01:22:40] Art Bell:  
-Mars probe
-
-[01:22:41] Michio Kaku:  
-Meters
-
-[01:22:42] Art Bell:  
-To feet, wasn't
+[01:22:39] Art Bell:  
+Yes, they do. You remember the Mars probe? Meters to feet, wasn't it?
 
 [01:22:43] Michio Kaku:  
-It? Yeah. You know the probability of that happening was one in a million. But how do you put a number on human stupidity? You can't quantify human stupidity.
+Yeah. You know the probability of that happening was one in a million. But how do you put a number on human stupidity? You can't quantify human stupidity.
 
 [01:22:53] Art Bell:  
 Doctor, hold on. When we come back, I'm going to open up the lines, and that should be fun. Stay right where you are, Doctor Michio Kaku, one of the great minds in the world right now, is available to you. So if you have a question about anything we have talked about, or maybe something we have not yet touched on. That's what we're here for. From the high desert, I'm Art Bell, and this is Coast to Coast AM. Actually, we have to get out of this place before it is the last thing we try to do. All of us. Dr. Kaku will be right back.
