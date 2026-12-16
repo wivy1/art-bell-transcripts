@@ -1996,7 +1996,13 @@ This is Paul in District Heights, Maryland.
 Hi, Paul.
 
 [02:09:13] Caller 31 (Paul):  
-I've been listening to your program since Hale-Bopp came by. That was a while ago. And you've had some great guests on.
+I've been listening to your program since Hale-Bopp came by.
+
+[02:09:17] Art Bell:  
+That was a while ago.
+
+[02:09:19] Caller 31 (Paul):  
+And you've had some great guests on.
 
 [02:09:23] Art Bell:  
 Yes.
