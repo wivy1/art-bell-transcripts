@@ -1792,10 +1792,10 @@ Right.
 I forgot.
 
 [01:33:35] Art Bell:  
-A very famous abduction. In fact,
+A very famous abduction.
 
 [01:33:39] Caller 25:  
-Well, the reason I ask is I think maybe my husband and I were abducted. Either that, or the government came and tagged us, but
+In fact, well, the reason I ask is I think maybe my husband and I were abducted. Either that, or the government came and tagged us, but
 
 [01:33:48] Art Bell:  
 Tell me what happened. How old are you?
