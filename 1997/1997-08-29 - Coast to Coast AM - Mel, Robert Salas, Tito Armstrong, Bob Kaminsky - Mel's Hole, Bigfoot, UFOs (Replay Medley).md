@@ -2162,7 +2162,7 @@ But it's called Africa. So obviously, if you go into a music store and look thro
 Okay, thanks, Art.
 
 [01:54:06] Art Bell:  
-All right, thank you, sir. It might be Apurimac II. That's just a kind of an off-the-hit guess. West of the Rockies, you're on the air. Hello.
+All right, thank you, sir. It might be Apurimac II. That's just a kind of an off-the-hip guess. West of the Rockies, you're on the air. Hello.
 
 [01:54:17] Caller 17 (Ron):  
 Hi, this is Ron in Montana.
