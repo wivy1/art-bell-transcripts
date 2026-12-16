@@ -1025,7 +1025,7 @@ I for one agree with you. There's going to be some kind of a change. How profoun
 Oh, it is.
 
 [01:29:17] Caller 4 (Rick):  
-You've talked to Richard Holmgren, Ed Dames, people like that over the past to espouse.
+You've talked to Richard Hoagland, Ed Dames, people like that over the past to espouse.
 
 [01:29:23] Art Bell:  
 It's not just Richard. It's not just Richard and Ed, sir, but almost every psychic, almost every intuitive, almost everybody agrees that something really, really major is coming, and it's all-it's damn near universal.
