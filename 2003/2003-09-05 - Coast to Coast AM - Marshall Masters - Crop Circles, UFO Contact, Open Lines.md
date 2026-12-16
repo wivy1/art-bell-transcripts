@@ -1881,61 +1881,61 @@ All right, go.
 [01:58:05] Caller 21:  
 Okay.
 
-[01:58:06] Unknown Speaker 6:  
+[01:58:06] Unknown Speaker 6 (recording):  
 I pray the blood of Jesus over the door to his soul. The place, the blood of the lamb, the burnt ram, the burnt ram, the blood of Jesus, the blood of Jesus. Now, Jim, you are with me. You fire in the name of Jesus Christ. If there's anything left in there, I ask that he come up now and be forced to get out of there In the name of Jesus Christ. The Son of God was manifested to destroy the works of the devil. Come up, Spirit. Put your name and line up to the Holy Ghost. In the name of Jesus Christ, the Son of the Most High God, I command you to speak on what's spoken to. What is your name? What's your name?
 
-[01:58:50] Unknown Speaker 7:  
+[01:58:50] Unknown Speaker 7 (recording):  
 I'm not dancing to you.
 
-[01:58:52] Unknown Speaker 6:  
+[01:58:52] Unknown Speaker 6 (recording):  
 God asked for Michael Harkin to take his sword right now and put to this devil's throat in the name of Jesus Christ.
 
-[01:59:00] Unknown Speaker 7:  
+[01:59:00] Unknown Speaker 7 (recording):  
 Oh, please don't blow the rest of Jesus' name.
 
-[01:59:03] Unknown Speaker 6:  
+[01:59:03] Unknown Speaker 6 (recording):  
 Jesus, Jesus, Jesus, Jesus.
 
-[01:59:05] Unknown Speaker 7:  
+[01:59:05] Unknown Speaker 7 (recording):  
 Oh, I hate that name.
 
-[01:59:08] Unknown Speaker 6:  
+[01:59:08] Unknown Speaker 6 (recording):  
 What is your name? What's your name?
 
-[01:59:11] Unknown Speaker 7:  
+[01:59:11] Unknown Speaker 7 (recording):  
 Lust.
 
-[01:59:12] Unknown Speaker 6:  
+[01:59:12] Unknown Speaker 6 (recording):  
 Lust. Are you the only one left?
 
-[01:59:14] Unknown Speaker 7:  
+[01:59:14] Unknown Speaker 7 (recording):  
 Yes. I'm the only one left.
 
-[01:59:18] Unknown Speaker 6:  
+[01:59:18] Unknown Speaker 6 (recording):  
 Jesus, did God forgive him of his sin of lust?
 
-[01:59:21] Unknown Speaker 7:  
+[01:59:21] Unknown Speaker 7 (recording):  
 Yes, he did. I hated God.
 
-[01:59:23] Unknown Speaker 6:  
+[01:59:23] Unknown Speaker 6 (recording):  
 Do you have any legal right in him?
 
-[01:59:25] Unknown Speaker 7:  
+[01:59:25] Unknown Speaker 7 (recording):  
 No, I don't.
 
-[01:59:27] Unknown Speaker 6:  
+[01:59:27] Unknown Speaker 6 (recording):  
 I command you to speak on what's spoken to him and say what I tell you to say. Do you understand me?
 
-[01:59:31] Unknown Speaker 7:  
+[01:59:31] Unknown Speaker 7 (recording):  
 Yes, sir.
 
-[01:59:34] Unknown Speaker 6:  
+[01:59:34] Unknown Speaker 6 (recording):  
 You're the only one left?
 
-[01:59:35] Unknown Speaker 7:  
+[01:59:35] Unknown Speaker 7 (recording):  
 Yes.
 
-[01:59:36] Unknown Speaker 6:  
+[01:59:36] Unknown Speaker 6 (recording):  
 I'll take that answer and I'll hold it up to the Holy Ghost right now. If he's right to me, Father, I used to be smitten and thrown into torment. Come up, lust. Come up, lust. Come up, lust. I command you to go in the pit. You're not ready till I tell you. I command the spirit of lust to come up. Come up, come up, come up, lust. Jim, yes, you're free, buddy. Amen. That's the last one. God is good.
 
 [02:00:17] Art Bell:  
