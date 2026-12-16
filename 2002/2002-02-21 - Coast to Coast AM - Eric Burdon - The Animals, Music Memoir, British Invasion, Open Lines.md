@@ -1970,7 +1970,7 @@ Oh yeah. And by the way, you wrote another book entitled "I Used to Be an Animal
 Yeah.
 
 [02:30:44] Art Bell:  
-I used to be an animal, but I'm all right now. Now that you did, you come up with that title?
+*I Used to Be an Animal, but I'm All Right Now*. Now that. Did you come up with that title?
 
 [02:30:49] Eric Burdon:  
 Yeah,
