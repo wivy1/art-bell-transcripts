@@ -13,7 +13,7 @@ I want to remind my audience of two very very important things. One is our deadl
 
 In addition, I have new photographs available on our bulletin board as of right now. One is entitled Roof, R-O-O-F.gif. It is a picture of something indescribable above a roof with a man standing on the roof. Download it. You tell me what it is. The second photograph is simply entitled Alien.gif. It is a photograph of an alien, apparently also in some sort of autopsy situation. It would appear, and the third is entitled Earth.gif. All brand new, all on our bulletin board. You can get into our bulletin board by calling area code 702-727-1709. 702-727-1709. Linda Moulton Howe coming up in just one moment. The...
 
-[00:03:20] Michael:  
+[00:03:20] Michael Hesemann:  
 And the first thing we try to find out is if the photo really is from 1947, because, I mean, and visit the major points, visit the connection to the UFO crash and near Socorro, which is alleged to have happened on June the third, 1947.
 
 The first checking was with Kodak, and Kodak was informed about the geometric year marking on the print and Kodak Hollywood replied to Ray Santilli on June 28 of this year that the original negative stock was definitely manufactured in Rochester, New York, in either 1947 or 1967. Now, to be for sure, which of the two possibilities we have, you have to make a chemical analysis because in the 1950s Kodak changed the film material, the film stock, from what they had before, with the acetate propionate material, to triacetate, and we have both chemical terminology for, for safety, safety film, and so the important thing was to check out the original material.
@@ -23,31 +23,31 @@ So Ray Santilli was willing to give a piece of the original 16-millimeter autops
 [00:05:21] Art Bell:  
 Wow!
 
-[00:05:21] Michael:  
+[00:05:21] Michael Hesemann:  
 And it would be impossible to take unexposed Super 8 film from 1947 and expose it today and get any sort of usable image. So we can clearly exclude any photographic fake or forgery.
 
 [00:05:38] Art Bell:  
 All right. Let me be clear, Michael. Are you able to hear me all right?
 
-[00:05:41] Michael:  
+[00:05:41] Michael Hesemann:  
 I hear you perfectly.
 
 [00:05:42] Art Bell:  
 All right. Fine. You're saying then the film was actually exposed. In other words, they gave a clip with imagery on it as opposed to just leader, and, and that proves with chemical analysis that it was exposed between 1947 and 1949. Is that correct?
 
-[00:06:01] Michael:  
+[00:06:01] Michael Hesemann:  
 Right. That is absolutely correct.
 
 [00:06:04] Art Bell:  
 All right. One thing, Michael, that many people are asking about here in the states is that many of the old films of that kind have little lines and streaks and blurs in them, and they did not notice that in this film.
 
-[00:06:21] Michael:  
+[00:06:21] Michael Hesemann:  
 Because it's never, never run through a projector. Actually, the cameraman developed it and kept it, and it never run through a projector. And another thing is that, of course, Ray Santilli chemically cleaned the material before he projected it on Betacam material.
 
 [00:06:41] Art Bell:  
 Of course. Well, that would answer that as well. This is beginning to look more and more like the real thing.
 
-[00:06:49] Michael:  
+[00:06:49] Michael Hesemann:  
 I fully agree with you, and this is what we try to do. I'm an independent journalist and UFO researcher, and I started to contact Ray Santilli in February when I heard about it the first time. And my intention was really to find out if this is true or not, and I was very sceptic after the film the first time on May the fifth in the May the fifth viewing. And my intention was to verify or to check out the cameraman's claim.
 
 And one part of it was that in July I went to New Mexico and I tried to locate the crash site, the actual crash site according to the description of the cameraman, and just to check him out how good he knows the area, and to see if we find any traces of any military operation or retrieval operation. And what happened is, first I got a very vague description by Ray Santilli, then I asked Ray, who always was very cooperative, to call the cameraman and give me a more detailed description. And after about five hours, we finally reached the cameraman, and I called him back, and I got a very accurate description, and I followed the description, and it all pointed to an area southwest of Socorro, New Mexico. 
@@ -61,19 +61,19 @@ I'm I have a background in archaeology and anthropology, so I I know what I'm ta
 [00:09:53] Art Bell:  
 All right, might we have the name of the FBI analyst one more time, please?
 
-[00:09:58] Michael:  
+[00:09:58] Michael Hesemann:  
 Bob Shell.
 
 [00:09:59] Art Bell:  
 Bob Shell.
 
-[00:09:59] Michael:  
+[00:09:59] Michael Hesemann:  
 And actually, he is also an editor of many major photo magazines all over the world. He is author of 14 special books on photography, including the Canon Compendium and the most important book about Canon cameras. He is editor and photo technical adviser of Shutterbug, Photo Pro, Outdoor Nature Photography, and many other photographic magazines. Actually, he started in the Smithsonian Institution in Washington, working for them, and then he specialized in technical photography. He is a professional photographer, and he is especially the phototechnical advisor and phototechnical advisor of the FBI and other government agencies in Washington.
 
 [00:10:49] Art Bell:  
 Well, Michael, we're very short on time, but you have given us big news, and especially just the day before it is to be rebroadcast here with new footage. We don't know what kind of new footage here in America on Fox. So I want to - I would like to thank you especially for being there at three o'clock in the morning, and if you would put Linda on for us for just a moment once again.
 
-[00:11:14] Michael:  
+[00:11:14] Michael Hesemann:  
 Of course, and thank you very much, Art.
 
 [00:11:15] Art Bell:  
