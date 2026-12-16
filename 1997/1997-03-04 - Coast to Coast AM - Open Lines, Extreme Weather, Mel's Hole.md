@@ -3070,7 +3070,7 @@ And they call it QR77.
 Yeah.
 
 [02:20:50] Art Bell:  
-Which means which oh I see which means it's seven seventy on the dial, right?
+Which means which oh I see which means it's 770 on the dial, right?
 
 [02:20:55] Caller 46 (Tim):  
 You betcha. And another thing too, when you're on the web next time.
@@ -3338,7 +3338,7 @@ Well, that's that is unforgivable.
 I said 1520, which is incorrect. You guys listening over there?
 
 [02:31:50] Art Bell:  
-Couldn't be 1520. You know why? Couldn't be 1520 because K O M A in Oklahoma City is on 1520. Okay,
+Couldn't be 1520. You know why? Couldn't be 1520 because KOMA in Oklahoma City is on 1520. Okay,
 
 [02:31:56] Caller 50 (Magic Christian):  
 I'll accept that.
