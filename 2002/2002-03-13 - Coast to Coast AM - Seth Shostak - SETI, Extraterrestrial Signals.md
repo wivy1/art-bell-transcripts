@@ -335,7 +335,7 @@ Yes.
 Wow, this is cool. This is actually the first time I've called your show. Ah. First of all, why would we want to do this, considering the the you know the surgical risks and other factors associated with something?
 
 [00:37:27] Art Bell:  
-Well, I didn't say I'd be
+Well, I didn't say I'd be first.
 
 [00:37:30] Caller 6:  
 Who would be first then?
