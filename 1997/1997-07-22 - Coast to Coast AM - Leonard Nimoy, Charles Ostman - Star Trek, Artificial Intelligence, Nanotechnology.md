@@ -14,19 +14,19 @@ In a moment, Leonard Nimoy. Hello everybody, I'm Art Bell, and this is Coast to 
 Thank you. Hi.
 
 [00:02:58] Art Bell:  
-Hi. We have such a short time that I feel obligated to literally pummel you with questions. Okay,
+Hi. We have such a short time that I feel obligated to literally pummel you with questions.
 
 [00:03:04] Leonard Nimoy:  
-Go.
+Okay, go.
 
 [00:03:05] Art Bell:  
 All right. The character Mr. Spock came along at a time in our country of peace, love, Woodstock, sex, drugs, rock and roll, let it all hang out-that kind of time-and yet Spock was the picture of the very essence of self-control, self-denial, self-governance. How could that character have become such a hero in such an uncontrolled atmosphere?
 
 [00:03:30] Leonard Nimoy:  
-Well, it's a great question. I think, for one thing, that the time was one where so many people were becoming cynical about government and authority figures. It was clear that the that bureaucracy was not responding to the individual, and the war in Vietnam was ongoing, in spite of the fact that more and more people every day believed that it was wrong. We all believed in supporting our country, but we believed that we shouldn't be in that war. And here came a character who had dignity and integrity and intelligence. I think the sense was that this was a person that that you could believe and count on, that wouldn't be involved with hypocrisy, duplicity. There was
+Well, it's a great question. I think, for one thing, that the time was one where so many people were becoming cynical about government and authority figures. It was clear that the that bureaucracy was not responding to the individual, and the war in Vietnam was ongoing, in spite of the fact that more and more people every day believed that it was wrong. We all believed in supporting our country, but we believed that we shouldn't be in that war. And here came a character who had dignity and integrity and intelligence. I think the sense was that this was a person that that you could believe and count on, that wouldn't be involved with hypocrisy, duplicity.
 
 [00:04:18] Art Bell:  
-A hunger then.
+There was a hunger then?
 
 [00:04:19] Leonard Nimoy:  
 Yeah. Oh, yeah. I think so. I think he served a great hunger, absolutely. Yeah. And I think too that we were ready for the idea of a friendly alien.
@@ -35,10 +35,10 @@ Yeah. Oh, yeah. I think so. I think he served a great hunger, absolutely. Yeah. 
 Well, that's right. How do you feel, by the way, about the role itself? You'll be Mr. Spock, of course, forever. Do you ever get resentful of that?
 
 [00:04:38] Leonard Nimoy:  
-No, I'm very comfortable with it. That's why the last book that I wrote, I Am Spock, is is titled the way it is. I've really come full circle with it. I'm totally comfortable. Do
+No, I'm very comfortable with it. That's why the last book that I wrote, I Am Spock, is is titled the way it is. I've really come full circle with it. I'm totally comfortable.
 
 [00:04:48] Art Bell:  
-You think that Gene Roddenberry would approve of the repeat direction usage of original characters that have been now exhaustively repeated in you know so many other knockoffs?
+Do you think that Gene Roddenberry would approve of the repeat direction usage of original characters that have been now exhaustively repeated in you know so many other knockoffs?
 
 [00:05:01] Leonard Nimoy:  
 Well, I don't think Gene had any problem with perpetuating Star Trek. I think he would always enjoy the idea of the success of the franchise. But I do think that that he would be at least interested in seeing that the thematic ideas were strong. That's what Star Trek really is about when it's at its best: is the thematic ideas. It should be great entertainment, great adventure, but it should be about something.
@@ -83,7 +83,7 @@ That's right.
 Well, I guess you've really already answered this, but with respect to your answer on contact. But otherwise, other television programs, movies, and so forth, has anything come close to the genre of Star Trek?
 
 [00:07:05] Leonard Nimoy:  
-Well, an interesting question. I saw some a few episodes of Outer Limits that I thought were very interesting. I think X Files has a great kind of internal life going on. Yes. It has a certain kind of style and it has an attitude. It has an attitude, and I think that's very important. I think. Five, has an attitude that that works at times. That's pretty much it as far as I'm concerned. So I mean, in my you know in my range of experience,
+Well, an interesting question. I saw some a few episodes of Outer Limits that I thought were very interesting. I think X Files has a great kind of internal life going on. Yes. It has a certain kind of style and it has an attitude. It has an attitude, and I think that's very important. I think Babylon 5 has an attitude that that works at times. That's pretty much it as far as I'm concerned. So I mean, in my you know in my range of experience,
 
 [00:07:42] Art Bell:  
 A very trivial question, but important to me nevertheless. In the early episodes, many years actually of Star Trek, the women, the ensigns, all had these wonderful uniforms that in later years changed to pants. Who did that?
