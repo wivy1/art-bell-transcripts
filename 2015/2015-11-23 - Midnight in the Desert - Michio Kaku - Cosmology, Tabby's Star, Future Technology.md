@@ -284,7 +284,7 @@ Well, I tell people that I personally would not want to be an astronaut to go in
 There's no coming back. This is a one-way mission. They're going to go and they're going to colonize what they can of Mars with no hope of returning.
 
 [00:35:47] Michio Kaku:  
-Yeah, well, I think they're glamorizing it too much because we don't have enough oxygen and supplies to last just for a few weeks on Mars, and that's not going to be a very pleasant few weeks on Mars, knowing that your food, your water, your supplies is running out, and that it's frozen solid outside. I think they're glamorizing it too much. You know, space is really for test pilots.
+Yeah, well, I think they're glamorizing it too much because you would only have enough oxygen and supplies to last just for a few weeks on Mars, and that's not going to be a very pleasant few weeks on Mars, knowing that your food, your water, your supplies is running out, and that it's frozen solid outside. I think they're glamorizing it too much. You know, space is really for test pilots.
 
 [00:36:07] Art Bell:  
 Yes.
