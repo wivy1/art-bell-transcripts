@@ -112,7 +112,7 @@ Oh yes,
 Yeah. He gave that to a symposium up in British Columbia in 1978, and his report was written up into a book that they ended up publishing. So that was good, and it wasn't until our next guest, my good friend Scott Nelson, came along in 2008, and we tried Al Berry and I tried for years to get some university that had the credibility to take these on again and tell us more, because what Kirlin did was just establish the quality was of the tapes and the authenticity of the tapes were genuine.
 
 [00:17:18] Art Bell:  
-All right, all right. So now Scott is a crypto linguist. That's first time I've ever heard that expression. What in the world is a crypto linguist?
+All right, all right. So now Scott is a crypto linguist. That's the first time I've ever heard that expression. What in the world is a crypto linguist?
 
 [00:17:29] Scott Nelson:  
 Well, I had a career in the Navy as what is officially called a cryptologic technician interpreter.
@@ -121,7 +121,7 @@ Well, I had a career in the Navy as what is officially called a cryptologic tech
 Okay.
 
 [00:17:43] Scott Nelson:  
-And I was trained in well in the analysis and reporting and voice transcription in two languages, and had learned my third language, you know, on the job, Persian.
+And I was trained in well in the analysis and reporting and voice transcription in two languages, and had to learn my third language, you know, on the job, Persian.
 
 [00:17:57] Art Bell:  
 Wow.
@@ -494,7 +494,7 @@ There really isn't. Depends if they're a young one or not, or just I've I reason
 Wow.
 
 [00:45:58] Ron Morehead:  
-We had a print up there, nine inch prints along with 18 inch prints. That was the adolescent and its mother, and this huge one that we never found it right in camp because I think this thing is just so big it just can't stand behind one of those trees. But it had a 25 and a half inch track, the biggest one. I didn't talk about this one for a long time because the distance between the tracks were 13 feet, and that's just you got to do the math on that. We followed it till we couldn't follow it anymore, off into oblivion there. But it was just quite remarkable how something so big can still remain so hidden.
+We had prints up there, 9-inch prints along with 18-inch prints. That was an adolescent and its mother, and this huge one that we never found it right in camp because I think this thing is just so big it just can't stand behind one of those trees. But it had a 25 and a half inch track, the biggest one. I didn't talk about this one for a long time because the distance between the tracks were 13 feet, and that's just you got to do the math on that. We followed it till we couldn't follow it anymore, off into oblivion there. But it was just quite remarkable how something so big can still remain so hidden.
 
 [00:46:41] Art Bell:  
 Yes, it is. Some would say impossible, but maybe not impossible. Ron, you're actually up in Bigfoot country, right?
@@ -698,7 +698,7 @@ Be sincere. Be sober, so you know what's going on. Take notes. Get a relaxed atm
 Why?
 
 [01:00:06] Ron Morehead:  
-They will leave in a heartbeat. And just yeah, I got a lot of tips on my website, `BigfootSounds.com`. And if they wanted an interaction, but when we get through this tonight, they may not want the interaction they think they want now. I have some sobering things that I believe that might you may not want the interaction.
+They will leave in a heartbeat. And just yeah, I got a lot of tips on my website, `bigfootsounds.com`. And if they wanted an interaction, but when we get through this tonight, they may not want the interaction they think they want now. I have some sobering things that I believe that might you may not want the interaction.
 
 [01:00:30] Art Bell:  
 All right. Well, here's a question for you, both actually. They are so rare. They are so hard to find. They are associated more than not many times with UFO sightings, do you think either one of you that there is a paranormal aspect to them?
@@ -1069,7 +1069,7 @@ It was. It was a night when there were three of them in camp.
 Three.
 
 [01:29:15] Ron Morehead:  
-Three creatures. Yeah. And so, I, we had a lot of whoops that night. It was right after the rock popping, actually. You heard last session we had here, but the whooping was, I think, between a couple of them back and forth and different intonations. I got different whoops than just those, but those are two kind of unique.
+Three creatures. Yeah. And so, I, we had a lot of whoops that night. It was right after the rock popping, actually, that you heard last session we had here, but the whooping was, I think, between a couple of them back and forth and different intonations. I got different whoops than just those, but those are two kind of unique.
 
 [01:29:36] Art Bell:  
 I thought they were good. Scott, any?
@@ -1180,13 +1180,13 @@ You notice the difference in the sound though from the person that you heard.
 Absolutely, sure.
 
 [01:34:45] Ron Morehead:  
-Wasn't quite as rapid sounding. And Scott, I had a question for him years ago. Was it the same vocal mechanism? Was the same creature made that sound as made the ones in the '71, '72 tapes? And he said, yeah. And so what we think and what he said thought is that it slowed its articulation down to perhaps something they thought would was communicatable to us. And that's very exciting to me to think they actually did that.
+Wasn't quite as rapid sounding. And Scott, I had a question for him years ago. Was it the same vocal mechanism, or the same creature made that sound as made the ones in the '71, '72 tapes? And he said, yeah. And so what we think and what he said thought is that it slowed its articulation down to perhaps something they thought would was communicatable to us. And that's very exciting to me to think they actually did that.
 
 [01:35:11] Art Bell:  
 Means they're trying to communicate.
 
 [01:35:13] Ron Morehead:  
-Yeah. Oh, absolutely. It's communicating, yeah.
+Yeah. Oh, absolutely. It's communicative, yeah.
 
 [01:35:16] Art Bell:  
 All right, we're going to do this one again. Listen very carefully, everybody, and you can tell which one is Ron very easily.
@@ -1747,7 +1747,7 @@ No, nothing. We've looked. I've looked a lot over those mountains and find some 
 Oh, and do you think that they make?
 
 [02:12:09] Ron Morehead:  
-That would give them away, and I think they're forbidden to really interfere with you, man.
+That would give them away, and I think they're forbidden to really interfere with humanity.
 
 [02:12:17] Art Bell:  
 Okay, we're getting sudden noise from somewhere.
@@ -1786,7 +1786,7 @@ And they actually put it on a curve, and each little squeak and everything was j
 Well, the answer is yes. Scott would answer yes to that regarding these sounds, but I think a better question is what he set up. Scott, are you aware of they're looking for language abilities in dolphins?
 
 [02:14:13] Scott Nelson:  
-Well, I don't know if that particular study, but you know that's it's been postulated for many years that whales, for instance, and dolphins and other animals have communicative you know exchanges,
+Well, I don't know of that particular study, but you know that's it's been postulated for many years that whales, for instance, and dolphins and other animals have communicative you know exchanges,
 
 [02:14:31] Art Bell:  
 Right?
@@ -2096,7 +2096,7 @@ Yes, sir. How you doing, Art?
 Doing okay.
 
 [02:32:45] Caller 14:  
-I'm appreciative of getting back on the radio. I was toiling on the radio today, and I was on 1070, and they said Art, we're back on the radio. Me and my wife were just extremely happy because we were just listening Somewhere in Time every Saturday. We live for it.
+I'm appreciative of getting back on the radio. I was toiling on the radio today, and I was on 1070, and they said, "Art Bell's back on the radio." Me and my wife were just extremely happy because we were just listening Somewhere in Time every Saturday. We lived for it.
 
 [02:33:02] Art Bell:  
 Well, I'm happy to be back, sir.
@@ -2153,7 +2153,7 @@ Yeah.
 Do you stay in the trees?
 
 [02:35:58] Ron Morehead:  
-No, I don't grow in the trees.
+No, I don't go in the trees.
 
 [02:36:00] Caller 15 (Millie):  
 I don't think I could stay in a tree.
