@@ -887,11 +887,8 @@ All right. Very feisty. There you have it. The way I might have described my wif
 [01:18:45] Barbara McBeath:  
 Right?
 
-[01:18:47] Art Bell:  
-Quite
-
-[01:18:48] Barbara McBeath:  
-Full of emotion about her.
+[01:18:47] Brendan Cook:  
+Quite full of emotion about her.
 
 [01:18:50] Art Bell:  
 Yes. Just going back to touch on what we said a moment ago. This man who said this-you think he was in some kind of middle ground, folks? Do you think he was before another incarnation? That he was between here and heaven and hell in some middle ground, stuck on earth? Is that kind of what you conclude about these?
@@ -1202,7 +1199,7 @@ Oh yeah, definitely. I mean,
 [01:36:44] Art Bell:  
 The other side of something.
 
-[01:36:46] Brendan Cook:  
+[01:36:46] Barbara McBeath:  
 Yes, it is recording something.
 
 [01:36:49] Art Bell:  
@@ -2357,10 +2354,10 @@ Thank you.
 Thank you. Maybe I'm just as glad I didn't hear it. That is such an odd EVP. Any idea why? Of course, you have no idea why. I mean, there it was in a room all by itself and captured this. There is so many. There's a million questions attendant with with that particular recording. Have you have you tried similar circumstances to try and get a similar long recording like that?
 
 [02:46:27] Brendan Cook:  
-No, not not yet. I mean, well, every time we
+No, not not yet. I mean,
 
-[02:46:30] Caller 11:  
-Record.
+[02:46:29] Barbara McBeath:  
+Well, every time we record.
 
 [02:46:31] Brendan Cook:  
 Well, yeah, well, but I mean, as far as that location goes, we-I mean, that was so recent, we haven't even been able to do our follow-up investigation. That-that obviously is going to be done very soon.
