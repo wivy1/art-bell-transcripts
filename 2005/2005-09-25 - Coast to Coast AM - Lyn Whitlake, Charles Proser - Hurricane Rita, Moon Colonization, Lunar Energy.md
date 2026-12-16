@@ -1279,7 +1279,7 @@ Right. I would just myself. I'm not that smart, but I'll point you to Criswell. 
 Right. All I'm asking you is, in his plan, is it profitable?
 
 [01:45:41] Charles Proser:  
-Yes. And he says not only is it profitable, but it will make a change on the Earth comparable to the change the America went through when we got rural electricity. In other words, all of a sudden, clean solar power will up the gross national product by a tremendous amount. And I'll leave the exact figures to him, but it has tremendous effect on everything we do here. And it will be a new age, a new economic age.
+Yes. And he says not only is it profitable, but it will make a change on the Earth comparable to the change that America went through when we got rural electricity. In other words, all of a sudden, clean solar power will up the gross national product by a tremendous amount. And I'll leave the exact figures to him, but it has tremendous effect on everything we do here. And it will be a new age, a new economic age.
 
 [01:46:18] Art Bell:  
 Then, in your opinion, if all of this is possible and profitable now, and God knows the Earth needs it, what why aren't we doing it?
@@ -1291,7 +1291,7 @@ What's holding us back?
 That's right.
 
 [01:46:29] Charles Proser:  
-That's a great question. I think that we have an antagonistic view of things now, and we're mired in old arguments. In other words, we have these scientists and space visionaries who are capable of doing all this and want to do it, and they're tremendously frustrated because for forty years they thought they were working towards something, and they've been frustrated. We haven't been going back. On the other hand, we have the large corporations and administration who can't see the forest for the trees, particularly, and we have the ecologist who you would think would embrace this, but in my experience, do not.
+That's a great question. I think that we have an antagonistic view of things now, and we're mired in old arguments. In other words, we have these scientists and space visionaries who are capable of doing all this and want to do it, and they're tremendously frustrated because for forty years they thought they were working towards something, and they've been frustrated. We haven't been going back. On the other hand, we have the large corporations and administration who can't see the forest for the trees, particularly, and we have the ecologists who you would think would embrace this, but in my experience, do not.
 
 [01:47:17] Art Bell:  
 Why not?
@@ -1321,7 +1321,7 @@ I find it shocking. I find it so shocking because all we need is for these peopl
 Chip, they must have some rationalization already built up, apparently, about why it's a bad idea from their point of view. What is it?
 
 [01:48:27] Charles Proser:  
-All I can think of, and this is just my personal opinion, is that it threatens them because they are doing stuff in a microcosm, and the problem may be bigger than their solutions, and that's that may be a threat to them. I mean, the study that I keep pointing out to Marty Hoffert's study said the problem is much bigger than people are dealing with. It's so big that passing a law, taking a congressman to lunch, trying to do something political, is not going to have that much effect. We have to do something technological, and I, all I can think of is that the ecological people that that have these Sierra clubs and things like that don't want to look at a larger problem and don't want to look at a macro solution rather than a micro solution.
+All I can think of, and this is just my personal opinion, is that it threatens them because they are doing stuff in a microcosm, and the problem may be bigger than their solutions, and that's that may be a threat to them. I mean, the study that I keep pointing out to, Marty Hoffert's study, said the problem is much bigger than people are dealing with. It's so big that passing a law, taking a congressman to lunch, trying to do something political, is not going to have that much effect. We have to do something technological, and I, all I can think of is that the ecological people that that have these Sierra clubs and things like that don't want to look at a larger problem and don't want to look at a macro solution rather than a micro solution.
 
 [01:49:26] Art Bell:  
 All right. Well, Burt Rutan showed us a technical feat. That was a step. How much more of a technical feat do we need demonstrated to begin to have faith that the private sector will do what the government apparently is unwilling to do?
