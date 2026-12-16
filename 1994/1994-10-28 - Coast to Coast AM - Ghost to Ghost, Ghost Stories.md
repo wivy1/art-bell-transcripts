@@ -2475,14 +2475,14 @@ Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio 
 [02:44:54] Art Bell:  
 Good morning, welcome back to the program. Finishing up.
 
-Dear Art, I live in a haunted house. Would find it tough to live anywhere else. I don't bother them; they don't bother me. It's kind of like having roommates. The worst thing about them is they scare the bejesus out of anybody that encounters them for the first time. It's kind of laughable. You can tell any number of people about these entities or things, but until they run into them face to face, I find they have very little to talk about. It's much more interesting to ask someone in and let them work on their own versions of their story. Needless to say, the conversation livens.
+“Dear Art, I live in a haunted house. Would find it tough to live anywhere else. I don't bother them; they don't bother me. It's kind of like having roommates. The worst thing about them is they scare the bejesus out of anybody that encounters them for the first time. It's kind of laughable. You can tell any number of people about these entities or things, but until they run into them face to face, I find they have very little to talk about. It's much more interesting to ask someone in and let them work on their own versions of their story. Needless to say, the conversation livens.
 
-Cold spots are entities. As I understand it, they take the energy at hand, heat, light, EMF, and use it to create themselves or whatever. And that is the drawing that creates the coldness. Some of the other effects that people perceive, I've been told, that basically fear is a rush of energy, and can move things to other levels, not always desirable. Some entities feed upon those fears like an addiction, taking more and more. Draw your own conclusions, Mike in Sioux Falls, South Dakota.
+Cold spots are entities. As I understand it, they take the energy at hand, heat, light, EMF, and use it to create themselves or whatever. And that is the drawing that creates the coldness. Some of the other effects that people perceive, I've been told, that basically fear is a rush of energy, and can move things to other levels, not always desirable. Some entities feed upon those fears like an addiction, taking more and more. Draw your own conclusions, Mike in Sioux Falls, South Dakota.”
 
 Wildcard line, you're on the air. Hello.
 
 [02:46:28] Caller 38 (Ruthie):  
-Oh, good morning, Mr. Hart.
+Oh, good morning, Mr. Art.
 
 [02:46:30] Art Bell:  
 Hello.
