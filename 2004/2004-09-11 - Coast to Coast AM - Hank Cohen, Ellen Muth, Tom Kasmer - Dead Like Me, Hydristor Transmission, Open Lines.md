@@ -712,10 +712,10 @@ Well, it's you know it's I'm
 Glad I'm glad your dad won that fight.
 
 [00:40:51] Art Bell:  
-Yeah, I
+Yeah.
 
 [00:40:52] Ellen Muth:  
-Know. Me too.
+I know. Me too.
 
 [00:40:53] Art Bell:  
 It seems to me like this show just I don't know. It's special. It's magic, and it's so different. And those are the shows in television, I guess, that really do take off. I'm remembering All in the Family, for example, and a whole lot of shows that you know reached out and were just sort of dangerous on the edge. But they're the ones that made it, and that's what Death Like, Dead Like Me is doing. It's right out there on the very edge.
