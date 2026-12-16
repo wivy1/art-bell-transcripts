@@ -1540,7 +1540,7 @@ Actually, they did. They threw equipment. There was
 I know I got that video. It went horizontal to the ground and out of the picture, and it never went up in the air. And the guy says, " What's that proof of centrifugal force?" I've got that. I got all seven NASA video shots. All seven Apollo runs.
 
 [01:46:55] Richard C. Hoagland:  
-It sounds to me like you wished you'd been the director standing behind Ensignell in Houston, telling the astronauts what they should do to prove to you they were on the moon.
+It sounds to me like you wished you'd been the director standing behind Ed Fendell in Houston, telling the astronauts what they should do to prove to you they were on the moon.
 
 [01:47:04] James Collier:  
 Hey, listen, I asked a kid in grade school. I said, " What would you do?" He said, " I'd throw a ball in the air and put a video camera on it." They never did it. All right.
@@ -2883,7 +2883,7 @@ Well, in terms of specifics, when I was with Walter, one of the things I did was
 Right.
 
 [03:24:15] Richard C. Hoagland:  
-And I convinced him that we could actually see the spacecraft with this electronic camera that my friend Alan Heinicke had put in this observatory at that time, state of the art. We could see the spacecraft, the Apollo spacecraft, in orbit. We were able to follow the S-IVB and the Command Service Module and see the urine dumps as bright sparklies of sunlight about three quarters of the way to the moon from the Earth with this observatory,
+And I convinced him that we could actually see the spacecraft with this electronic camera that my friend Allen Hynek had put in this observatory at that time, state of the art. We could see the spacecraft, the Apollo spacecraft, in orbit. We were able to follow the S-IVB and the Command Service Module and see the urine dumps as bright sparklies of sunlight about three quarters of the way to the moon from the Earth with this observatory,
 
 [03:24:48] Art Bell:  
 Guys. Time's up. Time, time, time.
