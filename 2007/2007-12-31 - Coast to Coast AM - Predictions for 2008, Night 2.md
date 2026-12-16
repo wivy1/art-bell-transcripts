@@ -397,7 +397,7 @@ Well, I don't you know I don't know that it was disembodied. Maybe it was just s
 Well, that's disembodied.
 
 [00:20:12] Caller 6 (Debbie):  
-Well, non-local.
+Well, I suppose non-local.
 
 [00:20:14] Art Bell:  
 Well, yeah, yeah, and it could be that. Well, I hope it's for I don't know something really bad-MS, cancer, one of the biggies, Alzheimer's, something like that. Debbie, thank you very much for the call and the prediction. We will continue with more predictions after the top of the hour news. Always somewhat depressing to listen to the national and international news. Nevertheless, here it comes. I'm Art Bell. Here I am. Well, if you didn't get a full dose of the headlines at bottom of the hour, you'll get a full five minutes of news at the top. We were talking last night about why news and, in fact, the predictions we do are so negative, and it's just the nature of things, I guess. But it's actually, I think, worth doing an entire program on one day, and so I will do that. We will actually do a show on why negativity sells and positive stuff doesn't. Great curiosity about that.
@@ -1727,7 +1727,7 @@ I know. I know.
 How do you think she's going to do in Iowa? And then.
 
 [01:32:34] Caller 38 (Kelly):  
-Well, she's with it with the governors, and she.
+Well, she's with the governor, isn't she?
 
 [01:32:38] Art Bell:  
 It's very, it's almost a dead heat right now. I think.
