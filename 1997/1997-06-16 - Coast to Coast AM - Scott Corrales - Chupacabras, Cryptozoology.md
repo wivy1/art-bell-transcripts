@@ -2079,7 +2079,13 @@ All right, I will ask him, but Richard will have comments about Egypt tomorrow.
 Good. Okay. Have you used your? Have you been out using your scope lately?
 
 [02:45:11] Art Bell:  
-My scope. No telescope. Oh, telescope. Yes, I've got to say telescopes. I'm sorry. Not last week or two. I've also used my telescope for terrestrial stuff, and it's really cool. Boy, the moon is really glorious right now. Is it good time to look?
+My scope. No telescope. Oh, telescope. Yes, I've got to say telescopes. I'm sorry. Not last week or two. I've also used my telescope for terrestrial stuff, and it's really cool.
+
+[02:45:25] Caller 25 (Steve):  
+Boy, the moon is really glorious right now.
+
+[02:45:28] Art Bell:  
+Is it good time to look?
 
 [02:45:29] Caller 25 (Steve):  
 Yeah, we're time to look.
