@@ -41,7 +41,7 @@ Well, one such asteroid that has been identified as having an Earth-crossing orb
 
 In August of nineteen eight months from now, this asteroid will be the closest to Earth that it has been for a long time, about four million miles away. And at that time, the Clementine spacecraft is supposed to rendezvous and study the asteroid, which is especially interesting because it varies in brightness every five hours. It must be some angular piece of something that is tumbling and reflects the sunlight in different ways in a five-hour period.
 
-Well, this past week, a source close to the NASA space program and the astronaut training program said, and this is a quote: I can tell you right now there are structures on the moon and mining on the moon. Unquote.
+Well, this past week, a source close to the NASA space program and the astronaut training program said, and this is a quote: "I can tell you right now there are structures on the moon and mining on the moon." Unquote.
 
 There is no more elaboration or detail beyond that sentence, and I have heard allusions like this before.
 
