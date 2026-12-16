@@ -2477,4 +2477,4 @@ I don't.
 I'll let you go. You have a good night.
 
 [02:35:03] Art Bell:  
-All right, I'm going. Bye bye now. All right, well that's man. Where did that program go? Midnight in the Desert. That's the name of it. Where did it go? We'll be back tomorrow night. Tomorrow night is Bigfoot. I'll go that far. We'll tell you it's all about Bigfoot. One you're not going to want to miss. As Midnight in the Desert takes over, listener by listener by listener by listener. Good night.
+All right, I'm going. Bye bye now. All right, well, that's it. Man, where did that program go? Midnight in the Desert. That's the name of it. Where did it go? We'll be back tomorrow night. Tomorrow night is Bigfoot. I'll go that far. We'll tell you it's all about Bigfoot. One you're not going to want to miss. As Midnight in the Desert takes over, listener by listener by listener by listener. Good night.
