@@ -319,10 +319,7 @@ And it looked straight at me with yellow eyes.
 Yellow eyes.
 
 [00:28:56] Caller 6 (Candy):  
-And
-
-[00:28:58] Art Bell:  
-Red with yellow eyes.
+And red with yellow eyes.
 
 [00:29:00] Caller 6 (Candy):  
 Yes, it was. It was the most unbelievable, undescribable being. And I'm shaking right now, but I
