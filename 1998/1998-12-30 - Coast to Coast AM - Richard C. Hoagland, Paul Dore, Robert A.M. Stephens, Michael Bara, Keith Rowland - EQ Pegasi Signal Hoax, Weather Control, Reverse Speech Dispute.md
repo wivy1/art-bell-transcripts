@@ -1394,7 +1394,7 @@ Oh,
 My guess is.
 
 [01:00:36] Art Bell:  
-Well, I can assure you that would not be Richard Hoagland. There's no question about it. Believe me, gaming on the internet, Richard.
+Well, I can assure you that would not be Richard Hoagland. There's no question about it. Believe me, Richard does not do gaming on the internet.
 
 [01:00:48] Paul Dore:  
 The only problem I've got is the person that did the hoax. If you look at their other stuff, it's they haven't got the know-how and the storytelling ability that Richard's got.
