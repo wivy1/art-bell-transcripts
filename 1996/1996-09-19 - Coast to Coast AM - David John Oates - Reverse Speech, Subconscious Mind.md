@@ -190,7 +190,7 @@ You will get the truth in reverse. Like this example on the the example I'm abou
 [00:15:29] Art Bell:  
 All right, fine. Fire away. By all means.
 
-[00:15:32] Bob Dole:  
+[00:15:32] Bob Dole (recording):  
 You do not lay claim to the office you hold. It lays claim to you. Your obligation is to bring to it the gifts you can of labor and honesty, and then to depart with grace.
 
 [00:15:44] David John Oates:  
@@ -286,7 +286,7 @@ Okay, I've got it going now. I just had a little glitch.
 [00:19:27] Art Bell:  
 All right. It's
 
-[00:19:28] Neil Armstrong:  
+[00:19:28] Neil Armstrong (recording):  
 That's one small step for man, one giant leap for mankind.
 
 [00:19:38] David John Oates:  
@@ -340,7 +340,7 @@ Back to my most fascinating guest, David John Oates believes reverse speech is i
 [00:24:29] David John Oates:  
 Sure. Here it is forward, coming up. Now.
 
-[00:24:40] Neil Armstrong:  
+[00:24:40] Neil Armstrong (recording):  
 That's one small step for man, one giant leap for mankind.
 
 [00:24:44] David John Oates:  
@@ -907,7 +907,7 @@ All right, what have you got in good celebrities?
 [00:56:54] David John Oates:  
 Oh, goodly, I got some great ones. Let's go to let's go to Whoopi Goldberg first. Here she is. I'm just going to cue this one. Here she is talking about her latest movie, and she's asked why. Anyway, so let's so let's play. This is just coming online now. Yeah, I tend not to get into celebrities and politicians all that much, quite frankly, because most of my work is spent in my practice, and I normally have the TV going in the background. And if some interesting sound clip comes on, I whack it on. So here's Whoopi Goldberg. How much fun was this film then to do?
 
-[00:57:35] Whoopi Goldberg:  
+[00:57:35] Whoopi Goldberg (recording):  
 Well, it was it was a lot of fun, you know, because I got to play with all these guys.
 
 [00:57:41] David John Oates:  
@@ -1120,7 +1120,7 @@ All right.
 [01:11:05] David John Oates:  
 Example.
 
-[01:11:07] Bill Clinton:  
+[01:11:07] Bill Clinton (recording):  
 There are a lot of people in West Virginia who embody the America I want to see. Dorothy Slack, 82 years old, who's given 1,300 thirteen hundred hours to the Ronald McDonald House.
 
 [01:11:18] David John Oates:  
