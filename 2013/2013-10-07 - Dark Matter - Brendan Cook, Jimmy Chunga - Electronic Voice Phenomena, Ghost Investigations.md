@@ -1797,10 +1797,10 @@ Not yet, but I've been close.
 It was, you know, when we were at that that private home, when we got, you know, audible EVP of, of, you know, something speaking Latin and throwing things at us. That was the only time in, you know, since 1999 where Brendan has actually come to me and said, " Look, I can't. We got to get out of here. I can't do this."
 
 [02:06:21] Brendan Cook:  
-I did. I mean, I forced everybody to leave. I
+I did. I mean, I forced everybody to leave. I mean-
 
 [02:06:25] Jimmy Chunga:  
-Mean, yeah, I didn't. I didn't want to go. I, you know, I thought we, we, you know, Brendan and I had a little discussion. I thought we could handle it, and you know, he was absolutely insistent that we not stay. So
+Yeah, I didn't. I didn't want to go. I, you know, I thought we, we, you know, Brendan and I had a little discussion. I thought we could handle it, and you know, he was absolutely insistent that we not stay. So
 
 [02:06:35] Art Bell:  
 Barbara, Barbara had a much more much more optimistic a view of of all of this. She tried to sort of temper everything, even when some of the worst things were said,
