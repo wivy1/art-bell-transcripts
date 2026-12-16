@@ -1028,7 +1028,7 @@ Twenty four ninety.
 Ninety. Two four nine zero.
 
 [01:53:06] Art Bell:  
-Twenty four ninety
+$24.90
 
 [01:53:07] Whitley Strieber:  
 $24.90. And they accept Visa and Mastercard.
@@ -1745,4 +1745,4 @@ Whitley, take care.
 You too.
 
 [03:30:34] Art Bell:  
-All right, that's Whitley Strieber, and the tape that we were just referring to is called the tape, Pure Balance, and you need to know that is what you need to ask for. Now, the offer obviously is good tonight, good today, good this weekend because I'm going to ensure this tape is heard over the weekend as well when we do our normal replays. The offer will be whenever it is heard, but this has never been offered to the public before. And if I could rename it, I'd call it Pure Dynamite. It's $24.90, twenty-four ninety, and Whitley will autograph it for you personally. And handling, by the way, 1-800-350-4639. You can call right now. 1-800-350-4639, or there will be human beings to take your order. It's your one opportunity to get this never before released, probably never again. 1-800-35-. What a night from the high desert. I'm Art Bell. Good night.
+All right, that's Whitley Strieber, and the tape that we were just referring to is called the tape, Pure Balance, and you need to know that is what you need to ask for. Now, the offer obviously is good tonight, good today, good this weekend because I'm going to ensure this tape is heard over the weekend as well when we do our normal replays. The offer will be whenever it is heard, but this has never been offered to the public before. And if I could rename it, I'd call it Pure Dynamite. It's $24.90, $24.90, and Whitley will autograph it for you personally. And handling, by the way, 1-800-350-4639. You can call right now. 1-800-350-4639, or there will be human beings to take your order. It's your one opportunity to get this never before released, probably never again. 1-800-35-. What a night from the high desert. I'm Art Bell. Good night.
