@@ -56,7 +56,7 @@ Okay, let's give it a try.
 [00:14:24] EVP recording:  
 Help! I'm in here.
 
-[00:14:27] Barry:  
+[00:14:27] Barry (recording):  
 Is anybody in here?
 
 [00:14:32] EVP recording:  
@@ -74,7 +74,7 @@ Help! I'm in here. Yeah, help! I'm in here. Sure enough, I hate to do this becau
 [00:14:55] EVP recording:  
 Help! I'm in here.
 
-[00:15:00] Barry:  
+[00:15:00] Barry (recording):  
 Is anybody in here?
 
 [00:15:04] EVP recording:  
@@ -125,7 +125,7 @@ You know, he pointed up at the tower, and directly after that, you'll hear this 
 [00:17:41] Art Bell:  
 My eleventh year, really? Okay.
 
-[00:17:43] Brendan Cook:  
+[00:17:43] Brendan Cook (recording):  
 You got to think right here is where they brought those two bodies down from up there.
 
 [00:17:48] EVP recording:  
@@ -152,13 +152,13 @@ This was also done in the prison and this was recorded by Brendan. Him and Barry
 [00:19:18] Art Bell:  
 Let's let everybody decide. Here we go.
 
-[00:19:20] Brendan Cook:  
+[00:19:20] Brendan Cook (recording):  
 I'm going to go see if the cell door is open.
 
 [00:19:27] Barry:  
 Yeah,
 
-[00:19:28] Brendan Cook:  
+[00:19:28] Brendan Cook (recording):  
 Let's see if the cell door is open.
 
 [00:19:41] EVP recording:  
@@ -463,7 +463,7 @@ All right, this next one, we were investigating Gold Hill Hotel up around Virgin
 [00:36:24] Art Bell:  
 Help me! All right, here comes.
 
-[00:36:25] Barbara McBeath:  
+[00:36:25] Barbara McBeath (recording):  
 Is there someone here? Will you make your presence known to us?
 
 [00:36:45] EVP recording:  
@@ -496,10 +496,10 @@ This one, you will hear Barry talking to Roger, and Barry is kind of harassing R
 [00:38:07] Art Bell:  
 Kill them both. Okay, here we go.
 
-[00:38:11] Barry:  
+[00:38:11] Barry (recording):  
 I think you've seen that movie at the LDS Temple.
 
-[00:38:27] Roger:  
+[00:38:27] Roger (recording):  
 They do have some good shows there.
 
 [00:38:30] EVP recording:  
@@ -520,10 +520,10 @@ Yes.
 [00:38:47] Art Bell:  
 So let's see what number five does now. That's still there.
 
-[00:38:50] Barry:  
+[00:38:50] Barry (recording):  
 I think you've seen that movie at the LDS Temple.
 
-[00:38:53] Roger:  
+[00:38:53] Roger (recording):  
 They do have some good shows there.
 
 [00:38:55] EVP recording:  
@@ -550,7 +550,7 @@ We were in the living room area of this Gold Hill Lodge, and I-you can hear me s
 [00:40:14] Art Bell:  
 Oh, all right. Here we go.
 
-[00:40:16] Barbara McBeath:  
+[00:40:16] Barbara McBeath (recording):  
 If you can speak, will you speak so I can hear you?
 
 [00:40:24] EVP recording:  
@@ -751,7 +751,7 @@ This one is Brendan. You'll. This was at the mausoleum. At a mausoleum, and you'
 [00:53:02] Art Bell:  
 Yeah, cold. Here we go.
 
-[00:53:07] Brendan Cook:  
+[00:53:07] Brendan Cook (recording):  
 Hello, is anyone here?
 
 [00:53:28] EVP recording:  
@@ -1126,10 +1126,10 @@ You're going to hear Barry and Brendan. This is still at the Rawlins prison. The
 [01:09:54] Art Bell:  
 Really? Okay, here we go.
 
-[01:09:56] Brendan Cook:  
+[01:09:56] Brendan Cook (recording):  
 Who's Roger with then? He was talking to somebody?
 
-[01:09:59] Barry:  
+[01:09:59] Barry (recording):  
 He could be talking to somebody. Have nobody with him.
 
 [01:10:03] EVP recording:  
@@ -1245,7 +1245,7 @@ This was a private residence, and you'll hear Brendan say, " I tell you what, it
 [01:19:47] Art Bell:  
 She didn't put it down. All right, here we go.
 
-[01:19:49] Brendan Cook:  
+[01:19:49] Brendan Cook (recording):  
 I tell you what, it is hot in this house.
 
 [01:19:52] EVP recording:  
@@ -1260,7 +1260,7 @@ Yes, and the difference I think that you're hearing is Brendan used a condensed 
 [01:20:49] Art Bell:  
 Ah, okay, that would explain it. But a good one. Oh, a good one.
 
-[01:20:53] Brendan Cook:  
+[01:20:53] Brendan Cook (recording):  
 I tell you what, it is hot in this house.
 
 [01:21:00] EVP recording:  
@@ -1311,7 +1311,7 @@ This was in the same. In fact, it was the same day, and Brendan recorded this in
 [01:23:13] Art Bell:  
 There was blood. Uh huh. Okay, here we go.
 
-[01:23:18] Brendan Cook:  
+[01:23:18] Brendan Cook (recording):  
 Is anyone here? Anyone want to talk to me?
 
 [01:23:21] EVP recording:  
@@ -2239,7 +2239,7 @@ All right, you're going to hear me. I'm talking about another EVP in this. You'r
 [02:18:02] Art Bell:  
 We can talk. Okay, here we go.
 
-[02:18:04] Barbara McBeath:  
+[02:18:04] Barbara McBeath (recording):  
 Now you can tell he's real draggy and quiet, and it probably hurts him to talk.
 
 [02:18:13] EVP recording:  
@@ -2260,7 +2260,7 @@ I thought so, but my husband Roger didn't.
 [02:18:42] Art Bell:  
 I would imagine not. I'm with Roger all the way. One more time. That was freaky.
 
-[02:18:47] Barbara McBeath:  
+[02:18:47] Barbara McBeath (recording):  
 Now you can tell he's real draggy and quiet, and it probably hurts him to talk.
 
 [02:18:56] EVP recording:  
@@ -2386,7 +2386,7 @@ Or there was several of them that had the same voice, but anyway, you're going t
 [02:25:05] Art Bell:  
 Oh, so okay, here we go.
 
-[02:25:08] Roger:  
+[02:25:08] Roger (recording):  
 Company A, real proud.
 
 [02:25:09] EVP recording:  
@@ -2395,7 +2395,7 @@ Company A.
 [02:25:12] Art Bell:  
 Wow. Wow, that's a real wow. So, and also very clear. So, this is a military man, very very proud of Company A. One more time.
 
-[02:25:26] Roger:  
+[02:25:26] Roger (recording):  
 Company A, real proud.
 
 [02:25:31] EVP recording:  
@@ -2404,7 +2404,7 @@ Company A.
 [02:25:31] Art Bell:  
 From the other side, that's actually one of the best ones I've ever heard, and you can hear in this military man's voice that he's very, very proud of the fact that he's Company A. One last time.
 
-[02:25:46] Roger:  
+[02:25:46] Roger (recording):  
 Company A, real proud.
 
 [02:25:48] EVP recording:  
