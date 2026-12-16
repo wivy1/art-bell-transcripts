@@ -1958,10 +1958,10 @@ Big deal. Let me try listening for it that way.
 About every cemetery in northern Utah.
 
 [02:07:45] Art Bell:  
-You know, it's funny. If I try and listen for one thing, I hear it, and then if I try and listen for
+You know, it's funny. If I try and listen for one thing, I hear it, and then if I try and listen for something else,
 
 [02:07:54] Barbara McBeath:  
-Something else, you hear that too.
+You hear that too.
 
 [02:07:55] Art Bell:  
 I hear. I also hear that. Yes, I do. Yes, I do. And so, I guess we can all have disputes about what it is being said at times, although some of them are so damn clear you can't.
