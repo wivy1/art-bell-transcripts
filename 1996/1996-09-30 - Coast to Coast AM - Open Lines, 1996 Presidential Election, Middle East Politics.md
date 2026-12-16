@@ -1336,7 +1336,7 @@ And they keep on going; they'll go all the way out into space. And I just wanted
 Well, RF. Thank you. RF energy also goes on and on and on. If you pick a frequency which is not absorbed or reflected by the ionosphere, now 200 meters or the broadcast band, AM broadcast band is reflected largely by the ionosphere and comes back to Earth largely. Now, FM radio, for example, is at a high enough frequency that it is not reflected by the ionosphere, 99% of the time or more, and it just goes sailing out into space and keeps on going. So I'm on a lot of FM stations as well, and presumably the signal is going on out there. Has been now for years. I'm still blown by this soulcatcher thing. Can you imagine that? One person downloaded to another. That's getting pretty close to godlike, isn't it? West of the Rockies, you're on the air. Good morning.
 
 [01:38:47] Caller 22 (Andy):  
-Hello, this is Andy in Cracow, Missouri, listening to 1190 KX.
+Hello, this is Andy in Krakow, Missouri, listening to 1190 KX.
 
 [01:38:50] Art Bell:  
 Yes, Andy.
@@ -1980,7 +1980,7 @@ I'm actually east of the Rockies.
 No, you can't be east of the Rockies on this line.
 
 [02:12:35] Caller 31 (Ivan):  
-I'm calling from. I'm listening to your station on 77 KLB.
+I'm calling from. I'm listening to your station on 77 KOB.
 
 [02:12:39] Art Bell:  
 Well, there is to the Rockies, but where are you?
