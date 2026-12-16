@@ -1480,7 +1480,7 @@ So
 I don't know.
 
 [01:56:07] Jennifer Ouellette:  
-You love your car.
+Do you love your car?
 
 [01:56:09] Art Bell:  
 I didn't. No, I don't. Cars are useful. I don't.
