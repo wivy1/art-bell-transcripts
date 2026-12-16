@@ -2044,85 +2044,85 @@ Keep up the good work.
 [03:14:52] Art Bell:  
 Take care. All right. Without a lot of time, West of the Rockies, you're on the air. Hi.
 
-[03:14:57] Caller 21 (Lady of Kenai):  
+[03:14:57] Caller 21 (Lady of Knik):  
 Art, you got only eight minutes more until you close out.
 
 [03:14:59] Art Bell:  
 Yep.
 
-[03:14:59] Caller 21 (Lady of Kenai):  
-This is Lady of Kenai. That day you came into Anchorage was that the day that we had all that thunder and lightning stuff happening down here?
+[03:14:59] Caller 21 (Lady of Knik):  
+This is Lady of Knik. That day you came into Anchorage was that the day that we had all that thunder and lightning stuff happening down here?
 
 [03:15:09] Art Bell:  
 Where are you again?
 
-[03:15:10] Caller 21 (Lady of Kenai):  
-Kenai, Alaska.
+[03:15:10] Caller 21 (Lady of Knik):  
+Knik, Alaska.
 
 [03:15:11] Art Bell:  
-Kenai, Alaska. When I came into Anchorage, it was beautiful, beautiful weather for the Inside Passage for the glaciers and all the rest of it. But when we got to Anchorage, it was pouring. It was. I was going to go up in a Black Hawk.
+Knik, Alaska. When I came into Anchorage, it was beautiful, beautiful weather for the Inside Passage for the glaciers and all the rest of it. But when we got to Anchorage, it was pouring. It was. I was going to go up in a Black Hawk.
 
-[03:15:27] Caller 21 (Lady of Kenai):  
+[03:15:27] Caller 21 (Lady of Knik):  
 You remember that thunder and lightning?
 
 [03:15:29] Art Bell:  
 Yeah.
 
-[03:15:29] Caller 21 (Lady of Kenai):  
+[03:15:29] Caller 21 (Lady of Knik):  
 Well, I was sitting across Cook Inlet when I was thinking about you when you was coming in. And what's really really strange is how many people think you got listening out there across the world.
 
 [03:15:40] Art Bell:  
 Millions.
 
-[03:15:41] Caller 21 (Lady of Kenai):  
+[03:15:41] Caller 21 (Lady of Knik):  
 A million.
 
 [03:15:42] Art Bell:  
 No, no, no. I said millions, plural.
 
-[03:15:44] Caller 21 (Lady of Kenai):  
+[03:15:44] Caller 21 (Lady of Knik):  
 Millions.
 
 [03:15:45] Art Bell:  
 Yeah, they estimate ten to twelve million.
 
-[03:15:47] Caller 21 (Lady of Kenai):  
+[03:15:47] Caller 21 (Lady of Knik):  
 Well, you know what, Art? I think you're more prophetic than what you realize.
 
 [03:15:51] Art Bell:  
 Prophetic. Yeah. Did you say pathetic, pathetic, or prophetic?
 
-[03:15:55] Caller 21 (Lady of Kenai):  
+[03:15:55] Caller 21 (Lady of Knik):  
 Prophetic, back there. Yeah. Because you know why?
 
 [03:15:59] Art Bell:  
 Why?
 
-[03:15:59] Caller 21 (Lady of Kenai):  
+[03:15:59] Caller 21 (Lady of Knik):  
 He says that in them days that people are going to leave the faith and give heed to seducing spirits.
 
 [03:16:06] Art Bell:  
 Yep.
 
-[03:16:06] Caller 21 (Lady of Kenai):  
+[03:16:06] Caller 21 (Lady of Knik):  
 And he says it's going to be as it was in the times of Noah when people were laying with strange flesh. And I've heard you talk about people talking about all kinds of weird stuff going down. And you know what, Art? We're really in them days. And you know that red heifer?
 
 [03:16:20] Art Bell:  
 Yep.
 
-[03:16:21] Caller 21 (Lady of Kenai):  
+[03:16:21] Caller 21 (Lady of Knik):  
 This last Passover it was 18 months old, and this November it's going to be two years old, and they can't use it for temple worship until it's three years. That's one year from this November.
 
 [03:16:31] Art Bell:  
 That'd be about the right timing, wouldn't it?
 
-[03:16:33] Caller 21 (Lady of Kenai):  
+[03:16:33] Caller 21 (Lady of Knik):  
 Yeah, he's at the door.
 
 [03:16:34] Art Bell:  
 All right.
 
-[03:16:35] Caller 21 (Lady of Kenai):  
+[03:16:35] Caller 21 (Lady of Knik):  
 You know what, Art? If Father Malachi was on the air, there's one thing I would ask him about you. I'd say, you know, you got all these people and stuff, and he'd say, are you hot or are you cold? Because if you're warm, he's going to spew you.
 
 [03:16:49] Art Bell:  
