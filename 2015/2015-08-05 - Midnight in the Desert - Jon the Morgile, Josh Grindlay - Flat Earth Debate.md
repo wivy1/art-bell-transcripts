@@ -1219,7 +1219,7 @@ The tilt has.
 [01:12:56] Josh Grindlay:  
 That's why we have seasons, Jon. That's why we have winter in the north.
 
-[01:13:01] Jon the Morgile:  
+[01:13:01] Josh Grindlay:  
 The reason we have seasons is because the
 
 [01:13:02] Josh Grindlay:  
