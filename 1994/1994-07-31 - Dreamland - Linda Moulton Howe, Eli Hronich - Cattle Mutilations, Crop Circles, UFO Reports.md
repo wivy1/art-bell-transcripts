@@ -151,68 +151,68 @@ And on the two that we found May 14, Dr. Altshuler's report in pathology finding
 
 But this now is Eli Hronich comparing the- from his point of view, the 11 cattle mutilations on his ranch since last year.
 
-[00:22:39] Eli Hronich:  
+[00:22:39] Eli Hronich (recording):  
 All those [unclear: bastards] were all exactly the same. They had- anus was scored out, scrotum was scored out, right eye gone, tongue gone. I mean, and no- and there's never been any blood, never been any tracks.
 
-[00:22:52] Linda Moulton Howe:  
+[00:22:52] Linda Moulton Howe (recording):  
 So, so when you
 
-[00:22:54] Linda Moulton Howe:  
+[00:22:54] Linda Moulton Howe (recording):  
 Come upon one of these animals now, after these eleven, like you said today, when you see one, you know what you're looking at. What do you say to people who argue it must be predator?
 
-[00:23:08] Eli Hronich:  
+[00:23:08] Eli Hronich (recording):  
 I don't argue with them. You know, you have to see to believe it. I guess I don't- you know, I've seen a- I've been in this business all my life. I'm 45 years old, and I know what a critter looks like when he dies from natural causes, lightning or whatever. And the first thing you see is they peck the eye out, and there's blood all over their face, and their tongue's usually hanging out, and maybe the birds might peck on it or something, but it's not cut off down at the larynx.
 
 And these incisions, especially around the scrotum and the- and the anus, I mean, it's- it's a round cut. It's not a- I would say it's not kind of jagged, but, you know, it's- it's not done by an animal.
 
-[00:23:54] Linda Moulton Howe:  
+[00:23:54] Linda Moulton Howe (recording):  
 Is it smooth?
 
-[00:23:56] Eli Hronich:  
+[00:23:56] Eli Hronich (recording):  
 It's actually smooth. This- this steer today looks just like the other ones. I'd bet a thousand dollars that it's been cut with something hot too, 'cause I looked at it. You can kind of see that seared edge.
 
-[00:24:08] Linda Moulton Howe:  
+[00:24:08] Linda Moulton Howe (recording):  
 That darkened edge.
 
-[00:24:10] Eli Hronich:  
+[00:24:10] Eli Hronich (recording):  
 Yeah.
 
-[00:24:10] Linda Moulton Howe:  
+[00:24:10] Linda Moulton Howe (recording):  
 Well, we must have now over 40-some animals that Dr. Altshuler has analyzed the tissue, and they range from a deer to rabbits to a cat to cows, horses. And when he sees that darkened edge on the tissue, he also feels pretty confident that he's going to see under the microscope that the hemoglobin has been cooked. So you would think that that fact alone would have some impact on people constantly trying to blame this on predators.
 
-[00:24:47] Eli Hronich:  
+[00:24:47] Eli Hronich (recording):  
 Well, you know, I've had friends that had it twenty years ago, and, and they raised quite a stink about it, and the state hired some investigator, and- and after all this, that's what they came up with, is that it was a predator.
 
-[00:25:01] Linda Moulton Howe:  
+[00:25:01] Linda Moulton Howe (recording):  
 Why do you think that that is the conclusion when clearly they- that's not what is responsible?
 
-[00:25:08] Eli Hronich:  
+[00:25:08] Eli Hronich (recording):  
 I don't know. It almost seems like they're trying to not admit the truth. That's what it feels like to me. I mean, somebody, somebody in our government somewhere knows what's going on. I mean, there's been too much of it. It's been too long a time, and somebody knows what's going on, and they just keep kind of brushing it off or trying not to stir public opinion up or whatever.
 
 But, you know, I don't say that I know what it is, but I damn sure know it's not a predator. You know, it's very obvious that somebody or something is working on these animals, and I, I really feel like they're doing it somewhere else because it's just so, so clean of a deal. If you find one right away, like the next morning before the cattle and stuff stomp around it, there's never no tracks. The animals are clean. It's just, it's almost like they work on them somewhere else and just drop them back in the pasture.
 
-[00:26:05] Linda Moulton Howe:  
+[00:26:05] Linda Moulton Howe (recording):  
 Right. And what's puzzling also is, why does anyone or anything bother to return their animals?
 
-[00:26:11] Eli Hronich:  
+[00:26:11] Eli Hronich (recording):  
 That's right. And these birds, like these birds down here on this one, just sitting on him and just- but they haven't worked on this animal at all.
 
-[00:26:20] Linda Moulton Howe:  
+[00:26:20] Linda Moulton Howe (recording):  
 Right.
 
-[00:26:21] Eli Hronich:  
+[00:26:21] Eli Hronich (recording):  
 They just sit there and walk around on it, get on the ground and look at it and stuff. But they don't really. A natural death, we, we had a lightning-killed one here a couple days ago, and shoot, the bears and birds already eat him up.
 
-[00:26:35] Linda Moulton Howe:  
+[00:26:35] Linda Moulton Howe (recording):  
 Right, in other words, they're much more aggressive.
 
-[00:26:37] Eli Hronich:  
+[00:26:37] Eli Hronich (recording):  
 Yeah, yeah.
 
-[00:26:37] Linda Moulton Howe:  
+[00:26:37] Linda Moulton Howe (recording):  
 So there's even unusual predator reaction to this mutilation today.
 
-[00:26:44] Eli Hronich:  
+[00:26:44] Eli Hronich (recording):  
 Yeah, the first one I had last year, the very first one I found, the bones and hide are still just- you know, it just kind of decayed and mummified. The predators never did do nothing with it.
 
 [00:26:56] Linda Moulton Howe:  
