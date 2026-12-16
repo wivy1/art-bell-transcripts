@@ -2044,7 +2044,7 @@ Okay. Now this one, I was in the basement, and you're going to hear me say, " Is
 Was blood. Okay. Great. Here we go.
 
 [01:57:19] Brendan Cook (recording):  
-Anyone here? Do they want to talk to me?
+Anyone here? Do you want to talk to me?
 
 [01:57:28] Art Bell:  
 No question about that. Here it is again, very quickly.
