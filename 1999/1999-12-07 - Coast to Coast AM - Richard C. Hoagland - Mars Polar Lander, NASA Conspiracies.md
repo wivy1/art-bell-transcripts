@@ -1676,7 +1676,7 @@ What was the date?
 July twentieth of nineteen forty-five.
 
 [02:06:35] Caller 5:  
-Okay. Now here's what I just want to read this real quick. All right, he won the Nobel Prize for that. Right. And as as later it says, he later resigned his master because of disagreements with the fellows. There had been a bitter dispute in the college ever since a group of young fellows, returning after the war, voted many of the old fellows out of the college offices. This also happened with another Nobel Prize winner, Neville Not, Sir Neville Not. Do you know anything about that? Who these people were that caused caused him to resign?
+Okay. Now here's what I just want to read this real quick. All right, he won the Nobel Prize for that. Right. And as as later it says, he later resigned his master because of disagreements with the fellows. There had been a bitter dispute in the college ever since a group of young fellows, returning after the war, voted many of the old fellows out of the college offices. This also happened with another Nobel Prize winner, Nevill Mott, Sir Nevill Mott. Do you know anything about that? Who these people were that caused caused him to resign?
 
 [02:07:10] Richard C. Hoagland:  
 Not specifically, but this is a pattern where you know young blood takes over old blood. I mean that's not unusual. All be unusual is if there were any interesting political overtones. Was was Chadwick you know holding a particular position? That was shall we? I mean there were a lot of Germans who were infiltrated in British society before, during, and after World War II, who actually championed the Nazi cause?
