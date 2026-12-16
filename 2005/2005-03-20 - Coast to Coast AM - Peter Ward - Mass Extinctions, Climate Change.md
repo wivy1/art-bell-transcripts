@@ -1290,10 +1290,10 @@ And they finally said we're going to get less flak over killing a lot of Arctic 
 Let me be fair here. I'm not sure that we killed very much Arctic wildlife with the Prudhoe Bay adventure, in fact, actually the the evidence is somewhat to the contrary. Unless that's all oil company hoo-ha, but I mean, you hear about the caribou mating near the warm, you know, pipeline and all the rest of this stuff. That the pipeline never hurt the hair on the head of anything.
 
 [01:31:47] Peter Ward:  
-Well, you do hear about the twenty million extra caribou, and I've seen all that wonderful propaganda. Is that
+Well, you do hear about the twenty million extra caribou, and I've seen all that wonderful propaganda.
 
 [01:31:53] Art Bell:  
-What it is, propaganda?
+Is that what it is, propaganda?
 
 [01:31:54] Peter Ward:  
 Well, again, the people I talk to up there say that near the pipeline, an awful lot of of what has happened to that landscape is is frightening compared to what it used to be, its native state. And I guess it's really, do you appreciate wildlife and local ecosystems, or do you appreciate it when we go in and use them to our advantage, and I...
