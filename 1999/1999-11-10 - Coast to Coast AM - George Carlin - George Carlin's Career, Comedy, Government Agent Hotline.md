@@ -2075,13 +2075,13 @@ Well, how are we talking about that stuff?
 Yeah, I know, but he doesn't. You know, he he's he's kind of has to be kind of cute. How is your breath?
 
 [02:07:35] Art Bell:  
-That's true. That's true. He's on radio, and you know, he got in a lot of trouble. I mean, a lot of stations he was on got fined, and he went through hell.
+That's true. That's true. He's on radio, and you know, he got in a lot of trouble. I mean, a lot of stations he was on got fined, and he went through hell. Kind of like you.
 
 [02:07:42] George Carlin:  
-Well, kind of like you. My case was the one that established that. Those seven dirty words became a Supreme Court case because a radio station played my record on the air in 1973, and in 78, the Supreme Court decided five to four these words were indecent when played on the radio. Did
+Well, my case was the one that established that. Those seven dirty words became a Supreme Court case because a radio station played my record on the air in 1973, and in 78, the Supreme Court decided five to four these words were indecent when played on the radio.
 
 [02:08:00] Art Bell:  
-The radio station keep its license?
+Did the radio station keep its license?
 
 [02:08:02] George Carlin:  
 It was yes, it did. It did. It was WBAI. It was not a commercial station. It was a listener supported station.
