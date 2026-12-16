@@ -902,7 +902,7 @@ Oh yes, it's a it's something that's like like she said the tribes don't talk ab
 So yeah, it's very very widespread. I know another. I think Central American name. I can't remember exactly which country, but it's known as the lobizón is another is another term, and it's quite widespread. All right, all over North and South America.
 
 [01:37:30] Art Bell:  
-In New Zealand says, " Art, no, that's a wrong one. Gary in Czechoslovakia, my goodness, he says, ' I'm Hopi on my father's side. The spirit world is not paranormal. It is simple reality. It is the norm that, for some reason, modern people simply cannot understand.' I've been close to the spirits my whole life. It's just real."
+In New Zealand says, "Art, no, that's a wrong one." Gary in Czechoslovakia, my goodness, he says, "I'm Hopi on my father's side. The spirit world is not paranormal. It is simple reality. It is the norm that, for some reason, modern people simply cannot understand. I've been close to the spirits my whole life. It's just real."
 
 [01:37:59] Linda S. Godfrey:  
 I don't disagree with that. You know, I'm. I mean, whether you take it from a certain religious view or from the many physicists that are coming up with actual plausible scientific explanations for the idea of other worlds. It's just not the everyday reality we perceive with our five senses.
