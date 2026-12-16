@@ -692,7 +692,7 @@ I agree more.
 [00:58:31] Art Bell:  
 And I do. I agree too. I mean, it is a nonsensical policy. There's no question about it, Jordan.
 
-We are again at the top of the hour, so we've got a pause here. All right, pause we shall. If you must leave us at this hour, I'm sorry. There is one more hour to go, but it will not be carried by all stations. Hopefully, KWHN, which just picked up the show, will indeed begin carrying the third hour soon. Just wanted to mention that, and we'll be right back in all other time zones. Is the CBC Radio Network.
+We are again at the top of the hour, so we've got a pause here. All right, pause we shall. If you must leave us at this hour, I'm sorry. There is one more hour to go, but it will not be carried by all stations. Hopefully, KDWN, which just picked up the show, will indeed begin carrying the third hour soon. Just wanted to mention that, and we'll be right back in all other time zones. Is the CBC Radio Network.
 
 Back now to Jordan Maxwell. Are you there, Jordan?
 
