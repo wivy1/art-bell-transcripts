@@ -109,7 +109,13 @@ All right, Willie. If it were in mass production, for you know all across Americ
 Well, it varies. Here's an article that I was reading, and the question was, "What will this do to the price of biodiesel?" And said, "Based on DTN's Alternative Fuels Index, the average price of number two diesel in mid October was $1.53 a gallon. The price of B20, which is a blend of 20% biodiesel and 80% regular diesel, was $1.72 a gallon. Now, the tax incentive could lower the price of B20 to be approximately the same price as diesel, based on these numbers, to about $1.52 a gallon."
 
 [00:17:49] Art Bell:  
-All right, this would obviously help the farmers across America who would grow our fuel. It would help our air. It would help everything involved. It would help our dependence on foreign oil. This is, you know, it's pretty big stuff, Willie. It is pretty big stuff. So, how to? What do you have to do to get this rolling?
+All right, this would obviously help the farmers across America who would grow our fuel. It would help our air. It would help everything involved. It would help our dependence on foreign oil. This is, you know, it's pretty big stuff, Willie.
+
+[00:18:03] Willie Nelson:  
+It is.
+
+[00:18:03] Art Bell:  
+Pretty big stuff. So, how to? What do you have to do to get this rolling?
 
 [00:18:08] Willie Nelson:  
 Well, talk about it. You know, I'm doing. You know, I'm listening to you on XM Radio now, and a friend of mine, Bill Mack, has a show on XM Radio on channel I think it's 171, and every Wednesday I've been having an hour show where I talk to truckers who call in, and we've been talking about biodiesel, and I've been getting their opinions and telling where they can find it. So far, I have had no complaints. Every trucker who's used it said he gets better gas mileage, it burns cleaner, and it's the future, and it's going to. A little talking about it. The demand will have to get there before we get the supply.
