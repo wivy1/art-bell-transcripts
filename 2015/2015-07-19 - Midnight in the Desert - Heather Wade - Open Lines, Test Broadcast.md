@@ -288,25 +288,25 @@ It's more cool to watch it and look at it than eat it.
 [00:31:50] Leo Ashcraft:  
 The new movie Selfless, released this month, is a provocative psychological science fiction thriller. An extremely wealthy man dying from cancer undergoes a radical medical procedure that transfers his consciousness into the body of a healthy young man.
 
-[00:32:04] Unknown Speaker 4:  
+[00:32:04] Matthew Goode (film clip, as Albright):  
 It will take a few days, but it gets easier.
 
-[00:32:08] Unknown Speaker 5:  
+[00:32:08] Ryan Reynolds (film clip, as young Damian):  
 Has a new body smell.
 
-[00:32:14] Unknown Speaker 4:  
+[00:32:14] Matthew Goode (film clip, as Albright):  
 Death has some side effects.
 
 [00:32:14] Leo Ashcraft:  
 Consciousness has been defined as individual awareness of your unique thoughts, memories, feelings, sensations, and environment, your own unique consciousness lives in a series of brain cells or neurons, which, when fired in certain patterns, cause you to recall memories and emotions, even smells and sounds. A study conducted at UCLA by lead researcher Martin Monti used MRI scans to study how the flow of information in the brains of 12 healthy volunteers changed as they lost consciousness under anesthesia with propofol. They concluded that consciousness does not live in a particular place in the brain, but rather arises from the mode in which billions of neurons communicate with one another. So, will it ever be possible to accurately map an individual's intricate and totally unique consciousness and upload it into another mind? According to AsapSCIENCE, the short answer is yes. It will become possible one day. Scientists continue to research this field and have begun to locate the true storage location of consciousness within our brain. This is Dark Matter News.
 
-[00:33:22] Unknown Speaker 6:  
+[00:33:22] Unknown Speaker 4:  
 In the early hours after the tsunami, it was ham radio that was on the air, saving lives. Florida was ripped by hurricane. The hams were there in the critical moments after the attack of 9/11. It was the hams who coordinated emergency messages. Disaster strikes. The hams are ready. Ham radio works when other communications don't. Learn how you can become a ham radio operator. Call the ARRL, the National Association for Amateur Radio, 1-800-326-3942.
 
 [00:33:54] Leo Ashcraft:  
 Researchers have discovered the world's oldest fossilized sperm. According to the new study, the cells date back some 50 million years. The sperm fragments were found and trapped in the wall of the fossilized worm cocoon in Antarctica. Sperm cells are rarely found in fossil record as they tend to be short lived and have delicate structures that don't fossilize well. The research team from Sweden, Italy, and Argentina used a scanning electron microscope to look at the specimen's surface, which revealed the presence of the sperm cell fragments from a 50 million year old Clitellata. Researchers suggest that the sperm fragments are similar to that of a group of leech-like worms found on the shells of modern crayfish in the northern hemisphere, where they feed on dead organic matter. Further studies on the cocoon could reveal a great deal of information, which has been overlooked by paleontologists who tend to focus on relatively hard structures like bones and shells. For Dark Matter News, I'm Leo Ashcraft.
 
-[00:35:22] Unknown Speaker 7:  
+[00:35:22] Unknown Speaker 5:  
 Do you find it aggravating to wait for your slow flow gravity filter to produce water? Does your system run so slow that it takes an hour or more to get less than a gallon of water? Slow flow gravity water filters often utilize inferior technology that requires four elements to produce less than a gallon of filtered water per hour. Moreover, these elements don't eliminate a broad spectrum of difficult to remove contaminants such as viruses. We have good news for you. You can upgrade your slow flow system with the power of Black Berkey purification elements. That's because they are interchangeable with most slow flow systems, and they purify water up to eight times faster. Remarkably, you could replace four of the slow flow elements with a single Black Berkey purification element and double the speed of your system. Upgrade today to Black Berkey purification elements-the fastest and most powerful gravity elements available. Call New Millennium at 888-803-4438 and ask about our specials. That's toll free 888-803-4438.
 
 [00:38:18] Ross Mitchell:  
@@ -1320,7 +1320,7 @@ Good night.
 [01:19:07] Art Bell:  
 All right. So we will be back shortly with more of whatever it is we're doing. It's sort of a test show, and we want to know how we sound. We want to know what you want us to talk about on the program, and so forth. I'm Art Bell. Midnight in the Desert underway. Finally.
 
-[01:21:22] Unknown Speaker 7:  
+[01:21:22] Unknown Speaker 5:  
 Do you find it aggravating to wait for your slow flow gravity filter to produce water? Does your system run so slow that it takes an hour or more to get less than a gallon of water? Slow flow gravity water filters often utilize inferior technology that requires four elements to produce less than a gallon of filtered water per hour. Moreover, these elements don't eliminate a broad spectrum of difficult to remove contaminant such as viruses. We have good news for you. You can upgrade your slow flow system with the power of Black Berkey purification elements. That's because they are interchangeable with most slow flow systems, and they purify water up to eight times faster. Remarkably, you could replace four of the slow flow elements with a single Black Berkey purification element and double the speed of your system. Upgrade today. The Black Berkey purification elements, the fastest and most powerful gravity elements available. Call New Millennium at 888-803-4438 and ask about our specials. That's toll free 888-803-4438.
 
 [01:23:25] Ross Mitchell:  
@@ -1488,13 +1488,13 @@ Well, I hope not. I hope we can find one. All right, Redacted. Stay right where 
 [01:30:49] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. Given the fundamental importance of our DNA, it is logical to assume that damage to it is undesirable and spells bad news. After all, we know that cancer can be caused by mutations that arise from such injury. But a surprising new study is turning that idea on its head, with the discovery that brain cells actually break their own DNA to enable us to learn and form memories. While that may sound counterintuitive, it turns out that the damage is necessary to allow the expression of a set of genes called early response genes, which regulate various processes that are critical in the creation of long-lasting memories. These lesions are rectified pronto by repair systems, but interestingly, it seems that this ability deteriorates during aging, leading to a buildup of damage that could ultimately result in the degeneration of our brain cells. These findings could have important implications because earlier work has demonstrated that aging is associated with the decline in the expression of genes involved in the processes of learning and memory formation. It therefore seems likely that the DNA repair system deteriorates with age, but at this stage it is unclear how these changes occur. So the researchers plan to design further studies to find out. Tales of black-eyed children began appearing on online forums in the late 1990s. Explanations as to what they are include alien human hybrids, demon possessed children, and cryptoterrestrials. Regardless of their origin, one thing is certain: they're terrifying. Recently, reports of black eyed kid sightings have resurfaced. Black eyed children have become a staple in conversations of the strange and unknown. And almost every reported encounter is eerily similar. Children as young as six years old to adult age approach people alone or with a partner and beg for help. Please let us in. Give us a ride. Follow us here. Permission to enter is always a legendary trait of a vampire. For some reason, these children frighten you. And as your hand reaches up to open the door, you see why. Their eyes are black. No iris. No whites. Just an empty, soulless void. Many are convinced that these children and people like them aren't human, at least not anymore. It is unspecified what happens should you comply with their demands. As no reports of the black-eyed kids have included that happening, possibly indicating the death of those that comply. Whatever these entities are, the fact is people around the globe are encountering beings that look human but are something else, something dark. Organizers of the Russian town's annual mosquito festival said this year's event will include a most delicious girl contest for women who don't mind bug bites. The festival features the contest with women in shorts and vests standing still for 20 minutes to allow the blood-sucking insects to feast. This is Dark Matter News.
 
-[01:33:47] Unknown Speaker 6:  
+[01:33:47] Unknown Speaker 4:  
 In the early hours after the tsunamis, ham radio was on the air, saving lives. When Florida was ripped by hurricanes, hams were there in critical moments after the attack of 9/11. It was the hams who coordinated emergency messages. When disasters strike, the hams are ready. Ham radio works when other communications don't. To learn how you can become a ham radio operator, call the A R R L, the National Association for Amateur Radio, 1-800-326-3942.
 
 [01:34:19] Leo Ashcraft:  
 The world's first full head transplant could take place as soon as 2017 if the controversial plans by Italian neuroscientist Dr. Sergio Canavero come to pass. Wheelchair bound Valery Spiridonov, who has the muscle wasting Werdnig-Hoffmann disease, has volunteered to have his head transplanted onto a healthy body in a day long operation. The proposed surgery is highly controversial, and its feasibility has been questioned by experts. But Dr. Canavero's plans also raise complex philosophical and ethical issues. A natural question is whether a living person with Spiridonov's head and someone else's body would be the same person as Spiridonov. If what matters to Spiridonov is mental continuity as well as having a healthy body, then it will not be possible to determine whether the surgery is successful in these terms until after the event. The impact of head transplants on our mental lives remains unknown. For Dark Matter News, I'm Leo Ashcraft.
 
-[01:35:48] Unknown Speaker 7:  
+[01:35:48] Unknown Speaker 5:  
 Do you find it aggravating to wait for your slow flow gravity filter to produce water? Does your system run so slow that it takes an hour or more to get less than a gallon of water? Slow flow gravity water filters often utilize inferior technology that requires four elements to produce less than a gallon of filtered water per hour. Moreover, these elements don't eliminate a broad spectrum of difficult to remove contaminants such as viruses. We have good news for you. You can upgrade your slow flow system with the power of Black Berkey purification elements. That's because they are interchangeable with most slow flow systems, and they purify water up to eight times faster. Remarkably, you could replace four of the slow flow elements with a single Black Berkey purification element and double the speed of your system. Upgrade today to Black Berkey purification elements, the fastest and most powerful gravity elements available. Call New Millennium at 888-803-4438 and ask about our specials. That's toll free 888-803-4438.
 
 [01:37:14] Unknown Speaker 2:  
@@ -1641,7 +1641,7 @@ Yes, this is the joy of live radio.
 [01:46:12] Art Bell:  
 Okay, so you tell me. Maybe you are somebody just said you need to remove some-
 
-[01:47:04] Unknown Speaker 8:  
+[01:47:04] Unknown Speaker 6:  
 Stand by, everyone. We'll try and get Art back. I guess he got a little digitally disconnected there. We're going to try to reconnect. Maybe the thunderstorms came in.
 
 [01:47:57] Art Bell:  
@@ -1671,7 +1671,7 @@ I'm so sorry. Art, can you hear me?
 [01:48:39] Art Bell:  
 Well, I hear you, but you're.
 
-[01:48:55] Unknown Speaker 8:  
+[01:48:55] Unknown Speaker 6:  
 Oh, we're losing him again. The feared thunderstorms.
 
 [01:49:07] Art Bell:  
@@ -1842,7 +1842,7 @@ You too, man. Bye bye.
 [01:58:03] Caller 15:  
 Bye bye.
 
-[01:59:39] Unknown Speaker 7:  
+[01:59:39] Unknown Speaker 5:  
 Did you know that you can bring Berkey purification power anywhere with a Sport Berkey filtration bottle? It's ideal for sporting games, camping, and boating. The Sport Berkey bottle is small enough to store in a glove box, so it's the ideal backup for unexpected emergencies like blackouts, floods, or earthquakes. It's simply the best personal water filtration system available. So effective, it filters raw, untreated water from lakes, rivers, and streams. Unlike other sport models, this sport features proprietary filter formulation. Removes cysts, parasites, harmful bacteria, and chemicals like herbicides and pesticides. It even reduces pharmaceutical drugs and heavy metals. This lightweight, rugged twenty-two ounce filter.
 
 [02:02:12] Ross Mitchell:  
@@ -2262,10 +2262,10 @@ Okay, because I wanted to start off by saying, you know, Mr. Bell, how dare you?
 [02:22:26] Art Bell:  
 Well, if we can keep things. Internet-wise. But that's where we're having trouble. Thank you very, very much for the call away from Japan. And we're going to take a break here and a very deep breath. I'm Art Bell. This is Midnight in the Desert.
 
-[02:23:14] Unknown Speaker 9:  
+[02:23:14] Unknown Speaker 7:  
 Attention, Dark Matter Radio listeners! Did you know that when you're on the road with limited data or Wi-Fi, you can still listen to every minute of the Dark Matter Radio network by calling 605-562-4444. No smartphone app or internet is needed. Saves your data plan and no extra cost if you have unlimited minutes. Dial six zero five five six two double four double four to listen to the Dark Matter Radio Network on any phone, any time, anywhere.
 
-[02:24:16] Unknown Speaker 10:  
+[02:24:16] Unknown Speaker 8:  
 Imagine no longer being tied down to your computer, but having the freedom to take live talk radio with you anywhere you go. Talkstream Live introduces our first ever iPhone application. The talk shows you follow now follow you and your iPhone is now the fastest and easiest way to stay connected to the best talk radio on the internet. Talkstream Live transforms the way you listen to radio. Listen to live talk shows twenty four hours a day, seven days a week.
 
 [02:26:19] Ross Mitchell:  
