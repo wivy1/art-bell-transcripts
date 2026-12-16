@@ -478,7 +478,7 @@ Has seen the light, and understands that history is bigger than NASA, and that t
 Well, we'll just have to all. I'll tell you something, Richard. If they tried, they couldn't do a better job of driving my audience to the theater and driving me to the theater. You got me. I what? What I first need, folks, is a copy of this trailer. Somebody MPEG-3 this sucker to me as fast as you can, please, in its entirety. Now, this is not the trailer with the gray-looking alien face. This is this one will actually show the face on Mars, the one that Richard. Well,
 
 [00:29:01] Richard C. Hoagland:  
-According to Giammarco, who's seen it, and according to Mike Barra, who has his wife saw it.
+According to Giammarco, who's seen it, and according to Mike Bara, who has his wife saw it.
 
 [00:29:06] Art Bell:  
 This this trailer will have 25 years of government cover up. Got it.
