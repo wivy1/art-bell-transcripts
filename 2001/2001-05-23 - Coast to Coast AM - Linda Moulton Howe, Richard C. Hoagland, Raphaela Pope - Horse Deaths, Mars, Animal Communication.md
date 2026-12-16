@@ -170,10 +170,10 @@ Yes, there is certainly breaking news about two thousand miles to the east of me
 Oh.
 
 [00:21:18] Richard C. Hoagland:  
-There is a meeting going on. It's been going on all day. A meeting. A meeting, and the meeting seems to revolve around us, around Facets, around these new images.
+There is a meeting going on. It's been going on all day. A meeting. A meeting, and the meeting seems to revolve around us, around FACETS, around these new images.
 
 [00:21:29] Art Bell:  
-Facets is the organization you formed to make this request.
+FACETS is the organization you formed to make this request.
 
 [00:21:33] Richard C. Hoagland:  
 To make the request, Peter Gersten wrote the letter, basically threatening a lawsuit to compel Malin to take new images and get to the bottom of this. Yes. And after 30 days, Ed Weiler, the associate administrator of space science, which is essentially the second-in-command at headquarters, right, wrote us a few days ago a really neat three-page letter.
@@ -236,7 +236,7 @@ And I said to Peter when he told me this, I said, "Is it about us?"
 Right.
 
 [00:23:02] Richard C. Hoagland:  
-Well, late this afternoon, Lan Fleming, who is one of our you know members of Facets, sent an email. Now, Lan is an actual NASA employee. He works at the Johnson Space Center in Houston,
+Well, late this afternoon, Lan Fleming, who is one of our you know members of FACETS, sent an email. Now, Lan is an actual NASA employee. He works at the Johnson Space Center in Houston,
 
 [00:23:15] Art Bell:  
 Right.
@@ -374,7 +374,7 @@ And this was an excuse to get them out there.
 Yes.
 
 [00:30:03] Richard C. Hoagland:  
-Simply use the Facets letter as an excuse. The other possibility is they did exactly what Weiler has said. They took the pictures pursuant to our request.
+Simply use the FACETS letter as an excuse. The other possibility is they did exactly what Weiler has said. They took the pictures pursuant to our request.
 
 [00:30:12] Art Bell:  
 Right, right, right.
@@ -386,7 +386,7 @@ The data now coming from two sources, from a source within the Malin camp, and m
 Yes.
 
 [00:30:23] Richard C. Hoagland:  
-Confirmed that about a month ago in mid-April, a set of images was acquired. And so that seems to confirm that they are moving in pursuance to the Facets request.
+Confirmed that about a month ago in mid-April, a set of images was acquired. And so that seems to confirm that they are moving in pursuance to the FACETS request.
 
 [00:30:35] Art Bell:  
 Right, but what happened with Ah?
@@ -521,7 +521,7 @@ All right, Richard, incredible news. I guess tomorrow will tell. I hope it'll te
 Well, it will tell us something. Peter has promised to get up at the crack of dawn, go to his public defender's office, and make his calls to Washington at 7 a.m. So that we will have some confirmation by a person to a person of what's going to happen before the you know what hits the you know what?
 
 [00:37:33] Art Bell:  
-Yeah, you would think they would let Facets, the instigator of all this, know a little ahead of time, wouldn't you?
+Yeah, you would think they would let FACETS, the instigator of all this, know a little ahead of time, wouldn't you?
 
 [00:37:38] Richard C. Hoagland:  
 That is what Peter was told this morning that he will have a firm conversation on this on the record tomorrow.
