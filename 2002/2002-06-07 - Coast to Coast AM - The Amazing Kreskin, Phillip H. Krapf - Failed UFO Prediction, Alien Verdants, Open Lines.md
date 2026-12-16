@@ -2158,8 +2158,11 @@ Well, I want to speak about reincarnation. Okay. When I was a child, I just I gu
 [02:16:41] Art Bell:  
 Oh really?
 
-[02:16:43] Caller 21 (Andre):  
-And how old were you again? Four years old.
+[02:16:43] Art Bell:  
+And how old were you again?
+
+[02:16:44] Caller 21 (Andre):  
+Four years old.
 
 [02:16:46] Art Bell:  
 Four years old.
