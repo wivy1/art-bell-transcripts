@@ -941,7 +941,13 @@ We just like when you take the food away from the dog, or take a bone away from 
 If we're on a baseball team, and we are playing a team game, we're using our mammal brain, probably.
 
 [00:52:14] Neil Slade:  
-Well, we're using half our mammal brain, but we're using half our reptile brain to beat the other team. See, competitive sports requires you to be 50% in your reptile brain. Okay, but yes, but competitiveness is an important attribute for human beings in a play type of environment. Well, you know when we have a football game, we know we're not really going to kill the other team.
+Well, we're using half our mammal brain, but we're using half our reptile brain to beat the other team. See, competitive sports requires you to be 50% in your reptile brain.
+
+[00:52:27] Art Bell:  
+Okay, but yes, but competitiveness is an important attribute for human beings.
+
+[00:52:36] Neil Slade:  
+In a play type of environment. Well, you know when we have a football game, we know we're not really going to kill the other team.
 
 [00:52:44] Art Bell:  
 We wish for it sometimes. I've thought about it many times to break his leg.
