@@ -1775,8 +1775,11 @@ You could put, you could, for example, put balloons up, which you know distribut
 [02:07:29] Art Bell:  
 I have no idea how you would move a planet. I don't even have a clue, but they actually thought about that. Wildcard line, you're on the air with Doctor Alschuler. Hi. Hello. Hello. Yes, sir. Hello. Going once. Speak, or I'm going on. Okay, going on. Hello there, east of the Rockies. You're on the air with Doctor Alschuler.
 
+[02:07:58] Art Bell:  
+Hello.
+
 [02:07:58] Caller 13 (Chris):  
-Hello. Hello. Hi. This is Chris in Chicago.
+Hello. Hi. This is Chris in Chicago.
 
 [02:08:02] Art Bell:  
 Hello, Chris.
