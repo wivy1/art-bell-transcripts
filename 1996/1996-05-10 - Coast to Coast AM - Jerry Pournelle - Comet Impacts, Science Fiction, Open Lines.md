@@ -503,13 +503,13 @@ Then I, back in, and then I was deputy mayor of Los Angeles. I was actually exec
 Were you surprised at the great reception that Lucifer's Hammer got?
 
 [00:43:58] Jerry Pournelle:  
-Well, yeah, it was at the time when it it was it that they had a big book auction on it, and it was the first science fiction novel that ever got paid any large amount of money. It was about a quarter of a million dollars.
+Well, yeah, it was at the time when it it was it that they had a big book auction on it, and it was the first science fiction novel that ever got paid any large amount of money. It was about $250,000.
 
 [00:44:14] Art Bell:  
 Oh my!
 
 [00:44:15] Jerry Pournelle:  
-And that was the largest amount of money that that had ever been paid for a science fiction novel in history. For Fawcett Books bought it for from the the paperback right. And it was fifteen weeks as number two on the bestseller list. And during those same fifteen weeks, The Thorn Birds was number one on the list. And then that that woman had the nerve to go write the best historical novel I've ever read in my life after she kept me off the best being number one on the bestseller list. We never made number one with Lucifer's Hammer. We were number two for fifteen weeks. We got number one with a book called Footfall a few years later, but
+And that was the largest amount of money that that had ever been paid for a science fiction novel in history. For Fawcett Books bought it for from the the paperback right. And it was 15 weeks as number two on the bestseller list. And during those same 15 weeks, The Thorn Birds was number one on the list. And then that that woman had the nerve to go write the best historical novel I've ever read in my life after she kept me off the best being number one on the bestseller list. We never made number one with Lucifer's Hammer. We were number two for 15 weeks. We got number one with a book called Footfall a few years later, but
 
 [00:45:01] Art Bell:  
 Well, I can tell you this: it was magic for many of us and got us started in science fiction. And that's
