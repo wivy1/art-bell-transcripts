@@ -1814,10 +1814,16 @@ It varies so much. I mean, there can be times.
 I'm sure they come in clusters, but what I mean is, if you were to average it all out, how many hours are you two or you many actually in GIS sitting down listening to tapes, and if you had to average it out, are you hearing one an hour, one every two hours, one every ten hours, twelve, one every week, what?
 
 [02:25:38] Barbara McBeath:  
-Oh, we probably spend. We can spend eight to ten hours a day listening through our tapes, and we will probably get an average of probably twenty out of the tapes that we listen to. But we are not able to use them all for the show because they're not that legible.
+Oh, we probably spend. We can spend eight to ten hours a day listening through our tapes, and we will probably get an average of probably twenty out of the tapes that we listen to. But we are not able to use them all for the show.
 
-[02:26:03] Art Bell:  
-Right. We want. Well, yeah, but that's pretty encouraging. In other words, if people are out there thinking about trying this right now themselves, I'd say that's pretty encouraging. That would be one hard day's work, say, and you might expect to get fifteen or twenty, or maybe if you're not good at recognizing them, even ten. But even ten, I would think, for a first experiment, for somebody out there, would be a pretty doggone good yield.
+[02:26:01] Art Bell:  
+Because they're not that legible.
+
+[02:26:03] Barbara McBeath:  
+Right.
+
+[02:26:04] Art Bell:  
+We want. Well, yeah, but that's pretty encouraging. In other words, if people are out there thinking about trying this right now themselves, I'd say that's pretty encouraging. That would be one hard day's work, say, and you might expect to get fifteen or twenty, or maybe if you're not good at recognizing them, even ten. But even ten, I would think, for a first experiment, for somebody out there, would be a pretty doggone good yield.
 
 [02:26:28] Barbara McBeath:  
 Well, that's the combination of more than one person listening. Oh, you know, we're sitting here, all of us listening to our tapes,
