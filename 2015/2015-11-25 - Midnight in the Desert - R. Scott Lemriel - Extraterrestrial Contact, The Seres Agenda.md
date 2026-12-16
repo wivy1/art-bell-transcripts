@@ -1637,7 +1637,7 @@ Okay.
 The only way that I can do that is to provide the way for people to have it for themselves. Isn't that what they're after? My saying something isn't going to do that. What could I say to anybody? What could any human being?
 
 [02:09:01] Art Bell:  
-Okay, here is what I would say. Can't you go back to the Seres and say, " Look, I am working with a lot of skeptical people here, a very skeptical audience. I need some kind of physical proof, and have them give it to you. Why not? They want this information out, right?
+Okay, here is what I would say. Can't you go back to the Seres and say, " Look, I am working with a lot of skeptical people here, a very skeptical audience. I need some kind of physical proof," and have them give it to you. Why not? They want this information out, right?
 
 [02:09:22] R. Scott Lemriel:  
 Oh yeah.
