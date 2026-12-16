@@ -2310,7 +2310,7 @@ I, I live in Tutu.
 Tutu.
 
 [02:17:22] Caller 18:  
-Yeah, I'm Saint Thomas, Virgin Islands.
+Yeah, in Saint Thomas, Virgin Islands.
 
 [02:17:24] Art Bell:  
 Saint Thomas, all right.
@@ -2609,9 +2609,9 @@ And in the old days, the, the water would run off. But remember, there's been a 
 But anybody obviously in a mobile home or a flimsy structure had better get to a shelter.
 
 [02:36:09] Lee Carle:  
-I think that's what the- what the, the government is saying. Governor Schneider and the rest of the people of [unclear: Iepima] are telling people. For instance, I have a directive here. Commissioner of the Department of Property and Procurement, Alvin Davis, directs all drivers of special education vehicles to report to the department's motor pool on St. Thomas and St. Croix. Department of Public Works on St. John immediately. Education food service workers are asked to report to work, and a long list of items of that nature, so that those people would be available.
+I think that's what the- what the, the government is saying. Governor Schneider and the rest of the people of VITEMA are telling people. For instance, I have a directive here. Commissioner of the Department of Property and Procurement, Alvin Davis, directs all drivers of special education vehicles to report to the department's motor pool on St. Thomas and St. Croix. Department of Public Works on St. John immediately. Education food service workers are asked to report to work, and a long list of items of that nature, so that those people would be available.
 
-We have a long list too of shelters that are available. Most of them are in schools, some large school complexes, such as Saint Anne's Church and Assembly of God in [unclear: Niskimoravian], a Charlotte Amalie High School, in Saint Croix Central High School, and a number of locations there, two are, of course, set aside for these shelters.
+We have a long list too of shelters that are available. Most of them are in schools, some large school complexes, such as Saint Anne's Church and Assembly of God, Nisky Moravian, Charlotte Amalie High School, and Saint Croix Central High School, and a number of locations there, two are, of course, set aside for these shelters.
 
 [02:36:59] Art Bell:  
 Lee, I know, I know that you're not an expert on this, but we've all been watching the Caribbean and the Atlantic very carefully, and I have never in my life seen- in my life, anyway, seen such a lineup of storms. Is it reasonable to suggest that the weather seems to be getting more severe?
@@ -2638,10 +2638,10 @@ I, I do absolutely. Go right ahead.
 Okay, let me, let me do this.
 
 [02:38:58] Art Bell:  
-I would love to. This will be the governor of the U.S. Virgin Islands. See
+I would love to. This will be the governor of the U.S. Virgin Islands.
 
 [02:39:01] Lee Carle:  
-If this works. This is a statement the governor made earlier today.
+See if this works. This is a statement the governor made earlier today.
 
 [02:39:06] Art Bell:  
 All right.
@@ -2655,7 +2655,7 @@ All right.
 [02:39:17] Lee Carle:  
 The
 
-[02:39:22] Roy Schneider:  
+[02:39:22] Roy Schneider (recording):  
 [unclear: president reads.] [unclear: The honorable William J. President] of the United States, the White House. Dear Mr. President, following the conversation with your director of FEMA, Mr. James Lee Witt, and having received the most recent weather report at 11:00 a.m. Tuesday, September 4th, I am sending this letter in support of immediate response of an emergency declaration if Hurricane Luis hits the United States Virgin Islands. The force of the hurricane winds is more than 140 miles per hour. The tropical-storm-force winds extend outward 200 miles, which suggests a heavy blow to the island if it continues on the same course.
 
 The Director of FEMA has assured me that the Mobile Emergency Response Team is on the alert, and he is preparing his agency for expedient assistance to the territory. All agencies of all government, including our National Guard, [unclear: is preparedness] and carrying out their functions as per our emergency plan, waiting the arrival of the storm. On behalf of all of the people of the Virgin Islands, I wish to thank you in advance for your expeditious declaration [unclear] emergency, with the appropriate assistance would be needed. Roy Schneider, Governor of the Virgin Islands.
