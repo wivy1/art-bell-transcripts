@@ -738,169 +738,169 @@ Reach Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-50
 [00:40:53] Art Bell:  
 There is a slight modification to that telephone number lineup. It's all okay except for a couple of things. Number one, prepare yourself because tonight we're going to do something kind of weird, like we usually don't, I guess. We have in the past opened special lines for people, special people. Let's put it that way. At one time or another, we've had a time traveler line open, a Men in Black line open, an Area 51 employee line open. We never had a werewolf line open, a vampire line, and an alien line. And tonight, we're going to open one line for anybody in those categories. Now, there is one little hitch here. You've got to actually be one of these people, not somebody who knows a story about one, not somebody who has a friend who's one, not somebody who might imagine they're one, but you've actually got to be in one of these categories to call on that line, are you a time traveler? Well, do we have time travel? Yes, I rather imagine so. If not now, then in the future. So, could there be some here now? Definitely yes. Man in black line? Well, you know what they are. Area 51 employees? We have them out here. Werewolves? I've already had one of those tonight. Vampires? You just wait-they're scary. And of course, aliens. So, if you're in any of those categories-I mean, really in that category-then you can call area code seven o two seven two seven one two two two. Otherwise, you cannot call that line, and you will be wasting your money. Area code seven o two seven two seven one two two two. Then the other thing is, if you are in Lima, Ohio, where we have a new affiliate, or you are listening to WABC in New York, then we're going to hold two lines open for you. After about a couple of weeks or something in New York, now, I would imagine we'll begin to get some impressions from people there. I can only imagine. So, the east of the Rockies line, we will hold for people in Lima, Ohio, or listening to WABC now. If you're listening to WABC, that's pretty wide swath, of course. That number is 1-800-825-5033, 1-800-825-5033. Special holdout, all right, because I didn't I didn't have an opportunity to hold the line open for people in Lima, Ohio, except to castigate Lima beans a little last night. Never heard from anybody, and of course we only really held it open for I think an hour for WABC type people, and so this would be a good night to celebrate that. I'm gonna I'm live tonight. We're live here. Tomorrow night I will be off, and we will be replaying the David Adair program, and then Saturday I'm off, and Sunday I'm off too, so I've got three days off coming up. So I'm in a, as you imagine, I'm pretty good mood. Of course, I'm in a mood. And so we're going to do the combo line thing, and we're also going to take a little trip down memory lane here in a moment, with a particular call we had, which was amazing. This call came from a guy named Jimmy Joe, and I'll kind of outline it for you in a moment. You're going to want to listen very carefully to what's about to come. But first, a quick look at the news. Let's see what's in the news. Iraq now says we cannot go. We cannot have UN weapons inspectors going to these 63 palace slash home slash bunkers of Iraq's leader, and so what a surprise, huh? I mean, they just they're jacking us around, and of course the strike is coming. It's only a matter of when. Japan has launched a satellite, a low-level satellite, 200 and some odd miles above Earth. They really got to work. Use a lot of fuel to keep it in orbit, which will look at the clouds at a cost of $260 million. And I find that very very interesting, because here we've got the U.S. and Japan launching a satellite to look at the clouds, and try and figure out weather forecasting, and we've got the Russians who claim they can create cyclones. Now, what am I missing here? In New York, several of the balloons blew up during the parade, the Macy's Thanksgiving Day Parade. They hit the big buildings in the wind and one of them actually hurt several people when it went. Injuries. Fortunately, nobody killed, but four people injured when the Cat in the Hat balloon knocked down a streetlight. That must have been something to see. I wonder if they caught that on video. I didn't happen to see it. Now, like everything on my program, you may want to take this with a grain of salt, or two or three. But on the other hand, it may be absolutely real. And I've had comments about fifty-fifty in both directions. What you're about to hear is a fellow who called my show from an airplane. This guy, and he had faxed me first. Actually, his girlfriend had faxed me, and said that her boyfriend Jimmy Joe was in an airplane, and he describes the kind of plane it was, and he was going to damn well fly into Area 51, this top-secret base near me up here, and he was going to violate their airspace and see what the hell was really going on at Area 51. And I tried, as you will hear, I tried to talk this guy out of doing what he was doing, but he had a cellular phone hooked up to a noise-canceling mic in his airplane. He claims, and well, you'll hear for yourself what happened. So here is the story of the tape of the saga of Jimmy Joe at the network rolling. Again, let me tell you, Art. Answer the wild card line. My boyfriend is in a small plane north of Las Vegas, ready to fly into Area 51. He's been trying to call you by cell phone, and here he is. You're on the air. Hello.
 
-[00:47:56] Caller 8 (Jimmy Joe):  
+[00:47:56] Caller 8 (Jimmy Joe) (recording):  
 Hello there. Is this Art Bell?
 
-[00:47:57] Art Bell:  
+[00:47:57] Art Bell (recording):  
 Yes, sir. It is.
 
-[00:47:59] Caller 8 (Jimmy Joe):  
+[00:47:59] Caller 8 (Jimmy Joe) (recording):  
 Yeah, my name- I won't give you my last name.
 
-[00:48:01] Art Bell:  
+[00:48:01] Art Bell (recording):  
 Okay, wait, wait a minute, sir. Hold on. The fax is signed by somebody named who?
 
-[00:48:07] Caller 8 (Jimmy Joe):  
+[00:48:07] Caller 8 (Jimmy Joe) (recording):  
 Jill.
 
-[00:48:08] Art Bell:  
+[00:48:08] Art Bell (recording):  
 Jill, that is correct. So you are the one.
 
-[00:48:11] Caller 8 (Jimmy Joe):  
+[00:48:11] Caller 8 (Jimmy Joe) (recording):  
 That's my girlfriend.
 
-[00:48:12] Art Bell:  
+[00:48:12] Art Bell (recording):  
 Ah, yes, sir. Where are you?
 
-[00:48:14] Caller 8 (Jimmy Joe):  
+[00:48:14] Caller 8 (Jimmy Joe) (recording):  
 Well, I'm up here from Fort Worth in my little airplane. It's a Long-EZ. I built myself. It's a Burt Rutan design, with the forward canard. I'm not sure if you know the kind. Some experimental aircraft.
 
-[00:48:26] Art Bell:  
+[00:48:26] Art Bell (recording):  
 No, I'm not.
 
-[00:48:27] Caller 8 (Jimmy Joe):  
+[00:48:27] Caller 8 (Jimmy Joe) (recording):  
 Classified that, but not any more.
 
-[00:48:28] Art Bell:  
+[00:48:28] Art Bell (recording):  
 No, tell me about it. What kind of airplane is it?
 
-[00:48:31] Caller 8 (Jimmy Joe):  
+[00:48:31] Caller 8 (Jimmy Joe) (recording):  
 Well, it's a Long-EZ. It's got 120 horsepower Lycoming in it, but we had it bored, stroked, and fixed it up a little bit. It usually flies around 140 to 160 indicated airspeed. I'm right now at 7,000 feet, you know where this place called Indian Springs is.
 
-[00:48:48] Art Bell:  
+[00:48:48] Art Bell (recording):  
 Indian Springs, yes.
 
-[00:48:49] Caller 8 (Jimmy Joe):  
+[00:48:49] Caller 8 (Jimmy Joe) (recording):  
 Yeah, well, I've been flying now for about forty-five, forty-nine minutes here between Beatty. Is that what you call it? In Indian Springs, and I figure I'll just go on up here and try to get into this Area 51. I'm right south of this Nevada Test Site, or Nellis Air Force Base. Listen, I'm right outside this restricted zone.
 
-[00:49:12] Art Bell:  
+[00:49:12] Art Bell (recording):  
 Listen to me. When you fly into that zone, yeah, they are going to either force you down or shoot you down. Don't you know that?
 
-[00:49:21] Caller 8 (Jimmy Joe):  
+[00:49:21] Caller 8 (Jimmy Joe) (recording):  
 Well, you know, I've been in a lot of Air Force bases, and I'm in the Air Force for many years. I'm an ex-Air Force, but I'm just going to tell you that you know, as American citizen, we have the right to know what's up there in this Area 51. And I've been listening; people have talked about this. Hold on here; I'm making a turn. Just a sec here, and I'm going to go on up there and see what's going on. And I just wanted to let you know about that before I do that. Don't you know?
 
-[00:49:49] Art Bell:  
+[00:49:49] Art Bell (recording):  
 How long do you estimate it's going to be before you? I think
 
-[00:49:54] Caller 8 (Jimmy Joe):  
+[00:49:54] Caller 8 (Jimmy Joe) (recording):  
 About 14, 12, 14 minutes. I can crank this baby up a little bit here. Let's do that. Let's crank this thing on up. We got some pretty good mountains here off to my west, don't you know? I'm turning up north right now, and I can see the Air Force base out there in the distance. It's got three runways. It looks like they're all lit up, and A-shaped. Looks like north-south. Got a lot of desert up here, don't you, boys?
 
-[00:50:24] Art Bell:  
+[00:50:24] Art Bell (recording):  
 A lot of desert, yes.
 
-[00:50:25] Caller 8 (Jimmy Joe):  
+[00:50:25] Caller 8 (Jimmy Joe) (recording):  
 A lot of desert.
 
-[00:50:26] Art Bell:  
+[00:50:26] Art Bell (recording):  
 You're liable to get yourself killed.
 
-[00:50:29] Caller 8 (Jimmy Joe):  
+[00:50:29] Caller 8 (Jimmy Joe) (recording):  
 I'm sorry, sir. You have to speak a lot. I cranked this engine all the way up here. I hope.
 
-[00:50:33] Art Bell:  
+[00:50:33] Art Bell (recording):  
 I said. I said you're liable to get yourself killed.
 
-[00:50:38] Caller 8 (Jimmy Joe):  
+[00:50:38] Caller 8 (Jimmy Joe) (recording):  
 Well, we'll get up there in a few minutes, young. We're just going to see what's going to happen because this is a. I've got red crosses painted on this baby, and I got hospital on it, see. And maybe they're going to think that I'm on some kind of a mercy flight, and I'm just off course. And I've got the radios cut off, so you can have radio failure, don't you know? And so I'm going to hold this thing steady here, about around six, five, sixty-eight hundred feet.
 
-[00:51:06] Art Bell:  
+[00:51:06] Art Bell (recording):  
 Why are you doing this? Why are you doing this?
 
-[00:51:08] Caller 8 (Jimmy Joe):  
+[00:51:08] Caller 8 (Jimmy Joe) (recording):  
 I'm going to get to the bottom of this. I'm a American. My family has been American for years, and I want to get down in here and I want to find out what's happening.
 
-[00:51:16] Art Bell:  
+[00:51:16] Art Bell (recording):  
 All right, then why? Why are you doing it at night?
 
-[00:51:20] Caller 8 (Jimmy Joe):  
+[00:51:20] Caller 8 (Jimmy Joe) (recording):  
 Because that's the best way to get in here.
 
-[00:51:23] Art Bell:  
+[00:51:23] Art Bell (recording):  
 But even if you manage, even if you manage to overfly the area, what do you?
 
-[00:51:27] Caller 8 (Jimmy Joe):  
+[00:51:27] Caller 8 (Jimmy Joe) (recording):  
 I'm in the restricted zone. I just entered the restricted zone. I see a bunch of lights out there. Reflect some kind of a searchlight coming on.
 
-[00:51:34] Art Bell:  
+[00:51:34] Art Bell (recording):  
 You're in the restricted zone now.
 
-[00:51:36] Caller 8 (Jimmy Joe):  
+[00:51:36] Caller 8 (Jimmy Joe) (recording):  
 I just crossed that restricted zone. I want to drop this thing down.
 
-[00:51:39] Art Bell:  
+[00:51:39] Art Bell (recording):  
 I'm telling you, you're going to get shot down.
 
-[00:51:42] Caller 8 (Jimmy Joe):  
+[00:51:42] Caller 8 (Jimmy Joe) (recording):  
 Hold on here now. I got my pressure suit on. I don't really need one in this kind of aircraft. It's not like a jet, but it helps when I make some tight turns here. And I'm going to cut down here. Now let's see what these boys are going to do. I don't see anybody coming up here yet. I just see a bunch of lights. But I'm pretty far from that Area 51. I think about another eight, nine minutes here. And it's hard to calculate it right now. Trying to talk to you. I'm trailing an antenna out here about 30 feet, so I can keep this phone conversation. If we get cut off, then. But I'm going to go up here and see what's going on. They say there's a bunch of UFOs and there's all kind of things out here, and we're going to. I want to get this baby right down here, about a thousand feet, and we're going to see if there's any UFOs or anything out here. What's going on?
 
-[00:52:35] Art Bell:  
+[00:52:35] Art Bell (recording):  
 Listen, I think you're making a mistake.
 
-[00:52:39] Caller 8 (Jimmy Joe):  
+[00:52:39] Caller 8 (Jimmy Joe) (recording):  
 Well, sir, I might be, you know, but you know, our tax dollars pay for all this, and these boys-they've been hiding everything under all this black project and all this gray funding and all this kind of thing.
 
-[00:52:51] Art Bell:  
+[00:52:51] Art Bell (recording):  
 Don't you think? Don't you, sir? Hold it, hold it, hold it. Don't you think that we have a right to national security secrets?
 
-[00:52:59] Caller 8 (Jimmy Joe):  
+[00:52:59] Caller 8 (Jimmy Joe) (recording):  
 I think we have not really, because you know they have these J11 and K15 satellites up there, and the rest-they know what we're doing, and the Chinese-they've got satellites down here. They know what's going on. The only thing that don't know what's going on is common folks like me and you,
 
-[00:53:14] Art Bell:  
+[00:53:14] Art Bell (recording):  
 Been planning this?
 
-[00:53:20] Caller 8 (Jimmy Joe):  
+[00:53:20] Caller 8 (Jimmy Joe) (recording):  
 I got this thing down here by a thousand feet. I've been planning this thing now. I'm right on the deck, not quite on the deck. I'm at a thousand feet. Boy, they got light bulbs popping up everywhere. I'm telling you, they got searchlights. It's about four of 'em out here. And I've been planning this now for oh, anywhere from a month to six weeks. It took me a while to paint up the plane because I had use that Imron. The only thing would stick to this gel coat I got on this thing. This thing's built out of Kevlar and carbon fiber. I got it stressed eight G positive, ten G negative. It's over built. I tell you what, I'm going to get down here and squirm like a little frog that's been stepped on by a big dog. When I get down here, a few minutes here, I'll tell you that. Says I'm not going to. Hey, looks like there's an F-16 coming up here.
 
-[00:54:06] Art Bell:  
+[00:54:06] Art Bell (recording):  
 I wouldn't be surprised. You're making a mistake.
 
-[00:54:11] Caller 8 (Jimmy Joe):  
+[00:54:11] Caller 8 (Jimmy Joe) (recording):  
 No, scrambling somebody down there. He's got the afterburners on because I can see him. He's about five miles out. That old boy's cranking. Yes, sir. And I see something opening up here on the ground. It's the. I'm pretty low now. I'm starting to pick up all kind of buildings down here. I see something here is level with the ground, and just. They're opening this thing up. There looks like something's coming up out of that. I can't tell you what it is. It must be on some kind of a. Hold on here. I got. I gotta make this turn.
 
-[00:54:47] Art Bell:  
+[00:54:47] Art Bell (recording):  
 All right.
 
-[00:54:47] Caller 8 (Jimmy Joe):  
+[00:54:47] Caller 8 (Jimmy Joe) (recording):  
 I think this old boy's gonna head up here for me.
 
-[00:54:50] Art Bell:  
+[00:54:50] Art Bell (recording):  
 I wouldn't be surprised.
 
-[00:54:51] Caller 8 (Jimmy Joe):  
+[00:54:51] Caller 8 (Jimmy Joe) (recording):  
 Oh, he's gonna be up here right directly because he's an F-16. Sure as hell, he's coming. Hold on here.
 
-[00:54:59] Art Bell:  
+[00:54:59] Art Bell (recording):  
 I would advise you to turn your.
 
-[00:55:01] Caller 8 (Jimmy Joe):  
+[00:55:01] Caller 8 (Jimmy Joe) (recording):  
 Come on, baby. Come on, baby. Come on, baby. We can do this now. Come on here. Hold on, this old boy's coming up here. Now he's got his lights. He's got his lights on and he's flashing me.
 
-[00:55:19] Art Bell:  
+[00:55:19] Art Bell (recording):  
 Yeah, he's probably.
 
-[00:55:20] Caller 8 (Jimmy Joe):  
+[00:55:20] Caller 8 (Jimmy Joe) (recording):  
 I'm waving at him. No radio. No radio. No radio. He don't know that.
 
-[00:55:26] Art Bell:  
+[00:55:26] Art Bell (recording):  
 Well, if I were you, I'd turn it on.
 
-[00:55:27] Caller 8 (Jimmy Joe):  
+[00:55:27] Caller 8 (Jimmy Joe) (recording):  
 Folks are listening to Art Bell because everybody listens to Art
 
-[00:55:32] Art Bell:  
+[00:55:32] Art Bell (recording):  
 Maybe- you're making a bad calculation because if they're not listening, you're going to be shot down.
 
-[00:55:41] Caller 8 (Jimmy Joe):  
+[00:55:41] Caller 8 (Jimmy Joe) (recording):  
 I don't know what he's going to do here. He's rocking his wings at me right now. Just he's rocking his wings and he's cutting in front of me. And you know this? Oh, don't cut in front of me now, because if he cuts that close, stay off. Stay off. He get his vortex from his engine, from Pratt and Whitney engine. We're going to just like twin tornadoes. If he gets too close, stay off, boy. Hold on here. I'm getting down on the deck. I'm going in. I'm getting down here. He ain't going to get me. I'm bent damn victory. He ain't going to get me there. They didn't get me over there. They're not going to get me over here now. Looks like some kind of rail gun coming out of that elevator, that flat area over there. That the doors opened up. It's got some kind of a weird-looking barrel on it with a light. And oh hell, they're doing some. They're shooting at me now. Oh god, no, baby, I'm going in. I think I'm going in.
 
 [00:56:46] Art Bell:  
