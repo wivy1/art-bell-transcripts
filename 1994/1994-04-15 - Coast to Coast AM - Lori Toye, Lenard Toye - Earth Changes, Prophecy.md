@@ -1947,7 +1947,13 @@ Right, that's what I understand.
 Yeah, took them into the future where they saw major cataclysmic earth changes.
 
 [01:56:35] Art Bell:  
-That I must say, parallel what you have here. It absolutely does. Yeah, there's no question. That's what struck me about this map. That's what caused me to do all this was looking at the map, and then I watched this program about prophecy.
+That I must say, parallel what you have here.
+
+[01:56:38] Lori Toye:  
+It absolutely does.
+
+[01:56:39] Art Bell:  
+Yeah, there's no question. That's what struck me about this map. That's what caused me to do all this was looking at the map, and then I watched this program about prophecy.
 
 Thank you very much, ma'am. I watched the program about prophecy, and by golly, you all seem to be saying about the same thing, very close to the same thing, Lori.
 
