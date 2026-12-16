@@ -524,7 +524,7 @@ For I mean, it forms this scaffolding is one thing that it starts to form starts
 Except for the dark matter.
 
 [00:55:46] Richard Massey:  
-Yeah, except there's this extra stuff that sort of acts as this glue, if you like, a gravitational glue. Just because there's a lot of dark matter and it has gravity, it holds these spinning galaxies together. And so it really is the it's the glue which which holds together galaxies. And in fact, if you can even look on larger scales, clusters of galaxies actually orbit around each other very fast, and you'd expect galaxies to fly off into outer space. So actually, the universe as a whole, everything is held together by dark matter.
+Yeah, except there's this extra stuff that sort of acts as this glue, if you like, a gravitational glue. Just because there's a lot of dark matter and it has gravity, it holds these spinning galaxies together. And so it really is the it's the glue which which holds together galaxies. And in fact, you can even look on larger scales. Clusters of galaxies actually orbit around each other very fast, and you'd expect galaxies to fly off into outer space. So actually, the universe as a whole, everything is held together by dark matter.
 
 [00:56:18] Art Bell:  
 Okay, so actually, it should be possible to make the. Certainly, we we can figure out what the the mass of something is and the speed at which it's as you point out spinning, and and we can say to ourselves, all right, at this rate of spin, there's not enough gravity to be holding all of this together, so it has to be dark matter or something, as you put it, a glue, holding it, holding everything together.
