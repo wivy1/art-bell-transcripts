@@ -220,7 +220,7 @@ As you get older, you tend to realize your own mortality more, and so you think 
 [00:21:44] John Ronner:  
 I think there's a tendency for most of us who develop normally to become more spiritual as we get older. The process is called maturing. I think this is happening in the culture at large. I think the intellectual elite is changing its mind about the basic nature reality, and I think you see signs of this change of mind. You see it in the media, for example.
 
-Last year we had a whole raft of specials on angel encounters in which the spiritual and the metaphysical is given the best. I would say that the spiritual and metaphysical subjects are getting the best press today than they than they ever have in my lifetime, and I have a clear memory going back to the early '60s, and I can remember in the '60s as a you know as a teenager sitting on the front porch of my duplex in Alabama, you know, reading the newspapers or whatever. If anybody dared to express a metaphysical experience, heaven help them, you know, because they were immediately surrounded by an they were immediately followed in the print report or the or the broadcast by an expert saying they had seen the planet Venus or the
+Last year we had a whole raft of specials on angel encounters in which the spiritual and the metaphysical is given the best. I would say that the spiritual and metaphysical subjects are getting the best press today than they ever have in my lifetime, and I have a clear memory going back to the early '60s, and I can remember in the '60s as a you know as a teenager sitting on the front porch of my duplex in Alabama, you know, reading the newspapers or whatever. If anybody dared to express a metaphysical experience, heaven help them, you know, because they were immediately surrounded by an they were immediately followed in the print report or the or the broadcast by an expert saying they had seen the planet Venus or the
 
 [00:22:44] Art Bell:  
 Oh, John, I could tell you so many stories, John. We're at the bottom of the hour. Hold on, we'll be right back to you. Believe me, doing a standard five hour per night talk show on regular subjects during the week and then doing this on the weekend gives everybody in the world an opportunity to take a cheap shot at me. I'm used to it. We'll be right back.
@@ -821,7 +821,7 @@ Another, a quick story here. I probably shouldn't mention the person's name beca
 Gotta be quick, sir.
 
 [01:20:42] Caller 4:  
-He was. We were at a dinner club. A blonde gentleman come up to the table and said, "Sir, God loves you." And this person was so moved by it, he did his best to get a hold of the head waiter and the people of the club and said, "I want to thank that blonde man for saying that." Is sir, we have no blonde waiters.
+He was. We were at a dinner club. A blonde gentleman come up to the table and said, "Sir, God loves you." And this person was so moved by it, he did his best to get a hold of the head waiter and the people of the club and said, "I want to thank that blonde man for saying that." He said, "Sir, we have no blonde waiters."
 
 [01:21:03] Art Bell:  
 All right, well, we'll hold it there, and I'll extend that. There are all these stories going around, John, about the hitchhiker, Gabriel's horn.
@@ -1096,7 +1096,7 @@ The books themselves are probably pretty widely available. They've been in the c
 You can get that most major bookstores
 
 [01:45:27] John Ronner:  
-And many of the minor ones. It's had it's been a bestseller for some years and it's got pretty widespread distribution. And I wrote that one first back in '85, when I was a young reporter, and I wanted to, I wanted to do a journalistic treatment of the subject of angels because many of the books were kind of strident religious tracts, forcefully putting forth this author's viewpoint or that. And I thought, gee, it would be nice to rise above the fray and just provide journalistic, objective information to the extent I could.
+And many of the minor ones. It's had it's been a bestseller for some years and it's got pretty widespread distribution. And I wrote that one first back in '85, when I was a young reporter, and I wanted to do a journalistic treatment of the subject of angels because many of the books were kind of strident religious tracts, forcefully putting forth this author's viewpoint or that. And I thought, gee, it would be nice to rise above the fray and just provide journalistic, objective information to the extent I could.
 
 [01:45:54] Art Bell:  
 I'm sure many criticize you for that, don't they?
