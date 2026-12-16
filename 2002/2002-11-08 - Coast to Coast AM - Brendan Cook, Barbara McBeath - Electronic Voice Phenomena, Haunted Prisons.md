@@ -434,10 +434,10 @@ Thank you.
 Thanks for being back. You didn't hear the show in the first hour, did you? And I had a couple of comments about you all, and we talked about it a little bit.
 
 [00:45:46] Brendan Cook:  
-No, unfortunately, we didn't. Yeah.
+No, unfortunately, we didn't.
 
 [00:45:47] Art Bell:  
-Okay. Well, that's life. I'm going to tell you a little bit of what was said, and before we get into these, and I know we've got quite a scary lineup tonight, but my wife, Ramona, doesn't listen to this show. When you all are on, she'll listen to a little bit of it, but it creeps her out, and not much creeps her out. Believe me, but it creeps her out so badly. It. She is of the view that listening to this and listening to these voices, ostensibly probably the voices of the dead, opens doors for you as you listen that you might not be able to close. Opens doors that might create an experience that might create an atmosphere that will cause an experience to occur to you. That's what she thinks. What do you think?
+Yeah, okay. Well, that's life. I'm going to tell you a little bit of what was said, and before we get into these, and I know we've got quite a scary lineup tonight, but my wife, Ramona, doesn't listen to this show. When you all are on, she'll listen to a little bit of it, but it creeps her out, and not much creeps her out. Believe me, but it creeps her out so badly. It. She is of the view that listening to this and listening to these voices, ostensibly probably the voices of the dead, opens doors for you as you listen that you might not be able to close. Opens doors that might create an experience that might create an atmosphere that will cause an experience to occur to you. That's what she thinks. What do you think?
 
 [00:46:49] Barbara McBeath:  
 Well, I have heard that discussing it, even the subject matter, can open the a door or something.
