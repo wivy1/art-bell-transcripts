@@ -5,7 +5,7 @@
 **Topics:** Prophecy, Precognition  
 
 [00:00:31] Art Bell:  
-From the High Desert and the Great American Southwest, I bid you all good evening or good morning wherever you may be across this great land of ours and well beyond, from the Tahitian and Hawaiian Islands out west to the Caribbean in the east, south into South America, north all the way to the Pole, and worldwide on the internet. Thank you, `Broadcast.com`. This is Coast to Coast AM, and I'm Art Bell. Well, Happy Thanksgiving. If that's where you are, if you're in one of those time zones, Happy Thanksgiving. It is now racing across the country toward me, and I don't know how many miles an hour. I guess a time zone an hour, maybe that way. It'll be here at midnight, and I will have my Thanksgiving dinner, which I will tell you all about. I don't know, probably about three or four o'clock in the morning. That's the way it works around here, this household where we keep rather strange hours. Next hour, we're going to be hearing from a prophet. His name is Alan Vaughan. He's written a new book called Visions of Nostradamus and Other Prophets. He is the world's most successful predictor, and this is not an idle claim. This is not, as I one night said, he bills himself. This is, as a matter of fact, documented very carefully. And he will obviously come on the air. He's a PhD. He'll come on the air and will make predictions and talk to us about prediction. As a matter of fact, he even says he can teach you how to be a prophet. So it should be very interesting, very interesting.
+From the High Desert and the Great American Southwest, I bid you all good evening or good morning wherever you may be across this great land of ours and well beyond, from the Tahitian and Hawaiian Islands out west to the Caribbean in the east, south into South America, north all the way to the Pole, and worldwide on the internet. Thank you, `broadcast.com`. This is Coast to Coast AM, and I'm Art Bell. Well, Happy Thanksgiving. If that's where you are, if you're in one of those time zones, Happy Thanksgiving. It is now racing across the country toward me, and I don't know how many miles an hour. I guess a time zone an hour, maybe that way. It'll be here at midnight, and I will have my Thanksgiving dinner, which I will tell you all about. I don't know, probably about three or four o'clock in the morning. That's the way it works around here, this household where we keep rather strange hours. Next hour, we're going to be hearing from a prophet. His name is Alan Vaughan. He's written a new book called Visions of Nostradamus and Other Prophets. He is the world's most successful predictor, and this is not an idle claim. This is not, as I one night said, he bills himself. This is, as a matter of fact, documented very carefully. And he will obviously come on the air. He's a PhD. He'll come on the air and will make predictions and talk to us about prediction. As a matter of fact, he even says he can teach you how to be a prophet. So it should be very interesting, very interesting.
 
 In the meantime, let us see what is going on in the real world. Same old stuff, same old, same old. Independent Counsel Kenneth Starr and three of his prosecutors outlined during an interview Wednesday night what they felt were the more troubling aspects of their investigation of the president. Starr and his aides, appearing on ABC News 20/20, said Clinton's grand jury testimony in August and the discovery last January that, in their view, the president had tried to influence the testimony of Secretary Betty Currie disturbed them the most. From that came the allegations of perjury and jury tampering. Clinton Lewinsky answer is due. This one is interesting. House Judiciary Committee Chairman Henry Hyde warned Wednesday he would subpoena answers to 81 questions, not 20, but 81, mind you, that he had sent President Clinton unless the written responses get there by Monday. Defense attorney responded, as the chairman knows full well, we will be providing our response by Friday. Officials from both parties say it's very unlikely the panel will consider any articles of impeachment beyond the Monica Lewinsky affair. Doctor Jack Kevorkian was released on three quarters of a million dollars personal bond after being arraigned Wednesday on charges of first-degree murder, criminal assistance to a suicide, and delivery of a controlled substance, the prosecutor who charged him, he brought it upon himself. This broadcast on 60 Minutes, where Kevorkian assisted in the death of a man with Lou Gehrig's disease. And speaking of disease, here's a sad one. Michael J. Fox, who's only 37 years old, currently the star of TV's Spin City, is revealing that he has Parkinson's disease. By talking about the incurable disease, he feels he can help himself, his family, and sufferers of that disease. He will continue to work on the show. 37 years old, a pretty tough rap at that age, a little early.
 
@@ -640,7 +640,7 @@ And we just had a subway strike there in New York, and she asked me, " Well, wha
 At this point, you were not recording your.
 
 [00:51:28] Alan Vaughan:  
-No, no, I was just astonished. I thought, " How on earth is that possible?" And then I began to research the topic, and it was introduced to Eileen Garrett, who was a medium and the founder of the Parapsychology Foundation in New York. She invited me to use her library, and I did. And then one day she invited me to lunch and said, " Well, how are you doing?" I said, " Well, I've run out of books. I've got to find people now who can do this." And so she gave me a grant to go to Europe to consult with mediums, particularly to see if they could predict the future. And also, I studied in Germany about prophetic dreams.
+No, no, I was just astonished. I thought, " How on earth is that possible?" And then I began to research the topic and was introduced to Eileen Garrett, who was a medium and the founder of the Parapsychology Foundation in New York. She invited me to use her library, and I did. And then one day she invited me to lunch and said, " Well, how are you doing?" I said, " Well, I've run out of books. I've got to find people now who can do this." And so she gave me a grant to go to Europe to consult with mediums, particularly to see if they could predict the future. And also, I studied in Germany about prophetic dreams.
 
 [00:52:11] Art Bell:  
 Now you're documented at 54% accuracy, and a lot of people might sit out there and say, " Huh, 54%-just over half. Big deal." But what they're not thinking about is
@@ -718,7 +718,7 @@ And it was just agonizing because I had been brought up, you know, and not to be
 In fact, stay a hundred million miles away from it for fear of ridicule.
 
 [00:54:55] Alan Vaughan:  
-Yeah, well, there's the real danger of their losing their job if they get interest.
+Yeah, well, there's the real danger of their losing their job if they get interested.
 
 [00:54:59] Art Bell:  
 Yes, there is.
@@ -832,7 +832,7 @@ I investigated those sightings, the times when people see UFOs, they see aliens,
 Yes. Yes.
 
 [01:01:54] Alan Vaughan:  
-Now this was in collaboration with a researcher in the paranormal, especially a Bigfoot named Peter Gutilla. So he was able to find all this data and send it over to me, and I looked at the you know the tables of geomagnetic activity. A physicist's friend wrote computer software to analyze all this, and so we got a very significant effect that links ESP, precognition, UFOs, all these with other dimensions, and that. But that's why time is, shall I say, subjective. It's not. It doesn't stay put.
+Now this was in collaboration with a researcher in the paranormal, especially a Bigfoot named Peter Gutilla. So he was able to find all this data and send it over to me, and I looked at the you know the tables of geomagnetic activity. A physicist friend wrote computer software to analyze all this, and so we got a very significant effect that links ESP, precognition, UFOs, all these with other dimensions, and that. But that's why time is, shall I say, subjective. It's not. It doesn't stay put.
 
 [01:02:40] Art Bell:  
 Well, for us in this dimension, time is precisely linear. In other words, I can sit here and watch the clock ticking my life away. But I'm very much open to the possibility that there is there are other dimensions. In fact, theoretical physicists in this country now, some of the best minds, are beginning to suggest there are dimensions, perhaps as many as ten or twelve or more.
@@ -856,7 +856,7 @@ Yeah. Well, many people have suggest, many scientists have suggested consciousne
 All right, and
 
 [01:03:51] Alan Vaughan:  
-It can vary, though. I've certainly have noticed this interviewing people who've had very dramatic psychic experiences, or even just emotional experiences. No, their watches will stop.
+It can vary, though. I've certainly noticed this interviewing people who've had very dramatic psychic experiences, or even just emotional experiences. No, their watches will stop.
 
 [01:04:03] Art Bell:  
 Huh?
@@ -1150,7 +1150,7 @@ Oh, it's priceless.
 Must have been priceless.
 
 [01:34:24] Alan Vaughan:  
-A wonderful expression. But at any rate, you know, this is coming to head very soon in Congress. The experts are now saying, " Well, gee, the Republicans haven't got the votes to push an impeachment through, so maybe they'll settle for something else."
+A wonderful expression. But at any rate, you know, this is coming to a head very soon in Congress. The experts are now saying, " Well, gee, the Republicans haven't got the votes to push an impeachment through, so maybe they'll settle for something else."
 
 [01:34:39] Art Bell:  
 Well,
@@ -1762,7 +1762,7 @@ Well, I as I recall, your telling of that you were in Paris in a hotel,
 Yes, yes,
 
 [02:21:46] Alan Vaughan:  
-And you suddenly, your consciousness suddenly shot out the top of your head and a whoosh, and up through the roof and into the sky, and you could look down and see the.
+And you suddenly, your consciousness suddenly shot out the top of your head and a whoosh, and up through the roof and into the sky, and you could look down and see the-
 
 [02:21:59] Art Bell:  
 I was above Paris.
@@ -2032,7 +2032,7 @@ I think synchronicity provides signposts of life.
 Right.
 
 [02:40:35] Alan Vaughan:  
-It lets you know if something's going right, and also lets you know something's going wrong when the coincidences are negative.
+It lets you know if something's going right, and also lets you know if something's going wrong when the coincidences are negative.
 
 [02:40:43] Caller 10 (Catherine):  
 Yeah, but I mean, you know, when you okay, well, I guess I should word it a little bit differently. Like when you notice the coincidences that are happening in your life, it seems like sometimes, or maybe it's just me, and I don't think it is just me, but you'll notice them more frequently than
@@ -2203,10 +2203,10 @@ Dr. Vaughan, you were talking a while ago about some monks in Tibet that had gon
 That's right. They created a circle of dryness for the during the duration of their ceremony.
 
 [02:49:28] Caller 11 (Vince):  
-Right. I have personally done this by myself twice, and I've done it with a friend, a feller that actually basically showed me how to do it. Did it with him once, and all three of these were good-sized storms. We had a good reason all three times. There was a real good reason for doing it. I've never tried it since. I had we had some artwork out on the first time when he taught me how to do it with a big major storm coming. It rained all around us. We it was close enough to where we got blown over spray, but nothing you know to amount to anything. The other two times I had about $50,000 worth of test equipment sitting on the ground, and I just made up my mind. It took forever to set it all up, and it took a long time to take it down. I could see the rain coming. I just made up my mind. I ain't gonna get wet, and I didn't. Again, it was close enough to get a little bit of spray, but you know, some blown in mist, but nothing serious. And I don't know whether it amounts to anything or not. But I've also been hit by lightning. I was a telephone man for years, and this is where all of this was happening.
+Right. I have personally done this by myself twice, and I've done it with a friend, a feller that actually basically showed me how to do it. Did it with him once, and all three of these were good-sized storms. We had a good reason all three times. There was a real good reason for doing it. I've never tried it since. I had we had some artwork out on the first time when he taught me how to do it with a big major storm coming. It rained all around us. We it was close enough to where we got blown over spray, but nothing you know to amount to anything. The other two times I had about $50,000 worth of test equipment sitting on the ground, and I just made up my mind. It took forever to set it all up, and it took a long time to take it down. I could see the rain coming. I just made up my mind. I ain't gonna get wet, and I didn't. Again, it was close enough to get a little bit of spray, but you know, some blown in mist, but nothing serious. And I don't know whether it amounts to anything or not. But I've also been hit by lightning. I was a telephone man for years, and this is where all of this was happening. You know, for whatever that's worth.
 
 [02:50:48] Alan Vaughan:  
-Well, for whatever that. Could you share with us what your friend taught you to do?
+Could you share with us what your friend taught you to do?
 
 [02:50:54] Caller 11 (Vince):  
 Basically, this was back in the old hippie days. Back in end of the sixties, early seventies, naturally, and we started out disappearing clouds together.
