@@ -316,7 +316,7 @@ You got to give me the kiss, David.
 [00:24:51] David John Oates:  
 Oh, oh, yeah, the kiss. Okay, we'll do that and do a couple of other naughty ones on Bill Clinton. All right. Here's Bill Clinton being talked about how he avoids being unduly influenced.
 
-[00:25:05] Reporter (recording):  
+[00:25:05] Jim Lehrer (recording):  
 President, the senator mentioned trial lawyers and campaign. That means campaign financing. How do you personally avoid being unduly influenced by people who give you money or give you services in your campaigns?
 
 [00:25:20] Bill Clinton (recording):  
