@@ -22,148 +22,148 @@ Oh, no kidding.
 [00:02:43] Linda Moulton Howe:  
 Yes, and this afternoon, I talked with Ted Randall and Dave Fluehe, owner of Dave's Covert Surveillance in Hartsville, who provides electronic camera and video security monitoring equipment for businesses. My news reports about the Hartsville phenomena are posted in the Environment section of my website `www.earthfiles.com`, along with several photographs of some of the many dead birds found scattered all over the large mile-long city park. On July 6 in the afternoon, Dave Fluehe was in an insurance company mile away from WJKM. Later in the afternoon, when more electronic interference occurred.
 
-[00:03:23] Dave Fluehe:  
+[00:03:23] Dave Fluehe (recording):  
 Again, huh? The only thing that I noticed was that the lights dimmed once. The computers kind of flickered, and says, "What world was that?" To one of the girls in there, and she says, "Oh, we've been having this problem all day." I don't really know what time it was. It was probably in the late afternoon, sometime when this happened. She mentioned something about that the electrician was already out here once, breaker box.
 
-[00:03:52] Linda Moulton Howe:  
+[00:03:52] Linda Moulton Howe (recording):  
 And this insurance company is how far from the radio station and the newspaper?
 
-[00:03:57] Dave Fluehe:  
+[00:03:57] Dave Fluehe (recording):  
 Would probably be willing to say maybe a mile
 
-[00:04:02] Linda Moulton Howe:  
+[00:04:02] Linda Moulton Howe (recording):  
 And a half?
 
-[00:04:03] Dave Fluehe:  
+[00:04:03] Dave Fluehe (recording):  
 A mile and a half.
 
-[00:04:04] Linda Moulton Howe:  
+[00:04:04] Linda Moulton Howe (recording):  
 Yeah, a mile and a half. And had they had any computer equipment actually go out?
 
-[00:04:08] Dave Fluehe:  
+[00:04:08] Dave Fluehe (recording):  
 No, it wasn't smoke. There was nothing there that was smoky. Just there was a real groaning sound like Ted had described. It was like a-
 
-[00:04:16] Linda Moulton Howe:  
+[00:04:16] Linda Moulton Howe (recording):  
 Oh, they had a morning impact out there as there had been at the radio station and the newspaper in the center of town, and then you're there in the afternoon, and you're experiencing firsthand seeing lights flicker.
 
-[00:04:28] Dave Fluehe:  
+[00:04:28] Dave Fluehe (recording):  
 And that's all. Hearing what the electrician say, they couldn't figure it out. It baffled the heck out of them.
 
-[00:04:32] Linda Moulton Howe:  
+[00:04:32] Linda Moulton Howe (recording):  
 Ted, you're there. Why do you think the grounding efforts that you've done are not working?
 
-[00:04:36] Ted Randall:  
+[00:04:36] Ted Randall (recording):  
 I believe because the grounding efforts to the radio station and normal grounding on the telephone system and all of that, the grounds were burned in two. I was telling Linda, we have a static drain choke on the tower. We also have a lightning choke.
 
-[00:04:54] Linda Moulton Howe:  
+[00:04:54] Linda Moulton Howe (recording):  
 Did it burn those up?
 
-[00:04:55] Ted Randall:  
+[00:04:55] Ted Randall (recording):  
 No. I believe a lot of the energy entered through the antenna system, but there was. It's not just a cut and dry thing. In other words, you're not dealing with everything's properly grounded. I mean, Dave will account for that.
 
-[00:05:06] Dave Fluehe:  
+[00:05:06] Dave Fluehe (recording):  
 Yeah, yeah, it is. Everything is grounded and grounded and grounded and bypassed and grounded some more. You know. So it's not a lack of a ground. You know.
 
-[00:05:14] Ted Randall:  
+[00:05:14] Ted Randall (recording):  
 Yeah, I don't know either. It was also suggested by a, I guess, a physicist, that it was probably a lightning strike that would do this. And my comment was is that I mean I've dealt with lightning over and over again, putting stations back on the and repairing all sorts of damage from lightning. And I've seen dead animals and things around tower sites. Yeah, but there was no lightning on Friday. Well, they were talking about clear day, clear sky lightning, a phenomenon that takes place. But even then, these birds were from one end of city park to the other, which is how many square. I mean, we've got at least a mile in diameter.
 
-[00:05:53] Dave Fluehe:  
+[00:05:53] Dave Fluehe (recording):  
 Right. I actually picked up one of the dead birds of several days after I apparently this had happened. Ted had told me about it. I went down there and did some investigating, and it didn't look like a lot of the trees that had been burned looked like looked kind of like sunburn. Is what it looked like. It didn't look kind of like microwave radiation because I've done a lot of experimenting with that.
 
-[00:06:08] Linda Moulton Howe:  
+[00:06:08] Linda Moulton Howe (recording):  
 It did not look like microwave.
 
-[00:06:09] Dave Fluehe:  
+[00:06:09] Dave Fluehe (recording):  
 No, it did not look like microwave radiation. It looked like that there could be a possibility of electrostatic discharge. When I looked at the bird, it looked like it had been fried.
 
-[00:06:19] Linda Moulton Howe:  
+[00:06:19] Linda Moulton Howe (recording):  
 Ted, this morning at 4 a.m. on you had another power surge at the radio station that caused more problems.
 
-[00:06:27] Ted Randall:  
+[00:06:27] Ted Randall (recording):  
 Right, and I'm just very curious. Did you lose power in Hartsville this morning, or do you not?
 
-[00:06:35] Dave Fluehe:  
+[00:06:35] Dave Fluehe (recording):  
 Yes, as a matter of fact, it did, and I called the sheriff's department on it. Knocked out all the cameras and had to reset my clock. It was about four, four thirty in the morning, and I called the sheriff's department. She said it only went off for a couple of seconds. Over here, it went off for about a minute.
 
-[00:06:46] Linda Moulton Howe:  
+[00:06:46] Linda Moulton Howe (recording):  
 And did anybody know of anything that occurred in-
 
-[00:06:49] Dave Fluehe:  
+[00:06:49] Dave Fluehe (recording):  
 No, sheriff's department didn't know either.
 
-[00:06:52] Ted Randall:  
+[00:06:52] Ted Randall (recording):  
 No, and I've not been able to get an answer that there was a gentleman from Tri County Electric out to the station today that said they're replacing all the wires, all the feed to City Park. And he couldn't tell me why they were doing that. And I asked him why it went out this morning at 4:30. And once again, he didn't know anything about it. We made the decision that we're moving all the computers and everything to Cedar Vine Manor, and we're gonna because we just we can't continue this. This morning we lost a couple of network cards, and we're down for a long period of time. Well, don't you know what that what it caused you there at the with your cameras and whatnot?
 
-[00:07:28] Dave Fluehe:  
+[00:07:28] Dave Fluehe (recording):  
 Oh yeah.
 
-[00:07:29] Ted Randall:  
+[00:07:29] Ted Randall (recording):  
 So where we've got to move. We're just going to have to get it out of there until we can figure out what the problem is.
 
-[00:07:33] Linda Moulton Howe:  
+[00:07:33] Linda Moulton Howe (recording):  
 And the bottom line is that there was a dramatic upsurge of this on July 6 that caused so many problems. But you had been having these power surges before July 6. You've been since July 6. Frankly, had some something that falls in the category of seismic activity, whatever the source was. And even today, July 18, you have yet another power surge that causes even more equipment problems. And you're going to have to move. And yet no one has an answer to the power surges before and after July 6.
 
-[00:08:06] Ted Randall:  
+[00:08:06] Ted Randall (recording):  
 Well, maybe it's just we haven't asked the right questions or tickled the right person to get the answer answered. Somebody knows what's going on. And to create that kind of energy field would take something just astronomical as far as the energy to you know would take to generate that kind of energy.
 
 [00:08:20] Linda Moulton Howe:  
 Today I talked about the July 6 incident with Professor Michael Kelley, electrical engineer and physicist at Cornell University, who researches the Earth ionosphere and was a consultant on the construction of the HAARP facility in Gakona, Alaska. That was built to transmit bursts of microwave energy at the ionosphere in order to study it. Professor Kelley looked at my `earthfiles.com` news report about Hartsville while we were on the phone, and this was his first reaction.
 
-[00:08:49] Michael Kelley:  
+[00:08:49] Michael Kelley (recording):  
 All right, it's pretty mysterious.
 
-[00:08:51] Linda Moulton Howe:  
+[00:08:51] Linda Moulton Howe (recording):  
 And how much energy would it take to cause all of the effects that were noticed in both of those buildings?
 
-[00:09:00] Michael Kelley:  
+[00:09:00] Michael Kelley (recording):  
 Oh, shoot. About the only thing I could think of that has that sort of energy density is, like, by man-made, excluding nuclear weapons. That's a lot. That took a lot of energy to do. It would be not too easy to calculate that.
 
-[00:09:22] Linda Moulton Howe:  
+[00:09:22] Linda Moulton Howe (recording):  
 So whatever happened in Hartsville, Tennessee, was a lot of energy concentrated where those two buildings were.
 
-[00:09:28] Michael Kelley:  
+[00:09:28] Michael Kelley (recording):  
 Yeah, looks like it to me.
 
-[00:09:29] Linda Moulton Howe:  
+[00:09:29] Linda Moulton Howe (recording):  
 And in the work that you've done with exploring the ionospheric layer from other places, have you ever consulted or been involved with any information directly about what the Pentagon may be working on in terms of EMP pulse weapons?
 
-[00:09:52] Michael Kelley:  
+[00:09:52] Michael Kelley (recording):  
 No more than you would by reading the paper.
 
-[00:09:55] Linda Moulton Howe:  
+[00:09:55] Linda Moulton Howe (recording):  
 Do you know if anybody has even experimented in a military way from the pulses of energy from satellites or planes?
 
-[00:10:09] Michael Kelley:  
+[00:10:09] Michael Kelley (recording):  
 No, just to the extent that they're directed energy weapons program, and you know those are, I guess, thought to be space-based weapons. See, a lot of this stuff doesn't work unless it's in vacuum. So, you know, directed energy beams, they don't do great in air. So they're sort of vacuum-related things. You can put a lot of energy into something like that, but it's pretty hard to propagate it in the thick atmosphere. You know, laser beams you can use because they're light and go through the atmosphere. But this is not a laser beam. So, and it wouldn't be a laser beam because, well, laser beams, they're going to be energy intensive. They've got to be tiny. This obviously wasn't tiny, and it covered a big area.
 
-[00:11:12] Linda Moulton Howe:  
+[00:11:12] Linda Moulton Howe (recording):  
 So the laser itself couldn't be used to transmit an enormous amount of energy that could sort of burst over a wider area?
 
-[00:11:18] Michael Kelley:  
+[00:11:18] Michael Kelley (recording):  
 No. The laser beam can carry its energy, and it's the reason it's effective is the energy is focused in a very tiny place. That doesn't mean there's a lot of energy there. If you focus a joule of energy down into a few microns, it'll burn a hole through anything, but it's not gonna have a huge effect except right on that one little spot. So you have to be careful when you talk about- It can be high energy density, but almost no real energy.
 
-[00:11:42] Linda Moulton Howe:  
+[00:11:42] Linda Moulton Howe (recording):  
 Is there anything about the witnesses' descriptions, both in the newspaper building and in the radio station, of hearing the what sounded like a power hum surge followed by the light, and then another power surge followed by light again?
 
-[00:11:58] Michael Kelley:  
+[00:11:58] Michael Kelley (recording):  
 Well, it sounds like to me in- that I've heard of, would be ball lightning. Not to look on as a plasma, but God knows how it's formed. It's a real mystery. And it, you know, it didn't sort of last around eerily, supporting itself by electromagnetic forces, I guess. It's a very mysterious thing to me, anyway. I wouldn't be at all surprised if that didn't make a sound.
 
-[00:12:29] Linda Moulton Howe:  
+[00:12:29] Linda Moulton Howe (recording):  
 Would it cause a flash of light in the building? As that woman said, it was like seeing a block of light on the wall opposite to her.
 
-[00:12:39] Michael Kelley:  
+[00:12:39] Michael Kelley (recording):  
 Yeah, that sounds more like a flash of lightning. Ball lightning could do that if it's moving around. It could go something, in and out of your field of view and create that effect.
 
-[00:12:47] Linda Moulton Howe:  
+[00:12:47] Linda Moulton Howe (recording):  
 And what would provoke the formation of ball lightning on a clear, sunny day?
 
-[00:12:54] Michael Kelley:  
+[00:12:54] Michael Kelley (recording):  
 I don't know, but what happens, you know, it's rare. But sitting there with a lightning rod, 400 feet in the air, that's how that power is. You know, it's never going to happen. That would happen on a radio station, I would think.
 
-[00:13:10] Linda Moulton Howe:  
+[00:13:10] Linda Moulton Howe (recording):  
 Is there any reason why the bird's wings, as opposed to their feet or something, why the bird's wings would burn off?
 
-[00:13:22] Michael Kelley:  
+[00:13:22] Michael Kelley (recording):  
 What the- you know, like a lightning rod further itself, or any object that's pointed, like the tip of a tree, anything that has any pointedness to it, when an electric field's around it, it concentrates on that point. And you can imagine these feathers would have that property. So if this was some sort of discharge, then the tips of these wings would be more susceptible than, of course, the top of a radio tower. The electricity will get concentrated by the fact that there's a-
 
 [00:13:58] Linda Moulton Howe:  
