@@ -1538,10 +1538,10 @@ Thought you said you had some breaking news on that about a month ago.
 I never heard nothing. No, I have had William Thomas on a number of times, and I'm sure you've heard what he's had to say about them.
 
 [02:16:00] Caller 8 (Jason):  
-Yeah, I've heard what he has to say, but no one has any answers.
+Yeah, I've heard what he has to say, but no one has any answers. That's the weird thing about it.
 
 [02:16:03] Art Bell:  
-That's the weird thing about it. I know. I really think something is going on, but I don't. I'm not the guy with the answers. Yep, I'm not the guy with the answers. I honestly don't know.
+I know. I really think something is going on, but I don't know. I'm not the guy with the answers. Yep, I'm not the guy with the answers. I honestly don't know.
 
 [02:16:16] Caller 8 (Jason):  
 I like your new like noise between breaks. That's interesting.
