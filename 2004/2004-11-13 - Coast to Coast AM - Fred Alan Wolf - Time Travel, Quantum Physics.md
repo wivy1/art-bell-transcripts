@@ -1990,7 +1990,7 @@ I know. I know. That's what's so remarkable about consciousness. It actually doe
 Well, this is some reality that you've laid out for us, and I guess that's how you think of all of this, right? As reality. I don't know what other word to use. When I said collision, I meant, well, You know, eventually, as we move forward in this timeline, there is going to be that moment where science is going to confirm something that was previously so metaphysical that people chuckled their tail ends off about it, and that's going to be a kind of a collision, right?
 
 [02:51:49] Fred Alan Wolf:  
-Well, we can call it that if you like to, but to be a collision has a kind of a violent overtone to it, and of course we physicists like to collide things together. That's what we do.
+Well, we can call it that if you like to, but to me, a collision has a kind of a violent overtone to it, and of course we physicists like to collide things together. That's what we do.
 
 [02:51:59] Art Bell:  
 You do, don't you? All right, my friend. Listen, thank you so much for being here. I hope your books and well, I guess I don't have to hope they are selling like crazy and will increasingly sell at a quickening rate. Professor, thank you for being here.
