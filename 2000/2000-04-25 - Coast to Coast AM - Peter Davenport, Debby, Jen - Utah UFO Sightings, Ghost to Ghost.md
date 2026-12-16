@@ -2036,7 +2036,13 @@ Right. So anyway, we finally got set up. First of all, we're talking brand new e
 Caught on fire.
 
 [02:06:50] Caller 15:  
-Yes. And the third truck. Are you familiar? You know the forty-foot trailers. You know vans. Oh, I've seen them. Yeah. Okay. The third truck. He's halfway up the hill, and the trailer broke in half.
+Yes. And the third truck. Are you familiar? You know the forty-foot trailers. You know vans.
+
+[02:06:56] Art Bell:  
+Oh, I've seen them.
+
+[02:06:57] Caller 15:  
+Yeah. Okay. The third truck. He's halfway up the hill, and the trailer broke in half.
 
 [02:07:05] Art Bell:  
 Well, that's beyond the pale. At that point, you've got to decide. This was not a project to be.
