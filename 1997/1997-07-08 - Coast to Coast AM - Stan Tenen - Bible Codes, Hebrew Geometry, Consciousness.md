@@ -311,7 +311,13 @@ A geometric form.
 Geometric form, a very simple form. In fact, a very simple set of forms that unfolded one to the other in a very simple, logical, and very universal and compact and elegant way. And what I found was, literally, what I had been seeing all these years. I've been studying all the sacred geometry, all the Platonic solids, all the vortex forms. Instead of just seeing this mishmash that I couldn't make sense of, bingo, the text of the Torah in Hebrew at the letter level, was producing these patterns in order, in a beautiful, elegant order that unfolded naturally.
 
 [00:53:23] Art Bell:  
-Stan, like looking at a living thing. I understand. Is there a way, for example, on a videotape? You may have already done it, and that's what the faxer may have been talking about. But is there a way with computer, modern computer graphic demos? You know, the graphic ability to actually show this occurring.
+Stan?
+
+[00:53:23] Stan Tenen:  
+Like looking at a living thing.
+
+[00:53:25] Art Bell:  
+I understand. Is there a way, for example, on a videotape? You may have already done it, and that's what the faxer may have been talking about. But is there a way with computer, modern computer graphic demos? You know, the graphic ability to actually show this occurring.
 
 [00:53:46] Stan Tenen:  
 We are working on a video right now, which we're hoping to make available to the cable stations and the networks when it's finished. There's no contracts have been signed. I've been working with some people in Seattle and maybe in San Francisco who have been working on computer graphic animations that literally show how this first letter point in the text blossoms and unfurls like a living thing.
