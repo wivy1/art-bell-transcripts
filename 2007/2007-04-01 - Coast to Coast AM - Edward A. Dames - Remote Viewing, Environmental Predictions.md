@@ -1176,55 +1176,55 @@ There's no context. It would be, I mean, the creator is a monad, but out of that
 [02:05:44] Art Bell:  
 Exactly. All right, Tim in Alberta, Canada. Your turn with Major Ed Dames.
 
-[02:05:49] Caller 15 (Tim):  
+[02:05:49] Caller 15 (Missing Learjet Tim):  
 Hey, gentlemen. How you at tonight?
 
 [02:05:51] Art Bell:  
 Well, I'm okay.
 
-[02:05:54] Caller 15 (Tim):  
+[02:05:54] Caller 15 (Missing Learjet Tim):  
 Calling from Cold Lake, Alberta. It's Missing Learjet Tim. It's funny. I haven't been on the site Coast to Coast for about a month and a half, and I was just sitting here ready to go to bed. And for some reason, I just said, " Hey, check Art Bell." And lo and behold, it's Major Ed Dames on.
 
 [02:06:08] Art Bell:  
 Yes.
 
-[02:06:08] Caller 15 (Tim):  
+[02:06:08] Caller 15 (Missing Learjet Tim):  
 What a treat! Hey, I've got a question about we this big seismic event. I don't think you guys touch on that tonight. We had a huge reporting at the 7.6 in the Solomon.
 
 [02:06:19] Art Bell:  
 Actually, it was 8.0. 8.0.
 
-[02:06:22] Caller 15 (Tim):  
+[02:06:22] Caller 15 (Missing Learjet Tim):  
 Okay, they've downgraded a bit then.
 
 [02:06:24] Art Bell:  
 No, no, no, no, no, no. That's upgrading, sir. And 8.0's not downgrading. It's upgrading. If you
 
-[02:06:31] Caller 15 (Tim):  
+[02:06:31] Caller 15 (Missing Learjet Tim):  
 Okay, I was just on the IRIS site. That's the worldwide one, and they've got it. They keep changing a bit as the time goes on, but they've got it at a 7.6 now. That's what they're. That's what's on the website.
 
 [02:06:43] Art Bell:  
 Well, whatever. There were actually two earthquakes. The first originally reported as eight. CNN also reported it as eight, and then there was a 6.7 or something like that that immediately almost followed it.
 
-[02:06:55] Caller 15 (Tim):  
+[02:06:55] Caller 15 (Missing Learjet Tim):  
 There's the aftershocks. Boy, those are pretty large for that's a big event. I'm wondering, like considering like the West Coast, there's all that Nostradamus quatrain that talks about the abyss opening at Easter. Now, whether it's a geographical or geological event, or maybe a social one, there's a good possibility that Easter, some year in the future, there could be you know a larger earthquake in here as well. Easter's next week for crying out loud, I guess. Hey, one thing about the honeybees.
 
 [02:07:26] Art Bell:  
 Yes.
 
-[02:07:27] Caller 15 (Tim):  
+[02:07:27] Caller 15 (Missing Learjet Tim):  
 You guys aware with the polar bears, what's going on up north there?
 
 [02:07:31] Art Bell:  
 Yes.
 
-[02:07:31] Caller 15 (Tim):  
+[02:07:31] Caller 15 (Missing Learjet Tim):  
 There's been a lot of misreporting on that, and you know I'm up in northern Canada, and a lot of people are you know they're reporting the cubs are drowning, and there's been some of that some of the bears have drowned. You know they're not in condition to swim because they're weak, because their hunting skills have been more or less taken away from them. Because what's going on with the polar bears is that you know they feed on the seals, but what's happened is that you know when the months are cold and the ice is there, the way they feed is that they wait by the air holes that the seals have. When the seals come up for air, they're right at the holes and they dive in with their head and they haul them out, and they feed on them. And what's happening is there's so much open water, the seals aren't making holes, they don't have to. So the bears are waiting on the ice holes, and the seals aren't even around. They don't have to come through the ice anymore.
 
 [02:08:16] Art Bell:  
 Okay, did you actually have a sir? Sir, do you have a question for Ed?
 
-[02:08:20] Caller 15 (Tim):  
+[02:08:20] Caller 15 (Missing Learjet Tim):  
 Yeah, it was just about the earthquake. If he has remoted anything for this month, that's it.
 
 [02:08:25] Art Bell:  
