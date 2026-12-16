@@ -439,14 +439,11 @@ I want to answer five questions as concisely as I can.
 [00:46:27] Art Bell:  
 Oh, well then,
 
-[00:46:29] Caller 6 (Brian):  
-Let's take
-
 [00:46:29] Art Bell:  
-Them one at a time, then. Okay,
+Let's take them one at a time, then.
 
 [00:46:31] Caller 6 (Brian):  
-Number one. Do I believe that the oil crisis is real? Yes, sir. I do believe it. I don't necessarily agree with the predictions. I mean, you had a guest. I don't know if it was you or George the other night. Had a guest about climate change and the the you know the erroneous predictions they have about the timeline of specific events. I don't necessarily know that we understand when certain things are going to come to head.
+Okay, number one. Do I believe that the oil crisis is real? Yes, sir. I do believe it. I don't necessarily agree with the predictions. I mean, you had a guest. I don't know if it was you or George the other night. Had a guest about climate change and the the you know the erroneous predictions they have about the timeline of specific events. I don't necessarily know that we understand when certain things are going to come to head.
 
 [00:47:01] Art Bell:  
 Actually, sir, I think that with the climate, just you know, stick with that for a second. Kilimanjaro is sticking its bare self up to the world right now, about 15 years before they thought it was going to happen. So if they're wrong, they seem to be wrong on the conservative side, not the other side. And anyway, you you do think there is a crisis?
