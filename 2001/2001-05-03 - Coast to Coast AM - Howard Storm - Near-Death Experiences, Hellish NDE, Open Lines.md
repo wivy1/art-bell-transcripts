@@ -1031,7 +1031,7 @@ Yeah. And they said, "Do you have any questions?" And I went like, "Questions?" 
 The audience is obviously going to want to know what you did ask and what kind of responses you got. Anything that we should know?
 
 [01:43:16] Howard Storm:  
-Well, there's such a range of things I could just, you know, go on for days about this, but I could give you a sample of.
+Well, there's such a range of things I could just, you know, go on for days about this, but I could give you a sample of some of the things.
 
 [01:43:23] Art Bell:  
 Please do, yes.
