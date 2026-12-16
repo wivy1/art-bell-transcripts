@@ -2156,73 +2156,73 @@ Yeah, it's a big difference. A dream is something that is fleeting and may you m
 [02:08:53] Art Bell:  
 Yeah, yeah, I'll witness that one for you. Wildcard line, you're on the air with Doctor Albert Taylor. Hi.
 
-[02:08:59] Caller 14:  
-Hi. Good morning, Art. Good morning, Albert. This is just for calling from Honolulu, Hawaii. Listening to you on KHVH AM 830.
+[02:08:59] Caller 14 (Christopher):  
+Hi. Good morning, Art. Good morning, Albert. This is Christopher calling from Honolulu, Hawaii. Listening to you on KHVH AM 830.
 
 [02:09:09] Art Bell:  
 Where the stupid time change has cost us an hour.
 
-[02:09:12] Caller 14:  
+[02:09:12] Caller 14 (Christopher):  
 I know, and you know what? Let me tell you. First of all, I like to compliment you, Art. Your juxtaposition of these two shows back to back last night and tonight, having the scientist, the empiricist scientist, and tonight the spiritual scientist. That's right. And it's a beautiful juxtaposition. I compliment you, and also you're a gentleman, a scholar, the way you handle both these opposing diametrically opposed views, and you've given both these men the respect they're due because they're both obviously highly intelligent individuals. Before I get to Albert's question, however, Albert, it's a pleasure to speak with you.
 
 [02:09:50] Albert Taylor:  
 Thank you.
 
-[02:09:50] Caller 14:  
+[02:09:50] Caller 14 (Christopher):  
 I've got something to report to you, Art. It's a great concern.
 
 [02:09:53] Albert Taylor:  
 Yes.
 
-[02:09:53] Caller 14:  
+[02:09:53] Caller 14 (Christopher):  
 Okay. The other night, a couple nights ago, you had the guests on talking about the air traffic controller and the, you know, talking about the trails. Yes. Okay. Well, in the middle of this show, the local radio station here, somebody pulled the plug. They didn't just pull the plug. They couldn't actually pull the plug on your show. What they did was they ran commercials on top of key segments of the show. And if it happened once, you'd say, " Oh, it was an accident. Programmer hit the wrong switch or something." But these are repeated several times throughout the show, right at peak points, and for prolonged periods, I recorded it actually, and I'm going to send you a copy for your own reference.
 
 [02:10:36] Art Bell:  
 Obviously, a chemtrail executive,
 
-[02:10:40] Caller 14:  
+[02:10:40] Caller 14 (Christopher):  
 Somebody, and I'm wondering if how many others in the United States, if people should maybe report these kind, if they're having these things and they relegate it to some kind of oh it was a mistake, but when in fact it's some deliberate attempt to try to prevent information from being freely.
 
 [02:10:55] Art Bell:  
 So now that we know, our network has ways of dealing with these people.
 
-[02:10:59] Caller 14:  
+[02:10:59] Caller 14 (Christopher):  
 Well, yeah,
 
 [02:11:00] Art Bell:  
 But it ain't. It ain't. No, it ain't pretty.
 
-[02:11:03] Caller 14:  
+[02:11:03] Caller 14 (Christopher):  
 No, well, believe me,
 
 [02:11:06] Art Bell:  
 Trust me. We know now. That's enough. Go ahead and ask your question.
 
-[02:11:08] Caller 14:  
+[02:11:08] Caller 14 (Christopher):  
 Okay, Ham. By the way, I'm going to send that to your P.O. box. It's on the website.
 
 [02:11:12] Art Bell:  
 That's just fine. Yes.
 
-[02:11:14] Caller 14:  
+[02:11:14] Caller 14 (Christopher):  
 Okay, good, Albert. You know, my question is this: I've had some out of body experiences, and I had the usual terrifying one, the feeling of the hands gripping, trying to drag you out of your body, kind of thing. And you know, and I've tried for a long time to overcome that because, well, you know, it has to do with the you know a religious background. Okay. Now, I think the last night's guest was hitting on some topics. He was saying we don't have any evidence the realm of spirit. Okay. I think science, for the longest time, has got has gotten a stick in their rear about anything spiritual because they connect it with religion, which has obviously been having a filling us with all kinds of hell and brimstone and everything else to create fear within us. And I think that that science is reacting from the persecution they've gotten and a bad rap and all this kind of stuff. Now they ought to get over it because there's way too much evidence for spiritual reality and ESP and paranormal experiences.
 
 [02:12:13] Albert Taylor:  
 Oh yes.
 
-[02:12:14] Caller 14:  
+[02:12:14] Caller 14 (Christopher):  
 What I'm thinking is this: the human being evolved. Let's just say we evolved. We weren't created. That's always been a sticking point for sciences. They say we evolved. Okay, well, fine. We evolved. That's great. However, as a survival tactic, this organism finally figured a way to create an envelope that what I would call the astral body, so that there could be a survival consciousness beyond the physical death. Because you know, as we evolved, the mind began to realize that there's a limit, and then there's an end. So a strategy was developed to create an envelope for the mind to transcend from the physical into this parallel reality. And I think that in that, in those terms, that this envelope is the astral body. And what I'm wondering, you know, I mean, obviously that's what you use to travel, astral travel, astral project. Just how dense? How what sort of matter would you say this astral body is created out of? And how what kind of ability to? I mean, is it something we're going to eventually shed and become pure thought, or that we're going to use.
 
 [02:13:31] Art Bell:  
 All right, that's already that's a lot to tackle. All right,
 
-[02:13:34] Caller 14:  
+[02:13:34] Caller 14 (Christopher):  
 I'll let it go.
 
 [02:13:35] Art Bell:  
 All right, thank you.
 
-[02:13:35] Caller 14:  
+[02:13:35] Caller 14 (Christopher):  
 Have a good night.
 
 [02:13:36] Art Bell:  
