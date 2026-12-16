@@ -73,19 +73,19 @@ As easy as one two three. Skip, I really appreciate your coming on and rolling o
 That's right. That's absolutely right, Art.
 
 [00:10:58] Art Bell:  
-You were actually the co-host on
+You were actually the co-host on The Seven Hundred Club.
 
 [00:11:02] Danuta Soderman:  
-The Seven Hundred Club. I used to call it the Black, the Blonde, and the Baptist.
+I used to call it the Black, the Blonde, and the Baptist.
 
 [00:11:05] Art Bell:  
 Did they really?
 
 [00:11:06] Danuta Soderman:  
-I was the Blonde. That's right. All right.
+I was the Blonde. That's right.
 
 [00:11:10] Art Bell:  
-Well, after I received all this from Skipp Porteous, I called you, and your first reaction when we talked-I mean, I wasn't ready to go on the air with this because I didn't believe it, frankly-and so I had a connection to call you, and I called you up, and you said, " Oh no, Pat Robertson would never say anything like that." Because I'm paraphrasing, because he believes that when human beings go to heaven, they'll be given some sort of stewardship over a planet or two. In other words, people will have responsibilities when they get to heaven, and they'll be given stewardship over a planet.
+All right. Well, after I received all this from Skipp Porteous, I called you, and your first reaction when we talked-I mean, I wasn't ready to go on the air with this because I didn't believe it, frankly-and so I had a connection to call you, and I called you up, and you said, " Oh no, Pat Robertson would never say anything like that." Because I'm paraphrasing, because he believes that when human beings go to heaven, they'll be given some sort of stewardship over a planet or two. In other words, people will have responsibilities when they get to heaven, and they'll be given stewardship over a planet.
 
 [00:11:45] Danuta Soderman:  
 That's right. I remember him saying not only saying that, but at the time I was in the studio when he was transcribing a book that I actually helped him write at the time, In which he says that people will be assigned to watch over a planet or two, will be God's messenger or agents in ordering and running the universe. Well, if he believes that we are going to be sort of ruling over planets throughout the universe, who are we ruling over? And if he believes that any intelligent life out there is demonic, are we? Is he then saying that we're ruling over demons, or or that we are demons, or that we are demons that we're ruling over ourselves? I mean, it sounds like a very contradictory thing to say. In other words, we could be the intelligent life out there.
