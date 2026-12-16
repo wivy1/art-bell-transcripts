@@ -5,10 +5,10 @@
 **Topic:** Reverse Speech  
 
 [00:00:00] David John Oates:  
-Hi, Dad.
+Hi, Art. How are you?
 
 [00:00:01] Art Bell:  
-How are you? You're all distorted on me, David.
+You're all distorted on me, David.
 
 [00:00:04] David John Oates:  
 Oh man.
