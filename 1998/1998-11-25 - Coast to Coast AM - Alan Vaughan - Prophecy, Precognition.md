@@ -1915,7 +1915,13 @@ All right, here we go, Dr. Vaughan. If you're there and ready,
 Yes, indeed.
 
 [02:35:41] Art Bell:  
-There certainly are a lot of people who would like to talk to you. So here we go. First time caller line. You are on the air with Dr. Vaughan. Hi.
+There certainly are a lot of people who would like to talk to you.
+
+[02:35:44] Alan Vaughan:  
+So here we go.
+
+[02:35:45] Art Bell:  
+First time caller line. You are on the air with Dr. Vaughan. Hi.
 
 [02:35:49] Caller 9 (John):  
 Hello. This is John in Tennessee.
