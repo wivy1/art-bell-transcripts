@@ -1121,7 +1121,7 @@ Oh, actually, it's very specific. We've been able, again, we use the term refere
 Right.
 
 [01:00:32] David Anderson:  
-Within the field, we've been able to go up to three hundred percent, an acceleration factor of three, over the reference time rate. And inside the field, we've been able to stably go down to about thirteen point two percent of the time rate, actually slowing the rate at which time passes.
+Within the field, we've been able to go up to 300%, an acceleration factor of three, over the reference time rate. And inside the field, we've been able to stably go down to about 13.2% of the time rate, actually slowing the rate at which time passes.
 
 [01:00:49] Art Bell:  
 Holy smokes!
@@ -1151,7 +1151,7 @@ That that shell area, the boundary layer, is where the time rate actually change
 Yeah,
 
 [01:02:02] David Anderson:  
-Our shell boundary layer is a very thin shell. The word shell is very applicable, all the way from 300 percent down to about 13.2 percent. What happens as we try to get closer and closer to the zero time rate, and when we pass through it, that shell actually expands; it becomes thicker, and that Doppler effect carries all the way through almost to the center of the core. And when we did our first test last year on plant seedlings, our first test on living organisms, we actually ended up cooking about eighty percent of the plant seedlings that were inside the field.
+Our shell boundary layer is a very thin shell. The word shell is very applicable, all the way from 300% down to about 13.2%. What happens as we try to get closer and closer to the zero time rate, and when we pass through it, that shell actually expands; it becomes thicker, and that Doppler effect carries all the way through almost to the center of the core. And when we did our first test last year on plant seedlings, our first test on living organisms, we actually ended up cooking about 80% of the plant seedlings that were inside the field.
 
 [01:02:33] Art Bell:  
 Did you say cooking them?
@@ -2324,13 +2324,13 @@ I don't know.
 Maybe souls are automatically installed in bodies wherever they may be, the same or another one. Who knows? Interesting. All right. Anyway, listen. Here's somebody wants to know how much power reduction to achieve the results you're getting. Are you achieving compared to the theory of what it should be? In other words, how much percentage-wise? How much power are we talking about here? Can you tell us?
 
 [02:40:18] David Anderson:  
-Yeah, it's substantial. It's when we do our estimates, the amount of power we're injecting into the field is only. I'm going to say roughly, depending on the specific experiment, but it's roughly about seventy percent, so it's substantial.
+Yeah, it's substantial. It's when we do our estimates, the amount of power we're injecting into the field is only. I'm going to say roughly, depending on the specific experiment, but it's roughly about 70%, so it's substantial.
 
 [02:40:33] Art Bell:  
-Has that remained relative? My God, seventy percent. Has that remained relatively constant, or has that changed?
+Has that remained relative? My God, 70%. Has that remained relatively constant, or has that changed?
 
 [02:40:41] David Anderson:  
-Depending on where we're at in terms of accelerating, where we are in terms of what time rate we're trying to accelerate or decelerate to, it varies slightly. But on average, it's right around seventy percent. But there is a variance. The answer to your question is yes.
+Depending on where we're at in terms of accelerating, where we are in terms of what time rate we're trying to accelerate or decelerate to, it varies slightly. But on average, it's right around 70%. But there is a variance. The answer to your question is yes.
 
 [02:40:55] Art Bell:  
 Boy, that's astoundingly large, and I guess that's got you thinking about all kinds of things.
