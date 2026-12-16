@@ -191,7 +191,13 @@ Oh, okay, that's good. Ah, Lost in Space.
 Yes.
 
 [00:25:17] Caller 4 (Mark):  
-Excellent movie. Did you have a chance to see it? No. Why are you?
+Excellent movie. Did you have a chance to see it?
+
+[00:25:20] Art Bell:  
+No.
+
+[00:25:21] Caller 4 (Mark):  
+Why are you asking me?
 
 [00:25:21] Art Bell:  
 I didn't even like the series. I thought it was dumb.
