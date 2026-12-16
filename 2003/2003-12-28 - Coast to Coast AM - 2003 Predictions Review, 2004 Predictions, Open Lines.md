@@ -1363,7 +1363,7 @@ John, I'm from London, Ontario.
 London, Ontario. Hi, John. Glad to have you on the program. What's up?
 
 [01:12:06] Caller 20 (John):  
-Not too much. I just like to say thanks and nice to meet you and everything. And my prediction is a little more lighthearted, but I would. In the World Series.
+Not too much. I just like to say thanks and nice to meet you and everything. And my prediction is a little more lighthearted, but I would… Win the World Series.
 
 [01:12:20] Art Bell:  
 That's not. That's come on. That's not. That's not lighthearted at all.
