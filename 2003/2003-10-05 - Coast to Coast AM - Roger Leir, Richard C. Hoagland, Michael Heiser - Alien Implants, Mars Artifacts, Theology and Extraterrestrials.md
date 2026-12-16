@@ -1996,7 +1996,7 @@ But you know, Richard, see this this person is right. Why CBN receptive to Richa
 [01:58:45] Richard C. Hoagland:  
 And how is
 
-[01:58:46] Art Bell:  
+[01:58:46] Richard C. Hoagland:  
 Which is the only work He did?
 
 [01:58:48] Richard C. Hoagland:  
