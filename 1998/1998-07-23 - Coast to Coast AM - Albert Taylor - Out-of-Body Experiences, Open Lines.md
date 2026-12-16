@@ -2096,7 +2096,10 @@ Right.
 And all of a sudden, right before he got to what he was talking about, it was like his whole system shut down.
 
 [02:33:27] Art Bell:  
-Yeah, I heard about that. That was absolutely hilarious.
+Yeah, I heard about that.
+
+[02:33:29] Caller 29:  
+That was absolutely hilarious.
 
 [02:33:31] Caller 29:  
 Also, I also believe that might be what's happening to your website.
