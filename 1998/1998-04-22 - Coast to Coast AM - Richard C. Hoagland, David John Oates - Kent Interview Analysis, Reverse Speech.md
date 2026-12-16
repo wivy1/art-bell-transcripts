@@ -1052,7 +1052,7 @@ And he's confirming the hidden agenda by some group in this agency.
 Right. Okay. Now here we have a reversal about you, Art. Here we go.
 
 [01:09:56] Kent (recording):  
-I got the perfect guy you need to talk to, and I says, Well, who's that? He says, I don't really want to talk to anybody, and he says, You need to talk to Art Bell. And so he started going into this elaborate thing about your show and what it consists of and what it's you know what you talk about.
+I got the perfect guy you need to talk to, and I says, Well, who's that? I said, I don't really want to talk to anybody, and he says, You need to talk to Art Bell. And so he started going into this elaborate thing about your show and what it consists of and what it's you know what you talk about.
 
 [01:10:14] Art Bell (recording):  
 Please be sure and thank him for me.
