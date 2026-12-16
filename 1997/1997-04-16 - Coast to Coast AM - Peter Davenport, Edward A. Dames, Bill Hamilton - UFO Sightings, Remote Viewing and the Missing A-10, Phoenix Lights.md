@@ -884,10 +884,10 @@ Yeah. Yeah.
 All right. thank you very much. Is there anything else you can tell us, or will tell us, or is that it?
 
 [01:12:50] Caller 10:  
-I've seen your website, and I've never seen anything like this before in my
+I've seen your website, and I've never seen anything like this before in my life.
 
 [01:12:57] Peter Davenport:  
-Life. Yeah. Can you say what your specialty is, sir, or what branch of the service you were in?
+Yeah. Can you say what your specialty is, sir, or what branch of the service you were in?
 
 [01:13:02] Caller 10:  
 An Air Force fighter pilot.
@@ -2206,49 +2206,49 @@ Very true.
 [02:36:36] Art Bell:  
 I appreciate your call. Now there is that to consider. In other words, even though real damage, I think all of us agree, really couldn't be done by anybody with a with terror on their mind. It is reasonable to conclude that somebody might think of the might think about the symbology of such an attack. Just as on the Murrow Federal Building, the bomb symbolically went off in the middle of you know America's heartland, an area where you would least expect it. Shock value. West of the Rockies, you're on the air. Good morning. Hello. Going once, twice, gone. Wild card line, you're on the air. Hi.
 
-[02:37:28] Caller 28:  
+[02:37:28] Caller 28 (Bill):  
 Hi, this is Bill.
 
 [02:37:29] Art Bell:  
 Yes, it is.
 
-[02:37:31] Caller 28:  
+[02:37:31] Caller 28 (Bill):  
 Hey, your photos about that? Oh, is it Ghost Nine satellite?
 
 [02:37:38] Art Bell:  
 Ghost Nine, yes.
 
-[02:37:39] Caller 28:  
+[02:37:39] Caller 28 (Bill):  
 Yeah. You're
 
 [02:37:41] Art Bell:  
 A little hard to understand, sir. What kind of phone are you on?
 
-[02:37:44] Caller 28:  
+[02:37:44] Caller 28 (Bill):  
 Can you hear me better now?
 
 [02:37:45] Art Bell:  
 Well, I hear you. It's just a little distorted, kind of.
 
-[02:37:49] Caller 28:  
+[02:37:49] Caller 28 (Bill):  
 Well, regular phone.
 
 [02:37:50] Art Bell:  
 Okay. Anyway, what about the photos?
 
-[02:37:53] Caller 28:  
+[02:37:53] Caller 28 (Bill):  
 Oh, no. Those are over San Francisco, right?
 
 [02:37:56] Art Bell:  
 They're what?
 
-[02:37:57] Caller 28:  
+[02:37:57] Caller 28 (Bill):  
 Was that the ones over San Francisco? The
 
 [02:38:00] Art Bell:  
 West. west of San Francisco, yes.
 
-[02:38:02] Caller 28:  
+[02:38:02] Caller 28 (Bill):  
 San Francisco. Okay. Do you think that could have been the detonated ICBM?
 
 [02:38:09] Unknown Speaker 18:  
