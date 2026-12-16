@@ -2053,10 +2053,10 @@ And, Dr. Howard, any final words?
 I would like to thank you both very much for making this both a pleasurable as well as an adventurous time.
 
 [02:42:08] Art Bell:  
-Oh, I'm glad to hear that, Doctor. And
+Oh, I'm glad to hear that, Doctor.
 
 [02:42:09] Vernon A. Howard:  
-It's thanks to the both of you.
+And it's thanks to the both of you.
 
 [02:42:11] Art Bell:  
 All right then, doctors, good night.
