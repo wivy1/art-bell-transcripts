@@ -1187,7 +1187,7 @@ No, but they're always discovering asteroids that are going to be near misses. A
 Yeah, well, I
 
 [01:13:32] Art Bell:  
-Mean, will there be an Associated Press story? Will Dan rather sit there and say, " Well, scientists today discovered an asteroid six to eight miles wide that is going to impact the Earth on Saturday." Oh. Think you think you'd hear about that?
+Mean, will there be an Associated Press story? Will Dan Rather sit there and say, " Well, scientists today discovered an asteroid six to eight miles wide that is going to impact the Earth on Saturday." Oh. Think you think you'd hear about that?
 
 [01:13:46] Caller 7:  
 I Believe so.
