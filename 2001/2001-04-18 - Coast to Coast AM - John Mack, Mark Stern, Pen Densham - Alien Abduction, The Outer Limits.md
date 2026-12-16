@@ -17,7 +17,7 @@ It's nice to be on the show again, Art.
 Good to have you. At the beginning, I said that you are revered in a number of communities. Certainly, the academic community.
 
 [00:05:56] John Mack:  
-Revered and reviled.
+Revered and reviled, I think.
 
 [00:05:58] Art Bell:  
 Well, yeah, that's right. But that's because of being revered in ufology, being revered, you know, in the paranormal community. All of these don't mix real well, do they?
@@ -38,7 +38,7 @@ Yeah, Danny Sheehan, right.
 No. I mean, when I was thinking about like now, you know, lawyer. This was a few years back that he and I worked together on that, on my case, as they say.
 
 [00:07:40] Art Bell:  
-Right. Well, when I spoke to Danny Sheehan about your case and that fight, he said, you know, I wanted. Now, maybe he was speaking only for himself, or maybe he was speaking for you. You can tell me. But he said, what I wanted was, in essence, a trial. In other words, a full hearing where you bring all kinds of people forward to support your side of the argument. And he said, when they Harvard learned that that's what was coming, they decided they'd rather not do it. And that's when everything, you know, backed away and got better, is that characterization in your estimation accurate? And is it?
+Right. Well, when I spoke to Danny Sheehan about your case and that fight, he said, you know, "I wanted..." Now, maybe he was speaking only for himself, or maybe he was speaking for you. You can tell me. But he said, "What I wanted was, in essence, a trial." In other words, a full hearing where you bring all kinds of people forward to support your side of the argument. And he said, when they, Harvard, learned that that's what was coming, they decided they'd rather not do it. And that's when everything, you know, backed away and got better, is that characterization in your estimation accurate? And is it?
 
 [00:08:24] John Mack:  
 Let me step back because I think a lot of people that are listening to your program aren't familiar at all with what happened. What my this trial thing that I went through is about.
@@ -83,7 +83,7 @@ It depends who you talk with. I have on I have my own perspective on this, and t
 Oh yes,
 
 [00:14:30] John Mack:  
-And Dave Jacobs, and a number of other people who've really pioneered this field more than I have. I'm sure the heavy that's come in the way, you know, Newton's statement of standing on the shoulders of giants. You know, there've been people ahead of me that have made very important discoveries in this area, but I've been kind of the heavy who came in and said, "Hey, this is legitimate. This is important. This is real."
+And Dave Jacobs, and a number of other people who've really pioneered this field more than I have. I'm sort of the heavy that's come in, in a way, you know, Newton's statement of standing on the shoulders of giants. You know, there've been people ahead of me that have made very important discoveries in this area, but I've been kind of the heavy who came in and said, "Hey, this is legitimate. This is important. This is real."
 
 [00:14:53] Art Bell:  
 Professor, since you authored Abduction and all the time that has now passed, are you beginning to get any new ideas about the phenomena? Is it beginning to evolve in your mind at all?
@@ -224,7 +224,13 @@ Sure, exactly, exactly. So you'd have people that would say, "No, there's nothin
 What would you bring to such an event?
 
 [00:42:37] John Mack:  
-What would who bring you?
+What would who bring?
+
+[00:42:37] Art Bell:  
+You.
+
+[00:42:37] John Mack:  
+Me personally?
 
 [00:42:38] Art Bell:  
 If you were asked to either testify personally as an expert or to bring witnesses, would you be able to do that?
@@ -569,13 +575,13 @@ Not absurd, not totally absurd, but I think that the jury's really still out, an
 Actually, you know, actually that's one of the areas around the environment that the scientists have pretty much closed ranks on and agreed without exception. I mean that there are controversial areas, but that's not one of them. And I think if we if the polar ice caps really do melt and cities are flooded, I mean that that isn't just about you know having a different temperature.
 
 [01:16:15] Caller 2:  
-Okay. Well, I'd like to ask a question and make a third point vis-a-vis on global warming. On my second point, if the ocean levels rose, and that wouldn't that create a larger surface area of water on the planet? And wouldn't that larger surface area give off more water vapor and create more clouds, which would reflect light and cause more rain and cause the planet to cool? And then my last point.
+Okay. Well, I'd like to ask a question and make a third point vis-a-vis on global warming. On my second point, if the ocean levels rose, wouldn't that create a larger surface area of water on the planet? And wouldn't that larger surface area give off more water vapor and create more clouds, which would reflect light and cause more rain and cause the planet to cool? And then my last point.
 
 [01:16:42] Art Bell:  
 Maybe so, but that might be after New Orleans went underwater and a lot of coastal cities disappeared, and a few other things that you know a lot of us would consider unpleasant would occur.
 
 [01:16:52] Caller 2:  
-But maybe so. My point being is that the planet may have its own immune system, and the third point being is that
+But maybe so. My point being is that the planet may have its own immune system, and the third point being is that-
 
 [01:17:00] John Mack:  
 It never had to deal with a species like us.
