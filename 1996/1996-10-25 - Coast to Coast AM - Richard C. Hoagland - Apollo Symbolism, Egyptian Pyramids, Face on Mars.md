@@ -706,17 +706,8 @@ So we don't know what the hell is going on over there.
 [00:47:05] Richard C. Hoagland:  
 Nope. I do know that I was supposed to get a phone call Wednesday, and I did not get a phone call.
 
-[00:47:10] Art Bell:  
-And I've
-
 [00:47:10] Richard C. Hoagland:  
-Been here, and
-
-[00:47:11] Art Bell:  
-The
-
-[00:47:11] Richard C. Hoagland:  
-Machines are on.
+And I've been here, and the machines are on.
 
 [00:47:12] Art Bell:  
 Yep. Something's going on over there.
