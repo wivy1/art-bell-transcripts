@@ -907,7 +907,7 @@ Yeah, specific stars.
 When did they decide to do this?
 
 [00:55:09] David Darling:  
-This has been within the last three to four years. Yeah, last year. Encounter, and it's done by a Ukrainian astrophysicist who's actually head of the effort. And I'll get you the pages on my website, and you can look at it, and people can look at it, and I can give you some more details later in the show when I just check into them. You know.
+This has been within the last three to four years. Yeah, so Team Encounter, and it's done by a Ukrainian astrophysicist who's actually head of the effort. And I'll get you the pages on my website, and you can look at it, and people can look at it, and I can give you some more details later in the show when I just check into them. You know.
 
 [00:55:32] Art Bell:  
 Well, Doctor, you know, really in the past, I had heard that we humans here on Earth had settled on the following psychology: that yes, we sent out that one thing, and the reason we haven't done anything since is because a lot of people figured it might not be such a good idea to let somebody else know that we're out here, because who knows what they might intend.
