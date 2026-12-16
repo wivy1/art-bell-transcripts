@@ -2156,7 +2156,13 @@ Got you. But the concept seems very sound. And if not white noise, then some oth
 Yeah, and I think that'll definitely be the next step.
 
 [02:34:10] Art Bell:  
-All right, the next step in the research, anyway. Gotcha. All right, we're at number seventeen.
+All right.
+
+[02:34:11] Brendan Cook:  
+The next step in the research, anyway.
+
+[02:34:13] Art Bell:  
+Gotcha. All right, we're at number seventeen.
 
 [02:34:16] Barbara McBeath:  
 All right, on this one, you're going to hear me saying we were talking about a good friend of ours. He had gotten sick, thought he had mono, and you're going to hear me saying, "You can tell he's real quiet and draggy, and it hurts him to talk." And the man is recorded saying, "We can talk."
