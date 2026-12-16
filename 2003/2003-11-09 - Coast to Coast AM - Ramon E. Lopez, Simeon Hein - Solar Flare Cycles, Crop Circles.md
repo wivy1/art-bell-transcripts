@@ -777,7 +777,7 @@ They said there was no magic tricks there.
 No magic. All right, so-
 
 [01:07:07] Simeon Hein:  
-Couldn't explain how he did it, but he said no sleight of hand. Those bottles were really stretching in his hand into something that was two feet long, a Coke bottle or a, you know, a lighter.
+He couldn't explain how he did it, but he said no sleight of hand. Those bottles were really stretching in his hand into something that was two feet long, a Coke bottle or a, you know, a lighter.
 
 [01:07:18] Art Bell:  
 Well, okay, you heard what I said just as we went into break, burning at the stake and all of that. Well, you know-
