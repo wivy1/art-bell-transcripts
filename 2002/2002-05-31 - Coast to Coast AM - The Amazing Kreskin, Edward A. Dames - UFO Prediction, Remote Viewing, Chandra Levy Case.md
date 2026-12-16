@@ -29,13 +29,13 @@ You don't worry about my listeners. They can handle this.
 No, no, but but at the same time, people can't be running about with with with press to interview them and understand, you know how, you know what has happened. So I'm going to have a meeting at 7:30 Monday here, and those who are really serious, I will explain to them exactly where we pick the site where people can gather with relative safety. I mean, this is not these places are not lit. You're going to get to get.
 
 [00:04:41] Art Bell:  
-In other words, so you're going to nail it right down to the exact time, the end time.
+In other words, so you're going to nail it right down to the exact time, the day and time.
 
 [00:04:45] The Amazing Kreskin:  
-And I'm going to nail in the morning. In the morning in here in
+And I'm going to nail it in the morning, in the morning here in Las Vegas.
 
 [00:04:48] Art Bell:  
-Los Angeles. Is this going to is is this going to be a daytime or nighttime site? I mean,
+Is this going to is is this going to be a daytime or nighttime site? I mean,
 
 [00:04:53] The Amazing Kreskin:  
 Nighttime. That's the concern.
