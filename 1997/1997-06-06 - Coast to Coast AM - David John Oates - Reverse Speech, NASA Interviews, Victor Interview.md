@@ -647,7 +647,7 @@ God, that's clear. Yeah, exceptionally clear. Oh my goodness, that's clear. And 
 Correct. And I want to point out there that the guys asking a question and a lot of these reversals in here are questions. They know a whole bunch of stuff and they are wanting answers to these. Now let's move right along.
 
 [01:10:09] Ray Villard (recording):  
-That's millions of miles away. If you do a little geometry, you figure out that's way below even Hubble's resolution limits, and Hubble never truly resolved an eclipse.
+That's millions of miles away. If you do a little geometry, you figure out that's way below even Hubble's resolution limits, and Hubble never truly resolved the nucleus.
 
 [01:10:20] David John Oates:  
 Okay. And this reversal says they've known the shield was up. I'm not too sure what that means, but they've known the shield was up. The and you like it at normal speed. Yes, just again at normal speed. There we go. And there's that one. Now this next one is had all the classes' jaws dropping wide open. The they're talking about Venus, okay? And I wasn't going to play this one till the end, but I'm in the flow, so we'll just play it.
@@ -2129,7 +2129,7 @@ Okay, thanks.
 All right, thank you. And West of the Rockies, you're on the air with David Oates. Hi.
 
 [03:10:06] Caller 12 (Ken):  
-Hi, this is Ken from KISS of Folk Country.
+Hi, this is Ken from KSFO country.
 
 [03:10:09] Art Bell:  
 Yes, sir.
