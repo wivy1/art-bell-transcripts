@@ -739,7 +739,7 @@ Hello.
 Yes. Hello.
 
 [01:18:00] Caller 6:  
-Oh, hi. Okay. I'm an over road truck driver, and I get you on a I got an FM radio. I get you on the ass channel.
+Oh, hi. Okay. I'm an over road truck driver, and I get you on a I got an FM radio. I get you on the Ask channel.
 
 [01:18:09] Art Bell:  
 Right.
