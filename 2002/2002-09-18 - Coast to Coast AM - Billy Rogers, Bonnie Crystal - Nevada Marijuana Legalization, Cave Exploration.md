@@ -904,7 +904,13 @@ We found the better way.
 Will you be able to prevail? I mean, there's competitive forces all over the world, of course. The Japanese.
 
 [01:20:44] Bonnie Crystal:  
-There is. Yeah, I mean the Chinese. And we're working with all of those people, and we, you know, we feel that we are not like the Sony Betamax. Okay. We are not the Sony Betamax. We are the VHS. We will license to other countries, we were licensed to other companies.
+There is. Yeah.
+
+[01:20:45] Art Bell:  
+I mean, the Chinese.
+
+[01:20:46] Bonnie Crystal:  
+And we're working with all of those people, and we, you know, we feel that we are not like the Sony Betamax. Okay. We are not the Sony Betamax. We are the VHS. We will license to other countries, we were licensed to other companies.
 
 [01:21:03] Art Bell:  
 And by the way, my understanding is, in the vacuum tube technology aspect of what you were doing, it was so hard to find anybody who knew anything about vacuum tubes anymore that you had to go to Russia.
