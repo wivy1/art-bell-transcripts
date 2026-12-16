@@ -4410,7 +4410,7 @@ And it's just a comment.
 All right. Thank you. Not exactly sure what was said there. Wildcard line. You're on the air. Hello.
 
 [03:03:13] Caller 65 (Eric):  
-Hi. This is Eric in Winnetka. Listening to you on KPQ.
+Hi. This is Eric in Wenatchee. Listening to you on KPQ.
 
 [03:03:16] Art Bell:  
 Yes, sir.
