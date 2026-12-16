@@ -2212,10 +2212,10 @@ Yeah, I was just wondering. Do you think?
 I don't know that they were Apaches, but I mean they they looked like helicopters flying right. I
 
 [02:48:47] Caller 18 (Keith):  
-Was just wondering if you think maybe back then they had remote viewers and they were just looking into the future like
+Was just wondering if you think maybe back then they had remote viewers and they were just looking into the future like we do.
 
 [02:48:54] Art Bell:  
-We do. What a pretty good idea!
+What a pretty good idea!
 
 [02:48:57] Caller 18 (Keith):  
 Yeah, just wondered that, and I thought maybe you'd ask Ed Dames next time you talk to him.
