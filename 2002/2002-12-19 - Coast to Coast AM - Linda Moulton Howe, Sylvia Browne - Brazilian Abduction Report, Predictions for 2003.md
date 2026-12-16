@@ -43,166 +43,166 @@ And here, in his own voice, is Mr. Branco now with his reaction to the hoax alle
 [00:07:57] Art Bell:  
 Here we go.
 
-[00:07:58] Felipe Castelo Branco:  
+[00:07:58] Felipe Castelo Branco (recording):  
 Cool. In the place he's never done research there. This area is very, is an area of very difficult access. It's about 100 kilometers from Campo Grande. It's in the middle of nowhere, and a UFO research association with all the people that have been traveling there and doing research there. We're beginning to gather all those people. You know, we're about 1,000 plus members. So we, let's say, we build up facilities there so that we can go there and stay in a house, have running water, and all the minimum facilities to do all the research and all the work there. Because otherwise, it will be impossible. So when Mr. Gevaerd alleges that Urandir charges fortunes for people who come and visit, that's a ridiculous accusation. If you come and see it for yourself, you're going to see that we have a very basic, let's say, we have very basic facilities there, minimum to be able to stay there for a few days and perform the research. We perform it for six years.
 
-[00:09:08] Linda Moulton Howe:  
+[00:09:08] Linda Moulton Howe (recording):  
 Does Mr. Oliveira speak English?
 
-[00:09:11] Felipe Castelo Branco:  
+[00:09:11] Felipe Castelo Branco (recording):  
 No, he doesn't. He's a man of a simple background.
 
-[00:09:16] Linda Moulton Howe:  
+[00:09:16] Linda Moulton Howe (recording):  
 What kind of background?
 
-[00:09:21] Felipe Castelo Branco:  
+[00:09:21] Felipe Castelo Branco (recording):  
 He's done, let's say, high school only. Has only his education limits to high school studies, and you know he used to be involved in construction and stuff like that. He's a very simple man.
 
-[00:09:32] Linda Moulton Howe:  
+[00:09:32] Linda Moulton Howe (recording):  
 What do you know about the beginning of strange phenomena at this area in Campo Grande where Mr. Oliveira lives?
 
-[00:09:41] Felipe Castelo Branco:  
+[00:09:41] Felipe Castelo Branco (recording):  
 It was a very shocking experience.
 
-[00:09:44] Linda Moulton Howe:  
+[00:09:44] Linda Moulton Howe (recording):  
 Explain.
 
-[00:09:45] Felipe Castelo Branco:  
+[00:09:45] Felipe Castelo Branco (recording):  
 I've been, I was already doing research in Campo Grande with energy. I've seen their ship, everything, beings. I've done many encounters there. Incredible stuff, you know. But I was very afraid, you know, because I could never see myself involved directly with this, you know. Because it's very difficult to believe, even though you see them in front of you and all that. It's strange, you know. It's like a dream, you know. It's like you're in Disneyland. I don't know. It's very strange. It's very difficult to accept this reality. This last abduction that he suffered, let's say. He, when he was in the ship, he said he saw many of them there. He saw the red, the blonde, the short one, others you know with olive skin, chocolate kind of skin, not black, a chocolate, cinnamon kind of tone, the tone of the skin, and they are working together. These people, I think they more or less doing a joint venture. Let's say here.
 
-[00:10:50] Linda Moulton Howe:  
+[00:10:50] Linda Moulton Howe (recording):  
 Why did they take Mr. Oliveira, leaving that imprint on the bed and on the ceiling of the room?
 
-[00:10:57] Felipe Castelo Branco:  
+[00:10:57] Felipe Castelo Branco (recording):  
 The imprint. They decided. Well, Mr. Oliveira, he was aware that he was going to be abducted for a third time. They had warned him. In fact, he called a few researchers there. We were like I could count 28, but there were more. And we were staying there and waiting for this to happen, no. But he did not know that they would these marks would be left. He did not know that. We discovered that.
 
-[00:11:24] Linda Moulton Howe:  
+[00:11:24] Linda Moulton Howe (recording):  
 Now, can you please explain again why it was that you and the 27 other people were there with Mr. Oliveira?
 
-[00:11:35] Felipe Castelo Branco:  
+[00:11:35] Felipe Castelo Branco (recording):  
 Because he wanted witnesses. Because the this ET said we're gonna come and pick you up. You're gonna stay with us for some time. While we will pick you up, there's going to be we're going to materialize the stones as if they were raining. You know those round stones.
 
-[00:11:51] Linda Moulton Howe:  
+[00:11:51] Linda Moulton Howe (recording):  
 Right.
 
-[00:11:53] Felipe Castelo Branco:  
+[00:11:53] Felipe Castelo Branco (recording):  
 And we want witnesses. So he said. So he warned all members of the association. Said all those that can be, That they do not have work engagements, they can be here in Campo Grande for this event. Please come. So they came, and we stayed there the whole week waiting because he did not know the window of time was one week. We did not know when, so we stayed there, and it happened exactly as he said.
 
-[00:12:23] Linda Moulton Howe:  
+[00:12:23] Linda Moulton Howe (recording):  
 Okay, on that particular day of September 15.
 
-[00:12:27] Felipe Castelo Branco:  
+[00:12:27] Felipe Castelo Branco (recording):  
 Yeah.
 
-[00:12:29] Linda Moulton Howe:  
+[00:12:29] Linda Moulton Howe (recording):  
 What were you doing that evening, and where were you, and what exactly happened leading up to these dramatic photographs?
 
-[00:12:43] Felipe Castelo Branco:  
+[00:12:43] Felipe Castelo Branco (recording):  
 He was in. I was arriving in the compound five minutes before this happened. I was arriving there because I had come to Campo Grande for- I had to do some stuff here. Then I came back again, and then when I was coming back, there was I could see this stones coming down from the sky. Stones. I was amazed. I stopped the car. Look, what's going on? What's going on? All these people were coming, running there, there, there. They were showing. They were pointing upwards, and I could hear my car. I was like, my car. What's going on? When I looked, you could see this stones, you know, falling. It looked as if it was raining stones. I picked up many of them, and all the other people that were coming, the other 27, they were collecting them the stones as well. They could see them falling. There's light there, and they could see them falling on the roofs, you know, and making the noise, crazy noise. They were like, my God, they all screaming. They were like, they were afraid. They were like, my God, what's going on here? The stones fell for like a few seconds, ten seconds maybe, fifteen seconds. But it was prior to his abduction because he was in his house, and I was arriving with my car, and the stones was falling. And then I drove up the driveway of his house, and we arrived there. We tried to open his bedroom. It was locked, and we broke in. And when we came inside, there was this strange ozone smell and a sour type of, you know, very strange.
 
-[00:14:17] Linda Moulton Howe:  
+[00:14:17] Linda Moulton Howe (recording):  
 And you're saying sour like vinegar?
 
-[00:14:24] Felipe Castelo Branco:  
+[00:14:24] Felipe Castelo Branco (recording):  
 Not really. I don't know how to describe. I would say sour is the closest description I can give of the smell. The ozone smell was very strong, but there was also this kind of sour, strange smell that I cannot identify. And we're like all this bunch of people, you know, walking inside the room, and the hair of our bodies, you know, was were raised, you know.
 
-[00:14:50] Linda Moulton Howe:  
+[00:14:50] Linda Moulton Howe (recording):  
 And what was the first thing you saw inside the room?
 
-[00:14:52] Felipe Castelo Branco:  
+[00:14:52] Felipe Castelo Branco (recording):  
 I saw the marks. I looked, and I was like, my! I was shocked. I was totally shocked. None of us expected this. We were like, " My God, what's going on?" We were very people were very like afraid and surprised at the same time because we were like, " My God, did he? Did he? Was he disintegrated? Did he die?" I mean, very.
 
-[00:15:14] Linda Moulton Howe:  
+[00:15:14] Linda Moulton Howe (recording):  
 And what you're talking about are the marks on the sheet. Can you talk? Can you talk about those more? Because you were the one there. Describe it more.
 
-[00:15:23] Felipe Castelo Branco:  
+[00:15:23] Felipe Castelo Branco (recording):  
 They were not scorch marks. It was not scorch.
 
-[00:15:28] Linda Moulton Howe:  
+[00:15:28] Linda Moulton Howe (recording):  
 Did you touch the sheet?
 
-[00:15:29] Felipe Castelo Branco:  
+[00:15:29] Felipe Castelo Branco (recording):  
 Yes, I did.
 
-[00:15:30] Linda Moulton Howe:  
+[00:15:30] Linda Moulton Howe (recording):  
 What did it feel like?
 
-[00:15:31] Felipe Castelo Branco:  
+[00:15:31] Felipe Castelo Branco (recording):  
 Yeah, it felt strange. It didn't feel hot. There was no smoke involved. Nothing. Just this strong ozone smell and this sour type of smell. I may be coming out from the mattress.
 
-[00:15:49] Linda Moulton Howe:  
+[00:15:49] Linda Moulton Howe (recording):  
 Okay. Now in the photo, it almost looks wet. Did it feel wet?
 
-[00:15:54] Felipe Castelo Branco:  
+[00:15:54] Felipe Castelo Branco (recording):  
 No, they were not wet.
 
-[00:15:57] Linda Moulton Howe:  
+[00:15:57] Linda Moulton Howe (recording):  
 But you can-
 
-[00:15:58] Felipe Castelo Branco:  
+[00:15:58] Felipe Castelo Branco (recording):  
 It looked like a stain. More like a stain, not wet.
 
-[00:16:02] Linda Moulton Howe:  
+[00:16:02] Linda Moulton Howe (recording):  
 And you touched it with your fingers.
 
-[00:16:03] Felipe Castelo Branco:  
+[00:16:03] Felipe Castelo Branco (recording):  
 Oh yes, I touched it.
 
-[00:16:04] Linda Moulton Howe:  
+[00:16:04] Linda Moulton Howe (recording):  
 So you did not feel moisture, and you did not feel
 
-[00:16:07] Felipe Castelo Branco:  
+[00:16:07] Felipe Castelo Branco (recording):  
 No moisture whatsoever.
 
-[00:16:08] Linda Moulton Howe:  
+[00:16:08] Linda Moulton Howe (recording):  
 And no heat.
 
-[00:16:10] Felipe Castelo Branco:  
+[00:16:10] Felipe Castelo Branco (recording):  
 No heat.
 
-[00:16:11] Linda Moulton Howe:  
+[00:16:11] Linda Moulton Howe (recording):  
 And did it feel though where the leg and the body imprints and the sheet were? Did the texture of the sheet feel different there than it did where the body had not marks were not?
 
-[00:16:24] Felipe Castelo Branco:  
+[00:16:24] Felipe Castelo Branco (recording):  
 Yes, they felt different. They felt rougher. The texture felt rougher.
 
-[00:16:31] Linda Moulton Howe:  
+[00:16:31] Linda Moulton Howe (recording):  
 Where the body marks were.
 
-[00:16:32] Felipe Castelo Branco:  
+[00:16:32] Felipe Castelo Branco (recording):  
 Yes.
 
-[00:16:37] Linda Moulton Howe:  
+[00:16:37] Linda Moulton Howe (recording):  
 And you all stayed in that room until how long? I mean, and you could look up to the ceiling.
 
-[00:16:45] Felipe Castelo Branco:  
+[00:16:45] Felipe Castelo Branco (recording):  
 Yes, when you looked up the ceiling, that was the craziest because it was like a mirror image, you know. We're like, my God! We went through the ceiling and the roof. We're very very impressed. We stayed like for like half an hour taking photos, filming, and then we locked the room.
 
 [00:17:02] Art Bell:  
 It is a mirror image.
 
-[00:17:03] Felipe Castelo Branco:  
+[00:17:03] Felipe Castelo Branco (recording):  
 We locked the room, and we put padlock so that no one would come in because we were waiting for this American scientist. He came, he collected samples, and he took back to the United States to do research.
 
-[00:17:17] Linda Moulton Howe:  
+[00:17:17] Linda Moulton Howe (recording):  
 Now, how long was Mr. Oliveira gone?
 
-[00:17:20] Felipe Castelo Branco:  
+[00:17:20] Felipe Castelo Branco (recording):  
 He left on Sunday around 7 p.m. He came back on Tuesday around 9 p.m.
 
-[00:17:26] Linda Moulton Howe:  
+[00:17:26] Linda Moulton Howe (recording):  
 And when he came back, what was that? Were you there, and what happened?
 
-[00:17:30] Felipe Castelo Branco:  
+[00:17:30] Felipe Castelo Branco (recording):  
 No, I was not there. They called me from the from there and said, " Please come because he just arrived." And it was funny because the room was locked with padlocks. No, we all locked the room so to protect, you know, the thing. And he returned to the same room. They dropped him there in the same place, and he was locked there. It was like, my God, what's going on? They locked me inside here, and he had to call and said, " Please come and pick me up." So people could not believe, Ran and said, " My God, he was there!" They opened the door. He was there. Walked inside the bedroom.
 
-[00:18:06] Linda Moulton Howe:  
+[00:18:06] Linda Moulton Howe (recording):  
 And he actually called people on a telephone to say, " Come and open up my bedroom and let me out."
 
-[00:18:12] Felipe Castelo Branco:  
+[00:18:12] Felipe Castelo Branco (recording):  
 It's an internal line. It's not a telephone.
 
-[00:18:15] Linda Moulton Howe:  
+[00:18:15] Linda Moulton Howe (recording):  
 And what did he tell everyone that had happened in that Sunday to Monday to Tuesday time? And when we come back in the next half hour, we could get into those details, which are interesting and relate to what a lot of people are talking about.
 
 [00:18:33] Art Bell:  
@@ -229,82 +229,82 @@ Well, certainly isn't difficult to see why Linda's pursuing this. You've got to 
 [00:21:51] Linda Moulton Howe:  
 That's right, and what I've got now is an excerpt about what Mr. Oliveira told Mr. Branco and all of those other researchers there after they got into through the locked door and found him inside of his bedroom, wanting to get out. Here now is Mr. Branco about what Mr. Oliveira said.
 
-[00:22:19] Felipe Castelo Branco:  
+[00:22:19] Felipe Castelo Branco (recording):  
 He said that he was laying on his bed. He was reading this book, and then the room filled with this violet light, and he felt a fevered type of sensation, you know, like his body heating up. And then he saw himself being lifted, and then through the ceiling, through the roof, and into inside the ship. There, when he got there, there was this beam. They showed him to this cylinder, this transparent cylinder that he had to lay down inside there. And then the cylinder closed, and there was this smoke. He said the smoke filled the cylinder, and then there was as if this jumpsuit materialized on him. It's more or less like this. Then he came out of the cylinder. Then they brought him to this big room with other beings there, and they were telling him things, showing him things on a screen.
 
-[00:23:16] Linda Moulton Howe:  
+[00:23:16] Linda Moulton Howe (recording):  
 Okay, now let's talk about that in a second. But what type of beings were these?
 
-[00:23:21] Felipe Castelo Branco:  
+[00:23:21] Felipe Castelo Branco (recording):  
 They were. He said they were the blonds, the red hairs. There was this chocolate skin, the small, hairy one. And there were all these sorts of beings there.
 
-[00:23:33] Linda Moulton Howe:  
+[00:23:33] Linda Moulton Howe (recording):  
 And they were all mixed up together in this large room.
 
-[00:23:35] Felipe Castelo Branco:  
+[00:23:35] Felipe Castelo Branco (recording):  
 Yes.
 
-[00:23:36] Linda Moulton Howe:  
+[00:23:36] Linda Moulton Howe (recording):  
 And when they take him into that large room, where do they put Mr. Oliveira?
 
-[00:23:41] Felipe Castelo Branco:  
+[00:23:41] Felipe Castelo Branco (recording):  
 He was standing there, just standing there with them, and they were showing him stuff, and different things, you know.
 
-[00:23:48] Linda Moulton Howe:  
+[00:23:48] Linda Moulton Howe (recording):  
 Oh, what did he say that they showed him on the screen and told him?
 
-[00:23:52] Felipe Castelo Branco:  
+[00:23:52] Felipe Castelo Branco (recording):  
 They showed him how is supposed to, let's say, give information in the in certain times, you know, about the things that are going to happen, and how supposed to aid in this, and showed him images of this. But what he told me is that between 2003 and 2012, he said there's this not a meteor, but there's a that's coming inside our solar system that's going to affect our electromagnetic field. That's going to affect the polar, like the pole shift type of thing, you know.
 
 [00:24:33] Art Bell:  
 Planet X.
 
-[00:24:33] Felipe Castelo Branco:  
+[00:24:33] Felipe Castelo Branco (recording):  
 But he said it's not as dramatic as people are saying, you know. It's much lighter. The event is going to be much lighter, not really as dramatic as people are saying there. And he said that is going to be like he said like ice rocks falling to the earth.
 
-[00:24:49] Linda Moulton Howe:  
+[00:24:49] Linda Moulton Howe (recording):  
 Blocks of ice.
 
-[00:24:51] Felipe Castelo Branco:  
+[00:24:51] Felipe Castelo Branco (recording):  
 Yes, blocks of ice.
 
-[00:24:52] Linda Moulton Howe:  
+[00:24:52] Linda Moulton Howe (recording):  
 Well, that sounds-
 
-[00:24:53] Felipe Castelo Branco:  
+[00:24:53] Felipe Castelo Branco (recording):  
 He calls them ice rocks.
 
-[00:24:55] Linda Moulton Howe:  
+[00:24:55] Linda Moulton Howe (recording):  
 Ice rocks. That sounds like possibly an encounter with a comet. Maybe.
 
-[00:25:02] Felipe Castelo Branco:  
+[00:25:02] Felipe Castelo Branco (recording):  
 And there is going to affect certain cities, but he could not recognize the cities. He said they showed me in the screen, this rocks falling, and hitting this cities, but I could not recognize them. I do not know where. And he said that, and he said about this not a bacteria. He says this. How do you call biological war?
 
-[00:25:28] Linda Moulton Howe:  
+[00:25:28] Linda Moulton Howe (recording):  
 Yeah.
 
-[00:25:29] Felipe Castelo Branco:  
+[00:25:29] Felipe Castelo Branco (recording):  
 He said it's already going on secretly. Let's say it's already going on a certain bacterial war, a biological chemical war. It's going on already. He did not explain. I did not understand very well what he meant by that. But he said it's already happening in a let's say in a light way, and it will become very very serious after 2004.
 
-[00:26:01] Linda Moulton Howe:  
+[00:26:01] Linda Moulton Howe (recording):  
 In other words, as if it is going to be out of control. What you're saying is that there will be more illnesses on the earth that will not have a cure for.
 
-[00:26:10] Felipe Castelo Branco:  
+[00:26:10] Felipe Castelo Branco (recording):  
 Yes, and he said that later on, these beings they will provide information to certain people around the planet to heal this because we will not have technology to deal with this disease.
 
-[00:26:25] Linda Moulton Howe:  
+[00:26:25] Linda Moulton Howe (recording):  
 And if the extraterrestrials know all this is coming and know that there is biological warfare now and it will get worse, why don't they stop it?
 
-[00:26:39] Felipe Castelo Branco:  
+[00:26:39] Felipe Castelo Branco (recording):  
 I asked that to him many times. He said, " Has to do with direct intervention. You cannot directly intervene. You know, they can help in a certain way, and also the interaction between us and them is difficult. You have to have your energetic fields. You know, your personal vibrational frequency very balanced, you know, in order to sustain a contact and interact with them, it's very difficult interaction.
 
-[00:27:07] Linda Moulton Howe:  
+[00:27:07] Linda Moulton Howe (recording):  
 Does Mr. Oliveira say to you, these blonde and red-haired beings, and the ones that are dark-skinned and short and all that this whole group, they are taking me because? Does he explain why a focus on him?
 
-[00:27:28] Felipe Castelo Branco:  
+[00:27:28] Felipe Castelo Branco (recording):  
 On him, he said that he said like this. They are doing this to many people, but he did not specifically explain why him. He did not. He did not. He did not say that. I don't know if he knows it.
 
-[00:27:47] Linda Moulton Howe:  
+[00:27:47] Linda Moulton Howe (recording):  
 And in the wake of Spielberg's Taken, twenty hours on television, that was definitely setting the tone of a sort of sweet, an innocent genetic experiment on the earth. The experiment experience here at the Campo Grande area in Brazil makes you wonder about these tall humanoid beings, the blonds and the red hairs that have long been reported in South America and Peru, as almost as if they watch and they monitor and they interact, they interfere in some cases, but it is as if they are not going to change events if humans are in some way moving along on a timeline, and that is always something that has bothered people in the human abduction syndrome. I've heard that so many times. Why don't they stop it if they can see the future?
 
 [00:28:45] Art Bell:  
