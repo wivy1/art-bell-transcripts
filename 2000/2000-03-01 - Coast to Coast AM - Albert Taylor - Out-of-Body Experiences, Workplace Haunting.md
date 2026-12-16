@@ -797,19 +797,13 @@ Right? But let's not think that that is all the information there is possibly to
 Yeah, but you have to think that it's one really strong possibility.
 
 [01:01:58] Albert Taylor:  
-Yes, and I wouldn't want to dispute or invalidate it at all. I just would like to add more pieces to the puzzle, and my pieces may be a little bit different. Well, my pieces are metaphysical,
-
-[01:02:10] Art Bell:  
-To tell
-
-[01:02:11] Albert Taylor:  
-You.
+Yes, and I wouldn't want to dispute or invalidate it at all. I just would like to add more pieces to the puzzle, and my pieces may be a little bit different. Well, my pieces are metaphysical, to tell you.
 
 [01:02:11] Art Bell:  
-But haven't you ever wondered, in other words, that you might be dealing with an entity that has you bamboozled, you
+But haven't you ever wondered, in other words, that you might be dealing with an entity that has you bamboozled?
 
 [01:02:18] Albert Taylor:  
-Know. I thought about that many times, and all I can say is, well, you know, I I can say this that I have more trust in this thing that has been assisting me and been there for me than
+You know, I thought about that many times, and all I can say is, well, you know, I I can say this that I have more trust in this thing that has been assisting me and been there for me than
 
 [01:02:35] Albert Taylor:  
 I have ever had in any single thing on this planet. I do not doubt it. I do not fear it
@@ -818,7 +812,7 @@ I have ever had in any single thing on this planet. I do not doubt it. I do not 
 Because of
 
 [01:02:43] Albert Taylor:  
-It. Does not challenge my faith in one little bit
+It does not challenge my faith in one little bit
 
 [01:02:45] Art Bell:  
 Because of what it has done for you in this physical world.
