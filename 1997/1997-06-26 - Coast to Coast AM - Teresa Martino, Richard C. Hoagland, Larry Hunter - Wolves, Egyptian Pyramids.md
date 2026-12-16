@@ -2258,7 +2258,7 @@ Well, I think if it opens the system, if the honest part of the Egyptian governm
 Be in my notes because over the last, well, ever since I exposed the sabotage against the Sphinx and almost had Hawass put in jail for this, but through a long story art in the future for the listeners, that if you ever want to bring me back and go slow and develop this meticulous eighteen year effort, you'll find some amazing things. All right,
 
 [02:58:54] Art Bell:  
-Larry and Richard, hold on. We'll be back to you in a moment. So, folks, minus some of the details, you've got the story. They've been digging and digging, and nobody knew about
+Larry and Richard, hold on. We'll be back to you in a moment. So, folks, minus some of the details, you've got the story. They've been digging and digging, and nobody knew about it until now.
 
 [02:59:14] Ross Mitchell:  
 Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
