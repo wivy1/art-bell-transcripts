@@ -67,8 +67,11 @@ Look, look, right up here. A triangle, there.
 [00:08:51] Unknown Speaker 3 (recording):  
 Yeah. Yeah. It's huge and it's just creeping. Yeah. If that's a triangle,
 
-[00:09:00] Linda Moulton Howe:  
-It cannot be one thing, can it? Brent Cater, retired TV broadcast engineer from Clarksville, Arkansas.
+[00:09:00] Field recording:  
+It cannot be one thing, can it?
+
+[00:09:05] Linda Moulton Howe:  
+Brent Cater, retired TV broadcast engineer from Clarksville, Arkansas.
 
 [00:09:10] Brent Cater (recording):  
 And what I saw when I finally did see them were three lights in a triangle formation, very high, very high up in the stars. Seemingly, all three lights seem to stop almost directly overhead.
