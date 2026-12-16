@@ -371,10 +371,10 @@ Structure-wise, there, I think they're basically the same.
 All right, may I ask this of all of you? Why do remote viewers generally not love each other?
 
 [00:47:38] Lyn Buchanan:  
-Well, let me let me address that. I've been watching this on the net. Wait a
+Well, let me let me address that. I've been watching this on the net.
 
 [00:47:44] Art Bell:  
-Minute, who is this?
+Wait a minute, who is this?
 
 [00:47:45] Lyn Buchanan:  
 Oh, I'm sorry, this is Lyn.
