@@ -11,7 +11,13 @@ All right, here he is, author of "Saved by the Light," "Embraced by the Light," 
 Hi, Art. Welcome. Thank you very much.
 
 [00:00:20] Art Bell:  
-Well, it's good to hear you again. That's good to hear you. You are somewhere back east, Maryland.
+Well, it's good to hear you again.
+
+[00:00:22] Dannion Brinkley:  
+That's good to hear you.
+
+[00:00:24] Art Bell:  
+You are somewhere back east, Maryland?
 
 [00:00:26] Dannion Brinkley:  
 I am in Washington D.C.
