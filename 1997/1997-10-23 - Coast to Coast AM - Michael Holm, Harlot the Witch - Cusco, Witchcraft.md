@@ -1436,7 +1436,7 @@ Once again, here I am reminding everybody, and I guess I better do that before I
 Yes.
 
 [02:21:38] Art Bell:  
-Listen to this, dear Art. Welcome back, Art. It seems to me that Harlot has solved her guilt and identity crisis. The belief of Satan and hell is a crock. It is an excuse for all the wrong she has caused in this world. How do you react to that?
+Listen to this: "Dear Art. Welcome back, Art. It seems to me that Harlot has solved her guilt and identity crisis. The belief of Satan and hell is a crock. It is an excuse for all the wrong she has caused in this world." How do you react to that?
 
 [02:21:58] Harlot the Witch:  
 I react to that by saying these words: I and I alone am the blame for all my sin, for all my actions and all my dirty deeds. Done dirt cheap. I and I, I and I alone must suffer the consequences thereof. Mr. Bell, I for years have been asked that somewhat that question, and people just don't seem to be able to grasp the fact, the outright fact, that I am able to boldly state my damnation, I am not guilty of a crisis. I am guilty of my words. I am guilty of my actions. I am guilty to be sentenced to eternal death. Said and done, and I freely accept it. I have had a lot of traumatic events in my life that have, yes, they have swayed me in one way or the other, like the death of my son, Mr. Bell.
