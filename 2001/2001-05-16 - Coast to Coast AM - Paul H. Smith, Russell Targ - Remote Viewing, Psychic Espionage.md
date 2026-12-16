@@ -755,7 +755,7 @@ Paul and I can show people in a day how to do remote viewing that will blow thei
 Really? Yep. In a day?
 
 [01:13:13] Russell Targ:  
-Yep. Because it's an ability you already have. That if we don't make you more psychic, what we do is show you how to stop the ongoing mental chatter. An engineer would say we improve the signal to noise ratio. Yes. By stopping the noise.
+Yep. Because it's an ability you already have. We don't make you more psychic. What we do is show you how to stop the ongoing mental chatter. An engineer would say we improve the signal to noise ratio. Yes. By stopping the noise.
 
 [01:13:29] Art Bell:  
 Yes. But then you have to learn how to interpret the signal you're getting, as well.
