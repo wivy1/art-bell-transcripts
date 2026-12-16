@@ -34,25 +34,25 @@ Usually, something is plugged in either to the wrong place or not plugged in. Th
 [00:11:20] Linda Moulton Howe:  
 Well, I do this so often. Just a second.
 
-[00:11:25] Rick Dove:  
+[00:11:25] Rick Dove (recording):  
 We did that this spring, or and this is the summer because we knew the state was not going to do that, and they would have missed all of these fish that are dying out there so far.
 
-[00:11:34] Linda Moulton Howe:  
+[00:11:34] Linda Moulton Howe (recording):  
 And so the menhaden are dying off successfully, day by day, week by week, but they're just not piling up on the banks.
 
-[00:11:41] Rick Dove:  
+[00:11:41] Rick Dove (recording):  
 That's correct.
 
-[00:11:42] Linda Moulton Howe:  
+[00:11:42] Linda Moulton Howe (recording):  
 And you've now lost all what appears to be all or most of the young population.
 
-[00:11:47] Rick Dove:  
+[00:11:47] Rick Dove (recording):  
 Let me tell you how significant the drop is. First of all, I'm not seeing any juveniles, and I mean doesn't mean they're not out there. I just can't find them, and I'm looking where they should be. But the other thing is, in the middle of July, I was throwing a cast that into the water, and 100, 100 percent of the juveniles in the shallows were showing sores, fatal sores. Wow. In the deeper water, it was a smaller percent, and not all schools had 100 percent. Some of the schools were as low as eight percent, depending upon where I was. But in the areas where we know fishery would be very active, like between Otter Creek and Slocum Creek on the New South Shore, those fish were showing a very high percentage of sores.
 
-[00:12:27] Linda Moulton Howe:  
+[00:12:27] Linda Moulton Howe (recording):  
 And now you can't find it.
 
-[00:12:28] Rick Dove:  
+[00:12:28] Rick Dove (recording):  
 No, I can't find them. And the bigger menhaden are showing sores, but only I'd say the other day when I went out, it was less than half a percent that had sores. But I could see fatal sores. But I could see the beginnings of problems on a lot of fish, which I could not count as fatal. So I think that Pfiesteria is still out there; it's still attacking, and the chances going to get a lot worse.
 
 [00:12:56] Linda Moulton Howe:  
