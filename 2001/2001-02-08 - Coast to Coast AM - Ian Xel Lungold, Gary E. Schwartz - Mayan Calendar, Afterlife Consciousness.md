@@ -782,7 +782,13 @@ Very fast. I'm impressed.
 That's feedback for you.
 
 [00:53:13] Gary E. Schwartz:  
-No, it's funny. I've told this story a number of times on radio and television, but no one demonstrated it literally by the time the words got out of my mouth. This is the first. By the way, welcome back to your show.
+No, it's funny. I've told this story a number of times on radio and television, but no one demonstrated it literally by the time the words got out of my mouth.
+
+[00:53:21] Art Bell:  
+This is the first.
+
+[00:53:23] Gary E. Schwartz:  
+By the way, welcome back to your show.
 
 [00:53:24] Art Bell:  
 Oh, thank you.
