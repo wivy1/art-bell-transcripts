@@ -1426,8 +1426,11 @@ Arrogant, they do. They would not. They're just not going to believe anything ot
 [02:05:32] Art Bell:  
 That is fascinating. East of the Rockies, you're on the air with Major Ed Dames.
 
+[02:05:36] Art Bell:  
+Hi.
+
 [02:05:36] Caller 16 (Wanda):  
-Hi. Hi, this is Wanda, and I'd like to know. I have two questions.
+Hi, this is Wanda, and I'd like to know. I have two questions.
 
 [02:05:40] Art Bell:  
 Where are you, Wanda?
