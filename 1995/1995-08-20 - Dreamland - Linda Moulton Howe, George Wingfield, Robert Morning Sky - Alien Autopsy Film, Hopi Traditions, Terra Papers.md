@@ -917,7 +917,7 @@ Okay, Diane.
 And my question is, Mr. Sargent, do you have any books or resources that you would recommend in addition to your own on the subject?
 
 [01:45:31] Denny Sargent:  
-Absolutely. I am by no means the greatest author in the world. I as I said in the beginning of of my book, I stand on the shoulders of giants. I would recommend Eliade, who's written numerous books on mythology, I'm going to give you some authors. I would recommend Carl Jung, especially his his his real basic book that's for everybody called "Man and His Symbols."
+Absolutely. I am by no means the greatest author in the world. I as I said in the beginning of of my book, I stand on the shoulders of giants. I would recommend Eliade, who's written numerous books on mythology, I'm going to give you some authors. I would recommend Carl Jung, especially his real basic book that's for everybody called "Man and His Symbols."
 
 [01:45:55] Caller 10 (Diane):  
 Oh yes.
@@ -1138,7 +1138,7 @@ Sure,
 Robert, you know, we in the Western tradition have been raised with pretty much pitiful preparedness for the upcoming events. I mean, the meek shall inherit the earth is about all we've got to rest on. And I'm wondering, number one, do Hopis believe in reincarnation? And if so, what do Hopis believe they should be doing to prepare for this? Versus what can the rest of us do to get ready for this? Besides maybe go and live in the woods and try to be self-sufficient.
 
 [01:57:35] Robert Morning Sky:  
-Okay. Again, I I I do not want to speak for the Hopi nation. That is not appropriate. But again, in drawing from Hopi tradition, reincarnation as I believe most people speak of it, says that in essence, what you do in this life dictates what will occur or what your life will be like when you return to this planet in the future.
+Okay. Again, I do not want to speak for the Hopi nation. That is not appropriate. But again, in drawing from Hopi tradition, reincarnation as I believe most people speak of it, says that in essence, what you do in this life dictates what will occur or what your life will be like when you return to this planet in the future.
 
 The difficulty with with that concept is that the Hopi do not generally believe that reincarnation reincarnation demands a return to this planet. In fact, you could end up on a far distant star. You could end up on a planet in in another galaxy, perhaps in another universe.
 
