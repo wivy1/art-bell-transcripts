@@ -2032,20 +2032,59 @@ All right. This one was recorded by GIS member Jenny, and it was recorded in a c
 [02:21:59] Art Bell:  
 I did, huh? All right, here we go.
 
-[02:22:02] EVP recording:  
-Did you just pull down the blanket? No. I did. Did you feel like a tug? No. I did. I did.
+[02:22:02] Jenny (recording):  
+Did you just pull down the blanket?
+
+[02:22:04] Barbara McBeath (recording):  
+No.
+
+[02:22:04] EVP recording:  
+I did.
+
+[02:22:06] Jenny (recording):  
+Did you feel like a tug?
+
+[02:22:08] Barbara McBeath (recording):  
+No.
+
+[02:22:10] EVP recording:  
+I did. I did.
 
 [02:22:17] Art Bell:  
 That's that so clear? You can hear a child's voice, obviously again, an unnervingly young child say- Now, bear in mind, again, this is. I think this is really important. This demonstrates the contemporary, timely nature of the responses, which appear to be cognitive and aware and conscious. Listen.
 
-[02:22:45] EVP recording:  
-Did you just pull on the blanket? No. I did. Did you feel like a tug? No.
+[02:22:45] Jenny (recording):  
+Did you just pull on the blanket?
+
+[02:22:47] Barbara McBeath (recording):  
+No.
+
+[02:22:47] EVP recording:  
+I did.
+
+[02:22:49] Jenny (recording):  
+Did you feel like a tug?
+
+[02:22:51] Barbara McBeath (recording):  
+No.
 
 [02:22:52] Art Bell:  
 That's the most important part-not to just repeat the "I did," but to hear the flowing nature of the conversation. This is so important. It seems to me to what we're discussing.
 
-[02:23:03] EVP recording:  
-Did you just pull on the blanket? No. I did. Did you feel like a tug? No.
+[02:23:03] Jenny (recording):  
+Did you just pull on the blanket?
+
+[02:23:05] Barbara McBeath (recording):  
+No.
+
+[02:23:05] EVP recording:  
+I did.
+
+[02:23:07] Jenny (recording):  
+Did you feel like a tug?
+
+[02:23:09] Barbara McBeath (recording):  
+No.
 
 [02:23:10] Art Bell:  
 No, and maybe that's the best evidence I've heard yet, you two, of the sort of rolling contemporary nature of this.
