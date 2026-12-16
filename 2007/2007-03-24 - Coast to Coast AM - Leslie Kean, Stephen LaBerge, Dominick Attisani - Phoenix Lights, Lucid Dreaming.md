@@ -1413,7 +1413,7 @@ Yeah, `www.lucidity.com`. There's a lot of material up there, both scientific re
 All at the website. All right, Dominick. Thank you for being here, my friend, and good night.
 
 [02:36:33] Dominick Attisani:  
-You very much, Art. Good night.
+Thank you very much, Art. Good night.
 
 [02:36:35] Art Bell:  
 Take care, and for all the rest of you, have a great night's sleep and do all the lucid dreaming you can muster up. From the high desert. I'll see you tomorrow night. Good night, all.
