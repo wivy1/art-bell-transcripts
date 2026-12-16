@@ -837,7 +837,7 @@ Okay.
 So that means, to me, there there is something separate in us that that does eclipse the physical or is able
 
 [01:15:45] Matthew Alper:  
-No, there actually is a part of us, okay, and this is new to you. There's a new chapter in my newest edition of the book called Near Death Experiences.
+No, there actually is a part of us, okay, and this is new to you. There's a new chapter in my newest edition of the book, called "Near-Death Experiences."
 
 [01:15:54] Art Bell:  
 Ah, you wrote about them?
