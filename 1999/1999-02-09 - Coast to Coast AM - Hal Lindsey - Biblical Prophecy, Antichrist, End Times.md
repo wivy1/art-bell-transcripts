@@ -290,7 +290,7 @@ And I believe that if this is all true, and I believe it to be true, then there 
 But that leaves so many people out who don't believe that. Well, even the majority of the world's population, it leaves them out.
 
 [00:25:59] Hal Lindsey:  
-Well, it doesn't leave them out if it's offered to them as a free gift. And the Bible does say that if a man sincerely wants to know God and seeks to find Him, that He will find it,
+Well, it doesn't leave them out if it's offered to them as a free gift. And the Bible does say that if a man sincerely wants to know God and seeks to find Him, that he will find Him.
 
 [00:26:17] Art Bell:  
 But people claim to have found the same good path in the Koran.
