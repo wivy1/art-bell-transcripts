@@ -421,11 +421,8 @@ I was calling to talk to you about the death penalty. I would like to explain to
 [00:31:52] Art Bell:  
 What is your
 
-[00:31:53] Unknown Speaker 2:  
-Well?
-
 [00:31:53] Art Bell:  
-First, tell us what your position is, actually.
+Well, first tell us what your position is, actually.
 
 [00:31:55] Caller 4 (Kawasi):  
 All right. I am against it.
@@ -721,7 +718,7 @@ Near near hydrogen.
 [00:54:05] Seth Shostak:  
 That's right. That's 21 centimeters. So that's at 1420 megahertz for the propeller heads in the audience.
 
-[00:54:12] Unknown Speaker 3:  
+[00:54:12] Unknown Speaker 2:  
 Huh.
 
 [00:54:12] Seth Shostak:  
@@ -1447,11 +1444,8 @@ Yes.
 [01:42:37] Art Bell:  
 Wow. All right. Well, she
 
-[01:42:40] Unknown Speaker 4:  
-Has,
-
 [01:42:40] Seth Shostak:  
-I believe, done more SETI observing than any other humanoid.
+Jill has, I believe, done more SETI observing than any other humanoid.
 
 [01:42:44] Art Bell:  
 So, well, please tell Jill it's a real honor to even be talking to you, with her her being next to you.
@@ -1513,7 +1507,7 @@ All right, then then this question, realistically, at 60 light years from Earth 
 [01:45:50] Seth Shostak:  
 Well, you'd have to you'd have to work at it. I worked this out actually once, what it would take to pick up the the carrier wave from the early I Love Lucy broadcast. Right,
 
-[01:46:00] Unknown Speaker 3:  
+[01:46:00] Unknown Speaker 2:  
 Right.
 
 [01:46:01] Seth Shostak:  
@@ -1537,7 +1531,7 @@ Or 50 or 40 or whenever we got the big ones going.
 [01:46:48] Seth Shostak:  
 Right, and in fact, if you remember, in contact, Carl Sagan put this civilization. I guess it was at Vega, anyhow, at a distance that just allowed enough time for the 1936.
 
-[01:47:01] Unknown Speaker 5:  
+[01:47:01] Unknown Speaker 3:  
 That's
 
 [01:47:02] Seth Shostak:  
@@ -1912,7 +1906,7 @@ But I mean, to that signal that we're talking about now, that you thought was so
 [02:12:24] Seth Shostak:  
 Yep.
 
-[02:12:25] Unknown Speaker 6:  
+[02:12:25] Unknown Speaker 4:  
 Yep.
 
 [02:12:25] Seth Shostak:  
@@ -2386,5 +2380,5 @@ Okay. Bye
 [02:40:06] Art Bell:  
 Bye. Good night. That's all the time we've got, folks. That's it. That was great, Professor Seth Shostak. And my advice to you would be, if you can, contribute the SETI Institute at 2035, 2035 Landings Drive in Mountain View, California 94043. Good night.
 
-[02:40:30] Unknown Speaker 7:  
+[02:40:30] Unknown Speaker 5:  
 SETI.
