@@ -905,7 +905,13 @@ Our death gate. There a death gate.
 Yep.
 
 [01:12:54] Art Bell:  
-Oh my God! I hadn't heard that before. That's that is almost like Hollywood dramatic ghost stuff, there, folks. Actually, it really is. I mean, come on, that's the whisper from the other. Oh, damn! I mean, that's almost that's drama big time. Didn't it hit you that way?
+Oh my God! I hadn't heard that before. That's that is almost like Hollywood dramatic ghost stuff, there, folks.
+
+[01:13:08] Brendan Cook:  
+Actually, it really is.
+
+[01:13:09] Art Bell:  
+I mean, come on, that's the whisper from the other. Oh, damn! I mean, that's almost that's drama big time. Didn't it hit you that way?
 
 [01:13:20] Barbara McBeath:  
 Well, you know, the echoey. I mean, it's kind of echoey in the that building. This mausoleum is very echoey because of all the marble and
@@ -1517,7 +1523,13 @@ It's incredible.
 Okay. Okay.
 
 [01:51:47] Art Bell:  
-Oh, that one's a grabber, and the reason that one's such a grabber is because it's so consciously produced. So there's so much consciousness involved in what we just heard. You know, the child sees a toy and says, "I see." Good. Good. I can't even properly myself. Can't even imitate that. No, I can't. I can't. I. You know, I don't know what to say to that one. I see why these shows cause people, you know, quite a bit of problem. Frankly, listening to them, and I see why it's possibly a little worrisome to listen to this. Myself, I feel it too. All right, number fourteen.
+Oh, that one's a grabber, and the reason that one's such a grabber is because it's so consciously produced. So there's so much consciousness involved in what we just heard. You know, the child sees a toy and says, "I see." Good. Good. I can't even properly myself.
+
+[01:52:14] Barbara McBeath:  
+You can't even imitate that.
+
+[01:52:16] Art Bell:  
+No, I can't. I can't. I. You know, I don't know what to say to that one. I see why these shows cause people, you know, quite a bit of problem. Frankly, listening to them, and I see why it's possibly a little worrisome to listen to this. Myself, I feel it too. All right, number fourteen.
 
 [01:52:46] Brendan Cook:  
 All right. Well, this one was recorded in the same house, and it's the same little boy again. And I record this with the digital recorder, same as the previous voice.
