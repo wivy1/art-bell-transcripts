@@ -421,13 +421,13 @@ So in other words, there is help for there's certainly help for individuals. Is 
 
 Welcome back. I am Art Bell. We're interviewing Robert Monroe of the Monroe Institute and Company, most recently F. Holmes Atwater, who heads the research division at the Monroe Institute. And back now to the group. Hello there.
 
-[00:43:16] F. Holmes Atwater:  
+[00:43:16] Dave Mulvey:  
 Hello.
 
 [00:43:17] Art Bell:  
 Hi. Is this still David?
 
-[00:43:18] F. Holmes Atwater:  
+[00:43:18] Dave Mulvey:  
 Would you like to talk to Robert again for just a minute?
 
 [00:43:20] Art Bell:  
