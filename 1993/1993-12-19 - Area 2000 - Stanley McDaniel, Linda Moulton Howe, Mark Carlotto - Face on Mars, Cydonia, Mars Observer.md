@@ -151,7 +151,7 @@ Oh, I have spoken with all of the researchers in this area over a period of over
 All right. It's hard, almost hard to know where to start. But what made you? I guess what made you publish this report, and how did you get involved with all of this?
 
 [00:19:49] Stanley McDaniel:  
-I'd be happy to talk about that because it is rather interesting. I had seen a copy of a book by Randolfo Pozos, The Face on Mars, which was published around 1987, I believe, and it, this book by Pozos, who's an anthropologist, is an account, a very account of a computer conference that was organized by Pozos and Hoagland on the topic of the Martian phenomena, which lasted over a period around 1984-85. And I hadn't seen that some years back. Thought it was interesting. Filed it away and it stayed on my mind for a number of years.
+I'd be happy to talk about that because it is rather interesting. I had seen a copy of a book by Randolfo Pozos, The Face on Mars, which was published around 1987, I believe, and it, this book by Pozos, who's an anthropologist, is an account, a blow-by-blow account, of a computer conference that was organized by Pozos and Hoagland on the topic of the Martian phenomena, which lasted over a period around 1984-85. And I hadn't seen that some years back. Thought it was interesting. Filed it away and it stayed on my mind for a number of years.
 
 And a year ago, September, when I heard of the Mars Observer being launched, I remembered that report and began to inquire about whether the spacecraft was going to photograph these objects. And I did some searching around trying to find this out, and stumbled across a couple of documents. One was the 1992 edition of Richard Hoagland's book on The Monuments of Mars, which in its appendix gives an account of the apparent likelihood that the Mars Observer would not photograph the object. That upset me, and then I saw also an article by a man named Erol Torun analyzing the possible geometrical shape of one of the objects in Cydonia, what's called the D&M pyramid.
 
@@ -339,7 +339,7 @@ Most interesting is one called the crater pyramid, which is some I think 200 mil
 Ooh.
 
 [00:37:40] Stanley McDaniel:  
-There's no indication that, for example, the material piled up on the side of it where the crater would have impacted, and then there would be what they call an impact shadow behind the object. And so that's a very interesting object. But yes, there are but a few. Most of those are outlined in Mart.
+There's no indication that, for example, the material piled up on the side of it where the crater would have impacted, and then there would be what they call an impact shadow behind the object. And so that's a very interesting object. But yes, there are but a few. Most of those are outlined in Mark Carlotto's book called Martian Enigmas.
 
 [00:38:03] Art Bell:  
 Well, it probably calls for conjecture, but I'm interested. Would you think which of these two possibilities would you think more likely? An ancient civilization, some sort that was thrived at one point apparently on Mars did it, or that somebody from someplace else did it as to leave some sort of message or I'm fumbling here, but I think you understand.
