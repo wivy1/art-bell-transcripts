@@ -3225,7 +3225,7 @@ Yes, sir.
 I was thinking of y'all weeks ago and never was able to get through to you till now. To your buddy Madman.
 
 [02:58:39] Art Bell:  
-Madman Markham.
+Madman Marcum.
 
 [02:58:40] Caller 48 (Keith):  
 Yes. Yes. In the event that he is interested, there was a little news article I read that said the University of Tennessee's got a vintage DeLorean for sale in case he wants to make his own Back to the Future car.
