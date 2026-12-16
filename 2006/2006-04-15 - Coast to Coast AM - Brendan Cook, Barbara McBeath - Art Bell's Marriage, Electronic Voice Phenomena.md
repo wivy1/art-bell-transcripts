@@ -883,10 +883,10 @@ Then wonder what that means. I mean, guess there's only so many ways you can tak
 Yeah, you don't. You know, I'm getting to be a big spirit. I just.
 
 [00:59:59] Barbara McBeath:  
-Who
+Who knows?
 
 [00:59:59] Art Bell:  
-Knows? yeah, who knows? now that that was really, in my way of thinking, unrelated. If that's what it was saying to anything you said.
+Yeah, who knows? Now that that was really, in my way of thinking, unrelated. If that's what it was saying to anything you said.
 
 [01:00:13] Brendan Cook:  
 Oh yeah,
