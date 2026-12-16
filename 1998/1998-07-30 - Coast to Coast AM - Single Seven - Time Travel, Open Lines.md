@@ -359,7 +359,7 @@ How do you mean the timeline?
 Well, for the increase in temperature, for the non-viability of crops.
 
 [00:21:33] Single Seven:  
-One in thirty-one is when we want the 15 degrees average, if that's what you're asking. Well, about the frogs and the ozone layer, I don't remember my history very well, and I wasn't briefed on this. I don't think this has anything to do with the Trav-T groups. I think this is maybe a cyclical cycle, or it could be an offshoot of the volcanism. I just I don't remember anything in my history lessons.
+2031 is when we want the 15 degrees average, if that's what you're asking. Well, about the frogs and the ozone layer, I don't remember my history very well, and I wasn't briefed on this. I don't think this has anything to do with the Trav-T groups. I think this is maybe a cyclical cycle, or it could be an offshoot of the volcanism. I just I don't remember anything in my history lessons.
 
 [00:22:02] Art Bell:  
 All right, how would we recognize? Is there a way to recognize these Trav-T groups?
@@ -757,7 +757,13 @@ Okay, you're going to have to yell at us. Jonathan is in a noisy place. I think.
 Okay. First of all, I have a little trouble with the time travel aspect. I believe that the Philadelphia Experiment explained why time travel really does not work. And I also was curious if you are, and I'm. I love to ponder questions or answers. What where what are the pyramids for?
 
 [00:40:09] Art Bell:  
-Oh, I see. All right. It's a good question for you, Jonathan. Is what for the pyramids? Do we know anything more? Do you know anything more in the year you come from about the pyramids than we know now?
+Oh, I see. All right. It's a good question for you, Jonathan.
+
+[00:40:13] Single Seven:  
+Is what for?
+
+[00:40:14] Art Bell:  
+The pyramids? Do we know anything more? Do you know anything more in the year you come from about the pyramids than we know now?
 
 [00:40:22] Single Seven:  
 Well, the pyramids. They're just stones. They're stone pyramids. I don't understand. You mean you think there's something that they're for?
@@ -1069,10 +1075,28 @@ Well, actually, that's a very good explanation. It has an incredible magnetic fi
 Yeah, I'm going. I'm going back to my elementary science.
 
 [00:56:40] Art Bell:  
-All right. And the man said he was from Nebraska.
+All right.
 
-[00:56:42] Caller 8 (Kevin):  
-Yes. Yes, I'm from South Dakota, actually. Well, cool. Went to the South Dakota School of Mines for farming. Yeah. Go 49. Well, my second question is more of a pop culture question. I'm a big fan of rock and roll. I like Art does. I like Fleetwood Mac and Nirvana and stuff. I was wondering if rock and roll still exists in your time.
+[00:56:41] Single Seven:  
+And the man said he was from Nebraska?
+
+[00:56:42] Art Bell:  
+Yes.
+
+[00:56:43] Caller 8 (Kevin):  
+Yes.
+
+[00:56:43] Single Seven:  
+I'm from South Dakota, actually.
+
+[00:56:45] Caller 8 (Kevin):  
+Well, cool.
+
+[00:56:46] Single Seven:  
+Went to the South Dakota School of Mines for farming. Yeah. Go 49.
+
+[00:56:52] Caller 8 (Kevin):  
+Well, my second question is more of a pop culture question. I'm a big fan of rock and roll. I like Art does. I like Fleetwood Mac and Nirvana and stuff. I was wondering if rock and roll still exists in your time.
 
 [00:57:05] Art Bell:  
 Good question.
