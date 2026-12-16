@@ -509,7 +509,7 @@ I've got some challenging faxes for you here. Okay.
 Okay.
 
 [00:36:55] Art Bell:  
-All right. Your guest tonight, James Van Praagh, is dead wrong. First, not everyone goes to heaven. Probably a whole lot fewer than you think. Now, do you agree or disagree with that?
+All right. "Your guest tonight, James Van Praagh, is dead wrong. First, not everyone goes to heaven. Probably a whole lot fewer than you think." Now, do you agree or disagree with that?
 
 [00:37:08] James Van Praagh:  
 How do they know?
@@ -1496,10 +1496,10 @@ It's more like a spark mind meld.
 Right. There was exactly there was a movie Cocoon. Remember Cocoon?
 
 [01:30:37] Art Bell:  
-Oh yes, of course. That one scene in the
+Oh yes, of course.
 
 [01:30:38] James Van Praagh:  
-Pool between the two of them.
+That one scene in the pool between the two of them?
 
 [01:30:40] Art Bell:  
 Yes.
