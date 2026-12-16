@@ -1748,7 +1748,13 @@ Alley? All right. We will consider that. Stay right where you are. To get my boo
 Five
 
 [02:35:11] Art Bell:  
-North American Trading, America's trusted name in assets. You don't have to be rich to own gold, just smart gold, gold, gold. Hey, you want to hear Art Bell sound just like Richard C. Hoagland? Watch this. Hey, Richard. Did you know that gold is nineteen point five times heavier than water? Yes. Sorry, couldn't resist. People, I want to talk for a second about this. When when I have you on the air and we do a program as we are tonight, I get reactions that vary from "Man, this guy is traddling on about nothing" or "This is boring" to "Oh my God, the light bulb went on. This is the most exciting thing I've ever heard." and it seems to depend on how people listen to you. If they really listen to you, they get it. If they just sort of casually have the radio on, they don't get it at all. It doesn't sink in. No light bulbs go on, and they just hear chatter. And I get a mix. There's no middle ground. They either seem to not get it, or they completely get it. Have you noticed that in in the reaction that you get to people who write
+North American Trading, America's trusted name in assets. You don't have to be rich to own gold, just smart gold, gold, gold. Hey, you want to hear Art Bell sound just like Richard C. Hoagland? Watch this. Hey, Richard. Did you know that gold is nineteen point five times heavier than water?
+
+[02:35:34] Richard C. Hoagland:  
+Yes.
+
+[02:35:37] Art Bell:  
+Sorry, couldn't resist. People, I want to talk for a second about this. When when I have you on the air and we do a program as we are tonight, I get reactions that vary from "Man, this guy is traddling on about nothing" or "This is boring" to "Oh my God, the light bulb went on. This is the most exciting thing I've ever heard." and it seems to depend on how people listen to you. If they really listen to you, they get it. If they just sort of casually have the radio on, they don't get it at all. It doesn't sink in. No light bulbs go on, and they just hear chatter. And I get a mix. There's no middle ground. They either seem to not get it, or they completely get it. Have you noticed that in in the reaction that you get to people who write
 
 [02:36:29] Richard C. Hoagland:  
 To you? Well, yeah. I mean, over the last 15 years, there's been an extraordinarily broad segment of of people that we've exposed, you know, our data to. Sure. And a lot of people, because we're not used in this culture taking anything
