@@ -2189,7 +2189,10 @@ We do use different things to try to bait a response. We'll use if we're at a lo
 And has any of this, or even electromagnetic radiation? I mean, anything that you've done that you could definitively say has produced a reaction?
 
 [02:33:41] Barbara McBeath:  
-Yes, it has produced reactions. Well, I mean, if you just look at the voice that we played earlier tonight, the mortician's house, where we told him to interact with the boy, and he put down his child's toy, and the child says, "I see, good, good."
+Yes, it has produced reactions.
+
+[02:33:43] Brendan Cook:  
+Well, I mean, if you just look at the voice that we played earlier tonight, the mortician's house, where we told him to interact with the boy, and he put down his child's toy, and the child says, "I see, good, good."
 
 [02:33:58] EVP recording:  
 Hey, buddy. I see. Okay. Okay.
