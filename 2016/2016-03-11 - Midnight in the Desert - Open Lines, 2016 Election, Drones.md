@@ -1986,7 +1986,7 @@ Oh, we are
 Amazing.
 
 [02:13:18] Art Bell:  
-Yeah, trying to imagine where it is ten years from now, when I can't get two three weeks down line without a new model coming out, and besting what I have, it's just impossible to even imagine where it might be.
+Yeah, trying to imagine where it is ten years from now, when I can't get two or three weeks down the line without a new model coming out, and besting what I have, it's just impossible to even imagine where it might be.
 
 [02:13:31] Caller 28 (Camintosh):  
 Well, and everybody's going to have a drone, you know, and we're going to have clouds of drones out there that need to not run into each other. They need to pass. Groups of them need to be able to pass by each other.
