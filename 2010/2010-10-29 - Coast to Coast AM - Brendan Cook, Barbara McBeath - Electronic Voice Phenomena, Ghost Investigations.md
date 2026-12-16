@@ -1261,7 +1261,7 @@ Correct. And this one, we've had people say this one sounds Native American.
 [01:36:02] Art Bell:  
 Native American, okay. Let's find out. Number thirteen, please.
 
-[01:36:07] Brendan Cook:  
+[01:36:07] Brendan Cook (recording):  
 The shelves house artifacts, different historical things, arrowheads. I've been told one of the boxes has a scalp that was found on the side of the road somewhere that is human. So that's wonderful. What else? It is dusty. Video and photography would be absolutely useless. Useless. Useless.
 
 [01:36:43] Art Bell:  
@@ -1279,7 +1279,7 @@ We don't speak any foreign languages, so it's. I just I can't make any English o
 [01:37:02] Art Bell:  
 All right, we've only got a very short time. Number thirteen, one more time, please.
 
-[01:37:07] Brendan Cook:  
+[01:37:07] Brendan Cook (recording):  
 The shelves house artifacts, different historical things, arrowheads. I've been told one of the boxes has a scalp that was found on the side of the road somewhere that is human, so that's wonderful. What else? It is dusty. Video and photography would be absolutely useless. Useless. Useless.
 
 [01:37:42] Art Bell:  
@@ -1392,13 +1392,13 @@ Yeah, well, number fifteen. This was again recorded in the same building as the 
 [01:48:59] Art Bell:  
 Okay, well, an apparent sense of humor on the other side. I don't know. Number fifteen, please.
 
-[01:49:09] Brendan Cook:  
+[01:49:09] Brendan Cook (recording):  
 Okay, what was that? I know I'm not just magically picking stuff up here. Okay, I was talking to you guys perfectly, not even a few minutes ago. Hello. This is fantastic. Yep. I'm getting your page. Okay. What was that? That kind of sounded like a kid. Okay. This ain't cool. Yeah. Okay. I'm getting your pages. Why can't you answer me? Okay. I've got your page. Can you hear me now? That I couldn't understand anything you just said. It comes in for like not even a second. And if I have to walk ten houses down, I'm gonna be upset. Okay, I'm putting this down. Seriously, let me shut this off. I'm great. Hopefully, that wasn't worth anything.
 
 [01:50:40] Unknown Speaker 12:  
 Hi.
 
-[01:50:42] Brendan Cook:  
+[01:50:42] Brendan Cook (recording):  
 Okay.
 
 [01:50:50] Unknown Speaker 12:  
