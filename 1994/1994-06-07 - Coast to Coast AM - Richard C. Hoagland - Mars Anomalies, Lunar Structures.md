@@ -2286,7 +2286,7 @@ Send us copies.
 But I would recommend the anti-matter section of the Omni group up on America Online.
 
 [01:58:20] Richard C. Hoagland:  
-I've talked with Keith Ferrell. Keith was supposed to come to OSU, and unfortunately, he had a last-minute problem. But even he has not seen the Keith Ferrell is editor of Omni magazine. He wanted us to do something for Omni online, and we're still debating what we might do or not do.
+I've talked with Keith Ferrell. Keith was supposed to come to OSU, and unfortunately, he had a last-minute problem. But even he has not seen the... Keith Ferrell is editor of Omni magazine. He wanted us to do something for Omni online, and we're still debating what we might do or not do.
 
 [01:58:37] Art Bell:  
 I'd just like to see the GIF files up there so everybody can get them.
