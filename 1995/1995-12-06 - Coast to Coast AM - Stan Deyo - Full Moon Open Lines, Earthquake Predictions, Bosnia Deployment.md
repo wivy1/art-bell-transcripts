@@ -161,10 +161,10 @@ Yes, I sure have.
 It's a post office box three three six.
 
 [00:30:56] Caller 3:  
-Box three three
+Box three three six.
 
 [00:30:59] Art Bell:  
-Six. Chesterfield, New Hampshire.
+Chesterfield, New Hampshire.
 
 [00:31:01] Caller 3:  
 Chester.
