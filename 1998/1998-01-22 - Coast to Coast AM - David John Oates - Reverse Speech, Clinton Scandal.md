@@ -503,10 +503,10 @@ Yes. Uh huh.
 That's his voice over the top of it. I see. Let's just. But I wanted to play. It's such a significant reversal. Let's just do it again. Sure. Do that one more time. No winning. No winning. No winning. Winning a lover. Okay. Now the next reversal. Button your seatbelt for this one. Okay. This gets pretty down and nasty and dirty. I can play it on the air. Doesn't use any of the standard illegal words, but it's really a very a trashy reversal that occurs straight afterwards. The reversal, winning a lover. Bearing in mind the allegations of Paula Jones about him demanding oral sex. Let's run up forward.
 
 [00:29:47] Bill Clinton (recording):  
-It's very difficult, you know. One of the things that that people learn is you can charge people with all kinds of things. It's almost impossible to prove your innocence. Innocence about what?
+It's very difficult, you know. One of the things that that people learn is you can charge people with all kinds of things. It's almost impossible to prove your innocence.
 
 [00:29:57] David John Oates:  
-And backwards he says, make her swallow, you trash, and easy roll. Now is that a roll in the hay, as in lay, or this is something easy? Just swallow, please. I don't know. So here it is: make her swallow, you trash, and easy roll. Make her swallow, you trash, and easy roll. Make her swallow, you trash, and easy roll. You hearing that one? Okay.
+Innocence about what? And backwards he says, make her swallow, you trash, and easy roll. Now is that a roll in the hay, as in lay, or this is something easy? Just swallow, please. I don't know. So here it is: make her swallow, you trash, and easy roll. Make her swallow, you trash, and easy roll. Make her swallow, you trash, and easy roll. You hearing that one? Okay.
 
 [00:30:21] Art Bell:  
 Yes, I am.
@@ -533,7 +533,7 @@ Yes, we have time.
 That is really really worries me. Now this next reversal, I'm going to play you. I wasn't going to put it on the website. I wasn't going to put it play it on the air, simply because of the very serious ramifications that this raises. We get down to, I mean, my whole belief system has been challenged radically as I've been doing reverse speech, and you know I've found reverses that quite frankly I don't believe, and subsequently proven to be true. Okay. And I was just really convinced my staff convinced me to play to finally let this one out. So I posted on the website this afternoon, and here we go. We're going to run this. Let's run it forwards first.
 
 [00:32:14] Bill Clinton (recording):  
-You made a lot of people mad when I got elected president, and the better the country does, seems like the madder some of them get.
+You know, it made a lot of people mad when I got elected president, and the better the country does, seems like the madder some of them get.
 
 [00:32:21] David John Oates:  
 Okay, first half is obvious. Second half is slightly metaphoric. There's actually three reversals here. Here's the first one: deserve to kill. I got a ram, and ram is an aggressive move or a stud-like attitude. You know, here we go. I've got it. And then he says straight afterwards, "Don't mess around to kill." And then there's a little then. I've there's about two seconds of gibberish that that I have cut out of the reversals. So don't mess around to kill. You tried to grab the neck. All right, I'm.
