@@ -1204,10 +1204,10 @@ You know, Crystal Gayle's making this song available to you on my website free o
 From the high desert on Halloween. Curious what it's going to be like when you die? Stick around tonight. Tonight you may well get a glimpse, just a glimpse of what it may be like. First-time caller line, you're on the air. Hi.
 
 [01:00:48] Caller 12 (Alan):  
-Hi, Art. This is Alan calling. Art, I've listened to your show a few times, I guess, and I've wondered occasionally which one of the calls were real, which ones weren't. But I don't know.
+Hi, Art. This is Alan calling. Art, I've listened to your show a few times, I guess, and I've wondered occasionally which one of the calls were real, which ones weren't.
 
 [01:01:02] Art Bell:  
-Are you real?
+But I don't know. Are you real?
 
 [01:01:03] Caller 12 (Alan):  
 Well, I'll tell you a story.
