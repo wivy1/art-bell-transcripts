@@ -209,7 +209,7 @@ Sure. What happened is is in the history, the of course the was part of the Army
 All right, both of you hold on a moment. We're at the bottom of the hour. Kevin Randle, who wrote the history of UFO crashes, and René Barnett from Strange Universe are my guests.
 
 [00:16:14] Ross Mitchell:  
-Of the Rockies at 1-800-618-8255 1-800-618-8255, east of the Rockies at 1-800-825-5033 one eight hundred eight two five five three. This is the CBC Radio Network.
+Of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:16:32] Art Bell:  
 Ah, it is. There's René Barnett from Strange Universe and Kevin Randle and René. How tough was it to put all this together to make decisions?
