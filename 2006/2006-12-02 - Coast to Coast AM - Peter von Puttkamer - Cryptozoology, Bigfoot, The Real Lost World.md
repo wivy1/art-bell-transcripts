@@ -116,7 +116,19 @@ Yep.
 All right. Okay. Thank you very much. I approached it absolutely honestly, and so if there if it was fake, if it was somebody's made up story, it was a damn good one. But I can assure you that I approached it honestly at the time. And yes, the debunkers went to work on that. The debunkers went to work on Mel's Hole. The debunkers have gone to work. In fact, on every major story that we have reported, the debunkers take it as their personal job to find holes, make holes, or otherwise just say it cannot be. Let's go to Steve on West of the Rockies line in California.
 
 [00:32:54] Caller 3 (Steve):  
-Hi, Art. Hi. I want to commend you and thank you so much for taking little Dolly into your life, oh, she won the lottery. If only, well, she did. If only, all little creatures could be so lucky. I take care of twenty to thirty cats, possums, skunks, you name it.
+Hi, Art.
+
+[00:32:55] Art Bell:  
+Hi.
+
+[00:32:56] Caller 3 (Steve):  
+I want to commend you and thank you so much for taking little Dolly into your life. Oh, she won the lottery. If only...
+
+[00:33:07] Art Bell:  
+Well, she did.
+
+[00:33:08] Caller 3 (Steve):  
+If only all little creatures could be so lucky. I take care of twenty to thirty cats, possums, skunks, you name it.
 
 [00:33:18] Art Bell:  
 You must have a lot of space.
