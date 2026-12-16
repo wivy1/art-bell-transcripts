@@ -871,10 +871,16 @@ It does.
 You know, to bring it inside this mausoleum, the big marble ceilings and everything's marble.
 
 [00:59:18] Art Bell:  
-Lots of echo. Yeah. All right. One more time. Come here
+Lots of echo. Yeah. All right. One more time.
 
-[00:59:21] Mausoleum recording:  
-Again. Show something freaky. What? I heard you sound freaky.
+[00:59:21] Roger (recording):  
+Come here again. Show something freaky.
+
+[00:59:25] Brendan Cook (recording):  
+What?
+
+[00:59:27] Roger (recording):  
+I heard you sound freaky.
 
 [00:59:40] Art Bell:  
 Yeah, that's the best I'd be able to do. That too is I'm getting big. Interesting.
@@ -2131,19 +2137,25 @@ Yes.
 The only word I can truly make out is " hello." And then afterwards, it sounds like he's saying, " They caught me. Why would you do that?" But it's definitely " hello."
 
 [02:00:45] Art Bell:  
-All right, let's try it. Is
+All right, let's try it.
 
 [02:00:47] Brendan Cook (recording):  
-Anybody here? Hello.
+Is anybody here?
+
+[02:00:48] EVP recording:  
+Hello.
 
 [02:01:13] Art Bell:  
 I agree completely. That sounds like a a very young child, which is very troubling. In fact, tonight has been chock full, as Barbara said it would be, with children's voices. The last number, I'll tell you, I'm. I'm not going to be getting over. What was it? That young child a little while ago, or maybe even this one for a while is just almost too much.
 
 [02:01:43] Brendan Cook (recording):  
-Is anybody here? Hello. You
+Is anybody here?
+
+[02:01:45] EVP recording:  
+Hello.
 
 [02:02:11] Art Bell:  
-Know, I'd like to hear from some in the audience, some of you about what you think we're hearing. These are children. I mean, can there be any question about the fact that these are children's voices, troubling children's voices? So, you know, fire me an email and let me know what what you all think. I mean, what does it say about the other side or the other dimension or whatever in the heck we're hearing? Do you do you guys have favorite thoughts about what realm we're hearing? Whether it's another dimension, whether it's simply a, you know, it it’s just ghosts caught here as you've mentioned before, or it's you know spirits of of people who were, or whether these are perhaps spirits that never were alive. I mean, how can you know?
+You know, I'd like to hear from some in the audience, some of you about what you think we're hearing. These are children. I mean, can there be any question about the fact that these are children's voices, troubling children's voices? So, you know, fire me an email and let me know what what you all think. I mean, what does it say about the other side or the other dimension or whatever in the heck we're hearing? Do you do you guys have favorite thoughts about what realm we're hearing? Whether it's another dimension, whether it's simply a, you know, it it’s just ghosts caught here as you've mentioned before, or it's you know spirits of of people who were, or whether these are perhaps spirits that never were alive. I mean, how can you know?
 
 [02:03:01] Brendan Cook:  
 No, for me, I mean, in my mind, I think that these are people that have lived, had a body, and they've passed away. And I mean, they maintain that same personality. They they talk the same. I definitely don't think these are demonic or things that have never had a body. And I mean, I know some people have suggested that to us.
@@ -2242,10 +2254,10 @@ Second retirement one.
 That this is bad. It's dead. In insert of a. I don't know. There's emotion behind the voice. Listen.
 
 [02:07:14] Brendan Cook (recording):  
-Okay, this is our second recording from. We are now getting ready to leave. It's
+Okay, this is our second recording from. We are now getting ready to leave.
 
 [02:07:25] Unknown Speaker 9 (recording):  
-Dead.
+It's dead.
 
 [02:07:26] Unknown Speaker 4 (recording):  
 It's dead.
