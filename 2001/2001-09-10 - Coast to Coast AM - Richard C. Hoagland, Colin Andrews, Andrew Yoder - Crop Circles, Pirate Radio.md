@@ -1030,10 +1030,10 @@ So. Okay. All right, Andrew Yoder. Hold on. When we come back, we'll have actual
 Real pirate broadcasts, captured on tape, real pirate broadcasts coming up in a moment. They're going to be more than you think they are. It's pretty wild stuff, and it's right here. All right, here we go. What I'm going to do very quickly, just before I bring Andrew back on, is play a couple of clips. These are actual pirate broadcasts, very short clips that you're about to hear. But these are actual pirate broadcasts. Here we go.
 
 [01:21:43] Pirate Broadcast (Recording):  
-Just when you thought it was safe, to stop by your shortwave radio. You are listening to the special Halloween edition of Radio Comedy Club International,
+Just when you thought it was safe, to stop by your shortwave radio. You are listening to the special Halloween edition of Radio Comedy Club International. The fun one.
 
 [01:21:59] Art Bell:  
-The fun one. Okay, so there was one pirate IDing sort of, sort of. I say, here's another.
+Okay, so there was one pirate IDing sort of, sort of. I say, here's another.
 
 [01:22:06] Pirate Broadcast (Recording):  
 You're tuned into WKZP, K-Zap, 7.415 on the shortwave band.
