@@ -195,7 +195,7 @@ So works out really nice.
 All right, that's wonderful.
 
 [00:22:29] David Pares:  
-But as far as fellow colleagues laughing or chuckling, actually we don't run into any of that. Our geography department and geology department actually sponsors the room that we occupy on Saturdays, and which is actually one of my classrooms that I teach out of. And so we have everything all set up there. We have archives. We have just received some archives of documents from a former newspaper reporter of the Herb Schermer case that was down in Ashland, Nebraska, and we have whole new files that we've gone through, pictures that have never been released to the public. We have everything now, so we do our own studies, case studies, and it ranges everything from abduction to propulsion to craft to speculation. What's out there, you know, and so we cover a lot of ground. And then
+But as far as fellow colleagues laughing or chuckling, actually we don't run into any of that. Our geography department and geology department actually sponsors the room that we occupy on Saturdays, and which is actually one of my classrooms that I teach out of. And so we have everything all set up there. We have archives. We have just received some archives of documents from a former newspaper reporter of the Herb Schirmer case that was down in Ashland, Nebraska, and we have whole new files that we've gone through, pictures that have never been released to the public. We have everything now, so we do our own studies, case studies, and it ranges everything from abduction to propulsion to craft to speculation. What's out there, you know, and so we cover a lot of ground. And then
 
 [00:23:28] Art Bell:  
 I'm sure we will tonight. All right, so
