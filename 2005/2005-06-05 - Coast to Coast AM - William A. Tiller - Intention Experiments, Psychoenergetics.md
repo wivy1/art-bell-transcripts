@@ -2347,7 +2347,7 @@ Well, I mean, he'll laugh, and I'd be happy to give him a chance.
 All right, you know, the basis to the question was: is in fact a more powerful, more disciplined mind, like Ingo's, able to get a significantly statistically result?
 
 [02:25:08] William A. Tiller:  
-Yes. Let's see. Let me go back one step. In the first book, "Science and Human Transformation," I built a device that would respond to energies emitted from a human. It was a type of gas discharge device, and I found by looking at different people, the people who did best were sort of computer scientists, people who had very sharp, well-defined minds. In that now, if we switch to the business of the meditation, it really is, I think, much more related to the devotion and the integrity and that you are putting into it, and your caring.
+Yes. Let's see. Let me go back one step. In the first book, "Science and Human Transformation," I built a device that would respond to energies emitted from a human. It was a type of gas discharge device, and I found by looking at different people, the people who did best were sort of computer scientists, people who had very sharp, well-defined minds in that. Now, if we switch to the business of the meditation, it really is, I think, much more related to the devotion and the integrity and that you are putting into it, and your caring.
 
 [02:25:52] Art Bell:  
 Oh yes.
