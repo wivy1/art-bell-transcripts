@@ -1298,10 +1298,10 @@ Well, yeah, but if she's got control of the property now, then she's probably ma
 She's dealing with them, yes,
 
 [00:53:54] Art Bell:  
-With them. Mm-hmm. And you're out in the cold, and you get left with the bums in San Francisco and no back-
+With them. Mm-hmm. And you're out in the cold, and you get left with the bums in San Francisco and no back teeth.
 
 [00:54:00] Mel Waters:  
-In a really ugly part of town. I got to tell you, there I don't have any back teeth. You know, I don't even have my belt buckle. And you know, right now I'm at the point there where I'm actually, you know, I don't know. You could probably tell I'm a smoker, but I'm actually having to sell plasma in order to buy cigarettes. That's how bad I am right now.
+I'm down there in a really ugly part of town. I got to tell you, there I don't have any back teeth. You know, I don't even have my belt buckle. And you know, right now I'm at the point there where I'm actually, you know, I don't know. You could probably tell I'm a smoker, but I'm actually having to sell plasma in order to buy cigarettes. That's how bad I am right now.
 
 [00:54:19] Art Bell:  
 Oh my God! Talk about a riches-to-rags story.
