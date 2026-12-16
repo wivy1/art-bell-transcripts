@@ -1492,7 +1492,7 @@ Oh, I'm sorry. I did turn it back on during the report. Turn it off. It is off.
 All right. What is this monster?
 
 [01:25:38] Caller 21 (Sky):  
-There's been numerous reporting, which is basically a Bigfoot type creature with an incredibly foul stench, and the Honey Island Swamp is right along the border of Louisiana, Mississippi area, in the Pearl River area, and like I said, for several, several years, you hear different stories coming through about people, you know, hunters, trappers, people out crawfishing and what have you coming across creatures that look, you know, basically a Bigfoot type description, and the thing came from the Foul Carry of Arkansas, which is in the lower, well, the southwest corner, around the Texarkana area,
+There's been numerous reporting, which is basically a Bigfoot type creature with an incredibly foul stench, and the Honey Island Swamp is right along the border of Louisiana, Mississippi area, in the Pearl River area, and like I said, for several, several years, you hear different stories coming through about people, you know, hunters, trappers, people out crawfishing and what have you coming across creatures that look, you know, basically a Bigfoot type description, and the thing came from the Fouke area of Arkansas, which is in the lower, well, the southwest corner, around the Texarkana area,
 
 [01:26:18] Art Bell:  
 Right?
