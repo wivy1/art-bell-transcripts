@@ -1664,10 +1664,10 @@ We've got exactly one more hour in yours, if I can have for it.
 I'm up for it.
 
 [02:31:47] Art Bell:  
-Well, then you'll stay there. We're going to break here at the hour. My guest is an absolute legend. If you're looking for him, it's what we have phone lines for, and so I assume you do have questions. I'm Art Bell, and this, of course, is Coast to Coast AM. Back now to Merle Haggard, and Merle, here's the facts I want to read you. I recall Mr. Haggard when I was growing up in East Bakersfield in the '50s and '60s. I was a boy at the time, and I remember him to be a near desperado musician, always at the forefront of the local country music, and always in trouble with the law. Please ask Merle about his memories of Bakersfield in the '50s and '60s, most particularly how the country music scene in the honky tonks along the Edison Highway affected his music style. And did he play with cousin Herb Henson, Buck Owens, or Rose Maddox? Did he work for or know Sammy Mosley? Can he tell us his most memorable experience from that time? Merle,
+Well, then you'll stay there. We're going to break here at the hour. My guest is an absolute legend. If you're looking for him, it's what we have phone lines for, and so I assume you do have questions. I'm Art Bell, and this, of course, is Coast to Coast AM. Back now to Merle Haggard, and Merle, here's the facts I want to read you. I recall Mr. Haggard when I was growing up in East Bakersfield in the '50s and '60s. I was a boy at the time, and I remember him to be a near desperado musician, always at the forefront of the local country music, and always in trouble with the law. Please ask Merle about his memories of Bakersfield in the '50s and '60s, most particularly how the country music scene in the honky tonks along the Edison Highway affected his music style. And did he play with cousin Herb Henson, Buck Owens, or Rose Maddox? Did he work for or know Semie Moseley? Can he tell us his most memorable experience from that time? Merle,
 
 [02:33:23] Merle Haggard:  
-I did know Sammy Mosley, and I did work with cousin Herb and Buck Owens and Rose Maddox and all those people that he mentioned. And what was the last part of the question?
+I did know Semie Moseley, and I did work with cousin Herb and Buck Owens and Rose Maddox and all those people that he mentioned. And what was the last part of the question?
 
 [02:33:40] Art Bell:  
 Well, he referred to your he referred to you as a desperado musician, always at the forefront of the local country music, and always in trouble with the law.
