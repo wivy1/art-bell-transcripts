@@ -1492,7 +1492,13 @@ We love you, man. This is you're awesome, dude.
 Thank you. You have a story for us, John?
 
 [01:28:54] Caller 17 (John):  
-Yeah, I just wanted to talk. One time, I had a. It was on Halloween. It was down here in San Antonio at the train tracks, and the famous train tracks. The famous train tracks, and we went out there one day with a couple of friends, and we're in the back of a big, big, very big pickup truck. It was a four by four off road, very big. And there was four of us in the back of the truck. We went to the train tracks and we did it one time. Went through it, you know, we're messing around, goofing, laughing.
+Yeah, I just wanted to talk. One time, I had a. It was on Halloween. It was down here in San Antonio at the train tracks.
+
+[01:29:00] Art Bell:  
+The famous train tracks?
+
+[01:29:02] Caller 17 (John):  
+The famous train tracks. And we went out there one day with a couple of friends, and we're in the back of a big, big, very big pickup truck. It was a four by four off road, very big. And there was four of us in the back of the truck. We went to the train tracks and we did it one time. Went through it, you know, we're messing around, goofing, laughing.
 
 [01:29:20] Art Bell:  
 All right, you really ought to tell the audience, I suppose, a little bit of the background of the train track story in San Antonio.
