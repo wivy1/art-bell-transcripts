@@ -1543,10 +1543,10 @@ They really haven't. I do know that in Germany, and Germany is one of the front 
 Well, clearly, what we've heard demands an explanation, because I sure as heck can't find one. So, all right, we're going to pause. The lines are all full for you two, and we'll see what the audience has to say in a moment. One quick note before we get going on the phones here, and that is Ghost to Ghost coming up on Halloween Eve, and it'll be just us, open lines, and just ghost stories. Only one ghost story per customer. Only the scariest need apply. Give us a short version when you get the screener on that night, and there will be a screener so that we can separate the spirits from each other, as it were. And if you have a short ghost story and you'd like to get it over here to the other side of the world and perhaps hear it read on the air, then please email it to me. The email address is `artbell@mindspring.com`. That's a r t b e l l at mindspring dot com. And as long as we're on the subject of contact, there is a way to contact GIS. You have a website, correct?
 
 [02:01:26] Brendan Cook:  
-Yes, it's Ghostpix, and that's P I X dot com.
+Yes, it's Ghostpix, and that's P-I-X dot com.
 
 [02:01:32] Art Bell:  
-Ghostpix P I X dot com. That's easy. And up there you have recordings that can be reviewed that go back probably a decade or so. Eh?
+Ghostpix P-I-X dot com. That's easy. And up there you have recordings that can be reviewed that go back probably a decade or so. Eh?
 
 [02:01:40] Brendan Cook:  
 Yeah, actually a decade. In fact, I'm glad you brought that up. I just now updated the site with the audio played from tonight, so that's on the homepage right now.
