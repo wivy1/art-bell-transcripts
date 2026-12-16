@@ -323,7 +323,13 @@ All across the U.S.
 Yep. This one, we had one from Ada, Oklahoma. I may play that tape later in the program. It's a pretty dramatic interaction between two young teenagers out near Ada, Oklahoma, and something that was directly above their tent. We're getting reports like this fairly frequently. Art, formerly in past years they've been very rare, but they're coming in with a greater frequency. I will say than has been the case in the past.
 
 [00:25:05] Art Bell:  
-Well, that's one of the questions I always ask: the frequency of these reports, and now you're saying they appear to be increasing. We've had a pulse of them in the recent past. That's for sure. Well, listen. What you've told me about the March 13th Phoenix business is big news, Peter. It's really big news.
+Well, that's one of the questions I always ask: the frequency of these reports, and now you're saying they appear to be increasing.
+
+[00:25:11] Peter Davenport:  
+We've had a pulse of them in the recent past. That's for sure.
+
+[00:25:14] Art Bell:  
+Well, listen. What you've told me about the March 13th Phoenix business is big news, Peter. It's really big news.
 
 [00:25:22] Peter Davenport:  
 I feel that too, Art.
