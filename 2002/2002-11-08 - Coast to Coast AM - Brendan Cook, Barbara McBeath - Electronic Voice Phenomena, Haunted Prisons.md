@@ -1888,7 +1888,7 @@ It sounds like a child to me too, but I've had people say that it sounds like it
 [02:14:31] Art Bell:  
 And I can clearly hear your voice. Come and see Brendan if it makes a difference with the infrared. I can clearly hear that too. Again.
 
-[02:14:39] EVP recording:  
+[02:14:39] Barbara McBeath (recording):  
 Come and see Brendan if it makes a difference with the infrared.
 
 [02:14:57] Art Bell:  
