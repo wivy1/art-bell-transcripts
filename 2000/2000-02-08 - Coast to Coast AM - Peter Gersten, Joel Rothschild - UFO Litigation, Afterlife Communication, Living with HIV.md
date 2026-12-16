@@ -92,7 +92,13 @@ And he seemed so unprepared and so as as if uncomfortable that he didn't want to
 Yes, indeed.
 
 [00:11:20] Peter Gersten:  
-Rather than lowering, but but he was so he got up. He spoke first because it was his motion, and he basically initially even conceded the fact that CAUS had raised issues in response to his motion. He said they didn't reach the threshold of bad faith, but he, you know, so that was a concession right there. You know, before I even got up, he admitted that you had raised valid issues. Yeah, and as a matter of fact, this judge was so perfect, as I was saying that it was so well choreographed.
+Rather than lowering, but but he was so he got up. He spoke first because it was his motion, and he basically initially even conceded the fact that CAUS had raised issues in response to his motion. He said they didn't reach the threshold of bad faith, but he, you know, so that was a concession right there. You know, before I even got up.
+
+[00:11:40] Art Bell:  
+He admitted that you had raised valid issues.
+
+[00:11:44] Peter Gersten:  
+Yeah, and as a matter of fact, this judge was so perfect, as I was saying that it was so well choreographed.
 
 [00:11:50] Art Bell:  
 But he was he was arguing that these issues didn't raise to the level of bad faith.
