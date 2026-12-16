@@ -857,7 +857,10 @@ They're not necessarily in heaven.
 Well, now you raise a good point there. We're getting these voices, but we really don't know the point of origin precisely, do we?
 
 [01:00:33] Brendan Cook:  
-No, that's correct. I mean, I to be honest, I do believe there is a heaven. I don't think yeah, whatever these entities are, where we're getting these voices from, I don't think they're there. That's not.
+No, that's correct. I mean, I to be honest, I do believe there is a heaven. I don't think yeah, whatever these entities are, where we're getting these voices from, I don't think they're there.
+
+[01:00:46] Art Bell:  
+That's not.
 
 [01:00:47] Barbara McBeath:  
 They haven't proceeded where they should go. I believe that they're still stuck here in our realm for some reason and.
