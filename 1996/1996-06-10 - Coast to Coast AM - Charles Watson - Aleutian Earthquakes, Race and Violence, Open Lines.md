@@ -1503,7 +1503,7 @@ I'm Marty from Anchorage.
 Hi, Marty.
 
 [01:26:51] Caller 13 (Marty):  
-KNI Radio.
+KENI Radio.
 
 [01:26:52] Art Bell:  
 Of course. G
