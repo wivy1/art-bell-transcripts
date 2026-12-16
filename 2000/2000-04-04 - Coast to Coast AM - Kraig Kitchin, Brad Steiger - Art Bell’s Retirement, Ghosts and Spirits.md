@@ -227,16 +227,13 @@ That's exactly right. What's Rush really like? What's Laura really like?
 Rush Limbaugh. He is a humorous, comedic, and I mean that in terms of having a wonderful sense of humor. Clearly, all company included, one of the two brightest men that I've ever met in my life, he is astute on all things, not just politics, but human events and life and football. And he's a voracious reader. He loves the internet almost as much as you do, Art. He is absolutely guided by that phrase excellence in broadcasting, and truly a pleasure to know.
 
 [00:19:13] Art Bell:  
-You don't happen to know offhand, do you? I was a WABC fill voice in New York, and he took me into Rush's studio. And in Rush's studio, Kraig, right next to his desk, there was this four foot tall, had to be four, maybe five foot tall, alien gray, sitting right there next to his desk. You don't have to know anything about that, do you?
+You don't happen to know offhand, do you? I was at WABC. Phil Boyce in New York, and he took me into Rush's studio. And in Rush's studio, Kraig, right next to his desk, there was this four foot tall, had to be four, maybe five foot tall, alien gray, sitting right there next to his desk. You don't have to know anything about that, do you?
 
 [00:19:37] Kraig Kitchin:  
-I can only assume one of two things has happened in the arrival of that that five foot gray. The it had to probably come from a listener as a gift, because the gifts do come in from all parts of the country. And I think at some point in time, that's got to be where it is. I have not seen Rush spend too many days on the air exploring the phenomenon.
+I can only assume one of two things has happened in the arrival of that that five foot gray. The it had to probably come from a listener as a gift, because the gifts do come in from all parts of the country. And I think at some point in time, that's got to be where it is. I have not seen Rush spend too many days on the air exploring the phenomenon of gray.
 
 [00:20:02] Art Bell:  
 No,
-
-[00:20:03] Kraig Kitchin:  
-Of gray.
 
 [00:20:03] Art Bell:  
 Oh no, no no. But I walked into that room, into a studio, and I saw it, and I went, what? What?
@@ -260,7 +257,7 @@ Absolutely.
 And Laura, a big phenomena in America.
 
 [00:20:29] Kraig Kitchin:  
-Absolutely known probably as the host of the fastest growing radio program in the history of the radio industry by the virtue of her listeners and rapid ascent. What people don't know is that she worked for more than twenty years in local radio in Los Angeles to hone her craft and the day that she went national, Art, is probably the day that she developed a mentality of being very resolute about her thoughts and opinions so that she could go on and take the next call without taking the next couple minutes to think back. Did I just give the right advice or the wrong advice?
+Absolutely. Known probably as the host of the fastest growing radio program in the history of the radio industry by the virtue of her listeners and rapid ascent. What people don't know is that she worked for more than twenty years in local radio in Los Angeles to hone her craft and the day that she went national, Art, is probably the day that she developed a mentality of being very resolute about her thoughts and opinions so that she could go on and take the next call without taking the next couple minutes to think back. Did I just give the right advice or the wrong advice?
 
 [00:21:09] Art Bell:  
 A lot of people, I think, Kraig, suspect that or think that when they first hear people nationally, that is where they began. But of course, that couldn't be further from the truth. Rush was in Sacramento radio and a lot of other radio long before he became national. Laura was. I spent about twenty plus twenty years in radio before I began to be syndicated. So, it you know, a lot of people just they think it began with the first day of syndication when it came on their radio station.
