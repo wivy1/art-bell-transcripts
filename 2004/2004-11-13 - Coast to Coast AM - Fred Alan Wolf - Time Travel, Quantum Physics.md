@@ -757,7 +757,7 @@ Yeah.
 So you're ten years younger, and but when you walk out, you're walking into the current timeline, or you
 
 [01:16:32] Fred Alan Wolf:  
-No current timeline. Nothing happens outside the machine.
+No, current timeline. Nothing happens outside the machine.
 
 [01:16:35] Art Bell:  
 So you're-
