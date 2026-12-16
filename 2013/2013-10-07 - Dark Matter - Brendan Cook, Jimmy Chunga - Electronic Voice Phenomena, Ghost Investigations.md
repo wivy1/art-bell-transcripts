@@ -1506,10 +1506,10 @@ Intelligent.
 Yeah, and it was a self-realization to her. I'm dead. You guys are looking for me, and then we never recorded her voice again.
 
 [01:52:52] Jimmy Chunga:  
-And that wouldn't be residual. And I'm kind of like you are. I really struggle with this. I don't know that I believe in the residual thing. I
+And that wouldn't be residual. And I'm kind of like you are. I really struggle with this. I don't know that I believe in the residual thing. I struggle.
 
 [01:52:58] Art Bell:  
-Struggle. I wonder. I wonder if when she, you said you never recorded her voice again after that. I wonder if once she realized she was dead, she moved on.
+I wonder. I wonder if when she, you said you never recorded her voice again after that. I wonder if once she realized she was dead, she moved on.
 
 [01:53:07] Brendan Cook:  
 Exactly. I mean, and that and it's cliched. I mean, it's completely cliched to say that, but that's the truth. I mean, once she realized, you know what? I'm not supposed to be here. These people are looking for me. I thought I was part of them, and now I'm gone.
