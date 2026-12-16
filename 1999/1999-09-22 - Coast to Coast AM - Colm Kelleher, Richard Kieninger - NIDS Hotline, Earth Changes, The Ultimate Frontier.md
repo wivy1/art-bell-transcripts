@@ -1967,7 +1967,10 @@ I'm sorry, I turned off the radio. Oh, that's all right.
 Yeah, that's all right.
 
 [02:36:06] Caller 16:  
-No, I was wondering if they specifically talked about the apocrypha, the non-canonical books. Yes, yes. Originally, there were 16. They've already gone on all of that then. Well, you're welcome to cover what you like.
+No, I was wondering if they specifically talked about the apocrypha, the non-canonical books. Yes, yes. Originally, there were 16. They've already gone on all of that then.
+
+[02:36:15] Art Bell:  
+Well, you're welcome to cover what you like.
 
 [02:36:18] Art Bell:  
 They're very controversial.
