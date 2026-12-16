@@ -203,16 +203,16 @@ Yeah, there there are a bunch of them. I used to be on the board of directors of
 I mean big. I mean like the Gulf of Mexico type big or Hudson's Bay type big.
 
 [00:30:01] Art Bell:  
-What would that do to the Earth? I mean, generally, aside from make a
+What would that do to the Earth? I mean, generally, aside from-
 
 [00:30:04] Jerry Pournelle:  
-Great big mess out of things, you're talking about the release of enormous amounts of energy. It would turn the lights off. That's probably what killed the dinosaurs.
+It would make a great big mess out of things, you're talking about the release of enormous amounts of energy. It would turn the lights off. That's probably what killed the dinosaurs.
 
 [00:30:15] Art Bell:  
-Well, if it could kill them, it certainly could do. It
+Well, if it could kill them, it certainly could do us.
 
 [00:30:17] Jerry Pournelle:  
-Wouldn't do us any good. You'd have about four years with almost no crops. You'd have to try to live, and I mean, think of four years with of winter.
+It wouldn't do us any good. You'd have about four years with almost no crops. You'd have to try to live, and I mean, think of four years with of winter.
 
 [00:30:28] Art Bell:  
 No, it's unthinkable. It would destroy the economy of the world.
