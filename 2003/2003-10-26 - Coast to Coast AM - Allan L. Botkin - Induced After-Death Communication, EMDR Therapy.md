@@ -2051,7 +2051,7 @@ Me?
 Yes, that's you.
 
 [02:41:30] Caller 15 (Bonnie):  
-This is Bonnie from Detroit. Hi, B L W. Hi, it's an honor to talk to you. And I was not a believer in. I'm a LPN. I've worked with geriatric patients. I've, you know, had death experiences with my patients, and never anything abnormal happened to me. And just led a normal life and one time in Detroit, they had a serial killer, and I would take this route down Woodward Avenue, and there seemed to be an energy around this motel, and this was before the bodies were found.
+This is Bonnie from Detroit, CKLW. Hi, it's an honor to talk to you. And I was not a believer in. I'm a LPN. I've worked with geriatric patients. I've, you know, had death experiences with my patients, and never anything abnormal happened to me. And just led a normal life and one time in Detroit, they had a serial killer, and I would take this route down Woodward Avenue, and there seemed to be an energy around this motel, and this was before the bodies were found.
 
 [02:42:20] Art Bell:  
 What bodies?
