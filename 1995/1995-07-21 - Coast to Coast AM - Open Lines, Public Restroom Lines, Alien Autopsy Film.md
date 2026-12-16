@@ -964,7 +964,7 @@ Yes, have you ever heard of stories about aliens from outlaws from the West, lik
 I've heard of Billy the Kid. Yeah, your phone sounds terrible, sir. What kind of phone you on?
 
 [01:28:12] Caller 16:  
-Oh, this is a- this is- I'm calling back. This is that 1995 dollar per dollar phone that I bought. I told you about.
+Oh, this is a- this is- I'm calling back. This is that $19.95 phone that I bought. I told you about.
 
 [01:28:19] Art Bell:  
 So, so I didn't like it last time either. You've got to get yourself new phones, sir.
