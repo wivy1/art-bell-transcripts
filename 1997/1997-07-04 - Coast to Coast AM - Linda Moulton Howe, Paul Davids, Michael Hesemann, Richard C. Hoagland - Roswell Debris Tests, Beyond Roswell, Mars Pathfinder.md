@@ -224,7 +224,7 @@ Well, you can. I'm sure you'll get some calls.
 I'm sure I will.
 
 [00:26:34] Paul Davids:  
-While I'm on, please let me once again plug my new movie in 30 seconds, just to tell people, remind them I made Timothy Leary's Dead, which is now playing in Berkeley at the California, and San Francisco at the Lumiere. It's just opened in San Jose, and it's in Cambridge now, and we're doing well in both those cities. And for everybody that remembers the influence of Timothy Leary and those days we all went through from the Hay Ashbury, those of us remember those days, and a poignant look at the life of who this man really was. I urge them to go see my film and support that. And I thank you for letting me mention that on the air.
+While I'm on, please let me once again plug my new movie in 30 seconds, just to tell people, remind them I made Timothy Leary's Dead, which is now playing in Berkeley at the California, and San Francisco at the Lumiere. It's just opened in San Jose, and it's in Cambridge now, and we're doing well in both those cities. And for everybody that remembers the influence of Timothy Leary and those days we all went through from the Haight-Ashbury summer, those of us remember those days, and a poignant look at the life of who this man really was. I urge them to go see my film and support that. And I thank you for letting me mention that on the air.
 
 [00:27:13] Art Bell:  
 Thank you, Paul. And if you'll put Linda back on real quickly,
@@ -677,7 +677,7 @@ But they have a film of a kind of an interview with a living alien. And when I s
 Yes.
 
 [01:23:38] Michael Hesemann:  
-We don't know for sure if the document is authentic or not, but the connection, the film taken in 1990 or 1991, allegedly the Kalahari crash in 1989, there might be a connection. So we also have the reports of the people living there and working there. We have people who, after they saw the Ray until the alien autopsy footage and the debris footage, which is a part of it. Who recognized the debris? Who recognized especially the panels with the hand imprints? And two of them, two of the witnesses, which we met and we quoted in the book, they saw this kind of debris in Area 51. So I personally believe they brought everything from the UFO crash at Roswell, the one at Socorro, and later ones to Area 51, including the alien bodies and maybe surviving aliens.
+We don't know for sure if the document is authentic or not, but the connection, the film taken in 1990 or 1991, allegedly the Kalahari crash in 1989, there might be a connection. So we also have the reports of the people living there and working there. We have people who, after they saw the Ray Santilli alien autopsy footage and the debris footage, which is a part of it. Who recognized the debris? Who recognized especially the panels with the hand imprints? And two of them, two of the witnesses, which we met and we quoted in the book, they saw this kind of debris in Area 51. So I personally believe they brought everything from the UFO crash at Roswell, the one at Socorro, and later ones to Area 51, including the alien bodies and maybe surviving aliens.
 
 [01:24:35] Art Bell:  
 Do you believe that these materials are still there?
