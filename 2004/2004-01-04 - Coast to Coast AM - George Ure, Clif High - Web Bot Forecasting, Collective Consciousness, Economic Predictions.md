@@ -1126,7 +1126,7 @@ That was really in in June. Some things started changing. June of 2001, by the w
 [01:01:25] Art Bell:  
 All right, that's that's a that's a good place to hold it right there. You two. Okay, I I get it. You see, see folks, where we're headed here is is down the Princeton Road. We're talking about, as reflected in the web and collected by the bots that these gentlemen send out on the web, lots and lots of information from, I guess, the mass consciousness, because that's what it's all about-emotions, right?
 
-[01:02:36] Recorded voice:  
+[01:02:36] Graeme Edge (Moody Blues recording):  
 Scent of the sand or the strength of an oak roots deep in the ground. The wonder of flowers to be covered and then to burst up through tarmac to the sun again, or to fly to the sun without burning a wing. To lie in a meadow and hear the grass sing. Have all these things in our memories, or and they use them to help us
 
 [01:03:34] Ross Mitchell:  
