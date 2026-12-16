@@ -1355,7 +1355,7 @@ Bob Bigelow's a friend of mine. How did he get interested in you?
 Let me see. I was doing some research, and he spoke with me about it. Invited me to fly into Las Vegas, do some research for him, which I did with George Anderson. We brought George in and did some research that's never been published. That is just I can't explain it.
 
 [01:53:07] Art Bell:  
-You can't.
+You can't?
 
 [01:53:08] Dianne Arcangel:  
 No, we just.
@@ -1364,7 +1364,7 @@ No, we just.
 Why don't we take a shot at it?
 
 [01:53:13] Dianne Arcangel:  
-All right. It's brought in some we meaning Dean Radin was there at the time.
+All right. It's... We brought in some... we meaning Dean Radin was there at the time.
 
 [01:53:20] Art Bell:  
 I know Dean very well.
