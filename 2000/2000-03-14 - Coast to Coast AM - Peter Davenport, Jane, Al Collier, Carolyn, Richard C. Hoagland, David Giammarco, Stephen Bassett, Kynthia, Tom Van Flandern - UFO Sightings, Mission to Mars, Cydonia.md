@@ -1214,7 +1214,13 @@ It would be very nice because the more exposure, the more copies that go around,
 Seems to me, Richard, Ted Koppel ought to be calling you up about.
 
 [01:43:34] Richard C. Hoagland:  
-As a matter of fact, my friend who works on Koppel's staff saw the Time article, Time magazine, where I am credited with The Monuments of Mars being the genesis and essence of this film. Yes, has taken it to the producers and senior staff of the rest of the Koppel crew, and they did not know as of this afternoon until I told them that Goldin had changed the timetable. So I have recommended to Koppel's staff now that we do a program where NASA or Goldin himself come on the show, talk about the new timetable, talk about the film, talk about what's really at Cydonia, and talk about why they backed the film that turns around and stabs them in the back.
+As a matter of fact, my friend who works on Koppel's staff saw the Time article (Time magazine), where I am credited with The Monuments of Mars being the genesis and essence of this film.
+
+[01:43:46] Art Bell:  
+Yes.
+
+[01:43:47] Richard C. Hoagland:  
+Has taken it to the producers and senior staff of the rest of the Koppel crew, and they did not know as of this afternoon until I told them that Goldin had changed the timetable. So I have recommended to Koppel's staff now that we do a program where NASA or Goldin himself come on the show, talk about the new timetable, talk about the film, talk about what's really at Cydonia, and talk about why they backed the film that turns around and stabs them in the back.
 
 [01:44:14] Art Bell:  
 And I'd also like to have him tell us where he got the money.
