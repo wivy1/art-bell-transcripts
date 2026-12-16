@@ -1135,7 +1135,7 @@ Did you do it to hurt her or to scare her? She did hurt me.
 [01:31:49] Art Bell:  
 Is that what you all are hearing at the end? Again, it's a little tough, but once suggested, clearly you do hear that. One more time.
 
-[01:31:59] EVP recording:  
+[01:31:59] Brendan Cook (recording):  
 Did you do it to hurt her or to scare her?
 
 [01:32:07] Art Bell:  
@@ -1855,13 +1855,19 @@ Okay. Now this one, I was actually downstairs in the Exchange Building, and I'm 
 [02:14:52] Art Bell:  
 Here we go.
 
+[02:14:54] Brendan Cook (recording):  
+Hey, Roger, can you hand me the flashlight?
+
 [02:14:54] EVP recording:  
-Hey, Roger, can you hand me the flashlight? You're so horrible. Thank you.
+You're so horrible.
+
+[02:14:59] Brendan Cook (recording):  
+Thank you.
 
 [02:15:08] Art Bell:  
 So context really is important, and in this context, he certainly was not thanking the entity for that comment. Of course, if you didn't know the context, it would sound that way, wouldn't it?
 
-[02:15:22] EVP recording:  
+[02:15:22] Brendan Cook (recording):  
 Hey, Roger, can you hand me the flashlight? Thank you.
 
 [02:15:26] Art Bell:  
