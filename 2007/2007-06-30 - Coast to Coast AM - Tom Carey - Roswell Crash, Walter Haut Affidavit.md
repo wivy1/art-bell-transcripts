@@ -1244,10 +1244,10 @@ Hi there.
 Yes, we, you know, we talk to Bob as often as we can. I understand he's in a he's in a assisted care facility now. Is that
 
 [02:04:33] Caller 9 (John):  
-That's correct? Yes, he's had some health problems and he's not going to make it to Roswell this year. And he's sad about that. And we're all hoping he gets better. But he's a he was
+That's correct? Yes, he's had some health problems and he's not going to make it to Roswell this year. And he's sad about that. And we're all hoping he gets better. But he's a he was great guy.
 
 [02:04:43] Tom Carey:  
-Great guy, great guy. We've talked too often, and his story is.
+Great guy. We've talked too often, and his story is.
 
 [02:04:49] Art Bell:  
 I I'll tell you what. Why don't we ask since since we got his son on the line? Why don't we ask what your dad told you?
