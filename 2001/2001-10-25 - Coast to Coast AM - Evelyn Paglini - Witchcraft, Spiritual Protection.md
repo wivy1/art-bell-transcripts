@@ -1394,7 +1394,7 @@ Now, I like the idea of being able to attract somebody of the opposite sex just 
 You can.
 
 [01:31:43] Art Bell:  
-You can't.
+You can.
 
 [01:31:44] Evelyn Paglini:  
 Red image candle, male or female, attraction oil.
