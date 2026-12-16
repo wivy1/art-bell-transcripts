@@ -991,7 +991,7 @@ For example, I believe that you and I have spoken of this before, but precogniti
 Could you refresh my memory?
 
 [01:29:18] Art Bell:  
-Sure. I lived long ago in Santa Barbara, California. I lived in a little what were called garden apartments, and I worked for a radio station in Santa Barbara. And I came home from work one day, as I would do every day. I would come home from work, sit down, and watch the evening news. Now, I had to have actually, I had no choice but to park my car, sort of directly in front of the sliding glass doors to the apartment, so I could look right out the door and I see my car.
+Sure. I lived long ago in Santa Barbara, California. I lived in a little what were called garden apartments, and I worked for a radio station in Santa Barbara. And I came home from work one day, as I would do every day. I would come home from work, sit down, and watch the evening news. Now, I had to have actually, I had no choice but to park my car, sort of directly in front of the sliding glass doors to the apartment, so I could look right out the door and I could see my car.
 
 [01:29:56] Michio Kaku:  
 Okay,
