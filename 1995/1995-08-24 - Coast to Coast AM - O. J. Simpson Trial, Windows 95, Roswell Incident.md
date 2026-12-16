@@ -2423,7 +2423,7 @@ Well, I'm sure you did. Is your mother on Long Island?
 Yes, she is.
 
 [02:38:19] Caller 35:  
-Well, they're sure having a horrible time there. Did you find out any more about where Ursulius and Antenor?
+Well, they're sure having a horrible time there. Did you find out any more about where Vesuvius and Etna were?
 
 [02:38:28] Art Bell:  
 Yes, where the gentleman suggested they were. Ah. But he talked of two islands, as I told the man, to the north and south of Martinique.
