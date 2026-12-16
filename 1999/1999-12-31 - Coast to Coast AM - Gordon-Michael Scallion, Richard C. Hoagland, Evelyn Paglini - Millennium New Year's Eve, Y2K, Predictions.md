@@ -2816,7 +2816,7 @@ Certainly is, and it is here. The year two thousand. Well, we made it here on th
 [04:09:12] Art Bell:  
 Check out the photo on my webcam right now. It's kind of cute. I think that I'm going to leave it up there. Other than that, the streaming video continues, and I might add, I've got this little guy, this little fuzzy animal, and when you squeeze his right hand, I don't know if you're going to be able to hear this or not. I'm going to try it. You squeeze this little, this little. I don't exactly know what he is. He's a millennium creature watch this. Listen to this. It's not gonna do it. Not gonna do it.
 
-[04:09:55] Unknown Speaker 51:  
+[04:09:55] Unknown Speaker 51 (recording):  
 Eight, nine, eight, seven, six, five, four, three, two, one. Welcome to the year two thousand.
 
 [04:10:15] Art Bell:  
