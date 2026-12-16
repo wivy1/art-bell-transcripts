@@ -1422,24 +1422,16 @@ They're dead wrong.
 I
 
 [02:06:20] Walter Semkiw:  
-Mean, anybody who's really-I mean-and James Van Praagh is actually a really good example. Well, let me get like a story that I found especially compelling, and it kind of has to do also with another part of the book, which is the astrologic transits. I mean, the book covers all the reincarnation
+Mean, anybody who's really-I mean-and James Van Praagh is actually a really good example. Well, let me get like a story that I found especially compelling, and it kind of has to do also with another part of the book, which is the astrologic transits. I mean, the book covers all the reincarnation stuff.
 
 [02:06:40] Art Bell:  
-Stuff.
-
-People want to know, by the way, where to get your book.
-
-[02:06:41] Walter Semkiw:  
-`Amazon.com`,
-
-[02:06:43] Art Bell:  
-That kind
+People want to know, by the way, where to get your book. `Amazon.com`, that kind of thing?
 
 [02:06:43] Walter Semkiw:  
-Of thing. Yeah, you can get it through `Borders.com`, `Amazon.com`. It'd be better for us if you got it through our website, which is `www.plutoproject.com`. Oh, I'm
+Yeah, you can get it through `Borders.com`, `Amazon.com`. It'd be better for us if you got it through our website, which is `www.plutoproject.com`.
 
 [02:06:54] Art Bell:  
-Not sure I've got a link to that. `www.plutoproject.com`.
+Oh, I'm not sure I've got a link to that. `www.plutoproject.com`.
 
 [02:06:58] Walter Semkiw:  
 Yeah, P-L-U-T-O-P-R-O-J-E-C-T. One word, `plutoproject.com`. Okay. And it's very col it's a very colorful website, and there's there's pages about the past lives and about the astrology stuff, and people can get a preview of the book on the website. And then also we have a toll-free 800 number, which is 888-22 Pluto. P-L-U-T-O.
