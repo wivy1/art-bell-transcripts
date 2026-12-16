@@ -640,7 +640,7 @@ They appear to be, don't they?
 Yes. And he said, if it was alleged that in some other world there operates an ethical code by which falsehood is preferable to truth, hatred to love, contempt for life to respect, etc., he would reject that allegation. So, and the best arguments for this are in George Ellis and Nancey Murphy's book, *The Moral Nature of the Universe*. So, this is the ethical argument for the existence of a deity.
 
 [01:12:45] Art Bell:  
-And fair enough, I guess. Again, though, again, though, if the other side is right there, it's hanging right there. You go off the other side of the cliff just as easily.
+And fair enough, I guess. The argument is nothing but the same thing. Again, though, if the other side is right there, it's hanging right there. You go off the other side of the cliff just as easily.
 
 [01:12:57] Adair Butchins:  
 Yes, because there's such a thing as sociobiology, which attempts to explain morality in evolutionary terms. It's an attempt to show that ethics can be entirely reduced to the biological level.
@@ -772,7 +772,7 @@ Yes, that's what it. And that doesn't. It sounds like the cold death.
 Yeah, why not the cold death?
 
 [01:21:57] Adair Butchins:  
-Because I don't know why I haven't christened it the cold. That's what I would christen it, but it seems to be that it's referred to as the universal heat death, or I would say the universal lack of heat
+Because I don't know why I haven't christened it the cold. That's what I would christen it, but it seems to be that it's referred to as the universal heat death, or I would say the universal lack of heat death.
 
 [01:22:09] Art Bell:  
 Comes up with this stuff. Not sure if indeed we are going to be all alone. No stars. Virtually the stars disappearing in the sky, and Earth here, but all alone and cold. Heat death. I mean, where'd that come from?
