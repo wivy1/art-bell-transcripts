@@ -817,10 +817,10 @@ Yes, they've been widespread. They've been pandemic. I have had a number of spec
 All right. Very good. Good evening, on the first-time caller line. You're on the air with Dr. Altshuler. Where are you calling from, please?
 
 [01:20:08] Caller 4:  
-Utah, California, by San Bernardino.
+Yucaipa, California, by San Bernardino.
 
 [01:20:10] Art Bell:  
-Utah. All right. Turn your radio off.
+Yucaipa. All right. Turn your radio off.
 
 [01:20:13] Caller 4:  
 All right.
