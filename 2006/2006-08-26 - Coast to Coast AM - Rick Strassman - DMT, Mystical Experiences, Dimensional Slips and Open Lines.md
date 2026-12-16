@@ -1538,7 +1538,13 @@ I will. I love you.
 Take care. I'm sorry, I cut you off a little early there. Nancy in Florida, you're on the air. Hello.
 
 [02:31:20] Caller 32 (Nancy):  
-Hi. Hi. I'm still laughing from that one. That was good. How are you, Art?
+Hi.
+
+[02:31:21] Art Bell:  
+Hi.
+
+[02:31:22] Caller 32 (Nancy):  
+I'm still laughing from that one. That was good. How are you, Art?
 
 [02:31:27] Art Bell:  
 I'm very well indeed.
