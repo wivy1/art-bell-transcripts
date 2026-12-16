@@ -1545,49 +1545,49 @@ Yeah,
 [02:20:11] Art Bell:  
 Obviously you do. We'll leave it there. West of the Rockies, you're on the air with Paul Stonehill. Hi.
 
-[02:20:16] Caller 7 (Budzy Green):  
+[02:20:16] Caller 7 (Bud Z. Green):  
 Good morning, Paul. Good morning, Art.
 
 [02:20:17] Art Bell:  
 Hi, I can barely hear you, sir. You're gonna have to yell at us. Okay.
 
-[02:20:20] Caller 7 (Budzy Green):  
+[02:20:20] Caller 7 (Bud Z. Green):  
 Hey, Art, can I use my nickname?
 
 [02:20:23] Art Bell:  
 Ah, I don't know. What is it?
 
-[02:20:25] Caller 7 (Budzy Green):  
-It's Budzy Green from Potland, Oregon.
+[02:20:25] Caller 7 (Bud Z. Green):  
+It's Bud Z. Green from Potland, Oregon.
 
 [02:20:28] Art Bell:  
 All right.
 
-[02:20:29] Caller 7 (Budzy Green):  
+[02:20:29] Caller 7 (Bud Z. Green):  
 That's in honor of Willie Nelson and the late great Doctor Carl Sagan.
 
 [02:20:35] Art Bell:  
-Budzy Green from Potsville, Oregon, huh?
+Bud Z. Green from Potsville, Oregon, huh?
 
-[02:20:38] Caller 7 (Budzy Green):  
+[02:20:38] Caller 7 (Bud Z. Green):  
 Potland, Oregon.
 
 [02:20:39] Art Bell:  
 Potland, Oregon.
 
-[02:20:41] Caller 7 (Budzy Green):  
+[02:20:41] Caller 7 (Bud Z. Green):  
 And Willie, if you're listening. No, Willie.
 
 [02:20:45] Art Bell:  
 Another day for Willie, sir. I've got Paul Stonehill now.
 
-[02:20:48] Caller 7 (Budzy Green):  
+[02:20:48] Caller 7 (Bud Z. Green):  
 Yes, sorry. Willie Nelson's music seems to cross transcend through many ages, from young to old. And
 
 [02:20:56] Art Bell:  
 Yeah, please, please don't give a bad reputation to your nickname. Try and ask a relevant question.
 
-[02:21:01] Caller 7 (Budzy Green):  
+[02:21:01] Caller 7 (Bud Z. Green):  
 Okay, first of all, are there any truth to the rumors of a moon base on the dark side of the moon?
 
 [02:21:10] Art Bell:  
