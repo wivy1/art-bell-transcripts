@@ -232,7 +232,7 @@ All right, let's give it a try with Neil Armstrong, that famous sentence.
 [00:22:43] David John Oates:  
 Okay, here we go forwards first. It's
 
-[00:22:46] Neil Armstrong:  
+[00:22:46] Neil Armstrong (recording):  
 One small step for man, one giant leap for mankind.
 
 [00:22:55] David John Oates:  
