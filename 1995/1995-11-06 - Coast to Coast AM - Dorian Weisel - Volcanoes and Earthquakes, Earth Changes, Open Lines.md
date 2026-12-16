@@ -1746,10 +1746,16 @@ Yep.
 Uh huh. All right. East of the Rockies, you're on the air with Dorian Weisel. Hi.
 
 [02:13:28] Caller 16:  
-Hi, Art. Yes. Hello. Yeah, that movie was Doctor Strange.
+Hi, Art.
 
-[02:13:31] Art Bell:  
-Love. Thank you.
+[02:13:29] Art Bell:  
+Yes. Hello.
+
+[02:13:29] Caller 16:  
+Yeah, that movie was Dr. Strangelove.
+
+[02:13:32] Art Bell:  
+Thank you.
 
 [02:13:35] Caller 16:  
 I've ordered your book. I still don't have it, but I ordered it over a month ago.
