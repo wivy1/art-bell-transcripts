@@ -1027,7 +1027,7 @@ Oh my God!
 And then I entered my body, and I had no idea of what had just transpired. And so I said, "Well, good night," walked back upstairs, and went back to bed, and thought to lay there, thinking, "What in the world has happened?" Because I couldn't dismiss it. You know, what I like to do with these things is to say, "Well, it's got to be some kind of a dream," and then I can keep on going on with my life. But this one was pretty hard, and so I figured, okay, I'm just going to say that this didn't happen. The next morning, I told Anne about it. I had I felt like I when morning came, and I said, you know, this weird thing, and then we go down. We're making breakfast, and suddenly the boys' room of the boys' door opens. They're awake now, and they come rushing out. They say, yelling about me saying seeing Whitley, Whitley came down through the ceiling last night.
 
 [01:42:50] Art Bell:  
-The two boys. The two boys said you came down through the ceiling.
+The two boys said you came down through the ceiling.
 
 [01:42:54] Whitley Strieber:  
 They both saw this.
@@ -1096,7 +1096,7 @@ And you know, I think that this material will probably be fairly innocuous. I th
 I guess our government, if asked, would say that we have no such files since Blue Book. There's been nothing. Nothing officially investigated by the government, which we all know is BS.
 
 [01:49:34] Whitley Strieber:  
-You know, some years ago, the now deceased emeritus president-I believe he was-of the National Oceanic and Atmospheric Administration, Dr. Walter Orr Roberts, introduced me at the World Affairs Conference at the University of Colorado, and in the audience were many of the members of the Blue Book Committee. And these people told me, and Dr. Roberts said the same thing. Dr. Roberts had been the original choice to chair the committee, and he wouldn't do it because he was-he he said that it was very clear from the beginning that it was being it was that the conclusion was already foregone. They were going to conclude there was nothing in it, and he said the data does not support that conclusion. And I refused to do this for that reason. And then he introduced me, and afterwards, many of the committee, one of the committee members, even apologized to me and said, "I'm so sorry that this was done. It was wrong."
+You know, some years ago, the now deceased emeritus president-I believe he was-of the National Oceanic and Atmospheric Administration, Dr. Walter Orr Roberts, introduced me at the World Affairs Conference at the University of Colorado, and in the audience were many of the members of the Blue Book Committee. And these people told me, and Dr. Roberts said the same thing. Dr. Roberts had been the original choice to chair the committee, and he wouldn't do it because he was-he he said that it was very clear from the beginning that it was being it was that the conclusion was already foregone. They were going to conclude there was nothing in it, and he said, "The data does not support that conclusion. And I refused to do this for that reason." And then he introduced me, and afterwards, many of the committee, one of the committee members, even apologized to me and said, "I'm so sorry that this was done. It was wrong."
 
 [01:50:47] Art Bell:  
 Wow.
