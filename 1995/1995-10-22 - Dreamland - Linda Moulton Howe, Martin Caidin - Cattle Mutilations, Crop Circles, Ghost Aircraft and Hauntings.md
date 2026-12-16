@@ -533,7 +533,7 @@ We gave it up when the altimeter, which is pressure fed, read 250 feet. We went 
 Well,
 
 [00:56:06] Martin Caidin:  
-Now you know, people were saying to us, " Well, that really can't have happened." We said, " Go to hell. We don't give a damn what you believe. You weren't there. You didn't see it, you didn't experience it, you don't know what you're talking about, and we really don't know or care what you think about it, because we were there, and that's the way it happened.
+Now you know, people were saying to us, " Well, that really can't have happened." We said, " Go to hell. We don't give a damn what you believe. You weren't there. You didn't see it, you didn't experience it, you don't know what you're talking about, and we really don't know or care what you think about it, because we were there, and that's the way it happened."
 
 [00:56:25] Art Bell:  
 What do you think you went through?
