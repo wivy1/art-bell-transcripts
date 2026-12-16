@@ -410,7 +410,7 @@ Uh huh.
 And it's extremely interesting looking. It's you get some interesting peaks and stuff in it.
 
 [00:32:14] Art Bell:  
-Well, it has a different sort of ring to. We're all down here. We're all down here, and so then did you go to the basement?
+Well, it has a different sort of ring to "We're all down here." "We're all down here," and so then did you go to the basement?
 
 [00:32:24] Barbara McBeath:  
 We were conducting the investigation in the basement at the time when I said I'm going to go upstairs and take a break.
@@ -710,7 +710,7 @@ That's right.
 All right. Number eight.
 
 [00:48:56] Barbara McBeath:  
-This one was recorded on that investigation with Fox at Fort Douglas, and the curator had taken me down in the basement where they store a lot of their museum pieces, and it was just me and him down there. And I had asked, "Will you?" I think I had asked, "Will you talk to me?" And it's a woman's voice that responds, "Yes." And I was really excited when I heard this voice when I was relistening to my tape because I was expecting to get a man's voice, but not a woman's there. And I called the curator and told him that I had recorded a woman's voice when we had first gone down into the basement. And he said, you know, that's really interesting. He says because about three weeks ago, I just found out that there were women and children that lived here when the fort was first established. They called the women laundresses, and they were kept down in the basement because they were safer being in the basement than walking around on the fort grounds.
+This one was recorded on that investigation with Fox at Fort Douglas, and the curator had taken me down in the basement where they store a lot of their museum pieces, and it was just me and him down there. And I had asked, "Will you?" I think I had asked, "Will you talk to me?" And it's a woman's voice that responds, "Yes." And I was really excited when I heard this voice when I was relistening to my tape because I was expecting to get a man's voice, but not a woman's there. And I called the curator and told him that I had recorded a woman's voice when we had first gone down into the basement. And he said, "You know, that's really interesting." He says, "Because about three weeks ago, I just found out that there were women and children that lived here when the fort was first established." They called the women laundresses, and they were kept down in the basement because they were safer being in the basement than walking around on the fort grounds.
 
 [00:50:02] Art Bell:  
 So you ask, will you talk to me?
@@ -794,7 +794,7 @@ He was looking for the bug spray and his drink, and he was motioning to Barbara 
 Let's hear it. Oh man. Oh, that really-that just creeps me out, and it's the quality of the audio that is creeping me out. My God, that's awful. What? What do you all think causes that? That warbling, I'm not exactly sure what to call that sound that we're hearing.
 
 [00:53:25] Brendan Cook:  
-There, there's a lot of, especially in that one. There's a lot of the clicking and the popping, and you know the background noise. I think it's just from being transferred from you know tape to digital and then to onto the CD.
+There's a lot of, especially in that one. There's a lot of the clicking and the popping, and you know the background noise. I think it's just from being transferred from you know tape to digital and then to onto the CD.
 
 [00:53:38] Art Bell:  
 Well, digital to CD shouldn't cause any erosion of the original.
