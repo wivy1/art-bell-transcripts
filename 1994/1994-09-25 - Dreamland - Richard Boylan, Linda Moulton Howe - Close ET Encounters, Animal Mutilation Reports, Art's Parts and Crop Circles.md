@@ -1008,7 +1008,7 @@ I've actually got another one out now.
 Well, three books, and this is old info: extraterrestrial contact and human responses.
 
 [01:48:01] Richard Boylan:  
-Yeah, that's ninety-two out of print now. Superseded by my newest book, Close Extraterrestrial Encounters, is mainly about my research with ET encounters and and what ETs have done and said with people. The newest book is called Labored Journey to the Stars. That's just out this year and available from me. And if I may, Art, just give a phone number.
+Yeah, that's ninety-two out of print now. Superseded by my newest book, Close Extraterrestrial Encounters. This is mainly about my research with ET encounters and and what ETs have done and said with people. The newest book is called Labored Journey to the Stars. That's just out this year and available from me. And if I may, Art, just give a phone number.
 
 [01:48:25] Art Bell:  
 You you may.
