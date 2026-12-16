@@ -2015,7 +2015,7 @@ Yes, indeed.
 Ah, you are.
 
 [01:51:17] James V. Hardt:  
-I have several books in process, but even more interesting, there's a book about to come out. It's written by Doug Boyd, and it's placed currently with a literary agent. It's called "Adventure with a Cybernaut," and it talks about his own experience of the training. He's a published author. He's written "Rolling Thunder" about a Native American medicine man, Swami Rama. Another book called "Mediums, Mystics, and Medicine People."
+I have several books in process, but even more interesting, there's a book about to come out. It's written by Doug Boyd, and it's placed currently with a literary agent. It's called "Adventure with a Cybernaut," and it talks about his own experience of the training. He's a published author. He's written "Rolling Thunder," about a Native American medicine man; "Swami Rama"; another book called "Mediums, Mystics, and Medicine People."
 
 [01:51:46] Art Bell:  
 Doctor, you're going to have to stay close to that phone.
