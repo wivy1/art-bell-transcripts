@@ -1321,7 +1321,10 @@ He was just absolutely an amazing man.
 Yes, know the family that was very protective of him. They adopted him basically. They adopted him. There are a lot of rumors going around that you know he had left the Jesuit order because of some woman. That was all a bunch of hogwash. That was not the case. This is just a ploy to smear his good name, which is consistent with somebody who's doing good in this world. The way I see it, and absolutely no reality to that rumor.
 
 [01:45:36] Art Bell:  
-All right, Bob in Los Angeles asks a pretty good question. Why would anyone purposely invite the demonic in for a perfect possession? That is a good question.
+All right, Bob in Los Angeles asks a pretty good question. Why would anyone purposely invite the demonic in for a perfect possession?
+
+[01:45:49] Ralph Sarchie:  
+That is a good question.
 
 [01:45:52] Ralph Sarchie:  
 The only way I can answer that is that they people they crave power, they crave money. It may satisfy someone's ego, and they want to be able to manipulate the world around them.
