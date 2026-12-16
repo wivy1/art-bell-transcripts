@@ -44,10 +44,10 @@ And the canopy top would start blowing with with all the windows shut. It would 
 Give me that name again, Anna.
 
 [00:03:51] Stephanie:  
-Anna, I think it was B R I G A N H
+Anna, I think it was B R I G A N H A M.
 
 [00:03:57] Art Bell:  
-A M. And that was written on your hand.
+And that was written on your hand.
 
 [00:03:59] Stephanie:  
 Right. It was sort of like in an ash, like a smoky ash.
