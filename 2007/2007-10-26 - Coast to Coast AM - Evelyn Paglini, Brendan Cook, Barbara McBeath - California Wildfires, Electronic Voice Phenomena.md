@@ -1273,7 +1273,7 @@ Which is a huge, huge prison. It's built in the 1840s and has some pretty nasty,
 [01:20:31] Art Bell:  
 Okay, here we go. Listen carefully.
 
-[01:20:33] Barry:  
+[01:20:33] Barry (recording):  
 Does the guards kill you, or do you kill yourself?
 
 [01:20:49] Art Bell:  
@@ -1288,7 +1288,7 @@ One more time. Listen carefully now. I think we're going to get it. Here we go.
 [01:21:48] Barry (recording):  
 Did the guards kill you, or did you kill yourself?
 
-[01:21:55] Unknown Speaker 9:  
+[01:21:55] Unknown Speaker 9 (recording):  
 [unclear: I almost had the key.] [unclear: I almost had the key.] [unclear: I almost had the key.]
 
 [01:22:04] Art Bell:  
