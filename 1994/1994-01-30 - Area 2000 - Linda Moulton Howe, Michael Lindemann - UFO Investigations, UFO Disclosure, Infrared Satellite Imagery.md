@@ -165,7 +165,7 @@ And these again are impulses. They are not visions, but they become, as he said,
 Would the remote viewer have to understand in his or her own mind what that coordinate means geographically? Would you have to be no?
 
 [00:14:39] Linda Moulton Howe:  
-No, that's not the way it works. And why I answered with this is you were asking how might we access, let's say, another radio station that wasn't in this dimensional reality? We didn't have the technology to get there.
+No, that's not the way it works. And why I answered with this is you were asking how might we access, let's say, another radio station that wasn't in this dimensional reality if we didn't have the technology to get there?
 
 [00:14:53] Art Bell:  
 Right.
