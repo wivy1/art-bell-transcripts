@@ -2060,7 +2060,7 @@ And I just want to let you know that I've been a official beta test site for man
 Right.
 
 [02:37:36] Caller 36 (Dave):  
-And well, just this will give you about 155 megabytes per second data transfer rate in burst mode speed. Windows 95 didn't have drivers for it. I'm using a Matrox, one of their high-end video cards you can possibly buy, a about a thousand dollar card with four megs of VRAM.
+And well, just this will give you about 155 megabytes per second data transfer rate in burst mode speed. Windows 95 didn't have drivers for it. I'm using a Matrox, one of their high-end video cards you can possibly buy, about a $1,000 card with four megs of VRAM.
 
 [02:37:52] Art Bell:  
 And it didn't recognize.
@@ -2084,7 +2084,7 @@ Norton's and PC Tools, these kinds of, and even Photoshop, if you're into multim
 I am. And I do have Norton and I do have PC Tools, and you're going to tell me they're not going to run?
 
 [02:38:29] Caller 36 (Dave):  
-No, and don't even try because you can really, you know, you can have long file names, and now in Windows 95, right. And you try Norton's on it, you're going to trash it. You're going to hurt yourself. So don't, don't even try. WordPerfect for Windows, a lot of people use that. I use Microsoft Word, but WordPerfect has got some bugs in it that's going to lock you up and give you some problems if you're doing certain things. Otherwise, a Quicken version 4.0, Quicken three runs better on Windows 95 than Quicken version 4.0 does.
+No, and don't even try because you can really, you know, you can have long file names, and now in Windows 95, right. And you try Norton's on it, you're going to trash it. You're going to hurt yourself. So don't, don't even try. WordPerfect for Windows, a lot of people use that. I use Microsoft Word, but WordPerfect has got some bugs in it that's going to lock you up and give you some problems if you're doing certain things. Otherwise, a Quicken version 4.0, Quicken 3 runs better on Windows 95 than Quicken version 4.0 does.
 
 [02:38:58] Art Bell:  
 All right, but you've given me more on the negative side than on the positive side.
