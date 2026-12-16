@@ -874,7 +874,7 @@ Hi, this is Ronnie. I'm calling from Pennsylvania. It's a pleasure talking to yo
 Hi.
 
 [02:26:26] Caller 8 (Ronnie):  
-I have a question. And first of all, have you ever heard of the book World Enslavement or Peace? It's up to the Pope. It was written by Father Nicholas Gruner. That's G-R-U-N-E-R, and other Fatima experts.
+I have a question. And first of all, have you ever heard of the book *World Enslavement or Peace: It's Up to the Pope*? It was written by Father Nicholas Gruner. That's G-R-U-N-E-R, and other Fatima experts.
 
 [02:26:42] John Hogue:  
 Yes, I'm somewhat aware of it. Yeah.
