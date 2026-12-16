@@ -593,7 +593,13 @@ Europa, yon. They say there could be life on Europa.
 Or else there's some sort of a way to pass through time, and they're from another time zone, and or else they're are they're spiritual creatures. They're something to do with the their watchers.
 
 [01:04:30] Art Bell:  
-Yeah, you pretty well nailed it. I think those are basically the possibilities myself. And I don't know what it is, but I one thing for sure, I know there's something. They know what we're doing, and they're more intelligent than we are. There's a lady that a guitar player, friend of mine, lives in Las Vegas, and his wife is a security guard at Area 51. And I don't have any punchline to this story other than to say that I asked her, said, "Tell me what you got out there." And she said, "What do you want to talk about? The Grays or the ETs?" Smiling, chuckling while she said that, or
+Yeah, you pretty well nailed it. I think those are basically the possibilities myself. And I don't know what it is, but I one thing for sure, I know there's something.
+
+[01:04:41] Merle Haggard:  
+They know what we're doing, and they're more intelligent than we are. There's a lady that a guitar player, friend of mine, lives in Las Vegas, and his wife is a security guard at Area 51. And I don't have any punchline to this story other than to say that I asked her, said, "Tell me what you got out there." And she said, "What do you want to talk about? The Grays or the ETs?"
+
+[01:05:10] Art Bell:  
+Smiling, chuckling while she said that, or...
 
 [01:05:14] Merle Haggard:  
 Yeah, and it's I don't know, man. I was wondering today if maybe that was where they wanted to keep the set that they used on the film footage they shot on the moon, the moon landings. Maybe they were keeping that set hid out there. You know, the debate about whether or not we went to the moon or whether we did or didn't is is really a you know a good argument.
