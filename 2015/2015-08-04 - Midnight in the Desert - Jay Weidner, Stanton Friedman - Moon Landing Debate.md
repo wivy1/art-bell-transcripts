@@ -1522,7 +1522,7 @@ Do you have? I don't suppose you have that on tape?
 No, but he'll say it. I bet he'll. James Fox will say it. I mean, he said it was just matter of factly to him.
 
 [02:28:01] Art Bell:  
-We might have faked a few things.
+"We might have faked a few things."
 
 [02:28:04] Jay Weidner:  
 Yep, with a twinkle in his eye.
