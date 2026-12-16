@@ -3958,7 +3958,7 @@ Well, have you heard of Malachi Martin?
 Malachi Martin, who's that?
 
 [02:45:49] Caller 34:  
-Yeah, he's been on Larry King a few times, but you could be so fortunate to have a exorcist or something like that. Someone has personal experience with things like that. He might give a you know a testimony that you know there are things that be under understanding and not necessarily good, but
+Yeah, he's been on Larry King a few times, but you could be so fortunate to have a exorcist or something like that. Someone has personal experience with things like that. He might give a you know a testimony that you know there are things that beyond our understanding and they're not necessarily good, but
 
 [02:46:08] Art Bell:  
 There's no question about that. Listen, my friend, I must go.
@@ -3967,7 +3967,7 @@ There's no question about that. Listen, my friend, I must go.
 I'll be looking forward to the first two hours though about that Ouija board show.
 
 [02:46:15] Art Bell:  
-That was a big national story. You'll find that fascinating. So enjoy that now in Hawaii, I guess.
+It'll be coming up next. And that was a big national story. You'll find that fascinating. So enjoy that now in Hawaii, I guess.
 
 I want to thank you all. I hope I see you on June ninth, ninth, last hour. We'll have one hour to worry through, and then it'll be June tenth. But even then, will we be clear? Because it might occur, whatever it is, right up until the sixteenth.
 
