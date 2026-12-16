@@ -82,97 +82,97 @@ It is. I'm Art Bell. Welcome everybody. Linda Moulton Howe back in just a moment
 [00:22:36] Linda Moulton Howe:  
 Just before the break, just to clarify, Mr. Shulman is the one, the chairman at ACC, the American Computer Company, who put together the website information. Is the one who knows the consultant. Mr. Shulman is the one who is about fifty. The consultant is older, but they won't specify the details. Apparently, trying still to protect the identity of this person. So now, what I'm going to do is to share with the coast listeners an interview that I did with Jack Shulman, chairman of ACC, on Friday about why this material was put on the ACC website.
 
-[00:23:18] Jack Shulman:  
+[00:23:18] Jack Shulman (recording):  
 All right. I'll go right ahead. I had a conversation with a consultant about this matter back, in fact, originally about a year ago, but very briefly. And then sometime in the July time period, we sat down over a cup of coffee and talked about the story that had been waiting on his shoulders for some number of years. He convinced me to put the information in a sort of a semi-humorous presentation on the World Wide Web so that it would receive, what shall we call it, the light of day. The light of day. It's not really been aired previously, but it's in perspective, apparently. And the idea being to see what kind of comment that you might get from people who would corroborate it. Well, intent at that point was to see whether or not it was capable of being corroborated, or if, in fact, people would step forward to dispute it or generally to bring the facts to light and to see what public opinion might result.
 
-[00:23:58] Linda Moulton Howe:  
+[00:23:58] Linda Moulton Howe (recording):  
 Now, a year ago, when you had that conversation with him in some specific detail, was he aware of retired Army Colonel Philip J. Corso?
 
-[00:24:30] Jack Shulman:  
+[00:24:30] Jack Shulman (recording):  
 He may be aware and may have been aware of an individual who did what Colonel Corso claims that Colonel Corso did, but he did not know an individual by the name of Colonel Corso, nor had he ever read any of Colonel Corso's publications.
 
-[00:24:44] Linda Moulton Howe:  
+[00:24:44] Linda Moulton Howe (recording):  
 Which had not come out at all until July of '97. So he was provoked by hearing pieces of other information that he knew were true from his experience.
 
-[00:24:58] Jack Shulman:  
+[00:24:58] Jack Shulman (recording):  
 According to him, he felt that there was a lot of misinformation based on speculation and a lack of verifiable information in the public sector. And he felt that if he was going to, I think the good expression was if he was going to make any difference at all to the situation, he felt he had to reveal the facts in his possession and was concerned about the time it would take him to put together any form of publication, such as a book, an article, or go and contact the world press because in fact it would probably be drowned out by all the alternative 1990.
 
-[00:25:33] Linda Moulton Howe:  
+[00:25:33] Linda Moulton Howe (recording):  
 Okay, so this is the consultant's story. Has he ever indicated to you if he had any knowledge of which crash site, because there have been many, and which specific date that the particular technology, extraterrestrial technology, at the base of the semiconductor industry, which craft at which location it was removed from?
 
-[00:26:01] Jack Shulman:  
+[00:26:01] Jack Shulman (recording):  
 Well, yes, he has. I do believe he was referring to the what has been called the alleged crash that was memorialized at the 50th anniversary of the Roswell, New Mexico, crash site in, I believe it was in mid... Early July. ...of 1947, an outsider within a few miles of an airbase that's adjacent to Roswell, New Mexico. And I believe that in fact site and a site a little distant from it, something like a half a mile distant, represented two locations that the military found devices at. Apparently and according to the consultant, one of the sites had devices that were intact. That site's never really been reported to the public. The other site had devices which in fact were quite badly damaged as a result of some form of a collision or a crash, perhaps a geographical crash with the mountainside or something along that line.
 
-[00:26:58] Linda Moulton Howe:  
+[00:26:58] Linda Moulton Howe (recording):  
 Did he have any understanding from anybody in the Defense Department or military or intelligence, in retrospect in history, about what might have occurred to have two extraterrestrial vehicles come down near Corona and Roswell?
 
-[00:27:20] Jack Shulman:  
+[00:27:20] Jack Shulman (recording):  
 You know, in fact, interestingly, I believe from what he tells me and from what he's told me that there was a surveillance that suspected by the military of the testing site. The military was testing advanced weapons in the Roswell area or actually developing advanced weapons, which were tested elsewhere in the military arsenal. And they felt, I think, was according to him, surveillance going on.
 
-[00:27:47] Linda Moulton Howe:  
+[00:27:47] Linda Moulton Howe (recording):  
 Surveillance by extraterrestrials?
 
-[00:27:49] Jack Shulman:  
+[00:27:49] Jack Shulman (recording):  
 Yes, apparently. I think the feeling was that the testing and the explosion of nuclear devices may have attracted attention sufficiently to have caused some form of surveillance in 1947. He told me that there was a think tank that was put together under General Eisenhower to analyze very specifically how and why extraterrestrials might be monitoring human activities and how they could have, for instance, traveled here so fast. Because, you know, the span of years between the original Manhattan Project tests and the bombs that were tested at Bikini Atoll and the bombs that were dropped on Hiroshima and Nagasaki were not a whole long span of years, and we're really only talking in 1947, a short time later.
 
-[00:28:39] Linda Moulton Howe:  
+[00:28:39] Linda Moulton Howe (recording):  
 Yeah, it was only about five years later.
 
-[00:28:40] Jack Shulman:  
+[00:28:40] Jack Shulman (recording):  
 That's correct. And the interesting thing to the consultants at that particular time was, about that particular time, was the feeling that these beings possessed the ability to travel over great expanses or distances, and that the size of the vehicle, or vehicles that landed in the Corona, the Roswell area, kind of a base or larger vehicle capable of very very very high speed interstellar travel right right now let's go bringing a memory back of something that he told me he indicated that the theory put in forth as a result of that think tank a long term project to develop its own surveillance whether they are satellites or platforms I don't know which whose purpose was to in fact observe come to this planet and launch it into space. Some years ago, he suggested to me that they did, that they're maintaining such a platform at this time, which has also the secondary purpose of being able to keep track of various terrestrial Earth-to-space activities as well, but that it's fairly secret, this particular platform.
 
-[00:30:13] Linda Moulton Howe:  
+[00:30:13] Linda Moulton Howe (recording):  
 What platform is it?
 
-[00:30:14] Jack Shulman:  
+[00:30:14] Jack Shulman (recording):  
 I believe it belongs to a special operations group attached to the electronic space. Electronic communications and command and control military space-specific missions and military space-specific assets. I, for one, can tell you that the consultant in this particular situation does not, even though he does have very, very, very high security clearance, not have any restrictions on his ability to discuss this matter. Simply because the information did not come into his possession as a direct result of his efforts on behalf of the federal government. So, in essence, he sort of missed that particular aspect of the so-called Official Secrets Act. Hmm. So... Security Clearance Act, because we have this information directly from people involved and participants in this project, and it has not been as a result of his employment by the federal government, so he's entitled to discuss it to the extent that he wishes. He is, I think, however, concerned about causing harm or damage to any individuals involved in it because the whole matter is so unusual that it almost needs to be dealt with at this point in a historical, backward-looking perspective, as if it were a special or unique situation involving things that our laws and our legislation and our Congress and our people did not have any real preparation for dealing with. And then along, of course, came the folks that had dealt with Colonel Corso and brought
 
-[00:31:29] Linda Moulton Howe:  
+[00:31:29] Linda Moulton Howe (recording):  
 You did not know about Colonel Corso's book or work at all?
 
-[00:32:00] Jack Shulman:  
+[00:32:00] Jack Shulman (recording):  
 No, I personally did not.
 
-[00:32:02] Linda Moulton Howe:  
+[00:32:02] Linda Moulton Howe (recording):  
 And in your own
 
-[00:32:05] Jack Shulman:  
+[00:32:05] Jack Shulman (recording):  
 Website, talking to the consultant, he never mentioned Colonel Corso to me.
 
-[00:32:08] Linda Moulton Howe:  
+[00:32:08] Linda Moulton Howe (recording):  
 Right.
 
-[00:32:09] Jack Shulman:  
+[00:32:09] Jack Shulman (recording):  
 In fact, I've questioned him since, and he is trying to get a hold of the book to read it at this point.
 
-[00:32:13] Linda Moulton Howe:  
+[00:32:13] Linda Moulton Howe (recording):  
 And let me read a quote The Day After Roswell by retired Colonel Philip J. Corso. He's referring to General Arthur Trudeau, who was a colleague of Eisenhower's and describes in the book was his boss in the Pentagon in this effort to get extraterrestrial technology into the hands of defense contractors to back engineer. Quote: General Trudeau also had relationships with the army contractors who were developing new weapon systems for the military within one part of the company, while another part was harvesting some of the same technology for consumer product development. And when he says company, he's referring to a list of companies that General Trudeau had as places they would place extraterrestrial technology, and then the colonel lists these. These were Bell Labs is the first mention. IBM, Monsanto, Dow, General Electric, and Hughes Aircraft.
 
-[00:33:14] Jack Shulman:  
+[00:33:14] Jack Shulman (recording):  
 That does appear to be the trail that started in I'd say September ish of 1947 at the labs. It appears as if the senior ranking position of Bell Laboratories in the research community at the time served as a kind of a shall we call it a cadence for the developments going on at other companies involved in this cycle, in this transfer cycle. At least it appears that way, and it would make some sense because what happens at Bell Labs will reflect what happens at IBM, and will reflect what happens at RCA Research and General Electric Research, and then will perhaps reflect. In the developmental companies that work with raw material resources like DuPont, Dow Chemical, etc., who have to provide materials to those three principal research domains. So it does appear to make sense. In fact, it all very suspiciously points back to an inception point in September of 1947. And surprisingly, the histories that have come out, I think there was a fellow, Jim Easton, who did a very nice job in retrieving factual history from the 80s forward, published in various books and press, and he isolated the fact, not necessarily inadvertently, I don't know if you realize he did this, he isolated the fact that all of the publications that describe the histories refer only very vaguely to anything that happened prior to September of 1947, but then speak in very succinct terms about everything that happened after September of 1947. And frankly, when you have something as earth-shaking as the transistor or all the subsequent semiconductor devices that have evolved since that time period, there is usually a very long, lengthy, and detailed paper trail that lasts some number of decades showing trial and error. You don't have this sudden eureka I found in the...
 
-[00:34:57] Linda Moulton Howe:  
+[00:34:57] Linda Moulton Howe (recording):  
 Do you have any idea from him where they found the silicon and arsenic switching devices in the craft?
 
-[00:35:05] Jack Shulman:  
+[00:35:05] Jack Shulman (recording):  
 For my understanding, there were the actual devices in the craft that contained them, and actual components built into the craft that contained.
 
-[00:35:11] Linda Moulton Howe:  
+[00:35:11] Linda Moulton Howe (recording):  
 An actual component was built into the craft. Did he ever mention anything about finding bismuth and magnesium in very thin micron layers together?
 
-[00:35:25] Jack Shulman:  
+[00:35:25] Jack Shulman (recording):  
 I believe he suggested to me that there was in fact other materials in use within the hull of the device.
 
-[00:35:33] Linda Moulton Howe:  
+[00:35:33] Linda Moulton Howe (recording):  
 Is what you're suggesting is the hull?
 
-[00:35:35] Jack Shulman:  
+[00:35:35] Jack Shulman (recording):  
 Including some forms of metals that are similar to some- to iridium, magnesium. I think we mentioned something very similar to uranium, but they did not have the, um, the weight or the radiant characteristics of uranium. So they can- what the gentleman told me that the as radiant analyzing materials have decided that they were decidedly artificial, meaning they were probably constructed from actual matter, but they have been in some way formed into non-naturally occurring matter structures, not unlike something like a triangular wedge of some sort. With no physical attributes, just like almost smooth. No seams, no openings. Can buckyball or you know the nano tubes that have been speculated about or the buckminsterfullerene, very unusual non-natural matter, but resemblingly structured matter that we do find in the universe, someplace like the moon.
 
-[00:36:38] Linda Moulton Howe:  
+[00:36:38] Linda Moulton Howe (recording):  
 And that relates to the phrase arranged in a microscopic array, much more complicated than even now we humans have ever been able to assemble.
 
-[00:36:40] Jack Shulman:  
+[00:36:40] Jack Shulman (recording):  
 Correct.
 
 [00:36:40] Linda Moulton Howe:  
@@ -181,73 +181,73 @@ And after that, he also talked to me about a quote from the consultant describin
 [00:37:23] Art Bell:  
 All right, here it comes. Listen carefully.
 
-[00:37:26] Jack Shulman:  
+[00:37:26] Jack Shulman (recording):  
 They're shaped predominantly triangular, however with a curled delta top to bottom geometry meaning they have a look from the side very much like a wing not unlike the flying wing but from the front they look pronouncedly curled almost like a boomerang and from the top It's pronouncedly delta-shaped, meaning the outer edges are far rear of the leading edge, and the leading edge emits from the center almost like a triangle. The shape is at once both aerodynamic and allows for something of a recessed hollow at the very bottom, which may have something to do with the way the drive of the unit works. In fact, the shape is what's described to be by the consultant.
 
 [00:38:12] Linda Moulton Howe:  
 The consultant also told Shulman that the extraterrestrial craft referred to as REL One was torn apart and surrounded by debris in New Mexico. The size estimate of that craft was approximately 40 feet. REL Two was allegedly larger, about 76 feet in diameter, and was discovered completely intact, about 12 to 15 miles from Rel One. That distance was a correction. This morning, when Shulman earlier had said on the earlier interview maybe a half a mile away, this morning he talked directly with the consultant and asked him to make drawings of the craft shape and fax them to me. One is a left profile that looks like an elongated, sort of tapered oval from the left side, and the front of the craft is like the wide end, perhaps of something in the swoop back. What you're going to see on the web page looks a little bit like the heel of a man's shoe. This might be the wider end, or what some people might say would be the wider end of a triangle. But these are really more delta-shaped crafts. Now, last night after my broadcast of this story on Dreamland, I received a fax from a listener with a phone number of an eyewitness who allegedly has seen an extraterrestrial craft. I called the number and talked with Devin Ryan in California. Mister Ryan was six years old in 1961 when his father, a physicist named Willard Philip Ryan, took Devin on a business trip to Nellis Air Force Base in Nevada. Ryan told me his father worked at Seabrook, a NASA facility near Galveston, Texas, and had shown his son photographs of extraterrestrial beings and spacecraft. On the Nellis Air Force Base trip, Devin Ryan said he saw a craft and three bodies that appeared to be dead. I asked him what the craft's shape was.
 
-[00:40:24] Devin Ryan:  
+[00:40:24] Devin Ryan (recording):  
 Triangular shape.
 
-[00:40:24] Linda Moulton Howe:  
+[00:40:24] Linda Moulton Howe (recording):  
 Okay, so this was a you give me any estimate in feet?
 
-[00:40:44] Devin Ryan:  
+[00:40:44] Devin Ryan (recording):  
 Thirty five, thirty eight.
 
-[00:40:49] Linda Moulton Howe:  
+[00:40:49] Linda Moulton Howe (recording):  
 35 to 38 feet. Now, are we talking about an equilateral triangle or an isosceles?
 
-[00:40:55] Devin Ryan:  
+[00:40:55] Devin Ryan (recording):  
 You know, if you took there's a pastry that has almost the same shape, puffed on both sides, but flat.
 
-[00:41:05] Linda Moulton Howe:  
+[00:41:05] Linda Moulton Howe (recording):  
 What would that pastry be?
 
-[00:41:06] Devin Ryan:  
+[00:41:06] Devin Ryan (recording):  
 Trying to think of what they're called.
 
-[00:41:09] Linda Moulton Howe:  
+[00:41:09] Linda Moulton Howe (recording):  
 Popovers?
 
-[00:41:09] Devin Ryan:  
+[00:41:09] Devin Ryan (recording):  
 Yeah, something like a popover, but not quite that that thick.
 
-[00:41:13] Linda Moulton Howe:  
+[00:41:13] Linda Moulton Howe (recording):  
 About how thick?
 
-[00:41:15] Devin Ryan:  
+[00:41:15] Devin Ryan (recording):  
 Probably I'm going to guess, say 12 feet.
 
-[00:41:20] Linda Moulton Howe:  
+[00:41:20] Linda Moulton Howe (recording):  
 Okay, so 12 feet thick and an equilateral triangle, 35, 38 feet on all three sides. Now, what was the surface color?
 
-[00:41:31] Devin Ryan:  
+[00:41:31] Devin Ryan (recording):  
 The surface color. How would you explain this? It wasn't silver. It wasn't gray. And it wasn't blue. But it appeared to be all of those. Silver gray, like a almost like a pearl. You know what pearl looks like when they spray it onto white paint. It takes whatever reflection it captures. It can be the sky. It can be anything that passes by it. Basically, it looked liquid.
 
-[00:41:59] Linda Moulton Howe:  
+[00:41:59] Linda Moulton Howe (recording):  
 What happened to this wedge?
 
-[00:42:03] Devin Ryan:  
+[00:42:03] Devin Ryan (recording):  
 It was covered and put onto a vehicle and moved somewhere else.
 
-[00:42:10] Linda Moulton Howe:  
+[00:42:10] Linda Moulton Howe (recording):  
 Do you know where it went?
 
-[00:42:11] Devin Ryan:  
+[00:42:11] Devin Ryan (recording):  
 No.
 
-[00:42:13] Linda Moulton Howe:  
+[00:42:13] Linda Moulton Howe (recording):  
 Okay, this is 1961. Where exactly were you geographically?
 
-[00:42:19] Devin Ryan:  
+[00:42:19] Devin Ryan (recording):  
 In a place that they now call Area 51.
 
-[00:42:27] Linda Moulton Howe:  
+[00:42:27] Linda Moulton Howe (recording):  
 Okay, so that's in Nevada. And did was this something that had landed there, crashed there, been brought there? What was the city?
 
-[00:42:37] Devin Ryan:  
+[00:42:37] Devin Ryan (recording):  
 Been brought there.
 
 [00:42:39] Art Bell:  
@@ -271,49 +271,49 @@ The implication is that this was occurring, meaning that a craft had come down s
 [00:44:19] Art Bell:  
 All right.
 
-[00:44:26] Devin Ryan:  
+[00:44:26] Devin Ryan (recording):  
 Brought to Area 51. I don't know from where. I don't know if it is this even.
 
-[00:44:32] Linda Moulton Howe:  
+[00:44:32] Linda Moulton Howe (recording):  
 Did your father have you go with him to Area 51 specifically because he knew that he was going to be seeing this wedge shaped vehicle and he wanted you to see it?
 
-[00:44:45] Devin Ryan:  
+[00:44:45] Devin Ryan (recording):  
 He took me everywhere.
 
-[00:44:46] Linda Moulton Howe:  
+[00:44:46] Linda Moulton Howe (recording):  
 And nobody, no security, no one minded that you were with him?
 
-[00:44:49] Devin Ryan:  
+[00:44:49] Devin Ryan (recording):  
 Yeah. There were a few circumstances. There were a few times when I wasn't allowed. Know, wherever he wanted to. Had a very high security clearance.
 
-[00:45:03] Linda Moulton Howe:  
+[00:45:03] Linda Moulton Howe (recording):  
 And when you were at Area 51, and you saw this yourself, did they have a live being there with them?
 
-[00:45:13] Devin Ryan:  
+[00:45:13] Devin Ryan (recording):  
 No, no. There were three bags. One was completely burned beyond recognition. You could tell it was formed, but you couldn't tell what it was. The other two had one. The other one had a very, very large chest cavity laceration of some sort, almost all the way through its body. And the third one was intact. And I think that they thought that it was still alive, because that was the one that they were worried about. That was the one that I first saw that was transparent looking and they put it into some sort of container and put it into a plane, and it disappeared.
 
-[00:45:58] Linda Moulton Howe:  
+[00:45:58] Linda Moulton Howe (recording):  
 Can you tell me what you personally saw?
 
-[00:46:00] Devin Ryan:  
+[00:46:00] Devin Ryan (recording):  
 What I saw, they were transparent. I mean, I could literally see veins under nose and no ears. The eyes were closed, so they were just slits. You know what? They looked Oriental. Now that I think about it, their heads were a little bit bigger. In the cranial section, in the back. It's not quite like they draw the greys. I've never seen anything like that. Very frail, very thin. I would approximate the size of an average Japanese person. You know, between 4'11 and 5'4 or 5'5, but very frail, very frailly built.
 
-[00:46:53] Linda Moulton Howe:  
+[00:46:53] Linda Moulton Howe (recording):  
 Could you see arms?
 
-[00:46:56] Devin Ryan:  
+[00:46:56] Devin Ryan (recording):  
 Oh yeah.
 
-[00:46:58] Linda Moulton Howe:  
+[00:46:58] Linda Moulton Howe (recording):  
 Okay.
 
-[00:47:02] Devin Ryan:  
+[00:47:02] Devin Ryan (recording):  
 They had the typical six digits. They did have six fingers. But it was a four like a four shortened little finger. Wasn't much bigger than our little
 
-[00:47:14] Linda Moulton Howe:  
+[00:47:14] Linda Moulton Howe (recording):  
 Six fingers with unusually long thumbs.
 
-[00:47:26] Devin Ryan:  
+[00:47:26] Devin Ryan (recording):  
 I would say some of the insects, but definitely six.
 
 [00:47:28] Linda Moulton Howe:  
