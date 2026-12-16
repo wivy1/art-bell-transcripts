@@ -265,7 +265,7 @@ Okay. All right. Here we go. Number one.
 [00:27:17] Brendan Cook (recording):  
 How old are you?
 
-[00:27:21] Unknown Speaker 1:  
+[00:27:21] Unknown Speaker 1 (recording):  
 He's so little. He's so little. He's so little.
 
 [00:27:38] Art Bell:  
@@ -280,7 +280,7 @@ Okay, he's so little, is what we think we're hearing. He's so is very clear. Lit
 [00:28:21] Brendan Cook (recording):  
 How old are you?
 
-[00:28:25] Unknown Speaker 1:  
+[00:28:25] Unknown Speaker 1 (recording):  
 He's so little. He's so little. He's so little.
 
 [00:28:39] Art Bell:  
@@ -355,7 +355,7 @@ Let's keep talking, Barbara.
 [00:32:40] Barbara McBeath (recording):  
 It hardly picked me up the first time I said anything.
 
-[00:32:43] Unknown Speaker 2:  
+[00:32:43] Unknown Speaker 2 (recording):  
 This is my room. This is my room. This is my room.
 
 [00:32:46] Art Bell:  
@@ -388,7 +388,7 @@ Keep talking, Barb.
 [00:35:27] Barbara McBeath (recording):  
 It hardly picked me up the first time I said anything.
 
-[00:35:31] Unknown Speaker 2:  
+[00:35:31] Unknown Speaker 2 (recording):  
 This is my room. This is my room. This is my room.
 
 [00:35:43] Art Bell:  
@@ -613,13 +613,13 @@ Alrighty then, number four, please.
 [00:50:28] Barbara McBeath (recording):  
 Is the man that wears the felt hat here?
 
-[00:50:33] Unknown Speaker 3:  
+[00:50:33] Unknown Speaker 3 (recording):  
 Back.
 
 [00:50:34] Barbara McBeath (recording):  
 Will you speak to us?
 
-[00:50:44] Unknown Speaker 3:  
+[00:50:44] Unknown Speaker 3 (recording):  
 Back. Back.
 
 [00:50:51] Art Bell:  
@@ -628,13 +628,13 @@ I do hear. I hear his back. And again, I don't know. You know, to be fair, folks
 [00:51:21] Barbara McBeath (recording):  
 Is the man that wears the felt hat here?
 
-[00:51:26] Unknown Speaker 3:  
+[00:51:26] Unknown Speaker 3 (recording):  
 Back.
 
 [00:51:27] Barbara McBeath (recording):  
 Will you speak to us?
 
-[00:51:37] Unknown Speaker 3:  
+[00:51:37] Unknown Speaker 3 (recording):  
 Back. Back.
 
 [00:51:44] Art Bell:  
@@ -970,7 +970,7 @@ Okay, and that's what we want the audience to listen for. This next one, we're j
 [01:08:49] Brendan Cook (recording):  
 Okay, let's go.
 
-[01:08:52] Unknown Speaker 8:  
+[01:08:52] Unknown Speaker 8 (recording):  
 Come back! Come back! Come back!
 
 [01:09:07] Art Bell:  
@@ -979,7 +979,7 @@ All right, we can't have a discussion about this because that would give it all 
 [01:09:30] Brendan Cook (recording):  
 Let's go!
 
-[01:09:36] Unknown Speaker 8:  
+[01:09:36] Unknown Speaker 8 (recording):  
 Come back! Come back! Come back!
 
 [01:09:50] Art Bell:  
@@ -1042,7 +1042,7 @@ No, she doesn't. All right. We're going now to cemetery. Well, actually, a cemet
 [01:14:18] Brendan Cook (recording):  
 All right, let's go.
 
-[01:14:25] Unknown Speaker 8:  
+[01:14:25] Unknown Speaker 8 (recording):  
 Come back. Come back. Come back.
 
 [01:14:39] Art Bell:  
@@ -1434,7 +1434,7 @@ Number sixteen, roll it.
 [01:52:31] Brendan Cook (recording):  
 Hello. Okay. Does nobody's radio work? Oh my!
 
-[01:52:41] Unknown Speaker 13:  
+[01:52:41] Unknown Speaker 13 (recording):  
 I don't like you. I don't like you. I don't like you.
 
 [01:52:51] Art Bell:  
@@ -1449,7 +1449,7 @@ I wouldn't be going back there. I just wouldn't do it. I'm going to play it agai
 [01:53:11] Brendan Cook (recording):  
 Hello. Okay. Does nobody's radio work? Oh my!
 
-[01:53:21] Unknown Speaker 13:  
+[01:53:21] Unknown Speaker 13 (recording):  
 I don't like you. I don't like you. I don't like you.
 
 [01:53:31] Art Bell:  
@@ -1941,13 +1941,13 @@ I'm hidden in back. Okay, caller, thank you very much. We're going to review tha
 [02:25:42] Barbara McBeath (recording):  
 Is the man that wears the felt hat here?
 
-[02:25:47] Unknown Speaker 3:  
+[02:25:47] Unknown Speaker 3 (recording):  
 Back.
 
 [02:25:48] Barbara McBeath (recording):  
 Will you speak to us?
 
-[02:25:58] Unknown Speaker 3:  
+[02:25:58] Unknown Speaker 3 (recording):  
 Back. Back.
 
 [02:26:05] Art Bell:  
