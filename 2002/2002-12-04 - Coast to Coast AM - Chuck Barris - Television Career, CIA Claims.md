@@ -656,10 +656,10 @@ Yeah, well, Carson went on forever, and rightly so. David Letterman, you know, t
 Yeah, you were.
 
 [00:40:31] Chuck Barris:  
-Yeah, and I thought you know the audience was going to create was really excited in the studio, and I thought that was it. I thought as long as they were excited, everything was fine. But studio audiences, you know, are not a barometer of what
+Yeah, and I thought you know the audience was going to create was really excited in the studio, and I thought that was it. I thought as long as they were excited, everything was fine. But studio audiences, you know, are not a barometer of what the show's doing.
 
 [00:40:46] Art Bell:  
-The show's doing. No, a good observation. Now hold on, Chuck Barris is my guest. We're talking about one of Chuck's lives right now, and we'll slide into another one of Chuck's lives from the High Desert. I'm Art Bell. This is Coast to Coast AM. That's it, Palisades Park. Indeed, that was one big monster record. That was one of the things that Chuck Barris had to do with. And you haven't heard the whole story yet. Stay right where you are. This is Coast to Coast AM.
+No, a good observation. Now hold on, Chuck Barris is my guest. We're talking about one of Chuck's lives right now, and we'll slide into another one of Chuck's lives from the High Desert. I'm Art Bell. This is Coast to Coast AM. That's it, Palisades Park. Indeed, that was one big monster record. That was one of the things that Chuck Barris had to do with. And you haven't heard the whole story yet. Stay right where you are. This is Coast to Coast AM.
 
 [00:42:37] Ross Mitchell:  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
