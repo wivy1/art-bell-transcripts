@@ -953,10 +953,10 @@ Yeah. I see the rod going by.
 Exactly. And what's unique about this is in the last frame, you're going to see the tail, small tail section of the rod, is still in sunlight, while most of the torso is being shadowed by the rim of the cave.
 
 [01:09:37] Art Bell:  
-Oh, you're exactly right.
+Oh, you're exactly right. So the rod is moving through the sunlight into the shadow.
 
 [01:09:38] Jose Escamilla:  
-So the rod is moving through the sunlight into the shadow. Yeah. And part of the tail section is in sunlight.
+Yeah. And part of the tail section is in sunlight.
 
 [01:09:44] Art Bell:  
 Oh my goodness! Oh my goodness!
