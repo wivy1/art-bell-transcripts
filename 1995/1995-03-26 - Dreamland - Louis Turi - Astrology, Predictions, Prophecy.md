@@ -253,10 +253,10 @@ All right, fine. Let's pin you down a little bit. April 2nd, 16th, 23rd, 28th. W
 I could, in great detail, to find exactly what would come down. But I want to. I want people to understand what happens. Sometimes those stars, you know, it's like a bunch of people together. Okay, they that you have twelve signs of the zodiac. That's why obviously you have twelve months and twelve hours and twelve apostle and twelve scene and twelve jury. So twelve is a pretty old -
 
 [00:19:15] Art Bell:  
-There was a story about three weeks or a month ago from some scientists, I believe in Europe, who said, "Oh, gee, we were wrong. There are not twelve signs of the zodiac, and the zodiac dates are wrong. There are thirteen." All
+There was a story about three weeks or a month ago from some scientists, I believe in Europe, who said, "Oh, gee, we were wrong. There are not twelve signs of the zodiac, and the zodiac dates are wrong. There are thirteen."
 
 [00:19:31] Louis Turi:  
-Right, this is again, you know, something that people are-they are trying to sell their books and their knowledge and so forth. The point is, when you look at your horoscope, twelve sign of the zodiac, and you realize you have twelve months, you don't have thirteen months. You have twelve sign of the zodiac, twelve months and twelve hours. Your watch has the twelve energy, and this is the twelve energy that comes down the universe.
+All right, this is again, you know, something that people are-they are trying to sell their books and their knowledge and so forth. The point is, when you look at your horoscope, twelve sign of the zodiac, and you realize you have twelve months, you don't have thirteen months. You have twelve sign of the zodiac, twelve months and twelve hours. Your watch has the twelve energy, and this is the twelve energy that comes down the universe.
 
 Now, scientists say what they want to say. Remember, astrology is an art first, and you don't deal with the art with numbers and irrational thought. You use intuition and you use metaphysical knowledge. Anything else belongs to astronomy, which is a more practical approach to the stars. Which again, they will tell you how far a planet is, what's the density, what's the distance of the Earth. However, when, when astronomer is looking at the stars, he does not know what constellation of Sagittarius on the spiritual level means.
 
