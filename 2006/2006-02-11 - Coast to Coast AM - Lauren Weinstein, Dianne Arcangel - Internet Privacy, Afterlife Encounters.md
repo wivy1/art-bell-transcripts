@@ -1911,7 +1911,7 @@ Could, but I-I mean, I could, but I don't have time. But I mean, I don't-I don't
 I can. No, that's right. I don't have to. I can clearly hear the intense excitement in your voice. So Dianne, there's somebody who is a true believer and very very excited. I take it that you probably back away a little bit from that, or have to in what you do.
 
 [02:22:25] Dianne Arcangel:  
-And actually, what I do, Art, is just ask them to contact me through my website. I get a lot of people who email me who have information like this and they don't know what to do with it. They don't know where to take it. They don't know how to help people with.
+And actually, what I do, Art, is just ask them to contact me through my website. I get a lot of people who email me who have information like this and they don't know what to do with it. They don't know where to take it. They don't know how to help people with it.
 
 [02:22:38] Art Bell:  
 I can understand why she's so excited.
