@@ -662,13 +662,10 @@ Nothing quite like this, right? You can ruin pizza in a microwave oven, but here
 Well, you can blow things up too.
 
 [01:09:18] Michio Kaku:  
-Yeah, and again, if you have this, not type three, but perhaps type four, capability, you may have the ability to concentrate the energy of stars and the energy of galaxies, perhaps, in a crash program to leave the universe. Concentrate this energy in one point in a microwave oven, such that a ball will open up, a little sphere, and this sphere will be a stargate. It will be a wormhole. It's one end of the umbilical cord, which will look like a sphere. And if you were to fall through it, you would go through the umbilical cord, perhaps. God knows where.
+Yeah, and again, if you have this, not type three, but perhaps type four, capability, you may have the ability to concentrate the energy of stars and the energy of galaxies, perhaps, in a crash program to leave the universe. Concentrate this energy in one point in a microwave oven, such that a ball will open up, a little sphere, and this sphere will be a stargate. It will be a wormhole. It's one end of the umbilical cord, which will look like a sphere. And if you were to fall through it, you would go through the umbilical cord, perhaps to God knows where.
 
 [01:09:52] Art Bell:  
-God knows where you.
-
-[01:09:53] Michio Kaku:  
-Perhaps another universe.
+God knows where, perhaps another universe.
 
 [01:09:54] Art Bell:  
 Would there at that point in your view be a way to direct the destination of the other end?
