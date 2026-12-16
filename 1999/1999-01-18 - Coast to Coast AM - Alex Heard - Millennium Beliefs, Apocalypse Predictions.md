@@ -1500,7 +1500,7 @@ I was going to see if I could put some backdoor pressure on, but I guess not.
 I, my, you know, I think that he's still feeling the same way and not really doing much.
 
 [01:12:30] Art Bell:  
-Yeah, I do too. The day may come when he wants to talk about it, and that's the way we left it. He said, "Look, if it does come and it may, I'll call you." This is millennial stuff, too. I guess I sort of coined a recoin the term some time ago and wrote a book called The Quickening.
+Yeah, I do too. The day may come when he wants to talk about it, and that's the way we left it. He said, "Look, if it does come and it may, I'll call you." This is millennial stuff, too, I guess. I sort of coined or recoined a term some time ago and wrote a book called The Quickening.
 
 [01:12:49] Alex Heard:  
 Right,
