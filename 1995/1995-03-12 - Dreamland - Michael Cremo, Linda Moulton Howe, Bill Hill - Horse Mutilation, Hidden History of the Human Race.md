@@ -390,7 +390,7 @@ This is showing a physical evidence for creatures a little bit higher up.
 Okay, is that, in your opinion, evidence then that those who created us of extraterrestrial origin continue to monitor not just us, but the animals and all of their creations here on Earth?
 
 [00:33:11] Michael Cremo:  
-Yes, this process of descent with modification, as far as we can see, it involved a supreme being operating through these other creatures. You could call them extraterrestrials, angels, demi-gods, spirits, whatever you want to call them. But there is some process involved. It's not an instantaneous in the beginning. There is some kind of descent with modification going on, some kind of - you could call it consciously directed genetic engineering of some kind, but it's, it's not the type that the scientists are currently telling us about because that's a purely random accidental process.
+Yes, this process of descent with modification, as far as we can see, it involved a supreme being operating through these other creatures. You could call them extraterrestrials, angels, demi-gods, spirits, whatever you want to call them. But there is some process involved. It's not an instantaneous creation in the beginning. There is some kind of descent with modification going on, some kind of - you could call it consciously directed genetic engineering of some kind, but it's, it's not the type that the scientists are currently telling us about because that's a purely random accidental process.
 
 [00:34:09] Art Bell:  
 Michael, then who, who was Jesus?
@@ -408,7 +408,7 @@ Yeah, a compassionate being. The Buddhas, the Christ. There have been- I mean, t
 Yes, this compassionate being, angel, whatever. Then, what are all his teachings? How do you deal with those? How do you deal with the Bible? I'm going to ask you before my audience does.
 
 [00:35:13] Michael Cremo:  
-Oh, well, I think in the, in the Bible you definitely have the picture of this cosmic hierarchy. You have the supreme being on top. You have various categories of angels. You look in the first parts of Genesis. You have apparently some descriptions of some extraterrestrial contacts with Earth, and even some, some of these beings mating with terrestrial humans. You know, seeing the daughters of the Earth as being there and having them as wives.
+Oh, well, I think in the, in the Bible you definitely have the picture of this cosmic hierarchy. You have the supreme being on top. You have various categories of angels. You look in the first parts of Genesis. You have apparently some descriptions of some extraterrestrial contacts with Earth, and even some, some of these beings mating with terrestrial humans. You know, seeing the daughters of the Earth as being fair and having them as wives.
 
 [00:35:49] Art Bell:  
 Okay, so you find support for all of this then in the Bible.
@@ -1100,7 +1100,7 @@ On the wildcard line, you're on the air with Michael Cremo. Hi.
 Hi there, Mr. Cremo. You mentioned technology, or we're talking about technology just a couple minutes ago. Do you have any detailed information, or any kind of information about what different kinds of technologies were used by man in his more advanced stage as he was planted on the planet?
 
 [01:24:16] Michael Cremo:  
-From the reports that you get from many ancient writings, it would appear they had some very advanced technology. Right. From the ancient Sanskrit writings of India, you find what are called vimanas or spaceships of various kinds. Right. We've actually got reports in from coal mines of stone walls being found in coal mines two miles deep underneath the ground.
+From the reports that you get from many ancient writings, it would appear they had some very advanced technology. Right. From the ancient Sanskrit writings of India, you find what are called vimanas or spaceships of various kinds. Right. We've actually got reports in from coal mines of polished stone walls being found in coal mines two miles deep underneath the ground.
 
 So, from varieties of sources, whether we're talking about archaeology or ancient writings, it would appear that civilizations in the very, very distant past may have had technologies superior to those of today, even.
 
