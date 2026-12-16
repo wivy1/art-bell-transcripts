@@ -587,10 +587,10 @@ Yep. I think the working analogy we're working with that we've explained at this
 Good Lord.
 
 [01:07:37] Jack Shulman:  
-Billion characters of information. Not million, billion with a B.
+Billion characters of information.
 
-[01:07:43] Art Bell:  
-Well, we're imagining a mouse as a storage device.
+[01:07:39] Art Bell:  
+Not million, billion with a B. Well, we're imagining a mouse as a storage device.
 
 [01:07:47] Jack Shulman:  
 In a way, but I didn't mean to suggest that it was.
