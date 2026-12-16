@@ -89,10 +89,10 @@ Mm-hmm.
 Hopefully, there will not be more of that. But in the meantime, how much business, percentage-wise, are you managers able to take care of?
 
 [00:24:32] Caller 1:  
-Ten to fifteen percent.
+10% to 15%.
 
 [00:24:34] Art Bell:  
-Ten to fifteen percent. You're very well aware, I'm sure, that small business across America is really seriously beginning to suffer.
+10% to 15%. You're very well aware, I'm sure, that small business across America is really seriously beginning to suffer.
 
 [00:24:43] Caller 1:  
 Well, the businesses that we do deliver to, they do want this to stop. But also, too, a big thing too is when the strike is over and the contract is signed, we're not going to get a certain percentage. I don't know what the estimation is back. And the big problem with that is a lot of Teamsters are going to be laid off, especially the part-timers, because we have obligation to the contract that we must employ work for the full-timers. They are guaranteed work before the part-timers are.
