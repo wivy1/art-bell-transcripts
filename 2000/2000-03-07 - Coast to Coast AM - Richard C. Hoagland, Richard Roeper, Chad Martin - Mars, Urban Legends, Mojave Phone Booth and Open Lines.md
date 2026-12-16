@@ -526,16 +526,10 @@ This is kind of interesting. Life is totally unpredictable. Totally.
 Well, I wonder, Richard, if you'd kicked the bucket then, whether at the end of this movie it would have said for Richard.
 
 [00:32:14] Richard C. Hoagland:  
-I
-
-[00:32:18] Art Bell:  
-Think I'd rather
-
-[00:32:19] Richard C. Hoagland:  
-Stick around and write the
+I think I'd rather stick around and write the ending myself.
 
 [00:32:20] Art Bell:  
-Ending myself. Yeah, I hear you, or interpret the ending, or whatever. But of course, you did write the book all those years ago, *The Monuments of Mars*. Which, by the way, people can still get if you want to see the original research. It's in Monuments of Mars, and how do they get that, Richard?
+Yeah, I hear you, or interpret the ending, or whatever. But of course, you did write the book all those years ago, *The Monuments of Mars*. Which, by the way, people can still get if you want to see the original research. It's in Monuments of Mars, and how do they get that, Richard?
 
 [00:32:38] Richard C. Hoagland:  
 Well, you can do several things. You can log on to Enterprise Mission, and you just follow the links, and it will take you to ship stores, and you can get the book there. It's also distributed all over the country in major bookstores. It's on `Amazon.com`. Just log on to `Amazon.com`, and you know, type in Monuments of Mars in the search, and you'll find it. And it's apparently bumped up to some very high numbers. Amazon has something like two hundred fifty thousand titles.
