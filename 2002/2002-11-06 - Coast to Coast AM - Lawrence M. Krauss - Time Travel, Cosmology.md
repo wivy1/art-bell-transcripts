@@ -569,7 +569,13 @@ Really, really?
 Yes, because the relative difference is actually related to this to the velocity of the plane over the velocity of light squared, and that's a very small number. I mean, light is very goes very fast. It goes 186,000 miles a second is pretty darn fast. It's that's two seconds to the moon and back basically, and a jet plane at 600 miles per hour is much slower, and the square of that is a very small. So that's why, in fact, it took a while before that hypothesis of Einstein's was directly verified. But now it's amazing. We can verify. In fact, you're anyone in your and I imagine among your listeners there may be some people who indeed have Geiger counters.
 
 [00:56:15] Art Bell:  
-Oh yeah. We're just talking about radiation early on. I have one.
+Oh yeah.
+
+[00:56:16] Lawrence M. Krauss:  
+We're just talking about radiation early on.
+
+[00:56:17] Art Bell:  
+I have one.
 
 [00:56:18] Lawrence M. Krauss:  
 Yeah. Okay, and if you turn your Geiger counter on, and move away from your walls, of course there's radiation coming from walls and people and everything else. But if you go out in the middle of a field, and turn your Geiger counter on, it will click. And one of the reasons it clicks is that there are cosmic rays coming from outer space that hit the atmosphere of the Earth and produce lots of charged particles that come down and make your Geiger counter click.
