@@ -714,7 +714,7 @@ Jamie, I mean, it's crazy for me to think that things would be different outside
 Oh, you did.
 
 [00:41:42] Brittany Petros:  
-Mm-hmm. And actually, it was weird because I was really hurt and I didn't want to go to the last show. I didn't want to have to see him because of the tapes and. The moment that we were alone for the first time, I mean, when you think about it, we met the day we moved into the house together, like I didn't even see him at finals. I guess he saw me, but I don't remember seeing him. I guess he handed him the sports page, but I remember it. But I had kind of had this relationship and whatever, and I'd never been alone with them.
+Mm-hmm. And actually, it was weird because I was really hurt and I didn't want to go to the last show. I didn't want to have to see him because of the tapes and. The moment that we were alone for the first time, I mean, when you think about it, we met the day we moved into the house together, like I didn't even see him at finals. I guess he saw me, but I don't remember seeing him. I guess I handed him the sports page, but I don't remember it. But I had kind of had this relationship and whatever, and I'd never been alone with them.
 
 [00:42:13] Art Bell:  
 Hey Britt, I'm going to ask you to hold on for a few more minutes. I've got just a couple of more questions. All right, stay right there. We're at the top of the hour, and we'll bring Burt Kearns on shortly. But just a couple of more questions for Brittany Petros, houseguest on Big Brother. There's another Big Brother on the way, so we're told. From the High Desert, I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial.
