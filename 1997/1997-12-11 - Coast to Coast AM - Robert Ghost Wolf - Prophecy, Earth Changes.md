@@ -830,7 +830,13 @@ That's right.
 We're talking about also that there would be a crossbreeding of other species, so that you would see for the first time in nature species that you couldn't identify. They would be part one animal and part another animal. And they talk about the dieings of the frogs. We have lost millions of frogs. The honeybees are disappearing, and now we have problems with turtles on the east coast.
 
 [01:34:05] Art Bell:  
-We have and in the ocean. We have cancerous tumors on turtles that they absolutely just flat can't account for. Then you were just saying earlier that now we have it with the dolphins. That's exactly correct, and we're going to. By the way, coming up this Sunday, little plug for Dreamland. We're going to be talking about dolphins on Sunday. I the synchronicity of this is too much for me. All of this is happening. I mean, we're not talking now about prophecy. We're talking about well, I guess we are, but we're talking about what's happening now, right?
+We have and in the ocean. We have cancerous tumors on turtles that they absolutely just flat can't account for.
+
+[01:34:14] Robert Ghost Wolf:  
+Then you were just saying earlier that now we have it with the dolphins.
+
+[01:34:18] Art Bell:  
+That's exactly correct, and we're going to. By the way, coming up this Sunday, little plug for Dreamland. We're going to be talking about dolphins on Sunday. I the synchronicity of this is too much for me. All of this is happening. I mean, we're not talking now about prophecy. We're talking about well, I guess we are, but we're talking about what's happening now, right?
 
 [01:34:43] Robert Ghost Wolf:  
 But again, how did they know this thousands of years ago? They say that when we see the deformities in the animals, that within one year we would see this in human beings. That we would see human beings being born with multiple limbs, missing organs. We would see multiple births, people being born like litters. And then that they talk again about the viruses, and they say that they will be a way to prevent two of them. Somehow they'll find a way to prevent it. So I'm going to equate that to they're going way to filter two of them out of the water, but the third one they would not be able to deal with. The third one would have on its own. Now I have a report that I just got from the New England Medical Journal, December third, about a doctor at the University of Texas Medical Center who came down with this flesh-eating virus. It started as a small scratch and spread. They had to remove tissue and muscle.
