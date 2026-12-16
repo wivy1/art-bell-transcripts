@@ -1755,7 +1755,7 @@ So, are we saying that the demonstration man-made circle includes all circles th
 Michael, because hold on, hold on, hold on, because of the distortion, Michael, get away from your phone a little. There, in Great Britain, we get this strange Atlantic thing.
 
 [02:20:23] Simeon Hein:  
-I restate my position?
+Can I restate my position?
 
 [02:20:25] Art Bell:  
 Yeah, please do.
