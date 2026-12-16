@@ -1214,7 +1214,7 @@ Yes, hi, Steve. How are you doing?
 I love your cartoon.
 
 [01:59:34] Richard C. Hoagland:  
-Oh, you did. Susan, Susan Carabine, by the way, for those people who wonder what Susan's last name is, is the editor of the Journal. She wants to know if you can send us a pristine copy so we can reproduce it.
+Oh, you did. Susan, Susan Karaban, by the way, for those people who wonder what Susan's last name is, is the editor of the Journal. She wants to know if you can send us a pristine copy so we can reproduce it.
 
 [01:59:45] Caller 10 (Steve):  
 I certainly will.
