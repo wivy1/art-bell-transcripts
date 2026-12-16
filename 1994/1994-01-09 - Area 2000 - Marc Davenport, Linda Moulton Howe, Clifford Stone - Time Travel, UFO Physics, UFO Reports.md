@@ -23,194 +23,194 @@ Recently, Sergeant Stone sent documentation to his United States senators and re
 
 And now I'd like to play an excerpt from a man who has spent a good deal of his personal energy and money trying to get some kind of documentation to back up what he says he was exposed to during his years in the army. This is Sergeant Stone.
 
-[00:06:21] Clifford Stone:  
+[00:06:21] Clifford Stone (recording):  
 And what I found shocking was I knew about Moon Dust and Blue Fly back at that time.
 
-[00:06:27] Linda Moulton Howe:  
+[00:06:27] Linda Moulton Howe (recording):  
 Can you explain to our listeners what those projects are?
 
-[00:06:33] Clifford Stone:  
+[00:06:33] Clifford Stone (recording):  
 Project Moon Dust is the Air Force's overall field exploitation program for the recovery of failed, lost, or abandoned spacecraft.
 
-[00:06:52] Clifford Stone:  
+[00:06:52] Clifford Stone (recording):  
 Is the Air Force's actual attempt to go out and recover the space debris.
 
-[00:07:01] Linda Moulton Howe:  
+[00:07:01] Linda Moulton Howe (recording):  
 So what you're saying, it could be satellites from, let's say, the Soviet Union that came down, or there was actually a category of unknown objects?
 
-[00:07:11] Clifford Stone:  
+[00:07:11] Clifford Stone (recording):  
 And the objects of unknown origin I find most fascinating, because if they were of Soviet origin, the Soviets would have been just as capable as we are to determine the point of impact that their space debris would have impacted with the Earth. If we recovered that space, those objects belonging to the Soviet Union, and didn't return them, I'm sure that the Soviet Union would have filed an official protest through the United Nations, because we are a party to various U.N. resolutions and U.N. agreements on the return of space debris if it survives the entry into the atmosphere.
 
-[00:07:55] Linda Moulton Howe:  
+[00:07:55] Linda Moulton Howe (recording):  
 During your military duty, did you ever know for a fact or see documentation of an unknown object that fell under Project Moon Dust and Project Moon Blue Fly that actually was, from your point of view, from somewhere else outside this planet.
 
-[00:08:18] Clifford Stone:  
+[00:08:18] Clifford Stone (recording):  
 Oh, I'm pretty sure we had several situations where that happened. I even have documentation on cases that go back into the '60s, but to this day, the military, the intelligence community, will not talk about. We have a case in Pittsburgh. I was at Laughlin Air Force Base when they brought that in. I didn't get to see the object. It was covered with canvas.
 
-[00:08:44] Linda Moulton Howe:  
+[00:08:44] Linda Moulton Howe (recording):  
 This is the one from Pittsburgh, Pennsylvania. In Pennsylvania.
 
-[00:08:48] Clifford Stone:  
+[00:08:48] Clifford Stone (recording):  
 Happened December 9, 1965.
 
-[00:08:51] Linda Moulton Howe:  
+[00:08:51] Linda Moulton Howe (recording):  
 And it was shaped a little bit like an acorn.
 
-[00:08:53] Clifford Stone:  
+[00:08:53] Clifford Stone (recording):  
 It was shaped like everyone laughs the way I try to explain it. But to me, if you see these old-fashioned contactographs with these centers, that's the best way I can identify it, seeing it under the car because they had a tie-down tightening.
 
-[00:09:14] Linda Moulton Howe:  
+[00:09:14] Linda Moulton Howe (recording):  
 Well, what was the either off the record or other scuttlebutt about it when you were in the military?
 
-[00:09:21] Clifford Stone:  
+[00:09:21] Clifford Stone (recording):  
 I went ahead, and the individual that made it possible for me to see it was not a UFO guy. He did not believe in UFOs. Due to the job that he had, he had to be out there. But when he went out, his his function only required him to be there maybe 15, 20 minutes. I got to stay in the car parked outside of the fence line, but I could see the hangar where it went into real good from the fence line.
 
-[00:09:49] Linda Moulton Howe:  
+[00:09:49] Linda Moulton Howe (recording):  
 And this was at which military installation?
 
-[00:09:51] Clifford Stone:  
+[00:09:51] Clifford Stone (recording):  
 Laughlin Air Force Base.
 
-[00:09:53] Linda Moulton Howe:  
+[00:09:53] Linda Moulton Howe (recording):  
 All right. Which way it's located?
 
-[00:09:54] Clifford Stone:  
+[00:09:54] Clifford Stone (recording):  
 It was located about 20 miles south of Columbus, Ohio. Okay.
 
 Anyhow, when he went in there, his intent-he knew I had an interest in UFOs. His intent was let me see it, and I'm sure he planned to come back out and say, "See, it's a Soviet craft. We're going to return it to him." But that's not the way it came out. When he came out, he was white as a sheet, and I asked him if it was Soviet, was, I almost verbatim was, no, no, it wasn't Soviet. And I said, but what was it? And he says, well, it's best we don't talk about it. But I'll tell you this: every question you have about UFOs, the answer is underneath the canvas on the back of that trailer. And that was from Pittsburgh, Pennsylvania.
 
-[00:10:53] Linda Moulton Howe:  
+[00:10:53] Linda Moulton Howe (recording):  
 What other incident in your military career would have brought you the closest that you could share with us and viewers that has convinced you that we're dealing with something that is not from this planet?
 
-[00:11:11] Clifford Stone:  
+[00:11:11] Clifford Stone (recording):  
 The closest incident. What incident?
 
-[00:11:14] Linda Moulton Howe:  
+[00:11:14] Linda Moulton Howe (recording):  
 Tell us about that.
 
-[00:11:15] Clifford Stone:  
+[00:11:15] Clifford Stone (recording):  
 I know for a fact that there was things that went on there. I know for a fact that there was official talk about entities being involved and being seen. I know for a fact that something set down there in the forest was not just light reflections from the lighthouse. I believe some people are talking right now, but still have a tendency of not wanting to talk about seeing entities.
 
-[00:11:49] Linda Moulton Howe:  
+[00:11:49] Linda Moulton Howe (recording):  
 Now, where were you serving in the military in December of 1980 when this strange?
 
-[00:11:55] Clifford Stone:  
+[00:11:55] Clifford Stone (recording):  
 I was stationed right there at Hanau, Germany,
 
-[00:11:58] Linda Moulton Howe:  
+[00:11:58] Linda Moulton Howe (recording):  
 And stationed in Germany, with this strange event taking place at Bentwaters Air Force Base in England, how did you become involved in the investigation?
 
-[00:12:07] Clifford Stone:  
+[00:12:07] Clifford Stone (recording):  
 Once again, with my friend.
 
-[00:12:09] Linda Moulton Howe:  
+[00:12:09] Linda Moulton Howe (recording):  
 Okay. Who?
 
-[00:12:09] Clifford Stone:  
+[00:12:09] Clifford Stone (recording):  
 He went ahead and picked me up on wee early morning hours of December 27.
 
-[00:12:22] Linda Moulton Howe:  
+[00:12:22] Linda Moulton Howe (recording):  
 So this was unofficial, as far as you were concerned.
 
-[00:12:25] Clifford Stone:  
+[00:12:25] Clifford Stone (recording):  
 It was supposed to be unofficial, but I was supposed to be working that day, and I wound up not having to go to work since this was something I had an interest in. I could go with him.
 
-[00:12:35] Linda Moulton Howe:  
+[00:12:35] Linda Moulton Howe (recording):  
 All right, and so you traveled from Germany to Bentwaters, England, with this man.
 
-[00:12:40] Clifford Stone:  
+[00:12:40] Clifford Stone (recording):  
 We went to England, but we also went to Lindsey Air Force Base. The stuff from the there were photographs. There was film. There was documentation. Now, who did the documentation? I'm not sure of.
 
-[00:12:55] Linda Moulton Howe:  
+[00:12:55] Linda Moulton Howe (recording):  
 And what did you see in the documentation?
 
-[00:12:58] Clifford Stone:  
+[00:12:58] Clifford Stone (recording):  
 The documentation was alluding to a vehicle setting down there. That there was vehicle seen. Also, some of the people who got to read the documentation was discussing about the entities.
 
-[00:13:14] Linda Moulton Howe:  
+[00:13:14] Linda Moulton Howe (recording):  
 And did you were you able to read any of this documentation to see any of these photographs yourself?
 
-[00:13:22] Clifford Stone:  
+[00:13:22] Clifford Stone (recording):  
 If that happened, I can't talk about it openly.
 
-[00:13:25] Linda Moulton Howe:  
+[00:13:25] Linda Moulton Howe (recording):  
 Okay. Can you describe from your conversations with people, your impressions of what was on those photographs.
 
-[00:13:34] Clifford Stone:  
+[00:13:34] Clifford Stone (recording):  
 Oh, I definitely believe that they had photographs of even the entities, and also know that the tape recording that has been around within the UFO circles that that is a very condensed version of a much longer conversation.
 
-[00:13:54] Linda Moulton Howe:  
+[00:13:54] Linda Moulton Howe (recording):  
 Okay, let's try to talk about what you know from your experiences there in December of 1980. First, let's start with what were the descriptions, even if they were secondhand, about the entities on the photographs? How were they? How were they depicted?
 
-[00:14:11] Clifford Stone:  
+[00:14:11] Clifford Stone (recording):  
 The descriptions was of entities that seemed to pop out of the ship with no opening being seen, appearing to be
 
-[00:14:20] Linda Moulton Howe:  
+[00:14:20] Linda Moulton Howe (recording):  
 Coming through the walls of the ship.
 
-[00:14:23] Clifford Stone:  
+[00:14:23] Clifford Stone (recording):  
 Well, light as they would put a flash bulb type flash, they were there on top of the ship or coming up behind the ship when they could see a
 
-[00:14:33] Linda Moulton Howe:  
+[00:14:33] Linda Moulton Howe (recording):  
 Flash of light and then a being would be there.
 
-[00:14:35] Clifford Stone:  
+[00:14:35] Clifford Stone (recording):  
 Right.
 
-[00:14:35] Linda Moulton Howe:  
+[00:14:35] Linda Moulton Howe (recording):  
 And how was the being itself described?
 
-[00:14:38] Clifford Stone:  
+[00:14:38] Clifford Stone (recording):  
 They described them as being almost between a gray and a chalky white.
 
-[00:14:46] Linda Moulton Howe:  
+[00:14:46] Linda Moulton Howe (recording):  
 Head description. Did they give a description of the head and the torso?
 
-[00:14:51] Clifford Stone:  
+[00:14:51] Clifford Stone (recording):  
 They gave the description of the torso as being slender, and also the head being rather large, out of proportion to the rest of the body.
 
-[00:15:04] Linda Moulton Howe:  
+[00:15:04] Linda Moulton Howe (recording):  
 Anything about eyes?
 
-[00:15:04] Clifford Stone:  
+[00:15:04] Clifford Stone (recording):  
 The eyes were. I can't remember what they. In the documentation, we're referring to them as being like a pear shape. I got that wrong. A tear shape, with the larger portion pointing inward toward the nose. Huge black eyes.
 
-[00:15:28] Linda Moulton Howe:  
+[00:15:28] Linda Moulton Howe (recording):  
 And any indication of size?
 
-[00:15:33] Clifford Stone:  
+[00:15:33] Clifford Stone (recording):  
 Between three and a half to four feet tall.
 
-[00:15:37] Linda Moulton Howe:  
+[00:15:37] Linda Moulton Howe (recording):  
 How many of these sort of popped out of the flashes of light?
 
-[00:15:41] Clifford Stone:  
+[00:15:41] Clifford Stone (recording):  
 The one report from which this stuff's being taken from, from what I get is from that report, there was as many as five entities.
 
-[00:15:50] Linda Moulton Howe:  
+[00:15:50] Linda Moulton Howe (recording):  
 Okay. Did you personally, were you able to talk with anybody who was there the night that those entities flashed into appearance around this object?
 
-[00:16:05] Clifford Stone:  
+[00:16:05] Clifford Stone (recording):  
 I got to talk to some people who were personally there, but I can't talk about that.
 
-[00:16:10] Linda Moulton Howe:  
+[00:16:10] Linda Moulton Howe (recording):  
 Mm-hmm.
 
-[00:16:13] Clifford Stone:  
+[00:16:13] Clifford Stone (recording):  
 And situation, I think everyone needs to know, is that even if you get out and you start talking,
 
-[00:16:18] Linda Moulton Howe:  
+[00:16:18] Linda Moulton Howe (recording):  
 Meaning out of the military,
 
-[00:16:20] Clifford Stone:  
+[00:16:20] Clifford Stone (recording):  
 Out of the military, oh, there's certain things you feel safe to talk about. There's other things that you don't feel real comfortable talking about because they're not concerned about what you might say. They're concerned more about what you can prove. And when it gets to the point of you get into an area of being able to prove certain things, that's where they get concerned. And they have forms that you sign for confidential, secret, top secret. You sign what's called a standard form 4190, or a standard form 312, which is a non-disclosure statement. They can do bad things to you if you go ahead and discuss that material, but not as bad as if you discuss sensitive compartmented information.
 
 The 312 is only about a page long. are privy to what's called sensitive compartmented information, extremely sensitive information, which falls under the special access program, then you sign what's called a standard form 4193, and it's roughly five to six pages long. And what they can do to you there is much much greater than what they can do to you on merely breaking information that might be confidential, secret, or top secret.
 
-[00:17:51] Linda Moulton Howe:  
+[00:17:51] Linda Moulton Howe (recording):  
 What is so threatening to the military and the government about UFO information?
 
-[00:17:57] Clifford Stone:  
+[00:17:57] Clifford Stone (recording):  
 My personal viewpoint and belief is that their concern about the technology falling into the hands of some other country.
 
 [00:18:05] Linda Moulton Howe:  
