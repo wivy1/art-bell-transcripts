@@ -1018,10 +1018,7 @@ Different day. Well, some of the different day. Yeah, the first two were the sam
 Really?
 
 [01:27:30] Ron Morehead:  
-I just pulled out these that give you kind of a
-
-[01:27:34] Art Bell:  
-Sample.
+I just pulled out these that give you kind of a sample.
 
 [01:27:34] Ron Morehead:  
 Sample. You know, basically of different.
