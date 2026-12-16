@@ -781,7 +781,7 @@ Yes.
 [01:12:20] Art Bell:  
 Aha! In oh, isn't that fascinating? All right, let's listen.
 
-[01:12:24] EVP recording:  
+[01:12:24] Barbara McBeath (recording):  
 Start documentation. Time of day. What the weather's like.
 
 [01:12:39] Art Bell:  
@@ -1744,7 +1744,7 @@ No, it doesn't. No, but just listen to it and see which one you hear.
 [02:08:36] Art Bell:  
 No problem. Here we go.
 
-[02:08:38] EVP recording:  
+[02:08:38] Brendan Cook (recording):  
 All right, testing one, two. We've got it going again.
 
 [02:08:52] Art Bell:  
@@ -1756,7 +1756,7 @@ We've had people say that they hear drowning instead of swimming. We hear the sw
 [02:09:09] Art Bell:  
 I hear swimming clearly. One more time. Listen very carefully, and here's what I would recommend you do as you listen to it this time, folks. Try to actually assign drowning. That's what I did. I tried to set up. I'm going to hear drowning in my head. I didn't. I heard swimming. Here we go.
 
-[02:09:27] EVP recording:  
+[02:09:27] Brendan Cook (recording):  
 All right. Testing one two. We've got it going again.
 
 [02:09:40] Art Bell:  
@@ -1832,7 +1832,10 @@ Yes.
 There we go.
 
 [02:13:43] EVP recording:  
-It's so cold. So I know Leanna was saying that there was basins in some of the rooms, and that's the only thing she could think of that would have water.
+It's so cold.
+
+[02:13:46] Brendan Cook (recording):  
+So I know Leanna was saying that there was basins in some of the rooms, and that's the only thing she could think of that would have water.
 
 [02:13:55] Art Bell:  
 It's so cold. It's so cold. That's certainly inspiring. It's so cold. Why did you choose to include Brendan's words after the EVP? I'm curious.
