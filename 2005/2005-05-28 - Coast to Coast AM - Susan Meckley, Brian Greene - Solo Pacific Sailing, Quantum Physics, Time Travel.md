@@ -1332,7 +1332,7 @@ For these little strings in string theory, when they vibrate in different patter
 Now, so that the public understands, it is my understanding we have not yet actually seen a quark, have we?
 
 [02:00:12] Brian Greene:  
-We have not directly seen a quark, and we believe we understand why it is one of the features of the force that acts on quarks that they can never be in isolation. They are always in groups of two or groups of three, which we then see as the proton. For example, a proton is a group of three quarks, and we believe that you can never pry one out of a proton and view it in isolation. At least, not in the current conditions of our universe.
+We have not directly seen a quark, and we believe we understand why. It is one of the features of the force that acts on quarks that they can never be in isolation. They are always in groups of two or groups of three, which we then see as the proton, for example. A proton is a group of three quarks, and we believe that you can never pry one out of a proton and view it in isolation. At least, not in the current conditions of our universe.
 
 [02:00:44] Art Bell:  
 So, therefore, we have not seen a quark by itself.
