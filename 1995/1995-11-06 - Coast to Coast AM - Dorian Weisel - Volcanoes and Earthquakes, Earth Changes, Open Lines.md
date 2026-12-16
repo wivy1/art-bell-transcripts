@@ -121,13 +121,10 @@ Right. Am I talking to Art right now?
 Yes. Yes. We don't see. We don't screen. It's something you've got to understand back there in New York. We don't screen calls. When I say you're on the air.
 
 [00:13:44] Caller 2:  
-Oh,
-
-[00:13:44] Art Bell:  
-Okay. So what do you
+Oh, okay.
 
 [00:13:45] Caller 2:  
-Have like a five minute delay here?
+So what do you have, like a five-minute delay here?
 
 [00:13:47] Art Bell:  
 No, five seconds.
