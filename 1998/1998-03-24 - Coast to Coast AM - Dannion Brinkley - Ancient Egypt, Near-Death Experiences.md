@@ -581,7 +581,7 @@ Hi, Art.
 I've been listening to Art for a few months now, and I really got to enjoy it. And a
 
 [00:52:53] Dannion Brinkley:  
-Any great?
+Isn't it great?
 
 [00:52:54] Caller 4 (Art):  
 Yeah, it really is. And you and I had a experience in common. 21 years ago, I also had a near death experience. My throat was cut.
