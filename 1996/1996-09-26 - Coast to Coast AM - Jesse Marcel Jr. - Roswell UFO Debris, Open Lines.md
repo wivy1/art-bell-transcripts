@@ -1145,13 +1145,13 @@ The book is just teaching me a lot of weird stuff.
 Is it?
 
 [01:12:36] Caller 6 (Rick):  
-A lot of startling, you know, realities into it, and just wondering if you know what you thought about that whole situation, or if you believe that it's real or
+A lot of startling, you know, realities into it, and just wondering if you know what you thought about that whole situation, or if you believe that it's real or not.
 
 [01:12:46] Art Bell:  
-Not, not particularly.
+Not particularly.
 
 [01:12:48] Caller 6 (Rick):  
-Not particularly.
+Not particularly?
 
 [01:12:49] Art Bell:  
 To tell you the truth.
