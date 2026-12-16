@@ -1697,10 +1697,10 @@ Within two years, they'd find it.
 Yeah. Okay. Within two years, that's still a lot of time to try and evaluate what you've got on your hands. I tell you, Seth, they would do it as sure as I'm sitting here. I know they would.
 
 [01:47:10] Seth Shostak:  
-Well, we maybe we're
+Well, we maybe we're going to get...
 
 [01:47:11] Art Bell:  
-Going to get. I'm sure you thought about. Haven't you thought about how you would react to such a request in the past? You have to know in the back of your mind that it's probable.
+I'm sure you thought about. Haven't you thought about how you would react to such a request in the past? You have to know in the back of your mind that it's probable.
 
 [01:47:19] Seth Shostak:  
 Yeah, I don't think. No, I don't think that is probable. But of course, we disagree on that. I have thought about how I'm going to react because I, you know, kind of seen that happen. I might cite again something that we've talked about in the past, and that is that 1997 signal that for well into one day, it was like 16 or 18 hours. That signal looked pretty darn good to us.
