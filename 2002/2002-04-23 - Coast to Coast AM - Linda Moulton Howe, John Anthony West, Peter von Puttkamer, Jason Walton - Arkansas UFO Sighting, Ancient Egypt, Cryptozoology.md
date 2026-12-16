@@ -2081,7 +2081,7 @@ NTSB releasing more information now on Tuesday's deadly train collision near Los
 [02:56:36] Richard Santiago:  
 Blakey, chairman of the NTSB, says they now know what happened.
 
-[02:56:39] Marion Blakey:  
+[02:56:39] Marion Blakey (recording):  
 The MetroLink train, in fact, would have been diverted onto a different track had it been able to proceed as planned. But in point of fact, it was struck before it could divert.
 
 [02:56:51] Richard Santiago:  
@@ -2927,7 +2927,7 @@ USA Radio Network News. I'm Jason Walker. We're learning more now about that hea
 [03:54:13] Richard Santiago:  
 NTSB Chairman Marion Blakey says that by the time the trains noticed each other, it was too late for the 67 car and three locomotive freight train to stop.
 
-[03:54:21] Marion Blakey:  
+[03:54:21] Marion Blakey (recording):  
 Emergency brakes were applied approximately 2,100 feet before the impact, and we had about 370 feet in which the Burlington Northern train carried the MetroLink train down the track.
 
 [03:54:37] Richard Santiago:  
