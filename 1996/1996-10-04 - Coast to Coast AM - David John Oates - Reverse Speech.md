@@ -762,7 +762,7 @@ The Secretary Christopher has talked with Prime Minister Netanyahu more than onc
 [00:50:41] David John Oates:  
 Backwards again, the loan behind.
 
-[00:50:44] Unknown Speaker 3:  
+[00:50:44] Unknown Speaker 3 (recording):  
 The loan behind them. The loan behind them. The loan behind them.
 
 [00:50:49] Art Bell:  
@@ -828,10 +828,10 @@ I Deserve Bob's silence.
 [00:53:33] Art Bell:  
 Let's hear it.
 
-[00:53:34] Unknown Speaker 3:  
+[00:53:34] Unknown Speaker 3 (recording):  
 Bob
 
-[00:53:37] Unknown Speaker 15:  
+[00:53:37] Unknown Speaker 15 (recording):  
 Silence. Bob
 
 [00:53:39] Art Bell:  
