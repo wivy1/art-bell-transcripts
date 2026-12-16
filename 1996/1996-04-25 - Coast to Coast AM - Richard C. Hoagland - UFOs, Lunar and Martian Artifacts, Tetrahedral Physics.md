@@ -32,7 +32,7 @@ Well, may you live in interesting times.
 Well, I don't know if that's a curse. I, you know, some days it is. Some days
 
 [00:02:31] Richard C. Hoagland:  
-That's how the Chinese termed it. Yeah. And I think it's because at a time when that, whether it was Confucius or somewhat later, but for most of human history, at least the human history that we have been given, the normal state of affairs was nothing changed. And if things changed, they usually changed for the worse. So the the concept that if you lived in interesting changing times, it was a curse, was because most changes were of an ill variety,
+That's how the Chinese termed it. Yeah. And I think it's because at a time when that, I don't know whether it was Confucius or somewhat later, but for most of human history, at least the human history that we have been given, the normal state of affairs was nothing changed. And if things changed, they usually changed for the worse. So the the concept that if you lived in interesting changing times, it was a curse, was because most changes were of an ill variety,
 
 [00:03:02] Art Bell:  
 Negative nature.
