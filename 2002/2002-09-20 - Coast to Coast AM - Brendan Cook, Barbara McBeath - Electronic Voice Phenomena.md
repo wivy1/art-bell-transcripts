@@ -1744,8 +1744,14 @@ It sounds like an older woman to me.
 [01:53:19] Art Bell:  
 Yeah, that's the way it hit me too. An older woman. One more time.
 
-[01:53:24] EVP recording:  
-You record them? Yeah. Go.
+[01:53:24] Brendan Cook (recording):  
+You record them?
+
+[01:53:25] Barry (recording):  
+Yeah.
+
+[01:53:26] Brendan Cook (recording):  
+Go.
 
 [01:53:36] Art Bell:  
 I'm sure, and so indeed, you got the voice.
@@ -2104,8 +2110,14 @@ And you hear him say, "Should I keep this going?" Referring to his recorder. And
 [02:12:53] Art Bell:  
 Really? Let's listen to this.
 
-[02:12:55] EVP recording:  
-Should I keep this going? Yeah, I probably should, right? Oh yeah, take it with you everywhere. Great. Great.
+[02:12:55] Joe (recording):  
+Should I keep this going? Yeah, I probably should, right?
+
+[02:12:58] Brendan Cook (recording):  
+Oh yeah, take it with you everywhere.
+
+[02:13:01] EVP recording:  
+Great. Great.
 
 [02:13:13] Art Bell:  
 Great. Maybe the great choice means going digital.
