@@ -1669,7 +1669,7 @@ The reptiles.
 [02:08:24] Michael Lindemann:  
 Oh, well, there are several kinds of aliens often described. The most commonly described in this country, of course, is the greys, the slightly built gray characters with the large black eyes. The humanoid type, the type that looks essentially like us, is the most - is the next most often reported, and the third most often reported are so-called reptilians, humanoid-type beings that have reptilian-type features. That is, perhaps scaly skin or skin of a greenish tone, a very muscular build, large claws in some cases, large teeth, odd facial features.
 
-Do these beings exist? Well, I would say the answer is I don't know. But the reports are very, very frequent. And so, if these people who are reporting them are crazy, then we have to assume it's possible that they could exist.
+Do these beings exist? Well, I would say the answer is I don't know. But the reports are very, very frequent. And so, if these people who are reporting them aren't crazy, then we have to assume it's possible that they could exist.
 
 [02:09:12] Art Bell:  
 They would be my least favorite. If, if you're talking about ones to meet up with, I'm not wild about reptiles anyway.
