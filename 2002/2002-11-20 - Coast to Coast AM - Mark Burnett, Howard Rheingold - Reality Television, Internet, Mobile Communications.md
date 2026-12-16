@@ -1665,13 +1665,22 @@ I got to ask. This is an excellent program. I've got to ask Howard this question
 Well, I think we have seen that happen throughout history. Our machines replace humans in different tasks. Ultimately, we have to ask ourselves what are what can humans do uniquely that our machines can't.
 
 [02:28:43] Art Bell:  
-I mean, this guy has a good point. Who's going to be the work ready force? Yeah, I've got a good question, Howard. Let me frame it this way. I've got a really good friend right now that works for a network. Well, his network's being absorbed by another network, and this other network is going to begin to use computers. And in doing so, they're going to replace six out of ten people. Ten people were doing the job. Now computers are going to do it, and there's only going to be four people. And you know what? Those four people are going to be mostly sitting watching computers.
+I mean, this guy has a good point.
+
+[02:28:44] Caller 3 (Bob):  
+Who's going to be the work ready force?
+
+[02:28:46] Art Bell:  
+Yeah, I've got a good question, Howard. Let me frame it this way. I've got a really good friend right now that works for a network. Well, his network's being absorbed by another network, and this other network is going to begin to use computers. And in doing so, they're going to replace six out of ten people. Ten people were doing the job. Now computers are going to do it, and there's only going to be four people. And you know what? Those four people are going to be mostly sitting watching computers.
 
 [02:29:11] Caller 3 (Bob):  
 Are we going to have any jobs?
 
 [02:29:13] Art Bell:  
-It's a hell of a question. Are we going to have any jobs? What's going to happen with our economy? Where are all these people going to go?
+It's a hell of a question. Are we going to have any jobs? What's going to happen with our economy?
+
+[02:29:17] Caller 3 (Bob):  
+Where are all these people going to go?
 
 [02:29:20] Howard Rheingold:  
 You know, throughout history, I mean, we used to have people digging ditches that are now dug by machines.
