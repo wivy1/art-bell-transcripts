@@ -162,7 +162,7 @@ Herkimer, up by Herkimer, New York.
 Right, that's right. We had a report.
 
 [00:21:57] Krsanna Duran:  
-Okay, and I was keeping track of crop circles and UFO activity at that time. I had a world map on the wall, and I was using pins to track activity. And I noticed that those that those two crop circles formed a perfect triangle with the Sun and Moon Pyramid in Mexico City.
+Okay, and I was keeping track of crop circles and UFO activity at that time. I had a world map on the wall, and I was using pins to track activity. And I noticed that those two crop circles formed a perfect triangle with the Sun and Moon Pyramid in Mexico City.
 
 [00:22:16] Art Bell:  
 And
@@ -1089,7 +1089,7 @@ Because you know that the UFOs. You know, Carl Jung, The psychologist did a pape
 Right,
 
 [01:10:35] Krsanna Duran:  
-And one of the things that just absolutely astounded him was the incredible similarity between the shapes of UFOs and the shapes of the most fundamental images of human experience, cosmic eggs, and that they are also the same shape as galaxies and the structure of space. You know, there's just there's just certain structures that are universal because they work.
+And one of the things that just absolutely astounded him was the incredible similarity between the shapes of UFOs and the shapes of the most fundamental images of human experience, cosmic eggs, and that they are also the same shape as galaxies and the structure of space. You know, there's just certain structures that are universal because they work.
 
 [01:11:07] Art Bell:  
 There are some people, Krsanna, who say this is something that can be avoided. That whatever changes lie ahead, or disaster lies ahead, can be changed with human thought and with human participation in becoming more. What's the word? Spiritual, if not religious, but spiritual. Are you of that school of thought, or would you say that what lies ahead lies ahead inevitably, and we are no more in control of it than we are the bad winter we're having right now?
