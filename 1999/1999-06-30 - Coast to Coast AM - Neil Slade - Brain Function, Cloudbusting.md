@@ -2547,7 +2547,7 @@ All right. First-time caller line. I think you're going to be the last call with
 [02:17:45] Caller 13 (Eric):  
 Hi, Art. This is Eric in Salt Lake. I love the show.
 
-[02:17:47] Art Bell:  
+[02:17:47] Neil Slade:  
 Thank you.
 
 [02:17:48] Caller 13 (Eric):  
