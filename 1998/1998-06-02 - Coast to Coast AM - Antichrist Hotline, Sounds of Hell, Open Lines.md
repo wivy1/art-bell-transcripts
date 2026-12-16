@@ -3124,7 +3124,13 @@ I didn't say it wasn't a God. I'm just saying that what they believed in was act
 Really?
 
 [02:23:53] Caller 41:  
-Yes. So all these other guys? Well, they're just if they're lucky, they're just schizophrenic dudes. If they're unlucky, they're really dealing with something.
+Yes.
+
+[02:23:53] Art Bell:  
+So all these other guys?
+
+[02:23:54] Caller 41:  
+Well, they're just if they're lucky, they're just schizophrenic dudes. If they're unlucky, they're really dealing with something.
 
 [02:24:01] Art Bell:  
 Whereas you are the real McCoy.
