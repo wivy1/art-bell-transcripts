@@ -1732,7 +1732,7 @@ Yeah, they talk about it.
 Yeah, we don't. And the Brazilian defense guy there, who was in the last couple of years speaking about his activities and his studies and the investigations that he undertook.
 
 [02:46:12] Art Bell:  
-Well, listen, too, we're out of show. We're out of time. Boy, that went fast. That was three hours. Boom, just like that.
+Well, listen, you two, we're out of show. We're out of time. Boy, that went fast. That was three hours. Boom, just like that.
 
 [02:46:19] Dan Aykroyd:  
 Well, we've got to do it again sometime. And Art, if I can convince you to come to New York City, I'd love to have you on my show. And I've got to get out to the high desert because I need a good dose of that pure, beautiful air and that great, endless sky.
