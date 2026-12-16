@@ -866,7 +866,7 @@ Yes, yes. They're striving to become whatever it is they want to become. Nothing
 Reverend, hold on. We'll be right back.
 
 [01:22:55] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:23:30] Art Bell:  
 The Reverend Bob Larson is here, and I warned you numerous times, and I'll do it one more time. This material is pretty rough stuff, so be advised if you're coming into the middle of the program, use parental discretion. You have discretion, right? You don't want your children around this, and you may not even want yourself around it. You figure that out for yourself. Once again, the Reverend Bob Larson. Now, Bob, somebody asks Denise, actually in Illinois, is there a finite number of demons? Are there a finite number of demons? And if so, have you ever run into the same demon more than once?
