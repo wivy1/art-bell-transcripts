@@ -1528,7 +1528,7 @@ Good demonstration. Glad I'm here. Hey, I was just going to say I've had several
 You mean okay? We don't have a great connection. You're saying you hit a wall, literally.
 
 [01:35:45] Caller 5:  
-Literally, there's this house. I'd always go to this house when there was trouble. When I was projecting myself to access my way back into my body, and I would always end up falling through this or that way, and I would open doors and go through. Well, I open the door and it just ripped up, and I haven't ever been able to do it again since.
+Literally, there's this house. I'd always go to this house when there was trouble. When I was projecting myself to access my way back into my body, and I would always end up falling through this or that way, and I would open doors and go through. Well, I open the door and it just bricked up, and I haven't ever been able to do it again since.
 
 [01:36:08] Art Bell:  
 Okay, well, you know, Preston says that you can go through walls, right?
