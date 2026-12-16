@@ -772,7 +772,7 @@ Yes, it-
 And I yes, I went to bed between 4:30 and 5 o'clock that night or that morning, and I was very tired. I immediately went to bed, and I was my consciousness was alerted. There were there's a term there something you call shadow people on your website. I've never heard that term before, but I call I've always called them angels. I've had this to me before, and what you call shadow people were running across my bed into my bathroom, which was lit up. It wasn't bright.
 
 [00:42:09] Art Bell:  
-Why would you presume they're angels if they're dark? Now, shadow people, as represented on my website, are varying forms, but they're all dark. Were these things that you saw dark?
+Why would you presume they're angels if they're dark? Now, shadow people, as represented on my website, are of varying forms, but they're all dark. Were these things that you saw dark?
 
 [00:42:22] Caller 9 (Melanie):  
 Yes, they were. But I don't get into dark. I don't get into the dark part of it.
@@ -862,10 +862,22 @@ Okay.
 So I get on my computer. It is on safe mode.
 
 [00:45:20] Art Bell:  
-Safe mode. Safe mode. For the non-computer people, that means that it may have lost power and tried to reboot, and reboots in safe mode.
+Safe mode.
+
+[00:45:21] Caller 9 (Melanie):  
+Safe mode.
+
+[00:45:22] Art Bell:  
+For the non-computer people, that means that it may have lost power and tried to reboot, and reboots in safe mode.
 
 [00:45:30] Caller 9 (Melanie):  
-Exactly. Okay. Okay. It usually reboots. It's very rare that it goes on safe mode.
+Exactly.
+
+[00:45:31] Art Bell:  
+Okay.
+
+[00:45:31] Caller 9 (Melanie):  
+Okay. It usually reboots. It's very rare that it goes on safe mode.
 
 [00:45:36] Art Bell:  
 I understand.
@@ -975,11 +987,8 @@ Hi.
 [00:51:18] Caller 11 (Dave):  
 Hi.
 
-[00:51:19] Art Bell:  
-Yes, sir.
-
 [00:51:19] Caller 11 (Dave):  
-I'm on the air?
+Yes, sir. I'm on the air?
 
 [00:51:19] Art Bell:  
 Yes, yes, yes.
@@ -1621,10 +1630,10 @@ With some financial loss, I'm sure.
 Yeah, there was some financial loss, but peace of mind overruled that.
 
 [01:24:18] Art Bell:  
-And living. Yeah. All right, sir. Thank you very much. Yikes. Yeah, I understand that. I mean, you say I wouldn't go back in, but there are a lot of times you move and you just barely make it into the new place, and God, you wouldn't want to give it up because you were scared, would you? So you know, I say, hey, take off. That's that. But in reality, in the real world, you'd probably go back into that house, rather than having to move. You'd somehow rationalize it in your mind. You'd go back in once. Wildcard line, you're on the air. Hello.
+And living. Yeah. All right, sir. Thank you very much. Yikes. Yeah, I understand that. I mean, you say I wouldn't go back in, but there are a lot of times you move and you just barely make it into the new place, and God, you wouldn't want to give it up because you were scared, would you? So you know, I say, hey, take off. That's that. But in reality, in the real world, you'd probably go back into that house, rather than having to move. You'd somehow rationalize it in your mind. You'd go back in once. Wildcard line, you're on the air.
 
 [01:24:55] Caller 17:  
-Good evening, Mr. Bell, and everybody else in Radio Land.
+Hello. Good evening, Mr. Bell, and everybody else in Radio Land.
 
 [01:24:57] Art Bell:  
 Yes, sir.
@@ -2269,10 +2278,10 @@ Yeah. That's your version of I see dead people. There's a lot of stories, you kn
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:00:00] Art Bell:  
-That's Gordon Lightfoot. I got to interview Gordon, and he's a haunting kind of guy. In real life, he really is. His music is absolutely incredible and reflective of the kind of person that he is. When you hear an interview with Gordon Lightfoot, it's kind of listening to this song. Anyway, we'll be right back. More Ghost to Ghost right around the corner. Once again, into a Halloween night, 2001. Hi there. What is your first name and where are you, please? Hello.
+That's Gordon Lightfoot. I got to interview Gordon, and he's a haunting kind of guy. In real life, he really is. His music is absolutely incredible and reflective of the kind of person that he is. When you hear an interview with Gordon Lightfoot, it's kind of listening to this song. Anyway, we'll be right back. More Ghost to Ghost right around the corner. Once again, into a Halloween night, 2001. Hi there. What is your first name and where are you, please?
 
 [02:00:43] Caller 26 (Matt):  
-Hi.
+Hello. Hi.
 
 [02:00:44] Art Bell:  
 Yes, hi.
@@ -2959,10 +2968,10 @@ Good morning.
 Jeremy from Vancouver.
 
 [02:34:07] Art Bell:  
-Ah, Vancouver. Yes. Hi. Hi.
+Ah, Vancouver. Yes. Hi.
 
 [02:34:10] Caller 34 (Jeremy):  
-This happened to a friend of mine in 1987 in Victoria.
+Hi. This happened to a friend of mine in 1987 in Victoria.
 
 [02:34:14] Art Bell:  
 All right.
