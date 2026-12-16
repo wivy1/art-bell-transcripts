@@ -1701,17 +1701,14 @@ Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rocki
 [02:06:24] Art Bell:  
 It is. Good morning, everybody. This this Bell Witch story really is beginning to seriously bother me, and I'll tell you why. There are certain things about my family that I would never tell you, and will never tell you. And you know, I think that's probably true of everybody everywhere, isn't it? know certain family things, right? So that's that's all I'll say about that. But when I was young, we had a cane in our family, and the cane hung over the the fireplace. It was over our, you know, up on the mantle over the fireplace. And that cane traveled with us, I guess, ever since I could first remember it being there, and until I went into the Air Force. And then after I was in the Air Force, this is you know 22 years after I'm born, my parents divorce. My father took possession of this cane. Now, what what was it about this cane? This cane had been in our family since the Mayflower. Actually, since the Mayflower, and the cane traced every Arthur Bell name going all the way back that far, the Mayflower. And my father, at the divorce, came into possession of the cane, and then it disappeared. And I've asked my mom about it a bunch of times, and it's just you know it's gone. And she says she's sorry she ever let my dad keep possession of the cane that it should have gone to me. But that cane had our family history on And so I don't claim any connection to this Bell Witch thing at all in any way. But then again, I don't know my full family history. That cane just disappeared. It is the Bell Witch. Remember, now I was born in North Carolina, right? And and it is my birthday today, and I am a Bell. Now, I you know that's just probably a lot of coincidence, but it is it is starting to freak me out. Anyway, the story is not mine. It's Neal's, and we were to the point where with Neal, where it was beginning to to affect Neal personally, and that's exactly what we'll get back to in a moment. all right, Neal. Let us continue with your story.
 
-[02:09:05] Unknown Speaker 2:  
-All
-
-[02:09:06] Neal Sibley:  
-Right. Are you telling me that you lost your family tree?
+[02:09:05] Neal Sibley:  
+All right. Are you telling me that you lost your family tree?
 
 [02:09:12] Art Bell:  
-Yeah. Yeah. Now
+Yeah. Yeah.
 
 [02:09:14] Neal Sibley:  
-This sounds a little too convenient here.
+Now, this sounds a little too convenient here.
 
 [02:09:16] Art Bell:  
 No, I'm telling you that we had a cane in our house and it was always. Well, I just told the story. I told you the truth. That's the truth. Okay. So,
@@ -1756,10 +1753,7 @@ It was fired out of a cannon.
 Yeah. After I was warned by, evidently the Lord, you know, to not change the title to Touched by a Demon because I was trivializing the demon. So anyhow, lesson learned. So it starts getting even stranger, but at this point I realize that this is this is really, you know, I'm on dangerous ground here, and I have to get the biblical elements of the script, or you know, in my script I've got a preacher who's giving you the backstory and then explaining all this for the, you know, because obviously, you know, we wouldn't know. The average churchgoer today doesn't read the Bible, so they wouldn't know, and I don't know anything about the Bible, so I'm in trouble right here. So I couldn't quote you a single verse at that time. Anyhow, I realized though that I was going to have to get help. Well, one night I get ready to go to bed, and I don't usually go to bed like two o'clock in the morning, and a little voice just said, " Go in and turn on this Christian radio station. There's a program on you need to hear. And I'm thinking, I'm tired. Again, I'm arguing with God. Evidently, I'm tired. I don't want to go. You know, I want to go to bed. Nope. So anyhow, I get up and go do it eventually because it will not let me sleep if I don't go. You know, turn on the radio, the station. As soon as I did, they had this. I guess he was a theologian with a PhD, and he was a very brilliant man, and he was explaining from a biblical perspective, ghosts and demons and all of that, clarifying all that. Okay, and he had just written a book, and I was able to go get his book the next day at a Christian bookstore, and it told me everything I need to know. So so right there, I had everything I need to know as far as to get, you know, that aspect of it right. Well, anyhow, it it starts getting a little stranger here when, as I get deeper and deeper into the script, and then I'm warned by the preacher. Now he really liked what I was doing, but he said he warned me that Satan is not going to tolerate this because if this movie gets made, this, if you reveal all this, you know, even though it's a the movie's a, you know, entertainment, these these true facts will be revealed, and it could have a profound effect. I mean, it could start a revival or something, and Satan just isn't going to stand for that. And he warned me said, now as long as you stay on, you know, you don't sell out and compromise the biblical integrity. You'll be okay. Now you'll see some weird stuff, but you'll be okay. Just you know, stay close to the Lord.
 
 [02:12:53] Art Bell:  
-Sounds like some preacher would say,
-
-[02:12:55] Unknown Speaker 3:  
-Yeah.
+Sounds like some preacher would say, yeah.
 
 [02:12:56] Neal Sibley:  
 Yeah. So anyhow, at that point I knew this was all real. So I took that advice, you know, seriously. Well, one night I get this strange phone call, and it was like there was static on the end of the phone, like you don't hear anymore. You know, and it was a voice that just just said two words. It was a strange voice. It didn't sound right. It said Lucille.
