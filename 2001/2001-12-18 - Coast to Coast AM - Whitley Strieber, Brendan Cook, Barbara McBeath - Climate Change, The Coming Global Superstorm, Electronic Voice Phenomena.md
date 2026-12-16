@@ -759,7 +759,10 @@ Parker, don't leave.
 You know, all right. It does say I'm not far, but the way it says it would lead me to believe either one of two things: the spirit almost like has a cold, or it has a British accent. I can't tell which.
 
 [01:08:31] Brendan Cook:  
-Exactly. That's one of the first things I told Barbara when we were thinking about using this voice for the show that I believed it either had an accent or it was nasally congested. Yeah, I'm not far.
+Exactly. That's one of the first things I told Barbara when we were thinking about using this voice for the show that I believed it either had an accent or it was nasally congested.
+
+[01:08:39] Art Bell:  
+Yeah, I'm not far.
 
 [01:08:40] Art Bell:  
 That definitely says I'm not far. Listen for us. That is too weird, really too weird, and in a cemetery at that. Aren't you guys even a little bit creeped out going to cemeteries, particularly at night? I mean, I did that a few times. Probably most kids have done it, you know, sort of gone into a cemetery at night and creep yourself out. But going in, knowing what you guys know, having received what you've received in the past, knowing what you were there for, isn't that creepy?
