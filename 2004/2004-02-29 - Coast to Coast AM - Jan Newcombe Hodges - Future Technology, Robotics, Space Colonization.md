@@ -2925,7 +2925,7 @@ And personally, I'm looking for a position, but I'm looking to prove what I'm ta
 By the way, both of you, what about the man down in Florida who moved these incredible rocks? I mean, it was almost like Egypt. Yeah, the Coral Castle. What about him?
 
 [02:39:14] Caller 19:  
-I believe I believe I understand what it was he was doing. I ordered his book, the Library Ideal through had a special order. It's like an eighteen-page pamphlet. I couldn't understand the end of the book that he was writing, the gibberish part. I've wanted to go down to Florida. I'm disabled now, and I'm getting almost fifty years old. And I'm looking at that: if I pass away, what I know passes away with me, because I won't put it in writing and leave it that way for any length of time. I write things, I make my drawings, and I destroy them because it's just too much for. Well, something the government should be involved in, and I can't see how the government doesn't already know what I know.
+I believe I believe I understand what it was he was doing. I ordered his book. The library I deal through had to special order. It's like an 18-page pamphlet. I couldn't understand the end of the book that he was writing, the gibberish part. I've wanted to go down to Florida. I'm disabled now, and I'm getting almost fifty years old. And I'm looking at that: if I pass away, what I know passes away with me, because I won't put it in writing and leave it that way for any length of time. I write things, I make my drawings, and I destroy them because it's just too much for. Well, something the government should be involved in, and I can't see how the government doesn't already know what I know.
 
 [02:39:58] Jan Newcombe Hodges:  
 If you don't do it, somebody else will.
