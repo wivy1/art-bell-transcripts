@@ -682,10 +682,10 @@ All right, Graham Hancock, hold tight. We'll be back to you. He is our guest and
 [01:32:26] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. The owner of Jordan Lobster Farms said he can't bear to sell or cook a massive lobster that is nearly a century old. The crustacean is so big, employees are surprised by it, and customers would rather take pictures with it than eat it.
 
-[01:32:44] Unknown Speaker 4:  
+[01:32:44] Brittney Beigel (recording):  
 I've heard of these enormous lobsters, but I've never seen one, so it's a real treat.
 
-[01:32:48] Unknown Speaker 5:  
+[01:32:48] Unknown Speaker 4:  
 It's humongous. That one you have to kind of use your whole body weight to just lift it up, so that was crazy.
 
 [01:32:55] Leo Ashcraft:  
@@ -700,28 +700,28 @@ Jordan said it's been about a decade since he's seen a lobster this big. He plan
 [01:33:41] Stephen Jordan (recording):  
 It's almost like a dinosaur, you know. You don't want to. You like to see continue on. I think they would take good care of it.
 
-[01:33:46] Unknown Speaker 6:  
+[01:33:46] Alisa Glasel (recording):  
 I think it's a nice thing for him to do that the kids get to see it.
 
-[01:33:49] Unknown Speaker 7:  
+[01:33:49] Dennis Lynch (recording):  
 It's more cool to watch it, look at it than eat it.
 
 [01:33:53] Leo Ashcraft:  
 The new movie Selfless, released this month, is a provocative psychological science fiction thriller. An extremely wealthy man dying from cancer undergoes a radical medical procedure that transfers his consciousness into the body of a healthy young man.
 
-[01:34:12] Unknown Speaker 8:  
+[01:34:12] Unknown Speaker 5:  
 It'll take a few days, but it gets easier.
 
-[01:34:15] Unknown Speaker 9:  
+[01:34:15] Unknown Speaker 6:  
 How's that new body smell?
 
-[01:34:16] Unknown Speaker 10:  
+[01:34:16] Unknown Speaker 7:  
 It has some side effects.
 
 [01:34:16] Leo Ashcraft:  
 Consciousness has been defined as individual awareness of your unique thoughts, memories, feelings, sensations, and environment. Your own unique consciousness lives in a series of brain cells or neurons, which, when fired in certain patterns, cause you to recall memories and emotions, even smells and sounds. A study conducted at UCLA by lead researcher Martin Monti used MRI scans to study how the flow of information in the brains of 12 healthy volunteers changed as they lost consciousness under anesthesia with propofol. They concluded that consciousness does not live in a particular place in the brain, but rather arises from the mode in which billions of neurons communicate with one another. So, will it ever be possible to accurately map an individual's intricate and totally unique consciousness and upload it into another mind? According to AsapSCIENCE, the short answer is yes. It will become possible one day. Scientists continue to research this field and have begun to locate the true storage location of consciousness within our brains. This is Dark Matter News.
 
-[01:35:26] Unknown Speaker 11:  
+[01:35:26] Unknown Speaker 8:  
 In the early hours after the tsunami, it was ham radio that was on the air, saving lives. Florida was ripped by hurricanes. The hams were there in critical moments after the attack of 9/11, it was the hams who coordinated emergency messages. When disasters strike, the hams are ready. Ham radio works when other communications don't. To learn how you can become a ham radio operator, call the ARRL, the National Association for Amateur Radio, 800-326-3942.
 
 [01:35:56] Leo Ashcraft:  
@@ -1224,7 +1224,7 @@ Tales of black-eyed children began appearing on online forums in the late 1990s.
 
 Organizers of a Russian town's annual mosquito festival said this year's event will include a most delicious girl contest for women who don't mind bug bites. The festival features the contest with women in shorts and vests standing still for twenty minutes to allow the blood-sucking insects to feast. This is Dark Matter News.
 
-[02:35:05] Unknown Speaker 11:  
+[02:35:05] Unknown Speaker 8:  
 In the early hours after the tsunami, it was ham radio that was on the air saving lives. Florida was ripped by hurricane. The hams were there in the critical moments after the attack of 9/11. It was the hams who coordinated emergency messages when disasters strike. The hams are ready. Ham radio works when other communications don't. To learn how you can become a ham radio operator, call the ARRL, the National Association for Amateur Radio, at 1-800-326-3942.
 
 [02:36:06] Leo Ashcraft:  
