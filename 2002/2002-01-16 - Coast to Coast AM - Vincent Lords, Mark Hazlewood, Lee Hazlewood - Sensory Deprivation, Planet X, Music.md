@@ -1379,7 +1379,13 @@ Good morning, Art, and good morning, Mark.
 Good morning.
 
 [01:40:52] Caller 2:  
-I want to thank you for I don't know confirming why I want to move to Canada all these years. Okay. I learned about Planet X actually from a tabloid magazine as a child. All right. And I don't know how old are you. Retained that memory? I was probably I don't know eight or nine. How old are you now? Thirty-two. X has been in my memory for quite some time, and you know, I don't want to say it's so much frightening as it is compelling right now.
+I want to thank you for I don't know confirming why I want to move to Canada all these years. Okay. I learned about Planet X actually from a tabloid magazine as a child. All right. And I don't know how old are you. Retained that memory? I was probably I don't know eight or nine.
+
+[01:41:12] Art Bell:  
+How old are you now?
+
+[01:41:13] Caller 2:  
+Thirty-two. Okay. So Planet X has been in my memory for quite some time, and you know, I don't want to say it's so much frightening as it is compelling right now.
 
 [01:41:27] Art Bell:  
 I too have seen it in tabloids, and it wasn't that many years ago. I've seen it. I never picked it up, but I've seen the headlines. By God, I have.
