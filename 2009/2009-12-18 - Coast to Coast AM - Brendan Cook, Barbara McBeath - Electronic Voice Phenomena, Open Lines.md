@@ -1625,8 +1625,11 @@ I can hear that very now that you said that.
 [02:14:30] Art Bell:  
 That really points out the power of suggestion involved in these, doesn't it?
 
-[02:14:34] Barbara McBeath:  
-Oh yeah, yeah, definitely. Because I could never hear he's complaining, but that I can hear.
+[02:14:34] Brendan Cook:  
+Oh yeah, yeah, definitely.
+
+[02:14:35] Barbara McBeath:  
+Because I could never hear he's complaining, but that I can hear.
 
 [02:14:41] Art Bell:  
 That's remarkable.
