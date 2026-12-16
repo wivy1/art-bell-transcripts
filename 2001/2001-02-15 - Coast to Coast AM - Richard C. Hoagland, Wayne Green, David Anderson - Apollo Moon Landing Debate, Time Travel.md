@@ -2354,4 +2354,10 @@ Doctor, I hope you can get a little sleep before your flight. Boy, has this been
 Thank you, Art. It's been a real pleasure.
 
 [02:41:20] Art Bell:  
-Thank you, my friend. Good night. Good night. Time travel. And I'll tell you. Anyway, listen, we're going to do open lines when we come back, and that young fellow who I had to cut off is welcome to call back and talk about whether or not we went to the moon or time travel or whatever else is on anybody's mind out there. Open lines when we come back on Coast to Coast AM. I'm Art Bell.
+Thank you, my friend. Good night.
+
+[02:41:21] David Anderson:  
+Good night.
+
+[02:41:25] Art Bell:  
+Time travel. And I'll tell you. Anyway, listen, we're going to do open lines when we come back, and that young fellow who I had to cut off is welcome to call back and talk about whether or not we went to the moon or time travel or whatever else is on anybody's mind out there. Open lines when we come back on Coast to Coast AM. I'm Art Bell.
