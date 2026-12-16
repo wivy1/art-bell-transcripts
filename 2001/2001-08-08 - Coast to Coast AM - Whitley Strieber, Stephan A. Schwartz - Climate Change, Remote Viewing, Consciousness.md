@@ -1661,7 +1661,7 @@ All right, Stephan. As always, I want to thank you. Fascinating program. And by 
 I will let you know.
 
 [02:54:14] Art Bell:  
-I have a good night, my friend.
+Have a good night, my friend.
 
 [02:54:15] Stephan A. Schwartz:  
 Okay, you take care.
