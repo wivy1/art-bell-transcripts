@@ -1928,7 +1928,13 @@ How do you reconcile the fact that many that did see Israel formed as a nation i
 Well, it doesn't say everyone would. It just simply says generation, the generation that.
 
 [01:56:57] Art Bell:  
-Oh, I see. So that's a general reference then to that generation, not to every individual, but to the generation in general. Well, it wouldn't put it too far outside a decade, would it?
+Oh, I see. So that's a general reference then to that generation.
+
+[01:57:02] Hal Lindsey:  
+Not to every individual, but to the generation in general.
+
+[01:57:06] Art Bell:  
+Well, it wouldn't put it too far outside a decade, would it?
 
 [01:57:09] Hal Lindsey:  
 Not too far.
