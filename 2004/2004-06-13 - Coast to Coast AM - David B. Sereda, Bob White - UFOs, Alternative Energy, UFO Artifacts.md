@@ -1664,7 +1664,7 @@ You can look at one of them with they actually they square in on. You'll see a l
 No.
 
 [01:37:54] David B. Sereda:  
-Okay. 1976, he publishes his book. Trevor Constable is a retired British naval officer from World War II, who started to notice invisible objects showing up on radar during World War II. And one case he cites in his book is called the Nanshodo case, where off the coast of Okinawa, Japan, our aircraft carriers saw on radar what we thought were 300 enemy aircraft doing 700 miles an hour. It was either 300 enemy aircraft or one whopping object, but we couldn't.
+Okay. 1976, he publishes his book. Trevor Constable is a retired British naval officer from World War II, who started to notice invisible objects showing up on radar during World War II. And one case he cites in his book is called the Nansei Shoto case, where off the coast of Okinawa, Japan, our aircraft carriers saw on radar what we thought were 300 enemy aircraft doing 700 miles an hour. It was either 300 enemy aircraft or one whopping object, but we couldn't.
 
 [01:38:26] Art Bell:  
 That would get your attention.
