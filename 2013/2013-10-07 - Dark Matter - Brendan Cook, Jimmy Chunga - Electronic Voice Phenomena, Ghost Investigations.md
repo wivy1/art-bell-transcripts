@@ -784,7 +784,7 @@ All right, let's let's talk in one moment. I want to do it once more. I want peo
 [01:08:32] Brendan Cook (recording):  
 Can you guys tell me what you like to do where you are?
 
-[01:08:45] Unknown Speaker 8:  
+[01:08:45] Unknown Speaker 8 (recording):  
 I need you. I need to hang. I need you.
 
 [01:08:51] Art Bell:  
@@ -801,7 +801,7 @@ All right, sorry about this, folks, but one more time. This time, see if you hea
 [01:09:37] Brendan Cook (recording):  
 Can you guys tell me what you like to do where you are?
 
-[01:09:47] Unknown Speaker 8:  
+[01:09:47] Unknown Speaker 8 (recording):  
 Hi, hi, hi.
 
 [01:09:57] Art Bell:  
@@ -885,7 +885,7 @@ Of course.
 [01:15:10] Brendan Cook:  
 So, can you describe what it's like where you're at? And then this child says, " I saw something move. There might be monsters over there," which is sad. Can you describe what it's like where you're at?
 
-[01:15:40] Unknown Speaker 8:  
+[01:15:40] Unknown Speaker 8 (recording):  
 I saw something move. Something move.
 
 [01:16:00] Art Bell:  
@@ -924,7 +924,7 @@ All right, one more time. Here we go.
 [01:17:03] Brendan Cook (recording):  
 Can you describe what it's like where you're at?
 
-[01:17:08] Unknown Speaker 8:  
+[01:17:08] Unknown Speaker 8 (recording):  
 I feel something. Maybe more.
 
 [01:17:38] Art Bell:  
@@ -1265,25 +1265,25 @@ All right, here we go.
 [01:42:45] Jimmy Chunga:  
 Okay.
 
-[01:42:46] Unknown Speaker 15:  
+[01:42:46] Unknown Speaker 15 (recording):  
 I lost my baseball glove. No, my old one.
 
-[01:42:51] Unknown Speaker 16:  
+[01:42:51] Unknown Speaker 16 (recording):  
 I have no words. Enemy. What brought you to me?
 
-[01:43:00] Unknown Speaker 15:  
+[01:43:00] Unknown Speaker 15 (recording):  
 I just saw something move on the screen, Sean. But it's not there anymore.
 
-[01:43:06] Unknown Speaker 16:  
+[01:43:06] Unknown Speaker 16 (recording):  
 I have no words. Enemy. What brought you to me?
 
-[01:43:25] Unknown Speaker 15:  
+[01:43:25] Unknown Speaker 15 (recording):  
 I just saw something move on the screen.
 
-[01:43:28] Unknown Speaker 16:  
+[01:43:28] Unknown Speaker 16 (recording):  
 I have no words. Enemy. What brought you to me?
 
-[01:43:29] Unknown Speaker 15:  
+[01:43:29] Unknown Speaker 15 (recording):  
 I just saw something move on the screen.
 
 [01:43:29] Art Bell:  
@@ -1313,25 +1313,25 @@ Yeah.
 [01:44:08] Art Bell:  
 EVP. All right, one more time. Listen, everybody, very carefully. I'm your worst enemy. I watch you sleep. See if you can hear it.
 
-[01:44:15] Unknown Speaker 15:  
+[01:44:15] Unknown Speaker 15 (recording):  
 Hey, look, my baseball glove. No, my old one.
 
-[01:44:28] Unknown Speaker 16:  
+[01:44:28] Unknown Speaker 16 (recording):  
 No words, Emily. I brought you sleep.
 
-[01:44:29] Unknown Speaker 15:  
+[01:44:29] Unknown Speaker 15 (recording):  
 I just saw something move on the screen, Sean. But it's not there anymore.
 
 [01:44:35] Art Bell:  
 Listen to the growl.
 
-[01:44:36] Unknown Speaker 16:  
+[01:44:36] Unknown Speaker 16 (recording):  
 No words, Emily. I brought you sleep.
 
-[01:44:55] Unknown Speaker 15:  
+[01:44:55] Unknown Speaker 15 (recording):  
 I just saw something move on the screen.
 
-[01:44:55] Unknown Speaker 16:  
+[01:44:55] Unknown Speaker 16 (recording):  
 No words, Emily. I brought you sleep. I just saw something move on the screen.
 
 [01:44:58] Art Bell:  
@@ -1379,22 +1379,22 @@ No cemetery in the middle of the night. Well, it's not even the cemetery in the 
 [01:47:17] Art Bell:  
 I'd want that too. All right, here it comes.
 
-[01:47:21] Unknown Speaker 17:  
+[01:47:21] Unknown Speaker 17 (recording):  
 Did you just pull on the blanket?
 
-[01:47:23] Barbara McBeath:  
+[01:47:23] Barbara McBeath (recording):  
 No.
 
-[01:47:24] Unknown Speaker 18:  
+[01:47:24] Unknown Speaker 18 (recording):  
 I did.
 
-[01:47:25] Unknown Speaker 17:  
+[01:47:25] Unknown Speaker 17 (recording):  
 Did you feel like a tug?
 
-[01:47:30] Barbara McBeath:  
+[01:47:30] Barbara McBeath (recording):  
 No.
 
-[01:47:31] Unknown Speaker 18:  
+[01:47:31] Unknown Speaker 18 (recording):  
 I did. I did.
 
 [01:47:34] Art Bell:  
@@ -1406,22 +1406,22 @@ Right.
 [01:47:38] Art Bell:  
 A child, a child pulled down the blanket once more.
 
-[01:47:42] Unknown Speaker 17:  
+[01:47:42] Unknown Speaker 17 (recording):  
 Did you just pull on the blanket?
 
-[01:47:44] Barbara McBeath:  
+[01:47:44] Barbara McBeath (recording):  
 No.
 
-[01:47:45] Unknown Speaker 18:  
+[01:47:45] Unknown Speaker 18 (recording):  
 I did.
 
-[01:47:47] Unknown Speaker 17:  
+[01:47:47] Unknown Speaker 17 (recording):  
 Did you feel like a tug?
 
-[01:47:48] Barbara McBeath:  
+[01:47:48] Barbara McBeath (recording):  
 No.
 
-[01:47:52] Unknown Speaker 18:  
+[01:47:52] Unknown Speaker 18 (recording):  
 I did.
 
 [01:47:57] Art Bell:  
@@ -1544,7 +1544,7 @@ Yeah, the neighbor. They actually recognized that this was their neighbor's voic
 [01:55:03] Art Bell:  
 All right, we're listening for “they’re coming home”. Here it comes.
 
-[01:55:06] Unknown Speaker 19:  
+[01:55:06] Unknown Speaker 19 (recording):  
 It's four Wednesday eight twelve a.m.
 
 [01:55:10] Voice on answering machine (recording):  
@@ -1574,7 +1574,7 @@ Yeah,
 [01:55:43] Art Bell:  
 No way. No how. No, one more time. Here you go.
 
-[01:55:48] Unknown Speaker 19:  
+[01:55:48] Unknown Speaker 19 (recording):  
 Wednesday, eight, twelve a.m.
 
 [01:55:57] Voice on answering machine (recording):  
@@ -2111,7 +2111,7 @@ All right, here it comes.
 [02:26:46] Brendan Cook (recording):  
 I'm going to walk down and try and find Brian. So let me look here. Timestamp is eight twenty three. So at 8:23, I am now leaving.
 
-[02:27:05] Unknown Speaker 22:  
+[02:27:05] Unknown Speaker 22 (recording):  
 Get out! Get out! Get out!
 
 [02:27:27] Art Bell:  
@@ -2141,7 +2141,7 @@ I understand.
 [02:28:16] Brendan Cook (recording):  
 I'm gonna walk down try and find Brian. So let me look here. Timestamp is eight twenty-three. So at eight twenty-three, I am now leaving.
 
-[02:28:37] Unknown Speaker 22:  
+[02:28:37] Unknown Speaker 22 (recording):  
 Get out.
 
 [02:29:01] Art Bell:  
