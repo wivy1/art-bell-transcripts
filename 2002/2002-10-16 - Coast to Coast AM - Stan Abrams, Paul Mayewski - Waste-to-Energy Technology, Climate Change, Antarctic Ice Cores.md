@@ -1103,7 +1103,13 @@ Well, there's certainly a lot of discussion about the Northwest Passage being op
 Exactly.
 
 [01:47:50] Paul Mayewski:  
-A few decades. Yes, that really could happen. It's not at all impossible. There is certainly in the natural record. There's evidence of this sort of thing happening in the past, and now the question is, and is it? There's no doubt that we seem to be going in that direction, and the debate, of course, is how much of this is produced by human activity, how much of it is related to natural cycles. And but the bottom line is that climate change is no matter what. We need to be prepared for it, and no matter what humans have changed the system and have complicated the system more.
+A few decades. Yes.
+
+[01:47:51] Art Bell:  
+That really could happen?
+
+[01:47:54] Paul Mayewski:  
+It's not at all impossible. There is certainly in the natural record. There's evidence of this sort of thing happening in the past, and now the question is, and is it? There's no doubt that we seem to be going in that direction, and the debate, of course, is how much of this is produced by human activity, how much of it is related to natural cycles. And but the bottom line is that climate change is no matter what. We need to be prepared for it, and no matter what humans have changed the system and have complicated the system more.
 
 [01:48:25] Art Bell:  
 All right, stay right where you are. I've said that I don't think it's a matter of whether it's changing because I think it is changing, and we need to adapt, or else. So I thought we ought to be busy doing the adapting part. We'll talk more about that. I'm Art Bell from the high desert. This, of course, is Coast to Coast AM. Stay right where you are.
