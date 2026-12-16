@@ -2189,7 +2189,7 @@ Bottom one, right at the bottom with last arrow. Notice the elliptical loop down
 The question is, how do we force this government to be honest with us about it?
 
 [02:21:10] Caller 9 (Sean):  
-I don't know. I wish they'd wake up because I think it's time to go something. It's obviously that something's there, and the fact that some people don't trust their religious thinking and whatnot should be a deterrent for us not to do that. We just need to set that aside and get on with progress because it's just stalled. Our space program and everything. We just need to get out there and do something.
+I don't know. I wish they'd wake up because I think it's time to go something. It's obviously that something's there, and the fact that some people don't trust their religious thinking and whatnot shouldn't be a deterrent for us not to do that. We just need to set that aside and get on with progress because it's just stalled. Our space program and everything. We just need to get out there and do something.
 
 [02:21:36] Art Bell:  
 All right, caller, got it. One more quickly, wildcard line. You're on the air with Richard C. Hoagland and Art Bell.
