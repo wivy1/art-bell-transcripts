@@ -90,11 +90,8 @@ I have no idea.
 [00:05:55] Art Bell:  
 Yes, you do. You you know you should know about these things. So tell me, what is it about women and their age? They won't tell their age.
 
-[00:06:02] Beverly Jaegers:  
-Either
-
 [00:06:03] Art Bell:  
-That, or they don't tell the right age.
+Either that, or they don't tell the right age.
 
 [00:06:06] Beverly Jaegers:  
 Isn't that you were? I was conditioned by the '60s. Don't talk to anybody over thirty. Yeah,
@@ -106,22 +103,16 @@ I remember
 That.
 
 [00:06:14] Beverly Jaegers:  
-I'm sorry, ought I have a sense of humor?
+I'm sorry, Art. I have a sense of humor.
 
 [00:06:16] Art Bell:  
-No, that's good. If you really
+No, that's good.
 
 [00:06:18] Beverly Jaegers:  
-Really want to know, I'll email
-
-[00:06:21] Beverly Jaegers:  
-You.
+If you really want to know, I'll email you.
 
 [00:06:21] Art Bell:  
-You'll email
-
-[00:06:22] Art Bell:  
-Me?
+You'll email me?
 
 [00:06:22] Beverly Jaegers:  
 Yeah, send me my
