@@ -477,10 +477,10 @@ Would you conclude about that?
 As you drove to work on that fateful morning, when the sun had not come up and it was dead dark out-not cloudy, not misty or foggy, just dead dark. What would you conclude? I'm not asking this because I know something necessarily. I'm just asking because I'm curious what you would conclude. West of the Rockies, you're on the air. Hello.
 
 [00:59:10] Caller 9:  
-Hi, Art. Hello there. Turn
+Hi, Art.
 
-[00:59:12] Art Bell:  
-Your radio off, please.
+[00:59:11] Art Bell:  
+Hello there. Turn your radio off, please.
 
 [00:59:13] Caller 9:  
 I'm
