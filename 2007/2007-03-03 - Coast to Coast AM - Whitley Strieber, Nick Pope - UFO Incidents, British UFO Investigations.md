@@ -128,7 +128,7 @@ We're going to keep our mouths shut, and maybe the fact that they ignore it send
 It was.
 
 [00:13:28] Whitley Strieber:  
-Yeah, indeed, that we begin to do things that say no, we're ready to do something. We're not going to ignore this anymore, and I think we should build that, and we should do more of it because in the years, the eleven years I had of close encounters with the visitors, there was a lot of close encounters, a lot of them. I learned that they are very very adept at picking up thought. They do it as naturally as we pick up vocal sounds.
+Yeah, indeed, that we begin to do things that say no, we're ready to do something. We're not going to ignore this anymore, and I think we should build that, and we should do more of it because in the years, the eleven years I had of close encounters with the visitors, there was a lot of close encounters, a lot of them. I learned that they are very very adept at picking up thought. They do it as naturally as we pick up vocal sounds, just as easily.
 
 [00:14:01] Art Bell:  
 Oh, Whitley, I've got to ask you now. On two occasions, I've had the opportunity to interview this fellow Jim Sparks, and I wonder if you heard the programs either one of them.
