@@ -595,7 +595,13 @@ Hi, Art.
 Well, hi there. What's your first name?
 
 [00:36:01] Caller 5 (Robert):  
-My name is Robert. I am in Albany, New York, listening on News Talk Radio 810 WGY. Welcome to the program. I don't know why I'm on the international line, other than the fact that I'm five miles from Albany International Airport.
+My name is Robert. I am in Albany, New York, listening on News Talk Radio 810 WGY.
+
+[00:36:06] Art Bell:  
+Welcome to the program.
+
+[00:36:07] Caller 5 (Robert):  
+I don't know why I'm on the international line, other than the fact that I'm five miles from Albany International Airport.
 
 [00:36:12] Art Bell:  
 Well, now it's because I called you and I got to choose the line. So what's up?
