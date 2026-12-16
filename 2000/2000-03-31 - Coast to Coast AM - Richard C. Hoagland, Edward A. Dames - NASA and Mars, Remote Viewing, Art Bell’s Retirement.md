@@ -1351,10 +1351,10 @@ Okay, one eight eight three three three, or 1-877-878-1777. Live operators, and 
 Well, Ed, I don't know what to say. You know, it's been a lot of years.
 
 [02:34:20] Ed Dames:  
-It's been more than three and a half, and I guess as my wife is wont to say, passing on to you are all good things,
+It's been more than three and a half, and I guess as my wife is wont to say, passing on to you, Art, all good things. And we'll be in touch.
 
 [02:34:34] Art Bell:  
-We'll be in touch, and should anything prior to my final show, April 26, come up that really you want to get on the air, you know that I'm here for you,
+Indeed, we'll be in touch. And should anything prior to my final show, April 26, come up that really you want to get on the air, you know that I'm here for you,
 
 [02:34:46] Ed Dames:  
 And vice versa.
