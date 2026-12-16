@@ -1835,7 +1835,7 @@ Hi, Art. Neal, Topaz Ranch, Nevada.
 Yes, sir.
 
 [02:29:50] Caller 14 (Neal):  
-Listening on KWH 780 in Reno.
+Listening on KOH 780 in Reno.
 
 [02:29:52] Art Bell:  
 Of course.
