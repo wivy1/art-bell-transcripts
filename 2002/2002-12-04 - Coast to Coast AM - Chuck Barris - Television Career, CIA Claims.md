@@ -458,7 +458,7 @@ Well, you know, it's amazing that they were considered outrageous when you think
 A lot of it didn't make it on the screen either.
 
 [00:27:23] Chuck Barris:  
-Well, you know, the first five shows I did were unairable, which was amazing. That was the first five dating on
+Well, you know, the first five shows I did were unairable, which was amazing. That was the first five dating shows.
 
 [00:27:31] Art Bell:  
 Unairable?
