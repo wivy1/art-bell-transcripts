@@ -638,7 +638,7 @@ Oh, really? But what's wrong with the phone?
 It's all right. Anyway.
 
 [01:16:24] Caller 4 (Bill):  
-In any case, I'd like to, since you're heard all over the all over the country, I'm somewhat of a spiritualist, and I've seen things that your typical everyday American has not. Let me put it to you that way, and it all has to do a lot with the African culture, which is Yoruba, the Yoruba culture, which is from Nigeria. And I like to invite you someday. Off the air, I can give you my phone and number, and we can talk before you even make a date. But I can actually show you, show you, so that you may, to all your listeners out there, say, you know what I've seen is is completely out of out of bound. It's something that you want to talk about paranormal. This is what this is what it really is all about.
+In any case, I'd like to, since you're heard all over the country, I'm somewhat of a spiritualist, and I've seen things that your typical everyday American has not. Let me put it to you that way, and it all has to do a lot with the African culture, which is Yoruba, the Yoruba culture, which is from Nigeria. And I like to invite you someday. Off the air, I can give you my phone and number, and we can talk before you even make a date. But I can actually show you, show you, so that you may, to all your listeners out there, say, you know what I've seen is is completely out of out of bound. It's something that you want to talk about paranormal. This is what this is what it really is all about.
 
 [01:17:14] Art Bell:  
 All right, thank you very much. Well, of course, we had Malachi Martin on and others, and I've got another Catholic lay priest who does exorcisms who would like to come on the air, and that is more evidence of the soul. There has to be something to possess, correct? But again, what grabbed me over the years with regard to even the myth surrounding this medical report was the actual physical, instantaneous loss of weight at death. Now, don't ask me how a soul can have weight because I don't have those answers. What I do have is an actual copy of this medical study. I'm telling you, get up on my website, read it, react, send me email, send me a fax. Let me give you my fax number. It's area code seven o two, seven two seven, eight four nine nine. Seven o two, seven two seven, eighty four ninety nine. Now this is old, and there are lots of good questions like why has there not been more recent research? Why do we have to go back to 1907? to find something we can lay our hands on regarding real medical research done at the moment of death. Is this kind of research now politically incorrect, out of bounds, scientifically immoral in some way? I don't know. Why could we publish things like this then, but not now? I don't know. Why was there so much interest in it then, and not now? I don't know. I don't have the answers to these questions. What I do have is the article. Thank goodness. Thank you, Dr. Fair. West of the Rockies, you're on the air. Hello. Hi,
@@ -983,7 +983,7 @@ Okay. And by the way, this is Ken in Yakima, Washington.
 Yes, Ken.
 
 [01:49:36] Caller 9 (Ken):  
-I love your show. It's better than it's better than watching TV.
+I love your show. It's better than watching TV.
 
 [01:49:41] Art Bell:  
 The ultimate compliment. All right, my friend. Thank you. I think it will be. If you want the newsletter, Art Bell After Dark, you can get it by calling one eight hundred nine one seven four two seven eight. And you know that's fact. Things that are that are published in the newsletter are things that come generally from the web page, and the reason for that is because the moment I get them, they go up on the web. publication obviously has a little bit of lag time, but of course then you get background you don't get otherwise. So to get the newsletter, it's one eight hundred nine one seven four two seven eight. East of the Rockies, you're on the air.
@@ -1079,13 +1079,13 @@ Hi. You know Einstein's a very famous equation.
 Yes.
 
 [01:54:25] Caller 12 (Danielle):  
-That's what happens when the soul
+That's what happens when the soul leaves the body.
 
 [01:54:28] Art Bell:  
-Leaves the body. Ah, you're going to have to speak up. I
+Ah, you're going to have to speak up.
 
 [01:54:29] Caller 12 (Danielle):  
-Said that's what happens when the soul leaves the body.
+I said that's what happens when the soul leaves the body.
 
 [01:54:33] Art Bell:  
 It is, eh?
