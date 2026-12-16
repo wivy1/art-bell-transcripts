@@ -248,13 +248,13 @@ It has cunning.
 Yeah, they have cunning. They hide.
 
 [00:23:41] Art Bell:  
-All right. I'm told by scientists that human DNA and ape DNA probably don't have more than a one percent difference or something like. Isn't that?
+All right. I'm told by scientists that human DNA and ape DNA probably don't have more than a 1% difference or something like that. Isn't that a little bit more?
 
 [00:23:55] Loren Coleman:  
-Yeah, it's ninety-seven percent chimpanzee.
+Yeah, it's 97% chimpanzee.
 
 [00:23:57] Art Bell:  
-Okay, so three percent then.
+Okay, so 3% then.
 
 [00:23:59] Loren Coleman:  
 Right. Right.
@@ -715,7 +715,7 @@ Yeah. So the pictures that are much more telling from Loch Ness show this huge, 
 Well, whatever it is, there is something there. I mean, they've done the soundings, they've seen these monstrous things moving under the lake at immense speeds.
 
 [00:50:55] Loren Coleman:  
-Well, it hasn't been publicized too much, but Nova is going to program come on in the near future, in which they went over there very skeptical. Nova, of course, you know, is known for first class science program. Yeah, it's a good science program, but it debunks a lot of-
+Well, it hasn't been publicized too much, but NOVA is going to have a program come on in the near future, in which they went over there very skeptical. Nova, of course, you know, is known for first class science program. Yeah, it's a good science program, but it debunks a lot of-
 
 [00:51:13] Art Bell:  
 Sure, sure it does.
@@ -999,7 +999,7 @@ Wow!
 No, hunting for this Bigfoot, and they also had the story from the point of view of the Bigfoot, and they portrayed them as a large, tall, bipedal creature, and who were coming into being able to communicate with each other through signs and certain sounds. They didn't have a spoken language, and they referred to each other as, oh, say for instance, big male with red hair. They used descriptive words to differentiate.
 
 [01:09:59] Art Bell:  
-Okay, listen here, we're almost out of time here, Tom. You know, do you have a question?
+Okay, listen here, we're almost out of time here at the top of the hour. Do you have a question?
 
 [01:10:02] Caller 4 (Kathy):  
 Yeah, I just wondered if he had heard that, and they had a tooth. Is there ever been anything like that that has been found?
@@ -1046,7 +1046,7 @@ All right, back now to Dr. Coleman, and I've got a fax here. It says, "Art, I am
 Well, I think that being Eastern Band Cherokee myself, I want to say that different First Nation peoples believe different things. So, as far as this individual, that may be true among his group of people, but some individuals in the West, some individual tribal groups, believe these are flesh and blood creatures. Others of them believes they're more of the ghost world. But the baseline is that through all of these, you find that there's large hairy creatures that some of the old folklore talks about as cannibals. Some of the new folklore talks about them as just killing livestock and leaving big footprints. So it really varies.
 
 [01:13:27] Art Bell:  
-All right, one more for you here. Art, in 1978, I had recently graduated from college, was living with my girlfriend in Cartersville, which is located in Northwest Georgia. One Friday evening, we were exploring some old logging roads in the hills north of Cartersville. At the end of one of the roads, a few hundred feet uphill, we were sitting on the hood of my girlfriend's vehicle, stargazing. Suddenly, something emitted an intelligent but primal-sounding scream, very nearly exactly like the one on the tape from Linda, and proceeded to then run through the brush, breaking tree limbs and logging debris as it moved down the hill directly toward our position. Now, look, I'm a trained geologist; she a biologist, but we were petrified with fear as the obviously bipedal creature careened down the hill. It was probably about a hundred feet away when we made good our escape back down the logging road in reverse. We never went up that hill again, even in daylight.
+All right, one more for you here. "Art, in 1978, I had recently graduated from college, was living with my girlfriend in Cartersville, which is located in Northwest Georgia. One Friday evening, we were exploring some old logging roads in the hills north of Cartersville. At the end of one of the roads, a few hundred feet uphill, we were sitting on the hood of my girlfriend's vehicle, stargazing. Suddenly, something emitted an intelligent but primal-sounding scream, very nearly exactly like the one on the tape from Linda, and proceeded to then run through the brush, breaking tree limbs and logging debris as it moved down the hill directly toward our position. Now, look, I'm a trained geologist; she a biologist, but we were petrified with fear as the obviously bipedal creature careened down the hill. It was probably about a hundred feet away when we made good our escape back down the logging road in reverse. We never went up that hill again, even in daylight."
 
 [01:14:31] Loren Coleman:  
 Yeah, it's a good case, and it's pretty typical. Here you have two scientists who aren't even willing to venture in and see if there's any traces or footprints. How are we going to find these creatures if geologists and biologists don't even want to? Are scared of them?
@@ -1136,7 +1136,7 @@ Hello, hi, hi. My name's Dr. Chansky from New Jersey. I was wondering on the sub
 Not really.
 
 [01:18:38] Caller 7 (Chansky):  
-Okay, he basically argues that evolution was a theory that was designed on a gross morphological level of characteristics, and it has not really been brought to the level of precision to be testable in terms of cells and molecules. And he thinks that this is one of the, you know, very important topics. He has no philosophical problem with the possibility of evolution, but I think there's another comment to be made in that regard, which was introduced by Gilbert Chesterton, whose essay was collected in Michael Martin Gardner's Great Essays in Science. In another essay, he pointed out that if you had two cars that were almost identical, like say the ninety-eight or ninety-nine percent similarity of DNA between us and the great apes, and if these one of these cars suddenly took off like an airplane, whereas the other one didn't, the similarity actually increases the mystery rather than explaining it away. And I think that you talked about, you know, maybe giant squid are rational. I think that you know that's the kind of level that things have to be looked at in terms of abstract thought. None of the great apes that have been taught sign language have ever, you know, started discussing the justice of their imprisonment with us.
+Okay, he basically argues that evolution was a theory that was designed on a gross morphological level of characteristics, and it has not really been brought to the level of precision to be testable in terms of cells and molecules. And he thinks that this is one of the, you know, very important topics. He has no philosophical problem with the possibility of evolution, but I think there's another comment to be made in that regard, which was introduced by Gilbert Chesterton, whose essay was collected in Martin Gardner's *Great Essays in Science*. In another essay, he pointed out that if you had two cars that were almost identical, like say the 98% or 99% similarity of DNA between us and the great apes, and if these one of these cars suddenly took off like an airplane, whereas the other one didn't, the similarity actually increases the mystery rather than explaining it away. And I think that you talked about, you know, maybe giant squid are rational. I think that you know that's the kind of level that things have to be looked at in terms of abstract thought. None of the great apes that have been taught sign language have ever, you know, started discussing the justice of their imprisonment with us.
 
 [01:20:21] Art Bell:  
 Well, that is a true statement. Although, Doctor, how much intelligence actually have we seen? I know that there has been a lot of sign language, and how far has it gone?
@@ -1274,7 +1274,13 @@ There it's off.
 Okay, where are you?
 
 [01:26:00] Caller 10 (Brian):  
-Sacramento, California. Listening to you on 650 KSTE. That's the way to do it. Name is Brian. Anyway, I was always wondering if Sasquatch or Bigfoot could not be a descendant of Neanderthal, and I'll listen to his thoughts on that off the air.
+Sacramento, California. Listening to you on 650 KSTE.
+
+[01:26:04] Art Bell:  
+That's the way to do it.
+
+[01:26:06] Caller 10 (Brian):  
+Name is Brian. Anyway, I was always wondering if Sasquatch or Bigfoot could not be a descendant of Neanderthal, and I'll listen to his thoughts on that off the air.
 
 [01:26:20] Art Bell:  
 All right,
@@ -1639,13 +1645,13 @@ Yes, you have two, right?
 No, I have about eight.
 
 [01:47:20] Art Bell:  
-You
+You have eight?
 
 [01:47:21] Loren Coleman:  
-Have about in that area, and I've got eight others in the human service area. But Mysterious America, Curious Encounters, Tom Slick and the Search for the Yeti. This book coming out in April of 1999 with Patrick Huyghe, a science writer from Omni. It doesn't have a title yet, but it's going to look at the international Bigfoot picture around the world.
+In that area, and then I've got eight others in the human service area. But Mysterious America, Curious Encounters, Tom Slick and the Search for the Yeti. This book coming out in April of 1999 with Patrick Huyghe, a science writer from Omni. It doesn't have a title yet, but it's going to look at the international Bigfoot picture around the world.
 
 [01:47:42] Art Bell:  
-Are these generally available? The ones that are already out are they in circulation now? Bookstores, I can.
+Are these generally available? The ones that are already out are they in circulation at bookstores?
 
 [01:47:49] Loren Coleman:  
 Well, Faber and Faber in Boston may have a few copies, but most of them are out of print and found in old bookstores or you know different places like that.
