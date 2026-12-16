@@ -164,10 +164,10 @@ Mm-hmm.
 Oh, that's heresy. CW is important; always has been important, and it will continue for a hundred years, it will continue to keep the riffraff out of ham radio. We must have CW. This no code business must go.
 
 [00:11:21] Wayne Green:  
-Right, and I'm all for having the riffraff in there. In other words-
+Right, and I'm all for having the riffraff in there.
 
 [00:11:27] Art Bell:  
-You want company.
+In other words, you want company.
 
 [00:11:28] Wayne Green:  
 I well, I feel that the security of our bands and amateurs are allocated billions and billions of dollars of frequencies, and the security lies in our using them, not having a few fellows down there sending messages by Morse code at you know ten or fifteen words a minute. That we should be communicating at five thousand words a minute with computers and modems that connect in by radio.
