@@ -35,91 +35,91 @@ Right, and it also leads to one of the most interesting contacts that I have had
 [00:07:31] Art Bell:  
 All right.
 
-[00:07:33] Mike Harris:  
+[00:07:33] Mike Harris (recording):  
 I heard this helicopter. It was way off to one side. I heard another helicopter, way, way, way far off to the other side. And then this thing flew over the house. It was almost clear. It was like it made no noise. I mean, I got- I jumped up and ran outside. It was gone already. But I definitely saw it. It, like, like, blocked the sky for a while. It went over. It was very big. It very low altitude. It made no noise.
 
-[00:07:57] Linda Moulton Howe:  
+[00:07:57] Linda Moulton Howe (recording):  
 Now, would you please explain to me what you meant by "it was clear"?
 
-[00:07:59] Mike Harris:  
+[00:07:59] Mike Harris (recording):  
 The closest thing I can come to it is, have you seen the movie Predator?
 
-[00:08:08] Linda Moulton Howe:  
+[00:08:08] Linda Moulton Howe (recording):  
 Yeah.
 
-[00:08:08] Mike Harris:  
+[00:08:08] Mike Harris (recording):  
 Have you seen how he turned on his electronic camouflage where he kind of blended in with stuff, but you can still kind of see outline?
 
-[00:08:14] Linda Moulton Howe:  
+[00:08:14] Linda Moulton Howe (recording):  
 Right.
 
-[00:08:15] Mike Harris:  
+[00:08:15] Mike Harris (recording):  
 But the closest I can come to describing what I saw, it was something like that.
 
-[00:08:19] Linda Moulton Howe:  
+[00:08:19] Linda Moulton Howe (recording):  
 And the size of it, as big as a very large aircraft? Meaning, like a 747?
 
-[00:08:26] Mike Harris:  
+[00:08:26] Mike Harris (recording):  
 Oh yeah, yeah. Two or three hundred feet in diameter. Maybe not quite that big, maybe 150 feet, something like that, because it was- it was so low, right over the trees. So I'm sitting at the kitchen table, right next to the door, looking out at the trees, but right over the trees. And I tell you, I got scared for a second. I thought- I thought it was like a shadow, and something was going to crash on something. So I ran outside, but I know I'm running all this low altitude military stuff. So the helicopter was way off to the side. I could hear it, but I never did see it. That was below the tree line. But definitely went over. Definitely went over. Yeah, we saw it.
 
-[00:09:03] Linda Moulton Howe:  
+[00:09:03] Linda Moulton Howe (recording):  
 Okay, now when you looked out the window and you said it was- you had fear and it was like a shadow going over, do you mean that it cast a shadow on the ground and that's why you knew there was something there even if you couldn't see it?
 
-[00:09:16] Mike Harris:  
+[00:09:16] Mike Harris (recording):  
 It was kind of like a shadow. It's just like a piece of the sky got- got kind of dark. And, but you could still- it was still daylight colored, but it was like a patch of darker daylight. Can you imagine that? It's like a patch of darker daylight, maybe.
 
-[00:09:30] Linda Moulton Howe:  
+[00:09:30] Linda Moulton Howe (recording):  
 And in that patch of darker daylight, was it all blue like the sky, or was it other?
 
-[00:09:40] Mike Harris:  
+[00:09:40] Mike Harris (recording):  
 It was blue like the sky, but slightly darker.
 
-[00:09:41] Linda Moulton Howe:  
+[00:09:41] Linda Moulton Howe (recording):  
 Okay,
 
-[00:09:42] Mike Harris:  
+[00:09:42] Mike Harris (recording):  
 It stationary. I don't think you would have noticed it too much.
 
-[00:09:47] Linda Moulton Howe:  
+[00:09:47] Linda Moulton Howe (recording):  
 Okay. So this blue was moving against the blue sky. And what was the shape of this darker blue?
 
-[00:09:54] Mike Harris:  
+[00:09:54] Mike Harris (recording):  
 I couldn't see the entire thing. I could. I could see it. It was not uniform, and I didn't really see it very long. But it- it- it went from like the back of my head, back over the other side of the house, and it came over. So I'm looking at kind of an oblique angle up up through the trees at it. And when it- when it went by, it rocked the clouds. The clouds appeared again. But it was broad daylight. You know, the sun was out, and if it would have been a metallic thing, normal metallic, whatever. I mean, we get blimps come around for the sporting events here in town and stuff like that. I used to see those, the Fuji blimp and the Goodyear and all that. The Shamu the whale blimp. It wasn't that.
 
-[00:10:38] Linda Moulton Howe:  
+[00:10:38] Linda Moulton Howe (recording):  
 Was this oval, though?
 
-[00:10:40] Mike Harris:  
+[00:10:40] Mike Harris (recording):  
 Um, I can't- I really couldn't testify to that.
 
-[00:10:42] Linda Moulton Howe:  
+[00:10:42] Linda Moulton Howe (recording):  
 Okay.
 
-[00:10:43] Mike Harris:  
+[00:10:43] Mike Harris (recording):  
 I can't.
 
-[00:10:43] Linda Moulton Howe:  
+[00:10:43] Linda Moulton Howe (recording):  
 It was a block of- it was a block of moving blue color that was darker than the sky.
 
-[00:10:49] Mike Harris:  
+[00:10:49] Mike Harris (recording):  
 So close to it, I couldn't see the edges, the outside edges to left or right.
 
-[00:10:52] Linda Moulton Howe:  
+[00:10:52] Linda Moulton Howe (recording):  
 Okay, now when it went- when it went in front of the clouds, do you mean that the clouds literally were behind a blue object?
 
-[00:11:01] Mike Harris:  
+[00:11:01] Mike Harris (recording):  
 Yes. Yes.
 
-[00:11:06] Linda Moulton Howe:  
+[00:11:06] Linda Moulton Howe (recording):  
 And the military, the military aerial craft that were in the sky were what again?
 
-[00:11:14] Mike Harris:  
+[00:11:14] Mike Harris (recording):  
 There were some helicopters and some C-130s.
 
-[00:11:18] Linda Moulton Howe:  
+[00:11:18] Linda Moulton Howe (recording):  
 Did they seem to be in an offensive or defensive position in or around this blue moving object?
 
-[00:11:24] Mike Harris:  
+[00:11:24] Mike Harris (recording):  
 The helicopters were like escorting both sides of it. The helicopters were definitely escorting. That's- well, they were- well, put this way. They were parallel course, parallel speed.
 
 [00:11:38] Linda Moulton Howe:  
