@@ -1162,10 +1162,10 @@ Amelia. How you doing?
 Hi, Daniel.
 
 [02:10:06] Caller 11 (Daniel):  
-I got kind of a weird problem, I guess. I've got one of these automatic cat box cleaners, and they
+I got kind of a weird problem, I guess. I've got one of these automatic cat box cleaners, and-
 
 [02:10:16] Amelia Kinkade:  
-Don't like those very much.
+They don't like those very much.
 
 [02:10:17] Art Bell:  
 They hate them. Oh my God, they hate them.
