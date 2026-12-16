@@ -1666,7 +1666,10 @@ You understand what you understand though what I'm saying that baby is obviously
 Yeah, it's really freaky. We had similar type things with our daughter. I don't have I, you know, I never really looked through pictures of her.
 
 [01:50:55] Art Bell:  
-Well, then it's obvious what she was seeing. Is she was seeing something?
+Well, then it's obvious what she was seeing, isn't it?
+
+[01:50:57] Caller 24 (Marie):  
+She was seeing something.
 
 [01:50:58] Caller 24 (Marie):  
 And when she was about two, we'd watch the movie FairyTale. We have an older daughter, and we watched it. And she saw the fairies. And after she saw that movie, when she'd look up and look around and watch things moving around, she'd say fairies, fairies, and she pointed the fairies. And she was sure she could see fairies. And we just say, oh, neat, neat. And she just kind of. It was just very unusual. Children. Yeah, children are very. Yeah,
