@@ -599,13 +599,13 @@ Two things came to mind. One, last night during one of your breaks, I don't know
 Yes, I believe that's an ARRL PSA, and I run it on KNYE here in Pahrump, Nevada. Oh, again, sir, it's a matter of trying to describe something that's almost indescribable-the magic that you experience when you transmit through the air. It's just magic.
 
 [00:34:17] Caller 10 (Larry):  
-Well, there is another way to do that, and that is this. And looking back, what gets young people interested is if a writer was to put it into a mainline teenage action movie or an episodic television show, then teens tend to want to emulate that, and the one and the ones that are really interested will start researching it. They'll go to the ARRL website, and I think you'd see probably thousands of new licenses being issued just for what
+Well, there is another way to do that, and that is this. And looking back, what gets young people interested is if a writer was to put it into a mainline teenage action movie or an episodic television show, then teens tend to want to emulate that, and the one and the ones that are really interested will start researching it. They'll go to the ARRL website, and I think you'd see probably thousands of new licenses being issued just for
 
 [00:34:44] Art Bell:  
-A really good idea. You have hit on a good one. The the tube goes everywhere and is paid attention to by young people. What a really good idea! If a writer
+What a really good idea. You have hit on a good one. The the tube goes everywhere and is paid attention to by young people. What a really good idea!
 
 [00:34:56] Caller 10 (Larry):  
-Is listening of a episodic TV series or an action movie, it's an angle that you usually don't see. It was in a, I think, in a ' 60s movie where a kid was, cripple kid was stuck in a building that all the electric and the phones were cut off, and the only way he got out was, I think, by CB. But it wouldn't take much of a stretch of imagination for someone to write in a very good ham part, especially in a disaster type movie where everything else is down and all you've got the car battery and a radio and like the guy says a wire in a tree.
+If a writer is listening of a episodic TV series or an action movie, it's an angle that you usually don't see. It was in a, I think, in a ' 60s movie where a kid was, cripple kid was stuck in a building that all the electric and the phones were cut off, and the only way he got out was, I think, by CB. But it wouldn't take much of a stretch of imagination for someone to write in a very good ham part, especially in a disaster type movie where everything else is down and all you've got the car battery and a radio and like the guy says a wire in a tree.
 
 [00:35:24] Art Bell:  
 Well, it's been used, of course, in many movies like, well, Gee Whiz, Frequency was a movie in which ham radio was portrayed. Contact, remember Jodie Foster, portrayed there and in many others. But and in many end of the world movies, you know, this is Lawrence Kansas calling. Right. But you're right. We need we we need a good TV, very popular TV series to actually show it in action, and that that sure would move mountains. Very good idea, sir.
