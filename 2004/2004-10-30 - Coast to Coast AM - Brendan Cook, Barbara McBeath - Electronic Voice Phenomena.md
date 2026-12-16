@@ -1962,7 +1962,7 @@ Yeah. More, much more frequently than we would like. A lot.
 [02:14:01] Art Bell:  
 Here it is, folks.
 
-[02:14:03] Unknown Speaker 1:  
+[02:14:03] Rawlins prison field recording:  
 We know that there was a dungeon. Have you guys ever read that diary, The Sweet Smell of Sagebrush? No. The Sweet Smell of Sagebrush is Stanley Hudson, who's here four different times, and he talks about the dungeon, so we know that there was a dungeon. He was an inmate. Yeah. Okay. Four times. Four different times. And he talks about the dungeon, so we know that. Four different times. And he talks about the dungeon.
 
 [02:14:28] Art Bell:  
@@ -1980,8 +1980,8 @@ A book. It was a book. It was actually a diary of one of the inmates, and as you
 [02:15:02] Art Bell:  
 Boy, you really brought it on tonight. Here it is again.
 
-[02:15:05] Unknown Speaker 1:  
-We know that there was a dungeon. Have you guys ever read that diary we sell, Sweet Small Sagebrush? No. Oh, Sweet Small Sagebrush is Stanley Hudson. We hear four different times, and he talks about the dungeon. So we know that there was a dungeon. He was an inmate. Yeah. Okay. Four times. Four different times, and he talks about the dungeon. So we know that. Four different times, and he talks about the dungeon. So we know that.
+[02:15:05] Rawlins prison field recording:  
+We know that there was a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush? No. Oh, Sweet Smell of Sagebrush is Stanley Hudson. We hear four different times, and he talks about the dungeon. So we know that there was a dungeon. He was an inmate. Yeah. Okay. Four times. Four different times, and he talks about the dungeon. So we know that. Four different times, and he talks about the dungeon. So we know that.
 
 [02:15:32] Art Bell:  
 I had, you know, I just had to turn my mic off. That, that, otherwise I can't resist saying something. That was horrible. Yeah. That was horrible.
@@ -2487,14 +2487,14 @@ All right. Now this one. This was at a business in Evanston, Wyoming, and the em
 [02:45:48] Art Bell:  
 All right, I think most people are familiar with that. Here you go.
 
-[02:45:50] Unknown Speaker 1:  
-Well, you don't really need me to say that, do you? Or do you want me to say?
+[02:45:50] Business manager (recording):  
+Well, you don't really need me to stay, though, do you? Or do you want me to stay?
 
 [02:46:02] Art Bell:  
 Please stay here. It's a child's voice again. Obviously, a little more indistinct, a little harder to decipher. But I do think that's what's said.
 
-[02:46:13] Unknown Speaker 1:  
-Well, you don't really need me to say that, do you? Or do you want me to say?
+[02:46:13] Business manager (recording):  
+Well, you don't really need me to stay, though, do you? Or do you want me to stay?
 
 [02:46:24] Art Bell:  
 Please stay here. That's what it sounds like. A plea from a child. Brendan. You carry something to detect the strength of electromagnetic fields, right?
