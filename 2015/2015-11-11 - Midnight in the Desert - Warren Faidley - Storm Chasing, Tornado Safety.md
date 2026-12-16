@@ -154,7 +154,7 @@ Over the weekend, a number of listeners wrote in to let us know about an event t
 My favorite by a mile. Welcome everybody. I've got a storm chaser. The storm chaser, actually, the original storm chaser, the best storm chaser, still the best storm chaser. Warren Faidley is my guest, and we're talking weather. And I'm sure you've seen this last tornado season. Things have changed a lot since Warren started chasing, and I was chasing way back when they've really changed a lot, and we're going to talk some about that. But let's get this Cantore thing out of the way. So do you have a bone to pick with Cantore?
 
 [00:28:40] Warren Faidley:  
-Well, not really. You know, I have a love hate relationship with the Weather Channel. You know, I very grateful they published my book. You know, Storm Chaser back in the Twister days Was it '95, around then?
+Well, not really. You know, I have a love hate relationship with the Weather Channel. You know, I very grateful they published my book. You know, *Storm Chaser*, back in the *Twister* days. Was it '95, around then?
 
 [00:28:53] Art Bell:  
 Right.
