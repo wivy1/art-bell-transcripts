@@ -122,7 +122,7 @@ No, no, you're just a different person from him. You're there's you're not sort 
 I can hear the southern accent in you. No question about it.
 
 [00:11:08] Caller 1 (Robert):  
-Yes, but no, I'm basically retired. My job was to go out to different dimensions and sort of scout them out and see, you sound basically how they different.
+Yes, but no, I'm basically retired. My job was to go out to different dimensions and sort of scout them out and see basically how they different.
 
 [00:11:18] Art Bell:  
 You sound a little young to be retired. Of course, who am I to talk?
