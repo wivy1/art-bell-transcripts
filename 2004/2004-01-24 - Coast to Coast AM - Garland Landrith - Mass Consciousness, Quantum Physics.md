@@ -1878,7 +1878,7 @@ Right.
 Talk about. Have you considered that?
 
 [02:00:10] Garland Landrith:  
-Well, that's a. I think that would be another whole topic. But you know, I think there's some truth to it. I don't think I think consciousness is everywhere. I think the universe is consciousness, and like I was saying with this analogy of the ocean, and we're just like little waves on the ocean. But I think the same way it goes with quantum field theory. The ocean in this sense is the quantum field, and then what we see is those individual waves. We don't see the ocean, but the inner. But there's that. There is a interaction between the you know between the mind and also, with in other words, there's very similar parallels between these two analogies.
+Well, that's a. I think that would be another whole topic. But you know, I think there's some truth to it. I think consciousness is everywhere. I think the universe is consciousness, and like I was saying with this analogy of the ocean, and we're just like little waves on the ocean. But I think the same way it goes with quantum field theory. The ocean in this sense is the quantum field, and then what we see is those individual waves. We don't see the ocean, but the inner. But there's that. There is a interaction between the you know between the mind and also, with in other words, there's very similar parallels between these two analogies.
 
 [02:00:49] Art Bell:  
 Okay, take the Washington experiment that you talked about. There were thousands involved in the experiment, correct? So that that would clearly indicate that somebody believes that the power of many minds with directed intent would be more powerful than a single mind.
