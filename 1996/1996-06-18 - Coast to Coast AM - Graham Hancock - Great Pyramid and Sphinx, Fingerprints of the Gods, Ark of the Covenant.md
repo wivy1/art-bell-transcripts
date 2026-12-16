@@ -148,10 +148,16 @@ All right, hold that thought, Graham. We'll come right back to it. Graham Hancoc
 From somewhere out there, this is Coast to Coast AM on the Premiere Radio Networks.
 
 [00:19:55] Art Bell:  
-From Chicago, Graham Hancock. Graham, where were we? We were in the three stars of Orion's Belt.
+From Chicago, Graham Hancock. Graham, where were we?
 
-[00:20:02] Graham Hancock:  
-Yes, we were. We were talking about the majestic plan that is transcribed on the ground of the Giza Plateau in Egypt. The plan that Egyptologists, the self-appointed academic interpreters of this site have never noticed, and still, to this day, regard as a coincidence if they even accept that it exists at all. To explain this plan, let me first of all preface it with a remark about a huge piece of architecture in the United States. I don't know whether I correctly refer to it as the Boulder Dam or the Hoover Dam.
+[00:19:59] Graham Hancock:  
+We were in the three stars of Orion's Belt.
+
+[00:20:02] Art Bell:  
+Yes, we were.
+
+[00:20:03] Graham Hancock:  
+We were talking about the majestic plan that is transcribed on the ground of the Giza Plateau in Egypt. The plan that Egyptologists, the self-appointed academic interpreters of this site have never noticed, and still, to this day, regard as a coincidence if they even accept that it exists at all. To explain this plan, let me first of all preface it with a remark about a huge piece of architecture in the United States. I don't know whether I correctly refer to it as the Boulder Dam or the Hoover Dam.
 
 [00:20:35] Art Bell:  
 Well, Boulder Dam, I think.
