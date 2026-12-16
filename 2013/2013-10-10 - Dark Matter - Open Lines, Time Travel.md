@@ -960,7 +960,7 @@ I'm crazy, but I'm not stupid.
 No deal, huh?
 
 [01:09:03] Caller 19 (John):  
-But no, no, nope. I'll, I'll, I'll do a lot of things, but I won't sell mine or anyone else's soul. In fact, I'm the guy that, that if the guy can have a box with a button on it and he push the button, you became a millionaire. But then someone else in the world died. Died. That's right. I would not. I would do that. Not on a hot bet. Nope. Okay. Absolutely not. But then again, you know, know, nice guys don't get the airplane finished.
+But no, no, nope. I'll do a lot of things, but I won't sell mine or anyone else's soul. In fact, I'm the guy that, that if the guy can have a box with a button on it and he push the button, you became a millionaire. But then someone else in the world died. Died. That's right. I would not. I would do that. Not on a hot bet. Nope. Okay. Absolutely not. But then again, you know, know, nice guys don't get the airplane finished.
 
 [01:09:47] Art Bell:  
 That's right. Look, a lot of people would say, you know, I I really don't believe in all of that anyway. Sure, I'll sign here. You go.
