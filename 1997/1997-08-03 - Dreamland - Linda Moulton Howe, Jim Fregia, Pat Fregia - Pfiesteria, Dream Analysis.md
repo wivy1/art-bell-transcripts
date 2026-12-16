@@ -1031,7 +1031,7 @@ All right, here comes a hard one for you guys. You ready? Dreams are just garbag
 Each his own, after his opinion.
 
 [02:11:09] Art Bell:  
-Yes, indeed. That is Dan in Quincy, Illinois. All right, off we go west to the Rockies. You're on the air with the Dream Team. Hello.
+Yes, indeed. That is Dan in Quincy, Illinois. All right, off we go west of the Rockies. You're on the air with the Dream Team. Hello.
 
 [02:11:18] Caller 5:  
 Hello.
