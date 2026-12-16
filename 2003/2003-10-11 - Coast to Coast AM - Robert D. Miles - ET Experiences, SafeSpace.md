@@ -747,7 +747,7 @@ And but again, there was that tingling sensation that absolutely is it's like no
 Okay, and then.
 
 [01:06:49] Robert D. Miles:  
-And then she said, you know, she had told me she wanted me to come to a briefing, and I said okay. And she said, what I want you to do is, I want you to go first to New York City.
+And then she said, you know, she had told me she wanted me to come to a briefing, and I said, "Okay." And she said, "What I want you to do is, I want you to go first to New York City."
 
 [01:07:00] Art Bell:  
 New York City. Now, now, bearing in mind you're in Hawaii, right?
