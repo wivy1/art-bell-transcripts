@@ -796,13 +796,13 @@ Is the only thing that can cure it. Love is the only protection we have.
 You mentioned there were priests who do not believe that people are possessed.
 
 [01:45:45] Malachi Martin:  
-That's right. That's right. Do
+That's right.
 
 [01:45:46] Art Bell:  
-They carry that belief because of fear? Do you think, for the most part, or
+That's right. Do they carry that belief because of fear, do you think, for the most part, or...
 
 [01:45:54] Malachi Martin:  
-No? The cases I have known are priests whose faith has been diminished. See, faith is not a quantum like a bank balance or something in your pocket or clothes you wear. It's a dimension of soul, and that dimension can be great or less, greater or lesser, and it can be diminished by infidelities, by sin, by faithlessness, by carelessness. It can be increased by virtue. It can be increased by good actions. It can be increased by the grace of God, But it's usually because of the lack of faith, faith, when they they think that there's no such thing as evil really. That it's okay, do what you like, just don't frighten the horses and stuff. You know the idea. And but there are iron laws, though. God has laws, and He doesn't allow them by violation. You can violate them, but you're going to pay the price. And one of the prices is that you slowly but surely edge towards that region of human existence where the demons are dominant, and they will satisfy you. They'll give you a good life, but you end up their prisoner. Their prisoner.
+No. The cases I have known are priests whose faith has been diminished. See, faith is not a quantum like a bank balance or something in your pocket or clothes you wear. It's a dimension of soul, and that dimension can be great or less, greater or lesser, and it can be diminished by infidelities, by sin, by faithlessness, by carelessness. It can be increased by virtue. It can be increased by good actions. It can be increased by the grace of God, But it's usually because of the lack of faith, faith, when they they think that there's no such thing as evil really. That it's okay, do what you like, just don't frighten the horses and stuff. You know the idea. And but there are iron laws, though. God has laws, and He doesn't allow them by violation. You can violate them, but you're going to pay the price. And one of the prices is that you slowly but surely edge towards that region of human existence where the demons are dominant, and they will satisfy you. They'll give you a good life, but you end up their prisoner. Their prisoner.
 
 [01:47:10] Art Bell:  
 Is there ever a case where the person is possessed?
