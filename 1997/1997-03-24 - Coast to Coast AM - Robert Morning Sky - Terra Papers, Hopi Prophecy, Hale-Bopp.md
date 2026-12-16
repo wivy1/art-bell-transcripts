@@ -968,7 +968,13 @@ I know.
 I think if you go out in the desert, if you leave the city, go out and take a look at it, it is such a humbling experience.
 
 [01:59:21] Art Bell:  
-Exactly, it's worth. It really is worth doing, folks. Robert, we got a break here. Can you do one more hour? Oh yes, sir. Thank you. I'm just enjoying myself. Thank you very much for the opportunity. Robert Morning Sky will be right back. I'm Art Bell, and you're listening to the Independent CBC Radio Network. Sorry, I can't resist that. We'll be right back.
+Exactly, it's worth. It really is worth doing, folks. Robert, we got a break here. Can you do one more hour?
+
+[01:59:26] Robert Morning Sky:  
+Oh yes, sir. Thank you. I'm just enjoying myself. Thank you very much for the opportunity.
+
+[01:59:30] Art Bell:  
+Robert Morning Sky will be right back. I'm Art Bell, and you're listening to the Independent CBC Radio Network. Sorry, I can't resist that. We'll be right back.
 
 [01:59:59] Unknown Speaker 2:  
 Call
