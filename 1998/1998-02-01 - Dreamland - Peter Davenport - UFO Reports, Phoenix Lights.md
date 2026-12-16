@@ -541,25 +541,25 @@ We've got some beauts tonight. You're right. And let me say, while you're receiv
 [01:09:43] Art Bell:  
 Okay.
 
-[01:09:44] Peter Davenport:  
+[01:09:44] Peter Davenport (recording):  
 What'd you see?
 
 [01:09:45] Commuter Pilot (recording):  
 Well, we were between layers of clouds. There was a layer at about 3,500 feet, which pops and put any lights from any city. We went through Cleveland and Detroit. You couldn't see anything. We were in the clear at 16,000 feet. There was another layer, I'd say, about 20,000 feet above us. You couldn't see the moon. So we were definitely. You couldn't see any light. Nothing else. I'd say now Cleveland would have this better than I would. I'd reckon we were about ninety miles out of Saginaw, Michigan, and out of nowhere, it just appeared this big, bright white light right in front of us.
 
-[01:10:35] Peter Davenport:  
+[01:10:35] Peter Davenport (recording):  
 Uh huh.
 
 [01:10:35] Commuter Pilot (recording):  
 And you know, I was concerned that it was going to hit us. You know, I just figured it was another airplane, and we just all of a sudden turned its lights, and there it was. It was airborne because we asked for lower because I mean, this was at the same altitude as we were, so I wanted to get lower. So we started to go lower.
 
-[01:10:56] Peter Davenport:  
+[01:10:56] Peter Davenport (recording):  
 Uh huh.
 
 [01:10:57] Commuter Pilot (recording):  
 I descended through 9,500 feet, and I was looking at it, and it was above us. Cleveland was trying to get an altitude and location report, and I said, I believe something on the tape said I said it was about 10,000 feet, and I said I will guarantee you it is airborne.
 
-[01:11:13] Peter Davenport:  
+[01:11:13] Peter Davenport (recording):  
 Mm hmm.
 
 [01:11:14] Commuter Pilot (recording):  
@@ -661,7 +661,7 @@ All right.
 [01:21:43] Seattle Witness (recording):  
 Okay, sure. I was on my roof with my telescope, looking at the moon, and I was just gazing up in the sky. And there was an airplane that was kind of crossing the moon, and of course I was just staring at it. And right across where the airplane was flying, of course the airplane was at a higher altitude than this object. And I'm staring in the sky, and it was this huge-looking, almost boomerang-looking shaped object with about I would say 50 to 70 lights.
 
-[01:22:14] Peter Davenport:  
+[01:22:14] Peter Davenport (recording):  
 Uh-huh.
 
 [01:22:14] Seattle Witness (recording):  
