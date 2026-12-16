@@ -749,13 +749,7 @@ That's the key. That's the key question. Because Malachi was one of the individu
 It seems to me that the very existence. I mean, Malachi was a very, very conservative Catholic.
 
 [01:03:37] William Birnes:  
-Yes,
-
-[01:03:38] Art Bell:  
-But he was a
-
-[01:03:39] William Birnes:  
-Catholic who was let out of his regular orders by Pope.
+Yes, but he was a Catholic who was let out of his regular orders by the Pope.
 
 [01:03:42] Art Bell:  
 Yes, I know.
