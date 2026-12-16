@@ -1255,7 +1255,7 @@ Right, wait a minute. I'm
 Kind of running around.
 
 [01:08:15] Art Bell:  
-Name the company. Okay, sorry, I took that out. But you were coerced. You said by some agents of a company,
+Don't name the company. Okay, sorry, I took that out. But you were coerced. You said by some agents of a company,
 
 [01:08:27] John Hutchison:  
 Canadian Security Intelligence. Coerced, coerced. How? That they wanted me to work with them. That they paid me three hundred dollars. This is stepping back a couple of years prior to the stealing of the lab.
