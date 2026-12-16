@@ -287,10 +287,10 @@ Well, the biggest it's we're in trouble too. Part of it is the fact that the wil
 How much territory does a wolf in the wild generally claim as its own?
 
 [00:24:12] Teresa Martino:  
-About seventy square miles.
+About 70 square miles.
 
 [00:24:14] Art Bell:  
-Wow. A lot of land. One wolf, seventy square miles.
+Wow. A lot of land. One wolf, 70 square miles.
 
 [00:24:17] Teresa Martino:  
 Yeah, small family.
@@ -572,7 +572,7 @@ A year.
 I really started taking her out around four months. She was already hunting rodents around the cabin and in the woods by my house. But you know, obviously she couldn't go back on the island, and so then I started taking her out at four months.
 
 [00:44:56] Art Bell:  
-And when did the final moments would Mackenzie come. In other words, that moment when Mackenzie left you.
+And when did the final moments with Mackenzie come? In other words, that moment when Mackenzie left you.
 
 [00:45:06] Teresa Martino:  
 Well, you have to read the book. No. Anyway, she. What happened is I never knew exactly when she would go back. You know, I had to keep trying to take her out and take her out. And the final release, I had kind of an idea when it would be, and I wanted it to be in the spring when the young animals are born because they're much easier to catch.
@@ -701,7 +701,7 @@ Yes, it has. And going fast, you know, the animals-they live a slower, more pure
 How big is your island?
 
 [00:54:24] Teresa Martino:  
-It takes about oh fifteen twenty minutes to drive the length, and maybe ten twelve minutes to drive the width.
+It takes about, oh, 15, 20 minutes to drive the length, and maybe 10, 12 minutes to drive the width.
 
 [00:54:30] Art Bell:  
 Mm-hmm.
@@ -1151,7 +1151,7 @@ Okay. Well, let me set the stage here. Sure. There are a couple of announcements
 Yes. Oh yes.
 
 [01:23:52] Richard C. Hoagland:  
-Tonight, 36 hours after the midcourse correction, the last midcourse correction of this little spacecraft, a few million miles away from Mars, many many millions of miles from Earth, NASA finally on its websites all over the world got around to posting the results of this midcourse burn yesterday morning, and the time lag is curious because all they've done on the website is to say we've done it, and they list the instantaneous in essence tracking data, which indicates that their maneuver was within four percent in one direction and one percent in another, and that data would have been achieved literally within an hour or so after the burn was made and the spacecraft turned around and recontacted the Earth. So, the gap of 36 hours in putting this on the website is very very curious. Now, in part, this could be explained by everyone being diverted by the mere accident and you know drama going on upstairs. Sure. But even so, we're talking about a dedicated group of engineers who are working Pathfinder as their job, and I am you know a little bit baffled as to the reason for the gap. If things progress as advertised now, they are claiming and they actually have the map up on the website showing the target coordinate at 19.5 degrees and the center of the new ellipse from the tracking data of their last midcourse at 19.45 degrees, and they say they are on course to a morning landing at about 10 o'clock Pacific time on Mars on July 4th. Now, as you know, last week I very strongly indicated that we don't think that's going to happen.
+Only tonight, 36 hours after the midcourse correction, the last midcourse correction of this little spacecraft, a few million miles away from Mars, many many millions of miles from Earth, NASA finally on its websites all over the world got around to posting the results of this midcourse burn yesterday morning, and the time lag is curious because all they've done on the website is to say we've done it, and they list the instantaneous in essence tracking data, which indicates that their maneuver was within 4% in one direction and 1% in another, and that data would have been achieved literally within an hour or so after the burn was made and the spacecraft turned around and recontacted the Earth. So, the gap of 36 hours in putting this on the website is very very curious. Now, in part, this could be explained by everyone being diverted by the mere accident and you know drama going on upstairs. Sure. But even so, we're talking about a dedicated group of engineers who are working Pathfinder as their job, and I am you know a little bit baffled as to the reason for the gap. If things progress as advertised now, they are claiming and they actually have the map up on the website showing the target coordinate at 19.5 degrees and the center of the new ellipse from the tracking data of their last midcourse at 19.45 degrees, and they say they are on course to a morning landing at about 10 o'clock Pacific time on Mars on July 4th. Now, as you know, last week I very strongly indicated that we don't think that's going to happen.
 
 [01:25:52] Art Bell:  
 Right.
