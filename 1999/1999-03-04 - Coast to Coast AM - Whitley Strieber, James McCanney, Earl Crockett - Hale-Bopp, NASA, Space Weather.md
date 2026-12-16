@@ -1349,7 +1349,10 @@ You will find out on "There Was a Companion."
 Why can't I find it here, Earl? Do we know? I mean, say it.
 
 [01:02:33] Whitley Strieber:  
-Say it. I mean, it's on your website, so say it. What's the problem?
+Say it. I mean, it's on your website, so say it.
+
+[01:02:35] Art Bell:  
+What's the problem?
 
 [01:02:37] Earl Crockett:  
 Well, you know, I'm-
