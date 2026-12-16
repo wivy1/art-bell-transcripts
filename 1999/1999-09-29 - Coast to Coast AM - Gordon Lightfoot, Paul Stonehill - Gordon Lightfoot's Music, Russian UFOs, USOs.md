@@ -473,7 +473,13 @@ She did a wonderful job on If You Could Read My Mind. Just a real fine job.
 A lot of respect for her. She's a she's an amazing person. She's a big perfectionist, isn't she?
 
 [00:34:51] Gordon Lightfoot:  
-Well, there again, I did not get the opportunity to meet with her. I got to meet with some of the other artists. I got to meet with Mr. Sinatra at one point. He did, but what happened? He did. If You Could Read My Mind, he threw it on the floor. He threw the music on the floor and he said, I can't sing this.
+Well, there again, I did not get the opportunity to meet with her. I got to meet with some of the other artists. I got to meet with Mr. Sinatra at one point. He did, but what happened? He did. If You Could Read My Mind, he threw it on the floor.
+
+[00:35:06] Art Bell:  
+He threw it?
+
+[00:35:07] Gordon Lightfoot:  
+He threw the music on the floor and he said, I can't sing this.
 
 [00:35:10] Art Bell:  
 Really?
