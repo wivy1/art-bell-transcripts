@@ -702,7 +702,7 @@ And then she stopped and folded her hands thoughtfully. And later, a few weeks a
 Well, if something like that wouldn't change your life forevermore, I cannot think of anything that would.
 
 [01:40:12] John Hogue:  
-Well, and what I try to do in applying it to this book is that taking the personal experience to the impersonal, to the collective. If, if, if the prophets are indicating that all humanity is going to have a brush with sudden death in the coming decades on a collective level, a global level, hopefully we can use that as the same shocks who changed the way we live.
+Well, and what I try to do in applying it to this book is that taking the personal experience to the impersonal, to the collective. If, if, if the prophets are indicating that all humanity is going to have a brush with sudden death in the coming decades on a collective level, a global level, hopefully we can use that as the same shock to change the way we live.
 
 [01:40:37] Art Bell:  
 Maybe it will take that, and one can only wonder about the form it will take. Look, I've got several several questions, so we've got to try to run through them quickly and then get the lines open at the top of the hour. Right. All right.
