@@ -485,7 +485,7 @@ Not many.
 That's right.
 
 [00:55:51] Larry Dossey:  
-Because I think that we have stigmatized this art, and we we said that you know this is a silly, irrational way to run your life. And look at the downside for the patient. In those fifth parents, in every case, they were ridiculed by their physician. So, you know, the survey showed that 75 percent of patients who merely use alternative therapies refuse to tell their patients they're doing so because they want to be hassled.
+Because I think that we have stigmatized this art, and we we said that you know this is a silly, irrational way to run your life. And look at the downside for the patient. In those fifth parents, in every case, they were ridiculed by their physician. So, you know, the survey showed that 75% of patients who merely use alternative therapies refuse to tell their patients they're doing so because they don't want to be hassled.
 
 [00:56:21] Art Bell:  
 Wow!
