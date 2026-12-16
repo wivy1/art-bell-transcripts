@@ -1868,10 +1868,10 @@ But you got to wonder about it from time to time.
 No, I had that gift. I had that gift bestowed. I've figured out how to.
 
 [02:24:14] Art Bell:  
-Sounds to me like you're rationalizing. You know, it could have been the deal went through, and you know, it's well.
+Sounds to me like you're rationalizing. You know, it could have been the deal went through, and you know, it's...
 
 [02:24:20] Caller 23 (Karen):  
-I totally went over. No, I had Christ in my heart. I know I still have Christ in my heart because I cannot lie and things like that. I kept true to God in all ways, and in the name of Jesus Christ, of course.
+Well, I totally went over. No, I had Christ in my heart. I know I still have Christ in my heart because I cannot lie and things like that. I kept true to God in all ways, and in the name of Jesus Christ, of course.
 
 [02:24:38] Art Bell:  
 Okay, Karen. Okay. All right. Well, so you got it back. All right. Thank you very much. Appreciate the call. Going now west of the Rockies to yet another soul peddler, I believe. Hello,
