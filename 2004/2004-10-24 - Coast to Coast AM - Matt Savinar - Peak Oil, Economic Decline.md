@@ -1853,16 +1853,13 @@ Hello, that's you, Matt.
 Yeah. Why it hasn't gone up more than it has? That I don't know why it hasn't gone up more. But you know, it's sort of like the like I was saying earlier. Our anything with our economy is sort of like the turning around the Titanic. You know, there's a certain amount of momentum. So even if the engine shut down today, the ship's going to still keep on going. There's somewhat of a lag. So when you see the right you know rises in the price of oil, natural gas, and when you see the you know things rise at the you know consumer goods.
 
 [02:28:36] Art Bell:  
-So he's saying it just may be a gap, right? I mean, there's a gap even between the price of the barrel of oil and the price at the pump. I forget how much of a gap, but I
-
-[02:28:48] Matt Savinar:  
-Think it's about six weeks. I think
+So he's saying it just may be a gap, right? I mean, there's a gap even between the price of the barrel of oil and the price at the pump. I forget how much of a gap, but I think it's about six weeks. I think
 
 [02:28:49] Art Bell:  
-Six weeks. All right, and further down the economy, the gap would be greater as it's
+Six weeks. All right, and further down the economy, the gap would be greater.
 
 [02:28:55] Matt Savinar:  
-Just going to yeah it'll keep going up. Oh, I mean, yeah, there will always be somewhat of a gap.
+It's just going to yeah it'll keep going up. Oh, I mean, yeah, there will always be somewhat of a gap.
 
 [02:28:59] Art Bell:  
 Caller,
