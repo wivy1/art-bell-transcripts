@@ -2032,11 +2032,8 @@ Just picked him off.
 [02:05:33] Art Bell:  
 That's right. West of the Rockies, you're on the air with George Carlin and Art Bell.
 
-[02:05:37] Unknown Speaker 7:  
-Oh yeah.
-
 [02:05:37] Caller 9 (Mac):  
-Hello. Hello.
+Oh, yeah. Hello. Hello.
 
 [02:05:38] George Carlin:  
 Hi there.
@@ -2056,7 +2053,7 @@ Right. That's right. Yes, that is right.
 [02:06:23] George Carlin:  
 Well, the thing about words is that they're arbitrary designations, and they freeze meaning. They don't allow for nuance or any sort of spectrum, and that's one of the difficulties and limitations of language. And then when you add religious superstition and fear, guilt, and shame of the human body, this is what religion has done to us in this area of obscenity. It has taken the human body, its functions concerning sex, and and as it happens, excretory procedures, and and assigned to it an evil, a bad attitude. I'm sorry, I'm not being too articulate about it.
 
-[02:06:59] Unknown Speaker 8:  
+[02:06:59] Unknown Speaker 7:  
 Yes,
 
 [02:06:59] Art Bell:  
@@ -2119,7 +2116,7 @@ Well, there is erosion. I mean, Newsweek would not have even put that much in th
 [02:09:43] Art Bell:  
 Well, you're very good at behaving yourself, aren't you? In other words, you can either be George, the HBO George, or the record album George, or you can be the George under control. Even doing stuff for kids, you do some stuff.
 
-[02:09:57] Unknown Speaker 9:  
+[02:09:57] Unknown Speaker 8:  
 No,
 
 [02:09:57] George Carlin:  
@@ -2416,7 +2413,7 @@ Think so?
 [02:29:42] Caller 11:  
 Oh yeah.
 
-[02:29:42] Unknown Speaker 10:  
+[02:29:42] Unknown Speaker 9:  
 What
 
 [02:29:43] Art Bell:  
@@ -2501,10 +2498,10 @@ You know, I used to really love this song and I still do, but but now when I hea
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two, use the wildcard line at one seven seven five seven two seven twelve ninety five to reach Art on the toll free international line. Call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:34:05] Art Bell:  
-Somebody named Peter writes to me and says, " Aren't you goofed tonight? It's supposed to be Wednesday night. The guest list is George Carlin. Means tomorrow night is Thursday and the guest is not Ed Dames. It's a historic show with Peter Davenport. Well, you're wrong. It's both. Peter Davenport will be here in the first hour of the program. So if you don't get the first hour of the program, You're really gonna miss it tomorrow night, or tonight technically. And after Peter Davenport comes Ed Dames, so it's gonna be historic all the way around. Five cent calls, right? That what it makes you think about? Now they haven't ruined it. Well, if you'd like to get to me on the internet, send me email. You may do so. I'm Art Bell. A R T B E L L at `mindspring.com`, All right. I am told that I have one more thing that I must do, and then we will return to open lines. And yes, I have another government agent. Well, all right, here we go. Government agents appear to be addicted to cell phones, and I've got one on a cell phone here. Hello. Good
+Somebody named Peter writes to me and says, " Aren't you goofed tonight? It's supposed to be Wednesday night. The guest list is George Carlin. Means tomorrow night is Thursday and the guest is not Ed Dames. It's a historic show with Peter Davenport. Well, you're wrong. It's both. Peter Davenport will be here in the first hour of the program. So if you don't get the first hour of the program, You're really gonna miss it tomorrow night, or tonight technically. And after Peter Davenport comes Ed Dames, so it's gonna be historic all the way around. Five cent calls, right? That what it makes you think about? Now they haven't ruined it. Well, if you'd like to get to me on the internet, send me email. You may do so. I'm Art Bell. A R T B E L L at `mindspring.com`, All right. I am told that I have one more thing that I must do, and then we will return to open lines. And yes, I have another government agent. Well, all right, here we go. Government agents appear to be addicted to cell phones, and I've got one on a cell phone here. Hello.
 
-[02:41:07] Caller 12:  
-Morning.
+[02:41:06] Caller 12:  
+Good morning.
 
 [02:41:07] Art Bell:  
 Good morning. You have that sort of wavy, digital disguise to your sound because you're on a cell phone of some sort.
