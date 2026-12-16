@@ -900,10 +900,10 @@ Yes. Now, of course, it's almost de rigueur. You know. That's right. I don't hav
 Oh, that's true. But now I'll move you from there right into the hardware phase. This is from Rick in Reno. He says, "Art, I don't know if you're aware of this, and I wasn't, but Brad co-wrote Al Bielek's book, 'The Philadelphia Experiment and Other UFO Conspiracies.' Actually, I think he probably did about 90% of the writing." And Rick would like to know how much credibility you attach to the Bielek story. I've interviewed Al Bielek. Mm-hmm. Fascinating individual. Mm-hmm. A real story of hardware and time. Yeah. So that kind of brings us full circle. What did you think of his story?
 
 [01:13:21] Brad Steiger:  
-Well, I've been very honest with this. When I did, I did the A-L-E-N-D-E A-N-D-E letters in the '60s, and I wrote a book on the Philadelphia Experiment. Then, it grew out of an article I wrote for Saga Magazine. Remember that wonderful magazine? I
+Well, I've been very honest with this. When I did, I did the A-L-E-N-D-E A-N-D-E letters in the '60s, and I wrote a book on the Philadelphia Experiment. Then, it grew out of an article I wrote for Saga Magazine. Remember that wonderful magazine?
 
 [01:13:41] Art Bell:  
-Do.
+I do.
 
 [01:13:42] Brad Steiger:  
 And it brought me the most incredible mail of people who claimed to have had relatives on board, of people who claimed themselves to have been on board, of families who claimed they had relatives in institutions after the experiment.
