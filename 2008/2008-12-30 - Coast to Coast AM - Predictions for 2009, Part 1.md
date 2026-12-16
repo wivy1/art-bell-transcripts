@@ -249,7 +249,7 @@ Right? And condolences for your mom, by the way.
 Thank you. Thank you
 
 [00:26:05] Caller 6 (Ricardo):  
-From the heart.
+And I mean that from the heart.
 
 [00:26:06] Art Bell:  
 Yeah, these end of the year things and beginning of the year things have started to get really bad for me, and I've been losing people at this time of the year. I don't like it.
