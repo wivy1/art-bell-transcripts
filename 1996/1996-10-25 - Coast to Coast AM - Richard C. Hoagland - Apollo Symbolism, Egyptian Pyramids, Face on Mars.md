@@ -164,7 +164,7 @@ Was a press conference NASA held on the 16th of October.
 Right.
 
 [00:11:43] Richard C. Hoagland:  
-And after that, Paul Hoveston, who was the science editor for USA Today, apparently cornered Dr. Goldin between a couple of cups of coffee, and got him on record. And I think that's what you have in front of you.
+And after that, Paul Hoversten, who was the science editor for USA Today, apparently cornered Dr. Goldin between a couple of cups of coffee, and got him on record. And I think that's what you have in front of you.
 
 [00:11:55] Art Bell:  
 No, not necessarily. Mine says, let's see, Cydonia Face to be image FaceTime while Sojourner is set to crawl around the flora of an ancient channel that scientists believe once carried liquid water. The Mars Global Surveyor is going to map the planet from a polar orbit that will take it over most points on the surface 26 times during a 687-day Martian year. That is going to include the so-called face on Mars, touted in the tabloids as evidence of a past Martian civilization that NASA is trying to cover up. Arden Albie, Global Surveyor project scientist, says the project plans to alert the vocal face on Mars lobby, Reed Richard C. Hoagland and Company, whenever imagery from the region where the face was spotted is coming up, and post that imagery on the internet as soon as it is collected. We think we have done all the things that we can possibly do in the framework of this mission to try to address this question of the face on Mars. End quote.
