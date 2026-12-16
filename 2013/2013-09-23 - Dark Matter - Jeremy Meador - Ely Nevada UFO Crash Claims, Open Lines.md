@@ -1709,10 +1709,10 @@ Okay, thank you. Yeah, you. I've been listening to your show for a long time, an
 Furries?
 
 [02:40:43] Caller 13 (Patrick):  
-Yeah, they dress up as all sorts of different animals and go to conventions. I don't know if it's paranormal; it's definitely extra normal. Are
+Yeah, they dress up as all sorts of different animals and go to conventions. I don't know if it's paranormal; it's definitely extra normal.
 
 [02:40:55] Art Bell:  
-They trekkies?
+Are they Trekkies?
 
 [02:40:57] Caller 13 (Patrick):  
 No, I kind of. I don't know. They just they're crazy things. I don't know, but
@@ -1739,13 +1739,13 @@ Maybe.
 What do you dress? What do you dress up as?
 
 [02:41:19] Caller 13 (Patrick):  
-Ah, well, let's see. Sometimes. Now
+Ah, well, let's see. Sometimes.
 
 [02:41:23] Art Bell:  
-We're getting to it
+Now we're getting to it here.
 
 [02:41:25] Caller 13 (Patrick):  
-Here. Well, sometimes it's a lion. A lion. Yeah.
+Well, sometimes it's a lion. A lion. Yeah.
 
 [02:41:31] Art Bell:  
 Okay. When you dress up as a lion, do you find that people are surprised? Do they get upset? Do they laugh? Do they run?
