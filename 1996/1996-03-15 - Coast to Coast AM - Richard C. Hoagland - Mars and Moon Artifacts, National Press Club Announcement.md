@@ -480,10 +480,7 @@ All right. I think we're recombobulated here. Richard, are you there?
 Hi, I'm here.
 
 [00:46:44] Art Bell:  
-All right. I guess you are in the middle of, or just transferred a photograph,
-
-[00:46:49] Richard C. Hoagland:  
-As you
+All right. I guess you are in the middle of, or just transferred a photograph, as you...
 
 [00:46:50] Richard C. Hoagland:  
 Well. I'm in the middle of this. This is not, you know, you can't do this kind of in real time radio, but we're trying here. Let me tell you that while I'm working through this electronics, I'm sitting at the computer trying to do this in almost real time. During the second night when we were doing our show, Art.
