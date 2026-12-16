@@ -247,8 +247,11 @@ No, no,
 [00:14:00] Art Bell:  
 They're looking.
 
-[00:14:01] Richard C. Hoagland:  
-That was on the other one. That's on Beagle Two.
+[00:14:01] Art Bell:  
+That was on the other one.
+
+[00:14:02] Richard C. Hoagland:  
+That's on Beagle Two.
 
 [00:14:03] Art Bell:  
 That.
