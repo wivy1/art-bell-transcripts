@@ -29,13 +29,13 @@ I will call her Mrs. Smith, and here now our excerpt from this week's interview.
 [00:03:03] Art Bell:  
 All right, Mrs. Smith.
 
-[00:03:06] Mrs. Smith:  
+[00:03:06] Mrs. Smith (recording):  
 I listened to your recording and I just thought, well that's interesting. I've heard that before on the tape. Okay, that I had a friend given to me years ago, and I thought no more of it. Then we went to our property and we were just working around there. And that evening we went to bed and it was about eleven o'clock and we heard this sound. And I thought I recognized it, but then I paid no attention to it and we just went about our business and went to bed. And this creature, whatever he is, whatever it is, squealed all night long into the morning. And so then morning came, and I told my husband asking if he had heard the sound, and he said yes, and it went all night. And I said, well, that was Bigfoot, wasn't it?
 
 [00:03:54] Linda Moulton Howe:  
 In that same central Utah area three years ago, a family of five that she knows had a face-to-face encounter with a Bigfoot-looking creature while deer hunting. The family doesn't want to be interviewed either for radio, but Mrs. Smith remembers what happened.
 
-[00:04:13] Mrs. Smith:  
+[00:04:13] Mrs. Smith (recording):  
 Well, they saw this Bigfoot, and it was just frozen. My kid was just stunned, and I told them that I have just understood that when Bigfoot comes around, that it the animals just freeze. And she said that's how they perceived everything around there, like everything was in a frozen state. And so she shot the buck, and she and her husband and her children got out, and they proceeded to get the buck. And then they felt like something was staring at them. And so they turned and looked, and here they thought this crazy huge bear was hunched over, and stood it stood up, and it was a Bigfoot. It was about 100 feet, 100 to 200 feet from them, and he was staring right at them.
 
 And he showed the arms dangled way down past the knees. And when he turned to look at each of the family members, he turned from his waist, his upper torso turned, and they described how it looked, how it had the hair on the face, how the eyes had hair except for you know where the pupils and things are, and then that was it. But they just said it was about eight feet tall or taller, and that was about it. And they said it had between a dark and a brown hair, and then he turned and went up the mountainside, and they just stood there frozen, and they just couldn't believe what they had seen.
