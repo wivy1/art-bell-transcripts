@@ -1653,4 +1653,4 @@ And on that note, I hope that was okay to say, Ed. As always, thank you, my frie
 Good night, Art.
 
 [02:33:17] Art Bell:  
-Okay, take care. That's it, folks. For me, on this night, was a joy to fill in for George Noory, and we'll probably be back around the 29th of next month. Good night.
+Okay, take care. That's it, folks. For me, on this night, it was a joy to fill in for George Noory, and we'll probably be back around the 29th of next month. Good night.
