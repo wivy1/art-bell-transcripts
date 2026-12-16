@@ -2414,7 +2414,13 @@ Yes, hi. Where are you?
 Actually, I'm west of the Rockies. I'm in Chico, California.
 
 [02:30:07] Art Bell:  
-Oh, I can't take your call on this line, but I'm sorry. That's the international line reserved for those out of the country. Most likely, first time caller line. You're on the air. Hello. Art. Yes.
+Oh, I can't take your call on this line, but I'm sorry. That's the international line reserved for those out of the country. Most likely, first time caller line. You're on the air. Hello.
+
+[02:30:18] Caller 29:  
+Art?
+
+[02:30:18] Art Bell:  
+Yes.
 
 [02:30:19] Caller 29:  
 I'm in Tennessee, Morristown, Tennessee.
