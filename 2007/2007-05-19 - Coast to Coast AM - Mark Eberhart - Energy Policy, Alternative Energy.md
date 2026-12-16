@@ -1190,7 +1190,13 @@ Yeah, absolutely. And the logic not to be doing something, I do not understand.
 Well, ah, I kind of don't know where to go from here. I mean, we obviously agree, and we're both frustrated at a lack of any real action moving us in a different direction. I just don't get it. I mean, here we are trying to take words out of scientists' mouths so we don't worry people as to protect the continuing use of fossil fuels from people we hate or hate us.
 
 [01:30:44] Mark Eberhart:  
-Right. I don't get it. It's bizarre, and this is one of the reasons I wrote the book.  I wanted other people to have the same information I have, and with that information, with the kind of optimism one would have about what we can do, and removing a lot of the fright from it that we're going to have to sacrifice. My idea was that perhaps more people would stand up and say this is something we need to do, and it's not something we should be frightened of, and we should move forward on this. So that was part of my motivation for writing the book.
+Right.
+
+[01:30:46] Art Bell:  
+I don't get it.
+
+[01:30:47] Mark Eberhart:  
+It's bizarre, and this is one of the reasons I wrote the book.  I wanted other people to have the same information I have, and with that information, with the kind of optimism one would have about what we can do, and removing a lot of the fright from it that we're going to have to sacrifice. My idea was that perhaps more people would stand up and say this is something we need to do, and it's not something we should be frightened of, and we should move forward on this. So that was part of my motivation for writing the book.
 
 [01:31:22] Art Bell:  
 What is it you tell your students?
