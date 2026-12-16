@@ -575,7 +575,13 @@ I mean, that simplifies it, but that's what's going on. They're melting.
 Yes, and you know, the thing is, the people who do research in climatology don't even agree between themselves whether it's a man-made effect or a natural effect.
 
 [01:16:24] Art Bell:  
-Yes. My position is, whether it's man-made or natural, we need to study it and know what's going on, so we know what to do. My exact position is well, not only that, but projecting ahead. If there's nothing we can do about it, and it certainly wouldn't appear there is, then we need to begin adjusting so that humanity goes on eating as it has become accustomed to and living as it has become accustomed to. I mean, that may mean shifting agricultural areas and all kinds of things.
+Yes.
+
+[01:16:25] Charles Shults III:  
+My position is, whether it's man-made or natural, we need to study it and know what's going on, so we know what to do.
+
+[01:16:32] Art Bell:  
+My exact position is well, not only that, but projecting ahead. If there's nothing we can do about it, and it certainly wouldn't appear there is, then we need to begin adjusting so that humanity goes on eating as it has become accustomed to and living as it has become accustomed to. I mean, that may mean shifting agricultural areas and all kinds of things.
 
 [01:16:55] Charles Shults III:  
 Well, there's an easier solution than that, and it goes right back to the same sort of deal that I was talking about with the orbital solar power stations. If we change the amount of sunlight we receive in various parts of the world, we can alter the climate to suit ourselves. In other words, we put large solar mirrors in orbit. We can increase or decrease the sunlight in certain areas and alter the climate to our liking that way.
