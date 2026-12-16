@@ -1694,7 +1694,13 @@ If I had the money, believe me, I would. There's not a whole lot of money in gho
 Well, you know, I wonder if they're going to be required to notify the people who do buy it what's going on.
 
 [01:39:24] Caller 11 (Michael Coleman):  
-That I don't know. There's laws about that. I know that you should tell somebody if there was a death that had occurred in a property. You should tell them that it had occurred. Although I don't know the statute of limitations.
+That I don't know.
+
+[01:39:25] Art Bell:  
+There's laws about that.
+
+[01:39:26] Caller 11 (Michael Coleman):  
+I know that you should tell somebody if there was a death that had occurred in a property. You should tell them that it had occurred. Although I don't know the statute of limitations.
 
 [01:39:33] Art Bell:  
 There are laws about ghosts as well in many states.
