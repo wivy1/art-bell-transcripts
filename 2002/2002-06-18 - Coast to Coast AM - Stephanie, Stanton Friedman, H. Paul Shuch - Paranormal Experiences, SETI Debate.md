@@ -2071,14 +2071,14 @@ Oh, science fiction authors have long speculated that it would take a common ene
 [02:20:10] Stanton Friedman:  
 Ronald Reagan several times said, " You know, if only if there were an alien presence. We and the Russians would unite. I don't know what that means, really, because I see a planet on which the seeking of power is a primary concern of people on of many different countries, and I don't know that they're willing to give that up. And you know, if you have a united planet, who runs the show? Who speaks for the planet? That's a problem we haven't solved. So,
 
-[02:20:43] Ross Mitchell:  
+[02:20:43] Art Bell:  
 George George Bush.
 
 [02:20:45] Stanton Friedman:  
-I don't think the planet looks upon George Bush as the the spokesman for planet Earth, or even
+I don't think the planet looks upon George Bush as the the spokesman for planet Earth.
 
 [02:20:52] H. Paul Shuch:  
-The son of a bush.
+Or even the son of a bush.
 
 [02:20:53] Unknown Speaker 9:  
 Well,
