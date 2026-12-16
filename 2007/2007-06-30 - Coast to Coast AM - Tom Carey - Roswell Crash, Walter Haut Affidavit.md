@@ -785,10 +785,10 @@ Okay, then you know that's understandable. I mean, it really is. But the Soviet 
 You would think.
 
 [01:34:16] Art Bell:  
-Yeah, this is not like the other evidence, which I admit is compelling. This is really compelling. I mean, again, this man was
+Yeah, this is not like the other evidence, which I admit is compelling. This is really compelling.
 
 [01:34:26] Tom Carey:  
-On the inside. He saw a lot. He was the right hand man of the base commander, who was when he passed away. When the base when Blanchard passed away at age fifty, he was second in command of the entire Air Force. He was vice chief of staff, four stars. He was scheduled to become the nice the next chief of staff of the Air Force. Not something you would give to someone who would make a boo boo back in nineteen forty seven. Indeed, get everybody excited over a weather balloon.
+I mean, again, this man was on the inside. He saw a lot. He was the right hand man of the base commander, who was when he passed away. When the base when Blanchard passed away at age fifty, he was second in command of the entire Air Force. He was vice chief of staff, four stars. He was scheduled to become the nice the next chief of staff of the Air Force. Not something you would give to someone who would make a boo boo back in nineteen forty seven. Indeed, get everybody excited over a weather balloon.
 
 [01:35:08] Art Bell:  
 That's right. No, that's exactly right. This really blows it open. Ah, you, you describe these beings three and a half, four feet tall, forty pounds, perhaps frail, very frail, large heads, slightly slanted eyes, tear shaped eyes, arms that extended down below their knees. I I think it's time that our government and our military gave it up. Obviously, they've got these bodies. It's time, Tom.
