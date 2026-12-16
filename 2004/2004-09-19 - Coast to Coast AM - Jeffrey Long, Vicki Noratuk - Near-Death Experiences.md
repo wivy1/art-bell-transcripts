@@ -2270,7 +2270,10 @@ Just don't think it seems to be working.
 Oh, I thought I'd bring up the unspeakable. That's what I'm for. Listen, we're out of time. We got to go. What a program this has been, and what a pleasure it has been having you here. Your website, the one you recommend,
 
 [02:51:27] Jeffrey Long:  
-`www.nderf.org`. That's `www.N` as in Nancy, D as in dog, e r as in radio, f as in Frank. Dot o r g.
+`www.nderf.org`.
+
+[02:51:33] Art Bell:  
+That's `www.N` as in Nancy, D as in dog, e r as in radio, f as in Frank. Dot o r g.
 
 [02:51:37] Art Bell:  
 Right.
