@@ -3809,9 +3809,12 @@ And that he was married, and that he might not have been crucified on the cross.
 Really?
 
 [02:50:11] Caller 28:  
-Yeah. Who was that then?
+Yeah.
 
-[02:50:15] Art Bell:  
+[02:50:12] Art Bell:  
+Who was that then?
+
+[02:50:15] Caller 28:  
 Who was that?
 
 [02:50:16] Caller 28:  
