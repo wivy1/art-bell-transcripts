@@ -935,11 +935,8 @@ And what do they, you know, just paraphrasing, say about you in that part of the
 [01:16:18] John Hutchison:  
 Oh, it's quite a lengthy section with photographs. They go into all the mysteries and mystiques, yeah, and all that neat stuff about yours truly that I didn't know about. And you know I'm reading this stuff, and Nick Cook's an excellent writer and journalist. He works for *Jane's Defence Weekly* as the chief aviation editor, and I'm sort of rolling on the floor laughing because I didn't know these things happened that he found out about and was writing about. So I thought, okay, if they have the technology in that, according to what was on TLC, you know, I should get a little bit of recognition for it, maybe.
 
-[01:16:58] Art Bell:  
-You
-
 [01:16:59] John Hutchison:  
-Would think so, but you know, I then my mind jumps back to 1993 when my sponsor there, Alex Pezarro, said that basically we felt that we let the government's too close to the project, and they just took off with it because prior to that, we were expecting thirty-five million dollars to R&D at a functional level. Of course, I walked away from the contract, but
+You would think so, but you know, I then my mind jumps back to 1993 when my sponsor there, Alex Pezarro, said that basically we felt that we let the government's too close to the project, and they just took off with it because prior to that, we were expecting thirty-five million dollars to R&D at a functional level. Of course, I walked away from the contract, but
 
 [01:17:27] Art Bell:  
 You walk away from a lot of contracts, don't you?
