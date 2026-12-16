@@ -233,7 +233,7 @@ Yeah, but they've done a lot of things that have incurred my ire over the years,
 Of course they haven't.
 
 [00:14:37] Art Bell:  
-Like you getting an invitation to address the board up there in Newington. Anyway, listen, I've got a lot of questions I want to ask you. About one involves time travel.
+Like you getting an invitation to address the board up there in Newington. Anyway, listen, I've got a lot of questions I want to ask you about. One involves time travel.
 
 [00:14:50] Wayne Green:  
 Mm-hmm.
@@ -410,10 +410,10 @@ Well, don't worry about ridicule. Look, I don't worry about it. Look, how close 
 My pragmatism is strained.
 
 [00:25:59] Art Bell:  
-I understand. However, because-
+I understand.
 
 [00:26:03] Wayne Green:  
-You know, as I say, we don't understand consciousness, but it is-it does seem to be something that exists with living things.
+However, because, you know, as I say, we don't understand consciousness, but it is-it does seem to be something that exists with living things.
 
 [00:26:14] Art Bell:  
 Well, you remember when Kasparov got whooped by Big Blue here recently?
@@ -1328,7 +1328,7 @@ Wait a minute! One more thing.
 Yes.
 
 [01:26:22] Wayne Green:  
-You had a you hit me right at the end with the most crude thing, and I just wanted to make an observation on.
+You had a you hit me right at the end with the Morse code thing, and I just wanted to make an observation on it.
 
 [01:26:29] Art Bell:  
 Yes, yes, yes.
@@ -1396,8 +1396,11 @@ That's true.
 [01:30:58] Wayne Green:  
 That's true. And so I don't have a bad taste with CB, and I used it a lot.
 
-[01:31:03] Art Bell:  
-I've got a CB rig. Sit right here, Cobra.
+[01:31:03] Wayne Green:  
+I've got a CB rig.
+
+[01:31:04] Art Bell:  
+Sitting right here, Cobra.
 
 [01:31:05] Wayne Green:  
 Right.
@@ -2416,10 +2419,10 @@ Okay, my thought on time travel is that time is a fluid, and we alter time as we
 That's it.
 
 [02:22:21] Caller 8:  
-My answer to that is the reason why we don't see any time travelers is the fact that we never make it to that point in time where we discover our-
+My answer to that is the reason why we don't see any time travelers is the fact that we never make it to that point in time where we discover our ability to travel through time.
 
 [02:22:29] Art Bell:  
-You ask me, that's what that sounds like. When you break it down, hold on, Wayne. We'll be right back.
+2012 scenario, if you ask me, that's what that sounds like. When you break it down, hold on, Wayne. We'll be right back.
 
 [02:24:31] Art Bell:  
 You should call it Amalgam Madness. Oh, I'm so angry about this. I really am. I mean, for the first time, I thought to stop and get some dentists, and I got them, and they confirmed what Wayne's saying. Sickening. The truth truly is an elusive thing, isn't it, Wayne?
@@ -2803,7 +2806,7 @@ Well, Wayne says he can read what is it, a million words a minute or something?
 Well, I've got a fellow that I talked to yesterday who's got a course that kind of guarantees twenty-five thousand words a minute. There you are, and has people reading up to two million words a minute with his course.
 
 [02:40:22] Art Bell:  
-Give me a break! Oh yeah, that's what I said to.
+Give me a break! Oh yeah, that's what I said too.
 
 [02:40:24] Caller 14 (Lawrence):  
 Yeah, this is Lawrence.
