@@ -1893,10 +1893,10 @@ I thought you would be interested in that.
 I am. I appreciate it. Thank you.
 
 [02:40:31] Caller 19:  
-You're
+You're welcome.
 
 [02:40:31] Art Bell:  
-Welcome. Take care. East of the Rockies, you're on the air with Major Ed Dames.
+Take care. East of the Rockies, you're on the air with Major Ed Dames.
 
 [02:40:35] Caller 20:  
 Yes. Hi. I have two things to ask you. But first of all, let me say this first. First of all, I think we'd be pretty shallow to even consider that we're the only life form in space. For example, you take the ancient pyramids. I forgot how many thousand years ago, carvings on the side of a man operating some kind of a craft with hand controls and flames coming out the back.
