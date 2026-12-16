@@ -1762,13 +1762,13 @@ And
 In fact, we saw it together.
 
 [01:35:33] Robert Raith:  
-Right. I was very curious because we had been hearing this. We heard it a couple of times in your show, and said, " Okay, we need to see this.
+Right. I was very curious because we had been hearing this. We heard it a couple of times in your show, and said, "Okay, we need to see this."
 
 [01:35:39] Art Bell:  
 Right.
 
 [01:35:39] Robert Raith:  
-What's this all about?" Well, there are some similarities, but the eyes are totally different, and the head is completely different. But in the movie, they're gray, and this situation, more than likely, this thing is a gray. So there's going to be similarities, yes.
+"What's this all about?" Well, there are some similarities, but the eyes are totally different, and the head is completely different. But in the movie, they're gray, and this situation, more than likely, this thing is a gray. So there's going to be similarities, yes.
 
 [01:35:56] Art Bell:  
 All right.
