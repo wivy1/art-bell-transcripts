@@ -1825,7 +1825,7 @@ You know whatever means of sustenance, or for that matter, using the restroom. Y
 All right, let's do it quickly. The documentary, simply called Travis, is available on your website or where else was it?
 
 [02:35:17] Travis Walton:  
-`TravisWalton.com` or on Wings and the Wings with a G E S on the end, Onwinges Productions.
+`TravisWalton.com` or Onwinges. And the Wings with a G E S on the end, Onwinges Productions.
 
 [02:35:25] Art Bell:  
 And you've got a conference coming up, a conference called Skyfire Summit, and it's.
