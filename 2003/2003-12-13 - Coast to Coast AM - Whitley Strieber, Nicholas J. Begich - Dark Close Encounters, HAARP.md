@@ -410,7 +410,7 @@ Ever since War Day, I know what that's like.
 Yes.
 
 [00:36:55] Whitley Strieber:  
-Boy, I got shot down like crazy with that one on Good Morning America and every other place. And then two years later, they published this doctor Costas Cephas who supported me on War Day. He definitely did very openly, and it was great. He published a paper showing it was all true, called and referred to it as the War Day scenario. And of course, I didn't get back on Good Morning America to refute what they said at all.
+Boy, I got shot down like crazy with that one on Good Morning America and every other place. And then two years later, they published this doctor Kosta Tsipis who supported me on War Day. He definitely did very openly, and it was great. He published a paper showing it was all true, called and referred to it as the War Day scenario. And of course, I didn't get back on Good Morning America to refute what they said at all.
 
 [00:37:24] Art Bell:  
 Well, and then of course we both took it in the side on Global Superstorm
