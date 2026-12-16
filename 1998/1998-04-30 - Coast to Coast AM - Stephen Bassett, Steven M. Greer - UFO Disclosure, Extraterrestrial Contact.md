@@ -884,7 +884,7 @@ Oh, I agree with you absolutely, and that's why. I mean, while we have had limit
 You bet.
 
 [01:48:00] Steven M. Greer:  
-Well, if you have a million and a half dollars, you can certainly spend eighty or ninety thousand to put on people to vet every single one, very very thoroughly. Now we've vetted them as well as we can with our limited resources, but I think that certainly that is part of what our proposal contains is a very rigorous vetting of each and every one of these witnesses.
+Well, if you have $1.5 million, you can certainly spend $80,000 or $90,000 to put on people to vet every single one, very very thoroughly. Now we've vetted them as well as we can with our limited resources, but I think that certainly that is part of what our proposal contains is a very rigorous vetting of each and every one of these witnesses.
 
 [01:48:23] Art Bell:  
 All right, good, Stephen. Anything?
@@ -1067,7 +1067,7 @@ Well, we got a five-year, we got a seven-year Mexico flap going on with so much 
 Sure,
 
 [02:09:02] Stephen Bassett:  
-They're all over the place. Sure, and you rule out 98 of them. All that means is you've got maybe what nine eight nine hundred thousand every couple of months of probably very significant anomaly sightings. In fact, what's happening, Rick, is that there are so many sightings now that they're simply being devalued.
+They're all over the place. Sure, and you rule out 98% of them. All that means is you've got maybe what nine eight nine hundred thousand every couple of months of probably very significant anomaly sightings. In fact, what's happening, Rick, is that there are so many sightings now that they're simply being devalued.
 
 [02:09:21] Art Bell:  
 Well, look, even I agree with that. I have, with the exception of ongoing current sightings, I generally don't take sightings on the radio anymore. It's pointless. Millions of Americans have seen something they cannot explain, and they're willing to tell the story, and it doesn't get us anywhere. If, on the other hand, we have something massive over an American city, an ongoing situation, I'm on it like a flies on stink. But to sit here and tell anecdotal stories is not going to move all of this forward.
