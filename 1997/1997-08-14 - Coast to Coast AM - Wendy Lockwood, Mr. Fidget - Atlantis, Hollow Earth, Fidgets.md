@@ -2531,7 +2531,7 @@ That was a renter. It was a company security guard. But you know, the thing is, 
 Well, why would they write tickets in 1970?
 
 [02:11:13] Mr. Fidget:  
-Yeah. Well, I don't know, or maybe someday I'll send you a copy of that ticket. It's hilarious. Who knows? It was a fluke. Maybe the guy was in another. I don't know. I can't say. All right. What I can't say is I like fidgets and they work real good.
+Yeah. Well, I don't know, or maybe someday I'll send you a copy of that ticket. It's hilarious. Who knows? It was a fluke. Maybe the guy was in another. I don't know. I can't say. All right. What I can say is I like fidgets and they work real good.
 
 [02:11:24] Art Bell:  
 Well, actually, you know what? I've been sitting here. I'm a pretty heavy smoker. I've been fidgeting now for about an hour and a half at least, and not smoking. So.
