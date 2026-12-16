@@ -1829,13 +1829,7 @@ Sorry, Art, you're outside of my expertise. I had read some stuff about the Anta
 I see. Well, yes, there has been a depletion, I know, across North America, but I'll I'll ask around about that one. And again, going back to we were discussing. Remember, Gravity and magnetic field. There's no relationship, as far as you know, between gravity and the magnetic field of a given planet.
 
 [02:23:24] Ramon E. Lopez:  
-That's correct. Now, now, how? Well, although the
-
-[02:23:28] Art Bell:  
-Outer planets
-
-[02:23:29] Ramon E. Lopez:  
-Have got bigger magnetic fields,
+That's correct. Now, now, how? Well, although the outer planets have got bigger magnetic fields...
 
 [02:23:30] Art Bell:  
 The reason I ask this, Doctor, is because we don't seem to understand everything about what gravity is. Is that fair to say?
