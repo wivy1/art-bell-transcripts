@@ -2029,7 +2029,13 @@ Hello, sir.
 How are you tonight?
 
 [02:12:56] Art Bell:  
-Okay. What's up? Throw an extra log on the fire. There you go.
+Okay. What's up?
+
+[02:12:57] Caller 37:  
+Throw an extra log on the fire?
+
+[02:12:59] Art Bell:  
+There you go.
 
 [02:13:00] Caller 37:  
 I was fascinated by your show last night on some of those animal stories.
