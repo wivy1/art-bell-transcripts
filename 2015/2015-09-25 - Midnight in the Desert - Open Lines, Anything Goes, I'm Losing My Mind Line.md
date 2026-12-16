@@ -573,7 +573,7 @@ I've called you before.
 Okay.
 
 [00:42:26] Caller 8 (Michelle):  
-Okay. I wanted to talk about Dr. Jacobs. He's brilliant. I am a, I guess, an experiencer. I've only recently admitted that. And some of the things that he spoke about really resonated.
+Okay. I wanted to talk about Dr. Jacobs. He's brilliant. I am a, I guess, an experiencer. I've only recently admitted that. And some of the things that he spoke about really resonated with me.
 
 [00:42:48] Art Bell:  
 Okay, let's back up a little bit. Do you believe you've been abducted? Is that what you're saying?
