@@ -944,7 +944,7 @@ Travis Walton was the judge at my mock trial.
 All right, oh, was he really? All right, stay right there. We'll be right back. This is CBC.
 
 [00:58:46] Ross Mitchell:  
-To talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access number to the U.S.A. then eight hundred eight nine three zero nine zero three. If you're a first-time caller, call Art at seven zero two seven two seven twelve twenty two. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+To talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:59:30] Art Bell:  
 That's exactly what it is. Peter Gersten is here. He is an attorney. Does a lot of pro bono work for the UFO community. Goes after a lot of government agencies, and that's quite an undertaking because generally the government doesn't let you sue them unless they give you permission to do that. And when there's a lot of national security involved, question mark, they never ever give permission. We'll be right back. All right, back now to Peter Gersten. Peter, welcome back.
