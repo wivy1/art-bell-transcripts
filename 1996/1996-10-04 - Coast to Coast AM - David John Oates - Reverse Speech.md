@@ -1705,19 +1705,13 @@ Or, or do you have any that deal with Satan in general?
 Sure, let me go and change systems here. Okay. Oh no, Brian. Two computers here. One is the laptop I use for public air, and then all my main ones are stored on my main on my.
 
 [01:25:05] Art Bell:  
-For
-
-[01:25:05] David John Oates:  
-A
-
-[01:25:05] Art Bell:  
-Big hard drive, I understand. All right, well we've got a break here, so. Okay,
+For a big hard drive, I understand. All right, well we've got a break here, so.
 
 [01:25:08] David John Oates:  
-I'm
+Okay, I'm going to swap systems.
 
 [01:25:09] Art Bell:  
-Going to swap systems. All right, sit tight, and we'll be right back.
+All right, sit tight, and we'll be right back.
 
 [01:25:14] Art Bell:  
 Oh my! Isn't this something? Okay, we're going to break here and let stations stations do whatever they do at the bottom of the hour. I'm Art Bell. You're listening to David John Oates and the phenomenon, the
