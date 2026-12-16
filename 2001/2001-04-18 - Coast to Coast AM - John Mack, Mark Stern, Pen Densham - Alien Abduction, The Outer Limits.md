@@ -440,7 +440,7 @@ Mine is polar, P-O-L-A-R, P-E-E-R at AOL dot com. Our work.
 I can already see a thousand emails bouncing. Polar peer.
 
 [01:08:22] John Mack:  
-Our program, the website where we can people get information about our program or my book or whatever, is www dot peermack dot org. So there's two different numbers there.
+Our program, the website where we can people get information about our program or my book or whatever, is `www.peer-mack.org`. So there's two different numbers there.
 
 [01:08:33] Art Bell:  
 Oh, it's a good thing you corrected that. Polar peer. That's P-O-L-A-R-P-E-E-R at AOL dot com. Ha ha ha. Good luck, AOL. All right. One quick question then to the phones. Joe in El Paso, Texas, asks an intriguing question. Do you think, Doctor, that mad cow disease and all the tales of aliens messing with cows for all these years might have some kind of relationship?
