@@ -1358,13 +1358,13 @@ No, I didn't.
 So it's not totally controllable. No, mostly controllable.
 
 [01:34:22] Lyn Buchanan:  
-In growing up, my life was quite a bit like Charlie Brown's, and I was trying to impress the cute little redhead girl one day, and come to find out, her father, the Pentecostal minister, was interested in what I was doing and met me the next day as I was going home from school. Asked me to show him what was what I had shown his daughter, and when I did, he and three of his deacons who were with me just had me down on the sidewalk screaming for the Satan to come out of me. And-
+In growing up, my life was quite a bit like Charlie Brown's, and I was trying to impress the cute little redhead girl one day, and come to find out, her father, the Pentecostal minister, was interested in what I was doing and met me the next day as I was going home from school. Asked me to show him what was what I had shown his daughter, and when I did, he and three of his deacons who were with me just had me down on the sidewalk screaming for the Satan to come out of me.
 
 [01:35:01] Art Bell:  
-You're dating his daughter?
+And you're dating his daughter?
 
 [01:35:03] Lyn Buchanan:  
-No, wasn't dating his daughter. I would like
+No, I wasn't dating his daughter. I would like
 
 [01:35:06] Art Bell:  
 Had interest in his daughter.
