@@ -53,181 +53,181 @@ Tonight, I want to report an extraordinary triangle craft encounter that took pl
 [00:09:24] Art Bell:  
 And now you're going to hear it first, folks. Here he comes.
 
-[00:09:27] Clifford Stone:  
+[00:09:27] Clifford Stone (recording):  
 This is what the person that's reporting has no knowledge. He's making an assumption here. He's assuming it's Soviet because it's coming in from the Soviet side, and it actually comes over and very carefully glides this way. Well, since we were already involved and we could see that it was somewhat triangular shape from a distance, and it came in very slowly and turned. You have a vehicle that is triangular in shape that is probably four or five stories high, three rows of what appears to be lighted windows or ports or something, three football fields across on either side. This is no craft that was developed on this earth.
 
-[00:10:17] Linda Moulton Howe:  
+[00:10:17] Linda Moulton Howe (recording):  
 It's a thousand feet equilateral triangle.
 
-[00:10:20] Clifford Stone:  
+[00:10:20] Clifford Stone (recording):  
 Equilateral. This is huge.
 
-[00:10:22] Linda Moulton Howe:  
+[00:10:22] Linda Moulton Howe (recording):  
 And you're in the tower outside.
 
-[00:10:27] Clifford Stone:  
+[00:10:27] Clifford Stone (recording):  
 I'm in the tower. I still have the field glasses that I looked at it through.
 
-[00:10:30] Linda Moulton Howe:  
+[00:10:30] Linda Moulton Howe (recording):  
 But are you behind windows or?
 
-[00:10:32] Clifford Stone:  
+[00:10:32] Clifford Stone (recording):  
 No, no, no, no. The tower that we're in is open. It took on definite, definite dimensions where you could tell this was not any type of conventional type airframe of the Soviets or any other country on the face of the earth. When you saw how huge it was, your immediate impact on you was a fleeting moment of fear.
 
-[00:10:58] Linda Moulton Howe:  
+[00:10:58] Linda Moulton Howe (recording):  
 Yeah.
 
-[00:10:59] Clifford Stone:  
+[00:10:59] Clifford Stone (recording):  
 But then your fear turns to awe because you are seeing something that defies the imagination. You are seeing something that you want the grand tour. You want. You really want to be inside. You want to see what this is all about.
 
-[00:11:21] Linda Moulton Howe:  
+[00:11:21] Linda Moulton Howe (recording):  
 What color are you seeing?
 
-[00:11:23] Clifford Stone:  
+[00:11:23] Clifford Stone (recording):  
 At that time, we are seeing underneath. We have one big mass of light right at the center, circular, and it's red. Then, along slightly inside, underneath the craft, you have several rows. Like I didn't count. I can't recollect how many, but you have several rows of flashing lights, multicolored lights, every color of the rainbow.
 
-[00:11:50] Linda Moulton Howe:  
+[00:11:50] Linda Moulton Howe (recording):  
 Are they going like this, this, this, or-
 
-[00:11:53] Clifford Stone:  
+[00:11:53] Clifford Stone (recording):  
 Going around like that? Then all of a sudden, and they go at faster speed.
 
-[00:11:58] Linda Moulton Howe:  
+[00:11:58] Linda Moulton Howe (recording):  
 So the triangle itself is like bordered or edged in these flashing different color lights.
 
-[00:12:04] Clifford Stone:  
+[00:12:04] Clifford Stone (recording):  
 With these flashing different color lights.
 
-[00:12:05] Linda Moulton Howe:  
+[00:12:05] Linda Moulton Howe (recording):  
 And there's a great big red light in the middle.
 
-[00:12:07] Clifford Stone:  
+[00:12:07] Clifford Stone (recording):  
 Right in the middle, at the corner of the triangles, inside where the colored lights are, you have like a orange or amber light at each end, and sometimes they would flash white. There was a high background radiation strong enough to kill the people within. What was it? Half the people that was involved there should have been dead within 24 hours because of the background radiation. Yet there was no ill effects. There was some people who got sick, but this was more along the lines of fear causing these people to get sick.
 
-[00:12:49] Linda Moulton Howe:  
+[00:12:49] Linda Moulton Howe (recording):  
 And were they all military who got sick?
 
-[00:12:50] Clifford Stone:  
+[00:12:50] Clifford Stone (recording):  
 Oh yes, oh yes. As far as the civilians go, the location we were at, if any civilians saw it, none really came right out and reported it. On the Soviet side, I have no knowledge. Should I say on the German side, I have no knowledge what happened there.
 
-[00:13:06] Linda Moulton Howe:  
+[00:13:06] Linda Moulton Howe (recording):  
 But you had military people who were going to a hospital sick.
 
-[00:13:10] Clifford Stone:  
+[00:13:10] Clifford Stone (recording):  
 We had military people who came down nauseous. The aid personnel trained - took care of them right out there on the gap.
 
-[00:13:18] Linda Moulton Howe:  
+[00:13:18] Linda Moulton Howe (recording):  
 Started vomiting?
 
-[00:13:20] Clifford Stone:  
+[00:13:20] Clifford Stone (recording):  
 They got sick. They vomited.
 
-[00:13:22] Linda Moulton Howe:  
+[00:13:22] Linda Moulton Howe (recording):  
 Right there.
 
-[00:13:22] Clifford Stone:  
+[00:13:22] Clifford Stone (recording):  
 Right there.
 
-[00:13:23] Linda Moulton Howe:  
+[00:13:23] Linda Moulton Howe (recording):  
 Was the craft in the sky above them when they started vomiting?
 
-[00:13:27] Clifford Stone:  
+[00:13:27] Clifford Stone (recording):  
 Not directly over us, because you have an area that is of Soviet territory that's between us and them that there's no one there. I mean it's a no man's zone.
 
-[00:13:41] Linda Moulton Howe:  
+[00:13:41] Linda Moulton Howe (recording):  
 So the triangle was over the no man's zone?
 
-[00:13:44] Clifford Stone:  
+[00:13:44] Clifford Stone (recording):  
 Well, it was over the Soviet territory. It didn't come into our territory. We scrambled. We had fighter aircraft scrambled from Ramstein Air Force Base to do an IIA intercept. That's to intercept, identify friend or foe. And they were doing this, but we could not go into Soviet ter our into Soviet territory. Now we, which I wasn't involved with, but we were monitoring radio traffic from the Soviet side, and I know that they were very alarmed and concerned about what they were saying. They also scrambled some Foxbats to do an intercept, and these Foxbats were in fact on. And there was discussion of them. There was discussion as to them engaging this craft.
 
-[00:14:37] Linda Moulton Howe:  
+[00:14:37] Linda Moulton Howe (recording):  
 Did they have people vomiting on the Russian side too?
 
-[00:14:39] Clifford Stone:  
+[00:14:39] Clifford Stone (recording):  
 I don't know. But on our side. On our side, I was there. I know what happened there. On the Soviet side, we could see it. We could tell that they were panicking just like us.
 
-[00:14:50] Linda Moulton Howe:  
+[00:14:50] Linda Moulton Howe (recording):  
 Were the men who were vomiting within what distance from the?
 
-[00:14:59] Clifford Stone:  
+[00:14:59] Clifford Stone (recording):  
 I would say they the closest approach was probably maybe 200 meters.
 
-[00:15:07] Linda Moulton Howe:  
+[00:15:07] Linda Moulton Howe (recording):  
 And is that vertical, 600 feet in the air? Is it lower and-
 
-[00:15:11] Clifford Stone:  
+[00:15:11] Clifford Stone (recording):  
 At an angle.
 
-[00:15:12] Linda Moulton Howe:  
+[00:15:12] Linda Moulton Howe (recording):  
 Okay, and how high do you think it was?
 
-[00:15:13] Clifford Stone:  
+[00:15:13] Clifford Stone (recording):  
 Oh, I would say it was probably four or 500 feet high. It was low. That's why it was very. If it had been higher, it would have been awesome. But you wouldn't have the feeling that it was going to land. I mean,
 
-[00:15:33] Linda Moulton Howe:  
+[00:15:33] Linda Moulton Howe (recording):  
 You had the feeling it was going to land?
 
-[00:15:34] Clifford Stone:  
+[00:15:34] Clifford Stone (recording):  
 We had the feeling that we were about to be confronted, and your hair was standing up on its end. I mean, like electrostatic.
 
-[00:15:45] Linda Moulton Howe:  
+[00:15:45] Linda Moulton Howe (recording):  
 Yeah,
 
-[00:15:45] Clifford Stone:  
+[00:15:45] Clifford Stone (recording):  
 And you know, we felt like we felt that there was something more to this than it just being our fears. Anyone who said they wasn't afraid is not telling the truth. Well, I can understand a person trying to deny being there and seeing anything more than I could not could understand a person saying he saw it and he wasn't afraid.
 
-[00:16:11] Linda Moulton Howe:  
+[00:16:11] Linda Moulton Howe (recording):  
 So this is about 400, 500 feet up, maybe at about an angle of 600 feet on an angle, and men, you yourself included, in the tower would be about 600 feet away from it.
 
-[00:16:23] Clifford Stone:  
+[00:16:23] Clifford Stone (recording):  
 I would say we were roughly 600 feet or so away.
 
-[00:16:27] Linda Moulton Howe:  
+[00:16:27] Linda Moulton Howe (recording):  
 Did you feel nauseous?
 
-[00:16:29] Clifford Stone:  
+[00:16:29] Clifford Stone (recording):  
 I didn't get sick. I didn't feel nauseous. I took an Alka Seltzer after that, but I always had problems, and Alka Seltzer always made me feel better.
 
-[00:16:38] Linda Moulton Howe:  
+[00:16:38] Linda Moulton Howe (recording):  
 Temperature, warm, cold.
 
-[00:16:40] Clifford Stone:  
+[00:16:40] Clifford Stone (recording):  
 Ah. You felt cold, but here again, I think that was more a physiologic, more of a psychological effect.
 
-[00:16:49] Linda Moulton Howe:  
+[00:16:49] Linda Moulton Howe (recording):  
 Could you feel any vibration or anything?
 
-[00:16:58] Clifford Stone:  
+[00:16:58] Clifford Stone (recording):  
 Actually, no.
 
 [00:17:00] Art Bell:  
 Actually, we're losing audio here.
 
-[00:17:01] Clifford Stone:  
+[00:17:01] Clifford Stone (recording):  
 It was very quiet, and I looked at guys on my left. I looked at guys on my right.
 
 [00:17:08] Art Bell:  
 There we go.
 
-[00:17:08] Clifford Stone:  
+[00:17:08] Clifford Stone (recording):  
 And one guy went ahead, and on the back of the APCs, we had anti-tank missiles, and one guy was getting ready to fire one of these at the object. And I went ahead and I told him to hold on, son. Don't do anything. Don't fire anything. We're not in any danger here. You do something like that, we may be. But it was.
 
-[00:17:39] Linda Moulton Howe:  
+[00:17:39] Linda Moulton Howe (recording):  
 What happened? Did he back off?
 
-[00:17:42] Clifford Stone:  
+[00:17:42] Clifford Stone (recording):  
 Yeah, he went ahead and regained his composure, but all of us were scared. Even the no one ran. No one. We didn't. The Soviets didn't. We held our ground, but you forced you. You were afraid. I mean, you really had this fear.
 
-[00:18:03] Linda Moulton Howe:  
+[00:18:03] Linda Moulton Howe (recording):  
 And you had your weapons. You had your weapons drawn, or weapons.
 
-[00:18:10] Clifford Stone:  
+[00:18:10] Clifford Stone (recording):  
 Oh, we had our weapons. I mean, you could even hear them chambering rounds. And the colonel there, lieutenant colonel, he went ahead and told everyone to check their fire, check their fire. Nobody fire.
 
-[00:18:24] Linda Moulton Howe:  
+[00:18:24] Linda Moulton Howe (recording):  
 And now it's up there. Everything is silent. You're in the tower. They're in the tower. Men are getting sick. What happened?
 
-[00:18:32] Clifford Stone:  
+[00:18:32] Clifford Stone (recording):  
 It hangs over there. There's a lot of. And this is a unique thing. Our radios didn't go dead. There was a lot of static. They did not go dead. We could go ahead and alternate channels on our radios, and we had I think four or five different pushes that we were using. As long as we alternated between those four or five, we could go ahead and communicate.
 
 [00:18:51] Art Bell:  
@@ -239,19 +239,19 @@ By the day now, by the day, I'm beginning to get more and more reports that are 
 [00:21:56] Linda Moulton Howe:  
 Yes, I agree. And before the break, Sergeant Stone said that as this huge, silent triangle hovered above them, their radios had static, but they could still communicate, and they call for help.
 
-[00:22:14] Clifford Stone:  
+[00:22:14] Clifford Stone (recording):  
 We went ahead and requested air support from Ramstein Air Force Base, and they scrambled some fighters to be on the ready to intercept if it crosses over into our territory because at this stage of the game it could go any place, and they were going to try to make an identification. I personally thought it wouldn't be any identification made, but they went to try to do that. I they scrambled the fighters to get them on station to where, if it crossed in, we could immediately lock on and make a determination as to whether they were their intentions were friendly or hostile. But we also could get some gun camera footage. Some of the aircraft came very close to the Fulda Gap. I'm sure a couple times even crossing over into it, taking some film footage of the craft.
 
-[00:23:09] Linda Moulton Howe:  
+[00:23:09] Linda Moulton Howe (recording):  
 And it stayed stock still while the airplane did that?
 
-[00:23:12] Clifford Stone:  
+[00:23:12] Clifford Stone (recording):  
 It stayed stock still, but after that happened, it started to move. It dipped like this. Like let's say this is the front. Here we are. The triangle is pointing this way. When it got over where it was, it turned like this very slowly, and it stopped. And when the fighters got on station, they started to take photographs. It went ahead and turned this way and started to go off like this. At which time the Soviet foxes hit up on it, and they gave pursuit. And that was the end of the situation. Everyone was briefed as to what they saw. They had to do drawings. Everyone was told that it was a new Soviet fighter that the Soviets were testing. I think they were calling the MiG-37.
 
 [00:23:57] Art Bell:  
 Yeah.
 
-[00:23:58] Clifford Stone:  
+[00:23:58] Clifford Stone (recording):  
 And it was their answer to the I take that back. It was a version of the MiG-37 that was a Soviet fighter that they converted into a Soviet bomber, and actually it wasn't as big as we were seeing.
 
 [00:24:16] Linda Moulton Howe:  
