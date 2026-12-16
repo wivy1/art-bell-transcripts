@@ -1302,7 +1302,7 @@ Instantly.
 Yes.
 
 [01:43:44] Charles Seife:  
-And David Deutsch thinks that by positing parallel universes, you can explain all of these effects in a very natural way. And there's quite a number of scientists who believe in what's called the many-worlds interpretation of quantum mechanics, that superposition and entanglement all are things happening on various parallel planes. For instance, a particle which is in superposition and I'm in two states at once, two places at once is really a particle in two different sheets, and the sheets are on top of each other.
+And David Deutsch thinks that by positing parallel universes, you can explain all of these effects in a very natural way. And there's quite a number of scientists who believe in what's called the many-worlds interpretation of quantum mechanics, that superposition and entanglement all are things happening on various parallel planes. For instance, a particle which is in superposition, an atom in two states at once, two places at once, is really a particle in two different sheets, and the sheets are on top of each other.
 
 [01:44:22] Art Bell:  
 Why doesn't this explain telepathy or something like that? In other words, a thought simultaneously occurring to two minds on opposite sides of the planet, just as an example.
