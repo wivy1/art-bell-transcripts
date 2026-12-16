@@ -1277,11 +1277,8 @@ This is Stanberry, Missouri.
 [00:49:27] Art Bell:  
 Are you arresting officer? Oh, you are the-
 
-[00:49:30] Michael Marcum:  
-Tom Hampton.
-
-[00:49:31] Caller 2 (Tom Hampton):  
-Hi, Mike. How you doing, boy?
+[00:49:30] Caller 2 (Tom Hampton):  
+I'm Tom Hampton. Hi, Mike. How you doing, boy?
 
 [00:49:32] Michael Marcum:  
 Hey, you've got my diary, don't you?
