@@ -11,7 +11,7 @@ From the High Desert and the Great American Southwest, I bid you all good evenin
 Well, I would not have believed it had I not seen it. It looks like there is going to be a medical marijuana proposal on the ballot here in Nevada. Now you bear in mind that Nevada is a place where possession marijuana is a felony. It's one of the toughest states in the union. That regard, but somehow, some way, they got it on. And you had to have I think a minimum requirement of 46,764 signatures. And they just it's like they didn't have it and then they had it. So the late news I have is that the medical marijuana initiative is on the Nevada ballot now. That should be really, really interesting to see what occurs. And while I'm on the subject of Nevada politics, something I almost talk, I never talk about. I don't think I ever talk about Nevada politics, much less Pahrump politics. But I live. Let me set this up for you. I live in a little town about 65 miles west of Las Vegas. Now, Las Vegas, at one time, was run very strictly. When Sheriff Moran was there, it was run very strictly. You didn't see gangs. You didn't see people getting in trouble on the street. You didn't see a lot of things, and that's because the sheriff was, you know, it was a sheriff, and he was fair, but he was very strict. Now, flash out to where I live here in little Pahrump, Nevada. We have a sheriff's race going on right now, and our current sheriff. Let's see. How can I put it? His name is Wade Lieseke, and he's fair. And he's strict, very strict. Now, in the race that's going on out here, they're calling him a Nazi. And let me put it to you this way: I don't want to see this guy out of office. I want to see Lieseke reelected, and the reason I want to see it is because I don't want to see my little town of Pahrump turn into Las Vegas. Las Vegas was once a place where you could walk safely about the streets without worry over your life. And I don't want to see our little frontier town of Pahrump turned into a clone of Las Vegas, which is a clone of Los Angeles, and I don't want to see the gangs, and I don't want to see a bunch of little sixteen-year-old thugs treated with kid gloves because they're not kids. You know, if a ninety-year-old lady gets beat up, she sure as hell doesn't care that he's sixteen. In other words, I don't want to see a liberal, and I'm afraid that's what's going to happen. So I hope Sheriff Lieseke remains right in office, and I intend to vote for him, keep him there, and keep Pahrump the very nice place that we intended for it to be when we moved out here to get away from all the other stuff. So, you know, from Art Bell, hey Wade Lieseke, go go go, reelect Sheriff Wade Lieseke. Totally unsolicited. That's my comment from here in Pahrump, because I'd like it to stay the place it was when I moved here. We'll be right back.
 
 [00:23:13] Art Bell:  
-Just to clarify, actually, you know, in my opinion, when Las Vegas began to go to hell, it was when actually Sheriff Moran took over from Sheriff Lamb. Lamb kept things in line. Moran kind of came in with the more liberal. It's a fine line, you know. I've worked with the police for a long time, and it's a very fine line they all walk indeed. And it's not black and white. There are gray areas of law enforcement, and frankly, I think that I don't want to see my community move over, you know, to the white line, where everything is liberalized and where the justice scales are tipped in favor of the bad guys. You follow me? I'm very concerned about that in my own little community, and you ought to be in yours too. And how the sheriff conducts himself has a lot to do with that. And Sheriff Lieseke here has kept our town a good place to live in. And you know we're growing. I mean, actually, did you know that Pahrump, Nevada, little town I live in, is the fastest growing by percentage community in the state of Nevada, which happens to be the fastest growing state in the whole country. So that makes us. That really makes us growing fast. And I think the temptation, once you begin to grow fast and get bigger, is to liberalize, particularly in law enforcement. And people come along and start calling you a Nazi and all the rest of it. And I'm totally uninterested in that kind of mudslinging. And so I want to keep our current sheriff. I really want to keep our current sheriff. That's my personal opinion, because it has to do with my personal little place to live. And in fact, if you look around you, Las Vegas was simply a very good example of a city that once was run fairly, but tough. I admit it, tough. You know, they didn't put up with any crap, gangbangers. You know they were shown the door, and I have no problem with that kind of law enforcement. Now, of course, you don't want what the critics say either, and you don't want a Nazi-like thing. Of course, you don't want that. That isn't what we have. That's simply what's being bannered about with election rhetoric of people who would like the job. So I don't want it to change here, and if it does change here, I'm going to be an unhappy camper. So I hope that Sheriff Lieseke remains right where he is, doing exactly what he's doing.
+Just to clarify, actually, you know, in my opinion, when Las Vegas began to go to hell, it was when actually Sheriff Moran took over from Sheriff Lamb. Lamb kept things in line. Moran kind of came in with the more liberal. It's a fine line, you know. I've worked with the police for a long time, and it's a very fine line they all walk indeed. And it's not black and white. There are gray areas of law enforcement, and frankly, I think that I don't want to see my community move over, you know, to the white line, where everything is liberalized and where the justice scales are tipped in favor of the bad guys. You follow me? I'm very concerned about that in my own little community, and you ought to be in yours too. And how the sheriff conducts himself has a lot to do with that. And Sheriff Lieseke here has kept our town a good place to live in. And you know we're growing. I mean, actually, did you know that Pahrump, Nevada, little town I live in, is the fastest growing by percentage community in the state of Nevada, which happens to be the fastest growing state in the whole country. So that makes us. That really makes us growing fast. And I think the temptation, once you begin to grow fast and get bigger, is to liberalize, particularly in law enforcement. And people come along and start calling you a Nazi and all the rest of it. And I'm totally uninterested in that kind of mudslinging. And so I want to keep our current sheriff. I really want to keep our current sheriff. That's my personal opinion, because it has to do with my personal little place to live. And in fact, if you look around you, Las Vegas was simply a very good example of a city that once was run fairly, but tough. I admit it, tough. You know, they didn't put up with any crap, gangbangers. You know they were shown the door, and I have no problem with that kind of law enforcement. Now, of course, you don't want what the critics say either, and you don't want a Nazi-like thing. Of course, you don't want that. That isn't what we have. That's simply what's being bantered about with election rhetoric of people who would like the job. So I don't want it to change here, and if it does change here, I'm going to be an unhappy camper. So I hope that Sheriff Lieseke remains right where he is, doing exactly what he's doing.
 
 [00:28:36] Art Bell:  
 This is interesting. Toronto, in Canada. Apparently, there they have staged a mock trial with regard to what occurred to the Titanic. Check this out, folks. Associated Press. If the Titanic went down today, what a gargantuan lawsuit there would be! Women and children first, indeed. That alone could trigger wrongful death suits based on sex discrimination claims. Can you imagine that? Isn't that absolutely correct? Isn't it? If the Titanic went down today, and the crew tried to insist that women and children go first, there would be wrongful death suits. So many you couldn't count them, from the men or the families of the men, charging sex discrimination. If the Titanic went down today, do you think it would be women and children first? How times change. West of the Rockies, you're on the air. Good morning.
@@ -683,7 +683,7 @@ Oh, in terms of disaster, some storms that man had never seen before. The effect
 You actually tried to get hold of me in Egypt when I was there.
 
 [01:12:26] Efiong Sam:  
-Oh yes, oh yes. We, you know you are radio talk show is the only station we know is deliquating to events, the stuff you talk about things that interest us, and we know this will be the best avenue for us to send this message to the entire, the whole world.
+Oh yes, oh yes. We, you know your radio talk show is the only station we know is dedicating to the events, the stuff you talk about things that interest us, and we know this will be the best avenue for us to send this message to the entire, the whole world.
 
 [01:12:48] Art Bell:  
 I guess you just missed me. I had just left Egypt when you got hold of me.
@@ -761,7 +761,7 @@ Yes. This is a wonderful one. See, this you know, in 1986, some people from this
 I understand that. Yeah.
 
 [01:17:40] Efiong Sam:  
-In coming this time is not to walk around from house to house, preaching healing, doing all this stuff that Christ did. No, that is a long, that that mission has been accomplished. At this end time is coming solely for one purpose: to judge mankind.
+He's coming this time. He's not to walk around from house to house, preaching healing, doing all this stuff that Christ did. No, that is a long, that that mission has been accomplished. At this end time, he's coming solely for one purpose: to judge mankind.
 
 [01:17:58] Art Bell:  
 To judge mankind. Yes.
@@ -863,7 +863,7 @@ Yes, I have two things I'm doing here. I told you earlier that I'm writing a scr
 Yes,
 
 [01:21:24] Efiong Sam:  
-To submit to some agencies here in Hollywood so that they can make a movie about the end time. And secondly, I recall from Calabar today. Before we were not allowed to reveal a message like this. The main reason this message being authorized to be revealed because the time is up.
+To submit to some agencies here in Hollywood so that they can make a movie about the end time. And secondly, I had a call from Calabar today. Before we were not allowed to reveal a message like this. The main reason this message being authorized to be revealed because the time is up.
 
 [01:21:51] Art Bell:  
 And that is is that the message?
@@ -899,7 +899,7 @@ Yeah, you see, if God does not reveal Himself even among His own people, you kno
 That's true. Many did not believe Him. That's true.
 
 [01:23:00] Efiong Sam:  
-Yeah. So the same thing is at this time, you know. So, but we're dusted up. What is going to happen from happening? No.
+Yeah. So the same thing is at this time, you know. So, but will that stop what is going to happen from happening? No.
 
 [01:23:07] Art Bell:  
 How long are you going to be in the United States?
@@ -941,7 +941,7 @@ You can stop over in Nigeria. The man is there will receive you.
 And then how would I know when I see? How would I know? Would I see him do something that regular men cannot do? How would I know?
 
 [01:25:11] Efiong Sam:  
-Well, I that's a little difficult for me because really, if you go and ask him, you are you God? It's not going to tell you nothing. Probably won't tell you anything. But he probably would take a little, you know, from one thing to another. If he gives you any his audience, which I hope he will. Believe me, as I'm talking to you now, he hears what we are talking about. That we are talking about him, and he might do wonderful things. You know, one man from India. There was a man from India who came there. Oh, a couple of years. I think in 1974.
+Well, I that's a little difficult for me because really, if you go and ask him, "Are you God?" He's not going to tell you nothing. Probably won't tell you anything. But he probably would take a little, you know, from one thing to another. If he gives you any his audience, which I hope he will. Believe me, as I'm talking to you now, he hears what we are talking about. That we are talking about him, and he might do wonderful things. You know, one man from India. There was a man from India who came there. Oh, a couple of years. I think in 1974.
 
 [01:25:49] Art Bell:  
 Yes.
@@ -1592,7 +1592,7 @@ Portland, Maine, yes, sir.
 My name is Harold. I have an interesting question to ask you. I don't know how you would answer this.
 
 [02:13:23] Art Bell:  
-Either why?
+Neither do I.
 
 [02:13:24] Caller 11 (Harold):  
 Ah, here we go. It's a deep philosophical question. I hear it. Every once in a while, you talk about religion, creation, and all that.
@@ -2183,7 +2183,7 @@ Good morning.
 Morning.
 
 [02:40:15] Caller 20:  
-I think we have a kind of a really subtle but misunderstood interpretation of the word believing, because my dictionary defines believing as having insufficient proof so as to know something, but that means inherent believing is doubt.
+I think we have a kind of a really subtle but misunderstood interpretation of the word believing, because my dictionary defines believing as having insufficient proof so as to know something, but that means inherent in believing is doubt.
 
 [02:40:31] Art Bell:  
 Well, well, inherent in believing is faith, sir. Faith means believing in something for which you have not tangible proof.
