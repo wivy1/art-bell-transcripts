@@ -889,11 +889,8 @@ Mm-hmm.
 [01:02:01] Richard C. Hoagland:  
 And I would commute back and forth. And at one point, I had three shows, and I I literally killed myself. You know, with with fatigue and all that. And I said I'm going to get out of this race. But as part of the shows, I had a rather sterling cast of interesting people come through town, and some of those people included the Star Trek cast, people like Leonard Nimoy and Bill Shatner and Gene Roddenberry and others, and science fiction greats like Fred Pohl and Isaac Asimov and people like that. And one day, Homer Newell came to town. Now, nobody in your audience-well, maybe not nobody, but not many-will remember the name of Homer Newell. Homer Newell, after NASA was created in 1958, became the first associate administrator for space science and applications under James Webb, who was appointed by Kennedy to be head of NASA in 1960 when Kennedy became president. Homer Newell, for reasons that now escape me, I guess he was lecturing at the at the Amherst or someplace. Came to Springfield, and through interesting machinations in January of 1967, just before the tragic Apollo fire that claimed the three astronauts' lives-Grissom, Chaffee, and White-Homer Newell was pushing my 1957 Chevy out of a snowbank in Springfield, Massachusetts, on the way to the radio station to do an interview on my show in the morning. When we got to the museum, he opened his briefcase and he showed me a whole bunch of stuff, and I still am thinking back: Why in the world was he taking all this time with someone who was obviously not on the landscape at that point?
 
-[01:03:39] Art Bell:  
-And
-
 [01:03:40] Richard C. Hoagland:  
-Among the things he showed me was that patch you see on the website. I had it from the horse's mouth in 1967. That patch is and was the official Apollo patch of the Apollo program, the symbol of Orion.
+And among the things he showed me was that patch you see on the website. I had it from the horse's mouth in 1967. That patch is and was the official Apollo patch of the Apollo program, the symbol of Orion.
 
 [01:04:01] Art Bell:  
 So it's real.
@@ -965,13 +962,10 @@ Yes, we're all much smarter, aren't we? So what I'm trying to do tonight, and I 
 All right, you know what I want to know next. We're at the top of the hour, Richard. When we come back, I want to know why, why they would go to all this trouble to deceive us in this way, because of what information? I'm sure you must have some thoughts on that. We'll be right back.
 
 [01:10:35] Richard C. Hoagland:  
-That night, the idea of how the solar system was open to us. In fact, Bob Heinlein was saying, and we have this on our website, that from this moment henceforth, Dick, all of human history will be known, you know, as before and after Neil Armstrong's lunar landing. Well, it turned out to be very prescient words because, in fact, that's exactly what's going to happen. It is now something like nine thousand six hundred and fifty some odd days since the lunar landing in July twentieth of nineteen sixty nine. How do we know that? Because at the top of the Enterprise website, in kind of metaphor to star dates, We have a lunar landing date computer calendar that Keith Rowland, our dear Scotty Rowland, has come up with. And so every time you log on to Enterprise, you will see that date change in terms of the decimals. It's nine six five seven dot three nine seven five six four, which counts down literally to the second in terms of the fractional times that elapsed since that night at eight seventeen p.m. Greenwich Mean Time when Neil Armstrong landed the Lunar Module Eagle at the Sea of Tranquility on the moon. Okay, that number is going to become important in a few minutes in our story. Incredibly important, and it was Keith who helped me figure this part out. And I want to give him proper credit
-
-[01:11:58] Art Bell:  
-Because
+That night, the idea of how the solar system was open to us. In fact, Bob Heinlein was saying, and we have this on our website, that from this moment henceforth, Dick, all of human history will be known, you know, as before and after Neil Armstrong's lunar landing. Well, it turned out to be very prescient words because, in fact, that's exactly what's going to happen. It is now something like nine thousand six hundred and fifty some odd days since the lunar landing in July twentieth of nineteen sixty nine. How do we know that? Because at the top of the Enterprise website, in kind of metaphor to star dates, We have a lunar landing date computer calendar that Keith Rowland, our dear Scotty Rowland, has come up with. And so every time you log on to Enterprise, you will see that date change in terms of the decimals. It's nine six five seven dot three nine seven five six four, which counts down literally to the second in terms of the fractional times that elapsed since that night at eight seventeen p.m. Greenwich Mean Time when Neil Armstrong landed the Lunar Module Eagle at the Sea of Tranquility on the moon. Okay, that number is going to become important in a few minutes in our story. Incredibly important, and it was Keith who helped me figure this part out. And I want to give him proper credit because everybody's joining in this.
 
 [01:11:58] Richard C. Hoagland:  
-Everybody's joining in this. This is this is democracy. This is what it's all about. This is how you really do science. You put bright minds together, and amazing convergences come out.
+This is this is democracy. This is what it's all about. This is how you really do science. You put bright minds together, and amazing convergences come out.
 
 [01:12:08] Art Bell:  
 All right.
