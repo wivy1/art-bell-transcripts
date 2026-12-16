@@ -1611,7 +1611,7 @@ Old green men run around here all the time.
 I hear you. I, I live in Pahrump, adjacent to or not far from Area 51, and we get the same questions all the time. And there are some good answers to it, by the way. All right, listen, Kevin. We're at the bottom of the hour. Hang tight. We'll be right back to you. My guest is Kevin Randle. The subject: ufology. I'm Art Bell, and this, of course, is CBC.
 
 [02:18:07] Ross Mitchell:  
-Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:18:29] Art Bell:  
 It is that. Good morning, I'm Art Bell. Do you know how many people out there?
