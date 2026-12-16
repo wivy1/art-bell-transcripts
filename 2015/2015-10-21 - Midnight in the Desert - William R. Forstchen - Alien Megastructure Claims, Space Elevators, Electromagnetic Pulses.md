@@ -146,10 +146,10 @@ And let's add it would revitalize the space program both through NASA and privat
 Ooh,
 
 [00:33:02] William R. Forstchen:  
-Whatever! Give us a positive vision of the future again. Are
+Whatever! Give us a positive vision of the future again.
 
 [00:33:08] Art Bell:  
-You hearing all the talk about M drives, professor?
+Are you hearing all the talk about M drives, professor?
 
 [00:33:12] William R. Forstchen:  
 Oh yes, yeah, yeah. There's so much fascinating stuff going on, and I know we're going to be talking a bit later about the book I wrote about the threat of EMP. And what I'm thinking about at this moment is there was a critic of the book that I wrote called Pillar to the Sky, which is about building a space elevator.
