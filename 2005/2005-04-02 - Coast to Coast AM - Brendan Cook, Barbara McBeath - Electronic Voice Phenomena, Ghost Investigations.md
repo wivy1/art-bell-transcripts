@@ -131,10 +131,10 @@ You talked about the the sauce that Ramona was able to figure out from the stuff
 Oh God, yes, Pizza Punch.
 
 [00:30:02] Caller 3 (Alessandra):  
-Pizza Punch, and I was just sort of curious about it. Is it a hot peppery thing, or you
+Pizza Punch, and I was just sort of curious about it. Is it a hot peppery thing, or…
 
 [00:30:06] Art Bell:  
-Really want it? Yeah, it's hot. I, it's an oil-based thing with many, many ingredients. And here's the maybe good news. Okay.
+You really want it? Yeah, it's hot. I, it's an oil-based thing with many, many ingredients. And here's the maybe good news. Okay.
 
 [00:30:15] Caller 3 (Alessandra):  
 Okay.
@@ -457,7 +457,7 @@ Yeah. I mean, you know, it's so so weird. We have had so many people write us, a
 It's a good thing. I I think that hard as it may be, you're going to have to maintain that because all of this is hard enough to believe. But if people saw a money motive, then then it would make it very difficult for you. It really would make it hard. know what? Earlier, I said I think they don't even take donations, but that's wrong. I I think you probably do, don't you?
 
 [00:53:21] Brendan Cook:  
-No, no,
+No, no, we don't.
 
 [00:53:22] Art Bell:  
 We've never been
