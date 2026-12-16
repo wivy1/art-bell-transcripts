@@ -19,46 +19,46 @@ It's XM, baby, and we're very serious. To call Art Bell, please manipulate your 
 [00:15:02] Art Bell:  
 Well, all right. This is dark matter, not some other show. So there's a couple of things I want to note here, and that is that it's kind of a different atmosphere. We have either three or four hours, you know, virtually to do anything we want. It's amazing how much time we have. If you deduct the commercial time, which is extremely minimal, from the totality of the three or four hour show, you'll find out you're getting a lot of content. So it's kind of like we can take our time and do things at a little or a bit of a leisurely pace. There's something I want you to hear, and this is as you know, well, I guess you know, or you may have heard that Jesse Marcel Jr. passed recently. A real loss. But I was able to dig up the voice of Jesse Marcel Senior. You know the guy who actually was there at Roswell, and I thought you'd be interested in a couple of things that he had to say. And it's certainly it's worth pondering as tonight we delve into what could be a Nevada Roswell, or may have been a Nevada Roswell. Listen very carefully. This is Jesse Marcel Sr. It's pretty interesting. Cover up.
 
-[00:16:34] Roswell Documentary Narrator:  
+[00:16:34] Leonard Nimoy (recording):  
 It began in Roswell, New Mexico, near White Sands and Alamogordo. Roswell was home base for many early tests of atom bombs and guided missiles. Here also, the practice of military stonewalling may have been perpetrated. The case began when Roswell businessman Dan Wilmot witnessed an amazing object over the town. His son tells the story.
 
-[00:16:59] Dan Wilmot Jr.:  
+[00:16:59] Paul Wilmot (recording):  
 This was their home in July of 1947, and it was one summer evening they were sitting out here. Dad looked up in the west and saw an object that came down and had lights blinking, and it was rather frightening to him, but he said all of a sudden it seemed to rock a little bit and sort of counterbalance itself, wiggle a little bit, then seemed to settle down, take off, and rapid rate of speed.
 
-[00:17:26] Roswell Documentary Narrator:  
+[00:17:26] Leonard Nimoy (recording):  
 The next day, reporters heard that the Air Force had found fragments of the mystery object crashed on a remote ranch northwest of Roswell. Excitement ran high until officials announced it was only a weather balloon. Major Jesse Marcel, in charge of the operation, now tells a far different story.
 
-[00:17:49] Jesse Marcel Sr.:  
-They took pictures, of course. They had a whole flock of microphones there. They wanted me to, they wanted some comments from me, but I wasn't that liberal to do that. So all I could do is keep a mouth shut, and General Ramey was the one who discussed or told the newspapers, I mean the newsman, what it was and to forget about it. It was nothing more than a weather observation balloon. Of course, we both knew differently.
+[00:17:49] Jesse Marcel Sr. (recording):  
+They took pictures, of course. They had a whole flock of microphones there. They wanted me to, they wanted some comments from me, but I wasn't at liberty to do that. So all I could do is keep a mouth shut, and General Ramey was the one who discussed or told the newspapers, I mean the newsman, what it was and to forget about it. It was nothing more than a weather observation balloon. Of course, we both knew differently.
 
-[00:18:18] Roswell Documentary Narrator:  
+[00:18:18] Leonard Nimoy (recording):  
 Major Marcel had to keep silent because of his strategic position at that time. He was in charge of all security and intelligence on atomic tests in the United States and the Pacific. Marcel retraced his secret recovery operation across the hot New Mexico desert.
 
-[00:18:37] Jesse Marcel Sr.:  
+[00:18:37] Jesse Marcel Sr. (recording):  
 We left Roswell perhaps around three thirty or four o'clock in the afternoon. As you can see it's flat. It is very difficult. In fact, with just verbal directions, we never would have found it. We had to follow the rancher out there.
 
-[00:18:56] Roswell Documentary Narrator:  
-The crash site was so remote; it took an entire day to drive there. The following morning,
+[00:18:56] Leonard Nimoy (recording):  
+The crash site was so remote; it took an entire day to drive there.
 
-[00:19:03] Jesse Marcel Sr.:  
-We went out to the site where the crash was, and what I saw, I couldn't believe. There was so much of it. It was scattered over such a vast area. So we proceeded to pick up as much of the debris as we could, loaded in a wagon. We filled that up. It took us a good part of the day to do that because there were such small fragments that we had to do a lot of picking. We found a piece of metal About a foot and a half to two feet wide and about two or three feet long. Felt like you had nothing in your hands. It wasn't any thicker than the foil out of a pack of cigarettes. But the thing about that got me is that you couldn't even bend it. You couldn't bend it. Even though the sleigh hammer would bounce off of it. So I knew that I had never seen anything like that before. And as of now, I don't know what it was.
+[00:19:03] Jesse Marcel Sr. (recording):  
+The following morning, we went out to the site where the crash was, and what I saw, I couldn't believe. There was so much of it. It was scattered over such a vast area. So we proceeded to pick up as much of the debris as we could, loaded in a wagon. We filled that up. It took us a good part of the day to do that because there were such small fragments that we had to do a lot of picking. We found a piece of metal About a foot and a half to two feet wide and about two or three feet long. Felt like you had nothing in your hands. It wasn't any thicker than the foil out of a pack of cigarettes. But the thing about that got me is that you couldn't even bend it. You couldn't bend it. Even though the sledgehammer would bounce off of it. So I knew that I had never seen anything like that before. And as of now, I don't know what it was.
 
-[00:19:58] Roswell Documentary Narrator:  
+[00:19:58] Leonard Nimoy (recording):  
 There is new evidence that the FBI then got into the case with a different cover story. Lawyer Peter Gersten, searching through declassified government documents, came across a mention of the Roswell case.
 
-[00:20:11] Peter Gersten:  
+[00:20:11] Peter Gersten (recording):  
 One of those documents related to an incident in Roswell, New Mexico, which indicated that the object which had crashed was an experimental kite. The FBI investigated the incident and determined that it was terrestrial, that it was from an organization which had been doing research in experimental kites.
 
-[00:20:33] Roswell Documentary Narrator:  
+[00:20:33] Leonard Nimoy (recording):  
 What did crash in this desert? A UFO? A weather balloon? A radar reflecting kite?
 
-[00:20:40] Jesse Marcel Sr.:  
+[00:20:40] Jesse Marcel Sr. (recording):  
 It was not anything from this earth that I'm quite sure of.
 
 [00:20:45] Art Bell:  
 All right.
 
-[00:20:45] Jesse Marcel Sr.:  
+[00:20:45] Jesse Marcel Sr. (recording):  
 Because I was being an intelligence officer, I was familiar with just about all materials used in aircraft and in our air travel. This was nothing like that. It could not be. It could not have been.
 
 [00:20:58] Art Bell:  
