@@ -1171,7 +1171,7 @@ Absolutely.
 Well,
 
 [01:18:29] Michael C. Luckman:  
-But then I mean, then again, aren't you know we have the you know the SETI project? I mean, was sent it was certainly I mean was sent out signals all over the place.
+But then I mean, then again, Art, you know we have the you know the SETI project? I mean, was sent it was certainly I mean was sent out signals all over the place.
 
 [01:18:39] Art Bell:  
 You know what? You know what? Actually, they sent one signal. SETI sent one signal from Arecibo, Michael, and then they've never sent one since. And one of the reasons they've never sent one is the same reason I just cited to you that many scientists have said it might not be a really bright idea to put a beacon out there and say here we are, you know.
