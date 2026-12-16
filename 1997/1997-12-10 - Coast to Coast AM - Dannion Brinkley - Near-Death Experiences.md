@@ -1638,7 +1638,7 @@ I think that hospice work, like what you're talking about, I mean, for people wh
 I bless you for that because you know I'll tell you, my parents have both passed, and my dad, bizarrely enough, he was very pragmatic and linear, logical person, but he got some very deep spiritual beliefs before he died, and he said, "I swear to you, if there's any way I can tell you what happens, I'll I will." And he did. It was a year and a half after he died, but I had a communication with him, and I know it was him.
 
 [02:23:33] Dannion Brinkley:  
-66 percent of all widowers, are in surveys, have some kind of contact. I don't have any doubt that you can get back. I know people like James Van Praagh and a guy, John. I can't think of John's last name, and George Anders, the other side.
+66 percent of all widowers, are in surveys, have some kind of contact. I don't have any doubt that you can get back. I know people like James Van Praagh and a guy, John. I can't think of John's last name, and George Anderson, the other side.
 
 [02:23:51] Art Bell:  
 You know, I had James Van Praagh on the phone. He's terrific. And I just got a fax from somebody who said Van Praagh was on Larry King last night.
