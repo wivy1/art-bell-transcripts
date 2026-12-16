@@ -389,7 +389,7 @@ Okay, CSETI has had contact with extraterrestrials. Is that correct?
 Yes, at `CSETI.org`, you'll see the kind of accounts and experiences we've had, and some of them are not always what people expect, you know. So obviously we've seen and have imaged craft and objects and spheres and what have you. But we've also had some very unusual electromagnetic signals come right into our site in very remote areas where there's no source of electromagnetic radiation at all, and we've recorded it. I think one of my assistants may have sent that to you.
 
 [01:15:23] Art Bell:  
-Well, it says something here about recent CSETI trainings and some tones that you sent that I guess began contact.
+Well, it says something here about recent CSETI trainings and some tones that you sent that I guess began contact, yes?
 
 [01:15:32] Steven M. Greer:  
 Yes, and they were. And in fact, one of them, the one at Mount Shasta, what was interesting about that tone, although when you just hear a recording of it, it's very difficult to get the dimensionality of it. Everyone who was there saw a three-dimensional shape, even though nothing was visible with the eyes, but the sound evoked a shape. I don't know if that makes any sense to you, but it was a very unusual multi-dimensional tone that came in and wrapped all around the group. It was fascinating, and we did get a small recording of it.
