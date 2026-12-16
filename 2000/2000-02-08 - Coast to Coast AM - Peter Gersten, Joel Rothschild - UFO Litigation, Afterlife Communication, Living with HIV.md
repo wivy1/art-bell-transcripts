@@ -2053,7 +2053,7 @@ Well, no, I mean, I didn't keep it as a secret, but it's not something that you 
 I have, yes.
 
 [02:41:17] Joel Rothschild:  
-It's a brilliant book, and I thought if you know he spoke so honestly and candid about that, or well, I certainly can talk about my my little tragedies.
+It's a brilliant book, and I thought if you know he spoke so honestly and candid about that horror, well, I certainly can talk about my my little tragedies.
 
 [02:41:29] Art Bell:  
 Little tragedies, not. I think not. Without
@@ -2062,10 +2062,10 @@ Little tragedies, not. I think not. Without
 Comparing them.
 
 [02:41:34] Art Bell:  
-Well, it's a it's a very brave thing you've done. In my opinion, coming forward, very very brave, and I don't know. I guess as Spock would say, all I can say to you is I hope you sell a lot of books. I hope a lot of people read them because those who have responded said they got a lot out of it. It really helped them, and as Spock would say, live long and prosper. And if
+Well, it's a it's a very brave thing you've done. In my opinion, coming forward, very very brave, and I don't know. I guess as Spock would say, all I can say to you is I hope you sell a lot of books. I hope a lot of people read them because those who have responded said they got a lot out of it. It really helped them, and as Spock would say, live long and prosper.
 
 [02:41:54] Joel Rothschild:  
-Spock Spock had one thing that I always wanted to have that I couldn't do with my book, the mind probe. Yeah. Nothing would be a greater gift than to be able to hook up that way, let other people simultaneously know these experiences are real. That's it. I wish I would have had it.
+And if Spock Spock had one thing that I always wanted to have that I couldn't do with my book, the mind probe. Yeah. Nothing would be a greater gift than to be able to hook up that way, let other people simultaneously know these experiences are real. That's it. I wish I would have had it.
 
 [02:42:11] Art Bell:  
 Good night, my friend.
