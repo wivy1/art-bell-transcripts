@@ -1485,7 +1485,7 @@ Exactly.
 But it isn't soundbite journalism, and it's not soundbite science. This is the process, and the reason that I was so intrigued with last night's reaction is that I heard an awful lot of Americans who have lived through this experience with us here at Enterprise, and they felt affronted by Mister. Rosenthal's slap in the face, because they participated, sometimes excruciatingly, in the journey.
 
 [02:14:31] Art Bell:  
-Yes, buddy. It's it's. Thank you, caller Richard. It's more important than that. It's more important than slams at you or slams at me. And actually, in this article, there was not a slam at me. I it simply identified my program, Heaven's Gate. There they slam me. What does bother me is agenda-driven editorial-type information presented as news when It's dangerous to the democracy that we claim to to have.
+Yes, buddy. It's it's. Thank you, caller Richard. It's more important than that. It's more important than slams at you or slams at me. And actually, in this article, there was not a slam at me. I it simply identified my program, Heaven's Gate. There they slam me. What does bother me is agenda-driven editorial-type information presented as news when it is not. And that is dangerous. It's dangerous to the democracy that we claim to to have.
 
 [02:15:07] Richard C. Hoagland:  
 Well, if you stand back and you you try to look at this objectively, what do we have? We have an agency, a government agency, that according to the First Amendment is getting a number of communications from citizens, from taxpayers, from
