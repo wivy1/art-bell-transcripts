@@ -49,13 +49,13 @@ Or else it didn't have a transponder on it.
 [00:10:43] Airline Crew Member (recording):  
 That's true.
 
-[00:10:44] Peter Davenport:  
+[00:10:44] Peter Davenport (recording):  
 Yeah. Okay. One.
 
 [00:10:46] Airline Crew Member (recording):  
 Yes. Since 1981, I was a fighter pilot with the Air Force.
 
-[00:10:51] Peter Davenport:  
+[00:10:51] Peter Davenport (recording):  
 Uh-huh.
 
 [00:10:52] Airline Crew Member (recording):  
@@ -115,19 +115,19 @@ This is a very good one, and I would like to play this. This guy, he has had a U
 [00:15:05] Mississippi Witness (recording):  
 So I just stood there and watched, and it looked to be about fifteen hundred feet northbound, and it stopped and hovered momentarily. This thing was huge, and I mean huge. Look looked to be about the size of a probably a DC ten. What was so strange about it? It didn't make any noise whatsoever. Me and my boys went out. We were outside. We're kind of out in the country, and it just everything's real quiet. Start to a good oh, I'd say a good three minutes. But at the angle that I was looking at it, I know for a fact that it stopped hovering.
 
-[00:15:55] Peter Davenport:  
+[00:15:55] Peter Davenport (recording):  
 Okay.
 
 [00:15:56] Mississippi Witness (recording):  
 And it was only brief, and then it continued on its northerly course. It had, it was triangular shaped in a sense. I couldn't tell the total outline, but the marking system of this, whatever it was it had nothing but white lights on it.
 
-[00:16:17] Peter Davenport:  
+[00:16:17] Peter Davenport (recording):  
 Okay.
 
 [00:16:18] Mississippi Witness (recording):  
 Ah, please.
 
-[00:16:20] Peter Davenport:  
+[00:16:20] Peter Davenport (recording):  
 Mhm.
 
 [00:16:21] Mississippi Witness (recording):  
