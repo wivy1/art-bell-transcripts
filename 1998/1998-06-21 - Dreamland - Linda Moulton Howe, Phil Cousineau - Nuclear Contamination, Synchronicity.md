@@ -707,7 +707,7 @@ Yeah. Hi, Art. This is Eric from Seattle, Washington.
 Hi, Eric.
 
 [01:19:33] Caller 1 (Eric):  
-And I've got to think. I got an example. Is years ago when I was in high school, my mom passed away, and I after she had died, I kind of considered my guardian angel, and I met who's my present wife now. We were up camping in the woods or driving down the road and stuff, and we had dated for a while, and I kind of you know thought to myself that oh, excuse me, I was thinking that you know if I should marry my wife, mom, you know, let me see some deer around this next corner. That very next corner, I come around. There's a band of deer, about 12 deer, and they still cross in the road, and I had to stop. And they come up. They were on the side of the hill there, and they all just kind of stopped, and they love, and you know, talk about your hair standing up on the end.
+And I've got to think. I got an example. Is years ago when I was in high school, my mom passed away, and I after she had died, I kind of considered my guardian angel, and I met who's my present wife now. We were up camping in the woods or driving down the road and stuff, and we had dated for a while, and I kind of you know thought to myself that oh, excuse me, I was thinking that you know if I should marry my wife, mom, you know, let me see some deer around this next corner. That very next corner, I come around. There's a band of deer, about 12 deer, and they're still crossing the road, and I had to stop. And they come up. They were on the side of the hill there, and they all just kind of stopped, and you know, talk about your hair standing up on the end.
 
 [01:20:26] Art Bell:  
 No, I do understand. Phil, into what category would you put that?
