@@ -664,10 +664,10 @@ It's going to be an interesting ride this morning. Emmanuel McLittle is my guest
 Take Coast to Coast AM with you anywhere on your mobile phone. Coast to Coast AM dot com can be conveniently accessed on your iPhone and most Android platforms, which means that you are never without your Coast to Coast AM fix. If you're a Coast to Coast Insider subscriber, you can listen to the show live in the middle of the night or previous shows, twenty four seven. Plus, you can browse all the great photos, videos, and news stories. Keeping up with Coast to Coast AM has never been easier with our Coast Insider service. Looking for the truth, you'll find it on Coast to Coast AM.
 
 [01:07:47] Unknown Speaker 1:  
-I get asked at so many places, " Do you really believe that we're being visited?" It's amazing how many people wonder about that. The visitations have been happening since the beginning of time. It
+I get asked at so many places, " Do you really believe that we're being visited?" It's amazing how many people wonder about that. The visitations have been happening since the beginning of time.
 
 [01:08:00] Unknown Speaker 2:  
-Is a very bizarre thing that is taking place. But we're having alien creatures visit this planet. Our government knows about it. They're telling us nothing about it. That is a very serious situation.
+It is a very bizarre thing that is taking place. But we're having alien creatures visit this planet. Our government knows about it. They're telling us nothing about it. That is a very serious situation.
 
 [01:08:13] Unknown Speaker 5:  
 Now we take you back past on Art Bell, Somewhere in Time.
