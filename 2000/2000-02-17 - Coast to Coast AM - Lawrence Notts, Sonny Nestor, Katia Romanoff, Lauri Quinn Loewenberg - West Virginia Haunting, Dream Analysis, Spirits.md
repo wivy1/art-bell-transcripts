@@ -2236,7 +2236,7 @@ Yeah, that's right, big time. So two o'clock in the morning at minus twenty five
 Yeah.
 
 [02:19:50] Caller 2 (Tim):  
-Read the Ride Act, the guys, and said, " Listen, if you're told to do something, you will do it."
+Read the riot act to the guys, and said, " Listen, if you're told to do something, you will do it."
 
 [02:19:55] Art Bell:  
 Yeah.
@@ -2605,10 +2605,7 @@ You think so?
 Yeah, it's probably another member of your soul group, and what's happening is your psyche's reaching out to them for additional psychic energy. So, if it's a contemporary process, you should try to seek that person out so you can pull your psychic energy. In fact, the process is actually called dream sharing, and a lot of the indigenous peoples engage in.
 
 [02:40:13] Art Bell:  
-There
-
-[02:40:14] Art Bell:  
-Are so many details. Checking this out, I mean, really checking it out. If Nazar getting on a plane and going to check it out would be something I could do, now I haven't decided it's something I'm gonna do.
+There are so many details. Checking this out, I mean, really checking it out. If necessary, getting on a plane and going to check it out would be something I could do, now I haven't decided it's something I'm gonna do.
 
 [02:40:26] Caller 6:  
 Uh huh. Well, I would just follow, you know, your feeling about it, your intuition, and if it feels like something you think you should do, it may be happening for a person here. I mean, a purpose. You've got a lot of things going on in your life. You've got a lot of pressures and all, and
