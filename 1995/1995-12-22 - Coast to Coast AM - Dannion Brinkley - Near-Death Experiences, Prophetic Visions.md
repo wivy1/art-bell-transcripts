@@ -114,16 +114,16 @@ So here I am home in this quiet life, and I'm talking to a friend because I rest
 Were you conscious?
 
 [00:16:07] Dannion Brinkley:  
-Oh, I was conscious, pal. I
+Oh, I was conscious, pal.
 
 [00:16:10] Art Bell:  
-Mean, when I ask conscious, I'm asking prior to the beginning of what you're going to call the NDE experience, or from the second you got hit physically with the lightning,
+I mean, when I ask conscious, I'm asking prior to the beginning of what you're going to call the NDE experience, or from the second you got hit physically with the lightning,
 
 [00:16:22] Dannion Brinkley:  
 Yeah,
 
 [00:16:22] Art Bell:  
-You were in the NDE at that second.
+You were in the NDE at that second?
 
 [00:16:24] Dannion Brinkley:  
 Oh no, no, I was on fire.
@@ -1027,7 +1027,7 @@ That kind of leads into my question to you, Dannion, is do you think that the wa
 All right, thank you. Avatar, does that ring a bell?
 
 [01:56:35] Dannion Brinkley:  
-Oh, yeah. And the other question was. Yeah, the other question was this: I believe that we, as I watch regression therapy, and I'm watching it, and with Wilford Lucas and Brian Weiss and some of the people who were monsters in the field. Sure. And it's because I get to to them because I'm like a big shot now. I get to walk up to them and ask them questions. You you know. Before, you know, I'm just this little guy. Still, this little guy, but I walk up to him and I can talk to him now. And I listen to these people speak very sanely, and how regression therapy as a as a therapeutic modality is seriously helping people get over a lot of things, a lot of problems that they're having emotionally and psychologically. So I can't deny it. I don't believe that everything is rooted in our past. I'm not a karma believer. I'm not a person that believes in karma that you got to always keep coming back here till you get it right. Because from what I saw, those of us who are here would never come for that reason. It would have to be less than ten or fifteen percent for you to come back to keep doing it till you get it right, but your first and main mission is is the evolution of the spiritual nature of all of creation, and somehow through some dynamic, this earth life does that for this particular system of spiritual growth, and that we're in this one little planet in a group of planets. I don't think we're by ourselves anymore, but we're in this particular group operating in our identity, and that that that in itself is one of the most powerful things that exists. That's the most powerful, and that we are here, and so all of us that are here are that way. So when when you say that you come back over and
+Oh, yeah. And the other question was. Yeah, the other question was this: I believe that we, as I watch regression therapy, and I'm watching it, and with Winafred Lucas and Brian Weiss and some of the people who were monsters in the field. Sure. And it's because I get to to them because I'm like a big shot now. I get to walk up to them and ask them questions. You you know. Before, you know, I'm just this little guy. Still, this little guy, but I walk up to him and I can talk to him now. And I listen to these people speak very sanely, and how regression therapy as a as a therapeutic modality is seriously helping people get over a lot of things, a lot of problems that they're having emotionally and psychologically. So I can't deny it. I don't believe that everything is rooted in our past. I'm not a karma believer. I'm not a person that believes in karma that you got to always keep coming back here till you get it right. Because from what I saw, those of us who are here would never come for that reason. It would have to be less than ten or fifteen percent for you to come back to keep doing it till you get it right, but your first and main mission is is the evolution of the spiritual nature of all of creation, and somehow through some dynamic, this earth life does that for this particular system of spiritual growth, and that we're in this one little planet in a group of planets. I don't think we're by ourselves anymore, but we're in this particular group operating in our identity, and that that that in itself is one of the most powerful things that exists. That's the most powerful, and that we are here, and so all of us that are here are that way. So when when you say that you come back over and
 
 [01:58:24] Dannion Brinkley:  
 Over on reincarnation, so that stuff from some past life experiences, uh huh, because you were here first to fight and to protect and keep a certain right, to perform a certain function. You're here second for yourself, and third for some kind of something you might have felt bad about or something you had to keep doing. Because by the time you got here, you were ancient and powerful and wondrous. This is not the place for the little league. This is the big league.
