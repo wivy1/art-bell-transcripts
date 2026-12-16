@@ -1251,7 +1251,7 @@ In.
 I'll tell you. You get a globe and you plot those earthquakes, and then you look across at the the latitude, about 850 miles north of Tokyo. Take a look, see. You're in for a major surprise. We're here at the bottom of the hour. We're going to break. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:43:16] Art Bell:  
-Good morning, everybody. Good to be here. For the lady who wanted the Cusco, you're hearing it now. This is Cusco. It's all over my show. And this is from a Permac, a Permac One, as a matter of fact, and yes, the lady was right. That is me. I fell in love with that music. Absolutely fell in love with it. It's wonderful. Back to the phones again. Wildcard line, you're on the air. Good morning.
+Good morning, everybody. Good to be here. For the lady who wanted the Cusco, you're hearing it now. This is Cusco. It's all over my show. And this is from Apurimac, Apurimac One, as a matter of fact, and yes, the lady was right. That is me. I fell in love with that music. Absolutely fell in love with it. It's wonderful. Back to the phones again. Wildcard line, you're on the air. Good morning.
 
 [01:43:46] Caller 23:  
 Hello.
@@ -1299,7 +1299,7 @@ Also. Okay, well, I'm glad you've got us.
 Thank you very much.
 
 [01:44:53] Art Bell:  
-Thank you. Hi, Art, from the night shift at Rome and Haas, Texas Inc. Chemical Plant in Houston, Texas. We listen every night on 740 KTRH. Your nightly discussion and topics set the tone for our nightly discussion as we pass the time here at work. Well, I wonder what they're talking about this morning. Love Dreamland, he says. Don't forget, we've got a a former astronaut coming on this weekend. Even though he did not fly, he was due to go on the Mars mission, man Mars mission that we now only dream about. He would have been in. Those of you that saw Apollo 13 know, and he would have heard a lot of astronaut talk. You can be sure, this coming Sunday on Dreamland, we will ask him about it. You can be sure. West of the Rockies, you're on the air. Hi.
+Thank you. Hi, Art, from the night shift at Rohm and Haas Texas, Inc., a chemical plant in Houston, Texas. We listen every night on 740 KTRH. Your nightly discussion and topics set the tone for our nightly discussion as we pass the time here at work. Well, I wonder what they're talking about this morning. Love Dreamland, he says. Don't forget, we've got a a former astronaut coming on this weekend. Even though he did not fly, he was due to go on the Mars mission, man Mars mission that we now only dream about. He would have been in. Those of you that saw Apollo 13 know, and he would have heard a lot of astronaut talk. You can be sure, this coming Sunday on Dreamland, we will ask him about it. You can be sure. West of the Rockies, you're on the air. Hi.
 
 [01:45:55] Caller 24 (Doctor Democrat):  
 Doctor Democrat.
@@ -1714,7 +1714,7 @@ Exactly.
 All right, sir. Thank you very much. World peace through pot. You will smoke your joint. You will do it now. We will monitor you. You will be stoned or you're out of here. Ah, it's a big full moon out there. Have you seen the moon out there? Go take a look. I love. I. I would rather do a full moon show than any other kind of show in the world. West of the Rockies, you're on the air. And there is a further demonstration of the lunar cycle. A wild card line, you're on the air.
 
 [01:58:44] Caller 29 (Anti-Extremist):  
-Ah yes, I'm calling from K E N I country.
+Ah yes, I'm calling from KENI country.
 
 [01:58:47] Art Bell:  
 Up in Anchorage.
