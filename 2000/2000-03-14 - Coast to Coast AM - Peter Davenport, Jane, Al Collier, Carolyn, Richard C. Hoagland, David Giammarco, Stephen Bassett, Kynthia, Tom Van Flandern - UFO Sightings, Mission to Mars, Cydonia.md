@@ -1079,7 +1079,10 @@ I don't know. I-
 Can see I was sitting here, but my
 
 [01:34:15] Art Bell:  
-I mean, it depends on when you watch the news. They were talking about how you know the political candidates are mopping up and getting delegates. So, well, this was on Super Tuesday. I mean, this is when everybody showed it up on the Republican and Democratic.
+I mean, it depends on when you watch the news. They were talking about how you know the political candidates are mopping up and getting delegates. So,
+
+[01:34:22] Richard C. Hoagland:  
+Well, this was on Super Tuesday. I mean, this is when everybody showed it up on the Republican and Democratic.
 
 [01:34:27] Richard C. Hoagland:  
 No, I'm talking about a much more fundamental story. Today was the story of the Human Genome Project.
