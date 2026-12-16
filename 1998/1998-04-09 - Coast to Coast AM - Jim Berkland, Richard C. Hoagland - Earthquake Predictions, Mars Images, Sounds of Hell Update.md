@@ -1010,7 +1010,7 @@ It says an earthquake fault that runs under Dodger Stadium, Central
 Elysian Park Fault. We've known about it for years. We didn't know how active it was until after the Whittier quake in 1987 on October 1st. And I had just dropped my daughter off at UCLA and said, " Hey, we're due for a big quake." And she said, " Oh, great, Dad! You know I like quakes." And I said, " This may be bigger than what you want."
 
 [01:13:47] Art Bell:  
-Yeah, the Washington Post, Jim says, the fault could generate an earthquake of magnitude 6.5 to 6.8. This is from the Washington Post now. If that were to occur in Los Angeles, what would it do?
+Yeah, the Washington Post, Jim, says the fault could generate an earthquake of magnitude 6.5 to 6.8. This is from the Washington Post now. If that were to occur in Los Angeles, what would it do?
 
 [01:14:01] Jim Berkland:  
 Well, it would certainly be worse than the World Series earthquake, which was some 60 miles away from San Francisco. And in fact, the Elysian Park Fault and the intersects with the Newport-Inglewood Fault. Newport-Inglewood Fault, which gave us the Long Beach quake in 1933, on the day of the eclipse of the moon, it was March 10th, and it was described, discussed in that all that wild movie about the volcano erupting in Los Angeles. They described the Elysian Park fault and the Newport-Inglewood Fault, but the idea of a volcano erupting is totally out of the picture. No, no, no, worry about that. But a big earthquake is something else.
