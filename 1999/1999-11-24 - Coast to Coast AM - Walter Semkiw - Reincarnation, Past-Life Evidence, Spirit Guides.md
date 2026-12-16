@@ -2021,10 +2021,10 @@ God.
 Are you?
 
 [02:41:14] Caller 14:  
-No, not at all. I heard that that guy on the air the other day there, and I'm a Kansas farmer, raise cows, and listen to your program. By the way,
+No, not at all. I heard that that guy on the air the other day there, and I'm a Kansas farmer, raise cows, and listen to your program. 
 
 [02:41:26] Art Bell:  
-Turn turn your radio off, please.
+By the way, turn turn your radio off, please.
 
 [02:41:27] Caller 14:  
 Oh, I'm sorry about
