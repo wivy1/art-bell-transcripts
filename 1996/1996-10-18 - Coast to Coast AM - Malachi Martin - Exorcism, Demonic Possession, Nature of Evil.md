@@ -1354,13 +1354,7 @@ Answer was many answers were flippant, yeah. But many answers were they would co
 From Fort Myers, Florida. How you doing, Doctor?
 
 [02:37:13] Malachi Martin:  
-How
-
-[02:37:13] Caller 3:  
-You
-
-[02:37:13] Malachi Martin:  
-Doing? That. What's on your mind?
+How you doing? That. What's on your mind?
 
 [02:37:15] Caller 3:  
 Okay, it's something that's been worrying me. How a lot of leaders, religious leaders like the Pope and Mother Teresa, and even you know, political like George Yeltsin is you know very ill.
@@ -1858,10 +1852,10 @@ The role of the séance is chiefly this: it leads you open to invasion, because 
 A sitting duck. All right. First time caller line. You're on the air with Doctor Malachi Martin. Hello.
 
 [03:14:29] Caller 7 (Rita):  
-Hi. This is Rita. Yes,
+Hi. This is Rita.
 
-[03:14:31] Art Bell:  
-Rita.
+[03:14:31] Malachi Martin:  
+Yes, Rita.
 
 [03:14:31] Caller 7 (Rita):  
 I have a question. My sister-in-law that lives with us is mentally retarded.
