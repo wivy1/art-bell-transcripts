@@ -818,7 +818,7 @@ No, no one knows knew him as a close friend unless he was doing a project with y
 I'm sorry to interrupt. Good, good, good enough. West of the Rockies. You're on the air with Micheal Sunanda.
 
 [01:49:02] Caller 11 (Jeremy):  
-Hey, how you doing? This is Jeremy. I'm in Gresh, Oregon.
+Hey, how you doing? This is Jeremy. I'm in Gresham, Oregon.
 
 [01:49:06] Art Bell:  
 Yes, sir.
