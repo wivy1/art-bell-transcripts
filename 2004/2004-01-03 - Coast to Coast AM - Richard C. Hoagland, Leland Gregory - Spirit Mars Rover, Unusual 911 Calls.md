@@ -3766,13 +3766,13 @@ Take away eight.
 Uh huh.
 
 [02:28:55] 911 caller 25 (recording):  
-Guess what?
+Is what?
 
 [02:28:56] Unknown Speaker 24 (recording):  
 You tell me. How much do you think it is?
 
 [02:28:57] 911 caller 25 (recording):  
-I know one.
+I don't know, one?
 
 [02:29:00] Unknown Speaker 24 (recording):  
 No. How old are you?
