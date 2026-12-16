@@ -145,16 +145,16 @@ So they say.
 Yeah, I really appreciate the story. Thank you. I've heard similar stories. There was a, believe I think it was Homicide: Life on the Street, a very famous series in which a man, in a similar fashion, was squeezed by a subway train, and they actually got the train stopped, and it hit him about midline, in other words, right across the stomach. And as long as that subway was in place, much as the man just talked about the arms around the missile, the blood flow or the blood pressure in the upper part of the body stayed roughly, well, kept him alive. But the very moment, of course, they moved the train or changed anything. Blood pressure immediately dropped, and the man passed away. So, what that man just had to say about Kilo Eleven was entirely possible. What followed, with that alarm going off on a nightly basis, is well. It's why we're here talking about ghosts. Many times, spirits appear, and this is a part of life after death that I would love to have solved, because I think it kind of makes us all a little nervous. It sometimes appears as though a spirit or an echo of a spirit, if you will, remains continually setting off alarms, or you know, people getting a glimpse of the same thing again and again, like a terrible tape loop, like something that wasn't finished. Wildcard line, you're on the air. Good morning.
 
 [00:17:29] Caller 4 (Herbert):  
-Hi. How are you? It's
+Hi. How are you? It's a pleasure to talk to you.
 
 [00:17:32] Art Bell:  
-A pleasure to talk to you. It's good to have you too. But you're also on a cell phone.
+It's good to have you too. But you're also on a cell phone.
 
 [00:17:35] Caller 4 (Herbert):  
-Yeah. I hope the distortion's not too bad for you. It will clear
+Yeah. I hope the distortion's not too bad for you. It will clear up.
 
 [00:17:39] Art Bell:  
-Up. Not too good at the moment, but go ahead and give it a try.
+Not too good at the moment, but go ahead and give it a try.
 
 [00:17:43] Caller 4 (Herbert):  
 Okay. My name is Herbert. I'm a truck driver.
