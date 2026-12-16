@@ -814,10 +814,10 @@ That sounds so strange. Adair Butchins is my guest from London, England, where I
 Yeah. The consensus of astronomers measures time from the Big Bang, but the dissident voices of Fred Hoyle, Gold, Bondi, and Narlikar postulate a steady-state theory that advocates the eternal existence of the universe without beginning or end. There are some good reasons, observational evidence, which provides strong reason for discounting such a theory. The evidence is that the universe, observationally, was different in the past. This takes the form, firstly, of radio telescope observations. When we look at distant objects in the universe, we are in fact looking backwards in time because of the finite speed of light. The more distant the object, as measured by the redshift, the further back in time we see it. Now, if the steady state theory were true, then the past would look exactly like the present, as far as these radio observations are concerned.
 
 [01:29:30] Art Bell:  
-Unless there's a constant oscillation of some sort going on. I mean, after all, our observations are very macro indeed in terms of the totality of time. They're very macro indeed. So, what if we're observing some simple oscillation that's part of a bigger oscillation that's never ending? But that isn't the
+Unless there's a constant oscillation of some sort going on. I mean, after all, our observations are very macro indeed in terms of the totality of time. They're very macro indeed. So, what if we're observing some simple oscillation that's part of a bigger oscillation that's never ending?
 
 [01:29:49] Adair Butchins:  
-Theory of the steady state theorem. Is that everything should what is called the perfect cosmological principle, in which everything should be the same all the time? Far as their theory goes, this continuous creation of matter would carry on at exactly the same rate all the time. It seems that the universe was much more congested in the past.
+But that isn't the theory of the steady state theorem. Is that everything should what is called the perfect cosmological principle, in which everything should be the same all the time? Far as their theory goes, this continuous creation of matter would carry on at exactly the same rate all the time. It seems that the universe was much more congested in the past.
 
 [01:30:15] Art Bell:  
 Yes, indeed, things are changing. But as I explained, it doesn't totally rule out the steady state theory. I mean, there could be oscillations within oscillations, and so forth.
