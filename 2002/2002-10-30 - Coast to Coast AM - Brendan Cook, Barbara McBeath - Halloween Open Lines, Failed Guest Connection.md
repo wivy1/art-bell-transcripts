@@ -213,10 +213,16 @@ If my back became normal again, yeah, that'd be a miracle. All right. Yeah. I ca
 Okay, and the other question is: Is the show going to go back to five hours?
 
 [00:32:29] Art Bell:  
-I can't answer. No, I don't know the answer to that either. Yeah. So I've been a big help. Thank you very much for calling, and take care. No, no, no. Answer is I don't know. And as far as miracles are concerned, well, I don't know about that either. There are miracles, but whether they occur in these sorts of areas or not, I don't know. First-time caller line, you're on the air. Hello.
+I can't answer. No, I don't know the answer to that either. Yeah. So I've been a big help. Thank you very much for calling, and take care. No, no, no. Answer is I don't know. And as far as miracles are concerned, well, I don't know about that either. There are miracles, but whether they occur in these sorts of areas or not, I don't know. First-time caller line, you're on the air.
 
 [00:32:54] Caller 5:  
-Hey, good morning, or good. Well, actually, good evening. I'm here in town.
+Hello.
+
+[00:32:54] Art Bell:  
+Hey, good morning, or good. Well, actually, good evening.
+
+[00:32:56] Caller 5:  
+I'm here in town.
 
 [00:32:57] Art Bell:  
 Oh, in Pahrump?
