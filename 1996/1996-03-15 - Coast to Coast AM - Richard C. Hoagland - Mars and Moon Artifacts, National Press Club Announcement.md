@@ -115,7 +115,7 @@ We have NASA photographs of astronauts amid the ruins on the moon. Furthermore, 
 Holy mackerel!
 
 [00:12:04] Richard C. Hoagland:  
-This is as as the as the science editor for Popular Mechanics said to me today when he made his date to come and see all these. He said, " Hogan," he said, " This is the is the event of the millennium." If you've got the goods, and we do,
+This is as as the as the science editor for Popular Mechanics said to me today when he made his date to come and see all these. He said, " Hogan," he said, " This is the is the event of the millennium if you've got the goods." And we do.
 
 [00:12:18] Art Bell:  
 And you do, might I ask, because everybody's going to Richard, are any of these photographs yet up on the internet?
@@ -969,7 +969,7 @@ Now I specifically wanted to do this program, not only because I'm a fan of Gret
 I am too,
 
 [01:13:36] Richard C. Hoagland:  
-But because there is a major legal question here, and it was brought up by the science editor of Popular Mechanics today, who told me on the phone this morning that he's going to be there with bells on because this is the event of the millennium. If we've got the goods,
+But because there is a major legal question here, and it was brought up by the science editor of Popular Mechanics today, who told me on the phone this morning that he's going to be there with bells on because this is the event of the millennium if we've got the goods.
 
 [01:13:49] Art Bell:  
 You bet.
