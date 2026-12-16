@@ -1420,25 +1420,25 @@ Yeah.
 [01:27:12] Art Bell:  
 Okay, here we go. Really?
 
-[01:27:15] Unknown Speaker 10:  
+[01:27:15] Unknown Speaker 10 (recording):  
 We know that there was a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush?
 
-[01:27:20] Brendan Cook:  
+[01:27:20] Brendan Cook (recording):  
 No. Well,
 
-[01:27:22] Unknown Speaker 10:  
+[01:27:22] Unknown Speaker 10 (recording):  
 Sweet Smell of Sagebrush is Stanley Hudson. We share four different times, and he talks about the dungeon, so we know that there was a dungeon.
 
-[01:27:29] Brendan Cook:  
+[01:27:29] Brendan Cook (recording):  
 He was an inmate.
 
-[01:27:30] Unknown Speaker 10:  
+[01:27:30] Unknown Speaker 10 (recording):  
 Yeah. Okay. Four times. Four different times, and he talks about the dungeon, so we know that.
 
 [01:27:37] Art Bell:  
 My.
 
-[01:27:37] Unknown Speaker 10:  
+[01:27:37] Unknown Speaker 10 (recording):  
 Four different times, and he talks about the dungeon, so we know that.
 
 [01:27:41] Art Bell:  
@@ -1471,19 +1471,19 @@ I mean, a scream like that would have stopped everybody cold. Here, here it is o
 [01:28:23] Unknown Speaker 11:  
 Be running to see Roy.
 
-[01:28:24] Unknown Speaker 10:  
+[01:28:24] Unknown Speaker 10 (recording):  
 We know that there is a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush?
 
-[01:28:29] Brendan Cook:  
+[01:28:29] Brendan Cook (recording):  
 No.
 
-[01:28:32] Unknown Speaker 10:  
+[01:28:32] Unknown Speaker 10 (recording):  
 Famous brushes, Stanley Hudson, was here four different times, and he talks about the dungeon. So we know that there was a dungeon.
 
-[01:28:38] Brendan Cook:  
+[01:28:38] Brendan Cook (recording):  
 He was an inmate.
 
-[01:28:39] Unknown Speaker 10:  
+[01:28:39] Unknown Speaker 10 (recording):  
 Yeah. Okay. Four times. Four different times, and he talks about the dungeon. So we know that. Four different times, and he talks about the dungeon. So we know that.
 
 [01:28:50] Art Bell:  
@@ -1675,7 +1675,7 @@ Yes, this was actually recorded on the laptop. Yes.
 [01:36:06] Art Bell:  
 All right, folks. Here it comes. Listen carefully.
 
-[01:36:09] Brendan Cook:  
+[01:36:09] Brendan Cook (recording):  
 Okay, I'll go see how this sounds on the laptop.
 
 [01:36:23] Art Bell:  
@@ -1720,7 +1720,7 @@ Yeah. So there's, I don't have a problem with it. I don't feel threatened, and I
 [01:37:18] Art Bell:  
 It's a good point, and perhaps they cannot reach across whatever barrier they have crossed to, to, to do whatever it is they threaten. Listen again. Here it is one more time.
 
-[01:37:32] Brendan Cook:  
+[01:37:32] Brendan Cook (recording):  
 See how much stands on the laptop.
 
 [01:37:44] Art Bell:  
@@ -1819,10 +1819,10 @@ Or it could be he's dead. Actually, I-I can hear he's dead when I listen to this
 [01:44:27] Art Bell:  
 All right. Well, inevitably, you know, during the last hour of the program, we usually have an opportunity for people to call in, and I will be ready to go back and re-listen to some of these folks if you think something else was said, and we're perfectly willing to consider it. Here it is.
 
-[01:44:41] Brendan Cook:  
+[01:44:41] Brendan Cook (recording):  
 Okay. This is our second recording from. We are now getting ready to leave.
 
-[01:44:50] Unknown Speaker 12:  
+[01:44:50] Unknown Speaker 12 (recording):  
 He's dead. He's dead. He's dead.
 
 [01:44:59] Art Bell:  
@@ -1842,10 +1842,10 @@ I don't know. But then again, remember this was or was a mental health facility.
 [01:45:30] Art Bell:  
 Yeah, very good point. All right, one more time.
 
-[01:45:33] Brendan Cook:  
+[01:45:33] Brendan Cook (recording):  
 Okay, this is our second recording from, and we are now getting ready to leave.
 
-[01:45:41] Unknown Speaker 12:  
+[01:45:41] Unknown Speaker 12 (recording):  
 It's dead.
 
 [01:45:50] Art Bell:  
@@ -2070,7 +2070,7 @@ You can. There is a deep, low voice in that recording.
 [01:59:38] Art Bell:  
 Yes, I heard it the last time. I'm going to play it again now, and everybody listen very carefully and see if you make of that what those people did.
 
-[01:59:52] Unknown Speaker 13:  
+[01:59:52] Unknown Speaker 13 (recording):  
 Help me. Help me.
 
 [01:59:55] Art Bell:  
@@ -2088,7 +2088,7 @@ Okay, you're going to hear Brendan ask. He was down in the basement of the witch
 [02:02:01] Art Bell:  
 Oh, that sounds like a very direct response. Here we go.
 
-[02:02:05] Brendan Cook:  
+[02:02:05] Brendan Cook (recording):  
 Did you scratch that lady? Why would you
 
 [02:02:18] Art Bell:  
@@ -2103,7 +2103,7 @@ I see. I don't like that. You know, if if you're just catching sort of random bi
 [02:02:51] Brendan Cook (recording):  
 Did you scratch that lady? Why would you do that?
 
-[02:02:59] Unknown Speaker 15:  
+[02:02:59] Unknown Speaker 15 (recording):  
 [unclear: To cause her pain.] [unclear: To cause her pain.] [unclear: To cause her pain.]
 
 [02:03:04] Art Bell:  
@@ -2127,10 +2127,10 @@ All right. Now this one, and again, this is relevant to the last last clip. You'
 [02:04:16] Art Bell:  
 Cut you. All right. Here we go.
 
-[02:04:19] Barbara McBeath:  
+[02:04:19] Barbara McBeath (recording):  
 And what is transpiring here? Is it something that's fearful to you?
 
-[02:04:23] Unknown Speaker 16:  
+[02:04:23] Unknown Speaker 16 (recording):  
 Yes.
 
 [02:04:34] Art Bell:  
@@ -2142,10 +2142,10 @@ There have been people that have heard it. Also, they hear it as " I'll catch yo
 [02:04:49] Art Bell:  
 Hey, let me try listening to it that way.
 
-[02:04:53] Barbara McBeath:  
+[02:04:53] Barbara McBeath (recording):  
 And what is transpiring here? Is it something that's spiritual?
 
-[02:04:58] Unknown Speaker 16:  
+[02:04:58] Unknown Speaker 16 (recording):  
 Yes.
 
 [02:05:02] Art Bell:  
@@ -2220,7 +2220,7 @@ On this one, this is at a different location. we went on an investigation. We ar
 [02:08:07] Art Bell:  
 Here we go.
 
-[02:08:09] Unknown Speaker 18:  
+[02:08:09] Unknown Speaker 18 (recording):  
 Do you want to come talk to us? Is there something you'd like us to know?
 
 [02:08:23] Art Bell:  
@@ -2244,7 +2244,7 @@ Yeah, it could be.
 [02:09:15] Art Bell:  
 Could be. All right, here it is again.
 
-[02:09:17] Unknown Speaker 18:  
+[02:09:17] Unknown Speaker 18 (recording):  
 Do you want to come talk to us? Is there something you'd like us to know?
 
 [02:09:32] Art Bell:  
@@ -2501,7 +2501,7 @@ Number ten. Yep. All right. While we've got this caller on the line, let's let's
 [02:20:32] Brendan Cook (recording):  
 Oh, that can't be good.
 
-[02:20:36] Unknown Speaker 21:  
+[02:20:36] Unknown Speaker 21 (recording):  
 [unclear: He] broke my neck. [unclear: He] broke my neck. [unclear: He] broke my neck.
 
 [02:20:44] Art Bell:  
