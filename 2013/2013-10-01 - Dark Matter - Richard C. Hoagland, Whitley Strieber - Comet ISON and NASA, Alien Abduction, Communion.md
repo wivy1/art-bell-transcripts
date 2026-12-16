@@ -464,7 +464,7 @@ Okay, this is an exquisite ISON Simulation. Company name is right on the page, a
 Right.
 
 [00:40:48] Richard C. Hoagland:  
-This is the the the single shot, the photo I I grabbed for tonight. Tonight, ISON moves around six and a half million miles above the northern hemisphere of Mars. We have assets at Mars. We have the Curiosity rover and the Opportunity rover on the surface. When I say we, I mean the United States.
+This is the single shot, the photo I I grabbed for tonight. Tonight, ISON moves around six and a half million miles above the northern hemisphere of Mars. We have assets at Mars. We have the Curiosity rover and the Opportunity rover on the surface. When I say we, I mean the United States.
 
 [00:41:10] Art Bell:  
 Can I ask two fast questions?
@@ -2022,7 +2022,7 @@ Yes. How you doing?
 Fine.
 
 [03:23:03] Caller 12:  
-Great. Hey, listen. I I I was listening to you the other day, and you were telling me that you're from. Well, you spent some time in Alaska.
+Great. Hey, listen. I was listening to you the other day, and you were telling me that you're from. Well, you spent some time in Alaska.
 
 [03:23:13] Art Bell:  
 I did.
@@ -2049,7 +2049,7 @@ Because it didn't happen to.
 I'm sorry. You know, it's getting-it's getting a little confusing these days. We're mixing what we call reality TV in with actual documentaries and pseudo documentaries, and what's real and what's not real. Right, it's getting a little hard to discern.
 
 [03:24:15] Whitley Strieber:  
-It is getting, and I I I would have I I wasn't too in favor of it of of what the way he went about it, but you know, it's I guess when what was it Blair Witch Project and then Paranormal Activity came out.
+It is getting, and I would have I I wasn't too in favor of it of of what the way he went about it, but you know, it's I guess when what was it Blair Witch Project and then Paranormal Activity came out.
 
 [03:24:31] Art Bell:  
 Oh yes,
@@ -2067,7 +2067,7 @@ Yeah, I want to plug my my website, `unknowncountry.com`. It's among the coolest
 Well, yours now.
 
 [03:25:28] Whitley Strieber:  
-Yeah, and well, I I I thought it was a wonderful program and I loved it. I loved what you guys did, and we still use the same theme song, theme music that Ramona picked so many years ago. Now this weekend we have Peter Levenda, who is a fascinating man, an adventurer. He's just back from the Far East, bringing with him some of the most remarkable and unexpected stories about Adolf Hitler that you will ever hear.
+Yeah, and well, I thought it was a wonderful program and I loved it. I loved what you guys did, and we still use the same theme song, theme music that Ramona picked so many years ago. Now this weekend we have Peter Levenda, who is a fascinating man, an adventurer. He's just back from the Far East, bringing with him some of the most remarkable and unexpected stories about Adolf Hitler that you will ever hear.
 
 [03:26:01] Art Bell:  
 Yeah, I've heard about this man. I've heard about him, and I guess he's got a whale of a bunch of stories to tell.
