@@ -2201,7 +2201,7 @@ I'm sorry. Go ahead. Go ahead, Richard. I'm sorry.
 [01:43:22] Richard C. Hoagland:  
 There is a difference semantically and grammatically between being in error and perpetrating an absolute knowledgeable falsehood, telling a lie.
 
-[01:43:33] Robert A.M. Stephens:  
+[01:43:33] Art Bell:  
 Agreed.
 
 [01:43:33] Richard C. Hoagland:  
