@@ -1520,7 +1520,7 @@ Well, yeah, they order from me.
 They order from you.
 
 [01:10:55] Stan Johnson:  
-Yeah, I got the. They order from me. They can get it better if they order from me. Can not autographed it depending what they they what they want to.
+Yeah, I got the. They order from me. They can get it better if they order from me. And I'll autograph it depending what they they what they want to.
 
 [01:11:02] Art Bell:  
 So you'll send them an autographed version.
