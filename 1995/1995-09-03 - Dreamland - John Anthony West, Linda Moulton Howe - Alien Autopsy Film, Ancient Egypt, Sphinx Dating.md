@@ -172,7 +172,7 @@ Well, it wasn't actually long story, but I'll cut it short, even though we've go
 [00:21:41] John Anthony West:  
 Being flat broke like most writers at the time, and then all of a sudden I had to get professional about this interest. And in doing the research for that book on astrology called *The Case for Astrology*, originally my first nonfiction book published seventy or sixty-eight or something like that, I came across the work, the Egyptological work of R. A. Schwaller de Lubicz, a French philosopher with the unpronounceable name, and just stopped what I was doing and spent a year in the British Museum researching Schwaller, who at that time hadn't been translated out of French.
 
-Included a a chapter which really didn't belong in the astrology book, which has interested me so much, on Schwaller's symbol of Egypt in that first astrology book, and then that generated a lot more interest because, as I said, Schwaller hadn't been translated at the time, and so publishers came to me and said, "Well, would you do a book on Schwaller and this interpretation of Egypt?" Well, that interested me more than astrology, actually, and I said, "You bet." And you know, another five years to get professional in that, study my classic Egyptology as well, and then that sort of took over. And most of the last 25 years, one way or another, have been devoted to to Egypt, with you know, some time in between to get some stories and plays written and things of that sort. But mostly Egypt.
+Included a a chapter which really didn't belong in the astrology book, which has interested me so much, on Schwaller's symbolist Egypt in that first astrology book, and then that generated a lot more interest because, as I said, Schwaller hadn't been translated at the time, and so publishers came to me and said, "Well, would you do a book on Schwaller and this interpretation of Egypt?" Well, that interested me more than astrology, actually, and I said, "You bet." And you know, another five years to get professional in that, study my classic Egyptology as well, and then that sort of took over. And most of the last 25 years, one way or another, have been devoted to to Egypt, with you know, some time in between to get some stories and plays written and things of that sort. But mostly Egypt.
 
 [00:23:02] Art Bell:  
 All right. Well, I take it your view of the age of Egypt is very different than that of the traditional geologists or Egyptologists. Is that correct?
@@ -210,7 +210,7 @@ Well, I'm particularly in the work that's come out in the last couple of years, 
 [00:26:42] John Anthony West:  
 But even without the even without the astronomical astrological interpretation, symbolically it would seem to represent the the lion is in all the great cat is is always a symbol of in every culture in the Mayans and the Indians and so on, in India, they use the tiger and the Mayans, jaguar.
 
-The great cat is always a solar symbol, and seems to represent the the manifest power of the sun. And the the human head would seem to be the ability of of the physical to become spiritual. In other words, to to unite again with the with the celestial or divine source. And so, there seems symbolically the strength could be that that that there was a kind of a metaphysical teaching in and of itself.
+The great cat is always a solar symbol, and seems to represent the the manifest power of the sun. And the the human head would seem to be the ability of of the physical to become spiritual. In other words, to to unite again with the with the celestial or divine source. And so, there seems symbolically the Sphinx could be that that that there was a kind of a metaphysical teaching in and of itself.
 
 [00:27:35] Art Bell:  
 All right. Well, there there is where I want to interrupt you for a second.
@@ -598,10 +598,10 @@ So you're not saying here. You're not saying good or evil. You're saying both.
 I'm not. I'm saying actually neither. In other words, if it's, it's a, it's a, it's a, it's a means toward an end. If it's used intelligently, it facilitates things. But if it if it if it simply something if it if it I mean obviously what's communicated is what counts. If it's rubbish is communicated, well, then that's what you're going to get. I mean, what do they say? What is it? Garbage in, garbage out.
 
 [01:12:06] Art Bell:  
-That's what
+That's what they say.
 
 [01:12:06] John Anthony West:  
-They say. But nevertheless, as a as a means of accessing information, is brilliant. However, information is just information. It's not understanding, and understanding isn't wisdom. The machine isn't going to give you wisdom. Only study and work, and lots of stuff is going to give you wisdom.
+But nevertheless, as a as a means of accessing information, it's brilliant. However, information is just information. It's not understanding, and understanding isn't wisdom. The machine isn't going to give you wisdom. Only study and work, and lots of stuff is going to give you wisdom.
 
 [01:12:23] Art Bell:  
 All right, let's let's go back to the phones. First time caller line. You're on the air with John Anthony West.
