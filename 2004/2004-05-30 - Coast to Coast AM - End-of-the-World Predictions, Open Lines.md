@@ -355,7 +355,13 @@ Oh yeah. Just for the special effects and visual effects, an excellent story too
 It's a real ride.
 
 [00:26:19] Caller 4 (Paul):  
-Yeah, no question about it. I hope you get a piece of the pie on that show.
+Yeah.
+
+[00:26:19] Art Bell:  
+No question about it.
+
+[00:26:21] Caller 4 (Paul):  
+I hope you get a piece of the pie on that show.
 
 [00:26:23] Art Bell:  
 Well, we'll see. You know, I told the audience that compared to 10.5, this, you know, 10.5 would be a picnic, and it was compared to this. I mean, yeah, this thing doesn't even come close. This thing grabbed you early and never let you go.
@@ -1000,7 +1006,7 @@ She's in the very next room. Thank you very much, and take care. Yes, there were
 Hello. Mike, calling from Minneapolis. Hey. Hey, and I got some information. Some people might be interested in, excuse me, in here about the end of the world. Let's see. You're familiar with Michio Kaku?
 
 [00:55:42] Art Bell:  
-Vaguely, yes.
+Vaguely, yes, I've heard.
 
 [00:55:44] Caller 14 (Mike):  
 He's been on the show many times, and he has talked about in hyperspace, type one, type two, type three civilizations.
