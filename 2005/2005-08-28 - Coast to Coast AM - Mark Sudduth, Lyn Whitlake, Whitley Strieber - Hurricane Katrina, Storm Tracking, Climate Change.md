@@ -422,7 +422,7 @@ If it moves due north from there without any east trajectory,
 Yes,
 
 [00:40:31] Mark Sudduth:  
-It could bring that core right over Lake Pontchartrain, where they will have north to northwest winds over a hundred miles per hour. The good news, the real quick though, is it is down to one sixty. We need every little bit we can get, and we'll take it. But if it does continue the way it is, I mean, I'm looking at a radar shot live right now. It's only seven minutes old, so it's relatively live from the National Weather Service, and I can just see the eye wall, and it is due south. The eye wall appears to be due south of Grand Isle and the toe of Louisiana. So, if it moves straight north and did not have any east component at all,
+It could bring that core right over Lake Pontchartrain, where they will have north to northwest winds over a hundred miles per hour. The good news, the real quick though, is it is down to 160. We need every little bit we can get, and we'll take it. But if it does continue the way it is, I mean, I'm looking at a radar shot live right now. It's only seven minutes old, so it's relatively live from the National Weather Service, and I can just see the eye wall, and it is due south. The eye wall appears to be due south of Grand Isle and the toe of Louisiana. So, if it moves straight north and did not have any east component at all,
 
 [00:41:15] Art Bell:  
 Well, it's got a little bit of. I believe it's got a little bit of west component. Correct, northwest, north northwest.
