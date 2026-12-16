@@ -1628,7 +1628,13 @@ Well, we have looked into fractal antennas. In fact, a guy by the name of Nathan
 High gain, low noise, you know,
 
 [01:52:52] Seth Shostak:  
-Yeah, it might it might be broadband, that kind of thing. Those are things that you might look at. We're building some new feeds, some new receivers, if you will, that are able to tune the radio dial all the way from one gigahertz to fifteen gigahertz. Thanks to a gentleman down in San Diego, who's given the money for that. Very exciting. Very exciting. They don't use fractal antennas; it's kind of straightforward antennas, but they have very much better amplifiers.
+Yeah, it might it might be broadband, that kind of thing. Those are things that you might look at. We're building some new feeds, some new receivers, if you will, that are able to tune the radio dial all the way from one gigahertz to fifteen gigahertz. Thanks to a gentleman down in San Diego, who's given the money for that.
+
+[01:53:09] Art Bell:  
+Very exciting.
+
+[01:53:10] Seth Shostak:  
+Very exciting. They don't use fractal antennas; it's kind of straightforward antennas, but they have very much better amplifiers.
 
 [01:53:16] Art Bell:  
 Okay. So many calls, so little time. Hello there. You're on the air with Seth. There you go. I'm sorry. I didn't have you turned up. Try again. Where are you calling from?
