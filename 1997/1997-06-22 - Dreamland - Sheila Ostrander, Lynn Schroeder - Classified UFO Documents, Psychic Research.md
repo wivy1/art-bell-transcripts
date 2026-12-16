@@ -791,4 +791,7 @@ Say it again.
 `superlearning@worldnet.att.net`.
 
 [01:00:52] Art Bell:  
-All right, program is over. Thank you both. Good night. We'll do it again sometime. Thank you very much. Take care. That's it, folks. I'm Art Bell, from the High Desert, in an area near Dreamland. Good night. This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see.
+All right, program is over. Thank you both. Good night. We'll do it again sometime. Thank you very much. Take care. That's it, folks. I'm Art Bell, from the High Desert, in an area near Dreamland. Good night.
+
+[01:01:09] Art Bell:  
+This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see.
