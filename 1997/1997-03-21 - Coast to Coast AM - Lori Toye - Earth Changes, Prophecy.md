@@ -521,13 +521,13 @@ I don't know, but my sense on it, I, I, I'm looking, I'm, I'm still looking for 
 Lori, where will be will there be a safe place?
 
 [00:57:25] Lori Toye:  
-Oh yes, oh yes. See, because on the other side of these prophecies in the I Am America map, that was the beauty of the map. Yes, there was the downside of these horrible things happening, but they also gave out five protected areas that they said would be the best places to live the time the changes. Okay, there's five of them. One is located here in Arizona. Another one is located in Colorado. There's one in Illinois, in Indiana. Another one in Georgia, South Carolina, and another one in Montana and Idaho. So those are the five areas, and on the map those are specifically outlined. They call them a Golden City vortex. They also prophecy that during the times it changes, much like the Mayan prophecies of the electromagnetic centers, that these areas will become places of dimensional shifting, and that people who lived in these areas would accelerate to a high vibration, and that they would be be part of the spiritual awakening that is prophesied during the golden age. So their purpose is is very important in the overall prophecies of I Am America. And also, I think that they provide for people, you know, another dimension to understanding the prophecies.
+Oh yes, oh yes. See, because on the other side of these prophecies in the I Am America map, that was the beauty of the map. Yes, there was the downside of these horrible things happening, but they also gave out five protected areas that they said would be the best places to live during the times of changes. Okay, there's five of them. One is located here in Arizona. Another one is located in Colorado. There's one in Illinois, in Indiana. Another one in Georgia, South Carolina, and another one in Montana and Idaho. So those are the five areas, and on the map those are specifically outlined. They call them a Golden City vortex. They also prophecy that during the times of changes, much like the Mayan prophecies of the electromagnetic centers, that these areas will become places of dimensional shifting, and that people who lived in these areas would accelerate to a high vibration, and that they would be be part of the spiritual awakening that is prophesied during the golden age. So their purpose is is very important in the overall prophecies of I Am America. And also, I think that they provide for people, you know, another dimension to understanding the prophecies.
 
 [00:58:51] Art Bell:  
 Okay. I I begin to have a hard time grasping why the the people in those areas. Why should those areas be safe? Why are those people of of any higher spiritual apparent value?
 
 [00:59:06] Lori Toye:  
-They're not. They're not. It has to do with as the masters have explained with electromagnetics. familiar with the with the chakra system on the on the human body.
+They're not. They're not. It has to do with as the masters have explained with electromagnetics. You're familiar with the with the chakra system on the on the human body.
 
 [00:59:20] Art Bell:  
 I am yes.
