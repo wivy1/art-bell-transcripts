@@ -2384,10 +2384,10 @@ Sir, there are always always problems in the Philippines.
 Just wondering about old Art. This first time I tried to call you, I may have got through.
 
 [02:46:04] Art Bell:  
-Well, I appreciate the call, sir. Thank you.
+Well, I appreciate the call, sir.
 
 [02:46:06] Caller 27 (John):  
-Okay,
+Thank you. Okay,
 
 [02:46:07] Art Bell:  
 R-390. Yeah, of course I remember the R-390. Great receiver.
