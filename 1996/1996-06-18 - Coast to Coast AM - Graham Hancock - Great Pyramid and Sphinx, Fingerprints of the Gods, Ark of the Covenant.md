@@ -522,7 +522,7 @@ Yes. The public, the public avenue will come when it suits them to go public wit
 [01:18:20] Art Bell:  
 I think I get the picture, Graham. Hold on, we'll be right back to you. My guest is Graham Hancock. He'll be right back. This is CBC.
 
-[01:18:34] Announcer:  
+[01:18:34] Announcer (recording):  
 Bizarre stories are the order of the day on Art Bell's Coast to Coast AM. This caller says his elderly sister is being visited by extraterrestrials.
 
 [01:18:43] Caller 1 (recording):  
@@ -540,7 +540,7 @@ I really hate those stories.
 [01:18:58] Caller 1 (recording):  
 Yeah, and they pulled the covers back and sprayed the back of her head and stuck a needle in her head.
 
-[01:19:04] Announcer:  
+[01:19:04] Announcer (recording):  
 Then she ran to get her brother to help.
 
 [01:19:07] Caller 1 (recording):  
@@ -552,7 +552,7 @@ They sat on his feet.
 [01:19:14] Caller 1 (recording):  
 Yep. So he kicked them off, but they don't seem to bother him as much. She's kind of gotten used to them now. They put a probe up her nose, but they've gotten to where they'll sleep on the bed with her.
 
-[01:19:25] Announcer:  
+[01:19:25] Announcer (recording):  
 Join Art Bell all night, overnight on Coast to Coast AM.
 
 [01:19:29] Art Bell:  
