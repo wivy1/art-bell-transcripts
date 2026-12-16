@@ -366,7 +366,7 @@ Yeah, I just was wondering if you realize it or not that your voice seems to be 
 You think so?
 
 [00:30:10] Caller 7 (Phil):  
-Yeah, it's getting deeper and deeper. And you used to do a real mean David Brinkley. It seemed like when you were going, when you were the first part of your show, you would give all the news events of the day, and you sounded amazingly like Dave Brinkley. I've been told that. Yes. Yeah, and so anyway, that's about all I want to say. Except that I still haven't heard Phil. Phil in Downey still hasn't heard from Hoagland about that film. Okay. I just wonder if he's okay. I mean, you know, I try to get another Richard.
+Yeah, it's getting deeper and deeper. And you used to do a real mean David Brinkley. It seemed like when you were going, when you were at the first part of your show, you would give all the news events of the day, and you sounded amazingly like Dave Brinkley. I've been told that. Yes. Yeah, and so anyway, that's about all I want to say. Except that I still haven't heard Phil. Phil in Downey still hasn't heard from Hoagland about that film. Okay. I just wonder if he's okay. I mean, you know, I try to get another Richard.
 
 [00:30:41] Art Bell:  
 If you're asking if Richard is okay, he's just fine. I spoke with him yesterday.
@@ -486,7 +486,7 @@ Yes. Hi. Got a little story about quantum computers.
 Yes, sir.
 
 [00:36:13] Caller 9:  
-They do exist right now, as we know. My close family member of mine is computer research scientist, and has told me some information about quantum computers themselves.
+They do exist right now, as we know. My close family member of mine is a computer research scientist, and has told me some information about quantum computers themselves.
 
 [00:36:27] Art Bell:  
 And what did he say?
@@ -513,7 +513,7 @@ I wouldn't disagree with you for a second. It's entirely possible.
 Yeah, that's the way I look at it, and I think within the next few years we are going to find out something along these lines that's just going to blow the socks off of everybody.
 
 [00:37:59] Art Bell:  
-Well, the socks are coming off right now. Thank you very much. There was an article that I read the other night on quantum entanglement, and what's being suggested is that they have now managed to in have quantum entanglement, which means that they can perhaps soon, take a thing, a desk, a lamp, a clock, something or another, and move it from point A to point B. Which could mean they've finally developed, and in other words, a star Trek transporter, something that would break down the elements, transmit them, and then reassemble them on the other end. Can you imagine what that would do to the airline industry if that should come to pass? Quantum entanglement may be the first step that we're taking toward the Star Trek transporter. I don't know that we'll ever see that in our lifetimes, but I do believe we'll see it. Our children or our grandchildren will see it. Wouldn't that be something? Want to go to Sydney, Australia? All right, set the coordinates. Okay, locked in on Sydney. You step into the device, and you go poof, and you step out of the device, and you're in Sydney, Australia. Probably still cost a lot of money to do anyway, huh? We'll be right back.
+Well, the socks are coming off right now. Thank you very much. There was an article that I read the other night on quantum entanglement, and what's being suggested is that they have now managed to have quantum entanglement, which means that they can perhaps soon, take a thing, a desk, a lamp, a clock, something or another, and move it from point A to point B. Which could mean, if finally developed, and in other words, a star Trek transporter, something that would break down the elements, transmit them, and then reassemble them on the other end. Can you imagine what that would do to the airline industry if that should come to pass? Quantum entanglement may be the first step that we're taking toward the Star Trek transporter. I don't know that we'll ever see that in our lifetimes, but I do believe we'll see it. Our children or our grandchildren will see it. Wouldn't that be something? Want to go to Sydney, Australia? All right, set the coordinates. Okay, locked in on Sydney. You step into the device, and you go poof, and you step out of the device, and you're in Sydney, Australia. Probably still cost a lot of money to do anyway, huh? We'll be right back.
 
 [00:39:33] Art Bell:  
 Good morning, everybody. Well, not long ago I had a guest on who said that hydrogen power wasn't viable because hydrogen power would have to have fossil fuels to create it. So you know we trade one devil for the other. That's what he said. Tonight's guest says basically baloney, and here's how we're going to do it. He's Harry Braun, and he's coming up in just a moment. Harry Braun has worked as an energy analyst for the past 25 years. Is author of The Phoenix Project. That's a good name, you know, rising from the ashes, right? Shifting from oil to hydrogen. He is currently chairman and CEO of Sustainable Partners Inc., a diversified energy and publications company that's involved in the development of a number of renewable energy technologies and projects. Wonder if it's a division of Enron. Probably not, huh? We'll ask. We'll see if he can recall. For the last two decades, Harry's worked in cooperation with senior engineers Boeing, Lockheed, BMW, Shell, NASA, and the U.S. Department of Energy. Oh my! In the development of both state-of-the-art and advanced solar, wind, and hydrogen production, storage, transmission, and end-use technologies, his specific focus has been to identify the most cost-effective and renewable energy technologies that could be mass-produced for large-scale hydrogen production. Hydrogen is the only zero-carbon emission universal fuel that can displace fossil and nuclear fuels on a worldwide basis forever. Oh, that's a strong word, forever. This shift from oil to hydrogen is being advocated by hundreds of scientists and engineers from over 82 countries, as well as many major oil companies, including Shell, Chevron, Texaco, and BP. Wow. The Phoenix Project also provides key insights into exponential growth, photobiology, molecular biology, and the inevitable evolution of designer genes. We'll soon be able to switch off the biological mechanisms of aging and disease. Well, well, we can do that. We're going to need a lot of energy. Harry is a graduate of Arizona State University, where his academic interests evolved from get this, history to anthropology to evolutionary biology. Oh, do I have a question for him? Molecular and photobiology, protein evolution, and nanotechnology. Whoo, lots to talk about with Harry. He's been an advisory board member of the International Association for Hydrogen Energy since 1981. Coming right up. All right. Here is Harry Braun. Am I pronouncing your name correctly, Harry?
@@ -1481,10 +1481,10 @@ Well, he's not going to make it today. But thanks to your program, Art, more peo
 Probably be more like about a negative five, right?
 
 [01:32:18] Harry Braun:  
-Well, I'll make this point about our president. He has just initiated one of the largest hydrogen fuel programs in the history of the country. Now,
+Well, I'll make this point about our president. He has just initiated one of the largest hydrogen fuel programs in the history of the country.
 
 [01:32:27] Art Bell:  
-I did hear that. As a matter of fact, that was news about three or four weeks ago.
+Now, I did hear that. As a matter of fact, that was news about three or four weeks ago.
 
 [01:32:32] Harry Braun:  
 Yeah, big news. The president himself and his senior advisers know that hydrogen represents the genuine solution, but they just don't see it in the larger context of getting here from here to there in a five year period. Well, they're on the 50-year plan.
@@ -1705,10 +1705,10 @@ Well, there's one more thought, Art.
 Yes, sir.
 
 [01:47:00] Harry Braun:  
-Hydrogen is the only option that can not only run your car, your home, your power plant, your spaceship, or a Coleman stove sitting on a mountaintop. Hydrogen is the only energy medium that's a universal fuel that can run everything, and we have enough of it forever.
+Hydrogen is the only option that can not only run your car, your home, your power plant, your spaceship, or a Coleman stove sitting on a mountaintop. Hydrogen is the only energy medium that's a universal fuel that can run everything, and we have enough of it forever. Forever.
 
 [01:47:24] Art Bell:  
-Forever, forever is a very interesting word. Forever.
+Forever is a very interesting word. Forever.
 
 [01:47:27] Harry Braun:  
 Well, you have to remember the universe is all made up of hydrogen.
@@ -2136,7 +2136,7 @@ Well, ask me how much I care about the Arabs' income. I mean, come on. I there m
 I'm not. No.
 
 [02:10:00] Art Bell:  
-No.
+No?
 
 [02:10:01] Harry Braun:  
 No.
