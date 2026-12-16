@@ -417,11 +417,8 @@ The you know we could get into any country. I was just in Canada a month ago. As
 
 Now, if you want to take a look at Mexico, where we just gave through the IMF and government guarantees and loans about $20 billion. If we gave Mexico $20 billion tomorrow morning, they'll need another $50 billion by dinner.
 
-[00:46:01] Art Bell:  
-As a matter of fact,
-
-[00:46:02] Ted Flynn:  
-Nothing is going to turn Mexico around.
+[00:46:01] Ted Flynn:  
+As a matter of fact, nothing is going to turn Mexico around.
 
 [00:46:04] Art Bell:  
 That's right. Far gone. That's right. The 20 billion didn't even. There was a one-day spike in the Mexican stock market, and the peso kept right on falling.
