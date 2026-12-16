@@ -1282,7 +1282,7 @@ Uh huh. Where? I'm
 Sorry. Where in Israel are you?
 
 [02:43:25] Caller 4:  
-I'm calling from a place called Beersheba, or on the maps you'll find it as Beersheba.
+I'm calling from a place called Beersheva, or on the maps you'll find it as Beersheba.
 
 [02:43:30] Art Bell:  
 Okay,
