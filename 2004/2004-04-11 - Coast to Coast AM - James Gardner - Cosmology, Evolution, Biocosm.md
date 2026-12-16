@@ -566,7 +566,7 @@ Oh, absolutely. You that's the whole point. You can be a critic of the United St
 Call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:46] Art Bell:  
-And that's putting some sticks together, isn't it? All right, this is going to be fun. I really suspect this is going to be fun. How do you think we got here? James Gardner is an accomplished science essayist and complexity theorist, whose articles on cosmology and evolution have been published in prestigious scientific journals. Gardner, a former U.S. Supreme Court law clerk, a former Oregon State Senator, author of Biocosm: The New Scientific Theory of Evolution: Intelligent Life Is the Architect of the Universe. Biocosm is stirring up a lot of controversy. You might imagine. Gardner claims that our universe was deliberately designed by a super intelligent being or beings in a prior cosmic cycle to be life friendly. So the big question, and it is the big one, is how did we get here, and who put us here? In a moment, James Gardner. James Gardner's book is "Biocosm: The New Scientific Theory of Evolution." Intelligent life is the architect of the universe, and he's been on Coast, I think, twice now. This would be the first time around with me, though. Welcome to the program, James.
+And that's putting some sticks together, isn't it? All right, this is going to be fun. I really suspect this is going to be fun. How do you think we got here? James Gardner is an accomplished science essayist and complexity theorist, whose articles on cosmology and evolution have been published in prestigious scientific journals. Gardner, a former U.S. Supreme Court law clerk, a former Oregon State Senator, author of Biocosm: The New Scientific Theory of Evolution: Intelligent Life Is the Architect of the Universe. Biocosm is stirring up a lot of controversy. You might imagine. Gardner claims that our universe was deliberately designed by a super intelligent being or beings in a prior cosmic cycle to be life friendly. So the big question, and it is the big one, is how did we get here, and who put us here? In a moment, James Gardner. James Gardner's book is "Biocosm: The New Scientific Theory of Evolution: Intelligent Life Is the Architect of the Universe", and he's been on Coast, I think, twice now. This would be the first time around with me, though. Welcome to the program, James.
 
 [00:46:15] James Gardner:  
 Thank you, Art.
@@ -1343,7 +1343,7 @@ All right, fascinating stuff. And we're going to open the lines shortly for Jame
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:11] Art Bell:  
-'Tis indeed. We're talking about that hundred pounds of clay and Roy who molded it. My guest is James Gardner, and he's written a book. If you want to read more about it, it's called Biocosm: The New Scientific Theory of Evolution. Intelligent life is the architect of the universe. We'll be right back. I'm curious, James. In previous encounters with this audience, since you've been on twice previously, what kind of reception do you usually get to your presentation?
+'Tis indeed. We're talking about that hundred pounds of clay and Roy who molded it. My guest is James Gardner, and he's written a book. If you want to read more about it, it's called "Biocosm: The New Scientific Theory of Evolution: Intelligent Life Is the Architect of the Universe." We'll be right back. I'm curious, James. In previous encounters with this audience, since you've been on twice previously, what kind of reception do you usually get to your presentation?
 
 [01:49:53] James Gardner:  
 Very interesting. I have a lot of folks who love the science, the edgy science of it, and then I have a lot of folks who ask me, "Why are you resisting the religious implications?"
@@ -1880,7 +1880,7 @@ Little more time. Yeah. Okay, we're here at the bottom of the hour, so hold on, 
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:24] Art Bell:  
-Yeah, that'd be me in the corner, all right. James Gardner is my guest. His book is "Biocosm: The New Scientific Theory of Evolution." Intelligent life is the architect of the universe. Well, we have a real optimist on our hands here with James Gardner. Welcome back, James.
+Yeah, that'd be me in the corner, all right. James Gardner is my guest. His book is "Biocosm: The New Scientific Theory of Evolution: Intelligent Life Is the Architect of the Universe". Well, we have a real optimist on our hands here with James Gardner. Welcome back, James.
 
 [02:32:51] James Gardner:  
 Thank you.
@@ -2300,7 +2300,7 @@ And certainly should look at. Yeah.
 And I'm totally willing to do that, and you know it's. I had a whole lot to digest just to put this one book together.
 
 [02:48:51] Art Bell:  
-I'm sure of that. All right, your book, Biocosm: The New Scientific Theory of Evolution. Intelligent life is the architect of the universe. Fascinating stuff. Where can they get the book?
+I'm sure of that. All right, your book, "Biocosm: The New Scientific Theory of Evolution: Intelligent Life Is the Architect of the Universe." Fascinating stuff. Where can they get the book?
 
 [02:49:03] James Gardner:  
 `Amazon.com`, and also you can reach Amazon and Barnes and Noble and other booksellers through my website, which is `BioCosm.org`.
