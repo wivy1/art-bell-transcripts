@@ -1476,7 +1476,7 @@ Okay. Okay. Okay.
 [01:17:05] David John Oates:  
 Right. The first one I'm playing. I want you to listen very carefully to what he's saying forward. Now, in light of the implications of reverse speech, that from now on, all we have to do to find out what someone is thinking and feeling is to run a tape recording of speech backwards and watch listen very carefully what OJ is saying forward.
 
-[01:17:24] Unknown Speaker 3:  
+[01:17:24] Unknown Speaker 3 (recording):  
 The worst thing you can have that you can ever have is have your argument tape. I I would say anybody out there that's married that's in a relationship, just turn a tape recorder on the next time you have an argument and play it back. You will not believe that was you.
 
 [01:17:38] David John Oates:  
@@ -1485,13 +1485,13 @@ I just want to Isolate one section forwards again.
 [01:17:40] Unknown Speaker 1:  
 All right.
 
-[01:17:41] Unknown Speaker 3:  
+[01:17:41] Unknown Speaker 3 (recording):  
 Turn a tape recorder on the next time you have an argument and play it back. You will not believe that was you.
 
 [01:17:47] David John Oates:  
 And backwards he says I skinned them all.
 
-[01:17:51] Unknown Speaker 3:  
+[01:17:51] Unknown Speaker 3 (recording):  
 I skinned them all. I skinned them all.
 
 [01:17:56] Art Bell:  
