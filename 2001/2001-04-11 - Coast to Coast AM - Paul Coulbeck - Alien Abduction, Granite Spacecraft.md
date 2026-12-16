@@ -1907,7 +1907,7 @@ Okay. And so you just went out there and you ran into this. I suppose in some wa
 In a way, yeah. The I imagine if I hadn't had my dear, I had a near death experience in 1979. So I've been dead, and I'm not afraid of it. It's it was quite pleasant, actually. You know, so that's
 
 [02:07:04] Art Bell:  
-What a lot of NDE experiencers say. Pleasant. Listen, you wrote a book. I want to give you a chance to plug your book here. We're going to take some calls, and I have no idea what's going to happen when we do that. Well, maybe you'll love it. But the book is Granite Starship: Conversations with an Alien Concerning the Nature and Nature of the Secrets of the Universe. Right.
+What a lot of NDE experiencers say. Pleasant. Listen, you wrote a book. I want to give you a chance to plug your book here. We're going to take some calls, and I have no idea what's going to happen when we do that. Well, maybe you'll love it. But the book is Granite Starship: Conversations with an Alien Concerning the Nature of the Secrets of the Universe. Right.
 
 [02:07:27] Paul Coulbeck:  
 Yes.
