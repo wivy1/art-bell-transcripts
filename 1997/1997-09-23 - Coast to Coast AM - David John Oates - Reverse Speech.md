@@ -287,7 +287,7 @@ Let me hear it again.
 Okay, the fuss was over. The fuss was over. Yep. The fuss was over, and we'll look at one more on the Queen. And this pretty much sums the trend up. A lot of people have suggested to me in emails that there was a murder plot for Princess Di, and I cannot find any evidence of that in reverse. And that the whole feel I get from the Queen's reversals is that this is actually very convenient for the Crown because they can use Di's death to excel the Crown's popularity.
 
 [00:18:01] Queen Elizabeth II (recording):  
-For one believe there are lessons to be drawn from her life and from the extraordinary and moving reaction to her death.
+I, for one, believe there are lessons to be drawn from her life and from the extraordinary and moving reaction to her death.
 
 [00:18:09] David John Oates:  
 And she says in reverse, "Sell her, feel it now." Hello, feel it now. Hello, feel it now. You hear that one, okay?
@@ -2146,8 +2146,8 @@ The selection on who gets to use Hubble is made by committees, peer review commi
 [02:18:02] David John Oates:  
 And simply what's locked up with their starship. This needs to be known. Note, he's asking a question, and my question back is, what starship? What are we talking about here? What starship? This is not. And again, what starship? This is not. I mean, you know, it was just a very clear reversal. Very clear, yes. It speaks for itself. I do think. Here's one I haven't played again, and I've been wanting to play this one on your program ever since I've been back on it again. There, it's just an amusing reversal. They're talking about the space station Mir.
 
-[02:18:41] NASA guest (recording):  
-What I've heard was they did have a couple of situations of. I think a leak in a coolant system, and show.
+[02:18:41] Don Savage (recording):  
+What I've heard was they did have a couple of situations of, I think, a leak in a coolant system, and show.
 
 [02:18:53] David John Oates:  
 Sorry.
@@ -2170,7 +2170,7 @@ Well, the astronauts. I mean, I understand they always want to go. Yes, yes, yes
 [02:19:38] David John Oates:  
 Right. Okay. We just do a couple more on here. This about the face on Mars. I mean, I've played this on your program many times, so let's do it again.
 
-[02:19:45] NASA guest (recording):  
+[02:19:45] Don Savage (recording):  
 Shortly after it got there, when the mapping began that year, Viking Orbiter One sent back the picture, and somebody noticed it on there, and it's kind of a neat thing.
 
 [02:19:57] David John Oates:  
@@ -2231,7 +2231,7 @@ Sure.
 If for no other reason, as it was the very first reversal I ever found in human speech, and the way it is, I actually found the reversal first. I was running the tape straight backwards. Was it was a compilation of radio broadcast, and I had no idea what was on the forward, and I heard this very clear phrase: " Man will spacewalk," and reverse it to hear this.
 
 [02:25:10] Neil Armstrong (recording):  
-It's one small step for man. One giant leap for man.
+It's one small step for man. One giant leap for mankind.
 
 [02:25:18] David John Oates:  
 Okay, and in reverse, man will spacewalk. Man will spacewalk. And again. Man will spacewalk. I mean, you know, it's very clear. Let's just run it forwards and backwards. It's one small step for man, man for space.
