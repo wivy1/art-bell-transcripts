@@ -235,7 +235,7 @@ Many divisions, yes. There are the very high levels of the heaven world are in t
 [00:28:33] Art Bell:  
 I interviewed the late Robert Monroe before he died. Have you read his his writings and?
 
-[00:28:41] Elizabeth Clare Prophet:  
+[00:28:42] Elizabeth Clare Prophet:  
 No, I haven't.
 
 [00:28:42] Art Bell:  
@@ -1115,7 +1115,7 @@ Well, may I give another mantra?
 Please.
 
 [01:37:17] Elizabeth Clare Prophet:  
-Okay. This one is called the Living Flame of Cosmic Freedom. It says, " I am the immortal flame of cosmic freedom. I demand that all of my energies in outer concentration submit to the great God flame within my heart. I demand that all outer conditions come within effective God control. I demand that all that is not of the light be transmuted and changed, and that I be the fullness of all that which I already am. For I am the full perfection of God. I am the living flame of cosmic freedom. I am the buoyant dancing joy of God that passes through my entire four lower bodies and descends from the heart of my presence to give me my freedom now. I am the raising power of the spirit of light and fire which lifts me to the victory of my ascension and is the full gathered momentum of victory of the saints and ascended beings of all ages to ascend back to the very heart of God and the immortal consciousness thereof. So help me, God.
+Okay. This one is called the Living Flame of Cosmic Freedom. It says, " I am the immortal flame of cosmic freedom. I demand that all of my energies in outer concentration submit to the great God flame within my heart. I demand that all outer conditions come within effective God control. I demand that all that is not of the light be transmuted and changed, and that I be the fullness of all that which I already am. For I am the full perfection of God. I am the living flame of cosmic freedom. I am the buoyant dancing joy of God that passes through my entire four lower bodies and descends from the heart of my presence to give me my freedom now. I am the raising power of the spirit of light and fire which lifts me to the victory of my ascension and is the full gathered momentum of victory of the saints and ascended beings of all ages to ascend back to the very heart of God and the immortal consciousness thereof. So help me, God."
 
 [01:38:20] Art Bell:  
 So there you are, sir.
@@ -1727,7 +1727,7 @@ Well, you know what got to me was the lady who called a little while ago.
 I heard it,
 
 [02:20:56] Art Bell:  
-And she said, " Well, I went out there. I could have stayed for dinner, but I didn't. And I got to tell you, it's a cult. I saw it. They didn't smile. It was a cult.
+And she said, "Well, I went out there. I could have stayed for dinner, but I didn't. And I got to tell you, it's a cult. I saw it. They didn't smile. It was a cult."
 
 [02:21:05] Caller 20 (William):  
 No. I'm telling you. I thought that was kind of funny because, you know, people tend to judge based on their own opinions, basically, on their own perceptions.
