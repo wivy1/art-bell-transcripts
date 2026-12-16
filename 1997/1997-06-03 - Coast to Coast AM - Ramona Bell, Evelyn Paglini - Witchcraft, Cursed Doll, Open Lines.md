@@ -2149,10 +2149,10 @@ Yes, sir.
 And boy, it blows them things all over the road.
 
 [02:20:14] Art Bell:  
-It's very dangerous.
+It's very dangerous, I know.
 
 [02:20:15] Caller 18:  
-I know, very dangerous,
+Very dangerous.
 
 [02:20:16] Art Bell:  
 And it's a lot more dangerous when you're running empty.
