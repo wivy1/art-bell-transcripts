@@ -275,10 +275,10 @@ What sociological implications would that have? Maybe even religious. It seems t
 I think it would have a very chilling and a very necessary effect because here was a people who had it all. They had a worldwide powerful civilization. They had vanquished all their enemies. They were about becoming wealthier and wealthier, and they lost it all.
 
 [00:40:18] Art Bell:  
-How much of a civilization did they have? I mean, deal with I guess the mythology of it, or what you can tell us from what we really know. What did they have? What did they?
+How much of a civilization did they have? I mean, deal with I guess the mythology of it, or what you can tell us from what we really know. What did they have? What did they do?
 
 [00:40:29] Frank Joseph:  
-Indications for that. One is from an ancient source, a wonderful Greek historian by the name of Hesiod, who lived about.
+There are two excellent indications for that. One is from an ancient source, a wonderful Greek historian by the name of Hesiod, who lived about.
 
 Ecumenical council is a world council, and an ecumeni is a worldwide culture. Now, what do we find to base to back up that? Well, not too long ago, Professor Charles Hapgood, who was until his death about ten years ago one of the leading cartographers of all modern times, discovered and dissected a map. Now, I'm not going to get into long parts of this, but this was an ancient map, and he found that this map had been preserved in in Turkey. It's called the Piri Reis map, and this map shows that somebody had tremendous geographical information about the coasts of America and even what Antarctica looks like underneath the ice, four thousand years before Christ. And the proof, which Doctor Hapgood came up with in his book called " Maps of the Ancient Sea Kings," that book's about thirty years old now, has never been disputed. It has been attacked and has never been disputed.
 
