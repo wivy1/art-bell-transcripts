@@ -1859,7 +1859,10 @@ I'll have two. I'll be coming from the same high school with two astronauts here
 Isn't that amazing?
 
 [01:41:50] Caller 4 (Doug):  
-Yeah. I got- Art, I remember back in junior high or something that you know, when other kids were bringing bugs pinned to cardboard and papier-mâché volcanoes to the science fair, Brian was building lasers. Is that right, Brian?
+Yeah. I got- Art, I remember back in junior high or something that you know, when other kids were bringing bugs pinned to cardboard and papier-mâché volcanoes to the science fair, Brian was building lasers.
+
+[01:42:12] Art Bell:  
+Is that right, Brian?
 
 [01:42:13] Brian Walker:  
 Yeah, actually, fifth grade science fair. I placed second or oh, I can't remember the hierarchy of state and county and city science fairs, but they made it on TV with my laser I built.
