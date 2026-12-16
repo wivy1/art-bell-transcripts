@@ -130,7 +130,7 @@ Hello.
 Hello.
 
 [00:38:42] Caller 3 (Kurt):  
-Hey, hey, Kurt. I'm calling from College Station, Texas.
+Hey, hey, it's Kurt. I'm calling from College Station, Texas.
 
 [00:38:46] Art Bell:  
 Yes, sir.
