@@ -232,7 +232,7 @@ I appreciate it. Thanks, Art. Welcome back.
 Thank you, buddy. Take care. I'll see what I can find out. There are so many changes going on: expansion of the the phone bands, and the dropping of the code requirement for licenses. Mixed feelings about that one, but I think overall better than not. West of the Rockies, you are on the air. Well, as soon as I get it right here, you're on the air. Let's try it again. For some reason, I'm not bringing it up. Let me try yet again. No, let's bring up the West of the Rockies if you can do it from there. Okay, I see. All right, we'll try East of the Rockies then, and you are on the air. Hi.
 
 [00:33:41] Caller 7 (Bruce):  
-Hi, Art. It's nice to hear your voice. This is Bruce from Warm Jersey City, New Jersey.
+Hi, Art. It's nice to hear your voice. This is Bruce from warm Jersey City, New Jersey.
 
 [00:33:45] Art Bell:  
 Warm.
