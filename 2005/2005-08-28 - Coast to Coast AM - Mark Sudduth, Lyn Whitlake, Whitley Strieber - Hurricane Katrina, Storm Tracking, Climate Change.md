@@ -1688,13 +1688,19 @@ Everything, and this is a. I came here with you know my, you know the titles to 
 Are there a lot of people around you, Mario? Are a lot of other people who stopped roughly where you stopped?
 
 [02:15:54] Caller 7 (Mario):  
-Yeah, but they don't. Unfortunately for myself, my from because of where my wife works at, that I'm able to be. I'm somewhere that other people aren't able to get to. It's not a regular hotel or anything. It's an apartment complex, and but you know you should see the people alongside the road. The things that I saw today were just. It was. It was a great. It was. This was the best evacuation I've ever seen from the city. I've been in two others before, and this.
+Yeah, but they don't. Unfortunately for myself, my from because of where my wife works at, that I'm able to be. I'm somewhere that other people aren't able to get to. It's not a regular hotel or anything. It's an apartment complex, and but you know you should see the people alongside the road. The things that I saw today were just. It was. It was a great. It was. This was the best evacuation I've ever seen from the city. I've been in two others before.
 
 [02:16:26] Art Bell:  
-I don't think, Mario. I don't think they've ever evacuated a large American city. Not,
+And this, I don't think, Mario. I don't think they've ever evacuated a large American city.
 
 [02:16:30] Caller 7 (Mario):  
-Not, not, not. I mean, we evacuated a few times before, but not because we had to before. Gotcha, gotcha. But this is the best one I've ever seen.
+Not, not, not, not. I mean, we evacuated a few times before, but not because we had to before.
+
+[02:16:37] Art Bell:  
+Gotcha, gotcha.
+
+[02:16:38] Caller 7 (Mario):  
+But this is the best one I've ever seen.
 
 [02:16:41] Art Bell:  
 So it went pretty well.
