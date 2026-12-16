@@ -558,7 +558,7 @@ He said, so we need for you to look into the future, use your crystal ball, remo
 Well, why don't you talk to me a little bit about the price of oil? I remember just very few years ago, Ed, it was in the $20 range per barrel, and it got very close to $135 a barrel just a day or two ago. So these are beginning, you know, it's beginning to reach levels that are going to cause a meltdown if something doesn't change. What do you know about the price of oil and the availability of oil and whether we've got we've reached peak oil? I mean, what can you tell us about this?
 
 [01:08:05] Edward A. Dames:  
-Actually, I don't know. I'm not an expert in there, and I have not looked. I used any of our techniques and methods to research it. Except we assumed that the problem was insoluble, and so we looked for a solution. So we turned our attention to look for a solution to the oil problem. And what we found was algae, ocean-grown algae, which is also a great food source. Now, I know that you would not like the idea of, no matter how nutritious it is, of eating algae.
+Actually, I don't know. I'm not an expert in there, and I have not used any of our techniques and methods to research it, except we assumed that the problem was insoluble, and so we looked for a solution. So we turned our attention to look for a solution to the oil problem. And what we found was algae, ocean-grown algae, which is also a great food source. Now, I know that you would not like the idea of, no matter how nutritious it is, of eating algae.
 
 [01:08:37] Art Bell:  
 I'm-
