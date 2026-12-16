@@ -1808,7 +1808,7 @@ Me?
 You.
 
 [02:29:26] Caller 13:  
-Oh, yeah. This is Don. You got on the phone there with you?
+Oh, yeah. This is Don you got on the phone there with you?
 
 [02:29:31] Art Bell:  
 Yes.
