@@ -1388,7 +1388,13 @@ If that is the case, but the point is, they're doing something, and they will no
 Right.
 
 [01:58:06] Derrel Sims:  
-And I asked the question. I said, " Is there anything else that you saw, you sensed, you heard in any way that you can tell me anything that I've missed?" And she said, " No, you've got everything. We've been there for hours." I said, " Okay." I so I asked you one last question. She said, " Okay." I said, " Is there anything that you're not supposed to tell me?" And she stayed for an hour and a half and described my last abduction event of when I was 17 years old. She described all five of those beings that are not listed in the literature anywhere. She described them in detail. So then they described what they did. Everything they sent this back to you. No, she overheard it on the craft. Is that was her interpretation? Well, she does not know to this day whether she was right or correct because I never did tell her. But I'll tell you one thing. Stood hair up on the back of my neck.
+And I asked the question. I said, " Is there anything else that you saw, you sensed, you heard in any way that you can tell me anything that I've missed?" And she said, " No, you've got everything. We've been there for hours." I said, " Okay." I so I asked you one last question. She said, " Okay." I said, " Is there anything that you're not supposed to tell me?" And she stayed for an hour and a half and described my last abduction event of when I was 17 years old. She described all five of those beings that are not listed in the literature anywhere. She described them in detail. So then they described what they did. Everything.
+
+[01:58:41] Art Bell:  
+They sent this back to you?
+
+[01:58:43] Derrel Sims:  
+No, she overheard it on the craft. Is that was her interpretation? Well, she does not know to this day whether she was right or correct because I never did tell her. But I'll tell you one thing. Stood hair up on the back of my neck.
 
 [01:58:56] Art Bell:  
 Yeah, you seem to keep an awful lot of this very close to the vest. All right, Derrel, hold on. When we get back, we are going to take phone calls from a physician in the audience. Art, I hope that all out there, including M.D.s, psychiatrists, at all and psychologists are listening very carefully, and there is more involved here than a contacts that are transformative and designed to raise our consciousness. This is serious business, and it deserves the skills and serious evaluation that Derrel Sims and others of his caliber offer. Serious business indeed. Can you imagine sending a message to them? It's something I've wondered about for years. When we get back, we are going to open the phone lines. Derrel Sims is an expert in abduction and hard evidence. If you want or have something to say to him, now's the time. This is Coast to Coast AM.
@@ -1841,7 +1847,10 @@ Wait a minute! Wait a minute! Something clear enough that you can actually see t
 In the inside the craft. Apparently. So, and I've got several other photographs that I've got some photographers are just going to blow your mind when you see them in the book. Being pictures of the aliens, it is my opinion that what we're going to see if we ever really quote unquote photograph one up close and we ever get it done and it can be done because I've got some techniques that I'm going to work on here very soon. I've got a benefactor said they would even help finance this project, but I think the beings can actually be photographed. I think you can actually photograph the abduction experience and not even let them know it.
 
 [02:37:10] Art Bell:  
-Well, I know people have tried to video record abduction. It won't work that way. It never has.
+Well, I know people have tried to video record abduction.
+
+[02:37:13] Derrel Sims:  
+It won't work that way. It never has.
 
 [02:37:16] Derrel Sims:  
 They'll spot it every time. It will. It will. You will never film an abduction that way.
@@ -1979,7 +1988,13 @@ And one of his claims was that a Christian cannot be abducted, which that is
 Not true.
 
 [02:45:16] Caller 7 (Jeff):  
-Okay. That is not. I thought the same thing too, and I've recently had some experiences in my dreams, and I am a Christian, which led me to believe that perhaps he was wrong. I'm not going to go into that, but of course, it's not the place to argue it. But what I'd like to back to Genesis 6 when it talks about the Beni Elohim and the Nephilim, are you familiar with this?
+Okay. That is not. I thought the same thing too, and I've recently had some experiences in my dreams, and I am a Christian, which led me to believe that perhaps he was wrong. I'm not going to go into that, but-
+
+[02:45:33] Derrel Sims:  
+Of course, it's not the place to argue it.
+
+[02:45:38] Caller 7 (Jeff):  
+But what I'd like to back to Genesis 6 when it talks about the Beni Elohim and the Nephilim, are you familiar with this?
 
 [02:45:49] Derrel Sims:  
 Yes, I am very familiar with it.
