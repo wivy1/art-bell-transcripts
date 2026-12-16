@@ -577,7 +577,7 @@ Wait. Wait a I'm sorry. What was that?
 [01:18:46] Eugene Mallove:  
 Enough questions. Conspiracy.
 
-[01:18:48] Art Bell:  
+[01:18:48] Richard C. Hoagland:  
 Conspiracy.
 
 [01:18:48] Eugene Mallove:  
