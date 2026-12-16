@@ -1951,7 +1951,13 @@ Oh my gosh, you sound different on the phone. Well, anyway, my dad was a high-ra
 I didn't know that.
 
 [01:38:12] Caller 27 (Dan):  
-Yeah, the man that married woman whose marriage was annulled, asked to be introduced to me. He was a friend of John Lear's, and I know John very well. Still there, close personal friend. Okay, well, you can verify this part.
+Yeah, the man that married woman whose marriage was annulled, asked to be introduced to me. He was a friend of John Lear's.
+
+[01:38:26] Art Bell:  
+And I know John very well. Still there, close personal friend.
+
+[01:38:28] Caller 27 (Dan):  
+Okay, well, you can verify this part.
 
 [01:38:30] Art Bell:  
 I certainly can.
