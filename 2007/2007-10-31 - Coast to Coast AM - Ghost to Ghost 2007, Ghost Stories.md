@@ -1435,7 +1435,7 @@ Good morning. Is this Art?
 It is. Turn your radio off, please.
 
 [02:07:56] Caller 31:  
-Oh my gosh. Okay. Oh my gosh, I didn't. Dad been trying to get a hold of you for years. I'm a long time listener.
+Oh my gosh. Okay. Oh my gosh, I didn't. I've been trying to get a hold of you for years. I'm a long time listener.
 
 [02:08:04] Art Bell:  
 Yes, sir. Thank you. Well, you're on the air.
