@@ -29,19 +29,22 @@ Hi, Dan. How you doing?
 Wonderful.
 
 [00:03:44] Art Bell:  
-Well, heard you were sick as a dog.
+Well, I heard you were sick as a dog.
 
 [00:03:46] Dannion Brinkley:  
 Well, don't tell everybody that.
 
-[00:03:49] Art Bell:  
-These are one of those nights when you truly thankful are.
-
-[00:03:53] Dannion Brinkley:  
-Well, that's true.
+[00:03:49] Dannion Brinkley:  
+These are one of those nights when you truly thankful, Art.
 
 [00:03:53] Art Bell:  
-Yeah. You are moderately okay, though, just down with it.
+Well, that's true.
+
+[00:03:53] Dannion Brinkley:  
+Yeah.
+
+[00:03:54] Art Bell:  
+You are moderately okay, though, just down with it.
 
 [00:03:57] Dannion Brinkley:  
 Just tired.
