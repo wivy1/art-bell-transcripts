@@ -821,11 +821,8 @@ So the police
 [01:37:18] Bill Sweet:  
 Psychologists would say all you need to have for a suicide is people who are depressed. Well, okay, so maybe they had a little depression.
 
-[01:37:25] Art Bell:  
-But I
-
 [01:37:25] Bill Sweet:  
-Don't think that that answers it because these things just don't fit.
+But I don't think that that answers it because these things just don't fit.
 
 [01:37:28] Art Bell:  
 All right, now wait a minute. You were the president of Spindrift, right?
