@@ -226,7 +226,7 @@ But anyway, that's all I had. I enjoyed getting through and talking to you.
 So glad you made it. Thank you very much, and take care. Yes, and that was Jill, and that would be her position without question. And nevertheless, I feel that we should continue to look out there. We should do both, and we're really good in this world, particularly in America. We can walk and we can chew gum at the same time. So keep pointing those radio telescopes, but don't ignore what you hear here either. East of the Rockies, you're on the air. Hi.
 
 [00:28:38] Caller 6 (Steve):  
-Hi, this is Steve calling from Lowell, Massachusetts. How you, Ellen?
+Hi, this is Steve calling from Lowell, Massachusetts. How are you, Alan?
 
 [00:28:41] Art Bell:  
 I'm fine, but the name's Art.
