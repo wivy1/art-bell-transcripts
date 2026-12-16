@@ -712,10 +712,10 @@ Let me tell you the next thing the man said.
 Absolutely.
 
 [00:57:42] Whitley Strieber:  
-The next thing he said was that we are about to leave this consciousness. That we are about to extend human consciousness outside of space and time altogether. And he said, "You will leave the footprints you now see in the past." That it would be not just a spiritual thing, but a physical thing. And I said, "What footprints?" And he referred me to a book called Forbidden Archaeology, with which I am quite familiar.
+The next thing he said was that we are about to leave this consciousness. That we are about to extend human consciousness outside of space and time altogether. And he said, "You will leave the footprints you now see in the past." That it would be not just a spiritual thing, but a physical thing. And I said, "What footprints?" And he referred me to a book called Forbidden Archeology, with which I am quite familiar.
 
 [00:58:23] Art Bell:  
-Oh my God! This also. I you know I'm I guess I'm. I don't know. I'm a believer in synchronicity, but Doctor Goldberg also talked about Forbidden Archaeology.
+Oh my God! This also. I you know I'm I guess I'm. I don't know. I'm a believer in synchronicity, but Doctor Goldberg also talked about Forbidden Archeology.
 
 [00:58:38] Whitley Strieber:  
 You're kidding?
@@ -733,10 +733,10 @@ You know what he talked about? He talked about. Do you swear to me on a stack of
 Well, you know, I'm a very faithful person, and I swear to you by. The religion in which I believe that I did not.
 
 [00:59:03] Art Bell:  
-He said, " Let me tell you what he said, and let's see if it is synchronistic to you." He said that there are things now that have been found that are carbon dated to over 200,000 years ago. Found metal discs that have been carbon dated to 200,000 years ago. Now, these are, and I asked him at the time. I said, " Couldn't these be some from some prior civilization?" And he said, " No, these are things that are from the future that have been left in the past." And he referred to Forbidden Archaeology.
+He said, " Let me tell you what he said, and let's see if it is synchronistic to you." He said that there are things now that have been found that are carbon dated to over 200,000 years ago. Found metal discs that have been carbon dated to 200,000 years ago. Now, these are, and I asked him at the time. I said, " Couldn't these be some from some prior civilization?" And he said, " No, these are things that are from the future that have been left in the past." And he referred to Forbidden Archeology.
 
 [00:59:39] Whitley Strieber:  
-Anyway, on page 811, Forbidden Archaeology, which, by the way, I have here and is by Michael Cremo and Richard Thompson.
+Anyway, on page 811, Forbidden Archeology, which, by the way, I have here and is by Michael Cremo and Richard Thompson.
 
 [00:59:52] Art Bell:  
 Right.
