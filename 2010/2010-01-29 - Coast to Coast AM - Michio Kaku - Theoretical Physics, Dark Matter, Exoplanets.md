@@ -100,7 +100,7 @@ Yes, it has weight. It has mass, but it has no charge. So therefore, if you were
 Why? Why? Why would it do that? Why wouldn't it just keep going out into space?
 
 [00:19:29] Michio Kaku:  
-Oh, because the gravity field of the Earth would be enough to pull it back, right? So it simply oscillate back and forth from, let's say, New York to Beijing and back again, as if the Earth were not there. It would feel the gravity, but it would be ghost-like. It would go right through walls. And we think the Earth is moving in a wind of dark matter, and we think that dark matter is penetrating our bodies even as we speak, just like a ghost. But it's very difficult to detect.
+Oh, because the gravity field of the Earth would be enough to pull it back, right? So it would simply oscillate back and forth from, let's say, New York to Beijing and back again, as if the Earth were not there. It would feel the gravity, but it would be ghost-like. It would go right through walls. And we think the Earth is moving in a wind of dark matter, and we think that dark matter is penetrating our bodies even as we speak, just like a ghost. But it's very difficult to detect.
 
 [00:20:00] Art Bell:  
 Is the Earth then, in effect, capturing dark matter?
