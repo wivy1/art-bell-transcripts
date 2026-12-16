@@ -1019,16 +1019,16 @@ And that's about it in a nutshell.
 But it was without the physical feeling of acceleration.
 
 [01:25:00] Albert Taylor:  
-Right, right. Art, and so what? That's impossible to describe. Acceleration
+Right, right. Art, and so what?
 
-[01:25:05] Art Bell:  
-Without the physical without feeling
+[01:25:00] Art Bell:  
+That's impossible to describe. Acceleration without the physical...
 
-[01:25:08] Albert Taylor:  
-The wind and the air
+[01:25:05] Albert Taylor:  
+Without feeling the wind and the air and all that.
 
 [01:25:09] Art Bell:  
-And all that. That's exactly right.
+That's exactly right.
 
 [01:25:11] Albert Taylor:  
 Right. Well, the thing is, is when I started writing this book, the toughest thing I had to do was transfer or transfer that type of experience into an into English language that can really justify it, because it really goes beyond anything I can put into words. So that very very tough for me also.
