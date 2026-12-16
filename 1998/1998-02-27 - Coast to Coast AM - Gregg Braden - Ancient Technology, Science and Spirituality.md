@@ -187,7 +187,7 @@ You do?
 [00:18:06] Gregg Braden:  
 To society as we know it today.
 
-[00:18:08] Art Bell:  
+[00:18:08] Gregg Braden:  
 Yes, sir.
 
 [00:18:09] Gregg Braden:  
