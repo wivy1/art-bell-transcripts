@@ -3068,13 +3068,13 @@ Oh my god!
 Now, now you'll see some of the consultants. I'm sure listen to this and probably come up with a way to format it.
 
 [02:31:27] Art Bell:  
-Yeah, that's right. Well, look, our research shows only three barks between each record is.
+Yeah, that's right. Well, look, our research shows only three barks between each record is better.
 
 [02:31:33] Pat Murphy:  
-Well,
+That's right.
 
 [02:31:36] Art Bell:  
-God, it sure has been fun having you on the air. I'm sorry you have to go do your own show.
+Well, God, it sure has been fun having you on the air. I'm sorry you have to go do your own show.
 
 [02:31:40] Pat Murphy:  
 I have to make a living to pay this mortgage and for my teenage daughters.
