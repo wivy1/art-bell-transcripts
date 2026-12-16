@@ -619,7 +619,7 @@ And all of the people that are trying to contact every country in the world didn
 Sure.
 
 [00:39:46] Wayne Green:  
-So I took a lot of the load off by doing that, and we would sit up all night long at the ham radio, and he just loved it and had a wonderful time with it. And I got to talking with him, and I said, " Gee, you know, I've been talking with some of your people here, and you need to get your youngsters interested in amateur radio. It would be a wonderful thing for your country, because right now when they want to string any telephone wires or do any electronic work, they have to bring in engineers from Germany or Switzerland or Sweden, and these people are costing you $500 to $1,000 a day to have in here to do simple things like that. And if you can get your kids interested, you'll have a whole bunch of engineers, technicians, and scientists, as a result,
+So I took a lot of the load off by doing that, and we would sit up all night long at the ham radio, and he just loved it and had a wonderful time with it. And I got to talking with him, and I said, "Gee, you know, I've been talking with some of your people here, and you need to get your youngsters interested in amateur radio. It would be a wonderful thing for your country, because right now when they want to string any telephone wires or do any electronic work, they have to bring in engineers from Germany or Switzerland or Sweden, and these people are costing you $500 to $1,000 a day to have in here to do simple things like that. And if you can get your kids interested, you'll have a whole bunch of engineers, technicians, and scientists, as a result."
 
 [00:40:34] Art Bell:  
 An asset to your whole nation, sure.
