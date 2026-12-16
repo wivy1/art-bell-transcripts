@@ -388,13 +388,13 @@ Oh, so if a person wanted your book right now.
 If they wanted it right now, they can get a a. The publisher is printing five thousand special editions that will be available through direct mail before they go to the bookstores, and they can get it by calling the publisher at one eight eight eight. Order it. O r d e r i t.
 
 [00:24:23] Art Bell:  
-Oh, that's a good number. One eight eight eight. Order it, huh? And the the title of your book is "
+Oh, that's a good number. One eight eight eight. Order it, huh? And the the title of your book is?
 
 [00:24:30] Lee Shargel:  
-Voice in the Mirror: The Final Apocalypse."
+*Voice in the Mirror: The Final Apocalypse*.
 
 [00:24:35] Art Bell:  
-Voice in the Mirror: The Final Apocalypse. Wow. All right. How much is it?
+*Voice in the Mirror: The Final Apocalypse*. Wow. All right. How much is it?
 
 [00:24:40] Lee Shargel:  
 If they order it through the publisher, it's $20. It's a hardcover book. If they wait for it to be in the bookstores March first, it'll be $24. And I'll be embarking on a coast to coast book tour and lecture tour starting in the end of February, March. But I will be a guest speaker at the UFO Congress in Laughlin, Nevada, on January twenty second.
