@@ -445,7 +445,13 @@ Oh, it absolutely does. One of the things I've become firmly convinced of in my 
 You bet.
 
 [00:54:50] David John Oates:  
-Okay, so let's move on to another reversal. This is the they're talking about Hubble Space, the Hubble Telescope looking at Hale-Bopp. That's millions of miles away. If you do a little geometry, you figure out that's way below even Hubble's resolution limits, and Hubble never truly resolved the nucleus. And in reverse, he says they've known the shield was up, and we remember the word shield came up two or three times in this transcript. Yeah,
+Okay, so let's move on to another reversal. This is the they're talking about Hubble Space, the Hubble Telescope looking at Hale-Bopp.
+
+[00:55:01] Ray Villard (recording):  
+That's millions of miles away. If you do a little geometry, you figure out that's way below even Hubble's resolution limits, and Hubble never truly resolved the nucleus.
+
+[00:55:12] David John Oates:  
+And in reverse, he says they've known the shield was up, and we remember the word shield came up two or three times in this transcript. Yeah,
 
 [00:55:20] Art Bell:  
 The shield was up. Remember the shield was up.
@@ -759,7 +765,7 @@ Okay, let's begin. This I'm just going to pull one from the middle of the track,
 [01:17:41] Art Bell:  
 Right.
 
-[01:17:41] Roswell News Conference (recording):  
+[01:17:41] John Haynes (recording):  
 I'm sorry, I just don't have any information on that. All I know is what the Air Force did, and if you overlay much of their claims and you look at the Air Force scientific research, you can see it's obvious that what we're talking about at Roswell,
 
 [01:17:55] David John Oates:  
@@ -801,7 +807,7 @@ I know. I was. I really have got to hear it now. Give me the forward part of tha
 [01:18:57] David John Oates:  
 Yeah, let's do it.
 
-[01:18:58] Roswell News Conference (recording):  
+[01:18:58] John Haynes (recording):  
 I'm sorry. I just don't have any information for that. All I know is what the Air Force did, and that if you overlay much of their claims and you look at the Air Force scientific research, you can see it's obvious that what we're talking about at Roswell.
 
 [01:19:11] Art Bell:  
@@ -834,7 +840,7 @@ Nice one, yes.
 [01:20:08] David John Oates:  
 I am constantly amazed by the implications of reverse speech. It In time, when the public and the authorities begin to realize that this is real, and it's more than just the ravings of a fringe group, when they begin to realize it's real, the implications are just staggering. I mean, it's staggering. There's nothing that you can hide anymore, and I believe that with every ounce of my being. This is the truth. Okay, so let's continue. Let's begin.
 
-[01:20:42] Roswell News Conference (recording):  
+[01:20:42] John Haynes (recording):  
 I'm sure I'd like to show you this book. Tell you it's eighteen dollars and head for the door. But there's two armed guards right there, and they're not going to let me out of that easily.
 
 [01:20:48] Art Bell:  
@@ -849,7 +855,7 @@ Road with the plans.
 [01:21:03] David John Oates:  
 What plans? I mean, I actually think this is a very simple statement. They planned. They planned this out, you know, and he's been involved in it or ridden with them. Wouldn't do it one more time. Road with the plans. Okay, there's obviously an ulterior motive behind all of this. It's seen the plan significantly. This next one, I just cracked up laughing on this. I actually had to stop work. It was just so funny. Talking about the video.
 
-[01:21:33] Roswell News Conference (recording):  
+[01:21:33] John Haynes (recording):  
 Let me read my prepared statement, and then we will roll a short video that Captain McAndrew will talk about, and
 
 [01:21:40] David John Oates:  
@@ -873,7 +879,7 @@ Oh my, we faked it.
 [01:22:13] David John Oates:  
 Yeah. And in the same trend, I'm going to play this one. I had, I, there's one after immediately after that's not as clear, but it's the same vein. Let me just run it. If it doesn't work.
 
-[01:22:27] Roswell News Conference (recording):  
+[01:22:27] John Haynes (recording):  
 We're confident once the report is out and digested by the public, that this will be the final word on the Roswell incident.
 
 [01:22:34] Art Bell:  
@@ -912,7 +918,7 @@ Without specific knowledge of what did occur at Roswell, but simply with knowled
 [01:23:55] David John Oates:  
 Yeah, he doesn't give much away in terms of what really happened, because I don't think, quite frankly, this man knows. Based on the reversals, he knows that there's some collusion going on with NASA. The first one, he knows he was given a job to do. He rode with the plan. I don't know how he specifically faked the vid, the video, but it was well. He we faked it, and it's not true. I mean, it's very bizarre. Oh, not well, bizarre. It's blatant. It's just blatant. I as I said, I don't know how they could do it. Okay, here's another exceptionally clear one. I'm not too sure what this means, but
 
-[01:24:39] Roswell News Conference (recording):  
+[01:24:39] John Haynes (recording):  
 This report has four main conclusions. If you have your books, turn to page three. We'll have a lesson, and
 
 [01:24:46] David John Oates:  
@@ -966,7 +972,7 @@ Well, actually, both.
 [01:32:33] David John Oates:  
 Okay, all right. Well, let's do the share a secret with NASA. That's the very first one I did, and we're running it forward.
 
-[01:32:38] Roswell News Conference (recording):  
+[01:32:38] John Haynes (recording):  
 I'm sorry, I just don't have any information for that. All I know is what the Air Force did, and that if you overlay much of their claims and you look at the Air Force scientific research, you can see it's obvious that what we're talking about at Roswell,
 
 [01:32:51] David John Oates:  
@@ -996,8 +1002,11 @@ All right, go. Oh yes, go right ahead.
 [01:33:53] David John Oates:  
 This one's so hilarious.
 
-[01:33:56] Roswell News Conference (recording):  
-Let me read my prepared statement, and then we'll roll a short video that Captain McAndrew will talk about and talk about the video. We faked it. We faked it. We faked it.
+[01:33:56] John Haynes (recording):  
+Let me read my prepared statement, and then we'll roll a short video that Captain McAndrew will talk about and talk about the video.
+
+[01:34:03] John Haynes (reversed recording):  
+We faked it. We faked it. We faked it.
 
 [01:34:07] David John Oates:  
 It's blatant and as clear as day. We faked it. Yeah, and actually, I mean, let's quickly do it's not and it's not true as well. These two are the two hilarious ones of all.
@@ -1086,7 +1095,7 @@ Wow. Sell the babble. Oh, God, I love that.
 [01:36:38] David John Oates:  
 I'm just. I'm just documenting what I hear and applying the independent unbiased protocols I can. So, all right, let's move on. We faked it; it's not true. Sell the bow, the babble. I'll buy that. And now we get into a little bit of the motivations of why they're doing this.
 
-[01:37:02] Roswell News Conference (recording):  
+[01:37:02] John Haynes (recording):  
 Bodies observed in the New Mexico desert were probably test dummies that were carried aloft by U.S. Air Force high altitude balloons for scientific research.
 
 [01:37:11] David John Oates:  
@@ -1170,7 +1179,7 @@ Right.
 [01:40:48] David John Oates:  
 These conclusions are listed in page three, as I said in the book.
 
-[01:40:51] Roswell News Conference (recording):  
+[01:40:51] John Haynes (recording):  
 Please roll the video.
 
 [01:40:54] David John Oates:  
@@ -1218,7 +1227,7 @@ I understand.
 [01:41:39] David John Oates:  
 But I mean, look at the trend here. We faked it. It's not true. Sell the babble as you corrected me on. I live in Bull. Okay, and now we're going to move on to the next one in series, and we're running it forward now, and
 
-[01:42:01] Roswell News Conference (recording):  
+[01:42:01] John Haynes (recording):  
 That's when he began to do further research. He sent it up the chain, and they said this is excellent information. It's outstanding scientific research by the Air Force,
 
 [01:42:13] David John Oates:  
@@ -1230,8 +1239,11 @@ Yeah.
 [01:42:31] David John Oates:  
 Curse you to beat NASA. Yeah, and let's run that again. Curse you to beat NASA. Curse you to beat NASA. Yep. Curse you to beat NASA. And there's another reversal after it. In point of fact, it was actually one reversal, but I split it into two, and the other half reversal, I have no idea what it means. Lying in its slice, lying in its slice, lying in its slice. No idea. Lying in its slice. In its slice. Absolutely no idea. This colonel has a couple of obscure reversals, and that's one of them. And I just have absolutely no idea what that means. But as you say, I'm sure someone out there who knows more than me will have the answer. So I'm going to play it. Okay, and let's move on. This next one's concerning.
 
-[01:43:28] Roswell News Conference (recording):  
-Why do you think people in Roswell and elsewhere still don't still are not convinced no matter what you say. I'm sorry, but I just can't answer that question for them. But they must look at the evidence.
+[01:43:28] Reporter (recording):  
+Why do you think people in Roswell and elsewhere still don't still are not convinced no matter what you say?
+
+[01:43:35] John Haynes (recording):  
+I'm sorry, but I just can't answer that question for them. But they must look at the evidence.
 
 [01:43:40] David John Oates:  
 Okay, got to obey it. They killed some. Obey it. They killed some. Obey it. They killed some. It's a bit quick, but
@@ -1254,7 +1266,7 @@ Sure.
 [01:44:54] David John Oates:  
 Okay. This next one.
 
-[01:44:55] Roswell News Conference (recording):  
+[01:44:55] John Haynes (recording):  
 Nothing in here was ever classified. In the first report, everything was classified in the seventies.
 
 [01:45:01] David John Oates:  
@@ -1386,7 +1398,7 @@ Well, that that one clearly was, I guess, metaphoric. To me, though, it seemed q
 [01:56:06] David John Oates:  
 Well then let me. Well then, on that note, then let me play another reversal that has that. I it's another metaphoric statement that lot of people would connect with a lot. I'm just going to play it. I skipped it before, and but it's in the same note of biblical type revelation stuff.
 
-[01:56:26] Roswell News Conference (recording):  
+[01:56:26] John Haynes (recording):  
 Claims of bodies at the Roswell Army Airfield Hospital were most likely a combination of two separate incidents.
 
 [01:56:33] David John Oates:  
@@ -1422,7 +1434,7 @@ There is a facility in Groom Lake, Nevada. Quite frankly, I have no knowledge or
 [01:57:43] David John Oates:  
 Yeah, I know, and let's let the next one along from this is just as ominous. Let me load it up and we'll run it,
 
-[01:58:00] Roswell News Conference (recording):  
+[01:58:00] John Haynes (recording):  
 Because our job is to review all the Air Force documents for this era, and that's how we came up with this exciting and interesting and intriguing, quite frankly, report.
 
 [01:58:10] David John Oates:  
@@ -1449,7 +1461,7 @@ Do one more time.
 [01:58:36] Art Bell:  
 Listen, everybody. You can hear some of the press laughing.
 
-[01:58:38] Roswell News Conference (recording):  
+[01:58:38] John Haynes (recording):  
 Our job is to review all the Air Force documents for this era, and that's how we came up with this exciting and interesting and intriguing, quite frankly, report.
 
 [01:58:48] Art Bell:  
@@ -1476,7 +1488,7 @@ I know, but it was an irresistible target.
 [01:59:08] David John Oates:  
 Oh, absolutely. Either, and as you know, when you rung me, I was already doing it because even before you called, because I was curious in it myself. We've got a few more to play. A couple of very disturbing reversals right at the very end. But this is one for poor Colonel Haynes,
 
-[01:59:25] Roswell News Conference (recording):  
+[01:59:25] John Haynes (recording):  
 Because this is intriguing and fascinating research. You may have noticed this is also the 50th anniversary of the United States Air Force.
 
 [01:59:32] David John Oates:  
@@ -1494,7 +1506,7 @@ God, that is disturbing because I have thought, you know, right through watching
 [01:59:56] David John Oates:  
 Oh yeah, that's exactly what he was doing. You know, the very first reversal, he rode with the plans. This is what he was told to do, and this is what he did. I think he was probably chosen because he didn't know a great deal. He knew enough to be able to pull this off, but he didn't know a great deal. He's doing it for the public service. Sure, this is his job. I don't see any maliciousness in this man at all. In reverse, although when I say malicious, he has knowledge of events which, when we get to the last reversals, concern me a little bit.
 
-[02:00:30] Roswell News Conference (recording):  
+[02:00:30] John Haynes (recording):  
 You may have also concluded that we have been talking about other things about space and things of that nature, and this altitude balloon research is quite fascinating. But it was left in the dust.
 
 [02:00:43] David John Oates:  
@@ -1530,13 +1542,13 @@ I have no problem with that one whatsoever. I understand. Yep, I understand that
 [02:02:35] David John Oates:  
 Okay, now a couple of revealing reversals. Now we've got three more to play on this one. Let's load this up. He's been asked. The question was whether there's any other. Are they still researching UFOs, or are there any other research projects being done?
 
-[02:02:58] Roswell News Conference (recording):  
+[02:02:58] Reporter (recording):  
 Unidentified flying objects. That there are extraterrestrial visits, and the Air Force simply has not found it or been able to detect it.
 
 [02:03:07] David John Oates:  
 That's the reporter's question.
 
-[02:03:09] Roswell News Conference (recording):  
+[02:03:09] John Haynes (recording):  
 We have researched the Air Force projects and the Air Force information for these year groups. We have nothing else to say about it.
 
 [02:03:16] David John Oates:  
@@ -1566,8 +1578,11 @@ Well, that makes sense. Just as thought strings together.
 [02:04:29] David John Oates:  
 Right. Right. Right, right, and that's what you're seeing in reverse speech. You're seeing the unconscious mind and the conscious mind organizing thought processes and facts and events and reasoning. And I mean, it's such a complex phenomenon. Once you really get down and study it, there's just it's just incredible. I love this. I'm consumed with reverse speech. It's my passion. Okay, let's continue, Rob. It's a
 
-[02:04:55] Roswell News Conference (recording):  
-Project Blue Book was the end, and that's it. You know, I don't ever want to speak for the Air Force about never again, but it's my opinion that they will not.
+[02:04:55] Reporter (recording):  
+Project Blue Book was the end, and that's it?
+
+[02:04:57] John Haynes (recording):  
+You know, I don't ever want to speak for the Air Force about never again, but it's my opinion that they will not.
 
 [02:05:04] David John Oates:  
 Okay, two reversals here. Says I don't want to ever speak for the Air Force about ever again. And the reversal, I was so afraid of its colonel. I was so afraid of the Colonel. And one more time. Was afraid of the Colonel. There's some fear there, and then he says, " Arm more weaponing." Arm more weaponing. Arm more weaponing. Okay.
@@ -1584,8 +1599,11 @@ Yeah, you know, all of this is exactly, I mean, exactly what I would expect to g
 [02:06:19] David John Oates:  
 That's exactly true. And let me just play one more reversal on this.
 
-[02:06:23] Roswell News Conference (recording):  
-It appears that the Air Force compiled this information at the request of the GAO, at the request of the New Mexico Congressperson. If I'm correct, now that was report one, sir.
+[02:06:23] Reporter (recording):  
+It appears that the Air Force compiled this information at the request of the GAO, at the request of the New Mexico Congressperson. If I'm correct?
+
+[02:06:32] John Haynes (recording):  
+Now, that was report one, sir.
 
 [02:06:34] David John Oates:  
 Okay, a very simple reversal. Personnel role will deny that. Personnel role will deny that. Personnel role deny that.
