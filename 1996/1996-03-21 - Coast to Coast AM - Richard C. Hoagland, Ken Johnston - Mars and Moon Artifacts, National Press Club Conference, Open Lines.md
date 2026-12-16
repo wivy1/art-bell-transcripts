@@ -1221,7 +1221,7 @@ Oh, thank you, Art. We were talking about a hammer. First of all, the the NBC sp
 You bet.
 
 [01:50:35] Caller 2:  
-And so he was just hitting the tip of the iceberg. There is so much in this area. Of course, two scientists and two authors repeatedly came up that wrote this book, the Forbidden Archaeology,
+And so he was just hitting the tip of the iceberg. There is so much in this area. Of course, two scientists and two authors repeatedly came up that wrote this book, the Forbidden Archeology,
 
 [01:50:45] Art Bell:  
 Right?
