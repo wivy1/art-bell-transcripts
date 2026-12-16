@@ -917,7 +917,7 @@ The radiation measuring instrument MARIE, which would be a critical part of test
 Richard,
 
 [00:42:24] Richard C. Hoagland:  
-We publish the paper.
+Right after we published the paper.
 
 [00:42:25] Art Bell:  
 Out of time, Richard. Say good night.
