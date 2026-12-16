@@ -3960,21 +3960,24 @@ All right, thank you.
 All righty.
 
 [03:18:41] Art Bell:  
-And here, listen to an advertisement for my book. I'll be right back. Life can be an amazing experience. You know, it amazes me at times when I reflect on my life and compare my rather inauspicious beginning to the way my life is now.
+And here, listen to an advertisement for my book. I'll be right back.
 
-[03:18:57] Unknown Speaker 2:  
+[03:18:41] Art Bell (recording):  
+Life can be an amazing experience. You know, it amazes me at times when I reflect on my life and compare my rather inauspicious beginning to the way my life is now.
+
+[03:18:57] Unknown Speaker 2 (recording):  
 That was an excerpt from Art Bell's book, The Art of Talk. We at Paperchase Press are proud to be Art Bell's publisher. Art has put his heart and soul into his book for you, his listeners. In his book, Art reveals things which he would not and could not talk about on the air.
 
-[03:19:11] Art Bell:  
+[03:19:11] Art Bell (recording):  
 When I sat down to think about my life, I discovered how difficult and painful it was to reflect on my regrets.
 
-[03:19:17] Unknown Speaker 2:  
+[03:19:17] Unknown Speaker 2 (recording):  
 From the beginning stages, we wanted to make The Art of Talk a very special book, hardcover complete with full-color photographs. It's also available as a three audio cassette album.
 
-[03:19:26] Art Bell:  
+[03:19:26] Art Bell (recording):  
 It should be obvious by now that I am a complex, tangled mixture of a person.
 
-[03:19:31] Unknown Speaker 2:  
+[03:19:31] Unknown Speaker 2 (recording):  
 Yes, he certainly is. And if you want to know more about the man behind the microphone, call for your copy today. Call one eight hundred eight six four seven nine nine one. That's one eight hundred eight six four seven nine nine one.
 
 [03:19:44] Art Bell:  
