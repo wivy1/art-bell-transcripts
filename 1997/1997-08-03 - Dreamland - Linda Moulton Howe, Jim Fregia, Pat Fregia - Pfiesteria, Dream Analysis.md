@@ -982,7 +982,7 @@ The CIA wants to learn if American troops were exposed to low levels of mustard 
 [01:59:04] Russ Rothman:  
 Two Russian cosmonauts are ready for Tuesday's launch to replace the crew on board the Mir space station. The replacements have been specifically trained to repair that stricken ship. In Australia, ten people remain missing in that landslide tragedy at a ski resort near Sydney. Nine are confirmed dead. One man was rescued. This is USA Radio News. Just then, the Republican majority in the House was sent into a spiraling division by its opposition, the Senate is headed in the same direction over the Clinton administration's nomination of a Republican for ambassador to Mexico. William Weld was in constant opposition with GOP Senator Jesse Helms, chairman of Foreign Relations. Weld insulted Helms by accusing him of using ideological extortion to prevent him from a hearing. Added to that, now Boston Globe columnist Mike Barnicle told ABC this week what he believes Weld is after.
 
-[02:00:23] Mike Barnicle:  
+[02:00:23] Mike Barnicle (recording):  
 I think he's probably after the year 2000 and those presidential primaries, and to see whether he can drag the Republican Party away from, you know, its absurd positions on most social issues back to the middle of the road where most of the country is.
 
 [02:00:36] Russ Rothman:  
