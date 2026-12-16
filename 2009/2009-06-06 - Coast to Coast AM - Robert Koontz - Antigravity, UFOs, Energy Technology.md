@@ -1061,7 +1061,7 @@ Hello, Art. It's an honor, Dr. Koontz and Art. Getting back to your antenna towe
 That's right.
 
 [02:27:31] Caller 13 (Brad):  
-I couldn't leave.
+I couldn't believe.
 
 [02:27:33] Art Bell:  
 Sure.
