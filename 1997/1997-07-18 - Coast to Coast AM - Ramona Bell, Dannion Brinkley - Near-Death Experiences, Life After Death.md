@@ -1492,7 +1492,7 @@ Ah, well, it's a nice place to live. I just wanted to ask you, either of you, ac
 What did you say about 29 megahertz?
 
 [03:18:53] Caller 2 (John):  
-The use of 29 megacycles is a book by John G. Fuller.
+*The Ghost of 29 Megacycles* is a book by John G. Fuller.
 
 [03:18:57] Art Bell:  
 Ooh, I've got to read that.
