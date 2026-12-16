@@ -2322,10 +2322,10 @@ It's a good question.
 Well,
 
 [02:28:53] Michael Marcum:  
-I'm still here. Yeah, like alternate reality. Yeah, it would it
+I'm still here. Yeah, like alternate reality.
 
 [02:28:56] Caller 14:  
-Would make sense even you know if all your stuff is vanished.
+Yeah, it would, it would make sense even you know if all your stuff is vanished.
 
 [02:29:01] Michael Marcum:  
 Well...
