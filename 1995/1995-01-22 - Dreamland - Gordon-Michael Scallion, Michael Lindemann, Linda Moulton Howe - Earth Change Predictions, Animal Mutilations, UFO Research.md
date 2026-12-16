@@ -640,7 +640,7 @@ From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate 
 [01:03:46] Art Bell:  
 It certainly is. Good evening. Dreamland underway for a Sunday night. Gordon-Michael Scallion was our first guest. That hour and a half speaks for itself.
 
-We're going to, in sort of a reverse order here, go now to Colorado, where Linda Moulton Howe. You never know where Linda's going to be, and this week it happens to be Colorado. So we're going to go get a quick report from her, and then we're going to proceed west to the Santa Barbara area, and yet another futurist who's been on the program before, who I know that you're going to enjoy, Michael Lindemann. So from from something by the way called the 20/20 Group. Right now, though, to Colorado and Linda Moulton Howe. Linda, good evening.
+We're going to, in sort of a reverse order here, go now to Colorado, where Linda Moulton Howe. You never know where Linda's going to be, and this week it happens to be Colorado. So we're going to go get a quick report from her, and then we're going to proceed west to the Santa Barbara area, and yet another futurist who's been on the program before, who I know that you're going to enjoy, Michael Lindemann. So from from something by the way called the 2020 Group. Right now, though, to Colorado and Linda Moulton Howe. Linda, good evening.
 
 [01:04:34] Linda Moulton Howe:  
 Hi, Art.
@@ -720,7 +720,7 @@ Okay, take care, Linda Moulton Howe, and in just a moment, Michael Lindemann.
 
 Michael Lindemann was born in Milwaukee, Wisconsin, in 1949. As a conscientious objector during the Vietnam War, he developed a lifelong interest in arms control, foreign affairs, and government policy. He earned a BA degree in psychology from Antioch University, followed by two years of study at the Graduate Theological Union in Berkeley, he later combined his political and psychological interests as educator, social analyst, and futurist.
 
-In 1989, he founded the 20/20 Group, a private research organization studying forces that shape the future. Since 1990, Michael Lindemann has earned national recognition for contributions to the study of the UFO phenomena. He first examined the subject from the angle of its possible connection to covert weapons development and social policy, finding substantial evidence in support of UFO claims. He launched the Visitors Investigation Project in 1989 to conduct and publish UFO research and much more.
+In 1989, he founded the 2020 Group, a private research organization studying forces that shape the future. Since 1990, Michael Lindemann has earned national recognition for contributions to the study of the UFO phenomena. He first examined the subject from the angle of its possible connection to covert weapons development and social policy, finding substantial evidence in support of UFO claims. He launched the Visitors Investigation Project in 1989 to conduct and publish UFO research and much more.
 
 Just a bit of an introduction to a man who has now opened cyberspace. That's right, cyberspace, internet connections, which of course connects everybody together, and is a vital link in furthering the research that we talk about here on Dreamland. Here is Michael Lindemann. Michael?
 
@@ -761,7 +761,7 @@ In addition, if you would like to call us on our toll-free number, you can dial 
 All right, Michael. Good. Tell us now about 20/20. What, what is 20/20 besides a great name and the name of a TV show and the name of an organization? What, what is 20/20?
 
 [01:18:30] Michael Lindemann:  
-The 20/20 Group, Art, was and remains my private research and publishing company. I founded it in 1989 with not a thought, not a thought in my head about UFOs. What I wanted to do in 1989 was examine forces shaping the human future. I still want to do that today. That's exactly what I'm about as a futurist, as a social thinker.
+The 2020 Group, Art, was and remains my private research and publishing company. I founded it in 1989 with not a thought, not a thought in my head about UFOs. What I wanted to do in 1989 was examine forces shaping the human future. I still want to do that today. That's exactly what I'm about as a futurist, as a social thinker.
 
 What I found out to my great surprise, and I still to this day, five and a half years later, I pinch myself every couple of days. I say, are you nuts? What is this going? What's going on here? I found out that the UFO phenomenon and the the whole constellation of phenomena associated with human claims of contact with other intelligent life is going to be one of the fundamental forces shaping the human future. I would go so far as to say it will rank among either at the top or very near the top of the most important forces shaping the 21st-century human existence. That was not something I expected to find. It was not something I wanted to find. It is still something that makes me uncomfortable.
 
@@ -800,7 +800,7 @@ But on the other side, there are people taking risks. More and more people takin
 For example, this book called "The Fire Officer's Guide to Disaster Control" is an example of what can happen to capable authors when they take a risk. The Fire Officer's Guide to Disaster Control, in its first edition, was one of the most often used training manuals for fire departments around America. In 1992, the authors Kramer and Bahme brought out a second edition, in which Bahme, in particular, an attorney and a well-known author and educator, took an enormous risk personally and professionally. He put in this popular training manual for fire officers a chapter, a subchapter, a portion of a chapter, in which he dared to say that the UFO phenomenon is absolutely real and could pose detrimental impacts on society, and therefore, it was high time for fire departments around the country to recognize that they could not hide from the possibility that there would be UFO events in which the fire department would be the first line of defense.
 
 [01:23:32] Art Bell:  
-God, I bet he took a flash fire of criticism, Michael. We're at the top of the hour, so relax, get get another cup of coffee or whatever it is you're you're drinking, and we'll be back to you in just very few moments. Michael Lindemann is my guest from the 20/20 Group. This is Dreamland.
+God, I bet he took a flash fire of criticism, Michael. We're at the top of the hour, so relax, get get another cup of coffee or whatever it is you're you're drinking, and we'll be back to you in just very few moments. Michael Lindemann is my guest from the 2020 Group. This is Dreamland.
 
 [01:24:08] Ross Mitchell:  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
@@ -896,7 +896,7 @@ Therefore, even a moderate quake turns turns into a devastating social phenomeno
 As regards a quake of the magnitude Scallion is talking about, there is no real precedent in in modern times for the kind of devastation that could occur.
 
 [01:30:51] Art Bell:  
-Well, that's why we have people in groups like the 20/20 Group. If you were to project, just project based on a tragedy of that magnitude, what would you think? Let's concentrate on this country now. The Japanese, interestingly, because of their culture, I suppose, reacted in a very different way. Flashlights that cost twelve dollars before the earthquake cost twelve dollars after the earthquake, because people would be ashamed to do anything else. There was no looting. There was no problem. Here, you just can't imagine that, can you?
+Well, that's why we have people in groups like the 2020 Group. If you were to project, just project based on a tragedy of that magnitude, what would you think? Let's concentrate on this country now. The Japanese, interestingly, because of their culture, I suppose, reacted in a very different way. Flashlights that cost twelve dollars before the earthquake cost twelve dollars after the earthquake, because people would be ashamed to do anything else. There was no looting. There was no problem. Here, you just can't imagine that, can you?
 
 [01:31:26] Michael Lindemann:  
 You know, I I'm I think I can imagine it, Art, and I think there will be a little of, or there will be some of both kinds of behavior. There will be people who find themselves in a situation where where it's easy pickings, and there will be lots of other people who look around, as they did in the Northridge quake, as they did in the aftermath of the Hurricane Andrew thing. They looked around and they said, "Hey, my neighbors have lost everything.
@@ -972,7 +972,7 @@ Well, that is certainly one thing that is occurring, without a doubt. And of cou
 At the same time, there are powerful nationalistic forces, and this is one of the things that threatens to tear the world apart.
 
 [01:41:28] Art Bell:  
-Yes, it is. Hold it right there. That's a good place to hold it. Michael Lindemann is my guest from the 20/20 Group. I'm Art Bell. This is Dreamland. Remember to get a copy of this program with Visa or MasterCard. You can call 1-800-917-4278. They're there right now.
+Yes, it is. Hold it right there. That's a good place to hold it. Michael Lindemann is my guest from the 2020 Group. I'm Art Bell. This is Dreamland. Remember to get a copy of this program with Visa or MasterCard. You can call 1-800-917-4278. They're there right now.
 
 This hour on a Sunday evening, the premier program of its kind in America. I'm Art Bell. My guest is Michael Lindemann, and we will take some calls this hour. Sorry, it's so late to be getting to the phones, everybody, but it's been a busy night. Let me give you the East of the Rockies number as well. If you're East of the Rockies and you have questions for Michael Lindemann, the number is 1-800-825-5033. Repeating East of the Rockies, 1-800-825-5033. At line as we can with Michael. Michael, are you there?
 
@@ -1289,7 +1289,7 @@ Would appreciate it and look forward to it.
 Thanks again.
 
 [01:59:42] Art Bell:  
-Thank you, Michael. Michael Lindemann of the 20/20 Group and now a new online service called ISCNI. As the power of the internet grows, I'll leave you with these thoughts.
+Thank you, Michael. Michael Lindemann of the 2020 Group and now a new online service called ISCNI. As the power of the internet grows, I'll leave you with these thoughts.
 
 If you would like a copy of this program, this program, you can call right now or 24 hours a day with Visa or MasterCard. 1-800-917-4278. That's 1-800-917-4278.
 
