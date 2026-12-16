@@ -1166,7 +1166,7 @@ I first time I met Ed was at this Mindazzle workshop just south of LAX.
 Okay, let me say it again. Rather than giving us the whole history, in what way did you assist him?
 
 [02:04:19] Caller 6 (Gerald):  
-I gave him a stack of papers and helped me the first time I met Ed. The top sheet of papers on that stack of papers was a photocopy of a certified mail receipt. I sent to Ed when he was at PSI TECH in Maui supposedly asking him for help. Well, I never got a response from that, even though somebody signed for it. And I, as far as I know, that could have been his vice president at PSI TECH, the one that sued him for $2 million, and it resulted. It went beyond a lawsuit and actually slapped Ed with the $2 million judgment. The judge in the state of Washington said, "You either turn over boxes of records that you broke in a condo in Beverly Hills, along with that was his colleague, and stole from her."
+I gave him a stack of papers asking him to help me the first time I met Ed. The top sheet of papers on that stack of papers was a photocopy of a certified mail receipt. I sent to Ed when he was at PSI TECH in Maui supposedly asking him for help. Well, I never got a response from that, even though somebody signed for it. And I, as far as I know, that could have been his vice president at PSI TECH, the one that sued him for $2 million, and it resulted. It went beyond a lawsuit and actually slapped Ed with the $2 million judgment. The judge in the state of Washington said, "You either turn over boxes of records that you broke in a condo in Beverly Hills, along with that was his colleague, and stole from her."
 
 [02:05:07] Art Bell:  
 Okay, you're still not answering the question.
@@ -1479,7 +1479,13 @@ Just fine, sir.
 I got a question for the major about the actual technical side of remote viewing. Okay. Is it necessary to have a? I guess the remote viewing tour guide is necessary to have someone there focusing you.
 
 [02:24:00] Edward A. Dames:  
-No, no, no, no. A teacher has to be there to teach you. A coach, that's what I am and my professionals. But you are being taught to solve a problem by yourself alone. You do not want anybody else near you, because their body language or their ideas or their expressions or their emotions or telepathically that can influence raw, pure, neutral data.
+No.
+
+[02:24:01] Caller 14 (C.J.):  
+Can you do it?
+
+[02:24:01] Edward A. Dames:  
+No, no, no. A teacher has to be there to teach you. A coach, that's what I am and my professionals. But you are being taught to solve a problem by yourself alone. You do not want anybody else near you, because their body language or their ideas or their expressions or their emotions or telepathically that can influence raw, pure, neutral data.
 
 [02:24:23] Caller 14 (C.J.):  
 Okay. And my secondary question is: Is there a certain personality type or a type of person that would be better at remote viewing?
