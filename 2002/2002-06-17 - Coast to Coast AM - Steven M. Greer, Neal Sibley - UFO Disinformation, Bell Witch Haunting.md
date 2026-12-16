@@ -2145,16 +2145,16 @@ But no, that's not a humanist.
 Well, you can call it if you want to call it humanist.
 
 [02:37:25] Art Bell:  
-Why? Why? Why use Satan's name to involve yourself? It's just something that believes in yourself, and it's kind of offending to the you know Christian religion. Well, you're not going to offend. That's
+Why? Why? Why use Satan's name to involve yourself?
+
+[02:37:30] Caller 1:  
+It's just something that believes in yourself, and it's kind of offending to the you know Christian religion.
+
+[02:37:35] Art Bell:  
+Well, you're not going to offend.
 
 [02:37:37] Neal Sibley:  
-Something
-
-[02:37:37] Art Bell:  
-Everybody
-
-[02:37:37] Neal Sibley:  
-Has to make their own decision. That's a personal thing, and you know this is not something you can force on people. I'm fortunate that I had a Christian upbringing, and and this this is this experience is sort of a shall we say, sort of a reinforced everything that I was taught, but really didn't believe to extent.
+That's something everybody has to make their own decision. That's a personal thing, and you know this is not something you can force on people. I'm fortunate that I had a Christian upbringing, and and this this is this experience is sort of a shall we say, sort of a reinforced everything that I was taught, but really didn't believe to extent.
 
 [02:38:02] Art Bell:  
 All right, east of the Rockies, you're on the air with Neal Sibley. Hello.
