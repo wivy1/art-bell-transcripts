@@ -1775,7 +1775,10 @@ Good morning.
 Good morning. Gosh, I tell you, I've been trying forever to get a hold of you, especially when James is on.
 
 [01:41:26] Art Bell:  
-Well, you've done it. Where are you?
+Well, you've done it.
+
+[01:41:26] James Van Praagh:  
+Where are you?
 
 [01:41:27] Caller 8 (Judy):  
 I'm here in the Central Valley in California. My name is Judy.
