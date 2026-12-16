@@ -2015,11 +2015,15 @@ I would agree with that. By the way,
 You know those are the people who are dogmatic and fundamentalist.
 
 [01:59:21] Art Bell:  
-That was another finding of the Brookings report, was it not? Didn't say that the group most threatened would be the scientists.
+That was another finding of the Brookings report, was it not?
 
-[01:59:28] Richard C. Hoagland:  
+[01:59:24] Richard C. Hoagland:  
+Didn't say that the group most threatened would be the scientists?
+
+[01:59:28] Art Bell:  
 Yes, yes, sir.
 
+[01:59:29] Richard C. Hoagland:  
 Well, I feel, and Mike and I put this together because it's time to again test the model.
 
 [01:59:35] Art Bell:  
