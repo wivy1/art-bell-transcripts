@@ -637,7 +637,7 @@ And you haven't been able to talk?
 Haven't been able to talk about it, sworn to secrecy.
 
 [00:46:15] Art Bell:  
-Why sworn to se- I mean, if Brazil is going to open its files to the world, why should that be secret?
+Why? Why sworn to secrecy? I mean, if Brazil is going to open its files to the world, why should that be secret?
 
 [00:46:23] Roger Leir:  
 Well, it's not that it's secret. It's that what was going on was secret because so many times, as you well realize, Art, in the strange field of ufology, people make claims to various things.
