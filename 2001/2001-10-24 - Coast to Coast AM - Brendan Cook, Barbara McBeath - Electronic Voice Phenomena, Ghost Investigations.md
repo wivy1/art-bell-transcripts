@@ -1316,7 +1316,7 @@ I'll be darned. I'll be darned.
 No, it wasn't something that was still is very well known.
 
 [01:10:06] Art Bell:  
-It still isn't not too well known, and probably not very well accepted. But I think true. I know that when some people hear this sort of thing, it makes them angry. Have you run into that?
+It still isn't. Not too well known, and probably not very well accepted. But I think true. I know that when some people hear this sort of thing, it makes them angry. Have you run into that?
 
 [01:10:18] Brendan Cook:  
 Oh yes, we've definitely run into people who are angry that we're even doing this. They say that we're recording the voices of demons and spreading, you know, the message of Satan. I guess.
