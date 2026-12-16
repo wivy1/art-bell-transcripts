@@ -1514,7 +1514,7 @@ My name is Jessie. Okay. I want to tell you I love your show.
 Thank you.
 
 [02:00:22] Caller 8 (Jessie):  
-I wanted to ask the doctors about a dream I had some years ago. And there's not much to it really, but it really stood out in my mind, and I can still see the image I saw very clearly. I think about it, but I've never understood it. All the dream consisted of was I could see black space, and then I saw this globe, rather like the moon, except it didn't have any imperfections or craters or anything, a glowing white globe. And as I looked at it, a circle of light began to form around it, starting at the bottom, and it went up around the globe to about three quarters of the way around it, and my dream ended. And it just struck me as is supposed to be really significant to me, but I don't know, have any idea what it means.
+I wanted to ask the doctors about a dream I had some years ago. And there's not much to it really, but it really stood out in my mind, and I can still see the image I saw very clearly if I think about it, but I've never understood it. All the dream consisted of was I could see black space, and then I saw this globe, rather like the moon, except it didn't have any imperfections or craters or anything, a glowing white globe. And as I looked at it, a circle of light began to form around it, starting at the bottom, and it went up around the globe to about three quarters of the way around it, and my dream ended. And it just struck me as is supposed to be really significant to me, but I don't know, have any idea what it means.
 
 [02:01:18] Katia Romanoff:  
 You said that the light went three quarters of the way around it.
