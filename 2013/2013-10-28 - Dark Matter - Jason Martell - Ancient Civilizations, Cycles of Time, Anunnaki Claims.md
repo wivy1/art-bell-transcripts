@@ -579,7 +579,7 @@ All right. With regard to NASA, they have been making noise lately, Jason, about
 I think it's time. Yeah, I think it's probably time that they do step up, and I don't think they're going to actually be able to confirm micro, you know, organisms, but they might actually further pinpoint that microorganisms lived in the past or something.
 
 [01:21:21] Art Bell:  
-Okay. All right, something that people could digest without going. Oh my God! Everything I thought I knew is wrong.
+Okay. All right, something that people could digest without going, "Oh my God! Everything I thought I knew was wrong."
 
 [01:21:30] Jason Martell:  
 Right. Right. Right. Yes.
@@ -708,7 +708,7 @@ Well, you know, in the past, as I mentioned, the Sumerians give a very elongated
 Well, yeah, it's pretty heavy. I don't know that we'd be happy to see them again, or would they be happy to see us and what we've become? Jason, if you do the math, and I know that you're doing the math, when might we expect? Let's assume it's absolutely true for a moment. Planet X. When would we expect a close pass again?
 
 [01:42:10] Jason Martell:  
-Well, you know, Zecharia Sitchin had a specific date. That's you know, few hundred years from now. It's really something that's going to be difficult to pinpoint until our telescopes and science can actually confirm where this planet is. Now, since the early '80s, Zecharia Sitchin met with the lead astronomer for the Naval Observatory, Dr. Robert Harrington, and compared the Nibiru model with the Naval Observatory model, which concluded Dr. Robert Harrington had a model that showed by just including one extra solar planet, it explains all the anomalies we see in our current solar system. Why Uranus is tilted on its side? Why Jupiter? Excuse me. Why Pluto and Neptune could be possibly dislodged moons of Saturn? Various things that we see at the time when he was doing his calculations again in the eighties. Dr. Harrington said all of the planets are suffering from something called perturbations. All of the planets are being pulled in a certain direction within space, but there's nothing there. There should be a large planet, but there's nothing there.
+Well, you know, Zecharia Sitchin had a specific date that's, you know, a few hundred years from now. It's really something that's going to be difficult to pinpoint until our telescopes and science can actually confirm where this planet is. Now, since the early '80s, Zecharia Sitchin met with the lead astronomer for the Naval Observatory, Dr. Robert Harrington, and compared the Nibiru model with the Naval Observatory model, which concluded Dr. Robert Harrington had a model that showed by just including one extra solar planet, it explains all the anomalies we see in our current solar system. Why Uranus is tilted on its side? Why Jupiter? Excuse me. Why Pluto and Neptune could be possibly dislodged moons of Saturn? Various things that we see at the time when he was doing his calculations again in the eighties. Dr. Harrington said all of the planets are suffering from something called perturbations. All of the planets are being pulled in a certain direction within space, but there's nothing there. There should be a large planet, but there's nothing there.
 
 [01:43:25] Art Bell:  
 It's kind of like it's kind of like thinking of a pool table with all the balls on the table scattered around, and then taking the cue ball and slamming it into the middle, and see what happens. And only actually, it's worse than that because of the gravitational effects. You don't even have to hit anything; you just have to get close, right?
@@ -735,7 +735,7 @@ Well, Jason, maybe it's sort of a cosmic race. In other words, this planet comes
 Well, you know, ever since you know some of these like presidents, like Reagan, you know, giving his speech in front of the UN, you know, about you know isn't there already an extraterrestrial presence? I think it's really interesting that you know, within our lifetime, hopefully some of this knowledge will become more prevalent. And there does seem to be some type of desensitizing. And I almost think, Art that, you know, it seems like Earth is the one on quarantine. If we look at you know the idea of like a galactic federation, Star Wars, Star Trek, some conglomerate race races collaborating. You know, if they were to look at us and see us blowing each other up, expelling natural resources, why would they want to give us more technology when we're so unstable? It seems almost like we're being nudged to make these decisions for ourselves, so that we can be welcomed to this galactic table, if you will.
 
 [01:50:18] Art Bell:  
-Maybe that's it. When we finally win the race, then we're welcomed at the table. Hold tight, Jason. Jason Martell is my guest, and we're talking about things past, very, very past. I'm Art Bell, and this, of course, is Dark Matter on Sirius XM exclusively. All right, Jason Martell is my guest, and here's an optimist sending me a message, Jason - John, who says, "Hey Art," or I guess, "Hey Jason." Could the asteroid belt be what's left of Planet X? What do you think?
+Maybe that's it. When we finally win the race, then we're welcomed at the table. Hold tight, Jason. Jason Martell is my guest, and we're talking about things past, very, very past. I'm Art Bell, and this, of course, is Dark Matter on Sirius XM exclusively. All right, Jason Martell is my guest, and here's an optimist sending me a message, Jason - John, who says, "Hey Art," or I guess, "Hey Jason. Could the asteroid belt be what's left of Planet X?" What do you think?
 
 [01:50:57] Jason Martell:  
 Yeah, I mean, we're essentially talking about a collision between one of the moons of Nibiru and our primitive Earth, and the intermingling of the waters from, you know, Nibiru and its moon, as well as with Earth, and that's probably where we initially had life being seeded on our planet. The evolutionary process on Nibiru could have been taking place a lot longer, so it's very possible that the asteroid belt might actually contain other fragments of life that show a connection between Nibiru and Earth.
@@ -1284,7 +1284,7 @@ Hi. I just have a question about the Egyptian pyramids. I've heard you. I've hea
 Well, that that certainly would be the story if you ask an Egyptian antiquities person. They would absolutely tell you that yes, that is how it occurred. You know, a lot of slave labor, the army, yes, like that. But if you talk to engineers and you talk to scientists, they will talk about the impossibility of and frankly, in modern times, they've tried to duplicate the pyramids with no luck at all.
 
 [02:44:11] Jason Martell:  
-They'd have to move like a stone every two minutes or something, twenty four hours day, not even counting the 7,000 tons of several you know trilithon blocks that are put into place.
+They'd have to move like a stone every two minutes or something, twenty-four hours a day, not even counting the 7,000 tons of several you know trilithon blocks that are put into place.
 
 [02:44:24] Caller 10 (Benjamin):  
 Right.
@@ -1626,10 +1626,10 @@ Okay, very quickly, Ron in Canada.
 Hi, it's a privilege to talk to you, Art, and years ago, my wife and I went to and to Chichen Itza, and before they closed the pyramid, and I climbed to the top of Chichen Itza and spent about I don't know forty five minutes up there just observing the landscape and getting the feel of what it was like up there, and you couldn't help but feel and wonder what really went on there. Like they had an observatory there, and on the top of the pyramid, there's the little tomb or the small room that was up there that was really insignificant to anybody who really didn't know much about Chichen Itza and the pyramid there in South. So I'm just
 
 [03:08:52] Art Bell:  
-All right. We'll have to hold it there, I'm afraid, Jason. We are absolutely out of time. I mean,
+All right. We'll have to hold it there, I'm afraid, Jason. We are absolutely out of time.
 
 [03:08:58] Jason Martell:  
-Totally understand.
+I totally understand.
 
 [03:08:59] Art Bell:  
 It's gone. I want to thank you for being here. Do you have any place you want to refer anybody to? I noticed you haven't written a book yet, so you haven't been.
