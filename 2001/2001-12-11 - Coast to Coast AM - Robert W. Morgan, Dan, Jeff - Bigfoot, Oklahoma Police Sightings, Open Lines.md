@@ -1253,16 +1253,22 @@ No, not at. I have seen nothing, nothing whatsoever that was. Well, if we have t
 That's right. Yeah.
 
 [01:59:43] Robert W. Morgan:  
-No, no, not at all. I, you know, and I appreciate the folks that are reaching for that because I think they're looking for some other force outside of ourselves. Sure. You know, and I understand that, and I'm not saying it's not there. Certainly, there have to be other dimensions. We would be so small-minded if we tried to limit everything to that which we can.
+No, no, not at all. I, you know, and I appreciate the folks that are reaching for that because I think they're looking for some other force outside of ourselves.
+
+[01:59:53] Art Bell:  
+Sure.
+
+[01:59:54] Robert W. Morgan:  
+You know, and I understand that, and I'm not saying it's not there. Certainly, there have to be other dimensions. We would be so small-minded if we tried to limit everything to that which we can.
 
 [02:00:06] Art Bell:  
 No, that's right. You think these are real creatures that have been here as long, or more likely, longer than we have been?
 
 [02:00:13] Robert W. Morgan:  
-Yes, I do.
+Yes, I do. They're perfectly adapted.
 
 [02:00:14] Art Bell:  
-They're perfectly adapted, and we are from them.
+And we are from them.
 
 [02:00:18] Robert W. Morgan:  
 I think so. I think our body is. Now we're getting into something a little bit more esoteric. Do they have the same essence that we call a soul? This I don't know. I just don't know. I wouldn't even pretend to know such a thing.
