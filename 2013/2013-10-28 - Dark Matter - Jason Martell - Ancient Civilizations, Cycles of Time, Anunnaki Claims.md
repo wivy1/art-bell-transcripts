@@ -648,10 +648,10 @@ Well, I think in this last hour I'm going to try and hit it home for you because
 Excuse me, Jason, do you mean you're only going to be on for another hour because we have two hours of show to go?
 
 [01:32:48] Jason Martell:  
-Wow, that's great! Then
+Wow, that's great! Then my bad.
 
 [01:32:49] Art Bell:  
-My bad, huh?
+Huh?
 
 [01:32:50] Jason Martell:  
 I didn't know that.
