@@ -1850,7 +1850,7 @@ Right, and go back to the earth. Return back to Mother Earth. Yep.
 Yep. All right. Okay. Thank you. Thank you. That was actually a very interesting question. Very interesting response. And I too lean toward cremation. I don't necessarily want to be lowered into the ground.
 
 [02:01:15] James Van Praagh:  
-And just think of how much money is wasted on funerals and on all that. Such a waste of money. And I can tell you how many spirits have come back and said, "Why did you blow the fortune on my funeral? It doesn't mean no good. Funerals are for the living, not the dead."
+And just think of how much money is wasted on funerals and on all that. Such a waste of money. And I can't tell you how many spirits have come back and said, "Why did you blow the fortune on my funeral? It does me no good. Funerals are for the living, not the dead."
 
 [02:01:27] Art Bell:  
 Wildcard line, you're on the air with James Van Praagh, hello.
