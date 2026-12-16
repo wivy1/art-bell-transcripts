@@ -937,7 +937,7 @@ Well, I didn't. Yeah. Okay. Fine. They're dumber. So it's good. The question is:
 It will succeed in the sense that they will keep the same kind of audience.
 
 [01:12:32] Art Bell:  
-It will succeed if they get the ratings and are able to sell sponsors on the fact that they have the ratings. So that's the only question: will it get the ratings? It's like, I don't know.
+It will succeed if they get the ratings and are able to sell sponsors on the fact that they have the ratings. So that's the only question: will it get the ratings? It's like 50%, I don't know.
 
 [01:12:44] Gerald Celente:  
 But there's another quote in here. People should enjoy watching the anchors. Now, people should enjoy watching, and the anchors are having as much fun as the audience. Says the manager of CNN Headline News. Guess what? This isn't about fun, and this is why Americans can't see what's happening. They don't have a clue. I love these things. They call it the Global Minute.
