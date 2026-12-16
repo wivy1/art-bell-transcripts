@@ -725,10 +725,10 @@ Ah, so there, there, there. Is there any natural means of reproducing what happe
 People have tried for a hundred years, one hundred years, and since 1898, better than a hundred years, people have tried to reproduce this using doing the kinds of things you're talking about, and no one has ever been able to do it. It's been tried over and over and over again.
 
 [02:02:30] Art Bell:  
-Have they tried it with a woven material that is identical to the woven material shown up here? Yes, Tom.
+Have they tried it with a woven material that is identical to the woven material shown up here?
 
 [02:02:38] Gilbert Lavoie:  
-Yes, absolutely, and no one's been able to do it. And neither do you find you when you investigate and look at shrouds of true shrouds, true cloth that covered bodies, Egyptian stuff. You don't find anything like this. Just smudges and things. There's nothing like this in the world. This is a unique image. I think this is a little complex. I think people really have to read my book Resurrected. They can start with my website to really get to the. This is a fascinating phenomenon that really takes a little time to think about and really. So the basically to summarize, the blood marks are simply a contact process, but the image is not a contact process. If they look at the my study on the blood off the left elbow.
+Yes, linen, yes, absolutely, and no one's been able to do it. And neither do you find you when you investigate and look at shrouds of true shrouds, true cloth that covered bodies, Egyptian stuff. You don't find anything like this. Just smudges and things. There's nothing like this in the world. This is a unique image. I think this is a little complex. I think people really have to read my book Resurrected. They can start with my website to really get to the. This is a fascinating phenomenon that really takes a little time to think about and really. So the basically to summarize, the blood marks are simply a contact process, but the image is not a contact process. If they look at the my study on the blood off the left elbow.
 
 [02:03:31] Art Bell:  
 So and put simply, doctor, the image itself is miraculous. In other words, absolutely.
@@ -788,13 +788,37 @@ So I took pictures of my volunteer in the lying position. When I got the negativ
 Yes, sir.
 
 [02:06:23] Gilbert Lavoie:  
-So the negative of the of my volunteer should look like the negative of the shroud. However, if we go to the picture on your website and also on my website, we could look at that. But it's the negative of the face. Let's go to 84 for a second. Picture eighty just take a look at the shroud, and you see that there's light areas around the eyes, under the nose, and at the lips. That's right. If we go now to the negative of my volunteer, 73,
+So the negative of the of my volunteer should look like the negative of the shroud. However, if we go to the picture on your website and also on my website, we could look at that. But it's the negative of the face. Let's go to 84 for a second. Picture eighty just take a look at the shroud, and you see that there's light areas around the eyes, under the nose, and at the lips.
+
+[02:06:54] Art Bell:  
+That's right.
+
+[02:06:55] Gilbert Lavoie:  
+If we go now to the negative of my volunteer, 73,
 
 [02:07:03] Art Bell:  
 This is a negative of your volunteer. Oh, let's go to 73. Got it.
 
 [02:07:08] Gilbert Lavoie:  
-Negative lying down, and you see that that whole face is gray and bland. Yes. So when I saw that, I said, "What's going on here?" Again, you have to remember, I was the major skeptic. You know, well, what's wrong? This whole thing is a fake or whatever. What's going on? It's supposed to be a negative. It doesn't look like a negative at all. When I take a real person, you know. Yes. So then I started to look through the rest of my negatives, and to my amazement I came across another negative of my same volunteer, and that's let's go to figure 74. 74. That's my that's the same volunteer. Obviously so yes. And but you see that here there's light areas around the eyes, I see that under the nose and at the lips, just like we see on the shroud. And it turned out, and that was sort of an awesome moment for me because that image does have some of the appearance of the qualities of what we see on the shroud, light areas around the eyes under the nose and at the lips.
+Negative lying down, and you see that that whole face is gray and bland. Yes. So when I saw that, I said, "What's going on here?" Again, you have to remember, I was the major skeptic. You know, well, what's wrong? This whole thing is a fake or whatever. What's going on? It's supposed to be a negative. It doesn't look like a negative at all. When I take a real person, you know. Yes. So then I started to look through the rest of my negatives, and to my amazement I came across another negative of my same volunteer, and that's let's go to figure 74.
+
+[02:07:41] Art Bell:  
+74.
+
+[02:07:43] Gilbert Lavoie:  
+That's my that's the same volunteer.
+
+[02:07:45] Art Bell:  
+Obviously so, yes.
+
+[02:07:47] Gilbert Lavoie:  
+And but you see that here there's light areas around the eyes.
+
+[02:07:50] Art Bell:  
+I see that.
+
+[02:07:51] Gilbert Lavoie:  
+Under the nose and at the lips, just like we see on the shroud. And it turned out, and that was sort of an awesome moment for me because that image does have some of the appearance of the qualities of what we see on the shroud, light areas around the eyes under the nose and at the lips.
 
 [02:08:10] Art Bell:  
 All right, hold it right there. We'll get to the punchline, and there really is a punchline to this, folks. You're not going to believe this. Coming up right after the break, Dr. Gilbert Lavoie is here, an internationally recognized expert on the Shroud of Turin. I'm Art Bell. This is Coast to Coast AM.
@@ -836,10 +860,10 @@ Right. And but the fascinating thing about this was that this was the same volun
 Ah, as though somebody was, as in a crucifixion.
 
 [02:18:07] Gilbert Lavoie:  
-Well, no, as in an upright man. We have to think in terms. This man is no longer in the crucified position, but as an upright man. In other words, that's right.
+Well, no, as in an upright man. We have to think in terms. This man is no longer in the crucified position, but as an upright man.
 
 [02:18:19] Art Bell:  
-The shroud was after that. So, oh, da da, light goes on.
+In other words, that's right, the shroud was after that. So, oh, da da, light goes on.
 
 [02:18:25] Gilbert Lavoie:  
 So you have what you have is you have and I. What are light areas around the eyes and the nose and the lips are actually what appear to be shadows.
