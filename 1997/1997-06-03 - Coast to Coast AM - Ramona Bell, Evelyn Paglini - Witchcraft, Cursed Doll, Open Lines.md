@@ -1722,7 +1722,13 @@ Okay.
 Thank you, dear. I would like to. I wish we had a better connection. Actually, I've got one of those here, and you know where I bought it. I bought it at a swap meet. You know what it says on the back of it? Let me see. Actually, yep, it says Bell System property, not for sale. They are some of the best phones in the whole world. Just the old fashioned, and I'm not talking about the dial phones now. It's touchtone phone, but the good old heavy phones. You know, the kind of phone where if you're unhappy with somebody, you can crack them over the head and they're gone. When they're hit with a Bell System phone, one of the old ones, they're gone. West of the Rockies, you're on the air. Hi.
 
 [02:03:24] Caller 14:  
-How you doing, Art? Okay. Hey, geez, it's been three years since I talked to you last.
+How you doing, Art?
+
+[02:03:25] Art Bell:  
+Okay.
+
+[02:03:26] Caller 14:  
+Hey, geez, it's been three years since I talked to you last.
 
 [02:03:29] Art Bell:  
 Three years?
