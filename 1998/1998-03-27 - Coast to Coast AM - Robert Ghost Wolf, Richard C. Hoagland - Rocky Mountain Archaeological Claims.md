@@ -538,7 +538,16 @@ Yeah, the whole thing. Very clear features, sitting very imposingly, carved into
 Well, if everybody can lend with me and use a little bit of my, let me submit an interpretation. I don't want to shock people's realities. I just would like people to wake up and realize that perhaps there's something else. And when there is something else, it doesn't mean it's the end of anything, or there's no God, or- It means that maybe we're a little more than we've been led to believe. And in my understanding, and in my belief pattern, and this is my belief pattern based on the countless books that I've had come across to me from seeing things like the face on Mars, from understanding what the Elders taught me about our origins and our beginnings. The Sphinxes were built way, way longer than 50,000 years ago. They were built by a race of beings that traveled through many galaxies and through many planets. And there is a strange correlation between, again, between all sacred sites. You have granite, you have limestone, you have quartz. All of these elements are used, and I used to sit there when I was younger and go. I remember when I was I saw the movie Chariots of the Gods, and I went, "Why did they build these things like this? I mean, if they were so technologically advanced, why don't they build?" Because natural elements can go through time shifts. Natural elements can survive dimensional shifts, because everything is connected to consciousness. But let's just leave that there simply for now, and get back to the Sphinx. The Sphinx in Egypt, in my opinion, is well over 28,000 years old. Just from the evidence that I saw of erosion, where you could see where the water eroded in a certain way along the bottom, along the base. That was not rain. There was no way that was rain. That was floods and rivers.
 
 [01:04:30] Art Bell:  
-Well, I tend to go along with you, but listen, Robert. The Sphinx in Egypt and the Sphinx that you have found are virtually identical. They aren't. And whether it's 10,000 or 100,000 years ago, isn't it also strikingly similar to the face on Mars?
+Well, I tend to go along with you, but listen, Robert. The Sphinx in Egypt and the Sphinx that you have found are virtually identical.
+
+[01:04:42] Robert Ghost Wolf:  
+They are, aren't they?
+
+[01:04:43] Art Bell:  
+And whether it's 10,000 or 100,000 years ago.
+
+[01:04:48] Robert Ghost Wolf:  
+Isn't it also strikingly similar to the face on Mars?
 
 [01:04:51] Robert Ghost Wolf:  
 Yeah, of course.
@@ -991,7 +1000,13 @@ It looks almost like the turrets of a castle.
 Yeah, they really do, don't they? Remarkable. Listen, let me give you one chief big criticism, and let you answer it. People are saying, "Look, there's no trees above 12,000 feet. Why are there trees?
 
 [01:46:34] Robert Ghost Wolf:  
-Not necessarily true. No, it's not necessarily true. I could take you to places, plenty of places. You can go to Taos, New Mexico, to the ski runs, and you can go up there. There's trees 13,000, 14,000 feet high. You go up to Machu Picchu. There's trees there. Okay. People have the general impression that there is in general, in a lot of instances, that probably holds true. But there's also a lot of exceptions to that situation. When you go up to places in the Himalayas, they're of that height, and there's vegetation and trees there. So we're dealing in a lot of places in the mountains where you have microclimates. This particular place was a lot warmer than the around it. Why? I don't know. That that could be a phenomenon, or it could just be the condition of the mountains and the way the wind blows. There's a lot of things that then we have to bring scientists into. At this point, I was going to this place strictly in the capacity of an archaeologist, looking out of curiosity. And we're dealing with when we get up to the top of the angel. There's no trees on top. Ah, correct. So, but then you go to another place and there's trees, and then in the middle of all these cedar trees and pine trees, which I find one solitary ponderosa pine. I mean, I don't know how it got there. There's nothing around there like it, but there's just one Ponderosa pine. So, all I can say to that is I'm simply showing what I recorded.
+Not necessarily true. No, it's not necessarily true. I could take you to places, plenty of places. You can go to Taos, New Mexico, to the ski runs, and you can go up there. There's trees 13,000, 14,000 feet high. You go up to Machu Picchu. There's trees there. Okay.
+
+[01:46:51] Art Bell:  
+People have the general impression that there is.
+
+[01:46:54] Robert Ghost Wolf:  
+In general, in a lot of instances, that probably holds true. But there's also a lot of exceptions to that situation. When you go up to places in the Himalayas, they're of that height, and there's vegetation and trees there. So we're dealing in a lot of places in the mountains where you have microclimates. This particular place was a lot warmer than the around it. Why? I don't know. That that could be a phenomenon, or it could just be the condition of the mountains and the way the wind blows. There's a lot of things that then we have to bring scientists into. At this point, I was going to this place strictly in the capacity of an archaeologist, looking out of curiosity. And we're dealing with when we get up to the top of the angel. There's no trees on top. Ah, correct. So, but then you go to another place and there's trees, and then in the middle of all these cedar trees and pine trees, which I find one solitary ponderosa pine. I mean, I don't know how it got there. There's nothing around there like it, but there's just one Ponderosa pine. So, all I can say to that is I'm simply showing what I recorded.
 
 [01:48:11] Art Bell:  
 You know, I don't for one second think these are fake photographs. Period. I'm convinced. I don't. I'm past the-
