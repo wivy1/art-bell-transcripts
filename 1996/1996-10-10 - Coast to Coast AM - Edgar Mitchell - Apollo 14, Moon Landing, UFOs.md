@@ -884,7 +884,7 @@ Well, this is the great question, Art, and that's the whole issue between our cu
 What do you make of all the UFO sightings, all the reports of? I'll tell you something interesting that I've got on the way, and I don't want to name the scientist yet, but a very prominent scientist, doctor, who removed a number of implants surgically. from human beings, and did electron microscope photography of them. And believe it or not, I've got these photographs on the way to me. A name you would know immediately, but I don't want to give it out on the air until I know I can. I'm about to get these photographs now. This begins to be physical evidence. Plus, I've got some parts, some materials that were sent to me, doctor, that purport to have been from the crash at Roswell, composed of magnesium and bismuth, with a small amount of zinc in it. And these are rather anomalous and seem to suggest the possibility of anti-gravitic properties. And we're doing a lot of tests. But what I'm saying is, there's a lot of physical evidence that surrounds this UFO business right now-is there something to it, or is it all a bunch of hogwash?
 
 [01:15:06] Edgar Mitchell:  
-I don't take it one piece at a time. I'm pretty involved in part of it, and also I can't reveal all my sources just a moment. But let's say in general, there seems to be a little bit of real good, hard, solid stuff, and an awful lot of silliness and nonsense around it.
+I'm going to take it one piece at a time. I'm pretty involved in part of it, Art, and also I can't reveal all my sources at the moment. But let's say in general, there seems to be a little bit of real good, hard, solid stuff, and an awful lot of silliness and nonsense around it.
 
 [01:15:24] Art Bell:  
 Of course.
@@ -893,10 +893,10 @@ Of course.
 Now, with regard to the implant, I've personally been involved in working with a group that, and I think it's on the internet. I don't happen to have the internet address right in front of me at the moment, but they did sponsor some of the examination of implants, so-called implanted material, we find nothing exotic about it at all. Now, that's these particular samples, and the custody of it was very closely handled and examined by very several prestigious university laboratories. Those particular samples didn't look like anything. That isn't to say that they're all that way. We haven't examined but just a couple so far, and would be pleased to see something that really showed exotic, you know, exotic material. I do not know of any such material at the moment. These are carbon, and I know the source you're talking about, and I will have to say we're seeing things that, frankly, indicate a little sloppiness in the way things were handled.
 
 [01:16:41] Art Bell:  
-Mm-hmm. what about all of the tens of thousands, hundreds of thousands of UFO sightings? Just a bunch of noise, or something? No,
+Mm-hmm. what about all of the tens of thousands, hundreds of thousands of UFO sightings? Just a bunch of noise, or something?
 
 [01:16:51] Edgar Mitchell:  
-I don't. I don't think. I personally don't think so. Some of it may be, and it's not that people aren't validly reporting what they think they see, but the collective unconscious, if you will, is starting to accept these ideas now, and so people will interpret even bad dreams, for example, as a UFO encounter. That's what I mean. There's some really good, solid stuff surrounded by a lot of stuff that's not quite so solid.
+No, I don't. I don't think. I personally don't think so. Some of it may be, and it's not that people aren't validly reporting what they think they see, but the collective unconscious, if you will, is starting to accept these ideas now, and so people will interpret even bad dreams, for example, as a UFO encounter. That's what I mean. There's some really good, solid stuff surrounded by a lot of stuff that's not quite so solid.
 
 [01:17:25] Art Bell:  
 Well,
