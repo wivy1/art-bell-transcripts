@@ -780,7 +780,7 @@ No.
 So is we are trying to go up to the highest to get to the heavens? Right.
 
 [01:06:25] Bruce Goldberg:  
-The problem is that you see, unfortunately, I explain this more in my older book, Past Life Regression, which has a complete dissertation about the different plane concepts. We're on the Earth plane. This is the lowest of five planes that make up the karmic cycle. Therefore, the thirteenth plane is what you would call the God plane or heaven, Nirvana, whatever you want to call it. There is no communication between the God plane or manifestations and the Earth plane. All you can get are what's on the lower five planes. 
+The problem is that you see, unfortunately, I explain this more in my older book, Past Lives, Future Lives, which has a complete dissertation about the different plane concepts. We're on the Earth plane. This is the lowest of five planes that make up the karmic cycle. Therefore, the thirteenth plane is what you would call the God plane or heaven, Nirvana, whatever you want to call it. There is no communication between the God plane or manifestations and the Earth plane. All you can get are what's on the lower five planes. 
 
 Now you can, however, access your higher self, which is you in your perfect form, or you can access a master or guide, which is somebody that you probably known in past lives who has perfected themselves, but instead of going on to the God plane or the higher planes, has decided to stay around and help you and others to perfect themselves. But there's no real documentation or way we can even metaphysically, let alone scientifically, show that a person is actually contacting God. Their higher self or masters and guides are far more logical.
 
