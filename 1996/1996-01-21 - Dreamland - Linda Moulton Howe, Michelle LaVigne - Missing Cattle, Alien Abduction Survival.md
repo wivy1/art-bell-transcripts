@@ -832,16 +832,13 @@ Hi, Art. This is Bonnie from Clear Lake.
 Hello, Bonnie.
 
 [00:56:19] Caller 1 (Bonnie):  
-I like again.
+I like you guys.
 
 [00:56:20] Caller 1 (Bonnie):  
 I'd like to ask her when you ask her about her kids. I'd like to know why she doesn't definitively get some DNA tests and prove, you know, whether they belong to her and her husband. All right. Well. And if she has a particular type blood type, I'd like to know.
 
-[00:56:38] Unknown Speaker 12:  
-All
-
 [00:56:38] Art Bell:  
-Right. All right. well, I did ask definitively whether they were the children of yourself and your husband. You said yes. so, I don't feel inclined to probe beyond that. I don't care whether you've had blood tests or not. But I would like to know what I meant to ask some time ago, and that was whether you have ever seen a child that you believe may have been yours.
+All right, all right. Well, I did ask definitively whether they were the children of yourself and your husband. You said yes. so, I don't feel inclined to probe beyond that. I don't care whether you've had blood tests or not. But I would like to know what I meant to ask some time ago, and that was whether you have ever seen a child that you believe may have been yours.
 
 [00:57:01] Michelle LaVigne:  
 In the ET's company, I assume you mean.
@@ -987,7 +984,7 @@ Far as the gender makeup goes, yes, I've taught classes with mixed genders in th
 [01:04:33] Art Bell:  
 Okay.
 
-[01:04:34] Unknown Speaker 13:  
+[01:04:34] Unknown Speaker 12:  
 I've
 
 [01:04:35] Michelle LaVigne:  
@@ -1062,7 +1059,7 @@ Right. I'm sure.
 [01:09:41] Michelle LaVigne:  
 I probably couldn't hum the A above high C very very well. When I had been doing it, I have a piano. When I had been doing it, I practiced for several days against the piano. As a matter of fact, when when I actually was trying it and it didn't work, I changed the key, the pitch of the key, a couple of times in case I am stone, yeah, stone deaf or something or tone
 
-[01:10:02] Unknown Speaker 14:  
+[01:10:02] Unknown Speaker 13:  
 Stone
 
 [01:10:02] Art Bell:  
@@ -1335,7 +1332,7 @@ Huh. Is impregnation always? Do you think an antiseptic sort of medical procedur
 [01:25:44] Michelle LaVigne:  
 Well, first off, I'd like to separate the nakedness from the sex, okay? Because there is sex involved in some of the procedures. Often, abductees have their clothes removed, but it's not like orgy time, okay? It doesn't really connect. I mean, if you're naked and scared, you're not going to be
 
-[01:26:03] Unknown Speaker 15:  
+[01:26:03] Unknown Speaker 14:  
 Naked
 
 [01:26:04] Art Bell:  
@@ -1446,7 +1443,7 @@ In other
 [01:29:39] Caller 9 (Larry):  
 Words,
 
-[01:29:39] Unknown Speaker 16:  
+[01:29:39] Unknown Speaker 15:  
 In other words,
 
 [01:29:39] Art Bell:  
@@ -1530,7 +1527,7 @@ Oh, that was a great one. Yes, of course I do. In other words, Michelle, are we 
 [01:31:47] Michelle LaVigne:  
 Well, if you believe what they're telling you, if you believe what they're telling a lot of abductees, then the answer to that would be yes. Basically, the way it was laid out to me is that only things that are eternal are real, and I don't mean just linearly in time eternal, but I mean things that are that are well. Basically, if it has even even linear sense, if it has an ending in any direction, then it has a beginning in that same direction.
 
-[01:32:14] Unknown Speaker 17:  
+[01:32:14] Unknown Speaker 16:  
 Isn't
 
 [01:32:18] Michelle LaVigne:  
@@ -1551,7 +1548,7 @@ Good evening, Arthur.
 [01:33:32] Art Bell:  
 Good evening to you. Where are you,
 
-[01:33:33] Unknown Speaker 18:  
+[01:33:33] Unknown Speaker 17:  
 Michelle?
 
 [01:33:35] Caller 11 (Mitch, the Magic Christian):  
@@ -1702,5 +1699,5 @@ Thank you, Art. Bye, bye.
 [01:39:54] Art Bell:  
 Take care. That's it, folks. We are out of time. Again, my special edition book, 1-800-864-7991, from an area near Dreamland in the Pacific Southwest. I'm Art Bell. Actually, the High Desert. Good night. This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for
 
-[01:40:38] Unknown Speaker 19:  
+[01:40:38] Unknown Speaker 18:  
 Dreamland.
