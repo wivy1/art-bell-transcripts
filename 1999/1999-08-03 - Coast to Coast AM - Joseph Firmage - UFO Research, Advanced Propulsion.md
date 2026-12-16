@@ -142,7 +142,7 @@ Yeah, rockets, right.
 No, I mean, is it so outrageous an idea to suggest that one day, somewhere, advanced life across the cosmos can develop a more advanced form of propulsion than shooting stuff out the back of a nozzle?
 
 [00:23:51] Art Bell:  
-It's more than just possible. I'd probably say it the other way around that I would be very shocked indeed it's not already happened.
+It's more than just possible. I'd probably say it the other way around that I would be very shocked indeed if it's not already happened.
 
 [00:24:02] Joseph Firmage:  
 Well, I agree with you now. I really do agree with you, and obviously, I agree with you. I wouldn't been doing what I've been doing for the last two years. That was the discovery that struck me that night in the fall of '97, and the next morning at 6:10 a.m., my alarm clock goes off. I usually headed into the gym during those days when- those early, wonderful days when I had two hours to do that in my schedule. But my hand slammed down on the snooze button to sleep ten more minutes, and I was hovering between kind of sleeping and waking state, and this image - it's kind of like a translucent image of a man - was suddenly hovering over my bed. Now people have described this as some sort of hypnagogic state or sleep paralysis or whatever, and my response then: I do not know what it was. I'll just describe it, but it did leave a real physical effect. This individual or image or vision or whatever you wish to call it looked disturbed. He looked kind of bothered. He said, "Well, why have you disturbed me?"
