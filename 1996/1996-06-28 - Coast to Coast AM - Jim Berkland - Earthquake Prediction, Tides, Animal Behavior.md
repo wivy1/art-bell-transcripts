@@ -2703,7 +2703,7 @@ This is Smokin’ Joe from Anchorage, Alaska. All
 Right.
 
 [02:38:18] Caller 20 (Smokin’ Joe):  
-Regarding the heat plumes, you know that Standale was a temperature anomaly. I guess it's Otis files.
+Regarding the heat plumes, you know that Stan Deyo was a temperature anomaly. I guess it's OTIS files.
 
 [02:38:25] Art Bell:  
 Yes.
