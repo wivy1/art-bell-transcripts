@@ -17,7 +17,7 @@ Hi, Art Bell.
 Yes.
 
 [00:08:07] Caller 1 (Maureen):  
-Hi, Maureen.
+Hi, it's Maureen.
 
 [00:08:08] Art Bell:  
 I'm sorry, I missed your name.
@@ -53,7 +53,7 @@ Well, I was born in Manila.
 In Manila, all right.
 
 [00:08:27] Caller 1 (Maureen):  
-And my sister and I went. I was too, and my sister was when we left the Philippines. And we the first place we lived was in New York.
+And my sister and I, when I was two and my sister was one, we left the Philippines, and the first place we lived was in New York.
 
 [00:08:35] Art Bell:  
 That's quite a shock to the system, isn't it? Manila to New York.
