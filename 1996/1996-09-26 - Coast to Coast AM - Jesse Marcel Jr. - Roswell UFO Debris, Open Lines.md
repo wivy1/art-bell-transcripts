@@ -65,7 +65,7 @@ Well, you know, what he did, he came in and he wanted us to wanted me to help hi
 So there were boxes of
 
 [00:04:30] Jesse Marcel Jr.:  
-It. Yes, and so I went outside, helped him unload a couple boxes of debris, and what we did, we just dumped it on the kitchen floor. And he said, " I want you to look at this. Something very unusual. Yeah, look for some electronic components, you know, like vacuum tubes or resistors, condensers, wires. There was anything like that. And I guess the next step was well, wanted to see if we could put some this together. You know, there's a lot of metal debris, and see if we could put it together like a jigsaw puzzle and make some sort of a outline out of it.
+It. Yes, and so I went outside, helped him unload a couple boxes of debris, and what we did, we just dumped it on the kitchen floor. And he said, " I want you to look at this. Something very unusual. Yeah, look for some electronic components, you know, like vacuum tubes or resistors, condensers, wires. There wasn't anything like that. And I guess the next step was well, wanted to see if we could put some this together. You know, there's a lot of metal debris, and see if we could put it together like a jigsaw puzzle and make some sort of a outline out of it.
 
 [00:05:05] Art Bell:  
 Right. But of course, you only had pieces of a far greater puzzle. Oh yeah,
