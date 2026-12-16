@@ -77,7 +77,13 @@ NSA, CIA. All of them having heart attacks. Yep.
 This came out of the nuclear test ban treaty that Kennedy and Khrushchev signed in '63. Anyway, the bottom line was that we ultimately realized that these were somehow astronomical phenomena occurring far beyond the solar system, and that mystery as to what's causing these gamma ray bursts has continued now for all well over 30 years, all over an entire generation. Now, what has been going on is a feverish effort as we get better and better telescope technology, you know, CCDs, bigger mirrors, more sensitive instrumentation, ultimately Hubble, to try to pin down a burst with an optical something you can see, because one of the real mysteries was that when they began to zero in on the bursts, they would look with an optical telescope. There was nothing there. It was like a ghost in the universe, and yet the models that they were proposing basically had this stuff going on very far away from the solar system, far beyond the Milky Way galaxy, which meant they had to be incredibly energetic.
 
 [00:07:57] Art Bell:  
-I have a question. I have a question. I have a question. Yes. If they didn't have a visual event to pick apart optically, then how do they use the normal redshift method of determining where the hell it came from? How do they know where it came?
+I have a question.
+
+[00:07:58] Richard C. Hoagland:  
+Yes.
+
+[00:07:59] Art Bell:  
+If they didn't have a visual event to pick apart optically, then how do they use the normal redshift method of determining where the hell it came from? How do they know where it came?
 
 [00:08:14] Richard C. Hoagland:  
 Excellent question. And until recently it was a mystery. Now, this kind of gets complicated on radio to describe without pictures.
@@ -635,7 +641,7 @@ We're talking about the constant of gravity. For those of you who joined us at m
 No, I mean 0.6%. If anybody knows anything about physics, is a humongous change. I mean that's like, well, think of it. You know, in terms of a bank account, that means that mysteriously, you know, you think you got a hundred bucks in there, and you go in one day, and you know, when you take into account all the factors, oh, the ATM card, you know, the fact that your wife may be taking money out, the fact that you have to write checks, and there's little surcharges on each check, you're missing a hefty chunk of change, and you can't account for it.
 
 [00:49:20] Art Bell:  
-Well, sometimes you can. There is a constant. There is a constant of disappearing money. It's called a wife.
+Well, sometimes you can. There is a constant of disappearing money. It's called a wife.
 
 [00:49:27] Richard C. Hoagland:  
 No, no. Anyway, the point is that these experiments and something so incredibly fundamental. Let me read you what Eric G. Adelberger of the University of Washington in Seattle said. He says the fact that these three carefully performed experiments give different results quote is truly a scientific mystery. Each apparatus has its own idiosyncrasies. Gillies notes the differences among these numbers probably can be explained by extraneous gravitational effects that weren't properly accounted for, but no such confounding factors have yet been identified.
