@@ -950,9 +950,7 @@ Good morning, or whatever time of day it is, wherever you are. We're doing elect
 Once again, Barbara McBeath and Brendan Cook, two members out of five, I guess now of the GIS. Actually, I don't know how many. Or that might have been dated information. Still five members.
 
 [01:21:41] Barbara McBeath:  
-Yes.
-
-five.
+Yes. Same five.
 
 [01:21:46] Art Bell:  
 Got a secret handshake?
