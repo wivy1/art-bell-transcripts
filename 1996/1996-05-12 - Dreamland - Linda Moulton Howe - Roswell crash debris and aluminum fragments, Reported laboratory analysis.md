@@ -53,7 +53,13 @@ And
 They can go down to the surface and they can keep going down and down. They get down to one to two microns. And to show you how small that is, if you could take and isolate a single blood cell out of your bloodstream, it would be about seven microns in diameter. A blood cell. They're going down to one to two microns, which is about a third the size of a blood cell, to take a look at things on these artifacts that you sent. And when they get to a place that they're interested in, or various places, they then can ratchet change into a particular kind of switch, which is the energy dispersive spectroscopy. And when you find out what you want to measure, and you're on a spot, this will determine exactly what elements are there. Well, when they did this on the five little squares, on the two ellipticals, which also were six millimeters wide.
 
 [00:05:15] Art Bell:  
-Then I'm going to ask you to hold on for just just a moment, if you would, and we'll be right back to you. We are at the half hour mark, folks. Linda, are you there? Yes. Yes, I hear you. Yeah. All right. So we were on the smaller pieces, and you said they weighed 160 grams each.
+Then I'm going to ask you to hold on for just just a moment, if you would, and we'll be right back to you. We are at the half hour mark, folks. Linda, are you there? Yes.
+
+[00:05:25] Linda Moulton Howe:  
+Yes, I hear you.
+
+[00:05:27] Art Bell:  
+Yeah. All right. So we were on the smaller pieces, and you said they weighed 160 grams each.
 
 [00:05:33] Linda Moulton Howe:  
 Yeah, the five. And out of the ten pieces that you sent, eight of the ten had a common denominator of each being six millimeters wide. So there were five that were perfectly square. There were two elliptical that were six millimeters by eight millimeters, and the circle was six millimeters in diameter. So six millimeter seemed to be a constant at least in some of these dimensions, now on the, we'll call it the, the very thin blade, it measured exactly 10 inches by 1.5 inches, which the scientists thought was unusual that anything would end up in even inches, which is a terrestrial measurement. That could be that it was sawed off from something that's unknown. He thought that was strange that it should measure so exactly.
