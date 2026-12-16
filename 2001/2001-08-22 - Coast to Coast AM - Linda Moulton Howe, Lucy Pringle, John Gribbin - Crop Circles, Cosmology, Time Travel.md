@@ -935,7 +935,7 @@ No, no, no, no, sir. No, sir. But no, what I'm saying is, if you didn't recogniz
 [02:00:26] Caller 3 (Judge Cal):  
 Oh, absolutely, yeah.
 
-[02:00:27] Art Bell:  
+[02:00:27] Caller 3 (Judge Cal):  
 It looks like looks freaky,
 
 [02:00:29] Caller 3 (Judge Cal):  
