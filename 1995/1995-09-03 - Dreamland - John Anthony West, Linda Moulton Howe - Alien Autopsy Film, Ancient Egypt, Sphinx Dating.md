@@ -243,7 +243,7 @@ Yes, oh yes,
 They've got to know something that we don't know, and it seems to me.
 
 [00:32:05] Art Bell:  
-All right. While we're on the subject of knowledge, we get faxes here. Here's already a faxed question for you. Actually, have some. Edgar Cayce spoke of a tomb located beneath the feet of the Sphinx.
+All right. While we're on the subject of knowledge, we get faxes here. Here's already a faxed question for you. Actually, here I have some. Edgar Cayce spoke of a tomb located beneath the feet of the Sphinx.
 
 [00:32:18] John Anthony West:  
 Yeah, you bet.
@@ -364,7 +364,7 @@ Hard to say, you know. Look, we're now just in the process of I think, you know,
 Yes,
 
 [00:47:03] John Anthony West:  
-And that collects all of the information about when and where and how this happened. And then another book by two Canadian researchers, Rand and Rose Flem-Ath, called When the Sky Fell, which is out in Canada, and we'll be out here shortly. In fact, and they they basically take the work of Charles Hapgood, who was a historian of science, who developed a theory called crustal shift, which, without going into a long song and dance, explains geologically and physically, or geophysically, what was responsible for this terrific cataclysm around the time Plato said it happened, about 9600 B.C. And this was a theory that basically fell through the cracks. I mean, nobody paid much attention to it, though Hapgood somehow or another got into a into an interesting correspondence with Einstein at the time, shortly before Einstein's death. And Einstein thought that this was very plausible, difficult to prove, but you know that it was a well argued theory, and even with Einstein's imprimatur upon it, it simply fell through the cracks.
+And that collects all of the information about when and where and how this happened. And then another book by two Canadian researchers, Rand and Rose Flem-Ath, called When the Sky Fell, which is out in Canada, and we'll be out here shortly. In fact, and they they basically take the work of Charles Hapgood, who was a historian of science, who developed a theory called crustal shift, which, without going into a long song and dance, explains geologically and physically, or geophysically, what was responsible for this terrific cataclysm around the time Plato said it happened, about 9,600 B.C. And this was a theory that basically fell through the cracks. I mean, nobody paid much attention to it, though Hapgood somehow or another got into a into an interesting correspondence with Einstein at the time, shortly before Einstein's death. And Einstein thought that this was very plausible, difficult to prove, but you know that it was a well argued theory, and even with Einstein's imprimatur upon it, it simply fell through the cracks.
 
 And the Flem-Aths' book, When the Sky Fell, takes Hapgood's work, and then there's been a tremendous amount of of implementation of that theory over the course of the last twenty or thirty years. And it sounds ridiculous to say it that the Atlantis described at great length by Plato in his Timaeus is actually what now Antarctica, but it isn't. It sounds crazy, but it's not at all crazy. And my own geologists and I'm you know in contact with all sorts of lots of geologists who say, well, look, this is you know difficult to prove at the moment, but it really isn't. You know, this is not implausible, and the theory accounts for a number of things that are otherwise inexplicable, like the mammoth extinctions around 11,000 B.C. and so on. So I think, and then of course there's our famous chamber between the paws of the Sphinx. I, you know, I'd almost bet odds on that within the next four or five years we really do have, we have stuff so sure that there were these civilizations or at least a civilization back around 10,000 B.C. that it really gets accepted, you know, even by most bitter opponents at the moment.
 
@@ -742,7 +742,7 @@ You said you you're interested in astrology.
 Yes.
 
 [01:21:01] Caller 6 (Mark):  
-And that that one previous caller mentioned such. Now you're right on one thing about his. He's a little scattered on the Egyptian stuff, but he mentions the placement of the planets and stars and that. And and Art mentioned earlier about Hale-Bopp. And word has it from from people that work on the Hubble that this thing is a planet. And where did
+And that that one previous caller mentioned Sitchin. Now you're right on one thing about his. He's a little scattered on the Egyptian stuff, but he mentions the placement of the planets and stars and that. And and Art mentioned earlier about Hale-Bopp. And word has it from from people that work on the Hubble that this thing is a planet. And where did
 
 [01:21:26] Art Bell:  
 Where where did you get that, please?
