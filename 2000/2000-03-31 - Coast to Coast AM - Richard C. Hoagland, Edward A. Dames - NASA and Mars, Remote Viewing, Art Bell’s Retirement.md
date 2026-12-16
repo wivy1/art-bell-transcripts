@@ -1213,7 +1213,7 @@ Think he'd be quite fascinated if you read some of the later works of Castaneda.
 He might be interested. Okay, then I'll pick it up based on your recommendation. All right. Thanks. Thank you very much, sir. East of the Rockies. Good morning. You're on the air with Major Ed Dames.
 
 [02:25:59] Caller 10 (Mike):  
-Hi. I got a question for Ed. Hi, my name is Mike from Bogertown, Florida.
+Hi. I got a question for Ed. Hi, my name is Mike from Boca Raton, Florida.
 
 [02:26:03] Art Bell:  
 I'm sorry. Hi, Mike.
