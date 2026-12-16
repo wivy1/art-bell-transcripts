@@ -1186,10 +1186,10 @@ And he responds and say, he says I've got it because I make backups of all of th
 [01:13:19] Art Bell:  
 Oh my. Okay. Here we go.
 
-[01:13:24] Prison director:  
+[01:13:24] Prison director (recording):  
 What did you do with it?
 
-[01:13:24] Brendan Cook:  
+[01:13:24] Brendan Cook (recording):  
 I still got it because I make backups of all of them.
 
 [01:13:41] EVP recording:  
@@ -1198,10 +1198,10 @@ I have to go now. I'm dead. I have to go now. I'm dead. I have to go now. I'm de
 [01:13:44] Art Bell:  
 Ah, oh, that one is shockingly clear. I'm afraid there may be some people who have a problem with it, but I'm not one of them. I have to go now. I'm dead. One more time. I've got to do this again.
 
-[01:13:58] Prison director:  
+[01:13:58] Prison director (recording):  
 What did you do with it?
 
-[01:14:00] Brendan Cook:  
+[01:14:00] Brendan Cook (recording):  
 I still got it because I make backups of all of them.
 
 [01:14:03] EVP recording:  
@@ -1838,7 +1838,7 @@ Yeah.
 [01:52:58] Art Bell:  
 All right. Here you go.
 
-[01:53:00] Barry:  
+[01:53:00] Barry Boris (recording):  
 Hope there's no bodies down there.
 
 [01:53:02] EVP recording:  
@@ -1847,7 +1847,7 @@ Talk to the dead.
 [01:53:06] Art Bell:  
 Okay, that was very fast. Let me try and do it again here. Many of these earlier at earlier times were repeated. Let me try it again.
 
-[01:53:13] Barry:  
+[01:53:13] Barry Boris (recording):  
 Hope there's no bodies down there.
 
 [01:53:15] EVP recording:  
@@ -1856,7 +1856,7 @@ Talk to the dead.
 [01:53:15] Art Bell:  
 Okay, that's a little hard for me to hear, so I'm going to do it one more time and see if I can hear it.
 
-[01:53:23] Barry:  
+[01:53:23] Barry Boris (recording):  
 Hope there's no bodies down there.
 
 [01:53:23] EVP recording:  
