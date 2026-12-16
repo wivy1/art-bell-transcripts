@@ -1595,7 +1595,7 @@ And that he calculated that it was one chance in 20 million. But with such huge 
 Yes.
 
 [02:12:10] Anthony Rizzi:  
-I mean, this like Huxley, when he wrote his book in 1932, he predicted that his scenario would happen in 600 years. There's a radio show that's actually available on the web that your viewers might want or your listeners might want to tune into. It's an hour long, and it was originally broadcast in 1956 with Huxley himself narrating it. And on that version of it, he says if he were doing writing the book in 1956 instead of writing in 1932, he said was he said this scenario will happen within 200 years. I think if he was talking now, he would say would happen in a hundred years.
+I mean, this like Huxley, when he wrote his book in 1932, he predicted that his scenario would happen in 600 years. There's a radio show that's actually available on the web that your viewers might want or your listeners might want to tune into. It's an hour long, and it was originally broadcast in 1956 with Huxley himself narrating it. And on that version of it, he says if he were writing the book in 1956 instead of writing in 1932, he said this scenario will happen within 200 years. I think if he was talking now, he would say it would happen in 100 years.
 
 [02:12:42] Art Bell:  
 Mm. Well, about the questions of the ethics part of it? In other words, if somebody is about to conduct an experiment like the one you talked about, with the possibility of a, I don't know, a mini explosion from cosmically, mini Big Bang. I mean, big enough to virtually erase us, certainly.
