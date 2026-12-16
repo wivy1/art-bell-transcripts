@@ -775,7 +775,7 @@ Well, we've been looking at these mass extinction boundaries for a long time. Ag
 I've never been one to believe that Earth is actually alive, but my belief system-and it's just mine-says that Mother Nature doesn't get angry; she just gets even. In other words, when there become too many people on the Earth for nature to support us, and things get so far out of balance, then you know a little microbe or something is issued that straightens all that out by taking out half of the people on the planet or something. And so, I guess that kind of fits in with what you're saying.
 
 [01:54:26] Peter Ward:  
-Yeah, it could be the Gaia hypothesis king himself, a man named James Lovelock, really smart guy, and he was the person who first figured there couldn't be life on Mars because the atmosphere showed no evidence of life on Mars ten years before the Vikings of the mid-'70s. But then he moved on to believe that the Earth is life, that the Earth is some giant super organism.
+Yeah, it could be the Gaia hypothesis king himself, a man named James Lovelock, really smart guy, and he was the person who first figured there couldn't be life on Mars because the atmosphere showed no evidence of life on Mars ten years before the Vikings of the mid-'70s. But then he moved on to believe that the Earth is alive, that the Earth is some giant super organism.
 
 [01:54:49] Art Bell:  
 Right.
