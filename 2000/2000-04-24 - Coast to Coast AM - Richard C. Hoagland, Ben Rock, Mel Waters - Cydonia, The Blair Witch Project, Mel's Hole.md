@@ -314,7 +314,7 @@ Yeah.
 That anything else you would put down there, I see would obviously be dry by the time you got to back up again.
 
 [00:13:21] Mel Waters:  
-Yeah. So you know, I just you know emptied the fishing pole, and then you know when it got to the end of the line, I just let it sit there for a while, and you know it takes a little while for all the lifesavers to melt, but that's how it would have determined that it was wet down. You know, it was wet down there. They hit water.
+Yeah. So you know, I just you know emptied the fishing pole, and then you know when it got to the end of the line, I just let it sit there for a while, and you know it takes a little while for all the lifesavers to melt, but that's how it would have determined that it was wet down. You know, if it was wet down there, they hit water.
 
 [00:13:40] Art Bell:  
 So how much initial line did you have on that first?
