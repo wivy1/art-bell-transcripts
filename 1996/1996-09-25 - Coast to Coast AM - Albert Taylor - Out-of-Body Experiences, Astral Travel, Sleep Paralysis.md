@@ -241,7 +241,7 @@ You think it's just because people are not afraid to talk about
 It. Exactly, I found that in my own family. Once I started writing my book, Soul Traveler, people in my own family that I'd known all my life were now starting to come to me and tell me, you know, I've had these experiences, but I didn't want to tell anyone.
 
 [00:22:56] Art Bell:  
-All right. Well, when we come back, we're going to start to talk about what this really is. So stay right there for a moment. We'll be back to you. My guest is Al Taylor. The book, Soul Traveler. The website connection on my web right now. Go check it out. www. artbell. dot com. We'll be right back.
+All right. Well, when we come back, we're going to start to talk about what this really is. So stay right there for a moment. We'll be back to you. My guest is Al Taylor. The book, Soul Traveler. The website connection on my web right now. Go check it out. www.artbell.com. We'll be right back.
 
 [00:28:44] Art Bell:  
 Sleep paralysis - it may be a bit more than you imagine. My guest is Albert Taylor, Al Taylor. He wrote " Soul Traveler." That may give you a hint about where we may be going, and we'll get back to him in a moment.
