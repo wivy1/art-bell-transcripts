@@ -377,10 +377,10 @@ Exactly.
 So that it can kind of multiply the effect, making it even more important to do something about it.
 
 [00:36:25] Art Bell:  
-All right. Have you written any papers on this? I know you've got a website which is EarthSave dot org, right?
+All right. Have you written any papers on this? I know you've got a website which is `earthsave.org`, right?
 
 [00:36:32] Noam Mohr:  
-Yes, the paper I wrote, putting forward a new global warming strategy targeting animal agriculture, is on that website, EarthSave dot org. And again, people who are interested in doing something about it through their diet can go to a number of sites like goveg dot com or tryveg dot com, and they should look into it because it's something dramatic they can do every day to help the planet.
+Yes, the paper I wrote, putting forward a new global warming strategy targeting animal agriculture, is on that website, `earthsave.org`. And again, people who are interested in doing something about it through their diet can go to a number of sites like goveg dot com or tryveg dot com, and they should look into it because it's something dramatic they can do every day to help the planet.
 
 [00:36:58] Art Bell:  
 Do you have any idea how many vegetarians are in the U.S. so right now?
