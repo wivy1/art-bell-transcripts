@@ -218,7 +218,7 @@ Well, I George had somebody on his show last week about that. I think if you try
 Well, yeah, indeed. Listen. It's great to hear from you. What part of Singapore are you in?
 
 [00:27:04] Caller 1:  
-Oh, right now I'm in Kallang area. It's an industrial building. We stay up in the woodlands near the border to Malaysia. We're about five minutes from there.
+Oh, right now I'm in Kallang area. It's an industrial building. We stay up in the Woodlands near the border to Malaysia. We're about five minutes from there.
 
 [00:27:14] Art Bell:  
 And out of curiosity, how do you get onto the program, and how do you manage to hear it in Singapore?
