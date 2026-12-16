@@ -872,7 +872,7 @@ I mean, you sound articulate. You sound like a housewife. You sound pretty norma
 Oh, I am. Well, I listen to you, so I don't know.
 
 [00:56:47] Art Bell (recording):  
-All right, well, might put you out there a notch or so. Okay, you're not that normal then.
+All right, well, I put you out there a notch or so. Okay, you're not that normal then.
 
 [00:56:52] Caller 6 (Sarah) (recording):  
 Well, I would consider myself to be a little bit, yeah, outside of the norm. But in terms of the way I relate to the world, yeah, You know, I hold a job, I pay my taxes, all that stuff. You know.
