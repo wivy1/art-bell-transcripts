@@ -1301,7 +1301,7 @@ But but that that sort of thing happens, so that inhibits what we can do. But th
 Sure. All right. On the wild card line, you're on the air with Kevin Randle. Good evening.
 
 [01:37:19] Caller 17 (Greg):  
-Yes, sir. This is Greg from T X Portland, Oregon.
+Yes, sir. This is Greg from KEX, Portland, Oregon.
 
 [01:37:23] Art Bell:  
 Yes, Greg.
