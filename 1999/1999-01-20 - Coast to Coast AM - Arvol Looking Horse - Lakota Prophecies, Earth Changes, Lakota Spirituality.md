@@ -1555,10 +1555,10 @@ Yeah.
 Ooh, you're on a cellular. Well, anyway, since you somehow did it, what's on your mind?
 
 [02:16:41] Caller 19 (Michael):  
-Okay, I don't know if you saw it the other day, but they had here in the paper here in Philadelphia that the Fed was printing an additional 70 billion in currency.
+Okay, I don't know if you saw it the other day, but they had here in the paper here in Philadelphia that the Fed was printing an additional $70 billion in currency.
 
 [02:16:53] Art Bell:  
-Well, I had heard yeah, I had heard 50 billion.
+Well, I had heard yeah, I had heard $50 billion.
 
 [02:16:57] Caller 19 (Michael):  
 Now in the paper, seventy.
