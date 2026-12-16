@@ -1400,7 +1400,7 @@ I mean, look at all the expats down there.
 Oh yeah.
 
 [01:55:19] Gerald Celente:  
-And by the way, when you're talking about Europe, let's look again at what's really going on economically and why we're saying there's going to be a great recession coming up. Two years ago, I was when I was in Europe. It was getting eighty-six cost me 86¢ to buy one euro. What does it cost today? About $1.25 to buy one euro. Who would have? I wouldn't have thought this would have happened. Matter of fact, we didn't forecast it. We had no idea that they would bring interest rates down to forty-five year lows. Again, cheap dollars equals high gold. And matter of fact, there's a story that just moved over the wire a little while ago. The former prime minister or president of Malaysia had issued a statement saying that the Saudis and OPEC should peg their price of the oil. This is big news to gold, not dollars.
+And by the way, when you're talking about Europe, let's look again at what's really going on economically and why we're saying there's going to be a great recession coming up. Two years ago, I was when I was in Europe. It was getting eighty-six cost me 86¢ to buy one euro. What does it cost today? About $1.25 to buy one euro. Who would have? I wouldn't have thought this would have happened. Matter of fact, we didn't forecast it. We had no idea that they would bring interest rates down to 45-year lows. Again, cheap dollars equals high gold. And matter of fact, there's a story that just moved over the wire a little while ago. The former prime minister or president of Malaysia had issued a statement saying that the Saudis and OPEC should peg their price of the oil. This is big news to gold, not dollars.
 
 [01:56:19] Art Bell:  
 Wow.
@@ -1484,7 +1484,7 @@ Yes. And I said, you know, I'd get bleeped off the air if I said what I said out
 Please don't.
 
 [01:58:34] Gerald Celente:  
-And then I said, "What does this mean? What I know they're lying. What does it mean?" And I started investing in gold futures. I bought my first one at one hundred eighty-seven fifty an ounce.
+And then I said, "What does this mean? What I know they're lying. What does it mean?" And I started investing in gold futures. I bought my first one at $187.50 an ounce.
 
 [01:58:48] Art Bell:  
 Really?
