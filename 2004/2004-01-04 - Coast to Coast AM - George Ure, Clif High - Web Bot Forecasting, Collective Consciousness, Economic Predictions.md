@@ -1889,7 +1889,13 @@ There was there was a tremendous contraction. I think it's a reasonable concern 
 Well, licensing. But again, we've already seen a huge deterioration in the internet itself, in the sense that when we began the project in the heyday of 1999 with the internet bubble really expanding to its maximum point. Since then, I have have found hundreds, literally hundreds of servers that have been taken offline as companies have gone out of business. And these servers hosted far more than just company information. Frequently, they acted as email servers, routers for news groups, etc.
 
 [01:58:51] Art Bell:  
-So, what what are you trying to tell me? I mean, surely the internet is not in decline. Sounds like you're saying. Well, it sounds like. Well, what do you mean? It certainly is.
+So, what what are you trying to tell me? I mean, surely the internet is not in decline.
+
+[01:58:56] Clif High:  
+It certainly is.
+
+[01:58:57] Art Bell:  
+Sounds like you're saying. Well, it sounds like. Well, what do you mean, "it certainly is"?
 
 [01:59:00] Clif High:  
 In terms of the total number of hosts, potential internet server hosts. Now, bear in mind, it's a distributed system. So, the more servers, make the whole system that much more robust. And if a company, an internet company in Seattle, goes out of business and takes 1,200 servers offline.
