@@ -27,65 +27,65 @@ According to Budd Hopkins and David Jacobs, that survey indicated that perhaps o
 
 I've also visited the laboratory of Dr. W. C. Levengood, the biophysicist from the University of Michigan, who has worked so hard the past three years on analysis of plants from crop formations in the United States, Canada, Australia, and England. One of his most important findings is a change in plant cells that indicate an intense energy has been applied to these plants in a very short period of time, only seconds, compared to the two or three hours that known hoaxers have taken to create man-made formations. I'd like to play an excerpt from a conversation that I recorded today with Dr. Levengood as he talked to me about evidence for rapid heating.
 
-[00:03:21] W. C. Levengood:  
+[00:03:21] W. C. Levengood (recording):  
 For the three years I've been looking at these crop circles, there is a consistency to alterations. There is a consistency within alterations of the plant cell, which indicate a very rapid heating. Now, how do we know that that's a very rapid heating?
 
 We know that because there are tiny anatomical structures in the cell of the plant called cell wall pits. These cell wall pits, as we found through our research, this didn't come about suddenly. We found that they, when the cell is heated, it expands like a balloon. And these cell wall pits expand on the surface, just like there would be a spot. You'd blow up a balloon, there'd be a spot on it, and they expand.
 
 When the heating disappears, the cell goes back to its original state. But the cell wall has properties. It's called viscoelastic properties. This means that it's like it's partially like a rubber band that's stretched that doesn't quite return to its original shape.
 
-[00:04:41] Linda Moulton Howe:  
+[00:04:41] Linda Moulton Howe (recording):  
 So when you would look under a microscope, let's say at a plant that came out of one of the formations in England, you might find a change in just if it may be more oval than a plant that wasn't affected by some energy that's yet unknown.
 
-[00:04:55] W. C. Levengood:  
+[00:04:55] W. C. Levengood (recording):  
 That's right. The pits are measured, and we make a call a statistical analysis. We measure a lot of pits on normal plants, or what we call controls, and we measure a lot of pits on the from the crop formation.
 
 And you can say, well, how do you know the heating is rapid? Well, what we found is if the heating is continued, we can duplicate this in a microwave, but only if it's heated very briefly in a microwave. And this is like an ordinary microwave in your kitchen, where the heat is created internally in the plant cell very rapidly. If that heating continues beyond a few seconds, then the cell expands, but then it begins to collapse, and the total, the average size of these cell wall pits ends up smaller.
 
-[00:05:55] Linda Moulton Howe:  
+[00:05:55] Linda Moulton Howe (recording):  
 And it would cook the plant, wouldn't it?
 
-[00:05:58] W. C. Levengood:  
+[00:05:58] W. C. Levengood (recording):  
 And it would cook the plant. Right.
 
-[00:05:59] Linda Moulton Howe:  
+[00:05:59] Linda Moulton Howe (recording):  
 Now that seems to me to be one of the fundamental points that the general public has not understood. Whatever's happening in the crop circle, it's some kind of an energy from a biophysical, biochemical point of view. But whatever it is, is rapidly enough that it's not cooking the plants because these plants continue to grow.
 
-[00:06:16] W. C. Levengood:  
+[00:06:16] W. C. Levengood (recording):  
 Exactly. This anything that's heated this fast and with this amount of energy, would indeed, with time cooks the plant cells. It would kill them, and we never find that fact. The plant goes right on growing.
 
-[00:06:30] Linda Moulton Howe:  
+[00:06:30] Linda Moulton Howe (recording):  
 And one of the hoax circles last year, the people who made it said it took them two hours to make one of the formations.
 
-[00:06:38] W. C. Levengood:  
+[00:06:38] W. C. Levengood (recording):  
 Yeah, that's right. You could never you apply that kind of energy. You know, it wouldn't.
 
-[00:06:43] Linda Moulton Howe:  
+[00:06:43] Linda Moulton Howe (recording):  
 You'd have nothing left.
 
-[00:06:44] W. C. Levengood:  
+[00:06:44] W. C. Levengood (recording):  
 That's right. Absolutely. Now, the other factor which sort of puts the icing on the cake, answering that question, that last evening, is the fact that we received about two.
 
 This was from a grass formation that a lady found in England in a field beside her house of grass. There was a ring about 18 inches wide and about 70 feet in diameter of down grass. Then inside this ring was a Y formation, also a perfect Y, and every Y where the Y crossed the ring, the Y also was about eighteen inches wide and extended across this ring. Wherever the arms of the Y lapped over the ring, the plants were dead black, but only in these crossing places. Ah, the
 
-[00:07:50] Linda Moulton Howe:  
+[00:07:50] Linda Moulton Howe (recording):  
 Carbon surface.
 
-[00:07:51] W. C. Levengood:  
+[00:07:51] W. C. Levengood (recording):  
 Yeah, right. We had no idea what this was when it was sent into lab, but as examination continued, we eliminated various things like mold and fungi and so on. And the one thing that was left was carbon black. Now this was verified as being exactly that by two different laboratories.
 
-[00:08:16] Linda Moulton Howe:  
+[00:08:16] Linda Moulton Howe (recording):  
 Carbon black would only come about by
 
-[00:08:18] W. C. Levengood:  
+[00:08:18] W. C. Levengood (recording):  
 Heat. By heat of a special kind. I'll get to that in a second. This layer was very puzzling because you could rub the leaf of the plant, the black would come off on your fingers, very typical of carbon black. And underneath the cells of the plant, although they were dead, they were not burned, they were not particularly injured, and they looked the same as those outside this intersection area. Ah, this was an extremely thin layer.
 
 So the big problem is, where could this carbon come from? Well, finally dawned on us that this was not coming from anywhere. It was coming. It was right on the plant itself. It was a very, very superficial layer, and it consisted of all plants, house plants. If you look at their leaves, they tend to be shiny. This is due to a what's known as a suberized layer. This is a hydrocarbon substance,
 
-[00:09:27] Linda Moulton Howe:  
+[00:09:27] Linda Moulton Howe (recording):  
 Like a waxy coating on leaves.
 
-[00:09:28] W. C. Levengood:  
+[00:09:28] W. C. Levengood (recording):  
 Like a waxy coating, exactly. That is the suberized layer. That's just a hydrocarbon wax. And what was happening here is this energy, this heat energy, was so rapid, and it also was of a special. It's called a reducing atmosphere, as opposed to the normal oxidizing atmosphere in your when you burn wood in your fireplace. It literally reduced in a very rapid way this paraffin to pure carbon, leaving the under structure of the plant essentially normal. So this was another factor that showed that there was a very obvious rapid heating.
 
 [00:10:14] Linda Moulton Howe:  
