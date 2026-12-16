@@ -14,7 +14,7 @@ From the high desert and the great American Southwest, I bid you good morning, g
 Well, thank you for having me on. I was so excited.
 
 [00:04:00] Art Bell:  
-I guess now I should reach back. I should tell everybody that one day you came to my house here in Nevada. You came all the way to Pahrump, Nevada, and handed me a song on a CD, and it blew me away. And then, Crystal, as time went on, and you said, "I sang this for you, here you go," tears. And as time went on, I fell more and more and more in love with the song. It's the last song I play every single night. And so, first of all, I guess I would like to ask about the genesis of this song. Did you write it yourself?
+I guess now I should reach back. I should tell everybody that one day you came to my house here in Nevada. You came all the way to Pahrump, Nevada, and handed me a song on a CD, and it blew me away. And then, Crystal, as time went on, and you said, "I sang this for you. Here you go. It's yours." And as time went on, I fell more and more and more in love with the song. It's the last song I play every single night. And so, first of all, I guess I would like to ask about the genesis of this song. Did you write it yourself?
 
 [00:04:42] Crystal Gayle:  
 I wrote this with Mike Loudermilk and then my husband Bill. But Mike and I started out the song. We listen to your program all the time, as you know. And we just started thinking about it. We, you know, we're gonna come up with something, and it just came. And we wrote it, and we decided we gotta, we had to bring it to you.
