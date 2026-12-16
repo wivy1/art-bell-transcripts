@@ -166,7 +166,7 @@ And I don't know. All I can say, as we say to everybody else, is welcome to the 
 West of the Rockies, you are on the air. Hello,
 
 [00:27:48] Caller 3 (Tom):  
-Art Bell. Yes, sir. This is Tom in West in Colorado, sir. You cannot understand. You don't have any idea what an honor it is for me to be speaking to you tonight.
+Art Bell. Yes, sir. This is Tom in western Colorado, sir. You cannot understand. You don't have any idea what an honor it is for me to be speaking to you tonight.
 
 [00:27:59] Art Bell:  
 Glad to have you on the air, Tom. What's up?
