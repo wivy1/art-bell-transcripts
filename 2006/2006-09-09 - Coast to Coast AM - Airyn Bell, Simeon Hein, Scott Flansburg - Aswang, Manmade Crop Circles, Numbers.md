@@ -569,7 +569,7 @@ So we've been off by one.
 Yeah, and it's really
 
 [00:58:51] Art Bell:  
-That's what you're saying. We've been off by one. That actually zero is a digit.
+Is that what you're saying? We've been off by one, that actually zero is a digit?
 
 [00:58:57] Scott Flansburg:  
 It's the digit, and you know, look at Roman numerals, Art. The last number system that was popular on the Earth before this system that came out of India was the Roman numerals, and they used letters for numbers, and the first six letters of the Roman numeral system are IVXLCD, which is one, five, ten, fifty, one hundred, and five hundred. And if you met me a couple thousand years ago as a human calculator, you'd have thrown letters at me, not numbers. And it's not possible for the human mind to calculate with letters translating to numbers. And if you add up the first six letters of the Roman numeral system, it adds up exactly to six, six, six.
