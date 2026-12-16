@@ -2137,10 +2137,16 @@ But we're looking at it in a worldly view because that's how we have to get arou
 But that's our failing, right?
 
 [02:21:13] Caller 27:  
-But God was here before us. God does not need a chariot.
+But God was here before us.
 
-[02:21:18] Art Bell:  
-No, He doesn't. And I don't think the angels do either.
+[02:21:16] Art Bell:  
+God does not need a chariot.
+
+[02:21:18] Caller 27:  
+No, He doesn't.
+
+[02:21:19] Art Bell:  
+And I don't think the angels do either.
 
 [02:21:21] Caller 27:  
 You really don't?
