@@ -2814,13 +2814,7 @@ Well, there is a rumor. There was a rumor. Some of our team saw and heard a West
 Quickly
 
 [02:22:57] Richard C. Hoagland:  
-On NBC by Tom Brokaw that the next destination after the moon for
-
-[02:23:02] Art Bell:  
-Mars
-
-[02:23:03] Richard C. Hoagland:  
-Was Cydonia on Mars.
+On NBC by Tom Brokaw that the next destination after the moon for Clementine was Cydonia on Mars.
 
 [02:23:04] Art Bell:  
 Mars, Richard, hold on, we'll be right back. This is Coast to Coast AM. I'm Art Bell. We'll be right back. All right, now back to Richard C. Hoagland. Richard, you're back on the air.
