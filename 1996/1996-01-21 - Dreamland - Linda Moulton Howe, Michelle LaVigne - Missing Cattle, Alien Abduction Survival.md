@@ -317,7 +317,7 @@ And even the benches, like in this waiting room that sometimes people are in, ev
 And but in the usually I'm brought into an examination room right away. The examination room that I go into most of the time is probably. Oh, I would say it's probably maybe nine by fifteen. It's longer than it is wider. It has a catwalk around the top with a black railing. The room is very, very white, very brightly lit. There's a table in the middle of the room. There's a panel on on at least one wall. There's a panel. There's a there's a smaller panel on another wall. On the bigger panelled wall, there seems to be writing and symbols on it. There are golden knuckled silver type, look silver metallic looking instruments on a tray that comes molding off of this panel.
 
 [00:24:24] Art Bell:  
-When you say symbols, have you seen the I-beams, Michelle, from the the Sakura crash?
+When you say symbols, have you seen the I-beams, Michelle, from the the Socorro crash?
 
 [00:24:32] Michelle LaVigne:  
 Yeah, I have seen them.
