@@ -1900,7 +1900,7 @@ All right, I've really got to ask: How did this come to you? I mean, that's pret
 Right?
 
 [01:28:25] Art Bell:  
-And a cascade
+And a cascade effect.
 
 [01:28:26] Caller 37 (Terry):  
 Deeper than they ever even thought existed.
