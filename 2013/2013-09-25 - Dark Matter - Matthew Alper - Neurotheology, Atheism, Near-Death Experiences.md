@@ -1929,7 +1929,7 @@ Hold on, Matthew Alper is my guest. His book is The God Part of the Brain. If yo
 Space, the new frontier for Art Bell's Dark Matter. To call the show, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:56:03] Art Bell:  
-You see how calming the music is. It's like taking a break for a moment, letting your mind sort of drift off of just a little from some of this hard stuff, and it is hard. Catherine, Matthew, says the following. Art, I'm curious if Matthew was raised with any type of religious affiliation. Was his parents - were his parents religious? He comes across as being a very angry atheist. This is deep-rooted hate. How do you respond to that?
+You see how calming the music is. It's like taking a break for a moment, letting your mind sort of drift off of just a little from some of this hard stuff, and it is hard. Catherine, Matthew, says the following: "Art, I'm curious if Matthew was raised with any type of religious affiliation. Was his parents - were his parents religious? He comes across as being a very angry atheist. This is deep-rooted hate." How do you respond to that?
 
 [02:56:41] Matthew Alper:  
 Well, I was raised in a weird satanic worshiping cult, where they were drinking my blood as a child.
