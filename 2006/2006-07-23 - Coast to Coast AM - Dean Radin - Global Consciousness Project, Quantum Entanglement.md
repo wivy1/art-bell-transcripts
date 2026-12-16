@@ -568,7 +568,10 @@ Well, there have been a lot of studies looking at whether there is a home team a
 Oh, I think clearly it is. In fact, I think the odds makers in Las Vegas, as a general rule, give about three points, and they don't give things for nothing. Three points to a team for a home home field advantage, something like that, is fairly normal. So it's real.
 
 [01:20:33] Dean Radin:  
-It's real, yeah. So what what about a home team advantage for the entire planet? I I think you're right when you said earlier that if there was something that was threatening the entire globe, and everybody understood it, and now with modern media, we can get we can get an enormous number of people all thinking the same thoughts at the same time. I think we would we could see the equivalent of a miracle, of a home team advantage for the planet.
+It's real, yeah. So what what about a home team advantage for the entire planet? I I think you're right when you said earlier that if there was something that was threatening the entire globe, and everybody understood it, and now with modern media, we can get we can get an enormous number of people all thinking the same thoughts at the same time. I think we would we could see the equivalent of a miracle.
+
+[01:20:59] Art Bell:  
+Of a home team advantage for the planet.
 
 [01:21:01] Art Bell:  
 All right, Dean, hold tight. We're up here at the top of the hour. God, this is fascinating stuff. Dean Radin, Doctor Dean Radin, is my guest. We're talking about consciousness, and we're talking about really beginning to talk about doing something about it all. And we'll pick up on that exact point when we get back from Manila in the Philippines. But it really doesn't matter. I'm Art Bell.
