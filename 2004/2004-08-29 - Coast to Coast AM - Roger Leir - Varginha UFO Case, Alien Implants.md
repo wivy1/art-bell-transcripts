@@ -1952,7 +1952,7 @@ Yes.
 Yes, sir.
 
 [02:39:33] Caller 11 (Dora):  
-This is my name is Dora, and I'm calling from Texas County, Texas. I get your program over WOAI San Antonio. It's a pleasure to talk to both of you. My greetings to both of you.
+This is my name is Dora, and I'm calling from Texarkana, Texas. I get your program over WOAI San Antonio. It's a pleasure to talk to both of you. My greetings to both of you.
 
 [02:39:43] Art Bell:  
 Thank you.
