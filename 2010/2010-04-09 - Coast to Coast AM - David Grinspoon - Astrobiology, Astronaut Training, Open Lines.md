@@ -709,7 +709,7 @@ I like that. Okay. Well,
 If you, okay, if you like that, then in fact, if the information, if contact occurred, and the information was that we were, in fact, seeded, and these were the seeders coming back to check on us, you would not release that information.
 
 [01:58:49] David Grinspoon:  
-I'm not saying that. I say the notion that the notion just struck me that wow, what if there was some specific content that you didn't want people know that would change the morality. But if you're asking me specifically, if I learned that we had been seeded, would I hide that?
+I'm not saying that. I say the notion that the notion just struck me that wow, what if there was some specific content that you didn't want people to know that would change the morality. But if you're asking me specifically, if I learned that we had been seeded, would I hide that?
 
 [01:59:09] Art Bell:  
 Yes.
@@ -1141,10 +1141,10 @@ Yeah. All right, all right, all right. So-
 I'm familiar with what's been well, what's been called the face on Mars. Is that what you're referring to?
 
 [02:33:16] Caller 17:  
-No, I've seen pictures from satellites of it was a Sphinx. They had on one part of Mars a pyramid and a little river.
+No, I've seen pictures from satellites of it was a Sphinx. They had on one part of Mars a pyramid and a little river. Are you familiar with that?
 
 [02:33:27] Art Bell:  
-I've seen pyramidal objects, yes, but not Sphinx.
+No, I've seen pyramidal objects, yes, but not Sphinx.
 
 [02:33:32] Caller 17:  
 Tell me a little more in depth what you think about that and what that's about. I wanted to get your perspective on that.
@@ -1189,7 +1189,7 @@ Yeah. This is Patia. How are you?
 And where are you?
 
 [02:36:55] Caller 19 (Patia):  
-All righty. Sorry about that. Had the speakerphone on.
+All righty. Sorry about that. I had the speakerphone on.
 
 [02:36:58] Art Bell:  
 Oh, I'm glad you turned that off. Where are you?
@@ -1207,7 +1207,7 @@ Oh, I do.
 Well, I'm hearing it. You may not be. What can I do for you?
 
 [02:37:10] Caller 19 (Patia):  
-Oh, I received a telepathic message by eleven o'clock yesterday. Said to call Art Bell on the wildcard line.
+Oh, I received a telepathic message about eleven o'clock yesterday. Said to call Art Bell on the wildcard line.
 
 [02:37:21] Art Bell:  
 Really?
