@@ -1793,4 +1793,16 @@ Well, Jack, thank you. It's you'll never know how much of an honor it has been f
 Well, any time. Let's do it again sometime.
 
 [02:43:53] Art Bell:  
-Let's, Jack. Okay. Thank you and good night. Good night, folks. That's Jack Anderson from the High Desert. I'm Art Bell. Good night.
+Let's, Jack.
+
+[02:43:55] Jack Anderson:  
+Okay.
+
+[02:43:55] Art Bell:  
+Thank you and good night.
+
+[02:43:56] Jack Anderson:  
+Good night.
+
+[02:43:57] Art Bell:  
+Folks, that's Jack Anderson. From the High Desert, I'm Art Bell. Good night.
