@@ -340,7 +340,7 @@ Those are famous last words.
 [00:36:10] Patrick Burns:  
 You know, it works. Let's try this. Let's try this. This might be better. Let's see if this works.
 
-[00:36:16] Patrick Burns:  
+[00:36:16] Patrick Burns (recording):  
 I'm just doing a quick test recording here. The video camera.
 
 [00:36:20] Art Bell:  
@@ -352,7 +352,7 @@ Yes.
 [00:36:36] Art Bell:  
 Play it again.
 
-[00:36:39] Patrick Burns:  
+[00:36:39] Patrick Burns (recording):  
 Doing a quick test recording here. The video camera.
 
 [00:36:50] Art Bell:  
@@ -379,7 +379,7 @@ Yeah, that's very common with EVPs and very upsetting, and everybody wonders why
 [00:38:25] Patrick Burns:  
 Right. You would think so, right? And it's that's I agree that that is this very disheartening to think that a small child might be left behind, might be lingering around here. It's you know, as a parent of two boys, I find that very very you know disconcerting to think that children might be left behind. There you have it. Very very tragic. This one. So you're asking about children. This one is the one that I end my tours with each night. This is the one that really I tell people this is the EVP that will haunt them, that they will hear echoing in their ears as they lay down to go to sleep at night, and a little bit of background about this: When I had a woman with me on my tour who had her daughter with me, with her that night, and she was very protective of her daughter. And there are a couple of ghost stories that we tell around town about these children that died these tragic deaths, you know, due to the negligence of adults. And this woman was very irate every time I would tell one of these stories, even though a couple of them are probably urban legend, more than factual. This woman was visually shaken every time I would tell one of these stories. She was just very very upset, and so she was giving off the you know this vibe. She's like, where was her mother? Where was her mother to protect her from these people, she was giving off this very nurturing, protective, motherly vibe. And on this recording that I did, right after telling one of these stories, you're going to hear the sound, the voice of a little girl that approaches and says, "Mommy." Listen to how loud this is in comparison, even to my own voice.
 
-[00:40:08] Patrick Burns:  
+[00:40:08] Patrick Burns (recording):  
 Final EVP session of the evening, starting at 10:07 p.m. on October 4th, 2014. We are standing outside 432 Abercorn on Calhoun Square.
 
 [00:40:34] Art Bell:  
@@ -397,7 +397,7 @@ Absolutely.
 [00:41:31] Art Bell:  
 Let's hear it one more time.
 
-[00:41:35] Patrick Burns:  
+[00:41:35] Patrick Burns (recording):  
 Okay. Final EVP session of the evening, starting at 10:07 p.m. on October fourth, 2014. We are standing outside 432 Abercorn on Calhoun Square.
 
 [00:42:00] Art Bell:  
@@ -436,7 +436,7 @@ Ha ha ha. Really?
 [00:45:04] Patrick Burns:  
 And loop it three times for you to hear it again. So let's give it a listen.
 
-[00:45:09] Patrick Burns:  
+[00:45:09] Patrick Burns (recording):  
 Okay, our next EVP session at 9:59 p.m. November 30th, 2014, standing outside Arthur Smith Antiques. A voice came through to us just a moment ago. Thank you for communicating with us. You indicated nothing in the store belonged to you. So why are you here?
 
 [00:45:50] Art Bell:  
@@ -469,7 +469,7 @@ Okay. All right. Let's do that again, please.
 [00:47:26] Patrick Burns:  
 All right.
 
-[00:47:29] Patrick Burns:  
+[00:47:29] Patrick Burns (recording):  
 Okay. Our next EVP session at 9:59 p.m. November 30th, 2014, standing outside Arthur Smith Antiques. A voice came through to us just a moment ago. Thank you for communicating with us. You indicated nothing in the store belonged to you. So why are you here?
 
 [00:47:58] Art Bell:  
@@ -520,7 +520,7 @@ Okay.
 [00:49:17] Patrick Burns:  
 But I got a follow up that said, "Come inside." You know, after saying, "Hey, come here, you come inside." Seemingly, something wants me to go inside the shop. I was going to go inside the shop, but they had been closed actually for some remodeling, they had some water damage they experienced, and when I was looking up the phone number for this place, I found the obituary for the man who had passed away, who had owned the shop, had passed away back in 2008. I went there. Actually, it turns out that the anniversary of his death was coming up in a couple of days. After I found the obituary, I took my tour group there that night, and this is the recording that resulted. You will hear me say out loud, "We're here on a very special night. We're here on the anniversary of the death of the man who once owned the shop." And I ask out loud, "I say, do you have a message that you would like for me to give to your family?" And after I say "message," I pause for a moment to draw breath, and in that pause, you will hear a voice that says, "I'm with God. I'm with God." Loop it three times. Let's hear it.
 
-[00:50:22] Patrick Burns:  
+[00:50:22] Patrick Burns (recording):  
 Our next recording at 9:34 p.m. outside Arthur Smith Antiques on the 18th of April, 2015. Tonight is a very, very special night. This is the anniversary of the death of the original owner of this shop, Arthur Smith Jr., or as he was known to his friends, Artie. Do you want me to give a message to your family, the current owners of the shop?
 
 [00:51:00] Art Bell:  
@@ -637,19 +637,19 @@ That's better. All right. So I'm not sure what that was all about. I was going t
 [00:58:58] Patrick Burns:  
 Okay, this next one that I'm going to bring up here. This one was recorded in a cemetery. It was actually recorded in a cemetery. This one dates back a few years. I'm dipping into my old catalog here, as it were, for this one came back. This was probably recorded a good 10 years ago in a cemetery in Gwinnett County, Georgia. And in this, walking through the cemetery, was about eleven o'clock in the morning, not at night. Eleven o'clock in the morning, and in this, we were constantly we were battling fire ants. There were fire ant mounds everywhere throughout the cemetery, and you hear me in this recording. I say, "Oh, look, there's more fire ant mounds," and you'll hear a female voice say, "Be nice." Nice, right?
 
-[00:59:54] Patrick Burns:  
+[00:59:54] Patrick Burns (recording):  
 Oh, more fire ant mounds.
 
 [00:59:55] Unknown Speaker 1:  
 Be nice.
 
-[00:59:56] Patrick Burns:  
+[00:59:56] Patrick Burns (recording):  
 Oh, more fire ant mounds.
 
 [00:59:58] Unknown Speaker 1:  
 Be nice.
 
-[00:59:59] Patrick Burns:  
+[00:59:59] Patrick Burns (recording):  
 Oh, more fire ant mounds.
 
 [01:00:00] Unknown Speaker 1:  
@@ -661,19 +661,19 @@ Oh, oh, that was very, very clear, and I'm going to have you do it one more time
 [01:00:11] Patrick Burns:  
 Absolutely.
 
-[01:00:14] Patrick Burns:  
+[01:00:14] Patrick Burns (recording):  
 Oh, more fire ant mounds.
 
 [01:00:15] Unknown Speaker 1:  
 Be nice.
 
-[01:00:16] Patrick Burns:  
+[01:00:16] Patrick Burns (recording):  
 Oh, more fire ant mounds.
 
 [01:00:18] Unknown Speaker 1:  
 Be nice.
 
-[01:00:19] Patrick Burns:  
+[01:00:19] Patrick Burns (recording):  
 Oh, more fire ant mounds.
 
 [01:00:20] Unknown Speaker 1:  
@@ -886,7 +886,7 @@ Sorry. All right, let's go move on to the next one.
 [01:15:09] Patrick Burns:  
 All right. All right. Let's see. In the vein of the other recording that we had that said Chuck, this is kind of interesting. I was working with a device called the Ovilus, and the Ovilus picks up the same name, Chuck. I want to. I'd like to play this real quick.
 
-[01:15:32] Patrick Burns:  
+[01:15:32] Patrick Burns (recording):  
 Please make your presence known to us.
 
 [01:15:35] Patrick Burns:  
@@ -904,7 +904,7 @@ I mean, I don't know how you could miss that. Even on a poor speaker, how could 
 [01:15:53] Patrick Burns:  
 And that is not the Ovilus. That's not- The Ovilus has a very monotone computer voice dictionary. You know, it it's very monotone, very very electronic sounding. But that one's just really really good.
 
-[01:16:09] Patrick Burns:  
+[01:16:09] Patrick Burns (recording):  
 Please make your presence known to us.
 
 [01:16:16] Art Bell:  
