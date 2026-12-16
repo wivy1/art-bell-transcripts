@@ -2059,7 +2059,7 @@ Oh, is this Art Bell?
 It is. Yes.
 
 [02:13:49] Caller 1:  
-Hi. I have an answer for the guy who has the forest on the on the land of the burial ground.
+Hi. I have an answer for the guy who has the force on the on the land of the burial ground.
 
 [02:13:56] Art Bell:  
 Native American.
