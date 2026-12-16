@@ -130,40 +130,40 @@ No, they they did photography. They did the electron scanning microscope and all
 [00:16:14] Linda Moulton Howe:  
 Yeah, I went back to the scientist and I said, " Here's the situation." And he went back to the lab. He checked his calibration on his scale, and he re-measured each of the little squares, and the answers were the same. but he also did a calculation and said yes that it was true. If the little squares are 99% pure aluminum at 6 by 6 by 1 millimeters, they really should weigh 97 milligrams, not 150 milligrams. So now we have a weight discrepancy to solve. Another factor is that he had worked in an aluminum diecast plant and proposed that all the pieces are sample molds used to determine material content. He said that the grooves in the round piece that resembles a phonograph record are created by the metal lathe used to smooth the surface to be tested. This is a quote from his desk. The squares, oblong, and round fragments are punchouts that are material that is removed from the casting to make openings for mechanical connections unfold, and therefore they are scrap material and thrown away. I spent a lot of time the past few days talking with metallurgists, including two who worked with aluminum almost exclusively at Sandia Labs in Albuquerque from the early 1950s until they retired a few years ago. Both suggested that if so far the scientific analysis of the electronic versus spectroscopy showed only aluminum atoms on the surface of the object, because remember, Art, at first you wanted to keep them all intact, so the first round of testing was really only on the surface of the object. When he punched through a little bit on one Sunday just before the program, that was not where the EDS testing. Well, the logical conclusion is, according to these men, that there is a coating of aluminum around another different metal on the inside. It can be a way to manufacture aluminum alloys with aluminum that is non-corrosive and might be used as a coating. Now, this is what a retired Sandia Laboratory metallurgist, Charlie Maak, had to say about why the EDS might have picked up only aluminum, and whether or not the pieces could be scrap punchouts.
 
-[00:18:50] Linda Moulton Howe:  
+[00:18:50] Linda Moulton Howe (recording):  
 Fairly thick, coated with aluminum on the outside, right?
 
-[00:18:58] Charlie Maak:  
+[00:18:58] Charlie Maak (recording):  
 It would, it would burn through that and hit the inside as well.
 
-[00:19:02] Linda Moulton Howe:  
+[00:19:02] Linda Moulton Howe (recording):  
 Right, like an M&M, like a coated M&M candy.
 
-[00:19:06] Unknown Speaker 1:  
+[00:19:06] Unknown Speaker 1 (recording):  
 Yeah, yeah.
 
-[00:19:07] Linda Moulton Howe:  
+[00:19:07] Linda Moulton Howe (recording):  
 And aluminum might be the outside, and something on the inside, whatever is coated, is deeper inside these squares than the EDS is penetrating.
 
-[00:19:18] Charlie Maak:  
+[00:19:18] Charlie Maak (recording):  
 That's exactly right.
 
-[00:19:20] Unknown Speaker 2:  
+[00:19:20] Unknown Speaker 2 (recording):  
 Yeah, yeah.
 
-[00:19:23] Linda Moulton Howe:  
+[00:19:23] Linda Moulton Howe (recording):  
 And that's what it has to get on the inside to cut through a whole piece. Right. But if it gets to you from all of your experience, that there would be five punchouts that were scrap material from alloy production that would each weigh exactly 150 milligrams.
 
-[00:19:46] Unknown Speaker 3:  
+[00:19:46] Unknown Speaker 3 (recording):  
 The
 
-[00:19:50] Charlie Maak:  
+[00:19:50] Charlie Maak (recording):  
 The means by which it was punched, the tooling would have to be in order to hold up to the same volume of material punched out, which of course is not unusual. Okay. It would not be that way.
 
-[00:20:08] Linda Moulton Howe:  
+[00:20:08] Linda Moulton Howe (recording):  
 So it is not normal for scrap aluminum punch-out material that's thrown away to end up looking identical, being exactly the same size and weighing exactly the same.
 
-[00:20:25] Unknown Speaker 4:  
+[00:20:25] Unknown Speaker 4 (recording):  
 Right.
 
 [00:20:27] Linda Moulton Howe:  
