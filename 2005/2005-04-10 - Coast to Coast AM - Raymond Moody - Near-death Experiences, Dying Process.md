@@ -1512,5 +1512,5 @@ You too.
 [02:54:33] Art Bell:  
 Take care. That's Doctor Raymond Moody. See you all next weekend from the high desert. I'm Art Bell. Good night.
 
-[02:54:41] Unknown Speaker 9:  
+[02:54:41] Art Bell:  
 This is Crystal.
