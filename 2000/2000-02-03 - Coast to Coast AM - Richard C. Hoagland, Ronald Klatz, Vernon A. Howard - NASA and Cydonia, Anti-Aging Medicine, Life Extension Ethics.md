@@ -920,10 +920,10 @@ Oh yes.
 In other words, who can pay for this? Who will pay for it?
 
 [01:17:05] Art Bell:  
-Almost anybody. Who's
+Almost anybody. Who's got the money?
 
 [01:17:07] Vernon A. Howard:  
-Got the money? Who's got the money? But what about those who don't? And I I think that is a serious ethical social problem, and
+Who's got the money? But what about those who don't? And I I think that is a serious ethical social problem, and
 
 [01:17:17] Art Bell:  
 A very serious one.
@@ -932,10 +932,10 @@ A very serious one.
 Yeah,
 
 [01:17:20] Art Bell:  
-A very serious one. Yes, indeed. Well, I
+A very serious one. Yes, indeed.
 
 [01:17:24] Vernon A. Howard:  
-Think this is very hard. I don't have answers to these questions, but I am in the business of raising them, and I see the issue of access as a particularly pressing ethical issue.
+Well, I think this is very hard. I don't have answers to these questions, but I am in the business of raising them, and I see the issue of access as a particularly pressing ethical issue.
 
 [01:17:43] Art Bell:  
 In some states, they have, for terminal patients, they have almost a triage kind of system, and committees of doctors and others will decide at times when plugs are pulled and procedures are not done because of the progression of disease or whatever. Will there be similar committees at some point, maybe even very early on, who would decide where the benefits of anti-aging would be applied first?
