@@ -1087,7 +1087,7 @@ Sure, it's awful.
 So I just wanted to say that to you, and I'm so glad I got in to talk to you because I love your show.
 
 [01:21:29] Art Bell:  
-Well, I'm glad you got in too, but now that's going to be on my mind, you know. I know forever.
+Well, I'm glad you got in too, but now that's going to be on my mind, you know, forever.
 
 [01:21:35] Caller 14 (Barbara):  
 Well, I don't know. I just thought that would be an interesting insight into ghosts because people are kind of, you know, it's just a residual haunting.
