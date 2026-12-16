@@ -303,13 +303,13 @@ If you've got a guy who's showing you pictures that he's taken of Disneyland on 
 On. Oh, those I've got to see. Well, I'll
 
 [00:42:21] Sean David Morton:  
-I'll get them to you. You know, I'm just glad that we're talking again. So we'll you know I'll I'll. Well, we were never
+I'll get them to you. You know, I'm just glad that we're talking again. So we'll you know I'll I'll.
 
 [00:42:28] Art Bell:  
-Not talking. I mean, we just sort of went out of touch for a while. There was never any bad blood anywhere. I
+Well, we were never not talking. I mean, we just sort of went out of touch for a while. There was never any bad blood anywhere.
 
 [00:42:33] Sean David Morton:  
-Didn't mean that. I just I just meant that that we've both just been so busy.
+I didn't mean that. I just I just meant that that we've both just been so busy.
 
 [00:42:39] Art Bell:  
 It's true
@@ -818,10 +818,10 @@ Yeah, pretty frightening is right. So,
 And of course now they're introducing the ECU, the European currency unit in Europe. By the way, if you have some of your listeners, this would be a fascinating thing to actually put on your website. Have you actually seen the design for the European currency unit?
 
 [01:39:34] Art Bell:  
-No, I no, I have not. I'd love to. The
+No, I no, I have not. I'd love to.
 
 [01:39:36] Sean David Morton:  
-Design on the unit, and I've got one laying around here someplace. So if I can actually if I can actually put this bill and scan it in and send it over to you, but literally the design. mean it. It makes your skin crawl, Art, when you see this, because the design on this is a. It's a reddish sort of hue, and it's got what appears to be like a lion or or some kind of creature that's actually leaping out of the ocean, and this lion has seven heads, and there are ten horns on the heads.
+The design on the unit, and I've got one laying around here someplace. So if I can actually if I can actually put this bill and scan it in and send it over to you, but literally the design. mean it. It makes your skin crawl, Art, when you see this, because the design on this is a. It's a reddish sort of hue, and it's got what appears to be like a lion or or some kind of creature that's actually leaping out of the ocean, and this lion has seven heads, and there are ten horns on the heads.
 
 [01:40:07] Art Bell:  
 Really.
