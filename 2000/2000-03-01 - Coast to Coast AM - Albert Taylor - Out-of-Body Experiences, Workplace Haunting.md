@@ -1348,7 +1348,7 @@ But but you seem to imply that the deed, when it was done, was done outside the 
 Well,
 
 [01:39:30] Art Bell:  
-That's what your statement-that's what your statement sounded like.
+That's what your statement sounded like.
 
 [01:39:33] Albert Taylor:  
 This is the question that they're asking me:
@@ -2631,13 +2631,13 @@ Tell everybody: go to your bookstore or go to `Amazon.com` where they sell real 
 Been a blast.
 
 [02:54:06] Albert Taylor:  
-Been a pleasure, Art. You really. Everybody would like to come to my website. It's `alberttaylor.com`. It's a lot easier to email me from there.
+Been a pleasure, Art. If anybody would like to come to my website. It's `alberttaylor.com`. It's a lot easier to email me from there.
 
 [02:54:12] Art Bell:  
 All right.
 
 [02:54:13] Albert Taylor:  
-Tell Give Ramona my love.
+So give Ramona my love.
 
 [02:54:14] Art Bell:  
 You're a great sport.
