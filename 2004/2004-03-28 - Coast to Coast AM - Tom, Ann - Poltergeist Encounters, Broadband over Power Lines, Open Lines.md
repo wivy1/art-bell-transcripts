@@ -356,7 +356,19 @@ Oh, definitely. Definitely. It's just been really. I guess you would call it ner
 At least.
 
 [00:15:29] Ann:  
-At least, yeah. And you know, you really don't think about things, you know, like this. You see things like this on TV, and you go, "Ha, yeah, you know, right. That's right. You know, this guy's crazy. That's right, going to happen.
+At least, yeah. And you know, you really don't think about things, you know, like this. You see things like this on TV, and you go, "Ha, yeah, you know, right."
+
+[00:15:39] Art Bell:  
+That's right.
+
+[00:15:40] Ann:  
+"You know, this guy's crazy."
+
+[00:15:41] Art Bell:  
+That's right.
+
+[00:15:41] Ann:  
+"That's going to happen."
 
 [00:15:42] Art Bell:  
 Yes.
