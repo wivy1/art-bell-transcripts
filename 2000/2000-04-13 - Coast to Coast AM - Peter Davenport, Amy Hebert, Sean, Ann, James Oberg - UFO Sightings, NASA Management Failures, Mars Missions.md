@@ -890,7 +890,10 @@ Well, you're doing something that's just historical. You're doing something, and
 I guess the big question is, thirty years plus now later, why haven't we gone back? Yes, we did the shuttle and we've done a lot of orbiting, but not back to the moon, not rushing ahead to Mars, as I'm sure you would have wished and many others.
 
 [00:49:00] James Oberg:  
-Yes, it hasn't. It didn't happen.
+Yes, it hasn't.
+
+[00:49:03] Art Bell:  
+It didn't happen.
 
 [00:49:04] Art Bell:  
 Why not?
