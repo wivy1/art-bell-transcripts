@@ -585,7 +585,13 @@ It's
 Now when I'm born, God comes into my body. God sends electrical signals through my arms and legs. He moves my legs up and down just as a puppeteer moves a puppet. He sends signals to my brain. God comes into my body when I'm alive through my eyes. God is light. Every eye is a different colour. Every eye is tuned to a different frequency. Some people are tuned to the God frequency. People who are tuned to the God frequency receive light from God. The light is converted to electrical signals by the eyes. It travels to the brain. The pineal gland is affected. The pineal gland produces hormones. The hormones enable the voltages of the brain to develop and get better ideas. There is no such thing as an intelligent person. Some people receive ideas from God. Other people don't have any ideas at all because they're not receiving the God signal. It's not just a case of coming back as a certain voltage. It's also coming back as a certain voltage and also being in real time with the transmissions which are coming towards us.
 
 [01:23:31] Art Bell:  
-Well, so I still object to the analogy of your computer. No, no, no. I mean, you can turn it on and you can turn it off, but at no point is it alive.
+Well, so I still object to the analogy of your computer.
+
+[01:23:35] Maurice Cotterell:  
+No, no, no.
+
+[01:23:36] Art Bell:  
+I mean, you can turn it on and you can turn it off, but at no point is it alive.
 
 [01:23:40] Maurice Cotterell:  
 Well, one day we'll be able to turn our bodies on and off. We just don't have the technology right now, but we're getting there.
