@@ -660,7 +660,7 @@ Right, pull your money out of the bank that is not providing financing to your c
 It's one of the greatest wasted energies in this economy, is the honest government officials, the honest business leaders, who have not been supported by the crowd, watch them get one little ounce of support and look. You know, I don't know if you ever saw the movie Patton, but there's a great scene where Bradley says, you know, give George a headline and he's good for another 60 miles.
 
 [01:27:35] Art Bell:  
-I saw indeed many times actually. Give him a headline and he's good for another X number of miles.
+I saw it indeed many times, actually. Give him a headline and he's good for another X number of miles.
 
 [01:27:40] Catherine Austin Fitts:  
 So there's a huge number of you know potential commanders in this economy.
