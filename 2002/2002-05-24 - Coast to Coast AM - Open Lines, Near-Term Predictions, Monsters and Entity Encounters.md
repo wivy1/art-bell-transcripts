@@ -682,10 +682,10 @@ Oh, it's me.
 It's you. Yes. Where are you?
 
 [00:56:50] Caller 8:  
-I'm in Portland, Oregon. Portland.
+I'm in Portland, Oregon.
 
 [00:56:52] Art Bell:  
-Okay. Yeah,
+Portland? Okay. Yeah,
 
 [00:56:52] Caller 8:  
 I'm not going to give my name.
