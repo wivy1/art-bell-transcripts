@@ -340,9 +340,10 @@ No, you're on the line. You know what? I got a feeling this guy can't hear me. C
 Hello, there.
 
 [00:42:11] Art Bell:  
-Are you there? I'll see. They're coming. Hello, can you hear me? Can you hear? You can't hear me, can you? No, he can't hear me. Ah, I can hear them, but they can't hear me. This is just not going to work. I have no idea what is causing, what's going on right now. All I can try doing is, actually, there's nothing I can do. How can you do a talk show without someone to talk to? Possible. All right. Tell you what we're gonna do. We're gonna probably prepare up there at the network to roll a tape very quickly, and then we're going to try and fix whatever it is that's causing this massive dysfunction. The law of unintended consequences, folks. That's what it is. Nothing changed. I mean, this like happened. Just boom. It just happened. So, not knowing what the situation is, however, knowing clearly, I cannot get anybody on the air. What we're gonna do is roll tape for a few minutes, and I'm gonna try and get this fixed. Assuming I can get it working again, I will be back shortly. I will now begin to kick things harder than I would kick them for you here on the air. So if you're prepared at the network, please at this time, roll tape, folks. Carefully, everybody.
+Are you there? I'll see. They're coming. Hello, can you hear me? Can you hear? You can't hear me, can you? No, he can't hear me. Ah, I can hear them, but they can't hear me. This is just not going to work. I have no idea what is causing, what's going on right now. All I can try doing is, actually, there's nothing I can do. How can you do a talk show without someone to talk to? Possible. All right. Tell you what we're gonna do. We're gonna probably prepare up there at the network to roll a tape very quickly, and then we're going to try and fix whatever it is that's causing this massive dysfunction. The law of unintended consequences, folks. That's what it is. Nothing changed. I mean, this like happened. Just boom. It just happened. So, not knowing what the situation is, however, knowing clearly, I cannot get anybody on the air. What we're gonna do is roll tape for a few minutes, and I'm gonna try and get this fixed. Assuming I can get it working again, I will be back shortly. I will now begin to kick things harder than I would kick them for you here on the air. So if you're prepared at the network, please at this time, roll tape, folks.
 
-Now in Germany and South America, which will attempt?
+[00:43:47] Art Bell (recording):  
+Carefully, everybody. Now in Germany and South America, which will attempt?
 
 [00:43:53] Dannion Brinkley (recording):  
 No, won't attempt, Art.
@@ -389,11 +390,14 @@ Yeah, that's right. Takes a lot of fear away, doesn't it?
 [00:47:31] Dannion Brinkley (recording):  
 But you don't be afraid.
 
-[00:47:33] Art Bell:  
+[00:47:33] Art Bell (recording):  
 Yeah.
 
 [00:47:33] Dannion Brinkley (recording):  
-I try to get across to people, everybody out there, what's so cool about listening to Art Bell? Is he gives you information. And my part in this is, I'm 50 years old. This is 25 years of this, and I write about it in books that were six years ago. This next book, the Final Light book, took me four years. And that's what.
+I try to get across to people, everybody out there, what's so cool about listening to Art Bell? Is he gives you information. And my part in this is, I'm 50 years old. This is 25 years of this, and I write about it in books that were six years ago. This next book, the Final Light book, took me four years.
+
+[00:47:53] Art Bell (recording):  
+And that's what.
 
 [00:48:22] Art Bell:  
 May be back. I just finally found a what appears to have been a loose connection, and I've resoldered it. Boy, that's it. Get out the dikes, get out soldering iron, and fix it on the fly. Maybe we're about to test that theory. Anyway, are back live again after a quick solder job, and let's see. One great advantage of being your own engineer, and let's give it a try. A first-time caller line. You're on the air. Probably, maybe.
