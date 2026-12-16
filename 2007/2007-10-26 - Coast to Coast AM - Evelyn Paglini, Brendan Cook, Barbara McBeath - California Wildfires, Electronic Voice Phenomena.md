@@ -1166,10 +1166,10 @@ We invite you to speak with us. We would like to know your name and talk with us
 Ah, it's nice to hear laughing for a change. It really is. And again, it had that same acoustic quality to it. So that's that's really fascinating.
 
 [01:15:05] Brendan Cook:  
-What is interesting is keep in mind we were all out of the mausoleum at this time when that was recorded. So it's possible we could have heard it had we been in
+What is interesting is keep in mind we were all out of the mausoleum at this time when that was recorded. So it's possible we could have heard it had we been in there.
 
 [01:15:15] Art Bell:  
-There. That's true.
+That's true.
 
 [01:15:16] Brendan Cook:  
 You know, it's possible we wouldn't have because it's you know very rarely do we hear it.
@@ -1220,7 +1220,7 @@ Exactly. So, so how, you know, when when you hear things like that, how how is t
 It's not
 
 [01:17:04] Brendan Cook:  
-So low.
+It's so low.
 
 [01:17:05] Art Bell:  
 It's not. I suppose somebody might suggest, oh well, it's Barbara or somebody with you, asking if you're okay. Obviously, following now that was that was that was quite a tumble. You come out of that all right?
@@ -2263,10 +2263,10 @@ No, it wasn't that far. It wasn't you know Linda Blair exorcist kind of thing. O
 All right,
 
 [02:10:42] Brendan Cook:  
-You're going to hear me say no way, reacting to the kid that he sees in
+You're going to hear me say no way, reacting to the kid.
 
 [02:10:45] Barbara McBeath:  
-The mirror,
+That he sees in the mirror.
 
 [02:10:47] Brendan Cook:  
 And then you're going to hear the kid laugh.
