@@ -2331,7 +2331,7 @@ Oh, I'm driving a big rig too.
 Doggone it! All right, thank you very, very much for. How did you guys find out about me, anyway?
 
 [02:21:22] Caller 24:  
-You know, I was listening to you, and then they switched over to Noory took over Coast to Coast, and I heard you came back on right after Clyde Lewis, and I'll be here in Portland, so that's how I'm listening to you again.
+You know, I was listening to you, and then they switched over to Noory took over Coast to Coast, and I heard you came back on right after Clyde Lewis, and over here in Portland, so that's how I'm listening to you again.
 
 [02:21:33] Art Bell:  
 I've got you. So the big KXL.
