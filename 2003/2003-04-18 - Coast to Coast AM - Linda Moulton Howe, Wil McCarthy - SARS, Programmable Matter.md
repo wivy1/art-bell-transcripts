@@ -1098,7 +1098,7 @@ Very.
 So I, I don't think I can give you a straight answer and say this one comes first and this one comes second because they can come separately.
 
 [01:46:02] Art Bell:  
-No way. They may even come together.
+Or they may even come together, huh?
 
 [01:46:04] Wil McCarthy:  
 They may come together. They may overlap. They may join into one larger thing.
@@ -1676,13 +1676,13 @@ Yeah, but it would be the beginning of something really big.
 And quantum computers are another thing which you know they're not practical at this point, but they have been demonstrated in the laboratory, and the findings really are quite astonishing. That as you say, information seems to come right out of nowhere.
 
 [02:27:00] Art Bell:  
-That's right. All right, and it's very
+That's right. All right,
 
 [02:27:02] Wil McCarthy:  
-Difficult to explain where that information is coming from if it's
+And it's very difficult to explain where that information is coming from if it's not.
 
 [02:27:04] Art Bell:  
-Not not right now. East of the Rockies, it's coming from east of the Rockies. You're on the air with Wil McCarthy. Hello.
+Not right now. East of the Rockies, it's coming from east of the Rockies. You're on the air with Wil McCarthy. Hello.
 
 [02:27:11] Caller 3 (Janice):  
 Hi. How are you?
