@@ -2043,49 +2043,49 @@ Please take into consideration the following movements undertaken by any woman i
 
 I don't buy it all, Lynn. List or not, I don't buy it all. There is a reason women go together. It's a sociological reason, and I don't believe that they don't gab. I don't believe they don't talk. I know damn well they go to the restroom to talk about the guys, right? So are they talking stall to stall? Probably not. When do they do their talking? They get out and they look in the mirror and they primp and they talk about what's going on and the guys and stuff like that. And they talk and talk and talk, and that's that. So in other words, a lot of this complaint about not enough bathroom time is the woman's fault, isn't it? They just don't want to face up to it, but it's the truth. And I'll tell you this: there's damn little conversation that goes on between men. You women don't know. Those of you haven't yet broken into a man's room, wouldn't know. Men don't use it as a social gathering place. You go in there, you get your business done, and you leave. It's not a place where you talk about events, or friends, or have casual little conversations, or do this or that. Yes, granted, no handbag. Maybe that takes an extra second or two. But basically, the problem is much deeper, and it has to do with talking. And women just don't want to admit that. East of the Rockies, you're on the air.
 
-[02:14:07] Caller 31:  
-Good morning, our Libertarian National.
+[02:14:07] Caller 31 (Libertarian Nationalist):  
+Good morning, Art. Libertarian Nationalist.
 
 [02:14:09] Art Bell:  
 Yes.
 
-[02:14:10] Caller 31:  
+[02:14:10] Caller 31 (Libertarian Nationalist):  
 Are you familiar with that famous profile of FDR wearing the hat with the cigarette holder clenched between his teeth?
 
 [02:14:18] Art Bell:  
 Of course.
 
-[02:14:19] Caller 31:  
+[02:14:19] Caller 31 (Libertarian Nationalist):  
 Somehow I picture Doc Democrat having that tattooed on one arm and a donkey on the other.
 
 [02:14:26] Art Bell:  
 Well, after my book, you won't have to wonder. I'll have a photograph in there of him.
 
-[02:14:31] Caller 31:  
+[02:14:31] Caller 31 (Libertarian Nationalist):  
 Oh, okay. Well, good deal. As far as the Good Ol' Boy Roundup.
 
 [02:14:34] Art Bell:  
 Yes.
 
-[02:14:35] Caller 31:  
+[02:14:35] Caller 31 (Libertarian Nationalist):  
 I think I know how the FBI is going to handle this investigation. I think their report is going to read something as follows. Yes, there were some racist incidents at the picnic, and perhaps there was a sexual assault and some drug use. However, all the wrongdoing was done by retired agents, and we have instructed current active duty agents to stay away from those picnics in the future.
 
 [02:15:06] Art Bell:  
 Well, actually, you would think if all was going on that has been alleged, then the active duty guys ought to be raiding the retired guys.
 
-[02:15:15] Caller 31:  
+[02:15:15] Caller 31 (Libertarian Nationalist):  
 Well, yeah, you would think so, but of course, it's different. There's a double standard when it's-
 
 [02:15:20] Art Bell:  
 I bet, actually, if you checked into it, you'd find you know what else was there?
 
-[02:15:24] Caller 31:  
+[02:15:24] Caller 31 (Libertarian Nationalist):  
 What?
 
 [02:15:25] Art Bell:  
 Probably a lot of guns.
 
-[02:15:26] Caller 31:  
+[02:15:26] Caller 31 (Libertarian Nationalist):  
 Yeah, I'd imagine there would have been one or two. Hey, Art. Lately, I've really appreciated your observations on the relationship between the government and our so-called mainstream media. I think they're right on target.
 
 [02:15:39] Art Bell:  
