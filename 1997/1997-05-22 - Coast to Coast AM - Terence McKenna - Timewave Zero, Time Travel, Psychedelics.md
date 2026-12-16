@@ -28,11 +28,8 @@ Now, when I called you the other day, you were way up in an area where your only
 [00:02:34] Terence McKenna:  
 I live up on the slopes of the world's largest volcano, which is Mauna Loa. And when you called me the other day, we mutually agreed my cell phone is not ready for prime time.
 
-[00:02:47] Art Bell:  
-So
-
 [00:02:48] Terence McKenna:  
-I came off the mountain. I do have up there a 128 k connect to the internet that's wireless, 40 miles through the air. Oh. But my phones are not so good, so I came down off the mountain to talk to you this evening.
+So I came off the mountain. I do have up there a 128 k connect to the internet that's wireless, 40 miles through the air. Oh. But my phones are not so good, so I came down off the mountain to talk to you this evening.
 
 [00:03:06] Art Bell:  
 Well, if it were not for the delay, I would say an internet phone. We could have done the interview by internet phone, but you have that little delay there that makes it hard. So I think we've done the right thing. Anyway, so you're off your mountain perch. By the way, Terence, what's it like living on the side of an active volcano?
