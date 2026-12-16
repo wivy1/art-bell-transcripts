@@ -1422,7 +1422,7 @@ That is a good question. Thank you, Mr. Templar.
 [01:14:09] James S. Templar:  
 You know, each person has to be investigated to see if they're. I haven't investigated those two people in particular. I don't have too much use for channels because you really don't know what you're bringing in or not. They just open themselves up and take anything into it. And I've never seen really any concrete information coming from any of these people.
 
-[01:14:25] Art Bell:  
+[01:14:25] James S. Templar:  
 I frankly am suspicious of channels. Period.
 
 [01:14:29] James S. Templar:  
