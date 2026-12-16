@@ -190,7 +190,13 @@ Hi, Art. Hello. Hey, how you doing? Alex here in Long Beach, California, on 640 
 Yes, Alex.
 
 [00:41:09] Caller 4 (Alex):  
-Hey, a little nervous here, so bear with me, okay, you guys. Back in '99, I first started listening to you, I think, late '98 and '99. I moved up to Northern California on my way up to Oregon. I stopped off in a small town right near the Oregon border. Can I get the name of the town? Sure. Yreka, California. Actually, it's probably like Bigfoot country. That's what they call it.
+Hey, a little nervous here, so bear with me, okay, you guys. Back in '99, I first started listening to you, I think, late '98 and '99. I moved up to Northern California on my way up to Oregon. I stopped off in a small town right near the Oregon border.
+
+[00:41:24] Art Bell:  
+Can I get the name of the town?
+
+[00:41:25] Caller 4 (Alex):  
+Sure. Yreka, California. Actually, it's probably like Bigfoot country. That's what they call it.
 
 [00:41:30] Art Bell:  
 Yes.
