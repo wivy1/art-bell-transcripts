@@ -1112,10 +1112,10 @@ That will mean to this higher intelligence, which is forming the circles, and we
 We will show them something.
 
 [01:24:19] Edward A. Dames:  
-It may very well be the equivalent of warp drive in the context of Star Trek in the Prime Directive. I
+It may very well be the equivalent of warp drive in the context of Star Trek in the Prime Directive.
 
 [01:24:25] Art Bell:  
-Doubt it. Yeah,
+I doubt it. Yeah,
 
 [01:24:26] Edward A. Dames:  
 And and result in contact, and and that's I really believe that that's what may happen.
@@ -1481,7 +1481,13 @@ I do.
 Yeah. So there are paradoxes out there, and they're probably not really paradoxes. But I'm blonde, and I can't absorb a lot of information at one time, so I'll just go with the flow.
 
 [01:48:22] Art Bell:  
-You're blonde, and she's Kind of beautiful. A blonde remote viewer, first time caller line. You're on the air with the blonde. Hello. Hello. Yes.
+You're blonde.
+
+[01:48:24] Edward A. Dames:  
+And she's kind of beautiful.
+
+[01:48:26] Art Bell:  
+A blonde remote viewer, first time caller line. You're on the air with the blonde. Hello. Hello. Yes.
 
 [01:48:32] Caller 13:  
 Oh, hi! Congratulations on your new bride.
