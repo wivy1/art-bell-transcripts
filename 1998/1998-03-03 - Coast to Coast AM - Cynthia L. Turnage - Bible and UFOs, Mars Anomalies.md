@@ -1319,7 +1319,13 @@ Okay.
 All right, east of the Rockies, you're on the air with Cynthia Turnage. Hi.
 
 [01:09:46] Caller 4 (Tom):  
-Hello, Art. My name's Tom. I'm calling from Orlando. Hi, Tom. Yeah. I was wondering back in the 1970s, where I got interested in the alien and the Bible connection, there was a show on TV that I remembered that a group of college students put the Ark of the Covenant together according to what the Bible described it, and all of a sudden it started to generate electricity. You know,
+Hello, Art. My name's Tom. I'm calling from Orlando.
+
+[01:09:49] Art Bell:  
+Hi, Tom.
+
+[01:09:50] Caller 4 (Tom):  
+Yeah. I was wondering back in the 1970s, where I got interested in the alien and the Bible connection, there was a show on TV that I remembered that a group of college students put the Ark of the Covenant together according to what the Bible described it, and all of a sudden it started to generate electricity. You know,
 
 [01:10:13] Art Bell:  
 In other words, they reproduced the ark as described in the Bible.
