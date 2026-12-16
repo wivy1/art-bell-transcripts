@@ -3460,139 +3460,139 @@ Yes, and this is to Geekmeister Yankard. Return to your commandant for admiratio
 [02:20:58] Art Bell:  
 East of the Rockies, you're on the
 
-[02:21:00] Caller 141:  
+[02:21:00] Caller 142:  
 Westemitaunga Chupaca.
 
 [02:21:03] Art Bell:  
 Nobody can get that right. West of the Rockies, you're on the air.
 
-[02:21:06] Caller 142 (Richard):  
+[02:21:06] Caller 143 (Richard):  
 How you doing, Art?
 
 [02:21:07] Art Bell:  
 Okay.
 
-[02:21:07] Caller 142 (Richard):  
+[02:21:07] Caller 143 (Richard):  
 This is Richard. I'm calling from Roswell, New Mexico.
 
 [02:21:09] Art Bell:  
 Yes.
 
-[02:21:10] Caller 142 (Richard):  
+[02:21:10] Caller 143 (Richard):  
 Just want to say America needs to grow up. We need to decriminalize marijuana in prohibition. And I just wanted to say hi to James working on his BBS across town in Roswell.
 
 [02:21:21] Art Bell:  
 All right, first-time caller line. You're on the air.
 
-[02:21:25] Caller 143:  
+[02:21:25] Caller 144:  
 Art Bell is an alien from outer space.
 
 [02:21:27] Art Bell:  
 Well, that's a that's as as good hypothetical. Wildcard line. You're on the air.
 
-[02:21:32] Caller 144:  
+[02:21:32] Caller 145:  
 Resistance is futile. Your life, as it has been, is over. From this time forward, service us.
 
 [02:21:50] Art Bell:  
 East of the Rockies, you're on the air.
 
-[02:21:52] Caller 145:  
+[02:21:52] Caller 146:  
 Yeah, the best ticket would be Nancy Kassebaum and Jan Meyers.
 
 [02:21:56] Art Bell:  
 That's the dream team, huh? West of the Rockies, you're on the air.
 
-[02:22:00] Caller 146:  
+[02:22:00] Caller 147:  
 Hey, Art. Two things, real quick. What do you think about Carlos Castaneda? Can you get him on? And two, hemp for victory, and have a great night.
 
 [02:22:07] Art Bell:  
 Hemp for victory, huh? First time caller line, you're on the air.
 
-[02:22:11] Caller 147:  
+[02:22:11] Caller 148:  
 It's chupacabra, chupacabra, chupacabra. Come on, people, get it right.
 
 [02:22:15] Art Bell:  
 Nobody gets it right, but you, sir. Wild card line, you're on the air.
 
-[02:22:19] Caller 148:  
+[02:22:19] Caller 149:  
 There is something everywhere.
 
 [02:22:22] Art Bell:  
 You know, there's. That's a pretty heavy statement. East of the Rockies, you're on the air.
 
-[02:22:27] Caller 149:  
+[02:22:27] Caller 150:  
 Hi. You need to tell Linda that since they didn't find that drum, that that was just a weird resynthesis of the intestineotomy of Brad Farb.
 
 [02:22:40] Art Bell:  
 I'm gonna have to think about that one. First time caller line, you're on the air.
 
-[02:22:43] Caller 150:  
+[02:22:43] Caller 151:  
 Yeah, when Cain killed Abel, his daddy looked up and said, " Oh my God, we're being quickened."
 
 [02:22:48] Art Bell:  
 Wildcard line, you're on the air.
 
-[02:22:51] Caller 151:  
+[02:22:51] Caller 152:  
 Oh yeah, Art, you the man? Hey, you a member of MUFON, Art?
 
 [02:22:54] Art Bell:  
 I do.
 
-[02:22:55] Caller 151:  
+[02:22:55] Caller 152:  
 Oh, you are. You know they look for radio broadcasters, don't you?
 
 [02:22:58] Art Bell:  
 MUFON is the Mutual UFO Network. Yeah,
 
-[02:23:02] Caller 151:  
+[02:23:02] Caller 152:  
 I just got their material. I think it's great. Do you know the guy out here in Hawaii? He's a major in the Air Force. Ain't that a trip?
 
 [02:23:08] Art Bell:  
 Yep. East to the Rockies, you're on the air.
 
-[02:23:11] Caller 152:  
+[02:23:11] Caller 153:  
 The end of the world is tomorrow.
 
 [02:23:13] Art Bell:  
 It may be. Well, of the one of these days that's going to be right. West of the Rockies, you're on the air.
 
-[02:23:18] Caller 153 (Colombo):  
+[02:23:18] Caller 154 (Colombo):  
 Yes, sir. This is Colombo, and I just want to say that, you know, it's a wonderful showdown, and you've got certainly got the clues on it.
 
 [02:23:26] Art Bell:  
 East of the Rockies, you're on the air.
 
-[02:23:28] Caller 154:  
+[02:23:28] Caller 155:  
 God bless America and happy birthday.
 
 [02:23:31] Art Bell:  
 First time caller line, you're on the air.
 
-[02:23:34] Caller 155:  
+[02:23:34] Caller 156:  
 Yeah, they fired they fired up HAARP the other day for two point three seconds, which caused the power failure and we lost all satellite feed.
 
 [02:23:41] Art Bell:  
 Well, as a matter of fact, I have a fax from a pilot who lost his navigational system, as as did all of them. East of the Rockies, you're on the air.
 
-[02:23:50] Caller 156:  
+[02:23:50] Caller 157:  
 There's nothing nowhere.
 
 [02:23:53] Art Bell:  
 There's nothing nowhere. Well, that was not as profound as the other one because there's something everywhere. Wild card line, you're on the air.
 
-[02:23:59] Caller 157:  
+[02:23:59] Caller 158:  
 Kill Moosehead Squaw.
 
 [02:24:02] Art Bell:  
 I didn't get that. East of the Rockies, you're on the air.
 
-[02:24:04] Caller 158:  
+[02:24:04] Caller 159:  
 Dennis Rodman rule.
 
 [02:24:06] Art Bell:  
 West of the Rockies, you're on the air.
 
-[02:24:08] Caller 159:  
+[02:24:08] Caller 160:  
 Yeah, for all of America to consider. Why do they keep doing a new fireworks show on television this time of year? Why don't they just keep showing an old one?
 
 [02:24:17] Art Bell:  
@@ -3603,307 +3603,307 @@ And we're just kind of goofing off this morning. It's a holiday. Most people, mo
 [02:27:27] Art Bell:  
 Back to Fast Blast again. You're welcome to call on any number you can get through on. It's the only time we ever do that. First time callers, area code 702-727-1222. The wildcard lines, area code 702-727-1295. West of the Rockies, 1-800-618-8255. East of the Rockies, 1-800-825-5033. West of the Rockies, you're on the air.
 
-[02:28:01] Caller 160 (Larry):  
+[02:28:01] Caller 161 (Larry):  
 Yeah, Larry, longtime listener, first time caller. Two quick things. How do you think the Braves are going to do this year? And when are you going to tell the baby tender story again?
 
 [02:28:09] Art Bell:  
 All right, thank you. I have no idea how the Braves are going to do. Absolutely no idea. And as for the other story, I don't know. Wild card line, you're on the air.
 
-[02:28:20] Caller 161:  
+[02:28:20] Caller 162:  
 Hitler is alive and well in Miami.
 
 [02:28:24] Art Bell:  
 Hitler is alive and well in Miami. Hitler is alive. What does that mean? Well, east of the Rockies, you're on the air.
 
-[02:28:33] Caller 162:  
+[02:28:33] Caller 163:  
 I don't hear any more about chupacabras. What happened?
 
 [02:28:36] Art Bell:  
 Oh, they're out there. They're out there. You'll be hearing about them or seeing them. First time caller line, you're on the air. Hello.
 
-[02:28:42] Caller 163:  
+[02:28:42] Caller 164:  
 Good morning, Trey. K M E D Radio would never be the same without you.
 
 [02:28:46] Art Bell:  
 That's true. Well, actually, it's not on the air. That's a long story. Wildcard line, you're on the air.
 
-[02:28:51] Caller 164 (Garrett):  
+[02:28:51] Caller 165 (Garrett):  
 Good morning, Art. Garrett Santa Rosa.
 
 [02:28:53] Art Bell:  
 Yes, sir.
 
-[02:28:54] Caller 164 (Garrett):  
+[02:28:54] Caller 165 (Garrett):  
 And as I say, if you're in Amsterdam, please stop by a coffee house and burn one in the memory of Tom Jefferson, hemp smoker.
 
 [02:29:00] Art Bell:  
 All right. Yeah, I hear it's legal over there. We'll see. East of the Rockies, you're on the air.
 
-[02:29:06] Caller 165:  
+[02:29:06] Caller 166:  
 Could you please pass the chupacabra?
 
 [02:29:08] Art Bell:  
 At least they're saying it right. West of the Rockies, you're on the air.
 
-[02:29:12] Caller 166 (James):  
+[02:29:12] Caller 167 (James):  
 Good morning, James and Roswell. Working on my BBS. Wanted to say hi to Richard and Robert.
 
 [02:29:16] Art Bell:  
 Well, they said hi to you, so now it's been a two-way deal. First-time caller line, you're on the air.
 
-[02:29:21] Caller 167:  
+[02:29:21] Caller 168:  
 If a chupacabra called Art Bell, would he tell it to turn down its radio?
 
 [02:29:25] Art Bell:  
 Ah, probably not. He'd just take a bite out of me. Wildcard line, you're on the air.
 
-[02:29:30] Caller 168:  
+[02:29:30] Caller 169:  
 When you see the light at the end of the tunnel, it's a trick. Don't go towards it.
 
 [02:29:35] Art Bell:  
 Yeah, I know. I've heard that one before. East of the rock, was that John? East of the Rockies, you're on the air.
 
-[02:29:40] Caller 169:  
+[02:29:40] Caller 170:  
 Yes, I'd like to say that angels do exist.
 
 [02:29:44] Art Bell:  
 That's it.
 
-[02:29:45] Caller 169:  
+[02:29:45] Caller 170:  
 That's it.
 
 [02:29:45] Art Bell:  
 All right, thank you. Angels exist. Well, they may. West of the Rockies, you're on the air. First-time caller line, you're on the air.
 
-[02:29:53] Caller 170:  
+[02:29:53] Caller 171:  
 The Quickening will come to a head in two years.
 
 [02:29:57] Art Bell:  
 Well, that's a good guess. Wildcard line, your turn. You're on the air.
 
-[02:30:00] Caller 171:  
+[02:30:00] Caller 172:  
 March on, Boris Yeltsin. March on to the bar. Get a glass of vodka and don't buy that lady a car.
 
 [02:30:07] Art Bell:  
 East of the Rockies, you're on the air.
 
-[02:30:10] Caller 172:  
+[02:30:10] Caller 173:  
 Great show again, Art. Love you here in Nashville. Good night.
 
 [02:30:14] Art Bell:  
 Good night. West of the Rockies, you're on the air.
 
-[02:30:16] Caller 173:  
+[02:30:16] Caller 174:  
 Hi. Not all conservatives are stupid people, but all stupid people are conservatives.
 
 [02:30:22] Art Bell:  
 Oh, now that's mean spirited. First time caller, line. You're on the air.
 
-[02:30:27] Caller 174:  
+[02:30:27] Caller 175:  
 Hey, Art. I've been hassled by a ghost or demon for years now, but it told me if I called you, it would fall to the phone lines to you and bother you instead. So have fun.
 
 [02:30:36] Art Bell:  
 It may be true, sir. God, I love this thing. Wild card line. You're on the air.
 
-[02:30:43] Caller 175:  
+[02:30:43] Caller 176:  
 Yeah, we've got a beautiful used jucamuka down here for you at the mountain. We've got pre-apocalypse financing and a low six point six six financing rate. This Don and Casey, Art.
 
 [02:30:53] Art Bell:  
 All right, thank you. East of the Rockies, you're on the air.
 
-[02:30:57] Caller 176:  
+[02:30:57] Caller 177:  
 Do you think Rush might actually be a secret mole or paid agent of the Democratic Party?
 
 [02:31:02] Art Bell:  
 A lot of people have been asking that lately. I wonder why. First time caller line, you're on the air.
 
-[02:31:07] Caller 177:  
+[02:31:07] Caller 178:  
 Yeah, Art. I was just wondering if I could get you to send out your fax number again. I had it written down and I lost it, and I had a couple things I want to send to you, sir.
 
 [02:31:14] Art Bell:  
 All right, here it comes. It's area code seven zero two seven two seven eight four nine nine seven zero two seven two seven eight four nine nine. Wild card line, you're on the air.
 
-[02:31:26] Caller 178:  
+[02:31:26] Caller 179:  
 Yeah, the U.S. Secret Service has a lead on the Chupacabra. They find that the sightings only occur when Bill lets Hillary out at night.
 
 [02:31:34] Art Bell:  
 Oh, see, that's mean spirited too. East to the Rockies, you're on the air.
 
-[02:31:37] Caller 179:  
+[02:31:37] Caller 180:  
 Yeah, all right. When's the next time you're going to be on AOL?
 
 [02:31:41] Art Bell:  
 Well, probably in about twenty minutes. West to the Rockies, you're on the air.
 
-[02:31:45] Caller 180:  
+[02:31:45] Caller 181:  
 Hey, Rocky, watch me pull a chupacabra out of my head.
 
 [02:31:49] Art Bell:  
 People are consumed with that, aren't they? Wildcard line, you're on the air.
 
-[02:31:52] Caller 181 (Anson):  
+[02:31:52] Caller 182 (Anson):  
 Hey, Art, this is Anson, the angel in Missoula, and I just have a little poem for you. As green as a preacher's pocket, but not nearly as deep. Whenever I take my frog to church, God, how did that go? I
 
 [02:32:04] Art Bell:  
 Don't know. First time caller line, you're on the air. East to the Rockies, you're on the air.
 
-[02:32:12] Caller 182:  
+[02:32:12] Caller 183:  
 Yes, Art Charlie Liberal has you at a disadvantage since you argue from knowledge and that's limited, and he argues from ignorance and that's unlimited.
 
 [02:32:20] Art Bell:  
 Well, that's perspective. West of the Rockies, you're on the air.
 
-[02:32:24] Caller 183:  
+[02:32:24] Caller 184:  
 Hi, Art. The chupacabra will be nominated as Doles' running mate for two obvious reasons. Number one, he'll give the ticket a kinder and gentler disposition. Number two, he knows how to get Clinton's goat.
 
 [02:32:38] Art Bell:  
 First-time caller line, you're on the air.
 
-[02:32:40] Caller 184:  
+[02:32:40] Caller 185:  
 Who is who generally, whereas who is who individually is not directly so.
 
 [02:32:45] Art Bell:  
 Wild card line, you're on the air.
 
-[02:32:47] Caller 185:  
+[02:32:47] Caller 186:  
 Charlie, liberal in California.
 
 [02:32:50] Art Bell:  
 I don't think so. East of the Rockies, you're on the air.
 
-[02:32:53] Caller 186:  
+[02:32:53] Caller 187:  
 Who would win in a blood sucking race, the chupacabra or a lawyer?
 
 [02:32:57] Art Bell:  
 I won't answer that. West of the Rockies? You're on the air.
 
-[02:33:01] Caller 187:  
+[02:33:01] Caller 188:  
 Ross Perot down here in Dallas. Now you said yesterday Art some guys put a camera in an outhouse.
 
 [02:33:06] Art Bell:  
 That's right.
 
-[02:33:07] Caller 187:  
+[02:33:07] Caller 188:  
 Did he use a number one or number two lens?
 
 [02:33:10] Art Bell:  
 That's disgusting. First time caller line. You're on the air.
 
-[02:33:14] Caller 188:  
+[02:33:14] Caller 189:  
 Hi Art. I just have a little poem for you about Fourth of July. Can I read it?
 
 [02:33:18] Art Bell:  
 If it's little.
 
-[02:33:19] Caller 188:  
+[02:33:19] Caller 189:  
 It's little. it's Fourth of July and all over town, the the bars are serving round after round. Another three day weekend for execs and bankers to head for the hills and get away from the hassles and noise of a business day. A day for families to head for the park for food and fun until it gets dark. Then the excitement starts mounting. The time is near. Soon the sky sky will light up. They've wanted all year for the first explosion that fills the sky with millions of colors, ten thousand feet high.
 
 [02:33:50] Art Bell:  
 All right, well that'll have to do. It east of the Rockies, you're on the air. Hello.
 
-[02:33:54] Caller 189:  
+[02:33:54] Caller 190:  
 Hey, I made it from a payphone of all things.
 
 [02:33:56] Art Bell:  
 Well, go.
 
-[02:33:57] Caller 189:  
+[02:33:57] Caller 190:  
 I got a question for you. Is Doctor Pepsi going to be on any time in the near distant future?
 
 [02:34:03] Art Bell:  
 In the near distant future, yes. West of the Rockies, you're on the air.
 
-[02:34:08] Caller 190:  
+[02:34:08] Caller 191:  
 Yeah, for those HP Lovecraft fans out there, Cthulhu and Yog-Sothoth for President ' 96.
 
 [02:34:13] Art Bell:  
 All right, first time caller line. Hi,
 
-[02:34:15] Caller 191:  
+[02:34:15] Caller 192:  
 I didn't know if you talked about California making it illegal to sell lottery tickets out of their dispensers. Why don't they close down the Quick Pick ticket machines as well then?
 
 [02:34:26] Art Bell:  
 All right, wild card line, your turn. You're on the air.
 
-[02:34:29] Caller 192:  
+[02:34:29] Caller 193:  
 Thank God for the His Son Jesus Christ.
 
 [02:34:32] Art Bell:  
 Thank you. A nice little religiousism. East of the Rockies, you're on the air.
 
-[02:34:36] Caller 193:  
+[02:34:36] Caller 194:  
 Art, how can you be two places at once when you really know where at all?
 
 [02:34:40] Art Bell:  
 Oh, I can do that easily. I've done it for years. Demonstrated it right here. West of the Rockies, you're on the air.
 
-[02:34:47] Caller 194:  
+[02:34:47] Caller 195:  
 Yeah, Art. Why did the liberal cross the road?
 
 [02:34:50] Art Bell:  
 I don't know.
 
-[02:34:51] Caller 194:  
+[02:34:51] Caller 195:  
 To tax the other side.
 
 [02:34:55] Art Bell:  
 East of the Rockies, you're on the air.
 
-[02:34:56] Caller 195 (Robert):  
+[02:34:56] Caller 196 (Robert):  
 Art Robert New Orleans. If Tarzan and Jane were Cajuns, what would that make Cheetah?
 
 [02:35:01] Art Bell:  
 I'm not going to answer that. First time caller line, you're on the air.
 
-[02:35:05] Caller 196:  
+[02:35:05] Caller 197:  
 Hi. I can't help but wonder when it's over and done if we've forgotten that the Fourth of July is more than just parties and lights in the sky.
 
 [02:35:12] Art Bell:  
 I doubt that we have. line, you're on the air.
 
-[02:35:16] Caller 197:  
+[02:35:16] Caller 198:  
 Leave Lucky alone, or I'll put him in your toilet bowl.
 
 [02:35:19] Art Bell:  
 All right. East of the Rockies, you're on the air.
 
-[02:35:22] Caller 198:  
+[02:35:22] Caller 199:  
 Art, the meek has inherited the earth. Goodbye.
 
 [02:35:26] Art Bell:  
 They have it now, huh? First time caller line, your turn.
 
-[02:35:30] Caller 199:  
+[02:35:30] Caller 200:  
 Okay, in answer to that guy's ID four question.
 
 [02:35:32] Art Bell:  
 I can't hear you.
 
-[02:35:33] Caller 199:  
+[02:35:33] Caller 200:  
 Okay, in answer to that guy's ID four question, the the recreational vehicle knew to go to Area 51 because of Will Smith's character.
 
 [02:35:42] Art Bell:  
 All right. Wildcard line, you're on the air.
 
-[02:35:44] Caller 200 (Bryn Marie):  
+[02:35:44] Caller 201 (Bryn Marie):  
 Hi, Art. Bryn Marie.
 
 [02:35:46] Art Bell:  
 Hi.
 
-[02:35:46] Caller 200 (Bryn Marie):  
+[02:35:46] Caller 201 (Bryn Marie):  
 Charlie Liberal might not suffer from stress, but God Almighty is he ever a carrier?
 
 [02:35:54] Art Bell:  
 West of the Rockies, you're on the air.
 
-[02:35:56] Caller 201 (John):  
+[02:35:56] Caller 202 (John):  
 Hey, Art. It's John from Las Vegas.
 
 [02:36:00] Art Bell:  
 Yes.
 
-[02:36:00] Caller 201 (John):  
+[02:36:00] Caller 202 (John):  
 Do you see the Clinton Chronicles?
 
 [02:36:01] Art Bell:  
@@ -3912,349 +3912,349 @@ Long ago,
 [02:36:04] Art Bell:  
 Sir. Thank you. First time caller line, you're on the air. Meow. Hey, I've got a better one any day of the week, and here it is. Ah, that'll set him going. Believe me. First time caller line, you're on the air.
 
-[02:36:21] Caller 202:  
+[02:36:21] Caller 203:  
 Eight o'clock curfew for Bill on the Hill.
 
 [02:36:24] Art Bell:  
 Thank you. West of the Rockies, you're on the air.
 
-[02:36:28] Caller 203:  
+[02:36:28] Caller 204:  
 If Clinton and Hillary get back in, they'll finish destroying America by appointing six Marxist Supreme Court justices.
 
 [02:36:37] Art Bell:  
 Well, there's a nice little vision. First time caller line, you're on the air.
 
-[02:36:40] Caller 204 (Sean):  
+[02:36:40] Caller 205 (Sean):  
 Yeah, Sean in Seattle. Figs and taxes equals butter and Teflon.
 
 [02:36:45] Art Bell:  
 The Rockies, you're on the air.
 
-[02:36:47] Caller 205:  
+[02:36:47] Caller 206:  
 Yeah, who is corrupt, corrupt, and crackers?
 
 [02:36:51] Art Bell:  
 I give up. Who?
 
-[02:36:52] Caller 205:  
+[02:36:52] Caller 206:  
 Hillary Clinton.
 
 [02:36:54] Art Bell:  
 West of the Rockies, you're on the air.
 
-[02:36:56] Caller 206:  
+[02:36:56] Caller 207:  
 What do you get when you you cross a chupa with a Bill Clinton?
 
 [02:37:01] Art Bell:  
 What do you get?
 
-[02:37:02] Caller 206:  
+[02:37:02] Caller 207:  
 You get a chupa that'll suck your blood, deny he ever did it. Well, I feel for you.
 
 [02:37:07] Art Bell:  
 That's I feel your pain, sir. First time caller line, you're on the air.
 
-[02:37:11] Caller 207:  
+[02:37:11] Caller 208:  
 A very important government official was at a news conference about the economic decline of the United States. A reporter asked this official about why jobs were leaving and going overseas. The official began to croak out some sort of an answer, but after the first two syllables of " Well, it's this way," he coughed, wheezed, convulsed, and fell over into a crumpled heap.
 
 [02:37:33] Art Bell:  
 And the lie killed him. Wildcard line, you're on the air.
 
-[02:37:37] Caller 208:  
+[02:37:37] Caller 209:  
 Okay, all right. Guess who this is? Love goal, love goal, love goal.
 
 [02:37:41] Art Bell:  
 West of the Rockies, you're on the air.
 
-[02:37:44] Caller 209 (Nick):  
+[02:37:44] Caller 210 (Nick):  
 Hi, this is Nick from Paradise. Hello. That's all I want to say.
 
 [02:37:47] Art Bell:  
 All right, wildcard line, you're on the air.
 
-[02:37:51] Caller 210:  
+[02:37:51] Caller 211:  
 Hey Art, hey Rem, imagine if he put that fish in a soup bowl.
 
 [02:37:58] Art Bell:  
 East of the Rockies, you're on the air. First time caller line, you're on the air.
 
-[02:38:05] Caller 211:  
+[02:38:05] Caller 212:  
 Art Bell is taking calls from morons at Redial. That's Redial. First time thinkers can call Art Bell when the lines are all busy,
 
 [02:38:16] Art Bell:  
 East of the Rockies, you're on the air.
 
-[02:38:18] Caller 212:  
+[02:38:18] Caller 213:  
 Yeah, the red phone rings and Clinton answers the phone and he says, " Hillary, it's World War Three. What are we going to do? Oh, let me ask Eleanor."
 
 [02:38:29] Art Bell:  
 First-time caller line, you're on the air.
 
-[02:38:32] Caller 213:  
+[02:38:32] Caller 214:  
 Radio talk show junkie. Whoa, you sound just like Art Bell. Let me turn my radio on.
 
 [02:38:37] Art Bell:  
 Thank you. Wild card line, you're on the air. First-time caller line, you're on the air.
 
-[02:38:44] Caller 214:  
+[02:38:44] Caller 215:  
 Yeah, Mister Bell, this is Mister Pater from Alliance Nebraska. You get my eyes wide open, big guy.
 
 [02:38:49] Art Bell:  
 Hi, thank you. West of the Rockies, you're on the air.
 
-[02:38:53] Caller 215:  
+[02:38:53] Caller 216:  
 Yeah, hello, Art. The secret of life is just mind over matter. If you don't mind, it doesn't matter.
 
 [02:38:57] Art Bell:  
 That's true. East of the Rockies, you're on the air.
 
-[02:38:59] Caller 216:  
+[02:38:59] Caller 217:  
 Yes, Hillary Clinton wrote a book called " It Takes a Village." Is this title somehow Freudian?
 
 [02:39:06] Art Bell:  
 Ah, probably. First-time caller line, you're on the air. What was that? Well, we got two of them. Wildcard line, you're on the air.
 
-[02:39:17] Caller 217 (Jericho):  
+[02:39:17] Caller 218 (Jericho):  
 Yeah, Jericho from Seattle. Years from now, when aliens do finally show up, they're going to say, " Planet Earth, human beings. Oh, yeah, should have made some good movies. Other than that, yeah."
 
 [02:39:28] Art Bell:  
 Well, that's about all we've got left. Some say is our motion pictures. East of the Rockies, you're on the air.
 
-[02:39:34] Caller 218:  
+[02:39:34] Caller 219:  
 If the chupacabra ate pigs while it was flying through the air, would it be called a flying pig plucker?
 
 [02:39:42] Art Bell:  
 West of the Rockies, you're on the air.
 
-[02:39:44] Caller 219:  
+[02:39:44] Caller 220:  
 Hi, I see you, and the chupacabra see you.
 
 [02:39:47] Art Bell:  
 First-time caller line, you're on the air.
 
-[02:39:50] Caller 220:  
+[02:39:50] Caller 221:  
 Who's the choice? Pardon me. Who's the choice for your life? Bob Clinton or Bill O?
 
 [02:39:58] Art Bell:  
 Wildcard line, you're on the air.
 
-[02:39:59] Caller 221:  
+[02:39:59] Caller 222:  
 Yes, I want a president who has bladder control, who believes in gun control, and knows mouth control. He's up when he's on the stage show.
 
 [02:40:07] Art Bell:  
 Four more years. East of the Rockies, you're on the air. Hello there. Oh. Oh.
 
-[02:40:15] Caller 222:  
+[02:40:15] Caller 223:  
 The more the Republicans attack Bill Clinton, the bigger he's going to win in November.
 
 [02:40:20] Art Bell:  
 That may be so. West of the Rockies, you're on the air.
 
-[02:40:22] Caller 223:  
+[02:40:22] Caller 224:  
 I read in contempt. OJ did it, and the new space shuttle is real cool.
 
 [02:40:27] Art Bell:  
 Yeah, it is. X-33 to be. first time caller line, you're on the air. Again, wild card line, you're on the air.
 
-[02:40:36] Caller 224:  
+[02:40:36] Caller 225:  
 Yeah, I wish all the Turks that moved to California would go home and complain.
 
 [02:40:40] Art Bell:  
 East of the Rockies, you're on the air.
 
-[02:40:42] Caller 225:  
+[02:40:42] Caller 226:  
 Thanks for helping me get through another night, Art. God bless you and your wife.
 
 [02:40:45] Art Bell:  
 Thank you. West of the Rockies, you're on the air.
 
-[02:40:47] Caller 226 (Mark):  
+[02:40:47] Caller 227 (Mark):  
 Hi, Art. This is Mark, the astronomer up in Seattle. And people wonder whether astronomers observe UFOs. The answer is yes, very definitely. And I'd like very much to talk to you about it sometime. Do you have an email address?
 
 [02:40:58] Art Bell:  
 Yes, my email address is ArtBell at aol dot com. That's ArtBell at aol dot com. First time caller line, you're on the air.
 
-[02:41:08] Caller 227:  
+[02:41:08] Caller 228:  
 Yeah, alcohol is the devil's urine.
 
 [02:41:13] Art Bell:  
 Yeah, it may be. Wild card line, you're on the air.
 
-[02:41:16] Caller 228:  
+[02:41:16] Caller 229:  
 Liberalism is communism on the time installment plan.
 
 [02:41:22] Art Bell:  
 West of the Rockies, you're on the air.
 
-[02:41:25] Caller 229:  
+[02:41:25] Caller 230:  
 Ralph Nader for president.
 
 [02:41:27] Art Bell:  
 You know, a lot of people are saying that lately. East of the Rockies, you're on the air.
 
-[02:41:30] Caller 230:  
+[02:41:30] Caller 231:  
 Hi, Art. Good show.
 
 [02:41:33] Art Bell:  
 Thank you. Wildcard line, you're on the air. No, you're not. First time caller line, you're on the air.
 
-[02:41:39] Caller 231:  
+[02:41:39] Caller 232:  
 This is Eleanor Roosevelt. In my first conversation with Hillary, I told her that Bob Dole was an old fart.
 
 [02:41:49] Art Bell:  
 Wildcard line, you're on the air.
 
-[02:41:51] Caller 232:  
+[02:41:51] Caller 233:  
 Good morning, Art and Greg, in the Black Winter Truck. Just saying, looking forward to seeing all your listeners out there in Copenhagen with you and your wife.
 
 [02:41:58] Art Bell:  
 All right, you're coming along. You're coming along with us.
 
-[02:42:00] Caller 232:  
+[02:42:00] Caller 233:  
 Yes, sir. I was on the Hong Kong trip last year too.
 
 [02:42:02] Art Bell:  
 All right, we're looking forward to seeing you. Bye, bye, Art. Take care. West of the Rockies, you're on the air.
 
-[02:42:08] Caller 233:  
+[02:42:08] Caller 234:  
 A while back, guy, you said that everyone has the right to choose to interact and associate with whomever they want.
 
 [02:42:17] Art Bell:  
 Right.
 
-[02:42:17] Caller 233:  
+[02:42:17] Caller 234:  
 Yet you also said that discrimination is incorrect.
 
 [02:42:21] Art Bell:  
 That's right.
 
-[02:42:22] Caller 233:  
+[02:42:22] Caller 234:  
 Now this is a hypocritical.
 
 [02:42:23] Art Bell:  
 No, no, no, it's not hypocritical at all. Actually, it's a very constant position. It's one of libertarianism. First time caller line, you're on the air.
 
-[02:42:32] Caller 234:  
+[02:42:32] Caller 235:  
 Well, Mister Art, you're the best thing or the worst thing for an insomniac, and two. Hey, I always wanted to say this. Happy July Fourth, number two hundred and twenty, America.
 
 [02:42:43] Art Bell:  
 A little late, but you got it. Wild card line, you're on the air. East of the Rockies, you're on the air.
 
-[02:42:50] Caller 235:  
+[02:42:50] Caller 236:  
 I'm not a daddy. I'm not a daddy.
 
 [02:42:52] Art Bell:  
 I bet you're not. West of the Rockies, you're on the air.
 
-[02:42:56] Caller 236:  
+[02:42:56] Caller 237:  
 Hey, you may have already won $1 million.
 
 [02:42:59] Art Bell:  
 I. That's right. That's what most of those envelopes say. I. I still open them. Don't you? First time caller line, you're on the air.
 
-[02:43:07] Caller 237:  
+[02:43:07] Caller 238:  
 Wherever you go, there you are.
 
 [02:43:10] Art Bell:  
 That's true. Wildcard line, you're on the air.
 
-[02:43:13] Caller 238:  
+[02:43:13] Caller 239:  
 Yeah. Are we in the ice age or global warming? Which one?
 
 [02:43:17] Art Bell:  
 It's really it's day to day. It's hard to choose. East of the Rockies, you're on the air.
 
-[02:43:23] Caller 239:  
+[02:43:23] Caller 240:  
 Yeah. Personally, I think Dennis Miller would be a great president.
 
 [02:43:26] Art Bell:  
 Dennis Miller. All right. West of the Rockies, you're on the air.
 
-[02:43:29] Caller 240:  
+[02:43:29] Caller 241:  
 Hello. My name is Bell. blah blah blah blah blah blah blah blah blah blah.
 
 [02:43:35] Art Bell:  
 First-time caller line, your turn. Wildcard line, can you improve on those last two calls?
 
-[02:43:43] Caller 241:  
+[02:43:43] Caller 242:  
 Yeah, nine out of ten doctors agree that art Bell is the number one cause of insomnia in America.
 
 [02:43:49] Art Bell:  
 Well, that's kind. Anyway, east of the Rockies, you're on the air.
 
-[02:43:52] Caller 242:  
+[02:43:52] Caller 243:  
 Yeah, Ralph Nader is a tree-hugging socialist.
 
 [02:43:55] Art Bell:  
 Is he?
 
-[02:43:56] Caller 242:  
+[02:43:56] Caller 243:  
 Yep.
 
 [02:43:56] Art Bell:  
 All right, thanks. First-time caller line, you're on the air.
 
-[02:43:59] Caller 243:  
+[02:43:59] Caller 244:  
 Hello, Americans. You know what the news is. In a minute, you're going to hear the rest of the story.
 
 [02:44:08] Art Bell:  
 Wildcard line, your turn.
 
-[02:44:09] Caller 244:  
+[02:44:09] Caller 245:  
 Majesty the Queen has commanded her lady-in-waiting Susan Hussey to get her husband Marmaduke Hussey of the BBC to get Art Bell on the air.
 
 [02:44:18] Art Bell:  
 East of the Rockies, you're on the air.
 
-[02:44:20] Caller 245:  
+[02:44:20] Caller 246:  
 Why does someone as intelligent, perceptive, and literate as Charlie Liberal spend so much time calling a show like this?
 
 [02:44:26] Art Bell:  
 Well, I don't know. Why do you? This is Wery. He doesn't know what to say or hangs up. What's it going to be? West of the Rockies, you're on the air. Hello.
 
-[02:44:40] Caller 246:  
+[02:44:40] Caller 247:  
 Ah, good evening, товарищ. It's good to speak to you. Three quick thoughts. Number one, good capitalist welcoming for new sponsor. Absolutely stinky meat plants. Number two, a political thought, which is not likely to happen, but would be nice. Mr. Doll, you are now out of U.S. Senate after 30 years of absolute uselessness. As president, I would like to say that if you will agree not to run, I too shall not run, and we will throw open parties for new membership.
 
 [02:45:16] Art Bell:  
 First-time caller line, you're on the air.
 
-[02:45:18] Caller 247:  
+[02:45:18] Caller 248:  
 I believe that someday computers will be tracking men down like animals.
 
 [02:45:24] Art Bell:  
 Really?
 
-[02:45:24] Caller 247:  
+[02:45:24] Caller 248:  
 In the future.
 
 [02:45:26] Art Bell:  
 I believe they're going to set this up, and it's going to happen in the future. And you may be one of the first ones they'll get. Oh no! Wildcard line, you're on the air. East of the Rockies, you're on the air. No, west of the Rockies, you're on the air.
 
-[02:45:41] Caller 248:  
+[02:45:41] Caller 249:  
 Hello, Art.
 
 [02:45:42] Art Bell:  
 Hello.
 
-[02:45:43] Caller 248:  
+[02:45:43] Caller 249:  
 Hi, I was calling for your mailing address.
 
 [02:45:46] Art Bell:  
 My mailing address?
 
-[02:45:47] Caller 248:  
+[02:45:47] Caller 249:  
 Yes.
 
 [02:45:48] Art Bell:  
 I don't have time. This is fast blast. I can't do that that fast.
 
-[02:45:52] Caller 248:  
+[02:45:52] Caller 249:  
 I'm sorry.
 
 [02:45:52] Art Bell:  
 We'll do that tomorrow night. First time caller line. You're on the air.
 
-[02:45:55] Caller 249:  
+[02:45:55] Caller 250:  
 Good night, America.
 
 [02:45:57] Art Bell:  
