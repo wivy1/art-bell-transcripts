@@ -398,13 +398,13 @@ Good to have you. Did you get a nap?
 I slept on the airplane coming back from Los Angeles, where I got to meet astrobiologists.
 
 [00:47:48] Art Bell:  
-Astrobiologists. Yes, this is NASA's new big thing. It's called the NASA Astrobiology Institute.
+Astrobiologists?
 
-[00:47:57] Peter D. Ward:  
-Uh-huh.
+[00:47:49] Peter D. Ward:  
+Yes, this is NASA's new big thing. It's called the NASA Astrobiology Institute.
 
 [00:47:57] Art Bell:  
-So we're good friends here with NASA.
+Uh-huh. So we're good friends here with NASA.
 
 [00:48:00] Peter D. Ward:  
 I'm getting to be.
