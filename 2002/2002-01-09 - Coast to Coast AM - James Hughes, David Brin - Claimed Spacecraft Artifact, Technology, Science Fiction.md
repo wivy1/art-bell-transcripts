@@ -1485,10 +1485,10 @@ Well, the amino acids that we use in our DNA happen to be the twenty amino acids
 So then, I guess you would speculate then that any life that was found would be in some way familiar or similar to ours.
 
 [01:30:41] David Brin:  
-Well, it's likely. It might look in my science fiction. I wear two hats when I talk about the alien. In my science fiction, I I roam freely and talk about other kinds of energy using a life that might exist. But wearing my scientist hat, I have to say that the
+Well, it's likely. It might look in my science fiction. I wear two hats when I talk about the alien. In my science fiction, I I roam freely and talk about other kinds of energy using a life that might exist. But wearing my scientist hat, I have to say that the...
 
 [01:30:59] Art Bell:  
-You don't believe that.
+You don't believe that?
 
 [01:30:59] David Brin:  
 Well, no, I believe it's possible. I believe they may be out there, but the life forms that we're likely to bump into are the life forms that like Earth-like planets, and that think roughly the way we do. They make radios, that sort of thing. Look, this is a is a complicated subject, and I don't mean to say that just because the Earth doesn't seem to have ever been touched in two billion years that that means automatically that we're the first. But there are about forty or fifty explanations for the obvious fact that most of us aren't aware of being in contact right now. And I go through a bunch of them, and some I illustrate some with some short stories, very entertaining short stories. One of them, one of the short stories, is about a late night talk radio host who taunts UFO aliens on the air.
