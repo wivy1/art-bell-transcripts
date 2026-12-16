@@ -35,7 +35,7 @@ Oh, I'm up in
 Maryland, outside of Baltimore.
 
 [00:06:32] Art Bell:  
-Okay, excellent. Gentlemen, first of all, welcome to the program. Glad to have you both on. You both. Let me be straight about this. You both are employed. NASA?
+Okay, excellent. Gentlemen, first of all, welcome to the program. Glad to have you both on. You both. Let me be straight about this. You both are employees, or are you not, of NASA?
 
 [00:06:48] Don Savage:  
 Well, let me start
@@ -742,7 +742,7 @@ All right. All right. The internet is a wonderful tool, really, truly a wonderfu
 Boy, that that's a good question, Art.
 
 [01:33:43] Ray Villard:  
-Again, I think a them to use their research time if they didn't have some amount of time to work with this. I know in the case of the Hubble images, there's a lot of image processing that needs to take place to clean up the image. Basically, the image is impacted with cosmic rays and such, so there's a technical problem. But again, this whole issue of how long does somebody have or deserve time to figure out what they've got-that that's a trickier
+Again, I think a basic problem is it would not be worth scientists, certainly people using Hubble, it would not be worth them to use their research time if they didn't have some amount of time to work with this. I know in the case of the Hubble images, there's a lot of image processing that needs to take place to clean up the image. Basically, the image is impacted with cosmic rays and such, so there's a technical problem. But again, this whole issue of how long does somebody have or deserve time to figure out what they've got-that that's a trickier
 
 [01:34:19] Ray Villard:  
 Issue.
