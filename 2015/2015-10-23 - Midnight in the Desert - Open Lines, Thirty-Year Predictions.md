@@ -1255,11 +1255,14 @@ Isn't that pitiful? Isn't that pitiful? Charging for the sun. They're trying to.
 [01:13:21] Art Bell:  
 Oh no, they can't do that.
 
-[01:13:23] Caller 14 (Kurt):  
+[01:13:23] Art Bell:  
 They're trying.
 
-[01:13:23] Art Bell:  
-They can't do that. And what are they calling it?
+[01:13:23] Caller 14 (Kurt):  
+They can't do that.
+
+[01:13:24] Art Bell:  
+And what are they calling it?
 
 [01:13:26] Caller 14 (Kurt):  
 I don't know.
