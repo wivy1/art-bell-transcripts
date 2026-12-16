@@ -929,7 +929,7 @@ How? Were that was the bad part of the dream? Yeah, how were those years? They w
 They were terrific. I mean, I was living out a fantasy, and it was a fun fantasy. And then all of a sudden, whap! You know, I just missed the states, I missed sports, I missed the language, and I just you know looked up one day and said, you know, get me the hell out of here, and I went home.
 
 [01:00:27] Art Bell:  
-That interesting. But I lived in Japan for ten years. Okay, now you know before he's I lived there ten years, and I got to the point, Chuck, where I realized if I didn't come home, I knew I was facing I was going native big time. And I realized if I didn't come home and come back to the states, that I was never going to come back. And so that's what brought me back to the states.
+That's interesting. But I lived in Japan for 10 years. Okinawa, you know, the Far East. I lived there 10 years, and I got to the point, Chuck, where I realized if I didn't come home, I knew I was facing I was going native big time. And I realized if I didn't come home and come back to the states, that I was never going to come back. And so that's what brought me back to the states.
 
 [01:00:47] Chuck Barris:  
 That never was my feeling. I had a jacket on the back which said "American," and I never, ever thought I would be staying in France ever. I missed the scores, you know. We got them two days late, and this drove me nuts to a point where I finally came home.
