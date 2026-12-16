@@ -1786,10 +1786,16 @@ Yes.
 Oh, it's great. You've really saved all of us that have been listening for so many years. Ever since Billy Goodman just dropped off the face of the planet.
 
 [01:17:40] Art Bell:  
-Man, I don't know where Billy went. I tracked him into New England. Then I don't know where he went. That was so mysterious.
+Man, I don't know where Billy went. I tracked him into New England. Then I don't know where he went.
 
-[01:17:46] Caller 28 (Randy):  
-I know. One day it was sports of all things.
+[01:17:45] Caller 28 (Randy):  
+That was so mysterious.
+
+[01:17:46] Art Bell:  
+I know.
+
+[01:17:47] Caller 28 (Randy):  
+One day it was sports of all things.
 
 [01:17:49] Art Bell:  
 Yeah. Anyway, believe it.
