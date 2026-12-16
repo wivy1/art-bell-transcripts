@@ -15,7 +15,7 @@ Okay, coming up in a moment. This is going to be, I guarantee, a very interestin
 Place. go
 
 [00:11:17] Ross Mitchell:  
-The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial one nine five two two two five fifty two seventy eight. That's one nine five two. Call Art.
+The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:11:33] Art Bell:  
 All right, here we go. Professor Pares, welcome to Midnight in the Desert.
@@ -279,7 +279,7 @@ They're they're tremendous. But his aircraft was an A36 Beech Bonanza.
 All right, hold it, hold it right there. That's what we call a hook, and actually a perfectly timed hook at that. The clouds are circling the aircraft. The cloud tops are at 65,000 feet, and when we come back, we'll find out what happened.
 
 [00:29:25] Ross Mitchell:  
-While midnight sweeps across America, you found an oasis for the mind. To call Midnight in the Desert, please dial one nine five two. Call Art. That's one nine five two two two five fifty two seventy eight.
+While midnight sweeps across America, you found an oasis for the mind. To call Midnight in the Desert, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:29:39] Art Bell:  
 One time a night, it does that. Hi, everybody. I'm Art Bell. This is Midnight in the Desert. Professor David Pares is here. He has invented a warp drive. This is serious stuff. Really serious stuff. But at the moment, we're talking about how he got there, and that involves, at the moment, a flight. down into the Caribbean, and I guess with only a fixed amount of fuel, and now storm clouds gather about the plane with tops at sixty-five thousand feet, and I think that's about where we were.
@@ -651,7 +651,7 @@ Yeah, we need to get it down to $1.50, less than $10 a pound, to get it to space
 Professor, a quick question: is there is there a way to slow down the speed? In other words, every everything we've talked about is like a very fast instantaneous transfer. Would there be a way to essentially damn near hover using the same technology? And before you answer that, this is where we have to break. So consider that answer. The craft you saw was, I think you said, doing 20, 25 miles an hour. All the previous instances of this kind of thing have been very fast and very instantaneous. So how would you modulate that? I wonder. We'll be right back.
 
 [01:08:14] Ross Mitchell:  
-To initiate a dialogue sequence with Art Bell, please coordinate your volantes and call 19522255278. That's 1952. Call Art.
+To initiate a dialogue sequence with Art Bell, please coordinate your volantes and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:08:25] Art Bell:  
 I know. For some of you, this is very technical, and you're probably rolling your eyes and going, I don't get it. So get this. What we're talking about here is real. Now, presently, we use giant rockets to get into space. We go to the moon. It costs a fortune, so much that we don't want to do it anymore. Apparently, we dream of going to Mars and beyond, but that will not happen with present technology. Certainly not economically. If we made a statement that we wanted to go to Mars, we'd be cutting a lot of budgets to do it. So what the professor is talking about, the implications of what he's talking about, are so incredible that it's a it's a real stopper, a world stopper. And if DARPA or somebody or NASA isn't knocking on his door, they damn well ought to be. I guess I'll go back to the question I had, and that is the craft you saw, of course, was going very slowly. So would there be some way, professor, conceivably, to modulate this so that you could either be stationary or you could be going from here to Japan in about a second?
@@ -951,7 +951,7 @@ Professor, hold on. I'm going to open the phone lines. So, call.
 Street, did my
 
 [01:39:11] Ross Mitchell:  
-When calling Midnight in the Desert, let the phone ring until answered. These calls are unscreened for your listening pleasure. Call one nine five two call Art. That's one nine five two two two five fifty two seventy eight.
+When calling Midnight in the Desert, let the phone ring until answered. These calls are unscreened for your listening pleasure. Call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:39:24] Art Bell:  
 Professor David Pares is my guest. He is building a warp drive, and he really is building a warp drive. Incredible stuff. So if you have questions, the public number nine five two two two five five two seven eight, and you know about Skype, MIT D five North America, MITD55 Worldwide. Professor, welcome back. Are you willing to take a few calls and questions?
@@ -1080,7 +1080,7 @@ That's that's what our push is.
 Hold it right there. A professor, David Pares, is my guest, and if you're following this, you're very, very excited. Even if you're not, and you're you're kind of following it, you understand the implications. I'm sure of what you're being told. We'll be right back.
 
 [01:56:42] Ross Mitchell:  
-Midnight in the desert doesn't screen calls. We trust you, but remember the NSA. Well, you know, to call the show, please dial one nine five two two two five fifty two seventy eight. That's one nine five two. Call Art.
+Midnight in the desert doesn't screen calls. We trust you, but remember the NSA. Well, you know, to call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:56:57] Art Bell:  
 Professor David Pares is my guest. He's developing a warp drive, or maybe we should say he has developed a warp drive, and he's trying to get a working model that would demonstrate beyond any anybody's reasonable question that he has done exactly what he says he can do or has done. In other words, get to the next level, and the next level is that level where people are going to go, " My God," and it's also the level where they're going to begin to knock on his door. And I'm sure, well, I'm sure you have anticipated. If it hasn't happened already, at that point it will happen. And then how will you deal with the the DARPs and the NASAs, or are have you already had a call?
@@ -1245,7 +1245,7 @@ Yeah.
 Stand by. We're at a break point. There's never going to be enough time in this show. I'm Art Bell, and this is amazing stuff.
 
 [02:06:38] Ross Mitchell:  
-Want to take a ride? Your conductor Art Bell will punch your ticket when you call one nine five two. Call Art. That's one nine five two two two five fifty two seventy eight.
+Want to take a ride? Your conductor Art Bell will punch your ticket when you call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:06:49] Art Bell:  
 You're definitely on a ride. Professor David Pares is my guest, and we've definitely been rocking it tonight. No question about it. Professor, welcome back. Actually, how long have you been working on this aspect of this project?
