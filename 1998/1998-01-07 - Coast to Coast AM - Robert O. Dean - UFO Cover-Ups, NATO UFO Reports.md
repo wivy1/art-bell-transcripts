@@ -1768,10 +1768,10 @@ Yeah.
 The other photograph that the Phobos mission took was of a gigantic shadow on the surface of Mars, of a streamlined, enormous object that apparently was casting a tremendous shadow, and they photographed that on the surface. So this is part of some of the material that we've got in this video we've put together. And if I can tell you that one more time.
 
 [01:41:59] Art Bell:  
-May indeed.
+You may indeed. You have videos.
 
 [01:42:00] Robert O. Dean:  
-You have videos. 1-888-338-8581. And I'm told that if you guys order and get a hold of Joseph Bergeron over at Morgana Anagram, that Cecilia will send off a free reading list and a free congressional certificate. What do they call it here? Initiative. We're trying to get people to sign up and right and be a part of this thing. All right. So the material is there, and there's another point I want to make, Art. That I don't want anybody tonight to believe a damn thing I've said simply because I've said it. I simply want people to go out and do their own homework. And I want them to inform themselves, and I think that getting a hold of these reading lists and getting a hold of some of these videos might be a good place to start.
+1-888-338-8581. And I'm told that if you guys order and get a hold of Joseph Bergeron over at Morgana Anagram, that Cecilia will send off a free reading list and a free congressional certificate. What do they call it here? Initiative. We're trying to get people to sign up and right and be a part of this thing. All right. So the material is there, and there's another point I want to make, Art. That I don't want anybody tonight to believe a damn thing I've said simply because I've said it. I simply want people to go out and do their own homework. And I want them to inform themselves, and I think that getting a hold of these reading lists and getting a hold of some of these videos might be a good place to start.
 
 [01:42:56] Art Bell:  
 Yeah, it might be. East of the Rockies, you got to bite in somewhere. East of the Rockies, you're on the air with Robert O. Dean. Hello.
