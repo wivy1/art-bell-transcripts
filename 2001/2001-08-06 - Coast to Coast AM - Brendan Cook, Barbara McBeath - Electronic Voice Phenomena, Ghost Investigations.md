@@ -1201,14 +1201,17 @@ Yeah, the ghost voice is the one saying, "Uh-uh, Big Barry."
 [01:25:40] Art Bell:  
 All right, let's take a listen.
 
-[01:25:41] EVP recording:  
+[01:25:41] Barry (recording):  
 Little bear, no, Big bear.
 
 [01:25:53] Art Bell:  
 I want to hear the first part again. One more time.
 
+[01:25:55] Barry (recording):  
+Little bear, no, Big bear.
+
 [01:25:55] EVP recording:  
-Little bear, no, Big bear. Big bear.
+Big bear.
 
 [01:26:01] Art Bell:  
 Ooh, that is really weird. The laugh is the laugh from a ghost.
@@ -1363,14 +1366,20 @@ Liked it.
 [01:33:48] Art Bell:  
 Okay, let's see what we have.
 
+[01:33:51] Barry (recording):  
+What do you think of that?
+
 [01:33:51] EVP recording:  
-What do you think of that? Yeah. One thing. That's good. That's really good. Blind it. Blind it.
+Yeah. One thing. That's good. That's really good. Blind it. Blind it.
 
 [01:34:03] Art Bell:  
 Blind it. Liked it. That was very clear. That was very. That was too clear. The clear ones really tend to get me. And it was. Again, it had that. That kind of sound to it. It is that otherworldly, other side sound to it. Let me see if I can do that one more time. Here it is.
 
+[01:34:23] Barry (recording):  
+What do you think of that?
+
 [01:34:23] EVP recording:  
-What do you think of that? Yeah. One thing. That's good. That's really good. Blind it, blind it, blind it.
+Yeah. One thing. That's good. That's really good. Blind it, blind it, blind it.
 
 [01:34:37] Art Bell:  
 Yeah, very, a very strange, otherworldly sound to it. Are you all absolutely sure that there is no shenanigans here, there is no mistake here? It's not one of your voices. It's absolutely out of the blue, so to speak.
@@ -1447,8 +1456,11 @@ Now it's kind of interesting because Barry was wearing his GIS shirt that night,
 [01:38:44] Art Bell:  
 All right, here we go.
 
+[01:38:52] Barry (recording):  
+No body down there.
+
 [01:38:52] EVP recording:  
-No body down there. Talk to the dead. Talk to the dead. Talk to the dead.
+Talk to the dead. Talk to the dead. Talk to the dead.
 
 [01:38:55] Art Bell:  
 Oh brother. One more time, talk to the dead.
@@ -1459,8 +1471,11 @@ No body down to the dead. Talk to the dead. Talk to the dead,
 [01:39:13] Art Bell:  
 Huh? That's just great, absolutely great.
 
+[01:39:19] Barry (recording):  
+There's no body down there.
+
 [01:39:19] EVP recording:  
-There's no body down there. Talk to the dead. Talk to the dead. Talk to the dead.
+Talk to the dead. Talk to the dead. Talk to the dead.
 
 [01:39:26] Art Bell:  
 From the high desert, on this side for now. I'm Art Bell, and this is Coast to Coast AM.
