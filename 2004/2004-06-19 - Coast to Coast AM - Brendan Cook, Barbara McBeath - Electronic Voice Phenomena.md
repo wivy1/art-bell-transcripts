@@ -1628,13 +1628,13 @@ All right. Well, in this one, you're going to hear the man that had asked us up 
 [02:01:55] Art Bell:  
 All right, here it comes.
 
-[02:01:57] EVP recording:  
+[02:01:57] Business manager (recording):  
 Well, you don't really need me to stay, though, do you? Or do you want me to stay?
 
 [02:02:10] Art Bell:  
 Well, that's really interesting. The child appears to say, "Please stay here." Listen, listen very carefully.
 
-[02:02:18] EVP recording:  
+[02:02:18] Business manager (recording):  
 Well, you don't really need me to stay, though, do you? Or do you want me to stay?
 
 [02:02:30] Art Bell:  
