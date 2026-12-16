@@ -1206,49 +1206,49 @@ Yes, sir. That's it.
 [01:01:56] Art Bell:  
 All right. Thank you very much. Wow. Got to get down here. Of bin Laden. That's a. That's incredible. Assuming. He's captured. That's. Really something to consider. We have we actually have politically considered televising executions in the past, and they've always ruled against it. However, this caller could be onto something. Bin Laden is generally accepted to be the person in power, except by a few, who was responsible for everything that happened when those airplanes were pointed. And so, all of America could, in a sense, be, I think, fairly judged to have a particular interest in seeing that execution. That might be the first televised execution in all history. East of the Rockies, you're on the air. Hi.
 
-[01:03:03] Caller 18 (Wolf):  
+[01:03:03] Caller 18 (Reverend Wolf):  
 Hi, Art Bell.
 
 [01:03:04] Art Bell:  
 Yes, indeed. What is your first name?
 
-[01:03:06] Caller 18 (Wolf):  
+[01:03:06] Caller 18 (Reverend Wolf):  
 This is Reverend Wolf from Springfield, Missouri.
 
 [01:03:09] Art Bell:  
 Reverend. Okay. Reverend, I normally would not expect a reverend to call a prediction show.
 
-[01:03:17] Caller 18 (Wolf):  
+[01:03:17] Caller 18 (Reverend Wolf):  
 Oh well, I'm a Wiccan.
 
 [01:03:19] Art Bell:  
 Yep, you're a Wiccan. A Wiccan reverend. All right. Well, that answers why then.
 
-[01:03:24] Caller 18 (Wolf):  
+[01:03:24] Caller 18 (Reverend Wolf):  
 Actually, I want to say that I've been listening to you since I was a kid, and you're one of the reasons I'm as weird as I am.
 
 [01:03:31] Art Bell:  
 Huh.
 
-[01:03:32] Caller 18 (Wolf):  
+[01:03:32] Caller 18 (Reverend Wolf):  
 So my prediction is, I don't. I've been channeling since I was a kid.
 
 [01:03:39] Art Bell:  
 Now wait a minute. If you've been listening to me since you were a kid, you know that I'm not big on channeling.
 
-[01:03:45] Caller 18 (Wolf):  
+[01:03:45] Caller 18 (Reverend Wolf):  
 Well, it's kind of like channeling, I guess. I get like this. It comes to me like a radio broadcast.
 
 [01:03:52] Art Bell:  
 Really?
 
-[01:03:52] Caller 18 (Wolf):  
+[01:03:52] Caller 18 (Reverend Wolf):  
 Yeah. And usually I pay attention to it. Sometimes I'm right, sometimes I'm not. But this is a pretty, pretty strong one.
 
 [01:03:59] Art Bell:  
 Look, all right. Can you stand by during the break here?
 
-[01:04:04] Caller 18 (Wolf):  
+[01:04:04] Caller 18 (Reverend Wolf):  
 Forever.
 
 [01:04:04] Art Bell:  
@@ -1260,49 +1260,49 @@ Sign up for Streamlink at `www.coasttocoastam.com`, and you can hear tonight's s
 [01:06:33] Art Bell:  
 Rocking the nighttime with predictions for 2004. Now that's something we do once a year, and we do it every single year, and then lock them all the way in the Bell Family vaults, bringing them out to embarrass you next year. Only this year, I'm thinking you're going to do great things. That's right, great things this year because you thought really hard about it, right? I believe we were chatting with a somewhat twisted Wiccan priest of some sort who claimed that I twisted him. Isn't that right?
 
-[01:07:12] Caller 18 (Wolf):  
+[01:07:12] Caller 18 (Reverend Wolf):  
 Yeah, you twisted me.
 
 [01:07:13] Art Bell:  
 I twisted you. All right, so you no doubt have a twisted prediction for me.
 
-[01:07:19] Caller 18 (Wolf):  
+[01:07:19] Caller 18 (Reverend Wolf):  
 Oh, I tried to come up with a good prediction, but the one that's getting trying to get my attention the most is this: I have a massive natural explosion of nuclear proportion at a place called Wolf's Head. Nuclear. I kind of get the feeling it's near the Bering Strait, but I don't know where that is.
 
 [01:07:42] Art Bell:  
 It's huge. Do you actually? Are you pretty certain it's nuclear?
 
-[01:07:47] Caller 18 (Wolf):  
+[01:07:47] Caller 18 (Reverend Wolf):  
 It's a nuclear proportion. You remember a long, long time ago when they had that meteor crash in Siberia and it flattened trees for hundreds of miles.
 
 [01:07:56] Art Bell:  
 Totally. So you're saying it could be something like that.
 
-[01:07:59] Caller 18 (Wolf):  
+[01:07:59] Caller 18 (Reverend Wolf):  
 It's something like that. It's a it's. I don't know if it's a like a Mount St. Helens or a meteor or maybe a nuclear explosion actually, but it's a huge explosion.
 
 [01:08:10] Art Bell:  
 Got it.
 
-[01:08:11] Caller 18 (Wolf):  
+[01:08:11] Caller 18 (Reverend Wolf):  
 It's at a place called Wolf's Head.
 
 [01:08:13] Art Bell:  
 Wow. Now, out of curiosity, how did this come to you?
 
-[01:08:19] Caller 18 (Wolf):  
+[01:08:19] Caller 18 (Reverend Wolf):  
 You don't like channelers, right? I have this entity that I've been talking to for about ten years, and he goes, "Well, I named him Charlie."
 
 [01:08:31] Art Bell:  
 And Charlie said it was going to happen.
 
-[01:08:33] Caller 18 (Wolf):  
+[01:08:33] Caller 18 (Reverend Wolf):  
 Yep, Charlie got my he gets my attention. He says, "Hey, listen, I got to tell you something." I go, "Okay, what?" And he tells me, "I predicted the Kobe earthquake when it happened years ago, and I've done a couple other predictions that have come true. Some of them do, some of them don't."
 
 [01:08:50] Art Bell:  
 All right, Wolfhead is duly noted. It is prediction number seventeen.
 
-[01:08:54] Caller 18 (Wolf):  
+[01:08:54] Caller 18 (Reverend Wolf):  
 Thank you very much.
 
 [01:08:55] Art Bell:  
