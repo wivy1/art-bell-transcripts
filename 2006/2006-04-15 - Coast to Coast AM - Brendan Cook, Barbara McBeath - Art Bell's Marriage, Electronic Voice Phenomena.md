@@ -2673,13 +2673,10 @@ Right. No, I just wanted to know if maybe I could pick it up better, or it's pro
 [02:24:49] Art Bell:  
 Recorded over. You would have to imagine because it's been recorded so many times that it is exactly that. You guys would agree, I'm sure, right?
 
-[02:24:57] Unknown Speaker 19:  
-Oh yes,
-
 [02:24:57] Brendan Cook:  
-Yes, definitely.
+Oh yes, yes, definitely.
 
-[02:24:58] Unknown Speaker 19:  
+[02:24:58] Barbara McBeath:  
 Because it can bleed through.
 
 [02:25:00] Art Bell:  
@@ -2730,7 +2727,7 @@ That's correct.
 [02:27:29] Art Bell:  
 Okay, folks. Again, it's been an honor to have you on the program. I really buy into all this, and you have a good night.
 
-[02:27:36] Unknown Speaker 20:  
+[02:27:36] Unknown Speaker 19:  
 Thank you. Thank you.
 
 [02:27:37] Art Bell:  
