@@ -362,7 +362,13 @@ And you have an ant walking on this crumpled sheet,
 Right.
 
 [00:43:22] Michio Kaku:  
-And the ant would say, "My God, there's a force tugging at me. I can't walk in a straight line. You know, it's up and down and up and down and up and down. Up and down, up and down, because it's a crumpled sheet of paper. Now we laugh because we look down from the third dimension. Looking down from the third dimension, we see that well, it's just the paper. It's crumpled. That's the reason why the ant can't move in a straight line. But the ant has two-dimensional eyes. The ant doesn't know that. The ant just knows there's a force tugging at it left and tugging at it on right. Okay, and that's where gravity comes in because gravity itself is an illusion in some sense. It's not a force that that Newton thought acted invisibly between the Earth and the Sun. What keeps the Sun moving around the Earth is the fact that the Sun warps the space around it. Okay, now in science museums, they sometimes have a funnel, a large funnel that's about like four feet across, and they throw a marble along the side of the funnel, and the marble orbits around the center of the funnel. Right. It orbits.
+And the ant would say, "My God, there's a force tugging at me. I can't walk in a straight line. You know, it's..."
+
+[00:43:29] Art Bell:  
+Up and down and up and down and up and down.
+
+[00:43:31] Michio Kaku:  
+Up and down, up and down, because it's a crumpled sheet of paper. Now we laugh because we look down from the third dimension. Looking down from the third dimension, we see that well, it's just the paper. It's crumpled. That's the reason why the ant can't move in a straight line. But the ant has two-dimensional eyes. The ant doesn't know that. The ant just knows there's a force tugging at it left and tugging at it on right. Okay, and that's where gravity comes in because gravity itself is an illusion in some sense. It's not a force that that Newton thought acted invisibly between the Earth and the Sun. What keeps the Sun moving around the Earth is the fact that the Sun warps the space around it. Okay, now in science museums, they sometimes have a funnel, a large funnel that's about like four feet across, and they throw a marble along the side of the funnel, and the marble orbits around the center of the funnel. Right. It orbits.
 
 [00:44:29] Art Bell:  
 Right.
