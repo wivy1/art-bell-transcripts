@@ -1233,7 +1233,7 @@ Yeah.
 Okay, Neal. You know the one thing I didn't ask you throughout all this: where does or does God fit into what you believe?
 
 [02:40:23] Neal Adams:  
-Well, I don't think that God changes in a universe that's created. I mean, if you say that the universe always existed, it kind of questions whether or not you're actually fitting God into there at all. If the universe is created, then certainly has a better place in it than it always existed. So,
+Well, I don't think that God changes in a universe that's created. I mean, if you say that the universe always existed, it kind of questions whether or not you're actually fitting God into there at all. If the universe is created, then it certainly has a better place in it than it always existed. So,
 
 [02:40:45] Art Bell:  
 All right, buddy, that's it. We are totally out of time. I had to get that one in, though. Thank you very much, Neal. Take care.
