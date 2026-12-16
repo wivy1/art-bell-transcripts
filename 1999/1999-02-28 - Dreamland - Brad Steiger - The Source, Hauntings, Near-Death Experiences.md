@@ -18,73 +18,73 @@ Hi, Art. This week, Interior Secretary Bruce Babbitt spoke before a federal task
 
 Like the multi-legged frogs and those other anomalies, another mysterious deformity among wildlife is occurring in Anchorage, Alaska. For the past two years, there has been a dramatic increase in the number of black-capped chickadees suffering grossly deformed beaks, and the problem is spreading to other bird species. While most Alaska songbirds head south for the winter, chickadees survive the cold by eating a lot in the day and storing a thick, fatty layer that helps keep them warm at night. Their average lifespan is about two years. So whatever happened to produce the grossly deformed beaks in adult chickadees might have showed up in the environment two years ago. The scientist in charge of researching this bird mystery is Colleen Handel, research wildlife biologist at the U.S. Geological Survey's Alaska Biological Science Center in Anchorage. She talked to me this week about how she first learned of the chickadee abnormalities. Colleen Handel.
 
-[00:07:57] Colleen Handel:  
+[00:07:57] Colleen Handel (recording):  
 One year ago, in January of 1998, I had a report from a colleague of mine of a chickadee with a deformed bill. In fact, she had had three birds with various types of deformities at her feeder here in Anchorage, and was kind of puzzled by this. I went out and looked at the birds that I saw and they were indeed kind of strange and did a little research and found that...
 
-[00:08:27] Linda Moulton Howe:  
+[00:08:27] Linda Moulton Howe (recording):  
 Can you describe what you're looking at in terms of the anomaly?
 
-[00:08:31] Colleen Handel:  
+[00:08:31] Colleen Handel (recording):  
 Yes, well, sometimes the anomalies can be quite varied, as I found out after looking at several different birds and getting reports from a number of different people, but the original birds that I looked at all had the upper mandible, the upper portion of the bill, was greatly elongated. The longest was about two and a half inches long and sharply decurved, and the lower mandible was also elongated, but not curved, and the bills were crossed.
 
-[00:09:07] Linda Moulton Howe:  
+[00:09:07] Linda Moulton Howe (recording):  
 A question about these crossed beaks: Can the birds continue to survive and eat with these huge crossed beaks?
 
-[00:09:16] Colleen Handel:  
+[00:09:16] Colleen Handel (recording):  
 Well, the birds do have difficulty feeding. I think many of them are alive only because people have bird feeders.
 
-[00:09:26] Linda Moulton Howe:  
+[00:09:26] Linda Moulton Howe (recording):  
 How many birds in 1999, extending or including the chickadees and extending out to these other birds, would you say have been involved so far?
 
-[00:09:36] Colleen Handel:  
+[00:09:36] Colleen Handel (recording):  
 Well, the ones that have been reported to me, let's see, as of before last weekend, I had 45 black-capped and one downy woodpecker, and since this weekend I haven't even been able to call every one back. I've been inundated with phone messages and email messages in response to the article in the Daily News, and I estimate I've received an additional 30 reports, maybe more, of black-capped chickadees, mostly from this winter. We're getting up to about a hundred birds right now
 
-[00:10:26] Linda Moulton Howe:  
+[00:10:26] Linda Moulton Howe (recording):  
 In terms of count, right? And that to me is an alarmingly high number. It's you know what one would consider an epidemiological cluster of concern for sure. Now, how widespread is this in February of 1999, geographically, is it beyond Anchorage anywhere?
 
-[00:10:34] Colleen Handel:  
+[00:10:34] Colleen Handel (recording):  
 Well, again, the reports that I've received so far have been as far north as Talkeetna, which is about 85 miles north of Anchorage, to the northeast to Sutton, which is approximately 60 miles away from Anchorage, and down to the Kenai Peninsula south of Anchorage, which is approximately well within again 85 miles south of Anchorage. I've had two reports from there, and then there's an interesting outlier cluster in King Salmon, which is a couple hundred miles away from Anchorage, and the early that was actually our earliest report, which was in 1991, and we had again reports from there in '96 and the winter of '97-'98. So again, there's always a possibility that there could be multiple causes behind what we're seeing. They may or may not be related in terms of all of the sightings, but at least looking for one common explanation for to explain the majority of the sightings. And it could be again dietary deficiencies, disease, parasites, contaminants, or probably least likely would be some genetic inherited abnormality.
 
-[00:11:52] Linda Moulton Howe:  
+[00:11:52] Linda Moulton Howe (recording):  
 And what about the possibility that increased UV radiation from the thinning ozone could have an effect on birds, just as it appears that there may be a connection to the disappearing and deformed amphibians?
 
-[00:12:08] Colleen Handel:  
+[00:12:08] Colleen Handel (recording):  
 That is another possibility. You know, when we start looking at broader areas, we start looking for broader explanations, and I start to think about airborne contaminants or possibly UV radiation. A question that immediately springs to mind would be why black-capped chickadees and no other species. In the last few days, I've received some reports of other species with deformed bills in the area: red-breasted nuthatches, black-billed magpies, Steller's jays, and I'd had one report of a downy woodpecker.
 
-[00:12:47] Linda Moulton Howe:  
+[00:12:47] Linda Moulton Howe (recording):  
 Is there anything in terms of the environment in Alaska in the last two years that might be attributed to the bird feeding areas and what they could be ingesting?
 
-[00:12:59] Colleen Handel:  
+[00:12:59] Colleen Handel (recording):  
 Well, it's a little puzzling. A lot of the sightings have been congregated in the south portion of Anchorage, where there has been a heavy infestation of spruce beetle. Now, spruce beetle is a small insect that attacks large, mature white spruce, predominantly. And there's been an epidemic in this entire south central region of Alaska.
 
-[00:13:29] Linda Moulton Howe:  
+[00:13:29] Linda Moulton Howe (recording):  
 Has that been related to global warming?
 
-[00:13:32] Colleen Handel:  
+[00:13:32] Colleen Handel (recording):  
 There is a hypothesis that that is too, because the insects do their life cycle is shortened during hot, drier summers, which we have had lately. And whether or not the weather patterns that we've been seeing lately are related to global warming is, of course, debated hotly. But it is there is definitely some tree core evidence that there has been a global warming trend in the Arctic, and that this could definitely be related to that.
 
-[00:14:12] Linda Moulton Howe:  
+[00:14:12] Linda Moulton Howe (recording):  
 Right. There's been a lot of other things: permafrost melting and the beetle infestation. And how might a beetle cause these longer crossbeaks in the chickadee?
 
-[00:14:18] Colleen Handel:  
+[00:14:18] Colleen Handel (recording):  
 Well, I'm not saying there's a direct connection. There's a possible connection with spraying for control of the insect. There are some chemicals that can be used, including some organochlorines such as lindane, and there's a possibility that such organochlorines could cause this deformity. However, deformities are also occurring in birds 85 miles away from Anchorage where there's, to my knowledge, no real concentration of spraying for this insect. So, again, you know it may fit for the Anchorage area as a likely or a possible explanation, but it doesn't explain very well what's occurring in outlying areas. In conjunction with the tissue analyses that we're doing, we are also looking at. There are maps available of, for example, military sites or other sites that are known to have been contaminated by various chemicals. And so we will be looking at overlaying that map with the map that I'm constructing right now of all the sightings of the birds.
 
-[00:15:27] Linda Moulton Howe:  
+[00:15:27] Linda Moulton Howe (recording):  
 How long do you think it will be before you can at least start eliminating some possibilities and narrowing down to what might be the problem?
 
-[00:15:40] Colleen Handel:  
+[00:15:40] Colleen Handel (recording):  
 Well, the first thing that we're screening for is disease. I've gotten some results back from the first series of birds that I sent in, and have found no significant results in blood chemistry, which is an indicator of fighting of an infectious disease.
 
-[00:15:57] Linda Moulton Howe:  
+[00:15:57] Linda Moulton Howe (recording):  
 So that sort of eliminates disease in that- in those birds.
 
-[00:16:00] Colleen Handel:  
+[00:16:00] Colleen Handel (recording):  
 Right, and I'm hoping that our tests will show us that we have some inkling as to what's going on. But right now it's
 
-[00:16:09] Linda Moulton Howe:  
+[00:16:09] Linda Moulton Howe (recording):  
 A complete mystery.
 
-[00:16:10] Colleen Handel:  
+[00:16:10] Colleen Handel (recording):  
 Right now it's complete mystery. All of these hypotheses are being considered with equal weight. I mean, we will not rule out anything until we have evidence to do so.
 
 [00:16:22] Linda Moulton Howe:  
