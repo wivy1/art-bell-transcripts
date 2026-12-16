@@ -86,7 +86,7 @@ Actually, let's assume they're fifty light years out. That means at 50 light yea
 That's correct.
 
 [00:10:34] Art Bell:  
-All right. So if they wanted to answer us, their signal back us, assuming they could generate one, would not it arrive for another fifty years?
+All right. So if they wanted to answer us, their signal back to us, assuming they could generate one, would not yet arrive for another 50 years?
 
 [00:10:43] Seth Shostak:  
 Also correct. Now take the case where they're only twenty five light years away. After all, there are stars that close. Sure. Okay. So they picked us up twenty five years ago, and they sent a message back, say, and we could be picking that up today. In fact, I think that was more or less the premise in Contact.
