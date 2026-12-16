@@ -797,7 +797,7 @@ Well, yes and no. I mean, the Earth has ways. If we shut off all the carbon diox
 Mother Earth, I've frequently said, doesn't get angry; she gets even. And is it possible that at some point the Earth could simply decide that we human beings are excess toxins that need to be wiped away?
 
 [01:32:45] Peter Ward:  
-Well, I wouldn't go that far. But my favorite quote comes from the guy who really thought up the conveyor belt situation, Wally Broecker, which your movie and the movie script itself really came from. And Wally Broecker said the Earth's climate is like a wild beast, and we're poking it with sharp sticks.
+Well, I wouldn't go that far. But my favorite quote comes from the guy who really thought up the conveyor belt situation, Wally Broecker, which your movie and the movie script itself really came from. And Wally Broecker said "The Earth's climate is like a wild beast, and we're poking it with sharp sticks."
 
 [01:33:06] Art Bell:  
 Right.
@@ -1010,7 +1010,7 @@ All right, Professor. Professor Peter Ward is my guest. I'm sure we've generated
 Thank you, Art.
 
 [02:02:16] Art Bell:  
-Wayne in Exeter, California, asks: You know, I wonder if the melting of the ice could possibly change the dynamics of the crust due to the weight redistribution and cause some sort of shift or even orbit change.
+Wayne in Exeter, California, asks: "You know, I wonder if the melting of the ice could possibly change the dynamics of the crust due to the weight redistribution and cause some sort of shift or even orbit change?"
 
 [02:02:33] Peter Ward:  
 Great, great question. I suspect not, because again, so much of the ice in the north is not on crust at all; it's floating. As you know, there's certainly a lot of ice on Greenland, but most of that ice is just floating sea ice sitting out there.
