@@ -1459,10 +1459,10 @@ Not bad.
 But that's all I have to go on because I haven't attracted very many clients who have abduction experiences. I'm, you know, there's so much about that I don't understand.
 
 [01:30:09] Art Bell:  
-I appreciate the fact that you had any answer at all. So that's really neat. I would kind of guess that, and that's all I'd be doing is that you somehow did that in her mind, or that's the way her mind managed to deal with the situation once you got her to it. I don't know.
+I appreciate the fact that you had any answer at all. So that's really neat. I would kind of guess that, and that's all I'd be doing is that you somehow did that in her mind, or that's the way her mind managed to deal with the situation once you got her to it. I don't know. Well, there's not answers for everything in the world.
 
 [01:30:31] Gregory Paxson:  
-Well, there's not answers for everything in the world. I have at least two people there, and in both cases, I didn't say what I was doing.
+I have at least two people there, and in both cases, I didn't say what I was doing.
 
 [01:30:38] Art Bell:  
 Uh huh.
