@@ -187,7 +187,7 @@ Well, what
 What is going to happen?
 
 [00:28:50] Arvol Looking Horse:  
-My first statement, 1996, the World Peace and Prayer Day, I stated that we are at the crossroads. Either we're faced with chaos, disasters, sickness, and tears from our relatives' eyes, or on the other hand, we're going to see people uniting spiritually and respecting each other's ways and cultures. So bring, give that responsibility back to the people, because as people of prayer, we are the key to the next millennium. We are who we are as caretakers of Mother Earth. That's what the that's what I believe in, and that's what this World Peace and Prayer Day is all about.
+My first statement, 1996, the World Peace and Prayer Day, I stated that "we are at the crossroads. Either we're faced with chaos, disasters, sickness, and tears from our relatives' eyes, or on the other hand, we're going to see people uniting spiritually and respecting each other's ways and cultures." So bring, give that responsibility back to the people, because as people of prayer, we are the key to the next millennium. We are who we are as caretakers of Mother Earth. That's what the that's what I believe in, and that's what this World Peace and Prayer Day is all about.
 
 [00:29:56] Art Bell:  
 There are many things happening on the earth now that I see that I am very, very worried about, and many people are worried about. Many changes going on. Our weather seems to be changing. Our environment seems to be changing. In Alaska, where the ground should be frozen, it is melting. In the Antarctic, where the ground should be frozen, big pieces of ice are falling off into the ocean. Our oceans are being poisoned by pollution, which we are dumping into them. Fish are getting sick. Humans are getting sick. There is great trouble going on with Mother Earth right now. So, are we already now in these changes? Is that what we're seeing now?
@@ -367,7 +367,7 @@ Oh no, it's sometimes gets too crazy.
 Yeah, too crazy. I agree with you. I like to stay home too, and I do a lot of travel. We were talking about a dark cloud, and we were talking about what is coming on our earth, maybe soon if things don't change. It's very hard, you know, to ask anybody for times when these things might happen. But how much time, Chief, do you believe that we have before very serious things begin to happen?
 
 [00:43:02] Arvol Looking Horse:  
-Well, first of all, I want to say that like to thank the radio station too for allowing to be here. And we don't go by time. We go by the ceremonies, and we have our own way with our like these prophecies, and it's going to. We don't like we don't say this year or that time or no or I guess what I'm saying is like no they said in the seventh generation and our prophecy was told that the young people that we would we as the sixth generation we would help the seventh generation which are which is our children from the seventh generation starts 1990 and we would help them make become more stronger in their belief and culture and tradition. So they would we would help them stand up and understand what. So it could be no like just speaking with many other cultures and nations. They were they're saying there's gonna be some great changes that is going to happen. But year 2015 or anyway for us it's know that there's going to be some great changes that is coming, but
+Well, first of all, I want to say that I'd like to thank the radio station too for allowing us to be here. And we don't go by time. We go by the ceremonies, and we have our own way with our like these prophecies, and it's going to. We don't like we don't say this year or that time or no or I guess what I'm saying is like no they said in the seventh generation and our prophecy was told that the young people that we would we as the sixth generation we would help the seventh generation which are which is our children from the seventh generation starts 1990 and we would help them make become more stronger in their belief and culture and tradition. So they would we would help them stand up and understand what. So it could be no like just speaking with many other cultures and nations. They were they're saying there's gonna be some great changes that is going to happen. But year 2015 or anyway for us it's know that there's going to be some great changes that is coming, but
 
 [00:45:05] Art Bell:  
 So you don't measure time the way we do.
@@ -397,7 +397,7 @@ And I know what's going on. That I do a lot of work with other nations, and but 
 When you say your ways were outlawed, what do you mean?
 
 [00:49:39] Arvol Looking Horse:  
-That means we cannot do ceremonies. Our ceremonies are outlawed, and we could not practice our way of life.
+That means we could not do ceremonies. Our ceremonies were outlawed, and we could not practice our way of life.
 
 [00:49:49] Art Bell:  
 Now I don't understand because the whole idea of reservations, good or bad, probably bad, was that your nation would be able to do, have autonomy, and do what it wanted to do within that reservation, within that area. I don't want to have the argument now about whether reservations were good or bad, but wasn't that the whole idea?
@@ -628,7 +628,7 @@ This is not like us over here, and Art knows I'm telling the truth.
 Okay, Kathy.
 
 [01:06:58] Arvol Looking Horse:  
-That's right. Because I was right east of Chicago about two days ago, and there was the rain. The rain was heavy. That is raining so heavy, and it was we had lightning and thundering.
+That's right. Because I was right east of Chicago about two days ago, and there was the rain. The rain was heavy. It was raining so heavy, and it was- we had lightning and thundering.
 
 [01:07:12] Art Bell:  
 Yes.
@@ -1018,10 +1018,10 @@ W W
 W.
 
 [01:39:38] Arvol Looking Horse:  
-W. `WorldPeaceDay.com/1999`
+W. `worldpeaceday.com/1999`
 
 [01:39:47] Art Bell:  
-That's my webmaster. I hope is listening right now, or we may already have a link. But it's `www.WorldPeaceDay-`
+That's my webmaster. I hope is listening right now, or we may already have a link. But it's `www.worldpeaceday-`
 
 [01:39:53] Arvol Looking Horse:  
 Yeah. Dot com slash 1999.
@@ -1156,7 +1156,7 @@ Aho.
 I'm of Cherokee descent. I guess to coin Art's phrase, I'm another one of the lost children. I never had the opportunity to grow up with full knowledge of my own culture. I'm married to Anishinaabe from Minnesota, and we both are kind of in the same boat here. What I wanted to ask you was, I've been a I have been a spiritual seeker ever since I was very very young, about maybe three or four years old, and I do remember that far back. And I was definitely even searching then. It seems that whenever I have needed an answer, I have gotten that answer in one form or another. Sometimes I was made to wait for weeks, days, even years, and then all of a sudden the answers would come to me. My problem here is that in the past few years, I feel like I've come to a stalemate. And I a few years ago, about well, more than a few, about ten years ago, I started just getting this real urge, this real tug to go to a certain geographical location, and I've never been able to get there. And I'm wondering if maybe the two things might have to do with each other. And why in the world would one come to such a spiritual dead end for three or four years and never and not be able to go any farther? And I'm wondering, does this might this have something to do with the times also?
 
 [01:50:06] Arvol Looking Horse:  
-So yeah, just for us, it's always ongoing. It's always and we have that belief where you know it doesn't. Yeah, we as individuals we have ups and downs, but the ceremonies are always constant, and the teachings is always there. So that in that way, we know that we that these sacred ceremonies and sacred sites and it's for us, and we hold a lot of respect to that. This sacred pipe.
+So yeah, just for us, it's always ongoing. It's always every day. And we have that belief where you know it doesn't. Yeah, we as individuals we have ups and downs, but the ceremonies are always constant, and the teachings is always there. So that in that way, we know that we that these sacred ceremonies and sacred sites and it's for us, and we hold a lot of respect to that. This sacred pipe.
 
 [01:51:01] Art Bell:  
 So I guess, in a way, he's saying to you that if you are drawn to a special place, a geographic place, you should go.
@@ -1561,7 +1561,7 @@ Okay, I don't know if you saw it the other day, but they had here in the paper h
 Well, I had heard yeah, I had heard $50 billion.
 
 [02:16:57] Caller 19 (Michael):  
-Now in the paper, seventy.
+No, I had it in the paper, seventy.
 
 [02:16:58] Art Bell:  
 Oh, seventy. Well, they've upped the figure a little bit. CNN is running a survey that says 47% of the American people plan to go to the money, the bank, and draw out money for Y2K.
