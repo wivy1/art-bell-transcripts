@@ -704,13 +704,13 @@ No, I agree with that. Okay, we're we're pushing words here, but what I'm talkin
 Well, no way. Let me. All right, let's pursue that.
 
 [01:17:20] Art Bell:  
-Well, if we
+Well, if we do that.
 
 [01:17:20] Richard C. Hoagland:  
-Do, wait a minute, Richard,
+Wait a minute.
 
 [01:17:22] Art Bell:  
-Hold on. If we have a problem with that, then we should have a problem with Roswell and with other strong hints of extraterrestrial visitation.
+Richard, hold on. If we have a problem with that, then we should have a problem with Roswell and with other strong hints of extraterrestrial visitation.
 
 [01:17:30] Edgar Mitchell:  
 Oh, I think we do. I think we do. I don't think that all of these are foregone conclusions. I have said over and over and over again in the public domain. We don't have smoking gun evidence that Roswell or any other visitation is absolutely real. We we haven't put all of that to bed yet. I think the probability, the statistics are getting very very high. In my opinion, that yes, these are real physical events, and they have been dramatically covered up.
