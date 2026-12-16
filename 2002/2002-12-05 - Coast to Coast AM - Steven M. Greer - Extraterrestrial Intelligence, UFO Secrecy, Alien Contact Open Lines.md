@@ -1752,10 +1752,10 @@ That's what I said.
 Yeah. Right. Well, I mean, you swear on all that you believe and know, and your mama that all this is true, right?
 
 [02:05:54] Caller 15:  
-Oh, absolutely, absolutely. You and you are, like I said, the only one I have ever told this to because it sounds like I'm Looney Tunes. Not it happened like I said and it was only in over in that one house and it happened twice, and I was scared. All right.
+Oh, absolutely, absolutely. You and you are, like I said, the only one I have ever told this to because it sounds like I'm Looney Tunes. Not it happened like I said and it was only in over in that one house and it happened twice, and I was scared.
 
 [02:06:13] Art Bell:  
-Well you're not Looney Tunes and I appreciate your call. I've got to go.
+All right. Well you're not Looney Tunes and I appreciate your call. I've got to go.
 
 [02:06:16] Caller 15:  
 Okay, thank.
@@ -2081,8 +2081,11 @@ Your window air.
 [02:22:42] Caller 18:  
 That picture came out, but that's all.
 
-[02:22:45] Art Bell:  
-Not the UFO at all. Right, just your air conditioner.
+[02:22:45] Caller 18:  
+Not the UFO at all.
+
+[02:22:47] Art Bell:  
+Right, just your air conditioner.
 
 [02:22:48] Caller 18:  
 So I called to my neighbor across the street. I said, "Look at the UFO! You look at the UFO!"
