@@ -1128,7 +1128,7 @@ We'd kind of already discussed it a little bit.
 Do you have any idea, the two of you, when this might occur?
 
 [01:37:05] Caller 12 (Dan):  
-No, but I think the next thing is we've got to figure out something just about as oddball and unusual for where and how to get married. But I figured since we met by, you know, because of you and your show, I figured you know this would be kind of a creative way to ask her she'd marry me, and I kind of told her that you know about you know I'd like to ask her the question sometime. I've never actually popped the question, and you know, never directly just asked her. We've just kind of hinted around about it.
+No, but I think the next thing is we've got to figure out something just about as oddball and unusual for where and how to get married. But I figured since we met by, you know, because of you and your show, I figured you know this would be kind of a creative way to ask her if she'd marry me, and I kind of told her that you know about you know I'd like to ask her the question sometime. I've never actually popped the question, and you know, never directly just asked her. We've just kind of hinted around about it.
 
 [01:37:36] Art Bell:  
 It's kind of hard to ask that question anyway, or you wipe the sweat off your brow.
