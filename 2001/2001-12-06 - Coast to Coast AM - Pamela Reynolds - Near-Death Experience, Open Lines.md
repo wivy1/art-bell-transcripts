@@ -1082,7 +1082,7 @@ Exactly.
 Well, you and nevertheless, though, I mean, you're balancing the possibility of another month of life against the possibility of death on the operating table, and I'm sure you and your husband talked that one over.
 
 [00:56:00] Pamela Reynolds:  
-You know, really, we didn't spend a lot of time with that because with the surgical procedure, we felt like we had an opportunity to live out the entire lifetime, so we didn't really look at it as another month of life or death.
+You know, really, we didn't spend a lot of time with that because with the surgical procedure, we felt like we had an opportunity to live out the entire lifetime, so we didn't really look at it as another month of life or death on the table.
 
 [00:56:14] Art Bell:  
 No decision to make. You were just going to go for it, right?
