@@ -125,7 +125,7 @@ That's right. Yes, irrational.
 And then he used the other phrase, inevitable inflation. Yes. Because as chairman of the Fed, he understands exactly what's going on out here. That people were doing just as they were in '29. They were borrowing money to buy stocks, and this is not a very healthy sign. It's speculation that's fueled on debt, and certainly as chairman of the Fed, he understands that in order to combat this, he's going to have to raise interest rates. And in a climate like this, raising interest rates would be absolutely throwing gasoline on the fire. So I wouldn't want to be the chairman of the Fed tonight.
 
 [00:17:58] Art Bell:  
-Yeah. All right. Let's talk a little bit about Hong Kong now. The sixteen point two percent. Check me if I'm wrong, but that sixteen point two percent is the loss as of about a half hour ago.
+Yeah. All right. Let's talk a little bit about Hong Kong now. The 16.2%. Check me if I'm wrong, but that 16.2% is the loss as of about a half hour ago.
 
 [00:18:10] Andrew Gause:  
 Yeah, that's right. It was just about five minutes to one Eastern time, so I guess about an hour ago, more like it. Yeah, about half hour. Yeah.
