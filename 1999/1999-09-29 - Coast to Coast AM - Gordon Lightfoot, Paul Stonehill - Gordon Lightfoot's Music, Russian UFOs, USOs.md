@@ -1210,7 +1210,7 @@ First time caller. Yes, and I enjoy your show. Thank you. Very interesting. You 
 It's not, as I mentioned. It's in case of Tunguska phenomenon. I do think, in my opinion, that it was an extraterrestrial object. But generally, based on my research, maybe my interest in this whole research, I tend to believe that there is something at the bottom of the oceans that is trying to interact with us, or to at least to study us.
 
 [01:59:45] Art Bell:  
-Dear, what he said-the bottom of the oceans, sir. Now, would that be important to you, caller?
+Did you hear what he said? The bottom of the oceans, sir. Now, would that be important to you, caller?
 
 [01:59:53] Caller 1 (Paul):  
 Oh, to me? Yes. Yes.
