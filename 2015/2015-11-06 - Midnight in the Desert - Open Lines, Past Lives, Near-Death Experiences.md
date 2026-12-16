@@ -812,7 +812,7 @@ Oh, sure,
 Sure,
 
 [00:48:44] Caller 11:  
-But I just figured that the more I thought about, the more I thought. Well, what would get me around? And then I happened to be watching for about the third time. I was watching Seventy-Six Trombones. I was watching all these people on the train. They're salesmen, and they travel all over these places. They do it on a regular basis.
+But I just figured that the more I thought about it, the more I thought, "Well, what would get me around?" And then I happened to be watching for about the third time. I was watching Seventy-Six Trombones. I was watching all these people on the train. They're salesmen, and they travel all over these places. They do it on a regular basis.
 
 [00:49:07] Art Bell:  
 They do, yes.
