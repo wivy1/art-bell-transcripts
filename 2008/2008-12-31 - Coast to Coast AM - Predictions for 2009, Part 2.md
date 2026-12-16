@@ -142,7 +142,7 @@ Okay, we're going to spend nights together. We need to, you know, at least be on
 Oh, absolutely, Art, absolutely. You know, you definitely keep us awake out here when we have to go around in circles and do everything else that we're doing. But I've got a an idea that Obama is going to play a major part in bringing peace to the Middle East, and it's going to be through his unique association with the Islamic Mahdi, or Mahdi, guy with the blue turban.
 
 [00:12:08] Art Bell:  
-Okay, Obama brings boy. That'll be something.
+Okay, Obama brings... Boy, that'll be something.
 
 [00:12:12] Caller 3 (Avi):  
 Well, it will definitely be something, and it seems like everybody is thinking that this is the guy who can do anything. So, I want to put it on record.
