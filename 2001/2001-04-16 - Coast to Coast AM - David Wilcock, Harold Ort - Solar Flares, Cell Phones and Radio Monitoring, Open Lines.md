@@ -935,7 +935,7 @@ They were very easily monitored, though.
 Well, yeah. Well, that's why we like them.
 
 [01:02:01] Art Bell:  
-All right, Harold, hold on. We've got a lot of territory to cover. Harold Ort, editor of a popular communications magazine, is my guest, and we're going to talk radio this night.
+All right, Harold, hold on. We've got a lot of territory to cover. Harold Ort, editor of a Popular Communications magazine, is my guest, and we're going to talk radio this night.
 
 [01:02:56] Ross Mitchell:  
 Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
