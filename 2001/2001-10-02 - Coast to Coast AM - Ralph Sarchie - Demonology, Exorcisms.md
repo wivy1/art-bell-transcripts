@@ -1066,10 +1066,10 @@ Well, probably one of the most profound things that happened to me in an exorcis
 All right, your book. It's called Beware of the Night.
 
 [01:26:13] Ralph Sarchie:  
-Beware of the Night,
+Beware the Night, right?
 
 [01:26:13] Art Bell:  
-Right? Beware of the Night, and of course, as always, it's available. I think, folks, on `Amazon.com`. I presume it is, right?
+Beware the Night, and of course, as always, it's available. I think, folks, on `Amazon.com`. I presume it is, right?
 
 [01:26:20] Ralph Sarchie:  
 Yes.
