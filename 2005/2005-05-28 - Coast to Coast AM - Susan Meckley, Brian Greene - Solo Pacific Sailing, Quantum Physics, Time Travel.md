@@ -68,11 +68,8 @@ Hi.
 [00:24:31] Caller 1:  
 I called because I was amused and a little objecting to your suppose you know seemingly harping on the 72 years old because I'm 72, but no way in God's green earth, could I do what she's doing?
 
-[00:24:47] Art Bell:  
-And again,
-
 [00:24:47] Caller 1:  
-I don't know any guys who could either.
+And again, I don't know any guys who could either.
 
 [00:24:49] Art Bell:  
 I wouldn't do it. I'm almost sixty, a month away, and I wouldn't do that. Not a chance. I mean, have you ever been on the Pacific?
