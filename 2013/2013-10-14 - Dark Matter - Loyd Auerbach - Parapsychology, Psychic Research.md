@@ -166,7 +166,7 @@ My God, I've got a lot of questions for you.
 Okay, I have a lot of answers.
 
 [00:20:44] Art Bell:  
-I almost don't know where to start. Let me ask you this: Are you familiar with the consciousness experiment going on at Princeton? The eggs, you know, all the
+I almost don't know where to start. Let me ask you this: Are you familiar with the consciousness experiment going on at Princeton? The eggs, you know, all the other things?
 
 [00:20:58] Loyd Auerbach:  
 Oh, sure, yeah, Roger Nelson and that group. Yeah, absolutely.
