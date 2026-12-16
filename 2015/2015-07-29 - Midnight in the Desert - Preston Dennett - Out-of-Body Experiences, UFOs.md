@@ -475,7 +475,7 @@ It's telepathic. You do hear music and things like that, but when people are tal
 Okay, that says it all. Do you always hear them in your mind, or sort of just if you want to?
 
 [00:35:35] Preston Dennett:  
-Usually, I'm not always. No, I once popped out. This is something I wanted. I said I want to meet an enlightened master. You know, someone who's made it.
+Usually, I'm not always. No, I once popped out. This is something I want to do. I said I want to meet an enlightened master. You know, someone who's made it.
 
 [00:35:42] Art Bell:  
 Right.
@@ -715,7 +715,7 @@ Which is where the magic is. You know, that's where it happens. The crack betwee
 Boy, it's such a weird time, isn't it? Between when you're awake and when you're asleep, and I can tell when it's coming because I start having weird thoughts. Really, just off the wall, weird thoughts about weird things, and then I'm asleep.
 
 [00:50:19] Preston Dennett:  
-Right, I've tracked it very carefully. Something your reasoning goes right out the window.
+Right, I've tracked it very carefully. Suddenly your reasoning goes right out the window.
 
 [00:50:23] Art Bell:  
 Oh yes.
@@ -1108,7 +1108,7 @@ For Dark Matter News, I'm Leo Ashcraft. Debris found in the Western Indian Ocean
 Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only use Skype with a headset mic if on a computer and call MITD55. That's MITD55.
 
 [01:19:20] Art Bell:  
-Okay, it's time for the talk. I'm going to open the lines because Preston Dennett is so fascinating. I just know that some of you have questions, so here's the talk. The best way to reach us is Skype. It is the cleanest way, actually, if you can get a good Skype connection. For example, on a smartphone, doesn't matter whether you've got an iPhone or whatever kind of smartphone you have, Android doesn't matter. Put Skype on it, and then get yourself ready. And the way you get ready is to dial MITD51. If you're in North America, America or Canada, MITD51, Midnight in the Desert 51, and then it'll be in your list, and you can, even though I haven't, you pair it up with you as it were? You can hit that any time and call. It's that easy, really, is that easy? Especially on a smartphone, or of course a computer. And if you're on a computer, you need a headset. Now, if you're outside of North America, anywhere else in the world, worldwide, it's MITD55. MITD55. Then one more thing: we've got a public number, a telephone number you can call that and get on the air. But you've got to let it ring until it's answered. Please don't get discouraged. We're not screening calls. We'll just take them as we get them, but we won't put you on hold. So the public number you can call is area code 952-225-5278. Let me give that again. The public number is area code 952-225-5278. All that said, Preston, are you there?
+Okay, it's time for the talk. I'm going to open the lines because Preston Dennett is so fascinating. I just know that some of you have questions, so here's the talk. The best way to reach us is Skype. It is the cleanest way, actually, if you can get a good Skype connection. For example, on a smartphone, doesn't matter whether you've got an iPhone or whatever kind of smartphone you have, Android doesn't matter. Put Skype on it, and then get yourself ready. And the way you get ready is to dial MITD51. If you're in North America, America or Canada, MITD51, Midnight in the Desert 51, and then it'll be in your list, and you can, even though I haven't, you pair it up with you as it were? You can hit that any time and call. It's that easy. It really is that easy, especially on a smartphone, or of course a computer. And if you're on a computer, you need a headset. Now, if you're outside of North America, anywhere else in the world, worldwide, it's MITD55. MITD55. Then one more thing: we've got a public number, a telephone number you can call that and get on the air. But you've got to let it ring until it's answered. Please don't get discouraged. We're not screening calls. We'll just take them as we get them, but we won't put you on hold. So the public number you can call is area code 952-225-5278. Let me give that again. The public number is area code 952-225-5278. All that said, Preston, are you there?
 
 [01:21:14] Preston Dennett:  
 I'm here.
@@ -1234,7 +1234,7 @@ Yeah.
 Right. That's absolutely what happens. Yeah. There's all different kinds of ways of getting out of your body. The best way is to do a visualizations of some kind, and by usually something involving movement, like being on a swing set, maybe, or the bow of a boat going up and down, or pretending that you're running down a pathway. There's various things like this: spinning in a circle. All of these will spin you right out of your body, and it's a very easy way to do it.
 
 [01:27:20] Art Bell:  
-Okay, those are actually pretty good tips. I appreciate it. Thank you very much. And here is Triana. I think you never know whose name is on the Skype. It could be somebody else, but says Triana. Hello.
+Okay, those are actually pretty good tips. I appreciate it. Thank you very much. And here is Triana. I think you never know whose name is on the Skype. It could be somebody else, but it says Triana. Hello.
 
 [01:27:34] Caller 3 (Trina):  
 Hi Art. This is Trina in Chattanooga, Tennessee.
@@ -1636,7 +1636,7 @@ Yeah. I wanted to call up. I don't know that I have a similar sort of experience
 Maybe you've got yeah, but maybe you've got a question about it.
 
 [01:41:48] Caller 6 (Luke):  
-Oh, sort of. I had an experience that was more like going into myself. I was sort of winding down one night. I was quite relaxed. I'd had a hard day at work, and I just found myself sort of relaxing more so, and sort of found myself in this dark space. It was almost like I changed some sort of consciousness, and actually saw myself sort of out of body as a young child. And I was working through a lot of things at the time. I had a lot of things that happened.
+Oh, sort of. I had an experience that was more like going into myself. I was sort of lying down one night. I was quite relaxed. I'd had a hard day at work, and I just found myself sort of relaxing more so, and sort of found myself in this dark space. It was almost like I changed some sort of consciousness, and actually saw myself sort of out of body as a young child. And I was working through a lot of things at the time. I had a lot of things that happened.
 
 [01:42:25] Art Bell:  
 So you wait a minute. Let me get it straight. You were you exited your body, and you were your young self.
@@ -1750,7 +1750,7 @@ Right, that's what I would recommend. Concentrate on that one and see if you can
 What do you think? What do you think? You want to give it a try?
 
 [01:48:59] Caller 7:  
-Well, it just happened, you know. I never meant for it to happen or anything. So, and this is probably a couple years ago now. So, sure, if it ever happens again, I would perhaps try that. But yeah.
+Well, it just happened, you know. I never meant for it to happen or anything. So, and this is probably a couple years ago now. So I'm sure if it ever happens again, I would perhaps try that. But yeah.
 
 [01:49:13] Art Bell:  
 All right. Well, good luck with it, and I hope it works. This is a lot to take in. It really is. Let's go to Nick on Skype. Hi, Nick.
@@ -1969,7 +1969,7 @@ I did the same thing. Did the same darn thing.
 Really?
 
 [02:04:11] Preston Dennett:  
-Yeah, couldn't believe it. To hear you say that, it's so cool because that's exactly what I did.
+Yeah, I couldn't believe it. To hear you say that, it's so cool because that's exactly what I did.
 
 [02:04:16] Caller 9:  
 The first night that I well, the first time I had, I fell out of my body and I was laying on the floor, looking up at my legs on the bed, and it was like, and then boom, I was back. But then the next night, I was able to completely just roll out, and I got to the foot of the bed, and I was standing there. I could see my wife and myself sleeping, and I was a little hesitant to leave the room. And I did. I did like triple somersaults and stuff right there. It was just amazing. And then I was back. And after that, I got brave, and I thought, okay, I'm going to go somewhere, and I dove through the front windows in the bedroom, which I thought was going to take me out into like my front yard, and I ended up in the tunnel with the light at the end.
@@ -2078,7 +2078,7 @@ Into another vessel, per se.
 Oh boy! Yeah, this is talked about all the time, and it's also one of the concerns, by the way, Preston, what this caller brought up, and that is, let me take it from here, Donald. That while you're out of your body, your body becomes occupied by some sort of entity that may or may not be friendly. Just leave it there.
 
 [02:14:55] Preston Dennett:  
-Right. Well, it hasn't been my experiences that's true. What's the real case is when you're doing this work, you almost always have a guide with you, even if you don't perceive them. I felt like I was on my own, and I really still feel like that most of the time. Because if I have a guide, they rarely show themselves. They have, but it's my understanding they are there, and I have not found that to be a problem, even though I've done this many, many times. And I can't find any good evidence that this has ever really occurred. And as far as inhabiting someone else, well, to a certain extent, you can perceive other people's thoughts.
+Right. Well, it hasn't been my experiences that's true. What's the real case is when you're doing this work, you almost always have a guide with you, even if you don't perceive them. I felt like I was on my own, and I really still feel like that most of the time. Because if I have a guide, they rarely show themselves. They have, but it's my understanding that they are there, and I have not found that to be a problem, even though I've done this many, many times. And I can't find any good evidence that this has ever really occurred. And as far as inhabiting someone else, well, to a certain extent, you can perceive other people's thoughts.
 
 [02:15:36] Art Bell:  
 Oh, well, that's not the same as inhabiting another person.
@@ -2216,7 +2216,7 @@ All these problems, but if you can work through all this sort of baggage within 
 Got it. All right,
 
 [02:22:06] Preston Dennett:  
-Makes a lot easier.
+Makes it a lot easier.
 
 [02:22:07] Art Bell:  
 All right, let's go to Andy and whoever is with Andy in the background. Hi, Andy.
@@ -2363,7 +2363,7 @@ Ah, just a wonderful program tonight.
 Well, that is so very kind of you to say. Thank you, and I will end it there. And once again, since we're about at the end of the show, give us your website ways to learn more because that's what people want.
 
 [02:28:06] Preston Dennett:  
-Right. If you want to go to my website, just Google my name, Preston Dennett. The actual website is prestondennett.`weebly.com`. But yeah, if you just Google my name, I've got all my books up on my website.
+Right. If you want to go to my website, just Google my name, Preston Dennett. The actual website is `prestondennett.weebly.com`. But yeah, if you just Google my name, I've got all my books up on my website.
 
 [02:28:20] Art Bell:  
 Right.
