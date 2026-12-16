@@ -1689,7 +1689,7 @@ Hello. Hello. Hello, Art. Hello, Matthew.
 Hello.
 
 [02:17:47] Caller 4 (Rob):  
-This is Rob, Central Oregon, listing on KNBD.
+This is Rob, Central Oregon, listening on KBND.
 
 [02:17:51] Art Bell:  
 Yes, sir.
