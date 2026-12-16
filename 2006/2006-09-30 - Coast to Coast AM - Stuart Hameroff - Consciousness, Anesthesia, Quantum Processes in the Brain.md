@@ -988,7 +988,7 @@ No, thank you. Wow, question, two questions there. Yeah, I might say about Milev
 No, no, wait a minute. You suspect what?
 
 [02:19:19] Stuart Hameroff:  
-I don't know. I actually I don't have any. Let's just leave it at that.
+I don't know. I actually, I don't have any data on that. Let's just leave it at that.
 
 [02:19:23] Art Bell:  
 What about déjà vu? Very quickly.
