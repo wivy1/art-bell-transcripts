@@ -80,10 +80,10 @@ Hi, Mr. Bell. I wanted to ask you about some of the music you play and whether o
 I did not go backstage. No, I have very little weight, you know. In the U.S., why being who I am, frequently I was able to get backstage. Being who I am here is being nobody. So, no, I didn't get backstage.
 
 [00:24:18] Caller 1 (Todd):  
-Okay. And
+Okay.
 
 [00:24:18] Art Bell:  
-What was the other question? I'm sorry.
+And what was the other question? I'm sorry.
 
 [00:24:20] Caller 1 (Todd):  
 The music you play, like I noticed, you play "Dancing Queen" a lot by ABBA, and you know you might want to listen to "The Day Before You Came" or "Chiquitita" by them. You know, because
