@@ -1352,7 +1352,7 @@ Well, sir, it's the human element of music, or the expression, the producers all
 But what's so worrisome is that's what's selling.
 
 [02:13:36] Merle Haggard:  
-Yeah, and I have no idea why that's the truth. You know, although country music is sold about half, I heard today this year in comparison to last year.
+Yeah, and I have no idea why that's the truth. You know, although country music has sold about half, I heard today, this year in comparison to last year.
 
 [02:13:54] Art Bell:  
 Yeah, it's suddenly in trouble, isn't it?
@@ -1958,12 +1958,12 @@ Janie Fricke, that came about is kind of an odd way it came about. I came into s
 Beautiful piece of music, and I that maybe Art gets a chance to listen to it. I think it'll be a one of his favorites to put in his favorite collection.
 
 [02:54:20] Merle Haggard:  
-Yeah, I'll send Art some music. Make sure he has a complete Merle Haggard collection. There you go.
+Yeah, I'll send Art some music. Make sure he has a complete Merle Haggard collection.
 
 [02:54:25] Art Bell:  
-There you go. All right. Thank you, caller.
+There you go. There you go. All right. Thank you, caller.
 
-[02:54:27] Merle Haggard:  
+[02:54:27] Caller 10 (Bob):  
 Thank you, Art.
 
 [02:54:28] Art Bell:  
