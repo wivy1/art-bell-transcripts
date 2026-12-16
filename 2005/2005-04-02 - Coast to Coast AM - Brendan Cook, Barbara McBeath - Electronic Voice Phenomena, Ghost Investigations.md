@@ -1071,10 +1071,10 @@ To the wind blow, watch the sunrise. Run in the shadows, damn your love, damn yo
 But now they're gone. Romeo and Juliet
 
 [01:28:59] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. To talk with Art Bell from East of the Rockies, call toll free at eight hundred eight two five five zero three three, from west of the Rockies, call Art at eight hundred six one eight eight two five five. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free eight hundred eight nine three zero nine zero three. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell. This
+Talk with Art Bell, call the Wildcard Line at area code seven seven five seven two seven twelve ninety five. The first time caller line is area code seven seven five seven two seven twelve twenty two. To talk with Art Bell from East of the Rockies, call toll free at eight hundred eight two five five zero three three, from west of the Rockies, call Art at eight hundred six one eight eight two five five. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free eight hundred eight nine three zero nine zero three. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:39] Art Bell:  
-Piece of bumper music fits in so well with so much of what I do, including tonight. The GIS are here. Brendan Cook, Barbara McBeath are part of a group that record the voices of the dead. That is what I think we're listening to tonight. And rougher stuff is directly ahead. Soon, they'll take us to a mental hospital, and that will be rough stuff. Stay right there.
+This piece of bumper music fits in so well with so much of what I do, including tonight. The GIS are here. Brendan Cook, Barbara McBeath are part of a group that record the voices of the dead. That is what I think we're listening to tonight. And rougher stuff is directly ahead. Soon, they'll take us to a mental hospital, and that will be rough stuff. Stay right there.
 
 [01:30:24] Barbara McBeath:  
 But he was by himself when he got that voice. He wasn't in that room.
