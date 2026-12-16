@@ -886,7 +886,7 @@ Yes.
 All right. Where are you calling from?
 
 [01:06:50] Caller 4:  
-I'm calling our ballot. Okay.
+I'm calling Art Bell. Is it okay?
 
 [01:06:52] Art Bell:  
 Yes. Where are you calling from?
@@ -946,7 +946,7 @@ Does it give us any guidelines as to knowing which things are on which sides? Be
 [01:10:51] James W. Deardorff:  
 The Talmud of Jmmanuel would indicate that the Father concept was a concept fed in by the scribe who compiled the Gospel of Matthew to replace the creation idea that was in the Talmud of Jmmanuel. Is something more familiar to the scribe? So even that is, of course, radical and quite different between the two documents.
 
-It would indicate that maybe percent of what Jesus purports to say in the Gospels weren't his true sayings at all, because they were so often heretical one way or another. They had to be altered. That's why the scholarly group called the Jesus Seminar- they've come up with a similar conclusion, but they would disagree on which verses are true and which are false relative to the account of man.
+It would indicate that maybe percent of what Jesus purports to say in the Gospels weren't his true sayings at all, because they were so often heretical one way or another. They had to be altered. That's why the scholarly group called the Jesus Seminar- they've come up with a similar conclusion, but they would disagree on which verses are true and which are false relative to the Talmud of Jmmanuel.
 
 [01:11:40] Art Bell:  
 Yes, I think that perhaps bothers me more than anything you've said, Professor, because I-I tend to believe it. In other words, what doesn't fit into mankind's image, or what mankind is not comfortable with, mankind tends to-to change to fit nicely into the little box that makes him comfortable, and so I'm terribly afraid that some early scholars may have done exactly that.
@@ -1052,7 +1052,7 @@ Yes. Hello.
 Hi. All right. Here's a couple of questions by fax. Dear Art, this is really fascinating information, but I'm a little confused about something. Is Emmanuel another name for Jesus?
 
 [01:20:34] James W. Deardorff:  
-Yes, indeed. It indicates that Jmmanuel was his two given name at birth, and you'll find the name Emmanuel spelled with a capital I or E in the Gospel of Matthew in the birth story there. But as a fulfillment of the prophecy of Emmanuel being born of a maiden or a virgin, that's in Isaiah.
+Yes, indeed. It indicates that Jmmanuel was his true given name at birth, and you'll find the name Emmanuel spelled with a capital I or E in the Gospel of Matthew in the birth story there. But as a fulfillment of the prophecy of Emmanuel being born of a maiden or a virgin, that's in Isaiah.
 
 [01:20:56] Art Bell:  
 Mm-hmm.
