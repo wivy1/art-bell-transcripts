@@ -994,10 +994,10 @@ That's right, and that is textual, Art. I'm not extrapolating that or making tha
 They feed on fear. I wonder human
 
 [01:41:22] John Lash:  
-Beings.
+Beings. They feed on our fear.
 
 [01:41:22] Art Bell:  
-They feed on our fear. Yes, I understand. To study it or to utilize it. I wonder.
+Yes, I understand. To study it or to utilize it. I wonder.
 
 [01:41:28] John Lash:  
 It's a kind of energy that gives them a gives them a kick. It's like it's like a drug.
