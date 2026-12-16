@@ -548,7 +548,7 @@ Oh, I see.
 I'm telling everybody in Bakersfield, watch it on 840.
 
 [00:57:04] Art Bell:  
-Listen, no, you don't watch. We're not on television, Rafael. We're radio, so you got to listen to it on 840, or of course KZR in Bakersfield.
+Listen, no, you don't watch. We're not on television, Rafael. We're radio, so you got to listen to it on 840, or of course KNZR in Bakersfield.
 
 [00:57:12] Caller 3 (Rafael):  
 All right. Anyway, I want to talk about the drug. Remember, about 15 years ago, marijuana was contaminated with paracquat.
