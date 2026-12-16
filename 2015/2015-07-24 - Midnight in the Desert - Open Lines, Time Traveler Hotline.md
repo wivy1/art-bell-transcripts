@@ -1910,49 +1910,49 @@ Take a walk on the wild side of midnight. From the kingdom of Nye, this is Midni
 [01:47:00] Art Bell:  
 That would be me. We're doing open lines. Anything you want to talk about is absolutely fair game. We do have a line open for time travelers, and that number goes or is routed, I guess, through Roswell, New Mexico, it's area code 575-208-7787. And I must say, we have done very well in the time traveler category. Now, there's no way to know if you know if we're really talking to a time traveler or not. But in all seriousness, I do think that time travel either is happening now, people can actually travel in time, or will be able to travel in time. And when you talk to people like this and you question them about you know when they are and what's going on, then whenever then is, you get some interesting answers. And of course, you can sort of write it down. And if you're still alive when that year comes, I'm still bothered by this cell phones get thicker thing. That just can't be. I would go with the fellow who said implants. Right? On Skype, it's - how do I pronounce your name?
 
-[01:48:17] Caller 19 (Trisha):  
-Trisha.
+[01:48:17] Caller 19 (Tysha):  
+Tysha.
 
 [01:48:18] Art Bell:  
-Trisha, it is Trisha. T-Y-S-H-A. That's unusual. Very unusual.
+Tysha, it is Tysha. T-Y-S-H-A. That's unusual. Very unusual.
 
-[01:48:25] Caller 19 (Trisha):  
+[01:48:25] Caller 19 (Tysha):  
 Absolutely. It's very nice to talk to you. My husband's been a fan for many many years.
 
 [01:48:33] Art Bell:  
 Well, hello there to your husband. Okay, you probably have a device on in the background that will confuse you mightily. You need to turn it off, or you won't make sense.
 
-[01:48:46] Caller 19 (Trisha):  
+[01:48:46] Caller 19 (Tysha):  
 Let me try. I don't know what device I have on. It's the headphones, probably.
 
 [01:48:50] Art Bell:  
 Yeah, it'll really confuse you. It's like thirty seconds in the past. It's like time travel.
 
-[01:48:57] Caller 19 (Trisha):  
+[01:48:57] Caller 19 (Tysha):  
 Can you hear me? Okay, now
 
 [01:48:59] Art Bell:  
 I can, but it's going to confuse you.
 
-[01:49:02] Caller 19 (Trisha):  
+[01:49:02] Caller 19 (Tysha):  
 I hear you. I understand what you're saying.
 
 [01:49:04] Art Bell:  
 Yeah.
 
-[01:49:06] Caller 19 (Trisha):  
+[01:49:06] Caller 19 (Tysha):  
 Okay, so I know that you did the Ghost to Ghost on the Coast to Coast, and I have kind of a creepy story. Okay, it's kind of a short and.
 
 [01:49:19] Art Bell:  
 Okay, you've still got it on, don't you? You're not going to make sense as long as you have that on in the background.
 
-[01:49:25] Caller 19 (Trisha):  
+[01:49:25] Caller 19 (Tysha):  
 I need to.
 
 [01:49:26] Art Bell:  
 Yeah, it's going to very. It's going to confuse you. I'm. Yes, now it's even louder.
 
-[01:49:31] Caller 19 (Trisha):  
+[01:49:31] Caller 19 (Tysha):  
 Okay, can you hear me? Okay.
 
 [01:49:33] Art Bell:  
