@@ -620,7 +620,7 @@ My husband also.
 Feel free to con-
 
 [00:40:49] Deborah Moffitt:  
-To me it was- it was like I just couldn't understand it, and it was fascinating to me. I put the furniture back. He left. He stood outside the door. He didn't want to be in the house.
+To me it was like I just couldn't understand it, and it was fascinating to me. I put the furniture back. He left. He stood outside the door. He didn't want to be in the house.
 
 [00:41:01] Art Bell:  
 Don't blame him a bit.
@@ -635,7 +635,7 @@ Debbie, a game is Candy Crush. What you're describing is no game, but I guess yo
 Real, really, because it was to me. It was. It wasn't frightening. It was amazing. At that time.
 
 [00:41:48] Art Bell:  
-Okay, I've got to give you props for a steel spine that I don't have. I I'd have been so out of there like your husband, boy. So this went on how long?
+Okay, I've got to give you props for a steel spine that I don't have. I'd have been so out of there like your husband, boy. So this went on how long?
 
 [00:42:01] Deborah Moffitt:  
 Now this went on probably for another week, and then everything just stopped.
