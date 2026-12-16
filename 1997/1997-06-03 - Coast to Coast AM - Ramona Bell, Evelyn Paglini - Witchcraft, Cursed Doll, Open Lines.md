@@ -1281,19 +1281,19 @@ You know the words. Oh, it's a map. Do you know any good words? No, don't say th
 Yeah, I grew up here.
 
 [01:44:58] Art Bell:  
-Let me hear you say
+Let me hear you say Chupacabra.
 
-[01:44:58] Caller 11 (Samantha):  
+[01:44:59] Caller 11 (Samantha):  
 Chupacabra.
 
 [01:45:00] Art Bell:  
-Chupacabra. Oh, you've got it down. I'll tell you something. The people of Mexico. We can sit up here and chuckle about it, but they don't laugh down there.
+Oh, you've got it down. I'll tell you something. The people of Mexico. We can sit up here and chuckle about it, but they don't laugh down there.
 
 [01:45:13] Caller 11 (Samantha):  
-No,
+No, I know.
 
 [01:45:13] Art Bell:  
-I know. This is a very, very serious. The American people have no idea how serious a topic this is in Mexico, and that's because there's been really a lot going on. We've only had a small taste of it here compared to what they've had.
+This is a very, very serious. The American people have no idea how serious a topic this is in Mexico, and that's because there's been really a lot going on. We've only had a small taste of it here compared to what they've had.
 
 [01:45:29] Caller 11 (Samantha):  
 Yeah.
@@ -2310,11 +2310,8 @@ Johnny Mathis.
 [02:24:41] Caller 20:  
 Yeah.
 
-[02:24:42] Art Bell:  
-Walking in winter,
-
-[02:24:43] Caller 20:  
-Wonderland.
+[02:24:42] Caller 20:  
+Walking in Winter Wonderland.
 
 [02:24:44] Art Bell:  
 Oh, to the tune of
