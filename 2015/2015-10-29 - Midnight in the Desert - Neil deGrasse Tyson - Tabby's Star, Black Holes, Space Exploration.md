@@ -395,10 +395,10 @@ So I'm not sure putting a fence up around CERN is going to cut it.
 Well, the Mets are in the World Series, so I have to mention a baseball.
 
 [00:45:16] Art Bell:  
-No, that's fine. But yeah,
+No, that's fine.
 
 [00:45:19] Neil deGrasse Tyson:  
-Fence that would be interesting. It would keep the baseballs out of CERN, but that's about it.
+But yeah, a fence. That would be interesting. It would keep the baseballs out of CERN, but that's about it.
 
 [00:45:26] Art Bell:  
 Keep the nutcases out, maybe. So this is about to happen, I guess, within the next few days, or it's happening now. I don't know.
