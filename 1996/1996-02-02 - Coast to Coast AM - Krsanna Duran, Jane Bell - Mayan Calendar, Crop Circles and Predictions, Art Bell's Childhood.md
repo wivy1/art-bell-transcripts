@@ -3546,13 +3546,13 @@ Well, at least it's dry and it ain't raining no more.
 Where are you?
 
 [02:28:25] Caller 46 (Sky):  
-This is New Orleans, Sky. New
+This is New Orleans, Sky.
 
 [02:28:26] Art Bell:  
-Orleans. All
+New Orleans? All right.
 
 [02:28:27] Caller 46 (Sky):  
-Right. Long time no see.
+Long time no see.
 
 [02:28:29] Art Bell:  
 Is is it not too cold in New Orleans?
