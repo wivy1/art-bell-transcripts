@@ -1534,7 +1534,10 @@ It looks like she's doing it already.
 That almost implies a consciousness, and I don't mean to say that. I just mean to say that a natural balance will be sought. Right.
 
 [02:02:31] Charles Proser:  
-Well, if you look at the Earth as Gaia, as an organism, you might consider us to be an infection, and it's not the infection that kills; it's the toxins the infection throws off that finally kills the host. We are now throwing off toxins at an alarming rate, especially those of us in the most developed countries, where we are using more energy than people in undeveloped countries. I just want to get to the other point: as is, as we have energy, you know, the problem with energy is not that it heats up things. The problem is the atmosphere traps the heat. In fact, if we had a clean atmosphere, there's many ways to radiate the heat back out into space, so that we do have a balance. And in fact, that's what the ice caps are doing for us. So we could have clean energy, electric energy, not polluting the atmosphere, not making a cap in the atmosphere that traps everything in, and we could find easy ways to radiate the excess back into space. Bottom line: as you make people rich, in quotes, with inexpensive, plentiful energy, they tend to reduce their own numbers, and you come up with zero population growth.
+Well, if you look at the Earth as Gaia, as an organism, you might consider us to be an infection, and it's not the infection that kills; it's the toxins the infection throws off that finally kills the host. We are now throwing off toxins at an alarming rate, especially those of us in the most developed countries, where we are using more energy than people in undeveloped countries. I just want to get to the other point: as is, as we have energy, you know, the problem with energy is not that it heats up things. The problem is the atmosphere traps the heat. In fact, if we had a clean atmosphere, there's many ways to radiate the heat back out into space, so that we do have a balance. And in fact, that's what the ice caps are doing for us. So we could have clean energy, electric energy, not polluting the atmosphere, not making a cap in the atmosphere that traps everything in, and we could find easy ways to radiate the excess back into space.
+
+[02:03:43] Art Bell:  
+Bottom line: as you make people rich, in quotes, with inexpensive, plentiful energy, they tend to reduce their own numbers, and you come up with zero population growth.
 
 [02:03:58] Art Bell:  
 Do you think the six billion we now have, all moving into the modern age, is sustainable? Chip,
@@ -1672,7 +1675,13 @@ Yes, I know the person you're speaking of. I don't know him personally, but I kn
 He well, as a matter of fact, yeah.
 
 [02:15:25] Charles Proser:  
-There's also Jeff Bezos, Paul Allen, and these people are actively working in that direction. So they think there's money there. They have experience in startups that go from nothing and become billion-dollar companies.
+There's also Jeff Bezos, Paul Allen.
+
+[02:15:28] Art Bell:  
+And these people are actively working in that direction.
+
+[02:15:32] Charles Proser:  
+So they think there's money there. They have experience in startups that go from nothing and become billion-dollar companies.
 
 [02:15:40] Art Bell:  
 That's right.
