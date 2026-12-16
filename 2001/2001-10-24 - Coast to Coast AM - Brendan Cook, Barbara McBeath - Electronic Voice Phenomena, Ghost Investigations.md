@@ -1931,7 +1931,7 @@ All right, then let me ask you this: After years, if you go to a place of you kn
 Well, for one, I don't know if they being ghosts, even have a concept of time. I wonder if they're just stuck in whatever time it was that they had passed on.
 
 [01:45:09] Art Bell:  
-So, is your answer then that the activity, to the best of your knowledge, doesn't lessen; it remains the same.
+So, is your answer then that the activity, to the best of your knowledge, doesn't lessen, it remains the same?
 
 [01:45:14] Brendan Cook:  
 It wouldn't lessen unless they have decided it's time for them to move on.
