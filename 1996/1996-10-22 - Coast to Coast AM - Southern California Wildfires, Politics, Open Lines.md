@@ -2962,887 +2962,887 @@ You take care, my friend.
 [02:02:07] Art Bell:  
 Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it. All right. Since I tell you folks everything, and I try to, I'm going to tell you something now because there's about to be a change on the air. Since before I went on the air this evening, my wife has been having a severe asthma attack, and it is particularly severe right now. So I'm sorry, but at this point, I'm going to bail out, folks, and I'm going to go help her. She's having a difficult time breathing. So, if you're listening up there at the network, on my mark, please roll the tape. That's it, folks. Mark. See you tomorrow. No, Richard Nixon.
 
-[02:03:25] Charlie:  
+[02:03:25] Charlie (recording):  
 No, no. What I'm saying is that on a morality level, the American people have decided that Bill Clinton is no angel, but he's no Richard Nixon. He's probably someplace in between, which is correct. Which is absolutely correct.
 
-[02:03:37] Art Bell:  
+[02:03:37] Art Bell (recording):  
 That's about right.
 
-[02:03:38] Charlie:  
+[02:03:38] Charlie (recording):  
 And they've decided that that, although it's not maybe perfect on the morality scale,
 
-[02:03:42] Art Bell:  
+[02:03:42] Art Bell (recording):  
 He's in between Richard Nixon and an angel, and that there's a lot of territory in there.
 
-[02:03:45] Charlie:  
+[02:03:45] Charlie (recording):  
 Exactly, and Bill Clinton is acceptable on a morality scale. And then has he done the job? The answer to that is yes.
 
-[02:03:52] Art Bell:  
+[02:03:52] Art Bell (recording):  
 Let's examine this. If Richard Nixon was a zero, okay, and an angel is a ten, where would you say Bill Clinton would be?
 
-[02:04:03] Charlie:  
+[02:04:03] Charlie (recording):  
 I would put I would put Bill Clinton more toward the the you know toward the lack of morality scale. But let me let me say this real fast.
 
-[02:04:12] Art Bell:  
+[02:04:12] Art Bell (recording):  
 I mean,
 
-[02:04:13] Charlie:  
+[02:04:13] Charlie (recording):  
 Like a two or a three. Let me say this real fast. The best executives and a psychologist. Wait, wait a minute! I really
 
-[02:04:19] Art Bell:  
+[02:04:19] Art Bell (recording):  
 Want to be clear, Charlie, Charlie, Charlie. I want to be clear on this. Is is is he closer to Richard Nixon or an angelic form?
 
-[02:04:27] Charlie:  
+[02:04:27] Charlie (recording):  
 He's probably closer to Richard Nixon. But let me say this real fast. The best executives tend to be sociopaths, people with sociopathic personalities, who actually are actually tend to be great mass murderers. But they, but the thing about is that people who are executives have to, to some extent, be ruthless and be heartless. And so, if you look at some of our best presidents, morality speaking, they haven't been very good people, but they've been very good executives, and that's what I think that actually helps Bill Clinton. Doesn't hurt him; it helps
 
-[02:04:56] Art Bell:  
+[02:04:56] Art Bell (recording):  
 Him. Would you like to be a smoking cop?
 
-[02:04:58] Charlie:  
+[02:04:58] Charlie (recording):  
 A what?
 
-[02:04:59] Art Bell:  
+[02:04:59] Art Bell (recording):  
 A smoking cop.
 
-[02:05:00] Charlie:  
+[02:05:00] Charlie (recording):  
 What is that?
 
-[02:05:01] Art Bell:  
+[02:05:01] Art Bell (recording):  
 A nicotine policeman.
 
-[02:05:03] Charlie:  
+[02:05:03] Charlie (recording):  
 No, but I think we're going to need those.
 
-[02:05:05] Art Bell:  
+[02:05:05] Art Bell (recording):  
 A tobacco flatfoot.
 
-[02:05:07] Charlie:  
+[02:05:07] Charlie (recording):  
 I think. I think it's going to come down to that.
 
-[02:05:09] Art Bell:  
+[02:05:09] Art Bell (recording):  
 I'm sure it is. But you wouldn't want to personally be one.
 
-[02:05:13] Charlie:  
+[02:05:13] Charlie (recording):  
 Personally, be one?
 
-[02:05:13] Art Bell:  
+[02:05:13] Art Bell (recording):  
 Yeah.
 
-[02:05:14] Charlie:  
+[02:05:14] Charlie (recording):  
 No, but I I I I I think what we can do is have if we had people who were who are strong anti on an anti smoking scale as they did some of these religious anti abortion people we could get some we could get a lot of things done because those people even though I hate their guts those people know know what to do if we got some people out with signs who are willing to go and break into some of these places and do some aggressive stuff then we then I think we could get something done on that anti on that anti smoking level because that's what it's going to take.
 
-[02:05:45] Art Bell:  
+[02:05:45] Art Bell (recording):  
 All right, Charles. Thank you. There's been missing for a while. There he is back. Like bad weather. Wildcard line. You're on the air. Hello.
 
-[02:05:56] Caller 39:  
+[02:05:56] Caller 39 (recording):  
 Rittmeister Gerhard, Oakland, California.
 
-[02:05:59] Art Bell:  
+[02:05:59] Art Bell (recording):  
 When rolls, it rolls.
 
-[02:06:01] Caller 39:  
+[02:06:01] Caller 39 (recording):  
 I tell you, it's not every day I get to follow Charlie.
 
-[02:06:05] Art Bell:  
+[02:06:05] Art Bell (recording):  
 It's true. It's true, Hickmeister. So what's on your mind?
 
-[02:06:08] Caller 39:  
+[02:06:08] Caller 39 (recording):  
 Well, I tell you, if if I had to put an angel and Richard Nixon and Billary Clinton in a line,
 
-[02:06:18] Art Bell:  
+[02:06:18] Art Bell (recording):  
 Yeah,
 
-[02:06:18] Caller 39:  
+[02:06:18] Caller 39 (recording):  
 I think Richard Nixon would somewhere be in the middle between Billary and the angel, because you know we had people who went to jail for three years for looking at one or two files. The Clintonistas have had nine hundred count them, folks, nine hundred files of FBI confidential files of people that they have been looking at, and this is not going near the Whitewater scam that he was running.
 
-[02:06:54] Art Bell:  
+[02:06:54] Art Bell (recording):  
 Why do you think there has not been a similar ruckus, or even greater, considering the number of files raised?
 
-[02:07:01] Caller 39:  
+[02:07:01] Caller 39 (recording):  
 Because the media is run by the the liberals. That's why.
 
-[02:07:06] Art Bell:  
+[02:07:06] Art Bell (recording):  
 Well, yeah, but I mean, you don't even see sound clips of Republicans screeching and yelping and jumping up and down.
 
-[02:07:13] Caller 39:  
+[02:07:13] Caller 39 (recording):  
 Now, if we had a real, true conservative like Pat Buchanan who was running,
 
-[02:07:18] Art Bell:  
+[02:07:18] Art Bell (recording):  
 But you don't.
 
-[02:07:19] Caller 39:  
+[02:07:19] Caller 39 (recording):  
 He would be chewing up and spitting out not only the liberal media,
 
-[02:07:24] Art Bell:  
+[02:07:24] Art Bell (recording):  
 But Hype Meister. You don't. He didn't win. Bob Dole won.
 
-[02:07:27] Caller 39:  
+[02:07:27] Caller 39 (recording):  
 Well, that's why we have to vote for Bob Dole, okay, it's like going up on top of a mountain and pointing your hands in two opposite directions. On one hand, you have a mountain range fifty miles to the left, and you look to your right fifty miles, and you'll see Las Vegas. Even though those two things that you're pointing at are a hundred miles apart,
 
-[02:07:52] Art Bell:  
+[02:07:52] Art Bell (recording):  
 You
 
-[02:07:52] Caller 39:  
+[02:07:52] Caller 39 (recording):  
 Know, the hands that are pointing at them are relatively close together.
 
-[02:07:56] Art Bell:  
+[02:07:56] Art Bell (recording):  
 Slymeister, the way I think about it is, it's like going up to the top of a mountain to use your analogy.
 
-[02:08:03] Caller 39:  
+[02:08:03] Caller 39 (recording):  
 Why
 
-[02:08:03] Art Bell:  
+[02:08:03] Art Bell (recording):  
 I'm not done with you? And standing on the very top and jumping off in any direction.
 
-[02:08:07] Caller 39:  
+[02:08:07] Caller 39 (recording):  
 No, no,
 
-[02:08:07] Art Bell:  
+[02:08:07] Art Bell (recording):  
 You're dead, no matter what you do.
 
-[02:08:09] Caller 39:  
+[02:08:09] Caller 39 (recording):  
 The two hands are relatively close together. However, they are pointing in absolutely different directions. See, we need a Republican president to go with a Republican Congress, so we can undo the damage that has been done to this country, the damage that has been done to our Constitution by forty years.
 
-[02:08:32] Art Bell:  
+[02:08:32] Art Bell (recording):  
 What what damage? What damage would you are you referring to?
 
-[02:08:36] Caller 39:  
+[02:08:36] Caller 39 (recording):  
 I'm referring to gun control. I'm referring to the damage.
 
-[02:08:40] Art Bell:  
+[02:08:40] Art Bell (recording):  
 Well, but wait a minute. Wait, wait a minute now. Gun control. All right. That's one. Bob Dole. Bob Dole, after all, signed off on an awful lot of gun control, and you know it.
 
-[02:08:49] Caller 39:  
+[02:08:49] Caller 39 (recording):  
 The
 
-[02:08:50] Art Bell:  
+[02:08:50] Art Bell (recording):  
 So how's he going to undo it? I mean, he was part of the doing it.
 
-[02:08:55] Caller 39:  
+[02:08:55] Caller 39 (recording):  
 Ah, did he vote for the Brady Bill?
 
-[02:08:57] Art Bell:  
+[02:08:57] Art Bell (recording):  
 Yeah, he did. Yeah, he sure did.
 
-[02:09:00] Caller 39:  
+[02:09:00] Caller 39 (recording):  
 Hey, well that's. Well, all right,
 
-[02:09:03] Art Bell:  
+[02:09:03] Art Bell (recording):  
 Heitmeister. Thank you for the call. But I mean, that's the truth. You know, you better look into it. Before you get too carried away, you better look into. That's why I say it's like going up on top of a mountain. Doesn't matter which way you jump, you're going to be dead when you hit the rocks. East of the Rockies, you're on the air. Good morning,
 
-[02:09:21] Caller 40:  
+[02:09:21] Caller 40 (recording):  
 Arthur. How are you today?
 
-[02:09:22] Art Bell:  
+[02:09:22] Art Bell (recording):  
 I'm just fine.
 
-[02:09:23] Caller 40:  
+[02:09:23] Caller 40 (recording):  
 Good. I'm in KCMO, where all the fire engines and the police cars carry the call letters.
 
-[02:09:27] Art Bell:  
+[02:09:27] Art Bell (recording):  
 Ah, they sure do. Did
 
-[02:09:29] Caller 40:  
+[02:09:29] Caller 40 (recording):  
 You? You know, I just got done reading your book, and I saw that you used to be an engineer at KUDE.
 
-[02:09:37] Art Bell:  
+[02:09:37] Art Bell (recording):  
 Ah, that's right.
 
-[02:09:38] Caller 40:  
+[02:09:38] Caller 40 (recording):  
 God, I grew up in Oceanside, and in Oceanside in 1979, I reported to KUDE that there was a UFO. It was like on Halloween night.
 
-[02:09:48] Art Bell:  
+[02:09:48] Art Bell (recording):  
 No kidding.
 
-[02:09:49] Caller 40:  
+[02:09:49] Caller 40 (recording):  
 No kidding. My sister and I both called K U D E, and we called the Vista Sheriff's Department, or you know, actually San Diego Sheriff's Department, and the Oceanside Police Department, and it was just like anomalous. Didn't even dawn on me when it was.
 
-[02:10:02] Art Bell:  
+[02:10:02] Art Bell (recording):  
 Actually, I was both. I was an engineer, and I was on the air there as well.
 
-[02:10:06] Caller 40:  
+[02:10:06] Caller 40 (recording):  
 Oh no kidding! Yeah, it was just unbelievable. Do you remember the airplane that that crashed in Thunder Hills over on Annette Street?
 
-[02:10:13] Art Bell:  
+[02:10:13] Art Bell (recording):  
 I'm sorry, I don't know.
 
-[02:10:14] Unknown Speaker 17:  
+[02:10:14] Unknown Speaker 17 (recording):  
 You don't?
 
-[02:10:15] Caller 40:  
+[02:10:15] Caller 40 (recording):  
 Oh, this there was a little. I don't know.
 
-[02:10:18] Art Bell:  
+[02:10:18] Art Bell (recording):  
 I might not have been there then.
 
-[02:10:19] Caller 40:  
+[02:10:19] Caller 40 (recording):  
 Okay, well, it was about the same time era. There was a little airplane that crashed into a house behind my parents' home, where I grew up, and I lived at home at that time. I'm in Kansas City now, by the way, KCMO.
 
-[02:10:30] Art Bell:  
+[02:10:30] Art Bell (recording):  
 Right.
 
-[02:10:30] Caller 40:  
+[02:10:30] Caller 40 (recording):  
 And anyway, there was a you know a single plane engine that or a single engine plane that crashed in the house right behind us, and it was just about the same you know time era, and and I thought
 
-[02:10:42] Art Bell:  
+[02:10:42] Art Bell (recording):  
 Very very disconcerting.
 
-[02:10:44] Caller 40:  
+[02:10:44] Caller 40 (recording):  
 Yes, it was. Well, it was a horrible incident. The guy did walk away from it, by the way, but I remember KUDE covered that, and it was very interesting.
 
-[02:10:51] Art Bell:  
+[02:10:51] Art Bell (recording):  
 Well, it may have been at a time I wasn't there. KUDE was really something else.
 
-[02:10:56] Caller 40:  
+[02:10:56] Caller 40 (recording):  
 You know, for Oceanside, it was just way ahead of its time. It was unbelievable.
 
-[02:11:00] Art Bell:  
+[02:11:00] Art Bell (recording):  
 No question about it. We rocked.
 
-[02:11:02] Caller 40:  
+[02:11:02] Caller 40 (recording):  
 Oh yeah, God, it really did. You know, compared
 
-[02:11:05] Art Bell:  
+[02:11:05] Art Bell (recording):  
 To what
 
-[02:11:05] Caller 40:  
+[02:11:05] Caller 40 (recording):  
 Was that guy's name down in Santa with the big beard, and can't think of this guy's name down at KTB.
 
-[02:11:12] Art Bell:  
+[02:11:12] Art Bell (recording):  
 You're not talking about Wolfman.
 
-[02:11:13] Caller 40:  
+[02:11:13] Caller 40 (recording):  
 Yes, you're talking about
 
-[02:11:14] Art Bell:  
+[02:11:14] Art Bell (recording):  
 Yeah. May he rest in peace.
 
-[02:11:16] Caller 40:  
+[02:11:16] Caller 40 (recording):  
 Yeah, oh yeah, he was wonderful.
 
-[02:11:18] Art Bell:  
+[02:11:18] Art Bell (recording):  
 All right, listen, I've got a scoot. Thank, thank you very, very much for the call. Take care. That was Wolfman. May he rest in peace, Wolfman. He's passed on, you know. I got a a piece of email earlier in the day from somebody that tells me that my name there's a a company I guess called California Airchecks, and they airchecked a lot of the people who were in California Radio in years past, and my name is listed as having airchecks on file with this group at 91X where I used to work. Extra. I was back in the days when we had drive down to Tijuana, and so I may be able to get my hands on some extra air checks of when I was there. If I do, I'll play them for you. That would be indeed something. So we'll see. I got that email yesterday, and that would be a little further into my career, so I wouldn't sound quite as beginnerish as I did with the old pirate station down at at Amarillo at Amarillo Air Force Base. That was almost embarrassing to play, and I would actually imagine even some of the extra stuff now might be embarrassing. But I bet I bet it'd be fun to listen to. Father Malachi Martin, Friday night, Saturday morning, right here. He is an official spokesman for the Vatican. He, for thirty years, thirty years, has been doing exorcisms for the church. He's going to be my guest Friday night, Saturday morning. So prepare thyself. That's going to be a rough ride. I sense. West of the Rockies, you're on the air.
 
-[02:13:26] Caller 41:  
+[02:13:26] Caller 41 (recording):  
 Hey, Art Bell, this Italian stallion.
 
-[02:13:28] Art Bell:  
+[02:13:28] Art Bell (recording):  
 Yes, sir.
 
-[02:13:29] Caller 41:  
+[02:13:29] Caller 41 (recording):  
 Did you hear on the top of the hour? I guess England's calling a halt to all handguns. Yeah, they said on the ABC News at three o'clock.
 
-[02:13:36] Art Bell:  
+[02:13:36] Art Bell (recording):  
 They're calling a halt
 
-[02:13:38] Caller 41:  
+[02:13:38] Caller 41 (recording):  
 On all handguns. Yeah, I heard it pretty clearly, so it's pretty shocking. But they've been wanting to do that a long time, so.
 
-[02:13:44] Art Bell:  
+[02:13:44] Art Bell (recording):  
 Well, it's underway in Australia, you know.
 
-[02:13:47] Caller 41:  
+[02:13:47] Caller 41 (recording):  
 But yeah, I just wanted to mention that, and it's good to have the old Charlie Liberal back. He sounded like he came back from the dead.
 
-[02:13:54] Art Bell:  
+[02:13:54] Art Bell (recording):  
 He sounded pretty lively, didn't
 
-[02:13:57] Caller 41:  
+[02:13:57] Caller 41 (recording):  
 He? Yeah, he sure did.
 
-[02:13:58] Art Bell:  
+[02:13:58] Art Bell (recording):  
 Well, it's harder to get through as what it is these days, as I'm sure you've noted.
 
-[02:14:02] Caller 41:  
+[02:14:02] Caller 41 (recording):  
 Yeah, but like you said, I'm not going to miss that debate for all the tea and probably all Europe too.
 
-[02:14:08] Art Bell:  
+[02:14:08] Art Bell (recording):  
 Uh huh.
 
-[02:14:09] Caller 41:  
+[02:14:09] Caller 41 (recording):  
 But anyway,
 
-[02:14:10] Art Bell:  
+[02:14:10] Art Bell (recording):  
 Have a good one. In London, they they have a lot of tea in London, more than guns apparently.
 
-[02:14:14] Caller 41:  
+[02:14:14] Caller 41 (recording):  
 Yeah, but they did ban that, so you might want to see if the other callers heard that.
 
-[02:14:18] Art Bell:  
+[02:14:18] Art Bell (recording):  
 Well, English have a lot of trouble with T.
 
-[02:14:22] Caller 41:  
+[02:14:22] Caller 41 (recording):  
 Yeah, but they've called a halt to all handguns. It kind of shocked me when I heard that at the top of the hour.
 
-[02:14:27] Art Bell:  
+[02:14:27] Art Bell (recording):  
 All right, I appreciate the call. Thank you. They called a halt. You mean they banned all handguns? Got to turn them in, huh? We are working on a project that will have this program delivered to all of the British Isles for two hours every night. In turn, our network is going to carry two hours of the British Talk Radio at another time segment during the day, and so it's kind of a like a student exchange, except with broadcasting, so eventually we're going to be on the air in all of Britain, and that'll be something, won't it? That would be nice. Anybody in England right now? Let me give out my my number, if you wouldn't mind my international number. If you're in England, if you're in Britain, and you're listening to us right now, how about a call? I would absolutely love it. Anybody in Britain, call us now. And the way you do it, toll free, it won't cost you a penny. Is get hold of the AT&T operator there, or get the AT&T USA direct country code, and then call eight hundred eight nine three zero nine zero three. Somebody ought to be listening on the internet in Britain. Call us, eight hundred eight nine three zero nine zero three. Let me give that one more time. Get hold of the AT&T operator, and tell her you want to call eight hundred eight nine three zero nine zero three, in the good old USA, and it will be toll free. It will not cost you a penny from anywhere in the world. So they're going to ban all handguns, are they? In jolly old, this is Premier Networks.
 
-[02:17:00] Art Bell:  
+[02:17:00] Art Bell (recording):  
 East of the Rockies, you're on the air. Good morning. Yeah, art is
 
-[02:17:03] Caller 42 (Bob):  
+[02:17:03] Caller 42 (Bob) (recording):  
 Bob in Central Indiana. How you
 
-[02:17:05] Art Bell:  
+[02:17:05] Art Bell (recording):  
 Doing this morning? Well, I'm well. I don't know. Things are going downhill. There's the smoking thing, and now they're banning guns altogether in England. I understand, and I don't know. It's just a bad day.
 
-[02:17:16] Caller 42 (Bob):  
+[02:17:16] Caller 42 (Bob) (recording):  
 Well, I guess I might cheer you up here a little bit. I heard something on the radio the other day that I just got to pass it on to you. It could affect some real changes in the government. All elections will be held the Tuesday after April the fifteenth.
 
-[02:17:32] Art Bell:  
+[02:17:32] Art Bell (recording):  
 What do you think? Think it might work? I do. I do because I I personally am in a foul mood for actually weeks following April fifteenth. Oh yeah. I I've determined that I will not pay my taxes until that final day. I hold on to it. Oh, same here. You know, for as long as I can. Why should they get interest when I can get it? That's right. And then when I have to sit down and I have to write the check, I'm really angry for a while.
 
-[02:17:57] Caller 42 (Bob):  
+[02:17:57] Caller 42 (Bob) (recording):  
 Oh yeah.
 
-[02:17:58] Art Bell:  
+[02:17:58] Art Bell (recording):  
 And then I forget.
 
-[02:17:59] Caller 42 (Bob):  
+[02:17:59] Caller 42 (Bob) (recording):  
 Yeah. yeah. It just makes too much sense. It'll never happen.
 
-[02:18:02] Art Bell:  
+[02:18:02] Art Bell (recording):  
 That's correct. They're not. They're not fools. Yeah. You
 
-[02:18:06] Caller 42 (Bob):  
+[02:18:06] Caller 42 (Bob) (recording):  
 Have a good day, Art.
 
-[02:18:06] Art Bell:  
+[02:18:06] Art Bell (recording):  
 All right. Well, you too, sir. Thanks for cheering me up. That's right. If they held the elections the first Tuesday after April fifteenth, it'd be, it'd be a whole different tune out there, wouldn't it? But they're not that dumb. They're not going to do that. They know that we have short memories, relatively short. Now, when I'm forced to think about it, I can recall my anger, and I'm sure you can too. But it doesn't last, does it? You forget. And if they weren't taking it from you in small parts, contract employees know this is true. At the end of the year, they get generally hit for, well, they get lots of trouble because they go and they spend their money and they forget about the tax and then it comes and bites them. You know where on April fifteenth. Wildcard line, you're on the air.
 
-[02:18:52] Caller 43:  
+[02:18:52] Caller 43 (recording):  
 Art.
 
-[02:18:53] Art Bell:  
+[02:18:53] Art Bell (recording):  
 Yes.
 
-[02:18:54] Caller 43:  
+[02:18:54] Caller 43 (recording):  
 Hey, you know the Second Amendment has actually been repealed.
 
-[02:18:58] Art Bell:  
+[02:18:58] Art Bell (recording):  
 Ah, when did that occur?
 
-[02:19:00] Caller 43:  
+[02:19:00] Caller 43 (recording):  
 Well, it occurred when the Supreme Court quit hearing any cases on it.
 
-[02:19:05] Art Bell:  
+[02:19:05] Art Bell (recording):  
 Well, I'll tell you something. It it may be well that they're not hearing cases on it, because there may be a case to suggest that it would be a states' rights issue, and that the Supreme Court would say the Second Amendment only applies state by state. I once asked, I interviewed Judge Bork, and that's what he said. That's what he said he believed.
 
-[02:19:33] Caller 43:  
+[02:19:33] Caller 43 (recording):  
 It could be the Tenth Amendment does give us that.
 
-[02:19:36] Art Bell:  
+[02:19:36] Art Bell (recording):  
 So I wouldn't be in too much of a hurry, especially in the present climate.
 
-[02:19:42] Caller 43:  
+[02:19:42] Caller 43 (recording):  
 Yeah, but for to the last three years, the Supreme Court has refused to hear any case on the Second Amendment.
 
-[02:19:46] Art Bell:  
+[02:19:46] Art Bell (recording):  
 That's what I said. You may, you probably ought to be saying thank you, because that leaves it in a gray area. If it goes to the court, that could be it.
 
-[02:19:54] Caller 43:  
+[02:19:54] Caller 43 (recording):  
 Yeah. Hey, on a lighter note, that that conference call you had the other day with with oh two or three people that was that was really fascinating.
 
-[02:20:06] Art Bell:  
+[02:20:06] Art Bell (recording):  
 What What are you referring to?
 
-[02:20:07] Caller 43:  
+[02:20:07] Caller 43 (recording):  
 Oh, the the conference call with I was trying to think about the pyramids and everything.
 
-[02:20:13] Art Bell:  
+[02:20:13] Art Bell (recording):  
 Oh yes, yes, yes, yes. Oh, you mean the Graham Hancock, Robert Buvall, Richard C. Hoagland extravaganza?
 
-[02:20:19] Caller 43:  
+[02:20:19] Caller 43 (recording):  
 Oh, that was that was fantastic.
 
-[02:20:23] Art Bell:  
+[02:20:23] Art Bell (recording):  
 Well, it was. A lot of people misunderstood. It was such a critical, important thing that was actually being argued. They thought we should have done the show on what might have been under the Sphinx or in the pyramids or whatever. But what was being argued was near-term, extremely important. And so some people were disappointed. They said, " Well, they want to talk about what was in there, not the politics of what was going to be done to get in there." But it's so right on top of us that it was an important argument, very important.
 
-[02:20:53] Caller 43:  
+[02:20:53] Caller 43 (recording):  
 Oh, right. But I had kind of a philosophy question for you. If you held a conference call and you had like Wayne Green, Richard Hoagland, Stan Dale, and then threw Bill Wattenberg in there just for a little reality. When when the conversation got away from you, it
 
-[02:21:11] Art Bell:  
+[02:21:11] Art Bell (recording):  
 Would it would quickly. Bill Wattenberg would be so angry.
 
-[02:21:14] Caller 43:  
+[02:21:14] Caller 43 (recording):  
 Would there? My my philosophy question is: Would there be a sound associated with that many eyes glazing over at the same time?
 
-[02:21:23] Art Bell:  
+[02:21:23] Art Bell (recording):  
 Ah, yes. Bill Wattenberg exploding. Boom! Thank you very much, sir. Have a
 
-[02:21:31] Caller 43:  
+[02:21:31] Caller 43 (recording):  
 Good one, Art.
 
-[02:21:31] Art Bell:  
+[02:21:31] Art Bell (recording):  
 Take care. Yeah, the explosion of Bill Wattenberg. First time caller line, you're on the air. Hello,
 
-[02:21:39] Caller 44 (Scott):  
+[02:21:39] Caller 44 (Scott) (recording):  
 Arden Prump.
 
-[02:21:40] Art Bell:  
+[02:21:40] Art Bell (recording):  
 Arden Prump. Yes. This
 
-[02:21:42] Caller 44 (Scott):  
+[02:21:42] Caller 44 (Scott) (recording):  
 Is this is Scott in Reno.
 
-[02:21:43] Art Bell:  
+[02:21:43] Art Bell (recording):  
 All right, Scott.
 
-[02:21:43] Caller 44 (Scott):  
+[02:21:43] Caller 44 (Scott) (recording):  
 This might be remotely interesting to you, but I think I've discovered something that contributed to some of your success.
 
-[02:21:49] Art Bell:  
+[02:21:49] Art Bell (recording):  
 What?
 
-[02:21:50] Caller 44 (Scott):  
+[02:21:50] Caller 44 (Scott) (recording):  
 Well, I made a phone call earlier this evening. Actually, yesterday evening, and I was put on hold, and I could hear a voice in the background. And I and I tried to study into the voice and discovered that it was your voice.
 
-[02:22:02] Art Bell:  
+[02:22:02] Art Bell (recording):  
 I was in the background of
 
-[02:22:03] Caller 44 (Scott):  
+[02:22:03] Caller 44 (Scott) (recording):  
 This. Yeah, apparently I'm picking up the show in the background of my my telephone. Matter of fact, I heard it as I was trying to call you just now. And since you're kind of a radio, I was wondering if you could explain why that's happening.
 
-[02:22:15] Art Bell:  
+[02:22:15] Art Bell (recording):  
 Oh, you mean it's actually on your phone?
 
-[02:22:16] Caller 44 (Scott):  
+[02:22:16] Caller 44 (Scott) (recording):  
 On the
 
-[02:22:16] Art Bell:  
+[02:22:16] Art Bell (recording):  
 Phone. Oh. Oh well, of course I can't hear it because I'm doing it. So. Right. Yes. Where Where are you calling from?
 
-[02:22:25] Caller 44 (Scott):  
+[02:22:25] Caller 44 (Scott) (recording):  
 Reno.
 
-[02:22:26] Art Bell:  
+[02:22:26] Art Bell (recording):  
 Reno. how far from KOH's towers are you?
 
-[02:22:30] Caller 44 (Scott):  
+[02:22:30] Caller 44 (Scott) (recording):  
 Well, I'm in Northwest Reno. I'm not quite sure where they're located.
 
-[02:22:33] Art Bell:  
+[02:22:33] Art Bell (recording):  
 Well, the the easy answer is probably you're not very far from their tower, and you're actually picking up the RF from their tower. Another answer might be that we have infected, as a virus would, the entire telephone system.
 
-[02:22:49] Caller 44 (Scott):  
+[02:22:49] Caller 44 (Scott) (recording):  
 That's that's what I thought the answer would be.
 
-[02:22:51] Art Bell:  
+[02:22:51] Art Bell (recording):  
 Well, I I doubt that's it. Probably you're close to their tower is the real answer, and if you put a oh a point oh one capacitor across the telephone receiver, or if you know how to open the phone, put it in there, it'll it'll go away. Oh yeah. Well, in that case, enjoy it.
 
-[02:23:11] Caller 44 (Scott):  
+[02:23:11] Caller 44 (Scott) (recording):  
 Okay.
 
-[02:23:11] Art Bell:  
+[02:23:11] Art Bell (recording):  
 You know if KOH, well, no, if they go off, you wouldn't hear it.
 
-[02:23:14] Caller 44 (Scott):  
+[02:23:14] Caller 44 (Scott) (recording):  
 Well, thank you very much.
 
-[02:23:15] Art Bell:  
+[02:23:15] Art Bell (recording):  
 Call KOH and thank them.
 
-[02:23:16] Caller 44 (Scott):  
+[02:23:16] Caller 44 (Scott) (recording):  
 Okay.
 
-[02:23:17] Art Bell:  
+[02:23:17] Art Bell (recording):  
 All right. Thank you. See you later. Wildcard line, you're on the air. Hello.
 
-[02:23:21] Caller 45:  
+[02:23:21] Caller 45 (recording):  
 Hello, Art. I have the deepest respect for you, and I would never intentionally say anything to offend you.
 
-[02:23:29] Art Bell:  
+[02:23:29] Art Bell (recording):  
 This is usually the kind of thing you said just before the other shoe falls. However.
 
-[02:23:33] Caller 45:  
+[02:23:33] Caller 45 (recording):  
 I am so sorry if I upset you last night when I called.
 
-[02:23:38] Art Bell:  
+[02:23:38] Art Bell (recording):  
 Well, what did we talk about,
 
-[02:23:39] Caller 45:  
+[02:23:39] Caller 45 (recording):  
 Remind me? I'm the jerk who told you that joke about that I said that I bleached was clean, and I really did.
 
-[02:23:46] Art Bell:  
+[02:23:46] Art Bell (recording):  
 It wasn't though. It wasn't clean.
 
-[02:23:49] Caller 45:  
+[02:23:49] Caller 45 (recording):  
 It was cleaner than what that that would be nicotine cop said when he compared smoking to urinating in public. Well, no,
 
-[02:24:00] Art Bell:  
+[02:24:00] Art Bell (recording):  
 It it really wasn't. I mean,
 
-[02:24:02] Caller 45:  
+[02:24:02] Caller 45 (recording):  
 It didn't have any vulgar words.
 
-[02:24:04] Art Bell:  
+[02:24:04] Art Bell (recording):  
 Well, no, but you know, clearly it was not clean. I mean, you, I, I did come out and say, " Is it clean?" Remember?
 
-[02:24:12] Caller 45:  
+[02:24:12] Caller 45 (recording):  
 Yeah.
 
-[02:24:12] Art Bell:  
+[02:24:12] Art Bell (recording):  
 Well, and you said, " Oh, yes, it is."
 
-[02:24:14] Caller 45:  
+[02:24:14] Caller 45 (recording):  
 I really, honestly believed it was clean. I was didn't plan to be a crank caller. Oh,
 
-[02:24:19] Art Bell:  
+[02:24:19] Art Bell (recording):  
 You're not a crank caller. You just
 
-[02:24:21] Caller 45:  
+[02:24:21] Caller 45 (recording):  
 Tell you that we love you.
 
-[02:24:23] Art Bell:  
+[02:24:23] Art Bell (recording):  
 Oh no! Look, no problem. You're not a crank caller. These things just slip out. I understand.
 
-[02:24:28] Caller 45:  
+[02:24:28] Caller 45 (recording):  
 Okay. Well, I I do have another one for you, but you wouldn't trust me, would you?
 
-[02:24:32] Art Bell:  
+[02:24:32] Art Bell (recording):  
 No. No.
 
-[02:24:33] Caller 45:  
+[02:24:33] Caller 45 (recording):  
 This one was told by my my sweet seventy six year old mom.
 
-[02:24:38] Art Bell:  
+[02:24:38] Art Bell (recording):  
 Yeah, sure. Yeah, I bet. Yeah, your sweet seventy six year old. So
 
-[02:24:41] Caller 45:  
+[02:24:41] Caller 45 (recording):  
 We keep listening right now. So hi, mom. I love you, and we'll continue to keep listening to you. Have a good night, Aris.
 
-[02:24:48] Art Bell:  
+[02:24:48] Art Bell (recording):  
 See you later, my sweet seventy-six-year-old mom. Ha! What a lead-in. Burned once, twice shy, dear. East of the Rockies, you're on the air. Hello.
 
-[02:24:58] Caller 46:  
+[02:24:58] Caller 46 (recording):  
 Yes, I got a comment about that smoky thing in Maryland.
 
-[02:25:00] Art Bell:  
+[02:25:00] Art Bell (recording):  
 Yes.
 
-[02:25:02] Unknown Speaker 18:  
+[02:25:02] Unknown Speaker 18 (recording):  
 What
 
-[02:25:03] Caller 46:  
+[02:25:03] Caller 46 (recording):  
 About it's your own private property? How come you can't smoke on that?
 
-[02:25:06] Art Bell:  
+[02:25:06] Art Bell (recording):  
 Because it's outside.
 
-[02:25:08] Caller 46:  
+[02:25:08] Caller 46 (recording):  
 But it's your property. Isn't there a constitutional sum in the constitution?
 
-[02:25:11] Art Bell:  
+[02:25:11] Art Bell (recording):  
 Well, do you own the air? Property. Well, do you own the air?
 
-[02:25:14] Caller 46:  
+[02:25:14] Caller 46 (recording):  
 You own the property. You're smoking.
 
-[02:25:16] Art Bell:  
+[02:25:16] Art Bell (recording):  
 That doesn't matter. Do you own the air?
 
-[02:25:18] Caller 46:  
+[02:25:18] Caller 46 (recording):  
 Not really.
 
-[02:25:18] Art Bell:  
+[02:25:18] Art Bell (recording):  
 That's right. You don't own the air. You have no title to the air. You're polluting the air, is what they're going to say.
 
-[02:25:25] Caller 46:  
+[02:25:25] Caller 46 (recording):  
 Okay, one more quick comment about that.
 
-[02:25:27] Art Bell:  
+[02:25:27] Art Bell (recording):  
 And I think what we should do is have sovereignty of immediate airspace.
 
-[02:25:32] Caller 46:  
+[02:25:32] Caller 46 (recording):  
 Exactly. It's
 
-[02:25:32] Art Bell:  
+[02:25:32] Art Bell (recording):  
 The only way that it's you know, but it doesn't work that way. I mean, you can't shoot down airplanes and helicopters fly over your house, right?
 
-[02:25:39] Caller 46:  
+[02:25:39] Caller 46 (recording):  
 Correct.
 
-[02:25:40] Art Bell:  
+[02:25:40] Art Bell (recording):  
 So you have no sovereignty of the air.
 
-[02:25:42] Caller 46:  
+[02:25:42] Caller 46 (recording):  
 That's correct. I didn't think of it that way. But getting to another point, if they're saying that this is bad for you, people say abortion is bad for you. Why can't they outlaw abortion then?
 
-[02:25:55] Art Bell:  
+[02:25:55] Art Bell (recording):  
 Well, because they want to do what they want to do, and that's all there is to it.
 
-[02:26:01] Caller 46:  
+[02:26:01] Caller 46 (recording):  
 They say it's okay to do something to have abortions to do. You
 
-[02:26:04] Art Bell:  
+[02:26:04] Art Bell (recording):  
 Know, it would be it would be interesting to see what the U.S. Supreme Court would say about a law that bans smoking outside. I think it would be struck down myself.
 
-[02:26:14] Caller 46:  
+[02:26:14] Caller 46 (recording):  
 I do you
 
-[02:26:16] Art Bell:  
+[02:26:16] Art Bell (recording):  
 Very much. The U.S. Supreme Court says abortion is legal, and I believe, I believe, that any law against smoking outside would be just flat unconstitutional. But what do I know? First time caller line, you're on the air.
 
-[02:26:52] Caller 47:  
+[02:26:52] Caller 47 (recording):  
 Yes, Art. It's funny because I was just going to call and tell you about my real talk.
 
-[02:26:57] Art Bell:  
+[02:26:57] Art Bell (recording):  
 Oh yes, really.
 
-[02:26:58] Caller 47:  
+[02:26:58] Caller 47 (recording):  
 I love it.
 
-[02:26:59] Art Bell:  
+[02:26:59] Art Bell (recording):  
 I
 
-[02:26:59] Caller 47:  
+[02:26:59] Caller 47 (recording):  
 Have had it for about a year now, and I love it. And I've got the best library in the world of tape.
 
-[02:27:05] Art Bell:  
+[02:27:05] Art Bell (recording):  
 Well, anybody who's got real talk loves it. You know, I mean, it's just a hot item to have.
 
-[02:27:10] Caller 47:  
+[02:27:10] Caller 47 (recording):  
 Well, I'll tell you one of my problems. I was, I taped Major Dames the other night.
 
-[02:27:15] Art Bell:  
+[02:27:15] Art Bell (recording):  
 Right.
 
-[02:27:16] Caller 47:  
+[02:27:16] Caller 47 (recording):  
 And I had a ninety-minute tape in the thing.
 
-[02:27:18] Art Bell:  
+[02:27:18] Art Bell (recording):  
 Right.
 
-[02:27:19] Caller 47:  
+[02:27:19] Caller 47 (recording):  
 And at the very end of the tape, you had asked him about the chupacabra and also the strange animal in Egypt.
 
-[02:27:29] Art Bell:  
+[02:27:29] Art Bell (recording):  
 Yes.
 
-[02:27:30] Caller 47:  
+[02:27:30] Caller 47 (recording):  
 And he was about to answer, and the tape came to an end. And I've been hanging since then. Could you take a minute on the show? I'm going to hang up and kind of just tell me what he said.
 
-[02:27:43] Art Bell:  
+[02:27:43] Art Bell (recording):  
 No, I I can't.
 
-[02:27:45] Caller 47:  
+[02:27:45] Caller 47 (recording):  
 You can.
 
-[02:27:46] Art Bell:  
+[02:27:46] Art Bell (recording):  
 No.
 
-[02:27:46] Caller 47:  
+[02:27:46] Caller 47 (recording):  
 Oh dear.
 
-[02:27:48] Art Bell:  
+[02:27:48] Art Bell (recording):  
 Well, I'm kidding. I really could. I shouldn't because I don't want to get it wrong. I remember indeed the strange animals in Egypt, and I think what I asked him was, is there going to be more of this, more mutant animals, deformed animals? Uh huh. And he said, oh yes. Basically, he said yes. So all the signs we're seeing the mutated frogs, all the rest of it is just the barest beginning.
 
-[02:28:19] Caller 47:  
+[02:28:19] Caller 47 (recording):  
 And did he say that this was a mutation, or was he implying that?
 
-[02:28:24] Art Bell:  
+[02:28:24] Art Bell (recording):  
 Yes.
 
-[02:28:25] Caller 47:  
+[02:28:25] Caller 47 (recording):  
 Okay. Thank you. Now I can sleep.
 
-[02:28:28] Art Bell:  
+[02:28:28] Art Bell (recording):  
 Can you really?
 
-[02:28:29] Caller 47:  
+[02:28:29] Caller 47 (recording):  
 Yeah.
 
-[02:28:30] Art Bell:  
+[02:28:30] Art Bell (recording):  
 Even when you imagine that one of those mutant things might be crawling or slithering under your door.
 
-[02:28:36] Caller 47:  
+[02:28:36] Caller 47 (recording):  
 Well, so far I haven't.
 
-[02:28:37] Art Bell:  
+[02:28:37] Art Bell (recording):  
 Worried about. Headed for your bedroom. Up the bedpost into the bed.
 
-[02:28:40] Caller 47:  
+[02:28:40] Caller 47 (recording):  
 I'm in Colorado.
 
-[02:28:41] Art Bell:  
+[02:28:41] Art Bell (recording):  
 In bed with you.
 
-[02:28:43] Caller 47:  
+[02:28:43] Caller 47 (recording):  
 I haven't heard about him here yet.
 
-[02:28:44] Art Bell:  
+[02:28:44] Art Bell (recording):  
 Ah, well, that's right. We have
 
-[02:28:45] Caller 47:  
+[02:28:45] Caller 47 (recording):  
 Animal mutations, but we don't have those kinds.
 
-[02:28:50] Art Bell:  
+[02:28:50] Art Bell (recording):  
 All right, thanks very much for the call. Can you imagine being in bed, alone, and feeling something slithering up the bed, moving, actually moving the bed, having enough weight to move the bed, headed toward you in the bed. West of the Rockies, you're on the air.
 
-[02:29:09] Caller 48:  
+[02:29:09] Caller 48 (recording):  
 Hello, Art. How you doing, Doc?
 
-[02:29:10] Art Bell:  
+[02:29:10] Art Bell (recording):  
 I'm doing all right. Turn your radio off.
 
-[02:29:12] Caller 48:  
+[02:29:12] Caller 48 (recording):  
 Okay. Yeah, I've been listening to your show for about two weeks now. I just listened to it by accident the other day.
 
-[02:29:18] Art Bell:  
+[02:29:18] Art Bell (recording):  
 A lot of people find me by accident,
 
-[02:29:20] Caller 48:  
+[02:29:20] Caller 48 (recording):  
 And I thought it was great. And I heard the I heard this alien show you had.
 
-[02:29:24] Art Bell:  
+[02:29:24] Art Bell (recording):  
 Yes.
 
-[02:29:24] Caller 48:  
+[02:29:24] Caller 48 (recording):  
 And I thought it was real cool. And I was wondering how often do you do that?
 
-[02:29:28] Art Bell:  
+[02:29:28] Art Bell (recording):  
 When the mood strikes. You mean when I opened the alien line?
 
-[02:29:31] Caller 48:  
+[02:29:31] Caller 48 (recording):  
 Yeah, that was really great. Really. I liked, and I wondered if any way I can get like copies of your show.
 
-[02:29:38] Art Bell:  
+[02:29:38] Art Bell (recording):  
 Yes. Should I give you the number?
 
-[02:29:40] Caller 48:  
+[02:29:40] Caller 48 (recording):  
 Yeah, if you could.
 
-[02:29:41] Art Bell:  
+[02:29:41] Art Bell (recording):  
 All right. It's one eight hundred. Uh huh. Are you writing? Uh huh. One eight hundred. Uh huh. Nine one seven. Nine one seven. Four two seven eight. Four two seven eight. Four two seven eight. All righty. Thanks, guy. All right. Take care. What is it with this alien line, everybody loves the alien line. East of the Rockies, you're on the air. Hello.
 
-[02:30:05] Caller 49 (Mike):  
+[02:30:05] Caller 49 (Mike) (recording):  
 Hello, Art.
 
-[02:30:06] Art Bell:  
+[02:30:06] Art Bell (recording):  
 Yes, sir.
 
-[02:30:08] Caller 49 (Mike):  
+[02:30:08] Caller 49 (Mike) (recording):  
 It's Mike, Nashville.
 
-[02:30:09] Art Bell:  
+[02:30:09] Art Bell (recording):  
 Hi, Mike.
 
-[02:30:11] Caller 49 (Mike):  
+[02:30:11] Caller 49 (Mike) (recording):  
 Sitting down, enjoying a good cigarette. Just got to getting breakfast done.
 
-[02:30:15] Art Bell:  
+[02:30:15] Art Bell (recording):  
 Well, I'm going to have to arrest you at a distance. Tell
 
-[02:30:19] Caller 49 (Mike):  
+[02:30:19] Caller 49 (Mike) (recording):  
 You what, I like my tobacco, and I like my coffee. I like my eye opener in the morning. I get up real early. And
 
-[02:30:27] Art Bell:  
+[02:30:27] Art Bell (recording):  
 You're just in all kinds of violation here. Now we're talking. Everything I do is wrong.
 
-[02:30:30] Caller 49 (Mike):  
+[02:30:30] Caller 49 (Mike) (recording):  
 What's that song, Alan Jackson got? Everything I love is killing me.
 
-[02:30:34] Art Bell:  
+[02:30:34] Art Bell (recording):  
 Yeah, that's right.
 
-[02:30:36] Caller 49 (Mike):  
+[02:30:36] Caller 49 (Mike) (recording):  
 Hey, listen. I heard you getting chastised the other night for expressing your opinion on maybe not voting.
 
-[02:30:44] Art Bell:  
+[02:30:44] Art Bell (recording):  
 Yeah, well, actually, voting none of the above-that's right. I don't care. I mean, people chastise me all they want.
 
-[02:30:49] Caller 49 (Mike):  
+[02:30:49] Caller 49 (Mike) (recording):  
 Listen, I don't know whether people realize that or not. I watch a lot of our local council meetings here on public TV, and then I watch C-SPAN. Our senators and our congressmen and our councilmen, on many occasions, they don't exercise their right to vote. They call it an abstention.
 
-[02:31:07] Art Bell:  
+[02:31:07] Art Bell (recording):  
 I know.
 
-[02:31:08] Caller 49 (Mike):  
+[02:31:08] Caller 49 (Mike) (recording):  
 And you know, maybe politically correct, you should just say I'm going to
 
-[02:31:14] Art Bell:  
+[02:31:14] Art Bell (recording):  
 Abstain. Well, I could say that. I'd still get, you know, I look. I learned a long time ago that whenever you say anything new or go against the grain, you're going to take hell in heat for it, and I'm used to it. I don't care anymore. I'm getting too old to care. I don't think there's a penny's worth of difference between the way these two guys are going to govern.
 
-[02:31:35] Caller 49 (Mike):  
+[02:31:35] Caller 49 (Mike) (recording):  
 No, and I'll tell you what I wish you'd do. It'd be interesting. Call the bookmakers, odds makers out there in Vegas, and get a line on the election as it stands today.
 
-[02:31:44] Art Bell:  
+[02:31:44] Art Bell (recording):  
 They don't make book on it.
 
-[02:31:46] Caller 49 (Mike):  
+[02:31:46] Caller 49 (Mike) (recording):  
 They don't.
 
-[02:31:46] Art Bell:  
+[02:31:46] Art Bell (recording):  
 No, that's one thing they can't. Well, they don't do.
 
-[02:31:48] Caller 49 (Mike):  
+[02:31:48] Caller 49 (Mike) (recording):  
 I've heard it. I thought I'd heard it mentioned on other talk radios, but it would be interesting to see if it changed one one iota after the debate tonight. There's nothing that the Republicans have done to cause the Democratic campaign to get on the defensive, and they're not going to do it now. You know, they're not going to throw no hail mary tonight. And I've done sacrificed two good ball games to watch these first two, and now they've got the hype on this one and all. And I guess I'm going to do the same thing tonight and not watch the Braves and the Cardinals for a while.
 
-[02:32:18] Art Bell:  
+[02:32:18] Art Bell (recording):  
 I wouldn't do that. I mean, that's what they make-that's what they make VCRs for.
 
-[02:32:22] Caller 49 (Mike):  
+[02:32:22] Caller 49 (Mike) (recording):  
 And if I got a piece of that rock, they're offering five thousand dollars for. I believe I'd just call old Michael Jackson and maybe get a million from him, let him put it in his den.
 
-[02:32:29] Art Bell:  
+[02:32:29] Art Bell (recording):  
 Well, I'm not sure Michael'd cough it up, but I'll tell you what-somebody else would cough up far more than five thousand dollars. So I'm telling my listeners: if you find that meteorite, don't call NASA. Don't call NASA. I wasn't
 
-[02:32:40] Caller 49 (Mike):  
+[02:32:40] Caller 49 (Mike) (recording):  
 Beginning to call them first. There's too many other people I'd call first. I wouldn't want them to know I had it.
 
-[02:32:46] Art Bell:  
+[02:32:46] Art Bell (recording):  
 And I wonder if you refused to sell it to them for the five grand. It's my opinion they'd come, probably just take it.
 
-[02:32:55] Caller 49 (Mike):  
+[02:32:55] Caller 49 (Mike) (recording):  
 Well, they would use the same ruling that they're using on this smoking thing in Maryland. They would-they would probably say it's for the protection. You know, they'd use the their right is for for protecting the general public and all that because there might be a hazard to that.
 
-[02:33:11] Art Bell:  
+[02:33:11] Art Bell (recording):  
 I'm sure they would. They'd come
 
-[02:33:12] Caller 49 (Mike):  
+[02:33:12] Caller 49 (Mike) (recording):  
 Up with something along those lines.
 
-[02:33:14] Art Bell:  
+[02:33:14] Art Bell (recording):  
 I got a question for you. All right. Does Crystal Gale live in Nashville?
 
-[02:33:18] Caller 49 (Mike):  
+[02:33:18] Caller 49 (Mike) (recording):  
 Yes. She does. Yeah, she has a she has a business here. Other than you know her music business now, she's got a shop out on the other side of town from where I'm at, and it's called Crystal's, and she sells all kinds of imported crystal knickknacks and
 
-[02:33:32] Art Bell:  
+[02:33:32] Art Bell (recording):  
 Stuff. You're a kid.
 
-[02:33:32] Caller 49 (Mike):  
+[02:33:32] Caller 49 (Mike) (recording):  
 Yeah, and does does a a real good business out there and everything.
 
-[02:33:36] Art Bell:  
+[02:33:36] Art Bell (recording):  
 A lady who works with her sent me an autographed photograph of her.
 
-[02:33:39] Caller 49 (Mike):  
+[02:33:39] Caller 49 (Mike) (recording):  
 Yeah, I heard that on your show the other
 
-[02:33:41] Art Bell:  
+[02:33:41] Art Bell (recording):  
 Night. God, that woman has the most beautiful hair.
 
-[02:33:44] Caller 49 (Mike):  
+[02:33:44] Caller 49 (Mike) (recording):  
 Your her hair. I used to book a little music. I used to be a talent agent, Art.
 
-[02:33:48] Art Bell:  
+[02:33:48] Art Bell (recording):  
 Uh huh.
 
-[02:33:49] Caller 49 (Mike):  
+[02:33:49] Caller 49 (Mike) (recording):  
 And one of the ladies I worked with in the office, she got her hair fixed at the same place that Crystal does. And she was down there, and she was talking about it one day. And I had to pick her up one day too, and we were going to lunch. So I went in to get the the lady that I worked with. Crystal was in there getting her hair done, and she had six beauticians. They were rolling her hair, and they were using these forty-six ounce cans like tomato juice and lime juice and things come in.
 
-[02:34:20] Art Bell:  
+[02:34:20] Art Bell (recording):  
 Ah, you're kidding.
 
-[02:34:21] Caller 49 (Mike):  
+[02:34:21] Caller 49 (Mike) (recording):  
 To roll her hair around, they were standing back, you know, like six feet, rolling her hair up on that, and she was all laid out, and it was an all day job for her. She had an appearance or something.
 
-[02:34:31] Art Bell:  
+[02:34:31] Art Bell (recording):  
 Woman has the face of an angel. Listen, I got to go. My program is over. So from Music City, there you get say, you know what?
 
-[02:34:38] Caller 49 (Mike):  
+[02:34:38] Caller 49 (Mike) (recording):  
 From Music City, USA, and the future home of the Houston Oilers and the High Desert, North America. Good night.
 
-[02:34:45] Art Bell:  
+[02:34:45] Art Bell (recording):  
 Oh, that's done so well. I I couldn't top that at all. Good night.
