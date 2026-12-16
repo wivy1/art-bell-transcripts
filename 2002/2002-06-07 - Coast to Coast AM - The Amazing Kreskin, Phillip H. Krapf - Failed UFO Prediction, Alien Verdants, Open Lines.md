@@ -2042,10 +2042,10 @@ Right,
 And turned into to the fan blades, which is then released to the second chamber.
 
 [02:08:32] Art Bell:  
-I
+I understand.
 
 [02:08:33] Caller 18 (Gary):  
-Understand. Because of that gap, there's there's going to be a constant pull.
+Because of that gap, there's there's going to be a constant pull.
 
 [02:08:36] Art Bell:  
 No, I understand. It's sure there is, but and I appreciate your call, and you follow up with me with email, and I'm glad to look at it. And there may be an aspect of it I don't understand, but it just seems to me that the the barometric pressure difference for 1500 feet, you know, unless there's some process that is ongoing from that, which you seem to be suggesting that that accounts for more than just a pressure difference, I don't see. It's not exactly Niagara Falls, you know. So, I'd have to see it, and I'd have to know more. Send me email. Well, my email address is Art Bell, A R T B E L L at mindspring dot com. That's Art Bell at mindspring dot com, or Art Bell at aol dot com will work as well. First time caller line, you're on the air. Hello.
@@ -2063,10 +2063,10 @@ Hi. Yeah, Mark here. I'm an over the road truck driver.
 I can tell, and you're on a cell phone, aren't you?
 
 [02:09:31] Caller 19 (Mark):  
-Yes, sir, I
+Yes, sir, I am.
 
 [02:09:32] Art Bell:  
-Am. I'm not a cell phone that has taken a step backwards for humanity.
+A cell phone that has taken a step backwards for humanity.
 
 [02:09:37] Caller 19 (Mark):  
 I was. I got a constant problem in trying to get you in all the time, and one night I was late. In the middle of May here I was surfing through the channels and I thought I found you and I found another station. They were talking about Planet X.
