@@ -1060,8 +1060,11 @@ It does appear to be a skull. There's no question about that. But again, the hum
 [02:15:31] Caller 9 (Shane):  
 Hi, Mr. Bell, Professor Bell. How you gentlemen doing tonight?
 
-[02:15:35] Art Bell:  
-Hello. The bells are fine.
+[02:15:35] Jim Bell:  
+Hello.
+
+[02:15:36] Art Bell:  
+The bells are fine.
 
 [02:15:37] Caller 9 (Shane):  
 Oh, great! Real quick, two part question. Do any of the rovers have capabilities to record or measure sound in any scientific way, and in your professional opinion, why aren't these billion-dollar machines programmed to record, you know, such basic operations, which, in my novice mind, you know, would be easy to do? I would imagine.
