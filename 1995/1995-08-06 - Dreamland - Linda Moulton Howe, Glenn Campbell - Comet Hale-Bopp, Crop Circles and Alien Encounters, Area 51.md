@@ -1369,7 +1369,7 @@ Now back to the man who knows about it, Glenn Campbell. Glenn, are you there?
 I'm here.
 
 [01:35:44] Art Bell:  
-Good. Let's go east to the Rockies and say hi. You're on the air with Glenn Campbell. Where are you calling from, please?
+Good. Let's go east of the Rockies and say hi. You're on the air with Glenn Campbell. Where are you calling from, please?
 
 [01:35:51] Caller 12:  
 Vermont.
