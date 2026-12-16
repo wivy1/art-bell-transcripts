@@ -1705,37 +1705,37 @@ Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. Eas
 [02:27:08] Art Bell:  
 Morning, everybody. How you holding up, huh? Try and imagine in the depths of the ocean, almost a half a mile below Cuba. There's a city. Now, what do you think that might be, huh? We'll be right back. One more segment. All right. For those of you who would like to see it and read the entire article, let me give you a reference. All right. If you will be so kind as to go to my website, artbell, not real hard, `artbell.com`, `www.artbell.com`, and on the left-hand side you will see a section that says Library. Place your cursor above Library and go to News and Web Links. And the very first thing you'll run into over there is Explorers Comb Cuban Seas for Treasure, Comma Mysteries. My webmaster, up at the same hours that I'm up, poor fellow, has found the articles. Matter of fact, there's a Reuters photo that goes with the article, and you can read all about the lost city off western Cuba. Question mark. So be my guest. That's how you get to it. I wanted to back it up by allowing you to read the entire article if you wanted to. I know it sounds fantastic, but it's a legit news article by Reuters, and there it is for you to read. Be my guest. Library, and then to the links. West of the Rockies, you're on the air. Hello.
 
-[02:29:00] Caller 11:  
-Yeah, this is the shadow from Sacramento, Art.
+[02:29:00] Caller 11 (The Shadow):  
+Yeah, this is The Shadow from Sacramento, Art.
 
 [02:29:04] Art Bell:  
-The shadow from Sacramento.
+The Shadow from Sacramento.
 
-[02:29:06] Caller 11:  
+[02:29:06] Caller 11 (The Shadow):  
 Yes, I called you last week. I called you in the past when you used to have. Remember the guy used to have conservative nightmare.
 
 [02:29:12] Art Bell:  
 Oh yes.
 
-[02:29:13] Caller 11:  
-I've been around that long, Connie, but I haven't this is the second call I called since you've been back.
+[02:29:13] Caller 11 (The Shadow):  
+I've been around that long calling you, but I haven't- this is the second call I called since you've been back.
 
 [02:29:17] Art Bell:  
 Getting a little long in the tooth, aren't you?
 
-[02:29:19] Caller 11:  
+[02:29:19] Caller 11 (The Shadow):  
 What's that?
 
 [02:29:20] Art Bell:  
 Getting a little long in the tooth.
 
-[02:29:21] Caller 11:  
+[02:29:21] Caller 11 (The Shadow):  
 Yeah, I just missing one in the front actually. Oh. Anyway, I agree with Bob Larson. In fact, I wanted to call you up and say the same things that Bob Larson. I believe exactly, you know, that a lot of this stuff about the UFOs and stuff.
 
 [02:29:35] Art Bell:  
 Yes.
 
-[02:29:36] Caller 11:  
+[02:29:36] Caller 11 (The Shadow):  
 He said are demons. Demons. Exactly. In fact, I would actually tell you one of the worst things you could do if you ever.
 
 [02:29:42] Art Bell:  
