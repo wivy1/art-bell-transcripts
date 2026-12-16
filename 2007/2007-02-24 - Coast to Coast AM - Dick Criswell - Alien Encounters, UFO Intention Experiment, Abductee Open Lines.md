@@ -1216,7 +1216,7 @@ Which one would you rather hear?
 The more of the most exciting of the two.
 
 [01:32:53] Caller 17 (Lee):  
-Well, I won't say it's exciting, but I was going ENT school last year and my wife was going to ride with me to school, and she got this feeling. She said, "I just," she just said, "You know, I just got this feeling. I got to stay home. I have to stay home." Well, she stayed home, and on my way to school, I got T-boned in the passenger side of my truck.
+Well, I won't say it's exciting, but I was going to EMT school last year and my wife was going to ride with me to school, and she got this feeling. She said, "I just," she just said, "You know, I just got this feeling. I got to stay home. I have to stay home." Well, she stayed home, and on my way to school, I got T-boned in the passenger side of my truck.
 
 [01:33:15] Art Bell:  
 Brother,
