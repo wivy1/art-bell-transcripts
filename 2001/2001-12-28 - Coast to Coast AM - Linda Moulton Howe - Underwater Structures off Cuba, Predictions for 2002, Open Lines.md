@@ -2728,10 +2728,10 @@ A sports prediction? Yes, sir.
 Yes, sir. I'd like to add to that. Barry Sanders coming back and going to the Super Bowl.
 
 [02:26:16] Art Bell:  
-Really? I remember
+Really?
 
 [02:26:17] Caller 32:  
-The number of it.
+I can't remember the number of it.
 
 [02:26:18] Art Bell:  
 Ah, it was early on.
