@@ -770,7 +770,13 @@ Correct.
 And that's what you find.
 
 [01:20:56] Barbara McBeath:  
-Yes, a lot of the times, yes. I recorded a child's voice one time. I was fooling with my tape recorder, and I recorded a little child say, "Can you talk with it?"
+Yes.
+
+[01:20:57] Brendan Cook:  
+A lot of the times, yes.
+
+[01:20:59] Barbara McBeath:  
+I recorded a child's voice one time. I was fooling with my tape recorder, and I recorded a little child say, "Can you talk with it?"
 
 [01:21:09] Art Bell:  
 Meaning, the meaning of that you think would be, could you talk to us with that?
