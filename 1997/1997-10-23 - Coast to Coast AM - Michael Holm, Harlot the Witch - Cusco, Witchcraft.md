@@ -1910,7 +1910,13 @@ So you have more contempt for those who have not made a choice than those who ha
 Respect. At least I can look at a Christian and say, okay, at least you got guts.
 
 [02:53:54] Art Bell:  
-Okay, I think I can respect that. At least you got guts. West of the Rockies, you're on the air with Harlot.
+Okay, I think I can respect that.
+
+[02:53:56] Harlot the Witch:  
+At least you got guts.
+
+[02:53:57] Art Bell:  
+West of the Rockies, you're on the air with Harlot.
 
 [02:53:59] Caller 16:  
 Hi, Art.
