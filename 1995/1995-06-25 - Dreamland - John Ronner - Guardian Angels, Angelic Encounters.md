@@ -1090,7 +1090,7 @@ No, I don't. If they're interested in writing care of the publisher, that's prob
 All right.
 
 [01:45:12] John Ronner:  
-The books themselves are probably pretty widely available. They've been in the chains for years. You Have a Guardian Angel? is the original book that's the old favorite. It talks about many of the things we've covered in this program. I wrote that way back.
+The books themselves are probably pretty widely available. They've been in the chains for years. Do You Have a Guardian Angel? is the original book that's the old favorite. It talks about many of the things we've covered in this program. I wrote that way back.
 
 [01:45:25] Art Bell:  
 You can get that most major bookstores
