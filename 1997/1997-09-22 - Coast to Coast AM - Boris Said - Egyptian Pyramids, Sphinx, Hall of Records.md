@@ -275,7 +275,13 @@ Who? Which they date to when?
 I don't know. I don't think they do. I don't think they can. I don't think there's enough of it. The problem is that you get experts in that field, and they pontificate and they say, "Well, this is the date," and that's where their error is.
 
 [00:45:51] Art Bell:  
-They're guessing. That's right. There really is no way carbon dating and all the rest of that. There's no way.
+They're guessing.
+
+[00:45:51] Boris Said:  
+That's right.
+
+[00:45:52] Art Bell:  
+There really is no way carbon dating and all the rest of that. There's no way.
 
 [00:45:57] Boris Said:  
 Well, I don't know. I mean, I don't know enough about it. I understand that there's a way now of establishing that there's some sort of cosmic radiation and you can measure that if you get the right kind of samples. But again, that's over my head. I what I'm advocating is that we look at these things, and we look at them and not hide them and not pretend that they're not there, and above all, not keep this knowledge from people who are curious, who are interested, who would like to who'd like to have opinions on.
