@@ -1376,13 +1376,10 @@ It's moving right along, sir. Yes.
 And I think I would propose that we're all time travelers as we move along on the Earth.
 
 [01:35:07] Art Bell:  
-Well, in the broadest sense, we are. Yes. Yes, but I'm talking very specifically about the ability to actually traverse time forward or
-
-[01:35:15] Unknown Speaker 6:  
-No?
+Well, in the broadest sense, we are. Yes. Yes, but I'm talking very specifically about the ability to actually traverse time forward or no? I'm thinking. I'm thinking forward, maybe.
 
 [01:35:16] Caller 17 (Ed):  
-I'm thinking. I'm thinking forward, maybe. As we, as humans on the Earth, move on the Earth, at times we're moving in opposition to all these natural movements in the universe. And I think there's a universal time, and as we move on the Earth in opposition to this natural movement, I think we get out of sync with time, and we have all experienced déjà vu. And I believe at some point we get to a point where we've moved enough in opposition that we're out of sync with that universal time, and therefore we experience déjà vu, and so we don't get all out of whack. At some point, we have to come back, and so we experience déjà vu, and we're back into whack with universal time. So I think we're all time travelers at one point or another.
+As we, as humans on the Earth, move on the Earth, at times we're moving in opposition to all these natural movements in the universe. And I think there's a universal time, and as we move on the Earth in opposition to this natural movement, I think we get out of sync with time, and we have all experienced déjà vu. And I believe at some point we get to a point where we've moved enough in opposition that we're out of sync with that universal time, and therefore we experience déjà vu, and so we don't get all out of whack. At some point, we have to come back, and so we experience déjà vu, and we're back into whack with universal time. So I think we're all time travelers at one point or another.
 
 [01:36:15] Art Bell:  
 All right. Well, I don't know if I agree with that. Déjà vu is just the sense that you have been somewhere or done something previously, right? And that's winding a pretty intricate theory around that feeling, which could come from anything. It could be very meaningful or not meaningful at all. Could be just our little neurons firing in a specific way, and you go, you know, like, wow, I've been in this room, or something. It could be simply a sort of a little misfire of a couple of neurons, or it could be something very profound. I don't, I don't know. But that's jumping to quite an elaborate theory regarding the déjà vu experience. West of the Rockies, you're on the air. Hello.
@@ -1417,7 +1414,7 @@ Found it appropriate though. It fits you.
 [01:37:35] Art Bell:  
 No, it doesn't. You know, I am intrigued, but more repulsed by politics. Ah
 
-[01:37:42] Unknown Speaker 7:  
+[01:37:42] Unknown Speaker 6:  
 Well,
 
 [01:37:43] Caller 18 (Joe):  
@@ -1624,16 +1621,16 @@ Okay, yes.
 [01:45:10] Art Bell:  
 We'll make time for your story. I wonder if that has to do with time travel. Good morning, everybody. I'm Art Bell from the High Desert. This is Coast to Coast AM. Doing
 
-[01:45:22] Unknown Speaker 8:  
+[01:45:22] Unknown Speaker 7:  
 Alright? A little driving on
 
-[01:45:29] Unknown Speaker 9:  
+[01:45:29] Unknown Speaker 8:  
 A
 
-[01:45:44] Unknown Speaker 10:  
+[01:45:44] Unknown Speaker 9:  
 You
 
-[01:45:55] Unknown Speaker 9:  
+[01:45:55] Unknown Speaker 8:  
 Love
 
 [01:47:13] Ross Mitchell:  
@@ -2257,7 +2254,7 @@ Three weeks later, you find the doctor is now the PhD has committed suicide.
 [02:17:21] Caller 23:  
 Yeah.
 
-[02:17:21] Unknown Speaker 11:  
+[02:17:21] Unknown Speaker 10:  
 Huh.
 
 [02:17:22] Caller 23:  
