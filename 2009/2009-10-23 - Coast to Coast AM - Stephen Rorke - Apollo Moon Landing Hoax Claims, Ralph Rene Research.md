@@ -241,13 +241,13 @@ Cut nine. Yep.
 [00:54:27] Art Bell:  
 Cut nine. All right. At the studio, if they're quick and nimble, let's have cut nine.
 
-[00:54:35] Patrick Moore:  
+[00:54:35] Patrick Moore (recording):  
 When you looked up at the sky, could you actually see the stars and the solar corona in spite of the glare?
 
-[00:54:42] Neil Armstrong:  
+[00:54:42] Neil Armstrong (recording):  
 We were never able to see stars from the lunar surface or on the daylight side of the moon, by eye without looking through the optics. I don't recall during the period of time that we were photographing the solar corona what stars we could see.
 
-[00:54:58] Michael Collins:  
+[00:54:58] Michael Collins (recording):  
 I don't remember seeing any.
 
 [00:55:01] Stephen Rorke:  
@@ -292,7 +292,7 @@ Yeah. Well, firstly, records show that, and in fact, this is something Rene had 
 [01:02:48] Art Bell:  
 All right, let's play it. That's track 15. Go.
 
-[01:02:55] Peter Jennings:  
+[01:02:55] Peter Jennings (recording):  
 We are going to take a closer look tonight at President Bush's plans for a new American adventure in space.
 
 [01:03:00] Unknown Speaker 1:  
@@ -352,10 +352,10 @@ And then there's the other issue of the you know the LEM itself. We've got this 
 [01:11:51] Art Bell:  
 Go.
 
-[01:11:52] Harold Loden:  
+[01:11:52] Harold Loden (recording):  
 The skin on the crew cabin was very thin, and that was all done because of weight savings. Weight was a very critical item that always had to be considered in anything that you did.
 
-[01:12:04] Gene Kranz:  
+[01:12:04] Gene Kranz (recording):  
 If you really took your finger and poked hard at it, you could poke right through the outer skin of the spacecraft. It was about the thickness of two layers of aluminum foil. But it's kind of thing that you were reasonably cautious that you didn't jab any pointed objects through.
 
 [01:12:26] Stephen Rorke:  
@@ -370,7 +370,7 @@ Which almost brings us from this issue of could you get there? Could you survive
 [01:13:45] Art Bell:  
 Okay, let 'er rip.
 
-[01:13:46] David Groves:  
+[01:13:46] David Groves (recording):  
 I've been involved in image analysis for 25 years now. I did my PhD developing holographic computer techniques for analyzing images. My company Quantum Image Processing use these image processing techniques to extract three dimensional information from two dimensional images used in industry and used in medicine. The NASA pictures that I've analyzed contain many inconsistencies, a whole core of which have no rational explanation or excuse.
 
 [01:14:18] Stephen Rorke:  
@@ -394,7 +394,7 @@ No, it doesn't. No, only protection or a description of the protection provided 
 [01:17:02] Stephen Rorke:  
 Yeah, that is admittedly problematic. In fact, if we look at this magical film, the expert on the entire matter is an individual named H. J. P. Arnold, he tends to counter NASA advocates, especially spokesman Welch. H. J. P. Arnold has a completely different view of this NASA film used. Quite to the contrary, he does not think it contained thin gels and special emulsions. If we play track 26, it's only nine seconds long. It will close the case on the argument against.
 
-[01:17:37] H. J. P. Arnold:  
+[01:17:37] H. J. P. Arnold (recording):  
 It was Kodak film. It was essentially the same as ordinary film at that time. Was essentially the same as ordinary film at that time. The same as ordinary film.
 
 [01:17:46] Stephen Rorke:  
@@ -469,10 +469,10 @@ All right, let's do it.
 [01:25:56] Art Bell:  
 Cut 30.
 
-[01:25:57] Neil Armstrong:  
+[01:25:57] Neil Armstrong (recording):  
 Okay, your PLSS look like it's clear and okay.
 
-[01:26:00] Buzz Aldrin:  
+[01:26:00] Buzz Aldrin (recording):  
 Visibility, as we've said before, is not too great. Okay, I'm on the top step and I can look down over the RCU and landing gear pad. Visibility, as we've said before, is not too great.
 
 [01:26:14] Stephen Rorke:  
@@ -514,7 +514,7 @@ But thank you for having me, Art. It's a pleasure. And thank you, Doctor.
 [01:30:01] Stephen Rorke:  
 Oh, you're welcome. And in fact, to kind of punctuate his point, if in between this next call, Art, if we could play track 31, it's HJP Arnold discussing the enormous contrast problem of the film, and it speaks to this caller's wondering as to how this ladder descent in darkness could appear so bright. In the still pictures, track 31. It's only 10 seconds long.
 
-[01:30:27] H. J. P. Arnold:  
+[01:30:27] H. J. P. Arnold (recording):  
 In the moon, where you have no atmosphere, shadow is black and highlight is really violent. Highlight, so you have an enormous contrast problem.
 
 [01:30:37] Stephen Rorke:  
@@ -892,7 +892,7 @@ Okay, well,
 [02:09:54] Unknown Speaker 2:  
 Well, yes. I was just wondering if you could speak to how difficult it would be to shield a spacecraft or even a spacesuit against different types of radiation.
 
-[02:10:05] Eleanor Blakely:  
+[02:10:05] Eleanor Blakely (recording):  
 Yes, you ask another good question. The only problem is particles undergo a process called fragmentation. So, if a particle comes in and hits like an aluminum shielding, it actually fragments into an array of particles of lower atomic number. So, you actually have a higher fluence on the inside than you would have on the outside.
 
 [02:10:25] Stephen Rorke:  
@@ -955,7 +955,7 @@ Cut 2. You're correct.
 [02:18:51] Art Bell:  
 Okay, let's go.
 
-[02:18:52] Brian O'Leary:  
+[02:18:52] Brian O'Leary (recording):  
 I can't say 100 percent for sure whether these men walked on the moon. It's possible that NASA could have covered it up just in order to cut corners and to be the first to allegedly go to the moon.
 
 [02:19:06] Stephen Rorke:  
@@ -1015,7 +1015,7 @@ Well, just be clear. It's this image I refer to is on Coast to Coast for anyone 
 [02:24:45] Art Bell:  
 Okay, go.
 
-[02:24:46] Jan Lundberg:  
+[02:24:46] Jan Lundberg (recording):  
 Yes, it seems like he's standing in a spotlight, and I can't explain that. That escapes me. Why? So maybe you'll have to find Armstrong and ask him.
 
 [02:24:58] Stephen Rorke:  
