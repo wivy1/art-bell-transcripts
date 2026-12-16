@@ -1354,7 +1354,7 @@ Well, I asked how small a sustainable black hole might be.
 [02:13:17] Richard Massey:  
 Oh yeah, how small? There is a minimum mass needed for it. Well, black holes sort of live by feeding and and slowly get more and more massive.
 
-[02:13:27] Caller 12:  
+[02:13:27] Art Bell:  
 Exactly.
 
 [02:13:28] Richard Massey:  
@@ -1390,13 +1390,13 @@ Yeah, exactly. In fact, our whole galaxy would would fly apart because it's spin
 [02:16:07] Art Bell:  
 Fascinating. All right, Walt in Indiana, you're on with Professor Massey. Good morning.
 
-[02:16:12] Caller 13 (Walt):  
+[02:16:12] Caller 12 (Walt):  
 Hi. You've sort of covered my question already, but I was going to ask if dark matter and energy could be clues to the existence of other dimensions, and you said that yes, it could be multiple universes, the different sheets theory.
 
 [02:16:29] Art Bell:  
 Well, how about this? Could dark matter
 
-[02:16:31] Caller 13 (Walt):  
+[02:16:31] Caller 12 (Walt):  
 Dimensions?
 
 [02:16:32] Art Bell:  
@@ -1405,31 +1405,31 @@ Yeah, could well, yes, exactly. Could dark matter perhaps be used to confirm the
 [02:16:44] Richard Massey:  
 Yes, and and because we don't know anything, well, we know scant details about it at the moment. We're we're basically piecing together the simplest possible theory that we live in the universe as we think and know it should know it is around us. But there's then this extra dark matter. Well, as we find out more about dark matter and particularly more about dark energy and the way that gravity works, all these as we sort of learn more about all these facts, we start. We might find some flaws in this simple model, and this is how science has always gone throughout the ages: you start with a simple model, assume the simplest thing, and then try to find flaws in it, and try to find things that don't work. That the model predicts one thing, but you observe another. And as we start observing more things, then that's the big hope that we'll find some scientific revolution, and maybe one of these different theories of cosmology will explain things better than our simple picture at the moment.
 
-[02:17:35] Caller 13 (Walt):  
+[02:17:35] Caller 12 (Walt):  
 Could I ask a follow-up?
 
 [02:17:37] Art Bell:  
 You may very quickly.
 
-[02:17:38] Caller 13 (Walt):  
+[02:17:38] Caller 12 (Walt):  
 What you explained about something new being discovered. There's an astronomer, Halton Arp, who questioned the component, the velocity component of redshift, which is what you guys use.
 
 [02:17:51] Art Bell:  
 Hey, caller, listen, we're at a break point. I'm going to hold you over. All right?
 
-[02:17:55] Caller 13 (Walt):  
+[02:17:55] Caller 12 (Walt):  
 Okay.
 
 [02:17:55] Art Bell:  
 So just sit, rest, and we'll be right back to you. Professor Richard Massey is my guest. I'm Art Bell. Indeed, so my guest is Professor Richard Massey. He's had time on the Hubble Telescope. He's an astronomer, and if you have a question that is in his area of concern, we'd very much appreciate it. We've got a caller online. We'll get back to him and the professor in a moment. Okay, Walt. Thank you very much for hanging on. You're on the air once again with Professor Massey.
 
-[02:18:25] Caller 13 (Walt):  
+[02:18:25] Caller 12 (Walt):  
 Thank you. We were talking about multiple universes and dimensions, and that's obviously very difficult to prove scientifically through replicable measurements. How come when somebody challenges something, particularly in a deep science like astronomy, and I'd mention this guy Halton Arp, who questions redshift, which is the equivalent of Doppler for the universe, like how far away everything is. He seems to have come up with some proof that the velocity component of redshift isn't the only thing you should consider. That there's an inherent component. Do you know anything about that controversy? Because he was essentially, from what I understand, totally barred from time on any telescope. And the funny thing is, that's Hubble's law, I believe, the redshift thing. And he started out working for Hubble when he was alive. Do you know anything about that?
 
 [02:19:28] Richard Massey:  
 Right. Yes, you're right. That's exactly what Hubble was was designed to do, and what Hubble Hubble's.
 
-[02:19:34] Caller 13 (Walt):  
+[02:19:34] Caller 12 (Walt):  
 No, I'm talking about Edwin Hubble, the astronomer. This guy worked with him, and he's challenged that quasars and redshifts and controversies. I think that was a book he wrote. Can you add any light? Because it seems that it's very difficult if you have something that's far out in science to get through to other people. They seem closed off. Your community of fellow astronomers say, " Well, look, there's questions about the Big Bang. I mean, I'm not sure. Logically, it just doesn't seem right to me." And I I think people need to be more open to other ideas, and it seems like you guys crush any opposition to some idea. That
 
 [02:20:23] Art Bell:  
@@ -1438,19 +1438,19 @@ All right. Well, let's stick with the redshift for a moment. It's a very interes
 [02:20:37] Richard Massey:  
 Yeah. Well, I mean, okay. So I should leap to the defense of scientists a bit here. That we, of course, we do tend to be quite conservative, just from the sort of nature that of the scientific method that we really do demand quite strict, right?
 
-[02:20:53] Caller 13 (Walt):  
+[02:20:53] Caller 12 (Walt):  
 Falsifiable
 
 [02:20:54] Richard Massey:  
 Ideas. Right. Yeah. So we're naturally skeptical about ideas. You're right. It's not not always fair to immediately say something's wrong and and and and not work on it further, and we perhaps do that a bit too much. But in terms of in terms of redshift, redshift now is really quite well set up as as an estimate of of distance, and there have been lots of new techniques, for example, things that the Hubble Space Telescope has done to really confirm that things that are further away from us really are redshifted, and that in other words, they just appear redder to us. And those techniques include things like the supernovae that we know that are expected to be at to all have the same intrinsic brightness, and sure enough, the ones that are redshifted do appear fainter, as if they're further away from us. But then it's again, it's not just the one one observational evidence or one bit of observational evidence that confirms this. There are other techniques, such as in this gravitational lensing that I work on, that galaxies which are more redshifted are also lensed, but more just because they're further away from us, and so there's more dark matter between them and us, and we can see that galaxies which are redshifted really are further away.
 
-[02:22:08] Caller 13 (Walt):  
+[02:22:08] Caller 12 (Walt):  
 I agree with what you're saying, but it just seems to me that Arp may have found one out of a thousand examples that doesn't agree with the whole redshift thing, and it would be a red flag to me that we better explain. He has, I think, his best example was something called NGC 4319, and Markarian 205, a quasar, two quasars, I guess. That he says that the way you astronomers, I'm not an astronomer, obviously, calculate these things doesn't take into account an inherent shift in the red that's caused by some of these quasars. They have galaxies, and NASA. There are a couple of other examples where NASA wipes these connections between a quasar and a galaxy out of the photograph because they can't explain it, and that's what bothers me. You know what I'm talking about? Don't
 
 [02:23:15] Richard Massey:  
 I don't know.
 
-[02:23:15] Caller 13 (Walt):  
+[02:23:15] Caller 12 (Walt):  
 Arp got totally thrown out of astronomy because.
 
 [02:23:18] Art Bell:  
@@ -1462,13 +1462,13 @@ No, actually, no, I I don't, and I don't think NASA really are in in the habit o
 [02:24:40] Art Bell:  
 All right, John in Ohio, you're on with Professor Richard Massey.
 
-[02:24:46] Caller 14 (John):  
+[02:24:46] Caller 13 (John):  
 Hello. I was wondering. You know how we got the atoms, and then the protons and electrons and neutrons.
 
 [02:24:53] Richard Massey:  
 Yeah, sure.
 
-[02:24:54] Caller 14 (John):  
+[02:24:54] Caller 13 (John):  
 That that is the so-called smallest known object. Like the smallest thing we know so far.
 
 [02:25:03] Richard Massey:  
@@ -1486,13 +1486,13 @@ Okay, we haven't seen quarks yet. So otherwise, the smallest we've seen, he was.
 [02:25:36] Richard Massey:  
 Oh, okay, sure.
 
-[02:25:37] Caller 14 (John):  
+[02:25:37] Caller 13 (John):  
 Yeah. So my question was, like, is there any way possible that this dark matter could be a form of the smaller objects of atoms? You know, protons, electrons, neutrons, before they were combined to create these, you know, atoms that we know today.
 
 [02:25:56] Richard Massey:  
 Right. Yeah. That's yeah. That's really interesting. And of course, this is the kind of thing that people first went out and started to investigate. Yeah. We found this extra matter. Rather than inventing something completely new, let's just go through at least through a checklist of things that we know are there, like the protons and neutrons, and see if they could possibly be the the culprit, and so we went through, and it can't be protons. It turns out because protons have an electric charge, so they would interact through the electric force, the electromagnetic force, and that does things like it makes light scatter off a proton. So protons would emit and reflect light, so you'd be able to see them. So, and dark matter is completely invisible, so we can strike that off the list. So it's not it's not protons. Neutrons now they're electrically neutral, so they don't interact via this force, but they would interact via gravity. So maybe it's them, but it turns out that a neutron, if it's on its own, is electrically neutral, but it decays, and it has over after about fifteen minutes. It turns out any neutron that's on its own will turn into a proton and electron, and also give off some light as well. So we'd eventually see those as well. So it can't be can't be a neutron either. Now there is another particle that it could have been the neutrino, which is amongst the sort of known roster of particles in the standard zoo. And it could have been the neutrino. This is a very very lightweight particle which whizzes around the universe at almost the speed of almost the speed of light. And it was thought for a while that it could perhaps be a neutrino. But again, we sort of went back to the observations and figured out what what they would look like or what what we'd expect things to look like if dark matter were made of neutrinos. And it turns out that because it's so fast, it would whiz around the universe and basically smear out the the structures, rather than seeing these fairly crisp interconnected network of dark matter, it would see fuzzy blobs where the the if it where the dark matter, if it were made of neutrinos, would have spread out and whizzed off in all sorts of directions at the speed of light. So it can't be the can't be the neutrinos either. And we've basically got to the point where we've where we've run out of candidates of what it could be, and therefore started invoking different symmetries to come up with new particles and suggest that it's probably one of those.
 
-[02:28:17] Caller 14 (John):  
+[02:28:17] Caller 13 (John):  
 What could it possibly be? The very like the smallest possible thing ever.
 
 [02:28:23] Art Bell:  
@@ -1504,25 +1504,25 @@ We could speculate, but then there are as I say, there are these really strong f
 [02:29:16] Art Bell:  
 Okay, Roger in California, you're on the air with Professor Massey. Hi.
 
-[02:29:20] Caller 15 (Roger):  
+[02:29:20] Caller 14 (Roger):  
 Hi, Art. I love your work. Total addict for your show and for your guest, Dr. Massey.
 
 [02:29:26] Art Bell:  
 Okay, you're going to have to speak up good and loud. You're not too loud.
 
-[02:29:29] Caller 15 (Roger):  
+[02:29:29] Caller 14 (Roger):  
 Okay. Hello, Richard.
 
 [02:29:31] Richard Massey:  
 Hi.
 
-[02:29:32] Caller 15 (Roger):  
+[02:29:32] Caller 14 (Roger):  
 Exciting point I heard tonight was the about the dark matter filaments forming a scaffolding or skeleton for the formation of ordinary baryonic matter. And there was a ancient Indian text, Hindu text, talked about a god who, at the beginning of time, cast a net out which covered the whole universe and which still is here. And I'm wondering if you cosmologists are getting your talking points from these ancient texts.
 
 [02:30:00] Richard Massey:  
 A really good analogy. Oh, great! What what text is that? That that sounds very interesting.
 
-[02:30:06] Caller 15 (Roger):  
+[02:30:06] Caller 14 (Roger):  
 You know, I can't give you a quote right there and a cite right now, but I read about it recently again in The Divine Matrix by Gregg Braden.
 
 [02:30:13] Art Bell:  
@@ -1534,25 +1534,25 @@ Yeah, a net is is an analogy we use all the time. So that it's amazing these anc
 [02:30:26] Art Bell:  
 Well, it yeah. So that's interesting. It could be who knows. Jody in Texas, you're on with Professor Massey. Hi.
 
-[02:30:34] Caller 16 (Jody):  
+[02:30:34] Caller 15 (Jody):  
 Ah yes, you're talking to me, sir.
 
 [02:30:36] Art Bell:  
 I am.
 
-[02:30:37] Caller 16 (Jody):  
+[02:30:37] Caller 15 (Jody):  
 Yes, sir. Thank you for taking my call.
 
 [02:30:39] Art Bell:  
 You're welcome.
 
-[02:30:40] Caller 16 (Jody):  
+[02:30:40] Caller 15 (Jody):  
 I I have a question for the professor.
 
 [02:30:43] Richard Massey:  
 Hi.
 
-[02:30:43] Caller 16 (Jody):  
+[02:30:43] Caller 15 (Jody):  
 And my question is if if dark matter is invisible and you really can't measure it, how did you come up with the figure that it's there's six times more dark matter than matter?
 
 [02:30:55] Richard Massey:  
@@ -1561,13 +1561,13 @@ Okay, so that's from basically doing a budget or trying to account for for the t
 [02:32:16] Art Bell:  
 Okay, Mark in Tahoe, you're on with Professor Massey.
 
-[02:32:21] Caller 17 (Mark):  
+[02:32:21] Caller 16 (Mark):  
 Great weekend of programming, Art. Thank you.
 
 [02:32:24] Art Bell:  
 Thank you,
 
-[02:32:25] Caller 17 (Mark):  
+[02:32:25] Caller 16 (Mark):  
 Doctor. I wanted to ask: Has the cosmology community considered that the universe may be of a static size, and everything within it, including time, is shrinking?
 
 [02:32:38] Richard Massey:  
@@ -1579,13 +1579,13 @@ Well, it has to be true if the two departments are coming back together.
 [02:34:30] Richard Massey:  
 Oh well, there you go. Yes, you see.
 
-[02:34:32] Caller 17 (Mark):  
+[02:34:32] Caller 16 (Mark):  
 And if I can just make one other comment, ah, we could use whoever's prayers up here in Tahoe. We've lost 165 homes and 2,000 acres to a wildfire tonight.
 
 [02:34:46] Art Bell:  
 Yes, I've seen it on the news. And indeed, the prayers go to you. Kimberly in Oregon. You're on with Professor Massey.
 
-[02:34:54] Caller 18 (Kimberly):  
+[02:34:54] Caller 17 (Kimberly):  
 Good morning, gentlemen.
 
 [02:34:55] Art Bell:  
@@ -1594,7 +1594,7 @@ Good morning.
 [02:34:56] Richard Massey:  
 Hello.
 
-[02:34:57] Caller 18 (Kimberly):  
+[02:34:57] Caller 17 (Kimberly):  
 I was my question was with regards about the Bullet Cluster, fender bender, as you put it. Oh, I was wondering, applying our law of physics as we know it, and considering the different attributes of dark matter versus dark energy, as you explain them, looking at the unexpected behavior of the dark matter after the impact, is there any possibility that the dark matter was converted to dark energy?
 
 [02:35:34] Richard Massey:  
