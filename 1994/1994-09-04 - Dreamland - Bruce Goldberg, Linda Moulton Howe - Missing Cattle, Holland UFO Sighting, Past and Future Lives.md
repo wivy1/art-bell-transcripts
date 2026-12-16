@@ -604,7 +604,7 @@ You actually retain. Not only do you retain the life of which you just lived, bu
 Wow.
 
 [00:58:11] Bruce Goldberg:  
-See, so this is so this is why there's no excuse either. Successive now, people can always deny things and use their defense mechanisms as people want to do. But the point of my therapy is to get people beyond the defense mechanisms.
+See, so this is so this is why there's no excuse either. Successive now, people can always deny things and use their defense mechanisms as people are wont to do. But the point of my therapy is to get people beyond the defense mechanisms.
 
 [00:58:23] Art Bell:  
 Doctor, while you're on that plane, it seems to me that almost for some people might be considered to be an eternal hell, that is sentenced to live life after life after life after life.
