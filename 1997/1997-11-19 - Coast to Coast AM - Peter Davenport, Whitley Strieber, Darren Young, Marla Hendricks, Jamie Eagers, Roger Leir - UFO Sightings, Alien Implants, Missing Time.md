@@ -860,7 +860,7 @@ Well, you get it to me, and we'll if you can get it to me, Marla, we'll get it u
 Do you have any memory of this conversation at all, either of you?
 
 [01:34:19] Jamie Eagers:  
-I remember talking about. I remember laughing because I couldn't believe. I just remember laughing that that why did I say that and it did that. But I ever remember her taking a video camera of it, I don't ever.
+I remember talking about. I remember laughing because I couldn't believe. I just remember laughing that that why did I say that and it did that. But I don't ever remember her taking a video camera of it, I don't ever.
 
 [01:34:31] Whitley Strieber:  
 No video.
