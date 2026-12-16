@@ -1271,7 +1271,7 @@ And that's
 You know certainly a lot of people believe
 
 [01:50:07] Joel Rothschild:  
-That. And it's I again you know I defer to my standard answer. I don't know. Is it important to know art? is that.
+That. And it's I again you know I defer to my standard answer. I don't know. Is it important to know, Art? Is that important?
 
 [01:50:17] Art Bell:  
 I don't know. I.
