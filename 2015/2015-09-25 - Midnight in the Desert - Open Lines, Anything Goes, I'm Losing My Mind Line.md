@@ -2018,10 +2018,10 @@ Well, the deal is, you know, people have been calling all night, moaning and com
 Yes.
 
 [01:41:26] Caller 25:  
-What about vuja dés? In other words, the feeling that none of this has ever happened before.
+What about vuja dés?
 
 [01:41:31] Art Bell:  
-For you, sir, you should have a sound mind because everything is new.
+In other words, the feeling that none of this has ever happened before. For you, sir, you should have a sound mind because everything is new.
 
 [01:41:36] Caller 25:  
 Well, come on, you try it from inside my head. See, and here's the thing: what is the negative part about losing one's mind? I mean, in my experience, I'm not so much losing my mind as my mind is losing me. Because I'll tell you, the mind will get you into more trouble than that guy over in Switzerland, where the ladies are doing weird kinky things on the first date without even knowing his name.
