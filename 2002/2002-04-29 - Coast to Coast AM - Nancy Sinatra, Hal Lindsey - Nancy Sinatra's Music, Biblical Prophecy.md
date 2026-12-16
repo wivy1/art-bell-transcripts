@@ -98,10 +98,10 @@ Yeah.
 And the old guy and the little girl. You know, it just worked. And he wasn't old at the time, and I was not little at the time. But we sounded like that, so it worked very well. We got lucky. He recorded with other women, but he and I were the only ones to come up with the hit versions of those songs that he did.
 
 [00:10:31] Art Bell:  
-By the way, did you know that you two has just done a remake of Some Velvet Morning?
+By the way, did you know that U2 has just done a remake of Some Velvet Morning?
 
 [00:10:36] Nancy Sinatra:  
-I heard that with the choirs.
+I heard that with the Corrs.
 
 [00:10:39] Art Bell:  
 Yeah.
@@ -632,7 +632,7 @@ Yeah, yeah. I have to do the old because they would throw rocks at me if I didn'
 Of course.
 
 [00:49:14] Nancy Sinatra:  
-And then in New York, we're doing four shows at the Bottom Line on May 31st and June 1st, and I have something funny to tell you about that. I just got an invitation in the mail today from Liza. Her big show in New York is guess what date?
+And then in New York, we're doing four shows at the Bottom Line on May 31st and June 1st, and I have something funny to tell you about that. I just got an invitation in the mail today from Liza. Her big show in New York is guess what date? May 31st!
 
 [00:49:32] Art Bell:  
 Really?
@@ -670,7 +670,7 @@ Well, it doesn't look that way, though.
 [00:50:40] Nancy Sinatra:  
 Well, thank you.
 
-[00:50:41] Art Bell:  
+[00:50:41] Nancy Sinatra:  
 It does.
 
 [00:50:43] Nancy Sinatra:  
