@@ -816,7 +816,7 @@ Oh yes, yeah. This solar cycle 24 will be a doozy. Scientists or solar scientist
 I'm trying to interrupt you, but they're kind of at odds right now. There's one group of scientists that think this coming cycle is going to be gigantic. Others that think it'll be minimal.
 
 [01:36:48] Edward A. Dames:  
-I understand, understand. But in the solar, in this last solar minimum, so called, it produced two mega flares for which they had to create a new scale. And I, and you remember, I do. They were coming.
+I understand, understand. But in the solar, in this last solar minimum, so called, it produced two mega flares for which they had to create a new scale. And I, and you remember, I said they were coming.
 
 [01:37:02] Art Bell:  
 I do. There was one solar flare, thank God, not directed toward Earth, that went directly off any scale they have to measure by. I'm Art Bell.
