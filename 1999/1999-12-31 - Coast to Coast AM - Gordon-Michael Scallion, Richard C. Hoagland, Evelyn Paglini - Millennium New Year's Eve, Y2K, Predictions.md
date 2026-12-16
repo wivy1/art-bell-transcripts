@@ -2080,7 +2080,7 @@ Hello.
 Yeah. Hi. This is Mitch from Columbus, Ohio.
 
 [03:31:13] Art Bell:  
-I'm Mitch. How you doing?
+Hi, Mitch. How you doing?
 
 [03:31:14] Caller 14 (Mitch):  
 Good. I just wanted to call and let you know that at 12:02 Eastern Time, we lost power here on the west side of Columbus. What? And
