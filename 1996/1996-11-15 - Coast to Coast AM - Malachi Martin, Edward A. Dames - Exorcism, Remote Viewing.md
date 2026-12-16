@@ -2296,14 +2296,8 @@ If I perceive plausible, I mean, you know, if I if I if I receive plausible, int
 [02:39:45] Malachi Martin:  
 If you if you receive plausible what
 
-[02:39:47] Caller 11:  
-Intelligent
-
-[02:39:48] Malachi Martin:  
-Thoughts,
-
-[02:39:49] Caller 11:  
-You know,
+[02:39:47] Edward A. Dames:  
+Intelligent thoughts. You know?
 
 [02:39:50] Malachi Martin:  
 Thoughts,
