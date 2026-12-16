@@ -3549,7 +3549,7 @@ Long time no see.
 Is is it not too cold in New Orleans?
 
 [02:28:32] Caller 46 (Sky):  
-Not for me. As the way I look at it, as long as it rains, I don't care how to cold. You know, I just hate the wet. I hear.
+Not for me. As the way I look at it, as long as it doesn't rain, I don't care how cold. You know, I just hate the wet. I hear.
 
 [02:28:37] Jane Bell:  
 May I ask you a question?
