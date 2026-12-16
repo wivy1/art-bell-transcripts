@@ -1250,22 +1250,22 @@ Yes.
 With limited rockets and propulsion, and even the Saturn V's capabilities, had to be the objective, and they've never told us for over thirty years. They never thought we'd figure it out. That we'd have the computers to figure it out.
 
 [01:30:55] Art Bell:  
-All right. The knowledge that he used, if you know, following this. Yeah, let's assume that Dr.
+All right. The knowledge that he used, if you know, following this.
 
 [01:31:01] Richard C. Hoagland:  
-El-Baz knows more than he's been talking.
+Yeah, let's assume that Dr. El-Baz knows more than he's been talking about.
 
 [01:31:04] Art Bell:  
 Let us assume. Now he came from his own his own knowledge or his father's knowledge. Of materials that came from the the chambers beneath the space.
 
 [01:31:15] Richard C. Hoagland:  
-It gets better. Am
+It gets better.
 
 [01:31:16] Art Bell:  
-I
+Am I right?
 
 [01:31:16] Richard C. Hoagland:  
-Right? He leaves NASA. All right. The Apollo program ends. Dr. El-Baz leaves NASA and goes to Boston to Boston University.
+He leaves NASA. All right. The Apollo program ends. Dr. El-Baz leaves NASA and goes to Boston to Boston University.
 
 [01:31:23] Art Bell:  
 Yes, sir.
