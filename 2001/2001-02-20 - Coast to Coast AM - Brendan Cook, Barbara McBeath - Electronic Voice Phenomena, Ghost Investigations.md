@@ -2078,7 +2078,7 @@ Yeah, I mean, because
 You live in an apartment or a home?
 
 [01:58:57] Caller 4 (Josh):  
-I live in a home. I was just going to say because you know, I mean, they must be reasonable. I mean, they're reasonable before; they must be reasonable after.
+I live in a home. I was just going to say because you know, I mean, they must be reasonable. I mean, if they're reasonable before, they must be reasonable after.
 
 [01:59:06] Barbara McBeath:  
 Yes, that's true.
