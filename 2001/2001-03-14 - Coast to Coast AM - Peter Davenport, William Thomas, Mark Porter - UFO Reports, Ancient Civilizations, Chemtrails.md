@@ -626,7 +626,7 @@ To Mark, and so if we can do it, Will, let's play it for the first time. Here's 
 Here we go.
 
 [01:13:20] Terry Stewart (recording):  
-Mark, it's Terry Stewart, Victoria Airport Authority. Just calling you back from a comment. From what I gather, it's a military exercise, U.S. and Canadian Air Force exercise that's going on. They wouldn't give me any specifics on it. Hope that helps your interest. Very odd. Thanks a lot.
+Mark, it's Terry Stewart, Victoria Airport Authority. Just calling you back from a comment. From what I gather, it's a military exercise, U.S. and Canadian Air Force exercise that's going on. They wouldn't give me any specifics on it. Hope that helps your interest. Very odd. Thanks a lot. Bye-bye.
 
 [01:13:46] Art Bell:  
 Oh, I hope that helps your interest. Very odd. Yeah. So obviously, and again, this man, Will, is in charge of the environmental aspects of the airport and what airplanes do environmentally.
@@ -683,10 +683,10 @@ Good night. Good night, Mark. All right. One more time for posterity. For those 
 Here we go.
 
 [01:17:25] Terry Stewart (recording):  
-Mark, it's Terry Stewart, Victoria Airport Authority. Just calling you back from a comment. Flying under, it's a military exercise, U.S. and Canadian Air Force exercise that's going on. They wouldn't give me any specifics on it. Hope that helps your interest. Very odd. Thanks a lot.
+Mark, it's Terry Stewart, Victoria Airport Authority. Just calling you back from a comment. Flying under, it's a military exercise, U.S. and Canadian Air Force exercise that's going on. They wouldn't give me any specifics on it. Hope that helps your interest. Very odd. Thanks a lot. Bye-bye.
 
 [01:17:48] Art Bell:  
-Bye now. Very odd. Thanks a lot. Bye bye now. All right.
+Very odd. Thanks a lot. Bye bye now. All right.
 
 [01:17:52] William Thomas:  
 Yes, but of course, what isn't very odd is the U.S. and Canadian militaries have been conducting joint exercises almost monthly for decades, and it's striking that this particular exercise is very odd.
