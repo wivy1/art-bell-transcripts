@@ -4153,10 +4153,10 @@ Hey, you may have already won $1 million.
 I. That's right. That's what most of those envelopes say. I. I still open them. Don't you? First time caller line, you're on the air.
 
 [02:43:07] Caller 237:  
-Wherever you go,
+Wherever you go, there you are.
 
-[02:43:09] Art Bell:  
-There you are. That's true. Wildcard line, you're on the air.
+[02:43:10] Art Bell:  
+That's true. Wildcard line, you're on the air.
 
 [02:43:13] Caller 238:  
 Yeah. Are we in the ice age or global warming? Which one?
@@ -4231,7 +4231,13 @@ In the future.
 I believe they're going to set this up, and it's going to happen in the future. And you may be one of the first ones they'll get. Oh no! Wildcard line, you're on the air. East of the Rockies, you're on the air. No, west of the Rockies, you're on the air.
 
 [02:45:41] Caller 248:  
-Hello, Art. Hello. Hi, I was calling for your mailing address.
+Hello, Art.
+
+[02:45:42] Art Bell:  
+Hello.
+
+[02:45:43] Caller 248:  
+Hi, I was calling for your mailing address.
 
 [02:45:46] Art Bell:  
 My mailing address?
