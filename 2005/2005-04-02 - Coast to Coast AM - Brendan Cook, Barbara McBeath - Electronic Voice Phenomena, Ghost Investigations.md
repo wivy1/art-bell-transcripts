@@ -2129,8 +2129,8 @@ Hi. I wanted to say hi to Art and Brendan and Barbara. Hi. Hello. Hi. I was just
 [02:37:38] Art Bell:  
 No, I know it's not. And the best way for people to assure themselves of that is to go try it yourself. There's nothing. There's nothing like that in the whole world. I mean, if you're intrigued enough, try it yourself. Now we should warn you: you may not get anything. Is there any place? I mean, you guys are always coming to us with prisons, mental hospitals, graveyards. I mean, all the places that most of us wouldn't go. Would you recommend they visit these kinds of places, or not at all?
 
-[02:38:15] Unknown Speaker 15:  
-Well, no, they can go, and they don't have to do it at nighttime. They can go during the day and take a little walk through a cemetery with their recorder on and see if they.
+[02:38:15] Barbara McBeath:  
+Well, no, they can go, and they don't have to do it at nighttime. They can go during the day and take a little walk through a cemetery with their recorder on and see if they can.
 
 [02:38:26] Art Bell:  
 Also, so you do recommend cemeteries and those kinds of places.
@@ -2138,11 +2138,8 @@ Also, so you do recommend cemeteries and those kinds of places.
 [02:38:30] Unknown Speaker 5:  
 Yes.
 
-[02:38:31] Unknown Speaker 16:  
-Okay,
-
 [02:38:32] Art Bell:  
-Wildcard line. You're on the air with the GIS. Hi. Hello.
+Okay, Wildcard line. You're on the air with the GIS. Hi. Hello.
 
 [02:38:37] Caller 8 (Clayton):  
 Hey, Art.
@@ -2422,7 +2419,7 @@ All right, here. Listen carefully.
 [02:47:59] Caller 13 (Laurie):  
 Here, yes.
 
-[02:47:59] Unknown Speaker 17:  
+[02:47:59] Unknown Speaker 15:  
 Yes.
 
 [02:48:00] Unknown Speaker 4 (recording):  
@@ -2551,7 +2548,7 @@ Oh yeah, we've we've definitely heard of that, and you know I really think that 
 [02:52:02] Art Bell:  
 That the location retains. Well, is there any way of going back to find out if there ever was a bathtub in that room, a pool in that room, some something?
 
-[02:52:12] Unknown Speaker 18:  
+[02:52:12] Unknown Speaker 16:  
 I'm researching that now.
 
 [02:52:14] Art Bell:  
