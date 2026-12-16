@@ -1619,7 +1619,7 @@ Okay, well, anyway, I remember one time I asked Father Martin. I asked him from 
 Yes,
 
 [01:52:22] Caller 5 (Gordon):  
-I don't know the name of the author that wrote Forbidden Archaeology. You've had him on a few times,
+I don't know the name of the author that wrote Forbidden Archeology. You've had him on a few times,
 
 [01:52:26] Art Bell:  
 Michael Cremo.
