@@ -2038,10 +2038,10 @@ All right, then hold. And what I'm going to do is take a quick break and get tha
 Now I've got the information this caller gave me back now to the caller on the line about Noah's Ark. You're back on the air, sir.
 
 [02:25:33] Caller 23 (Herr Wilhelm):  
-Yes, and you can call me Herr Wilhelm. All
+Yes, and you can call me Herr Wilhelm.
 
 [02:25:36] Art Bell:  
-Right.
+All right.
 
 [02:25:37] Caller 23 (Herr Wilhelm):  
 Herr
