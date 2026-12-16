@@ -881,7 +881,7 @@ That approximates what I was subsequently told. Yes.
 Will you elaborate on that?
 
 [00:33:59] Deep Sky (recording):  
-I'd rather not know.
+I'd rather not, no.
 
 [00:34:01] Tiffany Brendt (recording):  
 Okay. Well, thank you again for agreeing to this interview, and as I promised, I will not disclose your identity for any reason.
