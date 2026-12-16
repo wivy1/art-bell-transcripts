@@ -57,14 +57,11 @@ Glad to have you. What's up?
 [00:25:15] Caller 2 (Dan):  
 Well, I don't know. I know you love cat stories, and I think I've got a good one. And I think it might even tie in with tonight's show. I used to have a friend, and she had a cat that, you know, kind of hung around, but we weren't real close or anything. Well, years go by, and I'm at a Indian sweat lodge meeting. I was invited to a ceremony,
 
-[00:25:33] Art Bell:  
-And
-
 [00:25:34] Caller 2 (Dan):  
-I was sitting at you know the medicine man that put it on. He was telling he was a good friend, and he was telling me you know don't expect a whole lot you know but enjoy the experience. And I was hoping to get a vision, and nothing came. And they do this in rounds, and there was eight of them. And I think it was on the fourth round. Out of nowhere, this cat came to me in a vision and said, " You know, I'm kind of down to my boys. Amber's left, and I've got no place to go. And could I come live with you?"
+And I was sitting at you know the medicine man that put it on. He was telling he was a good friend, and he was telling me you know don't expect a whole lot you know but enjoy the experience. And I was hoping to get a vision, and nothing came. And they do this in rounds, and there was eight of them. And I think it was on the fourth round. Out of nowhere, this cat came to me in a vision and said, " You know, I'm kind of down to my boys. Amber's left, and I've got no place to go. And could I come live with you?"
 
 [00:26:00] Art Bell:  
-The cat said this.
+The cat said this?
 
 [00:26:01] Caller 2 (Dan):  
 Yes, in my vision, he did.
