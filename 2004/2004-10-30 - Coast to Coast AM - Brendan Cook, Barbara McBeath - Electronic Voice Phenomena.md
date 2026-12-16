@@ -2173,10 +2173,16 @@ Yeah.
 All right. All right. So this lady obviously invited you in because she's got trouble in her house. Now, I guess I would like to say at this point, you've got a website. We should give that out. Incidentally, your website is what?
 
 [02:25:05] Brendan Cook:  
-The website is `ghostpix.com`. That's g h o s t p I x dot com.
+The website is `ghostpix.com`.
 
 [02:25:10] Art Bell:  
-Yes, correct. That's easy. `Ghostpix.com`. Now, if somebody like the lady that we just heard is having is being haunted, and they need your help, are there ways on the website? I would presume for people to contact you for help.
+That's g h o s t p I x dot com.
+
+[02:25:13] Brendan Cook:  
+Yes, correct.
+
+[02:25:14] Art Bell:  
+That's easy. `Ghostpix.com`. Now, if somebody like the lady that we just heard is having is being haunted, and they need your help, are there ways on the website? I would presume for people to contact you for help.
 
 [02:25:32] Brendan Cook:  
 Oh yeah, yeah. You can go on there and actually individually email each member of the site. You can also send a collective email to just the webmaster, and then from there gets forwarded to every other member of the site.
