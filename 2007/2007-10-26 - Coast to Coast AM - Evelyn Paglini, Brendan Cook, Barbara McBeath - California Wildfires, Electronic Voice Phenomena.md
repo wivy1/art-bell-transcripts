@@ -1963,7 +1963,13 @@ Oh, I I think so too. We'll try that. Definitely do that.
 On the other hand, of course, when you do any processing, people tend to look at you cross-eyed. I guess, huh?
 
 [01:53:19] Brendan Cook:  
-They, you know, they do. But it goes back to, you know, why, why, why would we do anything? You know, I mean, we we spend money doing this. We don't make money, certainly. Yeah. Why Why would we fake anything? What's What's What's the purpose and what's the point? We wouldn't waste this much time. I've got much better things I could be doing.
+They, you know, they do. But it goes back to, you know, why, why, why would we do anything? You know, I mean, we we spend money doing this. We don't make money, certainly. Yeah. Why Why would we fake anything?
+
+[01:53:34] Barbara McBeath:  
+What's What's What's the purpose and what's the point? We wouldn't waste this much time.
+
+[01:53:37] Brendan Cook:  
+I've got much better things I could be doing.
 
 [01:53:41] Art Bell:  
 And you believe that you're proving life after death?
