@@ -1497,7 +1497,7 @@ Ah, yes. Yeah. Photographer, those I'd stake my life that a lot of those picture
 All right. What about that? I mean, that's a pretty good topic, Glenn. There are there's a big group of people out there, a big group who think we never went to the moon, and they've got all kinds of evidence they'll cite.
 
 [02:11:55] Glenn Steckling:  
-Well, absolutely. I'm familiar with that as well, and then I'm going to have to say, let's look at the other side of the equation. When we look at photographs and motion picture footage of the lunar orbiter flying over the lunar surface, the land down on the ground. In fact, you could, you were able with a telescope to watch the land on the moon, and also when it came back out. So obviously, if you're pointed at the moon and you see the land take off, that's rather takes it out of the realm of studio.
+Well, absolutely. I'm familiar with that as well, and then I'm going to have to say, let's look at the other side of the equation. When we look at photographs and motion picture footage of the lunar orbiter flying over the lunar surface, the LEM down on the ground. In fact, you could, you were able with a telescope to watch the LEM land on the moon, and also when it came back out. So obviously, if you're pointed at the moon and you see the LEM take off, that's rather takes it out of the realm of studio.
 
 [02:12:26] Art Bell:  
 Well, well, maybe.
