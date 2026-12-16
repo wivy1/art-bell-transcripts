@@ -563,10 +563,7 @@ I have a question for Robert Morning Star in regards to Hale-Bopp.
 Robert Morning Sky, but go ahead.
 
 [01:32:36] Caller 2:  
-Sky,
-
-[01:32:36] Unknown Speaker 3:  
-Okay, sorry.
+Sky, okay, sorry.
 
 [01:32:37] Art Bell:  
 That's quite all right.
@@ -580,7 +577,7 @@ Well, Hale-Bopp should not have been that bright or apparent at that time. Howev
 [01:33:58] Robert Morning Sky:  
 Okay, thank you. And I'm familiar with the magazine and can't actually recommend it. In regards, number one, to the lady's question, was this? I'm sorry, I may have missed it. Was this a year ago that this blob appeared?
 
-[01:34:13] Unknown Speaker 4:  
+[01:34:13] Unknown Speaker 3:  
 Right,
 
 [01:34:14] Art Bell:  
@@ -658,7 +655,7 @@ Sir. Okay. So anyway, she has brought me back to my my roots, which my father wa
 [01:39:13] Art Bell:  
 All right. Well, that certainly coincides with what everybody seems to be saying. And Robert, I respect you, but you're one person. But I listen to many people, and it's beginning to really bother me that these many people, you included, are all saying just about the same thing. And if people out there wish to ignore it, then, in my opinion, they are the ones who are liable to end up to be oven scrapings.
 
-[01:39:44] Unknown Speaker 5:  
+[01:39:44] Unknown Speaker 4:  
 We're.
 
 [01:39:44] Art Bell:  
@@ -943,7 +940,7 @@ It from the eyes of outside, you know.
 [01:57:38] Art Bell:  
 I think I understand. Yes, here in the desert, I get some email and faxes from people in the cities, Robert, and they can't see this comet. Or if they can, they barely perceive it, and they can't begin to understand the way it looks here, or perhaps where you are. I don't know, but here, where the skies are dead clear and the Milky Way extends from one horizon to the other, the comet is so spectacular that I can't find words to properly express it.
 
-[01:58:17] Unknown Speaker 6:  
+[01:58:17] Unknown Speaker 5:  
 Exactly,
 
 [01:58:18] Robert Morning Sky:  
@@ -1183,10 +1180,10 @@ You know, I would. Again, comes the answer. Any questions for Robert?
 [02:17:52] Caller 14:  
 Well, I was just wondering, in regards to the pyramids, it seems to me like most religion really begins and ends with the pyramids, and I was wondering if he has any comments about that.
 
-[02:18:06] Unknown Speaker 7:  
+[02:18:06] Unknown Speaker 6:  
 Okay.
 
-[02:18:08] Unknown Speaker 8:  
+[02:18:08] Unknown Speaker 7:  
 Yes,
 
 [02:18:09] Robert Morning Sky:  
@@ -1201,7 +1198,7 @@ Yes,
 [02:18:28] Art Bell:  
 Thank you. Stay right where you are. We'll be right back. This is CBC.
 
-[02:18:44] Unknown Speaker 9:  
+[02:18:44] Unknown Speaker 8:  
 Art
 
 [02:19:10] Ross Mitchell:  
@@ -1590,7 +1587,7 @@ Well, you labeled me as such last night because I tried to tell you about a thre
 [02:43:07] Art Bell:  
 I thought you were a postal worker for a minute.
 
-[02:43:09] Unknown Speaker 10:  
+[02:43:09] Unknown Speaker 9:  
 No,
 
 [02:43:10] Caller 22 (Machine Gun John):  
@@ -1953,7 +1950,7 @@ That's all I wanted to say. Was good. I think a lot of people do have trouble, t
 [03:01:43] Art Bell:  
 Well, I I think it just has to do with the the images that we have created. God as an old guy with a white beard, you know.
 
-[03:01:50] Unknown Speaker 11:  
+[03:01:50] Unknown Speaker 10:  
 Well,
 
 [03:01:50] Caller 28:  
@@ -1998,11 +1995,8 @@ Yeah,
 [03:02:43] Art Bell:  
 Things have been more or less going to hell. Now, how would you defend that?
 
-[03:02:47] Unknown Speaker 12:  
-I'd
-
 [03:02:48] Caller 28:  
-Try to blame it on the men somehow.
+I'd try to blame it on the men somehow.
 
 [03:02:50] Art Bell:  
 Yeah, I'm sure you would. Thank you, dear. That's our ten. Oh boy, west of the Rockies, you're on the air. Hello.
@@ -2043,7 +2037,7 @@ Okay. I think I could confirm what Sean David Morton was saying about the alien 
 [03:04:11] Art Bell:  
 Ah, you know what? You're not the only one. Since he was on the air, and since that photograph has been on my website, I have had a cascade of people saying, you know, including Linda Moulton Howe. She'll mention it next week. We talked privately.
 
-[03:04:26] Unknown Speaker 13:  
+[03:04:26] Unknown Speaker 11:  
 Huh.
 
 [03:04:26] Art Bell:  
@@ -2136,7 +2130,7 @@ Well, then I missed it.
 [03:08:09] Caller 32:  
 Well, I guess so.
 
-[03:08:11] Unknown Speaker 14:  
+[03:08:11] Unknown Speaker 12:  
 But I wonder what that
 
 [03:08:11] Art Bell:  
@@ -2197,13 +2191,10 @@ California.
 Okay.
 
 [03:10:27] Caller 34 (Wayne):  
-We like the show a lot down here. Thank you. I just wanted to make a comment about Mel's
+We like the show a lot down here. Thank you. I just wanted to make a comment about Mel's Hole.
 
 [03:10:36] Art Bell:  
-Hole.
-
-[03:10:36] Unknown Speaker 15:  
-Mel's Hole.
+Mel's Hole?
 
 [03:10:38] Art Bell:  
 What station do you listen to?
@@ -2289,7 +2280,7 @@ Before they became finite and invisible.
 [03:13:23] Caller 35 (Mike):  
 Yeah, but to you, they it would appear to to move just like light. It would still move at at that speed away from you. That's one of the interesting properties of light, though.
 
-[03:13:33] Unknown Speaker 16:  
+[03:13:33] Unknown Speaker 13:  
 All
 
 [03:13:33] Caller 35 (Mike):  
