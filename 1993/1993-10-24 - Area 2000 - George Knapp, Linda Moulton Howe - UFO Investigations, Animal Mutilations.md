@@ -1037,9 +1037,9 @@ Ah, not to my knowledge, and that's my fault for not following it up. I'll make 
 Oh, that's great. Okay. That has been so easily man-made that it'd be interesting if it wasn't. And does anyone does you know a published comprehensive list of UFO-related conferences and events? I know we have one coming up in San Francisco and then one in April in Los Angeles.
 
 [01:30:16] George Knapp:  
-Several publications. The MUFON UFO Journal keeps up with not only the conferences, always has a monthly list of them, but as well as pretty serious, incredible research that's going on in the field. UFO Magazine publishes that L.A., always keeps up with that stuff. They're very credible as well.
+Several publications. The MUFON UFO Journal keeps up with not only the conferences, always has a monthly list of them, but as well as pretty serious, incredible research that's going on in the field. UFO Magazine, published out of L.A., always keeps up with that stuff. They're very credible as well.
 
-There's a service called the UFO News Clipping Service that not only lists a lot of conferences but also gives you from around the world relating to UFOs and other related topics, clipped from newspapers all over the world, reported in the mainstream press. I'd recommend any of those.
+There's a service called the UFO News Clipping Service that not only lists a lot of conferences but also gives you news from around the world relating to UFOs and other related topics, clipped from newspapers all over the world, reported in the mainstream press. I'd recommend any of those.
 
 [01:30:55] Caller 12:  
 Where are they located?
