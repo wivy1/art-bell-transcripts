@@ -1990,7 +1990,7 @@ Gaia Selene, G-A-I-A-S-E-L-E-N-E.
 Listen, my friend, it has been a pleasure to have you on the air. We are out of time.
 
 [02:29:49] Charles Proser:  
-Thank you very much. I appreciate.
+Thank you very much. I appreciate it.
 
 [02:29:50] Art Bell:  
 Have a good night.
