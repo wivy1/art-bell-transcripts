@@ -1632,7 +1632,13 @@ It's their computer.
 They actually own it until you pay up. It's horrible, absolutely horrible, and people fall for it every day. Hello there, you're on the air with Todd Robbins.
 
 [02:08:00] Caller 7:  
-Hey Todd, how you doing? Have you ever come across anything like this? I've seen like videos on demonic magic where I don't know if you've seen Xendrius videos on YouTube where these guys doing magic that just can't be explained, demonic magic. Yeah,
+Hey Todd, how you doing? Have you ever come across anything like this? I've seen like videos on demonic magic where I don't know if you've seen Xendrius videos on YouTube where these guys doing magic that just can't be explained.
+
+[02:08:17] Art Bell:  
+Demonic magic?
+
+[02:08:20] Caller 7:  
+Yeah.
 
 [02:08:21] Todd Robbins:  
 I don't. I'm not exactly clear. I mean, there's there is a kind of a dark form of magic called bizarre magic, which often affects people on a kind of a different level. It's not about your polite applause so much. It is drop jaw awe and often dread that because they're doing some really some very very dark things that are more shocking than really entertaining. So if that's you're talking about, yeah, I do do know of folks that do that kind of stuff. But demonic magic, I'm not quite. I'm not really familiar with that.
