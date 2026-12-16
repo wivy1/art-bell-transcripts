@@ -320,7 +320,7 @@ These are extraordinary claims, and what is it that causes you to believe these 
 I think. Well, I never, as I say, I never had had face-to-face conversations with Gordon Cooper, but I just found him convincing the way he dealt with people, other people too. But there's certainly no proof. I can't prove it. But and I'm sure that as I say, I'm told that other astronauts have been flying these craft. But it's not something I can I'm in a position to prove. I wish I could.
 
 [00:51:26] Art Bell:  
-I wish you could too. You know, it does kind of get to extraordinary claims and extraordinary evidence and all of that. It's very interesting, but boy, oh boy, oh boy! And here's somebody writing to me, John, able to send me a message on the computer through something we call the wormhole, he says Roswells, Art. I believe Timothy wrote in Above Top Secret that Neil Armstrong witnessed UFOs on the moon.
+I wish you could too. You know, it does kind of get to extraordinary claims and extraordinary evidence and all of that. It's very interesting, but boy, oh boy, oh boy! And here's somebody writing to me, John, able to send me a message on the computer through something we call the wormhole, he says, "Roswells, Art. I believe Timothy wrote in Above Top Secret that Neil Armstrong witnessed UFOs on the moon."
 
 [00:51:53] Timothy Good:  
 Yes.
