@@ -1261,7 +1261,7 @@ No, huh? Okay, we'll see what the audience says. It may be another language, and
 Not very, and I think a lot of that has to do with the location that we're in. I mean, obviously the primary language is English, and I really, I really don't think that you know we've recorded. Well, let's say maybe five ten percent at the most has been some form of other language, whether it's German, Spanish,
 
 [01:39:42] Art Bell:  
-Five or ten percent of the work that is going on ongoing in Europe now in your field, do they get German voices? Do they get Irish? Do they get whatever?
+Five or ten percent. Of the work that is going on, ongoing in Europe now in your field, do they get German voices? Do they get Irish? Do they get whatever?
 
 [01:39:56] Brendan Cook:  
 Oh yeah, yeah, they they they definitely record the voices of the native language to the location that they're in. And you know, you mentioned German. I think the majority of the EVP work now is being done in Germany.
