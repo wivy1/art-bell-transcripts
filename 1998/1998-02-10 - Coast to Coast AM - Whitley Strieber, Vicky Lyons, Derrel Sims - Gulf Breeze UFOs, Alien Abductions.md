@@ -917,7 +917,7 @@ Absolutely.
 Oh, oh! I've always wondered when somebody would do that.
 
 [01:26:43] Derrel Sims:  
-Well, Art, this is to me made sense. We did three years' research. Dale Mustard, myself, my senior investigator, and as we gathered the evidence together, we did not hopscotch off of everyone else's work. We took our own 75 people and came up with our own incredible stats of up to 33 of these abductees having rare drug allergies, which only 0.08 percent of the population has.
+Well, Art, this is to me made sense. We did three years' research. Dale Mustard, myself, my senior investigator, and as we gathered the evidence together, we did not hopscotch off of everyone else's work. We took our own 75 people and came up with our own incredible stats of up to 33% of these abductees having rare drug allergies, which only 0.08 percent of the population has.
 
 [01:27:06] Art Bell:  
 Really,
