@@ -40,37 +40,37 @@ No, and after you gave me his cell phone number, I called him this afternoon, to
 [00:03:50] Art Bell:  
 All right. Here we go.
 
-[00:03:52] Linda Moulton Howe:  
+[00:03:52] Linda Moulton Howe (recording):  
 I'm going to just ask you very straightforwardly something that was in the back of my mind last night and today. Are you the Kent from three or four years ago who called or did me as being an employee of JPL? Straight answer.
 
 [00:04:11] Deek Richards (recording):  
 Yes. Yes.
 
-[00:04:12] Linda Moulton Howe:  
+[00:04:12] Linda Moulton Howe (recording):  
 So the whole thing is a ruse.
 
 [00:04:15] Deek Richards (recording):  
 Yeah, the whole thing's a ruse.
 
-[00:04:17] Linda Moulton Howe:  
+[00:04:17] Linda Moulton Howe (recording):  
 So why would you do it again?
 
 [00:04:26] Deek Richards (recording):  
 Just to see if I could do it again. To all the Coast to Coast listeners out there, I'm sorry. I know sorry doesn't cut the mustard, and anybody that was in the 29th with me and everything else, I'm sorry for putting everybody on the spot like that.
 
-[00:04:43] Linda Moulton Howe:  
+[00:04:43] Linda Moulton Howe (recording):  
 So you're claiming to have done some military service?
 
 [00:04:47] Deek Richards (recording):  
 I did do some military service that I am very proud of for six years. I was in the army. I was in Baumholder with the 29th. I was there for two and a half years. I reenlisted and I made an intertheater transfer to the 66th Transportation Company in Kaiserslautern.
 
-[00:05:03] Linda Moulton Howe:  
+[00:05:03] Linda Moulton Howe (recording):  
 But you do not, or there is not a single thing that you said about this crash and retrieval operation that is true.
 
 [00:05:13] Deek Richards (recording):  
 Nope.
 
-[00:05:16] Linda Moulton Howe:  
+[00:05:16] Linda Moulton Howe (recording):  
 It's all made up.
 
 [00:05:17] Deek Richards (recording):  
@@ -97,97 +97,97 @@ Germany again.
 [00:08:12] Sergio Arellano (recording):  
 Well, what we saw was a big or some type aircraft. Well, it really didn't resemble an aircraft. It looked like a one of those old German helmets. It had the shape of a German helmet or a Kevlar modern army helmet, and it was flying pretty low, maybe between 5,000 and 6,000 feet, and it was going maybe at 100 knots. Based on the fact that we parachute a lot, and that's about the height that a helicopter flies when we parachute out of it, and it was going not too fast, and the colors were sort of yellow. It had some green on it, all green, it looked like a liquid and a solid kind of material at the same time. And it didn't seem solid. It looked more like liquid, like mercury, like when you grab a piece of mercury and you move it in your hand and you stab it with little things, and you know it just looked liquidy and solid at the same time. It had a streamer on the back that it would get bigger and it would get smaller, but it had a constant streamer.
 
-[00:09:32] Linda Moulton Howe:  
+[00:09:32] Linda Moulton Howe (recording):  
 Did it have a color?
 
 [00:09:33] Sergio Arellano (recording):  
 It was the same color as the object, which was the same color. It was not different color.
 
-[00:09:40] Linda Moulton Howe:  
+[00:09:40] Linda Moulton Howe (recording):  
 Did it make any kind of sound?
 
 [00:09:42] Sergio Arellano (recording):  
 No sound, no nothing. It-
 
-[00:09:44] Linda Moulton Howe:  
+[00:09:44] Linda Moulton Howe (recording):  
 How think this was?
 
 [00:09:46] Sergio Arellano (recording):  
 Well, based on what we all decided that it was about the average size of one of our barracks. Our barracks were five stories high and maybe about a couple of hundred feet long.
 
-[00:10:05] Linda Moulton Howe:  
+[00:10:05] Linda Moulton Howe (recording):  
 So this is pretty big.
 
 [00:10:06] Sergio Arellano (recording):  
 It was a big thing, and the sun was hitting it. I mean, we had a clear view, and besides us, at the battalion, a parade field, the battalion was having a formation. So practically, maybe 90% of the battalion was present.
 
-[00:10:24] Linda Moulton Howe:  
+[00:10:24] Linda Moulton Howe (recording):  
 How many people were there?
 
 [00:10:25] Sergio Arellano (recording):  
 That would be maybe 1,500 men and women.
 
-[00:10:30] Linda Moulton Howe:  
+[00:10:30] Linda Moulton Howe (recording):  
 So, if you add those 1,500 and about 100 of you, where you were, you're getting up to about 1,600 people in that one area that would have had a chance to see this object.
 
 [00:10:43] Sergio Arellano (recording):  
 Oh yes, because immediately after that formation and when everybody gathered together, that was a topic of conversation in the dining facility and everywhere else. I mean, we all saw it.
 
-[00:10:56] Linda Moulton Howe:  
+[00:10:56] Linda Moulton Howe (recording):  
 Well, what did your superiors say that they thought that this object that was shaped like a military helmet that seemed to be both liquid and solid with these odd colors of greens and so forth, five stories high, a couple hundred feet long. What did they say it was?
 
 [00:11:18] Sergio Arellano (recording):  
 Well, nobody seemed to know. Now everybody was saying that it was a UFO based on the fact that nobody knew what it was, and I mean, it was just shocking that it would fly right over our military area. In our military area in Germany, there we have five or six big barracks, which is one of the largest concentration of soldiers in Germany, and very some of it is no fly area. And we contacted the intelligence section of our battalion to let them know that you know report that craft flying over us to see if it was anything that anybody knew what he was, or because he wasn't supposed to be flying on top of us.
 
-[00:12:06] Linda Moulton Howe:  
+[00:12:06] Linda Moulton Howe (recording):  
 And what was their response?
 
 [00:12:07] Sergio Arellano (recording):  
 By six o'clock that evening, the official report was that there was no such craft, and that it was space debris that had come down and fell on Earth.
 
-[00:12:24] Linda Moulton Howe:  
+[00:12:24] Linda Moulton Howe (recording):  
 Are you saying that by evening from the morning that the official explanation from the military was this was some kind of space debris?
 
 [00:12:36] Sergio Arellano (recording):  
 That's exactly what they reported. It. They also reported on the Stars and Stripes the following day. By noon, they had reported that it was a UFO, and it had came in from the Netherlands, I guess, or Germany, and that it had been. They had sent interceptors from the Netherlands. Now we sit between two air bases, one in Frankfurt and one in Kaiserslautern, and both are like the biggest air bases in Europe, Ramstein and Rhein-Main. So it was shocking to us that we didn't see no aircraft chasing it. Or I mean, it took a long time. We observed it for maybe 10, 15 minutes. It took a long time to pass over us and just go right over Mannheim, and it continued on going.
 
-[00:13:29] Linda Moulton Howe:  
+[00:13:29] Linda Moulton Howe (recording):  
 And something that was that big that would take 10 to 15 minutes that you would all watch, 1,600 of you. That's not space debris, is it?
 
 [00:13:40] Sergio Arellano (recording):  
 No, because space debris. I mean, you know, we as military personnel, we have seen a lot of you know shooting stars and meteorites that travel. Because most of our training is at night.
 
-[00:13:52] Linda Moulton Howe:  
+[00:13:52] Linda Moulton Howe (recording):  
 And how fast?
 
 [00:13:53] Sergio Arellano (recording):  
 Sure, we so you see a lot of it, and sometimes you see some in the early dawn. But no, those things are fast, and they got a lot of light. This was dark in color, and as it was going over us, there was three little. I say white light, but sometimes, but they weren't like bright lights. They were just all white objects, and one or all three came from different directions, and they sort of merged into this thing, and like went right into it without no doors opening or anything. Just like they came in and popped right into it, and that was something that we all discussed and we all saw it because when we saw those things coming at it, we said, "What the heck was that?" And he just went right in there.
 
-[00:14:43] Linda Moulton Howe:  
+[00:14:43] Linda Moulton Howe (recording):  
 Tell me more about those white objects.
 
 [00:14:46] Sergio Arellano (recording):  
 Okay, they were they looked like little baseballs. They were white. I didn't. I wouldn't say they were glowing white lights. They were just white, you know, like very clean baseballs, and one came in from the east, and they all came in at the more or less at the same time. And one came in from the southwest, and the other one came out of the north towards the south, and they all sort of merged into this thing. They like hit the thing and went right into it and became one with a big ship there.
 
-[00:15:27] Linda Moulton Howe:  
+[00:15:27] Linda Moulton Howe (recording):  
 And did they all seem to merge at the same place?
 
 [00:15:31] Sergio Arellano (recording):  
 No, no, they hit it at different places. They came in at three separate angles or three separate directions, and they all went right into it. And I mean, they didn't slow down or nothing. Now those were coming in at a pretty fast rate of speed, and they went right into it, and we all saw it. And that's because we said, we at first we thought maybe somebody's shooting at this thing, you know, because it's a military base. So we said, looks like somebody shot at this thing, but then we realized that no, it was no shots. It was this things came in and went right into it, and the craft didn't stop. He didn't slow down. He just, you know, like swallowed this things up and continued on going.
 
-[00:16:17] Linda Moulton Howe:  
+[00:16:17] Linda Moulton Howe (recording):  
 Did any of your superior officers talk with any of you privately off the record about having any other knowledge about what these unidentified or this unidentified craft might be and was the term extraterrestrial ever used?
 
 [00:16:36] Sergio Arellano (recording):  
 Well, we were all sure that because the commander also witnessed it, we're sure that it was something we have never seen, and it was a craft or something or an object or something that was being self-propelled. But no, nobody ever asked about it. Nobody ever mentioned it, and the word was that that was that, and that was the end of the story.
 
-[00:17:03] Linda Moulton Howe:  
+[00:17:03] Linda Moulton Howe (recording):  
 Meaning that it was just quote-unquote "space debris".
 
 [00:17:08] Sergio Arellano (recording):  
 Yes, that it was space debris, and that's the end of the story. And after that, nobody really mentioned it you know, being in the military, you keep on harping on something, then you know all of a sudden doors start closing.
 
-[00:17:22] Linda Moulton Howe:  
+[00:17:22] Linda Moulton Howe (recording):  
 Well, you knew all of you, and that's a lot of guys. That was at least 1,500 right there at Mannheim. That this was some kind of a cover-up, right?
 
 [00:17:33] Sergio Arellano (recording):  
