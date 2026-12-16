@@ -1355,10 +1355,10 @@ All right, good night. All right, that's it. Professor Kaku has gone to rest, an
 Hi, Art. This is Mike calling from Fresno, California.
 
 [02:40:07] Art Bell:  
-Hey, Mike. First
+Hey, Mike.
 
 [02:40:09] Caller 5 (Mike):  
-Of all, my radio is off.
+First of all, my radio is off.
 
 [02:40:11] Art Bell:  
 Okay, thank you.
