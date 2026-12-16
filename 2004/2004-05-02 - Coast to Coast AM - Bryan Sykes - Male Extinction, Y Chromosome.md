@@ -426,7 +426,7 @@ Well, I mean, if we start talking about that, we're going to be talking about th
 Okay. All right. All right. So, just I mean,
 
 [00:49:40] Bryan Sykes:  
-We'll get to. I'm sure we'll get to it before the program finishes. But just to, I mean, I think it's a process which, for reasons we'll have loads time to go into, is inevitable. But the time scale, whenever you say something will happen, you're going to be asked where when. So I've made various assumptions and come up with a figure about 5,000 generations from now, which is around about 125,000, maybe 150,000 years, something like that.
+We'll get to. I'm sure we'll get to it before the program finishes. But just to, I mean, I think it's a process which, for reasons we'll have loads time to go into, is inevitable. But the time scale, whenever you say something will happen, you're going to be asked where when. So I've made various assumptions and come up with a figure about 5,000 generations from now, which is around about 100,000, 125,000, maybe 150,000 years, something like that.
 
 [00:50:12] Art Bell:  
 Ah. How is this going to happen, Professor? And through what means were you able to discern this?
