@@ -2346,43 +2346,43 @@ It this kind of divine essence was used at the creation of the universe.
 [01:47:18] Art Bell:  
 All right, what you're saying is fascinating, but I'm going to hold it there because we're doing predictions. It's number 83. So, the Ark of the Covenant may be found in the year 2009. It contains, according to that caller, a consciousness. That's pretty cool stuff. Oh, West of the Rockies, you're on the air.
 
-[01:47:40] Caller 40 (Deb):  
+[01:47:40] Caller 40 (Deb Deb):  
 Hey there, Art. How are you doing? It's Deb. Deb from used to be from Oakland, now from El Sobrante, California.
 
 [01:47:46] Art Bell:  
 How do you? How's the move?
 
-[01:47:48] Caller 40 (Deb):  
+[01:47:48] Caller 40 (Deb Deb):  
 Actually, it was great. It was years ago, and I've missed you. You know, the night I got married was the night you originally retired on New Year's Eve. We're celebrating our anniversary from six years ago.
 
 [01:48:01] Art Bell:  
 That's been a while. Congratulations.
 
-[01:48:02] Caller 40 (Deb):  
+[01:48:02] Caller 40 (Deb Deb):  
 Well, thank you. So, my husband had an excellent. My husband John had an excellent prophecy, and he nails things constantly.
 
 [01:48:11] Art Bell:  
 Okay.
 
-[01:48:12] Caller 40 (Deb):  
+[01:48:12] Caller 40 (Deb Deb):  
 His is that the you know the people that are all disgruntled about Obama pulling forth and all the people voting and such. All those people are gonna, rather, the people that are all disgruntled for whatever reason, whether it's because their side lost or because they have whatever racisms or whatever they're doing, whatever reason they're hating Obama. My husband says that what's going to happen is one of those Watergate-esque sort of things where these criminal types are going to go in and try to mess up something, set up something where they go in and they're trying to bug Obama's Oval Office or whatever. They're going to get caught, and then people like someone like Young, a la Woodward and Bernstein, only Young is going to come along, and the American press is going to be reinvigorated and somehow reawakened to once again report the news.
 
 [01:49:08] Art Bell:  
 So, in other words, somebody tries to set Obama up.
 
-[01:49:12] Caller 40 (Deb):  
+[01:49:12] Caller 40 (Deb Deb):  
 Yes,
 
 [01:49:13] Art Bell:  
 And it doesn't. It doesn't work, and they get caught.
 
-[01:49:16] Caller 40 (Deb):  
+[01:49:16] Caller 40 (Deb Deb):  
 Yes, and there's going to be some Deep Throat-esque sort of person. But now, of course, maybe this time it will be Pat Buchanan. I love you, Art. You're the best. You really are.
 
 [01:49:31] Art Bell:  
 You're okay too, Deb. Deb, thanks very much for the call.
 
-[01:49:34] Caller 40 (Deb):  
+[01:49:34] Caller 40 (Deb Deb):  
 Thanks. Bye bye.
 
 [01:49:35] Art Bell:  
