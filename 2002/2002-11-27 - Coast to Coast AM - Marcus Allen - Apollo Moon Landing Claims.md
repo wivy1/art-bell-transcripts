@@ -1717,7 +1717,7 @@ Yeah, blind test, right?
 So that nobody knew what was in any of them.
 
 [01:54:40] Art Bell:  
-Okay, that's fair. I understand that science can be manipulated in that manner. I mean, they're going to take obviously the moon sample, and they're going to really look hard for any little thing they can attribute to any of the other samples. Okay, fine. I understand what you're saying.
+Okay, that's fair. I understand that science can be manipulated in that manner. I mean, they're going to take obviously the moon sample, and they're going to really look hard for any little thing they can't attribute to any of the other samples. Okay, fine. I understand what you're saying.
 
 [01:54:55] Marcus Allen:  
 Okay. Now, if that was the case, if that is what had happened, you would get what you expect. You would get a difference. But we all know because recently there was the famous case of the rock from Antarctica.
