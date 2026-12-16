@@ -1814,7 +1814,13 @@ Yes, Ed Dames. You never disappoint. You live up to your nickname. You've done i
 All he always does.
 
 [02:18:57] Caller 10:  
-Well, I wish he disappoints sometime, but either way, love hate, he always delivers. Okay, I hope you will be as candid in addressing the statement you made that when you were on last time, nothing was said about it. The time before that, about the beginning of fall, when you were going off the show, you said you wanted to share with Art's audience something you never thought you would share about a life form living inside the Earth that was probably one of the principal causes of many of our problems. Missing people had spaceships. Are you willing to flesh up to that in a statement and elaborate on it, or what?
+Well, I wish he disappoints sometime, but either way-
+
+[02:19:01] Art Bell:  
+Love, hate, he always delivers.
+
+[02:19:03] Caller 10:  
+Okay, I hope you will be as candid in addressing the statement you made that when you were on last time, nothing was said about it. The time before that, about the beginning of fall, when you were going off the show, you said you wanted to share with Art's audience something you never thought you would share about a life form living inside the Earth that was probably one of the principal causes of many of our problems. Missing people had spaceships. Are you willing to flesh up to that in a statement and elaborate on it, or what?
 
 [02:19:30] Edward A. Dames:  
 Lifeform living within the Earth would not be something that I said.
