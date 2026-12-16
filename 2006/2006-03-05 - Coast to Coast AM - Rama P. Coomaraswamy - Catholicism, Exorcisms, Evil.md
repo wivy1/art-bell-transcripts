@@ -610,10 +610,10 @@ Yes, sir.
 And he told me that when he said mass that day, it was Christ who was present and said it, and not him.
 
 [00:42:26] Art Bell:  
-That's that's all quite remarkable. Wow. He
+That's that's all quite remarkable. Wow.
 
 [00:42:31] Rama P. Coomaraswamy:  
-Was a very incredible person.
+He was a very incredible person.
 
 [00:42:33] Art Bell:  
 He certainly was. Did did he teach you? He of course did exorcisms. I noticed that your area code two zero three. I think that's probably up in New England, right?
@@ -712,10 +712,10 @@ Very, a very, a very protective individual. I've spoken to that person. Yes.
 When Malachi got called, she would refer them to me. because she was trying to be protective to Malachi.
 
 [00:48:03] Art Bell:  
-Of course, she was very protective. I
+Of course, she was very protective.
 
 [00:48:06] Rama P. Coomaraswamy:  
-Would either see or interview the person, and then go and discuss it with Malachi when I saw him.
+And I would either see or interview the person, and then go and discuss it with Malachi when I saw him.
 
 [00:48:13] Art Bell:  
 I see.
