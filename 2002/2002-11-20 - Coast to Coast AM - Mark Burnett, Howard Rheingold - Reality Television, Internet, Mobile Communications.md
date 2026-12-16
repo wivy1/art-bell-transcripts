@@ -17,7 +17,7 @@ Hello there. Thank you.
 It really is an honor to have you. I mean, I told you on the phone before the interview. My wife and I are really big time fans of both of these shows. The questions that I'm going to ask you tonight, I guess, are going to come from somebody who really watches the show and has serious questions. I love it. We love it. But let's go back. I heard you were once selling T-shirts in Venice or something. And it seems I just don't understand how somebody gets from T-shirts in Venice to where you are now. Is there a short way to say that?
 
 [00:02:55] Mark Burnett:  
-You know, just the American dream, really. Ah, I mean, I came to America with ... hundred dollars in my pocket, and that was over twenty years ago, and I've only been doing this kind of television for over ten years. So for ten years, I had to make a living and move my way through, trying to improve myself in America. And one of the things I did do along the way was selling T-shirts on Venice Beach and made a lot of money. Had a great time doing it.
+You know, just the American dream, really. Ah, I mean, I came to America with $600 in my pocket, and that was over twenty years ago, and I've only been doing this kind of television for over ten years. So for ten years, I had to make a living and move my way through, trying to improve myself in America. And one of the things I did do along the way was selling T-shirts on Venice Beach and made a lot of money. Had a great time doing it.
 
 [00:03:25] Art Bell:  
 Well, that's quite a trip. You're personally involved in extreme sports, right? I mean, so that's obviously one way you got there.
@@ -155,7 +155,7 @@ Yeah, I mean, between a team of four, the winning team split $50,000 between the
 Yeah, absolutely.
 
 [00:16:55] Mark Burnett:  
-So they're paying me $15,000, thirteen for the privilege of racing.
+So they're paying me $15,000 per team for the privilege of racing.
 
 [00:16:59] Art Bell:  
 That's what they have to pay.
