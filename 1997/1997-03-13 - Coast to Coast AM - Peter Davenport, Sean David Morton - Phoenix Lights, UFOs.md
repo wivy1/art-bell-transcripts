@@ -175,10 +175,16 @@ You're right. I can make make them out.
 Yes. Well, you can also see the outline of a little rainbow in there as well, because the rainbow is actually reflecting off the off the the clouds and the sunlight.
 
 [00:29:01] Art Bell:  
-This looks exactly like the Meier ships, except these these crafts are being photographed from the top.
+This looks exactly like the Meier ships.
 
-[00:29:08] Sean David Morton:  
-Right. And the one on the left is a little different because of the because of the slats. And there's some close-up that I'll actually send you. That actually of that ship on the left. I'll start posting some stuff on your website now that we're back in contact again.
+[00:29:05] Sean David Morton:  
+Except these these crafts are being photographed from the top.
+
+[00:29:08] Art Bell:  
+Right.
+
+[00:29:09] Sean David Morton:  
+And the one on the left is a little different because of the because of the slats. And there's some close-up that I'll actually send you. That actually of that ship on the left. I'll start posting some stuff on your website now that we're back in contact again.
 
 [00:29:22] Art Bell:  
 Where did you get these photographs?
