@@ -2446,7 +2446,7 @@ Got a good date from hell story.
 You do. Where are you?
 
 [01:55:17] Caller 27 (Kathy):  
-I'm Kathy from Woodbury, New Jersey.
+I'm Kathy from Woodbridge, New Jersey.
 
 [01:55:19] Art Bell:  
 Oh, Kathy.
