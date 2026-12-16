@@ -2495,28 +2495,19 @@ Yeah. Okay. So my question is, assuming that's the case, let's say just for the 
 No, I don't assume the case at all because in this matter we're all scientists, and until you demonstrate to me that the life exists, I will say it's a possibility.
 
 [03:02:52] Caller 10 (Bill):  
-I
-
-[03:02:52] Malachi Martin:  
-Can't assume it exists.
-
-[03:02:54] Caller 10 (Bill):  
-But there's intelligent life in the cosmos, and there is. Then there is. I can't
+I assume it exists. But there's intelligent life in the cosmos, and there is. Then there is.
 
 [03:02:57] Malachi Martin:  
-Assume
-
-[03:02:57] Caller 10 (Bill):  
-That.
+I can't assume that.
 
 [03:02:57] Unknown Speaker 23:  
-All
+All right.
 
 [03:02:57] Malachi Martin:  
-Right. It demonstrates to me scientifically. Okay,
+It demonstrates to me scientifically.
 
 [03:03:00] Caller 10 (Bill):  
-Say for the sake of argument that the universe is pretty much teeming with with life, intelligent life, different forms of intelligent
+Okay, say for the sake of argument that the universe is pretty much teeming with with life, intelligent life, different forms of intelligent
 
 [03:03:07] Malachi Martin:  
 Life.
