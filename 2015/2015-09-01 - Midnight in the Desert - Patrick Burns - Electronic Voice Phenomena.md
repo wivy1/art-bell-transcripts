@@ -781,7 +781,7 @@ All right. Another.
 [01:07:47] Patrick Burns:  
 All right. This one, this one's fresh off the old BlackBerry. This was recorded on the first of August, this year, on my tour, and we've got something calling me out by name. Give me a listen here.
 
-[01:08:05] Patrick Burns:  
+[01:08:05] Patrick Burns (recording):  
 The first of August, 2015, Calhoun Square, overlooking 432 Abercorn.
 
 [01:08:15] Art Bell:  
@@ -790,7 +790,7 @@ Patrick, that called out very quickly. That was very fast. Not the way a person 
 [01:08:26] Patrick Burns:  
 Yes, and I loop it three times. It didn't say my name three times. I looped it.
 
-[01:08:31] Patrick Burns:  
+[01:08:31] Patrick Burns (recording):  
 First of August, 2015, Calhoun Square, overlooking 432 Abercorn.
 
 [01:08:39] Art Bell:  
@@ -934,7 +934,7 @@ This recording, might creep you out. I ask. I'm standing outside again, that hou
 [01:17:34] Art Bell:  
 Oh boy! All right. Let's hear it.
 
-[01:17:38] Patrick Burns:  
+[01:17:38] Patrick Burns (recording):  
 Is there evil in this house? Why doesn't anybody live in the house?
 
 [01:17:51] Patrick Burns:  
@@ -967,7 +967,7 @@ Yeah, yeah. Let me. I'll cue that up here. In fact, I'll loop that section.
 [01:18:24] Art Bell:  
 Got it. Got it.
 
-[01:18:26] Patrick Burns:  
+[01:18:26] Patrick Burns (recording):  
 Why doesn't anybody live in the house?
 
 [01:18:35] Art Bell:  
@@ -1066,7 +1066,7 @@ Okay. All right. Let's move on to the next.
 [01:24:45] Patrick Burns:  
 Yeah. All right. This one, you'll hear a voice in it that says, "You and Amy." And remember, I've said that the name Amy has come up at this location. This is again Calhoun Square in Savannah. Here. Whoops. Okay. I need to pop that other thing up. Yeah. Okay. All right. Here it goes.
 
-[01:25:09] Patrick Burns:  
+[01:25:09] Patrick Burns (recording):  
 You've indicated there's evil in this house. You've indicated there's evil in this house.
 
 [01:25:26] Art Bell:  
@@ -1087,7 +1087,7 @@ Okay. Good.
 [01:25:56] Patrick Burns:  
 Okay.
 
-[01:25:58] Patrick Burns:  
+[01:25:58] Patrick Burns (recording):  
 You've indicated there's evil in this house. You've indicated there's evil in this house.
 
 [01:26:14] Art Bell:  
@@ -1132,7 +1132,7 @@ Oh.
 [01:29:23] Patrick Burns:  
 Her name comes through. She was present with me on this tour this evening, and you'll hear a male voice say Marley.
 
-[01:29:33] Patrick Burns:  
+[01:29:33] Patrick Burns (recording):  
 We're on the south side of 432 Abercorn.
 
 [01:29:38] Unknown Speaker 2:  
@@ -1252,7 +1252,7 @@ Okay. All right. Go ahead.
 [01:37:05] Patrick Burns:  
 Yeah, it's an interesting device. So I'll go ahead and play this for you here.
 
-[01:37:10] Patrick Burns:  
+[01:37:10] Patrick Burns (recording):  
 All right. Our first recording outside the Mercer House at 10:14 p.m. March 28, 2015. Tommy. Have a message for us?
 
 [01:37:41] Art Bell:  
@@ -1273,7 +1273,7 @@ Okay. Again, let us move on so we have time for questions. A lot of times people
 [01:38:57] Patrick Burns:  
 Sure. Absolutely. Absolutely. So let me bring up this one. This one, it's a little faint. It might be a little harder to hear. We definitely saved the better recordings for the beginning of the program here. But I think you're going to hear this female voice in here. There's somebody else talking underneath. You will hear another tour guide talking in the background, but you'll hear a vocalization of a female voice in this. I think if you listen carefully, of a female voice saying, "I want to sleep." Let's give it a listen here.
 
-[01:39:32] Patrick Burns:  
+[01:39:32] Patrick Burns (recording):  
 Can you tell us your name, please?
 
 [01:39:43] Patrick Burns:  
