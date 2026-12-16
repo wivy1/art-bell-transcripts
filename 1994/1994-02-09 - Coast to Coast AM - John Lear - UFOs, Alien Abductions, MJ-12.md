@@ -2164,7 +2164,13 @@ How about the CIA, John? Let's cover them all. KGB. NSA.
 No, I'm just a poor old airline pilot.
 
 [02:09:20] Art Bell:  
-All right. Okay. Okay, caller. Okay, thanks. Thank you, Nikiski, Alaska. Well, that covers most of the alphabet agencies, anyway. On the toll-free line, you're on the air with John Lear. Not a lot of time. Hi.
+All right. Okay. Okay, caller.
+
+[02:09:23] Caller 30 (Greg):  
+Okay, thanks.
+
+[02:09:24] Art Bell:  
+Thank you, Nikiski, Alaska. Well, that covers most of the alphabet agencies, anyway. On the toll-free line, you're on the air with John Lear. Not a lot of time. Hi.
 
 [02:09:32] Caller 31:  
 Good morning, Art. Good morning, John.
