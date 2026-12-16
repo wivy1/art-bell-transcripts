@@ -1265,7 +1265,7 @@ What I'm trying to say is all these different theories that with the shafts and 
 Well, you've asked a central question that everybody is trying to answer. In other words, what are the pyramids? Why are they there? What lies beneath the Sphinx and other chambers that have yet to be explored? There are many people, knowledgeable people, who think that there is a virtual library of information within the Sphinx. It is entirely possible. There has been a license issued. open the hidden chamber of the Sphinx in December of this year, and I know a lot more about this right now than I can tell you about. A lot of it will become, I think, apparent tomorrow night. So, in the interest of not beginning a war here, I'm going to keep my mouth shut and say that you should listen tomorrow night. And I don't guarantee what you're going to hear. If that sounds overly dramatic to you, I'm sorry, but I'm trying to give you some sense that there's something dramatic, very dramatic, going on. Without getting into it, for the sake of the fact that by tomorrow night it may be resolved, and I only hope that it is, or it's going to be one rough ride tomorrow night. First time caller line, you're on the air. Hello.
 
 [01:17:32] Caller 9 (Nathan):  
-Yes, this is Nathan calling from San Antonio with the mighty WAI.
+Yes, this is Nathan calling from San Antonio with the mighty WOAI.
 
 [01:17:36] Art Bell:  
 Hi there.
