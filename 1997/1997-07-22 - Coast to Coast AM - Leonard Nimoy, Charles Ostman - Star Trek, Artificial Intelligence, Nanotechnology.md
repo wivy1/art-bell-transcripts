@@ -128,7 +128,7 @@ Remember there might be another.
 Yeah, exactly. If there's another movie, if there's another movie, don't forget me. Right.
 
 [00:11:57] Art Bell:  
-In search of a lot of people wrote and asked me to ask you about In Search of whether you ever might pick that up again.
+*In Search Of...* A lot of people wrote and asked me to ask you about *In Search Of...*, whether you ever might pick that up again.
 
 [00:12:05] Leonard Nimoy:  
 Well, I tell you, In Search of was a pleasant surprise to me. Again, I thought maybe two or three seasons would be the stretch of the show. We did seven years, and we did 144 episodes, and I think it became sort of the model and the granddaddy of a lot of the reality based searching shows that are on the air now. In fact, for the last couple of years, I've been narrating a show called Ancient Mysteries, which has its own similarities to In Search of. I haven't heard any word about In Search of being resurrected, but it's not a bad idea.
