@@ -26,7 +26,7 @@ Well, I think. Well, first of all, we have to be clear that that Dick Cheney is,
 My God, seven percent. Now, Mexico has declined seven percent.
 
 [00:06:30] Matt Savinar:  
-I've just got the story; it's on my breaking news page today, linked up at the top. PEMEX, which is their their national oil company, has seen its production drop six point six percent since this time last year.
+I've just got the story; it's on my breaking news page today, linked up at the top. PEMEX, which is their their national oil company, has seen its production drop 6.6% since this time last year.
 
 [00:06:41] Art Bell:  
 Wow!
