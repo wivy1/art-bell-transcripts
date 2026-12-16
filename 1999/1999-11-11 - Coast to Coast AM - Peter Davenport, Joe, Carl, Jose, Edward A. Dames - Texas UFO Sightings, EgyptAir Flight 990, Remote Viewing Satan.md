@@ -1705,19 +1705,16 @@ All right. Can they plunge right into chat?
 They can.
 
 [02:24:24] Art Bell:  
-All right. And last night, I had George Carlin on. Oh, I
+All right. And last night, I had George Carlin on.
 
 [02:24:31] Edward A. Dames:  
-Heard.
+Oh, I heard.
 
 [02:24:32] Art Bell:  
 Did you hear him?
 
 [02:24:34] Edward A. Dames:  
-No, I didn't hear
-
-[02:24:35] Art Bell:  
-Him.
+No, I didn't hear him.
 
 [02:24:35] Edward A. Dames:  
 I heard about it.
