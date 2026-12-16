@@ -437,14 +437,14 @@ By the way, if your if your radio's on, would you turn it off, please?
 [00:40:54] Caller 9:  
 Sure, sure.
 
-[00:40:56] Unknown Speaker 1:  
-I'm
+[00:40:56] Caller 9:  
+I'm sorry.
 
 [00:40:56] Art Bell:  
-Sorry. Very important. We have a delay. I
+Very important. We have a delay.
 
 [00:40:58] Caller 9:  
-Didn't even think you hear that.
+I didn't even think you'd hear that.
 
 [00:41:00] Art Bell:  
 Well, there you are.
@@ -1114,7 +1114,7 @@ Would you pay 15 cents to hear this show in its entirety? That's the daily charg
 [01:27:08] Art Bell:  
 Some people really.
 
-[01:27:45] Unknown Speaker 2:  
+[01:27:45] Unknown Speaker 1:  
 I wonder if you think about me It's a part of the time, and you're the one I'm most dreaming of.
 
 [01:28:19] Ross Mitchell:  
@@ -1148,7 +1148,7 @@ Well, maybe.
 [01:32:32] Brian Greene:  
 Look again. It's sort of like the the God question. How can anyone ever rule out the existence of God? We can't. How could anyone truly rule out that we might literally, right now, be in the Matrix and everything that we're doing right now is fake? It's just stimulation, electrical stimulation of our brains, and we're all floating in pods, and our our energy is being used by other mechanical beings. Is that possible? Yeah. Could the moon be made of cheese? Yeah, you have to admit a lot of things are possible. But is it likely?
 
-[01:33:04] Unknown Speaker 3:  
+[01:33:04] Unknown Speaker 2:  
 No.
 
 [01:33:05] Brian Greene:  
@@ -1674,7 +1674,7 @@ You know, have you know that that's would be useful for us because that's someth
 [02:09:29] Art Bell:  
 I guarantee it wasn't. Hold on, doctor. Stay right there. I don't know. I know what I just told you is true, and there was nothing coincidental about it. But I understand the doctor thinks the Amazing Randi. Anyway, we'll be back and we'll open up the phone lines. Anything you want to ask or probe is okay. We've got a great mind with us, Dr. Brian Greene. Can some people really?
 
-[02:10:33] Unknown Speaker 4:  
+[02:10:33] Unknown Speaker 3:  
 I can see the way I'm high. Suddenly you took me out of my world. I woke
 
 [02:11:38] Ross Mitchell:  
@@ -2018,7 +2018,7 @@ Well, do you mind if I make it actually something that is actually physically re
 [02:37:44] Art Bell:  
 All right, exactly the speed of light. Let's back off. Yes, past the limit.
 
-[02:37:47] Unknown Speaker 5:  
+[02:37:47] Unknown Speaker 4:  
 Yeah.
 
 [02:37:48] Brian Greene:  
@@ -2057,7 +2057,7 @@ Because you're going a little bit further. So if you go to quantum entanglement,
 [02:39:39] Art Bell:  
 Well, quantum entanglement would offer the only hope of instantaneous, faster-than-light communication.
 
-[02:39:43] Unknown Speaker 6:  
+[02:39:43] Unknown Speaker 5:  
 Right.
 
 [02:39:43] Brian Greene:  
