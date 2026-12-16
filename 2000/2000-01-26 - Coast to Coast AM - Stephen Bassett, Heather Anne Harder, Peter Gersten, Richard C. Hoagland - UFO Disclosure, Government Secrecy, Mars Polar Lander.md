@@ -1777,7 +1777,10 @@ Cold weather survival, cold winter. It's for you know pilots get it. I guess air
 Yeah, but wait, wait, wait! The shuttle cannot get to those latitudes. There's never a shuttle mission that will ever come down in those latitudes.
 
 [02:34:21] Art Bell:  
-You know what? He's right about that. You know why are they testing in those latitudes? What do they expect to be doing?
+You know what? He's right about that. You know-
+
+[02:34:22] Richard C. Hoagland:  
+Why are they testing in those latitudes? What do they expect to be doing?
 
 [02:34:28] Caller 2 (Tim):  
 Maybe you know I could probably answer that by saying cold weather survival. You know, for the individual would probably be. Remember Apollo thirteen.
