@@ -38,10 +38,10 @@ Well, that's what. No, that's close enough. Tell everybody about the wind we've 
 Oh, I'm going to say the wind is terrible. It blows my blinds down, and my porch almost came down, and the sand is flying all around, and the dogs are going crazy. They won't my big lab won't go out of oh a tub because he's scared of the wind.
 
 [00:08:11] Art Bell:  
-Yeah,
+Yeah, this is terrible.
 
 [00:08:11] Caller 1:  
-This is terrible. You know, I used to live in Chicago, when I come into my bedroom and in the house from outside, I hear this whoo, this wind like it's 20 below zero. The wind is blowing like in Chicago.
+You know, I used to live in Chicago, when I come into my bedroom and in the house from outside, I hear this whoo, this wind like it's 20 below zero. The wind is blowing like in Chicago.
 
 [00:08:25] Art Bell:  
 Like in Chicago.
