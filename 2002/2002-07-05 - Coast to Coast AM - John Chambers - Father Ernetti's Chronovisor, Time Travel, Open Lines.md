@@ -1879,7 +1879,7 @@ It it puzzled me for a while. But the strange thing was happened sometime. It wa
 Yes.
 
 [02:13:11] Caller 17 (Don):  
-And I had the girls at home. We was looking at TV and just just watching TV waiting for her to get get back. And all of a sudden I heard I called my name from the other side of the house.
+And I had the girls at home. We was looking at TV and just just watching TV waiting for her to get get back. And all of a sudden I heard her call my name from the other side of the house.
 
 [02:13:21] Art Bell:  
 Oh.
