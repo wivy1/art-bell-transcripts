@@ -977,7 +977,7 @@ I'm sure.
 All right.
 
 [01:35:34] Lori Toye:  
-Wahani, that is in that is in Georgia, and South Carolina. Shalahah, which is in Idaho and Montana, and Klima, which is located in Colorado, parts of Nebraska and Kansas.
+Wahanee, that is in that is in Georgia, and South Carolina. Shalahah, which is in Idaho and Montana, and Klehma, which is located in Colorado, parts of Nebraska and Kansas.
 
 [01:35:50] Art Bell:  
 Are you familiar with Elizabeth Clare Prophet?
