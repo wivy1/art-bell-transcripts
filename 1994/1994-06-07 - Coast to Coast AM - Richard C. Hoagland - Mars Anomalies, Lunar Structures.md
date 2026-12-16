@@ -2353,7 +2353,10 @@ You're being heard in Hawaii right now.
 And try to get copies of some of the photographs from the Hawaiian archive.
 
 [02:01:25] Art Bell:  
-Well, a lot of Hawaiians. What would you say to them? Go to the Hawaiian archive. Go to the
+Well, a lot of Hawaiians. What would you say to them? Go to the Hawaiian archive.
+
+[02:01:29] Richard C. Hoagland:  
+Go to the Hawaiian archive.
 
 [02:01:30] Richard C. Hoagland:  
 Now, this is what you're going to find when you get there. This Hawaiian archive, which is on a rock 6,000 miles away from me right now, not exactly easy to get to.
