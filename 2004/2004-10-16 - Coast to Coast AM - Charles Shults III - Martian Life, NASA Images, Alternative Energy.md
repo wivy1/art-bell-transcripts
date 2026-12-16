@@ -314,10 +314,10 @@ Well, the interesting thing is, while there's been no official confirmation by N
 Well, perhaps you could expand a little on these non-disclosure things. If there was life on Mars, and NASA knows it unofficially, why would they be hesitant to admit it officially? I mean, what's the hangup here?
 
 [00:49:10] Charles Shults III:  
-That's really a good question, and it has been suggested to me by a number of people that they're able to prolong their funding for missions and exploration as they stand right now because some feel that if this question is answered, they're going to lose some funding. I, on the other hand, along with a lot of people, seem to feel that findings of this nature would actually drive more funding into exploration, not
+That's really a good question, and it has been suggested to me by a number of people that they're able to prolong their funding for missions and exploration as they stand right now because some feel that if this question is answered, they're going to lose some funding. I, on the other hand, along with a lot of people, seem to feel that findings of this nature would actually drive more funding into exploration, not less.
 
 [00:49:31] Art Bell:  
-Less. Well, Sir Charles, gee, I've had NASA people on the program, and when I talk to them about that, they're adamant. I mean, it's not even a close call. They say, "My God, Art, I think this is almost a direct quote." My God, Art, if we found evidence of life on Mars, we'd be jumping up and down and telling the whole world about it because it would provide funding. You know, we'd have ourselves a man trip to Mars scheduled for sure. I mean, we would never keep silent about something like that. That's nearly a direct quote.
+Well, Sir Charles, gee, I've had NASA people on the program, and when I talk to them about that, they're adamant. I mean, it's not even a close call. They say, "My God, Art, I think this is almost a direct quote." My God, Art, if we found evidence of life on Mars, we'd be jumping up and down and telling the whole world about it because it would provide funding. You know, we'd have ourselves a manned trip to Mars scheduled for sure. I mean, we would never keep silent about something like that. That's nearly a direct quote.
 
 [00:50:04] Charles Shults III:  
 I know, and it's just an amazing thing to me. So many people have come to me and given me confirmation that otherwise, due to the non-disclosure agreement, they would end up in a federal prison and they would lose their academic credentials.
