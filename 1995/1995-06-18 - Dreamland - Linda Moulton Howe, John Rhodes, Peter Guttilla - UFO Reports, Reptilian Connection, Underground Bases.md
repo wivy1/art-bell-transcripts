@@ -182,10 +182,10 @@ Talk is cheap, so get your money's worth. We're Talk 102.
 [00:18:19] Unknown Speaker 2:  
 And the Talk 102 forecast for Central Illinois calls for scattered showers and thunderstorms tonight. Look for a low around sixty-seven degrees. Tomorrow there's a sixty percent chance of thunderstorms. Monday's high should be near eighty-two, and Tuesday a fifty percent chance of thunderstorms. Look for a high near eighty. At six thirty, it's seventy-four degrees. Keep listening. More Dreamland is coming up here on Talk One and-
 
-[00:18:48] Jim Metzner:  
+[00:18:48] Jim Metzner (recording):  
 To clean or not to clean? When it comes to preserving old buildings, that is the question. I'm Jim Metzner, and this is the Pulse of the Planet. We're listening to the sounds of workers scrubbing a century of dirt and grime off of New York City's famous Dakota Apartments. Kate Burns Ottavino is director of preservation for the architectural firm of Ehrenkrantz and Eckstut.
 
-[00:19:13] Kate Burns Ottavino:  
+[00:19:13] Kate Burns Ottavino (recording):  
 When deciding whether or not to clean, you begin from just looking at-
 
 [00:19:31] Unknown Speaker 3:  
