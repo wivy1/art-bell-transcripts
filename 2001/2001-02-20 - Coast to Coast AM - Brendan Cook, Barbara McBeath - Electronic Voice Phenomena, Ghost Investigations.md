@@ -1138,7 +1138,7 @@ Right.
 [01:12:47] Art Bell:  
 All right. Let's see if we can hear what it says.
 
-[01:12:49] EVP recording:  
+[01:12:49] Barbara McBeath (recording):  
 This is license
 
 [01:12:58] Art Bell:  
@@ -1219,7 +1219,7 @@ Uh-huh.
 [01:15:53] Art Bell:  
 Oh, really? Okay, let's hear this.
 
-[01:15:55] EVP recording:  
+[01:15:55] Barbara McBeath (recording):  
 I just don't know where it's going to be watering next. I just don't know where it's going to be watering next. I just don't know where it's going to be watering next.
 
 [01:16:12] Art Bell:  
@@ -1771,7 +1771,7 @@ This one's very interesting. This voice has identified himself on two different 
 [01:41:36] Art Bell:  
 I'm Lewis. Really. All right. Here we go.
 
-[01:41:38] EVP recording:  
+[01:41:38] Roger McBeath (recording):  
 Are you the one who said Marco Polo or Lewis? Are you the one who said Marco Polo or Lewis? Are you the one who said Marco Polo or Lewis?
 
 [01:41:56] Art Bell:  
