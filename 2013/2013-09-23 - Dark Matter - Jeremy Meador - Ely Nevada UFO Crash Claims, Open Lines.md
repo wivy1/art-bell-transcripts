@@ -2303,10 +2303,10 @@ Mega Roswell. Art Bell.
 Thank you.
 
 [03:18:11] Caller 23 (Mike):  
-Hi, this is Mike calling from Central California. I had a quick question. If you're going to do any truth or trash episodes in the future, I might.
+Hi, this is Mike calling from Central California. I had a quick question. If you're going to do any truth or trash episodes in the future?
 
 [03:18:19] Art Bell:  
-Sure. Why not?
+I might. Sure. Why not?
 
 [03:18:20] Caller 23 (Mike):  
 All right. I sure missed those. Anyways, I'll keep it short. That was it. Great to hear you back on seven. Yeah, I had some other stuff, but I totally forgot. Seven
