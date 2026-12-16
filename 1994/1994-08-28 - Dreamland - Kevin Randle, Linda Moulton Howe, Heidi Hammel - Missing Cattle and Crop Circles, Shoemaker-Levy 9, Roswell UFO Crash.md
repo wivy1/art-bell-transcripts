@@ -306,7 +306,7 @@ The, the crash site being- the impact site being much closer to Roswell, not the
 Sure.
 
 [00:25:49] Kevin Randle:  
-But we found corroborative testimony. Lewis Rickett, the NCOIC of the Counterintelligence Officer- Office at Roswell, corroborated the shape of the craft using the same words almost that it was heel-shaped. That the drive they made from Roswell, he and a man that he identified as Sheridan Cavitt, made from, from the base at Roswell, was about 45 minutes to the impact site, not the two and a half to three hours it takes to get out to the debris field. So it's much closer to Ros-
+But we found corroborative testimony. Lewis Rickett, the NCOIC of the Counterintelligence Officer- Office at Roswell, corroborated the shape of the craft using the same words almost that it was heel-shaped. That the drive they made from Roswell, he and a man that he identified as Sheridan Cavitt, made from, from the base at Roswell, was about 45 minutes to the impact site, not the two and a half to three hours it takes to get out to the debris field. So it's much closer to Roswell.
 
 [00:26:16] Art Bell:  
 Well, let me understand the impact site versus the debris field. How much distance between the two?
@@ -1520,7 +1520,7 @@ As and Barry Goldwater was a major general in the Air Force Reserve.
 Right.
 
 [01:50:25] Kevin Randle:  
-And and LeMay, of course, was a four star general and and told him he wasn't entitled to the information and LeMay could make that stand.
+And and LeMay, of course, was a four star general and and told him he wasn't entitled to the information and LeMay could make that stick.
 
 [01:50:31] Caller 22:  
 Uh huh. Okay, I was aware of that.
