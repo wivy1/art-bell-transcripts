@@ -1819,7 +1819,13 @@ Right.
 It was just frightening, and it keeps sparking off thoughts in my mind. You know, my mind when I remember the people you've had on, like Ed Dames, he's mentioned the word ice age. You know, what goes up must come down, and also The Coming Global Superstorm, of course, and the Master of the Key has talked about that. And then you know, I was watching Sean Morton the last time he was on, and I was kind of in the hospital, and my wife was having a baby, and I was running in between rooms here trying to catch you, you know. But anyway, Sean-
 
 [01:57:00] Art Bell:  
-Trying to catch my show? Yeah. While your wife's having a baby in the hospital.
+Trying to catch my show?
+
+[01:57:02] Caller 27 (John):  
+Yeah.
+
+[01:57:03] Art Bell:  
+While your wife's having a baby in the hospital?
 
 [01:57:04] Caller 27 (John):  
 Well, yeah, I found a room. I couldn't pick it up except for one doorway in this one hospital.
