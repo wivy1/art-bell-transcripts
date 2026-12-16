@@ -1277,7 +1277,11 @@ Just a simple little game.
 [01:29:32] Dean Radin:  
 A simple little game, and that game has been running since August 2000. To date, we have 39 million trials by about 158,000 people around the world, and we still get 20 to 30,000 trials a day.
 
-What does this little game play like? I mean, what are we? Well, there are six different games, and the one game I'll talk about now is the simplest possible game, the kind of game that was created by J. B. Rhine back in the 1930s, you're presented with the backs of five cards on a screen, and you're to select the one that you think the computer will then randomly select. So it's a precognition test.
+[01:29:46] Art Bell:  
+What does this little game play like? I mean, what are we doing?
+
+[01:29:50] Dean Radin:  
+Well, there are six different games, and the one game I'll talk about now is the simplest possible game, the kind of game that was created by J. B. Rhine back in the 1930s, you're presented with the backs of five cards on a screen, and you're to select the one that you think the computer will then randomly select. So it's a precognition test.
 
 [01:30:14] Art Bell:  
 Right.
