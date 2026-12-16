@@ -1954,7 +1954,7 @@ Way to go.
 [02:37:28] Caller 15 (Bill):  
 Okay. First of all, I agree with a lot of what he says. However, he seems to be, and I think a lot of the callers would agree, from what I've talked to other people about, is that he's mixing a lot of fear and panic type of ideas with these facts which he is laying out. However, he's not mentioning the fact that in our government, be they liberal, conservative, these are highly intelligent people that are running our system. Now, I know there's people that disagree with that, but in general, you know, we have highly intelligent people.
 
-[02:38:01] Art Bell:  
+[02:38:01] Caller 15 (Bill):  
 And how could these smart guys ever let this happen?
 
 [02:38:05] Caller 15 (Bill):  
