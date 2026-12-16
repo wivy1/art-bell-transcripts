@@ -860,7 +860,7 @@ Yes, sir. Hello.
 Hey, Bruce. How you doing?
 
 [02:08:46] Caller 1 (Bruce):  
-Yes, I'm Bruce from Churlock, Salinas, California. First, Art. Congratulations to you and yours.
+Yes, I'm Bruce from Turlock, Salinas, California. First, Art. Congratulations to you and yours.
 
 [02:08:55] Art Bell:  
 Thank you.
