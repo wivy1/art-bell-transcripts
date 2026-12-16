@@ -1838,13 +1838,13 @@ It's funny that you say thirty years because I have predicted for myself to live
 Really?
 
 [01:58:51] George Carlin:  
-Yes, I've always said that's my goal, and I know that the brain. I learned something as a teenager that the brain. I read a book called Cyber. God, now I can't think of the name of it. Isn't that great?
+Yes, I've always said that's my goal, and I know that the brain. I learned something as a teenager that the brain. I read a book called Cyber... God, now I can't think of the name of it. Isn't that great?
 
 [01:59:00] Art Bell:  
 Doesn't matter.
 
 [01:59:01] George Carlin:  
-Yeah, psychocybernetics, and and it said that the brain is a goal-seeking, problem-solving mechanism, and if you put in a problem and a goal, the brain will do everything it can to get there. So I put ninety-four years in there once because my uncle or great uncle, Uncle Martin, used. He was ninety-four and he was doing push-ups in my kitchen when I was a kid. And I said, " Ninety-four sounds good." And I know the kind of work that people like Linus Pauling and Philip Johnson and a number of other people have done in their nineties. And as long as I have my faculties, I expect to have this kind of energy and drive and stamina until then. And boy, it'd be nice if they came and give me that immortality.
+Yeah, *Psycho-Cybernetics*, and and it said that the brain is a goal-seeking, problem-solving mechanism, and if you put in a problem and a goal, the brain will do everything it can to get there. So I put ninety-four years in there once because my uncle or great uncle, Uncle Martin, used. He was ninety-four and he was doing push-ups in my kitchen when I was a kid. And I said, " Ninety-four sounds good." And I know the kind of work that people like Linus Pauling and Philip Johnson and a number of other people have done in their nineties. And as long as I have my faculties, I expect to have this kind of energy and drive and stamina until then. And boy, it'd be nice if they came and give me that immortality.
 
 [01:59:43] Art Bell:  
 Yeah, but they really aren't. They're not just talking about immortality. They're talking about taking you back to your prime and stopping the aging process. Wow.
