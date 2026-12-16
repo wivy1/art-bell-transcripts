@@ -629,10 +629,10 @@ Sure.
 Okay. Not fret. Open lines coming up directly after this segment with Dr. Spencer. Just way too good an opportunity not to take advantage of. And by the way, Dr. Spencer, you have a website, don't you?
 
 [00:56:58] Roy Spencer:  
-Ah, yeah, I've got a few. I guess the two that that I enjoy the most these days, one is called EcoEnquirer dot com, which is sort of an environmental satire website. All the stories there-they're-they're faux news stories on environmental topics, and it's up to the people reading them to see whether they're true or not. I'll give you a hint: I made them all up, but people can't tell half the time which ones are made up. And then also WeatherStreet dot com is a nice forecasting site that me and another guy put together. Doesn't have all those flash and ads and stuff that bug you so much on the big weather websites. So those are the two, EcoEnquirer dot com and WeatherStreet dot com.
+Ah, yeah, I've got a few. I guess the two that that I enjoy the most these days, one is called `ecoenquirer.com`, which is sort of an environmental satire website. All the stories there-they're-they're faux news stories on environmental topics, and it's up to the people reading them to see whether they're true or not. I'll give you a hint: I made them all up, but people can't tell half the time which ones are made up. And then also `weatherstreet.com` is a nice forecasting site that me and another guy put together. Doesn't have all those flash and ads and stuff that bug you so much on the big weather websites. So those are the two, `ecoenquirer.com` and `weatherstreet.com`.
 
 [00:57:47] Art Bell:  
-WeatherStreet dot com. Well, they'll take a lot of hits now, so I hope you're ready.
+`weatherstreet.com`. Well, they'll take a lot of hits now, so I hope you're ready.
 
 [00:57:51] Roy Spencer:  
 Yeah, please don't bring down the servers, though.
