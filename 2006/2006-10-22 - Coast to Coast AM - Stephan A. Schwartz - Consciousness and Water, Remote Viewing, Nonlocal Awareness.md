@@ -650,14 +650,11 @@ Or it doesn't matter. In other words, could you? Yeah, but could you produce the
 [01:35:21] Stephan A. Schwartz:  
 Ah, well, that's a very interesting question. If you've got 10,000 people to focus on a particular body of water, could you, in fact, change the water? I don't have an answer to that. I'd love to do the experiment.
 
-[01:35:35] Art Bell:  
-Well,
-
 [01:35:35] Stephan A. Schwartz:  
-I think I'd start with a pond. I don't know.
+Well, I think I'd start with a pond.
 
 [01:35:37] Art Bell:  
-Stephan, our oceans right now are in big trouble. We've got about 200 dead zones around the world right now in the world's oceans, and of course they affect everything. Water is life, and if our oceans are in trouble, we're in trouble. And so it's a relevant question.
+I don't know about that. Stephan, our oceans right now are in big trouble. We've got about 200 dead zones around the world right now in the world's oceans, and of course they affect everything. Water is life, and if our oceans are in trouble, we're in trouble. And so it's a relevant question.
 
 [01:35:56] Stephan A. Schwartz:  
 It's a very relevant question, and by the way, the thing that's really going to kill us is that the oceans are becoming more acidic as a result of the absorption of the water of the carbon that's in the atmosphere, which is making the water more acidic, the ocean water more acidic. At the same time, as the temperature of the water is rising as a result of global warming, and those two things are a real double whammy, which are now killing all of the coral reefs around the world. And if you think about that for a second, you realize that if the coral reefs go, the whole ecosystem goes. In the Permian, about 250 million years ago, apparently these exact same circumstances killed off 95 percent of the life in the oceans. So yes, this is a very serious problem. You want to talk about conspiracies? The water crisis that is coming down the line like a roaring train. Nobody talks about. It's just.
