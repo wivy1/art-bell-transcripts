@@ -1757,11 +1757,17 @@ All right. One more time. Now listen very carefully. No way is Brendan in respon
 [02:05:08] Brendan Cook (recording):  
 Is anyone here?
 
-[02:05:14] Brendan Cook:  
-Way.
+[02:05:14] Brendan Cook (recording):  
+No way.
 
-[02:05:31] Art Bell:  
-No way. No way. Wow, wow, that's a wow.
+[02:05:25] Brendan Cook (recording):  
+No way.
+
+[02:05:31] Brendan Cook (recording):  
+No way.
+
+[02:05:33] Art Bell:  
+Wow, wow, that's a wow.
 
 [02:05:37] Brendan Cook:  
 Well, that was like I said, this is the one clip out of every. Well, there's one other clip, but it has just changed my entire view of what we do and how we do it and what I think.
